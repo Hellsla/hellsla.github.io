@@ -201,6 +201,7 @@
   {
    "id": "fy6-k2",
    "title": "Vastus ja hehkulamppu",
+   "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on laadittu esimerkiksi, eivätkä ne ole oikean mittauksen tuloksia.",
    "text": "Opiskelija mittasi vastuksen ja pienen hehkulampun ominaiskäyrät. Hän kytki komponentin vuorotellen säädettävään jännitelähteeseen ja mittasi komponentin jännitteen $U$ jännitemittarilla ja virran virtamittarilla. Taulukossa ovat vastuksen virta $I_R$ ja lampun virta $I_\\text{L}$ samoilla jännitteillä.\n\n| $U\\ (\\text{V})$ | $I_R\\ (\\text{mA})$ | $I_\\text{L}\\ (\\text{mA})$ |\n|---|---|---|\n| $0$ | $0$ | $0$ |\n| $0{,}50$ | $28$ | $76$ |\n| $1{,}0$ | $55$ | $112$ |\n| $2{,}0$ | $112$ | $165$ |\n| $3{,}0$ | $166$ | $204$ |\n| $4{,}0$ | $223$ | $241$ |\n| $5{,}0$ | $277$ | $270$ |\n| $6{,}0$ | $334$ | $300$ |",
@@ -221,9 +222,15 @@
        "detail": "Vastuksen ja lampun pisteet erottuvat toisistaan, esimerkiksi eri merkkeinä tai väreinä."
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "Vastuksen pisteisiin on sovitettu origon kautta kulkeva suora ja lampun pisteisiin origosta alkava, ylöspäin kaartuva sileä käyrä."
+       "text": "Sovitin vastuksen pisteisiin suoran, joka kulkee origon kautta.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Sovitin lampun pisteisiin origosta alkavan, ylöspäin kaartuvan sileän käyrän enkä yhdistänyt kummankaan komponentin pisteitä murtoviivaksi.",
+       "tag": "graph",
+       "points": 1,
+       "detail": "Sileä käyrä, ei murtoviiva."
       }
      ]
     },
@@ -240,8 +247,13 @@
      "criteria": [
       {
        "key": "graph_read",
-       "points": 2,
+       "points": 1,
        "detail": "Kulmakerroin luetaan suoralta, esimerkiksi pisteistä $(0;\\ 0)$ ja $(300\\,\\text{mA};\\ 5{,}4\\,\\text{V})$."
+      },
+      {
+       "text": "Laskin resistanssin suoralta luettujen jännite-eron ja virtaeron suhteena $R = \\Delta U : \\Delta I$.",
+       "tag": "graph",
+       "points": 1
       },
       {
        "key": "units_precision",
@@ -271,7 +283,7 @@
      ],
      "criteria": [
       {
-       "text": "Laskee resistanssin jännitteen ja virran suhteena $R = U : I$, ei käyrän jyrkkyydestä.",
+       "text": "Laskin lampun resistanssin jännitteen ja virran suhteena $R = U : I$, en käyrän jyrkkyydestä.",
        "tag": "math",
        "points": 1
       },
@@ -281,9 +293,14 @@
        "detail": "$1{,}0\\,\\text{V}$:ssa $R \\approx 8{,}9\\,\\Omega$ ja $6{,}0\\,\\text{V}$:ssa $R \\approx 20\\,\\Omega$."
       },
       {
-       "text": "Selittää, että suurempi virta kuumentaa hehkulangan, ja metallin resistanssi kasvaa lämpötilan noustessa, koska atomien voimakkaampi lämpöliike vaikeuttaa elektronien kulkua.",
+       "text": "Kirjoitin, että suurempi virta kuumentaa hehkulangan.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että metallin resistanssi kasvaa lämpötilan noustessa, koska atomien voimakkaampi lämpöliike vaikeuttaa elektronien kulkua.",
+       "tag": "concept",
+       "points": 1
       }
      ]
     },
@@ -308,12 +325,17 @@
      ],
      "criteria": [
       {
-       "text": "Perustelee, että sarjaankytkennässä sama virta kulkee molempien läpi ja jännitteet summautuvat Kirchhoffin jännitelain mukaan: $U_R + U_\\text{L} = 6{,}0\\,\\text{V}$.",
+       "text": "Kirjoitin, että sarjaankytkennässä sama virta kulkee lampun ja vastuksen läpi.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Etsii kuvaajista virran, jolla jännitteiden summa on $6{,}0\\,\\text{V}$, esimerkiksi kokeilemalla eri virtoja tai piirtämällä summakäyrän.",
+       "text": "Kirjoitin Kirchhoffin jännitelain mukaan $U_R + U_\\text{L} = 6{,}0\\,\\text{V}$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Etsin kuvaajista virran, jolla jännitteiden summa on $6{,}0\\,\\text{V}$, ja näytin, miten löysin sen.",
        "tag": "graph",
        "points": 1
       },
@@ -339,6 +361,7 @@
   {
    "id": "fy6-k3",
    "title": "LED-merkkivalo",
+   "rasti": true,
    "source": "example",
    "text": "Opiskelija rakentaa laitteeseen merkkivalon. Jännitelähteenä on USB-liitäntä, jonka jännite on $5{,}0\\,\\text{V}$. Punaisen LEDin jännite on valmistajan mukaan $2{,}0\\,\\text{V}$, kun sen virta on $10\\text{–}20\\,\\text{mA}$. LEDin virraksi halutaan $15\\,\\text{mA}$, ja LED ja etuvastus kytketään sarjaan.",
    "parts": [
@@ -363,9 +386,15 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
+       "text": "Kirjoitin Kirchhoffin jännitelain $U = U_R + U_\\text{D}$.",
+       "tag": "math",
+       "points": 1,
        "detail": "Kirchhoffin jännitelaki $U = U_R + U_\\text{D}$ ja Ohmin laki $U_R = RI$, joten $R = \\tfrac{U - U_\\text{D}}{I}$."
+      },
+      {
+       "text": "Käytin Ohmin lakia $U_R = RI$ ja ratkaisin etuvastuksen $R = \\tfrac{U - U_\\text{D}}{I}$ ennen lukuarvojen sijoittamista.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -405,7 +434,7 @@
        "detail": "$I = \\tfrac{U_R}{R} \\approx 13{,}5\\,\\text{mA}$."
       },
       {
-       "text": "Laskee mittarin virherajan: $\\Delta U \\approx 0{,}035\\,\\text{V}$ eli noin $1{,}2\\,\\%$.",
+       "text": "Laskin mittarin virherajan: $\\Delta U \\approx 0{,}035\\,\\text{V}$ eli noin $1{,}2\\,\\%$.",
        "tag": "experiment",
        "points": 1
       },
@@ -443,9 +472,14 @@
      ],
      "criteria": [
       {
-       "text": "Kytkennässä 1 haarojen virrat summautuvat Kirchhoffin virtalain mukaan, $I = 2 \\cdot 13{,}6\\,\\text{mA} \\approx 27\\,\\text{mA}$. Kytkennässä 2 sama virta $\\tfrac{5{,}0\\,\\text{V} - 4{,}0\\,\\text{V}}{68\\,\\Omega} \\approx 14{,}7\\,\\text{mA}$ kulkee kaikkien osien läpi.",
+       "text": "Laskin kytkennän 1 kokonaisvirran haarojen virtojen summana, noin $27\\,\\text{mA}$.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Laskin kytkennän 2 virran, noin $14{,}7\\,\\text{mA}$, joka kulkee kaikkien osien läpi.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -453,7 +487,7 @@
        "detail": "Lähteen teho $P = UI$: noin $136\\,\\text{mW}$ ja $74\\,\\text{mW}$."
       },
       {
-       "text": "LEDien osuus tehosta on kytkennässä 1 noin $40\\,\\%$ ja kytkennässä 2 noin $80\\,\\%$.",
+       "text": "Laskin LEDien osuuden tehosta: kytkennässä 1 noin $40\\,\\%$ ja kytkennässä 2 noin $80\\,\\%$.",
        "tag": "math",
        "points": 1
       }
@@ -466,17 +500,17 @@
      "text": "LEDien jännite vaihtelee yksilöittäin: kunkin LEDin jännite voi olla $1{,}9\\text{–}2{,}1\\,\\text{V}$. Arvioi, kuinka paljon tämä voi muuttaa LEDien virtaa kummassakin kytkennässä. Kumpaa kytkentää suosittelet? Perustele.",
      "criteria": [
       {
-       "text": "Kytkennässä 2 vastuksen jännite on $0{,}8\\text{–}1{,}2\\,\\text{V}$, joten virta on noin $12\\text{–}18\\,\\text{mA}$.",
+       "text": "Laskin kytkennän 2 virran vaihteluvälin, noin $12\\text{–}18\\,\\text{mA}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Kytkennässä 1 vastuksen jännite on $2{,}9\\text{–}3{,}1\\,\\text{V}$, joten virta on noin $13{,}2\\text{–}14{,}1\\,\\text{mA}$.",
+       "text": "Laskin kytkennän 1 virran vaihteluvälin, noin $13{,}2\\text{–}14{,}1\\,\\text{mA}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Perusteltu suositus: kytkentä 2 säästää energiaa, mutta kytkennässä 1 virta ja kirkkaus vaihtelevat vähemmän, koska suurempi osa jännitteestä jää vastukselle. Kumpi tahansa hyväksytään, kun valinta perustellaan.",
+       "text": "Annoin suosituksen ja kirjoitin sille syyn, joka liittyy energiankulutukseen tai virran ja kirkkauden vaihteluun.",
        "tag": "communication",
        "points": 1
       }
@@ -499,6 +533,7 @@
   {
    "id": "fy6-k4",
    "title": "Ionimoottori",
+   "rasti": true,
    "source": "example",
    "source_note": "Arvot ovat samaa suuruusluokkaa kuin avaruusluotainten ionimoottoreissa; tilannetta on yksinkertaistettu.",
    "text": "Avaruusluotaimen ionimoottorissa ksenonatomeista tehdään positiivisia ioneja $\\text{Xe}^+$, joiden varaus on $+e$. Ionit kiihdytetään kahden metalliverkon eli hilan välissä, ja ne lentävät avaruuteen nopeana suihkuna. Hilojen välinen jännite on $1{,}10\\,\\text{kV}$, ja hilojen etäisyys on $0{,}80\\,\\text{mm}$. Ionit tulevat ensimmäiselle hilalle lähes levossa, eikä toisen hilan jälkeen niihin vaikuta sähköistä voimaa. Ksenonionin massa on $2{,}18 \\cdot 10^{-25}\\,\\text{kg}$, ja ionisuihkun sähkövirta on $1{,}76\\,\\text{A}$. Oletetaan, että hilojen välinen sähkökenttä on homogeeninen.",
@@ -524,7 +559,7 @@
      ],
      "criteria": [
       {
-       "text": "Perustelee, että positiivinen ioni kiihtyy kentän suuntaan ja kenttä osoittaa positiivisesta negatiiviseen, joten ensimmäinen hila on positiivinen.",
+       "text": "Kirjoitin, että positiivinen ioni kiihtyy kentän suuntaan ja kenttä osoittaa positiivisesta negatiiviseen, joten ensimmäinen hila on positiivinen.",
        "tag": "concept",
        "points": 1
       },
@@ -557,9 +592,15 @@
      },
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
+       "text": "Kirjoitin, että sähköisen voiman työ $eU$ muuttuu liike-energiaksi: $eU = \\tfrac{1}{2}mv^2$.",
+       "tag": "math",
+       "points": 1,
        "detail": "Sähköinen voima tekee ioniin työn $eU$, joka muuttuu liike-energiaksi: $eU = \\tfrac{1}{2}mv^2$."
+      },
+      {
+       "text": "Ratkaisin nopeuden symbolein ennen lukuarvojen sijoittamista.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "units_precision",
@@ -567,7 +608,7 @@
        "detail": "$1{,}10\\,\\text{kV} = 1100\\,\\text{V}$; $v \\approx 4{,}0 \\cdot 10^{4}\\,\\text{m/s}$."
       },
       {
-       "text": "Selittää, että suuremmalla etäisyydellä kenttä ja voima pienenevät samassa suhteessa kuin matka kasvaa, joten työ $Fd = eU$ ei muutu.",
+       "text": "Kirjoitin, että suuremmalla etäisyydellä kenttä ja voima pienenevät samassa suhteessa kuin matka kasvaa, joten työ $Fd = eU$ ei muutu.",
        "tag": "concept",
        "points": 1
       }
@@ -594,7 +635,7 @@
      ],
      "criteria": [
       {
-       "text": "Perustelee, että virta on sekunnissa kulkeva varaus, joten sekunnissa lähtee $N = \\tfrac{I}{e}$ ionia.",
+       "text": "Käytin sitä, että virta on sekunnissa kulkeva varaus, ja kirjoitin ionien määräksi sekunnissa $N = \\tfrac{I}{e}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -604,7 +645,7 @@
        "detail": "$N \\approx 1{,}1 \\cdot 10^{19}$ ionia sekunnissa."
       },
       {
-       "text": "Laskee vuorokauden massan $N \\cdot m \\cdot 86\\,400\\,\\text{s}$.",
+       "text": "Laskin vuorokauden massan tulona $N \\cdot m \\cdot 86\\,400\\,\\text{s}$.",
        "tag": "math",
        "points": 1
       },
@@ -637,7 +678,7 @@
        "detail": "$P \\approx 1{,}9\\,\\text{kW}$."
       },
       {
-       "text": "Laskee ionien liike-energian sekunnissa $N \\cdot \\tfrac{1}{2}mv^2 \\approx 1{,}9\\,\\text{kJ}$ ja toteaa sen samaksi, koska jokainen ioni saa energian $eU$.",
+       "text": "Laskin ionien sekunnissa saaman liike-energian, noin $1{,}9\\,\\text{kJ}$, ja kirjoitin, että $1{,}9\\,\\text{kJ/s}$ on sama kuin sähköteho, koska jokainen ioni saa energian $eU$.",
        "tag": "communication",
        "points": 1
       }
@@ -660,6 +701,7 @@
   {
    "id": "fy6-k5",
    "title": "Polkupyörän seisontavalo",
+   "rasti": true,
    "source": "example",
    "source_note": "Kondensaattorin ja valon arvot on laadittu esimerkiksi; ne ovat tyypillisiä seisontavaloille.",
    "text": "Polkupyörän takavalossa on seisontavalo, joka palaa vielä, kun pyörä on pysähtynyt liikennevaloihin. Ajon aikana napadynamon jännite tasasuunnataan diodeilla, ja se lataa kondensaattorin, jonka kapasitanssi on $0{,}47\\,\\text{F}$, jännitteeseen $4{,}5\\,\\text{V}$. Valmistajan mukaan kondensaattorin suurin sallittu jännite on $5{,}5\\,\\text{V}$. Kun pyörä pysähtyy, punainen LED saa energiansa kondensaattorista. Seisontavalossa on ohjauselektroniikka, joka pitää valon kondensaattorista ottaman tehon vakiona $15\\,\\text{mW}$:ssa, kunnes kondensaattorin jännite on laskenut $2{,}0\\,\\text{V}$:iin. Sen jälkeen valo sammuu.",
@@ -691,7 +733,8 @@
       },
       {
        "key": "calculation",
-       "points": 1
+       "points": 1,
+       "detail": "$Q \\approx 2{,}1\\,\\text{C}$ ja $W \\approx 4{,}8\\,\\text{J}$."
       },
       {
        "key": "units_precision",
@@ -721,12 +764,17 @@
      ],
      "criteria": [
       {
-       "text": "Ottaa huomioon, että valo käyttää vain jännitteiden $4{,}5\\,\\text{V}$ ja $2{,}0\\,\\text{V}$ välisen energian, koska kondensaattoriin jää sammumishetkellä energiaa $\\tfrac{1}{2}CU_2^2$.",
+       "text": "Kirjoitin, että valo sammuu $2{,}0\\,\\text{V}$:ssa, joten kondensaattoriin jää energiaa $\\tfrac{1}{2}CU_2^2$.",
        "tag": "transfer",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Laskee käytettävissä olevan energian, noin $3{,}8\\,\\text{J}$, ja ajan $t = \\tfrac{W}{P}$.",
+       "text": "Vähensin energiat toisistaan enkä laskenut energiaa jännite-erosta $4{,}5\\,\\text{V} - 2{,}0\\,\\text{V}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "text": "Laskin paloajan $t = \\tfrac{W}{P}$ käytettävissä olevasta energiasta, noin $3{,}8\\,\\text{J}$.",
        "tag": "math",
        "points": 1
       },
@@ -768,9 +816,14 @@
        "detail": "Alussa $I \\approx 3{,}3\\,\\text{mA}$ ja lopussa $I \\approx 7{,}5\\,\\text{mA}$."
       },
       {
-       "text": "Selittää, että suurempi virta vie kondensaattorista enemmän varausta sekunnissa ja jännite $U = \\tfrac{Q}{C}$ pienenee varauksen mukana, joten jännite laskee lopussa yli kaksi kertaa niin nopeasti kuin alussa.",
+       "text": "Kirjoitin, että suurempi virta vie enemmän varausta sekunnissa ja jännite $U = \\tfrac{Q}{C}$ pienenee varauksen mukana.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Vertasin lopun ja alun virtaa ja kirjoitin, että jännite laskee lopussa yli kaksi kertaa niin nopeasti kuin alussa.",
+       "tag": "concept",
+       "points": 1
       }
      ]
     },
@@ -795,12 +848,19 @@
      ],
      "criteria": [
       {
-       "key": "calculation",
-       "points": 2,
-       "detail": "Vaihtoehto 1: käytettävissä noin $6{,}2\\,\\text{J}$, paloaika noin $410\\,\\text{s}$; vaihtoehto 2: noin $8{,}1\\,\\text{J}$, paloaika noin $540\\,\\text{s}$."
+       "text": "Laskin vaihtoehdon 1 paloajan, noin $410\\,\\text{s}$.",
+       "tag": "math",
+       "points": 1,
+       "detail": "Käytettävissä noin $6{,}2\\,\\text{J}$."
       },
       {
-       "text": "Perustelee tulokset: energia on verrannollinen kapasitanssiin ja jännitteen neliöön, ja kumpikin vaihtoehto käyttää energian $2{,}0\\,\\text{V}$:iin asti.",
+       "text": "Laskin vaihtoehdon 2 paloajan, noin $540\\,\\text{s}$.",
+       "tag": "math",
+       "points": 1,
+       "detail": "Käytettävissä noin $8{,}1\\,\\text{J}$."
+      },
+      {
+       "text": "Kirjoitin, että energia on verrannollinen kapasitanssiin ja jännitteen neliöön ja että kummassakin vaihtoehdossa sitä käytetään $2{,}0\\,\\text{V}$:iin asti.",
        "tag": "math",
        "points": 1
       },
@@ -827,6 +887,7 @@
   {
    "id": "fy6-k6",
    "title": "Coulombin laki vaa'alla",
+   "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on laadittu esimerkiksi tällaisesta mittauksesta, eivätkä ne ole oikean mittauksen tuloksia.",
    "figure": "fy6-koe/fy6-k6-setup",
@@ -844,9 +905,14 @@
      },
      "criteria": [
       {
-       "text": "Selittää, että samanmerkkiset varaukset hylkivät toisiaan, joten alempaan palloon kohdistuu sähköinen voima alaspäin ja vaaka tukee painon lisäksi tätä voimaa.",
+       "text": "Kirjoitin, että samanmerkkiset varaukset hylkivät toisiaan, joten alempaan palloon kohdistuu sähköinen voima alaspäin.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että vaaka tukee painon lisäksi tätä sähköistä voimaa.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "units_precision",
@@ -862,7 +928,7 @@
      "text": "Tutki sopivan kuvaajan avulla, miten sähköinen voima riippuu pallojen etäisyydestä.",
      "criteria": [
       {
-       "text": "Valitsee muuttujat, joilla riippuvuus on suora: voima $F$ suureen $\\tfrac{1}{r^2}$ funktiona. Myös muu perusteltu suoraksi oikaiseva valinta hyväksytään.",
+       "text": "Valitsin muuttujat, joilla riippuvuus näkyy suorana, esimerkiksi voiman $F$ suureen $\\tfrac{1}{r^2}$ funktiona.",
        "tag": "transfer",
        "points": 1
       },
@@ -877,7 +943,7 @@
       {
        "key": "graph_fit",
        "points": 1,
-       "detail": "Origon kautta kulkeva suora sopii pisteisiin $r \\ge 5\\,\\text{cm}$; kaksi lyhimmän etäisyyden pistettä jäävät suoran alapuolelle. Opiskelijan oma perusteltu sovitus hyväksytään."
+       "detail": "Origon kautta kulkeva suora sopii pisteisiin $r \\ge 5\\,\\text{cm}$; kaksi lyhimmän etäisyyden pistettä jäävät suoran alapuolelle. Myös opiskelijan oma sovitus, jonka syy on kirjoitettu, hyväksytään."
       },
       {
        "key": "conclusion",
@@ -909,7 +975,8 @@
       },
       {
        "key": "calculation",
-       "points": 1
+       "points": 1,
+       "detail": "$q \\approx 2{,}5 \\cdot 10^{-8}\\,\\text{C}$."
       },
       {
        "key": "units_precision",
@@ -925,7 +992,7 @@
      "text": "Arvioi, kuinka paljon etäisyyden mittauksen epävarmuus $\\pm 1\\,\\text{mm}$ ja vaa'an resoluutio vaikuttavat voimaan lyhimmällä ja pisimmällä etäisyydellä. Mitkä mittaukset ovat luotettavimpia?",
      "criteria": [
       {
-       "text": "Perustelee, että $F \\propto \\tfrac{1}{r^2}$, joten etäisyyden suhteellinen epävarmuus kaksinkertaistuu voimassa.",
+       "text": "Kirjoitin, että $F \\propto \\tfrac{1}{r^2}$, joten etäisyyden suhteellinen epävarmuus kaksinkertaistuu voimassa.",
        "tag": "math",
        "points": 1
       },
@@ -935,14 +1002,14 @@
        "detail": "Etäisyyden vaikutus voimaan on $3{,}0\\,\\text{cm}$:ssä noin $7\\,\\%$ ja $12\\,\\text{cm}$:ssä noin $2\\,\\%$."
       },
       {
-       "text": "Vaa'an resoluutio $0{,}001\\,\\text{g}$ on $3{,}0\\,\\text{cm}$:ssä alle $0{,}2\\,\\%$ mutta $12\\,\\text{cm}$:ssä noin $2\\,\\%$ lukemasta.",
+       "text": "Laskin vaa'an resoluution osuuden lukemasta lyhimmällä ja pisimmällä etäisyydellä (alle $0{,}2\\,\\%$ ja noin $2\\,\\%$).",
        "tag": "experiment",
        "points": 1
       },
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Etäisyydet noin $5\\text{–}12\\,\\text{cm}$ ovat luotettavimpia, kokonaisepävarmuus noin $4\\,\\%$; lyhimmillä etäisyyksillä etäisyyden epävarmuus kasvattaa suhteellista epävarmuutta. Myös perusteltu rajaus $6\\text{–}10\\,\\text{cm}$ hyväksytään."
+       "detail": "Etäisyydet noin $5\\text{–}12\\,\\text{cm}$ ovat luotettavimpia, kokonaisepävarmuus noin $4\\,\\%$; lyhimmillä etäisyyksillä etäisyyden epävarmuus kasvattaa suhteellista epävarmuutta. Myös rajaus $6\\text{–}10\\,\\text{cm}$ hyväksytään, kun sen syy on kirjoitettu."
       }
      ]
     },
@@ -953,14 +1020,19 @@
      "text": "Vertaa lyhimmällä etäisyydellä mitattua voimaa b-kohdan suoran ennusteeseen. Laske ero prosentteina, ja arvioi, voiko se johtua mittausepävarmuudesta. Jos ero on merkittävä, selitä se fysikaalisesti. Arvioi, millä ehdolla Coulombin lakia voi käyttää tämän kokeen palloihin.",
      "criteria": [
       {
-       "text": "Laskee eron, noin $12\\,\\%$ tai oman sovituksen mukaisen arvon, ja toteaa sen suuremmaksi kuin etäisyyden epävarmuuden vaikutus, noin $7\\,\\%$.",
+       "text": "Laskin eron suoran ennusteeseen (noin $12\\,\\%$ tai oman sovitukseni arvo) ja kirjoitin, että se on suurempi kuin etäisyyden epävarmuuden vaikutus, noin $7\\,\\%$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Selittää, että pallot ovat johteita: samanmerkkiset varaukset hylkivät toisiaan pallojen kauimmaisille puolille, joten varausten etäisyys on suurempi kuin $r$ ja voima pienempi.",
+       "text": "Kirjoitin, että pallot ovat johteita, joten samanmerkkiset varaukset hylkivät toisiaan pallojen kauimmaisille puolille.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että siksi varausten etäisyys on suurempi kuin $r$ ja voima pienempi.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "assumptions",
@@ -986,6 +1058,7 @@
   {
    "id": "fy6-k7",
    "title": "Kotiakusto",
+   "rasti": true,
    "source": "example",
    "source_note": "Kennojen arvot ovat tyypillisiä litiumrautafosfaattikennoille; talon kulutus ja kaapelin resistanssi on laadittu esimerkiksi.",
    "text": "Omakotitalossa on aurinkopaneelit ja kotiakusto, johon päivällä tuotettu sähköenergia varastoidaan iltaa varten. Akustossa on $16$ litiumrautafosfaattikennoa sarjassa. Kunkin kennon nimellisjännite on $3{,}20\\,\\text{V}$, kapasiteetti $200\\,\\text{Ah}$ ja sisäinen resistanssi $0{,}50\\,\\text{m}\\Omega$. Akusto on kytketty vaihtosuuntaajaan kaapelilla, jonka johtimien ja liitosten yhteinen resistanssi on $4{,}0\\,\\text{m}\\Omega$, ja kaapeli on suojattu $125\\,\\text{A}$:n sulakkeella. Vaihtosuuntaaja muuttaa akuston tasajännitteen kodin $230\\,\\text{V}$:n verkkojännitteeksi, ja sen hyötysuhde on $95\\,\\%$.",
@@ -1011,7 +1084,7 @@
      ],
      "criteria": [
       {
-       "text": "Perustelee, että sarjaan kytkettyjen kennojen jännitteet summautuvat, mutta akuston kapasiteetti on yhden kennon kapasiteetti $200\\,\\text{Ah}$.",
+       "text": "Laskin akuston jännitteen kennojen jännitteiden summana ja käytin kapasiteettina yhden kennon kapasiteettia $200\\,\\text{Ah}$.",
        "tag": "concept",
        "points": 1
       },
@@ -1039,17 +1112,17 @@
      },
      "criteria": [
       {
-       "text": "Laskee talon käyttämän energian $1{,}2\\,\\text{kW} \\cdot 6{,}0\\,\\text{h} = 7{,}2\\,\\text{kWh}$.",
+       "text": "Laskin talon käyttämän energian $1{,}2\\,\\text{kW} \\cdot 6{,}0\\,\\text{h} = 7{,}2\\,\\text{kWh}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Ottaa huomioon vaihtosuuntaajan hyötysuhteen: akustosta tarvitaan $\\tfrac{7{,}2\\,\\text{kWh}}{0{,}95} \\approx 7{,}6\\,\\text{kWh}$.",
+       "text": "Otin huomioon vaihtosuuntaajan hyötysuhteen ja laskin, että akustosta tarvitaan noin $7{,}6\\,\\text{kWh}$.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "text": "Laskee käytettävissä olevan energian $0{,}90 \\cdot 10{,}24\\,\\text{kWh} \\approx 9{,}2\\,\\text{kWh}$.",
+       "text": "Laskin käytettävissä olevan energian $0{,}90 \\cdot 10{,}24\\,\\text{kWh} \\approx 9{,}2\\,\\text{kWh}$.",
        "tag": "math",
        "points": 1
       },
@@ -1086,7 +1159,7 @@
        "detail": "$I = \\tfrac{P}{U}$ ja lämpöteho $P_\\text{h} = RI^2$."
       },
       {
-       "text": "Laskee akuston sisäisen resistanssin $16 \\cdot 0{,}50\\,\\text{m}\\Omega = 8{,}0\\,\\text{m}\\Omega$, joka on sarjassa kaapelin kanssa.",
+       "text": "Laskin akuston sisäisen resistanssin $8{,}0\\,\\text{m}\\Omega$ ja otin sen sarjaan kaapelin resistanssin kanssa.",
        "tag": "concept",
        "points": 1
       },
@@ -1124,12 +1197,12 @@
        "detail": "$I_\\text{k} \\approx 6\\,\\text{kA}$."
       },
       {
-       "text": "Oikosulkuvirta kuumentaa jakoavaimen ja navat hetkessä: valokaaren, palovammojen, sulan metallin roiskeiden ja tulipalon vaara. Siksi sulake on aivan akuston navan vieressä ja akuston lähellä käytetään eristettyjä työkaluja.",
+       "text": "Kirjoitin, että oikosulkuvirta kuumentaa jakoavaimen ja navat ja aiheuttaa valokaaren tai tulipalon vaaran, minkä vuoksi akuston lähellä käytetään eristettyjä työkaluja.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Perustelee, että suojajänniteraja ei tarkoita, että akuston paljaisiin napoihin olisi turvallista koskea: sähköiskun riski riippuu muun muassa kosketusolosuhteista ja virtatiestä, ja suuren energiamäärän akustossa oikosulku on erityisen vaarallinen. Paljaita johtavia osia käsitellään vain asianmukaisin suojauksin ja osaamisella valmistajan ohjeiden ja sähköturvallisuusmenettelyjen mukaan.",
+       "text": "Kirjoitin, että suojajänniteraja ei tee paljaiden napojen koskettamisesta turvallista, koska sähköiskun riski riippuu myös kosketusolosuhteista ja virran reitistä.",
        "tag": "transfer",
        "points": 1
       }
@@ -1162,17 +1235,17 @@
      ],
      "criteria": [
       {
-       "text": "Laskee virran $\\tfrac{5{,}0\\,\\text{kW}}{12{,}8\\,\\text{V}} \\approx 390\\,\\text{A}$, nelinkertaisen, ja toteaa sen ylittävän sulakkeen nimellisvirran $125\\,\\text{A}$.",
+       "text": "Laskin virran $12{,}8\\,\\text{V}$:n akustossa, noin $390\\,\\text{A}$, ja kirjoitin, että se ylittää sulakkeen nimellisvirran $125\\,\\text{A}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Kaapelin lämpöteho $RI^2$ kasvaa $16$-kertaiseksi, noin $610\\,\\text{W}$:iin.",
+       "text": "Laskin, että kaapelin lämpöteho kasvaa $16$-kertaiseksi, noin $610\\,\\text{W}$:iin.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Akuston sisäinen resistanssi on $\\tfrac{4 \\cdot 0{,}50\\,\\text{m}\\Omega}{4} = 0{,}50\\,\\text{m}\\Omega$, joten akuston lämpöteho pysyy samana, noin $76\\,\\text{W}$.",
+       "text": "Laskin akuston sisäisen resistanssin $0{,}50\\,\\text{m}\\Omega$ ja kirjoitin, että akuston lämpöteho pysyy samana, noin $76\\,\\text{W}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -1182,7 +1255,7 @@
        "detail": "$51{,}2\\,\\text{V}$:n akusto on parempi: pienempi virta, pienemmät häviöt ja ohuempi kaapeli samalla teholla."
       },
       {
-       "text": "Jännitteen noustessa yli tasajännitteen suojajänniterajan $120\\,\\text{V}$ sähköiskun vaara kasvaa, joten tarvitaan parempi eristys ja kosketussuojaus.",
+       "text": "Kirjoitin, että jos jännite ylittää tasajännitteen $120\\,\\text{V}$:n suojajänniterajan, sähköiskun vaara kasvaa ja tarvitaan parempi eristys ja kosketussuojaus.",
        "tag": "concept",
        "points": 1
       }
