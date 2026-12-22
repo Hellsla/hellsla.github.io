@@ -25,7 +25,10 @@
       "figure": "fy1-5/line-read",
       "answer": 60,
       "unit": "s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 375, "feedback": "You multiplied the distance by the speed. Solve s = vt for the time."}
+      ]
     },
     {
       "id": "fy1-5-L1-04",
@@ -33,7 +36,10 @@
       "text": "An object moves uniformly from its starting point and travels $18\\,\\text{m}$ in $4.0\\,\\text{s}$. How far does it travel in $10\\,\\text{s}$?",
       "answer": 45,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 24, "feedback": "You added the extra time to the distance. Metres and seconds cannot be added: what is the speed of the object?"}
+      ]
     },
     {
       "id": "fy1-5-L1-05",
@@ -82,7 +88,10 @@
       ],
       "answer": 9.6,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "You divided the time by the speed. The area of a rectangle is the product of its sides."}
+      ]
     },
     {
       "id": "fy1-5-L1-08",
@@ -93,7 +102,10 @@
       ],
       "answer": 2.5,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.15, "feedback": "Your speed is in kilometres per minute. The question asks for metres per second."}
+      ]
     },
     {
       "id": "fy1-5-L1-09",
@@ -115,7 +127,10 @@
       "text": "A car drives at a constant speed of $54\\,\\text{km/h}$. How far does it travel in $14\\,\\text{s}$? Give the answer in metres.",
       "answer": 210,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 756, "feedback": "You multiplied km/h by seconds. Convert the speed to m/s first."}
+      ]
     },
     {
       "id": "fy1-5-L2-02",
@@ -131,7 +146,11 @@
       "text": "A hiker is at a point $1.5\\,\\text{km}$ from a cabin. The hiker walks along a straight path away from the cabin, uniformly at $1.5\\,\\text{m/s}$. How far from the cabin is the hiker after $10\\,\\text{min}$? Give the answer in kilometres.",
       "answer": 2.4,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.9, "feedback": "This is the distance walked. The hiker was already some way from the cabin at the start."},
+        {"value": 1.515, "feedback": "You multiplied a speed in m/s by a time in minutes. Check the unit of time."}
+      ]
     },
     {
       "id": "fy1-5-L2-04",
@@ -140,7 +159,10 @@
       "figure": "fy1-5/lightning",
       "answer": 1.7,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 68.6, "feedback": "You divided the speed by the time. What unit does that give?"}
+      ]
     },
     {
       "id": "fy1-5-L2-05",
@@ -200,7 +222,11 @@
       ],
       "answer": 17,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 33, "feedback": "You reasoned like the student. Is it the position or the distance travelled that triples?"},
+        {"value": 9, "feedback": "This is the distance the cart has travelled. It did not start at zero."}
+      ]
     },
     {
       "id": "fy1-5-L2-07",
@@ -212,7 +238,10 @@
       ],
       "answer": 8.0,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10, "feedback": "This is the required time in seconds. The question asks for the distance."}
+      ]
     },
     {
       "id": "fy1-5-L2-08",
@@ -308,7 +337,10 @@
       "text": "A research probe is $40.0\\,\\text{AU}$ from the Sun and moves directly away from it at a speed of $12.0\\,\\text{km/s}$. Assume the speed is constant.\n\nIn how many years is the probe, according to the model, $60.0\\,\\text{AU}$ from the Sun? Use the values $1\\,\\text{AU} = 149\\,597\\,870.7\\,\\text{km}$ and $1\\,\\text{a} = 31\\,557\\,600\\,\\text{s}$. The result is a model value.",
       "answer": 7.9,
       "unit": "a",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 23.7024, "feedback": "The probe is already on its way. How much distance does it still have to cover?"}
+      ]
     },
     {
       "id": "fy1-5-L3-02",
@@ -316,7 +348,10 @@
       "text": "Assume that Voyager 2 is at a distance of $150\\,\\text{AU}$ from the Earth. A radio signal travels in vacuum uniformly at $299\\,792\\,458\\,\\text{m/s}$.\n\nHow many hours pass from the moment a command leaves the Earth to the moment the reply of the probe reaches the Earth? The motion of the probe and its processing time for the reply are ignored. Use the value $1\\,\\text{AU} = 149\\,597\\,870.7\\,\\text{km}$. Justify why the motion can be ignored.",
       "answer": 41.6,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20.7919, "feedback": "This is the travel time one way. The reply still has to come back."}
+      ]
     },
     {
       "id": "fy1-5-L3-03",
@@ -325,7 +360,11 @@
       "figure": "fy1-5/two-friends",
       "answer": 90,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "This is the walker's head start when the cyclist leaves. The walker keeps going after that."},
+        {"value": 180, "feedback": "You multiplied the cyclist's speed by the walker's head-start time. Write both positions as functions of time and set them equal."}
+      ]
     },
     {
       "id": "fy1-5-L3-04",
@@ -375,7 +414,11 @@
             "60.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 2, "feedback": "You averaged the speeds of the two parts. The parts last different times."},
+        {"value": 1.57143, "feedback": "You divided the final position by the final time. The interval does not start at zero: you need the changes in position and time."}
+      ]
     },
     {
       "id": "fy1-5-L3-05",
@@ -414,7 +457,10 @@
             "11.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 366.667, "feedback": "You divided position by time. At time zero the bullet was not at the starting point."}
+      ]
     }
   ]
 }

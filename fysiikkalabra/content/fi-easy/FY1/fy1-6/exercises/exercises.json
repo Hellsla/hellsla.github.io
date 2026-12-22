@@ -7,7 +7,10 @@
       "text": "Pallo päästetään putoamaan levosta, ja ilmanvastus jätetään huomiotta. Mikä on pallon nopeus, kun pudotuksen alusta on kulunut $3{,}0\\,\\text{s}$?",
       "answer": 29.43,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.27, "feedback": "Jaoit kiihtyvyyden ajalla. Miten nopeus muuttuu ajan kuluessa?"}
+      ]
     },
     {
       "id": "fy1-6-L1-02",
@@ -16,7 +19,10 @@
       "figure": "fy1-6/apple",
       "answer": 7.848,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.1392, "feedback": "Tämä on korkeus. Kysytään nopeutta."}
+      ]
     },
     {
       "id": "fy1-6-L1-03",
@@ -24,7 +30,11 @@
       "text": "Kuun pinnalla putoamiskiihtyvyys on $1{,}62\\,\\text{m/s}^2$. Astronautti pudottaa kiven. Kivi putoaa levosta $4{,}0\\,\\text{s}$. Mikä on kiven nopeus tämän ajan kuluttua?",
       "answer": 6.48,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 39.24, "feedback": "Käytit Maan kiihtyvyyttä. Missä kivi putoaa?"},
+        {"value": 12.96, "feedback": "Tämä on pudottu matka. Kysytään nopeutta."}
+      ]
     },
     {
       "id": "fy1-6-L1-04",
@@ -40,7 +50,11 @@
       "text": "Marsissa putoamiskiihtyvyys on $3{,}71\\,\\text{m/s}^2$. Kappale putoaa Marsissa levosta $6{,}0\\,\\text{s}$, ja ilmanvastus jätetään huomiotta. Mikä on kappaleen nopeus?",
       "answer": 22.26,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 58.86, "feedback": "Käytit Maan kiihtyvyyttä. Tehtävä on Marsissa."},
+        {"value": 66.78, "feedback": "Tämä on pudottu matka. Kysytään nopeutta."}
+      ]
     },
     {
       "id": "fy1-6-L1-06",
@@ -116,7 +130,10 @@
       ],
       "answer": 35.316,
       "unit": "km/h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.725, "feedback": "Muunsit väärään suuntaan. Onko km/h-luku suurempi vai pienempi?"}
+      ]
     },
     {
       "id": "fy1-6-L1-09",
@@ -170,7 +187,11 @@
       "text": "Pallo päästetään putoamaan levosta, ja se osuu maahan nopeudella $12{,}0\\,\\text{m/s}$. Ilmanvastus jätetään huomiotta. Kuinka kauan pallo putosi?",
       "answer": 1.223242,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 117.72, "feedback": "Kerroit nopeuden ja kiihtyvyyden. Ratkaise aika kaavasta v = gt."},
+        {"value": 0.8175, "feedback": "Jaoit väärin päin. Tarkista yksikkö."}
+      ]
     },
     {
       "id": "fy1-6-L2-02",
@@ -179,7 +200,11 @@
       "figure": "fy1-6/two-planets",
       "answer": 2.5,
       "unit": "s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 5, "feedback": "Planeetoilla on eri kiihtyvyys. Lue A:n nopeus. Etsi sama nopeus B:n suoralta."},
+        {"value": 10, "feedback": "Suhde on väärin päin. Kummalla planeetalla nopeus kasvaa nopeammin?"}
+      ]
     },
     {
       "id": "fy1-6-L2-03",
@@ -187,7 +212,10 @@
       "text": "Putoavan kappaleen nopeus on jollakin hetkellä $12{,}0\\,\\text{m/s}$, eikä ilmanvastusta ole. Kuinka suuri nopeus on $1{,}50\\,\\text{s}$ myöhemmin?",
       "answer": 26.715,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 14.715, "feedback": "Tämä on nopeuden muutos. Kappale liikkui jo ennestään."}
+      ]
     },
     {
       "id": "fy1-6-L2-04",
@@ -320,7 +348,10 @@
             "0.575"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 7.83392, "feedback": "Älä jaa yhden portin nopeutta ajalla. Käytä porttien erotuksia."}
+      ]
     },
     {
       "id": "fy1-6-L2-08",
@@ -389,7 +420,10 @@
       "text": "Tuntemattomalla planeetalla ei ole ilmakehää. Siellä levosta pudotetun kiven nopeus on $4{,}0\\,\\text{s}$:n kuluttua $14{,}8\\,\\text{m/s}$. Kuinka monen sekunnin kuluttua pudotuksen alusta kiven nopeus on $30{,}0\\,\\text{m/s}$?",
       "answer": 8.108108,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.0581, "feedback": "Käytit Maan kiihtyvyyttä. Laske tämän planeetan kiihtyvyys."}
+      ]
     },
     {
       "id": "fy1-6-L3-03",
@@ -397,7 +431,10 @@
       "text": "Pallo pudotetaan ilmassa levosta. Sen nopeudeksi mitataan $3{,}00\\,\\text{s}$:n kuluttua $25{,}0\\,\\text{m/s}$. Vapaassa pudotuksessa ilman ilmanvastusta pallon nopeus olisi suurempi. Kuinka monta $\\text{m/s}$ pienempi mitattu nopeus on?",
       "answer": 4.43,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 29.43, "feedback": "Tämä on nopeus ilman ilmanvastusta. Kysytään eroa."}
+      ]
     },
     {
       "id": "fy1-6-L3-04",
@@ -455,7 +492,11 @@
             "1.50"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 37.9135, "feedback": "Tämä on paperin osuus mallista. Kysytään, kuinka paljon pienempi nopeus on."},
+        {"value": 163.758, "feedback": "Vertasit väärään lukuun. Mihin arvoon ”pienempi kuin” vertaa?"}
+      ]
     },
     {
       "id": "fy1-6-L3-05",
@@ -489,7 +530,10 @@
             "24.5"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 0.5, "feedback": "Tämä on putoamisaika ensimmäisessä mittauksessa. Vertaa sitä kellon aikaan."}
+      ]
     }
   ]
 }
