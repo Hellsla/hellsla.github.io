@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a6c212f5c4f51999
+CONTENT-HASH: 84ee58a87984093f
 
 ## Blocking
 
 ## Polish
-- lesson.md:5 — the aria-label says the stone's velocity arrow grows equally each time, but in the picture the arrows measure about 42, 52, 74 and 110 px (steps 10, 22, 36) instead of 1 : 2 : 3 : 4 — correct the arrows, or drop the claim from the label. Not blocking: the label says the scale is not exact, and the 1 : 3 : 5 : 7 gaps are right.
-- inquiry.json:323 — the data task fits s = At² + Bt + C, while the theory now fits x = At² + Bt + C — say once that the fall distance s is here the position measured from the start of the scale.
+- lesson.md:5 — (carried over from the previous report, picture not remeasured now) the aria-label says the velocity arrow grows equally each time, but the drawn arrows do not grow in equal steps — correct the arrows or drop the claim.
+- inquiry.json:326 — (still open) the data task fits s = At² + Bt + C, while the theory fits x = At² + Bt + C — say once that the fall distance s is here the position measured from the start of the scale.
 
 ## Checked
-- New derivation in the worked example: A = ½a, B = v₀, C = −Δx gives (−v₀ ± √(v₀² + 2aΔx))/a; with a > 0 and Δx > 0 the minus root is negative (−25,4 s), so choosing plus is justified.
-- Polynomial now in x: matches x = x₀ + v₀t + ½at², a = 2A, B = v₀, C = x₀.
-- Example recomputed: 9,44 s and 8,72 m/s.
-- Free-fall fit recomputed: A = 4,884, B = 0,126, C = 0,0013, g = 9,77 m/s².
-- Experiments: 1 : 3 : 5 m; v = 2, 0, −2 m/s and x = 9 m at the turn; tangent ends (1,8 s; 1,8 m) and (4,2 s; 16,2 m) match the simulation's ±1,2 s tangent.
-- Transfer 1,875 m/s², scooter 32 m, error task 24 m, stone 4,9 m and 14,7 m.
-- Free-fall claims state that air resistance is small; one correct option in each choice, feedback right.
-- Strobe picture measured: gaps 1 : 3 : 5 and 5 : 3 : 1, velocity arrows 1 : 2 : 3, constant acceleration arrow also at v = 0.
-- Simulation code implements v = v₀ + at, x = v₀t + ½at²; v₀ and a are locked in every experiment.
-- No screenshots were in the packet; the simulation was judged from its code.
+- Delta: only the row break in the display formula changed; every term, sign and factor is the same as in the approved version.
+- Two-row formula: both rows are equal for either sign, and both satisfy ½at² + v₀t − Δx = 0 (1000 random positive a, v₀, Δx, own script).
+- Minus root is negative whenever a > 0 and Δx > 0, as in this example, so choosing plus is right.
+- Example recomputed (4.0 m/s, 0.50 m/s², 60 m): roots 9.44 s and −25.4 s, end velocity 8.72 m/s; the substitution, result and rejected root agree.
+- Judged from the source; the packet had no screenshots, and the layout is not judged here.

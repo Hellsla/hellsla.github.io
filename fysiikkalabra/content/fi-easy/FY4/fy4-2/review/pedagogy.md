@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 289b25ab29fcb67f
+CONTENT-HASH: 9de0b806cc2d4c9e
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:175 — the formula step now reuses A, B, C, which the fit section below also uses with other contents (A = a/2 is the same, C differs) — add 'Tässä' before 'kertoimet ovat' if edited again.
+- content/fi-easy/FY4/fy4-2/lesson.md:175 — A, B, C are also used in the fit section with other contents — write 'Tässä kertoimet ovat' if edited again.
 
 ## Checked
-- - Judged the diff 5df19228de..HEAD and what it touches (caller's brief); unchanged content rests on the previous PASS; no captures opened.
-- The quadratic formula is now staged: coefficients, substitution, choice of sign. The former jump is gone.
-- Fit polynomial now uses x, matching the lesson's position symbol.
+- Delta only: the quadratic-formula display is split over two aligned rows; same expressions, no step added or lost.
+- The break falls at the second equals sign, which suits a narrow phone screen; the sign choice that follows still reads on from it.
+- No captures opened; unchanged content rests on the previous PASS.

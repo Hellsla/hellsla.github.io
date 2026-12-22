@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a6c212f5c4f51999
+CONTENT-HASH: 84ee58a87984093f
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY4/fy4-2/inquiry.json:326 — the fall-data task fits s = At^2+Bt+C, while the lesson's theory now writes x = At^2+Bt+C — use one symbol, or say that s is the fall distance here.
+- content/fi/FY4/fy4-2/inquiry.json:326 — the fall-data task fits s = At^2+Bt+C, while the theory writes x = At^2+Bt+C — use one symbol, or say that s is the fall distance here.
 
 ## Checked
-- Read lesson.md, inquiry and exit ticket in the packet: three predictions/experiments, data fit, transfer and checks fit the slot.
-- The quadratic formula step is now followable (coefficients named, sign choice justified).
-- "Laske ... tangentin kulmakerroin" states the action.
-- The packet lists no captures; figures (unchanged since 5df19228de) were not re-inspected.
+- Delta only: the quadratic-formula display is split over two aligned rows; same expressions, no step added or lost.
+- The break falls at the second equals sign, which suits a narrow phone screen; the sign choice that follows still reads on from it.
+- No captures opened; unchanged content rests on the previous PASS.
