@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d5df255b56b60d30
+CONTENT-HASH: b5b43e2291d5ebc4
 
 ## Blocking
 - none
 
 ## Polish
-- The graph and both speeds never change, so after a few tasks the reading is remembered and only multiplication or one equation remains; consider a few graphs with other slopes.
+- "Missä kärry A on" would read more precisely as "Missä kohdassa (paikassa) kärry A on".
+- Each graph's cart A and B speeds stay fixed; three graphs reduce memorising but a few more would help further.
 
 ## Checked
-Skill: velocity from the slope, then use it. Graph is legible, matches the texts and alt, and does not show the asked point. Feedback (grid square, end point, start position, sign) is specific without the answer. Steps clear; fi-easy explains kulmakerroin and origo; en natural. Read the template JSON, fi/fi-easy/en texts and sampled rows; no rendered-page captures.
+Skill: velocity from the slope, then position or time. The two new graphs are legible, lines end on grid points, and match the texts and alts in three languages; no asked point is shown. Start position now varies, so x0 cannot be ignored; feedback (start position, position/time, end point, sign, grid square) is specific. Steps clear; template, three graphs, sampled rows read; no rendered-page captures.

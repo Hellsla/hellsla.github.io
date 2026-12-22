@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ee5b7db1dbb58d18
+CONTENT-HASH: 7c228aac7c37402a
 
 ## Blocking
 - none
 
 ## Polish
-- 'se kulkee' / 'does it travel' for the cyclist: 'hän' or name the mover.
-- 'Kelkka lähtee levosta mäestä' is awkward: 'mäen päältä'.
+- The title says distance but the new "aika" variant asks the time (e.g. "Kiihtyvän liikkeen matka ja aika").
+- aika "Periaate" says "tästä yhtälöstä" before any equation is shown.
+- 'se kulkee' / 'does it travel' for the cyclist: name the mover. 'Kelkka lähtee levosta mäestä' is awkward: 'mäen päältä'.
 
 ## Checked
-Picture keeps v0, v, t and unlabelled areas; no formula terms in picture or kuva_alt (three languages). Delta: new picture, text and range diff. No rendered-page captures.
+aika: rearranging s = at²/2 fits the skill; feedback (square root, factor 2) is specific and values are plausible. alkunopeus picture shows rectangle and triangle without formulas; alt gives no answer. levosta and aika have none. Three languages, template, sampled rows, picture read; no rendered-page captures.

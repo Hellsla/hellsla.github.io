@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ee5b7db1dbb58d18
+CONTENT-HASH: 7c228aac7c37402a
 
 ## Blocking
 
@@ -7,15 +7,14 @@ None.
 
 ## Polish
 
-- Context `kelkka`: up to 3.00 m/s² for 8.00 s gives 86 km/h, and 49 of 100 rows end above 45 km/h. Acc 1.00–2.50 and t 3.00–6.00 would keep it at 54 km/h or below.
+- Context `kelkka` is fast in the extreme rows: 86 km/h in `levosta` and 79 km/h in the new `aika`. Smaller upper limits for the acceleration and the distance would be more typical.
 - Context `raitiovaunu`: the top final speed, 84 km/h, is high for a city tram.
 
 ## Checked
 
-- Delta, earlier Blocking 1 fixed: `pyora` is now acc 0.500–0.800, t 3.00–8.00 and from rest acc 0.500–1.00, t 5.00–10.0. The highest final speeds in the new table are 45 and 36 km/h. All 600 rows recomputed again.
-- Every hand-computed test (8) recomputed from my own formulas with exact fractions: all match.
-- All 600 rows recomputed the same way: answer, sn and every error value agree. No error value lies within the 2 % answer tolerance (closest 7.1 %).
-- Car final speeds are at most 130 km/h, which is possible.
-- Formula s = v₀t + ½at² and its area reading are right. "Half of the distance at the final speed" is right for a start from rest.
-- Each feedback names the error that gives its value. fi, en and fi-easy agree.
-- The picture and its alt text changed during the review; I judged the new version. Rectangle and triangle under a straight line from v₀ to v, consistent with the solution. The variant from rest has no picture, which is right.
+- Delta: new variant `aika`, t = √(2s/a) from rest. The formula, its condition (from rest, uniform acceleration) and the triangle reading are right in fi, en and fi-easy.
+- Every hand-computed test (12, four of them new) recomputed from my own formulas: all match.
+- All 900 rows recomputed the same way: answer, sn and every error value agree. No error value lies within the 2 % answer tolerance (closest 7.1 %; in `aika` 29 %), and with the page's 2 % rule each error value gets its own feedback in every row.
+- Final speeds in `aika`: car at most 125 km/h, cyclist 39 km/h; times 2.6–15 s. All possible.
+- `ka-juuri` and `ka-kaksi` name the errors that give their values.
+- Picture of `alkunopeus`: rectangle and triangle under a straight line from v₀ to v, consistent with the solution. The variants from rest have no picture, which is right.

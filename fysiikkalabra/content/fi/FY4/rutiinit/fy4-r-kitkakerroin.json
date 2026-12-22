@@ -21,7 +21,7 @@
   }
  },
  "virheet": {
-  "kk-massa": "Jaoit voiman massalla. Kitkakerroin on kitkavoiman ja tukivoiman suhde. Vaakasuoralla lattialla tukivoima on paino $mg$, joka on newtoneina.",
+  "kk-massa": "Jaoit voiman massalla. Kitkakerroin on kitkavoiman ja tukivoiman suhde. Vaakasuoralla pinnalla tukivoima on yhtä suuri kuin paino $mg$, joka on newtoneina.",
   "kk-nurin": "Jaoit tukivoiman kitkavoimalla. Kitkakerroin on kitkavoima jaettuna tukivoimalla."
  }
 }

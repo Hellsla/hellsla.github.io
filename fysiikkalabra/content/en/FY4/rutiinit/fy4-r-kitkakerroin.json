@@ -21,7 +21,7 @@
   }
  },
  "virheet": {
-  "kk-massa": "You divided the force by the mass. The coefficient of friction is the ratio of the friction force to the normal force. On a horizontal floor the normal force is the weight $mg$, which is in newtons.",
+  "kk-massa": "You divided the force by the mass. The coefficient of friction is the ratio of the friction force to the normal force. On a horizontal surface the normal force is as large as the weight $mg$, which is in newtons.",
   "kk-nurin": "You divided the normal force by the friction force. The coefficient of friction is the friction force divided by the normal force."
  }
 }

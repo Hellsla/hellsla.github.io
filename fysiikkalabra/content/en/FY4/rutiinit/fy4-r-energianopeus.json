@@ -39,6 +39,7 @@
  },
  "virheet": {
   "en-summa": "You added the speeds directly. It is the energies that add, and in them the speeds are squared: $v=\\sqrt{v_0^2+2gh}$.",
+  "en-ei-v0": "You left out the initial speed. The object already has kinetic energy when it starts: $v=\\sqrt{v_0^2+2gh}$.",
   "en-ei-juurta": "You forgot the square root. The equation gives $v^2$, and the speed is its square root.",
   "el-kaksi": "The factor 2 is missing. In $mgh=\\dfrac12mv^2$ the one half moves to the other side as a factor of 2.",
   "el-ei-juurta": "You forgot the square root. The equation gives $v^2$, and the speed is its square root."

@@ -39,6 +39,7 @@
  },
  "virheet": {
   "en-summa": "Laskit nopeudet suoraan yhteen. Energiat lasketaan yhteen, ja nopeudet ovat niissä toisessa potenssissa: $v=\\sqrt{v_0^2+2gh}$.",
+  "en-ei-v0": "Jätit alkunopeuden pois. Kappaleella on liike-energiaa jo alussa: $v=\\sqrt{v_0^2+2gh}$.",
   "en-ei-juurta": "Unohdit neliöjuuren. Yhtälöstä saadaan $v^2$. Nopeus on sen neliöjuuri.",
   "el-kaksi": "Kerroin 2 puuttuu. Yhtälössä $mgh=\\dfrac12mv^2$ puolikas siirtyy toiselle puolelle kertoimeksi 2.",
   "el-ei-juurta": "Unohdit neliöjuuren. Yhtälöstä saadaan $v^2$. Nopeus on sen neliöjuuri."
