@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "nimi": "Nopeus (t, x)-kuvaajasta",
+ "variantit": {
+  "paikka": {
+   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Se näyttää paikan $x$ eri hetkillä $t$. Kärry A jatkaa samalla nopeudella myös kuvan jälkeen.",
+   "kysymys": "Missä kärry A on hetkellä $t={{t}}\\,\\text{s}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: kuvaaja ja hetki $t={{t}}\\,\\text{s}$. Kysytty: kärryn A paikka $x$ tällä hetkellä.",
+    "**Periaate.** Kärryn A kuvaaja on suora, joten kärry liikkuu tasaisesti eli nopeus pysyy samana. Suoran kulmakerroin (jyrkkyys) on nopeus. Kärry lähtee origosta eli paikasta 0 m.",
+    "**Kaava.** $v=\\dfrac{\\Delta x}{\\Delta t}$ ja $x=vt$.",
+    "**Muunnokset.** Ei tarvita. Lue kuvaajalta pisteet $(0\\,\\text{s};\\,0\\,\\text{m})$ ja $(10\\,\\text{s};\\,60\\,\\text{m})$. Siksi $v=\\dfrac{60\\,\\text{m}}{10\\,\\text{s}}=6{,}0\\,\\text{m/s}$.",
+    "**Laskeminen.** $x=vt=6{,}0\\,\\text{m/s}\\cdot {{t}}\\,\\text{s}$",
+    "**Vastaus.** $x={{a}}\\,\\text{m}$. Kuvaajan lukemat ovat tässä tarkkoja, joten vastauksessa on yhtä monta merkitsevää numeroa (tarkkuutta kertovaa numeroa) kuin hetkessä, {{sn}}.",
+    "**Onko järkevä?** Kärry on hetkellä $10\\,\\text{s}$ paikassa $60\\,\\text{m}$. Myöhemmin se on kauempana origosta. Siksi tulos on suurempi."
+   ],
+   "kuva_alt": "(t, x)-kuvaaja, jossa on kaksi suoraa viivaa. Kärry A on hetkellä 0 s paikassa 0 m ja hetkellä 10 s paikassa 60 m. Kärry B on hetkellä 0 s paikassa 40 m ja hetkellä 10 s paikassa 20 m."
+  },
+  "hetki": {
+   "tilanne": "Kuvassa on kahden kärryn $(t, x)$-kuvaaja. Se näyttää paikan $x$ eri hetkillä $t$. Kärry B jatkaa samalla nopeudella myös kuvan jälkeen.",
+   "kysymys": "Millä hetkellä kärry B on paikassa $x={{x}}\\,\\text{m}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: kuvaaja ja paikka $x={{x}}\\,\\text{m}$. Kysytty: hetki $t$, jolloin kärry B on tässä paikassa.",
+    "**Periaate.** Kärryn B kuvaaja on suora, joten kärry liikkuu tasaisesti eli nopeus pysyy samana. Se lähtee paikasta $x_0$ ja kulkee kohti origoa, joten paikka pienenee.",
+    "**Kaava.** $x=x_0-vt$. Ratkaise aika: $t=\\dfrac{x_0-x}{v}$.",
+    "**Muunnokset.** Ei tarvita. Lue kuvaajalta $x_0=40\\,\\text{m}$ ja piste $(10\\,\\text{s};\\,20\\,\\text{m})$. B:n nopeuden suuruus on $v=\\dfrac{40\\,\\text{m}-20\\,\\text{m}}{10\\,\\text{s}}=2{,}0\\,\\text{m/s}$.",
+    "**Laskeminen.** $t=\\dfrac{40\\,\\text{m}-{{x}}\\,\\text{m}}{2{,}0\\,\\text{m/s}}$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Kuvaajan lukemat ovat tässä tarkkoja, joten vastauksessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa) kuten annetussa paikassa.",
+    "**Onko järkevä?** Kärry on hetkellä $10\\,\\text{s}$ paikassa $20\\,\\text{m}$. Kysytty paikka on lähempänä origoa. Siksi hetki on myöhäisempi kuin $10\\,\\text{s}$."
+   ],
+   "kuva_alt": "(t, x)-kuvaaja, jossa on kaksi suoraa viivaa. Kärry A on hetkellä 0 s paikassa 0 m ja hetkellä 10 s paikassa 60 m. Kärry B on hetkellä 0 s paikassa 40 m ja hetkellä 10 s paikassa 20 m."
+  }
+ },
+ "virheet": {
+  "kv-ruutu": "Luit nopeudeksi yhden ruudun korkeuden. Nopeus on suoran kulmakerroin $v=\\Delta x/\\Delta t$. Lue kaksi pistettä ja jaa paikan muutos ajan muutoksella.",
+  "kv-loppupiste": "Tämä on kärryn paikka kuvan viimeisellä hetkellä. Kärry jatkaa samalla tavalla, joten jatka suoraa kysyttyyn hetkeen.",
+  "kv-alkupaikka": "Jaoit paikan nopeudella. Se toimii vain, kun kappale lähtee origosta. Kärry B lähtee paikasta $x_0$. Ota se huomioon yhtälössä $x=x_0-vt$.",
+  "kv-ruutunopeus": "Luit nopeudeksi yhden ruudun korkeuden. Laske nopeus suoran kulmakertoimesta: paikan muutos kahden pisteen välillä jaettuna ajan muutoksella.",
+  "kv-merkki": "Laskit lähtöpaikan ja paikan yhteen. Kärry B kulkee kohti origoa, joten paikka pienenee. Kuljettu matka on lähtöpaikan ja nykyisen paikan erotus."
+ }
+}

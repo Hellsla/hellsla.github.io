@@ -1,0 +1,277 @@
+{
+ "v": 1,
+ "id": "fy4-r-kytketyt",
+ "kurssi": "FY4",
+ "luvut": [
+  "fy4-13"
+ ],
+ "taito": "kytketyt-kappaleet",
+ "siemen": 20261404,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kytketyt-a",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-kytketyt.webp",
+   "muuttujat": {
+    "m1": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "m2": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pieni",
+     "alue": {
+      "m1": [
+       "0.200",
+       "0.700"
+      ],
+      "m2": [
+       "0.0500",
+       "0.200"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kuormattu",
+     "alue": {
+      "m1": [
+       "0.700",
+       "2.00"
+      ],
+      "m2": [
+       "0.100",
+       "0.500"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "mittaus",
+     "alue": {
+      "m1": [
+       "0.300",
+       "1.20"
+      ],
+      "m2": [
+       "0.0500",
+       "0.300"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m2 * g / (m1 + m2)",
+    "yksikko": "m/s^2",
+    "sn": [
+     "m1",
+     "m2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "m2 < m1"
+   ],
+   "virheet": [
+    {
+     "id": "kytketyt-a-vain-karry",
+     "kaava": "m2 * g / m1"
+    },
+    {
+     "id": "kytketyt-a-karryn-paino",
+     "kaava": "m1 * g / (m1 + m2)"
+    }
+   ]
+  },
+  {
+   "id": "kytketyt-t",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-kytketyt.webp",
+   "muuttujat": {
+    "m1": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "m2": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pieni",
+     "alue": {
+      "m1": [
+       "0.200",
+       "0.700"
+      ],
+      "m2": [
+       "0.0500",
+       "0.200"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kuormattu",
+     "alue": {
+      "m1": [
+       "0.700",
+       "2.00"
+      ],
+      "m2": [
+       "0.100",
+       "0.500"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "mittaus",
+     "alue": {
+      "m1": [
+       "0.300",
+       "1.20"
+      ],
+      "m2": [
+       "0.0500",
+       "0.300"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m1 * m2 * g / (m1 + m2)",
+    "yksikko": "N",
+    "sn": [
+     "m1",
+     "m2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "m2 < m1"
+   ],
+   "virheet": [
+    {
+     "id": "kytketyt-t-punnuksen-paino",
+     "kaava": "m2 * g"
+    },
+    {
+     "id": "kytketyt-t-vaara-massa",
+     "kaava": "m2 * m2 * g / (m1 + m2)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kytketyt-a",
+   "syote": {
+    "m1": "0.800",
+    "m2": "0.200",
+    "g": "9.81"
+   },
+   "vastaus": "1.96"
+  },
+  {
+   "variantti": "kytketyt-a",
+   "syote": {
+    "m1": "0.200",
+    "m2": "0.0600",
+    "g": "9.81"
+   },
+   "vastaus": "2.26"
+  },
+  {
+   "variantti": "kytketyt-a",
+   "syote": {
+    "m1": "2.00",
+    "m2": "0.450",
+    "g": "9.81"
+   },
+   "vastaus": "1.80"
+  },
+  {
+   "variantti": "kytketyt-a",
+   "syote": {
+    "m1": "0.803",
+    "m2": "0.191",
+    "g": "9.81"
+   },
+   "vastaus": "1.89"
+  },
+  {
+   "variantti": "kytketyt-t",
+   "syote": {
+    "m1": "0.800",
+    "m2": "0.200",
+    "g": "9.81"
+   },
+   "vastaus": "1.57"
+  },
+  {
+   "variantti": "kytketyt-t",
+   "syote": {
+    "m1": "0.200",
+    "m2": "0.0600",
+    "g": "9.81"
+   },
+   "vastaus": "0.453"
+  },
+  {
+   "variantti": "kytketyt-t",
+   "syote": {
+    "m1": "2.00",
+    "m2": "0.450",
+    "g": "9.81"
+   },
+   "vastaus": "3.60"
+  },
+  {
+   "variantti": "kytketyt-t",
+   "syote": {
+    "m1": "0.777",
+    "m2": "0.188",
+    "g": "9.81"
+   },
+   "vastaus": "1.48"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "v": 1,
+ "id": "fy4-r-impulssi",
+ "kurssi": "FY4",
+ "luvut": [
+  "fy4-9"
+ ],
+ "taito": "impulssi-keskivoima",
+ "siemen": 20261342,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "voima",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-impulssi.webp",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "v1": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "v2": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "dt": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jalkapallo",
+     "alue": {
+      "m": [
+       "0.410",
+       "0.450"
+      ],
+      "v1": [
+       "8.00",
+       "25.0"
+      ],
+      "v2": [
+       "5.00",
+       "18.0"
+      ],
+      "dt": [
+       "0.00800",
+       "0.0200"
+      ]
+     }
+    },
+    {
+     "id": "kasipallo",
+     "alue": {
+      "m": [
+       "0.330",
+       "0.470"
+      ],
+      "v1": [
+       "8.00",
+       "22.0"
+      ],
+      "v2": [
+       "5.00",
+       "16.0"
+      ],
+      "dt": [
+       "0.0100",
+       "0.0300"
+      ]
+     }
+    },
+    {
+     "id": "koripallo",
+     "alue": {
+      "m": [
+       "0.570",
+       "0.600"
+      ],
+      "v1": [
+       "7.00",
+       "12.0"
+      ],
+      "v2": [
+       "5.00",
+       "9.00"
+      ],
+      "dt": [
+       "0.0300",
+       "0.0500"
+      ]
+     }
+    },
+    {
+     "id": "kumipallo",
+     "alue": {
+      "m": [
+       "0.0600",
+       "0.200"
+      ],
+      "v1": [
+       "7.00",
+       "20.0"
+      ],
+      "v2": [
+       "5.00",
+       "15.0"
+      ],
+      "dt": [
+       "0.00500",
+       "0.0300"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * (v1 + v2) / dt",
+    "yksikko": "N",
+    "sn": [
+     "m",
+     "v1",
+     "v2",
+     "dt"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "v2 <= 0.9 * v1",
+    "v2 >= 0.4 * v1",
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "vahennetty",
+     "kaava": "m * (v1 - v2) / dt"
+    },
+    {
+     "id": "vain-tulonopeus",
+     "kaava": "m * v1 / dt"
+    },
+    {
+     "id": "ei-aikaa",
+     "kaava": "m * (v1 + v2)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "voima",
+   "syote": {
+    "m": "0.430",
+    "v1": "12.0",
+    "v2": "8.00",
+    "dt": "0.0150"
+   },
+   "vastaus": "573"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "m": "0.0600",
+    "v1": "7.00",
+    "v2": "5.00",
+    "dt": "0.0300"
+   },
+   "vastaus": "24.0"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "m": "0.600",
+    "v1": "12.0",
+    "v2": "9.00",
+    "dt": "0.0300"
+   },
+   "vastaus": "420"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "m": "0.450",
+    "v1": "18.0",
+    "v2": "15.0",
+    "dt": "0.0180"
+   },
+   "vastaus": "825"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "m": "0.440",
+    "v1": "14.0",
+    "v2": "9.50",
+    "dt": "0.0110"
+   },
+   "vastaus": "940"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "m": "0.120",
+    "v1": "13.0",
+    "v2": "7.50",
+    "dt": "0.0160"
+   },
+   "vastaus": "154"
+  }
+ ]
+}

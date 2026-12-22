@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "nimi": "Pysähtymismatka",
+ "variantit": {
+  "matka": {
+   "tilanne": {
+    "auto": "Auto ajaa nopeudella ${{v}}\\,\\text{km/h}$, kun kuljettaja huomaa esteen. Reaktioaika on ${{tr}}\\,\\text{s}$, ja sen jälkeen auto jarruttaa tasaisella hidastuvuudella ${{d}}\\,\\text{m/s}^2$.",
+    "mopo": "Mopo kulkee nopeudella ${{v}}\\,\\text{km/h}$. Tielle vierii pallo, ja kuljettaja reagoi ${{tr}}\\,\\text{s}$ kuluttua. Hidastuvuus jarrutuksen aikana on ${{d}}\\,\\text{m/s}^2$.",
+    "moottoripyora": "Moottoripyöräilijä ajaa nopeudella ${{v}}\\,\\text{km/h}$ ja huomaa tiellä hirven. Reaktioaika on ${{tr}}\\,\\text{s}$ ja jarrutuksen hidastuvuus ${{d}}\\,\\text{m/s}^2$.",
+    "linja-auto": "Linja-auto ajaa nopeudella ${{v}}\\,\\text{km/h}$, kun edessä oleva liikenne pysähtyy. Kuljettajan reaktioaika on ${{tr}}\\,\\text{s}$, ja sen jälkeen auton hidastuvuus on ${{d}}\\,\\text{m/s}^2$."
+   },
+   "kysymys": "Kuinka pitkä on pysähtymismatka? Anna vastaus yksikössä $\\text{m}$.",
+   "kuva_alt": "(t, v)-kuvaaja ilman lukuja: nopeus pysyy vakiona reaktioajan ja pienenee sitten tasaisesti nollaan. Kuvaajan alla oleva pinta-ala on jaettu reaktiomatkaan ja jarrutusmatkaan.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: alkunopeus $v_0={{v}}\\,\\text{km/h}$, reaktioaika $t_\\text{r}={{tr}}\\,\\text{s}$, hidastuvuus $a={{d}}\\,\\text{m/s}^2$. Kysytty: pysähtymismatka $s$.",
+    "**Periaate.** Reaktioajan ajan nopeus on vakio, ja jarrutuksessa se pienenee tasaisesti nollaan. Pysähtymismatka on reaktiomatkan ja jarrutusmatkan summa ($(t,v)$-kuvaajan kaksi pinta-alaa).",
+    "**Kaava.** $s=s_\\text{r}+s_\\text{j}=v_0t_\\text{r}+\\dfrac{v_0^2}{2a}$",
+    "**Muunnokset.** Nopeus on yksikössä $\\text{km/h}$: $v_0=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}$.",
+    "**Sijoitus.** $s=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}\\cdot{{tr}}\\,\\text{s}+\\dfrac{\\left(\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}\\right)^2}{2\\cdot{{d}}\\,\\text{m/s}^2}$",
+    "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Jarrutuksen osuus sopii tasaisesti hidastuvaan liikkeeseen: $2a\\left(s-v_0t_\\text{r}\\right)\\approx v_0^2$. Pysähtymismatka on myös pidempi kuin pelkkä reaktiomatka $v_0t_\\text{r}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ei-muunnosta": "Nopeus on vielä yksikössä $\\text{km/h}$. Muunna se ensin: $1\\,\\text{km/h}=\\dfrac{1}{3{,}6}\\,\\text{m/s}$.",
+  "vain-jarrutus": "Reaktiomatka puuttuu. Ennen kuin jarrutus alkaa, ajoneuvo kulkee alkunopeudellaan matkan $v_0t_\\text{r}$.",
+  "vain-reaktio": "Jarrutusmatka puuttuu. Reaktioajan jälkeen ajoneuvo kulkee vielä hidastuessaan matkan $\\dfrac{v_0^2}{2a}$.",
+  "ei-puolta": "Jarrutusmatkasta puuttuu kerroin 2 nimittäjästä. Matka on $\\dfrac{v_0^2}{2a}$, koska keskinopeus jarrutuksessa on $\\dfrac{v_0}{2}$."
+ }
+}
