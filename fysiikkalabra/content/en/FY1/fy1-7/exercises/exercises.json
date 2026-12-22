@@ -89,15 +89,15 @@
           "correct": true
         },
         {
-          "text": "The oil sinks to the bottom of the glass, because the oil is thicker.",
+          "text": "The oil sinks to the bottom, because a thick liquid is denser than water.",
           "feedback": "Thickness, that is, viscosity, does not decide. What matters is the density: the density of the oil is smaller than that of water, so the oil does not sink."
         },
         {
-          "text": "The oil and water mix evenly, because both are liquids.",
+          "text": "The oil and water settle side by side, because the difference between the densities is less than ten per cent.",
           "feedback": "Oil and water do not mix with each other, so they stay in separate layers; the density decides which layer is on top."
         },
         {
-          "text": "The oil sinks to the bottom if there is more oil in the glass than water.",
+          "text": "The oil stays on top only if there is less of it than water, because density depends on the amount.",
           "feedback": "The amounts of oil and water do not affect which is on top. Density is a property of the substance, and a smaller density means the upper layer when the liquids do not mix."
         }
       ]

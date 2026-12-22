@@ -121,10 +121,10 @@
     {
       "id": "fy1-6-L1-09",
       "level": 1,
-      "text": "Astronautti pudottaa vasaran levosta Kuun pinnalla. Ilmanvastusta ei ole. Hae putoamiskiihtyvyys Kuun pinnalla MAFY-taulukosta (mafytaulukot.fi). Mikä on vasaran nopeus $3{,}0\\,\\text{s}$ pudotuksen alkamisesta?",
+      "text": "Astronautti pudottaa vasaran levosta Kuun pinnalla. Ilmanvastusta ei ole. Hae putoamiskiihtyvyys Kuun pinnalla MAFY-taulukosta (mafytaulukot.fi). Kuinka monen sekunnin kuluttua vasaran nopeus on $4{,}0\\,\\text{m/s}$?",
       "lookup": "MAFY",
-      "answer": 4.866,
-      "unit": "m/s",
+      "answer": 2.466,
+      "unit": "s",
       "tolerance": 0.04,
       "hints": [
         "Arvo löytyy MAFY-taulukon kohdasta *Aurinkokunta*."
@@ -378,9 +378,9 @@
     {
       "id": "fy1-6-L3-01",
       "level": 3,
-      "text": "Tyhjiökammiossa pudotetaan yhtä aikaa levosta kaksi palloa, joiden massat ovat $0{,}50\\,\\text{kg}$ ja $4{,}0\\,\\text{kg}$. Kuinka monta kertaa suurempi on raskaamman pallon nopeus kuin kevyemmän pallon nopeus, kun pudotuksen alusta on kulunut $1{,}5\\,\\text{s}$?",
-      "answer": 1.0,
-      "unit": "",
+      "text": "Tyhjiökammiossa pudotetaan levosta kaksi palloa, joiden massat ovat $0{,}50\\,\\text{kg}$ ja $4{,}0\\,\\text{kg}$. Raskaampi pallo päästetään irti $0{,}50\\,\\text{s}$ kevyemmän jälkeen. Kuinka paljon suurempi on kevyemmän pallon nopeus, kun raskaampi on pudonnut $1{,}5\\,\\text{s}$? Muuttuuko ero pudotuksen jatkuessa?",
+      "answer": 4.905,
+      "unit": "m/s",
       "tolerance": 0.02
     },
     {

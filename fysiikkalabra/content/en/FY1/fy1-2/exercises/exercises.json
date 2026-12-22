@@ -384,14 +384,18 @@
     {
       "id": "fy1-2-L3-04",
       "level": 3,
-      "text": "The period $T$ of a pendulum is the time of one full swing. Assume that the swings are small. Then the period can depend only on the length $L$ of the pendulum, the acceleration of free fall $g$ and the mass $m$ of the pendulum.\n\nAssume that $T = k\\,L^{a}g^{b}m^{c}$, where $k$ is a number without a unit. Use the units to deduce the exponents $a$, $b$ and $c$.\n\nWith a length of $0.250\\,\\text{m}$ the period was measured to be $1.00\\,\\text{s}$. How long is the period in the same place when the length is $1.00\\,\\text{m}$?",
+      "text": "The period $T$ of a pendulum is the time of one full swing. Assume that the swings are small. Then the period can depend only on the length $L$ of the pendulum (unit $\\text{m}$), the acceleration of free fall $g$ (unit $\\text{m/s}^2$) and the mass $m$ of the pendulum (unit $\\text{kg}$).\n\nAssume that $T = k\\,L^{a}g^{b}m^{c}$, where $k$ is a number without a unit. Use the units to deduce the exponents $a$, $b$ and $c$.\n\nWith a length of $0.250\\,\\text{m}$ the period was measured to be $1.00\\,\\text{s}$. How long is the period in the same place when the length is $1.00\\,\\text{m}$?",
       "kind": [
         "reasoning",
         "model"
       ],
       "answer": 2.0,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "hints": [
+       "Write only the units on both sides of the equation: $\\text{s}$ on the left and $\\text{m}^{a} \\cdot (\\text{m/s}^2)^{b} \\cdot \\text{kg}^{c}$ on the right.",
+       "The kilogram appears only in the mass, so $c = 0$. The second appears only in $g$: compare the exponents of the second on the two sides, then those of the metre."
+      ]
     },
     {
       "id": "fy1-2-L3-05",

@@ -89,15 +89,15 @@
           "correct": true
         },
         {
-          "text": "Öljy vajoaa lasin pohjalle, koska öljy on sakeampaa.",
+          "text": "Öljy vajoaa pohjalle, koska sakea neste on tiheämpää kuin vesi.",
           "feedback": "Sakeus eli viskositeetti ei ratkaise. Ratkaisevaa on tiheys: öljyn tiheys on pienempi kuin veden, joten öljy ei vajoa."
         },
         {
-          "text": "Öljy ja vesi sekoittuvat tasaisesti, koska ne ovat molemmat nesteitä.",
+          "text": "Öljy ja vesi asettuvat vierekkäin, koska tiheyksien ero on alle kymmenen prosenttia.",
           "feedback": "Öljy ja vesi eivät sekoitu toisiinsa, joten ne jäävät eri kerroksiksi; tiheys ratkaisee, kumpi kerros on päällä."
         },
         {
-          "text": "Öljy vajoaa pohjalle, jos öljyä on lasissa enemmän kuin vettä.",
+          "text": "Öljy jää päälle vain, jos sitä on vähemmän kuin vettä, koska tiheys riippuu määrästä.",
           "feedback": "Öljyn ja veden määrä ei vaikuta siihen, kumpi on päällä. Tiheys on aineen ominaisuus, ja pienempi tiheys tarkoittaa ylempää kerrosta, kun nesteet eivät sekoitu."
         }
       ]

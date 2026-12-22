@@ -384,14 +384,18 @@
     {
       "id": "fy1-2-L3-04",
       "level": 3,
-      "text": "Heilurin jaksonaika $T$ on aika yhteen täyteen heilahdukseen. Oletetaan, että heilahdukset ovat pieniä. Silloin jaksonaika voi riippua vain heilurin pituudesta $L$, putoamiskiihtyvyydestä $g$ ja heilurin massasta $m$.\n\nOletetaan, että $T = k\\,L^{a}g^{b}m^{c}$, missä $k$ on yksikötön luku. Päättele yksiköiden avulla eksponentit $a$, $b$ ja $c$.\n\nPituudella $0{,}250\\,\\text{m}$ jaksonaika mitattiin $1{,}00\\,\\text{s}$. Kuinka pitkä jaksonaika on samassa paikassa, kun pituus on $1{,}00\\,\\text{m}$?",
+      "text": "Heilurin jaksonaika $T$ on aika yhteen täyteen heilahdukseen. Oletetaan, että heilahdukset ovat pieniä. Silloin jaksonaika voi riippua vain heilurin pituudesta $L$ (yksikkö $\\text{m}$), putoamiskiihtyvyydestä $g$ (yksikkö $\\text{m/s}^2$) ja heilurin massasta $m$ (yksikkö $\\text{kg}$).\n\nOletetaan, että $T = k\\,L^{a}g^{b}m^{c}$, missä $k$ on yksikötön luku. Päättele yksiköiden avulla eksponentit $a$, $b$ ja $c$.\n\nPituudella $0{,}250\\,\\text{m}$ jaksonaika mitattiin $1{,}00\\,\\text{s}$. Kuinka pitkä jaksonaika on samassa paikassa, kun pituus on $1{,}00\\,\\text{m}$?",
       "kind": [
         "reasoning",
         "model"
       ],
       "answer": 2.0,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "hints": [
+       "Kirjoita yhtälön molemmille puolille pelkät yksiköt: vasemmalla $\\text{s}$, oikealla $\\text{m}^{a} \\cdot (\\text{m/s}^2)^{b} \\cdot \\text{kg}^{c}$.",
+       "Kilogramma on vain massassa, joten $c = 0$. Sekunti on vain $g$:ssä: vertaa sekunnin eksponentteja puolittain, sitten metrin."
+      ]
     },
     {
       "id": "fy1-2-L3-05",
