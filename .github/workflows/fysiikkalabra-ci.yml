@@ -448,7 +448,7 @@ jobs:
         run: python scripts/test_models.py
       - name: every lesson has Edellinen luku / Seuraava luku in the teaching order (teacher 2026-10-29)
         run: python scripts/test_chapter_nav.py site
-      - name: the search index of every language (work queue 86.1): relevance cases, and every link leads to a page and an anchor that are there
+      - name: the search index of every language (work queue 86.1), relevance cases, and every link leads to a page and an anchor that are there
         run: python scripts/test_haku.py site && python scripts/haku.py check site
       - name: the search interface (work queue 86.2-86.3): haku.js ranks as haku.py, and haku.html, the front page field and the keys in a browser
         run: python scripts/test_haku_js.py && python scripts/test_haku_ui.py site
