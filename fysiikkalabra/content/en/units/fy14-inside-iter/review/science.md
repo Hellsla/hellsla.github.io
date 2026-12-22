@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1d7afcfb7964b74e
+CONTENT-HASH: 9fe5ce9bbbac9619
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- `unit.json`, title of the source "ITER Organization: Power supply" (teacher view only) still says "cooling water and cryogenics about 80 %", the figure removed everywhere else. Remove it there too.
 
 ## Checked
-- Delta: only the reflection line in "4. Explain and argue", read against the guardrails and this unit's theory text.
-- "ITER will produce no electricity" agrees with the theory, the misconception and the summary.
-- A second requirement can always be named from the theory: more electricity than the whole plant uses, months of operation, tritium breeding, materials that survive neutron damage, a price people will pay. The model answer lists three.
-- The original task, model answer and criteria are unchanged.
+- Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: the 80 % share is gone from unit.md, one feedback, teacher.md and iter.json.
+- No student text, figure, answer or criterion still uses the 80 %.
+- The argument stands without it: 500 MW / 3 = 167, about 170 MW, below the 620 MW peak; the 110 MW minimum is above the 50 MW of heating. The correct option and the other feedbacks agree.
+- 110 MW and 620 MW are unchanged; iter.org was not opened, so they were not verified again.

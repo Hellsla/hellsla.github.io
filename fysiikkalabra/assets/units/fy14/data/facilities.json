@@ -876,7 +876,8 @@
       "end": null,
       "achievements": [
         "First plasma in December 2016",
-        "Longest plasma: 38 min 42 s (2,322 s) on 10 December 2026, with 4.6 GJ of energy injected, a world record for a tokamak; before that 22 min 17 s on 12 February 2025"
+        "WEST's longest plasma: 38 min 42 s (2,322 s) on 10 December 2026; its previous best was 22 min 17 s on 12 February 2025",
+        "World record for the energy injected into a tokamak plasma: 4.6 GJ (10 December 2026)"
       ],
       "importance": "WEST is Tore Supra rebuilt with a tungsten divertor like ITER's. It tests how tungsten walls behave in very long plasmas. Its 2025 pulse of more than 22 minutes was the longest for any tokamak at the time.",
       "sources": [

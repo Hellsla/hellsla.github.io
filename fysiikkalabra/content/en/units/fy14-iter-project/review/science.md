@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f11a86cf2e9a40d6
+CONTENT-HASH: 4e010ef73ab2657e
 
 ## Blocking
 None.
@@ -8,8 +8,6 @@ None.
 None.
 
 ## Checked
-- The unit's own files are unchanged in the delta. Its hash changes only through the shared timeline.json.
-- The changed NIF card is **not shown** in this unit: its timeline lists eight ITER events (`geneva-summit-1985` to `iter-two-thirds-2026`), and none of those cards changed.
-- The card itself was judged right in fusion-timeline (Wikipedia: scientific breakeven on 5 December 2022, 3.15 MJ from 2.05 MJ).
-- The unit's only mention of NIF (inertial confinement, a feedback) does not contradict the card.
-- Sources: only en.wikipedia.org and physics.nist.gov were reachable. The unit's ITER dates were not re-judged.
+- Delta review of commit 902f2b15 (WEST record, ITER figures). The unit's own files are unchanged; its hash changes only through the shared timeline.json.
+- The changed card `west-1337-2025` is not shown in this unit, and it was judged right in fy14-fusion-timeline.
+- The unit mentions neither WEST's record nor the removed 80 % figure, so nothing contradicts them and all answers hold.

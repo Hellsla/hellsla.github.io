@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 43c93b2c8786216f
+CONTENT-HASH: dad2c1afe31f229d
 
 ## Blocking
 None.
 
 ## Polish
-- **Outside the delta, but a confirmed error that students see:** `assets/units/fy14/fx/reactors.js` line 266 (step 5) still gives W7-X's insulation faults as evidence that 3D coils are hard to build precisely (audit B1). en.wikipedia.org, Wendelstein 7-X: "The faults did not directly relate to manufacturing tolerances or to the fact that the coils were shaped in the toroidal as well as the poloidal direction." Delete the example, or call it an ordinary manufacturing fault.
-- Outside the delta: `check-explain` still puts ITER's long burning plasmas in "the 2030s" (audit B10), and the `pulse-data` table gives 300-500 s where fy14-plasma gives 400-600 s (audit B9).
+- `pulse-data`: the table now gives ITER's pulse as 400-600 s and the text below says "ITER's planned pulse is inductive", but unit.md (section on pulses) says the solenoid drives 15 MA for about 300 to 500 s. The two do not quite fit. "ITER's planned pulse is mainly inductive" removes the mismatch.
+- unit.md, the WEST sentence: the release gives 2 MW of heating but does not say how the current was driven in December 2026. The text only implies it, so it may stay.
+- `unit.json`, source title (teacher view only): "sets a new world record: 2,322 s ..., 4.6 GJ injected" ties the world record to the duration. CEA's world record is the injected energy. Better: "CEA's WEST tokamak sets a new world record (4.6 GJ injected; 2,322 s plasma, 10 December 2026)".
 
 ## Checked
-- Delta since f811d9ee: one sentence of the hook in inquiry.json.
-- "Are both built to hold their plasma in a ring" is right: ITER has had no plasma yet, and Wendelstein 7-X has run since 2015. It agrees with unit.md, the question that follows and the table, where ITER is a plan.
-- Delta in `assets/units/fy14/fx/reactors.js`, step 5 "Risks and difficulties": the clause on W7-X insulation faults is gone, which resolves the first Polish item above (audit B1). The source says the faults did not directly relate to tolerances or coil shape. The remaining text is correct and reads well, and nothing else in the unit refers to the clause.
+- Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: the ITER row of `pulse-data`, the model answer of `check-explain`, one sentence in unit.md, teacher.md and a source.
+- CEA release of 11 December 2026: 2,322 s on 10 December 2026, nearly 75 % longer than WEST's February 2025 record; 4.6 GJ injected at 2 MW, "a new world record for the total energy injected into a tokamak plasma". It does not call the duration a world record.
+- 2322 / 60 = 38.7 min ("about 39"): right. unit.md claims no world record.
+- `pulse-data` answer recomputed: 1337 / 390 = 3.43; mistakes 0.292 and 947 right. The question names "WEST's plasma of 2025", so it still holds; the ITER row is not used in it.
+- The remaining 1337 s and "22-minute record of 2025" are all dated and stay true.
+- ITER 400-600 s and deuterium-tritium operation in 2039: agree with en.wikipedia.org (ITER) and fy14-plasma. The earlier Polish items B9 and B10 are resolved. iter.org was not opened.

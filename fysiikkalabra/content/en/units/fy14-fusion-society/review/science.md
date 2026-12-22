@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: da09daa253975f43
+CONTENT-HASH: 098db0df638a6741
 
 ## Blocking
 None.
 
 ## Polish
-- `pred-fuel`, correct option: "releases millions of electronvolts instead of a few" could also say "per atom", like the two changed feedbacks.
-- Outside the delta: "fades within about 100 years" does not name low-activation materials as its condition (audit D7), and `pred-waste` names only fission products, not the actinides, as the long-lived part of spent fuel (audit D8). Both are open.
+- `unit.json`, source title (teacher view only): "sets a new world record: 2,322 s ..., 4.6 GJ injected" ties the world record to the duration. CEA's world record is the injected energy. Better: "CEA's WEST tokamak sets a new world record (4.6 GJ injected; 2,322 s plasma, 10 December 2026)".
+- Outside the delta, still open: "fades within about 100 years" does not name low-activation materials as its condition (audit D7), and spent fuel's long-lived part is named only as fission products, not actinides (audit D8).
 
 ## Checked
-- Delta since f811d9ee: feedback of `pred-fuel` (two options) and `check-1`, one sentence in unit.md.
-- "A few electronvolts for each atom that takes part": petrol as octane, 46.4 MJ/kg, gives 55 eV per molecule, 2.1 eV per fuel atom and 1.1 eV per atom with the oxygen counted. The old "per molecule" was wrong; the new wording is right.
-- "Millions of times" still follows: 17.6 MeV against a few eV, and 7.3e6 per kilogram in the worked example.
-- Wrong options: 0.2 g / 0.21 mg = 950 (a thousand) and 20 g / 0.21 mg = 95 000 (a hundred thousand). Right.
-- `check-1`: "extremely hot, over 100 million kelvin" is right; the false "hottest thing on Earth" is gone and no other text of the unit repeats it.
+- Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: one feedback on the meaning of $Q$, and a source.
+- CEA release of 11 December 2026: 2,322 s on 10 December 2026, nearly 75 % longer than WEST's February 2025 record; 4.6 GJ injected at 2 MW, "a new world record for the total energy injected into a tokamak plasma". It does not call the duration a world record.
+- "In December 2026 the tokamak WEST held a plasma for more than 38 minutes": 2322 s = 38.7 min, right, and it claims no record. The option is still wrong for the reason given (a ratio of powers, not of times).
+- The sorting item with 1337 s (12 February 2025) is dated, and its feedback already says that a record stays a result "even if a later machine beats it". Its answer holds.
