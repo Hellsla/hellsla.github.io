@@ -1,6 +1,6 @@
 # FY4:n rutiinipohjat: kaikki tekstit (suomi)
 
-Yhdeksän pohjaa (työjono 103.4, vaihe 2). Katselmointeja ei ole vielä tehty (ei ennen 23.12. klo 17). Tyypit 5 (kalteva taso), 6 (kitkakerroin) ja 10 (nopeus energiasta) sekä tyypin 3 aikavariantti odottavat generaattorin lisäyksiä.
+Yhdeksän pohjaa (työjono 103.4, vaihe 2). Katselmoinnit: ks. PR:n kuvaus. Tyypit 5 (kalteva taso), 6 (kitkakerroin) ja 10 (nopeus energiasta) sekä tyypin 3 aikavariantti odottavat generaattorin lisäyksiä.
 
 Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu rivi; `{{…}}` tarkoittaa arvottua lukua.
 
@@ -78,7 +78,7 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 
 - juoksijat: Suoralla juoksuradalla kaksi juoksijaa on ${{d}}\,\text{m}$ päässä toisistaan. He juoksevat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\,\text{m/s}$ ja ${{v2}}\,\text{m/s}$.
 - pyorailijat: Suoralla pyörätiellä kaksi pyöräilijää on ${{d}}\,\text{m}$ päässä toisistaan. He polkevat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\,\text{m/s}$ ja ${{v2}}\,\text{m/s}$.
-- veneet: Kaksi soutuvenettä on tyynellä järvellä ${{d}}\,\text{m}$ päässä toisistaan. Ne soutavat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\,\text{m/s}$ ja ${{v2}}\,\text{m/s}$.
+- veneet: Kaksi kilpasoutuvenettä on tyynellä järvellä ${{d}}\,\text{m}$ päässä toisistaan. Ne soutavat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\,\text{m/s}$ ja ${{v2}}\,\text{m/s}$.
 
 **Kysymys:** Kuinka pitkä aika kuluu kohtaamiseen?
 
@@ -127,9 +127,9 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 
 ### Variantti `alkunopeus`
 
-![Kaaviokuva (t, v)-koordinaatistossa: nopeus kasvaa suoraviivaisesti arvosta v₀ arvoon v. Kuvaajan alle jäävä ala koostuu suorakulmiosta v₀t ja kolmiosta ½at·t.](../../../assets/pics/fy4/rutiini-matka.webp)
+![Kaaviokuva (t, v)-koordinaatistossa: nopeus kasvaa suoraviivaisesti arvosta v₀ arvoon v ajassa t. Kuvaajan alle jäävä ala on väritetty.](../../../assets/pics/fy4/rutiini-matka.webp)
 
-**Kuvan vaihtoehtoinen teksti:** Kaaviokuva (t, v)-koordinaatistossa: nopeus kasvaa suoraviivaisesti arvosta v₀ arvoon v. Kuvaajan alle jäävä ala koostuu suorakulmiosta v₀t ja kolmiosta ½at·t.
+**Kuvan vaihtoehtoinen teksti:** Kaaviokuva (t, v)-koordinaatistossa: nopeus kasvaa suoraviivaisesti arvosta v₀ arvoon v ajassa t. Kuvaajan alle jäävä ala on väritetty.
 
 **Esimerkki:** Auton nopeus on $4{,}00\,\text{m/s}$, ja se kiihdyttää tasaisesti kiihtyvyydellä $1{,}50\,\text{m/s}^2$ ajan $6{,}00\,\text{s}$. Kuinka pitkän matkan se kulkee tänä aikana?
 
@@ -189,26 +189,26 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 
 ### Variantti `kytketyt-a`
 
-![Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Kärryn yllä ovat nopeuden ja kiihtyvyyden nuolet oikealle. Vieressä ovat kärryn ja punnuksen voimakuviot.](../../../assets/pics/fy4/rutiini-kytketyt.webp)
+![Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Vieressä ovat kärryn voimakuvio (tukivoima N, paino G1, jännitysvoima T1) ja punnuksen voimakuvio (jännitysvoima T2 ylös, paino G2 alas).](../../../assets/pics/fy4/rutiini-kytketyt.webp)
 
-**Kuvan vaihtoehtoinen teksti:** Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Kärryn yllä ovat nopeuden ja kiihtyvyyden nuolet oikealle. Vieressä ovat kärryn ja punnuksen voimakuviot.
+**Kuvan vaihtoehtoinen teksti:** Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Vieressä ovat kärryn voimakuvio (tukivoima N, paino G1, jännitysvoima T1) ja punnuksen voimakuvio (jännitysvoima T2 ylös, paino G2 alas).
 
-**Esimerkki:** Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ $0{,}800\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on kärryn kiihtyvyys?
+**Esimerkki:** Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ $0{,}800\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on kärryn kiihtyvyys?
 
 **Vastaus:** 1,96 m/s²
 
 **Tilanteet:**
 
-- pieni: Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ ${{m1}}\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
-- kuormattu: Kuormattu kärry, jonka massa on $m_1=$ ${{m1}}\,\text{kg}$, on pöydällä. Siitä lähtee lanka väkipyörän yli riippuvaan punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
-- mittaus: Fysiikan mittauksessa kärry (massa $m_1=$ ${{m1}}\,\text{kg}$) liikkuu pöydällä, kun riippuva punnus (massa $m_2=$ ${{m2}}\,\text{kg}$) vetää sitä väkipyörän yli kulkevalla langalla. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
+- pieni: Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ ${{m1}}\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
+- kuormattu: Kuormattu kärry, jonka massa on $m_1=$ ${{m1}}\,\text{kg}$, on pöydällä. Siitä lähtee lanka väkipyörän yli riippuvaan punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
+- mittaus: Fysiikan mittauksessa kärry (massa $m_1=$ ${{m1}}\,\text{kg}$) liikkuu pöydällä, kun riippuva punnus (massa $m_2=$ ${{m2}}\,\text{kg}$) vetää sitä väkipyörän yli kulkevalla langalla. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
 
 **Kysymys:** Kuinka suuri on kärryn kiihtyvyys?
 
 **Ratkaisu:**
 
 1. **Annettu ja kysytty.** Annettu: $m_1={{m1}}\,\text{kg}$, $m_2={{m2}}\,\text{kg}$, $g={{g}}\,\text{m/s}^{2}$. Kysytty: kiihtyvyys $a$.
-2. **Periaate.** Kappaleet ovat kiinni samassa langassa, joten niillä on sama kiihtyvyys $a$ ja sama jännitysvoima $T$. Kummallekin kirjoitetaan Newtonin II lain mukainen liikeyhtälö $\Sigma F=ma$.
+2. **Periaate.** Lanka ei veny, joten kappaleilla on sama kiihtyvyys $a$. Lanka ja väkipyörä ovat kevyitä, joten jännitysvoima $T$ on langan molemmissa päissä sama. Kummallekin kirjoitetaan Newtonin II lain mukainen liikeyhtälö $\Sigma F=ma$.
 3. **Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Laskemalla yhtälöt yhteen $T$ supistuu pois: $m_2g=(m_1+m_2)a$, joten $a=\dfrac{m_2g}{m_1+m_2}$.
 4. **Muunnokset.** Ei tarvita: massat ovat kilogrammoina.
 5. **Sijoitus.** $a=\dfrac{ {{m2}}\,\text{kg}\cdot{{g}}\,\text{m/s}^{2} }{ {{m1}}\,\text{kg}+{{m2}}\,\text{kg} }$
@@ -217,29 +217,29 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 
 ### Variantti `kytketyt-t`
 
-![Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Kärryn yllä ovat nopeuden ja kiihtyvyyden nuolet oikealle. Vieressä ovat kärryn ja punnuksen voimakuviot.](../../../assets/pics/fy4/rutiini-kytketyt.webp)
+![Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Vieressä ovat kärryn voimakuvio (tukivoima N, paino G1, jännitysvoima T1) ja punnuksen voimakuvio (jännitysvoima T2 ylös, paino G2 alas).](../../../assets/pics/fy4/rutiini-kytketyt.webp)
 
-**Kuvan vaihtoehtoinen teksti:** Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Kärryn yllä ovat nopeuden ja kiihtyvyyden nuolet oikealle. Vieressä ovat kärryn ja punnuksen voimakuviot.
+**Kuvan vaihtoehtoinen teksti:** Pöydällä on kärry, massa m1, ja siihen sidottu lanka kulkee väkipyörän yli riippuvaan punnukseen, massa m2. Vieressä ovat kärryn voimakuvio (tukivoima N, paino G1, jännitysvoima T1) ja punnuksen voimakuvio (jännitysvoima T2 ylös, paino G2 alas).
 
-**Esimerkki:** Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ $0{,}800\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on langan jännitysvoima?
+**Esimerkki:** Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ $0{,}800\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ $0{,}200\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g=9{,}81\,\text{m/s}^{2}$. Kuinka suuri on langan jännitysvoima?
 
 **Vastaus:** 1,57 N
 
 **Tilanteet:**
 
-- pieni: Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ ${{m1}}\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
-- kuormattu: Kuormattu kärry, jonka massa on $m_1=$ ${{m1}}\,\text{kg}$, on pöydällä. Siitä lähtee lanka väkipyörän yli riippuvaan punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
-- mittaus: Fysiikan mittauksessa kärry (massa $m_1=$ ${{m1}}\,\text{kg}$) liikkuu pöydällä, kun riippuva punnus (massa $m_2=$ ${{m2}}\,\text{kg}$) vetää sitä väkipyörän yli kulkevalla langalla. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
+- pieni: Pöydällä olevaan kevyeen kärryyn (massa $m_1=$ ${{m1}}\,\text{kg}$) on sidottu lanka. Lanka kulkee väkipyörän yli punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
+- kuormattu: Kuormattu kärry, jonka massa on $m_1=$ ${{m1}}\,\text{kg}$, on pöydällä. Siitä lähtee lanka väkipyörän yli riippuvaan punnukseen, jonka massa on $m_2=$ ${{m2}}\,\text{kg}$. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
+- mittaus: Fysiikan mittauksessa kärry (massa $m_1=$ ${{m1}}\,\text{kg}$) liikkuu pöydällä, kun riippuva punnus (massa $m_2=$ ${{m2}}\,\text{kg}$) vetää sitä väkipyörän yli kulkevalla langalla. Kitkaa ja ilmanvastusta ei ole, lanka on kevyt ja venymätön, väkipyörä on kevyt ja $g={{g}}\,\text{m/s}^{2}$.
 
 **Kysymys:** Kuinka suuri on langan jännitysvoima?
 
 **Ratkaisu:**
 
 1. **Annettu ja kysytty.** Annettu: $m_1={{m1}}\,\text{kg}$, $m_2={{m2}}\,\text{kg}$, $g={{g}}\,\text{m/s}^{2}$. Kysytty: langan jännitysvoima $T$.
-2. **Periaate.** Kappaleet ovat kiinni samassa langassa, joten niillä on sama kiihtyvyys $a$ ja sama jännitysvoima $T$. Kummallekin kirjoitetaan liikeyhtälö $\Sigma F=ma$.
+2. **Periaate.** Lanka ei veny, joten kappaleilla on sama kiihtyvyys $a$. Lanka ja väkipyörä ovat kevyitä, joten jännitysvoima $T$ on langan molemmissa päissä sama. Kummallekin kirjoitetaan liikeyhtälö $\Sigma F=ma$.
 3. **Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Yhteenlaskettuina $a=\dfrac{m_2g}{m_1+m_2}$, ja kärryn yhtälöstä $T=m_1a=\dfrac{m_1m_2g}{m_1+m_2}$.
 4. **Muunnokset.** Ei tarvita: massat ovat kilogrammoina.
-5. **Sijoitus.** $T=\dfrac{ {{m1}}\,\text{kg}\cdot{{m2}}\,\text{kg}\cdot{{g}}\,\text{m/s}^{2} }{ {{m1}}\,\text{kg}+{{m2}}\,\text{kg} }$
+5. **Sijoitus.** $T=\dfrac{ {{m1}}\cdot{{m2}}\cdot{{g}} }{ {{m1}}+{{m2}} }\,\dfrac{\text{kg}\cdot\text{m}}{\text{s}^{2}}$
 6. **Vastaus.** $T={{a}}\,\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Jännitysvoima on pienempi kuin punnuksen paino $m_2g$, koska punnus kiihtyy alaspäin.
 
@@ -261,7 +261,7 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 **Tilanteet:**
 
 - jousi: Kaksi lepäävää vaunua työntyy puristetun jousen voimasta erilleen vaakasuoralla radalla. Vaunun 1 massa on ${{m1}}\,\text{kg}$ ja vaunun 2 massa ${{m2}}\,\text{kg}$. Vaunu 1 saa nopeuden ${{v1}}\,\text{m/s}$. Kitkaa ei oteta huomioon.
-- magneetit: Kahdessa pienessä vaunussa on toisiaan hylkivät magneetit. Vaunut pidetään paikoillaan vastakkain ja päästetään irti. Vaunun 1 massa on ${{m1}}\,\text{kg}$, vaunun 2 massa ${{m2}}\,\text{kg}$, ja vaunu 1 saa nopeuden ${{v1}}\,\text{m/s}$. Kitkaa ei oteta huomioon.
+- magneetit: Kahdessa pienessä vaunussa on toisiaan hylkivät magneetit. Vaunut pidetään vaakasuoralla radalla paikoillaan vastakkain ja päästetään irti. Vaunun 1 massa on ${{m1}}\,\text{kg}$, vaunun 2 massa ${{m2}}\,\text{kg}$, ja vaunu 1 saa nopeuden ${{v1}}\,\text{m/s}$. Kitkaa ei oteta huomioon.
 - liukurit: Ilmatyynyradalla kaksi lepäävää liukuvaunua työntyy jousen avulla erilleen. Vaunun 1 massa on ${{m1}}\,\text{kg}$ ja vaunun 2 massa ${{m2}}\,\text{kg}$. Vaunu 1 saa nopeuden ${{v1}}\,\text{m/s}$. Kitkaa ei ole.
 
 **Kysymys:** Kuinka suuren nopeuden vaunu 2 saa?
@@ -373,7 +373,7 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 2. **Periaate.** Valitaan nollataso alas. Alussa on vain potentiaalienergiaa ja lopussa vain liike-energiaa. Liikettä vastustavat voimat tekevät negatiivisen työn $W$, joten mekaaninen energia pienenee määrän $|W|$: se muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.
 3. **Kaava.** $mgh+W=\tfrac12mv^2$, joten $|W|=mgh-\tfrac12mv^2$
 4. **Muunnokset.** Ei tarvita: kaikki arvot ovat SI-yksiköissä.
-5. **Sijoitus.** $|W|=\left({{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}-\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\right)$
+5. **Sijoitus.** $E_\text{p}={{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$ ja $E_\text{k}=\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2$, joten $|W|=E_\text{p}-E_\text{k}$.
 6. **Vastaus.** $|W|={{a}}\,\text{J}$. Massassa, korkeudessa ja nopeudessa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Häviö ja liike-energia ovat yhteensä alun potentiaalienergia: ${{a}}\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$.
 
@@ -401,7 +401,7 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 2. **Periaate.** Valitaan nollataso alas. Alussa on vain potentiaalienergiaa ja lopussa vain liike-energiaa. Liikettä vastustavat voimat tekevät negatiivisen työn $W$, joten mekaaninen energia pienenee määrän $|W|$: se muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.
 3. **Kaava.** $mgh+W=\tfrac12mv^2$, joten $|W|=mgh-\tfrac12mv^2$
 4. **Muunnokset.** Tulos muunnetaan kilojouleiksi: $1\,\text{kJ}=1000\,\text{J}$.
-5. **Sijoitus.** $|W|=\left({{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}-\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\right)\cdot\dfrac{1\,\text{kJ}}{1000\,\text{J}}$
+5. **Sijoitus.** $E_\text{p}={{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$ ja $E_\text{k}=\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2$, joten $|W|=E_\text{p}-E_\text{k}$.
 6. **Vastaus.** $|W|={{a}}\,\text{kJ}$. Massassa, korkeudessa ja nopeudessa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Häviö ja liike-energia ovat yhteensä alun potentiaalienergia: ${{a}}\cdot1000\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$.
 
@@ -421,9 +421,9 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 
 ### Variantti `voima`
 
-![Pallo ennen seinään osumista ja sen jälkeen: ensin se liikkuu kohti seinää ja sitten poispäin. Liikemäärän muutos ja impulssi osoittavat seinästä poispäin.](../../../assets/pics/fy4/rutiini-impulssi.webp)
+![Pallo ennen seinään osumista ja sen jälkeen: ensin se liikkuu kohti seinää ja sitten poispäin. Törmäyksen jälkeistä liikemäärää kuvaava nuoli p on lyhyempi kuin nuoli p₀.](../../../assets/pics/fy4/rutiini-impulssi.webp)
 
-**Kuvan vaihtoehtoinen teksti:** Pallo ennen seinään osumista ja sen jälkeen: ensin se liikkuu kohti seinää ja sitten poispäin. Liikemäärän muutos ja impulssi osoittavat seinästä poispäin.
+**Kuvan vaihtoehtoinen teksti:** Pallo ennen seinään osumista ja sen jälkeen: ensin se liikkuu kohti seinää ja sitten poispäin. Törmäyksen jälkeistä liikemäärää kuvaava nuoli p on lyhyempi kuin nuoli p₀.
 
 **Esimerkki:** Jalkapallo, jonka massa on $0{,}430\,\text{kg}$, osuu seinään vaakasuunnassa nopeudella $12{,}0\,\text{m/s}$ ja kimpoaa suoraan takaisin nopeudella $8{,}00\,\text{m/s}$. Kosketus kestää $0{,}0150\,\text{s}$. Kuinka suuren keskimääräisen voiman seinä kohdistaa palloon? Anna vastaus yksikössä $\text{N}$.
 
@@ -444,7 +444,7 @@ Muut kielet: `TEKSTIT-en.md`, `TEKSTIT-fi-easy.md`. Esimerkki on yksi arvottu ri
 2. **Periaate.** Impulssiperiaatteen mukaan seinän voiman impulssi on yhtä suuri kuin pallon liikemäärän muutos. Valitaan positiiviseksi suunta seinästä poispäin, jolloin nopeus muuttuu arvosta $-v_1$ arvoon $+v_2$.
 3. **Kaava.** $F\Delta t=mv_2-(-mv_1)$, joten $F=\dfrac{m(v_1+v_2)}{\Delta t}$
 4. **Muunnokset.** Ei tarvita: kaikki arvot ovat SI-yksiköissä.
-5. **Sijoitus.** $F=\dfrac{ {{m}}\,\text{kg}\cdot({{v1}}\,\text{m/s}+{{v2}}\,\text{m/s}) }{ {{dt}}\,\text{s} }$
+5. **Sijoitus.** $F=\dfrac{ {{m}}\,\text{kg}\cdot({{v1}}+{{v2}})\,\text{m/s} }{ {{dt}}\,\text{s} }$
 6. **Vastaus.** $F={{a}}\,\text{N}$, suunta seinästä poispäin. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Impulssi vastaa liikemäärän muutosta: ${{a}}\,\text{N}\cdot{{dt}}\,\text{s}\approx{{m}}\,\text{kg}\cdot({{v1}}+{{v2}})\,\text{m/s}$.
 

@@ -15,7 +15,7 @@
     "**Principle.** Choose the zero level at the bottom. At the start there is only potential energy and at the end only kinetic energy. The resistive forces do negative work $W$, so the mechanical energy decreases by $|W|$: it becomes internal energy, which is transferred to the surroundings as heat.",
     "**Formula.** $mgh+W=\\tfrac12mv^2$, so $|W|=mgh-\\tfrac12mv^2$",
     "**Conversions.** Not needed: all values are in SI units.",
-    "**Substitution.** $|W|=\\left({{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}-\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\right)$",
+    "**Substitution.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$ and $E_\\text{k}=\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2$, so $|W|=E_\\text{p}-E_\\text{k}$.",
     "**Answer.** $|W|={{a}}\\,\\text{J}$. The mass, height and speed have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The lost energy and the kinetic energy add up to the initial potential energy: ${{a}}\\,\\text{J}+\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\approx{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$."
    ]
@@ -33,7 +33,7 @@
     "**Principle.** Choose the zero level at the bottom. At the start there is only potential energy and at the end only kinetic energy. The resistive forces do negative work $W$, so the mechanical energy decreases by $|W|$: it becomes internal energy, which is transferred to the surroundings as heat.",
     "**Formula.** $mgh+W=\\tfrac12mv^2$, so $|W|=mgh-\\tfrac12mv^2$",
     "**Conversions.** The result is converted to kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
-    "**Substitution.** $|W|=\\left({{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}-\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\right)\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
+    "**Substitution.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$ and $E_\\text{k}=\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2$, so $|W|=E_\\text{p}-E_\\text{k}$.",
     "**Answer.** $|W|={{a}}\\,\\text{kJ}$. The mass, height and speed have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The lost energy and the kinetic energy add up to the initial potential energy: ${{a}}\\cdot1000\\,\\text{J}+\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\approx{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$."
    ]

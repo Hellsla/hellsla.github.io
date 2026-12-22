@@ -17,7 +17,7 @@
     "**Kaava.** $s=s_\\text{r}+s_\\text{j}=v_0t_\\text{r}+\\dfrac{v_0^2}{2a}$",
     "**Muunnokset.** Nopeus on yksikössä $\\text{km/h}$: $v_0=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}$.",
     "**Laskeminen.** $s=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}\\cdot{{tr}}\\,\\text{s}+\\dfrac{\\left(\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}\\right)^2}{2\\cdot{{d}}\\,\\text{m/s}^2}$",
-    "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Jarrutuksen osuus sopii tasaisesti hidastuvaan liikkeeseen: $2a\\left(s-v_0t_\\text{r}\\right)\\approx v_0^2$. Pysähtymismatka on myös pidempi kuin pelkkä reaktiomatka $v_0t_\\text{r}$."
    ]
   }

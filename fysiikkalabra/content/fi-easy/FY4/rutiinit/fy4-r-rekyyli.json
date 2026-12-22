@@ -15,7 +15,7 @@
     "**Kaava.** Vaunun 1 suunta on positiivinen: $0=m_1v_1-m_2v_2$. Siis $v_2=\\dfrac{m_1v_1}{m_2}$.",
     "**Muunnokset.** Muunnoksia ei tarvita: massat ovat kilogrammoina ja nopeus yksikössä $\\text{m/s}$.",
     "**Sijoitus.** $v_2=\\dfrac{ {{m1}}\\,\\text{kg}\\cdot{{v1}}\\,\\text{m/s} }{ {{m2}}\\,\\text{kg} }$",
-    "**Vastaus.** $v_2={{a}}\\,\\text{m/s}$. Suunta on vastakkainen kuin vaunulla 1. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $v_2={{a}}\\,\\text{m/s}$. Suunta on vastakkainen kuin vaunulla 1. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Liikemäärät ovat yhtä suuret, $m_2v_2=m_1v_1$. Kevyempi vaunu saa suuremman nopeuden."
    ]
   }

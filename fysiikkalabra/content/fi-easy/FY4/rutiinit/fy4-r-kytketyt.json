@@ -16,7 +16,7 @@
     "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Kun yhtälöt lasketaan yhteen, $T$ häviää: $m_2g=(m_1+m_2)a$. Siis $a=\\dfrac{m_2g}{m_1+m_2}$.",
     "**Muunnokset.** Muunnoksia ei tarvita: massat ovat kilogrammoina.",
     "**Sijoitus.** $a=\\dfrac{ {{m2}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }{ {{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg} }$",
-    "**Vastaus.** $a={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $a={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Kiihtyvyys on pienempi kuin $g$. Punnuksen paino kiihdyttää myös kärryä."
    ]
   },
@@ -33,8 +33,8 @@
     "**Periaate.** Lanka ei veny. Siksi kappaleilla on sama kiihtyvyys $a$. Lanka ja väkipyörä ovat kevyitä. Siksi jännitysvoima $T$ on sama langan molemmissa päissä. Kummallekin kirjoitetaan liikeyhtälö $\\Sigma F=ma$.",
     "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Yhteen laskettuina $a=\\dfrac{m_2g}{m_1+m_2}$. Kärryn yhtälöstä saadaan $T=m_1a=\\dfrac{m_1m_2g}{m_1+m_2}$.",
     "**Muunnokset.** Muunnoksia ei tarvita: massat ovat kilogrammoina.",
-    "**Sijoitus.** $T=\\dfrac{ {{m1}}\\,\\text{kg}\\cdot{{m2}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }{ {{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg} }$",
-    "**Vastaus.** $T={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Sijoitus.** $T=\\dfrac{ {{m1}}\\cdot{{m2}}\\cdot{{g}} }{ {{m1}}+{{m2}} }\\,\\dfrac{\\text{kg}\\cdot\\text{m}}{\\text{s}^{2}}$",
+    "**Vastaus.** $T={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Jännitysvoima on pienempi kuin punnuksen paino $m_2g$. Punnus kiihtyy alaspäin."
    ]
   }

@@ -16,7 +16,7 @@
     "**Kaava.** $F_\\text{noste}=G$, eli $\\rho_\\text{vesi}V_\\text{syrj}g=\\rho Vg$. Kun $g$ supistetaan, saadaan $V_\\text{syrj}=\\dfrac{\\rho}{\\rho_\\text{vesi}}\\,V$.",
     "**Muunnokset.** Muunnoksia ei tarvita: tiheyksien yksiköt supistuvat pois. Tilavuus saadaan yksikössä $\\text{dm}^{3}$.",
     "**Sijoitus.** $V_\\text{syrj}=\\dfrac{ {{r}}\\,\\text{kg/m}^{3} }{1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}}\\cdot{{V}}\\,\\text{dm}^{3}$",
-    "**Vastaus.** $V_\\text{syrj}={{a}}\\,\\text{dm}^{3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $V_\\text{syrj}={{a}}\\,\\text{dm}^{3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Kappaleen tiheys on pienempi kuin veden. Siksi upoksissa oleva tilavuus $V_\\text{syrj}$ on pienempi kuin koko tilavuus $V$."
    ]
   },
@@ -34,7 +34,7 @@
     "**Kaava.** $F_\\text{noste}=G$, eli $\\rho_\\text{vesi}V_\\text{syrj}g=\\rho Vg$. Kun $g$ supistetaan, saadaan $V=\\dfrac{\\rho_\\text{vesi}}{\\rho}\\,V_\\text{syrj}$.",
     "**Muunnokset.** Muunnoksia ei tarvita: tiheyksien yksiköt supistuvat pois. Tilavuus saadaan yksikössä $\\text{dm}^{3}$.",
     "**Sijoitus.** $V=\\dfrac{1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}}{ {{r}}\\,\\text{kg/m}^{3} }\\cdot{{vu}}\\,\\text{dm}^{3}$",
-    "**Vastaus.** $V={{a}}\\,\\text{dm}^{3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $V={{a}}\\,\\text{dm}^{3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Kappaleen tiheys on pienempi kuin veden. Siksi upoksissa oleva tilavuus $V_\\text{syrj}$ on pienempi kuin koko tilavuus $V$."
    ]
   }

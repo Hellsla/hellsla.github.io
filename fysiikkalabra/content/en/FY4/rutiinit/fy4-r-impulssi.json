@@ -16,7 +16,7 @@
     "**Principle.** By the impulse–momentum theorem the impulse of the wall's force equals the change in the ball's momentum. Take the direction away from the wall as positive: the velocity changes from $-v_1$ to $+v_2$.",
     "**Formula.** $F\\Delta t=mv_2-(-mv_1)$, so $F=\\dfrac{m(v_1+v_2)}{\\Delta t}$",
     "**Conversions.** Not needed: all values are in SI units.",
-    "**Substitution.** $F=\\dfrac{ {{m}}\\,\\text{kg}\\cdot({{v1}}\\,\\text{m/s}+{{v2}}\\,\\text{m/s}) }{ {{dt}}\\,\\text{s} }$",
+    "**Substitution.** $F=\\dfrac{ {{m}}\\,\\text{kg}\\cdot({{v1}}+{{v2}})\\,\\text{m/s} }{ {{dt}}\\,\\text{s} }$",
     "**Answer.** $F={{a}}\\,\\text{N}$, directed away from the wall. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The impulse matches the change in momentum: ${{a}}\\,\\text{N}\\cdot{{dt}}\\,\\text{s}\\approx{{m}}\\,\\text{kg}\\cdot({{v1}}+{{v2}})\\,\\text{m/s}$."
    ]

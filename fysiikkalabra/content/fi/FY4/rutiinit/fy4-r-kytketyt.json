@@ -33,7 +33,7 @@
     "**Periaate.** Lanka ei veny, joten kappaleilla on sama kiihtyvyys $a$. Lanka ja väkipyörä ovat kevyitä, joten jännitysvoima $T$ on langan molemmissa päissä sama. Kummallekin kirjoitetaan liikeyhtälö $\\Sigma F=ma$.",
     "**Kaava.** Kärry ja punnus: $T=m_1a$ ja $m_2g-T=m_2a$. Yhteenlaskettuina $a=\\dfrac{m_2g}{m_1+m_2}$, ja kärryn yhtälöstä $T=m_1a=\\dfrac{m_1m_2g}{m_1+m_2}$.",
     "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina.",
-    "**Sijoitus.** $T=\\dfrac{ {{m1}}\\,\\text{kg}\\cdot{{m2}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }{ {{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg} }$",
+    "**Sijoitus.** $T=\\dfrac{ {{m1}}\\cdot{{m2}}\\cdot{{g}} }{ {{m1}}+{{m2}} }\\,\\dfrac{\\text{kg}\\cdot\\text{m}}{\\text{s}^{2}}$",
     "**Vastaus.** $T={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Jännitysvoima on pienempi kuin punnuksen paino $m_2g$, koska punnus kiihtyy alaspäin."
    ]

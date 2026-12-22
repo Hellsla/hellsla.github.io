@@ -15,8 +15,8 @@
     "**Periaate.** Valitaan nollataso (korkeus, jossa potentiaalienergia on nolla) alas. Alussa on vain potentiaalienergiaa ja lopussa vain liike-energiaa. Liikettä vastustavat voimat tekevät negatiivisen työn $W$. Siksi mekaaninen energia (liike-energia ja potentiaalienergia yhteensä) pienenee määrän $|W|$. Se muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
     "**Kaava.** $mgh+W=\\tfrac12mv^2$, joten $|W|=mgh-\\tfrac12mv^2$",
     "**Muunnokset.** Ei tarvita: kaikki arvot ovat SI-yksiköissä.",
-    "**Laskeminen.** $|W|=\\left({{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}-\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\right)$",
-    "**Vastaus.** $|W|={{a}}\\,\\text{J}$. Massassa, korkeudessa ja nopeudessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Laskeminen.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$ ja $E_\\text{k}=\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2$, joten $|W|=E_\\text{p}-E_\\text{k}$.",
+    "**Vastaus.** $|W|={{a}}\\,\\text{J}$. Massassa, korkeudessa ja nopeudessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Häviö ja liike-energia ovat yhteensä alun potentiaalienergia: ${{a}}\\,\\text{J}+\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\approx{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$."
    ]
   },
@@ -33,8 +33,8 @@
     "**Periaate.** Valitaan nollataso (korkeus, jossa potentiaalienergia on nolla) alas. Alussa on vain potentiaalienergiaa ja lopussa vain liike-energiaa. Liikettä vastustavat voimat tekevät negatiivisen työn $W$. Siksi mekaaninen energia (liike-energia ja potentiaalienergia yhteensä) pienenee määrän $|W|$. Se muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
     "**Kaava.** $mgh+W=\\tfrac12mv^2$, joten $|W|=mgh-\\tfrac12mv^2$",
     "**Muunnokset.** Tulos muunnetaan kilojouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
-    "**Laskeminen.** $|W|=\\left({{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}-\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\right)\\cdot\\dfrac{1\\,\\text{kJ}}{1000\\,\\text{J}}$",
-    "**Vastaus.** $|W|={{a}}\\,\\text{kJ}$. Massassa, korkeudessa ja nopeudessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Laskeminen.** $E_\\text{p}={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$ ja $E_\\text{k}=\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2$, joten $|W|=E_\\text{p}-E_\\text{k}$.",
+    "**Vastaus.** $|W|={{a}}\\,\\text{kJ}$. Massassa, korkeudessa ja nopeudessa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Häviö ja liike-energia ovat yhteensä alun potentiaalienergia: ${{a}}\\cdot1000\\,\\text{J}+\\tfrac12\\cdot{{m}}\\,\\text{kg}\\cdot({{v}}\\,\\text{m/s})^2\\approx{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^2\\cdot{{h}}\\,\\text{m}$."
    ]
   }

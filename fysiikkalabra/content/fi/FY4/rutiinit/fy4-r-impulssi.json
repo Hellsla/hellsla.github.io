@@ -16,7 +16,7 @@
     "**Periaate.** Impulssiperiaatteen mukaan seinän voiman impulssi on yhtä suuri kuin pallon liikemäärän muutos. Valitaan positiiviseksi suunta seinästä poispäin, jolloin nopeus muuttuu arvosta $-v_1$ arvoon $+v_2$.",
     "**Kaava.** $F\\Delta t=mv_2-(-mv_1)$, joten $F=\\dfrac{m(v_1+v_2)}{\\Delta t}$",
     "**Muunnokset.** Ei tarvita: kaikki arvot ovat SI-yksiköissä.",
-    "**Sijoitus.** $F=\\dfrac{ {{m}}\\,\\text{kg}\\cdot({{v1}}\\,\\text{m/s}+{{v2}}\\,\\text{m/s}) }{ {{dt}}\\,\\text{s} }$",
+    "**Sijoitus.** $F=\\dfrac{ {{m}}\\,\\text{kg}\\cdot({{v1}}+{{v2}})\\,\\text{m/s} }{ {{dt}}\\,\\text{s} }$",
     "**Vastaus.** $F={{a}}\\,\\text{N}$, suunta seinästä poispäin. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Impulssi vastaa liikemäärän muutosta: ${{a}}\\,\\text{N}\\cdot{{dt}}\\,\\text{s}\\approx{{m}}\\,\\text{kg}\\cdot({{v1}}+{{v2}})\\,\\text{m/s}$."
    ]

@@ -33,7 +33,7 @@
     "**Principle.** The string does not stretch, so the bodies have the same acceleration $a$. The string and the pulley are light, so the tension force $T$ is the same at both ends of the string. For each one, write the equation of motion $\\Sigma F=ma$.",
     "**Formula.** Cart and weight: $T=m_1a$ and $m_2g-T=m_2a$. Adding them gives $a=\\dfrac{m_2g}{m_1+m_2}$, and from the cart's equation $T=m_1a=\\dfrac{m_1m_2g}{m_1+m_2}$.",
     "**Conversions.** None needed: the masses are in kilograms.",
-    "**Substitution.** $T=\\dfrac{ {{m1}}\\,\\text{kg}\\cdot{{m2}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2} }{ {{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg} }$",
+    "**Substitution.** $T=\\dfrac{ {{m1}}\\cdot{{m2}}\\cdot{{g}} }{ {{m1}}+{{m2}} }\\,\\dfrac{\\text{kg}\\cdot\\text{m}}{\\text{s}^{2}}$",
     "**Answer.** $T={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness check.** The tension force is smaller than the weight $m_2g$ of the hanging mass, because the mass accelerates downwards."
    ]

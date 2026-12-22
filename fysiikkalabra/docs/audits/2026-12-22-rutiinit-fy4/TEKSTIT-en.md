@@ -74,7 +74,7 @@
 
 - juoksijat: On a straight running track two runners are ${{d}}\,\text{m}$ apart. They start at the same time and run towards each other with speeds ${{v1}}\,\text{m/s}$ and ${{v2}}\,\text{m/s}$.
 - pyorailijat: On a straight cycle path two cyclists are ${{d}}\,\text{m}$ apart. They start at the same time and ride towards each other with speeds ${{v1}}\,\text{m/s}$ and ${{v2}}\,\text{m/s}$.
-- veneet: On a calm lake two rowing boats are ${{d}}\,\text{m}$ apart. They start at the same time and row towards each other with speeds ${{v1}}\,\text{m/s}$ and ${{v2}}\,\text{m/s}$.
+- veneet: On a calm lake two racing rowing boats are ${{d}}\,\text{m}$ apart. They start at the same time and row towards each other with speeds ${{v1}}\,\text{m/s}$ and ${{v2}}\,\text{m/s}$.
 
 **Kysymys:** How long does it take until they meet?
 
@@ -123,9 +123,9 @@
 
 ### Variantti `alkunopeus`
 
-![A sketch in (t, v) axes: the velocity grows in a straight line from v₀ to v. The area under the line is made of a rectangle v₀t and a triangle ½at·t.](../../../assets/pics/fy4/rutiini-matka.webp)
+![A sketch in (t, v) axes: the velocity grows in a straight line from v₀ to v during the time t. The area under the line is shaded.](../../../assets/pics/fy4/rutiini-matka.webp)
 
-**Kuvan vaihtoehtoinen teksti:** A sketch in (t, v) axes: the velocity grows in a straight line from v₀ to v. The area under the line is made of a rectangle v₀t and a triangle ½at·t.
+**Kuvan vaihtoehtoinen teksti:** A sketch in (t, v) axes: the velocity grows in a straight line from v₀ to v during the time t. The area under the line is shaded.
 
 **Esimerkki:** A car is moving at $4.00\,\text{m/s}$ and accelerates uniformly with acceleration $1.50\,\text{m/s}^2$ for a time of $6.00\,\text{s}$. How far does it travel in this time?
 
@@ -185,26 +185,26 @@
 
 ### Variantti `kytketyt-a`
 
-![A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Above the cart, arrows for velocity and acceleration point to the right. Next to this are the free-body diagrams of the cart and the weight.](../../../assets/pics/fy4/rutiini-kytketyt.webp)
+![A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Next to it are free-body diagrams: the cart (normal force N, weight G1, tension T1) and the weight (tension T2 upwards, weight G2 downwards).](../../../assets/pics/fy4/rutiini-kytketyt.webp)
 
-**Kuvan vaihtoehtoinen teksti:** A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Above the cart, arrows for velocity and acceleration point to the right. Next to this are the free-body diagrams of the cart and the weight.
+**Kuvan vaihtoehtoinen teksti:** A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Next to it are free-body diagrams: the cart (normal force N, weight G1, tension T1) and the weight (tension T2 upwards, weight G2 downwards).
 
-**Esimerkki:** A string is tied to a light cart on a table (mass $m_1=$ $0.800\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ $0.200\,\text{kg}$. There is no friction or air resistance, the string is light and $g=9.81\,\text{m/s}^{2}$. What is the acceleration of the cart?
+**Esimerkki:** A string is tied to a light cart on a table (mass $m_1=$ $0.800\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ $0.200\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g=9.81\,\text{m/s}^{2}$. What is the acceleration of the cart?
 
 **Vastaus:** 1.96 m/s²
 
 **Tilanteet:**
 
-- pieni: A string is tied to a light cart on a table (mass $m_1=$ ${{m1}}\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and $g={{g}}\,\text{m/s}^{2}$.
-- kuormattu: A loaded cart of mass $m_1=$ ${{m1}}\,\text{kg}$ is on a table. A string runs from it over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and $g={{g}}\,\text{m/s}^{2}$.
-- mittaus: In a physics measurement, a cart (mass $m_1=$ ${{m1}}\,\text{kg}$) moves on a table while a hanging weight (mass $m_2=$ ${{m2}}\,\text{kg}$) pulls it with a string that runs over a pulley. There is no friction or air resistance, the string is light and $g={{g}}\,\text{m/s}^{2}$.
+- pieni: A string is tied to a light cart on a table (mass $m_1=$ ${{m1}}\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
+- kuormattu: A loaded cart of mass $m_1=$ ${{m1}}\,\text{kg}$ is on a table. A string runs from it over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
+- mittaus: In a physics measurement, a cart (mass $m_1=$ ${{m1}}\,\text{kg}$) moves on a table while a hanging weight (mass $m_2=$ ${{m2}}\,\text{kg}$) pulls it with a string that runs over a pulley. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
 
 **Kysymys:** What is the acceleration of the cart?
 
 **Ratkaisu:**
 
 1. **Given and asked.** Given: $m_1={{m1}}\,\text{kg}$, $m_2={{m2}}\,\text{kg}$, $g={{g}}\,\text{m/s}^{2}$. Asked: the acceleration $a$.
-2. **Principle.** The bodies are tied to the same string, so they have the same acceleration $a$ and the same tension force $T$. For each one, write the equation of motion $\Sigma F=ma$ from Newton's second law.
+2. **Principle.** The string does not stretch, so the bodies have the same acceleration $a$. The string and the pulley are light, so the tension force $T$ is the same at both ends of the string. For each one, write the equation of motion $\Sigma F=ma$ from Newton's second law.
 3. **Formula.** Cart and weight: $T=m_1a$ and $m_2g-T=m_2a$. Adding the equations cancels $T$: $m_2g=(m_1+m_2)a$, so $a=\dfrac{m_2g}{m_1+m_2}$.
 4. **Conversions.** None needed: the masses are in kilograms.
 5. **Substitution.** $a=\dfrac{ {{m2}}\,\text{kg}\cdot{{g}}\,\text{m/s}^{2} }{ {{m1}}\,\text{kg}+{{m2}}\,\text{kg} }$
@@ -213,29 +213,29 @@
 
 ### Variantti `kytketyt-t`
 
-![A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Above the cart, arrows for velocity and acceleration point to the right. Next to this are the free-body diagrams of the cart and the weight.](../../../assets/pics/fy4/rutiini-kytketyt.webp)
+![A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Next to it are free-body diagrams: the cart (normal force N, weight G1, tension T1) and the weight (tension T2 upwards, weight G2 downwards).](../../../assets/pics/fy4/rutiini-kytketyt.webp)
 
-**Kuvan vaihtoehtoinen teksti:** A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Above the cart, arrows for velocity and acceleration point to the right. Next to this are the free-body diagrams of the cart and the weight.
+**Kuvan vaihtoehtoinen teksti:** A cart of mass m1 is on a table, and a string tied to it runs over a pulley to a hanging weight of mass m2. Next to it are free-body diagrams: the cart (normal force N, weight G1, tension T1) and the weight (tension T2 upwards, weight G2 downwards).
 
-**Esimerkki:** A string is tied to a light cart on a table (mass $m_1=$ $0.800\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ $0.200\,\text{kg}$. There is no friction or air resistance, the string is light and $g=9.81\,\text{m/s}^{2}$. What is the tension force in the string?
+**Esimerkki:** A string is tied to a light cart on a table (mass $m_1=$ $0.800\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ $0.200\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g=9.81\,\text{m/s}^{2}$. What is the tension force in the string?
 
 **Vastaus:** 1.57 N
 
 **Tilanteet:**
 
-- pieni: A string is tied to a light cart on a table (mass $m_1=$ ${{m1}}\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and $g={{g}}\,\text{m/s}^{2}$.
-- kuormattu: A loaded cart of mass $m_1=$ ${{m1}}\,\text{kg}$ is on a table. A string runs from it over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and $g={{g}}\,\text{m/s}^{2}$.
-- mittaus: In a physics measurement, a cart (mass $m_1=$ ${{m1}}\,\text{kg}$) moves on a table while a hanging weight (mass $m_2=$ ${{m2}}\,\text{kg}$) pulls it with a string that runs over a pulley. There is no friction or air resistance, the string is light and $g={{g}}\,\text{m/s}^{2}$.
+- pieni: A string is tied to a light cart on a table (mass $m_1=$ ${{m1}}\,\text{kg}$). The string runs over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
+- kuormattu: A loaded cart of mass $m_1=$ ${{m1}}\,\text{kg}$ is on a table. A string runs from it over a pulley to a hanging weight of mass $m_2=$ ${{m2}}\,\text{kg}$. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
+- mittaus: In a physics measurement, a cart (mass $m_1=$ ${{m1}}\,\text{kg}$) moves on a table while a hanging weight (mass $m_2=$ ${{m2}}\,\text{kg}$) pulls it with a string that runs over a pulley. There is no friction or air resistance, the string is light and does not stretch, the pulley is light and $g={{g}}\,\text{m/s}^{2}$.
 
 **Kysymys:** What is the tension force in the string?
 
 **Ratkaisu:**
 
 1. **Given and asked.** Given: $m_1={{m1}}\,\text{kg}$, $m_2={{m2}}\,\text{kg}$, $g={{g}}\,\text{m/s}^{2}$. Asked: the tension force $T$ in the string.
-2. **Principle.** The bodies are tied to the same string, so they have the same acceleration $a$ and the same tension force $T$. For each one, write the equation of motion $\Sigma F=ma$.
+2. **Principle.** The string does not stretch, so the bodies have the same acceleration $a$. The string and the pulley are light, so the tension force $T$ is the same at both ends of the string. For each one, write the equation of motion $\Sigma F=ma$.
 3. **Formula.** Cart and weight: $T=m_1a$ and $m_2g-T=m_2a$. Adding them gives $a=\dfrac{m_2g}{m_1+m_2}$, and from the cart's equation $T=m_1a=\dfrac{m_1m_2g}{m_1+m_2}$.
 4. **Conversions.** None needed: the masses are in kilograms.
-5. **Substitution.** $T=\dfrac{ {{m1}}\,\text{kg}\cdot{{m2}}\,\text{kg}\cdot{{g}}\,\text{m/s}^{2} }{ {{m1}}\,\text{kg}+{{m2}}\,\text{kg} }$
+5. **Substitution.** $T=\dfrac{ {{m1}}\cdot{{m2}}\cdot{{g}} }{ {{m1}}+{{m2}} }\,\dfrac{\text{kg}\cdot\text{m}}{\text{s}^{2}}$
 6. **Answer.** $T={{a}}\,\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
 7. **Reasonableness check.** The tension force is smaller than the weight $m_2g$ of the hanging mass, because the mass accelerates downwards.
 
@@ -257,7 +257,7 @@
 **Tilanteet:**
 
 - jousi: Two carts at rest are pushed apart by a compressed spring on a horizontal track. The mass of cart 1 is ${{m1}}\,\text{kg}$ and the mass of cart 2 is ${{m2}}\,\text{kg}$. Cart 1 gets a speed of ${{v1}}\,\text{m/s}$. Friction is ignored.
-- magneetit: Two small carts have magnets that repel each other. The carts are held facing each other and then released. The mass of cart 1 is ${{m1}}\,\text{kg}$, the mass of cart 2 is ${{m2}}\,\text{kg}$, and cart 1 gets a speed of ${{v1}}\,\text{m/s}$. Friction is ignored.
+- magneetit: Two small carts have magnets that repel each other. The carts are held on a horizontal track facing each other and then released. The mass of cart 1 is ${{m1}}\,\text{kg}$, the mass of cart 2 is ${{m2}}\,\text{kg}$, and cart 1 gets a speed of ${{v1}}\,\text{m/s}$. Friction is ignored.
 - liukurit: On an air track, two glider carts at rest are pushed apart by a spring. The mass of cart 1 is ${{m1}}\,\text{kg}$ and the mass of cart 2 is ${{m2}}\,\text{kg}$. Cart 1 gets a speed of ${{v1}}\,\text{m/s}$. There is no friction.
 
 **Kysymys:** What speed does cart 2 get?
@@ -369,7 +369,7 @@
 2. **Principle.** Choose the zero level at the bottom. At the start there is only potential energy and at the end only kinetic energy. The resistive forces do negative work $W$, so the mechanical energy decreases by $|W|$: it becomes internal energy, which is transferred to the surroundings as heat.
 3. **Formula.** $mgh+W=\tfrac12mv^2$, so $|W|=mgh-\tfrac12mv^2$
 4. **Conversions.** Not needed: all values are in SI units.
-5. **Substitution.** $|W|=\left({{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}-\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\right)$
+5. **Substitution.** $E_\text{p}={{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$ and $E_\text{k}=\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2$, so $|W|=E_\text{p}-E_\text{k}$.
 6. **Answer.** $|W|={{a}}\,\text{J}$. The mass, height and speed have {{sn}} significant figures, so the answer has {{sn}}.
 7. **Reasonableness.** The lost energy and the kinetic energy add up to the initial potential energy: ${{a}}\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$.
 
@@ -397,7 +397,7 @@
 2. **Principle.** Choose the zero level at the bottom. At the start there is only potential energy and at the end only kinetic energy. The resistive forces do negative work $W$, so the mechanical energy decreases by $|W|$: it becomes internal energy, which is transferred to the surroundings as heat.
 3. **Formula.** $mgh+W=\tfrac12mv^2$, so $|W|=mgh-\tfrac12mv^2$
 4. **Conversions.** The result is converted to kilojoules: $1\,\text{kJ}=1000\,\text{J}$.
-5. **Substitution.** $|W|=\left({{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}-\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\right)\cdot\dfrac{1\,\text{kJ}}{1000\,\text{J}}$
+5. **Substitution.** $E_\text{p}={{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$ and $E_\text{k}=\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2$, so $|W|=E_\text{p}-E_\text{k}$.
 6. **Answer.** $|W|={{a}}\,\text{kJ}$. The mass, height and speed have {{sn}} significant figures, so the answer has {{sn}}.
 7. **Reasonableness.** The lost energy and the kinetic energy add up to the initial potential energy: ${{a}}\cdot1000\,\text{J}+\tfrac12\cdot{{m}}\,\text{kg}\cdot({{v}}\,\text{m/s})^2\approx{{m}}\,\text{kg}\cdot{{g}}\,\text{m/s}^2\cdot{{h}}\,\text{m}$.
 
@@ -417,9 +417,9 @@
 
 ### Variantti `voima`
 
-![A ball before and after hitting a wall: it first moves towards the wall and then away from it. The change in momentum and the impulse point away from the wall.](../../../assets/pics/fy4/rutiini-impulssi.en.webp)
+![A ball before and after hitting a wall: it first moves towards the wall and then away from it. The momentum arrow p after the bounce is shorter than the arrow p₀ before it.](../../../assets/pics/fy4/rutiini-impulssi.en.webp)
 
-**Kuvan vaihtoehtoinen teksti:** A ball before and after hitting a wall: it first moves towards the wall and then away from it. The change in momentum and the impulse point away from the wall.
+**Kuvan vaihtoehtoinen teksti:** A ball before and after hitting a wall: it first moves towards the wall and then away from it. The momentum arrow p after the bounce is shorter than the arrow p₀ before it.
 
 **Esimerkki:** A football with a mass of $0.430\,\text{kg}$ hits a wall horizontally at $12.0\,\text{m/s}$ and bounces straight back at $8.00\,\text{m/s}$. The contact lasts $0.0150\,\text{s}$. What is the magnitude of the average force that the wall exerts on the ball? Give the answer in $\text{N}$.
 
@@ -440,7 +440,7 @@
 2. **Principle.** By the impulse–momentum theorem the impulse of the wall's force equals the change in the ball's momentum. Take the direction away from the wall as positive: the velocity changes from $-v_1$ to $+v_2$.
 3. **Formula.** $F\Delta t=mv_2-(-mv_1)$, so $F=\dfrac{m(v_1+v_2)}{\Delta t}$
 4. **Conversions.** Not needed: all values are in SI units.
-5. **Substitution.** $F=\dfrac{ {{m}}\,\text{kg}\cdot({{v1}}\,\text{m/s}+{{v2}}\,\text{m/s}) }{ {{dt}}\,\text{s} }$
+5. **Substitution.** $F=\dfrac{ {{m}}\,\text{kg}\cdot({{v1}}+{{v2}})\,\text{m/s} }{ {{dt}}\,\text{s} }$
 6. **Answer.** $F={{a}}\,\text{N}$, directed away from the wall. The given values have {{sn}} significant figures, so the answer has {{sn}}.
 7. **Reasonableness.** The impulse matches the change in momentum: ${{a}}\,\text{N}\cdot{{dt}}\,\text{s}\approx{{m}}\,\text{kg}\cdot({{v1}}+{{v2}})\,\text{m/s}$.
 
