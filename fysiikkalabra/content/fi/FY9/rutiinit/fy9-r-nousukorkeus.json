@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Nousukorkeus energiaperiaatteella",
+ "variantit": {
+  "nk-ms": {
+   "tilanne": {
+    "pallo": "Pallo heitetään suoraan ylös. Lähtönopeus on ${{v}}\\,\\text{m/s}$.",
+    "nuoli": "Nuoli ammutaan suoraan ylös. Lähtönopeus on ${{v}}\\,\\text{m/s}$.",
+    "trampoliini": "Hyppääjä ponnahtaa trampoliinista suoraan ylös. Lähtönopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Kuinka korkealle lähtökohdan yläpuolelle se nousee? Anna vastaus metreinä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: nousukorkeus $h$.",
+    "**Periaate.** Ilmanvastusta ja kitkaa ei oteta huomioon, joten mekaaninen energia säilyy. Ylimmässä kohdassa liike-energia on muuttunut potentiaalienergiaksi.",
+    "**Kaava.** $\\tfrac12 mv^2=mgh$, josta $h=\\dfrac{v^2}{2g}$",
+    "**Muunnokset.** Ei tarvita: nopeus on yksikössä $\\text{m/s}$.",
+    "**Sijoitus.** $h=\\dfrac{({{v}}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}$",
+    "**Vastaus.** $h={{a}}\\,\\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\sqrt{2gh}\\approx\\sqrt{2\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{a}}\\,\\text{m} }\\approx{{v}}\\,\\text{m/s}$. Massa supistuu pois, joten korkeus ei riipu massasta."
+   ]
+  },
+  "nk-kmh": {
+   "tilanne": {
+    "pyora": "Pyöräilijä rullaa polkematta ylämäkeen. Lähtönopeus on ${{v}}\\,\\text{km/h}$.",
+    "pallo": "Pallo potkaistaan suoraan ylös. Lähtönopeus on ${{v}}\\,\\text{km/h}$.",
+    "skeitti": "Rullalautailija rullaa ylös ramppia. Lähtönopeus on ${{v}}\\,\\text{km/h}$."
+   },
+   "kysymys": "Kuinka korkealle lähtökohdan yläpuolelle se nousee? Anna vastaus metreinä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{km/h}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: nousukorkeus $h$.",
+    "**Periaate.** Ilmanvastusta ja kitkaa ei oteta huomioon, joten mekaaninen energia säilyy. Ylimmässä kohdassa liike-energia on muuttunut potentiaalienergiaksi.",
+    "**Kaava.** $\\tfrac12 mv^2=mgh$, josta $h=\\dfrac{v^2}{2g}$",
+    "**Muunnokset.** Nopeus muunnetaan yksikköön $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}$.",
+    "**Sijoitus.** $h=\\dfrac{(\\frac{ {{v}} }{3{,}6}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}$",
+    "**Vastaus.** $h={{a}}\\,\\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\sqrt{2gh}\\approx\\sqrt{2\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{a}}\\,\\text{m} }\\approx{{v}}\\,\\text{km/h}$. Massa supistuu pois, joten korkeus ei riipu massasta."
+   ]
+  },
+  "nk-cm": {
+   "tilanne": {
+    "sammakko": "Sammakko hyppää suoraan ylös. Lähtönopeus on ${{v}}\\,\\text{m/s}$.",
+    "koripallo": "Koripalloilija ponnistaa suoraan ylös. Tarkastele painopisteen liikettä. Lähtönopeus on ${{v}}\\,\\text{m/s}$.",
+    "heinasirkka": "Heinäsirkka ponnahtaa suoraan ylös. Lähtönopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Kuinka monta senttimetriä painopiste nousee lähtökohdasta?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: nousukorkeus $h$.",
+    "**Periaate.** Ilmanvastusta ja kitkaa ei oteta huomioon, joten mekaaninen energia säilyy. Ylimmässä kohdassa liike-energia on muuttunut potentiaalienergiaksi.",
+    "**Kaava.** $\\tfrac12 mv^2=mgh$, josta $h=\\dfrac{v^2}{2g}$",
+    "**Muunnokset.** Tulos muunnetaan senttimetreiksi: $1\\,\\text{m}=100\\,\\text{cm}$.",
+    "**Sijoitus.** $h=\\dfrac{({{v}}\\,\\text{m/s})^2}{2\\cdot{{g}}\\,\\text{m/s}^{2}}\\cdot\\dfrac{100\\,\\text{cm}}{1\\,\\text{m}}$",
+    "**Vastaus.** $h={{a}}\\,\\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\sqrt{2gh}\\approx\\sqrt{2\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{a}}\\cdot0{,}01\\,\\text{m} }\\approx{{v}}\\,\\text{m/s}$. Massa supistuu pois, joten korkeus ei riipu massasta."
+   ]
+  }
+ },
+ "virheet": {
+  "nk-ms-ilman-puolikasta": "Kerroin $\\tfrac12$ liike-energiasta puuttuu. Yhtälöstä $\\tfrac12 mv^2=mgh$ saadaan $h=\\dfrac{v^2}{2g}$.",
+  "nk-ms-ei-neliota": "Nopeus pitää korottaa toiseen, koska liike-energia on verrannollinen nopeuden neliöön.",
+  "nk-kmh-ei-ms": "Nopeus on vielä yksikössä $\\text{km/h}$. Muunna se yksikköön $\\text{m/s}$ jakamalla luvulla $3{,}6$.",
+  "nk-kmh-ilman-puolikasta": "Kerroin $\\tfrac12$ liike-energiasta puuttuu. Yhtälöstä $\\tfrac12 mv^2=mgh$ saadaan $h=\\dfrac{v^2}{2g}$.",
+  "nk-cm-ei-cm": "Tulos on vielä metreinä. Kysytty yksikkö on senttimetri: $1\\,\\text{m}=100\\,\\text{cm}$.",
+  "nk-cm-ei-neliota": "Nopeus pitää korottaa toiseen, koska liike-energia on verrannollinen nopeuden neliöön."
+ }
+}

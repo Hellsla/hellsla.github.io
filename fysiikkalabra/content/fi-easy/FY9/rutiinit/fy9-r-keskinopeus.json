@@ -61,7 +61,7 @@
   "kv-ms-kertolasku": "Älä kerro matkaa ajalla. Keskinopeus on matka jaettuna ajalla.",
   "kv-kmh-ei-kmh": "Tulos on vielä yksikössä $\\text{m/s}$. Kysytty yksikkö on $\\text{km/h}$: $1\\,\\text{m/s}=3{,}6\\,\\text{km/h}$.",
   "kv-kmh-jako36": "Muunnos meni väärin päin. Kun muutat $\\text{m/s}$ yksiköksi $\\text{km/h}$, kerro luvulla $3{,}6$.",
-  "kv-km-min-ei-h": "Aika on vielä minuutteina. Muunna aika tunneiksi: $1\\,\\text{h}=60\\,\\text{min}$.",
+  "kv-km-min-ei-h": "Aika on vielä minuutteina. Vastaus on yksikössä $\\text{km/h}$, joten muunna aika tunneiksi: $1\\,\\text{h}=60\\,\\text{min}$.",
   "kv-km-min-kerto-h": "Älä kerro matkaa ajalla. Keskinopeus on matka jaettuna ajalla."
  }
 }
