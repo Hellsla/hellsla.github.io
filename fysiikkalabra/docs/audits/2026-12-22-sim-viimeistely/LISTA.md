@@ -6,7 +6,7 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 **Rajaus:** mukana fysiikan virheet, kielivirheet, tekstin, kuvan ja koodin ristiriidat sekä simulaatioviat. Pois jätetty pedagogiset ehdotukset (rakenne, häiriövaihtoehdot, kappaleiden pituus), "näin voi jäädä" -huomiot ja opettajan jo ratkaisemat kohdat.
 
-**Yhteensä 74 kohtaa:** fysiikka 37, kieli 18, ristiriita 14, grafiikka tai käyttöliittymä 5. Fysiikkakohdat on merkitty **[FYSIIKKA]**. Numerointi on alkuperäinen, joten pois jätetyt numerot puuttuvat (ks. lopusta). Lista on tarkistettu erikseen, ja jokainen tarkistuksen muutos on luettu uudelleen lähteestä. Avoimet PR:t korjaavat kokonaan 2 kohtaa.
+**Yhteensä 73 kohtaa:** fysiikka 36, kieli 18, ristiriita 14, grafiikka tai käyttöliittymä 5. Fysiikkakohdat on merkitty **[FYSIIKKA]**. Numerointi on alkuperäinen, joten pois jätetyt numerot puuttuvat (ks. lopusta). Lista on tarkistettu erikseen, ja jokainen tarkistuksen muutos on luettu uudelleen lähteestä. Avoimet PR:t korjaavat kokonaan 2 kohtaa.
 
 ## Omat laskut
 
@@ -82,15 +82,6 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - fi: `content/fi/FY3/fy3-7/inquiry.json:401`: `koska aikojen erotus $15{,}0\\,\\text{min}$ ja teho $1500\\,\\text{W}$ on annettu kolmella numerolla` → `koska aikojen erotus $15{,}0\\,\\text{min}$ on annettu kolmella numerolla`
 - en: `content/en/FY3/fy3-7/inquiry.json:404`: `because the time difference $15.0\\,\\text{min}$ and the power $1500\\,\\text{W}$ are given to three figures` → `because the time difference $15.0\\,\\text{min}$ is given to three figures`
 - fi-easy: `content/fi-easy/FY3/fy3-7/inquiry.json:404`: `koska aikojen erotus $15{,}0\\,\\text{min}$ ja teho $1500\\,\\text{W}$ on annettu kolmella numerolla` → `koska aikojen erotus $15{,}0\\,\\text{min}$ on annettu kolmella numerolla`
-- **Avoin PR:** ei
-
-### 7. fy3-7 [FYSIIKKA]
-
-- **Vika:** Taulukon kylläisen höyryn paine 10 °C:ssa on 1,227 kPa; monissa taulukoissa 1,228 kPa.
-- **Korjaus:** Ei muutosta ennen kuin MAFYn arvo on katsottu (avoin kysymys 4).
-- fi: `content/fi/FY3/fy3-7/lesson.md:89`: nyt `1{,}227`
-- en: `content/en/FY3/fy3-7/lesson.md:89`: nyt `1.227`
-- fi-easy: `content/fi-easy/FY3/fy3-7/lesson.md:89`: nyt `1{,}227`
 - **Avoin PR:** ei
 
 ### 9. fy3-11 [ristiriita]
@@ -309,6 +300,10 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - **Korjaus:** Selite tilanteen mukaan (sim.js + lang).
 - `assets/sims/fy5/fy5-11/sim.js:73`: nyt `p.createP(__('selite'))`
 - Kuva: `docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-11-ennen-jalkeen.png`
+- **Ehdotetut selitteet** (hyväksyttävä erikseen; `lang/`-muutos yksinään):
+  - `selite_koysi` (köysi): fi "Nuoli näyttää pulssin kulkusuunnan." · en "The arrow shows the direction in which the pulse travels." · fi-easy "Nuoli näyttää, mihin suuntaan pulssi kulkee."
+  - `selite_seina` (aallot ja seinä): fi "Sininen: tuleva aalto, vihreä: heijastunut aalto." · en "Blue: incoming wave, green: reflected wave." · fi-easy sama kuin fi.
+  - `selite_allas` (rako ja este): fi "Aalto tulee altaaseen vasemmalta." · en "The wave enters the basin from the left." · fi-easy "Aalto tulee altaaseen vasemmalta."
 - **Avoin PR:** ei
 
 ### 34. fy5-11 [ristiriita]
@@ -451,6 +446,9 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - **Korjaus:** Selite piirin mukaan (sim.js + lang).
 - `assets/sims/fy6/fy6-14/sim.js:63`: nyt `__('selite')`
 - Kuva: `docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-14-ennen-jalkeen.png`
+- **Ehdotetut selitteet** (hyväksyttävä erikseen; `lang/`-muutos yksinään):
+  - `selite_led`: fi "Violetti nuoli: sähkövirran suunta." · en "Purple arrow: direction of the electric current." · fi-easy "Violetti nuoli: virran suunta."
+  - `selite_kenno`: nykyinen `selite` sellaisenaan kaikilla kolmella kielellä ("Violetti nuoli: … Oranssi suorakulmio: …").
 - **Avoin PR:** ei
 
 
@@ -723,7 +721,7 @@ Sisältöpohjaiset PR:t kurssin mukaan, kukin vasta saman kurssin avoimen PR:n j
 
 1. **FY1**: 2 kohtaa (1–2), joista simulaatiokoodia 0; odottaa: #1519.
 2. **FY2**: 3 kohtaa (3–5), joista simulaatiokoodia 0; odottaa: #1767, #1763.
-3. **FY3**: 3 kohtaa (6–9), joista simulaatiokoodia 0; odottaa: #1769, #1764.
+3. **FY3**: 2 kohtaa (6, 9), joista simulaatiokoodia 0; odottaa: #1769, #1764.
 4. **FY4**: 14 kohtaa (10–23), joista simulaatiokoodia 2; odottaa: #1755.
 5. **FY5**: 10 kohtaa (24–35), joista simulaatiokoodia 2; odottaa: #1756.
 6. **FY6**: 14 kohtaa (37–51), joista simulaatiokoodia 1; odottaa: #1766.
@@ -739,13 +737,14 @@ Fysiikkatekstien sanamuodot tarvitsevat opettajan hyväksynnän (B-erä) ennen y
 1. fy7-15: piirretäänkö säde, kun intensiteetti on nolla? **Suositus:** ei.
 2. fy7-5: tasoitetaanko kenttäalueen sävy (molemmat liukuvärit)? **Suositus:** kyllä, kenttä on homogeeninen.
 3. fy7-5: poistetaanko erotusosamäärä hetkellisen arvon perustelusta? **Suositus:** kyllä, listan sanamuodolla.
-4. fy3-7 (kohta 7): onko kylläisen höyryn paine 10 °C:ssa 1,227 vai 1,228 kPa? **Opettaja katsoo arvon MAFYn taulukosta**; muutetaan vain lesson.md:89 (kaikki kielet), jos se poikkeaa.
+4. fy3-7 (kohta 7): **ratkaistu.** MAFY-taulukot (mafytaulukot.fi) → Fysiikka → Lämpöoppi → "Kylläisen vesihöyryn paine ja tiheys", luettu 2026-12-22: 10 °C: paine 1,227 kPa (tiheys 9,41 g/m³). Luvun arvo on oikein.
 5. fy4-1: vaihdetaanko check-3:n yksikkökriteeri käsitekriteeriksi? **Suositus:** kyllä.
 6. Matalat kohdat: **suositus:** fy2-1 "sileä" korjataan, fy4-11 "41 km/h" jätetään (kohta 18 jää listalle ilman muutosta).
 7. fy4-12 tapaus 5: piirretäänkö juoksija ja bussi? **Suositus:** kyllä.
 
 ## Tarkistuksessa pois jätetyt kohdat
 
+- 7 (fy3-7): ei vikaa. MAFY-taulukot → Fysiikka → Lämpöoppi → "Kylläisen vesihöyryn paine ja tiheys": 10 °C = 1,227 kPa, sama kuin lesson.md:89.
 - 8 (fy3-10): Alkuperäinen teksti on oikein: noste on syrjäytetyn ulkoilman paino (noin 3360 kg · g), ei 720 kg · g, joten ehdotettu uusi teksti olisi ollut väärä.
 - 27 (fy5-4): Vaadittu 0,51 verrattuna arvoon "noin 0,5": "pito on rajoilla" pitää paikkansa.
 - 30 (fy5-9): 2,010 : 2,006 on +0,199 %, joten "alle 0,2 %" on oikein.

@@ -2,7 +2,7 @@
 
 Vain kohdat, joissa suomenkielisen oppijan näkemä teksti tai kuva muuttuisi (pelkästään selkosuomea koskevat on merkitty; vain ruudunlukijalle tai englanniksi näkyvät kohdat ja koodikommentit ovat vain `LISTA.md`:ssä). Numero viittaa `LISTA.md`:hen, jossa ovat myös englanti, selkosuomi ja tarkat rivit. Mitään ei ole vielä muutettu.
 
-**Sinulta tarvitaan:** hyväksytkö fysiikkatekstien sanamuodot, ja mikä on MAFYn taulukossa kylläisen höyryn paine 10 °C:ssa (kohta 7, fy3-7: nyt 1,227 kPa)?
+**Tilanne:** tämän tiedoston kohdat on hyväksytty (B 605). Kohta 7 (fy3-7) ei vaadi muutosta: MAFYn taulukon arvo 10 °C:ssa on 1,227 kPa. Kohtien 33 ja 51 selitetekstit hyväksytään erikseen (ehdotukset `LISTA.md`:ssä).
 
 
 ## FY1
