@@ -7,7 +7,10 @@
       "text": "A kettle transforms $1.80 \\cdot 10^{5}\\,\\text{J}$ of electrical energy in $90.0\\,\\text{s}$. Calculate the power of the kettle.",
       "answer": 2000,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 16200000, "feedback": "You multiplied energy by time. Power tells how much energy is converted per second."}
+      ]
     },
     {
       "id": "fy2-3-L1-02",
@@ -15,7 +18,10 @@
       "text": "The power of an LED lamp is $8.0\\,\\text{W}$. How much energy does the lamp transform in $5.0\\,\\text{s}$?",
       "answer": 40,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.6, "feedback": "You divided power by time. Solve the definition of power for energy."}
+      ]
     },
     {
       "id": "fy2-3-L1-03",
@@ -32,7 +38,10 @@
       "figure": "fy2-3/graph-ab",
       "answer": 1500,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 500, "feedback": "You read the less steep line. The question is about the device with the steeper line."}
+      ]
     },
     {
       "id": "fy2-3-L1-05",
@@ -40,7 +49,10 @@
       "text": "The power of a heater is $1.5\\,\\text{kW}$, and it is on for $2.0\\,\\text{h}$. How much energy does it consume in kilowatt-hours?",
       "answer": 3.0,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.75, "feedback": "You divided power by time. A kilowatt-hour is a kilowatt times an hour."}
+      ]
     },
     {
       "id": "fy2-3-L1-06",
@@ -111,7 +123,10 @@
       ],
       "answer": 30,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.8, "feedback": "You divided megajoules by minutes. Convert time and energy to SI units."}
+      ]
     },
     {
       "id": "fy2-3-L1-09",
@@ -132,7 +147,10 @@
       "figure": "fy2-3/graph-ab",
       "answer": 3,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.333333, "feedback": "You formed the ratio the wrong way round. Whose line is steeper?"}
+      ]
     }
   ],
   "level2": [
@@ -143,7 +161,11 @@
       "text": "The power of an electric sauna heater is $6.0\\,\\text{kW}$, and it is on for $150\\,\\text{min}$. The price of electricity is $20\\,\\text{c/kWh}$, that is $0.20\\,\\text{€/kWh}$. How much does heating the sauna cost? Give the answer in euros.",
       "answer": 3.0,
       "unit": "€",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 180, "feedback": "You used the time in minutes. A kilowatt-hour uses hours."},
+        {"value": 15, "feedback": "This is the energy used in kilowatt-hours. The question asks for the cost."}
+      ]
     },
     {
       "id": "fy2-3-L2-02",
@@ -151,7 +173,10 @@
       "text": "A phone battery can hold $15\\,\\text{Wh}$ of energy. Give the energy in joules.",
       "answer": 54000,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 900, "feedback": "You multiplied by the number of minutes. How many seconds are there in an hour?"}
+      ]
     },
     {
       "id": "fy2-3-L2-03",
@@ -159,7 +184,10 @@
       "text": "A device consumes $0.40\\,\\text{kWh}$ of energy in $20\\,\\text{min}$. Calculate the average power of the device in watts.",
       "answer": 1200,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8, "feedback": "You multiplied energy by time. Check the unit of the product. Is it a unit of power?"}
+      ]
     },
     {
       "id": "fy2-3-L2-04",
@@ -167,7 +195,10 @@
       "text": "In a shop six emergency exit lights are on, each at a power of $1.5\\,\\text{W}$, for the whole year. A year has $8760\\,\\text{h}$. How much energy do the lights consume in a year in total? Give the answer in kilowatt-hours.",
       "answer": 79,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.14, "feedback": "This is the consumption of one light. How many lights are there?"}
+      ]
     },
     {
       "id": "fy2-3-L2-05",
@@ -365,7 +396,11 @@
       "text": "A light is on for $4.0\\,\\text{h}$ a day for the whole year, $365\\,\\text{days}$. An old incandescent bulb ($60\\,\\text{W}$) is replaced with an LED lamp ($8.0\\,\\text{W}$). The price of electricity is $20\\,\\text{c/kWh}$, that is $0.20\\,\\text{€/kWh}$. How many euros are saved in a year?",
       "answer": 15,
       "unit": "€",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17.52, "feedback": "This is the cost of the old lamp. The question asks for the saving."},
+        {"value": 2.336, "feedback": "This is the cost of the LED lamp. The question asks for the saving compared with the old one."}
+      ]
     },
     {
       "id": "fy2-3-L3-02",
@@ -381,7 +416,10 @@
       "text": "An electric car consumes $18\\,\\text{kWh}$ per hundred kilometres when driving. The car is charged from a wall socket at a power of $2.3\\,\\text{kW}$ for $8.0\\,\\text{h}$. How far can the car drive on the charging energy when charging losses are ignored?",
       "answer": 100,
       "unit": "km",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 18.4, "feedback": "This is the charged energy in kilowatt-hours. The question asks for the distance."}
+      ]
     },
     {
       "id": "fy2-3-L3-04",
@@ -443,7 +481,10 @@
             "9800"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 2, "feedback": "You included hours when production exceeds consumption. Count only the shortfall."}
+      ]
     },
     {
       "id": "fy2-3-L3-05",
@@ -486,7 +527,11 @@
             "18.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 149.2, "feedback": "You assumed the compressor runs all the time. Use the table to find the share of time it runs."},
+        {"value": 69.1966, "feedback": "This is the cost of the old fridge. The question asks for the saving."}
+      ]
     },
     {
       "id": "fy2-3-L3-06",
@@ -498,7 +543,10 @@
       ],
       "answer": -40,
       "unit": "snt",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 120, "feedback": "You used the positive price. In part b) the market price is negative."}
+      ]
     }
   ]
 }

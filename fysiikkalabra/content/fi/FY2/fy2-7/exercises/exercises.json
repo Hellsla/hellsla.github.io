@@ -7,7 +7,10 @@
       "text": "Voimalaitos syöttää sähköverkkoon vuorokaudessa $500\\,\\text{MWh}$ sähköenergiaa. Verkossa häviää $4{,}0\\,\\%$ lähtevästä energiasta. Kuinka paljon energiaa tulee perille? Anna vastaus megawattitunteina.",
       "answer": 480,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20, "feedback": "Tämä on häviöenergia. Kysyttiin perille tulevaa."}
+      ]
     },
     {
       "id": "fy2-7-L1-02",
@@ -16,7 +19,10 @@
       "figure": "fy2-7/sankey",
       "answer": 32.4,
       "unit": "MWh",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 14.4, "feedback": "Luit sähköverkon häviön. Kysytään kaukolämpöverkkoa."}
+      ]
     },
     {
       "id": "fy2-7-L1-03",
@@ -24,7 +30,10 @@
       "text": "Sähköä lähtee kantaverkkoon $80{,}0\\,\\text{MWh}$, ja käyttäjille asti tulee $76{,}8\\,\\text{MWh}$. Kuinka suuri on siirron hyötysuhde? Anna vastaus prosentteina.",
       "answer": 96.0,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 104.167, "feedback": "Hyötysuhde ei voi olla yli $100\\,\\%$. Kumpi energia on lähtevä?"}
+      ]
     },
     {
       "id": "fy2-7-L1-04",
@@ -32,7 +41,10 @@
       "text": "Voimalaitos syöttää verkkoon sähkötehoa $125\\,\\text{MW}$, ja verkossa häviää $4{,}0\\,\\%$ lähtevästä tehosta. Kuinka suuri teho tulee perille? Anna vastaus megawatteina.",
       "answer": 120,
       "unit": "MW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Tämä on häviöteho. Kysyttiin perille tulevaa tehoa."}
+      ]
     },
     {
       "id": "fy2-7-L1-05",
@@ -79,7 +91,10 @@
       "text": "Alueen sähköverkkoon lähtee vuorokaudessa $250\\,\\text{MWh}$ sähköenergiaa, ja käyttäjille asti tulee $238\\,\\text{MWh}$. Kuinka suuri osa lähtevästä energiasta häviää? Anna vastaus prosentteina.",
       "answer": 4.8,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 95.2, "feedback": "Tämä on perille tulevan energian osuus. Kysyttiin häviön osuutta."}
+      ]
     },
     {
       "id": "fy2-7-L1-08",
@@ -110,7 +125,10 @@
       "text": "Huonosti eristetyssä kaukolämpöverkossa häviää $20\\,\\%$ verkkoon lähtevästä energiasta, ja asiakkaille asti tulee viikossa $600\\,\\text{MWh}$. Kuinka paljon energiaa verkossa häviää viikossa? Anna vastaus megawattitunteina.",
       "answer": 150,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 120, "feedback": "Laskit häviön perille tulleesta energiasta. Häviöprosentti lasketaan lähtevästä energiasta."}
+      ]
     },
     {
       "id": "fy2-7-L2-02",
@@ -118,7 +136,10 @@
       "text": "Kaupunginosa tarvitsee viikossa $1{,}20\\,\\text{GWh}$ lämpöä. Vanhan kaukolämpöverkon hyötysuhde on $80\\,\\%$. Kuinka paljon energiaa lämpölaitoksen on syötettävä verkkoon viikossa? Anna vastaus megawattitunteina.",
       "answer": 1500,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 960, "feedback": "Kerroit hyötysuhteella. Pitääkö verkkoon syöttää enemmän vai vähemmän kuin tarvitaan?"}
+      ]
     },
     {
       "id": "fy2-7-L2-03",
@@ -134,7 +155,11 @@
       "text": "Rakennus tarvitsee kaukolämpöä tasaisesti teholla $40{,}0\\,\\text{kW}$. Vanhassa kaukolämpöverkossa häviää $20\\,\\%$ lähtevästä tehosta. Kuinka paljon energiaa lämpölaitoksen on syötettävä verkkoon vuorokaudessa tätä rakennusta varten? Anna vastaus kilowattitunteina.",
       "answer": 1200,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 960, "feedback": "Jätit verkon häviön huomiotta."},
+        {"value": 768, "feedback": "Kerroit hyötysuhteella. Laitoksen pitää syöttää enemmän kuin rakennus saa."}
+      ]
     },
     {
       "id": "fy2-7-L2-05",
@@ -176,7 +201,10 @@
             "381"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 10.6472, "feedback": "Vertasit häviötä perille tulleeseen energiaan. Kysyttiin osuutta syötetystä."}
+      ]
     },
     {
       "id": "fy2-7-L2-06",
@@ -301,7 +329,11 @@
       "figure": "fy2-7/sankey",
       "answer": 12.5,
       "unit": "MWh",
-      "tolerance": 0.05
+      "tolerance": 0.05,
+      "mistakes": [
+        {"value": 22.5, "feedback": "Tämä on kaukolämpöverkon häviö. Kysyttiin, kuinka paljon enemmän se on kuin sähköverkossa."},
+        {"value": 10, "feedback": "Tämä on sähköverkon häviö. Laske myös kaukolämpöverkon ja vertaa."}
+      ]
     },
     {
       "id": "fy2-7-L2-10",
@@ -427,7 +459,10 @@
       "text": "Kaukolämpöverkon asiakkaat tarvitsevat viikossa $600\\,\\text{MWh}$ lämpöä. Verkon häviö on $9{,}0\\,\\%$ lähtevästä energiasta. Putkien eristystä parannetaan, ja häviö pienenee arvoon $6{,}0\\,\\%$. Kuinka paljon vähemmän energiaa lämpölaitoksen on syötettävä verkkoon viikossa? Anna vastaus megawattitunteina.",
       "answer": 21,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 18, "feedback": "Laskit häviöprosentit asiakkaiden energiasta. Häviö lasketaan verkkoon lähtevästä energiasta."}
+      ]
     },
     {
       "id": "fy2-7-L3-02",
@@ -443,7 +478,10 @@
       "text": "Kaukolämpöputkiston häviöteho on tasaisesti $150\\,\\text{kW}$. Yhden omakotitalon lämmitys kuluttaa vuodessa $20\\,\\text{MWh}$. Kuinka monen talon vuosittaista lämmitysenergiaa vastaa putkiston häviö vuodessa, kun vuodessa on $8760\\,\\text{h}$?",
       "answer": 66,
       "unit": "kpl",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1314, "feedback": "Tämä on vuoden häviöenergia megawattitunteina. Kysyttiin talojen määrää."}
+      ]
     },
     {
       "id": "fy2-7-L3-04",
@@ -484,7 +522,10 @@
             "1.4"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 6, "feedback": "Tämä on talon säästö. Lämpölaitoksen pitää syöttää myös verkon häviö."}
+      ]
     },
     {
       "id": "fy2-7-L3-05",
@@ -531,7 +572,10 @@
             "5.5"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 3.675, "feedback": "Laskit häviöprosenttien keskiarvon. Jaksoilla siirtyy eri määrä energiaa."}
+      ]
     }
   ]
 }

@@ -7,7 +7,10 @@
       "text": "An electric motor takes electrical energy of $400\\,\\text{J}$ and gives $340\\,\\text{J}$ of kinetic energy. What is the efficiency of the motor? Give the answer as a percentage.",
       "answer": 85,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 117.647, "feedback": "Efficiency cannot exceed $100\\,\\%$. Which energy is taken in and which is obtained?"}
+      ]
     },
     {
       "id": "fy2-4-L1-02",
@@ -15,7 +18,10 @@
       "text": "An LED lamp takes a power of $8.0\\,\\text{W}$ from the electricity grid and gives a light power of $2.4\\,\\text{W}$. What is the efficiency of the lamp? Give the answer as a percentage.",
       "answer": 30,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 333.333, "feedback": "Efficiency cannot exceed $100\\,\\%$. Check which power goes on top."}
+      ]
     },
     {
       "id": "fy2-4-L1-03",
@@ -23,7 +29,11 @@
       "text": "The efficiency of an incandescent lamp is $5.0\\,\\%$, and the lamp takes a power of $60\\,\\text{W}$ from the electricity grid. How large is the light power given by the lamp? Give the answer in watts.",
       "answer": 3.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12, "feedback": "You divided the power by the percentage. The light power is a share of the input power."},
+        {"value": 57, "feedback": "This is the loss power. The question asks for the light power."}
+      ]
     },
     {
       "id": "fy2-4-L1-04",
@@ -31,7 +41,10 @@
       "text": "The efficiency of an electric motor is $90\\,\\%$, and it gives useful energy of $1800\\,\\text{J}$. How much electrical energy did the motor take? Give the answer in joules.",
       "answer": 2000,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1620, "feedback": "You multiplied the useful energy by the efficiency. Should the input be larger or smaller than the useful energy?"}
+      ]
     },
     {
       "id": "fy2-4-L1-05",
@@ -39,7 +52,10 @@
       "text": "Radiation energy of $5.0\\,\\text{kJ}$ hits a solar panel, and the efficiency of the panel is $20\\,\\%$. How much energy becomes losses? Give the answer in kilojoules.",
       "answer": 4.0,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1, "feedback": "This is the useful energy. The question asks for the losses."}
+      ]
     },
     {
       "id": "fy2-4-L1-06",
@@ -81,7 +97,10 @@
       ],
       "answer": 9.0,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 63, "feedback": "You added the energies. The kinetic energy is part of the battery energy."}
+      ]
     },
     {
       "id": "fy2-4-L1-08",
@@ -92,7 +111,10 @@
       ],
       "answer": 200,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 162, "feedback": "You multiplied the output power by the efficiency. Should the input be larger or smaller?"}
+      ]
     },
     {
       "id": "fy2-4-L1-09",
@@ -115,7 +137,11 @@
       "text": "An electric motor takes a power of $1.0\\,\\text{kW}$ from the electricity grid, and its efficiency is $80\\,\\%$. The motor runs for $2.0\\,\\text{min}$. How much kinetic energy does the motor give? Give the answer in kilojoules.",
       "answer": 96,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 120, "feedback": "This is the energy taken by the motor. Part of it is lost."},
+        {"value": 1.6, "feedback": "You multiplied the power by minutes. Convert the time to seconds."}
+      ]
     },
     {
       "id": "fy2-4-L2-02",
@@ -123,7 +149,11 @@
       "text": "An LED lamp with an efficiency of $30\\,\\%$ takes a power of $9.0\\,\\text{W}$. An incandescent lamp with an efficiency of $5.0\\,\\%$ gives the same light power. How large a power does the incandescent lamp take from the electricity grid? Give the answer in watts.",
       "answer": 54,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.7, "feedback": "This is the light power of the lamps. The question asks for the input power of the incandescent lamp."},
+        {"value": 1.5, "feedback": "You swapped the efficiencies. Which lamp must take more power?"}
+      ]
     },
     {
       "id": "fy2-4-L2-03",
@@ -131,7 +161,11 @@
       "text": "An incandescent lamp with an electrical power of $60\\,\\text{W}$ and an efficiency of $5.0\\,\\%$ burns for $4.0\\,\\text{h}$. How much electrical energy becomes heat? Give the answer in kilowatt-hours.",
       "answer": 0.228,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.24, "feedback": "This is the whole electrical energy taken in. Part of it becomes light."},
+        {"value": 0.012, "feedback": "This is the energy that becomes light. The question asks for the heat."}
+      ]
     },
     {
       "id": "fy2-4-L2-04",
@@ -139,7 +173,11 @@
       "text": "The efficiency of the petrol engine of a car is $25\\,\\%$, and the engine gives a power of $15\\,\\text{kW}$ to move the car. How large is the loss power, that is, the power that becomes heat? Give the answer in kilowatts.",
       "answer": 45,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "This is the input power of the engine. The question asks for the loss power."},
+        {"value": 3.75, "feedback": "You multiplied the useful power by the efficiency. First find the input power."}
+      ]
     },
     {
       "id": "fy2-4-L2-05",
@@ -181,7 +219,10 @@
             "2.7"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 0.964286, "feedback": "You compared the light powers. The question asks for the ratio of efficiencies."}
+      ]
     },
     {
       "id": "fy2-4-L2-06",
@@ -304,7 +345,11 @@
       "figure": "fy2-4/grid",
       "answer": 25,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 33.3333, "feedback": "You divided the useful energy by the losses. Efficiency compares with the energy going in."},
+        {"value": 75, "feedback": "This is the share of losses. The question asks for the efficiency."}
+      ]
     }
   ],
   "level3": [
@@ -353,7 +398,10 @@
             "0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 100, "feedback": "You halved the largest loss of pump B. Compare pump A's losses too."}
+      ]
     },
     {
       "id": "fy2-4-L3-02",
@@ -361,7 +409,10 @@
       "text": "A radiation power of $1.2\\,\\text{kW}$ hits a solar panel, and the efficiency of the panel is $20\\,\\%$. How long does the panel need to produce $0.50\\,\\text{MJ}$ of electrical energy? Give the answer in seconds.",
       "answer": 2083.33,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 416.667, "feedback": "You used the power hitting the panel. Not all radiation becomes electricity."}
+      ]
     },
     {
       "id": "fy2-4-L3-03",
@@ -374,7 +425,11 @@
       "figure": "fy2-4/grid",
       "answer": 72.22,
       "unit": "%",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 65, "feedback": "You subtracted the efficiencies. Find how much energy the new motor takes in."},
+        {"value": 27.7778, "feedback": "This is the new motor's input as a share of the old. The question asks for the saving."}
+      ]
     },
     {
       "id": "fy2-4-L3-04",
@@ -386,7 +441,10 @@
       ],
       "answer": 3.1,
       "unit": "times",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 11.2941, "feedback": "You compared megajoules with kilowatt-hours. Convert to the same unit."}
+      ]
     },
     {
       "id": "fy2-4-L3-05",
@@ -434,7 +492,10 @@
             "1510"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 9.855, "feedback": "This is the whole year's electrical energy. Only part of it becomes heat in the lamp."}
+      ]
     }
   ]
 }

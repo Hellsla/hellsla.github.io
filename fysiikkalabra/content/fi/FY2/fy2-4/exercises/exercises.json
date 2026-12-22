@@ -7,7 +7,10 @@
       "text": "Sähkömoottori ottaa sähköenergiaa $400\\,\\text{J}$ ja antaa siitä liike-energiaa $340\\,\\text{J}$. Mikä on moottorin hyötysuhde? Anna vastaus prosentteina.",
       "answer": 85,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 117.647, "feedback": "Hyötysuhde ei voi olla yli $100\\,\\%$. Kumpi energia on otettu ja kumpi saatu?"}
+      ]
     },
     {
       "id": "fy2-4-L1-02",
@@ -15,7 +18,10 @@
       "text": "Ledilamppu ottaa sähköverkosta tehon $8{,}0\\,\\text{W}$ ja antaa valotehoa $2{,}4\\,\\text{W}$. Mikä on lampun hyötysuhde? Anna vastaus prosentteina.",
       "answer": 30,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 333.333, "feedback": "Hyötysuhde ei voi olla yli $100\\,\\%$. Tarkista, kumpi teho kuuluu osoittajaan."}
+      ]
     },
     {
       "id": "fy2-4-L1-03",
@@ -23,7 +29,11 @@
       "text": "Hehkulampun hyötysuhde on $5{,}0\\,\\%$, ja lamppu ottaa sähköverkosta tehon $60\\,\\text{W}$. Kuinka suuri on lampun antama valoteho? Anna vastaus watteina.",
       "answer": 3.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12, "feedback": "Jaoit tehon prosenttiluvulla. Valoteho on osa otetusta tehosta."},
+        {"value": 57, "feedback": "Tämä on häviöteho. Kysyttiin valotehoa."}
+      ]
     },
     {
       "id": "fy2-4-L1-04",
@@ -31,7 +41,10 @@
       "text": "Sähkömoottorin hyötysuhde on $90\\,\\%$, ja se antaa hyötyenergiaa $1800\\,\\text{J}$. Kuinka paljon sähköenergiaa moottori otti? Anna vastaus jouleina.",
       "answer": 2000,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1620, "feedback": "Kerroit hyötyenergian hyötysuhteella. Pitääkö otetun energian olla suurempi vai pienempi kuin hyötyenergian?"}
+      ]
     },
     {
       "id": "fy2-4-L1-05",
@@ -39,7 +52,10 @@
       "text": "Aurinkopaneeliin osuu säteilyenergiaa $5{,}0\\,\\text{kJ}$, ja paneelin hyötysuhde on $20\\,\\%$. Kuinka paljon energiaa muuttuu häviöiksi? Anna vastaus kilojouleina.",
       "answer": 4.0,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1, "feedback": "Tämä on hyötyenergia. Kysyttiin häviöitä."}
+      ]
     },
     {
       "id": "fy2-4-L1-06",
@@ -81,7 +97,10 @@
       ],
       "answer": 9.0,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 63, "feedback": "Laskit energiat yhteen. Liike-energia on osa akusta otetusta energiasta."}
+      ]
     },
     {
       "id": "fy2-4-L1-08",
@@ -92,7 +111,10 @@
       ],
       "answer": 200,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 162, "feedback": "Kerroit annetun tehon hyötysuhteella. Pitääkö otetun tehon olla suurempi vai pienempi?"}
+      ]
     },
     {
       "id": "fy2-4-L1-09",
@@ -115,7 +137,11 @@
       "text": "Sähkömoottori ottaa sähköverkosta tehon $1{,}0\\,\\text{kW}$, ja sen hyötysuhde on $80\\,\\%$. Moottori käy $2{,}0\\,\\text{min}$. Kuinka paljon liike-energiaa moottori antaa? Anna vastaus kilojouleina.",
       "answer": 96,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 120, "feedback": "Tämä on moottorin ottama energia. Osa siitä menee häviöihin."},
+        {"value": 1.6, "feedback": "Kerroit tehon minuuteilla. Muunna aika sekunneiksi."}
+      ]
     },
     {
       "id": "fy2-4-L2-02",
@@ -123,7 +149,11 @@
       "text": "Ledilamppu, jonka hyötysuhde on $30\\,\\%$, ottaa tehon $9{,}0\\,\\text{W}$. Hehkulamppu, jonka hyötysuhde on $5{,}0\\,\\%$, antaa saman valotehon. Kuinka suuren tehon hehkulamppu ottaa sähköverkosta? Anna vastaus watteina.",
       "answer": 54,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.7, "feedback": "Tämä on lamppujen valoteho. Kysyttiin hehkulampun ottamaa tehoa."},
+        {"value": 1.5, "feedback": "Vaihdoit hyötysuhteet keskenään. Kumman lampun pitää ottaa enemmän tehoa?"}
+      ]
     },
     {
       "id": "fy2-4-L2-03",
@@ -131,7 +161,11 @@
       "text": "Hehkulamppu, jonka sähköteho on $60\\,\\text{W}$ ja hyötysuhde $5{,}0\\,\\%$, palaa $4{,}0\\,\\text{h}$. Kuinka paljon sähköenergiaa muuttuu lämpöenergiaksi? Anna vastaus kilowattitunteina.",
       "answer": 0.228,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.24, "feedback": "Tämä on koko otettu sähköenergia. Osa siitä muuttuu valoksi."},
+        {"value": 0.012, "feedback": "Tämä on valoksi muuttuva energia. Kysyttiin lämmöksi muuttuvaa."}
+      ]
     },
     {
       "id": "fy2-4-L2-04",
@@ -139,7 +173,11 @@
       "text": "Auton bensiinimoottorin hyötysuhde on $25\\,\\%$, ja moottori antaa auton liikuttamiseen tehon $15\\,\\text{kW}$. Kuinka suuri on häviöteho eli teho, joka muuttuu lämpöenergiaksi? Anna vastaus kilowatteina.",
       "answer": 45,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "Tämä on moottorin ottama teho. Kysyttiin häviötehoa."},
+        {"value": 3.75, "feedback": "Kerroit hyötytehon hyötysuhteella. Laske ensin, kuinka suuren tehon moottori ottaa."}
+      ]
     },
     {
       "id": "fy2-4-L2-05",
@@ -181,7 +219,10 @@
             "2.7"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 0.964286, "feedback": "Vertasit valotehoja. Kysyttiin hyötysuhteiden suhdetta."}
+      ]
     },
     {
       "id": "fy2-4-L2-06",
@@ -304,7 +345,11 @@
       "figure": "fy2-4/grid",
       "answer": 25,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 33.3333, "feedback": "Jaoit hyötyenergian häviöillä. Hyötysuhteessa verrataan moottoriin tulevaan energiaan."},
+        {"value": 75, "feedback": "Tämä on häviöiden osuus. Kysyttiin hyötysuhdetta."}
+      ]
     }
   ],
   "level3": [
@@ -353,7 +398,10 @@
             "0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 100, "feedback": "Puolitit pumpun B suurimman häviön. Vertaa myös pumpun A häviöitä."}
+      ]
     },
     {
       "id": "fy2-4-L3-02",
@@ -361,7 +409,10 @@
       "text": "Aurinkopaneeliin osuu säteilyteho $1{,}2\\,\\text{kW}$, ja paneelin hyötysuhde on $20\\,\\%$. Kuinka kauan paneelilta kuluu sähköenergian $0{,}50\\,\\text{MJ}$ tuottamiseen? Anna vastaus sekunteina.",
       "answer": 2083.33,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 416.667, "feedback": "Käytit paneeliin osuvaa tehoa. Kaikki säteily ei muutu sähköksi."}
+      ]
     },
     {
       "id": "fy2-4-L3-03",
@@ -374,7 +425,11 @@
       "figure": "fy2-4/grid",
       "answer": 72.22,
       "unit": "%",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 65, "feedback": "Vähensit hyötysuhteet. Kysyttiin säästyvää osuutta otetusta energiasta: laske, paljonko uusi moottori ottaa."},
+        {"value": 27.7778, "feedback": "Tämä on uuden moottorin ottaman energian osuus vanhaan verrattuna. Kysyttiin säästöä."}
+      ]
     },
     {
       "id": "fy2-4-L3-04",
@@ -386,7 +441,10 @@
       ],
       "answer": 3.1,
       "unit": "kertaa",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 11.2941, "feedback": "Vertasit megajouleja kilowattitunteihin. Muunna samaan yksikköön."}
+      ]
     },
     {
       "id": "fy2-4-L3-05",
@@ -434,7 +492,10 @@
             "1510"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 9.855, "feedback": "Tämä on koko vuoden sähköenergia. Lampussa vain osa siitä muuttuu lämmöksi."}
+      ]
     }
   ]
 }

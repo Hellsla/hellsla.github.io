@@ -7,7 +7,10 @@
       "text": "Vedenkeitin muuntaa $90{,}0\\,\\text{s}$:ssa sähköenergiaa $1{,}80 \\cdot 10^{5}\\,\\text{J}$. Laske keittimen teho.",
       "answer": 2000,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 16200000, "feedback": "Kerroit energian ja ajan. Teho on energia sekuntia kohti."}
+      ]
     },
     {
       "id": "fy2-3-L1-02",
@@ -15,7 +18,10 @@
       "text": "LED-lampun teho on $8{,}0\\,\\text{W}$. Kuinka paljon energiaa lamppu muuntaa $5{,}0\\,\\text{s}$:ssa?",
       "answer": 40,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.6, "feedback": "Jaoit tehon ajalla. Ratkaise energia tehon kaavasta."}
+      ]
     },
     {
       "id": "fy2-3-L1-03",
@@ -32,7 +38,10 @@
       "figure": "fy2-3/graph-ab",
       "answer": 1500,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 500, "feedback": "Luit loivempaa suoraa. Lue jyrkempi suora."}
+      ]
     },
     {
       "id": "fy2-3-L1-05",
@@ -40,7 +49,10 @@
       "text": "Lämmittimen teho on $1{,}5\\,\\text{kW}$, ja se on päällä $2{,}0\\,\\text{h}$. Kuinka paljon energiaa se kuluttaa kilowattitunteina?",
       "answer": 3.0,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.75, "feedback": "Jaoit tehon ajalla. kWh = kW kertaa h."}
+      ]
     },
     {
       "id": "fy2-3-L1-06",
@@ -111,7 +123,10 @@
       ],
       "answer": 30,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.8, "feedback": "Jaoit MJ minuuteilla. Muuta ensin sekunneiksi ja jouleiksi."}
+      ]
     },
     {
       "id": "fy2-3-L1-09",
@@ -132,7 +147,10 @@
       "figure": "fy2-3/graph-ab",
       "answer": 3,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.333333, "feedback": "Jaoit väärin päin. Kumman suora on jyrkempi?"}
+      ]
     }
   ],
   "level2": [
@@ -143,7 +161,11 @@
       "text": "Sähkökiukaan teho on $6{,}0\\,\\text{kW}$, ja se on päällä $150\\,\\text{min}$. Sähkön hinta on $20\\,\\text{snt/kWh}$ eli $0{,}20\\,\\text{€/kWh}$. Mitä kiukaan lämmitys maksaa? Vastaa euroina.",
       "answer": 3.0,
       "unit": "€",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 180, "feedback": "Käytit minuutteja. kWh:ssa aika on tunteina."},
+        {"value": 15, "feedback": "Tämä on energia. Kysytään hintaa."}
+      ]
     },
     {
       "id": "fy2-3-L2-02",
@@ -151,7 +173,10 @@
       "text": "Puhelimen akkuun mahtuu energiaa $15\\,\\text{Wh}$. Ilmoita energia jouleina.",
       "answer": 54000,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 900, "feedback": "Kerroit 60:llä. Montako sekuntia tunnissa on?"}
+      ]
     },
     {
       "id": "fy2-3-L2-03",
@@ -159,7 +184,10 @@
       "text": "Laite kuluttaa $20\\,\\text{min}$:ssa energiaa $0{,}40\\,\\text{kWh}$. Laske laitteen keskiteho watteina.",
       "answer": 1200,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8, "feedback": "Kerroit energian ja ajan. Tarkista yksikkö. Onko se tehon yksikkö?"}
+      ]
     },
     {
       "id": "fy2-3-L2-04",
@@ -167,7 +195,10 @@
       "text": "Kaupassa palaa kuusi poistumistievaloa, kukin teholla $1{,}5\\,\\text{W}$ koko vuoden. Vuodessa on $8760\\,\\text{h}$. Kuinka paljon energiaa valot kuluttavat yhteensä vuodessa? Vastaa kilowattitunteina.",
       "answer": 79,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.14, "feedback": "Tämä on yhden valon kulutus. Montako valoa on?"}
+      ]
     },
     {
       "id": "fy2-3-L2-05",
@@ -365,7 +396,11 @@
       "text": "Valo on päällä $4{,}0\\,\\text{h}$ vuorokaudessa koko vuoden, $365\\,\\text{vrk}$. Vanha hehkulamppu ($60\\,\\text{W}$) vaihdetaan LED-lamppuun ($8{,}0\\,\\text{W}$). Sähkön hinta on $20\\,\\text{snt/kWh}$ eli $0{,}20\\,\\text{€/kWh}$. Kuinka monta euroa vuodessa säästyy?",
       "answer": 15,
       "unit": "€",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17.52, "feedback": "Tämä on vanhan lampun hinta. Kysytään säästöä."},
+        {"value": 2.336, "feedback": "Tämä on LED-lampun hinta. Kysytään säästöä."}
+      ]
     },
     {
       "id": "fy2-3-L3-02",
@@ -381,7 +416,10 @@
       "text": "Sähköauto kuluttaa ajettaessa $18\\,\\text{kWh}$ sadalla kilometrillä. Auto ladataan pistorasiasta teholla $2{,}3\\,\\text{kW}$. Lataus kestää $8{,}0\\,\\text{h}$. Kuinka pitkän matkan auto voi ajaa tällä latausenergialla? Lataushäviöt jätetään huomiotta.",
       "answer": 100,
       "unit": "km",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 18.4, "feedback": "Tämä on energia. Kysytään matkaa."}
+      ]
     },
     {
       "id": "fy2-3-L3-04",
@@ -443,7 +481,10 @@
             "9800"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 2, "feedback": "Laske vain tunnit, joina sähköä puuttuu."}
+      ]
     },
     {
       "id": "fy2-3-L3-05",
@@ -486,7 +527,11 @@
             "18.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 149.2, "feedback": "Kompressori ei käy koko ajan. Katso taulukosta, kuinka suuren osan ajasta."},
+        {"value": 69.1966, "feedback": "Tämä on vanhan jääkaapin hinta. Kysytään säästöä."}
+      ]
     },
     {
       "id": "fy2-3-L3-06",
@@ -498,7 +543,10 @@
       ],
       "answer": -40,
       "unit": "snt",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 120, "feedback": "Käytit väärää hintaa. Kohdassa b) hinta on negatiivinen."}
+      ]
     }
   ]
 }

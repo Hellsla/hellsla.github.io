@@ -15,7 +15,10 @@
       "text": "A plant leaf absorbs radiant energy of $245\\,\\text{J}$ from the Sun. Through photosynthesis the leaf changes $6.0\\,\\text{J}$ of it into chemical energy, and the rest changes into thermal energy. How much energy is changed into thermal energy?",
       "answer": 239.0,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 251, "feedback": "You added the chemical energy. Is energy conserved if the end total exceeds the start?"}
+      ]
     },
     {
       "id": "fy2-1-L1-03",
@@ -24,7 +27,11 @@
       "figure": "fy2-1/kitka-pylvaat",
       "answer": 200.0,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 100, "feedback": "This is the thermal energy up to point B. The question asks about point C."},
+        {"value": 500, "feedback": "This is the kinetic energy at C. Where has the rest of the original energy gone?"}
+      ]
     },
     {
       "id": "fy2-1-L1-04",
@@ -40,7 +47,10 @@
       "text": "A sledge starts from rest at the top of a hill. At the top its potential energy is $600\\,\\text{J}$, and on the way down friction changes $90\\,\\text{J}$ of energy into thermal energy. At the bottom of the hill the potential energy is zero. What is the kinetic energy of the sledge at the bottom of the hill?",
       "answer": 510.0,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 690, "feedback": "You added the energy taken by friction. Does friction increase or decrease the kinetic energy?"}
+      ]
     },
     {
       "id": "fy2-1-L1-06",
@@ -204,7 +214,10 @@
       "text": "An electric scooter sets off. Chemical energy of $3.00\\,\\text{kJ}$ is released from its battery, and the scooter and rider gain kinetic energy of $2150\\,\\text{J}$ from it. The rest changes into thermal energy in the battery, the motor and the tyres. How many joules of energy are changed into thermal energy?",
       "answer": 850.0,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5150, "feedback": "You added the energies. The battery energy splits into kinetic and thermal energy."}
+      ]
     },
     {
       "id": "fy2-1-L2-02",
@@ -212,7 +225,10 @@
       "text": "A child starts from rest at the top of a water slide. At the bottom her kinetic energy is $2400\\,\\text{J}$, and on the way friction has changed $0.60\\,\\text{kJ}$ of energy into thermal energy. The bottom is the zero level of potential energy. What was the potential energy of the child at the top? Answer in kilojoules.",
       "answer": 3.0,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.8, "feedback": "You subtracted the energy taken by friction. Was there more or less energy at the start than the final kinetic energy?"}
+      ]
     },
     {
       "id": "fy2-1-L2-03",
@@ -228,7 +244,10 @@
       "text": "Electrical energy of $360\\,\\text{kJ}$ goes into a kettle. Of this, $331\\,\\text{kJ}$ is transferred to the water as heat, and the rest warms the kettle and the surroundings. How many joules of energy end up in the kettle and the surroundings?",
       "answer": 29000.0,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 691000, "feedback": "You added the energies. The energy to the water is part of the energy into the kettle."}
+      ]
     },
     {
       "id": "fy2-1-L2-05",
@@ -324,7 +343,10 @@
       "figure": "fy2-1/kitka-pylvaat",
       "answer": 14.3,
       "unit": "%",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 28.5714, "feedback": "You found the share up to point C. The question asks about point B."}
+      ]
     }
   ],
   "level3": [
@@ -334,7 +356,11 @@
       "text": "A sledge slides from rest from the top A of a hill to the bottom C through two slope sections of equal length (A–B and B–C). Point B is exactly halfway in height, and the zero level is at the bottom. On each section friction changes the same amount of mechanical energy into thermal energy.\n\nAt the top A the potential energy of the sledge and the child is $2.4\\,\\text{kJ}$. At the bottom C their kinetic energy is $1.8\\,\\text{kJ}$.\n\nWhat is the kinetic energy at point B? Give the answer in joules.",
       "answer": 900,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1200, "feedback": "You ignored friction. Some mechanical energy has become thermal energy before point B."},
+        {"value": 600, "feedback": "You subtracted the friction of the whole run. Only one section has been covered at point B."}
+      ]
     },
     {
       "id": "fy2-1-L3-02",
@@ -342,7 +368,10 @@
       "text": "A rubber ball is dropped on the floor, and its mechanical energy is $5.00\\,\\text{J}$ when dropped. Measurements show that in every bounce a fifth of the ball's mechanical energy at that moment changes into thermal energy. The bounces are high enough while the mechanical energy is at least $2.00\\,\\text{J}$.\n\nAfter the first bounce the energy is $4.00\\,\\text{J}$. Predict after which bounce the energy is below $2.00\\,\\text{J}$ for the first time. How much energy has changed into thermal energy by then? Use the law of conservation of energy to justify why this amount is the difference between the initial energy of the ball and its remaining energy.",
       "answer": 3.36,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.6384, "feedback": "This is the energy the ball still has. The question asks for the energy turned into heat."}
+      ]
     },
     {
       "id": "fy2-1-L3-03",

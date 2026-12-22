@@ -7,7 +7,10 @@
       "text": "Tuulivoimalan keskiteho on viikon ($168\\,\\text{h}$) aikana $2{,}5\\,\\text{MW}$. Kuinka paljon sähköä se tuottaa viikossa? Anna vastaus megawattitunteina.",
       "answer": 420,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17.5, "feedback": "Käytit aikaa vuorokausina. Megawattitunnissa aika on tunteina."}
+      ]
     },
     {
       "id": "fy2-6-L1-02",
@@ -15,7 +18,10 @@
       "text": "Vesivoimalaitos toimii $8{,}0\\,\\text{h}$ ajan teholla $120\\,\\text{MW}$, kun sähkön kulutus on illalla suuri. Kuinka paljon energiaa laitos tuottaa tänä aikana? Anna vastaus megawattitunteina.",
       "answer": 960,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "Jaoit tehon ajalla. Ratkaise energia tehon määritelmästä."}
+      ]
     },
     {
       "id": "fy2-6-L1-03",
@@ -40,7 +46,10 @@
       "text": "Omakotitalon aurinkopaneelien teho on kesäpäivän keskellä $4{,}0\\,\\text{kW}$. Kuinka paljon sähköä paneelit tuottavat $3{,}5\\,\\text{h}$:ssa, kun teho pysyy samana? Anna vastaus kilowattitunteina.",
       "answer": 14,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.14286, "feedback": "Jaoit tehon ajalla. Kilowattitunti on kilowatti kertaa tunti."}
+      ]
     },
     {
       "id": "fy2-6-L1-06",
@@ -119,7 +128,10 @@
       "text": "Esimerkkinä olevan tuulipuiston nimellisteho on $25\\,\\text{MW}$, ja sen keskiteho vuoden aikana on $32\\,\\%$ nimellistehosta. Kuinka paljon sähköä puisto tuottaa vuodessa, kun vuodessa on $8760\\,\\text{h}$? Anna vastaus gigawattitunteina.",
       "answer": 70,
       "unit": "GWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 219, "feedback": "Käytit nimellistehoa. Puisto ei tuota täydellä teholla koko vuotta."}
+      ]
     },
     {
       "id": "fy2-6-L2-02",
@@ -185,7 +197,11 @@
             "14.0"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 25, "feedback": "Tämä on tuulivoiman osuus jälkimmäisenä vuonna. Kysyttiin osuuden muutosta."},
+        {"value": 18.5, "feedback": "Tämä on energian muutos terawattitunteina. Kysyttiin osuuden muutosta prosenttiyksiköinä."}
+      ]
     },
     {
       "id": "fy2-6-L2-06",
@@ -223,7 +239,10 @@
             "35"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 28.5388, "feedback": "Tämä on puiston B luku. Suurin energia ei kerro parasta hyödyntämistä: vertaa kaikkia kolmea."}
+      ]
     },
     {
       "id": "fy2-6-L2-07",
@@ -274,7 +293,10 @@
       "figure": "fy2-6/fi-bars",
       "answer": 2.3,
       "unit": "GW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.60519, "feedback": "Luit väärää pylvästä. Kysytään tuulivoimaa."}
+      ]
     },
     {
       "id": "fy2-6-L2-09",
@@ -326,7 +348,11 @@
       "text": "Esimerkkinä oleva pakkasilta: Suomen sähkön kulutus on $11\\,\\text{GW}$. Ydinvoimaloita toimii teholla $3{,}5\\,\\text{GW}$. Tuulivoimaloiden nimellisteho on yhteensä $9{,}0\\,\\text{GW}$, mutta tuuli on heikko ja ne tuottavat vain $4{,}0\\,\\%$ nimellistehostaan. Kuinka suuren tehon muiden voimalaitosten ja sähkön tuonnin on tuotettava? Anna vastaus gigawatteina.",
       "answer": 7.1,
       "unit": "GW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.5, "feedback": "Jätit tuulivoiman pois. Se tuottaa hieman, vaikka tuuli on heikko."},
+        {"value": -1.5, "feedback": "Käytit tuulivoiman nimellistehoa. Kuinka suuren osan siitä voimalat nyt tuottavat?"}
+      ]
     },
     {
       "id": "fy2-6-L3-02",
@@ -334,7 +360,10 @@
       "text": "Esimerkkinä olevan tuulipuiston ja ydinvoimalan nimellisteho on sama, $600\\,\\text{MW}$. Tuulipuiston keskiteho on $33\\,\\%$ ja ydinvoimalan $90\\,\\%$ nimellistehosta. Kuinka monta kertaa suuremman energian ydinvoimala tuottaa vuodessa? Anna vastaus kertoimena.",
       "answer": 2.7,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.366667, "feedback": "Laskit suhteen väärin päin. Kumpi tuottaa enemmän?"}
+      ]
     },
     {
       "id": "fy2-6-L3-03",
@@ -342,7 +371,10 @@
       "text": "Esimerkkinä oleva kunta ehdottaa aurinkopuistoa, joka korvaisi Olkiluoto 3:n ($1600\\,\\text{MW}$). Aurinkopuiston keskiteho vuoden aikana on $11\\,\\%$ ja Olkiluoto 3:n $90\\,\\%$ nimellistehosta.\n\nKuinka suuri aurinkopuiston nimellistehon pitäisi olla, jotta se tuottaisi vuodessa yhtä paljon energiaa kuin Olkiluoto 3? Anna vastaus gigawatteina. Pohdi lisäksi, korvaisiko tällainen puisto Olkiluoto 3:n tammikuun iltana.",
       "answer": 13,
       "unit": "GW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 14.5455, "feedback": "Oletit, että Olkiluoto 3 tuottaa nimellisteholla koko vuoden."}
+      ]
     },
     {
       "id": "fy2-6-L3-04",
@@ -400,7 +432,10 @@
             "8.4"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 7.1, "feedback": "Vähensit vain ydinvoiman. Tuulivoima kattaa myös osan, ja se vaihtelee päivittäin."}
+      ]
     },
     {
       "id": "fy2-6-L3-05",
@@ -453,7 +488,10 @@
             "Tasainen"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 415.11, "feedback": "Jaoit kustannuksen yhden vuoden energialla. Voimala toimii koko käyttöikänsä."}
+      ]
     }
   ]
 }

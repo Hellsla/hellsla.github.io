@@ -7,7 +7,10 @@
       "text": "Esimerkkitalous käyttää sähköä $3000\\,\\text{kWh}$ vuodessa. Sähkö tuotetaan vesivoimalla. Vesivoiman elinkaaren päästökerroin on $24\\,\\text{g/kWh}$. Kuinka paljon hiilidioksidiekvivalenttia talouden sähkönkäytöstä syntyy vuodessa? Anna vastaus kilogrammoina.",
       "answer": 72,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 125, "feedback": "Jaoit väärin. Tarkista yksiköt."}
+      ]
     },
     {
       "id": "fy2-8-L1-02",
@@ -23,7 +26,10 @@
       "text": "Sähköauto kuluttaa $100\\,\\text{km}$:n matkalla sähköä $18\\,\\text{kWh}$. Auton lataamiseen käytetty sähkö on tuotettu tuulivoimalla. Tuulivoiman elinkaaren päästökerroin on $12\\,\\text{g/kWh}$. Kuinka paljon hiilidioksidiekvivalenttia $100\\,\\text{km}$:n matkaa kohti syntyy? Anna vastaus grammoina.",
       "answer": 220,
       "unit": "g",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "Jaoit väärin. kWh:n pitää supistua."}
+      ]
     },
     {
       "id": "fy2-8-L1-04",
@@ -31,7 +37,10 @@
       "text": "Kattopaneelien elinkaaren päästökerroin on $41\\,\\text{g/kWh}$ ja maakaasusähkön $490\\,\\text{g/kWh}$. Molemmilla tuotetaan sama määrä sähköä. Kuinka moninkertainen on maakaasusähkön päästö kattopaneelien päästöön verrattuna?",
       "answer": 12,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.0836735, "feedback": "Jaoit väärin päin. Kummalla on suurempi päästö?"}
+      ]
     },
     {
       "id": "fy2-8-L1-05",
@@ -40,7 +49,10 @@
       "figure": "fy2-8/emissions",
       "answer": 1.2,
       "unit": "kg",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 1.968, "feedback": "Luit väärän pylvään. Sähkö tehdään maakaasulla."}
+      ]
     },
     {
       "id": "fy2-8-L1-06",
@@ -125,6 +137,9 @@
       "tolerance": 0.04,
       "hints": [
         "Arvo löytyy MAFY-taulukosta, taulukon nimi on *Polttoaineiden LHV-lämpöarvoja*."
+      ],
+      "mistakes": [
+        {"value": 94, "feedback": "Tämä on energia. Kysytään päästön massaa."}
       ]
     }
   ],
@@ -152,7 +167,10 @@
       "text": "Pieni tehdas tuotti sähköä. Vuoden aikana siitä syntyi hiilidioksidiekvivalenttia $12\\,\\text{t}$. Sähkö tuotettiin maakaasulla. Maakaasun päästökerroin on $490\\,\\text{g/kWh}$. Kuinka paljon sähköä tehdas tuotti? Anna vastaus kilowattitunteina.",
       "answer": 24000,
       "unit": "kWh",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 5880, "feedback": "Kerroit. Ratkaise energia kaavasta m = eE."}
+      ]
     },
     {
       "id": "fy2-8-L2-04",
@@ -160,7 +178,10 @@
       "text": "Bensiinin palamisen päästökerroin on $69\\,\\text{g/MJ}$. Ilmoita päästökerroin yksikössä $\\text{g/kWh}$, kun $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$. Lasketaan vain polttaminen, ei koko elinkaarta.",
       "answer": 250,
       "unit": "g/kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 19.1667, "feedback": "Muunsit väärään suuntaan. kWh on suurempi kuin MJ."}
+      ]
     },
     {
       "id": "fy2-8-L2-05",
@@ -197,7 +218,10 @@
             "414"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 34, "feedback": "Tämä on koko muutos. Kysytään muutosta vuodessa."}
+      ]
     },
     {
       "id": "fy2-8-L2-06",
@@ -243,7 +267,11 @@
             "2"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 16, "feedback": "Tämä on muutos tonneina. Kysytään prosentteja."},
+        {"value": 35.5556, "feedback": "Vertaa alkuarvoon, ei loppuarvoon."}
+      ]
     },
     {
       "id": "fy2-8-L2-07",
@@ -352,7 +380,11 @@
       "figure": "fy2-8/emissions",
       "answer": 6.6,
       "unit": "t",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 16.4, "feedback": "Tämä on kivihiilen päästö. Kysytään pienenemistä."},
+        {"value": 9.8, "feedback": "Tämä on kaasun päästö. Vertaa nykyiseen."}
+      ]
     },
     {
       "id": "fy2-8-L2-10",
@@ -429,7 +461,10 @@
             "4.9"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 0.1763, "feedback": "Käytit väärää maata. Kysytään Puolaa."}
+      ]
     },
     {
       "id": "fy2-8-L2-11",
@@ -539,7 +574,10 @@
       "text": "Esimerkkikaupunki tarvitsee sähköä $100\\,\\text{GWh}$ vuodessa ja vertailee kahta tapaa. Aurinkopuisto tuottaa sähköä noin $0{,}50\\,\\text{GWh}$ vuodessa hehtaaria kohti. Energiaksi kasvatetusta pellosta saadaan voimalassa sähköä noin $0{,}010\\,\\text{GWh}$ vuodessa hehtaaria kohti. (Luvut ovat pyöristettyjä esimerkkiarvoja; $1\\,\\text{ha} = 0{,}01\\,\\text{km}^2$.)\n\nBiomassasähkö tarvitsee peltoa. Kuinka moninkertainen peltoala tarvittaisiin aurinkopuiston alaan verrattuna? Mitä maankäyttö kertoo tuotantotavoista sellaista, mitä päästökerroin ei kerro?",
       "answer": 50,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.02, "feedback": "Jaoit väärin päin. Kumpi vie enemmän maata?"}
+      ]
     },
     {
       "id": "fy2-8-L3-03",
@@ -547,7 +585,10 @@
       "text": "Esimerkkitilanne: kaupunkibussi kuluttaa $30$ litraa dieseliä $100\\,\\text{km}$:llä, ja siinä on $25$ matkustajaa. Dieselin energiasisältö on $36\\,\\text{MJ/}\\textsf{l}$ ja palamisen päästökerroin $74\\,\\text{g/MJ}$. Yksin ajava bensiiniauto kuluttaa $6{,}0$ litraa $100\\,\\text{km}$:llä ($32\\,\\text{MJ/}\\textsf{l}$ ja $69\\,\\text{g/MJ}$). Tarkastellaan vain polttamisesta syntyvää päästöä matkustajaa kohti. Kuinka moninkertainen auton päästö on bussin päästöön verrattuna?",
       "answer": 4.1,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.165766, "feedback": "Vertasit koko bussiin. Laske yhtä matkustajaa kohti."}
+      ]
     },
     {
       "id": "fy2-8-L3-04",
@@ -623,7 +664,10 @@
             "10"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": 47.2616, "feedback": "Tämä on jäljelle jäävä osuus. Kysytään vähennystä."}
+      ]
     },
     {
       "id": "fy2-8-L3-06",
@@ -689,7 +733,11 @@
             "57.7"
           ]
         ]
-      }
+      },
+      "mistakes": [
+        {"value": -329.476, "feedback": "Vertaa alkuarvoon, ei loppuarvoon."},
+        {"value": -189.35, "feedback": "Tämä on muutos grammoina. Kysytään prosentteja."}
+      ]
     }
   ]
 }
