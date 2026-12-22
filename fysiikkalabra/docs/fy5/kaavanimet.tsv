@@ -57,6 +57,8 @@ fy5-5	665	\approx 1{,}99 \cdot 10^{20}\,\text{N}	\approx 1.99 \cdot 10^{20}\,\te
 fy5-6	526	\gamma \frac{M m}{r^2} = \frac{m v^2}{r}	\gamma \frac{M m}{r^2} = \frac{m v^2}{r}					
 fy5-6	532	v = \sqrt{\frac{\gamma M}{r}}	v = \sqrt{\frac{\gamma M}{r}}					
 fy5-6	600	T = \frac{2\pi r}{v}	T = \frac{2\pi r}{v}					
+fy5-6	602	\frac{4\pi^2 r^2}{T^2} = \frac{\gamma M}{r}	\frac{4\pi^2 r^2}{T^2} = \frac{\gamma M}{r}					
+fy5-6	602	r^3 = \frac{\gamma M T^2}{4\pi^2}	r^3 = \frac{\gamma M T^2}{4\pi^2}					
 fy5-6	696	r = R + h	r = R + h					
 fy5-6	696	v = \sqrt{\frac{\gamma M}{r}}	v = \sqrt{\frac{\gamma M}{r}}					
 fy5-6	696	T = \frac{2\pi r}{v}	T = \frac{2\pi r}{v}					
