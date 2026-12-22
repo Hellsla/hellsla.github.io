@@ -19,5 +19,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-jaksonaika": "The period $T$ is the duration of one cycle, and the frequency is $f = \\tfrac{1}{T}$.",
+    "card:fy5-hooken-laki": "A harmonic force $F = -kx$ points towards the equilibrium position.",
+    "card:fy5-jousen-potentiaalienergia": "The potential energy of a stretched spring is $\\tfrac{1}{2}kx^2$.",
+    "card:fy4-newtonin-toinen-laki": "The equation of motion $\\Sigma\\overline{F} = m\\overline{a}$ gives the oscillator's acceleration.",
+    "card:fy4-voimakomponentti": "A pendulum's motion is driven by the component of its weight along the path."
+  }
 }

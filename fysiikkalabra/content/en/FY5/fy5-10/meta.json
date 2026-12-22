@@ -19,5 +19,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-jaksonaika": "The period $T$ is the time of one vibration, and the frequency is $f = \\tfrac{1}{T}$.",
+    "card:fy5-amplitudi": "The amplitude $A$ is the greatest displacement from the equilibrium position.",
+    "card:fy4-nopeus": "In uniform motion, speed is distance divided by time, $v = \\tfrac{s}{t}$."
+  }
 }

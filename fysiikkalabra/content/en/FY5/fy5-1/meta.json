@@ -14,5 +14,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-voimakuvio": "A force has a magnitude, a direction and a point of application.",
+    "math:trigonometria-suorakulmainen": "In a right triangle, the side opposite angle $\\alpha$ is the hypotenuse times $\\sin\\alpha$."
+  }
 }

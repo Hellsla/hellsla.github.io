@@ -42,5 +42,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-paikan-kuvaaja": "$(t, x)$-kuvaaja näyttää, missä kappale on kullakin hetkellä.",
+    "math:sinifunktio": "Sinifunktio $\\sin x$ toistuu samanlaisena, kun kulma kasvaa $2\\pi$ radiaania."
+  }
 }

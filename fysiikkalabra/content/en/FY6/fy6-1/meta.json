@@ -18,5 +18,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-energian-sailymislaki": "Energy is neither lost nor created; it changes from one form to another.",
+    "card:fy1-kymmenpotenssi": "The elementary charge and numbers of electrons are written in powers of ten."
+  }
 }

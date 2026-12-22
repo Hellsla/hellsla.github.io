@@ -31,5 +31,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-poikkeama": "Poikkeama $x$ mitataan tasapainoasemasta. Sillä on etumerkki.",
+    "card:fy4-voima-ja-vastavoima": "Jousi ja sen venyttäjä vetävät toisiaan yhtä suurilla, vastakkaisilla voimilla.",
+    "card:fy1-kulmakerroin": "Sovitetun suoran kulmakerroin lasketaan suoran kahdesta pisteestä.",
+    "card:fy3-mekaaninen-tyo": "Voiman tekemä työ on $W = Fs$. Työ siirtää energiaa.",
+    "card:fy4-potentiaalienergia": "Jännitetyllä jousella on potentiaalienergiaa."
+  }
 }

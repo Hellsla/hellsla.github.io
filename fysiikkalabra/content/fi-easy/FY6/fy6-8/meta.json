@@ -36,5 +36,11 @@
       "term": "oikosulku",
       "explain": "Tilanne, jossa pariston navat yhdistetään johtimella ilman kuormaa. Virta on silloin suurin mahdollinen ja vaarallinen."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy6-kirchhoffin-jannitelaki": "Kun silmukka kierretään ympäri, potentiaalin muutosten summa on nolla.",
+    "card:fy6-ohmin-laki": "Vastuksen jännite on $U = RI$.",
+    "card:fy1-kulmakerroin": "Suoran kulmakerroin on pystymuutos jaettuna vaakamuutoksella.",
+    "card:fy6-sahkoteho": "Sähköteho on $P = UI$."
+  }
 }

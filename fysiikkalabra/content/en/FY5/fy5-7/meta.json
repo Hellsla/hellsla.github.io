@@ -20,5 +20,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-paikan-kuvaaja": "A $(t, x)$ graph shows the position of a body as a function of time.",
+    "math:sinifunktio": "The sine function $\\sin x$ repeats every time the angle grows by $2\\pi$ radians."
+  }
 }

@@ -37,5 +37,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-jaksonaika": "Jaksonaika $T$ on yhden jakson kesto. Taajuus on $f = \\tfrac{1}{T}$.",
+    "card:fy5-hooken-laki": "Harmoninen voima $F = -kx$ osoittaa kohti tasapainoasemaa.",
+    "card:fy5-jousen-potentiaalienergia": "Venytetyn jousen potentiaalienergia on $\\tfrac{1}{2}kx^2$.",
+    "card:fy4-newtonin-toinen-laki": "Yhtälöstä $\\Sigma\\overline{F} = m\\overline{a}$ saadaan värähtelijän kiihtyvyys.",
+    "card:fy4-voimakomponentti": "Heilurin liikettä ohjaa se painon osa, joka on radan suuntainen."
+  }
 }

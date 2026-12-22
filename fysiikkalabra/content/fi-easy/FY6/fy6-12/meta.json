@@ -40,5 +40,12 @@
       "term": "tasapotentiaalipinta",
       "explain": "Pinta, jonka kaikissa kohdissa potentiaali on sama. Kenttä ei tee työtä, kun varaus liikkuu pintaa pitkin."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy6-sahkokentta": "Homogeenisessa kentässä voima $F = qE$ on kaikkialla sama, ja $E = U : d$.",
+    "fy6-5": "Potentiaali on kohdan jännite nollakohtaan verrattuna. Jännite on potentiaaliero.",
+    "card:fy4-painon-potentiaalienergia": "Kun kappale putoaa, potentiaalienergia $mgh$ pienenee.",
+    "card:fy4-mekaanisen-energian-sailyminen": "Kun vain kentän voima tekee työtä, $E_\\text{p} + \\tfrac{1}{2}mv^2$ ei muutu.",
+    "math:potenssit": "Nopeus lasketaan neliöjuurella yhtälöstä, jossa on $v^2$."
+  }
 }

@@ -19,5 +19,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-joulen-laki": "A conductor produces thermal power $P = RI^2$.",
+    "card:fy6-sahkoteho": "A device's current follows from its power: $P = UI$.",
+    "card:fy6-rinnankytkenta": "The currents of parallel branches add up.",
+    "card:fy6-ohmin-laki": "Current follows from voltage and resistance: $I = U : R$.",
+    "card:fy6-kondensaattori": "An insulator withstands an electric field only up to its dielectric strength."
+  }
 }

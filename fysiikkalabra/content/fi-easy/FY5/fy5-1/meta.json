@@ -32,5 +32,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-voimakuvio": "Voimalla on suuruus, suunta ja vaikutuskohta.",
+    "math:trigonometria-suorakulmainen": "Suorakulmaisessa kolmiossa kulman $\\alpha$ vastainen kateetti on hypotenuusa kertaa $\\sin\\alpha$."
+  }
 }

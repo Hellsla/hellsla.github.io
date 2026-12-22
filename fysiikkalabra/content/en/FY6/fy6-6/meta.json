@@ -16,5 +16,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-teho": "Power tells how much energy is transformed per second.",
+    "card:fy6-jannite": "Voltage tells how many joules one coulomb of charge gives up.",
+    "card:fy6-ohmin-laki": "The voltage of a resistor is $U = RI$.",
+    "card:fy6-sarjaankytkenta": "Resistors in series carry the same current.",
+    "card:fy6-rinnankytkenta": "Resistors in parallel have the same voltage."
+  }
 }

@@ -20,5 +20,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Wave speed, frequency and wavelength: $v = f\\lambda$.",
+    "card:fy5-heijastuminen": "A wave reflects from the fixed end of a rope in the opposite phase.",
+    "card:fy5-summa-aalto": "The displacements of meeting waves are added, signs included."
+  }
 }

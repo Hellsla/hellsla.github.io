@@ -42,5 +42,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Aallon nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $v = f\\lambda$.",
+    "card:fy5-heijastuminen": "Narun kiinteästä päästä aalto heijastuu vastakkaisvaiheisena eli käänteisenä.",
+    "card:fy5-summa-aalto": "Kun aallot kohtaavat, niiden poikkeamat lasketaan yhteen etumerkkeineen."
+  }
 }
