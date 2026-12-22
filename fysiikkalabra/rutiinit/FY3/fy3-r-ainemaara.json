@@ -1,0 +1,345 @@
+{
+ "v": 1,
+ "id": "fy3-r-ainemaara",
+ "kurssi": "FY3",
+ "luvut": [
+  "fy3-10"
+ ],
+ "taito": "ainemaara",
+ "siemen": 10308,
+ "varianttia": [
+  {
+   "id": "n-a",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy3/rutiini-pt-suorat.png",
+   "muuttujat": {
+    "kk": {
+     "yksikko": "kPa/K",
+     "sn": 3,
+     "alue": [
+      "0.250",
+      "0.250"
+     ]
+    },
+    "r": {
+     "yksikko": "J/mol/K",
+     "sn": 6,
+     "alue": [
+      "8.31446",
+      "8.31446"
+     ]
+    },
+    "v": {
+     "yksikko": "L",
+     "sn": 3,
+     "alue": [
+      "2.00",
+      "9.00"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "astia"
+    }
+   ],
+   "vastaus": {
+    "kaava": "kk*v/r",
+    "yksikko": "mol",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kelvin",
+     "kaava": "kk*v*400/(r*673.15)"
+    },
+    {
+     "id": "kpa",
+     "kaava": "kk*v/(r*1000)"
+    }
+   ]
+  },
+  {
+   "id": "n-b",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy3/rutiini-pt-suorat.png",
+   "muuttujat": {
+    "kk": {
+     "yksikko": "kPa/K",
+     "sn": 3,
+     "alue": [
+      "0.150",
+      "0.150"
+     ]
+    },
+    "r": {
+     "yksikko": "J/mol/K",
+     "sn": 6,
+     "alue": [
+      "8.31446",
+      "8.31446"
+     ]
+    },
+    "v": {
+     "yksikko": "L",
+     "sn": 3,
+     "alue": [
+      "2.00",
+      "9.00"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "astia"
+    }
+   ],
+   "vastaus": {
+    "kaava": "kk*v/r",
+    "yksikko": "mol",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kelvin",
+     "kaava": "kk*v*400/(r*673.15)"
+    },
+    {
+     "id": "kpa",
+     "kaava": "kk*v/(r*1000)"
+    }
+   ]
+  },
+  {
+   "id": "massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "mm": {
+     "yksikko": "g/mol",
+     "sn": 3
+    },
+    "tz": {
+     "yksikko": "K",
+     "sn": 5,
+     "alue": [
+      "273.15",
+      "273.15"
+     ]
+    },
+    "r": {
+     "yksikko": "J/mol/K",
+     "sn": 6,
+     "alue": [
+      "8.31446",
+      "8.31446"
+     ]
+    },
+    "p": {
+     "yksikko": "kPa",
+     "sn": 3,
+     "alue": [
+      "101",
+      "300"
+     ]
+    },
+    "v": {
+     "yksikko": "L",
+     "sn": 3,
+     "alue": [
+      "1.00",
+      "5.00"
+     ]
+    },
+    "t": {
+     "yksikko": "K",
+     "sn": 3,
+     "alue": [
+      "10.0",
+      "40.0"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "co2",
+     "alue": {
+      "mm": [
+       "44.0",
+       "44.0"
+      ]
+     }
+    },
+    {
+     "id": "o2",
+     "alue": {
+      "mm": [
+       "32.0",
+       "32.0"
+      ]
+     }
+    },
+    {
+     "id": "n2",
+     "alue": {
+      "mm": [
+       "28.0",
+       "28.0"
+      ]
+     }
+    },
+    {
+     "id": "he",
+     "alue": {
+      "mm": [
+       "4.00",
+       "4.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "mm*p*v/(r*(t + tz))",
+    "yksikko": "g",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "moolimassa",
+     "kaava": "p*v/(r*(t + tz))"
+    },
+    {
+     "id": "celsius",
+     "kaava": "mm*p*v/(r*t)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "n-a",
+   "syote": {
+    "kk": "0.250",
+    "r": "8.31446",
+    "v": "5.00"
+   },
+   "vastaus": "0.150"
+  },
+  {
+   "variantti": "n-a",
+   "syote": {
+    "kk": "0.250",
+    "r": "8.31446",
+    "v": "2.00"
+   },
+   "vastaus": "0.0601"
+  },
+  {
+   "variantti": "n-a",
+   "syote": {
+    "kk": "0.250",
+    "r": "8.31446",
+    "v": "9.00"
+   },
+   "vastaus": "0.271"
+  },
+  {
+   "variantti": "n-a",
+   "syote": {
+    "kk": "0.250",
+    "r": "8.31446",
+    "v": "3.70"
+   },
+   "vastaus": "0.111"
+  },
+  {
+   "variantti": "n-b",
+   "syote": {
+    "kk": "0.150",
+    "r": "8.31446",
+    "v": "5.00"
+   },
+   "vastaus": "0.0902"
+  },
+  {
+   "variantti": "n-b",
+   "syote": {
+    "kk": "0.150",
+    "r": "8.31446",
+    "v": "2.00"
+   },
+   "vastaus": "0.0361"
+  },
+  {
+   "variantti": "n-b",
+   "syote": {
+    "kk": "0.150",
+    "r": "8.31446",
+    "v": "9.00"
+   },
+   "vastaus": "0.162"
+  },
+  {
+   "variantti": "n-b",
+   "syote": {
+    "kk": "0.150",
+    "r": "8.31446",
+    "v": "3.70"
+   },
+   "vastaus": "0.0668"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "mm": "44.0",
+    "tz": "273.15",
+    "r": "8.31446",
+    "p": "101",
+    "v": "2.00",
+    "t": "20.0"
+   },
+   "vastaus": "3.65"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "mm": "4.00",
+    "tz": "273.15",
+    "r": "8.31446",
+    "p": "101",
+    "v": "1.00",
+    "t": "40.0"
+   },
+   "vastaus": "0.155"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "mm": "32.0",
+    "tz": "273.15",
+    "r": "8.31446",
+    "p": "300",
+    "v": "5.00",
+    "t": "10.0"
+   },
+   "vastaus": "20.4"
+  },
+  {
+   "variantti": "massa",
+   "syote": {
+    "mm": "28.0",
+    "tz": "273.15",
+    "r": "8.31446",
+    "p": "185",
+    "v": "3.40",
+    "t": "27.5"
+   },
+   "vastaus": "7.05"
+  }
+ ]
+}

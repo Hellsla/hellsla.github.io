@@ -1,0 +1,228 @@
+{
+ "v": 1,
+ "id": "fy3-r-tyo-kuvaajasta",
+ "kurssi": "FY3",
+ "luvut": [
+  "fy3-2"
+ ],
+ "taito": "tyo-kuvaajasta",
+ "siemen": 10301,
+ "varianttia": [
+  {
+   "id": "tyo",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy3/rutiini-tyo-kuvaaja.png",
+   "muuttujat": {
+    "f1": {
+     "yksikko": "N",
+     "sn": 2,
+     "alue": [
+      "25",
+      "25"
+     ]
+    },
+    "f2": {
+     "yksikko": "N",
+     "sn": 2,
+     "alue": [
+      "10",
+      "10"
+     ]
+    },
+    "s1": {
+     "yksikko": "m",
+     "sn": 3,
+     "alue": [
+      "6.00",
+      "6.00"
+     ]
+    },
+    "x": {
+     "yksikko": "m",
+     "sn": 3,
+     "alue": [
+      "6.10",
+      "9.90"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kelkka"
+    },
+    {
+     "id": "laatikko"
+    },
+    {
+     "id": "reki"
+    }
+   ],
+   "vastaus": {
+    "kaava": "f1*s1 + f2*(x - s1)",
+    "yksikko": "J",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "alku",
+     "kaava": "f1*x"
+    },
+    {
+     "id": "loppu",
+     "kaava": "f2*x"
+    }
+   ]
+  },
+  {
+   "id": "matka",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy3/rutiini-tyo-kuvaaja.png",
+   "muuttujat": {
+    "f1": {
+     "yksikko": "N",
+     "sn": 2,
+     "alue": [
+      "25",
+      "25"
+     ]
+    },
+    "f2": {
+     "yksikko": "N",
+     "sn": 2,
+     "alue": [
+      "10",
+      "10"
+     ]
+    },
+    "s1": {
+     "yksikko": "m",
+     "sn": 3,
+     "alue": [
+      "6.00",
+      "6.00"
+     ]
+    },
+    "W": {
+     "yksikko": "J",
+     "sn": 4,
+     "alue": [
+      "151.0",
+      "189.0"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kelkka"
+    },
+    {
+     "id": "laatikko"
+    },
+    {
+     "id": "reki"
+    }
+   ],
+   "vastaus": {
+    "kaava": "s1 + (W - f1*s1)/f2",
+    "yksikko": "m",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "alku",
+     "kaava": "W/f1"
+    },
+    {
+     "id": "loppu",
+     "kaava": "W/f2"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "tyo",
+   "syote": {
+    "f1": "25",
+    "f2": "10",
+    "s1": "6.00",
+    "x": "8.50"
+   },
+   "vastaus": "175"
+  },
+  {
+   "variantti": "tyo",
+   "syote": {
+    "f1": "25",
+    "f2": "10",
+    "s1": "6.00",
+    "x": "7.00"
+   },
+   "vastaus": "160"
+  },
+  {
+   "variantti": "tyo",
+   "syote": {
+    "f1": "25",
+    "f2": "10",
+    "s1": "6.00",
+    "x": "9.90"
+   },
+   "vastaus": "189"
+  },
+  {
+   "variantti": "tyo",
+   "syote": {
+    "f1": "25",
+    "f2": "10",
+    "s1": "6.00",
+    "x": "7.27"
+   },
+   "vastaus": "163"
+  },
+  {
+   "variantti": "matka",
+   "syote": {
+    "f1": "25",
+    "f2": "10",
+    "s1": "6.00",
+    "W": "175.0"
+   },
+   "vastaus": "8.50"
+  },
+  {
+   "variantti": "matka",
+   "syote": {
+    "f1": "25",
+    "f2": "10",
+    "s1": "6.00",
+    "W": "160.0"
+   },
+   "vastaus": "7.00"
+  },
+  {
+   "variantti": "matka",
+   "syote": {
+    "f1": "25",
+    "f2": "10",
+    "s1": "6.00",
+    "W": "189.0"
+   },
+   "vastaus": "9.90"
+  },
+  {
+   "variantti": "matka",
+   "syote": {
+    "f1": "25",
+    "f2": "10",
+    "s1": "6.00",
+    "W": "172.4"
+   },
+   "vastaus": "8.24"
+  }
+ ]
+}

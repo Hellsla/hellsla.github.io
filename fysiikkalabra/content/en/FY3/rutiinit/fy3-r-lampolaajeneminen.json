@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "nimi": "Linear expansion",
+ "variantit": {
+  "alfa": {
+   "tilanne": "The graph shows a measurement on a metal beam whose length at $20\\,{}^\\circ\\text{C}$ is $l_0={{l}}\\,\\text{m}$.",
+   "kysymys": "What is the coefficient of linear expansion of the metal? Give the answer in $1/\\text{K}$.",
+   "ratkaisu": [
+    "**Given and asked.** $l_0={{l}}\\,\\text{m}$. From the graph $\\Delta l=3.0\\,\\text{mm}$ as the temperature rises from $20\\,{}^\\circ\\text{C}$ to $70\\,{}^\\circ\\text{C}$. Asked: $\\alpha$.",
+    "**Principle.** The change in length is proportional to the original length and the temperature change.",
+    "**Equation.** $\\Delta l=\\alpha l_0\\Delta T$, so $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$.",
+    "**Conversions.** $\\Delta l=3.0\\,\\text{mm}=0.0030\\,\\text{m}$ and $\\Delta T=50.0\\,\\text{K}$.",
+    "**Substitution.** $\\alpha=\\dfrac{0.0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50.0\\,\\text{K}}$.",
+    "**Answer.** $\\alpha\\approx {{a}}\\,\\tfrac{1}{\\text{K}}$ (two significant figures, because $\\Delta l$ is read with two).",
+    "**Check.** For metals the coefficient is about $10^{-5}\\,\\tfrac{1}{\\text{K}}$."
+   ],
+   "kuva_alt": "Graph of the change in length of a metal beam, in millimetres, against temperature. A straight line from (20 degrees, 0 millimetres) to (70 degrees, 3.0 millimetres)."
+  },
+  "pidentyma": {
+   "tilanne": {
+    "teras": "A steel rail has the length $l_0={{l}}\\,\\text{m}$ at the winter temperature $-{{tk}}\\,{}^\\circ\\text{C}$. Its coefficient of linear expansion is $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. In summer the temperature is ${{ts}}\\,{}^\\circ\\text{C}$.",
+    "alumiini": "An aluminium profile has the length $l_0={{l}}\\,\\text{m}$ at the winter temperature $-{{tk}}\\,{}^\\circ\\text{C}$. Its coefficient of linear expansion is $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. In summer the temperature is ${{ts}}\\,{}^\\circ\\text{C}$.",
+    "kupari": "A copper pipe has the length $l_0={{l}}\\,\\text{m}$ at the winter temperature $-{{tk}}\\,{}^\\circ\\text{C}$. Its coefficient of linear expansion is $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. In summer the temperature is ${{ts}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "How much longer is it in summer than in winter? Give the answer in millimetres.",
+   "ratkaisu": [
+    "**Given and asked.** $l_0={{l}}\\,\\text{m}$, $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$, temperature $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$. Asked: $\\Delta l$.",
+    "**Principle.** The length changes in proportion to the original length and the temperature change.",
+    "**Equation.** $\\Delta l=\\alpha l_0\\Delta T$.",
+    "**Conversions.** $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$, and the result is changed to millimetres.",
+    "**Substitution.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$.",
+    "**Answer.** $\\Delta l\\approx {{a}}\\,\\text{mm}$ (two significant figures).",
+    "**Check.** The change is millimetres or centimetres, which is why structures have expansion joints."
+   ]
+  }
+ },
+ "virheet": {
+  "loppulampotila": "You used $70\\,\\text{K}$ as the temperature change. The measurement starts at $20\\,{}^\\circ\\text{C}$, so the change is final minus initial.",
+  "millimetrit": "The change in length is in millimetres. Change it to metres before dividing.",
+  "miinus": "The winter temperature is below zero, so the change is the sum of the two magnitudes, not their difference.",
+  "vain-kesa": "The change is counted from the winter temperature, not from zero."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "nimi": "Pituuden lämpölaajeneminen",
+ "variantit": {
+  "alfa": {
+   "tilanne": "Kuvassa on mittaus metallipalkista. Palkin pituus on $l_0={{l}}\\,\\text{m}$, kun lämpötila on $20\\,{}^\\circ\\text{C}$.",
+   "kysymys": "Mikä on metallin pituuden lämpötilakerroin? Anna vastaus yksikössä $1/\\text{K}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $l_0={{l}}\\,\\text{m}$. Kuvasta: $\\Delta l=3{,}0\\,\\text{mm}$, kun lämpötila nousee $20\\,{}^\\circ\\text{C}$:sta $70\\,{}^\\circ\\text{C}$:seen. Kysytään $\\alpha$.",
+    "**Periaate.** Pituuden muutos riippuu alkupituudesta ja lämpötilan muutoksesta.",
+    "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$. Ratkaise: $\\alpha=\\dfrac{\\Delta l}{l_0\\Delta T}$.",
+    "**Muunnokset.** $\\Delta l=3{,}0\\,\\text{mm}=0{,}0030\\,\\text{m}$ ja $\\Delta T=50{,}0\\,\\text{K}$.",
+    "**Sijoitus.** $\\alpha=\\dfrac{0{,}0030\\,\\text{m}}{{{l}}\\,\\text{m}\\cdot 50{,}0\\,\\text{K}}$.",
+    "**Vastaus.** $\\alpha\\approx {{a}}\\,\\tfrac{1}{\\text{K}}$ (kaksi merkitsevää numeroa, koska $\\Delta l$ on luettu kahdella).",
+    "**Tarkistus.** Metallien kerroin on noin $10^{-5}\\,\\tfrac{1}{\\text{K}}$."
+   ],
+   "kuva_alt": "Kuvaaja: metallipalkin pituuden muutos ja lämpötila. Suora alkaa: 20 astetta, 0 millimetriä. Suora loppuu: 70 astetta, 3,0 millimetriä."
+  },
+  "pidentyma": {
+   "tilanne": {
+    "teras": "Teräskiskon pituus on talvella $l_0={{l}}\\,\\text{m}$. Lämpötila on silloin $-{{tk}}\\,{}^\\circ\\text{C}$. Pituuden lämpötilakerroin on $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kesällä lämpötila on ${{ts}}\\,{}^\\circ\\text{C}$.",
+    "alumiini": "Alumiiniprofiilin pituus on talvella $l_0={{l}}\\,\\text{m}$. Lämpötila on silloin $-{{tk}}\\,{}^\\circ\\text{C}$. Pituuden lämpötilakerroin on $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kesällä lämpötila on ${{ts}}\\,{}^\\circ\\text{C}$.",
+    "kupari": "Kupariputken pituus on talvella $l_0={{l}}\\,\\text{m}$. Lämpötila on silloin $-{{tk}}\\,{}^\\circ\\text{C}$. Pituuden lämpötilakerroin on $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kesällä lämpötila on ${{ts}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "Kuinka paljon pidempi se on kesällä? Anna vastaus millimetreinä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $l_0={{l}}\\,\\text{m}$ ja $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$. Lämpötila nousee: $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$. Kysytään $\\Delta l$.",
+    "**Periaate.** Kun lämpötila nousee, pituus kasvaa.",
+    "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$.",
+    "**Muunnokset.** $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$, koska talvella on pakkasta. Lopuksi tulos on millimetreinä.",
+    "**Sijoitus.** $\\Delta l={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}\\cdot {{l}}\\,\\text{m}\\cdot({{ts}}+{{tk}})\\,\\text{K}$.",
+    "**Vastaus.** $\\Delta l\\approx {{a}}\\,\\text{mm}$ (kaksi merkitsevää numeroa).",
+    "**Tarkistus.** Siksi rakenteissa on liikuntasaumoja."
+   ]
+  }
+ },
+ "virheet": {
+  "loppulampotila": "Käytit muutoksena $70\\,\\text{K}$. Mittaus alkaa $20\\,{}^\\circ\\text{C}$:sta. Muutos on loppu miinus alku.",
+  "millimetrit": "Pituuden muutos on millimetreinä. Muuta se ensin metreiksi.",
+  "miinus": "Talvella on pakkasta. Laske lämpötilojen lukuarvot yhteen.",
+  "vain-kesa": "Laske muutos talven lämpötilasta."
+ }
+}
