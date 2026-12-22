@@ -67,7 +67,7 @@
    ],
    "vastaus": {
     "kaava": "P * t",
-    "yksikko": "kW*h",
+    "yksikko": "kWh",
     "sn": [
      "P",
      "t"
@@ -142,7 +142,7 @@
    ],
    "vastaus": {
     "kaava": "P * t",
-    "yksikko": "MW*h",
+    "yksikko": "MWh",
     "sn": [
      "P",
      "t"
@@ -166,7 +166,7 @@
    "paino": 1,
    "muuttujat": {
     "E": {
-     "yksikko": "kW*h",
+     "yksikko": "kWh",
      "sn": 3
     },
     "P": {
