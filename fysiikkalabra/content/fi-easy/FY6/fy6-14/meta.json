@@ -49,8 +49,8 @@
   ],
   "prior": {
     "card:fy6-ohmin-laki": "Ohmin lakia noudattavalle vastukselle $U = RI$. Ominaiskäyrä on suora.",
-    "card:fy6-kirchhoffin-jannitelaki": "Sarjaankytkennässä lähteen jännite jakautuu osien kesken.",
+    "card:fy6-kirchhoffin-jannitelaki": "Sarjassa virta on sama. Lähteen jännite jakautuu osien kesken.",
     "card:fy6-sahkoteho": "Komponentin teho on $P = UI$.",
-    "card:fy2-hyotysuhde": "Hyötysuhde on hyötyteho jaettuna ottoteholla."
+    "card:fy4-hyotysuhde": "Hyötysuhde on hyötyteho jaettuna ottoteholla."
   }
 }

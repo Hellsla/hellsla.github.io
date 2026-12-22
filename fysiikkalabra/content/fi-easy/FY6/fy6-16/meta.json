@@ -43,10 +43,10 @@
     }
   ],
   "prior": {
-    "card:fy6-nimellisjannite": "Akun energia on nimellisjännite kertaa varaus: $W = UQ$.",
-    "card:fy6-sahkoenergia": "Energia on teho kertaa aika, $E = Pt$. Yksikkö on usein kilowattitunti.",
+    "card:fy6-nimellisjannite": "Akun energia on nimellisjännite kertaa kapasiteetti: $W = UQ$.",
+    "card:fy6-sahkoenergia": "Kun teho on vakio, $E = Pt$. Laitteen virta on $I = P : U$.",
     "card:fy6-sulake": "Sulake suojaa johtoa, ettei se kuumene liikaa.",
     "card:fy6-vikavirtasuoja": "Vikavirtasuoja suojaa ihmistä vuotovirralta.",
-    "card:fy4-hyotysuhde": "Hyötysuhde on antoteho jaettuna ottoteholla, $\\eta = \\tfrac{P_\\text{a}}{P_\\text{o}}$."
+    "card:fy2-hyotysuhde": "Hyötysuhde on hyötyenergia jaettuna otetulla energialla."
   }
 }

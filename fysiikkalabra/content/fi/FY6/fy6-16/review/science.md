@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 59382f1c52f500e8
+CONTENT-HASH: 1d19a967fbee86af
 
 ## Blocking
 
 ## Polish
-- In the efficiency box, "muuttuu ... sisäenergiaksi" could go on with "joka siirtyy lämpönä ympäristöön" (the guardrail wording); it is not wrong as it stands.
 
 ## Checked
-batch delta review: efficiency 0,85: 85 % stored, 15 % into internal energy, correct; three-phase I = P/(3U) = 6900 W/(3 * 230 V) = 10 A, recomputed.
+- batch delta review: the new Pohjatiedot (prior) rows only; W = UQ, E = Pt at constant power, I = P : U, fuse protects the cable, residual-current device protects people, efficiency as an energy ratio are right. No choice, answer or feedback changed. The pictures and figure edits listed in the packet as approved by the teacher were not re-judged here.

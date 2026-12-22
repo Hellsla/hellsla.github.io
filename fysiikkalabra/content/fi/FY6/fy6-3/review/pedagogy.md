@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9832cd54f05de118
+CONTENT-HASH: 0a4cf8780962423d
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json (johtopäätös, malli) — "jännitehäviö U = RI" tulee ilman että termi on esitelty tässä vaiheessa; harkitse sanomaan "jännite, joka jää johtoon (U = RI)".
-- Aiemmat Polish-huomiot (lampun käyrän näkyminen ennen pisteitä, vihjeiden määrä, Ennuste 2:n perustelu) ovat ennallaan ja edelleen vain Polishia.
+None.
 
 ## Checked
-- Muutos on kriteerin ja mallivastauksen sanamuoto: aiempi "ettei johdin lämpene vaarallisesti" korvattu jännitehäviöllä, joka on lukijan jo tuntema (fy6-2, R = U : I) ja jota koe-ketju tukee.
-- Kriteeri ja malli vastaavat toisiaan (pieni resistanssi, jännitettä jää laitteelle, U = RI) ja arvioivat sitä, mitä kysymys kysyy (jatkojohdon pituus ja poikkipinta-ala).
-- Kriteeri on havaittava: opiskelija voi tarkistaa, onko maininnut jännitteen jakautumisen johdon ja laitteen kesken.
-- Malli on yhä oikein lämmön osalta: lämpenemisväite poistui eikä jätä virhekäsitystä.
-- Sivun muu osa, kuvat, kokeet ja ennusteet ennallaan hyväksytyn version mukaan.
+batch delta review: Pohjatiedot rows (names, links, wording) against the replaced list, predictions and lesson use; rows are clear and do not give away the predictions.

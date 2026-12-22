@@ -45,7 +45,7 @@
   ],
   "prior": {
     "card:fy6-sahkokentta": "Levyjen välisen tasaisen sähkökentän voimakkuus on $E = \\tfrac{U}{d}$.",
-    "card:fy6-potentiaaliero": "Kun varaus $Q$ siirtyy jännitteen $U$ yli, sen energia muuttuu $QU$:n verran.",
+    "card:fy6-potentiaaliero": "Kun varaus $Q$ siirtyy vakiona pysyvän jännitteen $U$ yli, energia muuttuu $QU$:n verran.",
     "card:fy2-teho": "Keskimääräinen teho on energia jaettuna ajalla.",
     "card:fy4-kuvaajan-pinta-ala": "Jos tulon toinen suure muuttuu, tulo on kuvaajan alle jäävä pinta-ala."
   }

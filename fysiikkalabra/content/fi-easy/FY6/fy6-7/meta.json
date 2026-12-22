@@ -34,6 +34,6 @@
   ],
   "prior": {
     "card:fy6-sahkoteho": "Sähköteho on jännite kertaa virta, $P = UI$.",
-    "card:fy2-kilowattitunti": "Kilowattitunti on energian yksikkö. Energia on teho kertaa aika."
+    "card:fy2-kilowattitunti": "Kilowattitunti on energian yksikkö, samoin kuin joule."
   }
 }

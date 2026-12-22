@@ -21,10 +21,10 @@
   "solutions": "all",
   "image": false,
   "prior": {
-    "card:fy6-nimellisjannite": "A battery's energy is nominal voltage times charge: $W = UQ$.",
-    "card:fy6-sahkoenergia": "Energy is power times time, $E = Pt$, often in kilowatt-hours.",
+    "card:fy6-nimellisjannite": "A battery's energy is nominal voltage times capacity: $W = UQ$.",
+    "card:fy6-sahkoenergia": "At constant power $E = Pt$, and a device's mains current is $I = P : U$.",
     "card:fy6-sulake": "A fuse protects a cable from overheating.",
     "card:fy6-vikavirtasuoja": "A residual current device protects a person from leakage current.",
-    "card:fy4-hyotysuhde": "Efficiency is output power over input power, $\\eta = \\tfrac{P_\\text{a}}{P_\\text{o}}$."
+    "card:fy2-hyotysuhde": "Efficiency is the useful energy divided by the energy taken in."
   }
 }

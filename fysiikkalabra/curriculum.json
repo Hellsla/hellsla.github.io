@@ -1348,7 +1348,7 @@
         "prior": [
           {
             "to": "card:fy4-voima-ja-vastavoima",
-            "use": "Vuorovaikutuksen voimat ovat yhtä suuret ja vastakkaissuuntaiset."
+            "use": "Muistat Newtonin kolmannen lain voimasta ja vastavoimasta."
           },
           {
             "to": "card:fy4-paino",
@@ -1356,7 +1356,7 @@
           },
           {
             "to": "card:fy4-newtonin-toinen-laki",
-            "use": "Voimasta saadaan kiihtyvyys: $a = \\tfrac{F}{m}$."
+            "use": "Kokonaisvoimasta saadaan kiihtyvyys: $a = \\tfrac{F}{m}$."
           },
           {
             "to": "card:fy1-suoraan-verrannollisuus",
@@ -1461,7 +1461,7 @@
           },
           {
             "to": "card:fy4-voima-ja-vastavoima",
-            "use": "Jousi ja sen venyttäjä vetävät toisiaan yhtä suurilla, vastakkaisilla voimilla."
+            "use": "Kaksi kappaletta vaikuttaa toisiinsa yhtä suurilla, vastakkaissuuntaisilla voimilla."
           },
           {
             "to": "card:fy1-kulmakerroin",
@@ -1469,7 +1469,7 @@
           },
           {
             "to": "card:fy3-mekaaninen-tyo",
-            "use": "Voiman tekemä työ on $W = Fs$, ja työ siirtää energiaa."
+            "use": "Liikkeen suuntaisen vakiovoiman työ on $W = Fs$, ja työ siirtää energiaa."
           },
           {
             "to": "card:fy4-potentiaalienergia",
@@ -1506,15 +1506,15 @@
           },
           {
             "to": "card:fy5-jousen-potentiaalienergia",
-            "use": "Venytetyn jousen potentiaalienergia on $\\tfrac{1}{2}kx^2$."
+            "use": "Venytetyn tai puristetun jousen potentiaalienergia on $\\tfrac{1}{2}kx^2$."
           },
           {
-            "to": "card:fy4-newtonin-toinen-laki",
-            "use": "Liikeyhtälöstä $\\Sigma\\overline{F} = m\\overline{a}$ saadaan värähtelijän kiihtyvyys."
+            "to": "card:fy4-mekaaninen-energia",
+            "use": "Ilman kitkaa summa $\\tfrac{1}{2}mv^2 + E_\\text{p}$ säilyy."
           },
           {
             "to": "card:fy4-voimakomponentti",
-            "use": "Heilurin liikettä ohjaa painon radan suuntainen komponentti."
+            "use": "Painosta $mg$ saadaan radan suuntainen komponentti sinin avulla."
           }
         ],
         "sim": true,
@@ -1705,7 +1705,7 @@
         "prior": [
           {
             "to": "card:fy5-aani",
-            "use": "Ääni on ilmassa etenevä pitkittäinen aalto."
+            "use": "Ääni on pitkittäinen aalto väliaineessa, esimerkiksi ilmassa."
           },
           {
             "to": "card:fy5-aaltoliike",
@@ -1744,7 +1744,7 @@
         "prior": [
           {
             "to": "card:fy5-intensiteettitaso",
-            "use": "Intensiteettitaso $L$ ilmoitetaan desibeleinä logaritmisella asteikolla."
+            "use": "Kun intensiteettitaso $L$ kasvaa $3\\,\\text{dB}$, intensiteetti noin kaksinkertaistuu."
           },
           {
             "to": "card:fy5-heijastuminen",
@@ -1757,6 +1757,10 @@
           {
             "to": "math:potenssit",
             "use": "Kahden potenssi: $2^n$ on tulo, jossa luku 2 on tekijänä $n$ kertaa."
+          },
+          {
+            "to": "card:fy5-diffraktio",
+            "use": "Aalto taipuu esteen reunan taakse, sitä enemmän mitä pidempi aallonpituus on."
           }
         ],
         "sim": false,
@@ -1941,12 +1945,12 @@
         ],
         "prior": [
           {
-            "to": "card:fy6-virtamittari",
+            "to": "fy6-2",
             "use": "Virtamittari kytketään sarjaan ja jännitemittari rinnan komponentin kanssa."
           },
           {
             "to": "card:fy6-sahkovirta",
-            "use": "Virran sovittu suunta on plusnavasta miinusnapaan; metallissa liikkuvat elektronit."
+            "use": "Ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan, elektronit päinvastoin."
           },
           {
             "to": "card:fy1-suoraan-verrannollisuus",
@@ -1985,12 +1989,12 @@
             "use": "Vastuksen jännite, virta ja resistanssi: $U = RI$."
           },
           {
-            "to": "card:fy6-virtamittari",
+            "to": "fy6-2",
             "use": "Virtamittari kytketään sarjaan ja jännitemittari rinnan komponentin kanssa."
           },
           {
             "to": "card:fy6-sahkovirta",
-            "use": "Virran sovittu suunta on pariston plusnavasta miinusnapaan."
+            "use": "Virran sovittu suunta on ulkoisessa piirissä plusnavasta miinusnapaan."
           }
         ],
         "sim": true,
@@ -2096,7 +2100,7 @@
           },
           {
             "to": "card:fy2-kilowattitunti",
-            "use": "Kilowattitunti on energian yksikkö: teho kertaa aika."
+            "use": "Kilowattitunti on energian yksikkö, kuten joulekin."
           }
         ],
         "sim": false,
@@ -2198,7 +2202,7 @@
           },
           {
             "to": "card:fy4-voima-ja-vastavoima",
-            "use": "Voima ja vastavoima ovat yhtä suuret ja vastakkaissuuntaiset."
+            "use": "Vuorovaikutuksessa kumpaankin kappaleeseen kohdistuu voima."
           },
           {
             "to": "math:vektorit",
@@ -2243,7 +2247,7 @@
           },
           {
             "to": "card:fy4-newtonin-ensimmainen-laki",
-            "use": "Levossa olevaan hiukkaseen kohdistuvat voimat kumoavat toisensa."
+            "use": "Kun hiukkanen pysyy levossa, siihen kohdistuvat voimat kumoavat toisensa."
           },
           {
             "to": "card:fy3-mekaaninen-tyo",
@@ -2318,7 +2322,7 @@
           },
           {
             "to": "card:fy6-potentiaaliero",
-            "use": "Kun varaus $Q$ siirtyy jännitteen $U$ yli, sen energia muuttuu määrällä $QU$."
+            "use": "Kun varaus $Q$ siirtyy vakiojännitteen $U$ yli, sen energia muuttuu määrällä $QU$."
           },
           {
             "to": "card:fy2-teho",
@@ -2358,14 +2362,14 @@
           },
           {
             "to": "card:fy6-kirchhoffin-jannitelaki",
-            "use": "Sarjaankytkennässä lähteen jännite jakautuu komponenteille."
+            "use": "Sarjassa virta on sama, ja lähteen jännite jakautuu komponenteille."
           },
           {
             "to": "card:fy6-sahkoteho",
             "use": "Komponentin teho on $P = UI$."
           },
           {
-            "to": "card:fy2-hyotysuhde",
+            "to": "card:fy4-hyotysuhde",
             "use": "Hyötysuhde on hyötyteho jaettuna ottoteholla."
           }
         ],
@@ -2440,11 +2444,11 @@
         "prior": [
           {
             "to": "card:fy6-nimellisjannite",
-            "use": "Akun energia on nimellisjännite kertaa varaus: $W = UQ$."
+            "use": "Akun energia on nimellisjännite kertaa kapasiteetti: $W = UQ$."
           },
           {
             "to": "card:fy6-sahkoenergia",
-            "use": "Energia on teho kertaa aika, $E = Pt$, usein kilowattitunteina."
+            "use": "Vakioteholla $E = Pt$, ja laitteen virta verkossa on $I = P : U$."
           },
           {
             "to": "card:fy6-sulake",
@@ -2455,8 +2459,8 @@
             "use": "Vikavirtasuoja suojaa ihmistä vuotovirralta."
           },
           {
-            "to": "card:fy4-hyotysuhde",
-            "use": "Hyötysuhde on anto- ja ottotehon suhde, $\\eta = \\tfrac{P_\\text{a}}{P_\\text{o}}$."
+            "to": "card:fy2-hyotysuhde",
+            "use": "Hyötysuhde on hyötyenergia jaettuna otetulla energialla."
           }
         ],
         "sim": false,

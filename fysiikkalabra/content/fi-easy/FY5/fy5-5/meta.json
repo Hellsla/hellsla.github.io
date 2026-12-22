@@ -32,9 +32,9 @@
   "solutions": "all",
   "image": false,
   "prior": {
-    "card:fy4-voima-ja-vastavoima": "Vuorovaikutuksessa voimat ovat yhtä suuret ja vastakkaissuuntaiset.",
+    "card:fy4-voima-ja-vastavoima": "Muistat Newtonin kolmannen lain. Se kertoo voimasta ja vastavoimasta.",
     "card:fy4-paino": "Kappaleen paino Maan pinnalla on $G = mg$.",
-    "card:fy4-newtonin-toinen-laki": "Voimasta saadaan kiihtyvyys: $a = \\tfrac{F}{m}$.",
+    "card:fy4-newtonin-toinen-laki": "Kokonaisvoimasta saadaan kiihtyvyys: $a = \\tfrac{F}{m}$.",
     "card:fy1-suoraan-verrannollisuus": "Kun suureet ovat suoraan verrannolliset, molemmat kaksinkertaistuvat yhdessä.",
     "math:potenssit": "Hyvin suuret ja pienet luvut lasketaan kymmenen potensseina."
   }

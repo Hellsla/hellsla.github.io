@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: e965932d3844c971
+CONTENT-HASH: fbac84b2e786486a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: recomputed 0,060 kW * 5,0 h = 0,30 kWh; 10,8 MJ : 3,6 MJ/kWh = 3,0 kWh; P = UI = 115 W, E = 0,23 kWh (two significant figures from 0,50 A and 2,0 h).
+- batch delta review: the new Pohjatiedot (prior) rows only; P = UI and the kilowatt-hour as a unit of energy are right. No choice, answer or feedback changed. The pictures and figure edits listed in the packet as approved by the teacher were not re-judged here.
