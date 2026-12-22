@@ -8,7 +8,7 @@
 
 ## Electrons one at a time {Slits}
 
-Light passing through two narrow slits makes a pattern of bright and dark bands on a screen. Thomas Young showed such **interference** of light around 1801–1803, and it became the classic proof that light is a wave. In 1909 Geoffrey Taylor repeated a two-slit experiment with light so dim that only a few photons were on their way at any moment, and the bands still appeared.
+Light passing through two narrow slits makes a pattern of bright and dark bands on a screen. Thomas Young showed such **interference** of light around 1801–1803, and it became the classic proof that light is a wave. In 1909 Geoffrey Taylor let very dim light bend around a needle, on average less than one photon at a time, and the bands still appeared.
 
 In 1924 the French physicist Louis de Broglie suggested that electrons might be waves too. In 1927 Clinton Davisson and Lester Germer, and independently George Paget Thomson and Alexander Reid, saw electrons **diffract** from crystals, just like waves. Later, Merli, Missiroli and Pozzi (1974) sent electrons *one at a time* through an electron biprism, which acts like two slits. The figure shows what such an experiment looks like.
 
@@ -3463,7 +3463,7 @@ Gamow's tunnelling (1928) solved the puzzle. A proton's de Broglie wavelength at
 
 ## Worked example
 
-In an electron microscope, electrons are accelerated from rest through a voltage of $100\ \text{V}$. Calculate their de Broglie wavelength and compare it with the distance between atoms in a crystal, about $0.1\text{–}0.3\ \text{nm}$.
+In an electron diffraction experiment, electrons are accelerated from rest through a voltage of $100\ \text{V}$. Calculate their de Broglie wavelength and compare it with the distance between atoms in a crystal, about $0.1\text{–}0.3\ \text{nm}$.
 
 <!-- vaihe -->
 

@@ -1,0 +1,279 @@
+{
+ "version": 1,
+ "contribution": "Luku opettaa mikroskoopin mittakaavan kalibroinnin ja kuitujen tunnistamisen rakenteen, värin ja halkaisijajakauman avulla ja käyttää niitä teippinäytteisiin: tulos on lukumääriä ja jakaumia kontrollin rinnalla, ja se erotetaan väitteistä kosketuksen ajasta ja tekijästä.",
+ "learn": [
+  "kalibroimaan mikroskoopin mittakaavan ja mittaamaan kuidun halkaisijan mikrometreinä",
+  "kuvaamaan kuituja rakenteen ja halkaisijajakauman avulla ja vertaamaan niitä vertailunäytteisiin",
+  "kertomaan, mitä kuitulöytö tukee ja mitä siitä ei voi päätellä, kontrollinäyte mukaan lukien"
+ ],
+ "prior": [
+  "Kasvisolulla on selluloosasta rakentuva soluseinä, eläinsolulla ei (biologian perusopinnot)",
+  "Mittaustulos ilmoitetaan epävarmuuksineen, ja toistot kertovat hajonnasta (luku *Mittaaminen ja mittauksen luotettavuus*)"
+ ],
+ "activities": [
+  {
+   "id": "hook",
+   "stage": "herata",
+   "type": "hook",
+   "text": "Vaunun kahvasta, kylmälaukun kannesta, vaunun pehmusteesta ja lattialta on otettu teipillä näytteet. Niissä on kuituja, joita ei näe paljain silmin. Teipit ovat todiste EV-15, ja vertailuksi on kuusi tunnettua kangasta.",
+   "question": "Mitä kuidusta pitäisi mitata tai nähdä, jotta voisit sanoa sen sopivan tiettyyn kankaaseen? Mitä et saisi tietää, vaikka kuitu sopisi täydellisesti?"
+  },
+  {
+   "id": "kertaus",
+   "stage": "herata",
+   "type": "choice",
+   "title": "Kertaa: mistä kuitu on tehty?",
+   "prompt": "Puuvillakuitu on peräisin kasvista ja villakuitu eläimestä. Mikä väite niiden pääaineesta on oikein?",
+   "choices": [
+    {
+     "text": "Puuvilla on pääosin selluloosaa, joka on hiilihydraatti, ja villa keratiinia, joka on proteiini.",
+     "correct": true,
+     "feedback": "Oikein. Selluloosa on kasvisolun soluseinän rakennusaine. Keratiini on rakenneproteiini, jota on myös hiuksissa ja kynsissä. Eri alkuperä näkyy kuitujen erilaisena rakenteena mikroskoopissa."
+    },
+    {
+     "text": "Kumpikin on pääosin selluloosaa, koska kumpikin on luonnonkuitu.",
+     "feedback": "Selluloosaa on vain kasvisolujen soluseinässä. Eläinsoluilla ei ole soluseinää, ja villa on keratiinia, joka on proteiini."
+    },
+    {
+     "text": "Puuvilla on proteiinia ja villa rasvaa.",
+     "feedback": "Puuvilla on kasvin soluseinän selluloosaa, joka on hiilihydraatti. Villa on keratiinia, joka on proteiini. Villassa on rasvaa vain pinnalla."
+    }
+   ]
+  },
+  {
+   "id": "ennuste-halkaisija",
+   "stage": "ennusta",
+   "type": "choice",
+   "title": "Ennuste 1: riittääkö halkaisija?",
+   "prompt": "Kuusi vertailukangasta ovat puuvillaa, polyesteriä, nailonia, villasekoitetta ja mikrokuitua. Jokaisesta mitataan kahdenkymmenen kuidun halkaisija. Mitä odotat jakaumista?",
+   "reveal": {
+    "after": "teoria",
+    "pending": "Palaute avautuu, kun olet tutkinut vertailukuidut mikroskoopilla ja lukenut teorian."
+   },
+   "justify": true,
+   "choices": [
+    {
+     "text": "Osa kankaista erottuu halkaisijalla, mutta osan jakaumat menevät päällekkäin.",
+     "correct": true,
+     "feedback": "Tämä on tavallisin tulos. Saman kankaan kuidut ovat eri paksuisia, ja monen tekstiilikuidun paksuudet ovat samaa suuruusluokkaa. Katso luokan yhteisestä taulukosta, mitkä jakaumat erottuvat. Siksi rakenne ja väri katsotaan ennen halkaisijaa."
+    },
+    {
+     "text": "Jokaisella kankaalla on oma halkaisijansa, joten yksi mittaus riittää tunnistukseen.",
+     "feedback": "Saman kankaan kuidut eivät ole yhtä paksuja: katso oman mittaussarjasi pienintä ja suurinta arvoa. Kangasta kuvaa jakauma, ja kahden kankaan jakaumat voivat mennä päällekkäin."
+    },
+    {
+     "text": "Kaikki kuidut ovat suunnilleen yhtä paksuja, joten halkaisijasta ei ole hyötyä.",
+     "feedback": "Katso luokan yhteistä taulukkoa: ainakin ohuin ja paksuin kuitutyyppi eroavat yleensä selvästi. Halkaisija ei yksin riitä kaikkien erottamiseen, mutta se sulkee osan vaihtoehdoista pois."
+    }
+   ]
+  },
+  {
+   "id": "ennuste-rakenne",
+   "stage": "ennusta",
+   "type": "choice",
+   "title": "Ennuste 2: kaksi harmaata kuitua",
+   "prompt": "Vertailukuiduissa on kaksi harmaata kangasta: puuvillahanska ja villasekoite. Mistä ne erottaa varmimmin mikroskoopissa?",
+   "reveal": {
+    "after": "teoria",
+    "pending": "Palaute avautuu, kun olet tutkinut vertailukuidut mikroskoopilla ja lukenut teorian."
+   },
+   "justify": true,
+   "choices": [
+    {
+     "text": "Rakenteesta: puuvilla on litteä kiertyvä nauha, villassa on suomupinta.",
+     "correct": true,
+     "feedback": "Oikein. Rakenne johtuu kuidun alkuperästä eikä muutu värjäyksessä. Tarkista omista havainnoistasi, näkyivätkö suomut ja kierteet käyttämälläsi suurennuksella."
+    },
+    {
+     "text": "Väristä: harmaan sävy on erilainen.",
+     "feedback": "Sävy voi erota, mutta väri näyttää läpivalossa erilaiselta kuin kankaassa ja riippuu valaistuksesta. Rakenne on varmempi tuntomerkki: puuvilla on litteä kiertyvä nauha, villassa on suomuja."
+    },
+    {
+     "text": "Halkaisijasta: toinen on aina paksumpi.",
+     "feedback": "Jakaumat voivat mennä päällekkäin, jolloin yksittäistä kuitua ei voi sijoittaa kumpaankaan. Rakenne erottaa nämä kaksi varmemmin."
+    }
+   ]
+  },
+  {
+   "id": "tutkimus-1",
+   "stage": "tutki",
+   "type": "theory",
+   "sections": [
+    "Tutkimus1"
+   ]
+  },
+  {
+   "id": "ennuste-pinnat",
+   "stage": "ennusta",
+   "type": "text",
+   "fold": "Tunti 2",
+   "text": "**Toinen oppitunti.** Kirjaa Tutkintakansion päiväkirjaan ennuste ennen kuin avaat näytepussit: mitä kuitutyyppejä odotat löytäväsi kultakin pinnalta (T1–T4), ja mihin tapausaineiston tietoon odotuksesi perustuu? Kirjaa myös, mitä odotat kontrollinäytteestä."
+  },
+  {
+   "id": "tutkimus-2",
+   "stage": "tutki",
+   "type": "theory",
+   "fold": "Tunti 2",
+   "sections": [
+    "Tutkimus2"
+   ]
+  },
+  {
+   "id": "teoria",
+   "stage": "selita",
+   "type": "theory",
+   "sections": [
+    "Ydinajatus",
+    "Kaava",
+    "Virheet",
+    "Kertaa"
+   ]
+  },
+  {
+   "id": "esimerkit",
+   "stage": "sovella",
+   "type": "theory",
+   "sections": [
+    "Esimerkki 1",
+    "Esimerkki 2"
+   ]
+  },
+  {
+   "id": "virhe-kerroin",
+   "stage": "sovella",
+   "type": "choice",
+   "title": "Mikä meni vikaan?",
+   "prompt": "Ryhmä kalibroi okulaarimikrometrin $40\\times$-objektiivilla ja saa kertoimeksi $2{,}5\\,\\text{µm}$ jakoväliä kohti. Sitten se vaihtaa $10\\times$-objektiiviin, mittaa kuidun leveydeksi $3$ jakoväliä ja ilmoittaa halkaisijaksi $7{,}5\\,\\text{µm}$. Luokan muut ryhmät saavat samasta kuidusta noin $30\\,\\text{µm}$. Mikä selittää eron?",
+   "choices": [
+    {
+     "text": "Kerroin on kalibroitu eri objektiiville: pienemmällä suurennuksella yksi jakoväli vastaa pidempää matkaa.",
+     "correct": true,
+     "feedback": "Oikein. Kun suurennus pienenee neljäsosaan, yksi jakoväli vastaa noin nelinkertaista matkaa, tässä noin $10\\,\\text{µm}$. Silloin $3$ jakoväliä on noin $30\\,\\text{µm}$. Jokainen objektiivi kalibroidaan erikseen."
+    },
+    {
+     "text": "Ryhmä mittasi eri kuidun kuin muut.",
+     "feedback": "Se on mahdollista, mutta tehtävässä on varmempi selitys: kerroin $2{,}5\\,\\text{µm}$ kuuluu $40\\times$-objektiiville, ja mittaus tehtiin $10\\times$-objektiivilla. Ero on juuri nelinkertainen."
+    },
+    {
+     "text": "Kolme jakoväliä on liian vähän, joten lukutarkkuus selittää eron.",
+     "feedback": "Lukutarkkuus on puoli jakoväliä eli noin kuudesosa tuloksesta. Se ei selitä nelinkertaista eroa. Vika on kertoimessa, joka kuuluu toiselle objektiiville."
+    }
+   ]
+  },
+  {
+   "id": "kuitu-lasku",
+   "stage": "sovella",
+   "type": "numeric",
+   "title": "Kuidun halkaisija",
+   "prompt": "Okulaarimikrometrin $100$ jakoväliä vastaa objektimikrometrin pituutta $1{,}0\\,\\text{mm}$, kun käytössä on $10\\times$-objektiivi. Kuidun leveys on samalla objektiivilla $3{,}0$ jakoväliä. Kuinka suuri on kuidun halkaisija? Vastaa mikrometreinä.",
+   "answer": 30,
+   "unit": "µm",
+   "tolerance": 0.02,
+   "hints": [
+    "Kuinka monta mikrometriä yksi jakoväli vastaa?",
+    "$k = \\dfrac{L}{n_L}$ ja $d = k\\,n$.",
+    "$d = \\dfrac{1000\\,\\text{µm}}{100} \\cdot 3{,}0$."
+   ],
+   "mistakes": [
+    {
+     "value": 0.03,
+     "feedback": "Tulos on millimetreinä. Vastaus pyydettiin mikrometreinä: $1\\,\\text{mm} = 1000\\,\\text{µm}$."
+    },
+    {
+     "value": 3,
+     "feedback": "Muunnos meni väärin: $1{,}0\\,\\text{mm}$ on $1000\\,\\text{µm}$, ei $100\\,\\text{µm}$."
+    },
+    {
+     "value": 33.3,
+     "feedback": "Jaoit jakovälien määrät keskenään. Laske ensin yhden jakovälin pituus ja kerro se kuidun leveydellä."
+    }
+   ],
+   "solution": "**Annettu:** tunnettu pituus $L = 1{,}0\\,\\text{mm}$ vastaa $n_L = 100$ jakoväliä; kuidun leveys $n = 3{,}0$ jakoväliä\n\n**Kysytty:** kuidun halkaisija $d$ mikrometreinä\n\n**Periaate:** Kalibrointi kertoo, kuinka pitkää matkaa yksi okulaarin jakoväli vastaa tällä objektiivilla. Kuidun koko on jakovälien määrä kerrottuna tällä kertoimella.\n\n**Kaava:** $k = \\dfrac{L}{n_L}$ ja $d = k\\,n = \\dfrac{L\\,n}{n_L}$\n\n**Muunnokset:** $1{,}0\\,\\text{mm} = 1{,}0 \\cdot 1000\\,\\text{µm} = 1000\\,\\text{µm}$\n\n**Sijoitus:** $d = \\dfrac{1000\\,\\text{µm} \\cdot 3{,}0}{100} = 30\\,\\text{µm}$\n\n**Vastaus:** Kuidun halkaisija on $30\\,\\text{µm}$ (kaksi merkitsevää numeroa).\n\n**Järkevyys:** Yksi jakoväli on $10\\,\\text{µm}$, joten lukutarkkuus puoli jakoväliä on $5\\,\\text{µm}$ eli kuudesosa tuloksesta. Näin paksu epävarmuus kertoo, että kuitu kannattaa mitata suuremmalla objektiivilla."
+  },
+  {
+   "id": "todiste",
+   "stage": "sovella",
+   "type": "theory",
+   "sections": [
+    "Todiste"
+   ]
+  },
+  {
+   "id": "tehtavat",
+   "stage": "sovella",
+   "type": "exercises",
+   "text": "Tee ainakin ydintehtävät. Kirjoita jokaiseen halkaisijaan yksikkö ja tulkintatehtäviin se, mitä tuloksesta ei voi päätellä."
+  },
+  {
+   "id": "tarkistus-1",
+   "stage": "tarkista",
+   "type": "choice",
+   "title": "1. Käsite",
+   "prompt": "Polkupyörän satulasta otetusta teippinäytteestä löytyy yksi oranssi, sileä ja tasapaksu kuitu. Sen halkaisija osuu oranssin huomioliivin kankaasta mitatun vertailujakauman keskelle. Mikä johtopäätös on perusteltu?",
+   "choices": [
+    {
+     "text": "Kuitu sopii huomioliivin kankaan vertailukuituun, mutta se ei kerro, mistä vaatteesta tai milloin kuitu on peräisin.",
+     "correct": true,
+     "feedback": "Oikein. Rakenne, väri ja halkaisija sopivat vertailuun. Samaa kangasta on kuitenkin monessa vaatteessa, kuitu on voinut siirtyä välikäden kautta, eikä kuitu ajoita kosketusta."
+    },
+    {
+     "text": "Huomioliivin käyttäjä on istunut pyörän satulassa.",
+     "feedback": "Kuitu sopii kankaan lajiin, ei yksittäiseen vaatteeseen eikä henkilöön. Se on voinut myös siirtyä pinnalle toisen pinnan tai käden mukana, eikä tulos kerro ajankohtaa."
+    },
+    {
+     "text": "Yksi kuitu on sattumaa, joten havainto jätetään kirjaamatta.",
+     "feedback": "Yksi kuitu on heikko havainto mutta silti havainto. Se kirjataan lukumäärineen ja epävarmuuksineen: tulos on ”yksi kuitu, joka sopii vertailukuituun”, ei enempää eikä vähempää."
+    }
+   ],
+   "practice": "Kertaa kohta *Mitä todiste kertoo ja mitä se ei kerro*."
+  },
+  {
+   "id": "tarkistus-2",
+   "stage": "tarkista",
+   "type": "numeric",
+   "title": "2. Laskeminen",
+   "prompt": "Okulaarimikrometrin $100$ jakoväliä vastaa objektimikrometrin pituutta $0{,}25\\,\\text{mm}$. Kuidun leveys on $8{,}0$ jakoväliä. Kuinka suuri on kuidun halkaisija? Vastaa mikrometreinä.",
+   "answer": 20,
+   "unit": "µm",
+   "tolerance": 0.02,
+   "hints": [
+    "Muunna tunnettu pituus mikrometreiksi.",
+    "$k = \\dfrac{L}{n_L}$ ja $d = k\\,n$.",
+    "$d = \\dfrac{250\\,\\text{µm}}{100} \\cdot 8{,}0$."
+   ],
+   "mistakes": [
+    {
+     "value": 0.02,
+     "feedback": "Tulos on millimetreinä. $1\\,\\text{mm} = 1000\\,\\text{µm}$."
+    },
+    {
+     "value": 2.5,
+     "feedback": "Tämä on kalibrointikerroin eli yhden jakovälin pituus. Kerro se vielä kuidun leveydellä jakoväleinä."
+    }
+   ],
+   "practice": "Kertaa *Esimerkki 1: Kalibrointi ja kuidun halkaisija*.",
+   "solution": "**Annettu:** $L = 0{,}25\\,\\text{mm}$ vastaa $n_L = 100$ jakoväliä; kuidun leveys $n = 8{,}0$ jakoväliä\n\n**Kysytty:** kuidun halkaisija $d$\n\n**Periaate:** Okulaarin asteikko kalibroidaan tunnetulla pituudella, ja kuidun koko saadaan kertomalla jakovälien määrä kalibrointikertoimella.\n\n**Kaava:** $k = \\dfrac{L}{n_L}$ ja $d = k\\,n$\n\n**Muunnokset:** $0{,}25\\,\\text{mm} = 0{,}25 \\cdot 1000\\,\\text{µm} = 250\\,\\text{µm}$\n\n**Sijoitus:** $k = \\dfrac{250\\,\\text{µm}}{100} = 2{,}5\\,\\text{µm}$ jakoväliä kohti ja $d = 2{,}5\\,\\text{µm} \\cdot 8{,}0 = 20\\,\\text{µm}$\n\n**Vastaus:** Kuidun halkaisija on $20\\,\\text{µm}$.\n\n**Järkevyys:** Tulos on millimetrin sadasosien suuruusluokkaa, kuten ohuelle kuidulle sopii. Lukutarkkuus puoli jakoväliä vastaa noin $1\\,\\text{µm}$."
+  },
+  {
+   "id": "tarkistus-3",
+   "stage": "tarkista",
+   "type": "explain",
+   "title": "3. Selitä",
+   "prompt": "Kirjaston lainauspisteen tiskiltä otetaan teippinäyte. Siitä ei löydy yhtään kuitua, joka sopisi erään asiakkaan takin kankaaseen. Selitä, miksi tästä ei voi päätellä, ettei asiakas ole koskenut tiskiin. Kerro myös, mitä kontrollinäyte lisää tulkintaan.",
+   "criteria": [
+    "Vastaus kertoo, että kuituja irtoaa eri kankaista eri määriä eikä kaikesta kosketuksesta jää kuituja.",
+    "Vastaus kertoo, että teippi kerää vain osan pinnan kuiduista tai että kuituja on voinut irrota pinnalta ennen näytteenottoa.",
+    "Vastaus erottaa väitteet ”ei löytynyt” ja ”ei ollut”.",
+    "Vastaus kertoo, että kontrolli näyttää, mitä teippiin päätyy pelkästä käsittelystä, ja että sen avulla arvioidaan kontaminaatiota."
+   ],
+   "model": "Kuitujen puuttuminen ei osoita, ettei kosketusta ollut. Eri kankaista irtoaa kuituja hyvin eri määriä, ja lyhyt kosketus voi jättää pinnalle vain muutaman kuidun tai ei yhtään. Kuituja myös irtoaa pinnalta ajan myötä, ja teippi kerää niistä vain osan. Lisäksi tutkija voi jättää kuidun huomaamatta tai luokitella sen väärin. Tulos on siis ”tästä näytteestä ei löytynyt”, ei ”pinnalla ei ollut”.\n\nKontrollinäyte on teippiä, jolla ei ole otettu näytettä tutkittavalta pinnalta. Jos siinä on kuituja, ne ovat tulleet käsittelystä tai ympäristöstä, ja samanlaisia kuituja voi olla samasta syystä muissakin näytteissä. Puhdas kontrolli taas tukee sitä, että näytteiden kuidut ovat peräisin pinnoilta.",
+   "practice": "Kertaa kohta *Mitä todiste kertoo ja mitä se ei kerro* ja tee tehtävä *Retkipeiton kuidut*."
+  },
+  {
+   "id": "pohdinta-lopuksi",
+   "stage": "tarkista",
+   "type": "exit",
+   "text": ""
+  }
+ ]
+}

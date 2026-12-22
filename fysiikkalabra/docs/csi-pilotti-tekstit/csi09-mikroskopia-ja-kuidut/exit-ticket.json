@@ -1,0 +1,10 @@
+[
+ {
+  "q": "Okulaarimikrometrin $40$ jakoväliä vastaa pituutta $0{,}10\\,\\text{mm}$. Kuidun leveys on $7{,}0$ jakoväliä. Kuinka suuri on kuidun halkaisija mikrometreinä?",
+  "a": "$$\n\\begin{aligned}\nd &= \\frac{L\\,n}{n_L} \\\\\n&= \\frac{100\\,\\text{µm} \\cdot 7{,}0}{40} \\\\\n&\\approx 18\\,\\text{µm}\n\\end{aligned}\n$$ Yksi jakoväli vastaa $2{,}5\\,\\text{µm}$, ja $0{,}10\\,\\text{mm} = 100\\,\\text{µm}$. Kerroin pätee vain sillä objektiivilla, jolla se kalibroitiin."
+ },
+ {
+  "q": "Ryhmä kirjoittaa: ”Oven kahvasta löytyi punaisia villakuituja, joten punaisen villapaidan omistaja avasi oven.” Mitkä kaksi päättelyaskelta kuitutulos ei tue?",
+  "a": "Ensiksi kuitu sopii kankaan lajiin, ei yksittäiseen vaatteeseen tai henkilöön, ja se on voinut tulla kahvaan välikäden kautta. Toiseksi kuitu ei kerro, milloin tai missä tilanteessa se on tarttunut: kosketus voi olla aiempaa tavallista käyttöä. Tulos on ”kahvan näytteessä oli … kuitua, jotka sopivat vertailukuituun …”."
+ }
+]
