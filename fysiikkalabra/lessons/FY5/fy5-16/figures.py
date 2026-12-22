@@ -1,6 +1,6 @@
 """Figures of this lesson (scripts/figlib.py); `python scripts/figures.py fy5-16` writes them into lesson.md."""
 import math
-from figlib import (Fig, translate, visible_len, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT,
+from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT,
                     GOOD, GOOD_LIGHT, IRON, ALUMINIUM, METAL_EDGE, COPPER, SAND, SAND_LIGHT, SAND_DARK, GRAIN, GLASS, ICE, n)
 import herolib as H
 
@@ -205,12 +205,7 @@ def transducers():
     f.tex(232, 58, r"\text{kartio}", "middle")
     f.tex(146, 262, r"\text{kela}", "start")
     f.tex(126, 302, r"\text{vaihtovirta}", "middle")
-    # the arrows between the words are drawn on the picture (fy5-16-transducers.webp)
-    # a translation with longer words ("motion") gets a smaller size, so that they fit between the arrows
-    fit = 24 if visible_len(translate(r"\text{liike}")) <= visible_len(r"\text{liike}") else 19
-    f.tex(103, 348, r"\text{sähkö}", "end", size=fit)
-    f.tex(159, 348, r"\text{liike}", "middle", size=fit)
-    f.tex(215, 348, r"\text{ääni}", "start", size=fit)
+    f.tex(150, 348, r"\text{sähkö} \to \text{liike} \to \text{ääni}", "middle")
     # microphone membrane and incoming sound
     f.rect(436, 100, 8, 140, ALUMINIUM, INK, 2, 2)
     for r in (56, 86, 116):
@@ -221,9 +216,7 @@ def transducers():
     f.tex(372, 100, r"\text{magneetti}", "middle")
     f.tex(452, 262, r"\text{kalvo}", "start")
     f.tex(426, 302, r"\text{jännite}", "middle")
-    f.tex(378.3, 348, r"\text{ääni}", "end", size=fit)
-    f.tex(434.3, 348, r"\text{liike}", "middle", size=fit)
-    f.tex(490.3, 348, r"\text{sähkö}", "start", size=fit)
+    f.tex(450, 348, r"\text{ääni} \to \text{liike} \to \text{sähkö}", "middle")
     return f.svg()
 
 
