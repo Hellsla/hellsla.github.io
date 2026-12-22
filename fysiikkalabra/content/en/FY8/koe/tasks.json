@@ -661,7 +661,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$E \\approx 1.889\\,\\text{eV} = 3.026 \\cdot 10^{-19}\\,\\text{J}$."
+       "detail": "$E \\approx 1.889\\,\\text{eV}$ $= 3.026 \\cdot 10^{-19}\\,\\text{J}$."
       },
       {
        "key": "units_precision",
@@ -897,7 +897,7 @@
      },
      "criteria": [
       {
-       "text": "I calculated the allowed dose rate $1000\\,\\mu\\text{Sv} : 2000\\,\\text{h} = 0.5\\,\\mu\\text{Sv/h}$ and the unshielded rate at $3.0\\,\\text{m}$, about $17.8\\,\\mu\\text{Sv/h}$.",
+       "text": "I calculated the allowed dose rate $1000\\,\\mu\\text{Sv} : 2000\\,\\text{h}$ $= 0.5\\,\\mu\\text{Sv/h}$ and the unshielded rate at $3.0\\,\\text{m}$, about $17.8\\,\\mu\\text{Sv/h}$.",
        "tag": "transfer",
        "points": 1,
        "detail": "Inverse square law: $160 : 9$."
