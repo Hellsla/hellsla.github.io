@@ -153,8 +153,8 @@ def catastrophe():
     f = Fig("fy14cl-catastrophe", 400, "Graph to scale at a temperature of 5000 K. Horizontal axis: wavelength from 0 to 3000 nanometres. "
             "Vertical axis: radiated power per wavelength, relative to the peak of the measured curve. The blue curve, Planck's "
             "law, which agrees with measurements, rises to a peak near 580 nanometres and falls to zero at short wavelengths. "
-            "The red dashed curve, the classical prediction of Rayleigh and Jeans, agrees with the blue curve only at long "
-            "wavelengths; towards short wavelengths it rises ever more steeply and leaves the top of the graph, with an arrow "
+            "The red dashed curve, the classical prediction of Rayleigh and Jeans, comes closer to the blue curve only at long "
+            "wavelengths and agrees with it only far beyond the right edge; towards short wavelengths it rises ever more steeply and leaves the top of the graph, with an arrow "
             "pointing up: it would grow without limit.")
     ax = Axes(f, (84, 330), (470, 60), x=(0, 3000), y=(0, 2.0), xticks=[1000, 2000, 3000], yticks=[0.5, 1.0, 1.5, 2.0],
               xlabel=r"\lambda\ (\text{nm})", ylabel=r"\text{relative power}", yfmt=lambda v: f"{v:g}")

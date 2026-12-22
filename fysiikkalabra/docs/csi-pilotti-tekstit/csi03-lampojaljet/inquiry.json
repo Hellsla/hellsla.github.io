@@ -1,0 +1,359 @@
+{
+ "version": 1,
+ "contribution": "Luku opettaa jäähtymismallin oman mittauksen kautta ja käyttää sitä tapauksen lämpötila-aineistoon: aikavakio linearisoidusta kuvaajasta, ajan laskeminen taaksepäin ja tuloksen ilmoittaminen aikahaarukkana, jonka oletukset ja rajat sanotaan ääneen.",
+ "learn": [
+  "määrittämään jäähtymisen aikavakion omasta mittauksesta ja arvioimaan sen epävarmuuden",
+  "laskemaan jäähtymisen alkuhetken aikavälinä ja kertomaan, mihin oletuksiin se perustuu",
+  "erottamaan, mitä lämpötila-aineisto tukee ja mitä siitä ei voi päätellä"
+ ],
+ "prior": [
+  "Lämpö on energian siirtymistä lämpötilaeron vuoksi (luku *Sisäenergia, lämpömäärä ja energian säilyminen*)",
+  "Kappaleen lämpötilan muutokseen tarvittava lämpömäärä on $Q = cm\\Delta T$ (luku *Aineen lämpeneminen ja jäähtyminen*)",
+  "Mittauspisteisiin sovitetaan suora, ja sen kulmakertoimella on fysikaalinen merkitys (luku *Graafinen esitys ja suoran sovittaminen*)",
+  "Mittaustulos ilmoitetaan epävarmuuksineen (luku *Mittaaminen ja mittauksen luotettavuus*)"
+ ],
+ "activities": [
+  {
+   "id": "hook",
+   "stage": "herata",
+   "type": "hook",
+   "text": "Havainto-1 mittasi huoneilman lämpötilaa ja lähetti lukemat Ahjon palvelimelle. Laite on kadonnut, mutta palvelimen tallenne on tallessa: se on todiste EV-03. Tallenteessa on pelkkiä lukuja ja laitteen oman kellon aikoja.",
+   "question": "Mitä pelkästä lämpötilakäyrästä voisi päätellä laitteen illasta ja yöstä? Mitä siitä ei voi päätellä, vaikka käyrä olisi kuinka tarkka?"
+  },
+  {
+   "id": "kertaus",
+   "stage": "herata",
+   "type": "choice",
+   "title": "Kertaa: mihin energia siirtyy?",
+   "prompt": "Lämpömittari on ollut sisällä huoneessa ja viedään ulos pakkaseen. Sen lukema alkaa laskea. Mikä selittää lukeman laskun?",
+   "choices": [
+    {
+     "text": "Energiaa siirtyy lämpönä mittarista kylmempään ilmaan, ja mittarin sisäenergia pienenee.",
+     "correct": true,
+     "feedback": "Oikein. Lämpö siirtyy lämpimämmästä kylmempään, ja sitä siirtyy sitä nopeammin, mitä suurempi lämpötilaero on. Tästä koko luvun malli lähtee."
+    },
+    {
+     "text": "Kylmää virtaa ulkoilmasta mittariin.",
+     "feedback": "Kylmä ei ole energiaa eikä ainetta, joten se ei siirry. Energiaa siirtyy lämpönä mittarista ilmaan. Kertaa luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*."
+    },
+    {
+     "text": "Mittarin lämpö häviää, koska ulkona ei ole lämmönlähdettä.",
+     "feedback": "Energia ei häviä: se siirtyy mittarista ulkoilmaan lämpönä. Lämmönlähdettä ei tarvita, lämpötilaero riittää. Kertaa luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*."
+    }
+   ]
+  },
+  {
+   "id": "ennuste-muoto",
+   "stage": "ennusta",
+   "type": "choice",
+   "title": "Ennuste 1: jäähtymisen tahti",
+   "prompt": "Astiassa on vettä, jonka lämpötila on $60\\,{}^\\circ\\text{C}$, ja huoneen lämpötila on $21\\,{}^\\circ\\text{C}$. Lämpötila mitataan minuutin välein $20\\,\\text{min}$ ajan. Milloin lämpötila laskee nopeimmin?",
+   "reveal": {
+    "after": "teoria",
+    "pending": "Palaute avautuu, kun olet tehnyt jäähtymiskokeen ja lukenut teorian."
+   },
+   "justify": true,
+   "choices": [
+    {
+     "text": "Alussa, kun vesi on kuuminta.",
+     "correct": true,
+     "feedback": "Oikein. Lämpövirta on verrannollinen veden ja huoneen lämpötilaeroon, ja ero on suurin alussa. Vertaa omaan mittaukseesi: kuinka monta astetta lämpötila laski ensimmäisen ja viimeisen viiden minuutin aikana?"
+    },
+    {
+     "text": "Koko ajan yhtä nopeasti.",
+     "feedback": "Jos näin olisi, kuvaaja olisi laskeva suora ja lämpötila alittaisi lopulta huoneen lämpötilan. Lämpövirta pienenee, kun lämpötilaero pienenee, joten jäähtyminen hidastuu. Katso omasta taulukostasi ensimmäiset ja viimeiset viisi minuuttia."
+    },
+    {
+     "text": "Lopussa, kun vesi on ehtinyt luovuttaa jo paljon energiaa.",
+     "feedback": "Lopussa lämpötilaero huoneeseen on pienin, joten lämpövirta on pienin ja jäähtyminen hitainta. Katso omasta taulukostasi ensimmäiset ja viimeiset viisi minuuttia."
+    }
+   ]
+  },
+  {
+   "id": "ennuste-massa",
+   "stage": "ennusta",
+   "type": "choice",
+   "title": "Ennuste 2: veden määrä",
+   "prompt": "Kahdessa samanlaisessa astiassa on yhtä lämmintä vettä, toisessa noin kaksi kertaa enemmän kuin toisessa. Kummassa aikavakio on suurempi?",
+   "reveal": {
+    "after": "teoria",
+    "pending": "Palaute avautuu, kun olet tehnyt jäähtymiskokeen ja lukenut teorian."
+   },
+   "justify": true,
+   "choices": [
+    {
+     "text": "Astiassa, jossa vettä on enemmän.",
+     "correct": true,
+     "feedback": "Mallin mukaan näin: $\\tau = \\tfrac{C}{G}$, ja suurempi vesimäärä varastoi enemmän energiaa ($C = cm$). Lämpöä luovuttava pinta-ala kasvaa vähemmän kuin massa, joten aikavakio kasvaa. Tarkista omasta tuloksestasi, onko ero suurempi kuin aikavakioiden epävarmuus."
+    },
+    {
+     "text": "Astiassa, jossa vettä on vähemmän.",
+     "feedback": "Pieni vesimäärä varastoi vähemmän energiaa, joten sen lämpötila muuttuu nopeammin ja aikavakio on pienempi: $\\tau = \\tfrac{C}{G}$ ja $C = cm$. Vertaa omiin aikavakioihisi."
+    },
+    {
+     "text": "Aikavakio on sama, koska vesi ja astia ovat samat.",
+     "feedback": "Aikavakio ei ole aineen ominaisuus. Se riippuu kappaleen lämpökapasiteetista $C = cm$ ja siitä, kuinka helposti lämpö siirtyy ympäristöön. Vertaa omiin aikavakioihisi ja niiden epävarmuuksiin."
+    }
+   ]
+  },
+  {
+   "id": "tutkimus-1",
+   "stage": "tutki",
+   "type": "theory",
+   "sections": [
+    "Tutkimus1"
+   ]
+  },
+  {
+   "id": "simulaatio",
+   "stage": "tutki",
+   "type": "sim",
+   "text": "Malli piirtää jäähtymiskäyrän ja näyttää, millä aikavälillä valittu lämpötilalukema saavutetaan.",
+   "howto": "Valitse alkulämpötila, ympäristön lämpötila ja aikavakio. Siirrä lämpötilalukemaa ja katso, milloin käyrä saavuttaa sen. Valitse ympäristön lämpötilan epävarmuus, niin malli näyttää aikavälin. Kuvaajan voi vaihtaa näyttämään lämpötilaeron logaritmin.",
+   "model": "Vedellä on joka hetki yksi lämpötila. Ympäristön lämpötila ja aikavakio pysyvät vakioina. Haihtuminen on vähäistä (astiassa on kansi).",
+   "calc": "Lämpötila on $T = T_\\text{ymp} + (T_0 - T_\\text{ymp})\\,e^{-t/\\tau}$. Lukema $T_\\text{m}$ saavutetaan hetkellä $t = \\tau \\ln\\dfrac{T_0 - T_\\text{ymp}}{T_\\text{m} - T_\\text{ymp}}$. Aikaväli lasketaan samalla kaavalla ympäristön lämpötilan pienimmällä ja suurimmalla arvolla; muut arvot oletetaan tarkoiksi."
+  },
+  {
+   "id": "koe-aikavali",
+   "stage": "tutki",
+   "type": "experiment",
+   "title": "Kuinka leveä aikaväli on?",
+   "intro": "Tutki mallilla, miten ympäristön lämpötilan epävarmuus näkyy ajassa. Pidä muut arvot samoina ja siirrä vain lämpötilalukemaa kohti ympäristön lämpötilaa.",
+   "initial": {
+    "T0": 60,
+    "Ta": 21,
+    "tau": 20,
+    "u": 1
+   },
+   "locked": [
+    "T0",
+    "Ta",
+    "tau",
+    "u"
+   ],
+   "vary": "Tm",
+   "measure": [
+    {
+     "key": "lo",
+     "label": "aikaisintaan"
+    },
+    {
+     "key": "hi",
+     "label": "viimeistään"
+    }
+   ],
+   "units": {
+    "T0": "°C",
+    "Ta": "°C",
+    "tau": "min",
+    "Tm": "°C",
+    "lo": "min",
+    "hi": "min"
+   },
+   "names": {
+    "T0": "alkulämpötila",
+    "Ta": "ympäristön lämpötila",
+    "tau": "aikavakio",
+    "u": "ympäristön lämpötilan epävarmuus",
+    "Tm": "lämpötilalukema"
+   },
+   "min": 4,
+   "question": {
+    "type": "choice",
+    "prompt": "Miten aikaväli muuttuu, kun lämpötilalukema lähestyy ympäristön lämpötilaa?",
+    "choices": [
+     {
+      "text": "Väli levenee, ja lopulta ylärajaa ei ole.",
+      "correct": true,
+      "feedback": "Oikein. Kun lukeman ja ympäristön lämpötilan ero on pieni, sama asteen epävarmuus on suuri osa erosta. Siksi lähellä ympäristön lämpötilaa mitattu lukema kertoo ajasta vähän."
+     },
+     {
+      "text": "Väli pysyy yhtä leveänä.",
+      "feedback": "Vertaa taulukkosi ensimmäistä ja viimeistä riviä. Ympäristön lämpötilan epävarmuus on koko ajan sama, mutta sen osuus lämpötilaerosta kasvaa, kun ero pienenee."
+     },
+     {
+      "text": "Väli kapenee, koska jäähtyminen hidastuu.",
+      "feedback": "Hidastuminen vaikuttaa toiseen suuntaan: kun lämpötila muuttuu hitaasti, sama lämpötilan epävarmuus vastaa pitkää aikaa. Vertaa taulukkosi ensimmäistä ja viimeistä riviä."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ennuste-haarukka",
+   "stage": "ennusta",
+   "type": "text",
+   "fold": "Tunti 2",
+   "text": "**Toinen oppitunti.** Kun olet piirtänyt todisteen EV-03 lämpötilan ajan funktiona mutta et ole vielä sovittanut mitään, kirjaa Tutkintakansion päiväkirjaan ennuste: jos lämpötila alkaa jossakin kohdassa muuttua, mille aikavälille laitteen kellolla sijoitat muutoksen alun? Kirjaa myös, kuinka varma olet. Vertaa ennustetta lopuksi sovitettuun aikahaarukkaan."
+  },
+  {
+   "id": "tutkimus-2",
+   "stage": "tutki",
+   "type": "theory",
+   "fold": "Tunti 2",
+   "sections": [
+    "Tutkimus2"
+   ]
+  },
+  {
+   "id": "teoria",
+   "stage": "selita",
+   "type": "theory",
+   "sections": [
+    "Ydinajatus",
+    "Kaava",
+    "Virheet",
+    "Kertaa"
+   ]
+  },
+  {
+   "id": "esimerkit",
+   "stage": "sovella",
+   "type": "theory",
+   "sections": [
+    "Esimerkki 1",
+    "Esimerkki 2"
+   ]
+  },
+  {
+   "id": "virhe-ln",
+   "stage": "sovella",
+   "type": "choice",
+   "title": "Mikä meni vikaan?",
+   "prompt": "Ryhmä mittasi veden jäähtymistä huoneessa, jonka lämpötila on $22\\,{}^\\circ\\text{C}$. Se piirsi pystyakselille suureen $\\ln T$ ja vaaka-akselille ajan. Pisteet asettuivat loivasti kaartuvalle käyrälle, ja ryhmä päätteli, ettei jäähtymismalli päde. Mikä päättelyssä on vialla?",
+   "choices": [
+    {
+     "text": "Logaritmi pitää ottaa lämpötilaerosta $T - T_\\text{ymp}$, ei lämpötilasta.",
+     "correct": true,
+     "feedback": "Oikein. Malli sanoo, että lämpötilaero pienenee eksponentiaalisesti. Siksi suora saadaan vain suureesta $\\ln\\,(T - T_\\text{ymp})$. Käyrä kertoo tässä väärästä akselista, ei mallin pätemättömyydestä."
+    },
+    {
+     "text": "Pisteitä on liian vähän, jotta suoran näkisi.",
+     "feedback": "Lisäpisteet eivät suorista käyrää. Vika on akselin suureessa: mallin mukaan suoralle asettuu $\\ln\\,(T - T_\\text{ymp})$, ei $\\ln T$."
+    },
+    {
+     "text": "Vaaka-akselille olisi pitänyt ottaa ajan logaritmi.",
+     "feedback": "Mallissa aika on eksponentissa sellaisenaan, joten aika-akseli pysyy tavallisena. Logaritmi otetaan lämpötilaerosta $T - T_\\text{ymp}$."
+    }
+   ]
+  },
+  {
+   "id": "kaakao",
+   "stage": "sovella",
+   "type": "numeric",
+   "title": "Unohtunut kaakaomuki",
+   "prompt": "Kaakao kaadetaan mukiin, jolloin sen lämpötila on $61{,}0\\,{}^\\circ\\text{C}$. Muki unohtuu luokkaan, jonka lämpötila on $21{,}0\\,{}^\\circ\\text{C}$. Kun muki löytyy, kaakaon lämpötila on $31{,}0\\,{}^\\circ\\text{C}$. Mukin aikavakioksi on aiemmin mitattu $20\\,\\text{min}$. Kuinka kauan muki on ollut luokassa? Vastaa minuutteina.",
+   "answer": 27.7,
+   "unit": "min",
+   "tolerance": 0.03,
+   "hints": [
+    "Mitkä kolme lämpötilaa tehtävässä on, ja mitkä kaksi lämpötilaeroa niistä saadaan?",
+    "Jäähtymismallista ratkaistu aika on $t = \\tau \\ln\\dfrac{T_0 - T_\\text{ymp}}{T - T_\\text{ymp}}$.",
+    "$t = 20\\,\\text{min} \\cdot \\ln\\dfrac{40{,}0\\,\\text{K}}{10{,}0\\,\\text{K}}$."
+   ],
+   "mistakes": [
+    {
+     "value": 13.5,
+     "feedback": "Laskit logaritmin lämpötilojen suhteesta $\\tfrac{61{,}0}{31{,}0}$. Malli koskee lämpötilaeroa ympäristöön: vähennä kummastakin $21{,}0\\,{}^\\circ\\text{C}$."
+    },
+    {
+     "value": 15.0,
+     "feedback": "Oletit, että lämpötila laskee koko ajan alun nopeudella $2\\,\\text{K/min}$. Jäähtyminen hidastuu, kun ero ympäristöön pienenee, joten aikaan tarvitaan logaritmi."
+    },
+    {
+     "value": -27.7,
+     "feedback": "Suhde on väärin päin. Alun lämpötilaero on osoittajassa: $\\ln\\tfrac{40{,}0}{10{,}0}$ on positiivinen."
+    }
+   ],
+   "solution": "**Annettu:** alkulämpötila $T_0 = 61{,}0\\,{}^\\circ\\text{C}$, ympäristö $T_\\text{ymp} = 21{,}0\\,{}^\\circ\\text{C}$, lämpötila löytöhetkellä $T = 31{,}0\\,{}^\\circ\\text{C}$, aikavakio $\\tau = 20\\,\\text{min}$\n\n**Kysytty:** jäähtymiseen kulunut aika $t$\n\n**Periaate:** Kaakao jäähtyy kohti luokan lämpötilaa, ja lämpötilaero pienenee eksponentiaalisesti (jäähtymismalli). Malli sopii, jos luokan lämpötila ja aikavakio pysyvät vakioina.\n\n**Kaava:** $T = T_\\text{ymp} + (T_0 - T_\\text{ymp})\\,e^{-t/\\tau}$, josta $t = \\tau \\ln\\dfrac{T_0 - T_\\text{ymp}}{T - T_\\text{ymp}}$\n\n**Muunnokset:** Yksikkömuunnoksia ei tarvita. Lämpötilaerot ovat $T_0 - T_\\text{ymp} = 40{,}0\\,\\text{K}$ ja $T - T_\\text{ymp} = 10{,}0\\,\\text{K}$.\n\n**Sijoitus:** $t = 20\\,\\text{min} \\cdot \\ln\\dfrac{40{,}0\\,\\text{K}}{10{,}0\\,\\text{K}} = 20\\,\\text{min} \\cdot 1{,}386 = 27{,}7\\,\\text{min}$\n\n**Vastaus:** Muki on ollut luokassa noin $28\\,\\text{min}$. Aikavakio on annettu kahden numeron tarkkuudella, joten vastauskin on.\n\n**Järkevyys:** Ero on pienentynyt neljäsosaan eli puolittunut kahdesti. Yksi puolittuminen kestää $\\tau \\ln 2 \\approx 14\\,\\text{min}$, joten kaksi kestää noin $28\\,\\text{min}$. Jos luokan lämpötila tunnetaan vain tarkkuudella $\\pm 1\\,{}^\\circ\\text{C}$, sama lasku antaa välin $26$–$30\\,\\text{min}$: yksi luku näyttää tarkemmalta kuin tulos on."
+  },
+  {
+   "id": "todiste",
+   "stage": "sovella",
+   "type": "theory",
+   "sections": [
+    "Todiste"
+   ]
+  },
+  {
+   "id": "tehtavat",
+   "stage": "sovella",
+   "type": "exercises",
+   "text": "Tee ainakin ydintehtävät. Kirjoita jokaiseen vastaukseen yksikkö ja epävarmuus, jos tehtävä kysyy sitä."
+  },
+  {
+   "id": "tarkistus-1",
+   "stage": "tarkista",
+   "type": "choice",
+   "title": "1. Käsite",
+   "prompt": "Lämmin kappale jäähtyy huoneessa jäähtymismallin mukaisesti. Mikä kuvaaja on laskeva suora?",
+   "choices": [
+    {
+     "text": "Lämpötilaeron logaritmi ajan funktiona.",
+     "correct": true,
+     "feedback": "Oikein. $\\ln\\,(T - T_\\text{ymp}) = \\ln\\,(T_0 - T_\\text{ymp}) - \\tfrac{t}{\\tau}$, joten kulmakerroin on $-\\tfrac{1}{\\tau}$."
+    },
+    {
+     "text": "Lämpötila ajan funktiona.",
+     "feedback": "Lämpötila ajan funktiona on käyrä, joka loivenee ja lähestyy ympäristön lämpötilaa. Suora saadaan lämpötilaeron logaritmista."
+    },
+    {
+     "text": "Lämpötilaero ajan funktiona.",
+     "feedback": "Lämpötilaero pienenee eksponentiaalisesti, joten sen kuvaaja on loiveneva käyrä. Suora saadaan vasta, kun erosta otetaan logaritmi."
+    }
+   ],
+   "practice": "Kertaa kohta *Suora kuvaaja* ja tee tehtävä *Suoran kulmakerroin*."
+  },
+  {
+   "id": "tarkistus-2",
+   "stage": "tarkista",
+   "type": "numeric",
+   "title": "2. Laskeminen",
+   "prompt": "Ryhmä piirtää suureen $\\ln\\,(T - T_\\text{ymp})$ ajan funktiona ja sovittaa pisteisiin suoran. Suoran kulmakerroin on $-0{,}050\\,\\tfrac{1}{\\text{min}}$. Kuinka suuri aikavakio on? Vastaa minuutteina.",
+   "answer": 20,
+   "unit": "min",
+   "tolerance": 0.02,
+   "hints": [
+    "Miten suoran kulmakerroin liittyy aikavakioon?",
+    "$k = -\\tfrac{1}{\\tau}$, joten $\\tau = -\\tfrac{1}{k}$.",
+    "$\\tau = \\dfrac{1}{0{,}050\\,\\tfrac{1}{\\text{min}}}$."
+   ],
+   "mistakes": [
+    {
+     "value": 0.05,
+     "feedback": "Annoit kulmakertoimen itseisarvon. Aikavakio on sen käänteisluku."
+    },
+    {
+     "value": -20,
+     "feedback": "Aikavakio on positiivinen: kulmakertoimen miinusmerkki kumoutuu kaavan miinusmerkin kanssa."
+    },
+    {
+     "value": 1200,
+     "feedback": "Muunsit tuloksen sekunneiksi. Vastaus pyydettiin minuutteina."
+    }
+   ],
+   "practice": "Kertaa *Esimerkki 1: Aikavakio kuvaajasta*.",
+   "solution": "**Annettu:** suoran kulmakerroin $k = -0{,}050\\,\\tfrac{1}{\\text{min}}$\n\n**Kysytty:** aikavakio $\\tau$\n\n**Periaate:** Jäähtymismallissa $\\ln\\,(T - T_\\text{ymp})$ on ajan lineaarinen funktio, koska lämpötilaero pienenee eksponentiaalisesti.\n\n**Kaava:** $\\ln\\,(T - T_\\text{ymp}) = \\ln\\,(T_0 - T_\\text{ymp}) - \\tfrac{t}{\\tau}$, joten $k = -\\tfrac{1}{\\tau}$ ja $\\tau = -\\tfrac{1}{k}$\n\n**Muunnokset:** Ei tarvita: kulmakerroin on yksikössä $\\tfrac{1}{\\text{min}}$, joten aikavakio saadaan minuutteina.\n\n**Sijoitus:** $\\tau = -\\dfrac{1}{-0{,}050\\,\\tfrac{1}{\\text{min}}} = 20\\,\\text{min}$\n\n**Vastaus:** Aikavakio on $20\\,\\text{min}$ (kaksi merkitsevää numeroa, kuten kulmakertoimessa).\n\n**Järkevyys:** Lasillinen tai mukillinen lämmintä vettä jäähtyy huoneessa selvästi kymmenissä minuuteissa, joten suuruusluokka on uskottava."
+  },
+  {
+   "id": "tarkistus-3",
+   "stage": "tarkista",
+   "type": "explain",
+   "title": "3. Selitä",
+   "prompt": "Selitä, miksi jäähtymiskäyrästä laskettu jäähtymisen alkuhetki ilmoitetaan aikavälinä eikä yhtenä kellonaikana. Kerro myös kaksi asiaa, joita lämpötila-aineistosta ei voi päätellä.",
+   "criteria": [
+    "Vastaus nimeää ainakin kaksi suuretta, joiden epävarmuus siirtyy aikaan (ympäristön lämpötila, alkulämpötila, aikavakio tai lämpötilalukema).",
+    "Vastaus kertoo, että aika lasketaan näiden ääriarvoilla ja tulos on siksi väli.",
+    "Vastaus mainitsee, että malli itse on oletus (yksi lämpötila, vakioympäristö, vakio aikavakio).",
+    "Vastaus nimeää kaksi asiaa, joita aineisto ei kerro: esimerkiksi todellinen kellonaika ennen kellon tarkistusta, paikka, tekijä tai syy."
+   ],
+   "model": "Alkuhetki lasketaan mallista, jossa on kolme mitattua tai arvioitua suuretta: ympäristön lämpötila, lämpötila ennen jäähtymistä ja aikavakio. Jokainen tunnetaan vain tietyllä tarkkuudella, ja myös lämpötilalukemissa on epävarmuutta. Kun lasku tehdään näiden suurimmilla ja pienimmillä arvoilla, saadaan eri alkuhetkiä, joten rehellinen tulos on aikaväli. Lisäksi malli on oletus: se pätee, jos kappaleella on yksi lämpötila ja ympäristö ja aikavakio pysyvät samoina.\n\nAineisto ei kerro todellista kellonaikaa, jos mittalaitteen kelloa ei ole tarkistettu. Se ei myöskään kerro, missä kappale oli, kuka sitä siirsi tai miksi: käyrä kertoo vain, millaisessa lämpötilassa anturi oli.",
+   "practice": "Kertaa kohta *Mitä todiste kertoo ja mitä se ei kerro*."
+  },
+  {
+   "id": "pohdinta-lopuksi",
+   "stage": "tarkista",
+   "type": "exit",
+   "text": ""
+  }
+ ]
+}
