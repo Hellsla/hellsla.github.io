@@ -156,7 +156,7 @@ Kuviossa B on keksitty voima $\overline{F}$ liikkeen suuntaan, vaikka mikään e
 - Massa sijoitetaan tonneina eikä kilogrammoina.
 
 ### Hyväksytään myös
-- Matka lasketaan kuvaajan ruutuja laskemalla. Tulos on silloin noin $75$–$77\,\text{m}$.
+- Matka lasketaan kuvaajan ruutuja laskemalla. Tulos on silloin noin $75$–$77\,\text{m}$. Tällä saa c-kohdan rastin *Jaoin alueen kolmioksi …*.
 
 ## fy4-k3
 
@@ -215,7 +215,7 @@ Lepokitka osoittaa eteenpäin, koska ilman sitä laatikko jäisi paikalleen ja l
 - Kohdassa d sanotaan, että laatikko liikkuu eteenpäin, koska ”jarrutus työntää” sitä.
 
 ### Hyväksytään myös
-- Kohdassa c vertailu jarrutusmatkojen avulla, kun päättely on oikein.
+- Kohdassa c vertailu jarrutusmatkojen avulla, kun päättely on oikein. Tällä saa c-kohdan rastin *Vertasin hidastuvuutta b-kohdan suurimpaan …*.
 
 ## fy4-k4
 
@@ -258,8 +258,8 @@ Siksi kannattaa parantaa nopeuden mittausta. Valoportin katkaisijan pituus mitat
 - Kohdassa d ennustetaan matkan puolittuvan, koska ”painava palikka kitkaantuu enemmän”.
 
 ### Hyväksytään myös
-- Kohdassa a ratkaisu liikeyhtälöstä $-\mu mg = ma$ ja yhtälöstä $v^2 = 2as$.
-- Kohdassa b epävarmuus suhteellisten epävarmuuksien summana, $2 \cdot 2\,\% + 2{,}2\,\% \approx 6\,\%$.
+- Kohdassa a ratkaisu liikeyhtälöstä $-\mu mg = ma$ ja yhtälöstä $v^2 = 2as$. Tällä saa a-kohdan rastin *Kirjoitin lähtöyhtälön: kitka kuluttaa …*.
+- Kohdassa b epävarmuus suhteellisten epävarmuuksien summana, $2 \cdot 2\,\% + 2{,}2\,\% \approx 6\,\%$. Tällä saa b-kohdan kaikki rastit.
 
 ## fy4-k5
 
@@ -309,7 +309,7 @@ Sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän, koska $\Delta v = \
 - Tonneja ei muunneta kilogrammoiksi energian laskussa.
 
 ### Hyväksytään myös
-- Kohdassa c vaunuun A kohdistuvan voiman laskeminen: $$\begin{aligned} &24\,000\,\text{kg} \cdot 0{,}90\,\tfrac{\text{m}}{\text{s}} : 0{,}80\,\text{s} \\ &= 27\,\text{kN} \end{aligned}$$. Tämä kelpaa, kun todetaan voimien olevan yhtä suuret.
+- Kohdassa c vaunuun A kohdistuvan voiman laskeminen: $$\begin{aligned} &24\,000\,\text{kg} \cdot 0{,}90\,\tfrac{\text{m}}{\text{s}} : 0{,}80\,\text{s} \\ &= 27\,\text{kN} \end{aligned}$$. Tämä kelpaa, kun todetaan voimien olevan yhtä suuret. Tällä saa c-kohdan kaikki rastit.
 
 ## fy4-k6
 
@@ -421,9 +421,9 @@ Videon tarkkuutta rajoittaa kuvanopeus. Suurempi kuvanopeus pienentäisi epävar
 - Kuvaaja piirretään murtoviivana tai painon viiva unohtuu.
 
 ### Hyväksytään myös
-- Kohdassa c pinta-ala ruutuja laskemalla tai painon viivan yläpuolisen alueen ja lopun negatiivisen alueen erotuksena, kun nopeus on noin $2{,}3$–$2{,}6\,\text{m/s}$.
-- Kohdassa d korkeus laskettuna opiskelijan omasta c-kohdan nopeudesta (esimerkiksi $2{,}3$–$2{,}6\,\text{m/s}$ antaa $0{,}27$–$0{,}34\,\text{m}$).
-- Kohdassa e nousukorkeus lentoajan puolikkaan ja yhtälön $v = g\tfrac{t}{2}$ kautta.
+- Kohdassa c pinta-ala ruutuja laskemalla tai painon viivan yläpuolisen alueen ja lopun negatiivisen alueen erotuksena, kun nopeus on noin $2{,}3$–$2{,}6\,\text{m/s}$. Tällä saa c-kohdan rastit *Laskin käyrän ja aika-akselin …* ja *Vähensin painon impulssin …*.
+- Kohdassa d korkeus laskettuna opiskelijan omasta c-kohdan nopeudesta (esimerkiksi $2{,}3$–$2{,}6\,\text{m/s}$ antaa $0{,}27$–$0{,}34\,\text{m}$). Tällä saa d-kohdan kaikki rastit.
+- Kohdassa e nousukorkeus lentoajan puolikkaan ja yhtälön $v = g\tfrac{t}{2}$ kautta. Tällä saa e-kohdan rastin *Käytin nousuaikana puolta lentoajasta …*.
 
 ## fy4-k7
 
@@ -489,5 +489,5 @@ Testi on siis vähimmäisvaatimus. Kypärä vähentää vammoja tavallisissa kaa
 - Millisekunteja tai senttimetrejä ei muunneta perusyksiköiksi.
 
 ### Hyväksytään myös
-- Kohdassa c ratkaisu impulssiperiaatteella, kun painon impulssi otetaan huomioon.
-- Kohdassa d skaalaus suoraan painumien suhteella, keskiarvo laskettuna yhtälöllä $a = \tfrac{\Delta v}{\Delta t}$ tai puolisinikaaren huipun ja keskiarvon suhde $\tfrac{\pi}{2} \approx 1{,}57$, kun huippuarvoksi saadaan $2200$–$2400\,\text{m/s}^2$.
+- Kohdassa c ratkaisu impulssiperiaatteella, kun painon impulssi otetaan huomioon. Tällä saa c-kohdan kaikki rastit.
+- Kohdassa d skaalaus suoraan painumien suhteella, keskiarvo laskettuna yhtälöllä $a = \tfrac{\Delta v}{\Delta t}$ tai puolisinikaaren huipun ja keskiarvon suhde $\tfrac{\pi}{2} \approx 1{,}57$, kun huippuarvoksi saadaan $2200$–$2400\,\text{m/s}^2$. Tällä saa d-kohdan kaikki rastit.

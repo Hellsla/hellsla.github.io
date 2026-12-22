@@ -285,9 +285,9 @@ This is a systematic error: it always changes the result in the same direction, 
 In the slower run B air resistance has a smaller effect, so wax A glides better also after the correction.
 
 ### Hyväksytään myös
-- In part c the slope can also be obtained from a straight-line fit by a calculator or spreadsheet ($0.390$ and $0.245\,\text{m/s}^2$) or from two other points of the line far from each other. Slopes of $0.37\text{–}0.41\,\text{m/s}^2$ and $0.23\text{–}0.26\,\text{m/s}^2$ are accepted.
-- In part b the air resistance $\overline{F}_\text{v}$ may be drawn up the slope when it is named, but the problem does not require it.
-- In part e, $a_0 = 0.43\text{–}0.47\,\text{m/s}^2$ is accepted as the point where the curve meets the vertical axis, and the $\mu_\text{A} \approx 0.022\text{–}0.026$ calculated from it.
+- In part c the slope can also be obtained from a straight-line fit by a calculator or spreadsheet ($0.390$ and $0.245\,\text{m/s}^2$) or from two other points of the line far from each other. Slopes of $0.37\text{–}0.41\,\text{m/s}^2$ and $0.23\text{–}0.26\,\text{m/s}^2$ are accepted. This fills the tick *I read the slope …* in part c.
+- In part b the air resistance $\overline{F}_\text{v}$ may be drawn up the slope when it is named, but the problem does not require it. The tick *I drew every force …* in part b can still be earned.
+- In part e, $a_0 = 0.43\text{–}0.47\,\text{m/s}^2$ is accepted as the point where the curve meets the vertical axis, and the $\mu_\text{A} \approx 0.022\text{–}0.026$ calculated from it. This fills the ticks *I extended the curve …* and *Using $a_0$ I …* in part e.
 
 ### Yleisiä virheitä
 - The coefficient of friction is calculated as $\mu = a : g$ as on a horizontal surface, which forgets the inclination of the slope. Then wax A would seem to glide worse, because its acceleration is larger.
@@ -357,8 +357,8 @@ Actually designing the brake requires separate safety margins, a load analysis a
 - In part d it is only stated that "the heavy one goes faster" or "the mass does not matter", without comparing either claim with the resisting forces.
 
 ### Hyväksytään myös
-- In parts b and c the rounded resisting force $F_\text{res} = 29\,\text{N}$ may be used: then $$\begin{aligned} &F_\text{res}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, and the speed of part c is again $13.6\,\text{m/s} \approx 14\,\text{m/s}$. In part c, $13.6\,\text{m/s}$ and $14\,\text{m/s}$ are accepted.
-- In part d the conclusion may be based on the estimate of part c, $14\,\text{m/s}$, or on the reference value of the frictionless model, $17.2\,\text{m/s}$. Either justified choice earns the point for the conclusion.
+- In parts b and c the rounded resisting force $F_\text{res} = 29\,\text{N}$ may be used: then $$\begin{aligned} &F_\text{res}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, and the speed of part c is again $13.6\,\text{m/s} \approx 14\,\text{m/s}$. In part c, $13.6\,\text{m/s}$ and $14\,\text{m/s}$ are accepted. This fills the ticks *I substituted the values …* and *I wrote the unit …* in part c.
+- In part d the conclusion may be based on the estimate of part c, $14\,\text{m/s}$, or on the reference value of the frictionless model, $17.2\,\text{m/s}$. Either justified choice earns the point for the conclusion. This fills the tick *I wrote a conclusion …* in part d.
 
 ## fy4-s3
 
@@ -439,8 +439,8 @@ The change in the driver's velocity $\Delta v$ is the same whether the seat back
 The conclusion that the limit was exceeded is still strong: the effect of friction during the collision increases the estimate, and the coefficient of friction would have to be clearly smaller than $0.75$ for the speed to be under $40\,\text{km/h}$.
 
 ### Hyväksytään myös
-- Part a can be solved with Newton's second law and the formula for uniformly decelerating motion: $a = \mu g$ and $v'^2 = 2as$.
-- In parts b and c the result of part a may be rounded, for example $7.9\,\text{m/s}$; results of $13.5\text{–}14\,\text{m/s}$ and $4.4\text{–}4.5\,\text{kN}$ are accepted.
+- Part a can be solved with Newton's second law and the formula for uniformly decelerating motion: $a = \mu g$ and $v'^2 = 2as$. This fills the tick *I wrote the starting …* in part a.
+- In parts b and c the result of part a may be rounded, for example $7.9\,\text{m/s}$; results of $13.5\text{–}14\,\text{m/s}$ and $4.4\text{–}4.5\,\text{kN}$ are accepted. The ticks of parts b and c can still be earned in full.
 
 ### Yleisiä virheitä
 - In part b conservation of kinetic energy is used, although the cars stay stuck together and kinetic energy is used in crumpling. Then $v_\text{B}$ comes out too small.

@@ -156,7 +156,7 @@ In diagram B an invented force $\overline{F}$ has been drawn in the direction of
 - The mass is substituted in tonnes.
 
 ### Hyväksytään myös
-- The distance by counting squares of the graph, when the result is about $75$–$77\,\text{m}$.
+- The distance by counting squares of the graph, when the result is about $75$–$77\,\text{m}$. This fills the tick *I split the area …* in part c.
 
 ## fy4-k3
 
@@ -215,7 +215,7 @@ The static friction points forwards because without it the crate would stay in p
 - In part d the crate is said to move forwards because the braking “pushes” it.
 
 ### Hyväksytään myös
-- In part c a comparison using the braking distances, when the reasoning is correct.
+- In part c a comparison using the braking distances, when the reasoning is correct. This fills the tick *I compared the deceleration …* in part c.
 
 ## fy4-k4
 
@@ -258,8 +258,8 @@ It is therefore worth improving the measurement of the speed: measure the length
 - In part d the distance is predicted to halve because the “heavy block is subject to more friction”.
 
 ### Hyväksytään myös
-- In part a a solution from the equation of motion $-\mu mg = ma$ and the equation $v^2 = 2as$.
-- In part b the uncertainty as a sum of relative uncertainties, $2 \cdot 2\,\% + 2.2\,\% \approx 6\,\%$.
+- In part a a solution from the equation of motion $-\mu mg = ma$ and the equation $v^2 = 2as$. This fills the tick *I wrote the starting …* in part a.
+- In part b the uncertainty as a sum of relative uncertainties, $2 \cdot 2\,\% + 2.2\,\% \approx 6\,\%$. This fills all the ticks of part b.
 
 ## fy4-k5
 
@@ -309,7 +309,7 @@ The same impulse changes the speed of the heavier wagon less, because $\Delta v 
 - Tonnes are not converted to kilograms in the calculation of energy.
 
 ### Hyväksytään myös
-- In part c, calculating the force on wagon A: $$\begin{aligned} &24\,000\,\text{kg} \cdot 0.90\,\tfrac{\text{m}}{\text{s}} : 0.80\,\text{s} \\ &= 27\,\text{kN} \end{aligned}$$, when it is stated that the forces are equal.
+- In part c, calculating the force on wagon A: $$\begin{aligned} &24\,000\,\text{kg} \cdot 0.90\,\tfrac{\text{m}}{\text{s}} : 0.80\,\text{s} \\ &= 27\,\text{kN} \end{aligned}$$, when it is stated that the forces are equal. This fills all the ticks of part c.
 
 ## fy4-k6
 
@@ -421,9 +421,9 @@ The accuracy of the video is limited by the frame rate: a higher frame rate woul
 - The graph is drawn as a broken line or the line of the weight is forgotten.
 
 ### Hyväksytään myös
-- In part c the area by counting squares, or as the difference between the area above the line of the weight and the negative area at the end, when the speed is about $2.3$–$2.6\,\text{m/s}$.
-- In part d the height calculated from the student's own speed from part c (for example $2.3$–$2.6\,\text{m/s}$ gives $0.27$–$0.34\,\text{m}$).
-- In part e the rise height via half of the flight time and the equation $v = g\tfrac{t}{2}$.
+- In part c the area by counting squares, or as the difference between the area above the line of the weight and the negative area at the end, when the speed is about $2.3$–$2.6\,\text{m/s}$. This fills the ticks *I calculated the area …* and *I subtracted the weight's …* in part c.
+- In part d the height calculated from the student's own speed from part c (for example $2.3$–$2.6\,\text{m/s}$ gives $0.27$–$0.34\,\text{m}$). This fills all the ticks of part d.
+- In part e the rise height via half of the flight time and the equation $v = g\tfrac{t}{2}$. This fills the tick *I used half of …* in part e.
 
 ## fy4-k7
 
@@ -489,5 +489,5 @@ The test is therefore a minimum requirement: a helmet reduces injuries in ordina
 - Milliseconds or centimetres are not converted to base units.
 
 ### Hyväksytään myös
-- In part c a solution with the impulse–momentum principle, when the impulse of the weight is taken into account.
-- In part d scaling directly with the ratio of the compressions, the average calculated with the equation $a = \tfrac{\Delta v}{\Delta t}$, or the ratio of the peak of the half sine wave to the average, $\tfrac{\pi}{2} \approx 1.57$, when the peak value comes out as $2200$–$2400\,\text{m/s}^2$.
+- In part c a solution with the impulse–momentum principle, when the impulse of the weight is taken into account. This fills all the ticks of part c.
+- In part d scaling directly with the ratio of the compressions, the average calculated with the equation $a = \tfrac{\Delta v}{\Delta t}$, or the ratio of the peak of the half sine wave to the average, $\tfrac{\pi}{2} \approx 1.57$, when the peak value comes out as $2200$–$2400\,\text{m/s}^2$. This fills all the ticks of part d.
