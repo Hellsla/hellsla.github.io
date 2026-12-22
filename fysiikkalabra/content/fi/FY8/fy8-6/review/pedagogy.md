@@ -1,17 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: 87f6de9f4b819a46
+VERDICT: FAIL
+CONTENT-HASH: 02217d366d7b3610
 
 ## Blocking
-
-(none)
+- `card:fy6-diodi` gives away ennuste-2 (current near zero up to a certain voltage, then rises) before the student predicts. old: "Diodi päästää virtaa vain yhteen suuntaan, kun jännite ylittää kynnyksen." -> new: "Diodi päästää virtaa vain päästösuuntaan, ei estosuuntaan."
+- Missing direction condition: an electron crossing $U$ can also lose energy. old: "Jännitteen $U$ yli kulkeva elektroni saa sähkökentältä energian $eU$." -> new: "Jännitteen $U$ kiihdyttämä elektroni saa sähkökentältä energian $eU$."
 
 ## Polish
-
-(none new; the five Polish items of round 1 stand as reported)
+- Vague slope. old: "Sovitetun suoran kulmakerroin $k$ kertoo, kuinka $y$ muuttuu, kun $x$ kasvaa." -> new: "Suoran kulmakerroin $k = \Delta y/\Delta x$: $y$:n muutos jaettuna $x$:n muutoksella."
 
 ## Checked
-
-- Delta: lesson-answers.py exit-1 now uses 405 nm, matching exit-ticket.json question 1 (violetti laserdiodi, 405 nm). The answer 3,06 V equals hc/(e*405 nm) and the ticket text.
-- The model answer says the measured threshold is slightly below 3,06 V; the lesson table gives 2,95 V for violet, so the sentence is true.
-- The ticket still tests the core idea (eU_k ~ hf) with numbers different from the example (630 nm) and the exercises (470 nm).
-- No student-facing text changed; the earlier pass otherwise stands.
+batch delta review: new Pohjatiedot rows against their target cards, this chapter's predictions, conditions and Finnish.

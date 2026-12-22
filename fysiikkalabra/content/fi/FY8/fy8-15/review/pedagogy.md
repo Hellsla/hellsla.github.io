@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 55fbb6fec30f1ab6
+CONTENT-HASH: 845dc4829c2f2ea1
 
 ## Blocking
 
 ## Polish
-- Vastaus antaa ymmärtää, että kokonaisluku-varaus riittää vapaaksi esiintymiseen. Varsinainen syy on, ettei kvarkkeja havaita yksin (rajoittuminen); lisää yksi virke tästä.
-- "Ei synny vapaana hiukkasena" kannattaisi sanoa "ei esiinny vapaana".
-
-## Vanhan sisällön löydökset
-Ei.
+- Unidiomatic. old: "Reaktioenergia on $Q = (m_\text{alku} - m_\text{loppu})c^2$; massa voi olla MeV/$c^2$." -> new: "$Q = (m_\text{alku} - m_\text{loppu})c^2$; massan yksikkö voi olla MeV/$c^2$."
 
 ## Checked
-batch delta review: pysahdy-laatikko; uusi kysymys ("mitkä voivat esiintyä vapaina") on harhaanjohtavan ilmaisinkehyksen poistettu ja vastaus laskee varaukset oikein ja yhdistää hadronit (mesoni, baryoni) vapaisiin hiukkasiin.
+batch delta review: new Pohjatiedot rows against their target cards, this chapter's predictions, conditions and Finnish.

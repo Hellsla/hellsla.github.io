@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a26eb48f21758c0e
+CONTENT-HASH: 29dc6bba24e2e53c
 
 ## Blocking
-(none)
 
 ## Polish
-1. lesson.md "Kosminen taustasäteily" — Thomsonin sironta mainitaan kahdesti samassa kappaleessa (edelliseltä kierrokselta, ei muuttunut) — yhdistä yhdeksi lauseeksi.
-2. lesson.md "Ydinajatus" — laajuus on suuri yhdelle tunnille (inflaatio, Hubble-jännite) — harkitse "Syventävä"-merkintää (ei muuttunut).
-3. inquiry ennuste-2 — mikään koe ei voi kumota sitä; teoriaosa paljastaa sen (ei muuttunut, hyväksyttävissä).
+- "viivat" is undefined. old: "Atomit absorboivat vain tietyt aallonpituudet, joten viivat paljastavat aineen." -> new: "Atomit absorboivat vain tietyt aallonpituudet; tummat viivat paljastavat aineen."
+- 13.6 eV is a minimum. old: "Perustilan vetyatomin ionisointi vaatii 13,6 eV:n energian." -> new: "Perustilan vetyatomin ionisointi vaatii vähintään 13,6 eV:n energian."
 
 ## Checked
-- Diff: exit-ticketin lause "noin 3 minuutista 20 minuuttiin" korjaa aiemman kömpelön muodon (Polish 1 suljettu); sijamuodot ja luvut oikein.
-- Lisäys "kevyimmistä ytimistä (vedystä litiumiin)" täsmentää vertailujoukon: He-4:n sidosenergia nukleonia kohti on selvästi suurin H–Li-ytimistä, joten väite on oikea ja auttaa opiskelijaa.
-- Lesson.md ja exit-ticket sanovat saman asian samoin; "selvästi suurin" sopii sidosenergiakuvaajaan (kuva 9).
-- Muutos ei vaikuta ennusteisiin, kokeisiin, palautteeseen eikä asetteluun; aiempi PASS pätee muuten sellaisenaan.
+batch delta review: new Pohjatiedot rows against their target cards, this chapter's predictions, conditions and Finnish.
