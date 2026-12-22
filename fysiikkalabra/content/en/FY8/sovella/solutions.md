@@ -387,7 +387,7 @@ Far from the source the radiation is still very weak, so distance is a good mean
 ### Hyväksytään myös
 - Part a can also be solved by calculating the product $Rr^2$ in the table and plotting it as a function of distance: according to the assumption the points would be on a horizontal line. Earns the ticks *I labelled both axes of the …* and *I drew a straight line or …*.
 - For part b, $\sqrt{\tfrac{1}{R}}$ or $\tfrac{1}{\sqrt{R}}$ with a factor of some other unit is also fine, as long as $d$ is read from the intercept on the $r$ axis. Also $d$ solved from $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ using two distant measuring points is accepted when the choice is justified. Earns the tick *I found where the line crosses …*, when $d$ is read from where the line crosses the axis.
-- In part d the dose rate can also be estimated with the distances $r + d$, in which case the result is about $0.27\,\mu\text{Sv/h}$. Earns the ticks *I wrote the starting equation and …* and *I substituted the values with their …*.
+- In part d the dose rate can also be estimated with the distances $r + d$, in which case the result is about $0.27\,\mu\text{Sv/h}$. Earns the tick *I substituted the values with their …*.
 
 ### Yleisiä virheitä
 - The background is not subtracted, or the $112$ pulses of the background are subtracted as such, even though they were counted in five minutes.

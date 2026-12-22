@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 6da4ab8119e65683
+CONTENT-HASH: d05b48022ba61aab
 
 ## Blocking
 
 ## Polish
-- s2 d Periaate: "Hyötysuhde kertoo, kuinka suuri osa lämmöstä muuttuu sähköksi". The fi task text says "lämpönä siirtyvästä energiasta". Write "kuinka suuri osa lämpönä siirtyvästä energiasta muuttuu sähköksi" so the versions agree (carried from round 1).
-- s3 b: `graph_read` (fitted line) and Hyväksytään myös (two distant data points) should say the same.
+- s3 b, Hyväksytään myös: $d$ from two distant data points is accepted, but the sentence names no tick for it. Add the unit and rounding tick ($d \approx 1.27\,\text{cm}$ is within the accepted range).
+- Sentences that name a less fitting tick: s1 $hc = 1240\,\text{eV}\cdot\text{nm}$ (the unit tick fits, since its detail otherwise expects joules); s4 c $135$–$140\,\text{s}$ (add the unit and rounding tick); s5 a $3.7\,\%$ (add the rounding tick).
+- MEANING: s1 c tick 1 leaves out that the photon energy is the difference of two levels, which fi and en require and which links energy levels to lines.
+- MEANING: s4 c tick 1 leaves out that a decayed neutron becomes a proton (the reason for the constant $7$ nucleons); s4 b tick 1 leaves out the two neutrons and two protons per nucleus.
+- MEANING: s2 c tick 2 leaves out the long half-life as the cause of the low activity; s5 d tick 4 leaves out the barriers (only in the detail).
+- s3 b `graph_fit` and `graph_read` and s4 c `equation` details are still in the third person ("Piirtää", "Lukee", "Ratkaisee").
 
 ## Checked
-- The hash was 6da4ab8119e65683 at the start and at the end. Full review (round 2). The only content change since round 1 is the s3 Yleisiä virheitä line.
-- **The round-1 finding is fixed.** "pisteistä $r = 5{,}0\,\text{cm}$ ja $6{,}0\,\text{cm}$ tulee $d \approx 2{,}3\,\text{cm}$" is right. From the task data, $1/\sqrt{R} = 3{,}609$ and $4{,}101 \cdot 10^{-2}\,\sqrt{\text{min}}$ give $d = 2{,}34\,\text{cm}$, against the fitted $1{,}31\,\text{cm}$. It is the same pair as fi.
-- A script compared the numbers of tasks.json and solutions.md, task by task, with the Finnish version. The only difference is the extra "4" in "helium-4-ytimessä" (s4 b), so no number differs. I recomputed the Finnish numbers from the task data with my own formulas (s1–s5), and all of them agree with answers.py.
-- The added explanations, conditions and rounding reasons are as in round 1: correct and in agreement with fi. There is no "lämmöksi". The rubric totals 84 points (practice.py check OK).
+- Round 2 judged only the fixes. **The s3 d finding is fixed:** the dose-rate sentence now names only the calculation tick, which $0.27\,\mu\text{Sv/h}$ satisfies.
+- Delta review of the rubric change (criteria to ticks, and the tick sentences in Hyväksytään myös). The rest passed earlier and was not redone. The hash above is that of the fixed content.
+- One script recomputed the numbers of the ticks and details for s1–s5 from the task data; all agree (e.g. 296 nm, 3.52 kg, 0.566 mSv, d = 1.31 cm, 135 s, 3.67 %, 3.49 a).
+- Each tick was compared with its old criterion and the task text: none asks for more than before, and the points are unchanged. The physics of the ticks is right.
+- Compared with fi: the ticks and details have the same content except as listed above.

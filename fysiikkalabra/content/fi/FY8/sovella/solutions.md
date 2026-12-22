@@ -337,7 +337,7 @@ Kulmakertoimesta saadaan $K = \dfrac{1}{k^2} = 3{,}15 \cdot 10^{4}\,\tfrac{\text
 ### Hyväksytään myös
 - a-kohdan voi ratkaista myös laskemalla taulukkoon tulon $Rr^2$ ja piirtämällä sen etäisyyden funktiona: oletuksen mukaan pisteet olisivat vaakasuoralla. Täyttää rastit *Merkitsin kuvaajan kummallekin akselille suureen ja …* ja *Piirsin pisteisiin sopivan suoran tai käyrän …*.
 - b-kohdan kuvaajaksi käy myös $\sqrt{\tfrac{1}{R}}$ tai $\tfrac{1}{\sqrt{R}}$ jonkin muun yksikön kertoimella, kunhan $d$ luetaan $r$-akselin leikkauskohdasta. Myös $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ kahdesta kaukaisesta mittauspisteestä ratkaistu $d$ hyväksytään, kun valinta on perusteltu. Täyttää rastin *Määritin suoran ja $r$-akselin leikkauskohdan jatkamalla …*, kun $d$ luetaan suoran leikkauskohdasta.
-- d-kohdassa annosnopeuden voi arvioida myös etäisyyksillä $r + d$, jolloin tulos on noin $0{,}27\,\mu\text{Sv/h}$. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …* ja *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- d-kohdassa annosnopeuden voi arvioida myös etäisyyksillä $r + d$, jolloin tulos on noin $0{,}27\,\mu\text{Sv/h}$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ### Yleisiä virheitä
 - Taustaa ei vähennetä, tai taustan $112$ pulssia vähennetään sellaisenaan, vaikka ne on laskettu viidessä minuutissa.

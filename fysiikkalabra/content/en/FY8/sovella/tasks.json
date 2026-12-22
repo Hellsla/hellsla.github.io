@@ -647,7 +647,7 @@
               "text": "I calculated the number of nuclei of each isotope back in time with its own half-life.",
               "tag": "transfer",
               "points": 1,
-              "detail": "For example $0.720$ and $99.274$ per present-day nucleus."
+              "detail": "For example, starting from $0.720$ and $99.274$ present-day nuclei."
             },
             {
               "key": "equation",
