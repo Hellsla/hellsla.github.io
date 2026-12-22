@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a93411d4035748e5
+CONTENT-HASH: 84ee58a87984093f
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, end of run at 390 px (sim-t100-390) — the long $\overline{v}$ arrow reaches the right edge of the canvas and its label flips to the tail side (logic unchanged, but now the arrow ends flush with the edge) — shorten the velocity arrow scale slightly or leave a 12 px margin.
-- [Minor] sim canvas at 390 px — the axis ticks and tick numbers sit very close under the lighter verge strip; fine, but the soft fade makes the $x$ ruler line start a little low; optional.
-- [Minor] carried from the previous report: fig strobe divider and serif labels (untouched by this diff).
+- [Minor] stage-tutki-390-3 and fig-2 — the theory now fits $x = A\,t^2 + B\,t + C$, while the investigation just before uses $s$ (putoamismatka), and its solution calls $s$ the position ($s = s_0 + v_0 t + \tfrac12 a t^2$). — In inquiry.json either keep $s$ strictly as the distance fallen or use $x$.
+- [Minor] inquiry.json numeric prompt — "Laske kuvaajasta lukemillasi pisteillä tangentin kulmakerroin" is slightly stiff. — "Laske tangentin kulmakerroin kuvaajasta lukemiesi pisteiden avulla."
+- [Minor] example-390-1, step 4 (untouched) — "(m, m/s, m/s²)" is plain text. — Set it in LaTeX at the next edit.
 
 ## Checked
-- Delta: only the drawing of sim.js changed (scenery, cart, arrows, graph cards, now-markers).
-- Opened: sim-390 (t0), sim-t50-390, sim-t100-390, sim-t50-1280, lab-1280 (sim beside the experiments), and docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-2-koko-360.png and fy4-2-pari-390.png (before/after).
-- Positions, labels ($x$, $t$, $v$, $a$ axes and ticks, ruler) and readout texts are in the same places as before; the graph cards, glow and halos do not hide the curve, points or tangent; the velocity arrow is blue and the acceleration arrow orange; the ghost carts and the cart read clearly at 360 and 390 px; the layout (controls, readout) is unchanged.
-- Not reopened: the figures and the rest of the page (outside the diff).
+- Delta: example-390-1 and -2 (new quadratic-formula display and aligned chain: legible, equals signs aligned, nothing clipped at 390 px).
+- theory-1280-1, -2, -3 (polynomial now in $x$; layout intact), stage-selita-390-2.
+- fig-2-390, stage-tutki-390-3. The changed prompt verb was judged from the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
