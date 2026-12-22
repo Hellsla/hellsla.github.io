@@ -16,6 +16,7 @@ computed twice, independently (Decimal and exact Fractions), rounded half up wit
 rounding is a tie (or nearer than 1e-6 of one), whose sn would be ambiguous (1200 with 3 digits), or whose wrong-answer values
 the page could not tell apart from the right one is dropped and counted (4.2-4.4).
 No student data is collected here: this is a build-time tool and writes nothing a browser sends anywhere."""
+import math
 import argparse, functools, itertools, json, pathlib, re, struct, sys
 from decimal import Decimal, ROUND_HALF_UP, localcontext
 from fractions import Fraction
@@ -145,6 +146,11 @@ class Parser:
     def atom(self):
         tok = self.eat()
         if tok[0] == "num": return ("num", tok[1])
+        if tok == ("name", "sqrt") and self.peek() == ("op", "("):
+            self.eat()
+            node = self.expr()
+            self.eat(")")
+            return ("sqrt", node)
         if tok[0] == "name": return ("name", tok[1])
         if tok == ("op", "("):
             node = self.expr()
@@ -179,9 +185,25 @@ def parse_constraint(text):
 def names_of(node):
     if node[0] == "name": return {node[1]}
     if node[0] == "num": return set()
-    if node[0] == "neg": return names_of(node[1])
+    if node[0] in ("neg", "sqrt"): return names_of(node[1])
     if node[0] == "^": return names_of(node[1])
     return names_of(node[1]) | names_of(node[2])
+
+
+class NegativeRoot(Fail):
+    """sqrt of a negative number: the instance is dropped, never a build fault."""
+
+
+def square_root(x):
+    """sqrt in each number domain: a dimension is halved, a Decimal uses its own sqrt, a Fraction an integer square root (exact for a
+    perfect square, else within 1e-60 relative), so the two ways of computing an instance stay independent."""
+    if isinstance(x, Dim):
+        if any(e % 2 for e in x): raise Fail("neliöjuuren alla dimension potenssit eivät ole parillisia")
+        return Dim([e // 2 for e in x])
+    if x < 0: raise NegativeRoot("neliöjuuri negatiivisesta luvusta")
+    if isinstance(x, Decimal): return x.sqrt()
+    n, d, k = x.numerator, x.denominator, 10 ** 60
+    return Fraction(math.isqrt(n * d * k * k), d * k)
 
 
 def evaluate(node, env, num):
@@ -192,6 +214,7 @@ def evaluate(node, env, num):
         if node[1] not in env: raise Fail(f"tuntematon nimi '{node[1]}'")
         return env[node[1]]
     if k == "neg": return -evaluate(node[1], env, num)
+    if k == "sqrt": return square_root(evaluate(node[1], env, num))
     if k == "^": return evaluate(node[1], env, num) ** node[2]
     a, b = evaluate(node[1], env, num), evaluate(node[2], env, num)
     try:
@@ -207,10 +230,26 @@ def evaluate(node, env, num):
 
 
 # ---- the unit table ----------------------------------------------------------------------------------------------------
+# Units the generator knows besides yksikot.json (work queue 101.1b). They are here, like "%" and Wh, because yksikot.json is in every template's
+# fingerprint: a new row there would stale all published reviews. Dimensions in the order of yksikot.json "dimensiot": kg m s A K mol.
+EXTRA_UNITS = {
+    "Ω":  {"dim": [1, 2, -3, -2, 0, 0], "kerroin": "1"},
+    "F":  {"dim": [-1, -2, 4, 2, 0, 0], "kerroin": "1"},
+    "T":  {"dim": [1, 0, -2, -1, 0, 0], "kerroin": "1"},     # an exact atom, so "T" is tesla and "TJ" still tera-joule
+    "Wb": {"dim": [1, 2, -2, -1, 0, 0], "kerroin": "1"},
+    "Bq": {"dim": [0, 0, -1, 0, 0, 0], "kerroin": "1"},
+    "Gy": {"dim": [0, 2, -2, 0, 0, 0], "kerroin": "1"},
+    "Sv": {"dim": [0, 2, -2, 0, 0, 0], "kerroin": "1"},
+    "eV": {"dim": [1, 2, -2, 0, 0, 0], "kerroin": "1.602176634e-19"},   # exact since the SI of 2019
+    "Ah": {"dim": [0, 0, 1, 1, 0, 0], "kerroin": "3600"},
+}
+
+
 class Units:
     def __init__(self, path=UNITS_FILE):
         d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
         self.names, self.prefix, self.atom = d["dimensiot"], d["etuliitteet"], d["yksikot"]
+        self.atom = {**EXTRA_UNITS, **self.atom}
         for k, a in self.atom.items():
             if len(a["dim"]) != len(self.names): raise Fail(f"yksikkö {k}: dimension pituus")
 
@@ -231,7 +270,8 @@ class Units:
             return [("0.01", "1", [0] * len(self.names), 1)]
         if "(" in unit or ")" in unit: raise Fail(f"yksikkö '{unit}': sulkuja ei tueta")
         out, sign, pos = [], 1, 0
-        for m in re.finditer(r"([*/·]?)([A-Za-zµ]+)(?:\^(-?\d+))?", unit.replace(" ", "")):
+        unit = unit.replace("\u2126", "Ω")   # the ohm sign is the Greek capital omega
+        for m in re.finditer(r"([*/·]?)([A-Za-zµΩ]+)(?:\^(-?\d+))?", unit.replace(" ", "")):
             if m.start() != pos: raise Fail(f"yksikkö '{unit}' ei ole luettavissa")
             pos = m.end()
             if m.group(1) == "/": sign = -1
@@ -491,7 +531,9 @@ def make_choice(variant, values, ctx_id=None):
         p[name], env[name], env[f"sn_{name}"] = s, Fraction(s), Fraction(n)
     for r in variant.get("rajoitteet") or []:
         op, a, b = parse_constraint(r)
-        if not COMPARE[op](evaluate(a, env, Fraction), evaluate(b, env, Fraction)): return None, "rajoite"
+        try: ok = COMPARE[op](evaluate(a, env, Fraction), evaluate(b, env, Fraction))
+        except NegativeRoot: return None, "juuri-negatiivisesta"
+        if not ok: return None, "rajoite"
     if variant.get("oikea") is not None: right = [variant["oikea"]]
     else:
         right = []
@@ -521,7 +563,8 @@ def make_instance(units, variant, values, ctx_id=None):
     sn = sn_of(ans["sn"], svars)
     # first way: exact rationals
     env_f = {n: Fraction(p[n]) * units.factor(mv[n]["yksikko"], Fraction) for n in mv}
-    x = evaluate(formula, env_f, Fraction) / units.factor(ans["yksikko"], Fraction)
+    try: x = evaluate(formula, env_f, Fraction) / units.factor(ans["yksikko"], Fraction)
+    except NegativeRoot: return None, "juuri-negatiivisesta"
     if x <= 0: return None, "ei-positiivinen"
     # second way: Decimal
     with localcontext() as c:

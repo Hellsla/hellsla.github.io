@@ -154,6 +154,8 @@ try:
                and page.locator(".rutiini-kortti h2").inner_text() == "Yksikönmuunnokset", errors)
         expect("the model solution is shut until the first check", page.locator("details.solution").is_hidden())
         expect("101.1a: a unit written with a middle dot is \\cdot, not a red macro", page.evaluate("() => window.flRutiini.unit('J/(kg\u00b7K)')") == "\\text{J/(kg}\\cdot\\text{K)}")
+        units = page.evaluate("() => ['\\u03a9', 'k\\u03a9', '\\u00b5F', 'mAh', 'keV', 'T', 'mSv'].map((u) => { const e = document.createElement('span'); katex.render(window.flRutiini.unit(u), e, { throwOnError: false }); return [u, window.flRutiini.unit(u), e.querySelectorAll('[style*=\\'#cc0000\\']').length + e.querySelectorAll('.katex-error').length]; })")
+        expect("101.1b: the new units typeset without a red macro; ohm is \\Omega, mAh one word", all(x[2] == 0 for x in units) and units[0][1] == "\\Omega" and units[1][1] == "\\text{k}\\Omega" and units[3][1] == "\\text{mAh}", units)
         gold = page.evaluate("""() => { const F = window.flRutiini; return [F.format('1.39', 'fi'), F.format('1.39', 'en'), F.format('1.39', 'fi-easy'), F.format('0.00250', 'fi'), F.format('25000', 'fi'),
             F.format('1.5e4', 'fi'), F.format('1.50E+4', 'en'), F.format('120', 'fi'), F.step('1.39'), F.step('0.00250'), F.step('250'), F.digits('0,0025'), F.digits('0,00250'), F.digits('1200'), F.digits('12,0'),
             F.digits('1,39e3'), F.unit('m/s'), F.unit('kg*m/s^2'), F.unit('cm^2'), F.unit('%')]; }""")

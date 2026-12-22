@@ -220,6 +220,28 @@ def one(mv, kaava, unit, values, sn=3):
 
 row, why = one({"a": {"yksikko": "J", "sn": 3}, "o": {"yksikko": "J", "sn": 3}}, "a / o", "%", {"a": "360", "o": "500"})
 expect("360 J of 500 J is 72.0 %", row is not None and row["a"] == "72.0", (row, why))
+
+# ---- units and sqrt (work queue 101.1b) ---------------------------------------------------------------------------------
+BASE = {"Ω": "V/A", "F": "C/V", "Wb": "V*s", "T": "Wb/m^2", "Bq": "Hz", "Gy": "J/kg", "Sv": "J/kg", "eV": "J", "Ah": "C"}
+for u_, same in BASE.items():
+    expect(f"{u_} has the dimension of {same} and is not a row of yksikot.json", U.dim(u_) == U.dim(same) and u_ not in json.loads(R.UNITS_FILE.read_text())["yksikot"], (U.dim(u_), U.dim(same)))
+    expect(f"{u_}: factor", F(u_) == {"eV": Fraction("1.602176634e-19"), "Ah": 3600}.get(u_, 1), F(u_))
+expect("prefixes: kΩ, MΩ, µF, nF, pF, mT, µT, mWb, GBq, MBq, mSv, µSv, mGy, keV, MeV, mAh", [F(u_) for u_ in ("kΩ", "MΩ", "µF", "nF", "pF", "mT", "µT", "mWb", "GBq", "MBq", "mSv", "µSv", "mGy")] ==
+       [Fraction(x) for x in ("1e3", "1e6", "1e-6", "1e-9", "1e-12", "1e-3", "1e-6", "1e-3", "1e9", "1e6", "1e-3", "1e-6", "1e-3")]
+       and F("keV") == 1000 * F("eV") and F("MeV") == 10**6 * F("eV") and F("mAh") == Fraction(36, 10))
+expect("T alone is tesla, TJ still tera-joule and t a tonne", U.dim("T") != U.dim("J") and F("TJ") == 10**12 and F("t") == 1000)
+expect("the ohm sign is the capital omega", U.dim("k\u2126") == U.dim("Ω"))
+row, why = one({"e": {"yksikko": "eV", "sn": 3}}, "e", "J", {"e": "2.00"})
+expect("2.00 eV is 3.20e-19 J", row is not None and Fraction(row["a"]) == Fraction("3.20e-19"), (row, why))
+
+row, why = one({"a": {"yksikko": "m/s^2", "sn": 3}, "r": {"yksikko": "m", "sn": 3}}, "sqrt(a*r)", "m/s", {"a": "2.00", "r": "8.00"})
+expect("sqrt of an exact square: sqrt(2.00 m/s^2 * 8.00 m) = 4.00 m/s", row is not None and row["a"] == "4.00", (row, why))
+row, why = one({"a": {"yksikko": "m/s^2", "sn": 3}, "r": {"yksikko": "m", "sn": 3}}, "sqrt(a*r)", "m/s", {"a": "1.00", "r": "2.00"})
+expect("sqrt(2) rounds to 1.41", row is not None and row["a"] == "1.41", (row, why))
+row, why = one({"a": {"yksikko": "m", "sn": 3}, "b": {"yksikko": "m", "sn": 3}}, "sqrt(a-b)*sqrt(a)", "m", {"a": "1.00", "b": "5.00"})
+expect("a negative radicand drops the instance, no build fault", row is None and why == "juuri-negatiivisesta", (row, why))
+expect("a radicand with an odd power of a unit is refused", raises(lambda: R.evaluate(R.parse_expr("sqrt(a)"), {"a": U.dim("m")}, lambda s: R.Dim([0] * 6))) is not None)
+expect("sqrt is a function only before a parenthesis; its names are found", R.names_of(R.parse_expr("sqrt(a*r)+sqrt")) == {"a", "r", "sqrt"})
 row, why = one({"h": {"yksikko": "%", "sn": 3}, "o": {"yksikko": "J", "sn": 3}}, "h * o", "J", {"h": "72.0", "o": "500"})
 expect("72.0 % of 500 J is 360 J", row is not None and row["a"] == "360", (row, why))
 
