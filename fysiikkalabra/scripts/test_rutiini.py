@@ -270,7 +270,7 @@ try:
     # 101.1a: the layout of a long calculation
     h = S.step_parts("**Kaava.** $P=\\dfrac{\\Delta E}{\\Delta t}\\ \\Rightarrow\\ \\Delta t=\\dfrac{\\Delta E}{P}$")[1]["h"]
     rows = re.findall(r'<span class="eq-r">\$(.*?)\$</span>', h)
-    expect("101.1a: the row after \u21d2 keeps its result: 'P = ...' / '\u21d2 \u0394t = ...'", len(rows) == 2 and rows[1].startswith("\\Rightarrow") and "\\Delta t=" in rows[1].replace("= ", "="), rows)
+    expect("101.1a: the row after \u21d2 keeps its result: 'P = ...' / '\u21d2 \u0394t = ...'", len(rows) == 2 and "Rightarrow" not in rows[0] and rows[1].startswith("\\Rightarrow \\Delta t=\\dfrac"), rows)
     parts = S.step_parts("Tarkistus: $589\\,\\text{kJ}:427\\,\\text{s}\\approx1{,}38\\,\\text{kW}$, joten sopii.")
     expect("101.1a: the mark after a calculation goes into its last row, not under the box", parts[-1] == " joten sopii." and "\\text{kW}\\text{,}$" in parts[1]["h"], parts)
 
