@@ -19,6 +19,5 @@ worst = max(abs(p - a["exp-3-slope"] * h - a["exp-3-intercept"]) for h, p in zip
 a["exp-3-dslope"] = worst / sxx ** 0.5                                             # 0,15 kPa/m
 a["exp-3-drho"] = a["exp-3-dslope"] * 1000 / g                                     # 15 kg/m³
 a["exp-3-dp0"] = worst * (1 / 5 + mh ** 2 / sxx) ** 0.5                            # 2,0 kPa
-a["exp-3-mistake-mg"] = a["exp-3-slope"] * g                                       # 119
 
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

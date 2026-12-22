@@ -225,8 +225,8 @@
       "stage": "tutki",
       "type": "experiment",
       "optional": true,
-      "title": "Lisätutkimus: nesteen tiheys sovituksesta",
-      "intro": "Nesteen tiheys ei ole tiedossa, kun mittaat vain painetta. Aseta alkutila: neste on Kuolleenmeren vettä ja mittari on $4\\,\\text{m}$:n syvyydessä. Kirjaa paine syvyyksillä $4\\,\\text{m}$, $8\\,\\text{m}$, $12\\,\\text{m}$, $16\\,\\text{m}$ ja $20\\,\\text{m}$. Lataa sitten tiedosto ja avaa se Graphical Analysis Prossa. Aineisto on simulaation tuottamaa, ja tietokone on lisännyt paineisiin mittausvirheen. Sovita pisteisiin suora valinnoilla **Käyrän sovitus** ja **Lineaarinen**.",
+      "title": "Lisätutkimus: saatko tiheyden mittausdatasta?",
+      "intro": "Neste on Kuolleenmeren vettä, ja simulaatio näyttää sen tiheyden. Tutki, saatko saman arvon pelkistä painemittauksista. Aseta alkutila: mittari on $4\\,\\text{m}$:n syvyydessä. Kirjaa paine syvyyksillä $4\\,\\text{m}$, $8\\,\\text{m}$, $12\\,\\text{m}$, $16\\,\\text{m}$ ja $20\\,\\text{m}$. Lataa sitten tiedosto ja avaa se Graphical Analysis Prossa. Aineisto on simulaation tuottamaa, ja tietokone on lisännyt paineisiin mittausvirheen. Sovita pisteisiin suora valinnoilla **Käyrän sovitus** ja **Lineaarinen**.",
       "initial": {
         "h": 4,
         "rho": 1240
@@ -268,26 +268,19 @@
         ]
       },
       "question": {
-        "type": "numeric",
-        "prompt": "Mikä on nesteen tiheys sovitetun suoran kulmakertoimesta laskettuna? Vastaa yksikössä $\\text{kg/m}^3$.",
-        "answer": 1240,
-        "unit": "kg/m³",
-        "tolerance": 0.04,
-        "mistakes": [
-          {
-            "value": 12.2,
-            "feedback": "Tämä on kulmakerroin yksikössä $\\text{kPa/m}$, ei tiheys. Kulmakerroin on $\\rho g$: muuta se pascaleiksi metriä kohti ja jaa $g$:llä."
-          },
-          {
-            "value": 119,
-            "feedback": "Kerroit kulmakertoimen $g$:llä. Kulmakerroin on jo $\\rho g$, joten tiheys saadaan jakamalla: $\\rho = m/g$, kun $m$ on yksikössä $\\text{Pa/m}$."
-          }
-        ],
+        "type": "explain",
+        "prompt": "Laske nesteen tiheys sovitetun suoran kulmakertoimesta ja arvioi sen virhe. Vertaa tulosta simulaation arvoon $1240\\,\\text{kg/m}^3$ ja selitä ero. Sopiiko suoran vakiotermi ilmanpaineeseen $101\\,\\text{kPa}$?",
         "hints": [
           "Kulmakerroin kertoo, kuinka monta kilopascalia paine kasvaa metriä kohti: $\\Delta p / \\Delta h = \\rho g$.",
           "Muuta kilopascalit pascaleiksi ennen jakamista: $1\\,\\text{kPa} = 1000\\,\\text{Pa}$."
         ],
-        "solution": "**Annettu:** syvyydet $h = 4$–$20\\,\\text{m}$, ladatun tiedoston paineet $151{,}7$; $196{,}8$; $246{,}6$; $296{,}2$ ja $345{,}3\\,\\text{kPa}$, $g = 9{,}81\\,\\text{m/s}^2$. Aineisto on simuloitu mittausvirheineen.\n\n**Kysytty:** nesteen tiheys $\\rho$\n\n**Periaate:** Nesteessä $p = p_0 + \\rho g h$, joten $(h, p)$-kuvaaja on suora, jonka kulmakerroin on $m = \\rho g$ ja vakiotermi $p_0$.\n\n**Kaava:**\n\n$$\\rho = \\frac{m}{g}$$\n\n**Muunnokset:** Sovitus antaa $m = 12{,}165\\,\\text{kPa/m} = 12\\,165\\,\\text{Pa/m} = 12\\,165\\,\\text{N/m}^3$.\n\n**Sijoitus:** $\\rho = \\dfrac{12\\,165\\,\\text{N/m}^3}{9{,}81\\,\\text{m/s}^2} = 1240{,}06\\,\\tfrac{\\text{kg}}{\\text{m}^3}$\n\n**Vastaus:** $1{,}24\\cdot 10^{3}\\,\\text{kg/m}^3$, kolme merkitsevää numeroa, koska paineet on annettu $0{,}1\\,\\text{kPa}$:n tarkkuudella ja hajonta on noin $1\\,\\text{kPa}$.\n\n**Järkevyys:** Kuolleenmeren vesi on tiheämpää kuin vesi ($1000\\,\\text{kg/m}^3$), joten tulos on oikeaa suuruusluokkaa. Sovituksen vakiotermi $101{,}3\\,\\text{kPa}$ on lähellä ilmanpainetta $101\\,\\text{kPa}$."
+        "model": "Ohjeen viidellä syvyydellä sovitus antaa kulmakertoimen $m = 12{,}165\\,\\text{kPa/m}$ ja vakiotermin $101{,}3\\,\\text{kPa}$. Koska $p = p_0 + \\rho g h$, kulmakerroin on $m = \\rho g$.\n\nTiheys on $\\rho = \\dfrac{m}{g}$. Muunnetaan $m = 12\\,165\\,\\text{N/m}^3$, jolloin $\\rho = \\dfrac{12\\,165\\,\\text{N/m}^3}{9{,}81\\,\\text{m/s}^2}$ eli noin $1240\\,\\text{kg/m}^3$.\n\nSuurin poikkeama sovitussuorasta on $1{,}86\\,\\text{kPa}$, ja syvyyksien poikkeamien neliöiden summan neliöjuuri on $12{,}65\\,\\text{m}$. Kulmakertoimen virhe on noin $0{,}15\\,\\text{kPa/m}$ ja tiheyden virhe noin $15\\,\\text{kg/m}^3$.\n\nTulos $(1{,}24 \\pm 0{,}02)\\cdot 10^{3}\\,\\text{kg/m}^3$ sopii simulaation arvoon. Pisteet eivät ole täsmälleen suoralla, koska paineissa on mittausvirhe. Siksi sovitettu arvo voi poiketa simulaation arvosta. Tällä mittaussarjalla ero on paljon virherajaa pienempi, mutta toisilla syvyyksillä se voi olla suurempi.\n\nVakiotermin virhe on noin $2\\,\\text{kPa}$, joten $101 \\pm 2\\,\\text{kPa}$ sopii ilmanpaineeseen.",
+        "criteria": [
+          "Laskin tiheyden sovituksen kulmakertoimesta ja muunsin yksiköt.",
+          "Arvioin virheen pisteiden poikkeamista.",
+          "Vertasin tiheyttä simulaation arvoon virherajan avulla ja selitin eron.",
+          "Vertasin vakiotermiä ilmanpaineeseen."
+        ]
       }
     },
     {
@@ -305,24 +298,6 @@
         "Selitin, miksi kokonaispaine ei kaksinkertaistunut.",
         "Tulkitsin kulmakertoimen ja leikkauskohdan.",
         "Erotin mallin laskemat arvot mittauksista."
-      ]
-    },
-    {
-      "id": "johtopaatos-3",
-      "stage": "tutki",
-      "type": "explain",
-      "optional": true,
-      "title": "Johtopäätös: kuinka tarkka tiheys on?",
-      "after": [
-        "exp-3"
-      ],
-      "prompt": "Anna kulmakertoimelle ja tiheydelle virhearvio ja sano, sopiiko tulos liukusäätimen lukemaan $1240\\,\\text{kg/m}^3$ sekä vakiotermi tunnettuun ilmanpaineeseen $101\\,\\text{kPa}$. Perustele.",
-      "model": "Poikkeamat sovitussuorasta ovat $+1{,}70$; $-1{,}86$; $-0{,}72$; $+0{,}22$ ja $+0{,}66\\,\\text{kPa}$, suurin $1{,}86\\,\\text{kPa}$. Syvyyksien keskiarvosta ($12\\,\\text{m}$) poikkeamien neliösumma on $160\\,\\text{m}^2$ ja sen neliöjuuri $12{,}65\\,\\text{m}$. Kulmakertoimen virhearvio on $\\Delta m \\approx \\dfrac{1{,}86\\,\\text{kPa}}{12{,}65\\,\\text{m}}$ eli noin $0{,}15\\,\\text{kPa/m}$, joten $\\Delta\\rho \\approx \\dfrac{150\\,\\text{Pa/m}}{9{,}81\\,\\text{m/s}^2} = 15\\,\\text{kg/m}^3$. Tulos on $\\rho = (1{,}24 \\pm 0{,}02)\\cdot 10^{3}\\,\\text{kg/m}^3$, ja liukusäätimen $1240\\,\\text{kg/m}^3$ on tällä välillä. Vakiotermin virhearvio on $\\Delta p_0 \\approx 1{,}86\\,\\text{kPa}\\cdot\\sqrt{\\tfrac{1}{5} + \\tfrac{12^2}{160}}$ eli noin $2{,}0\\,\\text{kPa}$, joten $p_0 = 101 \\pm 2\\,\\text{kPa}$ sopii ilmanpaineeseen $101\\,\\text{kPa}$. Aineisto tukee mallia $p = p_0 + \\rho g h$.",
-      "criteria": [
-        "Arvioin kulmakertoimen virheen pisteiden poikkeamista.",
-        "Muunsin virhearvion tiheyden virheeksi.",
-        "Vertasin tiheyttä liukusäätimen lukemaan virherajan avulla.",
-        "Vertasin vakiotermiä ilmanpaineeseen."
       ]
     },
     {
