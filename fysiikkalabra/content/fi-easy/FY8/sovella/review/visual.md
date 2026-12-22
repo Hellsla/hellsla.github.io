@@ -1,16 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: 6da4ab8119e65683
+VERDICT: FAIL
+CONTENT-HASH: 8628690bd6026634
 
 ## Blocking
-(none)
+- [Major] solutions.md fy8-s5 a, Vastaus (390 px) — the answer box shows only "2,0" and the text continues "Miljardia vuotta sitten…" — the age appears to be the answer (asked: 3,7 %) and the sentence is broken; the builder boxes a formula that opens Vastaus — start with words: "Uraanista oli $2{,}0$ miljardia vuotta sitten noin $3{,}7\,\%$ uraani-235:tä."
 
 ## Polish
-- [Minor] Sovella fy8-s3 'Yleisiä virheitä' (r = 5,0 and 6,0 cm, d ≈ 2,3 cm): for science: the rounded table values (5,0; 3,61) and (6,0; 4,10) give a zero crossing near d ≈ 2,4 cm, so check that 2,3 cm follows from the unrounded data. (fi-easy: same bullet, line 350).
+- [Minor] "Hyväksytään myös" — cut tick names are hard to read in plain language: open bracket "(2,22 ….", two-sentence fragments, a lone "…." on its own line — quote one whole short sentence per tick, in quotation marks, without "….".
+- [Minor] s1, second bullet (hc = 1240) — no part letter — begin "a- ja d-kohdassa".
+- [Minor] "Hyväksytään myös" sits far below the ticks, after the model answer — point to it in the rubric lead.
+- [Minor] 390 px, "enintään 15 p" — "p" wraps alone — non-breaking space.
+- [Minor] fy8-s2 a, Vastaus — "Ja yksi hajoaminen…" after the boxed reaction — write "Yksi hajoaminen…".
+
+Ticks themselves look good: clear boxes and rows.
 
 ## Checked
-- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
-- Read the edited rows in context in the source: fy8-s3 'Yleisiä virheitä' bullet (b), fi-easy: numbers and units correct, reads clearly.
-- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
+- Own Playwright captures of preview/fi-easy (screenshot.py has no --lang for Sovella): 390 px sheet 1, "Hyväksytään myös" list 2, rubric 2 at 1280, fig 1–3, the s5 answer box.
+- All five lists read from the built page.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 3 · Finnish 4 · accessibility 4

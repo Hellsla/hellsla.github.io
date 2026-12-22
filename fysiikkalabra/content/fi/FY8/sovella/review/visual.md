@@ -1,16 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: cc94f8cb8852a727
+VERDICT: FAIL
+CONTENT-HASH: 1e8a038de4a67f68
 
 ## Blocking
-(none)
+- [Major] solutions.md fy8-s5 a, Vastaus (capture page-390-52) — the answer box shows only "2,0" and the text continues "Miljardia vuotta sitten…" — the age appears to be the answer (asked: 3,7 %) and the sentence is broken; the builder boxes a formula that opens Vastaus — start with words: "Uraanista oli $2{,}0$ miljardia vuotta sitten noin $3{,}7\,\%$ uraani-235:tä."
 
 ## Polish
-- [Minor] Sovella fy8-s3 'Yleisiä virheitä' (r = 5,0 and 6,0 cm, d ≈ 2,3 cm): for science: the rounded table values (5,0; 3,61) and (6,0; 4,10) give a zero crossing near d ≈ 2,4 cm, so check that 2,3 cm follows from the unrounded data.
+- [Minor] "Hyväksytään myös" — tick names are cut mid-phrase, s1 a leaves an open bracket "(2,22 …." and others end "…." — quote a short whole name or break before the bracket, drop the final period after "…".
+- [Minor] s1, second bullet (hc = 1240) — no part letter, though the same tick text is in several parts — begin "a- ja d-kohdassa".
+- [Minor] "Hyväksytään myös" sits after the whole model answer, far below the ticks — add to the rubric lead a pointer to it.
+- [Minor] 390 px, "Pisteytä oma vastauksesi · enintään 15 p" — "p" wraps alone — non-breaking space.
+- [Minor] fy8-s2 a, Vastaus — boxed reaction, then a paragraph starting "Ja yksi hajoaminen…" — reword "Yksi hajoaminen…" as its own sentence.
+
+Ticks themselves look good: large boxes, clear rows, points visible, readable at 390 and 1280 px.
 
 ## Checked
-- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
-- Read the edited rows in context in the source: fy8-s3 'Yleisiä virheitä' bullet (b, neighbouring points): numbers, units and decimal comma read correctly, the bracket is one clear sentence.
-- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
+- contact-1–5, 11, 12; page-390-3, -5, -11, -52; fig-1–3-390.
+- Rubrics, "Hyväksytään myös" (text of all five from the built page), Vastaus boxes.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 3 · Finnish 4 · accessibility 4

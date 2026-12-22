@@ -1,16 +1,20 @@
-VERDICT: PASS
-CONTENT-HASH: 216bb159e1ef640d
+VERDICT: FAIL
+CONTENT-HASH: b5be6e4b8e56caf5
 
 ## Blocking
-(none)
+- [Major] solutions.md fy8-s5 a, Answer (390 px) — the answer box shows only "2.0" and the text continues "Billion years ago…" — the age appears to be the answer (asked: 3.7 %) and the sentence is broken; the builder boxes a formula that opens the Answer — start with words: "About $3.7\,\%$ of the uranium was uranium-235 $2.0$ billion years ago."
 
 ## Polish
-- [Minor] Sovella fy8-s3 'Yleisiä virheitä' (r = 5,0 and 6,0 cm, d ≈ 2,3 cm): for science: the rounded table values (5,0; 3,61) and (6,0; 4,10) give a zero crossing near d ≈ 2,4 cm, so check that 2,3 cm follows from the unrounded data. (English: same values, decimal point correct).
+- [Minor] "Also accepted" — tick names are cut mid-phrase ("of ….", "with their ….", "unit in the …."), and italics alone mark them ("ticks I wrote … and I wrote") — put each name in quotes, cut at a whole phrase, no period after "…".
+- [Minor] s1, second bullet (hc = 1240) — no part letter though the tick text recurs — begin "In parts a and d".
+- [Minor] "Also accepted" sits after the whole model answer, far below the ticks — point to it in the rubric lead.
+- [Minor] fy8-s2 a, Answer — boxed reaction, then "And one decay releases…" — write "One decay releases…".
+
+Ticks themselves look good: clear boxes and rows, readable at 390 px.
 
 ## Checked
-- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
-- Read the edited rows in context in the source: fy8-s3 common-errors bullet (b): numbers and units correct, bracket reads clearly.
-- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
+- Own Playwright captures of preview/en (screenshot.py has no --lang for Sovella): 390 px sheets 1 and 3, "Also accepted" list 2, rubric 3, fig 1–3, the s5 Answer box.
+- All five "Also accepted" lists read from the built page.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 3 · Finnish 4 · accessibility 4
