@@ -20,13 +20,13 @@ Sanat: S = sanastotaulukko, F = lausealoitukset (taulukko tai tehtävän kehys).
 | 9 | ✓ (15) | ✓ | – | ✓ | – | ✓ | P/U: tuloskappale ääneen parille |
 | 10 | ✓ | ✓ | ✓ (Book Club) | ✓ | ✓ | – | T |
 | 11 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ei |
-| 12 | ✓ | ✓ | ~ (kumppanipuhelu) | ✓ | ~ | – | T, mukana "We changed our design because …" |
+| 12 | ✓ | ✓ | ~ (kumppanipuhelu) | ✓ | ~ | – | T, mukana "In version 2 we changed … because …" |
 | 13 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ei |
 | 14 | ✓ | ✓ | ~ | ✓ | – | – | ei muutettu (#1733), ks. ehdotukset |
 | 15 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ei |
 | 16 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ei |
 
-Briefin esimerkkilauseet: "Our measurements suggest that" (L9 "Our results suggest that"), "Could you explain how you measured" (L8 "How did you measure …?"), "We would need more evidence before" (L3 "To be sure, we need …", L9 "Further testing is needed because"), "Our data do not support the original prediction" (L2 "This supports (or does not support) my prediction") ovat jo sisältönä. Puuttuivat: erotuksen syy (L8) ja "We changed our design because" (L12).
+Briefin esimerkkilauseet: "Our measurements suggest that" (L9 "Our results suggest that"), "Could you explain how you measured" (L8 "How did you measure …?"), "We would need more evidence before" (L3 "To be sure, we need …", L9 "Further testing is needed because"), "Our data do not support the original prediction" (L2 "This supports (or does not support) my prediction") ovat jo sisältönä. Puuttuivat: eron syy (L8) ja muutoksen perustelu "We changed our design because" (L12, kehystaulukon sanoin "In version 2 we changed … because …").
 
 ## Tekstin pituus ja virkkeet
 
@@ -39,3 +39,7 @@ Kaikki tunnit: virkkeen keskipituus 11–12 sanaa (yli 30 sanan virkkeitä 3–1
 - **Mission Projects -sivu (#1727):** pieni sanaluettelo projektien 19 osion otsikoille ja yksi kysymisen kehys ("Could you explain what … means?").
 - **Mission Log (#1741):** yksi rivi kielitavoitteen itsearvioon ("Which English sentence frame did you use today?").
 - **Summit (98.16 / L16):** kuuntelijakorttiin "one word I did not understand" (kysyminen selvennystä); demo-osaan "Could you say that again, please?" -kehys L4:stä.
+
+## Katselmoinnit (2026-12-22, vain muutos)
+
+science-reviewer PASS, pedagogy-reviewer PASS (9/9), visual-editorial-reviewer PASS. Tehty niiden valinnaisista: L9 "measured value", L12 lause kehystaulukon sanoin. Ei tehty: L8:n taulukon johdantorivi (toinen muutos samaan tuntiin) ja puhelimen rivinvaihto ".”" (sama vanhassa rivissä).
