@@ -1,6 +1,6 @@
 # 86.10: FY8:n numerotehtävien virhevihjeet, ehdotus (vaihe 1, 2026-12-22)
 
-**125 vihjettä 85 tehtävään, fi / en / fi-easy.** Ehdotus opettajalle. Sisältöä, sivuja tai jaettuja tiedostoja ei ole muutettu. Malli: PR #1750 (FY4, B 575).
+**126 vihjettä 85 tehtävään, fi / en / fi-easy.** Ehdotus opettajalle. Sisältöä, sivuja tai jaettuja tiedostoja ei ole muutettu. Malli: PR #1750 (FY4, B 575).
 
 Vihje näkyy, kun opiskelija kirjoittaa vastaukseksi taulukon väärän arvon (tehtävän toleranssilla). Toteutus vaiheessa 2: tehtävän `mistakes`-kenttä (`value`, `feedback`) kolmella kielellä.
 
@@ -101,7 +101,7 @@ Tuntematonta metallia valaistaan ultraviolettisäteilyllä, jonka aallonpituus o
 | Vastasi | Virhe | fi | en | fi-easy |
 |---|---|---|---|---|
 | 4,133 | W = hf | Tämä on fotonin energia. Elektroneilla on lisäksi liike-energiaa: mitä se kertoo irrotustyöstä? | This is the photon energy. The electrons also have kinetic energy: what does that tell you about the work function? | Tämä on fotonin energia. Elektronit myös liikkuvat. Mitä se kertoo irrotustyöstä? |
-| 5,983 | `hf + E_k` | Laskit liike-energian mukaan. Kirjoita valosähköinen yhtälö ja ratkaise siitä irrotustyö. | You added the kinetic energy. Write the photoelectric equation and solve it for the work function. | Lisäsit liike-energian. Kirjoita valosähköinen yhtälö ja ratkaise siitä irrotustyö. |
+| 5,983 | `hf + E_k` | Lisäsit liike-energian fotonin energiaan. Kirjoita valosähköinen yhtälö ja ratkaise siitä irrotustyö. | You added the kinetic energy. Write the photoelectric equation and solve it for the work function. | Lisäsit liike-energian. Kirjoita valosähköinen yhtälö ja ratkaise siitä irrotustyö. |
 
 ### fy8-1-L2-08
 
@@ -549,6 +549,7 @@ Jodi-131:n puoliintumisaika on $8{,}02\,\text{d}$. Mikä on sen hajoamisvakio yk
 | Vastasi | Virhe | fi | en | fi-easy |
 |---|---|---|---|---|
 | 86430 | vrk muuntamatta | Vastauksen yksikkö on 1/s. Missä yksikössä puoliintumisajan pitää silloin olla? | The answer is in 1/s. Which unit must the half-life then have? | Vastaus on yksikössä 1/s. Missä yksikössä puoliintumisajan pitää olla? |
+| 0,08643 | vakio yksikössä 1/d sellaisenaan | Vastauksen yksikkö on 1/s. Missä yksikössä puoliintumisajan pitää silloin olla? | The answer is in 1/s. Which unit must the half-life then have? | Vastaus on yksikössä 1/s. Missä yksikössä puoliintumisajan pitää olla? |
 
 ### fy8-9-L2-02
 
@@ -569,7 +570,7 @@ PET-kuvauksessa käytettävää fluori-18-valmistetta, jonka aktiivisuus on $2{,
 
 | Vastasi | Virhe | fi | en | fi-easy |
 |---|---|---|---|---|
-| 1969 | t tunteina, T½ minuutteina | Matka-ajan ja puoliintumisajan pitää olla samassa yksikössä. | The travel time and the half-life must be in the same unit. | Matkan ajan ja puoliintumisajan pitää olla samassa yksikössä. |
+| 1969 | t tunteina, T½ minuutteina | Matka-ajan ja puoliintumisajan pitää olla samassa yksikössä. | The travel time and the half-life must be in the same unit. | Matka-ajan ja puoliintumisajan pitää olla samassa yksikössä. |
 | 838,3 | 2 h 30 min = 2,30 h | Tarkista, miten muunsit matka-ajan: tunnissa on 60 minuuttia, ei sata. | Check how you converted the travel time: an hour has 60 minutes, not a hundred. | Tarkista ajan muunnos. Tunnissa on 60 minuuttia, ei sata. |
 
 ### fy8-9-L2-06
@@ -713,7 +714,7 @@ Opiskelija mittaa gammalähteen säteilyä GM-mittarilla $45\,\text{s}$:n ajan j
 | Vastasi | Virhe | fi | en | fi-easy |
 |---|---|---|---|---|
 | 1620 | tausta vähentämättä | Lukemassa on mukana myös tausta. Mitä sille pitää tehdä? | The reading includes the background. What should you do with it? | Lukemassa on myös tausta. Mitä sille pitää tehdä? |
-| 1125 | aika muuntamatta | Mittaus kesti alle minuutin. Muunna pulssit ensin samalle aikavälille kuin tausta. | The measurement lasted less than a minute. Put the counts on the same time span as the background first. | Mittaus kesti alle minuutin. Muuta pulssit ensin samaan aikaan kuin tausta. |
+| 1125 | aika muuntamatta | Mittaus kesti alle minuutin. Muunna pulssit ensin samalle aikavälille kuin tausta. | The measurement lasted less than a minute. Put the counts on the same time span as the background first. | Mittaus kesti alle minuutin. Tausta on annettu minuuttia kohti. Laske ensin, montako pulssia tulee minuutissa. |
 
 ### fy8-12-L2-01
 
@@ -808,7 +809,7 @@ Gammasäteilylähteen annosnopeus on $1{,}0\,\text{m}$:n etäisyydellä ilman su
 
 | Vastasi | Virhe | fi | en | fi-easy |
 |---|---|---|---|---|
-| 10 | vain tapa A | Tämä on yhden tavan annos. Kysytään tapojen eroa. | This is the dose for one method. The question asks for the difference between the two. | Tämä on yhden tavan annos. Kysytään tapojen eroa. |
+| 10 | vain tapa A tai annosnopeuksien erotus | Tarkista kaksi asiaa: kysytään annosta eikä annosnopeutta, ja kysytään kahden tavan eroa. Kauanko työ kestää? | Check two things: the question asks for a dose, not a dose rate, and for the difference between the two methods. How long does the job take? | Kysytään annosta, ei annosnopeutta. Kysytään myös tapojen eroa. Kauanko työ kestää? |
 
 ### fy8-13-L3-02
 
@@ -893,7 +894,7 @@ Tieteiskirjallisuudessa avaruusalukset kulkevat antiaineella. Kuinka paljon ener
 
 | Vastasi | Virhe | fi | en | fi-easy |
 |---|---|---|---|---|
-| 8,988 · 10¹³ | vain antiaineen massa | Annihilaatiossa häviää kaksi ainemäärää. Kuinka paljon massaa muuttuu energiaksi yhteensä? | Two amounts of matter disappear in the annihilation. How much mass turns into energy in total? | Antiaine ja aine häviävät molemmat. Paljonko massaa muuttuu yhteensä? |
+| 0,8988 | vain antiaineen massa | Annihilaatiossa häviää sekä antiaine että aine. Kuinka paljon massaa muuttuu energiaksi yhteensä? | Both the antimatter and the matter disappear in the annihilation. How much mass turns into energy in total? | Antiaine ja aine häviävät molemmat. Paljonko massaa muuttuu yhteensä? |
 
 ### fy8-15-L3-04
 
