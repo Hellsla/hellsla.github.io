@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: fad1f90a236f36d5
+CONTENT-HASH: 75e2971a50c0b7bf
 
 ## Blocking
 None.
 
 ## Polish
-- The line follows a task about neutrons; the change of topic is acceptable for a closing reflection. No change needed.
+- The D-T model answer now carries two distances and a collision energy. A student is not expected to write these; 'would have to turn back, but some tunnel through' would be enough.
 
 ## Checked
-- Diff against origin/main. Reflection line in check-explain. Answerable after the Sun and reactor comparison (temperature, fuel, magnetic confinement). The prompt renders as its own paragraph.
-- Delta review since f811d9ee: "your notes" became "your notebook" in the reflection line of one Tarkista prompt. The word is natural in context and matches the task; no new finding. No captures needed.
+- Delta review: diff f811d9ee..HEAD only. Model answers of the process description and the Sun/reactor comparison, word-match feedback, tunnelling history sentence, 'keeps its energy' in the theory, teacher note and source note. The model answer now shows tunnelling starting far outside the range of the strong force, which repairs the picture of nuclei first getting close.
+- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.

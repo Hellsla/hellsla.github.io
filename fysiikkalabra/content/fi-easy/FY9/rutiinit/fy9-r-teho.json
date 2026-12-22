@@ -13,7 +13,7 @@
     "**Annettu ja kysytty.** Annettu: $\\Delta E={{E}}\\,\\text{J}$, $\\Delta t={{t}}\\,\\text{s}$. Kysytty: teho $P$ yksikössä $\\text{W}$.",
     "**Periaate.** Teho kertoo, kuinka paljon energiaa siirtyy tai muuttuu aikayksikössä: teho on energian muutos jaettuna ajalla.",
     "**Kaava.** $P=\\dfrac{\\Delta E}{\\Delta t}$",
-    "**Muunnokset.** Ei tarvita: energia on joulina ja aika sekunteina.",
+    "**Muunnokset.** Ei tarvita: energia on jouleina ja aika sekunteina.",
     "**Laskeminen.** $P=\\dfrac{ {{E}}\\,\\text{J} }{ {{t}}\\,\\text{s} }$",
     "**Vastaus.** $P={{a}}\\,\\text{W}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tarkistus: $P\\,\\Delta t={{a}}\\,\\text{W}\\cdot{{t}}\\,\\text{s}\\approx{{E}}\\,\\text{J}$."
