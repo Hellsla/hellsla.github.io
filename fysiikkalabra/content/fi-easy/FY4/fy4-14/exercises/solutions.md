@@ -84,20 +84,20 @@ a 0
 **Järkevyys:** Eteenpäin vievä voima on yhtä suuri kuin vastusvoimat yhteensä. Se ei ole suurempi, koska nopeus ei kasva. Kymmenien newtonien voima sopii tavalliseen pyöräilyyn tasaisella tiellä. Suurin osa siitä kuluu ilmanvastukseen.
 
 ## fy4-14-L2-01
-**Annettu:** $m = 5{,}10\,\text{g}$, sulkapallo putoaa rajanopeudella; $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** ilmanvastus $F_\text{v}$ yksikössä $\text{N}$
-**Periaate:** Rajanopeudella nopeus ei muutu, joten Newtonin toisen lain mukaan kokonaisvoima on nolla. Ilmanvastus on yhtä suuri kuin paino, ja se osoittaa ylös.
-**Voimakuvio:** Sulkapallo on suorakulmio, ja positiivinen suunta on alas. Paino $\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\overline{F}_\text{v}$ lähtee alhaalta ylös alapintaan asti. Nuolet ovat yhtä pitkät.
+**Annettu:** $m = 5{,}10\,\text{g}$, ilmanvastus $F_\text{v} = 0{,}600\,mg$; $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** pallon kiihtyvyys $a$ yksikössä $\text{m/s}^2$
+**Periaate:** Pallon nopeus muuttuu vielä, koska ilmanvastus on painoa pienempi. Newtonin toisen lain mukaan $\Sigma F = ma$.
+**Voimakuvio:** Sulkapallo on suorakulmio, ja positiivinen suunta on alas. Paino $\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\overline{F}_\text{v}$ lähtee alhaalta ylös alapintaan asti, ja se on painoa lyhyempi. Kiihtyvyys osoittaa alas.
 ```voimakuvio
 G 0,05003
-F_v 0,05003 ylös työntö @ala
-a 0
+F_v 0,03002 ylös työntö @ala
+a alas
 ```
-**Kaava:** $\Sigma F = ma$ ja $a = 0$, joten $\Sigma F = G - F_\text{v} = mg - F_\text{v} = 0$ ja $F_\text{v} = mg$
-**Muunnokset:** $5{,}10\,\text{g} = 5{,}10 : 1000\,\text{kg} = 5{,}10\cdot 10^{-3}\,\text{kg}$
-**Sijoitus:** $F_\text{v} = 5{,}10\cdot 10^{-3}\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 0{,}050031\,\text{N}$
-**Vastaus:** $0{,}0500\,\text{N}$ eli $50{,}0\,\text{mN}$ ylöspäin. Vastauksessa on kolme merkitsevää numeroa, koska massa $5{,}10\,\text{g}$ on annettu kolmella numerolla.
-**Järkevyys:** Viiden gramman paino on noin $0{,}05\,\text{N}$, joten tulos on oikeaa suuruusluokkaa. Jos grammoja ei muuntaisi kilogrammoiksi, tulos olisi tuhatkertainen, noin $50\,\text{N}$. Se vastaa viiden kilogramman painoa ja on aivan liikaa sulkapallolle.
+**Kaava:** $G - F_\text{v} = ma$, eli $mg - 0{,}600\,mg = ma$. Massa supistuu: $a = 0{,}400\,g$
+**Muunnokset:** Massa supistuu pois, joten grammoja ei tarvitse muuntaa.
+**Sijoitus:** $a = 0{,}400\cdot 9{,}81\,\text{m/s}^2 = 3{,}924\,\text{m/s}^2$
+**Vastaus:** $3{,}92\,\text{m/s}^2$ alaspäin. Vastauksessa on kolme merkitsevää numeroa, kuten prosenttiluvussa $60{,}0\,\%$.
+**Järkevyys:** Kiihtyvyys on pienempi kuin $g$, koska ilmanvastus kumoaa osan painosta. Ilmanvastus voi kasvaa painon suuruiseksi. Silloin kiihtyvyys on nolla, ja pallo putoaa rajanopeudella.
 
 ## fy4-14-L2-02
 **Annettu:** $m = 70{,}0\,\text{kg}$, kiihtyvyys $a = 6{,}00\,\text{m/s}^2$ alaspäin; $g = 9{,}81\,\text{m/s}^2$

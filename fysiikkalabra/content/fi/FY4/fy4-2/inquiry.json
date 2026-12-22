@@ -277,7 +277,7 @@
       "min": 2,
       "question": {
         "type": "numeric",
-        "prompt": "Hetkellä $t = 3{,}0\\,\\text{s}$ tangentin vasen pää on likimain pisteessä $(1{,}8\\,\\text{s};\\, 1{,}8\\,\\text{m})$ ja oikea pää pisteessä $(4{,}2\\,\\text{s};\\, 16{,}2\\,\\text{m})$. Piirrä kuvaajasta lukemillasi pisteillä tangentin kulmakerroin ja vastaa, mikä on kärryn hetkellinen nopeus tällä hetkellä. Vastaa yksikössä m/s.",
+        "prompt": "Hetkellä $t = 3{,}0\\,\\text{s}$ tangentin vasen pää on likimain pisteessä $(1{,}8\\,\\text{s};\\, 1{,}8\\,\\text{m})$ ja oikea pää pisteessä $(4{,}2\\,\\text{s};\\, 16{,}2\\,\\text{m})$. Laske kuvaajasta lukemillasi pisteillä tangentin kulmakerroin ja vastaa, mikä on kärryn hetkellinen nopeus tällä hetkellä. Vastaa yksikössä m/s.",
         "answer": 6.0,
         "unit": "m/s",
         "tolerance": 0.05,

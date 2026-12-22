@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 67f7eab926fc36fe
+CONTENT-HASH: 28b23e11d138a8c3
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the shorter reason for two significant figures (difference of readings) is easier than the old contradictory one; 0,74 N matches the rest of the solution.
+- batch delta review: "ja" joins the two reasons of the exit-ticket answer without the false contrast.

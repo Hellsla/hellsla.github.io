@@ -286,17 +286,17 @@ v ylös
 On a horizontal floor the weight and the normal force cancel each other, so the weight does not oppose the motion; the acceleration is reduced by the mass. The calculation can be checked line by line: the expression for the net force, its value, the weight and the acceleration.
 **Model answer:** Line 1: $\Sigma F = F - F_\mu$ is correct, because friction points against the pushing force.
 
-Line 2: $45\,\text{N} - 9.0\,\text{N} = 36\,\text{N}$ is correct.
+Line 2 is wrong: the friction has been added, although by line 1 it is subtracted. The correct calculation is $\Sigma F = 45\,\text{N} - 9.0\,\text{N} = 36\,\text{N}$.
 
 Line 3: $G = 18\,\text{kg} \cdot 9.81\,\text{m/s}^2$, that is $G = 176.58\,\text{N} \approx 177\,\text{N}$, is calculated correctly, although the weight is not needed.
 
-Line 4 is wrong, because the net force is divided by the weight instead of the mass. The correct calculation:
+Line 4: the net force is rightly divided by the mass, but the wrong sum of line 2 has been substituted. The correct calculation:
 
 $a = \dfrac{\Sigma F}{m}$
 
 $a = \dfrac{36\,\text{N}}{18\,\text{kg}}$, that is $a = 2.0\,\text{m/s}^2$
 
-The acceleration is $2.0\,\text{m/s}^2$ in the direction of the pushing force, two significant figures like the forces and the mass. Check with units: $\text{N} : \text{kg} = \text{kg}\cdot\text{m/s}^2 : \text{kg}$, that is $\text{m/s}^2$, but the division $\text{N} : \text{N}$ on line 4 does not give the unit of acceleration at all. The correct answer is line 4.
+The acceleration is $2.0\,\text{m/s}^2$ in the direction of the pushing force, two significant figures like the forces and the mass. Check with units: $\text{N} : \text{kg} = \text{kg}\cdot\text{m/s}^2 : \text{kg}$, that is $\text{m/s}^2$. The correct answer is line 2.
 
 ## fy4-4-L1-09
 **Given:** mass $m = 15\,000\,\text{kg}$, acceleration $a = 0.50\,\text{m/s}^2$ upward; from the table (MAFY table, Solar System, Moon) free-fall acceleration $g = 1.622\,\text{m/s}^2$

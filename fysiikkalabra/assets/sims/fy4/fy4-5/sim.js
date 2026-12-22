@@ -30,7 +30,7 @@ new p5((p) => {
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
     btn = p.createButton(__('kaynnista')).parent(controls);
-    btn.elt.addEventListener('click', () => { running = !running; });
+    btn.elt.addEventListener('click', () => { if (!running && v >= 12) v = 0; running = !running; });
     const bR = p.createButton(__('alusta')).parent(controls); bR.elt.addEventListener('click', restart);
     const lt = p.createElement('label').parent(controls); p.createSpan(__('tapa')).parent(lt); selTapa = p.createSelect().parent(lt);
     selTapa.option(__('veto'), 'veto'); selTapa.option(__('tyonto'), 'tyonto');
@@ -56,7 +56,7 @@ new p5((p) => {
 
   p.draw = () => {   // the speed select scales simulated time, so it changes only the pace
     const f = forces();
-    if (running) { const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value()); v = Math.min(v + f.a * dt, 12); scroll = (scroll + v * dt * 40) % 60; }
+    if (running) { const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value()); v += f.a * dt; if (v >= 12) { v = 12; running = false; } scroll = (scroll + v * dt * 40) % 60; }
     lF.html(__('voima', { F: tx(f.F, 0) })); lA.html(__('kulma', { a: tx(f.al * 180 / Math.PI, 0) }));
     const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     readout.html(__('lukemat', { G: tx(f.G, 0), N: tx(f.N, 0), Fx: tx(f.Fx, 0), Fy: tx(Math.abs(f.Fy), 0), sx: tx(f.sumFx, 0), a: tx(f.a, 2), v: tx(v, 1) }));

@@ -181,7 +181,9 @@ new p5((p) => {
     const ty = fh + 4;
     lab(__('tilannekuva'), 10, ty, 'l', fh, INKC);
     if (t > 0 && !held && !done) {                                         // the velocity beside the cube, never a force
-      const vv = v * 100 * TK.px * 0.6; if (Math.abs(vv) > 6) vArrow(cx + Lp / 2 + 26 * U, tp + Lp / 2, vv, '$\\overline{v}$', fh);
+      const vv = v / 4.5 * 0.45 * (TK.bot - TK.rim);                          // length is proportional to v (4,5 m/s is more than any run reaches)
+      const y0 = Math.min(Math.max(tp + Lp / 2, TK.rim - vv), TK.bot - 6 * U - vv);   // the arrow is moved, not shortened, to stay inside the tank
+      if (Math.abs(vv) > 4) vArrow(cx + Lp / 2 + 26 * U, y0, vv, '$\\overline{v}$', fh);
     }
   }
   // the cube: lit from the upper left; wood with its grain, ice with a glint, aluminium and steel with a bright upper edge

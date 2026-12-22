@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 67f7eab926fc36fe
+CONTENT-HASH: 28b23e11d138a8c3
 
 ## Blocking
 
 ## Polish
+- lesson.md:215 — the same sentence still reads "eri kappaleisiin mutta kuuluvat eri vuorovaikutuksiin" — change to "ja kuuluvat", as in the exit ticket.
 
 ## Checked
-- batch delta review: recomputed: $a = 2{,}4525\,\text{m/s}^2$, $T = 3{,}68\,\text{N}$, $\Sigma F = 0{,}736\,\text{N}$; the difference of two readings given to $0{,}01\,\text{N}$ has two significant figures, so $0{,}74\,\text{N}$ and its reason are right. The old self-contradiction is gone; answer 0,736 and tolerance agree.
+- batch delta review: T₁ and T₂ act on different bodies and belong to different interactions, so they are no third-law pair; the partner of T₁ (the cart's pull on the string) and the conditions for T₁ = T₂ are right.

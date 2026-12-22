@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: bcd32a9f921e2ec6
+CONTENT-HASH: e9dcb6c39678ba2f
 
 ## Blocking
 
 ## Polish
-- inquiry.json, solution, Answer: "two significant figures, because the result is a difference" gives only part of the reason: a difference has two figures here because the readings are given to 0.01 N. A difference does not always lose a figure.
 
 ## Checked
-- batch delta review: recomputed: a = 2.45 m/s², T = 3.68 N, 3.68 − 2.94 = 0.74 N, m1·a = 0.736 N. Two figures is correct; diagram, formula and answer agree.
+- batch delta review: "and belong to different interactions" is right: both facts rule out an action-reaction pair. The named reaction (cart on string) and the reason for equal magnitudes (light string, light frictionless pulley) are correct.

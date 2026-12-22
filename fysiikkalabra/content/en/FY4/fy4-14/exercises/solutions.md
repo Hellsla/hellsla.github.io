@@ -92,20 +92,20 @@ a 0
 **Reasonableness:** The force forward is equal to the resistive forces together, not greater, because the speed does not grow. A force of a few tens of newtons fits ordinary cycling on a level road; most of it goes to air resistance.
 
 ## fy4-14-L2-01
-**Given:** $m = 5.10\,\text{g}$, the shuttlecock falls at terminal velocity; $g = 9.81\,\text{m/s}^2$
-**Find:** the air resistance $F_\text{v}$ in $\text{N}$
-**Principle:** At terminal velocity the speed does not change, so by Newton's second law the net force is zero: the air resistance is equal to the weight and points up.
-**Free-body diagram:** The shuttlecock as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, equally long.
+**Given:** $m = 5.10\,\text{g}$, air resistance $F_\text{v} = 0.600\,mg$; $g = 9.81\,\text{m/s}^2$
+**Find:** the acceleration $a$ of the shuttlecock in $\text{m/s}^2$
+**Principle:** The speed of the shuttlecock is still changing, because the air resistance is smaller than the weight. By Newton's second law $\Sigma F = ma$.
+**Free-body diagram:** The shuttlecock as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down, the air resistance $\overline{F}_\text{v}$ from the bottom surface up, shorter than the weight, and the acceleration down.
 ```voimakuvio
 G 0,05003
-F_v 0,05003 ylös työntö @ala
-a 0
+F_v 0,03002 ylös työntö @ala
+a alas
 ```
-**Formula:** $\Sigma F = ma$ and $a = 0$, so $\Sigma F = G - F_\text{v} = mg - F_\text{v} = 0$ and $F_\text{v} = mg$
-**Conversions:** $5.10\,\text{g} = 5.10 : 1000\,\text{kg} = 5.10\cdot 10^{-3}\,\text{kg}$
-**Substitution:** $F_\text{v} = 5.10\cdot 10^{-3}\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 0.050031\,\text{N}$
-**Answer:** $0.0500\,\text{N}$ or $50.0\,\text{mN}$ upward, three significant figures like the mass $5.10\,\text{g}$.
-**Reasonableness:** The weight of five grams is about $0.05\,\text{N}$, so the result is of the right order of magnitude. If the grams were not converted, the result would be a thousand times greater, about $50\,\text{N}$, which is the weight of five kilograms and far too much for a shuttlecock.
+**Formula:** $G - F_\text{v} = ma$, that is $mg - 0.600\,mg = ma$. The mass cancels: $a = 0.400\,g$
+**Conversions:** The mass cancels, so the grams need not be converted.
+**Substitution:** $a = 0.400\cdot 9.81\,\text{m/s}^2 = 3.924\,\text{m/s}^2$
+**Answer:** $3.92\,\text{m/s}^2$ downward, three significant figures like the percentage $60.0\,\%$.
+**Reasonableness:** The acceleration is smaller than $g$, because the air resistance cancels part of the weight. When the air resistance grows to be as large as the weight, the acceleration is zero and the shuttlecock falls at terminal velocity.
 
 ## fy4-14-L2-02
 **Given:** $m = 70.0\,\text{kg}$, acceleration $a = 6.00\,\text{m/s}^2$ downward; $g = 9.81\,\text{m/s}^2$

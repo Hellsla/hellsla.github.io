@@ -1,6 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 0724f539204cba86
+CONTENT-HASH: a39eaeb506bddb4a
+
 ## Blocking
+
 ## Polish
+
 ## Checked
-- batch delta review: 'Kun laskuvarjo aukeaa' now separates belly-down (about 5x) from head-first (about 9x) opening; postures match those the inquiry model names, the 5x agrees with the prediction feedback; paragraphs/reflow and teacher-approved figures need no judgement.
+- batch delta review: "vain noin yhdeksäsosa" agrees with the lesson's terminal speed of about 48 m/s against 5,5 m/s; the Järkevyys check reads well.

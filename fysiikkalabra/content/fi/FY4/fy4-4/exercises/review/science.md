@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 559ee81fb7194da8
-SCOPE: delta added-exercise from 4412137b13cd28c7 base 7c23a78e2fbb
+CONTENT-HASH: 931f99376c588dca
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-4/exercises/exercises.json (L2-10, reason $F = mg$ feedback) — "noin $26$ kertaa": $3{,}92\cdot10^{6} : 1{,}48\cdot10^{5} = 26{,}5$. "noin $27$" or "yli $25$" would be more exact. Taste only.
+- exercises.json L2-10, reason $F = mg$ feedback — "noin $26$ kertaa": the ratio is $26{,}5$; "noin $27$" would be more exact (carried over).
 
 ## Checked
-- Only L2-10 was added (exercises.json, solutions.md, answers.py lines).
-- Recomputed: $400\,\text{t} = 4{,}0\cdot10^{5}\,\text{kg}$, $v = 22{,}2\,\text{m/s}$, $a = 0{,}370\,\text{m/s}^2$ and $F = ma = 1{,}48\cdot10^{5}\,\text{N}$ → $10^{5}\,\text{N}$. R1 holds (mantissa $1{,}48$). R2 holds: $t = 50\ldots70\,\text{s}$ gives $1{,}27\ldots1{,}78\cdot10^{5}\,\text{N}$.
-- Wrong options: $400\,\text{kg}$ → $148\,\text{N}$ ($10^{2}$); $4\cdot10^{4}\,\text{kg}$ → $1{,}48\cdot10^{4}\,\text{N}$ ($10^{4}$); km/h not converted → $5{,}33\cdot10^{5}\,\text{N}$ ($10^{6}$). Each sits in the decade of its option and away from the 3 boundary, and each feedback's numbers and the factor $3{,}6$ are right.
-- Reasons: exactly one is correct. $mv = 8{,}9\cdot10^{6}\,\text{kg·m/s}$ is right and is correctly said not to be a force. $mg = 3{,}9\cdot10^{6}\,\text{N}$ is vertical and cancelled by the rails' normal force: right.
-- The solution calls the net force "veto miinus vierintä- ja ilmanvastus", which is consistent with $\Sigma F = ma$. "$\approx 15$ tonnin paino" is right ($1{,}48\cdot10^{5}/9{,}81 = 15{,}1\,\text{t}$). The mental estimate $1{,}6\cdot10^{5}\,\text{N}$ is consistent.
-- The task states its conditions (constant horizontal acceleration, from rest). Level 2 with reasons follows the type 5 rules.
-- Hash 559ee81fb7194da8 at start and end.
+- Delta only: L2-08 now has its error on row 2 (friction added) instead of row 4; answers.py changes a comment only.
+- Recomputed: student's rows $45 + 9{,}0 = 54\,\text{N}$ and $54/18 = 3{,}0\,\text{m/s}^2$; correct $45 - 9{,}0 = 36\,\text{N}$ and $36/18 = 2{,}0\,\text{m/s}^2$; $G = 18 \cdot 9{,}81 = 176{,}6\,\text{N}$.
+- Exactly one row is wrong: row 1 has the right sign, row 3 is correct though unneeded, row 4 divides by the mass and only carries row 2's value. The marked choice, `answer`, all five feedbacks and the solution agree.
+- No remains of the old error (division by the weight) in the task, feedback or solution; Periaate still fits.
+- "Kitka vastustaa liikettä" is right here: the cart moves forward on a floor at rest.
+- Hash 931f99376c588dca at start and end.

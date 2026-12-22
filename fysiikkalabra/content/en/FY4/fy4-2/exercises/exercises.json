@@ -93,7 +93,7 @@
     {
       "id": "fy4-2-L1-08",
       "level": 1,
-      "text": "A student solves a problem: a stone is dropped from rest into a well and it reaches the bottom in $2.0\\,\\text{s}$. How deep is the well?\n\nThe student's solution: the velocity at $2.0\\,\\text{s}$ is $$\\begin{aligned} &v = g\\,t \\\\ &= 9.81\\,\\text{m/s}^2 \\cdot 2.0\\,\\text{s} \\\\ &\\approx 19.6\\,\\text{m/s} \\end{aligned}$$\n\nThe depth is $s = v\\,t = 19.6\\,\\text{m/s} \\cdot 2.0\\,\\text{s} \\approx 39\\,\\text{m}$.\n\nWhat is wrong in the student's solution?",
+      "text": "A student solves a problem: a stone is dropped from rest into a well and it reaches the bottom in $2.0\\,\\text{s}$. Air resistance is small. How deep is the well?\n\nThe student's solution: the velocity at $2.0\\,\\text{s}$ is $$\\begin{aligned} &v = g\\,t \\\\ &= 9.81\\,\\text{m/s}^2 \\cdot 2.0\\,\\text{s} \\\\ &\\approx 19.6\\,\\text{m/s} \\end{aligned}$$\n\nThe depth is $s = v\\,t = 19.6\\,\\text{m/s} \\cdot 2.0\\,\\text{s} \\approx 39\\,\\text{m}$.\n\nWhat is wrong in the student's solution?",
       "kind": [
         "error"
       ],
@@ -154,7 +154,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{m}$",
-          "feedback": "Correct: the average speed in uniform acceleration is $\\tfrac{1}{2}(0 + 70\\,\\text{m/s}) = 35\\,\\text{m/s}$, so $s = 35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$, hundreds of metres, almost a kilometre.",
+          "feedback": "Correct: the average speed in uniform acceleration is $\\tfrac{1}{2}(0 + 70\\,\\text{m/s}) = 35\\,\\text{m/s}$, so $s = 35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$, that is $8.8\\cdot10^{2}\\,\\text{m}$. The coefficient $8.8$ is greater than $3$, so the order of magnitude is $10^{3}\\,\\text{m}$.",
           "correct": true
         },
         {
@@ -384,7 +384,7 @@
     {
       "id": "fy4-2-L3-04",
       "level": 3,
-      "text": "The acceleration of a car was investigated on a straight road. The car started from rest, and the speed was read from the speedometer every two seconds. The data is an example data set.\n\na) Calculate the car's acceleration in each two-second interval. Decide and justify whether the acceleration is constant.\n\nb) Calculate the distance the car travels during the first $8.0\\,\\text{s}$ by reading it from the area under the $(t,v)$ graph. Assume that the velocity changes uniformly in each two-second interval. Give the distance in the answer box in metres and estimate whether the result is slightly too small or slightly too large.",
+      "text": "The acceleration of a car was investigated on a straight road. The car started from rest, and the speed was read from the speedometer every two seconds. The data is an example data set.\n\na) Calculate the car's acceleration in each two-second interval. Decide and justify whether the acceleration is constant.\n\nb) Plot the $(t,v)$ graph from the values in the table and calculate the distance the car travels during the first $8.0\\,\\text{s}$ as the area under the graph. Assume that the velocity changes uniformly in each two-second interval. Give the distance in the answer box in metres and estimate whether the result is slightly too small or slightly too large.",
       "kind": [
         "data",
         "reasoning",

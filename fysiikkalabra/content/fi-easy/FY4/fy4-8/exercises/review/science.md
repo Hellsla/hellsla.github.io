@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 60287261852432c8
-SCOPE: delta added-exercise from 3b35764bb6843951 base 59cea5741c08
+CONTENT-HASH: 473b5957be6f6950
+
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-8/exercises/exercises.json (fy4-8-L1-10, correct-choice feedback) — "energiaperiaatteen mukaan $mgh = \tfrac12 mv^2$" while the solution says "mekaaninen energia säilyy" (the lesson's mekaanisen energian säilymislaki, the case $W = 0$) — "mekaanisen energian säilymislain mukaan".
+- content/fi-easy/FY4/fy4-8/exercises/exercises.json (fy4-8-L1-10, correct-choice feedback; still open, not part of this change) — "energiaperiaatteen mukaan" while the solution says "mekaaninen energia säilyy" — "mekaanisen energian säilymislain mukaan".
 
 ## Checked
-- Hash 60287261852432c8 at the start and the end. Only fy4-8-L1-10 is judged (delta).
-- Physics: a free fall from rest with air resistance ignored, so mechanical energy is conserved, $v = \sqrt{2gh}$. This is the lesson's formula and in FY4 scope.
-- Recomputed: $v = \sqrt{2 \cdot 9{,}81 \cdot 5{,}0} = 9{,}90\,\text{m/s}$, so the order of magnitude is $10^1$. For $h = 4{,}5\ldots5{,}5\,\text{m}$, $v = 9{,}40\ldots10{,}39\,\text{m/s}$, the same order of magnitude. $10\,\text{m/s} = 36\,\text{km/h}$.
-- Exactly one option is correct. Distractors: $\sqrt{h} = 2{,}24$ gives $10^0$, and $v^2 : 2g = 0{,}255\,\text{m}$; $gh = 49$ gives $10^2$ ($\approx 177\,\text{km/h}$); $g \cdot 500 = 4905$ gives $10^4$. Each feedback names the real error.
-- The task defines the order of magnitude ("lähin kymmenpotenssi"), and that agrees with the factor-above-3 rule in the feedback and in answers.py `decade`.
-- answers.py asserts run clean. The task is multiple choice, so it has no numeric key.
-- Solution complete: asked, principle, assumptions, symbolic formula, mental estimate, closer calculation with units, answer and a range check.
-- Translation matches fi: the same numbers, powers of ten and wrong-option reasoning.
-- Captures opened: none.
+- Hash the same at the start and the end. Delta only: two lines of the pendulum task (L2-05) and the reasonableness check of the stopping-distance task.
+- Slope recomputed: 5,86 : 0,30 = 19,533 m/s², so 19,53 is right; half of it is 9,767 → 9,77 m/s². The old 19,5 would have given 9,75.
+- Answer 9,8 m/s², 0,44 % below 9,81: "alle prosentin" holds. The single measurement gives 9,68 m/s² as written.
+- Stopping distance recomputed: 7716 J : 29 430 N = 0,262 m; 37,5 times the weight; 368 m/s²; four times the force at 100 km/h (12 000 kg) gives the same distance.
+- Seat-belt sentence: comparing 0,26 m with the give of a belt alone is reasonable in magnitude. It says the same as the English version.

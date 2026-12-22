@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d5ef14da4fbce8f0
+CONTENT-HASH: 94fd2bbe2f521c1f
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: d5ef14da4fbce8f0
 (none)
 
 ## Checked
-- batch delta review: the summary now states the conservation condition by which forces do work (weight or spring force); clear, and no other "pushed or pulled" wording is left.
+- batch delta review: "no force other than the weight and a spring force does work" states the conservation condition more exactly and clearly, consistent with the conservative-force bullet above it.

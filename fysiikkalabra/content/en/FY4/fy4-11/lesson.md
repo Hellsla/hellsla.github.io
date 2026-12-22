@@ -220,11 +220,11 @@ s_\text{stop} = v_0\,t_\text{r} + \frac{v_0^2}{2a}
 where $s_\text{stop}$ is the stopping distance ($\text{m}$). The model assumes that the road is horizontal, the deceleration is constant during braking and air resistance is neglected. The speed is substituted in $\text{m/s}$.
 
 ### Deceleration from friction
-On a horizontal road the car does not accelerate vertically, so the normal force equals the weight, $N = mg$. When braking as hard as the grip allows, the friction is $F_\mu = \mu N$, where $\mu$ is the coefficient of friction between the tyres and the road. By Newton's second law $\mu mg = ma$, and the mass cancels:
+On a horizontal road the car does not accelerate vertically, so the normal force equals the weight, $N = mg$. When braking as hard as the grip allows, the friction is the maximum static friction $F_{\mu 0} = \mu_0 N$, where $\mu_0$ is the coefficient of static friction between the tyres and the road. By Newton's second law $\mu_0 mg = ma$, and the mass cancels:
 ```latex
-a = \mu g
+a = \mu_0 g
 ```
-where $\mu$ is the coefficient of friction (no unit) and $g = 9.81\,\text{m/s}^2$. The $9.0\,\text{m/s}^2$ of dry asphalt corresponds to a coefficient of friction of $0.92$. In this model the braking distance does not depend on the mass of the car. The braking distance of a heavy lorry is still often longer, because its brakes and tyres cannot always use all of the grip.
+where $\mu_0$ is the coefficient of static friction (no unit) and $g = 9.81\,\text{m/s}^2$. The $9.0\,\text{m/s}^2$ of dry asphalt corresponds to a coefficient of static friction of $0.92$. In this model the braking distance does not depend on the mass of the car. The braking distance of a heavy lorry is still often longer, because its brakes and tyres cannot always use all of the grip.
 
 ### Average force in a collision
 When the passenger's speed changes by $\Delta v$ in a collision in time $\Delta t$, the impulse–momentum principle $\overline{F}_\text{avg}\,\Delta t = \Delta\overline{p}$ gives the magnitude of the average force acting on them:
@@ -341,6 +341,6 @@ Many people think that double the speed means double the stopping distance. The 
 ## Summary
 - The stopping distance is the reaction distance $s_\text{r} = v_0\,t_\text{r}$ plus the braking distance $s_\text{b} = \tfrac{v_0^2}{2a}$, when the deceleration is constant.
 - The reaction distance is proportional to the speed and the braking distance to the square of the speed: double the speed gives four times the braking distance.
-- In braking, the friction between the tyres and the road slows the car. On a horizontal road $a = \mu g$, so a slippery road multiplies the braking distance.
+- In braking, the friction between the tyres and the road slows the car. On a horizontal road $a = \mu_0 g$, so a slippery road multiplies the braking distance.
 - When the passenger stops from the same initial velocity to the same final velocity, their change in momentum is the same with and without a belt. The seat belt and the airbag lengthen the collision time, so the average force $F_\text{avg} = \tfrac{m\,\Delta v}{\Delta t}$ is smaller.
 - The airbag spreads the force over a large area and works together with the seat belt, not instead of it.

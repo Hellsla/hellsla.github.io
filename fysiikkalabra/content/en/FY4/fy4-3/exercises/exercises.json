@@ -6,8 +6,7 @@
       "text": "A ceiling lamp hangs at rest from a vertical cord. The weight of the lamp is $18\\,\\text{N}$. How large is the tension of the cord on the lamp?",
       "answer": 18,
       "unit": "N",
-      "tolerance": 0.02
-    },
+      "tolerance": 0.02, "reason_prompt": "Which law justifies the answer?", "reasons": [{"text": "Newton's first law: the lamp is at rest, so the tension and the weight cancel each other; both act on the lamp.", "feedback": "Correct. Forces that cancel act on the same object.", "correct": true}, {"text": "Newton's third law: the cord's force on the lamp is the reaction force to the weight.", "feedback": "The reaction force to the weight is the lamp's force on the Earth, not the force of the cord."}, {"text": "Newton's second law: force is mass times acceleration.", "feedback": "Mass and acceleration are not needed. The lamp is at rest, so the sum of the forces on it is zero."}]},
     {
       "id": "fy4-3-L1-02",
       "level": 1,
@@ -22,8 +21,7 @@
       "text": "A skater stands on the ice and pushes the boards of the rink with their hands with a force of $90\\,\\text{N}$. With what force do the boards push the skater?",
       "answer": 90,
       "unit": "N",
-      "tolerance": 0.02
-    },
+      "tolerance": 0.02, "reason_prompt": "Which law justifies the answer?", "reasons": [{"text": "Newton's third law: the skater's force on the boards and the boards' force on the skater belong to the same interaction.", "feedback": "Correct. The forces are equal in magnitude even if the skater starts to glide.", "correct": true}, {"text": "Newton's first law: the skater is at rest, so the forces on the skater cancel each other.", "feedback": "These two forces act on different objects, the boards and the skater, so they cannot cancel each other."}, {"text": "Newton's second law: force is mass times acceleration.", "feedback": "Mass and acceleration are not needed. The reaction force is always equal in magnitude to the force."}]},
     {
       "id": "fy4-3-L1-04",
       "level": 1,

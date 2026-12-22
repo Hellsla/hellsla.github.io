@@ -93,7 +93,7 @@
     {
       "id": "fy4-2-L1-08",
       "level": 1,
-      "text": "Oppilas ratkaisee tehtävän: kivi pudotetaan levosta kaivoon ja se putoaa pohjaan $2{,}0\\,\\text{s}$:ssa. Kuinka syvä kaivo on?\n\nOppilaan ratkaisu: nopeus hetkellä $2{,}0\\,\\text{s}$ on $$\\begin{aligned} &v = g\\,t \\\\ &= 9{,}81\\,\\text{m/s}^2 \\cdot 2{,}0\\,\\text{s} \\\\ &\\approx 19{,}6\\,\\text{m/s} \\end{aligned}$$\n\nSyvyys on $s = v\\,t = 19{,}6\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} \\approx 39\\,\\text{m}$.\n\nMikä oppilaan ratkaisussa on virheellistä?",
+      "text": "Oppilas ratkaisee tehtävän: kivi pudotetaan levosta kaivoon ja se putoaa pohjaan $2{,}0\\,\\text{s}$:ssa. Ilmanvastus on pieni. Kuinka syvä kaivo on?\n\nOppilaan ratkaisu: nopeus hetkellä $2{,}0\\,\\text{s}$ on $$\\begin{aligned} &v = g\\,t \\\\ &= 9{,}81\\,\\text{m/s}^2 \\cdot 2{,}0\\,\\text{s} \\\\ &\\approx 19{,}6\\,\\text{m/s} \\end{aligned}$$\n\nSyvyys on $s = v\\,t = 19{,}6\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} \\approx 39\\,\\text{m}$.\n\nMikä oppilaan ratkaisussa on virheellistä?",
       "kind": [
         "error"
       ],
@@ -154,7 +154,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{m}$",
-          "feedback": "Oikein: tasaisesti kiihtyvän liikkeen keskinopeus on $\\tfrac{1}{2}(0 + 70\\,\\text{m/s}) = 35\\,\\text{m/s}$, joten $s = 35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$, eli satoja metrejä, lähes kilometri.",
+          "feedback": "Oikein: tasaisesti kiihtyvän liikkeen keskinopeus on $\\tfrac{1}{2}(0 + 70\\,\\text{m/s}) = 35\\,\\text{m/s}$, joten $s = 35\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx 875\\,\\text{m}$, eli $8{,}8\\cdot10^{2}\\,\\text{m}$. Kerroin $8{,}8$ on yli $3$, joten suuruusluokka on $10^{3}\\,\\text{m}$.",
           "correct": true
         },
         {
@@ -384,7 +384,7 @@
     {
       "id": "fy4-2-L3-04",
       "level": 3,
-      "text": "Auton kiihdytystä tutkittiin suoralla tiellä. Auto lähti levosta, ja nopeus luettiin mittarista kahden sekunnin välein. Aineisto on esimerkkiaineisto.\n\na) Laske auton kiihtyvyys jokaisella kahden sekunnin aikavälillä. Päättele ja perustele, onko kiihtyvyys vakio.\n\nb) Laske auton ensimmäisten $8{,}0\\,\\text{s}$:n aikana kulkema matka lukemalla se $(t,v)$-kuvaajan alta. Oleta, että nopeus muuttuu tasaisesti jokaisella kahden sekunnin välillä. Anna matka vastauslaatikkoon metreinä ja arvioi, onko tulos hieman liian pieni vai liian suuri.",
+      "text": "Auton kiihdytystä tutkittiin suoralla tiellä. Auto lähti levosta, ja nopeus luettiin mittarista kahden sekunnin välein. Aineisto on esimerkkiaineisto.\n\na) Laske auton kiihtyvyys jokaisella kahden sekunnin aikavälillä. Päättele ja perustele, onko kiihtyvyys vakio.\n\nb) Piirrä taulukon arvoista $(t,v)$-kuvaaja ja laske auton ensimmäisten $8{,}0\\,\\text{s}$:n aikana kulkema matka kuvaajan alle jäävänä pinta-alana. Oleta, että nopeus muuttuu tasaisesti jokaisella kahden sekunnin välillä. Anna matka vastauslaatikkoon metreinä ja arvioi, onko tulos hieman liian pieni vai liian suuri.",
       "kind": [
         "data",
         "reasoning",

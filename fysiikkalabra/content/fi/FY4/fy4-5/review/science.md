@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b2aa45f8769ad080
+CONTENT-HASH: b6de4470a0b79bc6
 
 ## Blocking
 
 ## Polish
+- inquiry.json, `simulaatio` `model` — the run now stops by itself at 12 m/s while the readout still shows a > 0; the box does not say so — add "Simulaatio pysähtyy, kun nopeus on 12 m/s."
+- Figures `opt-glide-*` and `opt-normal-*` — the option diagrams draw the ground under the rectangle, while the lesson says a voimakuvio holds only the rectangle and the forces — leave the ground out at the figures' next change.
 
 ## Checked
-- Read the whole packet: course goals, scope and the slot, glossary, check results, lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, the guardrails and docs/force-diagrams.md.
-- `git diff origin/main...HEAD -- assets/sims/fy4/fy4-5/sim.js`: only drawing code changed (sky, clouds, hills, spruces, ice reflections, shadow, runners, boards, rope and handle look, a mitten, a white edge on the velocity arrow, the panel edge, the gradient on the rectangle, the force arrows redrawn on the canvas context). `forces()`, `simState`, the adapter, the controls, the readout and the label texts did not change.
-- The new `arrow()` still puts the tip at `at + vec·S` (the head ends at L, which is the scaled length), so the arrows stay to scale and a push still ends at the handle's corner. The head shrinks only when an arrow is shorter than 17 px, and the tip stays where it was.
-- The situation picture stays pictorial. The rope's lighter dashes are brown, in the situation picture and not red, so nobody can take them for components. The velocity is still thin and blue with an open head, beside the sled and never in the force diagram.
-- Model: N = G ∓ F sin α, a = F cos α / m, no friction, F ≤ 150 N < 196 N = G at the smallest mass (F sin α/G ≤ 0,76). The sim's model box and calc box state these conditions.
-- I recomputed every number in one script: worked example a = 2,96 m/s², N = 71,8 N, T_y = 45,9 N, 5,5 m/s² without friction; exp-1 G = 196 N, N(30°) = 146 N, F_y = 50 N, F_x = 87 N, a = 5,0 and 2,5 m/s²; exp-2 N > G; interpret 4,9 N, mistakes 5,9 and 6,9 N, friction 1,7 N; siirto 22,6 N, mistakes 19,6, 16,6 and 3,0 N; check-2 51,2 N, mistakes 39,2, 61,0 and 102 N; check-3 52 N and 148 N. All agree with lesson-answers.py and the texts.
-- The predictions, the Etsi virhe item, the lift item, check-1 and the exit ticket each have exactly one correct option, and the feedback on every distractor is right.
-- Force diagrams against the reviewer checklist: the example figure (components dashed, friction from the rear corner, N shorter than G), the exp-1, interpret and check-2 solution diagrams, and the check-3 model answer (N > G when pushing).
-- Captures fy4-5-sim-1280.png and fy4-5-exp-exp-2-390-1.png (timestamped after the sim commit): the pull and push diagrams match the readout (N 146 N and 196 N, F at the right corner).
-- Hash b2aa45f8769ad080 at the start and at the end.
+- Simulation change: the speed is no longer held at 12 m/s while the clock runs with ΣF_x > 0; the run ends there, and Käynnistä then starts again from rest. This removes a contradiction with ΣF = ma. Driven in the browser with the current code: stops at v = 12,0 m/s, restarts from 0 with a = 4,33 m/s²; N = 146 N, F_x = 87 N, vertical sum 0.
+- Model: N = G ∓ F sin α, a = F cos α/m; F sin α ≤ 148 N < 196 N, so the sled never leaves the ice; assumptions stated.
+- All numbers recomputed from the task texts: worked example 2,96 m/s² and 71,8 N; exp-1 146, 50, 87 N and 5,0/2,5 m/s²; interpret 4,9 N; siirto 22,6 N; check-2 51,2 N; check-3 52 and 148 N; every common mistake too.
+- Predictions, exp-2, Etsi virhe, hissi, check-1: exactly one correct option each, feedback right.
+- Experiments vary only α; the measured keys exist in simState.
+- Force diagrams rendered and checked: suunnat (balloon: N down, F_noste = G + N), esimerkki to scale, virhe and hissi-b, -c, -d with one error each, malli-tyonto; solution diagrams balance.
+- Hash the same at the start and the end of the re-check of the current code.
