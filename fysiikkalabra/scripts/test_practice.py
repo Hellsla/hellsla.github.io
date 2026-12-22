@@ -80,7 +80,7 @@ broken("a rasti criterion writes a number with its unit as LaTeX", one_tick(free
 for p, t in ORIG.items(): p.write_text(t)
 one_tick({"key": "graph_points", "points": 1})()
 code, out = check()
-expect("a shared tick needs no detail for \"oikea\": its part passes, and unflagged tasks only warn", "fy1-s1-a criterion" not in "".join(l for l in out.splitlines(True) if l.startswith("  ")) and "would not pass the tick check" in out, out[-900:])
+expect("a shared tick needs no detail for \"oikea\": its part passes, and unflagged tasks only warn", "fy1-s1-a criterion" not in "".join(l for l in out.splitlines(True) if l.startswith("  ")) and "with a tick-check warning" in out, out[-900:])
 for p, t in ORIG.items(): p.write_text(t)
 
 # a trial English translation: the same tasks with translated texts pass; a changed point or formula fails
@@ -108,7 +108,9 @@ for text in ("Luin arvon kymmenesosan tarkkuudella ja pyöristin sen kymmenesosa
     expect("part words are not judgements: " + text[:40], not practice.rasti_problems(text), practice.rasti_problems(text))
 expect("\"osaan laskea / osaan ratkaisemaan\" style judgements are caught", any("judges" in m for m in practice.rasti_problems("Kirjoitin, että osaan ratkaisemaan tehtävän.")) and any("judges" in m for m in practice.rasti_problems("Kirjoitin, mitä ymmärsin.")))
 expect("thirty words at most", any("words" in m for m in practice.rasti_problems("Kirjoitin " + "sana " * 30)))
-expect("three \"ja\" are several acts", any('"ja"' in m for m in practice.rasti_problems("Luin arvon ja laskin sen ja pyöristin sen ja merkitsin sen.")))
+three = "Luin arvon ja laskin sen ja pyöristin sen ja merkitsin sen."
+expect("three \"ja\" only warn", not practice.rasti_problems(three) and practice.rasti_warning(three), practice.rasti_problems(three))
+expect("four \"ja\" are several acts", any('"ja"' in m for m in practice.rasti_problems(three[:-1] + " ja tarkistin sen.")))
 md = lambda s: f"<p>{s}</p>"
 task = practice.load("FY1")["tasks"][0]
 h = practice.rubric_html(task, md)

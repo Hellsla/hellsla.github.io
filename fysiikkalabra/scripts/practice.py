@@ -60,10 +60,10 @@ EXTRA = ("Yleisiä virheitä", "Hyväksytään myös")
 MAX_CRITERION = 4                       # points: a criterion worth more is several criteria
 # The tick check (work queue 50.2, B 247, B 253; NOTES.md §9): a rasti criterion is one observable act in the first person
 # past, so that another person can look at the answer paper and say whether it is there. Finnish only (the source text).
-RASTI_VERBS = frozenset("""aloitin annoin ehdotin erotin esitin ilmoitin jaoin jatkoin jätin kerroin keräsin kirjoitin kirjasin korjasin
+RASTI_VERBS = frozenset("""aloitin annoin ehdotin erottelin erotin esitin etsin hylkäsin ilmoitin jaoin jatkoin johdin jätin kerroin keräsin kirjoitin kirjasin korjasin
     käsittelin käytin laadin laskin lisäsin luettelin luin mainitsin merkitsin mittasin muodostin muunsin määritin nimesin näytin
-    otin perustin piirsin poistin pyöristin rajasin ratkaisin sijoitin sovitin suunnittelin taulukoin tein tarkastin
-    tarkistin toistin täydensin valitsin vaihdoin vastasin vertasin yhdistin""".split())
+    osoitin otin perustin piirsin poistin pyöristin rajasin ratkaisin sain siirsin sijoitin sovitin suunnittelin taulukoin tein tarkastin
+    tarkistin toistin täydensin vähensin valitsin vaihdoin vastasin vertasin yhdistin""".split())
 # A judgement of the student's understanding is not an act (stems); "oikea/oikein" needs a detail that says what is right
 # ("oikealle/-lla/-lta" is the direction).
 RASTI_JUDGEMENT = re.compile(r"(?<![\w-])(?:ymmärtä|ymmärs|ymmärry|osaami|osasin|tunnist|perustel|selittä|päättel|arvioi|hallits)"
@@ -100,10 +100,16 @@ def rasti_problems(text, detail="", shared=False):
     if m: out.append(f'"{m.group(0)}…" judges understanding: name what is written, drawn or calculated')
     if not shared and RASTI_RIGHT.search(text) and not str(detail).strip(): out.append('"oikea/oikein" without a `detail` that says what is right')
     if len(words) > RASTI_MAX_WORDS: out.append(f"{len(words)} words (at most {RASTI_MAX_WORDS})")
-    if sum(w.lower() == "ja" for w in words) >= 3: out.append('three or more "ja": one act per tick')
+    if sum(w.lower() == "ja" for w in words) >= 4: out.append('four or more "ja": one act per tick')
     q = PLAIN_QTY.search(strip_math_and_svg(text))
     if q: out.append(f'number with its unit in plain text "{q.group(0)}": write it as LaTeX')
     return out
+
+
+def rasti_warning(text):
+    """A tick that may hold several acts: three "ja" (four is an error, rasti_problems). Listed with --warnings."""
+    words = re.sub(r"\$[^$]*\$", "X", text).split()
+    return 'three "ja": check that it is one act' if sum(w.lower() == "ja" for w in words) == 3 else None
 
 
 def source(code):
@@ -239,7 +245,7 @@ def figures(code, lang=i18n.SOURCE, write=True):
 # ------------------------------------------------------------------------------------------------ checks
 def check(code, lang=i18n.SOURCE, seen=None, warns=None):
     """The deterministic checks of one course's tasks in one language, as messages (empty: all good). A rasti task's
-    criteria must pass the tick check; those of the other tasks that would not are only collected into `warns`."""
+    criteria must pass the tick check; the warnings, and what would fail in the other tasks, are collected into `warns`."""
     errs = []; where = f"content/{lang}/{_sub(code)}"
     E = lambda m: errs.append(f"{where}: {m}")
     fw = framework(); tags = set(fw["competencies"]); shared = fw["criteria"]; T = i18n.T(lang)
@@ -314,9 +320,12 @@ def check(code, lang=i18n.SOURCE, seen=None, warns=None):
                 if lang == source(code) == "fi":
                     said = (T(f"criteria.{c['key']}") if T.has(f"criteria.{c['key']}") else "") if c.get("key") in shared else str(c.get("text", ""))
                     found = rasti_problems(said, c.get("detail", ""), shared="key" in c) if said.strip() else []
+                    soft = rasti_warning(said)
                     if task.get("rasti") is True:
                         for msg in found: P(f"criterion {i + 1}: {msg}")
-                    elif found and warns is not None: warns.append(f"{where}: {pid} criterion {i + 1}: " + "; ".join(found))
+                        found = []
+                    if soft: found.append(soft)
+                    if found and warns is not None: warns.append(f"{where}: {pid} criterion {i + 1}: " + "; ".join(found))
             if kind != "choice" and p.get("points") != pts: P(f"points {p.get('points')} differ from the sum of its criteria {pts}")
             if own: continue
             body = sols.get(tid, {}).get("parts", {}).get(p.get("id"))
@@ -747,7 +756,7 @@ if __name__ == "__main__":
                 warns = []
                 e = check(code, lg, seen if lg == source(code) else None, warns); errs += e
                 print(("FAIL " if e else "OK   ") + f"{lg}/{code}: {len(load(code, lg)['tasks'])} tasks, {sum(total(t) for t in load(code, lg)['tasks'])} points")
-                if warns: print(f"WARN {lg}/{code}: {len(warns)} criteria of tasks without rasti would not pass the tick check (--warnings lists them)")
+                if warns: print(f"WARN {lg}/{code}: {len(warns)} criteria with a tick-check warning (--warnings lists them)")
                 if "--warnings" in a:
                     for w in warns: print("  " + w)
         for e in errs: print("  " + e)
