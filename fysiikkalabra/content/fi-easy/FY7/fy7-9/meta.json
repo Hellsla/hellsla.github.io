@@ -47,6 +47,6 @@
     "card:fy7-faradayn-induktiolaki": "Muuttuva magneettivuo saa aikaan silmukkaan jännitteen.",
     "card:fy3-lamposateily": "Kaikki kappaleet lähettävät lämpösäteilyä. Kuumat lähettävät enemmän.",
     "card:fy3-kelvinasteikko": "Kelvinit: celsiusasteet + 273,15.",
-    "math:potenssit": "Jos $T$ tulee kaksinkertaiseksi, $T^4$ tulee 16-kertaiseksi."
+    "math:potenssit": "Potenssin sääntö: $(kx)^n = k^n x^n$."
   }
 }

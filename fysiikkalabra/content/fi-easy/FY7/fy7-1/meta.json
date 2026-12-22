@@ -44,7 +44,7 @@
     }
   ],
   "prior": {
-    "math:vektorit": "Vektorit lasketaan yhteen niin, että suunta otetaan huomioon.",
-    "math:trigonometria-suorakulmainen": "Suorakulmaisessa kolmiossa $\\cos\\alpha$ = viereinen kateetti : hypotenuusa."
+    "math:vektorit": "Vektoreilla on suunta. Kohtisuorat lasketaan yhteen Pythagoraan lauseella.",
+    "math:trigonometria-suorakulmainen": "$\\cos\\alpha$ = viereinen : hypotenuusa. $\\tan\\alpha$ = vastainen : viereinen kateetti."
   }
 }

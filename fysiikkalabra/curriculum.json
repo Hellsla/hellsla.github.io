@@ -1964,11 +1964,11 @@
         "prior": [
           {
             "to": "math:vektorit",
-            "use": "Vektorit lasketaan yhteen suunta huomioon ottaen: summa on yhteinen vaikutus."
+            "use": "Vektorit lasketaan yhteen suuntineen, kohtisuorat vektorit Pythagoraan lauseella."
           },
           {
             "to": "math:trigonometria-suorakulmainen",
-            "use": "Suorakulmaisessa kolmiossa $\\cos\\alpha$ on viereinen kateetti jaettuna hypotenuusalla."
+            "use": "$\\cos\\alpha$ = viereinen : hypotenuusa, $\\tan\\alpha$ = vastainen : viereinen kateetti."
           }
         ],
         "sim": true,
@@ -2040,7 +2040,7 @@
           },
           {
             "to": "card:fy6-sahkovirta",
-            "use": "Sähkövirran $I$ sovittu suunta on jännitelähteen plusnavasta miinusnapaan."
+            "use": "Virran $I$ sovittu suunta on ulkoisessa piirissä plusnavasta miinusnapaan."
           },
           {
             "to": "card:fy1-kulmakerroin",
@@ -2158,7 +2158,7 @@
           },
           {
             "to": "card:fy4-painon-potentiaalienergia",
-            "use": "Painon potentiaalienergia on $mgh$; pudotessa se muuntuu liike-energiaksi."
+            "use": "Jos paino putoaa ilman vastusvoimia, sen energia $mgh$ muuntuu liike-energiaksi."
           },
           {
             "to": "card:fy2-teho",
@@ -2191,6 +2191,10 @@
           {
             "to": "card:fy7-lenzin-laki",
             "use": "Indusoitunut virta vastustaa muutosta, joka sen aiheuttaa."
+          },
+          {
+            "to": "fy7-5",
+            "use": "Kun johdin liikkuu kohtisuoraan kenttää ja itseään vastaan, syntyy jännite $e = vBl$."
           },
           {
             "to": "card:fy5-taajuus",
@@ -2228,7 +2232,7 @@
           },
           {
             "to": "card:fy7-tehollisarvo",
-            "use": "Vaihtovirran $U$ ja $I$ ovat yleensä tehollisarvoja, kuten verkon 230 V."
+            "use": "Vaihtovirran $U$ ja $I$ ovat yleensä tehollisarvoja, kuten verkon $230\\,\\text{V}$."
           },
           {
             "to": "card:fy7-lenzin-laki",
@@ -2236,7 +2240,7 @@
           },
           {
             "to": "card:fy6-sahkoteho",
-            "use": "Sähköteho on $P = UI$; vastuksessa lämmöksi muuttuva teho on $P = RI^2$."
+            "use": "Sähköteho on $P = UI$; vastuksessa sisäenergiaksi muuttuva teho on $P = RI^2$."
           }
         ],
         "sim": true,
@@ -2278,7 +2282,7 @@
           },
           {
             "to": "math:potenssit",
-            "use": "Jos $T$ kaksinkertaistuu, $T^4$ kasvaa $2^4 = 16$-kertaiseksi."
+            "use": "Potenssin laskusääntö: $(kx)^n = k^n x^n$."
           }
         ],
         "sim": true,
@@ -2304,7 +2308,7 @@
         "prior": [
           {
             "to": "card:fy7-valon-nopeus",
-            "use": "Valo on sähkömagneettista aaltoa; tyhjiössä $c = 3{,}00\\cdot10^8$ m/s."
+            "use": "Valo on sähkömagneettista aaltoa; tyhjiössä $c = 3{,}00\\cdot10^8\\,\\text{m/s}$."
           },
           {
             "to": "card:fy5-heijastuminen",
@@ -2348,7 +2352,7 @@
           },
           {
             "to": "card:fy7-sahkomagneettinen-aalto",
-            "use": "Näkyvän valon aallonpituus on noin 400–700 nm, ja $c = f\\lambda$."
+            "use": "Näkyvän valon aallonpituus on noin $400\\text{–}700\\,\\text{nm}$, ja $c = f\\lambda$."
           }
         ],
         "sim": false,
@@ -2406,11 +2410,11 @@
           },
           {
             "to": "card:fy7-sahkomagneettinen-aalto",
-            "use": "Valo on aaltoliikettä; näkyvät aallonpituudet ovat noin 400–700 nm."
+            "use": "Valo on aaltoliikettä; näkyvät aallonpituudet ovat noin $400\\text{–}700\\,\\text{nm}$."
           },
           {
             "to": "math:trigonometria-suorakulmainen",
-            "use": "Suorakulmaisessa kolmiossa $\\tan\\alpha$ on vastainen kateetti jaettuna viereisellä."
+            "use": "$\\sin\\alpha$ = vastainen : hypotenuusa, $\\tan\\alpha$ = vastainen : viereinen kateetti."
           }
         ],
         "sim": true,
@@ -2515,11 +2519,11 @@
           },
           {
             "to": "card:fy5-intensiteettitaso",
-            "use": "Desibeliasteikko on logaritminen: +10 dB tarkoittaa 10-kertaista intensiteettiä."
+            "use": "Desibeliasteikko on logaritminen: $+10\\,\\text{dB}$ tarkoittaa 10-kertaista intensiteettiä."
           },
           {
             "to": "card:fy6-joulen-laki",
-            "use": "Vastuksessa lämmöksi muuttuva teho on $P = RI^2$."
+            "use": "Vastuksessa sisäenergiaksi muuttuva teho on $P = RI^2$."
           }
         ],
         "sim": false,

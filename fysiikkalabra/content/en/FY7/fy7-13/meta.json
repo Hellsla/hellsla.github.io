@@ -23,7 +23,7 @@
   "prior": {
     "card:fy5-vahvistava-interferenssi": "Waves from two in-phase sources reinforce when the path difference is $k\\lambda$.",
     "card:fy5-diffraktio": "After a narrow slit a wave also spreads sideways: this is diffraction.",
-    "card:fy7-sahkomagneettinen-aalto": "Light is a wave; visible wavelengths are about 400–700 nm.",
-    "math:trigonometria-suorakulmainen": "In a right triangle $\\tan\\alpha$ is the opposite side divided by the adjacent side."
+    "card:fy7-sahkomagneettinen-aalto": "Light is a wave; visible wavelengths are about $400\\text{–}700\\,\\text{nm}$.",
+    "math:trigonometria-suorakulmainen": "$\\sin\\alpha$ = opposite / hypotenuse, $\\tan\\alpha$ = opposite / adjacent side."
   }
 }

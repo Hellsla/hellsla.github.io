@@ -22,7 +22,7 @@
   "solutions": "all",
   "image": false,
   "prior": {
-    "math:vektorit": "Vectors are added with their directions taken into account: the sum is the combined effect.",
-    "math:trigonometria-suorakulmainen": "In a right triangle $\\cos\\alpha$ is the adjacent side divided by the hypotenuse."
+    "math:vektorit": "Vectors add with their directions; perpendicular ones by the Pythagorean theorem.",
+    "math:trigonometria-suorakulmainen": "$\\cos\\alpha$ = adjacent / hypotenuse, $\\tan\\alpha$ = opposite / adjacent side."
   }
 }

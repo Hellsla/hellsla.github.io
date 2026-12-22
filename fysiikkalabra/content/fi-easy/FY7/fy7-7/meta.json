@@ -45,6 +45,7 @@
   "prior": {
     "card:fy7-faradayn-induktiolaki": "Jännite syntyy vain, kun vuo $\\Phi$ muuttuu: $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$.",
     "card:fy7-lenzin-laki": "Indusoitunut virta vastustaa muutosta, joka sen aiheuttaa.",
+    "fy7-5": "Johdin liikkuu kohtisuoraan kenttää ja itseään vastaan. Silloin jännite on $e = vBl$.",
     "card:fy5-taajuus": "Taajuus on $f = \\tfrac1T$, missä $T$ on jaksonaika.",
     "card:fy6-sahkoteho": "Sähköteho on $P = UI$."
   }

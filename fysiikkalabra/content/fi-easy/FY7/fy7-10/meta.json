@@ -42,7 +42,7 @@
     }
   ],
   "prior": {
-    "card:fy7-valon-nopeus": "Valo on sähkömagneettista aaltoa. Tyhjiössä $c = 3{,}00\\cdot10^8$ m/s.",
+    "card:fy7-valon-nopeus": "Valo on sähkömagneettista aaltoa. Tyhjiössä $c = 3{,}00\\cdot10^8\\,\\text{m/s}$.",
     "card:fy5-heijastuminen": "Heijastuskulma = tulokulma. Kulma mitataan pinnan normaalista.",
     "card:fy5-aaltoliikkeen-perusyhtalo": "Aallon nopeus on $v = f\\lambda$.",
     "math:trigonometria-suorakulmainen": "Suorakulmaisessa kolmiossa $\\sin\\alpha$ = vastainen kateetti : hypotenuusa."
