@@ -101,7 +101,7 @@
     {
      "text": "No: the plant would still use more than it makes.",
      "correct": true,
-     "feedback": "Right. Turbines would give about $170\\ \\text{MW}$, and only during a pulse. The plant draws at least $110\\ \\text{MW}$ and up to $620\\ \\text{MW}$ in peaks, mostly for cooling water and cryogenics. $Q = 10$ is a gain of the plasma; a power plant needs a much higher gain and a plant that uses little of its own power."
+     "feedback": "Right. Turbines would give about $170\\ \\text{MW}$, and only during a pulse. The plant draws at least $110\\ \\text{MW}$ and up to $620\\ \\text{MW}$ in peaks. $Q = 10$ is a gain of the plasma; a power plant needs a much higher gain and a plant that uses little of its own power."
     }
    ]
   },
