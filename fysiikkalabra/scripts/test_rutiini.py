@@ -271,9 +271,12 @@ try:
     h = S.step_parts("**Kaava.** $P=\\dfrac{\\Delta E}{\\Delta t}\\ \\Rightarrow\\ \\Delta t=\\dfrac{\\Delta E}{P}$")[1]["h"]
     rows = re.findall(r'<span class="eq-r">\$(.*?)\$</span>', h)
     expect("101.1a: the row after \u21d2 keeps its result: 'P = ...' / '\u21d2 \u0394t = ...'", len(rows) == 2 and "Rightarrow" not in rows[0] and rows[1].startswith("\\Rightarrow \\Delta t=\\dfrac"), rows)
-    parts = S.step_parts("Tarkistus: $589\\,\\text{kJ}:427\\,\\text{s}\\approx1{,}38\\,\\text{kW}$, joten sopii.")
+    parts = S.step_parts("Tarkistus: $\\dfrac{589\\,\\text{kJ}}{1}\\cdot 1000\\,\\text{J/kJ}\\cdot 1000\\,\\text{J/kJ}:427\\,\\text{s}\\approx1{,}38\\,\\text{kW}$, joten sopii.")
     expect("101.1a: the mark after a calculation goes into its last row, not under the box", parts[-1] == " joten sopii." and "\\text{kW}\\text{,}$" in parts[1]["h"], parts)
 
+    short = "**Muunnokset.** $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, joten $A=150\\cdot0{,}0001\\,\\text{m}^{2}$."
+    expect("101.1a: a formula that fits a line stays in its sentence", S.step_parts(short) == short, S.step_parts(short))
+    expect("101.1a: a formula that is the whole step still gets its box", isinstance(S.step_parts("**Sijoitus.** $A=150\\cdot0{,}0001\\,\\text{m}^{2}=0{,}0150\\,\\text{m}^{2}$.")[-1], dict))
     # translation check
     errs, notes = [], []
     CI.rutiini_text_diff(fi, fi, "x", errs); expect("identical texts pass the translation check", not errs, errs)

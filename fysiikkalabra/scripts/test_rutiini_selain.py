@@ -96,6 +96,10 @@ try:
         f.parent.mkdir(parents=True); f.write_text(json.dumps(t, ensure_ascii=False), encoding="utf-8")
     expect("the test texts fit the template", all(not rutiini_sivu.problems(TPL, t) for t in TEXTS.values()), [rutiini_sivu.problems(TPL, t) for t in TEXTS.values()])
     broken = json.loads(json.dumps(TEXTS["fi"])); del broken["variantit"]["cm2-m2"]; del broken["virheet"]["kerrottu"]; broken["variantit"]["kmh-ms"]["ratkaisu"].pop(); broken["variantit"]["kmh-ms"]["kysymys"] += " {{x}}"
+    clash = json.loads(json.dumps(TPL)); clash["varianttia"][0]["muuttujat"]["a"] = {}
+    expect("101.1a: a variable named a or sn is refused ({{a}} and {{sn}} are the answer's)", any("may not be named" in x for x in rutiini_sivu.problems(clash, TEXTS["fi"])))
+    dot = json.loads(json.dumps(TEXTS["fi"])); dot["variantit"]["kmh-ms"]["kysymys"] += " $\\text{J/(kg\u00b7K)}$"
+    expect("101.1a: a middle dot inside \\text{} is refused (KaTeX draws it as a red macro)", any("middle dot" in x for x in rutiini_sivu.problems(TPL, dot)))
     found = rutiini_sivu.problems(TPL, broken)
     expect("a text file that lacks a variant, a feedback, a step or names an unknown placeholder is found", len(found) >= 4 and any("cm2-m2" in x for x in found) and any("kerrottu" in x for x in found)
            and any("seven steps" in x for x in found) and any("{{x}}" not in x and "x" in x for x in found), found)
@@ -149,6 +153,7 @@ try:
         expect("fi: the page draws a task with its field, unit, Tarkista and Uusi tehtävä", form(page).count() == 1 and page.locator(".rutiini-uusi").inner_text() == fi["new"] and page.locator("form.check button").inner_text() == lang_json["fi"]["lesson"]["check"]
                and page.locator(".rutiini-kortti h2").inner_text() == "Yksikönmuunnokset", errors)
         expect("the model solution is shut until the first check", page.locator("details.solution").is_hidden())
+        expect("101.1a: a unit written with a middle dot is \\cdot, not a red macro", page.evaluate("() => window.flRutiini.unit('J/(kg\u00b7K)')") == "\\text{J/(kg}\\cdot\\text{K)}")
         gold = page.evaluate("""() => { const F = window.flRutiini; return [F.format('1.39', 'fi'), F.format('1.39', 'en'), F.format('1.39', 'fi-easy'), F.format('0.00250', 'fi'), F.format('25000', 'fi'),
             F.format('1.5e4', 'fi'), F.format('1.50E+4', 'en'), F.format('120', 'fi'), F.step('1.39'), F.step('0.00250'), F.step('250'), F.digits('0,0025'), F.digits('0,00250'), F.digits('1200'), F.digits('12,0'),
             F.digits('1,39e3'), F.unit('m/s'), F.unit('kg*m/s^2'), F.unit('cm^2'), F.unit('%')]; }""")
@@ -221,8 +226,8 @@ try:
                 fs = [...document.querySelectorAll('.rutiini-kortti p, .rutiini-kortti .steps p')].map((e) => parseFloat(getComputedStyle(e).fontSize)), card = document.querySelector('.rutiini-kortti').getBoundingClientRect().width;
                 return { over: d.scrollWidth - d.clientWidth, small, clipped, minfs: Math.min(...fs), card }; }""")
             g = page.evaluate("""() => { const k = [...document.querySelectorAll('.rutiini-kortti .katex')];
-                return { glued: document.querySelectorAll('.rutiini-kortti .math-glue').length, loose: k.map((e) => e.closest('.math-glue') ? e : (e.parentNode.childNodes.length === 1 && !e.parentNode.className ? e.parentNode : e)).filter((e) => (e.nextSibling && e.nextSibling.nodeType === 3 && /^[,.;:!?)\\]]/.test(e.nextSibling.data)) || (e.previousSibling && e.previousSibling.nodeType === 3 && /\\($/.test(e.previousSibling.data))).map((e) => e.textContent), lone: [...document.querySelectorAll('.rutiini-kortti .steps p')].filter((e) => /^[\\s.,;:)]+$/.test(e.textContent)).length }; }""")
-            expect(f"101.1a {w} px: punctuation stays with its formula, none alone in a paragraph", g["glued"] > 0 and not g["loose"] and g["lone"] == 0, g)
+                return { glued: document.querySelectorAll('.rutiini-kortti .math-glue').length, loose: k.map((e) => e.closest('.math-glue') ? e : (e.parentNode.childNodes.length === 1 && !e.parentNode.className ? e.parentNode : e)).filter((e) => (e.nextSibling && e.nextSibling.nodeType === 3 && /^[,.;:!?)\\]]/.test(e.nextSibling.data)) || (e.previousSibling && e.previousSibling.nodeType === 3 && /\\($/.test(e.previousSibling.data))).map((e) => e.textContent), red: document.querySelectorAll('.rutiini-kortti .katex-error, .rutiini-kortti .katex [style*="#cc0000"]').length, lone: [...document.querySelectorAll('.rutiini-kortti .steps p')].filter((e) => /^[\\s.,;:)]+$/.test(e.textContent)).length }; }""")
+            expect(f"101.1a {w} px: punctuation stays with its formula, none alone in a paragraph", g["glued"] > 0 and not g["loose"] and g["lone"] == 0 and g["red"] == 0, g)
             expect(f"{w} px: no sideways scroll, controls at least 40 px, nothing clipped, text 15 px or more", r["over"] <= 0 and not r["small"] and r["clipped"] == 0 and r["minfs"] >= 15, r)
             ctx.close()
 
