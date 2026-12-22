@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 441efd1c3992518f
+CONTENT-HASH: c73a2d9029434560
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Round 1 polish items remain optional; none blocks.
+- [Minor] Solution: a sentence splits around a boxed formula, so a line starts with "." or "," (conversions, reasonableness); shared page generator, being fixed elsewhere.
 
 ## Checked
-- Round 2 delta: packet regenerated; earlier Blocking items verified fixed in fi, en and fi-easy (hydrostaattinen: tank bottom depth wording; tilanyhtalo: syringe context replaced and "ainemäärän" corrected; kaasulaki-vakio: balloon ratio 1.08-1.2, syringe contexts replaced by pumppu/astia, conversion step reworded). Changed ranges give realistic contexts; no new defects found in the changed text.
+- Text-only delta (git diff HEAD). 360 px, solution open: fi, en, fi-easy (one variant each). "jouleina" reads correctly in conversions and calculation; no red macro, clipping or broken formula. Feedback strings checked in the diff only.

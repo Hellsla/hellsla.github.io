@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bf722895bdec826f
+CONTENT-HASH: 1826cc985e93b4ac
 
 ## Blocking
 (ei ole)
@@ -8,5 +8,4 @@ CONTENT-HASH: bf722895bdec826f
 - Aiempi Polish: g-massa-ilman-g-palaute kertoo menetelmän; ei lukua.
 
 ## Checked
-- fi-easy: "Onko järkevä?" korjattu (ei ylimääräistä pistettä) kaikissa variantteissa.
-- Ei uusia tekstivirheitä muutoksissa.
+- Delta: "Ostoskassiin kohdistuva painovoima" (fi, fi-easy) on oikea muoto ja yhtenäinen muiden tilanteiden kanssa; en ennallaan ja vastaa sisältöä.

@@ -13,16 +13,16 @@
     "**Annettu ja kysytty.** Annettu: $c={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, $m={{m}}\\,\\text{kg}$, $\\Delta T={{dT}}\\,\\text{K}$. Kysytty: lämpömäärä $Q$ yksikössä $\\text{kJ}$.",
     "**Periaate.** Kappaleeseen siirtyvä lämpömäärä on suoraan verrannollinen massaan ja lämpötilan muutokseen. Ominaislämpökapasiteetti $c$ kertoo, kuinka suuri lämpömäärä tarvitaan yhden kilogramman lämmittämiseen yhdellä kelvinillä.",
     "**Kaava.** $Q=cm\\Delta T$",
-    "**Muunnokset.** Ominaislämpökapasiteetti on yksikössä $\\text{J/(kg·K)}$, joten tulos tulee jouleina. Vastaus kysytään kilojouleina: $1\\,\\text{kJ}=1000\\,\\text{J}$. Lämpötilan muutos $\\Delta T$ on sama kelvineinä ja celsiusasteina.",
+    "**Muunnokset.** Ominaislämpökapasiteetti on yksikössä $\\text{J}/(\\text{kg}\\cdot\\text{K})$, joten tulos tulee jouleina. Vastaus kysytään kilojouleina: $1\\,\\text{kJ}=1000\\,\\text{J}$. Lämpötilan muutos $\\Delta T$ on sama kelvineinä ja celsiusasteina.",
     "**Sijoitus.** $Q={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}\\cdot{{m}}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}={{c}}\\cdot{{m}}\\cdot{{dT}}\\,\\text{J}=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{1000}\\,\\text{kJ}$",
     "**Vastaus.** $Q={{a}}\\,\\text{kJ}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: yhden kilogramman lämmittäminen yhdellä kelvinillä vaatii $ {{c}}\\,\\text{J}$. Kun massa ja lämpötilan muutos ovat ${{m}}\\,\\text{kg}$ ja ${{dT}}\\,\\text{K}$, lämpömäärä on tämän monikerta, ja kilojouleina luku on tuhannesosa joulujen luvusta."
+    "**Järkevyys.** Tarkistus: yhden kilogramman lämmittäminen yhdellä kelvinillä vaatii $ {{c}}\\,\\text{J}$. Kun massa ja lämpötilan muutos ovat ${{m}}\\,\\text{kg}$ ja ${{dT}}\\,\\text{K}$, lämpömäärä on tämän monikerta, ja kilojouleina luku on tuhannesosa joulejen luvusta."
    ]
   },
   "lampomaara-vesi-g": {
    "tilanne": {
     "tee": "Kuumaan teehen käytetään vettä, jonka massa on ${{m}}\\,\\text{g}$. Veden lämpötila nousee ${{dT}}\\,\\text{K}$. Veden ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
-    "kylpy": "Pesuvettä pesuvadissa, jonka massa on ${{m}}\\,\\text{g}$, lämmitetään niin, että lämpötila nousee ${{dT}}\\,\\text{K}$. Veden ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "kylpy": "Pesuvadissa on vettä, jonka massa on ${{m}}\\,\\text{g}$. Vettä lämmitetään niin, että sen lämpötila nousee ${{dT}}\\,\\text{K}$. Veden ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
     "keitto": "Kattilassa keitetään vettä, jonka massa on ${{m}}\\,\\text{g}$. Veden lämpötila nousee ${{dT}}\\,\\text{K}$. Veden ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
    },
    "kysymys": "Laske veteen siirtyvä lämpömäärä yksikössä $\\text{kJ}$.",
@@ -30,7 +30,7 @@
     "**Annettu ja kysytty.** Annettu: $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$, $m={{m}}\\,\\text{g}$, $\\Delta T={{dT}}\\,\\text{K}$. Kysytty: lämpömäärä $Q$ yksikössä $\\text{kJ}$.",
     "**Periaate.** Kappaleeseen siirtyvä lämpömäärä on suoraan verrannollinen massaan ja lämpötilan muutokseen. Ominaislämpökapasiteetti $c$ kertoo, kuinka suuri lämpömäärä tarvitaan yhden kilogramman lämmittämiseen yhdellä kelvinillä.",
     "**Kaava.** $Q=cm\\Delta T$",
-    "**Muunnokset.** Kaavan massa pitää olla kilogrammoina, koska $c$ on yksikössä $\\text{kJ/(kg·K)}$: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, joten $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$. Lämpötilan muutos $\\Delta T$ on sama kelvineinä ja celsiusasteina.",
+    "**Muunnokset.** Kaavan massa pitää olla kilogrammoina, koska $c$ on yksikössä $\\text{kJ}/(\\text{kg}\\cdot\\text{K})$: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, joten $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$. Lämpötilan muutos $\\Delta T$ on sama kelvineinä ja celsiusasteina.",
     "**Sijoitus.** $Q={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}$",
     "**Vastaus.** $Q={{a}}\\,\\text{kJ}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tarkistus: vettä on alle kilogramma, ja yhden kilogramman lämmittäminen yhdellä kelvinillä vaatii $ {{c}}\\,\\text{kJ}$. Lämpömäärän pitää siis olla pienempi kuin $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot1\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}$."
@@ -67,16 +67,16 @@
     "**Muunnokset.** Lämpömäärä ja $c$ ovat kilojouleina, joten ne supistuvat, ja massa tulee kilogrammoina. Vastaus kysytään grammoina: $1\\,\\text{kg}=1000\\,\\text{g}$. Lämpötilan muutos $\\Delta T$ on sama kelvineinä ja celsiusasteina.",
     "**Sijoitus.** $m=\\dfrac{ {{Q}}\\,\\text{kJ} }{ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot{{dT}}\\,\\text{K} }=\\dfrac{ {{Q}} }{ {{c}}\\cdot{{dT}} }\\,\\text{kg}=\\dfrac{ {{Q}} }{ {{c}}\\cdot{{dT}} }\\cdot1000\\,\\text{g}$",
     "**Vastaus.** $m={{a}}\\,\\text{g}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: $ {{a}}\\,\\text{g}$ on alle kilogramma vettä, mikä sopii kotitalouden astiaan. Takaisin laskettuna $cm\\Delta T={{c}}\\,\\text{kJ/(kg·K)}\\cdot\\dfrac{ {{a}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}\\approx{{Q}}\\,\\text{kJ}$."
+    "**Järkevyys.** Tarkistus: $ {{a}}\\,\\text{g}$ on alle kilogramma vettä, mikä sopii kotitalouden astiaan. Takaisin laskettuna $cm\\Delta T={{c}}\\,\\text{kJ}/(\\text{kg}\\cdot\\text{K})\\cdot\\dfrac{ {{a}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}\\approx{{Q}}\\,\\text{kJ}$."
    ]
   }
  },
  "virheet": {
-  "lampomaara-kj-ei-kilo": "Tulos on joulejen luku. Kun $c$ on yksikössä $\\text{J/(kg·K)}$, $cm\\Delta T$ on jouleina, ja kilojouleiksi se muutetaan jakamalla luvulla $1000$.",
-  "lampomaara-kj-kerroin-vaarin": "Kerroin $1000$ meni väärin päin. Joulut muutetaan kilojouleiksi jakamalla luvulla $1000$, ei kertomalla.",
-  "lampomaara-vesi-g-ei-kilo": "Massa on vielä grammoina. Kun $c$ on yksikössä $\\text{kJ/(kg·K)}$, massa muunnetaan kilogrammoiksi jakamalla luvulla $1000$.",
+  "lampomaara-kj-ei-kilo": "Tulos on joulejen luku. Kun $c$ on yksikössä $\\text{J}/(\\text{kg}\\cdot\\text{K})$, $cm\\Delta T$ on jouleina, ja kilojouleiksi se muutetaan jakamalla luvulla $1000$.",
+  "lampomaara-kj-kerroin-vaarin": "Kerroin $1000$ meni väärin päin. Joulet muutetaan kilojouleiksi jakamalla luvulla $1000$, ei kertomalla.",
+  "lampomaara-vesi-g-ei-kilo": "Massa on vielä grammoina. Kun $c$ on yksikössä $\\text{kJ}/(\\text{kg}\\cdot\\text{K})$, massa muunnetaan kilogrammoiksi jakamalla luvulla $1000$.",
   "lampomaara-vesi-g-kerroin-vaarin": "Kerroin $1000$ meni väärin päin. Grammat muutetaan kilogrammoiksi jakamalla luvulla $1000$, ei kertomalla.",
-  "lampomaara-dt-ei-kilo": "Lämpömäärä on vielä kilojouleina. Kun $c$ on yksikössä $\\text{J/(kg·K)}$, lämpömäärä muunnetaan jouleiksi kertomalla luvulla $1000$.",
+  "lampomaara-dt-ei-kilo": "Lämpömäärä on vielä kilojouleina. Kun $c$ on yksikössä $\\text{J}/(\\text{kg}\\cdot\\text{K})$, lämpömäärä muunnetaan jouleiksi kertomalla luvulla $1000$.",
   "lampomaara-m-ei-grammoja": "Tulos on kilogrammoina. Vastaus kysytään grammoina, joten luku kerrotaan luvulla $1000$: $1\\,\\text{kg}=1000\\,\\text{g}$.",
   "lampomaara-m-kaanteinen": "Suhde on väärin päin. Massa on lämpömäärä jaettuna tulolla $c\\Delta T$, ei päinvastoin: $m=Q/(c\\Delta T)$."
  }

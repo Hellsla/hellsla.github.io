@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 604ed80b7c7d5a49
+CONTENT-HASH: c699eccb29fe1639
 
 ## Blocking
 None.
@@ -8,7 +8,9 @@ None.
 - Aluminium 897 J/(kg·K) (CRC) vs 896/900 elsewhere: a small difference (P9), not a contradiction.
 
 ## Checked
-- Round 2 delta. The earlier science polish was fixed in fi, en and fi-easy: lampomaara-m Järkevyys now says only "alle kilogramma vettä" (max 976 g), and `kylpy` is "Pesuvettä pesuvadissa" / "water in a wash basin" (100–500 g, 4.27–83.8 kJ, fits). The step-7 bound now carries units: c kJ/(kg·K) · 1 kg · ΔT K gives kJ, which is dimensionally right.
-- Changed range `kahvi` Q 30–100 kJ, ΔT 40–60 K: m = Q/(cΔT) = 120–594 g (my recomputation), a plausible coffee-maker fill. The earlier 32 g low end is gone.
-- Regenerated packet: I recomputed all 1200 rows with my own formulas (answers rounded half up to sn, every error value): 0 mismatches, and no error value within 5 % of its answer. Per-context ranges are realistic (kattila 298–976 g, pesu 180–976 g, metals ΔT 3.89–150 K).
-- en "have" grammar and the fi-easy heading are fixed. No new physics claims.
+- `rutiini-hash` was the same at the start and the end: c699eccb29fe1639.
+- Text-only delta, judged from the diff: no number, range, formula or `{{…}}` placeholder changed, so the earlier recomputation of all rows was not repeated.
+- Unit macros in fi, en and fi-easy are now $\text{J}/(\text{kg}\cdot\text{K})$ and $\text{kJ}/(\text{kg}\cdot\text{K})$: the brackets put K in the denominator, and J or kJ is right in each place. None of the old form is left.
+- lampomaara-m step 7: kJ/(kg·K) · kg · K gives kJ, still right.
+- `kylpy`: "Pesuvadissa on vettä … Vettä lämmitetään niin, että sen lämpötila nousee" describes the same heating of the same water as the English text. The temperature rise is the water's, as $Q=cm\Delta T$ needs.
+- "joulejen", "Joulet", "jouleina": inflection only; 1 kJ = 1000 J is still stated correctly.

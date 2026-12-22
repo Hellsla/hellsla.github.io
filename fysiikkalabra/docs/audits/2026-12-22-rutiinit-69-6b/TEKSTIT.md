@@ -23,17 +23,17 @@ Kaappaukset: [390 px](fy9-r-lampomaara-390.png) · [1280 px](fy9-r-lampomaara-12
 1. **Annettu ja kysytty.** Annettu: $c=⟨c⟩\,\dfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $m=⟨m⟩\,\text{kg}$, $\Delta T=⟨dT⟩\,\text{K}$. Kysytty: lämpömäärä $Q$ yksikössä $\text{kJ}$.
 2. **Periaate.** Kappaleeseen siirtyvä lämpömäärä on suoraan verrannollinen massaan ja lämpötilan muutokseen. Ominaislämpökapasiteetti $c$ kertoo, kuinka suuri lämpömäärä tarvitaan yhden kilogramman lämmittämiseen yhdellä kelvinillä.
 3. **Kaava.** $Q=cm\Delta T$
-4. **Muunnokset.** Ominaislämpökapasiteetti on yksikössä $\text{J/(kg·K)}$, joten tulos tulee jouleina. Vastaus kysytään kilojouleina: $1\,\text{kJ}=1000\,\text{J}$. Lämpötilan muutos $\Delta T$ on sama kelvineinä ja celsiusasteina.
+4. **Muunnokset.** Ominaislämpökapasiteetti on yksikössä $\text{J}/(\text{kg}\cdot\text{K})$, joten tulos tulee jouleina. Vastaus kysytään kilojouleina: $1\,\text{kJ}=1000\,\text{J}$. Lämpötilan muutos $\Delta T$ on sama kelvineinä ja celsiusasteina.
 5. **Sijoitus.** $Q=⟨c⟩\,\dfrac{\text{J}}{\text{kg}\cdot\text{K}}\cdot⟨m⟩\,\text{kg}\cdot⟨dT⟩\,\text{K}=⟨c⟩\cdot⟨m⟩\cdot⟨dT⟩\,\text{J}=\dfrac{ ⟨c⟩\cdot⟨m⟩\cdot⟨dT⟩ }{1000}\,\text{kJ}$
 6. **Vastaus.** $Q=⟨a⟩\,\text{kJ}$. Annetuissa arvoissa on ⟨sn⟩ merkitsevää numeroa, joten vastauksessa on ⟨sn⟩.
-7. **Järkevyys.** Tarkistus: yhden kilogramman lämmittäminen yhdellä kelvinillä vaatii $ ⟨c⟩\,\text{J}$. Kun massa ja lämpötilan muutos ovat $⟨m⟩\,\text{kg}$ ja $⟨dT⟩\,\text{K}$, lämpömäärä on tämän monikerta, ja kilojouleina luku on tuhannesosa joulujen luvusta.
+7. **Järkevyys.** Tarkistus: yhden kilogramman lämmittäminen yhdellä kelvinillä vaatii $ ⟨c⟩\,\text{J}$. Kun massa ja lämpötilan muutos ovat $⟨m⟩\,\text{kg}$ ja $⟨dT⟩\,\text{K}$, lämpömäärä on tämän monikerta, ja kilojouleina luku on tuhannesosa joulejen luvusta.
 
 ### Variantti `lampomaara-vesi-g`
 
 **Tilanne**
 
 - `tee`: Kuumaan teehen käytetään vettä, jonka massa on $⟨m⟩\,\text{g}$. Veden lämpötila nousee $⟨dT⟩\,\text{K}$. Veden ominaislämpökapasiteetti on $ ⟨c⟩\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}}$.
-- `kylpy`: Pesuvettä pesuvadissa, jonka massa on $⟨m⟩\,\text{g}$, lämmitetään niin, että lämpötila nousee $⟨dT⟩\,\text{K}$. Veden ominaislämpökapasiteetti on $ ⟨c⟩\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}}$.
+- `kylpy`: Pesuvadissa on vettä, jonka massa on $⟨m⟩\,\text{g}$. Vettä lämmitetään niin, että sen lämpötila nousee $⟨dT⟩\,\text{K}$. Veden ominaislämpökapasiteetti on $ ⟨c⟩\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}}$.
 - `keitto`: Kattilassa keitetään vettä, jonka massa on $⟨m⟩\,\text{g}$. Veden lämpötila nousee $⟨dT⟩\,\text{K}$. Veden ominaislämpökapasiteetti on $ ⟨c⟩\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}}$.
 
 **Kysymys:** Laske veteen siirtyvä lämpömäärä yksikössä $\text{kJ}$.
@@ -43,7 +43,7 @@ Kaappaukset: [390 px](fy9-r-lampomaara-390.png) · [1280 px](fy9-r-lampomaara-12
 1. **Annettu ja kysytty.** Annettu: $c=⟨c⟩\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}}$, $m=⟨m⟩\,\text{g}$, $\Delta T=⟨dT⟩\,\text{K}$. Kysytty: lämpömäärä $Q$ yksikössä $\text{kJ}$.
 2. **Periaate.** Kappaleeseen siirtyvä lämpömäärä on suoraan verrannollinen massaan ja lämpötilan muutokseen. Ominaislämpökapasiteetti $c$ kertoo, kuinka suuri lämpömäärä tarvitaan yhden kilogramman lämmittämiseen yhdellä kelvinillä.
 3. **Kaava.** $Q=cm\Delta T$
-4. **Muunnokset.** Kaavan massa pitää olla kilogrammoina, koska $c$ on yksikössä $\text{kJ/(kg·K)}$: $1\,\text{g}=\dfrac{1}{1000}\,\text{kg}$, joten $m=\dfrac{ ⟨m⟩ }{1000}\,\text{kg}$. Lämpötilan muutos $\Delta T$ on sama kelvineinä ja celsiusasteina.
+4. **Muunnokset.** Kaavan massa pitää olla kilogrammoina, koska $c$ on yksikössä $\text{kJ}/(\text{kg}\cdot\text{K})$: $1\,\text{g}=\dfrac{1}{1000}\,\text{kg}$, joten $m=\dfrac{ ⟨m⟩ }{1000}\,\text{kg}$. Lämpötilan muutos $\Delta T$ on sama kelvineinä ja celsiusasteina.
 5. **Sijoitus.** $Q=⟨c⟩\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}}\cdot\dfrac{ ⟨m⟩ }{1000}\,\text{kg}\cdot⟨dT⟩\,\text{K}$
 6. **Vastaus.** $Q=⟨a⟩\,\text{kJ}$. Annetuissa arvoissa on ⟨sn⟩ merkitsevää numeroa, joten vastauksessa on ⟨sn⟩.
 7. **Järkevyys.** Tarkistus: vettä on alle kilogramma, ja yhden kilogramman lämmittäminen yhdellä kelvinillä vaatii $ ⟨c⟩\,\text{kJ}$. Lämpömäärän pitää siis olla pienempi kuin $ ⟨c⟩\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}}\cdot1\,\text{kg}\cdot⟨dT⟩\,\text{K}$.
@@ -86,15 +86,15 @@ Kaappaukset: [390 px](fy9-r-lampomaara-390.png) · [1280 px](fy9-r-lampomaara-12
 4. **Muunnokset.** Lämpömäärä ja $c$ ovat kilojouleina, joten ne supistuvat, ja massa tulee kilogrammoina. Vastaus kysytään grammoina: $1\,\text{kg}=1000\,\text{g}$. Lämpötilan muutos $\Delta T$ on sama kelvineinä ja celsiusasteina.
 5. **Sijoitus.** $m=\dfrac{ ⟨Q⟩\,\text{kJ} }{ ⟨c⟩\,\dfrac{\text{kJ}}{\text{kg}\cdot\text{K}}\cdot⟨dT⟩\,\text{K} }=\dfrac{ ⟨Q⟩ }{ ⟨c⟩\cdot⟨dT⟩ }\,\text{kg}=\dfrac{ ⟨Q⟩ }{ ⟨c⟩\cdot⟨dT⟩ }\cdot1000\,\text{g}$
 6. **Vastaus.** $m=⟨a⟩\,\text{g}$. Annetuissa arvoissa on ⟨sn⟩ merkitsevää numeroa, joten vastauksessa on ⟨sn⟩.
-7. **Järkevyys.** Tarkistus: $ ⟨a⟩\,\text{g}$ on alle kilogramma vettä, mikä sopii kotitalouden astiaan. Takaisin laskettuna $cm\Delta T=⟨c⟩\,\text{kJ/(kg·K)}\cdot\dfrac{ ⟨a⟩ }{1000}\,\text{kg}\cdot⟨dT⟩\,\text{K}\approx⟨Q⟩\,\text{kJ}$.
+7. **Järkevyys.** Tarkistus: $ ⟨a⟩\,\text{g}$ on alle kilogramma vettä, mikä sopii kotitalouden astiaan. Takaisin laskettuna $cm\Delta T=⟨c⟩\,\text{kJ}/(\text{kg}\cdot\text{K})\cdot\dfrac{ ⟨a⟩ }{1000}\,\text{kg}\cdot⟨dT⟩\,\text{K}\approx⟨Q⟩\,\text{kJ}$.
 
 ### Virhepalautteet
 
-- `lampomaara-kj-ei-kilo`: Tulos on joulejen luku. Kun $c$ on yksikössä $\text{J/(kg·K)}$, $cm\Delta T$ on jouleina, ja kilojouleiksi se muutetaan jakamalla luvulla $1000$.
-- `lampomaara-kj-kerroin-vaarin`: Kerroin $1000$ meni väärin päin. Joulut muutetaan kilojouleiksi jakamalla luvulla $1000$, ei kertomalla.
-- `lampomaara-vesi-g-ei-kilo`: Massa on vielä grammoina. Kun $c$ on yksikössä $\text{kJ/(kg·K)}$, massa muunnetaan kilogrammoiksi jakamalla luvulla $1000$.
+- `lampomaara-kj-ei-kilo`: Tulos on joulejen luku. Kun $c$ on yksikössä $\text{J}/(\text{kg}\cdot\text{K})$, $cm\Delta T$ on jouleina, ja kilojouleiksi se muutetaan jakamalla luvulla $1000$.
+- `lampomaara-kj-kerroin-vaarin`: Kerroin $1000$ meni väärin päin. Joulet muutetaan kilojouleiksi jakamalla luvulla $1000$, ei kertomalla.
+- `lampomaara-vesi-g-ei-kilo`: Massa on vielä grammoina. Kun $c$ on yksikössä $\text{kJ}/(\text{kg}\cdot\text{K})$, massa muunnetaan kilogrammoiksi jakamalla luvulla $1000$.
 - `lampomaara-vesi-g-kerroin-vaarin`: Kerroin $1000$ meni väärin päin. Grammat muutetaan kilogrammoiksi jakamalla luvulla $1000$, ei kertomalla.
-- `lampomaara-dt-ei-kilo`: Lämpömäärä on vielä kilojouleina. Kun $c$ on yksikössä $\text{J/(kg·K)}$, lämpömäärä muunnetaan jouleiksi kertomalla luvulla $1000$.
+- `lampomaara-dt-ei-kilo`: Lämpömäärä on vielä kilojouleina. Kun $c$ on yksikössä $\text{J}/(\text{kg}\cdot\text{K})$, lämpömäärä muunnetaan jouleiksi kertomalla luvulla $1000$.
 - `lampomaara-m-ei-grammoja`: Tulos on kilogrammoina. Vastaus kysytään grammoina, joten luku kerrotaan luvulla $1000$: $1\,\text{kg}=1000\,\text{g}$.
 - `lampomaara-m-kaanteinen`: Suhde on väärin päin. Massa on lämpömäärä jaettuna tulolla $c\Delta T$, ei päinvastoin: $m=Q/(c\Delta T)$.
 
@@ -289,7 +289,7 @@ Kaappaukset: [390 px](fy9-r-hydrostaattinen-paine-390.png) · [1280 px](fy9-r-hy
 4. **Muunnokset.** Tiheys, putoamiskiihtyvyys ja syvyys ovat SI-yksiköissä, joten paine tulee pascaleina. Kilopascaleiksi: $1\,\text{kPa}=1000\,\text{Pa}$.
 5. **Sijoitus.** $p=⟨rho⟩\,\text{kg/m}^{3}\cdot⟨g⟩\,\text{m/s}^{2}\cdot⟨h⟩\,\text{m}$ pascaleina; kilopascaleina tulos on tämän tuhannesosa.
 6. **Vastaus.** $p=⟨a⟩\,\text{kPa}$. Annetuissa arvoissa on ⟨sn⟩ merkitsevää numeroa, joten vastauksessa on ⟨sn⟩.
-7. **Järkevyys.** Tarkistus: $p/(\rho g)=⟨a⟩\cdot1000\,\text{Pa}/(⟨rho⟩\,\text{kg/m}^{3}\cdot⟨g⟩\,\text{m/s}^{2})\approx⟨h⟩\,\text{m}$. Paine on pienempi kuin ilmanpaine ($101\,\text{kPa}$), koska syvyys on vain joitakin metrejä.
+7. **Järkevyys.** Tarkistus: $p/(\rho g)=⟨a⟩\cdot1000\,\text{Pa}/(⟨rho⟩\,\text{kg/m}^{3}\cdot⟨g⟩\,\text{m/s}^{2})\approx⟨h⟩\,\text{m}$. Paine on pienempi kuin ilmanpaine ($101\,\text{kPa}$), koska syvyys on vain muutama metri tai vähemmän.
 
 ### Variantti `hp-vesi`
 
@@ -316,7 +316,7 @@ Kaappaukset: [390 px](fy9-r-hydrostaattinen-paine-390.png) · [1280 px](fy9-r-hy
 **Tilanne**
 
 - `sukeltaja`: Sukeltaja mittaa järvessä veden aiheuttamaksi paineeksi $ ⟨p⟩\,\text{kPa}$. Veden tiheys on $ ⟨rho⟩\,\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g=⟨g⟩\,\text{m/s}^{2}$.
-- `torni`: Vesitornin putki on syvyydellä, jonka mittaus alkaa säiliön vedenpinnasta. Vesi aiheuttaa putkessa paineen $ ⟨p⟩\,\text{kPa}$. Veden tiheys on $ ⟨rho⟩\,\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g=⟨g⟩\,\text{m/s}^{2}$.
+- `torni`: Vesitornin putkessa vesi aiheuttaa paineen $ ⟨p⟩\,\text{kPa}$. Syvyys mitataan säiliön vedenpinnasta. Veden tiheys on $ ⟨rho⟩\,\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g=⟨g⟩\,\text{m/s}^{2}$.
 - `sukellusvene`: Sukellusveneen ulkopuolella meriveden aiheuttama paine on $ ⟨p⟩\,\text{kPa}$. Meriveden tiheys on $ ⟨rho⟩\,\text{g/cm}^{3}$ ja putoamiskiihtyvyys $g=⟨g⟩\,\text{m/s}^{2}$.
 
 **Kysymys:** Laske syvyys veden pinnasta yksikössä $\text{m}$.
@@ -458,8 +458,8 @@ Kaappaukset: [390 px](fy9-r-kaasun-tyo-390.png) · [1280 px](fy9-r-kaasun-tyo-12
 1. **Annettu ja kysytty.** Annettu: $p=⟨p⟩\,\text{kPa}$, $\Delta V=⟨dV⟩\,\text{m}^{3}$. Kysytty: kaasun tekemä työ $W$ yksikössä $\text{kJ}$.
 2. **Periaate.** Kun kaasu laajenee vakiopaineessa, se tekee työtä ympäristöön; työ on paineen ja tilavuuden muutoksen tulo.
 3. **Kaava.** $W=p\Delta V$
-4. **Muunnokset.** Paine on kilopascaleina: $1\,\text{kPa}=1000\,\text{Pa}$, joten $p=⟨p⟩\cdot1000\,\text{Pa}$. Työ tulee joulina, ja $1\,\text{kJ}=1000\,\text{J}$.
-5. **Sijoitus.** $W=⟨p⟩\cdot1000\,\text{Pa}\cdot⟨dV⟩\,\text{m}^{3}$ joulina; kilojouleina tulos on tämän tuhannesosa.
+4. **Muunnokset.** Paine on kilopascaleina: $1\,\text{kPa}=1000\,\text{Pa}$, joten $p=⟨p⟩\cdot1000\,\text{Pa}$. Työ tulee jouleina, ja $1\,\text{kJ}=1000\,\text{J}$.
+5. **Sijoitus.** $W=⟨p⟩\cdot1000\,\text{Pa}\cdot⟨dV⟩\,\text{m}^{3}$ jouleina; kilojouleina tulos on tämän tuhannesosa.
 6. **Vastaus.** $W=⟨a⟩\,\text{kJ}$. Annetuissa arvoissa on ⟨sn⟩ merkitsevää numeroa, joten vastauksessa on ⟨sn⟩.
 7. **Järkevyys.** Tarkistus: $W/\Delta V=⟨a⟩\cdot1000\,\text{J}/(⟨dV⟩\,\text{m}^{3})\approx⟨p⟩\cdot1000\,\text{Pa}$. Kilopascalin ja kuutiometrin tulo on kilojoule, joten suuruusluokka täsmää.
 
@@ -508,10 +508,10 @@ Kaappaukset: [390 px](fy9-r-kaasun-tyo-390.png) · [1280 px](fy9-r-kaasun-tyo-12
 - `tyo-j-ei-litroja`: Tilavuuden muutos on vielä litroina. Muunna se kuutiometreiksi: $1\,\text{L}=0{,}001\,\text{m}^{3}$.
 - `tyo-j-ei-kilopascaleja`: Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\,\text{kPa}=1000\,\text{Pa}$.
 - `tyo-j-jako`: Työ on paineen ja tilavuuden muutoksen tulo, ei osamäärä: $W=p\Delta V$.
-- `tyo-kj-joulina`: Tulos on joulina. Jaa se luvulla $1000$, kun haluat kilojouleina: $1\,\text{kJ}=1000\,\text{J}$.
-- `tyo-kj-ei-kilopascaleja`: Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\,\text{kPa}=1000\,\text{Pa}$, jolloin tulos on joulina.
+- `tyo-kj-joulina`: Tulos on jouleina. Jaa se luvulla $1000$, kun haluat kilojouleina: $1\,\text{kJ}=1000\,\text{J}$.
+- `tyo-kj-ei-kilopascaleja`: Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\,\text{kPa}=1000\,\text{Pa}$, jolloin tulos on jouleina.
 - `tyo-kj-jako`: Työ on paineen ja tilavuuden muutoksen tulo, ei osamäärä: $W=p\Delta V$.
-- `tyo-cm3-ei-muunnoksia`: Tulos on yksikössä $\text{kPa}\cdot\text{cm}^{3}$, ei joulina. Muunna paine pascaleiksi ($1\,\text{kPa}=1000\,\text{Pa}$) ja tilavuus kuutiometreiksi ($1\,\text{cm}^{3}=10^{-6}\,\text{m}^{3}$).
+- `tyo-cm3-ei-muunnoksia`: Tulos on yksikössä $\text{kPa}\cdot\text{cm}^{3}$, ei jouleina. Muunna paine pascaleiksi ($1\,\text{kPa}=1000\,\text{Pa}$) ja tilavuus kuutiometreiksi ($1\,\text{cm}^{3}=10^{-6}\,\text{m}^{3}$).
 - `tyo-cm3-ei-kilopascaleja`: Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\,\text{kPa}=1000\,\text{Pa}$.
 - `tyo-cm3-kuutiokerroin`: Kuutiosenttimetri ei ole $0{,}01\,\text{m}^{3}$. Tilavuuden muunnoskerroin on kuutio: $1\,\text{cm}^{3}=(0{,}01\,\text{m})^{3}=10^{-6}\,\text{m}^{3}$.
 - `tyo-dv-ei-kilopascaleja`: Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\,\text{kPa}=1000\,\text{Pa}$.
@@ -678,7 +678,7 @@ Kaappaukset: [390 px](fy9-r-painovoima-390.png) · [1280 px](fy9-r-painovoima-12
 
 **Tilanne**
 
-- `kassi`: Ostoskassin painovoima on $⟨G⟩\,\text{N}$. Putoamiskiihtyvyys on $g=⟨g⟩\,\text{m/s}^{2}$.
+- `kassi`: Ostoskassiin kohdistuva painovoima on $⟨G⟩\,\text{N}$. Putoamiskiihtyvyys on $g=⟨g⟩\,\text{m/s}^{2}$.
 - `ihminen`: Ihmiseen kohdistuva painovoima on $⟨G⟩\,\text{N}$. Putoamiskiihtyvyys on $g=⟨g⟩\,\text{m/s}^{2}$.
 - `kirja`: Kirjaan kohdistuva painovoima on $⟨G⟩\,\text{N}$. Putoamiskiihtyvyys on $g=⟨g⟩\,\text{m/s}^{2}$.
 
@@ -831,7 +831,7 @@ Kaappaukset: [390 px](fy9-r-resultantti-390.png) · [1280 px](fy9-r-resultantti-
 
 **Tilanne**
 
-- `kuorma`: Kuorma-auton moottori työntää autoa eteenpäin voimalla $⟨f1⟩\,\text{kN}$. Vierintävastus ja ilmanvastus vastustavat liikettä yhteensä voimalla $⟨f2⟩\,\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.
+- `kuorma`: Tie työntää kuorma-autoa vetopyörien kautta eteenpäin voimalla $⟨f1⟩\,\text{kN}$. Vierintävastus ja ilmanvastus vastustavat liikettä yhteensä voimalla $⟨f2⟩\,\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.
 - `hinaaja`: Hinaaja vetää proomua eteenpäin voimalla $⟨f1⟩\,\text{kN}$. Veden vastus vastustaa liikettä voimalla $⟨f2⟩\,\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.
 - `traktori`: Traktori vetää perävaunua eteenpäin voimalla $⟨f1⟩\,\text{kN}$. Vastusvoimat vastustavat liikettä yhteensä voimalla $⟨f2⟩\,\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.
 

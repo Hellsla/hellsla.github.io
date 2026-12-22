@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8f5b79c4bdc4caf8
+CONTENT-HASH: a22a7e9a47701acb
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Round 1 polish items remain optional; none blocks.
+- [Minor] Solution: a sentence splits around a boxed formula, so a line starts with "." or "," (reasonableness; after the substitution box the text also continues in lower case); shared page generator, being fixed elsewhere.
 
 ## Checked
-- Round 2 delta: packet regenerated; earlier Blocking items verified fixed in fi, en and fi-easy (hydrostaattinen: tank bottom depth wording; tilanyhtalo: syringe context replaced and "ainemäärän" corrected; kaasulaki-vakio: balloon ratio 1.08-1.2, syringe contexts replaced by pumppu/astia, conversion step reworded). Changed ranges give realistic contexts; no new defects found in the changed text.
+- Text-only delta (git diff HEAD). 360 px, solution open: fi, en, fi-easy (one variant each). "muutama metri tai vähemmän" / "a few metres or less" reads correctly; no red macro, clipping or broken formula. The changed water-tower sentence is not in the captures; checked in the diff, clear in all three.

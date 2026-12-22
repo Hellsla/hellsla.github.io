@@ -13,7 +13,7 @@
     "**Given and asked.** Given: $c={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, $m={{m}}\\,\\text{kg}$, $\\Delta T={{dT}}\\,\\text{K}$. Asked: the heat $Q$ in $\\text{kJ}$.",
     "**Principle.** The heat transferred to an object is directly proportional to its mass and to the change in its temperature. The specific heat capacity $c$ tells how much heat is needed to warm one kilogram by one kelvin.",
     "**Formula.** $Q=cm\\Delta T$",
-    "**Conversions.** The specific heat capacity is in $\\text{J/(kg·K)}$, so the result comes out in joules. The answer is asked in kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
+    "**Conversions.** The specific heat capacity is in $\\text{J}/(\\text{kg}\\cdot\\text{K})$, so the result comes out in joules. The answer is asked in kilojoules: $1\\,\\text{kJ}=1000\\,\\text{J}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
     "**Substitution.** $Q={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}\\cdot{{m}}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}={{c}}\\cdot{{m}}\\cdot{{dT}}\\,\\text{J}=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{1000}\\,\\text{kJ}$",
     "**Answer.** $Q={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: warming one kilogram by one kelvin takes $ {{c}}\\,\\text{J}$. With the mass ${{m}}\\,\\text{kg}$ and the change ${{dT}}\\,\\text{K}$ the heat is a multiple of this, and in kilojoules the number is a thousandth of the number of joules."
@@ -30,7 +30,7 @@
     "**Given and asked.** Given: $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$, $m={{m}}\\,\\text{g}$, $\\Delta T={{dT}}\\,\\text{K}$. Asked: the heat $Q$ in $\\text{kJ}$.",
     "**Principle.** The heat transferred to an object is directly proportional to its mass and to the change in its temperature. The specific heat capacity $c$ tells how much heat is needed to warm one kilogram by one kelvin.",
     "**Formula.** $Q=cm\\Delta T$",
-    "**Conversions.** The mass must be in kilograms because $c$ is in $\\text{kJ/(kg·K)}$: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, so $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
+    "**Conversions.** The mass must be in kilograms because $c$ is in $\\text{kJ}/(\\text{kg}\\cdot\\text{K})$: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, so $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
     "**Substitution.** $Q={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}$",
     "**Answer.** $Q={{a}}\\,\\text{kJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Check: there is less than a kilogram of water, and warming one kilogram by one kelvin takes $ {{c}}\\,\\text{kJ}$. So the heat must be smaller than $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot1\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}$."
@@ -67,16 +67,16 @@
     "**Conversions.** The heat and $c$ are both in kilojoules, so the units cancel and the mass comes out in kilograms. The answer is asked in grams: $1\\,\\text{kg}=1000\\,\\text{g}$. The temperature change $\\Delta T$ is the same in kelvins and in degrees Celsius.",
     "**Substitution.** $m=\\dfrac{ {{Q}}\\,\\text{kJ} }{ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot{{dT}}\\,\\text{K} }=\\dfrac{ {{Q}} }{ {{c}}\\cdot{{dT}} }\\,\\text{kg}=\\dfrac{ {{Q}} }{ {{c}}\\cdot{{dT}} }\\cdot1000\\,\\text{g}$",
     "**Answer.** $m={{a}}\\,\\text{g}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Check: $ {{a}}\\,\\text{g}$ is under a kilogram of water, which fits a household container. Calculated back, $cm\\Delta T={{c}}\\,\\text{kJ/(kg·K)}\\cdot\\dfrac{ {{a}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}\\approx{{Q}}\\,\\text{kJ}$."
+    "**Reasonableness.** Check: $ {{a}}\\,\\text{g}$ is under a kilogram of water, which fits a household container. Calculated back, $cm\\Delta T={{c}}\\,\\text{kJ}/(\\text{kg}\\cdot\\text{K})\\cdot\\dfrac{ {{a}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}\\approx{{Q}}\\,\\text{kJ}$."
    ]
   }
  },
  "virheet": {
-  "lampomaara-kj-ei-kilo": "The result is the number of joules. When $c$ is in $\\text{J/(kg·K)}$, $cm\\Delta T$ is in joules, and it is converted to kilojoules by dividing by $1000$.",
+  "lampomaara-kj-ei-kilo": "The result is the number of joules. When $c$ is in $\\text{J}/(\\text{kg}\\cdot\\text{K})$, $cm\\Delta T$ is in joules, and it is converted to kilojoules by dividing by $1000$.",
   "lampomaara-kj-kerroin-vaarin": "The factor $1000$ went the wrong way. Joules are converted to kilojoules by dividing by $1000$, not by multiplying.",
-  "lampomaara-vesi-g-ei-kilo": "The mass is still in grams. When $c$ is in $\\text{kJ/(kg·K)}$, the mass is converted to kilograms by dividing by $1000$.",
+  "lampomaara-vesi-g-ei-kilo": "The mass is still in grams. When $c$ is in $\\text{kJ}/(\\text{kg}\\cdot\\text{K})$, the mass is converted to kilograms by dividing by $1000$.",
   "lampomaara-vesi-g-kerroin-vaarin": "The factor $1000$ went the wrong way. Grams are converted to kilograms by dividing by $1000$, not by multiplying.",
-  "lampomaara-dt-ei-kilo": "The heat is still in kilojoules. When $c$ is in $\\text{J/(kg·K)}$, the heat is converted to joules by multiplying by $1000$.",
+  "lampomaara-dt-ei-kilo": "The heat is still in kilojoules. When $c$ is in $\\text{J}/(\\text{kg}\\cdot\\text{K})$, the heat is converted to joules by multiplying by $1000$.",
   "lampomaara-m-ei-grammoja": "The result is in kilograms. The answer is asked in grams, so the number is multiplied by $1000$: $1\\,\\text{kg}=1000\\,\\text{g}$.",
   "lampomaara-m-kaanteinen": "The ratio is upside down. The mass is the heat divided by the product $c\\Delta T$, not the other way round: $m=Q/(c\\Delta T)$."
  }

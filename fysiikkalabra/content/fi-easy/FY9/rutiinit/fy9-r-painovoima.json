@@ -55,7 +55,7 @@
   },
   "g-massa": {
    "tilanne": {
-    "kassi": "Ostoskassin painovoima on ${{G}}\\,\\text{N}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kassi": "Ostoskassiin kohdistuva painovoima on ${{G}}\\,\\text{N}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
     "ihminen": "Ihmiseen kohdistuva painovoima on ${{G}}\\,\\text{N}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
     "kirja": "Kirjaan kohdistuva painovoima on ${{G}}\\,\\text{N}$. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
    },

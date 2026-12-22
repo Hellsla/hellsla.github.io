@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 441efd1c3992518f
+CONTENT-HASH: c73a2d9029434560
 
 ## Blocking
 (none)
@@ -9,5 +9,5 @@ CONTENT-HASH: 441efd1c3992518f
 - manta/sylinteri contexts still near-duplicates.
 
 ## Checked
-- Polish applied: järkevyys texts now match the rows (tens to hundreds of J), tyo-cm3-ei-muunnoksia names the unit slip without the multiplier, ranges lowered (dV 0,3 m³ cap).
-- fi, en, fi-easy equal; packet regenerated, error values match feedback.
+- Delta: "joulina" corrected to "jouleina" everywhere in fi and fi-easy (conversions, substitution, three feedbacks); no old form left.
+- en unchanged and still matches ("in joules").

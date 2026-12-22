@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 604ed80b7c7d5a49
+CONTENT-HASH: c699eccb29fe1639
 
 ## Blocking
 (ei ole)
@@ -8,6 +8,6 @@ CONTENT-HASH: 604ed80b7c7d5a49
 - Aiemmat Polish-kohdat voi huomioida halutessa.
 
 ## Checked
-- Kahvi: vastaus nyt 120–594 g (Q alaraja 30 kJ), uskottava kuppi/kannu; pesu 180 g ylöspäin. Korjaus on fi:ssä, en:ssä ja fi-easyssä (sama pohja, tekstit täsmäävät).
-- fi-easy-otsikko "Onko järkevä?" ilman ylimääräistä pistettä.
-- Muuttunutta tekstiä ei uusia virheitä; virhearvot ja palautteet ennallaan.
+- Delta: yksikkö $\text{J}/(\text{kg}\cdot\text{K})$ / $\text{kJ}/(\text{kg}\cdot\text{K})$ luettavampi fi:ssä, fi-easyssä ja en:ssä; kaavat yhtenäiset laskurivin kanssa.
+- "joulejen" ja "Joulet" ovat oikeat muodot.
+- "kylpy" (fi, fi-easy): kaksi lyhyttä virkettä, selkeä ja sujuva; en ennallaan ja vastaa sisältöä.

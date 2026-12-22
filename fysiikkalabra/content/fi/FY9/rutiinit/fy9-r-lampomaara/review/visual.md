@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 604ed80b7c7d5a49
+CONTENT-HASH: c699eccb29fe1639
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Round 1 Polish items remain optional.
+- [Minor] Solution: a sentence splits around a boxed formula, so a line starts with "." or "," (Given, conversions); shared page generator, being fixed elsewhere.
 
 ## Checked
-Round 2 delta: earlier Blocking items verified fixed in fi, en and fi-easy (fi-easy step 7 heading "**Onko järkevä?**" without stray dot; template-specific fixes below). Packet regenerated (pk2/lampomaara.txt) and read by summary; no render (FY9).
-- lampomaara: dT unit, 'alle kilogramma', 'have', heading fixed.
+- Text-only delta (git diff HEAD). 360 px, solution open: fi, en, fi-easy, both variants (6). J/(kg·K) and kJ/(kg·K) render black; no red macro, clipping or broken formula. "joulejen" and the basin context read correctly. Feedback strings checked in the diff only.

@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bf722895bdec826f
+CONTENT-HASH: 1826cc985e93b4ac
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Round 1 Polish items remain optional.
+- [Minor] Solution: a sentence splits around a boxed formula, so a line starts with "." or "," (reasonableness); shared page generator, being fixed elsewhere.
 
 ## Checked
-Round 2 delta: earlier Blocking items verified fixed in fi, en and fi-easy (fi-easy step 7 heading "**Onko järkevä?**" without stray dot; template-specific fixes below). Packet regenerated (pk2/painovoima.txt) and read by summary; no render (FY9).
-- painovoima: only the heading defect, fixed.
+- Text-only delta (git diff HEAD). 360 px, solution open: fi, en, fi-easy (one variant each); layout intact, no red macro or clipping. The changed shopping-bag sentence ("Ostoskassiin kohdistuva painovoima") is not in the captures; checked in the diff, correct Finnish.

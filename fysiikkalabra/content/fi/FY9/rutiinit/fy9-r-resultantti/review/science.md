@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0cb284f91db2b1af
+CONTENT-HASH: 3b1ffff2fe18533c
 
 ## Blocking
 None.
@@ -8,6 +8,8 @@ None.
 None.
 
 ## Checked
-- Round 2 delta. Earlier Blocking 1 is fixed: res-kn `nosturi` (hidden mass, a up to 4g) is replaced in fi, en and fi-easy by `hinaaja`: a tug pulls a barge with 5.0–9.9 kN against 2.0–3.9 kN of water resistance. There is no hidden weight. The net force of 1.1–7.9 kN on a barge of tens of tonnes gives a small, realistic acceleration. Directions are stated ("eteenpäin" / "taaksepäin").
-- res-tuntematon now asks for "vastakkaiseen suuntaan vaikuttavan voiman F2 suuruus" (singular, F2 defined in every context). This matches the solution's F2 = F1 − ΣF. The new `karry` context (shopping trolley pushed with 40–99 N, net force 10–29 N) is plausible. The added "Merkitään … F1 … F2" sentence is consistent with the sign convention in every context and language.
-- Regenerated packet: I recomputed all 1200 rows exactly (F1 − F2, F1 + F2, F1 − ΣF) and every error value: 0 mismatches.
+- `rutiini-hash` was the same at the start and the end: 3b1ffff2fe18533c.
+- Text-only delta, judged from the diff: no number, range, formula or `{{…}}` placeholder changed, so the earlier recomputation of all rows was not repeated.
+- res-kn `kuorma`, fi, en and fi-easy: the forward force is now exerted by the road on the lorry through the driving wheels. This is right: the engine's force is internal to the lorry, and the external driving force is the friction from the road.
+- All forces in the sum are now external forces on the same object. $F_1$ forwards, $F_2$ (rolling and air resistance) backwards, and $\Sigma F=F_1-F_2$ still agree with the text and the solution. The three languages say the same.
+- The en `kuorma` sentence is reworded: "The road pushes a lorry forwards through its driving wheels with a force of …". "Its" now clearly means the lorry, and the physics is unchanged.

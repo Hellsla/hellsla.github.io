@@ -21,7 +21,7 @@
   },
   "res-kn": {
    "tilanne": {
-    "kuorma": "A lorry's engine drives it forwards with a force of ${{f1}}\\,\\text{kN}$. Rolling resistance and air resistance oppose the motion with a total force of ${{f2}}\\,\\text{kN}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "kuorma": "The road pushes a lorry forwards through its driving wheels with a force of ${{f1}}\\,\\text{kN}$. Rolling resistance and air resistance oppose the motion with a total force of ${{f2}}\\,\\text{kN}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
     "hinaaja": "A tug pulls a barge forwards with a force of ${{f1}}\\,\\text{kN}$. Water resistance opposes the motion with a force of ${{f2}}\\,\\text{kN}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
     "traktori": "A tractor pulls a trailer forwards with a force of ${{f1}}\\,\\text{kN}$. Resistive forces oppose the motion with a total force of ${{f2}}\\,\\text{kN}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive."
    },

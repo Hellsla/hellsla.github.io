@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0cb284f91db2b1af
+CONTENT-HASH: 3b1ffff2fe18533c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Round 1 Polish items remain optional.
+- [Minor] Solution: a sentence splits around a boxed formula, so a line starts with "." or "," (reasonableness); shared page generator, being fixed elsewhere.
 
 ## Checked
-Round 2 delta: earlier Blocking items verified fixed in fi, en and fi-easy (fi-easy step 7 heading "**Onko järkevä?**" without stray dot; template-specific fixes below). Packet regenerated (pk2/resultantti.txt) and read by summary; no render (FY9).
-- resultantti: question now names opposing force F_2 in fi, en, fi-easy.
+- Text-only delta (git diff HEAD). 360 px, solution open: fi, en, fi-easy, both variants (6). The new lorry sentence (road, driving wheels) is natural in all three; no red macro, clipping or broken formula.

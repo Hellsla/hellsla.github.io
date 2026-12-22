@@ -21,7 +21,7 @@
   },
   "res-kn": {
    "tilanne": {
-    "kuorma": "Kuorma-auton moottori työntää autoa eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vierintävastus ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
+    "kuorma": "Tie työntää kuorma-autoa vetopyörien kautta eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vierintävastus ja ilmanvastus vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
     "hinaaja": "Hinaaja vetää proomua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Veden vastus vastustaa liikettä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi.",
     "traktori": "Traktori vetää perävaunua eteenpäin voimalla ${{f1}}\\,\\text{kN}$. Vastusvoimat vastustavat liikettä yhteensä voimalla ${{f2}}\\,\\text{kN}$ taaksepäin. Merkitään ensimmäistä voimaa $F_1$ ja vastakkaista voimaa $F_2$. Valitaan voiman $F_1$ suunta positiiviseksi."
    },
