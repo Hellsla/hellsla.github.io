@@ -186,7 +186,8 @@
       "text": [
         "If your partner school is in another country, you are in different time zones. As an example, take a partner on the east coast of the United States. From spring to autumn, Finland is on $\\text{UTC}+3$ and that partner on $\\text{UTC}-4$, so Finland is seven hours ahead (the United States has several time zones, so check your own partner):",
         "$$t_\\text{partner}=t_\\text{Finland}-7\\,\\text{h}$$",
-        "The two countries change their clocks on different days, so for one to three weeks twice a year the gap is six hours. In winter Finland is on $\\text{UTC}+2$ and the example partner on $\\text{UTC}-5$, and the gap is again seven hours. Always check the gap for the exact date on a world-clock page before you plan a call."
+        "The two countries change their clocks on different days, so for one to three weeks twice a year the gap is six hours. In winter Finland is on $\\text{UTC}+2$ and the example partner on $\\text{UTC}-5$, and the gap is again seven hours. Always check the gap for the exact date on a world-clock page before you plan a call.",
+        "School years differ too. Term dates, holidays and exam weeks in the two countries do not match, so a partner may be on a break when you are in class. Ask your teacher for the dates when both schools are in session, and use the asynchronous route for the rest. Pick call times that fall inside both school days. A live call is never required for the course to work."
       ],
       "title": "The time gap"
     },
@@ -314,6 +315,35 @@
           "What you hand in",
           "Your introduction card and your team list, as your teacher asks.",
           "The same, through your school's own channel."
+        ]
+      ]
+    },
+    {
+      "type": "taulukko",
+      "id": "modes",
+      "title": "Three ways to meet your team",
+      "lead": "Your teacher chooses the way that fits your school's timetable. All three have the same aim: the team agrees on one research question or one comparison that two groups of people can work on.",
+      "caption": "Three ways to reach the same goal. Nobody has to be on a video call for the course to work.",
+      "head": [
+        "Way of working",
+        "What you do",
+        "What you get that you could not get alone"
+      ],
+      "rows": [
+        [
+          "A · Live",
+          "Introduce yourselves in a call, compare the equipment you each have and choose the question together.",
+          "Questions and answers in the same minute, and a first feeling of who your partners are."
+        ],
+        [
+          "B · Asynchronous",
+          "Post your introduction card, read the other team's card and comment on the shared document for two days.",
+          "Time to think and to write clearly in English. You can also reread what was said."
+        ],
+        [
+          "C · Local, no partner school",
+          "Pair with a team in your own class. Pretend that their equipment and their interests are different from yours: list what is different, and agree on one question that both teams can test.",
+          "Practice in explaining your tools and your method to someone who was not there. You still end with a shared question."
         ]
       ]
     },
@@ -482,11 +512,12 @@
         "Which technology in your section exists today, and which does not?",
         "Pick three statements from your section. Sort them: scientific fact, engineering plan or imagination.",
         "Which person's decision matters most in your section, and why? Use “because”.",
+        "Project link: which problem in your section is like the real-world problem of your Mission Project? Say one thing they have in common.",
         "Write one sentence in your Mission Log: what did the book make you want to know?"
       ],
       "title": "Book Club I questions",
       "ordered": true,
-      "lead": "Use the frame “In my opinion …, because …”."
+      "lead": "You have $10\\,\\text{min}$, so choose three of the questions. Use the frame “In my opinion …, because …”."
     },
     {
       "type": "lista",
@@ -849,6 +880,7 @@
         "work-activities",
         "predict",
         "routes",
+        "modes",
         "safety",
         "introduce",
         "brainstorm",

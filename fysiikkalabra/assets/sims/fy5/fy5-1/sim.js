@@ -97,11 +97,16 @@ new p5((p) => {
   // --- the picture: a wheel rim with nuts, the wrench on one of them, the hand's force, its line of action and arm ---
   function picture(m, fh, U, k) {
     const O = L.O, W = L.W, H = narrow ? HN.pic : 400, px = L.PXM;
-    grect(0, 0, W, H, [[246, 241, 230], [233, 226, 210]], 0);
+    grect(0, 0, W, H, [[248, 244, 234], [240, 234, 220], [229, 221, 203]], 0);
+    const c = p.drawingContext;
+    c.save(); const lg = c.createRadialGradient(W * 0.62, H * 0.3, 20, W * 0.62, H * 0.3, W * 0.85);   // a soft light on the wall
+    lg.addColorStop(0, 'rgba(255,255,255,0.6)'); lg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(0, 0, W, H); c.restore();
     // a steel plate bolted to a frame: the nut on its middle bolt is the one to open
     const pw = 150 * U, ph = 210 * U, px0 = O[0] - pw / 2 - 20 * U, py0 = O[1] - ph / 2;
-    p.stroke(138, 150, 163); p.strokeWeight(2 * U);
-    grect(px0, py0, pw, ph, [[238, 242, 246], [196, 204, 212]], 10 * U); p.noFill(); p.rect(px0, py0, pw, ph, 10 * U);
+    p.noStroke(); p.fill(31, 41, 51, 30); p.rect(px0 + 4 * U, py0 + 6 * U, pw, ph, 10 * U);        // the plate's shadow on the wall
+    grect(px0, py0, pw, ph, [[244, 247, 250], [216, 223, 230], [190, 199, 208]], 10 * U);
+    p.noFill(); p.stroke(255, 255, 255, 150); p.strokeWeight(1.4 * U); p.rect(px0 + 2.6 * U, py0 + 2.6 * U, pw - 5.2 * U, ph - 5.2 * U, 8 * U);   // a lit bevel
+    p.stroke(138, 150, 163); p.strokeWeight(2 * U); p.rect(px0, py0, pw, ph, 10 * U);
     for (const q of [[px0 + 22 * U, py0 + 22 * U], [px0 + 22 * U, py0 + ph - 22 * U]]) hex(q, 11 * U, 0);
     const th = phi * Math.PI / 180, al = m.al * Math.PI / 180;
     const ux = Math.cos(th), uy = -Math.sin(th);                             // the handle's direction on the screen
@@ -113,9 +118,19 @@ new p5((p) => {
     p.line(P[0], P[1], P[0] + ux * 46 * U, P[1] + uy * 46 * U); dash([]);
     // the wrench: a ring around the nut and the handle
     const E = [O[0] + WRENCH * px * ux, O[1] + WRENCH * px * uy], hw = 8 * U;
-    p.fill(196, 204, 212); p.stroke(...INKC); p.strokeWeight(2.2 * U);
-    p.quad(O[0] - uy * hw, O[1] + ux * hw, E[0] - uy * hw, E[1] + ux * hw, E[0] + uy * hw, E[1] - ux * hw, O[0] + uy * hw, O[1] - ux * hw);
-    p.circle(E[0], E[1], 2 * hw); p.circle(O[0], O[1], 48 * U);
+    const quadAt = (dx, dy) => p.quad(O[0] - uy * hw + dx, O[1] + ux * hw + dy, E[0] - uy * hw + dx, E[1] + ux * hw + dy, E[0] + uy * hw + dx, E[1] - ux * hw + dy, O[0] + uy * hw + dx, O[1] - ux * hw + dy);
+    p.noStroke(); p.fill(31, 41, 51, 34);                                    // the wrench's shadow on the plate and the wall
+    quadAt(3 * U, 5 * U); p.circle(E[0] + 3 * U, E[1] + 5 * U, 2 * hw + 2 * U); p.circle(O[0] + 3 * U, O[1] + 5 * U, 50 * U);
+    const lit = uy * 0.5 - ux * 0.87 >= 0 ? 1 : -1;                          // the handle's side towards the light (from the upper left)
+    const lx = -uy * lit, ly = ux * lit, STEEL = [[240, 244, 248], [200, 208, 216], [152, 163, 175]];
+    c.save(); c.fillStyle = lin(O[0] + lx * hw, O[1] + ly * hw, O[0] - lx * hw, O[1] - ly * hw, STEEL); p.stroke(...INKC); p.strokeWeight(2.2 * U);
+    quadAt(0, 0);
+    c.fillStyle = lin(E[0] + lx * hw, E[1] + ly * hw, E[0] - lx * hw, E[1] - ly * hw, STEEL); p.circle(E[0], E[1], 2 * hw);
+    c.fillStyle = lin(O[0] - 12 * U, O[1] - 22 * U, O[0] + 12 * U, O[1] + 22 * U, STEEL); p.circle(O[0], O[1], 48 * U);
+    c.restore();
+    p.stroke(255, 255, 255, 190); p.strokeWeight(1.5 * U);                   // a glint along the handle's lit edge and on the ring
+    p.line(O[0] + ux * 28 * U + lx * hw * 0.5, O[1] + uy * 28 * U + ly * hw * 0.5, E[0] - ux * hw + lx * hw * 0.5, E[1] - uy * hw + ly * hw * 0.5);
+    p.noFill(); p.arc(O[0], O[1], 40 * U, 40 * U, Math.PI * 1.08, Math.PI * 1.42);
     hex(O, 17 * U, th);
     // the dimension d below the handle (on the side away from the force's usual side)
     const sd = m.al > 90.5 ? 1 : -1;                                          // d on the side of the handle away from the arm
@@ -127,6 +142,7 @@ new p5((p) => {
     // the arm r: from the axis perpendicular to the line of action
     if (cbArm.checked() && m.r > 0.004) {
       const t = (P[0] - O[0]) * fx + (P[1] - O[1]) * fy, Fo = [P[0] - fx * t, P[1] - fy * t];   // the foot of the perpendicular
+      p.stroke(255, 255, 255, 215); p.strokeWeight(5 * U); p.line(O[0], O[1], Fo[0], Fo[1]);         // a white rim under the arm
       p.stroke(...INKC); p.strokeWeight(2.6 * U); p.line(O[0], O[1], Fo[0], Fo[1]);
       const ax = (O[0] - Fo[0]) / (m.r * px), ay = (O[1] - Fo[1]) / (m.r * px), s = 9 * U;
       const sg = t > 0 ? -1 : 1;                                             // the mark on the line of action's side towards P
@@ -140,11 +156,13 @@ new p5((p) => {
     // the moment: a curved arrow around the nut, its length growing with M (counterclockwise: the opening direction)
     if (m.M > 0.05) {
       const R = 40 * U, a0 = th + 1.75, span = 0.5 + 2.6 * Math.min(1, m.M / 120);
-      p.noFill(); p.stroke(...INKC); p.strokeWeight(2.6 * U);
+      p.noFill(); p.stroke(255, 255, 255, 215); p.strokeWeight(5 * U); p.arc(O[0], O[1], 2 * R, 2 * R, -(a0 + span) + 0.16, -a0);   // a white rim
+      p.stroke(...INKC); p.strokeWeight(2.6 * U);
       p.arc(O[0], O[1], 2 * R, 2 * R, -(a0 + span) + 0.16, -a0);
       const e = a0 + span, hx = O[0] + R * Math.cos(e), hy = O[1] - R * Math.sin(e), tgx = -Math.sin(e), tgy = -Math.cos(e), hh = 10 * U;
-      p.noStroke(); p.fill(...INKC);
+      p.stroke(255, 255, 255, 215); p.strokeWeight(1.2 * U); p.strokeJoin(p.MITER); p.fill(...INKC);
       p.triangle(hx, hy, hx - tgx * hh - tgy * hh * 0.5, hy - tgy * hh + tgx * hh * 0.5, hx - tgx * hh + tgy * hh * 0.5, hy - tgy * hh - tgx * hh * 0.5);
+      p.strokeJoin(p.ROUND); p.noStroke();
       const la = a0 + 0.3;
       lab('$M$', O[0] + (R + 16 * U) * Math.cos(la), O[1] - (R + 16 * U) * Math.sin(la) + fh * 0.36, 'c', fh, INKC);
     }
@@ -156,7 +174,8 @@ new p5((p) => {
       lab('$\\alpha$', P[0] + rr * Math.cos(la), P[1] - rr * Math.sin(la) + fh * 0.36, 'c', fh, INKC);
     }
     // the hand's grip and the force: a pull starts at P, a push (cos α < 0) ends at P
-    p.noStroke(); p.fill(107, 116, 128); p.circle(P[0], P[1], 13 * U);
+    p.stroke(255, 255, 255, 215); p.strokeWeight(1.5 * U); p.fill(107, 116, 128); p.circle(P[0], P[1], 13 * U);
+    p.noStroke(); p.fill(255, 255, 255, 110); p.circle(P[0] - 1.8 * U, P[1] - 2 * U, 4 * U);
     if (m.F > 0) {
       const len = m.F * L.SF, push = Math.cos(al) < -1e-9;
       const a = push ? [P[0] - fx * len, P[1] - fy * len] : P, b = push ? P : [P[0] + fx * len, P[1] + fy * len];
@@ -170,8 +189,15 @@ new p5((p) => {
   function chart(m, fh, U, k) {
     const C = L.C, x0 = C.x0, x1 = C.x1, yb = C.yb, yt = C.yt;
     if (narrow) { p.noStroke(); p.fill(255); p.rect(0, HN.pic, 600, HN.gra); p.stroke(220); p.strokeWeight(1); p.line(0, HN.pic, 600, HN.pic); }
-    else { p.noStroke(); p.fill(255); p.rect(L.W, 0, 600 - L.W, 400); p.stroke(220); p.strokeWeight(1); p.line(L.W, 0, L.W, 400); }
+    else { p.noStroke(); p.fill(255); p.rect(L.W, 0, 600 - L.W, 400); }
+    const c = p.drawingContext, eg = 9 * Math.max(1, U);                    // the picture's edge: a soft shadow on the chart's side
+    c.save(); const sh = narrow ? c.createLinearGradient(0, HN.pic, 0, HN.pic + eg) : c.createLinearGradient(L.W, 0, L.W + eg, 0);
+    sh.addColorStop(0, 'rgba(31,41,51,0.12)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh;
+    if (narrow) c.fillRect(0, HN.pic, 600, eg); else c.fillRect(L.W, 0, eg, 400);
+    c.restore();
+    if (!narrow) { p.stroke(220); p.strokeWeight(1); p.line(L.W, 0, L.W, 400); }
     const X = (r) => x0 + r / 0.40 * (x1 - x0 - 14), Y = (F) => yb - F / 300 * (yb - yt - 14);
+    grect(x0, Y(300), X(0.4) - x0, yb - Y(300), [[253, 252, 248], [248, 246, 239]], 0);                 // the plot area, like graph paper
     p.stroke(...RULEC); p.strokeWeight(1);
     const xt = [0.1, 0.2, 0.3, 0.4], yt_ = [100, 200, 300];
     for (const r of xt) p.line(X(r), yb, X(r), Y(300));
@@ -189,25 +215,40 @@ new p5((p) => {
     lab(__('yritykset'), 590, (narrow ? HN.pic : 0) + fh * 1.5, 'r', fh, INKC);
     for (const q of points) {
       const x = X(q.r), y = Y(q.F);
-      if (q.ok) { p.stroke(255); p.strokeWeight(2); p.fill(...GREEN); p.circle(x, y, 12 * Math.max(1, U * 0.9)); }
-      else { p.noFill(); p.stroke(...MUTED); p.strokeWeight(2.2); p.circle(x, y, 11 * Math.max(1, U * 0.9)); }
+      const D = Math.max(1, U * 0.9);
+      if (q.ok) {
+        p.noStroke(); p.fill(31, 41, 51, 40); p.circle(x + 1.2 * D, y + 1.8 * D, 13 * D);
+        p.stroke(255); p.strokeWeight(2); p.fill(...GREEN); p.circle(x, y, 12 * D);
+        p.noStroke(); p.fill(255, 255, 255, 105); p.circle(x - 1.8 * D, y - 2 * D, 3.6 * D);
+      } else {
+        p.noFill(); p.stroke(255, 255, 255, 220); p.strokeWeight(4.6); p.circle(x, y, 11 * D);
+        p.stroke(...MUTED); p.strokeWeight(2.2); p.circle(x, y, 11 * D);
+      }
     }
     // the current setting: a small red cross
     const cx = X(m.r), cy = Y(m.F), s = 6 * Math.max(1, U * 0.9);
+    p.stroke(255, 255, 255, 170); p.strokeWeight(3.8); p.line(cx - s, cy, cx + s, cy); p.line(cx, cy - s, cx, cy + s);
     p.stroke(...RED); p.strokeWeight(2); p.line(cx - s, cy, cx + s, cy); p.line(cx, cy - s, cx, cy + s);
   }
 
   function arrow(a, b, U) {
     const Lh = Math.hypot(b[0] - a[0], b[1] - a[1]); if (Lh < 1) return;
     const an = Math.atan2(b[1] - a[1], b[0] - a[0]), Hh = 13 * U;
+    p.stroke(255, 255, 255, 215); p.strokeWeight(6 * U); p.line(a[0], a[1], b[0] - Hh * 0.8 * Math.cos(an), b[1] - Hh * 0.8 * Math.sin(an));   // a white rim
     p.stroke(...RED); p.strokeWeight(3.6 * U); p.line(a[0], a[1], b[0] - Hh * 0.8 * Math.cos(an), b[1] - Hh * 0.8 * Math.sin(an));
-    p.noStroke(); p.fill(...RED);
+    p.stroke(255, 255, 255, 215); p.strokeWeight(1.2 * U); p.strokeJoin(p.MITER); p.fill(...RED);
     p.triangle(b[0], b[1], b[0] - Hh * Math.cos(an - 0.4), b[1] - Hh * Math.sin(an - 0.4), b[0] - Hh * Math.cos(an + 0.4), b[1] - Hh * Math.sin(an + 0.4));
+    p.strokeJoin(p.ROUND); p.noStroke();
   }
   function hex(c, r, th) {
-    p.fill(108, 117, 125); p.stroke(...INKC); p.strokeWeight(2);
+    const cx = p.drawingContext; cx.save();                                 // steel lit from above: the faces, the bolt's end, a glint
+    cx.fillStyle = lin(c[0], c[1] - r, c[0], c[1] + r, [[150, 160, 170], [108, 117, 125], [84, 92, 101]]);
+    cx.beginPath(); for (let i = 0; i < 6; i++) { const a = th + Math.PI / 6 + i * Math.PI / 3; cx.lineTo(c[0] + r * Math.cos(a), c[1] - r * Math.sin(a)); } cx.closePath(); cx.fill();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2);
     p.beginShape(); for (let i = 0; i < 6; i++) { const a = th + Math.PI / 6 + i * Math.PI / 3; p.vertex(c[0] + r * Math.cos(a), c[1] - r * Math.sin(a)); } p.endShape(p.CLOSE);
-    p.fill(138, 150, 163); p.strokeWeight(1.5); p.circle(c[0], c[1], r * 0.9);
+    p.fill(138, 150, 163); cx.fillStyle = lin(c[0], c[1] - r * 0.45, c[0], c[1] + r * 0.45, [[176, 186, 196], [138, 150, 163], [112, 124, 137]]); p.strokeWeight(1.5); p.circle(c[0], c[1], r * 0.9);
+    cx.restore();
+    p.noFill(); p.stroke(255, 255, 255, 150); p.strokeWeight(1.2); p.arc(c[0], c[1], r * 0.55, r * 0.55, Math.PI * 1.1, Math.PI * 1.5);
   }
   const dash = (pat) => p.drawingContext.setLineDash(pat);
 
@@ -217,6 +258,10 @@ new p5((p) => {
     const w = p.textWidth(s), x0 = align === 'r' ? x - w : align === 'c' ? x - w / 2 : x;
     p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * size, x1: x0 + w, y1: y + 0.25 * size });
+  }
+  function lin(x0, y0, x1, y1, stops) {                                    // a linear gradient of rgb stops
+    const gr = p.drawingContext.createLinearGradient(x0, y0, x1, y1);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`)); return gr;
   }
   function grect(x, y, w, h, stops, r = 4) {
     const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);

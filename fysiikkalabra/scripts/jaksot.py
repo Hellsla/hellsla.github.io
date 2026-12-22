@@ -296,6 +296,16 @@ def validate(icons=()):
 #                 "Source and licence" (unit ui "credit_label", "credit_more"); a credit with no short is shown whole) and "wide": true (the picture over the whole width of the page, for
 #                 a picture that opens a page), "size": "small" (at most 22,5 rem = 360 px wide on a wide screen) | "medium" (at most 32 rem) |
 #                 "default" (as without it; 71.7a, B 348); full width on a phone; not with "wide". Labels in an SVG are LaTeX in foreignObject (NOTES.md §3)
+#   kuvapari      (92.1) two pictures of one idea side by side on a wide screen (the same height, each in its own proportions) and one under the
+#                 other on a phone: "title", optional "lead", "images": [two of {"file", "width", "height", "alt", "caption", "credit"} as
+#                 for "kuva" and optionally "label" (a short heading over the picture) and "variants": [{"file", "width"}] (smaller copies of the
+#                 file, put into a srcset)], optional "note" (one line under both, e.g. that the scales differ) and "question" (one question to
+#                 the student). Only raster pictures (jpg, png, webp); every picture has its own credit and "Source and licence"
+#   kuvapiste     (92.2) one picture whose subject is a point smaller than a pixel (the Pale Blue Dot), given room: "title", optional "lead", "text": [paragraphs],
+#                 "image": as an image of "kuvapari" (a raster picture with "width", "height", "alt", "caption", "credit", optional "variants"), "marker":
+#                 {"x", "y" (0..1 of the picture, from its top left), "label"}: a ring and a name at the point, in the same place at every width, and
+#                 optional "zoom": {"file", "width", "height", "alt", "label"}: an enlarged crop of the point, small, in the picture's top left corner;
+#                 optional "question". Only a raster picture; the picture's source is its own credit
 #   taulukko      "head": [column heads], "rows": [[cells]] (the first cell of a row is its head), optional "caption" (read
 #                 aloud only), "note"
 #   vertailu      "head": [what is compared, one name per column], "rows": [{"label", "cells": [text | {"t", "rel"}]}] with
@@ -323,13 +333,15 @@ def validate(icons=()):
 # print opens it), "class" (e.g. "jk-why": the question set apart) and, for an ordered lista, "list_class": "jk-strip" (the steps
 # as numbered cards). A page without "stages" is drawn as before.
 BLOCKS = ("teksti", "lista", "kortit", "linkit", "pikavalikko", "nyt", "kokemukset", "sarakkeet", "johdanto", "polku", "ohjelinkit",
-          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "taulukko", "vertailu", "simulaatio", "avattava", "rata", "projektit", "logi", "lokirivi", "hero")
-SECTIONS = ("rata", "teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio", "projektit", "logi")
+          "kausi", "paivakirja", "periaate", "rinnakkain", "kappale", "taidot", "varoitukset", "roolit", "turva-aiheet", "loppulinkit", "kuva", "kuvapari", "kuvapiste", "taulukko", "vertailu", "simulaatio", "avattava", "rata", "projektit", "logi", "lokirivi", "hero")
+SECTIONS = ("rata", "kuvapari", "kuvapiste", "teksti", "lista", "kortit", "linkit", "nyt", "kokemukset", "sarakkeet", "ohjelinkit", "kausi", "paivakirja", "taidot", "roolit", "taulukko", "vertailu", "simulaatio", "projektit", "logi")
 OPEN_BLOCKS = ("teksti", "lista", "taulukko", "kappale")   # what an avattava may hold
 SIM_LEAD_WORDS = 30   # a simulation card's visible lead (inquiry.LEAD_WORDS)
 SIM_NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 SIMS = ROOT / "assets" / "sims"   # a unit's simulations: assets/sims/<unit id>/<name>/
 PICS = "kuvat"
+DOT_SIZES = "(min-width: 44rem) 40rem, 100vw"   # the Pale Blue Dot picture (92.2): at most 40 rem wide
+PAIR_SIZES = "(min-width: 44rem) 60vw, 100vw"   # a pair's pictures: the wider one takes about 55 % of the page on a wide screen (CI check_tsc_audit: shown width must not pass the file's)
 PIC_SIZES = ("small", "medium", "default")   # kuva "size" (71.7a): small ~22 rem, medium ~32 rem, default = as before
 RASTER = (".jpg", ".jpeg", ".png", ".webp")
 PIC_DIR = "pics/jaksot"        # where build.py puts a unit's raster pictures: pics/jaksot/<unit id>/<file>
@@ -514,7 +526,9 @@ def _pic(jid, b, lang, eager=False):
     if f.suffix.lower() == ".svg":
         svg = re.sub(r"^\s*(<\?xml[^>]*\?>\s*)?(<!--.*?-->\s*)*", "", f.read_text(), flags=re.S).strip()
         return f'<div class="kr-fig-pic" role="img" aria-label="{esc(b["alt"])}">{svg}</div>'
-    return (f'<div class="kr-fig-pic"><img src="{PIC_DIR}/{esc(jid)}/{esc(name)}" alt="{esc(b["alt"])}" width="{int(b["width"])}" '
+    vs = sorted(b.get("variants") or [], key=lambda v: v["width"]) + [{"file": name, "width": int(b["width"])}]
+    srcset = (f' srcset="' + ", ".join(f'{PIC_DIR}/{esc(jid)}/{esc(v["file"])} {int(v["width"])}w' for v in vs) + f'" sizes="{esc(b.get("sizes") or "100vw")}"') if len(vs) > 1 else ""
+    return (f'<div class="kr-fig-pic"><img src="{PIC_DIR}/{esc(jid)}/{esc(name)}"{srcset} alt="{esc(b["alt"])}" width="{int(b["width"])}" '
             f'height="{int(b["height"])}" ' + ('fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"') + '></div>')
 
 
@@ -682,6 +696,28 @@ def _block(jid, d, b, lang, ctx=None):
         credit = _credit(u, b.get("credit"))
         fid = (f' id="{esc(b["id"])}"' if b.get("id") else "") + (f' data-mission="{b["mission"]}"' if b.get("mission") else "")
         return f'<figure class="kr-fig{" kr-mission" if b.get("mission") else ""}{" kr-fig-wide" if b.get("wide") else ""}{" kr-fig-" + b["size"] if b.get("size") in ("small", "medium") else ""}"{fid}>{pic}<figcaption>{esc(b["caption"])}</figcaption>{credit}</figure>'
+    if t == "kuvapari":
+        figs = ""
+        for im in b["images"]:
+            im = dict(im, sizes=PAIR_SIZES)
+            head = f'<h3 class="kr-pair-label">{esc(im["label"])}</h3>' if im.get("label") else ""
+            figs += (f'<figure class="kr-fig kr-pair-fig" style="--ar:{im["width"] / im["height"]:.3f}">{head}{_pic(jid, im, lang)}'
+                     f'<figcaption>{esc(im["caption"])}</figcaption>{_credit(u, im.get("credit"))}</figure>')
+        cols = " ".join(f"minmax(0,{im['width'] / im['height']:.3f}fr)" for im in b["images"])
+        inner = (f'<div class="kr-pair-grid" style="--cols:{cols}">{figs}</div>'
+                 + (f'<p class="kr-pair-note">{esc(b["note"])}</p>' if b.get("note") else "")
+                 + (f'<p class="kr-pair-q">{esc(b["question"])}</p>' if b.get("question") else ""))
+        return _sec(b["id"], b["title"], inner, b.get("lead", ""), "kr-pair")
+    if t == "kuvapiste":
+        im, m, z = b["image"], b["marker"], b.get("zoom")
+        zoom = (f'<div class="kr-dot-zoom"><img src="{PIC_DIR}/{esc(jid)}/{esc(z["file"])}" alt="{esc(z["alt"])}" width="{int(z["width"])}" height="{int(z["height"])}" '
+                f'loading="lazy" decoding="async"><span>{esc(z["label"])}</span></div>') if z else ""
+        mark = (f'<span class="kr-dot-mark" style="--x:{float(m["x"]) * 100:.2f}%;--y:{float(m["y"]) * 100:.2f}%"><span class="kr-dot-ring" aria-hidden="true"></span>'
+                f'<span class="kr-dot-label">{esc(m["label"])}</span></span>')
+        fig = (f'<figure class="kr-fig kr-dot-fig"><div class="kr-dot-frame">{_pic(jid, dict(im, sizes=DOT_SIZES), lang)}{mark}{zoom}</div>'
+               f'<figcaption>{esc(im["caption"])}</figcaption>{_credit(u, im.get("credit"))}</figure>')
+        inner = fig + "".join(f'<p class="kr-dot-text">{esc(x)}</p>' for x in b.get("text", [])) + (f'<p class="kr-pair-q">{esc(b["question"])}</p>' if b.get("question") else "")
+        return _sec(b["id"], b["title"], inner, b.get("lead", ""), "kr-dot")
     if t == "taulukko":
         return _sec(b["id"], b["title"], _table_html(b, b.get("caption") or b["title"]), b.get("lead", ""))
     if t == "simulaatio": return _sim_card(jid, b, lang)
@@ -1155,6 +1191,39 @@ def validate_pages(jid, taken=()):
                 if b.get("from") == ITEMS:
                     if not list(item_dir(jid).glob("*.json")): errs.append(f"{bw}: from {ITEMS}, but jaksot/{jid}/{ITEMS}/ has no .json file")
                 elif not (isinstance(b.get("cards"), list) and b["cards"] and all(c.get("title") and c.get("text") for c in b["cards"])): errs.append(f'{bw}: cards with title and text, or "from": "{ITEMS}"')
+            if b["type"] == "kuvapari":
+                ims = b.get("images")
+                if not (isinstance(ims, list) and len(ims) == 2): errs.append(f"{bw}: a picture pair has exactly two images")
+                for k, im in enumerate(ims if isinstance(ims, list) else []):
+                    iw = f"{bw} image {k + 1}"
+                    if not (isinstance(im, dict) and im.get("alt") and im.get("caption") and im.get("credit")): errs.append(f"{iw}: alt, caption and credit are required (92.1: every picture has its source)"); continue
+                    names = [im.get("file") or ""] + [v.get("file", "") for v in im.get("variants", []) if isinstance(v, dict)]
+                    for nm in names:
+                        f = DIR / jid / PICS / nm
+                        if pathlib.Path(nm).suffix.lower() not in RASTER or not f.is_file(): errs.append(f"{iw}: {nm!r} is a jpg, png or webp of jaksot/{jid}/{PICS}/")
+                        elif f.stat().st_size > MAX_RASTER: errs.append(f"{iw}: {nm} is over {MAX_RASTER // 1000} kB")
+                    if not all(isinstance(im.get(k2), int) and im[k2] > 0 for k2 in ("width", "height")): errs.append(f"{iw}: a raster picture has width and height in pixels")
+                    if not all(isinstance(v, dict) and isinstance(v.get("width"), int) and v["width"] > 0 for v in im.get("variants", [])): errs.append(f"{iw}: a variant is {{file, width}}")
+                    c = im["credit"]
+                    if not (isinstance(c, dict) and isinstance(c.get("text"), str) and c["text"] and set(c) <= {"text", "url", "short"} and str(c.get("url") or "https://").startswith("https://")
+                            and (c.get("short") is None or (isinstance(c["short"], str) and c["short"].strip() and len(c["short"]) <= 60))):
+                        errs.append(f'{iw}: credit is {{"text", "url"?, "short"?}} with an https url and a short name of at most 60 characters')
+            if b["type"] == "kuvapiste":
+                im, m, z = b.get("image"), b.get("marker"), b.get("zoom")
+                if not (isinstance(im, dict) and im.get("alt") and im.get("caption") and im.get("credit")): errs.append(f"{bw}: image needs alt, caption and credit (92.2: the picture has its source)"); continue
+                for nm in [im.get("file") or ""] + [v.get("file", "") for v in im.get("variants", []) if isinstance(v, dict)] + ([z.get("file", "")] if isinstance(z, dict) else []):
+                    f = DIR / jid / PICS / nm
+                    if pathlib.Path(nm).suffix.lower() not in RASTER or not f.is_file(): errs.append(f"{bw}: {nm!r} is a jpg, png or webp of jaksot/{jid}/{PICS}/")
+                    elif f.stat().st_size > MAX_RASTER: errs.append(f"{bw}: {nm} is over {MAX_RASTER // 1000} kB")
+                if not all(isinstance(im.get(k2), int) and im[k2] > 0 for k2 in ("width", "height")): errs.append(f"{bw}: the image has width and height in pixels")
+                if not (isinstance(m, dict) and all(isinstance(m.get(k2), (int, float)) and 0 <= m[k2] <= 1 for k2 in ("x", "y")) and isinstance(m.get("label"), str) and m["label"].strip()):
+                    errs.append(f'{bw}: marker is {{"x", "y" (0..1), "label"}}: the point must be marked at every width')
+                if z is not None and not (isinstance(z, dict) and z.get("alt") and z.get("label") and all(isinstance(z.get(k2), int) and z[k2] > 0 for k2 in ("width", "height"))):
+                    errs.append(f"{bw}: zoom has file, width, height, alt and label")
+                c = im["credit"]
+                if not (isinstance(c, dict) and isinstance(c.get("text"), str) and c["text"] and set(c) <= {"text", "url", "short"} and str(c.get("url") or "https://").startswith("https://")
+                        and (c.get("short") is None or (isinstance(c["short"], str) and c["short"].strip() and len(c["short"]) <= 60))):
+                    errs.append(f'{bw}: credit is {{"text", "url"?, "short"?}} with an https url and a short name of at most 60 characters')
             if b["type"] == "kuva":
                 nm = b.get("file") or ""; ext = pathlib.Path(nm).suffix.lower()
                 if not (b.get("alt") and b.get("caption")): errs.append(f"{bw}: a picture has alt (its text alternative) and a caption")

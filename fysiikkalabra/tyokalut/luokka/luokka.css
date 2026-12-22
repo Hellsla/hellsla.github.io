@@ -45,7 +45,9 @@ h1,h2,h3{font-family:var(--head);font-weight:900;line-height:1.2;margin:0;color:
 .luokka-lang a:hover{background:var(--pink-soft)}
 @media (min-width:56rem){
     .luokka-tools{order:2;flex:1 1 auto;overflow:visible}
-  .luokka-tools ul{flex-wrap:wrap}
+  .luokka-tools ul{flex-wrap:wrap;gap:.2rem}
+  .luokka-tools a{padding:.3rem .5rem .3rem .4rem;font-size:.875rem;gap:.35rem}
+  .luokka-tools svg{width:1.25rem;height:1.25rem}
   .luokka-lang{order:3}
 }
 

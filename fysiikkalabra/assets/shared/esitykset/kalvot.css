@@ -363,3 +363,12 @@ iframe.bgframe,.slide iframe[data-src]{pointer-events:none}
 .bar button.kv-mode{font-size:14px;padding:0 14px}
 .kv-read .bar button.kv-mode{background:var(--accent);color:var(--on-accent)}
 @media print{.kv-toc{display:none!important}}
+
+/* ---------- notes (work queue 87.5): a deck with data-kalvot="notes"; the note under the slide, and in reading mode the explanation of the slide ---------- */
+.kv-notes{flex:none;box-sizing:border-box;max-width:1180px;width:100%;margin:8px auto 0;max-height:26vh;overflow:auto;padding:10px 14px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;font:16px/1.45 var(--sans)}
+.kv-notes[hidden]{display:none}
+.bar button.kv-nbtn[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+@media (max-width:759px){.bar button.kv-nbtn{display:none}}
+.kv-notes-on.kv-read .slide .notes{display:block;margin:1em 0 0;padding:.7em .9em;border-left:4px solid var(--accent);background:var(--soft);color:var(--ink);font-size:.82em;line-height:1.45;border-radius:0 8px 8px 0}
+.kv-notes-on.kv-read .slide .notes::before{content:attr(data-kv-label);display:block;font:700 .75em/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--hot-text);margin-bottom:.35em}
+@media print{.kv-notes{display:none!important}.kv-notes-on .slide .notes{display:none!important}}

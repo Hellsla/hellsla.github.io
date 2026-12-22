@@ -84,10 +84,11 @@ new p5((p) => {
       const a = 90 + 165 * Math.min(1, S.I / 2);
       for (const s of [-1, 1]) for (const f of [0.45, 0.8]) {
         const yi = yc + s * f * rp * 0.55, yo = yc + s * (rp + (f > 0.5 ? 34 : 18) * sk);
-        p.noFill(); p.stroke(...FIELD, a); p.strokeWeight(2.5 * sk);
-        p.bezier(x1 - 4, yi, x1 + 70 * f + 30, yi + s * 2, x1 + 40, yo, (x0 + x1) / 2, yo);
-        p.noFill(); p.stroke(...FIELD, a); p.strokeWeight(2.5 * sk);
-        p.bezier(x0 + 4, yi, x0 - 70 * f - 30, yi + s * 2, x0 - 40, yo, (x0 + x1) / 2, yo);
+        for (const [col, w] of [[[255, 255, 255, 150], 5.2 * sk], [[...FIELD, a], 2.5 * sk]]) {   // each line on a pale edge
+          p.noFill(); p.stroke(...col); p.strokeWeight(w);
+          p.bezier(x1 - 4, yi, x1 + 70 * f + 30, yi + s * 2, x1 + 40, yo, (x0 + x1) / 2, yo);
+          p.bezier(x0 + 4, yi, x0 - 70 * f - 30, yi + s * 2, x0 - 40, yo, (x0 + x1) / 2, yo);
+        }
         arrowHead((x0 + x1) / 2, yo, -sgn, FIELD, a);        // outside the field runs back from N to S
       }
       for (const dy of [-0.55, 0, 0.55]) { p.stroke(...FIELD, a); p.strokeWeight(2.5 * sk); p.line(x0 - 10, yc + dy * rp, x1 + 10, yc + dy * rp); }
@@ -95,12 +96,21 @@ new p5((p) => {
     }
     // back strands of the turns, the tube, the front strands
     const turns = S.N / 20, step = (x1 - x0) / turns;
-    p.stroke(...COPPER, 110); p.strokeWeight(2 * sk);
+    const c = p.drawingContext;
+    c.save(); c.translate((x0 + x1) / 2, yc + rp + 7 * sk); c.scale(1, 0.09);                    // the coil's soft shadow on the table
+    const sh = c.createRadialGradient(0, 0, 4, 0, 0, (x1 - x0) * 0.56); sh.addColorStop(0, 'rgba(31,41,51,0.30)'); sh.addColorStop(1, 'rgba(31,41,51,0)');
+    c.fillStyle = sh; c.beginPath(); c.arc(0, 0, (x1 - x0) * 0.56, 0, 2 * Math.PI); c.fill(); c.restore();
+    p.stroke(...COPPER.map((q) => q * 0.8), 120); p.strokeWeight(2 * sk);
     for (let i = 0; i < turns; i++) { const x = x0 + (i + 0.5) * step; p.line(x + step * 0.3, yc - rp, x - step * 0.3, yc + rp); }
-    p.noStroke(); p.fill(...TUBE, 170); p.rect(x0, yc - rp * 0.82, x1 - x0, rp * 1.64);
+    c.save();                                                                                   // the tube: clear plastic, a band of light along it
+    const tg = c.createLinearGradient(0, yc - rp * 0.82, 0, yc + rp * 0.82), tc = (al) => `rgba(${TUBE.join(',')},${al})`;
+    tg.addColorStop(0, tc(0.78)); tg.addColorStop(0.2, 'rgba(255,255,255,0.72)'); tg.addColorStop(0.42, tc(0.52)); tg.addColorStop(1, tc(0.86));
+    c.fillStyle = tg; c.fillRect(x0, yc - rp * 0.82, x1 - x0, rp * 1.64); c.restore();
     p.noFill(); p.stroke(...TUBEE); p.strokeWeight(1.5 * sk); p.rect(x0, yc - rp * 0.82, x1 - x0, rp * 1.64);
-    p.stroke(...COPPER); p.strokeWeight(3 * sk);
-    for (let i = 0; i < turns; i++) { const x = x0 + (i + 0.5) * step; p.line(x - step * 0.3, yc - rp, x + step * 0.3, yc + rp); }
+    for (const [col, w, dx] of [[COPPER.map((q) => q * 0.62), 3 * sk + 1.6, 0], [COPPER, 3 * sk, 0], [[255, 226, 190, 200], 0.9 * sk, -0.8 * sk]]) {   // front strands: round copper wire, lit from the left
+      p.stroke(...col); p.strokeWeight(w);
+      for (let i = 0; i < turns; i++) { const x = x0 + (i + 0.5) * step + dx; p.line(x - step * 0.3, yc - rp, x + step * 0.3, yc + rp); }
+    }
     // current marks moving along every other front strand (down when sgn > 0)
     if (on) {
       p.noStroke(); p.fill(...CURR);
@@ -109,6 +119,7 @@ new p5((p) => {
         for (const u of [t, (t + 0.5) % 1]) {
           const px = x - step * 0.3 + u * step * 0.6, py = yc - rp + u * 2 * rp;
           p.circle(px, py, 6 * sk);
+          p.fill(255, 255, 255, 210); p.circle(px - 1.1 * sk, py - 1.1 * sk, 2 * sk); p.fill(...CURR);
         }
       }
       for (const i of [0, Math.max(0, Math.floor(turns) - 1)]) {   // a current arrow on the first and last strand
@@ -118,12 +129,16 @@ new p5((p) => {
     }
     // the probe on its rod, entering from the right along the axis
     const px = XP(S.x);
+    p.stroke(...IRONC.map((q) => q * 0.72)); p.strokeWeight(4 * sk + 1.2); p.line(px + 6 * sk, yc, 600, yc);   // the rod: a steel bar with a line of light
     p.stroke(...IRONC); p.strokeWeight(4 * sk); p.line(px + 6 * sk, yc, 600, yc);
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1 * sk); p.line(px + 8 * sk, yc - 1 * sk, 600, yc - 1 * sk);
     if (on) {   // poles: the end the field leaves is N
       const xr = x1 + 22 * sk, xl = x0 - 22 * sk;
       pole(sgn > 0 ? xr : xl, 'N'); pole(sgn > 0 ? xl : xr, 'S');
     }
-    p.fill(...ALU); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.rect(px - 7 * sk, yc - 5 * sk, 14 * sk, 10 * sk, 2 * sk);
+    c.save(); const pg = c.createLinearGradient(0, yc - 5 * sk, 0, yc + 5 * sk);
+    pg.addColorStop(0, rgb(ALU.map((q) => Math.min(255, q + 30)))); pg.addColorStop(0.5, rgb(ALU)); pg.addColorStop(1, rgb(ALU.map((q) => q * 0.74)));
+    c.fillStyle = pg; c.strokeStyle = rgb(INKC); c.lineWidth = 1.5 * sk; c.beginPath(); c.roundRect(px - 7 * sk, yc - 5 * sk, 14 * sk, 10 * sk, 2 * sk); c.fill(); c.stroke(); c.restore();
     p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([4 * sk, 4 * sk]);
     p.line(px, yc - 8 * sk, px, G.probeLab + 0.5 * fh); p.drawingContext.setLineDash([]);
     lab('$B = ' + tx(B, 2) + '\\,\\text{mT}$', px, G.probeLab, 'c', INKC);
@@ -136,7 +151,10 @@ new p5((p) => {
 
   function pole(x, letter) {
     const r = 11 * sk;
-    p.fill(...(letter === 'N' ? NPOLE : SPOLE)); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.circle(x, G.yc, 2 * r + 8 * sk);
+    const c = p.drawingContext, col = letter === 'N' ? NPOLE : SPOLE, rr = r + 4 * sk;
+    c.save(); const g = c.createRadialGradient(x - 0.35 * rr, G.yc - 0.4 * rr, rr * 0.1, x, G.yc, rr);
+    g.addColorStop(0, 'rgb(255,255,255)'); g.addColorStop(0.5, rgb(col)); g.addColorStop(1, rgb(col.map((q) => q * 0.86)));
+    c.fillStyle = g; c.strokeStyle = rgb(INKC); c.lineWidth = 1.5 * sk; c.beginPath(); c.arc(x, G.yc, rr, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
     lab('$\\text{' + letter + '}$', x, G.yc + 0.36 * fh, 'c', INKC, true);
   }
 
@@ -173,13 +191,17 @@ new p5((p) => {
     lab('$B\\,(\\text{mT})$', ox + 12 * sk, gy1 - 14 * sk, 'l', INKC);
     lab('$x\\,(\\text{cm})$', 596, G.xlab, 'r', INKC);
     // the curve
-    p.noFill(); p.stroke(...FIELD); p.strokeWeight(3 * sk); p.beginShape();
-    for (let j = 0; j <= 240; j++) { const x = -30 + j * 0.25; p.vertex(GX(x), GY(Math.abs(field(S.N, S.I, lm, x / 100)) * 1e3)); }
-    p.endShape();
+    for (const [col, w] of [[[...FIELD, 40], 8 * sk], [FIELD, 3 * sk]]) {                        // a soft glow under the curve
+      p.noFill(); p.stroke(...col); p.strokeWeight(w); p.beginShape();
+      for (let j = 0; j <= 240; j++) { const x = -30 + j * 0.25; p.vertex(GX(x), GY(Math.abs(field(S.N, S.I, lm, x / 100)) * 1e3)); }
+      p.endShape();
+    }
     const x = GX(S.x), y = GY(B);
     p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([5 * sk, 5 * sk]);
     p.line(x, y, x, oy); p.line(ox, y, x, y); p.drawingContext.setLineDash([]);
+    p.noStroke(); p.fill(...FIELD, 46); p.circle(x, y, 34 * sk);
     p.fill(...FIELD); p.stroke(255); p.strokeWeight(2 * sk); p.circle(x, y, 12 * sk);
+    p.noStroke(); p.fill(255, 255, 255, 170); p.circle(x - 1.6 * sk, y - 1.6 * sk, 3.4 * sk);
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(x, y, 22 * sk);
   }
 
@@ -192,6 +214,7 @@ new p5((p) => {
     p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * fh, x1: x0 + w, y1: y + 0.25 * fh });
   }
+  const rgb = (q) => `rgb(${q.map((v) => Math.round(v)).join(',')})`;
   function grect(x, y, w, h, stops) {
     const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);
     stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));

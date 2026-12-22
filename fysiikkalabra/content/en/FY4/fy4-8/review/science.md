@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: bcb24263354b3e3b
+CONTENT-HASH: 10526e62df0ad89a
 
 ## Blocking
 
 ## Polish
-- lesson.md:249–256 — the symbol $W$ means the total work in the work principle and only the work of forces other than the weight in the work–energy principle. Both are defined where they are used, but one subscript (for example $W_\text{other}$ in the second formula and the summary) would keep a student from substituting $mgh$ twice.
-- lesson.md:191, 236 — the text cites "the chapter *Work and energy*" for the earlier idea of work. Check that a chapter with this exact title exists in the course sequence; the prerequisite slot names only *Kinetic energy, potential energy and mechanical energy*.
-- inquiry.json simulaatio `model` — the constant $F_\text{res}$ also stands for air resistance, which really grows with speed. The text says "constant in magnitude", so this is a fair simplification (C). A half-sentence saying that real air resistance grows with speed would remove any doubt.
+- assets/sims/fy4/fy4-8/sim.js:1070-1072 — the new background hills reach about 2–4 m above the ground line, in the band of the 5 m tick and the low supports. They are pale and lie behind the track, so they do not mislead, but a student could take the hill line as a height reference. Optional: keep them below about 1.5 m, or paler still.
 
 ## Checked
-- I recomputed every number independently in one script. Each number matched lesson-answers.py, the text and the feedback: sim $v_\text{bottom}$ $14.0\,\text{m/s}$ for every mass and both tracks. For $F_\text{res} = 100$ and $200\,\text{N}$ I solved $h_2$ and $s$ from the energy balance on the curved track: $8.79\,\text{m}$, $47.4\,\text{m}$, $-4.74\,\text{kJ}$ and $7.66\,\text{m}$, $45.9\,\text{m}$, $-9.19\,\text{kJ}$. Mechanical energy goes from $39.2$ to $30.1\,\text{kJ}$.
-- Worked example: $924.16\,\text{J}$, $1569.6\,\text{J}$, $W = -645\,\text{J}$, $9.90\,\text{m/s}$, $41\,\%$, $27\,\text{N}$ against $314\,\text{N}$. It is solved symbolically first, uses two significant figures with the reason given, and the reasonableness check is a real check.
-- Cart example ($36\,\text{J}$, $6.0\,\text{m/s}$), siirto ($4.85\,\text{m/s}$ and the mistake values $23.544$, $3.431$, $11.772$), check-2 ($14.7\,\text{m/s}$; mistakes $18.79$, $11.72$, $215.82$), virhe ($43.6\,\text{J}$, $4.2$, $6.4$, $5.4\,\text{m/s}$): all correct.
-- The derivation $a\,\Delta x = \tfrac12(v_2^2 - v_1^2)$ uses signed velocities, and the text says when displacement and distance differ. The condition for $W = Fs$ is stated: a constant force, motion in one direction.
-- The work–energy principle and conservation law are stated with their conditions. The normal force does no work, and the weight is the conservative force. Energy goes to internal energy and is never described as "heat".
-- Predictions, experiment questions and checks: each has exactly one correct option, and every distractor's feedback says correctly why it is wrong.
-- Experiments 1–3 lock $h_1$, $F$, $m$ and the track so that only the named parameter varies. `simState` exposes `vpohja`, `h2`, `s` and `dEm`.
-- sim.js: RK4 integration of $a = -g\,dy/du - F/m$, with $W = -F s$ from the definition. The run stops at the first stop. With the controls' ranges the $W$ bar cannot exceed $E_\text{mek0}$. The rounded-joint assumption at the $45^\circ$ kink is stated.
-- Figure laakso: point 2 is at half height and the bars are $35 + 35$. The arrow lengths are in the ratio $\approx 1/\sqrt2$, as they should be. In figure palkit, said to be to scale, $160 - 64 = 96$ px matches. In figure tyo, $\overline{F}$, $\overline{F}_\mu$ and $\overline{N}$ point the right way and the signs are right.
-- Exit ticket and check-3 model answer agree with the theory.
+- Read the whole packet: course goals and scope, the slot, glossary, inquiry brief, lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, the guardrails and the report rules.
+- `git diff origin/main...HEAD -- assets/sims/fy4/fy4-8/sim.js`: only drawing changed (sky and grass gradients, hills, supports, rail shading, riders, wheels, the arrow drawn with canvas paths, bar gradients, the panel edge). `geo`, `rampLen`, `step` (RK4, 2 ms), `restart`, `P`, the controls, the adapter and `simState` are unchanged.
+- Bars: `bar()` keeps the lengths Ep·k, Ek·k, Em·k and min(−W·k, bot−zero) on one scale. A bar under 0.5 px is skipped, so a zero value still shows as zero. W still points down from the zero line, and the zero line is now drawn over the bars' feet.
+- Velocity arrow: the length is still ∝ |v| (minimum 10 px) and points along the tangent G.ang from above the car. The head length is min(10U, 0.75 Lv), so a short arrow is not all head.
+- Car geometry: still drawn at (X(G.x), Y(G.y)) and rotated by −G.ang, so it sits on the computed track point.
+- One script recomputed every number with my own energy model (h2 solved by bisection from mgh1 − F·s = mgh2), next to lesson-answers.py: v_bottom 14.0 m/s for 400 and 800 kg and on the straight track (sim 14.01), h2 8.79 / 7.66 m, s 47.4 / 45.9 m, ΔE_mech −4.74 / −9.19 kJ = −F·s, E_mech 39.2 → 30.1 kJ, cart 6.0 m/s.
+- The same script: worked example W = −645.44 J ≈ −6.5·10² J, frictionless 9.90 m/s, 41 %, 27 N against a weight of 314 N; Find the error 4.2 / 6.4 / 5.4 m/s; transfer task 4.852 m/s (17 km/h) and its mistakes 23.544 / 3.431 / 11.772; check 2 14.69 m/s (53 km/h) and its mistakes 18.79 / 11.72 / 215.82.
+- In inquiry.json each choice has exactly one correct option, every distractor's feedback says why it is wrong, and the experiments lock h1/F/rata, h1/m/rata and h1/m/F. The keys vpohja, h2, s and dEm exist in simState.
+- Screenshots fy4-8-sim-1280.png and fy4-8-exp-exp-2-390-1.png: the layout and the bars are readable and the scale is consistent.
+- Hash at the start and at the end: 10526e62df0ad89a.

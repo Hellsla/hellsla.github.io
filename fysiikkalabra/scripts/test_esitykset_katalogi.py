@@ -30,7 +30,7 @@ for d in cat:
     if d["kind"] == "slides":
         check(f"counts:{d['id']}", (d["slides"], d["steps"]) == (t.get("slides"), t.get("steps")), f"{d['slides']} slides, {d['steps']} steps; the baseline has {t.get('slides')}, {t.get('steps')}")
     check(f"langs:{d['id']}", d["langs"] == ["fi", "en"], str(d["langs"]))
-check("kehitystyon-organisointi counts its scenes", by["kehitystyon-organisointi"]["kind"] == "scenes" and by["kehitystyon-organisointi"]["slides"] == 10)
+check("kehitystyon-organisointi counts its scenes", by["kehitystyon-organisointi"]["kind"] == "scenes" and by["kehitystyon-organisointi"]["slides"] == 11)
 errs = esitykset.validate(cat); check("the presentations pass validate()", not errs, "; ".join(errs[:3]))
 
 # --- the page

@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ad5c1ea54563fc5f
+CONTENT-HASH: b3398921a8aaa1ca
 
 ## Blocking
 None.
 
 ## Polish
-- Lohkot 2 ja 3 vastataan juuri edellä luetusta virkkeestä; harkitse muunnelmaa (esim. 100 km maanpinnan yläpuolella tai 3r), jotta oppilas soveltaa eikä muista. Ei estävä.
-- Stop blocks have the same wording across fi, en and fi-easy (fi-easy answer 1 in simpler sentences); language clean in each.
+- Simulaation tähtitaustan tekstit (50 µN, 20 nm/s² -mittakaavat) ovat pienellä 390 px:n kuvalla tummaa taustaa vasten hieman pieniä mutta luettavia; ei muutostarvetta.
 
 ## Checked
-Scope: only the 3 pysahdy blocks (teacher 2026-11-20).
-1. Omena/Maa-kappaleen jälkeen: sopii, fysiikka oikein (a = F/m, Kuun massa pienempi). Vastattavissa luetusta kappaleesta; kuvateksti kertoo voimien olevan yhtä suuret, joten kysymys on reilu siirto, ei paljastus.
-2. Pallosymmetriakappaleen jälkeen: oikein (Maan säde noin 6378 km, ekvaattorilla). Kappaleen viimeinen virke kertoo vastauksen, joten tämä on muistamista, ei päättelyä.
-3. Kuvaajan jälkeen: 417/4 = 104,25, vastaa kuvaajaa; vastattavissa. Katkoviivamerkintä 2r => F/4 ja edeltävä teksti melkein antavat vastauksen, joten tehtävä on helppo.
-Placement sensible (after each paragraph); nothing later pre-empted that I could find in the packet. Rendering comes from scripts/stopthink.py; I did not open it in a browser, and the packet has no capture of opened answers at 360 px.
-
-## Vanhan sisällön löydökset
-None noted.
+Full review triggered by sim.js graphics change only (shading, gradients, backdrop); no text, numbers or UI meant to change.
+- Sim at 1280 and 390 px: m1/m2 labels, F and a arrows (red force, orange acceleration, each also labelled with symbol and legend scale), r dimension line and graph axes all legible against the dark backdrop; colour never alone. Shaded spheres stay recognisable as bodies, uncluttered; the graph point is clear.
+- Mass spheres still drawn to scale as the caption says; arrow lengths still readable against the new background.
+- Learning path, predictions, experiments (variable control, Alkutila/Vakiona/Muutetaan), theory, exercises and exit ticket unchanged and consistent with FY5 slot goals (gravitaatiolaki, kenttä, painovoima); inquiry tests 111 passed. No premature disclosure; experiment can refute prediction 1 (only m2 varied, readout shows F1=F2, a differ).
+- Finnish in the viewed captures correct. Did not open the preview in a browser; judged from captures.

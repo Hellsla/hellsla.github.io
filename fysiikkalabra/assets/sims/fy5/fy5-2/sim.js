@@ -87,8 +87,11 @@ new p5((p) => {
   // --- the situation picture: wall, floor with a metre scale, two trestles, the plank and the box ---
   function situation(M, fh) {
     const H = LAY.sitH, FLOOR = H - (narrow ? 62 : 40), SUP = narrow ? 56 : 46, TH = narrow ? 15 : 12, yb = FLOOR - SUP;
-    grect(0, 0, 600, FLOOR, [[236, 242, 247], [222, 230, 238]], 0);
-    grect(0, FLOOR, 600, H - FLOOR, [[241, 223, 181], [233, 201, 138]], 0);
+    grect(0, 0, 600, FLOOR, [[238, 244, 249], [228, 236, 243], [216, 226, 236]], 0);
+    const c = p.drawingContext;
+    c.save(); const lg = c.createRadialGradient(300, FLOOR * 0.45, 20, 300, FLOOR * 0.45, 340);         // a soft light on the wall
+    lg.addColorStop(0, 'rgba(255,255,255,0.6)'); lg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(0, 0, 600, FLOOR); c.restore();
+    grect(0, FLOOR, 600, H - FLOOR, [[226, 204, 152], [241, 223, 181], [233, 201, 138]], 0);          // the floor, shaded under the wall
     p.stroke(...INKC); p.strokeWeight(2 * U); p.line(0, FLOOR, 600, FLOOR);
     // the floor scale in metres under the plank
     p.strokeWeight(1.5 * U); p.stroke(...MUTEDC);
@@ -99,7 +102,9 @@ new p5((p) => {
     // the trestles: wooden blocks with a numbered face
     for (const [x, nr] of [[M.x1, 1], [M.x2, 2]]) {
       const w = (narrow ? 34 : 28);
-      grect(X(x) - w / 2, yb, w, SUP, [[200, 160, 95], [169, 122, 53]], 3);
+      p.noStroke(); p.fill(31, 41, 51, 34); p.ellipse(X(x) + 3 * U, FLOOR + 2 * U, w + 14 * U, 5 * U);   // its shadow on the floor
+      grect(X(x) - w / 2, yb, w, SUP, [[214, 176, 110], [190, 146, 78], [160, 114, 48]], 3);
+      p.stroke(255, 236, 196, 150); p.strokeWeight(1 * U); p.line(X(x) - w / 2 + 2.5, yb + 3, X(x) - w / 2 + 2.5, yb + SUP - 3);   // light on its left edge
       p.noStroke(); p.fill(246, 241, 230); p.rect(X(x) - w / 2 + 4 * U, yb + 6 * U, w - 8 * U, fh * 1.2, 2);
       lab(`$${nr}$`, X(x), yb + 6 * U + fh * 0.95, 'c', fh, INKC);
     }
@@ -109,14 +114,19 @@ new p5((p) => {
       const xs = M.tip === 2 ? M.x2 : M.x1, far = M.tip === 2 ? L - xs : xs, ang = Math.asin(Math.min(0.95, SUP / (far * LAY.PX)));
       p.translate(X(xs), yb); p.rotate(M.tip === 2 ? ang : -ang); p.translate(-X(xs), -yb);
     }
-    grect(X(0), yb - TH, L * LAY.PX, TH, [[233, 201, 138], [200, 160, 95]], 2);
-    p.stroke(169, 122, 53); p.strokeWeight(1 * U); for (let x = X(0) + 30; x < X(L) - 20; x += 64) p.line(x, yb - TH * 0.55, x + 30, yb - TH * 0.55);
+    p.noStroke(); p.fill(31, 41, 51, 24); p.rect(X(0) + 5 * U, yb, L * LAY.PX - 4 * U, 4 * U, 2);         // the plank's shadow on the trestles and the wall
+    grect(X(0), yb - TH, L * LAY.PX, TH, [[244, 216, 156], [226, 190, 124], [196, 154, 88]], 2);
+    p.stroke(169, 122, 53, 170); p.strokeWeight(1 * U);
+    for (let x = X(0) + 30; x < X(L) - 20; x += 64) { p.line(x, yb - TH * 0.55, x + 30, yb - TH * 0.55); if (x + 46 < X(L) - 6) p.line(x + 22, yb - TH * 0.28, x + 46, yb - TH * 0.28); }
+    p.stroke(255, 240, 204, 190); p.strokeWeight(1.2 * U); p.line(X(0) + 3, yb - TH + 1.6 * U, X(L) - 3, yb - TH + 1.6 * U);   // light along its top edge
     // the plank's own centre of mass: the quartered disc
     cmark(X(xL), yb - TH / 2, 6 * U);
     if (M.mk > 0) {
       const [bw, bh] = boxSize(M.mk), bx = X(M.xk);
-      grect(bx - bw / 2, yb - TH - bh, bw, bh, [[217, 178, 106], [190, 150, 85]], 3);
+      grect(bx - bw / 2, yb - TH - bh, bw, bh, [[228, 192, 124], [206, 166, 98], [182, 140, 76]], 3);    // a cardboard box, lit from above
       p.stroke(169, 122, 53); p.strokeWeight(1.5 * U); p.line(bx - bw / 2 + 3, yb - TH - bh + bh * 0.3, bx + bw / 2 - 3, yb - TH - bh + bh * 0.3);
+      p.noStroke(); p.fill(240, 226, 190, 200); p.rect(bx - bw * 0.09, yb - TH - bh + 1.5, bw * 0.18, bh * 0.3 - 2);   // the tape over its lid
+      p.stroke(255, 240, 204, 170); p.strokeWeight(1 * U); p.line(bx - bw / 2 + 3, yb - TH - bh + 2 * U, bx + bw / 2 - 3, yb - TH - bh + 2 * U);
     }
     p.pop();
     // the plumb line through the common centre of mass, down to the floor
@@ -133,10 +143,13 @@ new p5((p) => {
   function diagram(M, fh) {
     // one force scale per box mass: the largest possible support force, the whole weight G + F_k, just fits
     const H = LAY.diaH, S = LAY.room / (M.G + M.Fk), TH = narrow ? 18 : 14, cy = LAY.cy, top = cy - TH / 2, bot = cy + TH / 2;
-    p.noStroke(); p.fill(255); p.rect(0, 0, 600, H);
+    grect(0, 0, 600, H, [[255, 255, 255], [246, 248, 251]], 0);
+    const c = p.drawingContext; c.save(); const sh = c.createLinearGradient(0, 0, 0, 9 * U);              // the panel's edge: a soft shadow
+    sh.addColorStop(0, 'rgba(31,41,51,0.12)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh; c.fillRect(0, 0, 600, 9 * U); c.restore();
     p.stroke(220); p.strokeWeight(1); p.line(0, 0, 600, 0);
     lab(__('voimakuvio'), 8, narrow ? fh + 4 : 18, 'l', fh, INKC);
-    p.fill(246, 241, 230); p.stroke(...INKC); p.strokeWeight(2 * U); p.rect(X(0), top, L * LAY.PX, TH);
+    grect(X(0), top, L * LAY.PX, TH, [[251, 247, 238], [238, 230, 212]], 0);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * U); p.rect(X(0), top, L * LAY.PX, TH);
     if (M.tip) { lab(__('ei_tasapainoa'), 300, cy + TH + fh * 1.8, 'c', fh, HOTC); return; }
     // labels go where they do not collide: weight first, then the pushes
     const xG = X(xL);

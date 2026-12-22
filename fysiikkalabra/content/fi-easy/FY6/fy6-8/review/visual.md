@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: acefeb7ce1f7da4f
+CONTENT-HASH: 2579438e22a86fc5
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fig-2…fig-5 (ennusta option graphs, 390 px) — the graphs are drawn at about 274 px, so tick and axis labels are about 9 px and hard to read on a phone — let the option figures use the full card width (about 330 px) or raise the label size.
-- [Minor] opt-line-down — the drawn line falls from about 1,45 V to 0,9 V, much steeper than the model's readings (1,561 V to 1,333 V) — say in the description that the graphs are schematic or illustrative alternatives, not the measured values.
+- [Minor] sim-390 — the label "U = 1,455 V" sits on the voltmeter wire with a pale backing; legible, but a touch of margin would help — nudge the label a few px left.
+- [Minor] sim-390 — the current marker dots on the wire are now small shaded balls with a white edge; at 360 px they read slightly busier than before — acceptable, no change needed unless the teacher prefers the flat dots.
 
 ## Checked
-- top-390, fig-1-390 (hero, new webp), fig-2…fig-5-390 (the four option graphs: rise, line down, flat, cliff), stage-ennusta-390-1 (layout "figures" in the card), contact-1 (sim, figs 6–12 survived).
-- Delta: the layout "figures" in inquiry.json, the four new option figures and the hero/connections pictures; the feedback texts are unchanged apart from the figure keys.
+- docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-8-ennen-jalkeen.png (before/after at 360, 390, 1280 px; new battery, parallel and series-open states).
+- sim-390 (initial state), lab-1280 (simulation beside the experiment cards).
+- Delta: only the canvas drawing changed (bench gradient, white graph card, shadows, shaded current dots, glowing R_s). Layout, labels, axes, ticks, units, colours (current violet, voltmeter blue) and controls are unchanged; the graph card keeps full contrast, the measured points (dark) and present reading (violet with halo) stay clearly distinct.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

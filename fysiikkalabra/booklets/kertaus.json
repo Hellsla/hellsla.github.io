@@ -1,0 +1,13 @@
+{
+ "FY9-kertaus-fi": {
+  "course": "FY9",
+  "lang": "fi",
+  "file": "FY9-kertaus-fi.pdf",
+  "pages": 28,
+  "format": "A4",
+  "bytes": 6253530,
+  "sha256": "be91997b5ddd43b4c9260dcb18c590284deea472af4b5143c8173092fc9ef866",
+  "date": "2026-12-17",
+  "source": "docs/briefs/fy9-teoriatiivistelma/FY9-Teoriatiivistelma-v9.2.pdf"
+ }
+}

@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 97e48c51e79bd727
+CONTENT-HASH: aab17f65c772eaca
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fig opt-ek-* at 390 px — axis tick labels and the "981 J" label are very small (about 8 px) in the option pictures; the bar heights carry the meaning, so it is not blocking. Enlarge the figure's label text if the figure is ever redrawn.
-- [Minor] pred-1 at 1280 px — the pictures differ slightly in vertical position between cards in a row (the shorter option text sits higher). Optional: align the figures to the bottom of the card.
+- [Minor] sim canvas at 390 px — axis tick labels and the bar/chart text stay small (about 8-9 px) as before; the new soft shadows and hills do not hurt them. Optional: enlarge if the canvas is ever redrawn.
 
 ## Checked
-- Delta, pred-1 in Predict (changed to layout "figures"). Opened fy2-1-stage-ennusta-390-1 (phone) and fy2-1-open-ennusta-1280-1 (laptop).
-- Phone: four whole-row options, each with its bar chart under the text, no clipping or overflow, same scale (0 to 1200 J, red dashed 981 J line), E_p and E_k labels legible. The four bars (E_k = 981 J, both zero, above 981 J, below 981 J) match the option texts.
-- Laptop: a 2x2 grid of options; the cards are aligned, the justification box and the Answer button below are intact, and the "More predictions" box is unchanged.
-- Units in the option texts are LaTeX with upright units.
+- Delta (sim.js drawing only: sun, clouds, hills, concrete depth, rim coping, skater details and speed streaks, shadows on panels, bar gloss, chart band edges). Opened fy2-1-sim-390, sim-t50-390, sim-t100-390 (phone) and sim-t25-1280 (laptop).
+- Scene: half-pipe, dashed h0 and h = 0 levels and their LaTeX labels remain legible over the new hills and sky; the skater is recognisable, follows the slope, stays upright on the surface. Hills are pale and do not compete with the data.
+- Bar: Ep blue, Ek orange, Eth red, legend and "E = 981 J" intact; the gloss does not change the colour-to-energy mapping. Graph: bands, dashed total and the moment marker with its soft ring are clear; axes and ticks unchanged.
+- Controls, readout (units in LaTeX, upright) and closed boxes below the sim unchanged; no clipping or overflow at 390 or 1280 px.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

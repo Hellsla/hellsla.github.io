@@ -154,7 +154,9 @@ new p5((p) => {
       const w = p.textWidth(str), x0l = align === p.CENTER ? x - w / 2 : align === p.RIGHT ? x - w : x;
       labels.push({ s: str, x0: x0l, y0: y - p.textAscent(), x1: x0l + w, y1: y + p.textDescent() });
     };
-    p.background(250);
+    // pale backdrop: light from the top left, a shade darker towards the bottom (drawing only, work queue 91)
+    rect(0, 0, 600, 400, grad(0, 0, 0, 400, [[0, 'rgb(253,253,254)'], [1, 'rgb(240,243,247)']]));
+    { const l = ctx.createRadialGradient(90, 40, 10, 90, 40, 380); l.addColorStop(0, 'rgba(255,255,255,0.9)'); l.addColorStop(1, 'rgba(255,255,255,0)'); rect(0, 0, 600, 400, l); }
     const v = pm;                                                // one scale (1, 2 or 5 · 10ⁿ) for the gauge and the bars
     if (!top) [top, tStep] = scale(1);                           // before the first settled average: the axis of the starting state, so no tick is drawn at 0/0
     if (!settling && (v * 1.05 > top || v < 0.4 * top)) [top, tStep] = scale(v);
@@ -162,11 +164,22 @@ new p5((p) => {
 
     // the cylinder: dark gas region, air behind the piston, steel walls, piston plate, rod and handle
     const x0 = BOX.x - R, y0 = BOX.y - R, h = LY + 2 * R, wNow = Lx + 2 * R, wFull = LXMAX + 2 * R, xp = x0 + wNow;
+    rect(x0 - WT + 4, y0 + h + WT, wFull + PW + WT - 8, 7, grad(0, y0 + h + WT, 0, y0 + h + WT + 7, [[0, 'rgba(31,41,51,0.22)'], [1, 'rgba(31,41,51,0)']]));   // the cylinder's soft shadow
     rect(x0, y0, wNow, h, grad(0, y0, 0, y0 + h, [[0, '#24314d'], [1, '#121a2b']]));
+    rect(x0, y0, wNow, 9, grad(0, y0, 0, y0 + 9, [[0, 'rgba(0,0,0,0.38)'], [1, 'rgba(0,0,0,0)']]));          // the walls shade the gas region's edges
+    rect(x0, y0, 9, h, grad(x0, 0, x0 + 9, 0, [[0, 'rgba(0,0,0,0.38)'], [1, 'rgba(0,0,0,0)']]));
+    rect(Math.max(x0, xp - 9), y0, Math.min(9, wNow), h, grad(xp - 9, 0, xp, 0, [[0, 'rgba(0,0,0,0)'], [1, 'rgba(0,0,0,0.3)']]));
     rect(xp, y0, wFull + PW - wNow, h, grad(0, y0, 0, y0 + h, [[0, '#f1f4f8'], [1, '#dce2ea']]));
+    rect(xp + PW, y0, Math.min(12, wFull - wNow), h, grad(xp + PW, 0, xp + PW + 12, 0, [[0, 'rgba(31,41,51,0.2)'], [1, 'rgba(31,41,51,0)']]));   // the piston's shadow on the air side
     steel(x0 - WT, y0 - WT, wFull + PW + WT, WT); steel(x0 - WT, y0 + h, wFull + PW + WT, WT); steel(x0 - WT, y0, WT, h, true);
-    steel(xp, y0, PW, h, true); steel(xp + PW, y0 + h / 2 - 3, 20, 6);
-    p.noStroke(); p.fill(55, 62, 72); p.rect(xp + PW + 18, y0 + h / 2 - 11, 9, 22, 3);
+    ctx.strokeStyle = 'rgba(40,46,54,0.55)'; ctx.lineWidth = 1; ctx.strokeRect(x0 - WT + 0.5, y0 - WT + 0.5, wFull + PW + WT - 1, h + 2 * WT - 1);   // outline of the steel frame
+    for (const by of [y0 - WT / 2, y0 + h + WT / 2]) for (let bx = x0 + 22; bx < x0 + wFull + PW - 8; bx += 58) {   // bolt heads on the top and bottom walls
+      p.noStroke(); p.fill(70, 78, 88); p.circle(bx, by, 4.2); p.fill(236, 240, 244); p.circle(bx - 0.5, by - 0.5, 2);
+    }
+    steel(xp, y0, PW, h, true); rect(xp, y0, 1.5, h, 'rgba(25,30,38,0.7)');                                   // piston plate with a dark seal edge
+    steel(xp + PW, y0 + h / 2 - 3, 20, 6);
+    rect(xp + PW + 18, y0 + h / 2 - 11, 9, 22, grad(xp + PW + 18, 0, xp + PW + 27, 0, [[0, '#59626e'], [0.35, '#8a939f'], [1, '#2f363f']]));
+    ctx.strokeStyle = 'rgba(25,30,38,0.8)'; ctx.lineWidth = 1; ctx.strokeRect(xp + PW + 18.5, y0 + h / 2 - 10.5, 8, 21);
 
     // particles: trail back along the velocity (cut at the walls), then a sphere coloured by speed with a highlight
     const col = (q) => PAL[Math.min(31, Math.floor(32 * Math.hypot(q.vx, q.vy) / VMAX))];
@@ -179,9 +192,8 @@ new p5((p) => {
       p.stroke(c[0], c[1], c[2], 150); p.line(x, y, hx, hy); p.stroke(c[0], c[1], c[2], 60); p.line(hx, hy, x - q.vx * t, y - q.vy * t);
     }
     p.noStroke();
-    for (const q of parts) { const c = col(q); p.fill(c[0], c[1], c[2]); p.circle(BOX.x + q.x, BOX.y + q.y, 2 * R + 1); }
-    p.fill(255, 255, 255, 190);
-    for (const q of parts) p.circle(BOX.x + q.x - 1, BOX.y + q.y - 1, 2.4);
+    if (!sprites) sprites = PAL.map(ballSprite);                 // a lit sphere with a faint glow, drawn once per speed colour
+    for (const q of parts) ctx.drawImage(sprites[Math.min(31, Math.floor(32 * Math.hypot(q.vx, q.vy) / VMAX))], BOX.x + q.x - SP / 2, BOX.y + q.y - SP / 2, SP, SP);
 
     // wall flashes: one per hit in the last 0,125 s, size ∝ normal speed, fading with age
     for (let i = 0; i < HN; i++) {
@@ -189,6 +201,7 @@ new p5((p) => {
       if (a <= 0 || a > 1 || (w > 1 && s > Lx)) continue;
       const len = 6 + 16 * Math.min(1, hv[i] / VMAX) * (0.5 + a / 2), side = w < 2;
       const cx = w === 0 ? x0 : w === 1 ? xp : BOX.x + s, cy = w === 2 ? y0 : w === 3 ? y0 + h : BOX.y + s;
+      p.fill(...FLASH, 60 * a); p.ellipse(cx, cy, side ? 11 : len + 8, side ? len + 8 : 11);   // soft halo of the flash
       p.fill(...FLASH, 230 * a); p.ellipse(cx, cy, side ? 5 : len, side ? len : 5);
       p.fill(255, 255, 255, 220 * a); p.ellipse(cx, cy, side ? 2 : len / 2, side ? len / 2 : 2);
     }
@@ -196,13 +209,18 @@ new p5((p) => {
     // pressure gauge on the top wall: ticks at the bar axis steps, needle = measured pressure
     const ang = (x) => Math.PI * (0.75 + 1.5 * Math.min(x / top, 1.05) / 1.05);
     steel(GA.x - 3, GA.y + GA.r - 2, 6, y0 - WT - GA.y - GA.r + 2, true);
-    p.fill(70, 78, 88); p.circle(GA.x, GA.y, 2 * GA.r); p.fill(252, 252, 248); p.circle(GA.x, GA.y, 2 * GA.r - 6);
+    p.fill(31, 41, 51, 40); p.circle(GA.x + 1.5, GA.y + 2.5, 2 * GA.r + 2);                                   // the gauge's shadow
+    ctx.fillStyle = grad(GA.x - GA.r, GA.y - GA.r, GA.x + GA.r, GA.y + GA.r, [[0, '#aab2bd'], [0.5, '#5b646f'], [1, '#3b424c']]);   // bevelled rim
+    ctx.beginPath(); ctx.arc(GA.x, GA.y, GA.r, 0, 2 * Math.PI); ctx.fill();
+    p.fill(252, 252, 248); p.circle(GA.x, GA.y, 2 * GA.r - 6);
+    { const g = ctx.createRadialGradient(GA.x, GA.y, GA.r - 9, GA.x, GA.y, GA.r - 3); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(31,41,51,0.16)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(GA.x, GA.y, GA.r - 3, 0, 2 * Math.PI); ctx.fill(); }     // the rim's shadow on the dial
     p.stroke(60); p.strokeWeight(1.2);
     for (let j = 0; j <= nT; j++) { const a = ang(j * tStep); p.line(GA.x + 15 * Math.cos(a), GA.y + 15 * Math.sin(a), GA.x + 21 * Math.cos(a), GA.y + 21 * Math.sin(a)); }
     needle += (Math.min(pm / top, 1.05) - needle) * 0.25;
     const an = Math.PI * (0.75 + 1.5 * needle / 1.05);
     p.stroke(...MEAS); p.strokeWeight(2.5); p.line(GA.x, GA.y, GA.x + 20 * Math.cos(an), GA.y + 20 * Math.sin(an));
-    p.noStroke(); p.fill(40); p.circle(GA.x, GA.y, 6);
+    p.noStroke(); p.fill(40); p.circle(GA.x, GA.y, 6); p.fill(255, 255, 255, 150); p.circle(GA.x - 0.9, GA.y - 0.9, 1.8); p.fill(40);
     p.textSize(ts(11)); lab('$p$', GA.x, GA.y + GA.r - 6, p.CENTER);
 
     // speed legend (top), volume as a dimension line and the flash legend (bottom)
@@ -224,7 +242,10 @@ new p5((p) => {
     // bar: measured relative pressure, axis scaled to the values shown, gridlines, reference line 1
     const Y = (x) => BAR.y0 - (BAR.y0 - BAR.y1) * Math.min(x, top * 1.05) / top;
     const dec = tStep < 0.1 ? 2 : tStep < 1 ? 1 : 0;              // decimals of the tick labels
-    p.stroke(225); p.strokeWeight(1);
+    // the plot lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(BAR.ax, BAR.y1 - 9, 590 - BAR.ax, BAR.y0 - BAR.y1 + 9, 3); }
+    p.noStroke(); p.fill(255); p.rect(BAR.ax, BAR.y1 - 10, 590 - BAR.ax, BAR.y0 - BAR.y1 + 10, 3);
+    p.stroke(228); p.strokeWeight(1);
     for (let j = 1; j <= nT; j++) p.line(BAR.ax, Y(j * tStep), 590, Y(j * tStep));
     p.stroke(60); p.strokeWeight(2); p.line(BAR.ax, BAR.y0, 590, BAR.y0); p.line(BAR.ax, BAR.y0, BAR.ax, BAR.y1 - 10);
     if (top >= 1) {                                              // dashed line: the reference pressure 1
@@ -237,11 +258,26 @@ new p5((p) => {
     const cols = [MEAS], vals = [pm], names = [__('mitattu')];          // one bar: the measured pressure only
     for (let i = 0; i < 1; i++) {
       const bx = BAR.x[i] - BAR.w / 2, by = Y(vals[i]), c = cols[i];
+      rect(bx + BAR.w, by + 3, 5, Math.max(0, BAR.y0 - by - 3), grad(bx + BAR.w, 0, bx + BAR.w + 5, 0, [[0, 'rgba(31,41,51,0.16)'], [1, 'rgba(31,41,51,0)']]));   // the bar's shadow
       rect(bx, by, BAR.w, BAR.y0 - by, grad(bx, 0, bx + BAR.w, 0, [[0, rgb(c, 0.85)], [0.35, rgb(mix(c, [255, 255, 255], 0.35))], [1, rgb(mix(c, [0, 0, 0], 0.25))]]));
       p.fill(40); p.textSize(ts(13)); if (!settling) lab(`$${tx(vals[i], 2)}$`, BAR.x[i], by - 6, p.CENTER);
       p.textSize(ts(12)); lab(names[i], BAR.x[i], BAR.y0 + 4 + ts(12), p.CENTER);
     }
     window.simState.labels = labels;
+  };
+
+  // a particle of one speed colour as a small lit sphere with a faint glow, on its own canvas (SP px, drawn 4× finer)
+  const SP = 14;
+  let sprites = null;
+  const ballSprite = (c) => {
+    const cv = document.createElement('canvas'), q = 4, r = R + 0.5; cv.width = cv.height = SP * q;
+    const g = cv.getContext('2d'); g.scale(q, q); g.translate(SP / 2, SP / 2);
+    const css = (f, add, a = 1) => `rgba(${c.map((u) => Math.max(0, Math.min(255, Math.round(u * f + add)))).join(',')},${a})`;
+    const halo = g.createRadialGradient(0, 0, r * 0.6, 0, 0, SP / 2); halo.addColorStop(0, css(1, 0, 0.34)); halo.addColorStop(1, css(1, 0, 0));
+    g.fillStyle = halo; g.beginPath(); g.arc(0, 0, SP / 2, 0, 2 * Math.PI); g.fill();
+    const b = g.createRadialGradient(-r * 0.35, -r * 0.4, r * 0.08, 0, 0, r); b.addColorStop(0, css(1, 95)); b.addColorStop(0.3, css(1, 0)); b.addColorStop(1, css(0.7, 0));
+    g.fillStyle = b; g.beginPath(); g.arc(0, 0, r, 0, 2 * Math.PI); g.fill();
+    return cv;
   };
 
   // smallest axis top n·step ≥ 1,1·v with at most 5 steps of 1, 2 or 5 · 10ⁿ

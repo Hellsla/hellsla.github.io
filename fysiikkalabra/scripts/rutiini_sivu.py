@@ -18,9 +18,9 @@ a number is written in the language's own way, so the author puts the dollar sig
 
   python scripts/rutiini_sivu.py check     the text files against their templates (every variant, context and error has its text)
 """
-import json, pathlib, sys
+import json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import rutiini
+import rutiini, mathlayout
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEXT_KEYS = ("title", "new", "counter", "sn_note", "clear")      # lang/<lang>.json "rutiini" (T1-T3, T6, T7; the others are existing texts)
@@ -143,9 +143,18 @@ def problems(tpl, txt):
     return out
 
 
+_TABLES = {}   # template content -> its table: generating one takes seconds (rutiini.make_instance) and the table is the same in every language (46.9: FY9 and three languages)
+
+
 def table_json(tpl):
     """The instance table of a template in the compact form the script reads: per variant its answer unit, check and rows
-    [context, {variable: value}, answer, sn, [[error id, value], ...]]."""
+    [context, {variable: value}, answer, sn, [[error id, value], ...]]. Memoised by the template's content."""
+    key = json.dumps(tpl, sort_keys=True, ensure_ascii=False, default=str)
+    if key not in _TABLES: _TABLES[key] = _table_json(tpl)
+    return _TABLES[key]
+
+
+def _table_json(tpl):
     units = rutiini.Units(rutiini.UNITS_FILE)
     table, _ = rutiini.build(tpl, units)
     out = []
@@ -163,6 +172,55 @@ def pictures(code, root=None):
     return sorted({v["kuva"] for tpl, _ in templates(code, root) for v in tpl["varianttia"] if v.get("kuva")})
 
 
+SHORT_MAX = 34   # a formula of fewer characters (with each {{value}} as five) stays in the sentence: the formula of a step, `E_\\text{p}=\\tfrac12kx^2`
+_FORMULA = re.compile(r"(\$[^$\n]+?\$)")
+
+
+def _stack_sums(tex):
+    """`\\dfrac{a+b+c+d}{n}` with a sum of four terms or more -> the numerator on two lines (`\\substack`); a fraction cannot wrap, so a long mean
+    would run off a phone's screen. Returns tex unchanged when no numerator needs it."""
+    out, i = "", 0
+    while True:
+        j = tex.find("\\dfrac{", i)
+        if j < 0: return out + tex[i:]
+        k = j + len("\\dfrac{"); depth, terms, last = 1, [], k
+        while k < len(tex) and depth:
+            c = tex[k]
+            if c == "\\": k += 2; continue
+            if c == "{": depth += 1
+            elif c == "}": depth -= 1
+            elif c == "+" and depth == 1: terms.append(tex[last:k]); last = k + 1
+            k += 1
+        terms.append(tex[last:k - 1])
+        if len(terms) >= 4 and "\\left" not in tex[j:k]:
+            h = (len(terms) + 1) // 2
+            body = "+".join(t.strip() for t in terms[:h]) + "\\\\ {}+" + "+".join(t.strip() for t in terms[h:])
+            out += tex[i:j] + "\\dfrac{\\substack{" + body + "}}"
+        else: out += tex[i:k]
+        i = k
+
+
+def step_parts(step):
+    """A model-solution step as the parts the page draws: a text, or {"h": html} for a long calculation as the rows of scripts/mathlayout.py
+    (the same `eq-chain` the lesson pages use, so a long chain wraps on a phone instead of overflowing; 46.9, FY9's chains at 390 px). The formula
+    is judged with its {{placeholders}} as five characters, since the values are drawn in the browser. A step with no long formula stays a string."""
+    out, long_ = [], False
+    for part in _FORMULA.split(step):
+        if part.startswith("$") and part.endswith("$") and len(part) > 2:
+            tex = part[1:-1]
+            rows = mathlayout.chain_rows(tex) if len(re.sub(r"\{\{\w+\}\}", "00000", tex)) >= SHORT_MAX else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
+            if rows and rows[0][0]:
+                wide = mathlayout.chain_html(rows)
+                stacked = [(a, _stack_sums(b)) for a, b in rows]
+                html = wide if stacked == rows else (wide.replace('class="eq-chain', 'class="eq-chain mj-wide', 1)
+                                                     + mathlayout.chain_html(stacked).replace('class="eq-chain', 'class="eq-chain mj-narrow', 1))
+                out.append({"h": html}); long_ = True; continue
+        if out and isinstance(out[-1], str): out[-1] += part
+        else: out.append(part)
+    if not long_: return step
+    return [x for x in out if x != ""]
+
+
 def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up=""):
     """The JSON the page carries, or None when this language has no text for any template of the course. With gate (build.py) only the templates
     whose three reviews pass for the current fingerprint are on the page (46.3); a page with none is not built."""
@@ -172,7 +230,7 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up="")
         if ok is not None and tpl["id"] not in ok: continue
         txt = load_texts(code, lang, tpl["id"], text_root)
         if txt is None: continue
-        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table_json(tpl), "tekstit": txt["variantit"], "virheet": txt.get("virheet", {})})
+        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table_json(tpl), "tekstit": {k: dict(v, ratkaisu=[step_parts(x) for x in v["ratkaisu"]]) if "ratkaisu" in v else v for k, v in txt["variantit"].items()}, "virheet": txt.get("virheet", {})})
     if not cards: return None
     js = {k: T("js." + k) for k in JS_KEYS}
     ui = {k: T("rutiini." + k) for k in TEXT_KEYS}
@@ -218,7 +276,7 @@ def add_scripts(html, up=""):
     page is finished after rebase(), so the added links and the stylesheet to find carry the prefix themselves)."""
     html = html.replace(f'<link rel="stylesheet" href="{up}site.css">', f'<link rel="stylesheet" href="{up}vendor/katex/katex.min.css">\n<link rel="stylesheet" href="{up}site.css">', 1)
     return html.replace("</body>", f'<script src="{up}vendor/katex/katex.min.js"></script><script src="{up}vendor/katex/contrib/auto-render.min.js"></script>'
-                        f'<script src="{up}virhe.js"></script><script src="{up}rutiini.js"></script>\n</body>', 1)
+                        f'<script src="{up}virhe.js"></script><script src="{up}lesson.js"></script><script src="{up}rutiini.js"></script>\n</body>', 1)
 
 
 def check(root=None, text_root=None):

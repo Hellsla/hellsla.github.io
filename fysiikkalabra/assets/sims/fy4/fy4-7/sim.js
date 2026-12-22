@@ -101,18 +101,25 @@ new p5((p) => {
   // --- the scene: wall, floor, the plywood ramp, the height staff, the cart with its velocity and the highest point ---
   function scene(st, h, hmax, fh) {
     const H = L.H, W = 600, al = P.al, ca = Math.cos(al), sa = Math.sin(al);
-    grect(0, L.SY, W, L.FL - L.SY, [[240, 244, 248], [222, 230, 238]], 0);
-    grect(0, L.FL, W, H - L.FL, [[233, 201, 138], [210, 170, 100]], 0);
+    grect(0, L.SY, W, L.FL - L.SY, [[244, 247, 250], [232, 238, 245], [216, 225, 235]], 0);
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1); for (let x = 150; x < W; x += 150) p.line(x, L.SY, x, L.FL - 9);          // wall panels
+    grect(0, L.FL - 9, W, 9, [[250, 250, 250], [226, 228, 230]], 0);                                                          // the skirting board
+    grect(0, L.FL, W, H - L.FL, [[238, 208, 146], [222, 186, 116], [198, 158, 90]], 0);                                        // the floor: wood, lit from above
     p.stroke(169, 122, 53, 120); p.strokeWeight(1);
     for (let x = 20; x < W; x += 46) p.line(x, L.FL + 6, x - 14, H);
     const hx = L.FX + RH / Math.tan(al) * L.S, hy = L.FL - RH * L.S, xEnd = Math.min(W - 6, hx + 40);
     const c = p.drawingContext; c.save();                                  // the plywood wedge and the deck behind its top
-    const gr = c.createLinearGradient(0, hy, 0, L.FL); gr.addColorStop(0, 'rgb(233,201,138)'); gr.addColorStop(1, 'rgb(217,178,106)');
+    const fsh = c.createLinearGradient(0, L.FL, 0, L.FL + 9 * U); fsh.addColorStop(0, 'rgba(60,40,10,0.3)'); fsh.addColorStop(1, 'rgba(60,40,10,0)'); c.fillStyle = fsh; c.fillRect(L.FX - 4, L.FL, xEnd - L.FX + 10, 9 * U);   // its shadow on the floor
+    const gr = c.createLinearGradient(0, hy, 0, L.FL); gr.addColorStop(0, 'rgb(244,218,160)'); gr.addColorStop(0.5, 'rgb(230,196,130)'); gr.addColorStop(1, 'rgb(208,168,98)');
     c.fillStyle = gr; c.strokeStyle = 'rgb(31,41,51)'; c.lineWidth = 2 * U;
-    c.beginPath(); c.moveTo(L.FX, L.FL); c.lineTo(hx, hy); c.lineTo(xEnd, hy); c.lineTo(xEnd, L.FL); c.closePath(); c.fill(); c.stroke(); c.restore();
+    const wedge = () => { c.beginPath(); c.moveTo(L.FX, L.FL); c.lineTo(hx, hy); c.lineTo(xEnd, hy); c.lineTo(xEnd, L.FL); c.closePath(); };
+    wedge(); c.fill();
+    const sd = c.createLinearGradient(L.FX, 0, xEnd, 0); sd.addColorStop(0, 'rgba(255,255,255,0.16)'); sd.addColorStop(1, 'rgba(90,60,20,0.16)'); c.fillStyle = sd; wedge(); c.fill();   // lit from the left
+    wedge(); c.stroke(); c.restore();
     p.stroke(169, 122, 53, 150); p.strokeWeight(1);
     for (let f = 0.25; f < 1; f += 0.25) { const y = L.FL - f * RH * L.S; p.line(L.FX + f * RH / Math.tan(al) * L.S + 4, y, xEnd - 2, y); }
     p.stroke(...INKC); p.strokeWeight(3 * U); p.line(L.FX, L.FL, hx, hy);
+    p.stroke(255, 255, 255, 120); p.strokeWeight(1.2 * U); p.line(L.FX + 6 * ca + 3 * U * sa, L.FL - 6 * sa + 3 * U * ca, hx - 2 + 3 * U * sa, hy + 3 * U * ca);   // light along the running surface's edge
     p.noStroke(); p.fill(...INKC); p.rect(0, L.FL - 1, W, 2.5);
     lab(`$\\alpha = ${ANG[P.rinne]}^\\circ$`, L.FX + (narrow ? 118 : 104), L.FL - (narrow ? 12 : 9), 'l', fh * 0.9, INKC);
     // the height staff with 0,1 m ticks, numbers every 0,2 m
@@ -135,21 +142,33 @@ new p5((p) => {
     const sc = narrow ? 1.5 : 1.3, sp = st.s * L.S + 16 * sc;               // the rear wheel touches the foot when s = 0
     const cx = L.FX + sp * ca, cy = L.FL - sp * sa;
     p.push(); p.translate(cx, cy); p.rotate(-al);
-    grect(-20 * sc, -24 * sc, 40 * sc, 14 * sc, [[120, 160, 200], [60, 100, 150]], 3);
+    c.save(); c.translate(0, 0.5 * sc); c.scale(1, 0.13); const sh = c.createRadialGradient(0, 0, 2, 0, 0, 27 * sc); sh.addColorStop(0, 'rgba(0,0,0,0.42)'); sh.addColorStop(1, 'rgba(0,0,0,0)');
+    c.fillStyle = sh; c.beginPath(); c.arc(0, 0, 27 * sc, 0, 2 * Math.PI); c.fill(); c.restore();                              // the cart's shadow on the ramp
+    grect(-20 * sc, -24 * sc, 40 * sc, 14 * sc, [[150, 190, 228], [96, 140, 190], [52, 92, 142]], 3);                         // glossy blue body
+    p.stroke(255, 255, 255, 170); p.strokeWeight(1.4 * sc); p.line(-16 * sc, -21 * sc, 16 * sc, -21 * sc);
     const nb = Math.round((P.m - 0.5) / 0.5);
-    for (let i = 0; i < nb; i++) grect(-17 * sc + (i % 2) * 18 * sc, (-34 - Math.floor(i / 2) * 10) * sc, 16 * sc, 9 * sc, [[160, 166, 172], [100, 106, 112]], 1);
-    p.noStroke(); p.fill(...INKC); p.circle(-11 * sc, -6 * sc, 11 * sc); p.circle(11 * sc, -6 * sc, 11 * sc);
-    p.fill(196, 204, 212); p.circle(-11 * sc, -6 * sc, 4 * sc); p.circle(11 * sc, -6 * sc, 4 * sc);
+    for (let i = 0; i < nb; i++) { const bx = -17 * sc + (i % 2) * 18 * sc, by = (-34 - Math.floor(i / 2) * 10) * sc;
+      grect(bx, by, 16 * sc, 9 * sc, [[206, 212, 218], [150, 157, 164], [98, 104, 110]], 1); p.stroke(255, 255, 255, 170); p.strokeWeight(1); p.line(bx + 2, by + 2, bx + 16 * sc - 2, by + 2); }
+    const rot = st.s * L.S / (5.5 * sc);                                    // the wheels roll without slipping (radius 5,5·sc px)
+    for (const wx of [-11 * sc, 11 * sc]) {
+      p.noStroke(); p.fill(...INKC); p.circle(wx, -6 * sc, 11 * sc);
+      c.save(); const rg = c.createRadialGradient(wx - 0.8 * sc, -6.8 * sc, 0.3, wx, -6 * sc, 3 * sc); rg.addColorStop(0, 'rgb(250,252,254)'); rg.addColorStop(1, 'rgb(176,186,198)'); c.fillStyle = rg; c.beginPath(); c.arc(wx, -6 * sc, 2.6 * sc, 0, 2 * Math.PI); c.fill(); c.restore();
+      p.stroke(70, 78, 88); p.strokeWeight(1.1 * sc); p.line(wx - 2.2 * sc * Math.cos(rot), -6 * sc - 2.2 * sc * Math.sin(rot), wx + 2.2 * sc * Math.cos(rot), -6 * sc + 2.2 * sc * Math.sin(rot));
+    }
     p.pop();
     // the velocity: a blue arrow along the ramp, beside the cart on its outer side
     if (Math.abs(st.v) > 0.02) {
       // up the ramp the arrow starts ahead of the cart; down the ramp it ends just above the cart, so it never leaves the picture
       const d = Math.sign(st.v), kv = narrow ? 30 : 19, off = narrow ? 40 : 34, gap = narrow ? 20 : 18;
       const a1 = d > 0 ? gap : gap - st.v * kv, x1 = cx + a1 * ca - sa * off, y1 = cy - a1 * sa - ca * off, x2 = x1 + st.v * kv * ca, y2 = y1 - st.v * kv * sa;
-      p.stroke(...BLUE); p.strokeWeight(3 * U); p.line(x1, y1, x2, y2);
-      const hl = 9 * U;
-      p.noStroke(); p.fill(...BLUE);
-      p.triangle(x2 + d * 2 * ca, y2 - d * 2 * sa, x2 - d * hl * ca - 5 * U * sa, y2 + d * hl * sa - 5 * U * ca, x2 - d * hl * ca + 5 * U * sa, y2 + d * hl * sa + 5 * U * ca);
+      // a straight shaft and a sharp filled head on a white edge; the tip marks the length (the head shrinks with a short vector)
+      const Lv = Math.hypot(x2 - x1, y2 - y1), hl = Math.min(10 * U, Lv * 0.75), hw = Math.max(hl * 0.45, Math.min(3 * U, Lv)), ink = `rgb(${BLUE.join(',')})`;
+      c.save(); c.translate(x1, y1); c.rotate(Math.atan2(y2 - y1, x2 - x1)); c.lineCap = 'butt';
+      const head = () => { c.beginPath(); c.moveTo(Lv, 0); c.lineTo(Lv - hl, -hw); c.lineTo(Lv - hl * 0.8, 0); c.lineTo(Lv - hl, hw); c.closePath(); };
+      c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 6 * U; c.beginPath(); c.moveTo(-1.5 * U, 0); c.lineTo(Lv - hl * 0.8, 0); c.stroke();
+      head(); c.lineWidth = 3 * U; c.lineJoin = 'round'; c.stroke();
+      c.strokeStyle = ink; c.lineWidth = 3 * U; c.beginPath(); c.moveTo(0, 0); c.lineTo(Lv - hl * 0.8, 0); c.stroke();
+      head(); c.fillStyle = ink; c.fill(); c.restore();
       const lx = d > 0 ? x2 : x1, ly = d > 0 ? y2 : y1;                    // the name beyond the upper end of the arrow
       lab('$\\overline{v}$', lx + fh * 0.9 * ca, ly - fh * 0.9 * sa + fh * 0.36, 'c', fh, BLUE);
     }
@@ -159,6 +178,8 @@ new p5((p) => {
   function bars(Ek, Ep, Em, Ek0, fh) {
     const PH = narrow ? BHN : BW, X = (e) => L.bx0 + Math.max(0, e) / EMAX * (L.bx1 - L.bx0);
     p.noStroke(); p.fill(255); p.rect(0, 0, 600, PH);
+    { const c = p.drawingContext, y0 = narrow ? 0 : PH - 7; c.save(); const sg = c.createLinearGradient(0, narrow ? 0 : PH, 0, narrow ? 7 : PH - 7);   // the panel's edge towards the scene
+      sg.addColorStop(0, 'rgba(31,41,51,0.12)'); sg.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sg; c.fillRect(0, y0, 600, 7); c.restore(); }
     p.stroke(220); p.strokeWeight(1); p.line(0, narrow ? 0 : PH, 600, narrow ? 0 : PH);
     p.stroke(227, 220, 203); p.strokeWeight(1);
     for (let e = 2; e <= EMAX; e += 2) p.line(X(e), L.rows[0] - L.bh / 2 - 6, X(e), L.ax);
@@ -170,7 +191,13 @@ new p5((p) => {
     const vals = [[Ek, EK_C, '$E_\\text{k}$'], [Ep, EP_C, '$E_\\text{p}$'], [Em, EM_C, '$E_\\text{mek}$']];
     vals.forEach(([e, col, name], i) => {
       const y = L.rows[i];
-      p.noStroke(); p.fill(...col); p.rect(L.bx0, y - L.bh / 2, X(e) - L.bx0, L.bh);
+      if (X(e) - L.bx0 > 0.5) {                                            // the bar: its colour lit from above, a thin darker edge
+        const c = p.drawingContext, bg = c.createLinearGradient(0, y - L.bh / 2, 0, y + L.bh / 2); c.save();
+        bg.addColorStop(0, `rgb(${col.map((q) => Math.min(255, q + 44)).join(',')})`); bg.addColorStop(0.4, `rgb(${col.join(',')})`); bg.addColorStop(1, `rgb(${col.map((q) => Math.round(q * 0.82)).join(',')})`);
+        c.fillStyle = bg; c.fillRect(L.bx0, y - L.bh / 2, X(e) - L.bx0, L.bh);
+        c.strokeStyle = `rgba(${col.map((q) => Math.round(q * 0.6)).join(',')},0.9)`; c.lineWidth = 1 * U; c.strokeRect(L.bx0, y - L.bh / 2, X(e) - L.bx0, L.bh);
+        c.fillStyle = 'rgba(255,255,255,0.28)'; c.fillRect(L.bx0 + 1, y - L.bh / 2 + 2 * U, Math.max(0, X(e) - L.bx0 - 2), 2 * U); c.restore();
+      }
       lab(`$${tx(e, e < 10 ? 2 : 1)}\\,\\text{J}$`, X(e) + 8, y + fh * 0.36, 'l', fh, col);
       lab(name, 12, y + fh * 0.36, 'l', fh, col);
     });

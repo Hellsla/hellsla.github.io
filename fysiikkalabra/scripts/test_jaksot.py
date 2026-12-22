@@ -122,7 +122,14 @@ try:
     (src.parent / "kuvat" / "out.svg").write_text('<svg><image href="https://example.org/x.png"/></svg>')
     import base64
     (src.parent / "kuvat" / "p.png").write_bytes(base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=="))
-    nb = [{"type": "kuva", "id": "r", "file": "p.png", "width": 1, "height": 1, "alt": "A dot.", "caption": "Figure 0. A dot.", "wide": True,
+    nb = [{"type": "kuvapari", "id": "pr", "title": "A pair", "images": [
+              {"file": "p.png", "width": 3, "height": 2, "alt": "A wide dot.", "caption": "Left.", "label": "Left label", "credit": {"text": "Author A, CC BY 4.0", "short": "Author A"}},
+              {"file": "p.png", "width": 2, "height": 3, "alt": "A tall dot.", "caption": "Right.", "credit": {"text": "Author B", "url": "https://example.org/b"}}],
+           "note": "The scales differ.", "question": "What do you see?"},
+          {"type": "kuvapiste", "id": "pd", "title": "A dot", "text": ["One.", "Two."], "image": {"file": "p.png", "width": 4, "height": 4, "alt": "A dark picture with a speck.",
+              "caption": "A speck.", "credit": {"text": "Author C", "short": "Author C"}}, "marker": {"x": 0.25, "y": 0.5, "label": "Speck"},
+           "zoom": {"file": "p.png", "width": 4, "height": 4, "alt": "The speck, enlarged.", "label": "Zoomed in"}, "question": "Why?"},
+          {"type": "kuva", "id": "r", "file": "p.png", "width": 1, "height": 1, "alt": "A dot.", "caption": "Figure 0. A dot.", "wide": True,
            "credit": {"text": "Author, CC BY 4.0", "url": "https://example.org/dot"}},
           {"type": "kuva", "id": "k", "file": "a.svg", "alt": "A circle.", "caption": "Figure 1. A circle."},
           {"type": "kuva", "id": "ks", "file": "a.svg", "alt": "A small circle.", "caption": "Figure 1b.", "size": "small"},
@@ -139,6 +146,16 @@ try:
     expect("fixture: the size classes narrow the figure in the shared CSS", ".kr-fig-small{max-width:22.5rem}" in (ROOT / "templates" / "site.css").read_text())
     expect("fixture: a table has a head, row heads and LaTeX left as written for KaTeX", '<th scope="col">g</th>' in b2 and '<th scope="row">Moon</th><td data-label="g"><span class="kr-cell">$1{,}62\\,\\text{m/s}^2$</span></td>' in b2)
     expect("fixture: a comparison is a table (no script needed) with a bar per value", 'class="kr-table kr-cmp"' in b2 and "--rel:0.165" in b2 and '<th scope="col">Moon</th>' in b2)
+    expect("fixture (92.1): a picture pair is two figures in one section, each with its own alt, caption, label and source, the note and the question after them",
+           '<section class="ahjo-sec kr-sec kr-pair" id="pr"' in b2 and b2.count('class="kr-fig kr-pair-fig"') == 2 and 'alt="A wide dot."' in b2 and 'alt="A tall dot."' in b2
+           and '<h3 class="kr-pair-label">Left label</h3>' in b2 and '<p class="kr-credit">Image: Author A</p>' in b2 and "<figcaption>Right.</figcaption>" in b2
+           and '<p class="kr-pair-note">The scales differ.</p><p class="kr-pair-q">What do you see?</p>' in b2)
+    expect("fixture (92.1): the pair's columns follow the pictures' proportions (the same height) and its pictures are lazy", "minmax(0,1.500fr) minmax(0,0.667fr)" in b2 and b2.count('loading="lazy"') >= 3)
+    expect("fixture (92.1): the pair stands side by side from 44 rem, stacked below, and in print", ".kr-pair .kr-pair-grid{grid-template-columns:var(--cols)}" in (ROOT / "templates" / "site.css").read_text())
+    expect("fixture (92.2): a point picture has its marker at the same share of the picture at every width, a zoom, the text and the question after the picture",
+           '<section class="ahjo-sec kr-sec kr-dot" id="pd"' in b2 and 'style="--x:25.00%;--y:50.00%"' in b2 and '<span class="kr-dot-label">Speck</span>' in b2
+           and '<div class="kr-dot-zoom"><img src="pics/jaksot/koejakso/p.png" alt="The speck, enlarged."' in b2 and '<p class="kr-dot-text">One.</p><p class="kr-dot-text">Two.</p><p class="kr-pair-q">Why?</p>' in b2
+           and "<figcaption>A speck.</figcaption>" in b2 and '<p class="kr-credit">Image: Author C</p>' in b2 and ".kr-dot-mark{position:absolute;left:var(--x);top:var(--y)" in (ROOT / "templates" / "site.css").read_text())
     expect("fixture: a raster picture is a local file with its size, a wide class and a credit link",
            '<figure class="kr-fig kr-fig-wide" id="r"><div class="kr-fig-pic"><img src="pics/jaksot/koejakso/p.png" alt="A dot." width="1" height="1" loading="lazy" decoding="async"></div>' in b2
            and '<p class="kr-credit"><a href="https://example.org/dot" rel="external noopener" target="_blank">Author, CC BY 4.0' in b2
@@ -153,6 +170,13 @@ try:
         ("a picture of an unknown size", lambda d: d["pages"][0]["blocks"][-6].update(size="huge"), "size is one of"),
         ("a wide picture with a size", lambda d: d["pages"][0]["blocks"][-7].update(size="small"), "either wide or"),
         ("a picture without alt", lambda d: d["pages"][0]["blocks"][-6].pop("alt"), "alt"),
+        ("a picture pair with one image", lambda d: d["pages"][0]["blocks"][-9]["images"].pop(), "exactly two images"),
+        ("a picture pair image without a credit", lambda d: d["pages"][0]["blocks"][-9]["images"][1].pop("credit"), "alt, caption and credit"),
+        ("a picture pair image that is an svg", lambda d: d["pages"][0]["blocks"][-9]["images"][0].update(file="a.svg"), "jpg, png or webp"),
+        ("a point picture without a marker", lambda d: d["pages"][0]["blocks"][-8].pop("marker"), "marker is"),
+        ("a point picture with a marker outside the picture", lambda d: d["pages"][0]["blocks"][-8]["marker"].update(x=1.5), "marker is"),
+        ("a point picture without a credit", lambda d: d["pages"][0]["blocks"][-8]["image"].pop("credit"), "alt, caption and credit"),
+        ("a point picture whose zoom has no alt", lambda d: d["pages"][0]["blocks"][-8]["zoom"].pop("alt"), "zoom has"),
         ("a table row of the wrong length", lambda d: d["pages"][0]["blocks"][-2]["rows"].append(["x"]), "as many cells"),
         ("a comparison with a bar over 1", lambda d: d["pages"][0]["blocks"][-1]["rows"][0]["cells"][0].update(rel=2), "rel 0..1"),
         ("a comparison with a missing cell", lambda d: d["pages"][0]["blocks"][-1]["rows"][0]["cells"].pop(), "one cell for each"),
