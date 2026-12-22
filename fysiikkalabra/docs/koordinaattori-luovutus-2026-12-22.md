@@ -48,8 +48,9 @@ kysy `AskUserQuestion`illa; kirjaa vastaus sanatarkasti.
 - Tiekarttaartefakti: https://claude.ai/artifact/6BvcLbM5iSZQgvxKgLnYFY (viimeksi v1013, 20.12.; päivitetty vain tilannekuva; päivitä kun opettaja pyytää; "siisti tiekartta" -pyynnöt).
 
 ## Mallit
-Fable on pois (viikkoraja); opettaja 2026-12-22 pyysi Sonnet 5.6 ja Opus 5.6. Malli-ID:t eivät olleet tiedossa tässä istunnossa
-(tunnetut: claude-sonnet-5-5, claude-opus-5-5); varmista opettajalta tai `list_environments`/`get_session`-tiedoista. Kokonaisraja: opettaja salli 2026-12-21 10 työntekijää
+Fable on pois (viikkoraja); opettaja 2026-12-22 pyysi Sonnet 5.6 ja Opus 5.6. Opettaja vahvisti 2026-12-22 tunnisteet `claude-sonnet-5-6` (työntekijät) ja `claude-opus-5-6` (koordinaattori); uusiin työntekijöihin
+käytetään Sonnet 5.6:ta. Tarkista ensimmäisen uuden istunnon jälkeen `get_session`: `session_context.model` ja `external_metadata.last_served_model`
+(väärä tunniste voi hyväksyttynä kaatua vasta ensimmäisellä vuorolla); aiemmat työntekijät ovat `claude-sonnet-5-5`. Kokonaisraja: opettaja salli 2026-12-21 10 työntekijää
 ("Lisää tekijöitä s.e. yhteensä 10"; myöhemmin "Lisää 5"); viikkoraja nollautuu keskiviikkona 17.00 FI — seuraa `usage`.
 
 ## Tilanne 2026-12-22 klo ~06 FI
