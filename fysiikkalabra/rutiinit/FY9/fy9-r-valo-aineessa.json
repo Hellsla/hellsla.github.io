@@ -1,0 +1,247 @@
+{
+ "v": 1,
+ "id": "fy9-r-valo-aineessa",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-magnetismi-valo"
+ ],
+ "taito": "valo-aineessa",
+ "siemen": 20261483,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "vedessa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "lam0": {
+     "yksikko": "nm",
+     "sn": 3,
+     "alue": [
+      "620",
+      "690"
+     ]
+    },
+    "n": {
+     "yksikko": "m/m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "allas",
+     "alue": {
+      "n": [
+       "1.33",
+       "1.33"
+      ]
+     }
+    },
+    {
+     "id": "jarvi",
+     "alue": {
+      "n": [
+       "1.33",
+       "1.33"
+      ]
+     }
+    },
+    {
+     "id": "meri",
+     "alue": {
+      "n": [
+       "1.34",
+       "1.34"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "lam0 / n",
+    "yksikko": "nm",
+    "sn": [
+     "lam0",
+     "n"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "v-kerrottu",
+     "kaava": "lam0 * n"
+    },
+    {
+     "id": "v-ei-muutu",
+     "kaava": "lam0"
+    }
+   ],
+   "kuva": "pics/fy9/fy9-magnetismi-valo-rajakulma.webp"
+  },
+  {
+   "id": "kuituaika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "c": {
+     "yksikko": "Mm/s",
+     "sn": 4,
+     "alue": [
+      "299.8",
+      "299.8"
+     ]
+    },
+    "L": {
+     "yksikko": "km",
+     "sn": 3
+    },
+    "n": {
+     "yksikko": "m/m",
+     "sn": 3,
+     "alue": [
+      "1.46",
+      "1.48"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kaupunki",
+     "alue": {
+      "L": [
+       "2.00",
+       "20.0"
+      ]
+     }
+    },
+    {
+     "id": "seutu",
+     "alue": {
+      "L": [
+       "20.0",
+       "80.0"
+      ]
+     }
+    },
+    {
+     "id": "runko",
+     "alue": {
+      "L": [
+       "80.0",
+       "199"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "n * L / c",
+    "yksikko": "µs",
+    "sn": [
+     "L",
+     "n"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "k-ei-n",
+     "kaava": "L * 1000 / c"
+    },
+    {
+     "id": "k-jaettu-n",
+     "kaava": "L * 1000 / c / n"
+    },
+    {
+     "id": "k-ei-km",
+     "kaava": "n * L / c"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "vedessa",
+   "syote": {
+    "lam0": "650",
+    "n": "1.33"
+   },
+   "vastaus": "489"
+  },
+  {
+   "variantti": "vedessa",
+   "syote": {
+    "lam0": "620",
+    "n": "1.33"
+   },
+   "vastaus": "466"
+  },
+  {
+   "variantti": "vedessa",
+   "syote": {
+    "lam0": "690",
+    "n": "1.33"
+   },
+   "vastaus": "519"
+  },
+  {
+   "variantti": "vedessa",
+   "syote": {
+    "lam0": "633",
+    "n": "1.34"
+   },
+   "vastaus": "472"
+  },
+  {
+   "variantti": "vedessa",
+   "syote": {
+    "lam0": "660",
+    "n": "1.33"
+   },
+   "vastaus": "496"
+  },
+  {
+   "variantti": "kuituaika",
+   "syote": {
+    "c": "299.8",
+    "L": "50.0",
+    "n": "1.47"
+   },
+   "vastaus": "245"
+  },
+  {
+   "variantti": "kuituaika",
+   "syote": {
+    "c": "299.8",
+    "L": "2.00",
+    "n": "1.46"
+   },
+   "vastaus": "9.74"
+  },
+  {
+   "variantti": "kuituaika",
+   "syote": {
+    "c": "299.8",
+    "L": "199",
+    "n": "1.48"
+   },
+   "vastaus": "982"
+  },
+  {
+   "variantti": "kuituaika",
+   "syote": {
+    "c": "299.8",
+    "L": "10.0",
+    "n": "1.47"
+   },
+   "vastaus": "49.0"
+  },
+  {
+   "variantti": "kuituaika",
+   "syote": {
+    "c": "299.8",
+    "L": "80.0",
+    "n": "1.46"
+   },
+   "vastaus": "390"
+  }
+ ]
+}

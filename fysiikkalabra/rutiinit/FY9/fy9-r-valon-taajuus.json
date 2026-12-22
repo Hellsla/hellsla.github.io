@@ -1,0 +1,245 @@
+{
+ "v": 1,
+ "id": "fy9-r-valon-taajuus",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-magnetismi-valo"
+ ],
+ "taito": "valon-taajuus",
+ "siemen": 20261482,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "taajuus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "c": {
+     "yksikko": "Mm/s",
+     "sn": 4,
+     "alue": [
+      "299.8",
+      "299.8"
+     ]
+    },
+    "lam": {
+     "yksikko": "nm",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laser",
+     "alue": {
+      "lam": [
+       "630",
+       "670"
+      ]
+     }
+    },
+    {
+     "id": "vihrea",
+     "alue": {
+      "lam": [
+       "515",
+       "535"
+      ]
+     }
+    },
+    {
+     "id": "sininen",
+     "alue": {
+      "lam": [
+       "450",
+       "475"
+      ]
+     }
+    },
+    {
+     "id": "infrapuna",
+     "alue": {
+      "lam": [
+       "850",
+       "950"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "c / lam",
+    "yksikko": "THz",
+    "sn": "lam",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "f-ei-thz",
+     "kaava": "c * 1000000 * 1000000000 / lam"
+    },
+    {
+     "id": "f-ei-nm",
+     "kaava": "c / lam / 1000000"
+    },
+    {
+     "id": "f-tulo",
+     "kaava": "c * lam / 1000"
+    }
+   ]
+  },
+  {
+   "id": "aallonpituus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "c": {
+     "yksikko": "Mm/s",
+     "sn": 4,
+     "alue": [
+      "299.8",
+      "299.8"
+     ]
+    },
+    "f": {
+     "yksikko": "THz",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laser",
+     "alue": {
+      "f": [
+       "448",
+       "476"
+      ]
+     }
+    },
+    {
+     "id": "vihrea",
+     "alue": {
+      "f": [
+       "561",
+       "582"
+      ]
+     }
+    },
+    {
+     "id": "sininen",
+     "alue": {
+      "f": [
+       "632",
+       "666"
+      ]
+     }
+    },
+    {
+     "id": "infrapuna",
+     "alue": {
+      "f": [
+       "316",
+       "352"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "c / f",
+    "yksikko": "nm",
+    "sn": "f",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "l-ei-thz",
+     "kaava": "c * 1000000 * 1000000000 / f"
+    },
+    {
+     "id": "l-ei-nm",
+     "kaava": "c / f / 1000000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "c": "299.8",
+    "lam": "650"
+   },
+   "vastaus": "461"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "c": "299.8",
+    "lam": "450"
+   },
+   "vastaus": "666"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "c": "299.8",
+    "lam": "950"
+   },
+   "vastaus": "316"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "c": "299.8",
+    "lam": "532"
+   },
+   "vastaus": "564"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "c": "299.8",
+    "lam": "633"
+   },
+   "vastaus": "474"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "c": "299.8",
+    "f": "474"
+   },
+   "vastaus": "632"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "c": "299.8",
+    "f": "316"
+   },
+   "vastaus": "949"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "c": "299.8",
+    "f": "666"
+   },
+   "vastaus": "450"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "c": "299.8",
+    "f": "565"
+   },
+   "vastaus": "531"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "c": "299.8",
+    "f": "473"
+   },
+   "vastaus": "634"
+  }
+ ]
+}
