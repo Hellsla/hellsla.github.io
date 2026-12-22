@@ -94,7 +94,7 @@ new p5((p) => {
     readout.html(`<strong>$T = ${T}\\,\\text{K} = ${tx(theta, 0)}\\,{}^\\circ\\text{C}$</strong>` +
                  __(`hiukkasten_keskinopeus`, {math: tx(Math.sqrt(T / 300), 2)}) +
                  __(settling ? `paine_tasaantuu` : `paine_suhteellinen_ja`, {prel: tx(pRel, 0), ptheory: tx(pTheory, 0)}));
-    window.simState = { T, theta, V, vRel: v / V_REF, pRel: settling ? null : pRel, pTheory, settling, N, speedCheck: Math.hypot(parts[0].vx, parts[0].vy) / parts[0].f * v,
+    window.simState = { T, theta, V, vRel: v / V_REF, ...(settling ? {} : { pRel }), pTheory, settling, N, speedCheck: Math.hypot(parts[0].vx, parts[0].vy) / parts[0].f * v,
       meanSpeed: parts.reduce((a, q) => a + Math.hypot(q.vx, q.vy), 0) / N / mf * v / V_REF, msq: parts.reduce((a, q) => a + q.vx * q.vx + q.vy * q.vy, 0) / N };
 
     const k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));
