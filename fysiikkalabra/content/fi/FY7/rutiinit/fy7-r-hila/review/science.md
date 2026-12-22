@@ -1,13 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: 0a5d7b6e15f8a672
+VERDICT: PASS
+CONTENT-HASH: 381aff4bf714b0eb
 
 ## Blocking
-1. **B** Variant toinen (fi, en, fi-easy): the picture was removed, and it was the only place that showed the light meeting the grating perpendicularly. d·sin θ = 2λ and tan θ = x/L hold only then, and now neither text nor picture says it. Add one word to the situation: "Laservalo kulkee kohtisuorasti hilan läpi" / "Laser light passes perpendicularly through a grating", preferably in both variants.
+None.
 
 ## Polish
-- Variant ensimmainen: the same condition is still only in the picture.
+None.
 
 ## Checked
-- Delta: removing the first-order picture from the second-order variant solves the earlier polish item (the arrow marked another distance) but causes the item above.
-- Visible range 380–750 nm in LaTeX: unchanged and correct.
-- All 600 rows recomputed again: agree.
+- Earlier blocking 1 fixed: the light meets the grating perpendicularly in both variants and all three languages. This is the condition for d·sin θ = kλ, and with the screen parallel to the grating for tan θ = x/L.
+- Earlier polish item (condition only in the picture of ensimmainen) fixed by the same change.
+- Template unchanged. All 8 tests, 600 rows and their error values recomputed with exact decimals: agree. Range 401–749 nm, visible light.

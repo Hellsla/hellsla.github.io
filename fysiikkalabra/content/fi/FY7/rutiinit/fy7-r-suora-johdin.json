@@ -38,7 +38,7 @@
    "tilanne": {
     "kaapeli": "Pitkässä suorassa johtimessa kulkee virta ${{i}}\\,\\text{A}$."
    },
-   "kysymys": "Kuinka kaukana johtimesta magneettivuon tiheys on ${{B}}\\,\\mu\\text{T}$? Vastaa yksikössä $\\text{cm}$.",
+   "kysymys": "Kuinka kaukana johtimesta johtimen aiheuttama magneettivuon tiheys on ${{B}}\\,\\mu\\text{T}$? Vastaa yksikössä $\\text{cm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $I={{i}}\\,\\text{A}$, $B={{B}}\\,\\mu\\text{T}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: etäisyys $r$.",
     "**Periaate.** Suoran virtajohtimen ympärille syntyy magneettikenttä, jonka voimakkuus pienenee etäisyyden kasvaessa.",
