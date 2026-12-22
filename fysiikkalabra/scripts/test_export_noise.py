@@ -112,6 +112,11 @@ with tempfile.TemporaryDirectory() as tmp:
         ex = pg.locator("#exp-3"); btn = ex.locator(".exp-export")
         check("page: the button is there and off before any measurement", btn.count() == 1 and btn.is_disabled())
         check("page: the icon is 40 px and has no text", btn.bounding_box()["width"] >= 40 and btn.inner_text().strip() == "")
+        for width in (390, 360):
+            pg.set_viewport_size({"width": width, "height": 900}); pg.wait_for_timeout(300)
+            tops = ex.locator(".exp-controls button").evaluate_all("(bs) => bs.map((b) => Math.round(b.getBoundingClientRect().top))")
+            check(f"page: the five buttons share one row at {width} px", len(tops) == 5 and len(set(tops)) == 1, str(tops))
+        pg.set_viewport_size({"width": 1280, "height": 900}); pg.wait_for_timeout(300)
         ex.locator(".exp-start").click()
         for h in (4, 8, 12, 16, 20):
             pg.evaluate(f"window.simAdapter.set({{ h: {h} }})"); ex.locator(".exp-record").click()
