@@ -185,6 +185,8 @@ cat = (t / "content/fi/FY3" / LESSON / "review/carry.tsv")
 cat.write_text(rows[0] + "\n" + "\t".join(rows[1].split("\t")[:3] + [h(t)] + rows[1].split("\t")[4:]) + "\n")   # a forged carry to the new hash
 code, out = run(t, "reviews.py", "verify")
 expect("a carry over a real figure change fails verify", code == 1 and "must review" in out, out)
+code1, out1 = run(t, "reviews.py", "verify", "--jobs", "1"); code4, out4 = run(t, "reviews.py", "verify", "--jobs", "4")
+expect("... and so it does in every worker count: the same verdict and the same output (work queue 83.13)", code1 == code4 == 1 and out1 == out4 == out and "must review" in out4, out1[-300:] + out4[-300:])
 t = project(); git(t, "init", "-q"); git(t, "config", "user.email", "t@t"); git(t, "config", "user.name", "t"); git(t, "add", "."); git(t, "commit", "-qm", "v1")
 report(t, "science"); report(t, "pedagogy"); report(t, "visual")
 ts = t / "tests/sims" / f"{LESSON}.json"; tests = json.loads(ts.read_text())
@@ -1142,5 +1144,13 @@ _n = len(rv._history(_fold))
 expect("history window: fy4-13 history fills under 80 % of it (else raise HISTORY_LIMIT)", _n < rv.HISTORY_LIMIT * 0.8, f"{_n} of {rv.HISTORY_LIMIT}")
 
 expect("real project untouched", snapshot() == REAL)
+
+# git cat-file --batch reads what `git show` gave (work queue 83.13): text, binary, a missing path and a path after a missing one
+sys.path.insert(0, str(SRC / "scripts")); import reviews as _rv
+for rel, binary in (("scripts/reviews.py", False), ("scripts/reviews.py", True), ("assets/pics/fy3", False), ("no/such/file.md", False), ("curriculum.json", False)):
+    want = subprocess.run(["git", "show", f"HEAD:./{rel}"], cwd=SRC, capture_output=True, text=not binary)
+    got = _rv._CatFile.show(f"HEAD:./{rel}", binary)
+    want = want.stdout if want.returncode == 0 and (not rel.startswith("assets") or binary) else None
+    expect(f"cat-file reads {rel} as git show does ({'binary' if binary else 'text'})", got == want, f"{rel}: {type(got)} {type(want)}")
 print("\n" + ("all review tests passed" if not failures else f"{len(failures)} FAILED: " + ", ".join(failures)))
 sys.exit(1 if failures else 0)

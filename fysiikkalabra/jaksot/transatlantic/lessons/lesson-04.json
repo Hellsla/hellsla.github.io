@@ -512,11 +512,12 @@
         "Which technology in your section exists today, and which does not?",
         "Pick three statements from your section. Sort them: scientific fact, engineering plan or imagination.",
         "Which person's decision matters most in your section, and why? Use “because”.",
+        "Project link: which problem in your section is like the real-world problem of your Mission Project? Say one thing they have in common.",
         "Write one sentence in your Mission Log: what did the book make you want to know?"
       ],
       "title": "Book Club I questions",
       "ordered": true,
-      "lead": "Use the frame “In my opinion …, because …”."
+      "lead": "You have $10\\,\\text{min}$, so choose three of the questions. Use the frame “In my opinion …, because …”."
     },
     {
       "type": "lista",

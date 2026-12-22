@@ -8,7 +8,7 @@ In a browser:
   - parseLines: one entry per line, blank lines and spaces dropped, CRLF
   - numbers mode: default 1-30, a range, single numbers switched off, "remove the drawn one" never repeats until Nollaa
   - names mode: a list pasted in; the drawn name is removed from the list and Nollaa puts it back; an empty list cannot spin
-  - NO student data kept: after names were typed, drawn and the language switched, no localStorage / sessionStorage value
+  - NO student data kept by default (since work queue 100.2 only when the teacher ticks Muista lista tällä laitteella, see below): after names were typed, drawn and the language switched, no localStorage / sessionStorage value
     and no IndexedDB/cookie holds a name, and no network request was made
   - the page text is Finnish and English (the language button), no name in the examples ("Opiskelija 1", "Student 1")
   - keyboard: the Space key on the Spin button spins (the timer shortcut must not take it), Tab reaches every control
@@ -45,6 +45,12 @@ In a browser:
     a stroke in Liila / Ruskea / Musta is saved with that colour and undone like any other, old strokes keep their colour
   - drawing mode (work queue 76.12, B 428): the text bar is hidden and one pen bar stays: one Kynä, one Tyhjennä (Tyhjennä piirros), Peruuta and Tee uudelleen
     in the pen bar, Valmis takes everything back (Peruuta and Tee uudelleen back in the text bar, history kept); only visibility changed; at 390 and 360 px the drawing area is large
+  - Nimilista (work queue 100.2, teacher 2026-12-21): off by default (nothing stored); Muista lista tällä laitteella keeps the list in localStorage key kiviruukki.roster only, a reload
+    brings it back, a drawn name stays in the saved list, Unohda lista deletes it and clears the list, unticking deletes it; import of a .txt / .csv file (header row, quotes, ; and tab,
+    first non-number column) in the browser; an empty list says so and cannot spin; fi/en; no network
+  - Tuntirunko (work queue 100.1): phases (title, goal, minutes) in a card; starting a phase sets and starts the Ajastin and shows title and goal large above the board text;
+    next / previous / Lopeta, the plan is in localStorage only (no phase running after a reload), its own Peruuta muutos / Tee uudelleen (also Ctrl+Z / Ctrl+Y in the card),
+    typed HTML shown as text, fi/en, 390 px, no network (this part runs over a local http server: the timer is an iframe)
   - 390 px wide: the card fits the screen, the buttons are at least 40 px high, nothing sticks out
 Exit status 1 on any failure."""
 import os, pathlib, sys
@@ -698,13 +704,14 @@ with sync_playwright() as pw:
     check(not errs, "round: no page errors: " + "; ".join(errs))
     ctx.close()
 
+    # (the roster controls, .wheel-roster (100.2), have their words as text on purpose: remembering names must be plain to read; checked in the Nimilista block)
     # (the team settings, #wheelTeamsPane, have the labelled fields and the order words the teacher approved as text, B 405; their names are checked in the teams block)
     # ---- symbol buttons: aria-label = title, little visible text, fi and en ---------------------------------------------
     ctx, page, reqs, errs = open_page(br, reduced=True)
     open_wheel(page)
     page.click("#wheelTabB")                                     # shows both list panes
     for lang in ("fi", "en"):
-        bad = page.evaluate("""() => [...document.querySelectorAll('#wheel button:not(.card-close):not(#wheelNums button):not(#wheelTeamsPane button), #wheel .wheel-check, #wheel .wheel-row:not(#wheelTeamsPane .wheel-row)')].map(e => {
+        bad = page.evaluate("""() => [...document.querySelectorAll('#wheel button:not(.card-close):not(#wheelNums button):not(#wheelTeamsPane button):not(.wheel-roster button), #wheel .wheel-check:not(.wheel-roster .wheel-check), #wheel .wheel-row:not(#wheelTeamsPane .wheel-row)')].map(e => {
           const c = e.matches('label') ? e.querySelector('input') : e;
           const al = (c.getAttribute('aria-label') || '').trim(), ti = (e.getAttribute('title') || '').trim();
           const vis = [...e.querySelectorAll(':scope > span:not(.wheel-cnt), :scope > svg')].length;
@@ -1199,6 +1206,146 @@ with sync_playwright() as pw:
         if SHOTS:
             os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, f"ruukkitaulu-94-{w}.png"))
         ctx.close()
+
+    # ---- Nimilista (work queue 100.2): optional remembering of the class list on this device ---------------------------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); page.click("#wheelTabNames")
+    page.fill("#wheelNames", "Testinimi Alfa\nTestinimi Beeta\nTestinimi Gamma")
+    check(not page.is_checked("#wheelRemember") and page.evaluate("localStorage.getItem('kiviruukki.roster')") is None
+          and "Testinimi" not in page.evaluate("JSON.stringify({...localStorage})"), "100.2: by default nothing is stored (the box is off)")
+    page.check("#wheelRemember")
+    st = page.evaluate("localStorage.getItem('kiviruukki.roster')")
+    check(st and "Testinimi Beeta" in st, "100.2: ticking Muista lista tällä laitteella stores the list in kiviruukki.roster")
+    check("Testinimi" not in (page.evaluate("localStorage.getItem('kiviruukki.wheel')") or ""), "100.2: the wheel's own settings key holds no name")
+    page.reload(); page.wait_for_selector("#wheel", state="attached"); open_wheel(page); page.click("#wheelTabNames")
+    check(page.input_value("#wheelNames").split("\n") == ["Testinimi Alfa", "Testinimi Beeta", "Testinimi Gamma"] and page.is_checked("#wheelRemember"),
+          "100.2: a reload brings the list back and the box stays ticked")
+    page.check("#wheelRemove") if page.locator("#wheelRemove").count() and not page.is_checked("#wheelRemove") else None
+    page.click("#wheelSpin"); page.wait_for_timeout(1500)
+    left = len([x for x in page.input_value("#wheelNames").split("\n") if x.strip()])
+    st = page.evaluate("localStorage.getItem('kiviruukki.roster')")
+    check(st and st.count("Testinimi") == 3, f"100.2: a drawn name that is out for now stays in the saved list (names left on screen: {left})")
+    # import
+    page.click("#wheelForget")
+    check(page.input_value("#wheelNames") == "" and page.evaluate("localStorage.getItem('kiviruukki.roster')") is None and not page.is_checked("#wheelRemember"),
+          "100.2: Unohda lista deletes the saved list, unticks the box and clears the list")
+    check("Lista on tyhjä" in page.inner_text("#wheelNote") and page.is_disabled("#wheelSpin"), "100.2: an empty list says so and cannot spin")
+    csv = "Nimi;Luokka\n1;\"Testinimi Delta\";26-1X\n\nTestinimi Epsilon;26-1X\n".encode("utf-8")
+    page.set_input_files("#wheelImportFile", files=[{"name": "luokka.csv", "mimeType": "text/csv", "buffer": csv}]); page.wait_for_timeout(300)
+    check(page.input_value("#wheelNames").split("\n") == ["Testinimi Delta", "Testinimi Epsilon"] and "2 nimeä tuotu" in page.inner_text("#wheelRosterNote"),
+          "100.2: a CSV file is imported (header row dropped, row number skipped, quotes removed)")
+    check(page.evaluate("localStorage.getItem('kiviruukki.roster')") is None, "100.2: an import alone stores nothing")
+    page.set_input_files("#wheelImportFile", files=[{"name": "x.txt", "mimeType": "text/plain", "buffer": b"\n  \n"}]); page.wait_for_timeout(300)
+    check("ei löytynyt" in page.inner_text("#wheelRosterNote"), "100.2: a file with no names says so")
+    page.check("#wheelRemember"); page.uncheck("#wheelRemember")
+    check(page.evaluate("localStorage.getItem('kiviruukki.roster')") is None, "100.2: unticking the box deletes the saved list")
+    page.click("#langBtn"); page.wait_for_timeout(200)
+    check(page.inner_text(".wheel-roster .wheel-check") == "Remember the list on this device" and page.inner_text("#wheelForget") == "Forget the list" and page.inner_text("#wheelImport") == "Import from a file",
+          "100.2: the controls are in English")
+    check(not reqs and not errs, f"100.2: no network request and no page errors ({reqs} {errs})")
+    ctx.close()
+    ctx, page, reqs, errs = open_page(br, width=360, height=740, touch=True)
+    open_wheel(page); page.click("#wheelTabNames")
+    ok = page.evaluate("""(() => { const r = document.querySelector('.wheel-roster').getBoundingClientRect(), w = document.getElementById('wheel').getBoundingClientRect();
+      return r.left >= w.left - 1 && r.right <= w.right + 1 && document.documentElement.scrollWidth <= innerWidth + 1; })()""")
+    check(ok, "100.2 (360): the roster controls fit the card")
+    ctx.close()
+    # ---- Tuntirunko (work queue 100.1): the lesson in phases; the Ajastin starts with a phase, the goal shows large --------------
+    # the timer card is an iframe: scripts may press its buttons only on the same origin, so this part runs over http from a local server
+    import functools, http.server, threading
+    class Quiet(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a): pass
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(ROOT / "tyokalut")))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    URL = f"http://127.0.0.1:{srv.server_address[1]}/luokkanaytto.html"
+    ctx = br.new_context(viewport={"width": 1280, "height": 720}, reduced_motion="reduce")
+    page = ctx.new_page(); errs = []; reqs = []
+    page.on("pageerror", lambda e: errs.append(str(e)))
+    page.on("request", lambda r: reqs.append(r.url) if not r.url.startswith(("http://127.0.0.1", "data:", "blob:", "about:")) else None)
+    page.goto(URL); page.wait_for_selector("#lesson", state="attached")
+    page.click('.widget-toggle[data-widget="lesson"]'); page.wait_for_selector("#lesson", state="visible")
+    check(page.locator(".lesson-row").count() == 0 and "Ei vaiheita" in page.inner_text("#lessonStatus") and page.is_disabled("#lessonStart"),
+          "100.1: an empty plan says so and cannot be started")
+    for _ in range(3): page.click("#lessonAdd")
+    rows = page.locator(".lesson-row")
+    for i, (t_, g_, m_) in enumerate([("Aloitus", "Muistele edellistä", "5"), ("Ohjattu työ", "Laske keskinopeus", "2:30"), ("<img src=x onerror=window.__x=1>", "Perustele", "10")]):
+        rows.nth(i).locator(".lr-t").fill(t_); rows.nth(i).locator(".lr-g").fill(g_); rows.nth(i).locator(".lr-m").fill(m_); rows.nth(i).locator(".lr-m").blur()
+    check(page.locator(".lr-m").nth(1).input_value() == "2,5", "100.1: 2:30 is read as 2,5 minutes")
+    page.fill(".lr-m >> nth=0", "abc"); page.locator(".lr-m").nth(0).blur()
+    check(page.locator(".lr-m").nth(0).input_value() == "5", "100.1: a bad minute value is put back")
+    check("Yhteensä 17,5 min · 3 vaihetta" in page.inner_text("#lessonStatus"), "100.1: the total time and the phase count show")
+    page.click("#lessonStart"); page.wait_for_timeout(1200)
+    ban = page.locator("#lessonBanner")
+    check(ban.is_visible() and "Aloitus" in ban.inner_text() and "Muistele edellistä" in ban.inner_text() and "1/3" in ban.inner_text(), "100.1: the phase title and goal show in the big banner")
+    fs = page.evaluate("parseFloat(getComputedStyle(document.querySelector('.lb-goal')).fontSize)")
+    check(fs >= 20, f"100.1: the goal text is large ({fs:.0f} px)")
+    tf = page.frame_locator("#timerFrame")
+    check(page.is_visible("#widget-timer") and tf.locator("#startBtn").inner_text().strip().endswith("Tauko") and tf.locator("#time").inner_text().startswith("4:5"),
+          "100.1: starting a phase opens the Ajastin and starts it with the phase's minutes (5)")
+    page.click("#lessonNext"); page.wait_for_timeout(1200)
+    check("Ohjattu työ" in ban.inner_text() and tf.locator("#time").inner_text().startswith("2:2") and tf.locator("#startBtn").inner_text().strip().endswith("Tauko"),
+          "100.1: the next phase starts the timer again with its own minutes (2:30)")
+    page.click("#lessonPrev"); page.wait_for_timeout(1000)
+    check("Aloitus" in ban.inner_text() and page.is_disabled("#lessonPrev"), "100.1: the previous phase comes back; there is none before the first")
+    page.click("#lessonNext"); page.click("#lessonNext"); page.wait_for_timeout(800)
+    check(page.evaluate("window.__x") is None and "<img" in ban.inner_text(), "100.1: HTML typed in a title is shown as text and never runs")
+    page.click("#lessonNext")
+    check(ban.is_hidden() and "Tunti päättyi" in page.inner_text("#lessonStatus"), "100.1: after the last phase the lesson ends and the banner goes")
+    page.click("#lessonStart"); page.wait_for_timeout(600); page.click("#lessonStop")
+    check(ban.is_hidden() and not page.is_hidden("#lessonStart"), "100.1: Lopeta hides the banner")
+    # saved on this device only
+    stored = page.evaluate("localStorage.getItem('kiviruukki.lesson')")
+    check(stored and "Aloitus" in stored and "Muistele" in stored, "100.1: the plan is in localStorage on this device")
+    page.reload(); page.wait_for_selector("#lesson", state="attached"); page.click('.widget-toggle[data-widget="lesson"]')
+    check(page.locator(".lesson-row").count() == 3 and page.locator(".lr-t").nth(1).input_value() == "Ohjattu työ" and ban.is_hidden(),
+          "100.1: a reload brings the plan back, with no phase running")
+    # Peruuta / Tee uudelleen for the plan
+    check(page.is_disabled("#lessonUndo") and page.is_disabled("#lessonRedo"), "100.1: nothing to undo or redo at the start")
+    page.click("#lessonAdd"); check(page.locator(".lesson-row").count() == 4 and not page.is_disabled("#lessonUndo"), "100.1: a new phase can be undone")
+    page.click("#lessonUndo"); check(page.locator(".lesson-row").count() == 3 and not page.is_disabled("#lessonRedo"), "100.1: Peruuta muutos removes it, Tee uudelleen is enabled")
+    page.click("#lessonRedo"); check(page.locator(".lesson-row").count() == 4, "100.1: Tee uudelleen brings it back")
+    page.click("#lessonUndo")
+    page.locator(".lr-t").nth(0).fill("Uusi otsikko"); page.locator(".lr-t").nth(0).blur()
+    check(page.is_disabled("#lessonRedo"), "100.1: a new change ends the redo line")
+    page.locator(".lesson-row").nth(2).locator("button[aria-label^='Poista vaihe']").click()
+    check(page.locator(".lesson-row").count() == 2, "100.1: a phase can be deleted")
+    page.focus("#lessonUndo"); page.keyboard.press("Control+z")
+    check(page.locator(".lesson-row").count() == 3, "100.1: Ctrl+Z inside the card undoes the plan (a deleted phase returns)")
+    page.keyboard.press("Control+y"); check(page.locator(".lesson-row").count() == 2, "100.1: Ctrl+Y inside the card redoes it")
+    page.locator(".lesson-row").nth(1).locator("button[aria-label^='Siirrä vaihetta ylös']").click()
+    check(page.locator(".lr-t").nth(0).input_value() == "Ohjattu työ", "100.1: a phase can be moved up")
+    # the board's own undo is not touched, and the page text is not changed by the plan
+    page.click("#editor"); page.keyboard.type("Taulun teksti"); page.wait_for_timeout(400)
+    page.click("#lessonAdd"); page.click("#lessonUndo")
+    check("Taulun teksti" in page.inner_text("#editor"), "100.1: undoing the plan leaves the board text alone")
+    # English
+    page.click("#langBtn"); page.wait_for_timeout(300)
+    check(page.inner_text("#lessonStart") == "Start the lesson" and page.get_attribute("#lessonAdd", "class") is None and "+ Add a phase" in page.inner_text("#lessonAdd")
+          and page.get_attribute(".lr-t >> nth=0", "placeholder") == "Title" and page.inner_text("#lessonUndo") == "Undo", "100.1: the card is in English")
+    page.click("#lessonStart"); page.wait_for_timeout(900)
+    check("PHASE 1/2" in ban.inner_text().upper() and "MIN" in ban.inner_text().upper(), "100.1: the banner label is in English")
+    check(page.evaluate("!!document.getElementById('lessonBanner').closest('#workspace, #noteBody, .note-widget')"), "100.1: the banner is part of the board, so full screen carries it")
+    page.click("#langBtn")
+    # no network, nothing but the plan is stored
+    keys = page.evaluate("Object.keys(localStorage)")
+    check(not reqs and "kiviruukki.lesson" in keys, f"100.1: no network request beyond the local server ({reqs})")
+    check(not errs, f"100.1: no page errors ({errs})")
+    if SHOTS:
+        os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, "ruukkitaulu-100-1-1280.png"))
+    ctx.close()
+    # 390 px wide: the card and the banner fit
+    ctx = br.new_context(viewport={"width": 390, "height": 800}, reduced_motion="reduce", has_touch=True, is_mobile=True)
+    page = ctx.new_page(); page.goto(URL); page.wait_for_selector("#lesson", state="attached")
+    page.click('.widget-toggle[data-widget="lesson"]')
+    for _ in range(2): page.click("#lessonAdd")
+    page.locator(".lr-t").nth(0).fill("Aloitus"); page.locator(".lr-g").nth(0).fill("Muistele edellistä tunnin asiaa ja kerro pariluoksesi"); page.locator(".lr-t").nth(0).blur()
+    page.click("#lessonStart"); page.wait_for_timeout(600)
+    g = page.evaluate("""(() => { const c = document.getElementById('lesson').getBoundingClientRect(), b = document.getElementById('lessonBanner').getBoundingClientRect();
+      return {card: c.left >= -1 && c.right <= innerWidth + 1, banner: b.left >= -1 && b.right <= innerWidth + 1 && b.height > 0, noscroll: document.documentElement.scrollWidth <= innerWidth + 1}; })()""")
+    check(g["card"] and g["banner"] and g["noscroll"], f"100.1 (390): the lesson card and the banner fit the screen ({g})")
+    if SHOTS:
+        page.screenshot(path=os.path.join(SHOTS, "ruukkitaulu-100-1-390.png"))
+    ctx.close(); srv.shutdown()
     br.close()
 
 print("FAILED" if fails else "all ok")
