@@ -44,4 +44,6 @@ A distance sensor and a line sensor may not be included in a robot set **[check]
 
 ## Luonnos sivulle (koordinaattorin pyyntö; paikkaa ei ole vielä hyväksytty)
 
-Suljettu laatikko "For teachers: running the projects in Ahjo Makerspace" Mission Projects -sivun loppuun (`jaksot/transatlantic/jakso.json`, lohko `for-teachers`): yksi 70 sanan kappale ja taulukko Project / You need / Fallback. Kaappaukset `box-360.png` ja `box-1280.png`. Sanatarkka teksti on lohkossa; **mitään ei ole hyväksytty**. Sivua ei ole vielä katselmoitu. Jos paikka hylätään, `jakso.json`-muutos perutaan.
+Suljettu laatikko "For teachers: running the projects in Ahjo Makerspace" Mission Projects -sivun loppuun (`jaksot/transatlantic/jakso.json`, lohko `for-teachers`): yksi 70 sanan kappale ja taulukko Project / You need / Fallback. Kaappaukset `box-closed-*.png` ja `box-open-*.png` (390 ja 1280 px). Sanatarkka teksti on lohkossa; **mitään ei ole hyväksytty**. Sivua ei ole vielä katselmoitu. Jos paikka hylätään, `jakso.json`-muutos perutaan.
+
+Laatikon teksti on uudempi kuin yllä oleva oppaan taulukko: se on korjattu katselmointien jälkeen (`laatikon-teksti.md`).
