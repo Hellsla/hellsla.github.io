@@ -6,7 +6,7 @@
 
 ### Kokeile
 
-Kytke punainen LED ja $330\,\Omega$:n vastus paristokoteloon. Mittaa jännite rinnan. Mittaa virta sarjassa. Siirrä ensin punainen johto virtaliittimeen, jos se on erillinen. Käännä valitsin mA-alueelle (Työvaiheet 3–6). Arvioi, kuinka kauan paristo kestää.
+Kytke punainen LED ja $330\,\Omega$:n vastus paristokoteloon. Mittaa jännite rinnan. Mittaa virta sarjassa. Siirrä ensin punainen johto virran reikään, jos se on erillinen. Käännä valitsin mA-alueelle (Työvaiheet 3–6). Arvioi, kuinka kauan paristo kestää.
 
 ### Muokkaa
 
