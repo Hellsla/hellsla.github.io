@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 1d250e8158d4a046
-SCOPE: delta wording from f57c156658def7ed base 0e8231e
+CONTENT-HASH: 09a8648bd25384c9
 
 ## Blocking
 
 ## Polish
-- solutions.md:25, :191, :209 — the symbol $s$ still means three things: the relative error limit (L1-03), the half-range estimate of scatter (L2-07) and the relative decrease (L3-04). Fix: use distinct symbols, or name each one in words in its row.
-- solutions.md:85 — the L2-04 Kaava still uses $U_\text{lamppu} = R_\text{lamppu} I$. This is resistance notation that the brief's lesson does not teach. The Periaate already says it in words, so the row is acceptable as it stands.
+- exercises.json:215 (L2-06, correct option) — moving the lead to the larger range's jack is not enough: the selector must also be turned to 10 A — add it to the option, its feedback and the model answer.
+- exercises.json:58 (L1-06, figures pick-parallel-lamp and pick-parallel-battery) — the lamp is drawn glowing although an ammeter across it, or across the battery, would put it out — draw all four options' lamps unlit, so that the figures show only the wiring.
+- solutions.md:23, :191, :209 — the symbol s means a relative error limit, half the range and a relative decrease — use distinct symbols.
 
 ## Checked
-- Hash at the start and at the end: 1d250e8158d4a046, unchanged.
-- The diff removes only the labels $\Sigma U = 0$ and $\Sigma I = 0$ in L2-04 and L3-04. No equation, number or symbol changed otherwise. The prior polish item on the Kirchhoff labels is resolved.
-- L2-04 now opens with $U_\text{paristo} = U_\text{m} + U_\text{lamppu}$. This is the basic equation the Periaate states in words. The chain to $U_\text{m} \approx U_\text{paristo}$ with $I \approx 0$ is right.
-- L3-04: the rows $U_0 = U_1 + U$ and $I_1 = I_2 + I_\text{m}$ are each justified in the Periaate in words: the same loop, and the current through $R_1$ is the sum. The derivation to $U = U_0 / (1 + R_1/R_2 + R_1/R_\text{m})$ is right.
-- Recomputed: $U = 5{,}714\,\text{V}$, a decrease of $4{,}76\,\%$, and $\Delta U = 0{,}0486\,\text{V}$. All three agree with the solution.
+- All 18 numeric answers recomputed from the task texts with my own formulas (error limit from the range's resolution; L3-04 as a loaded divider; L3-05 as a sum of relative limits): all agree with exercises.json.
+- L3-04: 5,714 V, 4,76 %, limit 0,0486 V, ratio 5,9; the 10 kΩ case 0,05 %.
+- L3-05: 117,71 Ω, ΔR = 2,90 Ω, 120 Ω inside 118 ± 3 Ω; the voltmeter's current is negligible.
+- L2-07: mean 12,49 V, half range 0,03 V called an estimate of scatter; 0,11 V > 0,08 V, so not consistent.
+- L3-02: the intervals overlap, and the solution does not claim that this proves equality.
+- L2-08: only row 3 is wrong (33 mA against 1,6 mA). L1-06, L1-07 and L2-06 have one correct option each.
+- L2-04 and L3-03: the mechanism (meter resistance, short circuit, fuse, lamp lights again) is right; the rubric asks only what the task asks.
+- L2-09 and L2-10: the figure generator's reading is 1,37 V, as in the solutions.
+- Rounding rule applied consistently; example data is labelled as such.
