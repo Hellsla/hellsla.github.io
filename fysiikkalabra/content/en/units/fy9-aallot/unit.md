@@ -30,7 +30,7 @@ All the phenomena of the module start from **oscillation**: a body moves back an
   <foreignObject x="78" y="64" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{mass on a spring}$</div></foreignObject>
   <foreignObject x="78" y="89" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{period}$</div></foreignObject>
   <rect x="172" y="87" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="176" y="79.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{m/k}$</div></foreignObject>
+  <foreignObject x="176" y="87" width="142" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{m/k}$</div></foreignObject>
   <path d="M4,123.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,128)">
   <path d="M14,6 H50" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -44,7 +44,7 @@ All the phenomena of the module start from **oscillation**: a body moves back an
   <foreignObject x="78" y="136" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pendulum, small angle}$</div></foreignObject>
   <foreignObject x="78" y="161" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{period}$</div></foreignObject>
   <rect x="172" y="159" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="176" y="151.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{l/g}$</div></foreignObject>
+  <foreignObject x="176" y="159" width="142" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{l/g}$</div></foreignObject>
   <path d="M4,195.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,217)">
   <path d="M2,32 H62" fill="none" stroke="#7d9a86" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
@@ -162,7 +162,7 @@ All the phenomena of the module start from **oscillation**: a body moves back an
   <foreignObject x="78" y="42" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{mass on a spring}$</div></foreignObject>
   <foreignObject x="78" y="67" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{period}$</div></foreignObject>
   <rect x="172" y="65" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="176" y="57.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{m/k}$</div></foreignObject>
+  <foreignObject x="176" y="65" width="142" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{m/k}$</div></foreignObject>
   <path d="M4,101.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,34)">
   <path d="M14,6 H50" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -176,7 +176,7 @@ All the phenomena of the module start from **oscillation**: a body moves back an
   <foreignObject x="436" y="42" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pendulum, small angle}$</div></foreignObject>
   <foreignObject x="436" y="67" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{period}$</div></foreignObject>
   <rect x="530" y="65" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="534" y="57.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{l/g}$</div></foreignObject>
+  <foreignObject x="534" y="65" width="142" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{l/g}$</div></foreignObject>
   <path d="M362,101.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,123)">
   <path d="M2,32 H62" fill="none" stroke="#7d9a86" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
@@ -294,7 +294,7 @@ All the phenomena of the module start from **oscillation**: a body moves back an
   <foreignObject x="78" y="59" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{mass on a spring}$</div></foreignObject>
   <foreignObject x="78" y="84" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{period}$</div></foreignObject>
   <rect x="172" y="82" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="176" y="74.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{m/k}$</div></foreignObject>
+  <foreignObject x="176" y="82" width="142" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{m/k}$</div></foreignObject>
   <path d="M4,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,51)">
   <path d="M14,6 H50" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -308,7 +308,7 @@ All the phenomena of the module start from **oscillation**: a body moves back an
   <foreignObject x="436" y="59" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pendulum, small angle}$</div></foreignObject>
   <foreignObject x="436" y="84" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{period}$</div></foreignObject>
   <rect x="530" y="82" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="534" y="74.5" width="142" height="41" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{l/g}$</div></foreignObject>
+  <foreignObject x="534" y="82" width="142" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$T = 2\pi\sqrt{l/g}$</div></foreignObject>
   <path d="M362,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,51)">
   <path d="M2,32 H62" fill="none" stroke="#7d9a86" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>

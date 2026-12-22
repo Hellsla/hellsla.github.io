@@ -11,6 +11,7 @@ pilli       the hook to scale: the same 3,0 kHz whistle as a pressure wave in th
 ominais     the standing-wave conditions: a string fixed at both ends, a pipe open at both ends and a pipe closed at
             one end, each at its fundamental, with L = lambda/2, L = lambda/2 and L = lambda/4
 """
+import re
 import math
 import figlib
 from figlib import (Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, SAND_LIGHT, SAND, HEAT, HOT, COLD, COLD_LIGHT,
@@ -190,6 +191,14 @@ def _aa_desibeli(f):
     it(f, 56, 32, r"I", "middle", 12, 10)
 
 
+def _low_root(svg):
+    """figlib boxes a label with a root 2.4 lines high; in a row's pill the formula is lower than that, and the empty
+    box reached over the line above it. The box is centred on the formula, so a lower one draws the same picture."""
+    def cut(m):
+        return f'y="{K.n(float(m[1]) + 7.5)}" width="{m[2]}" height="26"' if r"\sqrt" in m[3] else m[0]
+    return re.sub(r'y="([\d.]+)" width="([\d.]+)" height="41"(?=([^$]*\$[^$]*)\$)', cut, svg)
+
+
 def kartta(cols=1):
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
     row per sign in the task's own words (YO language): its icon, the sign, the choice it leads to and, as the result in
@@ -207,7 +216,7 @@ def kartta(cols=1):
         (r"\text{lähde tai havaitsija liikkuu}", r"\to\ \text{taajuus muuttuu}", r"\text{Doppler}", 124, _aa_doppler),
         (r"\text{äänen voimakkuus desibeleinä}", r"\to\ \text{intensiteettitaso}", r"L = 10\lg(I/I_0)\,\text{dB}", 190, _aa_desibeli),
     ]
-    return K.rivit("fy9aa-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{liike vai aalto? katso tunnusmerkki}", rows, cols)
+    return _low_root(K.rivit("fy9aa-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{liike vai aalto? katso tunnusmerkki}", rows, cols))
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita kysymällä, onko tehtävässä liike vai aalto, ja katso, mikä tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on tilannekuva. '

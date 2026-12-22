@@ -182,7 +182,7 @@ def _sk_kentta(f):
     it(f, 11, 9, r"\overline{E}", "middle", 12, 14)
     f.rect(12, 33, 18, 18, "#ffffff", None, 0, 9)
     _charge(f, 21, 42, 7.5); iarr(f, 29, 42, 49, 42, O, 2.5)
-    it(f, 45, 31, r"\overline{F}_E", "middle", 12, 18); it(f, 21, 31, r"Q", "middle", 12, 10)
+    it(f, 45, 31, r"\overline{F}_E", "middle", 12, 18); it(f, 21, 27, r"Q", "middle", 12, 10)
 
 
 def _sk_levyt(f):
@@ -197,7 +197,7 @@ def _sk_kiihtyy(f):
     iline(f, "M13,6 V46 M51,6 V46", G, 3.5)
     _signs(f, (5, 5, 5), (12, 26, 40), True); _signs(f, (59, 59, 59), (12, 26, 40), False)
     _charge(f, 22, 30, 6); iarr(f, 30, 30, 46, 30, Q); it(f, 34, 16, r"\overline{v}", "middle", 12, 14)
-    iline(f, "M13,49 V56 H51 V49", Q, 1.2); it(f, 32, 56, r"U", "middle", 12, 12)
+    iline(f, "M13,49 V56 H25 M39,56 H51 V49", Q, 1.2); it(f, 32, 56, r"U", "middle", 12, 12)
 
 
 def _sk_kond_varaus(f):
