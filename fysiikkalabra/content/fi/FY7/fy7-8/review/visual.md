@@ -1,16 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: 481fdfaaae3ca241
+VERDICT: FAIL
+CONTENT-HASH: 4f5b5a72a6969d95
 
 ## Blocking
+- [Critical] assets/sims/fy7/fy7-8/sim.js (drawTrafo, coil/wire), muuntaja view at 390 and 1280: the circuit wires (y = cy ± 66) end on the iron core and are not joined to the windings. Secondary turns sit at cy ± 33 by default and at cy alone for N2 = 50; the primary misses too. The source and load appear connected through the core, or the circuit open: a physically misleading picture, inviting the misconception that current passes through the iron. Fix: run lead wires from each circuit end to the first and last turn (or spread the turns so both end turns meet the wires, for every N, including one turn), and draw the turns as one connected winding.
+- [Major] sim.js readout, muuntaja view: N1 = 1000, N2 = 50, R = 200 Ω shows "I1 = 0,00 A" beside I2 = 0,06 A and P = 0,7 W. A zero primary current with power delivered misleads. Fix: keep two significant figures for small values (0,0029 A) or use mA.
 
 ## Polish
-- [Minor] Sim wording: none new; no finding from this change.
+- [Minor] Readout "P = 16531 W": five significant figures; show 16,5 kW.
+- [Minor] At 1280 the "Näkymä" select sits below the sliders it changes; place it first.
+- [Minor] inquiry.json model: "Muuntaja on ideaalinen …" comes after the closing sentence about readings and omits the fixed U1 = 230 V and resistive load. Suggest, before "Lukemat ovat …": "Muuntajanäkymässä muuntaja on ideaalinen, U1 = 230 V (in LaTeX) ja kuorma on vastus. Sydämen magneettivuo on piirretty havainnollistukseksi."
+- [Minor] inquiry.json howto: "Näkymä valitsee muuntajan tai siirtolinjan" comes last, after line-view instructions; move it first: "Näkymä-valinnalla valitset siirtolinjan tai muuntajan." The sim intro text describes only the line.
+- [Minor] for science: the flux arrows show one fixed direction although the source is AC; consider double-headed arrows.
 
 ## Checked
-- Delta (sim.js drawing only). Opened sim-390 and sim-1280 of this language; extra-fy7-8-jalkeen 20kV-mahdoton-390, 50kV-50MW-100km-390, 110kV-500MW-300km-1280, alku-400kV-390 and ennen 20kV-mahdoton-390 (Finnish page, shared).
-- Labels, values and layout identical to before; only gradients, clouds, hills, shadows, glow and bar shading were added.
-- Loss state: conductor glow and shimmer still grow with the loss share; windows light with the delivered share; green, orange and red keep their meanings and the new gradients do not weaken the contrast of any label.
-- Heat-loss bar and delivered bar remain readable at 390 px (the 1,50 MW bar is a thin ink line, as before).
+- sim-390, sim-1280, lab-1280, exp-koe-1-390-1: line view, layout intact with the new select.
+- Muuntaja view is not in the packet's captures; I captured it from preview/fy7-8.html into my scratchpad at 390 (default, N 200/500, N 1000/50) and 1280 (default, N 200/500); no page errors.
+- Diff: howto and model wording.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 2 · typography 4 · Finnish 4 · accessibility 4

@@ -79,10 +79,12 @@ new p5((p) => {
   };
 
   // --- the transformer view: an AC source, the primary coil, the iron core with its flux, the secondary coil, a load ---
+  // three significant figures (a small current must not read as 0,00 A)
+  const sig = (x) => { const d = 2 - Math.floor(Math.log10(Math.abs(x) || 1)); return d >= 0 ? tx(x, d) : tx(Math.round(x * 10 ** d) / 10 ** d, 0); };
   function drawTrafo() {
     const t = trafoState();
     lN1.html(__('n1', { n: t.N1 })); lN2.html(__('n2', { n: t.N2 })); lR.html(__('r', { R: t.R }));
-    readout.html(__('lukemat_muuntaja', { u1: tx(t.U1, 0), u2: tx(t.U2, t.U2 < 100 ? 1 : 0), i1: tx(t.I1, t.I1 < 10 ? 2 : 1), i2: tx(t.I2, t.I2 < 10 ? 2 : 1), p: tx(t.P, t.P < 100 ? 1 : 0) }));
+    readout.html(__('lukemat_muuntaja', { u1: tx(t.U1, 0), u2: tx(t.U2, t.U2 < 100 ? 1 : 0), i1: sig(t.I1), i2: sig(t.I2), p: sig(t.P) }));
     const cw = document.getElementById('sim-root').clientWidth || 600, k = Math.max(1, 600 / cw), narrow = cw < 500;
     const H = narrow ? 450 : 400;
     if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
@@ -101,13 +103,13 @@ new p5((p) => {
     p.noStroke(); p.fill(...GREEN);
     p.triangle(306, Y0 + T / 2, 294, Y0 + T / 2 - 7, 294, Y0 + T / 2 + 7); p.triangle(294, Y1 - T / 2, 306, Y1 - T / 2 - 7, 306, Y1 - T / 2 + 7);
     const top = cy - 66, bot = cy + 66;
-    coil(X0, T, top, bot, t.N1, COPPERC); coil(X1 - T, T, top, bot, t.N2, [25, 113, 194]);
+    const a = coil(X0, T, top, bot, t.N1, COPPERC), b = coil(X1 - T, T, top, bot, t.N2, [25, 113, 194]);
     // primary circuit: the AC source on the left
-    wire([[X0 - 4, top], [90, top], [90, cy - 22]]); wire([[X0 - 4, bot], [90, bot], [90, cy + 22]]);
+    wire([[X0 - 5, a.first - 2], [90, a.first - 2], [90, cy - 22]]); wire([[X0 + T + 5, a.last + 2], [X0 + T + 5, bot + 4], [90, bot + 4], [90, cy + 22]]);
     p.stroke(...INKC); p.strokeWeight(2); p.fill(255); p.circle(90, cy, 44);
     p.noFill(); p.beginShape(); for (let i = 0; i <= 24; i++) p.vertex(76 + i * 28 / 24, cy - 9 * Math.sin(i / 24 * 2 * Math.PI)); p.endShape();
     // secondary circuit: the load resistor on the right
-    wire([[X1 + 4, top], [510, top], [510, cy - 34]]); wire([[X1 + 4, bot], [510, bot], [510, cy + 34]]);
+    wire([[X1 + 5, b.first + 2], [510, b.first + 2], [510, cy - 34]]); wire([[X1 - T - 5, b.last - 2], [X1 - T - 5, bot + 4], [510, bot + 4], [510, cy + 34]]);
     p.stroke(...INKC); p.strokeWeight(2); p.fill(255); p.rect(498, cy - 34, 24, 68, 3);
     lab(`$U_1$`, 60, cy + fh * 0.35, 'r', fh, INKC);
     lab(`$U_2$`, 455, top - 10, 'c', fh, INKC);
@@ -118,7 +120,7 @@ new p5((p) => {
       U: null, P: null, l: null, I: null, Ph: null, osuus: null, perille: null, N21: null, mahdoton: false, labels };
   }
   // a winding round one leg of the core: turns drawn in proportion to N (one loop for every 50)
-  function coil(x, T, y0, y1, N, col) {
+  function coil(x, T, y0, y1, N, col) {                     // returns the heights of the first and last turn
     const n = Math.round(N / 50), step = (y1 - y0) / Math.max(n, 1);
     p.noFill();
     for (let i = 0; i < n; i++) {
@@ -126,6 +128,7 @@ new p5((p) => {
       p.stroke(...INKC); p.strokeWeight(5); p.line(x - 5, y - 2, x + T + 5, y + 2);
       p.stroke(...col); p.strokeWeight(3); p.line(x - 5, y - 2, x + T + 5, y + 2);
     }
+    return { first: y0 + 0.5 * step, last: y0 + (n - 0.5) * step };
   }
   function wire(pts) {
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5);

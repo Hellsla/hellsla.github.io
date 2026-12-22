@@ -71,7 +71,7 @@ The voltages and currents of an ideal transformer depend on the numbers of turns
 ```kaavat
 transformer :: \frac{U_1}{U_2} = \frac{N_1}{N_2} = \frac{I_2}{I_1}
 ```
-where $U_1$ is the primary voltage (V), $U_2$ the secondary voltage (V), $N_1$ and $N_2$ the numbers of turns of the primary and secondary coils and $I_1$ and $I_2$ the primary and secondary currents (A). The ratio $N_1 : N_2$ is the turns ratio. The latter equality follows from the conservation of power: $U_1 I_1 = U_2 I_2$. The voltages and currents are effective (rms) values (chapter *The generator and alternating current*). When the voltage increases, the current decreases in the same proportion.
+where $U_1$ is the primary voltage (V), $U_2$ the secondary voltage (V), $N_1$ and $N_2$ the numbers of turns of the primary and secondary coils and $I_1$ and $I_2$ the primary and secondary currents (A). The ratio $N_1 : N_2$ is the turns ratio. The latter equality follows from the conservation of power: $U_1 I_1 = U_2 I_2$. The voltages and currents are effective (rms) values (chapter *The generator and alternating current*). At the same power, the current on the side with the higher voltage is smaller in the same proportion.
 
 ```pysahdy
 The primary coil of a transformer has $460$ turns and its voltage is $230\,\text{V}$. The secondary coil has $40$ turns. What is the secondary voltage when the transformer is ideal?
@@ -214,7 +214,7 @@ Many people calculate the power loss of a power line with the expression $P = U^
 
 ## Summary
 - In a transformer the alternating current of the primary coil produces a changing magnetic flux in the iron core, and the flux induces an alternating voltage in the secondary coil. With direct current the flux does not change, and the transformer does not work.
-- In an ideal transformer $U_1 : U_2 = N_1 : N_2 = I_2 : I_1$. Power is conserved, so when the voltage increases, the current decreases.
+- In an ideal transformer $U_1 : U_2 = N_1 : N_2 = I_2 : I_1$. Power is conserved, so at the same power the current is smaller on the side with the higher voltage.
 - The power loss of a transmission line is $P_\text{h} = R I^2$, where $I = P : U$. Double the transmission voltage reduces the loss to a quarter.
 - Electricity is transmitted over long distances at high voltage: the voltages of the Finnish transmission grid are $400\,\text{kV}$, $220\,\text{kV}$ and $110\,\text{kV}$, and transformers lower the voltage step by step to the $400\,\text{V}$ and $230\,\text{V}$ of the low-voltage network.
 - Calculations use the simplified two-wire model $P = UI$. The real transmission grid is three-phase: $400\,\text{kV}$ is the line voltage, and the active power is $P = \sqrt{3}\,U I \cos\varphi$.
