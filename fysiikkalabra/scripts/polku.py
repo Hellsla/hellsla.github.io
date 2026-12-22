@@ -24,7 +24,9 @@ LIST_KEYS = ("heads", "questions", "model", "criteria")
 
 
 def paths(root=ROOT):
-    return json.loads((root / "kertaus" / "polut.json").read_text())["polut"]
+    """The registry; none where there is none (the tests that build a part of the repository copy no kertaus/)."""
+    f = root / "kertaus" / "polut.json"
+    return json.loads(f.read_text())["polut"] if f.is_file() else []
 
 
 def page_name(p): return f"{p['course'].lower()}-polku-{p['id']}.html"
@@ -87,7 +89,7 @@ def card(page_html, cid, n, head, chapter_href, chapter_label, task_word):
     chapter's task number, and without the chapter's core and level tags."""
     li = cut_li(page_html, cid)
     if not li: return None
-    head_html = (f'<span class="ex-num"><span class="visually-hidden">{task_word} </span>{n}</span>'
+    head_html = (f'<span class="visually-hidden">{task_word} {n}</span>'
                  f'<h3 class="polku-h">{_h.escape(head)}</h3><p class="polku-src"><a href="{chapter_href}">{chapter_label}</a></p>')
     li = re.sub(r'<span class="ex-core[^"]*">[^<]*</span>', "", li)
     li, k = re.subn(r'<span class="ex-num">(?:<span class="visually-hidden">[^<]*</span>)?[^<]*</span>', lambda _: head_html, li, count=1)

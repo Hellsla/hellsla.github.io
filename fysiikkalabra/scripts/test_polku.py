@@ -49,6 +49,7 @@ built = [(lang, p) for lang in polku.LANGS for p in polku.paths()
          if (SITE / ("" if lang == polku.SOURCE else lang) / polku.page_name(p)).is_file()]
 if built:
     from playwright.sync_api import sync_playwright
+    from _browser import launch
 
     class Quiet(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *a): pass
@@ -57,7 +58,7 @@ if built:
     threading.Thread(target=server.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{server.server_address[1]}/"
     with sync_playwright() as pw:
-        browser = pw.chromium.launch()
+        browser = launch(pw)
         for lang, p in built:
             pre = "" if lang == polku.SOURCE else f"{lang}/"
             for width in (360, 1280):
