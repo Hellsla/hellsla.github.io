@@ -385,7 +385,7 @@
         "Perustelen perusvoiman valinnan sillä, että tuotanto on ennustettavaa.",
         "Mainitsen ainakin yhden ympäristövaikutuksen kummastakin."
       ],
-      "model": "Ydinvoimalan yksikköteho on suuri (Olkiluoto 3 noin $1600\\,\\text{MW}$). Se käy tasaisesti lähes nimellisteholla, joten sen vuosituotanto on suuri. Tuulivoimala on pienempi (noin $5\\,\\text{MW}$). Sen teho vaihtelee tuulen mukaan, joten keskiteho on vain osa nimellistehosta. Kumpaakaan ei voi säätää nopeasti. Ydinvoiman säätö on hidasta, ja tuulta ei voi lisätä. Ydinvoima sopii perusvoimaksi, koska sen tuotanto on tasaista ja ennustettavaa. Tuulivoima ei tuota hiilidioksidia käytössä. Ydinvoima synnyttää radioaktiivista jätettä, joka on varastoitava turvallisesti."
+      "model": "Ydinvoimalan yksikköteho on suuri (Olkiluoto 3 noin $1600\\,\\text{MW}$). Se käy tasaisesti lähes nimellisteholla, joten sen vuosituotanto on suuri. Tuulivoimala on pienempi (noin $5\\,\\text{MW}$). Sen teho vaihtelee tuulen mukaan, joten keskiteho on vain osa nimellistehosta. Kumpikaan ei sovi tuotannon nopeaan lisäämiseen. Ydinvoimalaa ajetaan yleensä tasaisella teholla. Tuulivoimalasta ei saa enempää kuin tuuli antaa. Ydinvoima sopii perusvoimaksi, koska sen tuotanto on tasaista ja ennustettavaa. Tuulivoima ei tuota hiilidioksidia käytössä. Ydinvoima synnyttää radioaktiivista jätettä, joka on varastoitava turvallisesti."
     },
     {
       "id": "lahtolippu",

@@ -298,7 +298,7 @@ When the time is halved and the energy stays the same, the power doubles. The po
 **Conversions:** $P = 5.0 \cdot 735.5\,\text{W} = 3677.5\,\text{W}$ and $\Delta t = 30 \cdot 60\,\text{s} = 1800\,\text{s}$. Finally $1\,\text{MJ} = 10^{6}\,\text{J}$.
 **Substitution:** $\Delta E = 3677.5\,\text{W} \cdot 1800\,\text{s} = 6\,619\,500\,\text{J} \approx 6.6\,\text{MJ}$
 **Answer:** The motor delivers about $6.6\,\text{MJ}$ of mechanical energy. The value $735.5\,\text{W}$ of the horsepower is from the MAFY table (unit conversions); tables differ slightly, and an answer within about $\pm 4\,\%$ is accepted.
-**Reasonableness:** A rough estimate: $3.7\,\text{kW} \cdot 1800\,\text{s} \approx 6.7\,\text{MJ}$. The power is about $3.7\,\text{kW}$, a little more than a kettle, and in half an hour about $1.8\,\text{kWh}$ is converted, which is a sensible amount.
+**Reasonableness:** A rough estimate: $3.7\,\text{kW} \cdot 1800\,\text{s} \approx 6.7\,\text{MJ}$. The power is about $3.7\,\text{kW}$, almost twice the power of a kettle, and in half an hour about $1.8\,\text{kWh}$ is converted, which is a sensible amount.
 
 ## fy2-3-L1-10
 **Given:** points read from the graph: line A passes through $(40\,\text{s};\ 60\,\text{kJ})$ and $(80\,\text{s};\ 120\,\text{kJ})$, line B through $(0\,\text{s};\ 0\,\text{kJ})$ and $(80\,\text{s};\ 40\,\text{kJ})$

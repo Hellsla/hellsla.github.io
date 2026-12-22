@@ -385,7 +385,7 @@
         "I justify the choice of base load by the fact that its production is predictable.",
         "I mention at least one environmental effect of each."
       ],
-      "model": "The unit power of a nuclear power plant is large (Olkiluoto 3 about $1600\\,\\text{MW}$), and it runs steadily at almost rated power, so its annual production is large. A wind turbine is smaller (about $5\\,\\text{MW}$) and its power varies with the wind, so its average power is only a part of its rated power. Neither can be adjusted quickly: adjusting nuclear power is slow and you cannot add wind. Nuclear power is suitable as base load, because its production is steady and predictable. Wind power produces no carbon dioxide in use, and nuclear power produces radioactive waste, which must be stored safely."
+      "model": "The unit power of a nuclear power plant is large (Olkiluoto 3 about $1600\\,\\text{MW}$), and it runs steadily at almost rated power, so its annual production is large. A wind turbine is smaller (about $5\\,\\text{MW}$) and its power varies with the wind, so its average power is only a part of its rated power. Neither is suited to increasing production quickly: a nuclear plant usually runs at steady power, and a wind turbine cannot give more than the wind provides. Nuclear power is suitable as base load, because its production is steady and predictable. Wind power produces no carbon dioxide in use, and nuclear power produces radioactive waste, which must be stored safely."
     },
     {
       "id": "lahtolippu",

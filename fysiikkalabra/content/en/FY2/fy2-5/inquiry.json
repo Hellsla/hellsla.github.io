@@ -111,7 +111,7 @@
         "choices": [
           {
             "text": "Natural gas, petrol and diesel release more energy per kilogram than wood and peat.",
-            "feedback": "Correct. The heats of combustion of natural gas, petrol and diesel are $43$–$48\\,\\text{MJ/kg}$, and those of wood and peat only $10$–$15\\,\\text{MJ/kg}$.",
+            "feedback": "Correct. The heats of combustion of natural gas, petrol and diesel are $43$–$48\\,\\text{MJ/kg}$, and those of firewood and peat only $10$–$15\\,\\text{MJ/kg}$.",
             "correct": true
           },
           {

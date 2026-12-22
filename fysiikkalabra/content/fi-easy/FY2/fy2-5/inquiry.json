@@ -111,7 +111,7 @@
         "choices": [
           {
             "text": "Maakaasu, bensiini ja diesel vapauttavat kilogrammaa kohti enemmän energiaa kuin puu ja turve.",
-            "feedback": "Oikein. Maakaasun, bensiinin ja dieselin lämpöarvot ovat $43$–$48\\,\\text{MJ/kg}$, puun ja turpeen vain $10$–$15\\,\\text{MJ/kg}$.",
+            "feedback": "Oikein. Maakaasun, bensiinin ja dieselin lämpöarvot ovat $43$–$48\\,\\text{MJ/kg}$, polttopuun ja turpeen vain $10$–$15\\,\\text{MJ/kg}$.",
             "correct": true
           },
           {
