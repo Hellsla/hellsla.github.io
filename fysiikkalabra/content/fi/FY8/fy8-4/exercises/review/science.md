@@ -1,17 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 9753eb85f24292b8
+VERDICT: PASS
+CONTENT-HASH: 9851390cd39b6f30
 
 ## Blocking
-- solutions.md:486 (L1-11, reasonableness) — **A**: not fixed since my previous report. "Siksi valon liikemäärä huomataan vasta yksittäisissä ilmiöissä, kuten Comptonin ilmiössä" is false and contradicts the lesson (light pushes every surface it strikes, F = P/c) and L1-08 (the push on a mirror can be measured). One photon's momentum is tiny, but the push of very many photons is measurable. — Fix: "Siksi yhden fotonin liikemäärää ei huomaa arjessa. Valon työntö näkyy vasta, kun fotoneja on hyvin paljon ja mittaus on herkkä."
 
 ## Polish
-- exercises.json (L1-10) — the task asks for the rest energy in megaelectronvolts from the MAFY table, but the table lists the rest mass as 0.511 MeV/c²; the solution explains the link, the task does not — nimeä taulukon rivi: "lepomassa yksikössä MeV/c²".
+- exercises.json (L1-10) — the task asks for the value in megaelectronvolts, while the MAFY row gives the rest mass 0.511 MeV/c² — name the row "rest mass" in the task.
 
 ## Checked
-- Delta review: the only change is the text of L1-10; the blocking sentence was outside the diff, so I read it on disk.
-- L1-10, new text: "the mass of the electron corresponds to the energy m_e c², the rest energy" is right and says what the named later chapter says; its title is given correctly.
-- L1-10: E = hc/λ = 17.44 keV; 17.44/511 = 3.413 % (3.41 ✓). The solution uses the same rest energy, 0.511 MeV.
-- L1-10 scope: mass–energy equivalence is FY8 content, and the task now gives what it needs.
-- All 21 numeric answers recomputed with my own formulas beside answers.py and the stored answers: all agree within tolerance.
-- L1-11: h/550 nm = 1.2 · 10^-27 kg·m/s; the ratio to the mosquito, 6 · 10^-22, is right. Only the conclusion is wrong.
-- Hash the same at the start and the end.
+- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
+- L1-11 reasonableness: one photon's momentum goes unnoticed, and the push of light shows only with very many photons and a sensitive measurement. This is true and no longer denies radiation pressure; the previous A finding is fixed.
+- L1-11 recomputed with p = h/λ: 1.325·10⁻²⁷ and 1.104·10⁻²⁷ kg·m/s; the ratio to the mosquito, 6.0·10⁻²², is right.
+- L1-10 recomputed: photon 17.44 keV, 3.41 % of the rest energy 511 keV.
+- answers.py agrees with all 21 stored numeric answers within tolerance.

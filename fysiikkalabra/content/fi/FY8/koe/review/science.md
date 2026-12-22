@@ -1,16 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: ddf7009ad96423dd
+VERDICT: PASS
+CONTENT-HASH: 4927ab008f328473
 
 ## Blocking
-- tasks.json:793 (fy8-k6 c) — B, unstated condition: the new sentence gives the law as $R = R_0 e^{-\mu d}$, but the task text defines $R$ as the measured pulse rate, background included (the table row $R$). The law holds only for the net rate, as part a requires and solution b states. Used with the table's $R$ it gives $\mu = 0.110\,\text{mm}^{-1}$, which the solutions list as a common mistake; the net rate gives $0.1137$. — Fix: say what $R$ is: "…heikennyslain $R = R_0 e^{-\mu d}$ vakio, missä $R$ on nettopulssinopeus".
 
 ## Polish
-- tasks.json:793 (fy8-k6 c): the law now stands in view of part b, which gives points for finding that the attenuation is exponential and for choosing $\ln R$. If part b should still test that, leave the formula out of c and keep only the chapter reference. For the teacher and the pedagogy review to decide.
+- tasks.json:639 and solutions.md:383 (k5 b) — "absorbs only a photon whose energy is exactly the difference of two levels" stands beside part c, where a 6.2 eV photon ionises the atom. It is true for the photons of part b (below 13.6 eV) — add "unless the photon ionises the atom".
+- tasks.json (k6) — R is the measured rate in the table and the net rate in b and c. This is now stated; a separate symbol for the net rate would be clearer.
 
 ## Checked
-- Delta review from e53fa767e2890434 (the version on main): every changed line of tasks.json and solutions.md was judged; the rest of the exam was not reviewed again and the earlier checks stand.
-- "yksivärinen" (k1 a) and "energia-aukko" (k2 d, solution and criterion) keep the physics. "Energia-aukko" is the term of fy8-6.
-- k6 c otherwise: $\mu$ and the law's name match fy8-12, which teaches $I = I_0 e^{-\mu d}$. Own fit to the net rates: $\mu = 0.1137\,\text{mm}^{-1}$, $d_{1/2} = 6.10\,\text{mm}$, and for part d $31.4\,\text{mm}$. The answers are unchanged and right.
-- k5 b, also changed: visible photons $1.7$–$3.3\,\text{eV}$ (was $1.8$–$3.1$) agrees with fy8-2, fy8-3 and fy8-12, and is still far below $10.2\,\text{eV}$ ($122\,\text{nm}$).
-- practice.py check: OK, 7 tasks, 120 points.
-- The hash was the same at the start and at the end.
+- Whole exam read: tasks, criteria, solutions, answers.py, figures.py; `practice.py check` passes.
+- k6 c: R is now said to be the net pulse rate, so the previous B finding is fixed. Net rates give μ = 0.1137 mm⁻¹ and d½ = 6.10 mm; gross rates would give 0.110, listed as a common mistake.
+- k1 recomputed: 5.4, 2.7 V, 2.32 eV, 20 h, 5·10⁷; every distractor is wrong and its explanation right.
+- k2: h = 6.8·10⁻³⁴ J·s; own search of the extreme lines through all error bars 7.37 and 6.18, so ±0.6; intercept −0.11 V.
+- k3: T½ 3.2 min, λ 0.22 min⁻¹, 31 pulses, 3.5 %. k4: 28.3 and 7.07 MeV, 17.59 MeV, 3.37·10¹⁴ J/kg, about 10⁷.
+- k5: 656 nm, 122 nm, 2.8 eV. k6: 31.4 mm, rounded up to 32 mm; 3.9 %.
+- k7: 0.32, 1.54 GBq, 511 keV, 2.43 pm, 5.3 mSv, 0.90; carbon-11 0.0022 and 2.7 TBq.
+- Accepted alternatives are correct physics; scope stays within FY8 and earlier courses.
