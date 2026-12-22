@@ -6,6 +6,11 @@
     "calculate the power, efficiency and produced energy of hydro and wind power plants.",
     "justify why the power of a wind turbine grows with the third power of the wind speed."
   ],
+  "prior": [
+    "Potential energy is $E_\\text{p} = mgh$ and kinetic energy $E_\\text{k} = \\tfrac{1}{2}mv^2$ (chapter *Kinetic energy, potential energy and mechanical energy*)",
+    "When only gravity does work, potential energy turns into kinetic energy and mechanical energy is conserved (chapter *Conservation of mechanical energy and the work–energy principle*)",
+    "Power tells how fast energy is converted: $P = \\tfrac{\\Delta E}{\\Delta t}$ (chapter *Power*)"
+  ],
   "activities": [
     {
       "id": "hook",

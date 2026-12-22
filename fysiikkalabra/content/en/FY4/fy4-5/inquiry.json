@@ -6,6 +6,10 @@
     "tell forces apart from their components and reason out the combined effect of forces.",
     "form the equations of motion with the help of a free-body diagram."
   ],
+  "prior": [
+    "Newton's second law $\\Sigma\\overline{F} = m\\overline{a}$ from the chapter *Newton's second law*",
+    "The sine and cosine of a right triangle"
+  ],
   "activities": [
     {
       "id": "hook",

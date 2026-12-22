@@ -6,6 +6,10 @@
     "draw the free-body diagram of an object on an inclined plane and write its equations of motion.",
     "determine the coefficient of friction experimentally."
   ],
+  "prior": [
+    "Drawing a free-body diagram and the equations of motion $\\Sigma F_x = m a_x$ and $\\Sigma F_y = m a_y$ (chapter *Free-body diagrams and the combined effect of forces*)",
+    "The components $F\\cos\\alpha$ and $F\\sin\\alpha$ of an oblique force (chapter *Free-body diagrams and the combined effect of forces*)"
+  ],
   "activities": [
     {
       "id": "hook",

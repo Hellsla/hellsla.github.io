@@ -6,6 +6,10 @@
     "laskemaan liikemäärän säilymislain avulla nopeuksia törmäyksissä ja räjähdyksissä, jotka tapahtuvat yhdellä suoralla.",
     "erottamaan kimmoisan ja kimmottoman törmäyksen toisistaan liike-energian avulla."
   ],
+  "prior": [
+    "Kappaleen liikemäärä on $\\overline{p} = m\\overline{v}$. Vakiosuuruisen kokonaisvoiman impulssi muuttaa sitä: $\\Delta\\overline{p} = \\Sigma\\overline{F}\\,\\Delta t$ (luku *Liikemäärä ja impulssi*)",
+    "Kappaleen liike-energia on $E_\\text{k} = \\tfrac12 mv^2$. Kitkan kaltaiset voimat muuttavat mekaanista energiaa sisäenergiaksi (luku *Mekaanisen energian säilyminen ja energiaperiaate*)"
+  ],
   "activities": [
     {
       "id": "hook",

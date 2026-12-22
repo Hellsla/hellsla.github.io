@@ -6,6 +6,10 @@
     "read a meeting from the intersection of $(t, x)$ graphs.",
     "explain how the velocities of the bodies are related to a meeting."
   ],
+  "prior": [
+    "Position in uniform motion $x = x_0 + v\\,t$ and the $(t, x)$ graph (chapter *Position, velocity and uniform motion as graphs*)",
+    "Position in uniformly accelerated motion $x = x_0 + v_0 t + \\tfrac12 a t^2$ (chapter *Acceleration and uniformly accelerated motion*)"
+  ],
   "activities": [
     {
       "id": "hook",

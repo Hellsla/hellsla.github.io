@@ -6,6 +6,11 @@
     "explain why kinetic energy grows with the square of the speed and why only the change in potential energy matters.",
     "identify conservative forces and explain why no potential energy is associated with friction."
   ],
+  "prior": [
+    "An object thrown straight up at speed $v$ rises to a height $\\tfrac{v^2}{2g}$ when air resistance is small (chapter *Acceleration and uniformly accelerated motion*)",
+    "The weight of an object is $G = m g$ (chapter *Weight, friction and the inclined plane*)",
+    "Energy changes from one form to another and its unit is the joule (chapter *Energy transformations and the joule*)"
+  ],
   "activities": [
     {
       "id": "hook",

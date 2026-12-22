@@ -6,6 +6,10 @@
     "use the impulse–momentum principle and read the impulse from the area of a $(t, F)$ graph.",
     "explain why a longer stopping time lowers the force of a collision."
   ],
+  "prior": [
+    "The net force determines the acceleration, $\\Sigma\\overline{F} = m\\overline{a}$ (chapter *Newton's second law*)",
+    "Acceleration is the change in velocity divided by the time, $a = \\tfrac{\\Delta v}{\\Delta t}$ (chapter *Acceleration and uniformly accelerated motion*)"
+  ],
   "activities": [
     {
       "id": "hook",

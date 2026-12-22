@@ -6,6 +6,9 @@
     "identify a force and its reaction force and explain why they do not cancel each other",
     "calculate an unknown force when an object is at rest or moves at constant velocity"
   ],
+  "prior": [
+    "Velocity is a vector, and in uniform motion it stays the same in magnitude and direction (chapter *Position, velocity and uniform motion as graphs*)"
+  ],
   "activities": [
     {
       "id": "hook",

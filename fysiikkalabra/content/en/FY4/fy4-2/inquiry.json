@@ -6,6 +6,11 @@
     "calculate the velocity, position and time of uniformly accelerated motion, and read them from $(t,v)$ and $(t,x)$ graphs.",
     "determine the acceleration of free fall by fitting a quadratic polynomial to measured points."
   ],
+  "prior": [
+    "Velocity is the change in position divided by the change in time, and the slope of a $(t,x)$ graph is the velocity (chapter *Position, velocity and uniform motion as graphs*)",
+    "By how much does the velocity of a freely falling object grow in one second when air resistance is small? (chapter *Acceleration of free fall: $v = gt$*)",
+    "The quadratic formula from mathematics"
+  ],
   "activities": [
     {
       "id": "hook",

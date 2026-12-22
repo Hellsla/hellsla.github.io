@@ -6,6 +6,10 @@
     "piirtämään voimakuvion putoavalle ja nousevalle kappaleelle, kun ilmanvastusta ei jätetä huomiotta.",
     "laskemaan kiihtyvyyden tai ilmanvastuksen liikeyhtälöstä, myös silloin kun kokonaisvoima osoittaa liikettä vastaan."
   ],
+  "prior": [
+    "Kokonaisvoima osoittaa kiihtyvyyden suuntaan, ja $\\Sigma\\overline{F} = m\\overline{a}$ (luku *Newtonin toinen laki*)",
+    "Paino on $G = mg$, ja kitka vastustaa liukumista alustaa pitkin (luku *Paino, kitka ja kalteva taso*)"
+  ],
   "activities": [
     {
       "id": "hook",

@@ -6,6 +6,11 @@
     "estimate how speed, reaction time and road conditions affect stopping and the collision speed.",
     "explain with the impulse–momentum principle why the seat belt and the airbag reduce the force on a person in a collision."
   ],
+  "prior": [
+    "Displacement is the area between the $(t,v)$ graph and the time axis (chapter *Acceleration and uniformly accelerated motion*)",
+    "Friction opposes sliding, and it is at most the product of the coefficient of friction and the normal force (chapter *Weight, friction and the inclined plane*)",
+    "The change in momentum is the impulse: $\\Delta\\overline{p} = \\overline{F}\\,\\Delta t$ (chapter *Momentum and impulse*)"
+  ],
   "activities": [
     {
       "id": "hook",

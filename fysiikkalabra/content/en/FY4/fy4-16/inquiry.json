@@ -6,6 +6,11 @@
     "draw a free-body diagram and calculate the normal force or the acceleration in an accelerating lift.",
     "calculate the speed and sliding distance of a sled and the work done by air resistance with the work–energy principle."
   ],
+  "prior": [
+    "The net force points in the direction of the acceleration, and $\\Sigma\\overline{F} = m\\overline{a}$ (chapter *Newton's second law*)",
+    "On a slope the normal force is $mg\\cos\\alpha$ and the sliding friction is $\\mu N$ (chapter *Weight, friction and the inclined plane*)",
+    "The change in mechanical energy is the work done by forces other than the weight (chapter *Conservation of mechanical energy and the work–energy principle*)"
+  ],
   "activities": [
     {
       "id": "hook",

@@ -6,6 +6,10 @@
     "lukemaan kohtaamisen $(t, x)$-kuvaajien leikkauspisteestä.",
     "selittämään, miten kappaleiden nopeudet liittyvät kohtaamiseen."
   ],
+  "prior": [
+    "Tasaisen liikkeen paikka $x = x_0 + v\\,t$ ja $(t, x)$-kuvaaja (luku *Paikka, nopeus ja tasainen liike kuvaajina*)",
+    "Tasaisesti kiihtyvän liikkeen paikka $x = x_0 + v_0 t + \\tfrac12 a t^2$ (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*)"
+  ],
   "activities": [
     {
       "id": "hook",

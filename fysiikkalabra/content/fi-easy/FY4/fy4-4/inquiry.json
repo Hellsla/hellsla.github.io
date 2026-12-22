@@ -6,6 +6,10 @@
     "päättelemään kokonaisvoiman suunnan kiihtyvyyden suunnasta, myös kun liike hidastuu.",
     "laskemaan kiihtyvyyden tai voiman voimakuvion ja liikeyhtälön $\\Sigma F = ma$ avulla."
   ],
+  "prior": [
+    "Kiihtyvyys on nopeuden muutos aikayksikössä, $a = \\dfrac{\\Delta v}{\\Delta t}$ (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*)",
+    "Kun kappaleeseen vaikuttavat voimat kumoavat toisensa, kappale on levossa tai liikkuu tasaisella nopeudella (luku *Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*)"
+  ],
   "activities": [
     {
       "id": "hook",

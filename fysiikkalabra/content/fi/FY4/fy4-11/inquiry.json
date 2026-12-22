@@ -6,6 +6,11 @@
     "arvioimaan, miten nopeus, reaktioaika ja keli vaikuttavat pysähtymiseen ja törmäysnopeuteen.",
     "selittämään impulssiperiaatteella, miksi turvavyö ja turvatyyny pienentävät törmäyksessä ihmiseen kohdistuvaa voimaa."
   ],
+  "prior": [
+    "Siirtymä on $(t,v)$-kuvaajan ja aika-akselin väliin jäävä pinta-ala (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*)",
+    "Kitka vastustaa liukumista, ja se on enintään kitkakertoimen ja tukivoiman tulo (luku *Paino, kitka ja kalteva taso*)",
+    "Liikemäärän muutos on impulssi: $\\Delta\\overline{p} = \\overline{F}\\,\\Delta t$ (luku *Liikemäärä ja impulssi*)"
+  ],
   "activities": [
     {
       "id": "hook",

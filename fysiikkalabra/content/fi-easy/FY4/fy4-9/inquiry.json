@@ -6,6 +6,10 @@
     "käyttämään impulssiperiaatetta ja lukemaan impulssin $(t, F)$-kuvaajan pinta-alasta.",
     "selittämään, miksi pidempi pysähtymisaika pienentää törmäyksen voimaa."
   ],
+  "prior": [
+    "Kokonaisvoima määrää kiihtyvyyden, $\\Sigma\\overline{F} = m\\overline{a}$ (luku *Newtonin toinen laki*)",
+    "Kiihtyvyys on nopeuden muutos jaettuna ajalla, $a = \\tfrac{\\Delta v}{\\Delta t}$ (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*)"
+  ],
   "activities": [
     {
       "id": "hook",

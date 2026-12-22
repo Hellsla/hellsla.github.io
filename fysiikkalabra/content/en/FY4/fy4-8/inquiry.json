@@ -6,6 +6,10 @@
     "calculate a speed or a height using the law of conservation of mechanical energy.",
     "calculate the work done by forces other than weight using the work–energy principle."
   ],
+  "prior": [
+    "Mechanical energy is the sum of kinetic energy and potential energy, $E_\\text{k} = \\tfrac{1}{2} mv^2$ and $E_\\text{p} = mgh$ (chapter *Kinetic energy, potential energy and mechanical energy*)",
+    "A force does work when an object moves in the direction of the force, and work transfers energy (chapter *Work and energy*)"
+  ],
   "activities": [
     {
       "id": "hook",

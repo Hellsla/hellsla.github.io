@@ -6,6 +6,11 @@
     "draw a separate free-body diagram for each body.",
     "explain why the tension for an accelerating hanging body is not its weight."
   ],
+  "prior": [
+    "Newton's second law $\\Sigma\\overline{F} = m\\overline{a}$ (chapter *Newton's second law*)",
+    "Drawing a free-body diagram and writing the equation of motion by components (chapter *Free-body diagrams and the combined effect of forces*)",
+    "A force and its reaction force act on different bodies (chapter *Interaction and force: Newton's first and third laws*)"
+  ],
   "activities": [
     {
       "id": "hook",
