@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: cf4f39483bad8249
+CONTENT-HASH: 91d684009e24aaae
 ## Blocking
-
+(none)
 ## Polish
-- (none)
-
+- inquiry.json (ennuste-sisalla, option 3 feedback) — "käämin alueelle tulee yhtä paljon kenttää kuin sieltä lähtee" is vague; write "käämin läpi kulkeva vuo $BA$ pysyy samana, koska pinta-ala ja kenttä eivät muutu".
+- inquiry.json tarkistus-2 hint 1 — "Mikä kohdistuu tangon elektroneihin" lacks the noun; write "Mikä voima kohdistuu tangon elektroneihin?".
+- exit-ticket.json q2 — "Se kääntyy tasaisesti kaartuen huippuunsa" is odd for easy Finnish; write "Se kaartuu tasaisesti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
+- lesson.md — the "Kaava" section still carries a long term-heavy paragraph on average, instantaneous value, sign and magnitude; for the easy version split it into short sentences or bullets (the second paragraph already was).
 ## Checked
-- inquiry.json: "magneettikenttä ei muutu" became "magneettivuo ei muutu". This is the correct concept and now matches the feedback, which cites the flux graph. It repairs a real misconception.
-- The distractor "liikkuu tasaisesti" became "suoraviivaisesti kääntymättä". It is clearer, and its feedback (Φ = BA stays constant) still fits.
-- The lesson paragraph "Muutos synnyttää jännitteen" now says that the flux through each turn changes. It adds the example of turning the coil with the field constant. This fits the stop-and-think prediction and the later turning-coil tasks. The student is not led to think that field change alone matters.
-- Formula paragraph: "positiivinen tai nolla; vuon pysyessä vakiona nolla" is correct and consistent with the model's 0 mV phase.
-- The electron charge is written |q| in the moving-rod lesson text, solution, model answer and criteria. This avoids a sign confusion with e = voltage. The forces |q|vB and |q|E and the cancellation E = vB are one step each and easy to follow. The explain criteria remain observable.
-- The Järkevyys step and the summary now state that v, rod and B are mutually perpendicular, so a student cannot apply e = vBl in other geometries.
-- Units written as $(\text{T})$ and $(\text{m}^2)$ are a formatting change only. Figure approvals are the teacher's, not judged here.
+- fi-easy text read line by line (hook, retrieval, predictions, sim texts, experiments, conclusion, reflect, errors, transfer, checks, exit): short sentences, same physics and numbers as fi, terms per glossary.
+- Predictions refutable by koe-1 (min 2); misconception feedback repairs, not only restates.
+- Locked and varied parameters right; e·Δt step guided by the intro.
+- Example in seven stages; hint ladders and mistake feedback in siirto and tarkistus-2 concrete.
+- Sim drawing change: captures at 390 and 1280 px show clear graphs, field crosses legible, no new clutter; koe-1 capture at 390 px shows "(vakio)" on locked slider.
+- Figures legible at 390; graph figure comes after the predictions.
+- Workload one lesson; slot goals only.
+- Note: packet says check_lesson.py "has not been run"; I did not repeat deterministic checks.

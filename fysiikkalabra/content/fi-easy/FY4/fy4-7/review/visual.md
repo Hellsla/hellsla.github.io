@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dffcddd8a34e2b22
+CONTENT-HASH: d6eb36c4a11d687c
 
 ## Blocking
 
 ## Polish
-- [Minor] first box (liike-energia, kolminkertainen nopeus) — "Moninkertaiseksi sen liike-energia muuttuu?" reads clipped — "Kuinka moninkertaiseksi sen liike-energia muuttuu?"
+- [Minor] sim at 390 px, cart near h_max — the label "h_max = 0,204 m" sits close to the cart and arrow head at the top of the run (as before the change) — move it a little right if the layout is next touched.
 
 ## Checked
-batch delta review: opened fy4-7-theory-1280-1.png (box on nopeuden kolminkertaistuminen between text and the conservative-force figure) and fy4-7-theory-1280-2.png (boxes on kitka/sisäenergia and $30\,\text{J}$). Layout, figures and maths (units in LaTeX) fine.
+- Delta (simulation drawing only): opened fy4-7-sim-t50-390.png, fy4-7-sim-t100-390.png, fy4-7-sim-t50-1280.png and the audit picture fy4-7-ennen-jalkeen.png (both ramps, 360/390/1280 px, running states).
+- Wall, floor, ramp shading, cart, wheels, velocity arrow with sharp head, energy bars and panel edge read cleanly; no position, label or text moved; no clipping or overlap beyond the above. Colours kept (velocity blue, E_k orange, E_p green).
+- Webp figures are teacher-approved and were not judged.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

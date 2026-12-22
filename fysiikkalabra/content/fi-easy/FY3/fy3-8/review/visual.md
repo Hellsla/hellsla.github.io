@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8955082d5eb82d60
+CONTENT-HASH: 1a032e8a070e9e7d
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, task 3 oval-option feedback — "samassa suhteessa" now appears in two consecutive sentences ("joka suuntaan samassa suhteessa. Kaikki etäisyydet kasvavat samassa suhteessa"). Vary: "Kaikki etäisyydet kasvavat samassa mittakaavassa" or merge into one sentence.
+- [Minor] sim canvas — the captures show only T = 20 °C (zero change); the warm and cold colours of the shaded spheres and rod were not captured, so their contrast against the pale backdrop is unchecked — add a capture at 120 °C and −40 °C next time.
 
 ## Checked
-- Delta (one feedback sentence, inquiry.json). Re-ran screenshot after the stale list; opened fresh open-tarkista-1280-2 (changed feedback in its card, readable, no clipping, hole figures intact), stage-tarkista-390-2 (hole options at 390 px) and open-tarkista-1280-3 / stage-tarkista-390-3 (neighbouring task layout survived).
+- Delta (sim.js drawing only: gradient backdrop, shaded spheres, rod with support and shadow, plot on a white card with glow and halo). Opened sim-1280, sim-390, sim-t100-390, sim-t50-1280 and lab-1280. At 390 and 1280 px the canvas text is legible, nothing is clipped or overlapping, the rod, ΔL axis, lines and red point are distinct, the particle shading stays simple and the hierarchy is unchanged. The layout around the sim (controls, readout, closed boxes) survived. The text and the figures did not change.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3173073e37e807e5
+CONTENT-HASH: 981e0559e723dc36
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennusta option graphs: the beige box behind the axis-title letter (λ, N, I, v) reads as a stray highlight on a white card; consider a transparent or white label background.
+- [Minor] experiment koe-1 panel — the "Initial state" row reads "galaxy: galaxy 1" and the sim's "Assumptions of the model and explanation" link sits above "Assumptions of the model", which looks like a duplicate. This is not part of the delta, so it can wait.
 
 ## Checked
-batch delta review: opened the option figures (fig-2..5 of fy8-16, contact montage) and, for fy8-4, the Ennusta stage at 390 and 1280 px (stacked at 390, two-column grid at 1280): each graph matches its option text, axes and units labelled in LaTeX, legible, nothing clipped.
+- Delta round 3: names.galaksi "galaksi" → "galaxy". I opened fy8-16-exp-koe-1-390-1 and -390-2 (Initial state, Varied, the readings table header and the galaxy selector label) and fy8-16-lab-1280 (the same panel on a laptop).
+- "galaxy" now shows in the Initial state line, the Varied line and the table header ("galaxy d (Mpc) Δλ (nm) z v (km/s)") in English. No Finnish word is left and nothing is clipped or overflowing.
+- The layout of the rest of the panel and the simulation survived the change.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

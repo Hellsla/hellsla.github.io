@@ -52,7 +52,7 @@ with tempfile.TemporaryDirectory() as tmp:
         check(f"scope: {label}", kind == "pages" and set(what) == want, f"{kind} {sorted(what) if kind == 'pages' else what}")
     run({"site.css": "b{}"})
     kind, what = cs.scope("HEAD", (a, b))
-    check("scope: a shared file tests the smoke sample", kind == "pages" and set(what) == set(cs.SMOKE), f"{kind} {what if kind != 'pages' else sorted(what)}")
+    check("scope: a shared file tests the whole site (work queue 83.8a)", kind == "full", f"{kind} {what if kind != 'pages' else sorted(what)}")
 
     # the pages two renders differ in (the step summary of a pull request), and a committed site/ diff is not read (work queue 0g PR 2)
     run({"fy3-4.html": "<p>b</p>", "fy9-1.html": "n", "site.css": "b{}"}, removed=["fy1-1.html"])

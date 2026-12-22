@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Calculating from measured dimensions",
+ "variantit": {
+  "tilavuus": {
+   "tilanne": {
+    "aski": "You measure the edges of a matchbox: length ${{l}}\\,\\text{cm}$, width ${{w}}\\,\\text{cm}$ and height ${{h}}\\,\\text{cm}$. The volume of the block is $V=l\\,w\\,h$.",
+    "rasia": "You measure the edges of a chocolate box: length ${{l}}\\,\\text{cm}$, width ${{w}}\\,\\text{cm}$ and height ${{h}}\\,\\text{cm}$. The volume of the block is $V=l\\,w\\,h$.",
+    "puupala": "You measure the edges of a rectangular block of wood: length ${{l}}\\,\\text{cm}$, width ${{w}}\\,\\text{cm}$ and height ${{h}}\\,\\text{cm}$. The volume of the block is $V=l\\,w\\,h$."
+   },
+   "kysymys": "Calculate the volume in $\\text{cm}^{3}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $l={{l}}\\,\\text{cm}$, $w={{w}}\\,\\text{cm}$, $h={{h}}\\,\\text{cm}$. Asked: the volume $V$ in $\\text{cm}^{3}$.",
+    "**Principle.** The volume of a rectangular block is the product of its three perpendicular edges.",
+    "**Formula.** $V=l\\,w\\,h$",
+    "**Conversions.** None needed: all lengths are in $\\text{cm}$, so the result is in $\\text{cm}^{3}$.",
+    "**Substitution.** $V={{l}}\\,\\text{cm}\\cdot{{w}}\\,\\text{cm}\\cdot{{h}}\\,\\text{cm}$",
+    "**Answer.** $V={{a}}\\,\\text{cm}^{3}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The unit is $\\text{cm}^{3}$ because three lengths are multiplied. The height is over $1\\,\\text{cm}$, so the volume must be larger than the base area $l\\,w$."
+   ]
+  },
+  "ala": {
+   "tilanne": {
+    "paperi": "You measure the sides of a sheet of paper: length ${{l}}\\,\\text{cm}$ and width ${{w}}\\,\\text{cm}$. The area of a rectangle is $A=l\\,w$.",
+    "kortti": "You measure the sides of a business card: length ${{l}}\\,\\text{cm}$ and width ${{w}}\\,\\text{cm}$. The area of a rectangle is $A=l\\,w$.",
+    "levy": "You measure the sides of a rectangular plywood sheet: length ${{l}}\\,\\text{cm}$ and width ${{w}}\\,\\text{cm}$. The area of a rectangle is $A=l\\,w$."
+   },
+   "kysymys": "Calculate the area in $\\text{cm}^{2}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $l={{l}}\\,\\text{cm}$, $w={{w}}\\,\\text{cm}$. Asked: the area $A$ in $\\text{cm}^{2}$.",
+    "**Principle.** The area of a rectangle is the product of its two perpendicular sides.",
+    "**Formula.** $A=l\\,w$",
+    "**Conversions.** None needed: all lengths are in $\\text{cm}$, so the result is in $\\text{cm}^{2}$.",
+    "**Substitution.** $A={{l}}\\,\\text{cm}\\cdot{{w}}\\,\\text{cm}$",
+    "**Answer.** $A={{a}}\\,\\text{cm}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The unit is $\\text{cm}^{2}$ because two lengths are multiplied. Both sides are over $1\\,\\text{cm}$, so the area must be larger than either side."
+   ]
+  }
+ },
+ "virheet": {
+  "tilavuus-summa": "The sum of the edges is not the volume. The volume is found by multiplying the three edges together.",
+  "tilavuus-pohja": "The result is the area of the base. For the volume you still need the third edge, the height.",
+  "ala-summa": "The sum of the sides is not the area. The area is found by multiplying the sides together.",
+  "ala-ymparys": "The result is the perimeter, the total length of the sides. The area is found by multiplying the sides together."
+ }
+}

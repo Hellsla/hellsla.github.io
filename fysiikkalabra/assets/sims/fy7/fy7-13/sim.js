@@ -56,6 +56,8 @@ new p5((p) => {
     if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
     labels = [];
     p.background(...ROOM);
+    { const c = p.drawingContext; c.save(); const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgb(31,41,51)'); g.addColorStop(1, 'rgb(44,54,66)'); c.fillStyle = g; c.fillRect(0, 0, 600, H);   // the darkened room, darker towards its corners
+      const vg = c.createRadialGradient(300, H / 2, 130, 300, H / 2, 430); vg.addColorStop(0, 'rgba(10,14,20,0)'); vg.addColorStop(1, 'rgba(10,14,20,0.5)'); c.fillStyle = vg; c.fillRect(0, 0, 600, H); c.restore(); }
     scene(s, fh);
     window.simState = {
       N: s.N, lambda: s.lambda, L: s.L, d: s.d, kmax: s.kmax, count: s.count, onScreen: s.onScreen,
@@ -67,7 +69,8 @@ new p5((p) => {
   function scene(s, fh) {
     const XS = XG + s.L * S, col = wlColour(s.lambda);
     // the screen with its scale (x upward positive, cm)
-    p.noStroke(); p.fill(...SCREEN); p.rect(XS, YT, 8, YB - YT);
+    const c = p.drawingContext; c.save(); const sg = c.createLinearGradient(XS, 0, XS + 8, 0); sg.addColorStop(0, 'rgb(246,241,230)'); sg.addColorStop(1, 'rgb(196,188,170)');   // the screen: lit on the grating's side
+    c.fillStyle = 'rgba(0,0,0,0.3)'; c.fillRect(XS + 2, YT + 3, 8, YB - YT); c.fillStyle = sg; c.fillRect(XS, YT, 8, YB - YT); c.restore();
     p.stroke(...PAPER); p.strokeWeight(1.5);
     for (let c = -90; c <= 90; c += 10) {
       const y = YC - c / 100 * S, long = c % 30 === 0;
@@ -77,8 +80,11 @@ new p5((p) => {
     lab('$x\\ (\\text{cm})$', XS + 24, YT - 14, 'l', fh, PAPER);
     lab(`$\\text{${__('varjostin')}}$`, XS - 6, YT - 14, 'r', fh, PAPER);
     // the laser and its beam up to the grating
-    p.stroke(...PAPER); p.strokeWeight(2); p.fill(...LASER); p.rect(24, YC - 11, 66, 22, 4);
-    p.noStroke(); p.fill(...col); p.rect(88, YC - 4, 4, 8);
+    c.save(); const lg = c.createLinearGradient(0, YC - 11, 0, YC + 11);                         // the laser: a turned metal tube
+    lg.addColorStop(0, 'rgb(150,158,166)'); lg.addColorStop(0.3, 'rgb(196,204,212)'); lg.addColorStop(0.55, `rgb(${LASER.join(',')})`); lg.addColorStop(1, 'rgb(66,74,82)');
+    c.fillStyle = lg; c.strokeStyle = `rgb(${PAPER.join(',')})`; c.lineWidth = 2; c.beginPath(); c.roundRect(24, YC - 11, 66, 22, 4); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(20,26,32,0.5)'; c.lineWidth = 1; for (const xx of [36, 76]) { c.beginPath(); c.moveTo(xx, YC - 10); c.lineTo(xx, YC + 10); c.stroke(); } c.restore();
+    p.noStroke(); p.fill(...col); p.rect(88, YC - 4, 4, 8); p.fill(255, 255, 255, 170); p.rect(88, YC - 1.2, 4, 2.4);
     lab(`$\\text{${__('laser')}}$`, 57, YC + 11 + fh * 1.0, 'c', fh, PAPER);
     beam(92, YC, XG, YC, 255, 3, col);
     // the rays of every order, the spots on the screen
@@ -91,14 +97,15 @@ new p5((p) => {
           beam(XG, YC, XS, y, a, o.k === 0 ? 3 : 2, col);
           spot(XS + 2, y, col, o.k);
         } else {                                                 // beyond the screen: to the canvas's edge, faint
-          const yEdge = sg > 0 ? 14 : p.height - 14, len = Math.abs(yEdge - YC) / Math.sin(o.th);
+          const yEdge = sg > 0 ? 14 : (p.__H || 400) - 14, len = Math.abs(yEdge - YC) / Math.sin(o.th);
           const xEnd = Math.min(XS, XG + len * Math.cos(o.th));
           beam(XG, YC, xEnd, YC - sg * (xEnd - XG) * Math.tan(o.th), 70, 1.5, col);
         }
       });
     });
     // the grating: a slide in its frame
-    p.stroke(...PAPER); p.strokeWeight(2); p.fill(...SLIDE); p.rect(XG - 5, YC - 46, 10, 92, 2);
+    c.save(); const gg = c.createLinearGradient(XG - 5, 0, XG + 5, 0); gg.addColorStop(0, 'rgb(226,232,238)'); gg.addColorStop(0.5, `rgb(${SLIDE.join(',')})`); gg.addColorStop(1, 'rgb(150,160,172)');
+    c.fillStyle = gg; c.strokeStyle = `rgb(${PAPER.join(',')})`; c.lineWidth = 2; c.beginPath(); c.roundRect(XG - 5, YC - 46, 10, 92, 2); c.fill(); c.stroke(); c.restore();
     p.stroke(...ROOM); p.strokeWeight(1);
     for (let y = YC - 40; y <= YC + 40; y += 4) p.line(XG - 3, y, XG + 3, y);
     lab(`$\\text{${__('hila')}}$`, XG, YC - 54, 'c', fh, PAPER);
@@ -118,6 +125,7 @@ new p5((p) => {
   function spot(x, y, col, k) {
     const r = k === 0 ? 7 : Math.max(4, 6 - k);
     p.noStroke();
+    p.fill(...col, 26); p.ellipse(x - 3, y, r * 3.4, r * 2 + 34);                               // the spot's light spilling along the screen
     for (let i = 4; i >= 1; i--) { p.fill(...col, 40); p.circle(x, y, r * 2 + i * 5); }
     p.fill(...col); p.circle(x, y, r * 2);
     p.fill(255, 255, 255, 170); p.circle(x, y, r * 0.8);
@@ -125,7 +133,12 @@ new p5((p) => {
   function arrowHead(x, y, dir) {
     p.noStroke(); p.fill(...PAPER); p.triangle(x, y, x - dir * 9, y - 4.5, x - dir * 9, y + 4.5);
   }
-  function beam(x1, y1, x2, y2, a, w, col) { p.stroke(...col, a); p.strokeWeight(w); p.line(x1, y1, x2, y2); }
+  // a beam: its glow in the room's dust, the beam and a bright core, all as bright as the beam
+  function beam(x1, y1, x2, y2, a, w, col) {
+    p.stroke(...col, a * 0.16); p.strokeWeight(w + 7); p.line(x1, y1, x2, y2);
+    p.stroke(...col, a); p.strokeWeight(w); p.line(x1, y1, x2, y2);
+    p.stroke(255, 255, 255, a * 0.5); p.strokeWeight(w * 0.3); p.line(x1, y1, x2, y2);
+  }
   function dashed(x1, y1, x2, y2) {
     p.stroke(...MUTEDC); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 5]); p.line(x1, y1, x2, y2); p.drawingContext.setLineDash([]);
   }

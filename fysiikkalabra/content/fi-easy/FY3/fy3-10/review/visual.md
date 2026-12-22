@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8b348e529d683ec4
+CONTENT-HASH: fc286bcd89553e5d
 
 ## Blocking
 
 ## Polish
+- [Minor] sim canvas at 390 px — the new glow and bolt heads are fine detail that shrinks with the canvas; nothing essential is lost (bar, gauge, readout stay legible). No change needed.
 
 ## Checked
-- Delta: only the check-1 feedback wording in inquiry.json changed (two choices); read from the diff. Figures and pictures unchanged (teacher-approved).
-- Opened fy3-10-open-ennusta-1280 and (fi) fy3-10-stage-ennusta-390 to confirm the surrounding inquiry card layout survived (no clipping, options as whole rows). The feedback text itself only appears after answering and is not in a capture, so it was judged from source: no numbers or symbols, fluent, ends on the cause (more particles hit each unit of wall area per second), one voice, terms consistent with the glossary.
+- Delta: only sim.js drawing code changed (backdrop, cylinder shading, bolts, gauge bevel, sphere sprites, flash halo, bar card and shadow). Judged from captures.
+- Opened fy3-10-sim-1280 (initial state), fy3-10-sim-t100-1280 (running, wall flashes) and fy3-10-sim-t50-390 (phone).
+- Particles keep the speed colour scale (blue slow to orange fast), match the legend and stay distinct against the dark gas region. Wall flashes stay visible. The bar and its dashed reference line, the axis ticks, the labels "mitattu" and "V = 100 %" and the gauge are unclipped and readable. The readout and controls below are unchanged.
+- Text, formulas and figures were not touched by the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

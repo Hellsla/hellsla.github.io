@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 806bbdc7bdccc12e
+CONTENT-HASH: 31b2333a8dbfd41e
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennuste 1, 1280 px: four figure options in a two-column grid; options 3 and 4 have unequal text heights so the figures start at different heights across the row (shared component).
-- [Minor] Option figures are 274 px wide at 390 px, so tick numbers are about 8-9 px; axes remain readable (carried).
+- [Minor] Simulation canvas at 390 px (fy1-4-sim-390): axis tick numbers and the $s$ (m) / $t$ (s) labels are about 8-9 px (carried, canvas scales down); the added glow does not make this worse.
+- [Minor] Data set 3 (extra-fy1-4-360-a3): the point at $t=0$ sits on the vertical axis and its white ring is partly hidden by the axis; an inset of the $t$ range would show it whole (not new).
 
 ## Checked
-- Delta: the new option opt-second and its place in Ennuste 1.
-- Opened fy1-4-stage-ennusta-390-1 and -2 (390 px): the new option's figure sits under its text inside the clickable row, nothing clipped, no horizontal overflow, Perustelu/Vastaa (Justification/Answer) intact, Ennuste 2 unchanged.
-- Opened fy1-4-open-ennusta-1280-1 (1280 px): the grid layout and surrounding page survived.
-- The figure drawing is teacher-approved and not judged; it matches its option text; axes carry quantity and unit, points distinct from the line/curve.
-- Option text and feedback: units and numbers in LaTeX, decimal comma/point right for the language.
+- Delta: only sim.js drawing changed (paper sheet, minor grid, glow on lines, bead data points, deviation feet, decimal sign from the page language).
+- Opened fy1-4-sim-1280 and fy1-4-sim-390: canvas, controls, readout and closed boxes intact, no clipping or overflow.
+- Opened extra-fy1-4-1280-a2 (data set 2, best-fit line shown) and extra-fy1-4-360-a3 (data set 3, 360 px).
+- Opened extra-fy1-4-ennen-jalkeen-390 (before and after, data sets 2 and 3): same layout, scales, colours and positions; only shading added.
+- Points stay distinct from the lines (blue beads against orange line and dashed green best fit); the deviations stay readable (red segments with a small foot on the line); the faint half-step grid does not compete with the numbered grid.
+- Axes keep quantity and unit in LaTeX; readout values use the English decimal point ($0.30\,\text{m/s}$, $0.758\,\text{m}$); the English canvas ticks use integers and the decimal sign is now language-aware.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

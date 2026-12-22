@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f4f0fbce270d5b61
+CONTENT-HASH: e1b46c2fca213721
 
 ## Blocking
 
 ## Polish
-- [Minor] sim readout — on a phone the "Tilanne" label sits above the select as a floating label beside the Käynnistä button; slightly crowded but readable. No change needed.
-- [Minor] sim-390 — the basin state with the button text "Tauko" was not in a capture (only the rope state "Käynnistä"); judged from source: the howto text "*Tauko* pysäyttää kuvan" matches the new label.
+- [Minor] koe-3 intro — "jonka sisällä aalto on voimakas kaukana raosta" is clear, but the sentence is long; optional split before "Katkoviivat". No change needed.
 
 ## Checked
-- fy5-11-sim-390, sim-1280: controls, readout, LaTeX labels, closed boxes Käyttöohje / Mallin oletukset / Laskennan selitys; layout survived.
-- fy5-11-top-390 (hero picture), contact-1 (all figures #3–#8, theory, example, ennusta, Pohdinta block).
-- fy5-11-fig-3-390 (rope), fig-6-390 (Huygens reflection), fig-row-1280 (plane/circular wave): legible, labels LaTeX, nothing clipped.
-- Delta source: sim.js button label "Pysäytä" -> "Tauko" and the matching inquiry.json howto sentence read; no numbers or symbols changed; Finnish wording correct.
-- Figure webp changes (teacher-approved pictures) viewed in the captures above: consistent style, no defects.
+- fy5-11-theory-1280-2: the ripple-tank photo with its changed caption ("heikompi, ja se heikkenee sivuille päin"). It reads fluently, the glossary terms fit, the layout beside the text survived, and nothing is clipped.
+- fy5-11-exp-koe-3-390-1: the changed koe-3 intro at 390 px, with the sim, controls and readout. The sentence reads well, the maths renders, and nothing overflows.
+- fy5-11-theory-1280-1: the surrounding theory page and figures.
+- Delta: only these two sentences changed. The figures and the sim code are as in round 1 (PASS).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

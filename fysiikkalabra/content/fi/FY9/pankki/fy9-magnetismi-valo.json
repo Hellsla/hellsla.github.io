@@ -329,22 +329,22 @@
     },
     {
      "text": "$0{,}5$, koska kulma on puolet suorasta kulmasta.",
-     "feedback": "Osuus $0{,}5$ saadaan, kun $\\cos^2\\theta = 0{,}5$ eli $\\theta = 45^\\circ$. Kulmalla $90^\\circ$ osuus on pienempi."
+     "feedback": "Kuvaajan mukaan osuus $0{,}5$ saavutetaan noin kulmalla $45^\\circ$. Kulmalla $90^\\circ$ osuus on pienempi."
     },
     {
      "text": "$0$, koska valon polarisaatio on kohtisuorassa akselia vastaan.",
      "correct": true,
-     "feedback": "Oikein. Kuvaajan käyrä laskee nollaan kulmalla $90^\\circ$, koska $\\cos^2 90^\\circ = 0$."
+     "feedback": "Oikein. Kuvaajan käyrä laskee nollaan kulmalla $90^\\circ$."
     },
     {
-     "text": "$0{,}25$, koska $\\cos 90^\\circ = 0{,}25$.",
-     "feedback": "$\\cos 90^\\circ = 0$. Edes neliö ei muuta tätä: $\\cos^2 90^\\circ = 0$."
+     "text": "$0{,}25$, koska kulma $90^\\circ$ on neljäsosa täydestä kierroksesta.",
+     "feedback": "Osuutta ei lasketa kulman osuutena täydestä kierroksesta. Käyrältä luetaan kulman $90^\\circ$ kohdalta arvo $0$."
     }
    ],
    "ratkaisu": [
     "**Kuvasta:** Käyrä laskee arvosta $1$ arvoon $0$ kulman $90^\\circ$ kohdalla.",
-    "**Periaate:** Polarisoituneen valon läpäisevä osuus on $\\dfrac{I}{I_0} = \\cos^2\\theta$ (Malusin laki).",
-    "**Päätelmä:** $\\cos^2 90^\\circ = 0$, eli polarisaattori sulkee kohtisuorassa olevan valon kokonaan."
+    "**Periaate:** Osuus $\\dfrac{I}{I_0}$ luetaan käyrältä kulman $90^\\circ$ kohdalta.",
+    "**Päätelmä:** Käyrän arvo kulmalla $90^\\circ$ on $0$, eli polarisaattori sulkee kohtisuorassa olevan valon kokonaan."
    ]
   },
   {
@@ -912,8 +912,8 @@
     "fy7-15"
    ],
    "figure": "fy7-15/fit",
-   "nimi": "Malusin lain mittaus",
-   "kysymys": "Puhelimen näytön valo kulkee polarisaattorikalvon läpi. Valoanturi mittaa valaistusvoimakkuuden $E$ kalvon eri kiertokulmilla $\\theta$. Kuvassa on $E$ suureen $\\cos^2\\theta$ funktiona ja pisteisiin sovitettu suora. Mitä kuvasta voi päätellä?",
+   "nimi": "Valoanturin mittaus polarisaattorin läpi",
+   "kysymys": "Puhelimen näytön valo kulkee polarisaattorikalvon läpi. Kalvon läpi pääsevän polarisoituneen valon intensiteetti noudattaa lakia $I = I_0\\cos^2\\theta$, missä $\\theta$ on valon polarisaatiosuunnan ja kalvon läpäisysuunnan välinen kulma. Valoanturi mittaa valaistusvoimakkuuden $E$ kalvon eri kiertokulmilla $\\theta$. Kuvassa on $E$ suureen $\\cos^2\\theta$ funktiona ja pisteisiin sovitettu suora. Mitä kuvasta voi päätellä?",
    "choices": [
     {
      "text": "Pisteet ovat lähes suoralla, joten $E$ on kutakuinkin verrannollinen suureeseen $\\cos^2\\theta$. Suora ei kulje aivan origon kautta, koska anturi näkee myös huoneen taustavaloa.",
@@ -921,8 +921,8 @@
      "feedback": "Oikein. Suora nousee noin $15\\,\\text{lx}$:stä noin $375\\,\\text{lx}$:ään. Pieni vakiotermi on taustavalo, ja kulmakerroin kuvaa polarisoituneen valon osuutta."
     },
     {
-     "text": "Pisteet eivät ole suoralla, joten Malusin laki ei päde.",
-     "feedback": "Pisteet ovat selvästi suoralla, ja poikkeamat ovat pieniä. Suora kuvaa mittausta hyvin, ja Malusin laki $I = I_0\\cos^2\\theta$ pätee."
+     "text": "Pisteet eivät ole suoralla, joten annettu laki ei päde.",
+     "feedback": "Pisteet ovat selvästi suoralla, ja poikkeamat ovat pieniä. Suora kuvaa mittausta hyvin, ja mittaus tukee annettua lakia $I = I_0\\cos^2\\theta$."
     },
     {
      "text": "$E$ on suoraan verrannollinen kulmaan $\\theta$, koska pisteet ovat suoralla.",
@@ -935,7 +935,7 @@
    ],
    "ratkaisu": [
     "**Kuvasta:** Mittauspisteet ovat lähellä nousevaa suoraa. Suora alkaa noin $15\\,\\text{lx}$:stä, kun $\\cos^2\\theta = 0$, ja päättyy noin $375\\,\\text{lx}$:ään, kun $\\cos^2\\theta = 1$.",
-    "**Periaate:** Malusin lain mukaan polarisoituneen valon intensiteetti on $I = I_0\\cos^2\\theta$. Jos $E$ on verrannollinen intensiteettiin, $E(\\cos^2\\theta)$ on suora.",
+    "**Periaate:** Tehtävässä annetun lain mukaan polarisoituneen valon intensiteetti on $I = I_0\\cos^2\\theta$. Jos $E$ on verrannollinen intensiteettiin, $E(\\cos^2\\theta)$ on suora.",
     "**Päätelmä:** Pisteet ovat suoralla, joten verrannollisuus pätee. Pieni vakio johtuu taustavalosta, jota kalvo ei vaimenna kulman mukaan."
    ]
   },

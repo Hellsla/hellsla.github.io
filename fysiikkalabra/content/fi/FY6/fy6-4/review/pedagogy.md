@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 8179e76ceda85013
+CONTENT-HASH: b15024ef54bdee8f
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json koe-2 intro — "Onko kokonaisresistanssi koskaan suurempi kuin pienempi vastuksista?" reads awkwardly — "Onko kokonaisresistanssi koskaan suurempi kuin pienempi vastuksista" -> "Onko kokonaisresistanssi koskaan yhtä suuri tai suurempi kuin pienin resistanssi?" or "kuin kumpikaan vastuksista".
-- inquiry.json siirto — the transfer task has the same topology as the worked example (series resistor plus a parallel pair); a variant with the parallel pair first, or two series in one branch, would be a truer transfer. Acceptable as it stands, since the hints and the figure reading still demand work.
-- lesson.md Sekakytkentä — step 4 and 5 are dense for a first mixed circuit; the example repeats them, so this is only a note.
+- inquiry.json hook question — "mihin kaikkiin lamppuihin virta lakkaa kulkemasta, kun yksi lamppu sammuu" is clumsy — "Miksi valosarjan kaikki lamput sammuvat, kun yksi rikkoutuu, mutta jatkojohdon valaisimet eivät?"
+- inquiry.json ennuste-2 — three options, one of them nearly self-evident; add a distractor such as "90 mA" (a half-way guess) to make the prediction less guessable.
+- inquiry.json koe-1 — U1 + U2 is left to the student to add; a measured column "U_1 + U_2" would show the constant sum in the table itself.
+- lesson.md Esimerkki/siirto — "kaksi merkitsevää numeroa kuten jännitteessä" repeats in every solution; harmless, shorten if space is needed.
 
 ## Checked
-- Learning path: the prerequisite (Ohm's law) is retrieved through the lamp from the hook; the Miksi question is answered only after commitment, in the reflect task and the theory; the slot's goal (resistor connections) is covered with no extra.
-- Predictions: both can be refuted by the model values (experiment 1 changes only R2, experiment 2 starts at the predicted R2 = 100 ohm and varies R2); each wrong option repairs its misconception (current is used up, equal voltage split, battery gives constant current).
-- Variable control: mode, U and R1 locked, R2 varied, min 2 rows; the sim labels the numbers as model values and names the ideal-battery assumption.
-- Simulation at 390 and 1280 px: picture, readout and controls readable, text behind Käyttöohje, Mallin oletukset and Laskennan selitys.
-- Theory: figures sit after the paragraphs they explain; the graph text and the pysahdy items are short and test the key idea; no paragraph over about 120 words.
-- Worked example: seven stages, symbolic first, units, a reasonableness check (branch currents sum, voltages sum).
-- Tarkista: the concept check has misconception-based distractors, the calculation check has mistake values, the explain criteria are observable and match the question; the exit ticket tests the core idea (series sum, parallel halving with a reason).
-- Finnish: glossary terms (sarjaankytkentä, rinnankytkentä, kokonaisresistanssi) used consistently, "Energy into heat" rule followed, case after number+unit correct.
-- Exercises not judged (reviewed apart).
+- Path: Ohm retrieval -> two predictions -> sim with two locked experiments -> conclusion -> theory -> example -> transfer; the opening question is answered only in the reflection after commitment.
+- Both predictions are refutable: the sim computes U=RI, but the emergent readouts (I1 unchanged when R2 varies, R falling) test the common misconceptions; feedback names evidence and repairs the misconception.
+- Variable control: mode, U, R1 locked, only R2 varied; min 2 before reveal.
+- Sim at 390 px: circuit, readouts and controls legible, purple dots and orange glow explained in the howto; model values labelled as such.
+- Figures (series, parallel, graph, mixed, siirto) present, each beside its paragraph, with descriptions; the siirto figure is needed to answer and its description does not give the answer.
+- Example staged in seven steps with principle explained and a sanity check; it differs from the transfer task.
+- Etsi virhe and tarkistus-1/2 use misconception-based distractors; explain criteria are observable.
+- Exit ticket tests series sum and parallel reasoning; core idea covered.
+- Finnish: terms match glossary; case after number+unit correct; reading level suitable.
+- Workload: about one lesson; reflect, kertaus and the third check are optional.

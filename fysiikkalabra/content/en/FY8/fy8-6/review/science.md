@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7a8b914c5108415b
+CONTENT-HASH: 565f5925b05dbbe2
 
 ## Blocking
 
 ## Polish
-
+- exit-ticket.json:3 — for a laser diode, "threshold" usually means the lasing threshold current — say "the voltage at which it starts to conduct", or use a violet LED (carried over from round 1, not part of this delta).
+- inquiry.json:306 (virhe, correct feedback) — "about 0.1 V lower for every LED": the data's differences are 0.06–0.12 V — "0.06–0.12 V lower", "the slope stays close to h/e" (carried over).
+- inquiry.json simulaatio `model` — "as in real LEDs" is unconditional — "as in many real LEDs" (carried over).
 
 ## Checked
-batch delta review: Ennusta 2 layout figures and option figures; new option (concave growth as in a filament lamp) is wrong for the model I = (s/R) ln(1 + exp((U - U_k)/s)), R = 18 ohm, U_k = 1.88 V: recomputed 0.188 mA at 1.80 V, 6.73 mA at 2.00 V, 28.9 mA at 2.40 V, slope 55.6 mA/V = 5.6 mA per 0.10 V and constant above 2.0 V, so 'does not slow down' is right; the filament-lamp comparison (resistance rises with temperature, growth slows) is correct; opt-kynnys sketch threshold 1.9 V agrees; exactly one correct option.
+- Delta: lesson-answers.py `exit-1` now computes hc/(e·405 nm), so it matches the exit ticket question (violet 405 nm), not 470 nm as before. This fixes my round-1 polish item.
+- Recomputed with CODATA constants: 3.0613 V. lesson-answers.py prints 3.0617 V because it uses the rounded constants (h = 6.626e-34, e = 1.602e-19). Both round to 3.06 V, which is the exit-ticket answer, and the gap is far below the rounding.
+- The comment on the changed line is right ("hc/(e λ) ≈ 3,06 V"). The exit-ticket solution is symbolic first and uses the right units (J·m divided by C·m gives V). Its claim that a measured threshold is a little lower agrees with the theory.
+- Nothing else changed, and the delta touches no other answer key or task. The content hash was 565f5925b05dbbe2 at the start and at the end.

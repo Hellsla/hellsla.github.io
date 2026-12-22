@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 42e0f0dcc51e6da3
+CONTENT-HASH: 0263f66f4a83b5de
 
+Delta review of the changed tasks under B 312; the rest not re-judged.
 ## Blocking
-(none)
-
+None.
 ## Polish
-- [Minor] capture gap — the shots folder has no capture of the Sovella solutions that the diff touches (s1 Principle, s4 d, s5 a/c, s6 a, the bullet-list lead-ins). I judged the paragraph breaks from the source diff and from the rendering of the same solution component in other open solutions. Run a Sovella-specific capture when the tool supports it.
-
+- [Minor] s8 b: criteria "calculation" and "units_precision" both show $\theta_0 \approx -273\,{}^\circ\text{C}$ (calculation also gives it without the approximation sign); symbols $p_1, T_1, k, T_0, \theta_0$ are used consistently, no symbol serves two quantities.
 ## Checked
-- git diff of solutions.md: only blank lines inserted (after Principle, Model answer and before bullet lists); words, maths and the four figures are unchanged; every split paragraph still leads with its bold label and no break lands inside a display formula or between a formula and its sentence.
-- Opened stage-sovella-1280-2, stage-sovella-390-3, stage-sovella-390-4 (opened solution: block layout, KaTeX rows, answer box, reasonableness) and teacher-390-2.
-- Figure captures (s3-graph, s3-extra, s6-vaaka, s6-pysty) not reopened: unchanged by the diff.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- Changed criteria of s8 a-c and s9 a (en): all numbers carry units in LaTeX, \textsf{l}, thin spaces, decimal separator right for the language, formulas well-formed.
+- Wording of the [NEW/CHANGED] criteria matches across the three language versions.

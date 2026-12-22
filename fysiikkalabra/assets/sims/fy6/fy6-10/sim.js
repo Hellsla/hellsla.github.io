@@ -79,10 +79,19 @@ new p5((p) => {
 
   // ---- the picture: bench, stands, spheres, force arrows ----
   function picture(P, F, kind, L) {
-    const x1 = 150, x2 = x1 + PX * P.r, { ys, R, bench } = L;
+    const x1 = 150, x2 = x1 + PX * P.r, { ys, R, bench } = L, c = p.drawingContext, sepY = L.rlab + 1.0 * fs;
+    // the room behind the bench: warm, lit from above, darker towards the edges; its lower edge casts a soft shadow on the graph paper
+    c.save(); const bgd = c.createLinearGradient(0, 0, 0, sepY); bgd.addColorStop(0, 'rgb(246,241,230)'); bgd.addColorStop(1, 'rgb(255,255,255)'); c.fillStyle = bgd; c.fillRect(0, 0, 600, sepY);
+    c.beginPath(); c.rect(0, 0, 600, sepY); c.clip(); const vg = c.createRadialGradient(300, sepY * 0.42, 60, 300, sepY * 0.5, Math.max(420, sepY * 0.8));
+    vg.addColorStop(0, 'rgba(255,255,255,0)'); vg.addColorStop(1, 'rgba(126,104,66,0.13)'); c.fillStyle = vg; c.fillRect(0, 0, 600, sepY); c.restore();
+    c.save(); const sg = c.createLinearGradient(0, sepY, 0, sepY + 7 * sk); sg.addColorStop(0, 'rgba(31,41,51,0.10)'); sg.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sg; c.fillRect(0, sepY, 600, 7 * sk); c.restore();
     if (selField.value() === 'kylla') fieldLines(P, x1, x2, ys, R, bench);
-    // the bench
-    p.noStroke(); p.fill(...SANDL); p.rect(12, bench, 576, 16 * sk, 4);
+    // the bench: a wooden top lit from above, its grain, a soft shadow under it
+    c.save(); c.fillStyle = 'rgba(31,41,51,0.10)'; c.beginPath(); c.roundRect(13, bench + 4 * sk, 575, 16 * sk, 4); c.fill();
+    const wg = c.createLinearGradient(0, bench, 0, bench + 16 * sk); wg.addColorStop(0, 'rgb(250,236,204)'); wg.addColorStop(0.35, `rgb(${SANDL.join(',')})`); wg.addColorStop(1, `rgb(${SAND.join(',')})`);
+    c.fillStyle = wg; c.beginPath(); c.roundRect(12, bench, 576, 16 * sk, 4); c.fill(); c.restore();
+    p.stroke(...GRAIN, 80); p.strokeWeight(1); for (let xx = 30; xx < 560; xx += 74) { p.line(xx, bench + 4.5 * sk, xx + 38, bench + 4.5 * sk); p.line(xx + 22, bench + 11.5 * sk, xx + 66, bench + 11.5 * sk); }
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1.2); p.line(18, bench + 1.8 * sk, 582, bench + 1.8 * sk);
     p.stroke(...INKC); p.strokeWeight(2 * sk); p.noFill(); p.rect(12, bench, 576, 16 * sk, 4);
     p.stroke(...GRAIN); p.strokeWeight(1.2); p.line(20, bench + 8 * sk, 580, bench + 8 * sk);
     // the distance r between the centres, on the stands
@@ -93,8 +102,11 @@ new p5((p) => {
     lab(__('lbl_rc', { r: tx(P.r, 1) }), (x1 + x2) / 2, L.rlab, 'c', MUTEDC);
     for (const [x, q] of [[x1, P.q1], [x2, P.q2]]) {
       // an insulating glass stand on a dark base
-      p.fill(...GLASSC); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.rect(x - 4 * sk, ys + R - 2, 8 * sk, bench - ys - R + 2);
-      p.fill(108, 117, 125); p.rect(x - 22 * sk, bench - 8 * sk, 44 * sk, 8 * sk, 2);
+      c.save(); const gg = c.createLinearGradient(x - 4 * sk, 0, x + 4 * sk, 0); gg.addColorStop(0, 'rgb(214,228,238)'); gg.addColorStop(0.35, 'rgb(255,255,255)'); gg.addColorStop(1, 'rgb(196,214,226)');   // a glass rod lit from the left
+      c.fillStyle = gg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 1.5 * sk; c.beginPath(); c.rect(x - 4 * sk, ys + R - 2, 8 * sk, bench - ys - R + 2); c.fill(); c.stroke();
+      const mg = c.createLinearGradient(0, bench - 8 * sk, 0, bench); mg.addColorStop(0, 'rgb(150,158,166)'); mg.addColorStop(0.4, 'rgb(108,117,125)'); mg.addColorStop(1, 'rgb(78,86,94)');                    // the dark base
+      c.fillStyle = mg; c.beginPath(); c.roundRect(x - 22 * sk, bench - 8 * sk, 44 * sk, 8 * sk, 2); c.fill(); c.stroke(); c.restore();
+      p.stroke(255, 255, 255, 110); p.strokeWeight(1 * sk); p.line(x - 19 * sk, bench - 6.4 * sk, x + 19 * sk, bench - 6.4 * sk);
       sphere(x, ys, R, q);
     }
     // the force arrows: sphere 1's on row a1, sphere 2's on row a2; the tails above the centres
@@ -115,17 +127,22 @@ new p5((p) => {
   function sphere(x, y, R, q) {
     const g = p.drawingContext.createRadialGradient(x - R * 0.35, y - R * 0.4, 1, x, y, R);
     const tint = q > 0 ? POSL : q < 0 ? NEG : [196, 204, 212];
-    g.addColorStop(0, 'rgb(255,255,255)'); g.addColorStop(1, `rgb(${tint.join(',')})`);
+    g.addColorStop(0, 'rgb(255,255,255)'); g.addColorStop(0.8, `rgb(${tint.join(',')})`); g.addColorStop(1, `rgb(${tint.map((u) => Math.round(u * 0.8)).join(',')})`);   // a polished metal ball: the same tint, a darker rim
     p.drawingContext.fillStyle = g; p.stroke(...INKC); p.strokeWeight(2.2 * sk);
-    p.drawingContext.beginPath(); p.drawingContext.arc(x, y, R, 0, 2 * Math.PI); p.drawingContext.fill(); p.circle(x, y, 2 * R);
+    p.drawingContext.beginPath(); p.drawingContext.arc(x, y, R, 0, 2 * Math.PI); p.drawingContext.fill(); p.noFill(); p.circle(x, y, 2 * R);
+    p.noStroke(); p.fill(255, 255, 255, 200); p.ellipse(x - R * 0.42, y - R * 0.5, R * 0.42, R * 0.26);                    // the lamp's reflection
+    p.noFill(); p.stroke(255, 255, 255, 70); p.strokeWeight(1.4 * sk); p.arc(x, y, 2 * R - 6 * sk, 2 * R - 6 * sk, Math.PI * 0.15, Math.PI * 0.6);   // light from the bench on its lower side
     p.noFill(); p.strokeWeight(2.4 * sk); p.stroke(...(q < 0 ? [255, 255, 255] : INKC));
     if (q !== 0) { p.line(x - R * 0.5, y, x + R * 0.5, y); if (q > 0) p.line(x, y - R * 0.5, x, y + R * 0.5); }
   }
   function arrow(x, y, d, len, cut) {
     if (len < 3) return;
     const hl = Math.min(14 * sk, len * 0.6), hw = 6 * sk, xe = x + d * len;
-    p.stroke(...FORCE); p.strokeWeight(3.5 * sk); p.line(x, y, xe - d * hl * 0.9, y);
-    p.noStroke(); p.fill(...FORCE); p.triangle(xe, y, xe - d * hl, y - hw, xe - d * hl, y + hw);
+    const head = () => p.quad(xe, y, xe - d * hl, y - hw, xe - d * hl * 0.8, y, xe - d * hl, y + hw);       // a sharp filled head on a white edge; the tip marks the length
+    p.strokeJoin(p.ROUND); p.strokeCap(p.SQUARE);
+    p.stroke(255, 255, 255, 240); p.strokeWeight(6.5 * sk); p.line(x, y, xe - d * hl * 0.85, y); p.strokeWeight(3 * sk); p.fill(255); head();
+    p.stroke(...FORCE); p.strokeWeight(3.5 * sk); p.line(x, y, xe - d * hl * 0.85, y);
+    p.noStroke(); p.fill(...FORCE); head(); p.strokeJoin(p.MITER); p.strokeCap(p.ROUND);
     if (cut) {                                              // the arrow is longer than drawn: a break mark
       const xm = x + d * len * 0.5;
       p.stroke(255); p.strokeWeight(4 * sk); p.line(xm - 4, y + 7 * sk, xm + 2, y - 7 * sk); p.line(xm + 4, y + 7 * sk, xm + 10, y - 7 * sk);
@@ -192,8 +209,13 @@ new p5((p) => {
     lab('$0$', gx0 - 8 * sk, gy0 + 8 * sk + fs, 'r');
     lab(inv ? '$\\tfrac{1}{r^2}\\ (\\tfrac{1}{\\text{cm}^2})$' : '$r\\ (\\text{cm})$', gx1 + 30 * sk, gy0 + 0.35 * fs, 'l');
     lab('$F\\ (\\text{mN})$', gx0 + 12 * sk, gy1 - 22 * sk + 0.35 * fs, 'l');
-    for (const m of mine) { p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(X(xv(m.r)), Y(m.F), 12 * sk); }
-    if (F > 0) { p.fill(...FORCE); p.stroke(255); p.strokeWeight(2 * sk); p.circle(X(xv(P.r)), Y(F), 15 * sk); }
+    for (const m of mine) { p.noStroke(); p.fill(31, 41, 51, 40); p.circle(X(xv(m.r)) + 1 * sk, Y(m.F) + 1.6 * sk, 14 * sk); p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(X(xv(m.r)), Y(m.F), 12 * sk); }
+    if (F > 0) {                                                        // the present reading: a halo, a lit ball on a white edge
+      const gx = X(xv(P.r)), gy = Y(F), c = p.drawingContext, r = 7.5 * sk, g = c.createRadialGradient(gx - r * 0.35, gy - r * 0.4, r * 0.1, gx, gy, r);
+      g.addColorStop(0, 'rgb(240,150,140)'); g.addColorStop(0.6, `rgb(${FORCE.join(',')})`); g.addColorStop(1, 'rgb(146,28,28)');
+      p.noStroke(); p.fill(...FORCE, 36); p.circle(gx, gy, 27 * sk); p.fill(255); p.circle(gx, gy, 19 * sk);
+      c.save(); c.fillStyle = g; c.beginPath(); c.arc(gx, gy, r, 0, 2 * Math.PI); c.fill(); c.restore();
+    }
   }
 
   // every canvas text: its box pushed to simState.labels (canvas coordinates)

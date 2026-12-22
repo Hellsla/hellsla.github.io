@@ -97,15 +97,30 @@ new p5((p) => {
     window.simState.labels = labels;
   };
 
-  // --- the road: sky, hills, road with lane marks, ruler, ghost carts at whole seconds, the cart with v and a ---
+  // --- the road: sky with clouds, two ranges of hills, the road in depth (kerb face, far edge line, lane marks), the
+  // verge fading into the page, ruler, ghost carts at whole seconds, the cart with v and a. Drawing only: every
+  // position is X(x) as before. ---
   function road(q, sx, fh) {
     const X = (xx) => ROAD.x0 + (xx - sx.lo) / (sx.hi - sx.lo) * (ROAD.x1 - ROAD.x0);
-    grect(0, 0, 600, ROAD.y, [[203, 228, 250], [238, 246, 252]], false, 0);
-    p.noStroke(); p.fill(178, 222, 186); p.beginShape(); p.vertex(0, ROAD.y);
-    for (let i = 0; i <= 12; i++) p.vertex(i * 50, ROAD.y - 16 - 10 * Math.sin(i * 1.7) - 6 * Math.cos(i * 0.9)); p.vertex(600, ROAD.y); p.endShape(p.CLOSE);
-    grect(0, ROAD.y, 600, ROAD.h, [[110, 116, 124], [80, 86, 94]], false, 0);
-    p.stroke(255, 255, 255, 170); p.strokeWeight(sk * 2); p.drawingContext.setLineDash([14, 12]); p.line(0, ROAD.y + ROAD.h / 2, 600, ROAD.y + ROAD.h / 2); p.drawingContext.setLineDash([]);
-    p.noStroke(); p.fill(241, 223, 181); p.rect(0, ROAD.y + ROAD.h, 600, RULER_Y - ROAD.y - ROAD.h);
+    const c = p.drawingContext, pxm = (ROAD.x1 - ROAD.x0) / (sx.hi - sx.lo);          // canvas pixels per metre
+    grect(0, 0, 600, ROAD.y, [[150, 200, 245], [206, 230, 251], [240, 248, 255]], false, 0);
+    p.noStroke();
+    for (const [x, fy, u] of [[70, 0.3, 0.55], [252, 0.2, 0.65], [432, 0.36, 0.5]]) {   // clouds: a flat base and three lobes each
+      const y = ROAD.y * fy, w = u * CS; p.fill(255, 255, 255, 215);
+      p.ellipse(x, y, 54 * w, 13 * w); p.ellipse(x - 12 * w, y - 5 * w, 24 * w, 15 * w); p.ellipse(x + 5 * w, y - 8 * w, 30 * w, 19 * w); p.ellipse(x + 20 * w, y - 3 * w, 22 * w, 12 * w);
+    }
+    // two ranges of hills, paler far away
+    const hills = (col, base, a1, f1, a2, f2, ph) => { p.fill(...col); p.beginShape(); p.vertex(0, ROAD.y);
+      for (let x = 0; x <= 600; x += 12) p.vertex(x, ROAD.y - CS * (base + a1 * Math.sin(x * f1 + ph) + a2 * Math.sin(x * f2 + 2 * ph))); p.vertex(600, ROAD.y); p.endShape(p.CLOSE); };
+    hills([168, 196, 226], 20, 7, 0.012, 3, 0.031, 0.5); hills([150, 200, 166], 11, 6, 0.017, 2.5, 0.043, 2.1);
+    // the road: a kerb face under the near edge gives it thickness; the surface is lighter far away
+    grect(0, ROAD.y + 3 * CS, 600, ROAD.h, [[52, 56, 64], [36, 39, 46]], false, 0);
+    grect(0, ROAD.y, 600, ROAD.h, [[124, 129, 137], [92, 97, 105], [74, 79, 87]], false, 0);
+    p.strokeCap(p.SQUARE);
+    p.stroke(255, 255, 255, 80); p.strokeWeight(sk * 1); p.line(0, ROAD.y + 1.5 * sk, 600, ROAD.y + 1.5 * sk);      // far edge line
+    p.stroke(255, 255, 255, 185); p.strokeWeight(sk * 2); c.setLineDash([14, 12]); p.line(0, ROAD.y + ROAD.h / 2, 600, ROAD.y + ROAD.h / 2); c.setLineDash([]);
+    // the verge below the road fades into the page; the ruler stands on the page
+    grect(0, ROAD.y + ROAD.h + 3 * CS, 600, RULER_Y - 3 - ROAD.y - ROAD.h - 3 * CS, [[224, 204, 152], [241, 226, 188], [250, 250, 250]], false, 0);
     // ruler
     p.stroke(...INKC); p.strokeWeight(sk * 1.5); p.line(ROAD.x0, RULER_Y, ROAD.x1, RULER_Y);
     let i = 0;
@@ -114,12 +129,18 @@ new p5((p) => {
       if (k <= 1.5 || i % 2 === 0 || Math.abs(m) < 1e-9) lab(`$${tx(m, 0)}$`, X(m), RULER_Y + 8 + fh, 'c', fh);
     }
     lab('$x\\ (\\text{m})$', 598, RULER_Y + 8 + fh, 'r', fh);
-    // the origin x = 0 on the road
+    // the origin x = 0 on the road: a white line with a soft glow
+    p.stroke(255, 255, 255, 70); p.strokeWeight(sk * 6); p.line(X(0), ROAD.y + 2 * sk, X(0), ROAD.y + ROAD.h - 2 * sk);
     p.stroke(255); p.strokeWeight(sk * 2); p.line(X(0), ROAD.y, X(0), ROAD.y + ROAD.h);
+    p.strokeCap(p.ROUND);
     // ghost carts at the whole seconds visited so far
-    for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { if (Math.abs(s - tau) > 0.25) cart(X(xAt(q, s)), 70); }
+    for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) { if (Math.abs(s - tau) > 0.25) cart(X(xAt(q, s)), 0.3); }
     const cx = X(xAt(q, tau)), v = vAt(q, tau);
-    cart(cx, 255, xAt(q, tau));
+    if (running && Math.abs(v) > 0.05) {                                // speed streaks behind the moving cart: the longer, the faster
+      const d = Math.sign(v), y = ROAD.y + 2; p.strokeWeight(sk * 1.5);
+      for (const [dy, f] of [[-21, 0.7], [-16, 1], [-11, 0.55]]) { p.stroke(...MUT, 150 * f); p.line(cx - d * 22 * CS, y + dy * CS, cx - d * (22 + 26 * f * Math.abs(v) / vmax) * CS, y + dy * CS); }
+    }
+    cart(cx, 1, xAt(q, tau) * pxm / (5.5 * CS));                         // the wheels roll without slipping (radius 5,5·CS px)
     // velocity arrow (blue) above, acceleration arrow (orange) below it; their labels at the tips, inside the canvas
     const vy = narrow ? 16 : 14, ay = narrow ? 64 : 40;
     if (Math.abs(v) > 0.05) { const L = v / vmax * (narrow ? 200 : 110); arrow(cx, vy, cx + L, vy, VEL); tipLabel('$\\overline{v}$', cx, L, vy, VEL, fh); }
@@ -132,29 +153,50 @@ new p5((p) => {
     if (!right && x - w < 4) { x = cx + 8; al = 'l'; }
     lab(s, x, y + fh * 0.36, al, fh, col);
   }
-  // a small cart: body, window, wheels whose spokes turn with the distance driven; alpha < 255 for a ghost
-  function cart(cx, alpha, dist) {
-    const y = ROAD.y + 2, c = CS;
-    p.stroke(31, 41, 51, alpha); p.strokeWeight(sk * 1.5);
-    p.fill(196, 204, 212, alpha); p.rect(cx - 18 * c, y - 24 * c, 36 * c, 15 * c, 4);
-    p.fill(208, 230, 251, alpha); p.rect(cx - 8 * c, y - 32 * c, 16 * c, 8 * c, 2);
-    for (const wx of [cx - 10 * c, cx + 10 * c]) {
-      p.fill(70, 76, 84, alpha); p.circle(wx, y - 6 * c, 11 * c);
-      if (dist !== undefined) { const r = dist / 0.25, d = 4 * c; p.stroke(220); p.strokeWeight(sk * 1.2); p.line(wx - d * Math.cos(r), y - 6 * c - d * Math.sin(r), wx + d * Math.cos(r), y - 6 * c + d * Math.sin(r)); p.stroke(31, 41, 51, alpha); p.strokeWeight(sk * 1.5); }
+  // a small cart (the same from both sides: it also drives towards −x): a soft shadow on the road, a glossy body, a glass
+  // cabin, and two wheels whose hub marks turn with the distance driven (rot); alpha < 1 for a ghost (no shadow, no mark)
+  function cart(cx, alpha, rot) {
+    const c = p.drawingContext, y = ROAD.y + 2, lw = sk / CS, dark = rgb(INKC);
+    if (rot !== undefined) { c.save(); c.translate(cx, y + 0.5 * CS); c.scale(1, 0.2); const sh = c.createRadialGradient(0, 0, 2, 0, 0, 26 * CS); sh.addColorStop(0, 'rgba(0,0,0,0.5)'); sh.addColorStop(1, 'rgba(0,0,0,0)');
+      c.fillStyle = sh; c.beginPath(); c.arc(0, 0, 26 * CS, 0, 2 * Math.PI); c.fill(); c.restore(); }
+    c.save(); c.globalAlpha = alpha; c.translate(cx, y); c.scale(CS, CS); c.lineJoin = 'round'; c.lineCap = 'round';
+    // cabin: glass with a pale sky reflection
+    const gg = c.createLinearGradient(0, -32, 0, -24); gg.addColorStop(0, 'rgb(244,250,255)'); gg.addColorStop(1, 'rgb(168,204,236)');
+    c.fillStyle = gg; c.strokeStyle = dark; c.lineWidth = 1.5 * lw; c.beginPath(); c.roundRect(-8, -32, 16, 9, [3, 3, 0, 0]); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.9)'; c.lineWidth = 1.2 * lw; c.beginPath(); c.moveTo(-4, -26); c.lineTo(-1, -30); c.stroke();
+    // body: lit from above, darker towards the road, a gloss line along the shoulder
+    const bg = c.createLinearGradient(0, -24, 0, -9); bg.addColorStop(0, 'rgb(240,243,247)'); bg.addColorStop(0.45, 'rgb(196,204,212)'); bg.addColorStop(1, 'rgb(146,156,168)');
+    c.fillStyle = bg; c.strokeStyle = dark; c.lineWidth = 1.5 * lw; c.beginPath(); c.roundRect(-18, -24, 36, 15, 4); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.75)'; c.lineWidth = 1.6 * lw; c.beginPath(); c.moveTo(-14, -20.5); c.lineTo(14, -20.5); c.stroke();
+    // wheels: black tyre, bright hub, a mark that shows the turning
+    for (const wx of [-10, 10]) {
+      c.fillStyle = 'rgb(38,41,46)'; c.strokeStyle = 'rgb(12,13,16)'; c.lineWidth = 1 * lw; c.beginPath(); c.arc(wx, -6, 5.5, 0, 2 * Math.PI); c.fill(); c.stroke();
+      const rg = c.createRadialGradient(wx - 1, -7, 0.3, wx, -6, 3.4); rg.addColorStop(0, 'rgb(255,255,255)'); rg.addColorStop(1, 'rgb(206,212,220)');
+      c.fillStyle = rg; c.beginPath(); c.arc(wx, -6, 3.3, 0, 2 * Math.PI); c.fill();
+      if (rot !== undefined) { c.strokeStyle = 'rgb(70,78,88)'; c.lineWidth = 1.3 * lw; c.beginPath(); c.moveTo(wx - 2.6 * Math.cos(rot), -6 - 2.6 * Math.sin(rot)); c.lineTo(wx + 2.6 * Math.cos(rot), -6 + 2.6 * Math.sin(rot)); c.stroke(); }
     }
+    c.restore();
   }
-  function arrow(x1, y1, x2, y2, c) {
-    p.stroke(255, 255, 255, 220); p.strokeWeight(sk * 6); p.line(x1, y1, x2, y2);
-    p.stroke(...c); p.strokeWeight(sk * 3.5); p.line(x1, y1, x2, y2);
-    const ang = Math.atan2(y2 - y1, x2 - x1), L = 9 * sk;
-    p.fill(...c); p.stroke(255, 255, 255, 220); p.strokeWeight(sk * 1.2);
-    p.triangle(x2 + 3 * sk * Math.cos(ang), y2 + 3 * sk * Math.sin(ang), x2 - L * Math.cos(ang - 0.5), y2 - L * Math.sin(ang - 0.5), x2 - L * Math.cos(ang + 0.5), y2 - L * Math.sin(ang + 0.5));
+  // a vector: a straight shaft and a sharp filled head in its colour on a white edge; the tip marks the length exactly
+  // (the head shrinks with a short vector)
+  function arrow(x1, y1, x2, y2, col) {
+    const c = p.drawingContext, d = Math.sign(x2 - x1), L = Math.abs(x2 - x1), hl = Math.min(11 * sk, L * 0.75), hw = Math.max(hl * 0.42, Math.min(3.2 * sk, L)), ink = rgb(col);
+    c.save(); c.translate(x1, y1); c.scale(d, 1); c.lineCap = 'butt'; c.lineJoin = 'miter';
+    const head = () => { c.beginPath(); c.moveTo(L, 0); c.lineTo(L - hl, -hw); c.lineTo(L - hl * 0.8, 0); c.lineTo(L - hl, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 6.5 * sk; c.beginPath(); c.moveTo(-1.5 * sk, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 3 * sk; c.lineJoin = 'round'; c.stroke();
+    c.strokeStyle = ink; c.lineWidth = 3.5 * sk; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.fillStyle = ink; c.fill();
+    c.restore();
   }
 
   // --- graph frame shared by both graphs: white plot, gridlines, axes with arrowheads, tick labels, titles ---
   function frame(G, sy, ylab, fh) {
     const GX = (t) => G.x0 + t / T * (G.x1 - G.x0), GY = (y) => G.y0 - (y - sy.lo) / (sy.hi - sy.lo) * (G.y0 - G.y1);
-    p.noStroke(); p.fill(255); p.rect(G.x0, G.y1, G.x1 - G.x0, G.y0 - G.y1);
+    // the plot lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
+    const cd = narrow ? [2, G.y1 - 66, 596, G.y0 - G.y1 + 112] : [G === G1 ? 6 : 304, 160, 290, 232];
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(sk * w); p.rect(cd[0], cd[1] + 1, cd[2], cd[3], 10 * sk); }
+    p.noStroke(); p.fill(255); p.rect(...cd, 10 * sk);
     p.stroke(227, 220, 203); p.strokeWeight(sk * 1);
     for (let s = 1; s <= T; s++) p.line(GX(s), G.y0, GX(s), G.y1);
     for (let y = sy.lo; y <= sy.hi + 1e-9; y += sy.step) p.line(G.x0, GY(y), G.x1, GY(y));
@@ -170,11 +212,12 @@ new p5((p) => {
     return { GX, GY };
   }
 
-  // --- (t,x): the curve so far, ghost dots at whole seconds, the present point and its tangent (slope = v) ---
+  // --- (t,x): the curve so far (with a soft glow), ghost dots at whole seconds, the present point and its tangent (slope = v) ---
   function graphX(q, sx, fh) {
     const { GX, GY } = frame(G1, sx, '$x\\ (\\text{m})$', fh);
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(sk * 3); p.strokeJoin(p.ROUND);
-    if (tmax > 0) { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.05) p.vertex(GX(s), GY(xAt(q, s))); p.vertex(GX(tmax), GY(xAt(q, tmax))); p.endShape(); }
+    const curve = () => { p.beginShape(); for (let s = 0; s < tmax - 1e-9; s += 0.05) p.vertex(GX(s), GY(xAt(q, s))); p.vertex(GX(tmax), GY(xAt(q, tmax))); p.endShape(); };
+    p.noFill(); p.strokeJoin(p.ROUND);
+    if (tmax > 0) { p.stroke(...INKC, 26); p.strokeWeight(sk * 9); curve(); p.stroke(...INKC); p.strokeWeight(sk * 3); curve(); }   // a soft glow under the curve
     p.stroke(255); p.strokeWeight(sk * 1.5); p.fill(...INKC);
     for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) p.circle(GX(s), GY(xAt(q, s)), 7 * sk);
     // tangent at the present moment, ±1,2 s, clipped to the plot
@@ -182,7 +225,7 @@ new p5((p) => {
     const c = p.drawingContext; c.save(); c.beginPath(); c.rect(G1.x0, G1.y1, G1.x1 - G1.x0, G1.y0 - G1.y1); c.clip();
     p.stroke(...VEL); p.strokeWeight(sk * 2.5); c.setLineDash([7, 5]); p.line(GX(ta), GY(x + v * (ta - tau)), GX(tb), GY(x + v * (tb - tau))); c.setLineDash([]);
     c.restore();
-    p.fill(255); p.stroke(...INKC); p.strokeWeight(sk * 3); p.circle(GX(tau), GY(x), 11 * sk);
+    now(GX(tau), GY(x), INKC);
   }
 
   // --- (t,v): the line so far, the area under it to the present moment (= displacement), the present point ---
@@ -200,11 +243,17 @@ new p5((p) => {
         p.vertex(GX(tau), GY(f(tau))); p.vertex(GX(tau), GY(0)); p.endShape(p.CLOSE);
       }
     }
-    p.noFill(); p.stroke(...VEL); p.strokeWeight(sk * 3);
-    if (tmax > 0) p.line(GX(0), GY(q.v0), GX(tmax), GY(vAt(q, tmax)));
+    p.noFill();
+    if (tmax > 0) { p.stroke(...VEL, 34); p.strokeWeight(sk * 9); p.line(GX(0), GY(q.v0), GX(tmax), GY(vAt(q, tmax))); p.stroke(...VEL); p.strokeWeight(sk * 3); p.line(GX(0), GY(q.v0), GX(tmax), GY(vAt(q, tmax))); }
     p.stroke(255); p.strokeWeight(sk * 1.5); p.fill(...VEL);
     for (let s = 0; s <= Math.min(T, Math.floor(tmax + 1e-9)); s++) p.circle(GX(s), GY(vAt(q, s)), 7 * sk);
-    p.fill(255); p.stroke(...VEL); p.strokeWeight(sk * 3); p.circle(GX(tau), GY(vAt(q, tau)), 11 * sk);
+    now(GX(tau), GY(vAt(q, tau)), VEL);
+  }
+  // the present moment on a graph: a halo and a ring (a ring spreads from it while the clock runs)
+  function now(px, py, col) {
+    p.noStroke(); p.fill(...col, 40); p.circle(px, py, 24 * sk);
+    if (running) { const u = (p.millis() % 900) / 900; p.noFill(); p.stroke(...col, 150 * (1 - u)); p.strokeWeight(sk * 2); p.circle(px, py, (14 + 22 * u) * sk); }
+    p.fill(255); p.stroke(...col); p.strokeWeight(sk * 3); p.circle(px, py, 11 * sk);
   }
 
   // every canvas text: drawn, its ink box pushed to simState.labels (canvas coordinates)
@@ -220,5 +269,8 @@ new p5((p) => {
     stops.forEach((s, i) => g.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));
     c.fillStyle = g; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.restore();
   }
-  const tx = (v, d) => { const s = (Math.abs(v) < 0.5 * Math.pow(10, -d) ? 0 : v).toFixed(d).replace('.', '{,}'); return s.startsWith('-') ? '-' + s.slice(1) : s; };
+  const rgb = (u) => `rgb(${u.map((w) => Math.max(0, Math.min(255, Math.round(w)))).join(',')})`;
+  // a number in LaTeX with the page language's decimal sign (lang "format.decimal"): a comma in Finnish, a point in English
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (v, d) => { const s = (Math.abs(v) < 0.5 * Math.pow(10, -d) ? 0 : v).toFixed(d).replace('.', DEC); return s.startsWith('-') ? '-' + s.slice(1) : s; };
 });

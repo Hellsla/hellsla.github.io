@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ad5c1ea54563fc5f
+CONTENT-HASH: b3398921a8aaa1ca
 
 ## Blocking
 
 ## Polish
-- [Minor] third Pysähdy block (graph) — the answer ends "Sama arvo luetaan kuvaajasta", but the 8 m point has no value label, so the graph confirms only roughly — soften the sentence or label the point; optional.
+- [Minor] sim canvas, top 390 — one of the new sparkle stars can land next to the "r = 4,0 m" label and the faint 360 px capture was not provided; harmless, but the sparkle crosses could skip a band around the label row.
 
 ## Checked
-Delta, new blocks only (scope note 2026-11-20). Opened theory-1280-1 and theory-1280-2 (fi): all three Pysähdy blocks render as a labelled green-edged card with the question and a closed "Vastaus" disclosure; maths (a = F/m, r, 417 µN, 4 m, 8 m) renders cleanly, units upright with a thin space, nothing clipped. Placement: after the Earth-apple paragraph, after the centre-of-sphere paragraph and after the graph; each is answerable from the paragraph just read and gives nothing away that the exercises later ask. Opened answers and 360 px are covered by the passing layout checks (360/390/768/1280, answer positions); I did not see a capture of an opened answer.
-
-## Vanhan sisällön löydökset
-- none
+- Delta (sim.js graphics only). Opened sim-390, sim-1280, exp-koe-1-390-1 (sim in an experiment, locked sliders), contact-1 (hero, figs 1-8 and 10-12), fig-5-390. No 360 px sim capture exists; 360 px layout is covered by the passing layout check.
+- Space backdrop: gradient and faint dust clouds are dark enough that white labels (m1, m2, r box, scale bars) and the light-red F and orange a labels keep clear contrast; arrows with a dark rim read clearly over stars; force red / acceleration orange colours unchanged.
+- Spheres: crater shading and rim light read as the same two scaled balls; sizes, positions, labels, readouts and controls unchanged. Graph: paper gradient, cream plot area, axes with units, tick labels and the red data point all legible; nothing clipped.
+- Hero and figure webp images are teacher-approved and unchanged in layout; no regressions seen.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

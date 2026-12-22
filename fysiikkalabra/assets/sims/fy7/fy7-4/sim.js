@@ -57,7 +57,7 @@ new p5((p) => {
     if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }   // the resize clears the drawing state: draw again next frame
     const fhc = narrow ? Math.round(14 * k) : Math.round((k > 1.2 ? 14 : 13) * k);   // label size in canvas px
     labels = [];
-    p.background(250);
+    bg(H);
     if (narrow) {
       panel(52, 0, 1.5, () => side(s, fhc / 1.5));
       p.stroke(220); p.strokeWeight(1.5); p.line(0, 572, 600, 572);
@@ -75,28 +75,44 @@ new p5((p) => {
   // --- side view (local 330 × 380): stand, wire frame, magnet on the scale, the force on the wire ---
   function side(s, fh) {
     lab(__('sivukuva'), 12, 22, 'l', fh, INKC);
+    // the table top under the stand and the scale, and their soft shadows on it
+    const c = p.drawingContext;
+    c.save(); const tg = c.createLinearGradient(0, 352, 0, 380); tg.addColorStop(0, 'rgb(226,217,200)'); tg.addColorStop(1, 'rgb(240,234,222)');
+    const tx0 = OX > 0 ? -OX / SC : 0, tw = OX > 0 ? 600 / SC : 334, th = OX > 0 ? 25 : 34;   // across the panel: the whole canvas width on a phone
+    c.fillStyle = tg; c.fillRect(tx0, 356, tw, th); c.fillStyle = 'rgba(120,100,70,0.5)'; c.fillRect(tx0, 356, tw, 1.2);
+    for (const [sx, sw] of [[47, 46], [200, 128]]) { c.save(); c.translate(sx, 361); c.scale(1, 0.1); const sh = c.createRadialGradient(0, 0, 2, 0, 0, sw);
+      sh.addColorStop(0, 'rgba(40,30,15,0.42)'); sh.addColorStop(1, 'rgba(40,30,15,0)'); c.fillStyle = sh; c.beginPath(); c.arc(0, 0, sw, 0, 2 * Math.PI); c.fill(); c.restore(); }
+    c.restore();
     // stand: base, rod, arm and clamp
-    grect(10, 350, 74, 14, [[150, 158, 168], [108, 117, 125]], false, 3);
-    grect(32, 44, 9, 306, [[196, 204, 212], [138, 150, 163]], true, 2);
-    grect(32, 50, 182, 9, [[196, 204, 212], [138, 150, 163]], false, 2);
-    p.fill(...INKC); p.noStroke(); p.rect(190, 46, 22, 17, 3);
+    grect(10, 350, 74, 14, [[176, 184, 193], [126, 135, 144], [92, 100, 110]], false, 3);
+    grect(32, 44, 9, 306, [[150, 160, 172], [232, 237, 242], [176, 186, 196], [112, 122, 134]], true, 2);
+    grect(32, 50, 182, 9, [[232, 237, 242], [176, 186, 196], [112, 122, 134]], false, 2);
+    grect(190, 46, 22, 17, [[74, 84, 96], INKC], false, 3); p.noStroke(); p.fill(255, 255, 255, 60); p.rect(193, 48.5, 16, 2, 1);
+    p.fill(196, 204, 212); p.stroke(...INKC); p.strokeWeight(1); p.circle(201, 54.5, 5);
     // scale: platform, body and its display
-    grect(84, 298, 232, 54, [[214, 220, 226], [176, 186, 196]], false, 6);
-    grect(98, 290, 204, 9, [[160, 168, 178], [120, 128, 138]], false, 2);
-    p.fill(...INKC); p.rect(206, 308, 100, 34, 4);
+    grect(84, 298, 232, 54, [[236, 240, 244], [206, 213, 220], [168, 178, 188]], false, 6);
+    p.stroke(255, 255, 255, 200); p.strokeWeight(1.2); p.line(90, 300.5, 310, 300.5);
+    grect(98, 290, 204, 9, [[206, 213, 220], [150, 158, 168], [112, 120, 130]], false, 2);
+    p.noStroke(); p.fill(138, 150, 163); p.rect(96, 352, 26, 5, 2); p.rect(278, 352, 26, 5, 2);   // the scale's feet
+    grect(206, 308, 100, 34, [[20, 28, 36], [44, 56, 68]], false, 4);                             // the display: dark glass with a faint sheen
+    p.noStroke(); p.fill(255, 255, 255, 22); p.quad(210, 310, 262, 310, 246, 340, 210, 340);
+    p.fill(64, 192, 87); p.circle(196, 325, 5);
     lab(`$${tx(s.m, 2)}\\,\\text{g}$`, 298, 331, 'r', fh * 1.05, [255, 255, 255]);
     // magnet: iron yoke with the S pole piece on the left and the N pole piece on the right
-    grect(110, 260, 180, 30, [[138, 146, 156], [96, 104, 112]], false, 3);
-    p.stroke(...INKC); p.strokeWeight(2); p.fill(...SPOLE); p.rect(110, 150, 40, 112, 3);
-    p.fill(...NPOLE); p.rect(250, 150, 40, 112, 3);
+    grect(110, 260, 180, 30, [[168, 176, 186], [124, 132, 142], [86, 94, 102]], false, 3);
+    p.stroke(255, 255, 255, 120); p.strokeWeight(1.2); p.line(114, 263, 286, 263);
+    poleBlock(110, 150, 40, 112, SPOLE); poleBlock(250, 150, 40, 112, NPOLE);
     lab('$\\text{S}$', 130, 214, 'c', fh, INKC); lab('$\\text{N}$', 270, 214, 'c', fh, INKC);
     // field lines across the gap, from N to S
     for (const y of [170, 236]) fieldLine(246, 154, y, 1.5);
     // the wire frame: leads from the clamp, the bottom segment's projection (its length l cos α across the page)
     const dx = s.l * 1600 / 2 * Math.abs(Math.cos(s.al * Math.PI / 180));
-    p.noFill(); p.stroke(...COPPERC); p.strokeWeight(4); p.strokeCap(p.ROUND);
-    if (dx < 3) { p.line(201, 62, 201, 196); }
-    else { p.line(201 - dx, 62, 201 - dx, 196); p.line(201 + dx, 62, 201 + dx, 196); p.line(201 - dx, 196, 201 + dx, 196); }
+    p.noFill(); p.strokeCap(p.ROUND); p.strokeJoin(p.ROUND);
+    for (const [col, w, o] of [[COPPERC.map((q) => q * 0.6), 5.4, 0], [COPPERC, 4, 0], [[255, 214, 170, 210], 1.1, -0.9]]) {   // round copper wire, lit from the upper left
+      p.stroke(...col); p.strokeWeight(w);
+      if (dx < 3) { p.line(201 + o, 62, 201 + o, 196); }
+      else { p.beginShape(); p.vertex(201 - dx + o, 62); p.vertex(201 - dx + o, 196 + o); p.vertex(201 + dx + o, 196 + o); p.vertex(201 + dx + o, 62); p.endShape(); }
+    }
     p.strokeCap(p.SQUARE);
     if (dx < 12 && s.I !== 0) {                                  // the segment runs into or out of the page: show the current's sense
       p.fill(255); p.stroke(...VIOLET); p.strokeWeight(2.5); p.circle(201, 196, 18);
@@ -115,8 +131,7 @@ new p5((p) => {
   function top(s, fh) {
     lab(__('ylakuva'), 12, 16, 'l', fh, INKC);
     lab('$\\overline{B}$', 135, 30, 'c', fh, GREEN);
-    p.stroke(...INKC); p.strokeWeight(2); p.fill(...SPOLE); p.rect(16, 50, 34, 230, 3);
-    p.fill(...NPOLE); p.rect(220, 50, 34, 230, 3);
+    poleBlock(16, 50, 34, 230, SPOLE); poleBlock(220, 50, 34, 230, NPOLE);
     lab('$\\text{S}$', 33, 170, 'c', fh, INKC); lab('$\\text{N}$', 237, 170, 'c', fh, INKC);
     for (let y = 62; y <= 270; y += 34) fieldLine(216, 54, y, 2);
     const cx = 135, cy = 165, a = s.al * Math.PI / 180, d = [Math.cos(a), -Math.sin(a)], n = [Math.sin(a), Math.cos(a)];
@@ -128,9 +143,14 @@ new p5((p) => {
       lab('$\\alpha$', cx + 46 * Math.cos(a / 2), cy - 46 * Math.sin(a / 2) + fh * 0.35, 'c', fh, INKC);
     }
     // the segment and the leads (seen from above as dots)
-    p.stroke(...COPPERC); p.strokeWeight(6); p.strokeCap(p.ROUND);
-    p.line(cx - h * d[0], cy - h * d[1], cx + h * d[0], cy + h * d[1]); p.strokeCap(p.SQUARE);
+    p.strokeCap(p.ROUND);
+    for (const [col, w, o] of [[[31, 41, 51, 40], 8, 2.2], [COPPERC.map((q) => q * 0.6), 7.4, 0], [COPPERC, 6, 0], [[255, 214, 170, 210], 1.4, -1.5]]) {   // a shadow, then round copper wire
+      p.stroke(...col); p.strokeWeight(w);
+      p.line(cx - h * d[0] + o * 0.5, cy - h * d[1] + o, cx + h * d[0] + o * 0.5, cy + h * d[1] + o);
+    }
+    p.strokeCap(p.SQUARE);
     p.noStroke(); p.fill(...INKC); p.circle(cx - h * d[0], cy - h * d[1], 9); p.circle(cx + h * d[0], cy + h * d[1], 9);
+    p.fill(255, 255, 255, 110); p.circle(cx - h * d[0] - 1.2, cy - h * d[1] - 1.2, 3); p.circle(cx + h * d[0] - 1.2, cy + h * d[1] - 1.2, 3);
     if (s.I !== 0) {
       // the current: a violet arrow beside the segment, on the side away from the angle's arc
       const sg = Math.sign(s.I), off = 15, q = h * 0.8;
@@ -151,17 +171,32 @@ new p5((p) => {
 
   // a field line from x1 to x2 (N to S) at height y, with an arrowhead in the middle
   function fieldLine(x1, x2, y, w) {
-    p.stroke(...GREEN, 170); p.strokeWeight(w); p.line(x1, y, x2, y);
+    p.stroke(255, 255, 255, 170); p.strokeWeight(w + 2.4); p.line(x1, y, x2, y);
+    p.stroke(...GREEN, 185); p.strokeWeight(w); p.line(x1, y, x2, y);
     const xm = (x1 + x2) / 2 - 18, dir = Math.sign(x2 - x1);
-    p.noStroke(); p.fill(...GREEN); p.triangle(xm + dir * 9, y, xm - dir * 3, y - 5, xm - dir * 3, y + 5);
+    p.stroke(255, 255, 255, 200); p.strokeWeight(1.6); p.strokeJoin(p.ROUND); p.fill(...GREEN); p.triangle(xm + dir * 9, y, xm - dir * 3, y - 5, xm - dir * 3, y + 5);
   }
   function arrowV(x, y, L, col, w) { arrow(x, y, x, y - L, col, w, 12); }
   function arrow(x1, y1, x2, y2, col, w, H) {
     const L = Math.hypot(x2 - x1, y2 - y1); if (L < 2) return;
     const a = Math.atan2(y2 - y1, x2 - x1), hh = Math.min(H, L * 0.6);
+    const head = () => p.triangle(x2, y2, x2 - hh * Math.cos(a - 0.42), y2 - hh * Math.sin(a - 0.42), x2 - hh * Math.cos(a + 0.42), y2 - hh * Math.sin(a + 0.42));
+    p.stroke(255, 255, 255, 220); p.strokeWeight(w + 2.6); p.line(x1, y1, x2 - hh * 0.8 * Math.cos(a), y2 - hh * 0.8 * Math.sin(a));   // a white edge under the arrow
+    p.strokeWeight(2.6); p.strokeJoin(p.ROUND); p.fill(255); head();
     p.stroke(...col); p.strokeWeight(w); p.line(x1, y1, x2 - hh * 0.8 * Math.cos(a), y2 - hh * 0.8 * Math.sin(a));
-    p.noStroke(); p.fill(...col);
-    p.triangle(x2, y2, x2 - hh * Math.cos(a - 0.42), y2 - hh * Math.sin(a - 0.42), x2 - hh * Math.cos(a + 0.42), y2 - hh * Math.sin(a + 0.42));
+    p.noStroke(); p.fill(...col); head();
+  }
+  // a pole piece: its colour shaded from a lit upper left to a darker lower right, an ink edge, a line of light on top
+  function poleBlock(x, y, w, h, col) {
+    const c = p.drawingContext; c.save(); const g = c.createLinearGradient(x, y, x + w, y + h);
+    g.addColorStop(0, `rgb(${col.map((q) => Math.min(255, q + 18)).join(',')})`); g.addColorStop(0.5, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((q) => Math.round(q * 0.9)).join(',')})`);
+    c.fillStyle = g; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2; c.beginPath(); c.roundRect(x, y, w, h, 3); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(255,255,255,0.75)'; c.lineWidth = 1.4; c.lineCap = 'round'; c.beginPath(); c.moveTo(x + 4, y + 3.4); c.lineTo(x + w - 4, y + 3.4); c.stroke(); c.restore();
+  }
+  // the background: pale, a little darker towards the lower edge
+  function bg(H) {
+    const c = p.drawingContext; c.save(); const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgb(253,253,254)'); g.addColorStop(1, 'rgb(242,244,247)');
+    c.fillStyle = g; c.fillRect(0, 0, 600, H); c.restore();
   }
 
   // every canvas text: drawn in the panel's coordinates, its ink box pushed to simState.labels in canvas coordinates

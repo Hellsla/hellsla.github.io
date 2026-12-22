@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 39c930b50e38683d
+CONTENT-HASH: de45d22a44a4a5be
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json:445 — "veden pinnan läpi" is correct (light leaves the water through the surface) but "vedenpinnan" appears in the same sentence, so the spelling is not consistent. Fix: "kun lasia katsotaan vinosti ylhäältä vedenpinnan läpi."
-- The earlier Polish items still stand (mittaus slope, koe-1 angle hint, tarkistus-3 optional).
+1. content/fi-easy/FY7/fy7-10/inquiry.json ennuste-1/koe-1 — prediction 1 is about 40° and its feedback quotes 28,9°, but koe-1 requires only 0°, 30°, 60° (40° optional) — require 40° among the rows.
 
 ## Checked
-- The diff changes one explain prompt: the vague "sivulta vinosti ylhäältä" becomes "vinosti ylhäältä ... läpi".
-- The new wording matches the opening phenomenon (line 18: "katso lasia vinosti ylhäältä").
-- The prompt gives no part of the answer away. It names no refraction direction and no apparent-depth idea beyond "taittumisen avulla", which was already there.
-- The model answer and the criteria (line 446 onwards) still fit the prompt: rays go from water to air, bend away from the normal, and the eye extends them backwards.
-- The change is Finnish wording only, with no numbers or symbols. Nothing else needs re-judging.
+- Whole packet and every inquiry.json title, option, feedback and hint read in this language; the sim diff is drawing code only.
+- Before/after sim captures (a0, a75, alku, glass-to-air total reflection; 390 and 1280): angles, arcs, labels, R readout, ray brightness unchanged in meaning; new glow and laser body make rays easier to see; colour never alone (labels, arrows).
+- Path: hook, retrieval, two refutable predictions (koe-1 min 3 rows), koe-2 controls alpha, conclusion compares sine ratio with angle ratio; LOPS experiment covered by the acrylic slope task.
+- Example staged in 7 steps; misconception and exit ticket test the core idea; figures (interface, wavefronts, depth, graph, fit) legible and needed.

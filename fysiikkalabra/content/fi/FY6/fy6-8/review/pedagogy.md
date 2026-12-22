@@ -1,21 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: b839d5d9c1fda86f
+CONTENT-HASH: 0361693443bfaaba
 
 ## Blocking
-None.
 
 ## Polish
-- Ennuste 1's option graphs (opt-line-down etc.) are sketches on a 0,2–2,0 A axis (line from about 1,4 V to 0,9 V), while the feedback quotes model values (1,561 V at 0,195 A, 1,333 V at 1,333 A) and the figure descriptions say "mittakaavassa". Align the drawn line with the quoted values, or call the options schematic.
-- The worked example's new AA cell has Rs = 0,36 ohm and E = 1,58 V, while the text, sim and koe-1 use 0,20 ohm and 1,60 V for a new AA cell. State once that cells vary, or reuse the sim's values.
-- The simulation lead (30 words) sits below the readout at 390 px. Moving it above the picture would orient the student sooner.
-- Koe-2 has no question that makes the student state the result. It is only judged in the explain task, which asks for it, so this is minor.
+- inquiry.json:ennuste-1 — the figure options show only data points on axes with no intercept marks; fine, but the correct figure (#5) is the only one with a gently sloping line, so shape alone gives it away to a student who ignores the reasoning. Add a small distractor with a falling line of a different, wrong slope, or leave as is.
+- lesson.md "Paristojen sarja- ja rinnankytkentä" — the sentence "Ryhmän lähdejännite on siis väärin päin olevan pariston lähdejännitteen kaksinkertaisen verran pienempi" is heavy. Better: "Ryhmän lähdejännite on silloin E$ pienempi kuin kaikkien ollessa oikein päin."
+- lesson.md "Yleinen virhekäsitys" — "Paristossa ei myöskään kulu virta vaan kemiallinen energia" is sound, but "virta kiertää piirissä" (as in tarkistus-1 feedback) would repair the misconception more directly.
+- inquiry.json:koe-2 — no numeric or explain question of its own; the comparison is left to the conclusion. A one-line numeric item (rinnan U − yksi U) would let the student check the result before the reveal.
+- sim — the graph's lone live dot before any "Merkitse piste" looks like a marked point; a short caption "nykyinen lukema" would prevent confusion at 390 px.
 
 ## Checked
-- Path: hook (the headlight dimming) -> optional retrieval on P = UI -> two predictions with a justify field and misconception options (flat, rising, cliff; double, same, falls) -> simulation -> koe-1 (R varied, battery, connection and switch locked, min 3) and koe-2 (connection varied, R locked) -> explain (after koe-1 and koe-2) -> theory -> reflection -> staged 7-step example -> Etsi virhe (four options, each repairs a real error) -> transfer task with three hints and mistake values -> exercises 5/4/3 (carried-over PASS) -> three checks -> exit ticket.
-- Goals: the slot's Rs determination, terminal voltage, short-circuit current and series/parallel connections are each covered by an experiment, a check or an exercise. LOPS "akut ja akun latauspiiri" is not named in the lesson's goals (the charging circuit is not covered), but the slot's own Täsmennys lists no charging.
-- Experiments can refute their predictions: the line falls (not flat, not rising, not curved), and the parallel pair gives 1,455 V (not 2x, not equal). Feedback names the evidence and the model values.
-- The hook's answer comes only in the theory stage, after the student has committed. Nothing is disclosed early.
-- Variable control is explicit (Alkutila / Vakiona / Muutetaan). Sim values are called model values, and the model's simplifications are stated (constant E and Rs, ideal meters).
-- The tarkistus-1 distractors are real misconceptions (the "varaus loppuu" idea, a wrong meter, a lower E). The criteria for the explain tasks are observable and match what is asked.
-- Figures at 390 px: the figures are legible, colour is not alone, the Rs graph reading in the ui-graph and check-graph figures is clear, and tarkistus-2 needs its figure. The simulation is usable on a phone and its text sits behind boxes.
-- Finnish is correct and the terms match the glossary. Workload is about one hour.
+- Hook (dimming headlights) is answered in Auton akku, "pohdi" and the siirto task (180 A, 10,4 V, power drop to 0,69x); the answer is not disclosed before the predictions.
+- Both predictions can be refuted by their experiments; the model values (1,561/1,333 V; 1,333/1,455/2,286 V) match the sim spec and the model answer.
+- Variable control: koe-1 varies only R, koe-2 only the connection; locks and min 3 are sensible; the sim is honest that its values are model values.
+- Sim (#2, #43): circuit, meters, (I,U) graph, fit line behind named boxes; usable at 390 and 1280 px.
+- Figures (hero, model, potential, graph with triangle, connections) are legible, sit beside their paragraphs and carry full descriptions.
+- Worked example is staged, one step per stage, with units, significant figures and a plausibility check; it does not repeat the transfer task.
+- Etsi virhe distractors each name a real misconception (missing Rs, short-circuit current, adding instead of subtracting).
+- Tarkista: the concept check separates E from Rs; the graph-reading task has a legible figure and mistake feedback (U:I, E:I); the explain criteria are observable.
+- Workload fits one lesson; optional items (kertaus, koe-3, pohdi, tarkistus-3) keep the core path short.
+- Finnish reads correctly: glossary terms, colon-division in prose, case after number+unit.

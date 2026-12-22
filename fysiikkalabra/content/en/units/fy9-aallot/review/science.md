@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8fe89f76d0aefc29
+CONTENT-HASH: 727cd3a5f786139c
 
-Delta review round 2 (work queue 11c): the hint fixes of commit a0849c11 after round 1, judged against each part's rubric, answer and `sovella/solutions.md`; the other hints are unchanged since the round-1 check of all 31 parts.
-
+Delta review of the changed tasks under B 312; the rest not re-judged.
 ## Blocking
 None.
-
 ## Polish
-None.
-
+s7 c: the equation criterion partly repeats the `own` criterion (half-wavelength comparison); acceptable.
 ## Checked
-- s4 c hint 2 now uses t_allowed, matching the rubric and solution (no t_perm left; 'permitted' remains only as an ordinary word). s1 a hint 1 antinode definition correct; s3 b hint 2, s5 c hint 1, s7 c hint 3 reworded as in fi (s7 c no longer presupposes in phase). Same physics as fi, decimal point, no answer given.
-- s4 c recomputed: $n = (100 - 85)/3 = 5$, $t = 8\,\text{h}/2^5 = 15\,\text{min}$; the hint states only the relation, not the result.
+Part points sum to 15 in s7 (4+3+4+4) and s8 (4+3+5+3). Recomputed: lambda=343.4/343=1.001 m (3 s.f. 1.00), f=343.4/0.50=686.8 -> 690 Hz, lambda=2*1.20/4=0.600 m, f3=37.5 -> 38 Hz, 0.80 m > 0.600 m.
+New units_precision, equation and reasonableness criteria match the model solutions and the data's significant figures.

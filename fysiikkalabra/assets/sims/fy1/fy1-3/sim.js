@@ -79,32 +79,61 @@ new p5((p) => {
     window.simState.labels = labels;
   };
 
-  // --- the ramp, the ball and the stopwatch ---
+  // --- the ramp, the ball and the stopwatch on a laboratory table. Drawing only: every position is as before. ---
   function scene(rs, sat, sys, fh) {
-    grect(0, 0, 600, 128, [[196, 224, 250], [238, 247, 255]], false, 0);
-    grect(0, 128, 600, 24, [[176, 132, 88], [134, 96, 60]], false, 0);
+    const c = p.drawingContext;
+    // wall with a window's light falling across it, then the table: top edge highlight, wood grain, a darker front
+    grect(0, 0, 600, 128, [[226, 234, 244], [240, 245, 250], [248, 250, 252]], false, 0);
+    c.save(); const wl = c.createLinearGradient(150, 0, 420, 128); wl.addColorStop(0, 'rgba(255,255,255,0)'); wl.addColorStop(0.5, 'rgba(255,255,255,0.55)'); wl.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = wl; c.beginPath(); c.moveTo(190, 0); c.lineTo(330, 0); c.lineTo(250, 128); c.lineTo(110, 128); c.closePath(); c.fill(); c.restore();
+    p.stroke(201, 210, 222); p.strokeWeight(1); p.line(0, 96, 600, 96);                                   // wainscot line
+    grect(0, 128, 600, 24, [[198, 152, 104], [168, 122, 80], [126, 88, 54]], false, 0);
+    p.stroke(255, 255, 255, 120); p.strokeWeight(1.5); p.line(0, 129, 600, 129);
+    p.stroke(110, 76, 44, 70); p.strokeWeight(1); for (const [x, y, w] of [[20, 136, 90], [150, 141, 130], [330, 135, 70], [430, 143, 120], [250, 147, 60], [540, 138, 50]]) p.line(x, y, x + w, y);
     const dx = RAMP.x1 - RAMP.x0, dy = RAMP.y1 - RAMP.y0, L = Math.hypot(dx, dy), th = Math.atan2(dy, dx);
-    // support under the ramp's upper end, then the board
-    grect(RAMP.x0 + 6, RAMP.y0 + 12, 22, 128 - RAMP.y0 - 12, [[205, 170, 120], [170, 132, 88]], true, 2);
-    p.push(); p.translate(RAMP.x0, RAMP.y0); p.rotate(th); grect(-6, 0, L + 12, 11, [[222, 188, 140], [186, 148, 100]], false, 3); p.pop();
+    // shadows on the table: under the support and along the foot of the ramp
+    p.noStroke(); p.fill(0, 0, 0, 38); p.ellipse(RAMP.x0 + 20, 130, 46, 6); p.ellipse(RAMP.x1 - 8, 130, 60, 5);
+    // the ramp's shadow on the wall
+    p.fill(60, 80, 110, 26); p.quad(RAMP.x0 + 8, RAMP.y0 + 20, RAMP.x1 + 10, RAMP.y1 + 18, RAMP.x1 + 10, 128, RAMP.x0 + 8, 128);
+    // support under the ramp's upper end (grain, lit left side), then the board (top face lighter, edge darker)
+    grect(RAMP.x0 + 6, RAMP.y0 + 12, 22, 128 - RAMP.y0 - 12, [[226, 190, 138], [196, 156, 106], [160, 122, 80]], true, 2);
+    p.stroke(120, 86, 52, 70); p.strokeWeight(1); for (const gy of [84, 97, 111, 121]) p.line(RAMP.x0 + 9, gy, RAMP.x0 + 25, gy);
+    p.push(); p.translate(RAMP.x0, RAMP.y0); p.rotate(th);
+    grect(-6, 0, L + 12, 11, [[240, 208, 160], [214, 176, 126], [170, 130, 86]], false, 3);
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1.2); p.line(-3, 1.5, L + 3, 1.5);
+    p.stroke(120, 86, 52, 60); p.strokeWeight(1); p.line(10, 6, L * 0.4, 6); p.line(L * 0.5, 7.5, L - 12, 7.5);
+    p.pop();
     // start gate and finish post with a flag, both on the board
     const nx = Math.sin(th), ny = -Math.cos(th), at = (f) => [RAMP.x0 + dx * f, RAMP.y0 + dy * f];
     p.stroke(INK[0], INK[1], INK[2]); p.strokeWeight(2);
     for (const [f, h] of [[0.05, 26], [1, 34]]) { const [px, py] = at(f); p.line(px, py, px + nx * h, py + ny * h); }
-    const [fx, fy] = at(1); p.noStroke(); p.fill(43, 138, 62); p.triangle(fx + nx * 34, fy + ny * 34, fx + nx * 34 + 16, fy + ny * 34 + 5, fx + nx * 22, fy + ny * 22);
+    const [fx, fy] = at(1);
+    c.save(); const fg = c.createLinearGradient(fx, 0, fx + 26, 0); fg.addColorStop(0, 'rgb(54,158,76)'); fg.addColorStop(1, 'rgb(36,120,54)');
+    c.fillStyle = fg; c.beginPath(); c.moveTo(fx + nx * 34, fy + ny * 34); c.lineTo(fx + nx * 34 + 16, fy + ny * 34 + 5); c.lineTo(fx + nx * 22, fy + ny * 22); c.closePath(); c.fill(); c.restore();
     // the ball rolls with uniform acceleration while a measurement is running, otherwise it rests at the bottom
     const roll = running ? Math.min(1, u / 0.75) : 1, phi = running ? roll * roll : 1;
     const f = 0.05 + 0.9 * phi, [bx, by] = at(f), r = 10, cx = bx + nx * r, cy = by + ny * r, ang = (phi * 0.9 * L) / r;
-    p.noStroke(); p.fill(0, 0, 0, 40); p.ellipse(cx + 3, by + 1, 2 * r, 5);
-    const c = p.drawingContext, g = c.createRadialGradient(cx - 3, cy - 3, 1, cx, cy, r);
-    g.addColorStop(0, 'rgb(250,250,250)'); g.addColorStop(1, 'rgb(25,113,194)');
-    c.save(); c.fillStyle = g; c.beginPath(); c.arc(cx, cy, r, 0, 2 * Math.PI); c.fill(); c.restore();
+    p.noStroke(); p.fill(0, 0, 0, 55); p.ellipse(cx + 3, by + 1, 2 * r, 5);
+    if (running && roll > 0.05 && roll < 1) {                              // speed streaks behind the rolling ball: the longer, the faster
+      p.strokeWeight(2); for (const [o, q] of [[-5, 0.7], [0, 1], [5, 0.8]]) { const sl = 34 * roll * q; p.stroke(255, 255, 255, 190 * q);
+        p.line(cx - Math.cos(th) * 12 + nx * o, cy - Math.sin(th) * 12 + ny * o, cx - Math.cos(th) * (12 + sl) + nx * o, cy - Math.sin(th) * (12 + sl) + ny * o); }
+    }
+    const g = c.createRadialGradient(cx - 3.5, cy - 4, 1, cx, cy, r);
+    g.addColorStop(0, 'rgb(214,236,255)'); g.addColorStop(0.5, 'rgb(25,113,194)'); g.addColorStop(1, 'rgb(14,72,130)');
+    c.save(); c.fillStyle = g; c.strokeStyle = 'rgba(0,0,0,0.4)'; c.lineWidth = 1; c.beginPath(); c.arc(cx, cy, r, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
     p.stroke(255, 255, 255, 190); p.strokeWeight(1.5);
     p.line(cx + 6 * Math.cos(ang), cy + 6 * Math.sin(ang), cx - 6 * Math.cos(ang), cy - 6 * Math.sin(ang));
-    // the stopwatch: LCD with the reading, which counts up while the ball rolls
-    grect(392, 14, 156, 118, [[120, 128, 138], [70, 78, 88]], false, 14);
-    grect(470 - 8, 4, 16, 12, [[190, 196, 204], [120, 128, 138]], false, 3);
-    grect(406, 30, 128, 50, [[214, 232, 208], [188, 212, 184]], false, 6);
+    p.noStroke(); p.fill(255, 255, 255, 215); p.ellipse(cx - 3.5, cy - 4.5, 5, 3);
+    // the stopwatch: shadow on the wall, crown and side buttons, bevelled body, LCD with an inner shadow and a glare
+    p.noStroke(); p.fill(40, 60, 90, 34); p.rect(398, 20, 156, 108, 14, 14, 0, 0);
+    grect(470 - 5, 0, 10, 8, [[150, 158, 168], [96, 104, 114]], true, 2);
+    grect(470 - 9, 4, 18, 12, [[214, 220, 228], [150, 158, 168], [110, 118, 128]], false, 3);
+    for (const sx of [412, 512]) { p.push(); p.translate(sx + 8, 15); p.rotate(sx < 470 ? -0.5 : 0.5); grect(-7, -5, 14, 9, [[200, 206, 214], [120, 128, 138]], false, 2); p.pop(); }
+    grect(392, 14, 156, 118, [[142, 150, 160], [96, 104, 114], [62, 70, 80]], false, 14);
+    p.noFill(); p.stroke(255, 255, 255, 70); p.strokeWeight(1.5); p.rect(395.5, 17.5, 149, 111, 11);
+    grect(406, 30, 128, 50, [[196, 216, 190], [214, 232, 208], [200, 222, 196]], false, 6);
+    p.stroke(0, 0, 0, 55); p.strokeWeight(2); p.line(409, 32, 531, 32); p.line(408, 33, 408, 77);
+    p.noStroke(); p.fill(255, 255, 255, 60); p.quad(498, 31, 516, 31, 496, 79, 478, 79);
     const idx = running ? n + 1 : n, full = reading(idx - 1, sat, sys), shown = running ? full * Math.min(1, u / 0.75) : full;
     lab(`$${tx(shown, 2)}\\,\\text{s}$`, 470, 62, 'c', fh + 3, [25, 40, 25]);
     lab(`$t_{${idx}}$`, 470, 100 + 0.2 * fh, 'c', fh, [245, 245, 245]);
@@ -113,6 +142,9 @@ new p5((p) => {
   // --- the dot plot: each reading drawn at its exact value, stacked by collision, the mean and the true value ---
   function plot(rs, mean, fh) {
     const yT = 178, yM = yT + fh + 3, yTop = yM + 0.25 * fh + 8, yB = PX.yB;
+    // the plot lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(8, 161, 584, 232, 10); }
+    p.noStroke(); p.fill(255); p.rect(8, 160, 584, 232, 10);
     // markers behind the dots: true value (green dashes) and mean (ink line)
     p.drawingContext.setLineDash([6, 5]); p.stroke(...GREEN); p.strokeWeight(2.5); p.line(X(T), yT + 0.25 * fh + 2, X(T), yB); p.drawingContext.setLineDash([]);
     p.stroke(...INK); p.strokeWeight(2.5); p.line(X(mean), yM + 0.25 * fh + 2, X(mean), yB);
@@ -128,7 +160,11 @@ new p5((p) => {
     const maxLv = Math.max(...placed.map((q) => q.lv)), yLow = yB - 2 - d / 2, yHigh = yTop + d / 2;
     const step = maxLv > 0 ? Math.min(d + 1.5, (yLow - yHigh) / maxLv) : d + 1.5;   // the tallest stack ends at yTop, below the T and mean labels
     placed.forEach((q, i) => {
-      p.stroke(255); p.strokeWeight(1.5); p.fill(...(i === rs.length - 1 ? ORANGE : BLUE)); p.circle(q.cx, yLow - q.lv * step, d);
+      const last = i === rs.length - 1, dyy = yLow - q.lv * step;
+      if (last) { p.noStroke(); p.fill(...ORANGE, 55); p.circle(q.cx, dyy, d + 10);                       // halo on the latest reading
+        if (running) { const w = (p.millis() % 900) / 900; p.noFill(); p.stroke(...ORANGE, 150 * (1 - w)); p.strokeWeight(2); p.circle(q.cx, dyy, d + 4 + 22 * w); } }
+      p.stroke(255); p.strokeWeight(1.5); p.fill(...(last ? ORANGE : BLUE)); p.circle(q.cx, dyy, d);
+      p.noStroke(); p.fill(255, 255, 255, 110); p.circle(q.cx - d * 0.16, dyy - d * 0.18, d * 0.34);      // a small highlight on each dot
     });
     window.simState.dotTop = yLow - maxLv * step - d / 2;                         // top edge of the highest dot (canvas y), for the tests
 

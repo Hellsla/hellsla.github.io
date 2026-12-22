@@ -359,7 +359,7 @@ E &= \text{osuus} \cdot P \cdot t
 $$
 **Muunnokset:** $t = 8760\,\text{h}$ ja $1\,\text{TWh} = 10^{6}\,\text{MWh}$
 **Sijoitus:** Tuuli: $E = 0{,}30 \cdot 9000\,\text{MW} \cdot 8760\,\text{h} \approx 23{,}7 \cdot 10^{6}\,\text{MWh} \approx 24\,\text{TWh}$. Ydin: $E = 0{,}90 \cdot 4400\,\text{MW} \cdot 8760\,\text{h} \approx 34{,}7 \cdot 10^{6}\,\text{MWh} \approx 35\,\text{TWh}$.
-**Vastaus:** Vaikka tuulivoiman teho on suurempi, se tuottaa vuodessa noin $24\,\text{TWh}$ ja ydinvoima noin $35\,\text{TWh}$. Lisäksi tuulivoiman tuotanto vaihtelee tunneittain lähes nollasta täyteen tehoon, kuten taulukosta näkyy, joten tyynellä säällä tarvitaan säätövoimaa, varastointia tai tuontia. Väite ei siis pidä sellaisenaan: tuulivoima voisi korvata ydinvoiman vain, jos tuulivoimaa olisi selvästi enemmän ja lisäksi säätövoimaa ja varastoja.
+**Vastaus:** Vaikka tuulivoiman teho on suurempi, se tuottaa vuodessa noin $24\,\text{TWh}$ ja ydinvoima noin $35\,\text{TWh}$. Lisäksi tuulivoiman tuotanto vaihtelee voimakkaasti vuorokauden aikana, kuten taulukosta näkyy, joten tyynellä säällä tarvitaan säätövoimaa, varastointia tai tuontia. Väite ei siis pidä sellaisenaan: tuulivoima voisi korvata ydinvoiman vain, jos tuulivoimaa olisi selvästi enemmän ja lisäksi säätövoimaa ja varastoja.
 **Järkevyys:** Tulosten suuruusluokka, kymmeniä terawattitunteja, vastaa Suomen vuotuisen sähkönkulutuksen (noin $80\,\text{TWh}$) merkittäviä osia.
 
 ### Yleisiä virheitä

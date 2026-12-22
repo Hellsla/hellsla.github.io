@@ -1,6 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 475172eedc084237
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 93871b9616c903f2
 
-1. Blocking: none
-2. Checked: Box 1: first pp step slow because proton to neutron needs the weak interaction; agrees with paragraph (9 billion years -> 'billions of years'). Box 2: 2 keV vs 0.5 MeV, tunnelling explanation matches the paragraph; physically correct. Box 3: equal and opposite momenta (reactants' momentum negligible, a level-appropriate simplification consistent with the formula section E_n/E_alpha = m_alpha/m_n), E_k = p^2/(2m) -> lighter neutron takes the larger share; 17.6*4/5 = 14.1 MeV, 3.5 MeV. LaTeX units correct. Hash recomputed at start and end (identical). Rest of the unit not re-judged (covered by the previous report).
+## Blocking
+None.
+
+## Polish
+- "Per nucleon, the binding energy grows ... up to iron and nickel" is correct (maximum at Ni-62, Fe-58 and Fe-56 nearly equal); "per nucleon" could be written as $B/A$ for precision.
+
+## Checked
+- Re-read the three paragraphs of the fixed "Essential background" (git diff origin/main).
+- $\Delta m = B/c^2$: bound nucleus is lighter than its separate nucleons by $B/c^2$. Correct.
+- Binding energy per nucleon rises up to the Fe/Ni region. Correct.
+- $Q = \Delta m \cdot c^2$ with Q "the energy of one reaction": correct; fuel mass minus product mass.
+- Q-reaction vs plasma gain $Q$ warning agrees with fy14-inside-iter (gain = fusion power / heating power).
+- Symbol B is now consistent with the chapter Mass defect and binding energy (earlier polish item resolved).
+- No doubled backslashes remain; formulas parse as intended.

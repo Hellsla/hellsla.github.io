@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bb6171d249f8f4a6
+CONTENT-HASH: 481fdfaaae3ca241
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, "Todellinen kantaverkko on kolmivaiheinen" — uusi kaavan selitys käyttää tavallisia yksiköitä "(W)", "(V)", "(A)" kuten vanha "Siirtojohdon tehohäviö" -kappale; muuta muotoon $(\text{W})$, $(\text{V})$, $(\text{A})$ molemmissa seuraavalla muokkauskerralla.
-- [Minor] lesson.md, sama kappale — "$1{,}73$-kertaisen" katkeaa rivin lopussa tavuviivaan luvun ja päätteen väliin (390 px); hyväksyttävä, mutta $\sqrt{3}$ voisi mainita: "noin $\sqrt{3} \approx 1{,}73$-kertaisen".
+- [Minor] Sim wording: none new; no finding from this change.
 
 ## Checked
-- Delta: uusi kolmivaihekappale, display-kaava $P = \sqrt{3}\,UI\cos\varphi$ ja sen selitys sekä Tiivistelmän muuttunut rivi.
-- fy7-8-theory-1280-3: kaava keskitetty omassa laatikossaan, KaTeX renderöityy, leveys pysyy lukukolumnissa, edellinen kaava ja kuvaaja eivät häiriinny.
-- fy7-8-stage-selita-390-4 ja -5: kaava ja selitys mahtuvat 390 px:llä, ei leikkautumista eikä vaakasiirtymää; kuvaaja ja Pysähdy ja mieti -laatikko ehjät.
-- Kuvia ei muutettu tässä deltassa; muu sivu ennallaan, deterministiset tarkistukset vihreät.
+- Delta (sim.js drawing only). Opened sim-390 and sim-1280 of this language; extra-fy7-8-jalkeen 20kV-mahdoton-390, 50kV-50MW-100km-390, 110kV-500MW-300km-1280, alku-400kV-390 and ennen 20kV-mahdoton-390 (Finnish page, shared).
+- Labels, values and layout identical to before; only gradients, clouds, hills, shadows, glow and bar shading were added.
+- Loss state: conductor glow and shimmer still grow with the loss share; windows light with the delivered share; green, orange and red keep their meanings and the new gradients do not weaken the contrast of any label.
+- Heat-loss bar and delivered bar remain readable at 390 px (the 1,50 MW bar is a thin ink line, as before).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

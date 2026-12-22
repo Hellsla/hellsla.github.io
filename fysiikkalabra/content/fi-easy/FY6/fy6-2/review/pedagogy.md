@@ -1,19 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 1d96309eca3bb35b
+CONTENT-HASH: 86654cab0d0ebaf1
 
 ## Blocking
-- None. The three new "Pysähdy ja mieti" boxes (fi-easy) are scoped correctly and work as questions before the answer.
 
 ## Polish
-- Box 1 (voltmeter polarity) sits right after the connections figure; the rule is stated in the paragraph above, so it is a short retrieval and application check, not a trap. Good place.
-- Box 2 (ammeter across the lamp) follows the "wrong connections" paragraph and figure, which already state the outcome, so the box tests recall and the reason (short circuit) rather than discovery. Acceptable for a stop-and-think box; the answer names the cause, not just the effect.
-- Box 3 (error limit parts) comes after the formula and gives all data, so the student can act on it at once; the answer shows the symbolic parts with units and compares them. It prepares the "why the smallest range" section well.
-- Each box asks one thing, in the lesson's voice, with a model answer behind "Vastaus" that is short and observable; none repeats the worked example (different numbers, a single comparison).
-- OLD: the worked example rounds 0,0275 V to 0,03 V in the result while the substitution shows the unrounded value; the explanation is given, but a student may stumble. Not for this PR.
-- OLD: "Digitaalisen" polarity text says red lead near plus gives a positive reading; fine, but the simulation does not let the student swap leads, so the box is the only place this is practised.
+- lesson.md (multimeter figure aria-label) — "osoitin on alueella 2 V" begins a sentence in lower case — "Osoitin on alueella 2 V."
+- lesson.md "Valmistajan ilmoittama virheraja" — "Merkintä on sama kuin virhearviossa" refers to the earlier measurement lesson without naming it, and fy6-2's slot prerequisite lists only fy6-1 — add the link "(luku *Mittaaminen ja mittauksen luotettavuus*)" as inquiry.json `prior` already does.
+- inquiry.json ennuste-2 prompt — the prompt already tells that the voltmeter's resistance is very large, which nearly gives the answer; the wrong options are still attractive, but consider moving the resistance values to the feedback or after the choice.
+- lesson.md "Mittari vaikuttaa piiriin" — the paragraph on wrong connections is long (about ten sentences); split it into two paragraphs, one for the ammeter in parallel and one for the voltmeter in series, each next to its half of the "wrong" figure.
+- inquiry.json siirto — the solution's closing paragraph (200 mA comparison with a nested aligned block) is long for a phone; shorten it or move it to a separate line.
 
 ## Checked
-- Packet read in full for the lesson text and the start of inquiry.json (hook, retrieval, predictions, sim, experiment 1); boxes read in fi-easy against the Finnish original: same three questions, same answers, same numbers; decimal marks correct for the language.
-- Boxes' placement relative to the surrounding text and figures; no box discloses an answer before the student acts (answer is in a closed details block).
-- Deterministic checks in the packet are all ok (layout at 360/390/768/1280 px, inquiry 138 passed); I did not re-run them.
-- Hash taken at start: 1d96309eca3bb35b.
+- Path: the opening question (how and why each meter is connected) is answered by koe-1, koe-2 and the conclusion. Goals met: connections, multimeter, range, meter effect on the circuit.
+- Predictions: both can be refuted by the model. Series current 97,8 mA at both places, series voltmeter 4,50 V with the lamp off. Each option's feedback names the misconception.
+- Variable control: only the connection varies and range and batteries are locked; koe-3 (range) is optional and fits the one-lesson workload.
+- The simulation (390 px capture) is readable: the circuit diagram, the multimeter display and its connectors, text behind named boxes. The lamp and the purple arrows carry meaning together with the readout (not colour alone).
+- Figures: connections, multimeter, wrong, error-bands are recognisable, uncluttered and match their descriptions without giving away the answers before the experiments.
+- The example has seven stages, one step each, and the numbers are correct (0,0275 and 0,0095 V, 2 % and 0,67 %). It is not repeated by the exercises of the lesson page (siirto uses 10 A range and a small current).
+- Etsi virhe: distractors come from real mistakes (2 V for two digits, percent as 0,5), and each feedback repairs the mistake. Siirto has three hints and mistake feedback; the arithmetic (152 %) is correct.
+- Checks and exit ticket: tarkistus-1 has misconception-based distractors, tarkistus-3 has observable criteria; the exit ticket (OL, error limit) tests the core idea.
+- Finnish: correct reading level for fi-easy, terms match the glossary; only the capital letter slip above.
+- Exercises were not judged (reviewed apart).

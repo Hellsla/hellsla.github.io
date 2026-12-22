@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 800d0f7d6f1757aa
+CONTENT-HASH: 6718c73b1066f3b9
 
 ## Blocking
-(none)
 
 ## Polish
-- Block 3 box is about 50 px narrower than the others (278 px at 360, 606 px at 1280), so its right edge does not line up with the neighbouring blocks; the content fits.
 
 ## Checked
-- batch delta review (round 2): fy7-15 (fi-easy) built page, every "Pysähdy ja mieti" block rendered with the answer open and photographed at 360 px (examined for the long chains) and measured at 360 and 1280 px: label, question, Vastaus summary, KaTeX (no red source, no clipped formula, no overflow), decimal comma, units, answer chains laid out as rows; check_layout.py clean at 360/390/1280. The round 1 clip in fy7-1 block 3 is fixed by the shared component. Listed older captures not reopened (unchanged old content). Vanhan sisällön löydökset: none.
+- Delta: only the sim's drawing code changed (gradients, glow, shadows). Opened this language's fy7-15-sim-390 and fy7-15-sim-1280, plus the Finnish extra captures jalkeen-koko-fi-1280, jalkeen-alku-390, jalkeen-kolme-30-60-120-390, jalkeen-kolme-0-45-90-390 and ennen-kolme-30-60-120-390 for comparison.
+- Labels, percentages, readout and controls are unchanged and legible; the glow, shadows and gradients stay faint and do not hide the field wave, the transmission-axis hatching or the polarisation circles; brown field / pink beam / hatching read as before. No clipping or overflow. Text in this language read in the sim captures (labels, readout, hints) is natural and consistent with the glossary.
+- Updated webp figures were not re-judged beyond the sim (approved by the teacher).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
