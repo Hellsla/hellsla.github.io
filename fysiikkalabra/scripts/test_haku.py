@@ -102,6 +102,9 @@ check("rho by name is ρ, but only alone", haku.query_terms("rho", "fi") == [("�
 _mention = dict(IDX, r=IDX["r"] + [{"t": "l", "n": "Magneettikenttä", "h": "fy7-1.html", "a": "magneettikent", "b": "magneettivuo tiheyd"}])
 check("a symbol does not match a row that only mentions the quantity's name", ("l", "Magneettikenttä") not in top("ρ", _mention, 20) and ("l", "Magneettikenttä") not in top("rho", _mention, 20), top("ρ", _mention, 20))
 check("a chapter has the symbols of its formulas", ("l", "Paine ja hydrostaattinen paine") in top("F") and next(r for r in IDX["r"] if r["t"] == "l" and r["n"].startswith("Paine"))["z"] == ["p", "F", "A"], top("F"))
+_u = dict(SRC, units=[("fy9-kaasut", "Kaasut", "fy9-kaasut.html")], stages=dict(SRC["stages"], **{"fy9-kaasut": ["selita"]}),
+          formulas=[{"code": "FY9", "entries": [{"name": "paine", "forms": ["p = \\frac{F}{A}"], "links": [("Kaasut", "fy9-kaasut.html")]}]}])
+check("a revision unit does not carry its formulas' symbols (it has nearly every one)", "z" not in next(r for r in haku.build_index("fi", _u)["r"] if r["n"] == "Kaasut"), "")
 check("nothing for nonsense", top("qqqqqq") == [], top("qqqqqq"))
 check("empty query", haku.search(IDX, "  ") == [] and haku.search(IDX, "ja") != None, "")
 
