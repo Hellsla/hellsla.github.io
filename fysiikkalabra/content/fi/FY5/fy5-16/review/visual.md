@@ -1,10 +1,17 @@
 VERDICT: FAIL
-CONTENT-HASH: 89e33683c209d5e2
+CONTENT-HASH: 9fe7b8739ea15305
 
 ## Blocking
-- [Major] figure "transducers" (fy5-16-fig-8-390; assets/pics/fy5/fy5-16-transducers.webp with the labels in lesson.md): every arrow in the two energy chains is drawn twice. The picture has arrows baked in, and the labels `\text{...} \to \text{...}` draw them again, offset. They read as garbled symbols, and under "mikrofoni" they strike into "ääni" and "liike". This blurs the figure's main point, the order of the energy changes. Fix: keep one set, either by removing the four arrows from the webp (preferred if the label boxes are kept) or by removing `\to` from the two labels and aligning the words to the baked arrows. Check fi-easy and en, which use the same `\to` labels. The figure is teacher-approved, so the change needs new approval.
+- [Major] en figure "transducers" (content/en/.../shots/fy5-16-fig-8-390.png; lessons/FY5/fy5-16/figures.py `transducers`): in both energy chains "motion" fills the whole gap between the two baked arrows. The left arrowhead runs into the "m" and the right arrow starts against the "n" ("signal ⟶motion⟶ sound"). The chains are also set at 19 px (about 11 px on a phone), below the 24 px figure minimum and visibly smaller than every other label. The order of the energy changes is the figure's main point and it still reads cramped in English. Fix (preferred): remove the four bottom-row arrows from fy5-16-transducers.webp and restore one centred label per panel, `\text{…} \to \text{…} \to \text{…}`, at 24 px in all three languages (a half panel is 300 units wide, which should hold "signal → motion → sound"). Alternatively, move the baked arrows further apart so that "motion" has clear space on both sides at 24 px. The picture is teacher-approved, so a change needs new approval.
+
+The previous finding (doubled arrows) is fixed: fi and fi-easy read cleanly, with single arrows.
 
 ## Polish
 
 ## Checked
-batch delta review: Pohjatiedot opened at 390 and 1280 px in my own render of a scratch build (the listed captures do not show the open rows): rows, KaTeX, wrapping, links, no overflow; fy5-16-fig-1…8-390, the transducers webp and a hi-res render of figure 8.
+- fig-8-390 in fi, en and fi-easy; 4x crops of the fi and en bottom rows.
+- fi fig-1, fig-4, fig-5 at 390 (the other changed pictures: no defect seen); theory-1280-2.
+- Label positions and sizes in figures.py and the en lesson.md.
+
+## Scores
+illustrations 3 · typography 4 · Finnish 5 · accessibility 4
