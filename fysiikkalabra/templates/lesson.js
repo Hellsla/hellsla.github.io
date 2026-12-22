@@ -81,6 +81,17 @@
     const ans = Number(form.dataset.answer), tol = Number(form.dataset.tol), step = Number(form.dataset.step) || 0, exact = form.dataset.exact === '1';
     form.hidden = false;   // a long task's field (class long-check, practice.py; work queue 26a) is hidden in the source: without this script there is no empty Tarkista
     let tries = 0;
+    // Misconception hints (work queue 86.8, B 409): data-wrong from scripts/virhe_saannot.py; the texts are lang js `virhe_<id>_<1|2|3>`.
+    // Without a text the general message stays (the engine is silent until the teacher approves the texts). Stage 1: the first
+    // recognised wrong number (a question), stage 2: the next (more specific, names the solution below), stage 3: only when the
+    // student opens the answer or the solution. Never a number. A task's own `mistakes` (inquiry.js) still wins.
+    let wrong = []; try { wrong = JSON.parse(form.dataset.wrong || '[]'); } catch (e) { wrong = []; }
+    const dHits = {}; let dLast = null;
+    const hasText = (k) => typeof (L10N.js || {})[k] === 'string';
+    const dBox = form.closest('#exercises li[id]');
+    if (wrong.length && dBox) dBox.querySelectorAll(':scope > details.answer, :scope > details.solution').forEach((d) => d.addEventListener('toggle', () => {
+      if (d.open && dLast && out.dataset.state === 'no' && hasText('virhe_' + dLast + '_3')) out.textContent = msg('virhe_' + dLast + '_3');
+    }));
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const j = window.flJudge(input.value, ans, tol, form.dataset.unit, step, exact);   // virhe.js: the one rule of the check, also used by the grading page (17e)
@@ -88,6 +99,7 @@
       if (j.state === 'hint') { out.textContent = msg('check_unit_unknown'); out.dataset.state = 'hint'; return; }   // a unit virhe.js cannot read (88.1b): no attempt
       tries += 1;
       const { value: v, state, mistake } = j;
+      let diag = null;
       if (state === 'ok') {
         out.textContent = partFeedback(form) || msg('correct'); form.classList.add('is-ok'); input.setAttribute('aria-invalid', 'false');
       } else if (state === 'close') {
@@ -97,9 +109,17 @@
         if (mistake) out.textContent = msg('check_mistake_' + mistake);
         else if (Math.abs(v) > 0 && ans !== 0 && (Math.abs(v / ans) > 900 || Math.abs(ans / v) > 900)) out.textContent = msg('check_magnitude');
         else out.textContent = tries >= 2 && !form.classList.contains('long-check') ? msg('check_give_up') : msg('check_retry');   // a long task's model answer opens by its own rule (part 8), so no promise of it
+        if (!mistake && wrong.length && window.flDiagnose) {
+          diag = window.flDiagnose(v, wrong, ans, tol, step);
+          if (diag) {
+            dHits[diag.id] = (dHits[diag.id] || 0) + 1; dLast = diag.id;
+            const stage = Math.min(2, dHits[diag.id] - diag.need + 1), key = 'virhe_' + diag.id + '_' + stage;
+            if (stage >= 1 && hasText(key)) out.textContent = msg(key);
+          }
+        }
       }
       out.dataset.state = state;
-      attempt(form, 'check', state, Object.assign({ first: tries === 1 }, mistake ? { mistake } : {}));   // mistake: a string for a general kind (virhe.js), an index for the task's own (inquiry.js)
+      attempt(form, 'check', state, Object.assign({ first: tries === 1 }, mistake ? { mistake } : {}, diag ? { diag: diag.id } : {}));   // mistake: a string for a general kind (virhe.js), an index for the task's own (inquiry.js)
     });
   });
 
