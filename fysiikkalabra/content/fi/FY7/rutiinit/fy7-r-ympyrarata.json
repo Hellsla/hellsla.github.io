@@ -12,7 +12,7 @@
     "**Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan ja pitää protonin ympyräradalla. Voima aiheuttaa normaalikiihtyvyyden.",
     "**Kaava.** $qvB=m\\dfrac{v^2}{r}\\;\\Rightarrow\\; r=\\dfrac{mv}{qB}$",
     "**Muunnokset.** Nopeus on jo yksikössä m/s. Tulos muunnetaan senttimetreiksi.",
-    "**Sijoitus.** $r=\\dfrac{1{,}673\\cdot10^{-27}\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}}{1{,}602\\cdot10^{-19}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}$",
+    "**Sijoitus.** $r=\\dfrac{1{,}673\\cdot10^{-27}\\,\\text{kg}}{1{,}602\\cdot10^{-19}\\,\\text{C}}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}}{ {{B}}\\,\\text{T}}$",
     "**Vastaus.** $r={{a}}\\,\\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Säde on senttimetrien tai kymmenien senttimetrien suuruusluokkaa, joten rata mahtuu tutkimuslaitteeseen. Nopeampi protoni kiertää suurempaa ympyrää."
    ],
@@ -44,7 +44,7 @@
     "**Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan ja pitää protonin ympyräradalla. Voima aiheuttaa normaalikiihtyvyyden.",
     "**Kaava.** $qvB=m\\dfrac{v^2}{r}\\;\\Rightarrow\\; B=\\dfrac{mv}{qr}$",
     "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
-    "**Sijoitus.** $B=\\dfrac{1{,}673\\cdot10^{-27}\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}}{1{,}602\\cdot10^{-19}\\,\\text{C}\\cdot{{r}}\\cdot0{,}01\\,\\text{m}}$",
+    "**Sijoitus.** $B=\\dfrac{1{,}673\\cdot10^{-27}\\,\\text{kg}}{1{,}602\\cdot10^{-19}\\,\\text{C}}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}}{ {{r}}\\cdot0{,}01\\,\\text{m}}$",
     "**Vastaus.** $B={{a}}\\,\\text{T}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tällainen kenttä saadaan aikaan sähkömagneetilla."
    ],

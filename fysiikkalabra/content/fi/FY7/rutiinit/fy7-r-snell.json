@@ -14,8 +14,8 @@
     "**Periaate.** Valo taittuu rajapinnassa taittumislain mukaan. Kulmat mitataan pinnan normaalista.",
     "**Kaava.** $n_1\\sin\\alpha_1=n_2\\sin\\alpha_2\\;\\Rightarrow\\;\\sin\\alpha_2=\\dfrac{n_1}{n_2}\\sin\\alpha_1$",
     "**Muunnokset.** Ei tarvita.",
-    "**Sijoitus.** $\\sin\\alpha_2=\\dfrac{1{,}00}{ {{n2}}}\\cdot\\sin {{a1}}^\\circ$",
-    "**Vastaus.** $\\alpha_2=\\arcsin\\left(\\dfrac{n_1}{n_2}\\sin\\alpha_1\\right)={{a}}^\\circ$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Sijoitus.** $\\alpha_2=\\arcsin\\left(\\dfrac{1{,}00}{ {{n2}}}\\sin {{a1}}^\\circ\\right)$",
+    "**Vastaus.** $\\alpha_2={{a}}^\\circ$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Valo siirtyy optisesti tiheämpään aineeseen, joten se taittuu kohti normaalia: taitekulma on pienempi kuin tulokulma."
    ]
   },

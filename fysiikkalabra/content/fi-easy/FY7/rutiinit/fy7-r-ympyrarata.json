@@ -12,7 +12,7 @@
     "**Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan. Siksi protoni kiertää ympyrää.",
     "**Kaava.** $qvB=m\\dfrac{v^2}{r}\\;\\Rightarrow\\; r=\\dfrac{mv}{qB}$",
     "**Muunnokset.** Nopeus on jo yksikössä m/s. Tulos muunnetaan senttimetreiksi.",
-    "**Laskeminen.** $r=\\dfrac{1{,}673\\cdot10^{-27}\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}}{1{,}602\\cdot10^{-19}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}$",
+    "**Laskeminen.** $r=\\dfrac{1{,}673\\cdot10^{-27}\\,\\text{kg}}{1{,}602\\cdot10^{-19}\\,\\text{C}}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}}{ {{B}}\\,\\text{T}}$",
     "**Vastaus.** $r={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Rata mahtuu tutkimuslaitteeseen. Nopeampi protoni kiertää isompaa ympyrää."
    ],
@@ -44,7 +44,7 @@
     "**Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan. Siksi protoni kiertää ympyrää.",
     "**Kaava.** $qvB=m\\dfrac{v^2}{r}\\;\\Rightarrow\\; B=\\dfrac{mv}{qr}$",
     "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
-    "**Laskeminen.** $B=\\dfrac{1{,}673\\cdot10^{-27}\\,\\text{kg}\\cdot{{v}}\\,\\text{m/s}}{1{,}602\\cdot10^{-19}\\,\\text{C}\\cdot{{r}}\\cdot0{,}01\\,\\text{m}}$",
+    "**Laskeminen.** $B=\\dfrac{1{,}673\\cdot10^{-27}\\,\\text{kg}}{1{,}602\\cdot10^{-19}\\,\\text{C}}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}}{ {{r}}\\cdot0{,}01\\,\\text{m}}$",
     "**Vastaus.** $B={{a}}\\,\\text{T}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Tällainen kenttä saadaan aikaan sähkömagneetilla."
    ],
