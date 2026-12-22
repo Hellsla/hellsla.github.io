@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 3f15941890b99914
+CONTENT-HASH: a4589f659e3a8b62
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig-1 (crane, solutions a): at 390 px the labels $r_\text{v}$, $r_\text{p}$, $A$ are small beside the strokes; the figure is legible but at the lower limit. A slightly larger label size would help.
-- [Minor] solutions.md, Kaava blocks (fy5-s1 a, b, e): the first row $M = Fr,\ F = mg$ is centred apart from the $=$ column of the rows below, so the chain does not align at $=$; give the definitions their own line or align them.
-- [Minor] fig-5 (signal graph): the vertical axis has no ticks or unit (arbitrary signal); a short "(suht.)" or note in the caption would make the scale explicit.
-- [Minor] fy5-s1 c: several display formulas stand mid-sentence and are followed by a comma or full stop; an own line for each would read better.
-- [Minor] The English page cannot be captured (screenshot.py takes only fi for a Sovella set), so the layout was judged from the Finnish captures (same maths, same figures; only the words situation, axis, free-body diagram and the decimal point differ) and the English wording from the packet source. If the gate requires an English capture, this verdict needs it.
+- [Minor] solutions.md, fy5-s1 d (Model answer) and fy5-s2 d (assumptions) — the list shows as raw lines starting with a hyphen, not bullets — add a blank line before each list.
+- [Minor] fy5-s2 d (solutions.md "Find", tasks.json criterion) — "on the orbit of Io" is unidiomatic — write "in Io's orbit".
+- [Minor] fig-3 ($v^2$ against $1/r$) — only Amalthea, Io and Europa are named; the two points nearest the origin (Ganymedes, Kallisto) are not — name them or say so in the text.
+- [Minor] fig-5 (signal) — the vertical axis has tick marks but no numbers or unit — drop the ticks or mark the scale as arbitrary.
+- [Minor] for science: solutions.md, fy5-s1 c — "$1200\,\text{kNm} : 392{,}4\,\text{m}^2/\text{s}^2$" uses two numbers with no stated origin — show where they come from.
 
 ## Checked
-- contact-1 (triage; the page opening, task 1, solutions a to e at 390 px) and top-1280, page-390-20 (task 2 solution, formulas, Järkevyys box).
-- fig-1 to fig-5 at 390 px: crane set-up, free-body pair (G, S red, a_n orange, x/y axes), v^2 against 1/r graph, T^2 against m graph (data points, fitted line, dashed extrapolation, marked points), signal graph.
-- English source read for wording and notation; decimal point and units in LaTeX throughout.
+- Own Playwright captures of preview/en/FY5-sovella.html, all details open: full 390 px page (sheets 0–3, up to fy5-s4 d) and all five figures.
+- At 390 and 1280 px: no KaTeX errors, no horizontal overflow (measured). The rest of s4 d–e judged from the matching Finnish captures.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cbf45de3cbcfab83
-SCOPE: delta added-exercise from 1253e5523bf2b9f5 base 16be6589b711
+CONTENT-HASH: 733623e7095c1476
 
 ## Blocking
-- none (the earlier broken LaTeX in the $10^6$ feedback is fixed: the packet JSON now has $v \approx 1{,}7\cdot10^{6}\,\text{m/s}$)
+- none
 
 ## Polish
-- [Minor] fy5-3-L1-12 Arvio päässä — the chain mixes three quantities ($2\pi r$, $T$, $v$) in one aligned block, and the second row ($\approx 4\cdot10^{7}\,\text{m}$) continues the first; readable, but a short word between the steps would make it clearer.
+- [Minor] for science: exercise 3-12 (fy5-3-L1-12) Järkevyys, "emme tunne sitä, koska nopeus on tasainen" — on a circle the velocity is not constant; the reason would be that the acceleration is very small.
 
 ## Checked
-- Delta only: fy5-3-L1-12 in open-exercises-1280 parts 11 and 12 (task, choices, correct-choice feedback, answer, solution, aligned chains, Vastaus, Järkevyys); wrong-choice feedback read from the packet JSON. Units upright, decimal comma, case endings ($24\,\text{h}$:ssa) correct, no clipping, no red KaTeX. The set still reads as one. No figure in this exercise.
+- Rendered at 390 px from the current preview, solutions open: 3-12 (new question wording with the rule for the factor 3, feedback, full solution), 3-11 (new $T = 3{,}1536\cdot10^7\,\text{s}$), 3-6 (all four option figures).
+- The added rule is clear and in order for S2 readers; figures legible, chains fit, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

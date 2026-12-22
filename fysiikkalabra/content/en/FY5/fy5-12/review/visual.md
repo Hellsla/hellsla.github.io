@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 498c8be01316ead9
+CONTENT-HASH: 185a23cb7f6ad1b7
 
 ## Blocking
 
 ## Polish
-- [Minor] sim at 390 px — the caption "displacement at point P" sits close under the S1/S2 labels; a few pixels more space would help. No action needed.
 
 ## Checked
-- Delta: assets/sims/fy5/fy5-12/sim.js only (graphics: water rim shading, path lines with pale rim, source and P shadows, signal panel shadow, graph-paper plot area, pale rim under curves).
-- Opened fy5-12-sim-390 and fy5-12-sim-t50-1280. The rim shading, shadows and pale curve rims do not hide the ripples, paths, labels or curves. Labels and LaTeX units stay legible. The colours of y1 (blue), y2 (purple) and the sum (dark) are unchanged. Nothing is clipped, and the layout and controls are intact at both widths.
+- Delta: one retrieval-choice feedback sentence, "from a couple of centimetres to about 17 m".
+- The captures do not open this feedback, so I rendered the built preview page at 390 px, chose the third option and pressed the answer button: the sentence is natural, the quantity is LaTeX, and the feedback stays inside the card with nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

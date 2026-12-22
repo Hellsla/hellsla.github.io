@@ -1,25 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 561b8056eab150c6
+CONTENT-HASH: ccc431f79b4206b7
 
 ## Blocking
 
-(none)
-
 ## Polish
-
-- lesson.md, "A wave is a travelling disturbance" — one dense paragraph (about 190 words) holds the mechanism, the thermal-motion caveat and the water-wave drift aside. For a 17-year-old this is close to a wall of text, and the water-wave aside goes beyond the slot. Split after "...ring" and drop or shorten the water-wave sentence.
-- lesson.md, "The speed depends on the medium" — dispersion, tsunamis and sound in water are packed into one paragraph. This is more than v = fλ needs. Keep the rope and sound-in-air cases and cut the dispersion remark.
-- lesson.md, `data-fig="scene"` (stadium stand) — it sits after the Summary and no paragraph refers to it. It is the best analogy for "the disturbance moves, the people don't", so put it beside the first Key idea paragraph or refer to it in the text.
-- inquiry.json, ennuste-1 and ennuste-2 — the feedback quotes model numbers (5.0 cm, 2.0 m/s) that the student has met only in the sim. This is fine after the reveal. Mark them "values of the model" on first mention.
-- inquiry.json, virhe — the prompt depends on noticing that the graph axis is time. Add "a graph of one point" to the prompt so the item tests the reading of the graph and not the wording.
+- lesson.md:12 — the first Ydinajatus paragraph is about 150 words or more (CLAUDE.md: about 120) — split before the energy conclusion.
+- lesson.md:71 — same for the paragraph on what decides speed and frequency — start a new paragraph where the text turns to shaking the same rope faster.
+- inquiry.json:81 — the feedback says the student saw the spring in the experiment, but `min` 2 can be met with two transverse rows — say instead that it appears when the wave type is set to longitudinal.
 
 ## Checked
-
-- Learning path: builds on fy5-7 (T, f, A). The hook question is committed to first and answered in the conclusion and the reflection. Scope is transverse/longitudinal waves and v = fλ, as the slot says.
-- Predictions are arguable beforehand. koe-1 can refute P1 (dyMax and dxMax against xFront), koe-2 refutes P2 (λ and v), and koe-3 separates tension from frequency. Variable control and locks are correct.
-- Option feedback repairs the misconception (matter travels, speed grows with f, λ doubles) and does not restate the answer. Distractors are misconception-based.
-- Simulation captures at 390 and 1280 px: the snapshot and the P graph are legible, the menus are locked as stated, nothing is clipped.
-- Worked example: six stages, a new situation (pulse speed, then the periodic wave), reasonableness check. It does not repeat the siirto or check tasks.
-- tarkistus-2 figure: needed to answer, sharp in the capture, and the description gives the crest positions without the wavelength. The theory graphs figure does not give the answer away.
-- Checks: tarkistus-1 and tarkistus-3 test concepts, and the explain criteria are observable and match the prompt. The exit ticket tests the core ideas. siirto has three progressive hints and real mistakes.
-- Exercises are reviewed separately. The Finnish text was not judged in this English review.
+- Path: period and frequency, two predictions, three experiments, conclusion, theory, worked example, checks; slot goals covered, about one lesson.
+- Opening question is not disclosed before the student acts; theory and the reflection answer it.
+- Option figures match their texts; each wrong option's feedback names its misconception.
+- Experiments lock the controlled quantities and can refute both predictions.
+- Figures sit beside their paragraphs and are legible at 390 and 1280 px; example is staged in seven steps.
+- Checks and exit ticket test the core ideas with misconception-based options; snapshot figure is needed and legible.
+- English is parallel to the Finnish in activities, answers and numbers; it reads cleanly.

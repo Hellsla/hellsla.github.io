@@ -1,13 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 4002b072615a7fce
+CONTENT-HASH: 38ca77e10a6baff2
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy5/fy5-11/sim.js:106 — the rako readout still shows θ in whole degrees (`tx(theta, 0)`: 9°, 18°), while ennuste-3 feedback and the johtopaatos model answer quote 8,7° and 17,6° (carried from round 1). Fix: show one decimal, or quote 9° and 18°.
+- lesson.md:64 — the caption says "kuvassa se näytetään … samalla kontrastilla", but the picture itself fades: measured crest contrast at 200 px from the slit is 84 on the axis, 39 at 40° and 15 at 60°. Only the overall gain is raised (ripple_model.py). The physics stated is right, but the picture is misdescribed; the alt text has the same fault — "Kuvassa raon takainen aalto on selvyyden vuoksi vahvistettu yhtä voimakkaaksi kuin tuleva aalto suoraan raon edessä; sivuille päin se heikkenee."
+- lesson.md:30 — "eikä mikään vedä sitä alas": the ring does come back down with the rope; what is meant is that the support exerts no downward pull — "eikä tanko vedä sitä alas".
+- lesson.md:66 — a wavelength of about a metre fits the low tones of speech (about 300 Hz), not its kHz parts (C) — "puheen matalien äänten".
 
 ## Checked
-- inquiry.json koe-3 intro "jonka sisällä aalto on voimakas kaukana raosta": correct and more exact than before. The sim's dashed lines (sim.js:244) are drawn at `theta = thetaHalf(b, λ)`, the far-field half-amplitude angle (sim.js:11, 31). Near the slit the field does not yet have that angular shape, so the added "kaukana raosta" states the condition the angle needs.
-- lesson.md:64 ripple-model caption "heikompi ja heikkenee sivuille päin": recomputed the single-slit far-field amplitude sin(π b sinθ/λ)/(π b sinθ/λ) for b = λ. It falls steadily from 1 at 0° to 0 at 90° (0,95 / 0,64 / 0,28 / 0,06 at 10/30/50/70°), and the half-amplitude angle is ≈ 37°, matching the sim's 37,4° at b = λ. The claim is right and agrees with the theory and the sim. The contrast caveat and the "no reflected wave" note remain.
-- The two changed sentences contain no numbers or symbols. Nothing else in the lesson depends on them; predictions, feedback and experiment setups are unchanged from the version I passed.
-- Content hash 4002b072615a7fce at the start and at the end.
+- Every number recomputed in one script with my own formulas (continuous-slit integral), equal to lesson-answers.py: kertaus 20 m, ennuste-1 60°, example 50°/50°/40°, siirto 55° (total turn 180°), tarkistus-2 1.5 (mistakes 150, 0.00135), exit ticket 65°. θ = 8.7/17.6/37.1/90° at b = 8/4/2/1 cm; 11.6/23.7/37.1° in koe-4. The sim's discrete sum is within 0.3°.
+- The simulation was run on this language's preview page (no errors): y_h −3.0 and +3.0 cm, β = 60° and surface angle 30° at α = 60°, θ 8.7/17.6/37.4/90.0°, amplitude at P 33 % at b = 8 cm.
+- sim.js: image pulses keep the fixed end at 0 and swing the free end to 2A; the wall wavelets touch the reflected crests; Kirchhoff sum and Babinet obstacle are right; limits are stated in the model box.
+- Experiments isolate the varied parameter; simState holds beta, pinta, yh, suhde, theta.
+- Figures viewed: law of reflection drawn at 40°; Huygens AB ⟂ BC, AD = BC, half-radius midpoint wavelet tangent to CD; diffraction gap 4λ; rope inversion.
+- The fixed-end cause and the congruent-triangle derivation are correct.
+- Each choice item has exactly one correct option; distractor feedback is right.
+- Model answers, summary, exit ticket and theory agree; the scope is inside FY5's contents.
+- The Finnish text was read in full; the hash is the same at start and end.

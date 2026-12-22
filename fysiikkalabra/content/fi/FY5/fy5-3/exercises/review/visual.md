@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5d77f8e0c894b7d4
-SCOPE: delta added-exercise from a87d1199dc24605e base 16be6589b711
+CONTENT-HASH: 6c604b6c3e4da780
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-3-L1-12 solution, "Arvio päässä": the rough estimate ends at v ≈ 4,4·10^2 m/s while the correct-choice feedback and "Tarkempi lasku" say 4,6·10^2 m/s; say "noin 4,4·10^2 m/s" in the feedback for consistency.
+- [Minor] exercise 3-12 (fy5-3-L1-12) question — the feedback applies "kerroin yli 3 → seuraava kymmenpotenssi", which the Selkeä suomi question states but this one does not; optionally add the same sentence.
+- [Minor] for science: 3-12 Järkevyys, "emme tunne sitä, koska nopeus on tasainen" — on a circle the velocity is not constant; the reason would be that the acceleration is very small.
 
 ## Checked
-- Opened fy5-3-open-exercises-1280-11.png and -12.png: KaTeX clean, chains aligned at "=", nothing clipped, order principle → formula → substitution → result → check holds.
-- The `{D}` defect of round 1 is fixed (exercises.json line 170 reads $v \approx 1{,}7\cdot10^{6}\,\text{m/s}$).
-- The other exercises were not re-reviewed (delta).
+- Rendered at 390 px from the current preview, solutions open: 3-12 (correct-choice feedback, full solution), 3-11 (new $T = 3{,}1536\cdot10^7\,\text{s}$), 3-6 (all four option figures pick-out, -fixed, -in, -tan).
+- Blue velocity arrows and $\overline{v}$ labels legible, aligned chains fit, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
-
-(Written by the coordinator from the visual reviewer's returned report; the reviewer had no write step in its instructions.)
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

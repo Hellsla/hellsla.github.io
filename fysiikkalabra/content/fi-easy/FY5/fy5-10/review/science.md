@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 3e3c7592f8d7c322
+CONTENT-HASH: 783f369a31b7a0f5
 
 ## Blocking
 
 ## Polish
-- inquiry.json:448 (simulaatio.model) — the Jännitys menu also sets the spring's longitudinal speed (2,0 / 1,0 m/s), but the box explains the speed only for a rope (mass per length, tension). C, since no experiment varies tension for the spring. Add "Jousessa nopeudet ovat samat mallin arvot."
-- lesson.md:309 — "Tulo fλ on silti edelleen 2,0 m/s" uses a speed never given. Say first "narussa, jossa v = 2,0 m/s".
-- inquiry.json:710 (siirto, Järkevyys) — "kävelyvauhtia, sopii löysään pöytäjouseen" is an opinion, not a check. The 10 · T check before it is enough.
+- inquiry.json:296 — "Aalto kuljettaa siis energiaa, ei ainetta" lacks the condition that the Finnish model answer and the theory state — add "kuten ideaalisessa aaltomallissa".
+- inquiry.json:122 — the box explains the speed for the rope only, but the tension menu also sets the spring's speed (C; no experiment varies it) — add that the spring uses the same two model speeds.
 
 ## Checked
-- I recomputed every number in one script with my own formulas: kertaus, koe 1–3 (front 6,0 m in 3 s, P max 5,0 cm sampled at 60 frames/s, λ = 4,0 / 2,0 / 1,0 m, fλ = 2,0 m/s, λ = 1,0 m at low tension), graphs figure, example 2,4 m/s and 0,80 m, siirto 4,0 s with mistakes 25 and 9, tarkistus 2 2,7 m/s with mistakes 1,35, 0,833 and 5,4, tarkistus 1. All match lesson-answers.py.
-- sim.js uses y = A sin(2πf(t − x/v)), zero ahead of the front, and the pulse is λ/2. The λ marker sits on true crests and compressions, and the shading sign is right. dyMax and dxMax reset on change, so koe 1 gives 5,0 / 0 cm (rope) and 0 / 5,0 cm (spring).
-- Every experiment locks all but its varied key, and simState gives each measured key.
-- Each prediction and check has exactly one correct option, and every distractor's feedback is right physics. The longitudinal reference in ennuste 1 appears only after koe 1.
-- The graphs figure is to scale (λ = 1,0 m, T = 0,50 s, A = 4 cm). Valokuva crests are at 0,5, 2,0 and 3,5 m. In the birth figure the front moves λ/4 per T/4 with the correct source phase. The types figure's labels match the coil spacing.
-- Conditions are stated: ideal model, small amplitude, dispersion and tsunami as exceptions, frequency kept at a boundary.
-- Scope fits the slot. Reflection is deferred and light is absent.
-- The example and the numeric tasks solve symbolically first, with justified significant figures and real checks.
-- The exit ticket and the model answer agree with the theory and call the numbers model values.
-- Hash is the same at start and end.
+- Every number recomputed in one script with my own formulas and compared with lesson-answers.py: kertaus 2.0 Hz; quick check 2.0 m/s; example 2.4 m/s and 0.80 m; ennuste 2 λ 2.0 → 1.0 m; siirto 4.0 s (mistakes 25, 9); tarkistus-1 1.5 → 0.75 m; tarkistus-2 2.7 m/s (mistakes 1.35, 0.833, 5.4); exit ticket λ/3. All agree.
+- The simulation was run on this language's preview page (no errors): rope 5.0/0.0 cm, spring 0.0/5.0 cm, λ = 4.00, 2.00 and 1.00 m at 0.5, 1 and 2 Hz with v = 2.0 m/s, low tension v = 1.0 m/s and λ = 1.00 m, pulse length 1.00 m.
+- sim.js: y = A sin(2πf(t − x/v)) behind the front, 0 ahead of it; the λ marks sit on crests and on compressions; the shading sign (−dy/dx > 0) is right; the largest strain, 0.79, lets no coils cross.
+- Experiments: each locks all but its varied key, a change resets the maxima, and simState holds every measured key.
+- Figures viewed: birth (front moves λ/4 per T/4, source phase right; the alt text now correctly says the rope is at rest ahead of the front), types, graphs (λ = 1.0 m, T = 0.50 s, A = 4 cm), valokuva (crests 0.5, 2.0, 3.5 m), the four option figures.
+- Conditions stated in the theory: ideal model and net transport, small amplitude, dispersion, tsunami, frequency kept at a boundary.
+- Each choice item has exactly one correct option; every distractor's feedback names the real error.
+- Example and numeric solutions: symbols first, rounding justified, the T·v and 10·T checks are real.
+- Scope: mechanical waves only; no light, no ω; reflection left to the next chapter.
+- The Selkeä suomi text was read in full; the hash is the same at start and end.

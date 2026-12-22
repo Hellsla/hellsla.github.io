@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1d4695db40bc2abe
+CONTENT-HASH: 4359f61f2895844c
 
 ## Blocking
 
 ## Polish
-- [Minor] sim at 390 px — the sheet $y_1+y_2$ label and the pale plot band are faint against the white panel; optional slightly stronger band tint.
 
 ## Checked
-- Delta only (sim.js graphics: tank rim shading, rimmed paths, shaded sources and P, signal panel shadow, plot-area band, rimmed curves).
-- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-12-ennen-jalkeen.png: all four states at 360, 390 and 1280 px, before and after.
-- fy5-12-sim-390 and fy5-12-sim-1280: labels, readout, controls, no clipping; paths S1-P and S2-P read on both dark and light water; curves and dots distinct; labels still LaTeX; colours unchanged.
+- Delta: one retrieval-choice feedback sentence, "parista senttimetristä noin 17 m:iin".
+- The captures do not open this feedback, so I rendered the built preview page at 390 px, chose the third option and pressed the answer button: the sentence is natural, the quantity is LaTeX, and the feedback stays inside the card with nothing clipped.
+- fy5-12 fi stage-herata-390: the retrieval task is a closed box in Pohdinta, layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

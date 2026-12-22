@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: be5c1757398a1984
+CONTENT-HASH: e3d62672d663f8e7
 Blocking
 None.
 
 Polish
-- fy5-s2 a): the prompt names the model ("uniform circular motion maintained by Jupiter's gravity") and the target graph (line through the origin). The student still has to linearise (v² against 1/r), but model choice is partly given. Drop the line-through-origin hint or name the model less (house criterion: no prompt names the model).
-- fy5-s3 d): the task says use the added mass from the part-c graph (14 g), but the first criterion names m_eff = m + m_j/3, which a student cannot know. Make the intercept route the first criterion; the "accepted also" line already allows it.
-- fy5-s3 c): the stated hand-timing uncertainty (0.2 s over ten periods) gives about 0.02 s² per point at the lowest mass, the same size as the intercept 0.028 s². The argument that scatter does not explain the intercept rests on the observed scatter (0.005 s²), so say that explicitly. The 45 g spring mass in the stem also hints the c) answer.
-- fy5-s1 c): "Arvioi ehdotusta" does not ask for the maximum safe addition (1.9 t), yet one point is for computing it. Either ask for it or make the point optional.
-- fy5-s4 d)/e): d) already says "free sound field" or "no reflections" and so gives away part of e). Let the student find the assumptions in e).
+- fy5-s2 a): the prompt names the model (circular motion held by Jupiter's gravity) and the line through the origin. Linearising is still the student's job, but the model choice is largely given.
+- fy5-s3 d): the prompt says to use the added mass from the part-c graph (14 g), but the first criterion and the solution use m_j/3 (15 g). Same result; make the graph value the main route.
+- fy5-s3 c): the hand-timing uncertainty alone does not show the intercept is not random; lead the argument with the observed scatter (0.005 s²).
+- fy5-s1 c): one point is for the largest safe addition (1.9 t), which "evaluate the suggestion" does not ask for.
+- fy5-s1 c) solution: "1200 kNm" appears unexplained (600 kNm limit plus 600 kNm unloaded counterweight-side moment); add that step.
+- fy5-s4: d) states the model assumptions that e) then asks to evaluate; acceptable, since e) asks their effect, but a shorter statement would leave more to find.
 
 Checked
-- Framework spread: concept, math, graph, experiment, communication and transfer each covered (docs/coverage/FY5.md shows no gaps; the gaps table is honest, since interference, diffraction and Doppler are not covered, which is acceptable for four tasks).
-- Unfamiliar authentic contexts (crane, Jupiter's moons with real data, a noisy spring experiment, an organ pipe with a signal figure); several connected parts of rising demand; titles do not name formulas.
-- Rubrics: criteria are observable, points add up per part, no points for irrelevant things (apart from the s1 c note). Shared criteria keys fit their parts. FBD criteria (forces, directions, magnitudes) and the centrifugal-force misconception are well handled.
-- Solutions: Given/Asked/Principle/Formula/Substitution structure, diagram before equations in s1 d, reasonableness checks, "Hyväksytään myös" and real common mistakes (period read as peak gap, line forced through origin, sound level doubling).
-- Workload: 5+4+4+5 parts, 64 points; heavy but fitting a 2 op module's capstone, about one lesson per task.
+- Changes since the last pass: aligned calculation chains, s1 b rounded down to 2.5 t with the reason (tolerance widened), s1 c 3.0 t, clearer cable and slewing wording, mass-error example in s3. None adds a jump or discloses an answer before the attempt.
+- Independent application: unfamiliar authentic situations (crane, Jupiter's moons, spring data, organ pipe), several connected parts of rising demand, headings name no formula. Choosing what to plot (s2, s3) and reading a non-sinusoidal period (s4) are real demands.
+- Rubrics observable, points match parts; worked solutions show principle, symbols, substitution and reasonableness, with the force diagram before equations (s1 d, which the student draws alone); common mistakes are real.
+- Task figures (crane, signal) are needed or useful, legible at 390 px and give no answer away.
+- Coverage (docs/coverage/FY5.md, regenerated): no gaps; all six competencies appear in the tasks. Interference and Doppler are not exercised here, acceptable for four tasks.
+- Workload heavy (18 parts) but fits a module capstone.

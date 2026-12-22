@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a1fd095c7205aad8
-SCOPE: delta added-exercise from fd9908d0a3796bfd base 16be6589b711
+CONTENT-HASH: f44a10e34e859b51
 
 ## Blocking
-(none)
-
-The round-1 Major is fixed: the choice 10^6 feedback in exercises.json line 170 now reads $v \approx 1.7\cdot10^{6}\,\text{m/s}$, and no `{D}` or `{{` residue is left.
+- none
 
 ## Polish
-- [Minor] fy5-3-L1-12: the correct-choice feedback says 4.6·10² m/s while the head estimate in the solution gives 4.4·10²; say "about 4.5·10²" or add "(a closer calculation gives 4.6·10²)".
+- [Minor] exercise 3-12 (fy5-3-L1-12) question — the feedback applies "factor above 3 gives the next power of ten", which the Selkeä suomi question states but this one does not; optionally add the same sentence.
+- [Minor] for science: 3-12 Reasonableness, "we do not feel it because the motion is steady" — circular motion is accelerated; the reason would be that the acceleration is very small.
 
 ## Checked
-- Opened fy5-3-open-exercises-1280-11 and -12 (task, correct-choice feedback, answer, estimate and closer-calculation rows, reasonableness). Wrong-choice feedback read from the source.
-- The rest of the set is unchanged, per the packet.
+- Rendered at 390 px from the current preview, solutions open: 3-12 (correct-choice feedback, full solution), 3-11 (new $T = 3.1536\cdot10^7\,\text{s}$), 3-6 (all four option figures).
+- Arrows and labels legible, aligned chains fit, decimal points consistent, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
-
-(Written by the coordinator from the visual reviewer's returned report; the reviewer did not write its file.)
+illustrations 5 · typography 5 · language 5 · accessibility 4

@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 4ccb5e6651c96b17
+CONTENT-HASH: 9c5d6475be87ece8
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig-1 (crane, solutions a): at 390 px the labels $r_\text{v}$, $r_\text{p}$, $A$ are small beside the strokes; the figure is legible but at the lower limit. A slightly larger label size would help.
-- [Minor] solutions.md, Kaava blocks (fy5-s1 a, b, e): the first row $M = Fr,\ F = mg$ is centred apart from the $=$ column of the rows below, so the chain does not align at $=$; give the definitions their own line or align them.
-- [Minor] fig-5 (signal graph): the vertical axis has no ticks or unit (arbitrary signal); a short "(suht.)" or note in the caption would make the scale explicit.
-- [Minor] fy5-s1 c: several display formulas stand mid-sentence and are followed by a comma or full stop; an own line for each would read better.
-- [Minor] The Selkeä suomi page cannot be captured (screenshot.py takes only fi for a Sovella set), so layout was judged from the Finnish captures (figure labels and decimal commas are identical); the easy-Finnish wording was judged from the packet source. If the gate requires its own capture, this verdict needs it.
+- [Minor] solutions.md, fy5-s1 d (Mallivastaus) and fy5-s2 d (Oletukset) — the list shows as raw lines starting with "-", not bullets — add a blank line before each list.
+- [Minor] solutions.md, fy5-s4 c Järkevyys and fy5-s3 Hyväksytään myös — "Luvusta 250 Hz 2 % on 5 Hz" sets two quantities side by side, and the condition for the d points stands apart from its bullet — write "Kun luvusta $250\,\text{Hz}$ otetaan $2\,\%$, saadaan $5\,\text{Hz}$" and move the sentence "Opiskelijan pitää kertoa…" into the bullet.
+- [Minor] fig-3 ($v^2$ against $1/r$) — only Amalthea, Io and Europa are named; the two points nearest the origin (Ganymedes, Kallisto) are not — name them or say so in the text.
+- [Minor] fig-5 (signal) — the vertical axis has tick marks but no numbers or unit — drop the ticks or mark the scale as arbitrary.
+- [Minor] for science: solutions.md, fy5-s1 c — "$1200\,\text{kNm} : 392{,}4\,\text{m}^2/\text{s}^2$" uses two numbers with no stated origin — show where they come from.
 
 ## Checked
-- contact-1 (triage; the page opening, task 1, solutions a to e at 390 px) and top-1280, page-390-20 (task 2 solution, formulas, Järkevyys box).
-- fig-1 to fig-5 at 390 px: crane set-up, free-body pair (G, S red, a_n orange, x/y axes), v^2 against 1/r graph, T^2 against m graph (data points, fitted line, dashed extrapolation, marked points), signal graph.
-- fi-easy source of task 1 read: short sentences, terms explained (normaalikiihtyvyys), notation consistent.
+- Own Playwright captures of preview/fi-easy/FY5-sovella.html, all details open: 390 px sheets 0, 2, 3 (tasks, solutions, rubrics, s4 to e) and all five figures.
+- At 390 and 1280 px: no KaTeX errors, no horizontal overflow (measured). fi-easy wording judged from the rendered text.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

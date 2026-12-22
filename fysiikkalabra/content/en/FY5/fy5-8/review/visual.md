@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8a4c3750100c2142
+CONTENT-HASH: 33fba74b495ad588
 
 ## Blocking
 - none
@@ -8,10 +8,8 @@ CONTENT-HASH: 8a4c3750100c2142
 - none
 
 ## Checked
-- Delta round 2: the one changed line of sim.js (the hand's finger lines drawn again in ink).
-- fy5-8-sim-1280: the three finger lines show on the hand, the coil, cart, graph, readout, slider and selector are intact, and nothing is clipped.
-- fy5-8-sim-390: the layout survived, and the finger lines are small but visible. The decimal point is used consistently in the readout and axes on the en page (0.0 N, 0.00 m, 0.000 J).
-- Round 1 covered the rest of the sim drawing and the figures. The diff changes no text or figure, and the rest of the page is untouched.
+- Delta ("the work is the area of the triangle"), rendered at 390 px from the current preview with the formula box and the $(x, F_\text{v})$ figure: wording correct and clear; figure legible, nothing clipped.
+- Contact sheet contact-1 (downscaled): layout of the lesson intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · language 5 · accessibility 4
