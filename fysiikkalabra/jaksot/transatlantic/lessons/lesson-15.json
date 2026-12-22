@@ -471,6 +471,11 @@
    ]
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Feedback for your entry: one comment from your partner or reader. If it has not arrived yet, add it later."
+  },
+  {
    "type": "taulukko",
    "id": "modes",
    "title": "Three ways to peer-review an article",
@@ -872,6 +877,7 @@
     "step3",
     "step4",
     "exchange",
+    "log-row",
     "modes",
     "further"
    ]
