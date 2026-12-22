@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 93871b9616c903f2
+CONTENT-HASH: 9676e5e6f36ccd28
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- No browser was available, so rendering was not viewed; judged from source only.
+- [Minor] tarkista task 4 — "Add one sentence to your notes" sits directly above the answer box of the main task, so a student may not know whether to write it there — e.g. "Write one more sentence in your own notes (not in the box below)".
 
 ## Checked
-- Source check: the formulas are written ${\Delta m = B/c^2}$ and ${Q = \Delta m \cdot c^2}$, the same display-brace style other unit.md files use (e.g. ${q_1 = 2e}$, ${E = hf}$).
-- No doubled backslashes in unit.md (grep for two consecutive backslashes: 0 hits).
-- Inline $B$ and $Q$ are normal inline math; bold and italics are balanced.
-- Layout: three short paragraphs before the pp-chain figure; no lists or tables added, so no layout risk from source.
+- Delta against origin/main: reflection paragraph in task 4 only.
+- Captures opened (stamp matches the hash): all stage-tarkista 390 captures; stage-tarkista-1280-2 (changed task).
+- No clipping or overflow; bold, italics and maths render; placement and English are sound.
+
+## Scores
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4

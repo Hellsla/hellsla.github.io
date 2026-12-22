@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b501361005d1dd83
+CONTENT-HASH: 1d7afcfb7964b74e
 
 ## Blocking
 - none
 
 ## Polish
-- none. The Q sentence follows the definition of fusion gain, uses $17.6\ \text{MeV}$ and $\text{D–T}$ in LaTeX with a thin space, and the colon construction is clear. Prior line reads well.
+- [Minor] tarkista task 4 — "Add one sentence to your notes" sits directly above the answer box of the main task, so a student may not know whether to write it there — e.g. "Write one more sentence in your own notes (not in the box below)".
 
 ## Checked
-- No captures made (no packet for course units; Playwright unavailable). Judged from the source and the diff only, as in fy14-nucleus.
-- Key idea paragraph with the new Q sentence (typography, LaTeX, wording, placement) and the inquiry.json prior line.
+- Delta against origin/main: reflection paragraph in task 4 only.
+- Captures opened (stamp matches the hash): all stage-tarkista 390 captures; stage-tarkista-1280-2 (changed task).
+- No clipping or overflow; bold, italics and maths render; placement and English are sound.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4

@@ -1,7 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c9173d86883a5bba
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: cb1d6dfd91395f67
 
-1. Blocking: none
-   All boxes otherwise render cleanly: no overflow at 390 or 1280 px, answer opens inside the box, math renders (no raw $ or \n), consistent look and spacing.
-2. Checked: preview/en/fy14-tokamak-stellarator.html, every Stop and think box with all details open, clipped context captures at 390 px and 1280 px (page overflow test, no overflow). Built with scripts/screenshot.py (review/shots/ contact sheets generated).
+## Blocking
+- none
+
+## Polish
+- [Minor] tarkista task 4 — "Add one sentence to your notes" sits directly above the answer box of the main task, so a student may not know whether to write it there — e.g. "Write one more sentence in your own notes (not in the box below)".
+
+## Checked
+- Delta against origin/main: reflection paragraph in task 4 only.
+- Captures opened (stamp matches the hash): all stage-tarkista 390 captures; stage-tarkista-1280-2 (changed task).
+- No clipping or overflow; bold, italics and maths render; placement and English are sound.
+
+## Scores
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
