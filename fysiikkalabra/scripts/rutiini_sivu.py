@@ -219,14 +219,15 @@ def _stack_sums(tex):
 _LEADING_PUNCT = re.compile(r"[.,;:]+(?=\s|$)")
 
 
-def _join_implication(rows):
-    """A row that starts with \\Rightarrow takes the relation after it: "P = E/t" / "⇒ t = E/P", never "⇒ t" / "= E/P",
-    which lines the result up under P as if it continued P's equality (101.1a)."""
-    out, open_ = [], False
-    for lhs, rhs in rows:
-        if open_ and not rhs.startswith("\\Rightarrow"): out[-1] = (out[-1][0], out[-1][1] + " " + rhs); open_ = False
-        else: out.append((lhs, rhs)); open_ = rhs.startswith("\\Rightarrow")
-    return out
+_IMPLIES = re.compile(r"(?:\\ )?\s*\\Rightarrow(?![A-Za-z])\s*(?:\\ )?")
+
+
+def _rows(tex):
+    """The rows of a calculation; what follows \\Rightarrow is a row of its own, "P = E/t" / "⇒ t = E/P", never "⇒ t" / "= E/P", which lines
+    the result up under P as if it continued P's equality (101.1a)."""
+    head, *rest = _IMPLIES.split(tex)
+    rows = mathlayout.chain_rows(head.strip())
+    return rows and rows + [("", "\\Rightarrow " + r.strip()) for r in rest]
 
 
 def step_parts(step):
@@ -238,9 +239,8 @@ def step_parts(step):
     for i, part in enumerate(parts):
         if part.startswith("$") and part.endswith("$") and len(part) > 2:
             tex = part[1:-1]
-            rows = mathlayout.chain_rows(tex) if len(re.sub(r"\{\{\w+\}\}", "00000", tex)) >= SHORT_MAX else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
+            rows = _rows(tex) if len(re.sub(r"\{\{\w+\}\}", "00000", tex)) >= SHORT_MAX else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
             if rows and rows[0][0]:
-                rows = _join_implication(rows)
                 mark = _LEADING_PUNCT.match(parts[i + 1]) if i + 1 < len(parts) else None
                 if mark:                                             # the sentence mark goes inside the last row, never alone under the box (101.1a)
                     rows[-1] = (rows[-1][0], rows[-1][1] + "\\text{" + mark.group() + "}")
