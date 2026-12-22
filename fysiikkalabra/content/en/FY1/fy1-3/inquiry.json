@@ -34,7 +34,7 @@
           "feedback": "As numbers the values are the same, but as measurement results they are not: $2.4\\,\\text{s}$ says that the reading was taken in tenths, and $2.40\\,\\text{s}$ that the stopwatch shows hundredths. So the trailing zero must not be left out. Even so, the precision of the reading is not a hundredth when the time is taken by hand."
         },
         {
-          "text": "The ball rolls exactly 2.40 seconds and not a bit more.",
+          "text": "The ball rolls exactly $2.40\\,\\text{s}$ and not a bit more.",
           "feedback": "A measurement result does not give an exact value. The number of significant figures tells how far you can trust the result, not that the true value is exactly that."
         },
         {
