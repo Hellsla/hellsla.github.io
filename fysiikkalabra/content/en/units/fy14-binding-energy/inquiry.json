@@ -62,7 +62,7 @@
     {
      "text": "The nucleus has less mass than the four free particles.",
      "correct": true,
-     "feedback": "Right: $4.002603\\ \\text{u}$ against $4.032980\\ \\text{u}$, a mass defect of $0.0304\\ \\text{u}$. That mass left as energy, $28.3\\ \\text{MeV}$, when the nucleus formed."
+     "feedback": "Right: $4.001506\\ \\text{u}$ for the nucleus against $4.031883\\ \\text{u}$ for the free nucleons, a mass defect of $0.0304\\ \\text{u}$. That mass left as energy, $28.3\\ \\text{MeV}$, when the nucleus formed."
     }
    ]
   },

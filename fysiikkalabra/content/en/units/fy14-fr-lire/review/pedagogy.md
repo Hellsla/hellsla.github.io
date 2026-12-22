@@ -1,7 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e1c14049ce6a5690
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 42e7da3d69870421
 
-1. Blocking: none
-   Polish: the box uses réacteur, the very example already given in strategy 3, so it only tests recall and sits after strategy 5; use a new word (e.g. magnétique, difficulté). Does not duplicate check-3 (aimants, context) or the sort task.
-2. Checked: git diff: 6 additions only. One idea, answerable from the list; nothing disclosed. Hash same at start and end.
+## Blocking
+None.
+
+## Polish
+- The Stop and think box uses réacteur, the example already given in strategy 3, so it only tests recall and sits after strategy 5; use a new word (e.g. magnétique, difficulté).
+
+## Checked
+- Earlier delta: Stop and think box (one idea, answerable from the list, nothing disclosed).
+- Delta f811d9ee..HEAD: teacher.md only (notes that 1,337 s was surpassed by 2,322 s). The student reading stays a dated 2025 news text; its tasks and model answers are unchanged.

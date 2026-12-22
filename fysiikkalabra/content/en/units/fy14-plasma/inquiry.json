@@ -53,7 +53,7 @@
    "choices": [
     {
      "text": "Sunlight is reflected by ice crystals high in the polar air.",
-     "feedback": "Reflected light would have the colours of sunlight and would appear on the day side. The aurora glows in the dark, with sharp green and red colours of oxygen. Its light is *emitted* by the air, which is hit by fast electrons from space."
+     "feedback": "Reflected sunlight would have the continuous spectrum of the Sun. The aurora has sharp green and red spectral lines of oxygen. Its light is *emitted* by the air, which is hit by fast electrons from space."
     },
     {
      "text": "Fast electrons from space hit the upper air and make it glow.",
@@ -333,7 +333,7 @@
     },
     {
      "text": "There are fewer city lights in Lapland.",
-     "feedback": "Dark skies help us *see* faint aurora, but the numbers compare clear nights at the same kind of dark site. The aurora itself is far more frequent in the north, under the auroral oval."
+     "feedback": "Dark skies help us *see* faint aurora, but they do not make it happen: the aurora itself is far more frequent in the north, under the auroral oval."
     }
    ]
   },
