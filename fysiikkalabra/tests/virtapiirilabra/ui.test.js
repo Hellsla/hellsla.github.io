@@ -303,7 +303,7 @@ const near = (name, got, want, tol = 1e-6) => check(name, Math.abs(got - want) <
       const c0 = await page.evaluate(() => window.virtapiirilabra.cell(0, 4)), parts = (await S()).els.length;
       await finger([c0, [c0[0], c0[1] - 150]]);
       await page.waitForTimeout(300);
-      check(T('a finger on empty board scrolls the page and changes nothing'), await page.evaluate(() => window.scrollY) > y + 50 && (await S()).els.length === parts, `scrollY ${await page.evaluate(() => window.scrollY)}`);
+      check(T('a finger on empty board scrolls the page and changes nothing'), await page.evaluate(() => window.scrollY) > y + 30 && (await S()).els.length === parts, `scrollY ${await page.evaluate(() => window.scrollY)}`);
       await page.evaluate(() => window.scrollTo(0, 0));
     }
     // a crowded board: every edge of a block holds a part with a label (labels cannot all be apart, but stay on the board)

@@ -37,6 +37,10 @@ for (const E of [1.5, 6, 24]) for (const Rs of [0.1, 0.5, 2, 10]) for (const R o
   rel(`E=${E} Rs=${Rs} R=${R}: I`, s.els[R1.id].I, I); rel(`E=${E} Rs=${Rs} R=${R}: terminal voltage`, s.els[B.id].U, E - Rs * I);
   check(`E=${E} Rs=${Rs} R=${R}: not called a short circuit`, !s.els[B.id].short);
 }
+{ // a heavy load is not a short circuit
+  const B = bat('p', 'm', 24), R = res('p', 'm', 1), s = M.solve([B, R]); check('ideal 24 V over 1 Ω: not called a short circuit', !s.els[B.id].short);
+  const a = bat('p', 'x', 1.5, 1), b = bat('x', 'm', 24), L = res('p', 'm', 10), t = M.solve([a, b, L]); check('a weak battery in series with a strong one: not called a short circuit', !t.els[a.id].short);
+}
 // 4. a battery with internal resistance short-circuited by a wire: I = E/Rs, U = 0
 {
   const B = bat('p', 'm', 6, 0.5), W = wire('p', 'm'), s = M.solve([B, W]);
@@ -58,7 +62,7 @@ for (const RA of [0.001, 0.01, 0.1, 1]) {
   const A2 = am('m', 'x', RA), R1b = res('p', 'x', 10), u = M.solve([B, R1b, A2]);   // the meter turned round
   rel(`ammeter ${RA} Ω turned round reads negative`, u.els[A2.id].reading, -6 / (10 + RA));
   const A3 = am('p', 'm', RA), v = M.solve([B, A3]);
-  rel(`ammeter ${RA} Ω across an ideal battery`, v.els[A3.id].reading, 6 / RA); check(`ammeter ${RA} Ω across the battery: short flagged ${6 / RA > 20}`, v.els[B.id].short === (6 / RA > 20));
+  rel(`ammeter ${RA} Ω across an ideal battery`, v.els[A3.id].reading, 6 / RA); check(`ammeter ${RA} Ω across the battery: short flagged ${RA < 0.2}`, v.els[B.id].short === (RA < 0.2));
   const B2 = bat('p', 'm', 6, 0.5), w = M.solve([B2, A3]);
   rel(`ammeter ${RA} Ω across a real battery`, w.els[A3.id].reading, 6 / (0.5 + RA)); check(`ammeter ${RA} Ω across a real battery: short ${RA <= 0.01}`, w.els[B2.id].short === (6 / (0.5 + RA) >= 0.95 * 12));
 }

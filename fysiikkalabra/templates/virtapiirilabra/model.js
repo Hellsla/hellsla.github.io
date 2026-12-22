@@ -28,7 +28,7 @@
 (function (root) {
   const LAMP_COLD = 1 / 12, LAMP_EXP = 0.6;   // the cold filament's share of the nominal resistance; the exponent
   const BATTERY_WEIGHT = 1000;                // an ideal battery against a unit length of wire when a current must be shared
-  const SHORT_SHARE = 0.95, SHORT_AMPS = 20;  // a battery is called short-circuited from 95 % of E/Rs, an ideal one above 20 A
+  const SHORT_U = 0.05, SHORT_OHMS = 0.2;     // a battery is called short-circuited when its terminal voltage is at most 5 % of E; an ideal one (U is always E) when what it drives is under 0,2 Ω
 
   const lampR = (el, U) => {
     if (!el.real) return el.R;
@@ -192,7 +192,7 @@
       const el = e.el, U = e.bad ? NaN : V[e.a] - V[e.b], bad = Number.isNaN(U), I = e.I, r = { I, U, bad };   // an open switch on a short-circuited island has no voltage either
       if (el.type === 'battery') {
         r.Iout = -I;
-        r.short = el.E > 0 && (bad || (el.Rs > 0 ? r.Iout >= SHORT_SHARE * el.E / el.Rs : r.Iout > SHORT_AMPS));
+        r.short = el.E > 0 && (bad || (el.Rs > 0 ? r.Iout > 0 && Math.abs(U) <= SHORT_U * el.E : r.Iout > el.E / SHORT_OHMS));
         if (r.short) shorted.push(el.id);
       } else if (el.type === 'lamp') {
         r.R = bad ? NaN : lampR(el, U); r.P = U * I; r.bright = r.P / (el.Un * el.Un / el.R);
@@ -206,6 +206,6 @@
     return { ok: !islands.some((i) => i.bad), els: out, V: pots, shorted, iterations };
   }
 
-  const api = { solve, lampR, lampI, lampG, LAMP_COLD, LAMP_EXP, SHORT_SHARE, SHORT_AMPS };
+  const api = { solve, lampR, lampI, lampG, LAMP_COLD, LAMP_EXP, SHORT_U, SHORT_OHMS };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.CircuitModel = api;
 })(typeof window !== 'undefined' ? window : globalThis);

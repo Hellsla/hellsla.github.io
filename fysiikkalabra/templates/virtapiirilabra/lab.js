@@ -247,9 +247,9 @@
   const meterTex = (type, n) => `${__(type === 'ammeter' ? 'sym_A' : 'sym_V')}${multi[type] ? `_{${n}}` : ''}`;
   const quantityTex = (type, n) => `${__(type === 'ammeter' ? 'q_I' : 'q_U')}${multi[type] ? `_{${n}}` : ''}`;
 
-  function snapshot() { return JSON.stringify({ e: [...els], b: [...bridges] }); }
-  function pushHistory() { const s = snapshot(); if (hist[hist.length - 1] !== s) { hist.push(s); if (hist.length > 200) hist.shift(); } }
-  function restore(s) { const o = JSON.parse(s); els.clear(); bridges.clear(); for (const [k, e] of o.e) els.set(k, e); for (const b of o.b) bridges.add(b); }
+  function snapshot(withTable) { return JSON.stringify({ e: [...els], b: [...bridges], t: withTable ? table : undefined }); }
+  function pushHistory(withTable) { const s = snapshot(withTable); if (hist[hist.length - 1] !== s) { hist.push(s); if (hist.length > 200) hist.shift(); } }
+  function restore(s) { const o = JSON.parse(s); els.clear(); bridges.clear(); for (const [k, e] of o.e) els.set(k, e); for (const b of o.b) bridges.add(b); if (o.t) Object.assign(table, o.t); }
   function undo() {
     const now = snapshot();
     while (hist.length && hist[hist.length - 1] === now) hist.pop();
@@ -293,7 +293,7 @@
       case 'battery': return el.hidden ? ['E = \\text{?}', 'R_\\text{s} = \\text{?}'] : [`${num(el.E, 1)}\\,\\text{V}`].concat(el.Rs > 0 ? [`R_\\text{s} = ${num(el.Rs, 1)}\\,\\Omega`] : []);
       case 'resistor': return [el.hidden ? 'R = \\text{?}' : `${el.R}\\,\\Omega`];
       case 'rheostat': return [ohms(el)];
-      case 'lamp': return el.real ? [`${num(el.Un, 1)}\\,\\text{V}`, `${num(el.Un / el.R, 2)}\\,\\text{A}`] : [`${el.R}\\,\\Omega`];
+      case 'lamp': return el.real ? [`${num(el.Un, 1)}\\,\\text{V};\\ ${eng(el.Un / el.R, 'A')}`] : [`${el.R}\\,\\Omega`];
       default: return null;
     }
   }
@@ -334,6 +334,7 @@
     return { tip: [tx, ty], h0: [tx + ux * a, ty + uy * a], h1: [tx + ux * b, ty + uy * b], mid: [tx + ux * (a + b) / 2, ty + uy * (a + b) / 2], u: [ux, uy] };
   }
   const f1 = (v) => +v.toFixed(1);
+  const plusSign = (key, el, k) => { const [mx, my] = cellMid(key), g = probeGeo(key, el, 'pa'), d = 15 * k + 8; return [mx - g.u[0] * d + g.u[1] * 7, my - g.u[1] * d - g.u[0] * 7]; };
   function drawMeter(key, el, r, kaavio, s) {
     const [mx, my] = cellMid(key), k = s * GROW, swap = el.pa[0] > el.pb[0];   // the red socket on the side of the red probe: the leads do not cross
     let leadsSvg = '';
@@ -341,7 +342,7 @@
       const g = probeGeo(key, el, w), col = i ? DARK : HOT;
       if (kaavio) {
         leadsSvg += `<path d="M${f1(g.tip[0])} ${f1(g.tip[1])}L${f1(mx)} ${f1(my)}" stroke="${INK}" stroke-width="1.6" fill="none"/><circle cx="${f1(g.tip[0])}" cy="${f1(g.tip[1])}" r="3.4" fill="${INK}"/>`
-          + `<circle cx="${f1(g.mid[0])}" cy="${f1(g.mid[1])}" r="4.6" fill="${PAPER}" stroke="${INK}" stroke-width="1.6"/>`;
+          + (sel && sel.kind === 'el' && sel.key === key ? `<circle cx="${f1(g.mid[0])}" cy="${f1(g.mid[1])}" r="4.6" fill="${PAPER}" stroke="${INK}" stroke-width="1.6"/>` : '');
       } else {
         // the lead leaves its socket downwards and comes to the probe along the probe's own line
         const ex = mx + ((i === 0) === swap ? 13 : -13) * k, ey = my + 19 * k;
@@ -352,7 +353,7 @@
     });
     let mark = '';
     if (kaavio) {   // the plus sign beside the lead of the plus probe
-      const g = probeGeo(key, el, 'pa'), d = 15 * k + 8, qx = mx - g.u[0] * d + g.u[1] * 7, qy = my - g.u[1] * d - g.u[0] * 7;
+      const [qx, qy] = plusSign(key, el, k);
       mark = `<path d="M${f1(qx - 3.5)} ${f1(qy)}h7M${f1(qx)} ${f1(qy - 3.5)}v7" stroke="${INK}" stroke-width="1.5" fill="none"/>`;
     }
     return { leads: leadsSvg, body: `<g transform="translate(${mx} ${my}) scale(${k}) translate(-50 0)">${body(el, { ...r, swap }, kaavio, 0)}</g>${mark}` };
@@ -393,6 +394,12 @@
         const [hl, hw] = HALF[kaavio ? 1 : 0].voltmeter, bw = hl * s * GROW, bh = hw * s * GROW;
         boxes.push({ key, x0: mx - bw, y0: my - bh, x1: mx + bw, y1: my + bh });
         for (const w of ['pa', 'pb']) { const q = probeGeo(key, el, w); boxes.push({ key: `${key}|${w}`, x0: Math.min(q.tip[0], q.h1[0]) - 4, y0: Math.min(q.tip[1], q.h1[1]) - 4, x1: Math.max(q.tip[0], q.h1[0]) + 4, y1: Math.max(q.tip[1], q.h1[1]) + 4 }); }
+        if (kaavio) { const [qx, qy] = plusSign(key, el, s * GROW); boxes.push({ key: `${key}|plus`, x0: qx - 6, y0: qy - 6, x1: qx + 6, y1: qy + 6 }); }
+        // the leads count too, so that a part's label does not lie on one
+        for (const w of ['pa', 'pb']) {
+          const q = probeGeo(key, el, w), from = kaavio ? [mx, my] : q.h1;
+          for (let t = 0.2; t < 1; t += 0.2) { const x = from[0] + (kaavio ? q.tip[0] - from[0] : mx - from[0]) * t, y = from[1] + (kaavio ? q.tip[1] - from[1] : my - from[1]) * t; boxes.push({ key: `${key}|lead`, x0: x - 3, y0: y - 3, x1: x + 3, y1: y + 3 }); }
+        }
         meterLabels(key, el, r, mx, my, bw, bh, true);
         continue;
       }
@@ -448,8 +455,8 @@
       const g = probeGeo(sel.key, els.get(sel.key), sel.part);
       top += `<circle cx="${f1(g.mid[0])}" cy="${f1(g.mid[1])}" r="15" fill="none" stroke="${ACCENT}" stroke-width="2" stroke-dasharray="5 4"/>`;
     } else if (chosen) {
-      const m = 9;
-      top += `<rect x="${chosen.x0 - m}" y="${chosen.y0 - m}" width="${chosen.x1 - chosen.x0 + 2 * m}" height="${chosen.y1 - chosen.y0 + 2 * m}" rx="10" fill="none" stroke="${ACCENT}" stroke-width="2" stroke-dasharray="5 4"/>`;
+      const m = 9, plus = boxes.find((b) => b.key === `${sel.key}|plus`), box = plus ? { x0: Math.min(chosen.x0, plus.x0), y0: Math.min(chosen.y0, plus.y0), x1: Math.max(chosen.x1, plus.x1), y1: Math.max(chosen.y1, plus.y1) } : chosen;
+      top += `<rect x="${box.x0 - m}" y="${box.y0 - m}" width="${box.x1 - box.x0 + 2 * m}" height="${box.y1 - box.y0 + 2 * m}" rx="10" fill="none" stroke="${ACCENT}" stroke-width="2" stroke-dasharray="5 4"/>`;
     } else if (sel && sel.kind === 'run') {
       const dd = sel.keys.filter((k) => els.has(k)).map((k) => { const [p, q] = ends(k); return `M${px(p[0])} ${py(p[1])}L${px(q[0])} ${py(q[1])}`; }).join('');
       top += `<path d="${dd}" stroke="${ACCENT}" stroke-width="${ww + 9}" stroke-linecap="round" fill="none" opacity="0.28"/>`;
@@ -509,7 +516,7 @@
       const a = Math.abs(f.I);
       if (!show || a < 1e-4) { f.node.style.display = 'none'; continue; }
       f.node.style.display = '';
-      const v = Math.min(300, Math.max(3, 60 * a)) * k, ph = ((phase.get(f.key) || 0) + v * dt) % gap;
+      const v = Math.min(Math.min(300, Math.max(3, 60 * a)) * k, 15 * gap), ph = ((phase.get(f.key) || 0) + v * dt) % gap;
       phase.set(f.key, ph);
       f.node.setAttribute('stroke-dashoffset', (f.I > 0 ? -ph : ph).toFixed(2));
       moving = true;
@@ -651,13 +658,13 @@
     btnWipe.hidden = labFit.hidden = !table.rows.length;
     measBody.textContent = '';
     fit = null;
-    if (!table.rows.length) { measBody.append(h('p', { class: 'vl-hint' }, __('meas_hint'))); return; }
+    if (!table.rows.length) { measBody.append(h('p', { class: 'vl-hint' }, `${metersNow().length ? '' : `${__('meas_connect')} `}${__('meas_hint')}`)); return; }
     const head = `<tr><td></td>${table.cols.map((c) => `<th scope="col">${tex(headTex(c))}</th>`).join('')}<td></td></tr>`;
     const rows = table.rows.map((r, i) => `<tr><th scope="row">${tex(String(i + 1))}</th>${table.cols.map((c) => `<td>${c.id in r && r[c.id] !== null ? tex(sig(r[c.id])) : rich(__('none'))}</td>`).join('')}`
       + `<td><button type="button" class="vl-x" data-row="${i}" aria-label="${esc(__('drop_row', { n: i + 1 }))}">×</button></td></tr>`).join('');
     const tw = h('div', { class: 'vl-tablewrap', html: `<table class="vl-table"><thead>${head}</thead><tbody>${rows}</tbody></table>` });
     measBody.append(tw);
-    if (table.cols.length < 2) return;
+    if (table.cols.length < 2) { measBody.append(h('p', { class: 'vl-hint' }, __('meas_two'))); return; }
     const [xc, yc] = axes(), side = h('div', { class: 'vl-graphside' });
     if (table.cols.length > 2) {
       const opts = table.cols.map((c) => ({ id: c.id, tex: quantityTex(c.type, c.n) }));
@@ -667,11 +674,13 @@
     const gr = graph(xc, yc);
     if (gr) side.insertAdjacentHTML('beforeend', gr);
     if (fit) side.append(h('p', { class: 'vl-fit', html: tex(fitTex(xc, yc)) }));
+    else if (chkFit.checked && table.rows.length > 1) side.append(h('p', { class: 'vl-hint' }, __('meas_same')));
     measBody.append(side);
   }
   btnRecord.addEventListener('click', record);
   chkFit.addEventListener('change', () => update(true));
-  btnWipe.addEventListener('click', () => { table.cols.length = 0; table.rows.length = 0; table.x = table.y = null; update(true); });
+  const emptyTable = () => { table.cols = []; table.rows = []; table.x = table.y = null; };
+  btnWipe.addEventListener('click', () => { pushHistory(true); emptyTable(); update(true); });
   measBody.addEventListener('click', (e) => {
     const b = e.target.closest('.vl-x');
     if (!b) return;
@@ -713,7 +722,7 @@
 
   // an unknown part: its values are drawn by lot and hidden, to be found by measuring
   function hide(el) {
-    if (el.type === 'battery') { el.E = Math.round((3 + 9 * Math.random()) * 10) / 10; el.Rs = Math.round((0.3 + 2.7 * Math.random()) * 20) / 20; }
+    if (el.type === 'battery') { el.E = Math.round((3 + 9 * Math.random()) * 10) / 10; el.Rs = Math.round((0.3 + 2.7 * Math.random()) * 10) / 10; }
     else { const pool = R_STEPS.filter((r) => r >= 5 && r <= 500); el.R = pool[Math.floor(Math.random() * pool.length)]; }
     el.hidden = true;
   }
@@ -729,7 +738,7 @@
     if (el) {
       if (el.hidden) button('reveal', () => { pushHistory(); el.hidden = false; buildPanel(); update(false); });
       else if (el.type === 'battery') {
-        panel.append(slider('E', 0.5, 24, 0.5, el.E, (v) => `${num(v, 1)}\\,\\text{V}`, (v) => { el.E = v; }));
+        panel.append(slider('E', 0.5, 24, 0.1, el.E, (v) => `${num(v, 1)}\\,\\text{V}`, (v) => { el.E = v; }));
         panel.append(slider('Rs', 0, 10, 0.1, el.Rs, (v) => `${num(v, 1)}\\,\\Omega`, (v) => { el.Rs = v; }));
       } else if (el.type === 'resistor') {
         panel.append(slider('R', 0, R_STEPS.length - 1, 1, Math.max(0, R_STEPS.indexOf(el.R)), (i) => `${R_STEPS[i]}\\,\\Omega`, (i) => { el.R = R_STEPS[i]; }));
@@ -978,6 +987,7 @@
       if (el.type === 'wire') select({ kind: 'run', keys: runOf(d.key) });
       else { if (el.type === 'switch') { pushHistory(); el.closed = !el.closed; } select({ kind: 'el', key: d.key }); }
       update(true);
+      if (el.type !== 'wire' && window.matchMedia('(max-width:67.99rem)').matches) panel.scrollIntoView({ block: 'nearest' });   // the panel is under the board there
     } else if (d.mode === 'move') {
       const target = ghost && ghost.key; ghost = null;
       if (target && up) { pushHistory(); const el = els.get(d.key); els.delete(d.key); els.set(target, el); select({ kind: 'el', key: target }); }
@@ -1103,7 +1113,7 @@
   selSpeed.addEventListener('change', run);
   btnUndo.addEventListener('click', undo);
   btnClear.addEventListener('click', () => { if (!els.size) return; pushHistory(); els.clear(); bridges.clear(); select(null); update(true); });
-  selPreset.addEventListener('change', () => { const k = selPreset.value; if (k) { pushHistory(); preset(k); select(null); update(true); } });
+  selPreset.addEventListener('change', () => { const k = selPreset.value; if (k) { pushHistory(table.rows.length > 0); emptyTable(); preset(k); select(null); update(true); } });   // (rows of another circuit would join the fitted line; Kumoa brings them back)
 
   selPreset.addEventListener('blur', () => { selPreset.value = ''; });
 
