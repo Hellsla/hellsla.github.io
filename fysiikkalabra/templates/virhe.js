@@ -146,7 +146,7 @@
   // number itself (a mass number, an atomic number, a number of neutrons, the order of a maximum): only the answer is accepted,
   // no 2 % band, no half unit, no "Lähellä"; a wrong value gets the task's own feedback (data-mistakes) or the general rules.
   const judgeNumber = (v, ans, t, unit, st, exact) => {
-    if (exact) return Math.abs(v - ans) <= 1e-9 * Math.max(1, Math.abs(ans)) ? { value: v, state: 'ok', mistake: null } : { value: v, state: 'no', mistake: window.flMistake(v, ans, 0, unit, 0) };
+    if (exact) return Math.abs(v - ans) <= 1e-9 * (ans === 0 ? 1 : Math.abs(ans)) ? { value: v, state: 'ok', mistake: null } : { value: v, state: 'no', mistake: window.flMistake(v, ans, 0, unit, 0) };
     const a = Math.abs(ans), round = st / 2;
     const accept = ans === 0 ? Math.max(t, round) : Math.max(0.02 * a, t * a, round);
     const near = ans === 0 ? 2.5 * accept : Math.max(0.05 * a, 1.25 * accept);
