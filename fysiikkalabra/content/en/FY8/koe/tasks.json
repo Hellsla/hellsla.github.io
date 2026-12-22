@@ -306,7 +306,7 @@
      "text": "The line of the graph does not pass through the origin, although the model $eU_\\text{k} = hf$ predicts a line through the origin. Name one source of error and explain how it affects the result.",
      "criteria": [
       {
-       "text": "I named a source of error and justified whether it moves the points above or below the model $\\tfrac{hf}{e}$.",
+       "text": "I named a source of error and wrote whether it moves the points above or below the model $\\tfrac{hf}{e}$.",
        "tag": "experiment",
        "points": 1,
        "detail": "For example, the spectrum of an LED is wide and the band gap is smaller than the photon energy at the peak."

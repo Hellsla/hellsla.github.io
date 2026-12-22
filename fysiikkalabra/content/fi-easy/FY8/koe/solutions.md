@@ -193,7 +193,7 @@ Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa kaistav
 
 ### Hyväksytään myös
 - Kohdassa c muu perusteltu tapa muodostaa ääriviivat (esimerkiksi piirtäen) ansaitsee samat pisteet, kun viivat kulkevat kaikkien virhepalkkien sisällä. Täyttää rastin *Piirsin jyrkimmän ja loivimman suoran virhepalkkien …*.
-- Kohdassa d muu perusteltu virhelähde, esimerkiksi mittarin nollavirhe tai suojavastuksen jännitehäviö. Sen vaikutuksen suunta on perusteltava oikein. Täyttää rastit *Nimesin virhelähteen. Perustelin, siirtääkö se pisteitä …* ja *Kirjoitin, miten virhe vaikuttaa kulmakertoimeen ja …*.
+- Kohdassa d muu perusteltu virhelähde, esimerkiksi mittarin nollavirhe tai suojavastuksen jännitehäviö. Sen vaikutuksen suunta on perusteltava oikein. Täyttää rastit *Nimesin virhelähteen. Kirjoitin, siirtääkö se pisteitä …* ja *Kirjoitin, miten virhe vaikuttaa kulmakertoimeen ja …*.
 - Kohdassa b pienimmän neliösumman suoran kulmakerroin. Tulos on $6{,}5\text{–}7{,}1 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Luin kulmakertoimen tai muun suureen kuvaajasta …*.
 - Kohdassa c epävarmuuden arviointi muulla perustellulla tavalla, kun tulos on $0{,}5\text{–}1{,}0 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Laskin epävarmuudeksi ääriarvojen eron puolikkaan*.
 
