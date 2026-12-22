@@ -22,7 +22,11 @@
       "text": "The power supply of a speaker amplifier has a capacitor with a capacitance of $2200\\,\\mu\\text{F}$ and a voltage of $16\\,\\text{V}$. How much energy is stored in the capacitor? Give the answer in joules.",
       "answer": 0.2816,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.5632, "feedback": "The capacitor voltage rises from zero to its final value while charging. What shape is the area under a graph of voltage against charge?"},
+        {"value": 0.0176, "feedback": "The voltage is squared in the energy formula. Did you include the square?"}
+      ]
     },
     {
       "id": "fy6-13-L1-04",
@@ -40,7 +44,10 @@
       "figure": "fy6-13/ex-qu",
       "answer": 360,
       "unit": "µJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 720, "feedback": "The capacitor voltage rises from zero to its final value while charging. Look at the shape of the area under the graph."}
+      ]
     },
     {
       "id": "fy6-13-L1-06",
@@ -112,7 +119,11 @@
       ],
       "answer": 144,
       "unit": "mJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 72, "feedback": "The energy depends on the square of the voltage. Can the change be worked out from the difference of the voltages?"},
+        {"value": 162, "feedback": "This is the final value. The question asks for the change."}
+      ]
     },
     {
       "id": "fy6-13-L1-09",
@@ -222,7 +233,11 @@
       "text": "Energy of $200\\,\\text{J}$ is stored in the capacitor of a defibrillator before the shock, when its voltage is $2.0\\,\\text{kV}$. What is the capacitance of the capacitor? Give the answer in microfarads.",
       "answer": 100,
       "unit": "µF",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 50, "feedback": "The capacitor voltage rises from zero to its final value while charging. What shape is the area under a graph of voltage against charge?"},
+        {"value": 200000, "feedback": "The voltage is squared in the energy formula. Did you include the square?"}
+      ]
     },
     {
       "id": "fy6-13-L2-04",
@@ -230,7 +245,11 @@
       "text": "The capacitance of a supercapacitor is $10\\,\\text{F}$, and it has been charged to its maximum allowed voltage of $2.7\\,\\text{V}$. It powers an LED lamp whose power is $0.50\\,\\text{W}$. Assume that the power stays constant and that all the energy of the capacitor can be used. How long does the lamp stay lit? Give the answer in seconds.",
       "answer": 72.9,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 145.8, "feedback": "The capacitor voltage rises from zero to its final value while charging. What shape is the area under a graph of voltage against charge?"},
+        {"value": 27, "feedback": "The voltage is squared in the energy formula. Did you include the square?"}
+      ]
     },
     {
       "id": "fy6-13-L2-05",
@@ -358,7 +377,10 @@
       ],
       "answer": 63.4,
       "unit": "mJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 127, "feedback": "You got the same result as the student. Find the step in their reasoning that does not hold and redo it."}
+      ]
     },
     {
       "id": "fy6-13-L2-08",
@@ -367,7 +389,11 @@
       "figure": "fy6-13/ex-qu2",
       "answer": 367.5,
       "unit": "µJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 735, "feedback": "The capacitor voltage rises from zero to its final value while charging. Look at the shape of the area under the graph."},
+        {"value": 420, "feedback": "Read the charge where the voltage has the value asked about, not at the end of the line."}
+      ]
     },
     {
       "id": "fy6-13-L2-09",
@@ -380,7 +406,10 @@
       ],
       "answer": 72,
       "unit": "mJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 144, "feedback": "The capacitor voltage rises from zero to its final value while charging. What shape is the area under a graph of voltage against charge?"}
+      ]
     }
   ],
   "level3": [
@@ -390,7 +419,11 @@
       "text": "A parallel-plate capacitor with air between the plates and a capacitance of $120\\,\\text{pF}$ is charged to a voltage of $500\\,\\text{V}$, and the source is disconnected. Then the plates are pulled twice as far apart. By how much does the energy of the capacitor increase? Give the answer in microjoules.",
       "answer": 15,
       "unit": "µJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 30, "feedback": "This is the final value. The question asks for the change."},
+        {"value": -7.5, "feedback": "The source has been disconnected. What stays constant then, the voltage or the charge?"}
+      ]
     },
     {
       "id": "fy6-13-L3-02",
@@ -398,7 +431,10 @@
       "text": "A capacitor with air between the plates and a capacitance of $220\\,\\text{pF}$ is connected to a voltage source of $1.5\\,\\text{kV}$. The space between the plates is filled with a glass plate whose relative permittivity is $5.6$, and the source stays connected all the time. How much additional charge moves from the source to the capacitor? Give the answer in microcoulombs.",
       "answer": 1.518,
       "unit": "µC",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.848, "feedback": "This is the capacitor's total charge at the end. How much was there already before the glass?"}
+      ]
     },
     {
       "id": "fy6-13-L3-03",
@@ -420,6 +456,9 @@
       "answer": 48.6,
       "unit": "kW",
       "tolerance": 0.05,
+      "mistakes": [
+        {"value": 97.2, "feedback": "The capacitor voltage rises from zero to its final value while charging. What shape is the area under a graph of voltage against charge?"}
+      ],
       "data": {
         "caption": "Voltage of a capacitor in constant-current charging",
         "columns": [

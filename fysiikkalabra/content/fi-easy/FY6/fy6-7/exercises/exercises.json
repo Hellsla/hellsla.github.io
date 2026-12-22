@@ -90,7 +90,10 @@
       ],
       "answer": 25.0,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 40, "feedback": "Tarkista yksiköt. Saadaanko aika, kun energia kerrotaan teholla?"}
+      ]
     },
     {
       "id": "fy6-7-L1-09",
@@ -147,7 +150,10 @@
       "figure": "fy6-7/washer",
       "answer": 0.8,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.35, "feedback": "Käytit akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää?"}
+      ]
     },
     {
       "id": "fy6-7-L2-02",
@@ -171,7 +177,10 @@
       "text": "Työpöydän $60\\,\\text{W}$:n hehkulamppu vaihdetaan yhtä kirkkaaseen LED-lamppuun. LED-lampun teho on $8{,}0\\,\\text{W}$. Lamppu palaa $4{,}0\\,\\text{h}$ vuorokaudessa. Kuinka paljon sähköenergiaa vaihto säästää vuodessa ($365$ vuorokautta)? Vastaa kilowattitunteina.",
       "answer": 75.92,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 87.6, "feedback": "Säästö on kahden lampun ero. Laskit vain yhden lampun."}
+      ]
     },
     {
       "id": "fy6-7-L2-05",
@@ -323,7 +332,11 @@
       "figure": "fy6-7/dryer",
       "answer": 0.45,
       "unit": "€",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 2.5, "feedback": "Tämä on energia. Kysytään hintaa."},
+        {"value": 0.612, "feedback": "Käytit akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää?"}
+      ]
     },
     {
       "id": "fy6-7-L2-09",
@@ -424,7 +437,11 @@
       "text": "Kuukauden sähkölaskun summa on $64{,}20\\,\\text{€}$. Summaan sisältyvät energian ja siirron perusmaksut, yhteensä $8{,}50\\,\\text{€}$. Energia ja siirto maksavat yhteensä $15{,}0\\,\\text{snt/kWh}$. Kuinka paljon sähköenergiaa kotona käytettiin kuukauden aikana?",
       "answer": 371.333333,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 428, "feedback": "Koko lasku ei ole energian hintaa. Mikä osa ei riipu kulutuksesta?"},
+        {"value": 484.7, "feedback": "Koko lasku ei ole energian hintaa. Mikä osa ei riipu kulutuksesta?"}
+      ]
     },
     {
       "id": "fy6-7-L3-03",
@@ -432,7 +449,10 @@
       "text": "Lämminvesivaraajan lämmitysvastuksen resistanssi on $26{,}5\\,\\Omega$. Vastus on kytketty $230\\,\\text{V}$:n jännitteeseen. Varaaja lämmittää vettä yöllä $2{,}50\\,\\text{h}$. Oleta, että vastuksen resistanssi pysyy vakiona. Kuinka paljon sähköenergiaa varaaja käyttää yön aikana? Vastaa kilowattitunteina.",
       "answer": 4.990566,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.996, "feedback": "Tämä on teho. Kysytään energiaa koko yöltä."}
+      ]
     },
     {
       "id": "fy6-7-L3-04",

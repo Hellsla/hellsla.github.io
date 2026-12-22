@@ -39,7 +39,10 @@
       "text": "The total resistance of the two conductors of an extension cord is $0.20\\,\\Omega$, and a current of $16\\,\\text{A}$ flows in the cord. How large a thermal power is produced in the extension cord?",
       "answer": 51.2,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.2, "feedback": "The current is squared in the power formula. Check that you included the square. What unit would your result have without it?"}
+      ]
     },
     {
       "id": "fy6-15-L1-06",
@@ -146,7 +149,10 @@
       "text": "A kitchen socket circuit is protected by a $16\\,\\text{A}$ fuse, and the mains voltage is $230\\,\\text{V}$. A kettle ($2000\\,\\text{W}$) and a microwave oven with an input power of $1200\\,\\text{W}$ are on in the circuit. How much more power can still be connected to the circuit before the rated current of the fuse is exceeded?",
       "answer": 480.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3680, "feedback": "This is the maximum power of the whole circuit. What is already switched on?"}
+      ]
     },
     {
       "id": "fy6-15-L2-02",
@@ -154,7 +160,11 @@
       "text": "An electric heater ($2000\\,\\text{W}$, $230\\,\\text{V}$) is connected to a long extension cord whose conductors have a total resistance of $0.30\\,\\Omega$. Assume that the current of the heater is the same as when it is connected directly to the socket. How large a thermal power is produced in the extension cord?",
       "answer": 22.68431,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 176300, "feedback": "The mains voltage is not across the cord. What current flows through the cord?"},
+        {"value": 2.609, "feedback": "The current is squared in the power formula. Check that you included the square. What unit would your result have without it?"}
+      ]
     },
     {
       "id": "fy6-15-L2-03",
@@ -291,7 +301,10 @@
       "text": "A circuit cable is dimensioned for a $10\\,\\text{A}$ fuse, and the total resistance of its conductors is $0.50\\,\\Omega$. A resident replaces a blown fuse without permission with a $25\\,\\text{A}$ fuse and connects devices that draw a total current of $22\\,\\text{A}$. How many times as large is the thermal power produced in the conductors compared with the power produced in them at a current of $10\\,\\text{A}$?",
       "answer": 4.84,
       "unit": "times",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.2, "feedback": "The heating power depends on the square of the current. Does it grow in the same ratio as the current?"}
+      ]
     },
     {
       "id": "fy6-15-L3-02",
@@ -299,7 +312,10 @@
       "text": "A person touches the frame of a faulty device whose voltage relative to the ground is $230\\,\\text{V}$. The resistance of the body from hand to feet is $1.5\\,\\text{k}\\Omega$, but they wear undamaged, dry rubber-soled shoes, and the resistance of the shoes and the dry floor together is $100\\,\\text{k}\\Omega$. They do not touch anything else earthed at the same time.\n\nHow large a current flows through the body? Answer in milliamperes.",
       "answer": 2.26601,
       "unit": "mA",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 153.3, "feedback": "The current passes through more than the body. What is in series with it on the current path?"}
+      ]
     },
     {
       "id": "fy6-15-L3-03",
@@ -360,6 +376,9 @@
       "answer": 6.167,
       "unit": "kΩ",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.667, "feedback": "This is the resistance of the whole current path. Which part of it belongs to the other components?"}
+      ],
       "data": {
         "caption": "Insulation resistance $R_\\text{e}$ of the heating element",
         "columns": [

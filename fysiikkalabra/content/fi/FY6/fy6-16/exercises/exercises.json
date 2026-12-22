@@ -6,7 +6,10 @@
       "text": "Sähköauton akun energia on täyteen ladattuna $64\\,\\text{kWh}$. Kuinka paljon energiaa akkuun pitää varastoida, kun se ladataan varaustasosta $15\\,\\%$ tasoon $80\\,\\%$? Vastaa kilowattitunteina.",
       "answer": 41.6,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 51.2, "feedback": "Akussa on jo energiaa latauksen alussa. Kuinka suuri osa pitää lisätä?"}
+      ]
     },
     {
       "id": "fy6-16-L1-02",
@@ -22,7 +25,10 @@
       "text": "Kolmivaiheisen latausaseman teho on $11\\,\\text{kW}$, ja se ottaa jokaisesta kolmesta vaihejohtimesta yhtä suuren virran. Vaihejännite on $230\\,\\text{V}$. Kuinka suuri virta kulkee yhdessä vaihejohtimessa?",
       "answer": 15.942029,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 47.83, "feedback": "Latausasemassa on kolme vaihetta. Miten teho jakautuu niille?"}
+      ]
     },
     {
       "id": "fy6-16-L1-04",
@@ -38,7 +44,10 @@
       "text": "Latausaseman mittarin mukaan lataus otti verkosta $50\\,\\text{kWh}$, ja auton mukaan akkuun varastoitui $44\\,\\text{kWh}$. Mikä oli latauksen hyötysuhde? Vastaa prosentteina.",
       "answer": 88.0,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 113.6, "feedback": "Hyötysuhde ei voi olla yli $100\\,\\%$. Kumpi energia on saatu hyöty ja kumpi otettu energia?"}
+      ]
     },
     {
       "id": "fy6-16-L1-06",
@@ -86,7 +95,10 @@
       "text": "Latauskaapelin johtimien yhteenlaskettu resistanssi on $0{,}25\\,\\Omega$ ja latausvirta $16\\,\\text{A}$. Kuinka suuri teho muuttuu kaapelissa sisäenergiaksi eli lämmittää kaapelia? Vastaa watteina.",
       "answer": 64.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Tehon kaavassa virta on toisessa potenssissa. Tarkista, että huomioit neliön. Mikä yksikkö tuloksellesi tulisi ilman neliötä?"}
+      ]
     }
   ],
   "level2": [
@@ -97,7 +109,10 @@
       "figure": "fy6-16/lataus-ex",
       "answer": 27.5,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 33, "feedback": "Käytit yhtä tehoa koko latauksen ajan. Lue kuvaajasta, muuttuuko teho latauksen aikana."}
+      ]
     },
     {
       "id": "fy6-16-L2-02",
@@ -106,15 +121,23 @@
       "text": "Yksivaiheinen latausasema ottaa virran $16\\,\\text{A}$ jännitteellä $230\\,\\text{V}$. Auton akun energia on $60\\,\\text{kWh}$, ja se ladataan varaustasosta $20\\,\\%$ tasoon $80\\,\\%$. Latauksen hyötysuhde on $90\\,\\%$, ja teho pysyy koko ajan vakiona. Kuinka kauan lataus kestää? Vastaa tunteina.",
       "answer": 10.869565,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.783, "feedback": "Hyötysuhde ei ole mukana. Ottaako asema verkosta enemmän vai vähemmän energiaa kuin akkuun varastoituu?"},
+        {"value": 8.804, "feedback": "Hyötysuhde on käytetty väärin päin. Verkosta otettu energia on suurempi kuin akkuun varastoitu."},
+        {"value": 18.12, "feedback": "Tarkista, kuinka suuri osa akun kapasiteetista pitää ladata. Mistä varaustasosta aloitetaan ja mihin lopetetaan?"}
+      ]
     },
     {
       "id": "fy6-16-L2-03",
       "level": 2,
       "text": "Omakotitalon pääsulakkeet ovat $3 \\cdot 25\\,\\text{A}$. Saunassa on päällä $9{,}0\\,\\text{kW}$:n kiuas, joka ottaa jokaisesta kolmesta vaihejohtimesta yhtä suuren virran. Vaihejännite on $230\\,\\text{V}$, eikä muita laitteita oleteta olevan päällä. Kuinka suuren virran kolmivaiheinen latausasema saa ottaa jokaisesta vaiheesta, jotta pääsulakkeiden virta ei ylity?",
-      "answer": 11.5,
+      "answer": 11.48,
       "unit": "A",
-      "tolerance": 0.05
+      "tolerance": 0.042,
+      "mistakes": [
+        {"value": 13.04, "feedback": "Tämä on kiukaan virta yhdessä vaiheessa. Kuinka paljon pääsulakkeelle jää?"}
+      ]
     },
     {
       "id": "fy6-16-L2-04",
@@ -122,7 +145,10 @@
       "text": "Yksivaiheinen latausasema on kytketty sähkökeskukseen $30\\,\\text{m}$ pitkällä kaapelilla, jonka kuparijohtimien poikkipinta-ala on $2{,}5\\,\\text{mm}^2$. Latausvirta $16\\,\\text{A}$ kulkee asemalle vaihejohdinta ja palaa nollajohdinta pitkin. Kuparin resistiivisyys on $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$. Kuinka suuri jännite kaapelissa häviää?",
       "answer": 6.528,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.264, "feedback": "Virta menee asemalle ja palaa. Kuinka pitkä on koko virtatie kaapelissa?"}
+      ]
     },
     {
       "id": "fy6-16-L2-05",
@@ -175,7 +201,11 @@
       ],
       "answer": 5.287897,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8.108, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."},
+        {"value": 4.865, "feedback": "Hyötysuhde ei ole mukana. Ottaako asema verkosta enemmän vai vähemmän energiaa kuin akkuun varastoituu?"}
+      ]
     },
     {
       "id": "fy6-16-L2-07",
@@ -264,7 +294,10 @@
       "figure": "fy6-16/talo-ex",
       "answer": 2.72,
       "unit": "€",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17, "feedback": "Tämä on energia kilowattitunteina. Kysyttiin hintaa."}
+      ]
     }
   ],
   "level3": [
@@ -274,7 +307,10 @@
       "text": "Perhe lataa autonsa akkuun vuodessa yhteensä $3000\\,\\text{kWh}$. Latauskaapelilla tavallisesta pistorasiasta latauksen hyötysuhde on $82\\,\\%$, latausasemalla $92\\,\\%$. Sähkö maksaa siirtoineen $15\\,\\text{snt/kWh}$. Kuinka paljon perhe säästää vuodessa, jos se lataa aina latausasemalla? Vastaa euroina.",
       "answer": 59.650053,
       "unit": "€",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 45, "feedback": "Hyötysuhteiden erotus ei anna säästöä suoraan. Laske kummallekin erikseen verkosta otettu energia."}
+      ]
     },
     {
       "id": "fy6-16-L3-02",
@@ -282,7 +318,11 @@
       "text": "Tarkastellaan sähköauton lataamiseen tarkoitettua, asianmukaisesti mitoitettua kaapelia. Latausvirta kasvatetaan $10\\,\\text{A}$:sta $16\\,\\text{A}$:iin samassa kaapelissa. Oletetaan, että kaapelin resistanssi pysyy samana. Kuinka monta prosenttia kaapeliin tuleva lämpenemisteho kasvaa?",
       "answer": 156.0,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "Lämpenemisteho riippuu virran neliöstä. Kasvaako se samassa suhteessa kuin virta?"},
+        {"value": 256, "feedback": "Tämä kertoo, kuinka suuri uusi teho on vanhaan verrattuna. Kysyttiin kasvua."}
+      ]
     },
     {
       "id": "fy6-16-L3-03",
@@ -290,7 +330,11 @@
       "text": "Auton akkuun pitää yön aikana varastoida $40\\,\\text{kWh}$. Lataus alkaa kello $22.00$, ja auton pitää olla valmis kello $7.00$. Latauksen hyötysuhde on $90\\,\\%$.\n\nKolmivaiheinen latausasema ottaa jokaisesta vaihejohtimesta yhtä suuren virran, ja vaihejännite on $230\\,\\text{V}$.\n\nKuinka suuri latausvirta yhdessä vaihejohtimessa vähintään tarvitaan, kun virta pidetään koko yön vakiona?",
       "answer": 7.156915,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 21.47, "feedback": "Latausasemassa on kolme vaihetta. Miten teho jakautuu niille?"},
+        {"value": 6.441, "feedback": "Hyötysuhde ei ole mukana. Ottaako asema verkosta enemmän vai vähemmän energiaa kuin akkuun varastoituu?"}
+      ]
     },
     {
       "id": "fy6-16-L3-04",
@@ -361,7 +405,10 @@
       ],
       "answer": 7.608696,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17.39, "feedback": "Tämä on talon muiden laitteiden virta. Kuinka paljon pääsulakkeelle jää?"}
+      ]
     }
   ]
 }
