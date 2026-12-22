@@ -13,7 +13,7 @@ Pelkkä ehdotus opettajalle. Mitään sisältöä, sivua tai jaettua tiedostoa e
   Monivalintatehtäviin (fy1-k1, fy2-k1) ei tule muutoksia.
 - **Jaetut avaimet** (12 käytössä FY1:ssä ja FY2:ssa) tekee 50.2 suunnitelman kohdan 3.1 sanamuodolla; taulukko alla. Sitä haaraa ei
   ollut vielä julkaistu, kun tämä kirjoitettiin. Kohdista, joiden avain ja `detail` säilyvät sellaisinaan, näkyy vain yksi rivi.
-  **Poikkeus:** `error_sources` on muutettu (satunnaisella virheellä ei ole suuntaa); se poikkeaa kohdasta 3.1 ja odottaa opettajaa.
+  **Poikkeukset:** `error_sources` (satunnaisella virheellä ei ole suuntaa), `graph_read` (pisteet saa myös kirjoittaa) ja `assumptions` (myös miksi) poikkeavat kohdasta 3.1 ja odottavat opettajaa.
 - **`detail`** säilyy, ellei siinä ole arviointiverbiä tai ellei jako siirrä sen sisältöä toiselle rastille.
 - **Ei tässä:** käyttöliittymätekstit (suunnitelman kohta 3.2) ja `### Hyväksytään myös` -rivien nimeäminen rasteihin (B 253 (11);
   tehdään kurssi-PR:ssä).
@@ -28,7 +28,7 @@ rastia ei hyväksytä, jako ei onnistu ilman pisteytyksen muutosta.
 |---|---|---|
 | fy1-k7 b, `graph_points` 2 p | Viiden pisteen merkintä on yksi teko. | Hyväksy toiseksi rastiksi origon näkyminen: sama osa kysyy, kulkeeko suora origon kautta. |
 | fy1-k4 b, `uncertainty` 2 p | Nykyinen `detail` kuvaa vain vaihteluvälin puolikkaan. | Hyväksy toiseksi rastiksi "jätin tuloksen $16{,}8\,\text{s}$ pois": se soveltaa a-kohdan päätelmää. |
-| fy1-k2 b, `graph_read` 2 p | Toinen rasti (pisteiden koordinaatit näkyviin) on lähellä avaimen tekstiä ja `calculation`-kohtaa. | Hyväksy: rasti koskee lukemista, `calculation` tulosta. |
+| fy1-k2 b, `graph_read` 2 p | Toinen rasti (pisteiden koordinaatit näkyviin) on osin sama kuin avaimen uusi teksti ("kirjoitin tai merkitsin pisteet") ja lähellä `calculation`-kohtaa. | Hyväksy: toinen rasti vaatii koordinaatit yksiköineen; pelkkä merkintä kuvaajaan riittää vain ensimmäiseen. |
 | fy1-k2 a, `graph_fit` 2 p; fy1-k7 b, `graph_fit` 2 p | Toinen rasti tarkentaa samaa suoraa (kulkee pisteiden keskeltä). | Hyväksy: ehto on jo nykyisessä `detail`-tekstissä. |
 | fy1-k3 b, `equation` 2 p | Symbolinen ratkaiseminen alkaa paikkojen merkitsemisestä yhtä suuriksi, jonka b2 pisteyttää. | Hyväksy: b1:n toinen rasti koskee ratkaisemista ennen sijoitusta. |
 | fy2-k3 d1, `concept` 2 p | Toiseen rastiin siirtyi d2:n nykyisestä tekstistä ehto "lisää hiilidioksidia pysyvästi". | Hyväksy: summa säilyy, ja ehto kuuluu öljyn hiilen alkuperään. |
@@ -46,7 +46,7 @@ rastia ei hyväksytä, jako ei onnistu ilman pisteytyksen muutosta.
    muunsin, nimesin, näytin, otin, piirsin, pyöristin, rajasin, ratkaisin, sijoitin, sovitin, tarkistin, valitsin, vertasin. Suositus: 50.2:n
    rastitarkistuksen listaan otetaan ainakin nämä.
 
-## Jaetut avaimet (nykyinen → ehdotus, suunnitelman kohta 3.1; `error_sources` poikkeaa siitä ja odottaa opettajaa)
+## Jaetut avaimet (nykyinen → ehdotus, suunnitelman kohta 3.1; `error_sources`, `graph_read` ja `assumptions` poikkeavat siitä ja odottavat opettajaa)
 
 | avain (kohtia FY1+FY2) | kieli | nykyinen | ehdotus |
 |---|---|---|---|
@@ -59,9 +59,9 @@ rastia ei hyväksytä, jako ei onnistu ilman pisteytyksen muutosta.
 | `graph_fit` (5) | fi | Malli on sovitettu niihin pisteisiin, joihin se sopii, eikä pisteitä ole yhdistetty murtoviivaksi. | Piirsin pisteisiin sopivan suoran tai käyrän enkä yhdistänyt pisteitä murtoviivaksi. |
 | `graph_fit` (5) | en | The model is fitted to the points it suits, and the points have not been joined into a broken line. | I drew a straight line or curve that fits the points and did not join the points into a broken line. |
 | `graph_fit` (5) | fi-easy | Malli on sovitettu niihin pisteisiin, joihin se sopii. Pisteitä ei ole yhdistetty murtoviivaksi. | Piirsin pisteisiin sopivan suoran tai käyrän. En yhdistänyt pisteitä murtoviivaksi. |
-| `graph_read` (4) | fi | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi, kahdesta kaukana toisistaan olevasta suoran pisteestä. | Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja merkitsin pisteet kuvaajaan. |
-| `graph_read` (4) | en | The slope or other quantity is read visibly from the graph, using two points on the line that are far apart. | I read the slope or other quantity from the graph using two points on the line far apart, and marked those points on the graph. |
-| `graph_read` (4) | fi-easy | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi. Luku on tehty kahdesta pisteestä, jotka ovat suoralla kaukana toisistaan. | Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan, ja merkitsin ne kuvaajaan. |
+| `graph_read` (4) | fi | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi, kahdesta kaukana toisistaan olevasta suoran pisteestä. | Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja kirjoitin tai merkitsin pisteet näkyviin. |
+| `graph_read` (4) | en | The slope or other quantity is read visibly from the graph, using two points on the line that are far apart. | I read the slope or other quantity from the graph using two points on the line far apart, and wrote down or marked those points. |
+| `graph_read` (4) | fi-easy | Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi. Luku on tehty kahdesta pisteestä, jotka ovat suoralla kaukana toisistaan. | Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan. Kirjoitin tai merkitsin pisteet näkyviin. |
 | `units_precision` (28) | fi | Vastauksessa on oikea yksikkö ja lähtötietoja vastaava tarkkuus. | Kirjoitin vastaukseen yksikön ja pyöristin vastauksen lähtötietojen tarkkuuden mukaan. |
 | `units_precision` (28) | en | The answer has the correct unit and a precision that matches the given data. | I wrote the unit in the answer and rounded the answer to the precision of the data. |
 | `units_precision` (28) | fi-easy | Vastauksessa on oikea yksikkö. Tarkkuus vastaa lähtötietojen tarkkuutta. | Kirjoitin vastaukseen yksikön ja pyöristin vastauksen lähtötietojen tarkkuuden mukaan. |
@@ -83,9 +83,9 @@ rastia ei hyväksytä, jako ei onnistu ilman pisteytyksen muutosta.
 | `reasonableness` (9) | fi | Tuloksen järkevyys on arvioitu. | Tarkistin tuloksen järkevyyden vertaamalla sitä tuttuun arvoon tai arvioon ja kirjoitin, mitä huomasin. |
 | `reasonableness` (9) | en | The reasonableness of the result has been assessed. | I checked that the result is reasonable by comparing it with a familiar value or estimate, and wrote what I noticed. |
 | `reasonableness` (9) | fi-easy | Tuloksen järkevyys on arvioitu. | Tarkistin, onko tulos järkevä. Vertasin sitä tuttuun arvoon tai arvioon ja kirjoitin, mitä huomasin. |
-| `assumptions` (4) | fi | Oletus on nimetty, ja sen vaikutus tulokseen on perusteltu. | Kirjoitin ylös oletuksen ja sanoin, miten se vaikuttaa tulokseen. |
-| `assumptions` (4) | en | The assumption is named, and its effect on the result is justified. | I wrote down the assumption and said how it affects the result. |
-| `assumptions` (4) | fi-easy | Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. | Kirjoitin ylös oletuksen. Sanoin myös, miten se vaikuttaa tulokseen. |
+| `assumptions` (4) | fi | Oletus on nimetty, ja sen vaikutus tulokseen on perusteltu. | Kirjoitin oletuksen sekä sen, miten ja miksi se vaikuttaa tulokseen. |
+| `assumptions` (4) | en | The assumption is named, and its effect on the result is justified. | I wrote down the assumption and how and why it affects the result. |
+| `assumptions` (4) | fi-easy | Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. | Kirjoitin oletuksen. Kirjoitin myös, miten ja miksi se vaikuttaa tulokseen. |
 
 # Tehtäväkohtaiset tekstit
 
@@ -529,10 +529,10 @@ Nykyinen:
 - fi-easy: Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi. Luku on tehty kahdesta pisteestä, jotka ovat suoralla kaukana toisistaan. *(detail: Kulmakerroin lasketaan suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan. Kahta vierekkäistä mittauspistettä ei käytetä.)*
 
 Ehdotus:
-- ☐ rasti 1 (avain `graph_read`)
-  - fi: Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja merkitsin pisteet kuvaajaan. *(detail: Kulmakerroin lasketaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, ei kahdesta vierekkäisestä mittauspisteestä.)*
-  - en: I read the slope or other quantity from the graph using two points on the line far apart, and marked those points on the graph. *(detail: The slope is calculated from two points on the line that are far apart, not from two neighbouring measurement points.)*
-  - fi-easy: Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan, ja merkitsin ne kuvaajaan. *(detail: Kulmakerroin lasketaan suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan. Kahta vierekkäistä mittauspistettä ei käytetä.)*
+- ☐ rasti 1 (avain `graph_read` (poikkeaa suunnitelman kohdasta 3.1, odottaa opettajaa))
+  - fi: Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja kirjoitin tai merkitsin pisteet näkyviin. *(detail: Kulmakerroin lasketaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, ei kahdesta vierekkäisestä mittauspisteestä.)*
+  - en: I read the slope or other quantity from the graph using two points on the line far apart, and wrote down or marked those points. *(detail: The slope is calculated from two points on the line that are far apart, not from two neighbouring measurement points.)*
+  - fi-easy: Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan. Kirjoitin tai merkitsin pisteet näkyviin. *(detail: Kulmakerroin lasketaan suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan. Kahta vierekkäistä mittauspistettä ei käytetä.)*
 - ☐ rasti 2 (oma teksti, tag `graph`)
   - fi: Kirjoitin näkyviin kummankin suoralta lukemani pisteen koordinaatit yksiköineen.
   - en: I wrote out the coordinates, with units, of both points I read from the line.
@@ -1172,10 +1172,10 @@ Nykyinen:
 - fi-easy: Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. *(detail: Ennuste on mittausalueen ulkopuolella: kolminkertaisella nopeudella ilmanvastus on pallollekin suurempi, joten todellinen nopeus on jonkin verran pienempi.)*
 
 Ehdotus:
-- ☐ rasti 1 (avain `assumptions`)
-  - fi: Kirjoitin ylös oletuksen ja sanoin, miten se vaikuttaa tulokseen. *(detail: Kolminkertaisella nopeudella ilmanvastus on pallollekin suurempi, joten todellinen nopeus on jonkin verran pienempi.)*
-  - en: I wrote down the assumption and said how it affects the result. *(detail: At three times the speed air resistance is greater even for the ball, so the real speed is somewhat smaller.)*
-  - fi-easy: Kirjoitin ylös oletuksen. Sanoin myös, miten se vaikuttaa tulokseen. *(detail: Kolminkertaisella nopeudella ilmanvastus on pallollekin suurempi. Siksi todellinen nopeus on jonkin verran pienempi.)*
+- ☐ rasti 1 (avain `assumptions` (poikkeaa suunnitelman kohdasta 3.1, odottaa opettajaa))
+  - fi: Kirjoitin oletuksen sekä sen, miten ja miksi se vaikuttaa tulokseen. *(detail: Kolminkertaisella nopeudella ilmanvastus on pallollekin suurempi, joten todellinen nopeus on jonkin verran pienempi.)*
+  - en: I wrote down the assumption and how and why it affects the result. *(detail: At three times the speed air resistance is greater even for the ball, so the real speed is somewhat smaller.)*
+  - fi-easy: Kirjoitin oletuksen. Kirjoitin myös, miten ja miksi se vaikuttaa tulokseen. *(detail: Kolminkertaisella nopeudella ilmanvastus on pallollekin suurempi. Siksi todellinen nopeus on jonkin verran pienempi.)*
 - ☐ rasti 2 (oma teksti, tag `transfer`)
   - fi: Kirjoitin, että ennuste on mittausalueen ulkopuolella.
   - en: I wrote that the prediction is outside the measuring range.
@@ -1901,10 +1901,10 @@ Nykyinen:
 - fi-easy: Oletus on nimetty. On myös perusteltu, miten se vaikuttaa tulokseen. *(detail: Pohtii tarkastelujaksoa eli sitä, kuinka pitkää aikaa vertailu koskee. Hiilen sitoutuminen takaisin kestää vuosikymmeniä. Siksi lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn poltto. Etu voi syntyä vasta pitkällä aikavälillä. Johtopäätös voi olla kumpi tahansa, kun se on perusteltu. Puun uusiutuvuutta ei pidetä automaattisena ilmastohyötynä.)*
 
 Ehdotus:
-- ☐ rasti 1 (avain `assumptions`)
-  - fi: Kirjoitin ylös oletuksen ja sanoin, miten se vaikuttaa tulokseen. *(detail: Tarkastelujakso: sitoutuminen kestää vuosikymmeniä, joten lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn poltto. Johtopäätös voi olla kumpi tahansa, kun syy on kirjoitettu; puun uusiutuvuus ei yksin ole ilmastohyöty.)*
-  - en: I wrote down the assumption and said how it affects the result. *(detail: Time span: binding takes decades, so in the short term burning pellets adds more carbon dioxide than burning oil. Either conclusion is fine when the reason is written; renewability alone is not a climate benefit.)*
-  - fi-easy: Kirjoitin ylös oletuksen. Sanoin myös, miten se vaikuttaa tulokseen. *(detail: Tarkastelujakso: hiilen sitoutuminen kestää vuosikymmeniä. Siksi lyhyellä aikavälillä pelletit lisäävät hiilidioksidia enemmän kuin öljy. Kumpi tahansa johtopäätös käy, kun syy on kirjoitettu. Uusiutuvuus ei yksin ole ilmastohyöty.)*
+- ☐ rasti 1 (avain `assumptions` (poikkeaa suunnitelman kohdasta 3.1, odottaa opettajaa))
+  - fi: Kirjoitin oletuksen sekä sen, miten ja miksi se vaikuttaa tulokseen. *(detail: Tarkastelujakso: sitoutuminen kestää vuosikymmeniä, joten lyhyellä aikavälillä pellettien poltto lisää ilmakehän hiilidioksidia enemmän kuin öljyn poltto. Johtopäätös voi olla kumpi tahansa, kun syy on kirjoitettu; puun uusiutuvuus ei yksin ole ilmastohyöty.)*
+  - en: I wrote down the assumption and how and why it affects the result. *(detail: Time span: binding takes decades, so in the short term burning pellets adds more carbon dioxide than burning oil. Either conclusion is fine when the reason is written; renewability alone is not a climate benefit.)*
+  - fi-easy: Kirjoitin oletuksen. Kirjoitin myös, miten ja miksi se vaikuttaa tulokseen. *(detail: Tarkastelujakso: hiilen sitoutuminen kestää vuosikymmeniä. Siksi lyhyellä aikavälillä pelletit lisäävät hiilidioksidia enemmän kuin öljy. Kumpi tahansa johtopäätös käy, kun syy on kirjoitettu. Uusiutuvuus ei yksin ole ilmastohyöty.)*
 
 
 ## fy2-k4 · Aurinkopaneelit katolla (FY2 esimerkkikoe)
