@@ -1,14 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: e42fb29a911c4433
+VERDICT: PASS
+CONTENT-HASH: 81b963a4ac8fb581
 
 ## Blocking
-- [Major] curriculum.json prior `card:fy7-sahkomagneettinen-aalto`: plain '400–700 nm' in new text (NOTES §1). Old: `Valo on aaltoliikettä; näkyvät aallonpituudet ovat noin 400–700 nm.` New: `Valo on aaltoliikettä; näkyvät aallonpituudet ovat noin $400\text{–}700\,\text{nm}$.`
+(none)
 
 ## Polish
-- [Minor] curriculum.json prior `math:trigonometria-suorakulmainen`: the shown topic name says 'sini ja kosini' above a tangent line; keep the line, rename the topic in esitiedot-matematiikka.json to 'Suorakulmaisen kolmion trigonometria' (shared file). Old: `Suorakulmaisessa kolmiossa $\tan\alpha$ on vastainen kateetti jaettuna viereisellä.` New: `Suorakulmaisessa kolmiossa $\tan\alpha$ on vastainen kateetti jaettuna viereisellä.`
+- [Minor] esitiedot-matematiikka.json (shared file), block `Pohjatiedot` — the topic name 'sini ja kosini' heads a line that uses tan; also the Matematiikka tag wraps tight against the line at 390 px — rename to 'Suorakulmaisen kolmion trigonometria' in a shared change.
 
 ## Checked
-- batch delta review: Pohjatiedot rows; opened review/shots/pohjatiedot-390.png and pohjatiedot-1280.png.
+- batch delta review: Pohjatiedot rows; opened review/shots/pohjatiedot-390.png and pohjatiedot-1280.png (current captures).
 
 ## Scores
-illustrations 5 · typography 3 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,12 +1,12 @@
-VERDICT: FAIL
-CONTENT-HASH: cfbf78220f02f74b
+VERDICT: PASS
+CONTENT-HASH: 7cccb09f6df89c60
 
 ## Blocking
-- `card:fy4-painon-potentiaalienergia`: B: true only without resisting forces. This chapter's falling magnet is the counterexample: the lesson says part goes to kinetic energy and the rest to the pipe's internal energy (about 0,1 % kinetic in the worked example).
-  - old: Painon potentiaalienergia on $mgh$; pudotessa se muuntuu liike-energiaksi.
-  - new: Potentiaalienergia on $mgh$; ilman vastusvoimia se muuntuu pudotessa liike-energiaksi.
 
 ## Polish
+- `card:fy4-painon-potentiaalienergia`: the energy is now right; but "paino" is the force on the magnet in this lesson, and it is the body that falls.
+  - old: Jos paino putoaa ilman vastusvoimia, potentiaalienergia $mgh$ muuntuu liike-energiaksi.
+  - new: Kun kappale putoaa ilman vastusvoimia, potentiaalienergia $mgh$ muuntuu liike-energiaksi.
 
 ## Checked
-- batch delta review: 5 Pohjatiedot rows read against the guardrails, the target cards' definitions and formulas, and this chapter's retrieval task and prediction questions; the other rows are physically correct, no target is later than this chapter, and no row gives away a prediction. Hash the same at the start and the end.
+- batch delta review: second round; 5 Pohjatiedot rows and the corrections to them read against the guardrails, the target cards and this chapter's retrieval task and predictions; all rows are physically correct and no target is later than this chapter. Hash the same at the start and the end.

@@ -1,14 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 12c549d35bcfb586
+VERDICT: PASS
+CONTENT-HASH: dbb5d47bd3e80839
 
 ## Blocking
-- [Major] curriculum.json prior `card:fy7-valon-nopeus`: the unit m/s is outside the formula. Old: `Valo on sähkömagneettista aaltoa; tyhjiössä $c = 3{,}00\cdot10^8$ m/s.` New: `Valo on sähkömagneettista aaltoa; tyhjiössä $c = 3{,}00\cdot10^8\,\text{m/s}$.`
+(none)
 
 ## Polish
 (none)
 
 ## Checked
-- batch delta review: Pohjatiedot rows; opened review/shots/pohjatiedot-390.png and pohjatiedot-1280.png.
+- batch delta review: Pohjatiedot rows; opened review/shots/pohjatiedot-390.png and pohjatiedot-1280.png (current captures).
 
 ## Scores
-illustrations 5 · typography 3 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
