@@ -6,22 +6,20 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 **Rajaus:** mukana fysiikan virheet, kielivirheet, tekstin, kuvan ja koodin ristiriidat sekä simulaatioviat. Pois jätetty pedagogiset ehdotukset (rakenne, häiriövaihtoehdot, kappaleiden pituus), "näin voi jäädä" -huomiot ja opettajan jo ratkaisemat kohdat.
 
-**Yhteensä 81 kohtaa:** fysiikka 41, kieli 21, ristiriita 14, grafiikka tai käyttöliittymä 5. Fysiikkakohdat on merkitty **[FYSIIKKA]**. Avoimet PR:t korjaavat kokonaan 2 kohtaa.
+**Yhteensä 74 kohtaa:** fysiikka 37, kieli 18, ristiriita 14, grafiikka tai käyttöliittymä 5. Fysiikkakohdat on merkitty **[FYSIIKKA]**. Numerointi on alkuperäinen, joten pois jätetyt numerot puuttuvat (ks. lopusta). Lista on tarkistettu erikseen, ja jokainen tarkistuksen muutos on luettu uudelleen lähteestä. Avoimet PR:t korjaavat kokonaan 2 kohtaa.
 
 ## Omat laskut
 
 - fy1-2: $(127{,}6 - 50{,}2) : 2 = 38{,}7$ yksikköä/cm.
 - fy4-11: pysähtymismatka 100 km/h:sta $70{,}64$ m; törmäysnopeus 60 km/h:sta 25 m:n päähän $40{,}69$ km/h.
 - fy4-14: $5{,}5 : 49 \approx 0{,}11$, kun 64 kg:n rajanopeus $47{,}6\sqrt{64/60} \approx 49$ m/s.
-- fy5-4: $15^2 : 45 : 9{,}81 = 0{,}51 > 0{,}50$.
 - fy5-6: $30{,}8 : 7{,}66 = 4{,}02$.
-- fy5-9: $2{,}010 : 2{,}006 = 1{,}0020$.
 - fy5-12: $343 : 20\,000 = 1{,}7$ cm ja $343 : 20 = 17$ m.
 - fy6-6: $230^2 : 900 = 58{,}8\ \Omega$ ja $900 : 230 = 3{,}91$ A.
 - fy6-9: $1{,}6 : 0{,}35 = 4{,}57$ A, joka on $14{,}3$ % suurempi kuin 4,0 A.
 - fy8-10: palkin vasen pää laskee, kun `tilt > 0`, joten alaspäin osoittava jäykkä osoitin siirtyy oikealle; koodi siirtää sen vasemmalle.
 - fy8-13: $50\ \mu\text{Sv/h} \cdot 0{,}25$ h $= 12{,}5\ \mu$Sv $= 1/1600 \cdot 20$ mSv.
-- fy8-16: $365 \cdot 24 \cdot 3600 = 31\,536\,000$.
+- fy8-16: $365 \cdot 24 \cdot 3600 = 31\,536\,000$ ja $365{,}25 \cdot 24 \cdot 3600 = 31\,557\,600$.
 
 
 ## FY1
@@ -95,22 +93,13 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - fi-easy: `content/fi-easy/FY3/fy3-7/lesson.md:89`: nyt `1{,}227`
 - **Avoin PR:** ei
 
-### 8. fy3-10 [FYSIIKKA]
-
-- **Vika:** Malliteksti: noste "kantaa pallon, korin ja matkustajat" selitetään ilman, että noste on tämän kurssin asia (FY4).
-- **Korjaus:** Sanotaan, että kyse on nosteesta, joka opitaan FY4:ssä.
-- fi: `content/fi/FY3/fy3-10/inquiry.json:422`: `ja tämä ero kantaa pallon, korin ja matkustajat` → `ja tämän eron verran pallo jaksaa kantaa: kuoren, korin ja matkustajat (noste, FY4)`
-- en: `content/en/FY3/fy3-10/inquiry.json:426`: `and this difference carries the balloon, the basket and the passengers` → `and this difference is what is available to carry the envelope, the basket and the passengers (buoyancy, FY4)`
-- fi-easy: `content/fi-easy/FY3/fy3-10/inquiry.json:426`: `Tämä ero kantaa pallon, korin ja matkustajat` → `Tämän eron verran pallo jaksaa kantaa kuorta, koria ja matkustajia. Ilmiön nimi on noste (FY4)`
-- **Avoin PR:** ei
-
 ### 9. fy3-11 [ristiriita]
 
 - **Vika:** "Kiertoprosesseja ei tällä kurssilla lasketa" on ristiriidassa kokeen 2 laskujen kanssa.
-- **Korjaus:** Rajataan tarkemmin.
-- fi: `content/fi/FY3/fy3-11/lesson.md:33`: `Kiertoprosesseja ei tällä kurssilla lasketa;` → `Kiertoprosessin vaiheita ei tällä kurssilla lasketa;`
-- en: `content/en/FY3/fy3-11/lesson.md:33`: `Cyclic processes are not calculated in this course;` → `The stages of a cyclic process are not calculated in this course;`
-- fi-easy: `content/fi-easy/FY3/fy3-11/lesson.md:35`: `Kiertoprosesseja ei tällä kurssilla lasketa.` → `Kiertoprosessin vaiheita ei tällä kurssilla lasketa.`
+- **Korjaus:** Puhutaan teoriasta, ei laskemisesta.
+- fi: `content/fi/FY3/fy3-11/lesson.md:33`: `Kiertoprosesseja ei tällä kurssilla lasketa; simulaatio näyttää vain,` → `Kiertoprosessien teoriaa ei tällä kurssilla käsitellä; simulaatio näyttää esimerkin avulla,`
+- en: `content/en/FY3/fy3-11/lesson.md:33`: `Cyclic processes are not calculated in this course; the simulation only shows` → `The theory of cyclic processes is not covered in this course; the simulation uses an example to show`
+- fi-easy: `content/fi-easy/FY3/fy3-11/lesson.md:35`: `Kiertoprosesseja ei tällä kurssilla lasketa. Simulaatio näyttää vain,` → `Kiertoprosessien teoriaa ei tällä kurssilla käsitellä. Simulaatio näyttää esimerkin avulla,`
 - **Avoin PR:** ei
 
 
@@ -146,6 +135,8 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - **Vika:** Teksti sanoo "vasemmalla … oikealla", mutta puhelimella paneelit ovat päällekkäin.
 - **Korjaus:** Lisätään "(puhelimella alla)".
 - fi: `content/fi/FY4/fy4-6/inquiry.json:111`: `oikealla laatikon voimakuvio` → `oikealla (puhelimella alla) laatikon voimakuvio`
+- en: `content/en/FY4/fy4-6/inquiry.json:111`: `Right: the free-body diagram` → `Right (below on a phone): the free-body diagram`
+- fi-easy: `content/fi-easy/FY4/fy4-6/inquiry.json:111`: `Oikealla on laatikon voimakuvio` → `Oikealla (puhelimella alla) on laatikon voimakuvio`
 - **Avoin PR:** sama tiedosto avoimessa PR:ssä #1755 (tee vasta sen jälkeen)
 
 ### 14. fy4-8 [ristiriita]
@@ -154,6 +145,7 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - **Korjaus:** Lisätään "(puhelimella alla)".
 - fi: `content/fi/FY4/fy4-8/inquiry.json:130`: `oikealla vaunun energiat` → `oikealla (puhelimella alla) vaunun energiat`
 - en: `content/en/FY4/fy4-8/inquiry.json:130`: `on the right the energies` → `on the right (below on a phone) the energies`
+- fi-easy: `content/fi-easy/FY4/fy4-8/inquiry.json:130`: `Oikealla ovat vaunun energiat` → `Oikealla (puhelimella alla) ovat vaunun energiat`
 - **Avoin PR:** ei
 
 ### 15. fy4-9 [FYSIIKKA]
@@ -167,11 +159,29 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 ### 16. fy4-11 [FYSIIKKA]
 
-- **Vika:** Lukkiutumaton jarrutus: kitka on suurimmillaan lepokitkaa; teksti sanoo vain "kitka … kitkakerroin".
-- **Korjaus:** Käytetään sovittuja termejä.
-- fi: `content/fi/FY4/fy4-11/lesson.md:221`: `kitka on $F_\mu = \mu N$, jossa $\mu$ on renkaiden ja tien välinen kitkakerroin` → `kitka on täysin kehittynyt lepokitka eli lähtökitka $F_\mu = \mu N$, jossa $\mu$ on renkaiden ja tien välinen lepokitkakerroin`
-- en: `content/en/FY4/fy4-11/lesson.md:223`: `the friction is $F_\mu = \mu N$, where $\mu$ is the coefficient of friction` → `the friction is the maximum static friction $F_\mu = \mu N$, where $\mu$ is the coefficient of static friction`
-- fi-easy: `content/fi-easy/FY4/fy4-11/lesson.md:221`: `kitka on $F_\mu = \mu N$. Tässä $\mu$ on renkaiden ja tien välinen kitkakerroin` → `kitka on täysin kehittynyt lepokitka eli lähtökitka $F_\mu = \mu N$. Tässä $\mu$ on renkaiden ja tien välinen lepokitkakerroin`
+- **Vika:** Lukkiutumaton jarrutus: kitka on suurimmillaan lepokitkaa. Kurssilla μ on liukukitkakerroin ja μ₀ lepokitkakerroin (fy4-6, fy5-4), mutta luku ja käsitekortti kirjoittavat μ.
+- **Korjaus:** Käytetään merkintää μ₀ ja sovittuja termejä luvussa ja korteissa.
+- fi: `content/fi/FY4/fy4-11/lesson.md:221`: `kitka on $F_\mu = \mu N$, jossa $\mu$ on renkaiden ja tien välinen kitkakerroin` → `kitka on täysin kehittynyt lepokitka eli lähtökitka $F_{\mu 0} = \mu_0 N$, jossa $\mu_0$ on renkaiden ja tien välinen lepokitkakerroin`
+- en: `content/en/FY4/fy4-11/lesson.md:223`: `the friction is $F_\mu = \mu N$, where $\mu$ is the coefficient of friction` → `the friction is the maximum static friction $F_{\mu 0} = \mu_0 N$, where $\mu_0$ is the coefficient of static friction`
+- fi-easy: `content/fi-easy/FY4/fy4-11/lesson.md:221`: `kitka on $F_\mu = \mu N$. Tässä $\mu$ on renkaiden ja tien välinen kitkakerroin` → `kitka on täysin kehittynyt lepokitka eli lähtökitka $F_{\mu 0} = \mu_0 N$. Tässä $\mu_0$ on renkaiden ja tien välinen lepokitkakerroin`
+- fi: `content/fi/FY4/fy4-11/lesson.md:221`: `$\mu mg = ma$` → `$\mu_0 mg = ma$`
+- en: `content/en/FY4/fy4-11/lesson.md:223`: `$\mu mg = ma$` → `$\mu_0 mg = ma$`
+- fi-easy: `content/fi-easy/FY4/fy4-11/lesson.md:221`: `$\mu mg = ma$` → `$\mu_0 mg = ma$`
+- fi: `content/fi/FY4/fy4-11/lesson.md:223, 344`: `a = \mu g` → `a = \mu_0 g`
+- en: `content/en/FY4/fy4-11/lesson.md:225, 344`: `a = \mu g` → `a = \mu_0 g`
+- fi-easy: `content/fi-easy/FY4/fy4-11/lesson.md:223, 344`: `a = \mu g` → `a = \mu_0 g`
+- fi: `content/fi/FY4/fy4-11/lesson.md:225`: `missä $\mu$ on kitkakerroin` → `missä $\mu_0$ on lepokitkakerroin`
+- en: `content/en/FY4/fy4-11/lesson.md:223, 227`: `where $\mu$ is the coefficient of friction` → `where $\mu_0$ is the coefficient of static friction`
+- fi-easy: `content/fi-easy/FY4/fy4-11/lesson.md:225`: `missä $\mu$ on kitkakerroin` → `missä $\mu_0$ on lepokitkakerroin`
+- fi: `content/fi/FY4/fy4-11/lesson.md:225`: `vastaa kitkakerrointa` → `vastaa lepokitkakerrointa`
+- en: `content/en/FY4/fy4-11/lesson.md:227`: `corresponds to a coefficient of friction of` → `corresponds to a coefficient of static friction of`
+- fi-easy: `content/fi-easy/FY4/fy4-11/lesson.md:225`: `vastaa kitkakerrointa` → `vastaa lepokitkakerrointa`
+- `kortit/fy4.json:674`: `renkaiden ja tien välinen kitkakerroin.` → `renkaiden ja tien välinen lepokitkakerroin.`
+- `kortit/fy4.json:675`: `a = \\mu g` → `a = \\mu_0 g`
+- `kortit/fy4.json:676`: `a on myy kertaa g` → `a on myy nolla kertaa g`
+- `kortit/en/fy4.json:674`: `the coefficient of friction between tyres and road` → `the coefficient of static friction between tyres and road`
+- `kortit/en/fy4.json:675`: `a = \\mu g` → `a = \\mu_0 g`
+- `kortit/en/fy4.json:676`: `a equals mu times g` → `a equals mu zero times g`
 - **Avoin PR:** ei
 
 ### 17. fy4-11 [ristiriita]
@@ -220,6 +230,7 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - **Korjaus:** "jonka tiheys on pienempi".
 - fi: `content/fi/FY4/fy4-17/lesson.md:193`: `tiheämpi kuin neste uppoaa ja kevyempi nousee` → `tiheämpi kuin neste uppoaa ja harvempi nousee`
 - fi-easy: `content/fi-easy/FY4/fy4-17/lesson.md:193`: `Kappale, joka on kevyempi kuin neste, nousee.` → `Kappale, jonka tiheys on pienempi kuin nesteen, nousee.`
+- en: `content/en/FY4/fy4-17/lesson.md:193`: `a lighter one rises` → `a less dense one rises`
 - **Avoin PR:** #1755 muuttaa samaa riviä mutta ei korjaa tätä
 
 ### 23. fy4-17 [grafiikka/käyttöliittymä]
@@ -258,15 +269,6 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - en: `content/en/FY5/fy5-3/lesson.md:43`: `points to the side of the centre of the circle` → `points towards the centre of the circle`
 - **Avoin PR:** ei
 
-### 27. fy5-4 [FYSIIKKA]
-
-- **Vika:** "Märällä asfaltilla 0,5, pito on rajoilla": tarvittava kerroin on 5,0 : 9,81 = 0,51 > 0,50, joten pito ei riitä.
-- **Korjaus:** Sanotaan, ettei pito aivan riitä.
-- fi: `content/fi/FY5/fy5-4/lesson.md:262`: `pito on rajoilla, ja jäällä` → `pito ei aivan riitä, ja jäällä`
-- en: `content/en/FY5/fy5-4/lesson.md:258`: `the grip is at its limit, and on ice` → `the grip is not quite enough, and on ice`
-- fi-easy: `content/fi-easy/FY5/fy5-4/lesson.md:262`: `Silloin pito on rajoilla.` → `Silloin pito ei aivan riitä.`
-- **Avoin PR:** ei
-
 ### 28. fy5-6 [FYSIIKKA]
 
 - **Vika:** "lähes neljä kertaa liian suuri": 30,8 : 7,66 = 4,02, siis hieman yli neljä.
@@ -279,18 +281,9 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 - **Vika:** "työ on … välissä oleva kolmio": työ on kolmion pinta-ala.
 - **Korjaus:** Lisätään "pinta-ala".
-- fi: `content/fi/FY5/fy5-8/lesson.md:185`: `väliin jäävä kolmio,` → `väliin jäävän kolmion pinta-ala. Kolmion`
+- fi: `content/fi/FY5/fy5-8/lesson.md:185`: `väliin jäävä kolmio, jonka kanta` → `väliin jäävän kolmion pinta-ala. Kolmion kanta`
 - en: `content/en/FY5/fy5-8/lesson.md:185`: `the work is the triangle between` → `the work is the area of the triangle between`
-- fi-easy: `content/fi-easy/FY5/fy5-8/lesson.md:185`: `välissä oleva kolmio` → `välisen kolmion pinta-ala`
-- **Avoin PR:** ei
-
-### 30. fy5-9 [FYSIIKKA]
-
-- **Vika:** "alle 0,2 % yli": 2,010 : 2,006 = 1,0020, siis 0,2 %.
-- **Korjaus:** "noin 0,2 %".
-- fi: `content/fi/FY5/fy5-9/inquiry.json:376`: `alle $0{,}2` → `noin $0{,}2`
-- en: `content/en/FY5/fy5-9/inquiry.json:376`: `less than $0.2` → `about $0.2`
-- fi-easy: `content/fi-easy/FY5/fy5-9/inquiry.json:376`: `alle $0{,}2` → `noin $0{,}2`
+- fi-easy: `content/fi-easy/FY5/fy5-8/lesson.md:185`: `välissä oleva kolmio. Sen kanta` → `välisen kolmion pinta-ala. Kolmion kanta`
 - **Avoin PR:** ei
 
 ### 31. fy5-10 [FYSIIKKA]
@@ -332,13 +325,6 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - fi: `content/fi/FY5/fy5-12/inquiry.json:39`: `senttimetreistä kymmeniin metreihin` → `parista senttimetristä noin $17\\,\\text{m}$:iin`
 - en: `content/en/FY5/fy5-12/inquiry.json:39`: `from centimetres to tens of metres` → `from a couple of centimetres to about $17\\,\\text{m}$`
 - fi-easy: `content/fi-easy/FY5/fy5-12/inquiry.json:39`: `senttimetreistä kymmeniin metreihin` → `parista senttimetristä noin $17\\,\\text{m}$:iin`
-- **Avoin PR:** ei
-
-### 36. fy5-13 [kieli]
-
-- **Vika:** "yläpäästään suljetun urkupillin": selkeämpi "toisesta päästä suljetun".
-- **Korjaus:** Matala.
-- fi-easy: `content/fi-easy/FY5/fy5-13/inquiry.json:322`: `yläpäästään suljetun` → `toisesta päästä suljetun`
 - **Avoin PR:** ei
 
 
@@ -413,19 +399,14 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 ### 45. fy6-10 [FYSIIKKA]
 
-- **Vika:** "vaikka seinässä ei ole sähkövarausta?": neutraalissakin seinässä on varauksia.
+- **Vika:** Alkukysymys: "vaikka seinässä ei ole sähkövarausta?" (myös inquiry.json:n kysymys): neutraalissakin seinässä on varauksia.
 - **Korjaus:** "ei ole varautunut".
 - fi: `content/fi/FY6/fy6-10/lesson.md:3`: `seinässä ei ole sähkövarausta` → `seinä ei ole varautunut`
 - en: `content/en/FY6/fy6-10/lesson.md:3`: `the wall has no electric charge` → `the wall is not charged`
 - fi-easy: `content/fi-easy/FY6/fy6-10/lesson.md:3`: `seinässä ei ole sähkövarausta` → `seinä ei ole varautunut`
-- **Avoin PR:** ei
-
-### 46. fy6-10 [kieli]
-
-- **Vika:** "kummankin varauksen kaksinkertaistaminen": "molempien".
-- **Korjaus:** en on jo oikein.
-- fi: `content/fi/FY6/fy6-10/lesson.md:225`: `kummankin varauksen kaksinkertaistaminen` → `molempien varausten kaksinkertaistaminen`
-- fi-easy: `content/fi-easy/FY6/fy6-10/lesson.md:227`: `kummankin varauksen kaksinkertaistaminen` → `molempien varausten kaksinkertaistaminen`
+- fi: `content/fi/FY6/fy6-10/inquiry.json:19`: `seinään, jossa ei ole sähkövarausta?` → `seinään, joka ei ole varautunut?`
+- en: `content/en/FY6/fy6-10/inquiry.json:19`: `a wall that has no electric charge?` → `a wall that is not charged?`
+- fi-easy: `content/fi-easy/FY6/fy6-10/inquiry.json:19`: `seinään, jossa ei ole sähkövarausta?` → `seinään, joka ei ole varautunut?`
 - **Avoin PR:** ei
 
 ### 47. fy6-10 [FYSIIKKA]
@@ -457,11 +438,11 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 ### 50. fy6-13 [FYSIIKKA]
 
-- **Vika:** "Jos kondensaattoriin siirtyy noin 2 W, lataus kestää vähintään 3,4 s": "noin 2 W" ylärajana antaa vähimmäisajan.
+- **Vika:** "Kondensaattoriin siirtyy noin 2 W, lataus kestää vähintään 3,4 s": teho ei siirry, ja vähimmäisaika vaatii tehon ylärajan.
 - **Korjaus:** "enintään". Arvo 3,4 s säilytetään, koska seuraava "yli kolmetuhatta kertaa" nojaa siihen.
-- fi: `content/fi/FY6/fy6-13/lesson.md:239`: `siirtyy noin $2\,\text{W}$` → `siirtyy enintään noin $2\,\text{W}$`
-- en: `content/en/FY6/fy6-13/lesson.md:237`: `about $2\,\text{W}$` → `at most about $2\,\text{W}$`
-- fi-easy: `content/fi-easy/FY6/fy6-13/lesson.md:239`: `siirtyy noin $2\,\text{W}$` → `siirtyy enintään noin $2\,\text{W}$`
+- fi: `content/fi/FY6/fy6-13/lesson.md:239`: `Jos kondensaattoriin siirtyy noin $2\,\text{W}$,` → `Jos kondensaattoria ladataan enintään noin $2\,\text{W}$:n teholla,`
+- en: `content/en/FY6/fy6-13/lesson.md:237`: `If about $2\,\text{W}$ is transferred to the capacitor,` → `If the capacitor is charged with a power of at most about $2\,\text{W}$,`
+- fi-easy: `content/fi-easy/FY6/fy6-13/lesson.md:239`: `Oletetaan, että kondensaattoriin siirtyy noin $2\,\text{W}$.` → `Oletetaan, että kondensaattoria ladataan enintään noin $2\,\text{W}$:n teholla.`
 - **Avoin PR:** ei
 
 ### 51. fy6-14 [grafiikka/käyttöliittymä]
@@ -487,7 +468,7 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 - **Vika:** "kela ei liikkuisi": voiman puuttuminen ei tarkoita liikkumattomuutta.
 - **Korjaus:** "nettovoimaa ei olisi".
-- fi: `content/fi/FY7/fy7-4/inquiry.json:363`: `kela ei liikkuisi` → `kelaan ei kohdistuisi nettovoimaa`
+- fi: `content/fi/FY7/fy7-4/inquiry.json:363`: `kela ei liikkuisi` → `kelaan ei kohdistuisi kokonaisvoimaa`
 - en: `content/en/FY7/fy7-4/inquiry.json:363`: `the coil would not move` → `there would be no net force on the coil`
 - fi-easy: `content/fi-easy/FY7/fy7-4/inquiry.json:363`: `kela ei liikkuisi` → `kelaan ei kohdistuisi kokonaisvoimaa`
 - **Avoin PR:** ei
@@ -503,8 +484,9 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 ### 55. fy7-5 [grafiikka/käyttöliittymä]
 
 - **Vika:** Kenttäalueen sävy vaihtelee (reunat tummemmat), vaikka kenttä on homogeeninen.
-- **Korjaus:** Tasainen sävy (avoin kysymys 2).
-- `assets/sims/fy7/fy7-5/sim.js:106, 108, 218`: nyt `addColorStop`
+- **Korjaus:** Tasoitetaan vain sim.js:106 (pystysuunta) ja 108 (reunavarjostus) (avoin kysymys 2).
+- `assets/sims/fy7/fy7-5/sim.js:106`: nyt `fg.addColorStop(0, fc(0.34))`
+- `assets/sims/fy7/fy7-5/sim.js:108`: nyt `eg.addColorStop(0, 'rgba(43,138,62,0.13)')`
 - Kuva: `docs/audits/2026-12-19-sim-grafiikka-fy7/fy7-5-ennen-jalkeen.png`
 - **Avoin PR:** ei
 
@@ -533,7 +515,10 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - fi: `content/fi/FY7/fy7-6/lesson.md:46`: `putken seinän läpi` → `putken poikkileikkauksen läpi`
 - en: `content/en/FY7/fy7-6/lesson.md:46`: `through the wall` → `through the cross-section`
 - fi-easy: `content/fi-easy/FY7/fy7-6/lesson.md:58`: `putken seinän läpi` → `putken poikkileikkauksen läpi`
-- **Avoin PR:** ei
+- fi: `content/fi/FY7/fy7-6/inquiry.json:58`: `putken seinän läpi kulkevaa vuota` → `putken poikkileikkauksen läpi kulkevaa vuota`
+- en: `content/en/FY7/fy7-6/inquiry.json:58`: `the flux through the wall of the tube` → `the flux through the cross-section of the tube`
+- fi-easy: `content/fi-easy/FY7/fy7-6/inquiry.json:58`: `putken seinän läpi kulkevaa vuota` → `putken poikkileikkauksen läpi kulkevaa vuota`
+- **Avoin PR:** sama tiedosto avoimessa PR:ssä #1339 (tee vasta sen jälkeen)
 
 ### 59. fy7-9 [FYSIIKKA]
 
@@ -555,9 +540,11 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 ### 61. fy7-10 [kieli]
 
-- **Vika:** Irtopiste `$$`-kaavan jälkeen (fi-easy).
+- **Vika:** Irtopiste `$$`-kaavan jälkeen kaikilla kolmella kielellä (rivit 293, 368, 426).
 - **Korjaus:** Poistetaan piste.
-- fi-easy: `content/fi-easy/FY7/fy7-10/inquiry.json:293, 368, 426`: nyt `$$.`
+- fi: `content/fi/FY7/fy7-10/inquiry.json:293, 368, 426`: `$$.` → `$$`
+- en: `content/en/FY7/fy7-10/inquiry.json:293, 368, 426`: `$$.` → `$$`
+- fi-easy: `content/fi-easy/FY7/fy7-10/inquiry.json:293, 368, 426`: `$$.` → `$$`
 - **Avoin PR:** sama tiedosto avoimessa PR:ssä #1339 (tee vasta sen jälkeen)
 
 ### 62. fy7-11 [kieli]
@@ -584,8 +571,8 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 ### 65. fy7-15 [ristiriita]
 
 - **Vika:** Säde piirretään heikkona, vaikka intensiteetti on nolla (B 501: vanha sääntö).
-- **Korjaus:** Ei sädettä, kun I = 0 (avoin kysymys 1).
-- `assets/sims/fy7/fy7-15/sim.js:82`: nyt `const al = 60 + 195`
+- **Korjaus:** Ei sädettä, kun I ≈ 0 (cos² 90° ei ole liukuluvuilla tasan 0; wave() ohittaa jo nollan) (avoin kysymys 1).
+- `assets/sims/fy7/fy7-15/sim.js:82`: `const al = 60 + 195 * Math.min(1, I / 50);` → `const al = I < 0.05 ? 0 : 60 + 195 * Math.min(1, I / 50);`
 - Kuva: `docs/audits/2026-12-19-sim-grafiikka-fy7/fy7-15-ennen-jalkeen.png`
 - **Avoin PR:** ei
 
@@ -603,11 +590,19 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 ### 67. fy8-2 [FYSIIKKA]
 
-- **Vika:** "lämpönä molekyylin värähtelyihin": värähtelyihin siirtynyt energia ei ole lämpöä (B 504: listalla).
-- **Korjaus:** Poistetaan "lämpönä" / "as heat".
+- **Vika:** "lämpönä molekyylin värähtelyihin" / "as heat": värähtelyihin siirtynyt energia ei ole lämpöä (B 504: listalla).
+- **Korjaus:** Poistetaan "lämpönä" / " as heat" kaikista paikoista: lesson.md:108 ja 110 (aria), inquiry.json:347, fi-easy figures.json:11 ja en figures.json:11 (jossa lause on myös avaimena).
 - fi: `content/fi/FY8/fy8-2/lesson.md:108`: `lämpönä molekyylin` → `molekyylin`
-- en: `content/en/FY8/fy8-2/lesson.md:108, 110`: `as heat` → ``
+- en: `content/en/FY8/fy8-2/lesson.md:108`: ` as heat to the vibrations` → ` to the vibrations`
 - fi-easy: `content/fi-easy/FY8/fy8-2/lesson.md:108, 110`: `osan energiasta lämpönä` → `osan energiasta`
+- fi: `content/fi/FY8/fy8-2/lesson.md:110`: `osan energiasta lämpönä` → `osan energiasta`
+- en: `content/en/FY8/fy8-2/lesson.md:108, 110`: ` as heat` → ``
+- fi: `content/fi/FY8/fy8-2/inquiry.json:347`: `osan energiasta lämpönä` → `osan energiasta`
+- en: `content/en/FY8/fy8-2/inquiry.json:347`: ` as heat` → ``
+- fi-easy: `content/fi-easy/FY8/fy8-2/inquiry.json:347`: `osan energiasta lämpönä` → `osan energiasta`
+- fi-easy: `content/fi-easy/FY8/fy8-2/figures.json:11`: `osan energiasta lämpönä` → `osan energiasta`
+- en: `content/en/FY8/fy8-2/figures.json:11`: `osan energiasta lämpönä` → `osan energiasta`
+- en: `content/en/FY8/fy8-2/figures.json:11`: ` as heat` → ``
 - **Avoin PR:** ei
 
 ### 68. fy8-2 [FYSIIKKA]
@@ -621,25 +616,17 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 ### 69. fy8-2 [FYSIIKKA]
 
 - **Vika:** "Muut aallonpituudet kulkevat kaasun läpi heikkenemättä": ei päde ionisaatiorajan (vety 91 nm) alapuolella.
-- **Korjaus:** Rajataan näkyvään valoon / ionisaatiorajaan.
-- fi: `content/fi/FY8/fy8-2/inquiry.json:106`: `Muut aallonpituudet kulkevat` → `Muut näkyvän valon aallonpituudet kulkevat`
-- en: `content/en/FY8/fy8-2/inquiry.json:106`: `The other wavelengths pass` → `The other wavelengths of visible light pass`
-- fi-easy: `content/fi-easy/FY8/fy8-2/inquiry.json:106`: `Muut aallonpituudet` → `Muut näkyvän valon aallonpituudet`
-- **Avoin PR:** ei
-
-### 70. fy8-3 [FYSIIKKA]
-
-- **Vika:** "absorboi vain, jos fotonin energia = tasoparin erotus": välttämätön ehto perustilasta; lisäksi "menee atomin ohi".
-- **Korjaus:** "perustilasta" ja "kulkee kaasun läpi".
-- fi: `content/fi/FY8/fy8-3/lesson.md:63`: `menee atomin ohi absorboitumatta` → `kulkee kaasun läpi absorboitumatta`
-- fi-easy: `content/fi-easy/FY8/fy8-3/lesson.md:63`: `menee atomin ohi` → `kulkee kaasun läpi`
+- **Korjaus:** Rajataan ionisaatiorajaa pidempiin aallonpituuksiin.
+- fi: `content/fi/FY8/fy8-2/inquiry.json:106`: `Muut aallonpituudet kulkevat` → `Muut ionisaatiorajaa ($91\\,\\text{nm}$) pidemmät aallonpituudet kulkevat`
+- en: `content/en/FY8/fy8-2/inquiry.json:106`: `The other wavelengths pass` → `The other wavelengths longer than the ionisation limit ($91\\,\\text{nm}$) pass`
+- fi-easy: `content/fi-easy/FY8/fy8-2/inquiry.json:106`: `Muut aallonpituudet kulkevat` → `Muut aallonpituudet, jotka ovat pidempiä kuin ionisaatioraja $91\\,\\text{nm}$, kulkevat`
 - **Avoin PR:** ei
 
 ### 71. fy8-3 [ristiriita]
 
 - **Vika:** sim.js: näkyvän valon raja 750 nm, piirretty kaista päättyy 700 nm:iin.
-- **Korjaus:** Yhtenäistetään.
-- `assets/sims/fy8/fy8-3/sim.js:108, 243, 245`: nyt `750`
+- **Korjaus:** Raja 750 nm säilyy (kurssi käyttää väliä 380–750 nm, fy7-9); piirretty kaista jatketaan 750 nm:iin (sim.js ZONES).
+- `assets/sims/fy8/fy8-3/sim.js:22`: `a: 380, b: 700` → `a: 380, b: 750`
 - Kuva: `docs/audits/2026-12-19-sim-grafiikka-fy8/fy8-3-ennen-jalkeen.png`
 - **Avoin PR:** ei
 
@@ -648,23 +635,29 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - **Vika:** en: "two cells down and to the left" (oikea: kaksi alas, kaksi vasemmalle).
 - **Korjaus:** Lisätään "two".
 - en: `content/en/FY8/fy8-8/inquiry.json:169`: `two cells down and to the left` → `two cells down and two to the left`
+- fi: `content/fi/FY8/fy8-8/inquiry.json:169`: `kaksi ruutua alas ja vasemmalle` → `kaksi ruutua alas ja kaksi vasemmalle`
 - **Avoin PR:** ei
 
 ### 73. fy8-8 [kieli]
 
 - **Vika:** "elektroninsieppaus" / "elektronisieppauksessa": kirjoitusasu vaihtelee.
-- **Korjaus:** Yhtenäistetään: "elektroninsieppaus".
+- **Korjaus:** Yhtenäistetään: "elektroninsieppaus" myös tiivistelmissä, ratkaisuissa ja kortissa. Kortin `id` (fy8-elektronisieppaus) on pysyvä, sitä ei muuteta.
 - fi: `content/fi/FY8/fy8-8/lesson.md:271`: `elektronisieppauksessa` → `elektroninsieppauksessa`
 - fi-easy: `content/fi-easy/FY8/fy8-8/lesson.md:273`: `elektronisieppauksessa` → `elektroninsieppauksessa`
+- fi: `content/fi/FY8/fy8-8/lesson.md:276`: `Elektronisieppauksessa` → `Elektroninsieppauksessa`
+- fi-easy: `content/fi-easy/FY8/fy8-8/lesson.md:278`: `Elektronisieppauksessa` → `Elektroninsieppauksessa`
+- fi: `content/fi/FY8/fy8-8/exercises/solutions.md:177`: `elektronisieppaus` → `elektroninsieppaus`
+- fi-easy: `content/fi-easy/FY8/fy8-8/exercises/solutions.md:177`: `elektronisieppaus` → `elektroninsieppaus`
+- `kortit/fy8.json:802`: `"kasite": "Elektronisieppaus"` → `"kasite": "Elektroninsieppaus"`
 - **Avoin PR:** ei
 
 ### 74. fy8-9 [FYSIIKKA]
 
 - **Vika:** "aktiivisuus on pudonnut nollaan": aktiivisuus ei saavuta nollaa.
 - **Korjaus:** "käytännössä nollaan".
-- fi: `content/fi/FY8/fy8-9/inquiry.json:443`: `pudonnut nollaan` → `pudonnut käytännössä nollaan`
-- en: `content/en/FY8/fy8-9/inquiry.json:443`: `dropped to zero` → `dropped to practically zero`
-- fi-easy: `content/fi-easy/FY8/fy8-9/inquiry.json:443`: `pudonnut nollaan` → `pudonnut käytännössä nollaan`
+- fi: `content/fi/FY8/fy8-9/inquiry.json:443`: `aktiivisuus on pudonnut nollaan` → `aktiivisuus on häviävän pieni`
+- en: `content/en/FY8/fy8-9/inquiry.json:443`: `the activity has dropped to zero` → `the activity is negligibly small`
+- fi-easy: `content/fi-easy/FY8/fy8-9/inquiry.json:443`: `aktiivisuus on pudonnut nollaan` → `aktiivisuus on häviävän pieni`
 - **Avoin PR:** sama tiedosto avoimessa PR:ssä #1752 (tee vasta sen jälkeen)
 
 ### 75. fy8-10 [ristiriita]
@@ -677,10 +670,11 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 ### 76. fy8-11 [kieli]
 
-- **Vika:** fi-easy: aria-labelissa raakaa LaTeXia ("17{,}6", "236{,}0526").
-- **Korjaus:** Poistetaan aaltosulut aria-teksteistä.
-- fi-easy: `content/fi-easy/FY8/fy8-11/lesson.md:179, 181`: nyt `236{,}0526`
-- **Avoin PR:** sama tiedosto avoimessa PR:ssä #1752 (tee vasta sen jälkeen)
+- **Vika:** fi ja fi-easy: aria-labelissa raakaa LaTeXia ("17{,}6", "236{,}0526"), rivit 147 ja 179.
+- **Korjaus:** Vain aria-labeleissa riveillä 147 ja 179 `{,}` → `,`. Rivi 181 on KaTeX-nimiö ja jää ennalleen.
+- fi: `content/fi/FY8/fy8-11/lesson.md:3, 12, 108, 120` (+34 muuta): `{,}` → `,`
+- fi-easy: `content/fi-easy/FY8/fy8-11/lesson.md:3, 12, 108, 120` (+34 muuta): `{,}` → `,`
+- **Avoin PR:** #1752 muuttaa samaa riviä mutta ei korjaa tätä
 
 ### 77. fy8-13 [FYSIIKKA]
 
@@ -689,15 +683,6 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 - fi: `content/fi/FY8/fy8-13/inquiry.json:309`: `alle sadasosa` → `alle tuhannesosa`
 - en: `content/en/FY8/fy8-13/inquiry.json:309`: `less than a hundredth` → `less than a thousandth`
 - fi-easy: `content/fi-easy/FY8/fy8-13/inquiry.json:309`: `alle sadasosa` → `alle tuhannesosa`
-- **Avoin PR:** ei
-
-### 78. fy8-14 [kieli]
-
-- **Vika:** Vaihe on nimeltään "Teoria", teksti viittaa "Teoriatiivistelmään".
-- **Korjaus:** Käytetään vaiheen nimeä.
-- fi: `content/fi/FY8/fy8-14/inquiry.json:109`: `Teoriatiivistelmän` → `Teoria-vaiheen`
-- en: `content/en/FY8/fy8-14/inquiry.json:109`: `Theory summary` → `Theory stage`
-- fi-easy: `content/fi-easy/FY8/fy8-14/inquiry.json:109`: `Teoriatiivistelmän` → `Teoria-vaiheen`
 - **Avoin PR:** ei
 
 ### 79. fy8-16 [kieli]
@@ -709,17 +694,17 @@ Ehdotus opettajalle. Mitään sisältöä, simulaatiota, sivua tai jaettua tiedo
 
 ### 80. fy8-16 [FYSIIKKA]
 
-- **Vika:** 365·24·3600 s ≈ 3,156·10⁷: tulo on 3,1536·10⁷.
-- **Korjaus:** 3,154·10⁷.
-- fi: `content/fi/FY8/fy8-16/inquiry.json:119, 259, 260`: `3{,}156` → `3{,}154`
-- en: `content/en/FY8/fy8-16/inquiry.json:119, 259, 260`: `3.156` → `3.154`
-- fi-easy: `content/fi-easy/FY8/fy8-16/inquiry.json:119, 259, 260`: `3{,}156` → `3{,}154`
+- **Vika:** Palautteessa "365 · 24 · 3600 s ≈ 3,156·10⁷ s": tämä tulo on 3,1536·10⁷. Arvo 3,156·10⁷ s on juliaaninen vuosi (365,25 d), jota sim.js, answers.py ja lesson.md käyttävät.
+- **Korjaus:** Arvo säilyy; kerrotaan 365,25:llä (rivi 260).
+- fi: `content/fi/FY8/fy8-16/inquiry.json:260`: `365 \\cdot 24 \\cdot 3600` → `365{,}25 \\cdot 24 \\cdot 3600`
+- en: `content/en/FY8/fy8-16/inquiry.json:260`: `365 \\cdot 24 \\cdot 3600` → `365.25 \\cdot 24 \\cdot 3600`
+- fi-easy: `content/fi-easy/FY8/fy8-16/inquiry.json:260`: `365 \\cdot 24 \\cdot 3600` → `365{,}25 \\cdot 24 \\cdot 3600`
 - **Avoin PR:** ei
 
 ### 81. fy8-16 [ristiriita]
 
 - **Vika:** PR #1752 lisää punaiset jättiläistähdet tekstiin, aria-tekstiin ja tiivistelmään, mutta kuvan "alkuaineet" nimiö sanoo yhä vain supernovat ja törmäykset.
-- **Korjaus:** Nimiöön "tähdissä" (#1752:n jälkeen).
+- **Korjaus:** Nimiöön "tähdissä" (#1752:n jälkeen) ja lesson.md:219:n foreignObject leveämmäksi: fi ja fi-easy 183 → noin 300, en 195 → noin 290 (arvio, ei piirretty).
 - fi: `content/fi/FY8/fy8-16/lesson.md:219`: `>$\text{supernovissa ja}$<` → `>$\text{tähdissä, supernovissa ja}$<`
 - en: `content/en/FY8/fy8-16/lesson.md:219`: `>$\text{in supernovae and}$<` → `>$\text{in stars, supernovae and}$<`
 - fi-easy: `content/fi-easy/FY8/fy8-16/lesson.md:219`: `>$\text{supernovissa ja}$<` → `>$\text{tähdissä, supernovissa ja}$<`
@@ -738,22 +723,33 @@ Sisältöpohjaiset PR:t kurssin mukaan, kukin vasta saman kurssin avoimen PR:n j
 
 1. **FY1**: 2 kohtaa (1–2), joista simulaatiokoodia 0; odottaa: #1519.
 2. **FY2**: 3 kohtaa (3–5), joista simulaatiokoodia 0; odottaa: #1767, #1763.
-3. **FY3**: 4 kohtaa (6–9), joista simulaatiokoodia 0; odottaa: #1769, #1764.
+3. **FY3**: 3 kohtaa (6–9), joista simulaatiokoodia 0; odottaa: #1769, #1764.
 4. **FY4**: 14 kohtaa (10–23), joista simulaatiokoodia 2; odottaa: #1755.
-5. **FY5**: 13 kohtaa (24–36), joista simulaatiokoodia 2; odottaa: #1756.
-6. **FY6**: 15 kohtaa (37–51), joista simulaatiokoodia 1; odottaa: #1766.
+5. **FY5**: 10 kohtaa (24–35), joista simulaatiokoodia 2; odottaa: #1756.
+6. **FY6**: 14 kohtaa (37–51), joista simulaatiokoodia 1; odottaa: #1766.
 7. **FY7**: 14 kohtaa (52–65), joista simulaatiokoodia 3; odottaa: #1339, #1771.
-8. **FY8**: 16 kohtaa (66–81), joista simulaatiokoodia 2; odottaa: #1752.
+8. **FY8**: 14 kohtaa (66–81), joista simulaatiokoodia 2; odottaa: #1752.
 
-Jaettu muutos erikseen, yksinään ja ensin: kohtien fy5-11 (selite) ja fy6-14 (selite) uudet `lang/`-avaimet. Uudet selitetekstit kirjoitetaan ja hyväksytetään siinä PR:ssä.
-Fysiikkatekstien sanamuodot tarvitsevat opettajan hyväksynnän (B-erä) ennen yhdistämistä. Käännöskohdat ovat tämän listan "vanha → uusi" -pareja.
+Jaettu muutos erikseen, yksinään ja ensin: kohtien 33 (fy5-11 selite) ja 51 (fy6-14 selite) uudet `lang/`-avaimet. Uudet selitetekstit kirjoitetaan ja hyväksytetään siinä PR:ssä.
+Käsitekortit `kortit/fy4.json`, `kortit/en/fy4.json` ja `kortit/fy8.json` muutetaan kurssin PR:ssä (kohdat 16 ja 73).
+Fysiikkatekstien sanamuodot tarvitsevat opettajan hyväksynnän (B-erä) ennen yhdistämistä.
 
 ## Avoimet kysymykset ja suositukset
 
-1. fy7-15: piirretäänkö säde, kun intensiteetti on nolla? **Suositus:** ei piirretä; heikko säde väittää valon pääsevän läpi.
-2. fy7-5: tasoitetaanko kenttäalueen sävy? **Suositus:** kyllä, koska kenttä on homogeeninen.
+1. fy7-15: piirretäänkö säde, kun intensiteetti on nolla? **Suositus:** ei.
+2. fy7-5: tasoitetaanko kenttäalueen sävy (molemmat liukuvärit)? **Suositus:** kyllä, kenttä on homogeeninen.
 3. fy7-5: poistetaanko erotusosamäärä hetkellisen arvon perustelusta? **Suositus:** kyllä, listan sanamuodolla.
-4. fy3-7: onko kylläisen höyryn paine 10 °C:ssa 1,227 vai 1,228 kPa? **Suositus:** käytetään MAFYn taulukon arvoa; muutetaan vain, jos se poikkeaa.
+4. fy3-7 (kohta 7): onko kylläisen höyryn paine 10 °C:ssa 1,227 vai 1,228 kPa? **Opettaja katsoo arvon MAFYn taulukosta**; muutetaan vain lesson.md:89 (kaikki kielet), jos se poikkeaa.
 5. fy4-1: vaihdetaanko check-3:n yksikkökriteeri käsitekriteeriksi? **Suositus:** kyllä.
-6. Tehdäänkö matalat kohdat (fy2-1 "sileä", fy4-11 "41 km/h", fy5-13)? **Suositus:** tekstikohdat samassa kurssin PR:ssä; "41 km/h" jätetään, koska luku on oikein ja muutos olisi pedagoginen.
-7. fy4-12 tapaus 5: piirretäänkö juoksija ja bussi? **Suositus:** kyllä, kuva ja vaihtoehto ovat nyt ristiriidassa.
+6. Matalat kohdat: **suositus:** fy2-1 "sileä" korjataan, fy4-11 "41 km/h" jätetään (kohta 18 jää listalle ilman muutosta).
+7. fy4-12 tapaus 5: piirretäänkö juoksija ja bussi? **Suositus:** kyllä.
+
+## Tarkistuksessa pois jätetyt kohdat
+
+- 8 (fy3-10): Alkuperäinen teksti on oikein: noste on syrjäytetyn ulkoilman paino (noin 3360 kg · g), ei 720 kg · g, joten ehdotettu uusi teksti olisi ollut väärä.
+- 27 (fy5-4): Vaadittu 0,51 verrattuna arvoon "noin 0,5": "pito on rajoilla" pitää paikkansa.
+- 30 (fy5-9): 2,010 : 2,006 on +0,199 %, joten "alle 0,2 %" on oikein.
+- 36 (fy5-13): "Yläpäästään suljettu" käy, ja sama on suomenkielisessä tekstissä; vain fi-easyn muutos erottaisi ne.
+- 46 (fy6-10): "Kummankin varauksen kaksinkertaistaminen" on oikeaa suomea.
+- 70 (fy8-3): "Absorboi vain, jos energia on tasojen erotus" on oikea välttämätön ehto.
+- 78 (fy8-14): "Teoriatiivistelmä" (en "Theory summary") on käytössä kaikissa kursseissa; yhden paikan muutos rikkoisi yhtenäisyyden.
