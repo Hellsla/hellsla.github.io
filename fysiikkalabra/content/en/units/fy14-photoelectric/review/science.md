@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 36ff3a926783f09d
+CONTENT-HASH: 5128edd140f02e48
 
 ## Blocking
 None.
 
 ## Polish
-- The `prior` line says Planck had hot objects "give off light in energy packets". Planck (1900) quantised the energy exchanged by the emitters, and the review prompt says "energy is exchanged in packets". This is a C-level simplification and leaves no wrong picture, because the unit itself goes on to the photon idea. Matching the prompt's wording would make the two the same.
+None.
 
 ## Checked
-- I read the diff against origin/main: the `prior` line and the review prompt in inquiry.json. Neither depends on the ★ chapter *When classical physics ran out of answers* any more; it is now only a "go further" pointer.
-- The date (1900) and $E = hf$ are right.
-- The prompt's correct option (a higher $f$ gives a larger packet) is unchanged and still right, and so are the distractors.
-- Nothing else in the unit cites the optional chapter as needed knowledge.
+- Delta review of one word: "Add one sentence to your notes:" is now "Add one sentence to your notebook:" (`git diff f811d9ee HEAD`; nothing else in the unit changed). No physics, number or answer is affected. The points below are from the previous PASS (content hash 63e1f9a180017144) and still hold.
+- Delta: only the reflection line in "4. Explain and argue", read against the guardrails and this unit's theory text.
+- The earlier blocking item is fixed. The wave model's failure is now limited to the photoelectric effect, and fusion is a yes/no prediction, not a reason the student cannot yet know.
+- "Classical physics" is used in this unit's puzzle section and summary, so the prediction builds on taught words.
+- The named chapter exists with that exact title and answers the prediction: classically practically no nucleus gets over the Coulomb barrier in the Sun; tunnelling explains fusion.
+- The last session (*Fusion in the energy system*) does ask for the collected sentences.
+- The original task, model answer and criteria are unchanged.
