@@ -15,11 +15,11 @@
    "paino": 1,
    "muuttujat": {
     "e": {
-     "yksikko": "kg*kW^-1*h^-1",
+     "yksikko": "kg*kWh^-1",
      "sn": 2
     },
     "E": {
-     "yksikko": "kW*h",
+     "yksikko": "kWh",
      "sn": 3
     }
    },
@@ -101,7 +101,7 @@
    "paino": 1,
    "muuttujat": {
     "e": {
-     "yksikko": "kg*kW^-1*h^-1",
+     "yksikko": "kg*kWh^-1",
      "sn": 2
     },
     "m": {
@@ -165,7 +165,7 @@
    ],
    "vastaus": {
     "kaava": "m/e",
-    "yksikko": "kW*h",
+    "yksikko": "kWh",
     "sn": 2,
     "tarkistus": "tavallinen"
    },

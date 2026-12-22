@@ -19,7 +19,7 @@
      "sn": 2
     },
     "e": {
-     "yksikko": "MW*h",
+     "yksikko": "MWh",
      "sn": 2
     }
    },
@@ -53,7 +53,7 @@
    ],
    "vastaus": {
     "kaava": "p*e",
-    "yksikko": "MW*h",
+    "yksikko": "MWh",
     "sn": [
      "p",
      "e"
@@ -82,7 +82,7 @@
      "sn": 2
     },
     "e": {
-     "yksikko": "MW*h",
+     "yksikko": "MWh",
      "sn": 2
     }
    },
@@ -116,7 +116,7 @@
    ],
    "vastaus": {
     "kaava": "h*e",
-    "yksikko": "MW*h",
+    "yksikko": "MWh",
     "sn": [
      "h",
      "e"
@@ -141,7 +141,7 @@
      "sn": 2
     },
     "d": {
-     "yksikko": "MW*h",
+     "yksikko": "MWh",
      "sn": 2
     }
    },
@@ -175,7 +175,7 @@
    ],
    "vastaus": {
     "kaava": "d/p",
-    "yksikko": "MW*h",
+    "yksikko": "MWh",
     "sn": [
      "p",
      "d"
