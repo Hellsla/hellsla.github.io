@@ -1,7 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 828f14b73a8d0998
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 3662be33d575982f
 
-1. Blocking: none
-   All boxes otherwise render cleanly: no overflow at 390 or 1280 px, answer opens inside the box, math renders (no raw $ or \n), consistent look and spacing.
-2. Checked: preview/en/fy14-plasma.html, every Stop and think box with all details open, clipped context captures at 390 px and 1280 px (page overflow test, no overflow). Built with scripts/screenshot.py (review/shots/ contact sheets generated).
+## Blocking
+- none
+
+## Polish
+- [Minor] tarkista task 4 — two colons in one sentence ("notebook: temperature, density or confinement time: which…") — "Which do you think is the hardest to reach on Earth: temperature, density or confinement time? Give a reason."
+
+## Checked
+- Delta review from the PASS at f811d9ee: only change is "your notes" to "your notebook" in the task 4 prompt.
+- Capture opened (stamp matches the hash): fy14-plasma-stage-tarkista-1280-2.
+- New wording renders; no clipping or overflow. Other content and scores carried over, not re-judged.
+
+## Scores
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
