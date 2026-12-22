@@ -1,6 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c9173d86883a5bba
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 31008a6234bba05e
 
-1. Blocking: none.
-2. Checked: Poloidal field box after the helical-field paragraph and before the Formula section; the inductive pulses box before the list of non-inductive drives. Both are one idea, answerable from the paragraph, with answers that repair the misconception.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Diff against origin/main: reflection line in check-explain only. Answerable from the chapter and the student's own answer above; clear English. It asks for the consequence of the drawback, so it extends the task instead of repeating it.
+- Delta review since f811d9ee: "your notes" became "your notebook" in the reflection line of one Tarkista prompt. The word is natural in context and matches the task; no new finding. No captures needed.

@@ -85,6 +85,7 @@
       e.preventDefault();
       const j = window.flJudge(input.value, ans, tol, form.dataset.unit, step, exact);   // virhe.js: the one rule of the check, also used by the grading page (17e)
       if (!j) { out.textContent = msg('check_number'); out.dataset.state = 'hint'; return; }
+      if (j.state === 'hint') { out.textContent = msg('check_unit_unknown'); out.dataset.state = 'hint'; return; }   // a unit virhe.js cannot read (88.1b): no attempt
       tries += 1;
       const { value: v, state, mistake } = j;
       if (state === 'ok') {

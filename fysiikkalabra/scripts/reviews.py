@@ -575,7 +575,7 @@ def published_exercises(folder):
             froms |= {c["to"] for c in ex if c["reviewer"] == name and c["categories"] == TRANSLATED and c["from"] in fi_passed}
         if not froms: return None
         passed[name] = froms | {c["to"] for c in ex if c["reviewer"] == name and c["from"] in froms}
-    log = (git("log", "--format=%H", "-n", "80", "--", courses.exercise_dir(folder).relative_to(ROOT).as_posix(), folder.relative_to(ROOT).as_posix(),
+    log = (git("log", "--format=%H", "-n", str(HISTORY_LIMIT), "--", courses.exercise_dir(folder).relative_to(ROOT).as_posix(), folder.relative_to(ROOT).as_posix(),
                courses.lesson_rel(folder, "answers.py"), *figure_paths(folder)) or "").split()
     for c in log:
         hs = {hash_at(c, folder, "exercises"), hash_at(c, folder, "all")}
@@ -1546,7 +1546,7 @@ def _item_base(kind, iid, lang, frm):
     """The newest commit whose version of the item has hash `frm`, or None."""
     m, key, _ = _item(kind, iid)
     paths = [p.relative_to(ROOT).as_posix() for p in (m.folder(key, lang), m.code_folder(key))]
-    for c in (git("log", "--format=%H", "-n", "80", "--", *paths) or "").split():
+    for c in (git("log", "--format=%H", "-n", str(HISTORY_LIMIT), "--", *paths) or "").split():
         if m.content_hash(key, lang, read=Commit(c).read) == frm: return c
     return None
 
