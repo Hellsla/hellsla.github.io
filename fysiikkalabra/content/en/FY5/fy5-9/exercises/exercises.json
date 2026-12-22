@@ -57,8 +57,8 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.03, "feedback": "Follow the object's path for one period and count how many times it travels one amplitude."},
-        {"value": 0.06, "feedback": "Follow the object's path for one period and count how many times it travels one amplitude."}
+        {"value": 0.03, "feedback": "Follow the body's path for one period and count how many times it travels one amplitude."},
+        {"value": 0.06, "feedback": "Follow the body's path for one period and count how many times it travels one amplitude."}
       ]
     },
     {
