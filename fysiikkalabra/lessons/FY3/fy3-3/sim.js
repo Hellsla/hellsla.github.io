@@ -99,7 +99,7 @@ new p5((p) => {
 
     const k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));
     const ts = (n) => Math.round(n * k);
-    const H = k > 1.2 ? 600 : 550;
+    const H = k > 1.2 ? 620 : 570;
     if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
     scene(T, V, v, W, right, top, bottom, ts);
     speeds(T, ts, H);
@@ -107,11 +107,11 @@ new p5((p) => {
 
   // the speed distribution under the box: how many particles have each speed (in units of the mean speed at 300 K)
   function speeds(T, ts, H) {
-    const X0 = 70, X1 = 470, Y1 = H - ts(52), Y0 = 356, BIN = 0.25, MAX = 4, YM = 30;
+    const X0 = 70, X1 = 470, Y1 = H - ts(52), Y0 = 378, BIN = 0.25, MAX = 4, YM = 30;
     const counts = new Array(MAX / BIN).fill(0), s = Math.sqrt(T / 300);
     for (const q of parts) counts[Math.min(counts.length - 1, Math.floor(q.f / mf * s / BIN))] += 1;
     const x = (u) => X0 + (X1 - X0) * u / MAX, y = (n) => Y1 - (Y1 - Y0) * Math.min(n, YM) / YM;
-    p.noStroke(); p.fill(249, 250, 252); p.rect(0, 328, 600, H - 328);
+    p.noStroke(); p.fill(249, 250, 252); p.rect(0, 350, 600, H - 350);
     p.fill(26, 77, 46, 190);
     counts.forEach((n, i) => { if (n) p.rect(x(i * BIN) + 1, y(n), x(BIN) - x(0) - 2, Y1 - y(n)); });
     p.stroke(60); p.strokeWeight(1.5); p.line(X0, Y1, X1, Y1); p.line(X0, Y1, X0, Y0);
