@@ -32,7 +32,7 @@ Tulostettava A4-sivu `transatlantic-mission-log.html` (16 merkintää, neljä ki
 | 10 | Evidence for your entry: your energy budget table and why you gave some systems more than their minimum. |
 | 11 | Evidence for your entry: your Innovation Canvas and cost table. Mark what is still a guess. |
 | 12 | Prototype changes: your before-and-after table and a picture of each version (objects only, no people). |
-| 13 | Feedback for your entry: the peer review that you got and your section after it. |
+| 13 | Feedback for your entry: the peer review that you got and your section as you changed it after the review. |
 | 15 | Feedback for your entry: one comment from your partner or reader. If it has not arrived yet, add it later. |
 | 16 | When you get a question about your work, note it and your answer for your final entry. |
 
@@ -44,7 +44,7 @@ Tulostettava A4-sivu `transatlantic-mission-log.html` (16 merkintää, neljä ki
 ### Vain avainmerkinnät vaaditaan (päätös 7 / B 542; ei vielä mainissa tätä kirjoitettaessa)
 Arvosanasta ei puhuta opiskelijalle.
 - Mission Control -kortti: What to write down after each lesson, ready to print. → What to write down, and after which lessons, ready to print.
-- Mission Log, How to use it: After each lesson, write the entry for that lesson while it is fresh. → The key entries are those after Lessons 7, 8 and 12 and your final entry in Lesson 16: always write them, while the work is fresh. The other entries are optional, also when the wrap-up of a lesson suggests one.
+- Mission Log, How to use it: After each lesson, write the entry for that lesson while it is fresh. → The key entries are those after Lessons 7, 8 and 12 and your final entry in Lesson 16: always write them, while the work is fresh. The other entries are optional, even if the end of a lesson tells you to write one.
 - Mission Log, Your entries: One entry for each lesson. Date, what you did, what you learned and your evidence. → Date, what you did, what you learned and your evidence. Write the entries for Lessons 7, 8, 12 and 16; the others are optional.
 - L7 wrap-upin otsikko: Wrap-up: Mission Log entry 1 → Wrap-up: Mission Log entry
 - L7 wrap-up: Write your first Mission Log entry in your notebook. → Write your Mission Log entry in your notebook. (L1 sanoo jo "first entry".)

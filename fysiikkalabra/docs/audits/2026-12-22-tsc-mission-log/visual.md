@@ -21,3 +21,25 @@ CONTENT-HASH: commit 6a7e8c0a (the packet names no lesson hash; unchanged during
 
 ## Scores
 illustrations n/a · typography 4 · English 4 · accessibility 4
+
+---
+
+## Delta review, commit 0a66d8a1 (replaces the FAIL above)
+
+VERDICT: PASS
+CONTENT-HASH: commit 0a66d8a1
+
+Both P1s are fixed: the L1 row now follows the challenge steps, where the research question is written; the L4 row asks only to keep the card and add the answers later. The earlier P2s on L5, L6, L8 and L10 and the P3 on L8's wrap-up are fixed; the L13 and L15 rows no longer repeat the wrap-up question.
+
+### Blocking
+None.
+
+### Remaining
+- [P2] Mission Log "How to use it": "optional, also when the wrap-up of a lesson suggests one" is weaker than what the wrap-ups say ("Write your entry in your notebook"), so a student may read two different rules. Fix: "... optional, even if the end of a lesson tells you to write one."
+- [P2] unchanged: `.ml-add` is wider than the reading column at 1280 px (shared CSS, separate PR).
+- [P3] L13 row: "your section after it" is unclear. Fix: "your section as you changed it after the review".
+
+### Checked
+- Own 390 px captures from site/: rows of L1, L4, L5, L13, L15, L16; L7 wrap-up; Mission Log intro and entry lead; Mission Control card.
+- Updated log-1280 and l08-wrapup-390.
+- Diff 6a7e8c0a..0a66d8a1 for all reworded texts (L6, L7, L8, L10, L12 rows from the diff); no clipping or overflow in the captures opened. Print layout not rechecked.
