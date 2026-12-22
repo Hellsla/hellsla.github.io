@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 30715bc328c977a1
+CONTENT-HASH: 8fe02a904d7f4acf
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig-1 (implanter, 390 px) — labels $U$, $d$, $r$ are small at phone width — enlarge the type slightly if the figure is redrawn.
-- [Minor] fig-4 (spectrum) — the "visible" band label is tiny and grey — raise contrast.
-- [Minor] captures — the shots are the Finnish page (content/fi/.../shots; none for en) — the English page was judged from the packet text and the identical layout; a layout-only carry applies.
+- [Minor] solutions.md, "Amount of aluminium" (1280-1, 390-1, 360-1) — the second formula starts with `\cdot`, which KaTeX then sets as a unary sign: "10⁴ m ·150", with a word space before the dot and none after it; visible on desktop too — begin the second formula with `{}\cdot 150 \cdot …` so the dot gets operator spacing (same in the fi and fi-easy files if split alike).
 
 ## Checked
-- contact-1 (opening, task, aligned Formula/Substitution blocks of a-d)
-- fig-1-390 (implanter), fig-2-390 (selector forces), fig-4-390 (spectrum), fig-6-390 (sin θ graph)
-- page-390-8 (part e, reasonableness block)
-- Aligned blocks (Formula, Convert, Substitute, Answer boxed, Reasonableness) read cleanly at 390 px, no clipping seen. Figures 3 and 5 and the stage captures were not opened individually.
+- Delta only: the three split formulas in solutions.md against origin/main; the rest of the page was not re-inspected.
+- Given captures en-360-0, en-390-0, en-360-2, en-390-2; own captures 360-1, 390-1, 1280-0, 1280-1, 1280-2.
+- Ratio and short-circuit formulas wrap cleanly before "≈" at 360/390 px and read as one line at 1280 px; no horizontal overflow at 360, 390 or 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

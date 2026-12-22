@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 97c516b0e2108e09
+CONTENT-HASH: 6a25badf2e4e8caf
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy7-s4-spectrum (task figure) — the "näkyvä" label is small and grey at 390 px; darken or enlarge slightly.
-- [Minor] solutions s3 d, s5 d — long running-text chains and chain starts noted earlier (queue 5d) still stand.
-- [Minor] fy7-s5-graph — fitted line passes through the origin beyond the data without dashing; consider dashing the extrapolated part (0 to 410 nm).
+- [Minor] solutions.md line 193 (Alumiinin määrä) — the second formula starts with `\cdot`, so KaTeX treats it as a leading sign: "·150" has no space after the dot, visible at 360/390 px and in mid-line at 1280 px ("m ·150"). — Write `${}\cdot 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$`.
 
 ## Checked
-- No fi-easy captures exist; the fi captures are current (stamp b1adef22…) and fi-easy shares the figures. Judged the fi-easy Kaava source (aligned blocks of s1 b–d, s2 b/c, s3 a, s5 b) against the fi page.
-- Opened: top-390, fig-1-390 (ioni-istutin set-up), fig-2-390 (valitsin forces: F red, v blue, E brown, B green, all distinct), fig-4-390 (spectrum), fig-6-390 (graph, points vs line, axes with units), stage-fy7-s1-390-10 (opened criteria), contact-4 (solutions open: aligned Kaava blocks at `=`, wrapped substitutions, answer boxes, no clipping or overflow).
-- Figures 3 and 5 only via contact sheets.
+- Delta: the three split formulas (diff against origin/main); nothing else judged.
+- fi-easy-360-0, -390-0 (isotope ratio), fi-easy-360-2, -390-2 (short-circuit force): wrap before ≈, readable.
+- Own captures of the built page: Alumiinin määrä at 360, 390, 1280 px (wraps before the dot); the other two splits at 1280 px, one line, reading naturally.
+- Page horizontal overflow 0 px at 360, 390, 1280.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4
