@@ -38,7 +38,16 @@
     return e;
   }
   function svgEl(tag, attrs) { var e = document.createElementNS("http://www.w3.org/2000/svg", tag), k; for (k in attrs) e.setAttribute(k, attrs[k]); return e; }
-  function say(msg, cls) { var t = $("tila"); t.textContent = msg || ""; t.className = "status" + (cls ? " " + cls : ""); }
+  /* #tila on ruudunlukijan alue (paikallaan, ei näy). Näkyvä kopio (aria-hidden) menee tekstivirtaan käytetyn kohdan (after) jälkeen. */
+  var note = el("p", { "aria-hidden": "true" });
+  function say(msg, cls, after) {
+    var t = $("tila"); t.textContent = msg || ""; t.className = "status" + (cls ? " " + cls : "");
+    note.textContent = t.textContent; note.className = "near " + t.className;
+    if (!msg) { note.remove(); return; }
+    var a = after || document.activeElement;
+    if (!a || a === document.body) a = $("tallennusinfo");
+    a.after(note);
+  }
   function uid() { return "r" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
 
   /* ---- tallennus ---- */
@@ -100,7 +109,7 @@
       card.appendChild(dl);
       var b = el("button", { type: "button", "class": "alt", text: "Lisää tutkintatauluun" });
       b.setAttribute("aria-label", "Lisää " + e[0] + " tutkintatauluun");
-      b.addEventListener("click", function () { addRow(e[0]); });
+      b.addEventListener("click", function () { addRow(e[0], b); });
       card.appendChild(b);
       box.appendChild(card);
     });
@@ -150,7 +159,7 @@
     var del = el("button", { type: "button", "class": "danger", text: "Poista rivi" });
     del.addEventListener("click", function () {
       if (del.getAttribute("data-sure") !== "1") { del.setAttribute("data-sure", "1"); del.textContent = "Varmista poisto"; return; }
-      taulu = taulu.filter(function (r) { return r !== row; }); save(); renderTable(); say("Rivi poistettu.");
+      var i = taulu.indexOf(row); taulu = taulu.filter(function (r) { return r !== row; }); save(); renderTable(); say("Rivi poistettu.", "", i > 0 ? $("rivit").children[i - 1] : $("lisaa-rivi").parentNode);
     });
     del.addEventListener("blur", function () { del.removeAttribute("data-sure"); del.textContent = "Poista rivi"; });
     head.appendChild(del); card.appendChild(head);
@@ -177,12 +186,12 @@
     if (!taulu.length) box.appendChild(el("p", { text: "Ei vielä rivejä." }));
     taulu.forEach(function (r) { box.appendChild(renderRow(r)); });
   }
-  function addRow(ev) {
-    if (taulu.length >= MAXROWS) { say("Rivejä on jo enimmäismäärä.", "err"); return; }
+  function addRow(ev, button) {
+    if (taulu.length >= MAXROWS) { say("Rivejä on jo enimmäismäärä.", "err", button); return; }
     var row = cleanRow({ id: uid(), todiste: ev || "", muokattu: Date.now() });
     taulu.push(row); save(); renderTable();
+    say("Rivi lisätty" + (ev ? " (" + ev + ")" : "") + ".", "", document.querySelector('[data-row="' + row.id + '"] .rowhead'));
     var f = $("f-" + row.id + "-havaittu"); if (f) { f.scrollIntoView({ block: "center" }); f.focus(); }
-    say("Rivi lisätty" + (ev ? " (" + ev + ")" : "") + ".");
   }
 
   /* ---- päiväkirja ---- */
@@ -197,19 +206,19 @@
       var b = el("button", { type: "button", "class": "danger", text: "Poista merkintä" });
       b.addEventListener("click", function () {
         if (b.getAttribute("data-sure") !== "1") { b.setAttribute("data-sure", "1"); b.textContent = "Varmista poisto"; return; }
-        paiv[luku] = paiv[luku].filter(function (x) { return x !== e; }); save(); renderDiary(); say("Merkintä poistettu.");
+        var i = [].indexOf.call(box.children, d); paiv[luku] = paiv[luku].filter(function (x) { return x !== e; }); save(); renderDiary(); say("Merkintä poistettu.", "", i > 0 ? box.children[i - 1] : $("p-lisaa").parentNode);
       });
       b.addEventListener("blur", function () { b.removeAttribute("data-sure"); b.textContent = "Poista merkintä"; });
       d.appendChild(b); box.appendChild(d);
     });
   }
   function addEntry() {
-    var luku = $("p-luku").value, teksti = $("p-teksti").value.trim();
-    if (!teksti) { say("Kirjoita merkintä ensin.", "err"); return; }
+    var luku = $("p-luku").value, teksti = $("p-teksti").value.trim(), at = $("p-lisaa").parentNode;
+    if (!teksti) { say("Kirjoita merkintä ensin.", "err", at); return; }
     paiv[luku] = paiv[luku] || [];
-    if (paiv[luku].length >= MAXENTRIES) { say("Merkintöjä on jo enimmäismäärä.", "err"); return; }
+    if (paiv[luku].length >= MAXENTRIES) { say("Merkintöjä on jo enimmäismäärä.", "err", at); return; }
     paiv[luku].push(cleanEntry({ id: uid(), aika: Date.now(), tunnus: $("p-tunnus").value.trim(), teksti: teksti }));
-    $("p-teksti").value = ""; save(); renderDiary(); say("Merkintä lisätty.", "ok");
+    $("p-teksti").value = ""; save(); renderDiary(); say("Merkintä lisätty.", "ok", at);
   }
 
   /* ---- vienti ja tuonti ---- */
@@ -220,7 +229,7 @@
   function doExport() {
     var blob = new Blob([JSON.stringify(snapshot(), null, 1)], { type: "application/json" }), url = URL.createObjectURL(blob);
     var a = el("a", { href: url, download: "csi-tutkintakansio.json" }); document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(function () { URL.revokeObjectURL(url); }, 2000); say("Kansio vietiin tiedostoksi.", "ok");
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000); say("Kansio vietiin tiedostoksi.", "ok", $("vie").parentNode);
   }
   function parseImport(text) {
     var d; try { d = JSON.parse(text); } catch (e) { return { err: "Tiedosto ei ole kelvollinen JSON." }; }
@@ -245,12 +254,12 @@
   }
   function onFile(f) {
     if (!f) return;
-    if (f.size > MAXFILE) { say("Tiedosto on liian suuri.", "err"); return; }
+    if (f.size > MAXFILE) { say("Tiedosto on liian suuri.", "err", $("vie").parentNode); return; }
     var rd = new FileReader();
-    rd.onerror = function () { say("Tiedostoa ei voitu lukea.", "err"); };
+    rd.onerror = function () { say("Tiedostoa ei voitu lukea.", "err", $("vie").parentNode); };
     rd.onload = function () {
       var r = parseImport(String(rd.result));
-      if (r.err) { pending = null; $("esikatselu").hidden = true; say(r.err, "err"); return; }
+      if (r.err) { pending = null; $("esikatselu").hidden = true; say(r.err, "err", $("vie").parentNode); return; }
       pending = r; say("");
       $("esi-teksti").textContent = "Tiedostossa on " + r.taulu.length + " riviä tutkintataulussa ja " + r.n + " päiväkirjamerkintää. Yhdistäminen lisää uudet ja korvaa rivin vain, jos tiedoston versio on uudempi.";
       $("esikatselu").hidden = false; $("yhdista").focus();
@@ -265,19 +274,19 @@
     buildMap(); buildCards();
     var s = $("p-luku"); LUVUT.forEach(function (l) { s.appendChild(el("option", { value: l[0], text: l[1] })); });
     s.addEventListener("change", renderDiary);
-    $("lisaa-rivi").addEventListener("click", function () { addRow(selEv); });
+    $("lisaa-rivi").addEventListener("click", function () { addRow(selEv, this); });
     $("p-lisaa").addEventListener("click", addEntry);
     $("vie").addEventListener("click", doExport);
     $("tuo-tiedosto").addEventListener("change", function (e) { onFile(e.target.files[0]); e.target.value = ""; });
-    $("yhdista").addEventListener("click", function () { if (!pending) return; merge(pending); pending = null; $("esikatselu").hidden = true; save(); renderTable(); renderDiary(); say("Tiedosto yhdistettiin.", "ok"); });
-    $("peru").addEventListener("click", function () { pending = null; $("esikatselu").hidden = true; say("Tuonti peruttu."); });
+    $("yhdista").addEventListener("click", function () { if (!pending) return; merge(pending); pending = null; $("esikatselu").hidden = true; save(); renderTable(); renderDiary(); say("Tiedosto yhdistettiin.", "ok", $("vie").parentNode); });
+    $("peru").addEventListener("click", function () { pending = null; $("esikatselu").hidden = true; say("Tuonti peruttu.", "", $("vie").parentNode); });
     $("tyhjenna").addEventListener("blur", function () { this.removeAttribute("data-sure"); this.textContent = "Tyhjennä tämä selain"; });
     $("tyhjenna").addEventListener("click", function () {
       var b = $("tyhjenna");
       if (b.getAttribute("data-sure") !== "1") { b.setAttribute("data-sure", "1"); b.textContent = "Varmista: poistaa kaiken tästä selaimesta"; return; }
       b.removeAttribute("data-sure"); b.textContent = "Tyhjennä tämä selain";
       taulu = []; paiv = {}; if (store) { try { Object.keys(store).filter(function (k) { return k.indexOf("csi:") === 0; }).forEach(function (k) { store.removeItem(k); }); } catch (e) {} }
-      LUVUT.forEach(function (l) { paiv[l[0]] = []; }); renderTable(); renderDiary(); say("Selaimen tallennus tyhjennettiin.", "ok");
+      LUVUT.forEach(function (l) { paiv[l[0]] = []; }); renderTable(); renderDiary(); say("Selaimen tallennus tyhjennettiin.", "ok", b.parentNode);
     });
     renderTable(); renderDiary();
     var h = location.hash.slice(1); if (/^EV-\d\d$/.test(h) && $(h)) select(h, false);

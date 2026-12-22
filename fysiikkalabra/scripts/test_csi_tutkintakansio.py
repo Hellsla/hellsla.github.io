@@ -81,6 +81,9 @@ with sync_playwright() as pw:
     check(page.locator("#tila").inner_text() != "" and page.locator("#esikatselu").is_hidden() and page.locator("#rivit .row").count() == 1, "a foreign file is refused, nothing changes")
     bad.write_text("ei json"); page.set_input_files("#tuo-tiedosto", str(bad))
     check("JSON" in page.locator("#tila").inner_text(), "a broken file is refused")
+    near = page.locator("p.near")   # the visible copy of the message, beside the export/import buttons
+    check(near.count() == 1 and "JSON" in near.inner_text() and near.get_attribute("aria-hidden") == "true"
+          and near.evaluate("e => e.closest('section').id") == "vienti", "the message is shown beside the action, once, hidden from screen readers")
     evil = {"format": "ruukkilabra-csi", "versio": 1, "taulu": [{"id": "x1", "todiste": "<img src=x onerror=window.__pwn=1>", "havaittu": "<b>x</b>", "tukee": ["H9", "H2"], "luotettavuus": 99}], "paivakirja": {}}
     bad.write_text(json.dumps(evil)); page.set_input_files("#tuo-tiedosto", str(bad)); page.locator("#yhdista").click()
     check(page.evaluate("window.__pwn") is None and page.locator("#rivit .row b").count() == 0, "imported text is shown as text, never as HTML")

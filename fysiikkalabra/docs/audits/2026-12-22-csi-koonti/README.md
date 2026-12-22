@@ -4,7 +4,7 @@
 Kurssin otsikon, iskulauseen, lukiokohtaisuuden ja "Pilotti"-huomautuksen sekä kuvauksen; ei yhtään lukua, tehtävää eikä linkkiä Tutkintakansioon (etusivulle tulee CSI-laatta).
 
 ## Kuvat (390 ja 1280 px leveys, tarkkuus 2x)
-Harmaa viiva kuvan sisällä tarkoittaa, että kaksi kohtaa samalta sivulta on liitetty yhteen (ilmoitusrivi on sivun yläosassa).
+Harmaa viiva kuvan sisällä tarkoittaa, että kaksi kohtaa samalta sivulta on liitetty yhteen.
 
 | Tiedostot | Tila |
 |---|---|
@@ -40,8 +40,8 @@ Harmaa viiva kuvan sisällä tarkoittaa, että kaksi kohtaa samalta sivulta on l
 
 Ei kuvattu: rivien ja merkintöjen enimmäismäärän ilmoitukset sekä "Tiedostoa ei voitu lukea."
 
-## Havainto
-Tutkintakansion ilmoitusrivi ("Rivi lisätty", tuontivirheet ym.) on sivun yläosassa eikä seuraa vieritystä, joten alempana toimiva ei näe sitä. Ruudunlukija saa sen. Ei korjattu tässä PR:ssä.
+## Korjaus: ilmoitukset näkyvät toiminnon vieressä
+Aiemmin ilmoitus ("Rivi lisätty", tuontivirheet ym.) näkyi vain sivun yläosassa. Nyt se näkyy tekstivirrassa käytetyn painikkeen tai rivin vieressä eikä peitä mitään. Ruudunlukijan alue on ennallaan (näkymätön), ja näkyvä kopio on siltä piilotettu. Ilmoituskuvat (06, 09, 11, 12, 14, 16, 18–23, 25) ovat nyt sellaisia kuin ruudulla näkyy.
 
 ## Kuvamittarin tekstit, jotka eivät ole B 435:n luettelossa
 Ne eivät näy millään sivulla ennen kuin simulaatio upotetaan. Hyväksytty muoto oli "Osoita mitattavan matkan alku- ja loppupiste."; koodissa se on kaksi riviä (`seuraava_alku`, `seuraava_loppu`).
