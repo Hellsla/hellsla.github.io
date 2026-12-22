@@ -117,3 +117,20 @@ Testit korjausten mukana: `test_valmentaja_steps.py` (1), `test_valmentaja_coach
 3. **Pankin paluulinkki korkeammaksi (12)?** Suositus: kyllä.
 4. **Tummemmat tekstivärit FY9-kuviin (5)?** Suositus: kyllä, kuvat ennen ja jälkeen nähtäväksi.
 5. **Pitkien laskurivien uudelleenrivitys (6)?** Suositus: kyllä, erikseen ja vähitellen; muut PR:t eivät odota sitä.
+
+## Ennen–jälkeen (G2 ja G5, tehty vain paikallisesti)
+
+G2:lle ja G5:lle ei ole haaraa eikä PR:ää GitHubissa. Muutokset ovat talteen patch-tiedostoina:
+`patchit/G2.patch` (pohja `main` 6313c169) ja `patchit/G5.patch` (sama pohja). G1 on PR #1850.
+
+| Opettajan päätös | Kuvat (ennen vasemmalla) |
+|---|---|
+| Ei vaihenappeja teorian johdoissa | `kuvat/1-vaihenapit-390.png`, `-1280.png` (fy9-sahkokentta) |
+| Päättyneen kokeen valitsematon tehtävä: katkoreuna, ei haalistusta | `kuvat/2-paattynyt-koe-390.png`, `-1280.png` (fy9-harjoituskoe) |
+| Pankin paluulinkki 40 px | `kuvat/3-paluulinkki-390.png`, `-1280.png` (fy9-mittaaminen-pankki) |
+| Kuvien pienet tekstit tummemmiksi (G5) | `kuvat/5-kuvavarit-390.png`, `-1280.png` (kaksi eniten muuttunutta kuvaa yksiköistä koe, harjoituskoe, lampo, moderni; suomi) |
+
+G2: `test_valmentaja_steps`, `test_koetila`, `test_valmentaja_coach` ja `test_pankki` läpäisivät.
+G5: neljän yksikön esikatselu rakentui; testejä ja asettelutarkistusta ei ole ajettu. G5 muuttaa
+`unit.md`- ja `solutions.md`-tiedostoja, joten se vanhentaa katselmoinnit ja vaatii opettajan
+kuvahyväksynnän (`teacher-figure`) ennen julkaisua.

@@ -1,0 +1,73 @@
+diff --git a/fysiikkalabra/scripts/build.py b/fysiikkalabra/scripts/build.py
+index 5a3c55da..4b8a9b02 100644
+--- a/fysiikkalabra/scripts/build.py
++++ b/fysiikkalabra/scripts/build.py
+@@ -1348,7 +1348,7 @@ def build_pankki(lang, out, unit_pub):
+             if t.get("figure"): copy_pics(uid, [json.dumps({"figure": t["figure"]})])
+         name = f"{uid}-pankki.html"; code = d["course"]
+         body = (f'<header class="practice-head"><span class="eyebrow ch-no">{esc(code)} · {T("site.chapter_n", n=units.number(uid))}</span><h1>{esc(d["title"])}</h1>'
+-                f'<p class="kt-abitti"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
++                f'<p class="kt-abitti bank-back"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
+                 f'<section class="stage bank-stage" id="pankki">{"".join(cards)}</section>')
+         html = (texts(tpl).replace("{{title}}", esc(f'{d["title"]} · {T("coach.heat_h")}')).replace("{{course}}", code).replace("{{notice}}", "")
+                 .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
+diff --git a/fysiikkalabra/scripts/test_valmentaja_steps.py b/fysiikkalabra/scripts/test_valmentaja_steps.py
+index b6b8ea31..d867469a 100644
+--- a/fysiikkalabra/scripts/test_valmentaja_steps.py
++++ b/fysiikkalabra/scripts/test_valmentaja_steps.py
+@@ -70,6 +70,10 @@ with sync_playwright() as p:
+            and all(chips.nth(i).get_attribute("aria-pressed") == "false" for i in range(9)) and chips.nth(5).inner_text() == "Sijoitus" and chips.nth(0).inner_text() == "Tehtävän tulkinta", chips.all_inner_texts())
+     expect("the row is inside the solution box, after its steps", pg.evaluate("(() => { const r = document.querySelector('[id=\"nosturi\"] .hardstep'); return r.parentElement.matches('details.solution') && !!r.previousElementSibling; })()"))
+     expect("an open solution alone writes nothing", pg.evaluate(STORE) is None)
++    th = ctx.new_page(); th.goto(BASE + "fy9-sahkokentta.html")
++    th.evaluate("document.querySelectorAll('details.johda-sol').forEach((d) => { d.open = true; })"); th.wait_for_timeout(300)
++    expect("a theory derivation gets no row (76.5-G)", th.locator("details.johda-sol").count() > 0 and th.locator(".johda-sol .hardstep").count() == 0, th.locator("details.johda-sol").count())
++    th.close()
+     chips.nth(5).click()
+     expect("a chip pressed: pressed, and kept in steps (the log untouched)", chips.nth(5).get_attribute("aria-pressed") == "true" and pg.evaluate(STORE) == {"v": 1, "log": [], "steps": {"fy9-voimat#nosturi": ["sijoitus"]}}, pg.evaluate(STORE))
+     chips.nth(2).focus(); pg.keyboard.press("Space")
+diff --git a/fysiikkalabra/templates/koetila.js b/fysiikkalabra/templates/koetila.js
+index 2859008f..79a06fa1 100644
+--- a/fysiikkalabra/templates/koetila.js
++++ b/fysiikkalabra/templates/koetila.js
+@@ -233,7 +233,7 @@
+   cards.forEach((c) => { restore(c.el, (rec.ans || {})[c.id]); });
+   cards.forEach((c) => {
+     if (counted(c)) return;
+-    c.el.classList.add('kt-off');
++    c.el.classList.add('kt-off', 'kt-past');
+     c.el.querySelectorAll('.rubric input').forEach((i) => { i.disabled = true; });
+     const h = c.el.querySelector('h3'); if (h) h.append(' ', el('span', 'kt-tag', T.unchosen));
+   });
+diff --git a/fysiikkalabra/templates/site.css b/fysiikkalabra/templates/site.css
+index 6f326b2b..2128be87 100644
+--- a/fysiikkalabra/templates/site.css
++++ b/fysiikkalabra/templates/site.css
+@@ -525,6 +525,7 @@ p.sol-answer{display:inline-block;margin:.1rem 0 .5rem;padding:.35rem .9rem;back
+ .rutiini-kortti .steps .eq-chain .katex{white-space:normal}   /* a long row of a routine's model solution may break after an operator (46.9: FY9's products with units at 360 px; the global .katex nowrap held it on one line) */
+ @media (max-width:389px){.rutiini-kortti .steps .katex{font-size:1.1em}}   /* a routine's model solution on the narrowest phone: KaTeX's 1.21em is 1.1em (18.7 px, over the 17 px text) because this page has no lesson.js to give a too-wide inline formula its own scrolling line; the cm²→m² chain was 14 px too wide (fy1-rutiinit, main run 49294380967; the page draws its tasks at random, so only some runs met it) */
+ @media (max-width:30rem){.kr-open>.kr-open-body{padding-left:.5rem}.kr-open-body .katex-display>.katex{font-size:.95em}}   /* a phone: an opened solution's text and display formulas use the width the indent took (transatlantic-lesson-8/9, 390 px) */
++p.bank-back>a{display:inline-flex;align-items:center;min-height:40px}
+ p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is a line of text, not wider than a reading column (1024-1920 px) */
+ .ml-entry{max-width:44rem}
+ 
+@@ -2804,6 +2805,7 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
+ .kt-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.3rem 0 .8rem}
+ .kt-current{outline:2px solid var(--accent-deep);outline-offset:3px}
+ .kt-off{opacity:.7}
++.kt-off.kt-past{opacity:1;border:2px dashed var(--ink-2)}   /* ended: read as the other tasks (contrast, 76.5-G); the edge and the tag say it was not chosen */
+ .kt-tag{margin-left:.4rem;padding:.1rem .5rem;border:1px solid var(--ink-2);border-radius:999px;font:600 var(--fs-small) var(--sans);color:var(--ink-2);white-space:nowrap}
+ .kt-num{display:flex;align-items:center;gap:.5rem;margin:.6rem 0}
+ .kt-num input{min-height:44px;max-width:12rem}
+diff --git a/fysiikkalabra/templates/valmentaja.js b/fysiikkalabra/templates/valmentaja.js
+index a42a8baf..e8cfbd67 100644
+--- a/fysiikkalabra/templates/valmentaja.js
++++ b/fysiikkalabra/templates/valmentaja.js
+@@ -110,6 +110,7 @@
+     const box = e.target;
+     if (!unit || !box || !box.matches || !box.open || box.querySelector('.hardstep')) return;
+     if (!box.matches('details.solution') && !box.matches('.practice-task > details.reveal')) return;
++    if (box.matches('.johda-sol')) return;   // a theory derivation is not a task (76.5-G)
+     const task = box.closest(TASK); if (!task || !task.id || !read()) return;
+     const k = taskKey(task.id), row = document.createElement('div'), q = document.createElement('p'), chips = document.createElement('div');
+     row.className = 'hardstep'; row.setAttribute('role', 'group'); q.className = 'hardstep-q'; q.id = 'hs-' + task.id; q.textContent = UI.q;
