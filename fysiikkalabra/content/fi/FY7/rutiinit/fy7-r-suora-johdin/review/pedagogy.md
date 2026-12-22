@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b0095d962fe4f2de
+CONTENT-HASH: ae23b81bb2866081
 
 ## Blocking
 - none
@@ -9,4 +9,4 @@ CONTENT-HASH: b0095d962fe4f2de
 - 'Järkevyys' lines give general trends rather than check the result.
 
 ## Checked
-Delta diff from 92c4cadd: only the constant for pi in the formulas (3.1416) and one recomputed virta test case (4.33 to 4.34). No student-facing pedagogy changes; previous findings stand.
+Delta: fi and fi-easy etaisyys question now says "johtimen aiheuttama magneettivuon tiheys". It correctly separates the wire's field from the Earth's; wording stays clear. Previous findings stand.
