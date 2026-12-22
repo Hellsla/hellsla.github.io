@@ -1,6 +1,6 @@
 # 86.10: FY7:n numerotehtävien virhevihjeet, ehdotus opettajalle (2026-12-22, vaihe 1, vain docs)
 
-**274 virhearvoa 202 numerotehtävään, 164 eri vihjetekstiä (fi, en, fi-easy).** Mitään sisältöä, sivua tai yhteistä tiedostoa ei ole muutettu. Vasta hyväksytyt vihjeet viedään tehtävien `mistakes`-kenttiin (sama muoto kuin PR #1750:ssä FY4:lle; toimii ilman virhemoottoria #1736).
+**274 virhearvoa 202 numerotehtävään, 167 eri vihjetekstiä (fi, en, fi-easy).** Mitään sisältöä, sivua tai yhteistä tiedostoa ei ole muutettu. Vasta hyväksytyt vihjeet viedään tehtävien `mistakes`-kenttiin (sama muoto kuin PR #1750:ssä FY4:lle; toimii ilman virhemoottoria #1736).
 
 ## Näin luet
 
@@ -104,7 +104,7 @@
 | T081 | Jaoit väärin päin. Kirjoita aaltoliikkeen perusyhtälö ja ratkaise siitä aallonpituus. | You divided the wrong way round. Write the wave equation and solve it for the wavelength. | Jaoit väärin päin. Kirjoita aaltoliikkeen perusyhtälö. Ratkaise aallonpituus. |
 | T082 | Laskit edestakaisen matkan. Signaali kulkee vain yhteen suuntaan. | You used the there-and-back distance. The signal travels one way only. | Laskit matkan kahteen kertaan. Signaali kulkee vain yhteen suuntaan. |
 | T083 | Sijoitit lämpötilan celsiusasteina. Wienin siirtymälaissa lämpötila on absoluuttinen lämpötila. | You put the temperature in degrees Celsius. Wien's displacement law uses the absolute temperature. | Käytit celsiusasteita. Wienin laissa lämpötila pitää antaa kelvineinä. |
-| T084 | Laske huipun aallonpituus erikseen kummassakin lämpötilassa ja vertaa niitä. Lämpötilaeroa ei voi sijoittaa suoraan lakiin. | Find the peak wavelength at each temperature separately and compare them. A temperature difference cannot be put straight into the law. | Laske aallonpituus molemmissa lämpötiloissa erikseen. Vertaa niitä. Älä sijoita lämpötilaeroa. |
+| T084 | Laske huipun aallonpituus erikseen kummassakin lämpötilassa ja vertaa niitä. | Find the peak wavelength at each temperature separately and compare them. | Laske aallonpituus molemmissa lämpötiloissa erikseen. Vertaa niitä. |
 | T085 | Tämä on tehtävässä annettu virheellinen ratkaisu. Missä yksikössä lämpötilan pitää olla Wienin laissa? | This is the faulty solution given in the task. In which unit must the temperature be in Wien's law? | Tämä on tehtävän väärä ratkaisu. Missä yksikössä lämpötilan pitää olla? |
 | T086 | Käytit välin väärää päätä. Kumpi aallonpituus vastaa korkeinta lämpötilaa? | You used the wrong end of the range. Which wavelength corresponds to the highest temperature? | Käytit välin väärää päätä. Kumpi aallonpituus vastaa kuumempaa kappaletta? |
 | T087 | Aika kattaa koko edestakaisen matkan. Kysytään etäisyyttä yhteen suuntaan. | The time covers the whole trip there and back. The question asks for the one-way distance. | Aika on edestakaisen matkan aika. Kysytään matkaa yhteen suuntaan. |
@@ -127,7 +127,7 @@
 | T104 | Säde taittuu rajapinnoissa. Käytä kummassakin kerroksessa sen omaa kulmaa. | The ray refracts at the boundaries. Use each layer's own angle. | Säde taittuu rajapinnoissa. Käytä kummassakin kerroksessa sen omaa kulmaa. |
 | T105 | Laskit kulmat yhteen, mutta yksi vaihe puuttuu: miten prisman huippukulma vaikuttaa poikkeamaan? | You added the angles, but one step is missing: how does the apex angle of the prism affect the deviation? | Yksi vaihe puuttuu. Miten prisman huippukulma vaikuttaa poikkeamaan? |
 | T106 | Tämä on säteen kääntymiskulma. Kysytään kulmaa vastapisteen suunnasta. | This is the angle through which the ray has turned. The question asks for the angle from the antisolar point. | Tämä on säteen kääntymiskulma. Kysytään kulmaa vastapisteestä. |
-| T107 | Piirrä tilanne: vastapiste on horisontin alapuolella. Lisätäänkö vai vähennetäänkö sen syvyys? | Draw the situation: the antisolar point is below the horizon. Is its depth added or subtracted? | Piirrä kuva. Vastapiste on horisontin alla. Lisätäänkö vai vähennetäänkö kulma? |
+| T107 | Piirrä tilanne: vastapiste on horisontin alapuolella. Lisätäänkö vai vähennetäänkö sen syvyys? | Draw the situation: the antisolar point is below the horizon. Is its depth added or subtracted? | Piirrä kuva. Vastapiste on horisontin alapuolella. Lisätäänkö vai vähennetäänkö tämä kulma? |
 | T108 | Tämä on yhden värin koko kulkuaika. Kysytään värien saapumisaikojen eroa. | This is the whole travel time of one colour. The question asks for the difference between the arrival times. | Tämä on yhden värin koko aika. Kysytään aikojen eroa. |
 | T109 | Tämä on taitekulma ensimmäisessä pinnassa. Toisen pinnan normaali on eri suuntaan: piirrä prisma ja normaalit. | This is the angle of refraction at the first face. The normal of the second face points elsewhere: draw the prism and the normals. | Tämä on ensimmäisen pinnan taitekulma. Toisen pinnan normaali on eri suuntaan. Piirrä kuva. |
 | T110 | Tämä on kaaren kulma vastapisteestä. Missä vastapiste on, kun Aurinko on horisontin yläpuolella? | This is the angle of the bow from the antisolar point. Where is the antisolar point when the Sun is above the horizon? | Tämä on kaaren kulma vastapisteestä. Missä vastapiste on? |
@@ -144,7 +144,7 @@
 | T121 | Käytit väärää funktiota. Hilayhtälössä kulma mitataan keskimaksimin suunnasta: mikä funktio siinä on? | You used the wrong function. In the grating equation the angle is measured from the central maximum: which function does it contain? | Käytit väärää funktiota. Mikä funktio hilayhtälössä on? |
 | T122 | Tarkista kertaluku k. Se kuuluu hilayhtälöön mukaan. | Check the order k. It belongs in the grating equation. | Tarkista kertaluku k. Se kuuluu hilayhtälöön. |
 | T123 | Käytit kosinia. Tarkista hilayhtälö. | You used the cosine. Check the grating equation. | Käytit kosinia. Tarkista hilayhtälö. |
-| T124 | Ratkaisit hilavakion väärin. Hilavakion on oltava suurempi kuin aallonpituuden tässä kulmassa. | You solved for the grating spacing wrongly. At this angle the spacing must be larger than the wavelength. | Ratkaisit hilavakion väärin. Hilavakio on suurempi kuin aallonpituus. |
+| T124 | Ratkaisit hilavakion väärin. Tässä kulmassa hilavakion on oltava suurempi kuin aallonpituus. | You solved for the grating spacing wrongly. At this angle the spacing must be larger than the wavelength. | Ratkaisit hilavakion väärin. Hilavakio on suurempi kuin aallonpituus. |
 | T125 | Kertaluku on kokonaisluku, ja sinin arvo voi olla enintään 1. Kumpaan suuntaan pyöristetään? | The order is a whole number and a sine is at most 1. Which way must you round? | Kertaluku on kokonaisluku. Sini on enintään 1. Kumpaan suuntaan pyöristät? |
 | T126 | Tämä on kaikkien maksimien lukumäärä. Kysytään suurinta kertalukua. | This is the number of all the maxima. The question asks for the highest order. | Tämä on kaikkien maksimien määrä. Kysytään suurinta kertalukua. |
 | T127 | Tämä on suurin kertaluku. Maksimeja on keskimaksimin molemmin puolin. | This is the highest order. There are maxima on both sides of the central one. | Tämä on suurin kertaluku. Pisteitä on keskikohdan molemmin puolin. |
@@ -165,7 +165,7 @@
 | T142 | Kosinia ei ole korotettu toiseen potenssiin. Malusin laki koskee intensiteettiä, ei sähkökentän amplitudia. | The cosine is not squared. Malus's law is about intensity, not the amplitude of the electric field. | Kosinia ei ole korotettu toiseen. Malusin laki koskee intensiteettiä. |
 | T143 | Käytit siniä. Mieti, paljonko valoa pääsee läpi, kun suunnat ovat samat: millä funktiolla se toteutuu? | You used the sine. Think about how much light gets through when the directions coincide: which function gives that? | Käytit siniä. Mieti, mitä tapahtuu, kun suunnat ovat samat. Millä funktiolla valo pääsee silloin läpi? |
 | T144 | Tämä kulma on mitattu pinnasta tai suhde on väärin päin. Kirjoita Brewsterin laki ja tarkista, mistä aineesta valo tulee. | This angle is measured from the surface, or the ratio is inverted. Write Brewster's law and check which material the light comes from. | Kulma on mitattu pinnasta tai suhde on väärin päin. Kirjoita Brewsterin laki. Mistä aineesta valo tulee? |
-| T145 | Tämä on kokonaisheijastuksen rajakulman lauseke. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on? | This is the expression for the critical angle of total internal reflection. Brewster's angle is a different effect: which trigonometric function is in its law? | Tämä on rajakulman kaava. Brewsterin kulma on eri asia. Mikä funktio Brewsterin laissa on? |
+| T145 | Tämä on laskettu kokonaisheijastuksen rajakulman kaavalla. Brewsterin kulma on eri ilmiö: mikä trigonometrinen funktio sen laissa on? | This was found with the formula for the critical angle of total internal reflection. Brewster's angle is a different effect: which trigonometric function is in its law? | Tämä on laskettu rajakulman kaavalla. Brewsterin kulma on eri asia. Mikä funktio Brewsterin laissa on? |
 | T146 | Malusin laissa kosini on toisessa potenssissa. Mitä siitä seuraa kulmaa ratkaistaessa? | In Malus's law the cosine is squared. What does that mean when you solve for the angle? | Malusin laissa kosini on toisessa potenssissa. Mitä pitää tehdä, kun ratkaiset kulman? |
 | T147 | Tarkista Brewsterin lain funktio. Aineen taitekerroin on vähintään 1. | Check the function in Brewster's law. A refractive index is at least 1. | Tarkista Brewsterin lain funktio. Taitekerroin on vähintään 1. |
 | T148 | Tämä on Brewsterin kulma eli tulokulma. Kysytään taittuneen säteen kulmaa lasissa. | This is Brewster's angle, the angle of incidence. The question asks for the angle of the refracted ray in the glass. | Tämä on tulokulma. Kysytään taittuneen säteen kulmaa lasissa. |
@@ -185,6 +185,9 @@
 | T162 | Tämä on tehtävässä annettu virheellinen päätelmä. Desibeli on logaritminen asteikko. | This is the faulty reasoning given in the task. The decibel is a logarithmic scale. | Tämä on väärä päätelmä. Desibeli on logaritminen asteikko. |
 | T163 | Myös liitokset vaimentavat valoa. Paljonko vaimennusta jää itse kuidulle? | The joints attenuate the light too. How much attenuation is left for the fibre itself? | Liitokset vaimentavat myös. Paljonko vaimennusta jää kuidulle? |
 | T164 | Oletit, että teho on suoraan verrannollinen taajuuteen. Miten induktiojännite ja teho riippuvat taajuudesta? | You assumed the power is proportional to the frequency. How do the induced voltage and the power depend on frequency? | Oletit, että teho kasvaa samassa suhteessa taajuuden kanssa. Miten jännite ja teho riippuvat taajuudesta? |
+| T165 | Jaoit kateetit väärin päin. Piirrä kolmio ja merkitse kysytty kulma: kumpi etäisyys on sen vastainen kateetti? | You divided the legs the wrong way round. Draw the triangle and mark the angle asked for: which distance is opposite to it? | Jaoit sivut väärin päin. Piirrä kolmio ja merkitse kysytty kulma. Kumpi etäisyys on kulmaa vastapäätä? |
+| T166 | Kateettien suhde on väärin päin. Piirrä kolmio ja merkitse annettu kulma: kumpi kenttä on sen vastainen kateetti? | The ratio of the legs is the wrong way round. Draw the triangle and mark the given angle: which field is opposite to it? | Sivujen suhde on väärin päin. Piirrä kolmio ja merkitse annettu kulma. Kumpi kenttä on kulmaa vastapäätä? |
+| T167 | Käytit väärää trigonometrista funktiota. Piirrä kolmio ja merkitse annettu kulma: mikä kolmion sivu on pystykomponentti ja mikä kysytty kenttä? | You used the wrong trigonometric function. Draw the triangle and mark the given angle: which side is the vertical component and which is the field asked for? | Käytit väärää funktiota. Piirrä kolmio ja merkitse kulma. Mikä sivu on pystykomponentti ja mikä on kysytty kenttä? |
 
 ## Taulukko 2: tehtävät ja virhearvot
 
@@ -198,7 +201,7 @@
 | fy7-1-L1-08 | Kuinka suuri on kentän pystykomponentti mikrotesloina? | 51,4 µT | 12,82 µT → T001 |
 | fy7-1-L2-01 | Kuinka monta astetta pohjoisesta itään kompassin neula kääntyy? | 60,8° | 29,25° → T003 |
 | fy7-1-L2-02 | Kuinka suuri on Maan magneettikentän magneettivuon tiheys mikrotesloina? | 49,7 µT | 65 µT → T002<br>13 µT → T004 |
-| fy7-1-L2-03 | Kuinka suuri on kentän magneettivuon tiheys mikrotesloina? | 53,4 µT | 231,2 µT → T001 |
+| fy7-1-L2-03 | Kuinka suuri on kentän magneettivuon tiheys mikrotesloina? | 53,4 µT | 231,2 µT → T167 |
 | fy7-1-L2-07 | Opiskelija laskee neulan kääntymiskulman kateetit väärin päin. Laske oikea kulma. | 65° | 25,02° → T005 |
 | fy7-1-L2-08 | Anna vastauskenttään neulan kääntymiskulma asteina. | 53,1° | 36,87° → T003 |
 | fy7-1-L3-01 | Mihin suuntaan kompassin neulan pohjoispää osoittaa? | −11 µT | 39 µT → T006 |
@@ -230,7 +233,7 @@
 | fy7-3-L2-02 | Kuinka kaukana johtimesta sen magneettivuon tiheys on yhtä suuri kuin Maan magneettikentän vaakakomponentti $14\,\mu\text{T}$? | 8,6 cm | 53,86 cm → T021 |
 | fy7-3-L2-03 | Kuinka suuri on magneettivuon tiheys käämin keskellä, kun siinä kulkee virta $2{,}0\,\text{A}$? | 2,5 mT | 1,25 mT → T022<br>5 mT → T022 |
 | fy7-3-L2-04 | Kuinka suuri on magneettivuon tiheys johtimien puolivälissä? | 80 µT | 0 µT → T023<br>40 µT → T024 |
-| fy7-3-L3-01 | Kuinka suuri virta johtimessa kulkee? | 2 A | 6,062 A → T003<br>3,5 A → T025<br>1,75 A → T026 |
+| fy7-3-L3-01 | Kuinka suuri virta johtimessa kulkee? | 2 A | 6,062 A → T166<br>3,5 A → T025<br>1,75 A → T026 |
 | fy7-3-L3-02 | Magneettikuvauslaitteen suprajohtava käämi tuottaa sisälleen magneettikentän $1{,}5\,\text{T}$. | 15 km | 4,775 km → T027<br>30 km → T022 |
 | fy7-3-L3-03 | Missä kohdassa johtimien välissä niiden yhteinen magneettikenttä on nolla? | 4 cm | 6 cm → T028<br>5 cm → T029 |
 | fy7-3-L3-05 | Kasvaako kenttä, pieneneekö se vai pysyykö se ennallaan? | 5,3 mT | 6,386 mT → T030<br>5,806 mT → T031<br>21,11 mT → T032 |
@@ -398,7 +401,7 @@
 |---|---|---|---|
 | fy7-13-L1-02 | Kuinka suuressa kulmassa keskimaksimin suunnasta on ensimmäisen kertaluvun maksimi? | 18,97° | 71,03° → T121 |
 | fy7-13-L1-03 | Kuinka suuri on valon aallonpituus? | 625 nm | 1250 nm → T122 |
-| fy7-13-L1-04 | Kuinka suuressa kulmassa keskimaksimin suunnasta maksimi on? | 14,04° | 75,96° → T003 |
+| fy7-13-L1-04 | Kuinka suuressa kulmassa keskimaksimin suunnasta maksimi on? | 14,04° | 75,96° → T165 |
 | fy7-13-L1-05 | Kuinka suuri on hilavakio? | 1,69 µm | 0,6827 µm → T123<br>0,2371 µm → T124 |
 | fy7-13-L1-07 | Kuinka suuressa kulmassa keskimaksimin suunnasta toisen kertaluvun maksimi on uudella hilalla? | 32,14° | 15,43° → T122 |
 | fy7-13-L1-08 | Mikä on suurin kertaluku $k$, jonka maksimi vielä syntyy? | 4  | 5 → T125<br>9 → T126 |
