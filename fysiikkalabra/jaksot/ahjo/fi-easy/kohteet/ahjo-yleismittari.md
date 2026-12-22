@@ -6,11 +6,11 @@
 
 ### Kokeile
 
-Kytke punainen LED ja $330\,\Omega$:n vastus paristokoteloon. Mittaa jännite rinnan. Mittaa virta sarjassa. Siirrä ensin punainen johto virran reikään, jos se on erillinen. Käännä valitsin mA-alueelle (Työvaiheet 3–6). Arvioi, kuinka kauan paristo kestää.
+Kytke punainen LED ja $330\,\Omega$:n vastus paristokoteloon. Mittaa jännite rinnan. Mittaa virta sarjassa. Siirrä ensin punainen johto mA-reikään, jos se on erillinen. Älä käytä 10 A:n reikää. Käännä valitsin mA-alueelle (Työvaiheet 3–6). Arvioi, kuinka kauan paristo kestää.
 
 ### Muokkaa
 
-Vaihda LEDin ja vastuksen tilalle summeri. Mittaa summerin virta. Kytke summerin plusjalka mittarin kautta paristokotelon plusnapaan.
+Ota yksi paristo pois ennen vaihtoa. Tee työvaiheet 3–6 uudelleen. Vaihda LEDin ja vastuksen tilalle summeri. Mittaa summerin virta. Kytke summerin plusjalka mittarin kautta paristokotelon plusnapaan.
 
 ### Haasta itsesi
 
@@ -46,7 +46,7 @@ Kun mittaat jännitettä, kytke mittari rinnan mitattavan osan kanssa. Kun mitta
 
 1. Mittaa pariston jännite pikastartin ohjeen mukaan.
 2. Rakenna piiri: paristokotelo, vastus ja LED sarjaan. Tarkista, että LED palaa.
-3. Ota yksi paristo pois. Siirrä punainen johto mittarin mA-reikään. Valitse tasavirran mA-alue.
+3. Ota yksi paristo pois. Siirrä punainen johto mittarin mA-reikään. Valitse tasavirran suurin mA-alue.
 4. Avaa piiri yhdestä kohdasta. Kytke mittari aukkoon niin, että virta kulkee mittarin läpi.
 5. Laita paristo takaisin. Lue virta. Ota paristo pois.
 6. Siirrä punainen johto takaisin V-reikään.

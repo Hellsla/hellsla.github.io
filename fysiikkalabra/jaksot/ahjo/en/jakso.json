@@ -577,7 +577,7 @@
           "start": "Connect an LED and a 330 Ω resistor on the breadboard as in the wiring picture and take the wires to the Arduino's 5V and GND pins. The LED lights when you plug in the USB cable. No program is needed.",
           "levels": {
             "try": "Build the circuit as in the wiring picture. Always make changes with the USB cable unplugged.",
-            "modify": "Add a second LED first in series and then in parallel. In parallel each LED gets its own 330 Ω resistor. In which circuit do the LEDs shine brighter, and why? Finally, replace the 330 Ω resistor with a 1 kΩ resistor and compare the brightness.",
+            "modify": "Add a second LED first in series and then in parallel. In parallel each LED gets its own 330 Ω resistor. In which circuit do the LEDs shine brighter, and why? Finally, replace the 330 Ω resistor in one branch with a 1 kΩ resistor and compare the brightness.",
             "challenge": "Size the series resistor with Ohm's law and compare the measured current with your calculation."
           },
           "output": "A working LED circuit and an observation of the difference between series and parallel.",
@@ -590,7 +590,7 @@
           "needs": [
             "Arduino Uno and USB cable (as a power source only)",
             "breadboard and 4–6 wires",
-            "two LEDs and two 330 Ω resistors",
+            "two red LEDs and two 330 Ω resistors",
             "multimeter for the challenge",
             "a 1 kΩ resistor"
           ],
@@ -821,7 +821,7 @@
           ],
           "peer": "Add one idea you did not choose to the class's shared idea bank. Someone else may need it.",
           "goal": "You plan a small device: the problem, the measure of success and the supplies.",
-          "predict": "Predict which part of your plan will turn out hardest to build.",
+          "predict": "Predict which part of the mini project will turn out hardest.",
           "decide": "Choose the problem and the measure of success, and decide what you leave out. Write your reasons in the journal.",
           "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Put the mini project options and the students' earlier work on show. Set aside time for approving the plans."}
         },
@@ -952,7 +952,7 @@
           "trying out and developing solutions",
           "documenting the work and assessing your own learning"
         ],
-        "note": "Technical flair or a working device alone does not decide the assessment. A failed attempt can also show excellent skills when the design, the testing and the decisions are justified. The assessment is a draft, and the teacher decides on the weighting.", "criteria": {"caption": "What good skills look like", "head": ["Criterion", "Good level", "Evidence"], "rows": [["Working safely", "You disconnect the power before changing the wiring, test a robot first with the wheels in the air and return the batteries.", "The teacher's observation, licence points 1–5"], ["Accurate making", "You measure with a calliper, give the dimension with its unit and compare it with the model.", "The tables of lessons 4 and 6"], ["Electricity and measuring", "You connect the meter correctly without help and explain the difference between series and parallel connections.", "The measurements of lesson 8, an oral question"], ["Programming", "You change a ready-made program and say what the change did.", "The programs of lessons 9–11"], ["Trying and developing", "You predict, test, make one reasoned change and test again.", "The development round of the mini project"], ["Documenting", "You make a dated entry for every lesson: goal, decision and next step.", "Project journal"]]}
+        "note": "Technical flair or a working device alone does not decide the assessment. A failed attempt can also show excellent skills when the design, the testing and the decisions are justified. The assessment is a draft, and the teacher decides on the weighting.", "criteria": {"caption": "What good skills look like", "head": ["Criterion", "Good level", "Evidence"], "rows": [["Working safely", "You disconnect the power before changing the wiring, test a robot first with the wheels in the air and return the batteries.", "The teacher's observation, licence points 1–5"], ["Accurate making", "You measure with a calliper, give the dimension with its unit and compare it with the model.", "The measurements of lessons 4 and 6"], ["Electricity and measuring", "You connect the meter correctly without help and explain the difference between series and parallel connections.", "The measurements of lesson 8, an oral question"], ["Programming", "You change a ready-made program and say what the change did.", "The programs of lessons 9–11"], ["Trying and developing", "You predict, test, make one reasoned change and test again.", "The development round of the mini project"], ["Documenting", "You make a dated entry for every lesson: goal, decision and next step.", "Project journal"]]}
       }
     },
     {

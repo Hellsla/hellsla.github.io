@@ -47,6 +47,7 @@ Ahjon laitteisto on vasta hankinnassa, joten tarvikkeiden mallit tarkentuvat my�
 | Koekytkentälevy | 1 |
 | Punainen LED, halkaisija $5\,\text{mm}$ | 2 |
 | Vastus $330\,\Omega$ (oranssi, oranssi, ruskea, kulta) | 2 |
+| Vastus $1\,\text{k}\Omega$ | 1 |
 | Kytkentäjohtimia (uros–uros) | 4–6 |
 | Yleismittari (Haasta itsesi) | 1 |
 

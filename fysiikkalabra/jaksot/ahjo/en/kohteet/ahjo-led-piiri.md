@@ -47,6 +47,7 @@ Ahjo's equipment is still being acquired, so the models of the supplies will be 
 | Breadboard | 1 |
 | Red LED, diameter $5\,\text{mm}$ | 2 |
 | Resistor $330\,\Omega$ (orange, orange, brown, gold) | 2 |
+| Resistor $1\,\text{k}\Omega$ | 1 |
 | Jumper wires (male–male) | 4–6 |
 | Multimeter (Challenge yourself) | 1 |
 

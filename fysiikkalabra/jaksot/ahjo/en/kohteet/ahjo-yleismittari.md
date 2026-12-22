@@ -6,11 +6,11 @@
 
 ### Try
 
-Connect a red LED and a $330\,\Omega$ resistor to the battery holder. Measure the voltage in parallel and the current in series (first move the red lead to the current jack, if it is a separate one, and turn the dial to the mA range, Steps 3–6). Estimate the battery life.
+Connect a red LED and a $330\,\Omega$ resistor to the battery holder. Measure the voltage in parallel and the current in series (first move the red lead to the mA jack, if it is a separate one (not the 10 A jack), and turn the dial to the mA range, Steps 3–6). Estimate the battery life.
 
 ### Modify
 
-Replace the LED and the resistor with a buzzer and measure its current. Connect the buzzer's plus leg to the battery holder's plus terminal through the meter.
+Take out a battery before the change and repeat Steps 3–6. Replace the LED and the resistor with a buzzer and measure its current. Connect the buzzer's plus leg to the battery holder's plus terminal through the meter.
 
 ### Challenge yourself
 
@@ -46,7 +46,7 @@ Measure voltage by connecting the meter in parallel with the part you measure. M
 
 1. Measure the battery's voltage as in the quick start.
 2. Build the circuit: battery holder, resistor and LED in series. Make sure the LED is lit.
-3. Take out a battery. Move the red lead to the meter's mA jack and choose the DC mA range.
+3. Take out a battery. Move the red lead to the meter's mA jack and choose the largest DC mA range.
 4. Open the circuit at one point and connect the meter into the gap so that the current goes through it.
 5. Put the battery back, read the current and take the battery out.
 6. Move the red lead back to the V jack.
