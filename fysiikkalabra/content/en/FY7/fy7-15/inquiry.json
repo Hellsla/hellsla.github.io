@@ -380,6 +380,20 @@
       "optional": true
     },
     {
+      "id": "esimerkki-lasit",
+      "stage": "sovella",
+      "type": "explain",
+      "core": true,
+      "title": "Polarised glasses and the reflection from a lake",
+      "prompt": "A fisher looks at a calm lake through polarised sunglasses, and the glare from the surface fades clearly. When the fisher tilts their head against their shoulder, the glare returns. Explain both observations.",
+      "model": "Light reflected from a horizontal water surface is partly polarised, and its electric field oscillates mostly in the horizontal direction. The transmission axis of the glasses is vertical, so they absorb the horizontal oscillation and the reflection fades. When the head tilts by $90^\\circ$, the transmission axis turns horizontal, the same as the polarisation direction of the reflected light, and the reflection gets through.",
+      "criteria": [
+        "I say that light reflected from the surface of water is partially polarised in the horizontal direction.",
+        "I say that the transmission axis of polarised glasses is vertical, so they absorb the horizontal oscillation.",
+        "I explain that tilting the head turns the transmission axis horizontal."
+      ]
+    },
+    {
       "id": "siirto-3d",
       "stage": "sovella",
       "type": "explain",

@@ -373,7 +373,7 @@
    "stage": "tarkista",
    "type": "explain",
    "title": "4. Explain: tritium and helium-3",
-   "prompt": "Tritium, $^{3}_{1}\\text{H}$, and helium-3, $^{3}_{2}\\text{He}$, have the same mass number. Your friend says they are isotopes. Do you agree? Explain with $Z$, $N$ and $A$, and say what *would* be an isotope of tritium.\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>I agree / I disagree, because …</li><li>Tritium has … protons and … neutrons, while …</li><li>The element is decided by …</li><li>An isotope of tritium would be …</li></ul></div>",
+   "prompt": "Tritium, $^{3}_{1}\\text{H}$, and helium-3, $^{3}_{2}\\text{He}$, have the same mass number. Your friend says they are isotopes. Do you agree? Explain with $Z$, $N$ and $A$, and say what *would* be an isotope of tritium.\n\n<div class=\"wordbank\"><h4>Sentence starters</h4><ul><li>I agree / I disagree, because …</li><li>Tritium has … protons and … neutrons, while …</li><li>The element is decided by …</li><li>An isotope of tritium would be …</li></ul></div>\n\n**Why is fusion still so difficult?** Add one sentence to your notebook: two nuclei must come very close to fuse. Use the two forces from this chapter to say why that is hard.",
    "model": "I disagree. Tritium has $Z = 1$ and $N = 2$, while helium-3 has $Z = 2$ and $N = 1$. They have the same mass number $A = 3$, but the element is decided by the number of protons, so they are two different elements. An isotope of tritium must also have one proton, for example hydrogen-1, $^{1}_{1}\\text{H}$, or deuterium, $^{2}_{1}\\text{H}$.",
    "criteria": [
     "The answer disagrees and says that isotopes need the same $Z$.",

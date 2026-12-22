@@ -55,7 +55,7 @@ Siksi magneettia täytyy liikuttaa voimalla, joka tekee työtä renkaan vastusta
 ### Pyörrevirrat
 Induktiovirta ei tarvitse erillistä johdinsilmukkaa. Metallikappaleessa, esimerkiksi levyssä tai putken seinässä, virta voi kiertää suljettuna silmukkana. Kun magneettivuo muuttuu tällaisessa kappaleessa, metalliin syntyy suljettuja virtasilmukoita. Niitä sanotaan **pyörrevirroiksi**.
 
-Magneetti putoaa kupariputkessa. Magneetin alapuolella putken seinän läpi kulkeva vuo kasvaa, ja yläpuolella vuo pienenee. Lenzin lain mukaan alapuolinen pyörrevirta hylkii magneettia ja yläpuolinen vetää sitä. Molemmat jarruttavat putoamista.
+Magneetti putoaa kupariputkessa. Magneetin alapuolella putken poikkileikkauksen läpi kulkeva vuo kasvaa, ja yläpuolella vuo pienenee. Lenzin lain mukaan alapuolinen pyörrevirta hylkii magneettia ja yläpuolinen vetää sitä. Molemmat jarruttavat putoamista.
 
 Pyörrevirrat ovat sitä suurempia, mitä nopeammin magneetti liikkuu. Siksi myös jarruttava voima kasvaa vauhdin mukana. Lopulta jarruttava voima on yhtä suuri kuin magneetin paino. Silloin voimien summa on nolla, ja magneetti putoaa tasaisella vauhdilla.
 
@@ -116,7 +116,7 @@ käämiin indusoituva jännite :: e_\text{ka} = -N \frac{\Delta \Phi}{\Delta t}
 ```
 Kaavassa $e_\text{ka}$ on keskimääräinen induktiojännite (V) aikavälillä $\Delta t$, $N$ on silmukan kierrosten lukumäärä, $\Delta\Phi$ on magneettivuon muutos (Wb) ja $\Delta t$ on muutokseen kulunut aika (s). Kun vuo muuttuu tasaisesti, jännite on vakio. Silloin merkitään lyhyesti $e$. Miinusmerkki kertoo, että induktiovirran kenttä vastustaa vuon muutosta. Suuruus lasketaan ilman merkkiä. Suunta päätellään Lenzin laista.
 
-Energian säilyminen kertoo, mihin putoavan magneetin energia menee. Kun magneetti putoaa korkeuden $h$, sen potentiaalienergia pienenee määrän $mgh$. Osa tästä energiasta muuttuu liike-energiaksi. Loput muuttuu pyörrevirtojen kautta putken sisäenergiaksi $Q$:
+Energian säilyminen kertoo, mihin putoavan magneetin energia menee. Kun magneetti putoaa korkeuden $h$, sen potentiaalienergia pienenee määrän $mgh$. Osa tästä energiasta muuttuu liike-energiaksi. Loput muuttuu pyörrevirtojen kautta putken sisäenergiaksi $Q$. Ilmanvastus jätetään huomiotta:
 ```latex
 \begin{aligned}
 &mgh = \tfrac{1}{2} m v^2 + Q \\

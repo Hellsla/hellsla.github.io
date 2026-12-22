@@ -163,7 +163,7 @@
     ],
     [
      "B1 · Send a sensor up the hill",
-     "Two sensors read at two heights",
+     "One sensor read at two heights",
      "Logging to a card or a radio link"
     ],
     [
@@ -557,6 +557,11 @@
    "lead": "Make this card in your notebook. In this course the first version of your prototype is called Prototype 1, and the card is the start of your own story of how it improved. You use it in Lessons 8, 9 and 12. A first version that fails is a good start: a failed test that you write down well can teach you more than a lucky pass."
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Your first prototype: a photo or sketch of what you built and your first result with its unit, or where the check failed."
+  },
+  {
    "type": "lista",
    "id": "further",
    "title": "Go further (optional)",
@@ -878,7 +883,7 @@
   {
    "type": "lista",
    "id": "wrapup",
-   "title": "Wrap-up: Mission Log entry 1",
+   "title": "Wrap-up: Mission Log entry",
    "items": [
     "Which project am I building, and what is the one job of my MVP? Two sentences.",
     "What works and what does not, with a result and its unit? Two sentences. Add a photo, a sketch, code or a calculation with a caption.",
@@ -886,7 +891,7 @@
     "What is the first test I will run next? One sentence."
    ],
    "ordered": true,
-   "lead": "$7\\,\\text{min}$. Write your first Mission Log entry in your notebook. Keep your MVP card, the photos, the sketch and the code with it. Nothing on this page saves or sends what you write. If there is time, show your prototype to a partner and ask one question."
+   "lead": "$7\\,\\text{min}$. Write your Mission Log entry in your notebook. Keep your MVP card, the photos, the sketch and the code with it. Nothing on this page saves or sends what you write. If there is time, show your prototype to a partner and ask one question."
   },
   {
    "type": "lista",
@@ -1012,6 +1017,7 @@
     "documentation",
     "read-result",
     "p1-card",
+    "log-row",
     "further"
    ]
   },

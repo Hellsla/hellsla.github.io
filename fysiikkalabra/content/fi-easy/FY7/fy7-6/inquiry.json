@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "Putoamisaika on kaikissa putkissa sama, koska magneetti ei vedä kuparia eikä alumiinia puoleensa.",
-          "feedback": "Mallin arvot kumoavat tämän. Muoviputkessa putoamisaika on $0{,}45\\,\\text{s}$, alumiiniputkessa $4{,}24\\,\\text{s}$ ja kupariputkessa $6{,}68\\,\\text{s}$. Magneetti ei vedä metallia puoleensa. Liikkuva magneetti kuitenkin muuttaa putken seinän läpi kulkevaa vuota, ja seinään syntyvät pyörrevirrat jarruttavat sitä."
+          "feedback": "Mallin arvot kumoavat tämän. Muoviputkessa putoamisaika on $0{,}45\\,\\text{s}$, alumiiniputkessa $4{,}24\\,\\text{s}$ ja kupariputkessa $6{,}68\\,\\text{s}$. Magneetti ei vedä metallia puoleensa. Liikkuva magneetti kuitenkin muuttaa putken poikkileikkauksen läpi kulkevaa vuota, ja seinään syntyvät pyörrevirrat jarruttavat sitä."
         },
         {
           "text": "Metalliputkissa magneetti putoaa hitaammin kuin muoviputkessa, ja kupariputkessa hitaimmin.",

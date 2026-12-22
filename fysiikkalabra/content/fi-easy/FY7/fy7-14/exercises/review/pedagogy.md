@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 79f7a88fba3b45f4
+CONTENT-HASH: e9e91151040f3915
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json fy7-14-L2-09, choice 10²: "unohdetaan yksikkö nm" is a plausible slip, but the choice set 10², 10⁻⁴, 10⁻⁶, 10⁻⁷ now covers three clear errors. Acceptable.
+- none
 
 ## Checked
-- Previous polish fixed: the borderline 10⁻⁵ distractor is replaced by 10² (9,96·10¹ m); all wrong values have a factor outside 2,5...3,5, so the keys are unambiguous.
-- 550 : (4·1,38) = 99,6 nm = 9,96·10⁻⁸ m, key 10⁻⁷ m, recomputed.
-- Each distractor feedback names its error and repairs it (unit dropped, nm read as µm, whole wavelength).
-- "Sama suuruusluokka" wording fixed in the reason feedback.
-- New sanity sentence: 99,6 : 550 ≈ 0,18, about a fifth, is correct and better than the vague earlier line.
-- Language checked: fi-easy.
+- Changed value in fy7-14-L3-04 c, recomputed with two-beam amplitudes: maximum ((0,190+0,05):(1+0,190·0,05))² = 5,67 %, so 5,7 % is correct (5,8 % was not).
+- Minimum 2,0 % equals bare water's reflectance; "lähes kolminkertaisesti" (5,7 : 2,0 ≈ 2,8) still holds.
+- The explanation around the number is unchanged and still follows step by step; fi-easy and Finnish solutions give the same value.
+- L1-06 picture options (teacher-approved drawings): each matches its option text, the correct one is not singled out by styling, legible at 360 px (stage capture part 2).
