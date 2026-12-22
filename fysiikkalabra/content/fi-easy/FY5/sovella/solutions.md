@@ -369,7 +369,7 @@ Pystysuorassa jousessa paino vain siirtää tasapainoasemaa. Siksi poikkeama mit
 ### Hyväksytään myös
 - b-kohdassa kulmakertoimet $1{,}95\text{–}2{,}02\,\text{s}^2/\text{kg}$ ja niistä lasketut jousivakiot $19{,}5\text{–}20{,}2\,\text{N/m}$ hyväksytään. Myös laskimen tai taulukkolaskennan suoran sovitus ($19{,}9\,\text{N/m}$) hyväksytään.
 - a-kohdan kuvaajan voi piirtää myös suureista $m$ ja $T^2$ niin, että massa on gramma-asteikolla. Silloin b-kohdassa yksikkö pitää muuttaa.
-- c-kohdassa poikkeaman voi selittää myös systemaattisella virheellä. Selityksen pitää olla perusteltu, ja siinä pitää todeta, että vakiosuuruinen lisäys ei muuta kulmakerrointa.
+- c-kohdassa poikkeaman voi selittää myös massan systemaattisella virheellä (esimerkiksi punnuksen koukun massa puuttuu). Selityksen pitää olla perusteltu, ja siinä pitää todeta, että massan vakiosuuruinen lisäys ei muuta kulmakerrointa.
 - d-kohdassa massattoman jousen mallilla laskettu $v_\text{max} \approx 0{,}45\,\text{m/s}$ saa kaksi pistettä: energiaperiaatteen pisteen (ensimmäinen kriteeri ilman tehollista massaa) ja yhtälön pisteen (massana $m$). Tuloksen piste edellyttää tehtävän mukaista mallia.
 
 Opiskelijan pitää kertoa, että hän jättää jousen massan huomiotta, ja perustella oletus. Myös c-kohdan leikkauskohdasta saatu lisämassa $14\,\text{g}$ hyväksytään. Sillä tulos on sama $0{,}43\,\text{m/s}$.

@@ -147,7 +147,7 @@
   {
    "id": "fy5-3-L1-12",
    "level": 1,
-   "text": "Maan päiväntasaajan säde on $6378\\,\\text{km}$ (MAFY). Maa pyörähtää akselinsa ympäri noin $24\\,\\text{h}$:ssa. Arvioi ensin päässä, kuinka nopeasti päiväntasaajalla seisova ihminen kulkee Maan pyörimisen vuoksi. Valitse sopiva suuruusluokka. Suuruusluokka on lähin kymmenpotenssi.",
+   "text": "Maan päiväntasaajan säde on $6378\\,\\text{km}$ (MAFY). Maa pyörähtää akselinsa ympäri noin $24\\,\\text{h}$:ssa. Arvioi ensin päässä, kuinka nopeasti päiväntasaajalla seisova ihminen kulkee Maan pyörimisen vuoksi. Valitse sopiva suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
    "kind": [
     "model",
     "reasoning"
