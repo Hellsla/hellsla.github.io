@@ -7,7 +7,7 @@
 </svg>
 
 ## Key idea
-In a closed rigid container, the volume and the amount of gas do not change, so the pressure depends only on temperature. In a gas thermometer, a glass flask stands in a water bath. As the bath warms up, you read the bath temperature $\theta$ from a thermometer and the gas pressure $p$ from a pressure gauge.
+In the example of the chapter *Thermodynamic system, state variables and temperature*, you extended the pressure line down to zero and got about $-270\,{}^\circ\text{C}$. There the points already lay on a line. Now the data are scattered, and the new question is: how accurate is the result? In a closed rigid container, the volume and the amount of gas do not change, so the pressure depends only on temperature. In a gas thermometer, a glass flask stands in a water bath. As the bath warms up, you read the bath temperature $\theta$ from a thermometer and the gas pressure $p$ from a pressure gauge.
 
 <svg data-fig="thermometer" viewBox="0 0 600 372" role="img" aria-label="Gas thermometer: a sealed glass flask containing air stands in a water bath that is being heated. The volume of the gas in the flask does not change. The temperature of the water bath is read from a thermometer and the pressure of the gas from a pressure gauge. The picture is a diagram, not to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-13-thermometer.webp" x="0" y="0" width="600" height="378.8" preserveAspectRatio="none"/>

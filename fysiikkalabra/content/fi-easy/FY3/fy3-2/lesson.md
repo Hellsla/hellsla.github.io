@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Arkikielessä työ tarkoittaa usein ponnistelua. Fysiikassa työllä on täsmällisempi merkitys. Voima tekee työtä, kun kappale siirtyy ja voimalla on siirtymän suuntainen osa eli komponentti.
+Arkikielessä työ tarkoittaa usein ponnistelua. Fysiikassa työllä on täsmällisempi merkitys. Voima tekee työtä, kun kappale siirtyy ja voima vaikuttaa ainakin osittain siirtymän suuntaan.
 
 Kannat reppua vaakasuoraan tasaisella vauhdilla. Reppua kannatteleva voimasi osoittaa ylöspäin, mutta reppu siirtyy vaakasuunnassa. Voima on kohtisuorassa siirtymään nähden. Siksi tämän voiman tekemä mekaaninen työ on nolla. Lihaksesi kuluttavat silti energiaa myös repun kannattelemiseen.
 
@@ -29,7 +29,7 @@ Ei tee. Kirja ei siirry. Silloin ei tehdä mekaanista työtä.
   <foreignObject x="415" y="291.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = F\,s$</div></foreignObject>
 </svg>
 
-Työ on tapa siirtää energiaa. Tämän osoitti James Prescott Joule 1840-luvulla. Hän antoi putoavan painon pyörittää siipipyörää vedessä. Paino teki työn. Vesi lämpeni mitattavan verran, vaikka sitä ei lämmitetty. Työ kasvatti veden sisäenergiaa. Kokeissa veden lämpeneminen oli verrannollinen painon ja pudotusmatkan tuloon eli kasvoi samassa suhteessa kuin tämä tulo. Tämä tulo on sama kuin voiman ja matkan tulo. Tämä koetulos perustelee työn määritelmän $W = Fs$ (kaava alla). Sama lämpeneminen saadaan myös lämmittämällä. Työ ja lämpö ovat siis kaksi tapaa siirtää energiaa. Molemmat mitataan samalla yksiköllä, joulella.
+Työ on tapa siirtää energiaa. Tämän osoitti James Prescott Joule 1840-luvulla. Hän antoi putoavan painon pyörittää siipipyörää vedessä. Paino teki työn. Vesi lämpeni mitattavan verran, vaikka sitä ei lämmitetty. Työ kasvatti veden sisäenergiaa. Sisäenergia on aineen hiukkasten energiaa. FY2:n luvussa *Energialajit ja energian säilyminen* sitä kutsuttiin lämpöenergiaksi. Siihen palataan luvussa *Sisäenergia, lämpömäärä ja energian säilyminen*. Kokeissa veden lämpeneminen oli verrannollinen painon ja pudotusmatkan tuloon eli kasvoi samassa suhteessa kuin tämä tulo. Tämä tulo on sama kuin voiman ja matkan tulo. Tämä koetulos perustelee työn määritelmän $W = Fs$ (kaava alla). Sama lämpeneminen saadaan myös lämmittämällä. Työ ja lämpö ovat siis kaksi tapaa siirtää energiaa. Molemmat mitataan samalla yksiköllä, joulella.
 
 ```pysahdy
 Joulen kokeessa vettä ei lämmitetty, mutta se lämpeni. Mistä se johtui?

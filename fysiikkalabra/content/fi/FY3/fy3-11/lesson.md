@@ -30,7 +30,7 @@ Lämpövoimakone muuttaa lämpöä jatkuvasti työksi, joten sen on toistettava 
 
 <figure class="unit-photo"><img src="pics/fy3/steam-locomotive-wheel.webp" alt="Punaisen höyryveturin suuri vetopyörä ja siihen liitetty kiertokanki läheltä."><figcaption>Höyryveturissa laajeneva höyry työntää mäntää, ja kiertokanki muuttaa männän edestakaisen liikkeen pyörien pyörimiseksi.</figcaption></figure>
 
-Kokemus osoittaa, ettei lämpövoimakone voi muuttaa kaikkea saamaansa lämpöä työksi, vaan osa on aina luovutettava kylmempään ympäristöön. Tämä on termodynamiikan toisen pääsäännön sisältö. Mitä suurempi on kuuman lähteen ja kylmän ympäristön lämpötilaero suhteessa kuuman lähteen lämpötilaan (lämpötilat kelvineinä), sitä suuremman osan lämmöstä kone voi muuttaa työksi. Kiertoprosesseja ei tällä kurssilla lasketa; simulaatio näyttää vain, miksi lämpöä $Q_2$ ei voi välttää.
+Kokemus osoittaa, ettei lämpövoimakone voi muuttaa kaikkea saamaansa lämpöä työksi, vaan osa on aina luovutettava kylmempään ympäristöön. Tämä on termodynamiikan toisen pääsäännön sisältö. Mitä suurempi on kuuman lähteen ja kylmän ympäristön lämpötilaero suhteessa kuuman lähteen lämpötilaan (lämpötilat kelvineinä), sitä suuremman osan lämmöstä kone voi muuttaa työksi. Kiertoprosessien teoriaa ei tällä kurssilla käsitellä; simulaatio näyttää esimerkin avulla, miksi lämpöä $Q_2$ ei voi välttää.
 
 <svg data-fig="heat-engine" viewBox="0 0 600 340" role="img" aria-label="Lämpövoimakoneen energiavirrat nuolina, joiden leveys kuvaa energiavirtaa eli tehoa: kuumasta lähteestä, jonka lämpötila on T_1, tulee koneeseen lämpö Q_1. Kone tekee työn W, joka on 40 prosenttia Q_1:stä, ja luovuttaa loput, lämmön Q_2, kylmään ympäristöön, jonka lämpötila on T_2. Nuolten leveydet ovat mittakaavassa: Q_1 60, W 24 ja Q_2 36 yksikköä, joten Q_1-nuoli on yhtä leveä kuin W- ja Q_2-nuolet yhteensä." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-11-heat-engine.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
@@ -139,9 +139,9 @@ Biovoimalaitoksen kattilaan syötetään puuhakkeen energiaa teholla $500\,\text
 
 <!-- vaihe -->
 
-**Tunnetut ja kysytty.** Polttoaineteho $P_1 = 500\,\text{MW}$. Pelkkää sähköä tuotettaessa sähköteho $P_\text{s} = 190\,\text{MW}$; yhteistuotannossa $P_\text{s} = 150\,\text{MW}$ ja kaukolämpöteho $P_\text{k} = 290\,\text{MW}$.
+**Tunnetut ja kysytty.** Polttoaineteho eli ottoteho $P_\text{o} = 500\,\text{MW}$. Pelkkää sähköä tuotettaessa sähköteho $P_\text{s} = 190\,\text{MW}$; yhteistuotannossa $P_\text{s} = 150\,\text{MW}$ ja kaukolämpöteho $P_\text{k} = 290\,\text{MW}$.
 
-Kysytään hyötysuhteita $\eta$ ja hukkalämmön tehoa $P_2$ kummassakin tapauksessa.
+Kysytään hyötysuhteita $\eta$ ja hukkalämmön tehoa $P_\text{h}$ kummassakin tapauksessa.
 
 <!-- vaihe -->
 
@@ -152,8 +152,8 @@ Kysytään hyötysuhteita $\eta$ ja hukkalämmön tehoa $P_2$ kummassakin tapauk
 **Kaava ratkaistuna.** Ratkaistaan kysytyt suureet symboleilla ennen lukuja:
 ```latex
 \begin{aligned}
-\eta &= \frac{P_\text{a}}{P_1} \\
-P_2 &= P_1 - P_\text{a}
+\eta &= \frac{P_\text{a}}{P_\text{o}} \\
+P_\text{h} &= P_\text{o} - P_\text{a}
 \end{aligned}
 ```
 Hyödyksi saatu teho eli antoteho on $P_\text{a}$: pelkälle sähkölle $P_\text{a} = P_\text{s}$ ja yhteistuotannolle $P_\text{a} = P_\text{s} + P_\text{k}$.
@@ -167,16 +167,16 @@ Hyödyksi saatu teho eli antoteho on $P_\text{a}$: pelkälle sähkölle $P_\text
 **Sijoitus.** Pelkälle sähkölle ja yhteistuotannolle erikseen:
 ```latex
 \begin{aligned}
-\eta_1 &= \frac{P_\text{s}}{P_1} \\
+\eta_\text{s} &= \frac{P_\text{s}}{P_\text{o}} \\
 &= \frac{190\,\text{MW}}{500\,\text{MW}} \\
 &= 0{,}380 \\
-P_{2,1} &= P_1 - P_\text{s} \\
+P_\text{h} &= P_\text{o} - P_\text{s} \\
 &= 500\,\text{MW} - 190\,\text{MW} \\
 &= 310\,\text{MW} \\[6pt]
-\eta_2 &= \frac{P_\text{s} + P_\text{k}}{P_1} \\
+\eta_\text{kok} &= \frac{P_\text{s} + P_\text{k}}{P_\text{o}} \\
 &= \frac{150\,\text{MW} + 290\,\text{MW}}{500\,\text{MW}} \\
 &= 0{,}880 \\
-P_{2,2} &= P_1 - (P_\text{s} + P_\text{k}) \\
+P_\text{h} &= P_\text{o} - (P_\text{s} + P_\text{k}) \\
 &= 500\,\text{MW} - 440\,\text{MW} \\
 &= 60\,\text{MW}
 \end{aligned}
@@ -184,7 +184,7 @@ P_{2,2} &= P_1 - (P_\text{s} + P_\text{k}) \\
 
 <!-- vaihe -->
 
-**Tulos.** Pelkällä sähköntuotannolla hyötysuhde on $\eta_1 = 0{,}380 = 38{,}0\,\%$ ja hukkalämpöä siirtyy ympäristöön $310\,\text{MW}$, suurin osa lauhduttimen kautta mereen. Yhteistuotannossa kokonaishyötysuhde on $\eta_2 = 0{,}880 = 88{,}0\,\%$ ja hukkalämpöä on vain $60\,\text{MW}$. Tehot on annettu täysinä megawatteina, joten erotukset $310\,\text{MW}$ ja $60\,\text{MW}$ tunnetaan megawatin tarkkuudella.
+**Tulos.** Pelkällä sähköntuotannolla hyötysuhde on $\eta_\text{s} = 0{,}380 = 38{,}0\,\%$ ja hukkalämpöä siirtyy ympäristöön $310\,\text{MW}$, suurin osa lauhduttimen kautta mereen. Yhteistuotannossa kokonaishyötysuhde on $\eta_\text{kok} = 0{,}880 = 88{,}0\,\%$ ja hukkalämpöä on vain $60\,\text{MW}$. Tehot on annettu täysinä megawatteina, joten erotukset $310\,\text{MW}$ ja $60\,\text{MW}$ tunnetaan megawatin tarkkuudella.
 
 Hyötysuhteet ovat osamääriä, joten niissä on yhtä monta numeroa kuin epätarkimmassa tehossa: $190\,\text{MW}$, $150\,\text{MW}$, $290\,\text{MW}$ ja $500\,\text{MW}$ ovat kaikki kolmen numeron arvoja, joten hyötysuhteet annetaan kolmella numerolla.
 

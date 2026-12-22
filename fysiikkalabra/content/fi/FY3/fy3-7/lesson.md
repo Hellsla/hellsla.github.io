@@ -41,7 +41,7 @@ Veden ominaissulamislämpö on $s = 334\,\text{kJ/kg}$. Kuinka paljon energiaa t
 Energia on verrannollinen massaan, joten tarvitaan $0{,}50\,\text{kg} \cdot 334\,\text{kJ/kg} = 167\,\text{kJ}$.
 ```
 
-Kiehumispiste riippuu paineesta. Faasikaavio esittää, missä olomuodossa aine on kussakin lämpötilassa ja paineessa: sen käyrät yhdistävät sulamis-, kiehumis- ja sublimoitumispisteet eri paineissa. Vuorella, jossa ilmanpaine on pienempi, vesi kiehuu alle $100\,{}^\circ\text{C}$:n lämpötilassa, ja painekattilassa paine nostaa kiehumispisteen yli $100\,{}^\circ\text{C}$:n, jolloin ruoka kypsyy nopeammin.
+Kiehumispiste riippuu paineesta. Faasikaavio esittää, missä olomuodossa aine on kussakin lämpötilassa ja paineessa: sen käyrät yhdistävät sulamis-, kiehumis- ja sublimoitumispisteet eri paineissa. Vuorella, jossa ilmanpaine on pienempi, vesi kiehuu alle $100\,{}^\circ\text{C}$:n lämpötilassa, ja painekattilassa paine nostaa kiehumispisteen yli $100\,{}^\circ\text{C}$:n, jolloin ruoka kypsyy nopeammin. Käyrät kohtaavat kolmoispisteessä. Siinä lämpötilassa ja paineessa kiinteä, neste ja kaasu voivat olla yhtä aikaa tasapainossa; vedellä se on $0{,}01\,{}^\circ\text{C}$ ja noin $0{,}61\,\text{kPa}$. Sitä pienemmässä paineessa jää ei sula vaan sublimoituu suoraan höyryksi.
 
 <svg data-fig="phase-diagram" viewBox="0 0 600 350" role="img" aria-label="Faasikaavio, kaavakuva: paine p lämpötilan T funktiona. Käyrät erottavat kiinteän, nesteen ja kaasun alueet ja kohtaavat kolmoispisteessä. Kun paine on ilmanpaine, vesi kiehuu 100 asteessa; vuorella paine on pienempi ja kiehumispiste alempi." style="max-width:100%;font-size:24px">
   <line x1="95" y1="296" x2="490" y2="296" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>

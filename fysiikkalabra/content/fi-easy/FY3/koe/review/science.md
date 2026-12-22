@@ -1,25 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 197cb827194b98f6
+CONTENT-HASH: 13b36b1ee92b66ca
+
+Delta review of the four changed lines only (rounding in fy3-k4 a and fy3-k6 d), after the version that passed (197cb827194b98f6). The rest of the exam was not reviewed again.
 
 ## Blocking
 None.
 
 ## Polish
-Translation only:
-- fy3-k6 a (rubric, second criterion): "kasvattaa … vuorovaikutusenergiaa, koska molekyylejä irtoaa" turns the Finnish "irrottamalla" (by detaching) into a reason. The solution's wording is better: "Energia irrottaa … ja kasvattaa …".
-- figures.json, fy3-k1-work (aria-label): "pienenee tasaisesti nollaan, kun matka on 5,0 m" can be read as the fall happening at 5,0 m. Clearer: "ja on nolla, kun matka on 5,0 m".
+1. fy3-k6 d: "Annettu" still gives $\Delta t = 7{,}6\,\text{min}$, while "Muunnokset" now uses $7{,}61$. Using $7{,}61\,\text{min}$ in both would show where the third digit comes from (the intersection of the lines: $7{,}612\,\text{min}$). The physics and the result are unaffected.
+2. fy3-k4 a: the rounded terms $20 + 400 + 503$ add up to $923$, not $922$. The result is right, because it comes from unrounded values ($922{,}5\,\text{kJ}$); one decimal in the terms would remove the apparent mismatch.
 
-Same in the approved Finnish exam, so a fix belongs in every language:
-- fy3-k5 d: the answer goes from 51,8 m to 51 m without saying why. A short reason would help: "Raja pyöristetään alaspäin, jotta vesi ei ala kiehua."
-- fy3-k4 a: the answer "noin 920 kJ" is said to have three significant figures (922 kJ has).
-- fy3-k7 b: direct electric heating uses exactly three times the electricity (20,3 and 6,78 MWh), not "lähes kolme kertaa".
-- fy3-k6 e: the conclusion ("Koska virhelähteet …") has run into the last list item.
+Not re-examined: the other polish items of the previous report. Its fy3-k4 a remark about "920 kJ" and three significant figures is resolved.
 
 ## Checked
-- Compared tasks.json with the Finnish exam field by field: structure, points, answers, tolerances, `correct` indices, criteria keys and tags are identical; only texts differ. Rubric sums match the part points (120 offered, maximum 70).
-- Compared solutions.md line by line: all numbers, units and formulas are identical, and both model graphs are the same apart from the aria-label. The four figure descriptions carry the right numbers.
-- Added explanations (hydrostaattinen paine, absoluuttinen nollapiste, nesteytyä, systemaattinen virhe, merkityksetön kitka, absorboi, U-arvo) are correct at FY3 level and reveal no answer. Each multiple-choice item still has exactly one correct option.
-- Recomputed the calculated answers of fy3-k2–k7 with my own formulas: k2 −272,9 and −282,4 °C; k3 130,4 kPa, 0,0535 mol, 5,12 cm, 26,7 J, 66,3 J; k4 922 kJ, 47,7 %, 45,6–50,1 %, 252 kJ; k5 15,1 cm, 325 kPa, 51,8 m; k6 277 W, 7,61 min, 316 kJ/kg; k7 2420 W, 20,3 and 6,78 MWh, 748 kWh, 112 €, 80 a, 284 and 296 kg. All agree with answers.py. The Osa 1 values were checked by reading.
-- Scope stays within FY3; invented data is marked as invented.
-- practice.py check: OK. Hash the same at the start and the end. The built page was not viewed.
-- Delta 88.4b (fy3-k5 d, B 535), hash 49e48307b5382196 to 197cb827194b98f6: the diff has only the three approved edits (Sijoitus 51,8 m, Vastaus 51 m, rubric units_precision), with the same values as in Finnish and English. Recomputed: h_max = 481 000/(947·9,81) = 51,78 m; pressure 176 kPa at 51 m and 167 kPa at 52 m (limit 169 kPa), so rounding down is right. The answer 51,8 m with 2 % tolerance accepts 50,8–52,8 m. Järkevyys agrees (35 m + 16,8 m = 51,8 m). No mention of 52 m remains. practice.py check: OK. The other findings above are from the previous full review and were not redone.
+- The diff against the reviewed version has exactly four changed lines: solutions.md k4 a (answer) and k6 d (conversion), and the matching rubric details in tasks.json. answers.py and figures.py are unchanged.
+- fy3-k4 a, recomputed from the task data: 20.06 + 399.6 + 502.8 = 922.46 kJ, so 922 kJ. Three significant figures now agree with the answer and with the mass 1.20 kg. The answer field (922 kJ, 2 %) still accepts 920 kJ. Parts b and c already use 922 kJ: 47.7 %, range 45.6–50.1 %.
+- fy3-k6 d, recomputed: slope 7.925 °C/min, lines meet at 7.612 min = 456.7 s; 7.61 · 60 = 456.6, so 457 s is right (7.6 · 60 gave 456 s). P = 276.7 W, Q = 126.4 kJ, s = 316 kJ/kg, reported as 320 kJ/kg with two figures. The reading 7.6 min gives the same 316 kJ/kg, so a student loses nothing.
+- The graph reading in k6 b and the figure keep 7.6 min, which suits the reading precision. The rubric, solution and answer fields agree.
+- Numbers and units are the same in fi, en and fi-easy.
+- `practice.py check FY3/koe`: OK (7 tasks, 120 points). The hash was the same at the start and the end.

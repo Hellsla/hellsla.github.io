@@ -95,12 +95,12 @@ If $Q_\text{w} \ge Q_\text{i}$, all the ice melts. The heat given out by the wat
 \begin{aligned}
 &c_\text{w} m_\text{w} (T_\text{w} - T) \\
 &\quad = c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i} \\
-&\qquad + c_\text{w} m_\text{i} T
+&\qquad + c_\text{w} m_\text{i} (T - 0\,{}^\circ\text{C})
 \end{aligned}
 ```
-where the left-hand side is the quantity of heat given out by the water, and on the right are the warming of the ice, the melting of the ice and the warming of the meltwater. Solved:
+where the left-hand side is the quantity of heat given out by the water, and on the right are the warming of the ice, the melting of the ice and the warming of the meltwater from $0\,{}^\circ\text{C}$ to the temperature $T$. **In this chapter $T$, $T_\text{w}$ and $T_\text{i}$ are Celsius temperatures.** A kelvin temperature must not be substituted, because the meltwater starts from zero degrees Celsius, not from zero kelvin. Solved:
 ```latex
-T = \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})}
+T = 0\,{}^\circ\text{C} + \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})}
 ```
 In the borderline case $Q_\text{w} = Q_\text{i}$ the formula gives $T = 0\,{}^\circ\text{C}$: all the ice has only just melted, but the meltwater does not warm up.
 
@@ -196,7 +196,7 @@ A calorimeter contains $0.250\,\text{kg}$ of water at a temperature of $24.0\,{}
 &T = \frac{Q_\text{w} - Q_\text{i}}{c_\text{w} (m_\text{w} + m_\text{i})} \\
 &= \frac{25\,140\,\text{J} - 17\,540\,\text{J}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.300\,\text{kg}} \\
 &= \frac{7600\,\text{J}}{1257\,\tfrac{\text{J}}{\text{K}}} \\
-&= 6.05\,{}^\circ\text{C}
+&= 0\,{}^\circ\text{C} + 6.05\,\text{K} = 6.05\,{}^\circ\text{C}
 \end{aligned}
 ```
 

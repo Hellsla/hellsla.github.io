@@ -1,24 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 75ce231c53960aec
+CONTENT-HASH: 2ae8b55f2867f4ca
+
+Delta review of the four changed lines only (rounding in fy3-k4 a and fy3-k6 d), after the version that passed (75ce231c53960aec). The rest of the exam was not reviewed again.
 
 ## Blocking
-- none
+None.
 
 ## Polish
-1. k3 a) Kaava: $n = \dfrac{pV}{RT}$ should carry the state index ($T_1$), as $V = Ah_1$ does. Stopping at $n = pV/(RT_1)$ and not substituting $p$ and $V$ back in is fine, because $p$ is asked on its own.
-2. k7 d) The new Kaava now defines $\Delta U = U_\text{vanha} - U_\text{uusi}$. That is correct, but in this exam $\Delta U$ also stands for the change in internal energy (k1 e, k3 d). Writing $(U_\text{vanha} - U_\text{uusi})$ throughout, or $U_1 - U_2$, would avoid the clash.
-3. k7 e) Kaava: $Q_1$ and $W$ mean the annual quantities in b) but the per-MWh quantities here. That is acceptable because Periaate says "$1{,}0\,\text{MWh}$". The heat could be named for this part, e.g. $Q_1 = 1{,}0\,\text{MWh}$ under Annettu.
-4. Carried over: k2 d) the rubric says "noin $10\,{}^\circ\text{C}$" and the solution "noin $9\,{}^\circ\text{C}$" (the exact shift is $9{,}4\,{}^\circ\text{C}$). k6 d) "Hyväksytään myös" accepts 7–8 min, about 290–330 kJ/kg, but the 6 % tolerance starts at about 297 kJ/kg. k4 a) Järkevyys says "lähes yhtä suuri" for 333 vs 419.
-5. k5 d) Vastaus gives $51\,\text{m}$ after a Sijoitus of $51{,}8\,\text{m}$ without saying why. A short reason would stop it looking like a rounding error: an upper limit is rounded down, because at $52\,\text{m}$ the pressure is already about $167\,\text{kPa} < 169\,\text{kPa}$.
+1. fy3-k6 d: "Annettu" still gives $\Delta t = 7{,}6\,\text{min}$, while "Muunnokset" now uses $7{,}61$. Using $7{,}61\,\text{min}$ in both would show where the third digit comes from (the intersection of the lines: $7{,}612\,\text{min}$). The physics and the result are unaffected.
+2. fy3-k4 a: the rounded terms $20 + 400 + 503$ add up to $923$, not $922$. The result is right, because it comes from unrounded values ($922{,}5\,\text{kJ}$); one decimal in the terms would remove the apparent mismatch.
+
+Not re-examined: the other polish items of the previous report.
 
 ## Checked
-Delta review (task 88.4b, correction B 535). The hash was 75ce231c53960aec at the start and the end. The committed version before the change hashes to 09aa7395019efc50, which is the version of my previous PASS, so this diff is the only difference.
-
-- The diff has three changed lines, all in k5 d: Sijoitus ($51{,}8\,\text{m}$), Vastaus (enintään noin $51\,\text{m}$) and the rubric's units_precision detail (both values). Nothing else changed in tasks.json or solutions.md; the code in `lessons/FY3/koe/` is unchanged. The LaTeX, decimal commas and units are correct.
-- Recomputed: $h_\text{max} = 481\,000/(947 \cdot 9{,}81) = 51{,}78\,\text{m}$. The pressure is 176,2 kPa at 51 m (no boiling) and 166,9 kPa at 52 m (below 169 kPa, boiling). Rounding the limit down is right.
-- answers.py gives 51,8. The 2 % tolerance accepts 50,8–52,8 m, so both 51 and 52 pass.
-- Järkevyys still holds: $156\,\text{kPa}/(\rho g) = 16{,}8\,\text{m}$, and 35 m + about 17 m agrees with 51,8 m.
-- Part c (325 kPa at 35 m), Yleisiä virheitä, Hyväksytään myös and the rubric's assumptions criterion agree with the new values. No other mention of 52 m remains in the exam.
-- `practice.py check FY3/koe`: OK (7 tasks, 120 points).
-
-The other tasks were not recomputed in this round; their findings stand from the previous review (09aa7395019efc50), where every number was recomputed.
+- The diff against the reviewed version has exactly four changed lines: solutions.md k4 a (answer) and k6 d (conversion), and the matching rubric details in tasks.json. answers.py and figures.py are unchanged.
+- fy3-k4 a, recomputed from the task data: 20.06 + 399.6 + 502.8 = 922.46 kJ, so 922 kJ. Three significant figures now agree with the answer and with the mass 1.20 kg. The answer field (922 kJ, 2 %) still accepts 920 kJ. Parts b and c already use 922 kJ: 47.7 %, range 45.6–50.1 %.
+- fy3-k6 d, recomputed: slope 7.925 °C/min, lines meet at 7.612 min = 456.7 s; 7.61 · 60 = 456.6, so 457 s is right (7.6 · 60 gave 456 s). P = 276.7 W, Q = 126.4 kJ, s = 316 kJ/kg, reported as 320 kJ/kg with two figures. The reading 7.6 min gives the same 316 kJ/kg, so a student loses nothing.
+- The graph reading in k6 b and the figure keep 7.6 min, which suits the reading precision. The rubric, solution and answer fields agree.
+- Numbers and units are the same in fi, en and fi-easy.
+- `practice.py check FY3/koe`: OK (7 tasks, 120 points). The hash was the same at the start and the end.
