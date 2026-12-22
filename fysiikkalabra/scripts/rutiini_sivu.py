@@ -284,7 +284,8 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up="")
 
 # Chapters that link to the course's routine page (work queue 46.6, teacher's decision 10 of the plan, T4): FY1 chapters fy1-2 and fy1-5...fy1-7 only,
 # although a template's `luvut` names more (fy1-1, fy1-3); a chapter outside the list gets no link until the teacher says so. FY2: B 531 (101.1a).
-LINK_LUVUT = {"FY1": ("fy1-2", "fy1-5", "fy1-6", "fy1-7"), "FY2": ("fy2-3", "fy2-4", "fy2-5", "fy2-7", "fy2-8")}
+LINK_LUVUT = {"FY1": ("fy1-2", "fy1-5", "fy1-6", "fy1-7"), "FY2": ("fy2-3", "fy2-4", "fy2-5", "fy2-7", "fy2-8"),
+              **{f"FY{m}": tuple(f"fy{m}-{n}" for n in range(1, 18)) for m in range(3, 9)}}   # 103.1: every chapter; a link only where a template on the page names it
 
 
 def lesson_links(code, d, tpls=None, root=None):

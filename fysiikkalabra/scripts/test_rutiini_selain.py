@@ -156,6 +156,13 @@ try:
         expect("101.1a: a unit written with a middle dot is \\cdot, not a red macro", page.evaluate("() => window.flRutiini.unit('J/(kg\u00b7K)')") == "\\text{J/(kg}\\cdot\\text{K)}")
         units = page.evaluate("() => ['\\u03a9', 'k\\u03a9', '\\u00b5F', 'mAh', 'keV', 'T', 'mSv'].map((u) => { const e = document.createElement('span'); katex.render(window.flRutiini.unit(u), e, { throwOnError: false }); return [u, window.flRutiini.unit(u), e.querySelectorAll('[style*=\\'#cc0000\\']').length + e.querySelectorAll('.katex-error').length]; })")
         expect("101.1b: the new units typeset without a red macro; ohm is \\Omega, mAh one word", all(x[2] == 0 for x in units) and units[0][1] == "\\Omega" and units[1][1] == "\\text{k}\\Omega" and units[3][1] == "\\text{mAh}", units)
+        fn = page.evaluate("""() => { const F = window.flRutiini, J = window.flJudge, P = window.flParse, t = (u) => { const e = document.createElement('span'); katex.render(F.unit(u) || 'x', e, { throwOnError: false }); return e.querySelectorAll('[style*="#cc0000"],.katex-error').length; };
+            return { red: ['\u00b0', '\u00b0C', 'dB', '\u20ac', 'snt/kWh', 'Mpc', 's^-1'].map(t), one: F.unit('1'),
+                fmt: [F.format('4.01e-16', 'fi'), F.format('3.10e15', 'en')], parse: ['1,2·10^-5', '4,01·10⁻¹⁶', '3,10·10^15', '1.2e-5'].map(P),
+                ok: [J('1,2·10⁻⁵', 1.20e-5, 0.02, '1', 1e-7, false).state, J('4,01·10^-16', 4.01e-16, 0.02, 'J', 1e-18, false).state, J('0', 4.01e-16, 0.02, 'J', 1e-18, false).state, J('0', 4.0e-16, 0, 'J', 1e-17, true).state] }; }""")
+        expect("103.1: the display units typeset without a red macro, a unitless unit is empty", not any(fn["red"]) and fn["one"] == "", fn)
+        expect("103.1: tiny and huge numbers are shown, read and judged", fn["fmt"] == ["4{,}01\\cdot10^{-16}", "3.10\\cdot10^{15}"] and fn["parse"] == [1.2e-5, 4.01e-16, 3.1e15, 1.2e-5]
+               and fn["ok"][:2] == ["ok", "ok"] and "ok" not in fn["ok"][2:], fn)
         gold = page.evaluate("""() => { const F = window.flRutiini; return [F.format('1.39', 'fi'), F.format('1.39', 'en'), F.format('1.39', 'fi-easy'), F.format('0.00250', 'fi'), F.format('25000', 'fi'),
             F.format('1.5e4', 'fi'), F.format('1.50E+4', 'en'), F.format('120', 'fi'), F.step('1.39'), F.step('0.00250'), F.step('250'), F.digits('0,0025'), F.digits('0,00250'), F.digits('1200'), F.digits('12,0'),
             F.digits('1,39e3'), F.unit('m/s'), F.unit('kg*m/s^2'), F.unit('cm^2'), F.unit('%')]; }""")

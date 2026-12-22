@@ -213,8 +213,9 @@ expect("the unit table itself has no % (no fingerprint changes)", "%" not in U.a
 expect("kWh is 3.6 MJ, MWh and Wh likewise, and not a row of the table", F("kWh") == 3600000 and F("MWh") == 3600000000 and F("Wh") == 3600 and U.dim("kWh") == U.dim("J") and "Wh" not in U.atom)
 expect("g/kWh divides by the whole kWh", F("g/kWh") == Fraction(1, 1000) / 3600000)
 
-def one(mv, kaava, unit, values, sn=3):
+def one(mv, kaava, unit, values, sn=3, extra=None):
     var = {"id": "p", "tyyppi": "numero", "paino": 1, "muuttujat": mv, "vastaus": {"kaava": kaava, "yksikko": unit, "sn": sn, "tarkistus": "tavallinen"}}
+    var.update(extra or {})
     return R.make_instance(U, var, values)
 
 
@@ -242,6 +243,41 @@ row, why = one({"a": {"yksikko": "m", "sn": 3}, "b": {"yksikko": "m", "sn": 3}},
 expect("a negative radicand drops the instance, no build fault", row is None and why == "juuri-negatiivisesta", (row, why))
 expect("a radicand with an odd power of a unit is refused", raises(lambda: R.evaluate(R.parse_expr("sqrt(a)"), {"a": U.dim("m")}, lambda s: R.Dim([0] * 6))) is not None)
 expect("sqrt is a function only before a parenthesis; its names are found", R.names_of(R.parse_expr("sqrt(a*r)+sqrt")) == {"a", "r", "sqrt"})
+
+# ---- functions, unitless quantities, display units, large and small numbers (work queue 103.1) --------------------------
+one1 = lambda mv, k, u, v, sn=3: one(mv, k, u, v, sn)[0]
+q = lambda y, sn=3: {"yksikko": y, "sn": sn}
+for name, k, mv, u, v, want in (
+        ("sin in degrees", "m*sin(a)", {"m": q("kg"), "a": q("°")}, "kg", {"m": "2.00", "a": "30.0"}, "1.00"),
+        ("cos in degrees", "m*cos(a)", {"m": q("kg"), "a": q("°")}, "kg", {"m": "2.00", "a": "60.0"}, "1.00"),
+        ("tan in degrees", "tan(a)", {"a": q("°")}, "1", {"a": "80.0"}, "5.67"),
+        ("arcsin in degrees", "arcsin(x)", {"x": q("1")}, "°", {"x": "0.500"}, "30.0"),
+        ("arccos in degrees", "arccos(x)", {"x": q("1")}, "°", {"x": "0.500"}, "60.0"),
+        ("arctan in degrees", "arctan(x)", {"x": q("1")}, "°", {"x": "1.00"}, "45.0"),
+        ("lg of a ratio in dB", "10*lg(I/J)", {"I": q("W/m^2"), "J": q("W/m^2")}, "dB", {"I": "0.000320", "J": "0.00000000000100"}, "85.1"),
+        ("10^x", "10^(L/10)", {"L": q("dB")}, "1", {"L": "33.0"}, "2000"),
+        ("ln", "ln(x)", {"x": q("1")}, "1", {"x": "2.00"}, "0.693"),
+        ("exp", "exp(x)", {"x": q("1")}, "1", {"x": "1.00"}, "2.72"),
+        ("snt/kWh times kWh is euros", "p*E", {"p": q("snt/kWh"), "E": q("kWh")}, "€", {"p": "15.5", "E": "82.5"}, "12.8"),
+        ("megaparsec", "d", {"d": q("Mpc")}, "pc", {"d": "1.00"}, "1.00e6"),
+        ("°C keeps the number for a mixture", "(a+b)/2", {"a": q("°C"), "b": q("°C")}, "°C", {"a": "90.0", "b": "20.0"}, "55.0"),
+        ("°C plus 273.15 K is kelvins", "t+T0", {"t": q("°C"), "T0": q("K", 5)}, "K", {"t": "20.0", "T0": "273.15"}, "293")):
+    r, why = one(mv, k, u, v, extra={"kymmenpotenssit": name == "megaparsec"})
+    got = r and (R.shown(r["a"], 3) if name == "megaparsec" else r["a"])
+    if name == "10^x": expect("10^x: 33.0 dB is 2.00e3 (ambiguous zeros are still dropped below a million)", r is None and why == "monitulkintainen-vastaus", (r, why)); continue
+    expect(f"{name}: {want}", got == want, (got, why))
+for name, k, v in (("ln of a negative", "ln(x-9)", "2.00"), ("lg of zero", "lg(x-x)", "2.00"), ("arcsin above one", "arcsin(x)", "2.00"), ("tan 90", "tan(x*45)", "2.00")):
+    r, why = one({"x": q("1")}, k, "1", {"x": v})
+    expect(f"{name} drops the instance", r is None and why == "maarittelyjoukko", (r, why))
+expect("a function of a quantity with a unit is refused", raises(lambda: R.evaluate(R.parse_expr("lg(a)"), {"a": U.dim("m")}, lambda s: R.Dim([0] * 6))) is not None)
+expect("sin 180 and cos 90 are exactly zero in both ways", all(R.apply_function(n, t(x)) == 0 for n, x in (("sin", "180"), ("cos", "90")) for t in (Fraction, Decimal)))
+expect("large and small numbers are shown as powers of ten with their digits", [R.shown(x, 3) for x in ("0.000000000000000401", "0.0000120", "3100000000000000", "25000", "0.00250", "-0.000500")] ==
+       ["4.01e-16", "1.20e-5", "3.10e15", "25000", "0.00250", "-5.00e-4"])
+row, why = one({"E": q("J"), "n": q("1")}, "E*n", "J", {"E": "0.000000000000000000401", "n": "2.00"})
+expect("a tiny answer is computed", row is not None and Decimal(row["a"]) == Decimal("8.02e-19"), (row, why))
+row, why = one({"P": q("W"), "E": q("J")}, "P/E", "s^-1", {"P": "0.00150", "E": "0.000000000000000000484"}, extra={"kymmenpotenssit": True})
+expect("without kymmenpotenssit a number above a million with ambiguous zeros is dropped as before", one({"P": q("W"), "E": q("J")}, "P/E", "s^-1", {"P": "0.00150", "E": "0.000000000000000000484"})[1] == "monitulkintainen-vastaus")
+expect("a huge answer (3.10e15 /s) is kept, not dropped as ambiguous", row is not None and Decimal(row["a"]) == Decimal("3.10e15"), (row, why))
 row, why = one({"h": {"yksikko": "%", "sn": 3}, "o": {"yksikko": "J", "sn": 3}}, "h * o", "J", {"h": "72.0", "o": "500"})
 expect("72.0 % of 500 J is 360 J", row is not None and row["a"] == "360", (row, why))
 

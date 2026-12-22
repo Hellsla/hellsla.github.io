@@ -21,7 +21,7 @@
     const m = /^-?\d+(?:\.(\d+))?(?:[eE]([+-]?\d+))?$/.exec(String(s).trim());
     return m ? Math.pow(10, (m[2] ? Number(m[2]) : 0) - (m[1] ? m[1].length : 0)) : 0;
   };
-  const unitTex = (u) => u === '%' ? '\\%' : ('\\text{' + String(u).replace(/\^(-?\d+)/g, '}^{$1}\\text{').replace(/[*\u00b7\u22c5]/g, '}\\cdot\\text{').replace(/[\u03a9\u2126]/g, '}\\Omega\\text{') + '}').replace(/\\text\{\}/g, '');
+  const unitTex = (u) => u === '%' ? '\\%' : u === '1' ? '' : u === '\u00b0' ? '^\\circ' : u === '\u00b0C' ? '{}^\\circ\\text{C}' : ('\\text{' + String(u).replace(/\^(-?\d+)/g, '}^{$1}\\text{').replace(/[*\u00b7\u22c5]/g, '}\\cdot\\text{').replace(/[\u03a9\u2126]/g, '}\\Omega\\text{') + '}').replace(/\\text\{\}/g, '');
   const digits = (text) => {   // the significant digits the student wrote, or 0 when the reading is ambiguous (a whole number ending in zeros)
     let t = String(text).trim().replace(/[   \s]/g, '').replace(/^[^\d+\-.,]*=/, '');
     t = t.replace(/(?:[eE]|[·⋅×x*]10\^?|\\cdot10\^?).*$/, '').replace(/^[+-]/, '').replace(',', '.');
@@ -121,7 +121,7 @@
           + rich(fill(labels[id] || id)) + '</span></label>').join('') + '</div><button type="submit" disabled></button><output aria-live="polite"></output>';
         form.addEventListener('change', () => { form.querySelector('button').disabled = false; });
       } else form.innerHTML = '<input type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" placeholder="?" aria-describedby="' + qid + '">'
-        + '<span class="unit">$' + unitTex(v.yksikko) + '$</span><button type="submit"></button><output aria-live="polite"></output>';
+        + '<span class="unit">' + (unitTex(v.yksikko) && '$' + unitTex(v.yksikko) + '$') + '</span><button type="submit"></button><output aria-live="polite"></output>';
       form.querySelector('button').textContent = T.check;
       if (!choice) form.querySelector('input').setAttribute('aria-label', say(T.check));
       const input = form.querySelector('input'), out = form.querySelector('output');

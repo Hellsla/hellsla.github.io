@@ -137,6 +137,8 @@ class Parser:
         node = self.atom()
         if self.peek() == ("op", "^"):
             self.eat()
+            if node == ("num", "10") and self.peek()[0] != "num" and self.peek() != ("op", "-"):
+                return ("fn", "pow10", self.atom())      # 10^x and 10^(L/10-12); an integer exponent stays the exact power below
             sign = -1 if self.peek() == ("op", "-") and self.eat() else 1
             tok = self.eat()
             if tok[0] != "num" or "." in tok[1]: raise Fail(f"lauseke '{self.text}': potenssi on kokonaisluku")
@@ -146,6 +148,11 @@ class Parser:
     def atom(self):
         tok = self.eat()
         if tok[0] == "num": return ("num", tok[1])
+        if tok[0] == "name" and tok[1] in FUNCTIONS and self.peek() == ("op", "("):
+            self.eat()
+            node = self.expr()
+            self.eat(")")
+            return ("fn", tok[1], node)
         if tok == ("name", "sqrt") and self.peek() == ("op", "("):
             self.eat()
             node = self.expr()
@@ -186,11 +193,76 @@ def names_of(node):
     if node[0] == "name": return {node[1]}
     if node[0] == "num": return set()
     if node[0] in ("neg", "sqrt"): return names_of(node[1])
+    if node[0] == "fn": return names_of(node[2])
     if node[0] == "^": return names_of(node[1])
     return names_of(node[1]) | names_of(node[2])
 
 
-class NegativeRoot(Fail):
+FUNCTIONS = ("sin", "cos", "tan", "arcsin", "arccos", "arctan", "lg", "ln", "exp")   # angles are in degrees
+PI = Decimal("3.14159265358979323846264338327950288419716939937510582097494459")
+
+
+class OutOfDomain(Fail):
+    """A function or a root outside its domain: the instance is dropped, never a build fault."""
+
+
+def _series_sin(x):
+    term, total, k = x, x, 1
+    while abs(term) > Decimal("1e-45"):
+        term = -term * x * x / ((2 * k) * (2 * k + 1)); total += term; k += 1
+    return total
+
+
+def _series_atan(x):
+    halvings = 0
+    while abs(x) > Decimal("0.1"): x = x / (1 + (1 + x * x).sqrt()); halvings += 1
+    term, total, k = x, x, 1
+    while abs(term) > Decimal("1e-45"):
+        term = -term * x * x; total += term / (2 * k + 1); k += 1
+    return total * 2 ** halvings
+
+
+def _decimal_function(name, x):
+    """The Decimal way: its own ln, log10 and exp, and series for the angles."""
+    with localcontext() as c:
+        c.prec = 50
+        if name in ("ln", "lg"): return x.ln() if name == "ln" else x.log10()
+        if name == "exp": return x.exp()
+        if name == "pow10": return Decimal(10) ** x
+        if name in ("sin", "cos", "tan"):
+            r = (x % 360) * PI / 180
+            if name == "sin": return _series_sin(r)
+            if name == "cos": return _series_sin(PI / 2 - r)
+            return _series_sin(r) / _series_sin(PI / 2 - r)
+        if name == "arctan": return _series_atan(x) * 180 / PI
+        angle = Decimal(90) if x == 1 else Decimal(-90) if x == -1 else _series_atan(x / (1 - x * x).sqrt()) * 180 / PI
+        return angle if name == "arcsin" else 90 - angle
+
+
+def _float_function(name, x):
+    """The Fraction way: the C library, so the two ways stay independent (a rounding near a tie is dropped anyway)."""
+    x = float(x)
+    if name == "ln": return math.log(x)
+    if name == "lg": return math.log10(x)
+    if name == "exp": return math.exp(x)
+    if name == "pow10": return 10.0 ** x
+    if name in ("sin", "cos", "tan"): return getattr(math, name)(math.radians(x))
+    return math.degrees(getattr(math, "a" + name[3:])(x))
+
+
+def apply_function(name, x):
+    if isinstance(x, Dim):
+        if any(x): raise Fail(f"{name}: argumentin pitää olla yksikötön")
+        return x
+    if name in ("ln", "lg") and x <= 0: raise OutOfDomain(f"{name} ei-positiivisesta luvusta")
+    if name in ("arcsin", "arccos") and abs(x) > 1: raise OutOfDomain(f"{name}: itseisarvo yli 1")
+    if name == "tan" and x % 180 == 90: raise OutOfDomain("tan 90 asteen kulmasta")
+    if name in ("sin", "cos") and (x + (90 if name == "cos" else 0)) % 180 == 0: return x * 0   # sin 180 and cos 90 are exactly zero
+    try: return _decimal_function(name, x) if isinstance(x, Decimal) else Fraction(_float_function(name, x))
+    except (ArithmeticError, ValueError): raise OutOfDomain(f"{name}: arvo ei ole laskettavissa")
+
+
+class NegativeRoot(OutOfDomain):
     """sqrt of a negative number: the instance is dropped, never a build fault."""
 
 
@@ -215,6 +287,7 @@ def evaluate(node, env, num):
         return env[node[1]]
     if k == "neg": return -evaluate(node[1], env, num)
     if k == "sqrt": return square_root(evaluate(node[1], env, num))
+    if k == "fn": return apply_function(node[1], evaluate(node[2], env, num))
     if k == "^": return evaluate(node[1], env, num) ** node[2]
     a, b = evaluate(node[1], env, num), evaluate(node[2], env, num)
     try:
@@ -242,6 +315,14 @@ EXTRA_UNITS = {
     "Sv": {"dim": [0, 2, -2, 0, 0, 0], "kerroin": "1"},
     "eV": {"dim": [1, 2, -2, 0, 0, 0], "kerroin": "1.602176634e-19"},   # exact since the SI of 2019
     "Ah": {"dim": [0, 0, 1, 1, 0, 0], "kerroin": "3600"},
+    # work queue 103.1. "°" is the number of degrees (sin and arcsin work in degrees). "°C" is the number in degrees Celsius with the dimension
+    # of K, for differences and mixtures; an absolute temperature needs + 273,15 K in the formula. € and snt are plain numbers, snt = 0,01 €.
+    "°":   {"dim": [0, 0, 0, 0, 0, 0], "kerroin": "1"},
+    "°C":  {"dim": [0, 0, 0, 0, 1, 0], "kerroin": "1"},
+    "dB":  {"dim": [0, 0, 0, 0, 0, 0], "kerroin": "1"},
+    "€":   {"dim": [0, 0, 0, 0, 0, 0], "kerroin": "1"},
+    "snt": {"dim": [0, 0, 0, 0, 0, 0], "kerroin": "0.01"},
+    "pc":  {"dim": [0, 1, 0, 0, 0, 0], "kerroin": "3.085677581491367e16"},
 }
 
 
@@ -268,10 +349,11 @@ class Units:
         """[(atom factor, prefix factor, dim, power)] from 'kg/m^3', 'cm^2', 'm/s^2', 'kg*m/s^2' (left to right; no parentheses)."""
         if unit == "%":   # percent (work queue 101.1a, B 531): a dimensionless display unit of the generator, on its own only; kept out of yksikot.json, which is in every fingerprint
             return [("0.01", "1", [0] * len(self.names), 1)]
+        if unit == "1": return [("1", "1", [0] * len(self.names), 1)]   # a quantity without a unit (103.1)
         if "(" in unit or ")" in unit: raise Fail(f"yksikkö '{unit}': sulkuja ei tueta")
         out, sign, pos = [], 1, 0
         unit = unit.replace("\u2126", "Ω")   # the ohm sign is the Greek capital omega
-        for m in re.finditer(r"([*/·]?)([A-Za-zµΩ]+)(?:\^(-?\d+))?", unit.replace(" ", "")):
+        for m in re.finditer(r"([*/·]?)([A-Za-zµΩ°€]+)(?:\^(-?\d+))?", unit.replace(" ", "")):
             if m.start() != pos: raise Fail(f"yksikkö '{unit}' ei ole luettavissa")
             pos = m.end()
             if m.group(1) == "/": sign = -1
@@ -352,6 +434,17 @@ def round_fraction(x, sn):
     m = int(x / ulp + Fraction(1, 2))               # floor for positive numbers: half up
     r = m * ulp
     return -r if neg else r, ulp, (x / ulp) % 1
+
+
+LARGE, SMALL = Decimal("1e6"), Decimal("1e-3")   # in a variant with "kymmenpotenssit": true, from here on a number is shown as a power of ten ("3.10e15", "1.20e-5"), which keeps its digits
+
+
+def shown(s, sn):
+    """The string the page gets for a number with `sn` significant digits."""
+    d = Decimal(s)
+    if not d or SMALL <= abs(d) < LARGE: return s
+    e = d.adjusted()
+    return f"{d.scaleb(-e).quantize(Decimal(1).scaleb(1 - sn)):f}e{e}"
 
 
 def sn_of(spec, svars):
@@ -533,6 +626,7 @@ def make_choice(variant, values, ctx_id=None):
         op, a, b = parse_constraint(r)
         try: ok = COMPARE[op](evaluate(a, env, Fraction), evaluate(b, env, Fraction))
         except NegativeRoot: return None, "juuri-negatiivisesta"
+        except OutOfDomain: return None, "maarittelyjoukko"
         if not ok: return None, "rajoite"
     if variant.get("oikea") is not None: right = [variant["oikea"]]
     else:
@@ -549,6 +643,7 @@ def make_instance(units, variant, values, ctx_id=None):
     """(instance dict, None) or (None, drop reason). Raises Fail when the two ways of computing disagree (a generator fault)."""
     if variant.get("tyyppi") == "valinta": return make_choice(variant, values, ctx_id)
     mv = variant["muuttujat"]
+    powers = bool(variant.get("kymmenpotenssit"))
     dims = {n: units.dim(s["yksikko"]) for n, s in mv.items()}
     svars = {n: s["sn"] for n, s in mv.items()}
     p = {}
@@ -556,7 +651,7 @@ def make_instance(units, variant, values, ctx_id=None):
         s = values[name]
         canon, _, ulp_exp = round_sn(Decimal(s), spec["sn"])
         if canon != s: raise Fail(f"{name} = {s}: ei ole {spec['sn']} merkitsevän numeron luku (odotettiin {canon})")
-        if ulp_exp > 0: return None, "monitulkintainen-lahtoarvo"
+        if ulp_exp > 0 and not (powers and abs(Decimal(s)) >= LARGE): return None, "monitulkintainen-lahtoarvo"
         p[name] = s
     ans = variant["vastaus"]
     formula = parse_expr(ans["kaava"])
@@ -565,6 +660,7 @@ def make_instance(units, variant, values, ctx_id=None):
     env_f = {n: Fraction(p[n]) * units.factor(mv[n]["yksikko"], Fraction) for n in mv}
     try: x = evaluate(formula, env_f, Fraction) / units.factor(ans["yksikko"], Fraction)
     except NegativeRoot: return None, "juuri-negatiivisesta"
+    except OutOfDomain: return None, "maarittelyjoukko"
     if x <= 0: return None, "ei-positiivinen"
     # second way: Decimal
     with localcontext() as c:
@@ -575,7 +671,7 @@ def make_instance(units, variant, values, ctx_id=None):
     rf, ulp, frac = round_fraction(x, sn)
     if abs(frac - Fraction(1, 2)) < TIE: return None, "tasapeli"
     if Fraction(rs) != rf: raise Fail(f"laskentatavat eroavat: Decimal {rs}, Fraction {to_decimal(rf)} ({p})")
-    if ulp_exp > 0: return None, "monitulkintainen-vastaus"
+    if ulp_exp > 0 and not (variant.get("kymmenpotenssit") and abs(rf) >= LARGE): return None, "monitulkintainen-vastaus"
     if any(Fraction(v) == rf for v in p.values()): return None, "sama-kuin-lahtoarvo"
     for r in variant.get("rajoitteet") or []:
         op, a, b = parse_constraint(r)
@@ -674,6 +770,12 @@ def generate_variant(units, tpl, variant):
     out = []
     for i, inst in enumerate(chosen):
         row = {"id": f"{tpl['id']}#{variant['id']}#{i:04d}", **{k: v for k, v in inst.items() if not k.startswith("_")}}
+        if variant.get("kymmenpotenssit"):
+            mv = variant["muuttujat"]
+            row["p"] = {k: shown(v, mv[k]["sn"] if isinstance(mv[k]["sn"], int) else count_sn(v) or 1) for k, v in row["p"].items()}
+            if variant["tyyppi"] != "valinta":
+                row["a"] = shown(row["a"], row["sn"])
+                row["m"] = [{**m, "a": shown(m["a"], row["sn"])} for m in row["m"]]
         out.append(row)
     report = {"variantti": variant["id"], "ruudukko": grid_total, "jai": survivors, "valittu": len(out), "pudotettu": dropped,
               "kontekstit": {c["id"]: sum(1 for r in out if r["k"] == c["id"]) for c in ctxs}}
