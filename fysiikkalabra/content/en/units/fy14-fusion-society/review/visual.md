@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b95e5bcc6aa7a1b1
+CONTENT-HASH: f902faab27f2435f
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tarkista task 4 — "Add one sentence to your notes" sits directly above the answer box of the main task, so a student may not know whether to write it there — e.g. "Write one more sentence in your own notes (not in the box below)".
-- [Minor] tarkista task 4, "Put it together" — "all eight sessions": the course pages speak of chapters, and there are nine chapters (eight carry this note), so a student may look for a missing one — "Read the sentences you have collected in the earlier chapters".
+- [Minor] tarkista task 4 — "Add one sentence to your notes" sits directly above the main answer box — "Write one more sentence in your own notes (not in the box below)".
+- [Minor] tarkista task 4, "Put it together" — "all eight sessions": pages speak of chapters, and there are nine — "Read the sentences you have collected in the earlier chapters".
 
 ## Checked
-- Delta against origin/main: reflection and "Put it together" paragraphs in task 4 only.
-- Captures opened (stamp matches the hash): all stage-tarkista 390 captures; stage-tarkista-1280-2 (changed task).
-- No clipping or overflow; bold, italics and maths render; placement and English are sound.
+- Delta f811d9ee..HEAD: four quiz feedbacks (source only, hidden until answered), worked-example reasonableness sentence, new source.
+- Captures (stamp matches hash): contact-2, -3; own 390 px view of the revealed worked-example step 7 (preview page).
+- Changed sentence, maths and source entry render without clipping or overflow; English is sound.
 
 ## Scores
 illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
