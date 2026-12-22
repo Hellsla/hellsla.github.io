@@ -193,7 +193,10 @@ Mallivastaus
 **fi**
 
 - Pinta-ala kuvaa säiliön vesimäärän muutosta. Akselien yksiköiden tulo on $\tfrac{\text{l}}{\text{min}} \cdot \text{min} = \text{l}$.
-- $\Delta V = q_{V1}\Delta t_1 + q_{V2}\Delta t_2 = 12\,\tfrac{\text{l}}{\text{min}} \cdot 5{,}0\,\text{min} + (-4{,}0\,\tfrac{\text{l}}{\text{min}}) \cdot 10\,\text{min} = 60\,\text{l} - 40\,\text{l} = 20\,\text{l}$. Vettä on lopuksi $20\,\text{l}$ enemmän kuin alussa. Akselin alapuolinen osa ($-40\,\text{l}$) on vettä, joka poistuu säiliöstä.
+- $\Delta V_1 = q_{V1}\Delta t_1 = 12\,\tfrac{\text{l}}{\text{min}} \cdot 5{,}0\,\text{min} = 60\,\text{l}$
+- $\Delta V_2 = q_{V2}\Delta t_2 = -4{,}0\,\tfrac{\text{l}}{\text{min}} \cdot 10\,\text{min} = -40\,\text{l}$
+- $\Delta V = \Delta V_1 + \Delta V_2 = 60\,\text{l} - 40\,\text{l} = 20\,\text{l}$
+- Vettä on lopuksi $20\,\text{l}$ enemmän kuin alussa. Akselin alapuolinen osa ($-40\,\text{l}$) on vettä, joka poistuu säiliöstä.
 - Luku kertoo, kuinka paljon vettä kulki säiliöön ja sieltä pois yhteensä. Se ei ole muutos, koska suunta katoaa: ulos valunut vesi lasketaan mukaan lisäyksenä. Sama ero on matkalla ja siirtymällä.
 - Tässä ei. Pinta-alan yksikkö olisi $\text{m}\cdot\text{s}$, eikä paikka kerro, paljonko jokin toinen suure muuttuu sekunnissa. Tästä kuvaajasta luetaan kulmakerroin, joka on nopeus.
 - Pinta-alalla on merkitys, kun pystyakselin suure kertoo, paljonko jokin toinen suure muuttuu tai karttuu vaaka-akselin yksikköä kohti. Nopeus kertoo, paljonko paikka muuttuu sekunnissa, teho, paljonko energiaa siirtyy sekunnissa, virta, paljonko varausta kulkee sekunnissa, ja liikkeen suuntainen voima, paljonko työtä se tekee metriä kohti ($\text{N} = \text{J/m}$). Silloin pinta-ala kertoo, paljonko tämä toinen suure muuttuu tai karttuu yhteensä. Vaaka-akselin alapuolinen osa lasketaan negatiivisena.
@@ -201,7 +204,10 @@ Mallivastaus
 **en**
 
 - The area describes the change in the amount of water in the tank. The product of the units on the axes is $\tfrac{\text{l}}{\text{min}} \cdot \text{min} = \text{l}$.
-- $\Delta V = q_{V1}\Delta t_1 + q_{V2}\Delta t_2 = 12\,\tfrac{\text{l}}{\text{min}} \cdot 5.0\,\text{min} + (-4.0\,\tfrac{\text{l}}{\text{min}}) \cdot 10\,\text{min} = 60\,\text{l} - 40\,\text{l} = 20\,\text{l}$. At the end there is $20\,\text{l}$ more water than at the start. The part below the axis ($-40\,\text{l}$) is water that leaves the tank.
+- $\Delta V_1 = q_{V1}\Delta t_1 = 12\,\tfrac{\text{l}}{\text{min}} \cdot 5.0\,\text{min} = 60\,\text{l}$
+- $\Delta V_2 = q_{V2}\Delta t_2 = -4.0\,\tfrac{\text{l}}{\text{min}} \cdot 10\,\text{min} = -40\,\text{l}$
+- $\Delta V = \Delta V_1 + \Delta V_2 = 60\,\text{l} - 40\,\text{l} = 20\,\text{l}$
+- At the end there is $20\,\text{l}$ more water than at the start. The part below the axis ($-40\,\text{l}$) is water that leaves the tank.
 - The number tells how much water moved into and out of the tank altogether. It is not the change, because the direction is lost: the water that flowed out is added as if it had come in. Distance and displacement differ in the same way.
 - Not here. The unit of the area would be $\text{m}\cdot\text{s}$, and position does not tell how much another quantity changes per second. From this graph you read the slope, which is the velocity.
 - An area has a meaning when the quantity on the vertical axis tells how much another quantity changes or builds up per unit on the horizontal axis. Velocity tells how much the position changes in a second, power how much energy is transferred in a second, current how much charge passes in a second, and a force in the direction of motion how much work it does per metre ($\text{N} = \text{J/m}$). Then the area tells how much that other quantity changes or builds up altogether. The part below the horizontal axis counts as negative.
@@ -209,7 +215,10 @@ Mallivastaus
 **fi-easy**
 
 - Pinta-ala kuvaa säiliön vesimäärän muutosta. Yksiköiden tulo on $\tfrac{\text{l}}{\text{min}} \cdot \text{min} = \text{l}$.
-- $\Delta V = q_{V1}\Delta t_1 + q_{V2}\Delta t_2 = 12\,\tfrac{\text{l}}{\text{min}} \cdot 5{,}0\,\text{min} + (-4{,}0\,\tfrac{\text{l}}{\text{min}}) \cdot 10\,\text{min} = 60\,\text{l} - 40\,\text{l} = 20\,\text{l}$. Lopuksi säiliössä on $20\,\text{l}$ enemmän vettä kuin alussa. Akselin alapuolella oleva osa ($-40\,\text{l}$) on vettä, joka lähtee säiliöstä.
+- $\Delta V_1 = q_{V1}\Delta t_1 = 12\,\tfrac{\text{l}}{\text{min}} \cdot 5{,}0\,\text{min} = 60\,\text{l}$
+- $\Delta V_2 = q_{V2}\Delta t_2 = -4{,}0\,\tfrac{\text{l}}{\text{min}} \cdot 10\,\text{min} = -40\,\text{l}$
+- $\Delta V = \Delta V_1 + \Delta V_2 = 60\,\text{l} - 40\,\text{l} = 20\,\text{l}$
+- Lopuksi säiliössä on $20\,\text{l}$ enemmän vettä kuin alussa. Akselin alapuolella oleva osa ($-40\,\text{l}$) on vettä, joka lähtee säiliöstä.
 - Luku kertoo, paljonko vettä kulki sisään ja ulos yhteensä. Se ei ole muutos, koska suunta katoaa. Ulos valunut vesi lasketaan mukaan lisäyksenä. Matkalla ja siirtymällä on sama ero.
 - Ei tässä. Pinta-alan yksikkö olisi $\text{m}\cdot\text{s}$. Paikka ei kerro, paljonko jokin toinen suure muuttuu sekunnissa. Lue tästä kuvaajasta kulmakerroin. Se on nopeus.
 - Milloin pinta-alalla on merkitys? Silloin, kun pystyakselin suure kertoo, paljonko jokin toinen suure muuttuu tai kasvaa, kun vaaka-akselilla mennään yksi yksikkö. Nopeus kertoo, paljonko paikka muuttuu sekunnissa. Teho kertoo, paljonko energiaa siirtyy sekunnissa. Virta kertoo, paljonko varausta kulkee sekunnissa. Liikkeen suuntainen voima kertoo, paljonko työtä tehdään yhden metrin matkalla ($\text{N} = \text{J/m}$). Silloin pinta-ala kertoo, paljonko tätä toista suuretta kertyy yhteensä. Akselin alapuolella oleva osa on negatiivinen.

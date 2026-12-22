@@ -10,7 +10,9 @@ Suunnitelma: `docs/briefs/itsenainen-opiskelu-2026-12-13-suunnitelma.md` kohta 8
 - `sivu-<kieli>-<390|1280>.png`: koko sivu. `siirtokysymys-auki-*.png`: mallivastaus auki.
 - `fy9-rivi-*.png`: paikka FY9-kurssisivulla.
 
-- `review-pedagogiikka.md`: pedagogiikkakatselmointi.
+- `review-pedagogiikka.md`: pedagogiikkakatselmointi, PASS teksteille. Sen jälkeen mallivastauksen b-kohta jaettiin kolmeen
+  ketjuun (ΔV₁, ΔV₂, summa), koska yksi rivi leikkautui 390 px:llä; luvut ovat samat, katselmoija ei ole nähnyt tätä jakoa.
+  Toteutuksessa `check_layout.py` avaa mallivastauksen 360 px:llä kaikilla kielillä.
 - 1280 px:n kapea vasen palsta on sama asettelu kuin nykyisillä minikoesivuilla.
 
 ## Tehtävät tarkistettu (2026-12-22)
