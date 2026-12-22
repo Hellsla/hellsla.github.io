@@ -11,3 +11,4 @@ None.
 ## Checked
 - Delta since f811d9ee: one sentence of the hook in inquiry.json.
 - "Are both built to hold their plasma in a ring" is right: ITER has had no plasma yet, and Wendelstein 7-X has run since 2015. It agrees with unit.md, the question that follows and the table, where ITER is a plan.
+- Delta in `assets/units/fy14/fx/reactors.js`, step 5 "Risks and difficulties": the clause on W7-X insulation faults is gone, which resolves the first Polish item above (audit B1). The source says the faults did not directly relate to tolerances or coil shape. The remaining text is correct and reads well, and nothing else in the unit refers to the clause.
