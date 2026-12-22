@@ -89,7 +89,7 @@
    "kind": [
     "error"
    ],
-   "text": "A van has a mass of $1800\\,\\text{kg}$ and a velocity of $36\\,\\text{km/h}$.\n\nA student calculated the momentum of the van like this: “$p = mv = 1800 \\cdot 36 = 64\\,800\\,\\text{kg}\\cdot\\text{m/s}$.”\n\nWhat is the error in the student's solution? Calculate the momentum of the van correctly. Enter the magnitude of the momentum in the answer box.",
+   "text": "A van has a mass of $1800\\,\\text{kg}$ and a velocity of $36\\,\\text{km/h}$.\n\nA student calculated the momentum of the van like this: “$p = mv$ $= 1800 \\cdot 36 = 64\\,800\\,\\text{kg}\\cdot\\text{m/s}$.”\n\nWhat is the error in the student's solution? Calculate the momentum of the van correctly. Enter the magnitude of the momentum in the answer box.",
    "answer": 18000.0,
    "unit": "kg·m/s",
    "tolerance": 0.02
