@@ -213,7 +213,7 @@ def build_index(lang, src):
 
     def formula_symbols(forms):
         return list(dict.fromkeys(s for f in forms for s in symbols(f)))
-    of_chapter = {}                                             # chapter or unit id -> the symbols of the formulas that link it
+    of_chapter = {}                                             # chapter id -> the symbols of the formulas that link it (not for FY9 units: they have nearly all)
     for m in src.get("formulas", ()):
         for e in m["entries"]:
             for _, h in e["links"]:
@@ -234,7 +234,7 @@ def build_index(lang, src):
                        "b": " ".join(dict.fromkeys(s for s in sec if s not in prim))})
     for uid, title, h in src.get("units", ()):
         code = uid.split("-")[0].upper()
-        add(rows, {"t": "l", "n": title, "c": code, "h": h, "v": [s for s in ACTIONS if s in stg.get(uid, ())], "a": " ".join(stems(title, lang)), "z": of_chapter.get(uid)})
+        add(rows, {"t": "l", "n": title, "c": code, "h": h, "v": [s for s in ACTIONS if s in stg.get(uid, ())], "a": " ".join(stems(title, lang))})
     chapter_title = {cid: t for _, _, cs in src["modules"] for cid, t in cs}
     seen = set()
     for c in src.get("cards", ()):
