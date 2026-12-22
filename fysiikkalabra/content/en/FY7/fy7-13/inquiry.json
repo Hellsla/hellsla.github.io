@@ -112,16 +112,19 @@
       "title": "Experiment 1: line density of the grating",
       "intro": "Test prediction 1. The wavelength is $650\\,\\text{nm}$ and the distance of the screen is $1.00\\,\\text{m}$; change only the line density $N$. Record at least the values $300$, $600$ and $1000$. Follow the angle $\\theta_1$ and the distance $x_1$.",
       "initial": {
+        "raot": "hila",
         "N": 300,
         "lambda": 650,
         "L": 1.0
       },
       "locked": [
+        "raot",
         "lambda",
         "L"
       ],
       "vary": "N",
       "names": {
+        "raot": "slits",
         "N": "line density N",
         "lambda": "wavelength λ",
         "L": "screen distance L"
@@ -169,16 +172,19 @@
       "title": "Experiment 2: wavelength",
       "intro": "Test prediction 2. The grating has $600$ lines per millimetre and the distance of the screen is $1.00\\,\\text{m}$; change only the wavelength $\\lambda$. Record at least blue $450\\,\\text{nm}$, green $532\\,\\text{nm}$ and red $650\\,\\text{nm}$.",
       "initial": {
+        "raot": "hila",
         "N": 600,
         "lambda": 450,
         "L": 1.0
       },
       "locked": [
+        "raot",
         "N",
         "L"
       ],
       "vary": "lambda",
       "names": {
+        "raot": "slits",
         "N": "line density N",
         "lambda": "wavelength λ",
         "L": "screen distance L"
@@ -230,16 +236,19 @@
       "title": "Extra experiment: distance of the screen",
       "intro": "The grating has $300$ lines per millimetre and the wavelength is $650\\,\\text{nm}$; change only the distance $L$ of the screen. Record at least the values $0.50\\,\\text{m}$, $1.00\\,\\text{m}$ and $2.00\\,\\text{m}$. Does the angle $\\theta_1$ change, and how does the distance $x_1$ change?",
       "initial": {
+        "raot": "hila",
         "N": 300,
         "lambda": 650,
         "L": 0.5
       },
       "locked": [
+        "raot",
         "N",
         "lambda"
       ],
       "vary": "L",
       "names": {
+        "raot": "slits",
         "N": "line density N",
         "lambda": "wavelength λ",
         "L": "screen distance L"
