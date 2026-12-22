@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Energy of a capacitor",
+ "variantit": {
+  "ke-cu": {
+   "tilanne": {
+    "suodatin": "A filter capacitor in a power supply has a capacitance of ${{cap}}\\,\\mu\\text{F}$ and is charged to ${{u}}\\,\\text{V}$.",
+    "koe": "In a school experiment a capacitor of ${{cap}}\\,\\mu\\text{F}$ is charged to ${{u}}\\,\\text{V}$."
+   },
+   "kysymys": "Calculate the energy stored in the capacitor.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $C={{cap}}\\,\\mu\\text{F}$, $U={{u}}\\,\\text{V}$. Asked: the energy $W$.",
+    "**Principle.** A charged capacitor stores energy equal to half the product of the charge and the voltage.",
+    "**Formula.** $W=\\tfrac12 CU^2$",
+    "**Conversions.** $1\\,\\mu\\text{F}=10^{-6}\\,\\text{F}$ and $1\\,\\text{mJ}=10^{-3}\\,\\text{J}$.",
+    "**Substitution.** $W=\\tfrac12\\cdot{{cap}}\\cdot10^{-6}\\,\\text{F}\\cdot({{u}}\\,\\text{V})^2$",
+    "**Answer.** $W={{a}}\\,\\text{mJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $2W=CU\\cdot U$, the charge times the voltage."
+   ]
+  },
+  "ke-qu": {
+   "tilanne": {
+    "lataus": "A charged capacitor has a charge of ${{q}}\\,\\text{mC}$ and a voltage of ${{u}}\\,\\text{V}$.",
+    "aurinko": "A charge of ${{q}}\\,\\text{mC}$ has moved onto a capacitor whose voltage is now ${{u}}\\,\\text{V}$."
+   },
+   "kysymys": "Calculate the energy stored in the capacitor.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $Q={{q}}\\,\\text{mC}$, $U={{u}}\\,\\text{V}$. Asked: the energy $W$.",
+    "**Principle.** A charged capacitor stores energy equal to half the product of the charge and the voltage.",
+    "**Formula.** $W=\\tfrac12 QU$",
+    "**Conversions.** $1\\,\\text{mC}=10^{-3}\\,\\text{C}$ and $1\\,\\text{mJ}=10^{-3}\\,\\text{J}$.",
+    "**Substitution.** $W=\\tfrac12\\cdot{{q}}\\cdot10^{-3}\\,\\text{C}\\cdot{{u}}\\,\\text{V}$",
+    "**Answer.** $W={{a}}\\,\\text{mJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $2W=QU$, the charge times the voltage."
+   ]
+  },
+  "ke-salama": {
+   "tilanne": {
+    "kamera": "The capacitor of a camera flash has a capacitance of ${{cap}}\\,\\mu\\text{F}$ and is charged to ${{u}}\\,\\text{V}$.",
+    "vilkku": "The capacitor of a flashing beacon has a capacitance of ${{cap}}\\,\\mu\\text{F}$ and is charged to ${{u}}\\,\\text{V}$."
+   },
+   "kysymys": "Calculate the energy stored in the capacitor.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $C={{cap}}\\,\\mu\\text{F}$, $U={{u}}\\,\\text{V}$. Asked: the energy $W$.",
+    "**Principle.** A charged capacitor stores energy equal to half the product of the charge and the voltage.",
+    "**Formula.** $W=\\tfrac12 CU^2$",
+    "**Conversions.** $1\\,\\mu\\text{F}=10^{-6}\\,\\text{F}$.",
+    "**Substitution.** $W=\\tfrac12\\cdot{{cap}}\\cdot10^{-6}\\,\\text{F}\\cdot({{u}}\\,\\text{V})^2$",
+    "**Answer.** $W={{a}}\\,\\text{J}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the energy is from a few joules to a few tens of joules, enough for a bright flash."
+   ]
+  }
+ },
+ "virheet": {
+  "ke-ilman-puolta": "The factor $\\tfrac12$ is missing: the energy of a capacitor is $\\tfrac12 CU^2$.",
+  "ke-ilman-nelio": "The voltage must be squared.",
+  "ke-ilman-puolta-q": "The factor $\\tfrac12$ is missing: $W=\\tfrac12 QU$.",
+  "ke-neliona": "The voltage is not squared when the charge is used: $W=\\tfrac12 QU$.",
+  "ke-ilman-puolta-s": "The factor $\\tfrac12$ is missing: the energy of a capacitor is $\\tfrac12 CU^2$.",
+  "ke-ilman-nelio-s": "The voltage must be squared."
+ }
+}

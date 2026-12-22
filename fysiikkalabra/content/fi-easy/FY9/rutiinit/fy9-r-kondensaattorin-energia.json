@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Kondensaattorin energia",
+ "variantit": {
+  "ke-cu": {
+   "tilanne": {
+    "suodatin": "Virtalähteessä on kondensaattori. Sen kapasitanssi on ${{cap}}\\,\\mu\\text{F}$. Se on ladattu jännitteeseen ${{u}}\\,\\text{V}$.",
+    "koe": "Koulun kokeessa ladataan kondensaattori. Sen kapasitanssi on ${{cap}}\\,\\mu\\text{F}$ ja jännite ${{u}}\\,\\text{V}$."
+   },
+   "kysymys": "Laske kondensaattoriin varastoitunut energia.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $C={{cap}}\\,\\mu\\text{F}$, $U={{u}}\\,\\text{V}$. Kysytty: energia $W$.",
+    "**Periaate.** Ladattu kondensaattori varastoi energiaa. Energia on puolet varauksen ja jännitteen tulosta.",
+    "**Kaava.** $W=\\tfrac12 CU^2$",
+    "**Muunnokset.** Muunnokset: $1\\,\\mu\\text{F}=10^{-6}\\,\\text{F}$ ja $1\\,\\text{mJ}=10^{-3}\\,\\text{J}$.",
+    "**Laskeminen.** $W=\\tfrac12\\cdot{{cap}}\\cdot10^{-6}\\,\\text{F}\\cdot({{u}}\\,\\text{V})^2$",
+    "**Vastaus.** $W={{a}}\\,\\text{mJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $2W=CU\\cdot U$ eli varaus kertaa jännite."
+   ]
+  },
+  "ke-qu": {
+   "tilanne": {
+    "lataus": "Ladatun kondensaattorin varaus on ${{q}}\\,\\text{mC}$ ja jännite ${{u}}\\,\\text{V}$.",
+    "aurinko": "Kondensaattoriin on siirtynyt varaus ${{q}}\\,\\text{mC}$. Sen jännite on nyt ${{u}}\\,\\text{V}$."
+   },
+   "kysymys": "Laske kondensaattoriin varastoitunut energia.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q={{q}}\\,\\text{mC}$, $U={{u}}\\,\\text{V}$. Kysytty: energia $W$.",
+    "**Periaate.** Ladattu kondensaattori varastoi energiaa. Energia on puolet varauksen ja jännitteen tulosta.",
+    "**Kaava.** $W=\\tfrac12 QU$",
+    "**Muunnokset.** Muunnokset: $1\\,\\text{mC}=10^{-3}\\,\\text{C}$ ja $1\\,\\text{mJ}=10^{-3}\\,\\text{J}$.",
+    "**Laskeminen.** $W=\\tfrac12\\cdot{{q}}\\cdot10^{-3}\\,\\text{C}\\cdot{{u}}\\,\\text{V}$",
+    "**Vastaus.** $W={{a}}\\,\\text{mJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $2W=QU$ eli varaus kertaa jännite."
+   ]
+  },
+  "ke-salama": {
+   "tilanne": {
+    "kamera": "Kameran salamalaitteessa on kondensaattori. Sen kapasitanssi on ${{cap}}\\,\\mu\\text{F}$. Se ladataan jännitteeseen ${{u}}\\,\\text{V}$.",
+    "vilkku": "Vilkkuvalossa on kondensaattori. Sen kapasitanssi on ${{cap}}\\,\\mu\\text{F}$ ja jännite ${{u}}\\,\\text{V}$."
+   },
+   "kysymys": "Laske kondensaattoriin varastoitunut energia.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $C={{cap}}\\,\\mu\\text{F}$, $U={{u}}\\,\\text{V}$. Kysytty: energia $W$.",
+    "**Periaate.** Ladattu kondensaattori varastoi energiaa. Energia on puolet varauksen ja jännitteen tulosta.",
+    "**Kaava.** $W=\\tfrac12 CU^2$",
+    "**Muunnokset.** Muunnos: $1\\,\\mu\\text{F}=10^{-6}\\,\\text{F}$.",
+    "**Laskeminen.** $W=\\tfrac12\\cdot{{cap}}\\cdot10^{-6}\\,\\text{F}\\cdot({{u}}\\,\\text{V})^2$",
+    "**Vastaus.** $W={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: energiaa on joitakin jouleita tai muutama kymmenen joulea. Se riittää kirkkaaseen välähdykseen."
+   ]
+  }
+ },
+ "virheet": {
+  "ke-ilman-puolta": "Kerroin $\\tfrac12$ puuttuu. Energia on $\\tfrac12 CU^2$.",
+  "ke-ilman-nelio": "Jännite korotetaan toiseen potenssiin.",
+  "ke-ilman-puolta-q": "Kerroin $\\tfrac12$ puuttuu. Kaava on $W=\\tfrac12 QU$.",
+  "ke-neliona": "Kun käytät varausta, jännitettä ei koroteta toiseen. Kaava on $W=\\tfrac12 QU$.",
+  "ke-ilman-puolta-s": "Kerroin $\\tfrac12$ puuttuu. Energia on $\\tfrac12 CU^2$.",
+  "ke-ilman-nelio-s": "Jännite korotetaan toiseen potenssiin."
+ }
+}

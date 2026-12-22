@@ -1,0 +1,297 @@
+{
+ "v": 1,
+ "id": "fy9-r-kenttavoima",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-sahkokentta"
+ ],
+ "taito": "sahkokentan-voima",
+ "siemen": 20261505,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kv-voima",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "q": {
+     "yksikko": "nC",
+     "sn": 3
+    },
+    "e": {
+     "yksikko": "kV/m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "levyt",
+     "alue": {
+      "q": [
+       "1.00",
+       "9.00"
+      ],
+      "e": [
+       "10.0",
+       "99.0"
+      ]
+     }
+    },
+    {
+     "id": "lanka",
+     "alue": {
+      "q": [
+       "1.00",
+       "9.00"
+      ],
+      "e": [
+       "10.0",
+       "99.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "q * e",
+    "yksikko": "µN",
+    "sn": [
+     "q",
+     "e"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-jako",
+     "kaava": "e / q"
+    },
+    {
+     "id": "kv-etuliite",
+     "kaava": "q * e * 1000"
+    }
+   ]
+  },
+  {
+   "id": "kv-kentta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "force": {
+     "yksikko": "µN",
+     "sn": 3
+    },
+    "q": {
+     "yksikko": "nC",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "levyt",
+     "alue": {
+      "force": [
+       "100",
+       "900"
+      ],
+      "q": [
+       "2.00",
+       "9.00"
+      ]
+     }
+    },
+    {
+     "id": "lanka",
+     "alue": {
+      "force": [
+       "100",
+       "900"
+      ],
+      "q": [
+       "2.00",
+       "9.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "force / q",
+    "yksikko": "kV/m",
+    "sn": [
+     "force",
+     "q"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-tulo",
+     "kaava": "force * q"
+    },
+    {
+     "id": "kv-kaant",
+     "kaava": "q / force"
+    }
+   ]
+  },
+  {
+   "id": "kv-varaus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "force": {
+     "yksikko": "µN",
+     "sn": 3
+    },
+    "e": {
+     "yksikko": "kV/m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "levyt",
+     "alue": {
+      "force": [
+       "100",
+       "900"
+      ],
+      "e": [
+       "20.0",
+       "90.0"
+      ]
+     }
+    },
+    {
+     "id": "lanka",
+     "alue": {
+      "force": [
+       "100",
+       "900"
+      ],
+      "e": [
+       "20.0",
+       "90.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "force / e",
+    "yksikko": "nC",
+    "sn": [
+     "force",
+     "e"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-tulo2",
+     "kaava": "force * e"
+    },
+    {
+     "id": "kv-kaant2",
+     "kaava": "e / force"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kv-voima",
+   "syote": {
+    "q": "2.00",
+    "e": "50.0"
+   },
+   "vastaus": "100"
+  },
+  {
+   "variantti": "kv-voima",
+   "syote": {
+    "q": "1.50",
+    "e": "10.0"
+   },
+   "vastaus": "15.0"
+  },
+  {
+   "variantti": "kv-voima",
+   "syote": {
+    "q": "9.00",
+    "e": "99.0"
+   },
+   "vastaus": "891"
+  },
+  {
+   "variantti": "kv-voima",
+   "syote": {
+    "q": "3.50",
+    "e": "24.6"
+   },
+   "vastaus": "86.1"
+  },
+  {
+   "variantti": "kv-kentta",
+   "syote": {
+    "force": "200",
+    "q": "4.00"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "kv-kentta",
+   "syote": {
+    "force": "100",
+    "q": "9.00"
+   },
+   "vastaus": "11.1"
+  },
+  {
+   "variantti": "kv-kentta",
+   "syote": {
+    "force": "900",
+    "q": "2.00"
+   },
+   "vastaus": "450"
+  },
+  {
+   "variantti": "kv-kentta",
+   "syote": {
+    "force": "350",
+    "q": "6.40"
+   },
+   "vastaus": "54.7"
+  },
+  {
+   "variantti": "kv-varaus",
+   "syote": {
+    "force": "200",
+    "e": "50.0"
+   },
+   "vastaus": "4.00"
+  },
+  {
+   "variantti": "kv-varaus",
+   "syote": {
+    "force": "100",
+    "e": "90.0"
+   },
+   "vastaus": "1.11"
+  },
+  {
+   "variantti": "kv-varaus",
+   "syote": {
+    "force": "900",
+    "e": "20.0"
+   },
+   "vastaus": "45.0"
+  },
+  {
+   "variantti": "kv-varaus",
+   "syote": {
+    "force": "470",
+    "e": "36.0"
+   },
+   "vastaus": "13.1"
+  }
+ ]
+}

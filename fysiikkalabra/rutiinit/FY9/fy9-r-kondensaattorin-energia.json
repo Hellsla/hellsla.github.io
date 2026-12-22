@@ -1,0 +1,297 @@
+{
+ "v": 1,
+ "id": "fy9-r-kondensaattorin-energia",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-sahkokentta"
+ ],
+ "taito": "kondensaattorin-energia",
+ "siemen": 20261507,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ke-cu",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "cap": {
+     "yksikko": "µC/V",
+     "sn": 3
+    },
+    "u": {
+     "yksikko": "V",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "suodatin",
+     "alue": {
+      "cap": [
+       "100",
+       "990"
+      ],
+      "u": [
+       "5.00",
+       "25.0"
+      ]
+     }
+    },
+    {
+     "id": "koe",
+     "alue": {
+      "cap": [
+       "100",
+       "900"
+      ],
+      "u": [
+       "6.00",
+       "24.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "cap * u^2 / 2",
+    "yksikko": "mJ",
+    "sn": [
+     "cap",
+     "u"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ke-ilman-puolta",
+     "kaava": "cap * u^2 / 1000"
+    },
+    {
+     "id": "ke-ilman-nelio",
+     "kaava": "cap * u / 2000"
+    }
+   ]
+  },
+  {
+   "id": "ke-qu",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "q": {
+     "yksikko": "mC",
+     "sn": 3
+    },
+    "u": {
+     "yksikko": "V",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lataus",
+     "alue": {
+      "q": [
+       "1.00",
+       "9.00"
+      ],
+      "u": [
+       "5.00",
+       "50.0"
+      ]
+     }
+    },
+    {
+     "id": "aurinko",
+     "alue": {
+      "q": [
+       "2.00",
+       "9.00"
+      ],
+      "u": [
+       "10.0",
+       "90.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "q * u / 2",
+    "yksikko": "mJ",
+    "sn": [
+     "q",
+     "u"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ke-ilman-puolta-q",
+     "kaava": "q * u"
+    },
+    {
+     "id": "ke-neliona",
+     "kaava": "q * u^2 / 2"
+    }
+   ]
+  },
+  {
+   "id": "ke-salama",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "cap": {
+     "yksikko": "µC/V",
+     "sn": 3
+    },
+    "u": {
+     "yksikko": "V",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kamera",
+     "alue": {
+      "cap": [
+       "150",
+       "900"
+      ],
+      "u": [
+       "200",
+       "340"
+      ]
+     }
+    },
+    {
+     "id": "vilkku",
+     "alue": {
+      "cap": [
+       "100",
+       "470"
+      ],
+      "u": [
+       "200",
+       "340"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "cap * u^2 / 2",
+    "yksikko": "J",
+    "sn": [
+     "cap",
+     "u"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ke-ilman-puolta-s",
+     "kaava": "cap * u^2 / 1000000"
+    },
+    {
+     "id": "ke-ilman-nelio-s",
+     "kaava": "cap * u / 2000000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ke-cu",
+   "syote": {
+    "cap": "470",
+    "u": "12.0"
+   },
+   "vastaus": "33.8"
+  },
+  {
+   "variantti": "ke-cu",
+   "syote": {
+    "cap": "100",
+    "u": "5.00"
+   },
+   "vastaus": "1.25"
+  },
+  {
+   "variantti": "ke-cu",
+   "syote": {
+    "cap": "900",
+    "u": "24.0"
+   },
+   "vastaus": "259"
+  },
+  {
+   "variantti": "ke-cu",
+   "syote": {
+    "cap": "220",
+    "u": "16.0"
+   },
+   "vastaus": "28.2"
+  },
+  {
+   "variantti": "ke-qu",
+   "syote": {
+    "q": "4.00",
+    "u": "12.0"
+   },
+   "vastaus": "24.0"
+  },
+  {
+   "variantti": "ke-qu",
+   "syote": {
+    "q": "1.00",
+    "u": "5.00"
+   },
+   "vastaus": "2.50"
+  },
+  {
+   "variantti": "ke-qu",
+   "syote": {
+    "q": "9.00",
+    "u": "90.0"
+   },
+   "vastaus": "405"
+  },
+  {
+   "variantti": "ke-qu",
+   "syote": {
+    "q": "3.30",
+    "u": "26.0"
+   },
+   "vastaus": "42.9"
+  },
+  {
+   "variantti": "ke-salama",
+   "syote": {
+    "cap": "300",
+    "u": "300"
+   },
+   "vastaus": "13.5"
+  },
+  {
+   "variantti": "ke-salama",
+   "syote": {
+    "cap": "150",
+    "u": "200"
+   },
+   "vastaus": "3.00"
+  },
+  {
+   "variantti": "ke-salama",
+   "syote": {
+    "cap": "900",
+    "u": "340"
+   },
+   "vastaus": "52.0"
+  },
+  {
+   "variantti": "ke-salama",
+   "syote": {
+    "cap": "470",
+    "u": "250"
+   },
+   "vastaus": "14.7"
+  }
+ ]
+}
