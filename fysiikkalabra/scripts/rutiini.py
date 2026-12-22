@@ -237,6 +237,11 @@ class Units:
             if m.group(1) == "/": sign = -1
             elif m.group(1) in ("*", "·"): sign = 1
             elif out: raise Fail(f"yksikkö '{unit}': erotin puuttuu")
+            tok = m.group(2)
+            if tok.endswith("Wh") and (tok == "Wh" or tok[:-2] in self.prefix):   # watt hour (101.1a): the generator's own, like "%"; 1 Wh = 3600 J
+                out.append(("3600", self.prefix.get(tok[:-2], "1"), self.atom["J"]["dim"], sign * int(m.group(3) or 1)))
+                if m.group(1) == "/": sign = 1
+                continue
             pf, aid = self.atom_of(m.group(2))
             a = self.atom[aid]
             out.append((a["kerroin"], self.prefix.get(pf, "1"), a["dim"], sign * int(m.group(3) or 1)))

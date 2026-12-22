@@ -203,6 +203,8 @@ expect("% is the factor 0.01 and dimensionless", F("%") == Fraction(1, 100) and 
 expect("% takes no prefix, power or other unit", all(raises(lambda u=u: U.dim(u)) is not None for u in ("k%", "%^2", "%/s", "J/%")))
 expect("the unit table itself has no % (no fingerprint changes)", "%" not in U.atom)
 
+expect("kWh is 3.6 MJ, MWh and Wh likewise, and not a row of the table", F("kWh") == 3600000 and F("MWh") == 3600000000 and F("Wh") == 3600 and U.dim("kWh") == U.dim("J") and "Wh" not in U.atom)
+expect("g/kWh divides by the whole kWh", F("g/kWh") == Fraction(1, 1000) / 3600000)
 
 def one(mv, kaava, unit, values, sn=3):
     var = {"id": "p", "tyyppi": "numero", "paino": 1, "muuttujat": mv, "vastaus": {"kaava": kaava, "yksikko": unit, "sn": sn, "tarkistus": "tavallinen"}}
