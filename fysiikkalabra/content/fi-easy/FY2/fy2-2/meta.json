@@ -39,5 +39,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-energian-sailymislaki": "Energiaa ei synny eikä se katoa. Se muuttuu muodosta toiseen.",
+    "fy1-1": "Suuruusluokka-asteikolla jokainen väli on kymmenkertainen."
+  }
 }

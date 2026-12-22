@@ -43,5 +43,11 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-teho": "Teho on $P = E : t$. Kun teho on tasainen, $E = P\\,t$ (kWh: kW kertaa h).",
+    "card:fy2-hyotysuhde": "Voimalassa vain osa energiasta saadaan hyödyksi. Loput on häviötä.",
+    "card:fy2-lampoarvo": "Polttoaineen energia lasketaan lämpöarvolla: $E = Hm$.",
+    "card:fy2-energialaji": "Voimalassa luonnonvaran energia muuttuu sähköksi ja lämmöksi."
+  }
 }

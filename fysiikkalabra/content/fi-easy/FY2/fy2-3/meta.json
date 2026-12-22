@@ -30,5 +30,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy2-joule": "Energian yksikkö on joule: $1\\,\\text{MJ} = 1000\\,\\text{kJ}$.",
+    "card:fy1-kulmakerroin": "Suoran jyrkkyys on muutosten osamäärä kahden pisteen välillä.",
+    "card:fy2-etuliite": "Muunna korvaamalla etuliite sen arvolla, esimerkiksi $1\\,\\text{kW} = 1000\\,\\text{W}$."
+  }
 }
