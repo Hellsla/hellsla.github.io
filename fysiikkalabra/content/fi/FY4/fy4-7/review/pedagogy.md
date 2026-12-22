@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0593dc2a1a1e1e0e
+CONTENT-HASH: 8ed5095044b67ce3
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: the reworded conservation condition ("eikä muu voima kuin paino ja jousivoima tee työtä") is clear, allows both forces at once (the earlier polish is resolved) and agrees with the bullets on potential energy and conservative forces; the 1280 px figure row reads well.
+- Delta: the height h = v^2/2g is now derived on the page (time to stop, area under (t,v) graph, ramp via g sin alpha from an earlier chapter) instead of being cited; followable.
+- The pointer to "Kaava: Liike-energia ja potentiaalienergia" matches the heading.

@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6306d7bc6f4b19df
+CONTENT-HASH: b43fb60cb590589a
 
 ## Blocking
 
 ## Polish
-- inquiry.json check-3: "Käytän käsitteitä ... oikein" is hard to self-assess; e.g. "Käytän sanaa matka reitin pituudesta ja sanaa siirtymä paikan muutoksesta."
 
 ## Checked
-- batch delta review: the new criterion matches what the prompt asks (the km unit criterion is gone); "toista edellä" makes the misconception sentence clear.
+- - Judged the diff 5df19228de..HEAD and what it touches (caller's brief); unchanged content rests on the previous PASS; no captures opened.
+- The new s/x notation bridge to FY1 is clear and short, and removes a likely confusion.
+- check-3 criterion on paikka, siirtymä and nopeus replaces the km unit criterion; 'toista edellä' is clearer.

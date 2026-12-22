@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 37070508ab7cd489
+CONTENT-HASH: e484fc9b6b501dd6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: "(puhelimella alla)" matches the 390 px layout: the energy bars are under the situation picture.
+- - Judged the diff 5df19228de..HEAD and what it touches (caller's brief); unchanged content rests on the previous PASS; no captures opened.
+- The fourth misconception (counting the work of weight twice) is real, concrete and placed with the others.
+- '(puhelimella alla)' for the energy bars.

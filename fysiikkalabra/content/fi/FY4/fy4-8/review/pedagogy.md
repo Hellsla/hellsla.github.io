@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ae6876ea31954815
+CONTENT-HASH: ccf3e5b53278619f
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- batch delta review: the lead parenthesis matches the phone layout (energy bars below), checked in the simulation at 390 px.
+- Read lesson.md, inquiry and exit ticket in the packet: predictions are refutable by the three experiments; energy principle staged in the example.
+- The new fourth misconception (weight's work counted twice) is clear and agrees with the theory.
+- Simulation capture at 390 px: bars stack below the picture, as the reworded lead says.

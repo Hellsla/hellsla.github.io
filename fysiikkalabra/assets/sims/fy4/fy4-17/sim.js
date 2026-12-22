@@ -218,15 +218,15 @@ new p5((p) => {
     p.fill(246, 241, 230); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - D.w / 2, D.y - D.h / 2, D.w, D.h);
     const top = D.y - D.h / 2, bot = D.y + D.h / 2;
     arrow(D.x, D.y, G * S, 1, '$\\overline{G}$', fh, 'r', false, PH);
-    arrow(D.x - 20, bot, b.Fn * S, -1, '$\\overline{F}_\\text{noste}$', fh, 'l', true, PH);
+    arrow(D.x - 20, bot, b.Fn * S, -1, __('F_noste'), fh, 'l', true, PH);
     if (Nfl > 0) arrow(D.x + 22, bot, Nfl * S, -1, '$\\overline{N}$', fh, 'r', true, PH);
     if (held && Math.abs(Fp) * S >= 1) {                                    // the rod: pulls up from the top face or pushes down onto it
-      if (Fp > 0) arrow(D.x + 16, top, Fp * S, -1, '$\\overline{F}_\\text{p}$', fh, 'r', false, PH);
-      else arrow(D.x + 16, top, -Fp * S, 1, '$\\overline{F}_\\text{p}$', fh, 'r', true, PH);
+      if (Fp > 0) arrow(D.x + 16, top, Fp * S, -1, __('F_sauva'), fh, 'r', false, PH);
+      else arrow(D.x + 16, top, -Fp * S, 1, __('F_sauva'), fh, 'r', true, PH);
     }
     if (!held && Math.abs(FvDrag) * S >= 1) {                               // the liquid's resistance, against the velocity
-      if (FvDrag > 0) arrow(D.x + 22, bot, FvDrag * S, -1, '$\\overline{F}_\\text{v}$', fh, 'r', true, PH);
-      else arrow(D.x + 22, top, -FvDrag * S, 1, '$\\overline{F}_\\text{v}$', fh, 'r', true, PH);
+      if (FvDrag > 0) arrow(D.x + 22, bot, FvDrag * S, -1, __('F_vastus'), fh, 'r', true, PH);
+      else arrow(D.x + 22, top, -FvDrag * S, 1, __('F_vastus'), fh, 'r', true, PH);
     }
   }
   function arrow(x, y0, len, dir, name, fh, side, push, PH) {              // dir 1 = down, −1 = up; push: the arrow ends at y0, coming from outside
