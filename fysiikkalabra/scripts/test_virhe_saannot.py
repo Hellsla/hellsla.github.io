@@ -105,7 +105,7 @@ def correct_forms(task, computed):
     out = []
     for n in nums:
         out.append(repr(n).replace(".", ","))
-        if unit and not unit.startswith(("1", "·")): out.append(f"{n!r} {unit}")   # units such as 10⁸ m/s, 1/a, · 10⁵ cannot be typed after the number: the check's own behaviour, not the engine's
+        if unit: out.append(f"{n!r} {unit}")
         if unit in PLAIN_SI and not task.get("exact"):   # a prefixed unit is converted by the check: only on a unit without a prefix or power
             out += [f"{n / 1000!r} k{unit}", f"{n * 1000!r} m{unit}"]
     return out
