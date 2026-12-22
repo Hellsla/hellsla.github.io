@@ -122,8 +122,8 @@ def _yl_momentit(f):
     f.rect(8, 23, 16, 9, L, G, 1.5, 1.5); f.rect(48, 26, 8, 6, L, G, 1.5, 1.5)
     iarr(f, 16, 27, 16, 46); it(f, 16, 12, r"\overline{G}_1", "middle", 11, 18)
     iarr(f, 52, 29, 52, 40); it(f, 52, 17, r"\overline{G}_2", "middle", 11, 18)
-    idim(f, 16, 32, 58); idim(f, 32, 52, 58)
-    it(f, 24, 52, r"r_1", "middle", 11, 12); it(f, 42, 52, r"r_2", "middle", 11, 12)
+    iline(f, "M16,51 H52 M16,48 v6 M32,48 v6 M52,48 v6", G, 1.2)                 # the lever arms, from the support to each force
+    it(f, 24, 59, r"r_1", "middle", 11, 12); it(f, 42, 59, r"r_2", "middle", 11, 12)
 
 
 def _yl_ympyrarata(f):
@@ -142,7 +142,7 @@ def _yl_kulmanopeus(f):
     a = math.radians(-30); px, py = cx + r * math.cos(a), cy + r * math.sin(a)
     iline(f, f"M{n(cx)},{n(cy)} L{n(px)},{n(py)}", G, 1.5); f.circle(cx, cy, 1.8, G, None)
     iline(f, f"M{n(cx + 9)},{n(cy)} A9,9 0 0 0 {n(cx + 9 * math.cos(a))},{n(cy + 9 * math.sin(a))}", O, 2)
-    it(f, cx + 17, cy + 4, r"\omega", "middle", 11, 10); it(f, cx + 5, cy - 14, r"r", "middle", 11, 8)
+    it(f, cx + 12, cy + 6, r"\omega", "middle", 11, 10); it(f, cx + 5, cy - 14, r"r", "middle", 11, 8)
     iarr(f, px, py, px + 14 * -math.sin(a), py + 14 * math.cos(a), Q); it(f, 55, 50, r"\overline{v}", "middle", 11, 14)
     f.circle(px, py, 3.8, L, G, 1.5)
 
@@ -177,7 +177,7 @@ def _yl_gravitaatio(f):
 
 
 def _yl_paino(f):
-    f.circle(32, 49, 14, L, G, 1.5); it(f, 23, 53, r"M", "middle", 11, 12)
+    f.circle(32, 49, 14, L, G, 1.5); it(f, 26, 54, r"M", "middle", 11, 12)
     f.rect(26, 10, 12, 8, L, G, 1.5, 1.5); it(f, 32, 4, r"m", "middle", 11, 10)
     iarr(f, 32, 19, 32, 36); it(f, 44, 26, r"\overline{G}", "middle", 11, 14)
     iline(f, "M32,49 H46", Q, 1.5, "3 2.5"); it(f, 40, 42, r"r", "middle", 11, 8)
@@ -187,7 +187,7 @@ def _yl_satelliitti(f):
     f.circle(26, 34, 8, L, G, 1.5); it(f, 26, 34, r"M", "middle", 10.5, 12)
     _circle(f, 26, 34, 20)
     f.rect(42, 30, 8, 8, L, G, 1.5, 1)
-    iarr(f, 42, 34, 36, 34, O, 2, 4.5); it(f, 40, 47, r"\overline{F}_\text{g}", "middle", 11, 22)
+    iarr(f, 42, 34, 36, 34, O, 2, 4.5); it(f, 54, 50, r"\overline{F}_\text{g}", "middle", 11, 16)
     iarr(f, 46, 28, 46, 10, Q); it(f, 56, 12, r"\overline{v}", "middle", 11, 14)
 
 
