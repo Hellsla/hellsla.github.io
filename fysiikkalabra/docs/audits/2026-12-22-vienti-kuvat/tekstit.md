@@ -20,7 +20,7 @@ Lisätutkimus: saatko tiheyden mittauksista?
 
 ### fi
 
-Liukusäädin kertoo nesteen tiheyden. Neste on Kuolleenmeren vettä. Tutki, antaako mittausaineisto saman tiheyden, kun paineissa on mittausvirhettä. Aseta alkutila: mittari on $4\,\text{m}$:n syvyydessä. Kirjaa paine syvyyksillä $4\,\text{m}$, $8\,\text{m}$, $12\,\text{m}$, $16\,\text{m}$ ja $20\,\text{m}$. Lataa sitten tiedosto ja avaa se Graphical Analysis Prossa. Aineisto on simulaation tuottamaa, ja tietokone on lisännyt paineisiin mittausvirheen. Jokaisen tiedoston paineen epävarmuus on $\pm 2\,\text{kPa}$. Sovita pisteisiin suora valinnoilla **Käyrän sovitus** ja **Lineaarinen**.
+Liukusäädin kertoo nesteen tiheyden. Neste on Kuolleenmeren vettä. Tutki, antaako mittausaineisto saman tiheyden, kun paineissa on mittausvirhettä. Aseta alkutila: mittari on $4\,\text{m}$:n syvyydessä. Kirjaa paine syvyyksillä $4\,\text{m}$, $8\,\text{m}$, $12\,\text{m}$, $16\,\text{m}$ ja $20\,\text{m}$. Lataa sitten tiedosto ja avaa se Graphical Analysis Prossa. Aineisto on simulaation tuottamaa, ja tietokone on lisännyt paineisiin mittausvirheen. Tiedoston jokaisen paineen epävarmuus on $\pm 2\,\text{kPa}$. Sovita pisteisiin suora valinnoilla **Käyrän sovitus** ja **Lineaarinen**.
 
 ### en
 
@@ -90,11 +90,11 @@ Jyrkin ja loivin suora kulkevat vielä jokaisen $\pm 2\,\text{kPa}$:n epävarmuu
 
 ### fi
 
-Ohjeen viidellä syvyydellä parhaan suoran kulmakerroin on $m = 12{,}165\,\text{kPa/m}$ ja vakiotermi $101{,}3\,\text{kPa}$. Koska $p = p_0 + \rho g h$, kulmakerroin on $m = \rho g$. Tiheys on $\rho = \dfrac{m}{g}$ eli noin $1240\,\text{kg/m}^3$.
+Ohjeen viidellä syvyydellä parhaan suoran kulmakerroin on $k = 12{,}165\,\text{kPa/m}$ ja vakiotermi $101{,}3\,\text{kPa}$. Koska $p = p_0 + \rho g h$, kulmakerroin on $k = \rho g$. Muunnos: $k = 12\,165\,\text{Pa/m} = 12\,165\,\text{N/m}^3$. Tiheys on $\rho = \dfrac{k}{g}$, eli $\rho = \dfrac{12\,165\,\text{N/m}^3}{9{,}81\,\text{m/s}^2}$, noin $1240\,\text{kg/m}^3$.
 
 Jyrkin suora, joka vielä kulkee jokaisen epävarmuusjanan kautta, koskettaa janojen päitä syvyyksillä $4\,\text{m}$ ja $8\,\text{m}$. Sen kulmakerroin on $12{,}275\,\text{kPa/m}$. Loivin koskettaa niitä syvyyksillä $8\,\text{m}$ ja $20\,\text{m}$, ja sen kulmakerroin on $12{,}042\,\text{kPa/m}$.
 
-Näitä vastaavat tiheydet ovat $1251\,\text{kg/m}^3$ ja $1227\,\text{kg/m}^3$. Epävarmuus on puolet välistä: $\Delta\rho = \tfrac{1251 - 1227}{2}\,\text{kg/m}^3$, eli $12\,\text{kg/m}^3$.
+Näitä vastaavat tiheydet ovat $1251\,\text{kg/m}^3$ ja $1227\,\text{kg/m}^3$. Epävarmuus on puolet välistä: $\Delta\rho = (1251 - 1227)/2$ eli $12\,\text{kg/m}^3$.
 
 Tulos on $(1{,}24 \pm 0{,}01)\cdot 10^{3}\,\text{kg/m}^3$. Liukusäätimen $1240\,\text{kg/m}^3$ on tällä välillä, joten aineisto antaa saman tiheyden. Pisteet eivät ole täsmälleen suoralla, koska paineissa on mittausvirhe. Toisilla syvyyksillä ero liukusäätimen arvoon voi olla suurempi.
 
@@ -102,11 +102,11 @@ Jyrkimmän suoran vakiotermi on $100{,}6\,\text{kPa}$ ja loivimman $102{,}5\,\te
 
 ### en
 
-With the five depths of the instructions, the best line has the slope $m = 12.165\,\text{kPa/m}$ and the intercept $101.3\,\text{kPa}$. Because $p = p_0 + \rho g h$, the slope is $m = \rho g$. The density is $\rho = \dfrac{m}{g}$, about $1240\,\text{kg/m}^3$.
+With the five depths of the instructions, the best line has the slope $k = 12.165\,\text{kPa/m}$ and the intercept $101.3\,\text{kPa}$. Because $p = p_0 + \rho g h$, the slope is $k = \rho g$. Converted, $k = 12\,165\,\text{Pa/m} = 12\,165\,\text{N/m}^3$. The density is $\rho = \dfrac{k}{g}$, that is, $\rho = \dfrac{12\,165\,\text{N/m}^3}{9.81\,\text{m/s}^2}$, about $1240\,\text{kg/m}^3$.
 
 The steepest line that still passes through every uncertainty bar touches the ends of the bars at depths of $4\,\text{m}$ and $8\,\text{m}$. Its slope is $12.275\,\text{kPa/m}$. The shallowest one touches them at depths of $8\,\text{m}$ and $20\,\text{m}$, and its slope is $12.042\,\text{kPa/m}$.
 
-The corresponding densities are $1251\,\text{kg/m}^3$ and $1227\,\text{kg/m}^3$. The uncertainty is half of the interval: $\Delta\rho = \tfrac{1251 - 1227}{2}\,\text{kg/m}^3$, that is, $12\,\text{kg/m}^3$.
+The corresponding densities are $1251\,\text{kg/m}^3$ and $1227\,\text{kg/m}^3$. The uncertainty is half of the interval: $\Delta\rho = (1251 - 1227)/2$, that is, $12\,\text{kg/m}^3$.
 
 The result is $(1.24 \pm 0.01)\cdot 10^{3}\,\text{kg/m}^3$. The slider value $1240\,\text{kg/m}^3$ is inside this interval, so the data give the same density. The points are not exactly on a line because the pressures contain a measurement error. With other depths the difference from the slider value can be larger.
 
@@ -114,11 +114,11 @@ The intercept of the steepest line is $100.6\,\text{kPa}$ and that of the shallo
 
 ### fi-easy
 
-Kun käytät ohjeen viittä syvyyttä, parhaan suoran kulmakerroin on $m = 12{,}165\,\text{kPa/m}$ ja vakiotermi $101{,}3\,\text{kPa}$. Koska $p = p_0 + \rho g h$, kulmakerroin on $m = \rho g$. Tiheys on $\rho = \dfrac{m}{g}$ eli noin $1240\,\text{kg/m}^3$.
+Kun käytät ohjeen viittä syvyyttä, parhaan suoran kulmakerroin on $k = 12{,}165\,\text{kPa/m}$ ja vakiotermi $101{,}3\,\text{kPa}$. Koska $p = p_0 + \rho g h$, kulmakerroin on $k = \rho g$. Muunnos: $k = 12\,165\,\text{Pa/m} = 12\,165\,\text{N/m}^3$. Tiheys on $\rho = \dfrac{k}{g}$, eli $\rho = \dfrac{12\,165\,\text{N/m}^3}{9{,}81\,\text{m/s}^2}$, noin $1240\,\text{kg/m}^3$.
 
 Jyrkin suora kulkee vielä jokaisen epävarmuusjanan kautta. Se koskettaa janojen päitä syvyyksillä $4\,\text{m}$ ja $8\,\text{m}$. Sen kulmakerroin on $12{,}275\,\text{kPa/m}$. Loivin suora koskettaa janojen päitä syvyyksillä $8\,\text{m}$ ja $20\,\text{m}$. Sen kulmakerroin on $12{,}042\,\text{kPa/m}$.
 
-Näistä saadaan tiheydet $1251\,\text{kg/m}^3$ ja $1227\,\text{kg/m}^3$. Epävarmuus on puolet välistä: $\Delta\rho = \tfrac{1251 - 1227}{2}\,\text{kg/m}^3$, eli $12\,\text{kg/m}^3$.
+Näistä saadaan tiheydet $1251\,\text{kg/m}^3$ ja $1227\,\text{kg/m}^3$. Epävarmuus on puolet välistä: $\Delta\rho = (1251 - 1227)/2$ eli $12\,\text{kg/m}^3$.
 
 Tulos on $(1{,}24 \pm 0{,}01)\cdot 10^{3}\,\text{kg/m}^3$. Liukusäätimen arvo $1240\,\text{kg/m}^3$ on tällä välillä. Siis mittaukset antavat saman tiheyden. Pisteet eivät ole tarkasti suoralla, koska paineissa on mittausvirhe. Muilla syvyyksillä ero liukusäätimen arvoon voi olla suurempi.
 
