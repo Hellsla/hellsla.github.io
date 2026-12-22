@@ -1,16 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: 4d845bbbb27d32c2
+VERDICT: PASS
+CONTENT-HASH: ef7bca9d27729b30
 
 ## Blocking
-- content/fi/FY6/fy6-7/lesson.md:79 — B (unstated condition). The sentence on heating devices is correct. But the text now says that electronics are not treated in this course, while the lesson applies P = UI to a television (inquiry.json:27, 230 V · 0,43 A ≈ 99 W) and gives I = P : U for any "laite". The old text covered these with an assumption (power factor about one); that assumption is gone — replace "Moottoreissa ja elektroniikassa lasku on mutkikkaampi, eikä sitä käsitellä tässä kurssissa." with "Moottoreissa ja elektroniikassa lasku on mutkikkaampi, ja todellinen virta voi olla suurempi kuin $P : U$. Tässä kurssissa niidenkin teho ja virta arvioidaan kaavalla $P = UI$." No AC term is needed.
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta only: the mains-voltage paragraph and the replaced pictures.
-- 230 V is the value with which P = UI gives the average power of a resistive load; "tällä arvolla samoin kuin tasajännitteellä" is right without the word "tehollinen".
-- For a given power a motor or electronic device draws at least P : U, so the proposed "voi olla suurempi" has the right direction.
-- Recomputed: 2000 W : 230 V = 8,70 A; 230 V · 0,43 A = 98,9 W; 230 V · 0,50 A = 115 W.
-- Summary (lesson.md:178) limits I = P : U to heating devices: right.
-- kWh picture: 1 kW · 1 h = 1 kWh = 3,6 MJ, right.
+- Delta only: the paragraph "Laitteen virta verkossa" (lesson.md:79) and the replaced pictures.
+- The previous Blocking item is fixed: the text says the real current of motors and electronics may be larger than P : U and that P = UI is used for them as an estimate.
+- Direction right: with a power factor of 0,6 a 100 W device draws 0,72 A, against P : U = 0,43 A; it never draws less than P : U.
+- The television item (inquiry.json:27) now rests on that stated estimate: 230 V · 0,43 A = 98,9 W ≈ 99 W.
+- Recomputed: 2000 W : 230 V = 8,70 A; 230 V · 0,50 A = 115 W, in 2,0 h 0,23 kWh.
+- Summary (lesson.md:178) limits I = P : U to heating devices: agrees with the paragraph.
+- No AC theory beyond the course scope is introduced.
+- Pictures fy6-7-hero and fy6-7-kwh: nothing in them contradicts the physics of the text.
 - Hash the same at the start and at the end.
