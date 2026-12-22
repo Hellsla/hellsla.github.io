@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2031bf1e3959359e
+CONTENT-HASH: f1bcaa7e4d770e9d
 
 ## Blocking
 
 ## Polish
+- content/fi/FY6/fy6-11/lesson.md:81 — the clash of the symbol E is now explained twice (also at line 15); one place would do.
 
 ## Checked
-- Delta review: only the diff and what it touches were judged; the rest stands as in the previous PASS. The hash was the same at the start and the end.
-- tarkistus-1: "released from rest" removes the impossible steady state. Field down, force F = qE up: still exactly one correct option, and all four feedbacks fit the new prompt.
-- Thundercloud field: "as much as about ten kilovolts per metre" is the right order for ground level. No other passage of the lesson gives a conflicting value.
-- Recomputed the numbers of the changed paragraph: 2,0 kV : 4,0 cm = 50 kV/m; 5,0 kV : 1,0 cm = 5,0·10⁵ V/m. Both agree.
-- The diff against the passed commit also holds a line-break change of inline formulas in the koe-3 solution, which the packet does not show. The value is unchanged and right: 66,7 µN · 0,060 m : 2,0 nC ≈ 2000 V.
-- The simulation is unchanged since the passed version.
+- Delta only: the new sentence on the symbol E.
+- "Tästä luvusta alkaen" holds: in fy6-12 and fy6-13 E is the field strength, fy6-13 writes energy as W, and no chapter from fy6-11 on uses E for the source voltage.
+- Unit V/m = N/C right; 2000 V : 0,040 m = 5,0·10⁴ V/m recomputed.
+- Hash the same at the start and at the end.

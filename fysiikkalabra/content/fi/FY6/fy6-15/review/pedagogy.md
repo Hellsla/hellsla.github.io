@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c17063c566eea9b7
+CONTENT-HASH: 414450f75a10f142
 
 ## Blocking
+(none)
 
 ## Polish
-
+- lesson.md:138 — "Moottoreissa ja elektroniikassa lasku on mutkikkaampi, eikä sitä käsitellä tässä kurssissa", yet the lesson then asks for $I = P : U$ for a microwave oven, and the inquiry table (inquiry.json:115) also for a refrigerator, which has a motor. The student may wonder whether those values are valid. Fix: add "Tässä luvussa kaikkien laitteiden virta lasketaan kuitenkin yksinkertaistaen samalla kaavalla."
 
 ## Checked
-- Scope: the delta (worked example result); approved figures and inquiry text not re-judged.
-- The new sentences say a small overload may act late or not at all, and give the consequence for the user; this agrees with the theory paragraph on slow action at small overcurrents.
-- It no longer implies the fuse is sure to protect; the advice to use the devices in turn still follows.
-- The opening question stays answered: the currents add up and exceed the rated current.
-- Language of the changed sentences is correct; the stage stays short.
+- Delta only: three wording changes (earthing system, fuse and earthing, mains voltage).
+- "Suomessa tavallista maadoitustapaa" drops the unexplained term TN-järjestelmä and keeps the limitation.
+- "kun vikavirta pääsee suojajohdinta pitkin takaisin sähkönsyöttöön" replaces the unexplained "maasulku" and matches the preceding paragraph and figure.
+- The mains-voltage wording is easier than the power-factor version; the group-load calculation still follows.
+- No answer disclosed before a prediction; Finnish correct.
