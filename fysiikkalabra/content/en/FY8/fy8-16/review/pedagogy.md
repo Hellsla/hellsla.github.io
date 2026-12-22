@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 981e0559e723dc36
+CONTENT-HASH: f36b7d3e42b7a5ea
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- Earlier Polish items (duplicate simulation box, dense paragraphs, balance of activities) are unchanged and not blocking; this delta did not touch them.
+- lesson.md (figure alkuaineet) — both labels now say "stars", which blurs the fusion/neutron-capture contrast. -> "in giant stars, supernovae and" (check the width).
 
 ## Checked
-- Delta judged: one label in inquiry.json (data names: "galaksi" becomes "galaxy"), the English display name of the variable in the experiment table.
-- The change is a repair: an English reader no longer sees a Finnish column name beside H₀. It changes no number, symbol, prediction, option, feedback or criterion.
-- Nothing in the learning path, the experiments, the worked example, the checks or the exit ticket is touched, so my earlier judgements stand.
+- Red giants (slow neutron capture) are added consistently to the text, summary, figure label and figure description; the learning path stays clear.
+- Supernova paragraph: "pressure against gravity" explains the collapse better than before.
+- Exit-ticket criterion naming supernovae or neutron star collisions for gold remains correct.
+- Inquiry feedback: 365.25 days now matches the result $3.156\cdot10^7$ s.
+- The packet was a full-mode packet; I judged the git diff only, as instructed. The widened label fits inside the 600-unit viewBox by its coordinates; not checked in a capture.

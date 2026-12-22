@@ -1,20 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: 4bd1242f7734edad
+VERDICT: PASS
+CONTENT-HASH: d760fea3cee7d4bb
 
 ## Blocking
-- lesson.md:224 — A (causality): "fuusio ei enää tuota energiaa, joka pitäisi ytimen koossa" turns the mechanism round. Gravity holds the core together, as lesson.md:66 says of galaxies and stars; the energy from fusion keeps up the pressure that resists gravity. As written, a core that loses what holds it "koossa" should fly apart, yet the next sentence says it collapses — write "fuusio ei enää tuota energiaa, joka pitää yllä painovoimaa vastustavaa painetta. Painovoima saa ytimen luhistumaan eli painumaan kasaan, ja tähti räjähtää **supernovana**." content/fi/FY8/fy8-16/lesson.md:224 has the same sentence.
 
 ## Polish
-- lesson.md:430 — "Miltä suunnalta tahansa katsottuna galaksit loittonevat samalla tavalla": the point is the place of the observer, not the direction — "Mistä tahansa galaksista katsottuna kaukaiset galaksit loittonevat keskimäärin samalla tavalla".
+- lessons/FY8/fy8-16/lesson-answers.py:29 — the `fit-H0` comment says 69,7; the least-squares value is 69,8, as the text says — correct the comment.
+- lesson.md:430 — "Miltä suunnalta tahansa katsottuna" names a direction where a place is meant — "Mistä tahansa galaksista katsottuna".
 
 ## Checked
-- Changes since the last PASS: slow neutron capture in red giants, about half of the nuclei heavier than iron, is right in the text, figure and summary; 365,25 · 24 · 3600 s = 3,156·10^7 s.
-- Recomputed with my own formulas: worked example z = 0,035045, 10 506 km/s, 70,04 km/s/Mpc; siirto 86,0 Mpc; 1/H0 = 1,40·10^10 a, and 13,6·10^9 a for 72.
-- The eight model galaxies: z and v agree with the feedback; least-squares slope through the origin 69,83.
-- Background radiation: 966 nm and 1,06 mm (Wien), 1,3 eV, stretch 1101, 1,2·10^-3 eV.
-- Helium share 2/8 = 25 % from one neutron to seven protons.
-- v = cz carries its condition (z < 0,1); the Hubble time is called an estimate.
-- Boxes: B seen from A 4200 km/s at 60 Mpc; 7000 km/s; 200 Mpc.
-- sim.js read: λ = λ0(1+z), v = 70d + own motion; the eightfold wave stretch is stated. Judged from code, not run in a browser.
-- tarkistus-2: the figure's line passes through 250 Mpc, 18 000 km/s, so 72 (from the figure's source data).
-- Every choice item has one correct option.
+- Full review: lesson, inquiry, exit ticket, lesson-answers.py, sim-spec and sim.js.
+- Supernova sentence: with iron in the core, fusion no longer produces the energy that keeps up the pressure against gravity, so the core collapses. The causality is right; the previous A finding is fixed, and no similar wording remains.
+- Neutron capture and beta minus decay as the origin of the elements heavier than iron, and about half by the slow process: right.
+- Recomputed: worked example z = 0.03504, 10 506 km/s, 70.0 km/s/Mpc; siirto 86.0 Mpc (mistake 84.3); tarkistus 72 km/s/Mpc and 13.6·10⁹ a; 1/H₀ = 1.40·10¹⁰ a.
+- Hook 669.4 and 495.8 nm; background radiation 1.06 mm from 966 nm, factor 1100; 1.28 eV; helium 25 % by mass.
+- v = cz is limited to small z, and 1/H₀ is called an estimate of the age.
+- Expansion has no centre and stretches wavelengths; dark matter and dark energy stay open questions.
+- Each choice item has one correct option; distractors are wrong and their feedback right.
+- Simulation run in a browser: all eight galaxies give λ = λ₀(1 + z) and v from 1800 to 19 030 km/s, as the feedback states; H₀ = 70 gives 13.97·10⁹ a; the exaggerated wave stretch is stated on the page.

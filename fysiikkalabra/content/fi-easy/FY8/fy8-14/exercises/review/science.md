@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3ebfe879634a7d8a
+CONTENT-HASH: 4103bcf7fdf66aba
 
 ## Blocking
 
 ## Polish
-- lessons/FY8/fy8-14/answers.py:5 — the header comment still lists Am-241 432,2 a, but the task and line 15 use 433 a. — Update the comment (no effect on any answer).
+- lessons/FY8/fy8-14/answers.py:3 — the docstring says "Data as in lesson-answers.py", but lesson-answers.py:10 and :80 still use Am-241 432,2 a, while the set uses 433 a — use 433 a there too (no answer changes).
+- exercises.json fy8-14-L2-08 — tolerance 0.06 rejects 1,8 cm, which comes from a bone half-value layer read as 1,2 cm, within the stated 0,1 cm reading accuracy — widen it to about 0.11.
 
 ## Checked
-- L1-05 with T½ = 433 a: exponent 0,23095, factor 0,85208, A = 31,53 kBq → 32 kBq. The task, solution and answers.py agree.
-- No 432 a is left in the task texts or solutions. The measured half-life is about 432,6 a, so 433 a is right to three figures.
-- Hash the same at the start and at the end.
+- The delta is one docstring line, 432,2 a → 433 a. It now matches the code (line 15), the task text and the solution of L1-05.
+- L1-05: 100/433 = 0,23095, factor 0,85208, A = 31,53 kBq → 32 kBq.
+- All 20 numeric answers recomputed with own formulas: they agree with answers.py, and answers and tolerances are the same as in the Finnish set.
+- No 432 a is left in the task texts or solutions.
+- Hash the same at the start and the end.

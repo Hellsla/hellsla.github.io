@@ -182,6 +182,13 @@ where $hf$ is the photon energy, $W$ is the work function of the metal and $E_\t
 
 When the equation is written in the form $E_\text{k,max} = hf - W$, it is the equation of a straight line: the maximum kinetic energy grows steadily with the frequency, and the slope of the line is the Planck constant $h$ for all metals. The lines of different metals are therefore parallel, and each starts on the horizontal axis at the threshold frequency of its metal. Robert Millikan measured such lines in 1916 and obtained the Planck constant from the slope. The intensity of the light does not appear in the equation at all.
 
+### Measuring the kinetic energy: the stopping voltage
+The maximum kinetic energy of the electrons is measured with a photocell. Light releases electrons from a metal plate of the cell, the cathode. The electrons fly to the opposite plate, the anode, and a current flows in the circuit. When a voltage that slows the electrons down is connected between the plates, fewer and fewer electrons reach the anode. The **stopping voltage** $U_\text{s}$ is the smallest retarding voltage at which the current stops completely. Then the work $eU_\text{s}$ done by the electric field is just enough to stop even the fastest electrons:
+```latex
+eU_\text{s} = E_\text{k,max} = hf - W
+```
+where $e$ is the elementary charge and $U_\text{s}$ the stopping voltage ($\text{V}$). The stopping voltage in volts is the same number as the maximum kinetic energy in electronvolts: if $E_\text{k,max} = 0.78\,\text{eV}$, then $U_\text{s} = 0.78\,\text{V}$. In the graph $(f, U_\text{s})$ the points lie on a straight line whose slope is $\tfrac{h}{e}$ and which crosses the frequency axis at the threshold frequency $f_0$. Making the light brighter increases the current but does not change the stopping voltage.
+
 ```pysahdy
 The work function of sodium is $2.4\,\text{eV}$. The energy of a photon increases from $3.0\,\text{eV}$ to $6.0\,\text{eV}$. Does the maximum kinetic energy of the electrons double?
 ---

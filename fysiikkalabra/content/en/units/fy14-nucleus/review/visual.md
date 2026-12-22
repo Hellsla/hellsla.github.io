@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 19e123140c32d90d
+CONTENT-HASH: 270cd271f924c257
 
 ## Blocking
 - none
 
 ## Polish
-- none. Reworded prior lines and retrieval prompts read naturally in English; $...$ formulas and units are LaTeX ($E = hf$, $E = \Delta m \cdot c^2$, $Q = 17.6\ \text{MeV}$ style) and nothing can break the layout.
+- none
 
 ## Checked
-- No captures could be made (scripts/screenshot.py needs playwright, not installed). Judged from git diff origin/main and the source files only. Only the inquiry.json text changes of this unit were read.
+- Delta review from the PASS at f811d9ee: only change is "your notes" to "your notebook" in the task 4 prompt.
+- Capture opened (stamp matches the hash): fy14-nucleus-stage-tarkista-1280-2.
+- New wording renders; no clipping or overflow. Other content and scores carried over, not re-judged.
+
+## Scores
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4

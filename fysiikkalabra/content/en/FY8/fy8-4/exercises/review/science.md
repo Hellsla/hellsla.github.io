@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 09ef458f69263387
+CONTENT-HASH: 3a935c0004182090
 
 ## Blocking
 
 ## Polish
+- exercises.json (L1-10) — the task asks for the value in megaelectronvolts, while the MAFY row gives the rest mass 0.511 MeV/c² — name the row "rest mass" in the task.
 
 ## Checked
-- L1-11 (new): p = h/λ = 1.205e-27 kg m/s, order 10^-27; 500–600 nm gives 1.1–1.3e-27, the same decade.
-- L1-11 has one correct choice. The distractors are wrong and their numbers right: λ in µm 1.2e-30; energy 3.6e-19 J → 10^-18; 2.25 eV divided by c 7.5e-9 → 10^-8. The mosquito comparison (6e-22 of 2e-6) holds.
-- L2-05: the column adds up to 5000; one dark band 208/5000 = 4.2 %, the four together 820/5000 = 16.4 %. Correct.
-- L1-10: 17.4 keV is about 7000 times a visible photon's energy, so "thousands of times" is right.
-- The label "Example data:" was removed from four tasks (a teacher decision, work log 8l-b); no value changed.
-- answers.py runs with python -I and its guards pass.
-- Hash the same at start and end.
+- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
+- L1-11 reasonableness: one photon's momentum goes unnoticed, and the push of light shows only with very many photons and a sensitive measurement. This is true and no longer denies radiation pressure; the previous A finding is fixed.
+- L1-11 recomputed with p = h/λ: 1.325·10⁻²⁷ and 1.104·10⁻²⁷ kg·m/s; the ratio to the mosquito, 6.0·10⁻²², is right.
+- L1-10 recomputed: photon 17.44 keV, 3.41 % of the rest energy 511 keV.
+- answers.py agrees with all 21 stored numeric answers within tolerance.

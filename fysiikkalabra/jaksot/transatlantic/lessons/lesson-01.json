@@ -454,6 +454,11 @@
       "ordered": true
     },
     {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Keep your introduction sentences and your research question for your first entry."
+    },
+    {
       "type": "teksti",
       "id": "ex1",
       "title": "Exercise 1 · Level 1",
@@ -785,7 +790,8 @@
       "blocks": [
         "challenge",
         "challenge-criteria",
-        "challenge-steps"
+        "challenge-steps",
+        "log-row"
       ]
     },
     {

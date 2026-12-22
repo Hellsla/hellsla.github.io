@@ -296,7 +296,7 @@
       {
        "key": "error_sources",
        "points": 2,
-       "detail": "Names a source of error and deduces its direction correctly (a source with the wrong direction earns at most 1 p): the points are below the model $\\tfrac{hf}{e}$ (the line crosses the vertical axis at about $-0.1\\,\\text{V}$). For example, the spectrum of an LED is wide and the band gap is smaller than the photon energy at the peak; the effect on the slope must be justified, since an error that changes with the colour can change the slope as well."
+       "detail": "Names a source of error and deduces its direction correctly (a source with the wrong direction earns at most 1 p): the points are below the model $\\tfrac{hf}{e}$ (the line crosses the vertical axis at about $-0.1\\,\\text{V}$). For example, the spectrum of an LED is wide and the energy gap is smaller than the photon energy at the peak; the effect on the slope must be justified, since an error that changes with the colour can change the slope as well."
       }
      ]
     }
@@ -790,7 +790,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Use the graph to determine the attenuation coefficient and the half-value thickness of lead.",
+     "text": "Use the graph to determine the attenuation coefficient $\\mu$ and the half-value thickness of lead. The attenuation coefficient $\\mu$ is the constant of the attenuation law written for the net pulse rate (chapter *Ionising radiation and the body*).",
      "answer": [
       {
        "name": "mu",

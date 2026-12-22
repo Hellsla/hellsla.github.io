@@ -132,7 +132,7 @@
         "data"
       ],
       "lookup": "MAFY",
-      "text": "An X-ray photon has the wavelength $0.0711\\,\\text{nm}$. Look up the rest mass of the electron in energy units in the MAFY table (mafytaulukot.fi). Use $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. What percentage of the rest energy of the electron is the energy of the photon? Give the answer in percent.",
+      "text": "An X-ray photon has the wavelength $0.0711\\,\\text{nm}$. The mass of the electron corresponds to the energy $m_\\text{e}c^2$, the rest energy of the electron (more on this in the chapter *Mass defect and nuclear binding energy*). Look up its value in megaelectronvolts in the MAFY table (mafytaulukot.fi). Use $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. What percentage of the rest energy of the electron is the energy of the photon? Give the answer in percent.",
       "answer": 3.41,
       "unit": "%",
       "tolerance": 0.03,

@@ -62,6 +62,8 @@ Näytteen **aktiivisuus** $A$ on siinä tapahtuvien hajoamisten määrä aikayks
 
 ## Kaava: Hajoamislaki
 
+Kolme tunnusta tarkoittaa tässä luvussa muuta kuin luvussa *Atomiydin ja radioaktiivinen hajoaminen*. Siellä $A$ oli massaluku, $N$ neutroniluku ja $\lambda$ aallonpituus. Hajoamislaissa $A$ on aktiivisuus, $N$ hajoamattomien ytimien määrä ja $\lambda$ hajoamisvakio. Yksikkö kertoo, kummasta on kyse: aktiivisuus on becquereleinä ja hajoamisvakio yksikössä $\tfrac{1}{\text{s}}$, aallonpituus metreinä.
+
 ### Puoliintumisaika lain muodossa
 Jos näytteessä on alussa $N_0$ hajoamatonta ydintä, jokainen puoliintumisaika kertoo määrän luvulla $\tfrac{1}{2}$. Ajan $t$ kuluttua hajoamattomia ytimiä on
 ```latex
@@ -125,6 +127,8 @@ missä $A$ on aktiivisuus ($\text{Bq}$), $\lambda$ hajoamisvakio ($\tfrac{1}{\te
 ```kaavat
 hajoamislaki :: N = N_0 e^{-\lambda t}
 ```
+Luku $e \approx 2{,}718$ on luonnollisen logaritmin kantaluku (laskimessa $e^x$); se ei ole tässä alkeisvaraus. Kumpikin muoto on sama laki: koska $\tfrac{1}{2} = e^{-\ln 2}$, on $\left(\tfrac{1}{2}\right)^{t/T_{1/2}} = e^{-\ln 2 \cdot t/T_{1/2}}$, ja tämä on $e^{-\lambda t}$, kun $\lambda = \tfrac{\ln 2}{T_{1/2}}$.
+
 Puoliintumisajan kohdalla $N = \tfrac{1}{2}N_0$, joten $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$ eli $\lambda T_{1/2} = \ln 2$. Hajoamisvakio ja puoliintumisaika liittyvät siis toisiinsa yhtälöllä
 ```kaavat
 hajoamisvakio :: \lambda = \frac{\ln 2}{T_{1/2}}
@@ -134,6 +138,8 @@ missä $\ln 2 \approx 0{,}693$. Esimerkiksi teknetium-$99\text{m}$:lle $\lambda 
 A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}
 ```
 missä $A_0$ on aktiivisuus hetkellä $t = 0$. Samoin pienenee hajoamattoman aineen massa, koska se on verrannollinen ytimien määrään.
+
+Jos näytteestä tunnetaan massa eikä ytimien määrää, $N$ lasketaan ainemäärän kautta: $N = \tfrac{m}{M} N_\text{A}$, missä $m$ on isotoopin massa, $M$ sen moolimassa ja $N_\text{A} = 6{,}022 \cdot 10^{23}\,\tfrac{1}{\text{mol}}$ Avogadron vakio. Esimerkiksi $1{,}0\,\text{g}$:ssa koboltti-60:tä on $\tfrac{1{,}0\,\text{g}}{60\,\text{g/mol}} \cdot 6{,}022 \cdot 10^{23}\,\tfrac{1}{\text{mol}} \approx 1{,}0 \cdot 10^{22}$ ydintä.
 
 ### Aika hajoamislaista
 Jos tiedetään, kuinka suuri osa ytimistä on jäljellä, ja halutaan kulunut aika, eksponentti $t/T_{1/2}$ täytyy saada pois potenssista. Se onnistuu ottamalla yhtälön molemmilta puolilta luonnollinen logaritmi $\ln$, koska $\ln(a^b) = b\ln a$. Lähtökohtana on $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$, joka jaetaan ensin luvulla $N_0$:
@@ -150,6 +156,12 @@ Sama kaava toimii aktiivisuudelle, kun $N_0/N$ korvataan suhteella $A_0/A$, ja m
 Aineen B puoliintumisaika on kaksinkertainen aineen A puoliintumisaikaan verrattuna. Kumman hajoamisvakio on suurempi, ja kuinka monta kertaa suurempi?
 ---
 Aineen A hajoamisvakio on kaksinkertainen, koska $\lambda = \tfrac{\ln 2}{T_{1/2}}$ on kääntäen verrannollinen puoliintumisaikaan.
+```
+
+```pysahdy
+Jodi-131-kapselin aktiivisuus on alussa $550\,\text{MBq}$, ja puoliintumisaika on $8{,}02\,\text{d}$. Kuinka pian aktiivisuus on $100\,\text{MBq}$?
+---
+$t = T_{1/2}\,\tfrac{\ln(A_0/A)}{\ln 2} = 8{,}02\,\text{d} \cdot \tfrac{\ln 5{,}50}{\ln 2} \approx 8{,}02\,\text{d} \cdot 2{,}46 \approx 19{,}7\,\text{d}$. Aikaa kuluu noin kaksi ja puoli puoliintumisaikaa, mikä sopii siihen, että jäljellä on vajaa viidesosa.
 ```
 
 ### Eksponenttifunktion sovitus mittausaineistoon

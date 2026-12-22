@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a6d3723cc808678c
+CONTENT-HASH: 9851390cd39b6f30
 
 ## Blocking
 
 ## Polish
+- exercises.json (L1-10) — the task asks for the value in megaelectronvolts, while the MAFY row gives the rest mass 0.511 MeV/c² — name the row "rest mass" in the task.
 
 ## Checked
-- Hash a6d3723cc808678c at the start and the end. The delta is two sentences in solutions.md.
-- L2-05: the dark bands 191, 208, 213 and 208 of 5000 are 3,8–4,3 % each and 820/5000 = 16,4 % together, so "kullekin noin 4 %, neljälle yhteensä noin 16 %" is right.
-- Rest-energy task: the X-ray photon has 17,44 keV and visible photons 1,7–3,3 eV, a ratio of 5300–10 300, so "tuhansia kertoja pienempi" is right.
-- No answer, unit or tolerance changed.
+- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
+- L1-11 reasonableness: one photon's momentum goes unnoticed, and the push of light shows only with very many photons and a sensitive measurement. This is true and no longer denies radiation pressure; the previous A finding is fixed.
+- L1-11 recomputed with p = h/λ: 1.325·10⁻²⁷ and 1.104·10⁻²⁷ kg·m/s; the ratio to the mosquito, 6.0·10⁻²², is right.
+- L1-10 recomputed: photon 17.44 keV, 3.41 % of the rest energy 511 keV.
+- answers.py agrees with all 21 stored numeric answers within tolerance.

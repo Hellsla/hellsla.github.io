@@ -398,7 +398,7 @@
     {
       "id": "fy8-9-L2-11",
       "level": 2,
-      "text": "Aikuisen kehossa on kaliumia noin $140\\,\\text{g}$. Luonnonkaliumista $0{,}0117\\,\\%$ on radioaktiivista isotooppia K-40, jonka puoliintumisaika on $1{,}25\\cdot10^{9}\\,\\text{a}$. Kaliumin moolimassa on $39{,}1\\,\\text{g/mol}$. Arvioi ensin päässä, minkä suuruusluokan aktiivisuus K-40:llä on kehossa becquereleinä.",
+      "text": "Aikuisen kehossa on kaliumia noin $140\\,\\text{g}$. Luonnonkaliumista $0{,}0117\\,\\%$ on radioaktiivista isotooppia K-40, jonka puoliintumisaika on $1{,}25\\cdot10^{9}\\,\\text{a}$. Kaliumin moolimassa on $39{,}1\\,\\text{g/mol}$. Atomien lukumäärä saadaan massasta kuten kemiassa: $N = \\tfrac{m}{M} N_\\text{A}$. Kaavassa $M$ on moolimassa ja $N_\\text{A} = 6{,}022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ on Avogadron vakio. Arvioi ensin päässä, minkä suuruusluokan aktiivisuus K-40:llä on kehossa becquereleinä.",
       "kind": [
         "model",
         "reasoning"

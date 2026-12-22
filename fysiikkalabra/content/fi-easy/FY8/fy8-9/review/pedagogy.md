@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f2a9c4e680e2ecd6
+CONTENT-HASH: 5a51999700d56c70
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json sim `calc` — "oli se säilynyt kuinka kauan tahansa" is slightly colloquial; "riippumatta siitä, kuinka kauan se on säilynyt" is plainer. Optional.
-- Earlier optional polish items (Geiger caption pointer to the fit's `B` term, koe-2 note that the model values scatter, sovitus hint 68–69 s) still stand; none blocks.
+- lesson.md:130 — $\ln$ esiintyy muodossa $e^{-\ln 2}$ ennen kuin seuraava kappale selittää sen. Nyt: ”Kumpikin muoto on sama laki. Koska $\tfrac{1}{2} = e^{-\ln 2}$, on …”. Ehdotus: ”Kumpikin muoto on sama laki. Merkintä $\ln$ tarkoittaa luonnollista logaritmia. Koska $\tfrac{1}{2} = e^{-\ln 2}$, on …”.
+- inquiry.json siirto, vihje 3 — Nyt: ”Tarkista suuruusluokka: $4 < 6 < 8$.” Ehdotus: ”Arvioi ensin karkeasti: $4 < 6 < 8$.”
+- lesson.md:162 — Nyt: ”Kuinka pian aktiivisuus on $100\,\text{MBq}$?” Ehdotus: ”Kuinka pitkän ajan kuluttua aktiivisuus on enää $100\,\text{MBq}$?”
 
 ## Checked
-- Delta: only the sim `calc` sentence changed. It now says every still-undecayed nucleus decays in the next short interval with probability λΔt however long it has survived. This states the memorylessness that the lesson's age-memory distractor (Etsi virhe, Tarkista) tests, so it supports the misconception repair.
-- No number, symbol or formula changed: τ, N, the dashed-line law and the glossary terms agree with it, and the sentence reads at the easy level.
-- The sentence sits in the sim's `calc` box, behind the named box. It discloses no answer before the student acts, and the predictions, experiments and variable control are untouched.
-- The rest of the lesson stands as passed earlier (path, predictions that can be refuted, staged example, figures, Finnish, workload).
+- Recheck of the fix only: `siirto` now has three `mistakes` (10,8 missing ln 2; 36,1 ratio taken as number of half-lives; 10,0 linear decay).
+- Each value is distinct from the others and from 15,5 h; each feedback names the error and repairs it without stating the answer.
+- e is now linked to the name Neperin luku, and the ln explanation refers to luku e.
+- The rest of the lesson stands as judged in the previous round (path, predictions and experiments, figures, core tasks, captures).
+- 10,8 feedback now states ln 6,00 / ln 2 ≈ 2,58 against ln 6,00 ≈ 1,79: names the error, repairs it, leaves the last multiplication to the student.
+- Hash the same at the start and the end.

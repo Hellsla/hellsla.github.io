@@ -183,7 +183,7 @@ Vahva vuorovaikutus ei muuta kvarkin lajia. Suunta $\text{u} \to \text{d}$ olisi
 **Periaate:** Jos malli $eU_\text{k} = hf$ pitäisi täsmälleen, suora kulkisi origon kautta. Jos systemaattinen virhe vaikuttaa kaikkiin mittauksiin yhtä paljon, se siirtää suoraa mutta ei muuta sen kulmakerrointa.
 **Mallivastaus:** Mitatut kynnysjännitteet ovat kaikilla väreillä $0{,}02$–$0{,}07\,\text{V}$ pienempiä kuin malli $\tfrac{hf}{e}$ ennustaa. Siksi suora leikkaa pystyakselin alapuolelta ($-0{,}1\,\text{V}$).
 
-Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa kaistaväliä vastaavalla energialla. Se on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa. Poikkeama kuitenkin vaihtelee värin mukaan. Siksi kulmakerroin ja $h$ poikkeavat hieman mallista.
+Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa energia-aukkoa vastaavalla energialla. Se on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa. Poikkeama kuitenkin vaihtelee värin mukaan. Siksi kulmakerroin ja $h$ poikkeavat hieman mallista.
 
 ### Yleisiä virheitä
 - Kuvaajaan laitetaan aallonpituus taajuuden sijasta. Silloin pisteet eivät ole suoralla.

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8d10cab9118e29ae
+CONTENT-HASH: 1932f7d9202acd7d
 
 ## Blocking
 
 ## Polish
+- exercises.json (L1-10) — the task asks for the value in megaelectronvolts, while the MAFY row gives the rest mass 0.511 MeV/c² — name the row "rest mass" in the task.
+- solutions.md:384 (L1-10) — "Massa ja energia ovat sama asia eri muodossa" is looser than the Finnish text — "Elektronin massaa vastaa energia $m_\text{e}c^2$".
 
 ## Checked
-- New L1-11: p = h/λ = 1,205e-27 kg m/s; 500–600 nm gives 1,10–1,33e-27, always 10^-27. Exactly one correct choice.
-- L1-11 distractors: λ as 550e-6 m → 1,2e-30; energy 3,6e-19 J → 10^-18; 2,25 eV / c = 7,5e-9 → 10^-8. Each feedback names the right error.
-- L1-11 comparison: mosquito 2e-6 kg m/s, ratio 6e-22, about 10^-21.
-- L2-05: each dark band has about 4 %, and the four together 820/5000 = 16,4 %. The correction is right.
-- L1-10: 17,4 keV against 1,7–3,3 eV is a factor of 5300–10 000, so "tuhansia kertoja pienempi" is right.
-- The opening words "Esimerkkiaineisto:" were removed from L2-05, L2-06, L3-04 and L3-05 (teacher decision 8l-b); numbers and questions are unchanged.
-- The figures.json description of fluorescence keeps the same numbers (365 nm, 3,40 eV; 520 nm, 2,38 eV).
-- Hash the same at the start and at the end.
+- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
+- L1-11 reasonableness: one photon's momentum goes unnoticed, and the push of light shows only with very many photons and a sensitive measurement. This is true and no longer denies radiation pressure; the previous A finding is fixed.
+- L1-11 recomputed with p = h/λ: 1.325·10⁻²⁷ and 1.104·10⁻²⁷ kg·m/s; the ratio to the mosquito, 6.0·10⁻²², is right.
+- L1-10 recomputed: photon 17.44 keV, 3.41 % of the rest energy 511 keV.
+- answers.py agrees with all 21 stored numeric answers within tolerance.

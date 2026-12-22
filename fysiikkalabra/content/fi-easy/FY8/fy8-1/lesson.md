@@ -182,6 +182,13 @@ Tässä $hf$ on fotonin energia, $W$ on metallin irrotustyö ja $E_\text{k,max}$
 
 Yhtälö voidaan kirjoittaa muotoon $E_\text{k,max} = hf - W$. Tämä on suoran yhtälö. Suurin liike-energia kasvaa tasaisesti taajuuden mukana. Suoran kulmakerroin on Planckin vakio $h$ kaikille metalleille. Eri metallien suorat ovat siksi yhdensuuntaiset. Ne alkavat vaaka-akselilta kunkin metallin rajataajuudelta. Robert Millikan mittasi tällaisia suoria vuonna 1916. Hän sai suorien kulmakertoimesta Planckin vakion. Valon intensiteetti ei esiinny yhtälössä lainkaan.
 
+### Liike-energian mittaaminen: pysäytysjännite
+Elektronien suurin liike-energia mitataan valokennolla. Valo irrottaa elektroneja kennon metallilevystä. Tämä levy on katodi. Elektronit lentävät vastapäiselle levylle eli anodille, ja piirissä kulkee virta. Levyjen välille voidaan kytkeä jännite, joka hidastaa elektroneja. Silloin yhä harvempi elektroni pääsee anodille. **Pysäytysjännite** $U_\text{s}$ on pienin hidastava jännite, jolla virta lakkaa kokonaan. Silloin sähkökentän tekemä työ $eU_\text{s}$ riittää juuri pysäyttämään nopeimmatkin elektronit:
+```latex
+eU_\text{s} = E_\text{k,max} = hf - W
+```
+Kaavassa $e$ on alkeisvaraus ja $U_\text{s}$ on pysäytysjännite ($\text{V}$). Pysäytysjännite voltteina on sama luku kuin suurin liike-energia elektronivoltteina. Jos $E_\text{k,max} = 0{,}78\,\text{eV}$, niin $U_\text{s} = 0{,}78\,\text{V}$. Kuvaajassa $(f, U_\text{s})$ pisteet ovat suoralla. Suoran kulmakerroin on $\tfrac{h}{e}$, ja suora leikkaa taajuusakselin rajataajuudella $f_0$. Kun valoa kirkastetaan, virta kasvaa mutta pysäytysjännite ei muutu.
+
 ```pysahdy
 Natriumin irrotustyö on $2{,}4\,\text{eV}$. Fotonin energia kasvaa $3{,}0\,\text{eV}$:sta $6{,}0\,\text{eV}$:iin. Kaksinkertaistuuko elektronien suurin liike-energia?
 ---
