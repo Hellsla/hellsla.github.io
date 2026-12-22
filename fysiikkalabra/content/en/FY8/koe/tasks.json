@@ -855,7 +855,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$d \\approx 31\\,\\text{mm}$."
+       "detail": "$d \\approx 31.4\\,\\text{mm}$, so at least $32\\,\\text{mm}$ is needed; $31\\,\\text{mm}$ is also accepted as the calculated value."
       }
      ]
     },
@@ -878,7 +878,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "The model has been tested only in the range $0$–$24\\,\\text{mm}$ and assumes a narrow beam of radiation of one energy; the result $31\\,\\text{mm}$ is extrapolation."
+       "detail": "The model has been tested only in the range $0$–$24\\,\\text{mm}$ and assumes a narrow beam of radiation of one energy; the result $32\\,\\text{mm}$ is extrapolation."
       },
       {
        "key": "conclusion",

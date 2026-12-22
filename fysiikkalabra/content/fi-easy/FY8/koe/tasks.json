@@ -855,7 +855,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$d \\approx 31\\,\\text{mm}$."
+       "detail": "$d \\approx 31{,}4\\,\\text{mm}$, joten tarvitaan vähintään $32\\,\\text{mm}$; laskettuna arvona hyväksytään myös $31\\,\\text{mm}$."
       }
      ]
     },
@@ -878,7 +878,7 @@
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Malli on testattu vain alueella $0$–$24\\,\\text{mm}$. Se olettaa kapean, yhden energian säteilykimpun. Tulos $31\\,\\text{mm}$ on ekstrapolointia eli arvio mitatun alueen ulkopuolelle."
+       "detail": "Malli on testattu vain alueella $0$–$24\\,\\text{mm}$. Se olettaa kapean, yhden energian säteilykimpun. Tulos $32\\,\\text{mm}$ on ekstrapolointia eli arvio mitatun alueen ulkopuolelle."
       },
       {
        "key": "conclusion",

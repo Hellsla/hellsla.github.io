@@ -384,7 +384,7 @@ Deuterium and tritium nuclei have a positive charge, so they repel each other el
 **Formula:** $$\begin{aligned} E &= E_2 - E_1 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E_2 - E_1} \end{aligned}$$
 **Conversions:** $E_2 - E_1 = -3.4\,\text{eV} + 13.6\,\text{eV} = 10.2\,\text{eV} = 1.634 \cdot 10^{-18}\,\text{J}$
 **Substitution:** First $$\begin{aligned} hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\ &= 1.986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Then $\lambda = \dfrac{hc}{E_2 - E_1} = \dfrac{1.986 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.634 \cdot 10^{-18}\,\text{J}} \approx 1.216 \cdot 10^{-7}\,\text{m}$
-**Answer:** Hydrogen in the ground state absorbs photons only when the energy of the photon is at least $10.2\,\text{eV}$. The energies of photons of visible light are about $1.8\text{–}3.1\,\text{eV}$, so they are not enough to take the atom from the ground state to any higher level, and no absorption lines are formed in cold hydrogen gas in the visible region. The longest wavelength that is absorbed is about $122\,\text{nm}$, that is, ultraviolet.
+**Answer:** Hydrogen in the ground state absorbs only photons whose energy exactly matches a transition to a higher level. The smallest such energy is $10.2\,\text{eV}$ (the transition $1 \to 2$). The energies of photons of visible light are about $1.8\text{–}3.1\,\text{eV}$, so they are not enough to take the atom from the ground state to any higher level, and no absorption lines are formed in cold hydrogen gas in the visible region. The longest wavelength that is absorbed is about $122\,\text{nm}$, that is, ultraviolet.
 **Reasonableness:** The result is the first line of the Lyman series, in the ultraviolet. The visible Balmer lines require the atom to be already in the excited state $n = 2$, which happens only in a hot gas.
 
 ### c)
@@ -509,10 +509,10 @@ The state of an electron confined around the nucleus is a standing wave, and onl
 **Given:** $\dot{H}_0 = 160\,\mu\text{Sv/h}$ at the distance $1.0\,\text{m}$, distance $3.0\,\text{m}$, stay $2000\,\text{h/a}$, limit $1\,\text{mSv/a}$, $\mu = 0.114\,\text{mm}^{-1}$
 **Find:** the thickness $d$ of the lead plate
 **Principle:** The allowed dose rate is obtained from the annual limit and the time of stay. Without a shield the dose rate decreases as the inverse square of the distance, and lead then attenuates it exponentially until the dose rate is allowed.
-**Formula:** The distance is three times as great ($r = 3r_0$), so $$\begin{aligned} \dot{H}_\text{without} &= \dot{H}_0 \cdot \dfrac{r_0^2}{r^2} = \dfrac{\dot{H}_0}{9} \\ \dot{H} &= \dot{H}_\text{without}\, e^{-\mu d} \\ \dot{H} &= \dfrac{\dot{H}_0}{9}\, e^{-\mu d} \\ e^{-\mu d} &= \dfrac{\dot{H}_0 / 9}{\dot{H}} \\ d &= \dfrac{1}{\mu} \ln \dfrac{\dot{H}_0 / 9}{\dot{H}} \end{aligned}$$ Here $\dot{H}$ is the allowed dose rate.
+**Formula:** The distance is three times as great ($r = 3r_0$), so $$\begin{aligned} \dot{H}_\text{without} &= \dot{H}_0 \cdot \dfrac{r_0^2}{r^2} = \dfrac{\dot{H}_0}{9} \\ \dot{H} &= \dot{H}_\text{without}\, e^{-\mu d} \\ \dot{H} &= \dfrac{\dot{H}_0}{9}\, e^{-\mu d} \\ e^{\mu d} &= \dfrac{\dot{H}_0 / 9}{\dot{H}} \\ d &= \dfrac{1}{\mu} \ln \dfrac{\dot{H}_0 / 9}{\dot{H}} \end{aligned}$$ Here $\dot{H}$ is the allowed dose rate.
 **Conversions:** $1\,\text{mSv} = 1000\,\mu\text{Sv}$
-**Substitution:** $\dot{H} = \dfrac{1000\,\mu\text{Sv}}{2000\,\text{h}} = 0.5\,\mu\text{Sv/h}$ and without a shield $\dot{H}_0 / 9 = \dfrac{160\,\mu\text{Sv/h}}{9} = 17.8\,\mu\text{Sv/h}$; $d = \dfrac{1}{0.1137\,\text{mm}^{-1}} \ln\dfrac{17.8}{0.5} = \dfrac{3.57}{0.1137\,\text{mm}^{-1}} \approx 31\,\text{mm}$
-**Answer:** A lead plate about $31\,\text{mm}$ thick is needed.
+**Substitution:** $\dot{H} = \dfrac{1000\,\mu\text{Sv}}{2000\,\text{h}} = 0.5\,\mu\text{Sv/h}$ and without a shield $\dot{H}_0 / 9 = \dfrac{160\,\mu\text{Sv/h}}{9} = 17.8\,\mu\text{Sv/h}$; $d = \dfrac{1}{0.1137\,\text{mm}^{-1}} \ln\dfrac{17.8}{0.5} = \dfrac{3.57}{0.1137\,\text{mm}^{-1}} \approx 31.4\,\text{mm}$
+**Answer:** A lead plate at least about $32\,\text{mm}$ thick is needed. The result is rounded up so that the dose limit is not exceeded.
 **Reasonableness:** The attenuation needed is about $36$-fold, that is, a little over five half-value thicknesses ($2^{5} = 32$): $5 \cdot 6.1\,\text{mm} \approx 31\,\text{mm}$.
 
 ### e)
@@ -522,7 +522,7 @@ The state of an electron confined around the nucleus is a standing wave, and onl
 **Formula:** $$\begin{aligned} N_\text{net} &= N - N_\text{bg} \\ \Delta N &= \sqrt{N} \\ \Delta N_\text{bg} &= \sqrt{N_\text{bg}} \\ \Delta N_\text{net} &= \sqrt{(\Delta N)^2 + (\Delta N_\text{bg})^2} \\ &= \sqrt{N + N_\text{bg}} \\ \dfrac{\Delta N_\text{net}}{N_\text{net}} &= \dfrac{\sqrt{N + N_\text{bg}}}{N - N_\text{bg}} \end{aligned}$$
 **Conversions:** $N = 8.7\,\text{s}^{-1} \cdot 100\,\text{s} = 870$ and $N_\text{bg} = 0.8\,\text{s}^{-1} \cdot 100\,\text{s} = 80$
 **Substitution:** $\Delta N_\text{net} = \sqrt{870 + 80} = 31$ and $\dfrac{31}{870 - 80} = \dfrac{31}{790} \approx 0.039$
-**Answer:** The relative uncertainty is about $3.9\,\%$. The points are well on a line, so the model fits the measured range $0\text{–}24\,\text{mm}$, but the result $31\,\text{mm}$ is extrapolation outside the measured range.
+**Answer:** The relative uncertainty is about $3.9\,\%$. The points are well on a line, so the model fits the measured range $0\text{–}24\,\text{mm}$, but the result $32\,\text{mm}$ is extrapolation outside the measured range.
 
 The model assumes a narrow beam of radiation of one energy; real radiation also contains scattered radiation, and in a thick shield the attenuation may differ from this. For safety the thickness of the shield should be chosen greater than the value given by the model, for example $35\,\text{mm}$, or the measurement should be repeated at greater thicknesses.
 **Reasonableness:** The uncertainty decreases as the number grows: four times the measuring time would quadruple the number of pulses and halve the relative uncertainty.
