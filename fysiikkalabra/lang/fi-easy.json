@@ -655,7 +655,7 @@
       "RV": "Mittarin resistanssi $R_\\text{V}$",
       "flip": "Käännä",
       "remove": "Poista",
-      "short_ideal": "Oikosulku: ideaalisen pariston navat on yhdistetty ilman resistanssia, tai kaksi erilaista ideaalista paristoa on kytketty rinnan. Silloin virta kasvaisi rajatta. Avaa oikosulku tai anna paristoille sisäinen resistanssi.",
+      "short_ideal": "Oikosulku: ideaalisen pariston navat on yhdistetty ilman resistanssia, tai rinnan on kaksi ideaalista paristoa, joiden lähdejännitteet ovat erisuuret. Silloin virta kasvaisi rajatta. Avaa oikosulku tai anna paristoille sisäinen resistanssi.",
       "short": "Oikosulku: pariston virta on ${{I}}$.",
       "sym_A": "\\text{A}",
       "sym_V": "\\text{V}",

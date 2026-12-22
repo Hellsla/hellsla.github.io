@@ -250,7 +250,7 @@ const near = (name, got, want, tol = 1e-6) => check(name, Math.abs(got - want) <
     await page.locator('.vl-x').nth(0).click();
     check(T('× removes a row'), (await S()).table.rows.length === 3 && await page.locator('.vl-graph .vl-pt').count() === 3);
     // a second ammeter gets its own number and column, and the axes can be chosen
-    await fromPalette('ammeter', k('h', 1, 2));
+    await fromPalette('ammeter', k('h', 1, 3));
     await page.locator('.vl-meas button', { hasText: 'Tallenna mittaus' }).click();
     s = await S();
     check(T('a second ammeter: its own column, older rows empty in it'), s.table.cols.map((c) => c.id).join() === 'a1,a2,v1' && s.table.rows[0][1] === null && s.table.rows[3][1] !== null, JSON.stringify(s.table));
@@ -261,7 +261,7 @@ const near = (name, got, want, tol = 1e-6) => check(name, Math.abs(got - want) <
     check(T('Tyhjennä taulukko empties the table and the graph'), (await S()).table.rows.length === 0 && await page.locator('.vl-graph').count() === 0);
     // a rheostat at zero is a plain conductor: the battery is short-circuited through the ammeters
     await tap(k('v', 3, 0)); await setRange(0, 0);
-    near(T('rheostat at zero: I = E/(Rs + 2 RA)'), (await S()).els.find((e) => e.type === 'ammeter').reading, 9 / 1.52, 1e-6);
+    near(T('rheostat at zero: I = E/(Rs + 2 RA)'), Math.abs((await S()).els.find((e) => e.type === 'ammeter').reading), 9 / 1.52, 1e-6);   // (the bottom ammeter has the current through it the other way)
     await page.locator('.vl-panel select').selectOption('0');
     check(T('largest resistance 10 Ω: the slider\'s range follows'), (await el(k('v', 3, 0))).Rmax === 10 && await page.locator('.vl-panel input[type=range]').getAttribute('max') === '10');
     // branches side by side with a meter in each, as a parallel circuit is usually drawn (three; two on a phone's board of five columns)
