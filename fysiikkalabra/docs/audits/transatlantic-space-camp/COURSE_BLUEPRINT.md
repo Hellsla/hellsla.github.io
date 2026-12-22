@@ -124,7 +124,7 @@ Parked: water recycling model (needs verified chemistry and a safe design; not d
 | Suggested experiments | Stairwell or floors series; indoors only | Compare two time points of one area; check against a second source | Static load test with limited safe weights |
 | Data collection | Log at stops of known height; repeat | Download tables or screenshots with source and date | Record load, deflection, mass |
 | Testing criteria | Readings repeatable; heights recorded | Source, date, limitation and one cross-check stated | Frame holds the stated load without breaking; mass within budget |
-| Beginner version | Read two sensors at two heights | Describe one image pair and one graph | Compare two frames by mass and load |
+| Beginner version | Read one sensor at two heights | Describe one image pair and one graph | Compare two frames by mass and load |
 | Advanced | Add radio link or SD logging | Script a simple processing step | Optimise with a design table |
 | Entrepreneurship | A low-cost sensor kit for schools | Who uses the data (farmers, cities) | Cost per kilogram of a small satellite part |
 | Magazine | Science and Research | Technology and Innovation | Technology and Innovation |
