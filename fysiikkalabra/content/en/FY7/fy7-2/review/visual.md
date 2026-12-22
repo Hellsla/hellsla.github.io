@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 621812777b0faf93
+CONTENT-HASH: 7bafaa8c8cf3e716
 
 ## Blocking
 
 ## Polish
-- [Minor] simulation canvas at 390 px — the $\overline{v}$ and $\overline{F}_\text{m}$ labels sit partly over the dense mark grid (unchanged since round 1) — optional: offset the labels further from the marks.
+- [Minor] fig-2…5 (opt-radius) — the dashed grey semicircle (original path) is explained only in the aria-label; say it in the prompt or label it.
+- [Minor] fig-2…5 — the field marks have irregular holes (kept clear of all four orbits), so the uniform field looks patchy; a regular grid drawn behind the arcs would read better.
+- [Minor] fig-2…5 — "slit"/"detector" sit at the bottom edge of the figure (the Finnish labels are shaved there); the shared fix should give a 12 px margin.
 
 ## Checked
-- Delta (the pace select label "Speed" -> "Playback speed"; one word in the howto): fy7-2-sim-390 and fy7-2-sim-1280.
-- At 390 px "Playback speed" sits on one line above its select, beside the electric-field row, without clipping or wrapping; at 1280 px it sits on one line to the left of its select. It is clearly different from the "Speed v = ..." slider label.
-- The howto wording "*Playback speed* changes only the pace of the animation" now names the control as the page shows it. No formula or unit changed.
-- Not re-judged: the canvas drawing, unchanged text, formulas and exercises (passed earlier).
+batch delta review: fig-2…5-390 (bottom edges zoomed), open-ennusta-1280-1; radii r/2, r, 2r, 4r read correctly and labels are whole.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · language 4 · accessibility 4

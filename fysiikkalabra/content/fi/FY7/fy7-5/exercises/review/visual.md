@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9d27715c7f4ae222
+CONTENT-HASH: ba09d8013b6d4db9
 
 ## Blocking
 
 ## Polish
-- none
+- [Minor] solutions.md 5-3, Järkevyys (unchanged text) — at 390 px the framed chain leaves ": induktiolaki antaa saman jännitteen." starting with a colon; end the sentence after the chain: "… Wb/s$. Induktiolaki antaa saman jännitteen."
 
 ## Checked
-- fy7-5-open-exercises-1280-3 (task 5-3): five-row Kaava block, equals aligned, Sijoitus and Vastaus intact.
-- No 360/390 px exercise capture in the packet (only stage-exercises-390, solutions collapsed); the 360/390/768 px layout checks are in the packet and ok. Judged at 1280 px.
+- Own 390 px renders from preview/: Periaate of task 5-3 with |q|vB (renders correctly, lines wrap cleanly) and the rest of the opened 5-3 and 5-4 solutions; no overflow.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 5

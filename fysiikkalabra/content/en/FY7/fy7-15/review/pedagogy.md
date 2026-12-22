@@ -1,11 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: bfd42b424a604153
+CONTENT-HASH: ae82c4dfdeb6d383
 
 ## Blocking
+
 (none)
 
 ## Polish
-- The English glossary entry for Brewster's law (shared file) should be checked for water given as an example of an insulator, as the Finnish one does.
+
+- inquiry.json:148 (koe-1) — `theta1` is locked, so the orientation claim of prediction 1 is not tested by the guided experiment (the feedback only invites trying) — add a row that turns P1.
+- figures.py `_opt_kierto` — tick labels of the option graphs are small at 1280 px — enlarge.
 
 ## Checked
-batch delta review: the reflection paragraph no longer calls water and wet asphalt insulators; clear, and consistent with the glare examples, sunglasses text and the summary (which states the insulator case, still true); figures unchanged.
+
+- New option graphs: four distinct shapes matching their texts, each distractor with its own feedback; no verdict given; legible at 390 px.
+- Lesson, inquiry and exit ticket read against the Finnish: same physics and numbers.
+- Simulation captures: English labels, decimal point, nothing clipped.
+- Predictions 2 and 3 refutable by koe-1 and koe-2; feedback gated.
+- Opening question answered; extension material marked; worked example staged.
+- Hash unchanged at the end.

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d4743ff8db0e733b
+CONTENT-HASH: d260d5ffad7cda57
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Kaava blocks — rows with a fraction (e.g. $F_\text{m} = m\dfrac{v^2}{r}$) sit tight against the next row; shared component line-height, not a content issue.
+- none
 
 ## Checked
-- fy7-5-open-exercises-L2-1280-4 (induction bar: e = vBl, e = RI, I = e/R, I = vBl/R aligned).
-- Aligned at `=`, operator spacing correct, subscripts upright, nothing clipped, no horizontal overflow; framed block reads cleanly inside the open solution; prose around the block (e.g. "Vauhti v lähtee pois laskusta, joten T ei riipu vauhdista.") reads fine.
-- Only 1280 px captures exist for exercises.
+- Own 390 px renders from preview/: Periaate of task 5-3 with |q|vB (renders correctly, lines wrap cleanly) and the rest of the opened 5-3 and 5-4 solutions; no overflow.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 5

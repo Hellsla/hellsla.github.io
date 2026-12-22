@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3642dfa813ac4e55
+CONTENT-HASH: 9dd02a75ec73ac73
 
 ## Blocking
 
 ## Polish
+- [Minor] opt-kierto graphs — the axis I : I1 uses I1, which the prompt does not define; add that it is the intensity after the first film.
+- [Minor] opt-kierto graphs, 1280 px two-column layout — tick labels are small; enlarge the tick type.
 
 ## Checked
-- batch delta review: opened fy7-15-theory-1280-2; the rewritten paragraph is rendered, legible, unclipped and natural. No 390 px capture of the theory opened.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: stage-ennusta-390-2 (option graphs), stage-sovella-390 (new Example 1), figures 6 and 8, sim-390.

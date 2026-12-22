@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f5b8eb21dd643f12
+CONTENT-HASH: 429d68ec36723566
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json ennuste-kulma / koe-1 — the model's wrong-option feedback of prediction 1 names the numbers that answer koe-1 (15°, 79,93°, "yli 14°"); it is revealed only after the experiment (reveal.after), so it is not a disclosure, but keep that gating. 
-- sim.js (graphics change) — the faded leaking ray against the pale surrounding-medium tint stays readable in the 390 px capture, but it is the faintest element; no action needed.
+(none)
 
 ## Checked
-- Graphics-only change (core gradient, metal laser, halo and bright core on rays, lit wall points): before and after captures at 390 and 1280 px show the same geometry, angles, labels and readout; the leak and total-reflection states are still told apart by the ray, not by colour alone.
-- Learning path: refraction recall, two predictions the experiments can refute (koe-1 threshold 14°, koe-2 air vs cladding), theory, staged 7-step example, error-spotting, transfer task, three checks and exit ticket fit one lesson and the slot goals (kokonaisheijastuminen, optical data transfer).
-- Experiments vary one parameter and lock the other; koe-1 numeric question has real mistake feedback (15, 80,57).
-- Feedback of every option repairs its own misconception (direction of refraction, angle measured from the normal, cladding as mirror).
-- Figures (water, fibre, diamond, graph) sit after their paragraphs; descriptions give the data without the answer; paragraphs short.
-- Solutions follow the seven-step form; the exit ticket tests the core idea (critical angle, diamond).
-- Language: read the whole text line by line; terms match the glossary; no mistranslated experiment titles.
+- Change since the previous PASS: prediction 2 (ennuste-kuori) options now carry figures (inquiry.json, figures.py, figure descriptions).
+- Each of the four figures matches its option's claim (air stays / cladding leaks, the reverse, both stay, both leak); 30° entry and ray geometry are the same in all.
+- No disclosure: all four are drawn with equal weight and no verdict; prediction 1 is not answered by them; the reveal stays gated behind the experiment (inquiry tests pass).
+- Captures (390 px, 1280 px): panels uncluttered, n2 labels and material names legible, stay/leak told apart by ray path, not colour.
+- Descriptions give the same data as each picture, without the verdict.
+- Each option's feedback still repairs its own misconception; texts unchanged.
+- Rest of the lesson unchanged; exercise-set figures are reviewed apart.

@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 93b99db3b9e06085
+CONTENT-HASH: 3146e8f469d22bb5
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Formula blocks — the aligned blocks are numerous and vertically tall on a phone; acceptable, no change needed.
+- [Minor] solutions.md 5-3, Reasonableness (unchanged text) — at 390 px the next line starts with ": Faraday's law gives the same voltage."; end the sentence after the chain and start "Faraday's law …".
 
 ## Checked
-- Delta (Formula steps rewritten as aligned display blocks; round 1, lang en). Opened full-size captures in the lesson folder review/shots (current for this hash): fy7-5-open-exercises-1280-5. Equals signs align in one column, fractions and subscripts readable, cards contain the blocks, no clipping, overflow or red KaTeX; Conversions and Substitution blocks keep their layout. No figure captures apply. Unopened captures show the same component with other formulas.
+- Own 390 px renders from preview/: Periaate of task 5-3 with |q|vB (renders correctly, lines wrap cleanly) and the rest of the opened 5-3 and 5-4 solutions; no overflow.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 5

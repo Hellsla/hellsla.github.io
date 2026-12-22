@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 47f57ecb9c39cc40
+CONTENT-HASH: b5a975b864472d94
 
 ## Blocking
 
 ## Polish
-- [Minor] simulation canvas at 390 px — the $\overline{v}$ and $\overline{F}_\text{m}$ labels sit on the dense mark grid, partly over marks (unchanged by this diff) — optional: shrink or offset the label further from the marks.
+- [Minor] fig-2…5 (opt-radius) — the dashed grey semicircle (original path) is explained only in the aria-label — say it in the prompt or label it.
+- [Minor] fig-2…5 — the field marks have irregular holes, so the uniform field looks patchy — draw a regular grid behind the arcs.
 
 ## Checked
-- Delta (only sim.js drawing code changed): extra-fy7-2-jalkeen-osuma-1280, -matkalla-390, -nopeusvalitsin-1280, -vetyioni-E-390, -sisaan-alfa-1280, -alku-390; this language's own fy7-2-sim-390 and fy7-2-sim-1280 (page layout, controls, readouts intact).
-- Not re-judged: text, formulas and exercises (unchanged; only the canvas drawing changed).
-- Colours kept: force red, velocity blue, field marks green, electric field lines brown; arrows gain a white edge and stay legible over the grid and marks. Wake, particle glow, detector hit glow, plates and glass shading are subtle and hide no information; the particle sign, path, ticks and axis numbers stay readable.
+- delta: fig-2…5-390, stage-ennusta-390-2, open-ennusta-1280-1: "rako" and "ilmaisin" whole in all four options; radii r/2, r, 2r, 4r read correctly.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: bf4fde7dad987c82
+CONTENT-HASH: 68d2584a5357b7a0
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] lesson.md, paragraph after the force formula — 167 words with three ideas, over the house limit of about 120; start a new paragraph at "The direction of the force is found in two steps".
 
 ## Checked
-- Delta (English page; only the two options of the "Wire in the field" select changed). Opened sim-390 and sim-1280: the select shows "5.0 cm" with a decimal point, matching the readout line "l = 5.0 cm" and the balance display; no clipping, overlap or overflow at 390 or 1280; labels, S/N, B, alpha, controls and layout unchanged from the passed version.
-
-## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+batch delta review: fig-1…6-390, sim-390, own 390 px renders of the changed paragraphs; no clipping or broken maths.

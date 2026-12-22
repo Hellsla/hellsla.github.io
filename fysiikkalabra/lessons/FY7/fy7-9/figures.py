@@ -276,7 +276,7 @@ def _opt_peak(fid, label, peak, h=1.6):
     f.line(ax.X(peak), ax.Y(0), ax.X(peak), ax.Y(h), INK, 3.5)
     f.circle(ax.X(peak), ax.Y(h), 7, INK)
     for i, (dash, col, t) in enumerate(((None, INK, r"6000\,\text{K}"), ("9 6", MUTED, r"3000\,\text{K}"))):
-        y = ax.Y(2.4 - 0.34 * i)
+        y = ax.Y(2.4 - 0.42 * i)
         f.line(ax.X(4.9), y, ax.X(5.9), y, col, 3.5 if i == 0 else 3, dash)
         f.tex(ax.X(6.1), y, t, "start", col)
     return f.svg()

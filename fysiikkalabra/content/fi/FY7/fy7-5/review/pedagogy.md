@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 81d30fbc3134fc15
+CONTENT-HASH: 6fa6daae410a1023
+
 ## Blocking
 (none)
+
 ## Polish
-- inquiry.json (ennuste-sisalla, option 3 feedback) — "yhtä paljon kenttää tulee käämin alueelle kuin sieltä lähtee" is vague and suggests field flowing; say "käämin läpi kulkeva vuo $BA$ pysyy samana, koska käämin pinta-ala ja kenttä eivät muutu".
-- exit-ticket.json q2 — "kasvaa, kääntyy tasaisesti kaartuen huippuunsa" is clumsy; write "Vuo kasvaa, kaartuu tasaisesti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
-- inquiry.json tarkistus-2 hint 1 — "Mikä tangon elektroneihin kohdistuu" lacks the noun; write "Mikä voima kohdistuu tangon elektroneihin...".
-- lesson.md "Kaava: Induktiolaki" — one long paragraph (average, instantaneous, units, sign, magnitude); split into two or three short ones.
-- Experiments: the sim computes the formula being predicted (model values); acceptable here because the e·Δt product is a real discovery step, but note it in the conclusion (already says "model values").
+- inquiry.json `ennuste-sisalla`, `simulaatio` — "magneettivuo" is used before Teoria introduces it, and only the correct option names it — add to the sim lead: "Magneettivuo $\Phi$ kertoo, kuinka paljon magneettikenttää kulkee käämin läpi."
+- inquiry.json `tarkistus-2.title` — the page shows "3. Laskutehtävä: Laske: liikkuva tanko" — "2. Liikkuva tanko".
+- inquiry.json `tarkistus-2` hint 1 — "Mikä tangon elektroneihin kohdistuu" lacks its noun — "Mikä voima kohdistuu tangon elektroneihin, kun tanko liikkuu kentässä, ja mihin elektronit siirtyvät?"
+- exit-ticket.json q2 — "kasvaa, kääntyy tasaisesti kaartuen huippuunsa" is clumsy — "Käämin läpi kulkeva magneettivuo kasvaa, kaartuu loivasti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
+- lesson.md:61 — the paragraph after the induktiolaki formula holds symbols, average and instantaneous value, units and sign (about 130 words) — split at "Jos vuo muuttuu tasaisella nopeudella" and "Miinusmerkki kertoo".
+
 ## Checked
-- Path: Faraday phenomenon, flux, law, moving rod; fits slot goals; self-induction not touched; prerequisites fy7-3 and charged-particle force reviewed in the optional retrieval.
-- Predictions 1 and 2 are refutable by koe-1 (min 2), wrong options carry real misconceptions (field itself makes voltage; motion suffices; shorter time lowers voltage); feedback repairs, names model values.
-- koe-1/koe-2 lock the other variables; e·Δt product leads to the law; conclusion criteria observable.
-- Worked example staged in seven steps, units conversion explicit; "Etsi virhe" and siirto have real mistake feedback.
-- Rod derivation direction checked (electron force down, E down): consistent with figure text.
-- Sim change (extra-*-jalkeen-* at 390 and 1280): gradient, edged crosses, coil shadow, glow on curves; legible, no clutter, colours still carry no meaning alone (labels B, v, axes).
-- Figures (faraday, flux, graph, rod) legible at 390; graph figure sits after the predictions, so no answer disclosure.
-- Finnish: terms match glossary, case after units correct; workload one lesson.
-- Phone: koe-1 capture shows locked slider marked "(vakio)", readout understandable.
+- Path: Faraday's observation, flux, induction law, graph slope, moving rod; fits the slot; no self-induction.
+- Both predictions can be refuted by Koe 1; wrong options carry real misconceptions and their feedback repairs them.
+- Experiments lock the other variables; the e·Δt product leads to the law; conclusion criteria observable.
+- Simulation with the new drawing is clear at 390 and 1280 px; labels and values only, explanations behind the named boxes.
+- Worked example staged in seven steps with the unit conversion explicit.
+- Figures sit beside their paragraphs and are legible; the flux graph comes after the predictions.
+- Checks and exit ticket test the core idea; transfer task has hints and real mistake feedback.
+- Workload fits one lesson.

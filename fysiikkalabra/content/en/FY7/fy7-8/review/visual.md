@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 252ec2bd01e14d6a
+CONTENT-HASH: 70f5cccb6d998c46
 
 ## Blocking
 
 ## Polish
+- [Minor] sim-390 (earlier, not this diff) — "Assumptions of the model and explanation" repeats the two boxes below it — keep one set.
 
 ## Checked
-- batch delta review: opened fy7-8-open-tarkista-1280-3 (card layout intact). The changed model answer sits in the collapsed optional task and no capture shows it; its wording was judged from the diff. No figure or maths changed.
+- batch delta review: fy7-8 sim-390, fig-1..5, fig-row-1280; the sim.js change (simState only) alters nothing drawn.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

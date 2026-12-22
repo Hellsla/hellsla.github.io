@@ -321,7 +321,7 @@ OPT_R, OPT_X0, OPT_Y0 = 30, 36, 176
 
 
 def _opt_radius(fid, label, k):
-    f = Fig(fid, 210, label, width=330, size=22)
+    f = Fig(fid, 222, label, width=330, size=22)
     x0, y0, r = OPT_X0, OPT_Y0, OPT_R
     arcs = [r * m for m in (0.5, 1, 2, 4)]
     for i in range(7):                                   # the field marks: the same in all four, clear of every candidate orbit

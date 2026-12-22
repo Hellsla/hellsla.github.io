@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: f5b8eb21dd643f12
+CONTENT-HASH: 429d68ec36723566
 
 ## Blocking
 
 ## Polish
-- [Minor] sim.js rayLine/halo — after the change, rays and wall glow stay inside the figure palette, and the lit points are small; no action needed beyond optionally checking the glow over the pale surrounding medium in print.
+- [Minor] option figures, 1280 px two-column grid — the panel labels and ray arrows are small (about 11–12 px) though readable — optionally a larger label size if the figures are redrawn.
 
 ## Checked
-- Simulaation kuvat (sim-390, sim-1280, extra jalkeen-t0, t25-n133, t40-ilma, t40-n146-vuotaa, 390 ja 1280). Delta covers only the sim drawing: the laser now a shaded metal tube with shadow, the core a soft gradient with a light band, rays with a halo and bright core, lit points on the wall. All still read at 390 px; the labels (theta, alpha, legend, n values) are unobstructed, the normals and angle arcs stay clear, the leaked (refracted) rays still fade distinctly from the reflected ray, the readout, sliders and texts in this language are unchanged and not clipped.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+batch delta review: fi fig-2…5-390 (the four answer options), stage-ennusta-390, open-ennusta-1280-1 and -2; each option's two panels match its text and description, labels legible, nothing clipped or overlapping.

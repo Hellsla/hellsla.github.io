@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: eeb40254458b7d73
+CONTENT-HASH: cf3e13129c3b772f
 
 ## Blocking
 
 ## Polish
+- [Minor] fig-2…5 (opt-needle) — only the needle colour shows which end is north (red, as the N pole); the sim states its convention, the options do not. Acceptable now; keep the same needle convention if redrawn.
 
 ## Checked
-- batch delta review: opened fy7-1-open-ennusta-1280 and fy7-1-exp-exp-1-390-2 (surrounding cards intact). The changed concept feedback and experiment-question solution are in hidden states no capture shows; their wording was judged from the diff. No figure or maths changed.
+batch delta review: fig-2…5-390, stage-ennusta-390 (parts 1–2), sim-390 (fi, en), open-ennusta-1280 (fi); four needle directions match their option texts, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

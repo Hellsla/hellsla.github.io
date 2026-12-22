@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 69c274d57b7f2eb9
+CONTENT-HASH: dd862f8c34869c9e
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy7-4 L2-08 at 1280 px — the two-column option grid leaves an empty area beside an opened feedback (shared component).
+- [Minor] pick-figures — the current arrow I is violet, close to the momentum colour (project colour convention, for the teacher).
 
 ## Checked
-Opened the four pick- figures in the task card at 1280 px (L2-1280-8) and the exercise stage at 390 px: equal base drawing (poles, field, current), force arrow, dot-in-circle, cross-in-circle and F = 0 all in LaTeX, shape plus colour; easy-Finnish alt texts read well. No 360 or 768 px captures exist.
+- Own 390 px renders from preview/: all four L2-08 (4-16) option figures: same base drawing, only the force mark differs; B, I, F labels legible; arrow, dot, cross and F = 0 distinct without colour; no clipping.
+- Own 390 px render of the 4-20 solution with the changed Periaate: wraps cleanly, maths intact.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bb3547187c2daaf1
+CONTENT-HASH: 7436d12fb7f5e8e2
 
 ## Blocking
 (none)
 
 ## Polish
-1. content/fi/FY7/fy7-10/inquiry.json ennuste-1/koe-1 — prediction 1 is about 40° and its feedback quotes 28,9°, but koe-1 requires only 0°, 30°, 60° (40° optional) — require 40° among the rows.
+1. content/fi/FY7/fy7-10/inquiry.json:53 — prediction 1 is about $40^\circ$ and its feedback quotes $28{,}9^\circ$, but koe-1 requires only three rows and suggests $0^\circ$, $30^\circ$, $60^\circ$ ($40^\circ$ optional) — require $40^\circ$ among the rows.
 
 ## Checked
-- Whole packet and every inquiry.json title, option, feedback and hint read in this language; the sim diff is drawing code only.
-- Before/after sim captures (a0, a75, alku, glass-to-air total reflection; 390 and 1280): angles, arcs, labels, R readout, ray brightness unchanged in meaning; new glow and laser body make rays easier to see; colour never alone (labels, arrows).
-- Path: hook, retrieval, two refutable predictions (koe-1 min 3 rows), koe-2 controls alpha, conclusion compares sine ratio with angle ratio; LOPS experiment covered by the acrylic slope task.
-- Example staged in 7 steps; misconception and exit ticket test the core idea; figures (interface, wavefronts, depth, graph, fit) legible and needed.
+- Option figures (390 px; fi also 1280 px): same interface, normal and incident ray in all four, only the continuing ray differs (toward, straight, away, reflected); clearly distinguishable, labelled, no verdict shown.
+- Each figure matches its option text; the reflected option's feedback repairs the misconception (partial reflection is real, most light enters); koe-1 can refute the wrong options.
+- Reworded sentence on the ratio of refractive indices (further from one, more bending) is more accurate and followable.
+- Removed full stops after display maths in three hints: no effect on meaning.
+- Full packet read: hook, retrieval, two predictions, two controlled experiments, measured-data fit, staged example, checks and exit ticket hold; workload fits one lesson.
+- Exercise set not judged here (reviewed apart).
