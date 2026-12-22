@@ -210,6 +210,14 @@
   },
   {
    "lang": "fi",
+   "q": "kulmanopeus",
+   "in_top": [
+    "fy9-ympyraliike.html"
+   ],
+   "built": true
+  },
+  {
+   "lang": "fi",
    "q": "omega",
    "first": "fy9-ympyraliike.html",
    "built": true
