@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2ba84a770eaa9715
+CONTENT-HASH: c3029e06f5a5bbca
 
 ## Blocking
 None.
@@ -8,8 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta review of one word: "Add one sentence to your notes:" is now "Add one sentence to your notebook:" (`git diff f811d9ee HEAD`; nothing else in the unit changed). No physics, number or answer is affected. The points below are from the previous PASS (content hash 1d7afcfb7964b74e) and still hold.
-- Delta: only the reflection line in "4. Explain and argue", read against the guardrails and this unit's theory text.
-- "ITER will produce no electricity" agrees with the theory, the misconception and the summary.
-- A second requirement can always be named from the theory: more electricity than the whole plant uses, months of operation, tritium breeding, materials that survive neutron damage, a price people will pay. The model answer lists three.
-- The original task, model answer and criteria are unchanged.
+- Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: the 80 % share is gone from unit.md, one feedback, teacher.md and iter.json.
+- No student text, figure, answer or criterion still uses the 80 %.
+- The argument stands without it: 500 MW / 3 = 167, about 170 MW, below the 620 MW peak; the 110 MW minimum is above the 50 MW of heating. The correct option and the other feedbacks agree.
+- 110 MW and 620 MW are unchanged; iter.org was not opened, so they were not verified again.
+- Fix review (working tree after commit 2206b2a3): the 80 % share is gone from the source title in `unit.json` too, and no file of the unit has it any more; 110 MW and 620 MW are unchanged. The earlier Polish item is resolved.
+- Merge delta (3f43e997) against the version passed above (e2188d8dda2504e9): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.

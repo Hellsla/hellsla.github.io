@@ -1,10 +1,10 @@
 /* Isotope Builder (data-fx="isotopes"): the student sets the number of protons Z and neutrons N (a slider and − / +
    buttons for each, all keyboard operable) and sees the nucleus drawn as packed protons (red, marked +) and neutrons
    (grey), the element's name and symbol, the nuclear notation $^{A}_{Z}\text{X}$, the mass number $A = Z + N$ and
-   whether the nuclide is known: stable, radioactive with its half-life (NUBASE2020), unbound, or "not in our table —
-   probably very unstable". Chips list every known isotope of the element and set it with one press.
+   whether the nuclide is known: stable, radioactive with its half-life and main decay mode (NUBASE2020), unbound, or
+   "not in our table — probably very unstable". Chips list every known isotope of the element and set it with one press.
    The facts come from the data file named by the element's data-src (units/fy14/data/nuclides.json: "elements",
-   "chart" keyed "Z-N" with "stable" or a half-life text, and "nuclides" for the course's own table).
+   "chart" keyed "Z-N" with "stable" or a half-life text, "decay" keyed "Z-N" with the decay mode, and "nuclides" for the course's own table).
    Options in the element's JSON: {zmax?: highest Z on the slider (default 20, at most 92), start?: [z, n],
    intro?: text, tasks?: [{text, z, n, hint?: text shown after a wrong check, done?: text shown when right}]}.
    Each task has its own "Check" button; feedback says right or wrong in words and with ✓ / ✗, and explains what is
@@ -80,7 +80,7 @@ window.FX.isotopes = (el, d, A) => {
       });
       root.append(h('h4', { class: 'fx-iso-tasks-h' }, 'Challenges'), tasksBox);
     }
-    root.append(h('p', { class: 'fx-note', html: `Data: masses AME2020, half-lives NUBASE2020 (checked ${A.date(data.checked)}).` }));
+    root.append(h('p', { class: 'fx-note', html: `Data: masses AME2020, half-lives and decay modes NUBASE2020 (checked ${A.date(data.checked)}).` }));
 
     function save() { store.set(el.id, { z: Z, n: N, solved }); }
     function el0(z) { return els[z] || { symbol: '?', name: 'unknown' }; }
@@ -135,10 +135,10 @@ window.FX.isotopes = (el, d, A) => {
           status.innerHTML = `<strong>Unbound.</strong> ${cap(nameOf(Z, N))} has been seen only as a resonance: it falls apart at once.`;
         } else if (v) {
           status.dataset.state = 'rad';
-          status.innerHTML = `<strong>Radioactive.</strong> ${cap(nameOf(Z, N))} is known; its half-life is ${v}.` + (own && own.note ? ' ' + md(own.note) : '') + valley(Z, N);
+          status.innerHTML = `<strong>Radioactive.</strong> ${cap(nameOf(Z, N))} is known; its half-life is ${v}.` + (own && own.note ? ' ' + md(own.note) : '') + window.FX.isotopes.decayNote(data, Z, N, el0(Z).name);
         } else {
           status.dataset.state = 'no';
-          status.innerHTML = '<strong>Not in our table.</strong> This combination is probably very unstable: it falls apart almost at once, or nobody has made it yet.' + valley(Z, N);
+          status.innerHTML = '<strong>Not in our table.</strong> This combination is probably very unstable: it falls apart almost at once, or nobody has made it yet.';
         }
       }
       // chips: the known isotopes of this element
@@ -155,13 +155,6 @@ window.FX.isotopes = (el, d, A) => {
         ? `Known isotopes of ${e.name.toLowerCase()} (${isoNs.length}; ✓ = stable, the others are radioactive). Press one to build it:` : 'No known isotopes in our table.';
       typeset(root);
     }
-    function valley(z, n) {
-      if (z === 0) return '';
-      const s = stableNs(z); if (!s.length) return z > 82 ? ' Every element after lead is radioactive: no isotope of it is stable.' : '';
-      if (n > Math.max(...s)) return ` It has more neutrons than any stable isotope of ${el0(z).name.toLowerCase()}: such nuclei usually turn a neutron into a proton ($\\beta^-$ decay).`;
-      if (n < Math.min(...s)) return ` It has fewer neutrons than any stable isotope of ${el0(z).name.toLowerCase()}: such nuclei usually turn a proton into a neutron ($\\beta^+$ decay) or lose a proton.`;
-      return '';
-    }
     function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
     function changed() { save(); update(); }
     cz.range.addEventListener('input', () => { Z = Number(cz.range.value); changed(); });
@@ -172,4 +165,29 @@ window.FX.isotopes = (el, d, A) => {
     cn.plus.addEventListener('click', () => { N = Math.min(nmax, N + 1); changed(); });
     update();
   }
+};
+
+/* The decay sentences of a radioactive nuclide of the chart, from data.decay (tests/models/fy14-isotopes.test.js). */
+window.FX.isotopes.decayNote = (data, z, n, elementName) => {
+  const HOW = {
+    'B-': 'a neutron turns into a proton ($\\beta^-$ decay)',
+    'B+': 'a proton turns into a neutron ($\\beta^+$ decay or electron capture)',
+    'EC': 'a proton captures an electron and turns into a neutron (electron capture)',
+    'A': 'the nucleus emits an alpha particle ($\\alpha$ decay)',
+    'p': 'the nucleus emits a proton', '2p': 'the nucleus emits two protons', '3p': 'the nucleus emits three protons',
+    'n': 'the nucleus emits a neutron', '2n': 'the nucleus emits two neutrons', '3n': 'the nucleus emits three neutrons', '4n': 'the nucleus emits four neutrons',
+    'SF': 'the nucleus splits in two (spontaneous fission)',
+    '2B-': 'two neutrons turn into protons together (double beta decay)',
+    '2B+': 'two protons turn into neutrons together (double beta decay)',
+  };
+  const code = (data.decay || {})[z + '-' + n];
+  if (!code) return '';
+  const stable = Object.keys(data.chart).filter((k) => k.split('-')[0] === String(z) && data.chart[k] === 'stable').map((k) => Number(k.split('-')[1]));
+  let text = '';
+  if (z > 0 && stable.length && n > Math.max(...stable)) text = ` It has more neutrons than any stable isotope of ${elementName.toLowerCase()}.`;
+  else if (z > 0 && stable.length && n < Math.min(...stable)) text = ` It has fewer neutrons than any stable isotope of ${elementName.toLowerCase()}.`;
+  else if (!stable.length && z > 82) text = ' Every element after lead is radioactive: no isotope of it is stable.';
+  const [first, ...rest] = code.replace('?', '').split(',').map((c) => HOW[c]);
+  if (code.endsWith('?')) return text + ` How it decays has not been confirmed; it is expected that ${first}.`;
+  return text + (rest.length ? ` It decays in more than one way: mostly ${first}, but sometimes ${rest.join(' or ')}.` : ` When it decays, ${first}.`);
 };

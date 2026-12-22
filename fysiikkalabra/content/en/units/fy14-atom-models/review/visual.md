@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 07defef9cd1d0a2a
+CONTENT-HASH: 831efd2b55b053fa
 
 ## Blocking
+- none
 
 ## Polish
+- [Minor] unit.md opening and the two Ennusta feedbacks (inquiry.json) — "from a platinum reflector" comes after a paragraph about thin foils and "went through the foil", and a student does not know what a reflector is here — write e.g. "from a platinum plate used as a reflector".
 
 ## Checked
-- Delta round 5: the `absorb` correct-option feedback, rendered from preview/en/fy14-atom-models.html with the correct answer submitted at 360, 390 and 1280 px (viewed all three).
-- Inline formulas fit with no clipping or horizontal overflow (scrollWidth equals viewport at every width). Both paragraphs read cleanly, and the units are upright with a thin space.
-- `check_layout.py --width 360` was too slow to finish in this session, so the manual 360 px render stands in for it.
+- Delta review of `f811d9ee..HEAD`; captures current for the hash (stamp.txt).
+- Own renders at 390 and 1280 px (opening paragraph, both feedbacks, H-alpha solution with 1.7–3.3 eV), 390 viewed; no overflow or KaTeX error.
+- `stage-selita-390-1` opened. The line-spectrum change is alt text only (read in the diff); the drawing is unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish (English wording) 4 · accessibility 5
