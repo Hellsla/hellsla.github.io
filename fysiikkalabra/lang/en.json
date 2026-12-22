@@ -501,6 +501,8 @@
     "exp_copied": "Copied",
     "exp_copy_failed": "Copying did not work. Select the table in the text box and copy it yourself.",
     "exp_copy_text": "Measurement table as text",
+    "export_tag": "simulated",
+    "export_tag_noise": "simulated-scatter",
     "ra_resume": "Continue",
     "ra_stop": "Stop listening",
     "ra_prev": "Previous sentence",
