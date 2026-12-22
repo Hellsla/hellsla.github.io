@@ -11,6 +11,14 @@ tehdyt kurssit ja opit ovat `docs/tyojono-loki.md`:ssä ("loki §N"), kirjatut p
 Vanha täysi teksti 16.12.2026 siivouksesta on lokin osiossa "Siirretty 2026-12-16 (siivous)"; "loki §N" = sen osion otsikko N (esim. `## 83. CI:n nopeutus`, `## 0f.`).
 
 ## Tilannekuva 2026-12-17
+
+**Työjärjestys 2026-12-22** (koordinaattorin suositus; opettajan sanat: "Täaaä järjestyksessä Suosittelen tätä järjestystä:"). Menee vanhempien järjestysmainintojen edelle; `main` punaisena ja jaettujen yksin-sääntö ennallaan.
+1. Avoimet työt valmiiksi: 88.1 yksikkötarkistus, 47.4 YO-hakemisto FY6, rutiinit (69.6b, 101) ja esimerkkikokeet (88.4).
+2. FY9:n korjaukset (76.5, 102.1, #1370) ja YO-hakemiston laajennus (47.5: FY4, FY8, FY5, FY3, FY7, FY1–FY2).
+3. Haku (86.1–86.3, 102.3) ja virhevihjeet (86.8).
+4. TSC (98: 98.13, 98.4, 98.14, 98.16, 98.15, 98.12, 98.17, 98.18) ja FY14 (97.7, 97.8, 97.9) valmiiksi, kumpikin omana rinnakkaisena ketjunaan kohtien 1–3 ohella.
+5. CSI:n pilotti (81, 102.2; aloitus vaatii opettajan hyväksynnän `D5`), sen jälkeen Ahjo 1, Ahjo 2 ja Dronelabra.
+
 - 17.12. yhdistetty mm. TSC 98.3b–d (kaikki 12 projektisivua + Mission), FY14 97.1 ja 97.2, esityksen korjaukset (#1526, B 481); `main` vihreä, julkaisu ok. Avoimia PR:iä 39 (noin 33 luonnosta).
 - Valmiina katselmointiin: #1524 (97.3 FY14 rekisteri, jaettu, yksin); opettaja hyväksyi #1524:n ja #1519:n (B 482). #1525 (98.5, B 483) odottaa vain CI:tä ja koordinaattorin yhdistämistä. #1519 (en-desimaali) odottaa fy1-3/5/6:n katselmointeja.
 - Odottaa opettajaa: 98.4 Ahjon laitelista; 98.6→ ehdotus; verkkopalvelimet ympäristöön (rivi 92, OK-kuvat B 451); FY14 97.5→ aloitussana.
