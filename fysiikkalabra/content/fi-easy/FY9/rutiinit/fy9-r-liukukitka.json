@@ -55,9 +55,9 @@
   }
  },
  "virheet": {
-  "lk-f-ei-g": "Massa ei ole voima. Kerro myös luvulla $g$.",
-  "lk-f-paino": "Tämä on paino. Kerro vielä kitkakertoimella: $F_\\mu=\\mu N$.",
-  "lk-m-ei-g": "Jaa vielä luvulla $g$: $m=F/(\\mu g)$.",
+  "lk-f-ei-g": "Massa ei ole voima. Tukivoima on $N=mg$, joten $g$ puuttuu.",
+  "lk-f-paino": "Tämä on paino. Kitka on vain $\\mu$ kertaa tukivoima: $F_\\mu=\\mu N$.",
+  "lk-m-ei-g": "$F/\\mu$ on voima eikä massa. Jaa myös luvulla $g$.",
   "lk-m-kertolasku": "Kitkakertoimella jaetaan: $m=F/(\\mu g)$.",
   "lk-veto-ei-kiihtyvyytta": "Tämä on vain kitka. Lisää vielä $ma$.",
   "lk-veto-ei-kitkaa": "Tämä on vain $ma$. Lisää vielä kitka $\\mu mg$."

@@ -49,7 +49,7 @@
     "**Muunnokset.** $1\\,\\text{dm}^{3}=0{,}001\\,\\text{m}^{3}$.",
     "**Laskeminen.** $F=({{m}}-{{rho}}\\cdot{{vk}}\\cdot0{,}001)\\cdot{{g}}\\,\\text{N}$",
     "**Vastaus.** $F={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Lukema on pienempi kuin paino, koska noste kannattaa osan."
+    "**Onko järkevä?** Lukema on pienempi kuin paino $mg$, koska noste kannattaa osan."
    ],
    "kuva_alt": "Kappale nesteessä narun varassa. Noste F n ylös, paino G alas ja narun voima F ylös. Nesteen tiheys on rho ja tilavuus V."
   }
@@ -57,9 +57,9 @@
  "virheet": {
   "no-f-ei-muunnosta": "Muunna tilavuus: $1\\,\\text{dm}^{3}=0{,}001\\,\\text{m}^{3}$.",
   "no-f-ei-g": "Tämä on nesteen massa. Kerro vielä luvulla $g$.",
-  "no-v-ei-muunnosta": "Tulos on kuutiometreinä. Kerro luvulla $1000$.",
+  "no-v-ei-muunnosta": "Tulos on kuutiometreinä. Muunna: $1\\,\\text{m}^{3}=1000\\,\\text{dm}^{3}$.",
   "no-v-ei-g": "Jaa myös luvulla $g$: $V=F_\\text{n}/(\\rho g)$.",
-  "no-vaaka-ei-nostetta": "Tämä on paino. Vähennä vielä noste.",
+  "no-vaaka-ei-nostetta": "Tämä on vain paino. Noste pienentää vaa'an lukemaa: $F=mg-\\rho Vg$.",
   "no-vaaka-vain-noste": "Tämä on noste. Vaa'an voima on paino miinus noste."
  }
 }

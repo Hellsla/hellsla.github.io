@@ -265,11 +265,11 @@
    "variantti": "mp-kok",
    "syote": {
     "p0": "101.3",
-    "m": "2.00",
+    "m": "10.0",
     "A": "100",
     "g": "9.81"
    },
-   "vastaus": "103"
+   "vastaus": "111"
   },
   {
    "variantti": "mp-kok",
@@ -294,11 +294,11 @@
   {
    "variantti": "mp-lisa",
    "syote": {
-    "m": "5.00",
+    "m": "4.00",
     "A": "50.0",
     "g": "9.81"
    },
-   "vastaus": "9.81"
+   "vastaus": "7.85"
   },
   {
    "variantti": "mp-lisa",

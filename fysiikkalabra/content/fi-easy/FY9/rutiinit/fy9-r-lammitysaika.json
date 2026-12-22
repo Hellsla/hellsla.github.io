@@ -59,7 +59,7 @@
   "la-t-kertolasku": "Jaa teholla: $t=cm\\Delta T/P$.",
   "la-p-ei-sekunteja": "Muuta minuutit sekunneiksi: $1\\,\\text{min}=60\\,\\text{s}$.",
   "la-p-ei-muunnosta": "Muunna kilojoulet jouleiksi ja minuutit sekunneiksi.",
-  "la-dt-kerroin": "Kilot häviävät. Älä kerro luvulla $1000$.",
+  "la-dt-kerroin": "Kilot häviävät: $P$ on kilowatteina ja $c$ kilojouleina. Älä kerro luvulla $1000$.",
   "la-dt-ei-massaa": "Jaa myös massalla: $\\Delta T=Pt/(cm)$."
  }
 }

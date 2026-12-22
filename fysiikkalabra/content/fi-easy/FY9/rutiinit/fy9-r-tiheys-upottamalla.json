@@ -55,7 +55,7 @@
   }
  },
  "virheet": {
-  "tu-rho-ei-erotusta": "Jaoit väärällä tilavuudella. Kappaleen tilavuus on pinnan nousu $V_2-V_1$.",
+  "tu-rho-ei-erotusta": "Jaoit koko lukemalla $V_2$. Kappaleen tilavuus on vain pinnan nousu $V_2-V_1$.",
   "tu-rho-summa": "Laskit lukemat yhteen. Vähennä $V_2-V_1$.",
   "tu-m-ei-erotusta": "Käytä pinnan nousua $V_2-V_1$, älä koko lukemaa $V_2$.",
   "tu-m-summa": "Laskit lukemat yhteen. Vähennä $V_2-V_1$.",

@@ -12,7 +12,7 @@
     "**Annettu ja kysytty.** Annettu: $W_\\text{a}={{wa}}\\,\\text{kJ}$, $W_\\text{o}={{wo}}\\,\\text{kJ}$. Kysytty: hyötysuhde $\\eta$ prosentteina.",
     "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa laitteen ottamasta energiasta tulee hyötykäyttöön.",
     "**Kaava.** $\\eta=\\dfrac{W_\\text{a}}{W_\\text{o}}$",
-    "**Muunnokset.** Kumpikin energia on kilojouleina, joten yksiköt häviävät jakolaskussa. Prosentit saadaan kertomalla luvulla $100\\,\\%$.",
+    "**Muunnokset.** Kumpikin energia on kilojouleina, joten yksiköt häviävät jakolaskussa. Prosentit saadaan, kun $\\eta$ kerrotaan luvulla $100\\,\\%$.",
     "**Laskeminen.** $\\eta=\\dfrac{ {{wa}}\\,\\text{kJ} }{ {{wo}}\\,\\text{kJ} }\\cdot100\\,\\%$",
     "**Vastaus.** $\\eta={{a}}\\,\\%$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Hyötysuhde on alle $100\\,\\%$, koska osa energiasta menee hukkaan."
@@ -57,7 +57,7 @@
  "virheet": {
   "hy-eta-jarjestys": "Jakolasku on väärin päin. Jaa hyötyenergia $W_\\text{a}$ koko energialla $W_\\text{o}$. Tulos on alle $100\\,\\%$.",
   "hy-eta-ei-prosentteja": "Tulos on vielä pelkkä suhdeluku. Kerro se luvulla $100\\,\\%$, niin saat prosentit.",
-  "hy-hyoty-ei-prosentteja": "Muuta prosentit ensin: jaa hyötysuhde luvulla $100$.",
+  "hy-hyoty-ei-prosentteja": "Prosentit puuttuvat: $\\eta={{eta}}\\,\\%$ tarkoittaa sadasosia. Jaa luvulla $100$.",
   "hy-hyoty-jako": "Jaoit väärin. Kerro otettu energia hyötysuhteella: $W_\\text{a}=\\eta W_\\text{o}$.",
   "hy-otto-kertolasku": "Kerroit väärin. Jaa hyötyenergia hyötysuhteella: $W_\\text{o}=W_\\text{a}/\\eta$.",
   "hy-otto-ei-prosentteja": "Muuta prosentit ensin: jaa hyötysuhde luvulla $100$."
