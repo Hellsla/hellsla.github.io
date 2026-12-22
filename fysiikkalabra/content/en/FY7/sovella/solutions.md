@@ -150,7 +150,7 @@ When the braking force acts on a wheel moving at speed $v$, the power of the wor
 The difference can be felt, but it is small; for example, a $1\,\%$ uphill gradient adds about $9\,\text{N}$ for a $90\,\text{kg}$ cyclist and bicycle. When riding more slowly the same power requires a larger force, so the light is felt most on an uphill.
 
 ### Hyväksytään myös
-- In part a the period can also be read from a single cycle, for example between two successive peaks: $37.5\,\text{ms} - 7.5\,\text{ms} = 30\,\text{ms}$. Earns the tick *I read the period (from one …*.
+- In part a the period can also be read from a single cycle, for example between two successive peaks: $37.5\,\text{ms} - 7.5\,\text{ms} = 30\,\text{ms}$. Earns the tick *I read the period …*.
 - The answers to parts b and c can be given in metres per second; in part c, $11$–$12\,\text{km/h}$ is accepted. Earns the tick *I wrote the unit in the …* in both parts.
 - In part c the peak values can be compared: the light needs a peak value of $6.0\,\text{V} \cdot \sqrt{2} = 8.5\,\text{V}$, and $v_\text{min} = v \cdot 8.5\,\text{V} : 14\,\text{V}$. Earns the tick *I wrote the starting equation and …*.
 

@@ -310,7 +310,7 @@ Näkyvän valon alueella se on kaksi kertaa $500\,\text{nm}$, joten vihertävä 
 ### Hyväksytään myös
 - a-kohdassa lämpötilan voi muuttaa celsiusasteiksi vähentämällä $273$. Vastaukseksi hyväksytään $1180\,{}^\circ\text{C}$ tai $1176\,{}^\circ\text{C}$. Täyttää rastin *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
 - c-kohdassa voi laskea ensin kulman $\beta$ ehdosta $\cos\beta = \sin\alpha_\text{r}$. Voi myös käyttää suoraan yhtälöä $\sin\theta = \sqrt{n_1^2 - n_2^2}$, joka seuraa samoista laeista. Täyttää rastin *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …*.
-- d-kohdassa lukutarkkuudeksi hyväksytään perusteltu arvio välillä $\pm 0{,}05$–$0{,}1\,\mu\text{m}$. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± …*.
+- d-kohdassa lukutarkkuudeksi hyväksytään perusteltu arvio välillä $\pm 0{,}05$–$0{,}1\,\mu\text{m}$. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden …*.
 
 ### Yleisiä virheitä
 - Lämpötila lasketaan Wienin laista celsiusasteina, tai aallonpituutta ei muunneta metreiksi.
@@ -475,7 +475,7 @@ Siksi tarvitaan lisäksi tiheämpi hila, jossa kulmat ovat suurempia, tai tarkem
 - a-kohdassa vaaka-akselille voi valita $k\lambda$:n metreinä tai mikrometreinä. Silloin kulmakerroin on vastaavassa yksikössä. Täyttää rastit *Valitsin akseleiksi $k\lambda$:n ja $\sin\theta$:n. Kirjoitin …* ja *Kirjoitin kuvaajan kummallekin akselille suureen ja …*.
 - b-kohdan kulmakertoimen voi lukea kahdesta muustakin kaukana toisistaan olevasta suoran pisteestä. Vastaukseksi hyväksytään $590$–$610$ viivaa millimetrillä. Täyttää rastin *Luin kulmakertoimen origon kautta kulkevalta suoralta …*.
 - c-kohdan aallonpituuden voi lukea myös kuvaajalta, kun pystyakselilta on ensin laskettu $\sin 20{,}7^\circ$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
-- d-kohdan epävarmuuden voi arvioida myös kulmien erosta: heliumin ja natriumin maksimien ero on vain noin $0{,}05^\circ$. Se on alle lukematarkkuuden. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± …*.
+- d-kohdan epävarmuuden voi arvioida myös kulmien erosta: heliumin ja natriumin maksimien ero on vain noin $0{,}05^\circ$. Se on alle lukematarkkuuden. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden …*.
 
 ### Yleisiä virheitä
 - Kuvaajan vaaka-akselille valitaan pelkkä aallonpituus. Silloin toisen kertaluvun pisteet ovat eri suoralla.
