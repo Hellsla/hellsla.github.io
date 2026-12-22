@@ -572,6 +572,11 @@
       ]
     },
     {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Results for your entry: your orbit table and your claim about the image pair."
+    },
+    {
       "type": "teksti",
       "id": "challenge",
       "title": "Mission challenge: My Satellite Mission",
@@ -1006,7 +1011,8 @@
         "fig-lake",
         "image-steps",
         "sol-image",
-        "claim"
+        "claim",
+        "log-row"
       ]
     },
     {
