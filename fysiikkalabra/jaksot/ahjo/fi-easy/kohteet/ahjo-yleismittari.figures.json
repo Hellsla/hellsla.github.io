@@ -1,0 +1,9 @@
+{
+ "Kaksi kytkentäkaaviota samasta piiristä: paristokotelo, 330 ohmin vastus ja LED samassa silmukassa. Vasemmalla jännitemittari V on kytketty paristokotelon rinnalle: punainen johto paristokotelon plusnapaan ja musta miinusnapaan. Oikealla virtamittari mA on kytketty silmukkaan sarjaan pariston plusnavan ja vastuksen väliin: punainen johto pariston puolelle ja musta vastuksen puolelle.": "Kaksi kytkentäkaaviota samasta piiristä: paristokotelo, 330 ohmin vastus ja LED samassa silmukassa. Vasemmalla jännitemittari V on kytketty paristokotelon rinnalle: punainen johto paristokotelon plusnapaan ja musta miinusnapaan. Oikealla virtamittari mA on kytketty silmukkaan sarjaan pariston plusnavan ja vastuksen väliin: punainen johto pariston puolelle ja musta vastuksen puolelle.",
+ "V": "V",
+ "mA": "mA",
+ "punainen": "punainen",
+ "musta": "musta",
+ "jännite: rinnan": "jännite: rinnan",
+ "virta: sarjaan": "virta: sarjaan"
+}

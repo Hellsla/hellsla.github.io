@@ -293,6 +293,8 @@ def _extras():
     import copy, lohkot_ahjo
     d = copy.deepcopy(ahjo.load("fi"))
     c = d["courses"][0]; l = c["lessons"][0]
+    for x in (y for k in d["courses"] for y in k["lessons"]): x.pop("predict", None); x.pop("decide", None)
+    for k in d["courses"]: k.get("assessment", {}).pop("criteria", None)
     plain = (lohkot_ahjo.about_section(d, c, "x"), ahjo.compose({"type": "ahjo-tasot", "u": d["ui"], "l": l}))
     expect("extras: a plan without them shows neither", "kr-table" not in plain[0] and "ahjo-own" not in plain[1] and not ahjo.check_extras("x", d))
     d["ui"].update(lesson_predict="P-label", lesson_decide="D-label")
