@@ -1,19 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 95b825f8e08e0722
+CONTENT-HASH: 8b769df48ebeb0a4
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md fy6-s2 d) — the task asks whether the protection works, but the answer gives no verdict — add that the fuse is rated correctly for the cable but does not reliably cut off so small an overcurrent.
-- solutions.md fy6-s2 d) Järkevyys — "Jos sulaketta ei olisi, … 15 W": the same 15 W goes to the cable also with the fuse until it blows — drop the condition.
+- solutions.md fy6-s2 d — the task asks whether the protection works, but the answer gives no direct verdict. Add: the fuse is rated correctly for the cable, but does not reliably cut off so small an overcurrent.
+- solutions.md fy6-s2 d, Järkevyys — "Jos sulaketta ei olisi … 15 W": the same power goes to the cable also with the fuse until it blows. Drop the condition.
+- fy6-s2 d, Kysytty — the voltage of the lamps is missing from the list, although the task asks for it.
+- fy6-s3 `source_note` — say that the 5,0 m/s of part c is also made up for the task.
+- solutions.md fy6-s1, Yleisiä virheitä — "$R_\text{s}$ laskee $U : I$" should be "$R_\text{s}$ lasketaan jakolaskulla $U : I$".
 
 ## Checked
-- Recomputed every solution number in one script; tasks, solutions and answers.py agree. s1: fit −1.194 V/A and 4.598 V, 0.50 A, 2.0 W, 13 %, 0.08 Ω, 0.06 Ω, drift 0.07 mm/s.
-- s2: 2.5 A, 16.7 W; 1.76 A, 10.6 V, 18.7 W, 2.5 W; 4.29 A, 8.57 V, 14.7 W.
-- s3: 3.0·10⁵ V/m, 1.8·10⁻⁷ N, 13.4 m/s, 14 %, 3.24·10⁻⁹ N. s4: 14.85 J, 6.86 J, 46.2 %, 26.4 A, 0.30 A.
-- Changed text (s2 d, solution and rubric): 4.3 A is 1.36 times the fuse's 3.15 A, so it need not blow for a long time. Right, the same in both files, and in line with chapter fy6-15.
-- Criterion points add up to the part's points in all 16 parts.
-- Criteria ask only what the task gives and asks; other correct methods are accepted.
-- Made-up data is marked as such; no later-course physics; rounding reasons fit the data.
-- Capacitor safety statements (stored energy, controlled discharge by a professional) are right.
-- Hash read at the start and at the end: unchanged.
+- The Blocking item of the earlier Finnish report (s4 d) is fixed: the task now says that the capacitor is charged to 300 V and no flash has been fired, so 0,30 A is the only answer.
+- Recomputed every answer in my own script; all agree with tasks.json, solutions.md and answers.py.
+- s1: fit −1,194 V/A and 4,598 V, largest deviation 0,02 V; 2,0 W; 13 %; ±0,08 Ω; creep at most 0,06 Ω; drift speed 0,073 mm/s.
+- s2: 2,5 A; 16,7 W; without B 1,76 A, 10,6 V, 18,7 W, cable 2,5 W; with C 4,29 A, 8,6 V, 15 W in the cable.
+- s3: 1,8·10⁻⁷ N; weight 2 %; 13,4 m/s; 14 %; 3,2·10⁻⁹ N. Estimated drag at 5 m/s is about 1,8·10⁻⁷ N, so 5,0 m/s is realistic.
+- s4: 14,85 J; 6,86 J; 46,2 %; 26,4 A; 6,9 kW; 0,30 A.
+- Points add up in all 16 parts; each criterion asks only what the task gives and asks.
+- Scope stays inside FY6; heat wording, capacitor safety and rounding reasons are right.
+- Figures judged from figures.py and figures.json, not viewed rendered: polarity, current and field directions, graph points and slope triangle are right.
+- Hash the same at the start and at the end.

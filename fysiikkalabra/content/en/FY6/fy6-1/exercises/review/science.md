@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: acb398a6f3a364ce
+CONTENT-HASH: b382a8941916cfef
 
 ## Blocking
 
 ## Polish
-- solutions.md fy6-1-L1-10 — the range $9.5…10.5\,\text{mA}$ is only ±5 %; 8…12 mA would also stay at $10^{17}$ and be a stronger check. Optional.
+- solutions.md:137 — "move slowly, almost simultaneously everywhere"; what is nearly simultaneous is the start. "the electrons move slowly but start to move almost simultaneously everywhere in the circuit" would match L3-05 c). A fair simplification (C).
+- solutions.md:221 — L3-05 b) shows 14.5 h and then answers 14 h. The unrounded value is 14.46 h, so the answer is right; write 14.46 h.
 
 ## Checked
-- Delta only: fy6-1-L1-10 (choices, solution, answers.py), the "almost simultaneously" wording, L3-05 without "Example data".
-- $N = It : e$ recomputed: 6.24·10¹⁶, order of magnitude 10¹⁷; at 9.5 and 10.5 mA 5.93 and 6.55·10¹⁶, the same.
-- Wrong choices recomputed: 10 µA gives 6.2·10¹³ (10¹⁴), 1.0 mA gives 6.2·10¹⁵ (10¹⁶), 1.0 A gives 6.2·10¹⁸ (10¹⁹). Every feedback is right; exactly one choice is correct and matches `answer`.
-- The solution is symbolic first, with the conversion and a rounding reason; the asserts in answers.py agree.
-- The new wording agrees with the finite spreading speed taught in the lesson.
-- L3-05 recomputed: 0.0192 mm/s; the numbers are unchanged.
-- Hash read at the start and at the end: unchanged.
+- Delta only: fy6-1-L1-06, solutions.md:137, "at the same time" → "almost simultaneously".
+- The new wording is physically better: the switching change spreads fast but at a finite speed, so the electrons are set in motion almost, not exactly, at the same time.
+- It agrees with the same task's rejected-statement paragraph (solutions.md:142) and with L3-05 c); no "at the same time" claim is left in the exercise set.
+- The reason beside it holds: charge circulates in a closed circuit, so the current is not used up; the electron drift is slow (L3-05).
+- The correct option and the reasons why the others are wrong are unchanged and right.
+- L3-05 recomputed as the basis for "slowly": v = 0.0192 mm/s, t = 14.46 h, so the answer 14 h is right.
+- The diff changes no number, symbol or answer.
+- Hash the same at the start and at the end.
