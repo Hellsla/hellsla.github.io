@@ -17,7 +17,7 @@
    "type": "kuva",
    "id": "fig-loop",
    "file": "l12-improve-loop.svg",
-   "size": "small",
+   "size": "medium",
    "alt": "A loop of four boxes joined by arrows. Box 1, Test, five or more tries, leads to box 2, Read the evidence, then to box 3, Change one thing only, then to box 4, Test again the same way. An arrow labelled repeat leads from box 4 back to box 1.",
    "caption": "Figure 1. The improvement loop. Engineers go round it until the prototype meets the pass criterion that was set before the test. The drawing was made for this course."
   },
