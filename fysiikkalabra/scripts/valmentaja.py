@@ -264,7 +264,7 @@ def page_body(T, index, course_page, lang=None, mini=None, topics=None):
     once by templates/valmentaja.js, so a change of tab resets nothing. The ids of the former page stay (coach-one, coach-mini, coach-heat,
     coach-areas, coach-steps, coach-mistakes, coach-path, coach-set, coach-data) and the old anchors #coach-path and #coach-mini open their view.
     Without the script it says so (plan 7.3)."""
-    tab = lambda k, sel: f'<button type="button" role="tab" id="coach-tab-{k}" aria-controls="coach-p-{k}" aria-selected="{"true" if sel else "false"}" data-tab="{k}"{"" if sel else " tabindex=-1"}>{T("coach.tab_" + {"train": "train", "know": "know", "plan": "plan"}[k])}</button>'
+    tab = lambda k, sel: f'<button type="button" role="tab" id="coach-tab-{k}" aria-controls="{"coach-path" if k == "plan" else "coach-p-" + k}" aria-selected="{"true" if sel else "false"}" data-tab="{k}"{"" if sel else " tabindex=-1"}>{T("coach.tab_" + {"train": "train", "know": "know", "plan": "plan"}[k])}</button>'
     mini_box = (f'<details class="coach-mini-box" id="coach-mini" data-mini="{_esc(json.dumps(mini, ensure_ascii=False))}"><summary>{T("coach.mini_h")}</summary><div class="coach-mini-body"></div></details>' if mini else '')
     return (f'<div class="coach-head"><h1>{T("coach.title")}</h1><a class="coach-setlink" id="coach-setlink" href="#asetukset">{T("coach.set_h")}</a></div>'
             f'<div class="coach" id="fy9-coach" data-t="{ui_json(T)}" data-diag="fy9-koe.html#testi-ohje">'
@@ -276,7 +276,7 @@ def page_body(T, index, course_page, lang=None, mini=None, topics=None):
             f'<p class="coach-todayrow" id="coach-todayrow" hidden></p>'
             f'<ul class="coach-more"><li><a href="#coach-ladder" id="coach-free">{T("coach.free")}</a></li><li><a href="yo-sekoitin.html">{T("mixer.title")}</a></li>'
             + (f'<li>{mini_box}</li>' if mini else '') + '</ul></div>'
-            f'<div role="tabpanel" id="coach-p-know" aria-labelledby="coach-tab-know" tabindex="0" hidden>'
+            f'<div role="tabpanel" id="coach-p-know" aria-labelledby="coach-tab-know" tabindex="0" hidden><h2 class="visually-hidden">{T("coach.tab_know")}</h2>'
             f'<div class="coach-sum" id="coach-sum" data-topics="{_esc(json.dumps(topics or {}, ensure_ascii=False))}"></div>'
             f'<div class="coach-views">'
             f'<details class="coach-view" id="coach-heat" hidden><summary id="coach-heat-h">{T("coach.map_h")}</summary><div class="coach-heat-body"></div></details>'
@@ -284,7 +284,7 @@ def page_body(T, index, course_page, lang=None, mini=None, topics=None):
             f'<details class="coach-view" id="coach-areas" hidden><summary>{T("coach.areas")}</summary><div class="coach-areas-body"></div></details>'
             f'<details class="coach-view" id="coach-steps" hidden><summary>{T("coach.steps_h")}</summary><div class="coach-steps-body"></div></details>'
             f'<details class="coach-view" id="coach-mistakes" hidden><summary>{T("coach.mistakes_h")}</summary><div class="coach-mistakes-body"></div></details></div></div>'
-            f'<div role="tabpanel" id="coach-path" aria-labelledby="coach-tab-plan" tabindex="0" hidden><div class="coach-path-body"></div></div></div>'
+            f'<div role="tabpanel" id="coach-path" aria-labelledby="coach-tab-plan" tabindex="0" hidden><h2 class="visually-hidden">{T("coach.tab_plan")}</h2><div class="coach-path-body"></div></div></div>'
             f'<section class="coach-settings" id="coach-settings" aria-labelledby="coach-settings-h" hidden><h2 id="coach-settings-h">{T("coach.set_h")}</h2>'
             f'<div class="coach-set-body" id="coach-set"></div><div class="coach-data" id="coach-data"></div>'
             f'<p><a href="#harjoittele" id="coach-setback">&larr; {T("coach.go")}</a></p></section></div>'

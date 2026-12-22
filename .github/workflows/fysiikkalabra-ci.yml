@@ -825,12 +825,24 @@ jobs:
       - uses: actions/checkout@v4
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"   # the container runs as root; the checkout belongs to the runner's user
         working-directory: .
+<<<<<<< ours
       - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12; the browser is the image's
       - run: python scripts/test_esitykset.py
       - name: the catalogue of the presentations (cards equal presentations, planted faults, dates, previews in a browser; work queue 87.3)
         run: python scripts/test_esitykset_katalogi.py
 
   figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); two jobs (--shard i/2) until 2026-12-15 (work queue 83 --shard: one of two took 20 minutes in a pull request run), now three (--shard i/3), each page in exactly one
+=======
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: python --version && python -m pip --version && python -m pip install -r requirements-ci.txt   # the container's own Python 3.12 (actions/setup-python's build does not run in it); the browser and its system packages are in the image (the Playwright version requirements-ci.txt pins)
+      - run: python scripts/build.py --all && python scripts/build.py   # preview/ (every lesson) and site/ (the published ones; it is not committed fresh any more, work queue 0g PR 2)
+      - name: submission and grading trial, FY3-1 (Lataa ratkaisut, Apps Script import and grading view against a mock; teacher 2026-11-05)
+        run: python scripts/palautus_tasks.py && python scripts/test_palautus.py && python scripts/test_luokka.py && python scripts/test_tehty.py && python scripts/test_koko.py && python scripts/test_kaikki.py && python scripts/test_edistyminen.py && python scripts/test_valmentaja_log.py && python scripts/test_valmentaja_coach.py && python scripts/test_axe.py && python scripts/test_kirjasto.py && python scripts/test_valmentaja_steps.py && python scripts/test_long_check.py && python scripts/test_valmentaja_polku.py && python scripts/test_koetila.py && python scripts/test_rutiini_selain.py && python scripts/test_fy9_start.py && python scripts/test_lahtotaso.py && python scripts/test_oikotiet.py && python scripts/test_itsearviointi.py && python scripts/test_rasti.py && python scripts/test_onnenpyora.py   # test_onnenpyora.py (76.2): the lucky wheel of the classroom screen; also cmp of kiviruukki-classroom-screen.html with tyokalut/luokkanaytto.html
+      - name: a course unit's translation through translate_kit, the checks, the reviews and the build (nothing is published)
+        run: python scripts/test_unit_i18n.py
+  figrow:   # test_fig_row.py: one browser, one page after another, 19-28 minutes as a step of checks-2 until 2026-12-03 (B 196); now two jobs (--shard i/2), each page in exactly one
+>>>>>>> theirs
     name: figure units ${{ matrix.shard }} (scripts/test_fig_row.py)
     needs: [mode, plan]
     if: needs.mode.outputs.mode == 'full'

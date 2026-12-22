@@ -365,7 +365,7 @@ with sync_playwright() as pw:
             lad_ = p.locator("#coach-ladder .coach-ladder")
             expect(f"{lang} {w}px: the ladder has a topic choice and a card for every tier the topic has, in the order Rutiini, Perus, YO-tyyli, with the dots as text and one current",
                    lad_.is_visible() and lad_.locator("select").count() == 1 and lad_.locator("select option").count() == len(idx["units"])
-                   and 1 <= lad_.locator("li.coach-rung").count() <= 3 and lad_.locator("li.coach-rung h4").all_inner_texts() == [T["tier_" + str(n)] for n in (1, 2, 3) if T["tier_" + str(n)] in lad_.locator("li.coach-rung h4").all_inner_texts()]
+                   and 1 <= lad_.locator("li.coach-rung").count() <= 3 and lad_.locator("li.coach-rung h3").all_inner_texts() == [T["tier_" + str(n)] for n in (1, 2, 3) if T["tier_" + str(n)] in lad_.locator("li.coach-rung h3").all_inner_texts()]
                    and lad_.locator("li.coach-rung[aria-current]").count() == 1 and all(re.fullmatch(r"\d/5 .+", x) for x in lad_.locator(".coach-rung-n").all_inner_texts()), lad_.inner_text()[:200])
             expect(f"{lang} {w}px: nothing is locked: every tier card has a link to a task of that tier", all(lad_.locator("li.coach-rung").nth(i).locator("a.coach-go").get_attribute("href") for i in range(lad_.locator("li.coach-rung").count())))
             lad_.locator("select").select_option(index=3)
