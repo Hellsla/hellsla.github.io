@@ -47,7 +47,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa, joten moni atomi lä
 **Järkevyys:** Raja $1{,}1\,\mu\text{m}$ on lähi-infrapunassa, ja piikennoilla kuvataankin myös lähi-infrapunaa. Kynnys on sama ajatus kuin valosähköisessä ilmiössä: ratkaisevaa on yhden fotonin energia, ei valon voimakkuus.
 
 ### Hyväksytään myös
-- a-kohdan siirtymät voi tunnistaa myös laskemalla kuvan tasojen erotuksista aallonpituudet $559\,\text{nm}$ ja $629\,\text{nm}$ ja vertaamalla niitä annettuihin aallonpituuksiin. Täyttää rastin *Laskin kummankin värin fotonin energian ($2{,}22$ …*.
+- a-kohdan siirtymät voi tunnistaa myös laskemalla kuvan tasojen erotuksista aallonpituudet $559\,\text{nm}$ ja $629\,\text{nm}$ ja vertaamalla niitä annettuihin aallonpituuksiin. Täyttää rastin *Laskin kummankin värin fotonin energian …*.
 - Energiat voi laskea elektronivoltteina vakiolla $hc = 1240\,\text{eV}\cdot\text{nm}$, kun se on johdettu annetuista vakioista. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
 - b-kohdan vastaukseksi hyväksytään $1190$ ja $1200$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
@@ -411,7 +411,7 @@ Suhteella $1 : 6$ neutroneista hajoaa vain noin $14\,\%$, suhteella $1 : 5$ noin
 **Kaava:** $N = N_0 \left(\tfrac{1}{2}\right)^{t / T_{1/2}}$, josta $N_0 = N \cdot 2^{t / T_{1/2}}$, ja osuus $\dfrac{N_{0,235}}{N_{0,235} + N_{0,238}}$
 **Muunnokset:** Ei tarvita, koska kaikki ajat ovat vuosina.
 **Sijoitus:** $\dfrac{t}{T_{235}} = \dfrac{2{,}0 \cdot 10^{9}\,\text{a}}{7{,}04 \cdot 10^{8}\,\text{a}} = 2{,}841$ ja $\dfrac{t}{T_{238}} = \dfrac{2{,}0 \cdot 10^{9}\,\text{a}}{4{,}47 \cdot 10^{9}\,\text{a}} = 0{,}447$. $N_{0,235} = 0{,}720 \cdot 2^{2{,}841} = 0{,}720 \cdot 7{,}17 = 5{,}16$ ja $N_{0,238} = 99{,}274 \cdot 2^{0{,}447} = 99{,}274 \cdot 1{,}364 = 135{,}4$. Osuus on $\dfrac{5{,}16}{5{,}16 + 135{,}4} = 0{,}0367$.
-**Vastaus:** $2{,}0$ miljardia vuotta sitten uraanista noin $3{,}7\,\%$ oli uraani-235:tä. Osuus oli sama kuin nykyisten kevytvesireaktorien rikastetussa polttoaineessa, joten tavallinen vesi riitti hidastimeksi ja ketjureaktio oli mahdollinen. Nyt luonnonuraanissa on vain $0{,}72\,\%$ uraani-235:tä, eikä ketjureaktio kevyen veden kanssa onnistu.
+**Vastaus:** Uraanista oli $2{,}0$ miljardia vuotta sitten noin $3{,}7\,\%$ uraani-235:tä. Osuus oli sama kuin nykyisten kevytvesireaktorien rikastetussa polttoaineessa, joten tavallinen vesi riitti hidastimeksi ja ketjureaktio oli mahdollinen. Nyt luonnonuraanissa on vain $0{,}72\,\%$ uraani-235:tä, eikä ketjureaktio kevyen veden kanssa onnistu.
 **Järkevyys:** Uraani-235:stä on kulunut lähes kolme puoliintumisaikaa, joten sitä oli noin seitsemän kertaa nykyistä enemmän, uraani-238:aa vain noin kolmanneksen nykyistä enemmän, koska sen puoliintumisajasta on kulunut vajaa puolet. Osuuden kasvu noin viisinkertaiseksi on siis järkevä. Kaksi merkitsevää numeroa, kuten iässä $2{,}0 \cdot 10^{9}\,\text{a}$.
 
 ### b)
