@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 71f79d25cd6aa96b
+CONTENT-HASH: 4d9946531db2084c
 
 ## Blocking
 - None.
 
 ## Polish
-- [Minor] for science: "140 min" is stated to have 3 significant figures; the trailing zero does not show it.
+- [Minor] content/fi-easy — the situation now holds two definitions before the question and is long — keep "Aktiivisuus kertoo ..." only where space allows or move it to the principle step.
 
 ## Checked
-- 390 px captures, fi/en/fi-easy, solution open: puoliintumisaika-kahdeksasosa, puoliintumisaika-kuudestoistaosa, puoliintumisaika-neljasosa, puoliintumisaika-puoliintumisaika.
-- 360 px: a selection of captures viewed; 360 px overflow run (scratchpad cap.py) for all nine templates, one instance per variant and language.
-- Layout, picture against text, notation, units, decimal marks, language.
+- Round 2 delta (diff from 923a5309), rebuilt captures with solution open.
+- added decay sentence and definitions; all variants at 390 px in fi, en and fi-easy.
 
 ## Scores
 illustrations n/a · typography 4 · Finnish 4 · accessibility 4

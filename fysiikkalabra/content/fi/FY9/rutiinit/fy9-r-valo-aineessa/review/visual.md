@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6157c22039c04637
+CONTENT-HASH: 7ee0cd17f59f29e6
 
 ## Blocking
 - None.
 
 ## Polish
-- [Minor] variant vedessa, fy9-magnetismi-valo-rajakulma.webp — the picture teaches the critical angle and total reflection, but the question is about the wavelength in water — use it as scene setting only, or replace it with a wavefront picture later.
+- [Minor] variant kuituaika, last step — "noin 37,7 · 5 µs" is left uncalculated, so the comparison is left to the reader — add the product (≈ 190 µs).
+- [Minor] variant vedessa, fy9-magnetismi-valo-rajakulma.webp — the picture still shows total reflection, not wavelength — scene setting only.
 
 ## Checked
-- 390 px captures, fi/en/fi-easy, solution open: valo-aineessa-kuituaika, valo-aineessa-vedessa.
-- 360 px: a selection of captures viewed; 360 px overflow run (scratchpad cap.py) for all nine templates, one instance per variant and language.
-- Layout, picture against text, notation, units, decimal marks, language.
+- Round 2 delta (diff from 923a5309), rebuilt captures with solution open.
+- new derivation and reasonableness text; all variants at 390 px in fi, en and fi-easy and 360 px; no overflow.
 
 ## Scores
 illustrations 3 · typography 4 · Finnish 4 · accessibility 4

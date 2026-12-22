@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4f9fba72b2fc89e4
+CONTENT-HASH: d9d61d50a67968a6
 
 ## Blocking
 None.
 
 ## Polish
-- `virta`/`pituus` Järkevyys says 'koejohtimelle' and 'pöydällä tehtävään kokeeseen' also in the motor context.
-- `voima` at 360 px: the Sijoitus line wraps between 44 and $10^{-3}\,\text{T}$, splitting one quantity.
+- `voima` at 360 px: the Sijoitus line wraps between $10^{-2}\,\text{m}$ and the last factor; acceptable, each quantity stays whole.
 
 ## Checked
-One skill, one question per variant; seven steps, symbolic before numbers; fi, fi-easy and en read step by step (same formulas and variants); error feedback read against each error formula; 360 px captures sampled, not every variant. Unit-conversion feedback gives the conversion, not the answer; fi-easy explains homogeneous field, perpendicularity and flux density.
+Round 2 delta (diff from 923a5309, fi, fi-easy, en); one skill per card, feedback unchanged; rebuilt 360 px captures sampled. Järkevyys no longer mentions a bench experiment in the motor context; fi-easy force sentence is clearer.

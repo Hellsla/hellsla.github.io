@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a951e4e273910cab
+CONTENT-HASH: 40dd8d2a6230e662
 
 ## Blocking
 - None.
@@ -8,9 +8,8 @@ CONTENT-HASH: a951e4e273910cab
 - None.
 
 ## Checked
-- 390 px captures, fi/en/fi-easy, solution open: valon-taajuus-aallonpituus, valon-taajuus-taajuus.
-- 360 px: a selection of captures viewed; 360 px overflow run (scratchpad cap.py) for all nine templates, one instance per variant and language.
-- Layout, picture against text, notation, units, decimal marks, language.
+- Round 2 delta (diff from 923a5309), rebuilt captures with solution open.
+- 'tyhjiössä / in vacuum' additions; all variants at 390 px in fi, en and fi-easy.
 
 ## Scores
 illustrations n/a · typography 4 · Finnish 4 · accessibility 4

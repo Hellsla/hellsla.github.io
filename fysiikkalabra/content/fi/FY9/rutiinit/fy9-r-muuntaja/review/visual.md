@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7eda486a712e606e
+CONTENT-HASH: dd53c22c4603d813
 
 ## Blocking
 - None.
 
 ## Polish
-- [Minor] content/fi i2 — "muuntajasta, jossa kulkee vaihtovirta" is clumsy — "Halogeenilamppu saa vaihtovirran ideaalisesta muuntajasta.".
+- None.
 
 ## Checked
-- 390 px captures, fi/en/fi-easy, solution open: muuntaja-i2, muuntaja-u1, muuntaja-u2.
-- 360 px: a selection of captures viewed; 360 px overflow run (scratchpad cap.py) for all nine templates, one instance per variant and language.
-- Layout, picture against text, notation, units, decimal marks, language.
+- Round 2 delta (diff from 923a5309), rebuilt captures with solution open.
+- new situation and significant-figure wording; i2 and u1 at 390 px in all three languages.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

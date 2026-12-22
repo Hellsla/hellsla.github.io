@@ -1,16 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 3315d4eced9d17ce
+VERDICT: PASS
+CONTENT-HASH: 54e3e61d32be65d4
 
 ## Blocking
-- [Major] induktiojannite-kentta-{fi,en,fi-easy}-360 — the substitution box scrolls sideways; the unit T at the end of the numerator is cut off (cap.py also reports OVERFLOW eq-chain) — essential notation is hidden on a phone, and this breaks the no-sideways-formula rule — narrow the line, e.g. $|e|=N\cdot A\cdot\dfrac{\Delta B}{\Delta t}$ form: $512\cdot37\cdot10^{-4}\,\text{m}^2\cdot\dfrac{84\cdot10^{-3}\,\text{T}}{87\cdot10^{-3}\,\text{s}}$, in all three languages, and re-capture at 360 px.
+- None.
 
 ## Polish
-- [Minor] content/fi-easy — "magneettivuo (kenttää kierroksen läpi)" is loose Finnish — "magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi)".
+- None.
 
 ## Checked
-- 390 px captures, fi/en/fi-easy, solution open: induktiojannite-aika, induktiojannite-kentta, induktiojannite-vuo.
-- 360 px: a selection of captures viewed; 360 px overflow run (scratchpad cap.py) for all nine templates, one instance per variant and language.
-- Layout, picture against text, notation, units, decimal marks, language.
+- Round 2 delta (diff from 923a5309), rebuilt captures with solution open.
+- new unit-conversion box and substitution; all variants at 390 px in fi, en and fi-easy and 360 px; no clipping or sideways scroll, the unit T·m² is fully visible (round 1 finding closed).
 
 ## Scores
-illustrations n/a · typography 3 · Finnish 4 · accessibility 3
+illustrations n/a · typography 4 · Finnish 4 · accessibility 4

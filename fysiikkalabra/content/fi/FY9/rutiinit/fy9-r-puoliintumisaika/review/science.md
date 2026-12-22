@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 71f79d25cd6aa96b
+CONTENT-HASH: 4d9946531db2084c
 
 ## Blocking
 - None.
 
 ## Polish
-- `kahdeksasosa`, context `sairaala`: in a patient the activity also falls because the body excretes the tracer. The answer is right for the tracer's own decay; "merkkiaineen aktiivisuus" with "vain radioaktiivisen hajoamisen takia" would remove the ambiguity.
+- None.
 
 ## Checked
+- Round 2 (delta since 923a5309): The patient context now says that only radioactive decay is counted (all three languages), which resolves the round 1 remark. fi-easy definitions of half-life and activity (nuclei decaying per second) are right.
+- After the change I rebuilt the table and re-ran my script; the results below hold for the current version.
 - Hand tests: all 20 recomputed with my own SI formulas; all agree.
 - Rows: 1200 rows; the check 3·T½ ≈ t holds in all. No answer or rounding differs from mine.
 - Error values: each computed from the mistake its feedback describes; every row agrees, and none lies within 2 % of the right answer. Feedback in fi, en and fi-easy describes that mistake and gives the right correction.

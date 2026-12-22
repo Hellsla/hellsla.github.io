@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: af144a807ed85430
+CONTENT-HASH: 0872f061c429e851
 
 ## Blocking
 None.
 
 ## Polish
-- kauemmas/lahemmas `vaarin-pain` feedback states the whole fraction (old distance on top, new below), so little is left to think about. Better: ask which way the dose rate should change.
-- fi-easy: 'kertyy tunnissa' defines dose rate through an hour; 'aikayksikössä' is exact.
+- `vaarin-pain` feedback states the whole fraction; asking which way the dose rate should change would leave more to the student.
 
 ## Checked
-One skill, one question per variant; seven steps, symbolic before numbers; fi, fi-easy and en read step by step (same formulas and variants); error feedback read against each error formula; 360 px captures sampled, not every variant. Figure legible at 360 px and does not disclose the answer; reasonableness step checks direction.
+Round 2 delta (diff from 923a5309, fi, fi-easy, en); one skill per card, feedback unchanged; rebuilt 360 px captures sampled. Sijoitus now starts with the ratio it computes; fi-easy 'aikayksikössä' fixed.

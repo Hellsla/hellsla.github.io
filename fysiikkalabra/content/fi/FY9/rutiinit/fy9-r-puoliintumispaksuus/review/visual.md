@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 201e6400943960b6
+CONTENT-HASH: 1af8f7a3ad392e01
 
 ## Blocking
 - None.
 
 ## Polish
-- [Minor] content/fi-easy, variant puoliintumispaksuus — the definition sits inside the bold question after it — move the definition sentence into the situation.
+- None.
 
 ## Checked
-- 390 px captures, fi/en/fi-easy, solution open: puoliintumispaksuus-kahdeksasosa, puoliintumispaksuus-kuudestoistaosa, puoliintumispaksuus-neljasosa, puoliintumispaksuus-puoliintumispaksuus.
-- 360 px: a selection of captures viewed; 360 px overflow run (scratchpad cap.py) for all nine templates, one instance per variant and language.
-- Layout, picture against text, notation, units, decimal marks, language.
+- Round 2 delta (diff from 923a5309), rebuilt captures with solution open.
+- definition moved into the situation; puoliintumispaksuus and neljäsosa at 390 px in all three languages.
 
 ## Scores
 illustrations n/a · typography 4 · Finnish 4 · accessibility 4

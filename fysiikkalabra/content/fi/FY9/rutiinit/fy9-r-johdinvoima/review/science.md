@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4f9fba72b2fc89e4
+CONTENT-HASH: d9d61d50a67968a6
 
 ## Blocking
 - None.
 
 ## Polish
-- `virta` and `pituus`, context `moottori`: the check speaks of a test wire ("koejohtimelle") and a bench experiment, but the situation is a motor coil; neutral wording would fit all contexts.
-- fi-easy `virta`/`pituus`: "johtimen tähän osaan" has no earlier reference; "kentässä olevaan osaan" is unambiguous.
+- None.
 
 ## Checked
+- Round 2 (delta since 923a5309): The checks no longer mention a test wire or bench experiment, so they fit the motor context; fi-easy says "kentässä olevaan osaan". Both round 1 remarks are resolved. The substitution row of `voima` has only new grouping: same factors and units.
+- After the change I rebuilt the table and re-ran my script; the results below hold for the current version.
 - Hand tests: all 12 recomputed with my own SI formulas; all agree.
 - Rows: 900 rows; 1.6–99 mN, 0.50–15 A, 3.0–60 cm; all forces below 1 N as the text says. No answer or rounding differs from mine.
 - Error values: each computed from the mistake its feedback describes; every row agrees, and none lies within 2 % of the right answer. Feedback in fi, en and fi-easy describes that mistake and gives the right correction.

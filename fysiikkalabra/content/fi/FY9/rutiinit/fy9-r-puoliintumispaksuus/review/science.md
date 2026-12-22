@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 201e6400943960b6
+CONTENT-HASH: 1af8f7a3ad392e01
 
 ## Blocking
 - None.
@@ -8,6 +8,8 @@ CONTENT-HASH: 201e6400943960b6
 - None.
 
 ## Checked
+- Round 2 (delta since 923a5309): fi-easy only: the definition of the half-value thickness moved from the question to the situation; same correct wording.
+- After the change I rebuilt the table and re-ran my script; the results below hold for the current version.
 - Hand tests: all 20 recomputed with my own SI formulas; all agree.
 - Rows: All rows (118, 107, 118 and 291; the grids are small); 3·d½ ≈ d holds in all. No answer or rounding differs from mine.
 - Error values: each computed from the mistake its feedback describes; every row agrees, and none lies within 2 % of the right answer. Feedback in fi, en and fi-easy describes that mistake and gives the right correction.
