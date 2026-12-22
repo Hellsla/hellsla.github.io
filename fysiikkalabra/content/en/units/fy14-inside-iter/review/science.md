@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b501361005d1dd83
+CONTENT-HASH: 2ba84a770eaa9715
 
 ## Blocking
 None.
 
 ## Polish
-- The `prior` line "A magnetic field exerts a force only on moving charges, which is why a magnetic field can hold a plasma" gives a loose reason. The confinement comes from the force being perpendicular to the velocity, so charges gyrate about the field lines and cannot cross them freely. That a field acts only on moving charges is not by itself the mechanism. Suggested wording: "…only on moving charges, and the force is perpendicular to the velocity, so charged particles spiral along field lines; this is why…". It is not wrong, because plasma particles are charged and moving.
+None.
 
 ## Checked
-- I read the diff: the added Key idea sentence that separates the fusion gain Q from the reaction Q, and the reworded `prior` line.
-- The reaction energy Q = 17.6 MeV is the symbol and value used in *Fusion reactions* (worked example, "Q = 17.6 MeV") and in *Binding energy* ("the Q-value"). So the cross-reference is accurate.
-- The sentence says rightly that the fusion gain Q is a ratio of two powers, P_fusion/P_heating, and is dimensionless. This is consistent with the Formula section.
-- The unchanged figures that the paragraph leads into still hold: JET 16/24 = 0.67, and ITER 500/50 = 10. The alpha power is 500·3.5/17.6 = 99 MW, about twice the 50 MW of heating, and 3.5/17.6 is about one fifth.
-- The rest of the unit is unaffected.
+- Delta review of one word: "Add one sentence to your notes:" is now "Add one sentence to your notebook:" (`git diff f811d9ee HEAD`; nothing else in the unit changed). No physics, number or answer is affected. The points below are from the previous PASS (content hash 1d7afcfb7964b74e) and still hold.
+- Delta: only the reflection line in "4. Explain and argue", read against the guardrails and this unit's theory text.
+- "ITER will produce no electricity" agrees with the theory, the misconception and the summary.
+- A second requirement can always be named from the theory: more electricity than the whole plant uses, months of operation, tritium breeding, materials that survive neutron damage, a price people will pay. The model answer lists three.
+- The original task, model answer and criteria are unchanged.

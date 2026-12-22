@@ -1,7 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c9173d86883a5bba
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 31008a6234bba05e
 
-1. Blocking: none
-   All boxes otherwise render cleanly: no overflow at 390 or 1280 px, answer opens inside the box, math renders (no raw $ or \n), consistent look and spacing.
-2. Checked: preview/en/fy14-tokamak-stellarator.html, every Stop and think box with all details open, clipped context captures at 390 px and 1280 px (page overflow test, no overflow). Built with scripts/screenshot.py (review/shots/ contact sheets generated).
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta review from the PASS at f811d9ee: only change is "your notes" to "your notebook" in the task 4 prompt.
+- Capture opened (stamp matches the hash): fy14-tokamak-stellarator-stage-tarkista-1280-2.
+- New wording renders; no clipping or overflow. Other content and scores carried over, not re-judged.
+
+## Scores
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
