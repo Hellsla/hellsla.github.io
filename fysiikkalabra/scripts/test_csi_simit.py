@@ -53,7 +53,7 @@ def page_of(name, site):
     (site / f"{name}.html").write_text(
         '<!doctype html><html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         '<link rel="stylesheet" href="vendor/katex/katex.min.css"><link rel="stylesheet" href="site.css">'
-        '<script src="vendor/katex/katex.min.js"></script><script src="vendor/katex/contrib/auto-render.min.js"></script></head><body><main>'
+        '<script src="vendor/katex/katex.min.js"></script><script src="vendor/katex/contrib/auto-render.min.js"></script></head><body><main style="max-width:753px;margin:auto">'
         f'<script id="fl-strings" type="application/json">{block}</script><section id="sim"><div id="sim-root" data-base="sims/csi/{name}/"></div>'
         f'<script src="vendor/p5.min.js"></script><script src="sim-embed.js"></script>{model}<script src="sims/csi/{name}/sim.js"></script></section></main></body></html>')
     return (site / f"{name}.html").as_uri()
@@ -93,6 +93,9 @@ def main(shots=None):
                 tex = page.evaluate(TEX_JS)
                 check(not tex, f"{name} {width} px KaTeX labels: {tex[:5]}")
                 check(page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"{name} {width} px: no sideways scroll")
+                if name == "jaahtyminen":
+                    gap = page.evaluate("document.querySelector('#sim-root').clientWidth - document.querySelector('#sim-root canvas').getBoundingClientRect().width")
+                    check(abs(gap) <= 2, f"{name} {width} px: the drawing is as wide as its box (gap {gap} px)")
                 check(not errs, f"{name} {width} px: no page errors {errs[:3]}")
                 page.close()
         b.close()

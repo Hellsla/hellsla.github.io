@@ -31,6 +31,7 @@ new p5((p) => {
 
   p.setup = () => {
     p.createCanvas(600, 400).parent('sim-root');
+    document.getElementById('sim-root').dataset.fill = '2';               // the drawing fills a box wider than 600 px (sim-embed.js)
     readout = p.createDiv('').parent('sim-root').class('readout');                 // above the controls: the result stays next to the picture on a phone
     const controls = p.createDiv('').parent('sim-root').class('controls');
     btnPause = p.createButton(__('tauko')).parent(controls);

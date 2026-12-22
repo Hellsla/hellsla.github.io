@@ -30,9 +30,9 @@ Simulaatio `assets/sims/csi/jaahtyminen` ei ole vielä millään sivulla. `{{…
 | `aikavali` | aikaväli | aikaväli | time range |
 | `lampoa` | lämpöä | lämpöä | heat |
 
-## Kuvat (390 ja 1280 px)
+## Kuvat (390, 1280 ja 1920 px)
 
-`alku`: lähtötila; `ln`: logaritminen kuvaaja; `ei-ylarajaa`: lukema ympäristön epävarmuuden sisällä. Tiedostot `<nimi>-<leveys>.webp` tässä kansiossa.
+`alku`: lähtötila; 1280 ja 1920 px on otettu yksikkösivulta (simulaatio kokeen vieressä), 390 px pelkästä simulaatiosta; `ln`: logaritminen kuvaaja; `ei-ylarajaa`: lukema ympäristön epävarmuuden sisällä. Tiedostot `<nimi>-<leveys>.webp` tässä kansiossa.
 
 ## Luvulle CSI.03 (tiedekatselmointi)
 

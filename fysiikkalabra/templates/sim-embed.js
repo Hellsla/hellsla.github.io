@@ -285,7 +285,8 @@
           const el = root();
           if (!el || !p.canvas) return;
           const big = el.closest && el.closest('#sim.sim-expanded');   // enlarged (part below): as large as the window allows (site.css keeps it on screen)
-          const w = Math.min(big ? 5 * W : W, el.clientWidth || W);
+          const fill = Number((document.getElementById('sim-root') || el).dataset.fill) || 1;   // el is the canvas's own wrapper
+          const w = Math.min(big ? 5 * W : W * fill, el.clientWidth || W);   // data-fill="2": a sim that grows with a wider box, up to that many times 600 px
           if (big) el.style.setProperty('--sim-ar-x', (W / H).toFixed(4));
           const ns = Math.max(0.3, w / W);
           if (Math.abs(ns - s) < 0.002 && p.height === Math.round(H * s)) return;
