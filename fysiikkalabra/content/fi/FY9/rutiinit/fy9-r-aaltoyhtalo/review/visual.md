@@ -1,13 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: bf4151b9fe67fb9a
+VERDICT: PASS
+CONTENT-HASH: 67c68187d43a5f3e
 
 ## Blocking
-- [Major] content/en/FY9/rutiinit/fy9-r-aaltoyhtalo.json, variants ay-aallonpituus and ay-taajuus, Formula step: Finnish "joten" shows in the English solution. Replace with ", so".
-- [Major] Figure fy9-aallot-hero.webp, variant ay-aallonpituus, context kaiutin (all languages): the text says the tone comes from a loudspeaker, but the picture and kuva_alt show a whistle on the lifeguard's chair. Text and picture contradict each other. Drop the figure, or replace the kaiutin context with a whistle context.
+None.
 
 ## Polish
-- [Minor] en nimi "The wave equation" normally means the differential equation; use "Wave speed, frequency and wavelength".
+None.
 
 ## Checked
-- brief/aaltoyhtalo-360.png (fi, en, fi-easy, solution open); sheet0-2.png (fi, 390 px, closed, all variants of this template); fi, en, fi-easy language JSON.
-- Overflow and KaTeX errors: taken from the caller's script result, not re-run.
+- Round 2. Round-1 items fixed: EN "joten" is now ", so"; the kaiutin context is replaced by a whistle context that matches the figure; EN title corrected.
+- brief/aaltoyhtalo-360.png (fi, en, fi-easy, solution open); sheet0-2.png (all variants of this template, fi, solution open); diff of the language JSON since 2595b870.
+- Overflow and KaTeX errors: caller's script result, not re-run. Unit A·h is a known limitation.

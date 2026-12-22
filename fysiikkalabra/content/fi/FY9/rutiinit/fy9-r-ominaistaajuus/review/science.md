@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 16a6e619a11d3af0
+CONTENT-HASH: a2726225010d1d59
+
+Round: 2
 
 ## Blocking
 None.
 
 ## Polish
-- om-avoin: the figure shows the open pipe's fundamental (one node), while the task asks for the second natural frequency. Not wrong, but a figure or alt text saying "perustaajuus" would avoid reading half a wavelength from it.
+None.
 
 ## Checked
-- All 12 hand-computed tests and all 900 table rows (answers and both error values per row) recomputed from the task data in SI units with my own formulas: 0 differences.
-- Each error formula compared with its feedback in fi, en and fi-easy: the described mistake produces the value.
-- Principle, formula, conversions, substitution and check line read in fi, en and fi-easy; all mathematics is identical in the three languages.
-- String: both ends nodes, lambda = 2L; open pipe second mode lambda = L; closed pipe lambda = 4L: correct, also in the figure.
-- Guitar 250–341 Hz, violin 379–656 Hz, flute length 0.60–0.66 m, test tube 12–18 cm: realistic.
+- Diff since round 1 read in the template JSON and in fi, en and fi-easy; the mathematics is identical in the three languages.
+- All 12 hand-computed tests and all 900 rows of the regenerated table (answers and both error values) recomputed with my own formulas: 0 differences.
+- The figure of the fundamentals is removed, so nothing suggests half a wavelength for the second natural frequency of the open pipe.
+- Changed feedback (om-yksi-s in fi, om-nelja in fi-easy) is correct.

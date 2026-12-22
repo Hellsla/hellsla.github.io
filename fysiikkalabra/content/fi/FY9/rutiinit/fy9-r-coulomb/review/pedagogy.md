@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 57e27bc150306c78
+CONTENT-HASH: 7a48b51d9b674726
 ## Blocking
 - None.
 ## Polish
-- Reasonableness step (all languages) is not a check: "the force is small" holds for rows up to 818 mN. Compare instead with, for example, the weight of a small mass.
-- Substitution step lists values after "kun" without putting them into the fraction; sibling templates show a substituted expression.
+- Substitution lists values after "kun" without putting them into the fraction; sibling templates show a substituted expression.
 ## Checked
-- Checked: template JSON, fi/en/fi-easy texts, one skill per card, feedback (no answer given, no blame), solution steps, chapter fit, row sample and captures where needed. Retrieval, pressure and counter are shared page behaviour and unchanged.
+- Round 2: diff of template and fi/en/fi-easy texts, captures where needed. Changes: centre distance, unit notation, symbolic substitution, new reasonableness comparison (all sampled maxima are under 1 N), styrofoam balls.
+- Skill per card, feedback without answer or blame, solution steps and chapter fit as before.

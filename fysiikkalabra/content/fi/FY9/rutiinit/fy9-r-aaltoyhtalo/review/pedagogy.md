@@ -1,8 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: bf4151b9fe67fb9a
+VERDICT: PASS
+CONTENT-HASH: 67c68187d43a5f3e
 ## Blocking
-- en, `content/en/FY9/rutiinit/fy9-r-aaltoyhtalo.json`, ay-aallonpituus and ay-taajuus: the Formula step contains Finnish. Replace "joten" with "so" (and "ja" with "and"). The captures show this to English readers.
+- None.
 ## Polish
 - fi principle (ay-nopeus): "jaksoja on sekunnissa taajuuden ilmaisema määrä" is heavy; fi-easy wording is clearer.
 ## Checked
-- Checked: template JSON, fi/en/fi-easy texts, one skill per card, feedback (no answer given, no blame), solution steps, chapter fit, row sample and captures where needed. Retrieval, pressure and counter are shared page behaviour and unchanged.
+- Round 2: diff of template and fi/en/fi-easy texts, captures where needed. Round-1 blocking (en "joten") fixed. New allas context matches the pool picture; the loudspeaker context is gone.
+- Skill per card, feedback without answer or blame, solution steps and chapter fit as before.

@@ -1,12 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: ed5bf9c40e6c4479
+VERDICT: PASS
+CONTENT-HASH: f021a4ffb47a9227
 
 ## Blocking
-- [Major] fi and en, kv-kentta, Muunnokset step: "Tulos $1\,\text{N/C}=1\,\text{V/m}$." is not a sentence, and "The result has 1 N/C = 1 V/m" does not make sense. Write "Lisäksi $1\,\text{N/C}=1\,\text{V/m}$." and "Also, $1\,\text{N/C}=1\,\text{V/m}$."
+None.
 
 ## Polish
-- [Minor] 360 px, kv-kentta check: the line breaks between "128 ·" and "10^3 V/m", splitting a number from its power of ten. Break before the number (aligned two-line display).
+- [Minor] 360 px, kv-kentta check breaks between "·" and 10^3 V/m.
+- [Minor] fi-easy Muunnokset step repeats the heading ("Muunnokset. Muunnokset:" or "Muunnos:"); drop the second word.
 
 ## Checked
-- brief/kenttavoima-360.png (fi, en, fi-easy, solution open); sheet0-2.png (fi, 390 px, closed, all variants of this template); fi, en, fi-easy language JSON.
-- Overflow and KaTeX errors: taken from the caller's script result, not re-run.
+- Round 2. Round-1 item fixed: "Lisäksi" and "Also" sentences.
+- brief/kenttavoima-360.png (fi, en, fi-easy, solution open); sheet0-2.png (all variants of this template, fi, solution open); diff of the language JSON since 2595b870.
+- Overflow and KaTeX errors: caller's script result, not re-run. Unit A·h is a known limitation.

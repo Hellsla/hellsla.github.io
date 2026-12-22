@@ -1,9 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: eba7faa85de6f3d5
+VERDICT: PASS
+CONTENT-HASH: 154042f2afa84a9c
 ## Blocking
-- en, `content/en/FY9/rutiinit/fy9-r-napajannite.json`, nj-virta ("joten") and nj-jannite ("ja", "joten"): the Formula step contains Finnish. Replace "joten" with "so" (and "ja" with "and"). The captures show this to English readers.
+- None.
 ## Polish
-- 360 px: the two stacked fractions in the nj-jannite Formula step crowd each other; put the result on its own line.
-- en uses both "electromotive force" and "source voltage" for lähdejännite.
+- None.
 ## Checked
-- Checked: template JSON, fi/en/fi-easy texts, one skill per card, feedback (no answer given, no blame), solution steps, chapter fit, row sample and captures where needed. Retrieval, pressure and counter are shared page behaviour and unchanged.
+- Round 2: diff of template and fi/en/fi-easy texts, captures where needed. Round-1 blocking (en "joten", "ja") fixed. The circuit picture is removed, the formula step no longer crowds, and en uses "source voltage".
+- Skill per card, feedback without answer or blame, solution steps and chapter fit as before.

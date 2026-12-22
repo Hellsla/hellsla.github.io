@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ed5bf9c40e6c4479
+CONTENT-HASH: f021a4ffb47a9227
+
+Round: 2
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy, principle: "Sähkökenttä työntää varausta" covers only one direction; "kohdistaa varaukseen voiman" fits both signs.
-- Check lines say the result "antaa" the given value; with a rounded answer use "noin" / "about", as in the other templates.
+- fi-easy, principle: "työntää" covers only one direction; "kohdistaa varaukseen voiman" fits both signs.
+- Check lines: use "noin" / "about" with a rounded answer.
 
 ## Checked
-- All 12 hand-computed tests and all 900 table rows (answers and both error values per row) recomputed from the task data in SI units with my own formulas: 0 differences.
-- Each error formula compared with its feedback in fi, en and fi-easy: the described mistake produces the value.
-- Principle, formula, conversions, substitution and check line read in fi, en and fi-easy; all mathematics is identical in the three languages.
-- nC·kV/m = µN; fields 10–446 kV/m stay below air breakdown (3 MV/m); charges up to 45 nC fit on a small ball.
-- The electric force is asked, not the total force, so the thread and gravity do not matter.
+- Diff since round 1 read in the template JSON and in fi, en and fi-easy; the mathematics is identical in the three languages.
+- All 12 hand-computed tests and all 900 rows of the regenerated table (answers and both error values) recomputed with my own formulas: 0 differences.
+- Changed conversion line in kv-kentta: 1 µN = 10^-6 N, 1 nC = 10^-9 C, 1 N/C = 1 V/m: correct. Ranges and tests unchanged.

@@ -1,12 +1,13 @@
-VERDICT: FAIL
-CONTENT-HASH: da5cc1acf751792a
+VERDICT: PASS
+CONTENT-HASH: 6cc1b915bcdf59e0
 
 ## Blocking
-- [Major] content/en/FY9/rutiinit/fy9-r-ohmin-laki.json, Formula step (ol-virta and ol-milliampeeri): Finnish "joten" shows in the English solution. Replace with ", so".
+None.
 
 ## Polish
-- [Minor] fi-easy, ol-jannite led context: "LEDin vieressä on vastus" suggests "beside", not in series. Write "LEDin kanssa sarjaan on kytketty vastus."
+None.
 
 ## Checked
-- brief/ohmin-laki-360.png (fi, en, fi-easy, solution open); sheet0-2.png (fi, 390 px, closed, all variants of this template); fi, en, fi-easy language JSON.
-- Overflow and KaTeX errors: taken from the caller's script result, not re-run.
+- Round 2. Round-1 item fixed: EN "so". New garage/car scene (ol-virta) is textless, legible at 360 px, matches its alt text; fi-easy led context corrected.
+- brief/ohmin-laki-360.png (fi, en, fi-easy, solution open); sheet0-2.png (all variants of this template, fi, solution open); diff of the language JSON since 2595b870.
+- Overflow and KaTeX errors: caller's script result, not re-run. Unit A·h is a known limitation.

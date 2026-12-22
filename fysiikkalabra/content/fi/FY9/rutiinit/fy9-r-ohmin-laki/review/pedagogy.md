@@ -1,8 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: da5cc1acf751792a
+VERDICT: PASS
+CONTENT-HASH: 6cc1b915bcdf59e0
 ## Blocking
-- en, `content/en/FY9/rutiinit/fy9-r-ohmin-laki.json`, ol-virta and ol-milliampeeri: the Formula step contains Finnish. Replace "joten" with "so" (and "ja" with "and"). The captures show this to English readers.
+- None.
 ## Polish
-- ol-milliampeeri substitution gives amperes and the answer line jumps to mA; add "= ... A = a mA" or a factor 1000 in the substitution.
+- ol-milliampeeri substitution gives amperes and the answer line jumps to mA; add "= ... A = a mA" or a factor 1000.
 ## Checked
-- Checked: template JSON, fi/en/fi-easy texts, one skill per card, feedback (no answer given, no blame), solution steps, chapter fit, row sample and captures where needed. Retrieval, pressure and counter are shared page behaviour and unchanged.
+- Round 2: diff of template and fi/en/fi-easy texts, captures where needed. Round-1 blocking (en "joten") fixed. New garage and block-heater contexts; the winter scene gives no answer away.
+- Skill per card, feedback without answer or blame, solution steps and chapter fit as before.

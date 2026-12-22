@@ -1,9 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: 993b9838b2c411b6
+VERDICT: PASS
+CONTENT-HASH: 3fc0ac734ffc935d
 ## Blocking
-- en, `content/en/FY9/rutiinit/fy9-r-akun-kesto.json`, ak-kesto and ak-virta: the Formula step contains Finnish. Replace "joten" with "so" (and "ja" with "and"). The captures show this to English readers.
+- None.
 ## Polish
-- ak-kapasiteetti, all languages: the substitution is "I mA · t h" and the answer is in Ah, so the factor 1000 (the ak-milli error) happens invisibly. Substitute `{{i}}·10^-3 A`, as sibling templates do.
-- ak-kesto figure shows lamp and cool box connected together while the task gives one device's current.
+- None.
 ## Checked
-- Checked: template JSON, fi/en/fi-easy texts, one skill per card, feedback (no answer given, no blame), solution steps, chapter fit, row sample and captures where needed. Retrieval, pressure and counter are shared page behaviour and unchanged.
+- Round 2: diff of template and fi/en/fi-easy texts, captures where needed. Round-1 blocking (en "joten") fixed. The mA substitution now shows 10^-3; the circuit picture is replaced by a cabin scene that fits the task.
+- Skill per card, feedback without answer or blame, solution steps and chapter fit as before.

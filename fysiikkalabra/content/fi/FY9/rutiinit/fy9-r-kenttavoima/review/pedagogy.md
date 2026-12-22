@@ -1,8 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ed5bf9c40e6c4479
+CONTENT-HASH: f021a4ffb47a9227
 ## Blocking
 - None.
 ## Polish
 - None.
 ## Checked
-- Checked: template JSON, fi/en/fi-easy texts, one skill per card, feedback (no answer given, no blame), solution steps, chapter fit, row sample and captures where needed. Retrieval, pressure and counter are shared page behaviour and unchanged.
+- Round 2: diff of template and fi/en/fi-easy texts, captures where needed. Only a wording change in the kv-kentta conversion step.
+- Skill per card, feedback without answer or blame, solution steps and chapter fit as before.
