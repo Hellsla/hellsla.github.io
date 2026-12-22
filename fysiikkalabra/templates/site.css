@@ -3224,3 +3224,13 @@ body.has-daybar{padding-bottom:4.5rem}
 .kr-partners-edge{display:none}
 @media (min-width:56rem){.kr-partners-edge{display:block;float:right;margin:0 0 1rem 1.5rem;padding:0;border:0}.kr-partners-edge img{width:112px;height:112px}}
 @media print{.kr-partners-edge{display:none}}
+
+/* Kiviruukki CSI course page (local-courses.json "theme": "csi", work queue 81.2 B1, teacher 2026-12-13; docs/audits/2026-12-12-csi-suunnittelu/D2 A5):
+   graphite #2b2f36 text, navy #1f3a5f links, a restrained teal #2f6f78 for the rule and markers, on the site's cream.
+   Contrast on the cream #f7f3ec: graphite 12.2:1, navy 10.4:1, teal 5.2:1 (WCAG AA for text). Only the variables and the
+   few accents below; the site has no dark theme. Affects a page whose main has "csi-theme" and nothing else. */
+:root:has(main.csi-theme){--ink:#2b2f36;--ink-2:#4a505b;--accent:#2f6f78;--accent-deep:#1f3a5f;--accent-soft:#e6f0f1;--brand-green:#1f3a5f;--csi-teal:#2f6f78}
+.csi-theme .mod-head{padding-bottom:.75rem;border-bottom:4px solid var(--csi-teal)}
+.csi-theme h2{display:flex;align-items:center;gap:.6rem}
+.csi-theme h2::before{content:"";flex:none;width:22px;height:4px;border-radius:2px;background:var(--csi-teal)}
+.csi-theme .notice{border-color:var(--csi-teal);background:var(--accent-soft)}

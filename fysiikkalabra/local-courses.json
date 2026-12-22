@@ -726,13 +726,13 @@
     "title": "Kiviruukki CSI – Rikostekniikka ja kokeellinen luonnontiede",
     "subtitle": "Havaitse. Mittaa. Mallinna. Perustele.",
     "school": "Kiviruukin lukio",
-    "status": "planning",
-    "hidden": true,
+    "status": "pilot",
+    "theme": "csi",
     "language": "fi",
     "sessions": 23,
-    "description": "Kiviruukki CSI on suunniteltu rikostekniikan ja kokeellisen luonnontieteen kurssi, jossa fysiikan, kemian ja biologian mittauksia käytetään todisteiden tulkintaan. Laajuus ja sisältö ovat suunniteltuja ja vahvistettavia.",
+    "description": "Kiviruukki CSI on suunniteltu rikostekniikan ja kokeellisen luonnontieteen kurssi, jossa fysiikan, kemian ja biologian mittauksia käytetään todisteiden tulkintaan.",
     "chapters": [
-      {"title": "Kurssin pohjan tarkistus", "question": "Toimiiko kurssin tekninen pohja?", "units": [{"id": "csi00-nollakoe", "title": "Nollakoe"}]}
+      {"title": "Kurssin pohjan tarkistus", "question": "Toimiiko kurssin tekninen pohja?", "hidden": true, "units": [{"id": "csi00-nollakoe", "title": "Nollakoe"}]}
     ]
   },
   "AHJO1": {"title": "Ahjo 1", "subtitle": "3D-mallinnuksen, 3D-tulostuksen, elektroniikan ja robotiikan perusteet.", "school": "Kiviruukin lukio", "status": "planning", "description": "Ahjo 1 -opintojaksolla opiskellaan 3D-mallinnuksen, 3D-tulostuksen, elektroniikan ja robotiikan perusteita.", "theme": "kiviruukki", "kind_note": false},

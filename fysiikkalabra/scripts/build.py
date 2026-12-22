@@ -1713,8 +1713,9 @@ def build_language(lang):
         uch = [(os.path.basename(h), None, units.load(u, ul)["title"]) for u, ul, h in cu if ul == lang and "/" not in h] if c.get("chapters") else []
         order = [u["id"] if isinstance(u, dict) else u for ch in c.get("chapters", []) for u in ch["units"]]
         uch.sort(key=lambda x: order.index(x[0][:-5]) if x[0][:-5] in order else len(order))
-        local_rows += (home_tile(f"{code}.html", code, c["title"], c["front_title"], c.get("front_line") or c["subtitle"]) if c.get("front_title")
-                       else home_tile(f"{code}.html", code, local_courses.label(code), c["title"], c.get("front_line") or c["subtitle"], uch))
+        if local_courses.tiled(c):
+            local_rows += (home_tile(f"{code}.html", code, c["title"], c["front_title"], c.get("front_line") or c["subtitle"]) if c.get("front_title")
+                           else home_tile(f"{code}.html", code, local_courses.label(code), c["title"], c.get("front_line") or c["subtitle"], uch))
         kr = kilparobo.load(lang) if code == kilparobo.CODE else None   # Kilparobotiikka's team pages (teacher 2026-11-09, scripts/kilparobo.py)
         lt = lumatutor.load(lang) if code == lumatutor.CODE else None   # LUMA-tutor's pages (teacher 2026-11-09, scripts/lumatutor.py)
         ju = None if kr or lt else jaksot.course_unit(code)             # any other unit of jaksot/ that is this course's pages (71.1 PR 2.2, TSC)
@@ -1738,7 +1739,7 @@ def build_language(lang):
             (SITE / ph["src"]).parent.mkdir(parents=True, exist_ok=True); shutil.copy(ROOT / "assets" / ph["src"], SITE / ph["src"]); assets.append(ph["src"])
         name = f"{local_courses.label(code)} {c['title']}".strip()
         html = page(name, body + '<script src="invfilter.js"></script>', f'<a href="index.html">{T("site.name")}</a> › {local_courses.label(code) or esc(c["title"])}',
-                    f"{code}.html", c["description"], main_class="reading module-page local-course" + (" kr-theme" if c.get("theme") == "kiviruukki" else "") + (" kr-team" if kr or lt or jd else "") + (" lt-course" if lt else ""))
+                    f"{code}.html", c["description"], main_class="reading module-page local-course" + (" kr-theme" if c.get("theme") == "kiviruukki" else " csi-theme" if c.get("theme") == "csi" else "") + (" kr-team" if kr or lt or jd else "") + (" lt-course" if lt else ""))
         (out / f"{code}.html").write_text(ahjo.kiviruukki_mark(html) if c.get("theme") == "kiviruukki" else html)
         if kr:                                           # its four other pages, under the course page in the breadcrumb
             ref = lambda rid: (chapters[rid][1], f"{rid}.html") if rid in chapters and rid in built_ids else None
