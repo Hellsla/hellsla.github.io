@@ -485,7 +485,7 @@
       "type": "choice",
       "layout": "figures",
       "title": "1. Käsite",
-      "prompt": "Elektroni on levossa kahden vaakasuoran levyn välissä. Ylempi levy on positiivinen ja alempi negatiivinen. Mihin suuntaan levyjen sähkökenttä ja elektroniin kohdistuva sähköinen voima osoittavat?",
+      "prompt": "Elektroni vapautetaan levosta kahden vaakasuoran levyn välissä. Ylempi levy on positiivinen ja alempi negatiivinen. Mihin suuntaan levyjen sähkökenttä ja elektroniin kohdistuva sähköinen voima osoittavat?",
       "choices": [
         {
           "text": "Kenttä osoittaa alas, mutta voima osoittaa ylös kohti positiivista levyä.",

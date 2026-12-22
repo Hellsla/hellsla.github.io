@@ -94,7 +94,7 @@
           "feedback": "Mallissa virta on $-0{,}88\\,\\text{A}$: se kulkee kennon läpi miinusnavalta plusnavalle eli samaan suuntaan kuin purkautuessa. Laturi lataa kennoa vain, kun laturin jännite on suurempi kuin kennon lähdejännite."
         },
         {
-          "text": "Virtaa ei kulje, koska laturi ja kenno ovat kytketty toisiaan vastaan.",
+          "text": "Virtaa ei kulje, koska laturi ja kenno on kytketty toisiaan vastaan.",
           "feedback": "Mallissa virta on $-0{,}88\\,\\text{A}$. Virta on nolla vain, kun laturin jännite on täsmälleen kennon lähdejännite. Nyt kennon lähdejännite on suurempi, ja kenno ajaa virtaa laturin läpi."
         },
         {
@@ -317,7 +317,7 @@
         },
         {
           "text": "Laskutapa on muuten oikea, mutta akun sisäinen resistanssi pitää jättää pois, koska se on akun sisällä.",
-          "feedback": "Sisäinen resistanssi kuuluu silmukkaan siinä missä laturin resistanssi, ja virta kulkee sen läpi. Sen pois jättäminen muuttaisi tulosta noin $15\\,\\%$; varsinainen virhe on, että akun lähdejännite $12{,}4\\,\\text{V}$ puuttuu laskusta."
+          "feedback": "Sisäinen resistanssi kuuluu silmukkaan siinä missä laturin resistanssi, ja virta kulkee sen läpi. Sen pois jättäminen muuttaisi tulosta noin $14\\,\\%$; varsinainen virhe on, että akun lähdejännite $12{,}4\\,\\text{V}$ puuttuu laskusta."
         }
       ]
     },

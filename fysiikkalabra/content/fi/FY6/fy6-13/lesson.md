@@ -236,7 +236,7 @@ Kysytään energiaa $W$ ja keskimääräistä tehoa $P$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Varaus on $Q = CU = 0{,}045\,\text{C}$, ja $\tfrac{1}{2} \cdot 0{,}045\,\text{C} \cdot 300\,\text{V} = 6{,}75\,\text{J}$, sama tulos. Jos kondensaattoriin siirtyy noin $2\,\text{W}$, lataus kestää vähintään $6{,}75\,\text{J} : 2\,\text{W} \approx 3{,}4\,\text{s}$, yli kolmetuhatta kertaa välähdystä kauemmin. Tämä vastaa alun kysymykseen.
+**Järkevyys.** Varaus on $Q = CU = 0{,}045\,\text{C}$, ja $\tfrac{1}{2} \cdot 0{,}045\,\text{C} \cdot 300\,\text{V} = 6{,}75\,\text{J}$, sama tulos. Jos kondensaattoria ladataan enintään noin $2\,\text{W}$:n teholla, lataus kestää vähintään $6{,}75\,\text{J} : 2\,\text{W} \approx 3{,}4\,\text{s}$, yli kolmetuhatta kertaa välähdystä kauemmin. Tämä vastaa alun kysymykseen.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että ladattu kondensaattori on kokonaisuutena sähköisesti varattu, samaan tapaan kuin akku olisi täynnä varausta. Ladatun kondensaattorin levyillä on kuitenkin yhtä suuret vastakkaismerkkiset varaukset $+Q$ ja $-Q$, sillä latauksessa lähde vain siirtää varausta levystä toiseen. Kondensaattorin kokonaisvaraus on nolla, mutta siihen on varastoitunut energiaa levyjen väliseen sähkökenttään.

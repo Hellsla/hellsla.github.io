@@ -234,7 +234,7 @@ The capacitance of the capacitor of a camera flash unit is $150\,\mu\text{F}$, a
 
 <!-- vaihe -->
 
-**Reasonableness.** The charge is $Q = CU = 0.045\,\text{C}$, and $\tfrac{1}{2} \cdot 0.045\,\text{C} \cdot 300\,\text{V} = 6.75\,\text{J}$, the same result. If about $2\,\text{W}$ is transferred to the capacitor, the charging takes at least $6.75\,\text{J} : 2\,\text{W} \approx 3.4\,\text{s}$, over three thousand times longer than the flash. This answers the opening question.
+**Reasonableness.** The charge is $Q = CU = 0.045\,\text{C}$, and $\tfrac{1}{2} \cdot 0.045\,\text{C} \cdot 300\,\text{V} = 6.75\,\text{J}$, the same result. If the capacitor is charged with a power of at most about $2\,\text{W}$, the charging takes at least $6.75\,\text{J} : 2\,\text{W} \approx 3.4\,\text{s}$, over three thousand times longer than the flash. This answers the opening question.
 
 ## Common misconception
 Many people think that a charged capacitor as a whole carries an electric charge, as if it were filled with charge. But the plates of a charged capacitor carry equal and opposite charges $+Q$ and $-Q$, because in charging the source only moves charge from one plate to the other. The total charge of the capacitor is zero, but energy is stored in the electric field between the plates.

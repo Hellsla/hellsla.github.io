@@ -317,7 +317,7 @@
         },
         {
           "text": "Laskutapa on muuten oikea, mutta akun sisäinen resistanssi pitää jättää pois, koska se on akun sisällä.",
-          "feedback": "Sisäinen resistanssi kuuluu silmukkaan siinä missä laturin resistanssi, ja virta kulkee sen läpi. Sen pois jättäminen muuttaisi tulosta noin $15\\,\\%$. Varsinainen virhe on, että akun lähdejännite $12{,}4\\,\\text{V}$ puuttuu laskusta."
+          "feedback": "Sisäinen resistanssi kuuluu silmukkaan siinä missä laturin resistanssi, ja virta kulkee sen läpi. Sen pois jättäminen muuttaisi tulosta noin $14\\,\\%$. Varsinainen virhe on, että akun lähdejännite $12{,}4\\,\\text{V}$ puuttuu laskusta."
         }
       ]
     },

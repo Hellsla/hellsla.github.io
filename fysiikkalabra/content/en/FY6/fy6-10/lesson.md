@@ -1,6 +1,6 @@
 # Electric charge and Coulomb's law
 
-> **Why** does a balloon rubbed on a wool sweater stick to a wall, although the wall has no electric charge?
+> **Why** does a balloon rubbed on a wool sweater stick to a wall, although the wall is not charged?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a pale wall in a room, with a blue balloon staying stuck to the wall without tape, its string hanging down. On the left a plastic comb lies on a table, and small bits of paper rise from the table towards it." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

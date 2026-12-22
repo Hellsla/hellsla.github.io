@@ -198,7 +198,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: rinnankytkentä",
-      "intro": "Testaa ennuste 2. Vastukset ovat nyt rinnan, pariston jännite on $6{,}0\\,\\text{V}$ ja $R_1 = 100\\,\\Omega$. Muuta vain vastusta $R_2$ ja kirjaa virrat ja kokonaisresistanssi ainakin kahdella arvolla, ensin ennusteen arvolla $100\\,\\Omega$ ja sitten esimerkiksi arvoilla $200\\,\\Omega$ ja $50\\,\\Omega$. Muuttuuko haaravirta $I_1$, kun $R_2$ muuttuu? Onko kokonaisresistanssi koskaan suurempi kuin pienempi vastuksista?",
+      "intro": "Testaa ennuste 2. Vastukset ovat nyt rinnan, pariston jännite on $6{,}0\\,\\text{V}$ ja $R_1 = 100\\,\\Omega$. Muuta vain vastusta $R_2$ ja kirjaa virrat ja kokonaisresistanssi ainakin kahdella arvolla, ensin ennusteen arvolla $100\\,\\Omega$ ja sitten esimerkiksi arvoilla $200\\,\\Omega$ ja $50\\,\\Omega$. Muuttuuko haaravirta $I_1$, kun $R_2$ muuttuu? Onko kokonaisresistanssi koskaan suurempi kuin pienemmän vastuksen resistanssi?",
       "initial": {
         "mode": "rinnan",
         "U": 6,
