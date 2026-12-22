@@ -1,25 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b3b3b2a98988051f
-SCOPE: delta added-exercise from 6686402cbc67b037 base 16be6589b711
+CONTENT-HASH: 0660264a5488b4a5
 
 ## Blocking
 
 ## Polish
-- exercises.json L1-12, choice $10^{24}\,\text{N}$ — the value $7{,}2\cdot10^{23}\,\text{N}$ rounds to the decade $10^{24}$ only under the factor-3 rule. The feedback could say so in a few words ("kerroin 7,2 on yli 3"), so the student sees why this option is labelled $10^{24}$.
+- content/fi/FY5/fy5-6/exercises/exercises.json (L1-12, choice 10²⁴ N) — 7,2·10²³ N belongs to the decade 10²⁴ only under the factor-3 rule — the feedback could say so in a few words (carried over, not part of this diff).
 
 ## Checked
-- Hash b3b3b2a98988051f at the start and the end. I judged only L1-12.
-- Physics: Newton's law of gravitation with $r$ measured from Earth's centre. The circular-orbit assumption is stated. The intermediate $g = \gamma M/r^2$ is named as the field strength at the Moon's distance, which is consistent with the brief's $\gamma Mm/r^2 = mv^2/r$.
-- Recomputed in one script:
-  - $F = 1{,}981\cdot10^{20}\,\text{N}$ (decade $10^{20}$)
-  - $g = 2{,}696\cdot10^{-3}\,\text{m/s}^2$
-  - extremes 1,89 and 2,05·10²⁰ N
-  - the check $mv^2/r$ at 1020 m/s: 1,99·10²⁰ N
-  - the mental estimate $7\cdot6\cdot7/16 = 18{,}4$
-- Distractors recomputed:
-  - $r\times10$: 1,98·10¹⁸
-  - $r/10$: 1,98·10²²
-  - $m\cdot9{,}81$: 7,2·10²³
-  - Each feedback names its error correctly.
-- Exactly one option is correct. "Sata triljoonaa newtonia" $= 10^{20}$ is right.
-- answers.py asserts match the reference and the extremes.
+- Judged the diff: L2-07 Järkevyys and the paragraph on the outer planets in L2-09.
+- L2-07: at 400 km, r = 6771 km and v = √(γM/r) = 7,671 km/s, so 7,67 km/s is right. It also agrees with satellite A in the table of L2-06. The brief's 7,66 km/s belongs to 420 km (7,660 km/s), so the two values do not conflict.
+- L2-07, rest of the solution recomputed: 3874 N, 15 496 N and 7454 m/s; mv²/r = 15 496 N equals F₂.
+- L2-09: the new explanation is right. With NASA fact-sheet values as I know them (not fetched in this review), T²/a³ differs from the Earth's by −0,20 % for Jupiter, −1,3 % for Saturn, −0,3 % for Uranus and −2,5 % for Neptune. A deviation this large cannot come from the planets' masses, whose effect is at most about 0,1 %. It comes from a tabulated mean distance and period that do not describe the same orbit, as the text now says.
+- The statement does not weaken the conclusion of part c, which rests on the five planets in the task's table.
+- L2-09 d recomputed: 687,12 d.
+- The hash was the same at the start and the end.
