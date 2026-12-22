@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "nimi": "Energy-flow diagram",
+ "variantit": {
+  "hyoty": {
+   "tilanne": {
+    "leluauto": "The small electric motor of a toy car takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
+    "tuuletin": "The electric motor of a small desk fan takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
+    "pumppu": "The electric motor of a small aquarium pump takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy."
+   },
+   "kysymys": "How much useful energy does the motor give? Give the answer in joules.",
+   "kuva_alt": "Energy-flow diagram on squared paper. The arrow E o entering the motor from the left is 8 squares thick. The green arrow E a leaving to the right is 2 squares thick and the orange arrow E h bending down is 6 squares thick.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E_\\text{o}={{e}}\\,\\text{J}$ and the energy-flow picture. Asked: the useful energy $E_\\text{a}$.",
+    "**Principle.** Energy is conserved, so $E_\\text{o}=E_\\text{a}+E_\\text{h}$. The thickness of an arrow is proportional to the energy, so the ratio of the squares is the ratio of the energies.",
+    "**Formula.** $\\dfrac{E_\\text{a}}{E_\\text{o}}=\\dfrac{2}{8}\\ \\Rightarrow\\ E_\\text{a}=\\dfrac{2}{8}E_\\text{o}$",
+    "**Conversions.** From the picture: the incoming arrow $E_\\text{o}$ is $8$ squares thick, the useful arrow $E_\\text{a}$ $2$ squares and the loss arrow $E_\\text{h}$ $6$ squares. No conversions are needed: the energies are in joules.",
+    "**Substitution.** $E_\\text{a}=\\dfrac{2}{8}\\cdot{{e}}\\,\\text{J}$",
+    "**Answer.** $E_\\text{a}={{a}}\\,\\text{J}$. The given value has {{sn}} significant figures, so the answer has {{sn}}. The numbers of squares are exact.",
+    "**Reasonableness.** The useful arrow is narrow, so the useful energy must be clearly smaller than the energy taken, ${{e}}\\,\\text{J}$: ${{a}}\\,\\text{J}$ is."
+   ]
+  },
+  "havio": {
+   "tilanne": {
+    "leluauto": "The small electric motor of a toy car takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
+    "tuuletin": "The electric motor of a small desk fan takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
+    "pumppu": "The electric motor of a small aquarium pump takes in ${{e}}\\,\\text{J}$ of electrical energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy."
+   },
+   "kysymys": "How much energy goes into losses? Give the answer in joules.",
+   "kuva_alt": "Energy-flow diagram on squared paper. The arrow E o entering the motor from the left is 8 squares thick. The green arrow E a leaving to the right is 2 squares thick and the orange arrow E h bending down is 6 squares thick.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E_\\text{o}={{e}}\\,\\text{J}$ and the energy-flow picture. Asked: the energy lost $E_\\text{h}$.",
+    "**Principle.** Energy is conserved, so $E_\\text{o}=E_\\text{a}+E_\\text{h}$. The thickness of an arrow is proportional to the energy, so the ratio of the squares is the ratio of the energies.",
+    "**Formula.** $\\dfrac{E_\\text{h}}{E_\\text{o}}=\\dfrac{6}{8}\\ \\Rightarrow\\ E_\\text{h}=\\dfrac{6}{8}E_\\text{o}$",
+    "**Conversions.** From the picture: the incoming arrow $E_\\text{o}$ is $8$ squares thick, the useful arrow $E_\\text{a}$ $2$ squares and the loss arrow $E_\\text{h}$ $6$ squares. No conversions are needed: the energies are in joules.",
+    "**Substitution.** $E_\\text{h}=\\dfrac{6}{8}\\cdot{{e}}\\,\\text{J}$",
+    "**Answer.** $E_\\text{h}={{a}}\\,\\text{J}$. The given value has {{sn}} significant figures, so the answer has {{sn}}. The numbers of squares are exact.",
+    "**Reasonableness.** The loss arrow is most of the incoming arrow but not all of it: ${{a}}\\,\\text{J}$ is smaller than ${{e}}\\,\\text{J}$ and more than half of it."
+   ]
+  },
+  "otto": {
+   "tilanne": {
+    "leluauto": "The small electric motor of a toy car gives ${{u}}\\,\\text{J}$ of useful energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
+    "tuuletin": "The electric motor of a small desk fan gives ${{u}}\\,\\text{J}$ of useful energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy.",
+    "pumppu": "The electric motor of a small aquarium pump gives ${{u}}\\,\\text{J}$ of useful energy. The picture shows the motor's energy flows: the thickness of an arrow is directly proportional to the energy."
+   },
+   "kysymys": "How much electrical energy does the motor take in? Give the answer in joules.",
+   "kuva_alt": "Energy-flow diagram on squared paper. The arrow E o entering the motor from the left is 8 squares thick. The green arrow E a leaving to the right is 2 squares thick and the orange arrow E h bending down is 6 squares thick.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E_\\text{a}={{u}}\\,\\text{J}$ and the energy-flow picture. Asked: the energy taken in $E_\\text{o}$.",
+    "**Principle.** Energy is conserved, so $E_\\text{o}=E_\\text{a}+E_\\text{h}$. The thickness of an arrow is proportional to the energy, so the ratio of the squares is the ratio of the energies.",
+    "**Formula.** $\\dfrac{E_\\text{a}}{E_\\text{o}}=\\dfrac{2}{8}\\ \\Rightarrow\\ E_\\text{o}=\\dfrac{8}{2}E_\\text{a}$",
+    "**Conversions.** From the picture: the incoming arrow $E_\\text{o}$ is $8$ squares thick, the useful arrow $E_\\text{a}$ $2$ squares and the loss arrow $E_\\text{h}$ $6$ squares. No conversions are needed: the energies are in joules.",
+    "**Substitution.** $E_\\text{o}=\\dfrac{8}{2}\\cdot{{u}}\\,\\text{J}$",
+    "**Answer.** $E_\\text{o}={{a}}\\,\\text{J}$. The given value has {{sn}} significant figures, so the answer has {{sn}}. The numbers of squares are exact.",
+    "**Reasonableness.** The incoming arrow is four times as thick as the useful arrow, so the answer must be clearly larger than the useful energy ${{u}}\\,\\text{J}$: ${{a}}\\,\\text{J}$ is."
+   ]
+  }
+ },
+ "virheet": {
+  "hyoty-haviot": "You calculated the share of the loss arrow. Only the green arrow is useful.",
+  "hyoty-havioiden-suhde": "You compared the useful arrow with the loss arrow. Compare it with the incoming arrow.",
+  "havio-hyoty": "You calculated the useful energy. The losses are the orange arrow.",
+  "havio-jaettu": "You divided by the share of the losses. The losses are a share of the energy taken, so multiply that energy by the share.",
+  "otto-kerrottu": "You multiplied the useful energy by the useful share. The energy taken is larger than the useful energy, so the ratio of squares goes the other way.",
+  "otto-vain-haviot": "You calculated the losses. The question is the whole incoming energy, which is the useful energy and the losses together."
+ }
+}

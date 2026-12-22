@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "nimi": "Energiavirtakuva",
+ "variantit": {
+  "hyoty": {
+   "tilanne": {
+    "leluauto": "Leluauton pieni sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "tuuletin": "Pienen pöytätuulettimen sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "pumppu": "Akvaarion pienen vesipumpun sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan."
+   },
+   "kysymys": "Kuinka paljon hyötyenergiaa moottori antaa? Anna vastaus jouleina.",
+   "kuva_alt": "Energiavirtakuvio ruutupaperilla. Vasemmalta moottoriin tuleva nuoli E o on 8 ruutua paksu. Oikealle lähtevä vihreä nuoli E a on 2 ruutua paksu ja alas kaartuva oranssi nuoli E h on 6 ruutua paksu.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E_\\text{o}={{e}}\\,\\text{J}$ ja energiavirtakuva. Kysytty: hyötyenergia $E_\\text{a}$.",
+    "**Periaate.** Energia säilyy, joten $E_\\text{o}=E_\\text{a}+E_\\text{h}$. Nuolen paksuus on verrannollinen energiaan, joten ruutujen suhde on energioiden suhde.",
+    "**Kaava.** $\\dfrac{E_\\text{a}}{E_\\text{o}}=\\dfrac{2}{8}\\ \\Rightarrow\\ E_\\text{a}=\\dfrac{2}{8}E_\\text{o}$",
+    "**Muunnokset.** Kuvasta: tulevan nuolen $E_\\text{o}$ paksuus on $8$ ruutua, hyötynuolen $E_\\text{a}$ $2$ ruutua ja häviönuolen $E_\\text{h}$ $6$ ruutua. Muunnoksia ei tarvita: energiat ovat jouleina.",
+    "**Sijoitus.** $E_\\text{a}=\\dfrac{2}{8}\\cdot{{e}}\\,\\text{J}$",
+    "**Vastaus.** $E_\\text{a}={{a}}\\,\\text{J}$. Annetussa arvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}. Ruutujen lukumäärät ovat tarkkoja.",
+    "**Järkevyys.** Hyötynuoli on kapea, joten hyötyenergian pitää olla selvästi pienempi kuin otettu energia ${{e}}\\,\\text{J}$: ${{a}}\\,\\text{J}$ on."
+   ]
+  },
+  "havio": {
+   "tilanne": {
+    "leluauto": "Leluauton pieni sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "tuuletin": "Pienen pöytätuulettimen sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "pumppu": "Akvaarion pienen vesipumpun sähkömoottori ottaa sähköenergiaa ${{e}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan."
+   },
+   "kysymys": "Kuinka paljon energiaa menee häviöihin? Anna vastaus jouleina.",
+   "kuva_alt": "Energiavirtakuvio ruutupaperilla. Vasemmalta moottoriin tuleva nuoli E o on 8 ruutua paksu. Oikealle lähtevä vihreä nuoli E a on 2 ruutua paksu ja alas kaartuva oranssi nuoli E h on 6 ruutua paksu.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E_\\text{o}={{e}}\\,\\text{J}$ ja energiavirtakuva. Kysytty: häviöenergia $E_\\text{h}$.",
+    "**Periaate.** Energia säilyy, joten $E_\\text{o}=E_\\text{a}+E_\\text{h}$. Nuolen paksuus on verrannollinen energiaan, joten ruutujen suhde on energioiden suhde.",
+    "**Kaava.** $\\dfrac{E_\\text{h}}{E_\\text{o}}=\\dfrac{6}{8}\\ \\Rightarrow\\ E_\\text{h}=\\dfrac{6}{8}E_\\text{o}$",
+    "**Muunnokset.** Kuvasta: tulevan nuolen $E_\\text{o}$ paksuus on $8$ ruutua, hyötynuolen $E_\\text{a}$ $2$ ruutua ja häviönuolen $E_\\text{h}$ $6$ ruutua. Muunnoksia ei tarvita: energiat ovat jouleina.",
+    "**Sijoitus.** $E_\\text{h}=\\dfrac{6}{8}\\cdot{{e}}\\,\\text{J}$",
+    "**Vastaus.** $E_\\text{h}={{a}}\\,\\text{J}$. Annetussa arvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}. Ruutujen lukumäärät ovat tarkkoja.",
+    "**Järkevyys.** Häviönuoli on suurin osa tulevasta nuolesta, mutta ei koko nuoli: ${{a}}\\,\\text{J}$ on pienempi kuin ${{e}}\\,\\text{J}$ ja yli puolet siitä."
+   ]
+  },
+  "otto": {
+   "tilanne": {
+    "leluauto": "Leluauton pieni sähkömoottori antaa hyötyenergiaa ${{u}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "tuuletin": "Pienen pöytätuulettimen sähkömoottori antaa hyötyenergiaa ${{u}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan.",
+    "pumppu": "Akvaarion pienen vesipumpun sähkömoottori antaa hyötyenergiaa ${{u}}\\,\\text{J}$. Kuva näyttää moottorin energiavirrat: nuolen paksuus on suoraan verrannollinen energiaan."
+   },
+   "kysymys": "Kuinka paljon sähköenergiaa moottori ottaa? Anna vastaus jouleina.",
+   "kuva_alt": "Energiavirtakuvio ruutupaperilla. Vasemmalta moottoriin tuleva nuoli E o on 8 ruutua paksu. Oikealle lähtevä vihreä nuoli E a on 2 ruutua paksu ja alas kaartuva oranssi nuoli E h on 6 ruutua paksu.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E_\\text{a}={{u}}\\,\\text{J}$ ja energiavirtakuva. Kysytty: otettu energia $E_\\text{o}$.",
+    "**Periaate.** Energia säilyy, joten $E_\\text{o}=E_\\text{a}+E_\\text{h}$. Nuolen paksuus on verrannollinen energiaan, joten ruutujen suhde on energioiden suhde.",
+    "**Kaava.** $\\dfrac{E_\\text{a}}{E_\\text{o}}=\\dfrac{2}{8}\\ \\Rightarrow\\ E_\\text{o}=\\dfrac{8}{2}E_\\text{a}$",
+    "**Muunnokset.** Kuvasta: tulevan nuolen $E_\\text{o}$ paksuus on $8$ ruutua, hyötynuolen $E_\\text{a}$ $2$ ruutua ja häviönuolen $E_\\text{h}$ $6$ ruutua. Muunnoksia ei tarvita: energiat ovat jouleina.",
+    "**Sijoitus.** $E_\\text{o}=\\dfrac{8}{2}\\cdot{{u}}\\,\\text{J}$",
+    "**Vastaus.** $E_\\text{o}={{a}}\\,\\text{J}$. Annetussa arvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}. Ruutujen lukumäärät ovat tarkkoja.",
+    "**Järkevyys.** Otetun energian nuoli on neljä kertaa niin paksu kuin hyötynuoli, joten vastauksen pitää olla selvästi suurempi kuin hyötyenergia ${{u}}\\,\\text{J}$: ${{a}}\\,\\text{J}$ on."
+   ]
+  }
+ },
+ "virheet": {
+  "hyoty-haviot": "Laskit häviönuolen osuuden. Hyötyä on vain vihreä nuoli.",
+  "hyoty-havioiden-suhde": "Vertasit hyötynuolta häviönuoleen. Vertaa sitä tulevaan nuoleen.",
+  "havio-hyoty": "Laskit hyötyenergian. Häviöt ovat oranssi nuoli.",
+  "havio-jaettu": "Jaoit häviöiden osuudella. Häviöt ovat osuus otetusta energiasta, joten otettu energia kerrotaan osuudella.",
+  "otto-kerrottu": "Kerroit hyötyenergian hyödyn osuudella. Otettu energia on suurempi kuin hyötyenergia, joten ruutujen suhde on toisin päin.",
+  "otto-vain-haviot": "Laskit häviöt. Kysytään koko tulevaa energiaa, joka on hyöty ja häviöt yhteensä."
+ }
+}
