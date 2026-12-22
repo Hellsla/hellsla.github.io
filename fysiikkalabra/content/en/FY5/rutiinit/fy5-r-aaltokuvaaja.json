@@ -16,7 +16,7 @@
     "**Answer.** $v={{a}}\\,\\text{m/s}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** The units fit: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
    ],
-   "kuva_alt": "Displacement y of the rope against position x from zero to four metres: a sine curve."
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m, 2.0 m and 3.5 m."
   },
   "nopeus-b": {
    "tilanne": {
@@ -32,7 +32,7 @@
     "**Answer.** $v={{a}}\\,\\text{m/s}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** The units fit: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
    ],
-   "kuva_alt": "Displacement y of the rope against position x from zero to four metres: a sine curve."
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m and 2.5 m."
   },
   "nopeus-c": {
    "tilanne": {
@@ -48,7 +48,7 @@
     "**Answer.** $v={{a}}\\,\\text{m/s}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** The units fit: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
    ],
-   "kuva_alt": "Displacement y of the rope against position x from zero to four metres: a sine curve."
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m and 3.0 m."
   },
   "taajuus": {
    "tilanne": {
@@ -64,7 +64,7 @@
     "**Answer.** $f={{a}}\\,\\text{Hz}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** The units fit: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
    ],
-   "kuva_alt": "Displacement y of the rope against position x from zero to four metres: a sine curve."
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m, 2.0 m and 3.5 m."
   },
   "taajuus-b": {
    "tilanne": {
@@ -80,7 +80,7 @@
     "**Answer.** $f={{a}}\\,\\text{Hz}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** The units fit: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
    ],
-   "kuva_alt": "Displacement y of the rope against position x from zero to four metres: a sine curve."
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m and 2.5 m."
   },
   "taajuus-c": {
    "tilanne": {
@@ -96,7 +96,7 @@
     "**Answer.** $f={{a}}\\,\\text{Hz}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** The units fit: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
    ],
-   "kuva_alt": "Displacement y of the rope against position x from zero to four metres: a sine curve."
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m and 3.0 m."
   }
  },
  "virheet": {

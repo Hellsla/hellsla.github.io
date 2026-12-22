@@ -16,7 +16,7 @@
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
     "**Onko järkevä?** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
    ],
-   "kuva_alt": "Kuvaaja näyttää narun muodon. Käyrä on aaltomainen ja vaaka-akseli on metreinä."
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m, 2,0 m ja 3,5 m."
   },
   "nopeus-b": {
    "tilanne": {
@@ -32,7 +32,7 @@
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
     "**Onko järkevä?** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
    ],
-   "kuva_alt": "Kuvaaja näyttää narun muodon. Käyrä on aaltomainen ja vaaka-akseli on metreinä."
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m ja 2,5 m."
   },
   "nopeus-c": {
    "tilanne": {
@@ -48,7 +48,7 @@
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
     "**Onko järkevä?** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
    ],
-   "kuva_alt": "Kuvaaja näyttää narun muodon. Käyrä on aaltomainen ja vaaka-akseli on metreinä."
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m ja 3,0 m."
   },
   "taajuus": {
    "tilanne": {
@@ -64,7 +64,7 @@
     "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
     "**Onko järkevä?** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
    ],
-   "kuva_alt": "Kuvaaja näyttää narun muodon. Käyrä on aaltomainen ja vaaka-akseli on metreinä."
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m, 2,0 m ja 3,5 m."
   },
   "taajuus-b": {
    "tilanne": {
@@ -80,7 +80,7 @@
     "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
     "**Onko järkevä?** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
    ],
-   "kuva_alt": "Kuvaaja näyttää narun muodon. Käyrä on aaltomainen ja vaaka-akseli on metreinä."
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m ja 2,5 m."
   },
   "taajuus-c": {
    "tilanne": {
@@ -96,7 +96,7 @@
     "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luetussa arvossa on kaksi merkitsevää numeroa (tarkkuutta kertovaa numeroa). Siksi vastauksessa on {{sn}}.",
     "**Onko järkevä?** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
    ],
-   "kuva_alt": "Kuvaaja näyttää narun muodon. Käyrä on aaltomainen ja vaaka-akseli on metreinä."
+   "kuva_alt": "Kuvaaja näyttää narun muodon: poikkeama y (cm) paikan x (m) kohdalla. Aallon harjat (huiput) ovat 4 cm korkealla kohdissa 0,5 m ja 3,0 m."
   }
  },
  "virheet": {

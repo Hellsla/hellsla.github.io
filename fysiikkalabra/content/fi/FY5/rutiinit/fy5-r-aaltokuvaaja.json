@@ -16,7 +16,7 @@
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
    ],
-   "kuva_alt": "Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä."
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m, 2,0 m ja 3,5 m."
   },
   "nopeus-b": {
    "tilanne": {
@@ -32,7 +32,7 @@
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
    ],
-   "kuva_alt": "Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä."
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 2,5 m."
   },
   "nopeus-c": {
    "tilanne": {
@@ -48,7 +48,7 @@
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
    ],
-   "kuva_alt": "Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä."
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 3,0 m."
   },
   "taajuus": {
    "tilanne": {
@@ -64,7 +64,7 @@
     "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
    ],
-   "kuva_alt": "Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä."
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m, 2,0 m ja 3,5 m."
   },
   "taajuus-b": {
    "tilanne": {
@@ -80,7 +80,7 @@
     "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
    ],
-   "kuva_alt": "Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä."
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 2,5 m."
   },
   "taajuus-c": {
    "tilanne": {
@@ -96,7 +96,7 @@
     "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
    ],
-   "kuva_alt": "Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä."
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 3,0 m."
   }
  },
  "virheet": {
