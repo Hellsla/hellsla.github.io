@@ -152,5 +152,16 @@ expect("check 13: a target the base named that is gone is an error", needs.remov
 expect("check 13: nothing gone, nothing reported", needs.removed_targets({"a": [{"to": "fy4-4", "use": "x"}]}, {"fy4-4", "fy4-5"}) == [])
 expect("check 13: the real head holds every chapter and card", "fy4-4" in needs.head_ids() and "card:fy4-paikka" in needs.head_ids())
 
+# PR 3a: propose and migrate
+expect("propose: a case ending still finds the concept", needs._stem("Kiihtyvyys") == "kiihtyvy" and "kiihtyvy" in "kiihtyvyyden".lower())
+expect("propose: mathematics hits are counted", dict(needs.math_hits(r"$\\sin\\alpha$ ja $\\sqrt{2}$, sini")).get("trigonometria") == 2, needs.math_hits(r"$\\sin\\alpha$ sini"))
+expect("propose: no mathematics, no hit", needs.math_hits("Pelkkää tekstiä.") == [])
+CUR = '{\n  "A1": {\n    "lessons": [\n      {\n        "id": "a1-2",\n        "title": "T",\n        "prerequisites": [\n          "a1-1"\n        ],\n        "sim": true\n      },\n      {\n        "id": "a1-3",\n        "prerequisites": [],\n        "sim": true\n      }\n    ]\n  }\n}\n'
+r2 = needs._insert_after_prerequisites(CUR, "a1-2", [row("a1-1", "Yksi.")])
+expect("migrate: the field lands after prerequisites and the file stays valid JSON", r2 and json.loads(r2)["A1"]["lessons"][0]["prior"] == [row("a1-1", "Yksi.")] and json.loads(r2)["A1"]["lessons"][1] == json.loads(CUR)["A1"]["lessons"][1], r2)
+r3 = needs._insert_after_prerequisites(CUR, "a1-3", [row("a1-1")])
+expect("migrate: an empty prerequisites list on one line works", r3 and json.loads(r3)["A1"]["lessons"][1]["prior"] == [row("a1-1")], r3)
+expect("migrate: a chapter that has the field, or none, is left alone", needs._insert_after_prerequisites(r2, "a1-2", [row("a1-1")]) is None and needs._insert_after_prerequisites(CUR, "a1-9", []) is None)
+
 print(f"\n{len(failures)} failures" if failures else "\nall passed")
 sys.exit(1 if failures else 0)

@@ -286,6 +286,29 @@ button:hover{filter:brightness(.975)}
 .poll-body{flex:1;min-height:0;position:relative;overflow:hidden;background:#f4f1ea}
 .poll-frame{position:absolute;inset:0;width:100%;height:100%;border:0;background:#f4f1ea}
 
+/* Tuntirunko (100.1): the plan card and the big banner of the phase that is on */
+.lesson-body{flex:1;min-height:0;overflow:auto;padding:12px 14px 16px;display:flex;flex-direction:column;gap:12px;background:#fff;color:var(--navy);touch-action:pan-y;cursor:default}
+.lesson-status{margin:0;font-weight:800;font-size:15px}
+.lesson-run,.lesson-edit{display:flex;flex-wrap:wrap;gap:8px}
+.lesson-body button{min-height:40px;padding:6px 14px}
+.lesson-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.lesson-row{display:grid;grid-template-columns:auto minmax(0,1fr) 78px;gap:6px 8px;align-items:center;padding:8px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.lesson-row.now{border-color:var(--pink-strong);box-shadow:0 0 0 3px rgba(243,95,159,.3)}
+.lr-n{font-weight:900;min-width:1.4em;text-align:center}
+.lesson-row input{min-width:0;min-height:40px;border:1px solid var(--line);border-radius:10px;padding:4px 10px;color:var(--navy);background:#fff;cursor:text}
+.lr-m{text-align:center;font-variant-numeric:tabular-nums}
+.lr-g{grid-column:2 / 4}
+.lr-btns{grid-column:2 / 4;display:flex;gap:6px;justify-content:flex-end}
+.lesson-note{margin:0;font-size:13px;color:var(--muted)}
+.lesson-banner{display:flex;align-items:flex-start;gap:14px;padding:10px 18px;background:var(--navy);color:#fff;border-bottom:3px solid var(--pink-strong);max-height:36vh;overflow:auto}
+.lesson-banner[hidden]{display:none}
+.lb-text{flex:1;min-width:0}
+.lb-meta{font-size:clamp(13px,1.3vw,20px);font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.lb-title{font-family:Lato,Arial,sans-serif;font-weight:900;font-size:clamp(26px,4vw,60px);line-height:1.05;overflow-wrap:anywhere}
+.lb-goal{margin-top:4px;font-size:clamp(20px,2.8vw,44px);font-weight:600;line-height:1.2;overflow-wrap:anywhere}
+.lb-nav{display:flex;gap:8px;flex:none}
+.lb-nav button{min-width:44px;min-height:44px;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4)}
+
 .clock-widget{container-type:size}
 .clock-body{flex:1;display:grid;place-items:center;text-align:center;padding:4cqh 3cqw}
 .clock-time{font-family:Lato,Arial,sans-serif;font-weight:900;font-size:min(25cqw,58cqh);line-height:.9;letter-spacing:-.065em;font-variant-numeric:tabular-nums lining-nums}
@@ -349,6 +372,8 @@ button:disabled{opacity:.5;cursor:default;filter:none}
 .wheel-hint{margin:8px 0 0;font-size:15px;line-height:1.35;color:#3f4b6b}
 .wheel-ok{font-weight:800;color:var(--navy)}
 .wheel-hint:empty{display:none}
+.wheel-roster{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:8px}
+.wheel-roster .wheel-check{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;cursor:pointer}
 .wheel-tabs button{font-size:16px;padding:10px 6px}
 .wheel-both .wheel-names{min-height:90px;height:min(130px,16cqh)}
 .wr-name{display:block;font-weight:900}
@@ -476,6 +501,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       </div>
       <button class="widget-toggle" data-widget="calc" title="Laskin (L)">Laskin</button>
       <button class="widget-toggle" data-widget="poll" title="Kysely (K)">Kysely</button>
+      <button class="widget-toggle" data-widget="lesson" title="Tuntirunko (T)">Tuntirunko</button>
       <button id="langBtn" title="In English">EN</button>
       <button class="pink" id="fullscreenBtn">Koko näyttö</button>
     </div>
@@ -550,6 +576,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         <button id="clearDrawBtn" title="Poista kaikki piirrokset">Tyhjennä piirros</button>
         <button id="penDoneBtn" title="Lopeta piirtäminen (Esc)">Valmis</button>
       </div>
+      <div class="lesson-banner" id="lessonBanner" role="status" aria-live="polite" hidden data-noi18n></div>
       <div class="note-body" id="noteBody">
         <div class="editor" id="editor" data-noi18n contenteditable="true" spellcheck="true" data-placeholder="Kirjoita tähän…" aria-label="Luokan näytölle kirjoitettava teksti"></div>
         <canvas class="draw-canvas" id="drawCanvas" aria-hidden="true"></canvas>
@@ -645,6 +672,14 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
             <textarea class="wheel-names" id="wheelNames" aria-label="Nimilista, yksi nimi per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
             <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearNames" title="Tyhjennä lista" aria-label="Tyhjennä lista"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-trash"/></svg></button></p>
             <p class="wheel-hint">Voit liittää luokkalistan: nimet näytetään muodossa Etunimi S.</p>
+            <div class="wheel-roster">
+              <button type="button" class="wheel-small" id="wheelImport" title="Tuo nimilista tekstitiedostosta tai CSV-tiedostosta: nimi ensimmäisessä sarakkeessa tai yksi nimi per rivi">Tuo tiedostosta</button>
+              <input type="file" id="wheelImportFile" accept=".txt,.csv,text/plain,text/csv" hidden aria-label="Tuo nimilista tiedostosta">
+              <label class="wheel-check"><input type="checkbox" id="wheelRemember"><span>Muista lista tällä laitteella</span></label>
+              <button type="button" class="wheel-small" id="wheelForget" title="Unohda tallennettu lista ja tyhjennä lista">Unohda lista</button>
+            </div>
+            <p class="wheel-hint" id="wheelRosterNote" role="status" aria-live="polite" data-noi18n></p>
+            <p class="wheel-hint">Lista tallentuu vain tämän laitteen selaimeen, ja vain jos valitset muistamisen. Mitään ei lähetetä verkkoon.</p>
             <p class="wheel-hint wheel-ok" id="wheelPasteNote" role="status" aria-live="polite"></p>
           </div>
           <div id="wheelQPane" class="wheel-hidden">
@@ -678,6 +713,26 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     <section class="card calc poll" id="poll" data-card="poll" aria-label="Kysely">
       <div class="card-bar"><span class="card-grip">⠿ Kysely</span><button class="card-close" title="Sulje kysely" aria-label="Sulje kysely">×</button></div>
       <div class="poll-body"><iframe class="poll-frame" id="pollFrame" title="Kysely" allow="clipboard-write" referrerpolicy="no-referrer"></iframe></div>
+      <div class="card-resize" title="Muuta kokoa vetämällä"></div>
+    </section>
+    <section class="card calc lesson" id="lesson" data-card="lesson" aria-label="Tuntirunko">
+      <div class="card-bar"><span class="card-grip">⠿ Tuntirunko</span><button class="card-close" title="Piilota tuntirunko" aria-label="Piilota tuntirunko">×</button></div>
+      <div class="lesson-body">
+        <p class="lesson-status" id="lessonStatus" role="status" aria-live="polite" data-noi18n></p>
+        <div class="lesson-run">
+          <button type="button" class="primary" id="lessonStart">Aloita tunti</button>
+          <button type="button" id="lessonPrev" title="Edellinen vaihe" aria-label="Edellinen vaihe">◀</button>
+          <button type="button" id="lessonNext" title="Seuraava vaihe" aria-label="Seuraava vaihe">▶</button>
+          <button type="button" id="lessonStop" title="Lopeta tunti" aria-label="Lopeta tunti">Lopeta</button>
+        </div>
+        <ol class="lesson-list" id="lessonList" aria-label="Tunnin vaiheet"></ol>
+        <div class="lesson-edit">
+          <button type="button" id="lessonAdd">+ Lisää vaihe</button>
+          <button type="button" id="lessonUndo" title="Peruuta viimeisin muutos tuntirunkoon" aria-label="Peruuta viimeisin muutos tuntirunkoon" disabled>Peruuta muutos</button>
+          <button type="button" id="lessonRedo" title="Tee uudelleen peruttu muutos tuntirunkoon" aria-label="Tee uudelleen peruttu muutos tuntirunkoon" disabled>Tee uudelleen</button>
+        </div>
+        <p class="lesson-note">Tuntirunko tallentuu vain tämän laitteen selaimeen. Mitään ei lähetetä verkkoon.</p>
+      </div>
       <div class="card-resize" title="Muuta kokoa vetämällä"></div>
     </section>
   </main>
@@ -916,6 +971,51 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Äänet pois": "Sound off",
     "Aikaa kulunut": "Time elapsed",
     "Jäljellä oleva aika": "Time left",
+    "Tuo tiedostosta": "Import from a file",
+    "Tuo nimilista tekstitiedostosta tai CSV-tiedostosta: nimi ensimmäisessä sarakkeessa tai yksi nimi per rivi": "Import a name list from a text or CSV file: name in the first column or one name per line",
+    "Tuo nimilista tiedostosta": "Import a name list from a file",
+    "Muista lista tällä laitteella": "Remember the list on this device",
+    "Unohda lista": "Forget the list",
+    "Unohda tallennettu lista ja tyhjennä lista": "Forget the saved list and clear the list",
+    "Lista tallentuu vain tämän laitteen selaimeen, ja vain jos valitset muistamisen. Mitään ei lähetetä verkkoon.": "The list is saved only in this device's browser, and only if you choose to remember it. Nothing is sent over the network.",
+    "Lista muistetaan tällä laitteella": "The list is remembered on this device",
+    "Lista muistetaan, kun siihen tulee nimiä": "The list will be remembered once it has names",
+    "Tallennettu lista poistettu": "The saved list was deleted",
+    "Lista unohdettu": "List forgotten",
+    "Tiedosto on liian suuri": "The file is too large",
+    "Tiedostosta ei löytynyt nimiä": "No names found in the file",
+    "Tiedoston luku ei onnistunut": "The file could not be read",
+    "nimi tuotu": "name imported",
+    "nimeä tuotu": "names imported",
+    "Tuntirunko": "Lesson plan",
+    "Tuntirunko (T)": "Lesson plan (T)",
+    "Piilota tuntirunko": "Hide the lesson plan",
+    "Aloita tunti": "Start the lesson",
+    "Edellinen vaihe": "Previous phase",
+    "Seuraava vaihe": "Next phase",
+    "Lopeta tunti": "End the lesson",
+    "Lopeta": "End",
+    "Tunnin vaiheet": "Phases of the lesson",
+    "+ Lisää vaihe": "+ Add a phase",
+    "Peruuta muutos": "Undo",
+    "Peruuta viimeisin muutos tuntirunkoon": "Undo the last change to the lesson plan",
+    "Tee uudelleen peruttu muutos tuntirunkoon": "Redo the undone change to the lesson plan",
+    "Tuntirunko tallentuu vain tämän laitteen selaimeen. Mitään ei lähetetä verkkoon.": "The lesson plan is saved only in this device's browser. Nothing is sent over the network.",
+    "Vaihe": "Phase",
+    "Vaiheen otsikko": "Phase title",
+    "Vaiheen tavoite": "Phase goal",
+    "Vaiheen kesto minuutteina": "Phase length in minutes",
+    "Otsikko": "Title",
+    "Tavoite": "Goal",
+    "Siirrä vaihetta ylös": "Move the phase up",
+    "Siirrä vaihetta alas": "Move the phase down",
+    "Poista vaihe": "Delete the phase",
+    "Ei vaiheita. Lisää ensimmäinen vaihe.": "No phases. Add the first phase.",
+    "Yhteensä": "In total",
+    "vaihetta": "phases",
+    "Tunti päättyi.": "The lesson has ended.",
+    "käynnissä": "in progress",
+    "Vaiheita on enintään 12.": "At most 12 phases.",
     "Kiviruukin teollinen maskotti": "The Kiviruukki mascot"
     };
   const FI = Object.fromEntries(Object.entries(EN).map(([f, e]) => [e, f]));
@@ -1971,7 +2071,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     calcFrame.style.transform = `translateX(-50%) scale(${k})`;
   }
   new ResizeObserver(fitCalc).observe(calcBody);
-  const cardEls = {clock:$('#widget-clock'), timer:$('#widget-timer'), wheel:$('#wheel'), calc:$('#calc'), poll:$('#poll')};
+  const cardEls = {clock:$('#widget-clock'), timer:$('#widget-timer'), wheel:$('#wheel'), calc:$('#calc'), poll:$('#poll'), lesson:$('#lesson')};
   // Kysely (Ruukkikysely): oma palvelu; esittäjän sivu ladataan vasta, kun kortti avataan
   const POLL_URL = 'https://ruukkikysely.lauri-k-hellsten.workers.dev';
   // osallistujat liittyvät Ruukkitaulun omalla sivulla (tyokalut/kysely/), joten QR-koodissa näkyy Ruukkitaulun osoite
@@ -1982,9 +2082,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     timer:{x:70, y:40, w:28, h:48, open:true},
     calc:{x:52, y:11, w:21, h:66, open:false},
     poll:{x:3, y:4, w:70, h:90, open:false},
+    lesson:{x:3, y:38, w:34, h:58, open:false},
     wheel:{x:38, y:4, w:60, h:92, open:false}
   };
-  const CARD_MIN = {clock:[170,100], timer:[330,360], calc:[180,260], wheel:[300,380], poll:[340,360]};
+  const CARD_MIN = {clock:[170,100], timer:[330,360], calc:[180,260], wheel:[300,380], poll:[340,360], lesson:[320,380]};
   let cardState = {};
   try{ cardState = JSON.parse(localStorage.getItem('kiviruukki.cards') || '{}'); }catch(_){ cardState = {}; }
   // the page opens clean: every card starts hidden (position and size are remembered)
@@ -2084,6 +2185,154 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   function layoutCards(){ Object.keys(cardEls).forEach(applyCard); }
   layoutCards();
   new ResizeObserver(layoutCards).observe(workspace);
+
+  // --- Tuntirunko (lesson plan, 100.1) ------------------------------------
+  // The lesson is split into phases (title, goal, minutes). When a phase starts the Ajastin is set to its minutes and started,
+  // and the title and goal are shown large above the board text. The plan lives in this browser only (localStorage, key
+  // kiviruukki.lesson): nothing is sent anywhere. Which phase is on is kept in memory only. Peruuta / Tee uudelleen have their
+  // own history for the plan (at most 50 steps, not stored).
+  const lessonApi = (() => {
+    const KEY = 'kiviruukki.lesson', MAXP = 12, MAXH = 50;
+    const card = $('#lesson'), list = $('#lessonList'), banner = $('#lessonBanner'), status = $('#lessonStatus');
+    const bStart = $('#lessonStart'), bPrev = $('#lessonPrev'), bNext = $('#lessonNext'), bStop = $('#lessonStop');
+    const bAdd = $('#lessonAdd'), bUndo = $('#lessonUndo'), bRedo = $('#lessonRedo');
+    const clampMin = v => Math.min(180, Math.max(1, Math.round(v * 10) / 10));
+    const clean = p => ({t: String(p && p.t || '').slice(0, 80), g: String(p && p.g || '').slice(0, 200),
+      m: Number.isFinite(+(p && p.m)) && +p.m > 0 ? clampMin(+p.m) : 5});
+    let phases = [];
+    try{
+      const s = JSON.parse(localStorage.getItem(KEY) || '{}');
+      if (s && Array.isArray(s.phases)) phases = s.phases.slice(0, MAXP).map(clean);
+    }catch(_){}
+    let active = -1, ended = false;
+    const save = () => { try{ localStorage.setItem(KEY, JSON.stringify({v: 1, phases})); }catch(_){} };
+    // history of the plan: snapshots as JSON text
+    const hist = {stack: [JSON.stringify(phases)], i: 0};
+    function histButtons(){ bUndo.disabled = hist.i <= 0; bRedo.disabled = hist.i >= hist.stack.length - 1; }
+    function commit(){
+      const snap = JSON.stringify(phases);
+      if (snap === hist.stack[hist.i]) return;
+      hist.stack.length = hist.i + 1; hist.stack.push(snap);
+      if (hist.stack.length > MAXH + 1) hist.stack.shift();
+      hist.i = hist.stack.length - 1;
+      save(); histButtons();
+    }
+    function goHist(d){
+      const j = hist.i + d; if (j < 0 || j >= hist.stack.length) return;
+      hist.i = j; phases = JSON.parse(hist.stack[j]);
+      if (active >= phases.length){ active = phases.length - 1; if (active < 0) stop(); }
+      save(); histButtons(); render(); showBanner();
+    }
+    const undo = () => goHist(-1), redo = () => goHist(1);
+
+    function fmt(m){ return String(m).replace('.', lang === 'en' ? '.' : ','); }
+    function updateStatus(){
+      const total = phases.reduce((a, p) => a + p.m, 0);
+      if (!phases.length) status.textContent = t('Ei vaiheita. Lisää ensimmäinen vaihe.');
+      else if (ended) status.textContent = t('Tunti päättyi.');
+      else if (active >= 0) status.textContent = `${t('Vaihe')} ${active + 1}/${phases.length} ${t('käynnissä')}`;
+      else status.textContent = `${t('Yhteensä')} ${fmt(Math.round(total * 10) / 10)} min · ${phases.length} ${t('vaihetta')}`;
+      bStart.hidden = active >= 0;
+      bPrev.hidden = bNext.hidden = bStop.hidden = active < 0;
+      bStart.disabled = !phases.length;
+      bPrev.disabled = active <= 0;
+      bAdd.disabled = false;
+    }
+    function showBanner(){
+      banner.textContent = '';
+      if (active < 0 || !phases[active]){ banner.hidden = true; updateStatus(); return; }
+      const p = phases[active];
+      const box = document.createElement('div'); box.className = 'lb-text';
+      const meta = document.createElement('div'); meta.className = 'lb-meta';
+      meta.textContent = `${t('Vaihe')} ${active + 1}/${phases.length} · ${fmt(p.m)} min`;
+      const ti = document.createElement('div'); ti.className = 'lb-title'; ti.textContent = p.t || `${t('Vaihe')} ${active + 1}`;
+      box.append(meta, ti);
+      if (p.g){ const g = document.createElement('div'); g.className = 'lb-goal'; g.textContent = p.g; box.append(g); }
+      const nav = document.createElement('div'); nav.className = 'lb-nav';
+      const mk = (txt, label, fn, dis) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = txt; b.title = t(label); b.setAttribute('aria-label', t(label)); b.disabled = !!dis; b.addEventListener('click', fn); return b; };
+      nav.append(mk('◀', 'Edellinen vaihe', () => go(-1), active <= 0), mk('▶', 'Seuraava vaihe', () => go(1)));
+      banner.append(box, nav);
+      banner.hidden = false;
+      updateStatus();
+      list.querySelectorAll('.lesson-row').forEach((r, i) => { r.classList.toggle('now', i === active); if (i === active) r.setAttribute('aria-current', 'step'); else r.removeAttribute('aria-current'); });
+    }
+    function startPhase(i){
+      active = i; ended = false;
+      const p = phases[i];
+      timerMin = p.m; loadTimer();                 // not stored as the timer's own default
+      setCard('timer', true);
+      timerFrame.addEventListener('load', () => { pressTimer('startBtn'); }, {once: true});
+      showBanner();
+    }
+    function stop(){ active = -1; showBanner(); }
+    function go(d){
+      if (active < 0) return;
+      const n = active + d;
+      if (n < 0) return;
+      if (n >= phases.length){ ended = true; active = -1; showBanner(); return; }
+      startPhase(n);
+    }
+
+    function render(){
+      list.textContent = '';
+      phases.forEach((p, i) => {
+        const li = document.createElement('li'); li.className = 'lesson-row';
+        const n = document.createElement('span'); n.className = 'lr-n'; n.textContent = String(i + 1);
+        const ti = document.createElement('input'); ti.className = 'lr-t'; ti.type = 'text'; ti.maxLength = 80; ti.value = p.t;
+        ti.placeholder = t('Otsikko'); ti.setAttribute('aria-label', `${t('Vaiheen otsikko')} ${i + 1}`);
+        const m = document.createElement('input'); m.className = 'lr-m'; m.type = 'text'; m.inputMode = 'decimal'; m.value = fmt(p.m);
+        m.setAttribute('aria-label', `${t('Vaiheen kesto minuutteina')} ${i + 1}`); m.title = t('Vaiheen kesto minuutteina');
+        const g = document.createElement('input'); g.className = 'lr-g'; g.type = 'text'; g.maxLength = 200; g.value = p.g;
+        g.placeholder = t('Tavoite'); g.setAttribute('aria-label', `${t('Vaiheen tavoite')} ${i + 1}`);
+        const btns = document.createElement('div'); btns.className = 'lr-btns';
+        const mk = (txt, label, fn, dis) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = txt; b.title = t(label); b.setAttribute('aria-label', `${t(label)} ${i + 1}`); b.disabled = !!dis; b.addEventListener('click', fn); return b; };
+        btns.append(mk('↑', 'Siirrä vaihetta ylös', () => move(i, -1), i === 0), mk('↓', 'Siirrä vaihetta alas', () => move(i, 1), i === phases.length - 1), mk('✕', 'Poista vaihe', () => remove(i)));
+        ti.addEventListener('input', () => { p.t = ti.value; save(); if (active === i) showBanner(); });
+        g.addEventListener('input', () => { p.g = g.value; save(); if (active === i) showBanner(); });
+        ti.addEventListener('change', commit); g.addEventListener('change', commit);
+        m.addEventListener('change', () => {
+          const v = parseTime(m.value);
+          if (Number.isFinite(v) && v > 0 && v <= 180){ p.m = clampMin(v); commit(); if (active === i) showBanner(); updateStatus(); }
+          m.value = fmt(p.m);
+        });
+        li.append(n, ti, m, g, btns);
+        list.append(li);
+      });
+      updateStatus();
+    }
+    function add(){
+      if (phases.length >= MAXP) return;
+      phases.push({t: '', g: '', m: 5}); commit(); render();
+      const rows = list.querySelectorAll('.lr-t'); if (rows.length) rows[rows.length - 1].focus();
+    }
+    function move(i, d){
+      const j = i + d; if (j < 0 || j >= phases.length) return;
+      [phases[i], phases[j]] = [phases[j], phases[i]];
+      if (active === i) active = j; else if (active === j) active = i;
+      commit(); render(); showBanner();
+    }
+    function remove(i){
+      phases.splice(i, 1);
+      if (active === i){ active = -1; } else if (active > i) active--;
+      commit(); render(); showBanner();
+    }
+    bAdd.addEventListener('click', add);
+    bStart.addEventListener('click', () => { if (phases.length) startPhase(0); });
+    bNext.addEventListener('click', () => go(1));
+    bPrev.addEventListener('click', () => go(-1));
+    bStop.addEventListener('click', stop);
+    bUndo.addEventListener('click', undo); bRedo.addEventListener('click', redo);
+    // Ctrl+Z / Ctrl+Y inside the card (outside its text fields, which keep the browser's own undo) act on the plan, not on the board
+    card.addEventListener('keydown', e => {
+      if (!(e.ctrlKey || e.metaKey) || e.altKey || e.target.closest('input')) return;
+      const k = e.key.toLowerCase();
+      if (k === 'z' && !e.shiftKey){ e.preventDefault(); e.stopPropagation(); undo(); }
+      else if (k === 'y' || (k === 'z' && e.shiftKey)){ e.preventDefault(); e.stopPropagation(); redo(); }
+    });
+    document.addEventListener('langchange', () => { render(); showBanner(); histButtons(); });
+    render(); histButtons();
+    return {get phases(){ return phases; }, get active(){ return active; }};
+  })();
 
 
   // --- Lucky wheel (Onnenpyörä) ------------------------------------------
@@ -2189,7 +2438,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'), tabQ: $('#wheelTabQ'), tabB: $('#wheelTabB'), tabT: $('#wheelTabT'), teamPane: $('#wheelTeamsPane'), teamBar: $('#wheelTeamBar'), board: $('#wheelBoard'), teamN: $('#wheelTeamN'), teamNames: $('#wheelTeamNames'), teamRounds: $('#wheelTeamRounds'), ordC: $('#wheelOrdCyc'), ordR: $('#wheelOrdRnd'),
       qPane: $('#wheelQPane'), questions: $('#wheelQuestions'), clearQ: $('#wheelClearQ'), big: $('#wheelBig'), snd: $('#wheelSound'), ok: $('#wheelOk'), no: $('#wheelNo'), okN: $('#wheelOkN'), noN: $('#wheelNoN'), roundBtn: $('#wheelRound'), scoreSr: $('#wheelScoreSr'), waves: $('#wheelWaves'), mute: $('#wheelMute'), bigClose: $('#wheelBigClose'), card: $('#wheel'),
       namesPane: $('#wheelNamesPane'), numsPane: $('#wheelNumsPane'), names: $('#wheelNames'), clearNames: $('#wheelClearNames'),
-      pasteNote: $('#wheelPasteNote'), max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
+      pasteNote: $('#wheelPasteNote'), imp: $('#wheelImport'), impFile: $('#wheelImportFile'), remember: $('#wheelRemember'), forget: $('#wheelForget'), rosterNote: $('#wheelRosterNote'), max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
     };
     const COLORS = [['#012169', '#ffffff'], ['#fca5c7', '#012169'], ['#cfd9f3', '#012169']];
     const NS = 'http://www.w3.org/2000/svg';
@@ -2531,6 +2780,73 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     el.names.addEventListener('input', e => { W.roundUsed.clear(); W.roundMsg = false; if (e.inputType !== undefined || e.isTrusted) { pasted = 0; showPasteNote(); } flush(); W.result = null; W.winIdx = -1; W.rot = 0; refresh(); });
     el.clearNames.addEventListener('click', () => { flush(); pasted = 0; showPasteNote(); el.names.value = ''; W.removed = []; W.tally.clear(); W.roundUsed.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); });
     el.questions.addEventListener('input', () => { flush(); W.roundQ.clear(); W.roundMsg = false; W.usedQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); }); // plain text: never converted
+    // --- Nimilista (100.2): the class list can be kept on this device, only if the teacher ticks "Muista lista tällä laitteella" (off by default).
+    //     It lives in localStorage (key kiviruukki.roster) and nowhere else: never sent, never in the wheel's own settings key. Unohda lista
+    //     deletes it. Import reads a text / CSV file in the browser (FileReader), nothing is uploaded. ---
+    const ROSTER_KEY = 'kiviruukki.roster', ROSTER_MAX = 500;
+    const rosterNames = () => [...parseLines(el.names.value).map(x => x.label), ...W.removed].filter(x => x !== '');   // a drawn name that is out for now stays in the saved list
+    function rosterSave(){
+      if (!el.remember.checked) return;
+      try{ localStorage.setItem(ROSTER_KEY, JSON.stringify({v: 1, names: rosterNames().slice(0, ROSTER_MAX)})); }catch(_){}
+    }
+    function rosterNote(msg){ el.rosterNote.textContent = msg || ''; }
+    function parseCsvNames(text){
+      const out = [];
+      const lines = String(text).replace(/^\uFEFF/, '').split(/\r?\n/);
+      lines.forEach((line, i) => {
+        if (!line.trim()) return;
+        const cells = []; let cur = '', q = false;
+        const delim = line.includes('\t') ? '\t' : line.includes(';') ? ';' : ',';
+        for (const ch of line){
+          if (ch === '"') q = !q;
+          else if (ch === delim && !q){ cells.push(cur); cur = ''; }
+          else cur += ch;
+        }
+        cells.push(cur);
+        const name = cells.map(c => c.replace(/\s+/g, ' ').trim()).find(c => c !== '' && !/^\d+$/.test(c));
+        if (!name) return;
+        if (i === 0 && /^(nimi|nimet|name|names|etunimi|oppilas|opiskelija|student|oppilaat)$/i.test(name)) return;   // a header row
+        out.push(name.slice(0, 80));
+      });
+      return out.slice(0, ROSTER_MAX);
+    }
+    try{
+      const r = JSON.parse(localStorage.getItem(ROSTER_KEY) || 'null');
+      if (r && Array.isArray(r.names)){
+        el.names.value = r.names.slice(0, ROSTER_MAX).map(x => String(x).replace(/\s+/g, ' ').trim().slice(0, 80)).filter(Boolean).join('\n');
+        el.remember.checked = true;
+      }
+    }catch(_){}
+    el.remember.addEventListener('change', () => {
+      if (el.remember.checked){ rosterSave(); rosterNote(t(rosterNames().length ? 'Lista muistetaan tällä laitteella' : 'Lista muistetaan, kun siihen tulee nimiä')); }
+      else { try{ localStorage.removeItem(ROSTER_KEY); }catch(_){} rosterNote(t('Tallennettu lista poistettu')); }
+    });
+    el.forget.addEventListener('click', () => {
+      if (W.busy) return;
+      try{ localStorage.removeItem(ROSTER_KEY); }catch(_){}
+      el.remember.checked = false; el.clearNames.click(); rosterNote(t('Lista unohdettu'));
+    });
+    el.imp.addEventListener('click', () => { if (!W.busy) el.impFile.click(); });
+    el.impFile.addEventListener('change', () => {
+      const f = el.impFile.files && el.impFile.files[0]; el.impFile.value = '';
+      if (!f) return;
+      if (f.size > 1000000){ rosterNote(t('Tiedosto on liian suuri')); return; }
+      const fr = new FileReader();
+      fr.onload = () => {
+        const names = parseCsvNames(fr.result);
+        if (!names.length){ rosterNote(t('Tiedostosta ei löytynyt nimiä')); return; }
+        flush();
+        const v = el.names.value.replace(/\s+$/, '');
+        el.names.value = (v ? v + '\n' : '') + names.join('\n');
+        el.names.dispatchEvent(new Event('input'));
+        rosterNote(`${names.length} ${t(names.length === 1 ? 'nimi tuotu' : 'nimeä tuotu')}`);
+      };
+      fr.onerror = () => rosterNote(t('Tiedoston luku ei onnistunut'));
+      fr.readAsText(f);
+    });
+    el.names.addEventListener('input', rosterSave);
+    el.clearNames.addEventListener('click', rosterSave);
+    window.addEventListener('pagehide', rosterSave);
     el.clearQ.addEventListener('click', () => { flush(); el.questions.value = ''; W.usedQ.clear(); W.roundQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.questions.focus(); });
     // --- Formula input for the question list: Lisää kaava opens a MathQuill field; Lisää writes $latex$ at the caret of the list,
     //     Peruuta (or Esc) closes it and changes nothing. Old lists have no $…$ and work as before. Nothing is stored or sent. ---
@@ -2664,13 +2980,14 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     }
     const typing=e.target.isContentEditable || e.target.closest('input,textarea,select,[contenteditable="true"],.math-editor');
     if(typing || e.ctrlKey || e.metaKey || e.altKey) return;
-    if(e.target.closest('#wheel')) return; // Space and Enter belong to the wheel's own buttons
+    if(e.target.closest('#wheel,#lesson')) return; // Space and Enter belong to the wheel's own buttons
     if(e.code==='Space'){e.preventDefault();toggleTimer();}
     else if(e.key.toLowerCase()==='r') resetTimer();
     else if(e.key.toLowerCase()==='f') toggleFullscreen();
     else if(e.key.toLowerCase()==='l') toggleCard('calc');
     else if(e.key.toLowerCase()==='k') toggleCard('poll');
     else if(e.key.toLowerCase()==='o') toggleCard('wheel');
+    else if(e.key.toLowerCase()==='t') toggleCard('lesson');
     else if(e.key==='+') adjustTime(60000);
     else if(e.key==='-') adjustTime(-60000);
     else if(e.key.toLowerCase()==='p') setPen(!noteWidget.classList.contains('drawing'));

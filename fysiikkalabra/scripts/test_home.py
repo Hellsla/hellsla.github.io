@@ -231,7 +231,7 @@ for lang in i18n.languages():
                 uc = re.search(r'<ol class="lessons ch-cards" id="unit-cards">(.*?)</ol>', pg, re.S)
                 live = re.findall(r'<li class="live ch-card">(.*?)</li>', uc.group(1), re.S) if uc else []
                 expect(f"{lang} {code}: one section per chapter, its heading without the question (teacher 2026-11-08)", uc and uc.group(1).count('class="ch-theme"') == len(local[code]["chapters"]) and 'class="ch-theme-q"' not in uc.group(1))
-                crows = re.findall(r'<li class="ch-theme-row"><h3 class="ch-theme"[^>]*>(\d+) · [^<]+</h3><span class="ch-range">(\d+)[^<]*</span></li>(.*?)(?=<li class="ch-theme-row"|$)', uc.group(1) if uc else "", re.S)
+                crows = re.findall(r'<li class="ch-theme-row"><h3 class="ch-theme"[^>]*>(\d+) · [^<]+</h3><span class="ch-range">(\d+)[^<]*</span>(?:<div class="ch-intro".*?</div>)?</li>(.*?)(?=<li class="ch-theme-row"|$)', uc.group(1) if uc else "", re.S)
                 expect(f"{lang} {code}: each chapter is a row of its own before its units, in order, with their count (teacher 2026-11-10)",
                        [int(k) for k, _, _ in crows] == list(range(1, len(local[code]["chapters"]) + 1))
                        and [int(n) for _, n, _ in crows] == [len(ch["units"]) for ch in local[code]["chapters"]]
