@@ -40,6 +40,10 @@ Submitted work is handled in the school's teaching in the same way as work retur
 
 ## How do I delete it?
 
+The button *Delete all my learning data* removes all learning data from this browser: solutions and answers, progress, self-assessments and the other data listed above. It first tells you what will go and offers to save a file. Pages saved for offline use, the read-aloud speech model and settings, and the data of the teacher's tools stay.
+
+<div class="work-tools" id="poista-tiedot" hidden></div>
+
 You can clear the data saved in your browser at any time by deleting the site data in your browser settings (Cookies and site data). On a shared computer, clear it when you finish or use a private window. The work files you saved are ordinary files on your device, so delete them yourself. Clearing the browser does not delete a file you have already submitted. The task record is removed together with the browser's site data. On the coach page you can remove the task record alone with the button Clear the coach's data.
 
 ## Outside services

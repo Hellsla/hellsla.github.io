@@ -40,6 +40,10 @@ Palautettua työtä käsitellään koulun opetuksessa samoin kuin muissakin koul
 
 ## Miten poistan tiedot?
 
+Painike *Poista kaikki oppimistietoni* poistaa tästä selaimesta kaikki oppimistiedot: ratkaisut ja vastaukset, edistymisen, itsearviot ja muut yllä luetellut tiedot. Se kertoo ensin, mitä poistuu, ja tarjoaa tallennusta tiedostoon. Verkottomaan käyttöön tallennetut sivut, ääneenluvun puhemalli ja asetukset sekä opettajan työkalujen tiedot säilyvät.
+
+<div class="work-tools" id="poista-tiedot" hidden></div>
+
 Voit tyhjentää selaimeen tallentuneet tiedot milloin tahansa poistamalla selaimen sivustotiedot (selaimen asetuksista kohdasta Evästeet ja sivustotiedot). Jos käytät yhteiskäyttöistä konetta, tyhjennä tiedot lopuksi tai käytä yksityistä selausikkunaa. Tallentamasi työtiedostot ovat laitteellasi tavallisia tiedostoja, joten poista ne itse. Tyhjentäminen ei poista tiedostoa, jonka olet jo palauttanut. Tehtäväkirjaus poistuu samalla, kun poistat selaimen sivustotiedot. Valmentajan sivulla voit poistaa pelkän tehtäväkirjauksen painikkeella Tyhjennä valmentajan tiedot.
 
 ## Ulkopuoliset palvelut
