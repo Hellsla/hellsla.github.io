@@ -1283,7 +1283,19 @@
       "nopeus": "Speed",
       "hidas": "slow",
       "normaali": "normal",
-      "nopea": "fast"
+      "nopea": "fast",
+      "kuvio_valinta": "Free-body diagram",
+      "valmis": "ready-made",
+      "rakenna": "build it yourself",
+      "tarkista": "Check",
+      "p_paino": "weight $\\overline{G}$",
+      "p_tuki": "normal force $\\overline{N}$",
+      "p_naru": "force of the rope or handle $\\overline{F}$",
+      "p_kitka": "friction $\\overline{F}_\\mu$",
+      "p_liike": "force of motion",
+      "k_voimat": "Every force acting on the object is included, and there are no invented forces.",
+      "k_suunnat": "Every force points in the physically correct direction.",
+      "k_suuruudet": "The arrow lengths are in the right proportion where the sizes are known, and forces are not mixed up with components, velocity or acceleration."
     },
     "fy4-4": {
       "kaynnista": "Start",

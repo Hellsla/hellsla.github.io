@@ -1264,7 +1264,19 @@
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
-      "nopea": "nopea"
+      "nopea": "nopea",
+      "kuvio_valinta": "Voimakuvio",
+      "valmis": "valmis",
+      "rakenna": "rakenna itse",
+      "tarkista": "Tarkista",
+      "p_paino": "paino $\\overline{G}$",
+      "p_tuki": "tukivoima $\\overline{N}$",
+      "p_naru": "narun tai kahvan voima $\\overline{F}$",
+      "p_kitka": "kitka $\\overline{F}_\\mu$",
+      "p_liike": "liikevoima",
+      "k_voimat": "Kaikki kappaleeseen vaikuttavat voimat ovat mukana, eikä kuviossa ole keksittyjä voimia.",
+      "k_suunnat": "Jokainen voima osoittaa fysikaalisesti oikeaan suuntaan.",
+      "k_suuruudet": "Nuolten pituudet ovat oikeassa suhteessa, kun suuruudet tiedetään, eikä voimia ole sekoitettu komponentteihin, nopeuteen tai kiihtyvyyteen."
     },
     "fy4-12": {
       "kaynnista": "Käynnistä",

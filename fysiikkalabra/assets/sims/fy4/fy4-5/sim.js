@@ -7,6 +7,13 @@
 // Right: the force diagram (voimakuvio) drawn to one fixed scale for every setting, so lengths can be compared: solid red
 // arrows are forces, dashed ones the components of F (checkbox). The sled is a plain rectangle and every force starts at
 // its point of application on it (a push ends there, at the handle); no point-particle diagram (Finnish upper secondary).
+// Build mode (work queue 58.4, "Voimakuvio: rakenna itse"): the diagram starts empty; the reader adds forces from a palette
+// (weight, normal force, the force of the rope or handle, and two that do not belong here: friction, which the model
+// leaves out, and the "force of motion" of a common misconception), turns each arrow in 15° steps and sets its length in
+// 10 N steps by dragging its free end (sim-embed.js flSimDrag) or with the arrow keys, and presses Tarkista. The check
+// compares the reader's vectors with the model's: the set of forces, each direction (the angle between the two vectors at
+// most 10°) and the order of the lengths. It answers with three shared criteria ticked or crossed, never with the diagram;
+// the ready-made diagram is one choice away. While an experiment has locked a control the diagram is the ready-made one.
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const g = 9.81, S = 0.34;                                              // m/s², px per newton in the force diagram
@@ -14,6 +21,46 @@ new p5((p) => {
   const D = { x: 468, y: 228, w: 90, h: 34 };                            // force diagram: the sled's rectangle (centre, size)
   const RED = [201, 42, 42], BLUE = [25, 113, 194], INKC = [31, 41, 51];
   let btn, slF, slA, lF, lA, selTapa, selM, cbKomp, selSpeed, readout;
+  let selKuvio, btnCheck, result, built = [], verdict = null, shown = null;
+  // the palette of the build mode: where each arrow starts on the sled, and the direction it has when it is added (never the right one)
+  const PANEL = { x0: 350, x1: 592, y0: 40, y1: 392 }, STEP_A = 15, STEP_F = 10, MIN_F = 30, NEW_F = 150;
+  const PALETTE = [
+    { id: 'G', key: 'p_paino', sym: '$\\overline{G}$', at: () => [D.x, D.y], a0: () => 180 },
+    { id: 'N', key: 'p_tuki', sym: '$\\overline{N}$', at: () => [D.x - 14, D.y + D.h / 2], a0: () => 240 },
+    { id: 'F', key: 'p_naru', sym: '$\\overline{F}$', at: (push) => [D.x + (push ? -1 : 1) * D.w / 2, D.y - D.h / 2], a0: (push) => (push ? 270 : 90) },
+    { id: 'Fmu', key: 'p_kitka', sym: '$\\overline{F}_\\mu$', at: () => [D.x + 26, D.y + D.h / 2], a0: () => 300 },
+    { id: 'L', key: 'p_liike', sym: null, at: () => [D.x + D.w / 2, D.y], a0: () => 0 },
+  ];
+  const plain = (t) => t.replace(/\$[^$]*\$/g, '').replace(/\s+/g, ' ').trim();   // a palette text without its symbol: a handle's name for a screen reader
+  const building = () => selKuvio && selKuvio.value() === 'itse';
+  const pushing = () => selTapa.value() === 'tyonto';
+  const vecOf = (b) => [b.F * Math.cos(b.ang * Math.PI / 180), b.F * Math.sin(b.ang * Math.PI / 180)];   // newtons, x right, y up
+  // the free end of a built arrow on the canvas: its tip, or its tail when the arrow ends at its point of application (a push)
+  const freeEnd = (b) => { const [x, y] = b.def.at(pushing()), v = vecOf(b), s = b.id === 'F' && pushing() ? -S : S; return [x + v[0] * s, y - v[1] * s]; };
+  const inPanel = (b) => { const [x, y] = freeEnd(b); return x >= PANEL.x0 && x <= PANEL.x1 && y >= PANEL.y0 && y <= PANEL.y1; };
+  const setArrow = (b, ang, F) => {
+    b.ang = ((Math.round(ang / STEP_A) * STEP_A) % 360 + 360) % 360;
+    b.F = Math.max(MIN_F, Math.round(F / STEP_F) * STEP_F);
+    while (b.F > MIN_F && !inPanel(b)) b.F -= STEP_F;                       // the free end stays on the diagram's panel
+    verdict = null;
+  };
+  // the check, with vectors: the model's forces against the reader's arrows
+  const check = () => {
+    const f = forces(), want = { G: [0, -f.G], N: [0, f.N] };
+    if (f.F > 0) want.F = [f.Fx, f.Fy];
+    const on = built.filter((b) => b.on), need = Object.keys(want), have = on.filter((b) => want[b.id]);
+    const len = (u) => Math.hypot(u[0], u[1]);
+    const between = (u, w) => Math.acos(Math.max(-1, Math.min(1, (u[0] * w[0] + u[1] * w[1]) / (len(u) * len(w))))) * 180 / Math.PI;
+    const voimat = have.length === need.length && on.length === need.length;
+    const suunnat = have.length > 0 && have.every((b) => between(vecOf(b), want[b.id]) <= 10.001);
+    let suuruudet = have.length === need.length;
+    for (let i = 0; i < have.length; i++) for (let j = i + 1; j < have.length; j++) {
+      const a = len(want[have[i].id]), c = len(want[have[j].id]), A = have[i].F, C = have[j].F;
+      if (Math.abs(a - c) <= 0.1 * Math.max(a, c)) { if (Math.abs(A - C) > 0.25 * Math.max(A, C)) suuruudet = false; }   // about equal in the model: about equal in the drawing
+      else if ((a - c) * (A - C) <= 0) suuruudet = false;                                                                   // otherwise the same order
+    }
+    verdict = { voimat, suunnat, suuruudet };
+  };
   let v = 0, scroll = 0, running = false, labels = [];
 
   const forces = () => {
@@ -42,14 +89,37 @@ new p5((p) => {
     const ls = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(ls); selSpeed = p.createSelect().parent(ls);
     selSpeed.option(__('hidas'), '0.5'); selSpeed.option(__('normaali'), '1'); selSpeed.option(__('nopea'), '2'); selSpeed.selected('1');
     const lk = p.createElement('label').parent(controls); cbKomp = p.createCheckbox('', false).parent(lk); p.createSpan(__('komponentit')).parent(lk);
-    for (const e of [selTapa.elt, selM.elt, slF.elt, slA.elt]) { e.addEventListener('input', () => { v = 0; }); e.addEventListener('change', () => { v = 0; }); }
+    for (const e of [selTapa.elt, selM.elt, slF.elt, slA.elt]) { e.addEventListener('input', () => { v = 0; verdict = null; }); e.addEventListener('change', () => { v = 0; verdict = null; }); }
+    // build mode: the choice, the palette (shown in build mode only) and the check
+    const lq = p.createElement('label').parent(controls); p.createSpan(__('kuvio_valinta')).parent(lq); selKuvio = p.createSelect().parent(lq);
+    selKuvio.option(__('valmis'), 'valmis'); selKuvio.option(__('rakenna'), 'itse'); selKuvio.selected('valmis');
+    selKuvio.elt.addEventListener('change', () => { verdict = null; });
+    built = PALETTE.map((def) => {
+      const lab_ = p.createElement('label').parent(controls), cb = p.createCheckbox('', false).parent(lab_); p.createSpan(__(def.key)).parent(lab_);
+      const b = { id: def.id, def, on: false, ang: 0, F: NEW_F, cb, row: lab_ };
+      cb.elt.addEventListener('change', () => { b.on = cb.checked(); if (b.on) setArrow(b, def.a0(pushing()), NEW_F); verdict = null; });
+      return b;
+    });
+    btnCheck = p.createButton(__('tarkista')).parent(controls); btnCheck.elt.addEventListener('click', check);
+    result = p.createDiv('').parent('sim-root').class('readout'); result.elt.setAttribute('aria-live', 'polite');
     p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     restart();
+    // the free ends of the built arrows are dragged or moved with the arrow keys (← → turn by 15°, ↑ ↓ change the length by 10 N)
+    if (window.flSimDrag) window.flSimDrag(p.canvas, {
+      handles: () => (building() ? built.filter((b) => b.on).map((b) => { const [x, y] = freeEnd(b); return { id: b.id, x, y, label: plain(__(b.def.key)), value: `${b.ang}°, ${b.F} N` }; }) : []),
+      onDrag: (x, y, h) => {
+        const b = built.find((q) => q.id === h.id), [ax, ay] = b.def.at(pushing()), sgn = b.id === 'F' && pushing() ? -1 : 1;
+        const dx = sgn * (x - ax), dy = sgn * (ay - y);
+        if (Math.hypot(dx, dy) > 4) setArrow(b, Math.atan2(dy, dx) * 180 / Math.PI, Math.hypot(dx, dy) / S);
+      },
+      onKey: (dx, dy, h) => { const b = built.find((q) => q.id === h.id); setArrow(b, b.ang - dx * STEP_A, b.F - dy * STEP_F); },
+    });
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { F: { input: slF.elt, unit: 'N' }, alpha: { input: slA.elt, unit: '°' }, m: { input: selM.elt, unit: 'kg' }, tapa: { input: selTapa.elt, unit: '' } },
-      reset: () => { slF.value(100); slA.value(30); selM.selected('20'); selTapa.selected('veto'); cbKomp.checked(false); restart(); },
+      reset: () => { slF.value(100); slA.value(30); selM.selected('20'); selTapa.selected('veto'); cbKomp.checked(false); selKuvio.selected('valmis');
+                     for (const b of built) { b.on = false; b.cb.checked(false); } verdict = null; restart(); },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
@@ -60,8 +130,21 @@ new p5((p) => {
     lF.html(__('voima', { F: tx(f.F, 0) })); lA.html(__('kulma', { a: tx(f.al * 180 / Math.PI, 0) }));
     const bt = running ? __('tauko') : __('kaynnista'); if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     readout.html(__('lukemat', { G: tx(f.G, 0), N: tx(f.N, 0), Fx: tx(f.Fx, 0), Fy: tx(Math.abs(f.Fy), 0), sx: tx(f.sumFx, 0), a: tx(f.a, 2), v: tx(v, 1) }));
+    // an experiment that has locked a control reads the ready-made diagram: build mode waits until it ends
+    const locked = [slF, slA, selM, selTapa].some((e) => e.elt.disabled);
+    if (locked && building()) { selKuvio.selected('valmis'); verdict = null; }
+    if (selKuvio.elt.disabled !== locked) selKuvio.elt.disabled = locked;
+    const itse = building(), on = built.filter((b) => b.on);
+    for (const b of built) { const d = itse ? '' : 'none'; if (b.row.elt.style.display !== d) b.row.elt.style.display = d; }
+    if (btnCheck.elt.hidden === itse) btnCheck.elt.hidden = !itse;
+    for (const b of on) if (!inPanel(b)) setArrow(b, b.ang, b.F);            // pull ↔ push moves the rope's arrow: keep it on the panel
+    const rows = itse && verdict ? [['voimat', 'k_voimat'], ['suunnat', 'k_suunnat'], ['suuruudet', 'k_suuruudet']].map(([q, key]) => `${verdict[q] ? '✓' : '✗'} ${__(key)}`).join('<br>') : '';
+    if (rows !== shown) { shown = rows; result.html(rows); }
+    const sum = on.reduce((a, b) => { const u = vecOf(b); return [a[0] + u[0], a[1] + u[1]]; }, [0, 0]);
     window.simState = { F: f.F, alpha: f.al * 180 / Math.PI, m: f.m, tapa: selTapa.value(), komponentit: cbKomp.checked(),
-                        G: f.G, N: f.N, Fx: f.Fx, Fy: f.Fy, sumFx: f.sumFx, sumFy: f.N + f.Fy - f.G, a: f.a, v, running, labels: null };
+                        G: f.G, N: f.N, Fx: f.Fx, Fy: f.Fy, sumFx: f.sumFx, sumFy: f.N + f.Fy - f.G, a: f.a, v, running,
+                        kuvio: itse ? 'itse' : 'valmis', oma: on.map((b) => ({ id: b.id, kulma: b.ang, F: b.F })), omaSumma: sum,
+                        tarkistus: itse && verdict ? { voimat: verdict.voimat ? 1 : 0, suunnat: verdict.suunnat ? 1 : 0, suuruudet: verdict.suuruudet ? 1 : 0 } : null, labels: null };
     const k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));
     const fh = Math.round((k > 1.2 ? 14 : 12) * k);                         // 14 CSS px on a phone, 12 on a wide screen (visual audit 2026-11-01)
     labels = [];
@@ -136,6 +219,17 @@ new p5((p) => {
     const w = D.w, h = D.h;
     grect(D.x - w / 2, D.y - h / 2, w, h, [[251, 248, 240], [240, 234, 220]], false, 0);
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2); p.rect(D.x - w / 2, D.y - h / 2, w, h);
+    if (building()) {                                       // the reader's own arrows, each with a grip at its free end
+      const push = f.push;
+      for (const b of built) {
+        if (!b.on) continue;
+        const at = b.def.at(push), u = vecOf(b), atTip = b.id === 'F' && push, name = b.def.sym || `$\\text{${__(b.def.key)}}$`;
+        arrow(atTip ? [at[0] - u[0] * S, at[1] + u[1] * S] : at, u, name, fh, k, atTip, true);
+        const [gx, gy] = freeEnd(b);
+        p.stroke(...RED); p.strokeWeight(2); p.fill(255); p.circle(gx, gy, atTip ? 11 : 9);
+      }
+      return;
+    }
     const pG = [D.x, D.y], pN = [D.x - 14, D.y + h / 2];   // N left of G, clear of the F_y label
     const pF = f.push ? [D.x - w / 2, D.y - h / 2] : [D.x + w / 2, D.y - h / 2];   // the handle's or the rope's corner
     const F = [f.Fx, f.Fy];
@@ -150,7 +244,7 @@ new p5((p) => {
       }
     }
   }
-  function arrow(at, vec, name, fh, k, atTail) {
+  function arrow(at, vec, name, fh, k, atTail, inside) {
     const x2 = at[0] + vec[0] * S, y2 = at[1] - vec[1] * S, L = Math.hypot(x2 - at[0], y2 - at[1]);
     if (L < 1) return;
     const a = Math.atan2(y2 - at[1], x2 - at[0]), H = 12;
@@ -162,8 +256,14 @@ new p5((p) => {
     head(); c.lineWidth = 3; c.lineJoin = 'round'; c.stroke();
     c.strokeStyle = red; c.lineWidth = 3.5; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
     head(); c.fillStyle = red; c.fill(); c.restore();
-    if (atTail) lab(name, at[0] - 16 * Math.cos(a), at[1] - 16 * Math.sin(a) + fh * 0.36, 'c', fh, RED);
-    else lab(name, x2 + 16 * Math.cos(a), y2 + 16 * Math.sin(a) + fh * 0.36, 'c', fh, RED);
+    const [lx, ly] = atTail ? [at[0] - 16 * Math.cos(a), at[1] - 16 * Math.sin(a)] : [x2 + 16 * Math.cos(a), y2 + 16 * Math.sin(a)];
+    if (inside) {                                           // a built arrow: its name (a word for the force of motion) clears the grip and stays on the panel
+      p.textSize(fh); const w = p.textWidth(name), q = atTail ? -1 : 1, far = 4 + Math.abs(Math.cos(a)) * w / 2 + Math.abs(Math.sin(a)) * fh / 2;
+      const wx = lx + q * far * Math.cos(a), cx = Math.max(344 + w / 2, Math.min(596 - w / 2, wx));
+      let cy = ly + q * far * Math.sin(a);
+      if (Math.abs(cx - wx) > 2) cy -= fh * 1.2;            // no room beyond the free end: above the arrow
+      lab(name, cx, Math.max(fh, Math.min(394, cy + fh * 0.36)), 'c', fh, RED);
+    } else lab(name, lx, ly + fh * 0.36, 'c', fh, RED);
   }
   function dashed(at, vec, name, fh, k) {
     const x2 = at[0] + vec[0] * S, y2 = at[1] - vec[1] * S, L = Math.hypot(x2 - at[0], y2 - at[1]);
