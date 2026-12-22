@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 93871b9616c903f2
+CONTENT-HASH: fad1f90a236f36d5
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- No browser was available, so rendering was not viewed; judged from source only.
+- none
 
 ## Checked
-- Source check: the formulas are written ${\Delta m = B/c^2}$ and ${Q = \Delta m \cdot c^2}$, the same display-brace style other unit.md files use (e.g. ${q_1 = 2e}$, ${E = hf}$).
-- No doubled backslashes in unit.md (grep for two consecutive backslashes: 0 hits).
-- Inline $B$ and $Q$ are normal inline math; bold and italics are balanced.
-- Layout: three short paragraphs before the pp-chain figure; no lists or tables added, so no layout risk from source.
+- Delta review from the PASS at f811d9ee: only change is "your notes" to "your notebook" in the task 4 prompt.
+- Capture opened (stamp matches the hash): fy14-fusion-reactions-stage-tarkista-1280-2.
+- New wording renders; no clipping or overflow. Other content and scores carried over, not re-judged.
+
+## Scores
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
