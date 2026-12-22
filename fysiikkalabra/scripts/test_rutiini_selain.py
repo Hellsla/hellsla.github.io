@@ -67,7 +67,7 @@ expect("the whole-work file carries the key with the module's own (padstore.js K
 src = (ROOT / "templates" / "rutiini.js").read_text(encoding="utf-8")
 code = re.sub(r"//.*", "", re.sub(r"/\*.*?\*/", "", src, flags=re.S))
 expect("no network call, no sound, no animation", not [w for w in ("fetch", "XMLHttpRequest", "sendBeacon", "WebSocket", "EventSource", "importScripts", "new Image", "Audio", "animation", "requestAnimationFrame") if w in code])
-expect("101.1a: the routine page spaces fraction rows and glues punctuation as a lesson page does (lesson.html flGlueMath)", "window.flGlueMath(el)" in code)
+expect("101.1a: the routine page marks the fraction rows of a chain (site.css gives them room)", "closest('.eq-row').classList.add('eq-frac')" in code)
 expect("the script stores counts only", "localStorage.setItem(D.key" in code and code.count("localStorage.setItem") == 1 and "input.value" not in code.split("const record")[1].split("const clearBtn")[0])
 
 # ---- a template and texts of its own ----
