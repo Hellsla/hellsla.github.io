@@ -676,6 +676,8 @@ jobs:
         run: python scripts/test_tunnistuskaavio.py
       - name: the sticky stage bar covers what scrolls under it and marks the right stage, with and without the tasks' side panel (work queue 51.1, 2026-12-05)
         run: python scripts/test_stagebar.py
+      - name: the language menu keeps the reader's place and typed numbers (templates/lesson.js, work queue 88.3, B 416)
+        run: python scripts/test_kielenvaihto.py
       - name: named formulas (```kaavat, FY9's names from mafytaulukot.fi) and the carry over approved formula names (teacher 2026-11-12)
         run: python scripts/test_kaavat.py
       - name: Pysähdy ja mieti (```pysahdy, work queue 0i)
