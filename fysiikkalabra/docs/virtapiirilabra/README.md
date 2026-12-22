@@ -71,4 +71,4 @@ cd fysiikkalabra/docs/virtapiirilabra && node ui.test.js
 - On a board packed full, value labels can overlap.
 
 ## Open for placement (72.2)
-Where the lab goes on the site; translations; the browser test in CI; the three reviews.
+Where the lab goes on the site (`SIJOITUS.md`: the options, with pictures; the teacher decides); translations; the browser test in CI; the three reviews.
