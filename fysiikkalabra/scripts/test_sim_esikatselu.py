@@ -52,6 +52,14 @@ cid, _, folder = chs[0]
 check(se.source_hash(cid, folder) == se.source_hash(cid, folder), "hash not stable")
 check(len({se.source_hash(c, f) for c, _, f in chs}) == len(chs), "two chapters share a hash")
 
+# every scene (a frame taken mid-run) belongs to a simulation, and changing it makes the picture stale
+for c, scene in se.SCENES.items():
+    f = next((f for i, _, f in chs if i == c), None)
+    check(f is not None, f"SCENES: {c} has no simulation")
+    if f is None: continue
+    before = se.source_hash(c, f); se.SCENES[c] = (scene[0], scene[1] + 1)
+    check(se.source_hash(c, f) != before, f"{c}: a changed scene leaves the picture fresh"); se.SCENES[c] = scene
+
 for f in fails: print("FAIL", f)
 print(f"test_sim_esikatselu: {'FAILED' if fails else 'ok'} ({len(chs)} simulations)")
 sys.exit(1 if fails else 0)

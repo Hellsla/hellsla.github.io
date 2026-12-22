@@ -14,7 +14,7 @@ land with an old picture (`--if-stale` takes only those again). A change to temp
 them stale (it would touch all of them); take them all again with `python scripts/sim_esikatselu.py` when it changes the
 look. Capture: the built Finnish page (preview/ or site/, the same pages test_sims.py loads), 1280 px wide, the
 simulation's picture box (canvas and the labels drawn over it) after the picture has stopped changing (two equal frames,
-at most SETTLE_MS); an animated simulation is taken at whatever frame it reaches then, so only a changed hash makes a
+at most SETTLE_MS), in its starting state except for the chapters of SCENES; an animated simulation is taken at whatever frame it reaches then, so only a changed hash makes a
 picture be taken again. The picture shows the Finnish labels of the page; the alt text is built from the chapter's title."""
 import hashlib, io, json, pathlib, re, sys
 
@@ -29,6 +29,14 @@ MAX_BYTES = 20_000                  # the plan's limit per picture (86.6)
 QUALITY = 72
 SETTLE_MS = 4000
 VERSION = 1                         # bump when the capture settings change: every picture is then stale
+# Simulations whose starting state shows nothing of the phenomenon: (which of the simulation's own buttons to press,
+# how long to run the page's clock afterwards, ms). The clock is Playwright's, stopped, so the frame is the same every
+# time; the random numbers of these simulations are seeded. A changed row makes that picture stale.
+SCENES = {
+    "fy5-10": (0, 3000),            # Käynnistä, 3 s: the wave has travelled along the rope
+    "fy8-4": (1, 100),              # Lisää 1000: the interference pattern on the screen
+    "fy8-12": (0, 5000),            # Mittaa, 5 s of the 10 s count: radiation on its way to the tube
+}
 
 
 def natural(k):
@@ -47,6 +55,7 @@ def chapters():
 def source_hash(cid, folder):
     """Hash of what the picture shows: the simulation's own files (and this script's capture version)."""
     h = hashlib.sha256(f"{VERSION} {cid}".encode())
+    if cid in SCENES: h.update(f" {SCENES[cid]}".encode())
     for name, p in courses.sim_files(folder):
         h.update(name.encode() + b"\0" + p.read_bytes())
     return h.hexdigest()[:16]
@@ -94,10 +103,23 @@ def to_webp(png):
     return buf.getvalue()
 
 
-def capture(page, url):
-    """PNG bytes of the simulation's picture box once the picture has stopped changing, and whether it settled."""
+def capture(page, url, scene=None):
+    """PNG bytes of the simulation's picture box once the picture has stopped changing, and whether it settled.
+    With a scene (SCENES) the page's clock is stopped first and run by hand after the button is pressed."""
+    if scene: page.clock.install(time=0)
     page.goto(url)
-    page.wait_for_function("typeof window.simState !== 'undefined'", timeout=15000)
+    if scene:                                                # under the page's own clock nothing is sure to draw: run it
+        for _ in range(30):
+            if page.evaluate("typeof window.simState !== 'undefined'"): break
+            page.clock.run_for(500)
+    page.wait_for_function("typeof window.simState !== 'undefined'", timeout=15000, polling=100)
+    if scene:
+        button, ms = scene
+        page.locator("#sim-root .sim-canvas").first.scroll_into_view_if_needed()   # a simulation out of view is paused
+        page.wait_for_timeout(300)
+        page.clock.pause_at(60_000)
+        page.locator("#sim-root .controls button").nth(button).dispatch_event("click")
+        page.clock.run_for(ms)
     box = page.locator("#sim-root .sim-canvas").first
     box.scroll_into_view_if_needed()
     page.wait_for_timeout(600)
@@ -123,17 +145,20 @@ def generate(ids, only_stale, built_dir):
     if todo:
         with sync_playwright() as pw:
             b = launch(pw)
-            ctx = b.new_context(viewport={"width": 1280, "height": 900}, device_scale_factor=1, reduced_motion="no-preference")
+            def context():
+                return b.new_context(viewport={"width": 1280, "height": 900}, device_scale_factor=1, reduced_motion="no-preference")
+            ctx = context()
             for cid, title, h in todo:
                 f = built_dir / f"{cid}.html"
                 if not f.exists(): failed.append(f"{cid}: no built page {f}; build it first (python scripts/build.py {cid})"); continue
-                page, errs = ctx.new_page(), []
+                own = context() if cid in SCENES else None       # the stopped clock belongs to a whole context
+                page, errs = (own or ctx).new_page(), []
                 page.on("pageerror", lambda e: errs.append(str(e)))
                 try:
-                    png, settled = capture(page, f.as_uri())
+                    png, settled = capture(page, f.as_uri(), SCENES.get(cid))
                 except Exception as e:
-                    failed.append(f"{cid}: {type(e).__name__}: {str(e).splitlines()[0][:120]}"); page.close(); continue
-                page.close()
+                    failed.append(f"{cid}: {type(e).__name__}: {str(e).splitlines()[0][:120]}"); (own or page).close(); continue
+                (own or page).close()
                 if errs: failed.append(f"{cid}: page error {errs[0][:100]}"); continue
                 data = to_webp(png)
                 (DIR / f"{cid}.webp").write_bytes(data)
