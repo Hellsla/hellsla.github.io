@@ -1,0 +1,986 @@
+{
+ "intro": "The exam covers the whole module: physics as a science and the scales of the universe, quantities and units, measuring and the reliability of results, graphs and the linear model, uniform motion, free-fall acceleration, density and experimental investigation. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "minutes": 120,
+ "max_points": 70,
+ "sections": [
+  {
+   "title": "Part 1: Basic skills",
+   "tasks": [
+    "fy1-k1"
+   ]
+  },
+  {
+   "title": "Part 2: Basic tasks",
+   "choose": 2,
+   "tasks": [
+    "fy1-k2",
+    "fy1-k3",
+    "fy1-k4",
+    "fy1-k5"
+   ]
+  },
+  {
+   "title": "Part 3: Applied tasks",
+   "choose": 1,
+   "tasks": [
+    "fy1-k6",
+    "fy1-k7"
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "fy1-k1",
+   "title": "Multiple choice",
+   "text": "Choose one option in each part. A correct answer is worth $2$ p; a wrong or missing answer $0$ p.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "choice",
+     "points": 2,
+     "text": "The diameter of an atom is many times the diameter of its nucleus. What is the order of magnitude of the ratio of these diameters?",
+     "options": [
+      "about $10$ times",
+      "about $10^{2}$ times",
+      "about $10^{5}$ times",
+      "about $10^{10}$ times"
+     ],
+     "correct": 2,
+     "tag": "concept"
+    },
+    {
+     "id": "b",
+     "kind": "choice",
+     "points": 2,
+     "text": "Which fundamental interaction keeps the electrons in an atom near the nucleus?",
+     "options": [
+      "gravity",
+      "the electromagnetic interaction",
+      "the strong interaction",
+      "the weak interaction"
+     ],
+     "correct": 1,
+     "tag": "concept"
+    },
+    {
+     "id": "c",
+     "kind": "choice",
+     "points": 2,
+     "text": "Which of the following is a base quantity of the SI system?",
+     "options": [
+      "electric current",
+      "speed",
+      "density",
+      "area"
+     ],
+     "correct": 0,
+     "tag": "concept"
+    },
+    {
+     "id": "d",
+     "kind": "choice",
+     "points": 2,
+     "text": "Let the mass be $m$, the volume $V$, the density $\\rho$, the distance $s$ and the time $t$. Which expression has the same unit as speed?",
+     "options": [
+      "$\\dfrac{\\rho V}{m\\,t}$",
+      "$\\dfrac{\\rho\\,s}{m\\,t}$",
+      "$\\dfrac{m\\,t}{\\rho V s}$",
+      "$\\dfrac{m\\,s}{\\rho V t}$"
+     ],
+     "correct": 3,
+     "tag": "math"
+    },
+    {
+     "id": "e",
+     "kind": "choice",
+     "points": 2,
+     "text": "The width of a conductor in a microchip is $45\\,\\text{nm}$. What is the width in metres?",
+     "options": [
+      "$4.5 \\cdot 10^{-11}\\,\\text{m}$",
+      "$4.5 \\cdot 10^{-8}\\,\\text{m}$",
+      "$4.5 \\cdot 10^{-6}\\,\\text{m}$",
+      "$4.5 \\cdot 10^{-5}\\,\\text{m}$"
+     ],
+     "correct": 1,
+     "tag": "math"
+    },
+    {
+     "id": "f",
+     "kind": "choice",
+     "points": 2,
+     "text": "A cyclist rode $12.6\\,\\text{km}$ in $0.75\\,\\text{h}$. How should the average speed be given to the correct precision?",
+     "options": [
+      "$16.8\\,\\text{km/h}$",
+      "$16.80\\,\\text{km/h}$",
+      "$17\\,\\text{km/h}$",
+      "$20\\,\\text{km/h}$"
+     ],
+     "correct": 2,
+     "tag": "math"
+    },
+    {
+     "id": "g",
+     "kind": "choice",
+     "points": 2,
+     "text": "Two groups measured the fall time of the same ball from the same height. Group A got $(1.42 \\pm 0.03)\\,\\text{s}$ and group B $(1.47 \\pm 0.04)\\,\\text{s}$. Which conclusion is justified?",
+     "options": [
+      "The results agree, because their uncertainty intervals partly overlap.",
+      "The results contradict each other, because they are not equal.",
+      "Group A's result is correct, because its uncertainty is smaller.",
+      "Nothing can be concluded from the results, because every measurement has errors."
+     ],
+     "correct": 0,
+     "tag": "experiment"
+    },
+    {
+     "id": "h",
+     "kind": "choice",
+     "points": 2,
+     "text": "The graph shows the position $s$ of a walker on a straight corridor as a function of time $t$. Which statement is true?",
+     "options": [
+      "The walker is at rest during $0$–$4\\,\\text{s}$.",
+      "The walker's speed is greatest during $7$–$9\\,\\text{s}$.",
+      "The walker has finally returned to the starting point.",
+      "During $4$–$7\\,\\text{s}$ the walker's velocity is $6\\,\\text{m/s}$."
+     ],
+     "correct": 1,
+     "tag": "graph",
+     "figure": "fy1-koe/fy1-k1-walk"
+    },
+    {
+     "id": "i",
+     "kind": "choice",
+     "points": 2,
+     "text": "Two balls of the same size, with masses $0.2\\,\\text{kg}$ and $2\\,\\text{kg}$, are dropped from rest at the same time. Air resistance is negligible. What is true after $0.5\\,\\text{s}$?",
+     "options": [
+      "The speed of the heavier ball is $10$ times that of the lighter one.",
+      "The speed of the heavier ball is slightly greater.",
+      "The speeds of the balls are equal.",
+      "The speed of the lighter ball is greater."
+     ],
+     "correct": 2,
+     "tag": "concept"
+    },
+    {
+     "id": "j",
+     "kind": "choice",
+     "points": 2,
+     "text": "The masses and volumes of four objects are: A $40\\,\\text{g}$ and $50\\,\\text{cm}^3$, B $270\\,\\text{g}$ and $100\\,\\text{cm}^3$, C $1.0\\,\\text{kg}$ and $0.50\\,\\text{dm}^3$, D $79\\,\\text{g}$ and $10\\,\\text{cm}^3$. In what order are the densities of the objects from smallest to greatest?",
+     "options": [
+      "A, B, C, D",
+      "A, C, B, D",
+      "C, A, B, D",
+      "D, B, C, A"
+     ],
+     "correct": 1,
+     "tag": "math"
+    }
+   ],
+   "skills": [
+    "fy1-1",
+    "fy1-2",
+    "fy1-3",
+    "fy1-5",
+    "fy1-6",
+    "fy1-7"
+   ],
+   "links": {
+    "concept": "fy1-1",
+    "math": "fy1-2",
+    "experiment": "fy1-3",
+    "graph": "fy1-5"
+   }
+  },
+  {
+   "id": "fy1-k2",
+   "title": "A burning candle",
+   "source": "example",
+   "source_note": "The measurement results have been made up as an example. They are not the results of a real measurement.",
+   "text": "A student measured the length $L$ of a burning candle every ten minutes. There was no draught in the room.\n\n| $t\\ (\\text{min})$ | $L\\ (\\text{cm})$ |\n|---|---|\n| $0$ | $15.0$ |\n| $10$ | $13.9$ |\n| $20$ | $12.6$ |\n| $30$ | $11.5$ |\n| $40$ | $10.4$ |\n| $50$ | $9.1$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 4,
+     "text": "Draw the $(t, L)$ graph of the measurement results and fit a line to it.",
+     "criteria": [
+      {
+       "key": "graph_axes",
+       "points": 1
+      },
+      {
+       "key": "graph_points",
+       "points": 1
+      },
+      {
+       "key": "graph_fit",
+       "points": 2,
+       "detail": "The line passes through the middle of the set of points over the whole measuring range."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 5,
+     "text": "By how many centimetres does the candle shorten per minute? Also write the equation of the model for the length of the candle.",
+     "answer": {
+      "value": 0.118,
+      "unit": "cm/min",
+      "tolerance": 0.06
+     },
+     "criteria": [
+      {
+       "key": "graph_read",
+       "points": 2,
+       "detail": "The slope is calculated from two points on the line that are far apart, not from two neighbouring measurement points."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "About $0.12\\,\\text{cm/min}$."
+      },
+      {
+       "text": "Writes the model $L = -0.12\\,\\tfrac{\\text{cm}}{\\text{min}} \\cdot t + 15.0\\,\\text{cm}$ and interprets the slope as negative because the candle gets shorter.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "When is the candle $2.0\\,\\text{cm}$ long according to the model?",
+     "answer": {
+      "value": 110,
+      "unit": "min",
+      "tolerance": 0.06
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "Solves $t = \\tfrac{L - b}{k}$ from the model."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "About $110\\,\\text{min}$, that is, just under two hours after lighting."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "How reliable is the prediction in part c? Justify your answer.",
+     "criteria": [
+      {
+       "text": "States that the prediction lies outside the measuring range (extrapolation), so the measurements do not show that the model holds there.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Names at least one reason why the burning may change, for example the thickness of the candle, the length of the wick or a change in the draught.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The prediction is a rough estimate, perhaps accurate to tens of minutes."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy1-4"
+   ],
+   "links": {
+    "graph": "fy1-4",
+    "math": "fy1-4",
+    "experiment": "fy1-3",
+    "communication": "fy1-4"
+   }
+  },
+  {
+   "id": "fy1-k3",
+   "title": "A runner and a cyclist",
+   "source": "example",
+   "text": "Elina sets off from her front door to run along a straight shore path at a constant speed of $3.2\\,\\text{m/s}$. Aaro sets off from the same place in the same direction by bike $5.0\\,\\text{min}$ later and rides at a constant speed of $6.0\\,\\text{m/s}$. Time $t$ is measured from Elina's departure and position $s$ from the front door.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 4,
+     "text": "Draw Elina's and Aaro's $(t, s)$ graphs in the same coordinate system for the first $12$ minutes.",
+     "criteria": [
+      {
+       "key": "graph_axes",
+       "points": 1
+      },
+      {
+       "text": "Elina's graph is a line starting from the origin with slope $3.2\\,\\text{m/s}$.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Aaro's graph starts at $(5.0\\,\\text{min};\\ 0\\,\\text{m})$ and is a steeper line.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "The intersection point is marked and interpreted as the moment when Aaro catches up with Elina.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 6,
+     "text": "When and how far from home does Aaro catch up with Elina?",
+     "answer": [
+      {
+       "name": "t",
+       "value": 642.9,
+       "unit": "s",
+       "tolerance": 0.02
+      },
+      {
+       "name": "s",
+       "value": 2057,
+       "unit": "m",
+       "tolerance": 0.03
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 2,
+       "detail": "The positions are $s_\\text{E} = v_\\text{E}t$ and $s_\\text{A} = v_\\text{A}(t - t_0)$, where $t_0 = 300\\,\\text{s}$."
+      },
+      {
+       "text": "Uses the condition that at the moment of catching up both are at the same position.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$t \\approx 640\\,\\text{s} \\approx 11\\,\\text{min}$ after Elina's departure, $s \\approx 2.1\\,\\text{km}$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "The result agrees with the intersection point of the graph in part a."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 5,
+     "text": "Elina's speed is known only roughly: it is $(3.2 \\pm 0.2)\\,\\text{m/s}$. Estimate how precisely the meeting place can be predicted. Compare the relative uncertainty of the meeting place with the relative uncertainty of Elina's speed and explain the difference.",
+     "criteria": [
+      {
+       "key": "uncertainty",
+       "points": 2,
+       "detail": "Calculates the meeting place with the extreme values $3.0\\,\\text{m/s}$ and $3.4\\,\\text{m/s}$ of the speed: about $1.8\\,\\text{km}$ and $2.4\\,\\text{km}$."
+      },
+      {
+       "text": "Gives the result in the form $s \\approx (2.1 \\pm 0.3)\\,\\text{km}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "States that the relative uncertainty of the meeting place (about $14\\,\\%$) is more than twice that of Elina's speed ($6\\,\\%$), and explains why: a greater speed of Elina both lengthens her head start and reduces the difference in speeds, so the effects add up.",
+       "tag": "communication",
+       "points": 2
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy1-5",
+    "fy1-3"
+   ],
+   "links": {
+    "graph": "fy1-5",
+    "math": "fy1-5",
+    "transfer": "fy1-5",
+    "communication": "fy1-5",
+    "experiment": "fy1-3"
+   }
+  },
+  {
+   "id": "fy1-k4",
+   "title": "The swings of a pendulum",
+   "source": "example",
+   "source_note": "The measurement results have been made up as an example.",
+   "text": "Six students used a stopwatch to measure the duration $t_{10}$ of ten swings of the same pendulum. One swing means the motion from one extreme position to the other extreme position and back.\n\n| student | $t_{10}\\ (\\text{s})$ |\n|---|---|\n| $1$ | $14.2$ |\n| $2$ | $14.5$ |\n| $3$ | $13.9$ |\n| $4$ | $14.4$ |\n| $5$ | $14.1$ |\n| $6$ | $16.8$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 3,
+     "text": "What should be done with the result $16.8\\,\\text{s}$? Justify your answer.",
+     "criteria": [
+      {
+       "text": "Identifies the result as a gross error because it clearly differs from the others.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Gives a probable cause: $16.8\\,\\text{s}$ corresponds to about $12$ swings, so the swings have been counted wrongly.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "States that the result is left out only once the cause has been confirmed, and that leaving it out is recorded with the reasons.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 6,
+     "text": "Give the duration $T$ of one swing with its uncertainty.",
+     "answer": [
+      {
+       "name": "T",
+       "value": 1.42,
+       "unit": "s",
+       "tolerance": 0.01
+      },
+      {
+       "name": "dx",
+       "value": 0.03,
+       "unit": "s",
+       "tolerance": 0.01
+      }
+     ],
+     "criteria": [
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "The mean of the five results is $\\bar{t}_{10} = 14.22\\,\\text{s}$."
+      },
+      {
+       "key": "uncertainty",
+       "points": 2,
+       "detail": "Half of the range is $\\Delta t_{10} = \\tfrac{14.5\\,\\text{s} - 13.9\\,\\text{s}}{2} = 0.3\\,\\text{s}$."
+      },
+      {
+       "text": "Divides both the mean and the uncertainty by ten: $T = \\tfrac{t_{10}}{10}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 2,
+       "detail": "$T = (1.42 \\pm 0.03)\\,\\text{s}$: the uncertainty to one significant figure and the result to the same decimal place."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 3,
+     "text": "Why is it worth measuring the duration of ten swings rather than one?",
+     "criteria": [
+      {
+       "text": "The biggest source of error in timing is the reaction time when starting and stopping the clock.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "The error caused by the reaction time is about the same whether one or ten swings are measured.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "When the longer time is divided by ten, the error per swing becomes one tenth.",
+       "tag": "math",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "One student noticed that they had stopped the clock slightly late every time. What kind of error is this? Is it revealed when the measurement is repeated?",
+     "criteria": [
+      {
+       "text": "The error is systematic because it shifts all the results in the same direction.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Repeating does not reveal or remove the error, because the spread of the results does not grow.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "The error is noticed by comparing with another method or a reference value, for example a time measured from a video.",
+       "tag": "experiment",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy1-3"
+   ],
+   "links": {
+    "concept": "fy1-3",
+    "experiment": "fy1-3",
+    "communication": "fy1-3",
+    "math": "fy1-3"
+   }
+  },
+  {
+   "id": "fy1-k5",
+   "title": "What are the screws made of?",
+   "source": "example",
+   "text": "A student wants to find out what metal identical screws are made of. The total mass of twenty screws is $96\\,\\text{g}$. A measuring cylinder contains $50.0\\,\\text{ml}$ of water, and when the screws are immersed in the water, the surface rises to the reading $62.5\\,\\text{ml}$. The uncertainty of each reading of the cylinder is $0.5\\,\\text{ml}$.\n\n| substance | $\\rho\\ (\\text{g/cm}^3)$ |\n|---|---|\n| aluminium | $2.70$ |\n| steel | $7.85$ |\n| brass | $8.5$ |\n| copper | $8.96$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 5,
+     "text": "Calculate the density of the screws.",
+     "answer": {
+      "value": 7.68,
+      "unit": "g/cm^3",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\rho = \\tfrac{m}{V}$, and the volume of the screws is the difference of the readings."
+      },
+      {
+       "key": "units_precision",
+       "points": 2,
+       "detail": "$1\\,\\text{ml} = 1\\,\\text{cm}^3$; $\\rho \\approx 7.7\\,\\text{g/cm}^3$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "The density lies between the densities of metals."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 3,
+     "text": "What metal are the screws most probably made of? Justify your answer.",
+     "criteria": [
+      {
+       "text": "Concludes that the screws are most probably steel.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Justifies by comparing the result with the values in the table: the density of steel is the closest.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "States that aluminium is clearly ruled out because its density is about a third.",
+       "tag": "math",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "Can the measurement rule out the screws being brass? Justify your answer using the measurement uncertainty.",
+     "answer": [
+      {
+       "name": "min",
+       "value": 7.11,
+       "unit": "g/cm^3",
+       "tolerance": 0.02
+      },
+      {
+       "name": "max",
+       "value": 8.35,
+       "unit": "g/cm^3",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "key": "uncertainty",
+       "points": 2,
+       "detail": "The uncertainty of the volume is the sum of the uncertainties of the two readings, $1.0\\,\\text{ml}$, so $V$ is $11.5$–$13.5\\,\\text{cm}^3$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "The density is probably between $7.1$ and $8.3\\,\\text{g/cm}^3$."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The $8.5\\,\\text{g/cm}^3$ of brass is just outside the interval: brass is unlikely but only narrowly, and a certain distinction would need a more accurate measurement."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "How could the measurement be improved?",
+     "criteria": [
+      {
+       "text": "Use more screws, so the change in volume is greater and its relative uncertainty smaller.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "Use a narrower measuring cylinder with a denser scale.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "Make sure that no air bubbles stay on the screws and that they are weighed dry.",
+       "tag": "experiment",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy1-7",
+    "fy1-3"
+   ],
+   "links": {
+    "math": "fy1-7",
+    "concept": "fy1-7",
+    "communication": "fy1-7",
+    "experiment": "fy1-3"
+   }
+  },
+  {
+   "id": "fy1-k6",
+   "title": "A ball and a coffee filter",
+   "source": "example",
+   "source_note": "The data has been made up as an example of this kind of video analysis.",
+   "text": "Students dropped a rubber ball and a paper coffee filter from rest and filmed the falls. With video analysis they determined the speeds $v_\\text{ball}$ and $v_\\text{filter}$ of the objects at different moments $t$ from the start of the drop.\n\n| $t\\ (\\text{s})$ | $v_\\text{ball}\\ (\\text{m/s})$ | $v_\\text{filter}\\ (\\text{m/s})$ |\n|---|---|---|\n| $0.05$ | $0.47$ | $0.47$ |\n| $0.10$ | $0.99$ | $0.86$ |\n| $0.15$ | $1.45$ | $1.13$ |\n| $0.20$ | $1.95$ | $1.30$ |\n| $0.25$ | $2.44$ | $1.39$ |\n| $0.30$ | $2.90$ | $1.44$ |\n| $0.35$ | $3.41$ | $1.47$ |\n| $0.40$ | $3.87$ | $1.48$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 6,
+     "text": "Draw the $(t, v)$ graphs of both objects in the same coordinate system. Fit a suitable model to the points of each.",
+     "criteria": [
+      {
+       "key": "graph_axes",
+       "points": 1
+      },
+      {
+       "key": "graph_points",
+       "points": 2,
+       "detail": "The points of the two objects are distinguished by colour or marker."
+      },
+      {
+       "key": "graph_fit",
+       "points": 2,
+       "detail": "A line through the origin has been fitted to the points of the ball, and a curve, not a line, to the points of the filter."
+      },
+      {
+       "text": "The graph shows that the increase in the filter's speed slows down and the speed approaches a constant value.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 5,
+     "text": "Determine the free-fall acceleration of the ball from the graph. Compare the result with the value $9.81\\,\\text{m/s}^2$.",
+     "answer": {
+      "value": 9.67,
+      "unit": "m/s^2",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "The slope is read from the line from two points that are far apart."
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$v = gt$, so $g$ is the slope of the line."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$g \\approx 9.7\\,\\text{m/s}^2$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "The difference is about $1\\,\\%$: air resistance is small for the ball, and the difference is within the accuracy of the video analysis."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 4,
+     "text": "Explain why the graph of the coffee filter differs from the graph of the ball.",
+     "criteria": [
+      {
+       "text": "The cause is air resistance.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "The filter is light and wide, so air resistance affects it much more than the ball (also accepted: light for its area).",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "At first the speed is small and the objects accelerate almost alike; as the speed grows, air resistance grows and the increase in the filter's speed slows down.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "The filter's speed approaches a constant value of about $1.5\\,\\text{m/s}$, and the model $v = gt$ does not describe its motion.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 5,
+     "text": "The same ball is dropped from the roof of a tall building. Using the model of part b, calculate the speed of the ball after $1.2\\,\\text{s}$ in kilometres per hour. Assess whether the prediction is reliable.",
+     "answer": {
+      "value": 42,
+      "unit": "km/h",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$v = gt$ with the acceleration of part b (also $9.81\\,\\text{m/s}^2$ is accepted)."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$1\\,\\text{m/s} = 3.6\\,\\text{km/h}$; $v \\approx 42\\,\\text{km/h}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "assumptions",
+       "points": 2,
+       "detail": "The prediction is outside the measuring range: at three times the speed air resistance is greater even for the ball, so the real speed is somewhat smaller."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy1-6",
+    "fy1-4"
+   ],
+   "links": {
+    "graph": "fy1-4",
+    "math": "fy1-6",
+    "concept": "fy1-6",
+    "communication": "fy1-6",
+    "transfer": "fy1-6"
+   }
+  },
+  {
+   "id": "fy1-k7",
+   "title": "The thickness of a sheet of paper",
+   "source": "example",
+   "source_note": "The measurement results have been made up as an example.",
+   "text": "The package of printer paper says: $500$ sheets, $80\\,\\text{g/m}^2$. The marking means that the mass of a sheet of one square metre is $80\\,\\text{g}$. You have a ruler with a millimetre scale.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 4,
+     "text": "Design how the thickness of one sheet can be determined with a ruler. Say what is measured and why.",
+     "criteria": [
+      {
+       "text": "Measures the thickness of a stack of sheets, not a single sheet, because the reading precision of the ruler is about $1\\,\\text{mm}$ and a sheet is much thinner.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "Divides the thickness of the stack by the number of sheets, so the relative uncertainty becomes smaller.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Presses the stack flat in the same way every time so that the air between the sheets does not change the result.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "Measures several numbers of sheets and determines the thickness from the slope of a graph, so an outlier shows.",
+       "tag": "experiment",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "graph",
+     "points": 6,
+     "text": "A student measured the thickness $d$ of stacks of different numbers of sheets $N$. The uncertainty of each reading is $1\\,\\text{mm}$. Draw the $(N, d)$ graph of the measurements and fit a line to it. Must the line pass through the origin? Justify your answer.\n\n| $N$ | $100$ | $200$ | $300$ | $400$ | $500$ |\n|---|---|---|---|---|---|\n| $d\\ (\\text{mm})$ | $10$ | $21$ | $30$ | $41$ | $51$ |",
+     "criteria": [
+      {
+       "key": "graph_axes",
+       "points": 1
+      },
+      {
+       "key": "graph_points",
+       "points": 2
+      },
+      {
+       "key": "graph_fit",
+       "points": 2,
+       "detail": "The line passes through the middle of the set of points."
+      },
+      {
+       "text": "Justifies that the line should pass through the origin: a stack of zero sheets has zero thickness, and the points fit this within the uncertainty.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 5,
+     "text": "Determine the thickness of one sheet in micrometres and estimate the uncertainty of the result.",
+     "answer": [
+      {
+       "name": "d",
+       "value": 102,
+       "unit": "um",
+       "tolerance": 0.03
+      },
+      {
+       "name": "dx",
+       "value": 2,
+       "unit": "um",
+       "tolerance": 0.01
+      }
+     ],
+     "criteria": [
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "The slope from the origin and a point of the line far from it, for example $\\tfrac{51\\,\\text{mm}}{500}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 2,
+       "detail": "$0.102\\,\\text{mm} = 102\\,\\mu\\text{m}$."
+      },
+      {
+       "key": "uncertainty",
+       "points": 2,
+       "detail": "The given reading uncertainty $1\\,\\text{mm}$ divided by $500$ sheets is $2\\,\\mu\\text{m}$: $d = (102 \\pm 2)\\,\\mu\\text{m}$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 5,
+     "text": "Calculate the density of the paper and compare it with the density of water.",
+     "answer": {
+      "value": 784,
+      "unit": "kg/m^3",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "The volume of a sheet of one square metre is $V = 1\\,\\text{m}^2 \\cdot d$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\rho = \\tfrac{m}{V}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$102\\,\\mu\\text{m} = 1.02 \\cdot 10^{-4}\\,\\text{m}$ and $80\\,\\text{g} = 0.080\\,\\text{kg}$; $\\rho \\approx 780\\,\\text{kg/m}^3$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "The density is less than that of water, $1000\\,\\text{kg/m}^3$, because there is air between the fibres of the paper."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy1-8",
+    "fy1-4",
+    "fy1-7"
+   ],
+   "links": {
+    "experiment": "fy1-8",
+    "math": "fy1-2",
+    "concept": "fy1-4",
+    "graph": "fy1-4",
+    "transfer": "fy1-7"
+   }
+  }
+ ]
+}
