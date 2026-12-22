@@ -149,3 +149,52 @@ hyväksynyt niitä.
   - UUSI: Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 - NYT: Kohdassa e epävarmuus pelkällä $\sqrt{N}$:llä ($\sqrt{870} \approx 29{,}5$ eli $3{,}4\,\%$ tai $3{,}7\,\%$ nettoon verrattuna) ansaitsee täydet pisteet, kun se on perusteltu.
   - UUSI: Täyttää rastit *Laskin nettopulssien hajonnan pulssimäärien neliöjuuren avulla* ja *Laskin suhteellisen epävarmuuden prosentteina*.
+
+## Katselmoinnin korjaukset (ei vielä hyväksytty)
+
+Suomen tekstit; en ja fi-easy tehdään vastaavasti. Viittauslauseiden rastin alku päivitetään uuden tekstin mukaan.
+
+### 1. fy7-s5 d, rasti 3
+- NYT: Ehdotin toista kertalukua, koska siinä kulmaero kasvaa noin $0{,}14^\circ$:een, ja kirjoitin, että lisäksi tarvitaan tarkempi goniometri tai tiheämpi hila.
+- UUSI: Ehdotin parannuksen, joka erottaa maksimit (toinen kertaluku yhdessä tarkemman goniometrin tai tiheämmän hilan kanssa, goniometri, jonka tarkkuus on $0{,}01^\circ$, tai selvästi tiheämpi hila), ja perustelin sen kulmaerolla.
+- Luvut: ensimmäisessä kertaluvussa ero on noin $0{,}05^\circ$ (lukematarkkuus $0{,}1^\circ$), toisessa noin $0{,}14^\circ$, hilalla 1500 viivaa/mm noin $0{,}26^\circ$.
+
+### 2. fy7-s5 a, rasti 1
+- NYT: Valitsin vaaka-akselille $k\lambda$:n ja pystyakselille $\sin\theta$:n ja kirjoitin, että ehdon $d\sin\theta = k\lambda$ mukaan suoran kulmakerroin on $\tfrac{1}{d}$.
+- UUSI: Valitsin akseleiksi $k\lambda$:n ja $\sin\theta$:n ja kirjoitin, että ehdon $d\sin\theta = k\lambda$ mukaan suora kulkee origon kautta ja sen kulmakerroin on $\tfrac{1}{d}$ (akselit toisin päin: $d$).
+
+### 3. fy7-s3 b, rasti 1
+- NYT: Kirjoitin, että $5{,}5$-kertaisella jännitteellä virta on $5{,}5$ kertaa pienempi, joten häviö pienenee noin $5{,}5^2 \approx 30$-kertaisesti.
+- UUSI: Kirjoitin, että samalla teholla $5{,}5$-kertaisella jännitteellä virta on $5{,}5$ kertaa pienempi, joten häviö pienenee noin $5{,}5^2 \approx 30$-kertaisesti.
+- Luvut: $110 : 20 = 5{,}5$ ja $5{,}5^2 = 30{,}25$.
+
+### 4. fy7-s3 d, rastit 1 ja 2
+- NYT 1: Laskin, että resistanssin pitäisi olla noin $30$ kertaa pienempi, joten poikkipinta-alan pitäisi olla noin $4500\,\text{mm}^2$.
+- UUSI 1: Päättelin, että resistanssin pitäisi olla noin $30$ kertaa pienempi, joten poikkipinta-alan pitäisi olla noin $30$-kertainen.
+- NYT 2: Laskin, että johtimien massa kasvaisi noin $20\,\text{t}$:sta noin $610\,\text{t}$:iin.
+- UUSI 2: Päättelin, että johtimien massa kasvaisi samalla noin $30$-kertaiseksi.
+- Luvut $4500\,\text{mm}^2$ ja $610\,\text{t}$ ($20\,\text{t} \cdot 30{,}25$) jäävät rastin selitteeseen ja mallivastaukseen.
+
+### 5. fy7-s4 b, rasti 3
+- NYT: Kirjoitin, että aihion suuri säteilyteho tekee pienenkin näkyvän osuuden silmälle riittäväksi. Kirjoitin myös, että huoneenlämpöinen kappale ei hehku, koska sen spektrissä ei käytännössä ole näkyvää valoa.
+- UUSI: Kirjoitin, että aihion suuri säteilyteho tekee pienenkin näkyvän osuuden silmälle riittäväksi.
+
+### 6. fy7-s5 b, kuvaajarasti (nyt yhteinen graph_read, tilalle oma teksti)
+- NYT: Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja kirjoitin tai merkitsin pisteet näkyviin.
+- UUSI: Luin kulmakertoimen origon kautta kulkevalta suoralta kaukana origosta olevasta pisteestä (tai kahdesta kaukana toisistaan olevasta pisteestä) ja merkitsin käyttämäni pisteet näkyviin.
+- Luvut: $0{,}780 : 1300\,\text{nm} = 6{,}00 \cdot 10^{-4}\,\tfrac{1}{\text{nm}}$, $d \approx 1{,}67\,\mu\text{m}$ eli $600$ viivaa/mm.
+
+### 7. fy7-k2 a, pisterasti (nyt yhteinen graph_points, tilalle oma teksti)
+- NYT: Merkitsin jokaisen mittauksen omaksi pisteekseen oikeaan kohtaan.
+- UUSI: Merkitsin jokaisen mittauksen omaksi pisteekseen oikeaan kohtaan ja piirsin pisteisiin virhepalkit $\pm 2r\Delta r$.
+- Luvut: palkit $(0{,}08\text{–}0{,}13) \cdot 10^{-3}\,\text{m}^2$ suuntaansa.
+
+### 8. fy8-k2 d, rasti 1
+- NYT: Nimesin virhelähteen, joka siirtää pisteitä mallin $\tfrac{hf}{e}$ alapuolelle.
+- UUSI: Nimesin virhelähteen ja perustelin, siirtääkö se pisteitä mallin $\tfrac{hf}{e}$ ylä- vai alapuolelle.
+- Luvut: mitatut jännitteet ovat $0{,}02$–$0{,}07\,\text{V}$ mallin alapuolella; vastuksen jännitehäviö nostaisi lukemaa, joten rasti sallii kummankin suunnan.
+
+### 9. fy8-s3 d, ”Hyväksytään myös” (poikkeaa B 631:stä, viety jo #1841:een)
+- B 631:ssä hyväksytty: … Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …* ja *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- #1841:ssä: … Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- Syy: yhtälörasti koskee tässä kohdassa etäisyyttä $r = \sqrt{K/R_\text{t}} - d$, jota annosnopeuden arvio ei näytä (fysiikkakatselmointi, estävä).
