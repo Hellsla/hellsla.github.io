@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0a3503de670a3566
+CONTENT-HASH: 84746f5bfb978a8e
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: recomputed: $650/60{,}0 - 9{,}81 = 1{,}023\,\text{m/s}^2$; the net force is about $61\,\text{N}$ (reading to the nearest newton), so two significant figures, $1{,}0\,\text{m/s}^2$, is right. The answer 1,023 and tolerance 0,03 accept it; the reasonableness check agrees.
+- Scope of this pass: only the change since the last PASS was re-checked; the rest of the lesson was not reviewed or recomputed again.
+- inquiry.json:266, third hint: "jouleet" → "joulet", a spelling correction; no number, symbol, unit or step changed.
+- The hint's physics holds: the losses mgh and ½m(v₁² − v₂²) are both positive in the descent and are added, then J → kJ.

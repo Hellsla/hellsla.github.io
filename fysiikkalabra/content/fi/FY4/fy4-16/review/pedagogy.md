@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0a3503de670a3566
+CONTENT-HASH: 84746f5bfb978a8e
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: 1,0 m/s² with the difference reason is clear; the unrounded chain stays visible and the check (about 1 m/s²) fits; tolerance 0,03 covers 1,0.
+- Only the change was re-checked (caller's brief); the rest rests on the previous PASS.
+- The hint's "joulet kilojouleiksi" is the correct spelling; nothing else in it changed.

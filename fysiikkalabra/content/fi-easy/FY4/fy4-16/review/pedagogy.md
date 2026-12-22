@@ -1,6 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 4cf73ef2bd63cea2
+CONTENT-HASH: d0c5dc6fba314d97
+
 ## Blocking
+None.
+
 ## Polish
+None.
+
 ## Checked
-- batch delta review: transfer solution now answers 1,0 m/s² with 'tulos on erotus'; 1,0 lies inside the tolerance of the key 1,023, the chain still shows 1,023, and the mistake feedback is unaffected.
+- Only the change was re-checked (caller's brief); the rest rests on the previous PASS.
+- The hint's "joulet kilojouleiksi" is the correct spelling; nothing else in it changed.

@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta: the height h = v^2/2g is now derived on the page (time to stop, area under (t,v) graph, ramp via g sin alpha from an earlier chapter) instead of being cited; followable.
-- The pointer to "Kaava: Liike-energia ja potentiaalienergia" matches the heading.
+- Only the change was re-checked (caller's brief); the rest rests on the previous PASS.
+- The energy bar label now comes from lang/fi.json and is unchanged ($E_\text{mek}$); no captures opened.

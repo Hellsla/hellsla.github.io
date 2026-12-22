@@ -7,8 +7,7 @@ CONTENT-HASH: 8ed5095044b67ce3
 - lesson.md:78 — "pienenee joka sekunti määrän $g$": $g$ is an acceleration, not a change of speed — "pienenee joka sekunti $9{,}81\,\text{m/s}$".
 
 ## Checked
-- Derivation: t = v/g, triangle area v²/(2g), units m; the condition of small air resistance is now stated where the law is used.
-- Ramp: a = g sin α gives the path v²/(2g sin α) and the height v²/(2g); at 4 m/s always 0.815 m for 10° to 60°.
-- mgh = ½mv² follows from kinematics and frictionless energy conversion, not circularly; g sin α agrees with the earlier inclined-plane chapter.
-- The reference in the key idea names the existing formula section, which holds the reason.
-- Summary: mechanical energy is constant when no force other than the weight and a spring force does work and there is no friction or air resistance: right.
+- Scope of this pass: only the change since the last PASS (the energy bar label in sim.js and lang/fi.json) was re-checked; the rest of the lesson was not reviewed or recomputed again. Polish is carried from the previous report.
+- sim.js: only the text of the third bar's label changed; its value, colour, scale and the motion model are untouched.
+- The label is $E_\text{mek}$, the same symbol as in the readout; the bar shows the mechanical energy.
+- Capture at 390 px, 1.0 kg, no friction: 0.40 J + 1.60 J = 2.00 J, and ½·1.0·2.0² = 2.00 J; label unchanged for the reader.

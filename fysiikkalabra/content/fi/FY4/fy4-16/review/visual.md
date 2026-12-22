@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0a3503de670a3566
+CONTENT-HASH: 84746f5bfb978a8e
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json hissi-data, Vastaus — ”koska tulos on erotus” on oppilaalle niukka perustelu. Ehdotus: ”koska erotuksen tarkkuus määräytyy desimaalien mukaan”. For science: tarkista perustelun muoto.
+- [Minor] inquiry.json hissi-data, Vastaus — carried over: "koska tulos on erotus" is a thin reason; for science: consider "koska erotuksen tarkkuus määräytyy desimaalien mukaan".
 
 ## Checked
-- Delta: vain hissi-datan ratkaisun Vastaus-rivi muuttui. Valmiissa kaappauksissa ratkaisu ei ole avattuna, joten avasin sen itse 390 px:ssä preview-sivulta (?ratkaisut=1, scratchpad vis/sol.png): vastauslaatikko, perustelu, Sijoitus-rivit, voimakuvio ja Järkevyys näkyvät ehjinä, ei leikkautumista.
-- fy4-16-stage-sovella-390-2 ja -3 (ympäröivä sivu, taitto ennallaan).
+- Delta: one word in a hint, "jouleet" to "joulet"; correct Finnish. Judged from the diff and the source file; the hint is not shown in the captures I looked at (none opened), and a one-letter change does not alter the layout.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 4cf73ef2bd63cea2
+CONTENT-HASH: d0c5dc6fba314d97
 
 ## Blocking
 
 ## Polish
-- inquiry.json, hissi-data solution, Answer: "two significant figures, because the result is a difference" gives only part of the reason: 650/60.0 = 10.8 m/s² is known to one decimal, so 10.8 − 9.81 = 1.0 m/s². A difference does not always lose a figure.
+- inquiry.json:139, Answer: "koska tulos on erotus" gives only part of the reason: 650/60.0 = 10.8 m/s² is known to one decimal, so 10.8 − 9.81 = 1.0 m/s² (carried from the previous report).
 
 ## Checked
-- batch delta review: recomputed: 650/60.0 − 9.81 = 1.023 m/s², so 1.0 m/s² with two figures is right. The rounded answer stays inside the task's tolerance (1.023 ± 0.03), and the mistake values 10.83 and −0.643 are unaffected.
+- Scope of this pass: only the change since the last PASS was re-checked; the rest of the lesson was not reviewed or recomputed again.
+- inquiry.json:266, third hint: "jouleet" → "joulet", a spelling correction; no number, symbol, unit or step changed.
+- The hint's physics holds: the losses mgh and ½m(v₁² − v₂²) are both positive in the descent and are added, then J → kJ.
