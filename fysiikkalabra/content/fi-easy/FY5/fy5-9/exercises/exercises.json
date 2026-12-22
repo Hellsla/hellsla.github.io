@@ -57,8 +57,8 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.03, "feedback": "Seuraa punnuksen reittiä yhden jakson ajan. Montako kertaa se kulkee amplitudin verran?"},
-        {"value": 0.06, "feedback": "Seuraa punnuksen reittiä yhden jakson ajan. Montako kertaa se kulkee amplitudin verran?"}
+        {"value": 0.03, "feedback": "Seuraa kappaleen reittiä yhden jakson ajan. Montako kertaa se kulkee amplitudin verran?"},
+        {"value": 0.06, "feedback": "Seuraa kappaleen reittiä yhden jakson ajan. Montako kertaa se kulkee amplitudin verran?"}
       ]
     },
     {
@@ -411,7 +411,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.075, "feedback": "Tämä ei ole suurin nopeus. Kappale ei liiku tasaisella nopeudella. Käytä värähtelyn suurimman nopeuden kaavaa."}
+        {"value": 0.075, "feedback": "Tarkista suurimman nopeuden kaava. Yksi tekijä puuttuu."}
       ]
     }
   ],

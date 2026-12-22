@@ -130,7 +130,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.5, "feedback": "Rintama ei kulje seinää pitkin. Piirrä, kuinka pitkän matkan rintaman pitää vielä edetä."},
+        {"value": 1.5, "feedback": "Rintama etenee säteen suuntaan, ei seinän suuntaan. Piirrä, kuinka pitkän matkan rintaman pitää vielä edetä."},
         {"value": 1.299, "feedback": "Piirrä kuva ja tarkista kulma. Mikä kolmion sivu on rintaman jäljellä oleva matka?"}
       ]
     },

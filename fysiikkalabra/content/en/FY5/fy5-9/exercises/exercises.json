@@ -57,8 +57,8 @@
       "unit": "m",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.03, "feedback": "Follow the mass's path for one period and count how many times it travels one amplitude."},
-        {"value": 0.06, "feedback": "Follow the mass's path for one period and count how many times it travels one amplitude."}
+        {"value": 0.03, "feedback": "Follow the object's path for one period and count how many times it travels one amplitude."},
+        {"value": 0.06, "feedback": "Follow the object's path for one period and count how many times it travels one amplitude."}
       ]
     },
     {
@@ -411,7 +411,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.075, "feedback": "This is not the maximum speed, because the object does not move at a constant speed. Use the expression for the maximum speed of an oscillation."}
+        {"value": 0.075, "feedback": "Check the expression for the maximum speed: one factor is missing."}
       ]
     }
   ],
