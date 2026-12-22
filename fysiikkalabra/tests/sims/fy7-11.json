@@ -108,7 +108,7 @@
  },
  {
   "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const s=document.querySelector('#sim-root select'); const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],60); I(R[1],30); I(s,'kruunu');",
-  "expr": "(() => { const S=window.simState; return S.ulosV===false && S.dd===0 && S.ulos<7 ? 1 : 0 })()",
+  "expr": "(() => { const S=window.simState; return S.ulosV===false && S.dd===null && S.ulos<7 ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
   "note": "α1 = 30°, A = 60°: violet cannot leave the second face (k2-30-v-ulos), the spread is not shown"

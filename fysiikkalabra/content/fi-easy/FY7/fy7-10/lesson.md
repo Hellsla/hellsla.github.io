@@ -72,7 +72,7 @@ Kun valo siirtyy optisesti harvempaan aineeseen, se taittuu **normaalista poisp�
 
 Valon kulku on käännettävissä. Jos säde kulkee ilmasta veteen tiettyä reittiä, vedestä ilmaan tuleva säde voi kulkea saman reitin takaisin.
 
-Mitä suurempi on taitekertoimien ero, sitä enemmän säde taittuu samalla tulokulmalla. Siksi timantti taittaa valoa paljon enemmän kuin vesi. Timantin taitekerroin on $2{,}42$.
+Mitä enemmän taitekertoimien suhde eroaa ykkösestä, sitä enemmän säde taittuu samalla tulokulmalla. Siksi timantti taittaa valoa paljon enemmän kuin vesi. Timantin taitekerroin on $2{,}42$.
 
 ### Osittainen heijastuminen
 Tavallisesti kahden läpinäkyvän aineen rajapinnassa valo jakautuu kahteen osaan. Yksi osa heijastuu, ja toinen menee läpi. Tähän on kuitenkin poikkeuksia. Kokonaisheijastumisessa toiseen aineeseen ei etene taittunutta valonsädettä (luku *Kokonaisheijastuminen ja valokuitu*). Brewsterin kulmassa tietty valon polarisaatiosuunta ei heijastu (luku *Valon polarisaatio*). Kun valo tulee kohtisuoraan ilmasta lasiin, lasin kummastakin pinnasta heijastuu noin $4\,\%$ valosta. Vedenpinnasta heijastuu noin $2\,\%$.

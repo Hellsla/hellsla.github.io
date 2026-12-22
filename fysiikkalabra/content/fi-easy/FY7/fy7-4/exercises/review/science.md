@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 33e452fa72f8750d
+CONTENT-HASH: dd862f8c34869c9e
 
 ## Blocking
 
 ## Polish
-- exercises.json fy7-4-L1-04 — a Finnish power line carries alternating current, so in the Earth's static field the force on it reverses 100 times a second and its time average is zero. 1,0 N is the force at the instant the current is 200 A. The text leaves a steady force implied (C at level 1, no wrong number) — add "hetkellä, jolloin virta on $200\,\text{A}$" or make it a tasavirtayhteys; the fi version has the same text.
-- solutions.md fy7-4-L3-01 Järkevyys — "langan jännitys olisi kaksinkertainen painoon verrattuna": with two threads each one carries $mg$, and only the two together carry $2mg$ — write "lankojen yhteinen jännitysvoima".
-- figures.py force_angle description "tasaisesti nouseva käyrä" — the curve is $0{,}45\,\text{N}\cdot\sin\alpha$, which rises less and less steeply. "Nouseva ja loiveneva käyrä" would not suggest a straight line to a reader who cannot see the figure (also noted in the fi review).
-- solutions.md fy7-4-L1-04 Järkevyys — "about $1\,\text{kg}$ per metre" for a $200\,\text{A}$ conductor is on the high side (typically about $0{,}5\,\text{kg/m}$). The conclusion still holds.
+- exercises.json fy7-4-L3-03 — the solution now says the wire stays in place only if supports stop it moving sideways (the horizontal force is 3,5 times the weight), but the task text does not mention supports. The question asks only about carrying the weight, so the answer is unaffected — add "Tuet estävät lankaa liikkumasta sivulle." to the task.
+- exercises.json fy7-4-L1-04 — still open: a power line normally carries alternating current, so 1,0 N is the force at the instant the current is 200 A — add "hetkellä, jolloin virta on $200\,\text{A}$" (C at this level, no wrong number).
+- figures.py force_angle description — still open: "tasaisesti nouseva käyrä" suggests a straight line, but the curve is a sine that levels off — "nouseva ja loiveneva käyrä".
+- solutions.md:161 (fy7-4-L3-01) — still open: "langan jännitys" is twice the weight only for both threads together — "lankojen yhteinen jännitysvoima".
 
 ## Checked
-- Hash 33e452fa72f8750d (--lang fi-easy) at the start and the end.
-- One script recomputed all 21 numeric answers with my own formulas, and compared them with exercises.json and with the output of answers.py. Every answer is inside its tolerance, and every 2-figure rounding is inside the 2–3 % band.
-- Directions: L1-06 I east × B north = up. L2-08 I down × B right = towards the viewer. The palm descriptions of both hand rules are right, and every distractor's feedback names the actual misconception.
-- L1-04 and L3-03: the angle 74° between the wire and the field (N–S wire), and the horizontal component $B\cos 74^\circ$ that lifts the E–W wire (current east). The vertical component gives only a horizontal force: correct.
-- Fits: balance-points least-squares slope 0,2995 g/A, so the line passes (5,0 A; 1,50 g) and B = 0,0734 T. Coil slope 5,795 N/A gives l = 5,27 m (≈ 65 turns at 1,3 cm). For force-angle the sine fit gives F_max = 0,451 N. Rod: slope 0,935 (m/s²)/A and intercept −1,96 m/s², so B = 0,351 T and μ = 0,200. Slopes are read from the fitted line, as the guardrails ask.
-- L2-05 half range 0,0018 T is called a simple scatter estimate, "ei keskiarvon epävarmuus", as the guardrails ask. L2-06 the student's 0,0169 T comes from using l = 6,0 cm.
-- L3-05: opposite currents repel, I = 54,25 A. The vertical stability argument from F ∝ 1/r is right, the lateral caveat is stated, and the task limits the motion to vertical.
-- L3-02: AC short circuit "hetkellisesti". The force on opposite currents stays repulsive. −270 N with the stated sign rule.
-- Every solution states the principle, solves symbolically first, converts units and justifies the significant figures. The notation ($I l B\sin\alpha$, $B_1$, $\mu_0$) matches the brief, and the scope stays inside FY7 fy7-4.
+- Hash dd862f8c34869c9e (--lang fi-easy) at the start and the end.
+- The packet's diff shows the changed Kaava rows run together ("F = I l B F = …"). In solutions.md they are correct `aligned` blocks with one equation per row, so this is not a finding.
+- All eleven changed Kaava derivations (L1-07, L1-08, L2-02, L2-04, L2-05, L2-06, L2-07, L3-01, L3-03, L3-04, L3-05: basic law first, unknown solved in symbols) are algebraically right and lead to the substitution that follows.
+- Recomputed with my own formulas for the changed solutions: 0,30 N; 0,0940 N; 0,0736 T; 18 m/s²; 0,0851 T (half range 0,0018 T); 0,0405 T; 5,27 m; 2,354 A; 1813 A; 0,351 T and μ = 0,200; 54,25 A. All agree with solutions.md and exercises.json.
+- L3-03 new text: the horizontal force over the weight is tan 74° = 3,49, so "noin 3,5 kertaa" is right. The vertical component does give a horizontal force on an E–W wire, and the support condition is right.
+- L3-04: friction μN with N = mg (vertical field, horizontal force) and the signs of ΣF and b are right.
+- L3-05 and L2-08: only split into paragraphs, physics unchanged.
+- The four pick figures: I down, B left to right; the dot (towards the viewer) is the correct option, and the other three show the named errors.

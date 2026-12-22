@@ -467,7 +467,7 @@
    "stage": "tarkista",
    "type": "explain",
    "title": "4. Explain and argue",
-   "prompt": "Your friend says: \"If we only had a powerful enough red laser, it would knock electrons out of zinc.\" Do you agree? Explain with the photon model and a calculation or a number, and suggest what light would work instead.",
+   "prompt": "Your friend says: \"If we only had a powerful enough red laser, it would knock electrons out of zinc.\" Do you agree? Explain with the photon model and a calculation or a number, and suggest what light would work instead.\n\n**Why is fusion still so difficult?** Add one sentence to your notebook: in this chapter, the wave model of light could not explain the photoelectric effect. Make a prediction: could classical physics also fail to explain how two tiny nuclei fuse? You will check your prediction in the chapter *Fusion reactions: from the Sun to deuterium and tritium*. Keep your sentences together: you will need them in the last session.",
    "model": "I disagree. Red light of about $650\\ \\text{nm}$ has photons of $hf = hc/\\lambda \\approx 1.9\\ \\text{eV}$, but the work function of zinc is about $4.3\\ \\text{eV}$. Each electron absorbs only one photon, so a more powerful laser only sends more photons that are each too small: the current stays zero. Light works only if $hf > W$, so the wavelength must be shorter than $hc/W \\approx 290\\ \\text{nm}$. Ultraviolet light, even a dim lamp, would free electrons from zinc.",
    "criteria": [
     "The answer compares the energy of one red photon (about $1.9\\ \\text{eV}$) with the work function of zinc (about $4.3\\ \\text{eV}$).",

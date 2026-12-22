@@ -163,7 +163,7 @@ Kun läpäisysuunnat ovat kohtisuorassa toisiaan vastaan, polarisaattorit ovat r
 <figure class="unit-photo"><img src="pics/fy7/polarized-protractor.webp" alt="Läpinäkyvä kulmamitta läheltä. Muovissa on sateenkaaren värisiä raitoja."><figcaption>Muovinen kulmamitta kahden polarisaattorin välissä. Muovissa on jännityksiä. Ne muuttavat eri värien polarisaatiota eri tavalla. Siksi muovissa näkyy värejä.</figcaption></figure>
 
 ### Heijastunut valo on osittain polarisoitunutta
-Eriste on aine, joka ei johda sähköä. Esimerkkejä ovat vesi, lasi ja märkä asfaltti. Kun polarisoimaton valo heijastuu eristeen pinnasta, pinnan suuntainen värähtely heijastuu voimakkaammin kuin muut värähtelyt. Heijastunut valo on siksi **osittain polarisoitunutta** pinnan suuntaisesti. Vaakasuorasta pinnasta heijastunut häikäisy on siis polarisoitunut enimmäkseen vaakasuunnassa.
+Eriste on aine, joka ei johda sähköä. Esimerkki on lasi. Kun polarisoimaton valo heijastuu eristeen pinnasta, pinnan suuntainen värähtely heijastuu voimakkaammin kuin muut värähtelyt. Heijastunut valo on siksi **osittain polarisoitunutta** pinnan suuntaisesti. Vaakasuorasta pinnasta heijastunut häikäisy on siis polarisoitunut enimmäkseen vaakasuunnassa. Näin käy myös veden ja märän asfaltin pinnassa.
 
 Polarisaation määrä riippuu tulokulmasta. Tietyssä kulmassa, Brewsterin kulmassa, heijastunut valo on täysin polarisoitunutta. Metallipinnasta heijastunut valo ei polarisoidu samalla tavalla.
 

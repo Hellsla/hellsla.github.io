@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 92e1e66d944cf1d4
+CONTENT-HASH: dd862f8c34869c9e
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/fi-easy/FY7/fy7-4/exercises/solutions.md:176 — "noin $3{,}5$ kertaa painon suuruinen" on selkokielessä raskas ilmaus. — "Tämä voima on noin $3{,}5$ kertaa niin suuri kuin paino."
 
 ## Checked
-- Delta (Kaava-vaihe): perusyhtälö tai peruslaki ensin, sitten johdettu kaava, symbolinen sieventäminen ja vasta sitten sijoitus; järjestys on looginen ja seurattavissa.
-- Kaavarivit ovat samat kuin suomenkielisessä, jo hyväksytyssä versiossa; muuttuneet rivit eivät muuta lukuja, yksiköitä tai vastauksia.
-- Sijoitus käyttää viimeistä symbolista muotoa; Periaate-vaihe ja Kaava-vaihe täsmäävät.
-- Selkeä suomi: ei uusia vaikeita sanoja; Mallivastausten kappalejako parantaa luettavuutta.
-- Hash sama alussa ja lopussa.
+- Delta fy7-4-L3-03 (Periaate): sivuttaisvoima on nyt selitetty lyhyin lausein, ja lukija näkee, miksi langan paikallaan pysyminen vaatii tuet.
+- Suhde 3,5 pitää paikkansa (tan 74° = 3,49).
+- Lisäys ei muuta lukuja, vastausta (1,8 kA) eikä tehtävänantoa; Kaava- ja Sijoitus-vaiheet täsmäävät Periaatteen kanssa.
+- Sanasto ja oikean käden säännön käyttö vastaavat oppituntia.

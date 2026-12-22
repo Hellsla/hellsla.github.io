@@ -79,7 +79,7 @@ new p5((p) => {
     lab(`$\\text{${__('lamppu')}}$`, 14, 55, 'l', fh, INKC);
     // the beam axis, fainter where the light is weaker
     for (const [xa, xb, I] of out) {
-      const al = 60 + 195 * Math.min(1, I / 50);
+      const al = I < 0.05 ? 0 : 60 + 195 * Math.min(1, I / 50);
       p.stroke(...RAYC, al * 0.18); p.strokeWeight(8); p.line(xa, YB, xb, YB);                    // the beam's glow, as bright as the beam
       p.stroke(...RAYC, al); p.strokeWeight(2); p.line(xa, YB, xb, YB);
     }

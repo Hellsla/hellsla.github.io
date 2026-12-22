@@ -35,11 +35,11 @@ n_ = len(I_m); mx = sum(I_m) / n_; my = sum(B_m) / n_
 sxx = sum((x - mx) ** 2 for x in I_m); sxy = sum((x - mx) * (y - my) for x, y in zip(I_m, B_m))
 k = sxy / sxx; b0 = my - k * mx
 s = math.sqrt(sum((y - (k * x + b0)) ** 2 for x, y in zip(I_m, B_m)) / (n_ - 2))
-a["fit-slope"] = k                                        # A = 2,465 mT/A
+a["fit-slope"] = k                                        # k = 2,465 mT/A
 a["fit-intercept"] = b0                                   # B0 = 0,035 mT (the sensor's zero and Earth's field)
-a["fit-slope-unc"] = s / math.sqrt(sxx)                   # Delta A = 0,012 mT/A
-a["mu0-meas"] = k * 1e-3 * 0.160 / 320 * 1e6              # mu0 = A l / N = 1,2326e-6 Vs/(Am), in 10^-6
-a["mu0-rel-pct"] = (0.012 / 2.465 + 0.2 / 16.0) * 100     # relative uncertainty with the rounded Delta A: 0,49 % + 1,25 % = 1,74 % -> 1,7 %
+a["fit-slope-unc"] = s / math.sqrt(sxx)                   # Delta k = 0,012 mT/A
+a["mu0-meas"] = k * 1e-3 * 0.160 / 320 * 1e6              # mu0 = k l / N = 1,2326e-6 Vs/(Am), in 10^-6
+a["mu0-rel-pct"] = (0.012 / 2.465 + 0.2 / 16.0) * 100     # relative uncertainty with the rounded Delta k: 0,49 % + 1,25 % = 1,74 % -> 1,7 %
 a["mu0-abs"] = a["mu0-rel-pct"] / 100 * 1.23              # Delta mu0 = 0,021 · 10^-6 -> 0,02 · 10^-6
 a["mu0-true"] = mu0 * 1e6                                 # 1,2566 · 10^-6
 a["finite-factor"] = 0.080 / math.hypot(0.080, 0.015)     # the 1,5 cm radius coil's centre gives 98,3 % of the long-coil value

@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "The falling time is the same in all the tubes, because the magnet does not attract copper or aluminium.",
-          "feedback": "The model's values contradict this: in the plastic tube the falling time is $0.45\\,\\text{s}$, in the aluminium tube $4.24\\,\\text{s}$ and in the copper tube $6.68\\,\\text{s}$. The magnet does not attract the metal, but a moving magnet changes the flux through the wall of the tube, and the eddy currents induced in the wall brake it."
+          "feedback": "The model's values contradict this: in the plastic tube the falling time is $0.45\\,\\text{s}$, in the aluminium tube $4.24\\,\\text{s}$ and in the copper tube $6.68\\,\\text{s}$. The magnet does not attract the metal, but a moving magnet changes the flux through the cross-section of the tube, and the eddy currents induced in the wall brake it."
         },
         {
           "text": "In the metal tubes the magnet falls more slowly than in the plastic tube, and most slowly in the copper tube.",
