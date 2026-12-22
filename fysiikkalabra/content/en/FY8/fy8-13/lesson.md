@@ -88,7 +88,7 @@ There are three ways to protect yourself from an external radiation source. **Ti
 
 Protection from internal radiation sources, such as the decay products of radon or radioactive substances in food, works differently: the substances are prevented from entering the body. Radon is removed from indoor air, and, for example, mushrooms that accumulate a lot of caesium-137 are not eaten in large amounts.
 
-The use of radiation is limited by dose limits. The effective dose of a person doing radiation work may be at most $20\,\text{mSv}$ per year, and the dose of the public from the use of radiation at most $1\,\text{mSv}$ per year (Radiation Act 859/2018). The limit for the public does not apply to natural radiation or to a patient's own medical examinations, whose benefit is assessed separately.
+The use of radiation is limited by dose limits. The effective dose of a person doing radiation work may be at most $20\,\text{mSv}$ per year, and the dose of the public from the use of radiation at most $1\,\text{mSv}$ per year (Government Decree 1034/2018, sections 13 and 14). The limit for the public does not apply to natural radiation or to a patient's own medical examinations, whose benefit is assessed separately.
 
 ## Formula: Absorbed and effective dose
 
