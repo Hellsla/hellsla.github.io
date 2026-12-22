@@ -362,7 +362,7 @@
       "lead": "Take about $6\\,\\text{min}$. Say your ideas aloud first, then write.",
       "items": [
         "Think about the next twenty years. Name two challenges that science and technology could help solve. Examples to start from: weather warnings, clean water, energy, health care, disasters, communication in remote places.",
-        "Tell your partner why each matters to you. Ask one question about your partner’s challenge.",
+        "Tell your partner why each matters to you. Listen to your partner, say their main reason back in one sentence (“So you think … because …”) and ask one question about their challenge.",
         "Choose one challenge together. Write it in one sentence with the frame “[Problem] is a challenge because [reason].”",
         "Decide which of the four missions could help with it, and say why in one sentence."
       ],
@@ -452,6 +452,11 @@
         "Check it against the table. Change it once. Keep the better version for your Mission Log entry."
       ],
       "ordered": true
+    },
+    {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Keep your introduction sentences and your research question for your first entry."
     },
     {
       "type": "teksti",
@@ -785,7 +790,8 @@
       "blocks": [
         "challenge",
         "challenge-criteria",
-        "challenge-steps"
+        "challenge-steps",
+        "log-row"
       ]
     },
     {

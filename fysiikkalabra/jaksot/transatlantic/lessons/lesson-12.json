@@ -17,7 +17,7 @@
    "type": "kuva",
    "id": "fig-loop",
    "file": "l12-improve-loop.svg",
-   "size": "small",
+   "size": "medium",
    "alt": "A loop of four boxes joined by arrows. Box 1, Test, five or more tries, leads to box 2, Read the evidence, then to box 3, Change one thing only, then to box 4, Test again the same way. An arrow labelled repeat leads from box 4 back to box 1.",
    "caption": "Figure 1. The improvement loop. Engineers go round it until the prototype meets the pass criterion that was set before the test. The drawing was made for this course."
   },
@@ -30,7 +30,8 @@
     "choose the weakness that matters most and change one thing to deal with it;",
     "test the new version in the same way as the old one and give the mean and the range of both;",
     "fill in a before-and-after table and say whether the change helped, using the change in the mean and the range as evidence;",
-    "say who the change helps and what it costs."
+    "say who the change helps and what it costs;",
+    "explain in English what you changed and why, with a sentence such as “In version 2 we changed … because … .”"
    ],
    "lead": "By the end of this lesson you can:"
   },
@@ -457,6 +458,11 @@
    "lead": "Write the card in your notebook next to your Prototype 1 card. The two cards and the table tell the story of your design."
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Prototype changes: your before-and-after table and a picture of each version (objects only, no people)."
+  },
+  {
    "type": "teksti",
    "id": "step6",
    "title": "Step 6 · Share and ask",
@@ -763,7 +769,7 @@
    "items": [
     "What was the weakness of version 1, what did we change, and what was the evidence? One sentence with “because”.",
     "What are the mean and the range of version 1 and version 2, and what is the change? Two sentences, with units.",
-    "Did the change help the user, what did it cost and what do we do next? One or two sentences."
+    "Did the change help the user, what did it cost, and what would I do differently next time? One or two sentences."
    ],
    "lead": "$5\\,\\text{min}$, then the self-check ($2\\,\\text{min}$) and the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep your before-and-after table, both test records and the pictures with it. Nothing on this page saves or sends what you write.",
    "ordered": true
@@ -854,12 +860,8 @@
    "title": "Start",
    "blocks": [
     "question",
-    {
-     "beside": [
-      "fig-loop",
-      "objectives"
-     ]
-    },
+    "fig-loop",
+    "objectives",
     "question-2",
     "activities",
     "concepts"
@@ -900,6 +902,7 @@
     "template",
     "step5",
     "p2-card",
+    "log-row",
     "step6",
     "modes",
     "further"

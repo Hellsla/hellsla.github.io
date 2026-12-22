@@ -556,6 +556,11 @@
    ]
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Measurement results for your entry: your table and your graph, with units."
+  },
+  {
    "type": "teksti",
    "id": "do-errors",
    "title": "Step 4 · Sources of error",
@@ -574,7 +579,7 @@
     "One possible source of error and which way it pushes the result.",
     "What we cannot conclude: one claim your data does not support, and why. Then say why further testing is needed."
    ],
-   "lead": "Write five or six sentences, one for each part. Use the frames in “English for results”. Each part must be about your own numbers.",
+   "lead": "Write five or six sentences, one for each part. Use the frames in “English for results”. Each part must be about your own numbers. Then read your paragraph aloud to a teammate, who stops you where a measured value has no unit.",
    "ordered": true
   },
   {
@@ -1007,6 +1012,7 @@
     "do-table",
     "do-calc",
     "do-graph",
+    "log-row",
     "do-errors",
     "do-par",
     "do-par-2",

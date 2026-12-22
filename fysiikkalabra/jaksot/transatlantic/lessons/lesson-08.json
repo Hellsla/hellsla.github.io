@@ -263,6 +263,10 @@
     [
      "Ask a partner",
      "“How did you measure …? Could you tell us what you kept the same?”"
+    ],
+    [
+     "Explain a difference",
+     "“One possible reason for the difference is … .”"
     ]
    ],
    "open": false,
@@ -431,6 +435,11 @@
     "Write four to six sentences and add one picture of your prototype. Say what you built, what you tested, what you found and what failed. End with one question for your partner team, for example how they measured or what they kept the same. A frame: “We built [prototype]. We tested [question] by changing [variable]. The mean was [value] and the range was [value]. One problem was [failure]. What we cannot conclude: [claim], because [reason]. How do you [question]?” Also ask: “What did you notice about our test?” The answer goes into the Feedback part of your Prototype 1 card.",
     "If your teacher has a call with the partner team in this lesson, give the update there. If not, your teacher sends it through the school's channel. This page does not send or save anything; the update stays in your notebook until your teacher shares it."
    ]
+  },
+  {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Measurements and partner contact: your test record and the question you wrote for your partner team."
   },
   {
    "type": "teksti",
@@ -791,7 +800,7 @@
    "title": "Wrap-up: Mission Log entry",
    "items": [
     "What did we test and did the prototype pass? Two sentences, with the mean, the range and units. Then one line that starts “What we cannot conclude”.",
-    "What was the biggest failure, and what did we change? One sentence with “because”.",
+    "What was the biggest failure, what did we change, and what was my part? One or two sentences, with “because”.",
     "What did we ask our partner team, and what do we test next? One sentence."
    ],
    "lead": "$7\\,\\text{min}$, then the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep your test plan, the test record and the failure notes with it. Nothing on this page saves or sends what you write. If there is time, show your result to a partner and ask one question.",
@@ -916,6 +925,7 @@
     "failures",
     "read-result",
     "update",
+    "log-row",
     "joint",
     "joint-check",
     "modes",
