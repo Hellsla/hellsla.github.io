@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 33cd8c4bcb59ab68
+CONTENT-HASH: 2676589cf312b49b
+SCOPE: delta added-exercise from 33cd8c4bcb59ab68 base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- exercises.json:356 fy2-8-L2-10 a) — "two largest shares": in Poland gas 14,3 % and wind 14,2 % are nearly tied for second; the solution handles it — a word in the task ("or almost equal") would match.
-- solutions.md:308 fy2-8-L2-10 d) — "ydinvoiman päästöt ovat pienet" — write "kasvihuonekaasupäästöt" so it does not read as all emissions.
+- exercises.json:489 — "$m = 1{,}7\cdot10^{3}\,\text{kg}$, noin puolitoista tonnia": 1,7 t is not one and a half tonnes. — Write "noin $1{,}7$ tonnia".
+- exercises.json:498 — "$1{,}7\cdot10^{6}\,\text{kg}$, tuhat tonnia" is in fact 1700 t. — Write "noin $1700$ tonnia".
 
 ## Checked
-- Hash 33cd8c4bcb59ab68 at the start and the end.
-- Previous Blocking item fixed: solutions.md:334 (L2-11 c) now says wind burns no fuel, so its operating emission is practically zero, and that Fingrid's estimate is not a life-cycle one; this agrees with 9,8 g/kWh at 01:00 being below every life-cycle factor in the lesson's table. No contradiction left.
-- Diff, L2-10: Fingrid rows and old d)/e) removed, new one-sentence d); task, caption, Annettu/Kysytty agree; no remaining part needs a removed datum.
-- Diff, L2-11: hydro, nuclear, consumption and export rows and old c)/d) removed; remaining rows (wind, production, e) carry everything a)–c) need; no hints or other tasks refer to the removed rows.
-- Recomputed in one script with my own formulas: L2-10 Poland 588,6 · 5,0 = 2943 g -> 2,9 kg (answer 2.9 kg, ±2 %), Finland 0,287 kg, Sweden 0,176 kg, ratio 16,7; L2-11 wind shares 59,7 / 53,4 / 50,7 %, emissions 98 / 137 / 150 g (answer 150 g), coal 8200 : 150 ≈ 55. answers.py unchanged and agrees.
-- L2-10 d) model answer: greenhouse gases only, yearly mean; land use, nature, waste, safety separate — consistent with the lesson's summary.
-- L2-11 b): three significant figures from 15,0 g/kWh, 10 kWh exact (set by the task) — right.
+- Hash 2676589cf312b49b at the start and the end (`--exercises --lang fi-easy`).
+- Delta only: fy2-8-L2-12 (new).
+- Recomputed in one script with my own m = E_hyöty/(ηH): 72 000 MJ / (0,90 · 47 MJ/kg) = 1702 kg, so the order of magnitude is 10^3 kg. The extremes (15 000…25 000 kWh, η 0,85…0,95) give 1209…2253 kg, also 10^3.
+- Distractors: one month gives 142 kg → 10^2; 36 MJ/kWh gives 1,70·10^4 kg → 10^4; 3600 MJ/kWh gives 1,70·10^6 kg → 10^6. Exactly one option is correct.
+- Reasons: η multiplied instead of divided gives 1379 kg, and the heat from it is 58 320 MJ = 16 200 kWh < 20 000 kWh. 50 kg of gas gives 588 kWh of heat, 2,9 %. m = HE has the unit MJ²/kg. Each feedback is right.
+- The solution derives from η = E_hyöty/E and E = Hm to m = E_hyöty/(ηH) before substituting. 47/3,6 = 13 kWh/kg. H = 47 MJ/kg (MAFY) differs from the 48 MJ/kg in fy2-5 only by rounding (P9).
+- Scope: E = Hm and efficiency are FY2, and there is no FY3 content.

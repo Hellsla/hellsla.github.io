@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="presentation" focusable="false"><title>A pitch plan of 230 seconds in five parts, drawn to scale on a time axis from 0 to 5 minutes, ending inside the allowed range of 3 to 5 minutes</title>
+<rect x="380" y="30" width="240" height="96" fill="#f3e3bd" fill-opacity="0.45" stroke="#8a6100" stroke-width="2" stroke-dasharray="7 5"/>
+<foreignObject x="320" y="2" width="300" height="28"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:right;white-space:nowrap">$\text{allowed end: 3 to 5 min}$</div></foreignObject>
+<rect x="20" y="48" width="80" height="60" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+<foreignObject x="20" y="60" width="80" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap;font-weight:700">$\text{1}$</div></foreignObject>
+<rect x="100" y="48" width="120" height="60" fill="#ffd8cc" stroke="#c92a2a" stroke-width="3"/>
+<foreignObject x="100" y="60" width="120" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap;font-weight:700">$\text{2}$</div></foreignObject>
+<rect x="220" y="48" width="120" height="60" fill="#d7ead0" stroke="#2b8a3e" stroke-width="3"/>
+<foreignObject x="220" y="60" width="120" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap;font-weight:700">$\text{3}$</div></foreignObject>
+<rect x="340" y="48" width="80" height="60" fill="#f3e3bd" stroke="#8a6100" stroke-width="3"/>
+<foreignObject x="340" y="60" width="80" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap;font-weight:700">$\text{4}$</div></foreignObject>
+<rect x="420" y="48" width="60" height="60" fill="#eee8d9" stroke="#4b5563" stroke-width="3"/>
+<foreignObject x="420" y="60" width="60" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap;font-weight:700">$\text{5}$</div></foreignObject>
+<path d="M20 140H620" stroke="#012169" stroke-width="3"/>
+<path d="M20 134V148" stroke="#012169" stroke-width="3"/>
+<foreignObject x="0" y="150" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap">$0$</div></foreignObject>
+<path d="M140 134V148" stroke="#012169" stroke-width="3"/>
+<foreignObject x="120" y="150" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap">$1$</div></foreignObject>
+<path d="M260 134V148" stroke="#012169" stroke-width="3"/>
+<foreignObject x="240" y="150" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap">$2$</div></foreignObject>
+<path d="M380 134V148" stroke="#012169" stroke-width="3"/>
+<foreignObject x="360" y="150" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap">$3$</div></foreignObject>
+<path d="M500 134V148" stroke="#012169" stroke-width="3"/>
+<foreignObject x="480" y="150" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap">$4$</div></foreignObject>
+<path d="M620 134V148" stroke="#012169" stroke-width="3"/>
+<foreignObject x="600" y="150" width="40" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap">$5$</div></foreignObject>
+<foreignObject x="220" y="186" width="200" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:center;white-space:nowrap">$\text{time in min}$</div></foreignObject>
+<circle cx="44" cy="230" r="15" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+<foreignObject x="29" y="216" width="30" height="28"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap;font-weight:700">$\text{1}$</div></foreignObject>
+<foreignObject x="72" y="216" width="330" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:left;white-space:nowrap">$\text{User and problem}$</div></foreignObject>
+<foreignObject x="430" y="216" width="190" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:right;white-space:nowrap">$40\,\text{s}$</div></foreignObject>
+<circle cx="44" cy="264" r="15" fill="#ffd8cc" stroke="#c92a2a" stroke-width="3"/>
+<foreignObject x="29" y="250" width="30" height="28"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap;font-weight:700">$\text{2}$</div></foreignObject>
+<foreignObject x="72" y="250" width="330" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:left;white-space:nowrap">$\text{Solution and demo}$</div></foreignObject>
+<foreignObject x="430" y="250" width="190" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:right;white-space:nowrap">$60\,\text{s}$</div></foreignObject>
+<circle cx="44" cy="298" r="15" fill="#d7ead0" stroke="#2b8a3e" stroke-width="3"/>
+<foreignObject x="29" y="284" width="30" height="28"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap;font-weight:700">$\text{3}$</div></foreignObject>
+<foreignObject x="72" y="284" width="330" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:left;white-space:nowrap">$\text{Evidence}$</div></foreignObject>
+<foreignObject x="430" y="284" width="190" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:right;white-space:nowrap">$60\,\text{s}$</div></foreignObject>
+<circle cx="44" cy="332" r="15" fill="#f3e3bd" stroke="#8a6100" stroke-width="3"/>
+<foreignObject x="29" y="318" width="30" height="28"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap;font-weight:700">$\text{4}$</div></foreignObject>
+<foreignObject x="72" y="318" width="330" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:left;white-space:nowrap">$\text{Cost and benefit}$</div></foreignObject>
+<foreignObject x="430" y="318" width="190" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:right;white-space:nowrap">$40\,\text{s}$</div></foreignObject>
+<circle cx="44" cy="366" r="15" fill="#eee8d9" stroke="#4b5563" stroke-width="3"/>
+<foreignObject x="29" y="352" width="30" height="28"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:26px;text-align:center;white-space:nowrap;font-weight:700">$\text{5}$</div></foreignObject>
+<foreignObject x="72" y="352" width="330" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:left;white-space:nowrap">$\text{Next step}$</div></foreignObject>
+<foreignObject x="430" y="352" width="190" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:right;white-space:nowrap">$30\,\text{s}$</div></foreignObject>
+<path d="M20 390H620" stroke="#4b5563" stroke-width="2"/>
+<foreignObject x="72" y="394" width="200" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:left;white-space:nowrap;font-weight:700">$\text{Pitch}$</div></foreignObject>
+<foreignObject x="300" y="394" width="320" height="30"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:24px;text-align:right;white-space:nowrap;font-weight:700">$230\,\text{s}=3\,\text{min}\,50\,\text{s}$</div></foreignObject>
+</svg>

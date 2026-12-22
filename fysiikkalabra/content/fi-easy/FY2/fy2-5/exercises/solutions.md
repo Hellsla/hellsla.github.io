@@ -287,3 +287,20 @@ Arvio: bensiinillä on yli $40\,\text{MJ}$ kilogrammaa kohti, mutta sitä on vai
 **Sijoitus:** $m_\text{p} = \dfrac{H_\text{b}m_\text{b}}{H_\text{p}} = \dfrac{43\,\tfrac{\text{MJ}}{\text{kg}} \cdot 12\,\text{kg}}{15\,\tfrac{\text{MJ}}{\text{kg}}} = 34{,}4\,\text{kg}$ (väliarvo $E = 516\,\text{MJ}$)
 **Vastaus:** $m_\text{p} \approx 34\,\text{kg}$, kaksi merkitsevää numeroa kuten massassa $12\,\text{kg}$.
 **Järkevyys:** Bensiinin lämpöarvo on noin kolme kertaa polttopuun lämpöarvo ($43 : 15 \approx 2{,}9$). Siksi puuta tarvitaan noin kolme kertaa enemmän: $3 \cdot 12\,\text{kg} \approx 36\,\text{kg}$. Tulos sopii tähän.
+
+## fy2-5-L1-10
+**Kysytty:** täyden bensiinitankin palamisessa vapautuvan energian $E$ suuruusluokka.
+**Periaate:** Palamisessa vapautuva energia on lämpöarvo kertaa palaneen polttoaineen massa, $E = Hm$. Tankista tiedetään tilavuus. Siksi massa lasketaan tiheydestä, $m = \rho V$. Suuruusluokkaa arvioidessa riittää, että luvut ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Tankin tilavuus on $V = 50\,\textsf{l}$ (annettu). Henkilöautolle järkevä väli on $40\ldots60\,\textsf{l}$. Bensiinin tiheys on $\rho = 0{,}75\,\text{kg/l}$ (annettu). Järkevä väli on $0{,}72\ldots0{,}78\,\text{kg/l}$. Lämpöarvo on $H = 43{,}4\,\tfrac{\text{MJ}}{\text{kg}}$ (annettu; MAFY, Polttoaineiden LHV-lämpöarvoja).
+
+**Kaava symbolein.** $m = \rho V$ ja $E = Hm = H\rho V$.
+
+**Arvio päässä.** $m \approx 50\,\textsf{l} \cdot 0{,}75\,\tfrac{\text{kg}}{\textsf{l}} \approx 40\,\text{kg}$ ja $H \approx 40\,\tfrac{\text{MJ}}{\text{kg}}$. Niistä saadaan $E \approx 40 \cdot 40\,\text{MJ} = 1600\,\text{MJ}$. Suuruusluokka on siis noin $10^{3}\,\text{MJ}$.
+
+**Tarkempi lasku.** $m = 0{,}75\,\tfrac{\text{kg}}{\textsf{l}} \cdot 50\,\textsf{l} = 37{,}5\,\text{kg}$. Sijoitus $H = 43{,}4\,\tfrac{\text{MJ}}{\text{kg}}$ ja $m = 37{,}5\,\text{kg}$ kaavaan $E = Hm$ antaa $E \approx 1{,}6 \cdot 10^{3}\,\text{MJ}$. Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{MJ}$. Ääripäilläkin tulos on sama suuruusluokka: $40\,\textsf{l}$ ja $0{,}72\,\tfrac{\text{kg}}{\textsf{l}}$ antavat $1250\,\text{MJ}$, ja $60\,\textsf{l}$ ja $0{,}78\,\tfrac{\text{kg}}{\textsf{l}}$ antavat $2031\,\text{MJ}$.
+
+**Vastaus:** $10^{3}\,\text{MJ}$.
+
+**Järkevyys:** Bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$ (oppitunnin energiatikapuut), mikä sopii tulokseen $1{,}6 \cdot 10^{3}\,\text{MJ}$. Kun kulutus on $6\,\textsf{l}$ per $100\,\text{km}$, tankillinen riittää noin $800\,\text{km}$:n matkalle, mikä on autolle uskottava.

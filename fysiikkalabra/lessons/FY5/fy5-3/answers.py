@@ -46,4 +46,9 @@ a["fy5-3-L3-05"] = s_track / 1.2 / 60                    # t = s / v = 4482 s = 
 a["fy5-3-L1-10"] = 2 * pi * 1.80 / 5.0                   # figure: r_B = 1,80 m: v = 2π r / T = 2,262 m/s -> 2,3 m/s
 a["fy5-3-L1-11"] = 2 * pi * 150e6 / (365 * 24 * 3600)    # MAFY: r = 150·10^6 km (Earth-Sun), T = 365 d: v = 29,89 km/s -> 29,9 km/s
 a["fy5-3-L2-08"] = 2 * pi * (20 / 60) * (1.80 - 0.60)    # figure: r_A = 0,60 m, r_B = 1,80 m; f = 20/60 1/s: dv = 2π f (r_B - r_A) = 2,513 m/s -> 2,5 m/s
+# fy5-3-L1-12 (order-of-magnitude task, no printed key): reference and defensible extremes (R1, R2)
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+ref = 2 * pi * 6.378e6 / 86400; lo = 2 * pi * 6.357e6 / 86400; hi = 2 * pi * 6.378e6 / 86164   # 463,8 m/s; 462,3...465,1 m/s
+assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

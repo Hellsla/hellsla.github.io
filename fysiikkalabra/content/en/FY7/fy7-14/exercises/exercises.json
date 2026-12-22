@@ -285,6 +285,57 @@
       "answer": 70.4068,
       "unit": "%",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy7-14-L2-09",
+      "level": 2,
+      "text": "The glass surface of a camera lens has an antireflection coating with refractive index $1.38$, designed for green light of wavelength $550\\,\\text{nm}$. Estimate in your head the order of magnitude of the thickness of the thinnest possible coating. Answer in metres.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-7}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{m}$",
+          "feedback": "This comes from dropping the unit $\\text{nm}$ and reading the number as metres: $\\dfrac{550}{4 \\cdot 1.38} = 99.6$, so $9.96\\cdot10^{1}\\,\\text{m}$. A hundred metres is not the thickness of a film: $99.6\\,\\text{nm} = 9.96\\cdot10^{-8}\\,\\text{m}$, because one nanometre is $10^{-9}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{-4}\\,\\text{m}$",
+          "feedback": "This comes from reading nanometres as micrometres: $\\dfrac{550\\,\\mu\\text{m}}{4 \\cdot 1.38} = 9.96\\cdot10^{-5}\\,\\text{m}$. The wavelength $550\\,\\text{nm}$ is $5.5\\cdot10^{-7}\\,\\text{m}$, and one nanometre is $10^{-9}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{-6}\\,\\text{m}$",
+          "feedback": "This comes from taking the whole wavelength as the thickness: $d = 550\\,\\text{nm} = 5.5\\cdot10^{-7}\\,\\text{m}$. The thinnest antireflection coating is only a quarter of the wavelength in the coating, $d = \\lambda : (4n)$."
+        },
+        {
+          "text": "$10^{-7}\\,\\text{m}$",
+          "feedback": "Correct: $d = \\lambda : (4n)$ and $d = 550\\,\\text{nm} : (4 \\cdot 1.38)$, so $9.96\\cdot10^{-8}\\,\\text{m}$. The factor 9.96 is above $3$, so the order of magnitude is $10^{-7}\\,\\text{m}$.",
+          "correct": true
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The whole wavelength is enough for the thickness of the coating, $d = 550\\,\\text{nm}$.",
+          "feedback": "The whole wavelength is not the condition for destructive interference. The path difference $2nd$ must be half a wavelength, so $d = \\lambda : (4n) = 99.6\\,\\text{nm}$, not $550\\,\\text{nm}$."
+        },
+        {
+          "text": "The path difference $2nd$ is half a wavelength, so $d = \\lambda : (4n)$, and the wavelength $550\\,\\text{nm}$ is converted to metres.",
+          "feedback": "Correct: both reflections invert the phase, so the destructive condition is $2nd = \\tfrac{1}{2}\\lambda$ and $d = 550\\,\\text{nm} : (4 \\cdot 1.38)$, so $9.96\\cdot10^{-8}\\,\\text{m}$.",
+          "correct": true
+        },
+        {
+          "text": "The thickness is a quarter of the wavelength in vacuum, $d = \\lambda : 4 = 137.5\\,\\text{nm}$.",
+          "feedback": "A quarter applies to the wavelength in the coating, not in air. In the coating the wavelength is $\\lambda : n$, so $d = \\lambda : (4n) = 99.6\\,\\text{nm}$. The result has same order of magnitude, but the reasoning is wrong."
+        },
+        {
+          "text": "The wavelength is in nanometres, so the thickness is just the number $99.6$ with no conversion to metres.",
+          "feedback": "The answer is asked in metres, so nanometres are converted: $99.6\\,\\text{nm} = 99.6\\cdot10^{-9}\\,\\text{m}$ and $99.6\\cdot10^{-9}\\,\\text{m} = 9.96\\cdot10^{-8}\\,\\text{m}$."
+        }
+      ]
     }
   ],
   "level3": [

@@ -48,6 +48,7 @@
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: half-pipe ilman kitkaa",
       "justify": true,
       "reveal": {
@@ -58,19 +59,23 @@
       "choices": [
         {
           "text": "Potentiaalienergia on nolla ja liike-energia on $981\\,\\text{J}$.",
+          "figure": "fy2-1/opt-ek-all",
           "feedback": "Mallin arvot tukevat tätä. Kitkattomassa half-pipessä potentiaalienergia muuttuu pohjalla kokonaan liike-energiaksi. Summa $E_\\text{p} + E_\\text{k}$ pysyy $981\\,\\text{J}$:na.",
           "correct": true
         },
         {
           "text": "Sekä potentiaalienergia että liike-energia ovat nolla, koska skeittari on alimmassa kohdassa.",
+          "figure": "fy2-1/opt-ek-zero",
           "feedback": "Pohjalla vauhti on suurimmillaan, joten liike-energiaa on paljon. Taulukossa liike-energia kasvaa, kun potentiaalienergia pienenee."
         },
         {
           "text": "Liike-energia on suurempi kuin $981\\,\\text{J}$, koska vauhti on kasvanut.",
+          "figure": "fy2-1/opt-ek-more",
           "feedback": "Liike-energia ei voi olla suurempi kuin alkuenergia, koska energiaa ei synny. Taulukossa kokonaisenergia pysyy samana, vaikka vauhti kasvaa."
         },
         {
           "text": "Liike-energia on pienempi kuin $981\\,\\text{J}$, koska liikkuminen kuluttaa energiaa.",
+          "figure": "fy2-1/opt-ek-less",
           "feedback": "Ilman kitkaa mikään ei muuta energiaa lämpöenergiaksi, joten mitään ei kulu. Taulukossa liike-energia ja potentiaalienergia ovat yhdessä aina $981\\,\\text{J}$."
         }
       ]

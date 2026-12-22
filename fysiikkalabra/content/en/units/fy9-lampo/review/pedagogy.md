@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b7084879a8acfcb4
+CONTENT-HASH: c264d7b06f65925a
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- s8 a) Substitution now breaks across three lines in the aligned block. It is easy to follow and the arithmetic checks (3780 J + 50 100 J = 53 880 J; Q_w = 20 112 J; m_left ≈ 0.101 kg; the common-mistake value 0.0898 kg also checks).
-- Minor: the section headings "Yleisiä virheitä" and "Hyväksytään myös" stay in Finnish in the English solutions. This is probably a house convention, so it is not a blocker.
+- s7 a: graph_read and equation (slope) are close to each other; both are observable, acceptable. Part a is the easiest part yet weighs 4 p like b and c; a lighter weight would match demand better, not blocking.
+- s8 d: the new total (4 p) drops the reasonableness point; the units_precision point is observable and sensible.
+- s8 c: the conclusion criterion partly repeats the first "own" criterion; the third "own" criterion is long for a single point (workload for the marker, not for the student).
 
 ## Checked
-Hash verified: b7084879a8acfcb4. Deterministic check OK. This was a delta check: the only change is the s8 a) re-break. I re-read the s8 solutions a–d and their common mistakes and accepted answers, and the data, hints and rubric are consistent. The tasks give a 16–19-year-old everything needed in the task text, with rising demand across the parts. The earlier PASS stands for s1–s7.
+- Points sum to 15 in s7 (4+4+4+3) and s8 (4+3+4+4); weights follow demand and no mandatory task was added.
+- The changed criteria (s7 a precision, s8 d merge) are observable and a 16-19-year-old can see what earns each point.

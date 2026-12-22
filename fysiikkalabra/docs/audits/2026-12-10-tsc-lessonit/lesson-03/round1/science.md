@@ -1,0 +1,22 @@
+VERDICT: FAIL
+
+## Blocking
+
+1. **(A) Pixel ground area from geostationary orbit is wrong by a factor of about 90.** Challenge, "How to do it", step 3: "each pixel covers much more ground: at $35\,786\,\text{km}$, about $90$ times more than at $400\,\text{km}$ with the same camera." For the same camera (same angular pixel size, looking straight down), the side of a pixel grows in proportion to the distance: 35 786/400 = 89.5, so the **side** is about 90 times longer. The ground **area** of a pixel then grows by 89.5² ≈ 8000. "Covers 90 times more ground" says area. Correct version: "each pixel is much larger on the ground: at $35\,786\,\text{km}$ its side is about $90$ times longer than at $400\,\text{km}$ with the same camera, so it covers about $8000$ times the area."
+
+2. **(B) "In space, heat moves by radiation only".** Closed box "What is inside a satellite", Temperature control: "In space, heat moves by radiation only, as in Lesson 2." Inside the satellite heat moves by conduction too (through the structure, heat pipes, straps), and satellite thermal control relies on that. The claim is true only for heat exchanged between the satellite and its surroundings. Correct version: "Between the satellite and space, heat moves by radiation only, as in Lesson 2; inside the satellite it also moves by conduction."
+
+## Polish
+
+- Pattern box: "for both rows $T^2/r^3=9.91\cdot10^{-14}$ (first row $(5.55\cdot10^{3})^2/(6.771\cdot10^{6})^3$, last row $(8.62\cdot10^{4})^2/(4.2157\cdot10^{7})^3$)". With the rounded values shown, both give 9.92·10⁻¹⁴; 9.91·10⁻¹⁴ is the unrounded value (4π²/GM = 9.908·10⁻¹⁴). Students who follow the shown numbers get 9.92. Either write 9.92 or say "about 9.9·10⁻¹⁴".
+- Exercise 7: "this is $0.2\,\%$ above $35\,786\,\text{km}$" is correct for the unrounded h = 35 864 km. From the shown h = 3.58·10⁴ km (r = 42 200 km) it is 0.1 %. "Three significant figures in the calculation, two in the result" could be stated more clearly.
+- "The lower the satellite, the finer the resolution" (vocabulary) and "A low satellite sees smaller details ... but a narrower strip" are true for the same instrument. Add "with the same camera" once.
+- Image-pair model answer: "the true change is uncertain by about one pixel width" mixes a length with an area. The uncertainty of an area count comes from the shore pixels (here roughly ±half the number of shore pixels times a² each), so it is several pixels' area, not one. Suggest: "each shore pixel is partly water, so each area is uncertain by a few pixels".
+- "Most Earth-observation sensors measure sunlight that the ground reflects": defensible for optical missions, but radar satellites (e.g. Sentinel-1) measure their own reflected microwaves; "Many" is safer.
+- "Gravity is the only force on it": acceptable at this level (drag at 400 km is small); no finding.
+
+## Checked and correct
+
+Recomputed in Python with G = 6.674·10⁻¹¹, M = 5.97·10²⁴ kg, R = 6371 km: worked example (7.67 km/s, 5.55·10³ s, 92.4 min); results table for 1000, 2000, 20 200, 35 786 km (7.35/105/1.75; 6.90/127/2.12; 3.87/719/12.0; 3.07/1436/23.9); T at 35 786 km = 86 160 s = 23 h 56 min, matching the sidereal day; mission example h = 700 km (7.51 km/s, 98.6 min); exit ticket 800 km (7.45 km/s, 101 min); Exercise 1 (7.56 km/s, 96.6 min); Exercise 2 (8.69 m/s², 0.886, 6.3 %, (6371/6771)² = 0.885); Exercise 3 (3.87 km/s, 4.31·10⁴ s, 12.0 h, 2 orbits); Exercise 4 (1.35 km²); Exercise 5 (8.4·10⁴ km², 143 s = 2.4 min); Exercise 7 (r = 4.22·10⁷ m, h = 35 864 km; with 86 164 s h = 35 787 km, so the explanation of the difference is right). "About sixteen" sunrises: 86 400/5546 = 15.6. Derivation v = √(GM/r), mass cancelling, T²/r³ = 4π²/GM: correct. Significant figures in all solutions are consistent.
+Figures: l03-lake-pair.svg has 46 water cells in A and 24 in B (12×8 grids; two further squares are the legend), so 1.84 km², 0.960 km², −0.88 km², −48 % are right. l03-orbits.svg is to scale (Earth 36 px; orbits 38.3, 150.1, 238.2 px give r = 6778, 26 563, 42 155 km); alt text ratios (≈4.2 and 6.6 Earth radii) agree. l03-circular.svg: v tangent, F_g to centre, at right angles, only one force drawn — correct.
+Orbit table agrees with ESA "Types of orbits" (LEO under 2000 km, polar 200–1000 km, MEO for navigation, GEO 35 786 km over the equator); 20 200 km is marked as an example height and in Sources. Exercise 6 and exit-ticket answers are physically sound.

@@ -145,6 +145,37 @@
       "answer": 100,
       "unit": "kJ",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy2-2-L1-12",
+      "level": 1,
+      "text": "The energy of food is often given in kilocalories on packages. An adult gets about $2000\\,\\text{kcal}$ of energy from food in a day. The calorie and the joule are related by $1\\,\\text{cal} = 4.1868\\,\\text{J}$ (MAFY) and $1\\,\\text{kcal} = 1000\\,\\text{cal}$. Estimate in your head the order of magnitude of the energy in joules per day.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{7}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{4}\\,\\text{J}$",
+          "feedback": "Error: the kilocalorie was read as a calorie, so the factor $1000$ was forgotten. Then $2000\\,\\text{cal}$ gives only $E \\approx 8.4\\cdot10^{3}\\,\\text{J}$. A day's food would not even match one small battery."
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "Error: the unit $\\text{kcal}$ was taken as one kilojoule, so the factor $4.19$ was forgotten. Then $2000\\,\\text{kJ} = 2.0\\cdot10^{6}\\,\\text{J}$. The factor $4.19$ raises the result to $8.4\\cdot10^{6}\\,\\text{J}$, which already belongs to the next power of ten."
+        },
+        {
+          "text": "$10^{7}\\,\\text{J}$",
+          "feedback": "Correct: $2000\\,\\text{kcal} = 2\\cdot10^{6}\\,\\text{cal}$ and one calorie is about $4\\,\\text{J}$. The energy is about $8\\cdot10^{6}\\,\\text{J}$, and the factor $8$ is above $3$, so the order of magnitude is $10^{7}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{9}\\,\\text{J}$",
+          "feedback": "Error: the prefix kilo was read as mega and the conversion factor $4.19$ of the calorie was forgotten, so $2000\\,\\text{kcal}$ became $2000\\,\\text{MJ} = 2.0\\cdot10^{9}\\,\\text{J}$. Kilo is a thousand, not a million."
+        }
+      ]
     }
   ],
   "level2": [

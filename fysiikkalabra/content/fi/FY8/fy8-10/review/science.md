@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ab003325ed8faaaa
-SCOPE: delta teacher-figure,wording from 7084ccb626c436ab base ac80190
+CONTENT-HASH: 2e76d1a09c304143
 
 ## Blocking
 
 ## Polish
-- lesson.md:239 (pysahdy) — "Ydinreaktiossa protonien ja neutronien lukumäärät eivät muutu (fissio, fuusio, alfahajoaminen)" can be read as a general claim about every nuclear reaction, which beta decay (an earlier chapter) contradicts; the parenthesis shows it means these reactions, so this is C-level. "Eräässä ydinreaktiossa …" or "Tarkastellaan ydinreaktiota, jossa …" would make it unambiguous.
-- assets/sims/fy8/fy8-10/sim.js:1098 — carried from round 1: the pointer below the pivot swings towards the heavier pan; only the picture, Δm and the readout are right.
 
 ## Checked
-- The added condition is physically right: when the numbers of protons and of neutrons are each unchanged (free neutrons counted with zero binding energy), Q = ΣE_B(after) − ΣE_B(before) exactly, because the Z·m_p + N·m_n terms cancel (with atomic masses the Z·m_e terms cancel too, electron binding neglected). For β decay N and Z change and the rule does not hold, so the condition is needed and enough.
-- Fission (U-235 + n → two fragments + neutrons), fusion (D + T → He-4 + n) and alpha decay each conserve Z and N separately: the three examples are right.
-- lesson.md:236 and lesson.md:355 now state the condition as a condition ("kun … eivät muutu … ja …"); this fixes my round-1 polish item about "nukleoneja on yhtä monta" saying only A.
-- The pysahdy answer (5 MeV released, mass decreases by 5 MeV/c²) still agrees with the condition stated in its question.
-- Internal consistency: summary lesson.md:366 (fusion and fission move nucleons into more tightly bound nuclei), inquiry.json:350 (fission feedback, Tarkista 2) and the exit ticket concern only fission, fusion or comparing E_B/A, so none of them needs the condition and none contradicts it.
-- The diff touches no number, formula, figure, simulation or inquiry item; everything else stands as checked in round 1 (hash 7084ccb626c436ab).
+- One script recomputed every number from the task data with my own formulas: He-4 Δm 0,030377 u (0,759 %), 1 u = 931,49 MeV (four-figure constants 931,90 MeV), 1 g ↔ 8,99·10^13 J, C-12 92,16 MeV and 92,2 MeV → 0,0990 u, 0,0020 u → 1,9 MeV; all agree with lesson.md and lesson-answers.py.
+- All 32 nuclides: Δm, E_B, E_B/A recomputed; experiment and feedback values (H-2 1,112 … Ni-62 8,795, Fe-56 8,790, U-238 7,570; U-238 E_B 1801,7, Fe-56 492,3 MeV) correct; Ni-62 is the table maximum as stated.
+- Figures: kayra point coordinates match E_B/A for every nuclide (scale 1,64 px per A, 24 px per MeV); massat and reaktio bars on their truncated axes match 4,032980 / 4,002603 u and 238,050787 / 238,046204 u, axis starts 3,990 u and 238,040 u as captioned; energia marked not to scale.
+- Reaction energies: U-238 alpha 0,004583 u → 4,269 MeV; Po-210 0,005806 u → 5,408 MeV, alpha share 206/210 → 5,31 MeV (measured 5,304 MeV); mistakes 3734 (missing He), −5,408 and 0,005806 are the right wrong values.
+- Beta decay atomic-mass bookkeeping (β−: no extra m_e; β+: −2m_e) correct; electron binding energies (≲ 0,8 MeV for U, < 10^-3 of E_B) correctly bounded.
+- Etsi virhe: 8,28·10^18 "MeV" from double c², right value 92,16 MeV; 6 H + 6 n = 12,098940 u; exactly one correct option, distractor feedback correct.
+- Predictions 1–2, tarkistus-1, tarkistus-2 (240 → 2×120 releases ~200 MeV; 60 → 2×30, 2×120 → 240, 2×60 → 120 all need energy), kertaus (Po-210 → Pb-206, At-210 is β−): one correct option each, feedback physics right.
+- Tarkistus-3: 393,5 kJ/c² = 4,38·10^-12 kg, ratio 9,95·10^-11; U-238 alpha 1,9·10^-5, fission 9,1·10^-4.
+- Sim: implements Δm = Z m_H + N m_n − m_atom, E_B = Δm·931,5 MeV, E_B/A from AME2020; simState gives dm, EB, EBA for every experiment key (H2, Fe56 … U238); single varied parameter, nothing to lock; exaggerated tilt and model-value status stated.
+- Exit ticket Bi-209 7,85 vs Ca-40 8,55 MeV/nucleon; binding-energy direction (released on formation, needed to separate) consistent across theory, misconception, glossary, options and summary.

@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 78c192e9688da8a6
-Mode: delta
+CONTENT-HASH: 7170611c28d3b0b4
+SCOPE: delta added-exercise from 78c192e9688da8a6 base 59cea5741c08
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] solutions.md fy3-7-L1-10 Järkevyys — the fraction in "ΔT = Q/(cm)" sits mid-sentence and enlarges the line; acceptable, optional: put the formula after a colon.
 
 ## Checked
-- Delta: the Kaava step as aligned multi-row blocks. Captures are newer than solutions.md and match the hash.
-- Opened at 1280 px, solutions open: fy3-7-open-exercises-L2-1280-5, L3-1280-4.
-- Judged: the five-row E = Pt … m = Pt/r block and the seven-row E_vesi … r = (P1 − P2)t/(Δm1 − Δm2) block: equals signs in one column, one equation per row, nothing clipped, Muunnokset below unaffected.
-- No 360/390 px open-solution captures exist for exercises.
+- Delta: fy3-7-L1-10 (fy3-7-open-exercises-1280-10): Oletukset, Kaava, Arvio, Tarkempi lasku, Vastaus, Järkevyys. The earlier unit defect is fixed: c = 4,19 kJ/(kg·K), m = 2,0 kg, cm = 8,4 kJ/K; the vague last sentence is now explicit. Layout fine.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

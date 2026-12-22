@@ -357,3 +357,24 @@ There are limits: not all the energy put into a storage comes back, because part
 The price $-5.0\,\text{snt/kWh}$ is small compared with $+15\,\text{snt/kWh}$, so the credit of $40\,\text{snt}$ is only a third of the cost of $120\,\text{snt}$ at the ordinary price. The unit is right: $\text{kWh} \cdot \text{snt/kWh} = \text{snt}$.
 
 The model assumes a steady power for all four hours and the same market price in every hour, but the real hourly price varies.
+
+## fy2-3-L2-09
+**Asked:** the order of magnitude of the average power $P$ when the body converts the energy of food steadily over a day.
+
+**Principle:** Power is the converted energy divided by the time, $P = \tfrac{\Delta E}{\Delta t}$. The energy is converted steadily all day, so the average power comes from the whole energy and the whole time. To estimate an order of magnitude it is enough that the numbers have the right power of ten and the units are right.
+
+**Model answer:** The power is estimated from the energy of a day and the length of a day in seconds.
+
+**Assumptions.** The energy $\Delta E = 10\,\text{MJ}$ per day is given. The energy is converted steadily all day (the task's assumption). An adult's daily energy intake is usually between $8\ldots12\,\text{MJ}$, so the calculation is worth repeating with these extremes.
+
+**Conversion.** $\Delta E = 10\,\text{MJ} = 1.0\cdot10^{7}\,\text{J}$ and $\Delta t = 24\cdot3600\,\text{s} = 86\,400\,\text{s}$.
+
+**Formula in symbols.** $P = \tfrac{\Delta E}{\Delta t}$.
+
+**Estimate in your head.** $\Delta E \approx 10^{7}\,\text{J}$ and $\Delta t \approx 10^{5}\,\text{s}$ give $P \approx 10^{2}\,\text{W}$.
+
+**More exact calculation.** $P = \dfrac{1.0\cdot10^{7}\,\text{J}}{86\,400\,\text{s}}$, that is $P = 116\,\text{W}$, so $1.2\cdot10^{2}\,\text{W}$. The factor 1.2 is under 3, so the order of magnitude is $10^{2}\,\text{W}$.
+
+**Answer:** $10^{2}\,\text{W}$.
+
+**Reasonableness:** With different assumptions ($\Delta E = 8\ldots12\,\text{MJ}$) the power is $93\ldots139\,\text{W}$, always the same order of magnitude. The result makes sense: a person has about the power of one bright light bulb, which is why a full room warms up.

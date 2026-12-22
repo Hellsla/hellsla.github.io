@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8949e6264e0fa425
+CONTENT-HASH: 069cbf585df4df44
+SCOPE: delta added-exercise from 8949e6264e0fa425 base 80871a5bf658
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md 13-23 Sijoitus b) — the semicolon after "10,61 µSv/h;" still sits inside the maths block before part c) (carried from the earlier report); move it outside the maths or drop it.
+- [Minor] solutions.md järkevyys — the temperature rise $\Delta T = 420/(4190 \cdot 70)$ is shown without units — add the units ($\text{J}/(\text{J/(kg K)}\cdot\text{kg})$) or leave as is.
 
 ## Checked
-- Delta (fi). Opened at full size open-exercises-L3-1280-7 (L3-04 Järkevyys: 58,75 check block, aligned, no clipping), L3-1280-8 and L3-1280-9 (L3-05: Vastaus 2,3 h, the new rounding sentence, the Järkevyys block split into two aligned rows `H = Ht = ...` / `= 24,4 ≤ 25`), plus L2-1280-1/2/3/4/5 and 1280-4/5/6 for the surrounding layout.
-- The L2-02 card (answer 4,1 h) I could not find in the captures; its Vastaus and Järkevyys change is identical in form to L3-05, so I judged it from the diff and that rendering. The L1-06 feedback wording was read from the diff only.
-- No 390 px capture with solutions open; the packet's layout check at 360 and 390 px is clean.
+- Delta: the added exercise fy8-13-L1-09, in the 1280 px open-exercise captures (L1 parts 7-8: task card with answer and solution open, Kysytty to Järkevyys). The dose comparison block renders cleanly.
+- Read the exercise JSON (choices, reasons, feedback) and solutions.md section. All numbers carry LaTeX units, decimal comma, \cdot, one equation per row with aligned equals signs, answer boxed, sanity block set apart. No horizontal overflow or clipping seen. Set numbering and level placement unchanged. Not re-reviewed: the other exercises (unchanged).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

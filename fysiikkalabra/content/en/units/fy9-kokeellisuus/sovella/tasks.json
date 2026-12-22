@@ -9,7 +9,7 @@
         {
           "id": "a",
           "kind": "word",
-          "points": 6,
+          "points": 7,
           "text": "Plan an experiment to compare the grip of the shoes. Say what you measure and with which instrument, how the measurement is done, what you keep constant and how many measurements you make.",
           "hints": [
             "Which single number do you compare for the grip of the shoes, when the shoes have different masses? Which phenomenon tells you when a shoe is still not sliding?",
@@ -36,13 +36,18 @@
               "text": "Repeats the measurement several times with each shoe, for example five times in turn.",
               "tag": "experiment",
               "points": 1
+            },
+            {
+              "key": "units_precision",
+              "points": 1,
+              "detail": "Names the instrument and justifies why its resolution is sufficient to detect the difference: the spring balance scale interval $0.2\\,\\text{N}$ and the kitchen scale resolution $1\\,\\text{g}$."
             }
           ]
         },
         {
           "id": "b",
           "kind": "word",
-          "points": 3,
+          "points": 4,
           "text": "How do you calculate the result from your measurements, and how do you show that the difference between the shoes is real and not variation in the measurements?",
           "hints": [
             "Which quantity do your measurements give directly, and which quantity do you calculate from them? How does one measurement become a number for grip?",
@@ -64,13 +69,18 @@
               "key": "conclusion",
               "points": 1,
               "detail": "The difference is probably real if the uncertainty intervals do not overlap; if they do, the difference cannot be shown."
+            },
+            {
+              "key": "calculation",
+              "points": 1,
+              "detail": "Calculates the coefficient with $\\mu_0 = \\tan\\alpha_0$ or $\\mu_0 = \\tfrac{F}{mg}$ and gives it without a unit, for example $25^\\circ \\to \\mu_0 \\approx 0.47$."
             }
           ]
         },
         {
           "id": "c",
           "kind": "word",
-          "points": 3,
+          "points": 4,
           "text": "Name two significant sources of error and say how you reduce the effect of each.",
           "hints": [
             "At which step of the measurement can a reading go wrong or the grip of the shoe change? Which of them would affect the result most?",
@@ -87,6 +97,11 @@
               "text": "Gives a way to reduce each source of error, for example slow and steady tilting, wiping the surface before every measurement, measuring the shoes in turn and zeroing the balance.",
               "tag": "experiment",
               "points": 1
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Estimates the size of an error source: a reading error of $0.1\\,\\text{N}$ in the spring balance is $1\\,\\%$ of a force of $10\\,\\text{N}$ but $5\\,\\%$ of $2\\,\\text{N}$, so a larger force reduces the relative error."
             }
           ]
         }
@@ -172,7 +187,7 @@
         {
           "id": "c",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "According to a data book, the specific heat capacity of rapeseed oil is about $2.0\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Estimate how long it takes to heat a $200\\,\\text{g}$ batch of oil by $20\\,{}^\\circ\\text{C}$ when no heat is lost.",
           "hints": [
             "Which energy is needed to warm the oil, and what supplies it? How is the time related to these two?",
@@ -199,6 +214,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$t \\approx 160\\,\\text{s}$, or about $2.7\\,\\text{min}$, two significant figures."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The result is reasonable: a power of $50\\,\\text{W}$ gives an energy of $8.0\\,\\text{kJ}$ in $160\\,\\text{s}$, and $$\n\\begin{aligned}\n&0.200\\,\\text{kg} \\cdot 2.0\\,\\text{kJ/(kg}\\cdot\\text{K)} \\cdot 20\\,\\text{K} \\\\\n&= 8.0\\,\\text{kJ}\n\\end{aligned}\n$$."
             }
           ]
         },
@@ -285,7 +305,7 @@
         {
           "id": "b",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Determine the free-fall acceleration and its uncertainty from the report's measurements with the extreme-value method.",
           "hints": [
             "The ball starts from rest. Which equation gives the acceleration of free fall from the height and the time? Which measurement affects the result most?",
@@ -326,13 +346,18 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$g = (9.7 \\pm 0.9)\\,\\text{m/s}^2$: the result is rounded to the same decimal place as the error estimate."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The result $9.7\\,\\text{m/s}^2$ is within the uncertainty $0.9\\,\\text{m/s}^2$ of $9.81\\,\\text{m/s}^2$, so the measurement agrees with the known value."
             }
           ]
         },
         {
           "id": "c",
           "kind": "word",
-          "points": 3,
+          "points": 4,
           "text": "Suggest an improved method using ordinary school equipment. Also say how the result is calculated.",
           "hints": [
             "Which part of the report's measurement caused the greatest uncertainty? How could it be removed or reduced with school equipment?",
@@ -354,6 +379,11 @@
               "key": "graph_fit",
               "points": 1,
               "detail": "A line through the origin is fitted to the $(t^2, h)$ graph, and its slope is $\\tfrac{g}{2}$; or a $(t, v)$ graph is drawn from the video, and its slope is $g$."
+            },
+            {
+              "key": "uncertainty",
+              "points": 1,
+              "detail": "Justifies the improvement with uncertainty: the frame interval of a video, for example $\\tfrac{1}{30}\\,\\text{s}$, is clearly smaller than the reaction time of manual timing, about $0.1\\,\\text{s}$."
             }
           ]
         }
@@ -454,7 +484,7 @@
         {
           "id": "c",
           "kind": "calc",
-          "points": 4,
+          "points": 3,
           "text": "The line does not pass through the origin. Explain what causes the constant term, and use the graph to determine the diameter of the ball.",
           "hints": [
             "What does $l$ stand for in the pendulum model? From which point to which point did the group measure the length?",
@@ -478,14 +508,9 @@
               "detail": "The constant term is read where the line cuts the vertical axis: $b \\approx 0.10\\,\\text{s}^2$."
             },
             {
-              "key": "equation",
-              "points": 1,
-              "detail": "$b = kr$, so $r = \\tfrac{b}{k}$, or the extension of the line cuts the horizontal axis at $l = -r$."
-            },
-            {
               "key": "units_precision",
               "points": 1,
-              "detail": "$r \\approx 2.5\\,\\text{cm}$ and diameter $d \\approx 5\\,\\text{cm}$."
+              "detail": "$b = kr$, so $r = \\tfrac{b}{k} \\approx 2.5\\,\\text{cm}$ and the diameter is $d \\approx 5\\,\\text{cm}$."
             }
           ]
         },
@@ -541,7 +566,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Calculate the density of the stone.",
           "hints": [
             "How is density defined, and which two quantities do you get from the measurements? Where does the volume come from when the stone is in the measuring cylinder?",
@@ -568,13 +593,18 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$1\\,\\text{g/cm}^3 = 1000\\,\\text{kg/m}^3$, so $\\rho \\approx 2.7 \\cdot 10^3\\,\\text{kg/m}^3$, two significant figures as in the volume $70\\,\\text{cm}^3$; $2680\\,\\text{kg/m}^3$ is also accepted."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "A density of $2.7\\,\\text{g/cm}^3$ is greater than that of water, $1.0\\,\\text{g/cm}^3$, which fits the stone sinking, and it is a typical value for rock."
             }
           ]
         },
         {
           "id": "b",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "Determine the uncertainty of the density with the extreme-value method.",
           "hints": [
             "Which of the numbers of the measurements may be off, and by how much? With which combination of mass and volume is the density greatest and with which smallest?",
@@ -606,13 +636,18 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$\\rho = (2680 \\pm 80)\\,\\text{kg/m}^3$."
+            },
+            {
+              "key": "uncertainty",
+              "points": 1,
+              "detail": "States the relative uncertainty: $\\tfrac{80}{2680} \\approx 3\\,\\%$."
             }
           ]
         },
         {
           "id": "c",
           "kind": "word",
-          "points": 2,
+          "points": 3,
           "text": "Can the stone be identified as granite or basalt by its density?",
           "hints": [
             "Within which interval can the density of the stone lie when the uncertainty is taken into account? Which ranges of the table book does this interval fall into?",
@@ -629,6 +664,11 @@
               "text": "States that density alone does not prove the rock type: the ranges in the table are typical values, and other rock types can have the same density.",
               "tag": "communication",
               "points": 1
+            },
+            {
+              "key": "uncertainty",
+              "points": 1,
+              "detail": "The relative uncertainty is $\\tfrac{80}{2680} \\approx 3\\,\\%$: ranges can be told apart only if they are more than $3\\,\\%$ apart."
             }
           ]
         },
@@ -966,7 +1006,7 @@
         {
           "id": "d",
           "kind": "word",
-          "points": 3,
+          "points": 4,
           "text": "Evaluate the measurement method: name two things that weaken the reliability of the result and say how the experiment would be improved.",
           "hints": [
             "Go through the experiment step by step: pulling, reading the value, number of repeats, surface. Where can the result vary or be distorted?",
@@ -983,6 +1023,11 @@
               "text": "Gives an improvement for each weakness, for example: repeat each measurement three times and take the mean, use a force sensor or a steady pulling device, add measurement points and widen the range of the normal force, wipe the table before measuring.",
               "tag": "experiment",
               "points": 1
+            },
+            {
+              "key": "uncertainty",
+              "points": 1,
+              "detail": "The scatter of the points, about $0.1\\,\\text{N}$, is the size of the spring balance scale interval, so the resolution of the balance limits the result."
             }
           ]
         }
@@ -1049,7 +1094,7 @@
         {
           "id": "b",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "The group wants to produce a field $B = 12\\,\\text{mT}$ at the centre of the coil. What current is needed according to the graph? Is the result reliable?",
           "hints": [
             "What does the line tell about the relation of $B$ and $I$? How far from the measured current range is the required value?",
@@ -1076,6 +1121,11 @@
               "text": "Notes that the result is extrapolation: the largest measured current was $2.5\\,\\text{A}$ and the needed current is about twice that. The coil and the power supply must be able to carry such a current. The result is only an estimate and must be checked by measuring.",
               "tag": "graph",
               "points": 1
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "Check: $4.9\\,\\text{A} \\cdot 2.47\\,\\text{mT/A} \\approx 12\\,\\text{mT}$."
             }
           ]
         },

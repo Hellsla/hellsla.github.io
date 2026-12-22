@@ -394,6 +394,57 @@
       "answer": 0.14,
       "unit": "1/h",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy8-9-L2-11",
+      "level": 2,
+      "text": "Aikuisen kehossa on kaliumia noin $140\\,\\text{g}$. Luonnonkaliumista $0{,}0117\\,\\%$ on radioaktiivista isotooppia K-40, jonka puoliintumisaika on $1{,}25\\cdot10^{9}\\,\\text{a}$. Kaliumin moolimassa on $39{,}1\\,\\text{g/mol}$. Arvioi ensin päässä, minkä suuruusluokan aktiivisuus K-40:llä on kehossa becquereleinä.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{4}\\,\\text{Bq}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{4}\\,\\text{Bq}$",
+          "feedback": "Oikein: K-40-ytimiä on $N = 2{,}5\\cdot10^{20}$, hajoamisvakio on $\\lambda = 1{,}76\\cdot10^{-17}\\,\\text{s}^{-1}$ ja $A = \\lambda N = 4{,}4\\cdot10^{3}\\,\\text{Bq}$. Kerroin 4,4 on yli $3$, joten suuruusluokka on $10^{4}\\,\\text{Bq}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{6}\\,\\text{Bq}$",
+          "feedback": "Tämä syntyy, kun prosentti $0{,}0117\\,\\%$ sijoitetaan kertoimeksi $0{,}0117$. Oikea kerroin on $0{,}0117/100 = 1{,}17\\cdot10^{-4}$, joten ytimiä on sata kertaa vähemmän ja aktiivisuus $4{,}4\\cdot10^{3}\\,\\text{Bq}$."
+        },
+        {
+          "text": "$10^{8}\\,\\text{Bq}$",
+          "feedback": "Tämä syntyy, kun kaikki kaliumin atomit lasketaan radioaktiivisiksi: $N = 2{,}2\\cdot10^{24}$ ja $A = 3{,}8\\cdot10^{7}\\,\\text{Bq}$. K-40:n osuus on vain $0{,}0117\\,\\%$, eli noin yksi atomi $8500$:sta."
+        },
+        {
+          "text": "$10^{11}\\,\\text{Bq}$",
+          "feedback": "Tämä syntyy, kun puoliintumisaika $1{,}25\\cdot10^{9}\\,\\text{a}$ sijoitetaan vuosina: $A = 1{,}4\\cdot10^{11}$ hajoamista vuodessa luetaan becquereleiksi. Becquerel on hajoamista sekunnissa, ja yhdessä vuodessa on $3{,}156\\cdot10^{7}\\,\\text{s}$."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Ytimien määrä $N$ saadaan massasta ja moolimassasta. Aktiivisuus on $A = \\lambda N$ ja $\\lambda = \\ln 2/T_{1/2}$, kun puoliintumisaika on sekunteina.",
+          "feedback": "Oikein: $N = 2{,}5\\cdot10^{20}$, $\\lambda = 1{,}76\\cdot10^{-17}\\,\\text{s}^{-1}$ ja $A = 4{,}4\\cdot10^{3}\\,\\text{Bq}$, joten suuruusluokka on $10^{4}\\,\\text{Bq}$.",
+          "correct": true
+        },
+        {
+          "text": "Kaikki kaliumin atomit ovat radioaktiivisia, joten $N$ on kaikkien kaliumatomien lukumäärä.",
+          "feedback": "Radioaktiivista K-40:tä on vain $0{,}0117\\,\\%$ kaliumista. Kaikilla atomeilla laskettuna aktiivisuus olisi $3{,}8\\cdot10^{7}\\,\\text{Bq}$, noin $8500$ kertaa liikaa."
+        },
+        {
+          "text": "Puoliintumisaika $1{,}25\\cdot10^{9}$ voidaan sijoittaa vuosina, koska becquerel on hajoamista aikayksikössä.",
+          "feedback": "Becquerel on hajoamista sekunnissa: $1\\,\\text{Bq} = 1\\,\\text{s}^{-1}$. Vuosina laskettu $1{,}4\\cdot10^{11}$ hajoamista vuodessa on $4{,}4\\cdot10^{3}$ hajoamista sekunnissa, koska vuodessa on $3{,}156\\cdot10^{7}\\,\\text{s}$."
+        },
+        {
+          "text": "Prosenttiluku $0{,}0117\\,\\%$ sijoitetaan kertoimeksi $0{,}0117$.",
+          "feedback": "Prosentti tarkoittaa sadasosaa: $0{,}0117\\,\\% = 1{,}17\\cdot10^{-4}$. Kertoimella $0{,}0117$ ytimiä olisi sata kertaa liikaa ja aktiivisuus $4{,}4\\cdot10^{5}\\,\\text{Bq}$."
+        }
+      ]
     }
   ],
   "level3": [

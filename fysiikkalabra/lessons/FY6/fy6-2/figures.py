@@ -263,7 +263,51 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "connections": connections, "multimeter": multimeter, "multimeter-task": multimeter_task, "wrong": wrong, "error-bands": error_bands}
+# Wiring choice of task fy6-2-L1-06: one battery and one lamp in the same loop, the ammeter A connected in four ways.
+# Base, positions and symbols are the same in every option; only the meter's connection differs. Names say the drawing.
+X0, X1, YT, YB, LX, BX, MX = 40, 260, 100, 236, 190, 150, 95
+PICK_DESC = "Kytkentäkaavio: paristo ja lamppu ovat samassa silmukassa, ja virtamittari A on piirretty kaavioon. "
+
+
+def pick_circuit(fid, label, mode):
+    f = Fig(fid, 300, PICK_DESC + label)
+    wire(f, (BX - 12, YB), (X0, YB), (X0, YT)); wire(f, (BX + 12, YB), (X1, YB), (X1, YT), (LX + 20, YT))
+    lamp(f, LX, YT, True, fid)
+    battery(f, BX, YB)
+    if mode == "series":
+        wire(f, (X0, YT), (MX - 22, YT)); wire(f, (MX + 22, YT), (LX - 20, YT)); meter(f, MX, YT, "A")
+    else:
+        wire(f, (X0, YT), (LX - 20, YT))
+    if mode == "lamp":
+        wire(f, (LX - 40, YT), (LX - 40, 44), (LX - 22, 44)); wire(f, (LX + 22, 44), (LX + 40, 44), (LX + 40, YT))
+        node(f, LX - 40, YT); node(f, LX + 40, YT); meter(f, LX, 44, "A")
+    elif mode == "battery":
+        wire(f, (BX - 50, YB), (BX - 50, 290), (BX - 22, 290)); wire(f, (BX + 22, 290), (BX + 50, 290), (BX + 50, YB))
+        node(f, BX - 50, YB); node(f, BX + 50, YB); meter(f, BX, 290, "A")
+    elif mode == "free":
+        meter(f, MX, 44, "A")
+    return f.svg()
+
+
+def pick_parallel_lamp():
+    return pick_circuit("fy62-pick-lamp", "Virtamittari on kytketty kahdella johdolla lampun molempien napojen väliin lampun rinnalle.", "lamp")
+
+
+def pick_parallel_battery():
+    return pick_circuit("fy62-pick-battery", "Virtamittari on kytketty kahdella johdolla pariston molempien napojen väliin pariston rinnalle.", "battery")
+
+
+def pick_series_gap():
+    return pick_circuit("fy62-pick-gap", "Silmukan yläjohto on katkaistu ja virtamittari on johtojen välissä peräkkäin lampun kanssa.", "series")
+
+
+def pick_unconnected():
+    return pick_circuit("fy62-pick-free", "Paristo ja lamppu muodostavat suljetun silmukan, ja virtamittari on silmukan yläpuolella ilman yhtään johtoa.", "free")
+
+
+FIGURES = {"hero": hero, "connections": connections, "multimeter": multimeter, "multimeter-task": multimeter_task, "wrong": wrong, "error-bands": error_bands,
+           "pick-parallel-lamp": pick_parallel_lamp, "pick-parallel-battery": pick_parallel_battery,
+           "pick-series-gap": pick_series_gap, "pick-unconnected": pick_unconnected}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "connections": "safe: how an ammeter (series) and a voltmeter (across the lamp) are connected",
@@ -271,4 +315,8 @@ REUSE = {
     "multimeter-task": "safe: a multimeter display reading 1,37 V with the selector on the 20 V range (no error limit shown)",
     "wrong": "reveals: an ammeter across the lamp short-circuits it and a voltmeter in series stops the current",
     "error-bands": "reveals: the error limits ±0,03 V (20 V range) and ±0,010 V (2 V range) of a 1,50 V reading",
+    "pick-parallel-lamp": "safe: one option of task fy6-2-L1-06 (ammeter across the lamp), no verdict",
+    "pick-parallel-battery": "safe: one option of task fy6-2-L1-06 (ammeter across the battery), no verdict",
+    "pick-series-gap": "reveals: the right option of task fy6-2-L1-06 (ammeter in the gap in series with the lamp)",
+    "pick-unconnected": "safe: one option of task fy6-2-L1-06 (ammeter beside the loop, no wires), no verdict",
 }

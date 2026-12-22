@@ -103,11 +103,15 @@ new p5((p) => {
     if (p.__H !== G.H) { p.__H = G.H; p.resizeCanvas(600, G.H); setTimeout(() => p.redraw(), 0); return; }
     labels = [];
     p.background(255);
-    grect(0, 0, 600, G.picH, [[246, 241, 230], [255, 255, 255]]);
+    grect(0, 0, 600, G.picH, [[243, 237, 224], [252, 250, 245], [255, 255, 255]]);
+    { const c = p.drawingContext; c.save(); const lg = c.createRadialGradient(300, G.yc, 20, 300, G.yc, 360);   // a soft light behind the apparatus
+      lg.addColorStop(0, 'rgba(255,255,255,0.65)'); lg.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = lg; c.fillRect(0, 0, 600, G.picH); c.restore(); }
     const x1 = G.x0 + P.L * SC;
     if (P.tila === 'kieli') stringPicture(P, U, x1); else pipePicture(P, U, x1);
     markLabels(M, x1);
     dimension(P, x1);
+    { const c = p.drawingContext; c.save(); const sh = c.createLinearGradient(0, G.picH, 0, G.picH + 9 * sk);   // the panel's edge: a soft shadow
+      sh.addColorStop(0, 'rgba(31,41,51,0.12)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh; c.fillRect(0, G.picH, 600, 9 * sk); c.restore(); }
     p.stroke(220); p.strokeWeight(1); p.line(0, G.picH, 600, G.picH);
     graph(P, A);
     window.simState.labels = labels;
@@ -119,7 +123,8 @@ new p5((p) => {
   // --- the string: vibrator, string over a pulley, a weight whose size grows with the tension (∝ v²) ---
   function stringPicture(P, U, x1) {
     const { x0, yc, table } = G, s = G.sk;
-    p.noStroke(); p.fill(...SANDD); p.rect(x0 - 64 * sk, table, x1 - x0 + 90 * sk, 10 * sk, 2);
+    p.noStroke(); p.fill(31, 41, 51, 22); p.rect(x0 - 60 * sk, table + 10 * sk, x1 - x0 + 90 * sk, 4 * sk, 2);   // the table's shadow
+    grect(x0 - 64 * sk, table, x1 - x0 + 90 * sk, 10 * sk, [SANDL, SANDD, [208, 172, 104]]);              // the table top: wood, lit from above
     p.stroke(...WOOD); p.strokeWeight(2 * sk); p.line(x0 - 64 * sk, table, x1 + 26 * sk, table);
     // envelope and the swing between it
     p.noStroke(); p.fill(...BLUE_L, 120); p.beginShape();
@@ -129,39 +134,60 @@ new p5((p) => {
     dashedCurve(U, x1, yc, s);
     // the vibrator and its rod
     const yd = yc - now(U[0]) * s;
-    p.fill(...IRONC); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(x0 - 56 * sk, yc - 26 * sk, 40 * sk, table - yc + 26 * sk, 5 * sk);
-    p.fill(...ALU); p.strokeWeight(1.5 * sk); p.rect(x0 - 18 * sk, yd - 4 * sk, 18 * sk, 8 * sk, 2);
+    hgrect(x0 - 56 * sk, yc - 26 * sk, 40 * sk, table - yc + 26 * sk, [[88, 98, 108], [150, 160, 170], [108, 117, 125], [80, 90, 100]], 5 * sk);   // the vibrator's steel case
+    p.stroke(255, 255, 255, 90); p.strokeWeight(1.4 * sk); p.line(x0 - 50 * sk, yc - 21 * sk, x0 - 22 * sk, yc - 21 * sk);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(x0 - 56 * sk, yc - 26 * sk, 40 * sk, table - yc + 26 * sk, 5 * sk);
+    grect(x0 - 18 * sk, yd - 4 * sk, 18 * sk, 8 * sk, [[236, 240, 244], ALU, [150, 160, 172]]);
+    p.noFill(); p.strokeWeight(1.5 * sk); p.rect(x0 - 18 * sk, yd - 4 * sk, 18 * sk, 8 * sk, 2);
     // pulley, its clamp and the weight
     const r = 13 * sk, pcx = x1 + r * 0.9, pcy = yc + r;
     p.fill(...EDGE); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(pcx - 5 * sk, pcy, 10 * sk, table - pcy, 2);
-    p.fill(...ALU); p.strokeWeight(2.5 * sk); p.circle(pcx, pcy, 2 * r); p.fill(...INKC); p.circle(pcx, pcy, 6 * sk);
+    { const c = p.drawingContext; c.save(); const gr = c.createRadialGradient(pcx - r * 0.35, pcy - r * 0.35, 1, pcx, pcy, r);   // the pulley: turned aluminium
+      gr.addColorStop(0, 'rgb(244,246,248)'); gr.addColorStop(0.6, 'rgb(196,204,212)'); gr.addColorStop(1, 'rgb(150,160,172)');
+      c.fillStyle = gr; c.beginPath(); c.arc(pcx, pcy, r, 0, 2 * Math.PI); c.fill(); c.restore(); }
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(pcx, pcy, 2 * r);
+    p.stroke(...EDGE); p.strokeWeight(1 * sk); p.circle(pcx, pcy, 1.5 * r);
+    p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.fill(...INKC); p.circle(pcx, pcy, 6 * sk);
     const side = (12 + 26 * (P.v / 300) ** 2) * sk, wy = pcy + 20 * sk;
     p.stroke(...INKC); p.strokeWeight(2 * sk); p.line(pcx + r, pcy, pcx + r, wy);
-    p.fill(...IRONC); p.strokeWeight(2.5 * sk); p.rect(pcx + r - side / 2, wy, side, side, 3);
+    hgrect(pcx + r - side / 2, wy, side, side, [[86, 96, 108], [176, 186, 197], [108, 117, 125], [72, 82, 94]], 3);   // the weight: a steel block
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(pcx + r - side / 2, wy, side, side, 3);
     // the string now
-    p.noFill(); p.stroke(...BLUE); p.strokeWeight(3.5 * sk); p.beginShape();
-    for (let j = 0; j <= 300; j++) p.vertex(X(j, x1), yc - now(U[j]) * s);
-    p.endShape();
+    for (const [col, wgt] of [[[255, 255, 255, 200], 6.4 * sk], [BLUE, 3.5 * sk]]) {                     // the string on a pale rim
+      p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.beginShape();
+      for (let j = 0; j <= 300; j++) p.vertex(X(j, x1), yc - now(U[j]) * s);
+      p.endShape();
+    }
     p.noFill(); p.stroke(...BLUE); p.strokeWeight(3.5 * sk); p.arc(pcx, pcy, 2 * r, 2 * r, -Math.PI, 0);
   }
 
   // --- the pipe: loudspeaker at the open left end, air columns moving along the pipe, and the displacement graph ---
   function pipePicture(P, U, x1) {
     const { x0, tube, hh, gc, gs } = G;
-    p.fill(...GLASSC); p.noStroke(); p.rect(x0, tube - hh, x1 - x0, 2 * hh);
+    grect(x0, tube - hh, x1 - x0, 2 * hh, [[226, 238, 246], GLASSC, [248, 251, 253], [224, 236, 244]]);   // the glass pipe
     // air columns: each moves along the pipe by its displacement (0,55 px per mm on a wide screen)
     const px = 0.55 * sk, cols = Math.round((x1 - x0) / (11 * sk));
     p.noStroke(); p.fill(...BLUE);
     for (let c = 0; c <= cols; c++) {
       const j = Math.round(300 * c / cols), xb = X(j, x1) + now(U[j]) * px;
-      for (let r = 0; r < 4; r++) p.circle(Math.min(Math.max(xb, x0 + 3), x1 - 3), tube - hh + 2 * hh * (r + 0.375 + (c % 2) * 0.25) / 4, 4.2 * sk);
+      for (let r = 0; r < 4; r++) {
+        const cx = Math.min(Math.max(xb, x0 + 3), x1 - 3), cy = tube - hh + 2 * hh * (r + 0.375 + (c % 2) * 0.25) / 4;
+        p.fill(...BLUE); p.circle(cx, cy, 4.2 * sk); p.fill(214, 232, 248, 230); p.circle(cx - 0.7 * sk, cy - 0.7 * sk, 1.5 * sk);   // a glint on each
+      }
     }
+    p.noStroke(); p.fill(255, 255, 255, 120); p.rect(x0, tube - hh + 3 * sk, x1 - x0, 2.5 * sk);          // light along the glass
     p.stroke(...INKC); p.strokeWeight(3 * sk); p.line(x0, tube - hh, x1, tube - hh); p.line(x0, tube + hh, x1, tube + hh);
-    if (P.tila === 'suljettu') { p.fill(...IRONC); p.strokeWeight(2 * sk); p.rect(x1 - 2, tube - hh - 4 * sk, 11 * sk, 2 * hh + 8 * sk, 2); }
+    if (P.tila === 'suljettu') {
+      hgrect(x1 - 2, tube - hh - 4 * sk, 11 * sk, 2 * hh + 8 * sk, [[150, 160, 170], [108, 117, 125], [80, 90, 100]], 2);
+      p.noFill(); p.strokeWeight(2 * sk); p.rect(x1 - 2, tube - hh - 4 * sk, 11 * sk, 2 * hh + 8 * sk, 2);
+    }
     // loudspeaker
     const sx = x0 - 8 * sk;
     p.fill(...INKC); p.noStroke(); p.rect(sx - 30 * sk, tube - 12 * sk, 14 * sk, 24 * sk, 2);
-    p.fill(...IRONC); p.stroke(...INKC); p.strokeWeight(2 * sk);
+    { const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(0, tube - 24 * sk, 0, tube + 24 * sk);   // the cone, lit from above
+      gr.addColorStop(0, 'rgb(168,178,188)'); gr.addColorStop(0.5, 'rgb(108,117,125)'); gr.addColorStop(1, 'rgb(78,88,98)'); c.fillStyle = gr;
+      c.beginPath(); c.moveTo(sx - 16 * sk, tube - 12 * sk); c.lineTo(sx, tube - 24 * sk); c.lineTo(sx, tube + 24 * sk); c.lineTo(sx - 16 * sk, tube + 12 * sk); c.closePath(); c.fill(); c.restore(); }
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk);
     p.quad(sx - 16 * sk, tube - 12 * sk, sx, tube - 24 * sk, sx, tube + 24 * sk, sx - 16 * sk, tube + 12 * sk);
     // displacement graph under the pipe
     p.stroke(...RULEC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([4 * sk, 5 * sk]); p.line(x0, gc, x1, gc); p.drawingContext.setLineDash([]);
@@ -170,9 +196,11 @@ new p5((p) => {
     for (let j = 300; j >= 0; j--) p.vertex(X(j, x1), gc + cabs(U[j]) * gs * sk);
     p.endShape(p.CLOSE);
     dashedCurve(U, x1, gc, gs * sk);
-    p.noFill(); p.stroke(...BLUE); p.strokeWeight(3 * sk); p.beginShape();
-    for (let j = 0; j <= 300; j++) p.vertex(X(j, x1), gc - now(U[j]) * gs * sk);
-    p.endShape();
+    for (const [col, wgt] of [[[255, 255, 255, 200], 6 * sk], [BLUE, 3 * sk]]) {                         // the displacement curve on a pale rim
+      p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.beginShape();
+      for (let j = 0; j <= 300; j++) p.vertex(X(j, x1), gc - now(U[j]) * gs * sk);
+      p.endShape();
+    }
   }
 
   function dashedCurve(U, x1, yc, s) {   // the two extreme shapes ±|U| as dashed lines
@@ -210,6 +238,7 @@ new p5((p) => {
   function graph(P, A) {
     const { ox, oy, gx1, gy1 } = G;
     const GX = (f) => ox + f / 700 * (gx1 - ox), GY = (a) => oy - Math.min(a, 21) / 20 * (oy - gy1);
+    grect(ox, gy1, gx1 - ox, oy - gy1, [[253, 252, 248], [248, 246, 239]]);                              // the plot area, like graph paper
     p.stroke(...GRID); p.strokeWeight(1.5);
     for (let f = 100; f <= 700; f += 100) p.line(GX(f), oy, GX(f), gy1);
     for (const a of [5, 10, 15, 20]) p.line(ox, GY(a), gx1, GY(a));
@@ -224,7 +253,8 @@ new p5((p) => {
     lab('$f\\,(\\text{Hz})$', 596, G.xlab, 'r', INKC);
     const r = (narrow ? 4.5 : 3.8) * sk;
     for (const [f, a] of seen) { p.fill(...BLUE); p.stroke(255); p.strokeWeight(1.5 * sk); p.circle(GX(f), GY(a), 2 * r); }
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(GX(P.f), GY(A), 5 * r);
+    p.noFill(); p.stroke(255, 255, 255, 200); p.strokeWeight(4.4 * sk); p.circle(GX(P.f), GY(A), 5 * r);
+    p.stroke(...INKC); p.strokeWeight(2 * sk); p.circle(GX(P.f), GY(A), 5 * r);
   }
 
   // every canvas text: its ink box pushed to simState.labels (canvas coordinates)
@@ -236,6 +266,11 @@ new p5((p) => {
     y = Math.min(Math.max(y, 0.8 * fh), G.H - 0.3 * fh);
     p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * fh, x1: x0 + w, y1: y + 0.25 * fh });
+  }
+  function hgrect(x, y, w, h, stops, r) {                               // a rounded rectangle shaded from left to right
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x + w, y);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));
+    c.fillStyle = gr; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.restore();
   }
   function grect(x, y, w, h, stops) {
     const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, x, y + h);

@@ -46,25 +46,30 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction: the most electricity",
       "prompt": "Which energy source produced the most electricity in Finland in 2024?",
       "justify": true,
       "choices": [
         {
           "text": "Wind power, because a lot of new wind turbines have been built.",
+          "figure": "fy2-6/opt-wind",
           "feedback": "Wind power was the second largest, and its share is growing fast, but it was not the largest. Compare the bars in the table in the Investigate step."
         },
         {
           "text": "Nuclear power, because it runs steadily almost all year.",
+          "figure": "fy2-6/opt-nuclear",
           "correct": true,
           "feedback": "Nuclear power was the largest source, about $31\\,\\text{TWh}$. Steady running is the reason: although there are few nuclear power plants, they produce almost continuously at rated power. Check the figures in the Investigate step."
         },
         {
           "text": "Hydropower, because Finland has a lot of rivers and lakes.",
+          "figure": "fy2-6/opt-hydro",
           "feedback": "Hydropower produces a significant amount, but Finnish rivers are fairly gentle and low-lying, so its share remains below nuclear and wind power. Compare the bars in the Investigate step."
         },
         {
           "text": "Fossil fuels, because they are cheap and easy to transport.",
+          "figure": "fy2-6/opt-fossil",
           "feedback": "The share of fossil fuels in Finnish electricity production is nowadays only a few per cent. Check the figures in the table in the Investigate step."
         }
       ]
@@ -271,24 +276,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Concept",
       "prompt": "A frosty evening: consumption grows quickly and the wind dies down. Which power plant can raise its power fastest and so balance the grid?",
       "choices": [
         {
           "text": "A hydropower plant, because the flow through the turbine can be increased in an instant.",
+          "figure": "fy2-6/opt-hydro",
           "correct": true,
           "feedback": "Correct. Hydropower is highly controllable: the water led to the turbine can be increased in seconds or minutes, and the reservoir stores energy."
         },
         {
           "text": "A wind turbine, because wind power is renewable and so always available.",
+          "figure": "fy2-6/opt-wind",
           "feedback": "Renewable does not mean controllable. The power of a wind turbine depends on the wind, and it cannot be raised when the wind dies down."
         },
         {
           "text": "Solar panels, because the Sun is always in the sky, even when it cannot be seen.",
+          "figure": "fy2-6/opt-solar",
           "feedback": "The power of solar electricity depends on radiation, and on a frosty evening there is no sunlight at all. It is not controllable."
         },
         {
           "text": "A nuclear power plant, because it has the most power and so can increase it the most.",
+          "figure": "fy2-6/opt-nuclear",
           "feedback": "A nuclear power plant has a lot of power, but it usually runs steadily. Its output can be reduced somewhat, but it is not used to follow quick changes in consumption."
         }
       ]

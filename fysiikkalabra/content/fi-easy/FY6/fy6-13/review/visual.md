@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e8c14b940702e360
+CONTENT-HASH: 32f0dc9713654471
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] sim.js, läpilyönti (1 mm, 4 kV) — kipinän hehku on uudessa tyylissä vaaleampi ja pehmeämpi kuin ennen (oranssi/punainen sakeampi), joten ilmiö erottuu heikommin 390 px:ssä. Voisi pitää kipinän ydinviivat yhtä tummina kuin ennen.
+- [Minor] sim.js, kuvaajan suora — hehkuhalo suoran alla on hento; pienellä pallo-merkin ympärillä halo ja rengas hieman sekoittuvat. Ei haittaa luettavuutta.
+- [Minor] sim.js, 1280 px — ennen/jälkeen-kuvassa canvasin oikeassa yläkulmassa näkyy pieni kaareva reunaviiva (todennäköisesti kuvakaappauksen/kuoren pyöristys); tarkista, ettei piirto vuoda canvasin reunan yli.
 
 ## Checked
-- Delta: inquiry.json feedback symbol E to W (energy, matching the chapter's W = Pt notation); lesson.md "Lataus ja purkautuminen" wording; Järkevyys wording.
-- Opened fy6-13-theory-1280-1.png: the revised paragraph ("Lataus on käytännössä valmis ... lähes yhtä suuri ... ei enää juuri kulje") reads fluently. It agrees with the U_C and I graph beside it, where the curves approach U_0 and 0 asymptotically. Layout intact, units and symbols in LaTeX.
-- Opened fy6-13-example-390-2.png: the Järkevyys stage ("kondensaattoriin siirtyy noin 2 W", 6,75 J : 2 W ≈ 3,4 s) renders cleanly. Colon division, upright units, decimal commas, no clipping at 390 px.
-- Opened fy6-13-open-ennusta-1280-1.png: the Ennusta cards are intact. The changed feedback text is the Pohdinta retrieval feedback and shows only after an answer. Its source is a plain aligned block with W &= Pt and a consistent symbol across the three feedbacks, so I read it from the diff, not from a capture.
-- Figures are untouched by the diff.
+- Ennen/jälkeen-yhdistelmä (kaikki tilat: ilma, lasi 4 mm/400 cm², läpilyönti; 360, 390, 1280 px), fy6-13-koko-360.png, fy6-13-koko-1280.png, review/shots/fy6-13-sim-390.png.
+- Delta: vain sim.js:n piirtokoodi; tekstit, nimiöt ($+Q$, $-Q$, $\overline{E}$, $d$, $U_0$, $W$, akselit) ja paikat ovat ennallaan. Muita sivun kuvia ei avattu, koska diffi ei koske niitä.
+- Todettu: ei leikkautumista, päällekkäisyyksiä tai vaakavieritystä; nimiöiden ja akselien kontrasti säilyy; valkoreunaiset nuolenkärjet ja pehmeät varjot erottuvat vaalealla pohjalla; lämmin gradientti ei heikennä kontrastia.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

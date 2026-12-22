@@ -3,6 +3,14 @@ Momentum p = m v, impulse I = F Δt (the area under the (t, F) graph when the fo
 Δp = m v2 − m v1 = I; in one dimension the signs give the directions. Prints {id: number} as JSON on the last line;
 the lint and the gate compare it with exercises.json."""
 import json
+import math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 
 a = {}
 # Level 1: one formula, values given
@@ -59,4 +67,11 @@ dv_err = 0.130                                       # part d): Δv read 0,130 m
 m_err = I9 / dv_err                                  # m = 76,9 kg ≈ 77 kg
 rel_dv, rel_m = dv_err / dv9 - 1, m_err / m9 - 1     # +4,0 % in Δv gives −3,8 % in m: about the same relative error
 assert round(m_err) == 77 and round(rel_dv * 100) == 4 and round(rel_m * 100) == -4
+# fy4-9-L2-10 (order of magnitude, multiple choice, reasons, no printed key): F = m sqrt(2 g h) / dt, m = 70 kg, h = 0,8...1,2 m, dt = 0,04...0,06 s (R1, R2)
+ref = 70 * math.sqrt(2 * 9.81 * 1.0) / 0.05   # 6,2e3 N
+lo = 70 * math.sqrt(2 * 9.81 * 0.8) / 0.06; hi = 70 * math.sqrt(2 * 9.81 * 1.2) / 0.04   # 4,6e3 ... 8,5e3 N
+assert decade(lo) == decade(ref) == decade(hi) == 4 and not 2.5 <= mant(ref) < 3.5
+# the wrong choices: dt = 5 s (62 N), dt = 0,5 s (620 N), dt = 5 ms (6,2e4 N)
+p9 = 70 * math.sqrt(2 * 9.81 * 1.0)
+assert [decade(x) for x in (p9 / 5, p9 / 0.5, p9 / 0.005)] == [2, 3, 5]
 print(json.dumps(a))

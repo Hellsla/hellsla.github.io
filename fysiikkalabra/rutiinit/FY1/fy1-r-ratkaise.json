@@ -1,0 +1,445 @@
+{
+  "v": 1,
+  "id": "fy1-r-ratkaise",
+  "kurssi": "FY1",
+  "luvut": [
+    "fy1-5",
+    "fy1-7"
+  ],
+  "taito": "kaavan-ratkaiseminen",
+  "siemen": 20261214,
+  "n": 300,
+  "varianttia": [
+    {
+      "id": "tilavuus",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "m": {
+          "yksikko": "g",
+          "sn": 3
+        },
+        "r": {
+          "yksikko": "g/cm^3",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "neste",
+          "alue": {
+            "r": [
+              "0.700",
+              "1.99"
+            ],
+            "m": [
+              "10.0",
+              "500"
+            ]
+          }
+        },
+        {
+          "id": "kappale",
+          "alue": {
+            "r": [
+              "2.70",
+              "9.99"
+            ],
+            "m": [
+              "10.0",
+              "500"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "m / r",
+        "yksikko": "cm^3",
+        "sn": [
+          "m",
+          "r"
+        ],
+        "tarkistus": "tavallinen"
+      },
+      "rajoitteet": [
+        "vastaus >= 1.00"
+      ],
+      "virheet": [
+        {
+          "id": "tilavuus-kerrottu",
+          "kaava": "m * r"
+        },
+        {
+          "id": "tilavuus-kaanteinen",
+          "kaava": "r / m"
+        }
+      ]
+    },
+    {
+      "id": "massa",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "V": {
+          "yksikko": "cm^3",
+          "sn": 3
+        },
+        "r": {
+          "yksikko": "g/cm^3",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "neste",
+          "alue": {
+            "r": [
+              "0.700",
+              "1.99"
+            ],
+            "V": [
+              "10.0",
+              "99.9"
+            ]
+          }
+        },
+        {
+          "id": "kappale",
+          "alue": {
+            "r": [
+              "2.70",
+              "9.99"
+            ],
+            "V": [
+              "10.0",
+              "99.9"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "r * V",
+        "yksikko": "g",
+        "sn": [
+          "V",
+          "r"
+        ],
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "massa-jaettu",
+          "kaava": "r / V"
+        }
+      ]
+    },
+    {
+      "id": "aika",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "s": {
+          "yksikko": "m",
+          "sn": 3
+        },
+        "v": {
+          "yksikko": "m/s",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "kavelija",
+          "alue": {
+            "s": [
+              "100",
+              "500"
+            ],
+            "v": [
+              "1.10",
+              "1.90"
+            ]
+          }
+        },
+        {
+          "id": "juoksija",
+          "alue": {
+            "s": [
+              "100",
+              "900"
+            ],
+            "v": [
+              "2.50",
+              "6.00"
+            ]
+          }
+        },
+        {
+          "id": "pyorailija",
+          "alue": {
+            "s": [
+              "200",
+              "900"
+            ],
+            "v": [
+              "4.00",
+              "9.99"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "s / v",
+        "yksikko": "s",
+        "sn": [
+          "s",
+          "v"
+        ],
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "aika-kerrottu",
+          "kaava": "s * v"
+        },
+        {
+          "id": "aika-kaanteinen",
+          "kaava": "v / s"
+        }
+      ]
+    },
+    {
+      "id": "matka",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "v": {
+          "yksikko": "m/s",
+          "sn": 3
+        },
+        "t": {
+          "yksikko": "s",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "kavelija",
+          "alue": {
+            "v": [
+              "1.10",
+              "1.90"
+            ],
+            "t": [
+              "20.0",
+              "99.9"
+            ]
+          }
+        },
+        {
+          "id": "juoksija",
+          "alue": {
+            "v": [
+              "2.50",
+              "6.00"
+            ],
+            "t": [
+              "10.0",
+              "99.9"
+            ]
+          }
+        },
+        {
+          "id": "pyorailija",
+          "alue": {
+            "v": [
+              "4.00",
+              "9.99"
+            ],
+            "t": [
+              "10.0",
+              "99.9"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "v * t",
+        "yksikko": "m",
+        "sn": [
+          "v",
+          "t"
+        ],
+        "tarkistus": "tavallinen"
+      },
+      "virheet": [
+        {
+          "id": "matka-jaettu",
+          "kaava": "v / t"
+        }
+      ]
+    }
+  ],
+  "testit": [
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "m": "100",
+        "r": "4.00"
+      },
+      "vastaus": "25.0"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "m": "12.0",
+        "r": "9.99"
+      },
+      "vastaus": "1.20"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "m": "500",
+        "r": "0.700"
+      },
+      "vastaus": "714"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "m": "250",
+        "r": "1.30"
+      },
+      "vastaus": "192"
+    },
+    {
+      "variantti": "tilavuus",
+      "syote": {
+        "m": "81.0",
+        "r": "4.50"
+      },
+      "vastaus": "18.0"
+    },
+    {
+      "variantti": "massa",
+      "syote": {
+        "V": "50.0",
+        "r": "4.00"
+      },
+      "vastaus": "200"
+    },
+    {
+      "variantti": "massa",
+      "syote": {
+        "V": "10.0",
+        "r": "0.700"
+      },
+      "vastaus": "7.00"
+    },
+    {
+      "variantti": "massa",
+      "syote": {
+        "V": "99.9",
+        "r": "9.99"
+      },
+      "vastaus": "998"
+    },
+    {
+      "variantti": "massa",
+      "syote": {
+        "V": "25.5",
+        "r": "1.20"
+      },
+      "vastaus": "30.6"
+    },
+    {
+      "variantti": "massa",
+      "syote": {
+        "V": "36.4",
+        "r": "7.80"
+      },
+      "vastaus": "284"
+    },
+    {
+      "variantti": "aika",
+      "syote": {
+        "s": "100",
+        "v": "1.25"
+      },
+      "vastaus": "80.0"
+    },
+    {
+      "variantti": "aika",
+      "syote": {
+        "s": "900",
+        "v": "4.00"
+      },
+      "vastaus": "225"
+    },
+    {
+      "variantti": "aika",
+      "syote": {
+        "s": "200",
+        "v": "9.99"
+      },
+      "vastaus": "20.0"
+    },
+    {
+      "variantti": "aika",
+      "syote": {
+        "s": "375",
+        "v": "1.50"
+      },
+      "vastaus": "250"
+    },
+    {
+      "variantti": "aika",
+      "syote": {
+        "s": "430",
+        "v": "3.30"
+      },
+      "vastaus": "130"
+    },
+    {
+      "variantti": "matka",
+      "syote": {
+        "v": "1.50",
+        "t": "40.0"
+      },
+      "vastaus": "60.0"
+    },
+    {
+      "variantti": "matka",
+      "syote": {
+        "v": "9.99",
+        "t": "99.9"
+      },
+      "vastaus": "998"
+    },
+    {
+      "variantti": "matka",
+      "syote": {
+        "v": "2.50",
+        "t": "10.0"
+      },
+      "vastaus": "25.0"
+    },
+    {
+      "variantti": "matka",
+      "syote": {
+        "v": "5.20",
+        "t": "33.3"
+      },
+      "vastaus": "173"
+    },
+    {
+      "variantti": "matka",
+      "syote": {
+        "v": "1.10",
+        "t": "99.9"
+      },
+      "vastaus": "110"
+    }
+  ]
+}

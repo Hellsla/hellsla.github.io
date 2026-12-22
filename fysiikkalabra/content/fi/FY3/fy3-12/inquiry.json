@@ -309,21 +309,30 @@
       "id": "check-c2",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "2. Lämmön siirtymistapa",
       "prompt": "Huoneen ilma on viileää, mutta takkatulen edessä istuvan kasvot tuntuvat heti lämpimiltä. Miten lämpö siirtyy tulesta kasvoihin?",
       "choices": [
         {
           "text": "Johtumalla ilman kautta, koska lämpö etenee ilman hiukkasten törmäyksissä tulesta kasvoille.",
+          "figure": "fy3-12/opt-cond",
           "feedback": "Ilma johtaa lämpöä hyvin huonosti, ja siksi sitä käytetään eristeenä, esimerkiksi ikkunalasien välissä ja villapaidan kuiduissa. Tulen lämpö ei kulje kasvoille ilman hiukkasten törmäyksissä vaan lämpösäteilynä."
         },
         {
           "text": "Konvektiolla, koska tulen lämmittämä ilma virtaa kasvoille.",
+          "figure": "fy3-12/opt-conv",
           "feedback": "Tulen lämmittämä ilma nousee ylös, savuhormiin, eikä virtaa sivulle kasvoille. Konvektio lämmittäisi huoneen ilmaa hitaasti, mutta kasvot lämpenevät heti, ja jos ne suojataan levyllä, lämmön tunne loppuu heti. Silloin kyseessä on lämpösäteily."
         },
         {
           "text": "Lämpösäteilynä, koska tuli lähettää säteilyä, jonka kasvojen iho imee ja joka lämmittää ihoa suoraan.",
+          "figure": "fy3-12/opt-rad",
           "correct": true,
           "feedback": "Oikein. Lämpösäteily kulkee ilman läpi valon nopeudella eikä tarvitse väliainetta, eikä se lämmitä ilmaa juuri lainkaan. Kasvot lämpenevät, kun ne imevät säteilyä, kuten Auringon säteilyä imevä maanpinta. Levy tulen ja kasvojen välissä pysäyttäisi säteilyn heti."
+        },
+        {
+          "text": "Lämpösäteilynä, koska tuli lähettää säteilyä, joka lämmittää ensin huoneilman, ja ilma lämmittää kasvot.",
+          "figure": "fy3-12/opt-radair",
+          "feedback": "Lämpösäteily kulkee ilman läpi lähes kokonaan imeytymättä ilmaan, joten se ei lämmitä ilmaa juuri lainkaan. Kasvot lämpenevät, kun ne imevät säteilyn itse. Siksi levy tulen ja kasvojen välissä lopettaa lämmön tunteen heti."
         }
       ]
     },

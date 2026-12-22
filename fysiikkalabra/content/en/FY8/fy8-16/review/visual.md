@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 43c4f222b894a3db
+CONTENT-HASH: 981e0559e723dc36
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-5 (binding energy graph) — the orange "fusion in stars" arrow at E_B/A = 6 MeV runs over the first points (A below about 10) — move the arrow slightly lower or start it right of A = 12.
-- [Minor] stage Theory, Stop and think — ".3\,\text{eV}$" and "70\,\text{nm}$" are set as display-size serif maths in running text and look a little larger than the sentence — fine as is, but \textstyle sizing would sit more evenly.
+- [Minor] experiment koe-1 panel — the "Initial state" row reads "galaxy: galaxy 1" and the sim's "Assumptions of the model and explanation" link sits above "Assumptions of the model", which looks like a duplicate. This is not part of the delta, so it can wait.
 
 ## Checked
-- Delta. Opened fig-1-390, fig-3-390, fig-5-390, fig-11-390, intro-1280 (hero), theory-1280-1 (laajeneminen figure and the changed Doppler paragraph and Mpc box) and theory-1280-3 (3000 K photon box, alkuaineet figure); open-exercises-L2/L3-1280-1 for layout survival.
-- Changed text: units, \cdot, .2\cdot 10^{-3}\,\text{eV}$ all LaTeX; new Mpc and Doppler sentences read fluently; the figure aria-label now matches the drawing (marked iron-56, peak in the iron-nickel region).
-- Hero and expansion pictures are legible at 390 px; nothing clipped.
-- Hash re-run at end: unchanged.
+- Delta round 3: names.galaksi "galaksi" → "galaxy". I opened fy8-16-exp-koe-1-390-1 and -390-2 (Initial state, Varied, the readings table header and the galaxy selector label) and fy8-16-lab-1280 (the same panel on a laptop).
+- "galaxy" now shows in the Initial state line, the Varied line and the table header ("galaxy d (Mpc) Δλ (nm) z v (km/s)") in English. No Finnish word is left and nothing is clipped or overflowing.
+- The layout of the rest of the panel and the simulation survived the change.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

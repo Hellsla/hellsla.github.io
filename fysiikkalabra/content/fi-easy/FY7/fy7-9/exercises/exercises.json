@@ -99,6 +99,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Luonnonvakiot*."
       ]
+    },
+    {
+      "id": "fy7-9-L1-10",
+      "level": 1,
+      "text": "Ihmisen ihon lämpötila on noin $310\\,\\text{K}$, ja iho säteilee infrapunaa likimain kuin musta kappale. Wienin siirtymälain vakio on MAFY-taulukon mukaan $b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$. Arvioi ensin päässä, minkä suuruusluokan aallonpituudella ihon säteilyn spektrin huippu on.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-5}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-8}\\,\\text{m}$",
+          "feedback": "Tässä mikrometrit on luettu nanometreiksi: $9{,}3\\,\\mu\\text{m}$ ei ole $9{,}3\\,\\text{nm}$. Nanometrin kokoinen aallonpituus $9{,}3 \\cdot 10^{-9}\\,\\text{m}$ olisi röntgensäteilyä, ei ihon lämpösäteilyä."
+        },
+        {
+          "text": "$10^{-5}\\,\\text{m}$",
+          "feedback": "Oikein: $\\lambda_\\text{max} = b : T$, eli $\\lambda_\\text{max} = b : T = 9{,}3 \\cdot 10^{-6}\\,\\text{m}$. Se on lähes $10^{-5}\\,\\text{m}$, infrapunaa.",
+          "correct": true
+        },
+        {
+          "text": "$10^{-4}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, kun lämpötilaksi sijoitetaan celsiusasteet $37$: $b : 37 = 7{,}8 \\cdot 10^{-5}\\,\\text{m}$. Wienin laissa $T$ on kelvineinä, ja $310\\,\\text{K}$ on kahdeksan kertaa $37$."
+        },
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "Tämä syntyy, kun vakio kerrotaan lämpötilalla: $b \\cdot 310 = 0{,}90\\,\\text{m}$. Kuuma kappale säteilee lyhyemmillä aallonpituuksilla, joten kaava on $\\lambda_\\text{max} = b : T$."
+        }
+      ]
     }
   ],
   "level2": [

@@ -4,6 +4,13 @@ JSON on the last line; the lint and the gate compare it with exercises.json.
 L2-02 uses a real power curve: Vestas V82-1.65 MW, rotor 82 m, 758 kW at 8 m/s (NREL Turbine Archive, read 2026-10-30)."""
 import json, math
 
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
+
 g, rw, ra = 9.81, 1000.0, 1.25
 a = {}
 # Level 1: one formula, values given
@@ -41,4 +48,9 @@ a["fy4-15-L3-05"] = round(0.800 * sum(surplus) * 3.6e9 / (g * 85.0) / rw, -4)   
 a["fy4-15-L1-09"] = 0.5 * 0.45 * 1.29 * math.pi * 41 ** 2 * 9.0 ** 3 / 1e3   # MAFY: air 1,29 kg/m³ at 0 °C; P = ½ηρAv³ = 1117 kW
 a["fy4-15-L2-09"] = 511 * 120 / 1e3                          # read P(7 m/s) = 511 kW; E = Pt = 61 320 kWh = 61,3 MWh
 a["fy4-15-L2-10"] = 1637 / 1017                              # read P(9) = 1017 kW, P(12) = 1637 kW: ratio 1,610
+# fy4-15-L2-11 (order of magnitude, multiple choice, reasons, no printed key): P = rho A v^3 / 2, rho = 1,29 kg/m3 (MAFY), A = 1 m2, v = 45...55 km/h (R1, R2)
+ref = 0.5 * 1.29 * (50 / 3.6) ** 3; lo = 0.5 * 1.29 * (45 / 3.6) ** 3; hi = 0.5 * 1.29 * (55 / 3.6) ** 3   # 1,7e3 W; 1,3e3 ... 2,3e3 W
+assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
+# the wrong choices: v to the first power (9 W), v squared (125), km/h not converted (8,1e4 W)
+assert [decade(x) for x in (0.5 * 1.29 * 50 / 3.6, 0.5 * 1.29 * (50 / 3.6) ** 2, 0.5 * 1.29 * 50 ** 3)] == [1, 2, 5]
 print(json.dumps(a))

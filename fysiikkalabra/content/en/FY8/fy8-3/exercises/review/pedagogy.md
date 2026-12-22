@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d13c797269e79827
-SCOPE: delta wording from 39f7d7b31a4f79c6 base 29052af
+CONTENT-HASH: f10c648b51137f16
+SCOPE: delta added-exercise from d13c797269e79827 base 267855b7335a
 
 ## Blocking
 
 ## Polish
+- fy8-3-L2-10 — the fact that the Bohr ground-state kinetic energy is 13.6 eV is given, good; say in the solution that it equals the ionisation energy so the student sees where the number comes from.
 
 ## Checked
-- Delta only: `"exact": true` added to answers that are whole counts (orders, dots, electrons, orbitals, levels, transitions); no text, number, unit, tolerance or solution changed.
-- Each flagged answer is a count or an index that cannot sensibly be rounded, so the exact check fits the task and does not make it harder to read.
-- No effect on the learning path, levels, figures, Finnish wording or phone layout; the earlier PASS stands.
-- Language checked: en. Hash d13c797269e79827 at start and end.
+- Level 2 fits: eV to J conversion, rearranging, square root, order of magnitude; not a repeat of the other L2 tasks.
+- Reasoning options catch real errors (no square root, eV not converted, speed of light assumption); feedback numbers match the 3-rule.
+- Non-relativistic check (0,7 % of c) included in the reasonableness.
+- Solution complete and followable.

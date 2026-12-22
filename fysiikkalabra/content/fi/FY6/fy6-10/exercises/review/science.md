@@ -1,18 +1,28 @@
 VERDICT: PASS
-CONTENT-HASH: 7165b6789e1e247e
-SCOPE: delta numbers from d545a6f33a79d74d base 3076572
-Delta review of the Kaava steps, which now start from the basic equations (queue 8g). Categories and base come from `reviews.py` scope for science.
+CONTENT-HASH: 06f9a2c2f9c5f7dc
+SCOPE: delta added-exercise from 7165b6789e1e247e base 7c23a78e2fbb
 
 ## Blocking
 
 ## Polish
-- solutions.md:115 — the zero-force point: $F_1 = k\,Q_1 q : x^2$ is a magnitude, but the principle says $q$ may have either sign. Writing $\lvert q \rvert$, as the L3 outside-point solution does with $\lvert q_1 \rvert$, keeps both forces non-negative. The result does not change.
+- solutions.md:282 — the head-estimate row "$2{,}6\cdot10^{-38} : 2{,}5\cdot10^{-21}$" can be read either way (a : b · c). The value $9{,}4\cdot10^{-8}$ is right. Brackets or a \frac would remove the ambiguity. This is optional.
 
 ## Checked
-- The hash was 7165b6789e1e247e at the start and at the end. I judged only the diff: 14 Kaava lines in solutions.md.
-- Each new chain starts from the basic law: charge conservation $Q_1 + Q_2 = Q + Q$, Coulomb's law for each force, $F_\text{e} = G$ with $G = mg$, $F_1 = F_2$, $T\cos\theta = mg$ and $T\sin\theta = F$. Each is then solved in symbols to the form that is substituted. Every algebraic step is right.
-- Hanging balls: the tension components and the electric force give $\tan\theta = F : mg$ without double counting, and $r = 2L\sin\theta$ is right.
-- The ratio steps ($F_2 : F_1 = r_1^2 : r_2^2$; $q_\text{A} : r_\text{A}^2 = q_\text{B} : r_\text{B}^2$; $F_\text{B} : F_\text{A} = q_\text{B} : 20\,\text{nC}$) follow from the law, with $k$ and the common charge cancelling.
-- The notation matches the brief: $F = k\,\lvert q_1 q_2 \rvert : r^2$, $k$, $\overline{F}$ for vectors, magnitudes plain. $G$ means weight in one task and the gravitational constant in a separate task, and each is clear in its own context.
-- I recomputed the unchanged substitutions in one script, and all agree with the solutions: 4,0 nC; 6,36 cm; 0,576 mN; 0,202 mN; 36,9 nC; 0,719 mN; 2,27·10³⁹; 8,0 cm; 24,7 nC; 69,8 nC; 33,85 cm; 40,9 nC; 30,0 nC; 80 nC.
-- No answer, unit, tolerance or task text changed.
+- Delta only: fy6-10-L2-11 (task, choices, reasons, solution, answers.py lines).
+- Previous A fixed: the $10^{-11}$ feedback now names an exponent slip ($-9$ instead of $-11$), with no pm/nm label.
+  - $r$ 100 times too large gives $F$ $10^{4}$ times too small: $8{,}21\cdot10^{-12}\,\text{N}$, decade −11.
+  - The ratio $10^{4}$ is checked.
+- The previous polish is done: the task gives $r$ in one form only.
+- Law: Coulomb $F = k\,\lvert q_1q_2\rvert : r^2$, the brief's form. MAFY $k = 8{,}988\cdot10^{9}$, $e = 1{,}602\cdot10^{-19}\,\text{C}$. The point-charge picture is a fair simplification (C).
+- Recomputed: $F = 8{,}21\cdot10^{-8}\,\text{N}$, which is $10^{-7}$. R1: the mantissa 8,2. R2: $r = 0{,}50\ldots0{,}60\cdot10^{-10}\,\text{m}$ gives $9{,}23$ and $6{,}41\cdot10^{-8}\,\text{N}$, both $10^{-7}$. answers.py's asserts pass.
+- Other wrong choices:
+  - $5{,}3\cdot10^{-10}\,\text{m}$ gives $8{,}2\cdot10^{-10}$ (−9), and the factor $10^{2}$ is right.
+  - The value read as cm, $5{,}3\cdot10^{-13}\,\text{m}$, gives $8{,}2\cdot10^{-4}$ (−3).
+- Reasons:
+  - Without the square: $4{,}35\cdot10^{-18}\,\text{N}$.
+  - With 1 C each: $3{,}2\cdot10^{30}\,\text{N}$.
+  - Gravity is negligible.
+  - Exactly one reason is correct.
+- The gravity numbers are removed from the feedback and the solution, and what remains is right.
+- Järkevyys: $a = F : m_\text{e} = 9{,}0\cdot10^{22}\,\text{m/s}^2$, which is right.
+- Hash read at the start and at the end: the same.

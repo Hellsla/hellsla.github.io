@@ -1,6 +1,11 @@
 """Every answer in exercises.json for fy3-4, computed from the task data (python -I answers.py).
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
-import json
+import json, math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 
 g = 9.81          # m/s²
 rho_w = 1000      # kg/m³, water
@@ -54,4 +59,7 @@ a["fy3-4-L3-05"] = F_part(15.0, 20.0)                  # (147,15 + 196,2)/2 kPa 
 assert abs(sum(F_part(5.0 * i, 5.0 * i + 5.0) for i in range(4)) - (196.2 / 2) * 20.0) < 1e-9   # sum 1962 kN = whole-wall check
 a["fy3-4-L1-10"] = 101 + 1.02e3 * g * 25 / 1000        # sea water: MAFY (Tiheyksiä: Nesteiden tiheyksiä) rho = 1,02 · 10³ kg/m³; p = p0 + rho g h = 101 kPa + 250,2 kPa = 351,2 kPa
 a["fy3-4-L2-08"] = k_B * 1000 / g                         # figure fy3-4/two-liquids: k_B = 15 kPa/m = rho g, rho = 15 000 Pa/m / 9,81 m/s² = 1529 kg/m³
+# fy3-4-L2-09 (order-of-magnitude task, no printed key): F = pA, p = 101 325 Pa (MAFY), A = 100 cm² = 0,010 m²; extremes (R1, R2)
+ref = 101325 * 100e-4; lo = 95e3 * 70e-4; hi = 105e3 * 130e-4   # 1013 N; 665...1365 N
+assert decade(lo) == decade(ref) == decade(hi) == 3 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

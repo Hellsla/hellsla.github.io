@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 078af3bd35e90d33
+CONTENT-HASH: 0beca83eba46d7b9
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] lesson.md, Ensimmäiset ytimet — two parentheses in a row: "kevyimmistä ytimistä (vedystä litiumiin) (luku *Massavaje…*)" — move the chapter reference to the end of the sentence or write "kevyimmistä ytimistä, vedystä litiumiin (luku …)".
+- [Minor] theory-1280-2 — the "Ensimmäiset ytimet" heading sits beside the timeline figure with a large empty gap before its paragraph — only a spacing detail, no loss of content.
 
 ## Checked
-- Delta: only inquiry.json changed, one pending text in prediction 2 ("Teoriatiivistelmän kohdan" -> "Teorian kohdan"). Opened stage-ennusta-390-1 and -2: the prediction cards, closed "Lisää ennusteita" box and answer buttons render cleanly, no clipping or overflow. The pending line appears only after an answer, so the layout cannot be affected by one shorter word.
-- The new wording matches the stage name "Teoria" and the heading "Maailmankaikkeus laajenee" exists in the theory. Natural Finnish, case ending correct, no figures, numbers or units touched. Hash re-run at the end unchanged.
+- Delta: opened fy8-16-theory-1280-2 (the changed paragraph and the timeline beside it) and fy8-16-fig-9-390 (binding-energy graph the clause refers to).
+- Changed text reads fluently; "kevyimmät ytimet (vedystä litiumiin)" matches the graph (H–Li points low, 4He peak visible at small A). The exit-ticket change is the same wording and has no formulas or figure. Layout around it survived.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

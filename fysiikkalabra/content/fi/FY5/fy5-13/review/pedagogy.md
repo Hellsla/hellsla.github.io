@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: d7265e8dd01289a8
+CONTENT-HASH: 2bf2f4310644d079
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json ennuste-2 (prompt) — the student has only the string in mind and the prompt does not say what an open or a closed end does to the air, so the prediction is mostly a guess between "like a string" and "odd multiples" — add one clause ("suljetussa päässä ilma ei pääse liikkumaan, avoimessa päässä pääsee") so the choice can be argued before koe-2.
-- inquiry.json ennuste-2, feedback of the 150 Hz option — "Ominaistaajuudet ovat perustaajuuden kokonaislukukertoja … joten ominaistaajuudet ovat perustaajuuden parittomia kertoja" contradicts itself for a closed pipe — "Ominaistaajuudet ovat perustaajuuden parittomia kertoja, koska putkeen on mahduttava pariton määrä aallonpituuden neljänneksiä."
-- lesson.md (Miksi line and hero aria-label) — "näppätty", "näpätty" are non-standard for a plucked string — "näppäilty kitaran kieli" / "Yksi kielistä on näppäilty".
-- lesson.md example, Järkevyys — "kielen on lyhennyttävä samassa suhteessa" — "kielen on lyhennettävä samassa suhteessa".
-- sim at 390 px (fy5-13-sim-390.png) — the string drawing is small, its left end (vibrator) is cut at the canvas edge, and at 50 Hz the readout "Solmuja 1, kupuja 1" for a non-resonant string looks odd to a beginner — tighten the string view at phone width; consider showing "–" when A is under the resonance threshold.
+- inquiry.json ennuste-2, 150 Hz -vaihtoehdon palaute — "Ominaistaajuudet ovat perustaajuuden kokonaislukukertoja, ... joten ... parittomia kertoja" on sekava, koska kokonaislukukerrat ja parittomat kerrat sotketaan — kirjoita: "Suljetun putken ominaistaajuudet ovat perustaajuuden parittomia kertoja, koska putkeen mahtuu pariton määrä neljänneksiä; puolitoistakertainen ei ole niiden joukossa."
+- lesson.md:115 ja hero-kuvan aria-label — "näppätty"/"näpätty" ei ole vakiintunut sana, ja tekstissä on myös "näppäilty" — käytä yhtenäisesti "näppäilty kitaran kieli".
+- inquiry.json `virhe`, senttimetrivaihtoehto on heikko harhauttaja, koska yksikkömuunnos ei ole tässä uskottava virhe — korvaa se todennäköisemmällä virheellä, esim. "pituus pitää jakaa kahdella, koska putken toinen pää on kiinni".
+- Simulaatio 1280 px (fy5-13-lab-1280.png) — kielikuvan oikea puoli on tyhjää, ja kieli jää pieneksi, joten solmujen ja kupujen S/K-merkit on vaikea lukea matalalla taajuudella — suurenna kuvaa tai keskitä kieli.
+- Koe 1 -ohje antaa taajuusalueen 50–320 Hz ja vihjaa jo huippujen etsimiseen; ennusteen 150 Hz -kohta tulee silti testattua, joten ei estä, mutta "yksi taajuus kahden huipun välistä" voisi olla opiskelijan oma valinta.
 
 ## Checked
-- Path: hook, optional retrieval, two predictions, sim, koe-1 and koe-2 (min 3 and 3), conclusion, theory after evidence; slot goals (standing waves, string and air column, instruments) covered and no more; workload one lesson as the core path (koe-3, Etsi virhe, check 3 optional).
-- Predictions can be refuted: resonance peaks (16,7 mm against 1,0 mm) emerge from the boundary-condition model, not typed in; each wrong option's feedback cites the model value and repairs the misconception; the hook and prompts do not disclose the answer.
-- Variable control: only f varied, tila, L and v locked; the experiments' own tasks require the between-peak points (150, 200, 400 Hz), which is what makes the wrong options refutable.
-- Theory figures (solmut, kieli, putket) legible at 390 px, come after the experiments so they do not give the answers away; descriptions carry the same data.
-- Worked example has seven stages, one step each; includes a reasonableness check; the transfer task (didgeridoo) has three progressive hints and real mistake values (113, 227, 56,7).
-- Common-misconception section and the closed-pipe distractors target λ = L and 2f1 for closed pipes.
-- Tarkista: concept check with misconception distractors, numeric check, explain with observable criteria matching the prompt; exit ticket tests node/antinode count and open versus closed pipe.
-- Finnish and glossary terms (solmu, kupu, ominaistaajuus, perustaajuus, yläsävel, resonanssi) correct, apart from the slips above; model values called model values.
-- Phone: 360/390 px layouts pass; sim controls and readout understandable; lab 1280 px puts sim beside the experiments.
+- Polku: hook (hyppynaru) -> kertaus -> kaksi ennustetta -> sim -> kokeet -> johtopäätös -> teoria -> esimerkki -> tehtävät -> tarkistukset -> lähtölippu; avauskysymys (miksi sävel nousee) vastataan teoriassa ja tarkistus-3:ssa.
+- Ennusteet ovat perusteltavissa ($v=f\lambda$) ja koe 1 ja koe 2 voivat kumota ne (150 Hz ja 200/400 Hz antavat noin 1 mm); ominaistaajuuksia ei syötetä malliin.
+- Muuttujien kontrolli: koe 1 lukitsee L:n ja v:n, koe 2 tilan ja L:n; vain f vaihtuu; koe 3 valinnainen vertailu.
+- Palautteet korjaavat virhekäsityksen (λ = L, suljetun putken 2f1) eivätkä vain toista vastausta; ennustepalaute avautuu vasta kokeen jälkeen.
+- Kuvat (superpositio, solmut, kieli, putket) ovat selkeitä, värit eivät ole ainoa tieto, ja kuvaukset eivät paljasta vastausta; tarkistus-1:n vaihtoehtokuvat ovat tarpeen vastaamiseen.
+- Esimerkki on porrastettu (7 vaihetta), ei toista tehtäviä; ratkaisut seurattavissa; siirto (didgeridoo) kolmella vihjeellä ja todellisilla virheillä.
+- Tarkista: käsite- ja laskutehtävä sekä selitys, jonka kriteerit ovat havaittavia; lähtölippu testaa ydinideaa (solmut/kuvut, avoin vs. suljettu).
+- Suomi: termit vastaavat sanastoa; kielioppivirheitä ei löytynyt.
+- Puhelin 390 px: sim, kuvaaja ja lukemat selkeät, ei leikkautumista; työmäärä sopii yhteen oppituntiin.
+- Tehtäväsarjaa ei arvioitu (arvioitu erikseen).

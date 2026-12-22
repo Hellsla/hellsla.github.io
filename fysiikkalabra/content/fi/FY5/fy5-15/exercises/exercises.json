@@ -316,6 +316,57 @@
       "answer": 5.0,
       "unit": "mW",
       "tolerance": 0.04
+    },
+    {
+      "id": "fy5-15-L2-10",
+      "level": 2,
+      "text": "Pistemäinen kaiutin säteilee ääntä tasaisesti joka suuntaan, eikä ääni heijastu tai vaimene. Kaiuttimen ääniteho on $1{,}0\\,\\text{mW}$, ja kuuntelija on noin $10\\,\\text{m}$:n päässä siitä. Arvioi ensin päässä, minkä suuruusluokan intensiteetti on kuuntelijan kohdalla.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-6}\\,\\text{W/m}^2$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-10}\\,\\text{W/m}^2$",
+          "feedback": "Tämä syntyy, kun etäisyys sijoitetaan kaavaan senttimetreinä ($r = 1000$) mutta tulos ilmoitetaan yksikössä $\\text{W/m}^2$: $I \\approx 8\\cdot10^{-11}\\,\\text{W/m}^2$. Intensiteetin ala on neliömetreinä, joten etäisyys sijoitetaan metreinä."
+        },
+        {
+          "text": "$10^{-6}\\,\\text{W/m}^2$",
+          "feedback": "Oikein: pallopinnan ala on $4\\pi r^2 \\approx 10^{3}\\,\\text{m}^2$, kun $r = 10\\,\\text{m}$. Intensiteetti on teho pinta-alaa kohti, joten se on noin $10^{-6}\\,\\text{W/m}^2$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{-5}\\,\\text{W/m}^2$",
+          "feedback": "Tämä syntyy, kun pallon alaksi otetaan $r^2 = 100\\,\\text{m}^2$ ilman kerrointa $4\\pi$. Silloin $I = 10^{-5}\\,\\text{W/m}^2$. Pallon ala on $4\\pi \\approx 12{,}6$ kertaa suurempi, noin $1260\\,\\text{m}^2$."
+        },
+        {
+          "text": "$10^{-3}\\,\\text{W/m}^2$",
+          "feedback": "Tämä olisi teho, ei intensiteetti: $I = P/A$ vastaisi tulosta vain, jos kaikki teho kulkisi $1\\,\\text{m}^2$:n läpi. Teho leviää noin $1260\\,\\text{m}^2$:n pallopinnalle, joten intensiteetti on tuhannesosa tehosta."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Koko teho kulkee kuuntelijan kohdalta, joten intensiteetti on sama kuin ääniteho.",
+          "feedback": "Teho ei kulje yhden pisteen kautta vaan leviää kaikkiin suuntiin, joten se jakautuu suurelle pallopinnalle. Intensiteetti on teho pinta-alaa kohti, $I = P/A$, ei teho sellaisenaan."
+        },
+        {
+          "text": "Teho leviää pallopinnalle, joten $I = P/(4\\pi r^2)$, ja etäisyys sijoitetaan metreinä.",
+          "feedback": "Oikein: kaava $I = P/(4\\pi r^2)$ ja etäisyys metreinä antavat suuruusluokan $10^{-6}\\,\\text{W/m}^2$.",
+          "correct": true
+        },
+        {
+          "text": "Pallon pinta-ala on $r^2$, joten intensiteetti on $P/r^2$.",
+          "feedback": "Pallon pinta-ala on $4\\pi r^2$, ei $r^2$. Kerroin $4\\pi \\approx 12{,}6$ muuttaa tuloksen yli kymmenesosaan, joten suuruusluokka vaihtuu."
+        },
+        {
+          "text": "Etäisyys kannattaa sijoittaa senttimetreinä, koska se on tarkempi yksikkö.",
+          "feedback": "Yksikkö ei ole tarkempi tai epätarkempi vaan sen pitää sopia yksikköön $\\text{W/m}^2$. Senttimetreinä sijoitettu etäisyys tekisi alasta $10^{4}$ kertaa liian suuren."
+        }
+      ]
     }
   ],
   "level3": [

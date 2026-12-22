@@ -400,12 +400,74 @@ def pick_nopeus():
                  "kyljestä lähtee sininen nopeuden nuoli v vaakasuoraan oikealle, yhtä pitkänä kuin tukivoima.", v_force=True,
                  wrong="the velocity v drawn as a force")
 
-FIGURES = {"hero": hero, "muutos": muutos, "kaarre": kaarre, "kuvaaja": kuvaaja, "kuvaaja-a": kuvaaja_a, "kuvaaja-b": kuvaaja_b, "nyppyla": nyppyla, "esimerkki": esimerkki,
+# --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
+from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
+from fbd import FORCE, VELOCITY, NET
+
+
+# Tarkistus 1: top view of a carousel turning counterclockwise (the grey arrow on the rim), a child on it; the options differ only in the
+# direction of the one arrow of the sum of the forces (the last has no arrow, the sum written as zero).
+def _pos(cx, cy, R, deg):
+    a = math.radians(deg)
+    return cx + R * math.cos(a), cy - R * math.sin(a)
+
+
+def _vdir(deg):
+    a = math.radians(deg)
+    return -math.sin(a), -math.cos(a)
+
+
+def _arc(cx, cy, R, d0, d1, steps=14):
+    return "M" + " L".join(f"{n(x)},{n(y)}" for x, y in (_pos(cx, cy, R, d0 + (d1 - d0) * k / steps) for k in range(steps + 1)))
+
+
+def _opt_sumf(fid, label, kind):
+    f = Fig(fid, 330, label, width=400, size=26)
+    cx, cy, R = 200, 165, 105
+    f.circle(cx, cy, R, SAND_LIGHT, GRAIN, 2.5)
+    f.circle(cx, cy, 5, MUTED)
+    f.path(_arc(cx, cy, R + 24, 105, 160), stroke=MUTED, w=3)
+    ex, ey = _pos(cx, cy, R + 24, 160); ux, uy = _vdir(160)
+    f.path(f"M{n(ex + 14 * ux)},{n(ey + 14 * uy)} L{n(ex - 7 * uy - 2 * ux)},{n(ey + 7 * ux - 2 * uy)} L{n(ex + 7 * uy - 2 * ux)},{n(ey - 7 * ux - 2 * uy)} Z", MUTED)
+    px, py = _pos(cx, cy, 0.72 * R, 25)
+    if kind == "none":
+        f.tex(px, py + 36, r"\Sigma\overline{F} = \overline{0}", "middle", NET)
+    else:
+        dx, dy = {"in": (cx - px, cy - py), "tan": _vdir(25), "out": (px - cx, py - cy)}[kind]
+        L = math.hypot(dx, dy); dx, dy = dx / L, dy / L
+        f.arrow(px, py, px + 72 * dx, py + 72 * dy, NET, 4.5, 16)
+        f.tex(px + 72 * dx + 22 * dx + (16 if dx >= 0 else -16), py + 72 * dy + 22 * dy, r"\Sigma\overline{F}", "middle", NET)
+    f.circle(px, py, 10, INK)
+    return f.svg()
+
+
+def opt_sumf_in():
+    return _opt_sumf("fy54-opt-in", "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Lapsesta lähtee kokonaisvoiman nuoli kohti karusellin keskipistettä.", "in")
+
+
+def opt_sumf_tan():
+    return _opt_sumf("fy54-opt-tan", "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Lapsesta lähtee kokonaisvoiman nuoli lapsen nopeuden suuntaan, radan tangentin suuntaan.", "tan")
+
+
+def opt_sumf_out():
+    return _opt_sumf("fy54-opt-out", "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Lapsesta lähtee kokonaisvoiman nuoli poispäin karusellin keskipisteestä.", "out")
+
+
+def opt_sumf_zero():
+    return _opt_sumf("fy54-opt-zero", "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Kokonaisvoiman nuolta ei ole piirretty, ja kokonaisvoima on merkitty nollaksi.", "none")
+
+
+FIGURES = {"opt-in": opt_sumf_in, "opt-tan": opt_sumf_tan, "opt-out": opt_sumf_out, "opt-zero": opt_sumf_zero,
+           "hero": hero, "muutos": muutos, "kaarre": kaarre, "kuvaaja": kuvaaja, "kuvaaja-a": kuvaaja_a, "kuvaaja-b": kuvaaja_b, "nyppyla": nyppyla, "esimerkki": esimerkki,
            "virhe": virhe, "valitse-a": valitse_a, "valitse-b": valitse_b, "valitse-c": valitse_c, "valitse-d": valitse_d,
            "malli-kiekko": malli_kiekko, "pick-alas": pick_alas, "pick-keskipako": pick_keskipako, "pick-ylos": pick_ylos,
            "pick-nopeus": pick_nopeus}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-in": "safe: one option of Tarkistus 1 (sum of forces towards the centre), no verdict",
+    "opt-tan": "safe: one option of Tarkistus 1 (sum of forces along the velocity), no verdict",
+    "opt-out": "safe: one option of Tarkistus 1 (sum of forces away from the centre), no verdict",
+    "opt-zero": "safe: one option of Tarkistus 1 (sum of forces zero, no arrow), no verdict",
     "hero": "decorative",
     "muutos": "reveals: the velocity change and the normal acceleration of uniform circular motion point to the centre (a theory figure)",
     "kaarre": "reveals: the force diagram of a car in a level curve, friction towards the centre (a theory figure)",

@@ -65,3 +65,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-11-16T19:32Z	fy3-8	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	2	161122	14	2116	114908	44084	51144	6	25	8		0.1544	transcript	f4204aa69822
 2026-11-16T19:32Z	fy3-8	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	2	156514	16	1715	116853	37930	45002	7	35	8		0.1354	transcript	f8dd5d762dd0
 2026-11-16T19:32Z	fy3-8	FY3	orchestrator	orchestrate	claude-opus-5-5		session	2	15014853	179	40392	14803569	170713	239440	81	1434	83		5.1350	transcript	6171f66506ab
+2026-12-17T21:34Z	fy3-8	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5		delta	1	169070	8	1343	121859	45860	53357	4	68	6		0.1525	transcript	f81b2fef0b02
+2026-12-17T21:34Z	fy3-8	FY3	pedagogy-reviewer	review	claude-sonnet-5-5		full	1	288248	14	4080	216246	67908	74837	6	39	8		0.2538	transcript	ad57fe897344
+2026-12-17T21:34Z	fy3-8	FY3	science-reviewer	review	claude-opus-5-5		full	1	430928	12	8808	340666	81442	88851	6	227	11		0.6516	transcript	3812661b43e5
+2026-12-17T21:34Z	fy3-8	FY3	science-reviewer	review	claude-opus-5-5		full	1	503740	18	8603	419838	75281	82534	8	135	11		0.6325	transcript	7ebe242de0a7
+2026-12-17T21:34Z	fy3-8	FY3	pedagogy-reviewer	review	claude-sonnet-5-5		full	1	218396	12	2674	156493	59217	66054	5	81	8		0.2061	transcript	422f77d21f9a
+2026-12-17T21:34Z	fy3-8	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5		delta	1	289574	24	2932	246604	40014	47489	11	105	14		0.1787	transcript	73fffb50ee30
+2026-12-17T21:34Z	fy3-8	FY3	visual-editorial-reviewer	review	claude-sonnet-5-5		delta	1	186001	16	2246	148142	35597	43158	7	24	10		0.1411	transcript	00105aac735c
+2026-12-17T21:34Z	fy3-8	FY3	science-reviewer	review	claude-opus-5-5		full	1	617456	16	8572	525926	82942	90025	8	77	13		0.6914	transcript	c18f0f6ae069
+2026-12-17T21:34Z	fy3-8	FY3	pedagogy-reviewer	review	claude-sonnet-5-5		full	1	294301	14	5131	219727	69429	76350	6	135	8		0.2689	transcript	0555af9dcf48
+2026-12-17T21:34Z	fy3-8	FY3	orchestrator	orchestrate	claude-fable-5-2		session	1	10521583	116	34790	10336605	150072	224747	58	4418	65		7.3263	transcript	e70d8332be88

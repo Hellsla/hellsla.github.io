@@ -472,3 +472,44 @@ $$. On the basis of part c), biological removal decreases the iodine-131 activit
 
 **Reasonableness:** Each hour $\left(\tfrac{1}{2}\right)^{1/5.0} \approx 0.871$ of the nuclei remain (about $13\,\%$ decay), so after five hours $0.871^{5} \approx 0.50$, half, is left. This agrees with the read half-life.
 
+
+## fy8-9-L2-11
+**Asked:** the order of magnitude of the activity $A$ of K-40 in the body, in becquerels.
+**Principle:** Activity is the number of decays per second, $A = \lambda N$, where $N$ is the number of radioactive nuclei and $\lambda = \ln 2/T_{1/2}$ is the decay constant. The number of nuclei follows from the mass and the molar mass.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Mass of potassium $m = 140\,\text{g}$ (given; a reasonable range is $100\ldots180\,\text{g}$). The share of K-40 is $0.0117\,\% = 1.17\cdot10^{-4}$ and the half-life is $T_{1/2} = 1.25\cdot10^{9}\,\text{a}$ (given). Molar mass $M = 39.1\,\text{g/mol}$ (given), Avogadro constant $N_\text{A} = 6.022\cdot10^{23}\,\text{mol}^{-1}$ (MAFY). Unit conversion $1\,\text{a} = 3.156\cdot10^{7}\,\text{s}$, so $T_{1/2} = 3.95\cdot10^{16}\,\text{s}$.
+
+**Formula in symbols.** $N = 1.17\cdot10^{-4} \cdot \dfrac{m}{M}\,N_\text{A}$, $\lambda = \dfrac{\ln 2}{T_{1/2}}$ and $A = \lambda N$.
+
+**Estimate in your head.** $$\begin{aligned}
+N &\approx 3.6 \cdot 6\cdot10^{23} \cdot 10^{-4} \\
+&\approx 2\cdot10^{20} \\
+\lambda &\approx \dfrac{0.7}{4\cdot10^{16}\,\text{s}} \\
+&\approx 2\cdot10^{-17}\,\text{s}^{-1} \\
+A &\approx 2\cdot10^{20} \cdot 2\cdot10^{-17}\,\text{s}^{-1} \\
+&= 4\cdot10^{3}\,\text{Bq}
+\end{aligned}$$
+
+So about $10^{4}\,\text{Bq}$.
+
+**Closer calculation.** $$\begin{aligned}
+N &= 1.17\cdot10^{-4} \cdot \dfrac{m}{M}\,N_\text{A} \\
+&= 1.17\cdot10^{-4} \\
+&\cdot \dfrac{140\,\text{g}}{39.1\,\text{g/mol}} \\
+&\cdot 6.022\cdot10^{23}\,\text{mol}^{-1} \\
+&= 2.52\cdot10^{20} \\
+\lambda &= \dfrac{\ln 2}{T_{1/2}} \\
+&= \dfrac{0.693}{3.95\cdot10^{16}\,\text{s}} \\
+&= 1.76\cdot10^{-17}\,\text{s}^{-1} \\
+A &= \lambda N \\
+&= 1.76\cdot10^{-17}\,\text{s}^{-1} \\
+&\cdot 2.52\cdot10^{20} \\
+&= 4.4\cdot10^{3}\,\text{Bq}
+\end{aligned}$$
+
+The factor 4.4 is above $3$, so the order of magnitude is $10^{4}\,\text{Bq}$.
+
+**Answer:** $10^{4}\,\text{Bq}$. Reasoning: $A = \lambda N$ and $\lambda = \ln 2/T_{1/2}$.
+
+**Reasonableness:** With $100\ldots180\,\text{g}$ of potassium the activity is $3.2\cdot10^{3}\ldots5.7\cdot10^{3}\,\text{Bq}$, always the same order of magnitude, $10^{4}\,\text{Bq}$. The result is of the same size as the K-40 activity of the human body given in the literature, about $4\,\text{kBq}$. Although the half-life is long, there are so many nuclei that about four thousand decays happen in the body every second.

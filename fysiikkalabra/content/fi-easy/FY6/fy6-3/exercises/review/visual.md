@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0403a43777fa1082
-SCOPE: delta md-paragraphs,reflow,typography from 950adae5af06a27a base 8f23aa7
+CONTENT-HASH: 4eb3f017e13b48cd
+SCOPE: delta added-exercise from 0403a43777fa1082 base 59cea5741c08
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta judged from git diff 8f23aa7 against the current captures in content/fi-easy/FY6/fy6-3/review/shots/ (stamp current): the changes are the Kaava/Formula steps now written as aligned blocks of basic equations, and long Principle/Model answer paragraphs split into one idea each.
-- Opened the longest changed blocks (fy6-1 L3 1280-5: seven-row Formula block; fy6-3 L3 1280-2/-3: three-row and chain blocks, fy6-1 L2 1280-9): rows aligned at =, fractions and subscripts legible, nothing clipped, Substitution chains and boxed answers intact, spacing between split paragraphs even.
-- The unchanged figures and layout of the rest of the page were not re-judged; no figure or caption text in the diff beyond what is named in SCOPE.
+- fy6-3-open-exercises-L2-1280-12/13: the whole solution incl. fraction and U = RI block.
+- Added exercise L2-09 and its solution judged in full (Selkeä suomi); the set still reads as one; Vastaus is followed by ". Perustelu:" / "Reasoning:" without a stray semicolon.
+- No clipping or overflow; layout checks green in the packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations n/a · typography 5 · Finnish 4 · accessibility 4

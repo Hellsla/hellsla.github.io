@@ -278,9 +278,6 @@ def pick_rising():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "micro-boyle": micro_boyle, "boyle-graphs": boyle_graphs, "absolute-zero": absolute_zero,
-           "iso-processes": iso_processes, "boyle-points": boyle_points, "kelvin-points": kelvin_points,
-           "pick-boyle": pick_boyle, "pick-line": pick_line, "pick-flat": pick_flat, "pick-rising": pick_rising}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "micro-boyle": "reveals: half the volume gives twice the pressure",
@@ -293,4 +290,29 @@ REUSE = {
     "pick-line": "safe: a wrong option of task fy3-9-L2-08 (a falling straight line through the right end points)",
     "pick-flat": "safe: a wrong option of task fy3-9-L2-08 (constant pressure 100 kPa)",
     "pick-rising": "safe: a wrong option of task fy3-9-L2-08 (pressure proportional to volume)",
+    "pick-iso-line": "safe: one option of task fy3-9-L1-06 (a falling straight (V, p) line, no numbers), no verdict",
+    "pick-iso-up": "safe: one option of task fy3-9-L1-06 (a rising straight (V, p) line, no numbers), no verdict",
+    "pick-iso-curve": "reveals: the right option of task fy3-9-L1-06 (a falling (V, p) hyperbola; pV is constant)",
+    "pick-iso-flat": "safe: one option of task fy3-9-L1-06 (a constant (V, p) line, no numbers), no verdict",
 }
+
+
+# Kuvavaihtoehdot (work queue 61.5): options of the bank task fy3-9-L1-06, four (V, p) graphs of an isothermal change.
+def _iso_option(name, desc, fn, a=0.1, b=0.95):
+    f = Fig(f"fy39-pick-{name}", 300, desc, width=320, size=30)
+    ax = Axes(f, (60, 250), (250, 40), x=(0, 1), y=(0, 1), xticks=[], yticks=[], xlabel=r"V", ylabel=r"p", grid=False, origin_label=False)
+    ax.curve(fn, a, b, INK)
+    return f.svg()
+
+
+_IG = "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on tilavuus V ja pystyakselilla paine p, ilman lukuarvoja. "
+def pick_iso_line(): return _iso_option("iso-line", _IG + "Suora laskee vasemmasta yläreunasta oikeaan alareunaan.", lambda x: 1.0 - x)
+def pick_iso_up(): return _iso_option("iso-up", _IG + "Suora nousee vasemmasta alareunasta oikeaan yläreunaan.", lambda x: x)
+def pick_iso_curve(): return _iso_option("iso-curve", _IG + "Käyrä laskee jyrkästi vasemmasta yläreunasta ja loivenee lähestyen vaaka-akselia koskematta siihen.", lambda x: 0.09 / x, 0.11, 0.97)
+def pick_iso_flat(): return _iso_option("iso-flat", _IG + "Vaakasuora viiva keskikorkeudella koko leveydeltä.", lambda x: 0.5)
+
+
+FIGURES = {"hero": hero, "micro-boyle": micro_boyle, "boyle-graphs": boyle_graphs, "absolute-zero": absolute_zero,
+           "iso-processes": iso_processes, "boyle-points": boyle_points, "kelvin-points": kelvin_points,
+           "pick-boyle": pick_boyle, "pick-line": pick_line, "pick-flat": pick_flat, "pick-rising": pick_rising,
+           "pick-iso-line": pick_iso_line, "pick-iso-up": pick_iso_up, "pick-iso-curve": pick_iso_curve, "pick-iso-flat": pick_iso_flat}

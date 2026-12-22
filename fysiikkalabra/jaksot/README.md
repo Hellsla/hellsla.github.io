@@ -73,7 +73,7 @@ sivut on rakennettu; mikä tahansa jakso voi käyttää niitä. Malli jokaisesta
 | `roolit` | mentorin ja opettajan vastuut erikseen |
 | `turva-aiheet` | turvallisuusaiheet ikoneineen |
 | `loppulinkit` | loppulause ja viralliset linkit |
-| `kuva` | kuva jakson kansiosta `kuvat/`: SVG (sivuun sellaisenaan, ei skriptiä eikä ulkoisia osoitteita; merkinnät LaTeXina) tai jpg, png, webp (paikallinen tiedosto, `width` ja `height` pikseleinä, enintään 1,5 MB, ei linkitystä muualta); pakolliset `alt` ja `caption`, valinnaiset `credit` `{text, url?}` (lähde, tekijä, lisenssi pienellä kuvatekstin alla) ja `wide` (koko sivun leveys, sivun avauskuvalle) |
+| `kuva` | kuva jakson kansiosta `kuvat/`: SVG (sivuun sellaisenaan, ei skriptiä eikä ulkoisia osoitteita; merkinnät LaTeXina) tai jpg, png, webp (paikallinen tiedosto, `width` ja `height` pikseleinä, enintään 1,5 MB, ei linkitystä muualta); pakolliset `alt` ja `caption`, valinnaiset `credit` `{text, url?, short?}` (lähde, tekijä, lisenssi: kuvatekstin alla yksi lyhyt rivi "Image: <short>", jonka `short` annetaan tai poimitaan tekstin kohdasta "Image credit: X." / "Photo credit: X." / "Credit: X.", ja koko teksti linkkeineen suljetussa `<details>`-osassa "Source and licence" (jakson `ui` `credit_label`, `credit_more`); credit ilman lyhyttä muotoa näkyy kokonaan kuten ennen) ja `wide` (koko sivun leveys, sivun avauskuvalle) |
 | `taulukko` | taulukko: `head`, `rows` (rivin ensimmäinen solu on sen otsikko) |
 | `vertailu` | vertailutaulukko: `head` (vertailtavat), `rows` `{label, cells}`, solu voi olla `{t, rel}` (palkki 0…1); `ahjo.js` lisää jokaiselle sarakkeelle painikkeen (ilman skriptiä kaikki sarakkeet näkyvät) |
 | `simulaatio` | simulaatio kuten oppituntisivulla: canvas, simulaation oma nopeusvalinta (hidas · normaali · nopea), vain merkinnät ja arvot canvasilla ja kolme suljettua laatikkoa. Kentät: `id`, `title`, `lead` (enintään 30 sanaa, laatikoiden alla), `sim` (kansion nimi kansiossa `assets/sims/<jakson id>/`; puuttuva kansio on rakennusvirhe), `howto`, `model`, `calc` (kappaleiden listat laatikoihin Käyttöohje, Mallin oletukset ja Laskennan selitys; otsikot ovat oppituntisivun samat, ei uutta käyttöliittymätekstiä). Simulaation omat tekstit ovat `lang/<kieli>.json`-tiedostossa kohdassa `sims.<nimi>`; staattinen simulaatio lisätään listaan `STATIC` (`templates/sim-embed.js`, nimi `<jakson id>/<nimi>`). Yksi simulaatio sivulla, ei `rinnakkain`-lohkon sisällä |
@@ -105,3 +105,16 @@ python scripts/jaksot.py
 ```
 
 listaa jaksot ja tarkistaa otsakkeet, sivut, kohteet ja käännökset. `scripts/build.py` ajaa saman, ja `scripts/test_jaksot.py` testaa rakenteen.
+
+## Oppitunti: vaiheet (71.8b)
+
+Sivu, joka on oppitunti, saa lohkojensa lisäksi `"stages"`: 2–7 vaihetta `{"id", "title", "blocks": [...]}`. Sivulle piirtyy
+vaihepalkki (sticky, puhelimella yksi painike "3/6 Investigate") ja jokainen vaihe omana osionaan; vaiheen nimen kirjoittaja
+päättää (Start · Learn · Investigate · Challenge · Exercises · Wrap-up tai esim. Valmistele · Tee · Testaa · Esittele).
+`"blocks"` pysyy sivun ainoana sisältölistana: jokainen sen lohko on tasan yhdessä vaiheessa (`validate_pages`), mikään ei putoa pois.
+Vaiheen alkio on lohkon id tai `[id, id]` (kaksi rinnakkain leveällä), `{"beside": [kuva, lyhyt lohko]}` (kuva ja tavoitekortti
+rinnakkain) tai `{"task": [tehtävän lohko, ratkaisun avattava], "extra": [id]}` (tehtävä ja ratkaisu yhdessä kortissa). Lohkolla
+voi olla `"open": false` (suljettu laatikko, otsikko ja rivien lukumäärä; tulostus avaa), `"class": "jk-why"` (kysymys erotettuna)
+ja järjestetyllä listalla `"list_class": "jk-strip"` (askeleet numeroituina korteina). Sivu ilman `stages`-kenttää piirtyy kuten ennen.
+Teema on neljä CSS-muuttujaa (`--jk-main`, `--jk-accent`, `--jk-soft`, `--jk-tint`; `site.css`, loppu); Kiviruukin arvot tulevat `kr-theme`:stä.
+Pohjaa ei sidota FY:n tallennettuun etenemiseen (ei Jatka-riviä, itsearviointia eikä Ääneenlukua; B 355). Malli: TSC Lesson 2.

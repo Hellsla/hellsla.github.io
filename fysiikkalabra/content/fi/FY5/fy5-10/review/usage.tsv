@@ -1,2 +1,13 @@
 date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
 2026-11-16T06:54Z	fy5-10	FY5	orchestrator	orchestrate	claude-fable-5-2		session/12	2	6843235	44	13023	6769240	60928	45378	224	29849	212		3.5625	transcript	5ba0704d6bbd
+2026-12-19T07:34Z	fy5-10	FY5	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	161218	16	2273	132554	26375	33997	7	118	10		0.1152	transcript	bd2b7bd11190
+2026-12-19T07:34Z	fy5-10	FY5	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	141501	12	1298	110305	29886	37592	5	56	7		0.1098	transcript	a962552c74d6
+2026-12-19T07:34Z	fy5-10	FY5	science-reviewer	review	claude-opus-5-5	medium	full	1	1540516	40	12774	1442725	84977	92141	20	158	27		0.9691	transcript	90b9ea823424
+2026-12-19T07:34Z	fy5-10	FY5	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	359838	16	5905	303110	50807	58938	8	52	13		0.2467	transcript	1e70decaf94a
+2026-12-19T07:34Z	fy5-10	FY5	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	220313	20	2472	196949	20872	28297	10	40	12		0.1163	transcript	b767129e0ad2
+2026-12-19T07:34Z	fy5-10	FY5	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	137750	10	1400	108305	28035	35662	5	18	8		0.1058	transcript	cde27c41e8bc
+2026-12-19T07:34Z	fy5-10	FY5	science-reviewer	review	claude-opus-5-5	medium	full	1	728262	26	9434	646698	72104	79408	13	107	18		0.6786	transcript	efc0a093d93f
+2026-12-19T07:34Z	fy5-10	FY5	science-reviewer	review	claude-opus-5-5	medium	full	1	1146507	32	12749	1048019	85707	93101	16	235	21		0.8932	transcript	d504adf14124
+2026-12-19T07:34Z	fy5-10	FY5	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	182459	10	3602	131423	47424	54377	5	77	7		0.1809	transcript	1f3506356de5
+2026-12-19T07:34Z	fy5-10	FY5	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	341821	18	4892	292901	44010	50917	9	46	13		0.2176	transcript	d67313a13deb
+2026-12-19T07:34Z	fy5-10	FY5	orchestrator	orchestrate	claude-fable-5-2		session	1	52918375	283	142735	52270510	504847	572346	146	10860	195		30.3041	transcript	1926518bafb9

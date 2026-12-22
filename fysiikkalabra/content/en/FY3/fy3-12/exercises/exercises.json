@@ -116,19 +116,23 @@
       "choices": [
         {
           "text": "Cold moves through the wall from outside to inside, which is why the inner surface of the wall feels cold.",
+          "figure": "fy3-12/pick-wall-cold",
           "feedback": "Cold is not something that moves. The inner surface feels cold because heat is transferred from the skin and the room towards the wall. The thing that is transferred is always energy, and it goes from warm to cold."
         },
         {
           "text": "Equal amounts of heat are transferred through the wall in both directions, so the indoor temperature stays the same even without heating.",
+          "figure": "fy3-12/pick-wall-equal",
           "feedback": "The temperature difference makes energy transfer, as a net amount, from indoors to outdoors. Without heating, the indoor temperature falls until the difference has disappeared."
         },
         {
           "text": "Heat is transferred, as a net amount, from indoors to outdoors, because the temperature difference transfers energy from the warmer to the colder.",
+          "figure": "fy3-12/pick-wall-net",
           "correct": true,
           "feedback": "Correct: energy is transferred, as a net amount, from the warm indoors to the cold outdoors. Thermal radiation also goes from the cold outdoors to the indoors, but more goes from the warmer side."
         },
         {
           "text": "Heat is transferred from indoors to outdoors only if there is a hole in the wall, because no heat is conducted through a solid wall.",
+          "figure": "fy3-12/pick-wall-hole",
           "feedback": "Heat is conducted also through a solid wall, and a large part of the heat loss of a building goes precisely through the walls, the roof and the windows. Insulation only reduces this power."
         }
       ]

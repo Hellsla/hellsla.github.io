@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 177c0177ea7e581e
+CONTENT-HASH: 9200df097ff85e04
 
 ## Blocking
+(none)
 
 ## Polish
-- lesson.md (Todennäköisyystulkinta) — "pienessä tilavuudessa kunkin kohdan ympärillä" ja "amplitudin neliö" tulevat samassa kappaleessa kuin amplitudin määritelmä; S2-lukijalle tiheämpi kuin muu teksti — jaa kaksi virkettä: ensin amplitudi, sitten "amplitudin neliö kertoo todennäköisyyden".
-- inquiry.json ennuste-1 — vaihtoehto "Osuus on tasan 90 %" kumoutuu jo järkeilyllä (10 mittauksesta ei saa 90 %:ia muuten kuin 9); kun ennuste on tehty, palaute käyttää mallin lukuja hyvin, mutta vaihtoehdon voisi muotoilla uskottavammaksi ("lähellä 90 %:a jokaisessa sarjassa").
-- inquiry.json johtopäätös, malli — "tilassa 2s ja 2p yleisin etäisyys 0,2–0,3 nm" on laaja haarukka; tarkka luku kahdelle tilalle helpottaisi kriteerin 4 itsearviointia.
-- lesson.md (Orbitaali kuvaa elektronin kvanttitilaa) — "Esimerkiksi 2p-orbitaali on yksi vetyatomin tiloista" on irrallinen virke eikä edistä kappaletta; poista tai yhdistä solmukuvaan.
-- exit-ticket.json — typpiatomin konfiguraatio vaatii täyttöjärjestyksen, joka on tekstissä vain luettelona (1s, 2s, 2p, 3s, 3p) ja hiilen esimerkkinä; kelvollinen, mutta lisää yksi esimerkki (esim. happi) Yhteys kemiaan -kohtaan.
+- lesson.md:155 — "Esimerkiksi $2\text{p}$-orbitaali on yksi vetyatomin tiloista." has no "for example" to illustrate and breaks the paragraph on the 90 % limit — delete it, or move it to the 2p/node paragraph.
+- inquiry.json ennuste-1 (feedback) — the series values ("8, 9, 9 ja 10", "82 mittausta") are model values, and the revealed feedback is good, but the prediction prompt never says what "osuus" is a share of; add "kaikista sarjan mittauksista" in the prompt for a weaker reader.
+- lesson.md:170 — "Kun pääkvanttiluku on suurempi kuin neljä, alikuoria on enemmän." misleads: n = 5 has five subshells, but the page only names s, p, d and f. Write "Kuorella n = 5 on viisi alikuorta, ja uusi alikuori on g."
+- Tutki at 1280 px — the simulation opens at N = 1000, before "Alkutila" is pressed, so the first screen already shows the answer to koe-1. The inquiry gates feedback, not the page, so this is only Polish; consider opening at N = 10.
+- lesson.md:263 — "kuin pyörivän tuulettimen siivet" is a good misconception, but the paragraph stands alone in the "Yleinen virhekäsitys" section; the "Pysähdy" check would reinforce it if one is added there.
 
 ## Checked
-- Polku: kitaran kieli -> seisova aalto -> solmut -> todennäköisyys -> orbitaali -> kuoret/konfiguraatio; seuraa ennakkotietoja fy8-4:stä ja Bohrin mallista; avauskysymys (miksi pilvi eikä rata) vastataan vasta sitoutumisen jälkeen.
-- Tavoitteet (seisovat aallot, todennäköisyystulkinta, orbitaali kynnysalueena, yhteys kemiaan) katetaan eikä enempää; työmäärä noin tunti, kertaus, virhe, siirto ja neljäs tarkistus ovat valinnaisia.
-- Ennusteet ovat kiistettäviä ja kokeet voivat kumota ne: koe 1 (N 10 vs 1000, tulos nousee satunnaisuudesta), koe 2 (yleisin etäisyys, Bohrin säde tilastollisena huippuna); muuttujat lukittu oikein.
-- Simulaatio (captures 390/1280): yksi piste = yksi mittaus, histogrammi ja luvut ymmärrettäviä, teksti suljettujen laatikoiden takana; ei koristesimulaatio.
-- Palautteet korjaavat harhakäsitystä (rata, seinä, "sumea rata") ja nimeävät todisteen mallin arvoina.
-- Esimerkki on vaiheistettu, 3d->2p, tulos 656 nm tarkistetaan spektriviivaa vasten; ei toista tehtäviä.
-- Tarkista: käsite-, laskenta- ja selitystehtävä; vääriksi vaihtoehdoiksi todelliset virhekäsitykset; kriteerit havaittavia.
-- Selkeä suomi: lyhyet virkkeet, uudet sanat selitetty (solmukohta, kuori, spin); kieliopissa ei estäviä virheitä.
-- Mobiili: simulaatio ja kokeet mahtuvat 366 px:ään ja leveällä asettelu on sim kokeiden vieressä.
-- Harjoitukset ja ratkaisut eivät kuulu tähän katselmukseen.
+- Path: the opening question (what does an orbital picture show if not a path?) is answered in the stages Radasta aaltoon → seisova aalto → todennäköisyys → orbitaali; the lesson stays within both slot goals, including the link to chemistry.
+- Prerequisite retrieval (kaksoisrako) is optional and bridges to the atom; no new concept appears before the prediction.
+- Ennuste 1 and 2 can be refuted: koe-1 varies N with the orbital and p locked, and koe-2 varies the state with N and p locked; misconception distractors (wall, orbit, peak at zero, uniform) each get their own repair feedback.
+- The simulation (390 and 1280 px) makes sense: dots, blue/grey split, histogram with its peak and a readout; the result emerges from random draws, not from a formula.
+- Figures: the dot picture (1, 20, 1000) and the level diagram are legible at 390 px; colour is paired with labels (90 %, hf, λ); the prediction sketches carry no numbers.
+- Worked example has seven stages, one step per stage, with a sanity check; no exercise repeats it.
+- Exit ticket tests the core ideas (configuration, standing-wave quantisation).
+- Finnish fi-easy: short sentences, terms in line with the glossary; case endings after number+unit are correct.
+- Workload: two predictions, two experiments, one conclusion, optional extras; about one lesson.

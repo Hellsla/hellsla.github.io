@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f17161a47b47ea91
+CONTENT-HASH: 4c585b219f97b49c
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta (wording: tasks 2-8 and 2-20 split into separate paragraphs). Opened fy4-2-open-exercises-1280-5.png (2-8) and fy4-2-open-exercises-L3-1280-3.png (2-20).
-- The student's solution display and the follow-up sentence are now separate paragraphs, and the question comes last. "Suunta ylöspäin on positiivinen." stands on its own line under the aligned polynomial. Layout, aligned maths and the opened solutions are fine.
+- Delta round 2: changed feedback and solution text of the order-of-magnitude task. Opened fy4-2-open-exercises-1280-8 (task, answer box, Järkevyys block at 1280 px); changed feedback source read: LaTeX units with thin spaces, decimal comma, no clipping, layout intact. Hash unchanged at the end.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Kurssin ensimmäinen luku antaa energian peruskäsitteet: seitsemän energialajia, joulen ja energian säilymislain eristetyssä systeemissä. Simulaatiossa kokonaisenergian vakiona pysyminen näkyy joulina, kun kitka muuttaa mekaanisen energian lämpöenergiaksi.",
+  "contribution": "Kurssin ensimmäinen luku antaa energian peruskäsitteet: seitsemän energialajia, joulen ja energian säilymislain eristetyssä systeemissä. Simulaatiossa kokonaisenergian vakiona pysyminen näkyy jouleina, kun kitka muuttaa mekaanisen energian lämpöenergiaksi.",
   "learn": [
     "nimeämään energialajit ja tunnistamaan, missä muodossa energiaa on.",
     "laskemaan tuntemattoman energian säilymislain $E_\\text{alussa} = E_\\text{lopussa}$ avulla.",
@@ -48,6 +48,7 @@
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: half-pipe ilman kitkaa",
       "justify": true,
       "reveal": {
@@ -58,19 +59,23 @@
       "choices": [
         {
           "text": "Potentiaalienergia on nolla ja liike-energia on $981\\,\\text{J}$.",
+          "figure": "fy2-1/opt-ek-all",
           "feedback": "Mallin arvot tukevat tätä: kitkattomassa half-pipessä potentiaalienergia muuttuu pohjalla kokonaan liike-energiaksi, ja summa $E_\\text{p} + E_\\text{k}$ pysyy $981\\,\\text{J}$:na.",
           "correct": true
         },
         {
           "text": "Sekä potentiaalienergia että liike-energia ovat nolla, koska skeittari on alimmassa kohdassa.",
+          "figure": "fy2-1/opt-ek-zero",
           "feedback": "Pohjalla vauhti on suurimmillaan, joten liike-energiaa on paljon. Taulukossa liike-energia kasvaa, kun potentiaalienergia pienenee."
         },
         {
           "text": "Liike-energia on suurempi kuin $981\\,\\text{J}$, koska vauhti on kasvanut.",
+          "figure": "fy2-1/opt-ek-more",
           "feedback": "Liike-energia ei voi ylittää alkuenergiaa, koska energiaa ei synny. Taulukossa kokonaisenergia pysyy samana, vaikka vauhti kasvaa."
         },
         {
           "text": "Liike-energia on pienempi kuin $981\\,\\text{J}$, koska liikkuminen kuluttaa energiaa.",
+          "figure": "fy2-1/opt-ek-less",
           "feedback": "Ilman kitkaa mikään ei muuta energiaa lämpöenergiaksi, joten mitään ei kulu. Taulukossa liike-energia ja potentiaalienergia yhdessä ovat aina $981\\,\\text{J}$."
         }
       ]
@@ -111,7 +116,7 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Simulaatiossa $50\\,\\text{kg}$:n skeittari lähtee levosta korkeudelta $h_0$ half-pipen seinältä. Pylväs ja kuvaaja näyttävät joulina potentiaalienergian, liike-energian ja lämpöenergian.",
+      "text": "Simulaatiossa $50\\,\\text{kg}$:n skeittari lähtee levosta korkeudelta $h_0$ half-pipen seinältä. Pylväs ja kuvaaja näyttävät jouleina potentiaalienergian, liike-energian ja lämpöenergian.",
       "howto": "Paina *Aloita* ja katso skeittarin liikettä ja energioita. Voit myös vetää *Hetki $t$* -liukusäädintä ja pysäyttää kuvan haluamaasi hetkeen. Valitse *Kitka* (ei kitkaa, pieni tai suuri) sekä *Alkukorkeus $h_0$* ja *Nopeus*. Pylvään sininen osa on $E_\\text{p}$, oranssi osa $E_\\text{k}$ ja punainen viivoitettu osa $E_\\text{lämpö}$. Pylvään vieressä oleva katkoviiva näyttää kokonaisenergian.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja, eivät mittauksia. Skeittarin massa on $50\\,\\text{kg}$, ja hän lähtee levosta korkeudelta $h_0$ half-pipen seinältä. Half-pipen reunat ovat $3{,}0\\,\\text{m}$ korkealla, ja nollataso on pohja. Ilmanvastus jätetään huomiotta. Kitka muuttaa jokaisella liukumetrillä yhtä paljon liikkeen energiaa lämpöenergiaksi, joten lämpöenergiaksi muuttuu sitä enemmän energiaa, mitä pidemmän matkan skeittari liukuu.",
       "calc": "Simulaatio laskee skeittarin liikkeen pienin aika-askelin. Potentiaalienergia lasketaan korkeudesta, liike-energia nopeudesta ja lämpöenergia siitä, kuinka paljon kitka on muuttanut liikkeen energiaa matkan varrella. Näiden kaavoja ei tarvita tässä luvussa. Kolme energiaa lasketaan erikseen ja lasketaan vasta sitten yhteen, joten summan pysyminen samana on laskennan tulos eikä oletus. Näytetyt luvut pyöristetään kokonaisiksi jouleiksi."

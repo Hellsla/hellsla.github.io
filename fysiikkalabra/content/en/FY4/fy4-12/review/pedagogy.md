@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 236e68f51f13ec2c
+CONTENT-HASH: 15de5711b08a5820
 
 ## Blocking
-(none)
 
 ## Polish
-- lesson.md Worked example — it uses the hook's exact data (16 m, 6.0 m/s, 2.0 m/s²), and exp-2 already shows the table with 8.0 s, 64 m and 16 m/s, so the example only confirms a known result. Change the example's numbers (the hook and sim keep theirs) so the algebra gives a new answer.
-- lesson.md "Why must the car reach twice the velocity?" and the paragraph on position functions — both run over about 120 words, the first mixes a (t,v) area argument with the lead; split into one idea per paragraph (lead grows while cyclist faster; area equality).
-- lesson.md Helsinki trams photo — no link to the text (two trams side by side), decorative only; use it for a question (two trams on parallel tracks: when are positions equal?) or drop it.
-- Slot goal "found by calculation and from graphs": graph reading is only in check-1, the intersection in the sim and the `ei-kohtaa` figure; no task gives a printed (t,x) graph and asks time and place of the meeting. Add one to the exercises or make exp-1's numeric read from the graph.
-- inquiry.json exp-1 and exp-2 hints — hint 3 of each gives the row or the answer (64 m, zero at 10 s); acceptable behind the attempt, but the first two hints already name the column, so the third can be a step shorter.
+- inquiry.json exp-3 and `simulaatio` howto — case 5 is described as a bus and a runner, but the canvas (extra-fy4-12-jalkeen-t5-bussi-1280.png) draws the same car and cyclist as in the other cases. Not new, but the text and picture disagree; fix: draw a bus and runner in case 5, or say "body A and body B" in exp-3.
+- exp-2 hint 3 gives the answer row (`64 m`) in the third hint; acceptable as the last hint, but "record the reading at t = 8.0 s" is nearly the answer to the experiment. Consider asking the student to find the sign change of the lead first.
+- lesson.md "Common misconception" comes after the worked example, but misconception 2 is already tested in `virhe`. Fine; a short link back would help.
+- pred-1 first option is called "Closer to the starting place of B" in the correct answer; the distractor about A is easy to dismiss. Add a distractor about the sum of speeds if a harder item is wanted.
 
 ## Checked
-- Path from fy4-1 and fy4-2 to the meeting condition; the hook (when and where, who is faster) is answered by exp-2 and the reflect.
-- Predictions refutable in the sim: pred-1 (meeting not midway), pred-2 (equal velocities, a classic misconception), pred-3 (lead peaks when velocities are equal; option graphs d(t) differ in one feature). Wrong feedback names the misconception and cites model values after commitment.
-- exp-1/exp-2 lock the case and vary t, min 2/3; numerics need the table; `ei-kohtaa` (negative root) is a good interpretation item.
-- Virhe ("set velocities equal") and check-1 target the lesson's central misconception; siirto (motorcycle and truck, velocity 2v) is a fresh variation.
-- Worked example staged with the root choice explained; figures legible (#10-#12, colour with labels).
-- Exit ticket covers the coordinate system, no intersection and the negative root. Workload one lesson (exp-3 and check-3 optional). Exercises and 1280 px captures not opened.
+- Read the whole packet: lesson.md, inquiry.json (hook, retrieval, three predictions, sim, three experiments, interpret, conclusion, reflect, Etsi virhe, siirto, checks), exit-ticket.json, sim-spec, the capture list.
+- Learning path: opening question (when, where, who is faster) is answered by exp-2 and the conclusion. Goals (meeting and overtaking by calculation and graph) are covered, nothing extra.
+- Predictions are committed before the evidence; each wrong option's feedback repairs its misconception. Experiments can refute them (the tables show the lead growing to 25 m and the velocities at meeting).
+- Variable control: case locked, only t varies. Workload is one lesson (exp-3 optional).
+- Simulation after the redraw (t3 at 390 px, t5 at 1280 px, compared with the before captures): arrows have a white edge and are readable on the dark road. Ruler markers, graph rings and glow are clear. Colour is never alone (A is a circle, B a square, with labels). Positions and labels are unchanged.
+- The drawing change adds no hint toward answers; the meeting ring still appears only after the moment is visited.
+- Phone: the 390 px sim capture shows nothing clipped, and the readout and axis are legible.
+- Worked example has seven stages; solutions follow the model with symbols first.
+- English: decimal point in the sim numbers, terms consistent. Exit ticket tests the core idea (the same coordinate system, the intersection, the negative root).

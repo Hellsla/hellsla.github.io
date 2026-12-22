@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 742c0b0431692fe6
+CONTENT-HASH: 4c63c6d4de31e665
+SCOPE: delta added-exercise from 742c0b0431692fe6 base 16be6589b711
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 8-20 task text: the quoted view name still has straight quotes ("Tänään") — use typographic quotes.
+- [Minor] fy2-8-L2-12 third reason feedback — the sentence 'kaasun energia on 64 800 MJ (1379 kg kerrottuna lämpöarvolla)' is hard to follow — write 'Kaasun energia on 1379 kg · 47 MJ/kg = 64 800 MJ, josta hyötyyn menee 90 % eli 58 320 MJ = 16 200 kWh, vähemmän kuin tarvittavat 20 000 kWh.'
 
 ## Checked
-- Delta (8-20 solution, Conclusion c): fy2-8-open-exercises-L2-1280-11, -12 and -13 opened; the new sentence on life-cycle emission reads fluently, maths, units and answer blocks intact, nothing clipped); the exercise set has no shots folder of its own, so the lesson's current captures of the same page were used.
+- fy2-8-open-exercises-L2-1280-14.png (task card, feedback, reasons, solution start), -L2-1280-15.png (solution, answer, reasonableness); set still reads as one.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

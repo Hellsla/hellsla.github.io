@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M240 30V270" stroke-dasharray="4 10" stroke-width="3"/>
+<rect x="60" y="30" width="100" height="36" rx="6" fill="var(--kr-pink,#FCA5C7)"/><path d="M110 66V92"/><path d="M110 92L150 130L110 168L70 130Z" fill="var(--surface,#fff)"/><path d="M110 168V196M70 130H40V196M150 130H180V196"/>
+<rect x="20" y="196" width="60" height="34" rx="6" fill="var(--surface,#fff)"/><rect x="80" y="196" width="60" height="34" rx="6" fill="var(--surface,#fff)"/><rect x="150" y="196" width="60" height="34" rx="6" fill="var(--surface,#fff)"/>
+<path d="M300 80L370 110" stroke-width="3"/><path d="M300 80L370 190" stroke-width="3"/><path d="M300 150L370 110" stroke-width="3"/><path d="M300 150L370 190" stroke-width="3"/><path d="M300 220L370 110" stroke-width="3"/><path d="M300 220L370 190" stroke-width="3"/><path d="M370 110L430 150" stroke-width="3"/><path d="M370 190L430 150" stroke-width="3"/>
+<circle cx="300" cy="80" r="13" fill="var(--kr-pink,#FCA5C7)"/><circle cx="300" cy="150" r="13" fill="var(--kr-pink,#FCA5C7)"/><circle cx="300" cy="220" r="13" fill="var(--kr-pink,#FCA5C7)"/><circle cx="370" cy="110" r="13" fill="var(--kr-pink,#FCA5C7)"/><circle cx="370" cy="190" r="13" fill="var(--kr-pink,#FCA5C7)"/><circle cx="430" cy="150" r="13" fill="var(--kr-pink,#FCA5C7)"/>
+</g>
+</svg>

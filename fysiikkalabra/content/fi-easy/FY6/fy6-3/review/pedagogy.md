@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5450cdc5671c9c79
+CONTENT-HASH: dda1fc1a2d37acfa
 
 ## Blocking
-Ei ole. (Rajattu laajuus: vain kolme uutta pysahdy-ruutua.)
+(none)
 
 ## Polish
-- Ruutu 2 (2,0 V -> 6,0 V) on samaa ajatusta kuin Tarkista-kysymys "jännite kaksinkertaistetaan" ja ennuste "1,5 V -> 3,0 V"; luvut ja tilanne eroavat, joten ei kaksoiskappale, mutta ruutu jää helpoksi kertaukseksi.
-
-## Vanhan sisällön löydökset
-Ei löydöksiä.
+- inquiry.json siirto, mallivastaus — "Silloin jännite jää laitteelle eikä johtoon" tulee ennen jännitehäviön selitystä ($U = RI$); järjestys kääntäen (ensin jännitehäviö, sitten seuraus laitteelle) olisi helpompi seurata.
+- Edellisen kierroksen Polish-kohdat (säätimet vastus/lamppu-tilassa, kriteeri 4, lesson.md:233, koe-1 vihje 3, siirron valinnaisuus) ovat edelleen voimassa, mutta eivät estä.
 
 ## Checked
-- Ruutu 1 (sama jännite, eri virta) heti resistanssin määritelmän jälkeen: vastaus seuraa kappaleen R = U : I -suhteesta; ei toista tehtävää.
-- Ruutu 2 (jännite kolminkertaistuu) Ohmin lain kappaleen jälkeen: vastaus seuraa lauseesta "jännite kaksinkertaistuu -> virta kaksinkertaistuu" ja vakiolämpötilasta; vastaus yksiselitteinen (virta x3, R vakio).
-- Ruutu 3 (l ja A kaksinkertaiset) resistiivisyyskaavan jälkeen: kaava ja pituuden vaikutus esitetty juuri ennen; ei sama kuin loppukoe (pituus puolet, ala kaksinkertainen) eikä ennuste (vain pituus); vastaus selvä.
-- Kysymykset eivät paljasta vastausta; vastaus on näkyvissä vasta avattaessa. Kieli sujuvaa (fi-easy: lyhyet lauseet).
+- Diff: kriteeri 3 ja mallivastaus korvaavat virheellisen väitteen ("johdin lämpenee vaarallisesti") jännitehäviöperustelulla; molemmat sanovat saman asian, joten itsearviointi vastaa malliin.
+- Uusi kriteeri on havaittava ja vastaa siirtotehtävän kysymystä pitkästä jatkojohdosta.
+- Malliesimerkki käyttää samaa $U = RI$ -kaavaa kuin teoria; termit vastaavat sanastoa; suomi kieliopillisesti kunnossa.
+- Muu oppitunti ennallaan, kuten edellisellä kierroksella hyväksytty.

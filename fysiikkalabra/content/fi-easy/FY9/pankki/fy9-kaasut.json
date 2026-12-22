@@ -1,0 +1,965 @@
+{
+  "v": 1,
+  "tehtavat": [
+    {
+      "id": "p-1",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-4"
+      ],
+      "nimi": "Paine pinta-alalla",
+      "kysymys": "Lattiaan painaa voima $2{,}0\\,\\text{kN}$. Voima painaa alaa, jonka koko on $0{,}040\\,\\text{m}^2$. Laske paine kilopascaleina.",
+      "answer": 50.0,
+      "unit": "kPa",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 50000,
+          "feedback": "Tämä on paine pascaleina. Vastaus pyydettiin kilopascaleina. Jaa luku tuhannella."
+        },
+        {
+          "value": 2e-05,
+          "feedback": "Jaoit alan voimalla. Paine lasketaan jakamalla voima alalla."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $F = 2{,}0\\,\\text{kN} = 2000\\,\\text{N}$ ja $A = 0{,}040\\,\\text{m}^2$. Kysytään paine $p$.",
+        "**Periaate:** Paine on voima yhtä neliömetriä kohti: $p = F/A$.",
+        "**Sijoitus:** $p = \\dfrac{2000\\,\\text{N}}{0{,}040\\,\\text{m}^2} = 50\\,000\\,\\text{Pa} = 50\\,\\text{kPa}$.",
+        "**Järkevyys:** Ilmanpaine on noin $101\\,\\text{kPa}$, joten $50\\,\\text{kPa}$ on noin puolet siitä. Luku on järkevä."
+      ]
+    },
+    {
+      "id": "p-2",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-4"
+      ],
+      "figure": "fy3-4/pressure-area",
+      "nimi": "Sama voima, eri ala",
+      "kysymys": "Kuvassa sama tiili painaa alustaa samalla voimalla kahdella tavalla. Kuinka monta kertaa suurempi paine on, kun tiili on pystyssä, kuin kun se on kyljellään?",
+      "choices": [
+        {
+          "text": "Kolme kertaa suurempi, koska pystyssä kosketusala on kolme kertaa pienempi.",
+          "correct": true,
+          "feedback": "Oikein. Paine on $p = F/A$. Kun ala on kolme kertaa pienempi, paine on kolme kertaa suurempi."
+        },
+        {
+          "text": "Yhtä suuri, koska voima on sama.",
+          "feedback": "Voima on sama, mutta paine on voima yhtä neliömetriä kohti. Ala on eri, joten paine on eri."
+        },
+        {
+          "text": "Kolme kertaa pienempi, koska tiilen paino jakautuu pienelle alalle.",
+          "feedback": "Pieni ala tekee paineesta suuremman, ei pienemmän."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvan lukeminen:** Voimanuolet ovat yhtä pitkät. Pystyssä kosketusala on $A_1$ ja kyljellään $A_2 = 3A_1$.",
+        "**Periaate:** $p = F/A$. Kun voima on sama, pienempi ala antaa suuremman paineen.",
+        "**Päätelmä:** $p_1/p_2 = A_2/A_1 = 3$. Pystyssä paine on kolme kertaa suurempi."
+      ]
+    },
+    {
+      "id": "p-3",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-4"
+      ],
+      "nimi": "Paine uima-altaassa",
+      "kysymys": "Uima-altaan vesi on $5{,}0\\,\\text{m}$ syvä. Veden tiheys on $1000\\,\\text{kg/m}^3$. Laske veden aiheuttama paine pohjalla kilopascaleina.",
+      "answer": 49.05,
+      "unit": "kPa",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 49050,
+          "feedback": "Tämä on paine pascaleina. Vastaus pyydettiin kilopascaleina."
+        },
+        {
+          "value": 150.1,
+          "feedback": "Lisäsit ilmanpaineen. Tässä kysytään vain veden aiheuttamaa painetta."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $h = 5{,}0\\,\\text{m}$, $\\rho = 1000\\,\\text{kg/m}^3$ ja $g = 9{,}81\\,\\text{m/s}^2$. Kysytään veden aiheuttama paine $p$.",
+        "**Periaate:** Veden paino painaa pohjaa. Paine on $p = \\rho g h$.",
+        "**Sijoitus:** $p = 1000\\,\\text{kg/m}^3 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 5{,}0\\,\\text{m} = 49\\,050\\,\\text{Pa} \\approx 49\\,\\text{kPa}$.",
+        "**Järkevyys:** Kymmenen metriä vettä antaa noin $100\\,\\text{kPa}$. Viisi metriä antaa noin puolet siitä."
+      ]
+    },
+    {
+      "id": "p-4",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "graph"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-4"
+      ],
+      "figure": "fy3-4/pressure-depth",
+      "nimi": "Paine 25 metrin syvyydessä",
+      "kysymys": "Kuvaaja näyttää veden paineen syvyyksillä $0$–$10\\,\\text{m}$. Lue kuvaajasta paine pinnalla. Laske sen ja veden aiheuttaman paineen avulla paine $25\\,\\text{m}$ syvyydessä. Veden tiheys on $1000\\,\\text{kg/m}^3$.",
+      "answer": 346.25,
+      "unit": "kPa",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 245.25,
+          "feedback": "Tämä on vain veden aiheuttama paine. Mukaan kuuluu myös paine pinnalla."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** Pinnalla ($h = 0$) paine on $p_0 = 101\\,\\text{kPa}$.",
+        "**Periaate:** Kokonaispaine on $p = p_0 + \\rho g h$. Syvyys $25\\,\\text{m}$ ei ole kuvaajassa, joten arvoa ei voi lukea suoraan.",
+        "**Sijoitus:** $\\rho g h = 1000 \\cdot 9{,}81 \\cdot 25\\,\\text{Pa} = 245\\,\\text{kPa}$. Siis $p = 101\\,\\text{kPa} + 245\\,\\text{kPa} = 346\\,\\text{kPa}$.",
+        "**Järkevyys:** Paine kasvaa noin $10\\,\\text{kPa}$ metriä kohti. Siksi $25\\,\\text{m}$:ssä lisäys on noin $250\\,\\text{kPa}$ ja paine noin $350\\,\\text{kPa}$."
+      ]
+    },
+    {
+      "id": "p-5",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-4",
+        "fy3-10"
+      ],
+      "nimi": "Rengaspaineen mittari",
+      "kysymys": "Autonrenkaan mittari näyttää $180\\,\\text{kPa}$. Ilmanpaine on $101\\,\\text{kPa}$. Mikä on renkaan ilman koko paine?",
+      "choices": [
+        {
+          "text": "$281\\,\\text{kPa}$",
+          "correct": true,
+          "feedback": "Oikein. Mittari näyttää vain sen, kuinka paljon paine on ilmanpainetta suurempi. Koko paine on $180\\,\\text{kPa} + 101\\,\\text{kPa} = 281\\,\\text{kPa}$."
+        },
+        {
+          "text": "$180\\,\\text{kPa}$",
+          "feedback": "Mittarin luku ei ole koko paine. Siihen pitää lisätä ilmanpaine."
+        },
+        {
+          "text": "$79\\,\\text{kPa}$",
+          "feedback": "Vähensit ilmanpaineen. Renkaassa paine on suurempi kuin ulkona, joten ilmanpaine lisätään."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu:** mittarin luku $180\\,\\text{kPa}$ ja ilmanpaine $101\\,\\text{kPa}$.",
+        "**Periaate:** Mittari näyttää, kuinka paljon paine on ilmanpainetta suurempi. Koko paine on $p = 180\\,\\text{kPa} + p_0$.",
+        "**Päätelmä:** $p = 180\\,\\text{kPa} + 101\\,\\text{kPa} = 281\\,\\text{kPa}$. Kaasun laskuissa käytetään tätä koko painetta."
+      ]
+    },
+    {
+      "id": "p-6",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "communication"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-4"
+      ],
+      "nimi": "Pillillä juominen",
+      "kysymys": "Joku sanoo, että pilli imee juoman suuhun. Mikä selitys on fysiikan mukaan oikein?",
+      "choices": [
+        {
+          "text": "Suussa paine pienenee. Juoman pinnalla oleva ilmanpaine työntää juoman pilliä pitkin ylös.",
+          "correct": true,
+          "feedback": "Oikein. Neste liikkuu sinne, missä paine on pienempi. Mikään ei vedä."
+        },
+        {
+          "text": "Pilli vetää juomaa ylös imun voimalla.",
+          "feedback": "Imu ei vedä mitään. Juomaa työntää vain paine-ero."
+        },
+        {
+          "text": "Suussa oleva ilma painaa juomaa ylös.",
+          "feedback": "Suussa paine on pienempi kuin ulkona, joten sieltä ei tule työntöä. Työntävä paine on juoman pinnalla."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** Paine työntää aina pintaa vasten. Neste liikkuu sinne, missä paine on pienempi.",
+        "**Päättely:** Suussa paine pienenee. Juoman pinnalla ilmanpaine on suurempi, ja se työntää juoman pilliin.",
+        "**Päätelmä:** Oikea selitys on paine-ero. Pilli ei vedä mitään."
+      ]
+    },
+    {
+      "id": "p-7",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-3"
+      ],
+      "figure": "fy3-3/kelvin-scale",
+      "nimi": "Kehon lämpötila kelvineinä",
+      "kysymys": "Ihmisen ruumiinlämpö on $37\\,{}^\\circ\\text{C}$. Laske lämpötila kelvineinä. Kuvassa ovat celsius- ja kelvinasteikko vierekkäin.",
+      "answer": 310.15,
+      "unit": "K",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 37,
+          "feedback": "Se on celsiusluku. Lisää siihen $273{,}15$."
+        },
+        {
+          "value": -236.15,
+          "feedback": "Vähensit $273{,}15$. Kelvineihin lisätään."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvan lukeminen:** Asteikkojen askeleet ovat yhtä suuret. Kelvinasteikon luku on $273{,}15$ suurempi kuin celsiusasteikon.",
+        "**Periaate:** $T = \\theta + 273{,}15$.",
+        "**Sijoitus:** $T = 37 + 273{,}15 = 310{,}15\\,\\text{K} \\approx 310\\,\\text{K}$.",
+        "**Järkevyys:** Ruumiinlämpö on yli $0\\,{}^\\circ\\text{C}$. Siksi kelvinluku on yli $273$."
+      ]
+    },
+    {
+      "id": "p-8",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-9"
+      ],
+      "figure": "fy3-9/boyle-points",
+      "nimi": "Paine suuremmassa tilavuudessa",
+      "kysymys": "Kuvassa on ilman paine tilavuuden funktiona, kun lämpötila ei muutu. Mikä on paine, kun tilavuus on $50\\,\\text{ml}$?",
+      "answer": 40.0,
+      "unit": "kPa",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 100,
+          "feedback": "Tämä on kuvan paine tilavuudella $20\\,\\text{ml}$. Nyt tilavuus on $50\\,\\text{ml}$. Kun tilavuus kasvaa, paine pienenee."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** Kaikissa pisteissä tulo $pV$ on sama. Esimerkiksi $100\\,\\text{kPa} \\cdot 20\\,\\text{ml} = 2000\\,\\text{kPa}\\cdot\\text{ml}$.",
+        "**Periaate:** Kun lämpötila ei muutu, $pV$ pysyy samana (Boylen laki). Siis $p = \\dfrac{pV}{V}$.",
+        "**Sijoitus:** $p = \\dfrac{2000\\,\\text{kPa}\\cdot\\text{ml}}{50\\,\\text{ml}} = 40\\,\\text{kPa}$.",
+        "**Järkevyys:** Tilavuus on kuvan suurinta ($40\\,\\text{ml}$, $50\\,\\text{kPa}$) suurempi, joten paineen pitää olla alle $50\\,\\text{kPa}$."
+      ]
+    },
+    {
+      "id": "p-9",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-9"
+      ],
+      "figure": "fy3-9/kelvin-points",
+      "nimi": "Paine kuumemmassa astiassa",
+      "kysymys": "Kuvassa on suljetun, jäykän astian ilman paine kelvinlämpötilan funktiona. Mikä on paine, kun lämpötila on $400\\,\\text{K}$?",
+      "answer": 160.0,
+      "unit": "kPa",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 140,
+          "feedback": "Tämä on kuvan viimeinen piste lämpötilassa $350\\,\\text{K}$. Nyt lämpötila on $400\\,\\text{K}$, joten paine on vielä suurempi."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** Pisteet ovat suoralla, joka menee origon kautta. Esimerkiksi $80\\,\\text{kPa}/200\\,\\text{K} = 0{,}40\\,\\text{kPa/K}$.",
+        "**Periaate:** Kun tilavuus ei muutu, $p/T$ on vakio. Siis $p = 0{,}40\\,\\text{kPa/K} \\cdot T$.",
+        "**Sijoitus:** $p = 0{,}40\\,\\text{kPa/K} \\cdot 400\\,\\text{K} = 160\\,\\text{kPa}$.",
+        "**Järkevyys:** Lämpötila on kuvan viimeistä pistettä korkeampi, joten paineen pitää olla yli $140\\,\\text{kPa}$."
+      ]
+    },
+    {
+      "id": "p-10",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-9"
+      ],
+      "figure": "fy3-9/iso-processes",
+      "nimi": "Jäykän astian lämmitys",
+      "kysymys": "Kuvan oikeanpuoleisessa tilanmuutoksessa jäykkä, suljettu astia lämpenee. Paineenmittarin viisari kääntyy suurempaan lukemaan. Mikä suure pysyy samana?",
+      "choices": [
+        {
+          "text": "Tilavuus, koska astia on jäykkä.",
+          "correct": true,
+          "feedback": "Oikein. Tilavuus ei muutu. Paine kasvaa, kun lämpötila kasvaa."
+        },
+        {
+          "text": "Paine, koska astia on suljettu.",
+          "feedback": "Paine ei pysy samana. Viisari kääntyy suurempaan lukemaan."
+        },
+        {
+          "text": "Lämpötila, koska kaasun määrä ei muutu.",
+          "feedback": "Astia lämpenee, joten lämpötila muuttuu."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvan lukeminen:** Oikealla astia on jäykkä ja suljettu. Paine $p_2$ on alkua suurempi.",
+        "**Periaate:** Jäykän astian tilavuus ei muutu. Silloin $p/T$ on vakio.",
+        "**Päätelmä:** Tilavuus pysyy samana."
+      ]
+    },
+    {
+      "id": "p-11",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "experiment"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-9"
+      ],
+      "nimi": "Boylen lain koe",
+      "kysymys": "Boylen lain kokeessa ruiskun mäntää painetaan sisään ja luetaan paine. Miksi mäntää painetaan hitaasti?",
+      "choices": [
+        {
+          "text": "Hitaassa puristuksessa lämpötila ehtii pysyä samana kuin ympäristössä. Silloin lämpötila ei muutu.",
+          "correct": true,
+          "feedback": "Oikein. Boylen laki pätee, kun lämpötila ei muutu. Nopea puristus lämmittäisi kaasua."
+        },
+        {
+          "text": "Jotta kaasua tulisi lisää.",
+          "feedback": "Kaasun määrä ei muutu, kun ruisku on suljettu."
+        },
+        {
+          "text": "Jotta paine ei muuttuisi.",
+          "feedback": "Paine kasvaa, kun tilavuus pienenee. Sen kuuluukin muuttua."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** Boylen laki $p_1V_1 = p_2V_2$ pätee, kun lämpötila ja kaasun määrä eivät muutu.",
+        "**Päättely:** Nopea puristus lämmittäisi kaasun. Hidas puristus antaa lämmön siirtyä pois, joten lämpötila pysyy samana kuin ympäristössä.",
+        "**Päätelmä:** Mäntää painetaan hitaasti, jotta lämpötila pysyy samana."
+      ]
+    },
+    {
+      "id": "p-12",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy3-10"
+      ],
+      "nimi": "Kaasun paine astiassa",
+      "kysymys": "Astiassa on $0{,}50\\,\\text{mol}$ ideaalikaasua. Lämpötila on $300\\,\\text{K}$ ja astian tilavuus $10{,}0\\,\\text{l}$. Laske kaasun paine kilopascaleina.",
+      "answer": 124.65,
+      "unit": "kPa",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 124650,
+          "feedback": "Tämä on paine pascaleina. Vastaus pyydettiin kilopascaleina."
+        },
+        {
+          "value": 0.12465,
+          "feedback": "Tilavuutta ei muutettu kuutiometreiksi. $10{,}0\\,\\text{l} = 0{,}0100\\,\\text{m}^3$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $n = 0{,}50\\,\\text{mol}$, $T = 300\\,\\text{K}$ ja $V = 10{,}0\\,\\text{l}$. Kysytään paine $p$.",
+        "**Periaate:** Käytetään tilanyhtälöä $pV = nRT$. Siitä $p = \\dfrac{nRT}{V}$.",
+        "**Muunnos:** $V = 10{,}0\\,\\text{l} = 0{,}0100\\,\\text{m}^3$.",
+        "**Sijoitus:** $p = \\dfrac{0{,}50\\,\\text{mol} \\cdot 8{,}31\\,\\text{J/(mol}\\cdot\\text{K)} \\cdot 300\\,\\text{K}}{0{,}0100\\,\\text{m}^3} = 124\\,650\\,\\text{Pa} \\approx 125\\,\\text{kPa}$.",
+        "**Järkevyys:** Paine on vähän ilmanpainetta suurempi. Se sopii pieneen kaasumäärään."
+      ]
+    },
+    {
+      "id": "p-13",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-10"
+      ],
+      "figure": "fy3-10/mole-masses",
+      "nimi": "Hiilidioksidin massa",
+      "kysymys": "Kuvassa on kolmen kaasun moolimassat. Laske $2{,}50\\,\\text{mol}$ hiilidioksidia painon eli massan suuruus grammoina.",
+      "answer": 110.0,
+      "unit": "g",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 44.0,
+          "feedback": "Tämä on yhden moolin massa. Kaasua on $2{,}50\\,\\text{mol}$. Kerro luku ainemäärällä."
+        },
+        {
+          "value": 17.6,
+          "feedback": "Jaoit moolimassan ainemäärällä. Massa saadaan kertomalla: $m = nM$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvan lukeminen:** Hiilidioksidin moolimassa on $M = 44{,}0\\,\\text{g/mol}$.",
+        "**Periaate:** Ainemäärä on $n = m/M$. Siitä $m = nM$.",
+        "**Sijoitus:** $m = 2{,}50\\,\\text{mol} \\cdot 44{,}0\\,\\text{g/mol} = 110\\,\\text{g}$.",
+        "**Järkevyys:** Kaksi ja puoli moolia on yhtä moolia noin kaksi ja puoli kertaa painavampi."
+      ]
+    },
+    {
+      "id": "p-14",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-11"
+      ],
+      "figure": "fy3-11/pv-isobaari",
+      "nimi": "Laajenemistyö kuvaajasta",
+      "kysymys": "Kuvaaja näyttää sylinterissä olevan kaasun paineen tilavuuden funktiona. Kaasu laajenee, ja paine pysyy samana. Laske työ, jonka kaasu tekee.",
+      "answer": 750.0,
+      "unit": "J",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 250,
+          "feedback": "Tämä on paine kilopascaleina. Työ on paine kertaa tilavuuden muutos."
+        },
+        {
+          "value": 1000,
+          "feedback": "Käytit loppuarvoa $4{,}0\\,\\text{l}$. Työhön tarvitaan tilavuuden muutos $\\Delta V = V_2 - V_1$."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** Paine on $p = 250\\,\\text{kPa}$. Tilavuus kasvaa arvosta $1{,}0\\,\\text{l}$ arvoon $4{,}0\\,\\text{l}$, joten $\\Delta V = 3{,}0\\,\\text{l}$.",
+        "**Periaate:** Kun paine pysyy samana, kaasun tekemä työ on $W_\\text{k} = p\\Delta V$. Se on kuvaajan alle jäävän suorakulmion ala.",
+        "**Muunnos:** $3{,}0\\,\\text{l} = 3{,}0\\cdot 10^{-3}\\,\\text{m}^3$ ja $250\\,\\text{kPa} = 2{,}5\\cdot 10^{5}\\,\\text{Pa}$.",
+        "**Sijoitus:** $W_\\text{k} = 2{,}5\\cdot 10^{5}\\,\\text{Pa} \\cdot 3{,}0\\cdot 10^{-3}\\,\\text{m}^3 = 750\\,\\text{J}$.",
+        "**Järkevyys:** Laajeneva kaasu tekee työtä, joten tulos on positiivinen."
+      ]
+    },
+    {
+      "id": "p-15",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-5",
+        "fy3-11"
+      ],
+      "nimi": "Kaasun sisäenergian muutos",
+      "kysymys": "Kaasu saa lämpöä $500\\,\\text{J}$. Kaasu laajenee ja tekee työn $W_\\text{k} = 300\\,\\text{J}$. Laske kaasun sisäenergian muutos.",
+      "answer": 200.0,
+      "unit": "J",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 800,
+          "feedback": "Laskit lämmön ja työn yhteen. Kaasun tekemä työ vie energiaa pois, joten se vähennetään."
+        },
+        {
+          "value": -200,
+          "feedback": "Vähensit väärin päin. Sisäenergian muutos on $Q - W_\\text{k}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** Kaasu saa lämpöä $Q = 500\\,\\text{J}$ ja tekee työn $W_\\text{k} = 300\\,\\text{J}$. Kysytään $\\Delta U$.",
+        "**Periaate:** Lämpöopin 1. pääsääntö on $\\Delta U = Q - W_\\text{k}$. Kaasun tekemä työ vie energiaa pois.",
+        "**Sijoitus:** $\\Delta U = 500\\,\\text{J} - 300\\,\\text{J} = 200\\,\\text{J}$.",
+        "**Järkevyys:** Kaasu sai enemmän energiaa kuin se luovutti työnä. Siksi sisäenergia kasvaa."
+      ]
+    },
+    {
+      "id": "p-16",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-11"
+      ],
+      "nimi": "Koneen hyötysuhde",
+      "kysymys": "Lämpövoimakone ottaa yhdessä kierroksessa lämpöä $Q_1 = 2000\\,\\text{J}$. Kone tekee työn $W_\\text{k} = 500\\,\\text{J}$. Laske koneen hyötysuhde prosentteina.",
+      "answer": 25.0,
+      "unit": "%",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.25,
+          "feedback": "Tämä on hyötysuhde ilman prosenttia. Kerro luku sadalla."
+        },
+        {
+          "value": 400,
+          "feedback": "Jaoit lämmön työllä. Hyötysuhde on työ jaettuna otetulla lämmöllä."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $Q_1 = 2000\\,\\text{J}$ ja $W_\\text{k} = 500\\,\\text{J}$. Kysytään hyötysuhde $\\eta$.",
+        "**Periaate:** Hyötysuhde kertoo, kuinka suuri osa otetusta lämmöstä muuttuu työksi: $\\eta = W_\\text{k}/Q_1$.",
+        "**Sijoitus:** $\\eta = \\dfrac{500\\,\\text{J}}{2000\\,\\text{J}} = 0{,}25 = 25\\,\\%$.",
+        "**Järkevyys:** Tulos on alle $100\\,\\%$. Lämpövoimakoneella niin pitää olla."
+      ]
+    },
+    {
+      "id": "p-17",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-10"
+      ],
+      "figure": "fy3-10/paine-ja-tekijat",
+      "nimi": "Kaksi muutosta yhtä aikaa",
+      "kysymys": "Kuvassa paine kaksinkertaistuu, kun hiukkasia on kaksi kertaa enemmän tai kelvinlämpötila on kaksinkertainen. Mitä paineelle tapahtuu, kun sekä hiukkasia että kelvinlämpötila ovat kaksinkertaiset ja tilavuus pysyy samana?",
+      "choices": [
+        {
+          "text": "Paine on nelinkertainen.",
+          "correct": true,
+          "feedback": "Oikein. Tilanyhtälön mukaan $p = nRT/V$. Kun $n$ ja $T$ kaksinkertaistuvat, paine kasvaa tekijällä $2 \\cdot 2 = 4$."
+        },
+        {
+          "text": "Paine on kaksinkertainen.",
+          "feedback": "Kumpikin muutos kaksinkertaistaa paineen. Yhdessä ne kasvattavat painetta enemmän."
+        },
+        {
+          "text": "Paine pysyy samana.",
+          "feedback": "Kumpikin muutos kasvattaa painetta. Ne eivät kumoa toisiaan."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvan lukeminen:** Kuvassa $2N$ antaa paineen $2p$ ja $2T$ antaa paineen $2p$.",
+        "**Periaate:** $p = nRT/V$. Paine on suoraan verrannollinen sekä $n$:ään että $T$:hen.",
+        "**Päätelmä:** $p_2 = 2 \\cdot 2 \\cdot p = 4p$."
+      ]
+    },
+    {
+      "id": "p-18",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "communication"
+      ],
+      "min": 1,
+      "review": [
+        "fy3-11"
+      ],
+      "nimi": "Miksi hyötysuhde on alle sata prosenttia",
+      "kysymys": "Miksi lämpövoimakoneen hyötysuhde on aina alle $100\\,\\%$?",
+      "choices": [
+        {
+          "text": "Osa otetusta lämmöstä pitää antaa kylmempään ympäristöön lämpönä $Q_2$. Siksi työ on pienempi kuin $Q_1$.",
+          "correct": true,
+          "feedback": "Oikein. Yhdessä kierroksessa $W_\\text{k} = Q_1 - Q_2$, ja $Q_2$ on suurempi kuin nolla."
+        },
+        {
+          "text": "Kitka muuttaa kaiken ylimääräisen energian hukkaan.",
+          "feedback": "Vaikka kitkaa ei olisi, lämpö $Q_2$ pitää antaa pois."
+        },
+        {
+          "text": "Kone ei saa koko lämpöä $Q_1$ kaasuunsa.",
+          "feedback": "Kaasu saa koko lämmön $Q_1$. Raja tulee siitä, että osa lämmöstä pitää antaa pois."
+        }
+      ],
+      "ratkaisu": [
+        "**Periaate:** Yhdessä kierroksessa kaasun sisäenergia ei muutu. Siksi $W_\\text{k} = Q_1 - Q_2$.",
+        "**Päättely:** Kone toimii vain, kun lämpöä siirtyy kylmempään ympäristöön. Siksi $Q_2 > 0$.",
+        "**Päätelmä:** $W_\\text{k} < Q_1$, joten $\\eta = W_\\text{k}/Q_1 < 1$."
+      ]
+    },
+    {
+      "id": "p-19",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy3-4"
+      ],
+      "nimi": "Ruiskun paine",
+      "kysymys": "Ruiskun männän halkaisija on $1{,}8\\,\\text{cm}$. Mäntää painetaan voimalla $40\\,\\text{N}$. Laske nesteen paine kilopascaleina.",
+      "answer": 157.0,
+      "unit": "kPa",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 123.45679012,
+          "feedback": "Käytit halkaisijaa pinta-alana. Pinta-ala on ympyrän ala $A = \\pi r^2$. Säde $r$ on puolet halkaisijasta."
+        },
+        {
+          "value": 39.3,
+          "feedback": "Käytit halkaisijaa sädeksi. Säde on puolet halkaisijasta."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $d = 1{,}8\\,\\text{cm}$ ja $F = 40\\,\\text{N}$. Kysytään paine $p$.",
+        "**Periaate:** Paine on $p = F/A$. Männän pinta-ala on ympyrän ala $A = \\pi r^2$, ja $r = d/2$.",
+        "**Muunnos:** $d = 1{,}8\\,\\text{cm} = 0{,}018\\,\\text{m}$, joten $r = 0{,}0090\\,\\text{m}$.",
+        "**Sijoitus:** $A = \\pi (0{,}0090\\,\\text{m})^2 = 2{,}545\\cdot 10^{-4}\\,\\text{m}^2$. Siis $p = \\dfrac{40\\,\\text{N}}{2{,}545\\cdot 10^{-4}\\,\\text{m}^2} = 1{,}57\\cdot 10^{5}\\,\\text{Pa} \\approx 157\\,\\text{kPa}$.",
+        "**Järkevyys:** Ala on pieni, joten pieni voima antaa jo ilmanpainetta suuremman paineen."
+      ]
+    },
+    {
+      "id": "p-20",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "graph"
+      ],
+      "min": 5,
+      "review": [
+        "fy3-4"
+      ],
+      "figure": "fy3-4/two-liquids",
+      "nimi": "Nesteen B tiheys",
+      "kysymys": "Kuvaaja näyttää kahden nesteen paineen eri syvyyksillä. Lue kuvaajasta nesteen B paine syvyyksillä $0$ ja $10\\,\\text{m}$. Laske sitten nesteen B tiheys.",
+      "answer": 1529.05,
+      "unit": "kg/m³",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 1019.4,
+          "feedback": "Laskit nesteen A tiheyden. Neste B on kuvaajassa jyrkempi suora."
+        },
+        {
+          "value": 2548.41997961,
+          "feedback": "Käytit koko painetta $250\\,\\text{kPa}$. Tiheyteen tarvitaan vain paineen kasvu pinnasta."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** Nesteen B paine on pinnalla $100\\,\\text{kPa}$ ja syvyydellä $10\\,\\text{m}$ $250\\,\\text{kPa}$. Paineen kasvu on $\\rho g h = 250\\,\\text{kPa} - 100\\,\\text{kPa} = 150\\,\\text{kPa}$.",
+        "**Periaate:** $p = \\rho g h$, joten $\\rho = \\dfrac{p}{g h}$.",
+        "**Sijoitus:** $\\rho = \\dfrac{150\\,000\\,\\text{Pa}}{9{,}81\\,\\text{m/s}^2 \\cdot 10\\,\\text{m}} = 1529\\,\\text{kg/m}^3 \\approx 1530\\,\\text{kg/m}^3$.",
+        "**Järkevyys:** Neste B on vettä ($1000\\,\\text{kg/m}^3$) tiheämpi. Kuvaajassa sen suora on jyrkempi."
+      ]
+    },
+    {
+      "id": "p-21",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy3-9",
+        "fy3-10"
+      ],
+      "nimi": "Ilma lämpenee ja puristuu",
+      "kysymys": "Suljetussa sylinterissä on ilmaa $2{,}0\\,\\text{l}$. Paine on $101\\,\\text{kPa}$ ja lämpötila $20\\,{}^\\circ\\text{C}$. Kaasu puristetaan tilavuuteen $1{,}5\\,\\text{l}$, ja lämpötila nousee arvoon $60\\,{}^\\circ\\text{C}$. Laske kaasun uusi paine.",
+      "answer": 153.0,
+      "unit": "kPa",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 404.0,
+          "feedback": "Käytit celsiusasteita. Kaasun laskuissa lämpötila on kelvineinä."
+        },
+        {
+          "value": 134.66666667,
+          "feedback": "Huomioit vain tilavuuden. Myös lämpötilan nousu kasvattaa painetta."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $V_1 = 2{,}0\\,\\text{l}$, $p_1 = 101\\,\\text{kPa}$, $\\theta_1 = 20\\,{}^\\circ\\text{C}$, $V_2 = 1{,}5\\,\\text{l}$ ja $\\theta_2 = 60\\,{}^\\circ\\text{C}$. Kysytään $p_2$.",
+        "**Periaate:** Kaasun määrä pysyy samana, joten $\\dfrac{p_1V_1}{T_1} = \\dfrac{p_2V_2}{T_2}$. Siitä $p_2 = p_1\\dfrac{V_1}{V_2}\\dfrac{T_2}{T_1}$.",
+        "**Muunnos:** $T_1 = 293{,}15\\,\\text{K}$ ja $T_2 = 333{,}15\\,\\text{K}$. Litroja ei tarvitse muuttaa, koska tilavuuksien suhde on yksikötön.",
+        "**Sijoitus:** $p_2 = 101\\,\\text{kPa} \\cdot \\dfrac{2{,}0}{1{,}5} \\cdot \\dfrac{333{,}15}{293{,}15} = 153\\,\\text{kPa}$.",
+        "**Järkevyys:** Puristus ja lämpeneminen kasvattavat molemmat painetta. Tulos on suurempi kuin $101\\,\\text{kPa} \\cdot 2{,}0/1{,}5 = 135\\,\\text{kPa}$."
+      ]
+    },
+    {
+      "id": "p-22",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "graph"
+      ],
+      "min": 5,
+      "review": [
+        "fy3-10"
+      ],
+      "figure": "fy3-10/pt-suorat",
+      "nimi": "Kaasun A ainemäärä",
+      "kysymys": "Kuvassa on kahden samanlaisen jäykän astian kaasun paine kelvinlämpötilan funktiona. Astian tilavuus on $2{,}0\\,\\text{l}$. Lue kaasun A paine kuvaajasta lämpötilassa $400\\,\\text{K}$. Laske sen avulla kaasun A ainemäärä.",
+      "answer": 0.0602,
+      "unit": "mol",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 60.17,
+          "feedback": "Tilavuutta ei muutettu kuutiometreiksi. Tilanyhtälössä käytetään yksiköitä $\\text{Pa}$ ja $\\text{m}^3$."
+        },
+        {
+          "value": 0.0361,
+          "feedback": "Luit kaasun B paineen. Kaasu A on kuvan jyrkempi suora."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** Kaasun A paine on $100\\,\\text{kPa}$ lämpötilassa $400\\,\\text{K}$.",
+        "**Periaate:** $pV = nRT$. Siitä $n = \\dfrac{pV}{RT}$.",
+        "**Muunnos:** $p = 100\\,\\text{kPa} = 1{,}00\\cdot 10^{5}\\,\\text{Pa}$ ja $V = 2{,}0\\,\\text{l} = 2{,}0\\cdot 10^{-3}\\,\\text{m}^3$.",
+        "**Sijoitus:** $n = \\dfrac{1{,}00\\cdot 10^{5}\\,\\text{Pa} \\cdot 2{,}0\\cdot 10^{-3}\\,\\text{m}^3}{8{,}31\\,\\text{J/(mol}\\cdot\\text{K)} \\cdot 400\\,\\text{K}} = 0{,}0602\\,\\text{mol}$.",
+        "**Järkevyys:** Kaksi litraa kaasua ilmanpaineessa huoneenlämmössä on noin $0{,}08\\,\\text{mol}$. Tulos on samaa kokoluokkaa."
+      ]
+    },
+    {
+      "id": "p-23",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "experiment",
+        "graph"
+      ],
+      "min": 6,
+      "review": [
+        "fy3-13",
+        "fy3-3"
+      ],
+      "figure": "fy3-3/extrapolation-points",
+      "nimi": "Absoluuttisen nollapisteen arvio",
+      "kysymys": "Kuvassa ovat suljetun astian kaasun mittauspisteet $(\\theta, p)$. Jatka pisteisiin sovitettua suoraa, kunnes paine on nolla. Laske, missä celsiuslämpötilassa paine olisi nolla. Käytä kuvan ääripisteitä $0\\,{}^\\circ\\text{C}$ ja $100\\,{}^\\circ\\text{C}$.",
+      "answer": -272.7,
+      "unit": "°C",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": -100,
+          "feedback": "Silmämääräinen arvio ei vielä anna lukua. Laske suoran kulmakerroin ja ratkaise nollakohta."
+        },
+        {
+          "value": 272.7,
+          "feedback": "Merkki on väärä. Nollapaine on celsiusasteikon nollan alapuolella."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvaajan lukeminen:** Ääripisteet ovat $(0\\,{}^\\circ\\text{C};\\ 75\\,\\text{kPa})$ ja $(100\\,{}^\\circ\\text{C};\\ 102{,}5\\,\\text{kPa})$.",
+        "**Periaate:** Pisteet ovat suoralla $p = a\\theta + b$. Kulmakerroin on $a = \\dfrac{\\Delta p}{\\Delta\\theta} = \\dfrac{27{,}5\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = 0{,}275\\,\\text{kPa/}^\\circ\\text{C}$ ja $b = 75\\,\\text{kPa}$.",
+        "**Ratkaisu:** $p = 0$, kun $\\theta = -\\dfrac{b}{a} = -\\dfrac{75\\,\\text{kPa}}{0{,}275\\,\\text{kPa/}^\\circ\\text{C}} = -272{,}7\\,{}^\\circ\\text{C} \\approx -273\\,{}^\\circ\\text{C}$.",
+        "**Järkevyys:** Tulos on lähellä arvoa $-273{,}15\\,{}^\\circ\\text{C}$. Se on kaasumallin ennuste. Oikea kaasu tiivistyy nesteeksi ennen sitä."
+      ]
+    },
+    {
+      "id": "p-24",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 6,
+      "review": [
+        "fy3-10"
+      ],
+      "nimi": "Ilman massa huoneessa",
+      "kysymys": "Huoneen mitat ovat $4{,}0\\,\\text{m} \\times 5{,}0\\,\\text{m} \\times 2{,}5\\,\\text{m}$. Ilmanpaine on $101\\,\\text{kPa}$ ja lämpötila $20\\,{}^\\circ\\text{C}$. Ilman moolimassa on $29{,}0\\,\\text{g/mol}$. Laske huoneen ilman massa.",
+      "answer": 60.1,
+      "unit": "kg",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 60117,
+          "feedback": "Tämä on massa grammoina, koska moolimassa on yksikössä $\\text{g/mol}$. Jaa tuhannella, niin saat kilogrammat."
+        },
+        {
+          "value": 881.2,
+          "feedback": "Käytit lämpötilaa $20$ kelvineinä. Celsiusasteet pitää muuttaa kelvineiksi: $293{,}15\\,\\text{K}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $V = 4{,}0 \\cdot 5{,}0 \\cdot 2{,}5\\,\\text{m}^3 = 50\\,\\text{m}^3$, $p = 101\\,\\text{kPa}$, $T = 293{,}15\\,\\text{K}$ ja $M = 29{,}0\\,\\text{g/mol} = 0{,}0290\\,\\text{kg/mol}$. Kysytään massa $m$.",
+        "**Periaate:** Käytetään $pV = nRT$ ja $n = m/M$. Siitä $m = \\dfrac{pVM}{RT}$.",
+        "**Muunnos:** $p = 101\\,\\text{kPa} = 1{,}01\\cdot 10^{5}\\,\\text{Pa}$.",
+        "**Sijoitus:** $m = \\dfrac{1{,}01\\cdot 10^{5}\\,\\text{Pa} \\cdot 50\\,\\text{m}^3 \\cdot 0{,}0290\\,\\text{kg/mol}}{8{,}31\\,\\text{J/(mol}\\cdot\\text{K)} \\cdot 293{,}15\\,\\text{K}} = 60{,}1\\,\\text{kg}$.",
+        "**Järkevyys:** Ilman tiheys on noin $1{,}2\\,\\text{kg/m}^3$. Siksi $50\\,\\text{m}^3$ ilmaa painaa noin $60\\,\\text{kg}$."
+      ]
+    },
+    {
+      "id": "p-25",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "graph"
+      ],
+      "min": 4,
+      "review": [
+        "fy3-11"
+      ],
+      "figure": "fy3-11/heat-engine",
+      "nimi": "Luovutettu lämpö",
+      "kysymys": "Kuvan koneessa työ on $40\\,\\%$ otetusta lämmöstä $Q_1$. Samanlainen kone ottaa yhdessä kierroksessa lämpöä $Q_1 = 2{,}5\\,\\text{kJ}$. Laske kylmään ympäristöön luovutettu lämpö $Q_2$.",
+      "answer": 1.5,
+      "unit": "kJ",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 1.0,
+          "feedback": "Tämä on koneen tekemä työ $W_\\text{k}$. Kysytään luovutettu lämpö $Q_2 = Q_1 - W_\\text{k}$."
+        },
+        {
+          "value": 0.4,
+          "feedback": "Tämä on hyötysuhde ilman prosenttia. Laske ensin työ ja sitten luovutettu lämpö."
+        }
+      ],
+      "ratkaisu": [
+        "**Kuvan lukeminen:** Työ on $40\\,\\%$ lämmöstä $Q_1$, joten $\\eta = 0{,}40$. Nuolet: $Q_1 = 60$, $W_\\text{k} = 24$ ja $Q_2 = 36$ yksikköä.",
+        "**Periaate:** $W_\\text{k} = \\eta Q_1$. Yhdessä kierroksessa $Q_1 = W_\\text{k} + Q_2$. Siis $Q_2 = (1 - \\eta)Q_1$.",
+        "**Sijoitus:** $Q_2 = (1 - 0{,}40) \\cdot 2{,}5\\,\\text{kJ} = 1{,}5\\,\\text{kJ}$.",
+        "**Järkevyys:** Kuvassa $Q_2/Q_1 = 36/60 = 0{,}60$. Ja $0{,}60 \\cdot 2{,}5\\,\\text{kJ} = 1{,}5\\,\\text{kJ}$."
+      ]
+    },
+    {
+      "id": "p-26",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy3-5",
+        "fy3-11"
+      ],
+      "nimi": "Puristettu kaasu luovuttaa lämpöä",
+      "kysymys": "Kaasua puristetaan, ja paine pysyy arvossa $200\\,\\text{kPa}$. Kaasun tilavuus pienenee $3{,}0\\,\\text{l}$. Samalla kaasu luovuttaa ympäristöön lämpöä $400\\,\\text{J}$. Laske kaasun sisäenergian muutos.",
+      "answer": 200.0,
+      "unit": "J",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": -1000,
+          "feedback": "Käytit sekä työn että lämmön negatiivisina. Puristettaessa kaasuun tehty työ on positiivinen."
+        },
+        {
+          "value": -200,
+          "feedback": "Vähensit työn lämmöstä. Puristustyö kasvattaa sisäenergiaa: $\\Delta U = Q + W$."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $p = 200\\,\\text{kPa}$, $\\Delta V = 3{,}0\\,\\text{l}$ ja $Q = -400\\,\\text{J}$, koska kaasu luovuttaa lämpöä. Kysytään $\\Delta U$.",
+        "**Periaate:** Lämpöopin 1. pääsääntö on $\\Delta U = Q + W$. Tässä $W$ on kaasuun tehty työ, ja puristettaessa $W = p\\Delta V$.",
+        "**Muunnos:** $W = 2{,}0\\cdot 10^{5}\\,\\text{Pa} \\cdot 3{,}0\\cdot 10^{-3}\\,\\text{m}^3 = 600\\,\\text{J}$.",
+        "**Sijoitus:** $\\Delta U = -400\\,\\text{J} + 600\\,\\text{J} = 200\\,\\text{J}$.",
+        "**Järkevyys:** Kaasuun tehtiin enemmän työtä kuin se luovutti lämpönä. Siksi sisäenergia kasvaa."
+      ]
+    },
+    {
+      "id": "p-27",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 5,
+      "review": [
+        "fy3-15"
+      ],
+      "nimi": "Voimalaitoksen hukkalämpö",
+      "kysymys": "Voimalaitos käyttää polttoainetta teholla $500\\,\\text{MW}$. Laitoksen hyötysuhde on $38\\,\\%$. Laske teho, jolla energiaa siirtyy lämpönä ympäristöön.",
+      "answer": 310.0,
+      "unit": "MW",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 190,
+          "feedback": "Tämä on sähköteho. Kysytään ympäristöön siirtyvä teho eli polttoaineen tehosta jäljelle jäävä osa."
+        },
+        {
+          "value": 0.62,
+          "feedback": "Tämä on lämpönä siirtyvä osuus lukuna. Kerro se polttoaineen teholla."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $P_\\text{polttoaine} = 500\\,\\text{MW}$ ja $\\eta = 38\\,\\%$. Kysytään teho, jolla energiaa siirtyy lämpönä ympäristöön, $P_\\text{lämpö}$.",
+        "**Periaate:** Sähköteho on $P_\\text{sähkö} = \\eta P_\\text{polttoaine}$. Energia säilyy, joten loppu siirtyy lämpönä: $P_\\text{lämpö} = (1 - \\eta)P_\\text{polttoaine}$.",
+        "**Sijoitus:** $P_\\text{lämpö} = (1 - 0{,}38) \\cdot 500\\,\\text{MW} = 310\\,\\text{MW}$.",
+        "**Järkevyys:** Sähköä saadaan $190\\,\\text{MW}$. Yhteensä $190\\,\\text{MW} + 310\\,\\text{MW} = 500\\,\\text{MW}$."
+      ]
+    },
+    {
+      "id": "p-28",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 3,
+      "review": [
+        "fy3-11"
+      ],
+      "nimi": "Tarvittava lämpö",
+      "kysymys": "Lämpövoimakoneen hyötysuhde on $25\\,\\%$. Koneen halutaan tekevän yhdessä kierroksessa työn $W_\\text{k} = 300\\,\\text{J}$. Laske lämpö $Q_1$, jonka koneen täytyy ottaa kierroksessa.",
+      "answer": 1200.0,
+      "unit": "J",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 75,
+          "feedback": "Kerroit työn hyötysuhteella. Lämpö lasketaan jakamalla työ hyötysuhteella."
+        },
+        {
+          "value": 300,
+          "feedback": "Tämä on koneen tekemä työ, ei otettu lämpö. Otetun lämmön pitää olla työtä suurempi."
+        }
+      ],
+      "ratkaisu": [
+        "**Annettu ja kysytty:** $\\eta = 25\\,\\% = 0{,}25$ ja $W_\\text{k} = 300\\,\\text{J}$. Kysytään $Q_1$.",
+        "**Periaate:** $\\eta = W_\\text{k}/Q_1$. Siitä $Q_1 = W_\\text{k}/\\eta$.",
+        "**Sijoitus:** $Q_1 = \\dfrac{300\\,\\text{J}}{0{,}25} = 1200\\,\\text{J}$.",
+        "**Järkevyys:** Vain neljäsosa lämmöstä tekee työtä. Siksi lämpöä tarvitaan nelinkertainen määrä työhön nähden."
+      ]
+    }
+  ]
+}

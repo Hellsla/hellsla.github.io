@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d7265e8dd01289a8
+CONTENT-HASH: 2bf2f4310644d079
 
 ## Blocking
 
 ## Polish
-- [Minor] Fig 5 (putket) at 390 px — the labels f_1, f_2, f_3 and L = ... are small; legible but near the lower limit. Optional larger type.
-- [Minor] Sim at 390 px — Käyttöohje / Mallin oletukset / Laskennan selitys wrap to two rows; fine, optional.
+- [Minor] sim at 1280 px (fy5-13-lab-1280) — the apparatus picture occupies the left two thirds of the panel and leaves the right third empty (pre-existing proportion, not caused by this diff) — optionally centre or widen the apparatus.
 
 ## Checked
-- Delta: sim.js removed the canvas-legend note line (Sininen: poikkeama nyt, ...). Opened sim-390 and sim-1280: canvas, graph axes (A in mm, f in Hz), readouts, controls and closed boxes render cleanly, no clipping, no empty gap where the note was.
-- Four picture files (hero, kieli, putket, solmut) are teacher-approved: opened top-390 (hero) and fig-1 to fig-5 at 390 px; all legible, labels in LaTeX style, S/K markers, tulevaa/heijastunut/summa legend, n = 1..3 and tube diagrams consistent, nothing clipped.
-- Not opened: example, stage and exercise captures (unchanged by the diff).
+- delta (simulation graphics only): opened fy5-13-sim-t50-390, fy5-13-lab-1280 and docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-13-ennen-jalkeen.png (string, open pipe, closed pipe, before/after at 360, 390 and 1280 px).
+- New shading (steel, glass, wood, pulley, soft light, panel shadow, pale rim on curves) keeps the flat-textbook look. The curve, nodes K/S labels, L dimension, air-column dots and the graph's marker ring are all clearer or unchanged. Palette and blue-for-displacement are kept. Nothing is clipped or overlapped, and the labels are still LaTeX.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

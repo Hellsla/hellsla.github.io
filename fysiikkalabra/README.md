@@ -1,7 +1,7 @@
 # Ruukkilabra (Fysiikkalabra)
 
 The site is called **Ruukkilabra**, subtitle *Lukion fysiikka* / *Upper secondary physics* (teacher 2026-10-29); the
-folder, the URL and the scripts keep the old working name fysiikkalabra. Logos: `assets/shared/brand/`.
+folder, the URL and the scripts keep the old working name fysiikkalabra. Logos: `assets/shared/brand/`. Course share images (Open Graph, 1200×630; work queue 75.S1): a course's `share` in `local-courses.json` names the image, alt text, locale and pages; `scripts/jakokuva_tsc.py` draws TSC's `tsc-jakokuva.png` (navy and pink, no people, text, names or logos); `scripts/test_share.py` checks it. New images for the teacher: `assets/shared/brand/tsc-jakokuva.png`. Reviews of that image (B 366, 2026-12-11): visual PASS on the final version (first version FAIL: detached fins, no flame, rocket off the orbit, stray ellipse; redrawn); pedagogy PASS and science PASS on the first version (the redraw only adds a flame and puts the rocket on the orbit; a decorative image, not to be reused as an orbit figure).
 
 A digital textbook for Finnish upper-secondary physics (LOPS 2019): theory, p5.js simulations and exercises,
 written and reviewed with Claude Code agents, published from the site that CI builds (the `site` artifact; `site/` is no longer committed, work queue 0g PR 3) at
@@ -82,13 +82,13 @@ whose reviews went stale is left out of the build with a WARNING (a CI annotatio
 On a pull request the browser steps (simulations, inquiry tests, layout at eight widths) test only the pages the change
 can alter (teacher 2026-11-01): `python scripts/ci_scope.py origin/main` prints them, or `full` when a shared file
 (scripts, templates, shared site files, configuration, interface texts, the visual baseline, the workflow) changed. Its
-docstring is the mapping. Main, the weekly run and a manual run (`workflow_dispatch`) test everything.
+docstring is the mapping. A push to `main` is scoped like a pull request against the last commit of `main` whose run passed, except that a shared change tests everything there (work queue 83.3); the nightly run (01:30 UTC) and a manual run (`workflow_dispatch`) test everything.
 
 ## Publishing at ruukkilab.fi
 Teacher 2026-11-04: the source stays in this repository, and the public repository `Hellsla/ruukkilabra` holds only
 the published copy, served by its GitHub Pages (branch `main`, folder `/`, custom domain `ruukkilab.fi`).
 `.github/workflows/ruukkilabra-deploy.yml` runs when `fysiikkalabra-ci` has passed on a main commit (a merged pull
-request, the weekly run or a manual run; never a pull request's own run). It takes the `site` artifact of that CI run (a manual run builds the commit itself),
+request, the nightly run or a manual run; never a pull request's own run). It takes the `site` artifact of that CI run (a manual run builds the commit itself),
 puts it at the root of the publishing repository, adds the read-aloud models of `Hellsla/ruukkilabra-models`
 (`supertonic3-v1/`, `ort/`) under `models/`, and pushes. The published repository's `.source-sha` names the live commit; an older commit is never published over a newer one. A rollback is
 the manual run with the input `sha`. A manual run (Actions → ruukkilabra-deploy → Run workflow) publishes the newest main
@@ -336,3 +336,39 @@ figure (`figcat.source_slice`), so only a change to that figure stales the revie
 words come from the owner's `content/<lang>/…/figures.json`, its decimal sign from `lang/<lang>.json`.
 `python scripts/test_figcat.py` tests all of this.
 
+## FY9 heat map (work queue 69.2)
+The coach page `FY9-valmentaja.html` has a section *Harjoittele*: 16 units × 6 competencies (`templates/valmentaja.js` `showHeat`, styles `.coach-heat*` in `templates/site.css`, texts `coach.heat_*`, `coach.tier_*`, `coach.open_pack` in `lang/`). A cell is the state `flCoach.cells` already computes (mark, word and colour, never colour alone); opening it shows the pack: the unit's tasks of that competency by tier (Rutiini, Perus, YO-tyyli) and *Avaa paketti* (the easiest task not yet tried). Nothing is stored or sent; the grid is one tab stop with arrow-key movement. Tests: `scripts/test_valmentaja_coach.py` (heat map cases, 360 and 1280 px, three languages). Captures (example log, not real data): `docs/audits/2026-12-11-fy9-lampokartta/lampokartta-360.png` and `lampokartta-1280.png`.
+
+![360 px](docs/audits/2026-12-11-fy9-lampokartta/lampokartta-360.png)
+![1280 px](docs/audits/2026-12-11-fy9-lampokartta/lampokartta-1280.png)
+
+Review log (69.2): visual PASS; pedagogy FAIL on the first version (the done state only by colour, abbreviations at 360 px unreadable), fixed (✓ and hidden "Tehty", the full name of the focused or open cell above the grid, *Avaa paketti* under the heading with the named first task, tasks by minutes), then pedagogy PASS on the second round.
+For the teacher: the Harjoittele state was a yellow cell with "!" in the approved mockup; the pedagogy reviewer found it pressuring. Chosen instead: the mark "→" and a paler yellow, same information (mark, word, colour). New texts to read: "N tehtävää" (`heat_n`), the short column and row names (`heat_comp`, `heat_unit`), "Tehty" reused from `path_done`. The pack stands under the grid also at 1280 px (one 38 rem reading column), not beside it as in the mockup. The older *Osaamisalueet* box is kept; whether it stays is the coordinator's decision.
+
+## FY9 task library (work queue 69.4)
+`yo-sekoitin.html` (the task mixer) is now the searchable library. The list is empty, with a one-line prompt, until a search word is typed, a filter (module, competency, task type, level) is chosen, *Arvo kolme tehtävää* is pressed or *Näytä kaikki* is pressed; then 10 tasks show, easiest level first, and *Näytä 10 lisää* adds 10 more. The FY9 short tasks (the coach index: tiers 1–3, bank tasks) are not in the page: one light JSON part per unit (`valmentaja/kirjasto/<unit>.json`, `mixer.write_shards`, at most 60 kB each, 182 tasks in all) is fetched by `templates/invfilter.js` on the first search or filter, never with the page. Nothing is stored and the search word is in no request. The long tasks stay in the page as before. If a part cannot be fetched (page opened from a file) the count line says so and the embedded tasks still search. `scripts/test_kirjasto.py` (CI) checks the parts, the lazy loading, 10 at a time, keyboard, no storage and 360/1280 px.
+
+![empty, 360 px](docs/audits/2026-12-11-fy9-kirjasto/tyhja-360.png)
+![after a filter, 360 px](docs/audits/2026-12-11-fy9-kirjasto/haku-360.png)
+![empty, 1280 px](docs/audits/2026-12-11-fy9-kirjasto/tyhja-1280.png)
+![after a filter, 1280 px](docs/audits/2026-12-11-fy9-kirjasto/haku-1280.png)
+
+Review log (69.4): pedagogy PASS, visual PASS (both from the screenshots and the code, first round).
+For the teacher (new texts, fi, fi-easy, en; not in the approved list of the plan): `mixer.tier` "Taso", `mixer.prompt` "Kirjoita hakusana tai valitse suodatin, niin tehtävät näkyvät tässä.", `mixer.more` "Näytä 10 lisää", `mixer.fail` "Tehtäviä ei voitu ladata. Avaa sivu sen verkko-osoitteesta ja yritä uudelleen."; the level names reuse *Rutiini · Perus · YO-tyyli* (`coach.tier_*`) and "~N min". Reviewers' suggestions that need your word (general UI line): (1) in the library *Perus* is level 2 while in the chapters *Perus* is level 1, so a clarifying word may be wanted; (2) *Näytä kaikki* (the form's old reset text, now "list everything, 10 at a time") could be *Selaa kirjastoa*; (3) the lead text names only module, competency and task type, not search or level; (4) the count line scrolls out of sight on a long list, a count beside the button would need a new text. Content, not code: many diagnostic tasks are titled "Lähtötaso N: …", so the first rows look alike; the unit name shows under each title.
+
+## FY9 difficulty ladders and one task at a time (work queue 69.3)
+Two sections of the coach page `FY9-valmentaja.html`, both views of the log the coach already keeps (`ruukkilabra:fy9-valmentaja`, `{v:1, log}`; the only other keys are the settings `fy9-tavoite`, `fy9-polku` and the exam key `fy9-koetila`, all this device only and carried by the whole-work file). **Nothing new is stored, sent or tracked**: the ladder and the card are pure functions of the log, the task index and the day (`flCoach.ladder`, `flCoach.nextOne` in `templates/valmentaja.js`), and a skipped task lives in the page's memory only, gone at the next load.
+- **Ladder** (inside *Harjoittele*, under the pack): a topic choice and a card for each tier the topic has, Rutiini · Perus · YO-tyyli (tier 1, 2, 3 of the index; a task with no tier counts as Perus). A rung is five tasks of the tier answered **right at the first attempt** (automatically checked tasks, log result ok; a hint opened first does not take it away; own assessments and later attempts do not count). Five right makes the next tier the current one (highlighted); fewer or wrong answers never lower anything, nothing is locked and every card has its own link (*Jatka* on the current tier, *Aloita* on the others).
+- **One at a time** (section *Seuraava tehtävä*, between *Seuraavaksi* and *Harjoittele*): the first of `recommend`, except that a task above the topic's current rung is replaced by an untried task of the current tier; the counter *Tehtävä n / 5* counts today's first attempts (after five: *Tehtävä n*), the bar the same, one reason from the fixed list; *Ohita* takes the next one, *Aloita* opens the task on its page (the task cards are the same as before). No points, no percentages.
+- Tests: `scripts/test_valmentaja_coach.py` (golden cases of the ladder and the card, then the pages in fi, en, fi-easy at 360 and 1280 px, controls 44 px, no storage write, no request). Captures (example log, not real data): `docs/audits/2026-12-11-fy9-portaat/portaat-360.png`, `portaat-1280.png`, `yksi-kerrallaan-360.png`, `yksi-kerrallaan-1280.png`.
+
+![ladder 360 px](docs/audits/2026-12-11-fy9-portaat/portaat-360.png)
+![ladder 1280 px](docs/audits/2026-12-11-fy9-portaat/portaat-1280.png)
+![one at a time 360 px](docs/audits/2026-12-11-fy9-portaat/yksi-kerrallaan-360.png)
+![one at a time 1280 px](docs/audits/2026-12-11-fy9-portaat/yksi-kerrallaan-1280.png)
+
+For the teacher: texts that are in the approved plan (B 323): *Harjoittele*, Rutiini · Perus · YO-tyyli, *Seuraava tehtävä*, *Tehtävä 2 / 5*; the sentence "Väärä vastaus ei laske tasoa …" is left out as allowed. Texts that are **not** in the plan and need your reading (fi, fi-easy, en in `lang/`, keys `coach.*`): *Aloita* (`one_go`, "Start"), *Ohita* (`skip`, "Skip"), *Jatka* (`cont`, "Continue"), *n/5 oikein* (`right_n`, "n/5 right"), *Tehtävä n* (`one_more`, "Task n", after five tasks in a day). The mockup's "TASO 1" labels and the one-line level descriptions were left out (UI line: less text); the topic is chosen from a select (16 topics) instead of chips. The mockup's *Tarkista* button became *Aloita*, because the task is answered on its own page, as before. The card and the older three-task list *Seuraavaksi* can differ (the card follows the ladder); whether the list stays is the coordinator's and the teacher's decision.
+
+Review log (69.3): pedagogy PASS and visual PASS, no Major findings. Fixed from the Minor ones: focus goes to the heading when Ohita uses up the proposals, a static `aria-live` on the card, the topic in the names of the ladder's select and links. Left as they are, for the teacher: the card's counter (*Tehtävä n / 5*, today's tasks) and the ladder's *n/5 oikein* are two different fives; *Aloita* also stands on tiers already worked on.
+
+Bank tasks and the coach (work queue 69.7, done): every reviewed bank (`content/<lang>/FY9/pankki/`, three PASS reviews, a file in every language) has its page `<unit>-pankki.html` (`build.py build_pankki`; fi, en, fi-easy, in the languages the unit is published in; one card per task, anchor `#p-N`, the same renderers, checks and evidence log as a unit's own short tasks, key `<unit>#p-N`; a choice task's solution opens after Vastaa, a number task's after Tarkista; no new interface text). The coach's index takes the bank (`pankki.PAGES` True, `valmentaja.build`), and with it the recommendations, the heat map pack, the ladders and the library, so no link ends in a missing page (`test_pankki.py` part 6 and `test_valmentaja.py` check every href against the built pages). Setting `pankki.PAGES` False takes the banks out of the index and the pages out of the site together. `valmentaja.py check` and `report` still read every bank (drafts).

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b542695c96818401
+CONTENT-HASH: ff67e720992b63fb
+SCOPE: delta added-exercise from b542695c96818401 base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- solutions.md:272 (tea water, Reasonableness): $0.25\,\text{kg}$ of water heated from room temperature ($20\,^\circ\text{C}$) to boiling takes $4190 \cdot 0.25 \cdot 80\,\text{J} \approx 84\,\text{kJ}$. "About $90\,\text{kJ}$" holds only from about $15\,^\circ\text{C}$. Consider "about $80$–$90\,\text{kJ}$". The order-of-magnitude conclusion is right either way (C). The number is given without $Q = cm\Delta T$, so FY3's formula is not brought in.
-- solutions.md:241 (fy2-2-L3-05): the symbol $H$ and "burnt fat" remain (my earlier polish, level C). The task's new "pure fat" is right, and it makes the $37\,\text{MJ/kg}$ value fit better.
+- content/en/FY2/fy2-2/exercises/exercises.json (fy2-2-L1-12, option 10^6) — "the unit kcal was taken as one kilojoule" is right, but the closing "which already belongs to the next power of ten" could state the rule used (factor 8.4 above 3) as the correct option's feedback does (C).
 
 ## Checked
-- I ran the hash `--exercises --lang en` at the start and at the end, and both times it was b542695c96818401.
-- exercises.json fy2-2-L3-05: the only change is "pure fat". $37\,\text{MJ/kg}$ is the energy content of pure fat, so it is correct. My recomputation gives $(11.45 - 10.35) \cdot 30 : 37 = 0.892\,\text{kg}$. That agrees with answers.py and the solution (0.89 kg).
-- solutions.md, Olkiluoto 3 units: the added sentence is true. Six units cover the consumption only on average, because of peak demand and maintenance outages. $790 : 140 = 5.64$, so 6 units, unchanged.
-- solutions.md, tea water: the new reasonableness check is a real physical check, unlike the old kettle-time check. The $100\,\text{kJ}$ answer is unchanged, and it is the right order of magnitude (see Polish).
-- No guardrail break (A or B) is introduced by the diff, and nothing in it goes beyond FY2's scope.
+- Hash ff67e720992b63fb at the start and the end. Delta judged: fy2-2-L1-12 only.
+- Recomputed in one script: 1800 / 2000 / 2500 kcal × 1000 × 4.1868 J = 7.5e6 / 8.37e6 / 1.05e7 J, all 10^7 J; agrees with answers.py and the key.
+- Distractors: calorie 8.4e3 J → 10^4; kJ 2.0e6 J → 10^6; MJ 2.0e9 J → 10^9. Each feedback's error and number correct; exactly one option correct.
+- 1 cal = 4.1868 J is MAFY's (international table) calorie; 1 kcal = 1000 cal right.
+- "One small battery": 8.4 kJ is below the AA battery's 10 kJ the set uses in L1-05, so consistent.
+- Reasonableness consistent with the set's "a day's food about 10 MJ" (L1-02). Food energy is a label value, no guardrail break (food vs fuel wording not touched).
+- Solution complete; inside FY2 (joule, prefixes, conversion).

@@ -274,3 +274,20 @@ Toistot ja keskiarvo pienentävät satunnaisvirheen vaikutusta. Systemaattista v
 Massa on yhtälössä $m = \dfrac{F\,\Delta t}{\Delta v}$ tulo ja osamäärä. Siksi suhteellinen virhe suureessa $F$, $\Delta t$ tai $\Delta v$ aiheuttaa likimain yhtä suuren suhteellisen virheen massaan. Jos nopeuden muutokseksi luetaan $0{,}130\,\text{m/s}$, joka on $4\,\%$ liian suuri, massaksi tulee $77\,\text{kg}$ eli noin $4\,\%$ liian pieni.
 
 Järkevyys: $80\,\text{kg}$ on aikuisen ihmisen massan suuruusluokkaa, ja molemmat menetelmät antavat esimerkkiarvoilla saman tuloksen.
+
+## fy4-9-L2-10
+**Kysytty:** pysäyttävän keskimääräisen kokonaisvoiman $F$ suuruusluokka.
+**Periaate:** Putoamisessa vauhti kasvaa arvoon $v = \sqrt{2gh}$. Pysähtyessä liikemäärä muuttuu arvosta $mv$ nollaan, ja keskimääräinen kokonaisvoima on liikemäärän muutos aikayksikköä kohti, $F = \Delta p : \Delta t$.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Korkeus $h \approx 1{,}0\,\text{m}$ (annettu; järkevä väli $0{,}8\ldots1{,}2\,\text{m}$). Pysähtymisaika $\Delta t \approx 0{,}05\,\text{s}$ (annettu; järkevä väli $0{,}04\ldots0{,}06\,\text{s}$). Massa $m = 70\,\text{kg}$ (annettu). Putoamisessa vaikuttaa vain painovoima, joten $g = 9{,}81\,\text{m/s}^2$. Voima on pysähtymisen aikana vakio, ja kokonaisvoima on lattian tukivoiman ja painon summa.
+
+**Kaava symbolein.** $v = \sqrt{2gh}$, $p = mv$ ja $F = \dfrac{\Delta p}{\Delta t}$.
+
+**Arvio päässä.** $v \approx \sqrt{2 \cdot 10 \cdot 1} \approx 4{,}5\,\text{m/s}$ ja $p \approx 70 \cdot 4{,}5 \approx 310\,\text{kg}\cdot\text{m/s}$. Silloin $F \approx 310 : 0{,}05 \approx 6\cdot10^{3}\,\text{N}$, siis noin $10^{4}\,\text{N}$.
+
+**Tarkempi lasku.** $$\begin{aligned} &v \\ &= \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1{,}0\,\text{m}} \\ &\approx 4{,}43\,\text{m/s} \end{aligned}$$, $$\begin{aligned} &p \\ &= 70\,\text{kg} \cdot 4{,}43\,\text{m/s} \\ &\approx 310\,\text{kg}\cdot\text{m/s} \end{aligned}$$ ja $$\begin{aligned} &F \\ &= 310\,\text{kg}\cdot\text{m/s} : 0{,}05\,\text{s} \\ &\approx 6{,}2\cdot10^{3}\,\text{N} \end{aligned}$$. Kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{4}\,\text{N}$.
+
+**Vastaus:** $10^{4}\,\text{N}$. Perustelu: $v = \sqrt{2gh}$, $p = mv$ ja $F = \Delta p : \Delta t$.
+
+**Järkevyys:** Rajoilla $h = 0{,}8\ldots1{,}2\,\text{m}$ ja $\Delta t = 0{,}04\ldots0{,}06\,\text{s}$ voima on $4{,}6\cdot10^{3}\ldots8{,}5\cdot10^{3}\,\text{N}$, aina saman suuruusluokan sisällä. Voima on yhdeksänkertainen paino ($mg \approx 690\,\text{N}$). Jos polvet koukistuvat ja pysähtyminen kestää $0{,}5\,\text{s}$, voima on vain $620\,\text{N}$.

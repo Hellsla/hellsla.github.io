@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6208a74f43bed2d5
+CONTENT-HASH: 98d0abefe74ca1fe
+SCOPE: delta added-exercise from 6208a74f43bed2d5 base 267855b7335a
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- fy8-9-L2-11 — five steps (isotope share, mole count, lambda, year-to-second, A) are heavy for "in your head" at level 2; consider giving N_A and the share as a hint or moving it to level 3.
+- solutions.md — the quantity of substance n = m/M is not in the brief; name it in the Principle.
 
 ## Checked
-- Delta, solutions.md L2 pulse-count answer: the stated accuracy changes from plus or minus 8 % to plus or minus 9 %.
-- The arithmetic now agrees with the chain in the same sentence: 8.5/64 = 13.3 %, divided by ln 4.42 = 1.4865, gives 8.9 %, which rounds to 9 %. The old 8 % did not follow from the stated steps.
-- The change touches no task, data, figure, answer value or tolerance, so the level mix and the earlier passed checks stand.
-- The solution layout is unchanged, so the earlier phone captures still apply.
+- Authentic context (K-40 in the body) that links to dose chapters; real data; distractors reflect real slips (percent, all atoms, years); numbers verified.
+- Uses A = lambda N and lambda = ln2/T from the lesson; not a repeat.
+- Solution stages and reasonableness are clear.

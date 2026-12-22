@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c3652eb95de5c701
+CONTENT-HASH: 5218d1d40f22f48b
 
 ## Blocking
 
 ## Polish
-- none
+- [Minor] simulation canvas — moving waves can pass over the words "Aurinko" and "ilmakehä" for a moment (as before, the redraw adds a soft glow around waves); no change needed.
 
 ## Checked
-- Delta: stage-ennusta-390-2 and open-ennusta-1280-1/2 (new Ennuste 2 with 70-fold/68 ratio options, numbers and units as maths, collapsed "Lisää ennusteita" box layout fine); stage-sovella-390-3 (shortened three-step Perustele task, optional badge); stage-selita-390-1 (changed Ilmasto/sää sentence region, -18/+15 °C maths). Surrounding layout intact.
+- Delta (sim.js drawing only): extra-fy2-8-c-0-390, c-560-390, c-280-1280, c-420-1280, c-560-1280, koko-360. Shaded atoms, Sun glow, stars, hills, ground and thermometer are all legible. Labels, legend and thermometer ticks read clearly, and the stars avoid the words. The 360 px whole simulation and the controls below it are intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,22 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: d29a5829c1127eab
+CONTENT-HASH: 28bd50fabb5a4d1b
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- inquiry.json koe-1 and koe-2 — the sim readout already shows "η (typical value)" and P_a, so the table computation E_a : E_o only re-derives a number on screen; the prediction is still refutable (a student guessing 90 % sees 25 %), and the model nature is stated honestly. Consider asking koe-1 for the loss power at another time, or hiding η in the readout during the experiment, so the student finds the ratio instead of reading it.
-- lesson.md "Efficiency tells the share of the useful part" — the paragraph before the table is about 130 words with several ideas; split it into two paragraphs.
-- inquiry.json ennuste-1 and koe-1 are both optional while the explain "johtopäätös" is tied to koe-2 only; fine for the core path, but the bensiinimoottori result (load dependence) is then met only in prose; acceptable.
+- inquiry.json `simulaatio` / sim 390 capture — the simulation shows two overlapping boxes, "Assumptions of the model and explanation" and "Assumptions of the model", plus a visible lead sentence under them — merge into the three named boxes (Käyttöohje, Mallin oletukset, Laskennan selitys) and keep the lead of at most 30 words.
+- inquiry.json `koe-1`, `koe-2` — the readout shows "Efficiency (typical value) η = 5 %" at once, and the model only multiplies by a constant, so the experiments confirm a value the sim was given; the intro says so honestly. They still refute a wrong prediction (90 % against 5 %), which is enough for FY2. Optionally let the student switch device in a third, unlocked row so that "devices differ" is found, not read.
+- inquiry.json `koe-1` question — asks for the loss share (75 %) when the prediction was about the useful share; an extra inversion step. Ask for E_a : E_o directly, as koe-2 does.
+- inquiry.json `ennuste-2` option "30 %, almost as good as an LED lamp" — its wording and feedback give the LED value (30 %) before the student has met it; use "about a third".
+- inquiry.json `tarkistus-1` fourth option ("efficiency rises to 100 % when on long enough") is a weak distractor; use "efficiency is larger when the device runs longer, because it warms up and wastes less".
 
 ## Checked
-- Path: prerequisite retrieval (E = Pt) belongs to the lamp phenomenon; hook question is answered only after the experiment and Ydinajatus; goals η = E_a/E_o = P_a/P_o met, no FY3 content (no heat engines, no chain of efficiencies).
-- Predictions 1 and 2: four options each, misconception-based (90 % like a kettle, 60 %, 5 % for the engine, 30 % like LED); feedback names the evidence and the model value, repaired not restated.
-- Experiments lock device and P_o, vary only t, min 3; koe-2 shows the ratio stays constant while energies grow, the lesson's key idea (time cancels).
-- Worked example staged in seven stages, symbolic first, units converted, plausibility check from the other direction.
-- Etsi virhe (inverted ratio, 330 %) and distractors (energy produced, heat counted in) are real misconceptions; transfer task has three progressive hints and two mistake values with feedback.
-- Checks: concept, heater (heat as benefit), calculation, optional explain with four observable criteria that match the question; exit ticket tests core idea (η, loss, power is not efficiency).
-- Figures: the paired Sankey is legible at 390 px, scale stated, colour paired with labels (valo, lämpö); the lamp figure's text does not disclose the answer before the sim.
-- Wide layout: sim beside the experiment, text behind Käyttöohje / Mallin oletukset / Laskennan selitys.
-- Finnish/translation: terms match the glossary; sample translation reads naturally; inquiry structure, answers and correct options identical to the Finnish.
-- Hash checked at start and end: unchanged.
+- Learning path: hook, recap of E = Pt, prediction, experiment, theory, example, exercises; stays within the FY2 slot (no work, Q = cmΔT or chains of efficiencies).
+- Opening question answered only after the student commits (feedback gated); lesson text and hero do not give the efficiencies away.
+- Predictions: option figures show each candidate as a to-scale Sankey picture, legible in the 390 px capture; colour is backed by the labels "useful" and "loss".
+- Experiments lock the device and P_o, vary t only, min 3 rows; the conclusion explain asks for observable criteria tied to the table.
+- Misconception work: the feedback for each wrong option names the error (added quantities, inverted ratio, forgotten efficiency, heat as a loss versus a benefit); the Find the error item and the heater check are well chosen.
+- Worked example has seven stages with one step each; the solutions go principle, symbols, then numbers.
+- Workload: one lesson, because prediction 1 and experiment 1, the reflection and explain 4 are optional; the three checks and the exit ticket test the core idea.
+- Wide layout (1280 px lab capture): sim beside the experiments, one reading column for tasks.
+- Phone captures: nothing clipped, controls reachable.
+- Language: English consistent, units in LaTeX.

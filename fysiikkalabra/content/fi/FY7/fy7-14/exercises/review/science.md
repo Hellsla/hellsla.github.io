@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 65d2b5c9fbb96d6a
+CONTENT-HASH: 2bbaaafd7c5191b8
+SCOPE: delta added-exercise from 65d2b5c9fbb96d6a base 80871a5bf658
 
 ## Blocking
 
 ## Polish
-- solutions.md:244 (L3-05) — the row $2d = k\lambda$ silently uses $n = 1{,}00$ of air. — Write $2nd = k\lambda$, $n = 1{,}00$, as the Periaate does.
+- solutions.md:244 (L3-05) — the row $2d = k\lambda$ silently uses $n = 1{,}00$ of air — name it (carried, not part of this delta).
 
 ## Checked
-- Every rewritten Kaava was checked. Each starts from the interference condition or a basic law ($\lambda_n = v/f$ with $v = c/n$; $\Delta s = 2nd$) and solves symbolically before substitution.
-- Phase-reversal counts are right: soap film, oil on water and the $n = 2{,}30$ layer each have one reversal; MgF₂ on glass has two, which cancel; in the air wedge only the lower surface reverses. The constructive and destructive conditions are right in each case.
-- $k = 0$ and $k = 1$ rows: $d = \lambda/(4n)$, $3\lambda/(4n)$, $\lambda/n$ (L3-01, $k = 2$) and $\lambda/(2n)$ (L1-09).
-- L1-05: equal amplitudes need $1/n_\text{p} = n_\text{p}/n_\text{muovi}$, so $n_\text{p} = \sqrt{1{,}60} = 1{,}265$.
-- L3-03: from $(k+\tfrac12)\lambda_1 = (k+\tfrac32)\lambda_2$, $k = 2$ and $d = 592{,}1\,\text{nm}$. L3-06: $k = \lambda_\text{max}/(2(\lambda_\text{max}-\lambda_\text{min})) = 2{,}003$ and $d = 350{,}4\,\text{nm}$.
-- L3-04: $529{,}2\,\text{nm}$ and $d' = 360{,}0\,\text{nm}$. Amplitudes $0{,}190$ (air–oil) and $0{,}050$ (oil–water); the thin-film limit is about $2{,}0\,\%$ (air–water) and the peak about $5{,}8\,\%$.
-- L3-02: $0{,}987^8 = 0{,}9006$, and uncoated $(1-0{,}0426)^8 = 0{,}706$.
-- L3-05: least-squares slope 1,896 mm gives $D = 12{,}42\,\mu\text{m}$; the solution's 12,44 µm is inside the tolerance.
-- Recomputed L1–L2: 1117, 458,7, 90,58, 112,8, 96,94 and 59,78 nm; 1,50; 638,4, 607,2, 282,6, 443,3 and 97,83 nm; 69,8 %; $n = 5{,}25/4 = 1{,}31$.
-- The checks marked FAIL (inquiry, layout 1280 px) belong to the lesson, not to this exercise set. Hash identical at start and end.
+- Round-1 Blocking fixed: the ambiguous $10^{-5}$ option (from $\lambda \cdot 4n = 3{,}04\cdot10^{-6}$) is replaced by $10^{2}\,\text{m}$. That option is the unit nm dropped: $550 : (4 \cdot 1{,}38) = 99{,}6$, read as metres. Its mantissa 9,96 gives $10^{2}$ under both the cut at 3 and the cut at $\sqrt{10}$. The feedback diagnoses the error correctly and gives the right conversion.
+- Physics unchanged and right: both reflections invert ($1{,}00 < 1{,}38 < 1{,}52$), the destructive condition with $k = 0$ is $2nd = \lambda/2$, so $d = \lambda/(4n) = 9{,}96\cdot10^{-8}\,\text{m}$, giving $10^{-7}\,\text{m}$. This matches the lesson's $99{,}6\,\text{nm}$.
+- R1: no mantissa of the key or of any distractor is in 2,5…3,5 (answers.py now asserts this for every distractor). R2: $500\ldots600\,\text{nm}$ gives $9{,}06\cdot10^{-8}\ldots1{,}09\cdot10^{-7}\,\text{m}$, the same decade.
+- Other distractors: nm read as µm gives $9{,}96\cdot10^{-5}$, so $10^{-4}$. $d = \lambda$ gives $5{,}5\cdot10^{-7}$, so $10^{-6}$. Both are unambiguous, and their feedback is right. Exactly one option is correct.
+- Reasons: exactly one is correct. The "$\lambda : 4 = 137{,}5\,\text{nm}$" feedback now says "sama suuruusluokka, mutta perustelu on väärä", which is right ($1{,}375\cdot10^{-7}$).
+- The reasonableness checks are right: about $0{,}18$ of the wavelength, and about a thousandth of a hair.
+- answers.py runs and its asserts pass. The hash was the same at the start and the end.

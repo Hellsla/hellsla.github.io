@@ -106,8 +106,52 @@ def emissions():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "greenhouse": greenhouse, "emissions": emissions}
+# Kuvavaihtoehdot (work queue 61.6): the four answers of exercise fy2-8-L1-06 (the natural greenhouse effect) as arrows between the Sun, the atmosphere
+# and the ground. The same Sun, atmosphere layer and ground in every option; only the arrows differ (orange: sunlight, red: thermal radiation or heat).
+def _gh_option(fid, label, arrows):
+    f = Fig(fid, 340, label)
+    H.sun(f, fid, 66, 52, r=30)
+    f.rect(12, 150, 576, 58, GLASS, MUTED, 2, 10, 'stroke-dasharray="10 7"')
+    for mx, my in ((52, 190), (230, 172), (360, 192)):
+        f.circle(mx - 13, my, 5, MUTED); f.circle(mx + 13, my, 5, MUTED); f.circle(mx, my, 6.5, INK)
+    f.tex(574, 166, r"\text{ilmakehä}", "end", w=140)
+    f.rect(12, 292, 576, 40, SAND_LIGHT, INK, 2.5, 6)
+    f.tex(574, 312, r"\text{maanpinta}", "end", w=140)
+    for x1, y1, x2, y2, col, shaft in arrows:
+        f.block_arrow(x1, y1, x2, y2, col, shaft, shaft + 16, 24)
+    return f.svg()
+
+
+_GH = "Kaavakuva, ei mittakaavassa: ylhäällä Aurinko, keskellä ilmakehän kerros ja alhaalla maanpinta. Oranssi nuoli on auringon säteilyä ja punainen lämpösäteilyä tai lämpöä. "
+
+
+def pick_reflect():
+    return _gh_option("fy28-pr", _GH + "Auringon säteily osuu ilmakehän yläreunaan ja kääntyy suurelta osin takaisin ylös avaruuteen; vain ohut nuoli jatkaa maanpinnalle.",
+                      [(110, 82, 228, 146, HEAT, 20), (236, 146, 380, 36, HEAT, 20), (180, 210, 200, 286, HEAT, 8)])
+
+
+def pick_absorb():
+    return _gh_option("fy28-pa", _GH + "Auringon säteily päättyy ilmakehän kerrokseen, ja ilmakehästä lähtee punaisia nuolia alas maanpinnalle.",
+                      [(110, 82, 232, 176, HEAT, 20), (330, 214, 330, 286, HOT, 18), (450, 214, 450, 286, HOT, 18)])
+
+
+def pick_source():
+    return _gh_option("fy28-ps", _GH + "Auringosta ei lähde nuolta maanpinnalle. Ilmakehän kerroksesta lähtee punaisia nuolia alas maanpinnalle.",
+                      [(200, 214, 200, 286, HOT, 18), (330, 214, 330, 286, HOT, 18), (460, 214, 460, 286, HOT, 18)])
+
+
+def pick_pass():
+    return _gh_option("fy28-pp", _GH + "Auringon säteily kulkee ilmakehän läpi maanpinnalle. Maanpinnalta nousee paksu punainen nuoli ilmakehään; sieltä osa palaa paksuna nuolena alas ja osa jatkaa ohuena nuolena avaruuteen.",
+                      [(110, 82, 216, 284, HEAT, 20), (330, 286, 330, 212, HOT, 22), (470, 210, 470, 286, HOT, 16), (470, 146, 470, 56, HOT, 8)])
+
+
+FIGURES = {"hero": hero, "greenhouse": greenhouse, "emissions": emissions,
+           "pick-reflect": pick_reflect, "pick-absorb": pick_absorb, "pick-source": pick_source, "pick-pass": pick_pass}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "emissions": "safe: the lifecycle emission factors printed at the bars; the description gives coal/nuclear ≈ 70, so do not ask that ratio",
+    "pick-reflect": "safe: one option of exercise fy2-8-L1-06 (sunlight reflected back by the atmosphere), no verdict",
+    "pick-absorb": "safe: one option of exercise fy2-8-L1-06 (sunlight absorbed by the atmosphere), no verdict",
+    "pick-source": "safe: one option of exercise fy2-8-L1-06 (atmosphere as a heat source), no verdict",
+    "pick-pass": "safe: one option of exercise fy2-8-L1-06 (sunlight through, ground radiation slowed), no verdict",
 }

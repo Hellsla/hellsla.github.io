@@ -55,22 +55,27 @@
       "choices": [
         {
           "text": "Voima puolittuu, koska etäisyys kaksinkertaistuu.",
-          "feedback": "Mallin lukemat kumoavat tämän: etäisyydellä $3{,}0\\,\\text{cm}$ voima on $3{,}99\\,\\text{mN}$ ja etäisyydellä $6{,}0\\,\\text{cm}$ vain $0{,}999\\,\\text{mN}$, siis noin neljäsosa eikä puolet. Voima on kääntäen verrannollinen etäisyyden neliöön, joten kaksinkertainen etäisyys jakaa voiman neljällä."
+          "feedback": "Mallin lukemat kumoavat tämän: etäisyydellä $3{,}0\\,\\text{cm}$ voima on $3{,}99\\,\\text{mN}$ ja etäisyydellä $6{,}0\\,\\text{cm}$ vain $0{,}999\\,\\text{mN}$, siis noin neljäsosa eikä puolet. Voima on kääntäen verrannollinen etäisyyden neliöön, joten kaksinkertainen etäisyys jakaa voiman neljällä.",
+          "figure": "fy6-10/opt-half"
         },
         {
           "text": "Voima pienenee neljäsosaan.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä: voima pienenee $3{,}99\\,\\text{mN}$:sta $0{,}999\\,\\text{mN}$:iin, ja etäisyydellä $12\\,\\text{cm}$ se on enää $0{,}250\\,\\text{mN}$ eli kuudestoistaosa. Voima on kääntäen verrannollinen etäisyyden neliöön."
+          "feedback": "Mallin lukemat tukevat tätä: voima pienenee $3{,}99\\,\\text{mN}$:sta $0{,}999\\,\\text{mN}$:iin, ja etäisyydellä $12\\,\\text{cm}$ se on enää $0{,}250\\,\\text{mN}$ eli kuudestoistaosa. Voima on kääntäen verrannollinen etäisyyden neliöön.",
+          "figure": "fy6-10/opt-quarter"
         },
         {
           "text": "Voima pysyy samana, koska pallojen varaukset eivät muutu.",
-          "feedback": "Varaukset pysyvät samoina, mutta voima riippuu myös etäisyydestä. Mallissa voima pienenee $3{,}99\\,\\text{mN}$:sta $0{,}999\\,\\text{mN}$:iin, kun etäisyys kaksinkertaistuu."
+          "feedback": "Varaukset pysyvät samoina, mutta voima riippuu myös etäisyydestä. Mallissa voima pienenee $3{,}99\\,\\text{mN}$:sta $0{,}999\\,\\text{mN}$:iin, kun etäisyys kaksinkertaistuu.",
+          "figure": "fy6-10/opt-same"
         },
         {
           "text": "Voima pienenee vain vähän, koska muutaman senttimetrin siirto on pieni.",
-          "feedback": "Lyhyilläkin etäisyyksillä suhteellinen muutos ratkaisee. Kun etäisyys kaksinkertaistuu, voima pienenee mallissa $3{,}99\\,\\text{mN}$:sta $0{,}999\\,\\text{mN}$:iin eli neljäsosaan."
+          "feedback": "Lyhyilläkin etäisyyksillä suhteellinen muutos ratkaisee. Kun etäisyys kaksinkertaistuu, voima pienenee mallissa $3{,}99\\,\\text{mN}$:sta $0{,}999\\,\\text{mN}$:iin eli neljäsosaan.",
+          "figure": "fy6-10/opt-slight"
         }
-      ]
+      ],
+      "layout": "figures"
     },
     {
       "id": "ennuste-2",

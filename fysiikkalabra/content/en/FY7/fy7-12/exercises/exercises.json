@@ -306,6 +306,57 @@
       "unit": "km/s",
       "tolerance": 0.03,
       "figure": "fy7-12/graph-curve"
+    },
+    {
+      "id": "fy7-12-L2-10",
+      "level": 2,
+      "text": "An optical-fibre cable is $100\\,\\text{km}$ long, and the refractive index of the fibre core is $1.47$. Estimate in your head the order of magnitude of the time light takes to travel through the fibre, in seconds. The speed of light in vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Assume the light travels straight along the fibre.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-3}\\,\\text{s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-6}\\,\\text{s}$",
+          "feedback": "This comes from putting the length in as metres: $t = nL : c = 4.9\\cdot10^{-7}\\,\\text{s}$. The length is $100\\,\\text{km} = 1.00\\cdot10^{5}\\,\\text{m}$, which makes the result a thousand times larger."
+        },
+        {
+          "text": "$10^{-4}\\,\\text{s}$",
+          "feedback": "This comes from dividing by the refractive index: $t = L : (nc) = 2.3\\cdot10^{-4}\\,\\text{s}$. In a material light is slower than in vacuum, $v = c : n$, so the time gets longer, not shorter."
+        },
+        {
+          "text": "$10^{-3}\\,\\text{s}$",
+          "feedback": "Correct: $t = nL : c = 4.9\\cdot10^{-4}\\,\\text{s}$. The factor 4.9 is above $3$, so the order of magnitude is $10^{-3}\\,\\text{s}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{0}\\,\\text{s}$",
+          "feedback": "This comes from taking the number $3.00\\cdot10^{5}$ as the speed but the length in metres: $t = nL : (3.00\\cdot10^{5}) = 0.49\\,\\text{s}$. The number $3.00\\cdot10^{5}$ belongs to the unit $\\text{km/s}$, not $\\text{m/s}$."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "Light travels in the fibre at the speed $v = c : n$, so $t = nL : c$ when the length is converted to metres.",
+          "feedback": "Correct: $t = 4.9\\cdot10^{-4}\\,\\text{s}$, so the order of magnitude is $10^{-3}\\,\\text{s}$.",
+          "correct": true
+        },
+        {
+          "text": "Light travels at the speed $c$ in the fibre too, so $t = L : c$.",
+          "feedback": "In a material the speed of light is $c : n$, not $c$. Then the time is $t = L : c = 3.3\\cdot10^{-4}\\,\\text{s}$, about $1.5$ times too short: the correct time is $4.9\\cdot10^{-4}\\,\\text{s}$."
+        },
+        {
+          "text": "Light travels faster in a material, $v = c n$, so $t = L : (c n)$.",
+          "feedback": "The speed of light in a material is always lower than in vacuum. The result $v = nc = 4.4\\cdot10^{8}\\,\\text{m/s}$ would exceed $c$. The correct speed is $c : n = 2.0\\cdot10^{8}\\,\\text{m/s}$."
+        },
+        {
+          "text": "The fibre length $100\\,\\text{km}$ is put into the formula directly as the number $100$.",
+          "feedback": "The units must match: the speed is in $\\text{m/s}$, so the length is $1.00\\cdot10^{5}\\,\\text{m}$. With $100\\,\\text{m}$ the time would be $4.9\\cdot10^{-7}\\,\\text{s}$."
+        }
+      ]
     }
   ],
   "level3": [

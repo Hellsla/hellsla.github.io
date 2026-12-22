@@ -450,9 +450,103 @@ def pick_ilman():
                  wrong="the weight left out as for an electron, although here G = 9,8 pN is half the electric force 20 pN")
 
 
+
+# --- Ennuste 1 (inquiry ennuste-1): the force on a positive ball at different heights between the plates ------------
+# One family of four graphs on identical axes: F against the height between the lower (-) and the upper (+) plate, away
+# from the plate edges. Only the curve differs; all four are drawn in one colour and weight.
+def _opt_force(name, desc, fn):
+    f = Fig(f"fy611-opt-{name}", 270, desc, width=300)
+    x0, x1, yb, yt = 38, 262, 210, 40                       # y axis at x0, x axis at yb
+    lo, hi = 72, 238                                        # the plates: the ends of the height span
+    f.arrow(x0 - 1, yb, x1 + 24, yb, INK, 2.5, 13)
+    f.arrow(x0, yb + 1, x0, yt - 14, INK, 2.5, 13)
+    f.tex(x0 + 10, yt - 18, r"F", "start", w=30)
+    f.line(lo, yb - 150, lo, yb + 8, INK, 7)
+    f.line(hi, yb - 150, hi, yb + 8, INK, 7)
+    f.tex(lo, yb + 28, r"-", "middle", w=30)
+    f.tex(hi, yb + 28, r"+", "middle", w=30)
+    f.tex((lo + hi) / 2, yb + 28, r"\text{korkeus}", "middle", w=110)
+    f.tex(x0 - 8, yb + 14, r"0", "end", w=24)
+    pts = [(lo + (hi - lo) * t / 60, yb - 140 * fn(t / 60)) for t in range(61)]
+    polyline(f, pts, FORCE, 4)
+    return f.svg()
+
+
+def _opt_desc(what):
+    return ("Kuvaaja: sähköisen voiman suuruus F pystyakselilla nollasta alkaen ja pallon korkeus vaaka-akselilla. "
+            "Vaaka-akselin päissä on paksuina pystyviivoina alempi, negatiivinen levy vasemmalla ja ylempi, positiivinen "
+            "levy oikealla. " + what)
+
+
+def opt_ushape():
+    return _opt_force("ushape", _opt_desc("Punainen käyrä on U:n muotoinen: korkealla levyjen lähellä ja matalalla keskellä."),
+                      lambda t: 0.12 + 0.8 * (2 * t - 1) ** 2)
+
+
+def opt_const():
+    return _opt_force("const", _opt_desc("Punainen käyrä on vaakasuora viiva koko levyjen välillä."), lambda t: 0.5)
+
+
+def opt_arch():
+    return _opt_force("arch", _opt_desc("Punainen käyrä on kaari: matalalla levyjen lähellä ja korkeimmillaan keskellä."),
+                      lambda t: 0.12 + 0.8 * (1 - (2 * t - 1) ** 2))
+
+
+def opt_toward_plus():
+    return _opt_force("toward-plus", _opt_desc("Punainen käyrä on nouseva suora, joka on matalimmillaan negatiivisen levyn "
+                                               "luona ja korkeimmillaan positiivisen levyn luona."),
+                      lambda t: 0.12 + 0.8 * t)
+
+
+# --- Tarkistus 1 (inquiry tarkistus-1): the field and the force on an electron at rest between the plates --------------
+def _opt_electron(name, desc, e_down, f_dir):
+    """One base for all four options: plates with signs, an electron, the field arrow E (thin green, beside the electron)
+    and the force arrow F (thick red, from the electron); f_dir is 'up', 'down' or None (no force arrow)."""
+    f = Fig(f"fy611-opt-{name}", 270, desc, width=300)
+    top, bot, x0, x1, cx, cy = 62, 208, 60, 280, 190, 135
+    plate(f, x0, x1, top, 1, 9)
+    plate(f, x0, x1, bot, -1, 9)
+    f.tex(x0 - 10, top - 6, "+", "end", w=24)
+    f.tex(x0 - 10, bot + 6, "-", "end", w=24)
+    xe, a = 102, (cy - 25, cy + 25)
+    if e_down:
+        f.arrow(xe, a[0], xe, a[1], FIELD, 2, 11)
+    else:
+        f.arrow(xe, a[1], xe, a[0], FIELD, 2, 11)
+    f.tex(xe - 12, cy, r"\overline{E}", "end", FIELD, w=40)
+    charge(f, cx, cy, -1, 14)
+    f.tex(cx - 22, cy, r"-", "end", w=24, bg=True)
+    if f_dir:
+        s = -1 if f_dir == "up" else 1
+        f.arrow(cx, cy + s * 18, cx, cy + s * 62, FORCE, 4, 15)
+        f.tex(cx + 14, cy + s * 42, r"\overline{F}", "start", FORCE, w=40, bg=True)
+    return f.svg()
+
+
+_OE = "Kuva: kaksi vaakasuoraa levyä, ylempi positiivinen ja alempi negatiivinen, ja niiden välissä elektroni, jonka merkki on miinus. "
+
+
+def opt_e_down_f_up():
+    return _opt_electron("e-down-f-up", _OE + "Vihreä kentän nuoli E osoittaa alas. Punainen voiman nuoli F osoittaa ylös.", True, "up")
+
+
+def opt_both_down():
+    return _opt_electron("both-down", _OE + "Vihreä kentän nuoli E osoittaa alas. Punainen voiman nuoli F osoittaa myös alas.", True, "down")
+
+
+def opt_both_up():
+    return _opt_electron("both-up", _OE + "Vihreä kentän nuoli E osoittaa ylös. Punainen voiman nuoli F osoittaa myös ylös.", False, "up")
+
+
+def opt_no_force():
+    return _opt_electron("no-force", _OE + "Vihreä kentän nuoli E osoittaa alas. Voiman nuolta ei ole piirretty.", True, None)
+
+
 FIGURES = {"hero": hero, "test": testivaraus, "lines": kenttaviivat, "plates": levyt, "work": tyo, "profile": profiili,
            "electron": elektroni, "abc": lambda: levyt(points=True), "fq-graph": fq_graph,
-           "pick-alas": pick_alas, "pick-ylos": pick_ylos, "pick-nopeus": pick_nopeus, "pick-ilman": pick_ilman}
+           "pick-alas": pick_alas, "pick-ylos": pick_ylos, "pick-nopeus": pick_nopeus, "pick-ilman": pick_ilman,
+           "opt-ushape": opt_ushape, "opt-const": opt_const, "opt-arch": opt_arch, "opt-toward-plus": opt_toward_plus,
+           "opt-e-down-f-up": opt_e_down_f_up, "opt-both-down": opt_both_down, "opt-both-up": opt_both_up, "opt-no-force": opt_no_force}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "test": "reveals: the force on a positive test charge is along E, on a negative one opposite (F = qE)",
@@ -467,4 +561,12 @@ REUSE = {
     "pick-ylos": "safe: a wrong option of task fy6-11-L2-08 (the electric force on a negative dust grain drawn along the field)",
     "pick-nopeus": "safe: a wrong option of task fy6-11-L2-08 (the velocity, a blue arrow, drawn into the force diagram as if it were a force)",
     "pick-ilman": "safe: a wrong option of task fy6-11-L2-08 (the weight left out although it is half the electric force)",
+    "opt-ushape": "safe: one option of task ennuste-1 (force against height, U-shaped curve), no verdict",
+    "opt-const": "reveals: the right option of task ennuste-1 (the force is the same at every height between the plates)",
+    "opt-arch": "safe: one option of task ennuste-1 (force against height, arch-shaped curve), no verdict",
+    "opt-toward-plus": "safe: one option of task ennuste-1 (force against height, rising towards the + plate), no verdict",
+    "opt-e-down-f-up": "reveals: the right option of task tarkistus-1 (an electron between plates: E down, F up)",
+    "opt-both-down": "safe: one option of task tarkistus-1 (E and F both drawn down), no verdict",
+    "opt-both-up": "safe: one option of task tarkistus-1 (E and F both drawn up), no verdict",
+    "opt-no-force": "safe: one option of task tarkistus-1 (E drawn down, no force arrow), no verdict",
 }

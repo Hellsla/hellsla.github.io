@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bec3274b604c544a
-SCOPE: delta simulation,teacher-figure,tests-weakened from 92df377d14231515 base b3ee786
+CONTENT-HASH: cd578eb05aa33728
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim canvas — the note "Sininen piste: osuma rajan sisällä, harmaa: ulkopuolella" is gone, so the blue/grey dot meaning is stated only indirectly by the readout lines "Rajan sisällä / ulkopuolella" — acceptable under the UI-text-removal line; if wanted, put one sentence in Käyttöohje.
+- [Minor] Ennusta option figures — the "N" label sits on a beige patch that does not match the card background; the sketches are qualitative and say so only in the alt text. Optional: give the label no fill.
 
 ## Checked
-- fy8-5-sim-390 and fy8-5-sim-1280: layout intact after the note was removed, controls and readout readable, no clipping, the histogram axes labelled with units.
-- fy8-5-intro-1280 and fy8-5-top-390: new hero (book, lamp, mug) reads at both widths; the phenomenon sits in the middle third, no text in the picture.
-- fy8-5-fig-1-390 (hero scene) and fy8-5-fig-2-390 (string, nodes): legible, labels LaTeX, nothing clipped.
-- The rest of the page is unchanged; my earlier PASS stands.
+- Delta review. Opened fy8-5-sim-390, fy8-5-lab-1280 (simulation: panel shading, boundary edge, nucleus, histogram sheen, `0,1 nm` scale label), fig-2..5-390 (opt-kumpu and opt-laskeva among them), open-ennusta-1280-2.
+- The sim's boundary circle stays clear among the hits. Histogram bars, dashed expectation curve, axes and LaTeX labels are legible at 390 px and 1280 px. Nothing is clipped. The new shading is subtle and adds no misleading elements.
+- The four prediction sketches are consistent with one another. Axes carry quantity and unit, and the ticks are readable.
+- Not opened: 360 px (no capture; 390 px is the nearest), the rest of the page (unchanged).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

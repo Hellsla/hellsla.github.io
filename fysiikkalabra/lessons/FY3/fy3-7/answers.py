@@ -2,6 +2,7 @@
 Q = s m (melting/freezing), Q = r m (boiling/condensing), Q = c m ΔT between them.
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json
+import math
 
 s, r = 334e3, 2260e3                     # water: specific latent heats, J/kg (lesson)
 c_vesi, c_jaa = 4190, 2100               # J/(kg·K): water, ice (fy3-6 table)
@@ -53,4 +54,10 @@ Q_A5 = s_A5 * m_A5                                          # Q = s m = 334 kJ/k
 dT_A5 = Q_A5 * 1e3 / (c_vesi * m_A5)                        # check: the same 66 800 J would warm the melt water by Q/(c m) = 79,7 K -> about 80 K
 assert round(dT_A5) == 80 and abs(a["fy3-7-L1-01"] / Q_A5 - 1.20 / m_A5) < 1e-9   # one sixth of L1-01's 400,8 kJ, as the masses 0,20 kg : 1,20 kg
 a["fy3-7-L2-10"] = Q_A5
+# fy3-7-L1-10 (order-of-magnitude task, no printed key): reference and defensible extremes (R1, R2)
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+s_MAFY = 333e3                                       # ice: MAFY (Aineiden olomuodon muutokset: Nesteet, vesi) s = 333 kJ/kg
+ref = s_MAFY * 2.0; lo = s_MAFY * 1.5; hi = s_MAFY * 3.0   # 2,0 kg bag: 666 kJ; 1,5...3,0 kg: 500...999 kJ
+assert decade(lo) == decade(ref) == decade(hi) == 6 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

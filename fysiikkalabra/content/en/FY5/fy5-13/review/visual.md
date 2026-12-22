@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 147b6688ecad4343
+CONTENT-HASH: 4a4ce5577d9fa5d3
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas — the removed note ("Blue: displacement now, dashed: extreme positions, N node, A antinode, dots: frequencies you tried") is gone. The A/N markers and the dots are self-explanatory, but the dashed extreme positions are no longer explained anywhere. If the closed Käyttöohje box does not cover them, add one sentence there (no interface text added).
+- [Minor] sim canvas, 390 px — the string picture is cropped at the left by the canvas edge (vibrator case touches the edge); existing layout, consider a few px margin.
 
 ## Checked
-- Delta: removal of the sim's note line, plus the four re-approved pictures (hero, kieli, putket, solmut).
-- sim-390 and sim-1280: canvas, graph axes with units, readout and controls render cleanly. Nothing is clipped, and the lead text under the sim is intact.
-- intro-1280: the hero illustration (guitar in its case) reads well, with no text and a clear subject.
-- fig-3, fig-4 and fig-5 at 390 px: nodes, antinodes, λ/2 and λ/4 brackets and the L = n·λ/2 labels are legible, in LaTeX, with no overlaps.
-- theory-1280-1: layout, figures beside their paragraphs and the Stop and think block survived.
+- delta (sim.js render only): opened fy5-13-sim-1280.png, fy5-13-sim-t50-390.png and docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-13-ennen-jalkeen.png (string, open pipe, closed pipe, before/after at 360, 390 and 1280 px).
+- Gradients, shadows and the pale rim on the string add depth without hiding the string, nodes (N/A labels), dimension line or graph; the blue string and its envelope stay distinct; the labels and graph are unchanged and legible; no clipping or overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

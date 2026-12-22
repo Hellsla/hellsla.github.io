@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f18ad31f04525905
+CONTENT-HASH: 4d96bc9451ea1719
+SCOPE: delta added-exercise from f18ad31f04525905 base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- exercises.json:356 fy2-8-L2-10 a) — "two largest shares": in Poland gas 14.3 % and wind 14.2 % are nearly tied for second; the solution handles it — a word in the task ("or almost equal") would match.
+- content/en/FY2/fy2-8/exercises/solutions.md (fy2-8-L2-12 Reasonableness) — "one kilogram of gas gives about 13 kWh … so about a thousand kilograms are needed": 20 000 kWh / 13 kWh/kg ≈ 1500 kg before losses. — Say "about one and a half thousand kilograms" (C; the order of magnitude is right).
 
 ## Checked
-- Hash f18ad31f04525905 at the start and the end.
-- Previous Blocking item fixed: solutions.md:378 (L2-11 c) now says wind burns no fuel, so its operating emission is practically zero, and that Fingrid's estimate is not a life-cycle one; this agrees with 9.8 g/kWh at 01:00 being below every life-cycle factor in the lesson's table. No contradiction left.
-- Diff, L2-10: Fingrid rows and old d)/e) removed, new one-sentence d); task, caption, Given/Find agree; no remaining part needs a removed datum.
-- Diff, L2-11: hydro, nuclear, consumption and export rows and old c)/d) removed; remaining rows (wind, production, e) carry everything a)–c) need; no hints or other tasks refer to the removed rows.
-- Recomputed in one script with my own formulas: L2-10 Poland 588.6 · 5.0 = 2943 g -> 2.9 kg (answer 2.9 kg, ±2 %), Finland 0.287 kg, Sweden 0.176 kg, ratio 16.7; L2-11 wind shares 59.7 / 53.4 / 50.7 %, emissions 98 / 137 / 150 g (answer 150 g), coal 8200 : 150 ≈ 55. answers.py unchanged and agrees.
-- L2-10 d) model answer: greenhouse gases only, yearly mean; land use, nature, waste, safety separate — consistent with the lesson's summary.
-- L2-11 b): three significant figures from 15.0 g/kWh, 10 kWh exact (set by the task) — right.
+- Hash 4d96bc9451ea1719 at the start and the end. Delta judged: fy2-8-L2-12 only.
+- Recomputed with m = E_useful/(ηH): 20 000 kWh × 3.6 MJ / (0.90 × 47 MJ/kg) = 1702 kg; extremes 1209 and 2253 kg; all 10^3 kg; agrees with answers.py and the key.
+- Distractors: one month 142 kg → 10^2; 36 MJ/kWh 1.7e4 kg → 10^4; 3600 MJ/kWh 1.7e6 kg → 10^6. Feedback correct; exactly one option correct.
+- Reasons: η multiplied 1379 kg → 64 800 MJ, 90 % = 58 320 MJ = 16 200 kWh < 20 000 kWh; 50 kg → 2115 MJ = 588 kWh ≈ 3 %; m = HE gives MJ²/kg. All correct; one correct reason.
+- Efficiency defined as useful share (guardrail wording kept, ≤ 100 %); H = 47 MJ/kg is MAFY's and agrees with L1-09 of the same set.
+- Solution starts from η = E_useful/E and E = Hm, combines symbolically before substitution. Single-device efficiency only: FY2 scope.

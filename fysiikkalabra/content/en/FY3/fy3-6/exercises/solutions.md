@@ -327,6 +327,27 @@ The cooling slows down because the power given out is directly proportional to t
 **Answer:** $57\,\text{kJ}$, two significant figures, like the data $0.80\,\text{kg}$ and $80\,\text{K}$. The value $0.896\,\text{kJ}/(\text{kg}\cdot\text{K})$ is from the MAFY table; the values of different tables differ slightly, and the answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** For aluminium $c \approx 0.9\,\text{kJ}/(\text{kg}\cdot\text{K})$, so $0.80\,\text{kg}$ needs about $0.72\,\text{kJ}$ for every kelvin. Times $80\,\text{K}$ gives about $58\,\text{kJ}$, which fits the result. The result is positive, because the pot warms up.
 
+## fy3-6-L1-10
+**Asked:** the order of magnitude of the heat $Q$, in $\text{J}$.
+**Principle:** The heat needed to warm water is $Q = cm\Delta T$ when the water does not change state. An order-of-magnitude estimate needs only that the mass, the temperature change and the specific heat capacity are of the right power of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** A full bath holds about $150\,\textsf{l}$, that is $m = 150\,\text{kg}$ (given; a reasonable range is $120\ldots180\,\textsf{l}$). Tap water is at about $10\,{}^\circ\text{C}$ (range $8\ldots12\,{}^\circ\text{C}$) and the bath temperature is $38\,{}^\circ\text{C}$ (range $36\ldots40\,{}^\circ\text{C}$). The specific heat capacity is $c = 4.182\,\text{kJ/(kg}\cdot\text{K)}$ (given).
+
+**Formula in symbols.** $Q = cm\Delta T$, where $\Delta T = T_\text{final} - T_\text{initial}$.
+
+**Estimate in your head.** $\Delta T \approx 28\,\text{K}$, $m = 150\,\text{kg}$ and $c \approx 4\,\text{kJ/(kg}\cdot\text{K)}$ give $Q \approx 4 \cdot 150 \cdot 28\,\text{kJ}$. That is about $2 \cdot 10^{7}\,\text{J}$, so about $10^{7}\,\text{J}$.
+
+**Closer calculation.** $\Delta T = 38\,{}^\circ\text{C} - 10\,{}^\circ\text{C} = 28\,\text{K}$ and the heat is
+
+$$\begin{aligned} Q &= cm\Delta T \\ &= 4.182\,\tfrac{\text{kJ}}{\text{kg}\cdot\text{K}} \cdot 150\,\text{kg} \\ &\cdot 28\,\text{K} \\ &= 17\,564\,\text{kJ} \end{aligned}$$
+
+That is $1.8 \cdot 10^{7}\,\text{J}$. The factor $1.8$ is below $3$, so the order of magnitude is $10^{7}\,\text{J}$.
+
+**Answer:** $10^{7}\,\text{J}$.
+
+**Reasonableness:** With the extreme values ($120\,\textsf{l}$ and $\Delta T = 24\,\text{K}$, or $180\,\textsf{l}$ and $\Delta T = 32\,\text{K}$) the result is $1.2 \cdot 10^{7}\ldots2.4 \cdot 10^{7}\,\text{J}$, always the same order of magnitude, $10^{7}\,\text{J}$. The value is sensible: $17.6\,\text{MJ}$ is about $4.9\,\text{kWh}$, which a three-kilowatt heater delivers in under two hours.
+
 ## fy3-6-L2-09
 **Given:** mass of copper $m = 3.0\,\text{kg}$, temperature $85\,{}^\circ\text{C} \to 25\,{}^\circ\text{C}$; $c$ from the figure
 **Find:** the quantity of heat given off by the tube, $Q_\text{given}$, in kilojoules

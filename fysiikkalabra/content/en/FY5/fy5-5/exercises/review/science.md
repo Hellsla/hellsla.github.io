@@ -1,22 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 8a6cb054cb3121bc
-Mode: delta (Formula steps rewritten as aligned derivations from the basic equations)
-Round 1
+CONTENT-HASH: 111e9a91246aeeb8
+SCOPE: delta added-exercise from 8a6cb054cb3121bc base 16be6589b711
+Mode: delta (added exercise fy5-5-L2-10, order-of-magnitude task)
+Round 2
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/en/FY5/fy5-5/exercises/solutions.md (fy5-5-L2-10, Reasonableness) — "the Moon has a hundredth of the mass of the Earth": the real ratio is about 1/81. With 1/100 and 1/4 the check gives 0.16, which is consistent, but "about an eightieth of the mass" would be more accurate — optional.
 
 ## Checked
-- All 15 Formula diffs: each chain now starts from $F = \gamma\frac{m_1m_2}{r^2}$, or from $mg = \gamma\frac{Mm}{R^2}$ for a surface $g$, and is solved in symbols to the old end formula that the Substitution uses. Every step was checked by hand.
-- L1-05: $F' = \gamma\frac{m_1m_2}{(3r)^2} = F/9$. L2-01: $m^2 = Fr^2/\gamma$, $m = r\sqrt{F/\gamma}$.
-- L2-03: $r = \sqrt{\gamma Mm/F}$ and $h = r - R$. L2-04 and L2-09: $g_h/g_0 = (R/(R+h))^2$; the relative change is $1 - (R/(R+h))^2$.
-- L3-01: equal pulls give $(d-x)/x = \sqrt{m_\text{M}/M}$. The positive root is the right one for the point between the bodies; $x = d/(1+\sqrt{m_\text{M}/M})$.
-- L3-02: $M = \rho\frac43\pi R^3$ gives $g = \frac43\pi\gamma\rho R$, so $g \propto R$ at the same density, which is the task's condition.
-- L3-03 and L2-05: the ratios of forces and of $g$ are formed correctly from the two Newton expressions.
-- L2-06 and L2-07: $\gamma = Fr^2/(Mm)$; $p = g(R+h)^2 = \gamma M$ is constant for every row, so the mean of $p$ is a valid estimate.
-- L3-04: $M = gR^2/\gamma$, $\rho = M/(\frac43\pi R^3)$. L3-05: $mg - N = ma_\text{n}$ with $a_\text{n} = (2\pi R/T)^2/R$ is right for the equator of a rotating body.
-- The non-formula hunks are only paragraph splits (script: identical text). Substitutions, answers and tolerances are unchanged; spot-recomputed 0.4015 µN, 4.0 µN, 37.9 kg, 0.344 %, 3.456·10⁵ km, 19.6 m/s², 315 N and 5.27 kN.
-- Hash is the same at the start and the end.
+- Law and condition: $g = \gamma M/R^2$ from $F = \gamma Mm/R^2 = mg$. The task states spherical symmetry, so it is right to measure the distance from the centre. The mass $m$ cancels. This is within the slot's goals (gravitational field strength).
+- My own recomputation: $\gamma M = 4.903\cdot10^{12}\,\text{m}^3/\text{s}^2$ and $g = 1.625\,\text{m/s}^2$, which is $10^{0}$ (mantissa below 3). The solution's 1.62 and the MAFY value 1.622 agree.
+- Head estimate: $7\cdot10^{-11}\cdot7\cdot10^{22}/3\cdot10^{12} \approx 1.6$. $R^2 = 3.02\cdot10^{12}\,\text{m}^2$ is correct.
+- Range: $M = 7.0\ldots7.4\cdot10^{22}$ and $R = 1.7\ldots1.8\cdot10^{6}$ give $1.44\ldots1.71\,\text{m/s}^2$, the same decade. This matches answers.py's asserts.
+- Distractors recomputed: $R\times10$ gives $0.0162$ ($10^{-2}$), $R/10$ gives $162$ ($10^{2}$), and an unconverted $R$ gives $1.62\cdot10^{6}$ ($10^{6}$). Each feedback names its error correctly and gives the right number. Exactly one choice is correct.
+- Reasons: exactly one is correct ($\gamma M/R^2$, mass cancels). The $1/R$ feedback (off by about $R \approx 10^6$), the surface-gap feedback (centre-to-centre distance) and the $F/M$ feedback (Newton II applies to the accelerating body) are all physically right.
+- The solution is complete: what is asked, the principle with its reason, symbols first, the km→m conversion, the substitution with units, the decade rule, and a real reasonableness check against the Earth.
+- The hash is the same at the start and the end.

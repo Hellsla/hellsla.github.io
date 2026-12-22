@@ -242,9 +242,49 @@ def friction_bars():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "energialajit": forms, "energian-muuttuminen": chain, "sailyminen": conservation, "kitka-pylvaat": friction_bars}
+# Kuvavaihtoehdot (work queue 61.6): the four answers of Ennuste 1 as energy bars at the bottom of the half-pipe. Same axes and the same dashed
+# line of the starting energy in every option; only the height of the kinetic-energy bar differs (the potential energy is zero at the bottom by the task's own zero level).
+def _bottom_option(fid, label, ek):
+    f = Fig(fid, 330, label)
+    ax = Axes(f, (130, 270), (430, 30), x=(0, 2), y=(0, 1200), xticks=[], yticks=[400, 800, 1200], xlabel=None, ylabel=r"E\ (\text{J})")
+    bw = 76
+    for xc, val, col in ((ax.X(0.5), 0, POT), (ax.X(1.5), ek, KIN)):
+        if val > 0: f.rect(xc - bw / 2, ax.Y(val), bw, ax.Y(0) - ax.Y(val), col, INK, 2)
+        else: f.line(xc - bw / 2, ax.Y(0) - 2, xc + bw / 2, ax.Y(0) - 2, INK, 4)       # a zero bar: a thick line on the axis, so "nothing" is drawn, not left out
+    f.line(ax.x0, ax.Y(981), ax.x1 + 8, ax.Y(981), HOT, 2.5, "9 7")
+    f.tex(ax.x1 + 14, ax.Y(981) - 4, r"981\,\text{J}", "start", HOT, w=110)
+    f.tex(ax.X(0.5), ax.Y(0) + 28, r"E_\text{p}", "middle", w=40)
+    f.tex(ax.X(1.5), ax.Y(0) + 28, r"E_\text{k}", "middle", w=40)
+    return f.svg()
+
+
+_BOTTOM = "Pylväskaavio mittakaavassa: energia-akseli 0–1200 J, ja katkoviiva kohdassa 981 J on lähtöenergia. Vasemmassa pylväässä on potentiaalienergia, oikeassa liike-energia pohjalla. Potentiaalienergia on nolla. "
+
+
+def opt_ek_all():
+    return _bottom_option("fy21-opt-all", _BOTTOM + "Liike-energian pylvään yläreuna on katkoviivan kohdalla, 981 J.", 981)
+
+
+def opt_ek_zero():
+    return _bottom_option("fy21-opt-zero", _BOTTOM + "Myös liike-energia on nolla: pylvästä ei ole.", 0)
+
+
+def opt_ek_more():
+    return _bottom_option("fy21-opt-more", _BOTTOM + "Liike-energian pylväs ulottuu katkoviivan yläpuolelle, noin 1150 J:iin.", 1150)
+
+
+def opt_ek_less():
+    return _bottom_option("fy21-opt-less", _BOTTOM + "Liike-energian pylväs jää katkoviivan alapuolelle, noin 650 J:iin.", 650)
+
+
+FIGURES = {"hero": hero, "energialajit": forms, "energian-muuttuminen": chain, "sailyminen": conservation, "kitka-pylvaat": friction_bars,
+           "opt-ek-all": opt_ek_all, "opt-ek-zero": opt_ek_zero, "opt-ek-more": opt_ek_more, "opt-ek-less": opt_ek_less}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "sailyminen": "reveals: every energy value at the three moments, the thermal energy included, and the total 800 J",
     "kitka-pylvaat": "safe: E_p and E_k at A, B and C on 100 J gridlines; no thermal energy, no total, no value labels (other data than sailyminen)",
+    "opt-ek-all": "safe: one option of Ennuste 1 (kinetic energy bar at the dashed 981 J line, potential zero), no verdict",
+    "opt-ek-zero": "safe: one option of Ennuste 1 (both energies zero), no verdict",
+    "opt-ek-more": "safe: one option of Ennuste 1 (kinetic energy bar above the 981 J line), no verdict",
+    "opt-ek-less": "safe: one option of Ennuste 1 (kinetic energy bar below the 981 J line), no verdict",
 }

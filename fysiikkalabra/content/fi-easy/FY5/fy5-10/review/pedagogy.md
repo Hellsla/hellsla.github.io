@@ -1,24 +1,27 @@
 VERDICT: PASS
-CONTENT-HASH: 3f82da5720546683
+CONTENT-HASH: 3e3c7592f8d7c322
 
 ## Blocking
+
 (none)
 
 ## Polish
-- lesson.md:12, :71, :110, :150 — four paragraphs run 127–134 words (the opening "Aalto on etenevä häiriö" and "Nopeus riippuu väliaineesta, taajuus lähteestä"), above the ~120 limit for an S2 reader — split each at its natural turn (e.g. after "Siksi narun päässä oleva kello voi kilahtaa." and before "Tämä ei kuitenkaan päde kaikkiin aaltoihin.").
-- lesson.md:150 — dispersiivinen aalto and the tsunami remark are beyond the slot (v = fλ, transverse/longitudinal) and add difficult words for S2 students — cut them or move to a closed box; "Narun aallon ... ei riipu amplitudista" can stay as one sentence.
-- lesson.md:12 — the real-wave note (ajautuva esine, kaasun lämpöliike) in the very first paragraph weakens the clean "energia, ei ainetta" idea before the student has committed to it — move it after the pysähdy box or to the misconception section.
-- inquiry.json ennuste-1 feedback — option feedback says "Mallin arvot osoittavat ..." and quotes the sim's numbers; it is shown only after the experiment, so it is not premature, but the student who reopens it should be pointed to koe-1 by name — add "koe 1" to the wording.
-- exit-ticket.json — both questions are about the same idea family (energia/aine, f vs λ); fine for core, but a third sentence on reading (x,y) vs (t,y) graphs would test the lesson's other main skill.
+
+- lesson.md, Ydinajatus (kappale "Aalto on etenevä häiriö") — kappale on pitkä ja sisältää slotin ulkopuolisia sivupolkuja (kaasun lämpöliike, pinta-aallon ajautuminen); kuuden lauseen "ideaalinen malli" -varaus riittäisi. Pilko kahteen kappaleeseen tai siirrä poikkeukset yhteen lyhyeen huomautukseen.
+- lesson.md, "Nopeus riippuu väliaineesta, taajuus lähteestä" — dispersio ja tsunami (aallon nopeus kasvaa meren syvyyden mukana) ylittävät tavoitteen "poikittainen/pitkittäinen, v = fλ" ja kuormittavat helpon tason lukijaa. Poista tai tiivistä yhteen lauseeseen.
+- inquiry.json, koe-1 intro ("Kirjaa mittaus") ja koe-2, koe-3 — sim-arvot ovat mallin arvoja, ei mittauksia (inquiry-spec). Käytä "kirjaa arvo" / "kirjaa rivi"; johtopäätöksen malli sanoo jo "mallin arvoja".
+- inquiry.json, tarkistus-1 — kahden narun liitos tuo väliaineen vaihdon (taajuus säilyy), joka kuuluu vasta myöhempään lukuun. Tehtävä on hyvä käsitetesti, mutta mainitse tehtävänannossa, ettei heijastumista tarkastella; muuten sisältö on slotin reunalla.
+- inquiry.json, koe-3 — ei omaa ennustetta; ennuste 2 kattaa vain taajuuden. Lisää kokeen introon yksi lause ("Ennusta ensin: kasvaako vai pieneneekö λ, kun jännitys pienenee?"), jotta tulos ei tule yllätyksenä.
 
 ## Checked
-- Path: hook question is answered only after predictions and koe-1; prerequisite (jaksonaika, taajuus) is retrieved in kertaus and used again in the lesson.
-- Predictions 1 and 2 have plausible misconception distractors; koe-1/2/3 lock the right variables and can refute each wrong option (P moves only 5 cm, v stays 2,0 m/s, λ halves).
-- Conclusion explain has observable criteria that match the prompt; model answer states model values.
-- Worked example has seven staged steps with symbolic solution first, units, sensible sig figs and a check.
-- Etsi virhe and siirto fit the goals (graph-axis confusion, f and λ); three hints and real mistake values with repairing feedback.
-- tarkistus-2 figure is needed, legible at 366 px, shows crests at 0,5, 2,0 and 3,5 m without giving λ; wrong-answer feedback matches reading mistakes.
-- Simulation at 390 px: picture, graph, controls and readout visible; text behind Käyttöohje, Mallin oletukset, Laskennan selitys.
-- Finnish: Selkeä suomi acceptable, glossary terms used, case after number+unit correct.
-- Workload fits about one hour (core path three experiments; kertaus, virhe, siirto optional).
-- Exercises not judged (separate set).
+
+- Polku: kertaus (f, T) -> ennuste -> sim -> koe -> teoria -> esimerkki -> tarkistus; avauskysymys ("mikä kulki kädestä tolpalle") vastataan vasta ennusteiden jälkeen (pohdi).
+- Ennuste 1: neljä kuvallista vaihtoehtoa (390 px -kaappaus), kuvat tunnistettavia, oranssi nuoli + muoto, ei vain väri; kuvat eivät paljasta oikeaa vastausta etukäteen.
+- Ennusteet 1 ja 2 ovat kumottavissa kokeilla (xFront, dyMax/dxMax; lambda, v); väärien vaihtoehtojen palaute korjaa virhekäsityksen.
+- Sim 390 px: aaltokuva, P-kuvaaja ja lukemat mahtuvat; Käyttöohje, Mallin oletukset ja Laskennan selitys nimettyjen laatikoiden takana.
+- Kokeissa vain yksi muuttuja (aalto / f / jännitys), muut lukittu; koe 2 antaa fλ = v -taulukon, jota johtopäätös käyttää.
+- Esimerkki porrastettu (7 vaihetta), pulssista nopeus, sitten λ; järkevyystarkistus mukana; ei toista tehtäviä.
+- Siirtotehtävä: kolme vihjettä, virhepalaute (25, 9) nimeää todelliset virheet; ratkaisu seurattavissa.
+- Etsi virhe (t,y vs x,y) tukee kuvaajaerottelua; tarkistus-2 (kuva) vaatii kuvan lukemisen, virhearvot todellisia.
+- Suomi: termit (aallonpituus, pitkittäinen, väliaine) vastaavat sanastoa; kielioppivirheitä ei löytynyt. Poistumislippu testaa ydinajatuksen.
+- Sisältö pysyy slotin sisällä (poikittainen/pitkittäinen, v = fλ), työmäärä noin tunti; harjoituksia ei arvioitu.

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b44adea7e92680f5
+CONTENT-HASH: fe51434a3782f7fb
+SCOPE: delta added-exercise from b44adea7e92680f5 base 86e9f24666d2
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] solutions.md — the incline Kaava is one dense paragraph of five equations; it reads correctly, splitting it in two is optional.
+None.
 
 ## Checked
-- Delta (solutions.md Kaava rewrite, vector SigmaF = m a with components). Opened at 1280 px in content/fi-easy/FY4/fy4-6/review/shots/: fy4-6-open-exercises-L3-1280-3.png, fy4-6-open-exercises-L3-1280-9.png. Other hunks read from the diff.
-- Basic equation, component equations, derived formula, then substitution into the last symbolic form; nothing clipped, formulas clean. Hash unchanged at the end.
+- Delta: added order-of-magnitude exercise fy4-6-L1-10. Opened in content/fi-easy/FY4/fy4-6/review/shots/: fy4-6-open-exercises-1280-10 (task choices, reasons, feedback, opened solution at 1280 px).
+- Formulas render cleanly, aligned chains, answer box and Järkevyys block set apart, unit LaTeX with thin spaces, decimal comma, no clipping. Hash unchanged at the end.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 147b6688ecad4343
+CONTENT-HASH: 4a4ce5577d9fa5d3
 
 ## Blocking
 
 ## Polish
-- lesson.md:129 — "A standing wave can form only if a whole number of half wavelengths fits": the sim shows a weak steady pattern with nodes and antinodes at every frequency (for example $150\,\text{Hz}$: $A = 1.0\,\text{mm}$, the readout says 2 nodes and 2 antinodes), because the driven end is not a node. That fits the lesson's "strong standing wave" wording, but a student counting nodes off resonance may be puzzled — consider "A *strong* standing wave forms only if …" or a line in the Model assumptions box saying that between the peaks the driven rope makes only a small, weak pattern.
-- inquiry.json:118 (calc) — for the tubes, $a$ is not the source's displacement amplitude. $U = a\cos ks/\sin kL$ and $a\sin ks/\cos kL$ amount to a fixed pressure drive at the loudspeaker, so $|U(0)| \ne a$. The model box (line 117) does say "for the string", but the calc box gives $a = 1.0\,\text{mm}$ for all three. Consider "$a$ sets the strength of the drive" for the tubes.
+- inquiry.json `simulaatio.model` — Off resonance the model's driven (loudspeaker) end of a pipe can become a displacement node, for example the closed pipe at 200 Hz and 400 Hz, which koe-2 asks the student to record, or the open pipe at 100 Hz. This happens because the drive sets the pressure at the mouth. The text speaks only about the natural frequencies, so it is not wrong, but a student who reads "nodes 2" at 200 Hz may wonder why the open end is a node — add one clause: "between the natural frequencies the loudspeaker end follows the drive and need not be an antinode".
+- inquiry.json `simulaatio.model` — In the same way, at 50 Hz on the string the vibrator end x = 0 is marked A (|U| = a = A = 1.0 mm). This is correct for the model, but it could be noted that the 1 mm marks off resonance belong to the driven end.
 
 ## Checked
-- The sim's three formulas, rederived independently: incident plus reflected wave with damping, string $u(0)=a$, $u(L)=0$; tubes driven by pressure at $x=0$, with $\partial u/\partial x(L)=0$ (open) or $u(L)=0$ (closed). My results match sim.js and lesson-answers.py exactly. Resonances emerge at $nv/(2L)$ and at odd $nv/(4L)$; the peak is $1/\sinh 0.06 = 16.7$.
-- Every feedback number in the predictions and the conclusion matches the model: string 100/200/300 Hz give 16.7 mm with 2/3/4 nodes and λ = 1.20/0.60/0.40 m, and 50/150 Hz give 1.0 mm; closed tube 100/300/500 Hz give 16.7 mm, 150 Hz gives 1.41 mm and 200/400 Hz give 1.0 mm. The open tube peaks at 200 and 400 Hz.
-- Each experiment isolates $f$: for experiment 1, tila, L and v are locked; for the tubes, v is fixed at $340\,\text{m/s}$ (slider disabled). The measured keys A, solmut, kuvut and lambda are all in simState.
-- Worked example: 143 m/s and 0.433 m, symbolic first, three significant figures justified, a real ratio check.
-- siirto: 170 Hz, with mistakes 113, 227 and 56.7 Hz. tarkistus-2: 0.80 m, with mistakes 0.40 and 2.4 m. Both solutions are complete.
-- Every choice item has exactly one correct option, and every distractor's feedback is correct (kertaus, ennuste-1/2, virhe, tarkistus-1).
-- Theory: nodes and antinodes, λ/2 and λ/4, n antinodes and n+1 nodes, displacement nodes and antinodes in tubes, end correction stated, closed pipe an octave lower, tension/thickness → v. The conditions are stated: ideal reflection, real nodes vibrate slightly, no energy transport in the ideal case.
-- Figures 2–5: the λ/2 and λ/4 brackets are correct; the closed tube's f₃ interior node lies L/3 from the open end; the length labels are right.
-- The exit ticket (n = 3: 4 nodes, 3 antinodes; flute against clarinet, factor 2) and the explain model answer agree with the theory.
-- Scope: standing waves are in FY5's central contents; no later-course physics.
+- I recomputed sim.js's steady state independently: k = 2πf/v − i·0.06/L, U = a sin ks/sin kL, a cos ks/sin kL and a sin ks/cos kL, with the same node and antinode rule. String L = 0.60 m, v = 120 m/s: A = 16.7 mm at 100, 200 and 300 Hz, with 2, 3 and 4 nodes; A = 1.0 mm at 50, 150 and 250 Hz. Closed pipe L = 0.85 m: 16.7 mm at 100, 300 and 500 Hz; 1.0 mm at 200 and 400 Hz; 1.41 mm at 150 Hz. Open pipe: peaks at 200, 400 and 600 Hz. Every number in the predictions' feedback and in the conclusion's model answer matches.
+- The resonances emerge from the boundary conditions and are not fed into the model. The ends behave correctly: a fixed or closed end is always a node, and the undriven open end is always an antinode. The peak gain is 1/sinh 0.06 = 16.7. The model box states the damping, the 1.0 mm drive amplitude, that there is no end correction, and that every number is a model value.
+- Experiments: koe-1 locks tila, L and v; koe-2 and koe-3 lock tila and L, and v is fixed at 340 m/s for the pipes. The measured keys A, solmut, kuvut and lambda all exist in simState. The ranges reach every peak on the 5 Hz slider steps.
+- Worked example: v = 2Lf₁ = 143 m/s and L′ = v/(2f₁′) = 0.433 m. The unknowns are solved symbolically first, the sig figs are justified, and the ratio check is a real check.
+- Transfer task: f₃ = 3v/(4L) = 170 Hz. Each mistake value is right with feedback that fits: 113 Hz (2f₁, or v/(2L)), 227 Hz (open-pipe f₂), 56.7 Hz (f₁). Check 2: λ₃ = 4L/3 = 0.80 m, with mistakes 0.40 m and 2.4 m. Error-spotting task: 200 Hz → 100 Hz.
+- Every choice item has exactly one correct option, and each distractor's feedback gives the right physics: reflection in opposite phase at a fixed end; 200 Hz for two loops; 300 Hz for the closed pipe; λ₁ = 2L with an antinode in the middle.
+- Theory: f_n = nv/(2L) for a string and an open pipe; nv/(4L) with n odd for a closed pipe. Nodes are λ/2 apart and node to antinode is λ/4. The ideal-reflection and end-correction conditions are stated. Summary, exit ticket and tarkistus-3 model answer agree with the theory.
+- Superposition animation: wavelength 214 px; the nodes, including the wall, are 107 px apart; the sum's scale 1, 0.707 and 0 at t = 0, T/8 and T/4 follows cos(2πt/T); the reflected wave is inverted at the wall.
+- The figures for nodes, string modes and pipes, and the four Tarkistus 1 option figures, match their conditions and captions (screenshots).
+- Scope: standing waves and natural frequencies are FY5 central content; no angular quantities.

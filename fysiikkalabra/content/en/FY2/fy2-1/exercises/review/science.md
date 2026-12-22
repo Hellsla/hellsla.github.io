@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bb80515a60a9b5f8
+CONTENT-HASH: ca2195fd373612f9
+SCOPE: delta added-exercise from bb80515a60a9b5f8 base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- content/en/FY2/fy2-1/exercises/solutions.md:222 (L3-01 Principle) — "The system is isolated" does not name the system. — Name it, e.g. "The sledge, the child, the hill and the air form an isolated system" (C, not wrong).
-- solutions.md L3-01 Reasonableness: the fi clause "and the increase is smaller than the decrease in potential energy because of friction" is still missing. Add it for parity.
+- content/en/FY2/fy2-1/exercises/solutions.md (fy2-1-L1-11 Reasonableness) — "since the heating value of wood is clearly smaller than that of petrol" reads as the reason the comparison holds; it explains why the petrol mass (1.5 kg) is smaller than the wood mass (4 kg). — Say "less petrol than wood is needed, because …" (C).
 
 ## Checked
-- Hash bb80515a60a9b5f8 at the start and at the end.
-- Round-1 Blocking fixed: the L3-04 Principle (solutions.md:277 ff.) now says "In part c the total consumption is assumed to stay the same. Energy is conserved, so the fossil energy that is replaced must come from some other source." This agrees with answer c) and with the fi text. The old "energy needed for the same use does not change" wording is gone.
-- The L3-04 c) last paragraph: "over $70\,\text{PJ}$ … more than $190\,\text{PJ}$" is now consistent.
-- The other diff lines add $E_\text{initial} = E_\text{final}$ (or $H = E/m$) as the starting equation in L1-01, L1-02, L1-03, L1-05, L2-01, L2-03, L2-04, L2-07, L2-08 and L3-05, and split paragraphs. The physics is correct and no number changed. L1-10 dry wood 16,2 MJ/kg and the hint naming the MAFY LHV table are plausible and give no answer.
-- L3-01: $E_\text{k,B} = 900\,\text{J}$. L3-02: $n = 5$, $3{,}36\,\text{J}$, and the Principle "multiplied by $0.80$" is correct. L3-04: 39,2 %, 218 GJ, > 70 PJ. Each was recomputed with my own model and matches answers.py and json (tolerance 0,02).
-- One script checked all 17 answers.py values against the en json: no mismatch.
+- Hash ca2195fd373612f9 at the start and the end. Delta judged: fy2-1-L1-11 only (task, choices, solution, answers.py lines).
+- Recomputed in one script with my own E = Hm: 4 logs × 0.8 / 1.0 / 1.5 kg at 16.2 MJ/kg = 5.2e7 / 6.5e7 / 9.7e7 J, all 10^8 J (factor > 3 rounds up); agrees with answers.py and the key.
+- Distractors recomputed: kJ/kg misread 6.5e4 J → 10^5; one 1 kg log 1.6e7 J → 10^7; 10 kg logs 6.5e8 J → 10^9. Each feedback names the error that really gives its option; exactly one option correct.
+- Physics: chemical energy released and changed to thermal energy fits FY2's energy-forms model; H = 16.2 MJ/kg is MAFY's dry-wood LHV, consistent with L1-10's source. A 1 kg dry log (forearm-long, palm-wide) is realistic.
+- Petrol comparison 64.8 / 43.4 = 1.49 kg correct.
+- Solution complete: asked, principle, assumptions, symbols, head estimate, closer calculation, answer, reasonableness. In FY2 scope.

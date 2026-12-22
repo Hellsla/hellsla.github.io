@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: fe42f4bd4bdd96ab
+CONTENT-HASH: 89237c3ae082015f
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json ennuste-1, first and third option feedback — they quote values (0,5 W; 4 W with 125 mW) that koe-1 does not ask the student to record (1,0, 1,5, 2,0, 3,0 W) — quote only recorded powers, e.g. "teholla 1,0 W sädettä ei ole, teholla 3,0 W teho on 80 mW".
-- inquiry.json johtopaatos model — ends with "Valinnaisen kokeen 3 mukaan ..." although the task is `after` only koe-1 and koe-2 — mark it as an extra ("Jos teit kokeen 3: ...") or make koe-3 required; the criteria also never ask for the role of the mirrors.
-- inquiry.json siirto — "Energiaero jää kuituun sisäenergiaksi. Kuinka paljon lämpöä kuituun syntyy" mixes internal energy and heat; write "Kuinka suuri teho muuttuu kuidun sisäenergiaksi ja siirtyy lämpönä pois?"
-- lesson.md Populaatioinversio — the paragraph on pumping is long (about 150 words) and holds three ideas (two-level limit, other laser types, ruby); split it into two with a short subheading, and explain "resonanssivalo" and "energiavyöt" in plain words for the fi-easy audience.
-- inquiry.json ennuste-2 — the prompt uses "resonanssi"-free wording but "täsmälleen tasojen erotus" is dense for S2 readers; add "(valon väri sopii atomille täydellisesti)".
+- The sim's pale model curve of P_ulos(P_p) is visible in the graph from the first look, so it shows the threshold shape before the student has made a run. The prediction is committed before the sim, so nothing is disclosed unfairly. Still, a faint curve that the point then follows makes Koe 1 more confirming than refuting. Consider showing it only after the second run.
+- The conclusion's model answer relies on optional Koe 3 ("Valinnaisen kokeen 3 mukaan inversio ei yksin riitä"). The explain criteria do not ask about the mirrors. Either add a mirror criterion or mark that sentence as "jos teit kokeen 3".
+- Ennuste 2 refers to "pumppausvalon fotonien energia on täsmälleen tasojen erotus". That is hard for S2 students. One short gloss ("sopiva väri") would help.
+- The "Populaatioinversio" paragraph (118 words) carries four ideas: the two-level limit, the three-level scheme, the semiconductor case and ruby. Split it after the two-level limit.
 
 ## Checked
-- Opening question (narrow, single-colour beam) is not answered before the student commits; it is answered by the mirror and stimulated-emission theory and revisited in the optional reflection.
-- Both predictions are arguable before the evidence; the model values (12,5, 35, 80 mW; 33,3, 40,0, 45,5 %) agree with the sim-spec formulas, so koe-1 and koe-2 can refute the wrong options, and each wrong option's feedback repairs its misconception.
-- Variable control: only P varies, levels and mirrors are locked; koe-3 (no mirrors) shows inversion is not enough and is optional.
-- Sim at 390 px (capture): atoms, level bars, 50 % mark and Pout graph are legible; text sits behind Käyttöohje, Mallin oletukset, Laskennan selitys; orange/blue also differ in the labels.
-- Worked example has seven stages, one step each, symbolic before numeric, with a reasonableness check against the graph.
-- Etsi virhe and siirto have misconception-based wrong options and mistakes with feedback that explains the error; solutions follow the seven-step form.
-- Checks: concept, calculation (level and answer 532 nm correct) and explanation with observable criteria match what they ask; exit ticket tests the mirror and the size-colour idea.
-- Slot goals met (stimulated emission, inversion, quantum structures, optional tunnelling); workload fits one lesson with optional items marked.
-- Finnish and number+unit case forms are correct in the read passages.
-- Not checked: exercises (separate set); full captures other than the sim.
+- Path: Pohdinta (hook, then an optional retrieval item), Ennusta (2 predictions), Tutki (sim, Koe 1, Koe 2, optional Koe 3, conclusion, data interpretation), Teoria, Esimerkit, Tehtävät, Testaa ja arvioi with a concept check, a calculation check, an explain check and the exit ticket. Covers laser operation (stimulated emission, inversion, mirrors) and quantum structures, as the slot asks. Tunneloituminen is optional, as the slot allows. The prior chapters are named.
+- Ennuste 1: four options, each with a distinct curve and a misconception. Koe 1 (varies P_p, locks levels and mirrors, min 4) can refute the linear, saturating and accelerating options. Koe 2 can refute "almost all atoms". Feedback cites model values, called model values, and names the physics.
+- The 390 px capture of the sketches is legible and uncluttered. Axes are labelled, no numbers, and the meaning sits in the option text, so colour is not needed.
+- The sim is legible at 390 px. Its canvas holds only labels and values. Käyttöohje, Mallin oletukset and Laskennan selitys are closed boxes. Controls are usable, and there are pause and speed controls.
+- The worked example has seven stages, symbolic first, with a reasonableness check against the graph.
+- Exercise levels as the packet states them, and the transfer task has three hints and feedback for its mistakes. The error-spotting item has real distractors.
+- Checks: misconception-based distractors, and explain criteria that are observable and match the question.
+- The hook discloses nothing before the student commits.
+- Selkeä suomi: terms are explained at first use. Workload is about an hour.
+- Hash unchanged at start and end (fi-easy).

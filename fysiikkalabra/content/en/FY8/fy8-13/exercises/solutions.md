@@ -568,3 +568,33 @@ $$
 The reading accuracy of the graph is also limited. The wall should therefore be made thicker than the $25\,\text{cm}$ of part c), so that there is a margin to the dose limit.
 
 **Reasonableness:** The thickness $20\,\text{cm}$ is four half-value thicknesses ($4 \cdot 5.0\,\text{cm}$), so the dose rate is $80 : 2^4 = 5.0\,\mu\text{Sv/h}$. The time $4.0\,\text{h}$ times the dose rate $5.0\,\mu\text{Sv/h}$ gives $20\,\mu\text{Sv}$. At $25\,\text{cm}$, five half-value thicknesses, the dose rate is $80 : 2^5 = 2.5\,\mu\text{Sv/h}$, and $8.0\,\text{h}$ gives $20\,\mu\text{Sv}$.
+
+## fy8-13-L1-09
+**Asked:** the order of magnitude of the energy $E$ absorbed in the body, in joules.
+**Principle:** The absorbed dose is the absorbed energy per unit of mass, $D = E/m$, and its unit is the gray, $1\,\text{Gy} = 1\,\text{J/kg}$. When the dose and the mass are known, the energy is the dose times the mass.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Dose $D = 6.0\,\text{Gy}$ (given) and mass $m = 70\,\text{kg}$ (given; a reasonable range is $60\ldots80\,\text{kg}$). The dose applies to the whole body, so the whole mass is used. No conversions are needed because the mass is in kilograms.
+
+**Formula in symbols.** $D = \dfrac{E}{m}$, so $E = Dm$.
+
+**Estimate in your head.** $$\begin{aligned}
+E &\approx 6\,\text{J/kg} \cdot 70\,\text{kg} \\
+&= 420\,\text{J} \\
+&\approx 4\cdot10^{2}\,\text{J}
+\end{aligned}$$
+
+So about $10^{3}\,\text{J}$.
+
+**Closer calculation.** $$\begin{aligned}
+E &= Dm \\
+&= 6.0\,\text{J/kg} \cdot 70\,\text{kg} \\
+&= 420\,\text{J} \\
+&= 4.2\cdot10^{2}\,\text{J}
+\end{aligned}$$
+
+The factor 4.2 is above $3$, so the order of magnitude is $10^{3}\,\text{J}$.
+
+**Answer:** $10^{3}\,\text{J}$. Reasoning: $E = Dm$ and $1\,\text{Gy} = 1\,\text{J/kg}$.
+
+**Reasonableness:** With $60\ldots80\,\text{kg}$ the energy is $360\ldots480\,\text{J}$, always the same order of magnitude, $10^{3}\,\text{J}$. Comparison: $420\,\text{J}$ would warm $70\,\text{kg}$ of water by only $\Delta T = 420/(4190 \cdot 70) \approx 0.0014\,\text{K}$. The energy is small; the harm comes from ionising radiation breaking molecules, not from heating.

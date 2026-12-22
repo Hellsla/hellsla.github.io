@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: a87d1199dc24605e
+CONTENT-HASH: 5d77f8e0c894b7d4
+SCOPE: delta added-exercise from a87d1199dc24605e base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-3/exercises/solutions.md:65 (L2-02) — the Kaava block ends with `r = d/2` after `T = 2\pi r/v`, so the symbolic form is not simplified to the end (rule: substitute into the last symbolic form). Either put `r = d/2` first and end with `T = \dfrac{\pi d}{v}`, or keep it as it is. Sijoitus substitutes $r = 20\,\text{m}$ correctly either way.
-- solutions.md L2-07 and L2-01 — `v = 2\pi r/T`, `T = 1/f`, `v = 2\pi r f`: the middle row is the definition $f = 1/T$ written the other way round. This is correct; it is a matter of taste.
+- solutions.md:331 (L1-12 Järkevyys) — the range $r = 6357\ldots6378\,\text{km}$ uses the polar radius, which does not apply to someone standing on the equator. Keep only $T = 86\,164\ldots86\,400\,\text{s}$ ($464\ldots465\,\text{m/s}$), or call 6357 km a deliberately rough value.
 
 ## Checked
-- The hash was the same at the start and at the end. I judged only the diff: the 13 Kaava steps were rewritten. Sijoitus, answers, units and tolerances are unchanged (the diffs of exercises.json and answers.py are empty).
-- Each new block starts from the basic equation and ends in the form that Sijoitus substitutes into:
-  - $v = 2\pi r/T$ with $f = 1/T$
-  - $v_1, v_2$ at the same $T$ (L2-04) or the same time $t$ on the half-circle arcs (L3-01)
-  - the chain speed $v_\text{k} = 2\pi r_\text{e} f_\text{e} = 2\pi r_\text{t} f_\text{t}$ (L3-03, no slipping)
-  - $r = R\cos\varphi$ (L3-04)
-  - $v_\text{A}, v_\text{B}$ at the same $f$ (L2-08)
-- L1-04: the tangent path $s = vt$ and $d^2 = r^2 + s^2$ are right, because the string breaks and the body moves along the tangent, perpendicular to the radius.
-- L3-02: $|\Delta\overline{v}|^2 = v^2 + v^2$ is right for a quarter turn, where the velocities are perpendicular.
-- I recomputed every number in one script. Everything matches the Sijoitus values: 2,618; 18,85; 0,25; 6,185; 7676; 0,4006; 5,98 min; 4523; 25,0; 7,710; 14,14; 19,23 km/h; 0,020; 0,2094 mm/s; 2,262; 463/408/213 m/s.
-- Notation follows the brief: $T$, $f$ in $\tfrac{1}{\text{s}}$, and no angular quantities, as the scope notes require.
+- The hash was c1fe3d3f7bf2174d at the start. Commit ab0cadbe95 then changed only the `10^6` feedback of L1-12. The broken `1{D}7\cdot10^{{6}}\,\text{{m/s}}` is now `1{,}7\cdot10^{6}\,\text{m/s}`. I re-judged the current file, and the hash 5d77f8e0c894b7d4 was the same in my final check.
+- Physics: the model is the lesson's $v = 2\pi r/T$, with $r$ the equatorial radius from MAFY and $T = 24\,\text{h}$. The symbolic form comes before the numbers, and $T = 86\,400\,\text{s}$ is converted correctly. The scope is right: no angular quantities.
+- Recomputed in one script:
+  - ref 463,8 m/s, sidereal 465,1, polar 462,3 m/s, all in the decade $10^3$ under the factor-3 rule
+  - the mental estimate $4\cdot10^7/9\cdot10^4 = 444$ m/s
+  - 1670 km/h
+- Distractors recomputed. Each one is wrong for the reason its feedback gives:
+  - $r/T = 73{,}8$ ($10^2$)
+  - $T = 1\,\text{h}$: 11 130 m/s ($10^4$)
+  - dividing by 24 gives $1{,}67\cdot10^6$ ($10^6$)
+- Exactly one option is correct. The answers.py asserts match the reference and the extremes.
+- "Emme tunne sitä, koska nopeus on tasainen" is a fair simplification at this level (C). The normal acceleration of $0{,}034\,\text{m/s}^2$ is negligible.

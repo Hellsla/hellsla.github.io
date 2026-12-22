@@ -241,8 +241,86 @@ def sankey():
     flow(250, 0.09, r"\text{kaukolämpö}")
     return f.svg()
 
-FIGURES = {"hero": hero, "grid": grid, "district": district, "storage": storage, "sankey": sankey}
+
+# Kuvavaihtoehdot (work queue 61.6): Ennuste 1 (how much of the fed-in electricity is lost) as energy-flow arrows to scale, and Käsite 1 (two district-heating
+# pipes) as two cross-sections. The same frame in every option; only the loss arrow (or the heat arrows) differs.
+def _loss_option(fid, label, lost):
+    f = Fig(fid, 300, label)
+    ytop, H, x0, xs, xend = 56, 100, 150, 270, 470
+    yloss = ytop + H + 20
+    lamp_flow(f, fid, x0, ytop, H, 1 - lost, xs, xend, yloss)
+    f.tex(x0 - 10, ytop + H / 2, r"\text{syötetty}", "end", w=130)
+    f.tex(xend - 90, ytop - 26, r"\text{perille}", "middle", GOOD, w=130)
+    f.tex(xend + 20, yloss + H * lost / 2 + 24, r"\text{häviö}", "start", w=100)
+    return f.svg()
+
+
+_LOSS = "Energiavirtakuvio mittakaavassa: verkkoon syötetty energia on harmaa nuoli vasemmalla; oikealle jatkuvat vihreä perille tulevan energian nuoli ja oranssi häviön nuoli, ja nuolten paksuudet ovat suhteessa energioihin. "
+
+
+def opt_loss_01():
+    return _loss_option("fy27-ol01", _LOSS + "Häviön nuoli on lähes näkymättömän ohut: noin tuhannesosa syötetystä energiasta.", 0.001)
+
+
+def opt_loss_4():
+    return _loss_option("fy27-ol4", _LOSS + "Häviön nuoli on ohut: noin kaksikymmenttäviidesosa syötetystä energiasta.", 0.04)
+
+
+def opt_loss_25():
+    return _loss_option("fy27-ol25", _LOSS + "Häviön nuoli on neljäsosa syötetyn energian nuolen paksuudesta.", 0.25)
+
+
+def opt_loss_50():
+    return _loss_option("fy27-ol50", _LOSS + "Häviön nuoli on puolet syötetyn energian nuolen paksuudesta, ja perille tulevan energian nuoli on yhtä paksu.", 0.5)
+
+
+def _pipe_option(fid, label, thin_len, thick_len):
+    """Two cross-sections of a district-heating pipe: hot water, steel wall and insulation (thin on the left, thick on the right); heat arrows out through the insulation, long = more heat."""
+    f = Fig(fid, 300, label)
+    cy = 138
+    for cx, outer, L, name in ((150, 52, thin_len, "ohut eriste"), (450, 88, thick_len, "paksu eriste")):
+        f.circle(cx, cy, outer, SAND_LIGHT, INK, 2.5)
+        f.circle(cx, cy, 44, IRON, INK, 2.5)
+        f.circle(cx, cy, 36, HEAT_LIGHT, None)
+        if L:
+            for sx, sy in ((1, 1), (1, -1), (-1, 1), (-1, -1)):
+                r0 = outer + 5
+                f.arrow(cx + sx * r0 * 0.7071, cy + sy * r0 * 0.7071, cx + sx * (r0 + L) * 0.7071, cy + sy * (r0 + L) * 0.7071, HEAT, 4, 15)
+        f.tex(cx, 276, r"\text{" + name + "}", "middle", w=240)
+    return f.svg()
+
+
+_PIPE = "Kaavakuva kahdesta kaukolämpöputken poikkileikkauksesta: sisällä kuuma vesi, sen ympärillä teräsputki ja ulommaisena eristekerros. Vasemmalla putkessa on ohut eriste ja oikealla paksu eriste. "
+
+
+def opt_pipe_thin():
+    return _pipe_option("fy27-op-thin", _PIPE + "Ohuen eristeen putkesta lähtee ympäristöön pitkät lämpönuolet, paksun eristeen putkesta lyhyet.", 56, 22)
+
+
+def opt_pipe_thick():
+    return _pipe_option("fy27-op-thick", _PIPE + "Paksun eristeen putkesta lähtee ympäristöön pitkät lämpönuolet, ohuen eristeen putkesta lyhyet.", 22, 56)
+
+
+def opt_pipe_same():
+    return _pipe_option("fy27-op-same", _PIPE + "Kummastakin putkesta lähtee ympäristöön yhtä pitkät lämpönuolet.", 40, 40)
+
+
+def opt_pipe_none():
+    return _pipe_option("fy27-op-none", _PIPE + "Kummastakaan putkesta ei lähde ympäristöön lämpönuolia.", 0, 0)
+
+
+FIGURES = {"hero": hero, "grid": grid, "district": district, "storage": storage, "sankey": sankey,
+           "opt-loss-01": opt_loss_01, "opt-loss-4": opt_loss_4, "opt-loss-25": opt_loss_25, "opt-loss-50": opt_loss_50,
+           "opt-pipe-thin": opt_pipe_thin, "opt-pipe-thick": opt_pipe_thick, "opt-pipe-same": opt_pipe_same, "opt-pipe-none": opt_pipe_none}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "sankey": "safe: shows only the shares 96/4 % and 91/9 %, no energies",
+    "opt-loss-01": "safe: one option of Ennuste 1 (loss arrow 0,1 % of the energy fed in), no verdict",
+    "opt-loss-4": "safe: one option of Ennuste 1 (loss arrow 4 %), no verdict",
+    "opt-loss-25": "safe: one option of Ennuste 1 (loss arrow 25 %), no verdict",
+    "opt-loss-50": "safe: one option of Ennuste 1 (loss arrow 50 %), no verdict",
+    "opt-pipe-thin": "safe: one option of Käsite 1 (long heat arrows from the thin-insulated pipe), no verdict",
+    "opt-pipe-thick": "safe: one option of Käsite 1 (long heat arrows from the thick-insulated pipe), no verdict",
+    "opt-pipe-same": "safe: one option of Käsite 1 (equal heat arrows), no verdict",
+    "opt-pipe-none": "safe: one option of Käsite 1 (no heat arrows), no verdict",
 }

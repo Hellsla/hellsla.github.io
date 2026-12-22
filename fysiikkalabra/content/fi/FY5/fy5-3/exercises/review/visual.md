@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a87d1199dc24605e
+CONTENT-HASH: 5d77f8e0c894b7d4
+SCOPE: delta added-exercise from a87d1199dc24605e base 16be6589b711
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] fy5-3-L1-12 solution, "Arvio päässä": the rough estimate ends at v ≈ 4,4·10^2 m/s while the correct-choice feedback and "Tarkempi lasku" say 4,6·10^2 m/s; say "noin 4,4·10^2 m/s" in the feedback for consistency.
 
 ## Checked
-- Captures (content/fi/FY5/fy5-3/review/shots, current for this hash): open-exercises-1280-2 (3-3, unchanged single-line Kaava beside the edited ones), L3-1280-3 (3-22 Kaava start), L3-1280-4 (3-22 Kaava end, Muunnokset, Sijoitus).
-- Multi-row Kaava blocks (5 rows in 3-22) align at `=`, KaTeX clean, subscripts and fractions legible, no clipping or overflow; Sijoitus and answers unchanged. Picture karuselli (teacher-approved, carried) not opened.
+- Opened fy5-3-open-exercises-1280-11.png and -12.png: KaTeX clean, chains aligned at "=", nothing clipped, order principle → formula → substitution → result → check holds.
+- The `{D}` defect of round 1 is fixed (exercises.json line 170 reads $v \approx 1{,}7\cdot10^{6}\,\text{m/s}$).
+- The other exercises were not re-reviewed (delta).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+
+(Written by the coordinator from the visual reviewer's returned report; the reviewer had no write step in its instructions.)

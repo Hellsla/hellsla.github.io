@@ -278,10 +278,65 @@ def scene():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "scene": scene, "types": types, "birth": birth, "graphs": graphs,
+# --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
+from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
+from fbd import FORCE, VELOCITY, NET
+
+
+# Ennuste 1: a wave runs along a string to the post on the right; P is one marked point of the string. The options differ only in the
+# orange path or arrow drawn at P: along with the wave, up and down in place, up and down while drifting along, back and forth along the string.
+def _opt_p(fid, label, kind):
+    f = Fig(fid, 200, label, width=400, size=26)
+    cy, px = 100, 240
+    pts = [(30 + i * 2, cy - 28 * math.sin(2 * math.pi * (30 + i * 2 - 30) / 140)) for i in range(0, 166)]
+    f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts), stroke=INK, w=4)
+    f.rect(358, 62, 14, 76, RULE_LIGHT, MUTED, 2.5)
+    f.arrow(60, 176, 130, 176, MUTED, 3.5, 14)
+    if kind == "along":
+        f.arrow(px, cy, px + 82, cy, HEAT, 4, 15)
+    elif kind == "updown":
+        f.arrow(px, cy, px, cy - 40, HEAT, 4, 15); f.arrow(px, cy, px, cy + 40, HEAT, 4, 15)
+    elif kind == "drift":
+        zz = [(px + 24 * k, cy + (-26 if k % 2 == 0 else 26) * (0 if k == 0 else 1)) for k in range(0, 5)]
+        zz = [(px, cy)] + [(px + 22 * k, cy + (-26 if k % 2 else 26)) for k in range(1, 5)]
+        f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in zz[:-1]), stroke=HEAT, w=3.5)
+        (x0, y0), (x1, y1) = zz[-2], zz[-1]
+        f.arrow(x0, y0, x1, y1, HEAT, 3.5, 15)
+    else:
+        f.arrow(px, cy, px - 42, cy, HEAT, 4, 15); f.arrow(px, cy, px + 42, cy, HEAT, 4, 15)
+    f.circle(px, cy, 9, HEAT, WHITE, 2.5)
+    f.tex(px - 20, cy + 22, r"\text{P}", "middle", HEAT)
+    return f.svg()
+
+
+_P_BASE = "Vaihtoehto: kireä naru, jossa aalto etenee vasemmalta oikealle kohti tolppaa (harmaa nuoli); narun yksi kohta P on merkitty oranssilla pisteellä. "
+
+
+def opt_p_along():
+    return _opt_p("fy510-opt-along", _P_BASE + "Pisteestä P lähtee oranssi nuoli oikealle kohti tolppaa: piste kulkee aallon mukana.", "along")
+
+
+def opt_p_updown():
+    return _opt_p("fy510-opt-updown", _P_BASE + "Pisteestä P lähtee oranssi kaksoisnuoli ylös ja alas: piste liikkuu vain pystysuunnassa omalla kohdallaan.", "updown")
+
+
+def opt_p_drift():
+    return _opt_p("fy510-opt-drift", _P_BASE + "Pisteestä P lähtee oranssi siksak-polku, joka nousee ja laskee ja etenee samalla oikealle kohti tolppaa.", "drift")
+
+
+def opt_p_back():
+    return _opt_p("fy510-opt-back", _P_BASE + "Pisteestä P lähtee oranssi kaksoisnuoli vasemmalle ja oikealle narun suuntaan: piste liikkuu edestakaisin narun suunnassa.", "back")
+
+
+FIGURES = {"opt-along": opt_p_along, "opt-updown": opt_p_updown, "opt-drift": opt_p_drift, "opt-back": opt_p_back,
+           "hero": hero, "scene": scene, "types": types, "birth": birth, "graphs": graphs,
            "valokuva": snapshot, "yt-kuvaaja": history}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-along": "safe: one option of Ennuste 1 (P moves along with the wave), no verdict",
+    "opt-updown": "safe: one option of Ennuste 1 (P moves up and down in place), no verdict",
+    "opt-drift": "safe: one option of Ennuste 1 (P moves up and down and drifts), no verdict",
+    "opt-back": "safe: one option of Ennuste 1 (P moves back and forth along the string), no verdict",
     "types": "reveals: points of a transverse wave move across, coils of a longitudinal wave along the direction of travel",
     "birth": "reveals: in one period the wave advances one wavelength (v = λ/T)",
     "graphs": "reveals: λ is read off a snapshot (x, y) and T off one point's (t, y) graph",

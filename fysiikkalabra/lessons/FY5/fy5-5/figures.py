@@ -180,5 +180,43 @@ def rakenteet():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "vuorovaikutus": vuorovaikutus, "kaava": kaava, "kuvaaja": kuvaaja, "kentta": kentta,
+# --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
+from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
+from fbd import FORCE, VELOCITY, NET
+
+
+# Tehtävä L1-06: Earth and Moon; the force on the Moon (towards Earth) is the same in every option; the options differ only in the arrow
+# of the force on Earth (towards the Moon): equal, much shorter, longer, or none.
+def _pick_pair(fid, label, ln):
+    f = Fig(fid, 230, label, width=400, size=26)
+    f.circle(85, 120, 62, COLD_LIGHT, COLD, 2.5)
+    f.circle(335, 120, 26, RULE_LIGHT, MUTED, 2.5)
+    f.tex(85, 120, r"\text{Maa}", "middle")
+    f.tex(335, 175, r"\text{Kuu}", "middle")
+    f.arrow(309, 130, 239, 130, FORCE, 4.5, 16)
+    f.tex(274, 156, r"\overline{F}_1", "middle", FORCE)
+    if ln:
+        f.arrow(147, 90, 147 + ln, 90, FORCE, 4.5, 16)
+        f.tex(147 + ln / 2, 62, r"\overline{F}_2", "middle", FORCE)
+    return f.svg()
+
+
+def pick_pair_equal():
+    return _pick_pair("fy55-pick-equal", "Vaihtoehto: Maa vasemmalla ja Kuu oikealla. Kuuhun vaikuttava voima F1 osoittaa kohti Maata, ja Maahan vaikuttava voima F2 osoittaa kohti Kuuta; nuolet ovat yhtä pitkät.", 70)
+
+
+def pick_pair_small():
+    return _pick_pair("fy55-pick-small", "Vaihtoehto: Maa vasemmalla ja Kuu oikealla. Kuuhun vaikuttava voima F1 osoittaa kohti Maata, ja Maahan vaikuttava voima F2 osoittaa kohti Kuuta; Maahan vaikuttavan voiman nuoli on paljon lyhyempi.", 20)
+
+
+def pick_pair_large():
+    return _pick_pair("fy55-pick-large", "Vaihtoehto: Maa vasemmalla ja Kuu oikealla. Kuuhun vaikuttava voima F1 osoittaa kohti Maata, ja Maahan vaikuttava voima F2 osoittaa kohti Kuuta; Maahan vaikuttavan voiman nuoli on pidempi.", 120)
+
+
+def pick_pair_none():
+    return _pick_pair("fy55-pick-none", "Vaihtoehto: Maa vasemmalla ja Kuu oikealla. Vain Kuuhun vaikuttava voima F1 on piirretty, ja se osoittaa kohti Maata; Maahan ei ole nuolta.", 0)
+
+
+FIGURES = {"pick-equal": pick_pair_equal, "pick-small": pick_pair_small, "pick-large": pick_pair_large, "pick-none": pick_pair_none,
+           "hero": hero, "vuorovaikutus": vuorovaikutus, "kaava": kaava, "kuvaaja": kuvaaja, "kentta": kentta,
            "planeetat": planeetat, "rakenteet": rakenteet}

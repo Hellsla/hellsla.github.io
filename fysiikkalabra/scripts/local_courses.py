@@ -28,6 +28,13 @@ A course's fields (all texts in the language of the file):
   sessions                               optional: about how many lessons the course is taught in; the front page
                                          says "about N lessons" instead of counting the units (FY14: 16)
   overview                               optional: one paragraph after the chapters' lead (FY14: sessions, ★, Fotoni)
+  road                                   optional: {title, question, labels{goals,core,task,further,link}, sessions[8-ish], extras}: the
+                                         start of a course page, "Your Road to Fusion" (FY14, work queue 97.3): the course's
+                                         sessions in teaching order, each {title, question, goals (2-3), core [unit ids],
+                                         task {unit, title}, further [unit ids], link (to the course's main question)};
+                                         extras [{title, units}] are the other parts (French, Fotoni). Every text is in the
+                                         course's own language, so the pages of every language say the same; every unit is a
+                                         unit of the course's chapters and stands once (road_html, validate)
   mixer                                  optional: true links the YO-sekoitin page (scripts/mixer.py) from the course
                                          page and has build.py build it in every language that publishes the course
   quotes                                 optional: [{author, paragraphs, lang?, highlight?}], students' own words about the course
@@ -44,6 +51,8 @@ A course's fields (all texts in the language of the file):
   front_title                            optional: a course without a course code shows its title in the code's place
                                          (green) and this short title after it on the front page, like Ahjo's rows
                                          (LUMA-tutor, Kilparobotiikka; teacher 2026-11-12)
+  hidden                                 optional: true keeps the course off the site (no front-page tile, no course page) while
+                                         its units are written; load(registry=True) and units.py still see it (CSI, 81.1)
   theme                                  optional: "kiviruukki" = the page in Kiviruukin lukio's colours and fonts with
                                          the header symbol in them, like the Ahjo pages (Kilparobotiikka, teacher 2026-11-08)
   pathway                                investigation ids in the course's order; the course page lists its published
@@ -81,13 +90,20 @@ def label(code):
     return code if code.startswith("FY") else ""
 
 
-def load(lang=i18n.SOURCE):
+# Ahjo's three courses are in the registry (71.9, B 354: school, theme, status, descriptions in every language) but their
+# pages, tiles and links are Ahjo's own (scripts/ahjo.py, ahjo.json), so load() leaves them out and nothing builds
+# AHJO1.html or a second tile; load(registry=True) and validate() see them.
+AHJO_CODES = ("AHJO1", "AHJO2", "DRONELABRA")
+
+
+def load(lang=i18n.SOURCE, registry=False):
     """{code: course} published in lang: the Finnish registry with that language's texts over it. A test copy of the
-    project without the registry has no local courses."""
+    project without the registry has no local courses. Ahjo's courses (AHJO_CODES) and a course with "hidden": true (Kiviruukki
+    CSI until its theme and the teacher's go-ahead, work queue 81.1) only with registry=True: no tile, no course page."""
     src = ROOT / REGISTRY
     if not src.is_file(): return {}
     # In course-number order (teacher 2026-11-04 "kurssit numeroiden mukaisessa järjestyksessä"): FY9 before FY10, FY14
-    base = dict(sorted(((k, v) for k, v in json.loads(src.read_text()).items() if not k.startswith("_")), key=lambda kv: order(kv[0])))
+    base = dict(sorted(((k, v) for k, v in json.loads(src.read_text()).items() if not k.startswith("_") and (registry or (k not in AHJO_CODES and not v.get("hidden")))), key=lambda kv: order(kv[0])))
     if lang == i18n.SOURCE: return base
     tr = ROOT / "content" / lang / REGISTRY
     tr = {k: v for k, v in json.loads(tr.read_text()).items() if not k.startswith("_")} if tr.is_file() else {}
@@ -107,7 +123,7 @@ def validate(curriculum):
     """Error lines for the Finnish registry: codes apart from the national modules, required texts, known statuses,
     prepare ids that are lessons of curriculum.json."""
     errs = []; lessons = {l["id"] for k, m in curriculum.items() if not k.startswith("_") for l in m.get("lessons", [])}
-    for code, c in load().items():
+    for code, c in load(registry=True).items():
         if not re.fullmatch(r"[A-Z][A-Za-z]*\d*", code): errs.append(f"{REGISTRY} {code}: a code is letters then digits (FY10, MS1)")
         if code in curriculum: errs.append(f"{REGISTRY} {code}: the code of a national module in curriculum.json")
         errs += [f"{REGISTRY} {code}: no {f}" for f in TEXT_FIELDS + ("status",) if not str(c.get(f, "")).strip()]
@@ -135,6 +151,8 @@ def validate(curriculum):
         for i, ph in enumerate(c.get("photos", [])):
             if not (ph.get("src") and ph.get("alt") and ph.get("width") and ph.get("height")): errs.append(f"{REGISTRY} {code}: photos[{i}] needs src, alt, width and height")
             elif not (ROOT / "assets" / ph["src"]).is_file(): errs.append(f"{REGISTRY} {code}: photos[{i}] {ph['src']} is not in assets/")
+        if c.get("road"):
+            errs += road_errors(code, c)
         if c.get("theme") not in (None, "kiviruukki"): errs.append(f"{REGISTRY} {code}: theme {c['theme']!r} is not 'kiviruukki'")
         for f in ("modes", "report"):
             errs += [f"{REGISTRY} {code}: {f}[{i}] needs title and text" for i, x in enumerate(c.get(f, [])) if not (x.get("title") and x.get("text"))]
@@ -143,6 +161,40 @@ def validate(curriculum):
         for i, x in enumerate(planned(lang)):
             if not (x.get("title") and x.get("text")): errs.append(f"{REGISTRY} _planned[{i}] ({lang}): needs title and text")
             if x.get("icon") not in ICONS: errs.append(f"{REGISTRY} _planned[{i}] ({lang}): icon {x.get('icon')!r} is not in module_icons.ICONS")
+    return errs
+
+
+ROAD_LABELS = ("goals", "core", "task", "further", "link")
+
+
+def road_errors(code, c):
+    """Error lines for a course's "road" (97.3): texts present, 2-3 goals, every unit one of the course's own units and
+    placed once, the task a unit of its own session, no field outside the list."""
+    r = c["road"]; errs = []; where = f"{REGISTRY} {code}: road"
+    units = {u["id"] for ch in c.get("chapters", []) for u in ch["units"]}
+    if not (r.get("title") and r.get("question")): errs.append(f"{where} needs title and question")
+    labels = r.get("labels", {})
+    errs += [f"{where}: label {k!r} is missing" for k in ROAD_LABELS if not str(labels.get(k, "")).strip()]
+    seen = set()
+    def place(ids, what):
+        for i in ids:
+            if i not in units: errs.append(f"{where}: {what} {i!r} is not a unit of the course")
+            elif i in seen: errs.append(f"{where}: {what} {i!r} is placed twice")
+            seen.add(i)
+    for n, s in enumerate(r.get("sessions", []), 1):
+        w = f"{where}.sessions[{n}]"
+        ch = c.get("chapters", [])
+        if n <= len(ch) and ch[n - 1]["title"] != s.get("title"): errs.append(f"{w}: title {s.get('title')!r} must equal chapter {n}'s title {ch[n - 1]['title']!r}")
+        errs += [f"{w}: no {f}" for f in ("title", "question", "link") if not str(s.get(f, "")).strip()]
+        if not 2 <= len(s.get("goals", [])) <= 3: errs.append(f"{w}: 2-3 goals, not {len(s.get('goals', []))}")
+        if not s.get("core"): errs.append(f"{w}: no core unit")
+        place(s.get("core", []) + s.get("further", []), f"session {n} unit")
+        t = s.get("task") or {}
+        if not (t.get("unit") in s.get("core", []) and str(t.get("title", "")).strip()): errs.append(f"{w}: task needs a title and a unit of its core")
+    for x in r.get("extras", []):
+        if not (x.get("title") and x.get("units")): errs.append(f"{where}: an extra needs title and units")
+        place(x.get("units", []), "extra unit")
+    if r.get("sessions") and seen != units: errs.append(f"{where}: units not placed: {sorted(units - seen)}")
     return errs
 
 
@@ -164,6 +216,22 @@ def head_rest(c, T):
             + (f'<p class="local-authors">{T("units.authors")}: {esc(", ".join(c["authors"][:-1]) + " " + T("units.and") + " " + c["authors"][-1] if len(c["authors"]) > 1 else c["authors"][0])}</p>' if c.get("authors") else "")
             + (f'<p class="notice local-language" role="note">{T("units.language_note_" + c["language"])}</p>' if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else "")
             + f'<p class="local-desc">{esc(c["description"])}</p>')
+
+
+def head_split(code, c, T):
+    """(top, notes) of a course page drawn from a unit (71.5, B2): the title block (icon, name, line), and the status and
+    language notes as ONE notice, which the unit's page puts below its picture and intro, so that on a phone the
+    first view is the picture and the sentence about the course. Same texts and meaning as head(); the description
+    is the page's meta line (the intro says it on the page)."""
+    top = f'<div class="mod-head">{head_icon(code, c)}<div><span class="eyebrow">{label(code) + " · " if label(code) else ""}{T("site.local_course_kind")}</span><h1>{esc(c["title"])}</h1></div></div>' \
+          f'<p class="lead">{esc(c["subtitle"])}</p>'
+    status = c["status"]
+    kind = f'<p class="notice local-kind" role="note">{T("site.local_distinct", school=esc(c["school"]))}</p>' if c.get("kind_note", True) else ""
+    parts = ([f'<strong>{T("site.local_status_" + status)}.</strong> {T("site.local_status_note_" + status)}'] if status != "ready" else []) \
+        + ([T("units.language_note_" + c["language"])] if c.get("language") and c["language"] != T.lang and T.lang not in c.get("translations", []) else [])
+    authors = (f'<p class="local-authors">{T("units.authors")}: {esc(", ".join(c["authors"][:-1]) + " " + T("units.and") + " " + c["authors"][-1] if len(c["authors"]) > 1 else c["authors"][0])}</p>' if c.get("authors") else "")
+    notes = kind + (f'<p class="notice local-status" role="note">{" ".join(parts)}</p>' if parts else "") + authors
+    return top, notes
 
 
 def head(code, c, T, start=""):
@@ -272,6 +340,19 @@ def topics_html(c, T, hrefs, lang_attr):
     return f'<div class="fy9-topics" id="unit-cards">{donut_html(T)}{out}</div>'
 
 
+def road_intro(c, T, i, hrefs, lang_attr=""):
+    """Chapter i's opening on the course page (97.20, teacher 2026-12-20): the chapter's question, "You will learn to" with
+    its goals and its task, from road.sessions[i-1] (session i is chapter i, same title: road_errors), under the chapter's
+    row over its cards. The cards below are the one list of the lessons; the optional ones carry the star."""
+    r = c.get("road") or {}; ss = r.get("sessions", [])
+    if i > len(ss): return ""
+    s = ss[i - 1]; L = r["labels"]; t = s["task"]
+    titles = {u["id"]: u["title"] for ch in c["chapters"] for u in ch["units"]}
+    task = (f'<a href="{hrefs[t["unit"]][1]}">{esc(t["title"])}</a>' if t["unit"] in hrefs else f'<span>{esc(t["title"])}</span> <span class="tag">{T("site.lesson_coming")}</span>')
+    return (f'<div class="ch-intro"{lang_attr}><p class="ch-q">{esc(s["question"])}</p><h4>{esc(L["goals"])}</h4><ul>'
+            + "".join(f"<li>{esc(g)}</li>" for g in s["goals"]) + f'</ul><p class="ch-task"><strong>{esc(L["task"])}:</strong> {task}</p></div>')
+
+
 def about_html(c, T, chapters, published):
     """The page's closing box (68.1: Tietoa opintojaksosta, Opintojaksolla opit and Valmistaudu jo nyt in one closed part): the description and notes, the goals in two columns, the chapters to prepare as chips."""
     body = head_rest(c, T)
@@ -313,7 +394,8 @@ def page_body(code, c, T, chapters, published, investigations=(), guides_html=""
         for i, ch in enumerate(c["chapters"], 1):
             # the course's chapter on a row of its own over its units, with their count (teacher 2026-11-10; the heading
             # only, no question under it, teacher 2026-11-08)
-            items += cardgrid.theme_row(f'{i} · {esc(ch["title"])}', T.count("units.row_units", len(ch["units"])), h_attrs=lang_attr)
+            items += cardgrid.theme_row(f'{i} · {esc(ch["title"])}', T.count("units.row_units", len(ch["units"])), h_attrs=lang_attr,
+                                        intro=road_intro(c, T, i, hrefs, lang_attr))
             for j, u in enumerate(ch["units"], 1):
                 lab = ""
                 num = T("site.chapter_n", n=f"{i}.{j}"); title = f'<span{lang_attr}>{esc(u["title"])}</span>' if lang_attr else esc(u["title"])

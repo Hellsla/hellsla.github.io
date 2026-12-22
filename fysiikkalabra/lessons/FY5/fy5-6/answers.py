@@ -50,4 +50,10 @@ nasa = {"Mercury": (57.9, 88.0), "Venus": (108.2, 224.7), "Earth": (149.6, 365.2
 kep = {n: (T / 1e3) ** 2 / (a_ / 1e2) ** 3 for n, (a_, T) in nasa.items()}   # T²/a³ in (10³ d)²/(10⁸ km)³: 0,0399 0,0399 0,0398 0,0398 0,0398 (solution's table; a³ 0,194 … 471,8, T² 0,00774 … 18,76)
 M_kep = 4 * math.pi ** 2 / (gam * 0.0398 * (8.64e7) ** 2 / (1e11) ** 3)      # slope 0,0398 -> 2,97·10⁻¹⁹ s²/m³ -> M_sun = 1,99·10³⁰ kg (reasonableness check)
 a["fy5-6-L2-09"] = nasa["Earth"][1] * (nasa["Mars"][0] / nasa["Earth"][0]) ** 1.5   # d): T_Mars = T_E (a_M/a_E)^(3/2) = 365,2 d · 1,52406^1,5 = 687,12 d -> 687,1 d (NASA 687,0; with a_M = 227,9: 686,67 d)
+# fy5-6-L1-12 (order-of-magnitude task, no printed key): Earth-Moon force F = γMm/r², reference and defensible extremes (R1, R2)
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+_F = lambda M, m, r: gam * M * m / r ** 2
+ref = _F(5.97e24, 7.346e22, 3.844e8);  lo = _F(5.9e24, 7.3e22, 3.9e8);  hi = _F(6.0e24, 7.4e22, 3.8e8)   # 1,98·10²⁰ N; 1,89...2,05·10²⁰ N
+assert decade(lo) == decade(ref) == decade(hi) == 20 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

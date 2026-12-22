@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5d991cc633c7267e
+CONTENT-HASH: ba0c9ef6849578b3
 
 ## Blocking
 
 ## Polish
-- [Minor] theory-1280-1, "Where does the energy go?" — "100–degree water" and "100–degree steam" use an en dash, and the 100 is plain text with no unit in LaTeX. This text was not touched by the diff, so it is Minor. Fix: "$100\,^\circ\text{C}$ steam burns worse than $100\,^\circ\text{C}$ water".
-- [Minor] theory-1280-1 — On a wide screen the micro-model figure leaves a tall empty column beside the lava photo. The photo is an existing element and the micro-model figure is not new, so I did not block on it.
+- [Minor] sim canvas at 1280 px — the plot panel's soft shadow and the glass reflections are very faint. They are decoration, so nothing is needed.
 
 ## Checked
-- Delta (wording; teacher-figure pictures hero, micro-model and scene). Opened fy3-7-fig-1-390 (hero), fy3-7-fig-2-390 (micro model), fy3-7-fig-row-1280 and fy3-7-theory-1280-1 (Key idea and the energy paragraphs).
-- Key idea: "move freely and are mostly far apart" reads naturally and fits the gas panel.
-- Formula paragraph: the changed sentence "the temperature of a pure substance does not change" is in the source; wording clear, LaTeX units intact. Its capture was not opened.
-- The scene picture, fig-3 and fig-4 were not opened; the diff does not touch them.
-- Hero and micro-model clean at 390 px, nothing clipped, palette consistent.
+- Delta (sim.js graphics only): sim-390, sim-t25-390 (ice melts), sim-t100-390 (boiling), sim-t50-1280 (water warms).
+- The container glass, water gradient, ice cubes, piston, heater, thermometer and plot panel render cleanly. Labels, ticks and the T and t axis units are unobstructed. Curve, halo and marker read clearly.
+- The temperature colour is still on the water, the thermometer and the ice outline. The geometry is unchanged. Nothing is clipped or overflows at 390 px, and the readout text is untouched.
+- Decimal sign: the English page readout shows a decimal point (for example 49.4 °C), as the new DEC code intends.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

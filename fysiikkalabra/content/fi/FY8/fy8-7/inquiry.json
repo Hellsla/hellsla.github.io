@@ -50,6 +50,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: pumppausta lisätään",
       "justify": true,
       "reveal": {
@@ -60,19 +61,23 @@
       "choices": [
         {
           "text": "Säteen teho kasvaa suoraan verrannollisena pumppaustehoon heti nollasta alkaen.",
+          "figure": "fy8-7/opt-suora",
           "feedback": "Mallin arvot kumoavat tämän: tehoilla $0{,}5\\,\\text{W}$ ja $1{,}0\\,\\text{W}$ sädettä ei ole lainkaan, ja $2{,}0\\,\\text{W}$:lla säteen teho on $35\\,\\text{mW}$. Valo vahvistuu vasta, kun ylätasolla on tarpeeksi enemmän atomeja kuin alatasolla."
         },
         {
           "text": "Sädettä ei synny ennen kuin pumppaus ylittää tietyn rajan, ja sen jälkeen teho kasvaa tasaisesti.",
+          "figure": "fy8-7/opt-kynnys",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä: $1{,}0\\,\\text{W}$:lla $0\\,\\text{mW}$, $1{,}5\\,\\text{W}$:lla $12{,}5\\,\\text{mW}$, $2{,}0\\,\\text{W}$:lla $35\\,\\text{mW}$ ja $3{,}0\\,\\text{W}$:lla $80\\,\\text{mW}$. Kynnys on mallissa noin $1{,}22\\,\\text{W}$: vasta silloin vahvistuminen korvaa peilin läpi ja muualle menetetyn valon."
         },
         {
           "text": "Säteen teho kasvaa aluksi nopeasti ja tasaantuu, kun kaikki atomit ovat ylätilassa.",
+          "figure": "fy8-7/opt-tasaantuu",
           "feedback": "Mallin arvot kumoavat tämän: säteen teho kasvaa kynnyksen jälkeen joka watilla yhtä paljon, $35\\,\\text{mW}$:sta $80\\,\\text{mW}$:iin ja siitä $125\\,\\text{mW}$:iin. Ylätilassa on koko ajan vain $55\\,\\%$ atomeista, koska stimuloitu emissio purkaa tasoa."
         },
         {
           "text": "Sädettä syntyy heti pumppauksen alkaessa, mutta se on heikko, kunnes pumppaus on täysi.",
+          "figure": "fy8-7/opt-kiihtyva",
           "feedback": "Mallin arvot kumoavat tämän: $1{,}0\\,\\text{W}$:lla sädettä ei ole lainkaan, vaikka atomeja on viritetty. Laser tarvitsee populaatioinversion ja lisäksi niin suuren vahvistuksen, että se korvaa häviöt."
         }
       ]
@@ -400,14 +405,14 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Teollisuudessa metallia leikataan kuitulaserilla, jonka säteen teho on $1{,}0\\,\\text{kW}$ ja aallonpituus $1070\\,\\text{nm}$. Laseria pumpataan laserdiodien valolla, jonka aallonpituus on $976\\,\\text{nm}$. Jokainen pumppausfotoni voi tuottaa enintään yhden laserfotonin, ja energiaero jää kuituun sisäenergiaksi. Kuinka paljon lämpöä kuituun syntyy sekunnissa vähintään? Vastaa watteina.",
+      "prompt": "Teollisuudessa metallia leikataan kuitulaserilla, jonka säteen teho on $1{,}0\\,\\text{kW}$ ja aallonpituus $1070\\,\\text{nm}$. Laseria pumpataan laserdiodien valolla, jonka aallonpituus on $976\\,\\text{nm}$. Jokainen pumppausfotoni voi tuottaa enintään yhden laserfotonin, ja energiaero muuttuu kuidun sisäenergiaksi. Kuidun lämpötila pysyy vakiona, koska kuitua jäähdytetään. Kuinka suuri lämpöteho kuidusta on vähintään siirrettävä jäähdytykseen? Vastaa watteina.",
       "answer": 97,
       "unit": "W",
       "tolerance": 0.02,
       "hints": [
         "Laske ensin, kuinka paljon pumppaustehoa vähintään tarvitaan. Kun jokainen pumppausfotoni tuottaa yhden laserfotonin, fotoneja on sekunnissa yhtä paljon.",
         "Samalla fotonimäärällä sekunnissa teho on verrannollinen fotonin energiaan $\\tfrac{hc}{\\lambda}$: $P_\\text{p} = P_\\text{L} \\cdot \\tfrac{\\lambda_\\text{L}}{\\lambda_\\text{p}}$.",
-        "$P_\\text{p} = 1000\\,\\text{W} \\cdot \\tfrac{1070\\,\\text{nm}}{976\\,\\text{nm}} = 1096{,}3\\,\\text{W}$; lämpöä syntyy pumppaustehon ja säteen tehon erotuksen verran."
+        "$P_\\text{p} = 1000\\,\\text{W} \\cdot \\tfrac{1070\\,\\text{nm}}{976\\,\\text{nm}} = 1096{,}3\\,\\text{W}$; jäähdytykseen siirtyvä lämpöteho on pumppaustehon ja säteen tehon erotus."
       ],
       "mistakes": [
         {
@@ -416,10 +421,10 @@
         },
         {
           "value": 1096,
-          "feedback": "Tämä on pienin pumppausteho. Lämpöä syntyy vain pumppaustehon ja säteen tehon erotuksen verran."
+          "feedback": "Tämä on pienin pumppausteho. Jäähdytykseen siirtyvä lämpöteho on vain pumppaustehon ja säteen tehon erotus."
         }
       ],
-      "solution": "**Annettu:** säteen teho $P_\\text{L} = 1{,}0\\,\\text{kW}$, laservalon aallonpituus $\\lambda_\\text{L} = 1070\\,\\text{nm}$, pumppausvalon aallonpituus $\\lambda_\\text{p} = 976\\,\\text{nm}$; yksi pumppausfotoni tuottaa enintään yhden laserfotonin\n\n**Kysytty:** kuituun sekunnissa syntyvä lämpö eli lämpöteho $P_\\text{lämpö}$ watteina, pienin mahdollinen arvo\n\n**Periaate:** Energia säilyy: pumppausvalon teho jakautuu säteeseen ja kuidun sisäenergiaan. Lämpöä syntyy vähiten, kun jokainen pumppausfotoni tuottaa laserfotonin. Silloin fotoneja on sekunnissa yhtä paljon, ja koska $P = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda}$, tehot suhtautuvat kuten fotonien energiat.\n\n**Kaava:** $\\tfrac{N}{t} = \\tfrac{P_\\text{L} \\lambda_\\text{L}}{hc}$ ja $P_\\text{p} = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda_\\text{p}} = P_\\text{L} \\cdot \\tfrac{\\lambda_\\text{L}}{\\lambda_\\text{p}}$, joten\n\n$$P_\\text{lämpö} = P_\\text{p} - P_\\text{L} = P_\\text{L} \\left(\\frac{\\lambda_\\text{L}}{\\lambda_\\text{p}} - 1\\right)$$\n\n**Muunnokset:** $P_\\text{L} = 1{,}0\\,\\text{kW} = 1{,}0 \\cdot 1000\\,\\text{W} = 1000\\,\\text{W}$. Aallonpituudet ovat samassa yksikössä, joten niiden suhde voidaan laskea nanometreinä.\n\n**Sijoitus:** $P_\\text{lämpö} = 1000\\,\\text{W} \\cdot \\left(\\dfrac{1070\\,\\text{nm}}{976\\,\\text{nm}} - 1\\right) = 1000\\,\\text{W} \\cdot 0{,}096311 = 96{,}311\\,\\text{W}$\n\n**Vastaus:** $97\\,\\text{W}$, kaksi merkitsevää numeroa kuten säteen teho $1{,}0\\,\\text{kW}$; koska kysytään vähintään-arvoa, pyöristetään ylöspäin ($96{,}3\\,\\text{W} \\to 97\\,\\text{W}$).\n\n**Järkevyys:** Pumppaus- ja laserfotonin energiat ovat $1{,}27\\,\\text{eV}$ ja $1{,}16\\,\\text{eV}$, eli ne eroavat noin $10\\,\\%$, joten lämpöä syntyy noin kymmenesosa säteen tehosta. Todellisuudessa kaikki pumppausfotonit eivät tuota laserfotonia, joten lämpöä syntyy enemmän, ja siksi kuitua jäähdytetään."
+      "solution": "**Annettu:** säteen teho $P_\\text{L} = 1{,}0\\,\\text{kW}$, laservalon aallonpituus $\\lambda_\\text{L} = 1070\\,\\text{nm}$, pumppausvalon aallonpituus $\\lambda_\\text{p} = 976\\,\\text{nm}$; yksi pumppausfotoni tuottaa enintään yhden laserfotonin\n\n**Kysytty:** kuidusta jäähdytykseen siirtyvä lämpöteho $P_\\text{lämpö}$ watteina, pienin mahdollinen arvo\n\n**Periaate:** Energia säilyy: pumppausvalon teho jakautuu säteeseen ja kuidun sisäenergiaksi muuttuvaan osaan, joka siirtyy lämpönä jäähdytykseen, koska kuidun lämpötila pysyy vakiona. Lämpöteho on pienin, kun jokainen pumppausfotoni tuottaa laserfotonin. Silloin fotoneja on sekunnissa yhtä paljon, ja koska $P = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda}$, tehot suhtautuvat kuten fotonien energiat.\n\n**Kaava:** $\\tfrac{N}{t} = \\tfrac{P_\\text{L} \\lambda_\\text{L}}{hc}$ ja $P_\\text{p} = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda_\\text{p}} = P_\\text{L} \\cdot \\tfrac{\\lambda_\\text{L}}{\\lambda_\\text{p}}$, joten\n\n$$P_\\text{lämpö} = P_\\text{p} - P_\\text{L} = P_\\text{L} \\left(\\frac{\\lambda_\\text{L}}{\\lambda_\\text{p}} - 1\\right)$$\n\n**Muunnokset:** $P_\\text{L} = 1{,}0\\,\\text{kW} = 1{,}0 \\cdot 1000\\,\\text{W} = 1000\\,\\text{W}$. Aallonpituudet ovat samassa yksikössä, joten niiden suhde voidaan laskea nanometreinä.\n\n**Sijoitus:** $P_\\text{lämpö} = 1000\\,\\text{W} \\cdot \\left(\\dfrac{1070\\,\\text{nm}}{976\\,\\text{nm}} - 1\\right) = 1000\\,\\text{W} \\cdot 0{,}096311 = 96{,}311\\,\\text{W}$\n\n**Vastaus:** $97\\,\\text{W}$, kaksi merkitsevää numeroa kuten säteen teho $1{,}0\\,\\text{kW}$; koska kysytään vähintään-arvoa, pyöristetään ylöspäin ($96{,}3\\,\\text{W} \\to 97\\,\\text{W}$).\n\n**Järkevyys:** Pumppaus- ja laserfotonin energiat ovat $1{,}27\\,\\text{eV}$ ja $1{,}16\\,\\text{eV}$, eli ne eroavat noin $10\\,\\%$, joten lämpöteho on noin kymmenesosa säteen tehosta. Todellisuudessa kaikki pumppausfotonit eivät tuota laserfotonia, joten lämpöteho on suurempi."
     },
     {
       "id": "harjoitukset",

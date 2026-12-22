@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 123879023b4243ab
+CONTENT-HASH: a8592792fd1267e6
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- s8 b: units_precision (T0 -> degrees Celsius) repeats the end of calculation ("theta_0 = -273 C"); and "prediction, not measurement" is in both own and reasonableness. A student could be credited twice for one statement. Move the Celsius conversion out of calculation, and keep the prediction remark in one criterion only.
+- s8 c: units_precision (T2 = 253 K) overlaps calculation, which already shows T2. Same fix.
+- s8 a, s9 a: units_precision partly restates calculation (the comparison method, the 1.85 kJ result). The decimal rule (2.60 - 0.75 = 1.85 kJ) is a good separate point; keep only that.
 
 ## Checked
-Delta-in-full, round 3. Since my last PASS only formula layout changed (s8 and s9 solution rows split into aligned lines, s8 rubric detail shortened). The split rows keep the same steps in the same order. The shortened rubric detail still names the observable criterion. The unit text, inquiry and task set keep their earlier pedagogical shape: the Miksi hook and the two checks (kelvin, kokonaispaine), staged derivation, misconception-based Virheet, and Selkeä suomi wording. practice.py check is OK and the hash matches.
-
-## Scores
-Learning path 5/5; activities 4/5; lesson and page form 4/5; Finnish 5/5; phone usability 4/5.
+- Weights: s8 a 5 (2+1+1+1), b 6, c 4 and s9 a 4 are sensible for the demand; the sums match 15 and no mandatory task is added.
+- Criteria are mostly observable (a reading, a value, a stated check); the new reasonableness criteria (a second temperature, extrapolation range) are concrete and a 16-19-year-old can tell what earns each point.

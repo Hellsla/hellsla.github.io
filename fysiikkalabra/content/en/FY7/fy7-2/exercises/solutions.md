@@ -332,3 +332,20 @@ The largest R number of the example data, $810$, corresponds to a rate of change
 Higher up the field is weaker and the radius larger, but even in a field a hundred times weaker the radius would be only about $8.4\,\text{km}$.
 
 At the rate of change $0.60\,\text{nT/s}$ the field changes in a minute by at most $0.60\,\text{nT/s} \cdot 60\,\text{s} = 36\,\text{nT}$. That is less than $0.1\,\%$ of the Earth's field $50\,\mu\text{T} = 50\,000\,\text{nT}$. So the disturbance is a small ripple on top of a large field, and measuring it takes a sensitive magnetometer.
+
+## fy7-2-L2-11
+**Asked:** the order of magnitude of the radius $r$ of the electron's circular path, in metres.
+**Principle:** The voltage $U$ gives an electron starting from rest the kinetic energy $eU = \tfrac{1}{2}mv^2$. In the magnetic field the magnetic force $evB$ is perpendicular to the velocity and acts as the centripetal force, so $evB = m\dfrac{v^2}{r}$.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** $U = 300\,\text{V}$, $B = 1.0\,\text{mT} = 1.0\cdot10^{-3}\,\text{T}$, $m = 9.109\cdot10^{-31}\,\text{kg}$ and $e = 1.602\cdot10^{-19}\,\text{C}$ (given). The electron starts from rest, the field is uniform and the electron's velocity is perpendicular to it. Gravity and relativity are neglected, because the speed is under $4\,\%$ of the speed of light.
+
+**Formula in symbols.** $v = \sqrt{\dfrac{2eU}{m}}$ and $r = \dfrac{mv}{eB} = \dfrac{1}{B}\sqrt{\dfrac{2mU}{e}}$.
+
+**Estimate in your head.** Now $2eU \approx 10^{-16}\,\text{J}$ and $v^2 \approx 10^{14}\,\text{m}^2/\text{s}^2$, so $v \approx 10^{7}\,\text{m/s}$. Then $mv \approx 9\cdot10^{-24}$ and $eB \approx 1.6\cdot10^{-22}$ (in SI units), so $r \approx 0.06\,\text{m}$, about $10^{-1}\,\text{m}$.
+
+**Closer calculation.** The speed is $v = \sqrt{\dfrac{9.612\cdot10^{-17}\,\text{J}}{9.109\cdot10^{-31}\,\text{kg}}}$, that is $v = 1.027\cdot10^{7}\,\text{m/s}$. The radius is $r = \dfrac{9.357\cdot10^{-24}\,\text{kg}\cdot\text{m/s}}{1.602\cdot10^{-22}\,\text{C}\cdot\text{T}}$, that is $r = 5.8\cdot10^{-2}\,\text{m}$, with $mv = 9.357\cdot10^{-24}\,\text{kg}\cdot\text{m/s}$ and $eB = 1.602\cdot10^{-22}\,\text{C}\cdot\text{T}$. The factor $5.8$ is above $3$, so the order of magnitude is $10^{-1}\,\text{m}$.
+
+**Answer:** $10^{-1}\,\text{m}$. Reasoning: $eU = \tfrac{1}{2}mv^2$ and $r = mv : (eB)$ with $B$ in teslas.
+
+**Reasonableness:** With a flux density of $0.95\ldots1.05\,\text{mT}$ the radius is $5.6\cdot10^{-2}\ldots6.1\cdot10^{-2}\,\text{m}$, always the same order of magnitude, $10^{-1}\,\text{m}$. The speed is $1.0\cdot10^{7}\,\text{m/s}$, about $3.4\,\%$ of the speed of light, so the result is sensible. A few centimetres is a typical size for a path in an electron-beam tube.

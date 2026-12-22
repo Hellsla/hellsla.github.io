@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: d6a68f79487d60f7
+CONTENT-HASH: aab17f65c772eaca
 
 ## Blocking
 
 ## Polish
-- inquiry.json:173 — the correct exp-1 option reads "$E_\text{p}$ decreases and $E_\text{k}$ increases". The suggested rows (t = 1, 2, 3 s) give $E_\text{p}$ = 63, 862, 424 J, so from one row to the next $E_\text{p}$ goes up as well as down. Fix: "when $E_\text{p}$ decreases, $E_\text{k}$ increases by the same amount (and the other way round), so the sum stays the same."
-- inquiry.json:247 — the exp-2 feedback quotes "about 143 J … about 838 J". These numbers hold only at the suggested t = 16 s. Fix: add "at $t = 16.0\,\text{s}$", or say "by the last row".
-- inquiry.json:116 — the model box says "the energy of motion". Friction lowers the mechanical energy $E_\text{p} + E_\text{k}$, which is the term the lesson uses. The box could also say that friction is taken as the same on the whole track (constant force, not $\mu N$). This is a fair FY2 simplification (C), and the box already states it as "the same amount per metre".
+- lesson.md:14 (hydropower caption): "the potential energy of water turns into kinetic energy in the turbine". The water gains kinetic energy on its way down, and the turbine takes energy from the water. Fix: "the water's potential energy turns into kinetic energy, the water turns the turbine, and the generator produces electrical energy".
+- inquiry.json:276 `data`: "The ball and the floor form an isolated system". check-3's model answer correctly includes the air. Fix: "The ball, the floor and the air form an isolated system" so the two texts agree.
+- inquiry.json:361 `virhe`, correct option's feedback: "The thermal energy is equal to the original kinetic energy". Fix: "The increase in thermal energy is equal to …" (the brakes had thermal energy before braking).
 
 ## Checked
-- I recomputed every number in one script: worked example 840 − 720 = 120 J (14 %, "less than a fifth"), siirto 335 kJ (×3.9), check-2 2380 J → 2.4·10³ J (4.8 % light; 2400 J is inside the tolerance), data 0.29 J (bounce fractions 0.20, 0.21, 0.18), exit ticket 3.8 kJ, $mgh$ = 981 J. All match.
-- Simulation numbers: I integrated the motion myself in arc length with friction μmg. Exp-1 gives 63/918, 862/119 and 424/557 J; exp-2 gives mechanical energy 469/143 J and thermal energy 512/838 J. These agree with the model answer to within 1 J.
-- sim.js equation of motion (bead on y = Ax²/2 with tangential friction μmg) derived again: correct. The sum $E_\text{p}+E_\text{k}+E_\text{thermal}$ drifts by at most 0.003 J for every h0 and friction setting, so the constant total is a real result of the calculation. The stick condition |sin θ| ≤ μ matches the friction model.
-- Experiments: initial values, locked kitka/h0, the varied t, and the simState keys Ep, Ek, Eth, Ekok exist. The adapter's parameters match.
-- Conservation figure: the bars are to scale (0.16 px/J; 800 = 300 + 450 + 50 = 700 + 100). The middle skater sits at h = 3/8 of the rim height, which fits 300 J out of 800 J.
-- Definitions: thermal energy vs temperature, heat as net transfer, isolated system stated before $E_\text{initial}=E_\text{final}$, friction creates no energy. These follow the guardrails and FY2 wording, and no FY3/FY4 formulas are used.
-- Predictions, checks and virhe: exactly one correct option in each. Every distractor's feedback names the real mechanism.
-- Hints and mistakes in the numeric tasks (0.31/0.6/0.12, 505/85/420, 2.38/120/2620) are each correct for the error they name.
-- Explain model answers and exit ticket agree with the theory and the summary.
-- Content hash was d6a68f79487d60f7 at the start and at the end.
+- I recomputed the simulation independently: midpoint integration along the track, 0.1 ms steps, constant friction μmg, my own code. Exp-1 at t = 1, 2, 3 s gives E_p/E_k = 63/918, 862/119 and 424/557 J. Exp-2 gives mechanical energy 981/469/143 J and thermal energy 0/512/838 J at t = 0, 8 and 16 s. The total is 981 J = m·g·h₀ throughout. These match the model answer, the feedback and lesson-answers.py to the joule.
+- sim.js uses the bead-on-curve equation with tangential friction μmg/√(1+h′²) in x. That is correct for the stated model, and the box states the model's limits (constant friction per metre, no air resistance). simState gives Ep, Ek, Eth and Ekok. The experiments lock kitka and h₀ and vary only t, and 0.5 s slider steps reach every suggested moment. The English sim interface matches the experiment text (capture exp-2 at 390 px).
+- Inquiry numbers: data 0.29 J; siirto 335 kJ (rounding to 340 stays within 2 %); check-2 2380 J (2.4·10³ J is a 0.8 % error); worked example 120 J; exit ticket 3.8 kJ; kertaus 0.080 kg. All mistake values and hints are consistent. The per-bounce losses 0.12, 0.10 and 0.07 J are about a fifth each, as the solution says.
+- Each choice item has exactly one correct option, and the distractor feedback is physically right in pred-1, pred-2, exp-1, exp-2, kertaus, virhe, check-1 and check-kitka.
+- Figure *sailyminen* is to scale, as it says: 0.16 px/J, with bars of 800, 300+450+50 and 700+100 J. The middle skater sits at about 0.39 of the rim height, which matches 300/800.
+- The worked example is solved symbolically first. The kJ→J conversion is right, the rounding reason holds and the energy check closes (720 + 120 = 840 J).
+- Heat and thermal energy follow the guardrails: net transfer from warmer to colder, friction creates no energy, and the FY2 term "thermal energy" is used.
+- Scope: no E_k/E_p expressions, W = Fs, Q = cmΔT or first law. The formula section is named after its law.
+- The English text agrees with the Finnish review's version in physics and numbers.
+- I ran `reviews.py hash fy2-1 --lang en` at the start and at the end: aab17f65c772eaca both times.

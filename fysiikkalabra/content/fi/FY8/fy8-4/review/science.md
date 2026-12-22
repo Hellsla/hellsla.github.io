@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 93843ccef9323d8d
+CONTENT-HASH: 0433d72bfeb7b63c
 
 ## Blocking
 
 ## Polish
-- lesson.md:120 (Compton figure, momentum triangle): the label sets a vector equal to a scalar, $\overline{p} = \dfrac{h}{\lambda}$. Fix: label the arrow $\overline{p}$ only (the magnitude $p = \tfrac{h}{\lambda}$ is already in the text), or write $p = \tfrac{h}{\lambda}$ beside it.
-- lesson.md:193 (Yleinen virhekäsitys): "kun osumia lasketaan yhtä monta yhteensä" and the parenthesis "(jos lähde lähettää yhtä monta kvanttia sekunnissa yhtä kauan)" describe two different comparisons in one sentence. The ball-model claim (the fraction stays the same) also needs the two single-slit patterns to practically overlap, which holds in the far field (C). Fix: keep one condition (same total number of hits), as ennuste-1 does.
-- inquiry.json:116 (koe-1 intro): "Seuraa ensin muutamaa yksittäistä fotonia *Käynnistä*-painikkeella" uses up random draws and adds hits before *+1000 osumaa*. The student's first row is then about $N \approx 1005$ with $n$ near 43 but not always 43, while the feedback in ennuste-1 and johtopaatos quotes exactly "$43$ fotonia $1000$:sta". The physics holds (about $4{,}3\,\%$ against $0{,}3\,\%$). Fix: tell the student to press *Tyhjennä* before *+1000 osumaa*, or quote the share rather than the counts.
+- lesson.md:193, inquiry.json:62, :246, :249 — "kuulamallissa osuus pysyisi samana kuin yhden raon kanssa" holds only when the two one-slit patterns lie on top of each other, which is true when the slit spacing is much smaller than the width of the one-slit pattern. That is exact in the sim, where both are centred at x = 0, and nearly true in a real experiment (C). If you want, add "(rakojen kuviot ovat lähes päällekkäin)" once in the lesson text.
+- inquiry.json:260 — "Comptonin mittaukset noudattivat niitä": Compton also saw an unshifted line at every angle (scattering from bound electrons). The table shows only the shifted line, so you could write "siirtynyt viiva noudatti niitä". This is not wrong at this level.
+- inquiry.json:361 (siirto Järkevyys) — "kiihtyy kuukausien aikana suureen nopeuteen" is vague. For a probe of a few kilograms, 0,29 mN gives about 10² m/s per month. A number would make the check a real one.
 
 ## Checked
-- Recomputed in one script with my own formulas, all matching lesson-answers.py: the worked example ($hf = 3{,}138\cdot10^{-19}$ J, $3{,}19\cdot10^5$ 1/s, $d = 941$ m, 0,0013 photons in 1,2 m, 1 mW → $3{,}2\cdot10^{15}$ 1/s); $p$ for 500 nm and 0,0711 nm (ratio 7032); the Compton table from $\Delta\lambda = \tfrac{h}{m_ec}(1-\cos\theta)$; virhe; tarkistus-2 794,9 eV (Δλ 2,4 pm ↔ θ ≈ 89°, physically consistent) and its mistakes 1,273e-16 J and 5,17e5 eV; siirto $2IA/c = 290{,}5\,\mu$N, 145 µN, 9,08 µN, 29,6 mg; pysähdy √N figures; exit ticket 1,56.
-- Sim window fractions by direct integration: 4,27 % (one slit) and 0,28 % (both slits, dark fringe at $x_0 = 1{,}0$ mm). The replayed Park–Miller counts 43/3 (and 43 with the path measured) match the JS `draw1` (four draws per hit, same bin search, reseed on every reset).
-- Sim model: $\cos^2(\pi x/s)\,\mathrm{sinc}^2$ with fringes, the envelope alone for one slit or a measured path. Its limits (same scale for both particles, idealised path measurement, enlarged slits, model values) are stated in `model`.
-- koe-1 and koe-2 isolate `raot` and `reitti`; simState gives N, n and osuus at the locked $x_0$.
-- Every choice has exactly one correct option, and each distractor's feedback is right (kertaus, ennuste-1, ennuste-2, compton-data, virhe, tarkistus-1).
-- Compton: energy and vector momentum conservation, and the Thomson-type wave-model argument. Tonomura 1989 is correctly called "kaksoisrakoa vastaavaa laitetta".
-- Scope: the four photon models, Compton and single-quantum double slit match the slot. No de Broglie wavelength appears (teacher 2026-11-03).
-- Theory, summary, glossary, explain model answers and exit ticket agree with one another.
+- Recomputed every number in one script with my own formulas: worked example hf = 3,138·10⁻¹⁹ J, N/t = 3,19·10⁵ 1/s, d = 941 m, 0,0013 photons in the apparatus, 1 mW → 3·10¹⁵ 1/s, damping about 10¹⁰. Momentum 1,33·10⁻²⁷ and 9,32·10⁻²⁴ kg·m/s, ratio 7,0·10³. The Compton table with λ_C = 2,426 pm matches at all five angles. virhe 1,27·10⁻²⁷. tarkistus-2 gives 794,9 eV (θ ≈ 89°, physically possible), E₀ = 20,7 keV, transfer 3,8 %. siirto 290,5 µN; its mistakes 145,3, 9,08 and 2,905·10⁻⁴ are right. Exit ticket 1,56. pysähdy √N gives 7 % and 2 %. Everything agrees with lesson-answers.py.
+- Sim model: integrating cos²·sinc² continuously over ±12 mm gives the window shares 4,27 % (one slit), 0,27 % (two slits) and 8,5 % (centre). That fits the seeded 43/1000 and 3/1000 quoted in ennuste-1, ennuste-2 and johtopaatos.
+- koe-1 changes only raot and koe-2 changes only reitti. Every change resets to seed 12345, so the quoted counts can be reproduced. simState gives N, n and osuus.
+- sim.js follows the stated model: path measurement or one slit uses only the envelope, both slits use cos²·sinc². The model box states the limits: same scale for photons and electrons, enlarged slits, ideal path detector, one quantum at a time, the wave not a measurable quantity.
+- In the patterns figure, x₀ sits on a two-slit minimum, the two-slit peak is twice the one-slit peak (same N), and the measured-path panel equals the one-slit panel.
+- In the Ennuste 2 option figures, the wide peak is correct and the fringes, two lines and dimmed fringes are clearly wrong.
+- The Compton figure: the momentum triangle p = p′ + pₑ has the directions consistent with the motion, and it says "ei mittakaavassa".
+- Each prediction and check has exactly one correct option, and every distractor's feedback is right.
+- Four photon models, no rest mass, p = E/c = h/λ with units: definitions are consistent with the glossary, and de Broglie is not taught, as the scope requires.
+- Significant figures follow the limiting datum: P (2), A (2), Δλ (2).

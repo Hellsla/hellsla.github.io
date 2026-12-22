@@ -19,6 +19,16 @@ SKIP = re.compile(r"(<[^>]*>|\$\$.*?\$\$|\$[^$]*\$|\\\(.*?\\\)|&[#\w]+;)", re.S)
 WORD = re.compile(r"[A-Za-zÅÄÖåäö]{%d,}" % MIN_WORD)
 
 
+EN_ONLY = 'class="kr-en"'          # jaksot.page_body wraps a unit's English content (a course taught in English) in <div class="kr-en" lang="en">
+
+
+def finnish_page(html):
+    """Whether Finnish syllable rules may hyphenate this page: its <html> says lang="fi" and it carries no English-only
+    unit content. A unit written in English is served unchanged in every site language folder, so the page's own
+    language says nothing about its words (71.5: "atmosp-here", "ra-diation" on /transatlantic-lesson-2)."""
+    return re.search(r'<html[^>]*\blang="fi\b', html[:400]) is not None and EN_ONLY not in html
+
+
 def hyphenate_fi(word):
     """Finnish syllable rule: a break before a consonant that is followed by a vowel (sa-tun-nais-vir-he, spekt-ri);
     at least two letters stay on each side."""

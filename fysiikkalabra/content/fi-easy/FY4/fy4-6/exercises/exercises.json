@@ -133,6 +133,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Kitkakertoimia*."
       ]
+    },
+    {
+      "id": "fy4-6-L1-10",
+      "level": 1,
+      "text": "Jääkaappi on paikallaan vaakasuoralla lattialla. Sen massa on noin $100\\,\\text{kg}$. Lepokitkakerroin jääkaapin ja lattian välillä on noin $0{,}5$. Arvioi ensin päässä, minkä suuruusluokan vaakasuoran voiman tarvitset vähintään, jotta jääkaappi lähtee liikkeelle. Suuruusluokka on lähin kymmenpotenssi.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{N}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{1}\\,\\text{N}$",
+          "feedback": "Tämä vastaisi jäälle sopivaa kitkakerrointa. MAFY-taulukossa teräksen ja jään liukukitkakerroin on $0{,}014$. Silloin $F = 0{,}014 \\cdot 981\\,\\text{N} \\approx 14\\,\\text{N}$. Lattia ei ole jäätä, ja kerroin $0{,}5$ on yli kolmekymmentä kertaa suurempi."
+        },
+        {
+          "text": "$10^{2}\\,\\text{N}$",
+          "feedback": "Tämä syntyy, jos massa kerrotaan suoraan kitkakertoimella, $0{,}5 \\cdot 100 = 50$. Silloin painovoima jää pois. Kitkavoima on newtoneina $\\mu_0 N$, ja tukivoima on $N = mg \\approx 981\\,\\text{N}$, ei $100$."
+        },
+        {
+          "text": "$10^{3}\\,\\text{N}$",
+          "feedback": "Oikein: tukivoima on $N \\approx 981\\,\\text{N}$. Suurin lepokitka on $F = \\mu_0 N \\approx 490\\,\\text{N}$. Se on satoja newtoneita.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{N}$",
+          "feedback": "Tämä syntyy, jos putoamiskiihtyvyys otetaan kahdesti: $0{,}5 \\cdot 100 \\cdot 9{,}81^2 \\approx 4{,}8\\cdot10^{3}\\,\\text{N}$. Painovoima $mg$ sisältää $g$:n jo kerran. Näin suuri voima vastaisi noin $490\\,\\text{kg}$:n painoa."
+        }
+      ]
     }
   ],
   "level2": [

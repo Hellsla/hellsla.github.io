@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f349fa81cb155b7b
+CONTENT-HASH: 3b01f951d4bbbae1
 
 ## Blocking
 - none
@@ -8,10 +8,10 @@ CONTENT-HASH: f349fa81cb155b7b
 - none
 
 ## Checked
-- Delta: Formula step of model solutions re-set as aligned multi-row blocks (numbers, signs, units unchanged). Captures current for this hash (stamp.txt).
-- 1280 px, every solution open: fy3-7-open-exercises-L2-1280-4; L3-1280-5.
-- Formula blocks render as KaTeX aligned rows: equals signs in one column, one step per row, nothing shrunk, clipped or overflowing; substitution, answer and reasonableness blocks intact below.
-- No solution-open 390 px capture exists; the 360/390 layout check is in the packet's deterministic scope.
+- Delta: only the fy3-7-L1-10 reasonableness block in solutions.md. Captures current (stamp.txt matches the hash).
+- Opened fy3-7-open-exercises-1280-10 at 1280 px, answers and solution open: the chain now shows c and m separately, cm = 8.4 kJ/K, and the closing sentence reads fluently. Renders as KaTeX, units upright with thin space, no clipping or overflow; the surrounding layout survived. No figure involved.
+- No 390 px open-solution capture exists; 360 px layout is in the packet's deterministic scope.
+- Hash re-run at the end: unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

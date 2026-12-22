@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9a34f01b8bd275bb
+CONTENT-HASH: 33623055da4607ed
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] figure types (fig-2) — drawn labels still say "harvennus" while the text says "harventuma" — teacher-approved as-is, queued for redraw; no action now.
-- [Minor] sim button — the running-state label "Tauko" was not captured (captures show the idle "Käynnistä"); read in source only, a plain word swap.
+- [Minor] sim, longitudinal states: the darker steel coils plus the shaded turns make the compressions a little busier than before; the P coil (black) still reads, so no change needed unless the teacher finds it heavy.
+- [Minor] sim, lab 1280: the point label P on the canvas is small next to the readout; consider a slightly larger size (unchanged from before).
 
 ## Checked
-- Delta (sim.js: removed the canvas note paragraph, button label Pysäytä -> Tauko; lesson.md figures teacher-approved; test json).
-- Opened sim-390, sim-1280 and lab-1280 (simulation beside experiments).
-- The removed note leaves no gap: canvas, readout, controls and the closed boxes Käyttöohje, Mallin oletukset, Laskennan selitys stack cleanly at 390 and 1280 px; the lead sentence under the sim still shows at 390 px. No clipping or overflow; LaTeX in labels and readout renders with units.
+- delta review of sim.js (graphics only): opened fy5-10-sim-t25-390.png (transverse wave, controls, readout), fy5-10-lab-1280.png (sim beside the experiments), and docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-10-ennen-jalkeen.png (all five states before and after at 360, 390 and 1280 px, transverse and longitudinal).
+- Rope, handle, coils, pusher, blue v arrow with white rim, graph paper and panel shadow all render cleanly; labels (v, P, lambda, ruler, axes) unchanged and uncovered; nothing clipped; velocity blue kept; P still distinct from the other dots/coils; the graph curve and its marker stay clear.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

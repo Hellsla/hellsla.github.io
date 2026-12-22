@@ -50,25 +50,30 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: kuinka paljon sähköä häviää",
       "justify": true,
       "prompt": "Voimalaitos syöttää sähköä verkkoon. Sähkö kulkee kantaverkon ja jakeluverkon kautta pistorasiaan. Kuinka suuri osa verkkoon syötetystä sähköenergiasta arviolta häviää Suomessa matkalla?",
       "choices": [
         {
           "text": "Noin $0{,}1\\,\\%$, koska sähköverkko on lähes häviötön.",
+          "figure": "fy2-7/opt-loss-01",
           "feedback": "Häviö on suurempi. Kun johtimessa kulkee virta, johdin lämpenee aina. Tuhansien kilometrien johtimissa ja monessa muuntajassa häviöt kertyvät. Suomessa häviöt ovat noin $4\\,\\%$ kulutuksesta (Energiateollisuus, 2024)."
         },
         {
           "text": "Noin $4\\,\\%$, eli suurin osa sähköstä tulee perille mutta häviö on silti merkittävä.",
+          "figure": "fy2-7/opt-loss-4",
           "correct": true,
           "feedback": "Oikein. Suomessa verkon häviöt olivat vuonna 2024 noin $4\\,\\%$ sähkön kulutuksesta (Energiateollisuus, Sähkövuosi 2024). Se on noin $3\\,\\text{TWh}$ vuodessa. Pienikin prosentti on siis suuri energia."
         },
         {
           "text": "Noin $25\\,\\%$, koska pitkällä matkalla neljännes energiasta ehtii hävitä.",
+          "figure": "fy2-7/opt-loss-25",
           "feedback": "Ajattele, että neljännes lähtevästä energiasta muuttuisi lämmöksi. Silloin joka neljäs voimalaitosten tuottama energiayksikkö lämmittäisi vain johtimia ja muuntajia. Pitkät matkat siirretään korkealla jännitteellä juuri siksi, että häviö pysyy pienenä. Suomessa häviö on noin $4\\,\\%$."
         },
         {
           "text": "Noin puolet, koska energia häviää aina vähintään puolittain.",
+          "figure": "fy2-7/opt-loss-50",
           "feedback": "Jos puolet hukkuisi, voimalaitosten pitäisi tuottaa kaksinkertaisesti se, mitä käyttäjät tarvitsevat. Häviö ei ole kiinteä osuus. Se riippuu jännitteestä, matkasta ja johtimista. Suomessa se on noin $4\\,\\%$."
         }
       ]
@@ -302,24 +307,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Käsite",
       "prompt": "Kaksi kaukolämpöputkea siirtää saman lämpöenergian. Toinen on eristetty paksulla eristeellä ja toinen ohuella. Kumman putken häviö on suurempi ja miksi?",
       "choices": [
         {
           "text": "Ohuella eristeellä varustetun putken, koska lämpöä karkaa sen läpi ympäristöön enemmän.",
+          "figure": "fy2-7/opt-pipe-thin",
           "correct": true,
           "feedback": "Oikein. Kuuma vesi on ympäristöä lämpimämpää, ja lämpöä karkaa putken läpi koko matkalla. Paksu eriste hidastaa tätä. Ohuella eristeellä lämpöä menee enemmän ympäristöön, ja perille tulee vähemmän."
         },
         {
           "text": "Paksulla eristeellä varustetun putken, koska eriste ottaa itseensä energiaa.",
+          "figure": "fy2-7/opt-pipe-thick",
           "feedback": "Eriste ei kuluta energiaa. Sen tehtävä on hidastaa lämmön pääsyä ympäristöön. Siksi paksu eriste pienentää häviötä."
         },
         {
           "text": "Häviö on sama, koska siirretty energia on sama.",
+          "figure": "fy2-7/opt-pipe-same",
           "feedback": "Siirretty energia on sama, mutta häviö ei ole. Eristyksen paksuus vaikuttaa siihen, kuinka paljon lämpöä karkaa ympäristöön matkalla."
         },
         {
           "text": "Kumpikaan putki ei häviä, koska vesi pysyy putkessa.",
+          "figure": "fy2-7/opt-pipe-none",
           "feedback": "Vesi pysyy putkessa, mutta siitä siirtyy energiaa lämpönä putken seinän ja eristeen läpi ympäristöön. Siksi kaukolämpöverkon häviö on noin $9\\,\\%$."
         }
       ]

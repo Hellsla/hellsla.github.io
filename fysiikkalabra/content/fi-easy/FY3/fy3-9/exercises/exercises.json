@@ -55,19 +55,23 @@
       "choices": [
         {
           "text": "Laskeva suora, koska paine $p$ pienenee saman verran jokaista lisättyä millilitraa kohti.",
+          "figure": "fy3-9/pick-iso-line",
           "feedback": "Kun tilavuus kaksinkertaistuu, paine puolittuu. Jos kuvaaja olisi suora, paine pienenisi saman verran jokaista lisättyä millilitraa kohti. Silloin paine putoaisi nollaan asti. Boylen laissa paine lähestyy nollaa mutta ei saavuta sitä."
         },
         {
           "text": "Nouseva suora, koska tilavuuden $V$ kasvaessa ilmassa on enemmän hiukkasia ja paine kasvaa.",
+          "figure": "fy3-9/pick-iso-up",
           "feedback": "Ilmaa on suljettuna koko ajan yhtä paljon. Hiukkasten määrä ei siis kasva. Kun tilavuus kasvaa, hiukkaset törmäävät seinämiin harvemmin. Silloin paine pienenee."
         },
         {
           "text": "Laskeva kaari, koska tulo $pV$ on vakio ja paine pienenee tilavuuden kasvaessa.",
+          "figure": "fy3-9/pick-iso-curve",
           "correct": true,
           "feedback": "Oikein: kun lämpötila on vakio, $pV$ on vakio. Silloin $p = \\text{vakio} \\cdot \\dfrac{1}{V}$. Kuvaaja on laskeva kaari. Se lähestyy akseleita mutta ei kohtaa niitä."
         },
         {
           "text": "Vaakasuora, koska lämpötila $T$ on vakio ja siksi myös paine on vakio.",
+          "figure": "fy3-9/pick-iso-flat",
           "feedback": "Vakiolämpötila ei tarkoita vakiopainetta. Kun tilavuutta muutetaan, hiukkaset törmäävät seinämiin eri tahtiin. Siksi paine muuttuu, vaikka lämpötila pysyy samana."
         }
       ]

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c07b770269aa34eb
+CONTENT-HASH: dc87c18276f02dd9
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json Ennuste 2: the range $1{,}7$–$3{,}3\,\text{eV}$ is two formulas and can break at the dash; set it as one.
+- [Minor] sim 1280 capture — the controls sit below the readout, in a different order than at 390 px; only a layout note, not blocking.
 
 ## Checked
-Delta. The premises and the cooler-gas paragraph were judged from the diff and from the Finnish capture open-ennusta-1280-1 (same formulas and layout); the added sentence "Absorptio tarkoittaa valon imeytymistä aineeseen" is clear and in S2 register (the paragraph is split into short sentences, one idea each). Layout checks green at all widths.
+- delta review (sim.js background gradient, teacher figure): opened fy8-2-sim-390, fy8-2-sim-1280 and fig-1-390.
+- The paper background gradient and the soft shadow under the picture are smooth. The level lines, the labels with LaTeX, the tube, the spectroscope and the spectrum bar keep their contrast and are not clipped, at either width.
+- fig-1 (slit, prism, spectrum) is clear and uncluttered at 390 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

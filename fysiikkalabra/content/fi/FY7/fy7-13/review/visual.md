@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8d53a41bd96fe493
+CONTENT-HASH: dbc56a9d19de4a12
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md "Hila" — "tunnin alun läpinäkyvä kalvo" is correct but the opening picture shows only a small upright plate; "alun kuvan kalvo" would tie it to the picture. Optional.
+- [Minor] sim.js, faint out-of-screen rays — on a phone the lower rays now run to the canvas edge and cross the L dimension line and brush the "m" of the L label, and an upper ray crosses the word for the screen label (as before); they are faint (alpha 70) and every label stays readable — optionally stop the rays' glow near labels; no action needed.
 
 ## Checked
-- Opened top-390, fig-1-390 (hero), fig-7-390 (geometry), example-390-1 and contact-1 (sim, figs 2-7, example part 2, Pohdinta). The picture changes (webp) are teacher-approved; they look consistent, legible and unclipped at 390 px.
-- Read the diff: the exit-ticket answer $4{,}00$ with unit (LaTeX, decimal comma, consistent with 250 lines exactly); the new Hila sentence and the "säteeseen nähden kohtisuoralla varjostimella" wording in the example read fluently and the example's layout survived.
+- Opened sim-390 (zoomed), sim-1280, extra-jalkeen-N100-vihrea-390, N1000-L2-390, N600-sininen-L05-390 and jalkeen-koko-fi-1280 (this language's own sim-390 and sim-1280 as well). Delta covers only the drawing code: dark gradient room, shaded screen, laser tube, grating, beam glow. Labels (laser, grating, screen, x (cm), theta_1, L, scale numbers) stay legible and unclipped; spots, scale and rays remain distinct; no physics or text changed. Rays beyond the screen no longer stop short on the lower side.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

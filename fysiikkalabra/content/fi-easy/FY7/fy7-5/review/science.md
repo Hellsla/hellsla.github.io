@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: cf4f39483bad8249
+CONTENT-HASH: 91d684009e24aaae
 
 ## Blocking
 
-
 ## Polish
-
+- assets/sims/fy7/fy7-5/sim.js:896-900 — the new field tint is not uniform: it is deeper in a central band and towards the left and right edges, while the model is a uniform field with a sharp edge. The even crosses carry the meaning, but the deeper edges could be read as a stronger field there. — Keep the tint uniform, or faint enough to read as lighting.
+- exit-ticket.json item 2 (answer) — at the instant $t_1$ it calls the rate of change "$\Delta\Phi : \Delta t$". The lesson gives the instantaneous value as the tangent slope, $e(t) = -N\,\mathrm{d}\Phi/\mathrm{d}t$. — Write "tangentin kulmakerroin $\mathrm{d}\Phi/\mathrm{d}t$".
 
 ## Checked
-- Delta round 1: inquiry.json, the first prediction's correct option now says "magneettivuo ei muutu" instead of "magneettikenttä ei muutu". It is now the right quantity, and it agrees with the glossary and with its feedback (flat $\Phi$ at $2{,}0\,\text{mWb}$, $0\,\text{mV}$ inside the field).
-- check-1: the distractor "liikkuu suoraviivaisesti kääntymättä kokonaan homogeenisen kentän sisällä" now states the condition (no rotation) under which $\Phi = BA$ stays constant. It is still really wrong and its feedback is right. The electromagnet option is still the only correct one.
-- Rod solution, the explain model answer and its criteria, and lesson.md "Liikkuvan johtimen induktiojännite": $e$ was replaced by $|q|$ in $|q|vB$, $|q|E$ and $|q|E = |q|vB$. This removes the clash with the induced voltage $e$ and avoids a sign error for the electron's charge. The derivation $E = vB$, $e = El = vBl$ is unchanged and correct.
-- lesson.md "Muutos synnyttää jännitteen": the voltage arises when the flux through each turn changes, and a turning coil changes the flux in a constant field. Both are correct (B, fixed: the old text said the field changes). This agrees with the flux section and the glossary.
-- lesson.md induction law: "$|e_\text{ka}|$ on aina positiivinen tai nolla; nolla kun vuo on vakio" is correct. It removes the earlier claim that the magnitude is always positive.
-- Summary: the condition "tanko, nopeus ja kenttä keskenään kohtisuorassa" was added to $e = vBl$. It matches the theory's stated condition.
-- Units: $(\text{T})$ and $(\text{m}^2)$ are now in LaTeX. This is presentation only.
-- Recomputed: $e = vBl = 4{,}0 \cdot 0{,}25 \cdot 0{,}50 = 0{,}50\,\text{V}$; $l v = 2{,}0\,\text{m}^2/\text{s}$, $Blv = 0{,}50\,\text{Wb/s}$; sim values $-N\Delta\Phi/\Delta t$: $-20$, $-40$, $-10$, $-40\,\text{mV}$, all as stated in the feedback and model answer.
-- The hash was the same at the start and the end.
+- The sim.js diff is drawing only. overlap, phiAt, eAt, finish, simState, the controls and the adapter are unchanged.
+- e_tulo is sampled at x = 0.05 m and e_sisalla at x = 0.15 m, both in the right phases. The fi-easy sim capture (initial state, 390 px) shows the right axes and readout.
+- Before/after captures: the curves, steps, axis scales and overlap shading match the model. The shadow and glow do not mislead.
+- I recomputed all 31 lesson-answers.py values in one script with my own formulas: they match, and the selkokieli text carries the same numbers.
+- The graph figure is to scale (breakpoints at 0.5/1.5/2.5/3.5 s, 2.0 mWb, ±20 mV).
+- Rod figure: qv×B for an electron points down, so the bottom end is negative, E points down and F_s points up.
+- koe-1 isolates v and koe-2 isolates N. The model answer's e·Δt = −N·ΔΦ = −20 mWb is right.
+- kertaus, both predictions, virhe and check-1 each have exactly one correct option, and every distractor's feedback is right.
+- Splitting the sentences kept every condition. The added definition of a homogeneous field ("joka paikassa yhtä voimakas ja samansuuntainen") is correct.
+- Scope is within FY7 (no self-induction).

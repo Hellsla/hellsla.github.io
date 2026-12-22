@@ -244,6 +244,41 @@ def unit_translations(lang):
     return done, todo
 
 
+PLACEHOLDER = re.compile(r"\{\{(\w+)\}\}")
+
+
+def rutiini_text_diff(a, b, path, errs, s2=False):
+    """A translated routine text file (content/<lang>/<COURSE>/rutiinit/<template>.json; scripts/rutiini_sivu.py) against the Finnish one: the same
+    variants, the same context lists (the keys of a `tilanne` map, `*` included), the same errors, the same seven steps, the same flags,
+    and in every text the same {{placeholders}} (a missing one shows `{{v}}` or nothing to the student) and the same formulas."""
+    if isinstance(a, dict):
+        if not isinstance(b, dict) or set(a) != set(b):
+            errs.append(f"{path}: keys {sorted(set(a) ^ set(b if isinstance(b, dict) else {}))} differ from Finnish"); return
+        for k in a: rutiini_text_diff(a[k], b[k], f"{path}.{k}", errs, s2)
+    elif isinstance(a, list):
+        if not isinstance(b, list) or len(a) != len(b): errs.append(f"{path}: {len(a)} items in Finnish, {len(b) if isinstance(b, list) else 'not a list'} here"); return
+        for i, (x, y) in enumerate(zip(a, b)): rutiini_text_diff(x, y, f"{path}[{i}]", errs, s2)
+    elif isinstance(a, str):
+        if not isinstance(b, str) or not b.strip(): errs.append(f"{path}: empty or not a text"); return
+        if Counter(PLACEHOLDER.findall(a)) != Counter(PLACEHOLDER.findall(b)):
+            errs.append(f"{path}: placeholders {sorted(PLACEHOLDER.findall(b))} differ from Finnish {sorted(PLACEHOLDER.findall(a))}")
+        if lost(a, b, s2): errs.append(f"{path}: formulas differ from Finnish: {formula_diff(a, b)}")
+    elif a != b: errs.append(f"{path}: {b!r} differs from Finnish {a!r}")
+
+
+def check_rutiinit(lang, errs, notes, text_root=None):
+    """Every Finnish routine text file has its translation in `lang` (a missing one is listed, not an error: a language comes as it is
+    reviewed) and the translation keeps the contexts and placeholders (work queue 46.3)."""
+    base = pathlib.Path(text_root) if text_root else ROOT / "content"
+    for fi in sorted((base / i18n.SOURCE).glob("*/rutiinit/*.json")):
+        tr = base / lang / fi.parent.parent.name / "rutiinit" / fi.name
+        where = tr.relative_to(base.parent if text_root else ROOT).as_posix()
+        if not tr.is_file(): notes.append(f"{fi.parent.parent.name}/rutiinit/{fi.stem}"); continue
+        try: a, b = json.loads(fi.read_text(encoding="utf-8")), json.loads(tr.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e: errs.append(f"{where}: {e}"); continue
+        rutiini_text_diff(a, b, where, errs, lang in S2_LANGS)
+
+
 def check_language(lang):
     errs, notes = [e for e in i18n.check() if e.startswith(f"lang/{lang}.json")], []
     cur = courses.curriculum(); f = ROOT / "content" / lang / "courses.json"
@@ -260,6 +295,7 @@ def check_language(lang):
         check_lesson(fi, t, lang, errs)
     extra = [t.name for t in courses.lessons(lang=lang) if not (courses.translation(t, i18n.SOURCE) / "meta.json").exists()]
     errs += [f"content/{lang}/: {x} has no Finnish lesson" for x in extra]
+    check_rutiinit(lang, errs, notes)
     done, todo = unit_translations(lang)
     for uid in done: check_unit(uid, lang, errs)
     notes += todo

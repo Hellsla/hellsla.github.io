@@ -379,7 +379,7 @@ Sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän, koska $\Delta v = \
 
 **Mallivastaus:** Levyn voima kasvaa ponnistuksen alussa nopeasti noin $1500\,\text{N}$:iin, yli kaksinkertaiseksi painoon nähden, ja pienenee sitten nollaan, kun jalat irtoavat. Pisteet yhdistetään sileällä käyrällä, koska voima muuttuu jatkuvasti.
 
-Siellä missä käyrä on painon viivan yläpuolella, kokonaisvoima osoittaa ylös ja opiskelijan nopeus kasvaa. Lopussa, noin hetkestä $0{,}33\,\text{s}$ alkaen, käyrä on viivan alapuolella: kokonaisvoima osoittaa alas, ja nopeuden kasvu loppuu jo ennen irtoamista.
+Siellä missä käyrä on painon viivan yläpuolella, kokonaisvoima osoittaa ylös ja opiskelijan nopeus kasvaa. Lopussa, noin hetkestä $0{,}34\,\text{s}$ alkaen, käyrä on viivan alapuolella: kokonaisvoima osoittaa alas, ja nopeuden kasvu loppuu jo ennen irtoamista.
 
 ### c)
 **Annettu:** b-kohdan kuvaaja, $G = 687\,\text{N}$, $m = 70{,}0\,\text{kg}$, ponnistuksen kesto $0{,}40\,\text{s}$

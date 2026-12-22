@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="presentation" focusable="false"><title>The improvement loop: test, read the evidence, change one thing, test again the same way</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#012169"/></marker></defs>
+
+<rect x="30" y="30" width="250" height="90" rx="10" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+<foreignObject x="30" y="38" width="250" height="38"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:27px;text-align:center;white-space:nowrap;font-weight:700">$\text{1. Test}$</div></foreignObject>
+<foreignObject x="30" y="80" width="250" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:23px;text-align:center;white-space:nowrap">$\text{five or more tries}$</div></foreignObject>
+<rect x="360" y="30" width="250" height="90" rx="10" fill="#eee8d9" stroke="#4b5563" stroke-width="3"/>
+<foreignObject x="360" y="38" width="250" height="38"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:27px;text-align:center;white-space:nowrap;font-weight:700">$\text{2. Read}$</div></foreignObject>
+<foreignObject x="360" y="80" width="250" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:23px;text-align:center;white-space:nowrap">$\text{the evidence}$</div></foreignObject>
+<rect x="360" y="180" width="250" height="90" rx="10" fill="#ffd8cc" stroke="#c92a2a" stroke-width="3"/>
+<foreignObject x="360" y="188" width="250" height="38"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:27px;text-align:center;white-space:nowrap;font-weight:700">$\text{3. Change}$</div></foreignObject>
+<foreignObject x="360" y="230" width="250" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:23px;text-align:center;white-space:nowrap">$\text{one thing only}$</div></foreignObject>
+<rect x="30" y="180" width="250" height="90" rx="10" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+<foreignObject x="30" y="188" width="250" height="38"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:27px;text-align:center;white-space:nowrap;font-weight:700">$\text{4. Test again}$</div></foreignObject>
+<foreignObject x="30" y="230" width="250" height="32"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:23px;text-align:center;white-space:nowrap">$\text{the same way}$</div></foreignObject>
+<path d="M282 75H356" stroke="#012169" stroke-width="3.5" fill="none" marker-end="url(#ar)"/>
+<path d="M485 124V176" stroke="#012169" stroke-width="3.5" fill="none" marker-end="url(#ar)"/>
+<path d="M356 225H282" stroke="#012169" stroke-width="3.5" fill="none" marker-end="url(#ar)"/>
+<path d="M155 176V124" stroke="#012169" stroke-width="3.5" fill="none" marker-end="url(#ar)"/>
+<foreignObject x="250" y="126" width="140" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="font-size:22px;text-align:center;white-space:nowrap">$\text{repeat}$</div></foreignObject>
+</svg>

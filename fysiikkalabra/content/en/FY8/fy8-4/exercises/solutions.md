@@ -490,3 +490,31 @@ p &= \dfrac{E}{c} \\
 $$
 **Answer:** $2.7 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$, two significant figures as in the read energies $-3.0\,\text{eV}$ and $-8.0\,\text{eV}$ (the exact calculated value $2.67 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$ is accepted).
 **Reasonableness:** The wavelength of the photon is $\lambda = \dfrac{hc}{E} = \dfrac{1240\,\text{eV}\,\text{nm}}{5.0\,\text{eV}} \approx 248\,\text{nm}$, which is ultraviolet. Comparison: the momentum of a $500\,\text{nm}$ photon is $1.3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$, and a photon with half the wavelength has about twice the momentum, $2.7 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}$.
+
+## fy8-4-L1-11
+**Asked:** the order of magnitude of the photon momentum $p$ in $\text{kg m/s}$.
+**Principle:** The momentum of a photon depends on its wavelength: $p = h/\lambda$. The shorter the wavelength, the greater the momentum. The same result follows from the energy, $p = E/c$.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Wavelength $\lambda = 550\,\text{nm}$ (given; green light spans $500\ldots600\,\text{nm}$). Planck constant $h = 6.626\cdot10^{-34}\,\text{J s}$ (MAFY). Conversion $550\,\text{nm} = 550\cdot10^{-9}\,\text{m}$ and $1\,\text{J s} = 1\,\text{kg m}^2/\text{s}$.
+
+**Formula in symbols.** $p = \dfrac{h}{\lambda}$.
+
+**Estimate in your head.** $$\begin{aligned}
+p &\approx \dfrac{6.6\cdot10^{-34}}{5.5\cdot10^{-7}}\,\text{kg m/s} \\
+&= 1.2\cdot10^{-27}\,\text{kg m/s}
+\end{aligned}$$
+
+So about $10^{-27}\,\text{kg m/s}$.
+
+**Closer calculation.** $$\begin{aligned}
+p &= \dfrac{h}{\lambda} \\
+&= \dfrac{6.626\cdot10^{-34}\,\text{J s}}{550\cdot10^{-9}\,\text{m}} \\
+&= 1.2\cdot10^{-27}\,\text{kg m/s}
+\end{aligned}$$
+
+
+
+**Answer:** $10^{-27}\,\text{kg m/s}$. Reasoning: $p = h/\lambda$.
+
+**Reasonableness:** With wavelengths of $500\ldots600\,\text{nm}$ the momentum is $1.1\ldots1.3\cdot10^{-27}\,\text{kg m/s}$, always the same order of magnitude, $10^{-27}\,\text{kg m/s}$. Comparison: a $2\,\text{mg}$ mosquito at $1\,\text{m/s}$ has a momentum of $2\cdot10^{-6}\,\text{kg m/s}$, so the photon has about $10^{-21}$ of that. That is why the momentum of light shows only in single events such as the Compton effect.

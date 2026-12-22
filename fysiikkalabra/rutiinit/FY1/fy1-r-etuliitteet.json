@@ -1,0 +1,568 @@
+{
+  "v": 1,
+  "id": "fy1-r-etuliitteet",
+  "kurssi": "FY1",
+  "luvut": [
+    "fy1-1",
+    "fy1-2"
+  ],
+  "taito": "etuliitteet",
+  "siemen": 20261213,
+  "n": 300,
+  "varianttia": [
+    {
+      "id": "mm-m",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "s": {
+          "yksikko": "mm",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "ruuvi",
+          "alue": {
+            "s": [
+              "10.0",
+              "99.9"
+            ]
+          }
+        },
+        {
+          "id": "kyna",
+          "alue": {
+            "s": [
+              "100",
+              "199"
+            ]
+          }
+        },
+        {
+          "id": "levy",
+          "alue": {
+            "s": [
+              "1.00",
+              "9.99"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "s",
+        "yksikko": "m",
+        "sn": "s",
+        "tarkistus": "tarkka"
+      },
+      "virheet": [
+        {
+          "id": "mm-m-ei-muunnosta",
+          "kaava": "s"
+        },
+        {
+          "id": "mm-m-vaarin-pain",
+          "kaava": "s * 1000"
+        },
+        {
+          "id": "mm-m-sata",
+          "kaava": "s / 100"
+        },
+        {
+          "id": "mm-m-miljoona",
+          "kaava": "s / 1000000"
+        }
+      ]
+    },
+    {
+      "id": "m-km",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "s": {
+          "yksikko": "m",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "polku",
+          "alue": {
+            "s": [
+              "100",
+              "999"
+            ]
+          }
+        },
+        {
+          "id": "katu",
+          "alue": {
+            "s": [
+              "100",
+              "999"
+            ]
+          }
+        },
+        {
+          "id": "silta",
+          "alue": {
+            "s": [
+              "100",
+              "999"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "s",
+        "yksikko": "km",
+        "sn": "s",
+        "tarkistus": "tarkka"
+      },
+      "virheet": [
+        {
+          "id": "m-km-ei-muunnosta",
+          "kaava": "s"
+        },
+        {
+          "id": "m-km-vaarin-pain",
+          "kaava": "s * 1000"
+        },
+        {
+          "id": "m-km-sata",
+          "kaava": "s / 100"
+        },
+        {
+          "id": "m-km-kymmenen",
+          "kaava": "s / 10"
+        }
+      ]
+    },
+    {
+      "id": "nm-um",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "l": {
+          "yksikko": "nm",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "valo",
+          "alue": {
+            "l": [
+              "400",
+              "700"
+            ]
+          }
+        },
+        {
+          "id": "uv",
+          "alue": {
+            "l": [
+              "100",
+              "399"
+            ]
+          }
+        },
+        {
+          "id": "virus",
+          "alue": {
+            "l": [
+              "100",
+              "300"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "l",
+        "yksikko": "µm",
+        "sn": "l",
+        "tarkistus": "tarkka"
+      },
+      "virheet": [
+        {
+          "id": "nm-um-ei-muunnosta",
+          "kaava": "l"
+        },
+        {
+          "id": "nm-um-vaarin-pain",
+          "kaava": "l * 1000"
+        },
+        {
+          "id": "nm-um-sata",
+          "kaava": "l / 100"
+        },
+        {
+          "id": "nm-um-miljoona",
+          "kaava": "l / 1000000"
+        }
+      ]
+    },
+    {
+      "id": "um-mm",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "d": {
+          "yksikko": "µm",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "hius",
+          "alue": {
+            "d": [
+              "50.0",
+              "99.9"
+            ]
+          }
+        },
+        {
+          "id": "solu",
+          "alue": {
+            "d": [
+              "10.0",
+              "99.9"
+            ]
+          }
+        },
+        {
+          "id": "hiukkanen",
+          "alue": {
+            "d": [
+              "1.00",
+              "9.99"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "d",
+        "yksikko": "mm",
+        "sn": "d",
+        "tarkistus": "tarkka"
+      },
+      "virheet": [
+        {
+          "id": "um-mm-ei-muunnosta",
+          "kaava": "d"
+        },
+        {
+          "id": "um-mm-vaarin-pain",
+          "kaava": "d * 1000"
+        },
+        {
+          "id": "um-mm-sata",
+          "kaava": "d / 100"
+        },
+        {
+          "id": "um-mm-miljoona",
+          "kaava": "d / 1000000"
+        }
+      ]
+    },
+    {
+      "id": "ms-s",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "t": {
+          "yksikko": "ms",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "valoportti",
+          "alue": {
+            "t": [
+              "10.0",
+              "99.9"
+            ]
+          }
+        },
+        {
+          "id": "reaktio",
+          "alue": {
+            "t": [
+              "100",
+              "400"
+            ]
+          }
+        },
+        {
+          "id": "salama",
+          "alue": {
+            "t": [
+              "100",
+              "999"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "t",
+        "yksikko": "s",
+        "sn": "t",
+        "tarkistus": "tarkka"
+      },
+      "virheet": [
+        {
+          "id": "ms-s-ei-muunnosta",
+          "kaava": "t"
+        },
+        {
+          "id": "ms-s-vaarin-pain",
+          "kaava": "t * 1000"
+        },
+        {
+          "id": "ms-s-sata",
+          "kaava": "t / 100"
+        },
+        {
+          "id": "ms-s-miljoona",
+          "kaava": "t / 1000000"
+        }
+      ]
+    },
+    {
+      "id": "mg-g",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": {
+        "m": {
+          "yksikko": "mg",
+          "sn": 3
+        }
+      },
+      "kontekstit": [
+        {
+          "id": "laake",
+          "alue": {
+            "m": [
+              "100",
+              "999"
+            ]
+          }
+        },
+        {
+          "id": "jauhe",
+          "alue": {
+            "m": [
+              "100",
+              "999"
+            ]
+          }
+        },
+        {
+          "id": "marja",
+          "alue": {
+            "m": [
+              "100",
+              "500"
+            ]
+          }
+        }
+      ],
+      "vastaus": {
+        "kaava": "m",
+        "yksikko": "g",
+        "sn": "m",
+        "tarkistus": "tarkka"
+      },
+      "virheet": [
+        {
+          "id": "mg-g-ei-muunnosta",
+          "kaava": "m"
+        },
+        {
+          "id": "mg-g-vaarin-pain",
+          "kaava": "m * 1000"
+        },
+        {
+          "id": "mg-g-sata",
+          "kaava": "m / 100"
+        },
+        {
+          "id": "mg-g-miljoona",
+          "kaava": "m / 1000000"
+        }
+      ]
+    }
+  ],
+  "testit": [
+    {
+      "variantti": "mm-m",
+      "syote": {
+        "s": "1.00"
+      },
+      "vastaus": "0.00100"
+    },
+    {
+      "variantti": "mm-m",
+      "syote": {
+        "s": "25.0"
+      },
+      "vastaus": "0.0250"
+    },
+    {
+      "variantti": "mm-m",
+      "syote": {
+        "s": "456"
+      },
+      "vastaus": "0.456"
+    },
+    {
+      "variantti": "mm-m",
+      "syote": {
+        "s": "999"
+      },
+      "vastaus": "0.999"
+    },
+    {
+      "variantti": "m-km",
+      "syote": {
+        "s": "100"
+      },
+      "vastaus": "0.100"
+    },
+    {
+      "variantti": "m-km",
+      "syote": {
+        "s": "350"
+      },
+      "vastaus": "0.350"
+    },
+    {
+      "variantti": "m-km",
+      "syote": {
+        "s": "847"
+      },
+      "vastaus": "0.847"
+    },
+    {
+      "variantti": "m-km",
+      "syote": {
+        "s": "999"
+      },
+      "vastaus": "0.999"
+    },
+    {
+      "variantti": "nm-um",
+      "syote": {
+        "l": "100"
+      },
+      "vastaus": "0.100"
+    },
+    {
+      "variantti": "nm-um",
+      "syote": {
+        "l": "532"
+      },
+      "vastaus": "0.532"
+    },
+    {
+      "variantti": "nm-um",
+      "syote": {
+        "l": "633"
+      },
+      "vastaus": "0.633"
+    },
+    {
+      "variantti": "nm-um",
+      "syote": {
+        "l": "700"
+      },
+      "vastaus": "0.700"
+    },
+    {
+      "variantti": "um-mm",
+      "syote": {
+        "d": "1.00"
+      },
+      "vastaus": "0.00100"
+    },
+    {
+      "variantti": "um-mm",
+      "syote": {
+        "d": "12.5"
+      },
+      "vastaus": "0.0125"
+    },
+    {
+      "variantti": "um-mm",
+      "syote": {
+        "d": "70.0"
+      },
+      "vastaus": "0.0700"
+    },
+    {
+      "variantti": "um-mm",
+      "syote": {
+        "d": "99.9"
+      },
+      "vastaus": "0.0999"
+    },
+    {
+      "variantti": "ms-s",
+      "syote": {
+        "t": "10.0"
+      },
+      "vastaus": "0.0100"
+    },
+    {
+      "variantti": "ms-s",
+      "syote": {
+        "t": "215"
+      },
+      "vastaus": "0.215"
+    },
+    {
+      "variantti": "ms-s",
+      "syote": {
+        "t": "350"
+      },
+      "vastaus": "0.350"
+    },
+    {
+      "variantti": "ms-s",
+      "syote": {
+        "t": "999"
+      },
+      "vastaus": "0.999"
+    },
+    {
+      "variantti": "mg-g",
+      "syote": {
+        "m": "100"
+      },
+      "vastaus": "0.100"
+    },
+    {
+      "variantti": "mg-g",
+      "syote": {
+        "m": "250"
+      },
+      "vastaus": "0.250"
+    },
+    {
+      "variantti": "mg-g",
+      "syote": {
+        "m": "625"
+      },
+      "vastaus": "0.625"
+    },
+    {
+      "variantti": "mg-g",
+      "syote": {
+        "m": "999"
+      },
+      "vastaus": "0.999"
+    }
+  ]
+}

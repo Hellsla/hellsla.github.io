@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 56a97a4947764ec3
+CONTENT-HASH: 9832cd54f05de118
 
 ## Blocking
-Ei ole. (Rajattu laajuus: vain kolme uutta pysahdy-ruutua.)
 
 ## Polish
-- Ruutu 2 (2,0 V -> 6,0 V) on samaa ajatusta kuin Tarkista-kysymys "jännite kaksinkertaistetaan" ja ennuste "1,5 V -> 3,0 V"; luvut ja tilanne eroavat, joten ei kaksoiskappale, mutta ruutu jää helpoksi kertaukseksi.
-
-## Vanhan sisällön löydökset
-Ei löydöksiä.
+- inquiry.json (johtopäätös, malli) — "jännitehäviö U = RI" tulee ilman että termi on esitelty tässä vaiheessa; harkitse sanomaan "jännite, joka jää johtoon (U = RI)".
+- Aiemmat Polish-huomiot (lampun käyrän näkyminen ennen pisteitä, vihjeiden määrä, Ennuste 2:n perustelu) ovat ennallaan ja edelleen vain Polishia.
 
 ## Checked
-- Ruutu 1 (sama jännite, eri virta) heti resistanssin määritelmän jälkeen: vastaus seuraa kappaleen R = U : I -suhteesta; ei toista tehtävää.
-- Ruutu 2 (jännite kolminkertaistuu) Ohmin lain kappaleen jälkeen: vastaus seuraa lauseesta "jännite kaksinkertaistuu -> virta kaksinkertaistuu" ja vakiolämpötilasta; vastaus yksiselitteinen (virta x3, R vakio).
-- Ruutu 3 (l ja A kaksinkertaiset) resistiivisyyskaavan jälkeen: kaava ja pituuden vaikutus esitetty juuri ennen; ei sama kuin loppukoe (pituus puolet, ala kaksinkertainen) eikä ennuste (vain pituus); vastaus selvä.
-- Kysymykset eivät paljasta vastausta; vastaus on näkyvissä vasta avattaessa. Kieli sujuvaa (fi-easy: lyhyet lauseet).
+- Muutos on kriteerin ja mallivastauksen sanamuoto: aiempi "ettei johdin lämpene vaarallisesti" korvattu jännitehäviöllä, joka on lukijan jo tuntema (fy6-2, R = U : I) ja jota koe-ketju tukee.
+- Kriteeri ja malli vastaavat toisiaan (pieni resistanssi, jännitettä jää laitteelle, U = RI) ja arvioivat sitä, mitä kysymys kysyy (jatkojohdon pituus ja poikkipinta-ala).
+- Kriteeri on havaittava: opiskelija voi tarkistaa, onko maininnut jännitteen jakautumisen johdon ja laitteen kesken.
+- Malli on yhä oikein lämmön osalta: lämpenemisväite poistui eikä jätä virhekäsitystä.
+- Sivun muu osa, kuvat, kokeet ja ennusteet ennallaan hyväksytyn version mukaan.

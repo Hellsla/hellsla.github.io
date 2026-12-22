@@ -52,4 +52,18 @@ assert m_ok == [3]
 a["fy8-3-L3-04"] = -En(3) * e / h / 1e12                   # f = 1,511 eV / h = 3,653e14 Hz = 365,3 THz
 # L3-05: lines 102,6 / 121,6 / 486,1 / 656,3 / 1875 nm are 3->1, 2->1, 4->2, 3->2, 4->3: excitation to n = 4; source photon E_4 - E_1 = 12,75 eV
 a["fy8-3-L3-05"] = lam_nm(En(4) - En(1))                   # 97,25 nm -> 97,3 nm
+def _oom_fy8_3_L2_10():
+    import math
+    h, c, e, me = 6.626e-34, 2.998e8, 1.602e-19, 9.109e-31
+    mant = lambda x: x / 10 ** math.floor(math.log10(x))
+    decade = lambda x: math.floor(math.log10(x)) + (1 if mant(x) >= 3 else 0)
+    # fy8-3-L2-10 (order of magnitude): hydrogen ground state, E_k = 13,6 eV: v = sqrt(2 E_k / m_e) = 2,19e6 m/s (R1: mantissa 2,19 is not in 2,5...3,5)
+    ref = math.sqrt(2 * 13.6 * e / me)
+    lo, hi = math.sqrt(2 * 13.5 * e / me), math.sqrt(2 * 13.7 * e / me)   # E_k is given; rounding of the data only (R2)
+    assert decade(lo) == decade(ref) == decade(hi) == 6 and not 2.5 <= mant(ref) < 3.5
+    # the wrong choices: m in grams -> 6,9e4; no square root -> 4,8e12; eV not converted -> 5,5e15
+    assert [decade(x) for x in (math.sqrt(2 * 13.6 * e / 9.109e-28), 2 * 13.6 * e / me, math.sqrt(2 * 13.6 / me))] == [5, 13, 16]
+
+
+_oom_fy8_3_L2_10()   # order-of-magnitude guards R1/R2: no printed key
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

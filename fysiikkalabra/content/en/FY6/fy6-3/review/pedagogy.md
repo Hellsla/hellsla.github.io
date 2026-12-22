@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: eac11b79972aab83
+CONTENT-HASH: d29b62a71b4cdbe7
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- inquiry.json (extension-cord explain, model answer) — "with the same current, the voltage drop U = RI in the cord is the greater, the greater the resistance of the cord is" is clumsy; "the greater the cord's resistance, the greater the voltage drop U = RI at the same current" reads better.
+- The earlier polish items (duplicate assumption folds in the sim, inactive length/area sliders for resistor and lamp, optional "pohdi", dense "Where resistance comes from" paragraph) are not touched by this diff and still stand.
 
 ## Checked
-- inquiry.json wrong-option feedback ("current stays the same, lamp uses it up"): "heat" became "internal energy of the filament". Physically more exact; the feedback still repairs the misconception (current is not used up; energy is transformed) and still gives the model values 0.250 A vs 0.182 A.
-- The wording stays within what the lesson has met (energy transformation from FY2); it names the filament, which ties to the lamp picture and the characteristic-curve theme. Reading level is fine.
-- The picture files and lesson.md figures changed only by teacher approval; no wording or structure change to judge there.
+- The diff changes one criterion and the model answer of the optional extension-cord explain; the criterion and model answer now match, both naming the voltage drop in the cord.
+- The change removes the claim that "the conductor must not heat up". This is a better fit for the slot, because Joule heating comes in a later chapter. It also ties the reason to U = RI, which the student already has.
+- The criterion is still observable (the student gives a reason) and still assesses what the question asks, which is why a long cord's resistance must stay small.
+- The model answer keeps its scaling statements (twice as long, twice the resistance; area grows in proportion, so R is unchanged) and the copper resistivity value.
+- Nothing else in the lesson changed, so the earlier PASS on the learning path, predictions, experiments, worked example and phone captures stands.

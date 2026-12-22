@@ -942,3 +942,36 @@ For two nuclei with $A = 28$ it is only about $8.4\,\text{MeV}$, so $Q \approx 5
 
 **Reasonableness:** The estimate is of the known order of magnitude of uranium fission, about $200\,\text{MeV}$ per nucleus. The energy per nucleon is $0.9\,\text{MeV}$, and $0.9 : 931.5 \approx 0.1\,\%$ of the mass energy of a nucleon, as is usual in nuclear reactions. The result is positive because the binding energy increases.
 
+
+## fy8-10-L2-10
+**Asked:** the order of magnitude of the mass $m$ in kilograms that the energy used in a year corresponds to.
+**Principle:** Power is energy per second, so the energy is $E = Pt$. By mass–energy equivalence the energy $E$ corresponds to the mass $m = E/c^2$.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Power $P = 60\,\text{W}$ (given; rated power, a reasonable range is $55\ldots65\,\text{W}$). Time $t = 1\,\text{a} = 3.15\cdot10^{7}\,\text{s}$ (burning the whole time). Speed of light $c = 2.998\cdot10^{8}\,\text{m/s}$ (MAFY).
+
+**Formula in symbols.** $E = Pt$ and $E = mc^2$, so $m = \dfrac{Pt}{c^2}$.
+
+**Estimate in your head.** $$\begin{aligned}
+E &\approx 60 \cdot 3\cdot10^{7}\,\text{J} \\
+&= 2\cdot10^{9}\,\text{J} \\
+m &\approx \dfrac{2\cdot10^{9}}{9\cdot10^{16}}\,\text{kg} \\
+&\approx 2\cdot10^{-8}\,\text{kg}
+\end{aligned}$$
+
+So about $10^{-8}\,\text{kg}$.
+
+**Closer calculation.** $$\begin{aligned}
+E &= Pt \\
+&= 60\,\text{W} \cdot 3.15\cdot10^{7}\,\text{s} \\
+&= 1.9\cdot10^{9}\,\text{J} \\
+m &= \dfrac{E}{c^2} \\
+&= \dfrac{1.9\cdot10^{9}\,\text{J}}{(2.998\cdot10^{8}\,\text{m/s})^2} \\
+&= 2.1\cdot10^{-8}\,\text{kg}
+\end{aligned}$$
+
+
+
+**Answer:** $10^{-8}\,\text{kg}$. Reasoning: $m = Pt/c^2$.
+
+**Reasonableness:** With $55\ldots65\,\text{W}$ the mass is $1.9\ldots2.3\cdot10^{-8}\,\text{kg}$, always the same order of magnitude, $10^{-8}\,\text{kg}$. Comparison: $2\cdot10^{-8}\,\text{kg}$ is $20\,\mu\text{g}$, about the mass of a small grain of sand. A year of energy use thus corresponds to a negligible mass, which is why the change of mass is not noticed in everyday energy changes.

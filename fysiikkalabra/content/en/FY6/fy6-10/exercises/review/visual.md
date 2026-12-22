@@ -1,6 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 297ca9a235b33434
-SCOPE: delta numbers from e4698eb90a6f28b3 base 3076572
+CONTENT-HASH: 8535a27ffa2649eb
+SCOPE: delta added-exercise from 297ca9a235b33434 base 7c23a78e2fbb
 
 ## Blocking
 (none)
@@ -9,9 +9,9 @@ SCOPE: delta numbers from e4698eb90a6f28b3 base 3076572
 (none)
 
 ## Checked
-- Diff read in full: the Formula steps now start from basic equations as `aligned` blocks, one equation per row; numbers, units and substitutions unchanged.
-- Opened at 1280 px: open-exercises-L3-1280-4 (six-row Formula, the longest): equals signs aligned, fractions and roots legible, nothing clipped, English wording fluent ("Formula", "Given", "Find" headings consistent).
-- Layout checks at 360-1280 px are green in the packet.
+- fy6-10-open-exercises-L2-1280-14/15/16: question, choices, reasons, solution with fractions, Vastaus/Perustelu, a = F : m block.
+- Added exercise L2-11 and its solution judged in full (English); the set still reads as one; Vastaus is followed by ". Perustelu:" / "Reasoning:" without a stray semicolon.
+- No clipping or overflow; layout checks green in the packet.
 
 ## Scores
-illustrations 5 · typography 5 · English 4 · accessibility 4
+illustrations n/a · typography 5 · Finnish 4 · accessibility 4

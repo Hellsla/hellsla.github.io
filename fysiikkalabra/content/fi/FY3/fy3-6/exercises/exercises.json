@@ -99,6 +99,37 @@
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Ominaislämpökapasiteetteja: Kiinteät aineet*."
       ]
+    },
+    {
+      "id": "fy3-6-L1-10",
+      "level": 1,
+      "text": "Täyteen laskettuun ammeeseen mahtuu vettä noin $150\\,\\textsf{l}$, ja $1\\,\\textsf{l}$ vettä on massaltaan $1\\,\\text{kg}$. Vesi lämpenee hanan kylmästä vedestä, jonka lämpötila on noin $10\\,{}^\\circ\\text{C}$, kylpylämpötilaan $38\\,{}^\\circ\\text{C}$. Veden ominaislämpökapasiteetti on $c = 4{,}182\\,\\text{kJ/(kg}\\cdot\\text{K)}$ (MAFY-taulukko, annettu), ja lämpömäärä on $Q = cm\\Delta T$.\n\nArvioi ensin päässä, minkä suuruusluokan lämpömäärä veden lämmittämiseen tarvitaan.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{7}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{5}\\,\\text{J}$",
+          "feedback": "Virhe: veden massaksi on laskettu $1{,}5\\,\\text{kg}$, koska $150\\,\\textsf{l}$ on jaettu sadalla. Silloin $Q \\approx 1{,}8 \\cdot 10^{5}\\,\\text{J}$. Täysi amme on $150\\,\\textsf{l}$ eli $150\\,\\text{kg}$ vettä."
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "Virhe: veden määräksi on arvioitu $15\\,\\textsf{l}$, vaikka täydessä ammeessa on $150\\,\\textsf{l}$. Silloin $Q \\approx 1{,}8 \\cdot 10^{6}\\,\\text{J}$. Vettä on kymmenkertainen määrä, joten lämpömääräkin on kymmenkertainen."
+        },
+        {
+          "text": "$10^{7}\\,\\text{J}$",
+          "feedback": "Oikein: $m = 150\\,\\text{kg}$ ja $\\Delta T = 38\\,{}^\\circ\\text{C} - 10\\,{}^\\circ\\text{C} = 28\\,\\text{K}$. Kun $c \\approx 4\\,\\text{kJ/(kg}\\cdot\\text{K)}$, saadaan $Q \\approx 1{,}8 \\cdot 10^{7}\\,\\text{J}$, eli noin kymmenen miljoonaa joulea.",
+          "correct": true
+        },
+        {
+          "text": "$10^{8}\\,\\text{J}$",
+          "feedback": "Virhe: loppulämpötila $38\\,{}^\\circ\\text{C}$ on muutettu kelvineiksi ($311\\,\\text{K}$) ja sitä on käytetty lämpötilan muutoksena. Silloin $Q \\approx 2 \\cdot 10^{8}\\,\\text{J}$. Lämpötilan muutos on $28\\,\\text{K}$, koska muutos kelvineinä on sama kuin celsiusasteina."
+        }
+      ]
     }
   ],
   "level2": [

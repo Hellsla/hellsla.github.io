@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2dfaa2fb9b6cdadc
+CONTENT-HASH: 25bc9b68d5df2da0
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
-1. s8 reuses the graph of the Tutki task `aineisto`; parts a and b ask for what that task's solution already shows. Draw a variant (other temperatures or a third gas).
-2. s4 b "Järkevyys" uses 23 K : 276 K as a limit; say it is a rough estimate or leave it out.
-3. s7 depends on the live TVO page; add "jos taulukon arvot ovat muuttuneet, käytä sivun nykyisiä arvoja".
-4. Prediction `ennuste-mittari`: give the three options a parallel form so wording does not lead the choice.
-5. s1 part c asks three things in one question; split into three sentences.
+- s8 b: units_precision (T0 -> degrees Celsius) repeats the end of calculation ("theta_0 = -273 C"); and "prediction, not measurement" is in both own and reasonableness. A student could be credited twice for one statement. Move the Celsius conversion out of calculation, and keep the prediction remark in one criterion only.
+- s8 c: units_precision (T2 = 253 K) overlaps calculation, which already shows T2. Same fix.
+- s8 a, s9 a: units_precision partly restates calculation (the comparison method, the 1.85 kJ result). The decimal rule (2.60 - 0.75 = 1.85 kJ) is a good separate point; keep only that.
 
 ## Checked
-- Delta since my last PASS is layout only: s8 and s9 solution rows split into aligned lines, s8 rubric detail shortened. I read the s8 solution in full; the steps, numbers (60 %, 0,25 and 0,15 kPa/K, 0 K, 63 kPa) and common mistakes are unchanged and correct, and the diagram/formula order stands.
-- Task demand, rubric fairness, points, variety, inquiry and Tarkista are as in round 2; no new content to judge.
-- Finnish terms follow the house rules.
-
-## Scores
-Learning path 4/5 · Activities fit the topic 5/5 · Task demand (Sovella) 5/5 · Feedback quality 4/5 · Finnish and form 5/5
+- Weights: s8 a 5 (2+1+1+1), b 6, c 4 and s9 a 4 are sensible for the demand; the sums match 15 and no mandatory task is added.
+- Criteria are mostly observable (a reading, a value, a stated check); the new reasonableness criteria (a second temperature, extrapolation range) are concrete and a 16-19-year-old can tell what earns each point.

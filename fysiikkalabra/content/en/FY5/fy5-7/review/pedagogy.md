@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: d86df99aa21effdb
+CONTENT-HASH: df79d17ea99a2f59
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-2 (prompt) — "the interval 0–5 s of the graph" refers to a graph the student has not yet seen, and the answer follows from f = 1/T alone, so koe-2 can hardly refute it (the sim only counts N) — say "in a 5 s measurement" and ask something the data can surprise, e.g. which T makes the points fit.
-- inquiry.json ennuste-1 — the prompt gives "equilibrium halfway between" the extremes, so the choice is nearly a definition check; fine as a first prediction, but the wrong-option feedback quotes d values of runs the student has not yet made only after reveal (correct); keep so.
-- inquiry.json koe-3 — `vary` is "T" but A is also adjusted and only the data set is locked; set `vary` to reflect both, or lock nothing and say "both".
-- inquiry.json hook — "twenty times a second" while the sim plots ten points per second; harmless, but align or drop.
-- lesson.md "Why exactly 2π t/T" — radians are assumed known (slot prerequisites: none); one sentence "an angle of 2π rad is a full turn" would help a student who has not used radians.
+- inquiry.json koe-3 (`vary: "T"`, A not locked) — the student must change both A and T, but only T is declared as varied. The table logs A, f and d, so it works. Fix: say in the intro that both are adjusted.
+- inquiry.json ennuste-1, third option — "half of the distance between the equilibrium position and an extreme position" is awkward. Fix: "a quarter of the distance between the extreme positions".
+- inquiry.json tarkistus-2, hint 3 — it lists all the crossing times (0, 1.8, 3.6, 5.4 s), which is the whole reading. Fix: keep that for the solution, and let hint 3 say "count the full oscillations in the graph".
+- inquiry.json pohdi — the opening question is answered only in the optional reflect item. Fix: make it non-optional, or have the conclusion `explain` return to the question.
+- inquiry.json ennuste-2, option "low" — its feedback gives no model value as evidence, unlike the other three. Fix: add "N = 6 in both cases".
 
 ## Checked
-- Learning path: hook question (which numbers describe a swing) answered by amplitude, T, f and the sine model; stays within the slot goals, including fitting.
-- Prediction before evidence (two predictions, each revealed after two recorded rows); wrong options carry misconception-specific feedback.
-- Experiments: variables locked and listed correctly (koe-1, koe-2); koe-3 gives a real fit task with a numeric question, three progressive hints and two real mistakes (half-period, frequency).
-- Sim captures at 390 and 1280 px: picture first, readout legible, closed boxes for usage/assumptions/calculation, model values called model values; marker versus weight makes a wrong T visible.
-- Worked example has seven staged steps, one idea each; reasonableness check and radian-mode warning are concrete (values verified).
-- Misconception coverage: amplitude vs 2A, half-period between passes, f vs T, degrees mode; Find-the-error distractors are real errors.
-- Transfer task (footbridge) and checks: concept, graph-reading numeric with figure and hints, interpretation of fit with observable criteria.
-- Exit ticket tests the core (read A, T, f from the formula; periodic vs oscillation).
-- Workload: core path is heavy-ish (2 predictions, 3 experiments) but optional items trim it to about an hour.
-- Exercises not judged (reviewed apart).
+- Path: the prerequisites (period and frequency of circular motion, the (t,x) graph) suffice. The slot goals (period, frequency, amplitude, sine fit) are covered and no more.
+- Prediction 1 can be refuted: koe-1 locks T and the data set, varies only A, and d is smallest at 6.0 cm. Prediction 2 is tested by koe-2 (N, f, d) with A locked.
+- Each wrong option's feedback repairs its misconception (2A taken as A, period set against height) and is gated on commitment.
+- The simulation capture #3 at 390 px is readable: the weight, the blue model marker, the noisy points, the d readout and the three named boxes. Fitting noisy data by hand is real work, not a formula check, and the model values are labelled as such.
+- koe-3 uses an unseen data set and a numeric answer, with mistakes for the half period and for f.
+- The tarkistus-2 figure (#17) is legible, with labelled axes and 0.9 s gridlines. It is needed to answer, and its description does not give the result away.
+- The worked example has seven stages, one step each, with a reasonableness check. The solutions state the principle.
+- Misconception coverage is good: amplitude versus 2A, half period between crossings, radian mode, f versus T.
+- The exit ticket tests the core (A, T and f from the model; periodic versus oscillation).
+- Workload is one lesson: retrieval, find-the-error, phase and tarkistus-3 are optional. The exercises are reviewed apart, and the Finnish is not judged in this English packet.

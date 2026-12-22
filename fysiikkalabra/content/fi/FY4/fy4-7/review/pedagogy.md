@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 313f6528beb5e31c
+CONTENT-HASH: 0f8604ec10211f03
 
 ## Blocking
 
 ## Polish
-1. lesson.md (Pysähdy ja mieti, nopeus kolminkertaistuu) — Finnish "Moninkertaiseksi sen liike-energia muuttuu?" is clumsy; write "Kuinka moninkertaiseksi sen liike-energia muuttuu?".
-2. lesson.md (Pysähdy ja mieti, laatikko liukuu kitkalla; kärry 30 J) — both boxes ask for what the paragraph just above states in so many words, so a student can answer by looking back; they check reading, not thinking. Make one of them predictive, e.g. after "Mekaaninen energia": the cart now rolls up a ramp with friction and kinetic energy drops 30 J; does potential energy rise by 30 J, more or less? (less; the rest became internal energy).
-3. lesson.md (Kaava section, Nollataso valitaan) — no box where the lesson's trickiest idea sits (the value of E_p depends on the zero level, only the change does not). Add one after the book example: "Mikä on kirjan E_p pöydän suhteen, kun kirja on pöydällä? Entä lattian suhteen?" (0 J and 3.9 J). Keep the total at three or four boxes.
-4. Placement is otherwise right: each box follows the single paragraph it checks, is closed with the answer behind "Vastaus", sits in the reading column and renders legibly at 390 px; the first box is a real transfer (50 to 70 km/h shown, 3x asked).
+- inquiry.json hook — the hook already states the 4x result and the opening question ("Mikä kasvaa niin paljon...") is open, so it works; but the lesson heading "Miksi" repeats it. Optional: leave as is.
+- inquiry.json exp-1 question solution — "0,459 m" against "0,46 m" elsewhere: both are consistent (table vs. rounded); a note "pyöristettynä 0,46 m" would help a student who compares.
+- sim at 360 px (koko-360.png) — the fullscreen button is clipped at the top edge of the picture in both before and after; not a regression, but worth checking in a later graphics pass.
 
 ## Checked
-- Learning path from fy4-4 and the FY4 slot goals (E_k, E_p, E_mek, conservative force); opening question answered in check 3.
-- Predictions refutable (1:4:9 and ramp independence emerge from the sim); options have own repairing feedback; no early disclosure.
-- Pysähdy boxes: 3 questions, short, one idea each, answer closed; not an extra assessment load; workload about one lesson.
-- Staged example, figures next to their paragraphs (captures #3-#8), exit ticket tests sign of E_p, m and v, zero level.
-- Finnish and English terms consistent with glossary; units in LaTeX.
+- Read the whole packet: course goals, slot, glossary, checks, lesson.md (all stages and the example), the whole inquiry.json (hook, retrieval, both predictions, sim, experiments 1-4, conclusion, reflect, error-spotting, transfer, three checks, exit), exit-ticket.json, sim-spec.md.
+- Learning path: derivation of E_k from the ramp height builds on fy4-4/kinematics prerequisites; opening question is answered in the reflect and check-3; the goals (E_k, E_p, E_mek, conservative force beyond gravity) are all covered, no more.
+- Predictions: both are argued before evidence, with justify and reveal after the experiments; each wrong option's feedback repairs a misconception; the experiments can refute them (1:4:9, equal heights, friction lowers E_mek).
+- Experiments: variables locked and varied correctly; the sim result emerges from stepwise motion; exp-4 optional; workload is one lesson.
+- Simulation: compared before/after images (ennen-jalkeen at 360, 390, 1280 px; koko-360). Texts, controls and boxes are unchanged. The bars now have fixed scale, readable values and colour plus label (E_k, E_p, E_mek), so colour is not alone; the cart, the arrow v and h_max are clear. The numbers match the packet's model values (2,00 J at v0 = 2 m/s, 1 kg).
+- lab-1280.png: sim beside the experiments, controls and readout legible.
+- Finnish and the exit ticket (negative E_p, mass and speed change, choice of zero level) are correct and test the core idea.
+- Not opened: the figure captures of the lesson itself and the exercise captures (exercises reviewed apart; figures not changed in this round).

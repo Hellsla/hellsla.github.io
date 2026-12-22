@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: df73c75bc2bebbf9
+CONTENT-HASH: 026d34095e3dfc3d
+SCOPE: delta added-exercise from df73c75bc2bebbf9 base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY2/fy2-1/exercises/solutions.md:200 (L3-01 Periaate) — "Systeemi on eristetty" does not name the system. — Name it, e.g. "Pulkka, lapsi, mäki ja ilma muodostavat eristetyn systeemin" (C, not wrong).
 
 ## Checked
-- Hash df73c75bc2bebbf9 at the start and at the end.
-- Round-1 Blocking fixed: solutions.md:226 L3-02 Periaate now says "muuttuu $0{,}80$-kertaiseksi (pienenee viidesosalla)". This matches the Kaava, the Sijoitus and the task. No "kasvaa tekijällä" is left.
-- Round-1 Polish: in L3-04 c), "yli $70\,\text{PJ}$ … yli $190\,\text{PJ}$" is now consistent. The L3-01 Vastaus is $9{,}0 \cdot 10^{2}\,\text{J}$.
-- L3-01, my own model: $E_\text{k,B} = 2400 - 1200 - 300 = 900\,\text{J}$. The task states the equal-loss assumption and B at half height.
-- L3-02: $5{,}00 \cdot 0{,}8^5 = 1{,}638\,\text{J}$, so $n = 5$ and $E_\text{lämpö} = 3{,}36\,\text{J}$. The Perustelu is correct.
-- L3-04: 39,2 %, 218 GJ, > 70 PJ and > 190 PJ. The task text and the Periaate present the constant total as an assumption, and conservation only as "the replaced energy must come from another source".
-- One script checked all 17 answers.py values against the fi-easy json: no mismatch. The L3 answers, units and tolerances are identical to fi.
-- Scope stays in FY2.
+- Hash 026d34095e3dfc3d at the start and the end (`--exercises --lang fi-easy`).
+- Delta only: fy2-1-L1-11 (new) in exercises.json, solutions.md and answers.py.
+- Recomputed in one script with my own E = Hm: 4 logs of 1,0 kg give 6,48·10^7 J, so the order of magnitude is 10^8 J. The 0,8 and 1,5 kg extremes give 5,2·10^7 and 9,7·10^7 J, also 10^8. The mantissa is not near the boundary (3 or √10).
+- Distractors: kJ/kg gives 6,5·10^4 J → 10^5; one log gives 1,6·10^7 J → 10^7; 10 kg logs give 6,5·10^8 J → 10^9. Exactly one option is correct, and each feedback names its own error with the right number.
+- H = 16,2 MJ/kg (MAFY, dry wood) is given in the task, and the solution uses the same value. A log of about 1 kg is realistic.
+- Järkevyys: 64,8 MJ / 43,4 MJ/kg = 1,49 kg of petrol is right.
+- FY2 wording: chemical energy is turned into lämpöenergia, with no "lämmöksi". Scope stays in FY2 (E = Hm, no FY3 content).

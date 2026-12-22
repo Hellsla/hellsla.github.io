@@ -55,22 +55,27 @@
       "choices": [
         {
           "text": "The force halves, because the distance doubles.",
-          "feedback": "The model's readings disprove this: at a distance of $3.0\\,\\text{cm}$ the force is $3.99\\,\\text{mN}$ and at $6.0\\,\\text{cm}$ only $0.999\\,\\text{mN}$, which is about a quarter and not a half. The force is inversely proportional to the square of the distance, so doubling the distance divides the force by four."
+          "feedback": "The model's readings disprove this: at a distance of $3.0\\,\\text{cm}$ the force is $3.99\\,\\text{mN}$ and at $6.0\\,\\text{cm}$ only $0.999\\,\\text{mN}$, which is about a quarter and not a half. The force is inversely proportional to the square of the distance, so doubling the distance divides the force by four.",
+          "figure": "fy6-10/opt-half"
         },
         {
           "text": "The force becomes a quarter.",
           "correct": true,
-          "feedback": "The model's readings support this: the force drops from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$, and at $12\\,\\text{cm}$ it is only $0.250\\,\\text{mN}$, a sixteenth. The force is inversely proportional to the square of the distance."
+          "feedback": "The model's readings support this: the force drops from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$, and at $12\\,\\text{cm}$ it is only $0.250\\,\\text{mN}$, a sixteenth. The force is inversely proportional to the square of the distance.",
+          "figure": "fy6-10/opt-quarter"
         },
         {
           "text": "The force stays the same, because the charges of the spheres do not change.",
-          "feedback": "The charges stay the same, but the force also depends on the distance. In the model the force drops from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$ when the distance doubles."
+          "feedback": "The charges stay the same, but the force also depends on the distance. In the model the force drops from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$ when the distance doubles.",
+          "figure": "fy6-10/opt-same"
         },
         {
           "text": "The force decreases only a little, because moving a few centimetres is a small change.",
-          "feedback": "Even at short distances the relative change is what matters. When the distance doubles, the force in the model drops from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$, that is, to a quarter."
+          "feedback": "Even at short distances the relative change is what matters. When the distance doubles, the force in the model drops from $3.99\\,\\text{mN}$ to $0.999\\,\\text{mN}$, that is, to a quarter.",
+          "figure": "fy6-10/opt-slight"
         }
-      ]
+      ],
+      "layout": "figures"
     },
     {
       "id": "ennuste-2",

@@ -150,6 +150,37 @@
           "feedback": "Wrong: friction decreases the mechanical energy of the car, but an equal amount of energy is transferred to the internal energy of the track, the wheels and the air. The total energy is conserved."
         }
       ]
+    },
+    {
+      "id": "fy4-8-L1-10",
+      "level": 1,
+      "text": "A diver leaves the edge of a five-metre diving platform from rest and falls freely to the water surface. The platform is about $5.0\\,\\text{m}$ above the water, and air resistance is ignored. Estimate in your head the order of magnitude of the speed at which the diver hits the water.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{1}\\,\\text{m/s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{0}\\,\\text{m/s}$",
+          "feedback": "This comes from leaving $2g$ out of the formula: $v = \\sqrt{h} \\approx 2.2\\,\\text{m/s}$. At $2.2\\,\\text{m/s}$ the diver would fall only $h = v^2 : 2g \\approx 0.25\\,\\text{m}$, not five metres."
+        },
+        {
+          "text": "$10^{1}\\,\\text{m/s}$",
+          "feedback": "Correct: by the energy principle $mgh = \\tfrac{1}{2}mv^2$, so $v \\approx 9.9\\,\\text{m/s}$. The factor $9.9$ is above $3$, so the order of magnitude is $10^{1}\\,\\text{m/s}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{2}\\,\\text{m/s}$",
+          "feedback": "This comes from forgetting the square root: $gh = 9.81 \\cdot 5.0 \\approx 49\\,\\text{m/s}$. That would be about $180\\,\\text{km/h}$. The energy equation gives $v^2 = 2gh$, and the speed is its square root."
+        },
+        {
+          "text": "$10^{4}\\,\\text{m/s}$",
+          "feedback": "There are two mistakes here: the height is substituted in centimetres, $h = 500$, and the square root is forgotten, $gh = 9.81 \\cdot 500 \\approx 4.9\\cdot10^{3}$. Units must be converted before calculating, and the speed is $v = \\sqrt{2gh}$."
+        }
+      ]
     }
   ],
   "level2": [

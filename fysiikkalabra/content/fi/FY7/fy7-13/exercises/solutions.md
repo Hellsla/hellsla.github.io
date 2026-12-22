@@ -48,6 +48,34 @@
 **Vastaus:** $1{,}69\,\mu\text{m}$, kolme merkitsevää numeroa kuten aallonpituus ja kulma.
 **Järkevyys:** Hilavakion on oltava suurempi kuin aallonpituus, jotta ensimmäinen maksimi syntyy, ja $1{,}69\,\mu\text{m}$ on noin $2{,}7$ kertaa $0{,}633\,\mu\text{m}$. Se vastaa noin $590$ viivaa millimetrillä, mikä on tavallinen koulun hila.
 
+## fy7-13-L1-10
+**Annettu:** aallonpituus $\lambda = 633\,\text{nm}$, rakojen väli $d = 0{,}20\,\text{mm}$, varjostimen etäisyys $L = 2{,}0\,\text{m}$
+**Kysytty:** vierekkäisten kirkkaiden juovien etäisyyden $\Delta y$ suuruusluokka metreinä.
+**Periaate:** Kaksoisraon kirkkaat juovat syntyvät suuntiin, joille $d\sin\theta = k\lambda$. Kulmat ovat pieniä, joten $\sin\theta \approx \tan\theta = y : L$ ja vierekkäisten juovien väli on vakio. Suuruusluokan arvioimiseen riittää, että luvut ovat oikeita kymmenpotensseja.
+**Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
+
+**Oletukset.** Aallonpituus $633\,\text{nm}$, rakojen väli $0{,}20\,\text{mm}$ ja etäisyys $2{,}0\,\text{m}$ on annettu; etäisyydelle $1{,}5\ldots2{,}5\,\text{m}$ tulos pysyy samassa suuruusluokassa. Kulma on pieni.
+
+**Kaava symbolein.** Kirkkaat juovat toteuttavat ehdon $d\sin\theta = k\lambda$. Pienillä kulmilla $\sin\theta \approx \tan\theta = y_k : L$, missä $y_k$ on juovan $k$ etäisyys keskikohdasta. Siis $y_k = k\lambda L : d$. Vierekkäisten juovien kertaluvut eroavat yhdellä, joten $\Delta y = y_{k+1} - y_k$ ja
+
+$$\Delta y = \lambda L : d$$
+
+**Arvio päässä.** $\lambda \approx 6 \cdot 10^{-7}\,\text{m}$, $L \approx 2\,\text{m}$ ja $d \approx 2 \cdot 10^{-4}\,\text{m}$ antavat $\Delta y \approx 6 \cdot 10^{-3}\,\text{m}$, siis noin $10^{-2}\,\text{m}$.
+
+**Tarkempi lasku.** $\Delta y = \lambda L : d$, kun
+
+$$\lambda L = 1{,}27 \cdot 10^{-6}\,\text{m}^2$$
+
+$$d = 2{,}0 \cdot 10^{-4}\,\text{m}$$
+
+$$\Delta y = 6{,}3 \cdot 10^{-3}\,\text{m}$$
+
+Kerroin $6{,}3$ on yli $3$, joten luku pyöristyy ylöspäin ja suuruusluokka on $10^{-2}\,\text{m}$.
+
+**Vastaus:** $10^{-2}\,\text{m}$.
+
+**Järkevyys:** Etäisyydellä $1{,}5\ldots2{,}5\,\text{m}$ väli on $4{,}7\ldots7{,}9\,\text{mm}$, aina sama suuruusluokka. Pieni kulma pitää paikkansa: $\Delta y : L \approx 0{,}003$, joten $\sin\theta \approx \tan\theta$. Muutaman millimetrin juovaväli on silmin nähtävä, kuten kaksoisrakokokeessa.
+
 ## fy7-13-L2-01
 **Annettu:** aallonpituus $\lambda = 450\,\text{nm}$, viivatiheys $N = 600$ viivaa millimetrillä
 **Kysytty:** varjostimelle syntyvien valopisteiden lukumäärä

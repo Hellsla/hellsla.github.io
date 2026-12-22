@@ -372,11 +372,48 @@ def pick_a3_t2():
                       "1,5 s, ja käyrä leikkaa tasapainoaseman 1,0 s:n välein. Aikavälillä on yksi täysi värähdys.", 3.0, 2.0)
 
 
-FIGURES = {"hero": hero, "osat": osat, "kuvaaja": kuvaaja, "ympyra": ympyra, "sovitus": sovitus,
+# --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
+from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
+from fbd import FORCE, VELOCITY, NET
+
+
+# Ennuste 2: (t,x) graphs, the same axes; the grey dashed curve is the oscillation before the change (T = 0,80 s, amplitude 4 cm), the blue
+# one the option: T doubled, T halved, double amplitude, or half amplitude.
+def _opt_curve(fid, label, amp, period):
+    f = Fig(fid, 260, label, width=400, size=26)
+    ax = Axes(f, (66, 226), (300, 64), x=(0, 5), y=(-8, 8), xticks=[1, 2, 3, 4, 5], yticks=[-8, -4, 0, 4, 8],
+              xlabel=r"t\ (\text{s})", ylabel=r"x\ (\text{cm})", x_at=0, ticks_below=True)
+    ax.curve(lambda t: 4 * math.sin(2 * math.pi * t / 0.8), 0, 5, MUTED, 2, 400, "7 6")
+    ax.curve(lambda t: amp * math.sin(2 * math.pi * t / period), 0, 5, COLD, 4, 400)
+    return f.svg()
+
+
+def opt_curve_slow():
+    return _opt_curve("fy57-opt-slow", "Vaihtoehto: (t,x)-kuvaaja, aika 0–5 sekuntia ja poikkeama miinus 8 sentistä 8 senttiin. Harmaa katkoviiva on alkuperäinen värähtely, jonka amplitudi on 4 senttiä ja jaksonaika 0,80 sekuntia. Sininen käyrä on yhtä korkea mutta aaltoilee puolta harvemmin: sen jaksonaika on 1,60 sekuntia.", 4, 1.6)
+
+
+def opt_curve_fast():
+    return _opt_curve("fy57-opt-fast", "Vaihtoehto: (t,x)-kuvaaja, aika 0–5 sekuntia ja poikkeama miinus 8 sentistä 8 senttiin. Harmaa katkoviiva on alkuperäinen värähtely, jonka amplitudi on 4 senttiä ja jaksonaika 0,80 sekuntia. Sininen käyrä on yhtä korkea mutta aaltoilee kaksi kertaa tiheämmin: sen jaksonaika on 0,40 sekuntia.", 4, 0.4)
+
+
+def opt_curve_high():
+    return _opt_curve("fy57-opt-high", "Vaihtoehto: (t,x)-kuvaaja, aika 0–5 sekuntia ja poikkeama miinus 8 sentistä 8 senttiin. Harmaa katkoviiva on alkuperäinen värähtely, jonka amplitudi on 4 senttiä ja jaksonaika 0,80 sekuntia. Sininen käyrä aaltoilee yhtä tiheästi mutta nousee kaksi kertaa korkeammalle: sen amplitudi on 8 senttiä.", 8, 0.8)
+
+
+def opt_curve_low():
+    return _opt_curve("fy57-opt-low", "Vaihtoehto: (t,x)-kuvaaja, aika 0–5 sekuntia ja poikkeama miinus 8 sentistä 8 senttiin. Harmaa katkoviiva on alkuperäinen värähtely, jonka amplitudi on 4 senttiä ja jaksonaika 0,80 sekuntia. Sininen käyrä aaltoilee yhtä tiheästi mutta nousee vain puolet niin korkealle: sen amplitudi on 2 senttiä.", 2, 0.8)
+
+
+FIGURES = {"opt-slow": opt_curve_slow, "opt-fast": opt_curve_fast, "opt-high": opt_curve_high, "opt-low": opt_curve_low,
+           "hero": hero, "osat": osat, "kuvaaja": kuvaaja, "ympyra": ympyra, "sovitus": sovitus,
            "l1-kuvaaja": l1_kuvaaja, "l2-kuvaaja": l2_kuvaaja, "tarkistus-kuvaaja": tarkistus_kuvaaja,
            "pick-a3-t05": pick_a3_t05, "pick-a15-t05": pick_a15_t05, "pick-a3-t1": pick_a3_t1, "pick-a3-t2": pick_a3_t2}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-slow": "safe: one option of Ennuste 2 (period doubled), no verdict",
+    "opt-fast": "safe: one option of Ennuste 2 (period halved), no verdict",
+    "opt-high": "safe: one option of Ennuste 2 (amplitude doubled), no verdict",
+    "opt-low": "safe: one option of Ennuste 2 (amplitude halved), no verdict",
     "osat": "reveals: the amplitude is measured from the equilibrium to one extreme, for a spring and a pendulum",
     "kuvaaja": "reveals: T between successive maxima or upward crossings and A from x = 0 to a peak (A = 4,0 cm, T = 0,80 s)",
     "ympyra": "reveals: x = A sin(2πt/T) as the height of a point in uniform circular motion, values at T/4, T/2, 3T/4, T",

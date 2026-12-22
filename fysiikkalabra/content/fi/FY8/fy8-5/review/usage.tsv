@@ -6,3 +6,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-11-17T00:40Z	fy8-5	FY8	pedagogy-reviewer	review	claude-sonnet-5-5	medium	delta	1	230815	16	4964	186144	39691	44041	8	43	8		0.1861	transcript	dc6ac7d645ef
 2026-11-17T00:40Z	fy8-5	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	859336	38	7251	787235	64812	71639	18	345	25		0.3921	transcript	c7b44a12d752
 2026-11-17T00:40Z	fy8-5	FY8	orchestrator	orchestrate	claude-opus-5-5		session	1	6856591	131	16294	6764872	75294	145149	58	2144	51		2.2817	transcript	fbed9808ad57
+2026-12-19T08:28Z	fy8-5	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	135428	10	1663	106853	26902	34398	5	951	8		0.1053	transcript	4d217ec060fc
+2026-12-19T08:28Z	fy8-5	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	119676	12	1920	97934	19810	27407	6	921	8		0.0883	transcript	e45e8b26e9b4
+2026-12-19T08:28Z	fy8-5	FY8	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	217896	12	3304	163602	50978	55219	6	890	9		0.1932	transcript	f9d270de6ace
+2026-12-19T08:28Z	fy8-5	FY8	science-reviewer	review	claude-opus-5-5	medium	full	1	1096389	34	13868	998363	84124	91468	17	1115	20		0.8978	transcript	406597182a08
+2026-12-19T08:28Z	fy8-5	FY8	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	184433	10	3144	133140	48139	55031	5	969	9		0.1784	transcript	a1670678fa01
+2026-12-19T08:28Z	fy8-5	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	165110	12	2111	136448	26539	34074	6	879	11		0.1148	transcript	564f392506fd
+2026-12-19T08:28Z	fy8-5	FY8	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	165949	10	3027	120890	42022	48943	5	927	8		0.1595	transcript	4843762dbf80
+2026-12-19T08:28Z	fy8-5	FY8	science-reviewer	review	claude-opus-5-5	medium	full	1	1400784	28	13083	1275668	112005	119627	14	1074	18		1.0769	transcript	049d78d265ce
+2026-12-19T08:28Z	fy8-5	FY8	science-reviewer	review	claude-opus-5-5	medium	full	1	2269209	46	15654	2137474	116035	123452	23	1158	27		1.3209	transcript	0e311972b229
+2026-12-19T08:28Z	fy8-5	FY8	orchestrator	orchestrate	claude-fable-5-2		session	1	86129549	458	149324	85470500	509267	585859	214	14130	234		39.0237	transcript	a9f46471047c

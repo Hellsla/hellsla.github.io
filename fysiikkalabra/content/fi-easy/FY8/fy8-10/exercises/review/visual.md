@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: dacec6a883ef1816
-SCOPE: delta numbers,reflow,typography,wording from 68a4c8c1f1b78bb8 base 4b05399
+CONTENT-HASH: 29cdb0b8577df7b1
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Kaava rows: the block now stacks every step, incl. the repeated "E = hf, f = c/lambda" opener; acceptable, no change asked.
+(none)
 
 ## Checked
-- Delta (solutions.md, Kaava step re-set as aligned blocks). Source read; rendered the built fi-easy page at 390 px with every solution open and opened the three tallest Kaava blocks (own captures; the packet has no phone-width solution shots) plus lesson-level capture open-exercises-1280.
-- Result: one equation per row, equals signs aligned, fractions and subscripts legible, no clipping, scrollWidth 390, no KaTeX element beyond the viewport; the rest of the solution (Sijoitus, Vastaus, Järkevyys) unchanged.
-- Other captures not opened.
+- Delta, fy8-10-L2-10 Järkevyys ("pienen hiekanjyvän massa", $20\,\mu\text{g}$) in capture fy8-10-open-exercises-L2-1280-11: fluent, units inline LaTeX, block layout intact.
+- Changed feedback value $3{,}15\cdot10^{7}\,\text{s}$ in task 10-19 (choice $10^{-11}\,\text{kg}$): same formatting as its neighbouring feedbacks; the open card in capture fy8-10-open-exercises-L2-1280-10 shows the task layout survived (that choice's feedback itself not shown open there, number-only change).
+- Hash re-run at the end: unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -50,6 +50,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: miten narun kohta liikkuu?",
       "prompt": "Naruun on merkitty yksi kohta $P$ värikkäällä nauhalla. Narun päätä heilutetaan tasaisesti ylös ja alas, ja aalto etenee narussa vaakasuoraan kohti tolppaa. Miten kohta $P$ liikkuu, kun aalto on saavuttanut sen?",
       "justify": true,
@@ -60,19 +61,23 @@
       "choices": [
         {
           "text": "Se kulkee aallon mukana kohti tolppaa samalla nopeudella kuin aalto.",
+          "figure": "fy5-10/opt-along",
           "feedback": "Mallin arvot kumoavat tämän. Kun aalto on edennyt $3{,}0$ sekunnissa $6{,}0\\,\\text{m}$, kohdan $P$ suurin poikkeama on vain $5{,}0\\,\\text{cm}$ pystysuunnassa ja $0\\,\\text{cm}$ narun suunnassa. Aallon mukana etenee häiriö, ei narun aine."
         },
         {
           "text": "Se liikkuu ylös ja alas, mutta pysyy samalla kohdalla narun suunnassa.",
+          "figure": "fy5-10/opt-updown",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä: poikittaisessa aallossa kohdan $P$ suurin poikkeama on $5{,}0\\,\\text{cm}$ pystysuunnassa eli aallon amplitudi, ja narun suunnassa se ei siirry lainkaan, vaikka aalto etenee $2{,}0\\,\\text{m}$ joka sekunti."
         },
         {
           "text": "Se liikkuu ylös ja alas ja siirtyy samalla vähitellen kohti tolppaa.",
+          "figure": "fy5-10/opt-drift",
           "feedback": "Mallin arvot kumoavat tämän: kohdan $P$ suurin poikkeama narun suunnassa pysyy nollassa, vaikka koe kestäisi kauan. $P$ värähtelee tasapainoasemansa ympärillä, ja eteenpäin siirtyy vain värähtelyn vaihe ja energia."
         },
         {
           "text": "Se liikkuu edestakaisin narun suuntaisesti, koska aalto etenee narun suuntaisesti.",
+          "figure": "fy5-10/opt-back",
           "feedback": "Narussa näin ei käy: mallin mukaan $P$ liikkuu $5{,}0\\,\\text{cm}$ pystysuunnassa mutta ei lainkaan narun suunnassa. Kuvaamasi liike kuuluu pitkittäiseen aaltoon, jonka näit kokeessa jousessa: siellä $P$ liikkuu $5{,}0\\,\\text{cm}$ jousen suuntaisesti."
         }
       ]

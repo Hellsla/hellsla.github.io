@@ -1,0 +1,21 @@
+{
+  "id": "fy4-17",
+  "course": "FY4",
+  "title": "Noste",
+  "goals": [
+    "LOPS FY4: paino ja kitka",
+    "Täsmennys: muitakin voimia kuten noste voidaan käsitellä; noste (Arkhimedeen laki nesteessä ja ilmassa), kelluminen ja osittain upoksissa oleva kappale (opettaja 2026-12-08, B 321, yo-kokeen takia)",
+    "Voimakuvio: noste pystysuoraan ylös, paino alas; kelluvan kappaleen nosteen ja painon yhtäsuuruus; upoksissa oleva kappale."
+  ],
+  "prerequisites": [
+    "fy4-6"
+  ],
+  "glossary": [
+    "noste",
+    "Arkhimedeen laki",
+    "kelluminen"
+  ],
+  "sim": true,
+  "solutions": "all",
+  "image": false
+}

@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 28b76f1ed52644b6
+CONTENT-HASH: f0005311183d9597
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennuste 1, 1280 px: four figure options in a two-column grid; options 3 and 4 have unequal text heights so the figures start at different heights across the row (shared component).
-- [Minor] Option figures are 274 px wide at 390 px, so tick numbers are about 8-9 px; axes remain readable (carried).
+- [Minor] sim lead text (sim-390, sim-1280, lab-1280) — "Kärry ajaa suoralla radalla" but the sim now draws a toy car, and Ydinajatus figure 6 still draws a cart — write "Auto ajaa suoralla tiellä" (lang `sims.fy1-5`) or accept the mixed wording.
+- [Minor] sim-1280 at s0 = 0 — the car's rear (wind-up key) and left wheel stick out past the road's left end; harmless, but the key sits close to the flag's arrow.
+- [Minor] sim-390 — the marker posts, tick numbers and graph labels are small (about 8–9 px); readable, carried from before.
 
 ## Checked
-- Delta: the new option opt-curve and its place in Ennuste 1.
-- Opened fy1-5-stage-ennusta-390-1 and -2 (390 px): the new option's figure sits under its text inside the clickable row, nothing clipped, no horizontal overflow, Perustelu/Vastaa (Justification/Answer) intact, Ennuste 2 unchanged.
-- Opened fy1-5-open-ennusta-1280-1 (1280 px): the grid layout and surrounding page survived.
-- The figure drawing is teacher-approved and not judged; it matches its option text; axes carry quantity and unit, points distinct from the line/curve.
-- Option text and feedback: units and numbers in LaTeX, decimal comma/point right for the language.
+- Delta (sim.js drawing only): opened fy1-5-sim-390, fy1-5-sim-1280, fy1-5-lab-1280 (sim beside the experiments) and fy1-5-exp-koe-1-390-1.
+- New scenery (sky, hills, trees, posts), road, flag, car and the blue velocity arrow: the car and arrow are distinct from the background, the blue arrow keeps the velocity colour and the car the orange; nothing clipped, no overflow at 390 or 1280.
+- Graph card: axes, ticks, units (s (m), t (s)), origin ring and the s0 marker are legible; the card does not crowd the readout or controls; the controls and readout below are intact in LaTeX.
+- Not seen: the moving state (speed streaks, spreading ring), only judged from the code (drawn as decoration, not information).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

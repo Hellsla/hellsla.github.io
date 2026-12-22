@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a14dcf70d249d4ff
-Mode: delta
+CONTENT-HASH: 8b4adce2afe51ab5
+SCOPE: delta added-exercise from a14dcf70d249d4ff base 59cea5741c08
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] solutions.md fy3-15-L2-10 — P_o is shown once as a lone display line and again in the aligned block; keep one.
+- [Minor] solutions.md fy3-15-L2-10 — "Kerroin 1,7 on selvästi alle puolen välin" differs from the set's rule (factor over 3 rounds up); write "alle 3".
 
 ## Checked
-- Delta: L3-04 Annettu now reads "kaukolämpöteho $0{,}560\,P_{\text{o},\text{CHP}}$" (was $P_{\text{o},\text{B}}$).
-- Opened at 1280 px, solutions open: fy3-15-open-exercises-L3-1280-6 (Annettu, Kysytty, Kaava, Sijoitus).
-- Judged: the subscript CHP now matches the Kaava rows (P_o,CHP, P_k,CHP) and the Sijoitus; P_o,B stays the total, as in Kysytty. Notation consistent, formulas legible, rows aligned at "=", nothing clipped.
-- No 360/390 px open-solution captures exist for exercises.
+- Delta: fy3-15-L2-10 (open-exercises-L2-1280-11, -12): feedback, Annettu, two-step chain, Järkevyys. Nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

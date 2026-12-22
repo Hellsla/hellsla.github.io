@@ -85,18 +85,22 @@
       "choices": [
         {
           "text": "Yhä korkeampi mitä lähempänä auto on, koska matka kuulijaan lyhenee koko ajan.",
+          "figure": "fy5-14/pick-rise",
           "feedback": "Tämä on yleinen virhekäsitys. Kuultu taajuus riippuu auton nopeudesta, ei etäisyydestä. Kun nopeus on vakio, myös kuultu taajuus on vakio. Lähestyessä kasvaa äänen voimakkuus, ei korkeus."
         },
         {
           "text": "Täsmälleen sireenin oma taajuus, koska auton liike muuttaa vain äänen voimakkuutta.",
+          "figure": "fy5-14/pick-same",
           "feedback": "Sireeni värähtelee koko ajan taajuudella $f_0$, mutta kuulija havaitsee aaltorintamat tiheämmin, koska lähde liikkuu niiden perässä. Liike muuttaa siis myös kuultua taajuutta, ei vain voimakkuutta."
         },
         {
           "text": "Sireenin omaa matalampi, koska auton liike hidastaa äänen etenemistä ilmassa.",
+          "figure": "fy5-14/pick-lower",
           "feedback": "Äänen nopeus ilmassa ei riipu lähteen liikkeestä. Lähestyvän lähteen edessä aallonpituus lyhenee, joten kuultu taajuus on suurempi, ei pienempi."
         },
         {
           "text": "Vakio ja korkeampi kuin sireenin oma, koska aaltorintamat tihenevät edessä.",
+          "figure": "fy5-14/pick-higher",
           "feedback": "Oikein: lähde kulkee omien aaltorintamiensa perässä, joten rintamat ovat sen edessä tiheässä ja aallonpituus on lyhyempi. Kuultu taajuus $f = \\tfrac{v}{\\lambda}$ on siksi suurempi kuin $f_0$ ja pysyy samana, kunnes auto ohittaa kuulijan.",
           "correct": true
         }
@@ -156,6 +160,37 @@
       "answer": 1400,
       "unit": "Hz",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy5-14-L1-11",
+      "level": 1,
+      "text": "Pilli soi äänen, jonka taajuus on $2{,}0\\,\\text{kHz}$. Ääni etenee ilmassa nopeudella $343{,}4\\,\\text{m/s}$. Arvioi ensin päässä, minkä suuruusluokan aallonpituus äänellä on.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-1}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-3}\\,\\text{m}$",
+          "feedback": "Virhe: jaksonaika $T = 1/f = 5{,}0\\cdot10^{-4}\\,\\text{s}$ on otettu aallonpituudeksi. Jaksonaika on aikaa sekunteina eikä pituutta metreinä; aallonpituus on matka, jonka aalto etenee yhdessä jaksossa, $\\lambda = vT$."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "Virhe: etuliite kilo on tulkittu kymmenentuhatta kertaa, $2{,}0\\,\\text{kHz} = 2{,}0\\cdot10^{4}\\,\\text{Hz}$, jolloin $\\lambda \\approx 1{,}7\\cdot10^{-2}\\,\\text{m}$. Etuliite kilo tarkoittaa tuhatta: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "feedback": "Oikein: $\\lambda = v/f \\approx 0{,}17\\,\\text{m}$, eli kymmeniä senttimetrejä.",
+          "correct": true
+        },
+        {
+          "text": "$10^{2}\\,\\text{m}$",
+          "feedback": "Virhe: taajuudeksi on otettu $2{,}0\\,\\text{Hz}$ eli etuliite kilo on unohdettu, jolloin $\\lambda \\approx 1{,}7\\cdot10^{2}\\,\\text{m}$. Tuhat kertaa pidempi aalto kuin kysytty ei mahtuisi huoneeseen."
+        }
+      ]
     }
   ],
   "level2": [

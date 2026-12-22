@@ -323,3 +323,20 @@ A battery suits uses that need a lot of energy for a long time: a phone, an elec
 **Reasonableness:** The charge is $Q = CU = 1000 \cdot 10^{-6}\,\text{F} \cdot 12\,\text{V} = 0.012\,\text{C}$, and $\tfrac{1}{2} QU = \tfrac{1}{2} \cdot 0.012\,\text{C} \cdot 12\,\text{V} = 0.072\,\text{J}$, the same result.
 
 The unit is right: $1\,\text{F} \cdot 1\,\text{V}^2 = 1\,\tfrac{\text{C}}{\text{V}} \cdot 1\,\text{V}^2 = 1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$. The energy is small compared with the energy of a battery, as the comparison of part d) shows.
+
+## fy6-13-L1-11
+**Asked:** the order of magnitude of the energy $W$ stored in a flash capacitor.
+**Principle:** The energy of a charged capacitor is $W = \tfrac{1}{2} C U^2$. It depends on the square of the voltage, and an order-of-magnitude estimate needs only that the capacitance and the voltage are of the right power of ten.
+**Model answer:** The estimate is made first in the head and then checked with a closer calculation.
+
+**Assumptions.** Capacitance $C \approx 100\,\mu\text{F} = 10^{-4}\,\text{F}$ and voltage $U \approx 300\,\text{V}$ (given as "about"). A reasonable range is $C = 90\ldots110\,\mu\text{F}$ and $U = 270\ldots330\,\text{V}$.
+
+**Formula in symbols.** $W = \tfrac{1}{2} C U^2$.
+
+**Estimate in your head.** $U^2 \approx 9 \cdot 10^{4}\,\text{V}^2$ and $C = 10^{-4}\,\text{F}$ give $C U^2 \approx 9\,\text{J}$. Half of it is about $4.5\,\text{J}$, so about $10^{1}\,\text{J}$.
+
+**Closer calculation.** $W = \tfrac{1}{2} \cdot 10^{-4}\,\text{F} \cdot (300\,\text{V})^2$, so $W = 4.5\,\text{J}$. The factor $4.5$ is above $3$, so the order of magnitude is $10^{1}\,\text{J}$.
+
+**Answer:** $10^{1}\,\text{J}$.
+
+**Reasonableness:** With the extreme values $C = 90\ldots110\,\mu\text{F}$ and $U = 270\ldots330\,\text{V}$ the energy is $3.3\ldots6.0\,\text{J}$, always the same order of magnitude. The value is sensible: lifting an apple ($100\,\text{g}$) by one metre takes about $1\,\text{J}$, so a flash releases in an instant about the energy of lifting a few apples one metre.

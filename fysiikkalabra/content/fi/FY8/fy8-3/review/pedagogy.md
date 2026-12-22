@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 90489ec2f89b07cc
+CONTENT-HASH: 29c2687434d447ca
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json tarkistus-2 — the Laskutehtävä asks the transition 5 -> 3 with answer 1280 nm, identical to the Pysähdy in the Kaava section (answer shown in the theory just before), so the check tests recall, not the method — change the check to another transition, e.g. 6 -> 3 (about 1094 nm), and update answer, hints, mistakes, solution.
-- inquiry.json johtopaatos — the model answer uses data of the optional koe-2 (ultraviolet, below 122 nm) though the explain waits only for koe-1 and koe-3; a student who skipped koe-2 cannot meet criterion 1 from own data — either add koe-2 to `after` or phrase that sentence as "if you ran koe-2".
-- ennuste-3 prompt — it states 10,2 eV and 12,1 eV before the student predicts, so 11,0 eV between them nearly gives the answer away; consider giving only the ionisation energy and leaving the student to compute the first levels.
+- inquiry.json ennuste-3 prompt — the prompt hands over the thresholds 10,2 and 12,1 eV, so a careful reader sees that 11,0 eV lies between them and the prediction is nearly arithmetic. Leave the thresholds out, or ask the student to say why first, and let koe-3 find them. Optional.
+- inquiry.json johtopaatos criteria — the model answer cites koe-2 values, but koe-2 is optional. Say "jos teit kokeen 2" in the model answer, or move that sentence to a separate optional criterion.
+- lesson.md "Siirtymässä syntyy tai katoaa fotoni" — "Kaikki tasoparien väliset siirtymät eivät kuitenkaan ole yhtä todennäköisiä" arrives late in a dense paragraph. A short pointer from the Bohr limits (brightness) would tie the two together. Taste only.
+- lesson.md example "Sijoitus" — five-digit intermediate values (1,8889, 3,0260) sit beside the three-significant-figure result; the rounding rule is stated only in "Tulos". Add "välitulokset pyöristetään vasta lopuksi" in the substitution stage.
+- lesson.md "Kaava" — hc = 1240 eV nm is derived but the example and the check do not use it. Add one line to the example's "Järkevyys" stage using 1240/1,889 as a cross-check, or drop the derivation.
 
 ## Checked
-- Path: prerequisites (hf = hc/lambda, line spectrum) -> levels -> transition photon -> series/absorption -> Bohr as a historical step; the opening question (four lines, can they be computed) is answered by the formula and the Balmer series; matches the slot's goals only.
-- Predictions (1 core, ennuste-3 core) each have an experiment that can refute them (koe-1 values 656/486/434/410 nm; koe-3 energies 10,20/11,00/12,10/14,00 eV); each wrong option's feedback repairs its misconception.
-- Sim at 390 and 1280 px: Bohr picture, level diagram and spectrum strip with readout; controls understandable; text sits behind Käyttöohje, Mallin oletukset, Laskennan selitys; levels 1-2 gap marked as shortened.
-- Hc = 1240 eV nm: derived in the Kaava section before its first use (Pysähdy), by substitution with the stated 1 eV; the staged example still goes through joules, consistent.
-- Worked example: seven stages, one step each; solutions follow the 7-step form; transfer task (ionisation from n = 4) has three hints and two real mistake values.
-- Exit ticket tests the core idea (differences of levels, series regions); explain criteria are observable and match the questions.
-- Workload: 2 core predictions/experiments, the rest optional; one lesson.
-- Language:  terms from glossary, case after number+unit fine.
+- Learning path: the prerequisites (E = hc/λ, line spectra) are retrieved, then levels, transitions, series, absorption and Bohr. The four-line opening question is answered by the Balmer figure and the exit ticket. The slot's goals are met with no extra content.
+- Ennusta: three predictions with misconception-based distractors. The feedback names the model values and repairs each error, for example "fotoni vie tason energian".
+- The Ennuste 1 options are graphs of λ against n. Each graph is legible at 390 px, and the figure is needed to answer. Their descriptions do not give away which option is right.
+- Experiments: koe-1 and koe-3 lock mode and na and vary one quantity. Each can refute its prediction, because the table gives the numbers the options assert.
+- The sim (390 px capture) is readable: the Bohr picture, the to-scale level diagram, the three-part spectrum strip and the readout all fit. Its boxes (Käyttöohje, Mallin oletukset, Laskennan selitys) are named, and it states that the radii are schematic and the values are model values.
+- Worked example: eight stages, one step each, with the unit conversion shown and a sanity check. It does not repeat the siirto task (the siirto task is an ionisation from n = 4).
+- Tarkista: the concept check on the sign of the energy is good. The numeric check carries mistake feedback that names the error. The explain check has observable criteria.
+- Exit ticket: tests ΔE as the photon energy and why the visible lines end on n = 2.
+- Finnish: terms match the glossary, and number+unit forms are correct. The reading level suits a 17-year-old.
+- Workload fits about one lesson. Retrieval, ennuste-2, koe-2, reflect, the error-spotting item and explain 3 are optional.

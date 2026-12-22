@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b8b4d9fcc99f9088
+CONTENT-HASH: 86f7d1dbadcfe8ae
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- solutions.md fy2-5-L1-10 Järkevyys — "oppitunnin energiatikapuut" refers to a lesson figure the brief does not show, and "oppitunnin" is a wrong word for a student (use a chapter name); say instead "bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$ (luvun *Polttoaineet ja lämpöarvo* vertailu)" or drop the parenthesis.
+- exercises.json fy2-5-L1-10 — the feedback says "noin $1500\,\text{MJ}$", elsewhere $1600\,\text{MJ}$ (38 kg · 40 = 1520, rounds to 1500; the solution gives 1,6·10^3); harmless, but one value in both places would avoid confusion.
 
 ## Checked
-- Delta is one solution block of L3-04 d): the rounding Polish from round 1 is fixed.
-- m_p = 47 880 / (0,85 * 17) = 3313,5 kg and m_p' = 47 880 / (0,70 * 17) = 4023,5 kg; the difference 710,0 kg is about 710 kg, so a student who subtracts the shown values gets the stated result.
-- The final answer (3300 kg, 1300 kg, 710 kg, two significant figures) is unchanged and consistent with the data.
-- Each step stays symbolic first, then substituted with units.
-- Rest of the set as passed earlier; nothing else touched.
+- Previous Polish done: the Järkevyys line is added; it checks out: 50 l at 6 l/100 km gives about 830 km, so "noin 800 km" is fair.
+- Feedback fix: 500 l is 3,1 barrels of 159 l, so "yli kolmen öljytynnyrin verran" is right. The "megajoulejaa" slip is corrected to "megajoulea".
+- Solution "Tarkempi lasku" now says E ≈ 1,6·10^3 MJ instead of 1627,5: consistent with the rounding rule.
+- Level, context and task order unchanged. The hash is the same at start and end.

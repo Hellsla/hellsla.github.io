@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: e8c14b940702e360
+CONTENT-HASH: 32f0dc9713654471
 
 ## Blocking
 
 ## Polish
-- lesson.md:239 — the text now says that about $2\,\text{W}$ goes into the capacitor, so $6{,}75\,\text{J} : 2\,\text{W} = 3{,}375\,\text{s}$ is an estimate, not a lower bound. "Vähintään" was justified when the $2\,\text{W}$ came from the batteries, because some of that power is lost. It still does no harm: the reading is correct and the ratio to the flash is still over 3000. — Write "noin $3{,}4\,\text{s}$", or keep "vähintään" and add that the power is at most about $2\,\text{W}$.
+- lessons/FY6/fy6-13/lesson-answers.py:1031-1034 — the old retrieval numbers (`kertaus`, `kertaus-nomm`, `kertaus-mult`: 300 V over 2,0 mm) belong to no task now; the retrieval item asks about 4,0 kW for 1,0 ms (keys `kertaus-E…` at the end) — delete the stale keys.
+- inquiry.json ennuste-1, ennuste-2 feedback — the charge is given as "89 nC" there and as "88,5 nC" in the conclusion's model answer and the sim readout (both round 88,54 nC); use one.
 
 ## Checked
-- Delta only: the hash was e8c14b940702e360 (`--lang fi-easy`) at the start and at the end.
-- inquiry.json kertaus: all three feedbacks now use $W = Pt$, which matches the chapter's rule that $W$ is energy because $E$ is the field strength. This fixes my earlier Polish item. $4000\,\text{W} \cdot 0{,}0010\,\text{s} = 4{,}0\,\text{J}$ (recomputed). The diagnoses in the distractors' feedback (forgotten ms→s conversion, forgotten kW→W conversion) are unchanged and correct.
-- lesson.md:29 charging: "käytännössä valmis, kun … lähes yhtä suuri … virtaa ei enää juuri kulje" is physically correct. The approach to $U_0$ is asymptotic, so the new wording removes the overstatement that charging "ends". It stays qualitative, with no exponential, as the scope requires, and it agrees with the charging-curve figure. No other place in the lesson, inquiry or exit ticket says that charging ends.
-- lesson.md:239 numbers recomputed: $Q = 0{,}045\,\text{C}$; $\tfrac12 QU = 6{,}75\,\text{J}$; $6{,}75 : 2 = 3{,}375\,\text{s} \approx 3{,}4\,\text{s}$; $3{,}375\,\text{s} : 1{,}0\,\text{ms} \approx 3400 > 3000$. All are consistent.
-- "kondensaattoriin siirtyy noin $2\,\text{W}$" fits the lesson's half-energy remark at line 174. The power into the capacitor and the batteries' output are no longer mixed up.
-- Nothing else changed since the version I passed (23b2d28a5d34c32b). The figure note says only that the teacher approved the figures.
+- sim.js diff HEAD~1..HEAD: drawing only. `model()`, `cap()`, `MAT`, the sliders, `onSource`, the adapter, the readout strings and `window.simState` (A, d, U0, eriste, lahde, er, Emax, C, Q, U, E, W, lapilyonti, purkautui, labels) are byte-identical. Molecules' negative half faces the + plate; field lines + to −.
+- One script recomputed every number from the task data: C = 88,54 pF; koe-1 Q 44,3/88,5 nC and W 11,1/44,3 µJ (×4); koe-2 C halves when d doubles; koe-3 glass U = 0,179 kV and W = 7,91 µJ with Q fixed; koe-5 breakdown above 3,0 kV over 1,0 mm; paper 0,010 mm gives 160 V; example 6,75 J, 6,75 kW → 6,8 kW, Q = 0,045 C, 3,4 s; pysähdy 2,0 mJ; retrieval 4,0 J; Etsi virhe 0,034 J and all three distractor values; siirto 190,35 µJ (source 380,7 µJ, Q 42,3 µC); check 3 11,98 J; exit 1,2 mC. All agree with lesson-answers.py and the text.
+- Experiments: each one locks everything but its varied parameter. In koe-3, `lahde` comes last in `initial`, so the charge stored is the air value at 1,0 kV. No setup reaches breakdown except koe-5, where breakdown is meant.
+- Models and conditions: the plate formula comes with "small gap, no edge effects, dielectric fills the gap"; the half-energy loss is stated as a result of the constant-voltage-with-resistance model, not as a general law; charging and discharging are only qualitative (scope note respected); no capacitor connections.
+- Causality: polarisation weakens the field, so U falls at fixed Q; the connected/disconnected table and the field's work on the slab are right.
+- Predictions: exactly one correct option each; every distractor's feedback is right. tarkistus-1/2 are the same.
+- Figures: the charge and discharge curves are symmetric, with negative discharge current; the energy figure's triangle is ½QU.
+- Heat wording follows the guardrail; safety statements correct.

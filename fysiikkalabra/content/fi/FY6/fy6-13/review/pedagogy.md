@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8f1ae415e2c492ed
+CONTENT-HASH: 064757156ef45165
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none new; the Polish items of the earlier rounds stand as they were)
+- The graphics-only restyle keeps what the lesson depends on. I compared the before/after composite (docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-13-ennen-jalkeen.png) at 360, 390 and 1280 px for air, glass 4.0 mm / 400 cm² and the breakdown case (air 1.0 mm, 4.0 kV). In both versions the +Q/-Q charges, the green field arrows, the E, d and U0 labels, the Q-U line with the orange area W, and the red "läpilyönti" label with the spark are all there. The after version is slightly softer and lower in contrast, and the plot has a faint shadow. Nothing a student needs was lost. This is a check of the restyle only: I compared the images and did not run the simulation, which this round's brief does not ask for.
+- The polarised dielectric molecules and the blue-tinted dielectric are visible in the glass case, so the lesson's "eriste polarisoituu" text still has its picture. In the breakdown case the spark is a bit paler than before but still unmistakable, and the text label backs it up, so colour is not the only cue.
+- Optional: the faint line-and-shadow edge at the top right of the 1280 px captures looks like a rendering seam. It is cosmetic only.
 
 ## Checked
-- Diff is three parts: energy symbol E to W in the opening retrieval item's feedback, the charging paragraph, and the "Järkevyys" sentence of the example.
-- E to W: matches the glossary (kondensaattorin energia W) and keeps the lesson's own symbol consistent. The arithmetic (4000 W · 0,0010 s = 4,0 J) is unchanged and correct. The earlier lesson chapter may still use E = Pt; the parenthetical reference is only to the chapter name, so this is harmless.
-- Charging paragraph: "käytännössä valmis ... lähes yhtä suuri ... ei enää juuri kulje" fits the qualitative-only täsmennys and avoids implying that charging ends at a finite instant. This is better pedagogy than the earlier absolute wording. Finnish is correct.
-- Järkevyys: "kondensaattoriin siirtyy noin 2 W" is clearer than "paristot antavat" and does not mislead about the source. 6,75 J : 2 W = 3,4 s, about 3400 times 1 ms, so "yli kolmetuhatta kertaa" holds.
-- No figure, exercise, prediction or experiment is touched. The inquiry gating and the answers are unaffected.
-- Hash at start and end: 8f1ae415e2c492ed.
+- Learning path against the slot's goals: the capacitor, dielectric effects (U, Q, W), the qualitative charge/discharge curves and breakdown strength are all covered. Capacitor connections are not taught, as required.
+- Predictions 1 and 2 can be refuted by experiments 1 and 3. Variables are locked, the minimum number of records is set before the reveal, and each option's feedback repairs its own misconception.
+- The simulation's text sits behind its named boxes (howto, model, calc). Its simplifications are stated: the model charges instantly, ignores edge effects, and the numbers are model values.
+- The worked example is staged and ends with a sanity check that answers the opening question.
+- The deterministic checks (layout at 360, 390, 768 and 1280 px, inquiry 195/0) passed before this review.
+- The exercises were reviewed earlier (PASS) and are not part of this round.
+- I read the packet through experiment 5. I did not read the rest of the inquiry, since this round changes only the simulation's drawing code.

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5c47178de9581cdf
-SCOPE: delta numbers from 005ee7bc5d2c433f base 3076572
+CONTENT-HASH: 25e7e92517ba8876
+SCOPE: delta added-exercise from 5c47178de9581cdf base 59cea5741c08
 
 ## Blocking
-(none)
+None. The previous blocker is fixed: gravity is only called negligible, no numbers from L3-02.
 
 ## Polish
-(none)
+- Reason 1 feedback still ends "eikä se vastaa mitään vaihtoehtoa": drop it.
 
 ## Checked
-- The Kaava/Formula step of the model solutions now starts from the basic principle equation (F = qE, W = qU, energy conservation, Newton's laws, Coulomb) and derives the result row by row; each row follows from the previous one.
-- The derivations match the Principle step above them; no step is skipped and no new symbol appears without explanation.
-- Re-broken aligned rows keep numbers, signs and units unchanged; no task, data, level or answer changed.
-- Split solution and model-answer paragraphs read more easily, text unchanged in substance.
-- Rows are short, so they stay readable at 360 px.
+- Same numbers as fi; F = 8,2e-8 N, wrong choices and reasons recomputed correctly, each names a real error with its consequence.
+- Question split into two short sentences, question last; clearer than fi.
+- Solution Periaate and Järkevyys have shorter sentences; steps complete.

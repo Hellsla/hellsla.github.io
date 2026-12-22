@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f17161a47b47ea91
-
+CONTENT-HASH: 4c585b219f97b49c
+SCOPE: delta added-exercise from 4b9d8430be739b28 base 59cea5741c08
 ## Blocking
-None.
-
 ## Polish
-None.
-
+- exercises.json fy4-2-L1-10, choice 10^0 feedback — "Matkalla 10 m" is not the decade the choice names (10^0 m = 1 m); say "Jo matkalla 10 m kone saavuttaisi vain 7,5 m/s, joten 1 m on vielä vähemmän."
 ## Checked
-- L1-08 (error-spotting): the student's solution is now split so the depth calculation is its own paragraph and the question stays last as its own sentence; wording and numbers unchanged (v = 19,6 m/s, s = 39 m, wrong because s = vt ignores that the speed grows).
-- L3-03: the polynomial ends its own paragraph, the sign convention "Suunta ylöspäin on positiivinen." is a separate short sentence, then the question; v = -9,72*0,5 + 3,10 = -1,76 m/s still correct.
-- No answer, unit, tolerance, id or solution changed; one idea per paragraph as the house rules ask.
-- Finnish of the changed text is correct.
-- Captures not opened (text-only delta). Hash same at start and end.
+- Earlier blocking (false "10 s, 350 m" claim) fixed: 10^2 feedback now says 35 m/s over 25 s gives 875 m.
+- s = ½·70·25 = 875 m -> 10^3 (8,8 > 3); other distractors (2,8 m/s², 7,5 m/s, 2,2·10^4 m) verified.
+- Level 1 fits; staged solution (assumptions, symbols, mental estimate, exact check, sanity); not a repeat of L1-05 in kind.
+- Finnish and case after units fine.

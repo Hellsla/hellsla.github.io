@@ -313,21 +313,30 @@
       "id": "check-c2",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "2. How the heat is transferred",
       "prompt": "The air in the room is cool, but the face of a person sitting in front of a fireplace feels warm at once. How does heat transfer from the fire to the face?",
       "choices": [
         {
           "text": "By conduction through the air, because the heat passes from the fire to the face in collisions between air particles.",
+          "figure": "fy3-12/opt-cond",
           "feedback": "Air conducts heat very poorly, which is why it is used as insulation, for example between window panes and in the fibres of a woollen jumper. The heat of the fire does not reach the face in collisions between air particles but as thermal radiation."
         },
         {
           "text": "By convection, because the air warmed by the fire flows to the face.",
+          "figure": "fy3-12/opt-conv",
           "feedback": "The air warmed by the fire rises up the chimney and does not flow sideways to the face. Convection would warm the air of the room slowly, but the face warms at once, and if it is shielded with a board, the feeling of warmth stops at once. Then the transfer is thermal radiation."
         },
         {
           "text": "By thermal radiation, because the fire emits radiation that the skin of the face absorbs and that warms the skin directly.",
+          "figure": "fy3-12/opt-rad",
           "correct": true,
           "feedback": "Correct. Thermal radiation travels through air at the speed of light and needs no medium, and it hardly warms the air at all. The face warms when it absorbs the radiation, like the ground absorbing the radiation of the Sun. A board between the fire and the face would stop the radiation at once."
+        },
+        {
+          "text": "By thermal radiation, because the fire emits radiation that first warms the air of the room, and the air then warms the face.",
+          "figure": "fy3-12/opt-radair",
+          "feedback": "Thermal radiation passes through air almost without being absorbed, so it hardly warms the air at all. The face warms when it absorbs the radiation itself. That is why a board between the fire and the face stops the feeling of warmth at once."
         }
       ]
     },

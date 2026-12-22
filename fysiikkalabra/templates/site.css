@@ -466,6 +466,9 @@ ul.local-prepare a:hover{text-decoration:underline}
 @media (min-width:48rem){.bank-filter .bank-reset{grid-column:1}.bank-filter .bank-count{grid-column:2 / -1;align-self:center}}
 .bank-random{white-space:nowrap}
 @media (min-width:48rem){.bank-filter .bank-random{grid-column:1 / -1}}
+.bank-prompt{margin:.6rem 0;padding:.7rem 1rem;border-left:4px solid var(--accent);background:var(--surface);border-radius:0 10px 10px 0}
+.bank-prompt[hidden],.bank-more[hidden]{display:none}
+.bank-more-row{margin:.8rem 0}
 .bank-none{margin:.6rem 0;padding:.7rem 1rem;border-left:4px solid var(--copper);background:var(--surface);border-radius:0 10px 10px 0}
 ol.bank-list li.bank-item[hidden]{display:none}
 .bank-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .7rem;flex-basis:100%;margin:.2rem 0 .45rem;font-size:var(--fs-small);line-height:1.45;color:var(--ink-2)}
@@ -518,6 +521,12 @@ p.sol-answer{display:inline-block;margin:.1rem 0 .5rem;padding:.35rem .9rem;back
 .sol-step[data-step=järkevyys]{margin-top:.4rem;padding:.7rem .9rem;border:0;border-left:3px solid var(--fig-sand);background:color-mix(in srgb,var(--fig-sand-light) 35%,var(--surface));border-radius:0 var(--inner-radius) var(--inner-radius) 0}
 @media (max-width:600px){details.solution .steps{padding:.7rem .75rem}details.solution .steps .katex-display{padding:.6rem .5rem}details.opt{padding:0 .8rem}details.opt>.activity{margin:.8rem 0 1rem}}
 @media (max-width:600px){.sol-step .eq-chain{margin-inline:-.45rem;max-width:calc(100% + .9rem);padding-inline:.35rem}}   /* a phone: a calculation in rows may use the padding of the box around the solution, so a fraction row (fy9-moderni, the minikoe pages: Sijoitus in rontgen) is not clipped 19 px short (2026-11-28) */
+@media (max-width:389px){.eq-chain .katex,.katex.kx-wide{font-size:.95em}}   /* the narrowest phones: a calculation row or a wide inline formula in a solution, hint or feedback 16 px like the display formulas around it (above), so a row 4-9 px too long fits (fy9 pankki pages, fy1-rutiinit en, main run 49205202980) */
+.rutiini-kortti .steps .eq-chain .katex{white-space:normal}   /* a long row of a routine's model solution may break after an operator (46.9: FY9's products with units at 360 px; the global .katex nowrap held it on one line) */
+@media (max-width:389px){.rutiini-kortti .steps .katex{font-size:1.1em}}   /* a routine's model solution on the narrowest phone: KaTeX's 1.21em is 1.1em (18.7 px, over the 17 px text) because this page has no lesson.js to give a too-wide inline formula its own scrolling line; the cm²→m² chain was 14 px too wide (fy1-rutiinit, main run 49294380967; the page draws its tasks at random, so only some runs met it) */
+@media (max-width:30rem){.kr-open>.kr-open-body{padding-left:.5rem}.kr-open-body .katex-display>.katex{font-size:.95em}}   /* a phone: an opened solution's text and display formulas use the width the indent took (transatlantic-lesson-8/9, 390 px) */
+p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is a line of text, not wider than a reading column (1024-1920 px) */
+.ml-entry{max-width:44rem}
 
 /* simulation card */
 #sim{font-size:var(--sim-fs);line-height:var(--sim-lh);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius);padding:.2rem 1rem 1rem;margin:2.4rem 0}
@@ -1169,6 +1178,8 @@ label.crit-rasti .pts{white-space:nowrap}
 @media print{.crit-points,.rubric-total,.rubric-more{display:none!important}}
 /* Edellinen luku / Seuraava luku (teacher 2026-10-29, build.py chapter_nav): two large targets at the end of a
    lesson, side by side when there is room, stacked on a phone; the chapter's name says where a link goes. */
+p.rutiini-linkki{max-width:calc(var(--measure) + 3rem);margin:2rem 0 0;font-size:var(--fs-small)}
+p.rutiini-linkki a{display:inline-block;min-height:44px;line-height:44px;font-weight:700;color:var(--accent-deep)}
 nav.chapter-nav{max-width:calc(var(--measure) + 3rem);display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:3rem 0 1rem;padding-top:1.5rem;border-top:1px solid var(--line)}
 nav.chapter-nav a{display:flex;flex-direction:column;gap:.2rem;min-height:44px;padding:.75rem 1rem;border:1px solid var(--line);border-radius:var(--card-radius);background:var(--surface);color:var(--ink);text-decoration:none;font-size:var(--fs-small);line-height:1.35;overflow-wrap:anywhere}
 nav.chapter-nav a.next{text-align:right;grid-column:2}
@@ -1221,6 +1232,12 @@ li.is-done .ex-done{color:var(--accent-deep)}
 .my-wrap{margin:0 0 1rem}.my-wrap>summary{display:none}.my-toggle{background:none;display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:.45rem 1.1rem;border:1.5px solid var(--accent-deep);border-radius:999px;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep);cursor:pointer;list-style:none}
 .my-toggle[hidden]{display:none}.my-toggle::before{content:"▸";display:inline-block;width:1.2em;flex:none}.my-toggle[aria-expanded="true"]::before{content:"▾"}
 .my-row{display:grid;gap:1rem;margin:0 0 1.8rem;align-items:start}.my-row>.my-progress{margin:0}
+/* Siirrä edistyminen (work queue 80.1; templates/edistyminen.js): one closed panel under Oma eteneminen and on Tietosuoja */
+.siirto{max-width:var(--measure);margin:0 0 1.8rem;padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}.siirto>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:700 1.25rem var(--sans)}
+.siirto-body>*{margin:.7rem 0 0}.siirto-lead{margin-top:.3rem}.siirto-scope{border:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}.siirto-scope label,.siirto-conflicts label,.siirto-replace label{display:inline-flex;align-items:center;gap:.4rem;min-height:44px}.siirto-note{font-size:var(--fs-small);color:var(--text-muted)}
+.siirto-preview{padding-top:.8rem;border-top:1px solid var(--line)}.siirto-preview h3{margin:0 0 .4rem;font-size:1.1rem;overflow-wrap:anywhere}.siirto-preview ul{margin:0 0 .7rem;padding-left:1.2rem}.siirto-conflicts{border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem}.siirto-conflicts p{margin:.4rem 0}.siirto-replace{margin-top:.9rem}.siirto-replace>summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+@media print{.siirto{display:none!important}}
+
 @media (min-width:60rem){.my-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .my-selfmap{padding:var(--card-pad);background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius)}
 .my-selfmap>h2{margin:0 0 .35rem}.sm-count{margin:0 0 .7rem;font:700 var(--fs-body) var(--sans);font-variant-numeric:tabular-nums}
@@ -1726,7 +1743,7 @@ main.ahjo-page{max-width:68rem;font-family:var(--ahjo-text)}
 .ahjo-nav ul{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1.75rem;padding:0;list-style:none}
 .ahjo-nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 .95rem;border:1.5px solid var(--kr-navy);border-radius:999px;font:700 var(--fs-ui) var(--ahjo-head);text-decoration:none;color:var(--kr-navy)}
 .ahjo-nav a:hover{background:var(--kr-pink-soft)}
-.ahjo-nav a[aria-current="page"]{background:var(--kr-navy);color:#fff}
+.ahjo-nav a[aria-current="page"],.ahjo-nav a[aria-current="true"]{background:var(--kr-navy);color:#fff}
 .ahjo-page a:focus-visible{outline:3px solid var(--kr-navy);outline-offset:2px}
 .ahjo-sec{margin:0 0 2.5rem}
 .ahjo-sec>h2,.ahjo-shared-head h2{display:flex;align-items:center;gap:.6rem;margin:0 0 .35rem;font-size:1.5rem;font-weight:900;line-height:1.2}
@@ -1954,6 +1971,8 @@ main.kr-team{max-width:68rem}
 .kr-team :is(p,ul,ol){max-width:44rem}
 .kr-team .kr-stage-index,.kr-team .kr-cards,.kr-team .kr-ahjo,.kr-team .kr-roles,.kr-team .kr-stage-grid,.kr-team .kr-two,.kr-team .kr-quick ol,.kr-team .kr-phases{max-width:none}
 .kr-nav{margin-top:1rem}
+/* 75.C5a: a link on its own line in a list (related pages, sources) is a target of at least 24 px (WCAG 2.2 SC 2.5.8); only the English unit pages (TSC) carry .kr-en */
+.kr-en .kr-sec ul:not([class])>li>a:not([class]){display:inline-block;min-height:24px;padding-block:2px;box-sizing:border-box}
 .kr-head{padding-bottom:.75rem;border-bottom:4px solid var(--kr-pink)}
 .kr-head h1{margin:.1rem 0 .4rem;font-size:clamp(1.6rem,1.25rem + 1.4vw,2.35rem);line-height:1.15}
 .kr-head .lead{margin:0}
@@ -2028,6 +2047,24 @@ main.kr-team{max-width:68rem}
 .kr-btn:hover{background:var(--kr-pink-soft)}
 .kr-btn[hidden]{display:none}
 .kr-copied{font-size:var(--fs-small);color:var(--ink-2)}
+/* 75.C1 TSC Mission Control: the hero (scripts/jaksot.py "hero"): navy, the course's sentence, three counted figures and the first photo, which loads at once. Stacked on a phone, two columns from 56 rem. */
+.kr-hero{display:grid;gap:1.25rem;margin:1.5rem 0 2rem;padding:1.25rem;border-radius:16px;background:var(--kr-navy,#012169);color:#fff}
+.kr-hero-text{display:flex;flex-direction:column;gap:1.1rem;justify-content:center;min-width:0}
+.kr-hero .kr-hero-lead{margin:0;hyphens:manual;max-width:34rem;font:900 clamp(1.25rem,1.05rem + .9vw,1.75rem)/1.35 var(--ahjo-head,var(--sans));color:#fff}
+.kr-hero .kr-hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:0;padding:0;list-style:none;max-width:none}
+.kr-hero-stats li{display:flex;flex-direction:column;gap:.2rem;padding:.6rem 0 0;border-top:3px solid var(--kr-pink,#fca5c7);font:700 var(--fs-ui) var(--sans);line-height:1.25;color:#fff}
+.kr-hero-stats strong{font:900 clamp(1.9rem,1.5rem + 1.6vw,2.6rem)/1 var(--ahjo-head,var(--sans));color:var(--kr-pink,#fca5c7)}
+.kr-hero-fig{margin:0;min-width:0}
+.kr-hero-fig .kr-fig-pic img{border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+.kr-hero-fig figcaption,.kr-hero-fig .kr-credit,.kr-hero-fig .kr-credit-more,.kr-hero-fig .kr-credit-more summary{font:var(--fs-small) var(--sans);color:#e3e9fb}
+.kr-hero-fig figcaption{margin-top:.5rem}
+.kr-hero-fig .kr-credit{margin:.25rem 0 0}
+.kr-hero-fig .kr-credit-more{margin:.1rem 0 0}.kr-hero-fig .kr-credit-more summary{padding-left:0}
+.kr-hero+.notice{margin-top:1.25rem}
+.kr-hero-fig .kr-credit-more a{color:#fff}
+.kr-hero-fig :focus-visible,.kr-hero a:focus-visible{outline:3px solid var(--kr-pink,#fca5c7);outline-offset:2px}
+@media (min-width:56rem){.kr-hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:2rem;padding:1.75rem}}
+@media print{.kr-hero{background:none;color:#000;border:1px solid #000}.kr-hero *{color:#000!important}}
 .kr-principle{margin:1.5rem 0 2rem}
 .kr-principle blockquote{margin:0;padding:1rem 1.25rem;border-left:5px solid var(--kr-pink);border-radius:0 14px 14px 0;background:var(--kr-pink-soft);font:900 clamp(1.125rem,1rem + .5vw,1.375rem)/1.4 var(--ahjo-head);color:var(--kr-navy)}
 .kr-principle blockquote p{margin:0}
@@ -2036,6 +2073,27 @@ main.kr-team{max-width:68rem}
 .kr-fig-pic svg{display:block;width:100%;height:auto}
 .kr-fig-pic img{display:block;width:100%;height:auto;border-radius:6px}
 .kr-fig-wide{max-width:none}
+/* 92.1: a picture pair (jaksot.py "kuvapari"): two pictures of one idea, the same height in their own proportions side by side on a wide screen, one under the other on a phone */
+.kr-pair .kr-pair-grid{display:grid;gap:1.5rem 1.25rem;margin-top:.75rem}
+.kr-pair .kr-pair-fig{margin:0;max-width:none;min-width:0}
+.kr-pair .kr-pair-label{margin:0 0 .4rem;font:700 var(--fs-ui) var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
+.kr-pair .kr-pair-note{margin:.9rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
+.kr-pair .kr-pair-q,.kr-dot .kr-pair-q{margin:1rem 0 0;padding:.75rem 1rem;border-left:5px solid var(--kr-pink,#fca5c7);border-radius:0 12px 12px 0;background:var(--kr-pink-soft,#fff0f6);font:700 1.125rem/1.45 var(--ahjo-head,var(--sans));max-width:44rem}
+@media (min-width:44rem){.kr-pair .kr-pair-grid{grid-template-columns:var(--cols)}}
+@media print{.kr-pair .kr-pair-grid{grid-template-columns:var(--cols)}.kr-pair .kr-pair-fig{break-inside:avoid}}
+.kr-dot{padding-block:2.5rem}
+.kr-dot .kr-dot-fig{max-width:40rem;margin:1.5rem auto}
+.kr-dot-frame{position:relative}
+.kr-dot-mark{position:absolute;left:var(--x);top:var(--y);width:0;height:0;pointer-events:none}
+.kr-dot-ring{position:absolute;left:-1.1rem;top:-1.1rem;width:2.2rem;height:2.2rem;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.6)}
+.kr-dot-label{position:absolute;left:1.4rem;top:-.8rem;padding:.1rem .5rem;border-radius:4px;background:rgba(0,0,0,.6);color:#fff;font:700 var(--fs-ui) var(--sans);white-space:nowrap}
+.kr-dot-zoom{position:absolute;left:.75rem;top:.75rem;width:clamp(5.5rem,24%,9rem);border:1px solid rgba(255,255,255,.7);border-radius:4px;overflow:hidden;background:#000}
+.kr-dot-zoom img{display:block;width:100%;height:auto}
+.kr-dot-zoom span{position:absolute;left:0;bottom:0;padding:.05rem .4rem;background:rgba(0,0,0,.65);color:#fff;font:700 var(--fs-small) var(--sans)}
+.kr-dot .kr-dot-text{max-width:40rem;margin:.9rem auto 0;font-size:1.125rem;line-height:1.6}
+.kr-dot .kr-pair-q{margin-inline:auto;max-width:40rem}
+.kr-fig-small{max-width:22.5rem}
+.kr-fig-medium{max-width:32rem}
 .kr-fig .kr-credit{margin:.2rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
 .kr-fig figcaption{margin-top:.5rem;font:var(--fs-small) var(--sans);color:var(--ink-2)}
 .kr-cmp td,.kr-cmp th{vertical-align:top}
@@ -2466,16 +2524,11 @@ main.home>.resume{margin:0 0 1rem}
    the yo exam's ring and the seven topics as tiles of different sizes with no gaps (four columns from 70rem, two from 44rem, one on a phone where all
    but the first are closed: templates/invfilter.js), and one closed box at the end. */
 .fy9-start{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem;margin:1.1rem 0 1.6rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent-deep);border-radius:12px}
-.fy9-buttons{display:flex;flex-wrap:wrap;gap:.6rem}
-.fy9-routes{display:contents}
-.fy9-main,.fy9-routes a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1.1rem;border:1.5px solid var(--accent-deep);border-radius:999px;color:var(--accent-deep);font:600 1rem/1.2 var(--sans);text-decoration:none;background:var(--surface)}
-.fy9-main{min-height:48px;padding:0 1.3rem;background:var(--accent-deep);color:#fff;font-weight:700}
+.fy9-main{display:inline-flex;align-items:center;gap:.5rem;min-height:48px;padding:0 1.3rem;border-radius:999px;background:var(--accent-deep);color:#fff;font:700 1rem/1.2 var(--sans);text-decoration:none}
 .fy9-main:hover{background:var(--accent)}
-.fy9-routes a:hover{background:var(--accent-soft)}
 .fy9-ico{flex:none}
 .fy9-links{margin:0;display:flex;flex-wrap:wrap;gap:.2rem 1.4rem}
 .fy9-links a{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;font:600 1rem/1.2 var(--sans);color:var(--accent-deep);text-decoration:underline;text-underline-offset:.2em}
-@media (min-width:56rem){.fy9-buttons{display:grid;grid-template-columns:repeat(3,max-content)}}
 .fy9-topics{display:grid;grid-template-columns:1fr;gap:.75rem;margin:.6rem 0 1.4rem}
 .fy9-donut,.fy9-topic{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;min-width:0}
 .fy9-donut h3{margin:0 0 .5rem;font:700 1.0625rem/1.3 var(--sans);color:var(--ink)}
@@ -2510,16 +2563,12 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .fy9-about ul.local-prepare{max-width:none;display:flex;flex-wrap:wrap;gap:.5rem;border-top:0;margin:.3rem 0 1rem}
 .fy9-about ul.local-prepare li{border:1px solid var(--line);border-radius:999px;padding:0 .9rem}
 @media print{.fy9-start{display:none}}
-.coach-recs{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.7rem}
-.coach-rec{display:grid;grid-template-columns:1fr auto;gap:.15rem .8rem;padding:.8rem 1rem;background:var(--surface);border:1px solid var(--line);border-radius:12px}
 .coach-task{grid-column:1;display:flex;align-items:center;min-height:44px;font:700 var(--fs-body)/1.35 var(--sans);color:var(--accent-deep);overflow-wrap:anywhere}
 .coach-min{grid-column:2;grid-row:1;align-self:start;color:var(--ink-2);font-size:var(--fs-ui);white-space:nowrap}
 .coach-where,.coach-why{grid-column:1/-1;color:var(--ink-2);font-size:var(--fs-ui);line-height:1.4}
 .coach-why{color:var(--ink)}
 .coach-go{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border-radius:999px;background:var(--accent-deep);color:#fff;font:700 var(--fs-ui) var(--sans);text-decoration:none}
 .coach-go:hover{background:var(--accent)}
-.coach-free{margin:.8rem 0 0;font-size:var(--fs-ui)}
-.coach-free a{display:inline-flex;align-items:center;min-height:44px}
 .coach-areas{margin:1.4rem 0 0}
 .coach-areas[hidden]{display:none}
 .coach-areas>summary{font:700 var(--fs-h3) var(--sans);cursor:pointer;min-height:44px;display:flex;align-items:center}
@@ -2562,6 +2611,71 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .coach-clear{min-height:44px;padding:0 1rem;border:1px solid var(--ink-2);border-radius:999px;background:transparent;color:var(--ink-2);font:600 var(--fs-ui) var(--sans);cursor:pointer}
 .coach-clear:hover,.coach-pathdel:hover{color:var(--ink)}
 .coach-pathdel{min-height:44px;padding:0 1rem;border:1px solid var(--ink-2);border-radius:999px;background:transparent;color:var(--ink-2);font:600 var(--fs-ui) var(--sans);cursor:pointer}
+/* the heat map of the coach page (work queue 69.2, mockup lampokartta-*.html): a mark and a word say the state, the colour only repeats it; cells 44 px high, on a phone the column and row names are short */
+.coach-heat{margin:1.6rem 0 0}
+.coach-heat[hidden]{display:none}
+.coach-heat-scroll{margin:.6rem 0 0}
+.coach-heat-table{display:table!important;overflow:visible!important;width:100%;table-layout:fixed;border-collapse:separate;border-spacing:3px;margin:0}
+.coach-heat-table th,.coach-heat-table td{padding:0;border:0;background:none;vertical-align:middle;font-weight:600;font-size:var(--fs-small);line-height:1.2}
+.coach-heat-table thead th{text-align:center;font-weight:600;font-size:.7rem;overflow-wrap:normal;hyphens:none;word-break:normal}
+.coach-heat-table tbody th{text-align:left;width:26%;padding-right:.4rem;overflow-wrap:break-word;hyphens:auto}   /* work queue 69.8: a wider name column and a break inside a word only when a word is wider than the column ('vastaustekniikk|a' at 1280 px) */
+.coach-heat-table thead td{width:26%}
+.hm-short{display:none}
+.hm{display:flex;align-items:center;justify-content:center;gap:.3rem;width:100%;min-height:44px;padding:0;border:1px solid var(--line);border-radius:8px;font:700 var(--fs-ui) var(--sans);color:var(--ink);cursor:pointer}
+.hm:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hm[aria-pressed="true"]{outline:3px solid var(--accent-deep);outline-offset:1px}
+.hm-n{font-weight:600;color:var(--ink-2)}
+.hm-empty{display:flex;align-items:center;justify-content:center;min-height:44px;color:var(--ink-2)}
+.s-none{background:#f3efe4}.s-few{background:#f6e3c8}.s-practise{background:#fff1c4}.s-growing{background:#cfe6c9}.s-strong,.s-strongdue{background:#8fc79a}
+.coach-heat-legend{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem .9rem;margin:.7rem 0 0;padding:0;font-size:var(--fs-small)}
+.coach-heat-legend li{display:inline-flex;align-items:center;gap:.35rem}
+.hm-sw{display:inline-block;width:18px;height:18px;border:1px solid var(--line);border-radius:5px}
+.coach-pack[hidden]{display:none}
+.coach-packbox{margin:1rem 0 0;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.coach-packbox h3{margin:0;font:700 var(--fs-h3) var(--sans)}
+.coach-packbox h4{margin:0;font:700 var(--fs-ui) var(--sans)}
+.coach-pack-state{margin:.2rem 0 0;color:var(--ink-2);font-size:var(--fs-ui)}
+.coach-tier{margin:.9rem 0 0;padding-top:.5rem;border-top:1px solid var(--line-2)}
+.coach-tierlist{list-style:none;margin:.2rem 0 0;padding:0}
+.coach-tierlist li{display:flex;justify-content:space-between;align-items:center;gap:.8rem}
+.coach-tierlist .coach-task{grid-column:auto;font-size:var(--fs-ui);font-weight:600}
+.coach-tierlist .done .coach-task{color:var(--ink-2)}
+.coach-pack-go{margin:.8rem 0 0}
+.coach-pack-first{margin:.3rem 0 0;color:var(--ink-2);font-size:var(--fs-ui)}
+.coach-heat-cur{margin:.6rem 0 0;min-height:1.4em;font:600 var(--fs-ui) var(--sans)}
+.coach-done{color:var(--accent-deep);font-weight:700;font-size:var(--fs-ui);white-space:nowrap}
+.coach-tierlist li{justify-content:flex-start;align-items:center}.coach-tierlist .coach-min{margin-left:auto}
+@media (max-width:40rem){
+.coach-heat-table .hm-full{display:none}.coach-heat-table .hm-short{display:inline}
+.coach-heat-table tbody th{width:22%;overflow-wrap:anywhere}.coach-heat-table thead td{width:22%}
+.hm-n{display:none}
+.coach-heat-table{border-spacing:2px}
+}
+/* difficulty ladders and one task at a time on the coach page (work queue 69.3, mockups portaat-*.html and yksi-kerrallaan-*.html): nothing locks, every control 44 px */
+.coach-one{margin:1.6rem 0 0}
+.coach-one[hidden]{display:none}
+.coach-one-body{max-width:38rem}
+.coach-one-head{display:flex;justify-content:space-between;gap:.8rem;margin:.6rem 0 0;font-size:var(--fs-small);color:var(--ink-2)}
+.coach-one-card{padding:1rem 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.coach-one-label{margin:0;font:700 var(--fs-small) var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
+.coach-one-card h3{margin:.3rem 0 .5rem;font:600 1.15rem/1.35 var(--sans)}
+.coach-one-card .coach-why{margin:0;padding:.5rem .8rem;background:var(--accent-soft);border-radius:10px;font-size:var(--fs-ui)}
+.coach-one-acts{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1rem 0 0}
+.coach-skip{min-height:44px;padding:0 1.2rem;border:1px solid var(--ink-2);border-radius:999px;background:transparent;color:var(--ink);font:600 var(--fs-ui) var(--sans);cursor:pointer}
+.coach-skip:hover{border-color:var(--ink)}
+.coach-skip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.coach-ladder{margin:1.6rem 0 0}
+.coach-ladder-unit{width:100%;max-width:24rem;min-height:44px;padding:0 .8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:600 var(--fs-ui) var(--sans)}
+.coach-ladder-list{list-style:none;margin:.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.coach-rung{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.coach-rung.cur{border:2px solid var(--accent);background:var(--accent-soft)}
+.coach-rung h4{margin:0;font:700 var(--fs-h3) var(--sans)}
+.coach-dots{display:flex;gap:6px}
+.coach-dots b{width:18px;height:18px;border-radius:50%;border:2px solid var(--accent-deep);display:inline-block;box-sizing:border-box}
+.coach-dots b.f{background:var(--accent-deep)}
+.coach-rung-n,.coach-rung-t{font-size:var(--fs-ui);color:var(--ink-2)}
+.coach-rung .coach-go{margin-top:auto;align-self:stretch;justify-content:center}
+@media (max-width:40rem){.coach-ladder-list{grid-template-columns:minmax(0,1fr)}.coach-ladder-unit{max-width:none}}
 @media print{.coach-row,.coach-clear{display:none!important}}
 
 /* The theory's two heading levels apart, and one text face in the lesson (design audit 2026-11-10, problem 6;
@@ -2623,6 +2737,13 @@ ol.lessons li.ch-theme-row:first-child{margin-top:.2rem}
 ol.lessons li.ch-theme-row[hidden]{display:none}
 ol.lessons li.ch-theme-row>h3.ch-theme{margin:0;font:700 1.0625rem/1.3 var(--sans);letter-spacing:0;text-transform:none;color:var(--accent-deep)}
 ol.lessons li.ch-theme-row>.ch-range{font:500 var(--fs-small)/1.3 var(--sans);color:var(--ink-2)}
+ol.lessons li.ch-theme-row>.ch-intro{flex:0 0 100%;font-size:var(--fs-inner);margin-top:.35rem}
+.ch-intro>*{max-width:var(--measure)}
+.ch-intro .ch-q{margin:0 0 .4rem;font-weight:600}
+.ch-intro h4{margin:.4rem 0 .15rem;font-size:var(--fs-ui)}
+.ch-intro ul{margin:0;padding-left:1.1rem;list-style:disc}
+.ch-intro li{display:list-item;margin:0;padding:0;border:0}
+.ch-intro .ch-task{margin:.4rem 0 0}
 /* with theme rows a card has no label row of its own: a plain flex cell, its box as tall as the row's tallest (also
    FY9, FY14 and the FY10 bank, teacher 2026-11-10) */
 ol.lessons.ch-cards:has(>li.ch-theme-row)>li.ch-card{display:flex;align-items:stretch;grid-row:auto;grid-template-rows:none}
@@ -2821,3 +2942,235 @@ details.opt[open],details.theory-box[open],details.prior[open],details.level[ope
   .kr-open>.kr-open-body{display:block!important;content-visibility:visible}
   .kr-open::details-content{content-visibility:visible;display:block;height:auto}
 }
+.kr-fig .kr-credit-more{margin:.1rem 0 0;font:var(--fs-small) var(--sans);color:var(--ink-2)}
+.kr-fig .kr-credit-more>summary{cursor:pointer;display:inline-block;padding:.5rem 0;min-height:40px;color:var(--ink-2);text-decoration:underline}
+.kr-fig .kr-credit-more>p{margin:.2rem 0 .4rem}
+
+/* The lesson template of the local courses (71.8b, B 351–B 355; scripts/jaksot.py "stages", templates/jakso-vaiheet.js): a stage bar,
+   one section per stage, closed boxes for what is read on demand, cards for steps and exercises. One page, all stages, as an FY
+   lesson. The theme is these four values (Kiviruukki's from kr-theme; another course sets them in its own block). */
+main:has(.jk-stagebar){--jk-main:var(--kr-navy,var(--accent-deep));--jk-accent:var(--kr-pink,var(--accent));--jk-soft:var(--kr-pink-soft,var(--accent-soft));--jk-tint:var(--bg-tint)}
+.jk-stagebar{margin:.9rem 0 0;padding:.5rem 0;background:var(--bg,#fff);border-bottom:1px solid var(--line)}
+.jk-stagebar.jk-js{position:sticky;top:0;z-index:30}
+.jk-stagebar .jk-chips{list-style:none;margin:0;padding:0;max-width:none;display:flex;flex-wrap:wrap;gap:.4rem}
+.jk-chips a{display:inline-flex;align-items:center;gap:.45rem;min-height:40px;padding:0 .9rem 0 .35rem;border:1.5px solid var(--line);border-radius:999px;font:700 var(--fs-ui) var(--ahjo-head,var(--sans));color:var(--jk-main);text-decoration:none}
+.jk-chips a:hover{background:var(--jk-soft)}
+.jk-chips b,.jk-stage-n{display:inline-grid;place-items:center;flex:none;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--jk-tint);font:900 .9375rem var(--ahjo-head,var(--sans));color:var(--jk-main)}
+.jk-chips a[aria-current]{background:var(--jk-main);border-color:var(--jk-main);color:#fff}
+.jk-chips a[aria-current] b{background:var(--jk-accent);color:var(--jk-main)}
+.jk-phone{display:none;width:100%;min-height:44px;border:1.5px solid var(--jk-main);border-radius:999px;background:#fff;font:700 var(--fs-ui) var(--ahjo-head,var(--sans));color:var(--jk-main);cursor:pointer}
+@media (max-width:699.98px){
+  .jk-js .jk-chips{display:none}.jk-js.jk-open .jk-chips{display:flex;flex-direction:column;margin-top:.5rem}.jk-js .jk-phone{display:block}
+}
+.jk-stage{margin:0;scroll-margin-top:var(--sticky-top)}
+.jk-stage>h2{display:flex;align-items:center;gap:.6rem;margin:2.4rem 0 1rem;padding-top:.8rem;border-top:1px solid var(--line);font-size:1.5rem;scroll-margin-top:var(--sticky-top)}
+.jk-stage>h2::before{display:none}
+.jk-stage-n{background:var(--jk-accent)}
+.jk-stage .jk-blk{margin:0 0 1.5rem}
+.jk-stage .jk-blk>h3{margin:1.1rem 0 .4rem}
+.jk-stage .jk-blk[id],.jk-more[id],.jk-task{scroll-margin-top:var(--sticky-top)}
+.jk-why{max-width:44rem;padding:.9rem 1.1rem;border-left:5px solid var(--jk-accent);border-radius:0 14px 14px 0;background:var(--jk-soft)}
+.jk-why>h3{margin:0 0 .2rem;font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase}
+.jk-why>p{margin:0;font:700 1.1rem/1.45 var(--ahjo-head,var(--sans));color:var(--jk-main)}
+.jk-open{display:grid;gap:1rem;margin:1rem 0 1.5rem;align-items:start}
+.jk-open .kr-fig{margin:0;max-width:none}
+.jk-goals{border:1px solid var(--line);border-radius:14px;padding:.1rem 1.1rem 1rem;background:#fff}
+.jk-goals .jk-blk{margin:0}.jk-goals .jk-blk>h3{margin:.9rem 0 .2rem}
+.jk-pair{display:grid;gap:1rem;margin:0 0 1.5rem}
+.jk-pair>.jk-blk{margin:0;padding:.1rem 1rem 1rem;border:1px solid var(--line);border-radius:14px;background:#fff}
+.kr-team .kr-steps.jk-strip{list-style:none;padding:0;margin:.6rem 0 1.2rem;max-width:none;display:grid;gap:.6rem;counter-reset:jk}
+.jk-strip li{position:relative;margin:0;padding:.7rem .9rem .7rem 3.4rem;min-height:3.4rem;border:1.5px solid var(--jk-main);border-radius:14px;background:#fff;font-size:var(--fs-inner);line-height:1.45;counter-increment:jk}
+.jk-strip li+li{margin-top:0}
+.jk-strip li::before{content:counter(jk);position:absolute;left:.9rem;top:.7rem;display:inline-grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--jk-accent);color:var(--jk-main);font:900 1rem var(--ahjo-head,var(--sans))}
+.kr-team .jk-phases>p,.kr-team .jk-phases>.ahjo-sec-lead{max-width:44rem}
+.jk-more{max-width:44rem;margin:.8rem 0;border:1px solid var(--line);border-radius:14px;background:var(--jk-tint)}
+.jk-more>summary{gap:.6rem;min-height:46px;padding:.4rem 1rem;font:700 var(--fs-ui) var(--ahjo-head,var(--sans));color:var(--jk-main)}
+.jk-more-body{padding:0 1rem 1rem}.jk-more-body>:first-child{margin-top:0}.jk-more-body>:last-child{margin-bottom:0}
+.jk-cnt{display:inline-grid;place-items:center;flex:none;margin-left:auto;min-width:1.7rem;height:1.7rem;padding:0 .4rem;border-radius:999px;background:#fff;font:700 .875rem var(--ahjo-head,var(--sans))}
+.jk-task{max-width:44rem;margin:1rem 0;padding:.1rem 1.1rem 1rem;border:1px solid var(--line);border-radius:14px;background:#fff}
+.jk-task>.jk-blk{margin:0}.jk-task>.jk-blk>h3{margin:.9rem 0 .3rem}
+.jk-task .kr-open{margin:.8rem 0 0;border-bottom:0}
+@media (min-width:700px){.jk-phone{display:none!important}.jk-pair,.jk-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.jk-open{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.kr-team .kr-steps.jk-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media print{.jk-stagebar{display:none}.jk-more>.jk-more-body{display:block!important;content-visibility:visible}.jk-more::details-content{content-visibility:visible;display:block;height:auto}}
+@media (max-width:699.98px){.jk-task{padding:.1rem 0 1rem;border-left:0;border-right:0;border-radius:0}.jk-task .kr-open-body{padding-left:.2rem}}   /* a phone: the card has no side frame, so a long formula in a solution keeps the whole column */
+/* Rutiiniharjoitukset (work queue 46.2): one card per template, one task at a time; the check, the unit and the solution are the shared components above */
+.rutiini-kortti{margin:0 0 1.4rem;padding:1rem 1.1rem;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--inner-radius)}
+.rutiini-kortti h2{margin:0 0 .6rem;font-size:var(--fs-task,1.19rem)}
+.rutiini-teksti{outline:none}.rutiini-teksti p{margin:0 0 .5rem}.rutiini-kysymys{font-weight:600}
+.rutiini-uusi{font:600 var(--fs-ui) var(--sans);min-height:40px;padding:0 1rem;margin:.2rem 0;border:1px solid var(--accent-deep);border-radius:999px;background:var(--surface);color:var(--accent-deep);cursor:pointer}
+.rutiini-uusi:hover{background:var(--accent-soft)}
+.rutiini-kuva{display:block;max-width:100%;height:auto;margin:.2rem 0 .7rem;border-radius:var(--inner-radius)}
+.rutiini-vaihtoehdot{display:flex;flex-direction:column;gap:.5rem;margin:.2rem 0 .7rem}
+.rutiini-vaihtoehto{display:flex;gap:.7rem;align-items:flex-start;min-height:44px;padding:.55rem .8rem;border:1px solid var(--line);border-radius:var(--inner-radius);background:var(--surface);cursor:pointer;font-size:var(--fs-task,1.19rem);line-height:1.45}
+form.check .rutiini-vaihtoehto input{margin:.3rem 0 0;flex:none;width:1.25rem;min-width:1.25rem;min-height:0;height:1.25rem;padding:0;border-radius:50%;accent-color:var(--accent-deep)}
+.rutiini-vaihtoehto span{flex:1 1 auto;min-width:0}
+.rutiini-vaihtoehto:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+form.rutiini-valinta{display:block}form.rutiini-valinta button:disabled{opacity:.55;cursor:not-allowed}
+.rutiini-laskuri{margin:.4rem 0 0;font-size:var(--fs-ui);color:var(--ink-2)}
+.rutiini-tyhjenna button{font:var(--fs-ui) var(--sans);min-height:40px;padding:0 1rem;border:1px solid var(--line-2);border-radius:999px;background:var(--surface);color:var(--ink-2);cursor:pointer}
+
+/* TSC Flight Plan (work queue 75.S2): the track of four phases (a column on a phone, a row from 720 px), each phase's lesson cards,
+   the phase-and-number line and the previous/next row of a lesson page. TSC colours only: navy, pink. */
+.fp-track{margin:1.25rem 0 1.5rem}
+.kr-team .fp-track ol,.fp-track ol{list-style:none;margin:0;padding:0;max-width:none;display:grid;gap:0;position:relative}
+.fp-track li{position:relative;padding:0 0 1rem 3.4rem;min-height:3.2rem}
+.fp-track li::before{content:"";position:absolute;left:1.25rem;top:2.6rem;bottom:-.1rem;border-left:3px dotted var(--kr-navy)}
+.fp-track li:last-child::before{display:none}
+.fp-track a{display:block;text-decoration:none;color:var(--kr-navy);padding:.1rem 0;min-height:2.6rem}
+.fp-track a:hover .fp-name{text-decoration:underline}
+.fp-roman{position:absolute;left:0;top:0;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--kr-navy);color:#fff;display:flex;align-items:center;justify-content:center;font:800 1.0625rem var(--ahjo-head,var(--sans))}
+.fp-name{display:block;font:800 1.125rem/1.3 var(--ahjo-head,var(--sans))}
+.fp-range{display:block;font-size:1.0625rem;color:var(--ink-2)}
+@media (min-width:720px){
+  .fp-track ol{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .fp-track li{padding:3.4rem .5rem 0 0}
+  .fp-track li::before{left:2.6rem;right:0;top:1.3rem;bottom:auto;border-left:0;border-top:3px dotted var(--kr-navy);height:0}
+  .fp-track li:last-child::before{display:none}
+  .fp-track li:last-child{padding-right:0}
+}
+.fp-h-range{display:block;margin-top:.1rem;font-size:1.0625rem;font-weight:600;color:var(--ink-2)}
+.fp-phase{scroll-margin-top:5rem}
+.kr-team .fp-cards,.fp-cards{list-style:none;margin:.6rem 0 0;padding:0;max-width:none;display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr))}
+.fp-card{margin:0;border:1px solid var(--line);border-top:4px solid var(--kr-navy);border-radius:14px;background:#fff}
+.fp-card>a,.fp-card>div{display:grid;align-content:start;gap:.3rem;height:100%;padding:.9rem 1.05rem 1rem;color:var(--kr-navy);text-decoration:none;border-radius:10px;box-sizing:border-box}
+.fp-card>a:hover{background:var(--kr-pink-soft)}
+.fp-card-n{font:700 1.0625rem var(--ahjo-head,var(--sans));color:var(--ink-2)}
+.fp-card-state{justify-self:start;padding:.1rem .65rem;border-radius:999px;background:var(--kr-navy);color:#fff;font:700 .9375rem/1.5 var(--ahjo-head,var(--sans))}
+.fp-card-t{font:800 1.1875rem/1.3 var(--ahjo-head,var(--sans))}
+.fp-card-t,.fp-card-q{hyphens:manual;-webkit-hyphens:manual}
+.fp-card>a:hover .fp-card-t,.fp-card>a:focus-visible .fp-card-t{text-decoration:underline}
+.fp-card>a:focus-visible,.fp-track a:focus-visible,.fp-pager a:focus-visible{outline:3px solid var(--kr-navy);outline-offset:2px}
+.fp-card-q{font-size:1.0625rem;line-height:1.45;color:var(--ink)}
+.fp-planned{border:1.5px dashed var(--kr-navy);border-top:4px solid var(--kr-pink);background:var(--bg-tint,#f6f6f8)}.fp-planned .fp-card-q,.fp-planned .fp-card-n{color:var(--ink-2)}
+.fp-planned .fp-card-state{background:#fff;color:var(--kr-navy);border:1px solid var(--kr-pink)}
+.fp-where{margin:.8rem 0 0;font:700 1.0625rem var(--ahjo-head,var(--sans));color:var(--kr-navy)}
+.kr-team .fp-pager,.fp-pager{display:grid;gap:.7rem;margin:2.5rem 0 1rem;max-width:none;grid-template-columns:1fr}
+.fp-pager a{display:flex;flex-direction:column;gap:.15rem;justify-content:center;min-height:3.2rem;padding:.7rem 1rem;border:1.5px solid var(--kr-navy);border-radius:14px;color:var(--kr-navy);text-decoration:none;box-sizing:border-box}
+.fp-pager a:hover{background:var(--kr-pink-soft)}
+.fp-pager-l{font-size:.9375rem;font-weight:700;color:var(--ink-2)}
+.fp-pager-t{font:700 1.0625rem/1.35 var(--ahjo-head,var(--sans))}
+.fp-pager-gap{display:none}
+.fp-pager-up{align-items:center;text-align:center;font:700 1.0625rem var(--ahjo-head,var(--sans))}
+.fp-pager-next{text-align:right}
+@media (min-width:720px){.kr-team .fp-pager,.fp-pager{grid-template-columns:1fr auto 1fr;align-items:stretch}.fp-pager-gap{display:block}.fp-pager-up{order:0}}
+@media (max-width:719px){.fp-pager-up{order:3}.fp-pager-next{text-align:left}}
+@media print{.fp-pager{display:none}}
+@media (max-width:719px){.fp-h-range{display:none}}
+
+/* 75.S3 TSC Mission Projects: a card's optional picture, the mission filter and the project table (scripts/jaksot.py "projektit").
+   The filter is radio buttons and :has(): it works without script; a browser without :has() shows every mission and no filter. */
+.kr-card-pic{overflow:hidden}
+.kr-card-fig{margin:-1rem -1.1rem .7rem;padding:.6rem .9rem 0;background:var(--bg-tint);border-bottom:1px solid var(--line)}
+.kr-card-fig .kr-fig-pic svg,.kr-card-fig .kr-fig-pic img{display:block;width:100%;max-width:15rem;height:auto;margin:0 auto}
+.kr-link-card.kr-card-pic .kr-card-fig{margin:-1rem -1.1rem .3rem}
+.kr-filter{margin:0 0 .6rem;padding:0;border:0;min-width:0}
+.kr-filter legend{padding:0;margin:0 0 .4rem;font:600 var(--fs-ui) var(--sans)}
+.kr-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.kr-chips label{display:inline-flex;align-items:center;min-height:2.75rem;padding:.35rem 1rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:600 var(--fs-ui) var(--sans);cursor:pointer}
+.kr-chips label:hover{border-color:currentColor}
+.kr-chips input:checked+label{background:var(--accent-deep);border-color:var(--accent-deep);color:#fff}
+.kr-chips input:focus-visible+label{outline:3px solid var(--accent);outline-offset:3px}
+.kr-filter-status{margin:.2rem 0 .6rem;min-height:1.4em;font-size:var(--fs-small);color:var(--ink-2)}
+.kr-compare .kr-table th a{font-weight:700}
+@supports not selector(:has(*)){.kr-filter,.kr-filter-status{display:none}}
+body:has(#kf-a:checked) .kr-mission:not([data-mission="a"]),body:has(#kf-a:checked) .kr-compare tbody tr:not([data-mission="a"]),
+body:has(#kf-b:checked) .kr-mission:not([data-mission="b"]),body:has(#kf-b:checked) .kr-compare tbody tr:not([data-mission="b"]),
+body:has(#kf-c:checked) .kr-mission:not([data-mission="c"]),body:has(#kf-c:checked) .kr-compare tbody tr:not([data-mission="c"]),
+body:has(#kf-d:checked) .kr-mission:not([data-mission="d"]),body:has(#kf-d:checked) .kr-compare tbody tr:not([data-mission="d"]){display:none}
+.kr-mission:target,.kr-mission:has(:target){display:block!important}   /* a link to a project or a mission always shows it, whatever is chosen */
+.kr-filter-status:empty{display:none}
+/* Mission Log (75.S4): a printable list. Entries with questions from the lessons and empty ruled boxes to write in; no input, no form, no script. */
+.ml-note{max-width:44rem;color:var(--ink-2)}
+.kr-team .ml-list,.ml-list{list-style:none;margin:1rem 0 0;padding:0;max-width:none;display:grid;gap:1rem}
+.ml-entry{margin:0;padding:1rem 1.1rem 1.1rem;border:1px solid var(--line);border-top:4px solid var(--kr-navy);border-radius:14px;background:#fff}
+.ml-entry h3{margin:0 0 .3rem}
+.ml-from{margin:.1rem 0 .6rem;color:var(--ink-2);display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .9rem}
+.ml-entry h3 a{display:inline-flex;align-items:center;min-height:2.5rem;box-sizing:border-box}
+.ml-from a{display:inline-flex;align-items:center;min-height:2.5rem;box-sizing:border-box}
+.ml-k{margin:.2rem 0 .1rem;font:700 1.0625rem var(--ahjo-head,var(--sans));color:var(--kr-navy)}
+.ml-prompts ul{margin:.2rem 0 .8rem;padding-left:1.2rem}
+.ml-q-n{font-weight:700}
+.ml-fields{display:grid;gap:.7rem;margin-top:.6rem}
+.ml-label{margin:0 0 .25rem;font-weight:700;color:var(--kr-navy)}
+.ml-box{border:1.5px solid var(--ink-2);border-radius:6px;background:#fff;min-height:2.6rem}
+.ml-box-1,.ml-box-2{min-height:5.5rem}
+.ml-box-3{min-height:3.4rem}
+@media (min-width:720px){.ml-fields{grid-template-columns:12rem 1fr}.ml-field:nth-child(n+2){grid-column:1/-1}}
+.ml-entry a,.ml-add a{color:var(--kr-navy);text-underline-offset:.15em}
+.ml-entry a:focus-visible,.ml-add a:focus-visible{outline:3px solid var(--kr-navy);outline-offset:3px;border-radius:3px}
+.ml-add{margin:1.25rem 0;padding:.8rem 1rem;border:1px solid var(--line);border-left:6px solid var(--kr-navy);border-radius:10px;background:var(--bg-tint)}
+.ml-add p{margin:0}.ml-add-k{font:800 1.0625rem var(--ahjo-head,var(--sans));color:var(--kr-navy)}.ml-add-t{margin:.2rem 0 .4rem!important}
+.ml-add-a{display:inline-block;padding:.5rem 0;min-height:2.5rem;box-sizing:border-box}
+@page mission-log{size:A4;margin:14mm}
+@media print{
+  .ml{page:mission-log}
+  .ml-list{display:block}.ml-entry{border:1px solid #000;border-top:3px solid #000;border-radius:0;break-inside:avoid;margin:0 0 6mm;padding:3mm 4mm}
+  .ml-fields{display:block}.ml-field{margin-bottom:2mm}.ml-label{color:#000;font-size:11pt}
+  .ml-box{border:1px solid #000;border-radius:0}.ml-box-0{min-height:9mm}.ml-box-1,.ml-box-2{min-height:30mm}.ml-box-3{min-height:18mm}
+  .ml-prompts ul{font-size:11pt}.ml-k{color:#000}.ml-note{display:none}
+  .ml-add{break-inside:avoid;border:1px solid #000;background:none}.ml-add-a{display:none}
+  .ml-entry a{color:inherit;text-decoration:none}
+}
+/* FY9 Valmentaja, work queue 78.2 (teacher 2026-12-12): three views in tabs (Harjoittele, Osaaminen, Lukusuunnitelma), one panel at a time; one main button per view; the
+   settings a view of their own; the detailed views closed and never inside another closed box. Same type, colours, buttons and card radius as before. */
+.coach-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+.coach-setlink{display:inline-flex;align-items:center;min-height:44px;font:600 var(--fs-ui) var(--sans);color:var(--accent-deep)}
+.coach-main,.coach-settings{max-width:38rem}
+.coach-main[hidden],.coach-settings[hidden],[role=tabpanel][hidden]{display:none}
+.coach-tabs{display:flex;border-bottom:1px solid var(--line);margin:.2rem 0 1.2rem}
+.coach-tabs [role=tab]{flex:1 1 auto;min-width:0;min-height:48px;padding:0 .4rem;white-space:nowrap;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;font:600 var(--fs-small) var(--sans);color:var(--ink-2);cursor:pointer}
+.coach-tabs [role=tab][aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent-deep);font-weight:700}
+.coach-one{margin:0}
+.coach-one-head{display:flex;justify-content:space-between;align-items:baseline;gap:.8rem;margin:0}
+.coach-one-card .coach-min{white-space:nowrap}
+.coach-one-card .coach-why{margin:.2rem 0 .9rem;padding:0;background:none;color:var(--ink-2)}
+.coach-skip{min-height:44px;padding:0 .4rem;border:0;background:none;color:var(--accent-deep);font:600 var(--fs-ui) var(--sans);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.coach-one-acts{margin:0}
+.coach-todayrow{margin:.7rem 0 0;font-size:var(--fs-ui)}
+.coach-todayrow a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.coach-more{list-style:none;margin:1rem 0 0;padding:0;border-top:1px solid var(--line)}
+.coach-more>li{border-bottom:1px solid var(--line-2)}
+.coach-more>li>a,.coach-mini-box>summary{display:flex;align-items:center;min-height:48px;font:600 var(--fs-ui) var(--sans);color:var(--ink);text-decoration:none;cursor:pointer}
+.coach-more>li>a{justify-content:space-between}
+.coach-more>li>a::after{content:"›";color:var(--ink-2);font-size:1.2rem}
+.coach-mini-body{padding:0 0 1rem}
+.coach-sum-block h2{margin:1.2rem 0 .3rem;font:700 var(--fs-ui) var(--sans)}
+.coach-sum ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.coach-sum li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line-2);font-size:var(--fs-ui)}
+.coach-st{color:var(--ink-2);text-align:right}
+.coach-sum-none{margin:.4rem 0;font-size:var(--fs-ui)}
+.coach-views{margin:1.6rem 0 0;border-top:1px solid var(--line)}
+.coach-view{border-bottom:1px solid var(--line-2)}
+.coach-view[hidden]{display:none}
+.coach-view>summary{display:flex;align-items:center;min-height:48px;font:600 var(--fs-ui) var(--sans);cursor:pointer}
+.coach-view>div{padding:0 0 1rem}
+.coach-comp{margin:.9rem 0 0;border:0;background:none}
+.coach-comp-head{display:flex;flex-wrap:wrap;gap:.1rem .8rem;align-items:baseline;margin:0;font:700 var(--fs-ui) var(--sans)}
+.coach-ladder{margin:.4rem 0 0}
+.coach-pathsum{margin:0 0 .8rem;font-weight:600}
+.coach-pathtoday{margin:1.1rem 0 .3rem;font:700 var(--fs-ui) var(--sans)}
+button.coach-go{border:0;cursor:pointer}
+.coach-pathedit{min-height:44px;padding:0 .4rem;border:0;background:none;color:var(--accent-deep);font:600 var(--fs-ui) var(--sans);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.coach-pathacts{align-items:center}
+.coach-pathdays{margin:1rem 0 0;gap:0;border-top:1px solid var(--line)}
+.coach-pathday{padding:0;background:none;border:0;border-radius:0;border-bottom:1px solid var(--line-2)}
+.coach-pathrow{display:flex;flex-wrap:wrap;gap:.1rem .8rem;align-items:baseline;margin:0;padding:.55rem 0;font-size:var(--fs-ui)}
+.coach-pathrow .coach-min{grid-column:auto;grid-row:auto;margin-left:auto}
+.coach-pathrow .coach-chapters{color:var(--ink-2)}
+.coach-daybar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 1rem;background:var(--surface);border-top:1px solid var(--line);font:600 var(--fs-ui) var(--sans)}
+.coach-daybar a{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border-radius:999px;background:var(--accent-deep);color:#fff;text-decoration:none}
+body.has-daybar{padding-bottom:4.5rem}
+@media print{.coach-daybar{display:none}}
+.coach-pathtasks .coach-min{align-self:center;grid-column:auto;grid-row:auto}
+.coach-pathtoday{margin-top:1.1rem}
+.coach-sum li a.coach-st{font-weight:600;color:var(--accent-deep);display:inline-flex;align-items:center;min-height:40px}
+.coach-sum>ul{margin-top:0}
+
+/* 75.I TSC partner logo ("partners" in jakso.json, scripts/jaksot.py): unaltered, no link; a strip at the foot of every page, and on the front page also at the right edge from 56 rem (below that only the foot, as on every page). */
+.kr-partners{margin:2.5rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line)}
+.kr-partners ul{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin:0;padding:0;list-style:none}
+.kr-partners img{display:block;width:96px;height:96px;object-fit:contain}
+.kr-partners-edge{display:none}
+@media (min-width:56rem){.kr-partners-edge{display:block;float:right;margin:0 0 1rem 1.5rem;padding:0;border:0}.kr-partners-edge img{width:112px;height:112px}}
+@media print{.kr-partners-edge{display:none}}

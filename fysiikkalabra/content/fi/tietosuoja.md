@@ -8,11 +8,17 @@ Jotta työsi ei katoa, kun suljet sivun, Ruukkilabra tallentaa joitakin asioita 
 
 FY9-kertauskurssilla selain kirjaa lisäksi, mitä tehtäviä olet yrittänyt, meniko yritys oikein, melkein oikein vai väärin, montako vihjettä avasit ja mitä pisteitä itse annoit vastauksellesi. Kirjaus on vain tämän laitteen selaimessa. Siinä ei ole nimeäsi eikä kirjoittamaasi tekstiä, eikä sitä lähetetä minnekään.
 
+Rutiiniharjoitusten laskurit: selain tallentaa vain, montako rutiinitehtävää olet yrittänyt ja montako meni heti oikein (oikein ja yritetty, ei vastauksia). Laskurit ovat vain tämän laitteen selaimessa, eikä niitä lähetetä minnekään. Voit poistaa ne rutiiniharjoitusten sivun painikkeella Tyhjennä rutiiniharjoitusten tiedot.
+
 Ruukkilabra ei lähetä näitä tietoja automaattisesti opettajalle eikä muualle, eikä opettaja näe niitä selaimestasi.
 
 Varmuuskopioksi voit tallentaa kaiken tämän selaimen työn yhteen tiedostoon laitteellesi ja avata sen toisella laitteella. Tiedostossa ovat kaikkien opintojaksojen työt (ratkaisut ja vastaukset, itsearviot, tehdyiksi laskettujen tehtävien ajat, FY9-kurssin tehtäväkirjaus) sekä käsitekorttien eteneminen ja viimeksi avattu luku sekä tarkistussumma. Siinä ei ole nimeäsi, yhteystietojasi eikä ääneenluvun asetuksia. Tämä tiedosto ei ole palautus: opettajan arviointisivu ei ota sitä vastaan, vaan palautat työn opintojakson omalla työtiedostolla.
 
 <div class="work-tools" id="kaikki-tyo" hidden></div>
+
+Edistymisen siirto: Opintojakson edistymisalueella (Näytä edistyminen) ja tällä sivulla voit ladata pelkän edistymisesi varmuuskopioksi tai siirtää sen toiselle laitteelle ja tuoda sen takaisin. Tiedostoon tulevat vain tehdyt vaiheet ja tehtävät, itsearvioinnit, käsitekortit, rutiinilaskurit ja FY9-kurssilla Valmentajan kirjaukset, tavoite ja kertauspolku. Siinä ei ole kirjoittamiasi ratkaisuja eikä vastauksiasi, nimeäsi eikä laitetietoja. Tiedosto tehdään ja avataan vain selaimessasi eikä sitä lähetetä minnekään. Tiedosto ei ole salattu ja sisältää omia tietojasi, joten säilytä se huolella. Tuonti yhdistää tiedot tämän selaimen tietoihin eikä poista mitään; ennen tuontia selain tallentaa tästä selaimesta palautuspisteen (avain ruukkilabra:palautuspiste), jonka voit palauttaa painikkeella Peruuta viimeisin tuonti. Toisen laitteen tehdyiksi merkitsemät tehtävät muistetaan avaimessa ruukkilabra:tuotu.
+
+<div id="siirto-host"></div>
 
 ## Työtiedosto
 

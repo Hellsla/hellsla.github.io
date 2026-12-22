@@ -133,6 +133,37 @@
       "hints": [
         "The value is in the MAFY table *Kitkakertoimia* (coefficients of friction)."
       ]
+    },
+    {
+      "id": "fy4-6-L1-10",
+      "level": 1,
+      "text": "A refrigerator with a mass of about $100\\,\\text{kg}$ stands at rest on a horizontal floor. The coefficient of static friction between the refrigerator and the floor is about $0.5$. Estimate in your head the order of magnitude of the smallest horizontal force you need to get the refrigerator moving.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{3}\\,\\text{N}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{1}\\,\\text{N}$",
+          "feedback": "This would fit a friction coefficient for ice: the MAFY table gives the coefficient of kinetic friction for steel on ice as $0.014$, so $F = 0.014 \\cdot 981\\,\\text{N} \\approx 14\\,\\text{N}$. A floor is not ice, and the coefficient $0.5$ is more than thirty times larger."
+        },
+        {
+          "text": "$10^{2}\\,\\text{N}$",
+          "feedback": "This comes from multiplying the mass directly by the friction coefficient, $0.5 \\cdot 100 = 50$, and leaving out gravity. In newtons the friction force is $\\mu_0 N$, and the normal force is $N = mg \\approx 981\\,\\text{N}$, not $100$."
+        },
+        {
+          "text": "$10^{3}\\,\\text{N}$",
+          "feedback": "Correct: the normal force is $N \\approx 981\\,\\text{N}$ and the largest static friction is $F = \\mu_0 N \\approx 490\\,\\text{N}$, hundreds of newtons.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{N}$",
+          "feedback": "This comes from taking the gravitational acceleration twice: $0.5 \\cdot 100 \\cdot 9.81^2 \\approx 4.8\\cdot10^{3}\\,\\text{N}$. The weight $mg$ already contains $g$ once. A force this large would match the weight of about $490\\,\\text{kg}$."
+        }
+      ]
     }
   ],
   "level2": [

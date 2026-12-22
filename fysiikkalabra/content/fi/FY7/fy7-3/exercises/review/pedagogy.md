@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 61af862a9c150717
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 74e9158eec247049 base cabadc3
+CONTENT-HASH: 1b3607514b20a50b
+SCOPE: delta added-exercise from 61af862a9c150717 base 80871a5bf658
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy7-3-L2-06 (Kaava): the derived $I = 2\pi Br/\mu_0$ comes before the law $B = \mu_0 I/(2\pi r)$; put the law first, then solve.
+- fy7-3-L1-09 Arvio päässä: 'noin 10^-3…10^-2; tarkka lasku ratkaisee' leaves the head estimate undecided, so the task's own point (estimate first) is not shown. With μ0 ≈ 10^-6 and 4000 A/m the estimate is 4·10^-3, which rounds up by the stated rule: say so and drop the hedge.
+- Rounding rule (over 3 moves up) appears only in the solution Periaate; state it in the task (see shared note). Here 5,0·10^-3 is safe under any rule.
+- Level 1 with four options and a two-ratio estimate is at the top of level 1 but acceptable (one formula, values given); L1 already has L1-02 and L1-05 with the same formula, so the new task adds the estimation skill, not a repeat.
 
 ## Checked
-- Diff is the Kaava step of the model solutions only: each now runs basic law, derived formula, symbolic simplification, then the Sijoitus; no number, unit or answer changes.
-- Aligned Kaava blocks read in order and each row is one step (the packet shows them flattened; solutions.md has the aligned rows).
-- Where a paragraph was split (Mallivastaus, Vastaus, Sijoitus) the content is unchanged and each paragraph is shorter.
-- Solutions stay complete (Annettu, Kysytty, Periaate, Muunnokset, Sijoitus, Järkevyys) and followable.
-- Language checked: fi. Hash 61af862a9c150717 at start and end.
+- Added exercise fy7-3-L1-09: level, wording (situation first, question last), solution steps (Kaava symbolein, Arvio päässä, Tarkempi lasku, Järkevyys), option and reason feedback.
+- Distractors 10^-6, 10^-4, 10^0 each correspond to a named slip (missing N/l, cm/m confusions) and the numbers check; mix of kinds improves (model).
+- Shared: the rounding rule for order of magnitude is stated only inside the solutions, not in the tasks or the lesson briefs.
+- Language checked: fi. Hash 1b3607514b20a50b at start and end.

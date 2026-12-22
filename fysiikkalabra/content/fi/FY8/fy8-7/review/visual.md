@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d783013350327a0b
-SCOPE: delta experiment,numbers from 6869cb4aeb7e19a2 base 823cb96
+CONTENT-HASH: c45d0a50e7994863
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Esimerkki 3 solution — the substitution row shows $96{,}311\,\text{W}$ and the answer then $96{,}3\,\text{W} \to 97\,\text{W}$; consistent, but the hint's $1096{,}3\,\text{W}$ has no thin-space thousands separator (optional: $1\,096{,}3$).
+- [Minor] sim canvas, lasing state — the new beam core/glow, axis glow and lit photons are drawn only when lasing, and no capture shows that state (the shots hold the initial state only) — I judged it from the diff and the visible below-threshold render; the teacher may glance at it at P_p of 3 W.
+- [Minor] sim canvas at 390 px — the atoms are very small (about 5 px radius at this scale) and the pump lamp glow is faint at 0,5 W — acceptable, the level bars carry the same information.
+- [Minor] Ennusta figure cards — the earlier note about uneven graph heights stands (shared component, not this diff).
 
 ## Checked
-- stage-sovella-390-2 (Esimerkki 3 task text at 390 px: numbers and units in LaTeX, layout intact, solution closed).
-- Diff of inquiry.json read: answer 96.3 → 97 and the solution's Vastaus row; all numbers with units are LaTeX, formula chain and Vastaus/Järkevyys structure unchanged, the rounding-up reason stated.
-- Surrounding stage layout survived; figures and simulation untouched by the diff (passed earlier).
+- delta review (simulation drawing only; the four opt-* figures unchanged, teacher-approved).
+- Opened sim-390, sim-1280, lab-1280 (the sim beside the experiments) and exp-koe-2-390-1: the glass rod, spherical atoms with halos, shaded mirrors, lamp tube, bar gradients and the graph marker render cleanly; labels are LaTeX and unclipped, the colours still read (orange excited, blue ground), the readout and controls are intact, no overflow and the layout survived at both widths.
+- Not seen: the lasing state (beam), because no capture shows it.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

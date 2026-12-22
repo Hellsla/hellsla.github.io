@@ -295,6 +295,57 @@
       "unit": "m/s²",
       "tolerance": 0.02,
       "figure": "fy4-4/kuvaaja-ab"
+    },
+    {
+      "id": "fy4-4-L2-10",
+      "level": 2,
+      "text": "An electric train with a mass of about $400\\,\\text{t}$ including passengers accelerates from rest at a station to $80\\,\\text{km/h}$ in about $60\\,\\text{s}$. The acceleration is uniform and horizontal. Estimate in your head the order of magnitude of the net force acting on the train.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{5}\\,\\text{N}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{2}\\,\\text{N}$",
+          "feedback": "This comes from leaving the tonnes as kilograms: $400\\,\\text{kg} \\cdot 0.37\\,\\text{m/s}^2 \\approx 150\\,\\text{N}$. One tonne is $1000\\,\\text{kg}$, so $400\\,\\text{t} = 4.0\\cdot10^{5}\\,\\text{kg}$."
+        },
+        {
+          "text": "$10^{4}\\,\\text{N}$",
+          "feedback": "This comes from converting $400\\,\\text{t}$ wrongly to a mass of $4.0\\cdot10^{4}\\,\\text{kg}$: $F \\approx 1.5\\cdot10^{4}\\,\\text{N}$. The correct mass is $400 \\cdot 1000\\,\\text{kg} = 4.0\\cdot10^{5}\\,\\text{kg}$."
+        },
+        {
+          "text": "$10^{5}\\,\\text{N}$",
+          "feedback": "Correct: $v = 80\\,\\text{km/h} \\approx 22.2\\,\\text{m/s}$, $a \\approx 0.37\\,\\text{m/s}^2$ and $F \\approx 1.5\\cdot10^{5}\\,\\text{N}$. The factor $1.5$ is below $3$, so the order of magnitude is $10^{5}\\,\\text{N}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{6}\\,\\text{N}$",
+          "feedback": "This comes from substituting $80\\,\\text{km/h}$ as it is: $a = 80 : 60 \\approx 1.3\\,\\text{m/s}^2$ and $F \\approx 5.3\\cdot10^{5}\\,\\text{N}$. Kilometres per hour must be converted: $1\\,\\text{m/s} = 3.6\\,\\text{km/h}$, so the acceleration comes out $3.6$ times too large."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "Convert the mass to kilograms and the speed to metres per second, take $a = \\Delta v : \\Delta t$ and then $F = ma$.",
+          "feedback": "Correct: $a \\approx 0.37\\,\\text{m/s}^2$ and $F = ma \\approx 1.5\\cdot10^{5}\\,\\text{N}$, so the order of magnitude is $10^{5}\\,\\text{N}$.",
+          "correct": true
+        },
+        {
+          "text": "Calculate $a = 80 : 60$ directly, because the numbers are in the same task and the units will take care of themselves.",
+          "feedback": "The units do not take care of themselves: $80\\,\\text{km/h}$ is $22.2\\,\\text{m/s}$. Dividing $80$ by $60$ would give $1.3$ and a force of $5.3\\cdot10^{5}\\,\\text{N}$, $3.6$ times too much. The correct acceleration is $0.37\\,\\text{m/s}^2$."
+        },
+        {
+          "text": "The force is mass times speed, $F = mv$.",
+          "feedback": "Mass times speed, $mv \\approx 8.9\\cdot10^{6}\\,\\text{kg}\\cdot\\text{m/s}$, is not in newtons. By Newton's second law the force is mass times acceleration: $ma \\approx 1.5\\cdot10^{5}\\,\\text{N}$."
+        },
+        {
+          "text": "The net force equals the weight of the train, $F = mg$.",
+          "feedback": "The weight $mg \\approx 3.9\\cdot10^{6}\\,\\text{N}$ is a vertical force and the normal force from the rails cancels it. The horizontal net force gives the acceleration: $ma \\approx 1.5\\cdot10^{5}\\,\\text{N}$, about $26$ times smaller than the weight."
+        }
+      ]
     }
   ],
   "level3": [

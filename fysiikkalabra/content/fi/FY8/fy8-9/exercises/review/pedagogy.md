@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: de43697090264b53
+CONTENT-HASH: 92e0ca98cf9cb786
+SCOPE: delta added-exercise from de43697090264b53 base 80871a5bf658
 
 ## Blocking
 (none)
 
 ## Polish
-- fy8-9-L2-10 (carried over, not in this diff): the Kaava row opens with λ = ln2/T½ although the Periaate derives it from e^(−λT½) = 1/2; a two-row derivation as in L1-03 would be consistent.
+- fy8-9-L2-11 — the result 4,4e3 Bq lies near the 10^3.5 boundary; the solution handles it with the "kerroin yli 3" rule, but the mental estimate (4e3) could say outright that 4 > 3 so the order is 10^4, as the exact step does.
+- The mole step (N = m/M · N_A) is chemistry background; the Oletukset line names it, which is enough for 17-year-olds who took KE2.
 
 ## Checked
-- Diff (solutions.md L2-05 Vastaus): "±8 %" is now "±9 %". The check is 13 % / ln 4,42 ≈ 13 / 1,5 ≈ 8,7 ≈ 9 %, so it agrees with the sentence's own numbers (sqrt(72) ≈ 8,5; 8,5/64 ≈ 13 %). My earlier polish item is fixed.
-- The corrected sentence still explains why the relative error is divided by ln 4,42, so a student can follow it.
-- No Kaava, Sijoitus, task data or answer value changed (149 s), so the levels, the step-by-step form, the figures and the phone layout stay as passed.
-- Content hash is unchanged between the start and the end of the review.
+- Level 2 fits: authentic (the body is radioactive), three linked steps (N from mass and molar mass, λ = ln2/T, A = λN), and it uses the lesson A = λN and λ = ln 2/T; not the worked example (Tc-99m).
+- Numbers: N = 2,52e20, λ = 1,76e-17 1/s, A = 4,4e3 Bq, near the literature 4 kBq; distractors (percent as 0,0117, all atoms, years) reproduce 4,4e5, 3,8e7, 1,4e11 per year.
+- Reasons are real misconceptions; feedback names the unit or percent error and repairs it.
+- Solution followable: assumptions with ranges, symbolic form, estimate, exact, plausibility.
+- Finnish correct; question last.
+- Method: delta; packet only.

@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 3b35764bb6843951
-
+CONTENT-HASH: 60287261852432c8
+SCOPE: delta added-exercise from 3b35764bb6843951 base 59cea5741c08
 ## Blocking
-None.
-
 ## Polish
-1. solutions.md friction task (Kaava) — "Siis $W$ on sama kuin ..." and "Siis $-F_\mu s$ on sama kuin ..." could be written as one chain "$W = -F_\mu s = (E_\text{p}+E_\text{k}) - (E_{\text{p}0}+E_{\text{k}0})$" (not recorded as blocking).
-2. Bounce task Kaava — "Siis ... Siis ..." repeats three times; join with "joten" (carried from round 2).
-
+- exercises.json fy4-8-L1-10, text — "viiden metrin" and "noin 5,0 m" repeat the same datum; drop the second sentence.
+- Near repeat of L1-01 (stone dropped 12 m, speed); the new angle is the order-of-magnitude estimate, which is enough, but a different context than a drop would vary the set more.
 ## Checked
-- Bounce task c): "mekaanisen energian pieneneminen" now names the quantity, matches the lesson's wording (mekaanisen energian muutos / sisäenergia), and the Sijoitus still gives the same 0,240 J.
-- Friction task Kaava: starts from the energy principle, then W = (E_p+E_k) - (E_p0+E_k0), then W = -F_mu s, then F_mu solved; the earlier clumsy "sama kuin" opening is now a clean step; algebra and signs correct, answer 2,5 N unchanged.
-- No number, unit, answer or id changed; hash unchanged at end of review.
-- Captures: none opened (text-only delta).
+- v = 9,9 m/s -> 10^1; distractors 2,2 m/s, 49 m/s (180 km/h), 4,9·10^3 and h = 0,25 m verified.
+- Feedback names the missing 2g, the missing root, and the cm slip; each repairs the error.
+- Level 1 fits (energy principle, mass cancels); staged solution; Finnish fine.

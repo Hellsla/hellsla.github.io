@@ -163,6 +163,37 @@
       "hints": [
         "The value is in the MAFY table *Polttoaineiden LHV-lämpöarvoja* (lower heating values of fuels)."
       ]
+    },
+    {
+      "id": "fy2-1-L1-11",
+      "level": 1,
+      "text": "In an evening, $4$ dry logs are burned in a fireplace. You have to estimate the mass of one log yourself. The heating value of dry wood is $H = 16.2\\,\\text{MJ/kg}$ (MAFY table, given), and the chemical energy released in combustion is $E = Hm$, where $m$ is the mass of the wood burned.\n\nEstimate first in your head the order of magnitude of the chemical energy released when the logs burn.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{8}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{5}\\,\\text{J}$",
+          "feedback": "Mistake: the heating value has been read in $\\text{kJ/kg}$ instead of $\\text{MJ/kg}$, which gives $E \\approx 6.5 \\cdot 10^{4}\\,\\text{J}$. The table unit is $\\text{MJ/kg}$, and $1\\,\\text{MJ} = 10^{6}\\,\\text{J}$."
+        },
+        {
+          "text": "$10^{7}\\,\\text{J}$",
+          "feedback": "Mistake: the number of logs has been forgotten and only the energy of one $1\\,\\text{kg}$ log has been calculated, $E = 1.6 \\cdot 10^{7}\\,\\text{J}$. Four logs were burned, so the mass is about $4\\,\\text{kg}$."
+        },
+        {
+          "text": "$10^{8}\\,\\text{J}$",
+          "feedback": "Correct: a log has a mass of about $1\\,\\text{kg}$, so $m \\approx 4\\,\\text{kg}$ and $E = Hm \\approx 6 \\cdot 10^{7}\\,\\text{J}$, about a hundred million joules.",
+          "correct": true
+        },
+        {
+          "text": "$10^{9}\\,\\text{J}$",
+          "feedback": "Mistake: the mass of one log has been estimated as $10\\,\\text{kg}$, which gives $m = 40\\,\\text{kg}$ and $E \\approx 6.5 \\cdot 10^{8}\\,\\text{J}$. A log that fits a fireplace has a mass of about $1\\,\\text{kg}$, not ten kilograms."
+        }
+      ]
     }
   ],
   "level2": [

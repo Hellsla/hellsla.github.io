@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d6a68f79487d60f7
+CONTENT-HASH: aab17f65c772eaca
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json, kertaus — the optional "Review: the prefix kilo" card is closed in every capture, so I could not see its feedback rendered. The source is clean: every quantity is KaTeX with an upright unit, and the divisions are written with a slash inside maths. Ask the screenshot tool to open this card next time.
-- [Minor] inquiry.json, kertaus — feedback writes "$80\,\text{g} / 1000$". NOTES §1 asks for a colon for a division in a sentence ("$80\,\text{g} : 1000$").
+- [Minor] sim canvas at 390 px — axis tick labels and the bar/chart text stay small (about 8-9 px) as before; the new soft shadows and hills do not hurt them. Optional: enlarge if the canvas is ever redrawn.
 
 ## Checked
-- Delta round 1: opened fy2-1-stage-herata-390, which shows the new optional review card after the Pohdinta question. It is a closed card with an OPTIONAL tag and sits cleanly below the question.
-- Opened fy2-1-stage-tarkista-390-1 to check that the surrounding layout survived. Cards, KaTeX units and tasks are intact.
-- The retitled data table "The bouncing ball" is a wording change only. The lesson.md diff has no text change beyond the "figures approved by the teacher" note.
-- The wording and units of the new choices are clean. Decimal points are correct for English.
+- Delta (sim.js drawing only: sun, clouds, hills, concrete depth, rim coping, skater details and speed streaks, shadows on panels, bar gloss, chart band edges). Opened fy2-1-sim-390, sim-t50-390, sim-t100-390 (phone) and sim-t25-1280 (laptop).
+- Scene: half-pipe, dashed h0 and h = 0 levels and their LaTeX labels remain legible over the new hills and sky; the skater is recognisable, follows the slope, stays upright on the surface. Hills are pale and do not compete with the data.
+- Bar: Ep blue, Ek orange, Eth red, legend and "E = 981 J" intact; the gloss does not change the colour-to-energy mapping. Graph: bands, dashed total and the moment marker with its soft ring are clear; axes and ticks unchanged.
+- Controls, readout (units in LaTeX, upright) and closed boxes below the sim unchanged; no clipping or overflow at 390 or 1280 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

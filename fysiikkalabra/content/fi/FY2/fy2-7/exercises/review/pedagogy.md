@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d6e6786768630175
+CONTENT-HASH: 0ec402d6d106dd02
 
 ## Blocking
 - none
@@ -8,5 +8,9 @@ CONTENT-HASH: d6e6786768630175
 - none
 
 ## Checked
-- The only change is the L1 spring heat-loss explanation in solutions.md: it now reads as a contrast (feed-in falls about 48 %, loss only about 35 %) with the reason after it; this repairs my earlier Polish finding.
-- Numbers unchanged and correct (820 to 430 is -48 %, 75 to 49 is -35 %); the answer and reasonableness check are untouched.
+- Prompt "esimerkiksi noin 0,5 kW" marks the mean power as an example value; it is still enough data and no trap is added.
+- Correct-reason option now says 0,5 kW, matching the prompt (it said 500 W before); the feedback defines 1 kWh as the energy a 1 kW power uses in an hour and names the factor 3,6e6 J.
+- Solutions: the "Tarkempi lasku" merge reads in one flow (4380 kWh, then 1,58e10 J, factor 1,6 < 3, so 1e10 J).
+- The "Joulut" slip I flagged earlier is fixed: "Joule on pieni yksikkö ... kymmeniä gigajoulea" is correct Finnish.
+- The extremes sentence is improved: "pienestä yhden hengen asunnosta suuren perheen asuntoon".
+- Hash at start and end identical (0ec402d6d106dd02).

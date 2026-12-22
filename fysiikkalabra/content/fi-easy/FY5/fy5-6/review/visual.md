@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 55d6c94192585420
+CONTENT-HASH: 112c430d4c0f6a83
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] fig 5 (390 px) — the label $\overline{N}$ sits tight against the arrow tip on the left panel — nudge the label right by a few pixels (the figure is teacher-approved, so only if the figure is opened again anyway).
+- [Minor] sim-390 / exp-koe-1-390 — the "Lähtökorkeus" select shows its text cut off at 390 px ("400 km (kuten IS"); shorten the option label or let the select use the full row width.
+- [Minor] earlier note still open: option figures in Ennusta cards sit low with uneven vertical position; align at the top of the figure area.
 
 ## Checked
-- contact-1 (captures #1–#12), fy5-6-intro-1280 (the hero and Tällä tunnilla opit), fy5-6-fig-3-390 (the figure beside the changed paragraph, "liian hidas / ympyrärata / liian nopea"), fy5-6-fig-5-390, fy5-6-theory-1280-2.
-- Delta: the changed webp pictures (hero, cannon, orbit, paino, radat) are teacher-approved figures. The hero is clean and readable at 1280 px, with no text in the picture. The figures show the same pictures in 390 px captures with no clipping, overlap or contrast problem.
-- The text change ("hieman suurempi" in the cannon paragraph) fits the figure ("liian nopea", a wider orbit) and reads fluently. Terms (kiertorata, satelliitti, painottomuus) are consistent; the numbers with units on the checked pages are LaTeX; the layout survived with no overflow.
+- Delta: the sim.js redraw (Earth with land, clouds and shading; gold satellite; pale rim under the path; graph panel shadow and marker) and the inquiry.json experiment setup.
+- Opened sim-390, sim-1280, sim-t100-390 (impact state: path, marker, readout) and exp-koe-1-390-1 (Alkutila / Vakiona / Muutetaan block and embedded simulation).
+- The velocity arrow (blue), force arrow (red), \overline{v} and \overline{F} labels, the scale bar and the graph axes (h in km, angle in degrees) are all legible; nothing is clipped or overlapping.
+- The readout is LaTeX, with units set upright and a decimal comma. Finnish in the setup block is fluent and the instructions are in order.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

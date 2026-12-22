@@ -90,27 +90,49 @@ new p5((p) => {
 
     const k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));   // keep canvas text legible when scaled
     const ts = (n) => Math.round(n * k);
-    p.background(250);
+    const c = p.drawingContext;
+    // backdrop: a pale wall and the bench the vessel stands on (drawing only; every position is as before)
+    grect(0, 0, 600, VES.bottom, [[246, 248, 251], [238, 242, 247]], false, 0);
+    grect(0, VES.bottom, 600, 400 - VES.bottom, [[218, 209, 194], [192, 181, 163]], false, 0);
+    p.stroke(255, 255, 255, 130); p.strokeWeight(1); p.line(0, VES.bottom + 0.5, 600, VES.bottom + 0.5);
+    p.noStroke(); p.fill(0, 0, 0, 26); p.ellipse(VES.x + VES.w / 2, VES.bottom + 3, VES.w + 22, 9);   // the vessel's shadow on the bench
 
     // insulated vessel: grey walls, water coloured by its current temperature, level grows with the mass
     const inX = VES.x + VES.wall, inW = VES.w - 2 * VES.wall, inB = VES.bottom - VES.wall;
     const wH = 50 + 160 * (mW - 0.1) / 0.9, wTop = inB - wH;
-    p.noStroke(); p.fill(200); p.rect(VES.x, VES.top, VES.w, VES.bottom - VES.top, 6);
-    p.fill(250); p.rect(inX, VES.top, inW, inB - VES.top);
-    p.fill(tempColor(TW, 170)); p.rect(inX, wTop, inW, wH);
+    p.noStroke(); p.fill(255, 255, 255, 150); p.rect(inX, VES.top, inW, inB - VES.top);          // the inside of the vessel, above the water
+    const wc = tempRGB(TW), mix = (q, to, f) => Math.round(q + (to - q) * f);
+    c.save(); const wg = c.createLinearGradient(0, wTop, 0, inB);                                // water: the same colour, a little lighter at the surface, deeper at the bottom
+    wg.addColorStop(0, `rgba(${wc.map((q) => mix(q, 255, 0.2)).join(',')},${170 / 255})`); wg.addColorStop(0.3, `rgba(${wc.join(',')},${170 / 255})`); wg.addColorStop(1, `rgba(${wc.map((q) => mix(q, 0, 0.12)).join(',')},${170 / 255})`);
+    c.fillStyle = wg; c.fillRect(inX, wTop, inW, wH); c.restore();
+    p.noStroke(); p.fill(255, 255, 255, 46); p.rect(inX + 7, wTop + 8, 5, Math.max(0, wH - 18), 3);   // a soft reflection in the water
+    c.save(); const vg = c.createLinearGradient(VES.x, 0, VES.x + VES.w, 0);                     // the insulating walls: one U-shaped body, lit from the left
+    for (const [o, g] of [[0, 228], [0.05, 214], [0.5, 200], [0.95, 190], [1, 172]]) vg.addColorStop(o, `rgb(${g},${g + 1},${g + 4})`);
+    c.fillStyle = vg; c.strokeStyle = 'rgba(0,0,0,0.3)'; c.lineWidth = 1; c.beginPath();
+    c.moveTo(VES.x + 3, VES.top); c.lineTo(inX, VES.top); c.lineTo(inX, inB); c.lineTo(inX + inW, inB); c.lineTo(inX + inW, VES.top); c.lineTo(VES.x + VES.w - 3, VES.top);
+    c.quadraticCurveTo(VES.x + VES.w, VES.top, VES.x + VES.w, VES.top + 3); c.lineTo(VES.x + VES.w, VES.bottom - 6); c.quadraticCurveTo(VES.x + VES.w, VES.bottom, VES.x + VES.w - 6, VES.bottom);
+    c.lineTo(VES.x + 6, VES.bottom); c.quadraticCurveTo(VES.x, VES.bottom, VES.x, VES.bottom - 6); c.lineTo(VES.x, VES.top + 3); c.quadraticCurveTo(VES.x, VES.top, VES.x + 3, VES.top);
+    c.closePath(); c.fill(); c.stroke(); c.restore();
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1.5); p.line(VES.x + 3.5, VES.top + 6, VES.x + 3.5, VES.bottom - 10);   // light on the wall's left edge
     p.stroke(30, 80, 160); p.strokeWeight(2); p.line(inX, wTop, inX + inW, wTop);
+    p.stroke(255, 255, 255, 120); p.strokeWeight(1); p.line(inX + 1, wTop + 2, inX + inW - 1, wTop + 2);
     // body: size grows with its mass; hangs on a string before "Upota", rests on the bottom after it
     const side = 16 + 28 * Math.sqrt(mB), bx = VES.x + VES.w / 2, by = immersed ? inB - side : VES.top - side - 8;
     const sy = Math.max(76, ts(18) + ts(19) + ts(7));         // the string starts below the "kappale … °C" label
     if (!immersed && sy < by - 4) { p.stroke(80); p.strokeWeight(1.5); p.line(bx, sy, bx, by); }
-    p.stroke(40); p.strokeWeight(2); p.fill(tempColor(TB, 255)); p.rect(bx - side / 2, by, side, side, 3);
+    if (immersed) { p.noStroke(); p.fill(0, 0, 0, 40); p.ellipse(bx, inB - 1, side + 10, 5); }   // the body's shadow on the bottom
+    const bc = tempRGB(TB);
+    c.save(); const bg = c.createLinearGradient(bx - side / 2, by, bx + side / 2, by + side);       // the body: its temperature colour, lit from the upper left
+    bg.addColorStop(0, `rgb(${bc.map((q) => mix(q, 255, 0.38)).join(',')})`); bg.addColorStop(0.45, `rgb(${bc.join(',')})`); bg.addColorStop(1, `rgb(${bc.map((q) => mix(q, 0, 0.22)).join(',')})`);
+    c.fillStyle = bg; c.strokeStyle = 'rgb(40,40,40)'; c.lineWidth = 2; c.beginPath(); c.roundRect(bx - side / 2, by, side, side, 3); c.fill(); c.stroke(); c.restore();
+    p.stroke(255, 255, 255, 150); p.strokeWeight(1.5); p.line(bx - side / 2 + 4, by + 3.5, bx + side / 2 - 6, by + 3.5);
     if (immersed && Math.abs(TB - TW) > 0.5) {                 // heat-flow arrows, length ∝ temperature difference
       const out = TB > TW, L = 6 + 22 * Math.abs(TB - TW) / 100, cy = by + side / 2, r = side / 2 + 4;
       for (const dx of [-1, 1]) {
         const a = bx + dx * r, b = bx + dx * (r + L);
-        arrow(out ? a : b, cy, out ? b : a, cy, p.color(200, 40, 40));
+        arrow(out ? a : b, cy, out ? b : a, cy, [200, 40, 40]);
       }
-      arrow(bx, out ? by - 4 : by - 4 - L, bx, out ? by - 4 - L : by - 4, p.color(200, 40, 40));
+      arrow(bx, out ? by - 4 : by - 4 - L, bx, out ? by - 4 - L : by - 4, [200, 40, 40]);
     }
     p.noStroke(); p.textSize(ts(13)); p.textAlign(p.LEFT);
     p.fill(30, 80, 160); p.text(__(`vesi_2`, {tw: tx(TW, 1)}), 20, ts(18));
@@ -118,7 +140,10 @@ new p5((p) => {
 
     // (t, T) chart: both temperatures so far and the equilibrium line
     const X = (t) => CH.x0 + (CH.x1 - CH.x0) * t / T_END, Y = (T) => CH.y0 - (CH.y0 - CH.y1) * (T - lo) / (hi - lo);
-    p.stroke(225); p.strokeWeight(1);
+    // the chart lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(274, 5, 324, 390, 10); }
+    p.noStroke(); p.fill(255); p.rect(274, 4, 324, 390, 10);
+    p.stroke(228); p.strokeWeight(1);
     for (let v = lo + step; v <= hi; v += step) p.line(CH.x0, Y(v), CH.x1, Y(v));
     p.stroke(60); p.strokeWeight(2); p.line(CH.x0, CH.y0, CH.x1, CH.y0); p.line(CH.x0, CH.y0, CH.x0, CH.y1 - 5);
     p.noStroke(); p.fill(60); p.textSize(ts(11)); p.textAlign(p.RIGHT);
@@ -133,32 +158,53 @@ new p5((p) => {
     const nearTop = Y(Teq) < CH.y1 + 0.15 * (CH.y0 - CH.y1);
     const vy = nearTop ? Y(Teq) + ts(30) : Math.min(Y(Teq) + ts(12), CH.y0 - 4), ny = nearTop ? Y(Teq) + ts(14) : vy - ts(16);
     p.noStroke(); p.fill(60); p.textSize(ts(12)); p.text('$T$', CH.x1 + 6, ny); p.text(`$${tx(Teq, 1)}\\,{}^\\circ\\text{C}$`, CH.x1 + 6, vy);
-    curve(TW0, Teq, tAnim, p.color(30, 80, 160)); curve(TB0, Teq, tAnim, p.color(200, 90, 20));
-    p.noStroke(); p.fill(30, 80, 160); p.circle(X(tAnim), Y(TW), 10); p.fill(200, 90, 20); p.circle(X(tAnim), Y(TB), 10);
+    curve(TW0, Teq, tAnim, [30, 80, 160]); curve(TB0, Teq, tAnim, [200, 90, 20]);
+    for (const [col, T] of [[[30, 80, 160], TW], [[200, 90, 20], TB]]) {                          // the present moment: a halo, and a ring that spreads while the clock runs
+      const px = X(tAnim), py = Y(T);
+      p.noStroke(); p.fill(...col, 46); p.circle(px, py, 22);
+      if (running) { const q = (p.millis() % 900) / 900; p.noFill(); p.stroke(...col, 150 * (1 - q)); p.strokeWeight(2); p.circle(px, py, 12 + 22 * q); }
+      p.stroke(255); p.strokeWeight(1.5); p.fill(...col); p.circle(px, py, 10);
+    }
     // legend above the chart
     p.strokeWeight(3); p.stroke(30, 80, 160); p.line(CH.x0 + 70, ts(14), CH.x0 + 94, ts(14)); p.stroke(200, 90, 20); p.line(CH.x0 + 70, ts(14) + ts(18), CH.x0 + 94, ts(14) + ts(18));
     p.noStroke(); p.fill(60); p.textSize(ts(12)); p.text(__('vesi_3'), CH.x0 + 100, ts(14) + ts(4)); p.text(__('kappale_2'), CH.x0 + 100, ts(14) + ts(22));
 
     function curve(T0, Te, tEnd, col) {                        // analytic curve T(t) from 0 to the current time
-      p.stroke(col); p.strokeWeight(3); p.noFill(); p.beginShape();
-      for (let i = 0; i <= 100; i++) { const t = tEnd * i / 100; p.vertex(X(t), Y(Te + (T0 - Te) * (t >= T_END ? 0 : Math.exp(-t / TAU)))); }
-      p.endShape();
+      p.noFill(); p.strokeJoin(p.ROUND);
+      for (const [w, al] of [[9, 46], [3, 255]]) {             // a soft glow under the line, then the line
+        p.stroke(...col, al); p.strokeWeight(w); p.beginShape();
+        for (let i = 0; i <= 100; i++) { const t = tEnd * i / 100; p.vertex(X(t), Y(Te + (T0 - Te) * (t >= T_END ? 0 : Math.exp(-t / TAU)))); }
+        p.endShape();
+      }
     }
   };
 
-  function tempColor(T, a) {                                   // 0 °C blue, 50 °C yellow, 100 °C red
+  function tempRGB(T) {                                        // 0 °C blue, 50 °C yellow, 100 °C red; [r, g, b]
     const u = Math.min(1, Math.max(0, T / 100));
     const c = u < 0.5 ? p.lerpColor(p.color(50, 110, 230), p.color(245, 195, 70), u * 2) : p.lerpColor(p.color(245, 195, 70), p.color(215, 45, 35), u * 2 - 1);
-    c.setAlpha(a); return c;
+    return [p.red(c), p.green(c), p.blue(c)].map(Math.round);
   }
+  // heat-flow arrow from (x1, y1) to (x2, y2): a straight shaft and a sharp filled head on a white edge; the tip marks the
+  // length (the head shrinks with a very short arrow)
   function arrow(x1, y1, x2, y2, col) {
-    p.stroke(col); p.strokeWeight(2.5); p.line(x1, y1, x2, y2);
-    const a = Math.atan2(y2 - y1, x2 - x1), L = 7;
-    p.fill(col); p.noStroke();
-    p.triangle(x2, y2, x2 - L * Math.cos(a - 0.45), y2 - L * Math.sin(a - 0.45), x2 - L * Math.cos(a + 0.45), y2 - L * Math.sin(a + 0.45));
+    const c = p.drawingContext, L = Math.hypot(x2 - x1, y2 - y1), hl = Math.min(8, L * 0.7), hw = hl * 0.5, s = `rgb(${col.join(',')})`;
+    c.save(); c.translate(x1, y1); c.rotate(Math.atan2(y2 - y1, x2 - x1)); c.lineCap = 'butt'; c.lineJoin = 'miter';
+    const head = () => { c.beginPath(); c.moveTo(L, 0); c.lineTo(L - hl, -hw); c.lineTo(L - hl * 0.8, 0); c.lineTo(L - hl, hw); c.closePath(); };
+    c.strokeStyle = 'rgba(255,255,255,0.9)'; c.lineWidth = 5.5; c.beginPath(); c.moveTo(-1, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.lineWidth = 3; c.lineJoin = 'round'; c.stroke();
+    c.strokeStyle = s; c.lineWidth = 2.5; c.beginPath(); c.moveTo(0, 0); c.lineTo(L - hl * 0.8, 0); c.stroke();
+    head(); c.fillStyle = s; c.fill();
+    c.restore();
+  }
+  // gradient fill (raw canvas, inside save/restore so p5's own fill state is untouched) with a thin outline when rounded
+  function grect(x, y, w, h, stops, horiz, r = 4) {
+    const c = p.drawingContext; c.save(); const gr = c.createLinearGradient(x, y, horiz ? x + w : x, horiz ? y : y + h);
+    stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));
+    c.fillStyle = gr; c.strokeStyle = r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
   }
   const fi = (x, d) => x.toFixed(d).replace('.', ',').replace('-', '−');   // Finnish decimal comma and minus sign
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}').replace('-', '−');   // the same inside LaTeX
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC).replace('-', '−');   // page language's decimal sign and the minus sign inside LaTeX
   const fc = (x) => tx(x, x >= 100 ? 0 : 1);                               // heat capacity (J/K), TeX number
   const fq = (x) => (Math.abs(x) >= 1000 ? `${tx(Number((x / 1000).toPrecision(3)), Math.max(0, 2 - Math.floor(Math.log10(Math.abs(x) / 1000))))}\\,\\text{kJ}` : `${tx(x, 0)}\\,\\text{J}`);   // three significant figures, TeX
 });

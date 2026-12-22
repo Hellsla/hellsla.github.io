@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 297ca9a235b33434
-SCOPE: delta numbers from e4698eb90a6f28b3 base 3076572
+CONTENT-HASH: 8535a27ffa2649eb
+SCOPE: delta added-exercise from 297ca9a235b33434 base 7c23a78e2fbb
 
 ## Blocking
-(none)
+None. The previous blocker is fixed: reason 3 and Reasonableness only say gravity is negligible; no figures from L3-02.
 
 ## Polish
-(none)
+- Reason 1 feedback still says "it matches none of the choices": drop the clause.
 
 ## Checked
-- The Kaava/Formula step of the model solutions now starts from the basic principle equation (F = qE, W = qU, energy conservation, Newton's laws, Coulomb) and derives the result row by row; each row follows from the previous one.
-- The derivations match the Principle step above them; no step is skipped and no new symbol appears without explanation.
-- Re-broken aligned rows keep numbers, signs and units unchanged; no task, data, level or answer changed.
-- Split solution and model-answer paragraphs read more easily, text unchanged in substance.
-- Rows are short, so they stay readable at 360 px.
+- F = 8.2e-8 N recomputed; wrong choices (r exponent -9, -10, cm) name a real slip with the consequence; roundings to 10^-11, 10^-9, 10^-3 correct.
+- Reasons (no square 4.4e-18 N, gravity, 1 C each 3.2e30 N) are genuine; each feedback repairs.
+- Matches the fi set in numbers; English clear, question last.
+- Solution staged and followed step by step; acceleration check 9e22 m/s² holds.

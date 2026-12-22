@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 88f5953f2459f695
+CONTENT-HASH: 755ee7fbf6e87d9d
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json (virhe, prompt) — "laskee yläpäästään suljetun urkupillin perustaajuuden" is garbled — "Opiskelija laskee suljetun urkupillin perustaajuuden päässään. Pillin pituus on ..."
-- lesson.md (Ilmapatsas putkessa, avoin putki) — "Putkeen mahtuu silloin taas n puolikasta" — "taas" is unclear to an S2 reader — "Putkeen mahtuu silloin n puolikasta aallonpituutta, kuten kielelle."
-- inquiry.json (ennuste-1) — the prompt gives the fundamental (100 Hz), so a student can win by "kaksinkertainen" without the standing-wave reasoning. The experiment can still refute the wrong options (150 Hz and 50 Hz give about 1 mm), so this is not blocking. Optionally make the justification prompt ask "montako puolikasta aallonpituutta kieleen mahtuu?".
-- sim at 390 px (fy5-13-sim-390.png) — the string picture is cropped at the left edge, so the vibrator is half hidden. It is not needed to answer, but the sim looks cut off.
-- lesson.md (Ydinajatus) — one paragraph, "Aalto ja sen heijastus", is about 115 words and ends with an unexplained "Summa ei näytä etenevältä aallolta". Consider a short sentence that says what the sum does look like.
+- inquiry.json ennuste-1 / ennuste-2 feedback — the feedback cites model values at 150 Hz and 50 Hz (ennuste-1) and 150 Hz (ennuste-2) that the student need not have recorded (the experiments ask for only one in-between frequency; koe-2 names 200 and 400 Hz only) — add "kirjaa myös 150 Hz" to the experiment intros, or word the feedback so that it does not need that value.
+- inquiry.json ennuste-1 — the prompt gives the first resonance (100 Hz) and the answer is the doubling, so the wrong options are weak. A prediction asking for the 3-loop frequency or a half-length string would be argued about more.
+- inquiry.json virhe — "yläpäästään suljetun urkupillin" is unclear. Fix: "toisesta päästä suljetun urkupillin".
+- inquiry.json virhe, second option — "ääni kulkee pillin edestakaisin, joten nopeus kerrotaan kahdella" is an implausible distractor; use the real confusion "suljetulle pillille käytetään samaa kaavaa v/(2L) kuin avoimelle".
+- inquiry.json koe-3 (optional) — compare only to koe 2 in words; add the ratio "f_2 = 2f_1 vs 3f_1" to the intro so the contrast with the closed pipe is made visible.
 
 ## Checked
-- Learning path: prerequisites (v = fλ, reflection, superposition) are named with chapters. The hook question is answered by the experiments and the formulas, and the goals (nodes and antinodes, natural frequencies of string and pipe) are covered with no extras.
-- Predictions: both can be refuted by the model (peak 16,7 mm against about 1 mm). Each wrong option's feedback repairs its misconception, and the right options name the evidence.
-- Experiments: locked parameters, the varied quantity and min 3 are sensible. The sim shows the peaks emerging from the boundary conditions (the natural frequencies are not typed in), so it is not a simulation for show.
-- Lesson form: the figures (superposition, nodes, string, pipes) are legible in captures 4–7 and come right after their paragraphs. Every formula has its symbols named. The example has seven stages with the check, and the steps are in order and follow the Finnish.
-- Misconception section covers lambda = L and the 2f₁ mistake for a closed pipe. The transfer task (didgeridoo) has three hints and mistake feedback with real wrong values.
-- Checks: the concept check has misconception-based distractors, the numeric check has mistake feedback, and the explain criteria are observable and match the question. The exit ticket tests the core idea.
-- Selkeä suomi: sentences are short, terms (ilmapatsas, oktaavi, resonanssi) are explained at first use, and the glossary terms match. Numbers with units are in LaTeX.
-- Phone: 390 px sim controls and readout are clear. The 1280 px lab layout puts the sim beside the experiments in one column of tasks.
-- Not judged: the exercise set (reviewed apart).
+- Path: prior lessons (reflection, superposition, v = fλ) are named; the hook (jump rope) is answered in the reflection and the theory; slot goals (solmut, kuvut, string and air column) are covered without extras.
+- Predictions: two, each refutable by its experiment (min 3 frequencies); the options carry misconception-based feedback (λ = L, even multiples, 3/2 ratio).
+- Simulation: its values emerge from boundary conditions (eigenfrequencies are not input); the graph of points shows resonance peaks; model values are called model values; the model limits (damping, no end correction) are stated.
+- Locked parameters and the one varied one (f) make experiments 1 and 2 controlled; the conclusion's model answer matches the data (100/200/300 Hz; 100/300/500 Hz).
+- Figures: hero, superposition, solmut, kieli, putket and the four option figures are legible in the 390 px captures; the descriptions give the data but not the answer to the predictions.
+- Worked example: seven stages, one step per stage, with a sanity check; it does not repeat the transfer task (didgeridoo).
+- Misconception section and exit ticket test the core idea (λ = 2L, closed pipe odd harmonics); the answers are consistent with the lesson (4 nodes, 3 antinodes).
+- Finnish: readable at easy level; terms match the glossary; case after number + unit is correct.
+- Phone: the simulation fits at 390 px, the controls and readout are readable; at 1280 px the lab sits beside the experiments. Workload is about one lesson (optional items marked).
+- Exercises were not judged (a separate review).

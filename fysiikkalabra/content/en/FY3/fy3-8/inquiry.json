@@ -389,21 +389,30 @@
       "id": "check-c2",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "2. The hole warms up",
       "prompt": "A steel plate has a round hole. The plate is heated evenly. What happens to the diameter of the hole?",
       "choices": [
         {
           "text": "The hole gets smaller, because the metal expands and fills the hole from its edges.",
+          "figure": "fy3-8/opt-hole-smaller",
           "feedback": "This is a common idea, but the hole is not metal that could expand. Every distance in the plate grows in the same proportion, including the distance between opposite edges of the hole, so the diameter of the hole grows."
         },
         {
           "text": "The hole stays the same, because the expansion only affects the outer dimensions of the plate.",
+          "figure": "fy3-8/opt-hole-same",
           "feedback": "The expansion is not limited to the outer edges. The gap between particles grows everywhere, so the distance between the edges of the hole grows too. Otherwise the pattern of the plate would not stay the same shape."
         },
         {
           "text": "The hole gets bigger, because all the dimensions of the plate grow in the same proportion, as when a picture is enlarged.",
+          "figure": "fy3-8/opt-hole-larger",
           "correct": true,
           "feedback": "Correct. When the plate warms up, all the distances between its points grow in the same proportion, including the diameter of the hole. That is why a hot ring fits on a shaft and shrinks tightly onto it as it cools."
+        },
+        {
+          "text": "The hole becomes oval, because the plate expands more horizontally than vertically.",
+          "figure": "fy3-8/opt-hole-oval",
+          "feedback": "Even heating expands the plate in every direction in the same proportion, so all distances grow by the same factor and the shape does not change. A round hole stays round, but its diameter grows."
         }
       ]
     },

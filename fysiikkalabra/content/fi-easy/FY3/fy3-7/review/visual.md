@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1c1547d91593a830
+CONTENT-HASH: 5ba9c840c98e91de
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Kaava paragraph — "Vakiopaineessa puhtaan aineen lämpötila ei muutu" is correct and fluent. In the same paragraph the units "(J)", "(J/kg)" and "(kg)" are plain text. This is old, untouched text, so it is not a finding for this delta. If the paragraph is edited again, set them as maths.
+- [Minor] fy3-7 simulation canvas — the pale glass reflections and the plot-area shadow are subtle at 390 px; fine, no change needed unless the teacher wants stronger contrast.
 
 ## Checked
-- Both changed passages, in the fi-easy captures: fy3-7-theory-1280-1 (Ydinajatus: "Kaasussa hiukkaset liikkuvat vapaasti ja ovat enimmäkseen kaukana toisistaan") and fy3-7-theory-1280-3 (Kaava paragraph: "puhtaan aineen lämpötila"). Both read naturally and agree with the glossary terms and the micro model figure, whose gas particles are drawn far apart.
-- Layout around the changes: fy3-7-theory-1280-2, fy3-7-fig-2-390 (micro model) and fy3-7-intro-1280. The paragraph breaks are unchanged, the figures sit beside their paragraphs, and nothing is clipped or overflowing.
-- I did not open the other captures, because the diff does not touch them.
+- delta (sim.js graphics only): opened sim-1280 (t0), sim-t50-1280 (water heating), sim-t100-1280 (boiling, steam and bubbles), sim-t25-390 (ice and water melting), lab-1280 (sim beside the experiments).
+- Gradients, glass, ice cubes, heater halo, thermometer and the chart panel with its glow line and moving-point halo render cleanly. Labels (jää, vesi, vesi ja höyry, kuumennin 1000 W, 0 °C reading, kiehuu 1130 s, sulaa 167 s) stay legible and unclipped. Temperature colours stay blue to red. The data curve is clearly distinct from the pale ghost curve. Axes and units are intact. Layout is unchanged; nothing overflows at 390 px.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -442,11 +442,55 @@ def sign():
     f.tex(ex - 100, (hy + ay) / 2 - 62, r"\text{vaijeri}", "middle")
     return f.svg()
 
-FIGURES = {"hero": hero, "pari": couple, "kaatuu": tipping, "lankku": kaava_plank, "komponentit": components, "hirsi": log_fbd,
+# --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
+from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
+from fbd import FORCE, VELOCITY, NET
+
+
+# Ennuste 1: the same plank, G down from its middle and N1, N2 up under the supports (support 1 far, support 2 near the middle);
+# the options differ only in the lengths of the two support-force arrows (scale: G = 120 units).
+def _opt_support(fid, label, l1, l2):
+    f = Fig(fid, 300, label, width=400, size=26)
+    f.rect(40, 100, 320, 30, SAND_LIGHT, GRAIN, 2.5)
+    f.circle(200, 115, 5, INK)
+    f.arrow(200, 130, 200, 250, FORCE, 4, 16)
+    f.tex(222, 232, r"\overline{G}", "start", FORCE)
+    for x, ln, name in ((80, l1, r"\overline{N}_1"), (250, l2, r"\overline{N}_2")):
+        f.arrow(x, 130 + ln, x, 130, FORCE, 4, 16)
+        f.tex(x + 14, 130 + ln - 4, name, "start", FORCE)
+    return f.svg()
+
+
+def opt_support_equal():
+    return _opt_support("fy52-opt-eq", "Vaihtoehto: lankku, jonka keskeltä lähtee paino G alas ja jonka alapintaan tukien kohdalla osoittavat ylös tukivoimat "
+                        "N1 ja N2. Tukivoimat ovat yhtä pitkät, kumpikin puolet painon nuolen pituudesta.", 60, 60)
+
+
+def opt_support_moved():
+    return _opt_support("fy52-opt-moved", "Vaihtoehto: lankku, jonka keskeltä lähtee paino G alas ja jonka alapintaan tukien kohdalla osoittavat ylös tukivoimat "
+                        "N1 ja N2. Keskikohtaa lähempänä olevan tuen voima N2 on pidempi kuin kauempana olevan tuen voima N1; yhteensä ne ovat yhtä pitkät kuin paino.", 35, 85)
+
+
+def opt_support_far():
+    return _opt_support("fy52-opt-far", "Vaihtoehto: lankku, jonka keskeltä lähtee paino G alas ja jonka alapintaan tukien kohdalla osoittavat ylös tukivoimat "
+                        "N1 ja N2. Kauempana keskikohdasta olevan tuen voima N1 on pidempi kuin lähempänä olevan tuen voima N2; yhteensä ne ovat yhtä pitkät kuin paino.", 85, 35)
+
+
+def opt_support_both():
+    return _opt_support("fy52-opt-both", "Vaihtoehto: lankku, jonka keskeltä lähtee paino G alas ja jonka alapintaan tukien kohdalla osoittavat ylös tukivoimat "
+                        "N1 ja N2. Tukivoimat ovat yhtä pitkät ja kumpikin pidempi kuin puolet painon nuolen pituudesta.", 78, 78)
+
+
+FIGURES = {"opt-equal": opt_support_equal, "opt-moved": opt_support_moved, "opt-far": opt_support_far, "opt-both": opt_support_both,
+           "hero": hero, "pari": couple, "kaatuu": tipping, "lankku": kaava_plank, "komponentit": components, "hirsi": log_fbd,
            "virhe": error_plank, "lauta": board_scene, "lauta-voimat": board_fbd, "keinu-voimat": seesaw_fbd,
            "hylly": shelf, "kyltti": sign}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-equal": "safe: one option of Ennuste 1 (equal support forces), no verdict",
+    "opt-moved": "safe: one option of Ennuste 1 (the nearer support carries more), no verdict",
+    "opt-far": "safe: one option of Ennuste 1 (the farther support carries more), no verdict",
+    "opt-both": "safe: one option of Ennuste 1 (both support forces larger), no verdict",
     "pari": "reveals: a couple turns a body although the forces cancel",
     "kaatuu": "reveals: the tall box tips because its plumb line misses the base",
     "lankku": "reveals: the support nearer the centre of mass carries more",

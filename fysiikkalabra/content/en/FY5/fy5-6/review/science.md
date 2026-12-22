@@ -1,16 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 39b3aef8df7e920f
+CONTENT-HASH: bfd2b75276935490
 
 ## Blocking
 
 ## Polish
-- lesson.md:35: the paragraph now limits the returning, elliptical path to a speed only "slightly" above the circular speed, but it does not say what happens at a much higher speed (at or above $\sqrt{2}$ times the circular speed the body does not return). This is acceptable at this level because escape is outside the slot's central contents. One clause ("at a much higher speed it would leave the Earth for good") would close the gap if it is wanted.
-- (carried from the previous report) the 3,0 km/s / 4,0 h block names no central body; its radius ≈ 6880 km is not a possible Earth orbit.
+- inquiry.json:153 — "*Launch* sends the satellite from the highest point of its orbit": true only below the circular speed; above it (e.g. 8.00 km/s in koe-1) the launch point is the lowest point of the orbit (hmax 1700 km) — write "from the top of the picture" (or "from the launch point").
+- inquiry.json:390 — "almost four times the correct speed": 30.8/7.66 = 4.02, slightly more than four; lesson.md (Common misconception) says "four times" — write "about four times".
+- inquiry.json:490 — "at the highest point of its orbit" for a circular orbit means the top of the drawing; "at the top of its orbit in the drawing" avoids reading it as an altitude extremum.
 
 ## Checked
-- Diff lesson.md:35, "higher" → "slightly higher": now correct physics. Between the circular speed and escape speed ($\sqrt{2}\,v_\text{c}$) a horizontal launch gives an ellipse with its periapsis at the launch point, so the body rises and comes back. Without "slightly", the old sentence wrongly said that every higher speed returns (a B-type missing condition, now fixed).
-- The lower-speed half is unchanged and right: the launch point is the apoapsis, the body descends and returns to the launch altitude, or hits the Earth if the speed is much too low.
-- Consistent with the surrounding text (line 33, the speed "just right" for a circle), with the inquiry prediction at inquiry.json:53 (a slightly lower speed), and with the sim experiment's reasoning at inquiry.json:216 (at 7,68 km/s the highest altitude rises to about 432 km and the body returns).
-- The changed pictures and figure-only edits are teacher-approved figures (category teacher-figure). Their physics was not re-judged.
-- No later-course physics and no angular quantities were added.
-- Hash with --lang en was recomputed at the start and the end: 39b3aef8df7e920f both times.
+- Own script (RK4 integration and analytic apsides, not the lesson's code): 7.00 km/s crashes; 7.60 → hmin 154.9 km, T 89.9 min; 7.67 → 396.4/400 km, T 92.4 min; 7.68 → hmax 431.8 km; 8.00 → hmax 1700 km; all feedback, the koe-1 solution and the conclusion model answer agree.
+- Worked example: r = 6.791·10⁶ m, v = 7659.7 m/s, T = 5570.6 s = 92.8 min; √(gR) = 7.91 km/s; error h-for-r 30.8 km/s (31.6 at 400 km) correct.
+- Weightlessness: g(420 km) = 8.64 m/s² (88 %), 605 N vs 687 N; definition matches glossary (support force zero, weight acts); centrifugal-force rebuttal mechanism right.
+- Data/interpret: v_GPS 3.874 km/s (model 3.873), mistakes 2.94 and 232 reproduce their errors; ISS 7.65, geo 3.07 km/s; geostationary h 35 786 km ("about 35 800").
+- Transfer (Hubble) r = 6915 km, h = 544 km, v 7.59 km/s; check 2 M_Mars = 6.43·10²³ kg, the 7.39 h mistake 6.89·10²³; unit derivation correct; unknowns solved symbolically first.
+- vr graph to scale: curve start (6371 km, 7.91), end (44 900 km, 2.98) and ISS/GPS/geo points match pixel positions within 1 px.
+- Circular-model conditions stated (central mass ≫, only central gravity, exact circular speed); Earth 3.3 %, Moon 11 %, Halley ratio 60; Moon 1.023 vs 1.018 km/s with the common-centre-of-mass cause correct (√(1+1/81) gives 1.024).
+- Predictions: one correct option each, distractor feedback physically right; experiments isolate v (h, m locked) and m (h, v locked); simState gives hmin, hmax, T, F at those values.
+- sim.js: velocity Verlet with a = −γM r̄/r³, constants as stated, revolution by swept angle, crash/escape handled; limits (no drag, no other bodies, Earth fixed, Moon-distance test body) said in the model box; escape from 2000 km above 9.76 km/s ends as 'pois', not a false orbit.
+- FBDs (paino figure, tarkistus-3 model answer): weight only in orbit, N = 0, acceleration separate in orange; no centrifugal or tangential force; scope inside FY5 (no ω, no Kepler, no potential energy).

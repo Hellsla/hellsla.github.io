@@ -9,3 +9,14 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-11-23T12:20Z	fy4-4	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	139318	8	1271	101094	36945	44050	4	13	7		0.1253	transcript	d74beb965b24
 2026-11-23T12:20Z	fy4-4	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	138725	8	1442	100564	36711	43927	4	15	7		0.1263	transcript	e57f7ccaf622
 2026-11-23T12:20Z	fy4-4	FY4	orchestrator	orchestrate	claude-sonnet-5-5		session	1	5824367	118	13418	5681550	129281	155669	46	1308	42		1.7879	transcript	ce8b0821eed9
+2026-12-10T09:28Z	fy4-4	FY4	orchestrator	orchestrate	claude-sonnet-5-5		session	2	43318758	363	139264	42833998	345133	370367	155	15910	132		11.3407	transcript	d3cde2a97f05
+2026-12-18T12:27Z	fy4-4	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	296802	16	2819	227784	66183	66504	7	308	10		0.2392	transcript	ed473c586767
+2026-12-18T12:27Z	fy4-4	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	212356	12	2328	154228	55788	56067	6	300	8		0.1936	transcript	f64b7531e8be
+2026-12-18T12:27Z	fy4-4	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	747851	24	4418	657659	85750	86088	12	333	13		0.6487	transcript	11282fe3af61
+2026-12-18T12:27Z	fy4-4	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	961971	26	7884	857484	96577	96898	13	367	17		0.8122	transcript	4ea6f817c095
+2026-12-18T12:27Z	fy4-4	FY4	science-reviewer	review	claude-opus-5-5	medium	full	1	870772	26	7423	774089	89234	89550	13	361	15		0.7496	transcript	161e7b120d3a
+2026-12-18T12:27Z	fy4-4	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	159015	14	2167	119630	37204	37487	6	300	10		0.1386	transcript	948fc6786d47
+2026-12-18T12:27Z	fy4-4	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	135637	14	1882	104539	29202	29470	6	301	9		0.1128	transcript	b87d4c5db20f
+2026-12-18T12:27Z	fy4-4	FY4	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	201312	14	2022	148201	51075	51427	6	301	7		0.1776	transcript	a7e099abcc75
+2026-12-18T12:27Z	fy4-4	FY4	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	100984	10	1983	72047	26944	28137	5	296	9		0.1016	transcript	dfa48d05db73
+2026-12-18T12:27Z	fy4-4	FY4	orchestrator	orchestrate	claude-fable-5-2		session	1	30418037	213	114424	29949701	353699	428304	105	8809	134		20.2847	transcript	d73beb194487

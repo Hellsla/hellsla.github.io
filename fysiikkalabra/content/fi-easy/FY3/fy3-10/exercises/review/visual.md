@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4dcd16ae4771e4ad
+CONTENT-HASH: 37ae6d8a6964846e
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] none.
+- [Minor] solutions.md fy3-10-L2-10 Arvio päässä — "n ≈ 4·10^3 mol, joten n ≈ 4·10^3 mol" repeats itself; drop the second half (carried from the earlier report).
 
 ## Checked
-- fy3-10-open-exercises-L3-1280-4 (task 12-21, (1 bar = 100 kPa)) and L2-1280-1 (opened at readable size, 1280 px, solutions open). The merged equation is one formula with "=" set in the maths font and spaced correctly, on one line, nothing clipped.
-- Delta is only "$a$ = $b$" merged into "$a = b$"; words and numbers unchanged.
+- Delta: fy3-10-L2-10 reasons and feedback (fy3-10-open-exercises-L2-1280-12): the changed feedback line now has no number, so the unit doubt is gone; layout and the solution block unchanged and fine.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

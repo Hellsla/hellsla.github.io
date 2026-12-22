@@ -1,0 +1,80 @@
+{
+ "v": 1,
+ "nimi": "Direct substitution",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "kavelija": "A walker covers ${{s}}\\,\\text{m}$. It takes ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$.",
+    "juoksija": "A runner covers ${{s}}\\,\\text{m}$. It takes ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$.",
+    "pyorailija": "A cyclist covers ${{s}}\\,\\text{m}$. It takes ${{t}}\\,\\text{s}$. The formula for speed is $v=\\dfrac{s}{t}$."
+   },
+   "kysymys": "Calculate the speed in $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $s={{s}}\\,\\text{m}$, $t={{t}}\\,\\text{s}$. Asked: the speed $v$ in $\\text{m/s}$.",
+    "**Principle.** When the formula is known and all values are given, the quantity follows by substitution. The units must fit together before calculating.",
+    "**Formula.** $v=\\dfrac{s}{t}$",
+    "**Conversions.** None needed: the distance is in metres and the time in seconds.",
+    "**Substitution.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\,\\text{s} }$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $v\\,t\\approx{{s}}\\,\\text{m}$."
+   ]
+  },
+  "nopeus-min": {
+   "tilanne": {
+    "kavelija": "A walker covers ${{s}}\\,\\text{m}$. It takes ${{t}}\\,\\text{min}$. The formula for speed is $v=\\dfrac{s}{t}$.",
+    "juoksija": "A runner covers ${{s}}\\,\\text{m}$. It takes ${{t}}\\,\\text{min}$. The formula for speed is $v=\\dfrac{s}{t}$."
+   },
+   "kysymys": "Calculate the speed in $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $s={{s}}\\,\\text{m}$, $t={{t}}\\,\\text{min}$. Asked: the speed $v$ in $\\text{m/s}$.",
+    "**Principle.** When the formula is known and all values are given, the quantity follows by substitution. The units must fit together before calculating.",
+    "**Formula.** $v=\\dfrac{s}{t}$",
+    "**Conversions.** The time is in minutes but the speed is wanted in $\\text{m/s}$: $1\\,\\text{min}=60\\,\\text{s}$, so $t={{t}}\\cdot60\\,\\text{s}$.",
+    "**Substitution.** $v=\\dfrac{ {{s}}\\,\\text{m} }{ {{t}}\\cdot60\\,\\text{s} }$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $v\\cdot60\\,t\\approx{{s}}\\,\\text{m}$."
+   ]
+  },
+  "tiheys": {
+   "tilanne": {
+    "neste": "A liquid sample has mass ${{m}}\\,\\text{kg}$ and volume ${{V}}\\,\\text{m}^{3}$. The formula for density is $\\rho=\\dfrac{m}{V}$.",
+    "kappale": "A body has mass ${{m}}\\,\\text{kg}$ and volume ${{V}}\\,\\text{m}^{3}$. The formula for density is $\\rho=\\dfrac{m}{V}$."
+   },
+   "kysymys": "Calculate the density in $\\text{kg/m}^{3}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $V={{V}}\\,\\text{m}^{3}$. Asked: the density $\\rho$ in $\\text{kg/m}^{3}$.",
+    "**Principle.** When the formula is known and all values are given, the quantity follows by substitution. The units must fit together before calculating.",
+    "**Formula.** $\\rho=\\dfrac{m}{V}$",
+    "**Conversions.** None needed: the mass is in kilograms and the volume in cubic metres.",
+    "**Substitution.** $\\rho=\\dfrac{ {{m}}\\,\\text{kg} }{ {{V}}\\,\\text{m}^{3} }$",
+    "**Answer.** $\\rho={{a}}\\,\\text{kg/m}^{3}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\rho V\\approx{{m}}\\,\\text{kg}$."
+   ]
+  },
+  "massa-litra": {
+   "tilanne": {
+    "neste": "A tank holds ${{V}}\\,\\text{L}$ of a liquid with density ${{r}}\\,\\text{kg/m}^{3}$. The formula for density is $\\rho=\\dfrac{m}{V}$.",
+    "kevyt": "A box holds ${{V}}\\,\\text{L}$ of a light material with density ${{r}}\\,\\text{kg/m}^{3}$. The formula for density is $\\rho=\\dfrac{m}{V}$."
+   },
+   "kysymys": "Calculate the mass of the material in $\\text{kg}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\rho={{r}}\\,\\text{kg/m}^{3}$, $V={{V}}\\,\\text{L}$. Asked: the mass $m$ in $\\text{kg}$.",
+    "**Principle.** When the formula is known and all values are given, the quantity follows by substitution. The units must fit together before calculating.",
+    "**Formula.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ m=\\rho V$",
+    "**Conversions.** The volume is in litres but the density uses $\\text{m}^{3}$: $1\\,\\text{L}=0.001\\,\\text{m}^{3}$, so $V={{V}}\\cdot0.001\\,\\text{m}^{3}$.",
+    "**Substitution.** $\\begin{aligned}m&={{r}}\\,\\text{kg/m}^{3}\\\\&\\cdot{{V}}\\cdot0.001\\,\\text{m}^{3}\\end{aligned}$",
+    "**Answer.** $m={{a}}\\,\\text{kg}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** One cubic metre of the material would have a mass of ${{r}}\\,\\text{kg}$. The volume is only litres, so the mass must be much smaller: ${{a}}\\,\\text{kg}$ is."
+   ]
+  }
+ },
+ "virheet": {
+  "nopeus-kerrottu": "The product of distance and time is not a speed. Speed is distance divided by time: $v=s/t$.",
+  "nopeus-kaanteinen": "The result is the reciprocal of the speed. Speed is distance divided by time, not time divided by distance.",
+  "nopeus-min-ei-muunnosta": "The result is in $\\text{m/min}$. Convert the time to seconds: $1\\,\\text{min}=60\\,\\text{s}$, so the denominator is $60\\,t$.",
+  "nopeus-min-kerrottu-60": "The factor 60 went the wrong way. Minutes become seconds by multiplying the time by 60, and that goes in the denominator: $v=s/(60\\,t)$.",
+  "tiheys-kaanteinen": "The result is the reciprocal of the density. Density is mass divided by volume: $\\rho=m/V$.",
+  "massa-litra-ei-muunnosta": "The volume is still in litres. Convert it to cubic metres: $1\\,\\text{L}=0.001\\,\\text{m}^{3}$.",
+  "massa-litra-jaettu-100": "The conversion factor is wrong. One litre is $0.001\\,\\text{m}^{3}$, not $0.01\\,\\text{m}^{3}$."
+ }
+}

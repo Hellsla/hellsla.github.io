@@ -15,7 +15,10 @@
     "sulamislämpö",
     "höyrystymislämpö",
     "lämpenemiskäyrä",
-    "faasikaavio"
+    "faasikaavio",
+    "kylläisen höyryn paine",
+    "suhteellinen kosteus",
+    "kastepiste"
   ],
   "sim": true,
   "image": false

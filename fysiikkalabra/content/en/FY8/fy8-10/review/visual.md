@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2d3f80de5e49098b
-SCOPE: delta teacher-figure,wording from b1db32b9d8d7435a base bc5574c
+CONTENT-HASH: 787517b73dda5356
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, graph paragraph and Common misconception — the new clause "when the numbers of protons and neutrons do not change (fission, fusion, alpha decay)" is a long parenthetical in an already long sentence; consider two sentences: "This holds when the numbers of protons and neutrons do not change, as in fission, fusion and alpha decay. Then, when the nuclei formed are more tightly bound, ..."
+- [Minor] Ennusta option graphs (carried from the previous report): the beige box behind the axis-title letter reads as a stray highlight on a white card; consider a transparent label background.
 
 ## Checked
-- Opened fy8-10-fig-4-390 (binding energy per nucleon graph beside the changed paragraph): axes, units, labelled nuclei and fusion/fission arrows legible, unchanged.
-- Opened fy8-10-theory-1280-3: formulas and the graph's figure row render correctly; layout intact around the edited paragraph. The "Stop and think" card and equation blocks are aligned.
-- Delta covers the reworded graph paragraph, the Stop and think task text and the Common misconception text: new wording is fluent, terms consistent, quantities in LaTeX.
+- Delta (sim.js: decimal sign now follows the page language). Opened fy8-10-sim-1280, fy8-10-sim-390, fy8-10-lab-1280 and fig-1-390 (the teacher figure).
+- The English readout, balance labels and graph labels all use a decimal point (4.002603 u, 28.30 MeV, 7.074 MeV, Δm = 0.030377 u). Units are upright with a thin space, and the LaTeX labels (E_B/A, Z m_H + N m_n, m_atom) render cleanly.
+- Layout survived at 390 px (stacked) and 1280 px (beside the experiments): nothing clipped, no overflow.
+- Figure 1 (balance with emitted energy) is legible and consistent with the style.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

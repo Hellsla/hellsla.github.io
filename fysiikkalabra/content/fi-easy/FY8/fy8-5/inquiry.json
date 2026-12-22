@@ -76,6 +76,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: kuinka kaukana ytimestä?",
       "justify": true,
       "reveal": {
@@ -86,19 +87,23 @@
       "choices": [
         {
           "text": "Kaikki etäisyydet ovat samat, yhtä suuret kuin Bohrin radan säde.",
+          "figure": "fy8-5/opt-piikki",
           "feedback": "Mallin arvot kumoavat tämän: etäisyydet vaihtelevat lähes nollasta yli $0{,}2\\,\\text{nm}$:iin. Elektronilla ei ole rataa. Etäisyys $0{,}053\\,\\text{nm}$ on vain yleisin etäisyys."
         },
         {
           "text": "Etäisyydet vaihtelevat, ja yleisin niistä on noin $0{,}05\\,\\text{nm}$.",
+          "figure": "fy8-5/opt-kumpu",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä. Histogrammin korkein pylväs on noin $0{,}05\\,\\text{nm}$:n kohdalla, mutta osumia on paljon myös lähempänä ja kauempana. Bohrin radan säde $0{,}053\\,\\text{nm}$ on aaltomallissa yleisin etäisyys, ei kulkureitti."
         },
         {
           "text": "Yleisin etäisyys on lähes nolla, koska pilvi on tihein ytimen kohdalla.",
+          "figure": "fy8-5/opt-laskeva",
           "feedback": "Mallin arvot kumoavat tämän: aivan ytimen lähellä osumia on vähän. Pilvi on tihein ytimen kohdalla, mutta pieneen palloon ytimen ympärillä mahtuu vähän tilavuutta. Kauempana oleviin pallokuoriin mahtuu enemmän. Yleisin etäisyys on siksi noin $0{,}05\\,\\text{nm}$."
         },
         {
           "text": "Etäisyydet jakautuvat tasaisesti nollan ja suurimman mitatun etäisyyden välille.",
+          "figure": "fy8-5/opt-tasainen",
           "feedback": "Mallin arvot kumoavat tämän. Histogrammissa on selvä huippu noin $0{,}05\\,\\text{nm}$:n kohdalla, ja kauempana osumia on yhä vähemmän."
         }
       ]

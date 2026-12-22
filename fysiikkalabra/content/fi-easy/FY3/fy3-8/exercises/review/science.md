@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ccb612016d41f41b
+CONTENT-HASH: 20cdd746575dd971
+SCOPE: delta added-exercise from ccb612016d41f41b base 59cea5741c08
 
 ## Blocking
 
 ## Polish
-- solutions.md:263–267 (L3-04): $\Delta T_\text{talvi}$ is defined only in the Taulukon lukeminen line. Repeating it under the Kaava block would make the sign of $g_\text{max} = g_\text{raja} - \alpha l_0\Delta T_\text{talvi}$ self-evident. This item is carried over from the last round.
-- exercises.json L3-04 (`answer` 13.2, `tolerance` 0.03): the checker accepts about $12{,}8$ to $13{,}6\,\text{mm}$. A student who enters the safe rounded value $14\,\text{mm}$ that the Vastaus recommends is marked wrong. The stored value was kept by instruction, so this is not blocking. A fix would be a task sentence asking for the computed value, or a tolerance that includes 14.
+- exercises.json:331 (fy3-8-L2-11) — a 1 km rail is in reality either jointed (25 m lengths) or welded and restrained, so it does not lengthen freely by half a metre. The answer is the free expansion $\alpha l_0\Delta T$ (a level-fitting C simplification). Optionally add "jos kisko pääsisi laajenemaan vapaasti" to the task, as the lesson's example states it ("Kansi saa laajentua vapaasti").
+- exercises.json (L2-11, option $10^{1}$ feedback) — "Taulukon potenssi" refers to a table, but the task gives $\alpha$ directly. "Annetun kertoimen potenssi" would fit better.
 
 ## Checked
-- The diff (solutions.md:275 Vastaus) restores the safe rounding: "alaraja pyöristetään ylöspäin: vähintään $14\,\text{mm}$". The statement that the results hold to two figures now has the explicit exception for the lower limit. This resolves the previous Blocking item and agrees with the guardrail that a "vähintään" value is rounded up.
-- Recomputed: $g_\text{min} = 12\cdot10^{-6}\cdot25{,}0\cdot44 = 13{,}2\,\text{mm}$ and $g_\text{max} = 30 - 12{,}0 = 18{,}0\,\text{mm}$. Both agree with answers.py and with `answer` 13.2.
-- A $13\,\text{mm}$ gap would close at $51{,}3\,{}^\circ\text{C} < 52\,{}^\circ\text{C}$, which is unsafe. A $14\,\text{mm}$ gap closes at $54{,}7\,{}^\circ\text{C} > 52\,{}^\circ\text{C}$, which is safe. So 14 mm is the correct two-figure minimum.
-- $g_\text{max} = 18\,\text{mm}$ as an upper limit needs no rounding, because 18,0 is exact to two figures.
-- Mallivastaus c) is unaffected: $13{,}2 < 15 < 18\,\text{mm}$, the summer margin is $1{,}8\,\text{mm}$, and the winter gap is $27\,\text{mm} < 30\,\text{mm}$.
-- The hash was the same at the start and the end (ccb612016d41f41b).
+- Added fy3-8-L2-11 only (delta). $\Delta l = \alpha l_0\Delta T$ with $\Delta T = 40\,\text{K} < 100\,\text{K}$, so the condition the Periaate states is met.
+- I recomputed it in one script: $\Delta l = 12\cdot10^{-6}\cdot1000\cdot40 = 0{,}48\,\text{m}$, so $10^{0}\,\text{m}$. $\Delta T = 30\ldots50\,\text{K}$ gives $0{,}36\ldots0{,}60\,\text{m}$, the same decade. This agrees with answers.py.
+- Distractors: no $\Delta T$ gives $0{,}012$ ($10^{-2}$), $4\,\text{K}$ gives $0{,}048$ ($10^{-1}$), and $\alpha = 12\cdot10^{-5}$ gives $4{,}8\,\text{m}$ ($10^{1}$). Each slip lands on its option. The reason with $313\,\text{K}$ gives $3{,}76 \approx 3{,}8\,\text{m}$. Exactly one correct option and one correct reason.
+- The solution itself flags that the head estimate rounded to powers of ten is off by a factor of ten and recomputes the value. Honest and correct.
+- Järkevyys: $\alpha l_0 = 1{,}2\,\text{cm/K}$, "noin $1\,\text{cm}$". Correct.
+- The hash was the same at the start and the end.

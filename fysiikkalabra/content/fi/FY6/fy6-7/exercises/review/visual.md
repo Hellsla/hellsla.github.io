@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 78866b2922922eef
-SCOPE: delta wording from 8999366fea1ff628 base b51c6db
+CONTENT-HASH: 0508d90b39a449f8
 
 ## Blocking
 (none)
@@ -9,9 +8,9 @@ SCOPE: delta wording from 8999366fea1ff628 base b51c6db
 (none)
 
 ## Checked
-- Delta: L3-04 (energy-saving task) Kaava block, now 7 rows with K_kallis/K_halpa rows added; opened review/shots/fy6-7-open-exercises-L3-1280-5.png (fi) and, for the fi capture, -6.
-- Seven one-equation rows, equals signs aligned, fraction and subscripts intact, order principle then symbolic then combined; Kaava box fits, nothing clipped; Sijoitus rows below unchanged and consistent.
-- No 390 px solution capture; the layout checks at 360-1280 px are green.
+- fy6-7-open-exercises-L2-1280-12/13/14: question with "täydellä teholla", choices, reasons, solution, Vastaus/Perustelu, kinetic-energy comparison.
+- Delta: wording of the new exercise, Vastaus/Perustelu line and feedback texts checked in the captures.
+- No clipping or overflow; layout checks green in the packet.
 
 ## Scores
 illustrations n/a · typography 5 · Finnish 4 · accessibility 4

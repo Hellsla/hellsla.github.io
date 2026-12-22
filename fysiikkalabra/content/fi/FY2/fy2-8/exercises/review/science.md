@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 742c0b0431692fe6
+CONTENT-HASH: 4c63c6d4de31e665
+SCOPE: delta added-exercise from 742c0b0431692fe6 base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- exercises.json:356 fy2-8-L2-10 a) — "two largest shares": in Poland gas 14,3 % and wind 14,2 % are nearly tied for second; the solution handles it — a word in the task ("or almost equal") would match.
-- solutions.md:308 fy2-8-L2-10 d) — "ydinvoiman päästöt ovat pienet" — write "kasvihuonekaasupäästöt" so it does not read as all emissions.
-- Still open from before: L3-06 d) "12 g/kWh" vs the table's 11–12; L1-09 CH₄ check; L2-09 significant-figure reason.
+- solutions.md fy2-8-L2-12 Periaate — "Kattila muuttaa vain osan siitä lämmöksi" should read "osan siitä talon lämmitykseen käytettäväksi lämpöenergiaksi" (the guardrail's FY2 wording "lämpöenergia"; C).
+- fy2-8-L2-12 — the task uses only the efficiency and E = Hm (chapters *Hyötysuhde*, *Polttoaineet*) and nothing of this chapter's emission model. One more line, e.g. the CO₂ of that gas with $55\,\text{g/MJ}$ as in L1-09, would tie it to the chapter (pedagogy's call).
+- Earlier items outside this delta (L2-10 a) near tie, "kasvihuonekaasupäästöt", L3-06 d), L1-09, L2-09) are unchanged.
 
 ## Checked
-- Hash 742c0b0431692fe6 at the start and the end.
-- Previous Blocking item fixed: solutions.md:334 (L2-11 c) now says wind burns no fuel, so its operating emission is practically zero, and that Fingrid's estimate is not a life-cycle one; this agrees with 9,8 g/kWh at 01:00 being below every life-cycle factor in the lesson's table. No contradiction left.
-- Diff, L2-10: Fingrid rows and old d)/e) removed, new one-sentence d); task, caption, Annettu/Kysytty agree; no remaining part needs a removed datum.
-- Diff, L2-11: hydro, nuclear, consumption and export rows and old c)/d) removed; remaining rows (wind, production, e) carry everything a)–c) need; no hints or other tasks refer to the removed rows.
-- Recomputed in one script with my own formulas: L2-10 Poland 588,6 · 5,0 = 2943 g -> 2,9 kg (answer 2.9 kg, ±2 %), Finland 0,287 kg, Sweden 0,176 kg, ratio 16,7; L2-11 wind shares 59,7 / 53,4 / 50,7 %, emissions 98 / 137 / 150 g (answer 150 g), coal 8200 : 150 ≈ 55. answers.py unchanged and agrees.
-- L2-10 d) model answer: greenhouse gases only, yearly mean; land use, nature, waste, safety separate — consistent with the lesson's summary.
-- L2-11 b): three significant figures from 15,0 g/kWh, 10 kWh exact (set by the task) — right.
+- Hash 4c63c6d4de31e665 at the start and at the end.
+- Delta only: fy2-8-L2-12 added.
+- The model: η = E_hyöty/E, then E = Hm, then m = E_hyöty/(ηH). The solution starts from the basic laws and solves symbolically before substituting. H = 47 MJ/kg is MAFY's, the same as L1-09.
+- One script: 72 000 MJ / 0,90 / 47 = 1702 kg → 10^3 kg. The extremes 15 000/0,95 and 25 000/0,85 give 1209 and 2253 kg, the same decade.
+- Options: one month → 142 kg → 10^2; 36 MJ/kWh → 1,7·10^4 → 10^4; 3600 MJ/kWh → 1,7·10^6 → 10^6. Exactly one option is correct, and each feedback is right.
+- Reasons: ηE/H = 1379 kg, 64 800 MJ, of which 58 320 MJ = 16 200 kWh is useful (< 20 000); 50 kg → 587,5 kWh = 2,9 %; H·E has the unit MJ²/kg. All right, and exactly one reason is correct.
+- Järkevyys 47/3,6 = 13 kWh/kg is right.
+- answers.py block matches (reference and wrong-option decades asserted).

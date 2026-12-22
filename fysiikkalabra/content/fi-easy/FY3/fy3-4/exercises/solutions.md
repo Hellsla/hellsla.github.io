@@ -238,3 +238,24 @@ Luku $9{,}81 \cdot 10^{6}$ on lähempänä arvoa $10^{7}$ kuin arvoa $10^{6}$, j
 **Sijoitus:** $\rho_\text{B} = \dfrac{15\,000\,\text{Pa/m}}{9{,}81\,\text{m/s}^2} = 1529\,\text{kg/m}^3$
 **Vastaus:** $\rho_\text{B} \approx 1{,}5 \cdot 10^{3}\,\text{kg/m}^3$ eli $1500\,\text{kg/m}^3$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajan arvot on luettu ruudukon viivoilta. Silmällä luettu arvo $1450$–$1600\,\text{kg/m}^3$ hyväksytään.
 **Järkevyys:** Nesteen A kulmakerroin on $10\,\text{kPa/m}$. Sen tiheys on $\dfrac{10\,000}{9{,}81} \approx 1020\,\text{kg/m}^3$, eli lähes veden tiheys. Neste B on jyrkempi $1{,}5$-kertaisesti. Sen tiheys on siksi $1{,}5$-kertainen: noin $$\begin{aligned} &1{,}5 \cdot 1020\,\text{kg/m}^3 \\ &\approx 1530\,\text{kg/m}^3 \end{aligned}$$.
+
+## fy3-4-L2-09
+**Kysytty:** voiman $F$ suuruusluokka, jolla ilmakehä painaa vaakasuoran kämmenen päältä.
+
+**Periaate:** Ilmanpaine on pintaa vastaan kohtisuora voima jaettuna pinta-alalla, $p = \tfrac{F}{A}$. Vaakasuoran kämmenen pinnalla ilmakehän paine kohdistuu pintaan kohtisuoraan, joten voima saadaan paineesta ja pinta-alasta.
+
+**Mallivastaus:** Voima arvioidaan normaali-ilmanpaineesta ja kämmenen pinta-alasta.
+
+**Oletukset.** Normaali-ilmanpaine $p = 101\,325\,\text{Pa} = 1{,}01\cdot10^{5}\,\text{Pa}$ (MAFY, Luonnonvakiot). Kämmenen pinta-ala on arviolta $A = 100\,\text{cm}^2$, ääriarvot $70\ldots130\,\text{cm}^2$. Ilmanpaine vaihtelee sään mukaan välillä $95\ldots105\,\text{kPa}$.
+
+**Muunnos.** $A = 100\,\text{cm}^2 = 100\cdot10^{-4}\,\text{m}^2$, siis $A = 0{,}010\,\text{m}^2$.
+
+**Kaava symbolein.** $p = \tfrac{F}{A}$, joten $F = pA$.
+
+**Arvio päässä.** $p \approx 10^{5}\,\text{Pa}$ ja $A \approx 10^{-2}\,\text{m}^2$ antavat $F \approx 10^{3}\,\text{N}$.
+
+**Tarkempi lasku.** $F = 1{,}01\cdot10^{5}\,\text{Pa}\cdot0{,}010\,\text{m}^2$, eli $F = 1013\,\text{N}$, siis $1{,}0\cdot10^{3}\,\text{N}$. Kerroin $1{,}0$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{N}$.
+
+**Vastaus:** $10^{3}\,\text{N}$.
+
+**Järkevyys:** Ääriarvoilla ($A = 70\ldots130\,\text{cm}^2$, $p = 95\ldots105\,\text{kPa}$) voima on $665\ldots1370\,\text{N}$ eli aina sama suuruusluokka. Voima vastaa noin sadan kilon massan painoa. Kämmen ei murru, koska ilma painaa myös kämmenen alta yhtä suurella paineella, joten voimat kumoavat toisensa.

@@ -145,6 +145,37 @@
       "answer": 100,
       "unit": "kJ",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy2-2-L1-12",
+      "level": 1,
+      "text": "Ravinnon energia ilmoitetaan pakkauksissa usein kilokaloreina. Aikuisen ruoasta saama energia on vuorokaudessa noin $2000\\,\\text{kcal}$. Kalorin ja joulen suhde on $1\\,\\text{cal} = 4{,}1868\\,\\text{J}$ (MAFY) ja $1\\,\\text{kcal} = 1000\\,\\text{cal}$. Arvioi ensin päässä, minkä suuruusluokan energia vuorokaudessa on jouleina.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{7}\\,\\text{J}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{4}\\,\\text{J}$",
+          "feedback": "Virhe: kilokalori luettiin kaloriksi, jolloin kerroin $1000$ unohtui. Silloin $2000\\,\\text{cal}$ antaa vain $E \\approx 8{,}4\\cdot10^{3}\\,\\text{J}$. Päivän ruoka ei vastaa edes yhtä pientä akkua."
+        },
+        {
+          "text": "$10^{6}\\,\\text{J}$",
+          "feedback": "Virhe: yksikköä $\\text{kcal}$ pidettiin yhtenä kilojoulena, jolloin kerroin $4{,}19$ unohtui. Silloin $2000\\,\\text{kJ} = 2{,}0\\cdot10^{6}\\,\\text{J}$. Kerroin $4{,}19$ nostaa tuloksen $8{,}4\\cdot10^{6}\\,\\text{J}$:iin, ja se kuuluu jo seuraavaan kymmenpotenssiin."
+        },
+        {
+          "text": "$10^{7}\\,\\text{J}$",
+          "feedback": "Oikein: $2000\\,\\text{kcal} = 2\\cdot10^{6}\\,\\text{cal}$ ja yksi kalori on noin $4\\,\\text{J}$. Energia on noin $8\\cdot10^{6}\\,\\text{J}$, ja kerroin $8$ on yli $3$, joten suuruusluokka on $10^{7}\\,\\text{J}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{9}\\,\\text{J}$",
+          "feedback": "Virhe: etuliite kilo luettiin megaksi ja kalorin muunnoskerroin $4{,}19$ unohtui, jolloin $2000\\,\\text{kcal}$ muuttui lukemaksi $2000\\,\\text{MJ} = 2{,}0\\cdot10^{9}\\,\\text{J}$. Kilo on tuhat, ei miljoona."
+        }
+      ]
     }
   ],
   "level2": [

@@ -1,21 +1,32 @@
 VERDICT: PASS
-CONTENT-HASH: d783013350327a0b
+CONTENT-HASH: 96ab941842444297
 
 ## Blocking
 
 ## Polish
-- inquiry.json siirto prompt — "Kuinka paljon lämpöä kuituun syntyy sekunnissa" treats heat as something that forms inside the fibre. The prompt does say that the energy difference stays in the fibre as internal energy, so this is not a wrong picture — could ask "kuinka suuri lämpöteho kuidusta on vähintään siirrettävä pois" or "kuinka paljon kuidun sisäenergia kasvaa sekunnissa".
-- inquiry.json ennuste-1, the "tasaantuu" option's feedback — "Ylätilassa on koko ajan vain 55 % atomeista" holds only above the threshold (below it N2 is 33–50 %) — "kynnyksen jälkeen ylätilassa on vain 55 %".
-- lesson.md Populaatioinversio — "Lämmittäminen ei tuota sitä" is true in thermal equilibrium with equal degeneracies. This is a fair simplification (C) — no change needed.
+- inquiry.json (ennuste-1, feedback on the "tasaantuu" option): "Ylätilassa on koko ajan vain $55\,\%$" is not true below the threshold, where N₂ is 33 % at 0,5 W. Fix: "Kynnyksen jälkeen ylätilassa on vain …". Carried over from round 1.
+- lesson.md (Kvanttirakenteiden sovelluksia) and exit-ticket.json (2nd answer): "kaivon paksuus valitsee aallonpituuden". The material sets the range and the thickness tunes the wavelength within it, so "säätää" is more accurate. Carried over.
+- lessons/FY8/fy8-7/figures.py:298: the option figures label the output $P_\text{L}$, but the sim and its boxes use $P_\text{ulos}$. Use one symbol. Carried over.
 
 ## Checked
-- One script recomputed every number of lesson-answers.py with my own formulas: rate graph (2,04 / 2,68 / 3,27·10^15 1/s), worked example 3,18·10^15 1/s and 633 nm, CdSe bulk 713 nm, quantum-dot energies, and the koe-1/2/3 model values (threshold 1,22 W; 12,5 / 35 / 80 / 125 / 170 mW; 33,3 / 40,0 / 45,5 %; 66,7 / 83,3 %). All agree.
-- siirto: P_lämpö = P_L(λ_L/λ_p − 1) = 96,3 W. The answer 97 W rounds an "at least" value upward, which is right. The tolerance (95,1–98,9) accepts 96 and 96,3. The mistakes 87,9 W and 1096 W are right, and so are the hints and the energies 1,27 / 1,16 eV.
-- tarkistus-2: 2,33 eV gives 532 nm. The mistakes 397 nm and 228 nm are right, and the symbolic solution is complete. virhe: 1,3·10^25 against the correct 1,3·10^16 1/s; the 5 MW feedback is right.
-- Pysähdy boxes: 1,91 eV gives 1,9 keV; 2,76 eV gives an excess of 1,0 eV, and the dot is smaller than 2,0 nm. The "fotonien määrä puolittuu" answer is right.
-- sim.js model matches the rate equations: 3-level n2 = Wτ/(1+Wτ) clamped at 0,55; 2-level n2 = Wτ/(1+2Wτ) < 1/2. inv uses n2 > n1, so P = 1,0 W gives 0. The simState keys n2, inv and Pout are present. The experiments lock levels and mirrors and vary only P.
-- Model box and calc box state the steady state, the 10 % loss threshold, that level E3 is empty and that heating is ignored. The numbers are called model values.
-- Every prediction, interpret and check item has exactly one correct option. The distractor feedback is right (the inverse-proportionality check 0,86 vs 2,00 eV is right).
-- Figures: rate graph pixels on the line to 1 px; the quantum-dot radii are proportional to d as the caption says; the processes and three-level diagrams show the right transitions.
-- Facts: ruby lifetime of a few ms (about 3·10^5 × 10^-8 s), He-Ne 633 nm, the 2023 chemistry Nobel (quantum dots), the 2025 physics Nobel (macroscopic tunnelling in circuits), alpha decay as tunnelling.
-- Scope: within the FY8 central content (laser and quantum structures). Tunnelling is optional, and the size–colour link stays qualitative.
+- The round-1 blocking item is fixed. In siirto, the energy difference now "muuttuu kuidun sisäenergiaksi", the task states that the temperature stays constant under cooling, and it asks for the heat output to the cooling (lämpöteho). The hints, the mistake feedback and the solution say the same. My answer is 96,3 W, rounded up to 97 W because the task asks for a minimum. The mistake values are 87,9 W and 1096 W.
+- I recomputed every number of lesson-answers.py in one script with my own formulas, and every one agrees:
+  - photons per second on the rate graph: 2,04, 2,68 and 3,27·10¹⁵ s⁻¹
+  - the worked example: 3,18·10¹⁵ s⁻¹ → 3,2·10¹⁵ s⁻¹, at 633 nm
+  - photon energies 1,96, 1,91, 3,06 and 1,79 eV
+  - CdSe band gap 1,74 eV ↔ 713 nm, and the five quantum-dot energies
+  - virhe: the right answer is 1,34·10¹⁶ s⁻¹; the wrong 1,3·10²⁵ s⁻¹ would mean 5 MW
+  - tarkistus-2: 532 nm, with mistake values 397 nm and 228 nm
+  - both pysähdy tasks: 1,9 keV, and 2,76 eV giving a 1,0 eV excess.
+- The sim's code changed since round 1, but only in drawing (commit 9814a1d: glow, beam gradient, point marker). model(), state() and simState are unchanged.
+- The sim's model matches the rate equations I derived myself:
+  - three levels: N₂ = Wτ/(1+Wτ), held at 55 % above the 1,22 W threshold, with P_out = 100 mW·(Wτ N₁ − N₂)
+  - two levels: N₂ = Wτ/(1+2Wτ), always under 50 %
+  - no mirrors: inversion but no beam.
+  - The howto, model and calc boxes and sim-spec.md say the same.
+- koe-1/2/3: levels and mirrors are locked and only P varies. simState gives n2, inv and Pout. At 1,0 W, N₂ is exactly 50 % and the sim shows no inversion, which matches "N₂ ≤ 50 %" in the johtopäätös.
+- ennuste-1 and -2, kertaus, kvanttipisteet, virhe and tarkistus-1 each have exactly one correct option. Each distractor is really wrong and its feedback gives the right reason and model values.
+- The physics of spontaneous and stimulated emission, inversion is right: no inversion by heating, and the two-level limit is stated with its condition (same resonant pump light). So are the ruby's metastable level (ms against 10⁻⁸ s), the threshold of the cavity, and the laser diode's bands.
+- The rate graph and the qdots figure are to scale, and the inversion figure shows 7 > 4.
+- Tunnelling, the STM, flash memory, superconducting qubits, the 2025 and 2023 Nobel prizes and alpha decay are correct at this level (C). The scope fits the slot's LOPS and täsmennys, and quantum-dot sizes stay qualitative.
+- The exit ticket, the tarkistus-3 model answer, the summary and the learn goals agree with the theory.

@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 33cd8c4bcb59ab68
+CONTENT-HASH: 2676589cf312b49b
+SCOPE: delta added-exercise from 33cd8c4bcb59ab68 base 16be6589b711
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 8-20 task text: the quoted view name still has straight quotes ("Tänään") — use typographic quotes.
+- [Minor] fy2-8-L2-12 reason 3 feedback — "Kaasun energia on 64 800 MJ (1379 kg kerrottuna lämpöarvolla)" is muddled — write "Tällä kaavalla massa on $1379\,\text{kg}$, jolloin kaasun energia on $64\,800\,\text{MJ}$."
+- [Minor] fy2-8-L2-12 choice 10^4 feedback — inline stacked fraction with long numerators is tiny — use a one-line "m = 20 000 · 36 MJ : (0,90 · 47 MJ/kg)" form.
+- [Minor] fy2-8-L2-12 Kaava symbolein — fractions set with \tfrac on their own row; \dfrac would read better.
 
 ## Checked
-- Delta (8-20 solution, Conclusion c): fy2-8-open-exercises-L2-1280-11, -12 and -13 opened; the new sentence on life-cycle emission reads fluently, maths, units and answer blocks intact, nothing clipped); the exercise set has no shots folder of its own, so the lesson's current captures of the same page were used.
+- Delta fy2-8-L2-12: fy2-8-open-exercises-L2-1280-14.png and -15.png (choices, feedback, full solution); no clipping, rows aligned.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7caca7a4fa53abde
+CONTENT-HASH: d5ffdf5c14287930
+SCOPE: delta added-exercise from 7caca7a4fa53abde base 267855b7335a
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: one word in solutions.md (L3-05, task 12-23): "Kokonaisheijastukseen" changed to "Kokonaisheijastumiseen". Opened fy7-12-open-exercises-L3-1280-8 (changed sentence, Kaava, Sijoitus, Vastaus, Järkevyys) and L3-1280-7 (task text). The corrected, glossary-conforming form reads fluently, the maths is unchanged and renders without red KaTeX, nothing is clipped, and the layout is intact. Also looked at L2-1280-3 and L3-1280-6 for context. The figures are unchanged. No 390 px solution capture exists in the packet.
+- Delta: new order-of-magnitude exercise L2-10 (options, reasons, solution), captures fy7-12-open-exercises-L2-1280-12/13 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
+- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

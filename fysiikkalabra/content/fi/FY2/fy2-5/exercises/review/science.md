@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c072a330d11f9aa6
+CONTENT-HASH: 355d4ee453391fe6
 
 ## Blocking
 
 ## Polish
-- Earlier open items outside this delta (L2-08 104 MJ figures, L1-06 distractor, L2-09 axis wording, L3-01/L2-05 substitution into the derived form) are unchanged.
 
 ## Checked
-- Hash c072a330d11f9aa6 at the start and the end.
-- Delta only: L3-04 intermediate rows in solutions.md (lines 220, 224) and the answers.py comment.
-- Recomputed in one script: $E_\text{hyöty} = 13\,300 \cdot 3{,}6 = 47\,880\,\text{MJ}$; pellets at 0,85: 3313,49 kg -> 3313,5 kg; at 0,70: 4023,53 kg -> 4023,5 kg; difference 710,03 kg -> 710,0 kg; oil at 0,90 with 40,6 MJ/kg: 1310,3 kg.
-- The previous Blocking item is fixed: the rows now quote the numbers that are subtracted, and 4023,5 − 3313,5 = 710,0 kg is exact.
-- answers.py: only the L3-04 comment changed (4023,5 kg, right); the computed answer (3313 kg -> 3300 kg) unchanged.
-- Answer row (3300 kg, 1300 kg, about 710 kg) unchanged and right; the 2 s.f. reason (0,85 and 17 MJ/kg) holds.
+- Hash 355d4ee453391fe6 at the start and at the end.
+- Delta only: fy2-5-L1-10 correct-option feedback, the 10^4 distractor feedback, the Tarkempi lasku row and a new Järkevyys row in solutions.md.
+- Correct-option feedback: 50 l · 0,75 kg/l = 37,5 ≈ 38 kg; 38 · 40 = 1520 ≈ 1500 MJ, which is still the 10^3 decade. The typo "megajoulejaa" is fixed.
+- 10^4 distractor: 500 l / 159 l = 3,1 barrels, so "yli kolmen öljytynnyrin verran" is right. 375 kg · 43,4 MJ/kg ≈ 1,6·10^4 MJ is unchanged and right.
+- Tarkempi lasku: 43,4 · 37,5 = 1627,5 MJ ≈ 1,6·10^3 MJ. The extremes 1250 and 2031 MJ are unchanged.
+- New Järkevyys: 1,6 GJ agrees with the result. 50 l at 6 l per 100 km gives 833 km ≈ 800 km, a realistic range. This is a real check (previous Polish done).
+- answers.py is not in the diff, and its reference (1627,5 MJ, decade 3) still matches.
+- The head estimate (40 · 40 = 1600) and the feedback (38 · 40 ≈ 1500) use different roundings of the same estimate. Both give 10^3, so this is consistent at the level of a decade (C).

@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 6686402cbc67b037
-none
+CONTENT-HASH: b3b3b2a98988051f
+SCOPE: delta added-exercise from 6686402cbc67b037 base 16be6589b711
 
 ## Blocking
 (none)
 
 ## Polish
-1. solutions.md (the Kaava of every orbit task, e.g. :5) — the chain goes from `ΣF = m a_n` straight to `γMm/r² = m v²/r` without the middle step "ΣF = F_gravitaatio, koska satelliittiin vaikuttaa vain gravitaatio". Add that row once in Periaate or in the Kaava; the student who could not solve the task should see why the left side is the gravitational force.
-2. solutions.md:7 and the other Sijoitus lines of the orbit tasks — the task said Sijoitus is unchanged, but the first product line `γM = … · …` was split by hand into aligned rows with `\quad`. The numbers are unchanged. The house rule is that the layout, not the source, wraps a chain; put it back on one inline chain.
-3. solutions.md:15 (`v = 2πr/T, josta T = 2πr/v`) and :85 are not rewritten in the new style (no basic equation first). The first is a rearrangement and acceptable; for :85 start with "kappaleen paino on gravitaatiovoima" only if the task asks for weight.
-4. The Kepler-style task (3-?) mixes its main chain and "Kohta d)" in the same block with no break; start part d) on its own line.
+1. solutions.md fy5-6-L1-12, Tarkempi lasku: the solution moves to g = γM/r^2 and F = mg although Kaava symbolein shows only F = γMm/r^2. Add the two lines to Kaava symbolein, or compute F directly, so the symbol g does not appear unannounced.
+2. The Arvio päässä line "7·6·7 : 16 ≈ 18" is cryptic; write the factors and the powers of ten on two lines.
+3. The 10^24 distractor feedback is clear, but note that 7,2e23 N rounds to 10^24 only by the factor rule.
 
 ## Checked
-- Each Kaava starts from ΣF = m a_n, gives γMm/r² = m v²/r, then simplifies symbolically to v, r, h, T, M or a before any number. Orbits with v = 2πr/T add the substitution step, ending in r³ = γMT²/(4π²). The order is the house rule.
-- The orbit tasks first name r = R + h where the altitude is given, so the radius used in the law is clear. Sijoitus and answers are unchanged.
-- The speed-change task writes v_1 and v_2 for the two orbits, then Δv = v_2 − v_1 (symbols first). This is better than the old combined formula.
-- Two-satellite task: both periods, then the number of laps N_A and N_B, then the condition N_A − N_B = 1 gives t; the steps are in solvable order.
-- Planet table with one outlier: the Perustelu paragraphs are split, each with one idea (outlier, explanation, why it is not simply dropped). This is the content of a graph interpretation, kept.
-- Astronaut Mallivastaus: weightlessness is explained as free fall; the "no gravity" and "centrifugal force" misconceptions are named and refuted.
-- Text read only; no renders opened.
+- F = 1,98e20 N is right; the distractors (1,98e18; 1,98e22; 7,2e23) each follow from a named slip.
+- Context is recognisable; it differs from L1-04 (period given) by asking for force.
+- Sanity check via F = mv^2/r (1,99e20 N) is a strong, correct confirmation.
+- The factor rule is shown in the solution.
+- Text only.

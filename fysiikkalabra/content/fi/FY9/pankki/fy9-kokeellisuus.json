@@ -1,0 +1,1011 @@
+{
+ "v": 1,
+ "tehtavat": [
+  {
+   "id": "p-1",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "nimi": "Muutettava muuttuja",
+   "kysymys": "Tutkit, miten teräskuulan vierimisaika riippuu rinteen korkeudesta. Mikä on muutettava muuttuja?",
+   "choices": [
+    {
+     "text": "Vierimisaika",
+     "feedback": "Vierimisaika on mitattava muuttuja: se mitataan sekuntikellolla ja riippuu muutettavasta muuttujasta."
+    },
+    {
+     "text": "Kuulan massa",
+     "feedback": "Kuulan massa pidetään vakiona, jotta vain rinteen korkeuden vaikutus näkyy."
+    },
+    {
+     "text": "Rinteen korkeus",
+     "correct": true,
+     "feedback": "Oikein. Rinteen korkeutta muutetaan portaittain, ja vierimisaikaa mitataan jokaisella korkeudella."
+    },
+    {
+     "text": "Rinteen pinnan materiaali",
+     "feedback": "Pinnan materiaali pidetään vakiona. Muutettavaa muuttujaa vaihdetaan vain yksi."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Muutettava muuttuja on se, jonka vaikutusta tutkitaan ja jota tutkija itse muuttaa.",
+    "**Päätelmä:** Tutkimuskysymys kysyy rinteen korkeuden vaikutusta, joten korkeus on muutettava muuttuja ja vierimisaika mitattava muuttuja."
+   ]
+  },
+  {
+   "id": "p-2",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "nimi": "Mitattava muuttuja leluautokokeessa",
+   "kysymys": "Tutkit, miten leluauton ajamaan matkaan kuluva aika riippuu matkan pituudesta. Mikä on kokeen mitattava muuttuja?",
+   "choices": [
+    {
+     "text": "Matka lähtöviivalta maaliviivalle",
+     "feedback": "Matkaa muutetaan kokeessa itse, joten se on muutettava muuttuja."
+    },
+    {
+     "text": "Auton ja alustan ominaisuudet",
+     "feedback": "Auto, alusta ja paristot pidetään vakiona, jotta ne eivät vaikuta tulokseen."
+    },
+    {
+     "text": "Aika, jonka auto käyttää matkaan",
+     "correct": true,
+     "feedback": "Oikein. Aika mitataan sekuntikellolla jokaisella matkalla, ja se riippuu muutetusta matkasta."
+    },
+    {
+     "text": "Mittanauhan asteikko",
+     "feedback": "Mittanauha on mittausväline, ei muuttuja."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Koetta suunniteltaessa nimetään muutettava, mitattava ja vakiona pidettävä suure.",
+    "**Päätelmä:** Kokeessa matka on muutettava ja aika mitattava muuttuja. Auto, alusta ja paristot ovat vakioita."
+   ]
+  },
+  {
+   "id": "p-3",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "nimi": "Miksi vain yksi muuttuja",
+   "kysymys": "Miksi kokeessa muutetaan vain yhtä muuttujaa kerrallaan?",
+   "choices": [
+    {
+     "text": "Jotta mittauksia tarvitaan vähemmän.",
+     "feedback": "Mittausten määrä ei ole syy. Syy on tulosten tulkinnassa."
+    },
+    {
+     "text": "Jotta tuloksen muutoksen syy voidaan päätellä.",
+     "correct": true,
+     "feedback": "Oikein. Jos vain yksi muuttuja muuttuu, tuloksen muutos johtuu siitä."
+    },
+    {
+     "text": "Jotta tulos on aina oikein.",
+     "feedback": "Muuttujien rajaaminen ei takaa oikeaa tulosta, mutta se tekee tulkinnasta mahdollisen."
+    },
+    {
+     "text": "Jotta virhettä ei synny.",
+     "feedback": "Virheitä syntyy aina. Rajaaminen vain estää syyn sekoittumisen."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Koe ratkaisee syyn vain, jos muut tekijät pysyvät samoina.",
+    "**Päätelmä:** Jos kaksi muuttujaa muuttuisi yhtä aikaa, muutos voisi johtua kummasta tahansa, eikä syytä voisi päätellä."
+   ]
+  },
+  {
+   "id": "p-4",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "nimi": "Mitä pidetään vakiona",
+   "kysymys": "Tutkit, miten jousen venymä riippuu siihen ripustetusta massasta. Mikä seuraavista pidetään vakiona?",
+   "choices": [
+    {
+     "text": "Ripustettu massa",
+     "feedback": "Massaa muutetaan kokeessa, joten se on muutettava muuttuja."
+    },
+    {
+     "text": "Jousen venymä",
+     "feedback": "Venymä mitataan, ja se riippuu massasta."
+    },
+    {
+     "text": "Käytetty jousi",
+     "correct": true,
+     "feedback": "Oikein. Sama jousi pidetään koko kokeen ajan, jotta venymän muutos johtuu vain massasta."
+    },
+    {
+     "text": "Mittaustulosten lukumäärä",
+     "feedback": "Mittausten lukumäärä ei ole suure, joka vaikuttaisi tulokseen. Vakiona pidetään suureita ja olosuhteita."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Vakiona pidetään kaikki, mikä voisi vaikuttaa tulokseen mutta mikä ei ole tutkimuksen kohde.",
+    "**Päätelmä:** Jousen pitää olla sama, koska toinen jousi venyisi eri tavalla samalla massalla."
+   ]
+  },
+  {
+   "id": "p-5",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "concept"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Sadasosat ja käsin otettu aika",
+   "kysymys": "Sekuntikello näyttää ajan sadasosasekunnin tarkkuudella, mutta ajan ottaja pysäyttää kellon käsin. Minkä suuruusluokkaa mittausepävarmuus on?",
+   "choices": [
+    {
+     "text": "Sekunnin sadasosia",
+     "feedback": "Sadasosa on kellon resoluutio, ei mittauksen epävarmuus."
+    },
+    {
+     "text": "Sekunnin kymmenesosia",
+     "correct": true,
+     "feedback": "Oikein. Ihmisen reaktioaika on sekunnin kymmenesosien luokkaa, ja se hallitsee epävarmuutta."
+    },
+    {
+     "text": "Sekunnin tuhannesosia",
+     "feedback": "Näin tarkkaa mittausta käsin ei saada. Reaktioaika on paljon pidempi."
+    },
+    {
+     "text": "Ei epävarmuutta, koska kello näyttää tarkasti.",
+     "feedback": "Jokaisessa mittauksessa on epävarmuutta. Kellon näyttö on vain osa kokonaisuutta."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Resoluutio on pienin askel, jonka mittari näyttää. Se ei yksin kerro epävarmuutta.",
+    "**Päätelmä:** Käsin pysäytettäessä reaktioaika on noin $0{,}1\\,\\text{s} \\ldots 0{,}3\\,\\text{s}$, joten epävarmuus on sekunnin kymmenesosien luokkaa."
+   ]
+  },
+  {
+   "id": "p-6",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Ajan epävarmuus toistoista",
+   "kysymys": "Kymmenen heilahduksen aika mitattiin viisi kertaa: $14{,}2\\,\\text{s}$, $14{,}6\\,\\text{s}$, $14{,}4\\,\\text{s}$, $14{,}3\\,\\text{s}$ ja $14{,}5\\,\\text{s}$. Laske ajan epävarmuus vaihteluvälin puolikkaana.",
+   "answer": 0.2,
+   "unit": "s",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.4,
+     "feedback": "Se on koko vaihteluväli. Epävarmuus on sen puolikas."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** viisi mittaustulosta; kysytään $\\Delta t$.",
+    "**Periaate:** Epävarmuus on vaihteluvälin puolikas: $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$.",
+    "**Sijoitus:** $\\Delta t = \\dfrac{14{,}6\\,\\text{s} - 14{,}2\\,\\text{s}}{2} = 0{,}2\\,\\text{s}$.",
+    "**Järkevyys:** Epävarmuus on suunnilleen tulosten hajonnan suuruinen."
+   ]
+  },
+  {
+   "id": "p-7",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Yhden heilahduksen epävarmuus",
+   "kysymys": "Kymmenen heilahduksen ajan epävarmuus on $0{,}2\\,\\text{s}$. Mikä on yhden heilahduksen jaksonajan epävarmuus?",
+   "answer": 0.02,
+   "unit": "s",
+   "tolerance": 0.03,
+   "mistakes": [
+    {
+     "value": 0.2,
+     "feedback": "Se on kymmenen heilahduksen ajan epävarmuus. Jaksonajan epävarmuus saadaan jakamalla se kymmenellä."
+    },
+    {
+     "value": 2,
+     "feedback": "Kerroit kymmenellä. Jaksonaika on kymmenen heilahduksen aika jaettuna kymmenellä, joten myös epävarmuus jaetaan."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $10$ heilahduksen ajan epävarmuus $\\Delta t_{10} = 0{,}2\\,\\text{s}$; kysytään jaksonajan $T$ epävarmuus $\\Delta T$.",
+    "**Periaate:** Jaksonaika on kymmenen heilahduksen aika jaettuna kymmenellä, joten myös epävarmuus jaetaan kymmenellä: $\\Delta T = \\dfrac{\\Delta t_{10}}{10}$.",
+    "**Sijoitus:** $\\Delta T = \\dfrac{0{,}2\\,\\text{s}}{10} = 0{,}02\\,\\text{s}$.",
+    "**Järkevyys:** Kymmenen heilahduksen mittaus on tarkempi kuin yhden: sama epävarmuus jakautuu kymmenelle heilahdukselle."
+   ]
+  },
+  {
+   "id": "p-8",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "figure": "fy1-3/pendulum-dots",
+   "nimi": "Hajonta toistoissa",
+   "kysymys": "Kuvassa on heilurin kymmenen heilahduksen aika viidessä toistossa. Millainen virhe aiheuttaa tulosten hajonnan, ja miten sen vaikutusta voi pienentää?",
+   "choices": [
+    {
+     "text": "Satunnaisvirhe: sen vaikutusta pienennetään toistamalla mittaus ja laskemalla keskiarvo.",
+     "correct": true,
+     "feedback": "Oikein. Tulokset hajaantuvat vuoroin toiseen ja vuoroin toiseen suuntaan, ja keskiarvossa poikkeamat osittain kumoavat toisensa."
+    },
+    {
+     "text": "Systemaattinen virhe: sen vaikutus poistuu, kun lasketaan keskiarvo.",
+     "feedback": "Systemaattinen virhe siirtäisi kaikkia tuloksia samaan suuntaan eikä aiheuttaisi hajontaa. Keskiarvo ei poista sitä."
+    },
+    {
+     "text": "Karkea virhe: suurin tulos poistetaan aina.",
+     "feedback": "Kuvassa mikään tulos ei poikkea selvästi muista. Tuloksia ei poisteta, jos syytä ei löydy."
+    },
+    {
+     "text": "Hajonta ei ole virhe, eikä siihen voi vaikuttaa.",
+     "feedback": "Hajonta kertoo satunnaisvirheestä, ja sen vaikutusta voi pienentää toistoilla."
+    }
+   ],
+   "ratkaisu": [
+    "**Lukeminen:** viisi tulosta on välillä $12{,}2\\,\\text{s} \\ldots 12{,}9\\,\\text{s}$, jakautuneina molemmin puolin keskiarvoa.",
+    "**Periaate:** Satunnaisvirhe näkyy toistettujen tulosten hajontana. Keskiarvossa sen vaikutus vaimenee, mutta systemaattista virhettä toisto ei poista.",
+    "**Päätelmä:** Hajonta johtuu satunnaisvirheestä, ja sitä pienennetään toistamalla mittaus ja laskemalla keskiarvo."
+   ]
+  },
+  {
+   "id": "p-9",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "communication"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Virhelähteen kuvaus",
+   "kysymys": "Mikä seuraavista on kunnollinen virhelähteen kuvaus?",
+   "choices": [
+    {
+     "text": "Inhimillinen virhe.",
+     "feedback": "Tämä ei kerro, mikä virhe on, mihin suuntaan se vie tulosta eikä kuinka suuri se on."
+    },
+    {
+     "text": "Vaaka näyttää tyhjänä $1{,}2\\,\\text{g}$, joten jokainen massa on $1{,}2\\,\\text{g}$ liian suuri: systemaattinen virhe.",
+     "correct": true,
+     "feedback": "Oikein. Lähde (vaa'an nollakohta), laji (systemaattinen), suunta (liian suuri) ja suuruus ($1{,}2\\,\\text{g}$) on nimetty."
+    },
+    {
+     "text": "Mittalaitteet olivat vanhoja.",
+     "feedback": "Ikä ei kerro, miten virhe vaikuttaa. Nimeä lähde, laji, suunta ja suuruus."
+    },
+    {
+     "text": "Tulokset vaihtelivat.",
+     "feedback": "Vaihtelu on havainto, ei virhelähteen kuvaus. Kerro, mistä vaihtelu johtuu."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Virhelähde kuvataan nimeämällä lähde, laji (satunnainen vai systemaattinen), suunta ja suuruus.",
+    "**Päätelmä:** Vain vaa'an kuvaus sisältää kaikki neljä."
+   ]
+  },
+  {
+   "id": "p-10",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy6-6"
+   ],
+   "nimi": "Sähköteho",
+   "kysymys": "Vastuksen jännite on $10{,}0\\,\\text{V}$ ja virta $4{,}0\\,\\text{A}$. Laske vastuksen teho.",
+   "answer": 40,
+   "unit": "W",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.5,
+     "feedback": "Jaoit jännitteen virralla. Tämä olisi resistanssi yksikössä $\\Omega$. Teho on jännitteen ja virran tulo."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $U = 10{,}0\\,\\text{V}$, $I = 4{,}0\\,\\text{A}$; kysytään teho $P$.",
+    "**Periaate:** Sähköteho on jännitteen ja virran tulo: $P = UI$.",
+    "**Sijoitus:** $P = 10{,}0\\,\\text{V} \\cdot 4{,}0\\,\\text{A} = 40\\,\\text{W}$.",
+    "**Järkevyys:** Yksikkö $\\text{V} \\cdot \\text{A}$ on watti, ja vastuksen teho on kymmenien wattien luokkaa."
+   ]
+  },
+  {
+   "id": "p-11",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy2-3"
+   ],
+   "nimi": "Lämmitysenergia",
+   "kysymys": "Vastus lämmittää vettä teholla $40\\,\\text{W}$ ajan $180\\,\\text{s}$. Laske veteen siirtynyt energia.",
+   "answer": 7200,
+   "unit": "J",
+   "tolerance": 0.01,
+   "mistakes": [
+    {
+     "value": 0.22,
+     "feedback": "Jaoit tehon ajalla. Energia saadaan, kun teho kerrotaan ajalla."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $P = 40\\,\\text{W}$, $t = 180\\,\\text{s}$; kysytään energia $E$.",
+    "**Periaate:** Teho on energia jaettuna ajalla, joten $E = Pt$.",
+    "**Sijoitus:** $E = 40\\,\\text{W} \\cdot 180\\,\\text{s} = 7200\\,\\text{J}$.",
+    "**Järkevyys:** Yksikkö $\\text{W} \\cdot \\text{s} = \\text{J}$, ja suuruusluokka on joitakin kilojouleja."
+   ]
+  },
+  {
+   "id": "p-12",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy3-6"
+   ],
+   "nimi": "Suuri lämpötilan muutos",
+   "kysymys": "Veden lämpötila luetaan lämpömittarista kaksi kertaa, ennen lämmitystä ja sen jälkeen. Miksi lämpötilan muutoksen kannattaa olla mahdollisimman suuri?",
+   "choices": [
+    {
+     "text": "Koska erotuksen epävarmuus on kahden lukeman epävarmuuden luokkaa, joten suuri muutos pienentää suhteellista epävarmuutta.",
+     "correct": true,
+     "feedback": "Oikein. Epävarmuus on suunnilleen sama, mutta jaettuna suuremmalla muutoksella siitä tulee pienempi suhteellinen osuus."
+    },
+    {
+     "text": "Koska lämpömittari toimii vain suurilla muutoksilla.",
+     "feedback": "Lämpömittari toimii pienilläkin muutoksilla. Ongelma on tulosten suhteellinen epävarmuus."
+    },
+    {
+     "text": "Koska suuri muutos poistaa systemaattisen virheen.",
+     "feedback": "Suuri muutos ei poista systemaattista virhettä. Se pienentää vain lukemien epävarmuuden suhteellista osuutta."
+    },
+    {
+     "text": "Koska silloin vesi ei jäähdy.",
+     "feedback": "Veden jäähtyminen ympäristöön on erillinen virhelähde. Se ei liity tähän valintaan."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Erotuksen $T_2 - T_1$ epävarmuus on kahden lukeman epävarmuuden luokkaa. Suhteellinen epävarmuus on epävarmuus jaettuna erotuksella.",
+    "**Päätelmä:** Jos epävarmuus pysyy samana, suurempi erotus tekee suhteellisesta epävarmuudesta pienemmän."
+   ]
+  },
+  {
+   "id": "p-13",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "communication"
+   ],
+   "min": 2,
+   "review": [
+    "fy4-5"
+   ],
+   "figure": "fy4-5/virhe",
+   "nimi": "Voimakuvion virhe",
+   "kysymys": "Laatikko liukuu lattialla oikealle tasaisella nopeudella. Kuvassa on opiskelijan piirtämä voimakuvio, jossa $\\overline{F}$ on köyden vetävä voima. Mikä kuviossa on vialla?",
+   "choices": [
+    {
+     "text": "Nuoli $\\overline{F}$ on pidempi kuin kitkavoiman nuoli, vaikka tasaisessa liikkeessä voimat kumoavat toisensa.",
+     "correct": true,
+     "feedback": "Oikein. Tasaisella nopeudella kokonaisvoima on nolla, joten vetävän voiman ja kitkavoiman nuolten pitää olla yhtä pitkät."
+    },
+    {
+     "text": "Tukivoima $\\overline{N}$ on yhtä pitkä kuin paino $\\overline{G}$.",
+     "feedback": "Vaakasuoralla lattialla, kun mikään ei vedä ylös, tukivoima on yhtä suuri kuin paino. Tämä on kuviossa oikein."
+    },
+    {
+     "text": "Kitkavoima osoittaa vasemmalle.",
+     "feedback": "Kitka vastustaa liikettä, joten se osoittaa liikkeen vastaiseen suuntaan eli vasemmalle. Tämä on oikein."
+    },
+    {
+     "text": "Laatikko on piirretty suorakulmiona.",
+     "feedback": "Voimakuviossa kappale piirretään yksinkertaisena suorakulmiona. Tämä on oikein."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Tasaisessa suoraviivaisessa liikkeessä kokonaisvoima on nolla: $\\Sigma \\overline{F} = \\overline{0}$.",
+    "**Tarkastus:** Pystysuunnassa $N = G$ pitää paikkansa. Vaakasuunnassa vetävä voima $F$ ja kitka $F_\\mu$ osoittavat vastakkain, joten niiden pitää olla yhtä suuret.",
+    "**Päätelmä:** Kuvassa $F$ on pitempi kuin $F_\\mu$, joten kokonaisvoima ei olisi nolla ja laatikko kiihtyisi."
+   ]
+  },
+  {
+   "id": "p-14",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "communication"
+   ],
+   "min": 2,
+   "review": [
+    "fy6-1"
+   ],
+   "figure": "fy6-1/virhe-kaavio",
+   "nimi": "Kytkentäkaavion virhe",
+   "kysymys": "Opiskelija piirsi kytkentäkaavion, jossa paristo, kytkin ja lamppu ovat piirissä. Lamppu ei pala. Mikä kaaviossa on vialla?",
+   "choices": [
+    {
+     "text": "Lamppu on kytketty vain pariston plusnapaan, eikä miinusnapa kuulu piiriin, joten piiri ei ole suljettu.",
+     "correct": true,
+     "feedback": "Oikein. Virta kulkee vain suljetussa piirissä plusnavasta miinusnapaan. Tässä miinusnavan johto päättyy tyhjään."
+    },
+    {
+     "text": "Kytkin on väärässä paikassa.",
+     "feedback": "Kytkimen paikka ei ole ongelma. Kaaviossa kytkin on suljettu."
+    },
+    {
+     "text": "Lamppu pitäisi piirtää pariston viereen.",
+     "feedback": "Lampun paikka kaaviossa ei vaikuta toimintaan. Olennaista on, että piiri on suljettu."
+    },
+    {
+     "text": "Paristo on piirretty väärin päin.",
+     "feedback": "Hehkulamppu toimii kummallakin virran suunnalla, joten napaisuus ei selitä sitä, ettei lamppu pala."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Sähkövirta kulkee vain suljetussa piirissä pariston plusnavasta miinusnapaan.",
+    "**Tarkastus:** Kaaviossa lampun molemmat päät yhdistyvät pariston plusnapaan, ja miinusnavan johto päättyy tyhjään.",
+    "**Päätelmä:** Lampun yli ei ole jännitettä eikä virtaa, joten se ei pala. Korjaus: yhdistä lampun toinen pää miinusnapaan."
+   ]
+  },
+  {
+   "id": "p-15",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-8"
+   ],
+   "nimi": "Suunnitelmasta puuttuu",
+   "kysymys": "Opiskelijan suunnitelma on: ”Mitataan, kuinka kauan auto ajaa, ja lasketaan sen nopeus.” Mitä suunnitelmasta ainakin puuttuu?",
+   "choices": [
+    {
+     "text": "Mitä muutetaan ja mitä pidetään vakiona, millä mitataan ja miten tulos saadaan.",
+     "correct": true,
+     "feedback": "Oikein. Hyvä suunnitelma kertoo muutettavan ja vakiona pidettävät suureet, mittausvälineen, toistot ja tuloksen laskemisen."
+    },
+    {
+     "text": "Tulosten kauniit värit.",
+     "feedback": "Värit eivät kuulu suunnitelmaan. Puuttuu sisältöä, jonka avulla toinen voisi toistaa kokeen."
+    },
+    {
+     "text": "Johtopäätös, jonka tulos todistaa.",
+     "feedback": "Johtopäätöstä ei kirjoiteta ennen mittauksia, eikä mittaus todista mitään täysin."
+    },
+    {
+     "text": "Opiskelijan nimi.",
+     "feedback": "Nimi ei kerro, miten koe tehdään."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Suunnitelma vastaa kysymyksiin: mitä muutetaan, mitä mitataan ja millä, mitä pidetään vakiona, montako mittausta ja miten tulos lasketaan.",
+    "**Päätelmä:** Annetusta lauseesta useimmat näistä puuttuvat: ei kerrota muutettavaa, vakioita, välinettä eikä toistoa."
+   ]
+  },
+  {
+   "id": "p-16",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Poikkeava tulos",
+   "kysymys": "Viidestä mittaustuloksesta yksi poikkeaa selvästi muista. Mitä tehdään?",
+   "choices": [
+    {
+     "text": "Tulos poistetaan, koska se pilaa keskiarvon.",
+     "feedback": "Tulosta ei poisteta perustelematta. Poistamalla tuloksia voi muuttaa lopputulosta haluamaksi."
+    },
+    {
+     "text": "Tulos tarkistetaan: jos syy löytyy, poisto perustellaan ja kirjataan; muuten tulos säilytetään.",
+     "correct": true,
+     "feedback": "Oikein. Poikkeavan tuloksen syy etsitään, ja päätös kirjataan."
+    },
+    {
+     "text": "Kaikki tulokset poistetaan ja koe tehdään uudelleen.",
+     "feedback": "Hyviä tuloksia ei tarvitse hävittää. Poikkeavan tuloksen voi tarkistaa."
+    },
+    {
+     "text": "Tulos jätetään huomiotta kertomatta siitä.",
+     "feedback": "Hiljainen poisto piilottaa tiedon, joka kuuluu tulosten luotettavuuden arviointiin."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Karkea virhe etsitään, ja poikkeava tulos tarkistetaan.",
+    "**Päätelmä:** Poisto perustellaan ja kirjataan. Jos syytä ei löydy, tulos pidetään mukana ja hajonta kasvattaa epävarmuutta."
+   ]
+  },
+  {
+   "id": "p-17",
+   "tier": 1,
+   "kind": "numeric",
+   "comp": [
+    "math"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-2"
+   ],
+   "figure": "fy1-2/ruler-read",
+   "nimi": "Pienin asteikkoväli ja lukeman epävarmuus",
+   "kysymys": "Kuvassa on viivain. Yksinkertaisessa tilanteessa yksittäisen lukeman epävarmuus arvioidaan puoleksi pienimmästä asteikkovälistä. Mikä on tämän viivaimen lukeman epävarmuus millimetreinä?",
+   "answer": 0.5,
+   "unit": "mm",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 1,
+     "feedback": "Se on asteikkoväli. Epävarmuus arvioidaan sen puolikkaana."
+    }
+   ],
+   "ratkaisu": [
+    "**Lukeminen:** kuvan viivaimessa on pienet viivat joka millimetrin kohdalla, joten pienin asteikkoväli on $1\\,\\text{mm}$; kysytään lukeman epävarmuus.",
+    "**Periaate:** Yksinkertaisessa tilanteessa $\\Delta x = \\dfrac{\\text{pienin asteikkoväli}}{2}$.",
+    "**Sijoitus:** $\\Delta x = \\dfrac{1\\,\\text{mm}}{2} = 0{,}5\\,\\text{mm}$.",
+    "**Huomio:** Kokonaisepävarmuuteen vaikuttavat myös menetelmä ja muut virhelähteet."
+   ]
+  },
+  {
+   "id": "p-18",
+   "tier": 1,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 1,
+   "review": [
+    "fy1-4"
+   ],
+   "nimi": "Miksi kulmakerroin",
+   "kysymys": "Miksi suoran kulmakertoimesta saatu tulos on luotettavampi kuin yhdestä mittauspisteestä laskettu?",
+   "choices": [
+    {
+     "text": "Kaikki pisteet vaikuttavat kulmakertoimeen, joten yhden pisteen satunnaisvirheen vaikutus on pienempi.",
+     "correct": true,
+     "feedback": "Oikein. Sovitettu suora tasoittaa pisteiden satunnaisia poikkeamia."
+    },
+    {
+     "text": "Kulmakerroin ei sisällä virheitä.",
+     "feedback": "Kulmakertoimessakin on epävarmuutta. Se vain on pienempi kuin yhden pisteen."
+    },
+    {
+     "text": "Yksi piste on aina väärin.",
+     "feedback": "Yksi piste ei ole aina väärin. Se on vain herkempi satunnaisvirheelle."
+    },
+    {
+     "text": "Kulmakerroin lasketaan aina origon kautta.",
+     "feedback": "Suora ei välttämättä kulje origon kautta. Kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Sovitettu suora on koko aineiston paras kuvaus, ja kulmakerroin luetaan sovitetulta suoralta.",
+    "**Päätelmä:** Yhden pisteen satunnaisvirhe siirtää suoraa vain vähän, mutta se siirtäisi yhdestä pisteestä laskettua tulosta kokonaan."
+   ]
+  },
+  {
+   "id": "p-19",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "experiment"
+   ],
+   "min": 5,
+   "review": [
+    "fy3-6",
+    "fy6-6"
+   ],
+   "nimi": "Veden ominaislämpökapasiteetti",
+   "kysymys": "Opiskelija lämmittää $0{,}200\\,\\text{kg}$ vettä sähkövastuksella, jonka jännite on $10{,}0\\,\\text{V}$ ja virta $4{,}00\\,\\text{A}$. Lämmitys kestää $180\\,\\text{s}$, ja veden lämpötila nousee $8{,}6\\,\\text{K}$. Oleta, että kaikki sähköenergia siirtyy veteen. Laske veden ominaislämpökapasiteetti.",
+   "answer": 4200,
+   "unit": "J/(kg·K)",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 0.00024,
+     "feedback": "Jaoit väärin päin. Ominaislämpökapasiteetti on energia jaettuna massalla ja lämpötilan muutoksella."
+    },
+    {
+     "value": 36000,
+     "feedback": "Unohdit jakaa lämpötilan muutoksella $\\Delta T$. Ominaislämpökapasiteetti on energia jaettuna sekä massalla että lämpötilan muutoksella."
+    },
+    {
+     "value": 837,
+     "feedback": "Unohdit jakaa massalla $0{,}200\\,\\text{kg}$. Ominaislämpökapasiteetti on energia jaettuna sekä massalla että lämpötilan muutoksella."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** $m = 0{,}200\\,\\text{kg}$, $U = 10{,}0\\,\\text{V}$, $I = 4{,}00\\,\\text{A}$, $t = 180\\,\\text{s}$, $\\Delta T = 8{,}6\\,\\text{K}$; kysytään $c$.",
+    "**Periaate:** Veteen siirtyvä energia on sähköenergia $E = UIt$ ja veden lämpeneminen $Q = cm\\Delta T$. Kun $Q = E$, saadaan $c = \\dfrac{UIt}{m\\Delta T}$.",
+    "**Sijoitus:** $c = \\dfrac{10{,}0\\,\\text{V} \\cdot 4{,}00\\,\\text{A} \\cdot 180\\,\\text{s}}{0{,}200\\,\\text{kg} \\cdot 8{,}6\\,\\text{K}} = \\dfrac{7200\\,\\text{J}}{1{,}72\\,\\text{kg} \\cdot \\text{K}} \\approx 4{,}2 \\cdot 10^{3}\\,\\text{J/(kg} \\cdot \\text{K)}$. Lämpötilan muutoksessa on kaksi merkitsevää numeroa, joten tulos pyöristetään kahteen.",
+    "**Järkevyys:** Tulos on lähellä veden taulukkoarvoa $4190\\,\\text{J/(kg} \\cdot \\text{K)}$."
+   ]
+  },
+  {
+   "id": "p-20",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 3,
+   "review": [
+    "fy3-6"
+   ],
+   "nimi": "Lämpöhäviön suunta",
+   "kysymys": "Veden lämmityskokeessa sähkövastuksella osa vastuksen energiasta siirtyy astian seinämän kautta ympäristöön lämpönä. Tulos lasketaan olettaen, että kaikki sähköenergia lämmittää vettä. Miten häviö vaikuttaa laskettuun $c$:n arvoon?",
+   "choices": [
+    {
+     "text": "Laskettu $c$ on liian pieni.",
+     "feedback": "Häviön takia veden lämpötila nousee vähemmän kuin ilman häviötä. Pienempi $\\Delta T$ nimittäjässä tekee tuloksesta suuremman, ei pienemmän."
+    },
+    {
+     "text": "Laskettu $c$ on liian suuri, ja virhe on systemaattinen.",
+     "correct": true,
+     "feedback": "Oikein. Veden lämpötila nousee vähemmän kuin ilman häviötä, joten nimittäjän $\\Delta T$ on pienempi ja $c$ tulee liian suureksi joka mittauksessa."
+    },
+    {
+     "text": "Häviö ei vaikuta tulokseen.",
+     "feedback": "Häviö pienentää lämpötilan nousua, joten se vaikuttaa tulokseen."
+    },
+    {
+     "text": "Häviö on satunnaisvirhe, ja keskiarvo poistaa sen.",
+     "feedback": "Häviö on joka mittauksessa samansuuntainen, joten se on systemaattinen. Keskiarvo ei poista sitä."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** $c = \\dfrac{E}{m\\Delta T}$, ja $E$ lasketaan sähköenergiasta.",
+    "**Päättely:** Jos osa energiasta siirtyy ympäristöön, veden lämpötila nousee vähemmän: todellinen $\\Delta T$ on pienempi kuin ilman häviötä.",
+    "**Päätelmä:** Laskussa $E$ pidetään koko sähköenergiana, mutta $\\Delta T$ on pienentynyt, joten laskettu $c$ on liian suuri. Virhe on samansuuntainen joka mittauksessa."
+   ]
+  },
+  {
+   "id": "p-21",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "math",
+    "experiment"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-3"
+   ],
+   "nimi": "Lämpötilan muutoksen suhteellinen epävarmuus",
+   "kysymys": "Lämpötila luetaan lämpömittarista kaksi kertaa, ja kummankin lukeman epävarmuus on $0{,}5\\,\\text{K}$. Lämpötilan muutos on $8{,}0\\,\\text{K}$. Erotuksen epävarmuus on kummankin lukeman epävarmuuden summa. Laske muutoksen suhteellinen epävarmuus prosentteina.",
+   "answer": 12.5,
+   "unit": "%",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 6.25,
+     "feedback": "Käytit epävarmuutena vain yhtä lukeman epävarmuutta. Erotuksessa molempien lukemien epävarmuudet lasketaan yhteen."
+    },
+    {
+     "value": 1.0,
+     "feedback": "Tämä on erotuksen epävarmuus kelvineinä. Kysyttiin suhteellista epävarmuutta prosentteina."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** lukeman epävarmuus $0{,}5\\,\\text{K}$ kummallakin lukemalla, muutos $\\Delta T = 8{,}0\\,\\text{K}$; kysytään $\\varepsilon$.",
+    "**Periaate:** Erotuksen epävarmuus on epävarmuuksien summa: $\\Delta(\\Delta T) = 0{,}5\\,\\text{K} + 0{,}5\\,\\text{K} = 1{,}0\\,\\text{K}$. Suhteellinen epävarmuus on $\\varepsilon = \\dfrac{\\Delta(\\Delta T)}{\\Delta T} \\cdot 100\\,\\%$.",
+    "**Sijoitus:** $\\varepsilon = \\dfrac{1{,}0\\,\\text{K}}{8{,}0\\,\\text{K}} \\cdot 100\\,\\% = 12{,}5\\,\\% \\approx 13\\,\\%$.",
+    "**Järkevyys:** Jos muutos olisi $40\\,\\text{K}$, suhteellinen epävarmuus olisi vain $2{,}5\\,\\%$. Siksi suuri muutos on parempi."
+   ]
+  },
+  {
+   "id": "p-22",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy3-3",
+    "fy3-13"
+   ],
+   "figure": "fy3-3/extrapolation-points",
+   "nimi": "Ekstrapolointi kaasun paineesta",
+   "kysymys": "Kuvassa on kaasun paine lämpötilan funktiona suljetussa jäykässä astiassa. Pisteet asettuvat likimain suoralle. Mikä on mallin mukainen paine lämpötilassa $-100\\,{}^\\circ\\text{C}$, jos kaasu pysyy kaasuna ja suora jatkuu?",
+   "answer": 47.5,
+   "unit": "kPa",
+   "tolerance": 0.05,
+   "mistakes": [
+    {
+     "value": 102.5,
+     "feedback": "Tämä on paine lämpötilassa $+100\\,{}^\\circ\\text{C}$. Lämpötilan merkki unohtui: kun lämpötila laskee, kaasun paine pienenee."
+    }
+   ],
+   "ratkaisu": [
+    "**Lukeminen:** sovitetun suoran kaksi kaukana toisistaan olevaa pistettä ovat $(0\\,{}^\\circ\\text{C};\\ 75\\,\\text{kPa})$ ja $(100\\,{}^\\circ\\text{C};\\ 102{,}5\\,\\text{kPa})$.",
+    "**Periaate:** Suoran yhtälö on $p = k\\theta + b$, missä $k = \\dfrac{\\Delta p}{\\Delta \\theta} = \\dfrac{102{,}5\\,\\text{kPa} - 75\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = 0{,}275\\,\\text{kPa}/{}^\\circ\\text{C}$ ja $b = 75\\,\\text{kPa}$.",
+    "**Sijoitus:** $p(-100\\,{}^\\circ\\text{C}) = 0{,}275\\,\\text{kPa}/{}^\\circ\\text{C} \\cdot (-100\\,{}^\\circ\\text{C}) + 75\\,\\text{kPa} = 47{,}5\\,\\text{kPa}$.",
+    "**Huomio:** Tulos on mallin ennuste mitatun alueen ulkopuolelle. Se pätee vain, jos suora jatkuu ja kaasu pysyy kaasuna."
+   ]
+  },
+  {
+   "id": "p-23",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "graph",
+    "experiment"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-4",
+    "fy4-2"
+   ],
+   "figure": "fy4-2/fall-points",
+   "nimi": "Linearisointi putoamisliikkeestä",
+   "kysymys": "Kuvassa on teräskuulan putoamismatka $s$ ajan $t$ funktiona. Mallin mukaan $s = \\tfrac{1}{2}\\,g\\,t^2$. Mitä suureita piirretään akseleille, jotta pisteet asettuvat suoralle ja kulmakertoimesta saa putoamiskiihtyvyyden?",
+   "choices": [
+    {
+     "text": "$s$ pystyakselille ja $t$ vaaka-akselille",
+     "feedback": "Kuvaaja on kaareva, koska $s$ riippuu ajasta toisessa potenssissa. Piirrä toinen akseli ajan neliönä."
+    },
+    {
+     "text": "$s$ pystyakselille ja $t^2$ vaaka-akselille; kulmakerroin on $g/2$",
+     "correct": true,
+     "feedback": "Oikein. Kun $x = t^2$, saadaan $s = \\tfrac{g}{2}\\,x$. Se on suora, ja $g = 2k$."
+    },
+    {
+     "text": "$s^2$ pystyakselille ja $t$ vaaka-akselille",
+     "feedback": "Tällöin $s^2 = \\tfrac{g^2}{4}\\,t^4$, joka ei ole suora."
+    },
+    {
+     "text": "$s$ pystyakselille ja $\\sqrt{t}$ vaaka-akselille",
+     "feedback": "Tällöin $s = \\tfrac{g}{2}\\,x^4$, joka ei ole suora."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Suora syntyy, kun pystyakselin suure on vaaka-akselin suureen kerrannainen: $y = kx$.",
+    "**Päätelmä:** Valitaan $y = s$ ja $x = t^2$. Silloin $s = \\tfrac{g}{2}\\,x$, kulmakerroin on $k = \\tfrac{g}{2}$ ja $g = 2k$."
+   ]
+  },
+  {
+   "id": "p-24",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "communication"
+   ],
+   "min": 3,
+   "review": [
+    "fy5-2"
+   ],
+   "figure": "fy5-2/virhe",
+   "nimi": "Lankun tukivoimat",
+   "kysymys": "Tasa-aineinen lankku lepää kahden tuen varassa. Tuki 1 on $1{,}5\\,\\text{m}$ ja tuki 2 $1{,}0\\,\\text{m}$ päässä lankun keskikohdasta, eri puolilla. Kuvassa on opiskelijan piirtämä voimakuvio. Mikä siinä on vialla?",
+   "choices": [
+    {
+     "text": "Tukivoimat $\\overline{N}_1$ ja $\\overline{N}_2$ on piirretty yhtä pitkiksi, vaikka lähempänä keskikohtaa oleva tuki kantaa enemmän.",
+     "correct": true,
+     "feedback": "Oikein. Momenttien tasapainosta keskikohdan suhteen $N_1 \\cdot 1{,}5\\,\\text{m} = N_2 \\cdot 1{,}0\\,\\text{m}$, joten $N_2 = 1{,}5\\,N_1$."
+    },
+    {
+     "text": "Paino $\\overline{G}$ on piirretty lankun keskeltä.",
+     "feedback": "Tasa-aineisen lankun painopiste on keskellä, joten paino piirretään sieltä. Tämä on oikein."
+    },
+    {
+     "text": "Tukivoimien summa on yhtä suuri kuin paino.",
+     "feedback": "Tämä on oikein: pystysuunnassa $N_1 + N_2 = G$. Virhe on tukivoimien jaossa."
+    },
+    {
+     "text": "Voimakuviossa ei saa olla useampaa kuin yksi tukivoima.",
+     "feedback": "Jokaisesta tuesta tulee oma tukivoima. Niitä voi olla useampi."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Tasapainossa sekä voimien summa että momenttien summa ovat nolla.",
+    "**Päättely:** Valitaan pyörimisakseli keskikohtaan. Painon momentti on nolla, joten $N_1 \\cdot 1{,}5\\,\\text{m} = N_2 \\cdot 1{,}0\\,\\text{m}$ ja $N_2 = 1{,}5\\,N_1$.",
+    "**Päätelmä:** Tukivoimat eivät voi olla yhtä suuret. Lähempänä oleva tuki 2 kantaa enemmän, ja summa $N_1 + N_2 = G$."
+   ]
+  },
+  {
+   "id": "p-25",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment"
+   ],
+   "min": 3,
+   "review": [
+    "fy1-8",
+    "fy1-3"
+   ],
+   "nimi": "Heilurikokeen suunnitelma",
+   "kysymys": "Opiskelija haluaa selvittää, riippuuko heilurin jaksonaika heilurin pituudesta. Mikä suunnitelma on oikea?",
+   "choices": [
+    {
+     "text": "Muutetaan pituutta ja massaa yhtä aikaa ja mitataan jaksonaika.",
+     "feedback": "Kun kaksi muuttujaa muuttuu yhtä aikaa, ei voi päätellä, kumpi aiheuttaa jaksonajan muutoksen."
+    },
+    {
+     "text": "Pidetään pituus vakiona ja muutetaan heilahduskulmaa.",
+     "feedback": "Tämä tutkii heilahduskulman vaikutusta, ei pituuden. Muutettava muuttuja on väärä."
+    },
+    {
+     "text": "Muutetaan pituutta, pidetään massa ja heilahduskulma vakioina ja mitataan useiden heilahdusten aika jokaisella pituudella.",
+     "correct": true,
+     "feedback": "Oikein. Vain pituus muuttuu, ja usean heilahduksen aika pienentää epävarmuutta."
+    },
+    {
+     "text": "Mitataan yhden heilahduksen aika kerran yhdellä pituudella.",
+     "feedback": "Yksi mittaus yhdellä pituudella ei kerro riippuvuudesta, eikä se arvioi epävarmuutta."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Muutetaan yhtä muuttujaa, pidetään muut vakiona, ja mitataan niin suuri aika, että suhteellinen epävarmuus jää pieneksi.",
+    "**Päätelmä:** Muutettava on pituus, mitattava jaksonaika (monesta heilahduksesta), vakioita massa ja heilahduskulma."
+   ]
+  },
+  {
+   "id": "p-26",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy3-1",
+    "fy1-4"
+   ],
+   "nimi": "Jousivakio kuvaajasta",
+   "kysymys": "Jousen venymä $x$ on voiman $F$ funktiona suora, joka kulkee pisteiden $(2{,}0\\,\\text{N};\\ 1{,}0\\,\\text{cm})$ ja $(10{,}0\\,\\text{N};\\ 5{,}0\\,\\text{cm})$ kautta. Laske jousivakio $k = \\dfrac{\\Delta F}{\\Delta x}$ yksikössä $\\text{N/m}$.",
+   "answer": 200,
+   "unit": "N/m",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 2.0,
+     "feedback": "Tämä on jousivakio yksikössä $\\text{N/cm}$. Muunna senttimetrit metreiksi."
+    },
+    {
+     "value": 0.5,
+     "feedback": "Tämä on käänteisluku $\\Delta x / \\Delta F$ yksikössä $\\text{cm/N}$. Jousivakio on voima venymää kohti."
+    }
+   ],
+   "ratkaisu": [
+    "**Annettu ja kysytty:** suoran kaksi pistettä; kysytään jousivakio $k = \\dfrac{\\Delta F}{\\Delta x}$ yksikössä $\\text{N/m}$.",
+    "**Muunnos:** $\\Delta x = 5{,}0\\,\\text{cm} - 1{,}0\\,\\text{cm} = 4{,}0\\,\\text{cm} = 0{,}040\\,\\text{m}$ ja $\\Delta F = 10{,}0\\,\\text{N} - 2{,}0\\,\\text{N} = 8{,}0\\,\\text{N}$.",
+    "**Sijoitus:** $k = \\dfrac{8{,}0\\,\\text{N}}{0{,}040\\,\\text{m}} = 200\\,\\text{N/m}$.",
+    "**Järkevyys:** Jousi venyy $1\\,\\text{cm}$ kahden newtonin voimalla, mikä on tavallisen kokeilujousen luokkaa."
+   ]
+  },
+  {
+   "id": "p-27",
+   "tier": 2,
+   "kind": "choice",
+   "comp": [
+    "experiment",
+    "communication"
+   ],
+   "min": 3,
+   "review": [
+    "fy3-6"
+   ],
+   "nimi": "Menetelmän kehittäminen",
+   "kysymys": "Veden lämmityskokeessa osa vastuksen energiasta siirtyy astian ja ympäristön kautta pois, ja tulos on siksi liian suuri. Mikä muutos kohdistuu tähän virhelähteeseen?",
+   "choices": [
+    {
+     "text": "Toistetaan koe viisi kertaa ja lasketaan keskiarvo.",
+     "feedback": "Toisto pienentää satunnaisvirheen vaikutusta, mutta häviö on systemaattinen eikä poistu keskiarvolla."
+    },
+    {
+     "text": "Käytetään tarkempaa sekuntikelloa.",
+     "feedback": "Kello ei vaikuta siihen, kuinka paljon energiaa häviää. Se pienentäisi vain ajan epävarmuutta."
+    },
+    {
+     "text": "Lisätään astialle kansi ja eriste, jolloin ympäristöön siirtyvä lämpömäärä pienenee.",
+     "correct": true,
+     "feedback": "Oikein. Muutos kohdistuu nimettyyn virhelähteeseen: häviö pienenee, ja laskettu $c$ pienenee kohti oikeaa arvoa."
+    },
+    {
+     "text": "Kirjoitetaan raporttiin, että virhe on inhimillinen.",
+     "feedback": "”Inhimillinen virhe” ei nimeä lähdettä eikä kerro, miten sitä pienennetään."
+    }
+   ],
+   "ratkaisu": [
+    "**Periaate:** Menetelmän parannuksen pitää kohdistua nimettyyn virhelähteeseen, ja sen pitää näkyä aineistossa.",
+    "**Päätelmä:** Eristys ja kansi pienentävät lämpöhäviötä. Lämpötila nousee silloin enemmän, nimittäjän $\\Delta T$ kasvaa ja laskettu $c$ pienenee kohti oikeaa arvoa."
+   ]
+  },
+  {
+   "id": "p-28",
+   "tier": 2,
+   "kind": "numeric",
+   "comp": [
+    "graph",
+    "math"
+   ],
+   "min": 4,
+   "review": [
+    "fy4-2"
+   ],
+   "figure": "fy4-2/ex-tv",
+   "nimi": "Matka nopeuskuvaajasta",
+   "kysymys": "Kuvassa on potkulaudan nopeus ajan funktiona. Laske laudan kulkema matka kuvan koko aikavälillä.",
+   "answer": 22.5,
+   "unit": "m",
+   "tolerance": 0.02,
+   "mistakes": [
+    {
+     "value": 35,
+     "feedback": "Käytit loppunopeutta $7{,}0\\,\\text{m/s}$ koko ajan. Nopeus kasvaa, joten käytä keskinopeutta tai pinta-alaa."
+    },
+    {
+     "value": 5.0,
+     "feedback": "Tämä on nopeuden muutos $\\Delta v$. Matka on kuvaajan ja aika-akselin väliin jäävä pinta-ala."
+    }
+   ],
+   "ratkaisu": [
+    "**Lukeminen:** nopeus kasvaa tasaisesti arvosta $2{,}0\\,\\text{m/s}$ arvoon $7{,}0\\,\\text{m/s}$ ajassa $5{,}0\\,\\text{s}$.",
+    "**Periaate:** $(t, v)$-kuvaajan ja aika-akselin väliin jäävä pinta-ala on kuljettu matka. Kuvio on suorakulmainen trapetsi: $s = \\dfrac{v_1 + v_2}{2}\\,t$.",
+    "**Sijoitus:** $s = \\dfrac{2{,}0\\,\\text{m/s} + 7{,}0\\,\\text{m/s}}{2} \\cdot 5{,}0\\,\\text{s} = 22{,}5\\,\\text{m}$.",
+    "**Järkevyys:** Keskinopeus $4{,}5\\,\\text{m/s}$ ajassa $5{,}0\\,\\text{s}$ antaa saman matkan."
+   ]
+  }
+ ]
+}

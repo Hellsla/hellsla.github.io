@@ -279,3 +279,24 @@ The volume is directly proportional to the temperature and inversely proportiona
 **Substitution:** $\dfrac{n_\text{A}}{n_\text{B}} = \dfrac{100\,\text{kPa}}{60\,\text{kPa}} = 1.667$
 **Answer:** Vessel A holds about $1.7$ times as much gas as vessel B (calculated $1.667$), two significant figures, because the pressure $60\,\text{kPa}$ read from the graph has two figures.
 **Reasonableness:** Line A is steeper than line B, so vessel A holds more gas. The amounts are $0.0602\,\text{mol}$ and $0.0361\,\text{mol}$, and their ratio is $1.67 \approx 1.7$, as in the task where the difference is calculated in moles.
+
+## fy3-10-L2-10
+**Asked:** the order of magnitude of the amount of substance $n$ of the air in a classroom.
+
+**Principle:** Air can be treated as an ideal gas, so the equation of state $pV = nRT$ links pressure, volume, amount of substance and temperature. When $p$, $V$ and $T$ are known, $n$ is found by solving for it. To estimate an order of magnitude it is enough that the numbers have the right power of ten and the units are right.
+
+**Model answer:** The amount of substance is estimated from the room's volume, the pressure and the temperature.
+
+**Assumptions.** The classroom is a box: length $8\,\text{m}$, width $7\,\text{m}$ and height $3\,\text{m}$, so $V = 168\,\text{m}^3$. The pressure is $p = 10^{5}\,\text{Pa}$ (the task's assumption) and the temperature $20\,{}^\circ\text{C}$. A small classroom is about $7\,\text{m}\cdot6\,\text{m}\cdot2.5\,\text{m} = 105\,\text{m}^3$ and a large one about $10\,\text{m}\cdot8\,\text{m}\cdot3\,\text{m} = 240\,\text{m}^3$, and room temperature is $15\ldots25\,{}^\circ\text{C}$, so the calculation is worth repeating with these extremes.
+
+**Conversion.** $T = 20 + 273.15 = 293\,\text{K}$.
+
+**Formula in symbols.** $pV = nRT$, so $n = \dfrac{pV}{RT}$.
+
+**Estimate in your head.** $p \approx 10^{5}\,\text{Pa}$, $V \approx 10^{2}\,\text{m}^3$ and $RT \approx 2.4\cdot10^{3}\,\text{J/mol}$ give $n \approx \tfrac{10^{7}}{2.4\cdot10^{3}} \approx 4\cdot10^{3}\,\text{mol}$, so $n \approx 4\cdot10^{3}\,\text{mol}$. The factor is above $3$, so the estimate points to $10^{4}\,\text{mol}$; the more exact calculation confirms it.
+
+**More exact calculation.** $n = \dfrac{10^{5}\,\text{Pa}\cdot168\,\text{m}^3}{8.31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}}\cdot293\,\text{K}}$, that is $n = 6.9\cdot10^{3}\,\text{mol}$. The factor 6.9 is over 3, so the order of magnitude is $10^{4}\,\text{mol}$.
+
+**Answer:** $10^{4}\,\text{mol}$.
+
+**Reasonableness:** With different assumptions ($V = 105\ldots240\,\text{m}^3$, $T = 288\ldots298\,\text{K}$) the amount of substance is $4.2\cdot10^{3}\ldots1.0\cdot10^{4}\,\text{mol}$, always the same order of magnitude. The result makes sense: a mole of air is about $29\,\text{g}$, so $6.9\cdot10^{3}\,\text{mol}$ is about $200\,\text{kg}$ of air, and a roomful of air weighs about $1.2\,\tfrac{\text{kg}}{\text{m}^3}\cdot168\,\text{m}^3 \approx 200\,\text{kg}$.

@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4ddc19b2fcb1d05d
+CONTENT-HASH: ad8ce9f8b98855f1
+SCOPE: delta added-exercise from 4ddc19b2fcb1d05d base 16be6589b711
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] fy5-14-L2-07 task text — the student's formula uses $v_\text{H}$ without saying it is the listener's speed; the Periaate explains it afterwards. Acceptable, as the error is the exercise's point.
+- [Minor] fy5-14-L1-11, choice $10^{-2}\,\text{m}$ feedback — "etuliite kilo on tulkittu kymmenentuhatta kertaa" is awkward; write "etuliite kilo on tulkittu arvoksi $10^{4}$".
+- [Minor] fy5-14-L1-11 solution, Tarkempi lasku — a blank line before "Kerroin 1,7 on alle 3" is harmless on the page but differs from sibling solutions; no change needed on screen.
 
 ## Checked
-- Delta round 1: the only change is $v_\text{L}$ to $v_\text{H}$ in the student's formula of fy5-14-L2-07 (exercises.json).
-- Opened open-exercises-L2-1280-7 (task 14-17 with its solution open) and L2-1280-8 (end of its solution and 14-18 start): the formula $f = f_0 \cdot \tfrac{v+v_\text{H}}{v}$ renders in KaTeX, subscript upright and legible, no clipping or overflow; solution blocks and Sijoitus rows intact.
-- Notation now matches the chapter's listener symbol $v_\text{H}$ and the solution's Periaate (formula for a moving listener); no number or unit touched.
-- Layout checks clean per packet.
+- Captures fy5-14-open-exercises-1280-9 (14-11 task with wrong-choice feedback open) and -10 (full solution, Vastaus, Järkevyys): chain aligned at `=`, units upright, decimal comma, no clipping.
+- Other exercises not re-reviewed (delta).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

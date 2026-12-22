@@ -72,6 +72,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: mallin jaksonaika",
       "prompt": "Mallikäyrän $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$ jaksonaika $T$ muutetaan arvosta $0{,}80\\,\\text{s}$ arvoon $1{,}60\\,\\text{s}$, ja amplitudi pysyy samana. Miten käyrä muuttuu kuvaajan aikavälillä $0$–$5\\,\\text{s}$?",
       "justify": true,
@@ -82,16 +83,24 @@
       "choices": [
         {
           "text": "Huiput harvenevat: täysiä värähdyksiä mahtuu väliin puolet vähemmän.",
+          "figure": "fy5-7/opt-slow",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä: arvolla $T = 0{,}80\\,\\text{s}$ väliin mahtuu $N = 6$ täyttä värähdystä ja taajuus on $1{,}25\\,\\text{Hz}$, arvolla $T = 1{,}60\\,\\text{s}$ vain $N = 3$ ja taajuus $0{,}625\\,\\text{Hz}$. Yksi värähdys kestää kaksi kertaa kauemmin, joten käyrä venyy vaakasuunnassa ja taajuus $f = \\tfrac{1}{T}$ puolittuu."
         },
         {
           "text": "Huiput tihenevät: täysiä värähdyksiä mahtuu väliin kaksi kertaa enemmän.",
+          "figure": "fy5-7/opt-fast",
           "feedback": "Mallin arvot kumoavat tämän: värähdyksiä on $N = 6$ arvolla $T = 0{,}80\\,\\text{s}$ mutta vain $N = 3$ arvolla $T = 1{,}60\\,\\text{s}$. Suurempi jaksonaika tarkoittaa, että yksi värähdys kestää kauemmin, joten niitä mahtuu samaan aikaan vähemmän. Tihenemisen saisi aikaan suurempi taajuus eli pienempi jaksonaika."
         },
         {
           "text": "Huiput nousevat kaksi kertaa korkeammalle, ja värähdyksiä on yhtä monta.",
+          "figure": "fy5-7/opt-high",
           "feedback": "Mallin arvot kumoavat tämän: huippujen korkeus on koko ajan sama, koska amplitudi ei muuttunut, mutta värähdyksiä on $N = 6$:n sijaan $N = 3$. Jaksonaika muuttaa käyrää vaakasuunnassa eli ajan suunnassa, amplitudi pystysuunnassa."
+        },
+        {
+          "text": "Huiput madaltuvat puoleen korkeuteen, ja värähdyksiä on yhtä monta.",
+          "figure": "fy5-7/opt-low",
+          "feedback": "Jaksonaika ei vaikuta huippujen korkeuteen: korkeuden määrää amplitudi, ja se pysyy samana. Kun jaksonaika kaksinkertaistuu, huiput ovat yhtä korkeita kuin ennen mutta harvemmassa."
         }
       ]
     },

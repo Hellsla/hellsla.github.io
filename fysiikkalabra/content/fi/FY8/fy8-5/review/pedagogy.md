@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: bec3274b604c544a
+CONTENT-HASH: cd578eb05aa33728
 
 ## Blocking
-(none)
+none
 
 ## Polish
-- inquiry.json ennuste-1, koe-1 — the feedback quotes seed-specific model values ("8, 9, 9, 10", "82", "90,1–91,8 %"); they match the first series but will differ if the student presses *Uusi mittaussarja* first. The text already says "esimerkiksi"; consider adding "ensimmäisessä sarjassa" to the 10-measurement figures too.
-- lesson.md "Orbitaali kuvaa elektronin kvanttitilaa" — paragraph is dense (about 110 words, six ideas); splitting the 90 % boundary and the 0,14 nm radius into their own paragraph would read better on a phone.
-- lesson.md "Sallitut tilat" — "vetyatomissa mitä enemmän solmuja, sitä suurempi energia" is good, but a short remark that 2s and 2p have the same energy in hydrogen (stated later) would pre-empt the question of why 2s and 2p share a node count yet differ in shape.
-- inquiry.json tarkistus-3 — the reasonableness check "3–6-kertainen" compares 10,2 eV with 1,6–3,3 eV; "noin kolme kertaa näkyvän valon fotonin energia" is clearer.
+- lesson.md "Kaava: Kuoret, orbitaalit ja energiatasot" — the second paragraph packs orbital count per subshell, spin and Pauli into one block, and the lesson never says why a subshell has 1, 3, 5, 7 orbitals beyond p — split it into two short paragraphs (orbitaalien määrä / spin ja 2n²) so the 17-year-old can follow each step.
+- inquiry.json ennuste-1 — the feedback of every option quotes concrete model values (8, 9, 9, 10; 90,1–91,8 %) that the student has not seen when the box is first answered; it reads fine once reopened after koe-1 but the wording "esimerkiksi" would be clearer as "kokeessa 1 mallin arvot olivat ..." — rephrase.
+- inquiry.json koe-2 — the student records only 1s, 2s and 2p peaks, but ennuste-2 concerns 1s only; add a sentence in the intro that the 1s row tests the prediction and the other two rows are for the conclusion.
+- inquiry.json tarkistus-4 and exit ticket 2 both ask the standing-wave idea (string); fine, but exit ticket 2 could ask the more transferable "mitä solmu tarkoittaa elektronille" instead of repeating the string analogy.
 
 ## Checked
-- Learning path: prerequisites (double slit, Bohr levels) retrieved; standing wave to nodes to probability to orbital to shells to chemistry follows the slot goals, no more; the opening question is answered only after the investigation.
-- Two predictions are arguable before evidence, each wrong option names a real misconception (orbital as wall, radius as path, density maximum equals most common distance).
-- Experiments can refute the predictions: koe-1 varies only N with orbital and p locked; koe-2 varies only the state with N and p locked. The result emerges from random draws, not from a formula.
-- Sim at 390 px: picture, histogram, controls and readout clear; assumptions and calculation behind closed boxes; lead text under 30 words.
-- Figures (string, nodes, cloud, levels) recognisable, uncluttered, colour never alone (labels beneath each orbital); alt descriptions give the same data without the answer.
-- Worked example: seven stages, one step each, symbolic before numeric, reasonableness check.
-- Checks: concept choices with misconception distractors, a calculation, an explain item with observable criteria; exit ticket tests configuration and the standing-wave idea.
-- Workload: retrieval, error-spotting, transfer and explain tasks optional, so it fits one lesson.
-- Finnish terms match the glossary (aaltomekaaninen atomimalli, orbitaali, todennäköisyystulkinta); the glossary says the de Broglie wavelength is not taught, and the lesson does not teach it.
-- Content hash was unchanged at the end of the review.
+- Path: Bohr (prior) -> standing wave -> probability -> orbital as 90 % threshold -> shell counts -> configurations; the opening question is answered by the cloud figure and the "Yleinen virhekäsitys" box, without going beyond the slot (no Schrödinger, no de Broglie).
+- Ennuste 1 and 2 can be refuted by the sim (series scatter at N = 10, outside hits at N = 1000, histogram hump at 0,05 nm); koe-1 varies N only, koe-2 varies the state only, the rest locked.
+- Ennuste 2 option figures are histogram sketches without verdict; the Bohr option shows a spike and the correct hump is not marked.
+- Sim at 390 and 1280 px: sample plot, histogram and readouts legible; the text lives behind Käyttöohje, Mallin oletukset, Laskennan selitys; Tutki shows the sim beside the experiments in the wide layout.
+- Cloud figure (N = 1, 20, 1000) shows the data, not the answer; the through-view caveat is in the description and the model text.
+- Example: seven stages, one step each, units converted by substitution, sanity check linked to the red Balmer line.
+- Pysähdy items give quick retrieval after each theory step; workload fits one hour with the optional items skipped.
+- Tarkistus 1 and 2 use misconception distractors (orbit, wall, smeared electron, nodes lower energy); explain criteria are observable and match the questions.
+- Finnish read through: terms match the glossary, case endings after numbers and units correct.
+- Exercises not judged (reviewed apart).

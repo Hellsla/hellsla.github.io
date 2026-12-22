@@ -50,25 +50,30 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 1: how much electricity is lost",
       "justify": true,
       "prompt": "A power plant feeds electricity into the grid, and it travels through the national grid and the distribution network to the wall socket. About what share of the electrical energy fed into the grid is lost on the way in Finland?",
       "choices": [
         {
           "text": "About $0.1\\,\\%$, because the electricity grid is almost lossless.",
+          "figure": "fy2-7/opt-loss-01",
           "feedback": "The loss is larger. When a current flows in a wire, the wire always gets warm, and in thousands of kilometres of wires and in many transformers the losses add up. In Finland the losses are about $4\\,\\%$ of consumption (Finnish Energy, 2024)."
         },
         {
           "text": "About $4\\,\\%$, so most of the electricity arrives but the loss is still significant.",
+          "figure": "fy2-7/opt-loss-4",
           "correct": true,
           "feedback": "Correct. In Finland the losses of the grid in 2024 were about $4\\,\\%$ of electricity consumption (Finnish Energy, Sähkövuosi 2024). That is about $3\\,\\text{TWh}$ a year, so even a small percentage is a large amount of energy."
         },
         {
           "text": "About $25\\,\\%$, because over a long distance a quarter of the energy has time to be lost.",
+          "figure": "fy2-7/opt-loss-25",
           "feedback": "If a quarter of the sent energy turned into heat, every fourth unit produced by power plants would only heat wires and transformers. Long distances are covered with high voltage precisely so that the loss stays small, in Finland at about $4\\,\\%$."
         },
         {
           "text": "About half, because at least half of the energy is always lost.",
+          "figure": "fy2-7/opt-loss-50",
           "feedback": "If half were lost, power plants would have to produce twice what users need. The loss is not a fixed share but depends on the voltage, the distance and the wires, and in Finland it is about $4\\,\\%$."
         }
       ]
@@ -302,24 +307,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Concept",
       "prompt": "Two district heating pipes transfer the same thermal energy. One is insulated with thick insulation and the other with thin. Which pipe has the larger loss and why?",
       "choices": [
         {
           "text": "The pipe with thin insulation, because more heat escapes through it into the surroundings.",
+          "figure": "fy2-7/opt-pipe-thin",
           "correct": true,
           "feedback": "Correct. Hot water is warmer than its surroundings, and heat escapes through the pipe along the whole way. Thick insulation slows this down, so with thin insulation more heat goes into the surroundings and less arrives."
         },
         {
           "text": "The pipe with thick insulation, because the insulation takes energy into itself.",
+          "figure": "fy2-7/opt-pipe-thick",
           "feedback": "Insulation does not use up energy. Its job is to slow down the heat getting into the surroundings, so thick insulation reduces the loss."
         },
         {
           "text": "The loss is the same, because the energy transferred is the same.",
+          "figure": "fy2-7/opt-pipe-same",
           "feedback": "The energy transferred is the same, but the loss is not. The thickness of the insulation affects how much heat escapes into the surroundings on the way."
         },
         {
           "text": "Neither pipe loses anything, because the water stays in the pipe.",
+          "figure": "fy2-7/opt-pipe-none",
           "feedback": "The water stays in the pipe, but energy passes from it as heat through the pipe wall and the insulation into the surroundings. That is why the loss of the district heating network is about $9\\,\\%$."
         }
       ]

@@ -2,6 +2,7 @@
 Q = c m ΔT with c from the lesson's table; ΔT in K equals the difference of the celsius readings.
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json
+import math
 
 c_vesi, c_jaa, c_al, c_hiekka, c_rauta, c_kupari = 4190, 2100, 900, 800, 450, 385   # J/(kg·K), lesson table
 a = {}
@@ -49,4 +50,11 @@ Q_kylma = c_vesi * 0.50 * (20 - 0)                            # comparison of th
 Q_ero = Q_kuuma - Q_kylma                                     # the hot sample must give out 125 700 J more before freezing can start; ratio 167 600/41 900 = 4,0
 assert (Q_kuuma, Q_kylma, Q_ero, Q_kuuma / Q_kylma) == (167600, 41900, 125700, 4.0)
 a["fy3-6-L2-10"] = Q_kuuma / 1e3                              # 167,6 kJ -> 170 kJ (two significant figures)
+# fy3-6-L1-10 (order-of-magnitude task, no printed key): bath water Q = c m ΔT, reference and defensible extremes (R1, R2)
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+c_MAFY = 4182                                            # MAFY: water 4,182 kJ/(kg·K) (given)
+ref = c_MAFY * 150 * (38 - 10); lo = c_MAFY * 120 * (36 - 12)   # 17,56 MJ; lo: 120 l, ΔT 24 K = 12,0 MJ
+hi = c_MAFY * 180 * 32
+assert decade(lo) == decade(ref) == decade(hi) == 7 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

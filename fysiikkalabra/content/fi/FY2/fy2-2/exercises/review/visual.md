@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c9585195d61ae4a7
+CONTENT-HASH: e1ef5a61fd629f76
+SCOPE: delta added-exercise from c9585195d61ae4a7 base 16be6589b711
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] fy2-2-L1-12 Mallivastaus — only restates the method — fold into Periaate.
 
 ## Checked
-- fy2-2-open-exercises-L3-1280-5.png (2-23 reworded task text; 2-22 Järkevyys with the new "ja lukuarvoja ei voi verrata ennen yksiköiden muuntamista"), L3-1280-2.png (2-20 with the new Järkevyys sentence on the energy-unit solution). Layout intact, KaTeX and units upright, no clipping. The tea-water Järkevyys (L3-05 teeveden kiehauttaminen) is plain inline LaTeX with units, read from source.
+- fy2-2-open-exercises-1280-11.png (L1-12 solution, every part); task text and feedback read from the packet. Set still reads as one.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -295,24 +295,29 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Concept",
       "prompt": "The ice in a cool bag has just melted completely, and there is water at $0\\,{}^\\circ\\text{C}$ inside. The same power is coming through the wall as a moment ago. What happens to the inside temperature next, and why?",
       "choices": [
         {
           "text": "It stays at $0\\,{}^\\circ\\text{C}$, because the water is already cold.",
+          "figure": "fy3-16/opt-stay",
           "feedback": "The temperature stays at $0\\,{}^\\circ\\text{C}$ only as long as the change of state is going on. When the ice has run out, the energy is no longer used for melting but raises the temperature of the water."
         },
         {
           "text": "It rises, because the energy is no longer used to melt ice but to heat the water, $Q = cm\\Delta T$.",
+          "figure": "fy3-16/opt-rise",
           "feedback": "Correct. The power is the same as before, but the destination has changed: the energy now raises the temperature of the water. The temperature rises quickly at first and slows down as the difference from the outside temperature becomes smaller.",
           "correct": true
         },
         {
           "text": "It drops, because the melted ice cools the water.",
+          "figure": "fy3-16/opt-fall",
           "feedback": "The melted ice is already water, and water cannot cool itself. Energy comes into the bag all the time, so the inside temperature does not drop."
         },
         {
           "text": "It jumps straight to the outside temperature, because the insulation does not work without ice.",
+          "figure": "fy3-16/opt-jump",
           "feedback": "The insulation works just as well without ice, and the power is the same as before. When there is water, its heat capacity ($C = cm$) slows down the warming, so the temperature rises gradually."
         }
       ]

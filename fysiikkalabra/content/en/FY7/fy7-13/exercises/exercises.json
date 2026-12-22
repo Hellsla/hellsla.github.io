@@ -106,6 +106,37 @@
       "hints": [
         "The value is in the MAFY tables, in the table *Spektriviivoja* (spectral lines)."
       ]
+    },
+    {
+      "id": "fy7-13-L1-10",
+      "level": 1,
+      "text": "A red laser of wavelength $633\\,\\text{nm}$ shines on a double slit with a slit separation of $0.20\\,\\text{mm}$. The screen is $2.0\\,\\text{m}$ from the slits. First estimate in your head the order of magnitude of the distance between neighbouring bright fringes on the screen, in metres.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-2}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-5}\\,\\text{m}$",
+          "feedback": "Here the slit separation $0.20\\,\\text{mm}$ has been read as metres: $633 \\cdot 10^{-9} \\cdot 2.0 : (0.20)$, so $6.3 \\cdot 10^{-6}\\,\\text{m}$. The slit separation is $0.20\\,\\text{mm} = 2.0 \\cdot 10^{-4}\\,\\text{m}$."
+        },
+        {
+          "text": "$10^{-3}\\,\\text{m}$",
+          "feedback": "Here the slit separation has been read ten times too large, $2.0\\,\\text{mm}$ instead of $0.20\\,\\text{mm}$: $633 \\cdot 10^{-9} \\cdot 2.0 : (2.0 \\cdot 10^{-3})$, so $6.3 \\cdot 10^{-4}\\,\\text{m}$, so the fringes would be less than a millimetre apart."
+        },
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "Correct: at a small angle $\\Delta y = \\lambda L : d$. With $\\lambda L = 633 \\cdot 10^{-9}\\,\\text{m} \\cdot 2.0\\,\\text{m}$ and $d = 2.0 \\cdot 10^{-4}\\,\\text{m}$ this gives $\\Delta y = 6.3 \\cdot 10^{-3}\\,\\text{m}$, a few millimetres.",
+          "correct": true
+        },
+        {
+          "text": "$10^{1}\\,\\text{m}$",
+          "feedback": "Here nanometres have been read as micrometres: $\\lambda = 633\\,\\mu\\text{m}$ would give $633 \\cdot 10^{-6} \\cdot 2.0 : (2.0 \\cdot 10^{-4})$, so $6.3\\,\\text{m}$. The wavelength is $633\\,\\text{nm} = 633 \\cdot 10^{-9}\\,\\text{m}$."
+        }
+      ]
     }
   ],
   "level2": [

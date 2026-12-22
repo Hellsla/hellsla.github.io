@@ -370,3 +370,24 @@ Malli ei kerro, kuinka paljon meri tulevaisuudessa lämpenee tai kuinka paljon j
 Lähteen mukaan lämpölaajenemisen osuus mitatusta noususta on kolmasosa: $$\begin{aligned} \Delta h_\text{lämpö} &= \tfrac{1}{3} \cdot 115{,}8\,\text{mm} \\ &\approx 39\,\text{mm} \end{aligned}$$.
 
 Mallin tulos $60\,\text{mm}$ on samaa suuruusluokkaa. Malli antaa siis uskottavan suuruusluokan, vaikka se ei kuvaa todellista merta tarkasti. Kohdassa a) viimeisimmän mittauksen epävarmuus $\pm 4{,}0\,\text{mm}$ vastaa nopeudessa noin $\pm 0{,}12\,\tfrac{\text{mm}}{\text{a}}$. Siksi kaksi merkitsevää numeroa riittää.
+
+## fy3-8-L2-11
+**Kysytty:** kiskon pituuden muutoksen $\Delta l$ suuruusluokka talven ja kesän välillä.
+
+**Periaate:** Kiinteän aineen pituuden muutos on verrannollinen alkupituuteen ja lämpötilan muutokseen, $\Delta l = \alpha l_0 \Delta T$, kun lämpötilan muutos on alle noin sata kelviniä. Tässä muutos on noin $40\,\text{K}$, joten kaava pätee. Suuruusluokan arvioimiseen riittää oikea kymmenpotenssi ja oikeat yksiköt.
+
+**Mallivastaus:** Lasketaan muutos kaavalla. Pituudet ovat metreinä.
+
+**Oletukset.** Kisko on $l_0 = 1\,\text{km}$ pitkä ja teräksen $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ on annettu. Lämpötilaero $\Delta T \approx 40\,\text{K}$ on arvio. Kuuma kesäpäivä ja kylmä talvipäivä eroavat tavallisesti $30\ldots50\,\text{K}$, joten lasketaan myös näillä ääriarvoilla. Lämpötilan muutos on sama kelvineinä ja celsiusasteina.
+
+**Muunnos.** $l_0 = 1\,\text{km} = 1000\,\text{m}$.
+
+**Kaava symbolein.** $\Delta l = \alpha l_0 \Delta T$.
+
+**Arvio päässä.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ ja $\Delta T \approx 10^{1}\,\text{K}$ antavat $\Delta l \approx 10^{-5+3+1}\,\text{m} = 10^{-1}\,\text{m}$. Pyöristys tuottaa tässä kymmenkertaisen virheen, joten tarkempi lasku tarvitaan.
+
+**Tarkempi lasku.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0{,}48\,\text{m} \end{aligned}$$, siis $4{,}8 \cdot 10^{-1}\,\text{m}$. Kerroin $4{,}8$ on yli $3$, joten suuruusluokka on $10^{0}\,\text{m}$.
+
+**Vastaus:** $10^{0}\,\text{m}$.
+
+**Järkevyys:** Eri oletuksilla ($\Delta T = 30\ldots50\,\text{K}$) muutos on $0{,}36\ldots0{,}60\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: kilometrin kiskossa jokaista kelviniä kohti on noin $1\,\text{cm}$ liikettä, ja $40$ kelviniä tekee puoli metriä, mikä selittää liikuntasaumat.

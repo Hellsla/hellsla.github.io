@@ -320,6 +320,57 @@
       "answer": 60,
       "unit": "mm",
       "tolerance": 0.03
+    },
+    {
+      "id": "fy3-8-L2-11",
+      "level": 2,
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "text": "A steel railway line is $1\\,\\text{km}$ long in all. The temperature difference between a frosty winter day and a hot summer day is about $40\\,\\text{K}$. The change in length is $\\Delta l = \\alpha l_0 \\Delta T$, and for steel $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. First estimate in your head the order of magnitude by which the line lengthens from winter to summer. The order of magnitude means the nearest power of ten.",
+      "answer": "$10^{0}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "This comes from leaving $\\Delta T$ out: $\\alpha l_0 = 0.012\\,\\text{m}$. The change is also proportional to the change in temperature."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "feedback": "Error: the temperature difference is read as $4\\,\\text{K}$. Then $\\Delta l = 0.048\\,\\text{m}$. The difference is $40\\,\\text{K}$, so the result is ten times as large."
+        },
+        {
+          "text": "$10^{0}\\,\\text{m}$",
+          "feedback": "Correct: $\\Delta l = \\alpha l_0 \\Delta T$ gives $0.48\\,\\text{m}$. The factor $4.8$ is over $3$, so the order of magnitude is $10^{0}\\,\\text{m}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{1}\\,\\text{m}$",
+          "feedback": "Error: $\\alpha$ is read with the power $10^{-5}$. Then $\\Delta l = 4.8\\,\\text{m}$. The table's power is $10^{-6}$, so the result is a tenth of this."
+        }
+      ],
+      "reason_prompt": "Which reasoning produces your answer?",
+      "reasons": [
+        {
+          "text": "The change in length is proportional to the original length and the change in temperature, $\\Delta l = \\alpha l_0 \\Delta T$. The length in SI units is $1000\\,\\text{m}$.",
+          "feedback": "Correct: $\\alpha$ is the fraction of length per kelvin, so $\\Delta l$ is a product of three factors.",
+          "correct": true
+        },
+        {
+          "text": "Steel is stiff, so the line stays practically the same length.",
+          "feedback": "It expands: $\\Delta l \\approx 0.48\\,\\text{m}$. That is why rails have gaps."
+        },
+        {
+          "text": "The change in length depends only on the material, $\\Delta l = \\alpha \\Delta T$, not on the length of the line.",
+          "feedback": "The unit gives it away: $\\tfrac{1}{\\text{K}} \\cdot \\text{K}$ is not a metre."
+        },
+        {
+          "text": "The temperature difference is converted to kelvins by adding $273$: $\\Delta T = 313\\,\\text{K}$.",
+          "feedback": "A change is the same in K and in °C: $40\\,\\text{K}$. $313\\,\\text{K}$ would give $3.8\\,\\text{m}$."
+        }
+      ]
     }
   ],
   "level3": [

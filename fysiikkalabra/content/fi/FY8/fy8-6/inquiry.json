@@ -73,6 +73,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: virta jännitteen funktiona",
       "justify": true,
       "reveal": {
@@ -83,16 +84,24 @@
       "choices": [
         {
           "text": "Virta kasvaa tasaisesti ja suoraan verrannollisena jännitteeseen nollasta alkaen, kuten vastuksessa.",
+          "figure": "fy8-6/opt-suora",
           "feedback": "Mallin arvot kumoavat tämän: jännitteellä $1{,}50\\,\\text{V}$ virta on käytännössä nolla ja vielä $1{,}80\\,\\text{V}$:ssä vain $0{,}19\\,\\text{mA}$. Vasta noin $1{,}9\\,\\text{V}$:n yläpuolella virta kasvaa, noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:a kohti. LED ei noudata Ohmin lakia."
         },
         {
           "text": "Virta on lähes nolla tiettyyn jännitteeseen asti ja kasvaa sitten jyrkästi ja lähes suoraviivaisesti.",
+          "figure": "fy8-6/opt-kynnys",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä: välillä $1{,}50$–$1{,}80\\,\\text{V}$ virta on alle $0{,}2\\,\\text{mA}$, mutta $2{,}00\\,\\text{V}$:ssä se on $6{,}7\\,\\text{mA}$ ja $2{,}40\\,\\text{V}$:ssä $28{,}9\\,\\text{mA}$. Energian säilymisen vuoksi elektronin on saatava vähintään likimain fotonin energia, ennen kuin LED voi säteillä."
         },
         {
           "text": "Virta kasvaa, kunnes LED syttyy, ja pysyy sen jälkeen samana, vaikka jännitettä nostetaan edelleen.",
+          "figure": "fy8-6/opt-tasanne",
           "feedback": "Mallin arvot kumoavat tämän: syttymisen jälkeen virta kasvaa edelleen, $6{,}7\\,\\text{mA}$:sta $2{,}00\\,\\text{V}$:ssä $28{,}9\\,\\text{mA}$:iin $2{,}40\\,\\text{V}$:ssä, ja LED kirkastuu. Jokainen elektroni synnyttää enintään yhden fotonin, joten suurempi virta tarkoittaa useampia fotoneja."
+        },
+        {
+          "text": "Virta kasvaa koko ajan mutta yhä hitaammin, kuten hehkulampussa.",
+          "figure": "fy8-6/opt-hidastuu",
+          "feedback": "Mallin arvot kumoavat tämän: virta ei kasva hitaammin jännitteen noustessa. Jännitteellä $1{,}80\\,\\text{V}$ virta on vain $0{,}19\\,\\text{mA}$, mutta $2{,}00\\,\\text{V}$:sta eteenpäin se kasvaa jyrkästi, noin $5{,}6\\,\\text{mA}$ jokaista $0{,}10\\,\\text{V}$:a kohti, eikä kasvu hidastu."
         }
       ]
     },

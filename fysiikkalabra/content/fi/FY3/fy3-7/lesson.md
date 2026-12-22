@@ -79,6 +79,30 @@ Miksi ruoka kypsyy painekattilassa nopeammin kuin avoimessa kattilassa?
 Paine nostaa kiehumispisteen yli $100\,{}^\circ\text{C}$:n, joten vesi on kuumempaa.
 ```
 
+### Kylläinen höyry
+Suljetussa astiassa nesteen pinnalta lähtee hiukkasia höyryyn, ja höyrystä palaa hiukkasia takaisin nesteeseen. Aluksi höyrystyminen on nopeampaa, mutta kun höyryn hiukkasia on enemmän, tiivistyminen kiihtyy. Lopulta aikayksikössä höyrystyy yhtä monta hiukkasta kuin tiivistyy. Tämä on dynaaminen tasapaino: nestettä ja höyryä on edelleen eikä niiden määrä muutu, vaikka hiukkaset liikkuvat ja vaihtavat paikkaa koko ajan. Höyry on silloin kylläistä, ja sen paine on kylläisen höyryn paine.
+
+Kylläisen höyryn paine riippuu lämpötilasta. Lämpimämmästä nesteestä irtoaa enemmän hiukkasia, joten höyryn paine kasvaa nopeasti lämpötilan noustessa. Taulukossa on kylläisen vesihöyryn paine neljässä lämpötilassa; kuvaaja, joka näyttää paineen lämpötilan funktiona, on höyrynpainekäyrä.
+
+| Lämpötila | Kylläisen vesihöyryn paine |
+|---|---|
+| $10\,{}^\circ\text{C}$ | $1{,}227\,\text{kPa}$ |
+| $20\,{}^\circ\text{C}$ | $2{,}339\,\text{kPa}$ |
+| $30\,{}^\circ\text{C}$ | $4{,}246\,\text{kPa}$ |
+| $100\,{}^\circ\text{C}$ | $101{,}325\,\text{kPa}$ |
+
+Lähde: MAFY-taulukot, kylläisen vesihöyryn paine.
+
+Höyrynpainekäyrä on sama käyrä kuin faasikaavion nesteen ja kaasun raja. Neste kiehuu, kun sen kylläisen höyryn paine on yhtä suuri kuin nesteeseen kohdistuva ulkopaine: silloin nesteen sisälle voi syntyä höyrykuplia, jotka eivät painu kasaan. Vesi kiehuu $100\,{}^\circ\text{C}$:ssa, koska silloin kylläisen vesihöyryn paine $101{,}325\,\text{kPa}$ on normaalin ilmanpaineen suuruinen. Vuorella ulkopaine on pienempi, joten sama höyrynpaine saavutetaan alemmassa lämpötilassa.
+
+Ilmassa on vesihöyryä, jonka osapaine on aina korkeintaan sen lämpötilan kylläisen höyryn paine. Suhteellinen kosteus kertoo, kuinka suuri vesihöyryn osapaine on kylläisen höyryn paineeseen verrattuna, yleensä prosentteina. Kun ilman vesihöyryn määrä pysyy samana, lämmitys pienentää suhteellista kosteutta, koska kylläisen höyryn paine kasvaa. Jäähdytys suurentaa sitä, kunnes vesihöyry tulee kylläiseksi: tätä lämpötilaa sanotaan kastepisteeksi. Kastepisteen alapuolella vesihöyryä tiivistyy pisaroiksi, kuten kylmän lasin pinnalle tai ruohoon aamukasteeksi.
+
+```pysahdy
+Miksi kylmän juomalasin ulkopinta huurtuu lämpimässä huoneessa?
+---
+Lasin pinnan lähellä ilma jäähtyy kastepisteen alapuolelle, jolloin ilman vesihöyry on kylläistä ja osa siitä tiivistyy pisaroiksi lasin pinnalle.
+```
+
 ## Kaava: Sulamis- ja höyrystymislämpö
 Massan $m$ sulattamiseen tai höyrystämiseen tarvittava lämpömäärä on
 ```kaavat
@@ -180,6 +204,7 @@ Moni luulee, että lämmön lisääminen nostaa aina lämpötilaa. Puhtaan ainee
 - Kun paine pysyy vakiona, puhtaan aineen lämpötila pysyy vakiona olomuodon muutoksen aikana. Sulattamiseen tarvitaan $Q = sm$ ja höyrystämiseen $Q = rm$; vedelle $s = 334\,\text{kJ/kg}$ ja $r = 2260\,\text{kJ/kg}$.
 - Lämpenemiskäyrässä nousevat osat ovat lämpenemistä ($Q = cm\Delta T$) ja vaakasuorat osat olomuodon muutoksia.
 - Kiehumispiste riippuu paineesta; faasikaavio kertoo aineen olomuodon lämpötilan ja paineen mukaan.
+- Suljetussa astiassa neste ja sen höyry ovat dynaamisessa tasapainossa: höyrystyviä ja tiivistyviä hiukkasia on yhtä paljon, ja höyry on kylläistä. Kylläisen höyryn paine kasvaa nopeasti lämpötilan noustessa; neste kiehuu, kun sen kylläisen höyryn paine on yhtä suuri kuin ulkopaine. Suhteellinen kosteus on höyryn osapaineen suhde kylläisen höyryn paineeseen, ja kastepiste on lämpötila, jossa ilman vesihöyry tulee kylläiseksi.
 - Ominaishöyrystymislämpö voidaan mitata kiehuttamalla vettä uppokuumentimella vaa'an päällä: $r = Pt/\Delta m$, missä $\Delta m$ on vaa'an lukeman muutos.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: järvi jäätyy alkutalvella. Rannan puolella on jo ohut jääkansi, ulompana vesi on vielä sulana, ja rannalla on ensilumi." style="max-width:100%;font-size:24px">

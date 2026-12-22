@@ -124,45 +124,64 @@ new p5((p) => {
 
   // --- the cavity: mirrors, the rod with its atoms, the pump lamp, photons and the beam ---
   function cavity(S) {
-    const C = G.cav, X = (x) => C.ox + C.s * x, Y = (y) => C.oy + C.s * y;
-    const glow = S.P / PMAX;
-    // pump lamp under the rod
-    p.noStroke(); p.fill(...PUMPL, 60 + 195 * glow); p.rect(X(70), Y(150), 330, 18, 9);
+    const C = G.cav, X = (x) => C.ox + C.s * x, Y = (y) => C.oy + C.s * y, cx = p.drawingContext;
+    const glow = S.P / PMAX, m = Math.min(sk, 1.3), mA = S.mirrors ? 255 : 60;
+    // soft shadows of the lamp and the mirrors on the page
+    shadow(X(235), Y(171), 168, 5 * sk, 0.16); shadow(X(46), Y(148), 11, 3 * sk, 0.2 * mA / 255); shadow(X(418.5), Y(148), 10, 3 * sk, 0.2 * mA / 255);
+    // the lamp's light on the rod: the stronger, the larger the pump power
+    cx.save(); cx.beginPath(); cx.rect(X(60), Y(124), 350, Y(158) - Y(124)); cx.clip(); cx.translate(X(235), Y(158)); cx.scale(1, 30 / 178);
+    const lg = cx.createRadialGradient(0, 0, 0, 0, 0, 178); lg.addColorStop(0, rgba(PUMPL, 0.85 * glow)); lg.addColorStop(0.7, rgba(PUMPL, 0.6 * glow)); lg.addColorStop(1, rgba(PUMPL, 0));
+    cx.fillStyle = lg; cx.beginPath(); cx.arc(0, 0, 178, 0, 2 * Math.PI); cx.fill(); cx.restore();
+    // pump lamp under the rod: a glass tube lit from inside
+    const lampC = mix([255, 255, 255], PUMPL, (60 + 195 * glow) / 255);
+    cx.save(); cx.beginPath(); cx.roundRect(X(70), Y(150), 330, 18, 9); cx.clip();
+    grect(X(70), Y(150), 330, 18, [mix(lampC, [255, 255, 255], 0.6), lampC, lampC, lampC.map((v) => v * 0.84)]);
+    cx.fillStyle = 'rgba(255,255,255,0.6)'; cx.beginPath(); cx.roundRect(X(82), Y(150) + 3.5, 306, 2.6, 1.3); cx.fill(); cx.restore();
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(X(70), Y(150), 330, 18, 9);
     for (const q of pumpPh) {
       const yy = Y(146) - (Y(146) - Y(136)) * (q.t / 0.35);
+      p.stroke(...PUMPL, 170); p.strokeWeight(6 * sk); p.line(q.x, yy + 8, q.x, yy + 1);
       p.stroke(...PUMP); p.strokeWeight(2.5 * sk); p.line(q.x, yy + 8, q.x, yy);
       p.noStroke(); p.fill(...PUMP); p.triangle(q.x, yy - 6, q.x - 4, yy + 1, q.x + 4, yy + 1);
     }
-    // the rod
-    grect(X(60), Y(62), 346, 72, [[255, 255, 255], LASERL.map((v) => v + (255 - v) * 0.4), [255, 255, 255]]);
+    // the rod: a glass cylinder lit from above; while the laser runs, the light along its axis glows
+    const tint = LASERL.map((v) => v + (255 - v) * 0.4);
+    cx.save(); cx.beginPath(); cx.roundRect(X(60), Y(62), 346, 72, 8); cx.clip();
+    grect(X(60), Y(62), 346, 72, [[255, 255, 255], mix(tint, [255, 255, 255], 0.45), tint, mix(tint, [255, 255, 255], 0.3), tint.map((v) => v * 0.95)]);
+    if (S.lasing) {
+      const ag = cx.createLinearGradient(0, Y(98) - 34, 0, Y(98) + 34), q = 0.1 + 0.2 * S.Pout / 170;
+      ag.addColorStop(0, rgba(LASER, 0)); ag.addColorStop(0.5, rgba(LASER, q)); ag.addColorStop(1, rgba(LASER, 0)); cx.fillStyle = ag; cx.fillRect(X(60), Y(98) - 34, 346, 68);
+    }
+    cx.fillStyle = 'rgba(255,255,255,0.75)'; cx.beginPath(); cx.roundRect(X(70), Y(62) + 4.5, 326, 3, 1.5); cx.fill(); cx.restore();
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(X(60), Y(62), 346, 72, 8);
-    // atoms: excited = filled orange with a ring, ground = light blue
+    // atoms as small spheres: excited = orange with a glow (brighter just after the excitation), ground = light blue
     for (const a of atoms) {
       if (a.up) {
-        p.noStroke(); p.fill(...HEATL, 140); p.circle(a.x, Y(a.y), 17 * Math.min(sk, 1.3));
-        p.fill(...HEATC); p.stroke(255); p.strokeWeight(1.5); p.circle(a.x, Y(a.y), 10 * Math.min(sk, 1.3));
-      } else {
-        p.fill(...COLDL); p.stroke(...COLDC); p.strokeWeight(1.5); p.circle(a.x, Y(a.y), 10 * Math.min(sk, 1.3));
-      }
+        halo(a.x, Y(a.y), (9.5 + 5 * a.flash / 0.4) * m, HEATL, 0.95, 0.62);
+        ball(a.x, Y(a.y), 5 * m, HEATC, [255, 255, 255], 1.5);
+      } else ball(a.x, Y(a.y), 5 * m, COLDL, COLDC, 1.5);
     }
     // spontaneous photons, in random directions, fading
     for (const s of spont) {
       const d = 8 + s.t * 60, x1 = s.x + d * Math.cos(s.th), y1 = Y(s.y) + d * Math.sin(s.th);
-      wave(x1, y1, x1 + 16 * Math.cos(s.th), y1 + 16 * Math.sin(s.th), LASER, 255 * (1 - s.t / 0.7), 1.6);
+      wave(x1, y1, x1 + 16 * Math.cos(s.th), y1 + 16 * Math.sin(s.th), LASER, 255 * (1 - s.t / 0.7), 1.6, true);
     }
     // photons along the axis
-    for (const q of cavPh) wave(q.x - 9 * q.dir, Y(q.y), q.x + 9 * q.dir, Y(q.y), LASER, 255, 2.2);
-    // mirrors
-    const mA = S.mirrors ? 255 : 60;
-    p.stroke(...INKC, mA); p.strokeWeight(2 * sk); p.fill(...METAL, mA); p.rect(X(40), Y(50), 12, 96, 3);
-    p.fill(...GLASSC, mA); p.rect(X(414), Y(50), 9, 96, 3);
+    for (const q of cavPh) wave(q.x - 9 * q.dir, Y(q.y), q.x + 9 * q.dir, Y(q.y), LASER, 255, 2.2, true);
+    // mirrors: polished metal (fully reflecting) and coated glass (99 %)
+    cx.save(); cx.globalAlpha = mA / 255;
+    hrect(X(40), Y(50), 12, 96, 3, [METAL.map((v) => v * 0.8), METAL, mix(METAL, [255, 255, 255], 0.55), mix(METAL, [255, 255, 255], 0.2)]);
+    hrect(X(414), Y(50), 9, 96, 3, [[255, 255, 255], GLASSC, GLASSC.map((v) => v * 0.92)]);
+    cx.restore();
+    p.noFill(); p.stroke(...INKC, mA); p.strokeWeight(2 * sk); p.rect(X(40), Y(50), 12, 96, 3); p.rect(X(414), Y(50), 9, 96, 3);
     p.stroke(...METAL, mA); p.strokeWeight(3); p.line(X(418.5), Y(54), X(418.5), Y(142));
-    // the beam out of the partial mirror
+    // the beam out of the partial mirror: a bright core in a soft glow
     if (S.lasing) {
-      const w = (2 + 6 * S.Pout / 170) * sk;
-      p.noStroke(); p.fill(...LASERL, 150); p.rect(X(423), Y(98) - w, 160, 2 * w);
-      p.fill(...LASER); p.rect(X(423), Y(98) - w / 2, 160, w);
+      const w = (2 + 6 * S.Pout / 170) * sk, y0 = Y(98), H = 1.8 * w;
+      cx.save(); const bg = cx.createLinearGradient(0, y0 - H, 0, y0 + H);
+      [[0, rgba(LASERL, 0)], [0.22, rgba(LASERL, 0.6)], [0.36, rgba(LASER, 1)], [0.5, rgba(mix(LASER, [255, 255, 255], 0.3), 1)], [0.64, rgba(LASER, 1)], [0.78, rgba(LASERL, 0.6)], [1, rgba(LASERL, 0)]].forEach(([t, c]) => bg.addColorStop(t, c));
+      cx.fillStyle = bg; cx.fillRect(X(423), y0 - H, 160, 2 * H); cx.restore();
+      halo(X(424), y0, 2.1 * w, LASERL, 0.6);
       for (let k = 0; k < 3; k++) {
         const x = X(430) + ((clock * 240 + k * 53) % 150);
         wave(x, Y(98), x + 18, Y(98), [255, 255, 255], 200, 1.6);
@@ -190,8 +209,10 @@ new p5((p) => {
     dashedV(X(x0 + L / 2), Y(y2 - 30), Y(y1 + 4), MUTEDC);
     lab('$50\\,\\%$', X(x0 + L / 2), Y(y2 - 40) + 0.36 * fh, 'c', MUTEDC);
     // bars: share of atoms on the level
-    const bar = (y, v, col, edge) => {
-      p.noStroke(); p.fill(...col); p.rect(X(x0), Y(y - 20), C.s * L * v / 100, C.s * 16, 2 * sk);
+    const bar = (y, v, col, edge) => {   // the filled share as a bar lit from above, in a white track
+      const cx = p.drawingContext; cx.save(); cx.beginPath(); cx.roundRect(X(x0), Y(y - 20), C.s * L, C.s * 16, 2 * sk); cx.clip();
+      cx.fillStyle = '#fff'; cx.fillRect(X(x0), Y(y - 20), C.s * L, C.s * 16);
+      grect(X(x0), Y(y - 20), C.s * L * v / 100, C.s * 16, [mix(col, [255, 255, 255], 0.4), col, col.map((c) => c * 0.84)]); cx.restore();
       p.noFill(); p.stroke(...edge); p.strokeWeight(1.5 * sk); p.rect(X(x0), Y(y - 20), C.s * L, C.s * 16, 2 * sk);
     };
     bar(y2, S.n2, HEATC, HEATC); bar(y1, S.n1, COLDC, COLDC);
@@ -228,14 +249,16 @@ new p5((p) => {
     p.noFill(); p.stroke(...LASER, 90); p.strokeWeight(3 * sk); p.beginShape();
     for (let i = 0; i <= 100; i++) { const P = PMAX * i / 100; p.vertex(px(P), py(model(P, S.levels, S.mirrors).Pout)); }
     p.endShape();
-    p.fill(...LASER); p.stroke(255); p.strokeWeight(2 * sk); p.circle(px(S.P), py(S.Pout), 11 * sk);
+    halo(px(S.P), py(S.Pout), 13 * sk, LASERL, 0.7);
+    ball(px(S.P), py(S.Pout), 5.5 * sk, LASER, [255, 255, 255], 2 * sk);
   }
 
-  function wave(x1, y1, x2, y2, col, alpha, w) {
+  function wave(x1, y1, x2, y2, col, alpha, w, glowing) {
     const L = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / L, uy = (y2 - y1) / L, px = -uy, py = ux;
-    p.noFill(); p.stroke(...col, alpha); p.strokeWeight(w * sk); p.beginShape();
-    for (let i = 0; i <= 16; i++) { const t = i / 16 * L, s = 3 * sk * Math.sin(2 * Math.PI * 1.5 * t / L); p.vertex(x1 + ux * t + px * s, y1 + uy * t + py * s); }
-    p.endShape();
+    const path = () => { p.beginShape(); for (let i = 0; i <= 16; i++) { const t = i / 16 * L, s = 3 * sk * Math.sin(2 * Math.PI * 1.5 * t / L); p.vertex(x1 + ux * t + px * s, y1 + uy * t + py * s); } p.endShape(); };
+    p.noFill();
+    if (glowing) { p.stroke(...LASERL, alpha * 0.45); p.strokeWeight((w + 3.5) * sk); path(); }   // a soft glow under a photon
+    p.stroke(...col, alpha); p.strokeWeight(w * sk); path();
     p.noStroke(); p.fill(...col, alpha); p.triangle(x2 + ux * 4 * sk, y2 + uy * 4 * sk, x2 + px * 3 * sk, y2 + py * 3 * sk, x2 - px * 3 * sk, y2 - py * 3 * sk);
   }
   function dashedV(x, ya, yb, col) {
@@ -249,6 +272,27 @@ new p5((p) => {
     y = Math.min(Math.max(y, 0.8 * fh), G.H - 0.3 * fh);
     p.noStroke(); p.fill(...(col || INKC)); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.75 * fh, x1: x0 + w, y1: y + 0.25 * fh });
+  }
+  const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t), rgba = (c, a) => `rgba(${c.map(Math.round).join(',')},${a})`;
+  function ball(x, y, r, col, edge, ew) {   // a sphere lit from the upper left, with the same outline as before
+    const c = p.drawingContext, g = c.createRadialGradient(x - 0.35 * r, y - 0.35 * r, 0.1 * r, x, y, r);
+    g.addColorStop(0, rgba(mix(col, [255, 255, 255], 0.6), 1)); g.addColorStop(0.6, rgba(col, 1)); g.addColorStop(1, rgba(col.map((v) => v * 0.8), 1));
+    c.save(); c.fillStyle = g; c.strokeStyle = rgba(edge, 1); c.lineWidth = ew; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
+  }
+  function halo(x, y, r, col, a, full) {    // a soft glow that fades outwards (full: the share of the radius at full strength)
+    const c = p.drawingContext, g = c.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, rgba(col, a)); g.addColorStop(full || 0.55, rgba(col, full ? a : 0.6 * a)); g.addColorStop(1, rgba(col, 0));
+    c.save(); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  function shadow(x, y, rx, ry, a) {        // a soft shadow on the page
+    const c = p.drawingContext; c.save(); c.translate(x, y); c.scale(1, ry / rx);
+    const g = c.createRadialGradient(0, 0, rx * 0.1, 0, 0, rx); g.addColorStop(0, rgba(INKC, a)); g.addColorStop(1, rgba(INKC, 0));
+    c.fillStyle = g; c.beginPath(); c.arc(0, 0, rx, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+  function hrect(x, y, w, hh, r, stops) {   // a rounded rectangle shaded from left to right
+    const c = p.drawingContext, g = c.createLinearGradient(x, y, x + w, y);
+    stops.forEach((s, i) => g.addColorStop(i / (stops.length - 1), rgba(s, 1)));
+    c.fillStyle = g; c.beginPath(); c.roundRect(x, y, w, hh, r); c.fill();
   }
   function grect(x, y, w, hh, stops) {
     const cx = p.drawingContext; cx.save(); const gr = cx.createLinearGradient(x, y, x, y + hh);

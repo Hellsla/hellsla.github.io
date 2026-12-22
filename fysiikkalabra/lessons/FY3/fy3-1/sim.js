@@ -12,6 +12,9 @@
 // that reads the weight, a steel weight (grey: the mass, same everywhere) and a red weight arrow. Red always means the weight G
 // (arrow, pointer, bars); each body has its own colour (ground, planet discs under the bars). When m or the body changes,
 // the spring settles to its new stretch with a short damped oscillation (drawing only; simState holds the rest values).
+// Depth (work queue 91, drawing only): a distant horizon in the body's colour, lit surface details, the bar chart on a white card,
+// soft shadows under the stand, the ruler and the weight (the weight's shadow tightens as it comes nearer the surface), shading on
+// the spring, the weight, the bars and the planet discs. No position, size, label, value or colour meaning changed.
 // The numeric readout (m, g, G) is DOM text so it stays readable on a phone; the canvas only draws.
 // p5.js 1.9 instance mode, 600×400 canvas inside #sim-root. Exposes window.simState every frame.
 new p5((p) => {
@@ -78,21 +81,30 @@ new p5((p) => {
 
     k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));   // keep canvas text legible when scaled
     const L = LOOK[idx];
-    p.background(250);
-    grad(0, 0, 0, GROUND, [[0, 'rgba(255,255,255,1)'], [1, rgb(L.l, 0.35)]]); p.noStroke(); p.rect(0, 0, 600, GROUND);   // sky tinted by the body
-    drawGround(idx);
-    drawStand();
     const yS = SPRING.top + REST + disp;                       // lower end of the spring
-    drawRuler(yS);
-    drawSpring(SPRING.x, SPRING.top, yS - SPRING.top);
-
     // steel weight: the mass, the same on every body (grey), size grows a little with m
     p.textSize(ts(11)); p.textStyle(p.BOLD);
     const bs = Math.max(36 + 40 * Math.sqrt(m / 100), p.textWidth(`$${m}\\,\\text{kg}$`) + 16), bh = bs * 0.8, e = bs * 0.12;
     const by = yS + 8, bx = SPRING.x - bs / 2;
+    p.textStyle(p.NORMAL);
+    p.background(250);
+    grad(0, 0, 0, GROUND, [[0, 'rgba(255,255,255,1)'], [1, rgb(L.l, 0.35)]]); p.noStroke(); p.rect(0, 0, 600, GROUND);   // sky tinted by the body
+    drawHorizon(idx);
+    drawGround(idx);
+    drawShadows(bs, GROUND - (by + bh));
+    drawCard();
+    drawStand();
+    drawRuler(yS);
+    drawSpring(SPRING.x, SPRING.top, yS - SPRING.top);
+
+    p.textSize(ts(11)); p.textStyle(p.BOLD);
     p.stroke(70); p.strokeWeight(2); p.noFill(); p.line(SPRING.x, yS, SPRING.x, by - 2); p.arc(SPRING.x, by - 2, 8, 8, p.PI, 0);   // hook
+    p.stroke(225, 228, 233, 200); p.strokeWeight(0.8); p.line(SPRING.x - 0.6, yS + 1, SPRING.x - 0.6, by - 3);                      // its highlight
     p.noStroke(); p.fill(0); grad(bx, 0, bx + bs, 0, [[0, '#5d636b'], [0.35, '#e4e7eb'], [0.6, '#b9bec5'], [1, '#4d525a']]);
     p.rect(bx, by + e / 2, bs, bh - e / 2, 0, 0, 4, 4);
+    p.fill(0); grad(0, by + e / 2 + 0.8 * (bh - e / 2), 0, by + bh, [[0, 'rgba(20,24,30,0)'], [1, 'rgba(20,24,30,0.28)']]);         // darker towards the lower edge
+    p.rect(bx, by + e / 2 + 0.8 * (bh - e / 2), bs, 0.2 * (bh - e / 2), 0, 0, 4, 4);
+    p.fill(255, 255, 255, 70); p.rect(bx + 0.27 * bs, by + e, 0.05 * bs, bh - e - 3, 1);                                            // narrow reflection
     p.fill(0); grad(bx, by, bx + bs, by, [[0, '#9aa0a8'], [0.4, '#f4f6f8'], [1, '#8a9098']]); p.ellipse(SPRING.x, by + e / 2, bs, e);
     p.stroke(60); p.strokeWeight(1.5); p.noFill(); p.rect(bx, by + e / 2, bs, bh - e / 2, 0, 0, 4, 4); p.ellipse(SPRING.x, by + e / 2, bs, e);
     p.noStroke(); p.fill(25); p.textAlign(p.CENTER, p.CENTER); p.text(`$${m}\\,\\text{kg}$`, SPRING.x, by + e / 2 + (bh - e / 2) / 2);
@@ -110,30 +122,88 @@ new p5((p) => {
     drawLegend(idx);
   };
 
-  function drawGround(i) {                                     // surface of the chosen body with a fixed pattern
-    const L = LOOK[i];
+  function drawHorizon(i) {                                    // distant landscape in the body's colour, two pale layers behind everything
+    const L = LOOK[i], c = p.drawingContext;
+    const shape = [
+      (u) => 0.75 * Math.abs(Math.sin(u)) + 0.25 * Math.abs(Math.sin(2.3 * u + 1)),                    // Kuu: crater rims
+      (u) => 0.6 * Math.max(-1, Math.min(1, 2.4 * Math.sin(u))) + 0.5 + 0.15 * Math.sin(3.1 * u),      // Mars: flat-topped hills
+      (u) => 0.5 + 0.4 * Math.sin(u) + 0.2 * Math.sin(2.3 * u + 1),                                    // Maa: rolling hills
+      (u) => 0.7 * Math.abs(Math.sin(u)) + 0.3 * Math.abs(Math.sin(2.9 * u + 0.5))][i];                // Jupiter: cloud tops
+    c.save();
+    for (const [a, amp, y0, f, ph, t] of [[0.30, 11, GROUND - 13, 0.019, 0.6, 0.6], [0.55, 7, GROUND - 5, 0.034, 2.1, 0.35]]) {
+      c.fillStyle = rgb(mix(L.gr, L.l, t), a); c.beginPath(); c.moveTo(0, GROUND);
+      for (let x = 0; x <= 600; x += 4) c.lineTo(x, y0 - amp * shape(x * f + ph));
+      c.lineTo(600, GROUND); c.closePath(); c.fill();
+    }
+    c.restore();
+  }
+
+  function drawGround(i) {                                     // surface of the chosen body with a fixed pattern, lit from the upper left
+    const L = LOOK[i], lit = mix(L.gr, [255, 255, 255], 0.55);
     grad(0, GROUND, 0, 400, [[0, rgb(L.gr)], [1, rgb(L.dk)]]); p.noStroke(); p.rect(0, GROUND, 600, 400 - GROUND);
-    p.fill(...L.dk, 160);
     for (let j = 0; j < 12; j++) {
       const x = 22 + j * 51 + (j % 3) * 9;
-      if (i === 0) p.ellipse(x, GROUND + 9 + (j % 2) * 9, 18 - (j % 3) * 4, 5);          // craters
-      else if (i === 1) p.ellipse(x, GROUND + 6 + (j % 3) * 6, 7 + (j % 2) * 4, 4);      // rocks
-      else if (i === 2) { p.stroke(...L.dk); p.strokeWeight(2); p.line(x, GROUND, x - 3, GROUND - 5); p.line(x + 5, GROUND, x + 7, GROUND - 6); p.noStroke(); }   // grass
-      else p.rect(0, GROUND + 4 + j * 6, 600, 2);                                        // cloud bands
+      p.noStroke(); p.fill(...L.dk, 160);
+      if (i === 0) {                                                                     // craters: shaded bowl, lit far rim
+        const cy = GROUND + 9 + (j % 2) * 9, w = 18 - (j % 3) * 4;
+        p.ellipse(x, cy, w, 5);
+        p.noFill(); p.stroke(...lit, 190); p.strokeWeight(1); p.arc(x, cy, w, 5, 0.1, p.PI - 0.5);
+        p.stroke(60, 60, 68, 120); p.arc(x, cy, w, 5, p.PI + 0.2, p.TWO_PI - 0.4);
+      } else if (i === 1) {                                                              // rocks: shadow to the right, light on top
+        const cy = GROUND + 6 + (j % 3) * 6, w = 7 + (j % 2) * 4;
+        p.fill(40, 16, 8, 60); p.ellipse(x + 2.5, cy + 1.5, w + 2, 3.5);
+        p.fill(...L.dk, 160); p.ellipse(x, cy, w, 4);
+        p.fill(...lit, 150); p.ellipse(x - 0.18 * w, cy - 0.9, 0.45 * w, 1.4);
+      } else if (i === 2) {                                                              // grass: the same blades, lighter ones between
+        p.stroke(...L.dk); p.strokeWeight(2); p.line(x, GROUND, x - 3, GROUND - 5); p.line(x + 5, GROUND, x + 7, GROUND - 6);
+        p.stroke(...mix(L.gr, [190, 220, 120], 0.5)); p.strokeWeight(1.5);
+        p.line(x + 2, GROUND, x + 2.5, GROUND - 6.5); p.line(x - 20, GROUND, x - 22, GROUND - 4); p.line(x - 17, GROUND, x - 16, GROUND - 4.5); p.line(x + 24, GROUND, x + 26, GROUND - 4);
+        p.noStroke(); p.fill(...L.dk, 70); p.ellipse(x + 12, GROUND + 9 + (j % 3) * 5, 22, 3);
+      } else {                                                                           // cloud bands: a light edge under each dark band
+        p.rect(0, GROUND + 4 + j * 6, 600, 2);
+        p.fill(...lit, 70); p.rect(0, GROUND + 6 + j * 6, 600, 1.2);
+      }
     }
+    p.noStroke(); p.fill(...lit, 150); p.rect(0, GROUND, 600, 1.2);                       // lit edge of the surface
+    p.fill(0); grad(0, GROUND + 14, 0, 400, [[0, 'rgba(0,0,0,0)'], [1, 'rgba(0,0,0,0.16)']]); p.rect(0, GROUND + 14, 600, 400 - GROUND - 14);
+  }
+
+  function drawShadows(bs, gap) {                              // soft shadows on the surface: the stand's base and the weight above it
+    const c = p.drawingContext, near = 1 - Math.max(0, Math.min(1, gap / 260));           // 0 far above the surface … 1 close to it
+    c.save(); c.shadowColor = 'rgba(0,0,0,0.3)'; c.shadowBlur = 5;
+    c.fillStyle = 'rgba(0,0,0,0.26)'; c.beginPath(); c.ellipse(42, GROUND + 2.5, 44, 3.5, 0, 0, 2 * Math.PI); c.fill();
+    c.shadowColor = `rgba(0,0,0,${0.12 + 0.2 * near})`; c.shadowBlur = 9 - 4 * near;
+    c.fillStyle = `rgba(0,0,0,${0.09 + 0.2 * near})`; c.beginPath(); c.ellipse(SPRING.x, GROUND + 6, bs * (0.68 - 0.16 * near), 3.2 + 1.2 * near, 0, 0, 2 * Math.PI); c.fill();
+    c.restore();
+  }
+
+  function drawCard() {                                        // white card behind the bar chart: the chart reads the same on every body
+    const c = p.drawingContext;
+    c.save(); c.shadowColor = 'rgba(40,50,60,0.24)'; c.shadowBlur = 14; c.shadowOffsetY = 3;
+    c.fillStyle = 'rgba(255,255,255,0.88)'; c.beginPath(); c.roundRect(206, 8, 386, 352, 10); c.fill();
+    c.shadowColor = 'rgba(0,0,0,0)'; c.strokeStyle = 'rgba(0,0,0,0.10)'; c.lineWidth = 1; c.stroke(); c.restore();
   }
 
   function drawStand() {                                       // lab stand: base, rod, arm and the top hook of the spring
     p.noStroke(); p.fill(0); grad(0, GROUND - 10, 0, GROUND, [[0, '#6b7079'], [1, '#2e3238']]); p.rect(4, GROUND - 10, 70, 10, 3);
     p.fill(0); grad(12, 0, 20, 0, [[0, '#6f757d'], [0.5, '#e3e6ea'], [1, '#5a6068']]); p.rect(12, 14, 8, GROUND - 24);
     p.fill(0); grad(0, 14, 0, 22, [[0, '#e3e6ea'], [1, '#6f757d']]); p.rect(12, 14, SPRING.x - 2, 8, 2);
+    p.fill(255, 255, 255, 90); p.rect(7, GROUND - 9.5, 64, 1.2, 1);                            // light on the base's upper edge
+    p.fill(30, 34, 40, 70); p.rect(12, 22, 1, GROUND - 32); p.rect(19, 22, 1, GROUND - 32);      // rod edges
+    p.fill(0); grad(8, 0, 24, 0, [[0, '#4d525a'], [0.45, '#c9cdd3'], [1, '#3e434a']]); p.rect(8, 10, 16, 16, 3);   // clamp joining rod and arm
+    p.fill(48, 52, 60); p.circle(16, 18, 5); p.fill(215, 219, 224); p.circle(15.3, 17.3, 1.8);
+    p.fill(0); grad(0, 14, 0, 22, [[0, '#c9cdd3'], [1, '#4d525a']]); p.rect(SPRING.x + 6, 13, 4, 10, 1.5);        // end cap of the arm
     p.stroke(70); p.strokeWeight(2.5); p.line(SPRING.x, 22, SPRING.x, SPRING.top);
   }
 
   function drawRuler(yS) {                                     // newton ruler: 0 at the unloaded spring end, same fixed scale as the stretch
     const y0 = SPRING.top + REST, x1 = RULER.x + RULER.w;
     p.stroke(120); p.strokeWeight(1); p.fill(0); grad(RULER.x, 0, x1, 0, [[0, '#ffffff'], [1, '#e6e8ea']]);
+    const c = p.drawingContext;
+    c.shadowColor = 'rgba(0,0,0,0.28)'; c.shadowBlur = 6; c.shadowOffsetX = 2; c.shadowOffsetY = 2;
     p.rect(RULER.x, 34, RULER.w, 252, 3);
+    c.shadowColor = 'rgba(0,0,0,0)'; c.shadowBlur = 0; c.shadowOffsetX = 0; c.shadowOffsetY = 0;
+    p.noStroke(); p.fill(255, 255, 255, 200); p.rect(RULER.x + 1.5, 35.5, 2, 249, 1);            // light on the ruler's left edge
     p.textSize(ts(9)); p.textAlign(p.RIGHT, p.CENTER);                // numbers right-aligned before the ticks, 2500 fits the ruler
     for (let F = 0; F <= 2500; F += 100) {
       const y = y0 + SPRING.maxLen * F / G_FULL, major = F % 500 === 0;
@@ -141,15 +211,17 @@ new p5((p) => {
       if (major) { p.noStroke(); p.fill(40); p.text(`$${F}$`, x1 - 12, y); }
     }
     p.noStroke(); p.fill(40); p.text('$\\text{N}$', x1 - 12, y0 - 1.5 * ts(10));
+    c.shadowColor = 'rgba(0,0,0,0.3)'; c.shadowBlur = 3; c.shadowOffsetY = 1;
     p.stroke(...RED); p.strokeWeight(2); p.line(x1 + 6, yS, SPRING.x - 14, yS);   // pointer at the spring end reads the weight
     p.noStroke(); p.fill(...RED); p.triangle(x1 + 1, yS, x1 + 9, yS - 5, x1 + 9, yS + 5);
+    c.shadowColor = 'rgba(0,0,0,0)'; c.shadowBlur = 0; c.shadowOffsetY = 0;
   }
 
   function drawSpring(x, y0, len) {                            // helical steel spring: back strands dark, front strands with a highlight
     const n = 12, w = 13, h = len / n;
     p.stroke(80, 84, 92); p.strokeWeight(2);
     for (let i = 0; i < n; i++) p.line(x + w, y0 + (i + 0.5) * h, x - w, y0 + (i + 1) * h);
-    for (const [c, wt, dy] of [[[50, 54, 62], 4, 0], [[220, 224, 230], 1.5, -0.8]]) {
+    for (const [c, wt, dy] of [[[50, 54, 62], 4, 0], [[142, 148, 158], 2.4, -0.3], [[232, 235, 240], 1.2, -0.9]]) {
       p.stroke(...c); p.strokeWeight(wt);
       for (let i = 0; i < n; i++) p.line(x - w, y0 + i * h + dy, x + w, y0 + (i + 0.5) * h + dy);
     }
@@ -179,6 +251,7 @@ new p5((p) => {
       p.noStroke(); p.fill(0);
       grad(x, 0, x + bw, 0, [[0, rgb(RED, on ? 0.95 : 0.3)], [0.4, rgb([240, 110, 100], on ? 1 : 0.35)], [1, rgb([150, 25, 25], on ? 1 : 0.35)]]);
       p.rect(x, base - h, bw, h, 3, 3, 0, 0); ctx.shadowBlur = 0;
+      if (h > 8) { p.fill(255, 255, 255, on ? 80 : 60); p.rect(x + 2.5, base - h + 2.5, bw - 5, Math.min(5, h - 5), 2); }   // light on the bar's top
       if (on) { p.stroke(120, 20, 20); p.strokeWeight(2); p.noFill(); p.rect(x, base - h, bw, h, 3, 3, 0, 0); }
       planet(i, x + bw / 2, base + 13, on ? 10 : 8, on);
       p.noStroke(); p.fill(on ? 20 : 70); p.textAlign(p.CENTER, p.BASELINE); p.textSize(ts(12)); p.textStyle(on ? p.BOLD : p.NORMAL);
@@ -204,6 +277,9 @@ new p5((p) => {
     if (i === 1) { ctx.beginPath(); ctx.ellipse(x, y - 0.92 * r, 0.45 * r, 0.2 * r, 0, 0, 7); ctx.fill(); }
     if (i === 2) [[-0.3, -0.1, 0.35, 0.5], [0.4, 0.3, 0.25, 0.35]].forEach(([u, v, a, b]) => { ctx.beginPath(); ctx.ellipse(x + u * r, y + v * r, a * r, b * r, 0.4, 0, 7); ctx.fill(); });
     if (i === 3) { ctx.fillStyle = 'rgba(140,80,40,0.45)'; [-0.45, -0.05, 0.4].forEach((v) => ctx.fillRect(x - r, y + v * r, 2 * r, 0.18 * r)); }
+    const sh = ctx.createRadialGradient(x - 0.35 * r, y - 0.35 * r, 0.5 * r, x - 0.2 * r, y - 0.2 * r, 1.5 * r);   // night side towards the lower right
+    sh.addColorStop(0, 'rgba(0,0,0,0)'); sh.addColorStop(1, 'rgba(0,0,0,0.38)'); ctx.fillStyle = sh; ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
+    ctx.fillStyle = 'rgba(255,255,255,0.5)'; ctx.beginPath(); ctx.arc(x - 0.42 * r, y - 0.45 * r, 0.2 * r, 0, 7); ctx.fill();
     ctx.restore();
     p.noFill(); p.stroke(on ? 30 : 120); p.strokeWeight(on ? 2 : 1); p.circle(x, y, 2 * r);
   }
@@ -221,11 +297,14 @@ new p5((p) => {
   }
 
   const ts = (n) => Math.round(n * k);
+  const mix = (a, b, t) => a.map((v, n) => Math.round(v + (b[n] - v) * t));
   const rgb = (c, a = 1) => `rgba(${c[0]},${c[1]},${c[2]},${a})`;
   const grad = (x0, y0, x1, y1, stops) => {                    // linear gradient as the current fill (call after p.fill)
     const g = p.drawingContext.createLinearGradient(x0, y0, x1, y1);
     stops.forEach(([o, c]) => g.addColorStop(o, c)); p.drawingContext.fillStyle = g;
   };
   const fi = (x, d) => x.toFixed(d).replace('.', ',');         // Finnish decimal comma
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');       // the same inside LaTeX
+  // the page language's decimal sign (lang "format.decimal"): a comma on the Finnish pages, a point on the English one
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);         // a number inside LaTeX
 });

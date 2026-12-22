@@ -1,0 +1,134 @@
+{
+  "v": 1,
+  "nimi": "Prefixes and powers of ten",
+  "variantit": {
+    "mm-m": {
+      "tilanne": {
+        "ruuvi": "The length of a screw is ${{s}}\\,\\text{mm}$.",
+        "kyna": "The length of a pen is ${{s}}\\,\\text{mm}$.",
+        "levy": "The thickness of a plate is ${{s}}\\,\\text{mm}$."
+      },
+      "kysymys": "Give the length in $\\text{m}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $s={{s}}\\,\\text{mm}$. Asked: the length in $\\text{m}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $s_\\text{new}=k\\cdot s_\\text{given}$.",
+        "**Conversion.** $1\\,\\text{mm}=10^{-3}\\,\\text{m}$, so $k=10^{-3}$.",
+        "**Substitution.** $s={{s}}\\cdot10^{-3}\\,\\text{m}$",
+        "**Answer.** $s={{a}}\\,\\text{m}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{m}$ is bigger than $\\text{mm}$, so the number should get smaller. It does: ${{s}}\\,\\text{mm}\\rightarrow{{a}}\\,\\text{m}$."
+      ]
+    },
+    "m-km": {
+      "tilanne": {
+        "polku": "The length of a forest path is ${{s}}\\,\\text{m}$.",
+        "katu": "The length of a street is ${{s}}\\,\\text{m}$.",
+        "silta": "The length of a bridge is ${{s}}\\,\\text{m}$."
+      },
+      "kysymys": "Give the length in $\\text{km}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $s={{s}}\\,\\text{m}$. Asked: the length in $\\text{km}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $s_\\text{new}=k\\cdot s_\\text{given}$.",
+        "**Conversion.** $1\\,\\text{km}=10^{3}\\,\\text{m}$, so $1\\,\\text{m}=10^{-3}\\,\\text{km}$ and $k=10^{-3}$.",
+        "**Substitution.** $s={{s}}\\cdot10^{-3}\\,\\text{km}$",
+        "**Answer.** $s={{a}}\\,\\text{km}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{km}$ is bigger than $\\text{m}$, so the number should get smaller. It does: ${{s}}\\,\\text{m}\\rightarrow{{a}}\\,\\text{km}$."
+      ]
+    },
+    "nm-um": {
+      "tilanne": {
+        "valo": "The wavelength of visible light is ${{l}}\\,\\text{nm}$.",
+        "uv": "The wavelength of ultraviolet radiation is ${{l}}\\,\\text{nm}$.",
+        "virus": "The diameter of a virus is ${{l}}\\,\\text{nm}$."
+      },
+      "kysymys": "Give the length in $\\mu\\text{m}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $l={{l}}\\,\\text{nm}$. Asked: the length in $\\mu\\text{m}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $l_\\text{new}=k\\cdot l_\\text{given}$.",
+        "**Conversion.** $1\\,\\text{nm}=10^{-9}\\,\\text{m}$ and $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$, so $1\\,\\text{nm}=10^{-3}\\,\\mu\\text{m}$ and $k=10^{-3}$.",
+        "**Substitution.** $l={{l}}\\cdot10^{-3}\\,\\mu\\text{m}$",
+        "**Answer.** $l={{a}}\\,\\mu\\text{m}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\mu\\text{m}$ is bigger than $\\text{nm}$, so the number should get smaller. It does: ${{l}}\\,\\text{nm}\\rightarrow{{a}}\\,\\mu\\text{m}$."
+      ]
+    },
+    "um-mm": {
+      "tilanne": {
+        "hius": "The diameter of a hair is ${{d}}\\,\\mu\\text{m}$.",
+        "solu": "The diameter of a cell is ${{d}}\\,\\mu\\text{m}$.",
+        "hiukkanen": "The diameter of a dust particle is ${{d}}\\,\\mu\\text{m}$."
+      },
+      "kysymys": "Give the length in $\\text{mm}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $d={{d}}\\,\\mu\\text{m}$. Asked: the length in $\\text{mm}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $d_\\text{new}=k\\cdot d_\\text{given}$.",
+        "**Conversion.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$ and $1\\,\\text{mm}=10^{-3}\\,\\text{m}$, so $1\\,\\mu\\text{m}=10^{-3}\\,\\text{mm}$ and $k=10^{-3}$.",
+        "**Substitution.** $d={{d}}\\cdot10^{-3}\\,\\text{mm}$",
+        "**Answer.** $d={{a}}\\,\\text{mm}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{mm}$ is bigger than $\\mu\\text{m}$, so the number should get smaller. It does: ${{d}}\\,\\mu\\text{m}\\rightarrow{{a}}\\,\\text{mm}$."
+      ]
+    },
+    "ms-s": {
+      "tilanne": {
+        "valoportti": "A light gate measures a time of ${{t}}\\,\\text{ms}$.",
+        "reaktio": "A reaction time is ${{t}}\\,\\text{ms}$.",
+        "salama": "The gap between a lightning flash and the thunder is ${{t}}\\,\\text{ms}$."
+      },
+      "kysymys": "Give the time in $\\text{s}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $t={{t}}\\,\\text{ms}$. Asked: the time in $\\text{s}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $t_\\text{new}=k\\cdot t_\\text{given}$.",
+        "**Conversion.** $1\\,\\text{ms}=10^{-3}\\,\\text{s}$, so $k=10^{-3}$.",
+        "**Substitution.** $t={{t}}\\cdot10^{-3}\\,\\text{s}$",
+        "**Answer.** $t={{a}}\\,\\text{s}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{s}$ is bigger than $\\text{ms}$, so the number should get smaller. It does: ${{t}}\\,\\text{ms}\\rightarrow{{a}}\\,\\text{s}$."
+      ]
+    },
+    "mg-g": {
+      "tilanne": {
+        "laake": "The mass of a tablet is ${{m}}\\,\\text{mg}$.",
+        "jauhe": "The mass of a powder dose is ${{m}}\\,\\text{mg}$.",
+        "marja": "The mass of a small dried berry is ${{m}}\\,\\text{mg}$."
+      },
+      "kysymys": "Give the mass in $\\text{g}$.",
+      "ratkaisu": [
+        "**Given and asked.** Given: $m={{m}}\\,\\text{mg}$. Asked: the mass in $\\text{g}$.",
+        "**Principle.** The quantity stays the same when its unit changes. The conversion factor comes from the relation between the units.",
+        "**Formula.** The new value is the conversion factor times the given value: $m_\\text{new}=k\\cdot m_\\text{given}$.",
+        "**Conversion.** $1\\,\\text{mg}=10^{-3}\\,\\text{g}$, so $k=10^{-3}$.",
+        "**Substitution.** $m={{m}}\\cdot10^{-3}\\,\\text{g}$",
+        "**Answer.** $m={{a}}\\,\\text{g}$. The given value has {{sn}} significant figures, so the answer has {{sn}}.",
+        "**Reasonableness.** The unit $\\text{g}$ is bigger than $\\text{mg}$, so the number should get smaller. It does: ${{m}}\\,\\text{mg}\\rightarrow{{a}}\\,\\text{g}$."
+      ]
+    }
+  },
+  "virheet": {
+    "mm-m-ei-muunnosta": "The answer has the same number as the task. Convert from $\\text{mm}$ to $\\text{m}$.",
+    "mm-m-vaarin-pain": "The conversion went the wrong way. The unit $\\text{m}$ is bigger than $\\text{mm}$, so the number should get smaller.",
+    "mm-m-sata": "The ratio of $\\text{mm}$ and $\\text{m}$ is not one hundred. Look up the prefix factors and work out how many $\\text{mm}$ fit into one $\\text{m}$.",
+    "mm-m-miljoona": "The ratio of $\\text{mm}$ and $\\text{m}$ is not a million. Look up the prefix factors and work out the ratio again.",
+    "m-km-ei-muunnosta": "The answer has the same number as the task. Convert from $\\text{m}$ to $\\text{km}$.",
+    "m-km-vaarin-pain": "The conversion went the wrong way. The unit $\\text{km}$ is bigger than $\\text{m}$, so the number should get smaller.",
+    "m-km-sata": "The ratio of $\\text{m}$ and $\\text{km}$ is not one hundred. Look up the prefix factors and work out how many $\\text{m}$ fit into one $\\text{km}$.",
+    "m-km-kymmenen": "The ratio of $\\text{m}$ and $\\text{km}$ is not ten. Look up the prefix factors and work out the ratio again.",
+    "nm-um-ei-muunnosta": "The answer has the same number as the task. Convert from $\\text{nm}$ to $\\mu\\text{m}$.",
+    "nm-um-vaarin-pain": "The conversion went the wrong way. The unit $\\mu\\text{m}$ is bigger than $\\text{nm}$, so the number should get smaller.",
+    "nm-um-sata": "The ratio of $\\text{nm}$ and $\\mu\\text{m}$ is not one hundred. Look up the prefix factors and work out how many $\\text{nm}$ fit into one $\\mu\\text{m}$.",
+    "nm-um-miljoona": "The ratio of $\\text{nm}$ and $\\mu\\text{m}$ is not a million. Look up the prefix factors and work out the ratio again.",
+    "um-mm-ei-muunnosta": "The answer has the same number as the task. Convert from $\\mu\\text{m}$ to $\\text{mm}$.",
+    "um-mm-vaarin-pain": "The conversion went the wrong way. The unit $\\text{mm}$ is bigger than $\\mu\\text{m}$, so the number should get smaller.",
+    "um-mm-sata": "The ratio of $\\mu\\text{m}$ and $\\text{mm}$ is not one hundred. Look up the prefix factors and work out how many $\\mu\\text{m}$ fit into one $\\text{mm}$.",
+    "um-mm-miljoona": "The ratio of $\\mu\\text{m}$ and $\\text{mm}$ is not a million. Look up the prefix factors and work out the ratio again.",
+    "ms-s-ei-muunnosta": "The answer has the same number as the task. Convert from $\\text{ms}$ to $\\text{s}$.",
+    "ms-s-vaarin-pain": "The conversion went the wrong way. The unit $\\text{s}$ is bigger than $\\text{ms}$, so the number should get smaller.",
+    "ms-s-sata": "The ratio of $\\text{ms}$ and $\\text{s}$ is not one hundred. Look up the prefix factors and work out how many $\\text{ms}$ fit into one $\\text{s}$.",
+    "ms-s-miljoona": "The ratio of $\\text{ms}$ and $\\text{s}$ is not a million. Look up the prefix factors and work out the ratio again.",
+    "mg-g-ei-muunnosta": "The answer has the same number as the task. Convert from $\\text{mg}$ to $\\text{g}$.",
+    "mg-g-vaarin-pain": "The conversion went the wrong way. The unit $\\text{g}$ is bigger than $\\text{mg}$, so the number should get smaller.",
+    "mg-g-sata": "The ratio of $\\text{mg}$ and $\\text{g}$ is not one hundred. Look up the prefix factors and work out how many $\\text{mg}$ fit into one $\\text{g}$.",
+    "mg-g-miljoona": "The ratio of $\\text{mg}$ and $\\text{g}$ is not a million. Look up the prefix factors and work out the ratio again."
+  }
+}

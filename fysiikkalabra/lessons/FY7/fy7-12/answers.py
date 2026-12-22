@@ -45,4 +45,15 @@ accept = lambda n1, n2: degrees(asin(sqrt(n1 ** 2 - n2 ** 2)))
 a["fy7-12-L3-04"] = accept(1.50, 1.47)                      # B: sqrt(2,25 - 2,1609) = 0,2985 -> θ_max = 17,37° -> 17,4° (A 14,0°, C 9,8°)
 # bent plastic fibre (core radius a = 0,50 mm, n1 = 1,49, n2 = 1,40): the ray at the inner edge hits the outer wall at sin α = (R - a) / (R + a)
 a["fy7-12-L3-05"] = 0.50 * (1.49 + 1.40) / (1.49 - 1.40)    # total reflection needs sin α >= n2 / n1: R_min = a (n1 + n2) / (n1 - n2) = 16,06 mm
+# L2-10 is multiple choice (order of magnitude): 100 km of fibre, n = 1,47, t = n L / c; no printed key
+import math
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x):
+    n = math.floor(math.log10(x))
+    return n if mant(x) < 3 else n + 1
+ref = 1.47 * 100e3 / c                                       # 4,9e-4 s (R1: mantissa 4,9 is not in 2,5...3,5)
+lo, hi = 1.45 * 100e3 / c, 1.50 * 100e3 / c                  # defensible n 1,45...1,50: 4,83e-4 ... 5,0e-4 s (R2)
+assert decade(lo) == decade(ref) == decade(hi) == -3 and not 2.5 <= mant(ref) < 3.5
+# the wrong choices: km as m -> 4,9e-7 s; divided by n -> 2,3e-4 s; 3,00e5 with metres -> 0,49 s
+assert [decade(x) for x in (1.47 * 100 / c, 100e3 / (1.47 * c), 1.47 * 100e3 / 3.00e5)] == [-6, -4, 0]
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

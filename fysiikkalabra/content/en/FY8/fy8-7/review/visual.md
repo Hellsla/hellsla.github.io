@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1b5cc501ec905102
-SCOPE: delta experiment,numbers from 88ddf48a88710cdc base 722e0b2
+CONTENT-HASH: 47f1f8d83a571fac
 
 ## Blocking
 
 ## Polish
-- [Minor] Example 3 solution, Answer line — the parenthesis "(96.3 W -> 97 W)" rounds the three-figure value, while the substitution shows 96.311 W; write "(96.311 W -> 97 W)" so the rounding reads directly from the line above.
-- [Minor] (carried from round 1) fy8-7-fig-6-390 — dense y ticks; fy8-7-fig-3-390 — grey text "fast, no light" is low contrast.
+- [Minor] sim lasing state, 390 px — the glow around the beam and the amber halos of the excited atoms are strong at full power; the photon waves in the rod are a little hard to tell apart. Optional: lower the halo alpha slightly.
+- [Minor] sim lasing state, 390 px — the label "laser beam" sits close to the lower edge of the glowing beam; add a few px of clearance.
 
 ## Checked
-- Delta: inquiry.json Example 3 (answer 96.3 -> 97, solution Answer line). Opened fy8-7-stage-sovella-390-1 and -2: the task prompt, kW/nm/W units in LaTeX, answer field with unit W and Check button render cleanly, nothing clipped, layout intact.
-- The solution itself sits behind the closed button and is not in a capture; I judged its source text: LaTeX units and display formula are well formed, order principle -> formula -> conversions -> substitution -> answer -> reasonableness kept.
-- Not opened: figures, 1280 px captures and exercises (unchanged by the diff).
+- Delta (sim.js drawing only; the four option figures are teacher-approved and unchanged).
+- Opened fy8-7-sim-390 and fy8-7-sim-1280 (initial state, below threshold).
+- Opened docs/audits/2026-12-20-sim-grafiikka-fy8/fy8-7-ennen-jalkeen.png (all five states, before and after, at 360, 390 and 1280 px), fy8-7-pari-390.png and fy8-7-en-390.png (fi and en, lasing at full power).
+- Judged: gradient spheres for atoms, glass rod, lamp, mirrors, beam core with glow, level bars, graph marker. Outlines, palette, labels in LaTeX, the "no mirrors" dimmed mirror and the layout all survive. Nothing clipped or overlapping, and the information (atom colour, bar share, beam power) reads as before. Meaning is unchanged: excited is orange, ground is blue, photons are red.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

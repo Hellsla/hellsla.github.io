@@ -321,6 +321,37 @@
       "answer": 1020,
       "unit": "MeV",
       "tolerance": 0.05
+    },
+    {
+      "id": "fy8-10-L2-10",
+      "level": 2,
+      "text": "An incandescent lamp with a power of $60\\,\\text{W}$ burns continuously for a year. By mass–energy equivalence the energy used can be given as a mass, $m = E/c^2$. Estimate in your head the order of magnitude of the mass in kilograms that the energy used in a year corresponds to.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{-8}\\,\\text{kg}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-11}\\,\\text{kg}$",
+          "feedback": "This comes from inserting the year in hours, $8760\\,\\text{h}$, and treating $P t$ in $\\text{W h}$ as joules: $E = 5.3\\cdot10^{5}$ and $m = 5.8\\cdot10^{-12}\\,\\text{kg}$. For joules the time must be in seconds, $3.15\\cdot10^{7}\\,\\text{s}$."
+        },
+        {
+          "text": "$10^{-8}\\,\\text{kg}$",
+          "feedback": "Correct: $E = Pt = 1.9\\cdot10^{9}\\,\\text{J}$ and $m = E/c^2 = 2.1\\cdot10^{-8}\\,\\text{kg}$. The factor 2.1 is below $3$, so the order of magnitude is $10^{-8}\\,\\text{kg}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{1}\\,\\text{kg}$",
+          "feedback": "Here $c$ was left without the square: $m = E/c = 6.3$, and the unit would be $\\text{kg m/s}$, not $\\text{kg}$. Mass–energy equivalence is $E = mc^2$, so $m = E/c^2$."
+        },
+        {
+          "text": "$10^{26}\\,\\text{kg}$",
+          "feedback": "Here the energy was multiplied by $c^2$ instead of divided: $m = Ec^2 = 1.7\\cdot10^{26}$. From $E = mc^2$ the mass is found by dividing, $m = E/c^2$."
+        }
+      ]
     }
   ],
   "level3": [

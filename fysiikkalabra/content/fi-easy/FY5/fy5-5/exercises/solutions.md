@@ -394,3 +394,20 @@ F_0 &= 850\,\text{kg}\cdot 24{,}8\,\text{m/s}^2 \\
 \end{aligned}$$
 
 ja $21{,}1\,\text{kN} : 4 = 5{,}27\,\text{kN}$.
+
+## fy5-5-L2-10
+**Kysytty:** Kuun pinnan putoamiskiihtyvyyden $g$ suuruusluokka ja päättely, joka sen antaa.
+**Periaate:** Kuu on pallon muotoinen. Se vetää pinnalla olevaa kappaletta niin kuin sen koko massa olisi keskipisteessä. Gravitaatiovoima on $F = \gamma\tfrac{Mm}{R^2}$ ja kappaleen kiihtyvyys $g = \tfrac{F}{m}$, joten kappaleen massa $m$ supistuu pois.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Kuun massa $M = 7{,}346\cdot10^{22}\,\text{kg}$ ja säde $R = 1737\,\text{km}$ (MAFY, Aurinkokunta), $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$. Säde muunnetaan metreiksi: $R = 1737\,\text{km} = 1{,}737\cdot10^{6}\,\text{m}$.
+
+**Kaava symbolein.** $F = \gamma\tfrac{Mm}{R^2}$ ja $F = mg$, joten $g = \gamma\tfrac{M}{R^2}$.
+
+**Arvio päässä.** $\gamma \approx 7\cdot10^{-11}$, $M \approx 7\cdot10^{22}\,\text{kg}$ ja $R^2 \approx 3\cdot10^{12}\,\text{m}^2$ antavat $g \approx \tfrac{5\cdot10^{12}}{3\cdot10^{12}}\,\text{m/s}^2 \approx 1{,}6\,\text{m/s}^2$, siis noin $10^{0}\,\text{m/s}^2$.
+
+**Tarkempi lasku.** $$\begin{aligned} \gamma M &= 6{,}674 \cdot 10^{-11} \cdot 7{,}346 \cdot 10^{22} \\ &= 4{,}903 \cdot 10^{12}\,\text{m}^3/\text{s}^2 \end{aligned}$$ $$\begin{aligned} g &= \dfrac{\gamma M}{R^2} \\ &= \dfrac{4{,}903 \cdot 10^{12}\,\text{m}^3/\text{s}^2}{(1{,}737 \cdot 10^{6}\,\text{m})^2} \\ &= 1{,}62\,\text{m/s}^2 \end{aligned}$$ Kerroin $1{,}6$ on alle $3$, joten suuruusluokka on $10^{0}\,\text{m/s}^2$.
+
+**Vastaus:** $10^{0}\,\text{m/s}^2$.
+
+**Järkevyys:** Pyöristetyillä arvoilla ($M = 7{,}0\ldots7{,}4\cdot10^{22}\,\text{kg}$, $R = 1{,}7\ldots1{,}8\cdot10^{6}\,\text{m}$) tulos on $1{,}4\ldots1{,}7\,\text{m/s}^2$ eli aina sama suuruusluokka. Luku on järkevä: MAFY:n arvo $1{,}622\,\text{m/s}^2$ on noin kuudesosa Maan arvosta $9{,}81\,\text{m/s}^2$, ja Kuu on massaltaan sadasosa Maasta mutta sen säde on neljäsosa Maan säteestä.

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a76f5fe6c8520631
+CONTENT-HASH: a26eb48f21758c0e
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- Previous Polish items (exit-ticket wording, koe-1 intro, dense "Ensimmäiset ytimet" paragraph) are unchanged by this diff and still stand as optional.
+1. lesson.md "Kosminen taustasäteily" — Thomsonin sironta mainitaan kahdesti samassa kappaleessa (edelliseltä kierrokselta, ei muuttunut) — yhdistä yhdeksi lauseeksi.
+2. lesson.md "Ydinajatus" — laajuus on suuri yhdelle tunnille (inflaatio, Hubble-jännite) — harkitse "Syventävä"-merkintää (ei muuttunut).
+3. inquiry ennuste-2 — mikään koe ei voi kumota sitä; teoriaosa paljastaa sen (ei muuttunut, hyväksyttävissä).
 
 ## Checked
-- Diff is one string: the pending text of the second prediction now says "Teorian kohdan Maailmankaikkeus laajenee" instead of "Teoriatiivistelmän".
-- The page's stage is titled "Teoria" in the captures, so the new wording matches what the student sees.
-- The heading "Maailmankaikkeus laajenee" exists in lesson.md (line 65), so the pointer is correct.
-- Correct Finnish; the pending text still discloses nothing before the student commits.
-- Reveal gate (after teoria-osa) is unchanged.
+- Diff: exit-ticketin lause "noin 3 minuutista 20 minuuttiin" korjaa aiemman kömpelön muodon (Polish 1 suljettu); sijamuodot ja luvut oikein.
+- Lisäys "kevyimmistä ytimistä (vedystä litiumiin)" täsmentää vertailujoukon: He-4:n sidosenergia nukleonia kohti on selvästi suurin H–Li-ytimistä, joten väite on oikea ja auttaa opiskelijaa.
+- Lesson.md ja exit-ticket sanovat saman asian samoin; "selvästi suurin" sopii sidosenergiakuvaajaan (kuva 9).
+- Muutos ei vaikuta ennusteisiin, kokeisiin, palautteeseen eikä asetteluun; aiempi PASS pätee muuten sellaisenaan.

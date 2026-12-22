@@ -4,6 +4,14 @@ uniform field E = U / d, so the largest voltage before breakdown is U_max = E_ma
 W = 1/2 Q U = 1/2 C U^2. A capacitor disconnected from its source keeps its charge Q.
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
 import json
+import math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 
 EPS0 = 8.854e-12
 a = {}
@@ -63,4 +71,9 @@ q_a5_ex = c_a5_4 * 1.5                                          # at 1,5 V: Q = 
 w_phone = 3.85 * 5.0 * 3600                                     # d) phone battery 3,85 V · 5,0 Ah = 19,25 Wh = 69 300 J
 ratio_a5 = w_phone / w_a5                                       # 69 300 J : 0,072 J = 9,6 · 10^5, about a million
 assert abs(w_a5_2 / w_a5 - 4) < 1e-9 and abs(0.5 * q_a5 * 12 - w_a5) < 1e-12
+# fy6-13-L1-11 (order-of-magnitude task, no printed key): reference 1/2 C U^2 = 4,5 J and defensible extremes (R1, R2)
+ref = 0.5 * 100e-6 * 300 ** 2;  lo = 0.5 * 90e-6 * 270 ** 2;  hi = 0.5 * 110e-6 * 330 ** 2   # 4,5 J; 3,3...6,0 J
+assert decade(lo) == decade(ref) == decade(hi) == 1 and not 2.5 <= mant(ref) < 3.5
+# wrong choices: no square 1/2 C U = 0,015 J (-2); 100 µF as 1e-5 F: 0,45 J (0); µ read as m: 4500 J (4)
+assert [decade(x) for x in (0.5 * 1e-4 * 300, 0.5 * 1e-5 * 300 ** 2, 0.5 * 0.1 * 300 ** 2)] == [-2, 0, 4]
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

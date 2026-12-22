@@ -286,3 +286,24 @@ Luotettavassa tutkimuksessa sama kappale soitetaan samalla voimakkuudella kummal
 
 Koehenkilöitä on niin paljon, että ero erottuu satunnaisesta vaihtelusta tilastollisesti. Tulos vertaisarvioidaan eli muut tutkijat tarkastavat sen. Riippumattomat ryhmät toistavat tutkimuksen.
 **Mallin ja aineiston rajat:** Äänen nopeus riippuu ilman lämpötilasta. Aallonpituudet muuttuvat siksi hieman lämpötilan mukana, mutta taajuudet eivät muutu. Aineisto on lehtiartikkeli, joka kuvaa väitteitä ja haastattelee muusikkoa. Se ei ole tutkimus. Se ei siksi yksin todista väitteitä oikeiksi eikä vääriksi.
+
+## fy5-14-L1-11
+**Kysytty:** äänen aallonpituuden $\lambda$ suuruusluokka.
+**Periaate:** Aalto etenee yhdessä jaksossa yhden aallonpituuden. Siksi nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $v = f\lambda$. Suuruusluokan arviointiin riittää, että luvut ovat oikeaa kymmenpotenssia.
+**Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
+
+**Oletukset.** Taajuus on $f = 2{,}0\,\text{kHz} = 2000\,\text{Hz}$. Äänen nopeus ilmassa on $v = 343{,}4\,\text{m/s}$ (molemmat annettu; MAFY, $20\,{}^\circ\text{C}$). Kylmässä ilmassa nopeus on pienempi, esimerkiksi $331\,\text{m/s}$ lämpötilassa $0\,{}^\circ\text{C}$.
+
+**Kaava symbolein.** $v = f\lambda$, joten $\lambda = \dfrac{v}{f}$.
+
+**Muunnos.** $2{,}0\,\text{kHz} = 2{,}0\cdot10^{3}\,\text{Hz}$.
+
+**Arvio päässä.** $v \approx 3\cdot10^{2}\,\text{m/s}$ ja $f \approx 2\cdot10^{3}\,\text{Hz}$ antavat $\lambda \approx 10^{-1}\,\text{m}$.
+
+**Tarkempi lasku.** $$\begin{aligned} \lambda &= \dfrac{v}{f} \\ &= \dfrac{343{,}4\,\text{m/s}}{2{,}0\cdot10^{3}\,\text{Hz}} \\ &= 0{,}1717\,\text{m} \\ &= 1{,}7\cdot10^{-1}\,\text{m} \end{aligned}$$
+
+ Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{-1}\,\text{m}$.
+
+**Vastaus:** $10^{-1}\,\text{m}$.
+
+**Järkevyys:** Nopeuksilla $331\ldots343{,}4\,\text{m/s}$ aallonpituus on $0{,}166\ldots0{,}172\,\text{m}$. Suuruusluokka on aina sama. Luku on järkevä: noin $17\,\text{cm}$ pitkä aalto on korkea mutta kuuluva piippaus. Kuuloalueen korkeimman äänen ($20\,\text{kHz}$) aallonpituus on tästä vielä kymmenesosa.

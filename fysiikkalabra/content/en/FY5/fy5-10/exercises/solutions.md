@@ -313,3 +313,15 @@ $v = f\lambda = 1.5\,\text{Hz} \cdot 1.2\,\text{m}$, that is, $v = 1.8\,\text{m/
 **Substitution:** $T = \dfrac{1.5\,\text{m}}{3.0\,\text{m/s}} = 0.50\,\text{s}$
 **Answer:** $0.50\,\text{s}$, two significant figures like the speed $3.0\,\text{m/s}$ and the wavelength $1.5\,\text{m}$ read from the figure.
 **Reasonableness:** The frequency is $f = \tfrac{1}{0.50\,\text{s}} = 2.0\,\text{Hz}$, and $f\lambda = 2.0\,\text{Hz} \cdot 1.5\,\text{m} = 3.0\,\text{m/s}$, the given speed. A period of half a second suits a wave made by shaking by hand.
+
+## fy5-10-L2-09
+**Given:** the frequency of the lowest audible sound $f = 20\,\text{Hz}$, the speed of sound in air $v = 343.4\,\text{m/s}$ (MAFY, $20\,{}^\circ\text{C}$)
+**Find:** the order of magnitude of the wavelength $\lambda$
+**Principle:** Sound is wave motion, and its speed, frequency and wavelength are connected by the fundamental equation of wave motion $v = f\lambda$. In air the speed is nearly constant, so the order of magnitude of the wavelength comes from a division.
+**Model answer:** The wavelength is the speed divided by the frequency; estimate in your head first, then calculate more exactly.
+**Formula in symbols.** $v = f\lambda$, so $\lambda = \dfrac{v}{f}$.
+**Conversions.** None needed: the frequency is in $\text{Hz} = 1/\text{s}$ and the speed in $\text{m/s}$.
+**Estimate in the head.** $v \approx 300\,\text{m/s}$ and $f = 20\,\text{Hz}$ give $\lambda \approx 15\,\text{m}$, so about $10^{1}\,\text{m}$.
+**Exact calculation.** $\lambda = \dfrac{343.4\,\text{m/s}}{20\,\text{Hz}} = 17\,\text{m}$, that is $1.7 \cdot 10^{1}\,\text{m}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{1}\,\text{m}$.
+**Answer:** $10^{1}\,\text{m}$.
+**Reasonableness:** If the lowest frequency is $16\,\text{Hz}$ to $20\,\text{Hz}$ and the speed $331.5\,\text{m/s}$ to $343.4\,\text{m/s}$, the result is $17\,\text{m}$ to $21\,\text{m}$, always the same order of magnitude. The result makes sense: a deep bass needs a wave ten metres long, which is why a small loudspeaker cannot make it.

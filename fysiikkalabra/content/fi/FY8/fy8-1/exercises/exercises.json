@@ -340,6 +340,57 @@
       "answer": 2.3,
       "unit": "eV",
       "tolerance": 0.05
+    },
+    {
+      "id": "fy8-1-L2-11",
+      "level": 2,
+      "text": "Aurinko paistaa kirkkaana päivänä vaakasuoraan neliömetriin noin $700\\,\\text{W/m}^2$ teholla. Oletetaan yksinkertaisuuden vuoksi, että kaikki valo on keltavihreää ja sen aallonpituus on noin $550\\,\\text{nm}$. Arvioi ensin päässä, minkä suuruusluokan fotonivirta (fotonien lukumäärä sekunnissa) osuu yhteen neliömetriin.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{21}\\,\\text{s}^{-1}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{3}\\,\\text{s}^{-1}$",
+          "feedback": "Fotonin energia $2{,}25\\,\\text{eV}$ on jätetty elektronivoltteihin ja teho on jaettu sillä: $700/2{,}25 = 3{,}1\\cdot10^{2}$, suuruusluokka $10^{3}$. Yksiköt eivät täsmää: teho on jouleja sekunnissa, joten fotonin energia on oltava jouleina, $3{,}6\\cdot10^{-19}\\,\\text{J}$."
+        },
+        {
+          "text": "$10^{17}\\,\\text{s}^{-1}$",
+          "feedback": "Tämä on fotonivirta yhtä neliösenttiä kohti: $1{,}9\\cdot10^{17}\\,\\text{s}^{-1}$. Neliömetri on $10^{4}\\,\\text{cm}^2$, joten kysytty virta on kymmenentuhatta kertaa suurempi."
+        },
+        {
+          "text": "$10^{21}\\,\\text{s}^{-1}$",
+          "feedback": "Oikein: fotonin energia on $E = hc/\\lambda = 3{,}6\\cdot10^{-19}\\,\\text{J}$ ja $N = P/E = 1{,}9\\cdot10^{21}\\,\\text{s}^{-1}$. Kerroin 1,9 on alle $3$, joten suuruusluokka on $10^{21}\\,\\text{s}^{-1}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{24}\\,\\text{s}^{-1}$",
+          "feedback": "Tämä syntyy, kun $550\\,\\text{nm}$ kirjoitetaan väärin metreiksi, $550\\cdot10^{-6}\\,\\text{m}$ ($550\\,\\mu\\text{m}$) luvun $550\\cdot10^{-9}\\,\\text{m}$ sijaan. Silloin fotonin energia olisi tuhannesosa oikeasta ja virraksi tulisi $1{,}9\\cdot10^{24}\\,\\text{s}^{-1}$."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Fotonin energia on $E = hc/\\lambda$. Fotonivirta saadaan jakamalla teho yhden fotonin energialla, $N = P/E$.",
+          "feedback": "Oikein: $N = P/E = 1{,}9\\cdot10^{21}\\,\\text{s}^{-1}$, joten suuruusluokka on $10^{21}\\,\\text{s}^{-1}$.",
+          "correct": true
+        },
+        {
+          "text": "Valo tuo energiaa jatkuvasti, joten fotonivirta on yhtä suuri kuin teho: $700\\,\\text{s}^{-1}$.",
+          "feedback": "Teho on energiaa sekunnissa, ei fotonien lukumäärä. Yksi fotoni kantaa vain $3{,}6\\cdot10^{-19}\\,\\text{J}$, joten fotoneja tarvitaan $700/(3{,}6\\cdot10^{-19}) = 1{,}9\\cdot10^{21}$ joka sekunti."
+        },
+        {
+          "text": "Fotonivirta saadaan kertomalla teho ja yhden fotonin energia, $N = P \\cdot hc/\\lambda$.",
+          "feedback": "Tulon yksikkö olisi $\\text{W}\\cdot\\text{J}$, ei $\\text{s}^{-1}$. Teho on fotonien energia sekunnissa, $P = N E$, joten $N = P/E$ eikä $N = PE$."
+        },
+        {
+          "text": "Fotonin energia lasketaan elektronivoltteina, $2{,}25\\,\\text{eV}$, ja teho jaetaan sillä.",
+          "feedback": "Teho on watteina eli joulea sekunnissa, joten fotonin energian täytyy olla jouleina: $2{,}25\\,\\text{eV} = 3{,}6\\cdot10^{-19}\\,\\text{J}$. Sijoittamalla $2{,}25$ saisi virraksi vain noin $3\\cdot10^{2}\\,\\text{s}^{-1}$."
+        }
+      ]
     }
   ],
   "level3": [

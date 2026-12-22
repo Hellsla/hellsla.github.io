@@ -1,29 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 97cb48e5f93cd565
+CONTENT-HASH: 8f03fd90c8b2d88d
+SCOPE: delta added-exercise from 97cb48e5f93cd565 base 16be6589b711
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-5/exercises/solutions.md (L2-07) — the Kaava block has `g\,r^2 = \gamma M` and then `p = g\,(R + h)^2`. One word would make the link explicit: $r = R + h$ is the distance from Earth's centre.
-- solutions.md (L3-05) — `m g - N = m a_\text{n}` treats $g = 9{,}81\,\text{m/s}^2$ as the pure gravitational field strength, $\gamma M/R^2$. This is a fair simplification at this level (C) and the result is not affected at three figures, so no change is needed.
+- solutions.md:413 (L2-10 Järkevyys) — "Kuu on massaltaan sadasosa Maasta" is off: the Moon's mass is about 1/81 of Earth's, or 1,2 %. Write "noin $\tfrac{1}{81}$" (then $\tfrac{1}{81}\cdot(\tfrac{1}{0{,}273})^2 \approx \tfrac{1}{6}$), or "runsas prosentti". The 1/6 argument still holds.
+- exercises.json L2-10 — the set marks other tasks that compute the surface $g$ as "Syventävä tehtävä." (L1-03, L1-09, L2-02), because field strength is deepening content in the lesson. L2-10 reaches $g$ through $F = mg$ (core), so it fits without the label. Check that this is intended for consistency.
 
 ## Checked
-- The hash was the same at the start and the end. I judged only the diff: 15 Kaava steps were rewritten. Sijoitus, answers, units and tolerances are unchanged (the exercises.json and answers.py diffs are empty).
-- Every new block starts from Newton's law of gravitation, or from $mg = \gamma Mm/R^2$ (the weight is the gravitational force, as the brief's Tiivistelmä says). Each block then simplifies symbolically to the form Sijoitus uses.
-- The algebra is right:
-  - the $1/9$ factor
-  - $m = r\sqrt{F/\gamma}$
-  - $h = \sqrt{\gamma Mm/F} - R$
-  - $(R/(R+h))^2$ and the relative change
-  - the equal-pull point $x = d/(1 + \sqrt{m_\text{K}/M})$
-  - $g = \tfrac43\pi\gamma\rho R$, so $g_\text{p}/g = R_\text{p}/R$
-  - the force and field ratios
-  - $\gamma = Fr^2/(Mm)$
-  - $\rho = M/(\tfrac43\pi R^3)$
-  - the rotating-Earth $N = m(g - a_\text{n})$, where the net force points to the centre
-- I recomputed every number in one script, and all of them match:
-  - 0,40 µN; 2,5 N; 3,70; 3,80 kN; 4,0 µN; 38 kg; 0,815; 15 500 km; 0,344 %
-  - 3,46·10⁵ km; 19,6; 177
-  - 11,2/9,01/11,2 and 1,25
-  - 6,72·10⁻¹¹; 3,99·10¹⁴; 5510 kg/m³; 606 N and 575 N; 315 N; 5,27 kN
-- Notation follows the brief: $\gamma$, $r$ between the centres, and $g$ in m/s².
+- Hash 8f03fd90c8b2d88d at the start and the end. I judged only L2-10.
+- Physics: the Moon is treated as spherically symmetric, as the task says. $F = \gamma Mm/R^2 = mg$, so the body's mass $m$ cancels and $g = \gamma M/R^2$. The solution is symbolic before the numbers, and the km→m conversion is right.
+- Recomputed in one script:
+  - $\gamma M = 4{,}903\cdot10^{12}\,\text{m}^3/\text{s}^2$
+  - $g = 1{,}625\,\text{m/s}^2$, decade $10^0$
+  - extremes 1,44 and 1,71 m/s², the same decade
+- Distractors recomputed:
+  - $R\times10$: 0,016 ($10^{-2}$)
+  - $R/10$: 162 ($10^{2}$)
+  - $R$ left unconverted: $1{,}6\cdot10^6$ ($10^6$)
+  - Each feedback names its error correctly.
+- Reasons: exactly one is correct ($g = \gamma M/R^2$, $m$ cancels). The others are wrong, and their feedback is right: the missing square, distance from the surface, and $F/M$ instead of $F/m$.
+- answers.py asserts match the reference, the extremes and the distractor decades.

@@ -5,5 +5,10 @@
  "jää": "jää",
  "sulaa": "sulaa",
  "moottori": "moottori",
- "jäähdytin": "jäähdytin"
+ "jäähdytin": "jäähdytin",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t jään loppuun sulamisesta alkaen ja pystyakselilla sisälämpötila T. Alempi katkoviiva on 0 °C ja ylempi ulkolämpötila T_ulko. Viiva jatkuu vaakasuorana 0 asteessa.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on aika t siitä hetkestä, kun jää on sulanut loppuun. Pystyakselilla on sisälämpötila T. Alempi katkoviiva on 0 °C ja ylempi ulkolämpötila T_ulko. Viiva jatkuu vaakasuorana 0 asteessa.",
+ "ulko": "ulko",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t jään loppuun sulamisesta alkaen ja pystyakselilla sisälämpötila T. Alempi katkoviiva on 0 °C ja ylempi ulkolämpötila T_ulko. Käyrä nousee 0 asteesta aluksi jyrkästi ja loivenee kohti ulkolämpötilaa, mutta ei saavuta sitä.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on aika t siitä hetkestä, kun jää on sulanut loppuun. Pystyakselilla on sisälämpötila T. Alempi katkoviiva on 0 °C ja ylempi ulkolämpötila T_ulko. Käyrä nousee 0 asteesta aluksi jyrkästi. Se loivenee kohti ulkolämpötilaa mutta ei saavuta sitä.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t jään loppuun sulamisesta alkaen ja pystyakselilla sisälämpötila T. Alempi katkoviiva on 0 °C ja ylempi ulkolämpötila T_ulko. Käyrä laskee 0 asteen alapuolelle ja loivenee.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on aika t siitä hetkestä, kun jää on sulanut loppuun. Pystyakselilla on sisälämpötila T. Alempi katkoviiva on 0 °C ja ylempi ulkolämpötila T_ulko. Käyrä laskee 0 asteen alapuolelle ja loivenee.",
+ "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on aika t jään loppuun sulamisesta alkaen ja pystyakselilla sisälämpötila T. Alempi katkoviiva on 0 °C ja ylempi ulkolämpötila T_ulko. Viiva nousee heti pystysuoraan 0 asteesta ulkolämpötilaan ja jatkuu siinä vaakasuorana.": "Vaihtoehto: kuvaaja. Vaaka-akselilla on aika t siitä hetkestä, kun jää on sulanut loppuun. Pystyakselilla on sisälämpötila T. Alempi katkoviiva on 0 °C ja ylempi ulkolämpötila T_ulko. Viiva nousee heti pystysuoraan 0 asteesta ulkolämpötilaan. Sitten se jatkuu vaakasuorana."
 }

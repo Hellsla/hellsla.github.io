@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 369ef5d3748a18e2
+CONTENT-HASH: f58cfb84f6a1e680
+SCOPE: delta added-exercise from 369ef5d3748a18e2 base 16be6589b711
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 3-24 text — "Artikkelin mukaan välityspalkkio on …" appears twice in a row — merge: "…nollana sekä Oomilla $0{,}25\,\text{snt/kWh}$ ja Vattenfallilla $0{,}50\,\text{snt/kWh}$."
+- [Minor] fy2-3-L2-09 last reason feedback — 'J s' as a unit and 'ihminen on lämpöteholtaan ... hehkulampun veroinen' reads clumsily — write $\text{J}\cdot\text{s}$ and 'ihmisen keskiteho on suunnilleen yhden kirkkaan hehkulampun teho'.
 
 ## Checked
-- fy2-3-open-exercises-L3-1280-8.png (moved task 3-24, now with Oomi and Vattenfall fees, answer field), -9.png (solution: Annettu, Periaate, Kaava, Sijoitus rows aligned, Vastaus), -10.png (Järkevyys block, end of level 3). The moved task renders as level 3 with KaTeX intact, units upright, no clipping; the changed Järkevyys/Rajoja wording and the other solution edits are plain text and read fluently.
+- fy2-3-open-exercises-L2-1280-7.png (L2-09 solution, fraction, answer box, reasonableness block); task text, choices and reasons read from the packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

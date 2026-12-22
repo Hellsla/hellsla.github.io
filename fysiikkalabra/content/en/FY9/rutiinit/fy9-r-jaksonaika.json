@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "nimi": "Period from repeated oscillations",
+ "variantit": {
+  "jakso10": {
+   "tilanne": {
+    "heiluri": "A student measures the period of a pendulum. With a stopwatch they time ten full swings back and forth, and the time is ${{t}}\\,\\text{s}$.",
+    "jousi": "A mass hanging on a spring oscillates vertically. A student times ten full oscillations, and the time is ${{t}}\\,\\text{s}$.",
+    "keinu": "A playground swing moves back and forth. A student times ten full swings with a stopwatch, and the time is ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the period $T$ of one oscillation in $\\text{s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: the time of 10 oscillations $t={{t}}\\,\\text{s}$, number of oscillations $N=10$. Asked: the period $T$ in $\\text{s}$.",
+    "**Principle.** The period is the duration of one full oscillation. When many oscillations are timed in a row, the time of one is the total time divided by the number of oscillations.",
+    "**Formula.** $T=\\dfrac{t}{N}$",
+    "**Conversions.** None needed: the time is in seconds.",
+    "**Substitution.** $T=\\dfrac{ {{t}}\\,\\text{s} }{10}$",
+    "**Answer.** $T={{a}}\\,\\text{s}$. The measured time has {{sn}} significant figures, so the answer has {{sn}}. The number of oscillations, 10, is exact.",
+    "**Reasonableness.** Check: $10\\,T\\approx{{t}}\\,\\text{s}$. One oscillation takes much less time than the whole measurement."
+   ]
+  },
+  "jakso20": {
+   "tilanne": {
+    "heiluri": "A student measures the period of a long pendulum by timing twenty full swings back and forth. The time is ${{t}}\\,\\text{s}$.",
+    "viivain": "A plastic ruler is clamped to the edge of a table and its free end vibrates. A student times twenty full vibrations, and the time is ${{t}}\\,\\text{s}$.",
+    "jousi": "A mass hanging on a spring oscillates vertically. A student times twenty full oscillations, and the time is ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the period $T$ of one oscillation in $\\text{s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: the time of 20 oscillations $t={{t}}\\,\\text{s}$, number of oscillations $N=20$. Asked: the period $T$ in $\\text{s}$.",
+    "**Principle.** The period is the duration of one full oscillation. When many oscillations are timed in a row, the time of one is the total time divided by the number of oscillations.",
+    "**Formula.** $T=\\dfrac{t}{N}$",
+    "**Conversions.** None needed: the time is in seconds.",
+    "**Substitution.** $T=\\dfrac{ {{t}}\\,\\text{s} }{20}$",
+    "**Answer.** $T={{a}}\\,\\text{s}$. The measured time has {{sn}} significant figures, so the answer has {{sn}}. The number of oscillations, 20, is exact.",
+    "**Reasonableness.** Check: $20\\,T\\approx{{t}}\\,\\text{s}$. One oscillation takes much less time than the whole measurement."
+   ]
+  },
+  "epavarmuus10": {
+   "tilanne": {
+    "heiluri": "A student times ten swings of a pendulum by hand. The uncertainty of the time is $u(t)={{u}}\\,\\text{s}$.",
+    "jousi": "A student times ten oscillations of a mass on a spring with a stopwatch. The uncertainty of the time is $u(t)={{u}}\\,\\text{s}$.",
+    "keinu": "A student times ten swings of a playground swing, and the uncertainty of the time is $u(t)={{u}}\\,\\text{s}$."
+   },
+   "kysymys": "Calculate the uncertainty $u(T)$ of the period of one oscillation in $\\text{s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: the uncertainty of the time of ten oscillations $u(t)={{u}}\\,\\text{s}$, number of oscillations $N=10$. Asked: the uncertainty $u(T)$ of the period in $\\text{s}$.",
+    "**Principle.** The period is the total time divided by $N$, so the uncertainty of the time is divided by $N$ too. That is why timing many oscillations gives the period more precisely than timing one.",
+    "**Formula.** $u(T)=\\dfrac{u(t)}{N}$",
+    "**Conversions.** None needed: the uncertainty is in seconds.",
+    "**Substitution.** $u(T)=\\dfrac{ {{u}}\\,\\text{s} }{10}$",
+    "**Answer.** $u(T)={{a}}\\,\\text{s}$. The given uncertainty has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $10\\,u(T)\\approx{{u}}\\,\\text{s}$. The uncertainty of the period must be smaller than that of ten oscillations."
+   ]
+  }
+ },
+ "virheet": {
+  "jakso10-ei-jaettu": "The result is the whole measured time. The period is the duration of one oscillation, so the total time is divided by the number of oscillations: $T=t/N$.",
+  "jakso10-jaettu-9": "The divisor is $N-1$. The divisor must be the number of timed oscillations, $N=10$, not one less.",
+  "jakso10-kerrottu": "The time was multiplied by the number of oscillations. One oscillation takes less time than the total, so the result gets smaller: $T=t/N$.",
+  "jakso20-ei-jaettu": "The result is the whole measured time. The period is the duration of one oscillation, so the total time is divided by the number of oscillations: $T=t/N$.",
+  "jakso20-jaettu-10": "The divisor is 10, but 20 oscillations were timed. Divide the total time by the number of timed oscillations, $N=20$.",
+  "epavarmuus10-ei-jaettu": "The result is the uncertainty of the time of ten oscillations. The uncertainty of the period is found by dividing it by the number of oscillations: $u(T)=u(t)/N$.",
+  "epavarmuus10-kerrottu": "The uncertainty was multiplied by $N$. When the period is found by dividing, the uncertainty is divided too: $u(T)=u(t)/N$."
+ }
+}

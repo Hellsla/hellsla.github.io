@@ -271,10 +271,55 @@ def opt_between():
                    "ja narun suunnan välistä.", "between")
 
 
-FIGURES = {"hero": hero, "tangent": tangent, "release": release, "dv": dv, "two-radii": two_radii, "karuselli": karuselli,
+# --- Kuvavaihtoehdot (työjono 61.3): the figures of the picture options ---
+from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, COLD, COLD_LIGHT, HEAT, SAND_LIGHT, GRAIN, IRON, METAL_EDGE, n
+from fbd import FORCE, VELOCITY, NET
+
+
+# Tehtävä L1-06: top view of a circular path with two points; the options differ only in the direction of the velocity arrows drawn
+# (same length, same two points). Counterclockwise motion in the picture with the tangent arrows.
+def _pick_v(fid, label, kind):
+    f = Fig(fid, 330, label, width=400, size=26)
+    cx, cy, R = 200, 165, 105
+    f.circle(cx, cy, R, "none", RULE, 3)
+    f.circle(cx, cy, 5, MUTED)
+    for k, deg in enumerate((50, 230)):
+        px, py = pos(cx, cy, R, deg)
+        ux, uy = {"in": (cx - px, cy - py), "out": (px - cx, py - cy), "tan": vdir(deg), "fixed": (1.0, 0.0)}[kind]
+        L = math.hypot(ux, uy); ux, uy = ux / L, uy / L
+        ln = 52 if kind == "in" else 70
+        f.arrow(px, py, px + ln * ux, py + ln * uy, VELOCITY, 4, 16)
+        f.circle(px, py, 7, INK)
+        lx, ly = (px + ln * ux - 22 * uy, py + ln * uy + 22 * ux) if kind == "in" else (px + (ln + 20) * ux, py + (ln + 20) * uy)
+        f.tex(lx, ly, r"\overline{v}", "middle", VELOCITY)
+    return f.svg()
+
+
+def pick_v_in():
+    return _pick_v("fy53-pick-in", "Vaihtoehto: ympyrärata ylhäältä katsottuna ja kaksi rataan merkittyä pistettä. Kummastakin pisteestä lähtee nopeuden nuoli kohti ympyrän keskipistettä.", "in")
+
+
+def pick_v_out():
+    return _pick_v("fy53-pick-out", "Vaihtoehto: ympyrärata ylhäältä katsottuna ja kaksi rataan merkittyä pistettä. Kummastakin pisteestä lähtee nopeuden nuoli poispäin ympyrän keskipisteestä.", "out")
+
+
+def pick_v_tan():
+    return _pick_v("fy53-pick-tan", "Vaihtoehto: ympyrärata ylhäältä katsottuna ja kaksi rataan merkittyä pistettä. Kummastakin pisteestä lähtee nopeuden nuoli radan tangentin suuntaan, vastapäivään.", "tan")
+
+
+def pick_v_fixed():
+    return _pick_v("fy53-pick-fixed", "Vaihtoehto: ympyrärata ylhäältä katsottuna ja kaksi rataan merkittyä pistettä. Kummastakin pisteestä lähtee nopeuden nuoli samaan suuntaan, oikealle.", "fixed")
+
+
+FIGURES = {"pick-in": pick_v_in, "pick-out": pick_v_out, "pick-tan": pick_v_tan, "pick-fixed": pick_v_fixed,
+           "hero": hero, "tangent": tangent, "release": release, "dv": dv, "two-radii": two_radii, "karuselli": karuselli,
            "opt-tangent": opt_tangent, "opt-radial": opt_radial, "opt-curve": opt_curve, "opt-between": opt_between}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "pick-in": "safe: one option of task fy5-3-L1-06 (velocity towards the centre), no verdict",
+    "pick-out": "safe: one option of task fy5-3-L1-06 (velocity away from the centre), no verdict",
+    "pick-tan": "safe: one option of task fy5-3-L1-06 (velocity along the tangent), no verdict",
+    "pick-fixed": "safe: one option of task fy5-3-L1-06 (velocity the same at both points), no verdict",
     "tangent": "reveals: velocity tangent to the circle, equal speeds, different vectors",
     "release": "reveals: after the string breaks the puck moves straight along the tangent",
     "dv": "reveals: the change of velocity between two moments of uniform circular motion",

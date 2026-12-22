@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d13c797269e79827
+CONTENT-HASH: f10c648b51137f16
 
 ## Blocking
-
-## Polish
 (none)
 
+## Polish
+- [Minor] fy8-3-L2-10 solution, Asked line: "of the speed $v$ of the electron in m/s" has a plain unit; write "in $\text{m/s}$" or "in metres per second".
+
 ## Checked
-- Delta: only the `exact` flag was added (no visible text, figure or formula change).
-- Opened fy8-3-stage-exercises-390-1: tasks 3-2 and 3-6 at 390 px: fractions in E_n legible, options as whole rows, input and unit (eV) aligned, nothing clipped.
+- fy8-3-open-exercises-L2-1280-13.png and -14.png (task fy8-3-L2-10, solution with sqrt fractions, answer, reasonableness): clean, aligned, no clipping.
+- Delta: only the one added exercise judged; hash re-run at the end: unchanged. The exercise has no figure of its own.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -50,6 +50,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: napajännite ja virta",
       "justify": true,
       "reveal": {
@@ -60,20 +61,24 @@
       "choices": [
         {
           "text": "Napajännite pysyy samana, koska pariston jännite on aina siihen merkitty jännite.",
-          "feedback": "Mallin lukemat osoittavat tämän vääräksi. Napajännite on $1{,}561\\,\\text{V}$, kun virta on $0{,}195\\,\\text{A}$. Kun virta on $1{,}333\\,\\text{A}$, napajännite on vain $1{,}333\\,\\text{V}$. Pariston merkintä kertoo lähdejännitteen vain likimain. Mitä suurempi virta on, sitä suurempi osa jännitteestä jää pariston omalle sisäiselle resistanssille."
+          "feedback": "Mallin lukemat osoittavat tämän vääräksi. Napajännite on $1{,}561\\,\\text{V}$, kun virta on $0{,}195\\,\\text{A}$. Kun virta on $1{,}333\\,\\text{A}$, napajännite on vain $1{,}333\\,\\text{V}$. Pariston merkintä kertoo lähdejännitteen vain likimain. Mitä suurempi virta on, sitä suurempi osa jännitteestä jää pariston omalle sisäiselle resistanssille.",
+          "figure": "fy6-8/opt-flat"
         },
         {
           "text": "Napajännite pienenee, ja $(I, U)$-pisteet asettuvat laskevalle suoralle.",
           "correct": true,
-          "feedback": "Mallin lukemat tukevat tätä. Kun virta kasvaa $0{,}195\\,\\text{A}$:sta $1{,}333\\,\\text{A}$:iin, napajännite pienenee $1{,}561\\,\\text{V}$:sta $1{,}333\\,\\text{V}$:iin. Pisteet ovat samalla suoralla. Jokainen ampeeri pienentää napajännitettä yhtä paljon, koska pariston sisäisen resistanssin jännite $R_\\text{s} I$ on verrannollinen virtaan."
+          "feedback": "Mallin lukemat tukevat tätä. Kun virta kasvaa $0{,}195\\,\\text{A}$:sta $1{,}333\\,\\text{A}$:iin, napajännite pienenee $1{,}561\\,\\text{V}$:sta $1{,}333\\,\\text{V}$:iin. Pisteet ovat samalla suoralla. Jokainen ampeeri pienentää napajännitettä yhtä paljon, koska pariston sisäisen resistanssin jännite $R_\\text{s} I$ on verrannollinen virtaan.",
+          "figure": "fy6-8/opt-line-down"
         },
         {
           "text": "Napajännite kasvaa, koska suuremman virran tuottamiseen tarvitaan suurempi jännite.",
-          "feedback": "Mallissa käy päinvastoin. Suurimmalla virralla $1{,}333\\,\\text{A}$ napajännite on pienin, $1{,}333\\,\\text{V}$. Paristo ei säädä jännitettään virran mukaan. Sen lähdejännite pysyy samana. Mitä suurempi virta on, sitä suurempi osa jännitteestä jää pariston sisälle."
+          "feedback": "Mallissa käy päinvastoin. Suurimmalla virralla $1{,}333\\,\\text{A}$ napajännite on pienin, $1{,}333\\,\\text{V}$. Paristo ei säädä jännitettään virran mukaan. Sen lähdejännite pysyy samana. Mitä suurempi virta on, sitä suurempi osa jännitteestä jää pariston sisälle.",
+          "figure": "fy6-8/opt-rise"
         },
         {
           "text": "Napajännite pienenee aluksi hitaasti ja sitten yhä jyrkemmin, kunnes paristo yhtäkkiä lakkaa toimimasta.",
-          "feedback": "Mallin pisteet ovat suoralla, eivät kaartuvalla käyrällä. Jokaista virran ampeeria kohti napajännite pienenee yhtä paljon, $0{,}20\\,\\text{V}$. Paristo ei lakkaa toimimasta. Suurimmalla mahdollisella virralla, oikosulussa, napajännite olisi nolla."
+          "feedback": "Mallin pisteet ovat suoralla, eivät kaartuvalla käyrällä. Jokaista virran ampeeria kohti napajännite pienenee yhtä paljon, $0{,}20\\,\\text{V}$. Paristo ei lakkaa toimimasta. Suurimmalla mahdollisella virralla, oikosulussa, napajännite olisi nolla.",
+          "figure": "fy6-8/opt-cliff"
         }
       ]
     },

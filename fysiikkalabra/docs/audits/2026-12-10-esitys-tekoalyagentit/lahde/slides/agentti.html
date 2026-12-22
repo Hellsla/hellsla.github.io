@@ -1,0 +1,23 @@
+<section id="agentti" class="dark" data-transition="fade">
+<p class="eyebrow">03 / KUKA PÄÄTTÄÄ VAIHEET?</p>
+<h2>Agentti: malli valitsee askeleet itse</h2>
+<p class="lead">Virheraportti: rekisteröityminen kaatuu, kun nimessä on ä.</p>
+<div class="row top" style="gap:72px; align-items:flex-start">
+<ol class="steps" style="width:900px">
+<li class="fragment"><span class="accent">1</span> etsi ”signup”</li>
+<li class="fragment"><span class="accent">2</span> lue views/signup.py</li>
+<li class="fragment"><span class="accent">3</span> muokkaa utils/text.py</li>
+<li class="fragment"><span class="accent">4</span> aja testit — <span class="fail" style="color:#ff9b7a">1 epäonnistuu</span></li>
+<li class="fragment"><span class="accent">5</span> muokkaa uudelleen</li>
+<li class="fragment"><span class="accent">6</span> aja testit — <span class="ok" style="color:#8fe0a6">kaikki läpi</span></li>
+<li class="fragment"><span class="accent">7</span> valmis: tarkistettavaksi ihmiselle</li>
+</ol>
+<div class="col" style="gap:24px; width:700px">
+<p class="a" style="font-size:40px; --i:2">Kukaan ei piirtänyt tätä polkua.</p>
+<p class="a" style="font-size:34px; color:#b9ccbe; --i:4">Mallilla on kourallinen työkaluja ja ongelma. Se suunnittelee, käyttää työkaluja ja <b>korjaa omat virheensä</b>.</p>
+<div class="boxa a" style="text-align:center; --i:6">Malli päättää askeleet</div>
+</div>
+</div>
+<p class="foot">Päättely ja toiminta vuorotellen: Yao ym. (2023), ReAct: Synergizing Reasoning and Acting in Language Models. Esimerkki havainnollinen.</p>
+<aside>Sama työ, mutta polkua ei ole piirretty. Napsauta askel kerrallaan: malli valitsee seuraavan askeleen sen perusteella, mitä edellinen palautti. Etsii, lukee, muokkaa, ajaa testit, huomaa virheen ja korjaa. Tässä kohdassa vastuu askelista siirtyy mallille, ja siksi tarvitaan harness.</aside>
+</section>

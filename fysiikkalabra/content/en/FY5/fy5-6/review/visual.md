@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 39b3aef8df7e920f
+CONTENT-HASH: bfd2b75276935490
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] fig-5 (weightlessness, left panel) — the label $\overline{N}$ touches its arrow head and the $\overline{F}$ and $\overline{N}$ arrows run close together on the block — offset the arrows slightly sideways.
 
 ## Checked
-- fy5-6-intro-1280 (opening picture), fy5-6-fig-2-390, fy5-6-fig-3-390 (the cannon/orbit figure beside the changed sentence), fy5-6-fig-5-390, fy5-6-fig-6-390. Re-approved pictures show no clipping, with LaTeX labels, the three speeds distinguished by line style and a legend, and colours matching the force/velocity/acceleration convention.
-- The wording change "slightly higher" (cannon paragraph) is plain text with no numbers or symbols. It is natural English and matches the figure, where the "too fast" orbit is a slightly larger ellipse. Not opened: the theory and open-state captures. Layout rests on the deterministic checks.
+- Delta: only inquiry.json changed (the value of one wrong-answer feedback in the numeric question, 30.8 to 31.6). It changes no displayed text, figure or formula layout; the feedback text and its LaTeX are unchanged.
+- Opened fy5-6-stage-ennusta-390-2.png to confirm the inquiry stage layout, the maths rendering and the orbit figure survived at 390 px: no clipping, units upright, figure legible, velocity blue.
+- Source diff read: the new value is consistent with the feedback text (the altitude used in place of r), no presentation issue.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish (language) 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

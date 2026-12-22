@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 65d2b5c9fbb96d6a
+CONTENT-HASH: 2bbaaafd7c5191b8
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy7-14-L1-05: the first Kaava row $1{,}00 : n_p = n_p : n_\text{muovi}$ is the lesson's condition, not a law; fine as the Periaate gives it, but name it in a word (amplitudien yhtä suuruus).
+- fy7-14-L2-09: the task still has no stated rounding rule for order of magnitude (shared note); the new choices 10^2, 10^-4, 10^-6 no longer depend on the "over 3 moves up" rule, which fixes the earlier concern.
+- Reason 3 distractor remains the same order of magnitude; good for separating answer from reasoning.
 
 ## Checked
-- Full Kaava rewrite checked in solutions.md (aligned rows): each solution runs basic law, derived formula, then Sijoitus; k = 0 / k = 1 / k = 2 choices stated on their own row.
-- Long Periaate/Sijoitus paragraphs of L3 tasks split into short ones; nothing lost.
-- Graph tasks (coating-curve, soap-curve) keep Kuvaajan lukeminen; values given in Annettu, no answer in the figure descriptions.
-- Levels, worked-example overlap and tasks not re-opened beyond the diff; no change in task texts.
-- Language checked: fi. Hash 65d2b5c9fbb96d6a at start and end.
+- Earlier Polish repaired: the 10^-5 distractor replaced by 10^2 (unit nm dropped, 99,6 read as metres), a real slip with feedback that names it and gives 1 nm = 10^-9 m.
+- Distractor arithmetic: 550/(4·1,38)=99,6 -> 10^2 m; nm as µm -> 10^-4 m; d=λ -> 5,5e-7 -> 10^-6 m.
+- Järkevyys "noin viidesosa" (99,6:550≈0,18) is correct.
+- Language checked: fi. Hash 2bbaaafd7c5191b8 at start and end.

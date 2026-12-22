@@ -6,6 +6,12 @@ Prints {exercise id: number} as JSON on the last line; the lint and the gate com
 import json
 import math
 
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+
+
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 K, E, G, ME, MP, g = 8.988e9, 1.602e-19, 6.674e-11, 9.109e-31, 1.673e-27, 9.81
 nC, uC, cm = 1e-9, 1e-6, 1e-2
 
@@ -65,4 +71,9 @@ a["fy6-10-L2-09"] = 4.0 * cm * (5.06e-3 / K) ** 0.5 / nC  # F = k q^2 / r^2, so 
 # fy6-10/ex-pari: pair A is 20 nC + 20 nC, pair B 20 nC + q_B; B has the force of A at 3,0 cm (4,0 mN) at r_B = 6,0 cm
 F_A3 = F(20 * nC, 20 * nC, 3.0 * cm)                      # 3,995 mN
 a["fy6-10-L2-10"] = F_A3 * (6.0 * cm) ** 2 / (K * 20 * nC) / nC   # q_B = F r_B^2 / (k q_A) = 80,0 nC
+# fy6-10-L2-11 (order of magnitude, multiple choice, no printed key): F = k e^2 / r^2 at r = 5,3e-11 m is 8,2e-8 N -> 10^-7 N
+ref_11 = K * E ** 2 / (5.3e-11) ** 2                     # 8,21e-8 N
+lo_11 = K * E ** 2 / (0.60e-10) ** 2                      # defensible r = 0,50...0,60 e-10 m: 6,4e-8 ... 9,2e-8 N
+hi_11 = K * E ** 2 / (0.50e-10) ** 2
+assert decade(lo_11) == decade(ref_11) == decade(hi_11) == -7 and not 2.5 <= mant(ref_11) < 3.5   # R1, R2
 print(json.dumps({k: float(f"{v:.6g}") for k, v in a.items()}))

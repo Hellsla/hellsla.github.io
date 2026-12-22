@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7886be3af32f5e18
+CONTENT-HASH: ffec7298bd4caedc
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim-390 — the "Tuki 1: x₁ = 0,5 m" label sits tight against the top of the slider next to the Alusta button; add a little vertical space in the shared sim layout.
-- [Minor] sim-1280 — the canvas has an empty strip above the simulation card; harmless, not worth a change.
+- [Minor] fy5-2-exp-koe-2-390-1 (sim, box above the plank centre) — the $\overline{G}$ label sits very close to the plank's lower edge when the box is centred; layout unchanged by the diff — nudge the label a few px down if the sim is next edited.
+- [Minor] sim voimakuvio panel — the new soft shadow under the panel's top edge is barely visible; harmless decoration.
 
 ## Checked
-- Delta (the sim.js note line removed, three teacher-approved figure redraws, nine pictures re-encoded).
-- Opened top-390 (hero), sim-390, sim-1280, fig-4-390 (keinu-voimat), fig-7-390 (virhe), fig-8-390 (lauta).
-- The removed note ("Punaiset nuolet…") was a visible text line. Without it the picture is still clear: the force diagram carries \overline{F}_k, \overline{G}, \overline{N}_1 and \overline{N}_2 as labelled red arrows, and the dashed line of the centre of mass is labelled x_pp. No information is lost.
-- The layout survived at both widths; no clipping or overflow in the captures opened.
-- Not opened: the remaining figures and the stage/exercise captures, since the diff does not touch them.
+- Delta (sim.js graphics only): fy5-2-sim-390, fy5-2-sim-1280, fy5-2-lab-1280, fy5-2-exp-koe-2-390-1 opened at readable size.
+- Situation view: light wall gradient, shaded floor, trestles, plank grain and highlight, box with tape; ink labels (Tilannekuva, x_pp, 0–4 scale, trestle numbers 1 and 2) stay clearly legible on the new backgrounds.
+- Force diagram: red force arrows and $\overline{F}_\text{k}$, $\overline{G}$, $\overline{N}$ labels read well on the white-grey panel; plank gradient does not hide the outline. Colours and positions unchanged.
+- Readout, sliders and buttons unchanged and unclipped at 390 and 1280. Not separately captured at 360 px.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fc1f4e32932bfbee
+CONTENT-HASH: fcef4760da7dd749
 
 ## Blocking
 
 ## Polish
+- [Minor] fy3-10-L2-10 — the reworded feedback "tulos olisi sama mille tahansa huoneelle" is fine and removes the earlier unit slip; no further finding.
 
 ## Checked
-- delta: fy3-10-open-exercises-L2-1280-1 (12-11): changed task-text equations (1 bar = 100 kPa) set as one formula and the solution blocks intact; the L3 tasks use the same pattern.
+- Delta (exercises.json, one feedback of fy3-10-L2-10): fy3-10-open-exercises-L2-1280-12 opened (choices, feedback, solution start render cleanly); the changed feedback is plain Finnish prose with no maths, grammatical and clear.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

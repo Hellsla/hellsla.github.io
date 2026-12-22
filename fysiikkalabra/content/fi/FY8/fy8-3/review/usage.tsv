@@ -1,0 +1,13 @@
+date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache_read	cache_write	context	turns	seconds	calls	verdict	cost_usd	source	ref
+2026-12-10T07:53Z	fy8-3	FY8	science-reviewer	review	claude-opus-5-5	medium	batch/6	1	219800	5	2573	192236	24986	25209	14	131	22		0.2149	transcript	9ba922afcbf0
+2026-12-10T07:53Z	fy8-3	FY8	orchestrator	orchestrate	claude-sonnet-5-5		session	3	46601101	348	133069	46124734	342950	367036	175	10856	187		11.9281	transcript	dd44d655cca9
+2026-12-19T07:40Z	fy8-3	FY8	science-reviewer	review	claude-opus-5-5	medium	full	1	481720	16	8051	401981	71672	78838	8	5349	10		0.5998	transcript	59e8abe6d389
+2026-12-19T07:40Z	fy8-3	FY8	science-reviewer	review	claude-opus-5-5	medium	full	1	560753	18	11560	469137	80038	87172	9	5406	13		0.7253	transcript	dac8b7a7dbe5
+2026-12-19T07:40Z	fy8-3	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	114468	12	1875	94698	17883	25835	6	5229	10		0.0824	transcript	f61ac4c4fbc0
+2026-12-19T07:40Z	fy8-3	FY8	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	192579	10	3107	138133	51329	58213	5	5212	6		0.1870	transcript	782ad4aa23bd
+2026-12-19T07:40Z	fy8-3	FY8	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	191632	10	3061	138036	50525	57482	5	5286	7		0.1845	transcript	79c438735304
+2026-12-19T07:40Z	fy8-3	FY8	science-reviewer	review	claude-opus-5-5	medium	full	1	906132	24	11181	813257	81670	88950	12	5297	16		0.7947	transcript	bc7ad5cb7555
+2026-12-19T07:40Z	fy8-3	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	120298	12	1556	99630	19100	26694	6	5253	9		0.0833	transcript	5fd85f0be036
+2026-12-19T07:40Z	fy8-3	FY8	visual-editorial-reviewer	review	claude-sonnet-5-5	medium	delta	1	126855	12	2039	103493	21311	29188	6	5205	11		0.0944	transcript	2ed04b1ed38f
+2026-12-19T07:40Z	fy8-3	FY8	pedagogy-reviewer	review	claude-sonnet-5-5	medium	full	1	207540	12	3756	156777	46995	54196	6	5253	8		0.1864	transcript	6d3b5fac70a4
+2026-12-19T07:40Z	fy8-3	FY8	orchestrator	orchestrate	claude-fable-5-2		session	1	54909361	337	130448	54339768	438808	514958	157	11249	188		28.8869	transcript	ff5b1d3b76eb

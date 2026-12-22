@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7165b6789e1e247e
-SCOPE: delta numbers from d545a6f33a79d74d base 3076572
+CONTENT-HASH: 06f9a2c2f9c5f7dc
+SCOPE: delta added-exercise from 7165b6789e1e247e base 7c23a78e2fbb
 
 ## Blocking
-(none)
+None. The previous blocker is fixed: reason 3 and Järkevyys now say only that gravity is negligible, with no 3,6e-47 N or 10^39; L3-02 keeps its answer.
 
 ## Polish
-(none)
+- Reason 1 feedback still ends "eikä se vastaa mitään vaihtoehtoa" (tells by elimination): drop it.
 
 ## Checked
-- The Kaava/Formula step of the model solutions now starts from the basic principle equation (F = qE, W = qU, energy conservation, Newton's laws, Coulomb) and derives the result row by row; each row follows from the previous one.
-- The derivations match the Principle step above them; no step is skipped and no new symbol appears without explanation.
-- Re-broken aligned rows keep numbers, signs and units unchanged; no task, data, level or answer changed.
-- Split solution and model-answer paragraphs read more easily, text unchanged in substance.
-- Rows are short, so they stay readable at 360 px.
+- F = 8,2e-8 N recomputed; wrong choices 8,2e-12 (r exponent -9), 8,2e-10 (-10), 8,2e-4 (cm) each name a real slip and the consequence; they round correctly to 10^-11, 10^-9, 10^-3.
+- Reasons: no square (4,4e-18 N), gravity, 1 C each (3,2e30 N) are genuine misconceptions, each repaired.
+- Question says "noin 5,3e-11 m" once (earlier polish done); question last; level 2 estimate, not a repeat of the other L2 tasks.
+- Solution staged: assumptions, symbolic formula, head estimate, exact value, factor 8,2 > 3 so 10^-7, a = 9e22 m/s² sanity check.

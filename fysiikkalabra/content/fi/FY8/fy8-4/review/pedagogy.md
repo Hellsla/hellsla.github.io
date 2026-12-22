@@ -1,24 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 93843ccef9323d8d
+CONTENT-HASH: 0433d72bfeb7b63c
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json ennuste-1 prompt — "matkaero on tässä kohdassa puolikas aallonpituus" tells the student the point is a dark fringe, so the aaltomalli option is nearly given. Fix: state only the geometry (matkaero ja aallonpituus) and let the student decide what a half wavelength means, or move the hint to a closed hint.
-- lesson.md "Fotonin neljä mallia" — four models are only a list, with no task where the student assigns a phenomenon to a model (the slot's täsmennys is central). Fix: add an optional matching or choice item in Teoria or Tarkista (e.g. "Mikä malli selittää Comptonin ilmiön?").
-- lesson.md "Yleinen virhekäsitys", first paragraph — the n : N argument with its parenthetical is dense for a 17-year-old. Fix: split it into two short sentences; say "yhden raon osuus 4,3 %, kahden raon 0,3 %".
-- inquiry.json johtopäätös — the prompt holds three questions, and the model answer is long. Fix: keep the criteria as they are, but shorten the model answer by one sentence.
-- Compton has no prediction before its data (compton-data is interpret only). Acceptable for a one-hour lesson; if the lesson gets crowded, keep this item and leave tarkistus-3 optional as it is.
+- inquiry.json ennuste-1 prompt — "matkaero on tässä kohdassa puolikas aallonpituus" kertoo jo, että kohta on tumma, joten oikea vaihtoehto on lähes luettavissa. Anna vain kohta $x_0$ ja tehtävä "päättele aaltomallilla", tai jätä matkaero pois.
+- lesson.md, Yleinen virhekäsitys, ensimmäinen kappale — lause "Kun osumia lasketaan yhtä monta yhteensä, kuulamallissa osumien osuus ... (jos lähde lähettää ...)" on sekava. Korjaus: "Kuulamallissa osumien osuus $n : N$ tässä kohdassa pysyisi samana kuin yhden raon kanssa, koska toinen rako vain lisäisi osumia samassa suhteessa."
+- lesson.md, elektronimikroskoopin kuvateksti — "elektronien aaltoluonteen ansiosta" viittaa aallonpituuteen, jota kurssilla ei käsitellä (de Broglie), eikä kuva tue tunnin kysymystä. Lyhennä "kuvaa näytteen elektronisuihkulla" tai poista kuva.
+- inquiry.json compton-data — taulukko on tutki-vaiheessa ilman ennustetta. Ennustekysymys ("mitä aallonpituudelle tapahtuu, kun kulma kasvaa?") ennen taulukkoa tekisi siitä tutkimuksen eikä vahvistuksen.
+- Työmäärä on tunnin yläreunassa (2 ennustetta, 2 koetta, Compton, esimerkki, siirto, tehtävät). Pidä pohdi ja tarkistus-3 valinnaisina, kuten nyt.
 
 ## Checked
-- Learning path: prerequisites (interference, photon energy, levels) are retrieved in kertaus and the Miksi question is answered only after the experiments (Tutki, Teoria).
-- Slot goals met: the four photon models, Compton, the double slit with photons and electrons; de Broglie is absent.
-- Two predictions (ennuste-1, ennuste-2) are refutable: the experiments give 4,3 % vs 0,3 % and 4,3 % vs 0,3 %; each wrong option's feedback repairs the misconception, and the ball model is shown not to predict a rise.
-- Variable control: koe-1 varies the slits and locks the particles, the path measurement and x0; koe-2 varies the path measurement. The simulation emerges from sampling, not from a formula readout.
-- Figures at 390 px (buildup, patterns, compton) are legible; colour is paired with labels; patterns uses the same x0 marker in every panel.
-- Simulation at 390 and 1280 px: controls and readout are clear, little text is visible, and usage and assumptions sit behind boxes; the simulation sits beside the experiments at 1280 px.
-- The worked example has seven stages, one step each, and it ties the photon number to the weak-light premise of the hook; the siirto task (solar sail) goes beyond the example and has three hints and real mistake values.
-- Compton table is consistent with the model, and each model option's feedback names why it fails (the aalto model gives 0,0711 nm in all directions).
-- Finnish and units: no errors found in the checked text; glossary terms are consistent.
-- Workload: core path plus optional items fits one lesson; the exit ticket tests the core idea (wave vs particle and p = h/λ).
+- Polku: kertaus (intensiteetti ja fotonit), ennusteet, kokeet, teoria, esimerkki. Alun kysymys vastataan kokeiden jälkeen; vastaus ei paljastu ennen sitoutumista.
+- Koe 1 voi kumota ennusteen (yksi rako vs kaksi, 43 vs 3 osumaa, vakiot lukittu, vain raot muuttuu). Koe 2 samoin (vain mittaus muuttuu). Siemen on kiinteä, joten palautteen luvut pitävät.
+- Ennusteen 2 vaihtoehtokuvat (opt-*) ovat luettavia 360 px:ssä ja tarvitaan vastaamiseen. Teoriakuva patterns tulee vasta kokeiden jälkeen, ei paljasta vastausta.
+- Virhekäsitysten palautteet korjaavat mallin (kuulamalli, mittaus, "himmenevät raidat"), eivät vain toista vastausta.
+- Täsmennys katettu: neljä mallia, Compton (data + laskenta + kuva), yksittäisten kvanttien kaksoisrakokoe fotoneilla ja elektroneilla; de Broglieta ei opeteta.
+- Esimerkki on vaiheistettu (lukuarvot ja järkevyys tarkistettu: 3,2·10^5 1/s, 941 m, 0,13 %), ja pysähdy-kysymykset ovat sopivissa kohdissa.
+- Siirto (aurinkopurje, 290,5 µN) ja tarkistus-2 (795 eV) tarkistettu; vihjeet etenevät, virhearvoille on palaute, ratkaisu on seurattavissa.
+- Kuvat (hero, buildup, patterns, compton) ovat selkeitä, värit eivät ole ainoa tieto. Simulaation tekstit ovat Käyttöohje/Mallin oletukset/Laskennan selitys -laatikoissa; 1280 px:n asettelu toimii.
+- Suomi: termit (aalto-hiukkasdualismi, Comptonin ilmiö, kaksoisrakokoe) oikein; ei estäviä kielivirheitä.

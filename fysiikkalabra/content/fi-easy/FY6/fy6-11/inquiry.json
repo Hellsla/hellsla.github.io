@@ -50,6 +50,7 @@
       "id": "ennuste-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: voima eri kohdissa",
       "justify": true,
       "reveal": {
@@ -60,19 +61,23 @@
       "choices": [
         {
           "text": "Voima kasvaa aina, kun pallo siirtyy lähemmäs jompaakumpaa levyä, koska levyn varaukset ovat silloin lähempänä.",
+          "figure": "fy6-11/opt-ushape",
           "feedback": "Mallin lukemat kumoavat tämän. Voima on $100\\,\\mu\\text{N}$ sekä $0{,}5\\,\\text{cm}$:n päässä alalevystä että $0{,}5\\,\\text{cm}$:n päässä ylälevystä. Coulombin lain etäisyysriippuvuus koskee pistevarauksia. Laajan levyn lähellä useimmat sen varaukset ovat pallon sivuilla. Niiden voimien sivuttaiset osat kumoavat toisensa."
         },
         {
           "text": "Voima pysyy samana kaikkialla levyjen välissä. Se ei riipu pallon korkeudesta.",
+          "figure": "fy6-11/opt-const",
           "correct": true,
           "feedback": "Mallin lukemat tukevat tätä. Voima on $100\\,\\mu\\text{N}$ jokaisella korkeudella $0{,}5\\,\\text{cm}$:stä $3{,}5\\,\\text{cm}$:iin, ja se osoittaa aina suoraan alas. Levyjen välinen kenttä on homogeeninen: sama voimakkuus ja suunta kaikkialla levyjen välissä."
         },
         {
           "text": "Voima on suurin levyjen puolivälissä, koska siellä molemmat levyt vaikuttavat palloon yhtä paljon.",
+          "figure": "fy6-11/opt-arch",
           "feedback": "Mallissa voima on puolivälissä yhtä suuri kuin levyjen lähellä, $100\\,\\mu\\text{N}$. Positiivinen levy työntää ja negatiivinen vetää palloa samaan suuntaan kaikkialla levyjen välissä. Kummankaan levyn vaikutus ei riipu etäisyydestä."
         },
         {
           "text": "Voima kasvaa, kun pallo lähestyy positiivista levyä, ja pienenee, kun se lähestyy negatiivista levyä.",
+          "figure": "fy6-11/opt-toward-plus",
           "feedback": "Mallin lukemat kumoavat tämän. Voima on $100\\,\\mu\\text{N}$ kummankin levyn lähellä. Positiivisen levyn työntö ja negatiivisen levyn veto eivät muutu etäisyyden mukana. Siksi niiden summa on sama kaikilla korkeuksilla."
         }
       ]
@@ -478,24 +483,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Käsite",
       "prompt": "Elektroni on levossa kahden vaakasuoran levyn välissä. Ylempi levy on positiivinen ja alempi negatiivinen. Mihin suuntaan levyjen sähkökenttä osoittaa? Mihin suuntaan elektroniin kohdistuva sähköinen voima osoittaa?",
       "choices": [
         {
           "text": "Kenttä osoittaa alas, mutta voima osoittaa ylös kohti positiivista levyä.",
+          "figure": "fy6-11/opt-e-down-f-up",
           "correct": true,
           "feedback": "Oikein. Kentän suunta on positiiviseen varaukseen kohdistuvan voiman suunta. Se on positiiviselta levyltä negatiiviselle eli alas. Elektroni on negatiivinen. Siksi siihen kohdistuva voima $\\overline{F} = q\\overline{E}$ osoittaa kenttää vastaan, ylös."
         },
         {
           "text": "Kenttä ja voima osoittavat molemmat alas, koska voima on aina kentän suuntainen.",
+          "figure": "fy6-11/opt-both-down",
           "feedback": "Voima on kentän suuntainen vain positiiviselle varaukselle. Elektronin varaus on negatiivinen. Siksi yhtälössä $\\overline{F} = q\\overline{E}$ voiman suunta kääntyy: voima osoittaa ylös, kohti positiivista levyä."
         },
         {
           "text": "Kenttä ja voima osoittavat molemmat ylös, koska kenttä kulkee kohti positiivista levyä.",
+          "figure": "fy6-11/opt-both-up",
           "feedback": "Kenttäviivat lähtevät positiivisista varauksista ja päättyvät negatiivisiin. Siksi kenttä osoittaa positiiviselta levyltä alas. Voima osoittaa ylös, koska elektroni on negatiivinen."
         },
         {
           "text": "Kenttä osoittaa alas, mutta elektroniin ei kohdistu voimaa, koska se on hyvin kevyt.",
+          "figure": "fy6-11/opt-no-force",
           "feedback": "Sähköinen voima riippuu varauksesta, ei massasta: $F = eE$. Kevyt elektroni saa tästä voimasta päinvastoin hyvin suuren kiihtyvyyden. Voima osoittaa ylös, kenttää vastaan."
         }
       ]

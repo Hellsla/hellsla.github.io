@@ -232,8 +232,8 @@ def _pair_option(fid, label, a, b, a_end, b_end, tag):
             "Kärryn A suora on yhtenäinen viiva ja kärryn B suora katkoviiva. " + label)
     ax = Axes(f, (96, 300), (470, 40), x=(0, 10), y=(0, 50), xticks=[2, 4, 6, 8, 10], yticks=[10, 20, 30, 40, 50],
               xlabel=r"t\ (\text{s})", ylabel=r"x\ (\text{m})")
-    ax.line([(0, 0), (a_end, a * a_end)], COLD, 4)
-    ax.line([(0, 0), (b_end, b * b_end)], HEAT, 3, "9 7")
+    ax.line([(0, 0), (a_end, a * a_end)], HEAT, 4)      # the simulation's colours: A orange, B blue
+    ax.line([(0, 0), (b_end, b * b_end)], COLD, 3, "9 7")
     if tag == "both":
         f.tex(ax.X(a_end) + 12, ax.Y(a * a_end), r"\text{A, B}", "start")
     else:

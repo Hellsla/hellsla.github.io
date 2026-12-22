@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fdb80f05d22b84c9
+CONTENT-HASH: 49df6a58b4ea100d
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- solutions.md fy2-7-L2-11 Järkevyys — "vuodessa tarvitaan kymmeniä gigajoulea" for $1{,}6\cdot10^{10}\,\text{J}$ (16 GJ) is a stretch; write "noin kymmenen gigajoulea" or "toistakymmentä gigajoulea".
+- exercises.json fy2-7-L2-11 — the task still has no transmission angle (only E = Pt and a unit conversion). I noted this last round; accept it as revision of the prerequisite, or add a part on the 4 % network loss.
 
 ## Checked
-- The only change is the L1 spring heat-loss explanation in solutions.md: it now reads as a contrast (feed-in falls about 48 %, loss only about 35 %) with the reason after it; this repairs my earlier Polish finding.
-- Numbers unchanged and correct (820 to 430 is -48 %, 75 to 49 is -35 %); the answer and reasonableness check are untouched.
+- Previous Polish done: "esimerkiksi noin 0,5 kW" marks the value as an example; the unfinished "Oletukset" phrase is now complete ("pienestä yhden hengen asunnosta suuren perheen asuntoon").
+- Option text now says $0{,}5\,\text{kW}$ instead of $500\,\text{W}$, so it matches the task. The feedback now explains that a kWh is energy, which repairs the kWh-vs-kW misconception.
+- "kymmenpotenssi" and "Joule on pieni yksikkö" are better Finnish.
+- "Tarkempi lasku" merged into one paragraph; the numbers 4380 kWh, 1,58·10^10 J and the extremes 7,9·10^9...2,8·10^10 J are unchanged and correct.
+- The hash is the same at start and end.

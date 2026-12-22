@@ -92,7 +92,7 @@ expect("cards: 600+ with a chapter that exists", len(cm) > 600 and all(l in need
 errs, warns, info, summary = needs.run_check(from_prior=True)
 expect("the present Pohjatiedot of every chapter pass the graph checks (no error, no cycle, nothing forward inside a module, at most five)", not errs, errs[:5])
 rows, dropped = needs.from_prior_rows()
-expect("from-prior reads about 245 rows in all 113 chapters", len(rows) == 113 and 230 <= sum(map(len, rows.values())) <= 275, summary)
+expect("from-prior reads about 245 rows in all 114 chapters", len(rows) == 114 and 230 <= sum(map(len, rows.values())) <= 275, summary)
 expect("from-prior: every cross-module reference points to a smaller module number", all(int(b[2:]) < int(a[2:]) for _, _, a, b in needs.cross_edges(rows)), [x for x in needs.cross_edges(rows) if int(x[3][2:]) >= int(x[2][2:])])
 expect("the field itself is empty today and passes", needs.run_check()[0] == [], needs.run_check()[0])
 
@@ -151,6 +151,17 @@ expect("check 12: a built chapter shown without a link is an error", len(needs.f
 expect("check 13: a target the base named that is gone is an error", needs.removed_targets({"a": [{"to": "fy4-4", "use": "x"}, {"to": "card:zz", "use": "x"}, {"to": "math:v", "use": "x"}]}, {"fy4-4"}) == ["card:zz"])
 expect("check 13: nothing gone, nothing reported", needs.removed_targets({"a": [{"to": "fy4-4", "use": "x"}]}, {"fy4-4", "fy4-5"}) == [])
 expect("check 13: the real head holds every chapter and card", "fy4-4" in needs.head_ids() and "card:fy4-paikka" in needs.head_ids())
+
+# PR 3a: propose and migrate
+expect("propose: a case ending still finds the concept", needs._stem("Kiihtyvyys") == "kiihtyvy" and "kiihtyvy" in "kiihtyvyyden".lower())
+expect("propose: mathematics hits are counted", dict(needs.math_hits(r"$\\sin\\alpha$ ja $\\sqrt{2}$, sini")).get("trigonometria") == 2, needs.math_hits(r"$\\sin\\alpha$ sini"))
+expect("propose: no mathematics, no hit", needs.math_hits("Pelkkää tekstiä.") == [])
+CUR = '{\n  "A1": {\n    "lessons": [\n      {\n        "id": "a1-2",\n        "title": "T",\n        "prerequisites": [\n          "a1-1"\n        ],\n        "sim": true\n      },\n      {\n        "id": "a1-3",\n        "prerequisites": [],\n        "sim": true\n      }\n    ]\n  }\n}\n'
+r2 = needs._insert_after_prerequisites(CUR, "a1-2", [row("a1-1", "Yksi.")])
+expect("migrate: the field lands after prerequisites and the file stays valid JSON", r2 and json.loads(r2)["A1"]["lessons"][0]["prior"] == [row("a1-1", "Yksi.")] and json.loads(r2)["A1"]["lessons"][1] == json.loads(CUR)["A1"]["lessons"][1], r2)
+r3 = needs._insert_after_prerequisites(CUR, "a1-3", [row("a1-1")])
+expect("migrate: an empty prerequisites list on one line works", r3 and json.loads(r3)["A1"]["lessons"][1]["prior"] == [row("a1-1")], r3)
+expect("migrate: a chapter that has the field, or none, is left alone", needs._insert_after_prerequisites(r2, "a1-2", [row("a1-1")]) is None and needs._insert_after_prerequisites(CUR, "a1-9", []) is None)
 
 print(f"\n{len(failures)} failures" if failures else "\nall passed")
 sys.exit(1 if failures else 0)

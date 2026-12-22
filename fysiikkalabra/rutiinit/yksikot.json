@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "kuvaus": "Rutiinipohjien yksikkötaulukko (work queue 46.1). Yksi katselmoitava lähde: jokainen kerroin on tarkka merkkijono SI-perusyksikköihin (kg, m, s, A, K, mol). Muunnoskertoimia ei ole pohjissa. Etuliitteet MAOL:n mukaan. Muutos staletaa kaikkien käyttävien pohjien fysiikkakatselmoinnin.",
+  "dimensiot": ["kg", "m", "s", "A", "K", "mol"],
+  "etuliitteet": {
+    "p": "1e-12", "n": "1e-9", "µ": "1e-6", "m": "1e-3", "c": "1e-2", "d": "1e-1",
+    "h": "1e2", "k": "1e3", "M": "1e6", "G": "1e9", "T": "1e12"
+  },
+  "yksikot": {
+    "m":   { "dim": [0, 1, 0, 0, 0, 0],   "kerroin": "1" },
+    "g":   { "dim": [1, 0, 0, 0, 0, 0],   "kerroin": "1e-3" },
+    "t":   { "dim": [1, 0, 0, 0, 0, 0],   "kerroin": "1e3" },
+    "s":   { "dim": [0, 0, 1, 0, 0, 0],   "kerroin": "1" },
+    "min": { "dim": [0, 0, 1, 0, 0, 0],   "kerroin": "60" },
+    "h":   { "dim": [0, 0, 1, 0, 0, 0],   "kerroin": "3600" },
+    "d":   { "dim": [0, 0, 1, 0, 0, 0],   "kerroin": "86400" },
+    "A":   { "dim": [0, 0, 0, 1, 0, 0],   "kerroin": "1" },
+    "K":   { "dim": [0, 0, 0, 0, 1, 0],   "kerroin": "1" },
+    "mol": { "dim": [0, 0, 0, 0, 0, 1],   "kerroin": "1" },
+    "L":   { "dim": [0, 3, 0, 0, 0, 0],   "kerroin": "1e-3" },
+    "Hz":  { "dim": [0, 0, -1, 0, 0, 0],  "kerroin": "1" },
+    "N":   { "dim": [1, 1, -2, 0, 0, 0],  "kerroin": "1" },
+    "Pa":  { "dim": [1, -1, -2, 0, 0, 0], "kerroin": "1" },
+    "J":   { "dim": [1, 2, -2, 0, 0, 0],  "kerroin": "1" },
+    "W":   { "dim": [1, 2, -3, 0, 0, 0],  "kerroin": "1" },
+    "C":   { "dim": [0, 0, 1, 1, 0, 0],   "kerroin": "1" },
+    "V":   { "dim": [1, 2, -3, -1, 0, 0], "kerroin": "1" }
+  }
+}

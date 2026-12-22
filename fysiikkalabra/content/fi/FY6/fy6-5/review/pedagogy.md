@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 149d2bc361455f32
+CONTENT-HASH: 43181d39726aa6af
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lesson.md Kirchhoffin lait, the "Siksi rinnakkaisten haarojen yli on sama jännite" sentence is now better grounded, but "Kummassakin lähteen 9,0 V jakautuu ... 3,0 V ja 6,0 V" still gives the values before the figure is read; fine as theory after the prediction, no change needed.
-- The earlier polish items on koe-2, tarkistus-3 optional and the example's closeness to the sim still stand and are not blocking.
+- None required. The potential graph's own labels may still show signed values (-3,0 V, -6,0 V). The text now uses unsigned magnitudes ("laskut 3,0 V ja 6,0 V yhteensä"), which is correct and matches the graph's description.
 
 ## Checked
-- "Yleinen virhekäsitys" no longer repeats the 0,30 A / 0,20 A / 0,10 A numbers of the "Etsi virhe" item; it states the principle (branch current from the branch's own voltage) and sends the student to the current law as a check. The earlier polish is resolved.
-- The added "Molemmat haarat kytkeytyvät samojen kahden pisteen välille, joten ..." gives the reason for equal branch voltage instead of "siksi" from the loop sum alone; the step is now followable.
-- The added "virtaa vastaan ΔV = +RI" completes the sign rule for the loop law and fits the potential graph and the slot's täsmennys.
-- The summary now says "Yhden lähteen silmukassa", consistent with the theory text; no new unexplained claim.
-- Finnish of all changed sentences is correct; terms (silmukka, haarautumispiste, Kirchhoffin jännitelaki) match the glossary.
-- No answer disclosed before the student acts: the changes sit in theory and the closed misconception box, and no inquiry.json text changed.
+- Delta only: the two reworded sentences (line 70, line 102) and what they touch.
+- Line 70: "kaksi lähteen kautta kulkevaa silmukkaa" removes the ambiguity about the third loop (R2-R3). It stays consistent with the figure and the following sentence (9,0 V = 3,0 V + 6,0 V in both loops). No answer is disclosed early and no jump is added.
+- Line 102: the source's rise 9,0 V equals the resistors' drops 3,0 V and 6,0 V together. This is clearer for a student reading the graph, and the wording is correct Finnish. It stays in step with the graph's aria-label.
+- Hash identical at start and end.

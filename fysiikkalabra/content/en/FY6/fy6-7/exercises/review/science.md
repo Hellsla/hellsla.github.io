@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7fda86c22f2d15e3
-SCOPE: delta numbers,typography,wording,md-paragraphs from df6cf372cf645c1d base 5b3ca4f
+CONTENT-HASH: 8217bed182aa7d58
+SCOPE: delta added-exercise from 7fda86c22f2d15e3 base 7c23a78e2fbb
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- exercises.json fy6-7-L2-10, choice $10^{6}\,\text{J}$ feedback — "converting two hours wrongly to minutes, $2\,\text{h} = 120\,\text{min}$" calls a correct conversion wrong; the error is using minutes as seconds (same wording in the Finnish source) — e.g. "converting two hours to minutes, $120\,\text{min}$, and then using the number as seconds".
 
 ## Checked
-- Full diff `git diff 5b3ca4f -- content/en/FY6/fy6-7/exercises lessons/FY6/fy6-7` judged.
-- Formula blocks now start from the basic equations: E_i = P_i t_i, E = ΣE_i (washer, three-phase cost task); P = UI, E = Pt, E = UIt; E = Pt, K = aE, K = aPt; ΔE = E_1 − E_2 = (P_1 − P_2)t; E_2 = E_1 so t_2 = P_1t_1/P_2; K = K_base + aE solved for E; U = RI, I = U/R, P = UI, E = UIt (resistor); E_day,i = P_i t_i, ΣE_day,i, E_year = 365·E_day,tot. Every row is a correct step and the last row is the one substituted into.
-- L3-04: K = ΣaE, a_avg = K/E_tot, E_heater = Pt, K_high = a_high E_heater, K_low = a_low E_heater, S = K_high − K_low = E_heater(a_high − a_low). Correct; no false row remains.
-- Recomputed touched numbers: washer 2.0·0.25 + 0.2·1.0 + 0.4·0.25 = 0.80 kWh; first period 1.2·3.9 = 4.68 c; a_avg = 267.44/19.0 = 14.08 c/kWh; E_heater = 6.0 kWh, S = 6.0·15.5 = 93.0 c; refrigerator 344 kWh/8760 h = 39.27 W, k ≈ 0.39; 0.0393 kW·8760 h ≈ 344 kWh; average power 2.01 kWh/24 h ≈ 84 W. All agree.
-- lesson-answers.py kertaus rows: 230·0.43 = 98.9 W ≈ 99 W, 230/0.43 = 535 ≈ 530 (2 s.f.); both agree with inquiry.json (en and fi) option and feedback values.
-- Paragraph splits change no physics and no order of reasoning.
-- Content hash checked at the start and at the end.
+- fy6-7-L2-10 (en): answer $10^{8}\,\text{J}$, tolerance, level, choice texts and correct flags equal the Finnish exercise; every number in feedback and solution equals the Finnish one (scripted comparison).
+- Recomputed: $E = Pt = 8000\,\text{W} \cdot 7200\,\text{s} = 5.76\cdot10^{7}\,\text{J}$ → $10^{8}\,\text{J}$; R1 holds (5.76), R2 holds (1.5…2.5 h: $4.3\cdot10^{7}$…$7.2\cdot10^{7}\,\text{J}$, same decade).
+- Distractors: $1.6\cdot10^{4}$ (2 s), $9.6\cdot10^{5}$ (120 s), $5.8\cdot10^{10}\,\text{J}$ (kilo twice) each in its stated decade; "more than three orders of magnitude" right (factor 3600).
+- Reasons: exactly one correct; power vs energy feedback right ($\text{J/s}$).
+- Solution: $E = Pt$ symbolic first, kWh→J with MAFY factor, comparison car $3.9\cdot10^{5}\,\text{J}$, ratio ≈ 150 correct.

@@ -317,6 +317,57 @@
    "answer": "A bathroom scale measures the supporting force, which is zero in free fall although the mass does not change. The mass is found from a known force and the measured change of motion: $m = \\dfrac{F\\,\\Delta t}{\\Delta v}$.",
    "unit": "",
    "tolerance": 0.02
+  },
+  {
+   "id": "fy4-9-L2-10",
+   "level": 2,
+   "text": "You jump from a height of about $1.0\\,\\text{m}$ onto a hard floor and stop with stiff legs in about $0.05\\,\\text{s}$. Your mass is $70\\,\\text{kg}$, and air resistance is ignored. Estimate in your head the order of magnitude of the average net force that stops you.",
+   "kind": [
+    "model",
+    "reasoning"
+   ],
+   "answer": "$10^{4}\\,\\text{N}$",
+   "unit": "",
+   "tolerance": 0.02,
+   "choices": [
+    {
+     "text": "$10^{2}\\,\\text{N}$",
+     "feedback": "This comes from reading the stopping time as five seconds, $\\Delta t = 5\\,\\text{s}$: $F = 310\\,\\text{kg}\\cdot\\text{m/s} : 5\\,\\text{s} \\approx 62\\,\\text{N}$. The stopping time is $0.05\\,\\text{s}$, a hundred times shorter."
+    },
+    {
+     "text": "$10^{3}\\,\\text{N}$",
+     "feedback": "This comes from reading the stopping time as half a second, $\\Delta t = 0.5\\,\\text{s}$: $F \\approx 310 : 0.5 \\approx 620\\,\\text{N}$. The stopping time is $0.05\\,\\text{s}$, ten times shorter."
+    },
+    {
+     "text": "$10^{4}\\,\\text{N}$",
+     "feedback": "Correct: the speed is $v = \\sqrt{2gh} \\approx 4.4\\,\\text{m/s}$, the momentum $p = mv \\approx 310\\,\\text{kg}\\cdot\\text{m/s}$ and $F \\approx 6.2\\cdot10^{3}\\,\\text{N}$. The factor $6.2$ is above $3$, so the order of magnitude is $10^{4}\\,\\text{N}$.",
+     "correct": true
+    },
+    {
+     "text": "$10^{5}\\,\\text{N}$",
+     "feedback": "This comes from reading the stopping time as five milliseconds, $\\Delta t = 0.005\\,\\text{s}$: $F = 310 : 0.005 \\approx 6.2\\cdot10^{4}\\,\\text{N}$. The time is ten times too short, and the force comes out ten times too large."
+    }
+   ],
+   "reason_prompt": "Which reasoning produces your answer?",
+   "reasons": [
+    {
+     "text": "The speed of the fall is $v = \\sqrt{2gh}$, the momentum is $p = mv$ and the average force is $F = \\Delta p : \\Delta t$.",
+     "feedback": "Correct: $v \\approx 4.4\\,\\text{m/s}$, $p \\approx 310\\,\\text{kg}\\cdot\\text{m/s}$ and $F \\approx 6.2\\cdot10^{3}\\,\\text{N}$, so the order of magnitude is $10^{4}\\,\\text{N}$.",
+     "correct": true
+    },
+    {
+     "text": "The force is mass times the speed of the fall, $F = mv \\approx 310\\,\\text{N}$.",
+     "feedback": "The product $mv$ is the momentum, with the unit $\\text{kg}\\cdot\\text{m/s}$, not newtons. The force needs the time: $F = \\Delta p : \\Delta t \\approx 6.2\\cdot10^{3}\\,\\text{N}$."
+    },
+    {
+     "text": "The stopping force is gravity, $F = mg \\approx 690\\,\\text{N}$, because only gravity acts during the fall.",
+     "feedback": "Gravity acts all the time, but when you stop, the speed changes from $4.4\\,\\text{m/s}$ to zero in $0.05\\,\\text{s}$. The acceleration is about $89\\,\\text{m/s}^2$ and $ma \\approx 6.2\\cdot10^{3}\\,\\text{N}$, about nine times the weight."
+    },
+    {
+     "text": "The stopping time does not affect the force, because the speed is the same however fast you stop.",
+     "feedback": "The time matters: the same momentum $310\\,\\text{kg}\\cdot\\text{m/s}$ stops in $0.5\\,\\text{s}$ with a force of $620\\,\\text{N}$ but in $0.05\\,\\text{s}$ with a force of $6.2\\cdot10^{3}\\,\\text{N}$. That is why bending the knees protects you."
+    }
+   ]
   }
  ],
  "level3": [

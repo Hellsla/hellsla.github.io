@@ -542,24 +542,29 @@
       "id": "tarkistus-2",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "2. The graph of charging",
       "prompt": "An empty capacitor is charged with a battery through a resistor. Which describes the current of the circuit during charging correctly?",
       "choices": [
         {
           "text": "The current is greatest at the very start and decreases gradually to zero.",
+          "figure": "fy6-13/opt-decay",
           "correct": true,
           "feedback": "Correct. At the start the voltage of the capacitor is zero, so the whole voltage of the battery is across the resistor and the current is greatest. As the voltage of the capacitor grows, the voltage of the resistor and the current decrease until the current stops."
         },
         {
           "text": "The current is zero at first and grows steadily until the capacitor is full.",
+          "figure": "fy6-13/opt-rise",
           "feedback": "At the start the voltage of an empty capacitor is zero, so only the resistor limits the current and the current is at its greatest. The current decreases as the voltage of the capacitor grows."
         },
         {
           "text": "The current stays constant until the capacitor is full and then stops.",
+          "figure": "fy6-13/opt-plateau",
           "feedback": "The current does not stay constant, because the voltage of the capacitor grows throughout charging and the voltage of the resistor decreases with it. The current decreases gradually to zero."
         },
         {
           "text": "No current passes at all, because there is an insulator between the plates.",
+          "figure": "fy6-13/opt-zero",
           "feedback": "Charge does not pass through the dielectric, but a current passes in the wires when the battery moves electrons from one plate to the other. The current is greatest at the start and decreases to zero."
         }
       ]

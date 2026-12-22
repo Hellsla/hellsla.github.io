@@ -1,16 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 4ddc19b2fcb1d05d
+CONTENT-HASH: ad8ce9f8b98855f1
+SCOPE: delta added-exercise from 4ddc19b2fcb1d05d base 16be6589b711
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- The diff changes one symbol in the L2-07 task text: the student's wrong formula is now $f = f_0 \cdot \tfrac{v + v_\text{H}}{v}$, which is the lesson's moving-listener formula. Before, it was the same formula written with $v_\text{L}$.
-- solutions.md:175 (L2-07 Periaate) already says "Opiskelija käytti kaavaa, joka koskee liikkuvaa kuulijaa". The task and the solution now say the same thing, so the change fixes an inconsistency and adds none.
-- The error is the one the task means: the listener formula used for a moving source. The source formula gives $\lambda = (v - v_\text{L})T_0$ and $f = f_0 v/(v - v_\text{L})$, and the sign is right for an approaching car.
-- Recomputed: the student's value is $500 \cdot 370/340 = 544{,}1\,\text{Hz}$, which rounds to the stated 544 Hz. The correct value is $500 \cdot 340/310 = 548{,}39\,\text{Hz}$, which rounds to 548 Hz. This matches answers.py, `answer` 548, `unit` Hz and the solution's 548,4 Hz and "noin 4 Hz liian pieni".
-- The tolerance is 0,002, about 1,1 Hz. It fits three significant figures and keeps the student's 544 Hz out.
-- The solution's reasonableness estimate, 44 Hz against the actual 48 Hz rise, is right.
-- Nothing else in exercises.json, solutions.md or answers.py changed.
-- Hash 4ddc19b2fcb1d05d at the start and at the end.
+- Hash ad8ce9f8b98855f1 at the start and the end. I judged only L1-11.
+- Physics: $v = f\lambda$, so $\lambda = v/f$, solved symbolically before the numbers. The kHz→Hz conversion is shown. The speed of sound 343,4 m/s at 20 °C is given in the task and is MAFY's value. The colder-air remark (331 m/s at 0 °C) is right.
+- Recomputed in one script:
+  - $\lambda = 0{,}1717\,\text{m}$ (decade $10^{-1}$)
+  - at 331 m/s: 0,166 m, the same decade
+  - 20 kHz gives a tenth of this, as the reasonableness check says
+- Distractors recomputed:
+  - $T = 5\cdot10^{-4}\,\text{s}$ ($10^{-3}$, period taken as wavelength)
+  - $f = 2\cdot10^4$: 0,0172 m ($10^{-2}$)
+  - $f = 2\,\text{Hz}$: 172 m ($10^{2}$)
+  - Each feedback names its error correctly.
+- Exactly one option is correct.
+- Scope: the wave equation is a prerequisite from the chapter on wave propagation, and it fits level 1.
+- answers.py uses the task's 343,4 m/s rather than the file's default V = 340. This is right for this task, and the asserts match the reference and the extremes.

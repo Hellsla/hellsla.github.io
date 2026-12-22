@@ -72,6 +72,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: period of the model",
       "prompt": "The period $T$ of the model curve $x = A \\sin\\left(\\tfrac{2\\pi t}{T}\\right)$ is changed from $0.80\\,\\text{s}$ to $1.60\\,\\text{s}$, and the amplitude stays the same. How does the curve change in the time interval $0$–$5\\,\\text{s}$ of the graph?",
       "justify": true,
@@ -82,16 +83,24 @@
       "choices": [
         {
           "text": "The peaks become farther apart: half as many full oscillations fit in the interval.",
+          "figure": "fy5-7/opt-slow",
           "correct": true,
           "feedback": "The values of the model support this: with $T = 0.80\\,\\text{s}$ there are $N = 6$ full oscillations in the interval and the frequency is $1.25\\,\\text{Hz}$, with $T = 1.60\\,\\text{s}$ only $N = 3$ and the frequency is $0.625\\,\\text{Hz}$. One oscillation takes twice as long, so the curve is stretched horizontally and the frequency $f = \\tfrac{1}{T}$ is halved."
         },
         {
           "text": "The peaks become closer together: twice as many full oscillations fit in the interval.",
+          "figure": "fy5-7/opt-fast",
           "feedback": "The values of the model refute this: there are $N = 6$ oscillations with $T = 0.80\\,\\text{s}$ but only $N = 3$ with $T = 1.60\\,\\text{s}$. A longer period means that one oscillation takes longer, so fewer fit in the same time. Peaks closer together would need a higher frequency, that is, a shorter period."
         },
         {
           "text": "The peaks rise twice as high, and there are as many oscillations as before.",
+          "figure": "fy5-7/opt-high",
           "feedback": "The values of the model refute this: the height of the peaks stays the same all the time because the amplitude did not change, but there are $N = 3$ oscillations instead of $N = 6$. The period changes the curve horizontally, that is, in the direction of time, and the amplitude vertically."
+        },
+        {
+          "text": "The peaks become half as high, and there are as many oscillations.",
+          "figure": "fy5-7/opt-low",
+          "feedback": "The period does not affect the height of the peaks: the height is set by the amplitude, and it stays the same. When the period doubles, the peaks are as high as before but farther apart."
         }
       ]
     },

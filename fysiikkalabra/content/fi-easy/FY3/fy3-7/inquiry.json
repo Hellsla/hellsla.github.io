@@ -44,6 +44,7 @@
       "id": "pred-1",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 1: teho kaksinkertaistuu",
       "prompt": "Kattilassa on $0{,}50\\,\\text{kg}$ vettä, joka kiehuu $1000\\,\\text{W}$:n kuumentimella. Kuumentimen teho nostetaan $2000\\,\\text{W}$:iin. Mitä tapahtuu veden lämpötilalle? Entä kiehumisen kestolle? Kesto on aika, jossa kaikki vesi kiehuu pois.",
       "justify": true,
@@ -54,16 +55,24 @@
       "choices": [
         {
           "text": "Vesi kuumenee yli $100\\,{}^\\circ\\text{C}$:n, koska siihen tulee energiaa nopeammin.",
+          "figure": "fy3-7/opt-above",
           "feedback": "Animaatiossa kiehumisen vaakasuora osa on $100\\,{}^\\circ\\text{C}$:ssa kummallakin teholla. Kiehuessa lämpötila pysyy vakiona. Siksi hiukkasten keskimääräinen liike-energia ei kasva. Lisäenergia höyrystää vettä: molekyylit etääntyvät toisistaan, ja niiden välinen vuorovaikutusenergia kasvaa. Vesi höyrystyy nopeammin, mutta ei kuumene. Taulukossa kiehumisen kesto puolittuu, $1130\\,\\text{s}$:sta $565\\,\\text{s}$:iin."
         },
         {
           "text": "Lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa, mutta vesi kiehuu pois puolessa ajassa.",
+          "figure": "fy3-7/opt-half",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä. Kiehumisen kesto puolittuu $1130\\,\\text{s}$:sta $565\\,\\text{s}$:iin, ja animaatiossa vaakasuora osa on kummallakin teholla $100\\,{}^\\circ\\text{C}$:ssa. Höyrystämiseen tarvitaan aina sama energia. Kaksinkertainen teho siirtää sen puolessa ajassa."
         },
         {
           "text": "Lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa, ja kiehuminen kestää yhtä kauan, koska vettä on yhtä paljon.",
+          "figure": "fy3-7/opt-same",
           "feedback": "Lämpötila pysyy kyllä $100\\,{}^\\circ\\text{C}$:ssa, mutta kesto ei pysy samana. Taulukossa se putoaa $1130\\,\\text{s}$:sta $565\\,\\text{s}$:iin. Vesimäärän höyrystämiseen tarvitaan tietty energia. Suurempi teho siirtää sen nopeammin, $t = Q/P$."
+        },
+        {
+          "text": "Lämpötila pysyy $100\\,{}^\\circ\\text{C}$:ssa, mutta kiehuminen kestää kaksi kertaa pidempään, koska kaksinkertainen teho tarvitsee kaksinkertaisen energian.",
+          "figure": "fy3-7/opt-double",
+          "feedback": "Lämpötila pysyy kyllä $100\\,{}^\\circ\\text{C}$:ssa, mutta kesto ei kasva. Veden höyrystämiseen tarvittava energia $Q = rm$ ei riipu tehosta. Se riippuu vain vesimäärästä. Teho kertoo, kuinka nopeasti energia siirtyy, $t = Q/P$. Suurempi teho lyhentää siis aikaa."
         }
       ]
     },
@@ -315,24 +324,29 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Käsite",
       "prompt": "Vesi kiehuu $100\\,{}^\\circ\\text{C}$:ssa. Mitä vesimolekyyleille tapahtuu, kun vesi höyrystyy?",
       "choices": [
         {
           "text": "Molekyylien liike nopeutuu, joten niiden liike-energia kasvaa.",
+          "figure": "fy3-7/opt-faster",
           "feedback": "Lämpötila kuvaa hiukkasten liikettä, ja kiehumisen aikana se pysyy $100\\,{}^\\circ\\text{C}$:ssa. Molekyylien keskimääräinen liike-energia ei siis kasva. Siirtyvä energia kasvattaa molekyylien välistä vuorovaikutusenergiaa, kun molekyylit etääntyvät toisistaan."
         },
         {
           "text": "Molekyylit etääntyvät toisistaan, ja niiden välinen vuorovaikutusenergia kasvaa.",
+          "figure": "fy3-7/opt-apart",
           "correct": true,
           "feedback": "Oikein. Nesteessä molekyylit pysyvät lähellä toisiaan, koska ne vetävät toisiaan puoleensa. Höyrystyessä ne etääntyvät kauas toisistaan, ja höyry laajenee. Siihen tarvitaan energia $Q = rm$, vaikka lämpötila ei nouse. Vesimolekyylit itse pysyvät ehjinä."
         },
         {
           "text": "Molekyylit hajoavat vedyksi ja hapeksi.",
+          "figure": "fy3-7/opt-split",
           "feedback": "Olomuodon muutos ei muuta ainetta: höyry on yhä vesimolekyylejä. Vain molekyylien väliset vuorovaikutukset muuttuvat. Molekyylin sisäiset kemialliset sidokset eivät katkea."
         },
         {
           "text": "Molekyylit laajenevat, ja siksi höyry vie enemmän tilaa.",
+          "figure": "fy3-7/opt-bigger",
           "feedback": "Molekyylit eivät itse kasva. Höyry vie enemmän tilaa, koska molekyylien väliset etäisyydet kasvavat."
         }
       ]

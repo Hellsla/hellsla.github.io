@@ -1,0 +1,397 @@
+{
+ "v": 1,
+ "id": "fy9-r-liike-energia",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-energia"
+ ],
+ "taito": "liike-energia",
+ "siemen": 20261302,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ek-ms",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "juoksija",
+     "alue": {
+      "m": [
+       "45.0",
+       "90.0"
+      ],
+      "v": [
+       "2.00",
+       "8.00"
+      ]
+     }
+    },
+    {
+     "id": "luistelija",
+     "alue": {
+      "m": [
+       "40.0",
+       "80.0"
+      ],
+      "v": [
+       "3.00",
+       "9.00"
+      ]
+     }
+    },
+    {
+     "id": "pallo",
+     "alue": {
+      "m": [
+       "0.400",
+       "0.450"
+      ],
+      "v": [
+       "5.00",
+       "30.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "0.5 * m * v^2",
+    "yksikko": "J",
+    "sn": [
+     "m",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "ek-ms-ei-nelio",
+     "kaava": "0.5 * m * v"
+    },
+    {
+     "id": "ek-ms-ei-puolta",
+     "kaava": "m * v^2"
+    },
+    {
+     "id": "ek-ms-tulo-nelio",
+     "kaava": "(0.5 * m * v)^2"
+    }
+   ]
+  },
+  {
+   "id": "ek-t",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "t",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "auto",
+     "alue": {
+      "m": [
+       "0.900",
+       "1.80"
+      ],
+      "v": [
+       "8.00",
+       "30.0"
+      ]
+     }
+    },
+    {
+     "id": "kuorma-auto",
+     "alue": {
+      "m": [
+       "3.00",
+       "9.00"
+      ],
+      "v": [
+       "8.00",
+       "15.0"
+      ]
+     }
+    },
+    {
+     "id": "linja-auto",
+     "alue": {
+      "m": [
+       "8.00",
+       "15.0"
+      ],
+      "v": [
+       "8.00",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "0.5 * m * v^2",
+    "yksikko": "kJ",
+    "sn": [
+     "m",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "ek-t-ei-tonnia",
+     "kaava": "0.5 * m * v^2 / 1000"
+    },
+    {
+     "id": "ek-t-ei-nelio",
+     "kaava": "0.5 * m * v"
+    },
+    {
+     "id": "ek-t-ei-puolta",
+     "kaava": "m * v^2"
+    },
+    {
+     "id": "ek-t-ei-kj",
+     "kaava": "500 * m * v^2"
+    }
+   ]
+  },
+  {
+   "id": "ek-kmh",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "km/h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pyoralija",
+     "alue": {
+      "m": [
+       "70.0",
+       "110"
+      ],
+      "v": [
+       "15.0",
+       "45.0"
+      ]
+     }
+    },
+    {
+     "id": "moottoripyora",
+     "alue": {
+      "m": [
+       "200",
+       "350"
+      ],
+      "v": [
+       "40.0",
+       "120"
+      ]
+     }
+    },
+    {
+     "id": "moottorikelkka",
+     "alue": {
+      "m": [
+       "250",
+       "450"
+      ],
+      "v": [
+       "20.0",
+       "80.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "0.5 * m * v^2",
+    "yksikko": "kJ",
+    "sn": [
+     "m",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "ek-kmh-ei-muunnosta",
+     "kaava": "m * v^2 / 2000"
+    },
+    {
+     "id": "ek-kmh-ei-nelio",
+     "kaava": "m * v / 7200"
+    },
+    {
+     "id": "ek-kmh-ei-puolta",
+     "kaava": "m * v^2 / 12960"
+    },
+    {
+     "id": "ek-kmh-ei-kj",
+     "kaava": "m * v^2 / 25.92"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ek-ms",
+   "syote": {
+    "m": "60.0",
+    "v": "5.00"
+   },
+   "vastaus": "750"
+  },
+  {
+   "variantti": "ek-ms",
+   "syote": {
+    "m": "45.0",
+    "v": "2.00"
+   },
+   "vastaus": "90.0"
+  },
+  {
+   "variantti": "ek-ms",
+   "syote": {
+    "m": "90.0",
+    "v": "4.00"
+   },
+   "vastaus": "720"
+  },
+  {
+   "variantti": "ek-ms",
+   "syote": {
+    "m": "72.4",
+    "v": "3.35"
+   },
+   "vastaus": "406"
+  },
+  {
+   "variantti": "ek-ms",
+   "syote": {
+    "m": "56.7",
+    "v": "5.12"
+   },
+   "vastaus": "743"
+  },
+  {
+   "variantti": "ek-ms",
+   "syote": {
+    "m": "0.420",
+    "v": "30.0"
+   },
+   "vastaus": "189"
+  },
+  {
+   "variantti": "ek-t",
+   "syote": {
+    "m": "1.20",
+    "v": "20.0"
+   },
+   "vastaus": "240"
+  },
+  {
+   "variantti": "ek-t",
+   "syote": {
+    "m": "0.900",
+    "v": "8.00"
+   },
+   "vastaus": "28.8"
+  },
+  {
+   "variantti": "ek-t",
+   "syote": {
+    "m": "9.00",
+    "v": "10.0"
+   },
+   "vastaus": "450"
+  },
+  {
+   "variantti": "ek-t",
+   "syote": {
+    "m": "1.37",
+    "v": "17.3"
+   },
+   "vastaus": "205"
+  },
+  {
+   "variantti": "ek-t",
+   "syote": {
+    "m": "8.50",
+    "v": "12.2"
+   },
+   "vastaus": "633"
+  },
+  {
+   "variantti": "ek-kmh",
+   "syote": {
+    "m": "80.0",
+    "v": "36.0"
+   },
+   "vastaus": "4.00"
+  },
+  {
+   "variantti": "ek-kmh",
+   "syote": {
+    "m": "70.0",
+    "v": "15.0"
+   },
+   "vastaus": "0.608"
+  },
+  {
+   "variantti": "ek-kmh",
+   "syote": {
+    "m": "350",
+    "v": "120"
+   },
+   "vastaus": "194"
+  },
+  {
+   "variantti": "ek-kmh",
+   "syote": {
+    "m": "110",
+    "v": "45.0"
+   },
+   "vastaus": "8.59"
+  },
+  {
+   "variantti": "ek-kmh",
+   "syote": {
+    "m": "300",
+    "v": "60.0"
+   },
+   "vastaus": "41.7"
+  }
+ ]
+}

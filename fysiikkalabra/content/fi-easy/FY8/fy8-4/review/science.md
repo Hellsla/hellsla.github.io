@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 439b205dd1bdbf1c
+CONTENT-HASH: e593275471730a17
 
 ## Blocking
 
 ## Polish
-- lesson.md:80 — The caption's reason "aaltoluonne, ja siksi … pienempiä yksityiskohtia kuin valo" does not hold, because light is a wave too. The real reason is the much shorter wavelength. — Say "elektronien aallonpituus on paljon lyhyempi kuin valon" (qualitative only).
-- lesson.md:195 — The paragraph sets "yhtä monta osumaa yhteensä", then the parenthesis "(jos lähde lähettää yhtä monta kvanttia sekunnissa yhtä kauan)" sets a different condition, under which the total doubles. The claim about the fraction holds either way. — Keep one condition.
-- inquiry.json:116 — If the student uses *Käynnistä* before *+1000*, N becomes 1000 + k and the generator moves on, so the table no longer shows exactly the "43/1000" and "3/1000" the feedback quotes. — Have the student press *Tyhjennä* first, or write "noin".
-- Compton figure (figures.py:134) — $\overline{p} = \dfrac{h}{\lambda}$ sets a vector equal to a scalar. — Write $p = \tfrac{h}{\lambda}$ beside the $\overline{p}$ arrow.
+- lesson.md (Yleinen virhekäsitys), inquiry.json ennuste-1 and johtopaatos — "osuus pysyisi samana kuin yhden raon kanssa" assumes the two single-slit patterns almost overlap (the slits are close together compared with the envelope width). The sim and the patterns figure use that model, so this is acceptable at this level (C). — Adding "kun raot ovat lähekkäin" would make it exact.
+- inquiry.json compton-data — "Comptonin mittaukset noudattivat niitä" slightly overstates the match, because Compton also saw an unshifted line from bound electrons at every angle. — Consider "siirtynyt viiva noudatti niitä".
 
 ## Checked
-- One Python script recomputed everything, and it agrees with lesson-answers.py: the example ($3{,}138\cdot10^{-19}\,\text{J}$, $3{,}19\cdot10^5\,\text{1/s}$, $941\,\text{m}$), $p$ at $500\,\text{nm}$ and $0{,}0711\,\text{nm}$, the Compton table ($\lambda_C = 2{,}426\,\text{pm}$), virhe, siirto ($290{,}5$, $145{,}3$, $9{,}08\,\mu\text{N}$, $29{,}6\,\text{mg}$), tarkistus-2 ($794{,}9\,\text{eV}$, a $89^\circ$ shift, mistake values), the exit ticket, and the pysähdy items.
-- My own integral of the model gives one slit $4{,}27\,\%$ and two slits $0{,}27\,\%$ in the counting interval.
-- The sim, run in Playwright: one slit 43/1000, two slits 3/1000, path measured 43/1000, the same for photons and electrons. This matches every feedback and model answer.
-- Koe 1 and Koe 2 each isolate the varied parameter, and simState gives N, n and osuus.
-- Each choice item has exactly one correct option, and every distractor's feedback is right.
-- Compton figure: the momentum triangle adds up, the scattered photon's direction matches $\overline{p}'$, and the figure is marked as not to scale.
-- The patterns figure has equal areas, and the buildup figure is sampled from the model.
-- Scope: no de Broglie wavelength; the four photon models follow the täsmennys.
-- History: Compton 1923 (Mo Kα in graphite) and Tonomura 1989 are right.
-- Hash unchanged at the start and at the end.
+- Round-1 blocker fixed: the electron-microscope figcaption no longer gives wave nature as the reason for the finer resolution. It now says neutrally that the microscope images with an electron beam.
+- The simulation change (commit fc39d2e) is graphics only: gradients, metal housings, glow and bulb lamps, histogram fill. The model is untouched: inten(), weights(), draw1(), the RNG, the counting interval and simState.
+- In one script I recomputed the worked example: hf = 3,138·10⁻¹⁹ J, 3,19·10⁵ 1/s, d = 940,8 m, 0,0013 photons in the apparatus, a 1 mW laser gives 3,2·10¹⁵ 1/s, so the light is dimmed about 10¹⁰ times.
+- Kaava: p = 1,33·10⁻²⁷ and 9,32·10⁻²⁴ kg·m/s (ratio 7032). The Compton table follows from λ_C = 2,426 pm: 0,0711/0,0718/0,0735/0,0752/0,0760 nm.
+- tarkistus-2: 794,9 eV (θ ≈ 89°, a consistent setup). The mistakes 1,273·10⁻¹⁶ J and 5,17·10⁵ eV are right, and 2 significant figures follow from Δλ.
+- siirto: F = 2IA/c = 290,5 µN. The mistakes 145,3, 9,08 and 2,905·10⁻⁴ are right, and 29,6 mg is the mass whose weight matches the force.
+- virhe: 1,27·10⁻³⁶ vs 1,27·10⁻²⁷ kg·m/s. pysahdy: 200, 2000, √N ≈ 14 and 44. Exit ticket: 700/450 ≈ 1,6.
+- I replayed the sim with my own Park–Miller code. One slit at x0 = 1 mm gives 43/1000 (expected 4,27 %), two slits give 3/1000 (0,27 %). These match ennuste-1, ennuste-2 and johtopaatos.
+- koe-1 and koe-2: the initial and locked values isolate raot or reitti, simState gives N, n and osuus, and the slider reaches 1 mm. The model box states every simplification. A sim screenshot at 1280 px was checked.
+- Every choice item has exactly one correct option, and the distractor feedback is right. The figures (patterns, option figures, Compton momentum triangle) agree with the model. Scope is inside FY8 (no de Broglie wavelength).

@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: d29a5829c1127eab
+CONTENT-HASH: 28bd50fabb5a4d1b
 
 ## Blocking
 
 ## Polish
-- lesson.md Key idea, Summary, exit ticket, pair aria-label — "becomes heat"/"losses are usually heat" sits beside "thermal energy" (ennuste-2, sim model box); FY2 allows the simple form, but "becomes thermal energy" would match the Finnish "lämpöenergia" and avoid the FY3 "into heat" pattern (C).
-- inquiry.json check-patteri, third option feedback — "the warming of the heater and its wires is useful": true for the parts inside the room; "the wires in the room" fixes the boundary (C).
+- lesson.md:250 — "The energy leaving an incandescent lamp is equal to the energy entering it" holds in steady operation (after the filament has warmed up); C at this level, but "when the lamp is lit steadily" would match the constant-power condition stated elsewhere.
+- inquiry.json ennuste-2 feedback — "heat and infrared radiation" while the theory says "heat" only; consistent enough (infrared counted with the heat losses), C.
+- inquiry.json koe-1/koe-2 — the experiments only confirm the model's arithmetic (constant eta); this is stated honestly in the intro and the model box, so it does not mislead.
 
 ## Checked
-- Hash d29a5829c1127eab at the start and the end.
-- Recomputed in one script with my own formulas all 29 lesson-answers.py values (figures 5/95 J, 60/57 W, 10/7 W; example 360/324/36 kJ; retrieval 1800 J; koe-1 600/150/450 kJ, 75 %; ennuste-2 2/38 W; koe-2 400/20, 800/40 J; transfer 250 W, mistakes 1250 and 15 000 W; motor 80 %, mistakes 20 and 125 %; Sankey 80 %), the distractor numbers and the exit ticket: all agree, and every number token in lesson.md, inquiry.json and exit-ticket.json equals the Finnish version (lesson.md differs only in label box widths).
-- inquiry.json matches the Finnish one activity by activity: same correct options, answers, tolerances, mistakes, experiment initial values, locks and varied parameter; exactly one correct option everywhere, every distractor feedback right.
-- η = E_a/E_o = P_a/P_o with the steady-power condition where the time cancels; E_o = E_a + E_h; the efficiency-limit wording; resistance heater ≈ 100 %; petrol-engine load dependence and the visible-radiation simplification stated; scope stays in FY2.
-- Worked example: seven stages, symbolic first, 2 s.f. justified, real check.
-- koe-1/koe-2 isolate t with device and P_o locked; simState gives Eo, Ea, Eh; sim.js implements P_a = ηP_o, E = Pt, arrows to scale; the lang strings of the sim say the same.
+- One script recomputed every number (Sankey 5/95 J, lamp pair 60/10/57/7 W, worked example 360/324/36 kJ, retrieval 1800 J, ennuste-1 15/45/24 kW, ennuste-2 2/38/16 W, koe-1 600/450 kJ and 75 %, koe-2 400/20/800/40 J, virhe 30 % vs 333 %, siirto 250/1250/15000 W, check 80/20/125 %, exit ticket 70 %/150 J/50 W/150 W, 4.0:5.0 cm = 80 %); all agree with the text and lesson-answers.py.
+- Definitions: eta = E_a/E_o = P_a/P_o with the constant-power condition stated and the time-cancelling derivation; efficiency limit and heater ~100 % per guardrails; losses = energy in a useless form, not lost.
+- Scope: one device's efficiency and Sankey picture, no chain products, no heat-engine/Carnot, no Q = cmΔT; within FY2 notes.
+- Worked example: symbolic first, conversions, two significant figures justified, real reasonableness check.
+- Table values (5, 30, 90, 90, 25, 20 %) flagged as typical rounded values; load dependence of petrol engine and motor stated in the text, sim model box and spec.
+- Simulation: split() implements P_a = eta P_o, E = P t, E_h = E_o − E_a; arrow thicknesses eta·100 px and (1−eta)·100 px as the calc box says; simState carries Eo, Ea, Eh; captures show koe-1 (60 kW, 600/150/450 kJ) and koe-2 (40 W, 400/20/380 J) at the initial conditions with device and P_o locked, only t varied.
+- Figures lamp and pair drawn to scale by figures.py (1.6 px/W in the pair); captures match the stated numbers.
+- Assessment: exactly one correct option in every choice item; every distractor's feedback names the right reason; numeric mistakes (25, 0.75, 1250, 15000, 20, 125) correspond to the described errors.
+- explain model answers (johtopaatos, tarkistus-3) use model values and agree with the theory.

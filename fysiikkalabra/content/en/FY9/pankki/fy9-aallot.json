@@ -1,0 +1,996 @@
+{
+  "v": 1,
+  "tehtavat": [
+    {
+      "id": "p-1",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-7"
+      ],
+      "figure": "fy5-7/l1-kuvaaja",
+      "nimi": "Period from a graph",
+      "kysymys": "The graph shows the displacement $x$ of a weight as a function of time $t$. Read the period of the oscillation from the graph.",
+      "answer": 1.2,
+      "unit": "s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.3,
+          "feedback": "That is the time to the first maximum, only $\\tfrac14 T$. The period is a full oscillation, not the time from the start to the first peak."
+        },
+        {
+          "value": 0.6,
+          "feedback": "That is half a period. Two successive passes through the equilibrium position are $\\tfrac12 T$ apart; a full period needs the curve back at the same place moving the same way."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the curve starts at zero going up at $0$ and passes the equilibrium position going up again at $1.2\\,\\text{s}$. Find the period $T$.",
+        "**Principle:** the period is the duration of one full oscillation, for example the time between two points where the curve is at the same place and moving in the same direction.",
+        "**Substitution:** $T = 1.2\\,\\text{s} - 0 = 1.2\\,\\text{s}$.",
+        "**Reasonableness:** the first maximum is at $0.3\\,\\text{s}$, a quarter period, and $4 \\cdot 0.3\\,\\text{s} = 1.2\\,\\text{s}$."
+      ]
+    },
+    {
+      "id": "p-2",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-7"
+      ],
+      "figure": "fy5-7/l2-kuvaaja",
+      "nimi": "Frequency of an air-track cart",
+      "kysymys": "The graph shows the displacement $x$ of a cart oscillating on a spring on an air track as a function of time. Calculate the frequency of the oscillation.",
+      "answer": 2.0,
+      "unit": "Hz",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.5,
+          "feedback": "That is the period in seconds. The frequency is its inverse: $f = \\dfrac{1}{T}$."
+        },
+        {
+          "value": 4.0,
+          "feedback": "You used $0.25\\,\\text{s}$, which is only half a period. The period is the time between two successive upward passes through the equilibrium position, $0.50\\,\\text{s}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the curve passes the equilibrium position going up at $0$, $0.50\\,\\text{s}$ and $1.00\\,\\text{s}$, so the period is $T = 0.50\\,\\text{s}$. Find the frequency $f$.",
+        "**Principle:** the frequency is the inverse of the period: $f = \\dfrac{1}{T}$.",
+        "**Substitution:** $T = 0.50\\,\\text{s}$, so $f = \\dfrac{1}{0.50\\,\\text{s}} = 2.0\\,\\text{Hz}$.",
+        "**Reasonableness:** $2.0\\,\\text{Hz}$ means two oscillations per second, and in three seconds the graph shows six periods."
+      ]
+    },
+    {
+      "id": "p-3",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-7"
+      ],
+      "nimi": "Amplitude of a pendulum",
+      "kysymys": "A pendulum bob is pulled $5.0\\,\\text{cm}$ to the side of the equilibrium position and released. It swings equally far to the other side. What is the amplitude of the oscillation?",
+      "choices": [
+        {
+          "text": "$10\\,\\text{cm}$, because the bob moves from one extreme position to the other.",
+          "feedback": "The distance between the extreme positions is $10\\,\\text{cm}$, but the amplitude is measured from the equilibrium position, not from one extreme to the other."
+        },
+        {
+          "text": "$5.0\\,\\text{cm}$, because the amplitude is measured from the equilibrium position to an extreme position.",
+          "correct": true,
+          "feedback": "Correct. The amplitude is the greatest displacement from the equilibrium position, here $5.0\\,\\text{cm}$."
+        },
+        {
+          "text": "$2.5\\,\\text{cm}$, because it is half of the whole motion of the bob.",
+          "feedback": "Half would only be right if $5.0\\,\\text{cm}$ were the distance between the extremes. Here it is already the distance from the equilibrium position."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the bob is pulled $5.0\\,\\text{cm}$ from the equilibrium position and swings equally far to the other side. Find the amplitude.",
+        "**Principle:** the amplitude $A$ is the greatest displacement from the equilibrium position. The distance between the extremes is $2A$.",
+        "**Conclusion:** the greatest displacement is $5.0\\,\\text{cm}$, so $A = 5.0\\,\\text{cm}$. The distance between the extremes is $10\\,\\text{cm}$."
+      ]
+    },
+    {
+      "id": "p-4",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-7"
+      ],
+      "nimi": "Period of a pendulum",
+      "kysymys": "A small pendulum makes $30$ full oscillations in $24\\,\\text{s}$. Calculate the period of the pendulum.",
+      "answer": 0.8,
+      "unit": "s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 1.25,
+          "feedback": "You divided the number of oscillations by the time. That gives the frequency $\\dfrac{30}{24\\,\\text{s}} = 1.25\\,\\text{Hz}$. The period is the time divided by the number of oscillations."
+        },
+        {
+          "value": 720.0,
+          "feedback": "You multiplied the numbers. The period is the duration of one oscillation, so the total time must be divided by the number of oscillations."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $N = 30$ oscillations in $\\Delta t = 24\\,\\text{s}$. Find the period $T$.",
+        "**Principle:** the period is the duration of one oscillation: $T = \\dfrac{\\Delta t}{N}$.",
+        "**Substitution:** $T = \\dfrac{24\\,\\text{s}}{30} = 0.80\\,\\text{s}$.",
+        "**Reasonableness:** the frequency is $\\dfrac{30}{24\\,\\text{s}} = 1.25\\,\\text{Hz}$, and its inverse is $0.80\\,\\text{s}$. That is a reasonable period for a short pendulum."
+      ]
+    },
+    {
+      "id": "p-5",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-8"
+      ],
+      "figure": "fy5-8/ex-suora",
+      "nimi": "Spring constant from a graph",
+      "kysymys": "The graph shows the stretching force $F_\\text{v}$ of one spring as a function of the extension $x$. Read the spring constant of the spring from the graph.",
+      "answer": 60.0,
+      "unit": "N/m",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 0.0167,
+          "feedback": "You divided the extension by the force. The spring constant is force divided by extension: $k = F/x$."
+        },
+        {
+          "value": 0.6,
+          "feedback": "You used the extension as $10$ in centimetres. On the graph the extension is in metres, so $x = 0.10\\,\\text{m}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** the line starts at the origin and passes through $(0.10\\,\\text{m};\\,6\\,\\text{N})$.",
+        "**Principle:** the force of a spring is directly proportional to the extension, $F = kx$, so the spring constant is the slope of the line: $k = \\dfrac{F}{x}$.",
+        "**Substitution:** $k = \\dfrac{6\\,\\text{N}}{0.10\\,\\text{m}} = 60\\,\\text{N/m}$.",
+        "**Reasonableness:** another point $(0.20\\,\\text{m};\\,12\\,\\text{N})$ gives the same: $\\dfrac{12\\,\\text{N}}{0.20\\,\\text{m}} = 60\\,\\text{N/m}$."
+      ]
+    },
+    {
+      "id": "p-6",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-8"
+      ],
+      "nimi": "Force of a spring",
+      "kysymys": "The spring constant of a spring is $40\\,\\text{N/m}$. The spring is stretched $8.0\\,\\text{cm}$ longer. Calculate the magnitude of the spring force.",
+      "answer": 3.2,
+      "unit": "N",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 320.0,
+          "feedback": "You did not convert centimetres to metres. The unit of the spring constant is $\\text{N/m}$, so the extension must be in metres: $0.080\\,\\text{m}$."
+        },
+        {
+          "value": 500.0,
+          "feedback": "You divided the spring constant by the extension. The force is found by multiplying: $F = kx$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $k = 40\\,\\text{N/m}$ and $x = 8.0\\,\\text{cm} = 0.080\\,\\text{m}$. Find the magnitude of the force $F$.",
+        "**Principle:** the magnitude of a spring force is $F = kx$.",
+        "**Substitution:** $F = 40\\,\\text{N/m} \\cdot 0.080\\,\\text{m} = 3.2\\,\\text{N}$.",
+        "**Reasonableness:** $3.2\\,\\text{N}$ is the weight of about a $330\\,\\text{g}$ mass, which suits a soft spring balance."
+      ]
+    },
+    {
+      "id": "p-7",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "math"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-8"
+      ],
+      "nimi": "Doubled extension",
+      "kysymys": "A spring is first stretched $2.0\\,\\text{cm}$ and then $4.0\\,\\text{cm}$. How many times as large is the potential energy of the spring in the second case compared with the first?",
+      "choices": [
+        {
+          "text": "Four times as large, because $E_\\text{p}$ is proportional to the square of the extension.",
+          "correct": true,
+          "feedback": "Correct. $E_\\text{p} = \\tfrac12 kx^2$, and when $x$ doubles, $x^2$ becomes four times as large."
+        },
+        {
+          "text": "Twice as large, because the extension doubles.",
+          "feedback": "The force doubles, but the energy grows faster because $E_\\text{p}$ depends on the square of the extension, not on the extension itself."
+        },
+        {
+          "text": "Eight times as large, because the force and the extension both double and the spring constant multiplies once more.",
+          "feedback": "The spring constant is a constant and multiplies nothing extra. In the energy the extension is squared, so the factor is $2^2 = 4$, not $2^3$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the extension grows from $2.0\\,\\text{cm}$ to $4.0\\,\\text{cm}$, so it doubles. Find the ratio of the potential energies.",
+        "**Principle:** $E_\\text{p} = \\tfrac12 kx^2$, so the energy is proportional to the square of the extension.",
+        "**Conclusion:** $\\dfrac{E_2}{E_1} = \\left(\\dfrac{4.0}{2.0}\\right)^2 = 4$. The energy is four times as large."
+      ]
+    },
+    {
+      "id": "p-8",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-9"
+      ],
+      "nimi": "Period of a pendulum",
+      "kysymys": "The length of a simple pendulum is $1.00\\,\\text{m}$. Calculate its period for small swings, when $g = 9.81\\,\\text{m/s}^2$.",
+      "answer": 2.0060666807106475,
+      "unit": "s",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 0.3192754284070505,
+          "feedback": "You left out the factor $2\\pi$. The formula is $T = 2\\pi\\sqrt{l/g}$, and the square root alone gives only $\\sqrt{l/g}$."
+        },
+        {
+          "value": 0.6404877988970016,
+          "feedback": "You left out the square root. The formula is $T = 2\\pi\\sqrt{l/g}$, and $2\\pi \\cdot l/g$ gives a value that is too small."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $l = 1.00\\,\\text{m}$ and $g = 9.81\\,\\text{m/s}^2$. Find the period $T$.",
+        "**Principle:** for small swings $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$. The mass does not affect the period.",
+        "**Substitution:** $T = 2\\pi\\sqrt{\\dfrac{1.00\\,\\text{m}}{9.81\\,\\text{m/s}^2}} = 2.0\\,\\text{s}$.",
+        "**Reasonableness:** a one-metre pendulum has a period of about two seconds, so one swing in one direction takes about a second."
+      ]
+    },
+    {
+      "id": "p-9",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-10"
+      ],
+      "figure": "fy5-10/valokuva",
+      "nimi": "Wavelength from a snapshot",
+      "kysymys": "The picture shows a snapshot of a rope at one moment. The rope has the shape of a sine wave. Read the wavelength from the graph.",
+      "answer": 1.5,
+      "unit": "m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 3.0,
+          "feedback": "That is the distance between the first and the third crest, two wavelengths. The wavelength is the distance between two successive crests."
+        },
+        {
+          "value": 0.75,
+          "feedback": "That is only half a wavelength, the distance from a crest to the next trough. The wavelength is from one crest to the next crest."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** the crests of the rope are at $x = 0.5\\,\\text{m}$, $2.0\\,\\text{m}$ and $3.5\\,\\text{m}$.",
+        "**Principle:** the wavelength $\\lambda$ is the distance between two successive crests. An $(x, y)$ graph gives the wavelength, not the period.",
+        "**Substitution:** $\\lambda = 2.0\\,\\text{m} - 0.5\\,\\text{m} = 1.5\\,\\text{m}$.",
+        "**Reasonableness:** the picture shows $4.0\\,\\text{m}$ of rope, which holds $\\dfrac{4.0\\,\\text{m}}{1.5\\,\\text{m}} \\approx 2.7$ waves. That matches the picture."
+      ]
+    },
+    {
+      "id": "p-10",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-10"
+      ],
+      "figure": "fy5-10/yt-kuvaaja",
+      "nimi": "Graph of a single point",
+      "kysymys": "The graph shows the displacement $y$ of one point of a rope as a function of time $t$ while a wave travels along the rope. What can be read directly from this graph?",
+      "choices": [
+        {
+          "text": "The wavelength, about $0.4\\,\\text{m}$, since the distance between the maxima is $0.4\\,\\text{s}$.",
+          "feedback": "The horizontal axis shows time in seconds, not position in metres. The wavelength is read from a graph whose horizontal axis is the position $x$."
+        },
+        {
+          "text": "The period, $0.4\\,\\text{s}$, since the time between successive maxima is $0.4\\,\\text{s}$.",
+          "correct": true,
+          "feedback": "Correct. When the horizontal axis is time, the distance between the maxima is the period, the duration of one oscillation of that point."
+        },
+        {
+          "text": "The wave speed, $0.4\\,\\text{m/s}$, since the distance between the maxima is $0.4\\,\\text{s}$.",
+          "feedback": "The speed needs both the wavelength and the period: $v = \\lambda / T$. A single $(t, y)$ graph does not give the speed."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the horizontal axis is time $t$, and the maxima are at $0.1\\,\\text{s}$, $0.5\\,\\text{s}$, $0.9\\,\\text{s}$ and so on. Which quantity can be read?",
+        "**Principle:** a $(t, y)$ graph follows one point as time passes, so the distance between the maxima is the period $T$. The wavelength is read only from an $(x, y)$ graph.",
+        "**Conclusion:** the time between successive maxima is $0.4\\,\\text{s}$, so $T = 0.4\\,\\text{s}$. The wavelength or the speed cannot be read from this graph alone."
+      ]
+    },
+    {
+      "id": "p-11",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "experiment"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-11"
+      ],
+      "figure": "fy5-11/rako-ruudukko",
+      "nimi": "Wavelength in a ripple tank",
+      "kysymys": "The picture shows the bottom of a ripple tank from above as a grid, and the side of one square is $2.0\\,\\text{cm}$. Two successive wavefronts of a plane wave are on grid lines 1 and 5. The picture also shows a wall with a gap. Calculate the wavelength.",
+      "answer": 8.0,
+      "unit": "cm",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 4.0,
+          "feedback": "You read the number of squares but did not convert it to centimetres. One square is $2.0\\,\\text{cm}$."
+        },
+        {
+          "value": 16.0,
+          "feedback": "You measured the distance from the wavefront to the wall. The wavelength is the distance between two successive wavefronts, not the distance to the wall."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** successive wavefronts are $5 - 1 = 4$ squares apart, and one square is $2.0\\,\\text{cm}$. Find the wavelength $\\lambda$.",
+        "**Principle:** the wavelength is the distance between two successive wavefronts.",
+        "**Substitution:** $\\lambda = 4 \\cdot 2.0\\,\\text{cm} = 8.0\\,\\text{cm}$.",
+        "**Reasonableness:** the gap is $6$ squares, $12\\,\\text{cm}$ wide, so it is of the same order as the wavelength, and behind the gap the wavefronts curve."
+      ]
+    },
+    {
+      "id": "p-12",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "transfer"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-11"
+      ],
+      "nimi": "Sound behind a doorway",
+      "kysymys": "Music is playing in a room, and a listener stands next to the door behind the wall. The doorway is $0.90\\,\\text{m}$ wide and the speed of sound is $343\\,\\text{m/s}$. Which spreads more strongly through the opening: the bass note ($100\\,\\text{Hz}$) or the treble note ($4000\\,\\text{Hz}$)?",
+      "choices": [
+        {
+          "text": "The treble note of $4000\\,\\text{Hz}$, because a high sound is stronger.",
+          "feedback": "The wavelength of the high note is only $\\dfrac{343\\,\\text{m/s}}{4000\\,\\text{Hz}} \\approx 8.6\\,\\text{cm}$, far smaller than the opening. Then the spreading is slight."
+        },
+        {
+          "text": "Both spread equally, because the speed of sound is the same.",
+          "feedback": "The spreading depends on the wavelength compared with the opening, not on the speed alone. The two frequencies have different wavelengths."
+        },
+        {
+          "text": "The bass note of $100\\,\\text{Hz}$, because its wavelength is about $3.4\\,\\text{m}$, much larger than the opening.",
+          "correct": true,
+          "feedback": "Correct. Diffraction is strong when the opening is about as wide as the wavelength or narrower. That is why a bass note is heard even to the side of the door."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the width of the doorway is $0.90\\,\\text{m}$ and $v = 343\\,\\text{m/s}$. Compare the frequencies $100\\,\\text{Hz}$ and $4000\\,\\text{Hz}$.",
+        "**Principle:** $\\lambda = \\dfrac{v}{f}$. Diffraction is strong when the opening is about as wide as the wavelength or narrower.",
+        "**Conclusion:** $\\lambda_{100} = \\dfrac{343\\,\\text{m/s}}{100\\,\\text{Hz}} \\approx 3.4\\,\\text{m}$ is much larger than $0.90\\,\\text{m}$, but $\\lambda_{4000} \\approx 8.6\\,\\text{cm}$ is much smaller. The bass note spreads more."
+      ]
+    },
+    {
+      "id": "p-13",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 1,
+      "review": [
+        "fy5-11"
+      ],
+      "nimi": "Angle of reflection",
+      "kysymys": "A sound wave hits a flat wall so that the angle of incidence is $35^\\circ$ measured from the normal of the wall. What is the angle of reflection?",
+      "choices": [
+        {
+          "text": "$35^\\circ$ from the normal, because the angle of reflection equals the angle of incidence.",
+          "correct": true,
+          "feedback": "Correct. By the law of reflection, the angle of incidence and the angle of reflection are equal when both are measured from the normal."
+        },
+        {
+          "text": "$55^\\circ$ from the normal, because the angles add up to $90^\\circ$.",
+          "feedback": "The $55^\\circ$ would be the angle to the surface of the wall. In the law of reflection the angles are measured from the normal, and they are equal."
+        },
+        {
+          "text": "$70^\\circ$ from the normal, because a reflection turns the ray twice as much.",
+          "feedback": "The angle of reflection is not twice the angle of incidence. The angle between the incident and the reflected ray is $70^\\circ$, but the angle of reflection is measured from the normal and is $35^\\circ$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the angle of incidence is $\\alpha = 35^\\circ$ from the normal. Find the angle of reflection $\\beta$.",
+        "**Principle:** by the law of reflection $\\alpha = \\beta$ when both angles are measured from the normal of the surface.",
+        "**Conclusion:** $\\beta = 35^\\circ$ from the normal. The angle to the surface of the wall is $55^\\circ$."
+      ]
+    },
+    {
+      "id": "p-14",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "concept"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-12"
+      ],
+      "nimi": "Two loudspeakers",
+      "kysymys": "Two loudspeakers play in phase at the same frequency. At point P the path difference is $\\Delta s = 1.5\\lambda$. What happens at P?",
+      "choices": [
+        {
+          "text": "The sound is reinforced, because the path difference is more than one wavelength.",
+          "feedback": "Reinforcement needs a path difference $n\\lambda$, a whole number of wavelengths. A path difference of $1.5\\lambda$ is not one."
+        },
+        {
+          "text": "The sound is weakened, because $1.5\\lambda = \\left(1 + \\tfrac12\\right)\\lambda$.",
+          "correct": true,
+          "feedback": "Correct. A path difference $\\left(n + \\tfrac12\\right)\\lambda$ ($n = 1$) is the condition for destructive interference."
+        },
+        {
+          "text": "The sound is as loud as from one loudspeaker alone.",
+          "feedback": "In destructive interference the waves cancel each other, so the sound is quieter than from one loudspeaker, not equally loud."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the sources are in phase and $\\Delta s = 1.5\\lambda$. Is the sound reinforced or weakened?",
+        "**Principle:** reinforcement when $\\Delta s = n\\lambda$ and weakening when $\\Delta s = \\left(n + \\tfrac12\\right)\\lambda$, where $n = 0, 1, 2, \\ldots$",
+        "**Conclusion:** $1.5\\lambda = \\left(1 + \\tfrac12\\right)\\lambda$, so the condition is destructive ($n = 1$). The waves are in opposite phase at P."
+      ]
+    },
+    {
+      "id": "p-15",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-13"
+      ],
+      "figure": "fy5-13/kuvio-tehtava",
+      "nimi": "Standing wave on a string",
+      "kysymys": "In the picture a string of length $1.20\\,\\text{m}$ carries a standing wave with four equal loops and five nodes including the ends. What is the wavelength?",
+      "choices": [
+        {
+          "text": "$1.20\\,\\text{m}$, because that is the length of the string.",
+          "feedback": "The string is $2\\lambda$ long, not one wavelength. Four loops make two full waves."
+        },
+        {
+          "text": "$0.30\\,\\text{m}$, because that is the length of one loop.",
+          "feedback": "One loop, from node to node, is only half a wavelength: $\\tfrac{\\lambda}{2} = 0.30\\,\\text{m}$."
+        },
+        {
+          "text": "$0.24\\,\\text{m}$, because the length of the string is divided by the number of nodes.",
+          "feedback": "There are five nodes, but only four gaps between them. There are four loops, and one loop is $\\tfrac{\\lambda}{2}$."
+        },
+        {
+          "text": "$0.60\\,\\text{m}$, because four loops make two full waves.",
+          "correct": true,
+          "feedback": "Correct. $L = 4 \\cdot \\tfrac{\\lambda}{2} = 2\\lambda$, so $\\lambda = \\dfrac{1.20\\,\\text{m}}{2} = 0.60\\,\\text{m}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $L = 1.20\\,\\text{m}$ and four loops. Find the wavelength $\\lambda$.",
+        "**Principle:** in a standing wave one loop, from node to node, is $\\tfrac{\\lambda}{2}$, so $L = n \\cdot \\tfrac{\\lambda}{2}$.",
+        "**Conclusion:** $1.20\\,\\text{m} = 4 \\cdot \\tfrac{\\lambda}{2}$, so $\\lambda = 0.60\\,\\text{m}$."
+      ]
+    },
+    {
+      "id": "p-16",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "concept"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-15",
+        "fy5-16"
+      ],
+      "figure": "fy5-16/scale-tehtava",
+      "nimi": "Lawn mower and conversation",
+      "kysymys": "On the decibel scale a conversation is $60\\,\\text{dB}$ and a lawn mower $90\\,\\text{dB}$. How many times as large is the intensity of the lawn mower compared with the conversation?",
+      "choices": [
+        {
+          "text": "Three times as large, because $90 / 30 = 3$.",
+          "feedback": "The decibel scale is logarithmic. The ratio of the levels does not give the ratio of the intensities; the difference of the levels does."
+        },
+        {
+          "text": "$30$ times as large, because the level difference is $30\\,\\text{dB}$.",
+          "feedback": "Every $10\\,\\text{dB}$ means ten times the intensity. The level difference is not directly the ratio of the intensities."
+        },
+        {
+          "text": "$1000$ times as large, because $30\\,\\text{dB}$ is three steps of a factor of ten.",
+          "correct": true,
+          "feedback": "Correct. A level difference of $30\\,\\text{dB}$ is three steps of $10\\,\\text{dB}$, and $10^3 = 1000$."
+        },
+        {
+          "text": "$1.5$ times as large, because $90 / 60 = 1.5$.",
+          "feedback": "Decibels are not directly proportional to the intensity. Dividing the levels does not give the ratio of the intensities."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $L_1 = 60\\,\\text{dB}$ and $L_2 = 90\\,\\text{dB}$. Find the intensity ratio $I_2 / I_1$.",
+        "**Principle:** $L = 10\\lg\\left(\\dfrac{I}{I_0}\\right)\\,\\text{dB}$, so every $10\\,\\text{dB}$ is a factor of ten in intensity.",
+        "**Conclusion:** the level difference is $30\\,\\text{dB}$, three steps of a factor of ten: $\\dfrac{I_2}{I_1} = 10^3 = 1000$."
+      ]
+    },
+    {
+      "id": "p-17",
+      "tier": 1,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-17"
+      ],
+      "nimi": "Echo from a cliff",
+      "kysymys": "You shout towards a cliff and hear the echo $0.20\\,\\text{s}$ later. The speed of sound is $343\\,\\text{m/s}$. How far away is the cliff?",
+      "answer": 34.3,
+      "unit": "m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 68.6,
+          "feedback": "You did not divide by two. The echo travels the distance back and forth, so the cliff is only half of it away: $d = vt/2$."
+        },
+        {
+          "value": 1715.0,
+          "feedback": "You divided the speed by the time. The distance is found by multiplying: $s = vt$, and the cliff is half of that away."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $t = 0.20\\,\\text{s}$ and $v = 343\\,\\text{m/s}$. Find the distance $d$.",
+        "**Principle:** the sound travels to the cliff and back, so the distance travelled is twice as long: $d = \\dfrac{vt}{2}$.",
+        "**Substitution:** $d = \\dfrac{343\\,\\text{m/s} \\cdot 0.20\\,\\text{s}}{2} = 34.3\\,\\text{m}$.",
+        "**Reasonableness:** the round trip is $68.6\\,\\text{m}$, which takes $0.20\\,\\text{s}$ at $343\\,\\text{m/s}$."
+      ]
+    },
+    {
+      "id": "p-18",
+      "tier": 1,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "concept"
+      ],
+      "min": 2,
+      "review": [
+        "fy5-14"
+      ],
+      "figure": "fy5-14/spektri-tehtava",
+      "nimi": "Fundamental frequency",
+      "kysymys": "The picture shows the frequency spectrum of a sound. The peaks are at $200\\,\\text{Hz}$, $400\\,\\text{Hz}$, $600\\,\\text{Hz}$, $800\\,\\text{Hz}$ and $1000\\,\\text{Hz}$, and the highest peak is at $400\\,\\text{Hz}$. What is the fundamental frequency of the sound?",
+      "choices": [
+        {
+          "text": "$200\\,\\text{Hz}$, because it is the lowest frequency with a peak.",
+          "correct": true,
+          "feedback": "Correct. The fundamental frequency is the lowest peak of the spectrum; the other peaks are its multiples, the overtones."
+        },
+        {
+          "text": "$400\\,\\text{Hz}$, because it has the highest peak.",
+          "feedback": "The highest peak is not the fundamental. The fundamental is the lowest peak; here $400\\,\\text{Hz}$ is twice the fundamental."
+        },
+        {
+          "text": "$1000\\,\\text{Hz}$, because it is the highest frequency.",
+          "feedback": "The peak with the highest frequency is an upper overtone, not the fundamental."
+        },
+        {
+          "text": "$600\\,\\text{Hz}$, because it is the middle of the peaks.",
+          "feedback": "The fundamental is not the average of the peaks. It is the lowest frequency of which the other peaks are multiples."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the peaks are at $200$, $400$, $600$, $800$ and $1000\\,\\text{Hz}$. Find the fundamental frequency.",
+        "**Principle:** a note consists of a fundamental frequency and its multiples, the overtones. The fundamental is the lowest peak.",
+        "**Conclusion:** all other peaks are multiples of $200\\,\\text{Hz}$, so the fundamental frequency is $200\\,\\text{Hz}$."
+      ]
+    },
+    {
+      "id": "p-19",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy5-8"
+      ],
+      "figure": "fy5-8/mittaus",
+      "nimi": "Energy of a spring from measurements",
+      "kysymys": "The graph shows the stretching force $F_\\text{v}$ as a function of the extension $x$ when weights were hung on a spring. The last measured point is at $x = 9.8\\,\\text{cm}$ and $F_\\text{v} = 2.94\\,\\text{N}$. Calculate the potential energy of the spring at this extension.",
+      "answer": 0.14406,
+      "unit": "J",
+      "tolerance": 0.03,
+      "mistakes": [
+        {
+          "value": 0.28812,
+          "feedback": "You left out the factor $\\tfrac12$ and calculated $Fx$. The energy of a spring is the area of the triangle under the force–extension graph: $E_\\text{p} = \\tfrac12 Fx = \\tfrac12 kx^2$."
+        },
+        {
+          "value": 1.47,
+          "feedback": "You left out the square of the extension and calculated $\\tfrac12 kx$. The formula is $E_\\text{p} = \\tfrac12 kx^2$, and the unit is $\\text{N/m} \\cdot \\text{m}^2 = \\text{J}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $x = 9.8\\,\\text{cm} = 0.098\\,\\text{m}$ and $F = 2.94\\,\\text{N}$. Find the potential energy $E_\\text{p}$.",
+        "**Principle and symbolic solution:** $F = kx$, so $k = \\dfrac{F}{x}$. The energy is $E_\\text{p} = \\tfrac12 kx^2$.",
+        "**Substitution:** $k = \\dfrac{2.94\\,\\text{N}}{0.098\\,\\text{m}} = 30\\,\\text{N/m}$ and $E_\\text{p} = \\tfrac12 \\cdot 30\\,\\text{N/m} \\cdot (0.098\\,\\text{m})^2 = 0.144\\,\\text{J}$.",
+        "**Reasonableness:** the energy is the area of the triangle $\\tfrac12 Fx = \\tfrac12 \\cdot 2.94\\,\\text{N} \\cdot 0.098\\,\\text{m} \\approx 0.14\\,\\text{J}$. It is small, which suits a light spring."
+      ]
+    },
+    {
+      "id": "p-20",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math",
+        "transfer"
+      ],
+      "min": 4,
+      "review": [
+        "fy5-17"
+      ],
+      "figure": "fy5-17/a-scan",
+      "nimi": "Depth of a boundary in an ultrasound scan",
+      "kysymys": "The graph shows an ultrasound scan of a thigh: the pulse is sent at time $0$ and echoes A, B and C return at the times shown in the graph. The speed of sound in the tissue is $1540\\,\\text{m/s}$. How deep below the probe is the boundary that causes echo C?",
+      "answer": 6.93,
+      "unit": "cm",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 13.86,
+          "feedback": "You did not divide by two. The pulse travels to the boundary and back, so the distance travelled is twice the depth."
+        },
+        {
+          "value": 3.85,
+          "feedback": "You read the wrong echo. Echo B returns at $50\\,\\mu\\text{s}$ and shows a nearer boundary; the question is about echo C at $90\\,\\mu\\text{s}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** echo C returns at $t = 90\\,\\mu\\text{s} = 9.0 \\cdot 10^{-5}\\,\\text{s}$.",
+        "**Principle and symbolic solution:** the pulse travels to the boundary and back, so $d = \\dfrac{vt}{2}$.",
+        "**Substitution:** $d = \\dfrac{1540\\,\\text{m/s} \\cdot 9.0 \\cdot 10^{-5}\\,\\text{s}}{2} = 0.0693\\,\\text{m} \\approx 6.9\\,\\text{cm}$.",
+        "**Reasonableness:** a thigh is about ten centimetres thick, and after the last echo the graph stays at zero, so C can be the far edge of the thigh."
+      ]
+    },
+    {
+      "id": "p-21",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "math"
+      ],
+      "min": 4,
+      "review": [
+        "fy5-9"
+      ],
+      "figure": "fy5-9/kuvaaja-k",
+      "nimi": "Spring constant from the period",
+      "kysymys": "The graph shows the position $x$ of a body oscillating on a spring as a function of time. The mass of the body is $0.20\\,\\text{kg}$. Calculate the spring constant of the spring.",
+      "answer": 49.348022005446786,
+      "unit": "N/m",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 1.25,
+          "feedback": "You left out the factor $4\\pi^2$. Solving the spring constant from $T = 2\\pi\\sqrt{m/k}$ gives $k = 4\\pi^2 m / T^2$."
+        },
+        {
+          "value": 19.739208802178716,
+          "feedback": "You divided by the period instead of its square. When $T = 2\\pi\\sqrt{m/k}$ is squared, $T$ is squared in the formula: $k = 4\\pi^2 m / T^2$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** the maxima are at $0$, $0.40\\,\\text{s}$ and $0.80\\,\\text{s}$, so $T = 0.40\\,\\text{s}$.",
+        "**Principle and symbolic solution:** $T = 2\\pi\\sqrt{\\dfrac{m}{k}}$, so $T^2 = 4\\pi^2\\dfrac{m}{k}$ and $k = \\dfrac{4\\pi^2 m}{T^2}$.",
+        "**Substitution:** $k = \\dfrac{4\\pi^2 \\cdot 0.20\\,\\text{kg}}{(0.40\\,\\text{s})^2} = 49\\,\\text{N/m}$.",
+        "**Reasonableness:** check: $T = 2\\pi\\sqrt{\\dfrac{0.20\\,\\text{kg}}{49\\,\\text{N/m}}} = 0.40\\,\\text{s}$. The spring is of the size of an ordinary school spring."
+      ]
+    },
+    {
+      "id": "p-22",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "transfer"
+      ],
+      "min": 3,
+      "review": [
+        "fy5-15"
+      ],
+      "figure": "fy5-15/kuvaaja-tehtava",
+      "nimi": "Level farther from a loudspeaker",
+      "kysymys": "The graph shows the sound intensity level of a point-like loudspeaker as a function of distance when there are no reflections. The marked points are at distances $2\\,\\text{m}$, $4\\,\\text{m}$ and $8\\,\\text{m}$. Deduce the level at a distance of $16\\,\\text{m}$.",
+      "answer": 62.0,
+      "unit": "dB",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 56.0,
+          "feedback": "You subtracted $6\\,\\text{dB}$ twice. From $8\\,\\text{m}$ to $16\\,\\text{m}$ is only one doubling, so the level falls by $6\\,\\text{dB}$ once."
+        },
+        {
+          "value": 65.0,
+          "feedback": "You used a drop of $3\\,\\text{dB}$ per doubling. That would fit an intensity proportional to $\\dfrac{1}{r}$; for a point source the intensity is proportional to $\\dfrac{1}{r^2}$, and the drop is $6\\,\\text{dB}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** the levels are $80.0\\,\\text{dB}$ ($2\\,\\text{m}$), $74.0\\,\\text{dB}$ ($4\\,\\text{m}$) and $68.0\\,\\text{dB}$ ($8\\,\\text{m}$). Every doubling of the distance lowers the level by $6.0\\,\\text{dB}$.",
+        "**Principle:** for a point source $I = \\dfrac{P}{4\\pi r^2}$, so when the distance doubles the intensity falls to a quarter and the level falls by $10\\lg 4 \\approx 6.0\\,\\text{dB}$.",
+        "**Substitution:** $16\\,\\text{m}$ is double the distance $8\\,\\text{m}$, so $L = 68.0\\,\\text{dB} - 6.0\\,\\text{dB} = 62.0\\,\\text{dB}$.",
+        "**Reasonableness:** the level keeps falling as the distance grows, by the same amount at every doubling."
+      ]
+    },
+    {
+      "id": "p-23",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "concept",
+        "transfer"
+      ],
+      "min": 3,
+      "review": [
+        "fy5-14"
+      ],
+      "nimi": "Passing ambulance",
+      "kysymys": "The siren of an ambulance sounds at the same frequency all the time. The ambulance drives past a listener at constant speed. How does the frequency the listener hears change as it passes?",
+      "choices": [
+        {
+          "text": "The heard frequency stays the same, because the frequency of the siren does not change.",
+          "feedback": "The frequency the siren emits does not change, but the motion of the source changes how often the wavefronts reach the listener."
+        },
+        {
+          "text": "The heard frequency is higher than $f_0$ while approaching and lower than $f_0$ while moving away.",
+          "correct": true,
+          "feedback": "Correct. The wavefronts of an approaching source are closer together, so $f > f_0$; those of a receding source are farther apart, so $f < f_0$."
+        },
+        {
+          "text": "The heard frequency is lower than $f_0$ while approaching and higher while moving away.",
+          "feedback": "The direction is the other way round. In $f = f_0\\,\\dfrac{v}{v - v_\\text{L}}$ the denominator is smaller than $v$ when approaching, so $f > f_0$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the frequency $f_0$ of the siren is constant and the ambulance passes the listener. Find the heard frequency $f$ before and after passing.",
+        "**Principle:** the Doppler effect: an approaching source gives $f = f_0\\,\\dfrac{v}{v - v_\\text{L}}$ and a receding source $f = f_0\\,\\dfrac{v}{v + v_\\text{L}}$.",
+        "**Conclusion:** when approaching, the denominator $v - v_\\text{L} < v$, so $f > f_0$; when receding, $v + v_\\text{L} > v$, so $f < f_0$. The pitch drops as it passes."
+      ]
+    },
+    {
+      "id": "p-24",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "math",
+        "transfer"
+      ],
+      "min": 5,
+      "review": [
+        "fy5-15"
+      ],
+      "nimi": "Intensity level of a loudspeaker",
+      "kysymys": "A point-like loudspeaker radiates a sound power of $0.50\\,\\text{W}$ evenly in all directions. There are no reflections. Calculate the intensity level at a distance of $3.0\\,\\text{m}$, when $I_0 = 1.0 \\cdot 10^{-12}\\,\\text{W/m}^2$.",
+      "answer": 96.45517630874596,
+      "unit": "dB",
+      "tolerance": 0.01,
+      "mistakes": [
+        {
+          "value": 101.22638885594259,
+          "feedback": "You used $4\\pi r$ as the area instead of $4\\pi r^2$. The surface area of a sphere is $4\\pi r^2$, and the distance is squared."
+        },
+        {
+          "value": 192.91035261749192,
+          "feedback": "You used $20\\lg$ instead of $10\\lg$. For the intensity level the formula is $L = 10\\lg(I/I_0)$; the factor $20$ belongs to voltage or pressure."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $P = 0.50\\,\\text{W}$, $r = 3.0\\,\\text{m}$ and $I_0 = 1.0 \\cdot 10^{-12}\\,\\text{W/m}^2$. Find the intensity level $L$.",
+        "**Principle and symbolic solution:** the intensity is $I = \\dfrac{P}{4\\pi r^2}$ and the level $L = 10\\lg\\left(\\dfrac{I}{I_0}\\right)\\,\\text{dB}$.",
+        "**Substitution:** $I = \\dfrac{0.50\\,\\text{W}}{4\\pi \\cdot (3.0\\,\\text{m})^2} = 4.4 \\cdot 10^{-3}\\,\\text{W/m}^2$ and $L = 10\\lg\\left(\\dfrac{4.4 \\cdot 10^{-3}}{1.0 \\cdot 10^{-12}}\\right)\\,\\text{dB} = 96\\,\\text{dB}$.",
+        "**Reasonableness:** $96\\,\\text{dB}$ is a loud sound, close to a rock concert ($105\\,\\text{dB}$), which fits an acoustic power of $0.5\\,\\text{W}$ three metres away."
+      ]
+    },
+    {
+      "id": "p-25",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "experiment"
+      ],
+      "min": 5,
+      "review": [
+        "fy5-12"
+      ],
+      "figure": "fy5-12/ruudukko-tehtava",
+      "nimi": "A quiet point in front of two loudspeakers",
+      "kysymys": "The picture shows two loudspeakers S1 and S2 and a point P on a grid whose square has a side of $0.50\\,\\text{m}$. The loudspeakers play in phase at the same frequency. The speed of sound is $343\\,\\text{m/s}$. What is the lowest frequency at which there is destructive interference at P?",
+      "answer": 343.0,
+      "unit": "Hz",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 686.0,
+          "feedback": "You used the condition $\\Delta s = \\lambda$, which gives reinforcement. Weakening starts only when $\\Delta s = \\tfrac12\\lambda$."
+        },
+        {
+          "value": 1029.0,
+          "feedback": "You used the condition $\\Delta s = 1.5\\lambda$, which is the second weakening ($n = 1$). The lowest frequency comes from $n = 0$, that is $\\Delta s = \\tfrac12\\lambda$."
+        }
+      ],
+      "ratkaisu": [
+        "**From the picture:** $s_1 = 12$ squares $= 6.0\\,\\text{m}$. S2 is $5$ squares higher, so $s_2 = \\sqrt{12^2 + 5^2}$ squares $= 13$ squares $= 6.5\\,\\text{m}$.",
+        "**Principle and symbolic solution:** destructive interference when $\\Delta s = \\left(n + \\tfrac12\\right)\\lambda$. The lowest frequency is the longest wavelength, $n = 0$: $\\lambda = 2\\Delta s$ and $f = \\dfrac{v}{\\lambda}$.",
+        "**Substitution:** $\\Delta s = 6.5\\,\\text{m} - 6.0\\,\\text{m} = 0.50\\,\\text{m}$, $\\lambda = 1.0\\,\\text{m}$ and $f = \\dfrac{343\\,\\text{m/s}}{1.0\\,\\text{m}} = 343\\,\\text{Hz}$.",
+        "**Reasonableness:** check: $\\Delta s = \\tfrac12\\lambda = 0.50\\,\\text{m}$. The next weakening would be $n = 1$, when $\\Delta s = 1.5\\lambda$ and $f = 1029\\,\\text{Hz}$."
+      ]
+    },
+    {
+      "id": "p-26",
+      "tier": 2,
+      "kind": "numeric",
+      "comp": [
+        "graph",
+        "transfer"
+      ],
+      "min": 5,
+      "review": [
+        "fy5-17"
+      ],
+      "figure": "fy5-17/seismogrammi-ex",
+      "nimi": "Distance of an earthquake",
+      "kysymys": "The picture shows a seismogram whose time axis starts at the beginning of the recording, not at the moment of the earthquake. The small P wave begins at $12\\,\\text{s}$ and the larger S wave at $30\\,\\text{s}$. The speed of the P wave is $6.0\\,\\text{km/s}$ and that of the S wave $3.5\\,\\text{km/s}$. How far from the station was the earthquake?",
+      "answer": 151.2,
+      "unit": "km",
+      "tolerance": 0.02,
+      "mistakes": [
+        {
+          "value": 108.0,
+          "feedback": "You multiplied the time difference by the speed of the P wave. The time difference is the difference of the two travel times; the P wave alone does not travel for that long."
+        },
+        {
+          "value": 63.0,
+          "feedback": "You multiplied the time difference by the speed of the S wave. Neither wave travels for the whole time difference; it is the difference of the travel times $\\dfrac{d}{v_\\text{S}} - \\dfrac{d}{v_\\text{P}}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Reading the graph:** P begins at $12\\,\\text{s}$ and S at $30\\,\\text{s}$. The time difference is $\\Delta t = 18\\,\\text{s}$. The moment the recording started is not known, so only the time difference is used.",
+        "**Principle and symbolic solution:** $\\Delta t = \\dfrac{d}{v_\\text{S}} - \\dfrac{d}{v_\\text{P}}$, so $d = \\dfrac{\\Delta t}{\\dfrac{1}{v_\\text{S}} - \\dfrac{1}{v_\\text{P}}}$.",
+        "**Substitution:** $d = \\dfrac{18\\,\\text{s}}{\\dfrac{1}{3.5\\,\\text{km/s}} - \\dfrac{1}{6.0\\,\\text{km/s}}} = 151\\,\\text{km}$.",
+        "**Reasonableness:** the P wave takes $\\dfrac{151\\,\\text{km}}{6.0\\,\\text{km/s}} = 25\\,\\text{s}$ and the S wave $43\\,\\text{s}$, so the time difference is $18\\,\\text{s}$."
+      ]
+    },
+    {
+      "id": "p-27",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "math",
+        "concept"
+      ],
+      "min": 5,
+      "review": [
+        "fy5-13"
+      ],
+      "nimi": "Pipe closed at one end",
+      "kysymys": "A pipe of length $0.30\\,\\text{m}$ is closed at one end and open at the other. The speed of sound is $343\\,\\text{m/s}$. What are the two lowest natural frequencies of the pipe?",
+      "choices": [
+        {
+          "text": "$286\\,\\text{Hz}$ and $857\\,\\text{Hz}$",
+          "correct": true,
+          "feedback": "Correct. For a closed pipe $f_n = n \\cdot \\dfrac{v}{4L}$, $n = 1, 3, 5, \\ldots$, so $f_1 = 286\\,\\text{Hz}$ and $f_3 = 3f_1 \\approx 857\\,\\text{Hz}$."
+        },
+        {
+          "text": "$286\\,\\text{Hz}$ and $572\\,\\text{Hz}$",
+          "feedback": "The second frequency $572\\,\\text{Hz}$ would be $n = 2$. A closed pipe has only the odd multiples $n = 1, 3, 5, \\ldots$"
+        },
+        {
+          "text": "$572\\,\\text{Hz}$ and $1143\\,\\text{Hz}$",
+          "feedback": "These are the frequencies of a pipe open at both ends, $f_n = n \\cdot \\dfrac{v}{2L}$. For a closed pipe the fundamental is $\\dfrac{v}{4L}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** $L = 0.30\\,\\text{m}$, one end closed, $v = 343\\,\\text{m/s}$. Find the two lowest natural frequencies.",
+        "**Principle:** for a pipe closed at one end $f_n = n \\cdot \\dfrac{v}{4L}$, where $n = 1, 3, 5, \\ldots$ There is a node at the closed end and an antinode at the open end.",
+        "**Conclusion:** $f_1 = \\dfrac{343\\,\\text{m/s}}{4 \\cdot 0.30\\,\\text{m}} = 286\\,\\text{Hz}$ and $f_3 = 3 f_1 = 857\\,\\text{Hz}$."
+      ]
+    },
+    {
+      "id": "p-28",
+      "tier": 2,
+      "kind": "choice",
+      "comp": [
+        "graph",
+        "experiment"
+      ],
+      "min": 4,
+      "review": [
+        "fy5-14"
+      ],
+      "figure": "fy5-14/huojunta-tehtava",
+      "nimi": "Beats from two tuning forks",
+      "kysymys": "Two tuning forks sound together, and in the graph from a microphone the sound grows louder at $0$, $0.25\\,\\text{s}$, $0.50\\,\\text{s}$ and so on. The frequency of one tuning fork is $440\\,\\text{Hz}$ and the other is higher. What is the frequency of the other tuning fork?",
+      "choices": [
+        {
+          "text": "$442\\,\\text{Hz}$",
+          "feedback": "A frequency difference of $2\\,\\text{Hz}$ would give a beat frequency of $2\\,\\text{Hz}$, that is, loud moments every $0.50\\,\\text{s}$."
+        },
+        {
+          "text": "$480\\,\\text{Hz}$",
+          "feedback": "A difference of $40\\,\\text{Hz}$ would give $40$ loud moments a second, much more often than the $0.25\\,\\text{s}$ spacing in the graph."
+        },
+        {
+          "text": "$444\\,\\text{Hz}$",
+          "correct": true,
+          "feedback": "Correct. The loud moments are $0.25\\,\\text{s}$ apart, so $f_\\text{H} = 4.0\\,\\text{Hz}$ and $f_2 = 440\\,\\text{Hz} + 4.0\\,\\text{Hz} = 444\\,\\text{Hz}$."
+        },
+        {
+          "text": "$220\\,\\text{Hz}$",
+          "feedback": "That is lower than $440\\,\\text{Hz}$, although the other fork was to be higher. The difference would also be large, $220\\,\\text{Hz}$."
+        }
+      ],
+      "ratkaisu": [
+        "**Given and asked:** the loud moments are $0.25\\,\\text{s}$ apart, $f_1 = 440\\,\\text{Hz}$ and $f_2 > f_1$. Find $f_2$.",
+        "**Principle and symbolic solution:** the beat frequency is $f_\\text{H} = |f_1 - f_2|$ and it is the frequency of the loud moments: $f_\\text{H} = \\dfrac{1}{T_\\text{H}}$. So $f_2 = f_1 + f_\\text{H}$.",
+        "**Substitution:** $f_\\text{H} = \\dfrac{1}{0.25\\,\\text{s}} = 4.0\\,\\text{Hz}$ and $f_2 = 440\\,\\text{Hz} + 4.0\\,\\text{Hz} = 444\\,\\text{Hz}$.",
+        "**Reasonableness:** a difference of $4\\,\\text{Hz}$ is small, so the sound waxes and wanes slowly and is heard as one note whose loudness varies."
+      ]
+    }
+  ]
+}

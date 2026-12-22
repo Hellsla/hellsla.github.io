@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 5479add3843adb41
-Mode: delta (L2-07: the student's formula symbol changed from v_L to v_H)
-Round 1
+CONTENT-HASH: c20352cb9b8b18de
+SCOPE: delta added-exercise from 5479add3843adb41 base 16be6589b711
+Mode: delta (added exercise fy5-14-L1-11, order-of-magnitude task)
+Round 2
 
 ## Blocking
 (none)
 
 ## Polish
-- content/en/FY5/fy5-14/exercises/solutions.md:187 — The Principle names the wrong formula but not the substitution behind it. The student put the car's speed $30.0\,\text{m/s}$ in place of $v_\text{H}$, but the listener's speed is $0$ — Optional: add one clause saying so.
+(none)
 
 ## Checked
-- L2-07 task text: $f = f_0 (v + v_\text{H})/v$ is exactly the chapter's moving-listener formula, with the symbol that L2-03 (solutions.md:88–91) uses for the listener's speed. The student's error is now unambiguous: he used the moving-listener formula for a moving source. The old $v_\text{L}$ made the formula a malformed source formula, and the new version removes that.
-- The student's value follows from his formula: $500 \cdot 370/340 = 544.1\,\text{Hz}$ → $544\,\text{Hz}$, as the task states.
-- Correct value, recomputed: $f = f_0 v/(v - v_\text{L}) = 500 \cdot 340/310 = 548.4\,\text{Hz}$ → $548\,\text{Hz}$. This matches answers.py and exercises.json `answer` 548 (tolerance 0.2 % covers rounding).
-- The solution uses $v_\text{L}$ for the source (the car), in line with the chapter's notation. The sign is right for approach, and the reasonableness check (a rise of 48 Hz against an estimate of 44 Hz) holds.
-- The change is confined to the one diff line: no other symbol, number or unit moved.
+- Law: $v = f\lambda$, so $\lambda = v/f$. The principle's reason (a wave travels one wavelength in one period) is right. This is the chapter's own relation and level 1 fits it (one formula, values given).
+- My own recomputation: $343.4/2000 = 0.1717\,\text{m}$. The mantissa 1.7 is below 3, so the answer is $10^{-1}\,\text{m}$. This matches the answer and the solution.
+- Range: $v = 331\ldots343.4\,\text{m/s}$ gives $0.1655\ldots0.1717\,\text{m}$, the same decade. This matches answers.py's asserts. The values 331 m/s at 0 °C and 343.4 m/s at 20 °C are right.
+- Distractors recomputed: the period $T = 5.0\cdot10^{-4}\,\text{s}$ gives $10^{-3}$ (mantissa 5 rounds up), kHz read as $10^4$ gives $0.0172\,\text{m}$ ($10^{-2}$), and kilo forgotten gives $171.7\,\text{m}$ ($10^{2}$). Each feedback names its error correctly and gives the right number. Exactly one choice is correct.
+- The head estimate $3\cdot10^2/2\cdot10^3 \approx 10^{-1}$ is valid.
+- Reasonableness: 20 kHz gives $17\,\text{mm}$, a tenth of $17\,\text{cm}$, which is correct. Calling 2 kHz an audible tone is right.
+- The solution is complete: what is asked, the principle, symbols first, the conversion, the substitution with units, the decade rule, and a check.
 - The hash is the same at the start and the end.

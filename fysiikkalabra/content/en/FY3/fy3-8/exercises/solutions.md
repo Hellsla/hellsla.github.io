@@ -376,3 +376,24 @@ It is very small, but in a column one kilometre high it is already centimetres. 
 The model's result $60\,\text{mm}$ is of the same order of magnitude, so the model gives a believable order of magnitude although it does not describe the real sea exactly.
 
 In part a) the uncertainty of the latest measurement, $\pm 4.0\,\text{mm}$, corresponds to about $\pm 0.12\,\tfrac{\text{mm}}{\text{a}}$ in the rate, so two significant figures are enough.
+
+## fy3-8-L2-11
+**Asked:** the order of magnitude of the change in length $\Delta l$ of the line between winter and summer.
+
+**Principle:** The change in length of a solid is proportional to the original length and the change in temperature, $\Delta l = \alpha l_0 \Delta T$, when the change in temperature is under about a hundred kelvins. Here it is about $40\,\text{K}$, so the formula applies. To estimate an order of magnitude it is enough that the numbers have the right power of ten and the units are right.
+
+**Model answer:** The change is calculated with the formula in metres.
+
+**Assumptions.** The line is $l_0 = 1\,\text{km}$ long and the steel's $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is given. The temperature difference $\Delta T \approx 40\,\text{K}$ is an estimate. A hot summer day and a cold winter day usually differ by $30\ldots50\,\text{K}$, so the calculation is repeated with these extremes. The change in temperature is the same in kelvins and degrees Celsius.
+
+**Conversion.** $l_0 = 1\,\text{km} = 1000\,\text{m}$.
+
+**Formula in symbols.** $\Delta l = \alpha l_0 \Delta T$.
+
+**Estimate in your head.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ and $\Delta T \approx 10^{1}\,\text{K}$ give $\Delta l \approx 10^{-5+3+1}\,\text{m} = 10^{-1}\,\text{m}$. Here the rounding causes a tenfold error, so the more exact calculation is needed.
+
+**More exact calculation.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0.48\,\text{m} \end{aligned}$$, that is $4.8 \cdot 10^{-1}\,\text{m}$. The factor $4.8$ is over $3$, so the order of magnitude is $10^{0}\,\text{m}$.
+
+**Answer:** $10^{0}\,\text{m}$.
+
+**Reasonableness:** With other assumptions ($\Delta T = 30\ldots50\,\text{K}$) the change is $0.36\ldots0.60\,\text{m}$, always the same order of magnitude. The result is sensible: a line of a kilometre moves about $1\,\text{cm}$ per kelvin, and $40$ kelvins make half a metre, which explains the expansion gaps.

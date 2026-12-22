@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d5eedf037682347f
+CONTENT-HASH: 1bcc3abff76007dc
+SCOPE: delta added-exercise from d5eedf037682347f base 59cea5741c08
 ## Blocking
 (none)
 ## Polish
-(none)
+- fy3-6-L1-10 solution — the mental estimate says about 2·10^7 J and the exact result 1,8·10^7 J; the correct-choice feedback says c ≈ 4 gives 1,8·10^7 (it gives 1,7·10^7). Say 'c = 4,182' there.
 ## Checked
-- Delta: only the Kaava step of the model solutions changed. The packet diff shows the new Kaava lines run together; the files on disk hold them as aligned display blocks (one equation per row, equals signs aligned), so the diff is a flattening artifact and not a defect.
-- Every Kaava block starts from the basic equation or law and ends in the asked quantity solved in symbols before any substitution (CLAUDE.md read-through rule); the brackets and $ delimiters balance.
-- Steps after Kaava (Muunnokset, Sijoitus, Vastaus, Järkevyys) are unchanged and still follow from the new Kaava rows; the principle is still explained in Periaate.
-- Judged from the diff and the solutions file on disk; captures not opened. Hash unchanged at start and end.
+- L1-10: everyday bath, data given (c, 1 l = 1 kg), question last; level 1 fits (one formula, one ΔT).
+- Distractors: m = 1,5 kg, 15 l, ΔT in kelvin from 311 K; each feedback repairs the cause and the numbers check (1,8·10^5, 1,8·10^6, 2·10^8).
+- Solution steps complete: principle, assumptions with ranges, symbolic formula, estimate, calculation (17 564 kJ), sanity check in kWh.
+- Set fit: new kind (order of magnitude) among L1; no repeat of the example.
+- Judged from the packet (added exercise, its solution, the set list); captures not opened. Hash unchanged at start and end.

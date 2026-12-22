@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 78e62a186299e842
+CONTENT-HASH: cca5a03ce618c26d
+SCOPE: delta added-exercise from 78e62a186299e842 base 80871a5bf658
 
 ## Blocking
 
+
 ## Polish
-- [Minor] fy7-9 Kaava: "λ_max T" sets tight ("λmaxT"); a thin space `\,` before T would help.
+- [Minor] exercises.json fy7-9-L1-10 correct feedback — "$\lambda_\text{max} = b : T$, eli $\lambda_\text{max} = b : T = 9{,}3\cdot10^{-6}\,\text{m}$" repeats the formula — write "$\lambda_\text{max} = b : T = 9{,}3\cdot10^{-6}\,\text{m}$".
+- [Minor] same task, wrong choice $10^{-4}\,\text{m}$ — "celsiusasteet $37$" has no unit — "$37\,^\circ\text{C}$".
 
 ## Checked
-- Delta, hash current. Opened open-exercises-L3-1280-4/-5 (9-24 Kaava, 4 rows) and L3-1280-6/-7 (9-25 five-row Kaava with "missä T_raja …" line below, aligned on =, clean).
-- Hash identical at start and end.
+- fy7-9-open-exercises-1280-8 and -9: new task 9-10 (text, choices, feedback, full solution); renders cleanly, no clipping.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

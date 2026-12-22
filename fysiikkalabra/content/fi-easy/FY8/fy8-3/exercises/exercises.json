@@ -262,6 +262,57 @@
       "answer": 1.89,
       "unit": "eV",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy8-3-L2-10",
+      "level": 2,
+      "text": "Bohrin mallissa vetyatomin perustilassa elektronin liike-energia on $13{,}6\\,\\text{eV}$. Elektronin massa on $9{,}11\\cdot10^{-31}\\,\\text{kg}$. Arvioi ensin päässä, minkä suuruusluokan nopeus elektronilla on.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{6}\\,\\text{m/s}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{5}\\,\\text{m/s}$",
+          "feedback": "Tämä tulee, kun massa sijoitetaan grammoina, $9{,}11\\cdot10^{-28}\\,\\text{g}$, vaikka energia on jouleina: $v = 6{,}9\\cdot10^{4}\\,\\text{m/s}$. Kaava $E_\\text{k} = \\tfrac{1}{2}mv^2$ vaatii massan kilogrammoina."
+        },
+        {
+          "text": "$10^{6}\\,\\text{m/s}$",
+          "feedback": "Oikein: $E_\\text{k} = 2{,}18\\cdot10^{-18}\\,\\text{J}$ ja $v = 2{,}19\\cdot10^{6}\\,\\text{m/s}$. Luku 2,2 on alle $3$, joten suuruusluokka on $10^{6}\\,\\text{m/s}$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{13}\\,\\text{m/s}$",
+          "feedback": "Tässä neliöjuuri puuttuu: $v = 2E_\\text{k}/m = 4{,}8\\cdot10^{12}\\,\\text{m/s}$, yli $10^{4}$ kertaa valonnopeus. Liike-energia riippuu nopeuden neliöstä, joten nopeus saadaan neliöjuurella."
+        },
+        {
+          "text": "$10^{16}\\,\\text{m/s}$",
+          "feedback": "Tämä tulee, kun luku $13{,}6$ sijoitetaan kaavaan sellaisenaan: $v = 5{,}5\\cdot10^{15}\\,\\text{m/s}$, yli kymmenen miljoonaa kertaa valonnopeus. Elektronivoltti pitää muuttaa jouleiksi: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Liike-energia on $E_\\text{k} = \\tfrac{1}{2}mv^2$, joten $v = \\sqrt{2E_\\text{k}/m}$. Elektronivoltit muutetaan ensin jouleiksi.",
+          "feedback": "Oikein: $v = 2{,}19\\cdot10^{6}\\,\\text{m/s}$, joten suuruusluokka on $10^{6}\\,\\text{m/s}$.",
+          "correct": true
+        },
+        {
+          "text": "Elektroni on hyvin kevyt, joten se liikkuu lähes valonnopeudella, $3{,}0\\cdot10^{8}\\,\\text{m/s}$.",
+          "feedback": "Nopeus lasketaan energiasta: $2{,}19\\cdot10^{6}\\,\\text{m/s}$ on vain noin $0{,}7\\,\\%$ valonnopeudesta. Mikään hiukkanen, jolla on massa, ei saavuta valonnopeutta."
+        },
+        {
+          "text": "Liike-energia ja nopeus ovat verrannolliset, joten $v = 2E_\\text{k}/m$.",
+          "feedback": "Liike-energia on verrannollinen nopeuden neliöön, ei nopeuteen: $E_\\text{k} = \\tfrac{1}{2}mv^2$. Ilman neliöjuurta tulos olisi $4{,}8\\cdot10^{12}\\,\\text{m/s}$, mahdoton nopeus."
+        },
+        {
+          "text": "Elektronivoltin voi sijoittaa suoraan kaavaan, koska se on energian yksikkö.",
+          "feedback": "Kaava toimii vain SI-yksiköillä: energia jouleina ja massa kilogrammoina. Jos sijoittaa luvun $13{,}6$, tulee $5{,}5\\cdot10^{15}\\,\\text{m/s}$, yli kymmenen miljoonaa kertaa valonnopeus."
+        }
+      ]
     }
   ],
   "level3": [

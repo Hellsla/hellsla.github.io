@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a952234140fa9baa
+CONTENT-HASH: 6233e5acbd152ec9
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy7-13-L2-09 (13-18) figure — scale ticks between the 20 cm labels are unlabelled and the 70 cm reading is by eye (the solution states the ±1 cm tolerance); optional: none needed.
+- [Minor] solutions.md L1-10 Kaava symbolein — "$\sin\theta \approx \tan\theta = y_k : L$" packs two steps in one chain; optional: "$\sin\theta \approx \tan\theta$ ja $\tan\theta = y_k : L$".
 
 ## Checked
-- assets/pics/fy7/fy7-13-setup-q.webp (the changed figure) and its rendered form in fy7-13-open-exercises-L2-1280-9 and -10 (task 13-18: laser, grating, screen scale -80…80 cm, L = 1,20 m labelled in LaTeX, five points, arrows; legible, nothing clipped).
-- fy7-13-open-exercises-L2-1280-8 (surrounding layout of the neighbouring task, units and decimal commas intact).
-- Delta: the two `exact: true` flags change no wording or layout; no text change to read.
+- Delta (round 2): fy7-13-open-exercises-1280-9 and -10 at full size. Previous Polish fixed: "Tarkempi lasku" now three display rows ($\lambda L$, $d$, $\Delta y$), the threshold is "yli 3", the symbolic derivation is complete and the feedback chain is split into words and formulas. KaTeX renders, units upright, decimal commas, nothing clipped, solution inside the card.
+- Language: fluent Selkeä suomi, glossary terms consistent, steps in order. Only 1280 px captures exist for exercises.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

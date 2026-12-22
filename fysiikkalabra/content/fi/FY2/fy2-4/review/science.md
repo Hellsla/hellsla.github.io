@@ -1,19 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: ad36d53a5db494a3
+CONTENT-HASH: 79d96816f2860c14
 
 ## Blocking
 
 ## Polish
-- lesson.md:187 (pair figure aria-label) — "57 W muuttuu lämmöksi", "7 W muuttuu lämmöksi" while the text and labels say lämpöenergia/lämpö; FY2 may keep it, but "muuttuu lämpöenergiaksi" matches the rest of the chapter (C).
-- inquiry.json check-patteri, third option feedback — "patterin ja johtojen lämpeneminen on hyötyä": true for the parts inside the room; "huoneessa olevien johtojen" makes the system boundary explicit (C).
+- inquiry.json check-patteri, wrong option "Noin 50 %" feedback — "johtojen lämpeneminen on hyötyä" holds only for wiring inside the room. Heating of grid wiring before the plug falls outside the heater's system boundary. — Say "patterin ja sen johdon lämpeneminen huoneessa".
+- inquiry.json koe-1 intro — "lukittu …, koska todellisen moottorin hyötysuhde riippuu kuormasta": the model's η is constant, so the lock changes nothing in the model. The model box already says this correctly (C, not a finding). — Could read "koska mallin vakio hyötysuhde vastaa vain tätä kuormaa".
+- assets/sims/fy2/fy2-4/sim.js:856–881 — 'Laite', 'Nopeus', the speed names, the slider labels, the readout templates and the note are literals. lang/fi.json `sims.fy2-4` already has keys for all of them (otettu_teho, hyotysuhde, tehot, energiat, nuolet …). This is not physics, but the English and S2 pages would show Finnish. — Use `__()`.
+- lesson-answers.py:783 comment — says "333 %", but the error-spotting item's student writes "3,3 = 330 %". The two agree to the student's rounding, so this is cosmetic.
 
 ## Checked
-- Hash ad36d53a5db494a3 at the start and the end.
-- Recomputed in one script with my own formulas all 29 lesson-answers.py values (figures 5/95 J, 60/57 W, 10/7 W; example 360/324/36 kJ; retrieval 1800 J; koe-1 600/150/450 kJ, 75 %; ennuste-2 2/38 W; koe-2 400/20, 800/40 J; transfer 250 W and mistakes 1250, 15 000 W; motor 80 % and mistakes 20, 125 %; Sankey 80 %) plus distractor numbers (24 kW, 24/16 W, (2,4+5,6):8,0 = 100 %) and the exit ticket (70 %, 150 J; 50 W, 150 W): all agree.
-- η = E_a/E_o = P_a/P_o with the steady-power condition stated where the time cancels; E_o = E_a + E_h; the guardrail limit sentence used verbatim; resistance heater ≈ 100 %; scope stays at one device's efficiency, no chains, no internal energy, FY2 "lämpöenergia".
-- Table values (5, 30, 90, 90, 25, 20 %) are labelled typical rounded values; the petrol engine's load dependence and the visible-radiation simplification (luminous flux) are stated.
-- Worked example: seven stages, symbolic first, 2 s.f. justified, check by 10 % and by sum.
-- Every prediction and check has exactly one correct option; every distractor's feedback is right (ennuste-1, ennuste-2, koe-2, virhe, tarkistus-1, check-patteri).
-- koe-1 and koe-2: device and P_o locked, only t varied; screenshots show the sim at 60 kW/25 % and 40 W/5 % after Aseta alkutila; simState gives Eo, Ea, Eh.
-- sim.js implements P_a = ηP_o, E = Pt, arrow widths 100, η·100, (1−η)·100 px; the Mallin oletukset box states constant η, steady power and that the sim does not measure η.
-- Figures 2 and 3 (shots) are to scale: 5/95 split, LED input one sixth of the filament lamp's, equal green arrows.
+- One script recomputed all 32 lesson-answers.py values with my own formulas (`/tmp/claude-0/s/633445622511/scratchpad/recompute.py`). All match. It also checked the distractor numbers: ennuste-1 60 % gives 24 kW of losses; ennuste-2 60 % gives 24/16 W; the exit ticket gives 70 %/150 J and 50/150 W; virhe's heat 5,6 W; siirto mistakes 1250 W and 15 000 W; tarkistus-2 mistakes 20 % and 125 %.
+- Definitions: η = E_a/E_o = P_a/P_o with "tasaisella teholla" stated, E_o = E_a + E_h, and the limit sentence follow the guardrail wording. The heater is about 100 %. Useful output is defined by the device's purpose. "lämpöenergia" is allowed in FY2.
+- The table's typical values are rounded and labelled as such, with load dependence stated (petrol engine low load, electric motor near rated power). The luminous-flux caveat for lamps is given (C).
+- Figures: the lamp Sankey (100/5/95 J) and the pair (60/3/57 W, 10/3/7 W, input arrows 6:1) match their numbers. The option figure at 40 W is a qualitative split.
+- Worked example: solved symbolically first, conversions right, 36 kJ with 2 s.f. justified, and the reasonableness check is a real check.
+- Simulation: the code diff of 30460cd525 changes only drawing and decoration. `split()` implements P_a = ηP_o, E = Pt and arrows scaled 100·η px. Its limits (constant η, steady power, panel reflection) are stated in `model`.
+- koe-1 and koe-2: the initial values lie on the slider grids. The screenshots show simState at 60 kW / 40 W giving 600/150/450 kJ and 400/20/380 J. Each setup varies only t, and the measured keys exist.
+- Predictions: exactly one correct option each, at 25 % and 5 %, consistent with the sim's model values. Every distractor's feedback is right.
+- Checks: virhe, tarkistus-1, check-patteri and tarkistus-2 each have exactly one correct option or answer. The explain model answers and the exit ticket agree with the theory.
+- Scope: the lesson covers one device's efficiency, with no chain products, no heat-engine cycle and no Carnot limit (FY3 kept out).

@@ -373,6 +373,57 @@
           ]
         ]
       }
+    },
+    {
+      "id": "fy6-3-L2-09",
+      "level": 2,
+      "text": "Kuparisen jatkojohdon johdin on poikkipinta-alaltaan noin $1{,}5\\,\\text{mm}^2$ ja pituudeltaan noin $100\\,\\text{m}$. Se on yksi johdin yhteen suuntaan. Arvioi ensin päässä, minkä suuruusluokan resistanssi johtimella on.",
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "answer": "$10^{0}\\,\\Omega$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-3}\\,\\Omega$",
+          "feedback": "Tulos syntyy, jos $1\\,\\text{mm}^2$ muunnetaan $10^{-3}\\,\\text{m}^2$:ksi. Silloin $A = 1{,}5\\cdot10^{-3}\\,\\text{m}^2$ ja $R \\approx 1{,}1\\cdot10^{-3}\\,\\Omega$. Neliömillimetri on kuitenkin $(10^{-3}\\,\\text{m})^2 = 10^{-6}\\,\\text{m}^2$: pituusyksikön kerroin pitää korottaa toiseen potenssiin."
+        },
+        {
+          "text": "$10^{0}\\,\\Omega$",
+          "feedback": "Oikein: kaavalla $R = \\rho l : A$ ja arvoilla $\\rho \\approx 1{,}7\\cdot10^{-8}\\,\\Omega\\text{m}$, $l = 100\\,\\text{m}$, $A = 1{,}5\\cdot10^{-6}\\,\\text{m}^2$ saadaan $R \\approx 1\\,\\Omega$.",
+          "correct": true
+        },
+        {
+          "text": "$10^{2}\\,\\Omega$",
+          "feedback": "Tämä vaatisi alan $1{,}5\\cdot10^{-8}\\,\\text{m}^2$, eli $1\\,\\text{mm}^2 = 10^{-8}\\,\\text{m}^2$, jolloin $R \\approx 112\\,\\Omega$. Virhe syntyy, jos millimetri muunnetaan metreiksi kertoimella $10^{-4}$ eikä $10^{-3}$ ennen neliöintiä."
+        },
+        {
+          "text": "$10^{4}\\,\\Omega$",
+          "feedback": "Tämä vaatisi alan $1{,}5\\cdot10^{-10}\\,\\text{m}^2$, jolloin $R \\approx 1{,}1\\cdot10^{4}\\,\\Omega$. Silloin $1\\,\\text{mm}^2$ olisi $10^{-10}\\,\\text{m}^2$, ja langan paksuus olisi vain noin $10\\,\\mu\\text{m}$, hiusta ohuempi. Tavallisen jatkojohdon johdin on paljon paksumpi."
+        }
+      ],
+      "reason_prompt": "Mikä päättely tuottaa vastauksesi?",
+      "reasons": [
+        {
+          "text": "Metallin resistanssi on aina yhtä suuri kuin sen resistiivisyys $\\rho$, joten $R \\approx 10^{-8}\\,\\Omega$.",
+          "feedback": "Resistiivisyys $\\rho$ on aineen ominaisuus, ja sen yksikkö on $\\Omega\\text{m}$. Johtimen resistanssi on $R = \\rho l : A$, joten se riippuu myös pituudesta ja poikkipinta-alasta."
+        },
+        {
+          "text": "Resistanssi on $R = \\rho l : A$, ja alan $1{,}5\\,\\text{mm}^2 = 1{,}5\\cdot10^{-6}\\,\\text{m}^2$ muunnos metreiksi tehdään ennen laskua.",
+          "feedback": "Oikein: kaava $R = \\rho l : A$ ja ala neliömetreinä antavat suuruusluokan $10^{0}\\,\\Omega$.",
+          "correct": true
+        },
+        {
+          "text": "Resistanssi ei riipu johtimen pituudesta, vaan pelkästään aineesta ja paksuudesta.",
+          "feedback": "Pidempi johdin on kuin monta lyhyttä peräkkäin, joten resistanssi on suoraan verrannollinen pituuteen: $R = \\rho l : A$. Sata metriä vastustaa satakertaisesti yhteen metriin verrattuna."
+        },
+        {
+          "text": "Resistanssi lasketaan kaavalla $R = \\rho l : A$, kun $1\\,\\text{mm}^2$ otetaan arvona $10^{-3}\\,\\text{m}^2$.",
+          "feedback": "Kaava on oikea, mutta muunnos ei: $1\\,\\text{mm}^2 = (10^{-3}\\,\\text{m})^2$, eli $10^{-6}\\,\\text{m}^2$. Väärällä muunnoksella tulos olisi $10^{-3}\\,\\Omega$."
+        }
+      ]
     }
   ],
   "level3": [

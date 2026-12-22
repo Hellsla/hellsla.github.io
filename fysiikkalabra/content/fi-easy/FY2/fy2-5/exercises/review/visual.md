@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b8b4d9fcc99f9088
+CONTENT-HASH: 86f7d1dbadcfe8ae
 
 ## Blocking
 - none
@@ -8,7 +8,7 @@ CONTENT-HASH: b8b4d9fcc99f9088
 - none
 
 ## Checked
-- Delta (L3-04 d solution: fy2-5-open-exercises-L3-1280-6 opened; the pellet mass, 3313,5 kg, and the difference row 4023,5 kg - 3313,5 kg = 710,0 kg now agree; rows align at =, units upright, answer and reasonableness blocks intact); the exercise set has no shots folder of its own, so the lesson's current captures of the same page were used.
+- Delta fy2-5-L1-10 (feedback and solution re-set): fy2-5-open-exercises-1280-9.png. "Tarkempi lasku" now one chain with ≈, "tuhansia megajoulea" and the 159 l barrel line read correctly, Järkevyys block set apart, stacked units legible, no clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

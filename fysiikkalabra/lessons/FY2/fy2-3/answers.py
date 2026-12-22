@@ -1,7 +1,12 @@
 """Every answer in exercises.json for fy2-3, computed from the task data (python -I answers.py).
 Model: P = E : t, E = P t; 1 kWh = 1000 W · 3600 s = 3 600 000 J; a year has 365 · 24 h = 8760 h; price 20 snt/kWh = 0,20 €/kWh.
 Prints {exercise id: number} as JSON on the last line; the lint and the gate compare it with exercises.json."""
-import json
+import json, math
+
+
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+
 
 KWH = 1000 * 3600            # J per kWh
 YEAR_H = 365 * 24            # h per year
@@ -36,4 +41,7 @@ a["fy2-3-L1-09"] = 5.0 * 735.5 * 30 * 60 / 1e6     # 5,0 hp · 735,5 W/hp (MAFY)
 a["fy2-3-L1-10"] = ((120e3 - 60e3) / (80 - 40)) / (40e3 / 80)   # read off fy2-3/graph-ab: A (40 s; 60 kJ),(80 s; 120 kJ) -> 1500 W; B (80 s; 40 kJ) -> 500 W; ratio 3,0
 E_a4 = 2.0 * 4                                          # E = P dt = 2,0 kW · 4 h = 8,0 kWh (the four hours are exact)
 a["fy2-3-L3-06"] = -5.0 * E_a4                          # cost at -5,0 snt/kWh: -40 snt (part b; at +15 snt/kWh 120 snt; Vaasan sahko margin 0,41 snt/kWh · 8,0 kWh = 3,28 snt)
+# fy2-3-L2-09 (order-of-magnitude task, no printed key): P = dE / dt, 10 MJ per day; reference and defensible extremes (R1, R2)
+ref = 10e6 / 86400;  lo = 8e6 / 86400;  hi = 12e6 / 86400   # 116 W; 93...139 W (daily intake 8...12 MJ; the day 24 h = 86 400 s is exact)
+assert decade(lo) == decade(ref) == decade(hi) == 2 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

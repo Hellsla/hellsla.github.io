@@ -333,6 +333,27 @@ b) Klo 10:00: $m = 15{,}0\,\text{g/kWh} \cdot 10\,\text{kWh} = 150\,\text{g}$
 
 c) Tuulivoimalassa ei polteta polttoainetta, joten sen päästö käytön aikana on käytännössä nolla (koko elinkaarenkin päästökerroin on vain $11\text{–}12\,\text{g/kWh}$). Fingridin arvio ei ole elinkaariarvio. Siksi mitä suurempi osa sähköstä on tuulta, sitä pienempi on keskimääräinen päästöarvio $e$. Kolmesta hetkestä näkee yhteyden mutta ei kaikkia syitä, koska arvio on koko tuotannon ja tuonnin keskiarvo.
 
+## fy2-8-L2-12
+**Kysytty:** maakaasun massan $m$ suuruusluokka, jonka omakotitalo polttaa vuodessa.
+
+**Periaate:** Kun polttoaine palaa, siitä vapautuu energia $E = Hm$. Kattila saa siitä lämmöksi vain osan. Hyötysuhde $\eta$ kertoo, kuinka suuri osa energiasta menee hyötykäyttöön: $\eta = \tfrac{E_\text{hyöty}}{E}$. Polttoaineen energia on siis suurempi kuin talon tarvitsema lämpö.
+
+**Mallivastaus:** Massa arvioidaan tarvittavasta lämmöstä, hyötysuhteesta ja lämpöarvosta.
+
+**Oletukset.** Lämmöntarve $20\,000\,\text{kWh}$, hyötysuhde $90\,\%$ ja $H = 47\,\text{MJ/kg}$ (MAFY, polttoaineiden lämpöarvoja) on annettu. Omakotitalon lämmöntarve vuodessa on tyypillisesti $15\,000\ldots25\,000\,\text{kWh}$. Kaasukattilan hyötysuhde on tyypillisesti $85\ldots95\,\%$. Siksi lasketaan myös näillä ääriarvoilla.
+
+**Muunnos.** Koska $1\,\text{kW}\cdot 3600\,\text{s}$ on $3{,}6\,\text{MJ}$, pätee $1\,\text{kWh} = 3{,}6\,\text{MJ}$. Siis hyötyenergia on $20\,000 \cdot 3{,}6\,\text{MJ}$, eli $E_\text{hyöty} = 72\,000\,\text{MJ}$.
+
+**Kaava symbolein.** $\eta = \tfrac{E_\text{hyöty}}{E}$ ja $E = Hm$, joten $m = \tfrac{E_\text{hyöty}}{\eta H}$.
+
+**Arvio päässä.** $E_\text{hyöty} \approx 7\cdot10^{4}\,\text{MJ}$, $\eta \approx 1$ ja $H \approx 50\,\text{MJ/kg}$ antavat $m \approx 1{,}4\cdot10^{3}\,\text{kg}$, siis $10^{3}\,\text{kg}$.
+
+**Tarkempi lasku.** $E = \dfrac{72\,000\,\text{MJ}}{0{,}90} = 80\,000\,\text{MJ}$ ja $m = \dfrac{80\,000\,\text{MJ}}{47\,\text{MJ/kg}} = 1702\,\text{kg}$, siis $1{,}7\cdot10^{3}\,\text{kg}$. Kerroin $1{,}7$ on selvästi alle $3$, joten suuruusluokka on $10^{3}\,\text{kg}$.
+
+**Vastaus:** $10^{3}\,\text{kg}$.
+
+**Järkevyys:** Eri oletuksilla ($15\,000\ldots25\,000\,\text{kWh}$, $\eta = 85\ldots95\,\%$) massa on $1{,}2\cdot10^{3}\ldots2{,}3\cdot10^{3}\,\text{kg}$. Suuruusluokka on aina sama. Tulos on järkevä: yksi kilogramma kaasua antaa noin $13\,\text{kWh}$ energiaa ($47 : 3{,}6$). Siksi talon vuoden lämmitykseen tarvitaan noin tuhat kiloa.
+
 ## fy2-8-L3-06
 **Annettu:** päästökertoimet $e$ vuosina $2000$ ja $2025$: Suomi $246{,}82$ ja $57{,}47\,\text{g/kWh}$, Puola $954{,}6$ ja $588{,}6\,\text{g/kWh}$, Tanska $627{,}89$ ja $114{,}41\,\text{g/kWh}$, sekä hiilen, ydinvoiman ja tuulivoiman osuudet (taulukosta, Our World in Data / Ember, luettu 16. marraskuuta 2026)
 **Kysytty:** a) muutos $\Delta e$ yksikössä $\text{g/kWh}$ kussakin maassa; b) suhteellinen muutos prosentteina (vastauskenttään Suomi); c) selitys tuotantoosuuksien avulla; d) mitä elinkaaren päästöt tarkoittavat ja miksi pelkkä voimalaitoksen päästö johtaa harhaan; e) väitteen arviointi

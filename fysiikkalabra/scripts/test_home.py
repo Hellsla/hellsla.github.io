@@ -105,7 +105,7 @@ for lang in i18n.languages():
         mod = (out / f"{code}.html").read_text()
         hrefs = [h for h in re.findall(r'<li class="live[^"]*">.*?<a href="([^"]+)"', mod) if "kasitteet.html" not in h]   # the card links: below
         expect(f"{lang} {code}: the module page links {done} lessons, each published (two clicks)",
-               len([h for h in hrefs if not h.endswith(("-sovella.html", "-koe.html"))]) == done and all((out / h).is_file() for h in hrefs), hrefs)
+               len([h for h in hrefs if not h.endswith(("-sovella.html", "-koe.html", "-rutiinit.html"))]) == done and all((out / h).is_file() for h in hrefs), hrefs)
         cards = re.findall(r'<li class="live ch-card">(.*?)</li>', mod, re.S)   # chapter cards (teacher 2026-11-03, "Ruukkikortit")
         expect(f"{lang} {code}: every published chapter is a card with one link, its opening illustration and its Miksi question",
                len(cards) == done and all(len(re.findall(r"<a ", c)) == 1 and 'class="ch-img"><svg aria-hidden="true"' in c and 'class="ch-why"' in c for c in cards),
@@ -231,7 +231,7 @@ for lang in i18n.languages():
                 uc = re.search(r'<ol class="lessons ch-cards" id="unit-cards">(.*?)</ol>', pg, re.S)
                 live = re.findall(r'<li class="live ch-card">(.*?)</li>', uc.group(1), re.S) if uc else []
                 expect(f"{lang} {code}: one section per chapter, its heading without the question (teacher 2026-11-08)", uc and uc.group(1).count('class="ch-theme"') == len(local[code]["chapters"]) and 'class="ch-theme-q"' not in uc.group(1))
-                crows = re.findall(r'<li class="ch-theme-row"><h3 class="ch-theme"[^>]*>(\d+) · [^<]+</h3><span class="ch-range">(\d+)[^<]*</span></li>(.*?)(?=<li class="ch-theme-row"|$)', uc.group(1) if uc else "", re.S)
+                crows = re.findall(r'<li class="ch-theme-row"><h3 class="ch-theme"[^>]*>(\d+) · [^<]+</h3><span class="ch-range">(\d+)[^<]*</span>(?:<div class="ch-intro".*?</div>)?</li>(.*?)(?=<li class="ch-theme-row"|$)', uc.group(1) if uc else "", re.S)
                 expect(f"{lang} {code}: each chapter is a row of its own before its units, in order, with their count (teacher 2026-11-10)",
                        [int(k) for k, _, _ in crows] == list(range(1, len(local[code]["chapters"]) + 1))
                        and [int(n) for _, n, _ in crows] == [len(ch["units"]) for ch in local[code]["chapters"]]
@@ -321,7 +321,11 @@ for lang in i18n.languages():
     expect(f"{lang}: every page links to {booklets.PAGE} in its header", not no_bk, no_bk[:10])
     bp = (out / booklets.PAGE).read_text() if (out / booklets.PAGE).is_file() else ""
     want_bk = booklets.books(lang)
-    got_bk = re.findall(r'<a class="booklet-get" href="(?:\.\./)?vihkot/([^"]+)" download', bp)   # one copy of the PDFs, site/vihkot/
+    rv = booklets.review(lang)
+    got_all = re.findall(r'<a class="booklet-get" href="(?:\.\./)?vihkot/([^"]+)" download', bp)   # one copy of the PDFs, site/vihkot/
+    # Kertausvihko (work queue 100, teacher 2026-12-17): the finished A4 file, Finnish page only, listed after the course books
+    expect(f"{lang} {booklets.PAGE}: the Kertausvihko {'is' if rv else 'is not'} listed", (got_all[-1:] == [rv["file"]]) if rv else ("booklet-review" not in bp), got_all[-1:])
+    got_bk = [n for n in got_all if not rv or n != rv["file"]]
     want_names = [booklets.name(e["course"], e["lang"], e["part"]) for _, e, _ in want_bk]
     expect(f"{lang} {booklets.PAGE}: the parts {want_names} in course and part order, each with its A5 file (no stapling-file button, B 313)", got_bk == want_names, got_bk)
     missing = [n for n in got_bk if not (SITE / booklets.PUBLISHED / n).is_file()]
@@ -445,16 +449,17 @@ with sync_playwright() as pw:
                     pg.click(".bank-reset"); pg.wait_for_timeout(30)
                     back = pg.evaluate("document.querySelectorAll('.bank-item:not([hidden])').length")
                     expect(f"{lang}/{name} at {w} px: the bank filters without reloading and 'show all' brings all {total} back", hidden and back == total, (hidden, back))
-                if name == "yo-sekoitin.html" and w == 390:     # the task mixer: filters in place, a random pick of three, reset
+                if name == "yo-sekoitin.html" and w == 390:     # the task mixer: filters in place, a random pick of three, reset (the library, 69.4: the list waits for a search; test_kirjasto.py checks the rest)
+                    lazy = pg.query_selector("#bank-prompt") is not None
                     total = pg.evaluate("document.querySelectorAll('.bank-item').length")
-                    pg.click("[data-random]"); pg.wait_for_timeout(30)
+                    pg.click("[data-random]"); pg.wait_for_timeout(300)
                     pick = pg.evaluate("document.querySelectorAll('.bank-item:not([hidden])').length")
-                    pg.click("button[type=reset]"); pg.wait_for_timeout(30)
+                    pg.click("button[type=reset]"); pg.wait_for_timeout(100)
                     back = pg.evaluate("document.querySelectorAll('.bank-item:not([hidden])').length")
                     links = pg.evaluate("[...document.querySelectorAll('.bank-item a')].map(a => a.getAttribute('href'))")
                     missing = [h for h in links if not (base / h.split("#")[0]).is_file()]
-                    expect(f"{lang}/yo-sekoitin at {w} px: {total} tasks, a random pick shows {min(3, total)}, 'show all' brings all back, every link reaches a page",
-                           total > 0 and pick == min(3, total) and back == total and not missing, (total, pick, back, missing[:3]))
+                    expect(f"{lang}/yo-sekoitin at {w} px: {total} tasks, a random pick shows {min(3, total)}, 'show all' brings " + ("the first 10 of the whole library back" if lazy else "all back") + ", every link reaches a page",
+                           total > 0 and pick == min(3, total) and back == (min(10, total) if lazy else total) and not missing, (total, pick, back, missing[:3]))
                 if name == "index.html" and (w, hgt) == (1440, 900):   # B 287 K1: the page may scroll; the first screen shows the large tile and every module
                     fs = pg.evaluate("[document.querySelector('.tile-start').getBoundingClientRect().top, Math.max(...[...document.querySelectorAll('.tiles:not(.local-tiles) .tile')].map(e => e.getBoundingClientRect().bottom))]")
                     expect(f"{lang}: at {w} x {hgt} the large tile and every module's tile are in the first screen ({round(fs[1])} px)", fs[0] > 0 and fs[1] <= hgt, fs)

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ae54749381545bc8
+CONTENT-HASH: 61f780b944ff6bd7
+SCOPE: delta added-exercise from ae54749381545bc8 base 267855b7335a
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md Formula blocks — in aligned blocks of several equations the right-aligned left sides give a stepped look (equals signs are in one column, which is correct); optional only.
+- [Minor] closer calculation — "The factor 4.9" is in text font while "3" is maths; set both as maths.
 
 ## Checked
-- 1280 px captures with every solution open: fy7-12-open-exercises-1280-2 (12-2, three-row Formula block). Sampled only; not every changed block was opened. Changed Formula block renders as an aligned display block in a white box, equals signs in one column, fractions and units upright, no clipping, order Formula, Conversions, Substitution intact.
-- No 390 px exercise captures in the packet; relied on check_layout results.
+- Delta: added exercise fy7-12-L2-10 (order of magnitude), solution and feedback. Opened at full size: fy7-12-open-exercises-L2-1280-13. KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

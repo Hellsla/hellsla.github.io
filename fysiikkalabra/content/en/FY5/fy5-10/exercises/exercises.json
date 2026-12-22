@@ -305,6 +305,57 @@
       "answer": 0.5,
       "unit": "s",
       "tolerance": 0.02
+    },
+    {
+      "id": "fy5-10-L2-09",
+      "level": 2,
+      "kind": [
+        "model",
+        "reasoning"
+      ],
+      "text": "A person hears sound whose frequency is about $20\\,\\text{Hz}$ to $20\\,\\text{kHz}$. The speed of sound in air at $20\\,{}^\\circ\\text{C}$ is $343.4\\,\\text{m/s}$.\n\nEstimate in your head first the order of magnitude of the wavelength of the lowest audible sound, whose frequency is $20\\,\\text{Hz}$.",
+      "answer": "$10^{1}\\,\\text{m}$",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "$10^{-2}\\,\\text{m}$",
+          "feedback": "This is the wavelength of the highest audible sound: $\\lambda \\approx 1.7 \\cdot 10^{-2}\\,\\text{m}$. The task asks for the lowest sound, whose wavelength is much longer."
+        },
+        {
+          "text": "$10^{-1}\\,\\text{m}$",
+          "feedback": "This comes from dividing the frequency by the speed: $20\\,\\text{Hz} : 343.4\\,\\text{m/s} \\approx 0.058$. It is the wrong way round, and its unit is not the metre. The wavelength is the speed divided by the frequency."
+        },
+        {
+          "text": "$10^{1}\\,\\text{m}$",
+          "feedback": "Correct: $\\lambda = v/f \\approx 17\\,\\text{m}$, about ten metres.",
+          "correct": true
+        },
+        {
+          "text": "$10^{4}\\,\\text{m}$",
+          "feedback": "This comes from multiplying the speed by the frequency: $\\lambda \\approx 6.9 \\cdot 10^{3}\\,\\text{m}$. A product like that does not have the unit of a wavelength, and a wavelength of thousands of metres is not an audible room sound."
+        }
+      ],
+      "reason_prompt": "Which reasoning gives your answer?",
+      "reasons": [
+        {
+          "text": "The wavelength is the speed divided by the frequency, so a small frequency gives a long wavelength.",
+          "feedback": "Correct: $\\lambda = v/f$, so when the frequency is small the wavelength is large, and a low sound is a long wave.",
+          "correct": true
+        },
+        {
+          "text": "The wavelength is the speed times the frequency, so a low frequency gives a short wavelength.",
+          "feedback": "This turns the dependence around: the fundamental equation $v = f\\lambda$ gives $\\lambda = v/f$, not $vf$. The speed is constant, so the wavelength grows as the frequency falls."
+        },
+        {
+          "text": "A low sound is quiet and small, so its wave is short.",
+          "feedback": "Pitch and loudness are different things, and the size of a wave does not depend on loudness. The wavelength is set by the ratio $v/f$, and at a low frequency it is long."
+        },
+        {
+          "text": "Sound always travels at the same speed in air, so the wavelength is the same at every frequency.",
+          "feedback": "The speed is the same but the wavelength is not: $\\lambda = v/f$ changes with the frequency. The frequencies $20\\,\\text{Hz}$ and $20\\,\\text{kHz}$ give wavelengths $17\\,\\text{m}$ and $1.7\\,\\text{cm}$."
+        }
+      ]
     }
   ],
   "level3": [

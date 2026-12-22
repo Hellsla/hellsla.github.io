@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 45fdfdfb9c1b9d20
-none
-
+CONTENT-HASH: 98a3c515ae84860f
+SCOPE: delta added-exercise from 45fdfdfb9c1b9d20 base 16be6589b711
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] fy5-6-L1-12 — the second chain uses $g$ for the field strength then $F = mg$; fine, but the estimate line "7·6·7 : 16" is dense; consider a short aligned chain.
 
 ## Checked
-- Delta (Kaava steps as aligned symbolic chains, ΣF = m a_n start). Opened fy5-6 open-exercises-1280-1 (6-2, formula unchanged), L2-1280-8 (6-19, new chain with stacked fractions and roots), L3-1280-7 (mass from the exoplanet data, answer and reasonableness).
-- Equals signs align, one step per row, no clipping or overflow; the 6-19 figure caption, units and labels unchanged and readable. Figure radat is teacher-approved (carry). Longest chains (eight rows) not opened separately.
+- Opened fy5-6 open-exercises-1280-12 and -13 (6-12 task, feedback, full solution). Chains aligned, first row starts with the quantity, all numbers with LaTeX units, no overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+<g stroke="var(--kr-navy,#012169)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M40 30V250H450"/><path d="M60 170L100 150L140 172L180 146L220 160L250 52L280 156L320 140L360 164L400 148L440 158" stroke-width="5"/>
+<circle cx="250" cy="52" r="12" fill="var(--kr-pink,#FCA5C7)"/><path d="M40 110H450" stroke-dasharray="8 8"/>
+</g>
+</svg>

@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2c605c04d3acc48c
+CONTENT-HASH: a8592792fd1267e6
 
+Delta review of the changed tasks under B 312; the rest not re-judged.
 ## Blocking
-
+None.
 ## Polish
-- [Minor] sovella s8 b Sijoitus — the last row "$\theta_0 = 0 - 273{,}15 = -273{,}15\,{}^\circ\text{C}$" has a bare number in the first step; "$0\,\text{K} - 273{,}15\,\text{K}$" would show the unit — add the unit in the first step.
-
+- [Minor] s8 b: criteria "calculation" and "units_precision" both show $\theta_0 \approx -273\,{}^\circ\text{C}$ (calculation also gives it without the approximation sign); symbols $p_1, T_1, k, T_0, \theta_0$ are used consistently, no symbol serves two quantities.
 ## Checked
-- Round 4 delta: the s8 b "Sijoitus" block, opened at 360 px and 390 px (own captures of the built fi-easy page with every solution open, 2x scale). All five rows (k fraction, = 0,25 kPa/K, p_1/k, T_0, theta_0) fit inside the card at both widths. The equals signs are in one column, nothing is clipped, and the block has no overflow (measured: no element right of the viewport).
-- Contact-free spot check of the earlier Sovella tiles (stage-sovella-390-9, -10, -11): layout unchanged, nothing clipped. The earlier PASS still holds for everything else, since the diff touched only this row.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- Changed criteria of s8 a-c and s9 a (fi-easy): all numbers carry units in LaTeX, \textsf{l}, thin spaces, decimal separator right for the language, formulas well-formed.
+- Wording of the [NEW/CHANGED] criteria matches across the three language versions.

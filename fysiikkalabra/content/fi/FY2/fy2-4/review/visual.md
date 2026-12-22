@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ad36d53a5db494a3
+CONTENT-HASH: 79d96816f2860c14
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] lesson.md "Hyötysuhde kertoo hyödyn osuuden" — the paragraph runs about 130 words with several ideas (definition, upper limit, examples, heater) — split before "Kun laitteen hyöty on muuta kuin lämpöä" (not a new problem of this delta).
-- [Minor] inquiry.json koe 2 intro — "Ennuste 2 koskee hehkulampun hyötysuhdetta." repeats "Testaa ennuste 2" two sentences earlier — drop it.
+- [Minor] sim canvas, kettle state — the label "$P_\text{h} = 200\,\text{W}$ (lämpö)" looks slightly wider spaced than "1,8 kW" on the same canvas; check that fP gives the same thin space everywhere (not caused by this diff).
+- [Minor] the motor and LED states are not in the standard captures (only the lamp is); I looked at them only through my own renders of the preview, so the capture set could include a second device.
 
 ## Checked
-- fy2-4-stage-ennusta-390.png and fy2-4-open-ennusta-1280.png (rewritten Ennuste 2 with four options; rows whole, % in LaTeX, no clipping), fy2-4-exp-koe-2-390-1.png (new intro text, sim figure and readout consistent with 40 W, 5 %, 2 W, 38 W), fy2-4-theory-1280-1.png (Ydinajatus with the lämpöenergiaksi wording, figure beside, Hyötysuhde paragraph and table).
-- The remaining diff (lämmöksi → lämpöenergiaksi in prior, feedback, criteria; model answer "tehot summautuvat") is read in source: FY2 keeps MAOL's lämpöenergia; fluent, units in LaTeX.
+- review/shots/fy2-4-sim-390.png and fy2-4-lab-1280.png (lamp): new light card, soft shadows, chevrons inside the arrows, glowing bulb; labels (LaTeX, in colour), readout, controls and closed boxes intact, no clipping or overflow at 390 or 1280 px.
+- My own 1280 px renders of the canvas from preview/fy2-4.html for the kettle, car engine and solar panel (the motor and LED states were not opened): arrow widths still proportional to power (kettle: wide green, thin orange), colours still carry the meaning (grey in, green useful, orange loss), chevrons point along the flow, device icons clear and not cluttered, labels do not collide with the shading.
+- Diff read: the visual redesign, the language-aware decimal sign (Finnish output unchanged) and the comments; no text or figure outside the canvas changed.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

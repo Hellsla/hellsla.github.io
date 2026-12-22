@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 66cbf9bb521d16b8
-SCOPE: delta md-paragraphs,reflow,typography from bf6889e7af52c433 base 5b3ca4f
+CONTENT-HASH: c75ece6b0157834e
+SCOPE: delta added-exercise from 66cbf9bb521d16b8 base 59cea5741c08
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- solutions.md L2-07 Vastaus: "epätarkin yhteenlaskettava" is jargon (carried over); fix: "Summa annetaan yhden desimaalin tarkkuudella, kuten heikoin luku."
+- L1-10 resembles L2-02 and L1-08 (electron count); the estimate-first step is new, so acceptable. Not marked core, and the page shows 'core' first only for marked ones.
 
 ## Checked
-- Every Kaava step now opens from the basic equation (I = Q/t, U = E/Q, Q = Ne) and then rearranges, in aligned rows; the order is principle, then derived form, then substitution.
-- L3-04 and L3-06 chains (E = UQ, Q = It, sums) follow in logical order and agree with the Sijoitus rows.
-- Long answers in L1-05, L1-06, L1-07, L2-06 and L2-07 are split into short paragraphs; no content lost.
-- Task text, figures and numbers unchanged.
+- Wrong choices are real slips: 10 uA (prefix), 1 mA (decimal slip), 1 A (6,2e18 per coulomb); each feedback computes N and rounds correctly (6,2 > 3).
+- Solution has Kysytty, Periaate, assumptions, symbols, head estimate, exact step, sanity range 9,5-10,5 mA: followable.
+- Level 1 fits: Q = It then N = Q : e, both in the lesson; estimate-first is new but small.
+- fi-easy: same numbers as fi, sentences shorter, one idea per sentence; clearer than fi.
+- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.

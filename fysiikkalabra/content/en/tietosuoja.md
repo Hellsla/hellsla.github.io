@@ -8,11 +8,17 @@ So that your work is not lost when you close the page, Ruukkilabra saves some th
 
 On the FY9 review course the browser also records which tasks you have tried, whether an attempt was right, close or wrong, how many hints you opened and the points you gave your own answer. This record stays in this device's browser only. It contains no name and none of the text you wrote, and it is not sent anywhere.
 
+Routine practice counters: the browser keeps only how many routine tasks you have tried and how many were right the first time (right and tried, no answers). The counters stay in this device's browser and are not sent anywhere. You can remove them with the button Clear routine practice data on the routine practice page.
+
 Ruukkilabra does not send this data automatically to your teacher or anywhere else, and your teacher cannot see it in your browser.
 
 As a backup you can save all the work in this browser to one file on your device and open it on another device. The file holds the work of every module (solutions and answers, self-assessments, the times of tasks counted as done, the FY9 task record) as well as concept card progress and the chapter opened last, and a checksum. It has no name, no contact details and no read-aloud settings. This file is not a submission: the teacher's grading page does not accept it, and you submit work with the module's own work file.
 
 <div class="work-tools" id="kaikki-tyo" hidden></div>
+
+Moving your progress: in a module's progress area (Show progress) and on this page you can download only your progress as a backup, or move it to another device and import it there. The file holds only the stages and tasks you have done, self-assessments, concept cards, routine counters and, on FY9, the Coach records, goal and revision path. It holds none of the solutions or answers you wrote, no name and no device information. The file is made and opened only in your browser and is not sent anywhere. The file is not encrypted and contains your own data, so keep it safe. An import merges the data with this browser's data and removes nothing; before it the browser saves a restore point of this browser's data (key ruukkilabra:palautuspiste), which the button Undo the last import brings back. Tasks that another device marked as done are remembered in the key ruukkilabra:tuotu.
+
+<div id="siirto-host"></div>
 
 ## The work file
 

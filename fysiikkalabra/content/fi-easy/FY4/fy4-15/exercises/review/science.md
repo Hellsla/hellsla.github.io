@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 775b15e10f821e0e
-
+CONTENT-HASH: 24b0740e94848305
+SCOPE: delta added-exercise from 775b15e10f821e0e base 59cea5741c08
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-15/exercises/solutions.md (wind Kaava steps @@ -63, -93, -103, -172, -184, -234) — one sentence chains six formulas with "ja … joten … joten …", and the area is appended after the result ("…$= \tfrac12\eta\rho A v^3$, $A = \pi r^2$, josta …"); for S2 readers split it: the reference power, then the efficiency, then the area.
-- solutions.md (@@ -93 and -103, ratio tasks) — the cancellation assumes $\eta$ (and $\rho$, $A$ or $v$) the same in both cases; the Kaava step could say so in four words ("kun $\eta$ ja $A$ pysyvät samoina"), as the brief's lesson does for the cube law.
-- solutions.md (@@ -83, -158) — $t$ in $m = \rho Q t$ and in $E = Pt$ is the same span here, but the chain does not say it; "sama aika $t$" would avoid a doubt.
-- Earlier polish (answers.py L2-01 comment 96,56) still open; not part of this change.
 
 ## Checked
-- Hash 775b15e10f821e0e at the start and the end; since 062f457c28^ only `**Kaava:**` lines of solutions.md changed (numbers, answers, tolerances, tasks, ids, exercises.json, answers.py unchanged).
-- Hydro chain: $E_\text{p} = mgh$, $m = \rho Q t$, $P_\text{o} = E_\text{p}/t = \rho Q g h$, $\eta = P/P_\text{o}$ → $P = \eta\rho Q g h$: the brief's derivation, assumption of small kinetic energy unchanged from the lesson.
-- Wind chain: $m = \rho A v t$, $E_\text{k} = \tfrac12 mv^2$, $P_\text{tuuli} = \tfrac12\rho A v^3$, $\eta = P/P_\text{tuuli}$ → $P = \tfrac12\eta\rho A v^3$; $\eta$ defined against the undisturbed-wind reference power, as the brief says.
-- Rearrangements right: $Q = P/(\eta\rho g h)$, $\eta = 2P/(\rho A v^3)$, $\eta = 2k/(\rho A)$ with $k = P/v^3$, $E = \eta\rho g h(\sum Q)t$, $P = \tfrac12\eta\rho\pi r^2 v^3$.
-- Every Sijoitus substitutes into the last symbolic form; no number changed.
-- Notation as in the brief ($P_\text{o}$, $P_\text{tuuli}$, $\eta$).
-- Captures: none opened (fi-easy judged from text and the packet).
+- Hash 24b0740e94848305 at the start and the end; only fy4-15-L2-11 judged (delta: added exercise).
+- Model: mass flow $\rho A v$, power $\tfrac12(\rho A v)v^2 = \tfrac12\rho A v^3$, which is the brief's $P_\text{tuuli}$ (the undisturbed-wind reference power). $A = 1\,\text{m}^2$ with the flow perpendicular is stated in Oletukset.
+- My recomputation: $v = 13.89\,\text{m/s}$, $P = 1728\,\text{W}$, so $10^{3}\,\text{W}$ (mantissa 1.7 < 3). The range 45…55 km/h gives $1.26\cdot10^{3}…2.30\cdot10^{3}\,\text{W}$; the head estimate gives $1.77\cdot10^{3}$. All match the text.
+- Distractors: $v^1$ gives 8.96 W ($10^{1}$), $v^2$ gives 124 N ($10^{2}$; correctly called a force) and km/h unconverted gives $8.06\cdot10^{4}\,\text{W}$ ($10^{5}$, $3.6^3 \approx 47$). Each is really wrong with correct feedback; exactly one choice is correct.
+- Reasons: one correct. The feedback on the other three is right in its physics and numbers.
+- The task text defines the order of magnitude as the nearest power of ten; the feedback's factor-3 rule agrees with that (6.2 and 1.7 are far from the boundary, and answers.py asserts this).
+- $\rho = 1{,}29\,\text{kg/m}^3$ (MAFY) is given in the task even though the brief uses about 1,25. This is consistent with L1-09 and does not change the decade. The efficiency 0,4…0,5 agrees with the brief's Tiivistelmä (alle 50 %).
+- answers.py asserts pass; its numbers match the translation (same numbers and powers of ten as the Finnish set).
+- Solution complete: Kysytty, Periaate, Oletukset, Muunnokset, Kaava, estimate, closer calculation, Vastaus, Järkevyys.

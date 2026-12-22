@@ -50,4 +50,10 @@ L2_09_dlam_pct = (L2_09_lam432 / L2_09_lam440 - 1) * 100  # 1,852 % -> 1,9 % lon
 L2_09_semitone_share = L2_09_df / (440 - 415)             # 8 Hz : 25 Hz = 0,32, about a third of a semitone (article: 415 Hz)
 L2_09_check = 0.794 * 432                                 # 343,0 m/s back from the rounded wavelength
 a["fy5-14-L2-09"] = L2_09_lam432
+# fy5-14-L1-11 (order-of-magnitude task, no printed key): λ = v/f, f = 2,0 kHz, v = 343,4 m/s; defensible extremes v = 331...343,4 m/s (R1, R2)
+import math
+def mant(x): return x / 10 ** math.floor(math.log10(x))
+def decade(x): n = math.floor(math.log10(x)); return n if mant(x) < 3 else n + 1
+ref = 343.4 / 2000.0;  lo = 331.0 / 2000.0;  hi = 343.4 / 2000.0   # 0,1717 m; 0,1655...0,1717 m
+assert decade(lo) == decade(ref) == decade(hi) == -1 and not 2.5 <= mant(ref) < 3.5
 print(json.dumps({k: round(v, 6) for k, v in a.items()}))

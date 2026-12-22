@@ -296,9 +296,45 @@ def ex_graph_car():
     return f.svg()
 
 
+# --- chapter prediction 1: four (I, U) graphs of a new AA battery, same axes ---------------------------------------
+OPT_I = [0.25 * k for k in range(1, 9)]
+OPT_SHAPES = {
+    "flat": ("tasaisesti vaakasuoralla suoralla, napajännite ei muutu virran kasvaessa",
+             lambda i: 1.5),
+    "line-down": ("tasaisesti laskevalla suoralla, napajännite pienenee saman verran jokaista virran lisäampeeria kohti",
+                  lambda i: 1.5 - 0.3 * i),
+    "rise": ("nousevalla suoralla, napajännite kasvaa virran kasvaessa",
+             lambda i: 1.0 + 0.2 * i),
+    "cliff": ("käyrällä, joka laskee ensin hitaasti ja sitten yhä jyrkemmin, ja pisteet päättyvät äkkiä suurimman virran kohdalla",
+              lambda i: 1.5 - 0.1 * i - 0.06 * i ** 4),
+}
+
+
+def _opt_graph(key):
+    desc, fn = OPT_SHAPES[key]
+    f = new("fy68-opt-" + key, 360, "Kuvaaja mittakaavassa: uuden AA-pariston napajännite U voltteina virran I funktiona ampeereina, "
+            "kun virtaa kasvatetaan vaiheittain. Vaaka-akselilla virta 0:sta 2,5 ampeeriin, pystyakselilla jännite 0:sta 1,8 volttiin. "
+            "Mitatut pisteet ovat " + desc + ".")
+    ax = Axes(f, (96, 290), (500, 66), x=(0, 2.5), y=(0, 1.8), xticks=[0.5 * k for k in range(1, 6)],
+              yticks=[0.3 * k for k in range(1, 7)], xlabel=r"I\ (\text{A})", ylabel=r"U\ (\text{V})",
+              xfmt=lambda v: fi(v, 1), yfmt=lambda v: fi(v, 1) if round(v * 10) % 6 == 0 else "")
+    pts = [(i, fn(i)) for i in OPT_I]
+    ax.line(pts, POT, 2)
+    for i, u in pts:
+        ax.point(i, u, INK, 6)
+    return f.svg()
+
+
+def opt_flat(): return _opt_graph("flat")
+def opt_line_down(): return _opt_graph("line-down")
+def opt_rise(): return _opt_graph("rise")
+def opt_cliff(): return _opt_graph("cliff")
+
+
 FIGURES = {"hero": hero, "model": model, "potential": potential, "ui-graph": ui_graph, "connections": connections,
            "ex-graph": ex_graph, "check-graph": check_graph,
-           "ex-graph-car": ex_graph_car}
+           "ex-graph-car": ex_graph_car, "opt-flat": opt_flat, "opt-line-down": opt_line_down, "opt-rise": opt_rise,
+           "opt-cliff": opt_cliff}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "model": "safe: the model of a battery (E and R_s inside a dashed outline) with a load R and a voltmeter across the terminals",
@@ -308,4 +344,8 @@ REUSE = {
     "ex-graph": "safe: four model (I, U) points of a 4,5 V battery and their line extended to both axes, no intercepts written",
     "check-graph": "safe: five (I, U) points of a 9 V battery with scatter and a fitted line, no slope or intercept written",
     "ex-graph-car": "safe: five (I, U) points of a car battery and the line through them over the data only, no intercepts or slope written",
+    "opt-flat": "safe: one option of prediction 1 (four (I, U) graphs of a new AA battery on identical axes), no verdict",
+    "opt-line-down": "reveals: the right option of prediction 1 (the (I, U) points of a battery fall on a straight line)",
+    "opt-rise": "safe: one option of prediction 1 (four (I, U) graphs of a new AA battery on identical axes), no verdict",
+    "opt-cliff": "safe: one option of prediction 1 (four (I, U) graphs of a new AA battery on identical axes), no verdict",
 }

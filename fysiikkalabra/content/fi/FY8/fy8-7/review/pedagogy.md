@@ -1,21 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: d783013350327a0b
+CONTENT-HASH: c45d0a50e7994863
 
 ## Blocking
 
 ## Polish
-- inquiry.json johtopaatos `model` — the model answer cites "valinnaisen kokeen 3", but the explain item is `after` koe-1 and koe-2 only, and its prompt and criteria never ask about mirrors. A student who skipped koe-3 meets an unexplained claim. Fix: drop the sentence from the model answer, or add koe-3 to `after` and a criterion on mirrors.
-- inquiry.json hook/herata — the opening question asks why the beam is narrow and monochromatic, but the core investigation (koe-1, koe-2) covers only threshold and inversion. Narrowness is met only in the Teoria text on mirrors; the reflect item that returns to the question is optional. Fix: make `pohdi` core, or add a one-line mirror cue to the conclusion prompt.
-- inquiry.json ennuste-1 — "kolme energiatasoa" and "kynnys" are not yet explained when the student predicts. The justification field makes this arguable, and the feedback repairs it, so this is only a note. Fix: one phrase in the prompt, for example "ylätaso pitkäikäinen".
-- lesson.md Kvanttirakenteet — the qdots figure repeats the data table of the "Kvanttipisteiden värit" task, which comes earlier in Tutki. This weakens the later discovery a little, but the task asks for a derived conclusion, so it is acceptable.
+- inquiry.json ennuste-2 — the correct option's text names the mechanism (stimuloitu emissio purkaa ylätilaa) before the student has met stimulated emission (theory comes after Tutki), so the prediction is a pick of the one specific-sounding option, not an argument. Word the options by outcome only ("ylätilassa on enintään puolet / lähes kaikki") and keep the reason in the feedback.
+- lesson.md "Inversio tehdään pumppaamalla" paragraph (~150 words) mixes the two-level argument, semiconductor lasers and ruby. Split it into two-level and ruby paragraphs (house limit about 120 words).
+- inquiry.json koe-3 (optional) is the only place the student sees that mirrors matter, though the mirror's role is a slot goal and the model answer of johtopaatos cites it. Add a criterion or one line in the sim-based conclusion, or make koe-3 core. Without it the mirror point is read from theory only.
+- inquiry.json siirto — "vähintään" lämpö is 96,3 W; the solution rounds up to 97 W, which turns the lower bound into a false claim. Give 96 W (tolerance already covers both) or explain the rounding. Also, a level-3 style transfer after one worked example: hint 1 helps, but consider a note that the pump photon must be more energetic than the laser photon.
+- Prediction-1 option graphs use axis labels $P_\text{L}$ and $P_\text{p}$ that the prompt does not introduce (the sim says $P_\text{ulos}$); use the sim's symbol or name the axes in the prompt.
 
 ## Checked
-- Path: prior chapters are named and the slot's goals (stimulated emission, inversion, quantum structures, optional tunnelling) are covered, with no extra content. The workload is one hour: 2 core predictions, 2 core experiments, 1 interpret task, 2 optional.
-- ennuste-1 and ennuste-2 can be refuted by the model values (mirrors are locked, only P varies, min 4 and 3 match the listed powers). Each distractor's feedback cites those values and repairs one misconception.
-- Sim at 390 px: picture, level bars with the 50 % mark, graph with the model curve and current point, and the readout are clear. The text is behind the three closed boxes. The model numbers are called model values.
-- Figures (processes, inversion, cavity, qdots, rate-graph): each sits after its paragraph, and its description carries the same data without giving away a prediction. The inversion figure is legible.
-- Worked example: 7 stages, one step each, symbolic first, units checked. It is not repeated by the pysahdy checks or by the transfer task.
-- Etsi virhe, siirto (hints and mistakes with feedback), tarkistus-1 to 3 (misconception-based distractors, observable criteria) and the exit ticket test the core ideas.
-- The misconception box (laser danger is about power and focusing, not photon energy; absorbed-then-two-photons) is correct and useful.
-- Finnish: terms match the glossary and the case after number+unit is right. No error found.
-- The exercise set was not judged (reviewed apart).
+- Path: hook (collimated, monochromatic) → retrieval → two refutable predictions → sim → data interpretation → theory answers the opening question; goals of the slot all covered, tunnelling optional as the täsmennys says.
+- Predictions: both refutable by experiments with min 4/3 runs and locked parameters; wrong-option feedback cites model values and repairs the misconception; ennuste-1 figure options (captures #4–#7) legible and each one distinct.
+- Sim (#2, #46, #47 at 390 and 1280): picture, bars and graph are readable, text lead short, howto/model/calc behind boxes; the faint model curve appears only after the prediction stage.
+- Experiments can contradict the predictions (1,0 W gives no beam; two-level stays under 50 %).
+- Theory figures (#8–#12) next to their paragraphs, uncluttered, colour paired with labels; opening illustration (#3) shows the Miksi situation.
+- Worked example: seven stages, one step each, conversion and reasonableness check present; no repeat of exercises.
+- Checks: concept, calculation (mistake values with feedback) and explain with observable criteria matching the prompt; exit ticket tests mirror purpose and size dependence.
+- Misconception box addresses laser danger and the "absorbs and emits two" error.
+- Finnish: terms from glossary, numbers and units in LaTeX, no case errors found.
+- Workload: heavy but core path (2 predictions, 2 experiments, interpret, example, checks) fits an hour with optionals skippable.

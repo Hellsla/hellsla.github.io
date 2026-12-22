@@ -76,6 +76,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Ennuste 2: kulkureitin mittaus",
       "prompt": "Elektronit lähetetään yksi kerrallaan, molemmat raot ovat auki, ja varjostimelle on kertynyt raitakuvio. Rakojen viereen lisätään ilmaisimet, jotka kertovat, kumman raon kautta kukin elektroni kulkee. Mitä tapahtuu varjostimen kuviolle?",
       "justify": true,
@@ -86,16 +87,24 @@
       "choices": [
         {
           "text": "Raidat säilyvät ennallaan, koska ilmaisin vain havaitsee elektronin.",
+          "figure": "fy8-4/opt-raidat",
           "feedback": "Mallin arvot kumoavat tämän. Kun reitti mitattiin, laskentaväliin $x_0 = 1{,}0\\,\\text{mm}$ osui $43$ elektronia $1000$:sta. Ilman mittausta osui $3$. Tumma raita katosi. Kun reitti tiedetään, kahden raon aallot eivät enää interferoi."
         },
         {
           "text": "Raidat häviävät, ja osumat jakautuvat kuin kahden yhden raon kuvion summa.",
+          "figure": "fy8-4/opt-leveahuippu",
           "correct": true,
           "feedback": "Mallin arvot tukevat tätä. Kun reitti mitattiin, laskentaväliin osui $43$ elektronia $1000$:sta ($4{,}3\\,\\%$), kuten yhden raon kanssa. Ilman mittausta osui $3$ ($0{,}3\\,\\%$). Kun tiedetään, kumman raon kautta elektroni kulki, interferenssiä ei ole."
         },
         {
           "text": "Osumat kasautuvat kahdeksi kapeaksi viivaksi rakojen kohdalle varjostimella.",
+          "figure": "fy8-4/opt-kaksiviivaa",
           "feedback": "Mallin arvot kumoavat tämän. Jakauma on yksi leveä huippu, kuten yhden raon kuviossa. Laskentaväliin $x_0 = 1{,}0\\,\\text{mm}$ osui $43$ elektronia $1000$:sta. Kapea rako levittää aallon laajalle alueelle, joten rakojen terävät varjot eivät synny."
+        },
+        {
+          "text": "Raidat himmenevät mutta jäävät näkyviin, koska ilmaisin häiritsee elektroneja vain vähän.",
+          "figure": "fy8-4/opt-matalaraidat",
+          "feedback": "Mallin arvot kumoavat tämän. Jos raidat vain himmenisivät, tumman raidan kohtaan ($x_0 = 1{,}0\\,\\text{mm}$) osuisi yhä selvästi vähemmän elektroneja kuin kirkkaaseen raitaan. Kun reitti mitattiin, laskentaväliin osui $43$ elektronia $1000$:sta, kuten yhden raon kuviossa. Tummaa raitaa ei enää ollut. Kun reitti tiedetään, interferenssiä ei ole lainkaan."
         }
       ]
     },

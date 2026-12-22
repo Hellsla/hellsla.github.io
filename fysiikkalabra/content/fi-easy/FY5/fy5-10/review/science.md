@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 3f82da5720546683
+CONTENT-HASH: 3e3c7592f8d7c322
 
 ## Blocking
 
 ## Polish
-- lesson.md:147 (aria-label of figure "birth") — "Rintaman takana naru on levossa" can be read as the disturbed part of the rope; the sim's model box says "Rintaman edellä väliaine on levossa" — write "Rintaman edellä" (or "Rintaman oikealla puolella") so the two agree.
-- inquiry.json koe-2 — λ and v in the measurement table are the sim's formula values (λ = v/f), so the f·λ = v check only confirms the program's arithmetic; the intro already asks the student to check λ against the ruler, which is the real evidence. Consider making that ruler reading part of the conclusion's criteria.
+- inquiry.json:448 (simulaatio.model) — the Jännitys menu also sets the spring's longitudinal speed (2,0 / 1,0 m/s), but the box explains the speed only for a rope (mass per length, tension). C, since no experiment varies tension for the spring. Add "Jousessa nopeudet ovat samat mallin arvot."
+- lesson.md:309 — "Tulo fλ on silti edelleen 2,0 m/s" uses a speed never given. Say first "narussa, jossa v = 2,0 m/s".
+- inquiry.json:710 (siirto, Järkevyys) — "kävelyvauhtia, sopii löysään pöytäjouseen" is an opinion, not a check. The 10 · T check before it is enough.
 
 ## Checked
-- One recompute script (own formulas vs lesson-answers.py): kertaus 2,0 Hz; pysähdy 2,0 m/s; worked example v = 2,4 m/s, λ = 0,80 m, check vT = 0,80 m; misconception 2,0 → 1,0 m; siirto 4,0 s and its mistakes 25 and 9,0; tarkistus-2 2,7 m/s and mistakes 1,35 / 0,833 / 5,4; tarkistus-1 1,5 → 0,75 m; koe values 6,0 m, 0,50 s, λ = 4,0/2,0/1,0 m. All agree.
-- Model: y = A sin(2πf(t − x/v)) behind the front, zero ahead; sim.js implements exactly this; pulse = half period = one crest of length λ/2; crest (off λ/4) and compression (off λ) positions for the λ bracket are correct; spring shading uses compression where ds/dx < 0, displacement to ruler scale as stated; rope displacement enlarged, stated.
-- Sampled max |y| of P at 60 frames/s is 5,0 cm (4,97 at 2 Hz), matching the feedback; dyMax/dxMax reset on every parameter change, so koe-1 gives poik 5,0/0 and pitk 0/5,0.
-- Experiments: each varies one parameter with the others locked; simState has xFront, dyMax, dxMax, lambda, v, f.
-- Predictions: exactly one correct option in ennuste-1, ennuste-2, kertaus, virhe, tarkistus-1, tarkistus-3; each distractor's feedback names the right reason.
-- Figures: birth figure shapes match the model at T/4…T (trough near the source and crest at 3λ/4 at t = T); graphs figure λ = 1,0 m, T = 0,50 s, A = 4 cm to scale; valokuva crests at 0,5 / 2,0 / 3,5 m.
-- Conditions stated: ideal-model energy without matter (Stokes drift and thermal motion mentioned), speed independent of frequency for an ideal rope and for sound in air, small amplitude, dispersion and tsunami as exceptions; frequency kept across a boundary.
-- Scope: transverse and longitudinal waves and v = fλ only, no light; reflection deferred to the next chapter; formula section named after the MAFY law.
-- Worked example and siirto/tarkistus-2 solutions are complete (symbolic first, units, significant figures, real check).
+- I recomputed every number in one script with my own formulas: kertaus, koe 1–3 (front 6,0 m in 3 s, P max 5,0 cm sampled at 60 frames/s, λ = 4,0 / 2,0 / 1,0 m, fλ = 2,0 m/s, λ = 1,0 m at low tension), graphs figure, example 2,4 m/s and 0,80 m, siirto 4,0 s with mistakes 25 and 9, tarkistus 2 2,7 m/s with mistakes 1,35, 0,833 and 5,4, tarkistus 1. All match lesson-answers.py.
+- sim.js uses y = A sin(2πf(t − x/v)), zero ahead of the front, and the pulse is λ/2. The λ marker sits on true crests and compressions, and the shading sign is right. dyMax and dxMax reset on change, so koe 1 gives 5,0 / 0 cm (rope) and 0 / 5,0 cm (spring).
+- Every experiment locks all but its varied key, and simState gives each measured key.
+- Each prediction and check has exactly one correct option, and every distractor's feedback is right physics. The longitudinal reference in ennuste 1 appears only after koe 1.
+- The graphs figure is to scale (λ = 1,0 m, T = 0,50 s, A = 4 cm). Valokuva crests are at 0,5, 2,0 and 3,5 m. In the birth figure the front moves λ/4 per T/4 with the correct source phase. The types figure's labels match the coil spacing.
+- Conditions are stated: ideal model, small amplitude, dispersion and tsunami as exceptions, frequency kept at a boundary.
+- Scope fits the slot. Reflection is deferred and light is absent.
+- The example and the numeric tasks solve symbolically first, with justified significant figures and real checks.
+- The exit ticket and the model answer agree with the theory and call the numbers model values.
+- Hash is the same at start and end.

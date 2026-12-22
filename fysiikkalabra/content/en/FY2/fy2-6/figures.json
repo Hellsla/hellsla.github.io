@@ -29,5 +29,14 @@
  "suuri vesivoimalaitos": "large hydropower plant",
  "Olkiluoto 3": "Olkiluoto 3",
  "Yksittäisten voimalaitosten tehot yhdellä vaakasuoralla logaritmisella akselilla, jossa jokainen väli on kymmenkertainen edelliseen: omakotitalon aurinkopaneelit noin 5 kW, tuulivoimala noin 5 MW, suuri vesivoimalaitos noin 100 MW ja Olkiluoto 3 noin 1600 MW. Jokaisen laitoksen nimi on viiteviivan päässä oman pisteensä yläpuolella. Pisteen paikka kertoo tehon kymmenen potenssin, joten Olkiluoto 3 on noin 320 kertaa tuulivoimalaa suurempi, vaikka sen piste on vain kaksi ja puoli väliä oikeammalla.": "The powers of single power plants on one horizontal logarithmic axis, where each step is ten times the one before: the solar panels of a house about 5 kW, a wind turbine about 5 MW, a large hydro plant about 100 MW and Olkiluoto 3 about 1600 MW. Each plant's name is at the end of a leader above its own point. The place of a point gives the power of ten of the plant's power, so Olkiluoto 3 is about 320 times a wind turbine although its point is only two and a half steps further right.",
- "jokainen väli on 10-kertainen": "each step is 10 times the one before"
+ "jokainen väli on 10-kertainen": "each step is 10 times the one before",
+ "Vaihtoehto: tuulivoimala. Kaksi tuulivoimalaa, joiden roottorit pyörivät, vihreällä maalla.": "Option: wind power plant. Two wind turbines with turning rotors on green ground.",
+ "Vaihtoehto: vesivoimala. Pato pidättää vasemmalla vesialtaan, ja padon juurella oikealla on voimalaitosrakennus; vesi virtaa padon läpi voimalaitokseen.": "Option: hydropower plant. A dam holds back a reservoir on the left, and at the foot of the dam on the right is a power-station building; water flows through the dam to the power station.",
+ "vesivoimala": "hydropower plant",
+ "Vaihtoehto: ydinvoimala. Vasemmalla jäähdytystorni, josta nousee vesihöyryä, ja oikealla reaktorirakennus kupolikattoineen.": "Option: nuclear power plant. On the left a cooling tower with water vapour rising from it, and on the right a reactor building with a domed roof.",
+ "ydinvoimala": "nuclear power plant",
+ "Vaihtoehto: polttovoimala. Voimalaitosrakennus ja kaksi korkeaa savupiippua, joista nousee tummaa savua; rakennuksen vieressä on polttoainekasa.": "Option: fuel-burning power plant. A power-station building and two tall chimneys with dark smoke rising from them; next to the building is a heap of fuel.",
+ "polttovoimala": "fuel-burning power plant",
+ "Vaihtoehto: aurinkopaneelit. Kolme vinoa aurinkopaneelia maassa ja kirkas aurinko vasemmassa yläkulmassa.": "Option: solar panels. Three tilted solar panels on the ground and a bright Sun in the upper left corner.",
+ "aurinkopaneelit": "solar panels"
 }

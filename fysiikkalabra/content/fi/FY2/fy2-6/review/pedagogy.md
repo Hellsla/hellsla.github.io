@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a49e621fe4bda732
+CONTENT-HASH: 34db233dce46e218
 
 ## Blocking
 
 ## Polish
+- inquiry.json ennuste-1 (all options' feedback) — "Vertaa pylväitä Tutki-vaiheen taulukossa": the Tutki table has no bars; the bar chart is in the theory figure (Ydinajatus) — say "vertaa taulukon lukuja" (en: "compare the figures in the table").
+- figures opt-* — the small serif caption under each picture ("vesivoimala") is very small at 390 px and repeats the option text; the picture alone carries the meaning, so the caption could go or be enlarged (visual reviewer's call).
+- tarkistus-1 at 1280 px — the two-column option grid leaves an empty gap under the shorter card when feedback opens beside it; acceptable, but a shared-layout nicety.
 
 ## Checked
-- data-fi: kehote kertoo karkausvuoden ja 8784 h; 20,2·10^9 kWh : 8784 h = 2 299 636 kW = 2,30 GW, vastaa vastausta 2,3 (toleranssi 0,02), vihjeitä, ratkaisua ja arviota (8800 h antaa 2,3).
-- Teoriateksti (lesson.md:153) kertoo jo, että tavallisessa vuodessa on 8760 h ja karkausvuodessa 8784 h ja että esimerkit käyttävät 8760 h, joten muutos ei ole ristiriidassa.
-- Virhearvot 2300 ja 0,0023 vastaavat edelleen todellisia virheitä (MW/GW, TWh-muunnos).
-- Muut tehtävät (virheenetsintä, siirto) käyttävät 8760 h ja sanovat sen kehotteessa; ne eivät muutu.
-- Ratkaisu perustelee merkitsevät numerot (8784 h on tarkka luku).
-- Delta only (data-fi answer 2.31 to 2.30 GW, leap-year hours); earlier Polish items stand unchanged.
+- New option pictures (ennuste-1, tarkistus-1): each is a recognisable plant type, same style and size, no option is visually favoured, so none gives the answer away (nuclear is not bigger or highlighted).
+- Prediction stays a reasoned claim ("koska…") with justify; commitment gating and per-option feedback unchanged; feedback repairs the misconception and names the evidence.
+- Pictures are decorative-plus: the text of each option alone still answers the question; each has a description for a reader who cannot see it.
+- The pictures help the Tarkista concept item (hydro dam vs wind vs solar vs nuclear) without hinting at "säädettävä".
+- Learning path, slot goals, staged example (7 stages), data tasks, workload (one lesson), exit ticket: unchanged and sound.
+- Phone captures at 390 px: pictures legible, nothing clipped, options one per row.
+- Finnish reads naturally; terms match the glossary.
+- Hash checked at start and end: 34db233dce46e218.

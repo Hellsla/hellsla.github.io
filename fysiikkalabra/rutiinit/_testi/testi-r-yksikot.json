@@ -1,0 +1,54 @@
+{
+  "v": 1,
+  "id": "testi-r-yksikot",
+  "kurssi": "TESTI",
+  "luvut": [],
+  "taito": "yksikonmuunnos",
+  "siemen": 20261204,
+  "n": 300,
+  "varianttia": [
+    {
+      "id": "kmh-ms",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": { "v": { "yksikko": "km/h", "sn": 3 } },
+      "kontekstit": [
+        { "id": "juoksija",   "alue": { "v": ["5.00", "30.0"] } },
+        { "id": "pyorailija", "alue": { "v": ["10.0", "60.0"] } },
+        { "id": "auto",       "alue": { "v": ["20.0", "150"] } },
+        { "id": "juna",       "alue": { "v": ["40.0", "250"] } }
+      ],
+      "vastaus": { "kaava": "v", "yksikko": "m/s", "sn": "v", "tarkistus": "tavallinen" },
+      "rajoitteet": ["vastaus >= 1.00"],
+      "virheet": [
+        { "id": "ei-muunnosta", "kaava": "v" },
+        { "id": "kerrottu",     "kaava": "v * 3.6" },
+        { "id": "jaettu-1000",  "kaava": "v / 1000" }
+      ]
+    },
+    {
+      "id": "cm2-m2",
+      "tyyppi": "numero",
+      "paino": 1,
+      "muuttujat": { "A": { "yksikko": "cm^2", "sn": 3, "alue": ["10.0", "999"] } },
+      "kontekstit": [ { "id": "laatta" }, { "id": "kortti" }, { "id": "ikkuna" } ],
+      "vastaus": { "kaava": "A", "yksikko": "m^2", "sn": "A", "tarkistus": "tarkka" },
+      "virheet": [
+        { "id": "ei-muunnosta",        "kaava": "A" },
+        { "id": "lineaarinen-kerroin", "kaava": "A / 100" },
+        { "id": "kuutiokerroin",       "kaava": "A / 1000000" },
+        { "id": "kaanteinen",          "kaava": "A * 10000" }
+      ]
+    }
+  ],
+  "testit": [
+    { "variantti": "kmh-ms", "syote": { "v": "72.0" }, "vastaus": "20.0" },
+    { "variantti": "kmh-ms", "syote": { "v": "85.3" }, "vastaus": "23.7" },
+    { "variantti": "kmh-ms", "syote": { "v": "5.00" }, "vastaus": "1.39" },
+    { "variantti": "kmh-ms", "syote": { "v": "250" },  "vastaus": "69.4" },
+    { "variantti": "cm2-m2", "syote": { "A": "25.0" }, "vastaus": "0.00250" },
+    { "variantti": "cm2-m2", "syote": { "A": "999" },  "vastaus": "0.0999" },
+    { "variantti": "cm2-m2", "syote": { "A": "10.0" }, "vastaus": "0.00100" },
+    { "variantti": "cm2-m2", "syote": { "A": "123" },  "vastaus": "0.0123" }
+  ]
+}

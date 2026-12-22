@@ -116,19 +116,23 @@
       "choices": [
         {
           "text": "Kylmyys siirtyy seinän läpi ulkoa sisälle, ja siksi seinän sisäpinta tuntuu kylmältä.",
+          "figure": "fy3-12/pick-wall-cold",
           "feedback": "Kylmyys ei ole mikään, mikä siirtyisi. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Siirtyvä asia on aina energia, ja se kulkee lämpimästä kylmään."
         },
         {
           "text": "Lämpöä siirtyy seinän läpi yhtä paljon kumpaankin suuntaan, joten sisälämpötila pysyy ilman lämmitystäkin samana.",
+          "figure": "fy3-12/pick-wall-equal",
           "feedback": "Lämpötilaero saa energiaa siirtymään kokonaisuutena sisältä ulos. Jos lämmitystä ei ole, sisälämpötila laskee, kunnes ero on poistunut."
         },
         {
           "text": "Lämpöä siirtyy kokonaisuutena sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
+          "figure": "fy3-12/pick-wall-net",
           "correct": true,
           "feedback": "Oikein: energiaa siirtyy kokonaisuutena lämpimästä sisältä kylmään ulos. Lämpösäteilyä lähtee kyllä myös kylmästä ulkoa sisälle, mutta lämpimämmästä lähtee enemmän."
         },
         {
           "text": "Lämpöä siirtyy sisältä ulos vain, jos seinässä on aukko, koska umpinaisen seinän läpi ei johdu lämpöä.",
+          "figure": "fy3-12/pick-wall-hole",
           "feedback": "Lämpö johtuu umpinaisenkin seinän läpi. Suuri osa rakennuksen lämpöhäviöstä kulkee juuri seinien, katon ja ikkunoiden läpi. Eristys vain pienentää tätä tehoa."
         }
       ]

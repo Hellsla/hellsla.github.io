@@ -1,0 +1,11 @@
+# Review packet: TSC Lesson 15 · The Editorial Room
+
+You review the whole page `transatlantic-lesson-15.html` (source `jaksot/transatlantic/lessons/lesson-15.json`; two drawn figures `jaksot/transatlantic/kuvat/l15-editorial-path.svg`, `l15-caption-parts.svg`). Course: Transatlantic Space Camp, students 16-19, English only (non-native speakers), 75-minute lesson: input 15 / work 50 / wrap-up 10 min (blueprint `docs/audits/transatlantic-space-camp/COURSE_BLUEPRINT.md` section 3, row 15: fact-checks and peer-reviews with two checklists, edits headlines, captions and credits, confirms permissions, drafts the final pitch from the Canvas; cut: no new slides beyond one visual). Rules: `docs/audits/2026-12-10-tsc-lessonit/LESSON_TEMPLATE.md`. Model lessons: lesson-02, 05, 08, 12, 13 in the same folder as the source.
+
+Decisions in force: drawn figures have a transparent background (no full-size plate); the book of the Book Club is read at home (no Book Club meeting in this lesson, one line says so); in-lesson activities, optional exercises/homework and advanced extensions are separated; the partner-school segment is "planned / to be confirmed" with an asynchronous alternative; no names of people or staff, no promises about travel or funding, no logos, no data collection.
+
+Sources: no outside source was opened and none is cited; all numbers are example values (the cooling values are the practice values of Lesson 2; Exercise 6 and the check questions are made up) and labelled so; no MAFY constant is used; the fact-check list, permission checklist and caption parts are general editorial practice. 120 words per minute for speech is Lesson 11's own rule. Please judge whether that is acceptable.
+
+Built page: `preview/en/transatlantic-lesson-15.html` (rebuild: `python scripts/build.py transatlantic`). Screenshots with every box open: `docs/audits/2026-12-10-tsc-lessonit/lesson-15/after-390-01..17.png` and `after-1280-01..12.png`. OPEN ALL of them (all 17 and all 12) and say in your report that you did. Checks already run: jaksot.py, test_jaksot.py, test_notation.py OK; check_layout.py OK at 360, 390, 640, 768, 1024, 1280, 1920 for default, en, fi-easy.
+
+Write your report to the file named in your instructions: verdict PASS or FAIL first, then Major / Minor findings with where and a proposed fix. FAIL only for a Major finding.

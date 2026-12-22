@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 90489ec2f89b07cc
+CONTENT-HASH: 29c2687434d447ca
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] lesson.md hc block — "\text{eV m}" and "\text{eV nm}" have a plain space inside \text; use "\text{eV}\,\text{m}" and "1240\,\text{eV}\,\text{nm}" (thin space between units, as before).
-
+- [Minor] Ennusta figure cards — neighbouring graphs start at different heights (carried from the previous report) — align to the card bottom in the shared component.
 
 ## Checked
-- stage-selita-390-4 (Teoria, the Kaava section at 366 px): the new aligned hc block renders in KaTeX, fraction on row 1 fits the box width without clipping, the approx/= row is aligned under the = sign, order equation, substitution, result is kept; text before and after reads cleanly; layout of the surrounding formula box and pysahdy box survived. layout 360 px check is ok in the packet.
-- Pictures (absorption, bohr, hero) are teacher-approved figures: not re-judged.
+- delta (sim.js drawing polish, four option figures): opened sim-390, sim-t25-1280, sim-t50-390, sim-t100-1280, fig-2-390. Orbit and level highlights, shaded spheres, the photon on a white edge, the strip glow and the decimal comma in the level labels are all clear. Nothing is clipped, labels are LaTeX, and the colours are unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

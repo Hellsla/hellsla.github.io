@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: dacec6a883ef1816
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 08aaeedc0b23d2ba base 64d4935
+CONTENT-HASH: 29cdb0b8577df7b1
+SCOPE: delta added-exercise from dacec6a883ef1816 base 267855b7335a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta (work queue 8g): I read the changed Kaava steps of L3-04 and L3-05 on disk.
-- L3-04 a): $m_\text{alku} = m_\text{U} + m_\text{n}$ and $m_\text{loppu} = m_\text{Ba} + m_\text{Kr} + 3m_\text{n}$ give $Q = (m_\text{U} - m_\text{Ba} - m_\text{Kr} - 2m_\text{n})c^2$. This is correct. Atomic masses are valid here because the electrons balance (92 = 56 + 36).
-- L3-05: $E = Lt = \Delta m_\text{a}c^2$, $f = (4m_\text{H} - m_\text{He})/(4m_\text{H})$, $m_\text{vety} = \Delta m_\text{a}/f$ and share $= 10^9 m_\text{vety}/(0{,}70M)$. Each step starts from the basic law, and the chain is correct.
-- Recomputed $Q = 0{,}186033\,\text{u}\cdot 931{,}5 = 173{,}29\,\text{MeV}$, which agrees with the solution.
-- The rest of the diff only adds blank lines inside display blocks and splits paragraphs (L1-09, L2-05, L3-02, L3-05 Järkevyys, L3-06 c). No numbers or claims changed.
-- In the 1280 px L3 capture the blank lines inside the aligned blocks render correctly.
-- One script checked the answers: all 20 stored answers agree with answers.py within tolerance.
-- The hash was the same at the start and at the end.
+- Delta: only fy8-10-L2-10 added (order of magnitude, the mass equivalent of a 60 W lamp's yearly energy); the other exercises were not re-reviewed.
+- Physics: E = Pt and E = mc² give m = Pt/c² (mass–energy equivalence, in FY8 scope). The framing "käytetyn energian voi ilmoittaa massana" is sound.
+- Recomputed with my own script: E = 1.89e9 J and m = 2.10e-8 kg, order of magnitude 10^-8. For 55–65 W the mass is 1.93e-8 to 2.28e-8 kg. 20 µg is about one sand grain of radius 0.125 mm.
+- Exactly one correct choice. The distractor numbers are right: 5.8e-12 (Wh treated as J); 6.3 with the unit kg·m/s, which is correct; 1.7e26.
+- The numbers match the English version. The solution is complete: symbols first, the year in seconds, units, and a real reasonableness check.
+- answers.py `_oom_fy8_10_L2_10` asserts pass.
+- Hash 29cdb0b8577df7b1 at the start and at the end.
