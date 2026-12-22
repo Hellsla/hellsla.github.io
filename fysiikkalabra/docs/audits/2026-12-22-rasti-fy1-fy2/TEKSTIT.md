@@ -13,6 +13,7 @@ Pelkkä ehdotus opettajalle. Mitään sisältöä, sivua tai jaettua tiedostoa e
   Monivalintatehtäviin (fy1-k1, fy2-k1) ei tule muutoksia.
 - **Jaetut avaimet** (12 käytössä FY1:ssä ja FY2:ssa) tekee 50.2 suunnitelman kohdan 3.1 sanamuodolla; taulukko alla. Sitä haaraa ei
   ollut vielä julkaistu, kun tämä kirjoitettiin. Kohdista, joiden avain ja `detail` säilyvät sellaisinaan, näkyy vain yksi rivi.
+  **Poikkeus:** `error_sources` on muutettu (satunnaisella virheellä ei ole suuntaa); se poikkeaa kohdasta 3.1 ja odottaa opettajaa.
 - **`detail`** säilyy, ellei siinä ole arviointiverbiä tai ellei jako siirrä sen sisältöä toiselle rastille.
 - **Ei tässä:** käyttöliittymätekstit (suunnitelman kohta 3.2) ja `### Hyväksytään myös` -rivien nimeäminen rasteihin (B 253 (11);
   tehdään kurssi-PR:ssä).
@@ -26,9 +27,11 @@ rastia ei hyväksytä, jako ei onnistu ilman pisteytyksen muutosta.
 | kohta | ongelma | suositus |
 |---|---|---|
 | fy1-k7 b, `graph_points` 2 p | Viiden pisteen merkintä on yksi teko. | Hyväksy toiseksi rastiksi origon näkyminen: sama osa kysyy, kulkeeko suora origon kautta. |
-| fy1-k4 b, `uncertainty` 2 p | Nykyinen `detail` kuvaa vain vaihteluvälin puolikkaan. | Hyväksy toiseksi rastiksi "vain viisi hyväksyttävää tulosta": se soveltaa a-kohdan päätelmää. |
-| fy1-k2 b, `graph_read` 2 p | Toinen rasti on lähellä saman osan `calculation`-kohtaa. | Hyväksy: rasti koskee lukemista (Δ-arvot näkyviin), `calculation` tulosta. |
+| fy1-k4 b, `uncertainty` 2 p | Nykyinen `detail` kuvaa vain vaihteluvälin puolikkaan. | Hyväksy toiseksi rastiksi "jätin tuloksen $16{,}8\,\text{s}$ pois": se soveltaa a-kohdan päätelmää. |
+| fy1-k2 b, `graph_read` 2 p | Toinen rasti (pisteiden koordinaatit näkyviin) on lähellä avaimen tekstiä ja `calculation`-kohtaa. | Hyväksy: rasti koskee lukemista, `calculation` tulosta. |
 | fy1-k2 a, `graph_fit` 2 p; fy1-k7 b, `graph_fit` 2 p | Toinen rasti tarkentaa samaa suoraa (kulkee pisteiden keskeltä). | Hyväksy: ehto on jo nykyisessä `detail`-tekstissä. |
+| fy1-k3 b, `equation` 2 p | Symbolinen ratkaiseminen alkaa paikkojen merkitsemisestä yhtä suuriksi, jonka b2 pisteyttää. | Hyväksy: b1:n toinen rasti koskee ratkaisemista ennen sijoitusta. |
+| fy2-k3 d1, `concept` 2 p | Toiseen rastiin siirtyi d2:n nykyisestä tekstistä ehto "lisää hiilidioksidia pysyvästi". | Hyväksy: summa säilyy, ja ehto kuuluu öljyn hiilen alkuperään. |
 
 ## Avoimet kysymykset
 
@@ -39,11 +42,11 @@ rastia ei hyväksytä, jako ei onnistu ilman pisteytyksen muutosta.
    laskin tuloksen). Oikeellisuutta opiskelija ei voi omasta raportistaan todeta. Suositus: hyväksy.
 3. **Lukuarvot rastin tekstissä** (esim. fy1-s2 b, fy1-k3 c): rasti näkyy ennen mallivastausta (B 253 (5)) ja paljastaa
    vastauksen, kuten nykyinen ohjekin. Suositus: pidä luvut, koska ilman niitä opiskelija ei voi todeta tulostaan.
-4. **Verbilista.** Ehdotuksen alkuverbit ovat: aloitin, annoin, ehdotin, erotin, jaoin, kirjoitin, käytin, laskin, luin, merkitsin,
-   muunsin, nimesin, näytin, otin, piirsin, pyöristin, rajasin, ratkaisin, sovitin, valitsin, vertasin. Suositus: 50.2:n
+4. **Verbilista.** Ehdotuksen alkuverbit ovat: aloitin, annoin, ehdotin, erotin, jaoin, jätin, kirjoitin, käytin, laskin, luin, merkitsin,
+   muunsin, nimesin, näytin, otin, piirsin, pyöristin, rajasin, ratkaisin, sijoitin, sovitin, tarkistin, valitsin, vertasin. Suositus: 50.2:n
    rastitarkistuksen listaan otetaan ainakin nämä.
 
-## Jaetut avaimet (nykyinen → ehdotus, suunnitelman kohta 3.1)
+## Jaetut avaimet (nykyinen → ehdotus, suunnitelman kohta 3.1; `error_sources` poikkeaa siitä ja odottaa opettajaa)
 
 | avain (kohtia FY1+FY2) | kieli | nykyinen | ehdotus |
 |---|---|---|---|
@@ -68,9 +71,9 @@ rastia ei hyväksytä, jako ei onnistu ilman pisteytyksen muutosta.
 | `conclusion` (13) | fi | Johtopäätös vastaa kysymykseen ja perustuu aineistoon. | Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja jossa mainitaan aineisto tai lasku, johon se perustuu. |
 | `conclusion` (13) | en | The conclusion answers the question and is based on the data. | I wrote a conclusion that answers the question and names the data or calculation it rests on. |
 | `conclusion` (13) | fi-easy | Johtopäätös vastaa kysymykseen ja perustuu aineistoon. | Kirjoitin johtopäätöksen, joka vastaa kysymykseen. Mainitsin aineiston tai laskun, johon se perustuu. |
-| `error_sources` (1) | fi | Tärkeimmät virhelähteet on nimetty ja kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet ja kirjoitin jokaisesta, kumpaan suuntaan se muuttaa tulosta. |
-| `error_sources` (1) | en | The main sources of error are named, and it is explained how they affect the result. | I named the main sources of error and wrote for each which way it shifts the result. |
-| `error_sources` (1) | fi-easy | Tärkeimmät virhelähteet on nimetty. On myös kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet. Kirjoitin jokaisesta, suurentaako vai pienentääkö se tulosta. |
+| `error_sources` (1) | fi | Tärkeimmät virhelähteet on nimetty ja kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet ja kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa. |
+| `error_sources` (1) | en | The main sources of error are named, and it is explained how they affect the result. | I named the main sources of error and wrote for each whether it raises or lowers the result or adds scatter. |
+| `error_sources` (1) | fi-easy | Tärkeimmät virhelähteet on nimetty. On myös kerrottu, miten ne vaikuttavat tulokseen. | Nimesin tärkeimmät virhelähteet. Kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa. |
 | `calculation` (26) | fi | Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein. | Sijoitin lukuarvot yksiköineen ja laskin tuloksen. |
 | `calculation` (26) | en | The numerical values are substituted with their units, and the calculation is correct. | I substituted the values with their units and calculated the result. |
 | `calculation` (26) | fi-easy | Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein. | Sijoitin lukuarvot yksiköineen ja laskin tuloksen. |
@@ -481,10 +484,10 @@ Nykyinen:
 - fi-easy: Tärkeimmät virhelähteet on nimetty. On myös kerrottu, miten ne vaikuttavat tulokseen. *(detail: Raportissa kerrotaan myös, miten koetta voisi parantaa.)*
 
 Ehdotus:
-- ☐ rasti 1 (avain `error_sources`)
-  - fi: Nimesin tärkeimmät virhelähteet ja kirjoitin jokaisesta, kumpaan suuntaan se muuttaa tulosta.
-  - en: I named the main sources of error and wrote for each which way it shifts the result.
-  - fi-easy: Nimesin tärkeimmät virhelähteet. Kirjoitin jokaisesta, suurentaako vai pienentääkö se tulosta.
+- ☐ rasti 1 (avain `error_sources` (poikkeaa suunnitelman kohdasta 3.1, odottaa opettajaa))
+  - fi: Nimesin tärkeimmät virhelähteet ja kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa.
+  - en: I named the main sources of error and wrote for each whether it raises or lowers the result or adds scatter.
+  - fi-easy: Nimesin tärkeimmät virhelähteet. Kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa.
 - ☐ rasti 2 (oma teksti, tag `experiment`)
   - fi: Kirjoitin raporttiin, miten koetta voisi parantaa.
   - en: I wrote in the report how the experiment could be improved.
@@ -527,13 +530,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (avain `graph_read`)
-  - fi: Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja merkitsin pisteet kuvaajaan.
-  - en: I read the slope or other quantity from the graph using two points on the line far apart, and marked those points on the graph.
-  - fi-easy: Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan, ja merkitsin ne kuvaajaan.
+  - fi: Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja merkitsin pisteet kuvaajaan. *(detail: Kulmakerroin lasketaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, ei kahdesta vierekkäisestä mittauspisteestä.)*
+  - en: I read the slope or other quantity from the graph using two points on the line far apart, and marked those points on the graph. *(detail: The slope is calculated from two points on the line that are far apart, not from two neighbouring measurement points.)*
+  - fi-easy: Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan, ja merkitsin ne kuvaajaan. *(detail: Kulmakerroin lasketaan suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan. Kahta vierekkäistä mittauspistettä ei käytetä.)*
 - ☐ rasti 2 (oma teksti, tag `graph`)
-  - fi: Kirjoitin näkyviin pituuden muutoksen ja ajan muutoksen, jotka luin suoran pisteistä. *(detail: Kulmakerroin lasketaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, ei kahdesta vierekkäisestä mittauspisteestä.)*
-  - en: I wrote out the change in length and the change in time that I read from the points on the line. *(detail: The slope is calculated from two points on the line that are far apart, not from two neighbouring measurement points.)*
-  - fi-easy: Kirjoitin näkyviin pituuden muutoksen ja ajan muutoksen. Luin ne suoran pisteistä. *(detail: Kulmakerroin lasketaan suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan. Kahta vierekkäistä mittauspistettä ei käytetä.)*
+  - fi: Kirjoitin näkyviin kummankin suoralta lukemani pisteen koordinaatit yksiköineen.
+  - en: I wrote out the coordinates, with units, of both points I read from the line.
+  - fi-easy: Luin suoralta kaksi pistettä. Kirjoitin niiden koordinaatit ja yksiköt näkyviin.
 
 **b2** · 1 p · avain `calculation`: uusi teksti on jaettujen avainten taulukossa.
 
@@ -647,13 +650,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `math`)
-  - fi: Kirjoitin Elinan paikan yhtälön $s_\text{E} = v_\text{E}t$.
-  - en: I wrote the equation of Elina's position, $s_\text{E} = v_\text{E}t$.
-  - fi-easy: Kirjoitin Elinan paikalle yhtälön $s_\text{E} = v_\text{E}t$.
+  - fi: Kirjoitin kummankin paikan yhtälön, $s_\text{E} = v_\text{E}t$ ja $s_\text{A} = v_\text{A}(t - t_0)$, jossa $t_0 = 300\,\text{s}$.
+  - en: I wrote both position equations, $s_\text{E} = v_\text{E}t$ and $s_\text{A} = v_\text{A}(t - t_0)$, with $t_0 = 300\,\text{s}$.
+  - fi-easy: Kirjoitin yhtälöt $s_\text{E} = v_\text{E}t$ ja $s_\text{A} = v_\text{A}(t - t_0)$. Siinä $t_0 = 300\,\text{s}$.
 - ☐ rasti 2 (oma teksti, tag `math`)
-  - fi: Kirjoitin Aaron paikan yhtälön $s_\text{A} = v_\text{A}(t - t_0)$, jossa $t_0 = 300\,\text{s}$.
-  - en: I wrote the equation of Aaro's position, $s_\text{A} = v_\text{A}(t - t_0)$, with $t_0 = 300\,\text{s}$.
-  - fi-easy: Kirjoitin Aaron paikalle yhtälön $s_\text{A} = v_\text{A}(t - t_0)$. Siinä $t_0 = 300\,\text{s}$.
+  - fi: Ratkaisin saavutushetken $t$ symbolein ennen lukuarvojen sijoittamista.
+  - en: I solved for the catch-up time $t$ in symbols before substituting any numbers.
+  - fi-easy: Ratkaisin ajan $t$ kirjaimilla ennen kuin sijoitin lukuarvot.
 
 **b2** · nyt 1 p, oma teksti (transfer) → 1 rasti 1 p
 
@@ -780,13 +783,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (avain `uncertainty`)
-  - fi: Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina) ja sanoin, mistä se tulee.
-  - en: I wrote a size for the uncertainty of the measurement (for example ± or a percentage) and said where it comes from.
-  - fi-easy: Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina). Sanoin myös, mistä se tulee.
+  - fi: Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina) ja sanoin, mistä se tulee. *(detail: Vaihteluvälin puolikas $\Delta t_{10} = \tfrac{14{,}5\,\text{s} - 13{,}9\,\text{s}}{2} = 0{,}3\,\text{s}$.)*
+  - en: I wrote a size for the uncertainty of the measurement (for example ± or a percentage) and said where it comes from. *(detail: Half of the range is $\Delta t_{10} = \tfrac{14.5\,\text{s} - 13.9\,\text{s}}{2} = 0.3\,\text{s}$.)*
+  - fi-easy: Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina). Sanoin myös, mistä se tulee. *(detail: Epävarmuus on vaihteluvälin puolikas: $\Delta t_{10} = \tfrac{14{,}5\,\text{s} - 13{,}9\,\text{s}}{2} = 0{,}3\,\text{s}$.)*
 - ☐ rasti 2 (oma teksti, tag `experiment`)
-  - fi: Käytin epävarmuuteen ja keskiarvoon vain viisi hyväksyttävää tulosta. *(detail: Vaihteluvälin puolikas $\Delta t_{10} = \tfrac{14{,}5\,\text{s} - 13{,}9\,\text{s}}{2} = 0{,}3\,\text{s}$.)*
-  - en: I used only the five acceptable results for the uncertainty and the mean. *(detail: Half of the range is $\Delta t_{10} = \tfrac{14.5\,\text{s} - 13.9\,\text{s}}{2} = 0.3\,\text{s}$.)*
-  - fi-easy: Käytin epävarmuuteen ja keskiarvoon vain viittä hyväksyttävää tulosta. *(detail: Epävarmuus on vaihteluvälin puolikas: $\Delta t_{10} = \tfrac{14{,}5\,\text{s} - 13{,}9\,\text{s}}{2} = 0{,}3\,\text{s}$.)*
+  - fi: Jätin tuloksen $16{,}8\,\text{s}$ pois keskiarvosta ja epävarmuudesta.
+  - en: I left the result $16.8\,\text{s}$ out of the mean and the uncertainty.
+  - fi-easy: Jätin tuloksen $16{,}8\,\text{s}$ pois keskiarvosta ja epävarmuudesta.
 
 **b3** · nyt 1 p, oma teksti (math) → 1 rasti 1 p
 
@@ -898,7 +901,7 @@ Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `experiment`)
   - fi: Kirjoitin, että virhe huomataan vertaamalla toiseen menetelmään tai vertailuarvoon, esimerkiksi videolta mitattuun aikaan.
   - en: I wrote that the error is noticed by comparing with another method or a reference value, for example a time measured from a video.
-  - fi-easy: Kirjoitin, että virhe huomataan vertaamalla toiseen menetelmään tai vertailuarvoon. Esimerkiksi videolta mitattuun aikaan.
+  - fi-easy: Kirjoitin, että virhe huomataan vertaamalla toiseen menetelmään tai vertailuarvoon, esimerkiksi videolta mitattuun aikaan.
 
 
 ## fy1-k5 · Mistä ruuvit on tehty? (FY1 esimerkkikoe)
@@ -1070,9 +1073,9 @@ Ehdotus:
   - en: I fitted a straight line through the origin to the points of the ball.
   - fi-easy: Sovitin pallon pisteisiin suoran, joka kulkee origon kautta.
 - ☐ rasti 2 (oma teksti, tag `graph`)
-  - fi: Sovitin suodattimen pisteisiin kaarevan käyrän enkä suoraa.
-  - en: I fitted a curve, not a straight line, to the points of the filter.
-  - fi-easy: Sovitin suodattimen pisteisiin kaarevan käyrän. En piirtänyt suoraa.
+  - fi: Sovitin suodattimen pisteisiin kaarevan käyrän enkä piirtänyt suoraa tai murtoviivaa.
+  - en: I fitted a curve to the points of the filter, not a straight line or a broken line.
+  - fi-easy: Sovitin suodattimen pisteisiin kaarevan käyrän. En piirtänyt suoraa enkä murtoviivaa.
 
 **a4** · nyt 1 p, oma teksti (graph) → 1 rasti 1 p
 
@@ -1282,9 +1285,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Kirjoitin, että suoran kuuluu kulkea origon kautta, koska nollan arkin pino on nollan paksuinen ja pisteet sopivat tähän.
-  - en: I wrote that the line should pass through the origin, because a stack of zero sheets has zero thickness and the points fit this.
-  - fi-easy: Kirjoitin, että suora kulkee origon kautta. Nollan arkin pinon paksuus on nolla, ja pisteet sopivat tähän.
+  - fi: Kirjoitin, että suoran kuuluu kulkea origon kautta, koska nollan arkin pino on nollan paksuinen ja pisteet sopivat tähän epävarmuuden rajoissa.
+  - en: I wrote that the line should pass through the origin, because a stack of zero sheets has zero thickness and the points fit this within the uncertainty.
+  - fi-easy: Kirjoitin, että suora kulkee origon kautta. Nollan arkin pinon paksuus on nolla, ja pisteet sopivat tähän epävarmuuden rajoissa.
 
 ### Osa c (5 p; kohtia 3 → 5)
 
@@ -1320,9 +1323,9 @@ Ehdotus:
   - en: I divided the reading uncertainty $1\,\text{mm}$ by the number of sheets, $500$. *(detail: $2\,\mu\text{m}$)*
   - fi-easy: Jaoin lukeman epävarmuuden $1\,\text{mm}$ arkkien määrällä $500$. *(detail: $2\,\mu\text{m}$)*
 - ☐ rasti 2 (oma teksti, tag `experiment`)
-  - fi: Kirjoitin tuloksen ja sen epävarmuuden samassa yksikössä ja samalla tarkkuudella. *(detail: $d = (102 \pm 2)\,\mu\text{m}$)*
-  - en: I wrote the result and its uncertainty in the same unit and to the same precision. *(detail: $d = (102 \pm 2)\,\mu\text{m}$)*
-  - fi-easy: Kirjoitin tuloksen ja sen epävarmuuden samassa yksikössä ja samalla tarkkuudella. *(detail: $d = (102 \pm 2)\,\mu\text{m}$)*
+  - fi: Kirjoitin yhden arkin paksuuden epävarmuuksineen muodossa $d \pm \Delta d$. *(detail: $d = (102 \pm 2)\,\mu\text{m}$)*
+  - en: I wrote the thickness of one sheet with its uncertainty in the form $d \pm \Delta d$. *(detail: $d = (102 \pm 2)\,\mu\text{m}$)*
+  - fi-easy: Kirjoitin yhden arkin paksuuden epävarmuuksineen muodossa $d \pm \Delta d$. *(detail: $d = (102 \pm 2)\,\mu\text{m}$)*
 
 ### Osa d (5 p; kohtia 5 → 5)
 
@@ -1420,9 +1423,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `graph`)
-  - fi: Käytin aineistoa ja kirjoitin, että talvella aurinko tuottaa vain noin $4\,\%$ vuoden energiasta (noin $7\,\text{MW}$) ja pimeänä iltana ei mitään.
-  - en: I used the material and wrote that in winter solar gives only about $4\,\%$ of the annual energy (about $7\,\text{MW}$) and nothing on a dark evening.
-  - fi-easy: Käytin aineistoa. Kirjoitin, että talvella aurinko tuottaa vain noin $4\,\%$ vuoden energiasta (noin $7\,\text{MW}$). Pimeällä se ei tuota mitään.
+  - fi: Käytin aineistoa ja kirjoitin, että talvella aurinko tuottaa vain noin $4\,\%$ vuoden energiasta (keskimäärin noin $7\,\text{MW}$) ja pimeänä iltana ei mitään.
+  - en: I used the material and wrote that in winter solar power gives only about $4\,\%$ of the annual energy (about $7\,\text{MW}$ on average) and nothing on a dark evening.
+  - fi-easy: Käytin aineistoa. Kirjoitin, että talvella aurinko tuottaa vain noin $4\,\%$ vuoden energiasta (keskimäärin noin $7\,\text{MW}$). Pimeänä iltana se ei tuota mitään.
 
 **c2** · nyt 1 p, oma teksti (concept) → 1 rasti 1 p
 
@@ -1446,9 +1449,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `concept`)
-  - fi: Kirjoitin kustakin nimeämästäni vaihtoehdosta rajoituksen, joka riippuu tilanteesta eikä päde aina. *(detail: Esimerkiksi vesivoiman energia riippuu sateista, ydinvoimalan tehoa ei voi nostaa nimellistehoa suuremmaksi ja ostosähkö riippuu muiden tuotannosta.)*
-  - en: For each alternative I named, I wrote a limitation that depends on the situation and does not always apply. *(detail: For example, the energy of hydropower depends on rainfall, the power of a nuclear plant cannot be raised above the rated power and bought electricity depends on others' production.)*
-  - fi-easy: Kirjoitin jokaisesta nimeämästäni vaihtoehdosta rajoituksen. Rajoitus riippuu tilanteesta. *(detail: Esimerkiksi vesivoiman energia riippuu sateista. Ydinvoimalan tehoa ei voi nostaa nimellistehoa suuremmaksi. Ostosähkö riippuu muiden tuotannosta.)*
+  - fi: Kirjoitin kustakin nimeämästäni vaihtoehdosta, mikä sitä rajoittaa, enkä väittänyt sen säädön olevan rajatonta tai mahdotonta. *(detail: Esimerkiksi vesivoiman energia riippuu sateista, ydinvoimalan tehoa ei voi nostaa nimellistehoa suuremmaksi ja ostosähkö riippuu muiden tuotannosta.)*
+  - en: For each alternative I named, I wrote what limits it, without claiming that its control is unlimited or impossible. *(detail: For example, the energy of hydropower depends on rainfall, the power of a nuclear plant cannot be raised above the rated power and bought electricity depends on others' production.)*
+  - fi-easy: Kirjoitin jokaisesta nimeämästäni vaihtoehdosta, mikä rajoittaa sitä. En väittänyt, että sen säätö on rajatonta tai mahdotonta. *(detail: Esimerkiksi vesivoiman energia riippuu sateista. Ydinvoimalan tehoa ei voi nostaa nimellistehoa suuremmaksi. Ostosähkö riippuu muiden tuotannosta.)*
 
 ### Osa d (5 p; kohtia 5 → 5)
 
@@ -1474,9 +1477,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `math`)
-  - fi: Näytin laskulla, että suosituksen vuosienergia kattaa kulutuksen, ja vertasin sen päästöä ainakin yhteen toiseen vaihtoehtoon.
-  - en: I showed by calculation that the annual energy of my recommendation covers the consumption, and compared its emission with at least one other alternative.
-  - fi-easy: Näytin laskulla, että suosituksen energia riittää vuoden kulutukseen. Vertasin sen päästöä ainakin yhteen toiseen vaihtoehtoon.
+  - fi: Näytin laskulla, että suosituksen vuosienergia kattaa kulutuksen, laskin sen päästön ja vertasin sitä ainakin yhteen toiseen vaihtoehtoon.
+  - en: I showed by calculation that the annual energy of my recommendation covers the consumption, calculated its emission and compared it with at least one other alternative.
+  - fi-easy: Näytin laskulla, että suosituksen energia riittää vuoden kulutukseen. Laskin sen päästön. Vertasin päästöä ainakin yhteen toiseen vaihtoehtoon.
 
 **d3** · nyt 1 p, oma teksti (communication) → 1 rasti 1 p
 
@@ -1873,9 +1876,9 @@ Ehdotus:
   - en: I wrote that the carbon in pellets comes from wood that has grown from the atmosphere over recent decades.
   - fi-easy: Kirjoitin, että pellettien hiili on puusta, joka on ottanut hiilensä ilmakehästä viime vuosikymmeninä.
 - ☐ rasti 2 (oma teksti, tag `concept`)
-  - fi: Kirjoitin, että öljyn hiili on fossiilista hiiltä, joka on ollut maassa miljoonia vuosia.
-  - en: I wrote that the carbon in oil is fossil carbon that has been underground for millions of years.
-  - fi-easy: Kirjoitin, että öljyn hiili on fossiilista. Se on ollut maassa miljoonia vuosia.
+  - fi: Kirjoitin, että öljyn hiili on ollut maassa miljoonia vuosia, joten sen poltto lisää ilmakehän hiilidioksidia pysyvästi.
+  - en: I wrote that the carbon in oil has been underground for millions of years, so burning it increases atmospheric carbon dioxide permanently.
+  - fi-easy: Kirjoitin, että öljyn hiili on ollut maassa miljoonia vuosia. Sen poltto lisää ilmakehän hiilidioksidia pysyvästi.
 
 **d2** · nyt 1 p, oma teksti (concept) → 1 rasti 1 p
 
@@ -1919,9 +1922,9 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `graph`)
-  - fi: Piirsin pylväät tai pisteet niin, että jokaisen kuukauden korkeus vastaa sen lukua. *(detail: Vertaa korkeuksia tehtävän lukuihin.)*
-  - en: I drew bars or points so that the height of each month matches its number. *(detail: Compare the heights with the numbers in the task.)*
-  - fi-easy: Piirsin pylväät tai pisteet. Jokaisen kuukauden korkeus vastaa sen lukua. *(detail: Vertaa korkeuksia tehtävän lukuihin.)*
+  - fi: Piirsin pylväät tai pisteet niin, että kunkin kuukauden pylvään tai pisteen korkeus vastaa sen lukemaa. *(detail: Vertaa korkeuksia tehtävän lukuihin.)*
+  - en: I drew bars or points so that the height of each month's bar or point matches its reading. *(detail: Compare the heights with the numbers in the task.)*
+  - fi-easy: Piirsin pylväät tai pisteet. Jokaisen pylvään tai pisteen korkeus vastaa kuukauden lukemaa. *(detail: Vertaa korkeuksia tehtävän lukuihin.)*
 
 **a3** · nyt 1 p, oma teksti (communication) → 1 rasti 1 p
 
@@ -2010,7 +2013,7 @@ Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `experiment`)
   - fi: Vertasin kesä- ja heinäkuun eroa $20\,\text{kWh}$ epävarmuuteen ja kirjoitin, ettei eroa voi pitää todellisena.
   - en: I compared the difference of $20\,\text{kWh}$ between June and July with the uncertainty and wrote that it cannot be considered real.
-  - fi-easy: Vertasin kesä- ja heinäkuun eroa $20\,\text{kWh}$ epävarmuuteen. Kirjoitin, ettei voi olla varma erosta.
+  - fi-easy: Vertasin kesä- ja heinäkuun eroa $20\,\text{kWh}$ epävarmuuteen. Kirjoitin, ettei voi olla varma, että ero on todellinen.
 
 **e3** · 1 p · avain `conclusion`: uusi teksti on jaettujen avainten taulukossa. Esimerkki (detail) ennallaan: Kesä- ja syyskuun ero $440\,\text{kWh}$ on moninkertainen epävarmuuteen nähden, joten kesäkuun tuotanto oli varmasti suurempi.
 
@@ -2397,7 +2400,7 @@ Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `math`)
   - fi: Vertasin hyötysuhteita ja kirjoitin, että moottorin $80\,\%$ on yli kolminkertainen lihasten $25\,\%$:iin nähden.
   - en: I compared the efficiencies and wrote that the motor's $80\,\%$ is more than three times the muscles' $25\,\%$.
-  - fi-easy: Vertasin hyötysuhteita. Moottorin $80\,\%$ on yli kolme kertaa lihasten $25\,\%$.
+  - fi-easy: Vertasin hyötysuhteita. Kirjoitin, että moottorin $80\,\%$ on yli kolminkertainen lihasten $25\,\%$:iin verrattuna.
 
 **d2** · nyt 2 p, oma teksti (transfer) → 2 rastia à 1 p
 
@@ -2408,13 +2411,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `transfer`)
-  - fi: Kirjoitin, että ravinnon tuotannossa on oma hyötysuhteensa ja päästönsä.
-  - en: I wrote that producing food has its own efficiency and emissions.
-  - fi-easy: Kirjoitin, että ruoan tuotannolla on oma hyötysuhde ja omat päästöt.
+  - fi: Kirjoitin, että ravinnon ja sähkön tuotannossa on omat hyötysuhteensa ja päästönsä.
+  - en: I wrote that producing food and producing electricity have their own efficiencies and emissions.
+  - fi-easy: Kirjoitin, että ravinnon ja sähkön tuotannossa on omat hyötysuhteensa ja päästönsä.
 - ☐ rasti 2 (oma teksti, tag `transfer`)
-  - fi: Kirjoitin, että sähkön tuotannossa on oma hyötysuhteensa, joten koko ketju pitää ottaa huomioon.
-  - en: I wrote that producing electricity has its own efficiency, so the whole chain must be taken into account.
-  - fi-easy: Kirjoitin, että sähkön tuotannolla on oma hyötysuhde. Koko ketju pitää ottaa huomioon.
+  - fi: Kirjoitin, että vertailussa pitää ottaa huomioon koko ketju, ei vain lihasten ja moottorin hyötysuhteita.
+  - en: I wrote that the comparison must take the whole chain into account, not only the efficiencies of the muscles and the motor.
+  - fi-easy: Kirjoitin, että koko ketju pitää ottaa huomioon. Pelkät lihasten ja moottorin hyötysuhteet eivät riitä.
 
 **d3** · nyt 1 p, oma teksti (concept) → 1 rasti 1 p
 
