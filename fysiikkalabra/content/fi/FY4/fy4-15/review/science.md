@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 3c86013adf0187e3
+CONTENT-HASH: 3dea3a64af53de13
 
 ## Blocking
 
 ## Polish
-- Row 48, fi-easy: "riippuu nopeuden kolmannesta potenssista" is weaker than "verrannollinen" (fi, en: proportional).
 
 ## Checked
-- batch delta review: 5 rows against the lesson: P = E/t, mgh of the water, ½mv² of the wind, m = ρV, undisturbed wind's power proportional to v³. The three teacher-approved pictures (hero, air cylinder, hydropower plant) agree with the lesson: head from upper to lower water level, cylinder of length vt.
+- batch delta review: a power shows how a quantity changes when the speed doubles; the lesson's v³ gives a factor of 8; en and fi-easy say the same as fi.

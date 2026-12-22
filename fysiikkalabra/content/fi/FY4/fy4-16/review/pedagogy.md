@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d75e60994d04f24c
+CONTENT-HASH: 6d21518e68b92b45
 
 ## Blocking
 (none)
 
 ## Polish
-- *Energiaperiaate*: "Kelkan loppunopeus" but the activities speak of "pulkka"; use "Pulkan".
+(none)
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; "Pulkan" now matches the activities; nothing discloses pred-2.

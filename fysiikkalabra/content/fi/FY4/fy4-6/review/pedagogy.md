@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ab4942095f36ac88
+CONTENT-HASH: 0c2687e9931f76ed
 
 ## Blocking
 (none)
 
 ## Polish
-- *Kiihtyvyys*: "Kitkan vaikutus lasketaan usein nopeuden muutoksesta" is vague about why to go back. Suggested: "Kitkan aiheuttama hidastuvuus on nopeuden muutos jaettuna ajalla."
+(none)
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; $\mu_0 = \tan\alpha_0$ and the slope-is-$\mu$ claim are gone; pred-1 and pred-2 stay open.

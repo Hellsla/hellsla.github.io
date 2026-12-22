@@ -1,11 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: 734e3fb9a87130a2
+VERDICT: PASS
+CONTENT-HASH: f848dcf27ff07122
 
 ## Blocking
-- Pohjatiedot-rivi *Impulssiperiaate*: "Pidempi pysähtymisaika pienentää voimaa turvavyössä ja turvatyynyssä" is the correct option of pred-3 (and of the retrieval question) almost word for word. Suggested: "Impulssiperiaate yhdistää liikemäärän muutoksen, voiman ja ajan."
+(none)
 
 ## Polish
 (none)
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; the Impulssiperiaate row no longer gives pred-3's answer; $a=\mu g$ leaves the braking-distance factor to the student.

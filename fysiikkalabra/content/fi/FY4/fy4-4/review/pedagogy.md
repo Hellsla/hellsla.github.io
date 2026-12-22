@@ -1,11 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: eda1c6bc2eba4bcd
+VERDICT: PASS
+CONTENT-HASH: eef56c458f9c7917
 
 ## Blocking
-- Pohjatiedot-rivi *Suoraan verrannollisuus*: "Tutkimuksessa $a$ on suoraan verrannollinen voimaan ja kääntäen massaan" gives the result of the investigation and answers pred-1 and pred-2 before the student acts. Suggested: "Tutkimuksessa päätellään mittauksista, ovatko suureet suoraan vai kääntäen verrannollisia."
+(none)
 
 ## Polish
 (none)
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; the rows name the method, not the proportionality result; pred-1 to pred-3 stay open.

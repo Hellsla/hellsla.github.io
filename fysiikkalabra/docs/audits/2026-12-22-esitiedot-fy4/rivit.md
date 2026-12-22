@@ -78,7 +78,7 @@ Vanhat rivit (poistuvat):
 | # | Kohde (näkyvä nimi) | fi | en | fi-easy |
 |---|---|---|---|---|
 | 11 | `card:fy4-kiihtyvyys` (Kiihtyvyys) | Toinen laki antaa kiihtyvyyden, ja siitä saadaan muutos $\Delta v = a\,\Delta t$. | The second law gives the acceleration, and from it the change $\Delta v = a\,\Delta t$. | Toisesta laista saadaan kiihtyvyys. Siitä saadaan muutos $\Delta v = a\,\Delta t$. |
-| 12 | `card:fy4-newtonin-ensimmainen-laki` (Newtonin ensimmäinen laki) | Kun kokonaisvoima on nolla, kiihtyvyys on nolla. | When the total force is zero, the acceleration is zero. | Kun kokonaisvoima on nolla, kiihtyvyys on nolla. |
+| 12 | `card:fy4-newtonin-ensimmainen-laki` (Newtonin ensimmäinen laki) | Kun kokonaisvoima on nolla, kiihtyvyys on nolla. | When the net force is zero, the acceleration is zero. | Kun kokonaisvoima on nolla, kiihtyvyys on nolla. |
 | 13 | `card:fy1-suoraan-verrannollisuus` (Suoraan verrannollisuus) | Mittauksista päätellään, ovatko suureet suoraan vai kääntäen verrannollisia. | You judge from measurements whether quantities are directly or inversely proportional. | Tutkimuksessa mittauksista päätellään, ovatko suureet suoraan vai kääntäen verrannollisia. |
 
 ## fy4-5: Voimakuvio ja voimien yhteisvaikutus
@@ -118,7 +118,7 @@ Vanhat rivit (poistuvat):
 |---|---|---|---|---|
 | 19 | `card:fy4-voimakuvio` (Voimakuvio) | Kummallekin kappaleelle piirretään oma voimakuvio. | Each object gets its own free-body diagram. | Molemmille kappaleille piirretään oma voimakuvio. |
 | 20 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Kummankin liikeyhtälöt lasketaan puolittain yhteen. | The equations of motion of the two objects are added side by side. | Molempien liikeyhtälöt lasketaan yhteen. |
-| 21 | `card:fy4-voima-ja-vastavoima` (Voima ja vastavoima) | Langan vetävät voimat kahteen kappaleeseen eivät ole voima ja vastavoima. | The thread's pulls on the two objects are not a force and its reaction force. | Langan voimat kahteen kappaleeseen eivät ole voima ja vastavoima. |
+| 21 | `card:fy4-voima-ja-vastavoima` (Voima ja vastavoima) | Langan vetävät voimat kahteen kappaleeseen eivät ole voima ja vastavoima. | The string's pulls on the two objects are not a force and its reaction force. | Langan voimat kahteen kappaleeseen eivät ole voima ja vastavoima. |
 | 22 | `card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka` (Tasaisesti kiihtyvän liikkeen paikka) | Levosta lähtevän kiihtyvyys saadaan yhtälöstä $s = \tfrac12 a t^2$. | Starting from rest, the acceleration follows from $s = \tfrac12 a t^2$. | Kun lähtö on levosta, kiihtyvyys saadaan yhtälöstä $s = \tfrac12 a t^2$. |
 
 ## fy4-6: Paino, kitka ja kalteva taso
@@ -294,7 +294,7 @@ Vanhat rivit (poistuvat):
 |---|---|---|---|---|
 | 57 | `card:fy4-kuvaajan-pinta-ala` (Kuvaajan pinta-ala) | Reaktio- ja jarrutusmatka saadaan $(t, v)$-kuvaajan pinta-alana. | Reaction and braking distances are areas under the $(t, v)$ graph. | Reaktiomatka ja jarrutusmatka ovat $(t, v)$-kuvaajan pinta-aloja. |
 | 58 | `card:fy4-kitka` (Kitka) | Vaakasuoralla tiellä täysi jarrutus antaa hidastuvuuden $a = \mu g$. | On a level road, full braking gives the deceleration $a = \mu g$. | Vaakasuoralla tiellä täysi jarrutus antaa hidastuvuuden $a = \mu g$. |
-| 59 | `card:fy4-impulssiperiaate` (Impulssiperiaate) | Impulssiperiaate yhdistää liikemäärän muutoksen, voiman ja ajan. | The impulse principle links change in momentum, force and time. | Impulssiperiaate yhdistää liikemäärän muutoksen, voiman ja ajan. |
+| 59 | `card:fy4-impulssiperiaate` (Impulssiperiaate) | Impulssiperiaate yhdistää liikemäärän muutoksen, voiman ja ajan. | The impulse–momentum principle links change in momentum, force and time. | Impulssiperiaate yhdistää liikemäärän muutoksen, voiman ja ajan. |
 | 60 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Hidastuvuus ja sen suunta päätellään liikeyhtälöstä. | The deceleration and its direction follow from the equation of motion. | Hidastuvuus ja sen suunta saadaan liikeyhtälöstä. |
 | 61 | `math:toisen-asteen-yhtalo` (Toisen asteen yhtälön ratkaisukaava) | Pysähtymismatkasta ratkaistaan nopeus toisen asteen yhtälöllä. | From the stopping distance, the speed is solved with a quadratic equation. | Pysähtymismatkasta lasketaan nopeus toisen asteen yhtälöllä. |
 
@@ -315,6 +315,6 @@ Vanhat rivit (poistuvat):
 | # | Kohde (näkyvä nimi) | fi | en | fi-easy |
 |---|---|---|---|---|
 | 62 | `card:fy4-newtonin-toinen-laki` (Newtonin toinen laki) | Hississä ja rinteessä kirjoitetaan $\Sigma\overline{F} = m\overline{a}$. | In the lift and on the slope you write $\Sigma\overline{F} = m\overline{a}$. | Hississä ja rinteessä kirjoitetaan $\Sigma\overline{F} = m\overline{a}$. |
-| 63 | `card:fy4-energiaperiaate` (Energiaperiaate) | Pulkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä. | The sledge's final speed follows from the energy principle and friction work. | Pulkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä. |
+| 63 | `card:fy4-energiaperiaate` (Energiaperiaate) | Pulkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä. | The sled's final speed follows from the energy principle and friction work. | Pulkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä. |
 | 64 | `math:trigonometria-suorakulmainen` (Suorakulmaisen kolmion sini ja kosini) | Rinteen korkeus on $L\sin\alpha$ ja tukivoima $mg\cos\alpha$. | The slope's height is $L\sin\alpha$ and the normal force $mg\cos\alpha$. | Rinteen korkeus on $L\sin\alpha$. Tukivoima on $mg\cos\alpha$. |
 

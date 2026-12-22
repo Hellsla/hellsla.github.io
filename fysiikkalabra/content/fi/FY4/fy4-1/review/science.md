@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c59e041c20384d58
+CONTENT-HASH: 5dfb8f0221acc776
 
 ## Blocking
 
 ## Polish
-- Row 1, fi-easy: "Paikan ja nopeuden kuvaajat alkavat tasaisen liikkeen kaavasta" can be read as the graphs starting there; the Finnish says the model is the starting point. E.g. "Paikan ja nopeuden kuvaajat perustuvat tasaisen liikkeen kaavaan $s = vt$."
 
 ## Checked
-- batch delta review: 2 rows: the straight (t, x) graph's slope is the velocity, as in the lesson; en says the same as fi.
+- batch delta review: the slope comes from two points on the line, not two raw points, as the lesson says; fi-easy row 1 is corrected; en and fi-easy say the same as fi.

@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d75e60994d04f24c
+CONTENT-HASH: 6d21518e68b92b45
 
 ## Blocking
 
 ## Polish
+- en, card:fy4-energiaperiaate: "sledge"; the en lesson says "sled".
 
 ## Checked
-- batch delta review: 3 rows against the lesson: ΣF = ma in the lift and on the slope, final speed from the energy principle with the friction work, h = L sin α and N = mg cos α; en and fi-easy say the same.
+- batch delta review: the sled's final speed from the energy principle and the work of friction; pulkka is the lesson's own word; en and fi-easy say the same as fi.

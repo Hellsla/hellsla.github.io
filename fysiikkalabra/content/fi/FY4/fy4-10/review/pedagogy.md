@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 84ec4b0cc476aea0
+CONTENT-HASH: 33133281aa0f2b10
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 84ec4b0cc476aea0
 (none)
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; "osa ... voi muuttua" is correct also for elastic collisions; no prediction disclosed.

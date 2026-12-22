@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 09032ff899cd134a
+CONTENT-HASH: 46b312c66153c7d9
 
 ## Blocking
 
 ## Polish
-- Row 21: fi and fi-easy say "naru", the lesson says "lanka" throughout.
-- Row 21, en: "counterforce"; the English lesson says "reaction force".
+- en, card:fy4-voima-ja-vastavoima: "The thread's pulls"; the en lesson says "string" throughout.
 
 ## Checked
-- batch delta review: 4 rows against the lesson and inquiry: one diagram per object, equations added so that T cancels, T1 and T2 are not a third-law pair, a from s = ½at² from rest (used in the inquiry's numeric task); en and fi-easy agree in meaning.
+- batch delta review: the string's pulls on two different objects are not a force and its reaction force, as in the lesson; en and fi-easy say the same as fi.

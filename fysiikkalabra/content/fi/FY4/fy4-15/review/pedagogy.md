@@ -1,11 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: 3c86013adf0187e3
+VERDICT: PASS
+CONTENT-HASH: 3dea3a64af53de13
 
 ## Blocking
-- Pohjatiedot-rivi *Potenssit*: "Tuulen teho on verrannollinen nopeuden kolmanteen potenssiin" answers pred-1 (eightfold) and the Miksi question before the student acts. Suggested: "Potenssilaskulla lasketaan, miten suure muuttuu, kun nopeus kaksinkertaistuu."
+(none)
 
 ## Polish
 (none)
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back. Teacher-approved pictures (hero, ilmalierio, vesivoimala) viewed as image files: clear; not judged with their labels.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; the Potenssit row no longer states the cube law; pred-1 and pred-2 stay open. Figures unchanged since round 1.

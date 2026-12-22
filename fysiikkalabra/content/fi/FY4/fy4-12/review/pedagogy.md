@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8dbee0192335654b
+CONTENT-HASH: baff90492a5d2f27
 
 ## Blocking
 (none)
 
 ## Polish
-- *Tasainen liike*: "Kumpikin liike kirjoitetaan muodossa $x = x_0 + vt$" reads as if both motions were always uniform, against the next row. Suggested: "Tasaisesti liikkuvan paikka on $x = x_0 + vt$; kappaleet merkitään samalle akselille."
+(none)
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; the uniform-motion row no longer calls both motions uniform; nothing discloses a prediction.

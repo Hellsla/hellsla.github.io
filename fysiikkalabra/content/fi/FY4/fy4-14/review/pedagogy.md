@@ -1,12 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: be239b0cd5402ab4
+VERDICT: PASS
+CONTENT-HASH: 7e15436c8f730e39
 
 ## Blocking
-- Pohjatiedot-rivi *Paino*: "Paino $mg$ pysyy samana, mutta ilmanvastus kasvaa nopeuden mukana" answers the Miksi question and gives the mechanism of pred-1 and pred-2 before the student commits. Suggested: "Paino on $G = mg$: se on putoajaan alaspäin vaikuttava voima."
-- Pohjatiedot-rivi *Newtonin ensimmäinen laki*: "Rajanopeudella voimat kumoavat toisensa, ja nopeus pysyy vakiona" gives the correct option of pred-1. Suggested: "Kun voimat kumoavat toisensa, nopeus ei muutu."
-
-## Polish
 (none)
 
+## Polish
+- *Newtonin toinen laki*: "Liikeyhtälöön merkitään suunta" is stiff. Suggested: "Liikeyhtälössä suunta alaspäin valitaan positiiviseksi."
+
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; the rows no longer say air resistance grows or name terminal speed; pred-1 to pred-3 stay open.

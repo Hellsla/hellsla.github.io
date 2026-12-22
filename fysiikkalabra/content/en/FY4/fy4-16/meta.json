@@ -18,7 +18,7 @@
   "image": false,
   "prior": {
     "card:fy4-newtonin-toinen-laki": "In the lift and on the slope you write $\\Sigma\\overline{F} = m\\overline{a}$.",
-    "card:fy4-energiaperiaate": "The sledge's final speed follows from the energy principle and friction work.",
+    "card:fy4-energiaperiaate": "The sled's final speed follows from the energy principle and friction work.",
     "math:trigonometria-suorakulmainen": "The slope's height is $L\\sin\\alpha$ and the normal force $mg\\cos\\alpha$."
   }
 }

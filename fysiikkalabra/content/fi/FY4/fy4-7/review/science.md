@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: d7797cb01ede655f
+CONTENT-HASH: 412087e99ff96a71
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: 4 rows against the lesson: ½mv² from the rise height v²/(2g), energy and the joule, G = mg in the potential energy, square root for the speed (used in the exercises); en and fi-easy say the same.
+- batch delta review: the rise height of a body thrown upwards from uniformly accelerated motion, as the lesson uses v²/(2g); en and fi-easy say the same as fi.

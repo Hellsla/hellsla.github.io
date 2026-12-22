@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d7797cb01ede655f
+CONTENT-HASH: 412087e99ff96a71
 
 ## Blocking
 (none)
 
 ## Polish
-- *Tasaisesti kiihtyvän liikkeen paikka*: "Nousukorkeudesta saadaan liike-energian lauseke" does not say what to fetch from that concept. Suggested: "Nousukorkeus $h = \tfrac{v^2}{2g}$ saadaan tasaisesti kiihtyvän liikkeen yhtälöistä."
+(none)
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; the rows no longer give $\tfrac12 mv^2$; pred-1 and pred-2 stay open.

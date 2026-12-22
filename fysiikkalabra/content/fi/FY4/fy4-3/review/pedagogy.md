@@ -1,12 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: c37b02b155867cd7
+VERDICT: PASS
+CONTENT-HASH: a22c10e2c9c988a2
 
 ## Blocking
-- Pohjatiedot-rivi *Nopeus*: "Newtonin ensimmäisessä laissa nopeuden suuruus ja suunta säilyvät" states the answer of pred-1 (the box keeps its speed). Suggested: "Nopeudella on suuruus ja suunta, ja kumpikin voi muuttua."
-- Pohjatiedot-rivi *Vektorit*: "Kolmannen lain voimapari on $\overline{F}_\text{AB} = -\overline{F}_\text{BA}$" states the answer of pred-2 (equal, opposite forces in the collision). Suggested: "Voimilla on suunta: vastakkainen vektori merkitään miinusmerkillä."
+(none)
 
 ## Polish
 (none)
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; the Nopeus and Vektorit rows no longer state the first- or third-law results; pred-1 and pred-2 stay open.

@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ab4942095f36ac88
+CONTENT-HASH: 0c2687e9931f76ed
 
 ## Blocking
 
 ## Polish
-- Row 24: α0 is not named; the relation μ0 = tan α0 holds at the limiting angle where the object starts to slide. Row 26 could say liukukitkakerroin, the house term for μ.
 
 ## Checked
-- batch delta review: 4 rows against the lesson and exercises: equations by components, weight split on the incline and μ0 = tan α0, friction from the change of velocity (used in the exercises), slope of the (N, Fμ) line is μ; en and fi-easy say the same.
+- batch delta review: weight split into components by the angle, acceleration from the change of velocity, slope of the line through the measured forces; the sliding condition is now stated; en and fi-easy say the same as fi.

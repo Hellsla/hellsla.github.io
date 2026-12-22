@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9b49d3c68c8a22db
+CONTENT-HASH: 27c84f924b8d5861
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- *Trigonometria*: the ending "kulma $\alpha$" is a loose fragment. Suggested: "Kun voima $F$ on kulmassa $\alpha$ vaakasuoraan nähden, sen komponentit ovat $F\cos\alpha$ ja $F\sin\alpha$."
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; the edit only names $F$ and $\alpha$; no new disclosure.

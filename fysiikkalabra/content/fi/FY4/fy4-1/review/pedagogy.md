@@ -1,11 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: c59e041c20384d58
+VERDICT: PASS
+CONTENT-HASH: 5dfb8f0221acc776
 
 ## Blocking
-- Pohjatiedot-rivi *Kulmakerroin*: "$(t, x)$-kuvaajan suoran jyrkkyys luetaan kulmakertoimena, joka on nopeus" answers pred-1 (faster cart B has the steeper line) before the student commits. Suggested: "Suoran kulmakerroin lasketaan kahdesta pisteestä: tätä tarvitset kuvaajien lukemisessa."
+(none)
 
 ## Polish
 (none)
 
 ## Checked
-- batch delta review: new Pohjatiedot rows checked against concept names, predictions and retrieval questions; other rows are clear about why to go back.
+- batch delta review: changed Pohjatiedot rows checked against the predictions; the Kulmakerroin row no longer says the slope is the velocity; pred-1 to pred-3 stay open.
