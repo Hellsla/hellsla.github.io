@@ -22,7 +22,7 @@
    "tilanne": {
     "*": "Kaikuluotaimen äänipulssin kaiku palaa merenpohjasta ${{t}}\\,\\text{ms}$ kuluttua lähettämisestä. Äänen nopeus on ${{v}}\\,\\text{km/s}$."
    },
-   "kysymys": "Kuinka syvä meri on kohdassa?",
+   "kysymys": "Kuinka syvä meri on siinä kohdassa?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{ms}$, $v={{v}}\\,\\text{km/s}$. Kysytty: etäisyys $d$.",
     "**Periaate.** Ääni kulkee kohteeseen ja takaisin, joten ajassa $t$ se kulkee matkan $2d$.",

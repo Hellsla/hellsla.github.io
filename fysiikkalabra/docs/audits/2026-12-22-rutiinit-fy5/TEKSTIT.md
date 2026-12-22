@@ -130,7 +130,7 @@ Ratkaisu:
 ### luotain
 
 - Tilanne: Kaikuluotaimen äänipulssin kaiku palaa merenpohjasta ${{t}}\,\text{ms}$ kuluttua lähettämisestä. Äänen nopeus on ${{v}}\,\text{km/s}$.
-- Kysymys: Kuinka syvä meri on kohdassa?
+- Kysymys: Kuinka syvä meri on siinä kohdassa?
 
 Ratkaisu:
 
