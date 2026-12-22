@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f26ea4dfb13a2902
+CONTENT-HASH: 02c78d9c04e26d81
 
 ## Blocking
 none
@@ -8,6 +8,5 @@ none
 none
 
 ## Checked
-- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
-- fy5-11-L2-01, value 1.299 (cosine instead of sine): the hint now asks the student to draw the picture, so it no longer refers to a missing figure.
-- It points to the triangle side without stating it; Finnish is correct.
+- Scope: only the reworded `mistakes` hints (`git diff HEAD~1 HEAD` of exercises.json) were judged; no screenshots.
+- L2-01 (1.5 = d/v): the hint now says which way the front advances and asks for a drawing, without giving the triangle relation or the answer; Finnish and terms match the solution.

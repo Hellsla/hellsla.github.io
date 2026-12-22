@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f26ea4dfb13a2902
+CONTENT-HASH: 02c78d9c04e26d81
 
 ## Blocking
 
 ## Polish
-- exercises.json:133 (L2-01, 1,5) — unchanged from the previous report: "Rintama ei kulje pitkin seinää", but the point where the front touches the wall does move along it (at v/sin α) — "Rintama etenee säteen suunnassa, ei seinän suunnassa."
 
 ## Checked
-- Scope narrowed by the coordinator: only the corrected `mistakes` hint wording in `git diff HEAD` was judged. The other hints were judged in the previous report (hash 82407bd5b2993f3f, which is the HEAD version); any other change in the packet's diff belongs to another session and was not reviewed here.
-- L2-01 (1,299 s): cosine for sine, 0,60 · cos 30° / 0,40; right answer 0,60 · sin 30° / 0,40 = 0,75 s. Both recomputed; both match.
-- The new hint is right: the task has no figure, so the student is told to draw one, and the remaining distance is the side opposite the angle of incidence.
-- The hint does not give the answer.
-- Hash f26ea4dfb13a2902 at the start and the end.
+- Scope: only the changed `mistakes` hint wording since the previous report (hash f26ea4dfb13a2902) was judged: L2-01 (1,5). Nothing else was reviewed again.
+- L2-01: 1,5 s is AB/v = 0,60 m / 0,40 m/s, the distance taken along the wall. The right answer is 0,60 m · sin 30° / 0,40 m/s = 0,75 s.
+- The new hint is right: the front advances along the ray, perpendicular to itself, at 0,40 m/s. It no longer denies that the contact point moves along the wall.
+- The hint agrees with the lesson's "säde näyttää etenemissuunnan kohtisuoraan rintamaa vastaan" and with the other hint of the task (1,299 s), and does not give the answer.
+- The Polish item of the previous report is fixed.
+- Hash 02c78d9c04e26d81 at the start and the end.

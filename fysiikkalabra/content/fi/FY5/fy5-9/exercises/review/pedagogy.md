@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 14ae375928215852
+CONTENT-HASH: 52bf95a99d2ff71f
 
 ## Blocking
 none
@@ -8,6 +8,6 @@ none
 none
 
 ## Checked
-- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
-- fy5-9-L1-03, value 20 (the square root of k/m without the factor 1/(2 pi)): "yksi tekijä puuttuu" is accurate and points to the formula without giving it.
-- The untaught term "kulmataajuus" is gone; Finnish is correct.
+- Scope: only the reworded `mistakes` hints (`git diff HEAD~1 HEAD` of exercises.json) were judged; no screenshots.
+- L1-05 (0.03, 0.06): "kappaleen" now matches the task's wording; the hint still asks for the path without giving 4A.
+- L2-09 (0.075 = A/T): "yksi tekijä puuttuu" is accurate (2π missing) and points to the expression without giving it; Finnish correct.

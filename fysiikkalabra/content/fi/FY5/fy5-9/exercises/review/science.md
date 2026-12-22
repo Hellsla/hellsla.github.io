@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 14ae375928215852
+CONTENT-HASH: 52bf95a99d2ff71f
 
 ## Blocking
 
 ## Polish
-- exercises.json:58 (L2-09, 0,075) — unchanged from the previous report: 0,075 m/s is A/T, so the factor 2π is missing; the hint speaks of uniform motion, which would give 4A/T = 0,30 m/s — "Tarkista suurimman nopeuden lauseke: kaikki tekijät eivät ole mukana."
-- exercises.json:7 (L1-05) — unchanged from the previous report: "punnuksen reittiä", but the task has a "kappale" — "kappaleen reittiä".
 
 ## Checked
-- Scope narrowed by the coordinator: only the corrected `mistakes` hint wording in `git diff HEAD` was judged. The other hints were judged in the previous report (hash 3e3b8b58ac595fa6, which is the HEAD version); any other change in the packet's diff belongs to another session and was not reviewed here.
-- L1-03 (20): the value is √(k/m) = 20 1/s, and the right answer is √(k/m)/(2π) = 3,18 Hz. Exactly one factor, 1/(2π), is missing, so the new hint is right. It no longer names the angular frequency.
-- L1-03 (0,3142): the period, unchanged and right.
-- The hint does not give the answer.
-- Hash 14ae375928215852 at the start and the end.
+- Scope: only the changed `mistakes` hint wording since the previous report (hash 14ae375928215852) was judged: L1-05 (0,03 and 0,06) and L2-09 (0,075). Nothing else was reviewed again.
+- L1-05: "kappaleen reittiä" now matches the task's "kappale". 0,03 m is A and 0,06 m is 2A; the right answer is 4A = 0,12 m, so counting how many amplitudes the path holds corrects both values.
+- L2-09: the figure gives A = 0,030 m and T = 0,40 s. 0,075 m/s is A/T; the right answer is 2πA/T = 0,471 m/s. Exactly the factor 2π is missing, so the new hint is right, and the wrong remark about uniform motion is gone.
+- The hints do not give the answers.
+- Both Polish items of the previous report are fixed.
+- Hash 52bf95a99d2ff71f at the start and the end.

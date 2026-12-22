@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c556554ab77a3dd7
+CONTENT-HASH: 12573be7c80377a5
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+none
 
 ## Checked
-- Only the `mistakes` hint wording changed since the last hint review (git diff HEAD, line 36) was judged; teacher-approved text.
-- L1-03 (20 = sqrt(k/m), 2π puuttuu): vihje osoittaa puuttuvan tekijän nimeämättä sitä.
-- No screenshots, as instructed.
+- Scope: only the reworded `mistakes` hints (`git diff HEAD~1 HEAD` of exercises.json) were judged; no screenshots.
+- L1-05 (0.03, 0.06): "kappaleen" matches the task; asks for the path without giving 4A.
+- L2-09 (0.075 = A/T): "Yksi tekijä puuttuu" is accurate (2π); short sentences, gives no answer.

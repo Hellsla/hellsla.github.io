@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 46b405c3f8683af2
+CONTENT-HASH: bd11c4289c61cf0a
 
 ## Blocking
+none
 
 ## Polish
+none
 
 ## Checked
-- Scope narrowed by the coordinator: only the reworded `mistakes` hint(s) (`git diff HEAD`, teacher-approved texts) were judged; no screenshots.
-- L2-01 (1.299): asks for a picture before the triangle question; matches the Finnish.
+- Scope: only the reworded `mistakes` hints (`git diff HEAD~1 HEAD` of exercises.json) were judged; no screenshots.
+- L2-01 (1.5 = d/v): names the direction of advance and asks for a drawing, without giving the triangle relation or the answer; matches the Finnish.
