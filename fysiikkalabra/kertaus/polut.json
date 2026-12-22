@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "polut": [
+    {
+      "id": "pinta-ala",
+      "course": "FY9",
+      "figure": "pinta-ala/tank",
+      "cards": ["fy3-2-L1-04", "fy4-2-L1-07", "fy6-6-L2-09", "fy6-9-L1-05"]
+    }
+  ]
+}
