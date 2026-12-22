@@ -359,7 +359,7 @@ E &= \text{share} \cdot P \cdot t
 $$
 **Conversions:** $t = 8760\,\text{h}$ and $1\,\text{TWh} = 10^{6}\,\text{MWh}$
 **Substitution:** Wind: $E = 0.30 \cdot 9000\,\text{MW} \cdot 8760\,\text{h} \approx 23.7 \cdot 10^{6}\,\text{MWh} \approx 24\,\text{TWh}$. Nuclear: $E = 0.90 \cdot 4400\,\text{MW} \cdot 8760\,\text{h} \approx 34.7 \cdot 10^{6}\,\text{MWh} \approx 35\,\text{TWh}$.
-**Answer:** Although the power of wind power is larger, it produces about $24\,\text{TWh}$ per year and nuclear power about $35\,\text{TWh}$. In addition, the production of wind power varies hourly from almost zero to full power, as the table shows, so in calm weather regulating power, storage or imports are needed. So the claim does not hold as it stands: wind power could replace nuclear power only if there were clearly more wind power and in addition regulating power and storage.
+**Answer:** Although the power of wind power is larger, it produces about $24\,\text{TWh}$ per year and nuclear power about $35\,\text{TWh}$. In addition, the production of wind power varies strongly during the day, as the table shows, so in calm weather regulating power, storage or imports are needed. So the claim does not hold as it stands: wind power could replace nuclear power only if there were clearly more wind power and in addition regulating power and storage.
 **Reasonableness:** The order of magnitude of the results, tens of terawatt-hours, corresponds to significant parts of the annual electricity consumption of Finland (about $80\,\text{TWh}$).
 
 ### Yleisiä virheitä
