@@ -1,22 +1,16 @@
-# FY8:n rutiiniharjoitukset: yhdeksän uutta pohjaa hyväksyttäväksi (103.8, PR #1782)
+# FY8:n rutiiniharjoitukset: yhdeksän uutta pohjaa (103.8, PR #1782)
 
 Jokaisesta pohjasta on alla yksi valmis esimerkkitehtävä, vastaus ja kuva. Sivu arpoo luvut ja tilanteen, joten opiskelija näkee useita muunnelmia. Kortin kuvassa (avattava) vastaus on tarkistettu ja ratkaisu auki. Kaikki opiskelijalle näkyvät tekstit suomeksi: [TEKSTIT.md](TEKSTIT.md).
 
-## Mitä tarvitaan sinulta
+## Päätökset ja korjaukset (B 657 ja B 665)
 
-Hyväksytkö yhdeksän pohjaa ja niiden tekstit? Alla avoimet kohdat ja suositus.
+Pohjat ja kysymykset 1–3 on hyväksytty. Kohdat 4 ja 5 on tehty: LED- ja annoskuvan vaihtoteksti kertoo nyt kuvasta luettavat ruudukon pisteet (akselien suureet ja yksiköt olivat jo tekstissä); fotonivirran laserissa on violetti (400–430 nm) ja sininen (431–470 nm) erikseen; F-18 on pikogrammoina ja megabecquereleina; ylemmän tason vastaus on alle 10 eV, joten siinä on aina kaksi desimaalia. Näille viidelle tehtiin delta-katselmointi.
 
-| # | Kysymys | Suositus |
-|---|---|---|
-| 1 | Fotonivirrassa teho on nanowatteina ja vastaus fotoneina nanosekunnissa (generaattori ei näytä vastausta muodossa 3,1·10¹⁵ ilman uutta muutosta). Käykö? | Kyllä. |
-| 2 | Poikkeamat hyväksytystä aiheluettelosta: fotonivirran siirtymät E4→E2, E3→E1, E4→E1; sana ”estojännite” ja hc ≈ 1240 eV·nm; ylemmän tason energia mitataan perustilasta; LED-kuvasta pois virhemalli eU = hc/λ; Tc-99m 6,01 h; F-18 GBq; massa–energiaan lisätty ajan ratkaiseminen. Käyvätkö? | Kyllä. |
-| 3 | Tyypit 7 (hajoamislaki), 8 (gammasäteilyn vaimeneminen) ja 12 (punasiirtymä) tarvitsevat generaattorimuutoksen (#1826, luonnos). Tehdäänkö ne omassa erässään sen jälkeen? | Kyllä, oma erä, kun #1826 on yhdistetty. |
-| 4 | LED- ja annoskuvan vaihtoteksti ei kerro kuvan lukuarvoja, joten ruudunlukijalla tehtävää ei voi ratkaista. Lisätäänkö arvot vaihtotekstiin (vaatii uuden katselmointikierroksen näille kahdelle)? | Kyllä, seuraavassa erässä. |
-| 5 | Pienet viimeistelyt jäivät tekemättä: ”sinisen” laserin 400–430 nm on oikeastaan violettia; yli 10 eV:n ylemmän tason vastauksessa on yksi desimaali; F-18:n 10–35 GBq on suuri määrä tutkimusnäytteeksi. | Korjataan seuraavassa erässä. |
+Huomio: monivalinnan valintanappi on 20 px korkea (klikattava rivi 79 px), ja `check_layout` hylkää sen. Korjaus on jaetussa tyylissä (#1826).
 
-Katselmoitu ja tarkistettu vain 360 px:n leveydellä; muita leveyksiä ei ole katsottu. Lukujen sivuilta tulevat linkit tälle harjoitussivulle tulevat generaattorimuutoksen (#1826) mukana.
+Katselmoitu 360 px:llä; `check_layout` ajettu 360–1920 px (ainoa löydös yllä). Lukujen linkit tälle sivulle tulevat #1826:n mukana.
 
-Yhdistämisjärjestys: #1706 ja #1772 ensin (haara sisältää ne), sitten #1782.
+Yhdistämisjärjestys: #1706 ja #1772 ensin, sitten #1782.
 
 ## Katselmoinnit
 

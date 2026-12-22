@@ -9,7 +9,7 @@
     "tyo": "Työvalon LEDin kynnysjännite on $U_\\text{k}={{U}}\\,\\text{V}$. Kuvassa on mittauksiin sovitettu suora, ja tämänkin LEDin oletetaan olevan sillä. Valon nopeus on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
    },
    "kysymys": "Mikä on kuvan suoran mukaan tämän LEDin valon aallonpituus yksikössä $\\text{nm}$?",
-   "kuva_alt": "Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f (10^14 Hz) funktiona. Eriväristen LEDien mittauspisteet ovat lähellä nousevaa suoraa. Vaaka-akseli alkaa arvosta 4 ja pystyakseli arvosta 1,5, ja ruudukko auttaa lukemisessa.",
+   "kuva_alt": "Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f (10^14 Hz) funktiona. Eriväristen LEDien mittauspisteet ovat lähellä nousevaa suoraa. Vaaka-akseli alkaa arvosta 4 ja pystyakseli arvosta 1,5, ja ruudukko auttaa lukemisessa. Suora kulkee ruudukon pisteiden (4,6; 1,80) ja (7,0; 2,80) kautta.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $U_\\text{k}={{U}}\\,\\text{V}$, kuvaaja ja $c$. Kysytty: aallonpituus $\\lambda$ yksikössä $\\text{nm}$.",
     "**Periaate.** Suora kertoo, miten kynnysjännite riippuu taajuudesta. Aallonpituus saadaan taajuudesta aaltoliikkeen perusyhtälöllä $c=f\\lambda$.",

@@ -60,7 +60,8 @@
    "tilanne": {
     "punainen": "Punaisen laserin valon aallonpituus on ${{lam}}\\,\\text{nm}$. Suotimet (valoa heikentävät levyt) heikentävät sädettä. Ilmaisimeen osuu ${{P}}\\,\\text{nW}$:n teho. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
     "vihrea": "Vihreän laserin valon aallonpituus on ${{lam}}\\,\\text{nm}$. Suotimet (valoa heikentävät levyt) heikentävät sädettä. Ilmaisimeen osuu ${{P}}\\,\\text{nW}$:n teho. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
-    "sininen": "Sinisen laserin valon aallonpituus on ${{lam}}\\,\\text{nm}$. Suotimet (valoa heikentävät levyt) heikentävät sädettä. Ilmaisimeen osuu ${{P}}\\,\\text{nW}$:n teho. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
+    "sininen": "Sinisen laserin valon aallonpituus on ${{lam}}\\,\\text{nm}$. Suotimet (valoa heikentävät levyt) heikentävät sädettä. Ilmaisimeen osuu ${{P}}\\,\\text{nW}$:n teho. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "violetti": "Violetin laserin valon aallonpituus on ${{lam}}\\,\\text{nm}$. Suotimet (valoa heikentävät levyt) heikentävät sädettä. Ilmaisimeen osuu ${{P}}\\,\\text{nW}$:n teho. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
    },
    "kysymys": "Montako fotonia ilmaisimeen osuu keskimäärin yhdessä nanosekunnissa?",
    "ratkaisu": [

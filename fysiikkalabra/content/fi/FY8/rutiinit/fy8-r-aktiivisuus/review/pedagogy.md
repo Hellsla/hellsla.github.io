@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: eb2252bae132d172
+CONTENT-HASH: 32447b8a112a946a
 
 ## Blocking
 - None.
 
 ## Polish
-- Reasonableness gives one general N range for all isotopes; a check with this item's own numbers would teach more.
+- pet and elain contexts speak of a measured "annos"/"dose" but the question asks the activity of the "näyte"/"sample" (fi, en, fi-easy); wording such as "Mikä on aktiivisuus" would fit all contexts.
+- Reasonableness gives an order of magnitude for N but not for this item's activity.
 
 ## Checked
-- Stacked formula with A = λN step (three languages) removes the jump from N and λ to A.
-- PET "production batch" and hospital "delivered sample" contexts are now plausible, fi-easy explains valmistuserä.
-- Answer step names which values set the three significant figures.
-- Round 2: delta of the card's template, fi, en and fi-easy texts against round 1.
+- Delta review: F-18 variant in fi, en, fi-easy and the template (pg, MBq, contexts, ranges, feedback).
+- Activities are plausible per context (PET about 175–350 MBq, animal about 5–21 MBq, laboratory about 4–35 MBq). Units agree across question, solution and pg-conversion feedback; the N range 10^10–10^13 matches the masses; fi-easy explains PET and half-life.

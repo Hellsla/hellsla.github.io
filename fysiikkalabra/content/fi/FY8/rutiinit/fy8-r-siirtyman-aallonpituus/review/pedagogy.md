@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6e58288b3831a036
+CONTENT-HASH: a4b5a404e579c921
 
 ## Blocking
 - None.
@@ -8,7 +8,5 @@ CONTENT-HASH: 6e58288b3831a036
 - None.
 
 ## Checked
-- Aligned two-line formula in all three languages: readable without the earlier connective.
-- ion wording fixed in fi and en; wavelength range narrowed, so the 775 nm edge polish from round 1 is resolved.
-- Round 2: delta of the card's template, fi, en and fi-easy texts against round 1.
-- Round 3: delta fi-easy ylataso/ioni, "Atomi lähettää fotonin" to "Ioni lähettää fotonin"; verified in the file, round-2 polish resolved.
+- Delta review: template only (constraint keeping upper-level answers at most 9.99 eV, updated test case); texts unchanged in all three languages.
+- Test case 3.50 V, 250 nm gives about 8.46 eV; the narrower range does not change the skill practised or the wording.

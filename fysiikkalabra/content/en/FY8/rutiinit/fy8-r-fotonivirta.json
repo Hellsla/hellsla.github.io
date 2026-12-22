@@ -60,7 +60,8 @@
    "tilanne": {
     "punainen": "A red laser emits light with a wavelength of ${{lam}}\\,\\text{nm}$. Filters weaken the beam so that a power of ${{P}}\\,\\text{nW}$ reaches a detector. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
     "vihrea": "A green laser emits light with a wavelength of ${{lam}}\\,\\text{nm}$. Filters weaken the beam so that a power of ${{P}}\\,\\text{nW}$ reaches a detector. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
-    "sininen": "A blue laser emits light with a wavelength of ${{lam}}\\,\\text{nm}$. Filters weaken the beam so that a power of ${{P}}\\,\\text{nW}$ reaches a detector. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
+    "sininen": "A blue laser emits light with a wavelength of ${{lam}}\\,\\text{nm}$. Filters weaken the beam so that a power of ${{P}}\\,\\text{nW}$ reaches a detector. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "violetti": "A violet laser emits light with a wavelength of ${{lam}}\\,\\text{nm}$. Filters weaken the beam so that a power of ${{P}}\\,\\text{nW}$ reaches a detector. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
    },
    "kysymys": "How many photons reach the detector on average in one nanosecond?",
    "ratkaisu": [

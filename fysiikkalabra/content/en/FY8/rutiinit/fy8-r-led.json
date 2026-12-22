@@ -9,7 +9,7 @@
     "tyo": "The LED of a work lamp has a threshold voltage of $U_\\text{k}={{U}}\\,\\text{V}$. The figure shows a line fitted to measurements, and this LED is assumed to lie on it too. The speed of light is $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
    },
    "kysymys": "According to the line in the figure, what is the wavelength of this LED's light in $\\text{nm}$?",
-   "kuva_alt": "Graph: the threshold voltage U_k (V) of LEDs against the frequency f (10^14 Hz) of the light. The data points of LEDs of different colours lie close to a rising straight line. The horizontal axis starts at 4 and the vertical axis at 1.5, and a grid helps with reading.",
+   "kuva_alt": "Graph: the threshold voltage U_k (V) of LEDs against the frequency f (10^14 Hz) of the light. The data points of LEDs of different colours lie close to a rising straight line. The horizontal axis starts at 4 and the vertical axis at 1.5, and a grid helps with reading. The line passes through the grid points (4.6, 1.80) and (7.0, 2.80).",
    "ratkaisu": [
     "**Given and asked.** Given: $U_\\text{k}={{U}}\\,\\text{V}$, the graph and $c$. Asked: the wavelength $\\lambda$ in $\\text{nm}$.",
     "**Principle.** The line shows how the threshold voltage depends on the frequency. The wavelength follows from the frequency with the wave equation $c=f\\lambda$.",

@@ -251,6 +251,7 @@ Kuvan vaihtoehtoteksti: Erään kuvitteellisen atomin energiatasokaavio: tasot E
 - *punainen*: Punaisen laserin valon aallonpituus on ${{lam}}\,\text{nm}$. Säde vaimennetaan suotimilla niin, että ilmaisimeen osuu ${{P}}\,\text{nW}$:n teho. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$ ja $c=2{,}998\cdot10^{8}\,\text{m/s}$.
 - *vihrea*: Vihreän laserin valon aallonpituus on ${{lam}}\,\text{nm}$. Säde vaimennetaan suotimilla niin, että ilmaisimeen osuu ${{P}}\,\text{nW}$:n teho. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$ ja $c=2{,}998\cdot10^{8}\,\text{m/s}$.
 - *sininen*: Sinisen laserin valon aallonpituus on ${{lam}}\,\text{nm}$. Säde vaimennetaan suotimilla niin, että ilmaisimeen osuu ${{P}}\,\text{nW}$:n teho. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$ ja $c=2{,}998\cdot10^{8}\,\text{m/s}$.
+- *violetti*: Violetin laserin valon aallonpituus on ${{lam}}\,\text{nm}$. Säde vaimennetaan suotimilla niin, että ilmaisimeen osuu ${{P}}\,\text{nW}$:n teho. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$ ja $c=2{,}998\cdot10^{8}\,\text{m/s}$.
 
 **Kysymys:** Kuinka monta fotonia ilmaisimeen osuu keskimäärin yhdessä nanosekunnissa?
 
@@ -264,7 +265,7 @@ Kuvan vaihtoehtoteksti: Erään kuvitteellisen atomin energiatasokaavio: tasot E
 6. **Vastaus.** $\dfrac{N}{t}\approx{{a}}\cdot10^{9}\,\dfrac{1}{\text{s}}={{a}}\,\dfrac{1}{\text{ns}}$. Lähtöarvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 7. **Järkevyys.** Näkyvän valon fotonin energia on vain muutama elektronivoltti, joten jo nanowattien teholla fotoneja tulee miljardeja sekunnissa.
 
-**Esimerkkiarvonta** (vihrea): Vihreän laserin valon aallonpituus on $516\,\text{nm}$. Säde vaimennetaan suotimilla niin, että ilmaisimeen osuu $3,32\,\text{nW}$:n teho. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$ ja $c=2{,}998\cdot10^{8}\,\text{m/s}$. **Vastaus: 8,62 1/ns**
+**Esimerkkiarvonta** (violetti): Violetin laserin valon aallonpituus on $400\,\text{nm}$. Säde vaimennetaan suotimilla niin, että ilmaisimeen osuu $1,00\,\text{nW}$:n teho. Käytä arvoja $h=6{,}626\cdot10^{-34}\,\text{J}\cdot\text{s}$ ja $c=2{,}998\cdot10^{8}\,\text{m/s}$. **Vastaus: 2,01 1/ns**
 
 ### Virhepalautteet
 
@@ -352,7 +353,7 @@ Kuvan vaihtoehtoteksti: Erään kuvitteellisen atomin energiatasokaavio: tasot E
 
 ![](../../../assets/pics/fy8/rutiini-led.png)
 
-Kuvan vaihtoehtoteksti: Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f (10^14 Hz) funktiona. Eriväristen LEDien mittauspisteet ovat lähellä nousevaa suoraa. Vaaka-akseli alkaa arvosta 4 ja pystyakseli arvosta 1,5, ja ruudukko auttaa lukemisessa.
+Kuvan vaihtoehtoteksti: Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f (10^14 Hz) funktiona. Eriväristen LEDien mittauspisteet ovat lähellä nousevaa suoraa. Vaaka-akseli alkaa arvosta 4 ja pystyakseli arvosta 1,5, ja ruudukko auttaa lukemisessa. Suora kulkee ruudukon pisteiden (4,6; 1,80) ja (7,0; 2,80) kautta.
 
 **Kysymys:** Mikä on kuvan suoran mukaan tämän LEDin valon aallonpituus yksikössä $\text{nm}$?
 
@@ -426,23 +427,23 @@ Kuvan vaihtoehtoteksti: Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f 
 
 **Tilanteet**
 
-- *pet*: PET-kuvauksia varten tehdyssä valmistuserässä on ${{m}}\,\text{ng}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
-- *syklotroni*: Syklotronissa valmistetussa näytteessä on ${{m}}\,\text{ng}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
-- *tutkimus*: Tutkimuslaboratorion näytteessä on ${{m}}\,\text{ng}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
+- *pet*: PET-kuvausta varten mitatussa annoksessa on ${{m}}\,\text{pg}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
+- *tutkimus*: Tutkimuslaboratorion näytteessä on ${{m}}\,\text{pg}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
+- *elain*: Koe-eläimen PET-kuvaukseen mitatussa annoksessa on ${{m}}\,\text{pg}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$.
 
-**Kysymys:** Mikä on näytteen aktiivisuus yksikössä $\text{GBq}$?
+**Kysymys:** Mikä on näytteen aktiivisuus yksikössä $\text{MBq}$?
 
 **Ratkaisu**
 
-1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{ng}$, $T_{1/2}$, $M$ ja $N_\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\text{GBq}$.
+1. **Annettu ja kysytty.** Annettu: $m={{m}}\,\text{pg}$, $T_{1/2}$, $M$ ja $N_\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\text{MBq}$.
 2. **Periaate.** Aktiivisuus on hajoamisten määrä sekunnissa, $A=\lambda N$. Ydinten määrä $N$ saadaan massasta ja hajoamisvakio $\lambda$ puoliintumisajasta.
 3. **Kaava.** $\begin{aligned}N&=\dfrac{mN_\text{A}}{M}\\[4pt]\lambda&=\dfrac{\ln 2}{T_{1/2}}\\[4pt]A&=\lambda N\\[4pt]&=\dfrac{\ln 2}{T_{1/2}}\cdot\dfrac{mN_\text{A}}{M}\end{aligned}$
-4. **Muunnokset.** $m={{m}}\cdot10^{-9}\,\text{g}$ ja $T_{1/2}=110\,\text{min}\cdot60\,\tfrac{\text{s}}{\text{min}}$. Lopuksi $1\,\text{GBq}=10^{9}\,\text{Bq}$.
-5. **Sijoitus.** $\begin{aligned}A&=\dfrac{\ln 2}{110\,\text{min}\cdot60\,\tfrac{\text{s}}{\text{min}}}\\&\quad\cdot\dfrac{{{m}}\cdot10^{-9}\,\text{g}}{18{,}0\,\text{g/mol}}\\&\quad\cdot6{,}022\cdot10^{23}\,\text{mol}^{-1}\end{aligned}$
-6. **Vastaus.** $A={{a}}\,\text{GBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa, joten vastauksessa on kolme.
-7. **Järkevyys.** Ytimiä $N=mN_\text{A}/M$ on noin $10^{13}$–$10^{15}$, ja sekunnissa niistä hajoaa vain pieni osa. Lyhyempi puoliintumisaika antaisi samasta ydinmäärästä suuremman aktiivisuuden.
+4. **Muunnokset.** $m={{m}}\cdot10^{-12}\,\text{g}$ ja $T_{1/2}=110\,\text{min}\cdot60\,\tfrac{\text{s}}{\text{min}}$. Lopuksi $1\,\text{MBq}=10^{6}\,\text{Bq}$.
+5. **Sijoitus.** $\begin{aligned}A&=\dfrac{\ln 2}{110\,\text{min}\cdot60\,\tfrac{\text{s}}{\text{min}}}\\&\quad\cdot\dfrac{{{m}}\cdot10^{-12}\,\text{g}}{18{,}0\,\text{g/mol}}\\&\quad\cdot6{,}022\cdot10^{23}\,\text{mol}^{-1}\end{aligned}$
+6. **Vastaus.** $A={{a}}\,\text{MBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa, joten vastauksessa on kolme.
+7. **Järkevyys.** Ytimiä $N=mN_\text{A}/M$ on noin $10^{10}$–$10^{13}$, ja sekunnissa niistä hajoaa vain pieni osa. Lyhyempi puoliintumisaika antaisi samasta ydinmäärästä suuremman aktiivisuuden.
 
-**Esimerkkiarvonta** (syklotroni): Syklotronissa valmistetussa näytteessä on $2,80\,\text{ng}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$. **Vastaus: 9,84 GBq**
+**Esimerkkiarvonta** (elain): Koe-eläimen PET-kuvaukseen mitatussa annoksessa on $3,95\,\text{pg}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\,\text{min}$, moolimassa $M=18{,}0\,\text{g/mol}$ ja Avogadron vakio $N_\text{A}=6{,}022\cdot10^{23}\,\text{mol}^{-1}$. **Vastaus: 13,9 MBq**
 
 ### `akt-tc99m`
 
@@ -473,10 +474,10 @@ Kuvan vaihtoehtoteksti: Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f 
 - `akt-i131-ei-ng`: Massa on käytetty grammoina muuntamatta. Muunna nanogrammat: $1\,\text{ng}=10^{-9}\,\text{g}$.
 - `akt-f18-ei-sek`: Puoliintumisaikaa ei ole muunnettu sekunneiksi. Becquerel on yksi hajoaminen sekunnissa, joten $T_{1/2}$ on annettava sekunteina.
 - `akt-f18-ei-ln2`: Kertoimesta puuttuu $\ln 2$. Hajoamisvakio on $\lambda=\ln 2/T_{1/2}$, ei $1/T_{1/2}$.
-- `akt-f18-ei-ng`: Massa on käytetty grammoina muuntamatta. Muunna nanogrammat: $1\,\text{ng}=10^{-9}\,\text{g}$.
 - `akt-tc-ei-sek`: Puoliintumisaikaa ei ole muunnettu sekunneiksi. Becquerel on yksi hajoaminen sekunnissa, joten $T_{1/2}$ on annettava sekunteina.
 - `akt-tc-ei-ln2`: Kertoimesta puuttuu $\ln 2$. Hajoamisvakio on $\lambda=\ln 2/T_{1/2}$, ei $1/T_{1/2}$.
 - `akt-tc-ei-ng`: Massa on käytetty grammoina muuntamatta. Muunna nanogrammat: $1\,\text{ng}=10^{-9}\,\text{g}$.
+- `akt-f18-ei-pg`: Massa on käytetty grammoina muuntamatta. Muunna pikogrammat: $1\,\text{pg}=10^{-12}\,\text{g}$.
 
 ## Säteilyannos (`fy8-r-annos`)
 
@@ -557,7 +558,7 @@ Kuvan vaihtoehtoteksti: Kuvaaja: LEDin kynnysjännite U_k (V) valon taajuuden f 
 
 ![](../../../assets/pics/fy8/rutiini-betoni.png)
 
-Kuvan vaihtoehtoteksti: Kuvaaja: annosnopeus betonin paksuuden funktiona. Vaaka-akselilla on paksuus senttimetreinä, pystyakselilla annosnopeus mikrosieverteinä tunnissa. Käyrä laskee loiventuen.
+Kuvan vaihtoehtoteksti: Kuvaaja: annosnopeus betonin paksuuden funktiona. Vaaka-akselilla on paksuus senttimetreinä, pystyakselilla annosnopeus mikrosieverteinä tunnissa. Käyrä laskee loiventuen. Käyrä kulkee ruudukon pisteiden (0; 80), (5; 40), (10; 20), (15; 10) ja (20; 5) kautta.
 
 **Kysymys:** Kuinka suuren annoksen työntekijä saa yksikössä $\mu\text{Sv}$?
 

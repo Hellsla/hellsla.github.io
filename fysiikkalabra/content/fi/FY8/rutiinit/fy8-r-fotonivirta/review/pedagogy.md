@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4d852b0f14f9f9b4
+CONTENT-HASH: c152928fba02e7db
 
 ## Blocking
 - None.
@@ -8,6 +8,5 @@ CONTENT-HASH: 4d852b0f14f9f9b4
 - fi-easy headings (Sijoitus, Järkevyys, Yksikönmuunnokset) differ from some other FY8 cards.
 
 ## Checked
-- New sentence that the figure's energy levels are exact (all situations, three languages): clear, discloses nothing.
-- Laser formula now stacked on separate lines; hc given with one more digit consistently in three languages.
-- Round 2: delta of the card's template, fi, en and fi-easy texts against round 1.
+- Delta review: new violet laser context in fi, en, fi-easy, and the template ranges.
+- Violet 400–430 nm and blue 431–470 nm: colour names now match the wavelengths. Each violet text is parallel to the blue one in the same language and discloses nothing.
