@@ -2737,6 +2737,13 @@ ol.lessons li.ch-theme-row:first-child{margin-top:.2rem}
 ol.lessons li.ch-theme-row[hidden]{display:none}
 ol.lessons li.ch-theme-row>h3.ch-theme{margin:0;font:700 1.0625rem/1.3 var(--sans);letter-spacing:0;text-transform:none;color:var(--accent-deep)}
 ol.lessons li.ch-theme-row>.ch-range{font:500 var(--fs-small)/1.3 var(--sans);color:var(--ink-2)}
+ol.lessons li.ch-theme-row>.ch-intro{flex:0 0 100%;font-size:var(--fs-inner);margin-top:.35rem}
+.ch-intro>*{max-width:var(--measure)}
+.ch-intro .ch-q{margin:0 0 .4rem;font-weight:600}
+.ch-intro h4{margin:.4rem 0 .15rem;font-size:var(--fs-ui)}
+.ch-intro ul{margin:0;padding-left:1.1rem;list-style:disc}
+.ch-intro li{display:list-item;margin:0;padding:0;border:0}
+.ch-intro .ch-task{margin:.4rem 0 0}
 /* with theme rows a card has no label row of its own: a plain flex cell, its box as tall as the row's tallest (also
    FY9, FY14 and the FY10 bank, teacher 2026-11-10) */
 ol.lessons.ch-cards:has(>li.ch-theme-row)>li.ch-card{display:flex;align-items:stretch;grid-row:auto;grid-template-rows:none}
