@@ -1,6 +1,6 @@
 # 98.15 TSC: Mission Log (brief osio 17, 75.C3)
 
-Opettajalle ennen yhdistämistä. **Mitään alla olevaa tekstiä ei ole hyväksytty**, ennen kuin hyväksyntä on B-rivinä mainissa.
+**Hyväksytty:** B 558 (opettaja 2026-12-22 "Hyväksyn"; tulossa mainiin #1759:ssä): tekstit, yksi merkintä oppituntia kohti, ei virstanpylväitä, L14:lle ei riviä.
 Muutokset vain `jaksot/transatlantic/lessons/`-tiedostoissa; ei jaettuja tiedostoja, ei uusia kuvia, ei tallennusta eikä oppilastietoja.
 
 ## Oli jo
@@ -12,7 +12,7 @@ Tulostettava A4-sivu `transatlantic-mission-log.html` (16 merkintää, neljä ki
 
 ## Ei tehty
 - L14: työn alla muualla (#1733), ei riviä eikä muutosta.
-- Yhdeksän virstanpylvästä (75.C3 "9 osiota"): opettajan päätös 12 auki; merkintä on yhä yksi per oppitunti.
+- Yhdeksän virstanpylvästä (75.C3 "9 osiota"): ei tehdä (B 558); merkintä on yksi per oppitunti.
 - 3–5 minuutin merkintäaikaa ei ole mitattu; L1:n ja L10:n wrap-up ovat pidempiä (L10:n logiosuus 4 min).
 
 ## Uudet ja muutetut tekstit (vanha → uusi)
@@ -41,7 +41,7 @@ Tulostettava A4-sivu `transatlantic-mission-log.html` (16 merkintää, neljä ki
 - L12: Did the change help the user, what did it cost and what do we do next? One or two sentences. → Did the change help the user, what did it cost, and what would I do differently next time? One or two sentences.
 - L16: What did we learn about our own work from the questions and the feedback? One or two sentences. → What did we learn about our own work from the questions and the feedback, and what did we learn from another team? Two sentences.
 
-### Vain avainmerkinnät vaaditaan (päätös 7 / B 542; ei vielä mainissa tätä kirjoitettaessa)
+### Vain avainmerkinnät vaaditaan (päätös 7 / B 542)
 Arvosanasta ei puhuta opiskelijalle.
 - Mission Control -kortti: What to write down after each lesson, ready to print. → What to write down, and after which lessons, ready to print.
 - Mission Log, How to use it: After each lesson, write the entry for that lesson while it is fresh. → The key entries are those after Lessons 7, 8 and 12 and your final entry in Lesson 16: always write them, while the work is fresh. The other entries are optional, even if the end of a lesson tells you to write one.
