@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 48c18a61c6d1b41a
+CONTENT-HASH: 8772db91317bab3d
 
-Delta review of the rubric change (criteria to ticks), second round: the corrected ticks of commits dc34f655 and c24ea45f and the sentences that name them.
+Delta review of the rubric change (criteria to ticks): the corrected ticks (dc34f655, c24ea45f) and the sentences that name them.
 
 ## Blocking
 None. Both earlier findings are resolved:
@@ -17,11 +17,12 @@ None. Both earlier findings are resolved:
 
 ## Checked
 - fy7-s3 b1: "at the same power" is back, so the inverse proportion of current and voltage is stated with its condition.
-- fy7-s3 d1, d2: resistance 1/30, area and mass 30-fold (5,5² = 30,25). The accepted estimate now satisfies both ticks, and so does a full calculation (4540 mm², 613 t).
-- fy7-s4 b3: asks only what the task asks; the physics is right.
+- fy7-s3 d1, d2: resistance 1/30, area and mass 30-fold (5,5² = 30,25). The accepted estimate now satisfies both ticks.
+- fy7-s4 b3: asks only what the task asks.
 - fy7-s5 a1: sin θ = kλ/d gives a line through the origin, slope 1/d, or d with swapped axes.
-- fy7-s5 b1: one point far from the origin on a line through the origin is enough. It matches the detail and the solution.
-- fy7-s5 d3, helium–sodium angle difference recomputed: 0,05° in the first order (above 0,01°), 0,14° in the second, 0,39° in the second with 800 lines/mm, 0,26° in the first with 1500 lines/mm. Each accepted improvement separates the maxima.
+- fy7-s5 b1: one point far from the origin on a line through the origin is enough.
+- fy7-s5 d3, helium–sodium angle difference recomputed: 0,05° in the first order (above 0,01°), 0,14° in the second, 0,39° in the second with 800 lines/mm, 0,26° in the first with 1500 lines/mm.
 - The naming sentences in s3 d, s5 a and s5 b quote the new ticks, and their methods satisfy them.
-- The three languages say the same. Points unchanged (83 p). Everything else was judged in the first round.
+- The three languages say the same. Points unchanged (83 p).
+- Re-check after commit 6b33601a (only change since 48c18a61c6d1b41a): quoted tick names now stop before a bracket. Every quotation still matches exactly one tick of its task, and no method, number or tick changed.
 - Hash same at start and end.

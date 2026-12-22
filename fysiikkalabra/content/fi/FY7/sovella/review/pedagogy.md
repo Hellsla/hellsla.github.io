@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 48c18a61c6d1b41a
+CONTENT-HASH: 8772db91317bab3d
 
 ## Blocking
 None.
@@ -18,3 +18,4 @@ None.
 - Each changed tick is something a student can see in their own answer; points and part sums unchanged.
 - Naming sentences point to the new tick openings.
 - The changed fi ticks were read with their details.
+- Commit 6b33601a: shortened tick-name quotations in "Hyväksytään myös"; each still identifies its tick.
