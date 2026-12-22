@@ -1,16 +1,18 @@
-VERDICT: PASS
-CONTENT-HASH: 0fd9280d139201ab
+VERDICT: FAIL
+CONTENT-HASH: 01d47239bb585b8a
 
 ## Blocking
+- content/en/FY5/fy5-6/exercises/exercises.json:160 — **A** — L1-12, feedback of the correct option: "$F$ is about $2\cdot10^{20}$ N, that is a hundred quintillion newtons". $2\cdot10^{20}$ is two hundred quintillion; the words give half the value ($10^{20}$) — write "about two hundred quintillion newtons", or "so the order of magnitude is $10^{20}$ N".
 
 ## Polish
-- none.
+- content/en/FY5/fy5-6/exercises/solutions.md:109 — L3-02 (unchanged text): the shown speeds give $7672.17 - 7671.03 = 1.14$, but 1.13 is printed (unrounded 1.1332) — show three decimals, 7672.166 and 7671.033.
+- content/en/FY5/fy5-6/exercises/solutions.md — L1-03 formula: the row $m\tfrac{v^2}{r}$ is not used; $a_\text{n} = \gamma M/r^2$ follows from $\gamma\tfrac{Mm}{r^2} = m a_\text{n}$ — write that row instead.
 
 ## Checked
-- fy5-6-L2-09 recomputed from the verified NASA values (57.9/88.0 … 778.5/4331): a³ 0.194–471.8, T² 0.00774–18.76, T²/a³ 0.0399–0.0398 (spread 0.35 %); Mercury–Mars and Jupiter within 0.2 % of the Earth. Uranus −0.33 %, Saturn −1.26 % and Neptune −2.46 % match the stated 0.3, 1.3 and 2.5 %.
-- fy5-6-L2-09 part d: T_Mars = 365.2 d·(228.0/149.6)^1.5 = 687.12 d → 687.1 d (box 687.1 d, tolerance 0.02 right); 0.02 % from 687.0 d; with 227.9 the result is 686.67 d. Slope (100; 4.0)–(400; 15.9) gives 0.040. k = 2.97·10⁻¹⁹ s²/m³ gives M = 1.99·10³⁰ kg.
-- Physics: T² = 4π²r³/(γM) is derived from the chapter's circular-orbit model, and its conditions are stated (planet mass negligible, other planets ignored). Kepler III for ellipses is right with a in place of r. Marked "Extension task." as in the Finnish.
-- The changed sig-fig reasons (L2-01 9.57·10³ km, Δv 1.13 m/s with altitudes taken as exact, Jupiter 1.90·10²⁷ kg, satellite B, 3.87/15.5 kN, star 1.59·10³⁰ kg, Moon probe 1.45 m/s²) are right and say the same as the Finnish.
-- Script comparison of fi and en: every number is identical (word order only).
-- Paragraph split (7e7a8777a9) verified text-identical: whitespace-normalised text equal, word diff shows no changed word, number or formula.
-- Hash unchanged at start and end of the re-check.
+- L3-03: $\sqrt{\gamma M/r}$ at 400 km gives 7.671 km/s, so 7.67 is right and agrees with row A of the satellite table. The 7.66 km/s elsewhere belongs to $r = 6790$ km (7.660), so there is no contradiction.
+- L2-09: the ratio $T^2/a^3$ from the table values deviates by −0.33 % (Uranus), −1.26 % (Saturn) and −2.46 % (Neptune). "About 2.5 %" is right, and calling it a mismatch of the tabulated values, not a failure of the law, is right.
+- L1-12 recomputed: $1.981\cdot10^{20}$ N; distractors $1.98\cdot10^{18}$, $1.98\cdot10^{22}$ and $7.21\cdot10^{23}$ N; the check $mv^2/r = 1.99\cdot10^{20}$ N. One option is correct.
+- Rewritten formula blocks read on disk: they start from $\Sigma F = ma_\text{n}$ and the algebra is right.
+- Recomputed 7.441, 1.630, 3.362, 1.677, 17.33 and 7.254 km/s, 9567 km, 17 037 km, 84.36 min, 12.88 h, 5.934 mm/s², 1.448 m/s², 7.724 and 687.12 d; all agree.
+- Every number in solutions.md is the same as in the Finnish set.
+- Hash the same at the start and the end.
