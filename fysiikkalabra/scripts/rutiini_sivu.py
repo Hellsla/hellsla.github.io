@@ -133,10 +133,13 @@ def problems(tpl, txt):
         steps = t.get("ratkaisu")
         if not (isinstance(steps, list) and len(steps) == 7 and all(isinstance(s, str) and s.strip() for s in steps)):
             out.append(f"{tpl['id']}/{v['id']}: ratkaisu must have the seven steps of rule 7")
+        taken = sorted(set(v["muuttujat"]) & {"a", "sn"})
+        if taken: out.append(f"{tpl['id']}/{v['id']}: a variable may not be named {taken}: {{{{a}}}} and {{{{sn}}}} are the answer's")
         known = set(v["muuttujat"]) | {"a", "sn"}
         blob = json.dumps(t, ensure_ascii=False)
         import re
         bad = sorted(set(re.findall(r"\{\{(\w+)\}\}", blob)) - known)
+        if re.search(r"\\\\text\{[^}]*[\u00b7\u22c5]", blob): out.append(f"{tpl['id']}/{v['id']}: a middle dot inside \\text{{...}} is drawn as a red macro; write \\text{{J}}\\cdot\\text{{K}}")
         if bad: out.append(f"{tpl['id']}/{v['id']}: placeholders that name nothing: {bad}")
         for e in v.get("virheet", []):
             if e["id"] not in txt.get("virheet", {}): out.append(f"{tpl['id']}/{v['id']}: no feedback for the error {e['id']}")
@@ -219,6 +222,7 @@ def _stack_sums(tex):
 _LEADING_PUNCT = re.compile(r"[.,;:]+(?=\s|$)")
 
 
+LINE_MAX = 20   # visible characters (mathlayout.vis_len): a formula this narrow fits a line of the solution box at 360 px and stays in its sentence (101.1a)
 _IMPLIES = re.compile(r"(?:\\ )?\s*\\Rightarrow(?![A-Za-z])\s*(?:\\ )?")
 
 
@@ -236,10 +240,12 @@ def step_parts(step):
     is judged with its {{placeholders}} as five characters, since the values are drawn in the browser. A step with no long formula stays a string."""
     out, long_ = [], False
     parts = _FORMULA.split(step)
+    sole = not re.sub(r"\*\*[^*]*\*\*|\$[^$]+\$|[\s.,;:]", "", step) and len(_FORMULA.findall(step)) == 1   # the step is its label and one formula
     for i, part in enumerate(parts):
         if part.startswith("$") and part.endswith("$") and len(part) > 2:
             tex = part[1:-1]
-            rows = _rows(tex) if len(re.sub(r"\{\{\w+\}\}", "00000", tex)) >= SHORT_MAX else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
+            drawn = re.sub(r"\{\{\w+\}\}", "00000", tex)
+            rows = _rows(tex) if len(drawn) >= SHORT_MAX and (sole or mathlayout.vis_len(drawn) > LINE_MAX) else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
             if rows and rows[0][0]:
                 mark = _LEADING_PUNCT.match(parts[i + 1]) if i + 1 < len(parts) else None
                 if mark:                                             # the sentence mark goes inside the last row, never alone under the box (101.1a)
