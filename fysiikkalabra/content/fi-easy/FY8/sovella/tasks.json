@@ -22,7 +22,7 @@
           },
           "criteria": [
             {
-              "text": "Laskin kummankin värin fotonin energian: $2{,}22\\,\\text{eV}$ ja $1{,}97\\,\\text{eV}$. Kirjoitin, mitkä tasojen erot antavat vihreän ja punaisen.",
+              "text": "Laskin kummankin värin fotonin energian ($2{,}22$ ja $1{,}97\\,\\text{eV}$) tai tasovälien aallonpituudet ($559$ ja $629\\,\\text{nm}$). Kirjoitin, mikä tasoväli antaa kunkin värin.",
               "tag": "transfer",
               "points": 1,
               "detail": "Vihreä: ylemmästä viritystilasta alempaan. Punainen: alemmasta viritystilasta perustilaan."
@@ -56,7 +56,7 @@
           },
           "criteria": [
             {
-              "text": "Kirjoitin, että elektroni menettää törmäyksessä vähintään $4{,}19\\,\\text{eV}$. Virityksiä on enintään liike-energia jaettuna tällä.",
+              "text": "Kirjoitin, että elektroni menettää virittävässä törmäyksessä vähintään $4{,}19\\,\\text{eV}$. Virityksiä on enintään liike-energia jaettuna tällä.",
               "tag": "transfer",
               "points": 1
             },
@@ -79,7 +79,7 @@
           "text": "Punaista revontulta syntyy enimmäkseen yli $200\\,\\text{km}$:n korkeudella. Vihreää revontulta syntyy noin $100$–$150\\,\\text{km}$:n korkeudella, jossa ilma on paljon tiheämpää. Ylempi viritystila purkautuu keskimäärin noin $0{,}7\\,\\text{s}$:n kuluttua viritymisestä. Alempi viritystila purkautuu vasta noin $110\\,\\text{s}$:n kuluttua. Selitä näiden tietojen avulla, miksi punaista valoa ei synny alempana. Selitä myös, miksi revontulten valon spektri koostuu erillisistä viivoista.",
           "criteria": [
             {
-              "text": "Kirjoitin, että atomin energia voi olla vain tiettyjä arvoja. Siksi spektrissä on vain tiettyjä viivoja.",
+              "text": "Kirjoitin, että atomin energia voi olla vain tiettyjä arvoja. Fotonin energia on aina kahden tason erotus. Siksi spektrissä on vain tiettyjä viivoja.",
               "tag": "concept",
               "points": 1
             },
@@ -127,7 +127,7 @@
               "points": 1
             },
             {
-              "text": "Kirjoitin, että väite on väärä. Voimakkaampi säteily tuo lisää fotoneja, mutta yhden fotonin energia ei kasva.",
+              "text": "Kirjoitin, että väite on väärä. Voimakkaampi säteily tuo lisää fotoneja, mutta yhden fotonin energia ei kasva eikä riitä.",
               "tag": "concept",
               "points": 1
             }
@@ -238,7 +238,7 @@
               "detail": "Teho putoaisi vuodessa noin kuudesosaan."
             },
             {
-              "text": "Hylkäsin uraani-238:n. Sen aktiivisuus on pieni, joten massaa tarvittaisiin valtavasti.",
+              "text": "Hylkäsin uraani-238:n. Sen puoliintumisaika on pitkä, joten aktiivisuus on pieni ja massaa tarvittaisiin valtavasti.",
               "tag": "transfer",
               "points": 1,
               "detail": "Aktiivisuus ydintä kohti on noin $5 \\cdot 10^{7}$ kertaa pienempi kuin plutonium-238:lla."
@@ -406,7 +406,7 @@
               "detail": "Piirtää suoran, joka sopii kaikkiin pisteisiin, ja jatkaa sitä $r$-akselille asti."
             },
             {
-              "text": "Määritin, missä suora leikkaa $r$-akselin. Jatkoin suoraa tai laskin kahdesta kaukana olevasta pisteestä. Jätin tämän näkyviin.",
+              "text": "Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta tai kahden kaukaisen mittauspisteen pulssitaajuuksien suhteesta. Jätin laskun tai suoran jatkeen näkyviin.",
               "tag": "graph",
               "points": 1,
               "detail": "Lukee tai laskee leikkauskohdan $r$-akselilla sovitetulta suoralta kahdesta pisteestä, jotka ovat mittausalueen päissä (esimerkiksi $r = 2{,}0\\,\\text{cm}$ ja $r = 20\\,\\text{cm}$), ei kahdesta vierekkäisestä mittauspisteestä."
@@ -533,7 +533,7 @@
           },
           "criteria": [
             {
-              "text": "Kirjoitin, että heliumissa on $2N_n$ nukleonia ja koko aineessa $N_n + N_p$ nukleonia.",
+              "text": "Kirjoitin, että heliumissa on $2N_n$ nukleonia (kaksi neutronia ja kaksi protonia ydintä kohti) ja koko aineessa $N_n + N_p$ nukleonia.",
               "tag": "transfer",
               "points": 1
             },
@@ -567,7 +567,7 @@
           },
           "criteria": [
             {
-              "text": "Kirjoitin, että nukleoneja on $7$ yhtä alkuperäistä neutronia kohti. Ratkaisin, että neutroneja on jäljellä $0{,}858$.",
+              "text": "Kirjoitin, että hajonnut neutroni muuttuu protoniksi. Siksi nukleoneja on $7$ yhtä alkuperäistä neutronia kohti. Ratkaisin, että neutroneja on jäljellä $0{,}858$.",
               "tag": "transfer",
               "points": 1
             },
@@ -750,7 +750,7 @@
               "detail": "Oklo on tukeva esimerkki siitä, että kallio voi pidättää monia aineita pitkään. Sana ”varmaa” on kuitenkin liian vahva: yksi luonnon esimerkki ei todista toisen paikan turvallisuutta."
             },
             {
-              "text": "Kirjoitin, mitä Oklo tukee ja mitä se ei osoita. Kirjoitin, että Onkalon turvallisuus pitää tutkia sen omista oloista.",
+              "text": "Kirjoitin, mitä Oklo tukee ja mitä se ei osoita. Kirjoitin, että Onkalon turvallisuus pitää tutkia sen omista oloista ja esteistä.",
               "tag": "communication",
               "points": 1,
               "detail": "Esteitä ovat esimerkiksi kapseli, savi ja kallio."

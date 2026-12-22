@@ -47,7 +47,7 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa, joten moni atomi lä
 **Järkevyys:** Raja $1{,}1\,\mu\text{m}$ on lähi-infrapunassa, ja piikennoilla kuvataankin myös lähi-infrapunaa. Kynnys on sama ajatus kuin valosähköisessä ilmiössä: ratkaisevaa on yhden fotonin energia, ei valon voimakkuus.
 
 ### Hyväksytään myös
-- a-kohdan siirtymät voi tunnistaa myös laskemalla kuvan tasojen erotuksista aallonpituudet $559\,\text{nm}$ ja $629\,\text{nm}$ ja vertaamalla niitä annettuihin aallonpituuksiin. Täyttää rastin *Laskin kummankin värin fotonin energian ($2{,}22\,\text{eV}$ …*, kun vertaat aallonpituuksia energioiden sijasta.
+- a-kohdan siirtymät voi tunnistaa myös laskemalla kuvan tasojen erotuksista aallonpituudet $559\,\text{nm}$ ja $629\,\text{nm}$ ja vertaamalla niitä annettuihin aallonpituuksiin. Täyttää rastin *Laskin kummankin värin fotonin energian ($2{,}22$ …*.
 - Energiat voi laskea elektronivoltteina vakiolla $hc = 1240\,\text{eV}\cdot\text{nm}$, kun se on johdettu annetuista vakioista. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
 - b-kohdan vastaukseksi hyväksytään $1190$ ja $1200$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
@@ -336,7 +336,7 @@ Kulmakertoimesta saadaan $K = \dfrac{1}{k^2} = 3{,}15 \cdot 10^{4}\,\tfrac{\text
 
 ### Hyväksytään myös
 - a-kohdan voi ratkaista myös laskemalla taulukkoon tulon $Rr^2$ ja piirtämällä sen etäisyyden funktiona: oletuksen mukaan pisteet olisivat vaakasuoralla. Täyttää rastit *Merkitsin kuvaajan kummallekin akselille suureen ja …* ja *Piirsin pisteisiin sopivan suoran tai käyrän …*.
-- b-kohdan kuvaajaksi käy myös $\sqrt{\tfrac{1}{R}}$ tai $\tfrac{1}{\sqrt{R}}$ jonkin muun yksikön kertoimella, kunhan $d$ luetaan $r$-akselin leikkauskohdasta. Myös $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ kahdesta kaukaisesta mittauspisteestä ratkaistu $d$ hyväksytään, kun valinta on perusteltu. Täyttää rastin *Määritin suoran ja $r$-akselin leikkauskohdan jatkamalla …*, kun $d$ luetaan suoran leikkauskohdasta.
+- b-kohdan kuvaajaksi käy myös $\sqrt{\tfrac{1}{R}}$ tai $\tfrac{1}{\sqrt{R}}$ jonkin muun yksikön kertoimella, kunhan $d$ luetaan $r$-akselin leikkauskohdasta. Myös $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ kahdesta kaukaisesta mittauspisteestä ratkaistu $d$ hyväksytään, kun valinta on perusteltu. Täyttää rastin *Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta …*.
 - d-kohdassa annosnopeuden voi arvioida myös etäisyyksillä $r + d$, jolloin tulos on noin $0{,}27\,\mu\text{Sv/h}$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ### Yleisiä virheitä

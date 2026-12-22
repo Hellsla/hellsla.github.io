@@ -22,7 +22,7 @@
      },
      "criteria": [
       {
-       "text": "Laskin kummankin värin fotonin energian ($2{,}22\\,\\text{eV}$ ja $1{,}97\\,\\text{eV}$) ja kirjoitin, mitkä tasojen erotukset tuottavat vihreän ja punaisen.",
+       "text": "Laskin kummankin värin fotonin energian ($2{,}22$ ja $1{,}97\\,\\text{eV}$) tai tasovälien aallonpituudet ($559$ ja $629\\,\\text{nm}$) ja kirjoitin, mikä tasoväli tuottaa kunkin värin.",
        "tag": "transfer",
        "points": 1,
        "detail": "Vihreä ylemmästä viritystilasta alempaan, punainen alemmasta viritystilasta perustilaan."
@@ -406,7 +406,7 @@
        "detail": "Kaikkiin pisteisiin sopiva suora, jota on jatkettu $r$-akselille asti."
       },
       {
-       "text": "Määritin suoran ja $r$-akselin leikkauskohdan jatkamalla suoran akselille tai laskemalla kahdesta kaukana toisistaan olevasta suoran pisteestä ja jätin suoran jatkeen tai pisteet näkyviin.",
+       "text": "Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta tai kahden kaukaisen mittauspisteen pulssitaajuuksien suhteesta ja jätin laskun tai suoran jatkeen näkyviin.",
        "tag": "graph",
        "points": 1,
        "detail": "Leikkauskohta $r$-akselilla luettu tai laskettu sovitetulta suoralta kahdesta pisteestä, jotka ovat mittausalueen päissä (esimerkiksi $r = 2{,}0\\,\\text{cm}$ ja $r = 20\\,\\text{cm}$); ei kahdesta vierekkäisestä mittauspisteestä."

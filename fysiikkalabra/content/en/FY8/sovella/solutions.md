@@ -55,7 +55,7 @@ More intense radiation brings more photons to the sensor, but none of them raise
 **Reasonableness:** The limit $1.1\,\mu\text{m}$ is in the near infrared, and silicon sensors are indeed also used to photograph the near infrared. The threshold is the same idea as in the photoelectric effect: what matters is the energy of a single photon, not the intensity of the light.
 
 ### Hyväksytään myös
-- The transitions of part a can also be identified by calculating from the differences of the levels in the figure the wavelengths $559\,\text{nm}$ and $629\,\text{nm}$ and comparing them with the given wavelengths. Earns the tick *I calculated the photon energy of …*, when you compare wavelengths instead of energies.
+- The transitions of part a can also be identified by calculating from the differences of the levels in the figure the wavelengths $559\,\text{nm}$ and $629\,\text{nm}$ and comparing them with the given wavelengths. Earns the tick *I calculated the photon energy of …*.
 - The energies can be calculated in electronvolts with the constant $hc = 1240\,\text{eV}\cdot\text{nm}$, when it has been derived from the given constants. Earns the tick *I wrote the starting equation and …*.
 - For part b, $1190$ and $1200$ are accepted as the answer. Earns the tick *I substituted the values with their …*.
 
@@ -386,7 +386,7 @@ Far from the source the radiation is still very weak, so distance is a good mean
 
 ### Hyväksytään myös
 - Part a can also be solved by calculating the product $Rr^2$ in the table and plotting it as a function of distance: according to the assumption the points would be on a horizontal line. Earns the ticks *I labelled both axes of the …* and *I drew a straight line or …*.
-- For part b, $\sqrt{\tfrac{1}{R}}$ or $\tfrac{1}{\sqrt{R}}$ with a factor of some other unit is also fine, as long as $d$ is read from the intercept on the $r$ axis. Also $d$ solved from $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ using two distant measuring points is accepted when the choice is justified. Earns the tick *I found where the line crosses …*, when $d$ is read from where the line crosses the axis.
+- For part b, $\sqrt{\tfrac{1}{R}}$ or $\tfrac{1}{\sqrt{R}}$ with a factor of some other unit is also fine, as long as $d$ is read from the intercept on the $r$ axis. Also $d$ solved from $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ using two distant measuring points is accepted when the choice is justified. Earns the tick *I found $d$ from where the …*.
 - In part d the dose rate can also be estimated with the distances $r + d$, in which case the result is about $0.27\,\mu\text{Sv/h}$. Earns the tick *I substituted the values with their …*.
 
 ### Yleisiä virheitä
