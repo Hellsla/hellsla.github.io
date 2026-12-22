@@ -134,3 +134,9 @@ G2: `test_valmentaja_steps`, `test_koetila`, `test_valmentaja_coach` ja `test_pa
 G5: neljän yksikön esikatselu rakentui; testejä ja asettelutarkistusta ei ole ajettu. G5 muuttaa
 `unit.md`- ja `solutions.md`-tiedostoja, joten se vanhentaa katselmoinnit ja vaatii opettajan
 kuvahyväksynnän (`teacher-figure`) ennen julkaisua.
+
+## Havainto: `test_koetila`n taukotestit rinnakkaisajossa
+
+G1:n paikallisissa ajoissa kaksi testiä ("Tauko stops the clock" ja "a pause survives a reload")
+kaatui, kun testejä ajettiin rinnakkain. Yksin ajettuna `test_koetila` läpäisi 103/103. Testiä ei
+ole muutettu.
