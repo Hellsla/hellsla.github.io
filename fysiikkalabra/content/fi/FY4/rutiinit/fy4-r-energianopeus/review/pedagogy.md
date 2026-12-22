@@ -1,11 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: 8a260c4874c3a10d
+VERDICT: PASS
+CONTENT-HASH: 62be423358412e64
 
 ## Blocking
-- heitto: leaving out the initial speed (v = sqrt(2gh), the levosta method) is within the 2 % acceptance in about 20 of 300 rows (e.g. v0 = 2.09 m/s, h = 7.07 m: answer 12.0, wrong method 11.8) and "close" (2–5 %) in about 95 more. The wrong method passes, and the skill the variant adds is not tested. Add it as a mistake with its own feedback (the generator then drops inseparable rows) and/or raise the v0 minimum or lower h so that v0 matters; texts in three languages.
+- none
 
 ## Polish
 - heitto "Sijoitus" ends in the symbolic formula; show the numbers inside one square root, as in levosta.
 
 ## Checked
-levosta: one clear skill, good feedback (factor 2, square root) and reasonableness. heitto: horizontal launch, final speed, "nopeudet neliöinä" feedback is good. en and fi-easy read. No picture. Template, three languages, all heitto rows computed; no rendered-page captures.
+Delta 72f6a1a4e9: the earlier blocking item is fixed. New mistake en-ei-v0 with feedback in three languages names the omission (initial kinetic energy) and repairs it. New v0 and h ranges stay plausible; in all 300 heitto rows, v = sqrt(2gh) now differs by at least 6.9 % from the answer, so it is neither accepted nor "close". levosta unchanged. No rendered-page captures.

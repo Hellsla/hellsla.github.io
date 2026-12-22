@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 344e7f738f00cc68
+CONTENT-HASH: 6ab075dfc54043c0
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 344e7f738f00cc68
 - "Periaate" derives N = mg from uniform motion; it follows from the vertical balance (and the pull being horizontal). Add "pystysuunnassa" in the three languages.
 
 ## Checked
-One skill: μ from a horizontal pull at constant velocity. Constant velocity and horizontal pull are stated in every context. Feedback (divided by mass, inverted ratio) repairs the idea. Values plausible (0.10–0.80). Steps clear; fi-easy and en natural. No picture. Read template, three languages, sampled rows; no rendered-page captures.
+Delta 72f6a1a4e9: kk-massa feedback now says "horizontal surface" (fits the table context too) and that N is as large as mg, in fi, en and fi-easy; clear and correct. Rest as reviewed before. No rendered-page captures.
