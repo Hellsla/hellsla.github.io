@@ -122,9 +122,9 @@ new p5((p) => {
     for (let n = 0; n <= YM; n += 10) p.text(`$${n}$`, X0 - 8, y(n) + ts(4));
     p.textAlign(p.CENTER);
     for (let u = 1; u <= MAX; u++) p.text(u === 1 ? '$v_{300\\,\\text{K}}$' : `$${u}\\,v_{300\\,\\text{K}}$`, x(u), Y1 + ts(20));
-    p.text(__('akseli_v'), (X0 + X1) / 2, Y1 + ts(40));
-    p.textAlign(p.LEFT); p.text(__('akseli_n'), X0 - 20, Y0 - ts(10));
-    p.fill(200, 60, 40); p.text(__('keskinopeus'), x(s) + 6, Y0 + ts(10));
+    p.text(`$\\text{${__('akseli_v')}}$`, (X0 + X1) / 2, Y1 + ts(40));
+    p.textAlign(p.LEFT); p.text(`$\\text{${__('akseli_n')}}$`, X0 - 20, Y0 - ts(10));
+    p.fill(200, 60, 40); p.text(`$\\text{${__('keskinopeus')}}$`, x(s) + 6, Y0 + ts(10));
   }
 
   // --- the picture: lab wall, a glass cylinder with a metal end and a piston on a rod, glossy particles with
