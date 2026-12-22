@@ -146,6 +146,7 @@ finally:
 expect("a chapter without verified rows gets no block and no text", empty == "")
 expect("the block is a closed details with six one-link rows opening in a new tab", blk.startswith("<details") and " open" not in blk.split(">")[0] and blk.count('<a class="yo-row"') == 6 and blk.count('target="_blank" rel="noopener noreferrer"') == 6)
 expect("the block shows only reference, own topic and the approved texts", "SALAINEN NIMI" not in blk and "77" not in blk and "Näin tätä on kysytty YO-kokeessa" in blk and "Avaa YTL:n sivulla" in blk and "Yritä ensin itse" in blk, blk[:400])
+expect("no aria-label hides the Finnish topic's language from a screen reader", "aria-label" not in blk and 'class="visually-hidden">Avaa YTL' in blk and 'class="yo-topic" lang="fi"' in blk)
 expect("reference reads season, year and task number; a letter part follows its task", "Syksy 2026 · tehtävä 6.3" in blk and "tehtävä 5b" in blk6, blk6[:900])
 expect("every link is to the exam's own page", all(h.startswith("https://") and "ylioppilastutkinto.fi" in h for h in __import__("re").findall(r'href="([^"]+)"', blk)))
 

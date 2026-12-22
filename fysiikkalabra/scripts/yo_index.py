@@ -230,9 +230,9 @@ def lesson_block(lid, T, esc, root=None):
         ref = T("yo.kevat" if season == "kevät" else "yo.syksy", y=year) + " · " + T("yo.task", n=row_ref(r))
         aihe = r["aihe"]
         items.append(
-            f'<li><a class="yo-row" href="{esc(r["linkki"])}" target="_blank" rel="noopener noreferrer" '
-            f'aria-label="{esc(ref)}: {esc(aihe)}. {esc(T("yo.open"))}">'
-            f'<span class="yo-text"><span class="yo-ref">{esc(ref)}</span><span class="yo-topic" lang="fi">{esc(aihe)}</span></span>'
+            f'<li><a class="yo-row" href="{esc(r["linkki"])}" target="_blank" rel="noopener noreferrer">'
+            f'<span class="yo-text"><span class="yo-ref">{esc(ref)}</span> <span class="yo-topic" lang="fi">{esc(aihe)}</span> '
+            f'<span class="visually-hidden">{esc(T("yo.open"))}</span></span>'   # no aria-label: it would hide the topic's lang="fi" from a screen reader
             f'<span class="yo-ext" aria-hidden="true">\u2197</span></a></li>')
     return (f'<details class="fold yo-fold" data-fold="yo-hakemisto"><summary><span class="fold-title">{esc(T("yo.title"))}</span></summary>'
             f'<div class="fold-body"><p class="yo-hint">{esc(T("yo.hint"))}</p><ul class="yo-list">{"".join(items)}</ul></div></details>')
