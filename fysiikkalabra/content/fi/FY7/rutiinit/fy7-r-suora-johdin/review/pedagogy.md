@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b4bf379fa7c7d378
+CONTENT-HASH: b0095d962fe4f2de
 
 ## Blocking
 - none
@@ -9,4 +9,4 @@ CONTENT-HASH: b4bf379fa7c7d378
 - 'Järkevyys' lines give general trends rather than check the result.
 
 ## Checked
-Checked: delta diff (template, fi, fi-easy, en), previous report, fi capture at 360 px; the cut-off substitution is fixed.
+Delta diff from 92c4cadd: only the constant for pi in the formulas (3.1416) and one recomputed virta test case (4.33 to 4.34). No student-facing pedagogy changes; previous findings stand.

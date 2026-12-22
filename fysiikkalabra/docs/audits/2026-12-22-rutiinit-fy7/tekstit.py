@@ -2,7 +2,7 @@
 import json, pathlib
 AUDIT = pathlib.Path(__file__).resolve().parent
 REPO = AUDIT.parents[2]
-ORDER = ["suora-johdin", "kaami", "kaksi-johdinta", "ympyrarata", "nopeusvalitsin", "vuokuvaaja", "sauva", "generaattori", "siirtohavio", "wien", "hila"]
+ORDER = ["suora-johdin", "kaami", "kaksi-johdinta", "ympyrarata", "nopeusvalitsin", "vuokuvaaja", "sauva", "generaattori", "siirtohavio", "wien", "hila", "snell"]
 LANGS = (("fi", "Suomi"), ("en", "English"), ("fi-easy", "Selkosuomi"))
 
 def fill(s, values):
@@ -11,10 +11,8 @@ def fill(s, values):
     return s
 
 out = ["# FY7:n rutiiniharjoitukset: tekstit, esimerkkivastaukset ja kuvat (työjono 103.7, vaihe 2)", "",
-       "Tiedosto on koottu pohjista (`python3 docs/audits/2026-12-22-rutiinit-fy7/tekstit.py`). Luvut `{{x}}` arvotaan. Katselmointeja ei ole vielä tehty.", "",
-       "Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa `luonnokset/`, kunnes #1772 on yhdistetty. Taittumislaki (tyyppi 12) odottaa trigonometriaa.", "",
-       "**Poikkeamat hyväksytystä luettelosta (#1778):** tyypistä 2 jäi pois virhe \"kierrosluku puuttuu\" ja tyypistä 5 virhe B/E, koska generaattori ei erota niitä toisesta virhearvosta. Protonin nopeus vastataan yksikössä Mm/s ja tähden lämpötila yksikössä kK, koska syöttöruutu näyttää vastauksen yksikön. Tyyppiin 11 tuli toisen kertaluvun variantti.", ""]
-numbers = {"suora-johdin": 1, "kaami": 2, "kaksi-johdinta": 3, "ympyrarata": 4, "nopeusvalitsin": 5, "vuokuvaaja": 6, "sauva": 7, "generaattori": 8, "siirtohavio": 9, "wien": 10, "hila": 11}
+       "Tiedosto on koottu pohjista (`python3 docs/audits/2026-12-22-rutiinit-fy7/tekstit.py`). Luvut `{{x}}` arvotaan. Kaikki 12 pohjaa ovat paikoillaan (`rutiinit/FY7/`); esimerkit ja kuvat: [OPETTAJALLE.md](OPETTAJALLE.md).", ""]
+numbers = {"suora-johdin": 1, "kaami": 2, "kaksi-johdinta": 3, "ympyrarata": 4, "nopeusvalitsin": 5, "vuokuvaaja": 6, "sauva": 7, "generaattori": 8, "siirtohavio": 9, "wien": 10, "hila": 11, "snell": 12}
 for short in ORDER:
     tid = "fy7-r-" + short
     root = REPO if (REPO / "rutiinit/FY7" / f"{tid}.json").exists() else AUDIT / "luonnokset"

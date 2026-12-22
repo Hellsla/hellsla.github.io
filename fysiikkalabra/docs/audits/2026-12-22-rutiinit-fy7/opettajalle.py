@@ -8,9 +8,10 @@ IDS = ["kaksi-johdinta", "vuokuvaaja", "wien", "suora-johdin", "kaami", "ympyrar
 TXT = """c => { const k = e => { const x = e.cloneNode(true);
     x.querySelectorAll('.katex').forEach(m => { const a = m.querySelector('annotation'); m.replaceWith('$' + (a ? a.textContent : m.textContent) + '$'); });
     return x.textContent.replace(/\\s+/g, ' ').trim(); };
-  const host = c.querySelector('.rutiini-tehtava'), ps = [...host.children].filter(e => e.tagName === 'P');
+  const host = c.querySelector('.rutiini-tehtava').cloneNode(true);
+  host.querySelectorAll('form, details, button, output, img, figure, .rutiini-laskuri, [data-state]').forEach(e => e.remove());
   const d = c.querySelector('details'), vast = d ? [...d.querySelectorAll('p, li, div')].map(k).find(s => /^Vastaus\\./.test(s)) : null;
-  return { nimi: c.querySelector('h2, h3').textContent, kysymys: ps.slice(0, 3).map(k).join(' '), vastaus: vast || '' }; }"""
+  return { nimi: c.querySelector('h2, h3').textContent, kysymys: [...host.children].map(k).filter(Boolean).join(' ') || k(host), vastaus: vast || '' }; }"""
 page = BASE / "FY7-rutiinit.html"
 html = page.read_text()
 m = re.search(r'(rutiini-data" type="application/json">)(.*?)(</script>)', html, re.S)
@@ -48,5 +49,5 @@ for n, i in enumerate(IDS, 1):
     cid = f"fy7-r-{i}"
     if cid not in out: print("PUUTTUU", cid); continue
     v = out[cid]
-    body.append(f"## {n}. {v['nimi']} (`{cid}`)\n\n**Tehtävä.** {v['kysymys']}\n\n**Vastaus.** {v['vastaus'].removeprefix('Vastaus.').strip()}\n\n![{v['nimi']}](kuvat/{cid}.png)\n")
+    body.append(f"## {n}. {v['nimi']} (`{cid}`)\n\n**Tehtävä.** {re.sub(r'\.(?=[A-ZÄÖÅ])', '. ', v['kysymys'])}\n\n**Vastaus.** {v['vastaus'].removeprefix('Vastaus.').strip()}\n\n![{v['nimi']}](kuvat/{cid}.png)\n")
 (HERE / "OPETTAJALLE.md").write_text(head + "\n" + "\n".join(body))

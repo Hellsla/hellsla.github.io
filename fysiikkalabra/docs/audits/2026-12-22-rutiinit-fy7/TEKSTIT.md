@@ -1,10 +1,6 @@
 # FY7:n rutiiniharjoitukset: tekstit, esimerkkivastaukset ja kuvat (työjono 103.7, vaihe 2)
 
-Tiedosto on koottu pohjista (`python3 docs/audits/2026-12-22-rutiinit-fy7/tekstit.py`). Luvut `{{x}}` arvotaan. Katselmointeja ei ole vielä tehty.
-
-Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa `luonnokset/`, kunnes #1772 on yhdistetty. Taittumislaki (tyyppi 12) odottaa trigonometriaa.
-
-**Poikkeamat hyväksytystä luettelosta (#1778):** tyypistä 2 jäi pois virhe "kierrosluku puuttuu" ja tyypistä 5 virhe B/E, koska generaattori ei erota niitä toisesta virhearvosta. Protonin nopeus vastataan yksikössä Mm/s ja tähden lämpötila yksikössä kK, koska syöttöruutu näyttää vastauksen yksikön. Tyyppiin 11 tuli toisen kertaluvun variantti.
+Tiedosto on koottu pohjista (`python3 docs/audits/2026-12-22-rutiinit-fy7/tekstit.py`). Luvut `{{x}}` arvotaan. Kaikki 12 pohjaa ovat paikoillaan (`rutiinit/FY7/`); esimerkit ja kuvat: [OPETTAJALLE.md](OPETTAJALLE.md).
 
 ## 1. Suoran johtimen magneettikenttä (fy7-3, `fy7-r-suora-johdin`)
 
@@ -12,86 +8,86 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 ![kentta](../../../assets/pics/fy7/fy7-3-wire-field.webp)
 
-**Esimerkki:** Pitkässä suorassa johtimessa kulkee virta $2{,}77\,\text{A}$. Mikä on magneettivuon tiheys $1{,}72\,\text{cm}$:n etäisyydellä johtimesta? Vastaa yksikössä $\mu\text{T}$.
+**Esimerkki:** Pitkässä suorassa johtimessa kulkee virta $2{,}77\,\text{A}$. Mikä on johtimen aiheuttama magneettivuon tiheys $1{,}72\,\text{cm}$:n etäisyydellä johtimesta? Vastaa yksikössä $\mu\text{T}$.
 
 **Vastaus:** 32,2 (yksikkö: µT)
 
 **Suomi** (Suoran johtimen magneettikenttä)
 
 - Tilanne (kaapeli): Pitkässä suorassa johtimessa kulkee virta ${{i}}\,\text{A}$.
-- Kysymys: Mikä on magneettivuon tiheys ${{r}}\,\text{cm}$:n etäisyydellä johtimesta? Vastaa yksikössä $\mu\text{T}$.
+- Kysymys: Mikä on johtimen aiheuttama magneettivuon tiheys ${{r}}\,\text{cm}$:n etäisyydellä johtimesta? Vastaa yksikössä $\mu\text{T}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $I={{i}}\,\text{A}$, $r={{r}}\,\text{cm}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Kysytty: magneettivuon tiheys $B$.
 - Ratkaisu 2: **Periaate.** Suoran virtajohtimen ympärille syntyy magneettikenttä, jonka voimakkuus pienenee etäisyyden kasvaessa.
 - Ratkaisu 3: **Kaava.** $B=\dfrac{\mu_0 I}{2\pi r}$
 - Ratkaisu 4: **Muunnokset.** Pituus on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
 - Ratkaisu 5: **Sijoitus.** $B=\dfrac{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}\cdot{{i}}\,\text{A}}{2\pi\cdot{{r}}\cdot0{,}01\,\text{m}}$
 - Ratkaisu 6: **Vastaus.** $B={{a}}\,\mu\text{T}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Maan magneettikenttä on noin $50\,\mu\text{T}$. Lähellä johdinta suuri virta tekee sitä vahvemman kentän.
+- Ratkaisu 7: **Järkevyys.** Maan magneettikenttä on noin $50\,\mu\text{T}$. Mitä suurempi virta ja mitä lähempänä johdinta, sitä vahvempi on kenttä.
 - Virhepalaute kentta-2pi (`mu * i / r * 100000000`): Suoran johtimen kentän kaavassa nimittäjässä on myös $2\pi$.
-- Virhepalaute kentta-cm (`mu * i / (2 * 3.14159265358979 * r) * 1000000`): Muunna etäisyys metreiksi ennen sijoitusta.
+- Virhepalaute kentta-cm (`mu * i / (2 * 3.1416 * r) * 1000000`): Muunna etäisyys metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Suoran virtajohtimen magneettikenttä: kenttäviivat ovat johdinta kiertäviä ympyröitä. Oikealla sama kuva johtimen päästä katsottuna ja kompasseja.
 
 **English** (Magnetic field of a straight wire)
 
 - Tilanne (kaapeli): A long straight wire carries a current of ${{i}}\,\text{A}$.
-- Kysymys: What is the magnetic flux density ${{r}}\,\text{cm}$ from the wire? Answer in $\mu\text{T}$.
+- Kysymys: What is the magnetic flux density caused by the wire ${{r}}\,\text{cm}$ away from it? Answer in $\mu\text{T}$.
 - Ratkaisu 1: **Given and asked.** Given: $I={{i}}\,\text{A}$, $r={{r}}\,\text{cm}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Asked: the magnetic flux density $B$.
 - Ratkaisu 2: **Principle.** A magnetic field forms around a straight current-carrying wire and weakens as the distance grows.
 - Ratkaisu 3: **Formula.** $B=\dfrac{\mu_0 I}{2\pi r}$
 - Ratkaisu 4: **Conversions.** The length is in centimetres: $1\,\text{cm}=0.01\,\text{m}$.
 - Ratkaisu 5: **Substitution.** $B=\dfrac{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}\cdot{{i}}\,\text{A}}{2\pi\cdot{{r}}\cdot0.01\,\text{m}}$
 - Ratkaisu 6: **Answer.** $B={{a}}\,\mu\text{T}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
-- Ratkaisu 7: **Reasonableness.** The Earth's magnetic field is about $50\,\mu\text{T}$. Close to a wire a large current makes a stronger field than that.
+- Ratkaisu 7: **Reasonableness.** The Earth's magnetic field is about $50\,\mu\text{T}$. The larger the current and the closer to the wire, the stronger the field.
 - Virhepalaute kentta-2pi (`mu * i / r * 100000000`): The formula for a straight wire has $2\pi$ in the denominator too.
-- Virhepalaute kentta-cm (`mu * i / (2 * 3.14159265358979 * r) * 1000000`): Convert the distance to metres before substituting.
+- Virhepalaute kentta-cm (`mu * i / (2 * 3.1416 * r) * 1000000`): Convert the distance to metres before substituting.
 - Kuvan vaihtoteksti: The magnetic field of a straight current-carrying wire: the field lines are circles around the wire. On the right the same seen from the end of the wire, with compasses.
 
 **Selkosuomi** (Suoran johtimen magneettikenttä)
 
 - Tilanne (kaapeli): Pitkässä suorassa johtimessa kulkee virta ${{i}}\,\text{A}$.
-- Kysymys: Mikä on magneettivuon tiheys ${{r}}\,\text{cm}$:n etäisyydellä johtimesta? Vastaa yksikössä $\mu\text{T}$.
+- Kysymys: Mikä on johtimen aiheuttama magneettivuon tiheys ${{r}}\,\text{cm}$:n etäisyydellä johtimesta? Vastaa yksikössä $\mu\text{T}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $I={{i}}\,\text{A}$, $r={{r}}\,\text{cm}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Kysytty: magneettivuon tiheys $B$.
 - Ratkaisu 2: **Periaate.** Sähkövirta tekee johtimen ympärille magneettikentän. Kenttä heikkenee, kun etäisyys kasvaa.
 - Ratkaisu 3: **Kaava.** $B=\dfrac{\mu_0 I}{2\pi r}$
 - Ratkaisu 4: **Muunnokset.** Pituus on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
 - Ratkaisu 5: **Laskeminen.** $B=\dfrac{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}\cdot{{i}}\,\text{A}}{2\pi\cdot{{r}}\cdot0{,}01\,\text{m}}$
 - Ratkaisu 6: **Vastaus.** $B={{a}}\,\mu\text{T}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Onko järkevä?** Maan magneettikenttä on noin $50\,\mu\text{T}$. Lähellä johdinta suuri virta tekee sitä vahvemman kentän.
+- Ratkaisu 7: **Onko järkevä?** Maan magneettikenttä on noin $50\,\mu\text{T}$. Mitä suurempi virta ja mitä lähempänä johdinta, sitä vahvempi on kenttä.
 - Virhepalaute kentta-2pi (`mu * i / r * 100000000`): Kaavassa on nimittäjässä myös $2\pi$.
-- Virhepalaute kentta-cm (`mu * i / (2 * 3.14159265358979 * r) * 1000000`): Muunna etäisyys metreiksi ennen sijoitusta.
+- Virhepalaute kentta-cm (`mu * i / (2 * 3.1416 * r) * 1000000`): Muunna etäisyys metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Suoran johtimen magneettikenttä. Kenttäviivat ovat ympyröitä johtimen ympärillä. Oikealla sama kuva johtimen päästä katsottuna.
 
 ### virta
 
 ![virta](../../../assets/pics/fy7/fy7-3-wire-field.webp)
 
-**Esimerkki:** Pitkässä suorassa johtimessa kulkee tasavirta. Magneettivuon tiheys $6{,}61\,\text{cm}$:n etäisyydellä johtimesta on $36{,}3\,\mu\text{T}$. Kuinka suuri virta johtimessa kulkee?
+**Esimerkki:** Pitkässä suorassa johtimessa kulkee tasavirta. Johtimen aiheuttama magneettivuon tiheys $6{,}61\,\text{cm}$:n etäisyydellä johtimesta on $36{,}3\,\mu\text{T}$. Kuinka suuri virta johtimessa kulkee?
 
 **Vastaus:** 12,0 (yksikkö: A)
 
 **Suomi** (Suoran johtimen magneettikenttä)
 
-- Tilanne (kaapeli): Pitkässä suorassa johtimessa kulkee tasavirta. Magneettivuon tiheys ${{r}}\,\text{cm}$:n etäisyydellä johtimesta on ${{B}}\,\mu\text{T}$.
+- Tilanne (kaapeli): Pitkässä suorassa johtimessa kulkee tasavirta. Johtimen aiheuttama magneettivuon tiheys ${{r}}\,\text{cm}$:n etäisyydellä johtimesta on ${{B}}\,\mu\text{T}$.
 - Kysymys: Kuinka suuri virta johtimessa kulkee?
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $B={{B}}\,\mu\text{T}$, $r={{r}}\,\text{cm}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Kysytty: virta $I$.
 - Ratkaisu 2: **Periaate.** Suoran virtajohtimen ympärille syntyy magneettikenttä, jonka voimakkuus pienenee etäisyyden kasvaessa.
 - Ratkaisu 3: **Kaava.** $B=\dfrac{\mu_0 I}{2\pi r}\;\Rightarrow\; I=\dfrac{2\pi r B}{\mu_0}$
 - Ratkaisu 4: **Muunnokset.** $1\,\text{cm}=0{,}01\,\text{m}$ ja $1\,\mu\text{T}=10^{-6}\,\text{T}$.
-- Ratkaisu 5: **Sijoitus.** $I=\dfrac{2\pi\cdot{{r}}\cdot0{,}01\,\text{m}\cdot{{B}}\cdot10^{-6}\,\text{T}}{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}$
+- Ratkaisu 5: **Sijoitus.** $I=\dfrac{2\pi\cdot{{r}}\cdot0{,}01\,\text{m}}{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}\cdot{{B}}\cdot10^{-6}\,\text{T}$
 - Ratkaisu 6: **Vastaus.** $I={{a}}\,\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Ampeerien suuruusluokan virta on tavallinen kodin ja teollisuuden johtimissa.
+- Ratkaisu 7: **Järkevyys.** Muutaman tai muutaman kymmenen ampeerin virta on tavallinen kodin ja teollisuuden johtimissa.
 - Virhepalaute virta-2pi (`r * B / mu / 100000000`): Ratkaistussa kaavassa osoittajassa on $2\pi$.
 - Kuvan vaihtoteksti: Suoran virtajohtimen magneettikenttä: kenttäviivat ovat johdinta kiertäviä ympyröitä. Oikealla sama kuva johtimen päästä katsottuna ja kompasseja.
 
 **English** (Magnetic field of a straight wire)
 
-- Tilanne (kaapeli): A long straight wire carries a direct current. The magnetic flux density ${{r}}\,\text{cm}$ from the wire is ${{B}}\,\mu\text{T}$.
+- Tilanne (kaapeli): A long straight wire carries a direct current. The magnetic flux density caused by the wire ${{r}}\,\text{cm}$ away from it is ${{B}}\,\mu\text{T}$.
 - Kysymys: How large is the current in the wire?
 - Ratkaisu 1: **Given and asked.** Given: $B={{B}}\,\mu\text{T}$, $r={{r}}\,\text{cm}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Asked: the current $I$.
 - Ratkaisu 2: **Principle.** A magnetic field forms around a straight current-carrying wire and weakens as the distance grows.
 - Ratkaisu 3: **Formula.** $B=\dfrac{\mu_0 I}{2\pi r}\;\Rightarrow\; I=\dfrac{2\pi r B}{\mu_0}$
 - Ratkaisu 4: **Conversions.** $1\,\text{cm}=0.01\,\text{m}$ and $1\,\mu\text{T}=10^{-6}\,\text{T}$.
-- Ratkaisu 5: **Substitution.** $I=\dfrac{2\pi\cdot{{r}}\cdot0.01\,\text{m}\cdot{{B}}\cdot10^{-6}\,\text{T}}{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}$
+- Ratkaisu 5: **Substitution.** $I=\dfrac{2\pi\cdot{{r}}\cdot0.01\,\text{m}}{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}\cdot{{B}}\cdot10^{-6}\,\text{T}$
 - Ratkaisu 6: **Answer.** $I={{a}}\,\text{A}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
 - Ratkaisu 7: **Reasonableness.** A current of a few amperes or tens of amperes is ordinary in household and industrial wires.
 - Virhepalaute virta-2pi (`r * B / mu / 100000000`): The solved formula has $2\pi$ in the numerator.
@@ -99,13 +95,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 **Selkosuomi** (Suoran johtimen magneettikenttä)
 
-- Tilanne (kaapeli): Pitkässä suorassa johtimessa kulkee tasavirta. Magneettivuon tiheys ${{r}}\,\text{cm}$:n etäisyydellä johtimesta on ${{B}}\,\mu\text{T}$.
+- Tilanne (kaapeli): Pitkässä suorassa johtimessa kulkee tasavirta. Johtimen aiheuttama magneettivuon tiheys ${{r}}\,\text{cm}$:n etäisyydellä johtimesta on ${{B}}\,\mu\text{T}$.
 - Kysymys: Kuinka suuri virta johtimessa kulkee?
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $B={{B}}\,\mu\text{T}$, $r={{r}}\,\text{cm}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Kysytty: virta $I$.
 - Ratkaisu 2: **Periaate.** Sähkövirta tekee johtimen ympärille magneettikentän. Kenttä heikkenee, kun etäisyys kasvaa.
 - Ratkaisu 3: **Kaava.** $B=\dfrac{\mu_0 I}{2\pi r}\;\Rightarrow\; I=\dfrac{2\pi r B}{\mu_0}$
 - Ratkaisu 4: **Muunnokset.** $1\,\text{cm}=0{,}01\,\text{m}$ ja $1\,\mu\text{T}=10^{-6}\,\text{T}$.
-- Ratkaisu 5: **Laskeminen.** $I=\dfrac{2\pi\cdot{{r}}\cdot0{,}01\,\text{m}\cdot{{B}}\cdot10^{-6}\,\text{T}}{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}$
+- Ratkaisu 5: **Laskeminen.** $I=\dfrac{2\pi\cdot{{r}}\cdot0{,}01\,\text{m}}{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}\cdot{{B}}\cdot10^{-6}\,\text{T}$
 - Ratkaisu 6: **Vastaus.** $I={{a}}\,\text{A}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Onko järkevä?** Muutaman tai muutaman kymmenen ampeerin virta on tavallinen johtimissa.
 - Virhepalaute virta-2pi (`r * B / mu / 100000000`): Ratkaistussa kaavassa osoittajassa on $2\pi$.
@@ -136,7 +132,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 **English** (Magnetic field of a straight wire)
 
 - Tilanne (kaapeli): A long straight wire carries a current of ${{i}}\,\text{A}$.
-- Kysymys: How far from the wire is the magnetic flux density ${{B}}\,\mu\text{T}$? Answer in $\text{cm}$.
+- Kysymys: At what distance is the flux density caused by the wire ${{B}}\,\mu\text{T}$? Answer in $\text{cm}$.
 - Ratkaisu 1: **Given and asked.** Given: $I={{i}}\,\text{A}$, $B={{B}}\,\mu\text{T}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Asked: the distance $r$.
 - Ratkaisu 2: **Principle.** A magnetic field forms around a straight current-carrying wire and weakens as the distance grows.
 - Ratkaisu 3: **Formula.** $B=\dfrac{\mu_0 I}{2\pi r}\;\Rightarrow\; r=\dfrac{\mu_0 I}{2\pi B}$
@@ -181,7 +177,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** Pituus on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
 - Ratkaisu 5: **Sijoitus.** $B=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}\cdot\dfrac{ {{N}} }{ {{l}}\cdot0{,}01\,\text{m}}\cdot{{i}}\,\text{A}$
 - Ratkaisu 6: **Vastaus.** $B={{a}}\,\text{mT}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Käämin kenttä on millitesloja: paljon vahvempi kuin yhden suoran johtimen kenttä samalla virralla.
+- Ratkaisu 7: **Järkevyys.** Käämin kenttä on millitesloja tai milliteslan osia: paljon vahvempi kuin suoran johtimen kenttä senttimetrin päässä samalla virralla.
 - Virhepalaute kentta-cm (`mu * N * i / l * 1000`): Muunna käämin pituus metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Pitkä käämi: johdinta on kierretty sylinterin ympärille. Yläpuolella oleva jana merkitsee käämin pituutta, alanuoli virtaa ja käämin sisällä oleva nuoli magneettikenttää.
 
@@ -195,7 +191,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Conversions.** The length is in centimetres: $1\,\text{cm}=0.01\,\text{m}$.
 - Ratkaisu 5: **Substitution.** $B=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}\cdot\dfrac{ {{N}} }{ {{l}}\cdot0.01\,\text{m}}\cdot{{i}}\,\text{A}$
 - Ratkaisu 6: **Answer.** $B={{a}}\,\text{mT}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
-- Ratkaisu 7: **Reasonableness.** The field of a coil is in milliteslas: much stronger than the field of a single straight wire with the same current.
+- Ratkaisu 7: **Reasonableness.** The field of a coil is milliteslas or fractions of a millitesla: much stronger than the field one centimetre from a straight wire with the same current.
 - Virhepalaute kentta-cm (`mu * N * i / l * 1000`): Convert the length of the coil to metres before substituting.
 - Kuvan vaihtoteksti: A long coil: a wire wound around a cylinder. The segment above marks the length of the coil, the lower arrow the current and the arrow inside the coil the magnetic field.
 
@@ -209,7 +205,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** Pituus on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
 - Ratkaisu 5: **Laskeminen.** $B=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}\cdot\dfrac{ {{N}} }{ {{l}}\cdot0{,}01\,\text{m}}\cdot{{i}}\,\text{A}$
 - Ratkaisu 6: **Vastaus.** $B={{a}}\,\text{mT}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Onko järkevä?** Käämin kenttä on paljon vahvempi kuin yhden johtimen kenttä.
+- Ratkaisu 7: **Onko järkevä?** Käämin kenttä on paljon vahvempi kuin suoran johtimen kenttä senttimetrin päässä, kun virta on sama.
 - Virhepalaute kentta-cm (`mu * N * i / l * 1000`): Muunna käämin pituus metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Pitkä käämi. Yläpuolella oleva viiva näyttää käämin pituuden. Alanuoli näyttää virran ja sisällä oleva nuoli magneettikentän.
 
@@ -269,13 +265,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 ![voima](../../../assets/pics/fy7/fy7-4-wires.webp)
 
-**Esimerkki:** Kahdessa yhdensuuntaisessa virtakiskossa kulkevat virrat $5{,}31\,\text{A}$ ja $35{,}0\,\text{A}$. Kiskot ovat $2{,}12\,\text{cm}$:n päässä toisistaan. Kuinka suuri voima kohdistuu $4{,}81\,\text{m}$ pitkään osaan yhtä johdinta? Vastaa yksikössä $\text{mN}$.
+**Esimerkki:** Kahdessa pitkässä yhdensuuntaisessa virtakiskossa kulkevat virrat $5{,}31\,\text{A}$ ja $35{,}0\,\text{A}$. Kiskot ovat $2{,}12\,\text{cm}$:n päässä toisistaan. Kuinka suuri voima kohdistuu $4{,}81\,\text{m}$ pitkään osaan yhtä johdinta? Vastaa yksikössä $\text{mN}$.
 
 **Vastaus:** 8,43 (yksikkö: mN)
 
 **Suomi** (Kahden virtajohtimen välinen voima)
 
-- Tilanne (kisko): Kahdessa yhdensuuntaisessa virtakiskossa kulkevat virrat ${{i1}}\,\text{A}$ ja ${{i2}}\,\text{A}$. Kiskot ovat ${{d}}\,\text{cm}$:n päässä toisistaan.
+- Tilanne (kisko): Kahdessa pitkässä yhdensuuntaisessa virtakiskossa kulkevat virrat ${{i1}}\,\text{A}$ ja ${{i2}}\,\text{A}$. Kiskot ovat ${{d}}\,\text{cm}$:n päässä toisistaan.
 - Tilanne (kaapeli): Kahdessa pitkässä yhdensuuntaisessa kaapelissa kulkevat virrat ${{i1}}\,\text{A}$ ja ${{i2}}\,\text{A}$. Kaapelien etäisyys on ${{d}}\,\text{cm}$.
 - Kysymys: Kuinka suuri voima kohdistuu ${{l}}\,\text{m}$ pitkään osaan yhtä johdinta? Vastaa yksikössä $\text{mN}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $I_1={{i1}}\,\text{A}$, $I_2={{i2}}\,\text{A}$, $l={{l}}\,\text{m}$, $d={{d}}\,\text{cm}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Kysytty: voiman suuruus $F$.
@@ -284,14 +280,14 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** Etäisyys on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
 - Ratkaisu 5: **Sijoitus.** $F=\dfrac{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}{2\pi}\cdot{{i1}}\,\text{A}\cdot{{i2}}\,\text{A}\cdot\dfrac{ {{l}}\,\text{m}}{ {{d}}\cdot0{,}01\,\text{m}}$
 - Ratkaisu 6: **Vastaus.** $F={{a}}\,\text{mN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Voima on millinewtonien suuruusluokkaa, koska $\mu_0$ on hyvin pieni. Se kasvaa, kun virrat kasvavat tai johtimet lähestyvät toisiaan.
-- Virhepalaute voima-l-puuttuu (`mu * i1 * i2 / (2 * 3.14159265358979 * d) * 100000`): Tämä on voima metriä kohti. Kerro vielä johtimen pituudella.
-- Virhepalaute voima-cm (`mu * i1 * i2 * l / (2 * 3.14159265358979 * d) * 1000`): Muunna etäisyys senttimetreistä metreiksi ennen sijoitusta.
+- Ratkaisu 7: **Järkevyys.** Voima on enintään kymmeniä millinewtoneja, koska $\mu_0$ on hyvin pieni. Se kasvaa, kun virrat kasvavat tai johtimet lähestyvät toisiaan.
+- Virhepalaute voima-l-puuttuu (`mu * i1 * i2 / (2 * 3.1416 * d) * 100000`): Tämä on voima metriä kohti. Kerro vielä johtimen pituudella.
+- Virhepalaute voima-cm (`mu * i1 * i2 * l / (2 * 3.1416 * d) * 1000`): Muunna etäisyys senttimetreistä metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Kaksi johdinta poikkileikkauksina kahdessa tapauksessa: samansuuntaiset virrat ja vastakkaissuuntaiset virrat. Ympyrä on toisen johtimen kenttäviiva, ja nuolet näyttävät kentän ja voimat.
 
 **English** (Force between two current-carrying wires)
 
-- Tilanne (kisko): Two parallel busbars carry currents of ${{i1}}\,\text{A}$ and ${{i2}}\,\text{A}$. The bars are ${{d}}\,\text{cm}$ apart.
+- Tilanne (kisko): Two long parallel busbars carry currents of ${{i1}}\,\text{A}$ and ${{i2}}\,\text{A}$. The bars are ${{d}}\,\text{cm}$ apart.
 - Tilanne (kaapeli): Two long parallel cables carry currents of ${{i1}}\,\text{A}$ and ${{i2}}\,\text{A}$. The distance between the cables is ${{d}}\,\text{cm}$.
 - Kysymys: How large is the force on a ${{l}}\,\text{m}$ long part of one wire? Answer in $\text{mN}$.
 - Ratkaisu 1: **Given and asked.** Given: $I_1={{i1}}\,\text{A}$, $I_2={{i2}}\,\text{A}$, $l={{l}}\,\text{m}$, $d={{d}}\,\text{cm}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Asked: the magnitude of the force $F$.
@@ -300,14 +296,14 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Conversions.** The distance is in centimetres: $1\,\text{cm}=0.01\,\text{m}$.
 - Ratkaisu 5: **Substitution.** $F=\dfrac{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}{2\pi}\cdot{{i1}}\,\text{A}\cdot{{i2}}\,\text{A}\cdot\dfrac{ {{l}}\,\text{m}}{ {{d}}\cdot0.01\,\text{m}}$
 - Ratkaisu 6: **Answer.** $F={{a}}\,\text{mN}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
-- Ratkaisu 7: **Reasonableness.** The force is of the order of millinewtons because $\mu_0$ is very small. It grows when the currents increase or the wires come closer.
-- Virhepalaute voima-l-puuttuu (`mu * i1 * i2 / (2 * 3.14159265358979 * d) * 100000`): This is the force per metre. Multiply by the length of the wire as well.
-- Virhepalaute voima-cm (`mu * i1 * i2 * l / (2 * 3.14159265358979 * d) * 1000`): Convert the distance from centimetres to metres before substituting.
+- Ratkaisu 7: **Reasonableness.** The force is at most tens of millinewtons because $\mu_0$ is very small. It grows when the currents increase or the wires come closer.
+- Virhepalaute voima-l-puuttuu (`mu * i1 * i2 / (2 * 3.1416 * d) * 100000`): This is the force per metre. Multiply by the length of the wire as well.
+- Virhepalaute voima-cm (`mu * i1 * i2 * l / (2 * 3.1416 * d) * 1000`): Convert the distance from centimetres to metres before substituting.
 - Kuvan vaihtoteksti: Cross-sections of two wires in two cases: currents in the same direction and in opposite directions. The circle is a field line of one wire, and the arrows show the field and the forces.
 
 **Selkosuomi** (Kahden virtajohtimen välinen voima)
 
-- Tilanne (kisko): Kaksi virtakiskoa (paksua metallijohdinta) on rinnakkain. Niissä kulkevat virrat ${{i1}}\,\text{A}$ ja ${{i2}}\,\text{A}$. Kiskojen väli on ${{d}}\,\text{cm}$.
+- Tilanne (kisko): Kaksi pitkää virtakiskoa (paksua metallijohdinta) on rinnakkain. Niissä kulkevat virrat ${{i1}}\,\text{A}$ ja ${{i2}}\,\text{A}$. Kiskojen väli on ${{d}}\,\text{cm}$.
 - Tilanne (kaapeli): Kaksi pitkää kaapelia on rinnakkain. Niissä kulkevat virrat ${{i1}}\,\text{A}$ ja ${{i2}}\,\text{A}$. Kaapelien väli on ${{d}}\,\text{cm}$.
 - Kysymys: Kuinka suuri voima kohdistuu ${{l}}\,\text{m}$ pitkään osaan yhtä johdinta? Vastaa yksikössä $\text{mN}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $I_1={{i1}}\,\text{A}$, $I_2={{i2}}\,\text{A}$, $l={{l}}\,\text{m}$, $d={{d}}\,\text{cm}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Kysytty: voiman suuruus $F$.
@@ -316,9 +312,9 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** Etäisyys on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
 - Ratkaisu 5: **Laskeminen.** $F=\dfrac{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}{2\pi}\cdot{{i1}}\,\text{A}\cdot{{i2}}\,\text{A}\cdot\dfrac{ {{l}}\,\text{m}}{ {{d}}\cdot0{,}01\,\text{m}}$
 - Ratkaisu 6: **Vastaus.** $F={{a}}\,\text{mN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Onko järkevä?** Voima on pieni (millinewtoneja), koska $\mu_0$ on hyvin pieni luku. Voima kasvaa, kun virta kasvaa tai johtimet ovat lähempänä.
-- Virhepalaute voima-l-puuttuu (`mu * i1 * i2 / (2 * 3.14159265358979 * d) * 100000`): Tämä on voima metriä kohti. Kerro vielä johtimen pituudella.
-- Virhepalaute voima-cm (`mu * i1 * i2 * l / (2 * 3.14159265358979 * d) * 1000`): Muunna etäisyys senttimetreistä metreiksi ennen sijoitusta.
+- Ratkaisu 7: **Onko järkevä?** Voima on pieni (enintään kymmeniä millinewtoneja), koska $\mu_0$ on hyvin pieni luku. Voima kasvaa, kun virta kasvaa tai johtimet ovat lähempänä.
+- Virhepalaute voima-l-puuttuu (`mu * i1 * i2 / (2 * 3.1416 * d) * 100000`): Tämä on voima metriä kohti. Kerro vielä johtimen pituudella.
+- Virhepalaute voima-cm (`mu * i1 * i2 * l / (2 * 3.1416 * d) * 1000`): Muunna etäisyys senttimetreistä metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Kuvassa on kaksi johdinta päästä katsottuna. Vasemmalla virrat kulkevat samaan suuntaan, oikealla eri suuntiin. Ympyrä on magneettikentän kenttäviiva. Nuolet näyttävät kentän ja voimat.
 
 ### etaisyys
@@ -339,8 +335,8 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** Voima on millinewtoneina: $1\,\text{mN}=0{,}001\,\text{N}$. Tulos muunnetaan senttimetreiksi.
 - Ratkaisu 5: **Sijoitus.** $d=\dfrac{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}{2\pi}\cdot{{i1}}\,\text{A}\cdot{{i2}}\,\text{A}\cdot\dfrac{ {{l}}\,\text{m}}{ {{F}}\cdot0{,}001\,\text{N}}$
 - Ratkaisu 6: **Vastaus.** $d={{a}}\,\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Etäisyys on senttimetrien suuruusluokkaa. Pienempi voima tarkoittaisi suurempaa etäisyyttä.
-- Virhepalaute etaisyys-kaanteinen (`2 * 3.14159265358979 * F / (mu * i1 * i2 * l) / 1000`): Ratkaise etäisyys ensin kirjaimilla: etäisyys on nimittäjässä, ja voima vaihtaa sen kanssa paikkaa.
+- Ratkaisu 7: **Järkevyys.** Etäisyys on enintään muutamia kymmeniä senttimetrejä. Pienempi voima tarkoittaisi suurempaa etäisyyttä.
+- Virhepalaute etaisyys-kaanteinen (`2 * 3.1416 * F / (mu * i1 * i2 * l) / 10`): Ratkaise etäisyys ensin kirjaimilla: etäisyys on nimittäjässä, ja voima vaihtaa sen kanssa paikkaa.
 - Kuvan vaihtoteksti: Kaksi johdinta poikkileikkauksina kahdessa tapauksessa: samansuuntaiset virrat ja vastakkaissuuntaiset virrat. Ympyrä on toisen johtimen kenttäviiva, ja nuolet näyttävät kentän ja voimat.
 
 **English** (Force between two current-carrying wires)
@@ -353,8 +349,8 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Conversions.** The force is in millinewtons: $1\,\text{mN}=0.001\,\text{N}$. The result is converted to centimetres.
 - Ratkaisu 5: **Substitution.** $d=\dfrac{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}{2\pi}\cdot{{i1}}\,\text{A}\cdot{{i2}}\,\text{A}\cdot\dfrac{ {{l}}\,\text{m}}{ {{F}}\cdot0.001\,\text{N}}$
 - Ratkaisu 6: **Answer.** $d={{a}}\,\text{cm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
-- Ratkaisu 7: **Reasonableness.** The distance is of the order of centimetres. A smaller force would mean a larger distance.
-- Virhepalaute etaisyys-kaanteinen (`2 * 3.14159265358979 * F / (mu * i1 * i2 * l) / 1000`): Solve the distance with symbols first: the distance is in the denominator and changes places with the force.
+- Ratkaisu 7: **Reasonableness.** The distance is at most a few tens of centimetres. A smaller force would mean a larger distance.
+- Virhepalaute etaisyys-kaanteinen (`2 * 3.1416 * F / (mu * i1 * i2 * l) / 10`): Solve the distance with symbols first: the distance is in the denominator and changes places with the force.
 - Kuvan vaihtoteksti: Cross-sections of two wires in two cases: currents in the same direction and in opposite directions. The circle is a field line of one wire, and the arrows show the field and the forces.
 
 **Selkosuomi** (Kahden virtajohtimen välinen voima)
@@ -367,8 +363,8 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** Voima on millinewtoneina: $1\,\text{mN}=0{,}001\,\text{N}$. Tulos muunnetaan senttimetreiksi.
 - Ratkaisu 5: **Laskeminen.** $d=\dfrac{4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}}{2\pi}\cdot{{i1}}\,\text{A}\cdot{{i2}}\,\text{A}\cdot\dfrac{ {{l}}\,\text{m}}{ {{F}}\cdot0{,}001\,\text{N}}$
 - Ratkaisu 6: **Vastaus.** $d={{a}}\,\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Onko järkevä?** Etäisyys on senttimetrien suuruusluokkaa. Pienempi voima tarkoittaisi suurempaa etäisyyttä.
-- Virhepalaute etaisyys-kaanteinen (`2 * 3.14159265358979 * F / (mu * i1 * i2 * l) / 1000`): Ratkaise ensin kirjaimilla: $d$ ja $F$ vaihtavat paikkaa.
+- Ratkaisu 7: **Onko järkevä?** Etäisyys on enintään muutamia kymmeniä senttimetrejä. Pienempi voima tarkoittaisi suurempaa etäisyyttä.
+- Virhepalaute etaisyys-kaanteinen (`2 * 3.1416 * F / (mu * i1 * i2 * l) / 10`): Ratkaise ensin kirjaimilla: $d$ ja $F$ vaihtavat paikkaa.
 - Kuvan vaihtoteksti: Kuvassa on kaksi johdinta päästä katsottuna. Vasemmalla virrat kulkevat samaan suuntaan, oikealla eri suuntiin. Ympyrä on magneettikentän kenttäviiva. Nuolet näyttävät kentän ja voimat.
 
 ### suunta-sama
@@ -388,7 +384,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 2: **Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virralliseen johtimeen.
 - Ratkaisu 3: **Sääntö.** Voiman suunta saadaan oikean käden säännöllä ensin kentälle ja sitten voimalle.
 - Ratkaisu 4: **Muunnokset.** Ei tarvita.
-- Ratkaisu 5: **Päättely.** Toisen johtimen kentässä voima osoittaa samansuuntaisten virtojen tapauksessa toista johdinta kohti.
+- Ratkaisu 5: **Päättely.** Ensin kenttä: kun oikean käden peukalo osoittaa johtimen 1 virran suuntaan, kaartuvat sormet näyttävät kentän suunnan johtimen 2 kohdalla. Sitten voima: osoita peukalolla virran $I_2$ suuntaan ja muilla sormilla tätä kenttää. Voima osoittaa kämmenestä ulos, tässä kohti johdinta 1.
 - Ratkaisu 6: **Vastaus.** Johtimet vetävät toisiaan puoleensa.
 - Ratkaisu 7: **Järkevyys.** Kumpaankin johtimeen kohdistuu yhtä suuri ja vastakkaissuuntainen voima (voiman ja vastavoiman laki).
 
@@ -403,7 +399,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 2: **Principle.** The current in a wire creates a magnetic field, and the field exerts a force on the other current-carrying wire.
 - Ratkaisu 3: **Rule.** The direction of the force follows from the right-hand rule, first for the field and then for the force.
 - Ratkaisu 4: **Conversions.** Not needed.
-- Ratkaisu 5: **Reasoning.** In the field of the other wire, the force for parallel currents points towards the other wire.
+- Ratkaisu 5: **Reasoning.** First the field: with the thumb of your right hand along the current in wire 1, your curled fingers show the direction of the field at wire 2. Then the force: point your thumb along $I_2$ and your other fingers along that field. The force points out of your palm, here towards wire 1.
 - Ratkaisu 6: **Answer.** The wires attract each other.
 - Ratkaisu 7: **Reasonableness.** Each wire experiences a force of the same size in the opposite direction (the law of action and reaction).
 
@@ -418,7 +414,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 2: **Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virralliseen johtimeen.
 - Ratkaisu 3: **Sääntö.** Voiman suunta saadaan oikean käden säännöllä ensin kentälle ja sitten voimalle.
 - Ratkaisu 4: **Muunnokset.** Ei tarvita.
-- Ratkaisu 5: **Päättely.** Toisen johtimen kentässä voima osoittaa samansuuntaisten virtojen tapauksessa toista johdinta kohti.
+- Ratkaisu 5: **Päättely.** Ensin kenttä: kun oikean käden peukalo osoittaa johtimen 1 virran suuntaan, kaartuvat sormet näyttävät kentän suunnan johtimen 2 kohdalla. Sitten voima: osoita peukalolla virran $I_2$ suuntaan ja muilla sormilla tätä kenttää. Voima osoittaa kämmenestä ulos, tässä kohti johdinta 1.
 - Ratkaisu 6: **Vastaus.** Johtimet vetävät toisiaan puoleensa.
 - Ratkaisu 7: **Onko järkevä?** Kummankin johtimen voima on yhtä suuri, mutta suunnat ovat vastakkaiset.
 
@@ -439,7 +435,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 2: **Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virralliseen johtimeen.
 - Ratkaisu 3: **Sääntö.** Voiman suunta saadaan oikean käden säännöllä ensin kentälle ja sitten voimalle.
 - Ratkaisu 4: **Muunnokset.** Ei tarvita.
-- Ratkaisu 5: **Päättely.** Toisen johtimen kentässä voima osoittaa vastakkaissuuntaisten virtojen tapauksessa poispäin toisesta johtimesta.
+- Ratkaisu 5: **Päättely.** Ensin kenttä: kun oikean käden peukalo osoittaa johtimen 1 virran suuntaan, kaartuvat sormet näyttävät kentän suunnan johtimen 2 kohdalla. Sitten voima: osoita peukalolla virran $I_2$ suuntaan ja muilla sormilla tätä kenttää. Voima osoittaa kämmenestä ulos, tässä poispäin johtimesta 1.
 - Ratkaisu 6: **Vastaus.** Johtimet hylkivät toisiaan.
 - Ratkaisu 7: **Järkevyys.** Kumpaankin johtimeen kohdistuu yhtä suuri ja vastakkaissuuntainen voima (voiman ja vastavoiman laki).
 
@@ -454,7 +450,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 2: **Principle.** The current in a wire creates a magnetic field, and the field exerts a force on the other current-carrying wire.
 - Ratkaisu 3: **Rule.** The direction of the force follows from the right-hand rule, first for the field and then for the force.
 - Ratkaisu 4: **Conversions.** Not needed.
-- Ratkaisu 5: **Reasoning.** In the field of the other wire, the force for opposite currents points away from the other wire.
+- Ratkaisu 5: **Reasoning.** First the field: with the thumb of your right hand along the current in wire 1, your curled fingers show the direction of the field at wire 2. Then the force: point your thumb along $I_2$ and your other fingers along that field. The force points out of your palm, here away from wire 1.
 - Ratkaisu 6: **Answer.** The wires repel each other.
 - Ratkaisu 7: **Reasonableness.** Each wire experiences a force of the same size in the opposite direction (the law of action and reaction).
 
@@ -469,7 +465,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 2: **Periaate.** Johtimen virta synnyttää magneettikentän, ja kenttä kohdistaa voiman toiseen virralliseen johtimeen.
 - Ratkaisu 3: **Sääntö.** Voiman suunta saadaan oikean käden säännöllä ensin kentälle ja sitten voimalle.
 - Ratkaisu 4: **Muunnokset.** Ei tarvita.
-- Ratkaisu 5: **Päättely.** Toisen johtimen kentässä voima osoittaa vastakkaissuuntaisten virtojen tapauksessa poispäin toisesta johtimesta.
+- Ratkaisu 5: **Päättely.** Ensin kenttä: kun oikean käden peukalo osoittaa johtimen 1 virran suuntaan, kaartuvat sormet näyttävät kentän suunnan johtimen 2 kohdalla. Sitten voima: osoita peukalolla virran $I_2$ suuntaan ja muilla sormilla tätä kenttää. Voima osoittaa kämmenestä ulos, tässä poispäin johtimesta 1.
 - Ratkaisu 6: **Vastaus.** Johtimet hylkivät toisiaan.
 - Ratkaisu 7: **Onko järkevä?** Kummankin johtimen voima on yhtä suuri, mutta suunnat ovat vastakkaiset.
 
@@ -479,150 +475,150 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 ![sade](../../../assets/pics/fy7/fy7-2-circle-path.webp)
 
-**Esimerkki:** Protoni liikkuu nopeudella $0{,}853\cdot10^{6}\,\text{m/s}$ kohtisuorassa $0{,}0864\,\text{T}$:n magneettikenttää vastaan. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$. Mikä on protonin radan säde? Vastaa yksikössä $\text{cm}$.
+**Esimerkki:** Protoni liikkuu nopeudella $1530000\,\text{m/s}$ kohtisuorassa $0{,}0864\,\text{T}$:n magneettikenttää vastaan. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$. Mikä on protonin radan säde? Vastaa yksikössä $\text{cm}$.
 
-**Vastaus:** 10,3 (yksikkö: cm)
+**Vastaus:** 18,5 (yksikkö: cm)
 
 **Suomi** (Varatun hiukkasen ympyrärata)
 
-- Tilanne (kammio): Protoni liikkuu nopeudella ${{v}}\cdot10^{6}\,\text{m/s}$ kohtisuorassa ${{B}}\,\text{T}$:n magneettikenttää vastaan. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$.
+- Tilanne (kammio): Protoni liikkuu nopeudella ${{v}}\,\text{m/s}$ kohtisuorassa ${{B}}\,\text{T}$:n magneettikenttää vastaan. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$.
 - Kysymys: Mikä on protonin radan säde? Vastaa yksikössä $\text{cm}$.
-- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $v={{v}}\cdot10^{6}\,\text{m/s}$, $B={{B}}\,\text{T}$, $m=1{,}673\cdot10^{-27}\,\text{kg}$, $q=1{,}602\cdot10^{-19}\,\text{C}$. Kysytty: radan säde $r$.
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $v={{v}}\,\text{m/s}$, $B={{B}}\,\text{T}$, $m=1{,}673\cdot10^{-27}\,\text{kg}$, $q=1{,}602\cdot10^{-19}\,\text{C}$. Kysytty: radan säde $r$.
 - Ratkaisu 2: **Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan ja pitää protonin ympyräradalla. Voima aiheuttaa normaalikiihtyvyyden.
 - Ratkaisu 3: **Kaava.** $qvB=m\dfrac{v^2}{r}\;\Rightarrow\; r=\dfrac{mv}{qB}$
 - Ratkaisu 4: **Muunnokset.** Nopeus on jo yksikössä m/s. Tulos muunnetaan senttimetreiksi.
-- Ratkaisu 5: **Sijoitus.** $r=\dfrac{1{,}673\cdot10^{-27}\,\text{kg}\cdot{{v}}\cdot10^{6}\,\text{m/s}}{1{,}602\cdot10^{-19}\,\text{C}\cdot{{B}}\,\text{T}}$
+- Ratkaisu 5: **Sijoitus.** $r=\dfrac{1{,}673\cdot10^{-27}\,\text{kg}}{1{,}602\cdot10^{-19}\,\text{C}}\cdot\dfrac{ {{v}}\,\text{m/s}}{ {{B}}\,\text{T}}$
 - Ratkaisu 6: **Vastaus.** $r={{a}}\,\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Järkevyys.** Säde on senttimetrien tai kymmenien senttimetrien suuruusluokkaa, joten rata mahtuu tutkimuslaitteeseen. Nopeampi protoni kiertää suurempaa ympyrää.
-- Virhepalaute sade-kaanteinen (`q * B / (m * v) / 1000000`): Säteen kaava on käännetty: nopea ja raskas hiukkanen kulkee suurella säteellä.
+- Virhepalaute sade-kaanteinen (`q * B / (m * v) * 100`): Säteen kaava on käännetty: nopea ja raskas hiukkanen kulkee suurella säteellä.
 - Kuvan vaihtoteksti: Positiivinen hiukkanen kiertää ympyrärataa magneettikentässä, joka osoittaa kuvasta ulos. Siniset nuolet näyttävät nopeuden ja punaiset kohti keskipistettä osoittavan voiman.
 
 **English** (Circular path of a charged particle)
 
-- Tilanne (kammio): A proton moves at ${{v}}\cdot10^{6}\,\text{m/s}$ perpendicular to a magnetic field of ${{B}}\,\text{T}$. The mass of a proton is $1.673\cdot10^{-27}\,\text{kg}$ and its charge $1.602\cdot10^{-19}\,\text{C}$.
+- Tilanne (kammio): A proton moves at ${{v}}\,\text{m/s}$ perpendicular to a magnetic field of ${{B}}\,\text{T}$. The mass of a proton is $1.673\cdot10^{-27}\,\text{kg}$ and its charge $1.602\cdot10^{-19}\,\text{C}$.
 - Kysymys: What is the radius of the proton's path? Answer in $\text{cm}$.
-- Ratkaisu 1: **Given and asked.** Given: $v={{v}}\cdot10^{6}\,\text{m/s}$, $B={{B}}\,\text{T}$, $m=1.673\cdot10^{-27}\,\text{kg}$, $q=1.602\cdot10^{-19}\,\text{C}$. Asked: the radius $r$ of the path.
+- Ratkaisu 1: **Given and asked.** Given: $v={{v}}\,\text{m/s}$, $B={{B}}\,\text{T}$, $m=1.673\cdot10^{-27}\,\text{kg}$, $q=1.602\cdot10^{-19}\,\text{C}$. Asked: the radius $r$ of the path.
 - Ratkaisu 2: **Principle.** The magnetic force is perpendicular to the velocity and keeps the proton on a circle. The force causes the normal acceleration.
 - Ratkaisu 3: **Formula.** $qvB=m\dfrac{v^2}{r}\;\Rightarrow\; r=\dfrac{mv}{qB}$
 - Ratkaisu 4: **Conversions.** The speed is already in m/s. The result is converted to centimetres.
-- Ratkaisu 5: **Substitution.** $r=\dfrac{1.673\cdot10^{-27}\,\text{kg}\cdot{{v}}\cdot10^{6}\,\text{m/s}}{1.602\cdot10^{-19}\,\text{C}\cdot{{B}}\,\text{T}}$
+- Ratkaisu 5: **Substitution.** $r=\dfrac{1.673\cdot10^{-27}\,\text{kg}}{1.602\cdot10^{-19}\,\text{C}}\cdot\dfrac{ {{v}}\,\text{m/s}}{ {{B}}\,\text{T}}$
 - Ratkaisu 6: **Answer.** $r={{a}}\,\text{cm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
 - Ratkaisu 7: **Reasonableness.** The radius is centimetres or tens of centimetres, so the path fits in a research apparatus. A faster proton moves on a larger circle.
-- Virhepalaute sade-kaanteinen (`q * B / (m * v) / 1000000`): The formula for the radius is upside down: a fast, heavy particle has a large radius.
+- Virhepalaute sade-kaanteinen (`q * B / (m * v) * 100`): The formula for the radius is upside down: a fast, heavy particle has a large radius.
 - Kuvan vaihtoteksti: A positive particle moves in a circle in a magnetic field pointing out of the picture. Blue arrows show the velocity and red arrows the force towards the centre.
 
 **Selkosuomi** (Varatun hiukkasen ympyrärata)
 
-- Tilanne (kammio): Protoni liikkuu nopeudella ${{v}}\cdot10^{6}\,\text{m/s}$ kohtisuorassa ${{B}}\,\text{T}$:n magneettikenttää vastaan. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$. Sen varaus on $1{,}602\cdot10^{-19}\,\text{C}$.
+- Tilanne (kammio): Protoni liikkuu nopeudella ${{v}}\,\text{m/s}$ kohtisuorassa ${{B}}\,\text{T}$:n magneettikenttää vastaan. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$. Sen varaus on $1{,}602\cdot10^{-19}\,\text{C}$.
 - Kysymys: Mikä on protonin radan säde? Vastaa yksikössä $\text{cm}$.
-- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $v={{v}}\cdot10^{6}\,\text{m/s}$, $B={{B}}\,\text{T}$, $m=1{,}673\cdot10^{-27}\,\text{kg}$, $q=1{,}602\cdot10^{-19}\,\text{C}$. Kysytty: radan säde $r$.
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $v={{v}}\,\text{m/s}$, $B={{B}}\,\text{T}$, $m=1{,}673\cdot10^{-27}\,\text{kg}$, $q=1{,}602\cdot10^{-19}\,\text{C}$. Kysytty: radan säde $r$.
 - Ratkaisu 2: **Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan. Siksi protoni kiertää ympyrää.
 - Ratkaisu 3: **Kaava.** $qvB=m\dfrac{v^2}{r}\;\Rightarrow\; r=\dfrac{mv}{qB}$
 - Ratkaisu 4: **Muunnokset.** Nopeus on jo yksikössä m/s. Tulos muunnetaan senttimetreiksi.
-- Ratkaisu 5: **Laskeminen.** $r=\dfrac{1{,}673\cdot10^{-27}\,\text{kg}\cdot{{v}}\cdot10^{6}\,\text{m/s}}{1{,}602\cdot10^{-19}\,\text{C}\cdot{{B}}\,\text{T}}$
+- Ratkaisu 5: **Laskeminen.** $r=\dfrac{1{,}673\cdot10^{-27}\,\text{kg}}{1{,}602\cdot10^{-19}\,\text{C}}\cdot\dfrac{ {{v}}\,\text{m/s}}{ {{B}}\,\text{T}}$
 - Ratkaisu 6: **Vastaus.** $r={{a}}\,\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Onko järkevä?** Rata mahtuu tutkimuslaitteeseen. Nopeampi protoni kiertää isompaa ympyrää.
-- Virhepalaute sade-kaanteinen (`q * B / (m * v) / 1000000`): Osamäärä on väärin päin: nopealla ja raskaalla hiukkasella säde on suuri.
+- Virhepalaute sade-kaanteinen (`q * B / (m * v) * 100`): Osamäärä on väärin päin: nopealla ja raskaalla hiukkasella säde on suuri.
 - Kuvan vaihtoteksti: Positiivinen hiukkanen kiertää ympyrää. Magneettikenttä osoittaa kuvasta ulos. Siniset nuolet näyttävät nopeuden, punaiset voiman kohti keskipistettä.
 
 ### nopeus
 
 ![nopeus](../../../assets/pics/fy7/fy7-2-circle-path.webp)
 
-**Esimerkki:** Protonin radan säde $0{,}583\,\text{T}$:n magneettikentässä on $9{,}52\,\text{cm}$. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$. Mikä on protonin nopeus? Vastaa yksikössä $\text{Mm/s}$ ($1\,\text{Mm/s}=10^{6}\,\text{m/s}$).
+**Esimerkki:** Protonin radan säde $0{,}583\,\text{T}$:n magneettikentässä on $9{,}52\,\text{cm}$. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$. Mikä on protonin nopeus? Vastaa yksikössä $\text{m/s}$.
 
-**Vastaus:** 5,31 (yksikkö: Mm/s)
+**Vastaus:** 5310000 (yksikkö: m/s)
 
 **Suomi** (Varatun hiukkasen ympyrärata)
 
 - Tilanne (kammio): Protonin radan säde ${{B}}\,\text{T}$:n magneettikentässä on ${{r}}\,\text{cm}$. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$.
-- Kysymys: Mikä on protonin nopeus? Vastaa yksikössä $\text{Mm/s}$ ($1\,\text{Mm/s}=10^{6}\,\text{m/s}$).
+- Kysymys: Mikä on protonin nopeus? Vastaa yksikössä $\text{m/s}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $r={{r}}\,\text{cm}$, $B={{B}}\,\text{T}$, $m=1{,}673\cdot10^{-27}\,\text{kg}$, $q=1{,}602\cdot10^{-19}\,\text{C}$. Kysytty: protonin nopeus $v$.
 - Ratkaisu 2: **Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan ja pitää protonin ympyräradalla. Voima aiheuttaa normaalikiihtyvyyden.
 - Ratkaisu 3: **Kaava.** $qvB=m\dfrac{v^2}{r}\;\Rightarrow\; v=\dfrac{qBr}{m}$
 - Ratkaisu 4: **Muunnokset.** Pituus on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
 - Ratkaisu 5: **Sijoitus.** $v=\dfrac{1{,}602\cdot10^{-19}\,\text{C}}{1{,}673\cdot10^{-27}\,\text{kg}}\cdot{{B}}\,\text{T}\cdot{{r}}\cdot0{,}01\,\text{m}$
-- Ratkaisu 6: **Vastaus.** $v={{a}}\,\text{Mm/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+- Ratkaisu 6: **Vastaus.** $v={{a}}\,\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Järkevyys.** Nopeus on selvästi valon nopeutta pienempi, joten suhteellisuusteoriaa ei tarvita.
-- Virhepalaute nopeus-cm (`q * B * r / m / 1000000`): Muunna säde metreiksi ennen sijoitusta.
+- Virhepalaute nopeus-cm (`q * B * r / m`): Muunna säde metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Positiivinen hiukkanen kiertää ympyrärataa magneettikentässä, joka osoittaa kuvasta ulos. Siniset nuolet näyttävät nopeuden ja punaiset kohti keskipistettä osoittavan voiman.
 
 **English** (Circular path of a charged particle)
 
 - Tilanne (kammio): In a magnetic field of ${{B}}\,\text{T}$ the radius of a proton's path is ${{r}}\,\text{cm}$. The mass of a proton is $1.673\cdot10^{-27}\,\text{kg}$ and its charge $1.602\cdot10^{-19}\,\text{C}$.
-- Kysymys: What is the speed of the proton? Answer in $\text{Mm/s}$ ($1\,\text{Mm/s}=10^{6}\,\text{m/s}$).
+- Kysymys: What is the speed of the proton? Answer in $\text{m/s}$.
 - Ratkaisu 1: **Given and asked.** Given: $r={{r}}\,\text{cm}$, $B={{B}}\,\text{T}$, $m=1.673\cdot10^{-27}\,\text{kg}$, $q=1.602\cdot10^{-19}\,\text{C}$. Asked: the speed $v$ of the proton.
 - Ratkaisu 2: **Principle.** The magnetic force is perpendicular to the velocity and keeps the proton on a circle. The force causes the normal acceleration.
 - Ratkaisu 3: **Formula.** $qvB=m\dfrac{v^2}{r}\;\Rightarrow\; v=\dfrac{qBr}{m}$
 - Ratkaisu 4: **Conversions.** The length is in centimetres: $1\,\text{cm}=0.01\,\text{m}$.
 - Ratkaisu 5: **Substitution.** $v=\dfrac{1.602\cdot10^{-19}\,\text{C}}{1.673\cdot10^{-27}\,\text{kg}}\cdot{{B}}\,\text{T}\cdot{{r}}\cdot0.01\,\text{m}$
-- Ratkaisu 6: **Answer.** $v={{a}}\,\text{Mm/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
+- Ratkaisu 6: **Answer.** $v={{a}}\,\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
 - Ratkaisu 7: **Reasonableness.** The speed is well below the speed of light, so relativity is not needed.
-- Virhepalaute nopeus-cm (`q * B * r / m / 1000000`): Convert the radius to metres before substituting.
+- Virhepalaute nopeus-cm (`q * B * r / m`): Convert the radius to metres before substituting.
 - Kuvan vaihtoteksti: A positive particle moves in a circle in a magnetic field pointing out of the picture. Blue arrows show the velocity and red arrows the force towards the centre.
 
 **Selkosuomi** (Varatun hiukkasen ympyrärata)
 
 - Tilanne (kammio): Protonin radan säde ${{B}}\,\text{T}$:n magneettikentässä on ${{r}}\,\text{cm}$. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$. Sen varaus on $1{,}602\cdot10^{-19}\,\text{C}$.
-- Kysymys: Mikä on protonin nopeus? Vastaa yksikössä $\text{Mm/s}$ ($1\,\text{Mm/s}=10^{6}\,\text{m/s}$).
+- Kysymys: Mikä on protonin nopeus? Vastaa yksikössä $\text{m/s}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $r={{r}}\,\text{cm}$, $B={{B}}\,\text{T}$, $m=1{,}673\cdot10^{-27}\,\text{kg}$, $q=1{,}602\cdot10^{-19}\,\text{C}$. Kysytty: protonin nopeus $v$.
 - Ratkaisu 2: **Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan. Siksi protoni kiertää ympyrää.
 - Ratkaisu 3: **Kaava.** $qvB=m\dfrac{v^2}{r}\;\Rightarrow\; v=\dfrac{qBr}{m}$
 - Ratkaisu 4: **Muunnokset.** Pituus on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
 - Ratkaisu 5: **Laskeminen.** $v=\dfrac{1{,}602\cdot10^{-19}\,\text{C}}{1{,}673\cdot10^{-27}\,\text{kg}}\cdot{{B}}\,\text{T}\cdot{{r}}\cdot0{,}01\,\text{m}$
-- Ratkaisu 6: **Vastaus.** $v={{a}}\,\text{Mm/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
+- Ratkaisu 6: **Vastaus.** $v={{a}}\,\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Onko järkevä?** Nopeus on selvästi valon nopeutta pienempi, joten suhteellisuusteoriaa ei tarvita.
-- Virhepalaute nopeus-cm (`q * B * r / m / 1000000`): Muunna säde metreiksi ennen sijoitusta.
+- Virhepalaute nopeus-cm (`q * B * r / m`): Muunna säde metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Positiivinen hiukkanen kiertää ympyrää. Magneettikenttä osoittaa kuvasta ulos. Siniset nuolet näyttävät nopeuden, punaiset voiman kohti keskipistettä.
 
 ### kentta
 
 ![kentta](../../../assets/pics/fy7/fy7-2-circle-path.webp)
 
-**Esimerkki:** Protoni halutaan ohjata $5{,}51\,\text{cm}$:n säteiselle ympyräradalle. Sen nopeus on $0{,}928\cdot10^{6}\,\text{m/s}$. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$. Kuinka suuri magneettivuon tiheys tarvitaan?
+**Esimerkki:** Protoni halutaan ohjata $5{,}51\,\text{cm}$:n säteiselle ympyräradalle. Sen nopeus on $1280000\,\text{m/s}$. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$. Kuinka suuri magneettivuon tiheys tarvitaan?
 
-**Vastaus:** 0,176 (yksikkö: T)
+**Vastaus:** 0,243 (yksikkö: T)
 
 **Suomi** (Varatun hiukkasen ympyrärata)
 
-- Tilanne (kammio): Protoni halutaan ohjata ${{r}}\,\text{cm}$:n säteiselle ympyräradalle. Sen nopeus on ${{v}}\cdot10^{6}\,\text{m/s}$. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$.
+- Tilanne (kammio): Protoni halutaan ohjata ${{r}}\,\text{cm}$:n säteiselle ympyräradalle. Sen nopeus on ${{v}}\,\text{m/s}$. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$ ja varaus $1{,}602\cdot10^{-19}\,\text{C}$.
 - Kysymys: Kuinka suuri magneettivuon tiheys tarvitaan?
-- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $r={{r}}\,\text{cm}$, $v={{v}}\cdot10^{6}\,\text{m/s}$, $m=1{,}673\cdot10^{-27}\,\text{kg}$, $q=1{,}602\cdot10^{-19}\,\text{C}$. Kysytty: magneettivuon tiheys $B$.
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $r={{r}}\,\text{cm}$, $v={{v}}\,\text{m/s}$, $m=1{,}673\cdot10^{-27}\,\text{kg}$, $q=1{,}602\cdot10^{-19}\,\text{C}$. Kysytty: magneettivuon tiheys $B$.
 - Ratkaisu 2: **Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan ja pitää protonin ympyräradalla. Voima aiheuttaa normaalikiihtyvyyden.
 - Ratkaisu 3: **Kaava.** $qvB=m\dfrac{v^2}{r}\;\Rightarrow\; B=\dfrac{mv}{qr}$
 - Ratkaisu 4: **Muunnokset.** Pituus on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
-- Ratkaisu 5: **Sijoitus.** $B=\dfrac{1{,}673\cdot10^{-27}\,\text{kg}\cdot{{v}}\cdot10^{6}\,\text{m/s}}{1{,}602\cdot10^{-19}\,\text{C}\cdot{{r}}\cdot0{,}01\,\text{m}}$
+- Ratkaisu 5: **Sijoitus.** $B=\dfrac{1{,}673\cdot10^{-27}\,\text{kg}}{1{,}602\cdot10^{-19}\,\text{C}}\cdot\dfrac{ {{v}}\,\text{m/s}}{ {{r}}\cdot0{,}01\,\text{m}}$
 - Ratkaisu 6: **Vastaus.** $B={{a}}\,\text{T}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Järkevyys.** Tällainen kenttä saadaan aikaan sähkömagneetilla.
-- Virhepalaute kentta-cm (`m * v / (q * r) * 1000000`): Muunna säde metreiksi ennen sijoitusta.
+- Virhepalaute kentta-cm (`m * v / (q * r)`): Muunna säde metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Positiivinen hiukkanen kiertää ympyrärataa magneettikentässä, joka osoittaa kuvasta ulos. Siniset nuolet näyttävät nopeuden ja punaiset kohti keskipistettä osoittavan voiman.
 
 **English** (Circular path of a charged particle)
 
-- Tilanne (kammio): A proton is to be steered onto a circle of radius ${{r}}\,\text{cm}$. Its speed is ${{v}}\cdot10^{6}\,\text{m/s}$. The mass of a proton is $1.673\cdot10^{-27}\,\text{kg}$ and its charge $1.602\cdot10^{-19}\,\text{C}$.
+- Tilanne (kammio): A proton is to be steered onto a circle of radius ${{r}}\,\text{cm}$. Its speed is ${{v}}\,\text{m/s}$. The mass of a proton is $1.673\cdot10^{-27}\,\text{kg}$ and its charge $1.602\cdot10^{-19}\,\text{C}$.
 - Kysymys: What magnetic flux density is needed?
-- Ratkaisu 1: **Given and asked.** Given: $r={{r}}\,\text{cm}$, $v={{v}}\cdot10^{6}\,\text{m/s}$, $m=1.673\cdot10^{-27}\,\text{kg}$, $q=1.602\cdot10^{-19}\,\text{C}$. Asked: the magnetic flux density $B$.
+- Ratkaisu 1: **Given and asked.** Given: $r={{r}}\,\text{cm}$, $v={{v}}\,\text{m/s}$, $m=1.673\cdot10^{-27}\,\text{kg}$, $q=1.602\cdot10^{-19}\,\text{C}$. Asked: the magnetic flux density $B$.
 - Ratkaisu 2: **Principle.** The magnetic force is perpendicular to the velocity and keeps the proton on a circle. The force causes the normal acceleration.
 - Ratkaisu 3: **Formula.** $qvB=m\dfrac{v^2}{r}\;\Rightarrow\; B=\dfrac{mv}{qr}$
 - Ratkaisu 4: **Conversions.** The length is in centimetres: $1\,\text{cm}=0.01\,\text{m}$.
-- Ratkaisu 5: **Substitution.** $B=\dfrac{1.673\cdot10^{-27}\,\text{kg}\cdot{{v}}\cdot10^{6}\,\text{m/s}}{1.602\cdot10^{-19}\,\text{C}\cdot{{r}}\cdot0.01\,\text{m}}$
+- Ratkaisu 5: **Substitution.** $B=\dfrac{1.673\cdot10^{-27}\,\text{kg}}{1.602\cdot10^{-19}\,\text{C}}\cdot\dfrac{ {{v}}\,\text{m/s}}{ {{r}}\cdot0.01\,\text{m}}$
 - Ratkaisu 6: **Answer.** $B={{a}}\,\text{T}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
 - Ratkaisu 7: **Reasonableness.** Such a field can be produced with an electromagnet.
-- Virhepalaute kentta-cm (`m * v / (q * r) * 1000000`): Convert the radius to metres before substituting.
+- Virhepalaute kentta-cm (`m * v / (q * r)`): Convert the radius to metres before substituting.
 - Kuvan vaihtoteksti: A positive particle moves in a circle in a magnetic field pointing out of the picture. Blue arrows show the velocity and red arrows the force towards the centre.
 
 **Selkosuomi** (Varatun hiukkasen ympyrärata)
 
-- Tilanne (kammio): Protoni halutaan ohjata ${{r}}\,\text{cm}$:n säteiselle ympyräradalle. Sen nopeus on ${{v}}\cdot10^{6}\,\text{m/s}$. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$. Sen varaus on $1{,}602\cdot10^{-19}\,\text{C}$.
+- Tilanne (kammio): Protoni halutaan ohjata ${{r}}\,\text{cm}$:n säteiselle ympyräradalle. Sen nopeus on ${{v}}\,\text{m/s}$. Protonin massa on $1{,}673\cdot10^{-27}\,\text{kg}$. Sen varaus on $1{,}602\cdot10^{-19}\,\text{C}$.
 - Kysymys: Kuinka suuri magneettivuon tiheys tarvitaan?
-- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $r={{r}}\,\text{cm}$, $v={{v}}\cdot10^{6}\,\text{m/s}$, $m=1{,}673\cdot10^{-27}\,\text{kg}$, $q=1{,}602\cdot10^{-19}\,\text{C}$. Kysytty: magneettivuon tiheys $B$.
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $r={{r}}\,\text{cm}$, $v={{v}}\,\text{m/s}$, $m=1{,}673\cdot10^{-27}\,\text{kg}$, $q=1{,}602\cdot10^{-19}\,\text{C}$. Kysytty: magneettivuon tiheys $B$.
 - Ratkaisu 2: **Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan. Siksi protoni kiertää ympyrää.
 - Ratkaisu 3: **Kaava.** $qvB=m\dfrac{v^2}{r}\;\Rightarrow\; B=\dfrac{mv}{qr}$
 - Ratkaisu 4: **Muunnokset.** Pituus on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
-- Ratkaisu 5: **Laskeminen.** $B=\dfrac{1{,}673\cdot10^{-27}\,\text{kg}\cdot{{v}}\cdot10^{6}\,\text{m/s}}{1{,}602\cdot10^{-19}\,\text{C}\cdot{{r}}\cdot0{,}01\,\text{m}}$
+- Ratkaisu 5: **Laskeminen.** $B=\dfrac{1{,}673\cdot10^{-27}\,\text{kg}}{1{,}602\cdot10^{-19}\,\text{C}}\cdot\dfrac{ {{v}}\,\text{m/s}}{ {{r}}\cdot0{,}01\,\text{m}}$
 - Ratkaisu 6: **Vastaus.** $B={{a}}\,\text{T}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Onko järkevä?** Tällainen kenttä saadaan aikaan sähkömagneetilla.
-- Virhepalaute kentta-cm (`m * v / (q * r) * 1000000`): Muunna säde metreiksi ennen sijoitusta.
+- Virhepalaute kentta-cm (`m * v / (q * r)`): Muunna säde metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Positiivinen hiukkanen kiertää ympyrää. Magneettikenttä osoittaa kuvasta ulos. Siniset nuolet näyttävät nopeuden, punaiset voiman kohti keskipistettä.
 
 ## 5. Nopeusvalitsin (fy7-2, `fy7-r-nopeusvalitsin`)
@@ -645,7 +641,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** $1\,\text{kV/m}=1000\,\text{V/m}$, ja tulos muunnetaan kilometreiksi sekunnissa.
 - Ratkaisu 5: **Sijoitus.** $v=\dfrac{ {{e}}\cdot1000\,\text{V/m}}{ {{B}}\,\text{T}}$
 - Ratkaisu 6: **Vastaus.** $v={{a}}\,\text{km/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Varaus ja massa supistuvat pois: valitsin valitsee hiukkaset vain nopeuden mukaan.
+- Ratkaisu 7: **Järkevyys.** Varaus supistuu pois, eikä massa esiinny yhtälössä: valitsin valitsee hiukkaset vain nopeuden mukaan.
 - Virhepalaute nopeus-tulo (`e * B`): Voimien tasapainosta nopeus on kenttien osamäärä, ei tulo.
 - Kuvan vaihtoteksti: Massaspektrometri. Vasemmalla nopeusvalitsin: levyjen välissä sähkökenttä ylöspäin ja magneettikenttä kuvasta ulos. Oikealla magneettikenttä taivuttaa hiukkaset puoliympyröille.
 
@@ -659,7 +655,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Conversions.** $1\,\text{kV/m}=1000\,\text{V/m}$, and the result is converted to kilometres per second.
 - Ratkaisu 5: **Substitution.** $v=\dfrac{ {{e}}\cdot1000\,\text{V/m}}{ {{B}}\,\text{T}}$
 - Ratkaisu 6: **Answer.** $v={{a}}\,\text{km/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
-- Ratkaisu 7: **Reasonableness.** The charge and mass cancel: the selector picks particles by speed only.
+- Ratkaisu 7: **Reasonableness.** The charge cancels and the mass does not appear in the equation: the selector picks particles by speed only.
 - Virhepalaute nopeus-tulo (`e * B`): From the balance of forces the speed is the quotient of the fields, not their product.
 - Kuvan vaihtoteksti: A mass spectrometer. On the left a velocity selector: between the plates an electric field upwards and a magnetic field out of the picture. On the right a magnetic field bends the particles into semicircles.
 
@@ -673,7 +669,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** $1\,\text{kV/m}=1000\,\text{V/m}$, ja tulos muunnetaan kilometreiksi sekunnissa.
 - Ratkaisu 5: **Laskeminen.** $v=\dfrac{ {{e}}\cdot1000\,\text{V/m}}{ {{B}}\,\text{T}}$
 - Ratkaisu 6: **Vastaus.** $v={{a}}\,\text{km/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Onko järkevä?** Varaus ja massa supistuvat. Valitsin valitsee vain nopeuden.
+- Ratkaisu 7: **Onko järkevä?** Varaus supistuu pois, eikä massa ole yhtälössä. Valitsin valitsee hiukkaset vain nopeuden mukaan.
 - Virhepalaute nopeus-tulo (`e * B`): Nopeus on kenttien osamäärä, ei tulo.
 - Kuvan vaihtoteksti: Massaspektrometri. Vasemmalla on nopeusvalitsin: sähkökenttä ylöspäin ja magneettikenttä kuvasta ulos. Oikealla hiukkaset kaartuvat puoliympyröiksi.
 
@@ -692,7 +688,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $v={{v}}\,\text{km/s}$, $B={{B}}\,\text{T}$. Kysytty: sähkökentän voimakkuus $E$.
 - Ratkaisu 2: **Periaate.** Suoraan läpi kulkevaan hiukkaseen kohdistuvat sähköinen ja magneettinen voima ovat yhtä suuret ja vastakkaiset.
 - Ratkaisu 3: **Kaava.** $qE=qvB\;\Rightarrow\; E=vB$
-- Ratkaisu 4: **Muunnokset.** $1\,\text{km/s}=1000\,\text{m/s}$, ja tulos muunnetaan yksikköön kV/m.
+- Ratkaisu 4: **Muunnokset.** $1\,\text{km/s}=1000\,\text{m/s}$, ja tulos muunnetaan yksikköön $\text{kV/m}$.
 - Ratkaisu 5: **Sijoitus.** $E={{v}}\cdot1000\,\text{m/s}\cdot{{B}}\,\text{T}$
 - Ratkaisu 6: **Vastaus.** $E={{a}}\,\text{kV/m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Järkevyys.** Nopeammat hiukkaset tarvitsevat vahvemman sähkökentän.
@@ -706,7 +702,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 1: **Given and asked.** Given: $v={{v}}\,\text{km/s}$, $B={{B}}\,\text{T}$. Asked: the electric field strength $E$.
 - Ratkaisu 2: **Principle.** For a particle passing straight through, the electric and magnetic forces are equal and opposite.
 - Ratkaisu 3: **Formula.** $qE=qvB\;\Rightarrow\; E=vB$
-- Ratkaisu 4: **Conversions.** $1\,\text{km/s}=1000\,\text{m/s}$, and the result is converted to kV/m.
+- Ratkaisu 4: **Conversions.** $1\,\text{km/s}=1000\,\text{m/s}$, and the result is converted to $\text{kV/m}$.
 - Ratkaisu 5: **Substitution.** $E={{v}}\cdot1000\,\text{m/s}\cdot{{B}}\,\text{T}$
 - Ratkaisu 6: **Answer.** $E={{a}}\,\text{kV/m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
 - Ratkaisu 7: **Reasonableness.** Faster particles need a stronger electric field.
@@ -720,7 +716,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $v={{v}}\,\text{km/s}$, $B={{B}}\,\text{T}$. Kysytty: sähkökentän voimakkuus $E$.
 - Ratkaisu 2: **Periaate.** Suoraan kulkevalla hiukkasella sähköinen ja magneettinen voima ovat yhtä suuret ja vastakkaiset.
 - Ratkaisu 3: **Kaava.** $qE=qvB\;\Rightarrow\; E=vB$
-- Ratkaisu 4: **Muunnokset.** $1\,\text{km/s}=1000\,\text{m/s}$, ja tulos muunnetaan yksikköön kV/m.
+- Ratkaisu 4: **Muunnokset.** $1\,\text{km/s}=1000\,\text{m/s}$, ja tulos muunnetaan yksikköön $\text{kV/m}$.
 - Ratkaisu 5: **Laskeminen.** $E={{v}}\cdot1000\,\text{m/s}\cdot{{B}}\,\text{T}$
 - Ratkaisu 6: **Vastaus.** $E={{a}}\,\text{kV/m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Onko järkevä?** Nopeammat hiukkaset tarvitsevat vahvemman sähkökentän.
@@ -733,14 +729,14 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 ![nouseva](../../../assets/pics/fy7/fy7-rutiini-vuo.png)
 
-**Esimerkki:** Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on $532$ kierrosta. Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 0–400 ms? Vastaa yksikössä $\text{V}$.
+**Esimerkki:** Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on $532$ kierrosta. Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $0$–$400\,\text{ms}$? Vastaa yksikössä $\text{V}$.
 
 **Vastaus:** 16 (yksikkö: V)
 
 **Suomi** (Induktiojännite vuon kuvaajasta)
 
 - Tilanne (kela): Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on ${{N}}$ kierrosta.
-- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 0–400 ms? Vastaa yksikössä $\text{V}$.
+- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $0$–$400\,\text{ms}$? Vastaa yksikössä $\text{V}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $N={{N}}$, kuvaaja $\Phi(t)$. Kysytty: induktiojännitteen suuruus $e$.
 - Ratkaisu 2: **Periaate.** Induktiolain mukaan jännite on kierrosten lukumäärä kertaa vuon muutos jaettuna ajalla. Kuvaajasta luetaan vuon muutos ja aika.
 - Ratkaisu 3: **Kaava.** $e=N\dfrac{|\Delta\Phi|}{\Delta t}$
@@ -755,7 +751,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 **English** (Induced voltage from a flux graph)
 
 - Tilanne (kela): The graph shows the magnetic flux through one turn. The coil has ${{N}}$ turns.
-- Kysymys: How large is the voltage induced in the coil between 0 and 400 ms? Answer in $\text{V}$.
+- Kysymys: How large is the voltage induced in the coil between $0$ and $400\,\text{ms}$? Answer in $\text{V}$.
 - Ratkaisu 1: **Given and asked.** Given: $N={{N}}$, the graph $\Phi(t)$. Asked: the magnitude of the induced voltage $e$.
 - Ratkaisu 2: **Principle.** By the law of induction the voltage is the number of turns times the change of flux divided by the time. The change of flux and the time are read from the graph.
 - Ratkaisu 3: **Formula.** $e=N\dfrac{|\Delta\Phi|}{\Delta t}$
@@ -770,7 +766,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 **Selkosuomi** (Induktiojännite vuon kuvaajasta)
 
 - Tilanne (kela): Kuvaaja näyttää magneettivuon yhden kierroksen läpi. Käämissä on ${{N}}$ kierrosta.
-- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 0–400 ms? Vastaa yksikössä $\text{V}$.
+- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $0$–$400\,\text{ms}$? Vastaa yksikössä $\text{V}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $N={{N}}$, kuvaaja $\Phi(t)$. Kysytty: induktiojännitteen suuruus $e$.
 - Ratkaisu 2: **Periaate.** Induktiolaki: jännite on kierrosten määrä kertaa vuon muutos jaettuna ajalla. Lue kuvaajasta vuon muutos ja aika.
 - Ratkaisu 3: **Kaava.** $e=N\dfrac{|\Delta\Phi|}{\Delta t}$
@@ -786,14 +782,14 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 ![laskeva](../../../assets/pics/fy7/fy7-rutiini-vuo.png)
 
-**Esimerkki:** Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on $508$ kierrosta. Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 600–800 ms? Vastaa yksikössä $\text{V}$.
+**Esimerkki:** Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on $508$ kierrosta. Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $600$–$800\,\text{ms}$? Vastaa yksikössä $\text{V}$.
 
 **Vastaus:** 30 (yksikkö: V)
 
 **Suomi** (Induktiojännite vuon kuvaajasta)
 
 - Tilanne (kela): Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on ${{N}}$ kierrosta.
-- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 600–800 ms? Vastaa yksikössä $\text{V}$.
+- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $600$–$800\,\text{ms}$? Vastaa yksikössä $\text{V}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $N={{N}}$, kuvaaja $\Phi(t)$. Kysytty: induktiojännitteen suuruus $e$.
 - Ratkaisu 2: **Periaate.** Induktiolain mukaan jännite on kierrosten lukumäärä kertaa vuon muutos jaettuna ajalla. Kuvaajasta luetaan vuon muutos ja aika.
 - Ratkaisu 3: **Kaava.** $e=N\dfrac{|\Delta\Phi|}{\Delta t}$
@@ -808,7 +804,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 **English** (Induced voltage from a flux graph)
 
 - Tilanne (kela): The graph shows the magnetic flux through one turn. The coil has ${{N}}$ turns.
-- Kysymys: How large is the voltage induced in the coil between 600 and 800 ms? Answer in $\text{V}$.
+- Kysymys: How large is the voltage induced in the coil between $600$ and $800\,\text{ms}$? Answer in $\text{V}$.
 - Ratkaisu 1: **Given and asked.** Given: $N={{N}}$, the graph $\Phi(t)$. Asked: the magnitude of the induced voltage $e$.
 - Ratkaisu 2: **Principle.** By the law of induction the voltage is the number of turns times the change of flux divided by the time. The change of flux and the time are read from the graph.
 - Ratkaisu 3: **Formula.** $e=N\dfrac{|\Delta\Phi|}{\Delta t}$
@@ -823,7 +819,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 **Selkosuomi** (Induktiojännite vuon kuvaajasta)
 
 - Tilanne (kela): Kuvaaja näyttää magneettivuon yhden kierroksen läpi. Käämissä on ${{N}}$ kierrosta.
-- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 600–800 ms? Vastaa yksikössä $\text{V}$.
+- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $600$–$800\,\text{ms}$? Vastaa yksikössä $\text{V}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $N={{N}}$, kuvaaja $\Phi(t)$. Kysytty: induktiojännitteen suuruus $e$.
 - Ratkaisu 2: **Periaate.** Induktiolaki: jännite on kierrosten määrä kertaa vuon muutos jaettuna ajalla. Lue kuvaajasta vuon muutos ja aika.
 - Ratkaisu 3: **Kaava.** $e=N\dfrac{|\Delta\Phi|}{\Delta t}$
@@ -839,22 +835,22 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 ![tasainen](../../../assets/pics/fy7/fy7-rutiini-vuo.png)
 
-**Esimerkki:** Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on useita kierroksia. Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 400–600 ms?
+**Esimerkki:** Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on useita kierroksia. Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $400$–$600\,\text{ms}$?
 
 **Oikea vastaus:** $0\,\text{V}$, koska vuo ei muutu.
 
 **Suomi** (Induktiojännite vuon kuvaajasta)
 
 - Tilanne (kela): Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on useita kierroksia.
-- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 400–600 ms?
+- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $400$–$600\,\text{ms}$?
 - Vaihtoehto nolla: $0\,\text{V}$, koska vuo ei muutu.
 - Vaihtoehto suuri: Suurimmillaan, koska vuo on suurimmillaan.
-- Vaihtoehto sama: Sama kuin aikavälillä 0–400 ms.
-- Ratkaisu 1: **Annettu ja kysytty.** Annettu: kuvaaja $\Phi(t)$. Kysytty: jännite välillä 400–600 ms.
+- Vaihtoehto sama: Sama kuin aikavälillä $0$–$400\,\text{ms}$.
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: kuvaaja $\Phi(t)$. Kysytty: jännite välillä $400$–$600\,\text{ms}$.
 - Ratkaisu 2: **Periaate.** Induktiojännite syntyy vain, kun magneettivuo muuttuu.
 - Ratkaisu 3: **Kaava.** $e=N\dfrac{|\Delta\Phi|}{\Delta t}$
 - Ratkaisu 4: **Muunnokset.** Ei tarvita.
-- Ratkaisu 5: **Sijoitus.** Vuo pysyy arvossa 12 mWb, joten $\Delta\Phi=0$.
+- Ratkaisu 5: **Sijoitus.** Vuo pysyy arvossa $12\,\text{mWb}$, joten $\Delta\Phi=0$.
 - Ratkaisu 6: **Vastaus.** $e=0\,\text{V}$.
 - Ratkaisu 7: **Järkevyys.** Jännite riippuu vuon muutosnopeudesta, ei vuon suuruudesta.
 - Kuvan vaihtoteksti: Kuvaaja: magneettivuo ajan funktiona. Vuo kasvaa tasaisesti nollasta arvoon 12 mWb aikavälillä 0–400 ms, pysyy 12 mWb:ssä aikavälillä 400–600 ms ja pienenee tasaisesti nollaan aikavälillä 600–800 ms.
@@ -862,15 +858,15 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 **English** (Induced voltage from a flux graph)
 
 - Tilanne (kela): The graph shows the magnetic flux through one turn. The coil has many turns.
-- Kysymys: How large is the voltage induced in the coil between 400 and 600 ms?
+- Kysymys: How large is the voltage induced in the coil between $400$ and $600\,\text{ms}$?
 - Vaihtoehto nolla: $0\,\text{V}$, because the flux does not change.
 - Vaihtoehto suuri: At its greatest, because the flux is at its greatest.
-- Vaihtoehto sama: The same as between 0 and 400 ms.
-- Ratkaisu 1: **Given and asked.** Given: the graph $\Phi(t)$. Asked: the voltage between 400 and 600 ms.
+- Vaihtoehto sama: The same as between $0$ and $400\,\text{ms}$.
+- Ratkaisu 1: **Given and asked.** Given: the graph $\Phi(t)$. Asked: the voltage between $400$ and $600\,\text{ms}$.
 - Ratkaisu 2: **Principle.** A voltage is induced only when the magnetic flux changes.
 - Ratkaisu 3: **Formula.** $e=N\dfrac{|\Delta\Phi|}{\Delta t}$
 - Ratkaisu 4: **Conversions.** Not needed.
-- Ratkaisu 5: **Substitution.** The flux stays at 12 mWb, so $\Delta\Phi=0$.
+- Ratkaisu 5: **Substitution.** The flux stays at $12\,\text{mWb}$, so $\Delta\Phi=0$.
 - Ratkaisu 6: **Answer.** $e=0\,\text{V}$.
 - Ratkaisu 7: **Reasonableness.** The voltage depends on the rate of change of the flux, not on its size.
 - Kuvan vaihtoteksti: Graph of magnetic flux against time. The flux rises uniformly from zero to 12 mWb between 0 and 400 ms, stays at 12 mWb between 400 and 600 ms and falls uniformly to zero between 600 and 800 ms.
@@ -878,17 +874,17 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 **Selkosuomi** (Induktiojännite vuon kuvaajasta)
 
 - Tilanne (kela): Kuvaaja näyttää magneettivuon yhden kierroksen läpi. Käämissä on monta kierrosta.
-- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä 400–600 ms?
+- Kysymys: Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $400$–$600\,\text{ms}$?
 - Vaihtoehto nolla: $0\,\text{V}$, koska vuo ei muutu.
 - Vaihtoehto suuri: Suurin, koska vuo on suurin.
-- Vaihtoehto sama: Sama kuin aikavälillä 0–400 ms.
-- Ratkaisu 1: **Annettu ja kysytty.** Annettu: kuvaaja $\Phi(t)$. Kysytty: jännite välillä 400–600 ms.
+- Vaihtoehto sama: Sama kuin aikavälillä $0$–$400\,\text{ms}$.
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: kuvaaja $\Phi(t)$. Kysytty: jännite välillä $400$–$600\,\text{ms}$.
 - Ratkaisu 2: **Periaate.** Induktiojännite syntyy vain, kun magneettivuo muuttuu.
 - Ratkaisu 3: **Kaava.** $e=N\dfrac{|\Delta\Phi|}{\Delta t}$
 - Ratkaisu 4: **Muunnokset.** Ei tarvita.
-- Ratkaisu 5: **Laskeminen.** Vuo pysyy arvossa 12 mWb, joten $\Delta\Phi=0$.
+- Ratkaisu 5: **Laskeminen.** Vuo pysyy arvossa $12\,\text{mWb}$, joten $\Delta\Phi=0$.
 - Ratkaisu 6: **Vastaus.** $e=0\,\text{V}$.
-- Ratkaisu 7: **Onko järkevä?** Jännite riippuu vuon muutoksesta, ei vuon suuruudesta.
+- Ratkaisu 7: **Onko järkevä?** Jännite riippuu siitä, kuinka nopeasti vuo muuttuu, ei vuon suuruudesta.
 - Kuvan vaihtoteksti: Kuvaaja näyttää magneettivuon ajan funktiona. Välillä 0–400 ms vuo kasvaa nollasta arvoon 12 mWb. Välillä 400–600 ms vuo on 12 mWb. Välillä 600–800 ms vuo pienenee nollaan.
 
 ## 7. Liikkuvan johtimen jännite (fy7-5, `fy7-r-sauva`)
@@ -961,7 +957,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** Pituus on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
 - Ratkaisu 5: **Sijoitus.** $v=\dfrac{ {{e}}\,\text{V}}{ {{B}}\,\text{T}\cdot{{l}}\cdot0{,}01\,\text{m}}$
 - Ratkaisu 6: **Vastaus.** $v={{a}}\,\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Nopeus on metrejä sekunnissa, mikä sopii kiskolla liu'utettavalle sauvalle.
+- Ratkaisu 7: **Järkevyys.** Mitä suurempi jännite samassa kentässä ja samalla sauvalla, sitä suurempi nopeus.
 - Virhepalaute nopeus-cm (`e / (B * l)`): Muunna sauvan pituus metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty mittari, ja oikealla oleva jana merkitsee kiskojen väliä.
 
@@ -975,7 +971,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Conversions.** The length is in centimetres: $1\,\text{cm}=0.01\,\text{m}$.
 - Ratkaisu 5: **Substitution.** $v=\dfrac{ {{e}}\,\text{V}}{ {{B}}\,\text{T}\cdot{{l}}\cdot0.01\,\text{m}}$
 - Ratkaisu 6: **Answer.** $v={{a}}\,\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
-- Ratkaisu 7: **Reasonableness.** The speed is metres per second, which suits a rod slid along rails.
+- Ratkaisu 7: **Reasonableness.** In the same field and with the same rod, a larger voltage means a larger speed.
 - Virhepalaute nopeus-cm (`e / (B * l)`): Convert the length of the rod to metres before substituting.
 - Kuvan vaihtoteksti: A conducting rod moves to the right on two rails in a magnetic field pointing into the picture. A meter is connected between the rails, and the segment on the right marks their separation.
 
@@ -989,7 +985,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** Pituus on senttimetreinä: $1\,\text{cm}=0{,}01\,\text{m}$.
 - Ratkaisu 5: **Laskeminen.** $v=\dfrac{ {{e}}\,\text{V}}{ {{B}}\,\text{T}\cdot{{l}}\cdot0{,}01\,\text{m}}$
 - Ratkaisu 6: **Vastaus.** $v={{a}}\,\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Onko järkevä?** Nopeus on metrejä sekunnissa, mikä sopii kiskolla liu'utettavalle sauvalle.
+- Ratkaisu 7: **Onko järkevä?** Kun jännite on suurempi, myös nopeus on suurempi.
 - Virhepalaute nopeus-cm (`e / (B * l)`): Muunna sauvan pituus metreiksi ennen sijoitusta.
 - Kuvan vaihtoteksti: Sauva liikkuu oikealle kahden kiskon päällä. Magneettikenttä osoittaa kuvaan sisään. Kiskojen välissä on mittari. Oikea viiva näyttää kiskojen välin.
 
@@ -999,13 +995,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 ![huippu](../../../assets/pics/fy7/fy7-7-generator.webp)
 
-**Esimerkki:** Generaattorin käämissä on $374$ kierrosta, ja sen pinta-ala on $87{,}2\,\text{cm}^2$. Käämi pyörii taajuudella $47{,}9\,\text{Hz}$ magneettikentässä, jossa magneettivuon tiheys on $0{,}0648\,\text{T}$. Mikä on jännitteen huippuarvo?
+**Esimerkki:** Generaattorin käämissä on $374$ kierrosta, ja sen pinta-ala on $87{,}2\,\text{cm}^2$. Käämi pyörii taajuudella $47{,}9\,\text{Hz}$ tasaisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on $0{,}0648\,\text{T}$. Mikä on jännitteen huippuarvo?
 
 **Vastaus:** 63,6 (yksikkö: V)
 
 **Suomi** (Generaattorin jännite)
 
-- Tilanne (voimala): Generaattorin käämissä on ${{N}}$ kierrosta, ja sen pinta-ala on ${{A}}\,\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\,\text{Hz}$ magneettikentässä, jossa magneettivuon tiheys on ${{B}}\,\text{T}$.
+- Tilanne (voimala): Generaattorin käämissä on ${{N}}$ kierrosta, ja sen pinta-ala on ${{A}}\,\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\,\text{Hz}$ tasaisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\,\text{T}$.
 - Kysymys: Mikä on jännitteen huippuarvo?
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $N={{N}}$, $A={{A}}\,\text{cm}^2$, $f={{f}}\,\text{Hz}$, $B={{B}}\,\text{T}$. Kysytty: huippuarvo $e_0$.
 - Ratkaisu 2: **Periaate.** Pyörivässä käämissä magneettivuo muuttuu jatkuvasti, joten käämiin syntyy sinimuotoinen vaihtojännite.
@@ -1020,7 +1016,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 **English** (Voltage of a generator)
 
-- Tilanne (voimala): The coil of a generator has ${{N}}$ turns and an area of ${{A}}\,\text{cm}^2$. The coil rotates at the frequency ${{f}}\,\text{Hz}$ in a magnetic field of flux density ${{B}}\,\text{T}$.
+- Tilanne (voimala): The coil of a generator has ${{N}}$ turns and an area of ${{A}}\,\text{cm}^2$. The coil rotates at the frequency ${{f}}\,\text{Hz}$ in a uniform magnetic field perpendicular to the axis of rotation. The flux density is ${{B}}\,\text{T}$.
 - Kysymys: What is the peak value of the voltage?
 - Ratkaisu 1: **Given and asked.** Given: $N={{N}}$, $A={{A}}\,\text{cm}^2$, $f={{f}}\,\text{Hz}$, $B={{B}}\,\text{T}$. Asked: the peak value $e_0$.
 - Ratkaisu 2: **Principle.** In a rotating coil the magnetic flux changes all the time, so a sinusoidal alternating voltage is induced.
@@ -1035,7 +1031,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 **Selkosuomi** (Generaattorin jännite)
 
-- Tilanne (voimala): Generaattorin käämissä on ${{N}}$ kierrosta. Käämin pinta-ala on ${{A}}\,\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\,\text{Hz}$. Magneettivuon tiheys on ${{B}}\,\text{T}$.
+- Tilanne (voimala): Generaattorin käämissä on ${{N}}$ kierrosta. Käämin pinta-ala on ${{A}}\,\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\,\text{Hz}$. Kenttä on tasainen ja kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\,\text{T}$.
 - Kysymys: Mikä on jännitteen huippuarvo?
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $N={{N}}$, $A={{A}}\,\text{cm}^2$, $f={{f}}\,\text{Hz}$, $B={{B}}\,\text{T}$. Kysytty: huippuarvo $e_0$.
 - Ratkaisu 2: **Periaate.** Käämi pyörii, joten magneettivuo muuttuu koko ajan. Syntyy vaihtojännite.
@@ -1052,13 +1048,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 ![tehollinen](../../../assets/pics/fy7/fy7-7-generator.webp)
 
-**Esimerkki:** Generaattorin käämissä on $259$ kierrosta, ja sen pinta-ala on $66{,}2\,\text{cm}^2$. Käämi pyörii taajuudella $25{,}3\,\text{Hz}$ magneettikentässä, jossa magneettivuon tiheys on $0{,}252\,\text{T}$. Mikä on jännitteen tehollinen arvo?
+**Esimerkki:** Generaattorin käämissä on $259$ kierrosta, ja sen pinta-ala on $66{,}2\,\text{cm}^2$. Käämi pyörii taajuudella $25{,}3\,\text{Hz}$ tasaisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on $0{,}252\,\text{T}$. Mikä on jännitteen tehollinen arvo?
 
 **Vastaus:** 48,6 (yksikkö: V)
 
 **Suomi** (Generaattorin jännite)
 
-- Tilanne (voimala): Generaattorin käämissä on ${{N}}$ kierrosta, ja sen pinta-ala on ${{A}}\,\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\,\text{Hz}$ magneettikentässä, jossa magneettivuon tiheys on ${{B}}\,\text{T}$.
+- Tilanne (voimala): Generaattorin käämissä on ${{N}}$ kierrosta, ja sen pinta-ala on ${{A}}\,\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\,\text{Hz}$ tasaisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\,\text{T}$.
 - Kysymys: Mikä on jännitteen tehollinen arvo?
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $N={{N}}$, $A={{A}}\,\text{cm}^2$, $f={{f}}\,\text{Hz}$, $B={{B}}\,\text{T}$. Kysytty: tehollinen arvo $U$.
 - Ratkaisu 2: **Periaate.** Ensin lasketaan huippuarvo. Sinimuotoisen jännitteen tehollinen arvo on huippuarvo jaettuna luvulla $\sqrt{2}$.
@@ -1066,14 +1062,14 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** $1\,\text{cm}^2=10^{-4}\,\text{m}^2$.
 - Ratkaisu 5: **Sijoitus.** $U=\dfrac{1}{\sqrt2}\cdot{{N}}\cdot{{B}}\,\text{T}\cdot{{A}}\cdot10^{-4}\,\text{m}^2\cdot2\pi\cdot{{f}}\,\text{Hz}$
 - Ratkaisu 6: **Vastaus.** $U={{a}}\,\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Tehollinen arvo on noin 71 % huippuarvosta.
+- Ratkaisu 7: **Järkevyys.** Tehollinen arvo on noin $71\,\%$ huippuarvosta.
 - Virhepalaute tehollinen-huippu (`N * B * A * 2 * 3.14159265358979 * f / 10000`): Tämä on huippuarvo. Jaa se vielä luvulla $\sqrt2$.
 - Virhepalaute tehollinen-kertaa (`N * B * A * 2 * 3.14159265358979 * f * sqrt(2) / 10000`): Tehollinen arvo on huippuarvoa pienempi: jaa, älä kerro.
 - Kuvan vaihtoteksti: Generaattorin periaate: suorakulmainen silmukka pyörii magneetin napojen välissä. Liukurenkaat ja harjat johtavat virran lamppuun.
 
 **English** (Voltage of a generator)
 
-- Tilanne (voimala): The coil of a generator has ${{N}}$ turns and an area of ${{A}}\,\text{cm}^2$. The coil rotates at the frequency ${{f}}\,\text{Hz}$ in a magnetic field of flux density ${{B}}\,\text{T}$.
+- Tilanne (voimala): The coil of a generator has ${{N}}$ turns and an area of ${{A}}\,\text{cm}^2$. The coil rotates at the frequency ${{f}}\,\text{Hz}$ in a uniform magnetic field perpendicular to the axis of rotation. The flux density is ${{B}}\,\text{T}$.
 - Kysymys: What is the effective (rms) value of the voltage?
 - Ratkaisu 1: **Given and asked.** Given: $N={{N}}$, $A={{A}}\,\text{cm}^2$, $f={{f}}\,\text{Hz}$, $B={{B}}\,\text{T}$. Asked: the effective value $U$.
 - Ratkaisu 2: **Principle.** First calculate the peak value. The effective value of a sinusoidal voltage is the peak value divided by $\sqrt{2}$.
@@ -1081,14 +1077,14 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Conversions.** $1\,\text{cm}^2=10^{-4}\,\text{m}^2$.
 - Ratkaisu 5: **Substitution.** $U=\dfrac{1}{\sqrt2}\cdot{{N}}\cdot{{B}}\,\text{T}\cdot{{A}}\cdot10^{-4}\,\text{m}^2\cdot2\pi\cdot{{f}}\,\text{Hz}$
 - Ratkaisu 6: **Answer.** $U={{a}}\,\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
-- Ratkaisu 7: **Reasonableness.** The effective value is about 71 % of the peak value.
+- Ratkaisu 7: **Reasonableness.** The effective value is about $71\,\%$ of the peak value.
 - Virhepalaute tehollinen-huippu (`N * B * A * 2 * 3.14159265358979 * f / 10000`): This is the peak value. Divide it by $\sqrt2$.
 - Virhepalaute tehollinen-kertaa (`N * B * A * 2 * 3.14159265358979 * f * sqrt(2) / 10000`): The effective value is smaller than the peak value: divide, do not multiply.
 - Kuvan vaihtoteksti: The principle of a generator: a rectangular loop rotates between the poles of a magnet. Slip rings and brushes lead the current to a lamp.
 
 **Selkosuomi** (Generaattorin jännite)
 
-- Tilanne (voimala): Generaattorin käämissä on ${{N}}$ kierrosta. Käämin pinta-ala on ${{A}}\,\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\,\text{Hz}$. Magneettivuon tiheys on ${{B}}\,\text{T}$.
+- Tilanne (voimala): Generaattorin käämissä on ${{N}}$ kierrosta. Käämin pinta-ala on ${{A}}\,\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\,\text{Hz}$. Kenttä on tasainen ja kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\,\text{T}$.
 - Kysymys: Mikä on jännitteen tehollinen arvo?
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $N={{N}}$, $A={{A}}\,\text{cm}^2$, $f={{f}}\,\text{Hz}$, $B={{B}}\,\text{T}$. Kysytty: tehollinen arvo $U$.
 - Ratkaisu 2: **Periaate.** Laske ensin huippuarvo. Tehollinen arvo on huippuarvo jaettuna luvulla $\sqrt{2}$.
@@ -1096,7 +1092,7 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** $1\,\text{cm}^2=10^{-4}\,\text{m}^2$.
 - Ratkaisu 5: **Laskeminen.** $U=\dfrac{1}{\sqrt2}\cdot{{N}}\cdot{{B}}\,\text{T}\cdot{{A}}\cdot10^{-4}\,\text{m}^2\cdot2\pi\cdot{{f}}\,\text{Hz}$
 - Ratkaisu 6: **Vastaus.** $U={{a}}\,\text{V}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Onko järkevä?** Tehollinen arvo on noin 71 % huippuarvosta.
+- Ratkaisu 7: **Onko järkevä?** Tehollinen arvo on noin $71\,\%$ huippuarvosta.
 - Virhepalaute tehollinen-huippu (`N * B * A * 2 * 3.14159265358979 * f / 10000`): Tämä on huippuarvo. Jaa se vielä luvulla $\sqrt2$.
 - Virhepalaute tehollinen-kertaa (`N * B * A * 2 * 3.14159265358979 * f * sqrt(2) / 10000`): Tehollinen arvo on huippuarvoa pienempi: jaa, älä kerro.
 - Kuvan vaihtoteksti: Generaattori: silmukka pyörii magneetin napojen välissä. Renkaat ja harjat vievät virran lamppuun.
@@ -1167,13 +1163,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Kysymys: Kuinka suuri on johdon tehohäviö? Vastaa yksikössä $\text{kW}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $P={{P}}\,\text{MW}$, $U={{U}}\,\text{kV}$, $R={{R}}\,\Omega$. Kysytty: tehohäviö $P_\text{h}$.
 - Ratkaisu 2: **Periaate.** Johdossa sähköenergiaa muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Häviöteho riippuu virran neliöstä.
-- Ratkaisu 3: **Kaava.** $I=\dfrac{P}{U},\quad P_\text{h}=RI^2=R\left(\dfrac{P}{U}\right)^2$
+- Ratkaisu 3: **Kaava.** $I=\dfrac{P}{U}$ ja $P_\text{h}=RI^2=R\left(\dfrac{P}{U}\right)^2$
 - Ratkaisu 4: **Muunnokset.** $1\,\text{MW}=10^{6}\,\text{W}$ ja $1\,\text{kV}=1000\,\text{V}$. Tulos muunnetaan kilowateiksi.
 - Ratkaisu 5: **Sijoitus.** $P_\text{h}={{R}}\,\Omega\cdot\left(\dfrac{ {{P}}\cdot10^{6}\,\text{W}}{ {{U}}\cdot1000\,\text{V}}\right)^2$
 - Ratkaisu 6: **Vastaus.** $P_\text{h}={{a}}\,\text{kW}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Järkevyys.** Häviö on vain pieni osa siirretystä tehosta.
 - Virhepalaute havio-UR (`U^2 / R * 1000`): Siirtojännite ei ole johdossa oleva jännitehäviö. Laske ensin virta ja sitten $RI^2$.
-- Virhepalaute havio-nelio (`R * P / U * 1000`): Häviötehossa virta on korotettava toiseen potenssiin.
+- Virhepalaute havio-nelio (`R * P / U`): Häviötehossa virta on korotettava toiseen potenssiin.
 - Kuvan vaihtoteksti: Sähkönsiirto: voimalaitokselta muuntajan kautta suurjännitelinjaa pitkin muuntoasemille ja kotiin.
 
 **English** (Power loss in a transmission line)
@@ -1182,13 +1178,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Kysymys: How large is the power loss in the line? Answer in $\text{kW}$.
 - Ratkaisu 1: **Given and asked.** Given: $P={{P}}\,\text{MW}$, $U={{U}}\,\text{kV}$, $R={{R}}\,\Omega$. Asked: the power loss $P_\text{h}$.
 - Ratkaisu 2: **Principle.** In the line electrical energy changes into internal energy, which is transferred to the surroundings as heat. The lost power depends on the square of the current.
-- Ratkaisu 3: **Formula.** $I=\dfrac{P}{U},\quad P_\text{h}=RI^2=R\left(\dfrac{P}{U}\right)^2$
+- Ratkaisu 3: **Formula.** $I=\dfrac{P}{U}$ and $P_\text{h}=RI^2=R\left(\dfrac{P}{U}\right)^2$
 - Ratkaisu 4: **Conversions.** $1\,\text{MW}=10^{6}\,\text{W}$ and $1\,\text{kV}=1000\,\text{V}$. The result is converted to kilowatts.
 - Ratkaisu 5: **Substitution.** $P_\text{h}={{R}}\,\Omega\cdot\left(\dfrac{ {{P}}\cdot10^{6}\,\text{W}}{ {{U}}\cdot1000\,\text{V}}\right)^2$
 - Ratkaisu 6: **Answer.** $P_\text{h}={{a}}\,\text{kW}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
 - Ratkaisu 7: **Reasonableness.** The loss is only a small part of the transmitted power.
 - Virhepalaute havio-UR (`U^2 / R * 1000`): The transmission voltage is not the voltage drop along the line. Calculate the current first and then $RI^2$.
-- Virhepalaute havio-nelio (`R * P / U * 1000`): The current must be squared in the power loss.
+- Virhepalaute havio-nelio (`R * P / U`): The current must be squared in the power loss.
 - Kuvan vaihtoteksti: Electricity transmission: from the power station through a transformer along a high-voltage line to substations and to a home.
 
 **Selkosuomi** (Siirtojohdon tehohäviö)
@@ -1197,13 +1193,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Kysymys: Kuinka suuri on johdon tehohäviö? Vastaa yksikössä $\text{kW}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $P={{P}}\,\text{MW}$, $U={{U}}\,\text{kV}$, $R={{R}}\,\Omega$. Kysytty: tehohäviö $P_\text{h}$.
 - Ratkaisu 2: **Periaate.** Johdossa sähköenergiaa muuttuu sisäenergiaksi. Se siirtyy lämpönä ympäristöön. Häviö riippuu virran neliöstä.
-- Ratkaisu 3: **Kaava.** $I=\dfrac{P}{U},\quad P_\text{h}=RI^2=R\left(\dfrac{P}{U}\right)^2$
+- Ratkaisu 3: **Kaava.** $I=\dfrac{P}{U}$ ja $P_\text{h}=RI^2=R\left(\dfrac{P}{U}\right)^2$
 - Ratkaisu 4: **Muunnokset.** $1\,\text{MW}=10^{6}\,\text{W}$ ja $1\,\text{kV}=1000\,\text{V}$. Tulos muunnetaan kilowateiksi.
 - Ratkaisu 5: **Laskeminen.** $P_\text{h}={{R}}\,\Omega\cdot\left(\dfrac{ {{P}}\cdot10^{6}\,\text{W}}{ {{U}}\cdot1000\,\text{V}}\right)^2$
 - Ratkaisu 6: **Vastaus.** $P_\text{h}={{a}}\,\text{kW}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Onko järkevä?** Häviö on vain pieni osa siirretystä tehosta.
 - Virhepalaute havio-UR (`U^2 / R * 1000`): Siirtojännite ei ole johdon jännitehäviö. Laske ensin virta, sitten $RI^2$.
-- Virhepalaute havio-nelio (`R * P / U * 1000`): Häviötehossa virta on korotettava toiseen potenssiin.
+- Virhepalaute havio-nelio (`R * P / U`): Häviötehossa virta on korotettava toiseen potenssiin.
 - Kuvan vaihtoteksti: Sähkö kulkee voimalasta muuntajan ja korkeajännitelinjan kautta kotiin.
 
 ### kaksinkertainen
@@ -1266,93 +1262,93 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 ### aallonpituus
 
-**Esimerkki:** Tähden pintalämpötila on $6{,}56\cdot10^{3}\,\text{K}$. Millä aallonpituudella tähden spektrin huippu on? Vastaa yksikössä $\text{nm}$.
+**Esimerkki:** Tähden pintalämpötila on $5772\,\text{K}$. Millä aallonpituudella tähden spektrin huippu on? Vastaa yksikössä $\text{nm}$.
 
-**Vastaus:** 442 (yksikkö: nm)
+**Vastaus:** 502,1 (yksikkö: nm)
 
 **Suomi** (Wienin siirtymälaki)
 
-- Tilanne (tahti): Tähden pintalämpötila on ${{T}}\cdot10^{3}\,\text{K}$.
+- Tilanne (tahti): Tähden pintalämpötila on ${{T}}\,\text{K}$.
 - Kysymys: Millä aallonpituudella tähden spektrin huippu on? Vastaa yksikössä $\text{nm}$.
-- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $T={{T}}\cdot10^{3}\,\text{K}$, $b=2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}$. Kysytty: spektrin huipun aallonpituus $\lambda_\text{max}$.
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $T={{T}}\,\text{K}$, $b=2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}$. Kysytty: spektrin huipun aallonpituus $\lambda_\text{max}$.
 - Ratkaisu 2: **Periaate.** Mustan kappaleen spektrin huipun aallonpituus riippuu vain pintalämpötilasta (Wienin siirtymälaki). Kappale oletetaan mustaksi kappaleeksi.
 - Ratkaisu 3: **Kaava.** $\lambda_\text{max}T=b\;\Rightarrow\;\lambda_\text{max}=\dfrac{b}{T}$
 - Ratkaisu 4: **Muunnokset.** Lämpötila on valmiiksi kelvineinä. Tulos muunnetaan nanometreiksi.
-- Ratkaisu 5: **Sijoitus.** $\lambda_\text{max}=\dfrac{2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}}{ {{T}}\cdot10^{3}\,\text{K}}$
+- Ratkaisu 5: **Sijoitus.** $\lambda_\text{max}=\dfrac{2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}}{ {{T}}\,\text{K}}$
 - Ratkaisu 6: **Vastaus.** $\lambda_\text{max}={{a}}\,\text{nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Järkevyys.** Mitä kuumempi tähti, sitä lyhyempi on huipun aallonpituus.
-- Virhepalaute aallonpituus-kertaluku (`b / T * 1000000000`): Tarkista kymmenpotenssit: lämpötila on tuhansia kelvinejä, ja $1\,\text{nm}=10^{-9}\,\text{m}$.
+- Virhepalaute aallonpituus-kertaluku (`b / T * 1000000`): Tarkista kymmenpotenssit: lämpötila on tuhansia kelvinejä, ja $1\,\text{nm}=10^{-9}\,\text{m}$.
 
 **English** (Wien's displacement law)
 
-- Tilanne (tahti): The surface temperature of a star is ${{T}}\cdot10^{3}\,\text{K}$.
+- Tilanne (tahti): The surface temperature of a star is ${{T}}\,\text{K}$.
 - Kysymys: At what wavelength is the peak of the star's spectrum? Answer in $\text{nm}$.
-- Ratkaisu 1: **Given and asked.** Given: $T={{T}}\cdot10^{3}\,\text{K}$, $b=2.898\cdot10^{-3}\,\text{m}\cdot\text{K}$. Asked: the peak wavelength $\lambda_\text{max}$.
+- Ratkaisu 1: **Given and asked.** Given: $T={{T}}\,\text{K}$, $b=2.898\cdot10^{-3}\,\text{m}\cdot\text{K}$. Asked: the peak wavelength $\lambda_\text{max}$.
 - Ratkaisu 2: **Principle.** The wavelength of the peak of a black-body spectrum depends only on the surface temperature (Wien's displacement law). The object is assumed to be a black body.
 - Ratkaisu 3: **Formula.** $\lambda_\text{max}T=b\;\Rightarrow\;\lambda_\text{max}=\dfrac{b}{T}$
 - Ratkaisu 4: **Conversions.** The temperature is already in kelvins. The result is converted to nanometres.
-- Ratkaisu 5: **Substitution.** $\lambda_\text{max}=\dfrac{2.898\cdot10^{-3}\,\text{m}\cdot\text{K}}{ {{T}}\cdot10^{3}\,\text{K}}$
+- Ratkaisu 5: **Substitution.** $\lambda_\text{max}=\dfrac{2.898\cdot10^{-3}\,\text{m}\cdot\text{K}}{ {{T}}\,\text{K}}$
 - Ratkaisu 6: **Answer.** $\lambda_\text{max}={{a}}\,\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
 - Ratkaisu 7: **Reasonableness.** The hotter the star, the shorter the peak wavelength.
-- Virhepalaute aallonpituus-kertaluku (`b / T * 1000000000`): Check the powers of ten: the temperature is thousands of kelvins, and $1\,\text{nm}=10^{-9}\,\text{m}$.
+- Virhepalaute aallonpituus-kertaluku (`b / T * 1000000`): Check the powers of ten: the temperature is thousands of kelvins, and $1\,\text{nm}=10^{-9}\,\text{m}$.
 
 **Selkosuomi** (Wienin siirtymälaki)
 
-- Tilanne (tahti): Tähden pintalämpötila on ${{T}}\cdot10^{3}\,\text{K}$.
+- Tilanne (tahti): Tähden pintalämpötila on ${{T}}\,\text{K}$.
 - Kysymys: Millä aallonpituudella tähden spektrin huippu on? Vastaa yksikössä $\text{nm}$.
-- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $T={{T}}\cdot10^{3}\,\text{K}$, $b=2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}$. Kysytty: spektrin huipun aallonpituus $\lambda_\text{max}$.
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $T={{T}}\,\text{K}$, $b=2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}$. Kysytty: spektrin huipun aallonpituus $\lambda_\text{max}$.
 - Ratkaisu 2: **Periaate.** Spektrin huippu riippuu vain lämpötilasta (Wienin siirtymälaki). Oletetaan, että kappale on musta kappale.
 - Ratkaisu 3: **Kaava.** $\lambda_\text{max}T=b\;\Rightarrow\;\lambda_\text{max}=\dfrac{b}{T}$
 - Ratkaisu 4: **Muunnokset.** Lämpötila on valmiiksi kelvineinä. Tulos muunnetaan nanometreiksi.
-- Ratkaisu 5: **Laskeminen.** $\lambda_\text{max}=\dfrac{2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}}{ {{T}}\cdot10^{3}\,\text{K}}$
+- Ratkaisu 5: **Laskeminen.** $\lambda_\text{max}=\dfrac{2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}}{ {{T}}\,\text{K}}$
 - Ratkaisu 6: **Vastaus.** $\lambda_\text{max}={{a}}\,\text{nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Onko järkevä?** Mitä kuumempi tähti, sitä lyhyempi on huipun aallonpituus.
-- Virhepalaute aallonpituus-kertaluku (`b / T * 1000000000`): Tarkista kymmenpotenssit: lämpötila on tuhansia kelvinejä, ja $1\,\text{nm}=10^{-9}\,\text{m}$.
+- Virhepalaute aallonpituus-kertaluku (`b / T * 1000000`): Tarkista kymmenpotenssit: lämpötila on tuhansia kelvinejä, ja $1\,\text{nm}=10^{-9}\,\text{m}$.
 
 ### lampotila
 
-**Esimerkki:** Tähden spektrin huippu on aallonpituudella $619\,\text{nm}$. Mikä on tähden pintalämpötila? Vastaa yksikössä $\text{kK}$ ($1\,\text{kK}=1000\,\text{K}$).
+**Esimerkki:** Tähden spektrin huippu on aallonpituudella $619{,}3\,\text{nm}$. Mikä on tähden pintalämpötila? Vastaa yksikössä $\text{K}$.
 
-**Vastaus:** 4,68 (yksikkö: kK)
+**Vastaus:** 4679 (yksikkö: K)
 
 **Suomi** (Wienin siirtymälaki)
 
 - Tilanne (tahti): Tähden spektrin huippu on aallonpituudella ${{lam}}\,\text{nm}$.
-- Kysymys: Mikä on tähden pintalämpötila? Vastaa yksikössä $\text{kK}$ ($1\,\text{kK}=1000\,\text{K}$).
+- Kysymys: Mikä on tähden pintalämpötila? Vastaa yksikössä $\text{K}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $\lambda_\text{max}={{lam}}\,\text{nm}$, $b=2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}$. Kysytty: pintalämpötila $T$.
 - Ratkaisu 2: **Periaate.** Mustan kappaleen spektrin huipun aallonpituus riippuu vain pintalämpötilasta (Wienin siirtymälaki). Kappale oletetaan mustaksi kappaleeksi.
 - Ratkaisu 3: **Kaava.** $\lambda_\text{max}T=b\;\Rightarrow\; T=\dfrac{b}{\lambda_\text{max}}$
 - Ratkaisu 4: **Muunnokset.** Aallonpituus on nanometreinä: $1\,\text{nm}=10^{-9}\,\text{m}$.
 - Ratkaisu 5: **Sijoitus.** $T=\dfrac{2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}}{ {{lam}}\cdot10^{-9}\,\text{m}}$
-- Ratkaisu 6: **Vastaus.** $T={{a}}\,\text{kK}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+- Ratkaisu 6: **Vastaus.** $T={{a}}\,\text{K}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Järkevyys.** Lyhyempi huipun aallonpituus tarkoittaa kuumempaa tähteä.
-- Virhepalaute lampotila-kertaluku (`b / lam * 1000`): Tarkista kymmenpotenssi: $1\,\text{nm}=10^{-9}\,\text{m}$.
+- Virhepalaute lampotila-kertaluku (`b / lam`): Tarkista kymmenpotenssi: $1\,\text{nm}=10^{-9}\,\text{m}$.
 
 **English** (Wien's displacement law)
 
 - Tilanne (tahti): The peak of a star's spectrum is at the wavelength ${{lam}}\,\text{nm}$.
-- Kysymys: What is the surface temperature of the star? Answer in $\text{kK}$ ($1\,\text{kK}=1000\,\text{K}$).
+- Kysymys: What is the surface temperature of the star? Answer in $\text{K}$.
 - Ratkaisu 1: **Given and asked.** Given: $\lambda_\text{max}={{lam}}\,\text{nm}$, $b=2.898\cdot10^{-3}\,\text{m}\cdot\text{K}$. Asked: the surface temperature $T$.
 - Ratkaisu 2: **Principle.** The wavelength of the peak of a black-body spectrum depends only on the surface temperature (Wien's displacement law). The object is assumed to be a black body.
 - Ratkaisu 3: **Formula.** $\lambda_\text{max}T=b\;\Rightarrow\; T=\dfrac{b}{\lambda_\text{max}}$
 - Ratkaisu 4: **Conversions.** The wavelength is in nanometres: $1\,\text{nm}=10^{-9}\,\text{m}$.
 - Ratkaisu 5: **Substitution.** $T=\dfrac{2.898\cdot10^{-3}\,\text{m}\cdot\text{K}}{ {{lam}}\cdot10^{-9}\,\text{m}}$
-- Ratkaisu 6: **Answer.** $T={{a}}\,\text{kK}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
+- Ratkaisu 6: **Answer.** $T={{a}}\,\text{K}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
 - Ratkaisu 7: **Reasonableness.** A shorter peak wavelength means a hotter star.
-- Virhepalaute lampotila-kertaluku (`b / lam * 1000`): Check the power of ten: $1\,\text{nm}=10^{-9}\,\text{m}$.
+- Virhepalaute lampotila-kertaluku (`b / lam`): Check the power of ten: $1\,\text{nm}=10^{-9}\,\text{m}$.
 
 **Selkosuomi** (Wienin siirtymälaki)
 
 - Tilanne (tahti): Tähden spektrin huippu on aallonpituudella ${{lam}}\,\text{nm}$.
-- Kysymys: Mikä on tähden pintalämpötila? Vastaa yksikössä $\text{kK}$ ($1\,\text{kK}=1000\,\text{K}$).
+- Kysymys: Mikä on tähden pintalämpötila? Vastaa yksikössä $\text{K}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $\lambda_\text{max}={{lam}}\,\text{nm}$, $b=2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}$. Kysytty: pintalämpötila $T$.
 - Ratkaisu 2: **Periaate.** Spektrin huippu riippuu vain lämpötilasta (Wienin siirtymälaki). Oletetaan, että kappale on musta kappale.
 - Ratkaisu 3: **Kaava.** $\lambda_\text{max}T=b\;\Rightarrow\; T=\dfrac{b}{\lambda_\text{max}}$
 - Ratkaisu 4: **Muunnokset.** Aallonpituus on nanometreinä: $1\,\text{nm}=10^{-9}\,\text{m}$.
 - Ratkaisu 5: **Laskeminen.** $T=\dfrac{2{,}898\cdot10^{-3}\,\text{m}\cdot\text{K}}{ {{lam}}\cdot10^{-9}\,\text{m}}$
-- Ratkaisu 6: **Vastaus.** $T={{a}}\,\text{kK}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
+- Ratkaisu 6: **Vastaus.** $T={{a}}\,\text{K}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
 - Ratkaisu 7: **Onko järkevä?** Mitä lyhyempi aallonpituus, sitä kuumempi tähti.
-- Virhepalaute lampotila-kertaluku (`b / lam * 1000`): Tarkista kymmenpotenssi: $1\,\text{nm}=10^{-9}\,\text{m}$.
+- Virhepalaute lampotila-kertaluku (`b / lam`): Tarkista kymmenpotenssi: $1\,\text{nm}=10^{-9}\,\text{m}$.
 
 ### celsius
 
@@ -1408,13 +1404,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 
 ![ensimmainen](../../../assets/pics/fy7/fy7-13-setup.webp)
 
-**Esimerkki:** Laservalo kulkee hilan läpi. Hilavakio on $1{,}92\,\mu\text{m}$, ja varjostin on $2{,}20\,\text{m}$:n päässä hilasta. Ensimmäinen maksimi näkyy $0{,}826\,\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\text{nm}$.
+**Esimerkki:** Laservalo kulkee kohtisuorasti hilan läpi. Hilavakio on $1{,}92\,\mu\text{m}$, ja varjostin on $2{,}20\,\text{m}$:n päässä hilasta. Ensimmäinen maksimi näkyy $0{,}826\,\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\text{nm}$.
 
 **Vastaus:** 675 (yksikkö: nm)
 
 **Suomi** (Aallonpituus hilakokeesta)
 
-- Tilanne (labra): Laservalo kulkee hilan läpi. Hilavakio on ${{d}}\,\mu\text{m}$, ja varjostin on ${{L}}\,\text{m}$:n päässä hilasta.
+- Tilanne (labra): Laservalo kulkee kohtisuorasti hilan läpi. Hilavakio on ${{d}}\,\mu\text{m}$, ja varjostin on ${{L}}\,\text{m}$:n päässä hilasta.
 - Kysymys: Ensimmäinen maksimi näkyy ${{x}}\,\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\text{nm}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $d={{d}}\,\mu\text{m}$, $x={{x}}\,\text{m}$, $L={{L}}\,\text{m}$, $k=1$. Kysytty: aallonpituus $\lambda$.
 - Ratkaisu 2: **Periaate.** Hilasta tuleva valo vahvistuu suunnissa, joissa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Kulma saadaan varjostimen mitoista.
@@ -1422,13 +1418,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** $1\,\mu\text{m}=10^{-6}\,\text{m}$. Tulos muunnetaan nanometreiksi.
 - Ratkaisu 5: **Sijoitus.** $\lambda=\dfrac{ {{d}}\cdot10^{-6}\,\text{m}\cdot{{x}}\,\text{m}}{\sqrt{({{x}}\,\text{m})^2+({{L}}\,\text{m})^2}}$
 - Ratkaisu 6: **Vastaus.** $\lambda={{a}}\,\text{nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Tulos on näkyvän valon alueella (noin 380–750 nm).
+- Ratkaisu 7: **Järkevyys.** Tulos on näkyvän valon alueella (noin $380$–$750\,\text{nm}$).
 - Virhepalaute ensimmainen-tan (`d * x / L * 1000`): Osamäärä $x:L$ on kulman tangentti. Hilayhtälössä tarvitaan sini.
 - Kuvan vaihtoteksti: Laservalo kulkee hilan läpi varjostimelle. Varjostimella näkyy keskimaksimi ja sen kummallakin puolella maksimit. Alempi nuoli merkitsee hilan ja varjostimen etäisyyttä ja pystynuoli maksimien väliä.
 
 **English** (Wavelength from a grating experiment)
 
-- Tilanne (labra): Laser light passes through a grating. The grating constant is ${{d}}\,\mu\text{m}$ and the screen is ${{L}}\,\text{m}$ from the grating.
+- Tilanne (labra): Laser light passes through a grating perpendicularly. The grating constant is ${{d}}\,\mu\text{m}$ and the screen is ${{L}}\,\text{m}$ from the grating.
 - Kysymys: The first-order maximum appears ${{x}}\,\text{m}$ from the central maximum. What is the wavelength of the light? Answer in $\text{nm}$.
 - Ratkaisu 1: **Given and asked.** Given: $d={{d}}\,\mu\text{m}$, $x={{x}}\,\text{m}$, $L={{L}}\,\text{m}$, $k=1$. Asked: the wavelength $\lambda$.
 - Ratkaisu 2: **Principle.** Light from a grating is strengthened in directions where the path difference of adjacent slits is a whole number of wavelengths. The angle follows from the distances on the screen.
@@ -1436,13 +1432,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Conversions.** $1\,\mu\text{m}=10^{-6}\,\text{m}$. The result is converted to nanometres.
 - Ratkaisu 5: **Substitution.** $\lambda=\dfrac{ {{d}}\cdot10^{-6}\,\text{m}\cdot{{x}}\,\text{m}}{\sqrt{({{x}}\,\text{m})^2+({{L}}\,\text{m})^2}}$
 - Ratkaisu 6: **Answer.** $\lambda={{a}}\,\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
-- Ratkaisu 7: **Reasonableness.** The result lies in the range of visible light (about 380–750 nm).
+- Ratkaisu 7: **Reasonableness.** The result lies in the range of visible light (about $380$–$750\,\text{nm}$).
 - Virhepalaute ensimmainen-tan (`d * x / L * 1000`): The quotient $x:L$ is the tangent of the angle. The grating equation needs the sine.
 - Kuvan vaihtoteksti: Laser light passes through a grating onto a screen. The screen shows the central maximum and a maximum on each side. The lower arrow marks the distance from grating to screen, the vertical arrow the separation of the maxima.
 
 **Selkosuomi** (Aallonpituus hilakokeesta)
 
-- Tilanne (labra): Laservalo kulkee hilan läpi. Hilavakio on ${{d}}\,\mu\text{m}$, ja varjostin on ${{L}}\,\text{m}$:n päässä hilasta.
+- Tilanne (labra): Laservalo kulkee hilan läpi kohtisuorasti. Hilavakio on ${{d}}\,\mu\text{m}$, ja varjostin on ${{L}}\,\text{m}$:n päässä hilasta.
 - Kysymys: Ensimmäinen maksimi näkyy ${{x}}\,\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\text{nm}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $d={{d}}\,\mu\text{m}$, $x={{x}}\,\text{m}$, $L={{L}}\,\text{m}$, $k=1$. Kysytty: aallonpituus $\lambda$.
 - Ratkaisu 2: **Periaate.** Valo vahvistuu suunnissa, joissa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Kulma saadaan varjostimen mitoista.
@@ -1450,21 +1446,19 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** $1\,\mu\text{m}=10^{-6}\,\text{m}$. Tulos muunnetaan nanometreiksi.
 - Ratkaisu 5: **Laskeminen.** $\lambda=\dfrac{ {{d}}\cdot10^{-6}\,\text{m}\cdot{{x}}\,\text{m}}{\sqrt{({{x}}\,\text{m})^2+({{L}}\,\text{m})^2}}$
 - Ratkaisu 6: **Vastaus.** $\lambda={{a}}\,\text{nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Onko järkevä?** Tulos on näkyvän valon alueella (noin 380–750 nm).
+- Ratkaisu 7: **Onko järkevä?** Tulos on näkyvän valon alueella (noin $380$–$750\,\text{nm}$).
 - Virhepalaute ensimmainen-tan (`d * x / L * 1000`): Osamäärä $x:L$ on kulman tangentti. Hilayhtälössä tarvitaan sini.
 - Kuvan vaihtoteksti: Laservalo kulkee hilan läpi varjostimelle. Keskellä ja molemmilla sivuilla näkyy kirkas kohta. Alanuoli on hilan ja varjostimen väli, pystynuoli maksimien väli.
 
 ### toinen
 
-![toinen](../../../assets/pics/fy7/fy7-13-setup.webp)
-
-**Esimerkki:** Laservalo kulkee hilan läpi. Hilavakio on $1{,}82\,\mu\text{m}$, ja varjostin on $2{,}19\,\text{m}$:n päässä hilasta. Toisen kertaluvun maksimi näkyy $1{,}86\,\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\text{nm}$.
+**Esimerkki:** Laservalo kulkee kohtisuorasti hilan läpi. Hilavakio on $1{,}82\,\mu\text{m}$, ja varjostin on $2{,}19\,\text{m}$:n päässä hilasta. Toisen kertaluvun maksimi näkyy $1{,}86\,\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\text{nm}$.
 
 **Vastaus:** 589 (yksikkö: nm)
 
 **Suomi** (Aallonpituus hilakokeesta)
 
-- Tilanne (labra): Laservalo kulkee hilan läpi. Hilavakio on ${{d}}\,\mu\text{m}$, ja varjostin on ${{L}}\,\text{m}$:n päässä hilasta.
+- Tilanne (labra): Laservalo kulkee kohtisuorasti hilan läpi. Hilavakio on ${{d}}\,\mu\text{m}$, ja varjostin on ${{L}}\,\text{m}$:n päässä hilasta.
 - Kysymys: Toisen kertaluvun maksimi näkyy ${{x}}\,\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\text{nm}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $d={{d}}\,\mu\text{m}$, $x={{x}}\,\text{m}$, $L={{L}}\,\text{m}$, $k=2$. Kysytty: aallonpituus $\lambda$.
 - Ratkaisu 2: **Periaate.** Hilasta tuleva valo vahvistuu suunnissa, joissa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Kulma saadaan varjostimen mitoista.
@@ -1472,14 +1466,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** $1\,\mu\text{m}=10^{-6}\,\text{m}$. Tulos muunnetaan nanometreiksi.
 - Ratkaisu 5: **Sijoitus.** $\lambda=\dfrac{ {{d}}\cdot10^{-6}\,\text{m}\cdot{{x}}\,\text{m}}{2\sqrt{({{x}}\,\text{m})^2+({{L}}\,\text{m})^2}}$
 - Ratkaisu 6: **Vastaus.** $\lambda={{a}}\,\text{nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Tulos on näkyvän valon alueella (noin 380–750 nm).
+- Ratkaisu 7: **Järkevyys.** Tulos on näkyvän valon alueella (noin $380$–$750\,\text{nm}$).
 - Virhepalaute toinen-tan (`d * x / (2 * L) * 1000`): Osamäärä $x:L$ on kulman tangentti. Hilayhtälössä tarvitaan sini.
 - Virhepalaute toinen-kertaluku (`d * x / sqrt(x^2 + L^2) * 1000`): Toisessa kertaluvussa matkaero on kaksi aallonpituutta.
-- Kuvan vaihtoteksti: Laservalo kulkee hilan läpi varjostimelle. Varjostimella näkyy keskimaksimi ja sen kummallakin puolella maksimit. Alempi nuoli merkitsee hilan ja varjostimen etäisyyttä ja pystynuoli maksimien väliä.
 
 **English** (Wavelength from a grating experiment)
 
-- Tilanne (labra): Laser light passes through a grating. The grating constant is ${{d}}\,\mu\text{m}$ and the screen is ${{L}}\,\text{m}$ from the grating.
+- Tilanne (labra): Laser light passes through a grating perpendicularly. The grating constant is ${{d}}\,\mu\text{m}$ and the screen is ${{L}}\,\text{m}$ from the grating.
 - Kysymys: The second-order maximum appears ${{x}}\,\text{m}$ from the central maximum. What is the wavelength of the light? Answer in $\text{nm}$.
 - Ratkaisu 1: **Given and asked.** Given: $d={{d}}\,\mu\text{m}$, $x={{x}}\,\text{m}$, $L={{L}}\,\text{m}$, $k=2$. Asked: the wavelength $\lambda$.
 - Ratkaisu 2: **Principle.** Light from a grating is strengthened in directions where the path difference of adjacent slits is a whole number of wavelengths. The angle follows from the distances on the screen.
@@ -1487,14 +1480,13 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Conversions.** $1\,\mu\text{m}=10^{-6}\,\text{m}$. The result is converted to nanometres.
 - Ratkaisu 5: **Substitution.** $\lambda=\dfrac{ {{d}}\cdot10^{-6}\,\text{m}\cdot{{x}}\,\text{m}}{2\sqrt{({{x}}\,\text{m})^2+({{L}}\,\text{m})^2}}$
 - Ratkaisu 6: **Answer.** $\lambda={{a}}\,\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
-- Ratkaisu 7: **Reasonableness.** The result lies in the range of visible light (about 380–750 nm).
+- Ratkaisu 7: **Reasonableness.** The result lies in the range of visible light (about $380$–$750\,\text{nm}$).
 - Virhepalaute toinen-tan (`d * x / (2 * L) * 1000`): The quotient $x:L$ is the tangent of the angle. The grating equation needs the sine.
 - Virhepalaute toinen-kertaluku (`d * x / sqrt(x^2 + L^2) * 1000`): In the second order the path difference is two wavelengths.
-- Kuvan vaihtoteksti: Laser light passes through a grating onto a screen. The screen shows the central maximum and a maximum on each side. The lower arrow marks the distance from grating to screen, the vertical arrow the separation of the maxima.
 
 **Selkosuomi** (Aallonpituus hilakokeesta)
 
-- Tilanne (labra): Laservalo kulkee hilan läpi. Hilavakio on ${{d}}\,\mu\text{m}$, ja varjostin on ${{L}}\,\text{m}$:n päässä hilasta.
+- Tilanne (labra): Laservalo kulkee hilan läpi kohtisuorasti. Hilavakio on ${{d}}\,\mu\text{m}$, ja varjostin on ${{L}}\,\text{m}$:n päässä hilasta.
 - Kysymys: Toisen kertaluvun maksimi näkyy ${{x}}\,\text{m}$:n päässä keskimaksimista. Mikä on valon aallonpituus? Vastaa yksikössä $\text{nm}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $d={{d}}\,\mu\text{m}$, $x={{x}}\,\text{m}$, $L={{L}}\,\text{m}$, $k=2$. Kysytty: aallonpituus $\lambda$.
 - Ratkaisu 2: **Periaate.** Valo vahvistuu suunnissa, joissa vierekkäisten rakojen matkaero on kokonainen määrä aallonpituuksia. Kulma saadaan varjostimen mitoista.
@@ -1502,7 +1494,104 @@ Pohjat 3, 6 ja 10 ovat paikoillaan (`rutiinit/FY7/`). Muut ovat luonnoskansiossa
 - Ratkaisu 4: **Muunnokset.** $1\,\mu\text{m}=10^{-6}\,\text{m}$. Tulos muunnetaan nanometreiksi.
 - Ratkaisu 5: **Laskeminen.** $\lambda=\dfrac{ {{d}}\cdot10^{-6}\,\text{m}\cdot{{x}}\,\text{m}}{2\sqrt{({{x}}\,\text{m})^2+({{L}}\,\text{m})^2}}$
 - Ratkaisu 6: **Vastaus.** $\lambda={{a}}\,\text{nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Onko järkevä?** Tulos on näkyvän valon alueella (noin 380–750 nm).
+- Ratkaisu 7: **Onko järkevä?** Tulos on näkyvän valon alueella (noin $380$–$750\,\text{nm}$).
 - Virhepalaute toinen-tan (`d * x / (2 * L) * 1000`): Osamäärä $x:L$ on kulman tangentti. Hilayhtälössä tarvitaan sini.
 - Virhepalaute toinen-kertaluku (`d * x / sqrt(x^2 + L^2) * 1000`): Toisessa kertaluvussa matkaero on kaksi aallonpituutta.
-- Kuvan vaihtoteksti: Laservalo kulkee hilan läpi varjostimelle. Keskellä ja molemmilla sivuilla näkyy kirkas kohta. Alanuoli on hilan ja varjostimen väli, pystynuoli maksimien väli.
+
+## 12. Taittumislaki (fy7-10, `fy7-r-snell`)
+
+### kulma
+
+**Esimerkki:** Valo tulee ilmasta veteen ($n_2=1{,}33$) tulokulmassa $63{,}7^\circ$. Mikä on taitekulma? Ilman taitekerroin on $1{,}00$. Vastaa asteina.
+
+**Vastaus:** 42,4 (yksikkö: °)
+
+**Suomi** (Taittumislaki)
+
+- Tilanne (vesi): Valo tulee ilmasta veteen ($n_2={{n2}}$) tulokulmassa ${{a1}}^\circ$.
+- Tilanne (lasi): Valo tulee ilmasta lasiin ($n_2={{n2}}$) tulokulmassa ${{a1}}^\circ$.
+- Tilanne (timantti): Valo tulee ilmasta timanttiin ($n_2={{n2}}$) tulokulmassa ${{a1}}^\circ$.
+- Kysymys: Mikä on taitekulma? Ilman taitekerroin on $1{,}00$. Vastaa asteina.
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $\alpha_1={{a1}}^\circ$, $n_1=1{,}00$, $n_2={{n2}}$. Kysytty: taitekulma $\alpha_2$.
+- Ratkaisu 2: **Periaate.** Valo taittuu rajapinnassa taittumislain mukaan. Kulmat mitataan pinnan normaalista.
+- Ratkaisu 3: **Kaava.** $n_1\sin\alpha_1=n_2\sin\alpha_2\;\Rightarrow\;\sin\alpha_2=\dfrac{n_1}{n_2}\sin\alpha_1$
+- Ratkaisu 4: **Muunnokset.** Ei tarvita.
+- Ratkaisu 5: **Sijoitus.** $\alpha_2=\arcsin\left(\dfrac{1{,}00}{ {{n2}}}\sin {{a1}}^\circ\right)$
+- Ratkaisu 6: **Vastaus.** $\alpha_2={{a}}^\circ$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+- Ratkaisu 7: **Järkevyys.** Valo siirtyy optisesti tiheämpään aineeseen, joten se taittuu kohti normaalia: taitekulma on pienempi kuin tulokulma.
+- Virhepalaute kulma-jako (`a1 / n2`): Kulmia ei jaeta suoraan: taittumislaissa verrannollisia ovat kulmien sinit.
+
+**English** (Law of refraction)
+
+- Tilanne (vesi): Light passes from air into water ($n_2={{n2}}$) at an angle of incidence of ${{a1}}^\circ$.
+- Tilanne (lasi): Light passes from air into glass ($n_2={{n2}}$) at an angle of incidence of ${{a1}}^\circ$.
+- Tilanne (timantti): Light passes from air into diamond ($n_2={{n2}}$) at an angle of incidence of ${{a1}}^\circ$.
+- Kysymys: What is the angle of refraction? The refractive index of air is $1.00$. Answer in degrees.
+- Ratkaisu 1: **Given and asked.** Given: $\alpha_1={{a1}}^\circ$, $n_1=1.00$, $n_2={{n2}}$. Asked: angle of refraction $\alpha_2$.
+- Ratkaisu 2: **Principle.** Light refracts at a boundary according to the law of refraction. The angles are measured from the normal of the surface.
+- Ratkaisu 3: **Formula.** $n_1\sin\alpha_1=n_2\sin\alpha_2\;\Rightarrow\;\sin\alpha_2=\dfrac{n_1}{n_2}\sin\alpha_1$
+- Ratkaisu 4: **Conversions.** None needed.
+- Ratkaisu 5: **Substitution.** $\alpha_2=\arcsin\left(\dfrac{1.00}{ {{n2}}}\sin {{a1}}^\circ\right)$
+- Ratkaisu 6: **Answer.** $\alpha_2={{a}}^\circ$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
+- Ratkaisu 7: **Reasonableness.** The light enters an optically denser material, so it bends towards the normal: the angle of refraction is smaller than the angle of incidence.
+- Virhepalaute kulma-jako (`a1 / n2`): Do not divide the angles: in the law of refraction it is the sines of the angles that are proportional.
+
+**Selkosuomi** (Taittumislaki)
+
+- Tilanne (vesi): Valo tulee ilmasta veteen. Veden taitekerroin on $n_2={{n2}}$. Tulokulma on ${{a1}}^\circ$.
+- Tilanne (lasi): Valo tulee ilmasta lasiin. Lasin taitekerroin on $n_2={{n2}}$. Tulokulma on ${{a1}}^\circ$.
+- Tilanne (timantti): Valo tulee ilmasta timanttiin. Timantin taitekerroin on $n_2={{n2}}$. Tulokulma on ${{a1}}^\circ$.
+- Kysymys: Mikä on taitekulma? Ilman taitekerroin on $1{,}00$. Vastaa asteina.
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $\alpha_1={{a1}}^\circ$, $n_1=1{,}00$, $n_2={{n2}}$. Kysytty: taitekulma $\alpha_2$.
+- Ratkaisu 2: **Periaate.** Valo muuttaa suuntaa kahden aineen rajalla. Tätä sanotaan taittumiseksi. Kulmat mitataan normaalista eli pinnan kohtisuorasta viivasta.
+- Ratkaisu 3: **Kaava.** $n_1\sin\alpha_1=n_2\sin\alpha_2\;\Rightarrow\;\sin\alpha_2=\dfrac{n_1}{n_2}\sin\alpha_1$
+- Ratkaisu 4: **Muunnokset.** Ei tarvita.
+- Ratkaisu 5: **Sijoitus.** $\alpha_2=\arcsin\left(\dfrac{1{,}00}{ {{n2}}}\sin {{a1}}^\circ\right)$
+- Ratkaisu 6: **Vastaus.** $\alpha_2={{a}}^\circ$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+- Ratkaisu 7: **Järkevyys.** Aine on optisesti tiheämpi kuin ilma. Siksi valo taittuu kohti normaalia, ja taitekulma on pienempi kuin tulokulma.
+- Virhepalaute kulma-jako (`a1 / n2`): Kulmia ei jaeta suoraan: taittumislaissa verrannollisia ovat kulmien sinit.
+
+### kerroin
+
+**Esimerkki:** Valonsäde tulee ilmasta ($n_1=1{,}00$) läpinäkyvään aineeseen. Tulokulma on $45{,}1^\circ$ ja taitekulma $32{,}1^\circ$. Mikä on aineen taitekerroin?
+
+**Vastaus:** 1,33 (yksikkö: 1)
+
+**Suomi** (Taittumislaki)
+
+- Tilanne (koe): Valonsäde tulee ilmasta ($n_1=1{,}00$) läpinäkyvään aineeseen. Tulokulma on ${{a1}}^\circ$ ja taitekulma ${{a2}}^\circ$.
+- Kysymys: Mikä on aineen taitekerroin?
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $\alpha_1={{a1}}^\circ$, $\alpha_2={{a2}}^\circ$, $n_1=1{,}00$. Kysytty: taitekerroin $n_2$.
+- Ratkaisu 2: **Periaate.** Valo taittuu rajapinnassa taittumislain mukaan. Kulmat mitataan pinnan normaalista.
+- Ratkaisu 3: **Kaava.** $n_1\sin\alpha_1=n_2\sin\alpha_2\;\Rightarrow\; n_2=n_1\dfrac{\sin\alpha_1}{\sin\alpha_2}$
+- Ratkaisu 4: **Muunnokset.** Ei tarvita.
+- Ratkaisu 5: **Sijoitus.** $n_2=1{,}00\cdot\dfrac{\sin {{a1}}^\circ}{\sin {{a2}}^\circ}$
+- Ratkaisu 6: **Vastaus.** $n_2={{a}}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+- Ratkaisu 7: **Järkevyys.** Aineen taitekerroin on suurempi kuin ilman, joten taitekulma on pienempi kuin tulokulma ja $n_2>1$.
+- Virhepalaute kerroin-jako (`a1 / a2`): Kerroin ei ole kulmien suhde: taittumislaissa verrannollisia ovat kulmien sinit.
+
+**English** (Law of refraction)
+
+- Tilanne (koe): A light ray passes from air ($n_1=1.00$) into a transparent material. The angle of incidence is ${{a1}}^\circ$ and the angle of refraction ${{a2}}^\circ$.
+- Kysymys: What is the refractive index of the material?
+- Ratkaisu 1: **Given and asked.** Given: $\alpha_1={{a1}}^\circ$, $\alpha_2={{a2}}^\circ$, $n_1=1.00$. Asked: refractive index $n_2$.
+- Ratkaisu 2: **Principle.** Light refracts at a boundary according to the law of refraction. The angles are measured from the normal of the surface.
+- Ratkaisu 3: **Formula.** $n_1\sin\alpha_1=n_2\sin\alpha_2\;\Rightarrow\; n_2=n_1\dfrac{\sin\alpha_1}{\sin\alpha_2}$
+- Ratkaisu 4: **Conversions.** None needed.
+- Ratkaisu 5: **Substitution.** $n_2=1.00\cdot\dfrac{\sin {{a1}}^\circ}{\sin {{a2}}^\circ}$
+- Ratkaisu 6: **Answer.** $n_2={{a}}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
+- Ratkaisu 7: **Reasonableness.** The material has a larger refractive index than air, so the angle of refraction is smaller than the angle of incidence and $n_2>1$.
+- Virhepalaute kerroin-jako (`a1 / a2`): The index is not the ratio of the angles: in the law of refraction it is the sines of the angles that are proportional.
+
+**Selkosuomi** (Taittumislaki)
+
+- Tilanne (koe): Valonsäde tulee ilmasta ($n_1=1{,}00$) läpinäkyvään aineeseen. Tulokulma on ${{a1}}^\circ$. Taitekulma on ${{a2}}^\circ$.
+- Kysymys: Mikä on aineen taitekerroin?
+- Ratkaisu 1: **Annettu ja kysytty.** Annettu: $\alpha_1={{a1}}^\circ$, $\alpha_2={{a2}}^\circ$, $n_1=1{,}00$. Kysytty: taitekerroin $n_2$.
+- Ratkaisu 2: **Periaate.** Valo muuttaa suuntaa kahden aineen rajalla. Tätä sanotaan taittumiseksi. Kulmat mitataan normaalista eli pinnan kohtisuorasta viivasta.
+- Ratkaisu 3: **Kaava.** $n_1\sin\alpha_1=n_2\sin\alpha_2\;\Rightarrow\; n_2=n_1\dfrac{\sin\alpha_1}{\sin\alpha_2}$
+- Ratkaisu 4: **Muunnokset.** Ei tarvita.
+- Ratkaisu 5: **Sijoitus.** $n_2=1{,}00\cdot\dfrac{\sin {{a1}}^\circ}{\sin {{a2}}^\circ}$
+- Ratkaisu 6: **Vastaus.** $n_2={{a}}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
+- Ratkaisu 7: **Järkevyys.** Aineen taitekerroin on suurempi kuin ilman, joten taitekulma on pienempi kuin tulokulma ja $n_2>1$.
+- Virhepalaute kerroin-jako (`a1 / a2`): Kerroin ei ole kulmien suhde: taittumislaissa verrannollisia ovat kulmien sinit.
