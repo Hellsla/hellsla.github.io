@@ -127,7 +127,11 @@ new p5((p) => {
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { N: { input: sN.elt, unit: '' }, T: { input: sT.elt, unit: 'K' }, V: { input: sV.elt, unit: '%' } },
       reset: () => { sN.value(100); sT.value(300); sV.value(100); clearAvg(); },
-      get: () => Object.assign({}, window.simState, { V: Number(sV.value()) }),   // V in % as on the slider; simState unchanged
+      get: () => {                                                // V in % as on the slider; no pMeasured key while it settles,
+        const o = Object.assign({}, window.simState, { V: Number(sV.value()) });   // so that a table row is refused, not "null"
+        if (o.pMeasured === null) delete o.pMeasured;
+        return o;
+      },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
