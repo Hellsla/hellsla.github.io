@@ -105,6 +105,10 @@ def resolve(rel, text, expr):
     """The sample keys of an argument expression, or None when it cannot be told."""
     if (rel, expr) in DYNAMIC:
         return DYNAMIC[(rel, expr)]
+    if re.match(r"palautus/arviointi-[\w-]+\.html$", rel):     # the grading page palautus_tasks.py puts together from paikallinen/
+        for part in ("local-backend.js", "kieli-en.js"):
+            if (f"palautus/paikallinen/{part}", expr) in DYNAMIC:
+                return DYNAMIC[(f"palautus/paikallinen/{part}", expr)]
     m = re.match(r"^(['\"`])((?:\\.|(?!\1).)*)\1", expr)
     if m:
         return [m.group(2).split("${")[0]]
@@ -167,11 +171,17 @@ REMOVE = ["fl:fy1-1.html:q1", "fl:ahjo-x.html:q1", "fx:fy14-1:x", "ruukkilabra:f
           "ruukkilabra:itsearvio:fy1-1", "ruukkilabra:fy1-1:koe1", "ruukkilabra:kortit", "ruukkilabra:kortit-suunta", "ruukkilabra:tehty", "ruukkilabra:ratkaistu",
           "ruukkilabra:tarkistettu", "ruukkilabra:tuotu", "ruukkilabra:palautuspiste", "ruukkilabra:palautus:FY3", "ruukkilabra:fy1-rutiinit",
           "ruukkilabra:fy9-valmentaja", "ruukkilabra:fy9-tavoite", "ruukkilabra:fy9-polku", "ruukkilabra:fy9-koetila"]
-KEEP = ["ruukkilabra:arviointi:ryhma:FY3.1", "ruukkilabra:arviointi:ryhmat", "ruukkilabra:arviointi:kieli", "kiviruukki.roster", "kiviruukki.note", "luokka:v1:rytmitys",
+KEEP = ["ruukkilabra:arviointi:ryhma:FY3.1", "ruukkilabra:arviointi:ryhmat", "ruukkilabra:arviointi:valittu", "ruukkilabra:arviointi:kieli", "kiviruukki.roster", "kiviruukki.note", "luokka:v1:rytmitys",
         "fl-ra-voice", "fl-ra-rate", "rl-lang", "MathJax-Menu-Settings", "joku-muu-avain"]
-SEED = r"""async ([remove, keep]) => {
+# the teacher's data as the grading page and Ruukkitaulu write it (made-up names)
+TEACHER = {"ruukkilabra:arviointi:ryhmat": '["FY3.1"]', "ruukkilabra:arviointi:valittu": "FY3.1",
+           "ruukkilabra:arviointi:ryhma:FY3.1": '{"format":"ruukkilabra-arviointi","version":1,"course":"FY3","group":"FY3.1","forms":[],"sheets":[{"name":"RL Pisteet","data":[["Testi Oppilas",5]]}]}',
+           "kiviruukki.roster": '{"v":1,"names":["Testi Oppilas","Toinen Testi"]}'}
+SUBMISSIONS = {"files": {"a.json": "palautus"}, "entries": [["Testi Oppilas", "a.json"]]}
+SEED = r"""async ([remove, keep, teacher, submissions]) => {
   localStorage.clear(); sessionStorage.clear();
   [...remove, ...keep].forEach((k) => localStorage.setItem(k, JSON.stringify({ v: 1, k })));
+  for (const [k, v] of Object.entries(teacher)) localStorage.setItem(k, v);
   sessionStorage.setItem('ruukkilabra:siirto-viesti-vanha', 'x'); sessionStorage.setItem('muu', 'y');
   for (const [db, store] of [['ruukkilabra-ratkaisut', 'solutions'], ['ruukkilabra-arviointi', 'palautukset'], ['kiviruukki-classroom', 'boards']]) {
     await new Promise((ok, no) => {
@@ -180,6 +190,7 @@ SEED = r"""async ([remove, keep]) => {
       r.onerror = () => no(r.error);
       r.onsuccess = () => { const tx = r.result.transaction(store, 'readwrite'), s = tx.objectStore(store);
         if (db === 'ruukkilabra-ratkaisut') s.put({ id: 'fy1-1-L1-01', html: '<p>x</p>', updated: '2026-12-01T10:00:00.000Z', lesson: 'fy1-1' });
+        else if (db === 'ruukkilabra-arviointi') s.put(submissions, 'FY3.1');
         else s.put({ x: 1 }, 'k');
         tx.oncomplete = () => { r.result.close(); ok(); }; tx.onerror = () => no(tx.error); };
     });
@@ -196,6 +207,17 @@ STATE = r"""async () => {
   return { local: Object.keys(localStorage).sort(), session: Object.keys(sessionStorage).sort(),
     sols: await count('ruukkilabra-ratkaisut', 'solutions'), teacher: await count('ruukkilabra-arviointi', 'palautukset'), board: await count('kiviruukki-classroom', 'boards'),
     caches: (await caches.keys()).filter((k) => /^fl-/.test(k)).sort() };
+}"""
+# every record of the grading page's database, and the teacher's keys, as text
+TEACHER_STATE = r"""async (keys) => {
+  const rows = await new Promise((ok, no) => {
+    const r = indexedDB.open('ruukkilabra-arviointi');
+    r.onerror = () => no(r.error);
+    r.onsuccess = () => { const db = r.result; if (!db.objectStoreNames.contains('palautukset')) { db.close(); ok(null); return; }
+      const st = db.transaction('palautukset').objectStore('palautukset'), k = st.getAllKeys(), v = st.getAll();
+      v.onsuccess = () => { db.close(); ok(k.result.map((x, i) => [x, v.result[i]])); }; };
+  });
+  return { local: Object.fromEntries(keys.map((k) => [k, localStorage.getItem(k)])), db: rows };
 }"""
 ROOTSEL = "#poista-tiedot"
 for lang, pre in (("fi", ""), ("en", "en/"), ("fi-easy", "fi-easy/")):
@@ -214,7 +236,7 @@ with sync_playwright() as pw:
         p = ctx.new_page(); errs = []
         p.on("pageerror", lambda e: errs.append(str(e)))
         p.goto(BASE + url); p.wait_for_selector(f"{ROOTSEL} button", state="attached")
-        p.evaluate(SEED, [REMOVE, KEEP]); p.reload(); p.wait_for_selector(f"{ROOTSEL} button", state="attached")
+        p.evaluate(SEED, [REMOVE, KEEP, TEACHER, SUBMISSIONS]); p.reload(); p.wait_for_selector(f"{ROOTSEL} button", state="attached")
         return ctx, p, errs
 
     for lang, pre in (("fi", ""), ("en", "en/"), ("fi-easy", "fi-easy/")):
@@ -248,12 +270,18 @@ with sync_playwright() as pw:
         start.click()
         expect(f"{lang}: Peruuta keeps the data and unticks the box", not panel.locator("input[type=checkbox]").is_checked() and go.is_disabled() and p.evaluate(STATE) == before)
         panel.locator("input[type=checkbox]").check()
+        kept = p.evaluate(TEACHER_STATE, list(TEACHER))
         with p.expect_navigation():
             go.click()
         p.wait_for_function("(t) => (document.querySelector('#poista-tiedot .pad-status') || {}).textContent === t", arg=L["poista_done"])
         p.wait_for_timeout(800)                                    # nothing writes the data back
         after = p.evaluate(STATE)
         expect(f"{lang}: every learning key is gone, every other key is left", after["local"] == sorted(KEEP), sorted(set(after["local"]) ^ set(KEEP)))
+        now = p.evaluate(TEACHER_STATE, list(TEACHER))
+        expect(f"{lang}: the grading page's keys and its database (students' submissions) are unchanged",
+               now["db"] == [["FY3.1", SUBMISSIONS]] and all(now["local"][k] == v for k, v in TEACHER.items() if k.startswith("ruukkilabra:arviointi:")), now)
+        expect(f"{lang}: Ruukkitaulu's name list is unchanged", now["local"]["kiviruukki.roster"] == TEACHER["kiviruukki.roster"], now["local"])
+        expect(f"{lang}: they were there before the deletion", kept == now, kept)
         expect(f"{lang}: the session keys too", after["session"] == ["muu"], after["session"])
         expect(f"{lang}: the solution editor's database is empty, the teacher's and Ruukkitaulu's stay, the caches stay",
                after["sols"] == 0 and after["teacher"] == 1 and after["board"] == 1 and after["caches"] == before["caches"] and len(before["caches"]) == 2, after)
