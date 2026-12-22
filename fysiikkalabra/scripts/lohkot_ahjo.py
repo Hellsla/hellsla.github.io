@@ -109,7 +109,8 @@ def about_section(d, c, k):
     if c.get("assessment"):    # what is assessed (teacher 2026-11-09): the process, not only a working end product
         a = c["assessment"]
         parts.append(f'<section id="arviointi" aria-labelledby="h-{k}-assess"><h3 id="h-{k}-assess">{esc(u["assess_h"])}</h3><p>{esc(a["lead"])}</p>'
-                     '<ul class="ahjo-goals">' + "".join(f'<li>{esc(x)}</li>' for x in a["items"]) + f'</ul><p class="ahjo-plan-note">{esc(a["note"])}</p></section>')
+                     '<ul class="ahjo-goals">' + "".join(f'<li>{esc(x)}</li>' for x in a["items"]) + f'</ul>' + (jaksot._table_html(a["criteria"], a["criteria"]["caption"]) if a.get("criteria") else "")
+                     + f'<p class="ahjo-plan-note">{esc(a["note"])}</p></section>')
     if c.get("license"):
         parts.append(f'<section id="ajokortti" class="ahjo-license" aria-labelledby="h-{k}-license"><h3 id="h-{k}-license">{esc(u["license_h"])}</h3><p>{esc(u["license_text"])}</p>'
                      + ('<ol class="ahjo-license-parts">' + "".join(f'<li><span class="ahjo-approach-t">{esc(t)}.</span> {esc(x)}</li>' for t, x in u.get("license_parts", [])) + '</ol>' if u.get("license_parts") else "")
@@ -461,8 +462,10 @@ def _now(b):
 @lohko("ahjo-tasot")
 def _levels(b):
     u, l = b["u"], b["l"]
+    def line(key):    # the lesson's own prediction and decision, in the first level (B 611)
+        return f'<p class="ahjo-own"><span class="ahjo-meta-l">{esc(u["lesson_" + key])}:</span> {esc(l[key])}</p>' if l.get(key) else ""
     return ('<section class="ahjo-lsec" aria-labelledby="h-levels"><h2 id="h-levels" class="visually-hidden">' + esc(" · ".join(u["lesson_levels"])) + '</h2><ol class="ahjo-steps">'
-            + "".join(f'<li class="ahjo-step ahjo-step-{n}"><h3><span class="ahjo-step-l">{esc(lab)}</span> <span class="ahjo-level-n">{esc(note)}</span></h3><p>{esc(l["levels"][key])}</p></li>'
+            + "".join(f'<li class="ahjo-step ahjo-step-{n}"><h3><span class="ahjo-step-l">{esc(lab)}</span> <span class="ahjo-level-n">{esc(note)}</span></h3>{line("predict") if n == 1 else ""}<p>{esc(l["levels"][key])}</p>{line("decide") if n == 1 else ""}</li>'
                       for n, (key, lab, note) in enumerate(zip(("try", "modify", "challenge"), u["lesson_levels"], u["lesson_level_notes"]), 1)) + '</ol></section>')
 
 

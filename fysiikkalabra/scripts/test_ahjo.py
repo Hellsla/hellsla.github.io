@@ -287,6 +287,31 @@ for lang in i18n.languages():
     expect(f"{lang}: the Ahjo pages' header symbol is in Kiviruukin lukio's colours", "ruukkilabra-symboli-kiviruukki.svg" in h[:h.find("</header>")] and 'brand-mark" src="brand/ruukkilabra-symboli.svg' not in h)
 expect("the mark is cut from the original logo unchanged (scripts/ahjo_art.py writes it)", ahjo.MARK.is_file() and ahjo.MARK.read_text() == ahjo.mark_svg())
 
+# the optional parts of a plan (B 611): a lesson's prediction and decision in the first level, and the criteria table;
+# tried on a copy of the data, so the check holds before any course has them
+def _extras():
+    import copy, lohkot_ahjo
+    d = copy.deepcopy(ahjo.load("fi"))
+    c = d["courses"][0]; l = c["lessons"][0]
+    plain = (lohkot_ahjo.about_section(d, c, "x"), ahjo.compose({"type": "ahjo-tasot", "u": d["ui"], "l": l}))
+    expect("extras: a plan without them shows neither", "kr-table" not in plain[0] and "ahjo-own" not in plain[1] and not ahjo.check_extras("x", d))
+    d["ui"].update(lesson_predict="P-label", lesson_decide="D-label")
+    l.update(predict="P <text>", decide="D text")
+    c["assessment"]["criteria"] = {"caption": "C", "head": ["K", "O", "N"], "rows": [["k1", "o1", "n1"]]}
+    steps = ahjo.compose({"type": "ahjo-tasot", "u": d["ui"], "l": l})
+    first = steps[:steps.find('ahjo-step-2')]
+    expect("extras: the prediction before the first level's text and the decision after it, escaped",
+           0 <= first.find("P-label") < first.find(ahjo.esc(l["levels"]["try"])) < first.find("D-label") and "P &lt;text&gt;" in first and steps.count("ahjo-own") == 2, first)
+    about = lohkot_ahjo.about_section(d, c, "x")
+    expect("extras: the criteria table is in the assessment section", 'class="kr-table"' in about[about.find('id="arviointi"'):] and "n1" in about)
+    expect("extras: complete data passes", not ahjo.check_extras("x", d), ahjo.check_extras("x", d))
+    c["assessment"]["criteria"]["rows"] = [["k1", "o1"]]; l["predict"] = " "; del d["ui"]["lesson_decide"]
+    errs = ahjo.check_extras("x", d)
+    expect("extras: a short row, an empty line and a missing label are errors", len(errs) == 3, errs)
+
+
+_extras()
+
 # browser: widths and keyboard
 from playwright.sync_api import sync_playwright
 port = 8799
