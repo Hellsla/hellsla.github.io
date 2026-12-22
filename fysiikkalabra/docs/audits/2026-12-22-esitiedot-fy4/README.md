@@ -36,10 +36,12 @@ Otsikko *Pohjatiedot* ja merkki "Matematiikka" ovat jo hyväksyttyjä (B 235). P
 Aiemmin listatut pienet huomiot (fy4-4, 5, 7, 12, 13, 14) korjattiin kolmella kielellä. Kierros 3 (tiede,
 pedagogia) ja korjattujen lukujen visuaalinen katselmointi: PASS.
 
-Uudet, korjaamatta jätetyt pienet huomiot: fy4-5:n rivi ei nimeä komponentteja (ehdotus: "Kun voima $F$ on
-kulmassa $\alpha$ vaakatasoon, sen komponentit ovat $F\cos\alpha$ ja $F\sin\alpha$."); fy4-13 "eivät ole
-toistensa voima ja vastavoima" olisi täsmällisempi; fy4-7:n liike-energiarivi kertoo tuloksen (pedagogia);
-"Matematiikka"-merkki rivittyy pitkän otsikon alle (jaettu CSS).
+**Opettajan hyväksyntä (B 567, koordinaattorin välittämä; kirjaus mainiin PR:ssä #1759):** 66 riviä kolmella
+kielellä kahdella tarkennuksella, jotka on tehty: fy4-5:n trigonometriarivi (fi, en) ja fy4-13:n liikeyhtälörivi
+(en). fy4-13:n valinnaista huomiota ei muuteta. `approve-text` en ja fi-easy tehdään, kun B 567 on mainissa.
+
+Korjaamatta jääneet pienet huomiot: fy4-7:n liike-energiarivi kertoo tuloksen (pedagogia); "Matematiikka"-merkki
+rivittyy pitkän otsikon alle (jaettu CSS).
 
 ## Päätökset (koordinaattori)
 
