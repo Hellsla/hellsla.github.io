@@ -1173,7 +1173,7 @@
                 ],
                 [
                   "C1 A rover that dodges obstacles",
-                  "A ground robot (for example JIT-ROBOT03 or VEX V5) with a controller and a distance sensor",
+                  "A ground robot kit with a controller and a distance sensor",
                   "A card rover moved by hand, with a ruler and a written rule table: it tests the rule only"
                 ],
                 [
