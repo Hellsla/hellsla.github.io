@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f48adac10687c616
+CONTENT-HASH: 86e517156a76c5d5
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] sim 1280 / 390 — the faint shadow strip on the panel edges is barely visible at 390 px; harmless, no change needed beyond taste.
-- [Minor] sim 1280 — the graph's x-axis label $\alpha\ (^\circ)$ sits just above the axis at the far right, close to the tick "45"; unchanged by the diff, optional nudge.
+- [Minor] inquiry.json simulation text, fy4-6-stage-tutki-390-1 — "Left: a snapshot and a graph" with "Right (below on a phone)": on a phone the free-body diagram sits between the snapshot and the graph. Could read "a snapshot and a graph of the friction force, and the free-body diagram of the box, to scale".
 
 ## Checked
-- review/shots/fy4-6-sim-390.png and fy4-6-sim-1280.png (opened at readable size): wall and floor, plank, post, hinge, box, arrows, panel edges, graph points; all labels, readout and controls where they were, nothing clipped.
-- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-6-ennen-jalkeen.png (360/390/1280 px, five states, before/after): positions, labels and colours unchanged; force red, velocity blue kept; arrows with white edge and sharp heads read better; graph points and current-angle halo distinct.
-- Not opened: fy4-6-pari-390.png, fy4-6-en-390.png, the other captures (the diff touches only sim.js drawing, no text).
+- fy4-6-stage-tutki-390-1 and fy4-6-sim-1280 (new layout sentence matches both widths), fy4-6-stage-tutki-390-3, fy4-6-fig-7-390 (friction graph unchanged).
+- The revised hint sits in the closed optional spring-balance box, so no capture shows it: judged from the diff (same inline maths, clear instruction).
+- The aria-label change and its figures.json entry: judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
