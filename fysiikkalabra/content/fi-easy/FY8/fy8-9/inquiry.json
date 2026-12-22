@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Radioaktiivisen hajoamisen satunnaisuus ja hajoamislaki. Yksittäisen ytimen hajoaminen on arvaamatonta, mutta suuren joukon ytimien määrä puolittuu aina samassa ajassa. Luvussa käsitellään puoliintumisaika, hajoamisvakio $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$ ja aktiivisuus $A = \\lambda N$. Lisäksi sovitetaan eksponenttifunktio pulssiaineistoon Graphical Analysis Prossa.",
+  "contribution": "Radioaktiivisen hajoamisen satunnaisuus ja hajoamislaki. Yksittäisen ytimen hajoaminen on arvaamatonta, mutta suuren joukon ytimien määrä puolittuu aina samassa ajassa. Luvussa käsitellään puoliintumisaika, hajoamisvakio $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$ ja aktiivisuus $A = \\lambda N$. Lisäksi sovitetaan eksponenttifunktio pulssiaineistoon Graphical Analysis Pro -ohjelmassa.",
   "learn": [
     "selittämään, miksi satunnaisesti hajoavien ytimien määrä puolittuu aina samassa ajassa.",
     "laskemaan ytimien määrän ja aktiivisuuden hajoamislain avulla sekä hajoamisvakion puoliintumisajasta.",
@@ -341,10 +341,10 @@
       "source": "simulated",
       "source_note": "pulssimäärät on arvottu satunnaislukujen avulla mallista, jossa protaktinium-$234\\text{m}$:n puoliintumisaika on kirjallisuusarvo $1{,}159\\,\\text{min} = 69{,}5\\,\\text{s}$ (NNDC NuDat 3) ja taustasäteily $0{,}5$ pulssia sekunnissa. Aineisto ei ole mittaus.",
       "figure": "fy8-9/pa-points",
-      "text": "Koulun hajoamiskokeessa protaktinium-$234\\text{m}$ erotetaan uraaniyhdisteestä nesteeseen. Säteilymittari laskee pulsseja $10\\,\\text{s}$:n jaksoissa $20\\,\\text{s}$:n välein. Taulukossa $t$ on jakson alkuhetki.\n\n| $t$ (s) | pulssia | $t$ (s) | pulssia | $t$ (s) | pulssia |\n| --- | --- | --- | --- | --- | --- |\n| $0$ | $380$ | $140$ | $104$ | $280$ | $33$ |\n| $20$ | $317$ | $160$ | $76$ | $300$ | $21$ |\n| $40$ | $257$ | $180$ | $60$ | $320$ | $24$ |\n| $60$ | $211$ | $200$ | $58$ | $340$ | $20$ |\n| $80$ | $165$ | $220$ | $43$ | $360$ | $7$ |\n| $100$ | $150$ | $240$ | $41$ | $380$ | $14$ |\n| $120$ | $113$ | $260$ | $35$ | $400$ | $12$ |\n\nVoit kopioida aineiston alla olevasta laatikosta. Liitä se Graphical Analysis Pron taulukkoon (**Manuaalinen syöttö**).\n\n```\nt (s)\tpulssia\n0\t380\n20\t317\n40\t257\n60\t211\n80\t165\n100\t150\n120\t113\n140\t104\n160\t76\n180\t60\n200\t58\n220\t43\n240\t41\n260\t35\n280\t33\n300\t21\n320\t24\n340\t20\n360\t7\n380\t14\n400\t12\n```",
+      "text": "Koulun hajoamiskokeessa protaktinium-$234\\text{m}$ erotetaan uraaniyhdisteestä nesteeseen. Säteilymittari laskee pulsseja $10\\,\\text{s}$:n jaksoissa $20\\,\\text{s}$:n välein. Taulukossa $t$ on jakson alkuhetki.\n\n| $t$ (s) | pulssia | $t$ (s) | pulssia | $t$ (s) | pulssia |\n| --- | --- | --- | --- | --- | --- |\n| $0$ | $380$ | $140$ | $104$ | $280$ | $33$ |\n| $20$ | $317$ | $160$ | $76$ | $300$ | $21$ |\n| $40$ | $257$ | $180$ | $60$ | $320$ | $24$ |\n| $60$ | $211$ | $200$ | $58$ | $340$ | $20$ |\n| $80$ | $165$ | $220$ | $43$ | $360$ | $7$ |\n| $100$ | $150$ | $240$ | $41$ | $380$ | $14$ |\n| $120$ | $113$ | $260$ | $35$ | $400$ | $12$ |\n\nVoit kopioida aineiston alla olevasta laatikosta. Liitä se Graphical Analysis Pro -ohjelman taulukkoon (**Manuaalinen syöttö**).\n\n```\nt (s)\tpulssia\n0\t380\n20\t317\n40\t257\n60\t211\n80\t165\n100\t150\n120\t113\n140\t104\n160\t76\n180\t60\n200\t58\n220\t43\n240\t41\n260\t35\n280\t33\n300\t21\n320\t24\n340\t20\n360\t7\n380\t14\n400\t12\n```",
       "question": {
         "type": "numeric",
-        "prompt": "Sovita aineistoon Graphical Analysis Prossa funktio $y = A\\,e^{-Ct} + B$. Mikä on protaktinium-$234\\text{m}$:n puoliintumisaika sovituksen perusteella? Vastaa sekunteina.",
+        "prompt": "Sovita aineistoon Graphical Analysis Pro -ohjelmassa funktio $y = A\\,e^{-Ct} + B$. Mikä on protaktinium-$234\\text{m}$:n puoliintumisaika sovituksen perusteella? Vastaa sekunteina.",
         "answer": 68.4,
         "unit": "s",
         "tolerance": 0.01,

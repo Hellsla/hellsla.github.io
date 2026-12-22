@@ -162,7 +162,7 @@ y = A\,e^{-Ct} + B
 ```
 missä $y$ on pulssimäärä mittausjaksossa, $C$ hajoamisvakio $\lambda$ ja $B$ taustasäteilyn pulssimäärä samassa jaksossa. Ohjelman kerroin $A$ on pulssimäärä hetkellä $t = 0$ ilman taustaa, ei aktiivisuus. Puoliintumisaika saadaan sovituksen kertoimesta: $T_{1/2} = \tfrac{\ln 2}{C}$.
 
-Graphical Analysis Prossa sovitus tehdään näin:
+Graphical Analysis Pro -ohjelmassa sovitus tehdään näin:
 
 1. Valitse aloitusikkunasta **Manuaalinen syöttö** ja kirjoita taulukkoon aika (s) ja pulssimäärä.
 2. Avaa kuvaajatyökalujen valikko kuvaajan vasemman alakulman kuvakkeesta ja valitse **Käyrän sovitus**.
