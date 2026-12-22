@@ -301,5 +301,12 @@
   "expected": 1,
   "tol": 0,
   "note": "the readout shows θ1 = 18,61° and x1 = 33,7 cm"
+ },
+ {
+  "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],300); I(R[1],650); I(R[2],1);",
+  "expr": "(() => { const cv=document.querySelector('#sim-root canvas'), k=cv.width/600, g=cv.getContext('2d'); const lit=(y)=>{ const d=g.getImageData(Math.round(299*k), Math.round((y-2)*k), 1, Math.round(4*k)).data; for(let i=0;i<d.length;i+=4) if(d[i]>150) return true; return false; }; return [40,20,-40,-80].every((c)=>lit(200-c*1.6)) && !lit(200-35*1.6) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "the screen's 10 cm ticks are all drawn (L = 1,00 m: the screen at x = 288, 160 px per metre), none between them"
  }
 ]
