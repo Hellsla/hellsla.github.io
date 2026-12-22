@@ -1,16 +1,18 @@
 VERDICT: FAIL
-CONTENT-HASH: 8d10cab9118e29ae
+CONTENT-HASH: b2d81246396328cb
 
 ## Blocking
-- solutions.md:486 (L1-11, reasonableness) — **A**: "Siksi valon liikemäärä huomataan vasta yksittäisissä ilmiöissä, kuten Comptonin ilmiössä" is false, and it now contradicts the lesson. The new subsection says light pushes every surface it strikes, with F = P/c. L1-08 in this set says the push on a mirror can be measured. The small momentum of one photon does not mean that only single events show it: the push of very many photons is measurable and moves a solar sail. — Fix: "Siksi yhden fotonin liikemäärää ei huomaa arjessa. Valon työntö näkyy vasta, kun fotoneja on hyvin paljon ja mittaus on herkkä."
+- solutions.md:486 (L1-11, reasonableness) — **A**: not fixed since my previous report. "Siksi valon liikemäärä huomataan vasta yksittäisissä ilmiöissä, kuten Comptonin ilmiössä" is false and contradicts the lesson (light pushes every surface it strikes, F = P/c) and L1-08 (the push on a mirror can be measured). One photon's momentum is tiny, but the push of very many photons is measurable. — Fix: "Siksi yhden fotonin liikemäärää ei huomaa arjessa. Valon työntö näkyy vasta, kun fotoneja on hyvin paljon ja mittaus on herkkä."
 
 ## Polish
-- solutions.md:384 (L1-10) — "Massa ja energia ovat sama asia eri muodossa" is looser than the Finnish source — "Massan ja energian ekvivalenssin mukaan levossa olevan elektronin energia on m_e c²".
+- exercises.json (L1-10) — the task asks for the rest energy in megaelectronvolts from the MAFY table, but the table lists the rest mass as 0.511 MeV/c²; the solution explains the link, the task does not — nimeä taulukon rivi: "lepomassa yksikössä MeV/c²".
+- solutions.md:384 (L1-10) — "Massa ja energia ovat sama asia eri muodossa" is looser than the Finnish source and the new task text — write "Elektronin massaa vastaa energia m_e c²".
 
 ## Checked
-- Hash the same at the start and at the end. The set itself is unchanged since my last PASS; the lesson it rests on gained the radiation-pressure subsection, so I judged the set against it. My earlier PASS did not flag the sentence above.
-- Recomputed all 21 numeric answers with my own formulas in one script; all agree within tolerance.
-- L2-03 (mirror): states perpendicular incidence and reflection straight back; 2h/λ = 8.55·10⁻²⁸ kg·m/s, consistent with the new subsection.
-- L1-08 (mirror): the correct option and the feedback agree with the new subsection.
-- L1-11 comparison: 1.2·10⁻²⁷ / 2·10⁻⁶ = 6·10⁻²², about 10⁻²¹. The number is right; only the conclusion drawn from it is wrong.
-- L2-06: my fit gives a slope of 2.43 pm and 4.86 pm at 180°. L3-05: p_e = 1.57·10⁻²³ kg·m/s; the two kinetic energies, 850 and 854 eV, agree.
+- Delta review: the only change is the text of L1-10; the blocking sentence was outside the diff, so I read it on disk.
+- L1-10, new text: "the mass of the electron corresponds to the energy m_e c², the rest energy" is right and says what the named later chapter says; its title is given correctly.
+- L1-10: E = hc/λ = 17.44 keV; 17.44/511 = 3.413 % (3.41 ✓). The solution uses the same rest energy, 0.511 MeV.
+- L1-10 scope: mass–energy equivalence is FY8 content, and the task now gives what it needs.
+- All 21 numeric answers recomputed with my own formulas beside answers.py and the stored answers: all agree within tolerance.
+- L1-11: h/550 nm = 1.2 · 10^-27 kg·m/s; the ratio to the mosquito, 6 · 10^-22, is right. Only the conclusion is wrong.
+- Hash the same at the start and the end.
