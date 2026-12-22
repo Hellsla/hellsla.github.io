@@ -189,5 +189,6 @@
     "tol": 0,
     "note": "the readout states the bar chart scale as DOM text"
   },
- {"expr": "(() => { const o=[...document.querySelector('#sim-root select').options]; return o.length > 1 && o.every((x) => x.textContent === window.__v(x.value)) ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "the body select shows each name through __v (translated on en), the value stays Finnish"}
+ {"expr": "(() => { const o=[...document.querySelector('#sim-root select').options]; return o.length > 1 && o.every((x) => x.textContent === window.__v(x.value)) ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "the body select shows each name through __v (translated on en), the value stays Finnish"},
+ {"expr": "simText('#sim-root').includes('sama kaikkialla') || document.querySelector('#sim-root p.note') ? 0 : 1", "expected": 1, "tol": 0, "note": "the simulation does not tell before the experiment that the mass stays the same"}
 ]
