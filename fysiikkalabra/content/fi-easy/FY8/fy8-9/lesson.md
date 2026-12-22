@@ -69,7 +69,7 @@ N = N_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}
 ```
 missä $N$ on hajoamattomien ytimien määrä hetkellä $t$, $N_0$ niiden määrä hetkellä $t = 0$ ja $T_{1/2}$ puoliintumisaika. Eksponentti $\tfrac{t}{T_{1/2}}$ kertoo, kuinka monta puoliintumisaikaa on kulunut. Sen ei tarvitse olla kokonaisluku. Ajalla $t$ ja puoliintumisajalla on oltava sama yksikkö. Laki kuvaa suuren ydinjoukon käyttäytymistä. Pienessä joukossa todellinen $N$ poikkeaa laista satunnaisesti.
 
-<svg data-fig="kuvaaja" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: hajoamattomien ytimien määrä N ajan funktiona. Vaaka-akselilla on aika puoliintumisaikoina nollasta viiteen. Pystyakselilla on N, ja asteikko menee nollasta alkumäärään N nolla neljäsosien välein. Käyrä alkaa arvosta N nolla ja laskee yhä loivemmin. Katkoviivat näyttävät, että yhden puoliintumisajan kohdalla jäljellä on puolet alkumäärästä. Kahden kohdalla jäljellä on neljäsosa ja kolmen kohdalla kahdeksasosa. Käyrä ei koskaan saavuta nollaa." style="max-width:100%;font-size:24px">
+<svg data-fig="kuvaaja" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: hajoamattomien ytimien määrä N ajan funktiona. Vaaka-akselilla on aika puoliintumisaikoina nollasta viiteen. Pystyakselilla on N. Siihen on merkitty neljäsosa, puolet ja alkumäärä N nolla. Käyrä alkaa arvosta N nolla ja laskee yhä loivemmin. Katkoviivat näyttävät, että yhden puoliintumisajan kohdalla jäljellä on puolet alkumäärästä. Kahden kohdalla jäljellä on neljäsosa ja kolmen kohdalla kahdeksasosa. Käyrä ei koskaan saavuta nollaa." style="max-width:100%;font-size:24px">
   <line x1="178" y1="312" x2="178" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="256.5" y1="312" x2="256.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="334.5" y1="312" x2="334.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -77,7 +77,6 @@ missä $N$ on hajoamattomien ytimien määrä hetkellä $t$, $N_0$ niiden määr
   <line x1="491" y1="312" x2="491" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="100" y1="253" x2="530" y2="253" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="100" y1="194.5" x2="530" y2="194.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="100" y1="135.5" x2="530" y2="135.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="100" y1="77" x2="530" y2="77" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="99" y1="312" x2="544" y2="312" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M556,312 L543,318 L543,306 Z" fill="#1f2933" stroke-linejoin="round"/>
@@ -97,8 +96,6 @@ missä $N$ on hajoamattomien ytimien määrä hetkellä $t$, $N_0$ niiden määr
   <foreignObject x="43" y="238.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{1}{4}N_0$</div></foreignObject>
   <line x1="93" y1="194.5" x2="100" y2="194.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="43" y="180" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{1}{2}N_0$</div></foreignObject>
-  <line x1="93" y1="135.5" x2="100" y2="135.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="43" y="121" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{3}{4}N_0$</div></foreignObject>
   <line x1="93" y1="77" x2="100" y2="77" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="55" y="62.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$N_0$</div></foreignObject>
   <foreignObject x="70" y="317.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>

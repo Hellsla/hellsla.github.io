@@ -170,7 +170,7 @@
       "unit": "s",
       "tolerance": 0.06,
       "data": {
-        "caption": "Pulse count of the barium-$137\\text{m}$ sample in a $10\\,\\text{s}$ interval",
+        "caption": "Barium-$137\\text{m}$ sample",
         "columns": [
           "$t\\,(\\text{s})$",
           "pulses in $10\\,\\text{s}$"
@@ -235,7 +235,7 @@
       "unit": "s",
       "tolerance": 0.05,
       "data": {
-        "caption": "Pulse count of the sample in a $10\\,\\text{s}$ interval",
+        "caption": "Pulse count of the sample",
         "columns": [
           "$t\\,(\\text{s})$",
           "pulses in $10\\,\\text{s}$"
@@ -284,7 +284,7 @@
       "unit": "1/s",
       "tolerance": 0.02,
       "data": {
-        "caption": "Pulse count of the background radiation in a $10\\,\\text{s}$ interval",
+        "caption": "Background, $10\\,\\text{s}$ intervals",
         "columns": [
           "interval",
           "pulses"

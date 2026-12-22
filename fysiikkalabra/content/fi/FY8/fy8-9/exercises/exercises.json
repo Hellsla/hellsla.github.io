@@ -170,7 +170,7 @@
       "unit": "s",
       "tolerance": 0.06,
       "data": {
-        "caption": "Barium-$137\\text{m}$-näytteen pulssimäärä $10\\,\\text{s}$:n jaksossa",
+        "caption": "Barium-$137\\text{m}$-näyte",
         "columns": [
           "$t\\,(\\text{s})$",
           "pulssia $10\\,\\text{s}$:ssa"
@@ -235,7 +235,7 @@
       "unit": "s",
       "tolerance": 0.05,
       "data": {
-        "caption": "Näytteen pulssimäärä $10\\,\\text{s}$:n jaksossa",
+        "caption": "Näytteen pulssimäärä",
         "columns": [
           "$t\\,(\\text{s})$",
           "pulssia $10\\,\\text{s}$:ssa"
@@ -284,7 +284,7 @@
       "unit": "1/s",
       "tolerance": 0.02,
       "data": {
-        "caption": "Taustasäteilyn pulssimäärä $10\\,\\text{s}$:n jaksossa",
+        "caption": "Tausta, $10\\,\\text{s}$:n jaksot",
         "columns": [
           "jakso",
           "pulssia"
