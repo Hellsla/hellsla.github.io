@@ -12,7 +12,7 @@
     "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{s}$ ja suora A kuvaajasta. Kysytty: energia $E$ kilojouleina.",
     "**Periaate.** Teho on muuntunut energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho, ja se luetaan yhdestä selvästä ruudukon pisteestä.",
     "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=Pt$",
-    "**Muunnokset.** Suora A kulkee ruudukon pisteen $(40\\,\\text{s};\\ 60\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}}=1{,}50\\,\\text{kW}$. Muunnoksia ei tarvita: $1\\,\\text{kW}\\cdot1\\,\\text{s}=1\\,\\text{kJ}$.",
+    "**Muunnokset.** Muunnoksia ei tarvita: $\\text{kW}$ kertaa $\\text{s}$ on $\\text{kJ}$. Suora A kulkee ruudukon pisteen $(40\\,\\text{s};\\ 60\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}}=1{,}50\\,\\text{kW}$",
     "**Sijoitus.** $E=Pt={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}$",
     "**Vastaus.** $E={{a}}\\,\\text{kJ}$. Aika on annettu kolmella numerolla ja teho luettu ruudukon pisteestä, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Kuvaajan suora A on $80\\,\\text{s}$:n kohdalla arvossa $120\\,\\text{kJ}$. Aika on lyhyempi kuin $80\\,\\text{s}$, joten energiaa ei voi olla enempää kuin $120\\,\\text{kJ}$."
@@ -28,7 +28,7 @@
     "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{s}$ ja suora B kuvaajasta. Kysytty: energia $E$ kilojouleina.",
     "**Periaate.** Teho on muuntunut energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho, ja se luetaan yhdestä selvästä ruudukon pisteestä.",
     "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=Pt$",
-    "**Muunnokset.** Suora B kulkee ruudukon pisteen $(40\\,\\text{s};\\ 20\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{20\\,\\text{kJ}}{40\\,\\text{s}}=0{,}500\\,\\text{kW}$. Muunnoksia ei tarvita: $1\\,\\text{kW}\\cdot1\\,\\text{s}=1\\,\\text{kJ}$.",
+    "**Muunnokset.** Muunnoksia ei tarvita: $\\text{kW}$ kertaa $\\text{s}$ on $\\text{kJ}$. Suora B kulkee ruudukon pisteen $(40\\,\\text{s};\\ 20\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{20\\,\\text{kJ}}{40\\,\\text{s}}=0{,}500\\,\\text{kW}$",
     "**Sijoitus.** $E=Pt={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}$",
     "**Vastaus.** $E={{a}}\\,\\text{kJ}$. Aika on annettu kolmella numerolla ja teho luettu ruudukon pisteestä, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Kuvaajan suora B on $80\\,\\text{s}$:n kohdalla arvossa $40\\,\\text{kJ}$. Aika on lyhyempi kuin $80\\,\\text{s}$, joten energiaa ei voi olla enempää kuin $40\\,\\text{kJ}$."
@@ -44,7 +44,7 @@
     "**Annettu ja kysytty.** Annettu: $E={{e}}\\,\\text{kJ}$ ja suora A kuvaajasta. Kysytty: aika $t$ sekunteina.",
     "**Periaate.** Teho on muuntunut energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho, ja se luetaan yhdestä selvästä ruudukon pisteestä.",
     "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ t=\\dfrac{E}{P}$",
-    "**Muunnokset.** Suora A kulkee ruudukon pisteen $(40\\,\\text{s};\\ 60\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}}=1{,}50\\,\\text{kW}$. Muunnoksia ei tarvita: $1\\,\\text{kJ}/1\\,\\text{kW}=1\\,\\text{s}$.",
+    "**Muunnokset.** Muunnoksia ei tarvita: $\\text{kJ}$ jaettuna $\\text{kW}$:lla on $\\text{s}$. Suora A kulkee ruudukon pisteen $(40\\,\\text{s};\\ 60\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}}=1{,}50\\,\\text{kW}$",
     "**Sijoitus.** $t=\\dfrac{E}{P}=\\dfrac{ {{e}}\\,\\text{kJ} }{ {{P}}\\,\\text{kW} }$",
     "**Vastaus.** $t={{a}}\\,\\text{s}$. Energia on annettu kolmella numerolla ja teho luettu ruudukon pisteestä, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Aika on alle $80\\,\\text{s}$, mikä sopii kuvaajaan. Lisäksi tulo $Pt$ on likimain annettu energia ${{e}}\\,\\text{kJ}$."
@@ -60,7 +60,7 @@
     "**Annettu ja kysytty.** Annettu: $E={{e}}\\,\\text{kJ}$ ja suora B kuvaajasta. Kysytty: aika $t$ sekunteina.",
     "**Periaate.** Teho on muuntunut energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho, ja se luetaan yhdestä selvästä ruudukon pisteestä.",
     "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ t=\\dfrac{E}{P}$",
-    "**Muunnokset.** Suora B kulkee ruudukon pisteen $(40\\,\\text{s};\\ 20\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{20\\,\\text{kJ}}{40\\,\\text{s}}=0{,}500\\,\\text{kW}$. Muunnoksia ei tarvita: $1\\,\\text{kJ}/1\\,\\text{kW}=1\\,\\text{s}$.",
+    "**Muunnokset.** Muunnoksia ei tarvita: $\\text{kJ}$ jaettuna $\\text{kW}$:lla on $\\text{s}$. Suora B kulkee ruudukon pisteen $(40\\,\\text{s};\\ 20\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{20\\,\\text{kJ}}{40\\,\\text{s}}=0{,}500\\,\\text{kW}$",
     "**Sijoitus.** $t=\\dfrac{E}{P}=\\dfrac{ {{e}}\\,\\text{kJ} }{ {{P}}\\,\\text{kW} }$",
     "**Vastaus.** $t={{a}}\\,\\text{s}$. Energia on annettu kolmella numerolla ja teho luettu ruudukon pisteestä, joten vastauksessa on {{sn}} merkitsevää numeroa.",
     "**Järkevyys.** Aika on alle $80\\,\\text{s}$, mikä sopii kuvaajaan. Lisäksi tulo $Pt$ on likimain annettu energia ${{e}}\\,\\text{kJ}$."

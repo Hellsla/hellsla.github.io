@@ -7,7 +7,7 @@ import importlib.util, io, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "scripts"))
 from _browser import launch
-from PIL import Image
+from PIL import Image, ImageChops
 from playwright.sync_api import sync_playwright
 
 SCALE = 1.5   # the SVG is 600 px wide on the page, 900 px in the file
@@ -39,6 +39,12 @@ PICS = [("fy2-3", "graph-ab", "rutiini-teho-kuvaaja"), ("fy2-4", "grid", "rutiin
         ("fy2-8", "emissions", "rutiini-co2")]
 
 
+def crop(img, margin=12):
+    """Trim the white edges, so the labels are as large as possible on a phone."""
+    box = ImageChops.difference(img, Image.new("RGB", img.size, (255, 255, 255))).getbbox()
+    return img.crop((max(box[0] - margin, 0), max(box[1] - margin, 0), min(box[2] + margin, img.width), min(box[3] + margin, img.height)))
+
+
 def main():
     with sync_playwright() as pw:
         browser = launch(pw)
@@ -55,7 +61,7 @@ def main():
             page.evaluate("document.fonts.ready")
             page.wait_for_timeout(500)
             shot = page.locator("body > div > svg").screenshot()
-            img = Image.open(io.BytesIO(shot)).convert("RGB").quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+            img = crop(Image.open(io.BytesIO(shot)).convert("RGB")).quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
             path = ROOT / "assets/pics/fy2" / f"{out}.png"
             img.save(path, optimize=True)
             print(out, img.size, path.stat().st_size)
