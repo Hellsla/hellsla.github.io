@@ -227,6 +227,8 @@ class Units:
 
     def _parts_of(self, unit):
         """[(atom factor, prefix factor, dim, power)] from 'kg/m^3', 'cm^2', 'm/s^2', 'kg*m/s^2' (left to right; no parentheses)."""
+        if unit == "%":   # percent (work queue 101.1a, B 531): a dimensionless display unit of the generator, on its own only; kept out of yksikot.json, which is in every fingerprint
+            return [("0.01", "1", [0] * len(self.names), 1)]
         if "(" in unit or ")" in unit: raise Fail(f"yksikkö '{unit}': sulkuja ei tueta")
         out, sign, pos = [], 1, 0
         for m in re.finditer(r"([*/·]?)([A-Za-zµ]+)(?:\^(-?\d+))?", unit.replace(" ", "")):

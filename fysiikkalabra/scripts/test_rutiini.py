@@ -198,6 +198,22 @@ try:
 finally:
     R.PICS = oldpics; shutil.rmtree(ptmp, ignore_errors=True)
 
+# ---- percent (work queue 101.1a, B 531): "%" is the generator's own unit, not a row of yksikot.json (that file is in every fingerprint) ----------
+expect("% is the factor 0.01 and dimensionless", F("%") == Fraction(1, 100) and U.dim("%") == R.Dim([0] * 6))
+expect("% takes no prefix, power or other unit", all(raises(lambda u=u: U.dim(u)) is not None for u in ("k%", "%^2", "%/s", "J/%")))
+expect("the unit table itself has no % (no fingerprint changes)", "%" not in U.atom)
+
+
+def one(mv, kaava, unit, values, sn=3):
+    var = {"id": "p", "tyyppi": "numero", "paino": 1, "muuttujat": mv, "vastaus": {"kaava": kaava, "yksikko": unit, "sn": sn, "tarkistus": "tavallinen"}}
+    return R.make_instance(U, var, values)
+
+
+row, why = one({"a": {"yksikko": "J", "sn": 3}, "o": {"yksikko": "J", "sn": 3}}, "a / o", "%", {"a": "360", "o": "500"})
+expect("360 J of 500 J is 72.0 %", row is not None and row["a"] == "72.0", (row, why))
+row, why = one({"h": {"yksikko": "%", "sn": 3}, "o": {"yksikko": "J", "sn": 3}}, "h * o", "J", {"h": "72.0", "o": "500"})
+expect("72.0 % of 500 J is 360 J", row is not None and row["a"] == "360", (row, why))
+
 # ---- part 6: the review gate and the translation check (work queue 46.3, plan part 9) ---------------------------------------
 import rutiini_sivu as S, check_i18n as CI
 tmp = pathlib.Path(tempfile.mkdtemp(prefix="rutiini-portti-"))
