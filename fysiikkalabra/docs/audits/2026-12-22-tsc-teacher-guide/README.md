@@ -37,7 +37,7 @@ Marks: **[check]** = not verified on the maker's own page or on the device; **Op
 ## Notes on the tools
 
 - **A1:** the project page also asks for warm water (at most 50 °C) and paper towels.
-- **A1:** a bare temperature sensor from an electronics starter kit is not made to be put in water **[check the data sheet]**: see open question 1 below.
+- **A1:** a bare temperature sensor from an electronics starter kit is not made to be put in water **[check the data sheet]**: see decision 1 below.
 - **A2:** a fan usually needs more current than an output pin can give, so it needs a driver or a transistor stage and a suitable supply **[check your fan and board]**. Use a separate temperature sensor inside the box: the board stays outside a hot box, and a micro:bit's built-in reading comes from its processor **[check]**. The project needs two runs, on two days or in two identical boxes on the same day, plus a place with daylight and a timer. The data is needed in Lesson 9.
 - **A3:** work out the power from P = U²/R, where U is the voltage across the load resistor. You also need a room that can be darkened, a ruler and a source for the sunlight on Mars. On an Arduino Uno with the default reference one step is about 5 mV, which is coarse for a reading near 0.1 V. A light-dependent resistor's resistance is not proportional to the light.
 - **B1:** not every phone has a barometer **[check]**.
@@ -49,12 +49,16 @@ Marks: **[check]** = not verified on the maker's own page or on the device; **Op
 
 Lessons are 75 minutes: build in Lesson 7, test in Lesson 8, data in Lesson 9. A2's runs of a whole school day do not fit inside one lesson, so plan who starts and reads them. Build times for the other projects have not been measured **[check]**.
 
+## Teacher's decisions (2026-12-22)
+
+1. **A1:** put into water only a waterproof sensor made for that purpose, or a thermometer for liquids. Keep the other electronics apart from the water.
+2. **A3, C1, C3:** the teacher checks the wiring and the voltage before students connect a panel, a sensor or a battery to the controller board.
+
 ## Open questions for the teacher
 
-1. **A1:** may a kit temperature sensor be used near water, and if so how is it protected? This needs your decision; the guide gives no instruction.
-2. **A2, A3, C1, C3:** who checks the fan circuit, and that the voltage from a cell, a sensor or a battery pack suits the board's input, before students connect it?
-3. **C1, C3:** which controller and which sensors go on the robot each team gets?
-4. **B3 and A1:** are the safety boxes on the project pages enough for your room, or does the school require something more?
+1. **A2:** who checks the fan circuit before students connect it?
+2. **C1, C3:** which controller and which sensors go on the robot each team gets?
+3. **B3 and A1:** are the safety boxes on the project pages enough for your room, or does the school require something more?
 
 ## Unverified claims
 
@@ -62,4 +66,4 @@ The makers' pages could not be opened when this draft was written, so the claims
 
 ## Laatikko sivulla
 
-Suljettu laatikko Mission Projects -sivun loppuun (`jaksot/transatlantic/jakso.json`, lohko `for-teachers`). Paikka on hyväksytty (B 541); tekstiä ja ulkoasua ei ole vielä hyväksytty. Sanatarkka teksti: `laatikon-teksti.md`. Kaappaukset: `box-closed-*.png` ja `box-open-*.png` (390 ja 1280 px).
+Suljettu laatikko Mission Projects -sivun loppuun (`jaksot/transatlantic/jakso.json`, lohko `for-teachers`). Paikka (B 541) sekä teksti ja ulkoasu (B 553) on hyväksytty; turvallisuuslinjaukset B 555. Sanatarkka teksti: `laatikon-teksti.md`. Kaappaukset: `box-closed-*.png` ja `box-open-*.png` (390 ja 1280 px).
