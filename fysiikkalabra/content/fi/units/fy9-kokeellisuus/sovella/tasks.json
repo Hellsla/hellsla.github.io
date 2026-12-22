@@ -9,7 +9,7 @@
     {
      "id": "a",
      "kind": "word",
-     "points": 6,
+     "points": 7,
      "text": "Suunnittele koe, jolla vertailet kenkien pitoa. Kerro, mitä mittaat ja millä välineellä, miten mittaus tehdään, mitä pidät vakiona ja kuinka monta mittausta teet.",
      "hints": [
       "Mitä yhtä lukua kenkien pidosta haluat verrata, kun kengät painavat eri paljon? Mikä ilmiö kertoo, milloin kenkä ei vielä liu'u?",
@@ -36,13 +36,18 @@
        "text": "Toistaa mittauksen useita kertoja kummallakin kengällä, esimerkiksi viisi kertaa vuorotellen.",
        "tag": "experiment",
        "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "Nimeää välineen ja perustelee, miksi sen resoluutio riittää eron havaitsemiseen: jousivaa'an asteikkoväli $0{,}2\\,\\text{N}$ ja keittiövaa'an resoluutio $1\\,\\text{g}$."
       }
      ]
     },
     {
      "id": "b",
      "kind": "word",
-     "points": 3,
+     "points": 4,
      "text": "Miten lasket tuloksen mittauksistasi, ja miten osoitat, että kenkien ero on todellinen eikä mittausten vaihtelua?",
      "hints": [
       "Mitä suuretta mittauksesi antavat suoraan, ja mitä suuretta niistä lasketaan? Miten yksi mittaus muuttuu pidon luvuksi?",
@@ -64,13 +69,18 @@
        "key": "conclusion",
        "points": 1,
        "detail": "Ero on todennäköisesti todellinen, jos epävarmuusvälit eivät mene päällekkäin; jos ne menevät, eroa ei voi osoittaa."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "Laskee kertoimen kaavalla $\\mu_0 = \\tan\\alpha_0$ tai $\\mu_0 = \\tfrac{F}{mg}$ ja ilmoittaa sen yksiköttömänä, esimerkiksi $25^\\circ \\to \\mu_0 \\approx 0{,}47$."
       }
      ]
     },
     {
      "id": "c",
      "kind": "word",
-     "points": 3,
+     "points": 4,
      "text": "Nimeä kaksi merkittävää virhelähdettä ja kerro, miten pienennät kummankin vaikutusta.",
      "hints": [
       "Missä mittauksen vaiheessa lukema voi mennä väärin tai kengän pito muuttua? Mikä niistä vaikuttaisi tulokseen eniten?",
@@ -87,6 +97,11 @@
        "text": "Kertoo kummallekin virhelähteelle keinon pienentää sitä, esimerkiksi hidas ja tasainen kallistus, pinnan pyyhkiminen ennen jokaista mittausta, mittaukset vuorotellen kengillä ja vaa'an nollaus.",
        "tag": "experiment",
        "points": 1
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Arvioi virhelähteen suuruuden: jousivaa'an lukemavirhe $0{,}1\\,\\text{N}$ on $1\\,\\%$ voimasta $10\\,\\text{N}$ mutta $5\\,\\%$ voimasta $2\\,\\text{N}$, joten suurempi voima pienentää suhteellista virhettä."
       }
      ]
     }
@@ -172,7 +187,7 @@
     {
      "id": "c",
      "kind": "calc",
-     "points": 3,
+     "points": 4,
      "text": "Taulukkokirjan mukaan rypsiöljyn ominaislämpökapasiteetti on noin $2{,}0\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Arvioi, kuinka kauan $200\\,\\text{g}$:n öljyerän lämpeneminen $20\\,{}^\\circ\\text{C}$:lla kestää, kun lämpöä ei häviä.",
      "hints": [
       "Mikä energia tarvitaan öljyn lämmittämiseen, ja mikä antaa sen? Miten aika liittyy näihin kahteen?",
@@ -199,6 +214,11 @@
        "key": "units_precision",
        "points": 1,
        "detail": "$t \\approx 160\\,\\text{s}$ eli noin $2{,}7\\,\\text{min}$, kaksi merkitsevää numeroa."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Tulos on järkevä: teho $50\\,\\text{W}$ antaa ajassa $160\\,\\text{s}$ energian $8{,}0\\,\\text{kJ}$, ja $$\n\\begin{aligned}\n&0{,}200\\,\\text{kg} \\cdot 2{,}0\\,\\text{kJ/(kg}\\cdot\\text{K)} \\cdot 20\\,\\text{K} \\\\\n&= 8{,}0\\,\\text{kJ}\n\\end{aligned}\n$$."
       }
      ]
     },
@@ -285,7 +305,7 @@
     {
      "id": "b",
      "kind": "calc",
-     "points": 4,
+     "points": 5,
      "text": "Määritä raportin mittauksista putoamiskiihtyvyys ja sen epävarmuus ääriarvomenetelmällä.",
      "hints": [
       "Pallo lähtee levosta. Mikä yhtälö antaa putoamiskiihtyvyyden korkeudesta ja ajasta? Mikä mittaus vaikuttaa tulokseen eniten?",
@@ -326,13 +346,18 @@
        "key": "units_precision",
        "points": 1,
        "detail": "$g = (9{,}7 \\pm 0{,}9)\\,\\text{m/s}^2$: tulos pyöristetään samaan desimaaliin kuin virhearvio."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Tulos $9{,}7\\,\\text{m/s}^2$ on epävarmuuden $0{,}9\\,\\text{m/s}^2$ sisällä arvosta $9{,}81\\,\\text{m/s}^2$, joten mittaus on sopusoinnussa tunnetun arvon kanssa."
       }
      ]
     },
     {
      "id": "c",
      "kind": "word",
-     "points": 3,
+     "points": 4,
      "text": "Ehdota parannettu menetelmä koulun tavallisilla välineillä. Kerro myös, miten tulos lasketaan.",
      "hints": [
       "Mikä osa raportin mittauksesta aiheutti suurimman epävarmuuden? Miten sen voisi poistaa tai pienentää koulun välineillä?",
@@ -354,6 +379,11 @@
        "key": "graph_fit",
        "points": 1,
        "detail": "$(t^2, h)$-kuvaajaan sovitetaan origon kautta kulkeva suora, jonka kulmakerroin on $\\tfrac{g}{2}$; tai videolta piirretään $(t, v)$-kuvaaja, jonka kulmakerroin on $g$."
+      },
+      {
+       "key": "uncertainty",
+       "points": 1,
+       "detail": "Perustelee parannuksen epävarmuudella: videon kuvaväli, esimerkiksi $\\tfrac{1}{30}\\,\\text{s}$, on selvästi pienempi kuin käsin ajoituksen reaktioaika noin $0{,}1\\,\\text{s}$."
       }
      ]
     }
@@ -454,7 +484,7 @@
     {
      "id": "c",
      "kind": "calc",
-     "points": 4,
+     "points": 3,
      "text": "Suora ei kulje origon kautta. Selitä, mistä vakiotermi johtuu, ja määritä kuvaajan avulla kuulan halkaisija.",
      "hints": [
       "Mitä $l$ tarkoittaa heilurin mallissa? Mistä pisteestä mihin ryhmä mittasi pituuden?",
@@ -478,14 +508,9 @@
        "detail": "Vakiotermi luetaan suoran ja pystyakselin leikkauskohdasta: $b \\approx 0{,}10\\,\\text{s}^2$."
       },
       {
-       "key": "equation",
-       "points": 1,
-       "detail": "$b = kr$, joten $r = \\tfrac{b}{k}$, tai suoran jatke leikkaa vaaka-akselin kohdassa $l = -r$."
-      },
-      {
        "key": "units_precision",
        "points": 1,
-       "detail": "$r \\approx 2{,}5\\,\\text{cm}$ ja halkaisija $d \\approx 5\\,\\text{cm}$."
+       "detail": "$b = kr$, joten $r = \\tfrac{b}{k} \\approx 2{,}5\\,\\text{cm}$ ja halkaisija $d \\approx 5\\,\\text{cm}$."
       }
      ]
     },
@@ -541,7 +566,7 @@
     {
      "id": "a",
      "kind": "calc",
-     "points": 3,
+     "points": 4,
      "text": "Laske kiven tiheys.",
      "hints": [
       "Miten tiheys määritellään, ja mitkä kaksi suuretta saat mittauksista? Mistä tilavuus tulee, kun kivi on mittalasissa vedessä?",
@@ -568,13 +593,18 @@
        "key": "units_precision",
        "points": 1,
        "detail": "$1\\,\\text{g/cm}^3 = 1000\\,\\text{kg/m}^3$, joten $\\rho \\approx 2{,}7 \\cdot 10^3\\,\\text{kg/m}^3$, kaksi merkitsevää numeroa kuten tilavuudessa $70\\,\\text{cm}^3$; myös $2680\\,\\text{kg/m}^3$ hyväksytään."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Tiheys $2{,}7\\,\\text{g/cm}^3$ on suurempi kuin veden $1{,}0\\,\\text{g/cm}^3$, mikä sopii siihen, että kivi uppoaa, ja se on kiven tyypillinen arvo."
       }
      ]
     },
     {
      "id": "b",
      "kind": "calc",
-     "points": 4,
+     "points": 5,
      "text": "Määritä tiheyden epävarmuus ääriarvomenetelmällä.",
      "hints": [
       "Mitkä mittausten luvuista voivat olla pielessä ja kuinka paljon? Millä massan ja tilavuuden yhdistelmällä tiheys on suurin ja millä pienin?",
@@ -606,13 +636,18 @@
        "key": "units_precision",
        "points": 1,
        "detail": "$\\rho = (2680 \\pm 80)\\,\\text{kg/m}^3$."
+      },
+      {
+       "key": "uncertainty",
+       "points": 1,
+       "detail": "Ilmoittaa suhteellisen epävarmuuden: $\\tfrac{80}{2680} \\approx 3\\,\\%$."
       }
      ]
     },
     {
      "id": "c",
      "kind": "word",
-     "points": 2,
+     "points": 3,
      "text": "Voiko kiven tunnistaa graniitiksi tai basaltiksi tiheyden perusteella?",
      "hints": [
       "Millä välillä kiven tiheys voi epävarmuus huomioiden olla? Mihin taulukkokirjan alueisiin tämä väli osuu?",
@@ -629,6 +664,11 @@
        "text": "Toteaa, että tiheys yksin ei todista kivilajia: taulukon alueet ovat tyypillisiä arvoja, ja muillakin kivilajeilla voi olla sama tiheys.",
        "tag": "communication",
        "points": 1
+      },
+      {
+       "key": "uncertainty",
+       "points": 1,
+       "detail": "Suhteellinen epävarmuus $\\tfrac{80}{2680} \\approx 3\\,\\%$: alueita voi erottaa vain, jos ne ovat yli $3\\,\\%$:n päässä toisistaan."
       }
      ]
     },
@@ -966,7 +1006,7 @@
     {
      "id": "d",
      "kind": "word",
-     "points": 3,
+     "points": 4,
      "text": "Arvioi mittausmenetelmää: nimeä kaksi tuloksen luotettavuutta heikentävää asiaa ja kerro, miten kokeen toteutusta parannettaisiin.",
      "hints": [
       "Käy koe läpi vaihe vaiheelta: vetäminen, lukeman lukeminen, toistojen määrä, pinta. Missä kohdassa tulos voi vaihdella tai vääristyä?",
@@ -983,6 +1023,11 @@
        "text": "Kertoo kummallekin heikkoudelle parannuksen, esimerkiksi: toista mittaus kolme kertaa ja laske keskiarvo, käytä voima-anturia tai vetolaitetta, lisää mittauspisteitä ja laajenna tukivoiman aluetta, pyyhi pöytä ennen mittausta.",
        "tag": "experiment",
        "points": 1
+      },
+      {
+       "key": "uncertainty",
+       "points": 1,
+       "detail": "Pisteiden vaihtelu noin $0{,}1\\,\\text{N}$ on jousivaa'an asteikkovälin suuruinen, joten vaa'an resoluutio rajoittaa tulosta."
       }
      ]
     }
@@ -1049,7 +1094,7 @@
     {
      "id": "b",
      "kind": "calc",
-     "points": 3,
+     "points": 4,
      "text": "Ryhmä haluaa tuottaa käämin keskelle kentän $B = 12\\,\\text{mT}$. Mikä virta tarvitaan kuvaajan perusteella? Onko tulos luotettava?",
      "hints": [
       "Mitä suora kertoo $B$:n ja $I$:n yhteydestä? Kuinka kaukana mitatusta virta-alueesta tarvittava arvo on?",
@@ -1076,6 +1121,11 @@
        "text": "Huomaa, että tulos on ekstrapolointia: suurin mitattu virta oli $2{,}5\\,\\text{A}$ ja tarvittava virta on noin kaksinkertainen. Käämin ja virtalähteen on kestettävä tällainen virta. Tulos on vain arvio, ja se on tarkistettava mittaamalla.",
        "tag": "graph",
        "points": 1
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Tarkistus: $4{,}9\\,\\text{A} \\cdot 2{,}47\\,\\text{mT/A} \\approx 12\\,\\text{mT}$."
       }
      ]
     },

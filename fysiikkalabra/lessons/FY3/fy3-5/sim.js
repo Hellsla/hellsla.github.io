@@ -30,6 +30,10 @@
 // Picture: particle colour = speed; a particle that has just hit the moving piston gets a long bright trail and a green
 // halo (the speed-up); wall hits on a conducting wall flash red; red arrows through the walls = heat Q, green arrow on the
 // rod = work W, and the three bars Q, W, ΔU share one energy axis. Canvas text only labels and values, via lab().
+// Graphics (work queue 91, 2026-12-20; drawing only, no place, label, value or state changed): a lab wall with a
+// window's light, the bar chart on a white card, a soft shadow under the cylinder, outlined steel/copper walls with
+// rivets, a foam-like insulation jacket, a piston with seals whose shadow falls into the empty cylinder, shaded
+// particles, white-edged arrows and lit bars. No canvas blur, no image files.
 // p5.js 1.9 instance mode, 600×400 canvas inside #sim-root. Exposes window.simState every frame, and as test hooks
 // window.simAdvance(s), window.simRestart() and window.simMove(dir) (dir −1 push, +1 pull).
 new p5((p) => {
@@ -170,28 +174,52 @@ new p5((p) => {
     };
     const arrow = (x0, y0, x1, y1, c, wgt) => {
       const a = Math.atan2(y1 - y0, x1 - x0), h = 4 + 2 * wgt;
+      const tip = () => p.triangle(x1, y1, x1 - h * Math.cos(a - 0.45), y1 - h * Math.sin(a - 0.45), x1 - h * Math.cos(a + 0.45), y1 - h * Math.sin(a + 0.45));
+      p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 235); p.strokeWeight(wgt + 2.6); p.line(x0, y0, x1 - h * 0.8 * Math.cos(a), y1 - h * 0.8 * Math.sin(a));
+      p.strokeWeight(2.6); p.fill(255); tip();                        // white edge under the arrow (same length and place)
       p.stroke(...c); p.strokeWeight(wgt); p.line(x0, y0, x1 - h * 0.8 * Math.cos(a), y1 - h * 0.8 * Math.sin(a)); p.noStroke(); p.fill(...c);
-      p.triangle(x1, y1, x1 - h * Math.cos(a - 0.45), y1 - h * Math.sin(a - 0.45), x1 - h * Math.cos(a + 0.45), y1 - h * Math.sin(a + 0.45));
+      tip();
     };
-    p.background(250);
+    const line = (x0l, y0l, x1l, y1l, c, w = 1) => { ctx.save(); ctx.strokeStyle = c; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(x0l, y0l); ctx.lineTo(x1l, y1l); ctx.stroke(); ctx.restore(); };
+    const frame = (x, y, w, h, c = 'rgba(20,26,34,0.45)') => { ctx.save(); ctx.strokeStyle = c; ctx.lineWidth = 1; ctx.strokeRect(x + 0.5, y + 0.5, w - 1, h - 1); ctx.restore(); };
+    backdrop();
     const cond = S.wall === 'johtava';
 
     // cylinder: gas region tinted by temperature, insulation or copper walls, piston, rod and handle
     const x0 = BOX.x - R, y0 = BOX.y - R, h = LY + 2 * R, xp = BOX.x + X + R, f = Math.max(-1, Math.min(1, (T - T0) / 150));
     const gasTop = f >= 0 ? mix([36, 49, 77], [92, 36, 52], f) : mix([36, 49, 77], [20, 60, 110], -f);
+    const xr = BOX.x + L0 + R + PW + 30, pad = WT + (cond ? 0 : INS);   // open end of the cylinder; wall (+ jacket) thickness
+    p.noStroke(); for (const [d, al] of [[6, 5], [4, 8], [2, 12]]) { p.fill(31, 41, 51, al); p.rect(x0 - pad + 3 - d / 2, y0 - pad + 4 - d / 2, xr - x0 + pad + d, h + 2 * pad + d, 4); }   // soft shadow
     rect(x0, y0, xp - x0, h, grad(0, y0, 0, y0 + h, [[0, rgb(gasTop)], [1, rgb(mix(gasTop, [10, 14, 24], 0.5))]]));
-    rect(xp, y0, BOX.x + L0 + R + PW + 30 - xp, h, grad(0, y0, 0, y0 + h, [[0, '#f1f4f8'], [1, '#dce2ea']]));
-    const xr = BOX.x + L0 + R + PW + 30;                             // open end of the cylinder
+    rect(x0, y0, xp - x0, 12, grad(0, y0, 0, y0 + 12, [[0, 'rgba(0,0,0,0.32)'], [1, 'rgba(0,0,0,0)']]));          // the walls shade the gas space
+    rect(x0, y0, 10, h, grad(x0, 0, x0 + 10, 0, [[0, 'rgba(0,0,0,0.28)'], [1, 'rgba(0,0,0,0)']]));
+    rect(xp - 8, y0, 8, h, grad(xp - 8, 0, xp, 0, [[0, 'rgba(0,0,0,0)'], [1, 'rgba(0,0,0,0.22)']]));
+    rect(xp, y0, xr - xp, h, grad(0, y0, 0, y0 + h, [[0, '#f1f4f8'], [1, '#dce2ea']]));
+    rect(xp, y0, xr - xp, 12, grad(0, y0, 0, y0 + 12, [[0, 'rgba(60,78,104,0.20)'], [1, 'rgba(60,78,104,0)']]));   // inside of the tube
+    rect(xp, y0 + h - 8, xr - xp, 8, grad(0, y0 + h - 8, 0, y0 + h, [[0, 'rgba(255,255,255,0)'], [1, 'rgba(255,255,255,0.55)']]));
+    rect(xp + PW, y0, 18, h, grad(xp + PW, 0, xp + PW + 18, 0, [[0, 'rgba(40,55,80,0.24)'], [1, 'rgba(40,55,80,0)']]));   // the piston's shadow
     if (!cond) {                                                     // insulation jacket with hatching outside the steel
       const jx = x0 - WT - INS, jy = y0 - WT - INS, jw = xr - jx, jh = h + 2 * (WT + INS);
-      rect(jx, jy, jw, INS, '#f3e3a6'); rect(jx, y0 + h + WT, jw, INS, '#f3e3a6'); rect(jx, jy, INS, jh, '#f3e3a6');
+      rect(jx, jy, jw, INS, grad(0, jy, 0, jy + INS, [[0, '#f9eebf'], [1, '#edd994']])); rect(jx, y0 + h + WT, jw, INS, grad(0, y0 + h + WT, 0, y0 + h + WT + INS, [[0, '#f3e3a6'], [1, '#e6cf86']]));
+      rect(jx, jy, INS, jh, grad(jx, 0, jx + INS, 0, [[0, '#f9eebf'], [1, '#edd994']]));
       p.stroke(205, 180, 100); p.strokeWeight(1);
       for (let x = jx; x < jx + jw; x += 9) { p.line(x, jy + INS, x + INS, jy); p.line(x, y0 + h + WT + INS, x + INS, y0 + h + WT); }
       for (let y = jy + INS; y < jy + jh - INS; y += 9) p.line(jx, y + INS, jx + INS, y);
+      line(jx + 0.5, jy + jh - 0.5, jx + 0.5, jy + 0.5, 'rgba(150,118,45,0.7)'); line(jx, jy + 0.5, xr, jy + 0.5, 'rgba(150,118,45,0.7)'); line(jx, jy + jh - 0.5, xr, jy + jh - 0.5, 'rgba(150,118,45,0.7)');
+      line(jx + 1.5, jy + 1.5, xr, jy + 1.5, 'rgba(255,255,255,0.6)');
     }
     steel(x0 - WT, y0 - WT, xr - x0 + WT, WT, false, cond); steel(x0 - WT, y0 + h, xr - x0 + WT, WT, false, cond); steel(x0 - WT, y0, WT, h, true, cond);
-    steel(xp, y0, PW, h, true); steel(xp + PW, y0 + h / 2 - 3, xr - xp - PW + 14, 6);
-    p.noStroke(); p.fill(55, 62, 72); p.rect(xr + 12, y0 + h / 2 - 13, 10, 26, 3);
+    const edge = cond ? 'rgba(78,36,12,0.75)' : 'rgba(34,40,50,0.6)';   // outlines and rivets of the walls
+    frame(x0 - WT, y0 - WT, xr - x0 + WT, WT, edge); frame(x0 - WT, y0 + h, xr - x0 + WT, WT, edge); line(x0 - WT + 0.5, y0, x0 - WT + 0.5, y0 + h, edge); line(x0 - 0.5, y0, x0 - 0.5, y0 + h, edge);
+    p.noStroke();
+    for (let x = x0 + 26; x < xr - 6; x += 58) for (const y of [y0 - WT / 2, y0 + h + WT / 2]) {
+      p.fill(cond ? [96, 48, 20] : [62, 70, 82]); p.circle(x, y, 3.6); p.fill(255, 255, 255, 170); p.circle(x - 0.6, y - 0.6, 1.3); }
+    steel(xp, y0, PW, h, true); rect(xp + 2, y0 + 5, PW - 4, 3, '#2a2f37'); rect(xp + 2, y0 + h - 8, PW - 4, 3, '#2a2f37');   // piston and its seals
+    frame(xp, y0, PW, h, 'rgba(34,40,50,0.7)'); line(xp + 2, y0 + 10, xp + 2, y0 + h - 10, 'rgba(255,255,255,0.55)');
+    steel(xp + PW, y0 + h / 2 - 3, xr - xp - PW + 14, 6); line(xp + PW, y0 + h / 2 - 3, xr + 14, y0 + h / 2 - 3, 'rgba(34,40,50,0.55)'); line(xp + PW, y0 + h / 2 + 3, xr + 14, y0 + h / 2 + 3, 'rgba(34,40,50,0.55)');
+    p.noStroke(); p.fill(31, 41, 51, 40); p.rect(xr + 13.5, y0 + h / 2 - 11, 10, 26, 3);
+    ctx.save(); ctx.fillStyle = grad(xr + 12, 0, xr + 22, 0, [[0, '#4a525e'], [0.35, '#7d8794'], [1, '#2b313a']]); ctx.strokeStyle = 'rgba(20,24,30,0.8)'; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.roundRect(xr + 12, y0 + h / 2 - 13, 10, 26, 3); ctx.fill(); ctx.stroke(); ctx.restore();
 
     // particles: trail back along the velocity (long and bright just after a piston hit), sphere coloured by speed
     const col = (q) => PAL[Math.min(31, Math.floor(32 * Math.hypot(q.vx, q.vy) / VMAX))];
@@ -205,8 +233,11 @@ new p5((p) => {
       if (hot) { p.noStroke(); p.fill(...COL_W, 110); p.circle(x, y, 15); }
     }
     p.noStroke();
-    for (const q of parts) { const c = col(q); p.fill(c[0], c[1], c[2]); p.circle(BOX.x + q.x, BOX.y + q.y, 2 * R + 1); }
-    p.fill(255, 255, 255, 190); for (const q of parts) p.circle(BOX.x + q.x - 1, BOX.y + q.y - 1, 2.4);
+    for (const q of parts) { const c = col(q); p.fill(c[0], c[1], c[2], 46); p.circle(BOX.x + q.x, BOX.y + q.y, 2 * R + 7); }   // faint glow
+    for (const q of parts) {                                         // sphere: its colour, darker below and to the right
+      const c = col(q), x = BOX.x + q.x, y = BOX.y + q.y; p.fill(...mix(c, [0, 0, 0], 0.38)); p.circle(x, y, 2 * R + 1.6);
+      p.fill(c[0], c[1], c[2]); p.circle(x - 0.45, y - 0.45, 2 * R + 0.2); p.fill(...mix(c, [255, 255, 255], 0.4)); p.circle(x - 0.9, y - 0.9, R + 0.6); }
+    p.fill(255, 255, 255, 215); for (const q of parts) p.circle(BOX.x + q.x - 1.1, BOX.y + q.y - 1.1, 2);
     for (let i = 0; i < HN; i++) {                                   // flashes: green = piston hit, red = conducting wall hit
       const a = 1 - (nStep - fn[i]) / FL; if (a <= 0 || a > 1) continue;
       p.fill(...(fk[i] ? COL_Q : COL_W), 220 * a); p.circle(fx[i], fy[i], 6 + 6 * a);
@@ -240,6 +271,7 @@ new p5((p) => {
     const lw = k > 1.5 ? 30 : 44; p.textSize(ts(13));                  // speed legend in the top row, right of T
     lab(__('hidas_2'), xT, 36); const lx0 = xT + p.textWidth(__('hidas_2')) + 5;
     rect(lx0, 36 - ts(4) - 4, lw, 8, grad(lx0, 0, lx0 + lw, 0, [[0, rgb(SLOW)], [0.5, rgb(MID)], [1, rgb(FAST)]]));
+    frame(lx0 - 0.5, 36 - ts(4) - 4.5, lw + 1, 9, 'rgba(31,41,51,0.45)');
     p.fill(40); lab(__('nopea_2'), lx0 + lw + 5, 36);
 
     // energy bars Q, W, ΔU on one axis, zero in the middle, gridlines at the tick steps
@@ -255,7 +287,9 @@ new p5((p) => {
     const vals = [Q, W, dU], cols = [COL_Q, COL_W, COL_U], names = ['$Q$', '$W$', '$\\Delta U$'], dec = k > 1.3 ? 0 : 1;
     for (let i = 0; i < 3; i++) {
       const bx = BAR.x[i] - BAR.w / 2, yv = Y(vals[i]), c = cols[i], y = Math.min(yv, ym), hb = Math.abs(yv - ym);
+      if (hb > 2) { p.noStroke(); p.fill(31, 41, 51, 26); p.rect(bx + 2.5, vals[i] >= 0 ? y + 2 : y, BAR.w, hb - 2); }   // the bar's shadow on the card
       if (hb > 0.5) rect(bx, y, BAR.w, hb, grad(bx, 0, bx + BAR.w, 0, [[0, rgb(c, 0.9)], [0.35, rgb(mix(c, [255, 255, 255], 0.35))], [1, rgb(mix(c, [0, 0, 0], 0.25))]]));
+      if (hb > 3) { frame(bx, y, BAR.w, hb, rgb(mix(c, [0, 0, 0], 0.45), 0.8)); line(bx + 1.5, vals[i] >= 0 ? y + 1.5 : y + hb - 1.5, bx + BAR.w - 1.5, vals[i] >= 0 ? y + 1.5 : y + hb - 1.5, 'rgba(255,255,255,0.6)'); }
       p.fill(...c); p.textSize(ts(12));
       if (vals[i] >= 0) lab(`$${txs(vals[i], dec)}$`, BAR.x[i], yv - 5, p.CENTER); else lab(`$${txs(vals[i], dec)}$`, BAR.x[i], yv + 4 + ts(11), p.CENTER);
       p.textSize(ts(15)); p.textStyle(p.BOLD); lab(names[i], BAR.x[i], 352, p.CENTER); p.textStyle(p.NORMAL);
@@ -264,11 +298,27 @@ new p5((p) => {
     window.simState.labels = labels;
   };
 
+  // --- the picture's background (drawing only) ---
+  // a lab wall with a window's light on the left and the bar chart's white card (from the energy axis to the right
+  // edge; the tick numbers stay on the wall, left of the axis); the card's soft shadow is three pale outlines
+  function backdrop() {
+    const c = p.drawingContext; c.save();
+    const g = c.createLinearGradient(0, 0, 0, 400); g.addColorStop(0, 'rgb(226,234,244)'); g.addColorStop(0.5, 'rgb(240,245,250)'); g.addColorStop(1, 'rgb(249,250,252)');
+    c.fillStyle = g; c.fillRect(0, 0, 600, 400);
+    const wl = c.createLinearGradient(0, 0, 260, 400); wl.addColorStop(0, 'rgba(255,255,255,0)'); wl.addColorStop(0.5, 'rgba(255,255,255,0.6)'); wl.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = wl; c.beginPath(); c.moveTo(150, 0); c.lineTo(262, 0); c.lineTo(110, 400); c.lineTo(0, 400); c.closePath(); c.fill(); c.restore();
+    const cx = BAR.ax, cy = BAR.y0 - 14, cw = 596 - BAR.ax, ch = BAR.y1 - BAR.y0 + 28;
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w); p.rect(cx, cy, cw, ch, 6); }
+    p.noStroke(); p.fill(255); p.rect(cx, cy, cw, ch, 6);
+  }
+
   const scale = (v) => {                                             // axis top n·step with n = 2 ticks per side
     for (const st of [10, 25, 50, 100, 250, 500, 1000]) if (2 * st >= 1.08 * v) return [2 * st, st];
     return [5000, 2500];
   };
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');                                       // decimal comma inside LaTeX
+  // the page language's decimal sign (lang "format.decimal"): a comma on the Finnish pages, a point on the English one
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);                                         // decimal sign inside LaTeX
   const txs = (x, d) => { const s = tx(Math.abs(x) < 0.5 * 10 ** -d ? 0 : x, d); return x >= 0.5 * 10 ** -d ? '+' + s : s; };   // signed
   const fi = (x, d) => x.toFixed(d).replace('.', ',').replace('-', '−');                       // decimal comma, minus sign
   const fs = (x, d) => { const s = fi(Math.abs(x) < 0.5 * 10 ** -d ? 0 : x, d); return x >= 0.5 * 10 ** -d ? '+' + s : s; };   // signed

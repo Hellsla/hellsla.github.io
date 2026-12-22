@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 89928e9ce65d1dee
+CONTENT-HASH: 35ea0bc3b26134d7
 
 ## Blocking
 - None.
@@ -8,9 +8,8 @@ CONTENT-HASH: 89928e9ce65d1dee
 - None.
 
 ## Checked
-- Delta review (fi, round 1): the one text change, the feedback of the distractor "F_1 pitäisi osoittaa alas" in the Etsi virhe item (inquiry.json, id `virhe`).
-- Physics of the new wording: for a body hanging at rest on a vertical spring the body is already at its equilibrium position, so the old "kohti tasapainoasemaansa" was wrong in this situation; the stretched spring pulls the body towards the position where the spring is at rest length, i.e. up, against the stretch. The new wording is correct.
-- Consistency: it matches the Kaava paragraph (origin at rest length, x is the stretch or compression from rest length, F = -kx), and line 117's statement that rest length and equilibrium position coincide only for the horizontal spring.
-- Assessment: the correct option (F_2 acts on the spring, a third-law pair with F_1) is unchanged and still the only right one; this distractor stays wrong and its feedback still names the real error.
-- Figures: the hero, pari and virhe pictures and the virhe drawing are teacher-approved and carried; not re-judged.
-- Hash at start and end identical.
+- The sim.js diff since round 1 (320bbe4 → a246d42) is one line. `p.stroke(...INKC)` is restored before the finger-line loop (sim.js:121), so the Polish item from round 1 is fixed. The capture fy5-8-sim-1280.png shows the three finger lines on the hand.
+- The stroke state after the loop does not leak into later drawing: the x dimension arrow sets its own stroke, and the force arrows use force(). The model is unchanged: F = −kx, F_k = F_v = kx, E_p = ½kx², k = 20/50/80 N/m, and the simState keys F, Fk, Fv and Ep are the ones the experiments use.
+- No fi text changed since round 1 (git diff of content/fi/FY5/fy5-8 outside review/ is empty).
+- I recomputed the answers in one script, and they match the round-1 values: the predictions (2,5 and 5,0 N; 0,0625, 0,250 and 1,00 J), the slope 40 N/m, the worked example (392,4 N/m; 0,1766 J), mittaus (300 g → 30 N/m), siirto (0,45 J; 3,35 m/s; 12 km/h), check-2 (50 N/m; +10 N), check-3 (0,15 m; N ≈ 59 N) and the exit ticket (1,0 J).
+- The full-review findings of round 1 still hold: the definitions, the stated conditions (proportional limit, slow stretching, equilibrium position), the Newton's third law pairs, the assessment options and feedback, the experiment isolation and the scope (FY5, no period or ω). Hash identical at start and end.

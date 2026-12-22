@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a3f204a092b56bfd
+CONTENT-HASH: 32f0dc9713654471
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Käsitetehtävä 3, option graphs (fig-8…11 at 390 px) — the figures render about 274 px wide, so the axis symbols $I$, $t$ and "$I = 0$" come out at roughly 8 px, and the decay curve lies close to the axis; the shapes still tell the four cases apart, but a larger plot area or label size would help a phone reader.
-- [Minor] Käsitetehtävä 3 at 1280 px (open-tarkista-1280-2) — in the two-column option grid the row heights follow the opened feedback, so the second option card has a tall empty area under its small graph; a shared-layout detail (align items to the start), not a per-lesson fix.
-- [Minor] Käsitetehtävä 3 options — all four graphs share one aria-label text ("Aika-akseli 0–10 …"); check that each one says its own curve (constant then cut-off, linear rise, zero, decay) so a non-seeing reader can tell them apart.
+- [Minor] sim.js, läpilyönti (1 mm, 4 kV) — kipinän hehku on uudessa tyylissä vaaleampi ja pehmeämpi kuin ennen (oranssi/punainen sakeampi), joten ilmiö erottuu heikommin 390 px:ssä. Voisi pitää kipinän ydinviivat yhtä tummina kuin ennen.
+- [Minor] sim.js, kuvaajan suora — hehkuhalo suoran alla on hento; pienellä pallo-merkin ympärillä halo ja rengas hieman sekoittuvat. Ei haittaa luettavuutta.
+- [Minor] sim.js, 1280 px — ennen/jälkeen-kuvassa canvasin oikeassa yläkulmassa näkyy pieni kaareva reunaviiva (todennäköisesti kuvakaappauksen/kuoren pyöristys); tarkista, ettei piirto vuoda canvasin reunan yli.
 
 ## Checked
-- Delta: inquiry.json task 3 `layout: figures` plus four option figures (opt-decay, opt-rise, opt-plateau, opt-zero; teacher-approved drawings).
-- Opened stage-tarkista-390-1 and -2: options stack as whole clickable rows with the graph under each text, the selected state is clear, and there is no clipping or overflow.
-- Opened open-tarkista-1280-1 and -2: the two-column grid, the wrong-answer feedback opening inside the card, the Vastaa row and the self-assessment rows below are intact.
-- Opened fig-8 and fig-10 at 390 px: axes, filled arrowheads and red curve are consistent with the chapter's graphs; each graph shows its case clearly.
-- Opened fig-row-1280 to confirm the figure beside text is unchanged. The feedback texts are unchanged apart from the figures.
+- Ennen/jälkeen-yhdistelmä (kaikki tilat: ilma, lasi 4 mm/400 cm², läpilyönti; 360, 390, 1280 px), fy6-13-koko-360.png, fy6-13-koko-1280.png, review/shots/fy6-13-sim-390.png.
+- Delta: vain sim.js:n piirtokoodi; tekstit, nimiöt ($+Q$, $-Q$, $\overline{E}$, $d$, $U_0$, $W$, akselit) ja paikat ovat ennallaan. Muita sivun kuvia ei avattu, koska diffi ei koske niitä.
+- Todettu: ei leikkautumista, päällekkäisyyksiä tai vaakavieritystä; nimiöiden ja akselien kontrasti säilyy; valkoreunaiset nuolenkärjet ja pehmeät varjot erottuvat vaalealla pohjalla; lämmin gradientti ei heikennä kontrastia.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

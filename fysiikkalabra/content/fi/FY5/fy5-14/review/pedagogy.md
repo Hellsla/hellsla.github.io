@@ -1,15 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 9565066f8405cb0d
+CONTENT-HASH: 01c53ad511310d23
 
 ## Blocking
-- none.
+(none)
 
 ## Polish
-- Carried over from the previous report, not touched in this round: the "pitkittainen" figure (lessons/FY5/fy5-14/figures.py:67, lesson.md:223, figures.json:5) still labels the sparse zone "harvennus" while text and glossary say harventuma. Change when the teacher approves the figure change.
+- lesson.md (sointi-kuvan aria-label) — "äänirauralla" — kirjoita "ääniraudalla".
+- inquiry.json `spektri` figure (fy5-14/spektri-tehtava) — y-akselin otsikko "korkeus" sekoittuu äänenkorkeuteen, jonka koko tehtävä erottaa piikin korkeudesta — nimeä "voimakkuus" tai "amplitudi" (capture fig-2); the description/answer gap is otherwise fine.
+- inquiry.json `tarkistus-2` / lesson.md "Äänen nopeuden määrittäminen" — LOPS-kokeellisuus "äänen nopeuden määrittäminen" on vain luettu ja yksi laskutehtävä; pienikin valinnainen mittausasetelma (kaiku tai kaksi mikrofonia, esimerkkiaineisto) toisi sen tekemiseksi.
+- exit-ticket.json — kumpikaan kysymys ei testaa tunnin ydintä (Doppler: kumpi liikkuu, miksi taajuus muuttuu); vaihda toinen kysymys Dopplerin laadulliseen kysymykseen (esim. kuljettaja vs. sivustakatsoja).
+- lesson.md "Dopplerin ilmiö, kun kuulija liikkuu" — lause "Dopplerin ilmiöllä mitataan nopeuksia: ultraäänilaite…" on irrallinen kappaleen lopussa; siirrä omaksi kappaleeksi tai poista.
 
 ## Checked
-- Diff is two edits in the "Tee itse FFT-kuvaaja" explain task (prompt and first criterion): "kolmen seuraavan piikin" / "ainakin kolmen muun piikin" became "muiden näkyvien piikkien (enintään kolme)".
-- The change fixes a real fit problem: the tuning fork has one peak and the example data has three overtones, so the old "at least three more peaks" criterion could not be met with the ääniraudan data. The new wording works for the fork (none) and the voice (three).
-- Prompt, model answer and criterion now agree (peak frequencies listed for both sounds, check of multiples, explanation by overtone strengths); the criterion stays observable and assesses what the question asks.
-- No number, unit, formula, activity type or answer changed; learning path, workload and goals stand as approved.
-- Finnish: "muiden näkyvien piikkien (enintään kolme)" is grammatical (genitive plural, partitive after the quantity); reading level fine.
+- Polku: pohdinta (ambulanssi) -> kertaus (valinn.) -> kaksi ennustetta -> sim -> kaksi koetta -> johtopäätös; ennuste 1 tarkentaa linjalla seisovan kuulijan, joten alun liukuva muutos ei ristiriidassa; alun kysymys vastataan teoriassa ja Palaa ennusteisiisi -kohdassa.
+- Ennusteiden palaute käyttää mallin arvoja vasta sitoutumisen jälkeen; väärien vaihtoehtojen palaute korjaa väärinkäsityksen (etäisyys vs. nopeus, kumpi liikkuu), ei vain toista vastausta.
+- Kokeet voivat kumota ennusteen: nopeudet 0/34/102 pakollisia, vakiot lukittu, fA:n pysyminen vakiona nähtävissä; aallonpituus mitataan.
+- Sim 1280 px: kuva, taajuusjana ja lukemat selkeät, teksti suljettujen laatikoiden takana; ei ylimääräistä tekstiä.
+- Huojunta- ja FFT-kuvaajat tarvitaan vastaamiseen, ovat luettavia 390 px:ssä; kuvaus ei paljasta vastausta.
+- Esimerkki porrastettu (7 vaihetta), symbolit ennen lukuja, yksikkömuunnos erikseen, järkevyystarkistus; ei toista harjoituksia.
+- Virheenetsintä ja siirtotehtävä (summeri ympyrässä) vaativat uuden soveltamisen; mistake-arvot (1929, 2012, 2000) ovat todellisia virheitä.
+- Selitystehtävien kriteerit havaittavia ja vastaavat kysymystä.
+- Suomi: termit glossaarin mukaiset, ei estäviä kielivirheitä. Työmäärä tiukka mutta ydinpolku on kohtuullinen, koska useat osat ovat valinnaisia.

@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8e7998dcffddb28f
+CONTENT-HASH: d0adac9f9c5840c1
 
 ## Blocking
 
 ## Polish
-- [Minor] fy3-1-stage-selita-390-3 — the new "Pysähdy ja mieti" box is a coloured box (shared component, not a lesson fault); it reads clearly at 390 px, no action.
+- [Minor] sim canvas, 390 px: the horizon and surface details are very pale on Jupiter and Kuu, as in the previous report. They are decoration only, so no action is needed.
 
 ## Checked
-batch delta review: three new Pysähdy ja mieti blocks judged in fy3-1-stage-selita-390-3 (390 px) and fy3-1-theory-1280-2 (1280 px); the box, its closed Vastaus, the table and the photo keep their layout; maths with units set in LaTeX, Finnish natural; answers (closed) read from the source.
+- Delta: only inquiry.json changed. One self-assessment criterion was removed from the "tulokset" task ("Erotin simulaation laskemat arvot mittauksista.") and one from the optional "Erota massa ja paino" task ("Erotan, että voimamittari mittaa painoa, ei massaa."). I read the remaining lists in the source. They are grammatical, parallel in voice, and have correct commas and closing brackets. The remaining text has no plain quantities, and $G = mg$, $G/m$ and $g$ are in LaTeX.
+- Contact sheet 1 (captures #1–#12): top-390, sim, figures 1–4, worked example, Pohdinta, Ennusta and Tutki. The layout survived, with nothing clipped or overflowing, and the Tutki task card and its self-assessment area show no sign of the change.
+- I did not open the criteria lists of the task cards at full size. The change is wording only, and the checks (layout at 360–1280 px, a11y and inquiry tests) are green.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

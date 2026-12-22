@@ -1,25 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 877fbf294b61c65a
+CONTENT-HASH: 5494cd46a6974451
 
-Round 6. Since the round-5 PASS (41028175406a58f6, commit c183fe06e), only the math layout has changed (`git diff c183fe06e HEAD`). Long formulas were split into `aligned` rows in four places: inquiry "Työ pinta-alasta" (the Järkevyys step), inquiry "Kirjoita koevastaus" (the model answer's check), and Sovella s9 c and s10 (the model answers and one criterion detail each). Everything else is as it was when it passed in round 5.
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- Carried from round 5, unchanged: in s8 b, Hyväksytään myös, a student who uses the accepted quadratic fit is still marked on the uncertainty criterion against extreme lines on $(t^2, s)$.
+- s5 c (reasonableness): the halving of the relative slope uncertainty holds only if the position-reading error stays the same; the model solution says so, the criterion text does not. Not blocking.
 
 ## Checked
-I recomputed every changed value with my own formulas:
-- **Työ pinta-alasta, Järkevyys:** $k = 3{,}0/0{,}040 = 75\,\text{N/m}$. Spreading $\tfrac12 \cdot 75\,\text{N/m}$ over both terms gives $\tfrac12 k(0{,}120)^2 - \tfrac12 k(0{,}040)^2 = 0{,}540 - 0{,}060 = 0{,}48\,\text{J}$, the same as the trapezoid value $6{,}0 \cdot 0{,}080 = 0{,}48\,\text{J}$. The minus sign is on the second row, where it belongs. The unit $\tfrac{\text{N}}{\text{m}}$ is now written $\text{N/m}$, which is the same unit. The comparison value $0{,}54\,\text{J}$ for the full $0$–$12\,\text{cm}$ is unchanged.
-- **Koevastaus:** the check $\tfrac12 \cdot 2{,}0 \cdot 6{,}0^2 = 36\,\text{m}$ is unchanged and equals the triangle area $\tfrac12 \cdot 6{,}0 \cdot 12 = 36\,\text{m}$.
-- **s9 c model answer:** $4{,}04 \cdot 1{,}50 - 0{,}003 = 6{,}057 \approx 6{,}06\,\text{s}^2$, so $T = 2{,}46 \approx 2{,}5\,\text{s}$. The −0,003 term is still there.
-- **s9 c criterion:** $4{,}04 \cdot 1{,}50 = 6{,}06$. As before, it leaves out the intercept, which does not change the value at the stated precision.
-- **s10 model answer:** $15{,}0 - 2{,}99 \cdot 6 = -2{,}94 \approx -2{,}9\,\text{m/s}$. The sign and the conclusion (the car would reverse, i.e. extrapolation beyond the model's range) are unchanged.
-- **s10 criterion:** $15{,}0 \cdot 2{,}0 + \tfrac12 \cdot 15{,}0 \cdot 5{,}0 = 30{,}0 + 37{,}5 = 67{,}5\,\text{m}$, unchanged.
+- Recomputed with own script: all numbers in the new or changed criteria of s1, s3, s4, s6, s7, s9 (and s10 and s8 by hand) match the data and the model solutions. Examples: Mira (13.96 ± 0.16) s, a ≈ −2.99 m/s², t = 7.0 s, 1.38 kg, 750 g, n = 1.06·10⁻³ mol, V0 = 1.77 ml, k, Δx = 0.61 cm, T² line (4.04, −0.003), g = 9.78 m/s², T = 2.46 s.
+- Part points sum to 15 in every task (s1 4+4+4+3, s10 5+6+4, s3 2+3+4+4+2, s4, s5, s6 3+4+4+4, s7 6+4+5, s8 5+6+4, s9 6+5+4). Significant figures in the criteria agree with the data. Numbers and points are identical across the three language versions.
 
-Other checks:
-- **Diff by character:** apart from the `aligned` markup, row breaks and the $\tfrac{\text{N}}{\text{m}} \to \text{N/m}$ notation, no digit, sign or unit changed.
-- **en and fi-easy:** they carry the same re-cut with the same values (decimal point in en).
-- **practice.py check:** OK.
-- **Content hash:** `units.py hash fy9-mittaaminen --lang fi` gave 877fbf294b61c65a at the start and at the end.
+## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+## Blocking
+None.
+## Polish
+None.
+## Checked
+Diff for fi: T = 2*pi*sqrt(L/g) with 1.50 m, 9.81 m/s2 gives 2.457 s, shown 2.46 s; m = 0.919 g/cm3 * 1500 cm3 = 1378.5 g, shown 1.38 kg. Formulas, numbers and units identical to before; only line breaks into aligned blocks.

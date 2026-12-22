@@ -84,7 +84,11 @@ new p5((p) => {
   const CX = (N) => G.x0 + (N - NMIN + 0.5) * cwid(), CY = (Z) => G.y1 - (Z - ZMIN + 0.5) * chgt();
   function chart(S) {
     const w = cwid(), h = chgt();
-    p.noStroke(); p.fill(...PAPERC); p.rect(G.x0, G.y0, G.x1 - G.x0, G.y1 - G.y0);
+    const cv = p.drawingContext;
+    cv.save(); const cs = cv.createLinearGradient(0, G.y1, 0, G.y1 + 6 * sk); cs.addColorStop(0, 'rgba(31,41,51,0.15)'); cs.addColorStop(1, 'rgba(31,41,51,0)');
+    cv.fillStyle = cs; cv.fillRect(G.x0 + 3 * sk, G.y1, G.x1 - G.x0 - 6 * sk, 6 * sk);                             // the chart's shadow on the page
+    const pg = cv.createLinearGradient(0, G.y0, 0, G.y1); pg.addColorStop(0, 'rgb(251,248,241)'); pg.addColorStop(0.5, `rgb(${PAPERC.join(',')})`); pg.addColorStop(1, 'rgb(238,232,218)');
+    cv.fillStyle = pg; cv.fillRect(G.x0, G.y0, G.x1 - G.x0, G.y1 - G.y0); cv.restore();
     p.stroke(...GRID); p.strokeWeight(1 * sk);
     for (let N = NMIN; N <= NMAX + 1; N++) p.line(G.x0 + (N - NMIN) * w, G.y0, G.x0 + (N - NMIN) * w, G.y1);
     for (let Z = ZMIN; Z <= ZMAX + 1; Z++) p.line(G.x0, G.y1 - (Z - ZMIN) * h, G.x1, G.y1 - (Z - ZMIN) * h);
@@ -93,7 +97,11 @@ new p5((p) => {
     const shownTo = anim ? anim.from : S.k;
     for (let i = 0; i <= shownTo; i++) {
       const [Z, A] = CHAIN[i], N = A - Z;
-      p.fill(...(i === CHAIN.length - 1 ? GOODC : PATHC)); p.stroke(...INKC); p.strokeWeight(1.2 * sk);
+      const c0 = i === CHAIN.length - 1 ? GOODC : PATHC, x = CX(N) - w / 2 + 1.5 * sk, y = CY(Z) - h / 2 + 1.5 * sk;
+      cv.save(); const vg = cv.createLinearGradient(0, y, 0, y + h - 3 * sk);                                     // a visited cell: a tile lit from above
+      vg.addColorStop(0, `rgb(${c0.map((v) => Math.round(v + (255 - v) * 0.45)).join(',')})`); vg.addColorStop(0.5, `rgb(${c0.join(',')})`); vg.addColorStop(1, `rgb(${c0.map((v) => Math.round(v * 0.86)).join(',')})`);
+      cv.fillStyle = vg; cv.beginPath(); cv.roundRect(x, y, w - 3 * sk, h - 3 * sk, 2 * sk); cv.fill(); cv.restore();
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(1.2 * sk);
       p.rect(CX(N) - w / 2 + 1.5 * sk, CY(Z) - h / 2 + 1.5 * sk, w - 3 * sk, h - 3 * sk, 2 * sk);
     }
     // arrows of the decays so far; the newest grows during the animation
@@ -105,7 +113,8 @@ new p5((p) => {
     }
     // the current cell, outlined
     const [Zc, Ac] = CHAIN[anim ? anim.from : S.k];
-    p.noFill(); p.stroke(...HEATC); p.strokeWeight(3 * sk); p.rect(CX(Ac - Zc) - w / 2 - 1, CY(Zc) - h / 2 - 1, w + 2, h + 2, 3 * sk);
+    p.noFill(); p.stroke(...HEATC, 60); p.strokeWeight(7 * sk); p.rect(CX(Ac - Zc) - w / 2 - 1, CY(Zc) - h / 2 - 1, w + 2, h + 2, 3 * sk);   // a glow round the outline
+    p.stroke(...HEATC); p.strokeWeight(3 * sk); p.rect(CX(Ac - Zc) - w / 2 - 1, CY(Zc) - h / 2 - 1, w + 2, h + 2, 3 * sk);
     // axes: Z rows with element symbols on the left, N ticks below
     for (let Z = ZMIN; Z <= ZMAX; Z++) if (Z % G.every === 0) lab('$' + Z + '\\ \\text{' + SYM[Z] + '}$', G.x0 - 6 * sk, CY(Z) + 0.36 * fh, 'r', INKC);
     p.stroke(...INKC); p.strokeWeight(2 * sk);
@@ -119,18 +128,29 @@ new p5((p) => {
     const from = anim ? CHAIN[anim.from] : null;
     const Z = from ? from[0] : S.Z, A = from ? from[1] : S.A;
     const showZ = anim && anim.t > 0.15 ? S.Z : Z, showA = anim && anim.t > 0.15 ? S.A : A;
+    const RN = 1.02 * G.r * sk * Math.sqrt(showA) + G.r * sk, cv = p.drawingContext;
+    cv.save(); cv.translate(G.cx, G.cy + RN + 7 * sk); cv.scale(1, 0.16);                                           // the nucleus's soft shadow under it
+    const ns = cv.createRadialGradient(0, 0, RN * 0.1, 0, 0, RN); ns.addColorStop(0, 'rgba(31,41,51,0.20)'); ns.addColorStop(1, 'rgba(31,41,51,0)');
+    cv.fillStyle = ns; cv.beginPath(); cv.arc(0, 0, RN, 0, 2 * Math.PI); cv.fill(); cv.restore();
     drawNucleus(G.cx, G.cy, showZ, showA - showZ, G.r * sk);
     lab('$' + nuc(S.Z, S.A) + '$', G.cx, G.symY, 'c', INKC, 1.6);
     if (anim && anim.t > 0.15) {
       const u = ease((anim.t - 0.15) / 0.85), R0 = 1.02 * G.r * sk * Math.sqrt(A) + 4 * sk, d = R0 + u * 90 * sk, a = -0.75;
       const x = G.cx + d * Math.cos(a), y = G.cy + d * Math.sin(a);
+      const trail = (ang, col) => {   // a short fading trail behind an emitted particle
+        const x1 = G.cx + d * Math.cos(ang), y1 = G.cy + d * Math.sin(ang), d0 = Math.max(R0, d - 34 * sk), x0 = G.cx + d0 * Math.cos(ang), y0 = G.cy + d0 * Math.sin(ang);
+        cv.save(); const tg = cv.createLinearGradient(x1, y1, x0, y0); tg.addColorStop(0, `rgba(${col.join(',')},${0.5 * (1 - u)})`); tg.addColorStop(1, `rgba(${col.join(',')},0)`);
+        cv.strokeStyle = tg; cv.lineWidth = 5 * sk; cv.lineCap = 'round'; cv.beginPath(); cv.moveTo(x1, y1); cv.lineTo(x0, y0); cv.stroke(); cv.restore();
+      };
+      trail(a, from[2] === 1 ? ALPHAC : BETAC);
       if (from[2] === 1) {
         const s = G.r * sk * 1.25;
-        [[-1, -1, PROT], [1, -1, NEUT], [-1, 1, NEUT], [1, 1, PROT]].forEach(([i, j, col]) => { p.fill(...col); p.stroke(...INKC); p.strokeWeight(1.2 * sk); p.circle(x + i * s, y + j * s, 2.4 * G.r * sk); });
+        [[-1, -1, PROT], [1, -1, NEUT], [-1, 1, NEUT], [1, 1, PROT]].forEach(([i, j, col]) => ball(x + i * s, y + j * s, 1.2 * G.r * sk, col, INKC, 1.2 * sk));
       } else {
-        p.fill(...BETAC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(x, y, 10 * sk);
+        ball(x, y, 5 * sk, BETAC, [255, 255, 255], 2 * sk);
         const b = 0.6, xb = G.cx + d * Math.cos(b), yb = G.cy + d * Math.sin(b);
-        p.fill(255); p.stroke(...MUTEDC); p.strokeWeight(1.8 * sk); p.circle(xb, yb, 8 * sk);
+        trail(b, MUTEDC);
+        ball(xb, yb, 4 * sk, [255, 255, 255], MUTEDC, 1.8 * sk);
       }
     }
   }
@@ -140,11 +160,15 @@ new p5((p) => {
     const kinds = []; for (let i = 0; i < A; i++) kinds.push(i);
     kinds.sort((a, b) => rnd(a) - rnd(b));
     const isP = new Array(A).fill(false); for (let i = 0; i < Z; i++) isP[kinds[i]] = true;
-    p.stroke(...INKC); p.strokeWeight(0.9 * sk);
     for (let i = A - 1; i >= 0; i--) {
       const rr = 1.02 * r * Math.sqrt(i + 0.5);
-      p.fill(...(isP[i] ? PROT : NEUT)); p.circle(cx + rr * Math.cos(i * g), cy + rr * Math.sin(i * g), 2 * r);
+      ball(cx + rr * Math.cos(i * g), cy + rr * Math.sin(i * g), r, isP[i] ? PROT : NEUT, INKC, 0.9 * sk);
     }
+  }
+  function ball(x, y, r, col, edge, ew) {   // a sphere lit from the upper left, with the same outline as before
+    const c = p.drawingContext, g = c.createRadialGradient(x - 0.35 * r, y - 0.35 * r, 0.1 * r, x, y, r);
+    g.addColorStop(0, `rgb(${col.map((v) => Math.round(v + (255 - v) * 0.6)).join(',')})`); g.addColorStop(0.6, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((v) => Math.round(v * 0.8)).join(',')})`);
+    c.save(); c.fillStyle = g; c.strokeStyle = `rgb(${edge.join(',')})`; c.lineWidth = ew; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
   }
   const rnd = (k) => { const v = Math.sin(k * 12.9898 + 78.233) * 43758.5453; return v - Math.floor(v); };
   const ease = (t) => t * t * (3 - 2 * t);
@@ -153,8 +177,9 @@ new p5((p) => {
     const L = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / L, uy = (y2 - y1) / L, sh = 4 * sk;
     const xa = x1 + ux * sh, ya = y1 + uy * sh, xe = x1 + (x2 - x1) * u - ux * sh, ye = y1 + (y2 - y1) * u - uy * sh;
     const head = 7 * sk;
+    p.stroke(255, 255, 255, 210); p.strokeWeight(5 * sk); p.line(xa, ya, xe - ux * head * 0.8, ye - uy * head * 0.8);                // on a white edge
     p.stroke(...col); p.strokeWeight(2.5 * sk); p.line(xa, ya, xe - ux * head * 0.8, ye - uy * head * 0.8);
-    p.noStroke(); p.fill(...col);
+    p.stroke(255, 255, 255, 210); p.strokeWeight(1.2 * sk); p.fill(...col);
     p.triangle(xe, ye, xe - ux * head - uy * head * 0.55, ye - uy * head + ux * head * 0.55, xe - ux * head + uy * head * 0.55, ye - uy * head - ux * head * 0.55);
   }
 

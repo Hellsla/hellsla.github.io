@@ -86,7 +86,7 @@ new p5((p) => {
     window.simState.narrow = narrow;
     if (p.__H !== G.H) { p.__H = G.H; p.resizeCanvas(600, G.H); setTimeout(() => p.redraw(), 0); return; }
     labels = [];
-    p.background(255);
+    backdrop();
     circuit(P, S, Icell, RsCell);
     graph(P, S, mine, F);
     window.simState.labels = labels;
@@ -95,28 +95,56 @@ new p5((p) => {
   // ---- the circuit ----
   const X = (x) => G.ox + x * G.s, Y = (y) => G.oy + y * G.s;
   const LX = 80, RX = 262, T = 62, B = 356, BT = 96, BB = 326, VX = 176, VY = 211, AX = 215, LOADY = 252, SWY = 128;
+  // the bench under the circuit (warm, lit from above, darker towards the edges) and a white card under the graph; the
+  // card's soft shadow is three pale outlines (no canvas blur: light on a phone)
+  function backdrop() {
+    const c = p.drawingContext;
+    c.save(); const bg = c.createLinearGradient(0, 0, 0, G.H); bg.addColorStop(0, 'rgb(246,241,230)'); bg.addColorStop(1, 'rgb(255,255,255)');
+    c.fillStyle = bg; c.fillRect(0, 0, 600, G.H);
+    const vg = c.createRadialGradient(300, G.H * 0.42, 60, 300, G.H * 0.5, Math.max(420, G.H * 0.8));
+    vg.addColorStop(0, 'rgba(255,255,255,0)'); vg.addColorStop(1, 'rgba(126,104,66,0.13)'); c.fillStyle = vg; c.fillRect(0, 0, 600, G.H); c.restore();
+    const cd = G.sep === 'v' ? [308, 10, 284, 380] : [8, G.gy1 - 52, 584, G.H - (G.gy1 - 52) - 8];
+    p.noFill(); for (const [w, a] of [[7, 7], [4, 10], [1.5, 16]]) { p.stroke(31, 41, 51, a); p.strokeWeight(w * sk); p.rect(cd[0], cd[1] + 1, cd[2], cd[3], 10 * sk); }
+    p.noStroke(); p.fill(255); p.rect(...cd, 10 * sk);
+  }
   function wire(pts, w) {
-    p.noFill(); p.stroke(...INKC); p.strokeWeight((w || 2.5) * sk); p.beginShape();
-    for (const [x, y] of pts) p.vertex(X(x), Y(y));
-    p.endShape();
+    const line = (d) => { p.beginShape(); for (const [x, y] of pts) p.vertex(X(x) + d * sk, Y(y) + d * sk); p.endShape(); };
+    p.noFill(); p.strokeJoin(p.ROUND);
+    p.stroke(31, 41, 51, 9); p.strokeWeight(((w || 2.5) + 5) * sk); line(3); p.stroke(31, 41, 51, 16); p.strokeWeight(((w || 2.5) + 2) * sk); line(2.2);   // a soft shadow on the bench
+    p.stroke(...INKC); p.strokeWeight((w || 2.5) * sk); line(0);
+  }
+  // a small lit ball (a moving charge, a marked point): a white edge, a radial shade of its colour
+  function ball(x, y, d, col) {
+    const c = p.drawingContext, r = d / 2, g = c.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);
+    g.addColorStop(0, `rgb(${col.map((u) => Math.round(u + (255 - u) * 0.55)).join(',')})`); g.addColorStop(0.6, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((u) => Math.round(u * 0.72)).join(',')})`);
+    c.save(); c.fillStyle = 'rgba(255,255,255,0.95)'; c.beginPath(); c.arc(x, y, r + 1.1 * sk, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
   }
   function plates(x, y) {                                   // long thin plate (+) above, short thick (−) below
     p.noStroke(); p.fill(...INKC);
     p.rect(X(x - 16), Y(y - 6), 32 * G.s, 3 * G.s); p.rect(X(x - 8), Y(y + 3), 16 * G.s, 6 * G.s);
   }
   function rs(x, y, h, glow) {                              // an internal resistance, glowing with its power
-    if (glow > 0.01) {
-      p.noStroke();
-      for (let r = 3; r >= 1; r--) { p.fill(...HEATL, 60 * glow); p.rect(X(x - 9 - 4 * r), Y(y - h / 2 - 4 * r), (18 + 8 * r) * G.s, (h + 8 * r) * G.s, 6); }
+    const c = p.drawingContext;
+    if (glow > 0.01) {                                      // the glow reaches as far as before; it now fades smoothly
+      c.save(); c.translate(X(x), Y(y)); c.scale((18 + 24) / (h + 24), 1); const rr = (h + 24) / 2 * G.s, hg = c.createRadialGradient(0, 0, rr * 0.3, 0, 0, rr);
+      hg.addColorStop(0, `rgba(255,206,130,${0.8 * glow})`); hg.addColorStop(0.6, `rgba(${HEATL.join(',')},${0.5 * glow})`); hg.addColorStop(1, `rgba(${HEATL.join(',')},0)`);
+      c.fillStyle = hg; c.beginPath(); c.arc(0, 0, rr, 0, 2 * Math.PI); c.fill(); c.restore();
     }
-    p.stroke(...INKC); p.strokeWeight(2.5 * sk);
-    p.fill(255 - 23 * glow, 255 - 63 * glow, 255 - 135 * glow);
+    const base = [255 - 23 * glow, 255 - 63 * glow, 255 - 135 * glow], rg = c.createLinearGradient(X(x - 9), 0, X(x + 9), 0);   // the same fill as before in the middle, lit from the left
+    rg.addColorStop(0, `rgb(${base.map((u) => Math.round(u + (255 - u) * 0.6)).join(',')})`); rg.addColorStop(0.5, `rgb(${base.map(Math.round).join(',')})`); rg.addColorStop(1, `rgb(${base.map((u) => Math.round(u * 0.87)).join(',')})`);
+    c.save(); c.fillStyle = rg; c.fillRect(X(x - 9), Y(y - h / 2), 18 * G.s, h * G.s); c.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk);
     p.rect(X(x - 9), Y(y - h / 2), 18 * G.s, h * G.s);
   }
   function circuit(P, S, Icell, RsCell) {
     const glow = Math.min(1, RsCell * Icell * Icell / 1.5);
     // the battery outline
-    p.fill(...GLASSC); p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk);
+    { const c = p.drawingContext; c.save();                                                                    // the battery's case: pale glass lit from the upper left, a soft shadow on the bench
+      for (const [d, al] of [[6, 0.04], [4, 0.06], [2, 0.08]]) { c.fillStyle = `rgba(31,41,51,${al})`; c.beginPath(); c.roundRect(X(24) + d * 0.6 * sk, Y(BT) + d * sk, 112 * G.s, (BB - BT) * G.s, 8); c.fill(); }
+      const cg = c.createLinearGradient(X(24), Y(BT), X(136), Y(BB)); cg.addColorStop(0, 'rgb(250,252,253)'); cg.addColorStop(0.5, `rgb(${GLASSC.join(',')})`); cg.addColorStop(1, 'rgb(222,233,240)');
+      c.fillStyle = cg; c.beginPath(); c.roundRect(X(24), Y(BT), 112 * G.s, (BB - BT) * G.s, 8); c.fill(); c.restore(); }
+    p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk);
     p.drawingContext.setLineDash([6 * sk, 5 * sk]); p.rect(X(24), Y(BT), 112 * G.s, (BB - BT) * G.s, 8); p.drawingContext.setLineDash([]);
     if (P.cells === 'rinnan') {
       const xl = 52, xr = 108;
@@ -143,8 +171,11 @@ new p5((p) => {
     wire([[LX, BT], [LX, T], [RX, T], [RX, SWY - 20]]);
     wire([[RX, SWY + 20], [RX, B], [LX, B], [LX, BB]]);
     p.noStroke(); p.fill(...INKC); p.circle(X(RX), Y(SWY - 20), 7 * sk); p.circle(X(RX), Y(SWY + 20), 7 * sk);
+    p.strokeCap(p.ROUND);
+    if (!closed) { p.stroke(31, 41, 51, 20); p.strokeWeight(5 * sk); p.line(X(RX) + 2.2 * sk, Y(SWY + 20) + 2.2 * sk, X(RX - 24) + 2.2 * sk, Y(SWY - 12) + 2.2 * sk); }
     p.stroke(...INKC); p.strokeWeight(2.5 * sk);
     if (closed) p.line(X(RX), Y(SWY + 20), X(RX), Y(SWY - 20)); else p.line(X(RX), Y(SWY + 20), X(RX - 24), Y(SWY - 12));
+    p.strokeCap(p.ROUND);
     // terminals
     for (const y of [BT, BB]) { p.fill(255); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(X(LX), Y(y), 10 * sk); }
     lab('$+$', X(LX - 10), Y(BT - 12) + fs * 0.35, 'r');
@@ -154,18 +185,22 @@ new p5((p) => {
       const path = [[LX, BT], [LX, T], [RX, T], [RX, B], [LX, B], [LX, BB]];
       const segs = []; let tot = 0;
       for (let i = 1; i < path.length; i++) { const d = Math.hypot(path[i][0] - path[i - 1][0], path[i][1] - path[i - 1][1]); segs.push(d); tot += d; }
-      p.noStroke(); p.fill(...CUR);
       for (let q = (phase % 26 + 26) % 26; q < tot; q += 26) {
         let r = q, i = 0; while (i < segs.length - 1 && r > segs[i]) { r -= segs[i]; i++; }
         const f = r / segs[i], x = path[i][0] + (path[i + 1][0] - path[i][0]) * f, y = path[i][1] + (path[i + 1][1] - path[i][1]) * f;
         if (y < T + 2 && Math.abs(x - AX) < 22) continue;                    // inside the ammeter
         if (x > RX - 2 && Math.abs(y - LOADY) < 34) continue;                // inside the load
-        p.circle(X(x), Y(y), 7 * sk);
+        ball(X(x), Y(y), 7 * sk, CUR);
       }
-      p.fill(...CUR); p.triangle(X(RX), Y(196), X(RX - 8), Y(178), X(RX + 8), Y(178));
+      p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 240); p.strokeWeight(3 * sk); p.fill(...CUR);
+      p.quad(X(RX), Y(196), X(RX - 8), Y(178), X(RX), Y(181.5), X(RX + 8), Y(178)); p.strokeJoin(p.MITER);
     }
     // the load: an adjustable resistor (a rectangle crossed by an arrow)
-    p.fill(255); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(X(RX - 11), Y(LOADY - 30), 22 * G.s, 60 * G.s);
+    { const c = p.drawingContext, lg = c.createLinearGradient(X(RX - 11), 0, X(RX + 11), 0);                   // a ceramic body lit from the left, its shadow on the bench
+      lg.addColorStop(0, 'rgb(255,255,255)'); lg.addColorStop(0.45, 'rgb(246,243,236)'); lg.addColorStop(1, 'rgb(214,208,194)');
+      c.save(); c.fillStyle = 'rgba(31,41,51,0.13)'; c.fillRect(X(RX - 11) + 2.5 * sk, Y(LOADY - 30) + 3 * sk, 22 * G.s, 60 * G.s);
+      c.fillStyle = lg; c.fillRect(X(RX - 11), Y(LOADY - 30), 22 * G.s, 60 * G.s); c.restore(); }
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(X(RX - 11), Y(LOADY - 30), 22 * G.s, 60 * G.s);
     p.strokeWeight(2 * sk); p.line(X(RX - 22), Y(LOADY + 30), X(RX + 16), Y(LOADY - 28));
     p.noStroke(); p.fill(...INKC); p.triangle(X(RX + 21), Y(LOADY - 36), X(RX + 9), Y(LOADY - 30), X(RX + 17), Y(LOADY - 22));
     lab(__('lbl_r', { r: tx(P.R, 1) }), X(RX - 16), Y(LOADY + 52) + fs * 0.35, 'r');
@@ -176,11 +211,14 @@ new p5((p) => {
     wire([[VX, T], [VX, VY - 18]], 2); wire([[VX, VY + 18], [VX, B]], 2);
     meter(VX, VY, '$\\text{V}$');
     lab(__('lbl_u', { u: tx(S.U, 3) }), X(VX), Y(VY - 38) + fs * 0.35, 'c', POT, true);
-    p.stroke(220); p.strokeWeight(1);
-    if (G.sep === 'v') p.line(300, 8, 300, 392); else p.line(8, G.gy1 - 60, 592, G.gy1 - 60);
   }
   function meter(cx, cy, letter) {
-    p.fill(255); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(X(cx), Y(cy), 36 * G.s);
+    const c = p.drawingContext, r = 18 * G.s, mg = c.createRadialGradient(X(cx) - r * 0.35, Y(cy) - r * 0.4, r * 0.1, X(cx), Y(cy), r);   // a round dial lit from the upper left, its shadow on the bench
+    mg.addColorStop(0, 'rgb(255,255,255)'); mg.addColorStop(0.7, 'rgb(250,250,249)'); mg.addColorStop(1, 'rgb(222,226,231)');
+    c.save(); c.fillStyle = 'rgba(31,41,51,0.08)'; c.beginPath(); c.arc(X(cx) + 2.5 * sk, Y(cy) + 4 * sk, r + 2.5 * sk, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = 'rgba(31,41,51,0.12)'; c.beginPath(); c.arc(X(cx) + 1.5 * sk, Y(cy) + 2.5 * sk, r + 1 * sk, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = mg; c.beginPath(); c.arc(X(cx), Y(cy), r, 0, 2 * Math.PI); c.fill(); c.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.circle(X(cx), Y(cy), 36 * G.s);
     lab(letter, X(cx), Y(cy) + fs * 0.35, 'c');
   }
 
@@ -212,8 +250,11 @@ new p5((p) => {
       p.line(GX(i0), GY(u0), GX(iEnd), GY(Math.max(0, Math.min(Umax, F.a + F.b * iEnd))));
       p.drawingContext.setLineDash([]);
     }
-    for (const m of mine) if (m.I <= Imax && m.U <= Umax) { p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(GX(m.I), GY(m.U), 12 * sk); }
-    if (S.I <= Imax && S.U <= Umax) { p.fill(...CUR); p.stroke(255); p.strokeWeight(2 * sk); p.circle(GX(S.I), GY(S.U), 15 * sk); }
+    for (const m of mine) if (m.I <= Imax && m.U <= Umax) { p.noStroke(); p.fill(31, 41, 51, 40); p.circle(GX(m.I) + 1 * sk, GY(m.U) + 1.6 * sk, 14 * sk); p.fill(...INKC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(GX(m.I), GY(m.U), 12 * sk); }
+    if (S.I <= Imax && S.U <= Umax) {                                   // the present reading: a halo, a lit ball on a white edge
+      p.noStroke(); p.fill(...CUR, 40); p.circle(GX(S.I), GY(S.U), 27 * sk);
+      p.fill(255); p.circle(GX(S.I), GY(S.U), 19 * sk); ball(GX(S.I), GY(S.U), 15 * sk, CUR);
+    }
   }
 
   // every canvas text: its box pushed to simState.labels (canvas coordinates); bg puts a white box under it

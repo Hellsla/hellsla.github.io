@@ -1,12 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: a17583bef5e19653
+CONTENT-HASH: 381dfd440b09041d
+
+(one line: delta review of s2 d, s3 c, s4 c under B 312; the rest not re-judged)
 
 ## Blocking
 None.
 
 ## Polish
-- Round-1 Polish items still open (none blocks): "Teoriatiivistelmässä" should read "luvun Teoria osassa"; s3 a names the three transfer modes; s4 a hint 1 typo "mistä suureesta".
+- s2 d and s4 c: the merged criterion holds several observations for 2 points. Split of points inside it (for example 1 for the observation, 1 for the cause) is not stated; a student can still self-assess, but a short note would help.
+- s3 c reasonableness: the model comparison (open mug, about ten minutes) is given as one example only; the "any justified comparison" wording keeps it fair and not circular.
+- fi-easy: sentences are short and readable; the long criterion in s2 d keeps one idea per sentence.
 
 ## Checked
-- Round 2 change: the "Vastauksen tarkkuus" sentence on exact quantities. It is correct and clear for the level: integer formula coefficients (the 2 in a = 2s/t²), counted numbers and conversion factors (1 h = 3600 s) do not limit significant figures, and the example ties to the symbol-first section above it. No new term and no jump.
-- Nothing else in the unit changed since the round-1 PASS; the verdict stands. The Sovella tasks, test items and exam-rules text were not re-read.
+- s2 d (3 p): the intercept observation and its cause are one 2-point criterion, followed by the conclusion criterion. Gradable, no circularity: the observation is read from the graph and the cause explained.
+- s3 c (4 p): the new reasonableness criterion asks for a justified comparison, not a fixed number, so it is fair and checkable by the student. The earlier criteria are unchanged.
+- s4 c (3 p): the uncertainty is folded into the error-source criterion; measures stay a separate criterion. Clear and gradable.
+- Points sum to 15 per task as stated by the caller (not re-counted).

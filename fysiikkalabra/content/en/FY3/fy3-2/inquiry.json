@@ -425,7 +425,7 @@
         "I use units correctly: work in joules, power in watts.",
         "I connect the reasoning to the lift: the same load and height, a shorter time."
       ],
-      "model": "The lifting force of the lift is equal to the weight of the load, and the distance is the lifting height. The work $W = Fs = Gh$ depends only on these, not on how long the lift takes. A faster lift does the same work in a shorter time, so its power $P = W/t$ is greater; for example, a lift that is twice as fast needs twice the power. Work is measured in joules and power in watts, $1\\,\\text{W} = 1\\,\\text{J/s}$.",
+      "model": "When the lift rises at a constant speed, its lifting force is equal to the weight of the load, and the distance is the lifting height. The work $W = Fs = Gh$ depends only on these, not on how long the lift takes. A faster lift does the same work in a shorter time, so its power $P = W/t$ is greater; for example, a lift that is twice as fast needs twice the power. Work is measured in joules and power in watts, $1\\,\\text{W} = 1\\,\\text{J/s}$.",
       "optional": true
     },
     {

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0ea0e18f925c92b3
+CONTENT-HASH: bf4fde7dad987c82
 
 ## Blocking
 (none)
@@ -8,8 +8,7 @@ CONTENT-HASH: 0ea0e18f925c92b3
 (none)
 
 ## Checked
-- Delta (new illustrations as pictures, sim note under the canvas removed): fy7-4-intro-1280, contact-1 (top, figures 1-6, example and stages at 390 px), fig-3-390, fig-5-390, fig-6-390, sim-390, sim-1280.
-- Opening illustration reads clearly (speaker and fan, no text); figures keep labels in KaTeX, vector colours consistent (force red, current violet, field green). Removal of the sim note leaves the readout and the closed boxes with the visible lead intact; no clipping or overflow seen.
+- Delta (English page; only the two options of the "Wire in the field" select changed). Opened sim-390 and sim-1280: the select shows "5.0 cm" with a decimal point, matching the readout line "l = 5.0 cm" and the balance display; no clipping, overlap or overflow at 390 or 1280; labels, S/N, B, alpha, controls and layout unchanged from the passed version.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

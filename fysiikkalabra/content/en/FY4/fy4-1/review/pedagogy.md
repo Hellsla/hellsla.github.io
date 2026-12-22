@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 696b0ea8be3892f6
+CONTENT-HASH: a2046d1eed3fb05f
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json `data` task (answer 1.5, tolerance 0.03) — the end point is read from a graph with 5 m grid lines, and the solution itself says "to about a metre"; reading 18.5 m gives 1.44 m/s and is marked wrong. Widen to about 0.1 or give the end point.
-- inquiry.json `siirto` and check-2 — both repeat the worked example's two-point velocity then position structure; vary the situation (e.g. a negative velocity or unknown time) so the transfer task is not a re-run.
-- lesson.md highway-light-trails photo — decorative, tied to no idea in the text (streaks are not a uniform-motion graph); either use it for a question (what do equal streak lengths mean?) or drop it.
-- lesson.md formula `v_\text{k}` — the subscript is Finnish (keskinopeus) and unexplained in English; fine in fi, name it or use $\bar v$ in the en version.
-- inquiry.json pred-1 feedback quotes model values (40 m at 10 s) before the experiment is run; acceptable after commitment, but it nearly reveals exp-1's numeric answer (4.0 m/s).
+- pred-1: the last option ("equally steep, but B reaches higher") contradicts itself, so a student can discard it without any physics. Make it a real misconception, e.g. "the lines end at the same height, because both carts run the same time".
+- check-3, criterion 4 ("distance and displacement in kilometres") assesses nothing the question asks. Replace it with one on the sign: a falling line means a negative velocity.
+- The hero shows a lake loop, but the hook and the retrieval item use a ride to the shop and back. Both give distance 4 km and displacement 0, so the link is easy to follow. Say "around the lake" in the hook, or caption the hero, so the picture matches the text.
+- Workload: three experiments, two interpret tasks, a Find-the-error item, a transfer task and three checks come to well over an hour for a bridge lesson. Consider making `data` or `edestakainen` optional, since the lesson text and the exit ticket cover the back-and-forth case.
+- exp-1 and exp-2 show a table, but the student must work out the velocity of cart A from the table. Say once in the prompt that "x_B" is the second cart, so cart C or D is not confused with it.
 
 ## Checked
-- Path from FY1 prerequisites to slot goals (uniform motion, graphs, vector notation); hook answered in reflect and check-3.
-- Three predictions each refutable by its experiment (sim gives values the student computes); wrong-option feedback repairs the misconception (slope vs position, sign as direction).
-- exp-3 sign and exp-2 parallel lines are real insight; data and back-and-forth tasks cover graph fitting and zero average velocity.
-- Worked example: seven stages, one step each; figures (contact sheet #1-#12) legible, colour paired with dash/labels.
-- Simulation at 390 px: text behind Käyttöohje/Mallin oletukset/Laskennan selitys, lead short.
-- Exit ticket tests sign, slope and distance versus displacement. Workload about one lesson.
-- Exercises not judged here; wide 1280 px captures not opened.
+- Learning path: the goals (uniform motion, graphs from data, vector notation) are all met. The robot data task has a fitted line and a slope read from far-apart points. Case 4 separates displacement from distance, so the lesson bridges FY1 without re-teaching it.
+- Predictions: three, each with four options whose feedback repairs a named misconception only after the student commits. Each experiment can refute its prediction: the table and graph show the carts' positions, and the student calculates the velocities from them. The option figures in pred-1 show graphs without disclosing the answer.
+- Variable control: case locked, only t varied. Model values are called model values, and the model box states the simplifications.
+- Retrieval (pr-nopeus): its distractors are the real errors (leg only, the app's 0, km per min).
+- Staged worked example: seven steps. The Reasonableness step checks the result independently. The opening graph, the fitted-line figure and the sim capture at 390 and 1280 px are legible. The sim keeps its text behind the closed boxes and sits beside the experiment on a wide screen.
+- Exit ticket and checks: concept, calculation and explain, with observable criteria and a model answer. Finnish glossary terms are used consistently. Phone use is fine in the captures I opened (hero, fig-2, lab at 1280).
+- Opened: the packet, fig-1, fig-2 and the lab-1280 captures. The hash matched at the start and at the end.

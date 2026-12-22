@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0da2e0d99ad8f539
+CONTENT-HASH: 230780a5ad8778eb
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] fy5-9-sim-1280 — the fullscreen button covers the right end of the counter "n = 0" at the top right of the graph panel (also before the change) — move the counter left or make room for the button.
 
 ## Checked
-- Delta (teacher-figure, wording): opened top-390, intro-1280, fig-1-390 (new hero: living room, grandfather clock, child in a spring door-bouncer; flat style, subject in the middle third, no text, reads at 390 and 1280 px, layout beside "Tällä tunnilla opit" intact).
-- Opened fig-2-390 (new jousi picture with LaTeX overlay labels): force red, acceleration orange, velocity blue, labels $x=A$, $x=-A$, $x=0$ unclipped and not overlapping the picture; both arrows left at $x=A$, right at $x=-A$, $F=0$, $a=0$ in the middle: consistent with the aria-label.
-- inquiry.json feedback (Tutki/Ennusta choice about the 100-fold uncertainty): read in Finnish; natural, units in LaTeX ($0{,}2\,\text{s}$), the correction ("kymmenkertainen, ei satakertainen") is clear and gives nothing away. No other layout change in the diff.
+- Delta (simulation code, comments): fy5-9-sim-1280, fy5-9-sim-t50-390, and the before/after sheet docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-9-ennen-jalkeen.png (360/390/1280 px, spring and pendulum states).
+- The after state keeps the colours (force red, velocity blue, acceleration orange), LaTeX labels, axes with units, the energy bar, and the period marker T. The layout survived at every width.
+- I did not reopen the figures and text sections: the diff does not change them and the previous report covers them.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5a33f2602de40ca3
+CONTENT-HASH: 7c0f41b4b2b8c452
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] lesson.md, Todellinen kantaverkko on kolmivaiheinen — "Tässä $P$ on siirrettävä pätöteho (W)" etc. give units as plain bracketed symbols, as the rest of the chapter does; consistent, no change needed unless the teacher wants $(\text{W})$ as maths.
-- [Minor] lesson.md, Tiivistelmä — the summary bullet now carries the formula inline; it was not opened in a capture (closed box), so its rendering is untested.
+- [Minor] none from this change.
 
 ## Checked
-- Delta round 2. Opened fy7-8-theory-1280-2 (figures around the grid and charger, layout survived), fy7-8-theory-1280-3 (simple model formula blocks, graph, Pysähdy ja mieti) and fy7-8-theory-1280-4 (new three-phase subsection).
-- New display formula P = \sqrt{3}\,UI\cos\varphi renders cleanly, centred, symbols named in the next paragraph, no red source; "$1{,}73$-kertaisen" hyphen break is acceptable.
-- Order is principle (pääjännite named) then equation then symbols then interpretation; paragraphs are short and Finnish reads naturally in Selkeä suomi (term "pääjännite" explained where it first appears).
-- Not reopened: unchanged exercises, solutions, other stages.
+- Delta (sim.js drawing only). Opened sim-390 and sim-1280 of this language; extra-fy7-8-jalkeen 20kV-mahdoton-390, 50kV-50MW-100km-390, 110kV-500MW-300km-1280, alku-400kV-390 and ennen 20kV-mahdoton-390 (Finnish page, shared).
+- Labels, values and layout identical to before; only gradients, clouds, hills, shadows, glow and bar shading were added.
+- Loss state: conductor glow and shimmer still grow with the loss share; windows light with the delivered share; green, orange and red keep their meanings and the new gradients do not weaken the contrast of any label.
+- Heat-loss bar and delivered bar remain readable at 390 px (the 1,50 MW bar is a thin ink line, as before).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

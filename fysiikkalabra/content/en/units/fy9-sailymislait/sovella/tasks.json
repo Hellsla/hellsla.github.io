@@ -1205,7 +1205,7 @@
         {
           "id": "d",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "In a real kick the ball rises to a maximum height of $6.5\\,\\text{m}$. Calculate the work done by air resistance and the mean magnitude of air resistance during the rise. What happens to the energy?",
           "hints": [
             "To what height would the ball rise without air resistance? What does the difference from the real height mean for the energy?",
@@ -1246,6 +1246,11 @@
               "text": "Explains that the mechanical energy is about $19\\,\\%$ lower than without air resistance. It has become internal energy of the air and the ball, which is transferred to the surroundings as heat.",
               "tag": "concept",
               "points": 1
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The real height $6.5\\,\\text{m}$ is lower than the $8.0\\,\\text{m}$ reached without air resistance, and the work is negative. The drag force $1.0\\,\\text{N}$ is small compared with the weight $mg \\approx 4.2\\,\\text{N}$."
             }
           ]
         }

@@ -1,22 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e0518edd92ad5453
+CONTENT-HASH: 9cb0de34f923201f
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json pred-2, option "Koko kuutio ... imee vettä" — the distractor's feedback repairs it with force balance but never says that wood's absorption does not change the displaced-volume argument; one clause would help. Low priority.
-- inquiry.json johtopaatos criteria 3 — "omalla mittauksella perusteltuna (männyllä, jäällä)" assumes the student recorded ice; exp-2 intro asks for pine, ice, aluminium, so fine, but min is 3: say "ainakin kahdella aineella".
-- lesson.md "Uppoaa, kelluu tai nousee" — the paragraph with the stop-and-think (`pysahdy`) comes after the figure only; consider a short pause on the floating case too (the figure already shows it). Taste.
-- exit-ticket.json 3 — "noin 10 %" is a good transfer, but the sea-water density is introduced only in the formula section; fine, but name it as a table value in the question.
+- Teräs uppoaa, 1280 px: sininen nopeusnuoli kulkee astian pohjan ja työpöydän läpi ja jatkuu kuvan reunan yli, ja nuolen kärki ja tunnus jäävät pois kuvasta. Nuolen pituus voisi rajautua astian sisään. Tämä on piirtotapa, ei fysiikkaa, ja nuolen suuruus on lukemissa.
+- Jää, pidetty, 390 px: jääkuutio on vaaleansininen sinisessä vedessä ja erottuu vain reunaviivasta ja kiillosta. Se riittää, koska kuutio on tangon päässä, mutta hieman voimakkaampi reuna auttaisi pienellä näytöllä.
+- Elohopea: harmaa neste ja tumma teräskuutio erottuvat toisistaan, ja pinnan yläpuolinen osa näkyy selvästi. Materiaalin sävy ei kerro mitään yksin, koska aine näkyy myös valikossa ja lukemissa.
 
 ## Checked
-- Path: prior fy4-6, paine and tiheys retrieved (optional, via the same phenomenon); the hook's Miksi (ship vs steel ball) is answered in "Miksi teräslaiva kelluu?" and the exit ticket; nothing beyond the slot's goals (liquids, air, floating, partly submerged).
-- Predictions are committed before evidence, each with a misconception-based distractor whose feedback repairs it (weight/aine, "50 % always", "pressure grows so buoyancy grows").
-- exp-1 and exp-2 can refute their predictions (the table shows equal buoyancy for pine/steel; floating fractions differ by material); variables locked, one varied; exp-3 and exp-4 are optional, so the workload stays at one lesson.
-- Sim at 390 px: picture, controls and key values only, explanations behind Käyttöohje / Mallin oletukset / Laskennan selitys; model values and simplifications (no added mass, linear drag) named.
-- Figures legible at 390 px; ydin figure compares three cases with a=0 and arrows to scale, colour paired with symbols; theory figure comes after the evidence stage and does not pre-empt the predictions.
-- Worked example: seven stages, force diagram before the equation, symbolic first, unit conversion, sensible-result check; does not repeat the transfer task.
-- Force-diagram plan: identify (check-1 with four figure options, each with one error named in the feedback), draw (check-3, `draw: true`, criteria observable), equations (check-2, siirto); solutions place the diagram before the equation.
-- Explain criteria are observable and match the prompt; model answer uses model values.
-- Finnish and notation (overline vectors, LaTeX units) read correctly; hash unchanged at the end.
+Luin koko paketin: kurssin tavoitteet ja luvun paikan, lesson.md:n kokonaan (Ydinajatus, Kaava, esimerkin seitsemän vaihetta, virhekäsitys, tiivistelmä), koko inquiry.json:n (koukku, kertaus, kolme ennustetta, simulaatio ja neljä koetta, johtopäätös, reflektio, siirtotehtävä, kolme Tarkista-tehtävää ja piirtotehtävä), poistumislipun ja sim-specin. Kuvat: koivu kelluu 1280, jää pidetty 390 (ennen ja jälkeen), teräs elohopeassa 390, teräs uppoaa 1280 ja koko simulaatio 360 px:llä.
+- Muutos koskee vain simulaation piirtämistä. Malli, tekstit ja voimakuvio ovat ennallaan, joten aiemmat havainnot ennusteiden kumottavuudesta, lukitusten toimivuudesta ja palautteen laadusta pätevät. Muutos ei paljasta vastauksia: kuution upotussyvyys näkyy kuvassa vasta kokeen jälkeen. Sama pätee ennustetilanteisiin, koska niissä kuutio on tangolla.
+- Uusi kuva opettaa paremmin. Veden alla oleva osa on sävytetty ja pinta erottuu, joten osuus V_syrj/V on luettavissa suoraan kuvasta ja siitä voi päätellä kuution kelluessa ja kokeessa 2. Elohopean kovan metallin ilme erottaa nesteen vedestä. Värit eivät kanna merkitystä yksin: aine, neste ja lukemat on nimetty tekstillä. Voimakuvio on selkeä ja ennallaan, ja nuolten pituudet ovat edelleen vertailukelpoisia.
+- 360 px: tilannekuva, voimakuvio, painikkeet, valinnat, lukemat ja suljetut Käyttöohje, Mallin oletukset ja Laskennan selitys -laatikot mahtuvat yhteen sarakkeeseen. Näkyvä teksti on lyhyt (alle 30 sanaa), ja selitykset ovat suljettujen laatikoiden takana.
+- Muu pedagogiikka on pysynyt ennallaan, ja sen tarkistivat deterministiset testit (172 läpi) ja aiempi PASS. Luvun polku, työmäärä ja piirtotehtävä ovat tarkoituksenmukaiset. Se sisältää sekä kelluvan että upoksissa olevan kappaleen sekä langallisen kuvion ja liikeyhtälön.

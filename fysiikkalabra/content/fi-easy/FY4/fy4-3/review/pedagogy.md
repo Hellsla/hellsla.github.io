@@ -1,22 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 03cb0250337387b8
+CONTENT-HASH: f8c9b83c5cb74417
 
-## Blocking
-(none)
+Blocking:
+- none
 
-## Polish
-- lesson.md "Kaksi tapaa valita systeemi" — system, internal and external forces go beyond the slot ("täydellisiä voimakuvioita ei vielä tehdä") and are the densest paragraph (about 130 words) — move it to a closed box or split the paragraph.
-- lesson.md tug-of-war photo — placed in the first-law section, but it illustrates a pull pair (third law) and its caption names no force — move it to "Voima ja vastavoima" and name the pair in the caption, or drop it.
-- inquiry.json check-3 — a full two-force draw task with an optional third-law continuation is more than the plan ("identify") asks; keep it but mark the continuation as extra so the criteria do not feel mandatory.
-- inquiry.json exp-1 question — the 9,0 m step needs F·s constant, which the lesson never names; fine as inquiry, but hint 1 could say "kokeile jakaa tai kertoa" for S2 readers.
-- inquiry.json pred-2 — reveal is after theory, while the data task (Kahden kärryn törmäys) already answers it; reveal after "tormays" instead.
+Polish:
+- Rest state (v=0, F=0) draws N and G as long arrows on the box; the tiny-force rule is explained, but the F_mu stub on ice (10 N) is short at 360 px. Still legible.
+- Simulation dropdown shows "puulattia" before "Aseta alkutila" while exp-1 starts on matto; harmless, the initial-state button sets it.
+- Exp-1 hint 2 and the model answer give the table values (1,125 / 2,25 / 4,5 m) after the student has acted; fine.
 
-## Checked
-- Opening question (curling stone) is answered by the sim trend and the first-law text only after commitment; hook, optional retrieval, two predictions, one experiment, one data task: one-hour load.
-- Pred-1 is refutable: four surfaces measured, the student sees sliding distance double as friction halves; frictionless case is called a thought experiment and model values are named as such.
-- Pred-2 option figures are needed and give no verdict; the sensor graph (fy4-3/anturit) is needed to answer and legible at 390 px; "Esimerkkiaineisto" is marked.
-- Wrong-option feedback repairs the misconception (voima kuluu loppuun, massa = suurempi voima, paino–tukivoima pari) rather than restating the answer.
-- Sim at 390 px: picture, graph, force diagram, readout; boxes behind Käyttöohje, Mallin oletukset, Laskennan selitys.
-- Worked example (kone) in seven stages, diagram before equation; check-2 distractors are real misconceptions.
-- Explain criteria (Johtopäätös, Piirrä itse) are observable; a draw task exists.
-- Finnish and terms (jatkavuuden laki, voima ja vastavoima, inertia) fine; exercises not judged.
+Checked:
+- Read the whole packet: course goals and slot; lesson.md (hook, ydinajatus, curling/luistelijat/systeemit/auto figures' descriptions, formula, staged 6-step example, misconception, summary); the whole inquiry.json (hook, retrieval, pred-1 and pred-2 with each option's feedback, sim text/howto/model/calc, exp-1 with locked v0 and varied pinta, numeric question with hints and mistakes, johtopäätös criteria, interpret task on sensor graph, theory, reflect, Etsi virhe, siirto with three hints, three checks incl. draw-alone, exit); exit-ticket.json; sim-spec; the force-diagram plan (identify; tagged tasks present, check-3 is draw).
+- Pictures: before/after sheet (360, 390, 1280 px, all six states: start, push, slide on wood/carpet/ice/frictionless); sim-t25-390 capture; lab-1280 capture. Not opened: exercises captures, other stage captures (not touched by a drawing-only change).
+- Judgement: the new drawing keeps text, controls and tasks unchanged. The velocity graph, the position marker, the force diagram (F only while pushing, N, G, F_mu after release) and the blue velocity arrow outside the force diagram all match the model text. Frictionless run shows constant v, so exp-1 can refute pred-1. Prediction not disclosed before commitment (feedback gated). Workload fits an hour. Colour (red forces, blue velocity) is backed by labels. Wide layout at 1280 px puts sim beside the experiments. Phone: sim fits at 366 px.

@@ -58,7 +58,7 @@ STEPS = {"calc": ["Annettu", "Kysytty", "Periaate", "Kaava", "Muunnokset", "Sijo
 GRAPH_STEP = "Kuvaajan lukeminen"
 EXTRA = ("Yleisiä virheitä", "Hyväksytään myös")
 MAX_CRITERION = 4                       # points: a criterion worth more is several criteria
-TEXT_KEYS = {"intro", "title", "text", "detail", "source_note", "hints"}   # what a translation translates in tasks.json
+TEXT_KEYS = {"intro", "title", "text", "detail", "source_note", "hints", "options"}   # what a translation translates in tasks.json
 
 
 def esc(s): return _h.escape(str(s), quote=True)

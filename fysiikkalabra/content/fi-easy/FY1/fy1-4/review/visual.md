@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: aa560a893cb8af54
+CONTENT-HASH: 1eb737de74e10c91
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennuste 1, 1280 px: four figure options in a two-column grid; options 3 and 4 have unequal text heights so the figures start at different heights across the row (shared component).
-- [Minor] Option figures are 274 px wide at 390 px, so tick numbers are about 8-9 px; axes remain readable (carried).
-- [Minor] fi-easy feedback of opt-second: "Sen ei pitäisi ratkaista suoraa yksin" differs from opt-first "Sen ei pidä ratkaista suoraa yksin"; use one form (pidä).
+- [Minor] Simulation canvas, data set 3 (extra-fy1-4-360-a3): the first point (t = 0) sits on the y-axis and its white ring is partly clipped by the plot edge; same as before the change, optional: widen the left margin of the plot.
+- [Minor] Simulation canvas at 360 px: the glow bands around both lines make the orange and green lines touch where they are close (data set 3); the lines still read apart by dash and colour.
 
 ## Checked
-- Delta: the new option opt-second and its place in Ennuste 1.
-- Opened fy1-4-stage-ennusta-390-1 and -2 (390 px): the new option's figure sits under its text inside the clickable row, nothing clipped, no horizontal overflow, Perustelu/Vastaa (Justification/Answer) intact, Ennuste 2 unchanged.
-- Opened fy1-4-open-ennusta-1280-1 (1280 px): the grid layout and surrounding page survived.
-- The figure drawing is teacher-approved and not judged; it matches its option text; axes carry quantity and unit, points distinct from the line/curve.
-- Option text and feedback: units and numbers in LaTeX, decimal comma/point right for the language.
+- extra-fy1-4-ennen-jalkeen-390 (before and after, data sets 2 and 3): same positions, colours and scales; only shading added (soft paper, glow, bead points). Points, student line (orange), best-fit line (green, dashed), deviations (red) stay clearly distinct.
+- extra-fy1-4-1280-a2 and extra-fy1-4-360-a3: axes, ticks, LaTeX labels and units intact; the faint half-step grid does not compete with the numbered grid; nothing clipped.
+- fy1-4-sim-1280: canvas, controls, readout and closed boxes laid out as before; readout with LaTeX values.
+- The DEC change only affects the decimal sign of canvas numbers (decimal comma kept in Finnish; allowed).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

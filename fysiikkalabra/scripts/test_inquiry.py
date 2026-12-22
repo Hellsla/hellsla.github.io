@@ -1,5 +1,8 @@
 """Tests of the inquiry framework (scripts/inquiry.py, templates/inquiry.js, the sim adapter).
 Usage: python scripts/test_inquiry.py            the framework suite on the fy3-2 pilot (below)
+       python scripts/test_inquiry.py --shard i/n   a part of the suite: its parts (`# ci-shard: <name>` lines below: classic, main, predict) are divided between the n jobs by
+                                                 their seconds (scripts/ci_shard.py, kind inquiry-suite), each in exactly one; the cheap start of part 1 (`defs`) runs in
+                                                 every job to make the state the parts use, and counts in one
        python scripts/test_inquiry.py <id>       generic checks of one lesson (check_lesson.py and CI run it for every
                                                  lesson with inquiry.json): validation, build, stage order and the page
                                                  navigation, every option's correct flag and feedback as rendered,
@@ -32,8 +35,12 @@ PY = sys.executable
 passed = failed = 0
 
 
+QUIET = False   # a part of the suite that runs only to build the state the other parts need (--shard): its checks are counted by the shard that owns it
+
+
 def check(name, cond, detail=""):
     global passed, failed
+    if QUIET: return
     passed += cond; failed += not cond
     print(("ok   " if cond else "FAIL ") + name + (f"  {detail}" if detail and not cond else ""))
 
@@ -469,6 +476,27 @@ def generic(lid):
         pg.close(); b.close()
 
 
+def run_shard(spec):
+    """--shard i/n: run the parts of this file that belong to part i of n (see the usage), as the same code, and finish like the whole suite."""
+    global QUIET
+    import ci_shard
+    src = pathlib.Path(__file__).read_text()
+    head = src.rindex("# ---------------------------------------------------------------- part 1: validation and rendering")
+    pieces = re.split(r"^# ci-shard: (\w+)\n", src[head:], flags=re.M)   # [defs code, name, code, name, code, ...]
+    parts = [("defs", pieces[0])] + list(zip(pieces[1::2], pieces[2::2]))
+    mine = ci_shard.pick("inquiry-suite", [n for n, _ in parts if n != "end"], spec)
+    print(f"shard {spec}: {' '.join(mine) or 'nothing'}", flush=True)
+    offset = src[:head].count("\n")
+    for name, code in parts:
+        if name != "end" and name not in mine and name != "defs": offset += code.count("\n") + 1; continue
+        QUIET = name == "defs" and "defs" not in mine
+        exec(compile("\n" * offset + code, __file__, "exec"), globals())
+        offset += code.count("\n") + 1   # and the marker line that follows
+    QUIET = False
+
+
+if "--shard" in sys.argv:
+    i = sys.argv.index("--shard"); run_shard(sys.argv[i + 1]); sys.exit(1 if failed else 0)
 if len(sys.argv) > 1:
     generic(sys.argv[1]); print(f"\n{passed} passed, {failed} failed"); sys.exit(1 if failed else 0)
 
@@ -520,6 +548,7 @@ check("sim activity: a short visible lead and three closed, named boxes", lead =
 lead, info = inquiry.sim_parts({"text": " ".join(["sana"] * 40)}, md_id)
 check("sim activity: a long text from before 2026-10-26 goes behind one box", lead == "" and f"<summary>{inquiry.LEGACY_INFO}</summary>" in info)
 
+# ci-shard: classic
 # a lesson without inquiry.json renders in the classic layout: build a copy of fy3-2 without the file in a temporary root
 with tempfile.TemporaryDirectory() as tmp:
     troot = pathlib.Path(tmp)
@@ -550,6 +579,7 @@ with tempfile.TemporaryDirectory() as tmp:
     e = inquiry.validate(bad, d, lesson_md)
     check("lint-level validation names the field on a copy", any("choices[1].feedback" in x for x in e), str(e))
 
+# ci-shard: main
 # options are shown in a seeded order: the same on every build, the correct one not always in the same place
 opts = [{"text": f"v{i}", "feedback": "f", **({"correct": True} if i == 1 else {})} for i in range(4)] + [{"text": "Laskussa ei ole virhettä.", "feedback": "f"}]
 o1, o2 = inquiry.choice_order(opts, "fy3-2", "virhe"), inquiry.choice_order(opts, "fy3-2", "virhe")
@@ -651,6 +681,23 @@ with sync_playwright() as pw:
     ex1.locator(".exp-reset").click(); pg.wait_for_timeout(120)
     st = pg.evaluate("window.simState"); locked = pg.evaluate("[...document.querySelectorAll('#sim-root input[type=range]')].map(r => r.disabled)")
     check("reset restores defaults, unlocks, clears the table", st["s"] == 10 and st["u"] == 0 and locked == [False, False, False] and ex1.locator(".exp-table tbody tr").count() == 0, f"{st} {locked}")
+    # two koes in a row (fy5-7 koe-2 -> koe-3, work queue 83.12): exp-1 locks F and t; a copy of the page whose exp-2 locks only F and varies s
+    # must leave t free: a lock of the earlier koe is released, only the koe's own locked list stays locked
+    two = ROOT / "preview/fy3-2-two-koes.html"
+    try:
+        src2 = (ROOT / "preview/fy3-2.html").read_text()
+        old2 = "data-locked='[&quot;F&quot;, &quot;s&quot;]' data-vary=\"t\""
+        check("two koes: the copy's exp-2 is rewritten", old2 in src2)
+        two.write_text(src2.replace(old2, "data-locked='[&quot;F&quot;]' data-vary=\"s\""))
+        pg2 = b.new_page(viewport={"width": 1280, "height": 900}); pg2.goto(two.as_uri()); pg2.evaluate("try { localStorage.clear() } catch (e) {}"); pg2.goto(two.as_uri())
+        pg2.wait_for_function("window.simState && window.simAdapter", timeout=3000)
+        pg2.locator("#exp-1 .exp-start").click(); pg2.wait_for_timeout(100)
+        pg2.locator("#exp-2 .exp-start").dispatch_event("click"); pg2.wait_for_timeout(150)
+        locked = pg2.evaluate("[...document.querySelectorAll('#sim-root input[type=range]')].map(r => r.disabled)")
+        check("a later koe releases the earlier koe's lock (only its own locked list stays locked)", locked == [True, False, False], str(locked))
+        pg2.close()
+    finally:
+        two.unlink(missing_ok=True)
 
     # reflection shows the stored prediction and its outcome
     refl = pg.locator("#reflect .my-predictions li")
@@ -752,6 +799,9 @@ with sync_playwright() as pw:
     pg.close()
     b.close()
 
+# ci-shard: predict
+from playwright.sync_api import sync_playwright   # part 2 imports them too; a job that runs this part alone needs them
+from _browser import launch
 # ---------------------------------------------------------------- part 3: an experiment's numeric prediction (work queue 53.1)
 # validation
 _pr = {"key": "W", "at": {"s": 20}, "unit": "J", "tolerance": 0.05, "abs": 0.1, "hide": True, "prompt": "Laske ensin: kuinka suuri on työ $W$, kun $s = 20\\,\\text{m}$?"}
@@ -858,5 +908,6 @@ with tempfile.TemporaryDirectory() as tmp:
         check("predict: 360 px: no page errors", not errors, str(errors[:2]))
         pg.close(); b.close()
 
+# ci-shard: end
 print(f"\n{passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)

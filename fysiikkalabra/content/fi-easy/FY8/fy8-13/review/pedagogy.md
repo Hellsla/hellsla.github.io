@@ -1,16 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 4afca2982fcedde8
-SCOPE: delta comments,numbers from 014baea53512adef base 9c2e72b
+CONTENT-HASH: cfb9d3fa52c4a16b
 
 ## Blocking
 
 ## Polish
-- The earlier Polish items stand: half-value layer is cited but not in `prior`, the worked example lands on exactly 4,0 mSv, "ekvivalenttiannos" and "säteilysairaus" lack an "eli ..." explanation, ennuste-3 is a look-up, and the photon dots do not show 1/r².
+- Half-value layer is cited from fy8-12 but is not in `prior`; add it to the prior list.
+- The worked example lands on exactly 4,0 mSv, the average radon dose. It is neat but looks rigged; the text already warns that the uniform-lung assumption is rough.
+- "ekvivalenttiannos" and "säteilysairaus" appear without a short "eli ..." gloss. This matters in the fi-easy version.
+- ennuste-3 is a look-up with no basis for reasoning; its pending note is honest about this. It is fine as an optional hook.
+- In the simulation the photon dots do not show 1/r² density. The model text says that the numbers are computed, so this is acceptable.
 
 ## Checked
-- The diff changes only the transfer task (siirto): the given values now have three significant figures (1,00 m, 3,00 m, 12,0 mm, 6,00 mm). The answer, the hints and the option feedback keep the same numbers: 12,5 µSv, 1/9, 1/4.
-- The new significant-figure sentence in the solution names every given value and says why the answer has three figures. It is clearer than the old "exact ratios" wording, and a student can follow it.
-- Hints and feedback match the prompt (12,0 mm, 1,00 m / 3,00 m). The misconception feedback for 37,5 (distance ratio instead of its square) and 25 (one halving only) still works.
-- The solution still works step by step: given, asked, principle, formula, conversions, substitution, reasonableness check against the 20 mSv annual limit.
-- Finnish: the cases after number+unit ("1,00 m:n", "12,0 mm:n") are correct.
-- The comment in lesson-answers.py is updated, and the computed values are unchanged.
+- Path: hook, optional retrieval, three predictions, simulation, two experiments (min 3 each), conclusion `explain` after both, theory, reflect, example in 7 stages, error-spotting, transfer task with 3 hints and 4 mistake values, exercises, three checks, exit ticket. Goals (dose quantities, Finnish sources, radon, time/distance/shield) are all covered.
+- Predictions are arguable before the evidence: 2x distance gives 1/2, 1/4 or no change; 2x lead gives 1/2 or nothing. The experiments hold r and t locked in koe-2 and x and t locked in koe-1 with one variable changed, so they can refute the wrong options. Each wrong option's feedback repairs its misconception (area grows as r², each layer takes a share of what arrives) and cites the model values.
+- Feedback is gated on commitment, and ennuste-3 is revealed only after the theory section. No answer is disclosed before the student acts.
+- The simulation (390 and 1280 px captures) shows a labelled, uncluttered scene. Its text is behind the Käyttöohje, Mallin oletukset and Laskennan selitys boxes. The 1280 px layout puts the experiments beside the simulation. Values are called model values, not measurements.
+- Tarkista: the concept check uses distractors based on real misconceptions (equal doses, penetration depth). The figure task needs the graph; the explain criteria are observable and match the question.
+- Exit ticket: two questions, matching the lesson's goals.
+- Workload is about an hour, with the optional items kept optional.
+- Finnish is clear and at an easy level, with explained terms; the sentences are short.

@@ -1,6 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ddbc6bddec2bb0d0
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 53fe96268455fad8
 
-1. Blocking: none
-2. Checked: built page HTML placement of every box (each follows a complete paragraph or list, none between a sentence and its formula/figure, no raw markup), captures of the stage tiles; fusion-reactions selita-390-2 opened for layout around the box
+## Blocking
+- none
+
+## Polish
+- [Minor] unit.md line 11 — two blank lines after the Essential background paragraph — harmless in Markdown, tidy to one.
+
+## Checked
+- No captures made (no packet for course units; Playwright unavailable). Judged from the source and the diff only, as in fy14-nucleus.
+- Essential background paragraph (bold lead, same form as fy14-fusion-reactions, placed first under the Why heading, bold terms tokamak and stellarator consistent with house style, no maths to typeset); inquiry.json prior line wording.
+
+## Scores
+illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
