@@ -21,6 +21,6 @@
   "image": false,
   "prior": {
     "card:fy8-beeta-hajoaminen": "In $\\beta^-$ decay a neutron turns into a proton, an electron and an antineutrino.",
-    "card:fy8-reaktioenergia": "The reaction energy is $Q = (m_\\text{initial} - m_\\text{final})c^2$; mass may be given in MeV/$c^2$."
+    "card:fy8-reaktioenergia": "$Q = (m_\\text{initial} - m_\\text{final})c^2$; mass may be given in $\\text{MeV}/c^2$."
   }
 }

@@ -2362,11 +2362,15 @@
             "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
           },
           {
+            "to": "card:fy8-elektronivoltti",
+            "use": "Elektronivoltti on energian yksikkö: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
+          },
+          {
             "to": "card:fy7-hila",
             "use": "Hila hajottaa valon aallonpituuksiin, jolloin spektri näkyy."
           },
           {
-            "to": "card:fy3-lamposateily",
+            "to": "fy7-9",
             "use": "Kuuma kiinteä kappale säteilee jatkuvaa spektriä, jossa on kaikkia aallonpituuksia."
           }
         ],
@@ -2395,6 +2399,10 @@
             "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
           },
           {
+            "to": "card:fy8-elektronivoltti",
+            "use": "Elektronivoltti on energian yksikkö: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
+          },
+          {
             "to": "card:fy8-viivaspektri",
             "use": "Viivaspektri syntyy, koska atomilla on vain tietyt energiatasot."
           }
@@ -2420,15 +2428,15 @@
         "prior": [
           {
             "to": "card:fy5-vahvistava-interferenssi",
-            "use": "Matkaero $k\\lambda$ antaa vahvistuksen, $(k+\\tfrac12)\\lambda$ heikennyksen."
+            "use": "Samanvaiheiset lähteet: matkaero $k\\lambda$ vahvistaa, $(k+\\tfrac12)\\lambda$ heikentää."
           },
           {
             "to": "card:fy8-fotonin-energia",
             "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
           },
           {
-            "to": "card:fy4-liikemaara",
-            "use": "Liikemäärä on $\\bar p = m\\bar v$, ja se säilyy törmäyksessä, kun ulkoisia voimia ei ole."
+            "to": "card:fy4-liikemaaran-sailyminen",
+            "use": "Liikemäärä $\\overline{p} = m\\overline{v}$ säilyy törmäyksessä, kun ulkoisia voimia ei ole."
           }
         ],
         "sim": true,
@@ -2460,6 +2468,10 @@
           {
             "to": "card:fy8-vetyatomin-energia",
             "use": "Vetyatomin energiatasot ovat $E_n = -13{,}6\\,\\text{eV}/n^2$."
+          },
+          {
+            "to": "card:fy8-emissio",
+            "use": "Siirtymässä syntyvän fotonin energia on kahden energiatason erotus."
           }
         ],
         "sim": true,
@@ -2491,15 +2503,15 @@
           },
           {
             "to": "card:fy6-diodi",
-            "use": "Diodi päästää virtaa vain yhteen suuntaan, kun jännite ylittää kynnyksen."
+            "use": "Diodi päästää virtaa vain päästösuuntaan, ei estosuuntaan."
           },
           {
             "to": "card:fy6-potentiaaliero",
-            "use": "Jännitteen $U$ yli kulkeva elektroni saa sähkökentältä energian $eU$."
+            "use": "Jännitteen $U$ kiihdyttämä elektroni saa sähkökentältä energian $eU$."
           },
           {
             "to": "card:fy1-kulmakerroin",
-            "use": "Sovitetun suoran kulmakerroin $k$ kertoo, kuinka $y$ muuttuu, kun $x$ kasvaa."
+            "use": "Suoran kulmakerroin $k$ kertoo, paljonko $y$ muuttuu, kun $x$ kasvaa yhdellä."
           }
         ],
         "sim": true,
@@ -2565,6 +2577,10 @@
             "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
           },
           {
+            "to": "card:fy8-elektronivoltti",
+            "use": "Elektronivoltti on energian yksikkö: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
+          },
+          {
             "to": "card:fy8-energiataso",
             "use": "Viritetty järjestelmä palaa alemmalle tasolle ja voi lähettää fotonin."
           }
@@ -2596,7 +2612,7 @@
           },
           {
             "to": "math:potenssit",
-            "use": "Potenssi $(\\tfrac12)^n$ tarkoittaa, että luku puolitetaan $n$ kertaa."
+            "use": "Kertominen potenssilla $(\\tfrac12)^n$ puolittaa luvun $n$ kertaa."
           },
           {
             "to": "math:logaritmi",
@@ -2628,7 +2644,7 @@
           },
           {
             "to": "card:fy8-elektronivoltti",
-            "use": "1 eV = $1{,}602\\cdot10^{-19}$ J ja 1 MeV = $10^6$ eV."
+            "use": "$1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$ ja $1\\,\\text{MeV} = 10^6\\,\\text{eV}$."
           }
         ],
         "sim": true,
@@ -2656,11 +2672,11 @@
           },
           {
             "to": "card:fy8-atomimassayksikko",
-            "use": "Atomimassayksikköä vastaava energia on $931{,}5$ MeV."
+            "use": "Atomimassayksikköä vastaava energia on $931{,}5\\,\\text{MeV}$."
           },
           {
             "to": "card:fy8-massaluku",
-            "use": "Ydinreaktiossa massaluku ja järjestysluku (varaus) säilyvät."
+            "use": "Ydinreaktiossa massalukujen summa ja varauslukujen summa säilyvät."
           },
           {
             "to": "card:fy8-puoliintumisaika",
@@ -2695,12 +2711,16 @@
             "use": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$."
           },
           {
+            "to": "card:fy8-elektronivoltti",
+            "use": "Elektronivoltti on energian yksikkö: $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$."
+          },
+          {
             "to": "card:fy8-radioaktiivisuus",
-            "use": "Ytimet lähettävät α-hiukkasia (He-ytimiä), β-hiukkasia ja γ-fotoneja."
+            "use": "Radioaktiiviset ytimet lähettävät $\\alpha$- tai $\\beta$-hiukkasia tai $\\gamma$-fotoneja."
           },
           {
             "to": "card:fy8-puoliintumisaika",
-            "use": "Puoliintumisajassa puolet ytimistä hajoaa: $N = N_0(\\tfrac12)^{t/T_{1/2}}$."
+            "use": "Puoliintumisajassa puolet jäljellä olevista hajoaa: $N = N_0(\\tfrac12)^{t/T_{1/2}}$."
           },
           {
             "to": "math:logaritmi",
@@ -2729,15 +2749,15 @@
         "prior": [
           {
             "to": "card:fy8-ionisoiva-sateily",
-            "use": "Ionisoiva säteily vaurioittaa soluja; säteilylajit läpäisevät ainetta eri tavoin."
+            "use": "Ionisoiva säteily voi vaurioittaa soluja; säteilylajit läpäisevät ainetta eri tavoin."
           },
           {
             "to": "card:fy8-puoliintumispaksuus",
-            "use": "Jokainen puoliintumispaksuus puolittaa gammasäteilyn intensiteetin."
+            "use": "Gammasäteilyn vaimenemista aineessa kuvataan puoliintumispaksuudella."
           },
           {
             "to": "card:fy8-aktiivisuus",
-            "use": "Aktiivisuus kertoo hajoamiset sekunnissa: 1 Bq = 1 hajoaminen sekunnissa."
+            "use": "Aktiivisuus kertoo hajoamiset sekunnissa: $1\\,\\text{Bq} = 1$ hajoaminen sekunnissa."
           }
         ],
         "sim": true,
@@ -2770,7 +2790,7 @@
           },
           {
             "to": "card:fy8-sievert",
-            "use": "Efektiivisen annoksen yksikkö on Sv; säteilyltä suojaavat aika, etäisyys ja väliaine."
+            "use": "Efektiivisen annoksen yksikkö: $\\text{Sv}$. Säteilyltä suojaavat aika, etäisyys ja suoja."
           },
           {
             "to": "card:fy8-beeta-hajoaminen-2",
@@ -2805,7 +2825,7 @@
           },
           {
             "to": "card:fy8-reaktioenergia",
-            "use": "Reaktioenergia on $Q = (m_\\text{alku} - m_\\text{loppu})c^2$; massa voi olla MeV/$c^2$."
+            "use": "$Q = (m_\\text{alku} - m_\\text{loppu})c^2$; massan yksikkö voi olla $\\text{MeV}/c^2$."
           }
         ],
         "sim": false,
@@ -2830,7 +2850,7 @@
         "prior": [
           {
             "to": "card:fy8-absorptiospektri",
-            "use": "Atomit absorboivat vain tietyt aallonpituudet, joten viivat paljastavat aineen."
+            "use": "Kaasun atomit absorboivat vain tietyt aallonpituudet, joten viivat paljastavat aineen."
           },
           {
             "to": "card:fy5-dopplerin-ilmio",
@@ -2838,7 +2858,7 @@
           },
           {
             "to": "card:fy8-ionisaatioenergia",
-            "use": "Perustilan vetyatomin ionisointi vaatii 13,6 eV:n energian."
+            "use": "Perustilassa olevan vetyatomin ionisointienergia on $13{,}6\\,\\text{eV}$."
           },
           {
             "to": "card:fy8-fuusio",

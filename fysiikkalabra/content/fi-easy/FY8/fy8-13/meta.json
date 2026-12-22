@@ -44,8 +44,8 @@
     }
   ],
   "prior": {
-    "card:fy8-ionisoiva-sateily": "Ionisoiva säteily vahingoittaa soluja. Säteilylajit läpäisevät ainetta eri tavoin.",
-    "card:fy8-puoliintumispaksuus": "Yksi puoliintumispaksuus puolittaa gammasäteilyn.",
-    "card:fy8-aktiivisuus": "Aktiivisuus on hajoamisia sekunnissa. 1 Bq = 1 hajoaminen sekunnissa."
+    "card:fy8-ionisoiva-sateily": "Ionisoiva säteily voi vahingoittaa soluja. Säteilylajit läpäisevät ainetta eri tavoin.",
+    "card:fy8-puoliintumispaksuus": "Puoliintumispaksuus kuvaa, miten gammasäteily vaimenee aineessa.",
+    "card:fy8-aktiivisuus": "Aktiivisuus on hajoamisia sekunnissa. $1\\,\\text{Bq} = 1$ hajoaminen sekunnissa."
   }
 }

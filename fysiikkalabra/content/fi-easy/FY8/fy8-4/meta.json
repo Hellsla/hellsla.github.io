@@ -32,8 +32,8 @@
   "solutions": "all",
   "image": false,
   "prior": {
-    "card:fy5-vahvistava-interferenssi": "Matkaero $k\\lambda$ vahvistaa ja $(k+\\tfrac12)\\lambda$ heikentää.",
+    "card:fy5-vahvistava-interferenssi": "Samassa vaiheessa: matkaero $k\\lambda$ vahvistaa, $(k+\\tfrac12)\\lambda$ heikentää.",
     "card:fy8-fotonin-energia": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$.",
-    "card:fy4-liikemaara": "Liikemäärä säilyy törmäyksessä, jos ulkoisia voimia ei ole."
+    "card:fy4-liikemaaran-sailyminen": "Liikemäärä $\\overline{p} = m\\overline{v}$ säilyy törmäyksessä, jos ulkoisia voimia ei ole."
   }
 }

@@ -40,8 +40,8 @@
   "prior": {
     "card:fy8-fotonin-energia": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$.",
     "card:fy8-energiataso": "Elektroni putoaa alemmalle tasolle. Energiaero voi lähteä fotonina.",
-    "card:fy6-diodi": "Diodi päästää virtaa vain yhteen suuntaan, kun jännite on riittävä.",
-    "card:fy6-potentiaaliero": "Jännite $U$ antaa elektronille energian $eU$.",
-    "card:fy1-kulmakerroin": "Suoran kulmakerroin $k$ kertoo, miten $y$ muuttuu, kun $x$ kasvaa."
+    "card:fy6-diodi": "Diodi päästää virtaa vain päästösuuntaan, ei estosuuntaan.",
+    "card:fy6-potentiaaliero": "Jännite $U$ kiihdyttää elektronia. Elektroni saa energian $eU$.",
+    "card:fy1-kulmakerroin": "Kulmakerroin $k$ kertoo, paljonko $y$ muuttuu, kun $x$ kasvaa yhdellä."
   }
 }

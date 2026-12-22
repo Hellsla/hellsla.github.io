@@ -38,6 +38,6 @@
   ],
   "prior": {
     "card:fy8-massaluku": "Ydinreaktiossa massaluku ja varaus säilyvät.",
-    "card:fy8-elektronivoltti": "1 eV = $1{,}602\\cdot10^{-19}$ J. 1 MeV on miljoona eV."
+    "card:fy8-elektronivoltti": "$1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$. $1\\,\\text{MeV}$ on miljoona $\\text{eV}$."
   }
 }

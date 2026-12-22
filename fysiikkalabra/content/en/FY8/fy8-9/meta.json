@@ -21,7 +21,7 @@
   "image": false,
   "prior": {
     "card:fy8-radioaktiivisuus": "A radioactive nucleus decays at random and emits radiation.",
-    "math:potenssit": "The power $(\\tfrac12)^n$ means halving $n$ times.",
+    "math:potenssit": "Multiplying by the power $(\\tfrac12)^n$ halves a number $n$ times.",
     "math:logaritmi": "The natural logarithm brings the exponent down: $\\ln a^b = b\\ln a$."
   }
 }

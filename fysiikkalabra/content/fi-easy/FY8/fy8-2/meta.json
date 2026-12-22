@@ -45,7 +45,8 @@
   "image": false,
   "prior": {
     "card:fy8-fotonin-energia": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy8-elektronivoltti": "Elektronivoltti on energian yksikkö. $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$.",
     "card:fy7-hila": "Hila hajottaa valon väreihin. Näin näkyy spektri.",
-    "card:fy3-lamposateily": "Kuuma kiinteä kappale säteilee kaikkia aallonpituuksia."
+    "fy7-9": "Kuuma kiinteä kappale säteilee kaikkia aallonpituuksia."
   }
 }

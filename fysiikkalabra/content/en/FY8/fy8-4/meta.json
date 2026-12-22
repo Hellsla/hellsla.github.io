@@ -18,8 +18,8 @@
   "solutions": "all",
   "image": false,
   "prior": {
-    "card:fy5-vahvistava-interferenssi": "A path difference $k\\lambda$ gives reinforcement, $(k+\\tfrac12)\\lambda$ cancellation.",
+    "card:fy5-vahvistava-interferenssi": "In-phase sources: path difference $k\\lambda$ reinforces, $(k+\\tfrac12)\\lambda$ cancels.",
     "card:fy8-fotonin-energia": "The energy of a photon is $E = hf = \\tfrac{hc}{\\lambda}$.",
-    "card:fy4-liikemaara": "Momentum is $\\bar p = m\\bar v$; it is conserved in a collision with no external force."
+    "card:fy4-liikemaaran-sailyminen": "Momentum $\\overline{p} = m\\overline{v}$ is conserved in a collision with no external force."
   }
 }
