@@ -23,12 +23,12 @@
   },
   "energia": {
    "tilanne": {
-    "kivihiili": "Sähkö tuotetaan kivihiilellä. Tuotannosta saa syntyä ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia.",
-    "maakaasu": "Sähkö tuotetaan maakaasulla. Tuotannosta saa syntyä ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia.",
-    "vesivoima": "Sähkö tuotetaan vesivoimalla. Tuotannosta saa syntyä ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia.",
-    "ydinvoima": "Sähkö tuotetaan ydinvoimalla. Tuotannosta saa syntyä ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia."
+    "kivihiili": "Sähkö tuotetaan kivihiilellä. Tuotannosta syntyy ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia.",
+    "maakaasu": "Sähkö tuotetaan maakaasulla. Tuotannosta syntyy ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia.",
+    "vesivoima": "Sähkö tuotetaan vesivoimalla. Tuotannosta syntyy ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia.",
+    "ydinvoima": "Sähkö tuotetaan ydinvoimalla. Tuotannosta syntyy ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia."
    },
-   "kysymys": "Kuinka paljon sähköenergiaa voidaan tuottaa? Anna vastaus kilowattitunteina.",
+   "kysymys": "Kuinka paljon sähköenergiaa tuotettiin? Anna vastaus kilowattitunteina.",
    "kuva_alt": "Pylväskaavio sähköntuotannon päästökertoimista (g CO₂-ekv./kWh): kivihiili 820, maakaasu 490, biomassa 230, aurinko 41–48, vesivoima 24, ydinvoima 12 ja tuuli 11–12.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: päästö $m={{m}}\\,\\text{kg}$ ja päästökerroin kuvasta. Kysytty: energia $E$ kilowattitunteina.",

@@ -30,9 +30,9 @@
     "**Given and asked.** Given: $E_\\text{sent}={{e}}\\,\\text{MWh}$ and the picture. Asked: the transmission loss $E_\\text{loss}$.",
     "**Principle.** Energy is conserved: the energy sent splits into the energy delivered and the transmission loss. The picture gives their shares of the energy sent.",
     "**Formula.** $E_\\text{loss}=hE_\\text{sent}$, where $h$ is the share that is lost.",
-    "**Conversions.** From the picture $h={{h}}\\,\\%$.",
+    "**Conversions.** From the picture $h={{h}}\\,\\%$. The shares in the picture are treated as exact.",
     "**Substitution.** $E_\\text{loss}={{h}}\\,\\%\\cdot{{e}}\\,\\text{MWh}$",
-    "**Answer.** The given values have two figures, so the answer has {{sn}} significant figures: $E_\\text{loss}\\approx{{a}}\\,\\text{MWh}$",
+    "**Answer.** The energy sent has two figures, so the answer has {{sn}} significant figures: $E_\\text{loss}\\approx{{a}}\\,\\text{MWh}$",
     "**Reasonableness.** The share lost is small, so the loss must be much smaller than the energy sent, ${{e}}\\,\\text{MWh}$: ${{a}}\\,\\text{MWh}$ is."
    ]
   },

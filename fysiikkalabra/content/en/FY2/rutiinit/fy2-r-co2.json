@@ -23,12 +23,12 @@
   },
   "energia": {
    "tilanne": {
-    "kivihiili": "Electricity is produced with coal. The production may emit ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent.",
-    "maakaasu": "Electricity is produced with natural gas. The production may emit ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent.",
-    "vesivoima": "Electricity is produced with hydropower. The production may emit ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent.",
-    "ydinvoima": "Electricity is produced with nuclear power. The production may emit ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent."
+    "kivihiili": "Electricity is produced with coal. The production emits ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent.",
+    "maakaasu": "Electricity is produced with natural gas. The production emits ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent.",
+    "vesivoima": "Electricity is produced with hydropower. The production emits ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent.",
+    "ydinvoima": "Electricity is produced with nuclear power. The production emits ${{m}}\\,\\text{kg}$ of carbon dioxide equivalent."
    },
-   "kysymys": "How much electrical energy can be produced? Give the answer in kilowatt hours.",
+   "kysymys": "How much electrical energy was produced? Give the answer in kilowatt hours.",
    "kuva_alt": "Bar chart of emission factors of electricity production (g CO₂-eq/kWh): coal 820, natural gas 490, biomass 230, solar 41–48, hydro 24, nuclear 12 and wind 11–12.",
    "ratkaisu": [
     "**Given and asked.** Given: the emission $m={{m}}\\,\\text{kg}$ and the emission factor from the picture. Asked: the energy $E$ in kilowatt hours.",

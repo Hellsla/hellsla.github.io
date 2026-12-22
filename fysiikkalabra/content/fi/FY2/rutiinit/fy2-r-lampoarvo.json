@@ -23,12 +23,12 @@
   },
   "massa": {
    "tilanne": {
-    "takka": "Takasta halutaan ${{E}}\\,\\text{MJ}$ energiaa polttamalla ilmakuivaa polttopuuta.",
-    "pelletti": "Pellettikattilasta halutaan ${{E}}\\,\\text{MJ}$ energiaa polttamalla puupellettiä.",
-    "auto": "Auton moottorissa halutaan vapautuvan ${{E}}\\,\\text{MJ}$ energiaa polttamalla dieselöljyä.",
-    "ahjo": "Sepän ahjoon halutaan ${{E}}\\,\\text{MJ}$ energiaa polttamalla kivihiiltä."
+    "takka": "Takassa vapautuu ${{E}}\\,\\text{MJ}$ energiaa, kun siinä poltetaan ilmakuivaa polttopuuta.",
+    "pelletti": "Pellettikattilassa vapautuu ${{E}}\\,\\text{MJ}$ energiaa, kun siinä poltetaan puupellettiä.",
+    "auto": "Auton moottorissa vapautuu ${{E}}\\,\\text{MJ}$ energiaa, kun siinä poltetaan dieselöljyä.",
+    "ahjo": "Sepän ahjossa vapautuu ${{E}}\\,\\text{MJ}$ energiaa, kun siinä poltetaan kivihiiltä."
    },
-   "kysymys": "Kuinka paljon polttoainetta tarvitaan? Anna vastaus kilogrammoina.",
+   "kysymys": "Kuinka paljon polttoainetta palaa? Anna vastaus kilogrammoina.",
    "kuva_alt": "Pylväskaavio polttoaineiden lämpöarvoista (MJ/kg): maakaasu 48, bensiini 43, diesel 43, kivihiili 26, puupelletti 17, polttopuu 15 ja turve 10.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{MJ}$ ja lämpöarvo kuvasta. Kysytty: polttoaineen massa $m$ kilogrammoina.",

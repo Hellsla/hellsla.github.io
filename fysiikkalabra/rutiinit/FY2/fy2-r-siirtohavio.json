@@ -79,7 +79,7 @@
    "muuttujat": {
     "h": {
      "yksikko": "%",
-     "sn": 2
+     "sn": 1
     },
     "e": {
      "yksikko": "MWh",
@@ -91,8 +91,8 @@
      "id": "sahko",
      "alue": {
       "h": [
-       "4.0",
-       "4.0"
+       "4",
+       "4"
       ],
       "e": [
        "10",
@@ -104,8 +104,8 @@
      "id": "kaukolampo",
      "alue": {
       "h": [
-       "9.0",
-       "9.0"
+       "9",
+       "9"
       ],
       "e": [
        "10",
@@ -117,10 +117,7 @@
    "vastaus": {
     "kaava": "h*e",
     "yksikko": "MWh",
-    "sn": [
-     "h",
-     "e"
-    ],
+    "sn": "e",
     "tarkistus": "tavallinen"
    },
    "virheet": [
@@ -231,7 +228,7 @@
   {
    "variantti": "havio",
    "syote": {
-    "h": "4.0",
+    "h": "4",
     "e": "50"
    },
    "vastaus": "2.0"
@@ -239,7 +236,7 @@
   {
    "variantti": "havio",
    "syote": {
-    "h": "4.0",
+    "h": "4",
     "e": "10"
    },
    "vastaus": "0.40"
@@ -247,7 +244,7 @@
   {
    "variantti": "havio",
    "syote": {
-    "h": "9.0",
+    "h": "9",
     "e": "99"
    },
    "vastaus": "8.9"
@@ -255,7 +252,7 @@
   {
    "variantti": "havio",
    "syote": {
-    "h": "9.0",
+    "h": "9",
     "e": "26"
    },
    "vastaus": "2.3"

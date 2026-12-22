@@ -30,9 +30,9 @@
     "**Annettu ja kysytty.** Annettu: $E_\\text{lähtö}={{e}}\\,\\text{MWh}$ ja kuva. Kysytty: siirtohäviö $E_\\text{häviö}$.",
     "**Periaate.** Energia säilyy: lähtevä energia jakautuu perille tulevaan energiaan ja siirtohäviöön. Kuva antaa niiden osuudet lähtevästä energiasta.",
     "**Kaava.** $E_\\text{häviö}=hE_\\text{lähtö}$, missä $h$ on häviöiden osuus.",
-    "**Muunnokset.** Kuvasta $h={{h}}\\,\\%$.",
+    "**Muunnokset.** Kuvasta $h={{h}}\\,\\%$. Kuvan osuuksia käytetään tarkkoina.",
     "**Sijoitus.** $E_\\text{häviö}={{h}}\\,\\%\\cdot{{e}}\\,\\text{MWh}$",
-    "**Vastaus.** Annetuissa arvoissa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa: $E_\\text{häviö}\\approx{{a}}\\,\\text{MWh}$",
+    "**Vastaus.** Lähtevässä energiassa on kaksi numeroa, joten vastauksessa on {{sn}} merkitsevää numeroa: $E_\\text{häviö}\\approx{{a}}\\,\\text{MWh}$",
     "**Järkevyys.** Häviöosuus on pieni, joten häviön pitää olla paljon pienempi kuin lähtevä energia ${{e}}\\,\\text{MWh}$: ${{a}}\\,\\text{MWh}$ on."
    ]
   },

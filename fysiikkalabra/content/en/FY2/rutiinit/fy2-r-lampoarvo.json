@@ -23,12 +23,12 @@
   },
   "massa": {
    "tilanne": {
-    "takka": "A fireplace is to give ${{E}}\\,\\text{MJ}$ of energy by burning air-dry firewood.",
-    "pelletti": "A pellet boiler is to give ${{E}}\\,\\text{MJ}$ of energy by burning wood pellets.",
-    "auto": "A car engine is to release ${{E}}\\,\\text{MJ}$ of energy by burning diesel.",
-    "ahjo": "A blacksmith's forge is to give ${{E}}\\,\\text{MJ}$ of energy by burning coal."
+    "takka": "Burning air-dry firewood in a fireplace releases ${{E}}\\,\\text{MJ}$ of energy.",
+    "pelletti": "Burning wood pellets in a pellet boiler releases ${{E}}\\,\\text{MJ}$ of energy.",
+    "auto": "Burning diesel in a car engine releases ${{E}}\\,\\text{MJ}$ of energy.",
+    "ahjo": "Burning coal in a blacksmith's forge releases ${{E}}\\,\\text{MJ}$ of energy."
    },
-   "kysymys": "How much fuel is needed? Give the answer in kilograms.",
+   "kysymys": "How much fuel is burnt? Give the answer in kilograms.",
    "kuva_alt": "Bar chart of heating values of fuels (MJ/kg): natural gas 48, petrol 43, diesel 43, coal 26, wood pellets 17, firewood 15 and peat 10.",
    "ratkaisu": [
     "**Given and asked.** Given: $E={{E}}\\,\\text{MJ}$ and the heating value from the picture. Asked: the mass of fuel $m$ in kilograms.",
