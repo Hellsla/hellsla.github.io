@@ -51,7 +51,7 @@ Mukana vain kohdat, joiden sanamuoto poikkeaa `KORJAUKSET.md`:stä tai puuttui s
 
 **fi**, rivi 347
 - vanha: Sähkövirta lämmittää johtimia: osa sähköenergiasta muuttuu niiden sisäenergiaksi, joka siirtyy lämpönä ympäristöön.
-- uusi: Sähkövirta lämmittää johtimia: osa sähköenergiasta muuttuu niiden lämmöksi, joka siirtyy ympäristöön.
+- uusi: Sähkövirta lämmittää johtimia: osa sähköenergiasta muuttuu niissä lämmöksi, joka siirtyy ympäristöön.
 
 **fi**, rivi 351
 - vanha: Häviö tarkoittaa, että osa sähköenergiasta muuttuu johtimissa sisäenergiaksi, joka siirtyy lämpönä ympäristöön, eikä sitä siksi voi käyttää pistorasiassa.
@@ -103,7 +103,7 @@ Mukana vain kohdat, joiden sanamuoto poikkeaa `KORJAUKSET.md`:stä tai puuttui s
 
 **fi**, rivi 67
 - vanha: Pienempi virta lämmittää johtimia vähemmän, joten siirrossa muuttuu vähemmän sähköenergiaa johtimien sisäenergiaksi, joka siirtyy lämpönä ympäristöön.
-- uusi: Pienempi virta lämmittää johtimia vähemmän, joten siirrossa muuttuu vähemmän sähköenergiaa johtimien lämmöksi, joka siirtyy ympäristöön.
+- uusi: Pienempi virta lämmittää johtimia vähemmän, joten siirrossa muuttuu vähemmän sähköenergiaa johtimissa lämmöksi, joka siirtyy ympäristöön.
 
 **fi**, rivi 233
 - vanha: Kun virta kulkee johtimessa, johdin lämpenee: osa sähköenergiasta muuttuu johtimen sisäenergiaksi ja siirtyy lämpönä ympäristöön, vaikka siirtyminen on nopeaa.
