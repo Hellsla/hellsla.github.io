@@ -18,6 +18,7 @@ Vanha täysi teksti 16.12.2026 siivouksesta on lokin osiossa "Siirretty 2026-12-
 3. Haku (86.1–86.3, 102.3) ja virhevihjeet (86.8).
 4. TSC (98: 98.13, 98.4, 98.14, 98.16, 98.15, 98.12, 98.17, 98.18) ja FY14 (97.7, 97.8, 97.9) valmiiksi, kumpikin omana rinnakkaisena ketjunaan kohtien 1–3 ohella.
 5. CSI:n pilotti (81, 102.2; aloitus vaatii opettajan hyväksynnän `D5`), sen jälkeen Ahjo 1, Ahjo 2 ja Dronelabra.
+6. Varaukset 2026-12-22 (20 tekijää, B 539; kukin avaa oman luonnos-PR:n): 47.5 FY4, FY8, FY5, FY3, FY7 ja FY1–FY2 (kukin vain `docs/audits/2026-12-22-yo-<kurssi>/`, koonti `yo/tehtavat.json`:iin myöhemmin yhdessä PR:ssä) · 48 PR 3b · 98.4, sitten 98.14 · 97.7 ja 97.8a · 101.3 · 102.1 · 102.3 ja 86.1–86.3 · 102.4, sitten 88.3 · 102.5, CI-askeleen "TSC audit" aikaraja ja "joulina" → "jouleina".
 
 - 17.12. yhdistetty mm. TSC 98.3b–d (kaikki 12 projektisivua + Mission), FY14 97.1 ja 97.2, esityksen korjaukset (#1526, B 481); `main` vihreä, julkaisu ok. Avoimia PR:iä 39 (noin 33 luonnosta).
 - Valmiina katselmointiin: #1524 (97.3 FY14 rekisteri, jaettu, yksin); opettaja hyväksyi #1524:n ja #1519:n (B 482). #1525 (98.5, B 483) odottaa vain CI:tä ja koordinaattorin yhdistämistä. #1519 (en-desimaali) odottaa fy1-3/5/6:n katselmointeja.

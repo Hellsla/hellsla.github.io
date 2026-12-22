@@ -606,7 +606,7 @@ The voltage of the battery pack, about $51\,\text{V}$ and when fully charged abo
 
 The risk of electric shock depends among other things on the contact conditions, such as the moisture of the skin, and on the current path through the body.
 
-In addition, about $10\,\text{kWh}$ of energy is stored in the battery pack, and even a single short-circuiting tool or piece of jewellery can release it as an arc and heat.
+In addition, about $10\,\text{kWh}$ of energy is stored in the battery pack, and even a single short-circuiting tool or piece of jewellery can release a large part of it as an arc and heat.
 
 That is why the bare conducting parts of the battery pack are not handled without appropriate protection and skill, and in work on the battery pack the manufacturer's instructions and electrical safety procedures are followed.
 **Reasonableness:** The estimate is an upper limit, because the resistance of the spanner and the joints decreases the current. If the $4.0\,\text{m}\Omega$ of the cable were included, the current would still be about $4\,\text{kA}$.
