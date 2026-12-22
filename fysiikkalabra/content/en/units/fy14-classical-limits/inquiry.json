@@ -193,8 +193,8 @@
    "id": "camera",
    "stage": "sovella",
    "type": "numeric",
-   "title": "Apply: a thermal camera",
-   "prompt": "A thermal camera shows that the radiation from a person's forehead has its peak at $\\lambda_\\text{max} = 9.4\\ \\mu\\text{m}$. Treat the skin as a black body and calculate its temperature in kelvins.",
+   "title": "Apply: infrared light from skin",
+   "prompt": "An infrared spectrometer shows that the radiation from a person's forehead has its peak at $\\lambda_\\text{max} = 9.4\\ \\mu\\text{m}$. Treat the skin as a black body and calculate its temperature in kelvins.",
    "answer": 308,
    "unit": "K",
    "tolerance": 0.02,
@@ -296,7 +296,7 @@
     },
     {
      "text": "Red hot is hotter, because red is the colour of danger.",
-     "feedback": "In thermal radiation red is the *coolest* visible glow: only the long-wave edge of the spectrum reaches the visible band. Heating moves the peak to shorter wavelengths."
+     "feedback": "In thermal radiation red is the *coolest* visible glow: only the short-wave edge of the spectrum reaches the red end of the visible band. Heating moves the peak to shorter wavelengths."
     },
     {
      "text": "Both glows have the same temperature in different light.",

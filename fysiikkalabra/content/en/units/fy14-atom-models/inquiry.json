@@ -40,12 +40,12 @@
    "choices": [
     {
      "text": "All pass through, each turned by a tiny angle at most.",
-     "feedback": "That is what Thomson's model predicts, because its positive charge is spread out and pushes only weakly, and it is what everyone expected. The experiment showed something else: a few alpha particles bounced back, about one in 8000 from a thin platinum foil. Thomson's model could not explain this."
+     "feedback": "That is what Thomson's model predicts, because its positive charge is spread out and pushes only weakly, and it is what everyone expected. The experiment showed something else: a few alpha particles bounced back, about one in 8000 from a platinum reflector. Thomson's model could not explain this."
     },
     {
      "text": "Most pass almost straight; a very few bounce back.",
      "correct": true,
-     "feedback": "This is what Geiger and Marsden saw: most alpha particles went through with small deflections, and about one in 8000 was turned through more than $90^\\circ$ by a thin platinum foil. Thomson's model could not explain the bounces; a tiny, heavy nucleus could."
+     "feedback": "This is what Geiger and Marsden saw: most alpha particles went through with small deflections, and about one in 8000 was turned through more than $90^\\circ$ by a platinum reflector. Thomson's model could not explain the bounces; a tiny, heavy nucleus could."
     },
     {
      "text": "Most bounce back, because the atoms are packed tight.",
@@ -188,7 +188,7 @@
       "feedback": "You calculated $\\lambda/(hc)$, upside down. The energy is $E = hc/\\lambda$: a longer wavelength gives a smaller energy."
      }
     ],
-    "solution": "**Given:** $\\lambda = 656.3\\ \\text{nm}$, $hc = 1240\\ \\text{eV} \\cdot \\text{nm}$ (that is, $6.626 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s} \\cdot 2.998 \\cdot 10^{8}\\ \\text{m/s}$ in electronvolts and nanometres). Find the photon energy $E$.\n\n**Principle:** Light of one wavelength consists of photons with the same energy $E = hf$; with $f = c/\\lambda$ this is $E = hc/\\lambda$.\n\n**Formula:** $E = hc/\\lambda$.\n\n**Unit conversions:** None: $hc$ is in $\\text{eV} \\cdot \\text{nm}$ and $\\lambda$ in nanometres, so the result is in electronvolts.\n\n**Substitution:** $E = 1240\\ \\text{eV} \\cdot \\text{nm} : 656.3\\ \\text{nm} = 1.889\\ \\text{eV}$.\n\n**Answer:** $E \\approx 1.89\\ \\text{eV}$. Three significant figures, like $hc$.\n\n**Reasonableness:** Visible photons have $1.6\\text{–}3.3\\ \\text{eV}$, and red ones are at the low end: $1.89\\ \\text{eV}$ fits. In joules: $1.889\\ \\text{eV} \\cdot 1.602 \\cdot 10^{-19}\\ \\text{J/eV} = 3.03 \\cdot 10^{-19}\\ \\text{J}$."
+    "solution": "**Given:** $\\lambda = 656.3\\ \\text{nm}$, $hc = 1240\\ \\text{eV} \\cdot \\text{nm}$ (that is, $6.626 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s} \\cdot 2.998 \\cdot 10^{8}\\ \\text{m/s}$ in electronvolts and nanometres). Find the photon energy $E$.\n\n**Principle:** Light of one wavelength consists of photons with the same energy $E = hf$; with $f = c/\\lambda$ this is $E = hc/\\lambda$.\n\n**Formula:** $E = hc/\\lambda$.\n\n**Unit conversions:** None: $hc$ is in $\\text{eV} \\cdot \\text{nm}$ and $\\lambda$ in nanometres, so the result is in electronvolts.\n\n**Substitution:** $E = 1240\\ \\text{eV} \\cdot \\text{nm} : 656.3\\ \\text{nm} = 1.889\\ \\text{eV}$.\n\n**Answer:** $E \\approx 1.89\\ \\text{eV}$. Three significant figures, like $hc$.\n\n**Reasonableness:** Visible photons have $1.7\\text{–}3.3\\ \\text{eV}$, and red ones are at the low end: $1.89\\ \\text{eV}$ fits. In joules: $1.889\\ \\text{eV} \\cdot 1.602 \\cdot 10^{-19}\\ \\text{J/eV} = 3.03 \\cdot 10^{-19}\\ \\text{J}$."
    }
   },
   {

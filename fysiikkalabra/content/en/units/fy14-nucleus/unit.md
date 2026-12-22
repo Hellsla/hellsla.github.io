@@ -18,7 +18,7 @@ An atom has a tiny **nucleus** with **electrons** around it (Rutherford, 1911). 
 | neutron | $0$ | $1.00866$ | nucleus |
 | electron | $-e$ | $0.00055$ | around it |
 
-Here $e = 1.602 \cdot 10^{-19}\ \text{C}$ is the elementary charge and $1\ \text{u} = 1.661 \cdot 10^{-27}\ \text{kg}$ the **atomic mass unit**. A proton is $1836$ times as heavy as an electron, so almost all the mass of an atom is in the nucleus, although its diameter is only $1/60\,000$ (hydrogen) to $1/27\,000$ (uranium) of the atom's.
+Here $e = 1.602 \cdot 10^{-19}\ \text{C}$ is the elementary charge and $1\ \text{u} = 1.661 \cdot 10^{-27}\ \text{kg}$ the **atomic mass unit**. A proton is $1836$ times as heavy as an electron, so almost all the mass of an atom is in the nucleus, although its diameter is only about $1/60\,000$ to $1/20\,000$ of the atom's.
 
 ```pysahdy
 Why is almost all the mass of an atom in the nucleus, although the nucleus is tiny?
