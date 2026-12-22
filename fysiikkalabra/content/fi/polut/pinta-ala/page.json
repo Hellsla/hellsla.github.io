@@ -17,7 +17,7 @@
     "a) Mitä suuretta kuvaajan ja $t$-akselin väliin jäävä pinta-ala kuvaa? Perustele akselien yksiköillä.",
     "b) Kuinka paljon säiliön vesimäärä muuttuu $15\\,\\text{min}$:n aikana? Mitä $t$-akselin alapuolinen osa tarkoittaa?",
     "c) Opiskelija laskee molemmat pinta-alat positiivisina ja saa $1{,}0 \\cdot 10^{2}\\,\\text{l}$. Mitä tämä luku kertoo, ja miksi se ei ole vesimäärän muutos?",
-    "d) Toisessa kuvaajassa on auton paikka $x$ (m) ajan $t$ (s) funktiona. Onko pinta-alalla tässä merkitystä? Selitä, milloin pinta-alalla on merkitys, ja käytä apuna neljää tehtävää."
+    "d) Ajattele sitten toista kuvaajaa, jossa on auton paikka $x$ (m) ajan $t$ (s) funktiona. Onko pinta-alalla tässä merkitystä? Selitä, milloin pinta-alalla on merkitys, ja käytä apuna neljää tehtävää."
   ],
   "model": [
     "a) Pinta-ala kuvaa säiliön vesimäärän muutosta. Akselien yksiköiden tulo on $\\tfrac{\\text{l}}{\\text{min}} \\cdot \\text{min} = \\text{l}$.",
@@ -28,7 +28,7 @@
     "Vettä on lopuksi $20\\,\\text{l}$ enemmän kuin alussa. Akselin alapuolinen osa ($-40\\,\\text{l}$) on vettä, joka poistuu säiliöstä.",
     "c) Luku kertoo, kuinka paljon vettä kulki säiliöön ja sieltä pois yhteensä. Se ei ole muutos, koska suunta katoaa: ulos valunut vesi lasketaan mukaan lisäyksenä. Sama ero on matkalla ja siirtymällä.",
     "d) Tässä ei. Pinta-alan yksikkö olisi $\\text{m}\\cdot\\text{s}$, eikä paikka kerro, paljonko jokin toinen suure muuttuu sekunnissa. Tästä kuvaajasta luetaan kulmakerroin, joka on nopeus.",
-    "Pinta-alalla on merkitys, kun pystyakselin suure kertoo, paljonko jokin toinen suure muuttuu tai karttuu vaaka-akselin yksikköä kohti. Nopeus kertoo, paljonko paikka muuttuu sekunnissa, teho, paljonko energiaa siirtyy sekunnissa, virta, paljonko varausta kulkee sekunnissa, ja liikkeen suuntainen voima, paljonko työtä se tekee metriä kohti ($\\text{N} = \\text{J/m}$). Silloin pinta-ala kertoo, paljonko tämä toinen suure muuttuu tai karttuu yhteensä. Vaaka-akselin alapuolinen osa lasketaan negatiivisena."
+    "Pinta-alalla on merkitys, kun pystyakselin suure kertoo, paljonko jokin toinen suure muuttuu tai karttuu vaaka-akselin yksikköä kohti. Nopeus kertoo, paljonko paikka muuttuu sekunnissa; teho, paljonko energiaa siirtyy sekunnissa; virta, paljonko varausta kulkee sekunnissa; ja liikkeen suuntainen voima, paljonko työtä se tekee metriä kohti ($\\text{N} = \\text{J/m}$). Silloin pinta-ala kertoo, paljonko tämä toinen suure muuttuu tai karttuu yhteensä. Vaaka-akselin alapuolinen osa lasketaan negatiivisena."
   ],
   "criteria": [
     "a: pinta-ala on säiliön vesimäärän muutos, ja perusteluna on yksiköiden tulo $\\tfrac{\\text{l}}{\\text{min}} \\cdot \\text{min} = \\text{l}$.",

@@ -17,7 +17,7 @@
     "a) Which quantity does the area between the graph and the $t$-axis describe? Justify your answer with the units on the axes.",
     "b) How much does the amount of water in the tank change during $15\\,\\text{min}$? What does the part below the $t$-axis mean?",
     "c) A student counts both areas as positive and gets $1.0 \\cdot 10^{2}\\,\\text{l}$. What does this number tell you, and why is it not the change in the amount of water?",
-    "d) Another graph shows the position $x$ (m) of a car as a function of time $t$ (s). Does the area mean anything here? Explain when an area has a meaning, using the four tasks."
+    "d) Now think of another graph that shows the position $x$ (m) of a car as a function of time $t$ (s). Does the area mean anything here? Explain when an area has a meaning, using the four tasks."
   ],
   "model": [
     "a) The area describes the change in the amount of water in the tank. The product of the units on the axes is $\\tfrac{\\text{l}}{\\text{min}} \\cdot \\text{min} = \\text{l}$.",

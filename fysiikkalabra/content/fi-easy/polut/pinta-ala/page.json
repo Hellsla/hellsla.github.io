@@ -12,12 +12,12 @@
   "row_heading": "Teemapolut",
   "row_text": "Neljä tehtävää, sama ajatus: mitä kuvaajan pinta-ala tarkoittaa?",
   "question_heading": "Siirtokysymys: vesisäiliö",
-  "question_intro": "Säiliöön pumpataan vettä. Sen jälkeen vettä valuu ulos. Kuvaajassa on tilavuusvirta $q_V$ ajan $t$ funktiona. Tilavuusvirta kertoo, kuinka nopeasti veden määrä virtaa. Kun $q_V$ on positiivinen, säiliön vesimäärä kasvaa. Kun $q_V$ on negatiivinen, vesimäärä pienenee.",
+  "question_intro": "Säiliöön pumpataan vettä. Sen jälkeen vettä valuu ulos. Kuvaajassa on tilavuusvirta $q_V$ ajan $t$ funktiona. Tilavuusvirta kertoo, kuinka paljon vettä virtaa minuutissa. Kun $q_V$ on positiivinen, säiliön vesimäärä kasvaa. Kun $q_V$ on negatiivinen, vesimäärä pienenee.",
   "questions": [
     "a) Mitä suuretta pinta-ala kuvaa? Pinta-ala on kuvaajan ja $t$-akselin välissä. Perustele yksiköillä.",
     "b) Kuinka paljon säiliön vesimäärä muuttuu $15\\,\\text{min}$:n aikana? Mitä $t$-akselin alapuolella oleva osa tarkoittaa?",
     "c) Opiskelija laskee molemmat pinta-alat positiivisina. Hän saa $1{,}0 \\cdot 10^{2}\\,\\text{l}$. Mitä tämä luku kertoo? Miksi se ei ole vesimäärän muutos?",
-    "d) Toisessa kuvaajassa on auton paikka $x$ (m) ajan $t$ (s) funktiona. Onko pinta-alalla nyt merkitystä? Selitä, milloin pinta-alalla on merkitys. Käytä apuna neljää tehtävää."
+    "d) Ajattele toista kuvaajaa. Siinä on auton paikka $x$ (m) ajan $t$ (s) funktiona. Onko pinta-alalla nyt merkitystä? Selitä, milloin pinta-alalla on merkitys. Käytä apuna neljää tehtävää."
   ],
   "model": [
     "a) Pinta-ala kuvaa säiliön vesimäärän muutosta. Yksiköiden tulo on $\\tfrac{\\text{l}}{\\text{min}} \\cdot \\text{min} = \\text{l}$.",
@@ -35,6 +35,6 @@
     "b: muutos on $+20\\,\\text{l}$. Akselin alapuolella oleva osa on vettä, joka lähtee säiliöstä.",
     "c: $1{,}0 \\cdot 10^{2}\\,\\text{l}$ on sisään ja ulos kulkenut vesi yhteensä. Muutoksessa ulos valunut vesi vähennetään.",
     "d: paikan kuvaajan pinta-alalla ei ole merkitystä. Perustelu käyttää suureiden yhteyttä, ei vain yksikköä.",
-    "d: kerroit, milloin pinta-alalla on merkitys. Käytit esimerkkinä ainakin yhtä neljästä tehtävästä."
+    "d: pinta-alalla on merkitys, kun pystyakselin suure kertoo, paljonko toinen suure muuttuu, kun vaaka-akselilla mennään yksi yksikkö. Sinulla on esimerkkinä ainakin yksi neljästä tehtävästä."
   ]
 }

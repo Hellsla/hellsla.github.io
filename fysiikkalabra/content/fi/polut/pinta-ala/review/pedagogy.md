@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1f0bb40dc5ad9f69
+CONTENT-HASH: aed13b1f449e045e
 
 ## Blocking
 None.
@@ -17,3 +17,9 @@ None.
 - Phone (390 px) fi, fi-easy, en: graphs legible; the b) chain wraps into aligned rows, so the earlier draft review's condition is met in the fi, fi-easy (390) and en (1280) captures opened.
 - 1280 px fi and the FY9 "Teemapolut" box: usable and clear. Workload is modest.
 - `polku.py check` passes; hash unchanged at start and end.
+
+## Delta (aed13b1f449e045e)
+- Polish 1 and 2 above are fixed (fi-easy criterion d and "kuinka paljon vettä virtaa minuutissa").
+- d) now opens by introducing a second graph (fi, fi-easy, en): the switch from the tank is clearer. The fi model answer change is punctuation only (semicolons), read from the diff.
+- Tank figure (height 310, origin "0"): in the fi, fi-easy and en captures at 390 px and 1280 px the "0" is clear, nothing is clipped and the graph stays legible; no answer disclosed.
+- Hash matches. No new findings.

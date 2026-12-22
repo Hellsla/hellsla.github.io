@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1f0bb40dc5ad9f69
+CONTENT-HASH: aed13b1f449e045e
 
 ## Blocking
 None (no A or B findings).
@@ -22,3 +22,11 @@ Optional; both concern only `content/fi-easy/polut/pinta-ala/page.json`.
 - Criteria ask only what the questions ask.
 - Language parity fi / en / fi-easy: same numbers, units, signs and physics, apart from the two polish items.
 - Captures viewed: sivu-fi-1280, sivu-en-390, malli-fi-1280. The other captures were not opened; those languages were judged from their texts.
+
+## Delta (from 1f0bb40dc5ad9f69)
+No A or B findings. Judged from the diff; captures viewed: sivu-fi-1280, sivu-en-390, sivu-fi-easy-1280.
+- Question d (fi, en, fi-easy): "think of another graph" makes clear that x(t) is not the tank graph; task and answer unchanged.
+- fi-easy intro: volume flow as the water that flows per minute is right and fits the unit l/min.
+- fi-easy criterion d now states the condition (polish item 2 above is done); it agrees with the model answer and the fi and en criteria.
+- fi model d: only semicolons changed; the four rates are the same.
+- Figure: the "0" stands at the level of the t-axis, between -4 and 4, so the scale is right. Height 310 clips nothing; data unchanged: 12 * 5 = 60 l, -4 * 10 = -40 l, net +20 l.
