@@ -1,24 +1,27 @@
-VERDICT: FAIL
-CONTENT-HASH: 19a42a50e6f10221
+VERDICT: PASS
+CONTENT-HASH: 0420864d73b49c86
 
-Delta review of the rubric change (criteria to ticks, tick sentences in "Hyväksytään myös").
+Delta review of the rubric change (criteria to ticks), second round: the corrected ticks of commits dc34f655 and c24ea45f and the sentences that name them.
 
 ## Blocking
-1. **A, fy7-s5 d, tick 3 "Ehdotin toista kertalukua …". MEANING.** The task asks how to improve the measurement so that He and Na separate. The tick accepts only the second order plus a better goniometer or finer grating. A 0,01° goniometer alone (first-order difference 0,05°) or a finer grating alone (1500 lines/mm: 0,26°) is also correct but cannot be ticked. The old "justified improvement" is lost. Fix without touching the tick: a "Hyväksytään myös" bullet accepting either with a numerical reason.
-2. **A, fy7-s5 a, tick 1 "Valitsin vaaka-akselille $k\lambda$:n …". MEANING.** The task leaves the axes open. Swapped axes also give one line through the origin (slope d) but cannot be ticked. Fix: a bullet accepting them.
+None. Both earlier findings are resolved:
+- fy7-s5 d tick 3 now accepts the second order with a better goniometer or finer grating, a 0,01° goniometer alone, or a clearly finer grating alone, with the angle difference written down.
+- fy7-s5 a tick 1 now accepts the axes either way round, with slope 1/d or d.
 
 ## Polish
-- MEANING: fy7-s3 b tick 1 lost "the same power". The task fixes 6,0 MW, so not blocking.
-- MEANING: fy7-s3 d: the accepted "about 30 times" estimate gives neither 4500 mm² nor 20 t to 610 t, which ticks 1 and 2 "Laskin, että johtimien massa kasvaisi …" state as calculated.
-- MEANING: fy7-s4 b tick 3 also requires the room-temperature object, which the task does not ask for (unchanged from the old criterion).
+- fy7-s5 d: the solution still presents only the second order with a further improvement. A "Hyväksytään myös" bullet for the other two would match the tick.
 - fy7-s1 e: the 27,3 kV bullet omits the comparison with the 10 % variation that its tick requires.
 - fy7-s2 c: the peak-value bullet shows numbers only; its tick requires symbols first.
 - fy7-s5 c: the graph-reading bullet does not say whether the equation tick is earned.
-- fy7-s5 b: the detail names one point, the tick two. Add the origin as the second.
-- fy7-s5 d tick 3: "Lisäksi tarvitaan …" is a statement, not an act. fi and en say the student wrote it ("Kirjoitin, että lisäksi tarvitaan …").
+- fy7-s5 d tick 3: the three accepted improvements run together in one comma list. Separate them so that each is clearly enough alone.
 
 ## Checked
-- Tasks, answers and part sums unchanged (83 p); solutions differ only by the 17 added sentences.
-- Every number in the ticks, details and bullets recomputed from the task data; all agree.
-- Other ticks: physics right, not stricter than before, same content in all languages. Other bullets satisfy their ticks.
+- fy7-s3 b1: "at the same power" is back, so the inverse proportion of current and voltage is stated with its condition.
+- fy7-s3 d1, d2: resistance 1/30, area and mass 30-fold (5,5² = 30,25). The accepted estimate now satisfies both ticks, and so does a full calculation (4540 mm², 613 t).
+- fy7-s4 b3: asks only what the task asks; the physics is right.
+- fy7-s5 a1: sin θ = kλ/d gives a line through the origin, slope 1/d, or d with swapped axes.
+- fy7-s5 b1: one point far from the origin on a line through the origin is enough. It matches the detail and the solution.
+- fy7-s5 d3, helium–sodium angle difference recomputed: 0,05° in the first order (above 0,01°), 0,14° in the second, 0,39° in the second with 800 lines/mm, 0,26° in the first with 1500 lines/mm. Each accepted improvement separates the maxima.
+- The naming sentences in s3 d, s5 a and s5 b quote the new ticks, and their methods satisfy them.
+- The three languages say the same. Points unchanged (83 p). Everything else was judged in the first round.
 - Hash same at start and end.

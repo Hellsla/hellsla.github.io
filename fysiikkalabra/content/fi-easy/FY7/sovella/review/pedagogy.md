@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 19a42a50e6f10221
+CONTENT-HASH: 0420864d73b49c86
 
 ## Blocking
 None.
 
 ## Polish
-- s4 b, tick 3: two acts in one tick (slab bright enough; room-temperature object does not glow). The question does not ask about the latter; the old criterion bundled both. MEANING: splitting or dropping the second changes the tick.
-- s5 b, graph tick (shared text): it asks for two far-apart points written or marked, while its detail and the model solution read one far point (the origin is the implicit second). A student using a software fit cannot tick it either. MEANING: naming the origin or a fit would change the tick.
-- s3 d, "Hyväksytään myös": a 30-fold area-and-mass estimate is said to earn the ticks naming about 4500 mm^2 and 20 t to 610 t, which that student never calculated. MEANING if the tick texts are widened.
-- s1 b, "Hyväksytään myös": the energy route computes W numerically before solving v, although the equation tick says "before substituting numbers". The bullet could say to solve v = sqrt(2W/m) symbolically first.
-- s5 c, "Hyväksytään myös": the graph route is given only the calculation tick; a student using it would not write λ = d sin θ, so whether the equation tick is earned is unclear.
+- s5 a, tick 1: one tick now holds choosing the axes, the line through the origin and the slope (the build's tick check flags fi for this). A student with only some of these cannot tell whether to tick. MEANING: splitting or trimming changes the tick.
+- s5 b, graph tick: a gradient taken from a software fit still cannot be ticked. MEANING: adding the fit would widen the tick.
+- s5 d, tick 3: it now accepts a 0.01° goniometer or a clearly finer grating on its own, but the model solution presents these only alongside the second order. One "Hyväksytään myös" sentence would show the student they count.
+- s3 d, tick 1 detail: it gives the 7.6 cm thickness without the 4500 mm^2 area it follows from, since the tick no longer names the area.
+- s1 b, "Hyväksytään myös": the energy route computes W numerically before solving v, although the equation tick says "before substituting numbers".
+- s5 c, "Hyväksytään myös": the graph route names only the calculation tick, so whether the equation tick is earned is unclear.
+- s5 d, tick 3: the three accepted options are chained with commas and are hard to separate in plain Finnish. Numbering them would help without changing the meaning.
 
 ## Checked
-- Delta review of the rubric change only (rubric lines turned into ticks, plus one sentence in each "Hyväksytään myös" bullet). Tasks, figures and solutions otherwise not re-reviewed.
-- Old criteria against new ticks in all five tasks: part and task points unchanged; nothing required is lost or made clearly stricter.
-- Ticks are first-person, observable acts and fit their tasks, including the shared key texts.
-- Alternative methods satisfy their named ticks, with the reservations above.
-- Numbers in the tick details agree with the model solutions where compared (s1, s2, s5).
-- fi-easy tick and detail texts compared with fi: same content and same requirements.
+- Delta review of the rubric change and its teacher-approved corrections (commits dc34f655, c24ea45f): ticks s3 b1, d1, d2; s4 b3; s5 a1, b1, d3, and the "Hyväksytään myös" sentences naming them. The rest rests on the earlier delta review.
+- Fixed since the last report: the second act in s4 b3; the s3 d ticks now match the 30-fold estimate; s5 b1 now matches its detail and the solution; s3 b1 states the same-power condition.
+- Each changed tick is something a student can see in their own answer; points and part sums unchanged.
+- Naming sentences point to the new tick openings.
+- fi-easy changed ticks and naming sentences match fi.
