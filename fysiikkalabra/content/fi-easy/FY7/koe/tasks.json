@@ -612,7 +612,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että suurempi jännite pienentää virtaa. Häviöteho $RI^2$ pienenee virran neliön mukaan.",
+       "text": "Kirjoitin, että samalla teholla suurempi jännite pienentää virtaa. Häviöteho $RI^2$ pienenee virran neliön mukaan.",
        "tag": "concept",
        "points": 1
       },

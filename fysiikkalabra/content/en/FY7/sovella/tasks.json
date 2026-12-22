@@ -452,7 +452,7 @@
               "points": 1
             },
             {
-              "text": "I wrote that the current falls as the voltage rises and the loss depends on current squared, while a thicker conductor reduces the loss only in proportion to its area.",
+              "text": "I wrote that the current falls in the same ratio as the voltage rises and the loss depends on current squared, while a thicker conductor reduces the loss only in proportion to its area.",
               "tag": "concept",
               "points": 1
             },
