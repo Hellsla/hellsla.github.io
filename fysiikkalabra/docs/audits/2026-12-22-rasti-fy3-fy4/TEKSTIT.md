@@ -693,9 +693,13 @@ Nykyinen:
 
 Ehdotus:
 - ☐ rasti 1 (oma teksti, tag `experiment`)
-  - fi: Kirjoitin, että virhe on systemaattinen ja että jo $2\,\text{mm}$:n siirtymä muuttaa tulosta noin $10\,{}^\circ\text{C}$, koska suora jatketaan kauas mittausalueen ulkopuolelle.
-  - en: I wrote that the error is systematic and that a shift of just $2\,\text{mm}$ changes the result by about $10\,{}^\circ\text{C}$ because the line is extended far beyond the measuring range.
-  - fi-easy: Kirjoitin, että virhe on systemaattinen. Jo $2\,\text{mm}$:n siirtymä muuttaa tulosta noin $10\,{}^\circ\text{C}$, koska suora jatketaan kauas mittausalueen ulkopuolelle.
+  - fi: Kirjoitin, että virhe on systemaattinen ja että jo $2\,\text{mm}$:n siirtymä muuttaa tulosta noin $9\,{}^\circ\text{C}$, koska suora jatketaan kauas mittausalueen ulkopuolelle.
+  - en: I wrote that the error is systematic and that a shift of just $2\,\text{mm}$ changes the result by about $9\,{}^\circ\text{C}$ because the line is extended far beyond the measuring range.
+  - fi-easy: Kirjoitin, että virhe on systemaattinen. Jo $2\,\text{mm}$:n siirtymä muuttaa tulosta noin $9\,{}^\circ\text{C}$, koska suora jatketaan kauas mittausalueen ulkopuolelle.
+  - uusi detail:
+    - fi: Pyöristettynä noin $10\,{}^\circ\text{C}$ hyväksytään.
+    - en: A rounded value of about $10\,{}^\circ\text{C}$ is accepted.
+    - fi-easy: Myös pyöristetty arvo, noin $10\,{}^\circ\text{C}$, hyväksytään.
 
 
 ## fy3-k3 · Mäntä ja punnus (FY3 esimerkkikoe)
