@@ -59,8 +59,10 @@ new p5((p) => {
     if (p.__H !== G.H) { p.__H = G.H; p.resizeCanvas(600, G.H); setTimeout(() => p.redraw(), 0); return; }
     labels = [];
     p.background(255);
-    grect(0, 0, 600, G.picH, [[246, 241, 230], [255, 255, 255]]);
+    grect(0, 0, 600, G.picH, [[240, 236, 226], [250, 248, 243], [255, 255, 255]]);
     picture(S, Ptot, L);
+    { const c = p.drawingContext; c.save(); const sh = c.createLinearGradient(0, G.picH, 0, G.picH + 9 * sk);   // the panel's edge: a soft shadow
+      sh.addColorStop(0, 'rgba(31,41,51,0.12)'); sh.addColorStop(1, 'rgba(31,41,51,0)'); c.fillStyle = sh; c.fillRect(0, G.picH, 600, 9 * sk); c.restore(); }
     p.stroke(220); p.strokeWeight(1); p.line(0, G.picH, 600, G.picH);
     graph(S, Ptot, L);
     window.simState.labels = labels;
@@ -71,7 +73,8 @@ new p5((p) => {
   function picture(S, Ptot, L) {
     const { sx, yc, ground } = G;
     // ground with grass edge
-    p.noStroke(); p.fill(...SANDD); p.rect(0, ground, 600, 8 * sk);
+    grect(0, ground, 600, 8 * sk, [[244, 218, 160], SANDD, [212, 178, 112]]);                            // the floor boards, lit from above
+    p.noStroke(); p.fill(31, 41, 51, 20); p.rect(0, ground + 8 * sk, 600, 3 * sk);
     p.stroke(...WOOD); p.strokeWeight(2 * sk); p.line(0, ground, 600, ground);
     // wavefront arcs: radius grows with the phase; brightness follows the level at that radius
     const c = p.drawingContext; c.save(); c.beginPath(); c.rect(sx, 0, 600 - sx, ground - 1); c.clip();
@@ -79,8 +82,10 @@ new p5((p) => {
     for (let rho = phase + 14; rho < 560; rho += 60) {
       const rm = Math.max(rho / G.sc, 0.3), Lr = level(intensity(Ptot, rm));
       const a = Math.min(1, Math.max(0.08, (Lr - 45) / 60));
+      p.strokeCap(p.SQUARE);
+      p.stroke(...HEATL, 90 * a); p.strokeWeight(10 * sk); p.arc(sx, yc, 2 * rho, 2 * rho, -1.05, 1.05);   // a soft glow round each front, fading with it
       p.stroke(...HEATC, 255 * a); p.strokeWeight(4 * sk);
-      p.arc(sx, yc, 2 * rho, 2 * rho, -1.05, 1.05);
+      p.arc(sx, yc, 2 * rho, 2 * rho, -1.05, 1.05); p.strokeCap(p.ROUND);
     }
     c.restore();
     speakers(S.N);
@@ -94,13 +99,21 @@ new p5((p) => {
 
   function speakers(N) {   // N cabinets in a block in front of x = sx, standing on the ground
     const cols = N <= 2 ? 1 : 2, rows = Math.ceil(N / cols), x0 = G.sx - 58 * ms, w = 58 * ms, top = G.yc - 46 * ms, h = G.ground - top;
-    const cwid = w / cols, chgt = h / rows;
+    const cwid = w / cols, chgt = h / rows, c = p.drawingContext;
+    p.noStroke(); p.fill(31, 41, 51, 34); p.ellipse(x0 + w / 2, G.ground + 2 * ms, w + 12 * ms, 6 * ms);   // the stack's shadow on the floor
     for (let i = 0; i < N; i++) {
       const cx = x0 + (i % cols) * cwid, cy = top + Math.floor(i / cols) * chgt;
-      p.fill(...INKC); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.rect(cx + 1, cy + 1, cwid - 2, chgt - 2, 3 * ms);
-      const rr = Math.min(cwid, chgt) * 0.34;
-      p.fill(...IRONC); p.stroke(...EDGE); p.strokeWeight(2 * ms); p.circle(cx + cwid / 2, cy + chgt / 2, 2 * rr);
-      p.noStroke(); p.fill(...EDGE); p.circle(cx + cwid / 2, cy + chgt / 2, 0.7 * rr);
+      c.save(); const cg = c.createLinearGradient(cx, cy, cx + cwid, cy + chgt);                        // the cabinet: dark, a sheen from the upper left
+      cg.addColorStop(0, 'rgb(64,76,88)'); cg.addColorStop(0.5, 'rgb(31,41,51)'); cg.addColorStop(1, 'rgb(20,28,36)');
+      c.fillStyle = cg; c.beginPath(); c.roundRect(cx + 1, cy + 1, cwid - 2, chgt - 2, 3 * ms); c.fill(); c.restore();
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5 * sk); p.rect(cx + 1, cy + 1, cwid - 2, chgt - 2, 3 * ms);
+      const rr = Math.min(cwid, chgt) * 0.34, mx = cx + cwid / 2, my = cy + chgt / 2;
+      c.save(); const rg = c.createRadialGradient(mx - 0.3 * rr, my - 0.3 * rr, 0.1 * rr, mx, my, rr);   // the cone
+      rg.addColorStop(0, 'rgb(150,160,170)'); rg.addColorStop(0.7, 'rgb(108,117,125)'); rg.addColorStop(1, 'rgb(70,80,90)');
+      c.fillStyle = rg; c.beginPath(); c.arc(mx, my, rr, 0, 2 * Math.PI); c.fill(); c.restore();
+      p.noFill(); p.stroke(...EDGE); p.strokeWeight(2 * ms); p.circle(mx, my, 2 * rr);
+      p.noStroke(); p.fill(...EDGE); p.circle(mx, my, 0.7 * rr);
+      p.fill(226, 232, 238, 220); p.circle(mx - 0.1 * rr, my - 0.1 * rr, 0.24 * rr);
     }
   }
 
@@ -108,12 +121,19 @@ new p5((p) => {
     const { yc, ground } = G;
     p.stroke(...INKC); p.strokeWeight(2 * ms);
     p.line(x, yc + 48 * ms, x - 16 * ms, ground); p.line(x, yc + 48 * ms, x + 16 * ms, ground); p.line(x, yc + 48 * ms, x, ground);
-    p.fill(...ALU); p.stroke(...INKC); p.strokeWeight(2 * ms); p.rect(x - 13 * ms, yc + 8 * ms, 26 * ms, 40 * ms, 4 * ms);
-    p.fill(...GLASSC); p.strokeWeight(1.2 * ms); p.rect(x - 9 * ms, yc + 13 * ms, 18 * ms, 11 * ms, 2 * ms);
+    const c = p.drawingContext;
+    p.noStroke(); p.fill(31, 41, 51, 30); p.ellipse(x, ground + 2 * ms, 40 * ms, 5 * ms);               // the tripod's shadow on the floor
+    c.save(); const bg = c.createLinearGradient(x - 13 * ms, 0, x + 13 * ms, 0);                        // the meter's aluminium body
+    bg.addColorStop(0, 'rgb(170,180,190)'); bg.addColorStop(0.35, 'rgb(232,236,240)'); bg.addColorStop(1, 'rgb(160,170,182)');
+    c.fillStyle = bg; c.beginPath(); c.roundRect(x - 13 * ms, yc + 8 * ms, 26 * ms, 40 * ms, 4 * ms); c.fill(); c.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * ms); p.rect(x - 13 * ms, yc + 8 * ms, 26 * ms, 40 * ms, 4 * ms);
+    p.noStroke(); p.fill(...EDGE); for (const q of [-5, 0, 5]) p.circle(x + q * ms, yc + 36 * ms, 3 * ms);   // its keys
+    p.stroke(...INKC); p.fill(...GLASSC); p.strokeWeight(1.2 * ms); p.rect(x - 9 * ms, yc + 13 * ms, 18 * ms, 11 * ms, 2 * ms);
     const bar = Math.max(0, Math.min(1, (L - 40) / 80));               // the display's bar grows with the level
     p.noStroke(); p.fill(...HEATC); p.rect(x - 7 * ms, yc + 15 * ms, 14 * ms * bar, 7 * ms);
     p.stroke(...INKC); p.strokeWeight(3 * ms); p.line(x, yc + 8 * ms, x, yc + 3 * ms);
     p.fill(...IRONC); p.strokeWeight(1.5 * sk); p.circle(x, yc, 10 * ms);
+    p.noStroke(); p.fill(214, 222, 230, 220); p.circle(x - 1.6 * ms, yc - 1.6 * ms, 3 * ms);
     lab('$L = ' + tx(L, 1) + '\\,\\text{dB}$', x, G.meterLab, 'c', INKC);
   }
 
@@ -121,6 +141,7 @@ new p5((p) => {
   function graph(S, Ptot, L) {
     const { ox, oy, gx1, gy1 } = G;
     const GX = (r) => ox + r / 20 * (gx1 - ox), GY = (l) => oy - (Math.min(Math.max(l, 40), 124) - 40) / 80 * (oy - gy1);
+    grect(ox, gy1, gx1 - ox, oy - gy1, [[253, 252, 248], [248, 246, 239]]);                              // the plot area, like graph paper
     p.stroke(...GRID); p.strokeWeight(1.5);
     for (let r = 5; r <= 20; r += 5) p.line(GX(r), oy, GX(r), gy1);
     for (let l = 60; l <= 120; l += 20) p.line(ox, GY(l), gx1, GY(l));
@@ -140,9 +161,11 @@ new p5((p) => {
     lab('$L\\,(\\text{dB})$', ox + 12 * sk, gy1 - 14 * sk, 'l', INKC);
     lab('$r\\,(\\text{m})$', 596, G.xlab, 'r', INKC);
     // the curve from 1 m to 20 m
-    p.noFill(); p.stroke(...HEATC); p.strokeWeight(3 * sk); p.beginShape();
-    for (let j = 0; j <= 190; j++) { const r = 1 + j * 0.1; p.vertex(GX(r), GY(level(intensity(Ptot, r)))); }
-    p.endShape();
+    for (const [col, wgt] of [[[255, 255, 255, 200], 6 * sk], [HEATC, 3 * sk]]) {                        // the curve on a pale rim
+      p.noFill(); p.stroke(...col); p.strokeWeight(wgt); p.beginShape();
+      for (let j = 0; j <= 190; j++) { const r = 1 + j * 0.1; p.vertex(GX(r), GY(level(intensity(Ptot, r)))); }
+      p.endShape();
+    }
     // the meter's point with dashed guides to the axes
     const x = GX(S.r), y = GY(L);
     p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([5 * sk, 5 * sk]);

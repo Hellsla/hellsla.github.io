@@ -1,22 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 77ae31cb0820fc66
+CONTENT-HASH: cbaaf8d75aec5ff0
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lesson.md paragraph "Miksi auton täytyy saavuttaa kaksinkertainen nopeus?" — about 150 words and it introduces the area between two (t,v) lines — split in two (why the lead grows, then why the overtake is late) and say "pinta-ala" once as a recap of the earlier chapter.
-- lesson.md "Kumpi kappale on edellä, riippuu myös liikkeen suunnasta …" — hard to parse — "Kun molemmat liikkuvat positiiviseen suuntaan, edellä on se, jonka viiva on ylempänä."
-- inquiry.json pred-1 / pred-2 / pred-3 — three core predictions plus two core experiments is heavy for one hour — mark pred-3 `optional` (it already sits in the closed "Lisää ennusteita" box), keeping exp-2 as is.
-- Worked example (16 m, 6,0 m/s, 2,0 m/s²) repeats exactly the numbers of hook, pred-2/3 and exp-2, so the algebra only confirms a table the student has already read; that is a good table-to-equation bridge, but say so in stage "Periaate" ("Sama tilanne kuin kokeessa 2, nyt laskemalla") so it does not look like a repeat.
-- lesson.md tram photo — caption names no physics; tie it to meeting and overtaking or drop it.
+- Case 5 (exp-3, optional) tells the student A is a bus and B a runner, but the sim draws a car and a cyclist. This was already so before the change. The text is clear, so it only confuses a little. A bus and runner sprite, or a plain note, would fix it.
+- At 390 px the velocity and acceleration arrows sit over the car body. They are readable now, with a white edge, and they carry labels in the legend, so this is not a problem.
 
 ## Checked
-- Path: prerequisites (x = x0 + vt, ½at²) are retrieved by the car-distance item (optional); the hook (when and where, who is faster) is answered by exp-2, Johtopäätös and the example only after commitment; slot goals (kohtaaminen, ohitus, reading intersections) covered.
-- Predictions refutable: exp-1 and exp-2 vary only t with the case locked; the table gives x_A, x_B, v_A and the gap, so lead peak (3,0 s, 25 m) and v_A = 16 m/s are read, not told. Wrong-option feedback repairs "same position = same speed" and "set speeds equal".
-- Pred-3 option figures needed and verdict-free; ei-kohtaa task shows that a negative root means before departure; the third exit-ticket item repeats it.
-- Etsi virhe tests exactly the central misconception (equal speeds ≠ meeting); siirto is a new situation (moottoripyörä), same method with 2v result.
-- Explain criteria in Johtopäätös and check-3 are observable and separate "samat nopeudet" from "samat paikat".
-- Worked example is staged in seven steps with the root choice explained; solutions follow the seven-step form.
-- Sim at 390/1280 px reviewed from captures: shared axis, (t,x) graph with intersection ring, boxes for use, assumptions and calculation; model values named.
-- Finnish and terms (kohtaaminen, ohitus, etumatka) consistent; exercises not judged.
+Read the whole packet: course goals, slot, glossary terms, lesson.md (Ydinajatus, Kaava, Esimerkki in seven stages, Yleinen virhekäsitys, Tiivistelmä), and inquiry.json in full (hook, retrieval, the three predictions, the sim text, experiments 1 to 3, the "no meeting" interpret task, the conclusion, reflect, Etsi virhe, transfer, the three checks), the exit ticket (3 questions) and the sim-spec.
+Opened before and after captures (t3 at 390 px, t5 at 1280 px, and the before t5). The text, positions, labels, controls and values are the same. The new ground and lanes, the car, the cyclist, the white-edged arrows, the ruler markers, the graph glow and the rings make each thing easier to tell apart. Colour never works alone: lines have different markers (circle and square), arrows are labelled in the legend, and the meeting ring is black. The arrow's length and direction are still readable. The graph still draws only the visited moments, and the prediction is not given away before the student acts.
+Learning path, predictions (each wrong option repairs its misconception), experiments (they can refute the predictions, with locked parameters) and the exit ticket are unchanged and sound. Finnish is clear. I did not run the preview; I judged from captures.

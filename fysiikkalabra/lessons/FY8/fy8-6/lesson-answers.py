@@ -76,5 +76,5 @@ a["tarkistus-2-k"] = k_g                                    # 4,167e-15 V s
 a["tarkistus-2-mis-k"] = k_g                                # mistake: the slope itself, without e
 a["tarkistus-1-red"] = E_eV(630)                            # 1,97 eV
 a["tarkistus-1-blue"] = E_eV(470)                           # 2,64 eV
-a["exit-1"] = h * c / (e * 470e-9)                          # blue 470 nm: U_k ≈ 2,64 V (a real one a little less, about 2,5 V)
+a["exit-1"] = h * c / (e * 405e-9)                          # exit ticket 1: violet 405 nm, hc/(e λ) ≈ 3,06 V
 print(json.dumps({k_: round(v, 6) if abs(v) >= 1e-3 else float(f"{v:.6g}") for k_, v in a.items()}))

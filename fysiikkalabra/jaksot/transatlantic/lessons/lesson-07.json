@@ -43,9 +43,9 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "$4\\,\\text{min}$: read what a minimum viable prototype is and which version of your project is yours.",
-    "$6\\,\\text{min}$: Book Club II. Discuss how limits on resources, time, energy and knowledge shape the problem in your book.",
-    "Then, at the start of the work part: choose the one job of your prototype and write your prediction."
+    "Essential · $4\\,\\text{min}$: read what a minimum viable prototype is and which version of your project is yours.",
+    "Essential · $6\\,\\text{min}$: Book Club II. Discuss how limits on resources, time, energy and knowledge shape the problem in your book.",
+    "Essential · Then, at the start of the work part: choose the one job of your prototype and write your prediction."
    ],
    "class": "jk-phases",
    "list_class": "jk-strip",
@@ -305,6 +305,7 @@
     "Find one trade-off: a choice that fixes one problem and costs something else. Say it with the frame “X gives …, but it costs …”.",
     "Which fact in your section can you check with a calculation, and which part is story?",
     "Critical thinking: what would you change in your own build today if your battery, your time or your parts were half as large?",
+    "Project link: which limit in your section would also limit your own project? How do the people in the book work around it?",
     "Write one sentence in your Mission Log: what did the book show you about limits?"
    ],
    "ordered": true,
@@ -345,10 +346,10 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "$5\\,\\text{min}$: plan. Write your MVP card and your prediction.",
-    "$30\\,\\text{min}$: build the smallest version, one piece at a time, and test each piece.",
-    "$8\\,\\text{min}$: first check. Run the check you wrote and record the result.",
-    "$12\\,\\text{min}$: document. Photo, sketch, code or calculation, and notes."
+    "Essential · $5\\,\\text{min}$: plan. Write your MVP card and your prediction.",
+    "Essential · $30\\,\\text{min}$: build the smallest version, one piece at a time, and test each piece.",
+    "Essential · $8\\,\\text{min}$: first check. Run the check you wrote and record the result.",
+    "Essential · $12\\,\\text{min}$: document. Photo, sketch, code or calculation, and notes."
    ],
    "class": "jk-phases",
    "list_class": "jk-strip",
@@ -538,8 +539,22 @@
    "id": "read-result",
    "title": "What does the first check show?",
    "text": [
-    "If the check worked, you now have an MVP and a result to improve. Write the result with its unit. If it failed, you still have something valuable: you know where the first problem is. Write down what you found and what you will change. Both results belong in the Mission Log."
+    "If the check worked, you now have an MVP and a result to improve. Write the result with its unit. If it failed, you still have something valuable: you know where the first problem is. Write down what you found and what you will change. Both results belong in the Mission Log. Put the result and the problem on your Prototype 1 card."
    ]
+  },
+  {
+   "type": "lista",
+   "id": "p1-card",
+   "title": "Your Prototype 1 card",
+   "items": [
+    "Original design: a sketch or photo, and one sentence on what it is for.",
+    "Prediction: what you expected the first check to show, and why.",
+    "Test results: what the first check showed, with its unit.",
+    "Main problem: the one thing that most needs to change, for example your biggest failure.",
+    "Feedback: what another team noticed, what your data suggests and which assumption, if any, was wrong. You fill this in during Lessons 8 and 9."
+   ],
+   "ordered": true,
+   "lead": "Make this card in your notebook. In this course the first version of your prototype is called Prototype 1, and the card is the start of your own story of how it improved. You use it in Lessons 8, 9 and 12. A first version that fails is a good start: a failed test that you write down well can teach you more than a lucky pass."
   },
   {
    "type": "lista",
@@ -996,6 +1011,7 @@
     "log",
     "documentation",
     "read-result",
+    "p1-card",
     "further"
    ]
   },

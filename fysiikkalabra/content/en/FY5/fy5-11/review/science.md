@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 249f788b3cb31d27
+CONTENT-HASH: 5eaaa7b1d9de5db9
 
 ## Blocking
 
 ## Polish
-- inquiry.json:115, 120, 124, 303 — the feedback and the conclusion's model answer give $\theta = 8.7^\circ$ and $17.6^\circ$, but the sim reads θ with no decimals ($9^\circ$, $18^\circ$, $37^\circ$), so the student never sees the quoted values. Write $9^\circ$ and $18^\circ$, or show one decimal in the readout.
-- lesson.md:64 — the ripple-tank caption says the wave behind a slit one wavelength wide spreads "over the whole region". In the lesson's own model, when $b = \lambda$ the half-amplitude angle is about $37^\circ$ and the far-field amplitude falls to zero at $90^\circ$. The fronts are semicircles, but the wave is weak at the sides, and the text keeps "the whole area" for $b < \lambda$. Say "semicircular fronts, strongest straight ahead" instead.
-- lesson.md:66 — "Sound bends from a door into a corridor, because the wavelength of speech is of the order of a metre": the main part of speech is about $0.3$–$1\,\text{m}$, so the claim is fine at this level (C). Reflections from the walls also help; this is optional to add.
-- sim-spec.md — the obstacle's amplitude at P when $b = 8.0\,\text{cm}$ is $33\,\%$ in the model (lesson-answers.py and my integral give $32.6\,\%$), but the comment in lesson-answers.py says $30\,\%$. No student-facing text uses this number.
+- lesson.md:66 — "the wavelength of speech is of the order of a metre": this holds for the fundamental (about 100–300 Hz). The kHz components of speech are about $0.1\,\text{m}$. — Suggest "for the low tones of speech".
+- lessons/FY5/fy5-11/lesson-answers.py:787 — the comment says the obstacle gives "30 %" at b = 8 cm, but the code computes 32.6 % (my Babinet value is 32 %). No student text quotes the number. — Correct the comment.
+- sim.js:901 — the note "Blue: incoming wave, green: reflected wave" also shows in the slit and obstacle situations, where no green is drawn. — Suggest showing it in the wall situation only.
 
 ## Checked
-- I recomputed in one script every number in the lesson and the inquiry, with my own formulas, and compared them with lesson-answers.py. All agree: λ = 20 m (distractors 1.25 m and 0.050); 60°/60°; y_r = ∓3.0 cm, free end 2A; θ(b = 8, 4, 2, 1; λ = 2) = 8.7°, 17.6°, 37.4°, 90° (continuous-slit sinc gives 8.7°, 17.6°, 37.2°, 90°); koe-4 gives 11.7°, 23.8°, 37.4°; b/λ = 1.5 (mistakes 150 and 0.00135); θ = 23.8°; siirto 55° with a total turn of 180°; worked example 50°, 50°, 40°; exit ticket 65°; wavelet 0.60 m.
-- The Huygens proof of β = α is correct: right angles at B (ray ⟂ front) and D (radius ⟂ tangent), and congruent triangles. Figure 6 matches it.
-- Fixed-end and free-end reflection: the mechanism (the wall's reaction, a frictionless ring) and the image-pulse model in sim.js are right. The energy argument in the ennuste-2 distractor's feedback is right.
-- Diffraction: the condition (b ≲ λ strong, b ≫ λ edge bending only) is stated the same way in the theory, the summary, the glossary, the feedback, the tarkistus-3 model answer and the sim.
-- sim.js: 2D Kirchhoff sum with sources ≤ λ/8 apart, Babinet for the obstacle, θ as the far-field half-amplitude angle. It matches the calc box. The model limits are stated: no reflected wave at the slit, constant depth, slowed animation.
-- Experiments 1–4 lock the right variables. simState carries beta, pinta, yh, suhde and theta at the initial values.
-- Every prediction, the find-the-error task and the checks have exactly one correct option, and the feedback on each distractor is physically right.
-- Scope matches the FY5 central contents (reflection, Huygens, diffraction). The formula section is named after its law.
+- Round-1 Blocking (B) is resolved: the koe-3 intro (inquiry.json:212) now says "within which the wave is strong far from the slit". This states the far-field condition at the point of use, and it matches the `calc` definition of θ. The near-field band in `fy5-11-exp-koe-3-390-1.png` no longer contradicts the text.
+- lesson.md:64, the new caption: "in reality the wave behind the slit is weaker and fades towards the sides" is correct. In the model the half-amplitude angle at b = λ is 37°, and the amplitude falls towards 90°. This settles my round-1 Polish item.
+- I recomputed every number in one script, using my own continuous-slit integral. θ = 8.7°/17.6°/37.2°/90° for b = 8/4/2/1 cm at λ = 2 cm. The sim's λ/8 sources give 37.4°, which is fine. koe-4 gives 11.7°/23.8°/37.2°, and tarkistus-2 gives θ = 23.8° with b/λ = 1.5. Rope ∓3.0 cm (free-end peak 6.0 cm), kertaus 20 m, siirto 55°, worked example 50°/50°/40°, exit ticket 65°, and every distractor value: all match lesson-answers.py and the text.
+- sim.js physics: image pulses (fixed end y = 0, free end slope 0), the normalised 2D Kirchhoff sum, the Babinet obstacle, and β from the wall wavelets. thetaHalf is the same as lesson-answers.py. The new graphics code changes no physics value.
+- The experiments isolate their varied parameter. At the initial values `simState` gives beta, pinta, yh, suhde and theta.
+- Predictions, virhe and tarkistus-1: exactly one correct option each, every distractor wrong, and the feedback numbers are the model's.
+- The figures (wavefronts, rope inversion, diffraction, law of reflection, Huygens congruence) are correct.
+- The model answers, summary and theory agree. The sim's limits are stated in `model`. The content is within the FY5 central contents.

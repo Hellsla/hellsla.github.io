@@ -4794,7 +4794,7 @@
   },
   {
     "term": "fluoresenssi",
-    "definition": "Ilmiö, jossa aine absorboi lyhytaaltoista valoa, esimerkiksi ultraviolettia, ja lähettää heti pidempiaaltoista valoa. Osa absorboidun fotonin energiasta muuttuu lämmöksi, joten lähetetyn fotonin energia on pienempi.",
+    "definition": "Ilmiö, jossa aine absorboi lyhytaaltoista valoa, esimerkiksi ultraviolettia, ja lähettää heti pidempiaaltoista valoa. Osa absorboidun fotonin energiasta muuttuu aineen sisäenergiaksi, joka siirtyy lämpönä ympäristöön, joten lähetetyn fotonin energia on pienempi.",
     "lessons": [
       "fy8-2"
     ],

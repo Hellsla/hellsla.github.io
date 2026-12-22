@@ -124,6 +124,20 @@ exam_broken("a choice part has 3–5 options", lambda d: d["tasks"][0]["parts"][
 exam_broken("an exam has no hints", lambda d: d["tasks"][0]["parts"][0].update(hints=["a"]), "hints belong to a written part")
 exam_broken("exam task ids are <slug>-k<n>", lambda d: d["tasks"][6].update(id="fy1-s7"), "id must be fy1-k<n>")
 E.write_text(EORIG)
+# a translated exam: the options of a choice part are texts (work queue 88.4b); `correct` and their formulas are not
+(T / "lang/en.json").write_text((T / "lang/fi.json").read_text()); EN = T / "content/en/FY1/koe"; EN.mkdir(parents=True)
+shutil.copy(T / "content/fi/FY1/koe/solutions.md", EN / "solutions.md")
+def en_exam(fn):
+    d = json.loads(EORIG); d["tasks"][0]["title"] = "Multiple choice"; fn(d); (EN / "tasks.json").write_text(json.dumps(d, ensure_ascii=False))
+    return check()
+def en_opt(d, i=0, f=lambda t: "Translated option. " + t): d["tasks"][0]["parts"][0]["options"][i] = f(d["tasks"][0]["parts"][0]["options"][i])
+code, out = en_exam(lambda d: en_opt(d))
+expect("a translated choice option passes", "options" not in out, out[-500:])
+code, out = en_exam(lambda d: d["tasks"][0]["parts"][0].update(correct=(d["tasks"][0]["parts"][0]["correct"] + 1) % 3))
+expect("a translation must keep the correct option", "differs from Finnish" in out and "correct" in out, out[-400:])
+code, out = en_exam(lambda d: en_opt(d, f=lambda t: t + " $x^{2}$"))
+expect("a translated option keeps the Finnish formulas", "formulas differ from Finnish" in out and "options" in out, out[-400:])
+shutil.rmtree(T / "content/en"); (T / "lang/en.json").unlink()
 sys.path.insert(0, str(T / "scripts")); os.environ["FYSIIKKALABRA_ROOT"] = str(T)
 expect("max_points: Osa 1 all, best two of four, best one of two", practice.max_points(json.loads(EORIG)) == 70, practice.max_points(json.loads(EORIG)))
 # a unit's review packets carry unit.md (work queue 20, FY9 Pysähdy ja mieti): a change of unit.md reaches the science, pedagogy and visual packets

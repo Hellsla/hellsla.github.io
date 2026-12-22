@@ -1,18 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: b2cf1eb8c1dfe229
+CONTENT-HASH: f78b3e5aa077a8ee
+
 ## Blocking
 (none)
+
 ## Polish
-- lesson.md "Pysähdy ja mieti" 1 (jalkapallo/keilapallo) — the question's answer is the sentence just above it ("yhtä suuri liikemäärä kuin keilapallolla"), so it asks for re-reading, not thinking; the box also sits between the paragraph and its figure (`liikemaara`) — ask something new ("Jos jalkapallon massa on 0,45 kg ja liikemäärä 9,0 kg·m/s, mikä on nopeus?" or "Kumpaa on vaikeampi pysäyttää?") and put it after the figure.
-- Box 3 (kimpoaminen) — answer is verbatim in the paragraph ("muutos on $-2mv$ ... kaksinkertainen"), and exp-2 has already shown it; ask a prediction-type question ("Entä jos pallo kimpoaa vain puolella vauhdilla?").
-- Box 2 (puskuri) — good question, but the paragraph ends with the answer; move the box before the last sentence of the paragraph or ask about the graph ("Mitä kuvan käyrät kertovat pinta-aloista?").
-- No box at the lesson's real transfer point: "Vastaus alun kysymykseen" (about 165 words, over the 120 limit) has none; split it, and ask there "Miksi polvia koukistetaan alastulossa?" before the paragraph's last sentence.
-- The punching-bag photo is not tied to any text sentence; name the boxer or drop the photo's weight.
+- lesson.md:195 (Muuttuva voima) — "Muuttuvan voiman suurin itseisarvo on aina keskimääräisen voiman suuruutta suurempi" is false for constant force; say "vakiovoimaa lukuun ottamatta" or "yleensä suurempi (törmäyksessä)". Fix: "törmäyksessä suurin voima on keskimääräistä voimaa suurempi".
+- sim (extra-fy4-9-jalkeen-kosketus-1280.png) — the $\overline{F}$ label sits on the cart's roof load, overlapping it; both before and after the redraw. Move the label above the arrow or to its right.
+- inquiry.json exp-3 (optional) — the question is only in the intro text and has no check item; fine as optional, but the answer ($I\propto m$) is then never committed. Consider a choice item.
+- inquiry.json kertaus — correct option is long with a formula; the 20 m/s distractor is good, but "360 m/s" is a purely arithmetic slip; an option that tests Δv = F·Δt/m with an extra sign or unit error would be more diagnostic.
+
 ## Checked
-- Boxes: three, each after one idea, answers closed; no commitment needed, which is fine for recall; weak demand (see Polish).
-- Hook, two predictions refutable by exp-1 and exp-2; each option's feedback names the misconception.
-- Optional exp-3, retrieval, reflect; workload one lesson.
-- Worked example seven stages, signs explained; reasonableness check useful.
-- Exit ticket tests unit identity and impulse direction; check-2 figure needed.
-- Finnish: terms from glossary, case after unit correct.
-- Phone: 390 px captures of stages and sim not clipped.
+- Read the whole packet: slot goals, glossary, hook, retrieval, both predictions, sim texts (howto/model/calc), exp-1/2/3, conclusion, reflection, Etsi virhe, transfer task with hints and mistakes, all three checks, exit ticket, sim-spec, lesson.md in full.
+- Learning path: prerequisites (Newton II, acceleration) named; opening question answered only after commitment; goals limited to liikemäärä and impulssi.
+- Predictions refutable: exp-1 varies only puskuri (m, v1, tormays locked), exp-2 only tormays; each option's feedback names the misconception and the model values.
+- Model values are called model values; simplifications (no friction, force on cart is net force) stated at the point of use.
+- Figures (liikemaara, pysaytys, kimpoaminen, keskivoima, check-2 figure) sit right after the paragraph they explain; aria-labels give the data; the check figure carries the data without the answer (v is not shown).
+- Worked example has seven stages, one step each, signs and reasonableness check included.
+- Tarkista: concept item with misconception distractors, graph-reading numeric with real mistake values (24, 5.4, 12000), explain with observable criteria matching the question.
+- Simulation captures ennen/jälkeen (kosketus 1280, kimmonnut 390, others by name): same labels, values and positions; arrows, cart, bumper, shaded area and endpoint marker are clearer; colour is paired with labels ($\overline{p}$, $\overline{v}$, $\overline{F}$), never alone; the 390 px view fits.
+- Exercises are reviewed separately and were not judged here; the packet carries none.

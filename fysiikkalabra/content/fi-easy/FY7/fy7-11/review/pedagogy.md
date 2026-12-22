@@ -1,23 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1c23c153f54b8069
-
+CONTENT-HASH: 2a15b643f209f0dd
 ## Blocking
 (none)
-
 ## Polish
-- lesson.md "Miksi violetti hidastuu enemmän" — fi-easy: "vaste", "absorboi", "yhdistynyt aalto" and "kokonaisheijastumisen rajakulma" (in the johtopäätös model answer) are not explained at first use; explain in a short clause or drop the term.
-- inquiry.json ennuste-kaari — the rainbow half of the lesson (goal: sateenkaaren synty) has no evidence stage; the prediction is answered from the theory text only, and the sim is prism-only. Acceptable for the slot, but a small drop-geometry exploration (theta-graph read by the student) would let the student act on it.
-- inquiry.json johtopaatos — criterion 4 (flint vs water) depends on free play that no experiment table records and that koe-1 locks; the student cannot cite recorded data. Add "aine" as a free third run in koe-1's hint or make it a short optional experiment.
-- lesson.md theta-graph aria-label says n = 1,332 while the text says 1,3315; use one value.
-- lesson.md example / "Sateenkaaren kulma": "siihen suuntaan nähden, josta auringonvalo tuli" is hard to picture for the first reading; say "auringon suunnasta katsottuna takaisin päin" or point to the drop figure.
-
+1. assets/sims/fy7/fy7-11/sim.js (all languages) — at A=70°, α₁=25° (flint, 390 px) the new beam glow lies under the α₁ label and the dashed normal, so the label reads a little worse than before — nudge the label away from the beam or keep the glow narrower near the entry point.
+2. content/fi-easy/FY7/fy7-11/inquiry.json (hook) — the hook names the secondary bow "sivusateenkaari" but the lesson text calls it "sivukaari" — use one term: "Joskus ... himmeämpää sivukaareksi."
 ## Checked
-- Learning path: prerequisites (refraction law, n = c : v) match fy7-10; hook question is answered in "Miksi punainen on ulkoreunalla" and tarkistus-3; goals of the slot covered, nothing extra (flint/water only as comparison).
-- Ennuste 1 can be refuted: koe-1 gives red 38,4 and violet 39,8 at A = 60, I recomputed these; the options' feedback repairs the aallonpituus-misconception; reveal gated (min 2 of min 3).
-- koe-2 (optional) shows a minimum deviation; computed values plausible; locked parameters sensible.
-- Example is staged in seven steps, numbers recomputed (34,88; 34,47; 0,41), no repeat in the exercises.
-- Siirto task (25,4 mm) and check-2 (1946 km/s) recomputed correct; hints progressive, mistake feedback specific.
-- Etsi virhe distractors are real misconceptions (angle/n, multiply, wrong n).
-- Figures (captures 3-9) are recognisable, labelled, colour paired with text; each follows its paragraph; sim at 390 and 1280 px readable, text behind Käyttöohje/Mallin oletukset/Laskennan selitys.
-- Exit ticket tests the core ideas (parallel faces, sun height); workload about one lesson with optional parts marked.
-- Exercises not judged (reviewed apart).
+- Learning path: hook, retrieval, two predictions, sim, two experiments, theory, example, tasks, checks and exit ticket follow the slot's goals (dispersion, prism, rainbow); the opening question is answered only after the commitment.
+- Predictions can be refuted: experiment 1 (min 3, prediction reveal min 2, a1 and material locked) shows violet above red at every A; the feedback names the misconception (long wavelength = strong refraction; the prism colours the light).
+- Experiment 2 has a real result (a minimum of deviation) with a question; model values are called model values.
+- The staged example has one step per stage; the sine-vs-angle error item and the pool transfer task have hints and feedback for real mistakes.
+- Every inquiry.json title, option, feedback, hint and exit-ticket line read in this language: no mistranslation, no option gives the answer away before the student acts.
+- Sim change (drawing only): all eight after captures (390 and 1280 px) read clearly: prism, rays, screen, normals, A label and the 400-700 nm strip are legible; the total-reflection state (A=70°) still shows the ray turned back; colour is paired with the nm scale and the readout.
+- Workload fits one lesson (optional items marked).

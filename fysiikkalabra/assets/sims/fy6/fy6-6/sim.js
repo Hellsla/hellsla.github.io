@@ -83,6 +83,8 @@ new p5((p) => {
     labels = [];
     p.background(255);
     grect(0, 0, 600, G.H, [[246, 241, 230], [255, 255, 255]]);
+    { const c = p.drawingContext; c.save(); const vg = c.createRadialGradient(300, G.H * 0.42, 60, 300, G.H * 0.5, Math.max(420, G.H * 0.8));   // the bench: darker towards the edges
+      vg.addColorStop(0, 'rgba(255,255,255,0)'); vg.addColorStop(1, 'rgba(126,104,66,0.13)'); c.fillStyle = vg; c.fillRect(0, 0, 600, G.H); c.restore(); }
     scene(S);
     window.simState.labels = labels;
   };
@@ -139,26 +141,45 @@ new p5((p) => {
   }
 
   function beaker(n, B, xl, xr, P, T, R, L, w) {
-    const x0 = B - w, x1 = B + w, glowT = Math.min(1, P / PMAX);
-    // water, tinted warmer with the temperature
-    const ht = Math.max(0, Math.min(1, (T - T0) / (TMAX - T0)));
-    p.noStroke(); p.fill(...mix(WATERL, HOTL, ht), 230);
-    p.rect(x0 + 2, L.water, 2 * w - 4, L.bBot - L.water - 2, 0, 0, 12, 12);
-    p.stroke(255, 255, 255, 160); p.strokeWeight(2 * sk); p.line(x0 + 8, L.water + 1, x1 - 8, L.water + 1);
+    const x0 = B - w, x1 = B + w, glowT = Math.min(1, P / PMAX), c = p.drawingContext, rgbs = (q, al) => `rgba(${q.map(Math.round).join(',')},${al})`;
+    // the beaker's shadow on the bench
+    c.save(); c.translate(B + 3, L.bBot + 1.5); c.scale(1, 0.09); const bs = c.createRadialGradient(0, 0, w * 0.3, 0, 0, w * 1.18); bs.addColorStop(0, 'rgba(31,41,51,0.34)'); bs.addColorStop(1, 'rgba(31,41,51,0)');
+    c.fillStyle = bs; c.beginPath(); c.arc(0, 0, w * 1.18, 0, 2 * Math.PI); c.fill(); c.restore();
+    // water, tinted warmer with the temperature: the same tint as before in the middle, lighter at the surface, deeper at the bottom
+    const ht = Math.max(0, Math.min(1, (T - T0) / (TMAX - T0))), wc = mix(WATERL, HOTL, ht);
+    c.save(); const wg = c.createLinearGradient(0, L.water, 0, L.bBot);
+    wg.addColorStop(0, rgbs(mix(wc, [255, 255, 255], 0.3), 0.9)); wg.addColorStop(0.4, rgbs(wc, 0.9)); wg.addColorStop(1, rgbs(wc.map((u) => u * 0.9), 0.92));
+    c.fillStyle = wg; c.beginPath(); c.roundRect(x0 + 2, L.water, 2 * w - 4, L.bBot - L.water - 2, [0, 0, 12, 12]); c.fill(); c.restore();
+    p.stroke(255, 255, 255, 190); p.strokeWeight(2 * sk); p.line(x0 + 8, L.water + 1, x1 - 8, L.water + 1);
+    p.stroke(255, 255, 255, 70); p.strokeWeight(1.2 * sk); p.line(x0 + 14, L.water + 5 * sk, x1 - 30, L.water + 5 * sk);
     // the coil's leads from the posts down into the water, the coil at the bottom glowing with its power
     const yc = L.bBot - 30;
-    p.noFill(); p.stroke(...METAL); p.strokeWeight(3 * sk);
+    p.noFill(); p.stroke(92, 104, 118); p.strokeWeight(4.2 * sk);
     p.line(xl, L.yTerm, xl, yc); p.line(xr, L.yTerm, xr, yc);
-    if (glowT > 0.02) { p.noStroke(); p.fill(...HEATL, 140 * glowT); p.ellipse(B, yc, (xr - xl) + 40, 50); }
-    p.stroke(...mix(ALU, HEATC, glowT)); p.strokeWeight(3.5 * sk);
-    const loops = 6, lw = (xr - xl) / loops;
+    p.stroke(...METAL); p.strokeWeight(3 * sk);
+    p.line(xl, L.yTerm, xl, yc); p.line(xr, L.yTerm, xr, yc);
+    p.stroke(255, 255, 255, 120); p.strokeWeight(1 * sk); p.line(xl - 0.8 * sk, L.yTerm + 4, xl - 0.8 * sk, yc - 6); p.line(xr - 0.8 * sk, L.yTerm + 4, xr - 0.8 * sk, yc - 6);
+    if (glowT > 0.02) {                                                 // the glow round the coil: as wide as before, now fading smoothly
+      c.save(); c.translate(B, yc); c.scale(1, 50 / ((xr - xl) + 40)); const rr = ((xr - xl) + 40) / 2, hg = c.createRadialGradient(0, 0, rr * 0.2, 0, 0, rr);
+      hg.addColorStop(0, rgbs([255, 206, 130], 0.75 * glowT)); hg.addColorStop(0.6, rgbs(HEATL, 0.48 * glowT)); hg.addColorStop(1, rgbs(HEATL, 0));
+      c.fillStyle = hg; c.beginPath(); c.arc(0, 0, rr, 0, 2 * Math.PI); c.fill(); c.restore();
+    }
+    const loops = 6, lw = (xr - xl) / loops, cc = mix(ALU, HEATC, glowT);
+    p.noFill(); p.stroke(...cc.map((u) => u * 0.62)); p.strokeWeight(5 * sk);                                              // the coil: a dark edge, the metal, light on its upper turns
     for (let i = 0; i < loops; i++) p.ellipse(xl + (i + 0.5) * lw, yc, lw + 4, 24);
+    p.stroke(...cc); p.strokeWeight(3.5 * sk);
+    for (let i = 0; i < loops; i++) p.ellipse(xl + (i + 0.5) * lw, yc, lw + 4, 24);
+    p.stroke(255, 255, 255, 130 + 60 * glowT); p.strokeWeight(1.1 * sk);
+    for (let i = 0; i < loops; i++) p.arc(xl + (i + 0.5) * lw - 0.6 * sk, yc - 0.8 * sk, lw + 4, 24, Math.PI * 1.1, Math.PI * 1.6);
     // thermometer dipped in the middle, its red column on a 0-100 C scale
     const tt = L.bTop - 10, tb = L.water + (yc - L.water) * 0.55, tw = 6 * sk;
-    p.fill(255); p.stroke(...INKC); p.strokeWeight(2 * sk); p.rect(B - tw, tt, 2 * tw, tb - tt, tw);
-    p.fill(...HOTC); p.circle(B, tb, 4.2 * tw);
+    c.save(); const tg = c.createLinearGradient(B - tw, 0, B + tw, 0); tg.addColorStop(0, 'rgb(255,255,255)'); tg.addColorStop(0.55, 'rgb(246,249,251)'); tg.addColorStop(1, 'rgb(212,222,230)');   // a glass tube lit from the left
+    c.fillStyle = tg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2 * sk; c.beginPath(); c.roundRect(B - tw, tt, 2 * tw, tb - tt, tw); c.fill(); c.stroke();
+    const bg = c.createRadialGradient(B - 0.7 * tw, tb - 0.8 * tw, 0.2 * tw, B, tb, 2.1 * tw); bg.addColorStop(0, 'rgb(244,130,120)'); bg.addColorStop(0.5, `rgb(${HOTC.join(',')})`); bg.addColorStop(1, 'rgb(150,26,26)');
+    c.fillStyle = bg; c.beginPath(); c.arc(B, tb, 2.1 * tw, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
     const top = tb - (tb - tt - tw) * T / 100;
-    p.noStroke(); p.rect(B - tw / 2, top, tw, tb - top);
+    p.noStroke(); p.fill(...HOTC); p.rect(B - tw / 2, top, tw, tb - top);
+    p.fill(255, 255, 255, 90); p.rect(B - tw / 2, top, tw * 0.3, tb - top - 1.6 * tw);
     p.stroke(...MUTEDC); p.strokeWeight(1.5 * sk);
     for (let c = 20; c <= 80; c += 20) { const y = tb - (tb - tt - tw) * c / 100; p.line(B + tw, y, B + tw + 5 * sk, y); }
     // glass
@@ -167,27 +188,33 @@ new p5((p) => {
     p.quadraticVertex(x0, L.bBot, x0 + 12, L.bBot); p.vertex(x1 - 12, L.bBot); p.quadraticVertex(x1, L.bBot, x1, L.bBot - 12);
     p.vertex(x1, L.bTop + 6); p.vertex(x1 + 6, L.bTop); p.endShape();
     p.noStroke(); p.fill(...GLASSC, 90); p.rect(x0 + 4, L.bTop + 8, 8, L.bBot - L.bTop - 20, 4);
+    p.fill(255, 255, 255, 120); p.rect(x0 + 5.5, L.bTop + 12, 3, L.bBot - L.bTop - 30, 2);                                 // light on the glass: a bright streak on the left, a faint one on the right
+    p.fill(255, 255, 255, 55); p.rect(x1 - 11, L.bTop + 14, 4, L.bBot - L.bTop - 36, 2);
     dot(xl, L.yTerm); dot(xr, L.yTerm);
     // labels: resistance, power and its bar to scale, temperature
     lab('$R_' + n + ' = ' + String(R) + '\\,\\Omega$', B, L.yR, 'c');
     lab('$P_' + n + ' = ' + tx(P, 1) + '\\,\\text{W}$', B, L.yP, 'c', HEATC);
     const bx = B - G.bar, bwid = 2 * G.bar;
     p.fill(255); p.stroke(...RULEC); p.strokeWeight(1.5); p.rect(bx, L.yBar, bwid, L.barH, 3);
-    p.noStroke(); p.fill(...HEATC); p.rect(bx, L.yBar, bwid * Math.min(1, P / PMAX), L.barH, 3);
+    p.noStroke(); p.fill(31, 41, 51, 16); p.rect(bx + 1, L.yBar + 1, bwid - 2, L.barH * 0.3, 2);                           // the track is sunk; the bar is lit from above
+    c.save(); const pg = c.createLinearGradient(0, L.yBar, 0, L.yBar + L.barH); pg.addColorStop(0, 'rgb(250,146,72)'); pg.addColorStop(0.5, `rgb(${HEATC.join(',')})`); pg.addColorStop(1, 'rgb(198,72,6)');
+    c.fillStyle = pg; c.beginPath(); c.roundRect(bx, L.yBar, bwid * Math.min(1, P / PMAX), L.barH, 3); c.fill(); c.restore();
     lab('$T_' + n + ' = ' + tx(T, 1) + '\\,{}^\\circ\\text{C}$', B, L.yT, 'c', HOTC);
   }
 
   function wire(pts) {
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.strokeJoin(p.ROUND);
-    p.beginShape(); for (const [x, y] of pts) p.vertex(x, y); p.endShape();
+    const run = (d) => { p.beginShape(); for (const [x, y] of pts) p.vertex(x + d * sk, y + d * sk); p.endShape(); };
+    p.noFill(); p.strokeJoin(p.ROUND);
+    p.stroke(31, 41, 51, 9); p.strokeWeight(8 * sk); run(3); p.stroke(31, 41, 51, 16); p.strokeWeight(5 * sk); run(2.2);   // a soft shadow on the bench
+    p.stroke(...INKC); p.strokeWeight(3 * sk); run(0);
   }
-  function dot(x, y) { p.noStroke(); p.fill(...INKC); p.circle(x, y, 9 * sk); }
-  function head(x, y, d) {
-    const s = 7 * sk; p.noStroke(); p.fill(...CURC);
-    if (d === 'r') p.triangle(x + s, y, x - s, y - 0.8 * s, x - s, y + 0.8 * s);
-    else if (d === 'l') p.triangle(x - s, y, x + s, y - 0.8 * s, x + s, y + 0.8 * s);
-    else if (d === 'u') p.triangle(x, y - s, x - 0.8 * s, y + s, x + 0.8 * s, y + s);
-    else p.triangle(x, y + s, x - 0.8 * s, y - s, x + 0.8 * s, y - s);
+  function dot(x, y) { p.noStroke(); p.fill(...INKC); p.circle(x, y, 9 * sk); p.fill(255, 255, 255, 80); p.circle(x - 1.3 * sk, y - 1.5 * sk, 3 * sk); }
+  function head(x, y, d) {                                              // a sharp head on a white edge; tip and base as before
+    const s = 7 * sk; p.strokeJoin(p.ROUND); p.stroke(255, 255, 255, 240); p.strokeWeight(2.4 * sk); p.fill(...CURC);
+    if (d === 'r') p.quad(x + s, y, x - s, y - 0.8 * s, x - 0.6 * s, y, x - s, y + 0.8 * s);
+    else if (d === 'l') p.quad(x - s, y, x + s, y - 0.8 * s, x + 0.6 * s, y, x + s, y + 0.8 * s);
+    else if (d === 'u') p.quad(x, y - s, x - 0.8 * s, y + s, x, y + 0.6 * s, x + 0.8 * s, y + s);
+    else p.quad(x, y + s, x - 0.8 * s, y - s, x, y - 0.6 * s, x + 0.8 * s, y - s);
   }
   const mix = (a, b, t) => a.map((c, i) => c + (b[i] - c) * t);
 

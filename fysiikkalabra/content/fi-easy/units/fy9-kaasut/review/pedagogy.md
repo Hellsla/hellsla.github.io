@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bc1af099d6f3d3dd
+CONTENT-HASH: a8592792fd1267e6
 
-This is a delta review of the new tasks s10 and s11 only (re-review after the edits).
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-- None. The earlier blockers are fixed: the solutions are now in short plain sentences (one idea each, no long semicolon chains in Periaate, Mallivastaus, Oletukset and Järkevyys), the s11 b hint now reads "Laske kokonaismassa, kun syväys on suurin. Käytä ehtoa noste = paino", and "syväys" and "vapaalaita" are glossed in the task and the solution. The missing figure is Polish.
+None.
 
 ## Polish
-- s11 a Vastaus, s11 a/b Muunnokset still use a semicolon; split into two sentences.
-- s10 c: "ilmanvastus tasapainottaa nettovoiman" is odd; "ilmanvastus ja noste vastaavat painoa" would be plainer.
-- Terms such as "syrjäytetty", "nettovoima" and "ideaalikaasu" are kept (physics terms); a short gloss at first use would help S2 readers.
-- Same content points as fi: s10 a reasonableness criterion, s11 c states equal buoyancy, a correct-diagram figure.
+- s8 b: units_precision (T0 -> degrees Celsius) repeats the end of calculation ("theta_0 = -273 C"); and "prediction, not measurement" is in both own and reasonableness. A student could be credited twice for one statement. Move the Celsius conversion out of calculation, and keep the prediction remark in one criterion only.
+- s8 c: units_precision (T2 = 253 K) overlaps calculation, which already shows T2. Same fix.
+- s8 a, s9 a: units_precision partly restates calculation (the comparison method, the 1.85 kJ result). The decimal rule (2.60 - 0.75 = 1.85 kJ) is a good separate point; keep only that.
 
 ## Checked
-- Numbers, formulas, points (15 each), hints and criteria match fi; the s10 c physics fix and the "kaksi tai kolme merkitsevää numeroa" wording are in.
-- Reading level is clearly lower than fi in the task texts and now in the model answers; the seven-step structure and the mistakes section are intact; `intro` is simplified and still fits.
+- Weights: s8 a 5 (2+1+1+1), b 6, c 4 and s9 a 4 are sensible for the demand; the sums match 15 and no mandatory task is added.
+- Criteria are mostly observable (a reading, a value, a stated check); the new reasonableness criteria (a second temperature, extrapolation range) are concrete and a 16-19-year-old can tell what earns each point.

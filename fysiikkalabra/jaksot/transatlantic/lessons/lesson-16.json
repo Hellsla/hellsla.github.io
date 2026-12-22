@@ -43,8 +43,8 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how a pitch of about $4\\,\\text{min}$ is built, how to show a demo and how to answer questions. Time: $6\\,\\text{min}$.",
-    "Read how to give feedback and which route your team takes, live or recorded. Time: $4\\,\\text{min}$."
+    "Essential · Read how a pitch of about $4\\,\\text{min}$ is built, how to show a demo and how to answer questions. Time: $6\\,\\text{min}$.",
+    "Essential · Read how to give feedback and which route your team takes, live or recorded. Time: $4\\,\\text{min}$."
    ],
    "lead": "Input · $10\\,\\text{min}$. Your task for this part: decide the one thing that you want your audience to remember and write it in your notebook.",
    "ordered": true,
@@ -192,6 +192,35 @@
   },
   {
    "type": "taulukko",
+   "id": "modes",
+   "title": "Three ways to hold the Summit",
+   "lead": "The Summit is a chance to hear scientific questions that you did not expect. Choose the way with your teacher; the learning goal does not change.",
+   "caption": "In every way you present, discuss, ask, give feedback and then think about what collaboration did for your work.",
+   "head": [
+    "Way of working",
+    "What you do",
+    "What you get that you could not get alone"
+   ],
+   "rows": [
+    [
+     "A · Live",
+     "Pitch in a call or a joint room. Partners ask scientific questions and give feedback after the pitch.",
+     "Questions you cannot prepare for, and feedback right after your talk."
+    ],
+    [
+     "B · Asynchronous",
+     "Send a recording of at most $4\\,\\text{min}$. Partners reply with written questions and feedback, and you answer in writing.",
+     "A question asked after a careful watch, and an answer that you can check before you send it."
+    ],
+    [
+     "C · Local, no partner school",
+     "Pitch to another room or class in your school, which acts as the international audience. They ask questions and give written feedback.",
+     "An audience that is not your own team. You practice answering questions about work they did not see."
+    ]
+   ]
+  },
+  {
+   "type": "taulukko",
    "id": "language",
    "title": "English for the Summit",
    "head": [
@@ -233,11 +262,11 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Set up and run your demo once. Time: $5\\,\\text{min}$.",
-    "Summit round: pitch and questions in your room. Time: $28\\,\\text{min}$.",
-    "Write your feedback for a partner team. Time: $8\\,\\text{min}$.",
-    "Browse the magazine and write one question. Time: $6\\,\\text{min}$.",
-    "Answer the careers questions. Time: $8\\,\\text{min}$."
+    "Essential · Set up and run your demo once. Time: $5\\,\\text{min}$.",
+    "Essential · Summit round: pitch and questions in your room. Time: $28\\,\\text{min}$.",
+    "Essential · Write your feedback for a partner team. Time: $8\\,\\text{min}$.",
+    "Recommended · Browse the magazine and write one question. Time: $6\\,\\text{min}$.",
+    "Recommended · Answer the careers questions. Time: $8\\,\\text{min}$."
    ],
    "lead": "Work · $55\\,\\text{min}$. Your task for this part: show what your team made, with evidence, and learn from the other teams.",
    "ordered": true,
@@ -666,6 +695,22 @@
   },
   {
    "type": "lista",
+   "id": "eight-shows",
+   "title": "The big question: what you can now show",
+   "lead": "Use your Mission Log, your before-and-after table, your article and your story. Choose one example from your own work for each point.",
+   "items": [
+    "Which physics I learned, and where I used it.",
+    "Which problem I worked on.",
+    "What I designed and built.",
+    "What I measured.",
+    "How my measurements changed my solution.",
+    "Who could benefit from my solution.",
+    "What I learned about working with a team in another place, or with another team in my own school if there was no partner school.",
+    "How I can explain my results in English."
+   ]
+  },
+  {
+   "type": "lista",
    "id": "exit",
    "title": "Check yourself",
    "items": [
@@ -775,6 +820,7 @@
     "demo",
     "questions",
     "route",
+    "modes",
     "language"
    ]
   },
@@ -852,6 +898,7 @@
    "blocks": [
     "wrapup",
     "selfcheck",
+    "eight-shows",
     "exit",
     "sol-check",
     "homework",

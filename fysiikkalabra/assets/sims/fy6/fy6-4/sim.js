@@ -63,6 +63,8 @@ new p5((p) => {
     labels = [];
     p.background(255);
     grect(0, 0, 600, G.H, [PAPERC, [255, 255, 255]]);
+    { const c = p.drawingContext; c.save(); const vg = c.createRadialGradient(300, G.H * 0.42, 60, 300, G.H * 0.5, Math.max(420, G.H * 0.8));   // the bench: darker towards the edges
+      vg.addColorStop(0, 'rgba(255,255,255,0)'); vg.addColorStop(1, 'rgba(126,104,66,0.13)'); c.fillStyle = vg; c.fillRect(0, 0, 600, G.H); c.restore(); }
     circuit(S, C, dt);
     window.simState.labels = labels;
   };
@@ -82,12 +84,13 @@ new p5((p) => {
     const { L, T, B, Rx, cy, xa, M, am, gap } = G;
     const P = paths(S, C);
     // wires
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.strokeJoin(p.ROUND);
-    for (const w of P) { p.beginShape(); for (const [x, y] of w.pts) p.vertex(x, y); p.endShape(); }
+    p.noFill(); p.strokeJoin(p.ROUND);
+    const run = (d) => { for (const w of P) { p.beginShape(); for (const [x, y] of w.pts) p.vertex(x + d * sk, y + d * sk); p.endShape(); } };
+    p.stroke(31, 41, 51, 9); p.strokeWeight(8 * sk); run(3); p.stroke(31, 41, 51, 16); p.strokeWeight(5 * sk); run(2.2);   // a soft shadow on the bench
+    p.stroke(...INKC); p.strokeWeight(3 * sk); run(0);
     // current dots: equal spacing, pace proportional to the wire's current (60 px/s per 100 mA); above 0.6 A in the main wire all wires are
     // scaled by the same factor, so the dots of the two branches still add up to those of the main wire
     const space = 30 * sk, kk = Math.min(1, 0.6 / Math.max(C.I, 1e-9));
-    p.noStroke(); p.fill(...CUR);
     for (const w of P) {
       const v = 600 * w.I * kk * sk;
       offs[w.id] = ((offs[w.id] || 0) + v * dt) % space;
@@ -95,7 +98,7 @@ new p5((p) => {
       for (let s = offs[w.id]; s < tot; s += space) {
         let r = s, i = 0; while (r > segs[i]) { r -= segs[i]; i++; }
         const a = w.pts[i], b = w.pts[i + 1], t = r / segs[i];
-        p.circle(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, 8 * sk);
+        ball(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, 8 * sk, CUR);
       }
     }
     battery(L, cy, S.U);
@@ -126,12 +129,30 @@ new p5((p) => {
     }
   }
 
+  // a small lit ball (a moving charge): a white edge, a radial shade of its colour
+  function ball(x, y, d, col) {
+    const c = p.drawingContext, r = d / 2, g = c.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);
+    g.addColorStop(0, `rgb(${col.map((u) => Math.round(u + (255 - u) * 0.55)).join(',')})`); g.addColorStop(0.6, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((u) => Math.round(u * 0.72)).join(',')})`);
+    c.save(); c.fillStyle = 'rgba(255,255,255,0.95)'; c.beginPath(); c.arc(x, y, r + 1.1 * sk, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
+  }
+
   function resistor(cx, cy, Pw) {      // IEC rectangle; its fill glows from white towards orange with the power I²R
-    const a = Math.min(1, Pw / 0.5), w = 84 * sk, h = 30 * sk;
-    p.stroke(...INKC); p.strokeWeight(3 * sk);
-    p.fill(255 + (HEATL[0] - 255) * a, 255 + (HEATL[1] - 255) * a, 255 + (HEATL[2] - 255) * a);
-    p.rect(cx - w / 2, cy - h / 2, w, h, 2);
+    const a = Math.min(1, Pw / 0.5), w = 84 * sk, h = 30 * sk, c = p.drawingContext;
+    const base = [255 + (HEATL[0] - 255) * a, 255 + (HEATL[1] - 255) * a, 255 + (HEATL[2] - 255) * a].map(Math.round);
+    c.save();
+    c.fillStyle = 'rgba(31,41,51,0.13)'; c.beginPath(); c.roundRect(cx - w / 2 + 2.5 * sk, cy - h / 2 + 3.5 * sk, w, h, 2); c.fill();          // its shadow on the bench
+    if (a > 0.05) {                                                    // warm air round a hot resistor
+      c.save(); c.translate(cx, cy); c.scale(1, 0.55); const hg = c.createRadialGradient(0, 0, w * 0.3, 0, 0, w * 0.78);
+      hg.addColorStop(0, `rgba(${HEATL.join(',')},${0.5 * a})`); hg.addColorStop(1, `rgba(${HEATL.join(',')},0)`); c.fillStyle = hg; c.beginPath(); c.arc(0, 0, w * 0.78, 0, 2 * Math.PI); c.fill();
+      c.restore();
+    }
+    const rg = c.createLinearGradient(0, cy - h / 2, 0, cy + h / 2);   // the body: the same fill as before in the middle, lit from above
+    rg.addColorStop(0, `rgb(${base.map((u) => Math.round(u + (255 - u) * 0.6)).join(',')})`); rg.addColorStop(0.5, `rgb(${base.join(',')})`); rg.addColorStop(1, `rgb(${base.map((u) => Math.round(u * 0.88)).join(',')})`);
+    c.fillStyle = rg; c.beginPath(); c.roundRect(cx - w / 2, cy - h / 2, w, h, 2); c.fill(); c.restore();
     if (a > 0.6) { p.noStroke(); p.fill(...HEATC, 120 * (a - 0.6) / 0.4); p.rect(cx - w / 2 + 6 * sk, cy - h / 2 + 6 * sk, w - 12 * sk, h - 12 * sk, 2); }
+    p.stroke(255, 255, 255, 170); p.strokeWeight(1.5 * sk); p.line(cx - w / 2 + 6 * sk, cy - h / 2 + 4.5 * sk, cx + w / 2 - 6 * sk, cy - h / 2 + 4.5 * sk);
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.rect(cx - w / 2, cy - h / 2, w, h, 2);
   }
 
   function battery(x, cy, U) {        // the long thin plate (+) above, the short thick plate (−) below
@@ -143,7 +164,12 @@ new p5((p) => {
   }
 
   function ammeter(x, y, I) {         // an ammeter in the main wire and its reading under it
-    p.fill(255); p.stroke(...INKC); p.strokeWeight(3 * sk); p.circle(x, y, 42 * sk);
+    const c = p.drawingContext, r = 21 * sk, mg = c.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);   // a round dial lit from the upper left, its shadow on the bench
+    mg.addColorStop(0, 'rgb(255,255,255)'); mg.addColorStop(0.7, 'rgb(250,250,249)'); mg.addColorStop(1, 'rgb(222,226,231)');
+    c.save(); c.fillStyle = 'rgba(31,41,51,0.08)'; c.beginPath(); c.arc(x + 2.5 * sk, y + 4 * sk, r + 2.5 * sk, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = 'rgba(31,41,51,0.12)'; c.beginPath(); c.arc(x + 1.5 * sk, y + 2.5 * sk, r + 1 * sk, 0, 2 * Math.PI); c.fill();
+    c.fillStyle = mg; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.circle(x, y, 42 * sk);
     lab('$\\text{A}$', x, y + 0.36 * fh, 'c', INKC);
     lab('$I = ' + sig(I * 1000) + '\\,\\text{mA}$', x, G.H > 400 ? y - G.gap : y + G.gap + 0.4 * fh, 'c', CUR);
   }

@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 07e7a813e0b28c6f
+CONTENT-HASH: 822e59bf480629a5
 
 ## Blocking
 
 ## Polish
-- lesson.md:296 (block 3): the graph's visible tick labels are every 600 µN, so 417 µN and 104 µN cannot be read off it precisely: they are only in the aria-label. "The graph shows the same value" is a bit strong. Fix: "about 100 µN, as the graph shows".
-- lesson.md:200 (block 1): the answer uses the fact that the Moon has the smaller mass, but the paragraph does not give it. This is common knowledge and not blocking; the answer could add "(about 1/81 of the Earth's mass)".
+- assets/sims/fy5/fy5-5/sim.js:1031 — in the 1280 px capture the force scale label "50 µN" touches the right edge of the canvas and its unit is partly cut off. Fix: move xr from 590 a few px left (e.g. 584).
+- inquiry.json (siirto, mistake 6378): the feedback reasons with "g ∝ 1/r²", but the task is about the force; "F ∝ 1/r²" fits (from earlier rounds).
 
 ## Checked
-- Hash the same at the start and at the end. Scope: only the three new `pysahdy` blocks (teacher 2026-11-20, work queue 20); the the split of the worked example's *Tunnetut ja kysytty* stage (no number changed) and the inquiry.json reflow carries.
-- Block 1 (Earth and Moon): a = F/m with equal third-law forces; M_Earth/M_Moon = 81, so the Moon's acceleration is about 81 times the Earth's. Correct, and answerable from the apple/Earth paragraph just before it.
-- Block 2 (r on the surface): r is measured from the centre, R = 6378 km, which matches the paragraph before it, the transfer task and Etsi virhe. It gives nothing away that is not already in the paragraph, and Etsi virhe comes later, after the theory.
-- Block 3 (graph): γ·(1,0·10⁴ kg)²/r² gives 417,1 µN at 4 m and 104,3 µN at 8 m, which matches the figure's data (figures.py) and the inverse-square paragraph. It extends the figure's 2 m to 4 m example without repeating it.
-- Deterministic checks are green, including layout at 360 px with the answers open.
-
-## Vanhan sisällön löydökset
-- inquiry.json:343 (siirto, mistake 6378): the reasoning uses "g ∝ 1/r²" where the task speaks of the force; "F ∝ 1/r²" would fit better (from the previous round).
-- lesson.md (Yleinen virhekäsitys): "kentän voimakkuus ... 8,9 m/s²" is still the only core-path sentence that gives a field strength (from the previous round).
+- sim.js diff against 0440f38: only graphics changed (backdrop, dust clouds, star glints, rock shading and craters, dark arrow rims, graph paper). model(), radius(), unit(), state(), record(), the arrow lengths and the simState keys are unchanged.
+- The sim still implements F = γm₁m₂/r², F₁ = F₂, a = F/m, with spheres to scale (10 t → R = 37 px). The captures at 1280 and 390 px show equal force arrows and accelerations in the ratio 1 : 5, matching the readout of 83,4 µN, 8,34 and 41,7 nm/s². The decoration hides no arrow or label and suggests no extra force.
+- One script recomputed every lesson and inquiry number with my own formulas: 0,28 µN, 686 N, 1,96 N, 3·10⁻²⁵ m/s², the g table, 8,93 and 4430 m/s², 1,99·10²⁰ N (estimate 1,8·10²⁰ N), the koe-1 and koe-2 values (83,4; 250; 41,7; 8,34; 1670…66,7 µN; Fr² = 6674; ratio 4,0), 2,724 vs 2,70 mm/s², 2642 km, 9,0 N, 130 N, 6,7·10⁻¹¹ N, 0,30 mm. All agree.
+- The kuvaaja figure's points are to scale, as its label says.
+- Each prediction has exactly one correct option, and every distractor's feedback is right.
+- koe-1 and koe-2 lock everything except the parameter they vary, and simState gives the measured keys at those values.
+- The model box, the calc box, the Johtopäätös model answer and the exit ticket agree with the theory and the scope (γ, no ω).
+- The hash was the same at the start and at the end.

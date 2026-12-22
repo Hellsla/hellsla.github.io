@@ -212,7 +212,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 2: eri lähtöpaikka",
-      "intro": "Testaa ennuste 2. Simulaatio on valmiiksi tapauksessa 2. Siinä kärry C lähtee A:n edestä positiiviseen suuntaan katsottuna. Paina *Käynnistä* ja katso kuvaajia. Kirjaa sitten paikat ainakin kolmella eri hetkellä, esimerkiksi $t = 0$, $t = 4{,}0\\,\\text{s}$ ja $t = 10\\,\\text{s}$. Laske kummankin kärryn paikan muutos rivien välillä.",
+      "intro": "Testaa ennuste 2. Simulaatio on valmiiksi tapauksessa 2. Siinä kärry C lähtee edempää kuin kärry A, eli suuremmasta paikan $x$ arvosta. Paina *Käynnistä* ja katso kuvaajia. Kirjaa sitten paikat ainakin kolmella eri hetkellä, esimerkiksi $t = 0$, $t = 4{,}0\\,\\text{s}$ ja $t = 10\\,\\text{s}$. Laske kummankin kärryn paikan muutos rivien välillä.",
       "initial": {
         "tapaus": "2",
         "t": 0
@@ -536,7 +536,7 @@
         "Sanon, että siirtymä on paikan muutos loppupaikka miinus alkupaikka, ja se on nolla, kun loppupaikka on sama kuin alkupaikka.",
         "Sanon, että matka on reitin pituus eikä riipu suunnasta.",
         "Sanon, että nopeus on kuvaajan kulmakerroin $\\dfrac{\\Delta x}{\\Delta t}$: jyrkkyys kertoo suuruuden ja nousu tai lasku suunnan.",
-        "Käytän yksiköitä oikein: paikka ja siirtymä metreinä, nopeus metreinä sekunnissa."
+        "Käytän yksiköitä oikein: matka ja siirtymä kilometreinä."
       ],
       "model": "Pyöräilijä ajaa kaupalle $2{,}0\\,\\text{km}$ ja takaisin. Reitin pituus eli matka on siis $4{,}0\\,\\text{km}$. Siirtymä $\\Delta x = x_2 - x_1$ on kuitenkin paikan muutos alkupaikasta loppupaikkaan. Loppupaikka on sama kuin alkupaikka, joten $\\Delta x = 0$. $(t, x)$-kuvaajassa nopeus on suoran kulmakerroin $v = \\dfrac{\\Delta x}{\\Delta t}$. Mitä jyrkempi suora, sitä suurempi on nopeuden suuruus. Nouseva suora tarkoittaa positiivista nopeutta. Laskeva suora tarkoittaa negatiivista nopeutta. Pyöräilijän kuvaajassa on nouseva osa matkalla kauppaan ja laskeva osa paluumatkalla."
     },

@@ -55,7 +55,11 @@ new p5((p) => {
     const y1 = YC - HC / 2, y2 = YC + HC / 2;
     p.noStroke(); p.fill(...med); p.rect(XF, YT, XE - XF, YB - YT);
     p.stroke(...MUTEDC); p.strokeWeight(1.5); p.line(XF, YT, XE, YT); p.line(XF, YB, XE, YB);
-    p.stroke(...INKC); p.strokeWeight(2); p.fill(...CORE); p.rect(XF, y1, XE - XF + 4, HC);
+    // the core: clear glass, a band of light along it and a slightly deeper tone towards its walls
+    const c = p.drawingContext; c.save(); const cg = c.createLinearGradient(0, y1, 0, y2), cc = (k2) => `rgb(${CORE.map((q) => Math.min(255, Math.round(q * k2))).join(',')})`;
+    cg.addColorStop(0, cc(0.95)); cg.addColorStop(0.22, cc(1.06)); cg.addColorStop(0.5, cc(1)); cg.addColorStop(1, cc(0.93));
+    c.fillStyle = cg; c.fillRect(XF, y1, XE - XF + 4, HC); c.fillStyle = 'rgba(255,255,255,0.4)'; c.fillRect(XF + 2, y1 + 3, XE - XF, 1.6); c.restore();
+    p.stroke(...INKC); p.strokeWeight(2); p.noFill(); p.rect(XF, y1, XE - XF + 4, HC);
     p.line(XF, YT, XF, YB);
     // the end face's normal = the fibre axis, dashed, out into the air
     dashed(XF - 110, YC, XF + 30, YC);
@@ -63,8 +67,12 @@ new p5((p) => {
     const th = rad(s.theta), L = 80;
     const lx = XF - L * Math.cos(th), ly = YC - L * Math.sin(th);
     p.push(); p.translate(lx, ly); p.rotate(th);
-    p.stroke(...INKC); p.strokeWeight(2); p.fill(...LASER); p.rect(-60, -11, 54, 22, 4);
-    p.fill(...RAYC); p.noStroke(); p.rect(-8, -5, 3, 10); p.pop();
+    c.save(); c.fillStyle = 'rgba(31,41,51,0.14)'; c.beginPath(); c.roundRect(-58, -7, 54, 22, 4); c.fill();          // the laser: its shadow, then a turned metal tube
+    const lg = c.createLinearGradient(0, -11, 0, 11); lg.addColorStop(0, 'rgb(98,106,114)'); lg.addColorStop(0.3, 'rgb(150,158,166)'); lg.addColorStop(0.55, `rgb(${LASER.join(',')})`); lg.addColorStop(1, 'rgb(44,50,56)');
+    c.fillStyle = lg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2; c.beginPath(); c.roundRect(-60, -11, 54, 22, 4); c.fill(); c.stroke();
+    c.strokeStyle = 'rgba(20,26,32,0.55)'; c.lineWidth = 1; for (const xx of [-48, -18]) { c.beginPath(); c.moveTo(xx, -10); c.lineTo(xx, 10); c.stroke(); }
+    c.restore();
+    p.fill(...RAYC); p.noStroke(); p.rect(-8, -5, 3, 10); p.fill(255, 255, 255, 170); p.rect(-8, -1.5, 3, 3); p.pop();
     rayLine(lx, ly, XF, YC, 255, 3);
     // the angle θ at the end face
     if (s.theta > 0) { p.noFill(); p.stroke(...INKC); p.strokeWeight(1.5); p.arc(XF, YC, 70, 70, Math.PI, Math.PI + th); }
@@ -79,6 +87,7 @@ new p5((p) => {
       if (xw >= XE) { rayLine(x, y, XE, y + dy * (XE - x) * Math.tan(t1), alphaI, 3); break; }
       rayLine(x, y, xw, yw, alphaI, 3);
       hits++;
+      p.noStroke(); p.fill(...RAYC, alphaI * 0.22); p.circle(xw, yw, 15); p.fill(255, 255, 255, alphaI * 0.7); p.circle(xw, yw, 4.5);   // the lit point on the wall, as bright as the ray
       if (hits === 1) angleAt(xw, yw, dy, s, fh);
       if (!s.tir) {                                                // refracted out into the medium
         const b = Math.asin(Math.min(1, N1 * Math.sin(rad(s.alpha)) / s.n2));
@@ -115,7 +124,12 @@ new p5((p) => {
     lab(`$\\text{${__('aine')}},\\ n_2 = ${tx(s.n2, 2)}$`, 24 + sw, yb, 'l', fh, INKC);
   }
 
-  function rayLine(x1, y1, x2, y2, a, w) { p.stroke(...RAYC, a); p.strokeWeight(w); p.line(x1, y1, x2, y2); }
+  // a ray: a halo, the ray and a bright core, all as bright as the ray
+  function rayLine(x1, y1, x2, y2, a, w) {
+    p.stroke(...RAYC, a * 0.16); p.strokeWeight(w + 5); p.line(x1, y1, x2, y2);
+    p.stroke(...RAYC, a); p.strokeWeight(w); p.line(x1, y1, x2, y2);
+    p.stroke(255, 255, 255, a * 0.34); p.strokeWeight(w * 0.3); p.line(x1, y1, x2, y2);
+  }
   function dashed(x1, y1, x2, y2) {
     p.stroke(...MUTEDC); p.strokeWeight(1.5); p.drawingContext.setLineDash([6, 5]); p.line(x1, y1, x2, y2); p.drawingContext.setLineDash([]);
   }

@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9881b643abb4db50
+CONTENT-HASH: 68c17b52afd1e4c5
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennuste 1, 1280 px: four figure options in a two-column grid; options 3 and 4 have unequal text heights so the figures start at different heights across the row (shared component).
-- [Minor] Option figures are 274 px wide at 390 px, so tick numbers are about 8-9 px; axes remain readable (carried).
+- [Minor] Aineisto 3, point (0; 90) sits on the y-axis, so its bead is half over the axis and the deviation foot at about 82 °C is hard to see. Same as before the change; the data fixes the point, so no fix is needed.
+- [Minor] Carried from the previous report: Ennuste 1 option figures are small at 390 px, with tick numbers about 8-9 px. The simulation canvas at 390 px also has small axis labels. They are readable, and the canvas text is LaTeX.
 
 ## Checked
-- Delta: the new option and its reordering in Ennuste 1 (opt-second (line through origin and second point)).
-- Opened shots/fy1-4-stage-ennusta-390-1/-2 or (fy1-4-open-ennusta-1280-1 at 1280 px): the new figure sits under its option text inside the clickable row, nothing clipped, no horizontal overflow, Vastaa and Perustelu intact, Ennuste 2 unchanged.
-- The figure drawing is teacher-approved and not judged; it matches its option text; axes with quantity and unit, points distinct from the line/curve.
-- Option text and feedback: units and numbers in LaTeX, decimal comma/point correct for the language.
+- Opened extra-fy1-4-ennen-jalkeen-390.png (data sets 2 and 3, before and after), extra-fy1-4-1280-a3.png, extra-fy1-4-360-a1.png, fy1-4-sim-390.png and fy1-4-sim-1280.png.
+- Delta: sim.js now draws the graph paper, glowing lines, shaded data points and deviation feet. Axes, ticks, labels, colours and layout are unchanged. Data points (blue beads) stay clearly separate from the student's line (orange) and the best-fit line (green, dashed). Deviations are red.
+- The soft glow and the minor grid do not hide the data; points and lines are legible at 360, 390 and 1280 px.
+- Nothing is clipped; the controls and readouts below the canvas are intact. Units and numbers in the readout are LaTeX with the decimal comma. The new DEC code is language-aware; I did not check an English page.
+- I did not re-judge the rest of the page: the diff touches only sim.js, and the previous PASS covers the figures, theory, example and exercises.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

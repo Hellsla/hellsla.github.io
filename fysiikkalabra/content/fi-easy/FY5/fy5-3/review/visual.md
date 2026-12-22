@@ -1,18 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 90f6ae99f2cd2e3f
+CONTENT-HASH: f2aacf5cf388e89c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim-390 — the sticky canvas's lower edge/shadow touches the first control row; shared templates/site.css, identical on main (measured), not this diff's defect — fix in the shared component if wanted.
-- [Minor] sim-1280 — the Δv panel is clearly smaller than the canvas and leaves empty space above and below it; fine, but it could be larger on a wide screen (optional).
+- [Minor] sim-390 — the sticky canvas's lower edge and shadow still touch the first control row; shared component, not this diff — fix in the shared CSS if wanted.
+- [Minor] sim-1280 — the Δv panel is much smaller than the canvas and leaves empty space; optional enlargement.
 
 ## Checked
-- sim-390 and sim-1280: the removed note under the simulation is gone. The visible text is now only the lead paragraph, and the Käyttöohje, Mallin oletukset and Laskennan selitys boxes stay closed. Nothing is missing: the blue vectors and the black Δv are labelled on the canvas, and in the side panel (v̄₁, v̄₂, Δv̄). Readout, controls and speed select are intact, with no clipping or overflow. The decimal comma is kept in the readout, which is allowed.
-- contact-1 (captures #1–#12), top-390, fig-2, fig-8, fig-9, plus the hero and the opening figures 3–7 on the contact sheet. These pictures are teacher-approved and unchanged in content. Colours are consistent: velocity blue, Δv dark. The labels are LaTeX and legible at 390 px, and nothing is clipped.
-- The lesson.md diff is only a figure-approval marker, so there is no text change to judge.
-- Not opened separately: the example, stage and exercise captures, which the diff does not touch.
+- docs/audits/2026-12-20-sim-grafiikka-fy5/fy5-3-ennen-jalkeen.png (before/after at 360, 390 and 1280 px, three states: start, spinning with earlier positions, string cut).
+- review/shots/fy5-3-sim-390.png and fy5-3-sim-t25-1280.png.
+- Delta covers the simulation's drawing only (sim.js and figures.json). The text, example and exercises are untouched and were not opened.
+
+## Notes
+- The new drawing (shaded ice disc, rim, ball and pivot with highlights, softer panel) keeps the project colours: the velocity vectors are blue and Δv is black. The scale bar, the label r and all labels stay LaTeX and legible. The earlier-position markers and the cut-string path read as before. The Δv triangle is unchanged in meaning and has no clipping or overlap. The readout and controls are intact with no overflow.
+- The decimal comma in the readout is allowed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

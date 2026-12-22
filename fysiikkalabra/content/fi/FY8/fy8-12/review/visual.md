@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8cff4b0d75d2b449
+CONTENT-HASH: 6c0232067e34a48a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md Pysähdy ja mieti (ionisaatio), answer — "4761,9" is followed by "noin $4{,}7 \cdot 10^{3}$", which rounds down to two figures as the "at most" rule requires; readable. For science: confirm that rounding the "at most" value to two figures (4,7·10³ rather than 4761) is intended.
-- [Minor] exit ticket question 2 — two unrelated questions in one item; consider a line break between the answers (unchanged from the earlier report).
-- [Minor] sim 390 px — the earlier polish items (select alignment, "N = –" readout) are unchanged and still open.
+- [Minor] sim canvas, alpha and beta flight — the new gradient balls and fading trails (alpha, beta) appear in no running capture (the motion frames show only the gamma source), so they were judged from the code diff only. Next round, capture a running alpha or beta state.
+- [Minor] sim 390 px — the earlier items (select alignment, "N = –" readout) are unchanged and still open.
+- [Minor] exit ticket question 2 — two unrelated questions in one item; a line break between the answers would help (unchanged).
 
 ## Checked
-- fy8-12-theory-1280-1: the changed paragraph "Ionisaatio siirtää säteilyn energiaa aineeseen". It reads fluently with the new sentence about the slowest electrons and internal energy. $W \approx 34\,\text{eV}$ and the display formula $n_\text{i} = E/W$ render correctly. The Pysähdy ja mieti box, the energy-scale figure and the track figure beside it show no clipping or overlap.
-- Delta covered: the Pysähdy ja mieti answer (a text change inside the closed "Vastaus" box) and the rewritten paragraph. The capture shows the "Vastaus" box closed, so the changed answer text was judged from the source diff only. Every number carries its unit as LaTeX with a thin space and a decimal comma. The figures are unchanged (teacher-approved).
+- fy8-12-sim-t50-1280 and fy8-12-sim-t50-390: the restyled bench, lead holder, GM tube, counter, gamma waves (white edge) and the avalanche glow are legible. Nothing is clipped or overlapping. Labels ("GM-putki", "γ-lähde", "ei estettä", $N$, $t$) are unchanged and render as LaTeX. The shading is restrained and keeps the palette.
+- fy8-12-lab-1280: the simulation beside the experiments. Layout intact.
+- fy8-12-exp-koe-1-390-1: the alpha state with a paper barrier. The plate, source and tube read well at phone width.
+- Delta covered: the simulation canvas styling only (sim.js, graphics helpers). No text, figures or formulas changed. The earlier PASS stands for the rest.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

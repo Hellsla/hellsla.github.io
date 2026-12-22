@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1896009dee3b9458
+CONTENT-HASH: e7d492cb14a01a51
 
-Round 2 (delta on hints only).
-
-Blocking
-- None.
-
-Polish
-1. s4 c, hint 2: naming the weight makes one rubric point (weight in the diagram) free. Accepted: the hint lists the interacting bodies and forces without directions, lengths or the net-force relation, which hint 3 and the student still have to supply.
-2. s6 c, hint 3: "air resistance grows only a little" nudges the conclusion, but the part's answer (mass cancels in the model, air resistance matters more for a light body) still has to be reasoned; the hint 1-2 ladder is unchanged.
-
-Checked
-- s3 d hint 3 ($ from the cart mass, divide the friction force by it): the intermediate step is kept, the final $\mu$ is not stated; the referent of the pronoun is clear.
-- s4 c hint 2, s6 c hint 3: ladder holds (guiding question, relation, one step).
-- Wording tweaks in s5 a, s3 b, s8 d (and the other changed hints) keep the meaning and give nothing away.
-- en tweaks (s5 a hint 3, s3 b hint 3 "Decide, with a justification, how to treat it", s8 d hint 2 "speed (the magnitude of the velocity)") read more clearly and keep the ladder.
+Delta review of the changed tasks under B 312; the rest not re-judged.
+## Blocking
+None.
+## Polish
+- s8 d: the five criteria for a 5 p part are well graded; the reasonableness criterion is checkable by a student (17.6 m upper bound).
+- Merging sig-fig precision into the calculation criterion (s7 a/b, s9 a) is fine, but state in the criterion that the unrounded value is credited if the answer is rounded to two figures.
+## Checked
+- Changed points sum to task totals; weights follow demand (a/b with 3-5 criteria 3-5 p, reasoning parts not over-weighted).
+- Criteria observable and non-duplicating; the new reasonableness (s8 d) and units_precision (s9 b) criteria are distinct from the neighbouring ones. No new mandatory tasks.

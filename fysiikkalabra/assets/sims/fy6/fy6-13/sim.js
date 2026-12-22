@@ -90,17 +90,25 @@ new p5((p) => {
     p.background(255);
     const picH = narrow ? 600 : 400;
     grect(0, 0, G.picW, picH, [[246, 241, 230], [255, 255, 255]]);
+    { const c = p.drawingContext; c.save(); c.beginPath(); c.rect(0, 0, G.picW, picH); c.clip();                          // the laboratory: darker towards the edges
+      const vg = c.createRadialGradient(G.picW / 2, picH * 0.42, 60, G.picW / 2, picH * 0.5, Math.max(420, picH * 0.8));
+      vg.addColorStop(0, 'rgba(255,255,255,0)'); vg.addColorStop(1, 'rgba(126,104,66,0.13)'); c.fillStyle = vg; c.fillRect(0, 0, G.picW, picH); c.restore(); }
     picture(S);
     p.stroke(220); p.strokeWeight(1);
     if (narrow) p.line(0, picH, 600, picH); else p.line(G.picW, 0, G.picW, 400);
+    { const c = p.drawingContext; c.save();                             // the picture's edge casts a soft shadow on the graph paper
+      const sg = narrow ? c.createLinearGradient(0, picH, 0, picH + 7 * sk) : c.createLinearGradient(G.picW, 0, G.picW + 7, 0); sg.addColorStop(0, 'rgba(31,41,51,0.10)'); sg.addColorStop(1, 'rgba(31,41,51,0)');
+      c.fillStyle = sg; if (narrow) c.fillRect(0, picH, 600, 7 * sk); else c.fillRect(G.picW, 0, 7, 400); c.restore(); }
     graph(S);
     window.simState.labels = labels;
   };
 
   // --- the capacitor seen from the side ------------------------------------------------------------------------
   function wire(pts) {
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(3 * sk); p.strokeJoin(p.ROUND);
-    p.beginShape(); for (const [x, y] of pts) p.vertex(x, y); p.endShape();
+    const run = (d) => { p.beginShape(); for (const [x, y] of pts) p.vertex(x + d * sk, y + d * sk); p.endShape(); };
+    p.noFill(); p.strokeJoin(p.ROUND);
+    p.stroke(31, 41, 51, 9); p.strokeWeight(8 * sk); run(3); p.stroke(31, 41, 51, 16); p.strokeWeight(5 * sk); run(2.2);   // a soft shadow
+    p.stroke(...INKC); p.strokeWeight(3 * sk); run(0);
   }
   function picture(S) {
     const { cx, cy, src, wTop, wBot, sw } = G;
@@ -112,17 +120,23 @@ new p5((p) => {
     wire([[sw[1], wTop], [xl, wTop], [xl, top]]);
     wire([[src, cy + 8 * sk], [src, wBot], [xr, wBot], [xr, bot]]);
     p.fill(...INKC); p.noStroke(); p.circle(sw[0], wTop, 7 * sk); p.circle(sw[1], wTop, 7 * sk);
+    p.strokeCap(p.ROUND);
+    if (S.lahde !== 'kytketty') { p.stroke(31, 41, 51, 20); p.strokeWeight(5.5 * sk); p.line(sw[0] + 2.2 * sk, wTop + 2.2 * sk, sw[1] - 6 * sk + 2.2 * sk, wTop - 22 * sk + 2.2 * sk); }
     p.stroke(...INKC); p.strokeWeight(3 * sk);
     if (S.lahde === 'kytketty') p.line(sw[0], wTop, sw[1], wTop);
     else p.line(sw[0], wTop, sw[1] - 6 * sk, wTop - 22 * sk);
+    p.strokeCap(p.ROUND);
     // the source: the long thin plate (+) above, the short thick plate (−) below
-    p.noStroke(); p.fill(255); p.rect(src - 26 * sk, cy - 12 * sk, 52 * sk, 24 * sk);
+    p.noStroke(); p.fill(255); p.rect(src - 26 * sk, cy - 12 * sk, 52 * sk, 24 * sk, 4 * sk);
     p.stroke(...INKC); p.strokeWeight(3 * sk); p.line(src - 22 * sk, cy - 7 * sk, src + 22 * sk, cy - 7 * sk);
     p.strokeWeight(7 * sk); p.line(src - 11 * sk, cy + 7 * sk, src + 11 * sk, cy + 7 * sk);
     lab('$U_0$', src - 28 * sk, cy - 22 * sk, 'r');
     // the dielectric and its polarised molecules
     if (S.fill) {
-      p.noStroke(); p.fill(...S.fill); p.rect(xl + pt / 2, top, g, h);
+      { const c = p.drawingContext, dg = c.createLinearGradient(0, top, 0, bot);                                      // the slab: the same colour, lit from above
+        dg.addColorStop(0, `rgb(${S.fill.map((u) => Math.round(u + (255 - u) * 0.45)).join(',')})`); dg.addColorStop(0.3, `rgb(${S.fill.join(',')})`); dg.addColorStop(1, `rgb(${S.fill.map((u) => Math.round(u * 0.92)).join(',')})`);
+        c.save(); c.fillStyle = dg; c.fillRect(xl + pt / 2, top, g, h); c.restore(); }
+      p.stroke(255, 255, 255, 150); p.strokeWeight(1.2 * sk); p.line(xl + pt / 2 + 2 * sk, top + 1.5 * sk, xr - pt / 2 - 2 * sk, top + 1.5 * sk);
       const n = Math.max(1, Math.floor(g / (24 * sk))), m = Math.max(1, Math.floor(h / (26 * sk)));
       const rx = Math.min(8 * sk, g / n * 0.32), ry = 4 * sk;
       for (let i = 0; i < n; i++) for (let j = 0; j < m; j++) {
@@ -138,12 +152,18 @@ new p5((p) => {
       const ys = m === nq(S, h) && m > 1 ? Array.from({ length: m - 1 }, (_, j) => top + h * (j + 1) / m) : Array.from({ length: m }, (_, j) => top + h * (j + 0.5) / m);
       for (const y of ys) {
         const x0 = xl + pt / 2 + 6 * sk, x1 = xr - pt / 2 - 6 * sk, xm = (x0 + x1) / 2, s = Math.min(7 * sk, (x1 - x0) / 4);
+        p.stroke(...FIELDC, 26); p.strokeWeight(6 * sk); p.line(x0, y, x1, y);                                             // a soft glow under the line
         p.stroke(...FIELDC); p.strokeWeight(1.8 * sk); p.line(x0, y, x1, y);
         p.noStroke(); p.fill(...FIELDC); p.triangle(xm + s, y, xm - s, y - 0.7 * s, xm - s, y + 0.7 * s);
       }
     }
     // the plates and their charges: the spacing of the charges shows the charge per area
-    p.fill(...ALU); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(xl - pt / 2, top, pt, h); p.rect(xr - pt / 2, top, pt, h);
+    for (const x of [xl - pt / 2, xr - pt / 2]) {                       // brushed metal lit from the left, a soft shadow beside each plate
+      const c = p.drawingContext, mg = c.createLinearGradient(x, 0, x + pt, 0);
+      mg.addColorStop(0, `rgb(${ALU.map((u) => Math.round(u + (255 - u) * 0.65)).join(',')})`); mg.addColorStop(0.45, `rgb(${ALU.join(',')})`); mg.addColorStop(1, `rgb(${ALU.map((u) => Math.round(u * 0.78)).join(',')})`);
+      c.save(); c.fillStyle = 'rgba(31,41,51,0.10)'; c.fillRect(x + 2.5 * sk, top + 3.5 * sk, pt, h); c.fillStyle = mg; c.fillRect(x, top, pt, h); c.restore();
+      p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.rect(x, top, pt, h);
+    }
     const n = nq(S, h);
     if (n > 0) {
       for (let j = 0; j < n; j++) { const y = top + h * (j + 0.5) / n; charge(xl + pt / 2 + 1 * sk, y, 1); charge(xr - pt / 2 - 1 * sk, y, -1); }
@@ -151,8 +171,11 @@ new p5((p) => {
     // a spark across the gap at breakdown
     if (S.lap && !S.burnt) {
       const pts = []; for (let i = 0; i <= 6; i++) pts.push([xl + pt / 2 + g * i / 6, cy + (i % 2 ? -1 : 1) * Math.min(14 * sk, h / 6) * (i > 0 && i < 6 ? 1 : 0)]);
-      p.noFill(); p.stroke(...HEATL); p.strokeWeight(8 * sk); p.beginShape(); for (const q of pts) p.vertex(...q); p.endShape();
-      p.stroke(...HEATC); p.strokeWeight(3 * sk); p.beginShape(); for (const q of pts) p.vertex(...q); p.endShape();
+      const bolt = () => { p.beginShape(); for (const q of pts) p.vertex(...q); p.endShape(); };
+      p.noFill(); p.strokeJoin(p.ROUND); p.stroke(...HEATL, 60); p.strokeWeight(18 * sk); bolt();                            // the spark: a glow, the hot channel, a white core
+      p.stroke(...HEATL); p.strokeWeight(8 * sk); bolt();
+      p.stroke(...HEATC); p.strokeWeight(3 * sk); bolt();
+      p.stroke(255, 255, 255, 220); p.strokeWeight(1 * sk); bolt(); p.strokeJoin(p.MITER);
     }
     // labels
     lab('$+Q$', xl - pt / 2 - 10 * sk, cy + 0.36 * fh, 'r', PLUSC);
@@ -170,7 +193,9 @@ new p5((p) => {
     return Math.max(1, Math.floor(h / (Math.min(60, Math.max(9, 26 / Math.sqrt(sig / 0.4427))) * sk)));
   }
   function charge(x, y, sign) {
-    const r = 4.5 * sk; p.noStroke(); p.fill(...(sign > 0 ? PLUSC : MINUSC)); p.circle(x, y, 2 * r);
+    const r = 4.5 * sk, c = p.drawingContext, col = sign > 0 ? PLUSC : MINUSC, g = c.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);   // a small lit ball of the charge's colour
+    g.addColorStop(0, `rgb(${col.map((u) => Math.round(u + (255 - u) * 0.45)).join(',')})`); g.addColorStop(0.6, `rgb(${col.join(',')})`); g.addColorStop(1, `rgb(${col.map((u) => Math.round(u * 0.78)).join(',')})`);
+    c.save(); c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 2 * Math.PI); c.fill(); c.restore();
     p.stroke(255); p.strokeWeight(1.4 * sk); p.line(x - r * 0.55, y, x + r * 0.55, y);
     if (sign > 0) p.line(x, y - r * 0.55, x, y + r * 0.55);
   }
@@ -190,10 +215,13 @@ new p5((p) => {
     for (let u = ua.s; u <= ua.max + 1e-9; u += ua.s) p.line(ox, GY(u), gx1, GY(u));
     // the energy triangle and the line
     if (S.Q > 1e-12) {
-      p.noStroke(); p.fill(...HEATL, 170); p.triangle(GX(0), GY(0), GX(S.Q), GY(S.U), GX(S.Q), GY(0));
+      { const c = p.drawingContext, tg = c.createLinearGradient(GX(0), 0, GX(S.Q), 0);                                  // the energy: the same orange, deepening towards the present charge
+        tg.addColorStop(0, `rgba(${HEATL.join(',')},0.42)`); tg.addColorStop(1, `rgba(${HEATL.join(',')},0.78)`);
+        c.save(); c.fillStyle = tg; c.beginPath(); c.moveTo(GX(0), GY(0)); c.lineTo(GX(S.Q), GY(S.U)); c.lineTo(GX(S.Q), GY(0)); c.closePath(); c.fill(); c.restore(); }
       p.stroke(...HEATC); p.strokeWeight(1.5 * sk); p.line(GX(S.Q), GY(0), GX(S.Q), GY(S.U));
     }
     const qEnd = Math.min(qa.max, S.C * ua.max);
+    p.stroke(...MINUSC, 34); p.strokeWeight(9 * sk); p.line(GX(0), GY(0), GX(qEnd), GY(qEnd / S.C));                        // a soft glow under the line
     p.stroke(...MINUSC); p.strokeWeight(3 * sk); p.line(GX(0), GY(0), GX(qEnd), GY(qEnd / S.C));
     // axes
     p.stroke(...INKC); p.strokeWeight(2.5 * sk); p.line(ox, oy, gx1 + 14 * sk, oy); p.line(ox, oy, ox, gy1 - 12 * sk);
@@ -214,8 +242,10 @@ new p5((p) => {
     lab('$U\\,(\\text{kV})$', ox + 12 * sk, gy1 - 12 * sk, 'l');
     if (S.Q > 1e-12) {
       if (GX(S.Q) - ox > 60 * sk && oy - GY(S.U) > 46 * sk) lab('$W$', GX(S.Q * 0.68), GY(S.U * 0.24) + 0.36 * fh, 'c');
+      p.noStroke(); p.fill(...PLUSC, 30); p.circle(GX(S.Q), GY(S.U), 30 * sk);                                              // a halo round the present point
       p.fill(...MINUSC); p.stroke(255); p.strokeWeight(2 * sk); p.circle(GX(S.Q), GY(S.U), 11 * sk);
-      p.noFill(); p.stroke(...PLUSC); p.strokeWeight(2.5 * sk); p.circle(GX(S.Q), GY(S.U), 22 * sk);
+      p.noFill(); p.stroke(255, 255, 255, 230); p.strokeWeight(5 * sk); p.circle(GX(S.Q), GY(S.U), 22 * sk);
+      p.stroke(...PLUSC); p.strokeWeight(2.5 * sk); p.circle(GX(S.Q), GY(S.U), 22 * sk);
     }
   }
 

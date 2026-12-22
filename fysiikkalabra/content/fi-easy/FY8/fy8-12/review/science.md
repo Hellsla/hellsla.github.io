@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9ce014184e06c008
+CONTENT-HASH: 8f55126b61de61e8
 
 ## Blocking
 
 ## Polish
-- exit-ticket.json:7 — "Lyijyn puoliintumispaksuus on gammasäteilylle 5,5 mm" is the value for the 662 keV gamma rays of Cs-137, as the table and the worked example say. — Consider "cesium-137:n gammasäteilylle" so that the question does not suggest one value for every gamma energy.
-- inquiry.json:64 — 9 pulses against a background of about 4 is about 2,5 standard deviations (√4 = 2). "Taustasäteilyn luokkaa" and "hyvin pieni verrattuna 535:een" are fair for this model, but a careful reader may notice the gap. — Optional: "satunnaisvaihtelu on pienillä pulssimäärillä suurta".
+- exit-ticket.json:3: "puoliintumispaksuus on gammasäteilylle 5,5 mm" holds only for Cs-137 at 662 keV. Fix: write "cesium-137:n gammasäteilylle".
+- inquiry.json ennuste-1: the feedback calls 9 pulses (alpha, 5 mm Al) background-level against about 4, which is 2,5 σ. Fix (optional): mention random variation at small counts.
+- inquiry.json siirto: the task gives 60 keV as the largest photon energy, but d½ = 0,12 mm is the value for 60 keV photons. Fix (optional): "oleta säteily yksienergiseksi".
+- sim.js platePx: paper and lead stacks are not to scale against each other. Fix: say so in the model box.
 
 ## Checked
-- lesson.md:59: 6,0·10⁴ eV / 12,6 eV = 4761,9. "Molekyylejä on kokonaisluku" gives a reason for rounding down, and the answer is ≤ 4,7·10³. This fixes my previous blocking item.
-- lesson.md:63: the W > ionisation energy mechanism (excitation, plus secondary electrons too slow to ionise leaving their energy as internal energy) is now right and causal. This fixes my previous blocking item.
-- Exit ticket: 11 mm / 5,5 mm = 2 half-value thicknesses, so (1/2)² = 25 %. The alpha/gamma explanation agrees with the theory.
-- Misconception (line 208): the "alle noin 10 MeV" condition is stated. Changing "lääketieteessä" to "röntgenkuvauksessa" removes the high-energy linac case, where photoneutrons are possible. Both are correct.
-- Line 201: photoelectric absorption dominates in Pb at X-ray energies and grows strongly with Z. This agrees with the dominance ranges given just before (Pb up to about 0,5 MeV).
-- Line 190: broad-beam buildup lets more through than the narrow-beam equation, and the difference grows with thickness and beam width. Correct.
-- Line 169: "Ilmassa" = kantama (the distance after which the particle has certainly stopped) is right for alpha and beta, and it agrees with the table's "ei kantamaa" for photons and neutrons.
-- Definitions of activity (decays per second), radionuclide (a specific radioactive kind of atom), thin GM window (lets alphas in) and scintillator (a material that flashes) are correct.
-- Caption: "vaimentaa eli heikentää" is correct, and Cherenkov light from charged particles faster than light in water is correct.
-- Recomputed in one script: 60 000/12,6 = 4761,9; (1/2)^(11/5,5) = 0,25; 5,49 MeV/34 eV = 1,6·10⁵.
+- Sim counts recomputed in Node with sim.js's own mulberry32 and seeds. Koe 1: 5/5/550/577. Koe 2: 3/9/4/535. Koe 3: 590/332/175/89/57. These match every quoted number and are plausible against my model means (573, 546, 604/324/174/95/52).
+- Net ratios 0,56 and 0,29. d½ estimated from 0 and 10 mm = 5,6 mm, so "hieman yli 5 mm" holds. Each prediction has exactly one correct option, and every distractor's feedback is right.
+- My XCOM half-value thicknesses: Pb 5,50, Fe 11,99, Al 34,4, concrete 39,1, water 80,9 mm. Concrete/Pb ≈ 7.
+- Worked example: 23,77 → 24 mm, and the 6,25 %/3,1 % check is real. Siirto: 5,57 % → 5,6 %. Mistake values 84,7/94,4/12,0 recomputed.
+- Energy figure (log axis) and attenuation figure (to scale): positions recomputed and correct. Tarkistus-2 graph: 400 at 12 mm and 200 at 24 mm.
+- Ionisation numbers: 1,6·10⁵ and 1,2·10⁵ ion pairs, about 3,9·10³ per mm, visible light 1,72–3,26 eV, m_α/m_e = 7295.
+- Sim model: beta range 1,1 g/cm² ≈ 4,1 mm Al. Its limits are stated. Experiments lock the right parameters, and simState gives `pulssit`. A parameter change resets k, so first counts repeat.
+- Photon interactions table, GM mechanism, radon/alpha biology and the sterilisation misconception: all correct.
