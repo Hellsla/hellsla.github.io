@@ -455,7 +455,7 @@
           ],
           "peer": "Näytä keskeneräinen malli vierustoverille. Kysy häneltä yksi asia, jossa tarvitset apua.",
           "goal": "Opit tekemään 3D-mallin ja tallentamaan sen tulostusta varten.",
-          "predict": "Arvaa: kestääkö avaimenperä, jos reikä on aivan reunan vieressä?",
+          "predict": "Arvaa: kuinka monta millimetriä reiän ja reunan väliin jää? Tarkista se mallista.",
           "decide": "Valitse reiän paikka ja koko. Kirjoita, miksi avaimenperä kestää niillä.",
           "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Jaa avaimenperän pohja opiskelijoille. Tarkista Tinkercad-tunnukset. Sovi, mihin STL-tiedostot tallennetaan."}
         },

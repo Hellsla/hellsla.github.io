@@ -6,15 +6,15 @@
 
 ### Try
 
-Measure the voltage of a new and a used battery and compare them.
+Connect a red LED and a $330\,\Omega$ resistor to the battery holder. Measure the voltage in parallel and the current in series (first move the red lead to the current jack, if it is a separate one, and turn the dial to the mA range, Steps 3–6). Estimate the battery life.
 
 ### Modify
 
-Connect an LED and a $330\,\Omega$ resistor to the battery holder and measure the current in the circuit (first move the red lead to the current jack, if it is a separate one, and turn the dial to the mA range, Steps 3–6).
+Replace the LED and the resistor with a buzzer and measure its current.
 
 ### Challenge yourself
 
-Estimate the battery life and think about why the real life can differ from your estimate.
+Compare the battery life estimates for the LED and the buzzer. Think about why the real life can differ from the estimate.
 
 ## Challenge
 

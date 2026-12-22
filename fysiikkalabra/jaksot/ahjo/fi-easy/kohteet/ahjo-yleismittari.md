@@ -6,15 +6,15 @@
 
 ### Kokeile
 
-Mittaa uuden pariston jännite ja käytetyn pariston jännite. Vertaa niitä.
+Kytke punainen LED ja $330\,\Omega$:n vastus paristokoteloon. Mittaa jännite rinnan. Mittaa virta sarjassa. Siirrä ensin punainen johto virtaliittimeen, jos se on erillinen. Käännä valitsin mA-alueelle (Työvaiheet 3–6). Arvioi, kuinka kauan paristo kestää.
 
 ### Muokkaa
 
-Kytke LED ja $330\,\Omega$:n vastus paristokoteloon. Mittaa piirin virta. Siirrä ensin punainen johto virtaliittimeen, jos se on erillinen. Käännä valitsin mA-alueelle (Työvaiheet 3–6).
+Vaihda LEDin ja vastuksen tilalle summeri. Mittaa summerin virta.
 
 ### Haasta itsesi
 
-Arvioi, kuinka kauan paristo kestää. Mieti, miksi oikea kesto voi olla erilainen kuin arvio.
+Vertaa LEDin ja summerin kestoarvioita. Mieti, miksi oikea kesto voi olla erilainen kuin arvio.
 
 ## Haaste
 

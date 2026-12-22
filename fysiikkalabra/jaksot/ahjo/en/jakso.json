@@ -454,7 +454,7 @@
           ],
           "peer": "Show your unfinished model to the person next to you and ask one question you need help with.",
           "goal": "You model an object from basic shapes and save it for printing.",
-          "predict": "Predict whether the key ring will hold if the hole is very close to the edge.",
+          "predict": "Predict how many millimetres will be left between the hole and the edge, and check it on the model.",
           "decide": "Choose the place and size of the hole and write down why the key ring will hold with them.",
           "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Share the key fob base with the students and check their Tinkercad accounts. Agree where the STL files are saved."}
         },
