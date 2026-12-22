@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f40d6b98a9d5638b
+CONTENT-HASH: 7f132fbb0feb16b3
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: f40d6b98a9d5638b
 - none
 
 ## Checked
-- Delta f811d9ee..HEAD: theory adds "in a tokamak" and the 10 December 2026 WEST record; teacher note; new source.
-- Captures opened (current): contact-2, stage-selita-390-1.
-- The new sentences read clearly, keep the two records and their dates apart and render without clipping.
+- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
+- Viewed: Stop-and-think box ("In February 2025 …"); 1 337 s stays on one line. No overflow or KaTeX error.
 
 ## Scores
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 5 · English 4 · accessibility 4
