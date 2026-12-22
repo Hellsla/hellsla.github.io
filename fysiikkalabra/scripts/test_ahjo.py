@@ -240,7 +240,7 @@ for lang in i18n.languages():
     expect(f"{lang} AHJO1: lessons 7, 10 and 11 start from their own wiring guide (LED from 5V, serial plotter, servo), not from a measuring program's page",
            [a1[n]["guides"][0] for n in (7, 10, 11)] == ["ahjo-led-piiri", "ahjo-sarjaplotteri", "ahjo-servo"])
     expect(f"{lang} AHJO1 lesson 7: two LEDs and two resistors in the materials, as each parallel branch has its own resistor",
-           re.search(r"(kaksi|two) 330 Ω", " ".join(a1[7]["needs"])) is not None and re.search(r"(kaksi|two) LED", " ".join(a1[7]["needs"])) is not None)
+           re.search(r"(kaksi|two) 330 Ω", " ".join(a1[7]["needs"])) is not None and re.search(r"(kaksi punaista|two red) LED", " ".join(a1[7]["needs"])) is not None)
     expect(f"{lang} AHJO1 lessons 4, 5, 6, 8: the fit test, load test, before/after and battery estimate are in the basic level",
            all(re.search(k, a1[n]["levels"]["try"], re.I) for n, k in ((4, "sovitekoe|sovitekok|fit test"), (5, "kuorma|kolik|load|coin"), (8, "arvio|estimate"))) and re.search(r"ennen ja jälkeen|before.and.after", a1[6]["output"], re.I))
     expect(f"{lang} AHJO1 lesson 15: build, test, change and test again, and a failed change is accepted", re.search(r"testaa uudelleen|test again|uusi testi|new test", a1[15]["output"] + a1[15]["levels"]["modify"], re.I)
