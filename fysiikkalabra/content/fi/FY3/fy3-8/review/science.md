@@ -1,23 +1,20 @@
-VERDICT: PASS
-CONTENT-HASH: 2f99e1922f4160a3
+VERDICT: FAIL
+CONTENT-HASH: 82008afbd59c8a22
 
 ## Blocking
+- inquiry.json:123 (`pred-3`, feedback of the correct option) — **A, internal contradiction.** It says "Simulaatio ei näytä tätä epäsymmetriaa, sillä se piirtää värähtelyn symmetrisenä; Teoriatiivistelmä perustelee sen." The simulation now has the potential energy curve, which shows exactly this asymmetry (at 20 °C the turning points are −0,44 and +0,79 from the minimum, and the mean distance lies on the far side), and the `model` box says "Kuvaaja on epäsymmetrinen". Fix: "Simulaation hiukkashila piirtää värähtelyn symmetrisenä, mutta potentiaalienergian kuvaajassa epäsymmetria näkyy: hiukkanen heilahtaa kauemmas kuin lähemmäs, ja keskietäisyys kasvaa lämpötilan noustessa."
 
 ## Polish
-- lesson.md:153 and inquiry.json `olomuodot` correct option and `check-3` model — the gas mechanism is given only as "hiukkaset lähes vapaita, joten … laajenee enemmän". That is fair at this level (C), but at constant pressure a gas expands because its faster particles push harder on the boundary until the pressure is back to the outside pressure, not because bonds are weaker. Consider adding half a sentence on this, pointing ahead to *Kaasujen tilanmuutokset*.
-- lesson.md:265 — "jäätyessään se laajenee. Siksi jää kelluu ja järvet jäätyvät pinnalta": the lake freezes from the top mainly because of the 4 °C density maximum explained at line 155. Ice floating only keeps the ice on top. Suggest "Siksi jää kelluu ja jääkansi pysyy pinnalla".
-- inquiry.json `johtopaatos` model — "Δl = 6,0 mm" and "12,0 mm" use mixed precision, while the predictions' feedback says 6,00 mm and 12,0 mm. Use the same form in both.
-- inquiry.json `pred-3` Aino feedback — this uses the simulation's own assumption (equal particle size) as evidence, which is circular. The physical reason (temperature describes motion, not size; the mass and the particles are unchanged) is already in the last sentence and is enough on its own.
-- inquiry.json `check-3` model — "noin sata kertaa": 3,4·10⁻³ / 3,6·10⁻⁵ ≈ 94. This is acceptable; "lähes sata kertaa" would be exact.
+- inquiry.json:141 (`model`) — "Kuvaaja on epäsymmetrinen … Kuvaaja on laadullinen" does not say which graph; "kuvaaja" elsewhere means the (T, Δl) graph, which is quantitative. Write "Potentiaalienergian kuvaaja".
+- inquiry.json:141 (`model`) — the bond curve is the same for every material: aluminium and borosilicate glass show the same shift of the mean distance, though their α differ sevenfold. Add "ja sama kaikille aineille".
+- inquiry.json:140 (`howto`) — "Katkoviiva on 20 °C:n tilanne" is true of the lattice and the rod, but the red dashed line of the bond graph is the present mean distance. Limit the sentence to the lattice and the rod.
+- sim.js `well()` — the grey dashed line for the bottom of the well runs from y0 to Y(−1), the same point, so it is never visible. Draw it upwards, or remove it; a visible reference would make the shift of the mean readable.
 
 ## Checked
-- I recomputed every number in one script: the worked example (86,4 mm, 0,072 %, rough estimate 60 mm), pred-1 and pred-2 (6,00 and 12,0 mm, 0,0600 %), the olomuodot table (0,36; 2,1; 11; 34 cm³; air γ = 1/293 K), virhe (27,9 → 1,84 mm, factor 15, 0,7 %), siirto (44 mm; mistakes 0,044 and 110; glass ratio 41, with glass 43 mm), check-2 (23; mistakes 46 and 15,3; second column 23) and the exit ticket (21 mm). All agree.
-- Rounding: the joint gap is rounded up to 87 mm as a minimum value, as the house rule requires. The limiting data are named correctly.
-- Formula conditions (about 100 K for solids; a liquid's γ only near 20 °C) and γ ≈ 3α with its reason are stated where the formulas are used. The scope stays inside the FY3 content on thermal expansion.
-- The micro-model (an asymmetric interaction, so a larger mean spacing; particle size unchanged) is consistent across the theory, the glossary, pred-3, check-3 and the figure.
-- Water anomaly: the theory, check-1 and its distractor feedback are correct.
-- sim.js: ΔT = T − 20, ΔL = αL₀ΔT, drawn ×100, amplitude ∝ √T. The `model` box says the spacing comes from the formula and the vibration is drawn symmetric. The slider range gives ΔT ≤ 100 K. The chart range and the "under 0,3 %" claim (largest is 0,23 %) are right.
-- Experiments: exp-1 locks material and L0 and varies T. exp-2 locks material and T and varies L0. simState holds dT, dL and rel.
-- Each prediction and choice has exactly one correct option. Every distractor's feedback names the actual error.
-- Hole option figures (figures.py): the plate is scaled 102/85 = 1,20 and the hole 46/38 = 1,21, the same factor. The oval and smaller options show their intended errors.
-- The table values (α and γ) match standard references.
+- Recomputed in one script, all agree: worked example 86,4 mm; pred-1 and pred-2 6,00 and 12,0 mm, 0,0600 %; `olomuodot` 0,36, 2,1, 11, 34 cm³; `virhe` 27,9 and 1,84 mm; `siirto` 44 mm (43 mm with glass); check-2 23; exit ticket 21 mm; all listed mistake values.
+- Ran the sim at eight settings: dT, dL, L and rel equal αl₀ΔT; both experiments give the values the feedback quotes.
+- Bond curve: the sim's time-averaged distance equals the analytic Morse mean at −40, 20, 70 and 120 °C (0,207; 0,271; 0,330; 0,394) and rises with T.
+- exp-1 and exp-2 each isolate the varied parameter.
+- Conditions of the formulas, γ ≈ 3α and the water anomaly are right and stated where used.
+- Every choice item has exactly one correct option; the other feedbacks are right.
+- Figures: particles, flask, rod and hole options show the intended physics.

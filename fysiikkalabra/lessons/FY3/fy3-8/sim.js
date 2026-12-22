@@ -93,13 +93,12 @@ new p5((p) => {
     p.endShape();
     p.stroke(col); p.strokeWeight(2.5); p.line(X(B.a), Y(-1 + B.eps), X(B.b), Y(-1 + B.eps));       // the energy level, between the turning points
     p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 4]);
-    p.stroke(120); p.line(X(0), WELL.y0, X(0), Y(-1));                                              // the bottom of the well
-    p.stroke(200, 50, 40); p.line(X(B.mean), WELL.y0, X(B.mean), Y(-1 + B.eps) - 36);               // the mean distance
+    p.stroke(200, 50, 40); p.line(X(B.mean), WELL.y0, X(B.mean), Y(-1 + B.eps) - 60);               // the mean distance
     p.drawingContext.setLineDash([]);
     const c = [p.red(col), p.green(col), p.blue(col)], yb = Y(-1 + B.eps);
     ball(X(posAt(B, 0.7 * tAnim)), yb, LAT.r, c);                                                    // the particle moving in the well
     p.noStroke(); p.fill(200, 50, 40); p.textSize(ts(12)); p.textAlign(p.LEFT);
-    p.text(__('keskietaisyys'), X(B.mean) + 6, yb - 30);
+    p.text(__('keskietaisyys'), X(B.mean) + 6, yb - 54);
     p.fill(60); p.text(__('akseli_ep'), WELL.x0 + 8, WELL.y1 - 4);
     p.textAlign(p.CENTER); p.text(__('akseli_r'), (WELL.x0 + WELL.x1) / 2, WELL.y0 + ts(20));
     return B;
