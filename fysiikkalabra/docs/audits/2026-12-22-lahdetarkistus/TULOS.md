@@ -93,7 +93,7 @@ Suluissa epävarmuus viimeisissä numeroissa.
 
 - Am-241: `fi/FY8/fy8-14/lesson.md:111`, `exercises/exercises.json:39`, `exercises/solutions.md:70, 80`.
   Ehdotus: fi "Amerikium-241:n puoliintumisaika on $433\,\text{a}$"; fi-easy sama; en "The half-life of americium-241
-  is $433\,\text{a}$". PR #1752 korjaa jo tehtävän kolmella kielellä; **luvun teksti (`lesson.md:111`) jää**, ellei sitä
+  is $433\,\text{a}$". PR #1752 korjaa jo tehtävän kolmella kielellä; **luvun tekstin virkkeeseen (`lesson.md:111`, 432 a) se ei koske**, ellei sitä
   korjata (CLAUDE.md:n P9 sallii pienen eron 432 a, joten tämä on opettajan valinta).
 - `fy8-9/lesson.md` nimeää lähteeksi NNDC NuDat 3:n. Sitä ei voitu lukea; taulukon arvot sopivat DDEP:n arvoihin
   kolmen merkitsevän numeron tarkkuudella (paitsi Ba-137m, ei varmistettu).
@@ -103,14 +103,14 @@ Suluissa epävarmuus viimeisissä numeroissa.
 - `FY3/koe/solutions.md:215` ja `tasks.json:511` (fi, en, fi-easy).
 - Nykyinen: "noin $920\,\text{kJ}$ … kolmella merkitsevällä numerolla".
 - Lähde: ei ulkoista; laskettu: 2,09·1,20·8,0 + 333·1,20 + 4,19·1,20·100 = 922,46 kJ. 920 on kahden numeron muoto.
-- Ehdotus (PR #1769 tekee fi:ssä): fi ja fi-easy "Lumi ja vesi saavat energiaa $922\,\text{kJ}$."; en "The snow and the
+- Ehdotus (avoin PR #1769 tekee tämän kolmella kielellä): fi ja fi-easy "Lumi ja vesi saavat energiaa $922\,\text{kJ}$."; en "The snow and the
   water receive $922\,\text{kJ}$ of energy."; kriteeri $Q \approx 922\,\text{kJ}$.
 
 ## 6. C14: 7,6 · 60 s ≈ 457 s: korjattava
 
 - `FY3/koe/solutions.md:413` ja `tasks.json:872` (fi, en, fi-easy).
 - Laskettu: 7,6 · 60 = 456 s, ei 457 s. 7,61 · 60 = 456,6 ≈ 457 s; Q = 277 W · 456,6 s ≈ 126 000 J (vastaus ei muutu).
-- Ehdotus (PR #1769): fi, fi-easy "$\Delta t = 7{,}61 \cdot 60\,\text{s} \approx 457\,\text{s}$"; en
+- Ehdotus (avoin PR #1769): fi, fi-easy "$\Delta t = 7{,}61 \cdot 60\,\text{s} \approx 457\,\text{s}$"; en
   "$\Delta t = 7.61 \cdot 60\,\text{s} \approx 457\,\text{s}$". Tarkista samalla, että d-kohdan "Annettu: 7,6 min" ja
   muunnosrivin 7,61 min eivät näytä ristiriitaisilta (esim. "$\approx 7{,}6\,\text{min}$").
 
@@ -121,7 +121,7 @@ Suluissa epävarmuus viimeisissä numeroissa.
 - Sisäinen tarkistus: saman luvun taulukossa polttopuu (ilmakuiva) 15 ja jyrsinturve 10 MJ/kg, ja teksti sanoo kuivan
   puun arvon olevan suurempi. "Puun" on siis liian yleinen.
 - Lähde arvoille: luvussa mainittu Tilastokeskuksen *Polttoaineluokitus* (2017) ja MAFY: **ei luettu**.
-- Ehdotus (PR #1767 tekee fi:ssä): fi, fi-easy "polttopuun ja turpeen vain $10$–$15\,\text{MJ/kg}$"; en "and those of
+- Ehdotus (avoin PR #1767 tekee tämän kolmella kielellä): fi, fi-easy "polttopuun ja turpeen vain $10$–$15\,\text{MJ/kg}$"; en "and those of
   firewood and peat only $10$–$15\,\text{MJ/kg}$".
 
 ## 8. FY2: kotitalouden 4380 kWh
