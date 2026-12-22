@@ -1,44 +1,44 @@
 {
  "fy1-1": {
-  "hash": "3e82e98926127d5f",
+  "hash": "15f43a2db2e6a13b",
   "title": "Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet",
-  "bytes": 7144,
+  "bytes": 8860,
   "settled": true
  },
  "fy1-2": {
-  "hash": "2713f9847fc0d6fb",
+  "hash": "c62ae23dc4ae1a47",
   "title": "Suureet, yksiköt ja SI-järjestelmä",
-  "bytes": 6410,
+  "bytes": 6926,
   "settled": true
  },
  "fy1-3": {
-  "hash": "239d8cd754667b1e",
+  "hash": "fadcaf174e2358bb",
   "title": "Mittaaminen ja mittauksen luotettavuus",
-  "bytes": 3944,
+  "bytes": 4442,
   "settled": true
  },
  "fy1-4": {
-  "hash": "e21655658c26b7de",
+  "hash": "4dc87b2d4c3f453b",
   "title": "Graafinen esitys ja suoran sovittaminen",
-  "bytes": 3106,
+  "bytes": 3346,
   "settled": true
  },
  "fy1-5": {
-  "hash": "e15cf9d729ba4c46",
+  "hash": "85487ef6a0b45eec",
   "title": "Tasainen liike – nopeus, paikka ja kuvaajat",
-  "bytes": 3454,
+  "bytes": 5702,
   "settled": true
  },
  "fy1-6": {
-  "hash": "9c1e398498d84a4c",
+  "hash": "41a0a53965858bfd",
   "title": "Putoamiskiihtyvyys: $v = g\\,t$",
-  "bytes": 3672,
+  "bytes": 3888,
   "settled": true
  },
  "fy2-1": {
-  "hash": "9d26ae1d04be1acc",
+  "hash": "0ac81b46858adb8f",
   "title": "Energialajit ja energian säilyminen",
-  "bytes": 5856,
+  "bytes": 6076,
   "settled": true
  },
  "fy2-2": {
@@ -54,531 +54,531 @@
   "settled": false
  },
  "fy2-4": {
-  "hash": "3e2ea0613eb04db6",
+  "hash": "831ba682c0753c1b",
   "title": "Hyötysuhde",
-  "bytes": 6216,
+  "bytes": 7242,
   "settled": false
  },
  "fy2-8": {
-  "hash": "749496561613b07c",
+  "hash": "9aa71ab1f7ed79a8",
   "title": "Energiantuotanto, ympäristö ja ilmastonmuutos",
-  "bytes": 15698,
+  "bytes": 15324,
   "settled": false
  },
  "fy3-1": {
-  "hash": "a14d7085c78e841b",
+  "hash": "941f3b8b52c3a465",
   "title": "Voima vuorovaikutuksen mittana ja paino $G = mg$",
-  "bytes": 6692,
+  "bytes": 7056,
   "settled": true
  },
  "fy3-2": {
-  "hash": "22b7c29a02ce688e",
+  "hash": "d9faa873e6c5db18",
   "title": "Työ ja energia",
-  "bytes": 2268,
+  "bytes": 2720,
   "settled": true
  },
  "fy3-3": {
-  "hash": "6b2cc813b7ea9b18",
+  "hash": "1145e476710004f5",
   "title": "Termodynaaminen systeemi, tilanmuuttujat ja lämpötila",
-  "bytes": 4018,
+  "bytes": 5816,
   "settled": false
  },
  "fy3-4": {
-  "hash": "a1b9c67a7594d5b9",
+  "hash": "ce00b390330d490f",
   "title": "Paine ja hydrostaattinen paine",
-  "bytes": 5366,
+  "bytes": 6182,
   "settled": true
  },
  "fy3-5": {
-  "hash": "df8ce4257dd3ecd4",
+  "hash": "2a91a3aa3583ad0a",
   "title": "Sisäenergia, lämpömäärä ja energian säilyminen",
-  "bytes": 7304,
+  "bytes": 7658,
   "settled": false
  },
  "fy3-6": {
-  "hash": "fa5258cb9aee0935",
+  "hash": "cc591339f7e10f35",
   "title": "Aineen lämpeneminen ja jäähtyminen: $Q = cm\\Delta T$",
-  "bytes": 2858,
+  "bytes": 3354,
   "settled": true
  },
  "fy3-7": {
-  "hash": "de6f0d3dc84affa1",
+  "hash": "5837726746e2ca31",
   "title": "Olomuodon muutokset",
-  "bytes": 5044,
+  "bytes": 5684,
   "settled": true
  },
  "fy3-8": {
-  "hash": "ad0f88aa941abe30",
+  "hash": "f49d15ff5cd1ef44",
   "title": "Lämpölaajeneminen",
-  "bytes": 6436,
+  "bytes": 7228,
   "settled": false
  },
  "fy3-9": {
-  "hash": "ea478c134eb79dcb",
+  "hash": "68ad5cbff312492f",
   "title": "Kaasujen tilanmuutokset ja Boylen laki",
-  "bytes": 6406,
+  "bytes": 7036,
   "settled": false
  },
  "fy3-10": {
-  "hash": "de1388c213d639a3",
+  "hash": "c555bb6d078cc82d",
   "title": "Ideaalikaasun tilanyhtälö $pV = nRT$",
-  "bytes": 8478,
+  "bytes": 8460,
   "settled": false
  },
  "fy3-11": {
-  "hash": "f04ec5aa8d4ed5f7",
+  "hash": "aa43d86f68a1b47f",
   "title": "Kaasun tekemä työ ja lämpövoimakone",
-  "bytes": 2862,
+  "bytes": 3322,
   "settled": false
  },
  "fy3-14": {
-  "hash": "f796cd820602d784",
+  "hash": "1fc2e58b7a7ff627",
   "title": "Lämpötasapaino olomuodon muuttuessa",
-  "bytes": 3722,
+  "bytes": 4440,
   "settled": true
  },
  "fy4-1": {
-  "hash": "d58233e0a415dcfc",
+  "hash": "fe5c2914a34d8e3f",
   "title": "Paikka, nopeus ja tasainen liike kuvaajina",
-  "bytes": 4806,
+  "bytes": 5676,
   "settled": true
  },
  "fy4-2": {
-  "hash": "fca635c78c19b5f7",
+  "hash": "a49c073a51304867",
   "title": "Kiihtyvyys ja tasaisesti kiihtyvä liike",
-  "bytes": 4698,
+  "bytes": 5108,
   "settled": true
  },
  "fy4-3": {
-  "hash": "9375dd8dc4208fe9",
+  "hash": "6e15fe305a7fb3e3",
   "title": "Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki",
-  "bytes": 4408,
+  "bytes": 4930,
   "settled": true
  },
  "fy4-4": {
-  "hash": "8c7b973c88191913",
+  "hash": "d5bdfb302b73bd2e",
   "title": "Newtonin toinen laki",
-  "bytes": 3944,
+  "bytes": 4112,
   "settled": true
  },
  "fy4-5": {
-  "hash": "a9825ae590da4014",
+  "hash": "9e88245e24fbb6f5",
   "title": "Voimakuvio ja voimien yhteisvaikutus",
-  "bytes": 2832,
+  "bytes": 3812,
   "settled": true
  },
  "fy4-6": {
-  "hash": "82838f59c6f00823",
+  "hash": "b028cd0714479db9",
   "title": "Paino, kitka ja kalteva taso",
-  "bytes": 5222,
+  "bytes": 5498,
   "settled": true
  },
  "fy4-7": {
-  "hash": "16fab7f9e62b8287",
+  "hash": "ee6251fee123e8c9",
   "title": "Liike-energia, potentiaalienergia ja mekaaninen energia",
-  "bytes": 5288,
+  "bytes": 5366,
   "settled": true
  },
  "fy4-8": {
-  "hash": "7855c286817f7d31",
+  "hash": "bdbded8d6048ea88",
   "title": "Mekaanisen energian säilyminen ja energiaperiaate",
-  "bytes": 4056,
+  "bytes": 5122,
   "settled": true
  },
  "fy4-9": {
-  "hash": "1fa2ccedad243aae",
+  "hash": "caaf111a081e1a76",
   "title": "Liikemäärä ja impulssi",
-  "bytes": 3660,
+  "bytes": 4024,
   "settled": true
  },
  "fy4-10": {
-  "hash": "2dd7336c915014bf",
+  "hash": "688bf6904e1f9a66",
   "title": "Liikemäärän säilyminen ja yksiulotteiset törmäykset",
-  "bytes": 4016,
+  "bytes": 4888,
   "settled": true
  },
  "fy4-11": {
-  "hash": "702cd6f4cf7edfa4",
+  "hash": "7e8db15cb9908db8",
   "title": "Liikenneturvallisuus: jarrutus, turvavyö ja turvatyyny",
-  "bytes": 4034,
+  "bytes": 4476,
   "settled": true
  },
  "fy4-12": {
-  "hash": "59c4eaf805e1c87f",
+  "hash": "14c098ee5ab94dbb",
   "title": "Kahden kappaleen liikkeiden vertailu",
-  "bytes": 5442,
+  "bytes": 5820,
   "settled": true
  },
  "fy4-13": {
-  "hash": "509f53e63e1bfa6b",
+  "hash": "a79766e80b1c5df8",
   "title": "Liikeyhtälö kytketyille kappaleille",
-  "bytes": 4504,
+  "bytes": 4730,
   "settled": true
  },
  "fy4-14": {
-  "hash": "276cb5b62651571a",
+  "hash": "2648a966cc271586",
   "title": "Ilmanvastus ja putoaminen ilmassa",
-  "bytes": 4000,
+  "bytes": 4334,
   "settled": true
  },
  "fy4-17": {
-  "hash": "e3e8120b9d5b554f",
+  "hash": "e334da64164249ef",
   "title": "Noste",
-  "bytes": 2130,
+  "bytes": 3108,
   "settled": true
  },
  "fy5-1": {
-  "hash": "5371201939073bc2",
+  "hash": "d9859826094f8fd5",
   "title": "Momentti: voiman kiertävä vaikutus",
-  "bytes": 4108,
+  "bytes": 4348,
   "settled": true
  },
  "fy5-2": {
-  "hash": "61c0b1e8b01b0507",
+  "hash": "8e8bdabe5ed7ad63",
   "title": "Kappaleen tasapaino: voimat ja momentit",
-  "bytes": 3904,
+  "bytes": 4308,
   "settled": true
  },
  "fy5-3": {
-  "hash": "691715a4fcf0336a",
+  "hash": "087768cadb7a166f",
   "title": "Ympyrärata: jaksonaika ja ratanopeus",
-  "bytes": 7332,
+  "bytes": 7646,
   "settled": true
  },
  "fy5-4": {
-  "hash": "d1589ecd21493888",
+  "hash": "4829df4b3538b692",
   "title": "Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö",
-  "bytes": 6102,
+  "bytes": 7412,
   "settled": true
  },
  "fy5-5": {
-  "hash": "b61214c39bda3261",
+  "hash": "0c47a3fb9e1f4e97",
   "title": "Kappaleiden välinen gravitaatiovoima",
-  "bytes": 4978,
+  "bytes": 5330,
   "settled": true
  },
  "fy5-6": {
-  "hash": "f5b46a52b3410fe6",
+  "hash": "d2dbebf4de93ea7a",
   "title": "Satelliitit ja planeetat ympyräradalla",
-  "bytes": 6000,
+  "bytes": 6478,
   "settled": true
  },
  "fy5-7": {
-  "hash": "1ed332af8705c988",
+  "hash": "43525499d6f067a6",
   "title": "Värähtelyn suureet: jaksonaika, taajuus ja amplitudi",
-  "bytes": 7174,
+  "bytes": 7426,
   "settled": true
  },
  "fy5-8": {
-  "hash": "389b3b02798b46b0",
+  "hash": "4c9b80437540aa3a",
   "title": "Jousivoima ja jousen energia",
-  "bytes": 4868,
+  "bytes": 5286,
   "settled": true
  },
  "fy5-9": {
-  "hash": "36a3aedeb2cb7509",
+  "hash": "c11656d815461dfc",
   "title": "Jousivärähtelijä ja heiluri",
-  "bytes": 4684,
+  "bytes": 5066,
   "settled": true
  },
  "fy5-10": {
-  "hash": "c82893f9a9ac62f9",
+  "hash": "17655b39c7740940",
   "title": "Aaltojen synty ja eteneminen",
-  "bytes": 3648,
+  "bytes": 4054,
   "settled": true
  },
  "fy5-11": {
-  "hash": "f9d6b2d51ceb0045",
+  "hash": "cf46cfef4dc50863",
   "title": "Aalto kohtaa esteen tai raon",
-  "bytes": 2706,
+  "bytes": 2976,
   "settled": true
  },
  "fy5-12": {
-  "hash": "0e1c9294847a6415",
+  "hash": "10751f80e760a79d",
   "title": "Aaltojen yhteisvaikutus: superpositio ja interferenssi",
-  "bytes": 14098,
+  "bytes": 14316,
   "settled": false
  },
  "fy5-13": {
-  "hash": "ae7b952414d135f0",
+  "hash": "2a608548f8e50468",
   "title": "Seisova aalto: solmut, kuvut ja ominaistaajuudet",
-  "bytes": 4166,
+  "bytes": 4220,
   "settled": false
  },
  "fy5-14": {
-  "hash": "27361dc941257439",
+  "hash": "96db7a2b7525d409",
   "title": "Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö",
-  "bytes": 5566,
+  "bytes": 5626,
   "settled": false
  },
  "fy5-15": {
-  "hash": "fb849f450866301d",
+  "hash": "3d7e8ae83904d521",
   "title": "Intensiteetti ja desibeliasteikko",
-  "bytes": 6802,
+  "bytes": 6840,
   "settled": false
  },
  "fy6-1": {
-  "hash": "4821784b27ee63a8",
+  "hash": "211f10453824438d",
   "title": "Virtapiiri, sähkövirta ja jännite",
-  "bytes": 6668,
+  "bytes": 7076,
   "settled": false
  },
  "fy6-2": {
-  "hash": "5143d4332b255a3f",
+  "hash": "10d4e11afbb09a13",
   "title": "Mittaukset virtapiirissä",
-  "bytes": 5926,
+  "bytes": 6446,
   "settled": true
  },
  "fy6-3": {
-  "hash": "a6f62d729eda4240",
+  "hash": "f6f90456ffdba882",
   "title": "Resistanssi ja Ohmin laki",
-  "bytes": 5658,
+  "bytes": 6394,
   "settled": false
  },
  "fy6-4": {
-  "hash": "b9e1172e67cf0c77",
+  "hash": "8b58cd20df5a968b",
   "title": "Vastusten sarja- ja rinnankytkennät",
-  "bytes": 4728,
+  "bytes": 5150,
   "settled": false
  },
  "fy6-5": {
-  "hash": "9235705de5ccdcfd",
+  "hash": "d1627c6946225a3c",
   "title": "Kirchhoffin lait ja potentiaali virtapiirissä",
-  "bytes": 8666,
+  "bytes": 8794,
   "settled": true
  },
  "fy6-6": {
-  "hash": "2e5a0101cce88897",
+  "hash": "7b7426e6c4d9475f",
   "title": "Sähköteho ja vastuksen lämpeneminen",
-  "bytes": 5264,
+  "bytes": 6038,
   "settled": true
  },
  "fy6-8": {
-  "hash": "dbe8e26bb64a6774",
+  "hash": "4e203c005db15152",
   "title": "Lähdejännite ja sisäinen resistanssi",
-  "bytes": 6604,
+  "bytes": 7318,
   "settled": false
  },
  "fy6-9": {
-  "hash": "781ce83bf13ab4f7",
+  "hash": "4c1f1b6a04e9619f",
   "title": "Akut ja latauspiiri",
-  "bytes": 6200,
+  "bytes": 6298,
   "settled": true
  },
  "fy6-10": {
-  "hash": "ebbaa397deb0c1aa",
+  "hash": "da1bfb3c68780b41",
   "title": "Sähkövaraus ja Coulombin laki",
-  "bytes": 4306,
+  "bytes": 4760,
   "settled": true
  },
  "fy6-11": {
-  "hash": "3a8ac120bbfe7605",
+  "hash": "804dd03eb290c3cd",
   "title": "Homogeeninen sähkökenttä",
-  "bytes": 3252,
+  "bytes": 3564,
   "settled": true
  },
  "fy6-12": {
-  "hash": "66e9d598e7d2ba6a",
+  "hash": "b8f1259f22f8c10d",
   "title": "Potentiaalienergia ja potentiaali sähkökentässä",
-  "bytes": 4728,
+  "bytes": 4804,
   "settled": true
  },
  "fy6-13": {
-  "hash": "1ecbe1858a988ef2",
+  "hash": "94a3bf2f51dfd0aa",
   "title": "Kondensaattori ja sen energia",
-  "bytes": 4988,
+  "bytes": 5012,
   "settled": true
  },
  "fy6-14": {
-  "hash": "db31458a2087ac68",
+  "hash": "d486b36bb561e375",
   "title": "Puolijohteet, diodi, LED ja aurinkokenno",
-  "bytes": 3912,
+  "bytes": 4030,
   "settled": true
  },
  "fy7-1": {
-  "hash": "cfe414810608106a",
+  "hash": "458686baacdd39a4",
   "title": "Magneetit, magneettinen dipoli ja magneettikenttä",
-  "bytes": 6428,
+  "bytes": 7716,
   "settled": true
  },
  "fy7-2": {
-  "hash": "35cdc216e14d4fc4",
+  "hash": "66bbdc3b39debe56",
   "title": "Varatun hiukkasen liike sähkö- ja magneettikentässä",
-  "bytes": 12788,
+  "bytes": 13338,
   "settled": true
  },
  "fy7-3": {
-  "hash": "98f3b4da85b83645",
+  "hash": "2152f807ce558076",
   "title": "Virtajohtimen ja käämin magneettikenttä",
-  "bytes": 7406,
+  "bytes": 7648,
   "settled": false
  },
  "fy7-4": {
-  "hash": "cb4b3b79e0a9c7fb",
+  "hash": "f77f6684468c9371",
   "title": "Voima virtajohtimeen: sähkömoottori ja kaiutin",
-  "bytes": 4060,
+  "bytes": 4634,
   "settled": true
  },
  "fy7-5": {
-  "hash": "66dfd3ba6abc8708",
+  "hash": "d2e1a3195592db66",
   "title": "Sähkömagneettinen induktio",
-  "bytes": 6220,
+  "bytes": 6254,
   "settled": true
  },
  "fy7-6": {
-  "hash": "0048d4eb36e7ab92",
+  "hash": "1c5131951ebb7af4",
   "title": "Lenzin laki ja pyörrevirrat",
-  "bytes": 3384,
+  "bytes": 3678,
   "settled": true
  },
  "fy7-7": {
-  "hash": "db17639cd1aaf305",
+  "hash": "7e5295857247ecf2",
   "title": "Generaattori ja vaihtovirta",
-  "bytes": 6536,
+  "bytes": 6006,
   "settled": false
  },
  "fy7-8": {
-  "hash": "3d71b4acacea163a",
+  "hash": "d0b73a2f81e80e70",
   "title": "Muuntaja ja sähköenergian siirto",
-  "bytes": 7024,
+  "bytes": 8206,
   "settled": true
  },
  "fy7-9": {
-  "hash": "7217bd631bd06773",
+  "hash": "cfcb0b9b898b95fb",
   "title": "Sähkömagneettinen säteily ja mustan kappaleen spektri",
-  "bytes": 5822,
+  "bytes": 6288,
   "settled": true
  },
  "fy7-10": {
-  "hash": "cbb070d1dc091897",
+  "hash": "fd115dea1e1bd815",
   "title": "Valon heijastuminen ja taittuminen",
-  "bytes": 4124,
+  "bytes": 4396,
   "settled": true
  },
  "fy7-11": {
-  "hash": "4ca3eac865031737",
+  "hash": "7892057f90d7843f",
   "title": "Dispersio: prisma ja sateenkaari",
-  "bytes": 4540,
+  "bytes": 4998,
   "settled": true
  },
  "fy7-12": {
-  "hash": "f81631ad13cba3d3",
+  "hash": "69f0bc206412fa72",
   "title": "Kokonaisheijastuminen ja valokuitu",
-  "bytes": 3346,
+  "bytes": 3400,
   "settled": true
  },
  "fy7-13": {
-  "hash": "ff3eefb6e9a7bc6a",
+  "hash": "04fd0ef072318a0a",
   "title": "Valon interferenssi ja diffraktio",
-  "bytes": 5216,
+  "bytes": 5430,
   "settled": true
  },
  "fy7-14": {
-  "hash": "5c2cba0000d5707a",
+  "hash": "c3ec2cdb9b227d8c",
   "title": "Ohuen kalvon interferenssi",
-  "bytes": 7516,
+  "bytes": 7460,
   "settled": true
  },
  "fy7-15": {
-  "hash": "9b96bc003760262b",
+  "hash": "c25fde85b0b95593",
   "title": "Valon polarisaatio",
-  "bytes": 9148,
+  "bytes": 9238,
   "settled": true
  },
  "fy7-16": {
-  "hash": "92dddf4378b7dc70",
+  "hash": "385cdf76a7b0b126",
   "title": "Soveltava luku: langaton lataus, induktioliesi ja kuituyhteys",
-  "bytes": 7640,
+  "bytes": 7500,
   "settled": true
  },
  "fy8-1": {
-  "hash": "e24c9bab2d6bc0b9",
+  "hash": "8be28b39c31995fb",
   "title": "Valosähköinen ilmiö ja fotoni",
-  "bytes": 7256,
+  "bytes": 8114,
   "settled": false
  },
  "fy8-2": {
-  "hash": "ee24cb048c08f9dc",
+  "hash": "6103674651ea790d",
   "title": "Spektrit paljastavat atomin energiatasot",
-  "bytes": 4710,
+  "bytes": 5050,
   "settled": true
  },
  "fy8-3": {
-  "hash": "7659a21620caafdf",
+  "hash": "4e84b0a0def45e7b",
   "title": "Vetyatomin energiatasot ja Bohrin malli",
-  "bytes": 6356,
+  "bytes": 6392,
   "settled": false
  },
  "fy8-4": {
-  "hash": "81259b9632964972",
+  "hash": "99d18766a0c412bb",
   "title": "Valo ja elektroni aaltoina ja hiukkasina",
-  "bytes": 3064,
+  "bytes": 3096,
   "settled": true
  },
  "fy8-5": {
-  "hash": "c7100d98650bb250",
+  "hash": "a26b8e5da1f915e1",
   "title": "Aaltomekaaninen atomimalli ja orbitaalit",
-  "bytes": 4586,
+  "bytes": 4782,
   "settled": true
  },
  "fy8-6": {
-  "hash": "42032c3c20a4ec54",
+  "hash": "f312a8dad6d91647",
   "title": "LEDin valo ja Planckin vakion mittaaminen",
-  "bytes": 4970,
+  "bytes": 5068,
   "settled": true
  },
  "fy8-7": {
-  "hash": "9ec2251be2bccbb4",
+  "hash": "a7b655b439f3e2f9",
   "title": "Laser ja kvanttirakenteet",
-  "bytes": 7966,
+  "bytes": 7968,
   "settled": true
  },
  "fy8-8": {
-  "hash": "810481255cf9ba67",
+  "hash": "1ff58bbe7f64ab71",
   "title": "Atomiydin ja radioaktiivinen hajoaminen",
-  "bytes": 6878,
+  "bytes": 7392,
   "settled": true
  },
  "fy8-9": {
-  "hash": "a503927fa8c71edc",
+  "hash": "f9e3ddd88ad553f3",
   "title": "Hajoamislaki ja puoliintumisaika",
-  "bytes": 17638,
+  "bytes": 19452,
   "settled": true
  },
  "fy8-10": {
-  "hash": "bae8f58d4acf472c",
+  "hash": "5dc6add62a81f6d1",
   "title": "Massavaje ja ytimen sidosenergia",
-  "bytes": 6250,
+  "bytes": 6342,
   "settled": true
  },
  "fy8-11": {
-  "hash": "8bb01f444801df36",
+  "hash": "cb28782b51b48739",
   "title": "Fissio, fuusio ja ydinvoima",
-  "bytes": 11164,
+  "bytes": 11368,
   "settled": true
  },
  "fy8-12": {
-  "hash": "062925a69c5e0532",
+  "hash": "f6e07f90813c29c1",
   "title": "Ionisoiva säteily ja elimistö",
-  "bytes": 2972,
+  "bytes": 3180,
   "settled": true
  },
  "fy8-13": {
-  "hash": "c3f40c85d5f6f931",
+  "hash": "fd9a36b5b78d676f",
   "title": "Säteilyannos ja säteilyturvallisuus Suomessa",
-  "bytes": 7942,
+  "bytes": 7878,
   "settled": false
  },
  "fy8-14": {
-  "hash": "0d213eabb6ca63b9",
+  "hash": "4448c4fe629bac84",
   "title": "Säteily lääketieteessä ja teknologiassa",
-  "bytes": 8180,
+  "bytes": 8592,
   "settled": true
  },
  "fy8-16": {
-  "hash": "172f7c4047ef2a43",
+  "hash": "c80a0812ccf55958",
   "title": "Maailmankaikkeuden kehitys",
-  "bytes": 7386,
+  "bytes": 7652,
   "settled": false
  }
 }
