@@ -49,7 +49,7 @@
     "**Muunnokset.** Yksikkömuunnoksia ei tarvita: $\\text{m}\\cdot\\text{m}=\\text{m}^{2}$.",
     "**Sijoitus.** $A={{x}}\\,\\text{m}\\cdot{{y}}\\,\\text{m}$",
     "**Vastaus.** $A={{a}}\\,\\text{m}^{2}$. Epätarkimmassa tekijässä on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Pyöristä sivut kokonaisluvuiksi ja laske päässä: tuloksen pitää olla lähellä vastausta."
+    "**Järkevyys.** Pyöristä sivut kokonaisluvuiksi ensin alaspäin ja sitten ylöspäin ja laske tulot päässä: vastauksen pitää olla niiden välissä."
    ],
    "sn_huomautus": true
   },

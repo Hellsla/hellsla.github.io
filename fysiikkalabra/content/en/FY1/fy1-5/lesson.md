@@ -49,14 +49,14 @@ Suppose that at the start of the observation ($t = 0$) an object is at position 
 ```latex
 s = s_0 + v t
 ```
-where $s$ is the position ($\text{m}$) measured from the chosen zero point, $s_0$ the initial position ($\text{m}$), $v$ the speed ($\text{m/s}$) and $t$ the time from the start ($\text{s}$). The distance travelled by the object is $\Delta s = s - s_0 = vt$. In the examples of this chapter the object moves in the positive direction, so the velocity is positive.
+where $s$ is the position ($\text{m}$) measured from the chosen zero point, $s_0$ the initial position ($\text{m}$), $v$ the speed ($\text{m/s}$) and $t$ the time from the start ($\text{s}$). The change in position is $\Delta s = s - s_0 = vt$. When $v > 0$, it is also the distance travelled by the object. In the examples of this chapter the object moves in the positive direction, so the velocity is positive.
 
 ### Speed from a graph
 The $(t, s)$ graph is a straight line, and the slope of the line is the speed:
 ```kaavat
 average speed :: v = \frac{\Delta s}{\Delta t}
 ```
-where $\Delta s$ is the change in position (m) and $\Delta t$ is its time interval (s). The line crosses the $s$-axis at the initial position $s_0$. If $s_0 = 0$, the position is directly proportional to time: $s = vt$. If $s_0 \neq 0$, the line is as steep as the line through the origin at the same speed, but shifted up or down. Then only the distance $\Delta s$, not the position $s$, is directly proportional to time.
+where $\Delta s$ is the change in position (m) and $\Delta t$ is its time interval (s). In uniform motion the average speed is $|\Delta s| : \Delta t$. The sign of the quotient $\Delta s : \Delta t$ also tells the direction. The line crosses the $s$-axis at the initial position $s_0$. If $s_0 = 0$, the position is directly proportional to time: $s = vt$. If $s_0 \neq 0$, the line is as steep as the line through the origin at the same speed, but shifted up or down. Then only the distance $\Delta s$, not the position $s$, is directly proportional to time.
 
 <svg data-fig="graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="Graph drawn to scale: two uniform motions at a speed of 3 m/s are shown as straight lines in a (t, s) coordinate system. The lower line passes through the origin (initial position 0), and the upper line starts from the position s₀ = 5 m and is parallel to the lower line. A slope triangle is drawn on the lower line: in 2 s the position increases by 6 m, so the slope is 3 m/s, which is the speed." style="max-width:100%;font-size:24px">
   <line x1="165" y1="300" x2="165" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -134,7 +134,7 @@ The quantity to find is the distance $s$ from the Sun.
 
 <!-- vaihe -->
 
-**Principle.** When the speed is assumed constant, the probe moves uniformly and its position follows the linear model. The result is a model value, not a measurement: the Sun's gravity slows the probe slightly, by only about $0.1\,\text{km/s}$ over 2018–2026, which is negligible here.
+**Principle.** When the speed is assumed constant, the probe moves uniformly and its position follows the linear model. The result is a model value, not a measurement: the Sun's gravity slows the probe slightly, by about $0.1\,\text{km/s}$ over 2018–2026. The actual distance is therefore a little under $0.1\,\text{AU}$ smaller than the model value.
 
 <!-- vaihe -->
 
@@ -180,7 +180,7 @@ Many people think that in uniform motion the position doubles when the time doub
 
 ## Summary
 - In uniform motion the speed is constant, and the object travels equal distances in equal intervals of time: $s = s_0 + vt$.
-- The distance travelled $\Delta s = vt$ is directly proportional to time. The position $s$ is proportional to time only when $s_0 = 0$.
+- When $v > 0$, the distance travelled $\Delta s = vt$ is directly proportional to time. The position $s$ is proportional to time only when $s_0 = 0$.
 - The $(t, s)$ graph is a straight line. Its slope $\Delta s : \Delta t$ is the speed, and the intercept on the $s$-axis is the initial position $s_0$.
 - Convert units before calculating by substitution, for example $1\,\text{km} = 1000\,\text{m}$ and $1\,\text{h} = 3600\,\text{s}$.
 - Uniform motion is a linear model. The values it gives are model values, which can be compared with measurements, such as the distance of Voyager 2.

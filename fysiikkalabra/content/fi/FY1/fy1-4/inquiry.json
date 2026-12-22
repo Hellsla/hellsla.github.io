@@ -100,7 +100,7 @@
         },
         {
           "text": "Ensimmäisen mittauspisteen kohdalle, noin $78{,}5\\,\\text{g}$.",
-          "feedback": "Esimerkkiaineisto kumoaa tämän. Ensimmäisessä pisteessä on jo $20\\,\\text{ml}$ nestettä. Suora jatkuu vasemmalle, ja sitä pitkin massa pienenee noin $0{,}80\\,\\text{g}$ jokaista vähennettyä millilitraa kohti (sama kulmakerroin kuin Kokeessa 2). Nesteen $20\\,\\text{ml} \\cdot 0{,}80\\,\\text{g/ml} = 16\\,\\text{g}$ verran pienempi massa on $V = 0$ kohdassa noin $78{,}5\\,\\text{g} - 16\\,\\text{g} \\approx 63\\,\\text{g}$."
+          "feedback": "Esimerkkiaineisto kumoaa tämän. Ensimmäisessä pisteessä on jo $20\\,\\text{ml}$ nestettä. Suora jatkuu vasemmalle, ja sitä pitkin massa pienenee noin $0{,}80\\,\\text{g}$ jokaista vähennettyä millilitraa kohti (sama kulmakerroin kuin Kokeessa 2). Nesteen $20\\,\\text{ml} \\cdot 0{,}80\\,\\text{g/ml} = 16\\,\\text{g}$ verran pienempi massa on $V = 0$ kohdassa $78{,}5\\,\\text{g} - 16\\,\\text{g}$ eli noin $61$–$63\\,\\text{g}$."
         }
       ]
     },

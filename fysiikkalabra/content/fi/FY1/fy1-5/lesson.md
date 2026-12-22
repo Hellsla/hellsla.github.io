@@ -49,14 +49,14 @@ Oletetaan, että kappale on tarkastelun alussa ($t = 0$) paikassa $s_0$ ja liikk
 ```latex
 s = s_0 + v t
 ```
-missä $s$ on paikka ($\text{m}$) valitusta nollakohdasta mitattuna, $s_0$ alkupaikka ($\text{m}$), $v$ nopeus ($\text{m/s}$) ja $t$ aika alusta ($\text{s}$). Kappaleen kulkema matka on $\Delta s = s - s_0 = vt$. Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan, joten nopeus on positiivinen.
+missä $s$ on paikka ($\text{m}$) valitusta nollakohdasta mitattuna, $s_0$ alkupaikka ($\text{m}$), $v$ nopeus ($\text{m/s}$) ja $t$ aika alusta ($\text{s}$). Paikan muutos on $\Delta s = s - s_0 = vt$. Kun $v > 0$, se on myös kappaleen kulkema matka. Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan, joten nopeus on positiivinen.
 
 ### Nopeus kuvaajasta
 $(t, s)$-kuvaaja on suora, ja suoran kulmakerroin on nopeus:
 ```kaavat
 keskivauhti :: v = \frac{\Delta s}{\Delta t}
 ```
-missä $\Delta s$ on paikan muutos (m) ja $\Delta t$ sen aikaväli (s). Suora leikkaa $s$-akselin alkupaikan $s_0$ kohdalla. Jos $s_0 = 0$, paikka on suoraan verrannollinen aikaan: $s = vt$. Jos $s_0 \neq 0$, suora on yhtä jyrkkä kuin samalla nopeudella origosta alkava suora, mutta siirtynyt ylös tai alas. Silloin vain matka $\Delta s$, ei paikka $s$, on suoraan verrannollinen aikaan.
+missä $\Delta s$ on paikan muutos (m) ja $\Delta t$ sen aikaväli (s). Tasaisessa liikkeessä keskivauhti on $|\Delta s| : \Delta t$. Osamäärän $\Delta s : \Delta t$ etumerkki kertoo lisäksi suunnan. Suora leikkaa $s$-akselin alkupaikan $s_0$ kohdalla. Jos $s_0 = 0$, paikka on suoraan verrannollinen aikaan: $s = vt$. Jos $s_0 \neq 0$, suora on yhtä jyrkkä kuin samalla nopeudella origosta alkava suora, mutta siirtynyt ylös tai alas. Silloin vain matka $\Delta s$, ei paikka $s$, on suoraan verrannollinen aikaan.
 
 <svg data-fig="graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: kaksi tasaista liikettä nopeudella 3 m/s esitetään (t, s)-koordinaatistossa suorina. Alempi suora kulkee origon kautta (alkupaikka 0), ylempi alkaa paikasta s₀ = 5 m ja on alemman suoran kanssa yhdensuuntainen. Alemmalle suoralle on piirretty kulmakolmio: 2 s:n aikana paikka kasvaa 6 m, joten kulmakerroin on 3 m/s eli nopeus." style="max-width:100%;font-size:24px">
   <line x1="165" y1="300" x2="165" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -134,7 +134,7 @@ Kysytään etäisyyttä $s$ Auringosta.
 
 <!-- vaihe -->
 
-**Periaate.** Kun nopeus oletetaan vakioksi, luotain liikkuu tasaisesti ja paikka noudattaa lineaarista mallia. Tulos on mallin arvo, ei mittaus: Auringon vetovoima hidastaa luotainta hieman, vuosina 2018–2026 vain noin $0{,}1\,\text{km/s}$, mikä on tässä mitätöntä.
+**Periaate.** Kun nopeus oletetaan vakioksi, luotain liikkuu tasaisesti ja paikka noudattaa lineaarista mallia. Tulos on mallin arvo, ei mittaus: Auringon vetovoima hidastaa luotainta hieman, vuosina 2018–2026 noin $0{,}1\,\text{km/s}$. Siksi todellinen etäisyys on vajaat $0{,}1\,\text{AU}$ pienempi kuin mallin arvo.
 
 <!-- vaihe -->
 
@@ -180,7 +180,7 @@ Moni ajattelee, että tasaisessa liikkeessä paikka kaksinkertaistuu, kun aika k
 
 ## Tiivistelmä
 - Tasaisessa liikkeessä nopeus on vakio, ja kappale kulkee yhtä pitkissä ajoissa yhtä pitkät matkat: $s = s_0 + vt$.
-- Kuljettu matka $\Delta s = vt$ on suoraan verrannollinen aikaan. Paikka $s$ on verrannollinen aikaan vain, kun $s_0 = 0$.
+- Kun $v > 0$, kuljettu matka $\Delta s = vt$ on suoraan verrannollinen aikaan. Paikka $s$ on verrannollinen aikaan vain, kun $s_0 = 0$.
 - $(t, s)$-kuvaaja on suora. Sen kulmakerroin $\Delta s : \Delta t$ on nopeus, ja $s$-akselin leikkauskohta on alkupaikka $s_0$.
 - Muunna yksiköt ennen laskemista sijoittamalla, esimerkiksi $1\,\text{km} = 1000\,\text{m}$ ja $1\,\text{h} = 3600\,\text{s}$.
 - Tasainen liike on lineaarinen malli. Sen antamat arvot ovat mallin arvoja, joita voi verrata mittauksiin, kuten Voyager 2 -luotaimen etäisyyttä.

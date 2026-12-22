@@ -127,7 +127,7 @@ def free_fall():
 def vt_graph():
     f = Fig("fy16-graph", 360, "(t,v)-kuvaaja mittakaavassa: vapaasti putoavan kappaleen nopeus on suora, joka alkaa origosta. Pisteet ovat "
             "9,81 m/s hetkellä 1,0 s, 19,6 m/s hetkellä 2,0 s, 29,4 m/s hetkellä 3,0 s ja 39,2 m/s hetkellä 4,0 s. Hetkien 1,0 s ja 3,0 s "
-            "välillä aika kasvaa 2,0 s ja nopeus 19,6 m/s, joten suoran kulmakerroin on 9,81 m/s², putoamiskiihtyvyys g.")
+            "välillä aika kasvaa 2,0 s ja nopeus 19,6 m/s, joten suoran kulmakerroin on noin 9,8 m/s², putoamiskiihtyvyys g.")
     ax = Axes(f, (92, 304), (500, 70), x=(0, 4.4), y=(0, 44), xticks=[1, 2, 3, 4], yticks=[10, 20, 30, 40],
               xlabel=r"t\ (\text{s})", ylabel=r"v\ (\text{m/s})")
     X, Y = ax.X, ax.Y
@@ -141,7 +141,7 @@ def vt_graph():
     f.tex(X(3) + 12, Y(2 * G), r"\Delta v = 19{,}6\,\text{m/s}", "start")
     f.tex(X(4.05) + 10, Y(34.5), r"v = g\,t", "start", COLD)
     f.tex(X(0.3), Y(37), r"g = \dfrac{\Delta v}{\Delta t} = \dfrac{19{,}6\,\text{m/s}}{2{,}0\,\text{s}}", "start")
-    f.tex(X(0.3) + 26, Y(26.5), r"= 9{,}81\,\text{m/s}^2", "start")
+    f.tex(X(0.3) + 26, Y(26.5), r"\approx 9{,}8\,\text{m/s}^2", "start")
     return f.svg()
 
 

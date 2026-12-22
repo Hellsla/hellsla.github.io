@@ -49,7 +49,7 @@
     "**Conversions.** No unit conversion is needed: $\\text{m}\\cdot\\text{m}=\\text{m}^{2}$.",
     "**Substitution.** $A={{x}}\\,\\text{m}\\cdot{{y}}\\,\\text{m}$",
     "**Answer.** $A={{a}}\\,\\text{m}^{2}$. The least precise factor has {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** Round the sides to whole numbers and estimate in your head: the result must be close to the answer."
+    "**Reasonableness.** Round the sides to whole numbers, first down and then up, and multiply in your head: the answer must lie between the two products."
    ],
    "sn_huomautus": true
   },
