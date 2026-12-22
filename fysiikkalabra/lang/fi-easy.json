@@ -571,7 +571,7 @@
     "poista_title": "Poistetaanko kaikki oppimistiedot?",
     "poista_gone": "Tästä selaimesta poistuvat nämä: tehtävien ratkaisut ja vastaukset, ennusteet ja mittaustulokset, itsearviot, tehdyt tehtävät ja luvut, käsitekortit, rutiinilaskurit, FY9-valmentajan tiedot ja palautuspiste.",
     "poista_stay": "Nämä säilyvät: sivut, jotka toimivat ilman verkkoa, ääneenluvun puhemalli ja asetukset, Ruukkitaulun tiedot (myös nimilista) ja opettajan arviointisivun tiedot. Laitteelle ladatut tiedostot poistat itse.",
-    "poista_file": "Haluatko tiedot takaisin? Tallenna ne ensin tiedostoon. Saat ne takaisin tällä sivulla. Paina painiketta Avaa kaikki työni tiedostosta. Road to Fusion -kurssin ja projektisivujen kaikki vastaukset eivät tule tiedostoon.",
+    "poista_file": "Haluatko tiedot takaisin? Tallenna ne ensin tiedostoon. Saat ne takaisin tällä sivulla. Paina painiketta Avaa kaikki työni tiedostosta. Osa Road to Fusion -kurssin ja projektisivujen vastauksista ei tule tiedostoon.",
     "poista_tabs": "Sulje ensin muut Ruukkilabran välilehdet.",
     "poista_ok": "Ymmärrän, että poistettuja tietoja ei saa takaisin ilman tiedostoa.",
     "poista_go": "Poista tiedot pysyvästi",
