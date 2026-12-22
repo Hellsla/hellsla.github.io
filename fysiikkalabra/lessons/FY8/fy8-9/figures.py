@@ -42,13 +42,13 @@ def ydin():
 def kuvaaja():
     """Kaava: N against t in half-lives: N0, N0/2, N0/4, N0/8 at 0, 1, 2, 3 half-lives, guides at each."""
     f = Fig("fy89-kuvaaja", 380, "Kuvaaja mittakaavassa: hajoamattomien ytimien määrä N ajan funktiona. Vaaka-akselilla aika "
-            "puoliintumisaikoina nollasta viiteen, pystyakselilla N, asteikko nollasta alkumäärään N nolla neljäsosin. Käyrä "
+            "puoliintumisaikoina nollasta viiteen, pystyakselilla N, merkittyinä neljäsosa, puolet ja alkumäärä N nolla. Käyrä "
             "alkaa arvosta N nolla ja laskee yhä loivemmin. Katkoviivat näyttävät, että yhden puoliintumisajan kohdalla "
             "jäljellä on puolet, kahden kohdalla neljäsosa ja kolmen kohdalla kahdeksasosa alkumäärästä. Käyrä ei koskaan "
             "saavuta nollaa.")
-    yl = {0.25: r"\tfrac{1}{4}N_0", 0.5: r"\tfrac{1}{2}N_0", 0.75: r"\tfrac{3}{4}N_0", 1: "N_0"}
+    yl = {0.25: r"\tfrac{1}{4}N_0", 0.5: r"\tfrac{1}{2}N_0", 1: "N_0"}
     xl = {1: "T_{1/2}", 2: "2T_{1/2}", 3: "3T_{1/2}", 4: "4T_{1/2}", 5: "5T_{1/2}"}
-    ax = Axes(f, (100, 312), (530, 58), x=(0, 5.5), y=(0, 1.08), xticks=[1, 2, 3, 4, 5], yticks=[0.25, 0.5, 0.75, 1],
+    ax = Axes(f, (100, 312), (530, 58), x=(0, 5.5), y=(0, 1.08), xticks=[1, 2, 3, 4, 5], yticks=[0.25, 0.5, 1],
               xlabel="t", ylabel="N", xfmt=lambda v: xl[v], yfmt=lambda v: yl[v])
     ax.curve(lambda v: 0.5 ** v, 0, 5.5, HEAT, 3)
     for k in (1, 2, 3):

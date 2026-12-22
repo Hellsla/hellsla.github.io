@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d20e7fbb1260c802
+CONTENT-HASH: 9cf296188482ffcc
 
 ## Blocking
 (none)
 
 ## Polish
-- fy8-10-L2-10 — carried from the passed version: the task partly overlaps L2-04 (P = E/t, m = E/c^2); its distinct value is the everyday scale and the estimate. Acceptable.
+- fy8-10-L2-10 — carried over: overlaps L2-04 in part; acceptable.
 
 ## Checked
-- Diff judged: 3.16 to 3.15·10^7 s is right (365·24·3600 = 3.1536·10^7 s) and consistent with E = 1.9·10^9 J.
-- "2,1" to "2.1" fixes the English decimal point.
-- "Dust particle" to "small grain of sand": 20 µg is about a 0.25 mm sand grain (2650 kg/m^3), so the comparison is more accurate.
-- The changes do not alter the answer, the distractors or the level; the solution stays staged and followable.
+- Judged the delta: L3-04 fragment masses 140.914403 u and 91.926173 u (exercises.json table, solution, answers.py).
+- The solution is consistent: Δm = 0.186024 u, Q = 173.28 MeV, used again in part c; no old value is left in the diff's context.
+- "Less than 0.01 MeV" between methods a) and b) is correct and keeps the reasonableness argument.
+- The stored answer, tolerance, level and the data the student needs are unchanged.

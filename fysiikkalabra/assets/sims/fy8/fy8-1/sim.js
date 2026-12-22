@@ -8,7 +8,7 @@
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
   const h = 6.626e-34, c = 2.998e8, e = 1.602e-19;
-  const WORK = { Na: 2.28, Mg: 3.68, Zn: 4.31 };                        // work functions, eV
+  const WORK = { Na: 2.36, Mg: 3.66, Zn: 4.34 };                        // work functions, eV
   const METAL = { Na: [196, 204, 212], Mg: [170, 180, 190], Zn: [138, 150, 163] };
   const INKC = [31, 41, 51], MUTEDC = [107, 116, 128], GRID = [227, 220, 203], GLASSC = [238, 245, 249],
         BLUE = [25, 113, 194], COPPERC = [184, 98, 45], EDGE = [138, 150, 163], UVC = [112, 72, 232];

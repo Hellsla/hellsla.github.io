@@ -307,7 +307,7 @@
       "id": "fy8-16-L3-02",
       "level": 3,
       "text": "In the hot core of a red giant star, three helium-4 nuclei can combine into a carbon-12 nucleus: $3\\,{}^{4}_{2}\\text{He} \\to {}^{12}_{6}\\text{C}$. The atomic masses are $m({}^{4}\\text{He}) = 4.002603\\,\\text{u}$ and $m({}^{12}\\text{C}) = 12.000000\\,\\text{u}$. How much energy is released in one reaction? Use $1\\,\\text{u} = 931.5\\,\\tfrac{\\text{MeV}}{c^2}$. Give the answer in megaelectronvolts.",
-      "answer": 7.274,
+      "answer": 7.27,
       "unit": "MeV",
       "tolerance": 0.02
     },

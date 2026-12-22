@@ -94,7 +94,7 @@ new p5((p) => {
     } else acc = 0;
     sync(N);
     const c = selCase.value(), T = TUM[c];
-    // the brightest pixel, its distance from the nearest tumour, the share of lines within 1 cm of the first tumour
+    // the brightest pixel, its distance from the nearest tumour, the share of lines within 1 cm of a tumour
     // pixels equally bright share the maximum: the reading is the one nearest to their centre of gravity (a real pixel
     // with the most hits), not the first in scan order
     let m = 0, ks = [];
@@ -112,7 +112,7 @@ new p5((p) => {
     let err = -1, share = 0;
     if (ok && T.length) {
       err = Math.min(...T.map((t) => Math.hypot(xs - t[0], ys - t[1])));
-      let nk = 0; for (let k = 0; k < N; k++) { const e = ev[k]; if (Math.abs((T[0][0] - e.x) * e.uy - (T[0][1] - e.y) * e.ux) < 1.0) nk++; }
+      let nk = 0; for (let k = 0; k < N; k++) { const e = ev[k]; if (T.some((t) => Math.abs((t[0] - e.x) * e.uy - (t[1] - e.y) * e.ux) < 1.0)) nk++; }
       share = 100 * nk / N;
     }
     btnRun.html(running ? __('pysayta') : __('kaynnista'));

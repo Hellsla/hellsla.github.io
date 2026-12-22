@@ -155,7 +155,7 @@ def alkuaineet():
             "luvussa Massavaje ja ytimen sidosenergia. Huippu on raudan ja nikkelin alueella, noin 8,8 MeV, ja rauta-56 on merkitty; huippuun on vedetty "
             "pystysuora katkoviiva. Huipun vasemmalla puolella oranssi nuoli: fuusio tähdissä tuottaa ytimiä heliumista "
             "rautaan ja vapauttaa energiaa. Huipun oikealla puolella harmaa nuoli: rautaa raskaammat ytimet syntyvät "
-            "neutronisieppauksessa supernovissa ja neutronitähtien törmäyksissä.")
+            "neutronisieppauksessa punaisissa jättiläistähdissä, supernovissa ja neutronitähtien törmäyksissä.")
     ax = _eb_axes(f)
     a = EB.a
     xf = ax.X(56)
@@ -171,7 +171,7 @@ def alkuaineet():
     f.tex(150, 208, r"\text{fuusio}", "start", HEAT)
     f.tex(150, 236, r"\text{tähdissä}", "start", HEAT)
     f.tex(262, 208, r"\text{neutronisieppaus}", "start")
-    f.tex(262, 236, r"\text{supernovissa ja}", "start")
+    f.tex(262, 236, r"\text{tähdissä, supernovissa ja}", "start")
     f.tex(262, 264, r"\text{neutronitähtien}", "start")
     f.tex(262, 292, r"\text{törmäyksissä}", "start")
     return f.svg()

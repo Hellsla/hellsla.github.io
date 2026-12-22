@@ -598,7 +598,7 @@ Kohdassa c) tarvittaisiin noin $1{,}5$ miljoonaa tonnia kivihiiltä: ydinreaktio
 
 **Vastaus:** $160\,\text{MeV}$. Lukemat ovat ruudukon tarkkuudella, joten tulos on arvio, jonka epävarmuus on noin $\pm 20\,\text{MeV}$, ja kaksi merkitsevää numeroa riittää.
 
-**Järkevyys:** Uraani-235:n kohdalla sidosenergia nukleonia kohti kasvaa noin $0{,}9\,\text{MeV}$, joten $0{,}9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, mikä on lähellä arvoa $200\,\text{MeV}$. Kevyemmän ytimen jakautumisessa kasvu on pienempi ja energia vähän vähemmän. Energia on positiivinen ja miljoonien elektronivolttien luokkaa, kuten ydinreaktioissa.
+**Järkevyys:** Jos uraani-235:n jakautuessa ei vapautuisi neutroneja, sidosenergia nukleonia kohti kasvaisi noin $0{,}9\,\text{MeV}$, joten $0{,}9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, mikä on lähellä arvoa $200\,\text{MeV}$. Kevyemmän ytimen jakautumisessa kasvu on pienempi ja energia vähän vähemmän. Energia on positiivinen ja miljoonien elektronivolttien luokkaa, kuten ydinreaktioissa.
 
 ## fy8-11-L3-06
 **Annettu:** kuvaaja aktiivisuudesta ajan funktiona, alkuaktiivisuus $A_0 = 720\,\text{kBq}$, tavoite $A = 0{,}1\,\%\,A_0$

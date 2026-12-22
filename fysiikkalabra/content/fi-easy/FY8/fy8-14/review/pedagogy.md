@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 34d525bb41d97b98
+CONTENT-HASH: c73239ed5cba5398
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json ennuste-2 feedback and tarkistus model — "Kun niitä oli 50, etäisyys oli yhä 1,0 cm" is now consistent with koe-1 values (4,1 / 1,0 / 1,0 / 0 cm). To keep students from reading 1,0 as a typo, consider "sama 1,0 cm kuin 20 koinsidenssilla".
-- The earlier Polish items (koinsidenssi before its definition, "Teoriatiivistelmän" stage name, tarkistus-3 etäisyyden neliö, optimointi in exit ticket, double-law heading) are unchanged by this diff and still open.
+- inquiry.json calc — "kasvaimen keskipisteestä" for the line share reads as one tumour; with two tumours the share now counts lines near either, so "jommankumman kasvaimen" would say it.
+- The earlier Polish items stand.
 
 ## Checked
-- The diff changes only the N=50 value ("enää" to "yhä") and the large-N share (32 % at N=200) in two places. The correction removes a false "improving" claim, so the feedback fits the data better.
-- Ennuste-2 stays refutable by koe-1 and still reports the sequence 4,1 / 1,0 / 1,0 / 0 cm. The wrong options' feedback is untouched.
-- The model answer matches the feedback, still calls the numbers model values and names optimization. Its three criteria are unchanged and observable.
-- No answer is disclosed before the student acts. The change is in post-commitment feedback.
+- Judged the changes since the last PASS: Am-241 half-life 433 a, the photon energy ratio 150 000–300 000, and the sim.js share reading (any tumour).
+- The range matches visible photons of about 1.7–3.3 eV against 511 keV and supports the same point about rejecting scattered photons.
+- The share change affects only the two-tumour case. Predictions 1–2 and Koe use one tumour, so the quoted values (32 % at N = 200) and the refutation stay valid.
+- The reading now agrees with the distance reading, which already used the nearest tumour.
+- 433 a is consistent in the lesson and the exercise set; the "about 2 % in ten years" conclusion holds.
+- No answer is disclosed earlier; figures and activities are otherwise unchanged.

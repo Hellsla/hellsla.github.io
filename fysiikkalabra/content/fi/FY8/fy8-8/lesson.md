@@ -268,11 +268,11 @@ Kysytään tytärytimen järjestyslukua $Z'$ ja massalukua $A'$ sekä fotonin aa
 ## Yleinen virhekäsitys
 Moni ajattelee, että beetahiukkanen on ytimessä valmiina oleva elektroni. Ytimessä ei ole elektroneja: elektroni ja antineutriino syntyvät, kun neutroni muuttuu protoniksi. Siksi järjestysluku kasvaa yhdellä, vaikka ytimestä lähtee negatiivinen hiukkanen.
 
-Toinen virhe on pitää gammahajoamista alkuaineen muutoksena. Gammafotoni vie vain energiaa: protonien ja neutronien määrät pysyvät, ja ydin siirtyy vain alemmalle energiatasolle. Alkuaine vaihtuu vain, kun protonien määrä muuttuu: alfa- ja beetahajoamisessa sekä elektronisieppauksessa.
+Toinen virhe on pitää gammahajoamista alkuaineen muutoksena. Gammafotoni vie vain energiaa: protonien ja neutronien määrät pysyvät, ja ydin siirtyy vain alemmalle energiatasolle. Alkuaine vaihtuu vain, kun protonien määrä muuttuu: alfa- ja beetahajoamisessa sekä elektroninsieppauksessa.
 
 ## Tiivistelmä
 - Ydin koostuu nukleoneista: $Z$ protonia ja $N = A - Z$ neutronia. Saman alkuaineen isotoopeilla on sama $Z$ mutta eri $N$.
 - Radioaktiivinen ydin hajoaa itsestään ja satunnaisesti. Alfahajoamisessa lähtee ${}^{4}_{2}\text{He}$ ($Z - 2$, $A - 4$), beeta miinus -hajoamisessa elektroni ja antineutriino ($Z + 1$), beeta plus -hajoamisessa positroni ja neutriino ($Z - 1$).
-- Elektronisieppauksessa ydin sieppaa elektronin ja lähettää neutriinon ($Z - 1$).
+- Elektroninsieppauksessa ydin sieppaa elektronin ja lähettää neutriinon ($Z - 1$).
 - Hajoamisyhtälössä massaluku ja varausluku säilyvät.
 - Ytimen energia on kvantittunut, joten gammaspektri on viivaspektri. Gammafotonin energia on ytimen tasojen erotus $E_\gamma = E_\text{y} - E_\text{a}$. Se on tyypillisesti kymmeniä tai satoja kiloelektronivoltteja tai megaelektronivoltteja.

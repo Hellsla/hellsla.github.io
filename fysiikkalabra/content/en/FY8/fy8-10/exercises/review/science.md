@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d20e7fbb1260c802
-SCOPE: delta added-exercise from f341f3b768cc86fe base 267855b7335a
+CONTENT-HASH: 9cf296188482ffcc
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: only fy8-10-L2-10 added (order of magnitude, the mass equivalent of a 60 W lamp's yearly energy); the other exercises were not re-reviewed.
-- Physics: E = Pt and E = mc² give m = Pt/c². This is mass–energy equivalence (FY8 central contents). The task frames the result as "the energy used given as a mass", which leaves no wrong picture of where the mass is.
-- Recomputed with my own script: E = 1.89e9 J and m = 2.10e-8 kg, so the order of magnitude is 10^-8 (mantissa 2.1 < 3). For 55–65 W the mass is 1.93e-8 to 2.28e-8 kg, the same decade. 20 µg is about one sand grain of radius 0.125 mm (2.2e-8 kg), so the comparison holds.
-- Exactly one correct choice. The distractor numbers are right: hours treated as seconds gives 5.8e-12 (10^-11); E/c gives 6.3 (10^1) with the unit kg·m/s, which is correct; Ec² gives 1.7e26 (10^26).
-- Solution: symbols first, the year in seconds stated, the substitution carries units, and the reasonableness check is a real one.
-- answers.py `_oom_fy8_10_L2_10` asserts pass (python -I).
-- Hash d20e7fbb1260c802 at the start and at the end.
+- L3-04: Δm = 235.043930 − 140.914403 − 91.926173 − 2 · 1.008665 = 0.186024 u, Q = 173.28 MeV.
+- Part b from E_B/A: 173.277 MeV; the difference 0.004 MeV is below 0.01 MeV, as the text now says. Both round to 173.3 MeV.
+- The new masses give E_B/A 8.326 (Ba-141) and 8.513 MeV (Kr-92), as in the table.
+- Energy of 1.00 g: 2.562e21 nuclei, 7.11e10 J; answers.py gives 7.113.
+- No old mass or 173.29 is left in the set.
+- Hash the same at start and end.

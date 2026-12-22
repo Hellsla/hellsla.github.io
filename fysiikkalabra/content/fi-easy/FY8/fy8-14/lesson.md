@@ -124,7 +124,7 @@ Paperikoneen **paksuusmittarissa** beetasäteily kulkee paperiradan läpi ilmais
   <foreignObject x="127.5" y="301.5" width="345" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{paksumpi paperi: vähemmän läpi}$</div></foreignObject>
 </svg>
 
-Kodin **savuilmaisimessa** on noin $37\,\text{kBq}$ amerikium-241:tä. Sen alfasäteily ionisoi ilmaa pienessä kammiossa, ja kammion läpi kulkee heikko sähkövirta. Savuhiukkaset sitovat ioneja, joten virta pienenee ja hälytin soi. Amerikium-241:n puoliintumisaika on $432\,\text{a}$. Kymmenessä vuodessa aktiivisuus pienenee siis vain noin $2\,\%$.
+Kodin **savuilmaisimessa** on noin $37\,\text{kBq}$ amerikium-241:tä. Sen alfasäteily ionisoi ilmaa pienessä kammiossa, ja kammion läpi kulkee heikko sähkövirta. Savuhiukkaset sitovat ioneja, joten virta pienenee ja hälytin soi. Amerikium-241:n puoliintumisaika on $433\,\text{a}$. Kymmenessä vuodessa aktiivisuus pienenee siis vain noin $2\,\%$.
 
 **Radiohiiliajoitus** perustuu siihen, että ilmakehässä syntyy jatkuvasti hiili-14:ää. Elävä eliö pitää hiili-14:n osuuden hiilestään samana. Kuoleman jälkeen hiili-14 hajoaa puoliintumisajalla $5700\,\text{a}$. Jäljellä olevasta osuudesta voi laskea eliön iän noin $50\,000$ vuoteen asti.
 
@@ -253,7 +253,7 @@ E_\gamma &= 8{,}187 \cdot 10^{-14} \\
 &= 5{,}11 \cdot 10^{5}\,\text{eV} \\
 &= 511\,\text{keV}
 \end{aligned}
-$$. Energia on noin $150\,000$-kertainen näkyvän valon fotoniin verrattuna. Energia on sama jokaisessa annihilaatiossa. PET-laite voi siksi hylätä fotonit, joiden energia poikkeaa siitä selvästi, koska ne ovat sironneet eli muuttaneet suuntaa matkalla.
+$$. Energia on noin $150\,000$–$300\,000$-kertainen näkyvän valon fotoniin verrattuna. Energia on sama jokaisessa annihilaatiossa. PET-laite voi siksi hylätä fotonit, joiden energia poikkeaa siitä selvästi, koska ne ovat sironneet eli muuttaneet suuntaa matkalla.
 
 ## Esimerkki
 

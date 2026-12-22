@@ -297,7 +297,7 @@ $$.
 
 <!-- vaihe -->
 
-**Reasonableness.** With rounded numbers the mass difference is about $0.19\,\text{u}$, and $0.19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. The result is also of the same order of magnitude as the estimate from the binding energy graph: the binding energy of $236$ nucleons rises by about $0.9\,\text{MeV}$ per nucleon, that is, by about $210\,\text{MeV}$.
+**Reasonableness.** With rounded numbers the mass difference is about $0.19\,\text{u}$, and $0.19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. The binding energies give the same: $1174\,\text{MeV} + 783\,\text{MeV}$ for the products minus $1784\,\text{MeV}$ for uranium is about $173\,\text{MeV}$. Free neutrons have no binding energy.
 
 ## Common misconception
 Many people think that in fission or fusion some part of the nucleus "turns into energy", for example that some of the nucleons disappear. The number of nucleons, however, is conserved: in fission there are $236$ nucleons before the reaction and the same $236$ after it. The mass decreases because the nucleons of the products are bound more tightly, and a greater binding energy means a smaller total mass. The energy released is the kinetic energy of the products and radiation.

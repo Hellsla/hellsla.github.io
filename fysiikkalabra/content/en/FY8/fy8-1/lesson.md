@@ -9,7 +9,7 @@
 ## Key idea
 
 ### Light releases electrons from a metal
-When a negatively charged zinc plate is illuminated with ultraviolet radiation of short enough wavelength, the plate quickly loses its charge: the radiation releases electrons from the surface of the plate. This phenomenon is called the **photoelectric effect**. A metal contains many electrons that move freely inside it but cannot leave through its surface on their own. The smallest energy needed to release an electron from a metal is called the **work function** $W$. It depends on the metal: for sodium it is about $2.3\,\text{eV}$ and for zinc about $4.3\,\text{eV}$. The unit electronvolt is introduced at the end of this chapter.
+When a negatively charged zinc plate is illuminated with ultraviolet radiation of short enough wavelength, the plate quickly loses its charge: the radiation releases electrons from the surface of the plate. This phenomenon is called the **photoelectric effect**. A metal contains many electrons that move freely inside it but cannot leave through its surface on their own. The smallest energy needed to release an electron from a metal is called the **work function** $W$. It depends on the metal: for sodium it is about $2.4\,\text{eV}$ and for zinc about $4.3\,\text{eV}$. The unit electronvolt is introduced at the end of this chapter.
 
 <svg data-fig="ilmio" viewBox="0 0 600 340" role="img" aria-label="Schematic figure, not to scale: a horizontal zinc plate at the bottom of the figure. On the left, four photons of red light, wavelength 650 nanometres, hit the plate, drawn as wavy arrows labelled hf. No electrons are released from the plate. On the right, only two photons of ultraviolet light, wavelength 254 nanometres, hit the plate, and from the point of impact of each one a blue electron, e minus, leaves with a velocity arrow, v with a bar above it, pointing up and to the right. A vertical dashed line separates the two situations." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-1-ilmio.webp" x="2.5" y="1.2" width="594.1" height="346.5" preserveAspectRatio="none"/>
@@ -33,24 +33,24 @@ Light is electromagnetic wave motion, and the intensity of a wave tells how much
 - **Frequency.** In experiments the maximum kinetic energy of the electrons grows as the frequency of the light grows. In the wave model the frequency has no such role.
 
 ### The photon: a quantum of light energy
-Albert Einstein explained the observations in 1905. The energy of light is not spread evenly over a wave, but is packed into separate portions, or **quanta**. A quantum of light is called a **photon**. The energy of one photon is $E = hf$, where $f$ is the frequency of the light and $h$ is the **Planck constant**. A photon gives all of its energy to one electron at once, and in ordinary light an electron does not have time to collect energy from several photons. If $hf < W$, the electron is not released, however many photons arrive. If $hf > W$, the electron is released and the excess energy remains with it as kinetic energy.
+Albert Einstein explained the observations in 1905. The energy of light is not spread evenly over a wave, but is packed into separate portions, or **quanta**. A quantum of light is called a **photon**. The energy of one photon is $E = hf$, where $f$ is the frequency of the light and $h$ is the **Planck constant**. A photon gives all of its energy to one electron at once, and in ordinary light an electron does not have time to collect energy from several photons. If $hf < W$, the electron is not released, however many photons arrive. If $hf > W$, the electron can be released and the excess energy remains with it as kinetic energy.
 
-<svg data-fig="energia" viewBox="0 0 600 304" role="img" aria-label="Energy diagram to scale for sodium: the lower horizontal line is the energy of the most weakly bound electron in the metal, and the upper one, 2.28 electronvolts higher, is the energy at which an electron just gets free. The difference is the work function W. Three vertical photon arrows start from the lower line, and their length is the photon energy hf. The photon of red light, 650 nanometres and 1.91 electronvolts, stays below the line: hf is smaller than W, and the electron is not released. The photon of green light, 544 nanometres, reaches exactly the line: hf is equal to W. The photon of violet light, 405 nanometres and 3.06 electronvolts, reaches over the line; the part above it, 0.78 electronvolts, is the maximum kinetic energy of the electron, E k max, marked with a blue bracket." style="max-width:100%;font-size:24px">
+<svg data-fig="energia" viewBox="0 0 600 304" role="img" aria-label="Energy diagram to scale for sodium: the lower horizontal line is the energy of the most weakly bound electron in the metal, and the upper one, 2.36 electronvolts higher, is the energy at which an electron just gets free. The difference is the work function W. Three vertical photon arrows start from the lower line, and their length is the photon energy hf. The photon of red light, 650 nanometres and 1.91 electronvolts, stays below the line: hf is smaller than W, and the electron is not released. The photon of green light, 525 nanometres, reaches exactly the line: hf is equal to W. The photon of violet light, 405 nanometres and 3.06 electronvolts, reaches over the line; the part above it, 0.70 electronvolts, is the maximum kinetic energy of the electron, E k max, marked with a blue bracket." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-1-energia.webp" x="0" y="2.5" width="600" height="316.2" preserveAspectRatio="none"/>
-  <foreignObject x="92" y="70.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{free}$</div></foreignObject>
+  <foreignObject x="92" y="66" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{free}$</div></foreignObject>
   <foreignObject x="11" y="207.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{in the metal}$</div></foreignObject>
-  <foreignObject x="532" y="139" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$W$</div></foreignObject>
+  <foreignObject x="532" y="136.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$W$</div></foreignObject>
   <foreignObject x="214" y="150.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#db0000">$hf$</div></foreignObject>
   <foreignObject x="158.5" y="233.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$650\,\text{nm}$</div></foreignObject>
   <foreignObject x="171" y="263.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$hf < W$</div></foreignObject>
-  <foreignObject x="334" y="139" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7ac600">$hf$</div></foreignObject>
-  <foreignObject x="278.5" y="233.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$544\,\text{nm}$</div></foreignObject>
+  <foreignObject x="334" y="136.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#3fc600">$hf$</div></foreignObject>
+  <foreignObject x="278.5" y="233.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$525\,\text{nm}$</div></foreignObject>
   <foreignObject x="291" y="263.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$hf = W$</div></foreignObject>
   <foreignObject x="454" y="95.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6f00ac">$hf$</div></foreignObject>
   <foreignObject x="398.5" y="233.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$405\,\text{nm}$</div></foreignObject>
   <foreignObject x="411" y="263.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$hf > W$</div></foreignObject>
   <foreignObject x="153" y="191.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$e^-$</div></foreignObject>
-  <foreignObject x="478" y="41" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$E_\text{k,max}$</div></foreignObject>
+  <foreignObject x="478" y="39" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$E_\text{k,max}$</div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -118,9 +118,9 @@ When a photon releases an electron, its energy is used for the work function, an
 ```latex
 hf = W + E_\text{k,max}
 ```
-where $hf$ is the photon energy, $W$ is the work function of the metal and $E_\text{k,max}$ is the maximum possible kinetic energy of the released electron. The kinetic energy is the *maximum* because an electron released from deeper in the metal loses part of its energy on the way to the surface, and its kinetic energy is then smaller. Electrons are released only if $hf \geq W$. The smallest frequency that releases electrons is the **threshold frequency** $f_0 = \tfrac{W}{h}$, and the corresponding longest wavelength that releases electrons is $\lambda_0 = \tfrac{hc}{W}$. For sodium $\lambda_0 \approx 544\,\text{nm}$, which is in the middle of green light. Red, yellow and yellowish-green light therefore do not release electrons from sodium, but blue-green, blue and violet light do.
+where $hf$ is the photon energy, $W$ is the work function of the metal and $E_\text{k,max}$ is the maximum possible kinetic energy of the released electron. The kinetic energy is the *maximum* because an electron released from deeper in the metal loses part of its energy on the way to the surface, and its kinetic energy is then smaller. Electrons are released only if $hf \geq W$. The smallest frequency that releases electrons is the **threshold frequency** $f_0 = \tfrac{W}{h}$, and the corresponding longest wavelength that releases electrons is $\lambda_0 = \tfrac{hc}{W}$. For sodium $\lambda_0 \approx 525\,\text{nm}$, which is in the middle of green light. Red, yellow and yellowish-green light therefore do not release electrons from sodium, but blue-green, blue and violet light do.
 
-<svg data-fig="kuvaaja" viewBox="0 0 600 400" role="img" aria-label="Graph to scale: the maximum kinetic energy of the released electrons in electronvolts as a function of the frequency of the light, the frequency axis from zero to 16 times 10 to the power 14 hertz. The line for sodium starts on the horizontal axis at the threshold frequency 5.5 times 10 to the power 14 hertz and rises to the value 4.3 electronvolts. The line for zinc starts at the threshold frequency 10.4 times 10 to the power 14 hertz and is parallel to the line for sodium. Below the threshold frequency no electrons are released. On the line for sodium a dashed triangle shows the slope, and the label says that the slope is the Planck constant h." style="max-width:100%;font-size:24px">
+<svg data-fig="kuvaaja" viewBox="0 0 600 400" role="img" aria-label="Graph to scale: the maximum kinetic energy of the released electrons in electronvolts as a function of the frequency of the light, the frequency axis from zero to 16 times 10 to the power 14 hertz. The line for sodium starts on the horizontal axis at the threshold frequency 5.7 times 10 to the power 14 hertz and rises to the value 4.3 electronvolts. The line for zinc starts at the threshold frequency 10.5 times 10 to the power 14 hertz and is parallel to the line for sodium. Below the threshold frequency no electrons are released. On the line for sodium a dashed triangle shows the slope, and the label says that the slope is the Planck constant h." style="max-width:100%;font-size:24px">
   <line x1="136.5" y1="340" x2="136.5" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="177" y1="340" x2="177" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="217.5" y1="340" x2="217.5" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -167,43 +167,50 @@ where $hf$ is the photon energy, $W$ is the work function of the metal and $E_\t
   <foreignObject x="66" y="345.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="452" y="325.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$f\ (10^{14}\,\text{Hz})$</div></foreignObject>
   <foreignObject x="86" y="-0.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E_\text{k,max}\ (\text{eV})$</div></foreignObject>
-  <polyline points="207.5,340 420,93.5" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="207.5" cy="340" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="430" y="79" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$\text{sodium}$</div></foreignObject>
-  <foreignObject x="166.5" y="305.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c">$f_0$</div></foreignObject>
-  <polyline points="307,340 420,209" fill="none" stroke="#6c757d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="307" cy="340" r="6.5" fill="#6c757d" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="430" y="194.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6c757d">$\text{zinc}$</div></foreignObject>
-  <foreignObject x="266" y="305.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6c757d">$f_0$</div></foreignObject>
-  <line x1="278" y1="258" x2="359" y2="258" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="359" y1="258" x2="359" y2="164" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <polyline points="211.5,340 420,98" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="211.5" cy="340" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="430" y="83.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$\text{sodium}$</div></foreignObject>
+  <foreignObject x="170.5" y="305.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c">$f_0$</div></foreignObject>
+  <polyline points="308.5,340 420,210.5" fill="none" stroke="#6c757d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="308.5" cy="340" r="6.5" fill="#6c757d" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="430" y="196" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6c757d">$\text{zinc}$</div></foreignObject>
+  <foreignObject x="267.5" y="305.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6c757d">$f_0$</div></foreignObject>
+  <line x1="278" y1="262.5" x2="359" y2="262.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="359" y1="262.5" x2="359" y2="168.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <foreignObject x="120.5" y="115.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{slope} = h$</span></div></foreignObject>
 </svg>
 
 When the equation is written in the form $E_\text{k,max} = hf - W$, it is the equation of a straight line: the maximum kinetic energy grows steadily with the frequency, and the slope of the line is the Planck constant $h$ for all metals. The lines of different metals are therefore parallel, and each starts on the horizontal axis at the threshold frequency of its metal. Robert Millikan measured such lines in 1916 and obtained the Planck constant from the slope. The intensity of the light does not appear in the equation at all.
 
+### Measuring the kinetic energy: the stopping voltage
+The maximum kinetic energy of the electrons is measured with a photocell. Light releases electrons from a metal plate of the cell, the cathode. The electrons fly to the opposite plate, the anode, and a current flows in the circuit. When a voltage that slows the electrons down is connected between the plates, fewer and fewer electrons reach the anode. The **stopping voltage** $U_\text{s}$ is the smallest retarding voltage at which the current stops completely. Then the work $eU_\text{s}$ done by the electric field is just enough to stop even the fastest electrons:
+```latex
+eU_\text{s} = E_\text{k,max} = hf - W
+```
+where $e$ is the elementary charge and $U_\text{s}$ the stopping voltage ($\text{V}$). The stopping voltage in volts is the same number as the maximum kinetic energy in electronvolts: if $E_\text{k,max} = 0.78\,\text{eV}$, then $U_\text{s} = 0.78\,\text{V}$. In the graph $(f, U_\text{s})$ the points lie on a straight line whose slope is $\tfrac{h}{e}$ and which crosses the frequency axis at the threshold frequency $f_0$. Making the light brighter increases the current but does not change the stopping voltage.
+
 ```pysahdy
-The work function of sodium is $2.3\,\text{eV}$. The energy of a photon increases from $3.0\,\text{eV}$ to $6.0\,\text{eV}$. Does the maximum kinetic energy of the electrons double?
+The work function of sodium is $2.4\,\text{eV}$. The energy of a photon increases from $3.0\,\text{eV}$ to $6.0\,\text{eV}$. Does the maximum kinetic energy of the electrons double?
 ---
-No. From $E_\text{k,max} = hf - W$ we first get $3.0\,\text{eV} - 2.3\,\text{eV} = 0.7\,\text{eV}$ and then $6.0\,\text{eV} - 2.3\,\text{eV} = 3.7\,\text{eV}$. The work function is subtracted in both cases, so the kinetic energy grows to more than five times as large.
+No. From $E_\text{k,max} = hf - W$ we first get $3.0\,\text{eV} - 2.4\,\text{eV} = 0.6\,\text{eV}$ and then $6.0\,\text{eV} - 2.4\,\text{eV} = 3.6\,\text{eV}$. The work function is subtracted in both cases, so the kinetic energy grows to more than five times as large.
 ```
 
 ### Zinc needs short-wavelength ultraviolet
-The threshold frequency corresponds to the **threshold wavelength** $\lambda_0 = hc : W$: radiation of longer wavelength does not release electrons. Electrons are released from zinc only if the photon energy of the radiation exceeds the work function of zinc. With the work function $4.31\,\text{eV}$ the threshold wavelength is $$
+The threshold frequency corresponds to the **threshold wavelength** $\lambda_0 = hc : W$: radiation of longer wavelength does not release electrons. Electrons are released from zinc only if the photon energy of the radiation exceeds the work function of zinc. With the work function $4.34\,\text{eV}$ the threshold wavelength is $$
 \begin{aligned}
-\lambda_0 &\approx 1240\,\text{eV}\,\text{nm} : 4.31\,\text{eV} \\
-&\approx 288\,\text{nm}
+\lambda_0 &\approx 1240\,\text{eV}\,\text{nm} : 4.34\,\text{eV} \\
+&\approx 286\,\text{nm}
 \end{aligned}
 $$. For example, an ordinary $365\,\text{nm}$ UV-A lamp is therefore not enough, but ultraviolet radiation of short enough wavelength, such as $254\,\text{nm}$ UV-C, can release electrons. The experiment works best with a freshly polished zinc surface, because an oxide layer and dirt on the surface weaken the effect.
 
 UV-C radiation damages the eyes and skin even in a short exposure. At school the experiment is not done with an unshielded UV-C lamp: it is done as a teacher demonstration with shielded apparatus, or studied with a simulation and ready-made measurement data.
 
 ## Worked example
-A violet laser pointer emits light with a wavelength of $405\,\text{nm}$. The light hits a sodium surface whose work function is $2.28\,\text{eV}$. What is the maximum kinetic energy of the released electrons in electronvolts?
+A violet laser pointer emits light with a wavelength of $405\,\text{nm}$. The light hits a sodium surface whose work function is $2.36\,\text{eV}$. What is the maximum kinetic energy of the released electrons in electronvolts?
 
 <!-- vaihe -->
 
-**Given and asked.** Wavelength $\lambda = 405\,\text{nm}$, work function $W = 2.28\,\text{eV}$, Planck constant $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, speed of light $c = 2.998 \cdot 10^8\,\text{m/s}$ and $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$.
+**Given and asked.** Wavelength $\lambda = 405\,\text{nm}$, work function $W = 2.36\,\text{eV}$, Planck constant $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, speed of light $c = 2.998 \cdot 10^8\,\text{m/s}$ and $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$.
 
 The maximum kinetic energy $E_\text{k,max}$ is asked.
 
@@ -220,7 +227,7 @@ E_\text{k,max} = \frac{hc}{\lambda} - W
 
 <!-- vaihe -->
 
-**Unit conversions.** The wavelength in metres, $\lambda = 405\,\text{nm} = 405 \cdot 10^{-9}\,\text{m}$, and the work function in joules by substituting $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$: $W = 2.28\,\text{eV} = 2.28 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 3.653 \cdot 10^{-19}\,\text{J}$.
+**Unit conversions.** The wavelength in metres, $\lambda = 405\,\text{nm} = 405 \cdot 10^{-9}\,\text{m}$, and the work function in joules by substituting $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$: $W = 2.36\,\text{eV} = 2.36 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 3.781 \cdot 10^{-19}\,\text{J}$.
 
 <!-- vaihe -->
 
@@ -229,21 +236,21 @@ E_\text{k,max} = \frac{hc}{\lambda} - W
 \begin{aligned}
 &E_\text{k,max} = \frac{hc}{\lambda} - W \\
 &= \frac{6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 2.998 \cdot 10^8\,\tfrac{\text{m}}{\text{s}}}{405 \cdot 10^{-9}\,\text{m}} \\
-&\quad - 3.653 \cdot 10^{-19}\,\text{J} \\
-&= 4.905 \cdot 10^{-19}\,\text{J} - 3.653 \cdot 10^{-19}\,\text{J} \\
-&= 1.252 \cdot 10^{-19}\,\text{J} \\
-&= \frac{1.252 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} \\
-&= 0.782\,\text{eV}
+&\quad - 3.781 \cdot 10^{-19}\,\text{J} \\
+&= 4.905 \cdot 10^{-19}\,\text{J} - 3.781 \cdot 10^{-19}\,\text{J} \\
+&= 1.124 \cdot 10^{-19}\,\text{J} \\
+&= \frac{1.124 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} \\
+&= 0.702\,\text{eV}
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Answer.** The maximum kinetic energy of the released electrons is $0.78\,\text{eV}$. The result is given to two decimal places because it is the difference of two almost equal energies and the work function $2.28\,\text{eV}$ is given to the nearest hundredth.
+**Answer.** The maximum kinetic energy of the released electrons is $0.70\,\text{eV}$. The result is given to two decimal places because it is the difference of two almost equal energies and the work function $2.36\,\text{eV}$ is given to the nearest hundredth.
 
 <!-- vaihe -->
 
-**Reasonableness.** The photon energy is $3.06\,\text{eV}$, which is greater than the work function $2.28\,\text{eV}$, so electrons really are released. The kinetic energy is positive and smaller than the photon energy, as it should be. An estimate with round numbers: $E \approx 1240\,\text{eV}\,\text{nm} : 405\,\text{nm} \approx 3.1\,\text{eV}$ and $3.1\,\text{eV} - 2.3\,\text{eV} = 0.8\,\text{eV}$.
+**Reasonableness.** The photon energy is $3.06\,\text{eV}$, which is greater than the work function $2.36\,\text{eV}$, so electrons really are released. The kinetic energy is positive and smaller than the photon energy, as it should be. An estimate with round numbers: $E \approx 1240\,\text{eV}\,\text{nm} : 405\,\text{nm} \approx 3.1\,\text{eV}$ and $3.1\,\text{eV} - 2.4\,\text{eV} = 0.7\,\text{eV}$.
 
 ## Common misconception
 Many people think that brighter light gives the electrons more energy, because bright light brings more energy to the surface. Brighter light does bring more *photons*, however, not more energetic photons. One electron always receives the energy of one photon, so brighter light increases the number of released electrons but not their maximum kinetic energy. This is why even bright red light does not release electrons from zinc: the energy of every red photon remains smaller than the work function.
@@ -251,7 +258,7 @@ Many people think that brighter light gives the electrons more energy, because b
 Another mistake is to think that a photon is a small "ball" of light with a definite position and size, and that light is therefore either a wave or a collection of particles. In the photoelectric effect the transfer of the energy of light shows up in quanta, but for example the interference of light is explained by the wave model. We return to the dual nature of light in the chapter *Light and electrons as waves and particles*.
 
 ## Summary
-- In the photoelectric effect, light releases electrons from the surface of a metal. The smallest energy needed for the release is the work function $W$ of the metal. Zinc needs ultraviolet radiation with a wavelength below about $288\,\text{nm}$.
+- In the photoelectric effect, light releases electrons from the surface of a metal. The smallest energy needed for the release is the work function $W$ of the metal. Zinc needs ultraviolet radiation with a wavelength below about $286\,\text{nm}$.
 - The energy of light is quantised into photons. The photon energy is $E = hf = \tfrac{hc}{\lambda}$, where $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$.
 - One photon gives its energy to one electron: $hf = W + E_\text{k,max}$. Electrons are released only when $hf \geq W$, that is $f \geq f_0 = \tfrac{W}{h}$.
 - The intensity of the light determines the number of released electrons, and the frequency determines their maximum kinetic energy.

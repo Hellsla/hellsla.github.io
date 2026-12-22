@@ -173,7 +173,7 @@ The option $16\,\text{h}$ is four half-lives, when the activity is still $0.20\,
 **Principle:** If the model $eU_\text{k} = hf$ held exactly, the line would pass through the origin. A systematic error that affects all the measurements equally shifts the line but does not change its slope.
 **Model answer:** The measured threshold voltages are $0.02$–$0.07\,\text{V}$ smaller for all the colours than the model $\tfrac{hf}{e}$ predicts, so the line crosses the vertical axis below the origin ($-0.1\,\text{V}$).
 
-One cause is that the light of an LED is a wide spectrum, and the LED starts to produce light at the energy corresponding to the band gap, which is smaller than the energy $hf$ of a photon at the peak of the spectrum. If the deviation were constant, it would only shift the line; because it varies with the colour, the slope and $h$ differ slightly from the model.
+One cause is that the light of an LED is a wide spectrum, and the LED starts to produce light at the energy corresponding to the energy gap, which is smaller than the energy $hf$ of a photon at the peak of the spectrum. If the deviation were constant, it would only shift the line; because it varies with the colour, the slope and $h$ differ slightly from the model.
 
 ### Yleisiä virheitä
 - The wavelength is put on the graph instead of the frequency, so the points are not on a line.
@@ -384,7 +384,7 @@ Deuterium and tritium nuclei have a positive charge, so they repel each other el
 **Formula:** $$\begin{aligned} E &= E_2 - E_1 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E_2 - E_1} \end{aligned}$$
 **Conversions:** $E_2 - E_1 = -3.4\,\text{eV} + 13.6\,\text{eV} = 10.2\,\text{eV} = 1.634 \cdot 10^{-18}\,\text{J}$
 **Substitution:** First $$\begin{aligned} hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\ &= 1.986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Then $\lambda = \dfrac{hc}{E_2 - E_1} = \dfrac{1.986 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.634 \cdot 10^{-18}\,\text{J}} \approx 1.216 \cdot 10^{-7}\,\text{m}$
-**Answer:** Hydrogen in the ground state absorbs only photons whose energy exactly matches a transition to a higher level. The smallest such energy is $10.2\,\text{eV}$ (the transition $1 \to 2$). The energies of photons of visible light are about $1.8\text{–}3.1\,\text{eV}$, so they are not enough to take the atom from the ground state to any higher level, and no absorption lines are formed in cold hydrogen gas in the visible region. The longest wavelength that is absorbed is about $122\,\text{nm}$, that is, ultraviolet.
+**Answer:** Hydrogen in the ground state absorbs only photons whose energy exactly matches a transition to a higher level. The smallest such energy is $10.2\,\text{eV}$ (the transition $1 \to 2$). The energies of photons of visible light are about $1.7\text{–}3.3\,\text{eV}$, so they are not enough to take the atom from the ground state to any higher level, and no absorption lines are formed in cold hydrogen gas in the visible region. The longest wavelength that is absorbed is about $122\,\text{nm}$, that is, ultraviolet.
 **Reasonableness:** The result is the first line of the Lyman series, in the ultraviolet. The visible Balmer lines require the atom to be already in the excited state $n = 2$, which happens only in a hot gas.
 
 ### c)

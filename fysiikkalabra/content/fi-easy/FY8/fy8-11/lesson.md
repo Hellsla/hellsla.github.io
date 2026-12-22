@@ -144,7 +144,7 @@ $$
 $$
 Ytimet ovat positiivisesti varattuja ja hylkivät toisiaan. Ne pääsevät vahvan vuorovaikutuksen ulottuville vain törmätessään hyvin suurella nopeudella. Siksi polttoaine on kuumennettava plasmaksi, jonka lämpötila on noin $1{,}5 \cdot 10^{8}\,\text{K}$. Plasma on kuuma kaasu, jossa atomit ovat hajonneet ioneiksi ja elektroneiksi. Auringon ytimessä vety fuusioituu heliumiksi noin $1{,}5 \cdot 10^{7}\,\text{K}$:n lämpötilassa. Siellä valtava tiheys ja tunneloituminen (luku *Laser ja kvanttirakenteet*) auttavat ytimiä yhtymään.
 
-<svg data-fig="fuusio" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva, ei mittakaavassa: deuteriumin ja tritiumin fuusio. Vasemmalla on deuteriumydin, jossa on yksi protoni ja yksi neutroni. Siinä on myös tritiumydin, jossa on yksi protoni ja kaksi neutronia. Ytimet lähestyvät toisiaan suurella nopeudella, vaikka niiden positiiviset varaukset hylkivät toisiaan. Oikealla ytimistä on syntynyt helium-4-ydin ja vapaa neutroni. Samalla vapautuu energiaa 17{,}6 megaelektronivolttia." style="max-width:100%;font-size:24px">
+<svg data-fig="fuusio" viewBox="0 0 600 320" role="img" aria-label="Kaavakuva, ei mittakaavassa: deuteriumin ja tritiumin fuusio. Vasemmalla on deuteriumydin, jossa on yksi protoni ja yksi neutroni. Siinä on myös tritiumydin, jossa on yksi protoni ja kaksi neutronia. Ytimet lähestyvät toisiaan suurella nopeudella, vaikka niiden positiiviset varaukset hylkivät toisiaan. Oikealla ytimistä on syntynyt helium-4-ydin ja vapaa neutroni. Samalla vapautuu energiaa 17,6 megaelektronivolttia." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-11-fuusio.webp" x="2.5" y="0" width="597" height="328.4" preserveAspectRatio="none"/>
   <foreignObject x="53.5" y="201.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{2}\text{H}$</div></foreignObject>
   <foreignObject x="213.5" y="201.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">${}^{3}\text{H}$</div></foreignObject>
@@ -176,7 +176,7 @@ $$.
 
 Kuvassa ovat uraani-235:n fission massat ennen reaktiota ja sen jälkeen. Massa pienenee vain noin $0{,}08\,\%$, mutta se vastaa noin $173\,\text{MeV}$:n energiaa. Kun mukaan lasketaan fissiotuotteiden myöhemmät hajoamiset, yhdestä fissiosta vapautuu keskimäärin noin $200\,\text{MeV}$.
 
-<svg data-fig="massat" viewBox="0 0 600 360" role="img" aria-label="Periaatekuva, ei mittakaavassa: vaaka. Vasemmassa kupissa on uraani-235-ydin ja neutroni, yhteensä 236{,}0526 atomimassayksikköä. Oikeassa kupissa ovat reaktion tuotteet barium-141, krypton-92 ja kolme neutronia, yhteensä 235{,}8666 atomimassayksikköä. Vasen puoli on raskaampi. Massojen erotus 0{,}1860 atomimassayksikköä vapautuu energiana Q, noin 173 megaelektronivolttia." style="max-width:100%;font-size:24px">
+<svg data-fig="massat" viewBox="0 0 600 360" role="img" aria-label="Periaatekuva, ei mittakaavassa: vaaka. Vasemmassa kupissa on uraani-235-ydin ja neutroni, yhteensä 236,0526 atomimassayksikköä. Oikeassa kupissa ovat reaktion tuotteet barium-141, krypton-92 ja kolme neutronia, yhteensä 235,8666 atomimassayksikköä. Vasen puoli on raskaampi. Massojen erotus 0,1860 atomimassayksikköä vapautuu energiana Q, noin 173 megaelektronivolttia." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-11-massat.webp" x="0" y="-1.2" width="600" height="367.5" preserveAspectRatio="none"/>
   <foreignObject x="43.5" y="249.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$236{,}0526\,\text{u}$</div></foreignObject>
   <foreignObject x="423.5" y="213.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$235{,}8666\,\text{u}$</div></foreignObject>
@@ -301,7 +301,7 @@ $$.
 
 <!-- vaihe -->
 
-**Järkevyys.** Pyöreillä luvuilla massaero on noin $0{,}19\,\text{u}$, ja $0{,}19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. Tulos on myös lähellä sidosenergiakuvaajasta saatavaa arviota: $236$ nukleonin sidosenergia nousee noin $0{,}9\,\text{MeV}$ nukleonia kohti, eli noin $210\,\text{MeV}$.
+**Järkevyys.** Pyöreillä luvuilla massaero on noin $0{,}19\,\text{u}$, ja $0{,}19 \cdot 900\,\text{MeV} \approx 171\,\text{MeV}$. Sama tulos saadaan sidosenergioista. Tuotteiden sidosenergia on $1174\,\text{MeV} + 783\,\text{MeV}$. Siitä vähennetään uraanin $1784\,\text{MeV}$, ja saadaan noin $173\,\text{MeV}$. Vapailla neutroneilla ei ole sidosenergiaa.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että fissiossa tai fuusiossa jokin osa ytimestä "muuttuu energiaksi", esimerkiksi että osa nukleoneista häviää. Nukleonien määrä kuitenkin säilyy: fissiossa ennen reaktiota on $236$ nukleonia ja sen jälkeen samoin $236$. Massa pienenee siksi, että tuotteiden nukleonit ovat tiukemmin sidottuja, ja suurempi sidosenergia tarkoittaa pienempää kokonaismassaa. Vapautunut energia on tuotteiden liike-energiaa ja säteilyä.

@@ -23,7 +23,7 @@ $$, so $E = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{532 \cdot 10^{-9}\
 &: 1.602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}} \\
 &\approx 2.33\,\text{eV}
 \end{aligned}
-$$. The energies of photons of visible light are about $1.8$–$3.1\,\text{eV}$, and green is in the middle of this range.
+$$. The energies of photons of visible light are about $1.7$–$3.3\,\text{eV}$, and green is in the middle of this range.
 
 ## fy8-1-L1-02
 **Given:** frequency $f = 2.45\,\text{GHz}$, Planck constant $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -64,16 +64,16 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$, so $E = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{254 \cdot 10^{-9}\,\text{m}} = 7.821 \cdot 10^{-19}\,\text{J} = \dfrac{7.821 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} = 4.882\,\text{eV}$
 **Answer:** $4.88\,\text{eV}$, three significant figures like the wavelength $254\,\text{nm}$.
-**Reasonableness:** With round numbers $E \approx 1240\,\text{eV}\,\text{nm} : 254\,\text{nm} \approx 4.9\,\text{eV}$. The energy of a UV-C photon is clearly greater than the $1.8$–$3.1\,\text{eV}$ of visible light, and this is exactly why it damages the genetic material of microbes.
+**Reasonableness:** With round numbers $E \approx 1240\,\text{eV}\,\text{nm} : 254\,\text{nm} \approx 4.9\,\text{eV}$. The energy of a UV-C photon is clearly greater than the $1.7$–$3.3\,\text{eV}$ of visible light, and this is exactly why it damages the genetic material of microbes.
 
 ## fy8-1-L1-05
-**Given:** work function of zinc $W = 4.31\,\text{eV}$, photon energy $hf = 5.00\,\text{eV}$
+**Given:** work function of zinc $W = 4.34\,\text{eV}$, photon energy $hf = 5.00\,\text{eV}$
 **Find:** the maximum kinetic energy $E_\text{k,max}$ of the released electrons in electronvolts
 **Principle:** One photon gives all of its energy to one electron. Energy is conserved: the work function is used to release the electron, and the rest remains as kinetic energy. The kinetic energy is greatest for electrons that do not lose energy on their way to the surface.
 **Formula:** $hf = W + E_\text{k,max}$, so $E_\text{k,max} = hf - W$
 **Conversions:** Not needed: both energies are in electronvolts.
-**Substitution:** $E_\text{k,max} = 5.00\,\text{eV} - 4.31\,\text{eV} = 0.69\,\text{eV}$
-**Answer:** $0.69\,\text{eV}$, to the nearest hundredth like both energies.
+**Substitution:** $E_\text{k,max} = 5.00\,\text{eV} - 4.34\,\text{eV} = 0.66\,\text{eV}$
+**Answer:** $0.66\,\text{eV}$, to the nearest hundredth like both energies.
 **Reasonableness:** The photon energy is greater than the work function, so electrons are released, and the kinetic energy is positive. It is only a small part of the photon energy, because the photon energy exceeds the work function by only a little.
 
 ## fy8-1-L1-06
@@ -84,7 +84,7 @@ $$, so $E = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{254 \cdot 10^{-9}\
 An electron cannot collect energy from several photons, and so a larger number of photons does not make a single electron faster. Faster electrons could be obtained only with a higher frequency, that is a shorter wavelength.
 
 ## fy8-1-L1-07
-**Given:** work function of potassium $W = 2.30\,\text{eV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$, wavelength of the red light $650\,\text{nm}$
+**Given:** work function of potassium $W = 2.29\,\text{eV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$, wavelength of the red light $650\,\text{nm}$
 **Find:** a) the threshold frequency $f_0$ in hertz, b) the threshold wavelength $\lambda_0$ and whether light of $650\,\text{nm}$ releases electrons
 **Principle:** An electron is released only if the energy of the photon is at least equal to the work function. At the threshold frequency $hf_0 = W$ and the kinetic energy is zero. The wavelength is obtained from the frequency with the equation $c = f\lambda$, and a greater wavelength corresponds to a smaller photon energy.
 **Formula:** $$\begin{aligned} \text{a)}\ hf_0 &= W \\
@@ -93,23 +93,23 @@ f_0 &= \dfrac{W}{h} \\
 \lambda_0 &= \dfrac{c}{f_0}
 \end{aligned}
 $$
-**Conversions:** $W = 2.30\,\text{eV} = 2.30 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 3.685 \cdot 10^{-19}\,\text{J}$; $1\,\text{m} = 10^{9}\,\text{nm}$
-**Substitution:** a) $f_0 = \dfrac{3.685 \cdot 10^{-19}\,\text{J}}{6.626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 5.561 \cdot 10^{14}\,\text{Hz}$; b) $\lambda_0 = \dfrac{2.998 \cdot 10^8\,\text{m/s}}{5.561 \cdot 10^{14}\,\text{Hz}} = 5.391 \cdot 10^{-7}\,\text{m} = 539.1\,\text{nm}$
-**Answer:** a) $5.56 \cdot 10^{14}\,\text{Hz}$, three significant figures like the work function $2.30\,\text{eV}$; b) $\lambda_0 = 539\,\text{nm}$. The wavelength of the red light, $650\,\text{nm}$, is greater than $539\,\text{nm}$, so its photon energy is too small and red light does not release electrons from potassium.
+**Conversions:** $W = 2.29\,\text{eV} = 2.29 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 3.669 \cdot 10^{-19}\,\text{J}$; $1\,\text{m} = 10^{9}\,\text{nm}$
+**Substitution:** a) $f_0 = \dfrac{3.669 \cdot 10^{-19}\,\text{J}}{6.626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 5.537 \cdot 10^{14}\,\text{Hz}$; b) $\lambda_0 = \dfrac{2.998 \cdot 10^8\,\text{m/s}}{5.537 \cdot 10^{14}\,\text{Hz}} = 5.4148 \cdot 10^{-7}\,\text{m} = 541.48\,\text{nm}$
+**Answer:** a) $5.54 \cdot 10^{14}\,\text{Hz}$, three significant figures like the work function $2.29\,\text{eV}$; b) $\lambda_0 = 541\,\text{nm}$. The wavelength of the red light, $650\,\text{nm}$, is greater than $541\,\text{nm}$, so its photon energy is too small and red light does not release electrons from potassium.
 **Reasonableness:** With round numbers $$
 \begin{aligned}
-1240\,\text{eV}\,\text{nm} : 2.30\,\text{eV} &\approx 539\,\text{nm}
+1240\,\text{eV}\,\text{nm} : 2.29\,\text{eV} &\approx 541\,\text{nm}
 \end{aligned}
 $$, as in the substitution. The photon energy of red light is $$
 \begin{aligned}
 1240\,\text{eV}\,\text{nm} : 650\,\text{nm} &\approx 1.91\,\text{eV}
 \end{aligned}
-$$, which is smaller than $2.30\,\text{eV}$. The threshold wavelength is close to the value for sodium, $544\,\text{nm}$, and the work function of potassium is slightly greater than that of sodium, so its threshold wavelength should indeed be slightly shorter.
+$$, which is smaller than $2.29\,\text{eV}$. The threshold wavelength is close to the value for sodium, $525\,\text{nm}$, and the work function of potassium is slightly smaller than that of sodium, so its threshold wavelength should indeed be slightly longer.
 
 ## fy8-1-L1-08
 **Find:** why dim ultraviolet light releases electrons immediately but bright red light releases none
 **Principle:** Light gives its energy as photons, and one electron absorbs one photon entirely. The electron is released if the photon energy $hf$ is at least equal to the work function $W$. The brightness of the light tells only how many photons arrive, not how much energy a single photon carries.
-**Model answer:** The energy of an ultraviolet photon, $3.40\,\text{eV}$, is greater than the work function of sodium, $2.28\,\text{eV}$, so even one photon is enough to release an electron. That is why electrons are released immediately, even if the light is dim and few photons arrive.
+**Model answer:** The energy of an ultraviolet photon, $3.40\,\text{eV}$, is greater than the work function of sodium, $2.36\,\text{eV}$, so even one photon is enough to release an electron. That is why electrons are released immediately, even if the light is dim and few photons arrive.
 
 The energy of a photon of red light, $1.91\,\text{eV}$, is smaller than the work function, so not a single photon is enough to release an electron.
 
@@ -168,7 +168,7 @@ $$, so $\lambda_0 = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{3.428 \cdo
 \begin{aligned}
 1240\,\text{eV}\,\text{nm} : 2.14\,\text{eV} &\approx 580\,\text{nm}
 \end{aligned}
-$$. This is yellow light, so green and blue light release electrons from caesium, red light does not. The work function of caesium is smaller than that of sodium, $2.28\,\text{eV}$, so its threshold wavelength must be longer than that of sodium, $544\,\text{nm}$, and it is.
+$$. This is yellow light, so green and blue light release electrons from caesium, red light does not. The work function of caesium is smaller than that of sodium, $2.36\,\text{eV}$, so its threshold wavelength must be longer than that of sodium, $525\,\text{nm}$, and it is.
 
 ## fy8-1-L2-02
 **Given:** power of the laser $P = 5.0\,\text{mW}$, wavelength $\lambda = 650\,\text{nm}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$
@@ -192,7 +192,7 @@ $$, so $N = \dfrac{5.0 \cdot 10^{-3}\,\text{W} \cdot 650 \cdot 10^{-9}\,\text{m}
 **Reasonableness:** The energy of one photon is about $3 \cdot 10^{-19}\,\text{J}$, and $5 \cdot 10^{-3}\,\text{J} : (3 \cdot 10^{-19}\,\text{J}) \approx 1.7 \cdot 10^{16}$. Units: $\tfrac{\text{W} \cdot \text{m}}{\text{J}\,\text{s} \cdot \text{m/s}} = \tfrac{\text{J/s}}{\text{J}} = \tfrac{1}{\text{s}}$. There are so many photons that individual photons are not noticed in ordinary light.
 
 ## fy8-1-L2-03
-**Given:** wavelength $\lambda = 222\,\text{nm}$, work function of magnesium $W = 3.68\,\text{eV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
+**Given:** wavelength $\lambda = 222\,\text{nm}$, work function of magnesium $W = 3.66\,\text{eV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
 **Find:** the maximum kinetic energy $E_\text{k,max}$ of the released electrons in electronvolts
 **Principle:** One photon gives its energy to one electron, and energy is conserved: of the photon energy, the work function is used up and the rest remains as kinetic energy (the photoelectric equation). The photon energy is calculated from the wavelength.
 **Formula:** $$\begin{aligned} hf &= W + E_\text{k,max} \\
@@ -208,8 +208,8 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &\cdot 2.998 \cdot 10^8\,\text{m/s} \\
 &= 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
-$$, so $\dfrac{hc}{\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{222 \cdot 10^{-9}\,\text{m}} = 8.948 \cdot 10^{-19}\,\text{J} = 5.586\,\text{eV}$, so $E_\text{k,max} = 5.586\,\text{eV} - 3.68\,\text{eV} = 1.906\,\text{eV}$
-**Answer:** $1.91\,\text{eV}$, to the nearest hundredth like the work function $3.68\,\text{eV}$.
+$$, so $\dfrac{hc}{\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{222 \cdot 10^{-9}\,\text{m}} = 8.948 \cdot 10^{-19}\,\text{J} = 5.586\,\text{eV}$, so $E_\text{k,max} = 5.586\,\text{eV} - 3.66\,\text{eV} = 1.926\,\text{eV}$
+**Answer:** $1.93\,\text{eV}$, to the nearest hundredth like the work function $3.66\,\text{eV}$.
 **Reasonableness:** Estimate: $$
 \begin{aligned}
 1240\,\text{eV}\,\text{nm} : 222\,\text{nm} &\approx 5.6\,\text{eV}
@@ -217,7 +217,7 @@ $$, so $\dfrac{hc}{\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{
 $$, and $5.6\,\text{eV} - 3.7\,\text{eV} \approx 1.9\,\text{eV}$. The photon energy exceeds the work function, so electrons really are released.
 
 ## fy8-1-L2-04
-**Given:** wavelength $\lambda = 300\,\text{nm}$, maximum kinetic energy $E_\text{k,max} = 1.85\,\text{eV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
+**Given:** wavelength $\lambda = 300\,\text{nm}$, maximum kinetic energy $E_\text{k,max} = 1.77\,\text{eV}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
 **Find:** the work function $W$ of the metal in electronvolts
 **Principle:** The photoelectric equation expresses conservation of energy: the photon energy is the sum of the work function and the maximum kinetic energy. When the photon energy and the maximum kinetic energy are known, the work function is their difference.
 **Formula:** $$\begin{aligned} hf &= W + E_\text{k,max} \\
@@ -233,9 +233,9 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &\cdot 2.998 \cdot 10^8\,\text{m/s} \\
 &= 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
-$$, so $\dfrac{hc}{\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{300 \cdot 10^{-9}\,\text{m}} = 6.622 \cdot 10^{-19}\,\text{J} = 4.133\,\text{eV}$, so $W = 4.133\,\text{eV} - 1.85\,\text{eV} = 2.283\,\text{eV}$
-**Answer:** $2.28\,\text{eV}$, to the nearest hundredth like the measured kinetic energy $1.85\,\text{eV}$.
-**Reasonableness:** The work function is positive and smaller than the photon energy, as it should be. The value fits sodium ($2.28\,\text{eV}$), so the metal may be sodium.
+$$, so $\dfrac{hc}{\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{300 \cdot 10^{-9}\,\text{m}} = 6.622 \cdot 10^{-19}\,\text{J} = 4.133\,\text{eV}$, so $W = 4.133\,\text{eV} - 1.77\,\text{eV} = 2.363\,\text{eV}$
+**Answer:** $2.36\,\text{eV}$, to the nearest hundredth like the measured kinetic energy $1.77\,\text{eV}$.
+**Reasonableness:** The work function is positive and smaller than the photon energy, as it should be. The value fits sodium ($2.36\,\text{eV}$), so the metal may be sodium.
 
 ## fy8-1-L2-05
 **Given:** table $(\lambda, U_\text{s})$, $e = 1.602 \cdot 10^{-19}\,\text{C}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $E_\text{k,max} = eU_\text{s}$
@@ -322,7 +322,7 @@ $$
 $$, so its absolute value is the same as $W$, and the student's reading $-2.1\,\text{eV}$ agrees with this. The slope $4.133 \cdot 10^{-15}\,\text{eV/Hz}$ is the Planck constant $h$ in the unit $\text{eV}\,\text{s}$, as it should be, and the threshold frequency $5.17 \cdot 10^{14}\,\text{Hz}$ is smaller than the smallest measured frequency $6.5 \cdot 10^{14}\,\text{Hz}$, because electrons were already released at that frequency.
 
 ## fy8-1-L3-01
-**Given:** work function of sodium $W = 2.28\,\text{eV}$, wavelength $\lambda = 350\,\text{nm}$, mass of the electron $m = 9.109 \cdot 10^{-31}\,\text{kg}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
+**Given:** work function of sodium $W = 2.36\,\text{eV}$, wavelength $\lambda = 350\,\text{nm}$, mass of the electron $m = 9.109 \cdot 10^{-31}\,\text{kg}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
 **Find:** the speed $v$ of the fastest electrons in the unit $\text{m/s}$
 **Principle:** The fastest electrons receive the maximum kinetic energy $E_\text{k,max} = hf - W$ (the photoelectric equation, conservation of energy). The speed is obtained from the kinetic energy $E_\text{k} = \tfrac{1}{2} m v^2$, which holds because the speed remains much smaller than the speed of light (this is checked at the end).
 
@@ -335,7 +335,7 @@ E_\text{k,max} &= hf - W \\
 v &= \sqrt{\dfrac{2E_\text{k,max}}{m}}
 \end{aligned}
 $$
-**Conversions:** $\lambda = 350\,\text{nm} = 350 \cdot 10^{-9}\,\text{m}$; $W = 2.28\,\text{eV} = 2.28 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 3.653 \cdot 10^{-19}\,\text{J}$
+**Conversions:** $\lambda = 350\,\text{nm} = 350 \cdot 10^{-9}\,\text{m}$; $W = 2.36\,\text{eV} = 2.36 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 3.781 \cdot 10^{-19}\,\text{J}$
 **Substitution:** $$
 \begin{aligned}
 hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
@@ -346,17 +346,17 @@ $$, so $$
 \begin{aligned}
 &E_\text{k,max} \\
 &= \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{350 \cdot 10^{-9}\,\text{m}} \\
-&- 3.653 \cdot 10^{-19}\,\text{J} \\
+&- 3.781 \cdot 10^{-19}\,\text{J} \\
 &= 5.676 \cdot 10^{-19}\,\text{J} \\
-&- 3.653 \cdot 10^{-19}\,\text{J} \\
-&= 2.023 \cdot 10^{-19}\,\text{J}
+&- 3.781 \cdot 10^{-19}\,\text{J} \\
+&= 1.895 \cdot 10^{-19}\,\text{J}
 \end{aligned}
-$$, so $v = \sqrt{\dfrac{2 \cdot 2.023 \cdot 10^{-19}\,\text{J}}{9.109 \cdot 10^{-31}\,\text{kg}}} = 6.665 \cdot 10^{5}\,\text{m/s}$
-**Answer:** $6.66 \cdot 10^{5}\,\text{m/s}$, three significant figures like the wavelength and the work function.
-**Reasonableness:** The speed is about $0.2\,\%$ of the speed of light, so the formula $\tfrac{1}{2} m v^2$ is usable. The kinetic energy is $1.26\,\text{eV}$, and the speed of an electron with $1\,\text{eV}$ is about $6 \cdot 10^{5}\,\text{m/s}$, so the result is of the right order of magnitude. Units: $\sqrt{\tfrac{\text{J}}{\text{kg}}} = \sqrt{\tfrac{\text{kg}\,\text{m}^2/\text{s}^2}{\text{kg}}} = \text{m/s}$.
+$$, so $v = \sqrt{\dfrac{2 \cdot 1.895 \cdot 10^{-19}\,\text{J}}{9.109 \cdot 10^{-31}\,\text{kg}}} = 6.450 \cdot 10^{5}\,\text{m/s}$
+**Answer:** $6.45 \cdot 10^{5}\,\text{m/s}$, three significant figures like the wavelength and the work function.
+**Reasonableness:** The speed is about $0.2\,\%$ of the speed of light, so the formula $\tfrac{1}{2} m v^2$ is usable. The kinetic energy is $1.18\,\text{eV}$, and the speed of an electron with $1\,\text{eV}$ is about $6 \cdot 10^{5}\,\text{m/s}$, so the result is of the right order of magnitude. Units: $\sqrt{\tfrac{\text{J}}{\text{kg}}} = \sqrt{\tfrac{\text{kg}\,\text{m}^2/\text{s}^2}{\text{kg}}} = \text{m/s}$.
 
 ## fy8-1-L3-02
-**Given:** work function $W = 2.28\,\text{eV}$, intensity $I = 1.0 \cdot 10^{-6}\,\text{W/m}^2$, collecting area of the electron $A = 1.0 \cdot 10^{-20}\,\text{m}^2$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$; assumption: all the energy hitting the area accumulates in one electron
+**Given:** work function $W = 2.36\,\text{eV}$, intensity $I = 1.0 \cdot 10^{-6}\,\text{W/m}^2$, collecting area of the electron $A = 1.0 \cdot 10^{-20}\,\text{m}^2$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$; assumption: all the energy hitting the area accumulates in one electron
 **Find:** the time $t$ in which the electron collects an amount of energy equal to the work function, in days
 **Principle:** In the wave model the energy of light is spread evenly over the whole wavefront. Intensity is power per unit area, so the power arriving at the area $A$ is $P = IA$, and in time $t$ the electron receives the energy $E = Pt = IAt$. The release would begin when $E = W$.
 **Formula:** $$\begin{aligned} P &= IA \\
@@ -365,9 +365,9 @@ E &= W \\
 t &= \dfrac{W}{IA}
 \end{aligned}
 $$
-**Conversions:** $W = 2.28\,\text{eV} = 2.28 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 3.653 \cdot 10^{-19}\,\text{J}$; the time from seconds to days, $1\,\text{day} = 24 \cdot 3600\,\text{s} = 86\,400\,\text{s}$
-**Substitution:** $t = \dfrac{3.653 \cdot 10^{-19}\,\text{J}}{1.0 \cdot 10^{-6}\,\text{W/m}^2 \cdot 1.0 \cdot 10^{-20}\,\text{m}^2} = 3.653 \cdot 10^{7}\,\text{s} = \dfrac{3.653 \cdot 10^{7}}{86\,400}\,\text{days} = 422.8\,\text{days}$
-**Answer:** about $420\,\text{days}$, that is more than a year, two significant figures like the intensity and the area.
+**Conversions:** $W = 2.36\,\text{eV} = 2.36 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 3.781 \cdot 10^{-19}\,\text{J}$; the time from seconds to days, $1\,\text{day} = 24 \cdot 3600\,\text{s} = 86\,400\,\text{s}$
+**Substitution:** $t = \dfrac{3.781 \cdot 10^{-19}\,\text{J}}{1.0 \cdot 10^{-6}\,\text{W/m}^2 \cdot 1.0 \cdot 10^{-20}\,\text{m}^2} = 3.781 \cdot 10^{7}\,\text{s} = \dfrac{3.781 \cdot 10^{7}}{86\,400}\,\text{days} = 437.6\,\text{days}$
+**Answer:** about $440\,\text{days}$, that is more than a year, two significant figures like the intensity and the area.
 **Reasonableness:** Units: $\tfrac{\text{J}}{\text{W/m}^2 \cdot \text{m}^2} = \tfrac{\text{J}}{\text{J/s}} = \text{s}$. The prediction of the wave model, a delay of more than a year, is in complete contradiction with the observation: electrons are released immediately. The photon model explains this: even dim light contains photons, and every photon of blue light, about $2.7\,\text{eV}$, is enough on its own to release an electron.
 
 ## fy8-1-L3-03
@@ -399,7 +399,7 @@ k &= 4.133 \cdot 10^{-15}\,\tfrac{\text{eV}}{\text{Hz}} \\
 &\cdot 1.602 \cdot 10^{-19}\,\text{J}\,\text{s} \\
 &= 6.62 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}
-$$, and it is. The threshold frequency is smaller than both measurement frequencies, as it should be, because electrons were released at both frequencies. The work function is $W = h f_0 \approx 2.3\,\text{eV}$, so the metal may be sodium.
+$$, and it is. The threshold frequency is smaller than both measurement frequencies, as it should be, because electrons were released at both frequencies. The work function is $W = h f_0 \approx 2.29\,\text{eV}$, so the metal may be potassium.
 
 ## fy8-1-L3-04
 **Given:** $\lambda = 400\,\text{nm}$, $P_1 = 1.0\,\text{mW}$, $P_2 = 2.0\,\text{mW}$, saturation currents from the table $I_1 = 0.30\,\mu\text{A}$ and $I_2 = 0.60\,\mu\text{A}$, the current is zero at the voltage $U = -0.80\,\text{V}$ and below it; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$
@@ -430,7 +430,7 @@ Double the power brings twice as many photons but does not change the energy of 
 Far fewer electrons are released than photons arrive ($1.9 \cdot 10^{12}$ and $2.0 \cdot 10^{15}$ per second), which fits the fact that most photons do not release an electron, and $\eta$ is below $100\,\%$. The work function $2.30\,\text{eV}$ is close to the values for sodium and potassium.
 
 ## fy8-1-L3-05
-**Given:** work function of potassium $W = 2.30\,\text{eV}$; sources A: $470\,\text{nm}$, $4.0\,\text{mW}$, B: $620\,\text{nm}$, $8.0\,\text{mW}$ and C: $365\,\text{nm}$, $1.0\,\text{mW}$; one electron per thousand photons sufficient for release ($\eta = 0.10\,\%$); $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$
+**Given:** work function of potassium $W = 2.29\,\text{eV}$; sources A: $470\,\text{nm}$, $4.0\,\text{mW}$, B: $620\,\text{nm}$, $8.0\,\text{mW}$ and C: $365\,\text{nm}$, $1.0\,\text{mW}$; one electron per thousand photons sufficient for release ($\eta = 0.10\,\%$); $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$
 **Find:** the total current $I$ of the cell in microamperes (and the sources that release electrons, and the stopping voltage $U_\text{s}$)
 **Principle:** A source releases electrons only if its photon energy $\tfrac{hc}{\lambda}$ is at least $W$; power does not make up for photon energy. The number of photons per second of a releasing source is $N_\text{f} = \tfrac{P\lambda}{hc}$, the number of released electrons is $\eta N_\text{f}$ and the current is $I = e \eta N_\text{f}$.
 
@@ -445,7 +445,7 @@ U_\text{s} &= \dfrac{E_\text{f,max} - W}{e}
 \end{aligned}
 $$
 **Conversions:** $\lambda = 470\,\text{nm} = 470 \cdot 10^{-9}\,\text{m}$ etc., $P_\text{A} = 4.0\,\text{mW} = 4.0 \cdot 10^{-3}\,\text{W}$, $\eta = 0.10\,\% = 1.0 \cdot 10^{-3}$; the photon energy from $\text{J}$ to $\text{eV}$ by dividing by $1.602 \cdot 10^{-19}$
-**Substitution:** a) $E_\text{A} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{470 \cdot 10^{-9}\,\text{m}} = 4.227 \cdot 10^{-19}\,\text{J} = 2.64\,\text{eV}$, $E_\text{B} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{620 \cdot 10^{-9}\,\text{m}} = 3.204 \cdot 10^{-19}\,\text{J} = 2.00\,\text{eV}$ and $E_\text{C} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{365 \cdot 10^{-9}\,\text{m}} = 5.443 \cdot 10^{-19}\,\text{J} = 3.40\,\text{eV}$. Sources A and C exceed $2.30\,\text{eV}$, source B does not. b) $$
+**Substitution:** a) $E_\text{A} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{470 \cdot 10^{-9}\,\text{m}} = 4.227 \cdot 10^{-19}\,\text{J} = 2.64\,\text{eV}$, $E_\text{B} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{620 \cdot 10^{-9}\,\text{m}} = 3.204 \cdot 10^{-19}\,\text{J} = 2.00\,\text{eV}$ and $E_\text{C} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{365 \cdot 10^{-9}\,\text{m}} = 5.443 \cdot 10^{-19}\,\text{J} = 3.40\,\text{eV}$. Sources A and C exceed $2.29\,\text{eV}$, source B does not. b) $$
 \begin{aligned}
 I_\text{A} &= \dfrac{4.0 \cdot 10^{-3}\,\text{W}}{4.227 \cdot 10^{-19}\,\text{J}} \\
 &\cdot 1.0 \cdot 10^{-3} \\
@@ -459,8 +459,8 @@ I_\text{C} &= \dfrac{1.0 \cdot 10^{-3}\,\text{W}}{5.443 \cdot 10^{-19}\,\text{J}
 &\cdot 1.602 \cdot 10^{-19}\,\text{C} \\
 &= 2.94 \cdot 10^{-7}\,\text{A}
 \end{aligned}
-$$, so $I = 1.516\,\mu\text{A} + 0 + 0.294\,\mu\text{A} = 1.810\,\mu\text{A}$. c) $U_\text{s} = \dfrac{3.397\,\text{eV} - 2.30\,\text{eV}}{e} = 1.10\,\text{V}$
-**Answer:** $I = 1.8\,\mu\text{A}$, two significant figures like the powers and the fraction $0.10\,\%$. The sources that release electrons are A and C; the stopping voltage is $1.10\,\text{V}$.
+$$, so $I = 1.516\,\mu\text{A} + 0 + 0.294\,\mu\text{A} = 1.810\,\mu\text{A}$. c) $U_\text{s} = \dfrac{3.397\,\text{eV} - 2.29\,\text{eV}}{e} = 1.11\,\text{V}$
+**Answer:** $I = 1.8\,\mu\text{A}$, two significant figures like the powers and the fraction $0.10\,\%$. The sources that release electrons are A and C; the stopping voltage is $1.11\,\text{V}$.
 
 The photon energy of the red source B, $2.00\,\text{eV}$, is smaller than the work function, so none of its photons releases an electron, even though its power is the greatest and the most photons arrive from it.
 
@@ -561,7 +561,7 @@ The threshold $hf \geq W$ and the dependence of the kinetic energy on the freque
 **Answer:** $hf_0 \approx 2.3\,\text{eV}$, two significant figures, because the wavelength is read from the slider to about $\pm 10\,\text{nm}$. Readings of $530\,\text{nm}$–$550\,\text{nm}$ give $2.25\,\text{eV}$–$2.34\,\text{eV}$.
 **Reasonableness:** A quick calculation gives $$\begin{aligned}
 1240\,\text{eV}\,\text{nm} : 539\,\text{nm} &\approx 2.3\,\text{eV}
-\end{aligned}$$. The result equals the work function of sodium, $2.3\,\text{eV}$, in the model of the simulation, as it should, because the threshold is the frequency at which $hf = W$. The threshold is in the green region of light, as the threshold wavelength of sodium, $544\,\text{nm}$, in the theory.
+\end{aligned}$$. The result equals the work function of sodium, $2.3\,\text{eV}$, in the model of the simulation, as it should, because the threshold is the frequency at which $hf = W$. The threshold is in the green region of light, as the threshold wavelength of sodium, $525\,\text{nm}$, in the theory.
 
 ## fy8-1-L2-11
 **Asked:** the order of magnitude of the photon flow $N$ (photons per second) on one square metre.

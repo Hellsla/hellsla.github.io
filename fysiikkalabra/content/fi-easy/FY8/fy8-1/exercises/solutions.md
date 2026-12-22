@@ -23,7 +23,7 @@ $$. Sitten saadaan $E = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{532 
 &: 1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}} \\
 &\approx 2{,}33\,\text{eV}
 \end{aligned}
-$$. Näkyvän valon fotonien energiat ovat noin $1{,}8$–$3{,}1\,\text{eV}$. Vihreä valo on tämän välin keskellä, joten tulos sopii.
+$$. Näkyvän valon fotonien energiat ovat noin $1{,}7$–$3{,}3\,\text{eV}$. Vihreä valo on tämän välin keskellä, joten tulos sopii.
 
 ## fy8-1-L1-02
 **Annettu:** taajuus $f = 2{,}45\,\text{GHz}$, Planckin vakio $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -64,16 +64,16 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$, joten $E = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{254 \cdot 10^{-9}\,\text{m}} = 7{,}821 \cdot 10^{-19}\,\text{J} = \dfrac{7{,}821 \cdot 10^{-19}}{1{,}602 \cdot 10^{-19}}\,\text{eV} = 4{,}882\,\text{eV}$
 **Vastaus:** $4{,}88\,\text{eV}$. Vastauksessa on kolme merkitsevää numeroa, koska aallonpituudessa $254\,\text{nm}$ on kolme.
-**Järkevyys:** Pyöreillä luvuilla saadaan $E \approx 1240\,\text{eV}\,\text{nm} : 254\,\text{nm} \approx 4{,}9\,\text{eV}$. UV-C-fotonin energia on selvästi suurempi kuin näkyvän valon fotonin energia $1{,}8$–$3{,}1\,\text{eV}$. Juuri siksi UV-C-säteily vaurioittaa mikrobien perimää.
+**Järkevyys:** Pyöreillä luvuilla saadaan $E \approx 1240\,\text{eV}\,\text{nm} : 254\,\text{nm} \approx 4{,}9\,\text{eV}$. UV-C-fotonin energia on selvästi suurempi kuin näkyvän valon fotonin energia $1{,}7$–$3{,}3\,\text{eV}$. Juuri siksi UV-C-säteily vaurioittaa mikrobien perimää.
 
 ## fy8-1-L1-05
-**Annettu:** sinkin irrotustyö $W = 4{,}31\,\text{eV}$, fotonin energia $hf = 5{,}00\,\text{eV}$
+**Annettu:** sinkin irrotustyö $W = 4{,}34\,\text{eV}$, fotonin energia $hf = 5{,}00\,\text{eV}$
 **Kysytty:** irtoavien elektronien suurin liike-energia $E_\text{k,max}$ elektronivoltteina
 **Periaate:** Yksi fotoni luovuttaa koko energiansa yhdelle elektronille. Energia säilyy. Osa energiasta kuluu irrotustyöhön eli elektronin irrottamiseen metallista. Loppu jää elektronin liike-energiaksi. Liike-energia on suurin niillä elektroneilla, jotka eivät menetä energiaa matkalla pintaan.
 **Kaava:** $hf = W + E_\text{k,max}$, joten $E_\text{k,max} = hf - W$
 **Muunnokset:** Ei tarvita, koska kumpikin energia on jo elektronivoltteina.
-**Sijoitus:** $E_\text{k,max} = 5{,}00\,\text{eV} - 4{,}31\,\text{eV} = 0{,}69\,\text{eV}$
-**Vastaus:** $0{,}69\,\text{eV}$. Tulos on annettu sadasosan tarkkuudella, koska kumpikin energia on annettu sadasosan tarkkuudella.
+**Sijoitus:** $E_\text{k,max} = 5{,}00\,\text{eV} - 4{,}34\,\text{eV} = 0{,}66\,\text{eV}$
+**Vastaus:** $0{,}66\,\text{eV}$. Tulos on annettu sadasosan tarkkuudella, koska kumpikin energia on annettu sadasosan tarkkuudella.
 **Järkevyys:** Fotonin energia on suurempi kuin irrotustyö, joten elektroneja irtoaa ja liike-energia on positiivinen. Liike-energia on vain pieni osa fotonin energiasta, koska fotonin energia ylittää irrotustyön vain vähän.
 
 ## fy8-1-L1-06
@@ -84,7 +84,7 @@ $$, joten $E = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{254 \cdot 10^
 Nopeampia elektroneja saisi vain suuremmalla taajuudella eli lyhyemmällä aallonpituudella.
 
 ## fy8-1-L1-07
-**Annettu:** kaliumin irrotustyö $W = 2{,}30\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$, punaisen valon aallonpituus $650\,\text{nm}$
+**Annettu:** kaliumin irrotustyö $W = 2{,}29\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$, punaisen valon aallonpituus $650\,\text{nm}$
 **Kysytty:** a) rajataajuus $f_0$ hertseinä, b) raja-aallonpituus $\lambda_0$ ja se, irrottaako $650\,\text{nm}$:n valo elektroneja
 **Periaate:** Elektroni irtoaa vain, jos fotonin energia on vähintään irrotustyön suuruinen. Rajataajuudella $hf_0 = W$, ja liike-energia on nolla. Aallonpituus saadaan taajuudesta yhtälöllä $c = f\lambda$. Suurempaa aallonpituutta vastaa pienempi fotonin energia.
 **Kaava:** $$\begin{aligned} \text{a)}\ hf_0 &= W \\
@@ -93,23 +93,23 @@ f_0 &= \dfrac{W}{h} \\
 \lambda_0 &= \dfrac{c}{f_0}
 \end{aligned}
 $$
-**Muunnokset:** Irrotustyö jouleiksi: $W = 2{,}30\,\text{eV} = 2{,}30 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 3{,}685 \cdot 10^{-19}\,\text{J}$. Metrit nanometreiksi: $1\,\text{m} = 10^{9}\,\text{nm}$.
-**Sijoitus:** a) $f_0 = \dfrac{3{,}685 \cdot 10^{-19}\,\text{J}}{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 5{,}561 \cdot 10^{14}\,\text{Hz}$; b) $\lambda_0 = \dfrac{2{,}998 \cdot 10^8\,\text{m/s}}{5{,}561 \cdot 10^{14}\,\text{Hz}} = 5{,}391 \cdot 10^{-7}\,\text{m} = 539{,}1\,\text{nm}$
-**Vastaus:** a) $5{,}56 \cdot 10^{14}\,\text{Hz}$. Vastauksessa on kolme merkitsevää numeroa, koska irrotustyössä $2{,}30\,\text{eV}$ on kolme. b) $\lambda_0 = 539\,\text{nm}$. Punaisen valon aallonpituus $650\,\text{nm}$ on suurempi kuin $539\,\text{nm}$. Siksi sen fotonin energia on liian pieni, eikä punainen valo irrota kaliumista elektroneja.
+**Muunnokset:** Irrotustyö jouleiksi: $W = 2{,}29\,\text{eV} = 2{,}29 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 3{,}669 \cdot 10^{-19}\,\text{J}$. Metrit nanometreiksi: $1\,\text{m} = 10^{9}\,\text{nm}$.
+**Sijoitus:** a) $f_0 = \dfrac{3{,}669 \cdot 10^{-19}\,\text{J}}{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 5{,}537 \cdot 10^{14}\,\text{Hz}$; b) $\lambda_0 = \dfrac{2{,}998 \cdot 10^8\,\text{m/s}}{5{,}537 \cdot 10^{14}\,\text{Hz}} = 5{,}4148 \cdot 10^{-7}\,\text{m} = 541{,}48\,\text{nm}$
+**Vastaus:** a) $5{,}54 \cdot 10^{14}\,\text{Hz}$. Vastauksessa on kolme merkitsevää numeroa, koska irrotustyössä $2{,}29\,\text{eV}$ on kolme. b) $\lambda_0 = 541\,\text{nm}$. Punaisen valon aallonpituus $650\,\text{nm}$ on suurempi kuin $541\,\text{nm}$. Siksi sen fotonin energia on liian pieni, eikä punainen valo irrota kaliumista elektroneja.
 **Järkevyys:** Pyöreillä luvuilla $$
 \begin{aligned}
-1240\,\text{eV}\,\text{nm} : 2{,}30\,\text{eV} &\approx 539\,\text{nm}
+1240\,\text{eV}\,\text{nm} : 2{,}29\,\text{eV} &\approx 541\,\text{nm}
 \end{aligned}
 $$, kuten sijoituksessa. Punaisen valon fotonin energia on $$
 \begin{aligned}
 1240\,\text{eV}\,\text{nm} : 650\,\text{nm} &\approx 1{,}91\,\text{eV}
 \end{aligned}
-$$. Se on pienempi kuin $2{,}30\,\text{eV}$. Raja-aallonpituus on lähellä natriumin arvoa $544\,\text{nm}$. Kaliumin irrotustyö on hieman suurempi kuin natriumin. Siksi sen raja-aallonpituuden pitääkin olla hieman lyhyempi.
+$$. Se on pienempi kuin $2{,}29\,\text{eV}$. Raja-aallonpituus on lähellä natriumin arvoa $525\,\text{nm}$. Kaliumin irrotustyö on hieman pienempi kuin natriumin. Siksi sen raja-aallonpituuden pitääkin olla hieman pidempi.
 
 ## fy8-1-L1-08
 **Kysytty:** miksi himmeä ultraviolettivalo irrottaa elektroneja heti mutta kirkas punainen valo ei lainkaan
 **Periaate:** Valo antaa energiansa fotoneina, ja yksi elektroni ottaa vastaan yhden fotonin kokonaan. Elektroni irtoaa, jos fotonin energia $hf$ on vähintään irrotustyön $W$ suuruinen. Valon kirkkaus kertoo vain, kuinka monta fotonia tulee. Se ei kerro, kuinka paljon energiaa yksi fotoni kantaa.
-**Mallivastaus:** Ultraviolettifotonin energia $3{,}40\,\text{eV}$ on suurempi kuin natriumin irrotustyö $2{,}28\,\text{eV}$. Jo yksi fotoni riittää siis irrottamaan elektronin. Siksi elektroneja irtoaa heti, vaikka valo olisi himmeää ja fotoneja tulisi vähän. Punaisen valon fotonin energia $1{,}91\,\text{eV}$ on pienempi kuin irrotustyö. Yksikään fotoni ei siis riitä irrottamaan elektronia. Elektroni ei voi koota energiaa usean fotonin yhteisvaikutuksesta eikä odottamalla.
+**Mallivastaus:** Ultraviolettifotonin energia $3{,}40\,\text{eV}$ on suurempi kuin natriumin irrotustyö $2{,}36\,\text{eV}$. Jo yksi fotoni riittää siis irrottamaan elektronin. Siksi elektroneja irtoaa heti, vaikka valo olisi himmeää ja fotoneja tulisi vähän. Punaisen valon fotonin energia $1{,}91\,\text{eV}$ on pienempi kuin irrotustyö. Yksikään fotoni ei siis riitä irrottamaan elektronia. Elektroni ei voi koota energiaa usean fotonin yhteisvaikutuksesta eikä odottamalla.
 
 Kirkkaampi punainen valo tuo vain lisää fotoneja, joiden energia on liian pieni. Se ei irrota yhtään elektronia.
 
@@ -164,7 +164,7 @@ $$, joten $\lambda_0 = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{3{,}4
 \begin{aligned}
 1240\,\text{eV}\,\text{nm} : 2{,}14\,\text{eV} &\approx 580\,\text{nm}
 \end{aligned}
-$$. Tämä on keltaista valoa. Vihreä ja sininen valo irrottavat siis elektroneja cesiumista, mutta punainen valo ei. Cesiumin irrotustyö on pienempi kuin natriumin $2{,}28\,\text{eV}$. Siksi cesiumin raja-aallonpituuden pitää olla pidempi kuin natriumin $544\,\text{nm}$, ja niin se on.
+$$. Tämä on keltaista valoa. Vihreä ja sininen valo irrottavat siis elektroneja cesiumista, mutta punainen valo ei. Cesiumin irrotustyö on pienempi kuin natriumin $2{,}36\,\text{eV}$. Siksi cesiumin raja-aallonpituuden pitää olla pidempi kuin natriumin $525\,\text{nm}$, ja niin se on.
 
 ## fy8-1-L2-02
 **Annettu:** laserin teho $P = 5{,}0\,\text{mW}$, aallonpituus $\lambda = 650\,\text{nm}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$
@@ -188,7 +188,7 @@ $$, joten $N = \dfrac{5{,}0 \cdot 10^{-3}\,\text{W} \cdot 650 \cdot 10^{-9}\,\te
 **Järkevyys:** Yhden fotonin energia on noin $3 \cdot 10^{-19}\,\text{J}$. Arvio on $5 \cdot 10^{-3}\,\text{J} : (3 \cdot 10^{-19}\,\text{J}) \approx 1{,}7 \cdot 10^{16}$, joten tulos sopii. Yksiköt tarkistetaan näin: $\tfrac{\text{W} \cdot \text{m}}{\text{J}\,\text{s} \cdot \text{m/s}} = \tfrac{\text{J/s}}{\text{J}} = \tfrac{1}{\text{s}}$. Fotoneja on niin paljon, ettei yksittäisiä fotoneja huomaa tavallisessa valossa.
 
 ## fy8-1-L2-03
-**Annettu:** aallonpituus $\lambda = 222\,\text{nm}$, magnesiumin irrotustyö $W = 3{,}68\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
+**Annettu:** aallonpituus $\lambda = 222\,\text{nm}$, magnesiumin irrotustyö $W = 3{,}66\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** irtoavien elektronien suurin liike-energia $E_\text{k,max}$ elektronivoltteina
 **Periaate:** Yksi fotoni luovuttaa energiansa yhdelle elektronille. Energia säilyy: fotonin energiasta kuluu irrotustyö, ja loppu jää liike-energiaksi. Tätä sanotaan valosähköiseksi yhtälöksi. Fotonin energia lasketaan aallonpituudesta.
 **Kaava:** $$\begin{aligned} hf &= W + E_\text{k,max} \\
@@ -204,8 +204,8 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &\cdot 2{,}998 \cdot 10^8\,\text{m/s} \\
 &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
-$$, joten $\dfrac{hc}{\lambda} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{222 \cdot 10^{-9}\,\text{m}} = 8{,}948 \cdot 10^{-19}\,\text{J} = 5{,}586\,\text{eV}$, joten $E_\text{k,max} = 5{,}586\,\text{eV} - 3{,}68\,\text{eV} = 1{,}906\,\text{eV}$
-**Vastaus:** $1{,}91\,\text{eV}$. Tulos on annettu sadasosan tarkkuudella, koska irrotustyö $3{,}68\,\text{eV}$ on annettu sadasosan tarkkuudella.
+$$, joten $\dfrac{hc}{\lambda} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{222 \cdot 10^{-9}\,\text{m}} = 8{,}948 \cdot 10^{-19}\,\text{J} = 5{,}586\,\text{eV}$, joten $E_\text{k,max} = 5{,}586\,\text{eV} - 3{,}66\,\text{eV} = 1{,}926\,\text{eV}$
+**Vastaus:** $1{,}93\,\text{eV}$. Tulos on annettu sadasosan tarkkuudella, koska irrotustyö $3{,}66\,\text{eV}$ on annettu sadasosan tarkkuudella.
 **Järkevyys:** Arvio: $$
 \begin{aligned}
 1240\,\text{eV}\,\text{nm} : 222\,\text{nm} &\approx 5{,}6\,\text{eV}
@@ -213,7 +213,7 @@ $$, joten $\dfrac{hc}{\lambda} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text
 $$, ja $5{,}6\,\text{eV} - 3{,}7\,\text{eV} \approx 1{,}9\,\text{eV}$. Fotonin energia on suurempi kuin irrotustyö, joten elektroneja todella irtoaa.
 
 ## fy8-1-L2-04
-**Annettu:** aallonpituus $\lambda = 300\,\text{nm}$, suurin liike-energia $E_\text{k,max} = 1{,}85\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
+**Annettu:** aallonpituus $\lambda = 300\,\text{nm}$, suurin liike-energia $E_\text{k,max} = 1{,}77\,\text{eV}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** metallin irrotustyö $W$ elektronivoltteina
 **Periaate:** Valosähköinen yhtälö kertoo, että energia säilyy. Fotonin energia on irrotustyön ja suurimman liike-energian summa. Kun fotonin energia ja suurin liike-energia tunnetaan, irrotustyö on niiden erotus.
 **Kaava:** $$\begin{aligned} hf &= W + E_\text{k,max} \\
@@ -229,9 +229,9 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &\cdot 2{,}998 \cdot 10^8\,\text{m/s} \\
 &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
-$$, joten $\dfrac{hc}{\lambda} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{300 \cdot 10^{-9}\,\text{m}} = 6{,}622 \cdot 10^{-19}\,\text{J} = 4{,}133\,\text{eV}$, joten $W = 4{,}133\,\text{eV} - 1{,}85\,\text{eV} = 2{,}283\,\text{eV}$
-**Vastaus:** $2{,}28\,\text{eV}$. Tulos on annettu sadasosan tarkkuudella, koska mitattu liike-energia $1{,}85\,\text{eV}$ on annettu sadasosan tarkkuudella.
-**Järkevyys:** Irrotustyö on positiivinen ja pienempi kuin fotonin energia, kuten pitääkin. Arvo sopii natriumille ($2{,}28\,\text{eV}$), joten metalli voi olla natriumia.
+$$, joten $\dfrac{hc}{\lambda} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{300 \cdot 10^{-9}\,\text{m}} = 6{,}622 \cdot 10^{-19}\,\text{J} = 4{,}133\,\text{eV}$, joten $W = 4{,}133\,\text{eV} - 1{,}77\,\text{eV} = 2{,}363\,\text{eV}$
+**Vastaus:** $2{,}36\,\text{eV}$. Tulos on annettu sadasosan tarkkuudella, koska mitattu liike-energia $1{,}77\,\text{eV}$ on annettu sadasosan tarkkuudella.
+**Järkevyys:** Irrotustyö on positiivinen ja pienempi kuin fotonin energia, kuten pitääkin. Arvo sopii natriumille ($2{,}36\,\text{eV}$), joten metalli voi olla natriumia.
 
 ## fy8-1-L2-05
 **Annettu:** taulukko $(\lambda, U_\text{s})$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $E_\text{k,max} = eU_\text{s}$
@@ -259,7 +259,7 @@ $$. Suora leikkaa taajuusakselin kohdassa $f_0 \approx 5{,}6 \cdot 10^{14}\,\tex
 \begin{aligned}
 1240\,\text{eV}\,\text{nm} : 2{,}34\,\text{eV} &\approx 530\,\text{nm}
 \end{aligned}
-$$. Kaikki mitatut aallonpituudet $365$–$505\,\text{nm}$ ovat sitä lyhyempiä. Siksi estojännitteet ovat positiivisia, kuten taulukossa.
+$$. Kaikki mitatut aallonpituudet $365$–$505\,\text{nm}$ ovat sitä lyhyempiä. Siksi pysäytysjännitteet ovat positiivisia, kuten taulukossa.
 
 ## fy8-1-L2-06
 **Annettu:** taulukko $E_\text{k,A}$ ja $E_\text{k,B}$ taajuuksilla $8{,}0$–$11{,}0 \cdot 10^{14}\,\text{Hz}$
@@ -312,7 +312,7 @@ $$
 $$. Sen itseisarvo on sama kuin $W$, joten opiskelijan lukema $-2{,}1\,\text{eV}$ sopii tähän. Kulmakerroin $4{,}133 \cdot 10^{-15}\,\text{eV/Hz}$ on Planckin vakio $h$ yksikössä $\text{eV}\,\text{s}$, kuten pitääkin. Rajataajuus $5{,}17 \cdot 10^{14}\,\text{Hz}$ on pienempi kuin pienin mitattu taajuus $6{,}5 \cdot 10^{14}\,\text{Hz}$, koska sillä taajuudella elektroneja jo irtosi.
 
 ## fy8-1-L3-01
-**Annettu:** natriumin irrotustyö $W = 2{,}28\,\text{eV}$, aallonpituus $\lambda = 350\,\text{nm}$, elektronin massa $m = 9{,}109 \cdot 10^{-31}\,\text{kg}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
+**Annettu:** natriumin irrotustyö $W = 2{,}36\,\text{eV}$, aallonpituus $\lambda = 350\,\text{nm}$, elektronin massa $m = 9{,}109 \cdot 10^{-31}\,\text{kg}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** nopeimpien elektronien vauhti $v$ yksikössä $\text{m/s}$
 **Periaate:** Nopeimmat elektronit saavat suurimman liike-energian $E_\text{k,max} = hf - W$. Tämä on valosähköinen yhtälö, ja se perustuu energian säilymiseen. Vauhti saadaan liike-energiasta kaavalla $E_\text{k} = \tfrac{1}{2} m v^2$. Kaava pätee, koska vauhti on paljon pienempi kuin valon nopeus. Tämä tarkistetaan lopuksi. Liike-energian pitää olla jouleina, jotta vauhti tulee yksikössä $\text{m/s}$.
 **Kaava:** $$\begin{aligned} hf &= W + E_\text{k,max} \\
@@ -323,7 +323,7 @@ E_\text{k,max} &= hf - W \\
 v &= \sqrt{\dfrac{2E_\text{k,max}}{m}}
 \end{aligned}
 $$
-**Muunnokset:** Aallonpituus metreiksi: $\lambda = 350\,\text{nm} = 350 \cdot 10^{-9}\,\text{m}$. Irrotustyö jouleiksi: $W = 2{,}28\,\text{eV} = 2{,}28 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 3{,}653 \cdot 10^{-19}\,\text{J}$.
+**Muunnokset:** Aallonpituus metreiksi: $\lambda = 350\,\text{nm} = 350 \cdot 10^{-9}\,\text{m}$. Irrotustyö jouleiksi: $W = 2{,}36\,\text{eV} = 2{,}36 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 3{,}781 \cdot 10^{-19}\,\text{J}$.
 **Sijoitus:** $$
 \begin{aligned}
 hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
@@ -334,17 +334,17 @@ $$, joten $$
 \begin{aligned}
 &E_\text{k,max} \\
 &= \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{350 \cdot 10^{-9}\,\text{m}} \\
-&- 3{,}653 \cdot 10^{-19}\,\text{J} \\
+&- 3{,}781 \cdot 10^{-19}\,\text{J} \\
 &= 5{,}676 \cdot 10^{-19}\,\text{J} \\
-&- 3{,}653 \cdot 10^{-19}\,\text{J} \\
-&= 2{,}023 \cdot 10^{-19}\,\text{J}
+&- 3{,}781 \cdot 10^{-19}\,\text{J} \\
+&= 1{,}895 \cdot 10^{-19}\,\text{J}
 \end{aligned}
-$$, joten $v = \sqrt{\dfrac{2 \cdot 2{,}023 \cdot 10^{-19}\,\text{J}}{9{,}109 \cdot 10^{-31}\,\text{kg}}} = 6{,}665 \cdot 10^{5}\,\text{m/s}$
-**Vastaus:** $6{,}66 \cdot 10^{5}\,\text{m/s}$. Vastauksessa on kolme merkitsevää numeroa, koska aallonpituudessa ja irrotustyössä on kolme.
-**Järkevyys:** Vauhti on noin $0{,}2\,\%$ valon nopeudesta, joten kaava $\tfrac{1}{2} m v^2$ on käyttökelpoinen. Liike-energia on $1{,}26\,\text{eV}$. Elektronin vauhti on noin $6 \cdot 10^{5}\,\text{m/s}$, kun sen liike-energia on $1\,\text{eV}$, joten tulos on oikeaa suuruusluokkaa. Yksiköt tarkistetaan näin: $\sqrt{\tfrac{\text{J}}{\text{kg}}} = \sqrt{\tfrac{\text{kg}\,\text{m}^2/\text{s}^2}{\text{kg}}} = \text{m/s}$.
+$$, joten $v = \sqrt{\dfrac{2 \cdot 1{,}895 \cdot 10^{-19}\,\text{J}}{9{,}109 \cdot 10^{-31}\,\text{kg}}} = 6{,}450 \cdot 10^{5}\,\text{m/s}$
+**Vastaus:** $6{,}45 \cdot 10^{5}\,\text{m/s}$. Vastauksessa on kolme merkitsevää numeroa, koska aallonpituudessa ja irrotustyössä on kolme.
+**Järkevyys:** Vauhti on noin $0{,}2\,\%$ valon nopeudesta, joten kaava $\tfrac{1}{2} m v^2$ on käyttökelpoinen. Liike-energia on $1{,}18\,\text{eV}$. Elektronin vauhti on noin $6 \cdot 10^{5}\,\text{m/s}$, kun sen liike-energia on $1\,\text{eV}$, joten tulos on oikeaa suuruusluokkaa. Yksiköt tarkistetaan näin: $\sqrt{\tfrac{\text{J}}{\text{kg}}} = \sqrt{\tfrac{\text{kg}\,\text{m}^2/\text{s}^2}{\text{kg}}} = \text{m/s}$.
 
 ## fy8-1-L3-02
-**Annettu:** irrotustyö $W = 2{,}28\,\text{eV}$, intensiteetti $I = 1{,}0 \cdot 10^{-6}\,\text{W/m}^2$, elektronin keräysala $A = 1{,}0 \cdot 10^{-20}\,\text{m}^2$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$. Oletus: kaikki alalle osuva energia kertyy yhdelle elektronille.
+**Annettu:** irrotustyö $W = 2{,}36\,\text{eV}$, intensiteetti $I = 1{,}0 \cdot 10^{-6}\,\text{W/m}^2$, elektronin keräysala $A = 1{,}0 \cdot 10^{-20}\,\text{m}^2$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$. Oletus: kaikki alalle osuva energia kertyy yhdelle elektronille.
 **Kysytty:** aika $t$, jossa elektroni kerää irrotustyön verran energiaa, vuorokausina
 **Periaate:** Aaltomallissa valon energia jakautuu tasaisesti koko aaltorintamalle. Intensiteetti on teho pinta-alaa kohti. Alalle $A$ tuleva teho on siis $P = IA$. Ajassa $t$ elektroni saa energian $E = Pt = IAt$. Irtoaminen alkaisi, kun $E = W$.
 **Kaava:** $$\begin{aligned} P &= IA \\
@@ -353,9 +353,9 @@ E &= W \\
 t &= \dfrac{W}{IA}
 \end{aligned}
 $$
-**Muunnokset:** Irrotustyö jouleiksi: $W = 2{,}28\,\text{eV} = 2{,}28 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 3{,}653 \cdot 10^{-19}\,\text{J}$. Aika sekunneista vuorokausiksi: $1\,\text{vrk} = 24 \cdot 3600\,\text{s} = 86\,400\,\text{s}$.
-**Sijoitus:** $t = \dfrac{3{,}653 \cdot 10^{-19}\,\text{J}}{1{,}0 \cdot 10^{-6}\,\text{W/m}^2 \cdot 1{,}0 \cdot 10^{-20}\,\text{m}^2} = 3{,}653 \cdot 10^{7}\,\text{s} = \dfrac{3{,}653 \cdot 10^{7}}{86\,400}\,\text{vrk} = 422{,}8\,\text{vrk}$
-**Vastaus:** noin $420\,\text{vrk}$ eli yli vuosi. Vastauksessa on kaksi merkitsevää numeroa, koska intensiteetissä ja pinta-alassa on kaksi.
+**Muunnokset:** Irrotustyö jouleiksi: $W = 2{,}36\,\text{eV} = 2{,}36 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 3{,}781 \cdot 10^{-19}\,\text{J}$. Aika sekunneista vuorokausiksi: $1\,\text{vrk} = 24 \cdot 3600\,\text{s} = 86\,400\,\text{s}$.
+**Sijoitus:** $t = \dfrac{3{,}781 \cdot 10^{-19}\,\text{J}}{1{,}0 \cdot 10^{-6}\,\text{W/m}^2 \cdot 1{,}0 \cdot 10^{-20}\,\text{m}^2} = 3{,}781 \cdot 10^{7}\,\text{s} = \dfrac{3{,}781 \cdot 10^{7}}{86\,400}\,\text{vrk} = 437{,}6\,\text{vrk}$
+**Vastaus:** noin $440\,\text{vrk}$ eli yli vuosi. Vastauksessa on kaksi merkitsevää numeroa, koska intensiteetissä ja pinta-alassa on kaksi.
 **Järkevyys:** Yksiköt tarkistetaan näin: $\tfrac{\text{J}}{\text{W/m}^2 \cdot \text{m}^2} = \tfrac{\text{J}}{\text{J/s}} = \text{s}$. Aaltomallin ennuste on yli vuoden viive. Se on täysin ristiriidassa havainnon kanssa, sillä elektroneja irtoaa heti. Fotonimalli selittää tämän. Himmeässäkin valossa on fotoneja, ja jokainen sinisen valon fotoni, noin $2{,}7\,\text{eV}$, riittää yksinään irrottamaan elektronin.
 
 ## fy8-1-L3-03
@@ -387,12 +387,12 @@ k &= 4{,}133 \cdot 10^{-15}\,\tfrac{\text{eV}}{\text{Hz}} \\
 &\cdot 1{,}602 \cdot 10^{-19}\,\text{J}\,\text{s} \\
 &= 6{,}62 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}
-$$, ja niin se on. Rajataajuus on pienempi kuin kumpikin mittaustaajuus, kuten pitääkin, koska kummallakin taajuudella elektroneja irtosi. Irrotustyö on $W = h f_0 \approx 2{,}3\,\text{eV}$, joten metalli voi olla natriumia.
+$$, ja niin se on. Rajataajuus on pienempi kuin kumpikin mittaustaajuus, kuten pitääkin, koska kummallakin taajuudella elektroneja irtosi. Irrotustyö on $W = h f_0 \approx 2{,}29\,\text{eV}$, joten metalli voi olla kaliumia.
 
 ## fy8-1-L3-04
 **Annettu:** $\lambda = 400\,\text{nm}$, $P_1 = 1{,}0\,\text{mW}$, $P_2 = 2{,}0\,\text{mW}$, kyllästysvirrat taulukosta $I_1 = 0{,}30\,\mu\text{A}$ ja $I_2 = 0{,}60\,\mu\text{A}$, virta on nolla jännitteellä $U = -0{,}80\,\text{V}$ ja sen alapuolella; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
 **Kysytty:** kvanttisaanto $\eta$ eli niiden fotonien osuus, jotka irrottavat elektronin, prosentteina (sekä $U_\text{s}$ ja $W$)
-**Periaate:** Estojännite on pienin vastajännite, jolla virta on nolla. Se pysäyttää nopeimmatkin elektronit: $eU_\text{s} = E_\text{k,max} = hf - W$. Kyllästysvirrassa kaikki irronneet elektronit päätyvät anodille. Elektronien määrä sekunnissa on siis $\tfrac{I}{e}$. Fotonien määrä sekunnissa on teho jaettuna yhden fotonin energialla $\tfrac{hc}{\lambda}$.
+**Periaate:** Pysäytysjännite on pienin vastajännite, jolla virta on nolla. Se pysäyttää nopeimmatkin elektronit: $eU_\text{s} = E_\text{k,max} = hf - W$. Kyllästysvirrassa kaikki irronneet elektronit päätyvät anodille. Elektronien määrä sekunnissa on siis $\tfrac{I}{e}$. Fotonien määrä sekunnissa on teho jaettuna yhden fotonin energialla $\tfrac{hc}{\lambda}$.
 **Kaava:** $$\begin{aligned} hf &= W + E_\text{k,max} \\
 E_\text{k,max} &= eU_\text{s} \\
 E_\text{f} &= hf = \dfrac{hc}{\lambda} \\
@@ -406,15 +406,15 @@ N_\text{e} &= \dfrac{I}{e} \\
 $$
 **Muunnokset:** $\lambda = 400\,\text{nm} = 400 \cdot 10^{-9}\,\text{m}$, $P_1 = 1{,}0 \cdot 10^{-3}\,\text{W}$, $I_1 = 0{,}30\,\mu\text{A} = 0{,}30 \cdot 10^{-6}\,\text{A}$. Energia yksiköstä $\text{J}$ yksikköön $\text{eV}$ jakamalla luvulla $1{,}602 \cdot 10^{-19}$.
 **Sijoitus:** a) $U_\text{s} = 0{,}80\,\text{V}$ ja fotonin energia on $\tfrac{hc}{\lambda} = \tfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{400 \cdot 10^{-9}\,\text{m}} = 4{,}966 \cdot 10^{-19}\,\text{J} = 3{,}100\,\text{eV}$, joten $W = 3{,}100\,\text{eV} - 0{,}80\,\text{eV} = 2{,}30\,\text{eV}$. b) $N_\text{f} = \dfrac{1{,}0 \cdot 10^{-3}\,\text{W}}{4{,}966 \cdot 10^{-19}\,\text{J}} = 2{,}014 \cdot 10^{15}\,\tfrac{1}{\text{s}}$ ja $N_\text{e} = \dfrac{0{,}30 \cdot 10^{-6}\,\text{A}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 1{,}873 \cdot 10^{12}\,\tfrac{1}{\text{s}}$, joten $\eta = \dfrac{1{,}873 \cdot 10^{12}}{2{,}014 \cdot 10^{15}} = 9{,}30 \cdot 10^{-4} = 0{,}0930\,\%$. c) Teholla $P_2$: $N_\text{f} = 4{,}027 \cdot 10^{15}\,\tfrac{1}{\text{s}}$ ja $N_\text{e} = 3{,}745 \cdot 10^{12}\,\tfrac{1}{\text{s}}$, joten $\eta = 0{,}0930\,\%$ myös nyt.
-**Vastaus:** $\eta = 0{,}093\,\%$. Vastauksessa on kaksi merkitsevää numeroa, koska tehossa $1{,}0\,\text{mW}$ ja virrassa $0{,}30\,\mu\text{A}$ on kaksi. Noin yksi fotoni tuhannesta irrottaa elektronin. Lisäksi $U_\text{s} = 0{,}80\,\text{V}$ ja $W = 2{,}30\,\text{eV}$. Estojännite ei muutu, koska yksi elektroni ottaa vastaan yhden fotonin. Sen suurin liike-energia $hf - W$ riippuu vain taajuudesta ja irrotustyöstä.
+**Vastaus:** $\eta = 0{,}093\,\%$. Vastauksessa on kaksi merkitsevää numeroa, koska tehossa $1{,}0\,\text{mW}$ ja virrassa $0{,}30\,\mu\text{A}$ on kaksi. Noin yksi fotoni tuhannesta irrottaa elektronin. Lisäksi $U_\text{s} = 0{,}80\,\text{V}$ ja $W = 2{,}30\,\text{eV}$. Pysäytysjännite ei muutu, koska yksi elektroni ottaa vastaan yhden fotonin. Sen suurin liike-energia $hf - W$ riippuu vain taajuudesta ja irrotustyöstä.
 
 Kaksinkertainen teho tuo kaksi kertaa niin monta fotonia, mutta yhden fotonin energia ei muutu. Irtoavien elektronien määrä ja kyllästysvirta kaksinkertaistuvat. Nopeimpien elektronien liike-energia ei muutu.
 **Järkevyys:** Virtojen suhde $\tfrac{0{,}60\,\mu\text{A}}{0{,}30\,\mu\text{A}} = 2$ on sama kuin tehojen suhde $\tfrac{2{,}0\,\text{mW}}{1{,}0\,\text{mW}} = 2$. Kvanttisaanto on siis sama kummallakin teholla. Elektroneja irtoaa paljon vähemmän kuin fotoneja tulee ($1{,}9 \cdot 10^{12}$ ja $2{,}0 \cdot 10^{15}$ sekunnissa). Se sopii siihen, että useimmat fotonit eivät irrota elektronia, ja $\eta$ on alle $100\,\%$. Irrotustyö $2{,}30\,\text{eV}$ on lähellä natriumin ja kaliumin arvoja.
 
 ## fy8-1-L3-05
-**Annettu:** kaliumin irrotustyö $W = 2{,}30\,\text{eV}$; lähteet A: $470\,\text{nm}$, $4{,}0\,\text{mW}$, B: $620\,\text{nm}$, $8{,}0\,\text{mW}$ ja C: $365\,\text{nm}$, $1{,}0\,\text{mW}$; yksi elektroni tuhatta irrotukseen riittävää fotonia kohti ($\eta = 0{,}10\,\%$); $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
-**Kysytty:** kennon kokonaisvirta $I$ mikroampeereina (sekä lähteet, jotka irrottavat elektroneja, ja estojännite $U_\text{s}$)
-**Periaate:** Lähde irrottaa elektroneja vain, jos sen fotonin energia $\tfrac{hc}{\lambda}$ on vähintään $W$. Teho ei korvaa fotonin energiaa. Irrottavan lähteen fotonien määrä sekunnissa on $N_\text{f} = \tfrac{P\lambda}{hc}$. Elektroneja irtoaa $\eta N_\text{f}$ ja virta on $I = e \eta N_\text{f}$. Eri lähteiden virrat lasketaan yhteen. Estojännite määräytyy suurimmasta liike-energiasta. Sen antaa siis suurin fotonin energia.
+**Annettu:** kaliumin irrotustyö $W = 2{,}29\,\text{eV}$; lähteet A: $470\,\text{nm}$, $4{,}0\,\text{mW}$, B: $620\,\text{nm}$, $8{,}0\,\text{mW}$ ja C: $365\,\text{nm}$, $1{,}0\,\text{mW}$; yksi elektroni tuhatta irrotukseen riittävää fotonia kohti ($\eta = 0{,}10\,\%$); $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
+**Kysytty:** kennon kokonaisvirta $I$ mikroampeereina (sekä lähteet, jotka irrottavat elektroneja, ja pysäytysjännite $U_\text{s}$)
+**Periaate:** Lähde irrottaa elektroneja vain, jos sen fotonin energia $\tfrac{hc}{\lambda}$ on vähintään $W$. Teho ei korvaa fotonin energiaa. Irrottavan lähteen fotonien määrä sekunnissa on $N_\text{f} = \tfrac{P\lambda}{hc}$. Elektroneja irtoaa $\eta N_\text{f}$ ja virta on $I = e \eta N_\text{f}$. Eri lähteiden virrat lasketaan yhteen. Pysäytysjännite määräytyy suurimmasta liike-energiasta. Sen antaa siis suurin fotonin energia.
 **Kaava:** $$\begin{aligned} E_\text{f} &= hf = \dfrac{hc}{\lambda} \\
 P &= N_\text{f}E_\text{f} \\
 N_\text{e} &= \eta N_\text{f} \\
@@ -425,7 +425,7 @@ U_\text{s} &= \dfrac{E_\text{f,max} - W}{e}
 \end{aligned}
 $$
 **Muunnokset:** $\lambda = 470\,\text{nm} = 470 \cdot 10^{-9}\,\text{m}$ jne., $P_\text{A} = 4{,}0\,\text{mW} = 4{,}0 \cdot 10^{-3}\,\text{W}$, $\eta = 0{,}10\,\% = 1{,}0 \cdot 10^{-3}$. Fotonin energia yksiköstä $\text{J}$ yksikköön $\text{eV}$ jakamalla luvulla $1{,}602 \cdot 10^{-19}$.
-**Sijoitus:** a) $E_\text{A} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{470 \cdot 10^{-9}\,\text{m}} = 4{,}227 \cdot 10^{-19}\,\text{J} = 2{,}64\,\text{eV}$, $E_\text{B} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{620 \cdot 10^{-9}\,\text{m}} = 3{,}204 \cdot 10^{-19}\,\text{J} = 2{,}00\,\text{eV}$ ja $E_\text{C} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{365 \cdot 10^{-9}\,\text{m}} = 5{,}443 \cdot 10^{-19}\,\text{J} = 3{,}40\,\text{eV}$. Lähteet A ja C ylittävät arvon $2{,}30\,\text{eV}$, lähde B ei. b) $$
+**Sijoitus:** a) $E_\text{A} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{470 \cdot 10^{-9}\,\text{m}} = 4{,}227 \cdot 10^{-19}\,\text{J} = 2{,}64\,\text{eV}$, $E_\text{B} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{620 \cdot 10^{-9}\,\text{m}} = 3{,}204 \cdot 10^{-19}\,\text{J} = 2{,}00\,\text{eV}$ ja $E_\text{C} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{365 \cdot 10^{-9}\,\text{m}} = 5{,}443 \cdot 10^{-19}\,\text{J} = 3{,}40\,\text{eV}$. Lähteet A ja C ylittävät arvon $2{,}29\,\text{eV}$, lähde B ei. b) $$
 \begin{aligned}
 I_\text{A} &= \dfrac{4{,}0 \cdot 10^{-3}\,\text{W}}{4{,}227 \cdot 10^{-19}\,\text{J}} \\
 &\cdot 1{,}0 \cdot 10^{-3} \\
@@ -439,10 +439,10 @@ I_\text{C} &= \dfrac{1{,}0 \cdot 10^{-3}\,\text{W}}{5{,}443 \cdot 10^{-19}\,\tex
 &\cdot 1{,}602 \cdot 10^{-19}\,\text{C} \\
 &= 2{,}94 \cdot 10^{-7}\,\text{A}
 \end{aligned}
-$$, joten $I = 1{,}516\,\mu\text{A} + 0 + 0{,}294\,\mu\text{A} = 1{,}810\,\mu\text{A}$. c) $U_\text{s} = \dfrac{3{,}397\,\text{eV} - 2{,}30\,\text{eV}}{e} = 1{,}10\,\text{V}$
-**Vastaus:** $I = 1{,}8\,\mu\text{A}$. Vastauksessa on kaksi merkitsevää numeroa, koska tehoissa ja osuudessa $0{,}10\,\%$ on kaksi. Elektroneja irrottavat lähteet A ja C. Estojännite on $1{,}10\,\text{V}$. Punaisen lähteen B fotonin energia $2{,}00\,\text{eV}$ on pienempi kuin irrotustyö. Yksikään sen fotoni ei siis irrota elektronia, vaikka teho on suurin ja fotoneja tulee eniten. Teho kertoo vain fotonien määrän.
+$$, joten $I = 1{,}516\,\mu\text{A} + 0 + 0{,}294\,\mu\text{A} = 1{,}810\,\mu\text{A}$. c) $U_\text{s} = \dfrac{3{,}397\,\text{eV} - 2{,}29\,\text{eV}}{e} = 1{,}11\,\text{V}$
+**Vastaus:** $I = 1{,}8\,\mu\text{A}$. Vastauksessa on kaksi merkitsevää numeroa, koska tehoissa ja osuudessa $0{,}10\,\%$ on kaksi. Elektroneja irrottavat lähteet A ja C. Pysäytysjännite on $1{,}11\,\text{V}$. Punaisen lähteen B fotonin energia $2{,}00\,\text{eV}$ on pienempi kuin irrotustyö. Yksikään sen fotoni ei siis irrota elektronia, vaikka teho on suurin ja fotoneja tulee eniten. Teho kertoo vain fotonien määrän.
 
-Virta syntyy vain fotoneista, joiden energia riittää. Estojännite taas riippuu suurimmasta fotonin energiasta eli ultraviolettilähteestä C.
+Virta syntyy vain fotoneista, joiden energia riittää. Pysäytysjännite taas riippuu suurimmasta fotonin energiasta eli ultraviolettilähteestä C.
 **Järkevyys:** Elektroneja irtoaa yhteensä $\tfrac{1{,}810 \cdot 10^{-6}\,\text{A}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 1{,}13 \cdot 10^{13}$ sekunnissa. Se on $0{,}10\,\%$ lähteiden A ja C fotonien määrästä $$
 \begin{aligned}
 &9{,}46 \cdot 10^{15} + 1{,}84 \cdot 10^{15} \\
@@ -506,7 +506,7 @@ $$. Se on suurempi kuin metallin A irrotustyö $2{,}3\,\text{eV}$, ja B:n suora 
 **Annettu:** simulaatiosta itse tehty lukema. Tässä on siksi ratkaisutapa ja esimerkkilukema 16. marraskuuta 2026: natriumilla elektroneja irtoaa vielä aallonpituudella $538\,\text{nm}$, mutta ei enää aallonpituudella $540\,\text{nm}$. Siis $\lambda_0 \approx 539\,\text{nm}$. Liukusäätimellä tehty lukema voi poiketa muutaman nanometrin. Vakiot $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ ja $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
 **Kysytty:** a) millä aallonpituuksilla elektroneja irtoaa; b) rajataajuus $f_0$ ja fotonin energia $hf_0$ yksikössä $\text{eV}$; c) mitä intensiteetti ja taajuus muuttavat virrassa ja suurimmassa liike-energiassa; d) miksi klassinen aaltomalli ei riitä
 **Periaate:** Valosähköisessä ilmiössä yksi fotoni antaa koko energiansa $hf$ yhdelle elektronille. Elektroni irtoaa vain, jos $hf \geq W$. Irrotustyö $W$ on pienin energia, joka tarvitaan elektronin irrottamiseen. Rajataajuudella $hf_0 = W$. Rajataajuutta vastaava fotonin energia on siis metallin irrotustyö.
-**Kuvaajan lukeminen:** Simulaation virta–jännite-kuvaajassa estojännite on se akun jännite, jolla virta tulee nollaksi. Energiakuvaajassa elektronien suurin liike-energia luetaan pystyakselilta valitulla aallonpituudella tai taajuudella. Rajalla energiakuvaajan suora alkaa vaaka-akselilta: suurin liike-energia on nolla taajuudella $f_0$. Kohdan b) lukema otetaan kuitenkin suoraan liukusäätimestä: pisin aallonpituus, jolla virta on vielä suurempi kuin nolla.
+**Kuvaajan lukeminen:** Simulaation virta–jännite-kuvaajassa pysäytysjännite on se akun jännite, jolla virta tulee nollaksi. Energiakuvaajassa elektronien suurin liike-energia luetaan pystyakselilta valitulla aallonpituudella tai taajuudella. Rajalla energiakuvaajan suora alkaa vaaka-akselilta: suurin liike-energia on nolla taajuudella $f_0$. Kohdan b) lukema otetaan kuitenkin suoraan liukusäätimestä: pisin aallonpituus, jolla virta on vielä suurempi kuin nolla.
 **Mallivastaus a):** Natriumilla elektroneja irtoaa, kun aallonpituus on lyhyempi kuin noin $540\,\text{nm}$. Näin on vihreällä, sinisellä ja violetilla valolla sekä ultraviolettisäteilyllä. Pidemmillä aallonpituuksilla (keltainen, oranssi, punainen) virta on nolla. Näin on, vaikka intensiteetti olisi suurin. Muut metallit tarvitsevat lyhyemmän aallonpituuden. Simulaation mallissa irrotustyö on sinkillä $4{,}3\,\text{eV}$ ja platinalla $6{,}3\,\text{eV}$.
 **Kaava:** $c = f_0\lambda_0$, joten $f_0 = \dfrac{c}{\lambda_0}$. Rajataajuutta vastaava fotonin energia on $E = hf_0$. Elektronivoltteina $E = \dfrac{hf_0}{1\,\text{eV}}$.
 **Muunnokset:** $\lambda_0 = 539\,\text{nm} = 539 \cdot 10^{-9}\,\text{m}$ ja $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$.
@@ -524,14 +524,14 @@ hf_0 &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 5{,}562 \cdot 10^{14}\,
 &= 2{,}30\,\text{eV}
 \end{aligned}$$
 
-**Mallivastaus c):** Kun intensiteettia kasvatetaan ja aallonpituus pysyy samana, virta kasvaa. Fotoneja tulee enemmän, ja useampi elektroni irtoaa. Elektronien suurin liike-energia ei muutu: estojännite pysyy samana. Kun aallonpituutta lyhennetään eli taajuutta kasvatetaan, fotonin energia $hf$ kasvaa. Silloin myös suurin liike-energia $E_\text{k,max} = hf - W$ kasvaa. Intensiteetti ei ole yhtälössä lainkaan.
+**Mallivastaus c):** Kun intensiteettia kasvatetaan ja aallonpituus pysyy samana, virta kasvaa. Fotoneja tulee enemmän, ja useampi elektroni irtoaa. Elektronien suurin liike-energia ei muutu: pysäytysjännite pysyy samana. Kun aallonpituutta lyhennetään eli taajuutta kasvatetaan, fotonin energia $hf$ kasvaa. Silloin myös suurin liike-energia $E_\text{k,max} = hf - W$ kasvaa. Intensiteetti ei ole yhtälössä lainkaan.
 **Mallivastaus d):** Klassisen aaltomallin mukaan valon energia tulisi pinnalle tasaisesti. Kirkkaampi valo antaisi elektroneille enemmän energiaa. Silloin riittävän kirkas valo irrottaisi elektroneja millä tahansa aallonpituudella. Intensiteetin kasvattaminen kasvattaisi myös liike-energiaa. Havainnot ovat toiset: pitkäaaltoinen valo ei irrota elektroneja millään intensiteetillä. Intensiteetti muuttaa vain virtaa, ei suurinta liike-energiaa.
 
 Fotonimallissa energia tulee $hf$:n kokoisina annoksina, ja yksi annos menee yhdelle elektronille. Tästä seuraavat raja $hf \geq W$ ja liike-energian riippuvuus taajuudesta.
 **Vastaus:** $hf_0 \approx 2{,}3\,\text{eV}$. Vastauksessa on kaksi merkitsevää numeroa, koska aallonpituus luetaan liukusäätimestä noin $\pm 10\,\text{nm}$ tarkkuudella. Lukemat $530\,\text{nm}$–$550\,\text{nm}$ antavat $2{,}25\,\text{eV}$–$2{,}34\,\text{eV}$.
 **Järkevyys:** Pikalasku antaa $$\begin{aligned}
 1240\,\text{eV}\,\text{nm} : 539\,\text{nm} &\approx 2{,}3\,\text{eV}
-\end{aligned}$$. Tulos on sama kuin natriumin irrotustyö $2{,}3\,\text{eV}$ simulaation mallissa. Niin pitää olla, koska raja on se taajuus, jolla $hf = W$. Raja on vihreän valon alueella. Samoin on natriumin raja-aallonpituudella $544\,\text{nm}$ teoriassa.
+\end{aligned}$$. Tulos on sama kuin natriumin irrotustyö $2{,}3\,\text{eV}$ simulaation mallissa. Niin pitää olla, koska raja on se taajuus, jolla $hf = W$. Raja on vihreän valon alueella. Samoin on natriumin raja-aallonpituudella $525\,\text{nm}$ teoriassa.
 
 ## fy8-1-L2-11
 **Kysytty:** fotonivirran $N$ (fotonien lukumäärä sekunnissa) suuruusluokka yhdelle neliömetrille.

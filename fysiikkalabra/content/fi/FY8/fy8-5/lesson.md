@@ -1234,7 +1234,7 @@ $$ ja jaetaan se energiaerolla:
 
 <!-- vaihe -->
 
-**Järkevyys.** Aallonpituus on näkyvän valon alueella, ja $656\,\text{nm}$ on vedyn spektrin punainen viiva (luku *Spektrit paljastavat atomin energiatasot*). Fotonin energia $1{,}9\,\text{eV}$ on näkyvän valon fotonien energioiden $1{,}6$–$3{,}3\,\text{eV}$ välissä. Siirtymä $3\text{s} \to 2\text{p}$ antaisi saman viivan, koska alkutilan energia on sama.
+**Järkevyys.** Aallonpituus on näkyvän valon alueella, ja $656\,\text{nm}$ on vedyn spektrin punainen viiva (luku *Spektrit paljastavat atomin energiatasot*). Fotonin energia $1{,}9\,\text{eV}$ on näkyvän valon fotonien energioiden $1{,}7$–$3{,}3\,\text{eV}$ välissä. Siirtymä $3\text{s} \to 2\text{p}$ antaisi saman viivan, koska alkutilan energia on sama.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että orbitaali on rata, jota pitkin elektroni kiertää, tai kuori, jonka sisällä elektroni pysyy. Aaltomallissa elektronilla ei ole rataa, ja orbitaalin raja on sovittu todennäköisyysraja: $90\,\%$:n rajan ulkopuolelta elektroni havaitaan keskimäärin joka kymmenennellä mittauksella. Toinen virhe on ajatella, että pilvi syntyy, koska elektroni kiitää niin nopeasti, että sen rata sumenee kuin pyörivän tuulettimen siivet. Pilvi kuvaa mittaustulosten jakaumaa: yksittäinen mittaus antaa aina yhden pisteen, eikä elektronin paikkaa mittausten välillä voi kuvata reittinä.

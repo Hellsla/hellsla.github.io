@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f2a9c4e680e2ecd6
+CONTENT-HASH: 5a51999700d56c70
 
 ## Blocking
-(none)
 
 ## Polish
-- assets/sims/fy8/fy8-9/sim.js:1069 — koe-2 and koe-3 lock $t$, but *Käynnistä* still runs the clock (unchanged from round 1). Disable the button when `t` is locked, or tell the student not to start the clock.
-- inquiry.json sovitus.solution (Järkevyys) — the net half-count 188 is compared with raw counts that include background (unchanged). Compare with ≈ 193 instead; the result of about 70 s stays.
-- lesson.md:250 — "suurempi kuin 1": at $t = 0$ the ratio is exactly 1, so write "vähintään 1" (unchanged).
-- lessons/FY8/fy8-9/lesson-answers.py:926 — the comment says 0,17750; the value is 0,17754, as in the lesson (unchanged).
+- inquiry.json `sovitus` solution, Sijoitus — 0,69315 : 0,01013 is 68,43, not the printed 68,45, which comes from the unrounded C — write C = 0,010127 1/s in the reading and the substitution; the answer 68,4 s stays.
+- lesson.md, Eksponenttifunktion sovitus — "Todellisessa mittauksessa pisteet eivät ole täsmälleen mallin käyrällä" lacks the guardrail word "yleensä" (fi has it) — "eivät yleensä ole".
 
 ## Checked
-- Delta: simulaatio.calc now says "jokainen vielä hajoamaton ydin hajoaa seuraavassa lyhyessä aikavälissä $\Delta t$ todennäköisyydellä $\lambda \Delta t$, oli se säilynyt kuinka kauan tahansa". This is right. With τ = −(T½/ln 2)·ln u, P(τ > t) = e^{−λt}, so P(t < τ ≤ t+Δt | τ > t) = 1 − e^{−λΔt} ≈ λΔt for small Δt, whatever t is (memoryless). This was my round-1 polish item, and it is fixed.
-- It agrees with the model box (same λ for every nucleus at every moment, independent of age), with the glossary entry *hajoamisvakio*, and with the tarkistus-1 answer ½ (memorylessness).
-- No numbers or symbols changed besides the added condition. The rest of the lesson is as I passed it in round 1 (hash 4f073a8bd2ebc8a4).
-- Hash f2a9c4e680e2ecd6 at start and end.
+- Rechecked the last edits only: mistake values 10,77, 36,06 and 10,02 h are right, and so are the feedbacks for 36,1 and 10,0 and the corrected one for 10,8 (ln 6 / ln 2 = 2,58 half-lives, ln 6 = 1,79); the new lines of lesson-answers.py compute them; the rounding reason is right. The number $e$ and "Neperin luku" are now linked correctly.
+- `siirto` recomputed: ln 6 / ln 2 = 2,585, t = 15,536 h, answer 15,5 h right; at 15,5 h the activity is still 201 MBq, so the limit is kept. Tolerance accepts 15,2–15,8 h. Hints, law, conversion and the 12–18 h check are right.
+- Iodine-131 stop box: 2,459 half-lives, 19,72 d, 18,2 % left; right.
+- Symbols paragraph: A, N and λ were the mass number, neutron number and wavelength in fy8-8, as said.
+- Number e: 2,718, and the two forms of the law are equal with λ = ln 2 / T½.
+- N from mass: 1 g of Co-60 is 1,00·10^22 nuclei; m is said to be the isotope's mass.
+- Worked example 97,65 MBq; λ(Tc-99m) 3,204·10^-5 1/s; error task 6,24·10^10, 31 %; P/Q 43 900 and 1459 half-lives, 97,7 % left.
+- Own least-squares fit of Pa-234m: C = 0,010127, B = 5,54, T½ = 68,45 s; mistake values 98,7 and 71,8 right.
+- Sim's generator run in Node: 1600/792/399/208; 7, 12, 13, 7, 10; 792, 800, 783, 815, 805, as the feedback says. sim.js read, not run in a browser.
+- koe-1 to koe-3 isolate one parameter; each choice item has one correct option. The decay curve in the formula figure follows the law to scale.

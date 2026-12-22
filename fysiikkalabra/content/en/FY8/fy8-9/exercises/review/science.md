@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 98d0abefe74ca1fe
-SCOPE: delta added-exercise from 6208a74f43bed2d5 base 267855b7335a
+CONTENT-HASH: 991f24a84831c6d2
 
 ## Blocking
 
 ## Polish
+- exercises.json fy8-9-L2-11, text — the added formula calls the number of all potassium atoms $N$, while $A = \lambda N$ and the solution use $N$ for the K-40 nuclei only — say that $m$ is the mass of the potassium and that the formula gives the number of potassium atoms, or use another symbol such as $N_\text{K}$.
 
 ## Checked
-- Delta: only fy8-9-L2-11 added (order of magnitude, K-40 activity of the body); the other exercises were not re-reviewed.
-- Physics: N = x·(m/M)·N_A, λ = ln 2/T½ with T½ in seconds, A = λN. This is within the decay law and A = λN of the scope notes. The data are realistic: 0.0117 % abundance, T½ = 1.25e9 a, 140 g of potassium in an adult.
-- Recomputed with my own script: N = 2.523e20, T½ = 3.945e16 s, λ = 1.757e-17 s⁻¹, A = 4.43e3 Bq, so the order of magnitude is 10^4 (mantissa 4.4 ≥ 3). For 100–180 g the activity is 3.17e3–5.70e3 Bq, the same decade. This agrees with the literature value of about 4.4 kBq.
-- Exactly one correct choice. The distractor numbers are right: percent used as a factor gives 4.4e5 (10^6); all potassium radioactive gives 3.8e7 (10^8); T½ in years gives 1.4e11 per year (10^11). "One atom in 8500" checks: 1/1.17e-4 = 8547.
-- Reasons: one correct; each wrong reason's feedback is right, and 1 Bq = 1 s⁻¹ is stated correctly.
-- Solution: symbols first, the year conversion is shown, the substitution carries units, and the reasonableness check is a real one (range and literature value). The head estimate drops the factor 1.17; this is acceptable for an estimate.
-- answers.py `_oom_fy8_9_L2_11` asserts pass (python -I).
-- Hash 98d0abefe74ca1fe at the start and at the end.
+- Hash the same at the start and the end.
+- The added formula, the Avogadro constant and its unit are right and match the solution and the lesson's paragraph on N from mass.
+- L2-11 recomputed: 2.52·10^20 K-40 nuclei, λ = 1.757·10^-17 1/s, A = 4.43·10^3 Bq, so 10^4 Bq with the limit 3 used.
+- The range 100–180 g gives 3.2–5.7 kBq, as stated.
+- Using all the potassium atoms gives 3.8·10^7 Bq, the 10^8 distractor, and its feedback names that error; exactly one correct option.
