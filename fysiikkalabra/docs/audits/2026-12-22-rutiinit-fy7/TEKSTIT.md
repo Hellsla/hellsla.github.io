@@ -111,14 +111,14 @@ Tiedosto on koottu pohjista (`python3 docs/audits/2026-12-22-rutiinit-fy7/teksti
 
 ![etaisyys](../../../assets/pics/fy7/fy7-3-wire-field.webp)
 
-**Esimerkki:** Pitkässä suorassa johtimessa kulkee virta $9{,}48\,\text{A}$. Kuinka kaukana johtimesta magneettivuon tiheys on $44{,}1\,\mu\text{T}$? Vastaa yksikössä $\text{cm}$.
+**Esimerkki:** Pitkässä suorassa johtimessa kulkee virta $9{,}48\,\text{A}$. Kuinka kaukana johtimesta johtimen aiheuttama magneettivuon tiheys on $44{,}1\,\mu\text{T}$? Vastaa yksikössä $\text{cm}$.
 
 **Vastaus:** 4,30 (yksikkö: cm)
 
 **Suomi** (Suoran johtimen magneettikenttä)
 
 - Tilanne (kaapeli): Pitkässä suorassa johtimessa kulkee virta ${{i}}\,\text{A}$.
-- Kysymys: Kuinka kaukana johtimesta magneettivuon tiheys on ${{B}}\,\mu\text{T}$? Vastaa yksikössä $\text{cm}$.
+- Kysymys: Kuinka kaukana johtimesta johtimen aiheuttama magneettivuon tiheys on ${{B}}\,\mu\text{T}$? Vastaa yksikössä $\text{cm}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $I={{i}}\,\text{A}$, $B={{B}}\,\mu\text{T}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Kysytty: etäisyys $r$.
 - Ratkaisu 2: **Periaate.** Suoran virtajohtimen ympärille syntyy magneettikenttä, jonka voimakkuus pienenee etäisyyden kasvaessa.
 - Ratkaisu 3: **Kaava.** $B=\dfrac{\mu_0 I}{2\pi r}\;\Rightarrow\; r=\dfrac{\mu_0 I}{2\pi B}$
@@ -146,7 +146,7 @@ Tiedosto on koottu pohjista (`python3 docs/audits/2026-12-22-rutiinit-fy7/teksti
 **Selkosuomi** (Suoran johtimen magneettikenttä)
 
 - Tilanne (kaapeli): Pitkässä suorassa johtimessa kulkee virta ${{i}}\,\text{A}$.
-- Kysymys: Kuinka kaukana johtimesta magneettivuon tiheys on ${{B}}\,\mu\text{T}$? Vastaa yksikössä $\text{cm}$.
+- Kysymys: Kuinka kaukana johtimesta johtimen aiheuttama magneettivuon tiheys on ${{B}}\,\mu\text{T}$? Vastaa yksikössä $\text{cm}$.
 - Ratkaisu 1: **Annettu ja kysytty.** Annettu: $I={{i}}\,\text{A}$, $B={{B}}\,\mu\text{T}$, $\mu_0=4\pi\cdot10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$. Kysytty: etäisyys $r$.
 - Ratkaisu 2: **Periaate.** Sähkövirta tekee johtimen ympärille magneettikentän. Kenttä heikkenee, kun etäisyys kasvaa.
 - Ratkaisu 3: **Kaava.** $B=\dfrac{\mu_0 I}{2\pi r}\;\Rightarrow\; r=\dfrac{\mu_0 I}{2\pi B}$
