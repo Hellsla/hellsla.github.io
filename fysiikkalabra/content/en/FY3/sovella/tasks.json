@@ -4,6 +4,7 @@
     {
       "id": "fy3-s1",
       "title": "Solar collector",
+      "rasti": true,
       "source": "example",
       "source_note": "The data is calculated from a model and rounded as in a measurement. It is not the result of a real measurement.",
       "text": "Students built a solar collector: a shallow black box with a glass plate on top. The box contains $4.00\\,\\text{kg}$ of water. The collector is turned towards the Sun. According to the meter, the power of the solar radiation is $800\\,\\text{W/m}^2$, that is, $800\\,\\text{W}$ for every square metre perpendicular to the direction of the Sun, and the area of the collector in this direction is $0.50\\,\\text{m}^2$. The water is stirred all the time, and its temperature is measured every $5\\,\\text{min}$. The air temperature is $20.0\\,{}^\\circ\\text{C}$.\n\n| $t\\ (\\text{min})$ | $T\\ ({}^\\circ\\text{C})$ |\n|---|---|\n| $0$ | $20.0$ |\n| $5$ | $24.1$ |\n| $10$ | $28.0$ |\n| $15$ | $31.6$ |\n| $20$ | $35.0$ |\n| $25$ | $38.0$ |\n| $30$ | $40.9$ |\n| $35$ | $43.8$ |\n| $40$ | $46.2$ |\n| $45$ | $48.5$ |\n| $50$ | $50.7$ |\n| $55$ | $52.8$ |\n| $60$ | $54.7$ |",
@@ -41,12 +42,13 @@
           },
           "criteria": [
             {
-              "text": "Determines the rate of warming from the start of the measurement and justifies it: when the water is at air temperature, almost no heat is transferred to the surroundings.",
+              "text": "I determined the warming rate from the start of the measurement and wrote that water at air temperature transfers almost no heat to the surroundings.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "key": "graph_read",
+              "text": "I read the slope at the start visibly from the graph, using a tangent or the first points.",
+              "tag": "graph",
               "points": 1,
               "detail": "The slope at the start from the tangent or the first points, about $0.8\\text{–}0.9\\,\\text{K/min}$."
             },
@@ -74,12 +76,13 @@
           },
           "criteria": [
             {
-              "text": "Calculates the radiation power arriving at the collector, $$\\begin{aligned} &800\\,\\text{W/m}^2 \\cdot 0.50\\,\\text{m}^2 \\\\ &= 400\\,\\text{W} \\end{aligned}$$, and the efficiency as the ratio of useful power to incoming power.",
+              "text": "I calculated the radiation power entering the collector, $800\\,\\text{W/m}^2 \\cdot 0.50\\,\\text{m}^2 = 400\\,\\text{W}$, and divided the useful power by it.",
               "tag": "math",
               "points": 1
             },
             {
-              "key": "units_precision",
+              "text": "I gave the efficiency without a unit or as a percentage and rounded it to the precision of the data.",
+              "tag": "math",
               "points": 1,
               "detail": "$\\eta \\approx 0.59$, that is, about $60\\,\\%$ (using the result of part b)"
             }
@@ -97,22 +100,23 @@
           },
           "criteria": [
             {
-              "text": "Explains that the greater the temperature difference between the water and the air, the more heat is conducted and radiated to the surroundings.",
+              "text": "I wrote that the larger the temperature difference between the water and the air, the more heat is transferred to the surroundings.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Concludes that the power left for the water decreases, so the temperature rises more and more slowly.",
+              "text": "I wrote that the power that stays in the water decreases, so the temperature rises more and more slowly.",
               "tag": "concept",
               "points": 1
             },
             {
-              "key": "graph_read",
+              "text": "I read the slope at $50\\,\\text{min}$ visibly from the graph, from two points far apart on a tangent or helper line.",
+              "tag": "graph",
               "points": 1,
               "detail": "The slope at $50\\,\\text{min}$, about $0.42\\,\\text{K/min}$."
             },
             {
-              "text": "Calculates the loss as the difference between the power received from the Sun and the power left for the water, about $120\\,\\text{W}$.",
+              "text": "I calculated the loss as the difference between the power received from the sun and the power that stays in the water, and got about $120\\,\\text{W}$.",
               "tag": "math",
               "points": 1
             }
@@ -125,12 +129,12 @@
           "text": "Evaluate two assumptions you used in parts b–d. In which direction does each one affect the results?",
           "criteria": [
             {
-              "text": "Names the first assumption of the measurement or the model and justifies in which direction it changes the result.",
+              "text": "I named one assumption of the measurement or the model and wrote which way it shifts the result and why.",
               "tag": "experiment",
               "points": 1
             },
             {
-              "text": "Names the second assumption and justifies in which direction it changes the result.",
+              "text": "I named a second assumption and wrote which way it shifts the result and why.",
               "tag": "experiment",
               "points": 1
             }
@@ -148,6 +152,7 @@
     {
       "id": "fy3-s2",
       "title": "Pressure cooker",
+      "rasti": true,
       "source_note": "The values in the table are measured boiling temperatures of water from data books, rounded.",
       "text": "The lid of a pressure cooker closes tightly. When the water heats up, the pressure in the cooker rises until the valve starts to let steam out. The valve keeps the pressure in the cooker $80\\,\\text{kPa}$ higher than the outside air pressure of $101\\,\\text{kPa}$. The air left the cooker with the steam during heating, so there is only water vapour under the lid.\n\n| $p\\ (\\text{kPa})$ | $T_\\text{b}\\ ({}^\\circ\\text{C})$ |\n|---|---|\n| $70.2$ | $90$ |\n| $84.6$ | $95$ |\n| $101.3$ | $100$ |\n| $120.9$ | $105$ |\n| $143.4$ | $110$ |\n| $169.2$ | $115$ |\n| $198.7$ | $120$ |\n| $232.3$ | $125$ |\n\nThe table gives the boiling temperature $T_\\text{b}$ of water at different pressures $p$.",
       "parts": [
@@ -163,12 +168,12 @@
           },
           "criteria": [
             {
-              "text": "Uses the total pressure in the cooker, $101\\,\\text{kPa} + 80\\,\\text{kPa} = 181\\,\\text{kPa}$, and not just the gauge pressure.",
+              "text": "I used the total pressure in the pot, $101\\,\\text{kPa} + 80\\,\\text{kPa} = 181\\,\\text{kPa}$, not just the gauge pressure.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "Reads the boiling temperature by interpolating between two values in the table or from a graph drawn from the table.",
+              "text": "I read the boiling temperature by interpolating between two table values or from a graph I drew from the table.",
               "tag": "graph",
               "points": 1
             },
@@ -186,17 +191,17 @@
           "text": "Explain why water boils at a higher temperature in a pressure cooker than in an open pot, and why food cooks faster in it.",
           "criteria": [
             {
-              "text": "Links the boiling temperature to pressure: according to the table, at a higher pressure water boils at a higher temperature.",
+              "text": "I wrote that, according to the table, water boils at a higher temperature when the pressure is higher.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains why pressure matters, for example with the particle model: a vapour bubble stays open only if the pressure of its vapour is equal to the surrounding pressure, and the vapour pressure increases with temperature.",
+              "text": "I wrote why the pressure matters, for example: a vapour bubble stays open only if its vapour pressure equals the surrounding pressure, and vapour pressure rises with temperature.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Explains the faster cooking by the higher temperature: heat moves into the food faster and the cooking proceeds faster.",
+              "text": "I wrote that the food cooks faster because at a higher temperature heat is transferred into it faster.",
               "tag": "communication",
               "points": 1
             }
@@ -214,7 +219,7 @@
           },
           "criteria": [
             {
-              "text": "Justifies that the pressure and temperature stay constant and the potatoes are already at the temperature of the cooker, so the energy transferred to the contents of the cooker is used to vaporise water.",
+              "text": "I wrote that the pressure and temperature stay constant and the potatoes are already at the pot's temperature, so the energy transferred to the contents vaporises water.",
               "tag": "transfer",
               "points": 1
             },
@@ -247,17 +252,17 @@
           },
           "criteria": [
             {
-              "text": "The pressure drops to the outside air pressure, so the boiling temperature drops to $100\\,{}^\\circ\\text{C}$.",
+              "text": "I wrote that the pressure drops to atmospheric pressure, so the boiling temperature drops to $100\\,{}^\\circ\\text{C}$.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "The water is hotter than its boiling temperature, so it boils violently until it has cooled to $100\\,{}^\\circ\\text{C}$.",
+              "text": "I wrote that the water is now hotter than its boiling temperature, so it boils violently until it has cooled to $100\\,{}^\\circ\\text{C}$.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Conservation of energy: the heat released as the water cools vaporises part of the water, $c m \\Delta T = r m_\\text{v}$.",
+              "text": "I wrote the energy conservation equation $cm\\Delta T = rm_\\text{h}$: the heat released as the water cools vaporises part of it.",
               "tag": "transfer",
               "points": 1
             },
@@ -267,7 +272,7 @@
               "detail": "$\\dfrac{m_\\text{v}}{m} \\approx 0.03$, that is, about $3\\,\\%$"
             },
             {
-              "text": "Names the danger (steam and splashing boiling water burn) or an assumption of the calculation (the heat of the potatoes and the cooker is left out).",
+              "text": "I named the hazard (steam and splashing boiling water burn) or an assumption of the calculation (the heat of the potatoes and pot is left out).",
               "tag": "communication",
               "points": 1
             }
@@ -285,6 +290,7 @@
     {
       "id": "fy3-s3",
       "title": "Diving",
+      "rasti": true,
       "text": "A diver is at a depth of $15.0\\,\\text{m}$ in a lake. There the temperature of the water is $6.0\\,{}^\\circ\\text{C}$, and at the surface it is $20.0\\,{}^\\circ\\text{C}$. The atmospheric pressure is $101\\,\\text{kPa}$. The diver breathes from a tank through a regulator: the regulator supplies air at the same pressure as in the surrounding water.",
       "parts": [
         {
@@ -299,12 +305,12 @@
           },
           "criteria": [
             {
-              "text": "Justifies the model: the amount of air in the bubble stays the same, and the bubble is at the temperature of the surrounding water, so $\\dfrac{pV}{T}$ stays constant.",
+              "text": "I wrote that the amount of air in the bubble stays the same and the bubble is at the water's temperature, so $\\dfrac{pV}{T}$ stays constant.",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "Calculates the pressure at depth: $p = p_0 + \\rho g h \\approx 248\\,\\text{kPa}$.",
+              "text": "I calculated the pressure at depth: $p = p_0 + \\rho g h \\approx 248\\,\\text{kPa}$.",
               "tag": "math",
               "points": 1
             },
@@ -332,7 +338,7 @@
           },
           "criteria": [
             {
-              "text": "Chooses a constant temperature and justifies it: the air in the lungs is at body temperature regardless of depth.",
+              "text": "I used a constant temperature and wrote that the air in the lungs is at body temperature at any depth.",
               "tag": "transfer",
               "points": 1
             },
@@ -342,7 +348,7 @@
               "detail": "$V_2 = 6.0\\,\\textsf{l} \\cdot \\dfrac{248\\,\\text{kPa}}{101\\,\\text{kPa}} \\approx 15\\,\\textsf{l}$"
             },
             {
-              "text": "Explains the danger: the lungs cannot expand this much, so the air damages them; while rising you breathe normally and never hold your breath, so that the expanding air can escape from the lungs.",
+              "text": "I wrote that the lungs cannot expand this much and the air damages them, so on the way up you breathe normally and never hold your breath.",
               "tag": "communication",
               "points": 1
             }
@@ -360,17 +366,17 @@
           },
           "criteria": [
             {
-              "text": "Uses the given assumption: when the temperature is the same, the amount of air is proportional to the product of pressure and volume (Boyle's law).",
+              "text": "I wrote that at the same temperature the amount of air is proportional to the product of pressure and volume (Boyle's law).",
               "tag": "transfer",
               "points": 1
             },
             {
-              "text": "Uses total pressures or justifies why the difference of the gauge pressures, $150\\,\\text{bar}$, is the same as the difference of the total pressures.",
+              "text": "I used total pressures, or wrote why the difference of the gauge pressures, $150\\,\\text{bar}$, equals the difference of the total pressures.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Calculates the volume of usable air at the pressure of the depth, about $725\\,\\textsf{l}$.",
+              "text": "I calculated the volume of usable air at the pressure of that depth and got about $725\\,\\textsf{l}$.",
               "tag": "math",
               "points": 1
             },

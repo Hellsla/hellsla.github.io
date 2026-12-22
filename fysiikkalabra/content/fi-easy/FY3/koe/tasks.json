@@ -198,6 +198,7 @@
   {
    "id": "fy3-k2",
    "title": "Ilmapatsas lasiputkessa",
+   "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi. Ne eivät ole oikean mittauksen tuloksia.",
    "text": "Kapean lasiputken alapää on suljettu. Putkessa on ilmaa, ja ilman yläpuolella on lyhyt öljytulppa. Tulppa pääsee liikkumaan putkessa vapaasti, ja putken yläpää on auki. Putki on pystyssä vesihauteessa. Opiskelijat lämmittivät vesihaudetta ja lukivat putken vieressä olevasta viivaimesta ilmapatsaan pituuden $L$. Pituus mitataan putken suljetusta päästä tulpan alareunaan. Kunkin pituuden lukeman epävarmuus on $0{,}5\\,\\text{mm}$.\n\n| $\\theta\\ ({}^\\circ\\text{C})$ | $L\\ (\\text{mm})$ |\n|---|---|\n| $5$ | $59{,}0$ |\n| $20$ | $62{,}5$ |\n| $35$ | $65{,}5$ |\n| $50$ | $68{,}5$ |\n| $65$ | $72{,}0$ |\n| $80$ | $75{,}0$ |",
@@ -219,11 +220,16 @@
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "Suora kulkee pisteiden joukon keskeltä koko mittausalueella."
+       "points": 1,
+       "detail": "Pisteisiin on sovitettu yksi suora viivaimella."
       },
       {
-       "text": "Suora on jatkettu näkyvästi mittausalueen ulkopuolelle pituuteen nolla asti.",
+       "text": "Piirsin suoran niin, että se kulkee pisteiden keskeltä koko mittausalueella.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Jatkoin suoraa näkyvästi mittausalueen ulkopuolelle pituuteen nolla asti.",
        "tag": "graph",
        "points": 1
       }
@@ -241,12 +247,13 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "Luin suoralta kulmakertoimen kahdesta kaukana olevasta pisteestä tai vaaka-akselin leikkauskohdan jatketulta suoralta.",
+       "tag": "graph",
        "points": 1,
        "detail": "Kulmakerroin luetaan suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan. Vaihtoehtoisesti suoran ja vaaka-akselin leikkauskohta luetaan jatketulta suoralta."
       },
       {
-       "text": "Käyttää ehtoa, että absoluuttisessa nollapisteessä ilmapatsaan pituus olisi nolla: $\\theta_0 = -\\tfrac{L(0)}{k}$.",
+       "text": "Käytin ehtoa, että absoluuttisessa nollapisteessä ilmapatsaan pituus olisi nolla: $\\theta_0 = -\\tfrac{L(0)}{k}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -268,12 +275,12 @@
      "text": "Miksi ilmapatsaan pituus kasvaa tasaisesti, kun lämpötila kasvaa? Mitä oletetaan, kun suoraa jatketaan pituuteen nolla asti?",
      "criteria": [
       {
-       "text": "Toteaa, että tulppa liikkuu vapaasti, joten ilman paine pysyy vakiona. Paine on ulkoilman paine ja tulpan pieni lisäpaine.",
+       "text": "Kirjoitin, että tulppa liikkuu vapaasti. Siksi ilman paine ei muutu (ulkoilman paine ja tulpan pieni lisäpaine).",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Putken poikkipinta-ala on vakio, joten tilavuus $V = AL$ on verrannollinen pituuteen. Vakiopaineessa ideaalikaasun tilavuus on verrannollinen absoluuttiseen lämpötilaan.",
+       "text": "Kirjoitin, että putken poikkipinta-ala on sama, joten $V = AL$ on verrannollinen pituuteen. Vakiopaineessa ideaalikaasun tilavuus on verrannollinen absoluuttiseen lämpötilaan.",
        "tag": "concept",
        "points": 1
       },
@@ -296,7 +303,7 @@
      },
      "criteria": [
       {
-       "text": "Toteaa, että suoran kulmakerroin ei muutu, mutta pituus lämpötilassa $0\\,{}^\\circ\\text{C}$ kasvaa $2{,}0\\,\\text{mm}$.",
+       "text": "Kirjoitin, että suoran kulmakerroin ei muutu. Pituus lämpötilassa $0\\,{}^\\circ\\text{C}$ kasvaa $2{,}0\\,\\text{mm}$.",
        "tag": "graph",
        "points": 1
       },
@@ -306,9 +313,10 @@
        "detail": "$\\theta_0 = -\\tfrac{60{,}0\\,\\text{mm}}{0{,}2125\\,\\text{mm}/{}^\\circ\\text{C}} \\approx -282\\,{}^\\circ\\text{C}$."
       },
       {
-       "text": "Nimeää virheen systemaattiseksi (se siirtää kaikkia lukemia samaan suuntaan). Toteaa, että jo $2\\,\\text{mm}$:n siirtymä muuttaa tulosta noin $10\\,{}^\\circ\\text{C}$, koska suora jatketaan kauas mittausalueen ulkopuolelle.",
+       "text": "Kirjoitin, että virhe on systemaattinen. Jo $2\\,\\text{mm}$:n siirtymä muuttaa tulosta noin $9\\,{}^\\circ\\text{C}$, koska suora jatketaan kauas mittausalueen ulkopuolelle.",
        "tag": "experiment",
-       "points": 1
+       "points": 1,
+       "detail": "Myös pyöristetty arvo, noin $10\\,{}^\\circ\\text{C}$, hyväksytään."
       }
      ]
     }
@@ -329,6 +337,7 @@
   {
    "id": "fy3-k3",
    "title": "Mäntä ja punnus",
+   "rasti": true,
    "source": "example",
    "text": "Pystysuoran sylinterin sisällä on ilmaa kevyesti liikkuvan männän alla. Männän päällä on punnus. Männän ja punnuksen yhteismassa on $12{,}0\\,\\text{kg}$, ja männän pinta-ala on $40{,}0\\,\\text{cm}^2$. Ulkoilman paine on $101\\,\\text{kPa}$. Aluksi ilman lämpötila on $20{,}0\\,{}^\\circ\\text{C}$, ja ilmapatsaan korkeus männän alla on $25{,}0\\,\\text{cm}$. Sylinteri lasketaan kuumaan vesihauteeseen, ja ilma lämpenee hitaasti lämpötilaan $80{,}0\\,{}^\\circ\\text{C}$. Kitka on merkityksetön eli niin pieni, ettei se vaikuta. Käytä arvoja $g = 9{,}81\\,\\text{m/s}^2$ ja $R = 8{,}314\\,\\tfrac{\\text{J}}{\\text{mol} \\cdot \\text{K}}$.",
    "parts": [
@@ -353,9 +362,14 @@
      ],
      "criteria": [
       {
-       "text": "Laskee painon $G = mg$ ja sen aiheuttaman paineen $\\tfrac{G}{A} \\approx 29{,}4\\,\\text{kPa}$. Lisää siihen ulkoilman paineen.",
+       "text": "Laskin männän ja punnuksen painon $G = mg$. Laskin sen aiheuttaman paineen $\\tfrac{G}{A} \\approx 29{,}4\\,\\text{kPa}$.",
        "tag": "math",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Lisäsin tähän paineeseen ulkoilman paineen.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "equation",
@@ -363,9 +377,14 @@
        "detail": "Ratkaisee yhtälöstä $pV = nRT$ ainemäärän $n = \\tfrac{pV}{RT}$, kun $V = Ah$."
       },
       {
+       "text": "Muunsin pinta-alan neliömetreiksi ($40{,}0\\,\\text{cm}^2 = 4{,}00 \\cdot 10^{-3}\\,\\text{m}^2$) ja lämpötilan kelvineiksi.",
+       "tag": "math",
+       "points": 1
+      },
+      {
        "key": "units_precision",
-       "points": 2,
-       "detail": "$40{,}0\\,\\text{cm}^2 = 4{,}00 \\cdot 10^{-3}\\,\\text{m}^2$ ja $T$ on kelvineinä. Tulokset ovat $p \\approx 130\\,\\text{kPa}$ ja $n \\approx 0{,}0535\\,\\text{mol}$."
+       "points": 1,
+       "detail": "$p \\approx 130\\,\\text{kPa}$ ja $n \\approx 0{,}0535\\,\\text{mol}$."
       }
      ]
     },
@@ -381,7 +400,7 @@
      },
      "criteria": [
       {
-       "text": "Toteaa, että paine pysyy vakiona, koska männän ja punnuksen paino ja ulkoilman paine eivät muutu.",
+       "text": "Kirjoitin, että paine ei muutu, koska männän ja punnuksen paino ja ulkoilman paine eivät muutu.",
        "tag": "concept",
        "points": 1
       },
@@ -451,7 +470,7 @@
        "detail": "$\\Delta U \\approx 66\\,\\text{J}$."
       },
       {
-       "text": "Selittää, että osa saadusta energiasta siirtyi työnä ympäristöön. Ilma nosti mäntää ja punnusta ja työnsi ulkoilmaa. Vain loppu energiasta kasvatti ilman sisäenergiaa ja lämpötilaa.",
+       "text": "Kirjoitin, että osa lämmöstä siirtyi työnä ympäristöön: ilma nosti mäntää ja punnusta ja työnsi ulkoilmaa. Vain loput kasvatti ilman sisäenergiaa ja lämpötilaa.",
        "tag": "communication",
        "points": 1
       }
@@ -475,6 +494,7 @@
   {
    "id": "fy3-k4",
    "title": "Lumesta juomavettä",
+   "rasti": true,
    "source": "example",
    "source_note": "Tilanne ja punnitustulokset on keksitty esimerkiksi. Ainevakiot ovat tavallisia taulukkoarvoja.",
    "text": "Talviretkellä juomavesi tehdään lumesta. Retkeilijä panee kattilaan $1{,}20\\,\\text{kg}$ lunta, jonka lämpötila on $-8{,}0\\,{}^\\circ\\text{C}$. Hän lämmittää lunta retkikeittimellä, kunnes vesi kiehuu lämpötilassa $100\\,{}^\\circ\\text{C}$. Hän punnitsee keittimen kaasusäiliön ennen lämmitystä ja sen jälkeen. Lukemat ovat $352\\,\\text{g}$ ja $310\\,\\text{g}$. Jään ominaislämpökapasiteetti on $2{,}09\\,\\tfrac{\\text{kJ}}{\\text{kg} \\cdot \\text{K}}$, jään ominaissulamislämpö $333\\,\\tfrac{\\text{kJ}}{\\text{kg}}$, veden ominaislämpökapasiteetti $4{,}19\\,\\tfrac{\\text{kJ}}{\\text{kg} \\cdot \\text{K}}$ ja kaasun lämpöarvo $46\\,\\tfrac{\\text{MJ}}{\\text{kg}}$.",
@@ -491,14 +511,19 @@
      },
      "criteria": [
       {
-       "text": "Tunnistaa kolme vaihetta: lumi lämpenee $0\\,{}^\\circ\\text{C}$:een, lumi sulaa ja vesi lämpenee $100\\,{}^\\circ\\text{C}$:een.",
+       "text": "Otin laskuun kaksi lämpenemistä: lumi lämpenee $0\\,{}^\\circ\\text{C}$:een ja sulamisvesi $100\\,{}^\\circ\\text{C}$:een.",
        "tag": "transfer",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Otin laskuun myös sulamisen omana vaiheena. Sulamisen aikana lämpötila ei muutu.",
+       "tag": "transfer",
+       "points": 1
       },
       {
        "key": "equation",
        "points": 1,
-       "detail": "$Q = c_\\text{j}m\\,\\Delta T_1 + sm + c_\\text{v}m\\,\\Delta T_2$."
+       "detail": "$$\\begin{aligned} &Q = c_\\text{j}m\\,\\Delta T_1 + sm \\\\ &\\quad + c_\\text{v}m\\,\\Delta T_2 \\end{aligned}$$"
       },
       {
        "key": "calculation",
@@ -539,7 +564,8 @@
        "detail": "$\\eta \\approx 48\\,\\%$."
       },
       {
-       "key": "reasonableness",
+       "text": "Kirjoitin, mihin loput energiasta meni, esimerkiksi kattilan ja ilman lämmittämiseen.",
+       "tag": "math",
        "points": 1,
        "detail": "Loput energiasta lämmitti kattilaa ja ympäröivää ilmaa. Pakkasessa ja tuulessa häviöt ovat suuria."
       }
@@ -567,11 +593,16 @@
      "criteria": [
       {
        "key": "uncertainty",
-       "points": 2,
-       "detail": "Palaneen kaasun massan epävarmuus on kahden lukeman epävarmuuksien summa $2\\,\\text{g}$. Siksi massa on $40$–$44\\,\\text{g}$ ja hyötysuhde noin $46$–$50\\,\\%$."
+       "points": 1,
+       "detail": "Palaneen kaasun massan epävarmuus on kahden lukeman epävarmuuksien summa $2\\,\\text{g}$, joten massa on $40$–$44\\,\\text{g}$."
       },
       {
-       "text": "Ilmoittaa tuloksen muodossa $\\eta \\approx (48 \\pm 2)\\,\\%$.",
+       "text": "Laskin hyötysuhteen pienimmällä ja suurimmalla massalla. Sain noin $46$–$50\\,\\%$.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "Annoin tuloksen muodossa $\\eta \\approx (48 \\pm 2)\\,\\%$.",
        "tag": "math",
        "points": 1
       }
@@ -584,17 +615,17 @@
      "text": "Selitä, miksi lumen syöminen janoon on talviretkellä huono ajatus. Arvioi myös, kuinka paljon energiaa elimistö kuluttaa, kun se lämmittää ja sulattaa $0{,}50\\,\\text{kg}$ lunta ja lämmittää syntyneen veden ruumiinlämpöön $37\\,{}^\\circ\\text{C}$. Lumen lämpötila on $-8{,}0\\,{}^\\circ\\text{C}$.",
      "criteria": [
       {
-       "text": "Elimistön pitää antaa energiaa, joka lämmittää lumen, sulattaa sen ja lämmittää veden ruumiinlämpöön.",
+       "text": "Kirjoitin, että keho antaa energian: lumi lämpenee ja sulaa, ja vesi lämpenee ruumiinlämpöiseksi.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Sulaminen vaatii näistä vaiheista eniten energiaa, vaikka lumen lämpötila ei muutu sulamisen aikana.",
+       "text": "Kirjoitin, että sulaminen vaatii eniten energiaa, vaikka lumen lämpötila ei silloin muutu.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Arvioi energian noin $250\\,\\text{kJ}$. Toteaa, että keho jäähtyy ja kuluttaa energiaa, jota se tarvitsee pakkasessa lämpimänä pysymiseen.",
+       "text": "Sain energiaksi noin $250\\,\\text{kJ}$. Kirjoitin, että keho jäähtyy ja kuluttaa energiaa, jota se tarvitsee pakkasessa.",
        "tag": "communication",
        "points": 1
       }
@@ -618,6 +649,7 @@
   {
    "id": "fy3-k5",
    "title": "Kaukolämpöputki",
+   "rasti": true,
    "source": "example",
    "source_note": "Verkon mitat ja paineet on keksitty esimerkiksi. Veden tiheys ja kiehumispaine ovat taulukkoarvoja.",
    "text": "Kaukolämpöverkon menoputkessa virtaa talvella vettä, jonka lämpötila on $115\\,{}^\\circ\\text{C}$. Teräsputki asennettiin, kun sen lämpötila oli $10\\,{}^\\circ\\text{C}$. Teräksen pituuden lämpötilakerroin on $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. Pumppaamolla putkessa olevan veden kokonaispaine (absoluuttinen paine) on $650\\,\\text{kPa}$. Lämpötilassa $115\\,{}^\\circ\\text{C}$ veden tiheys on $947\\,\\text{kg/m}^3$. Vesi alkaa kiehua, jos sen kokonaispaine laskee alle $169\\,\\text{kPa}$. Käytä arvoa $g = 9{,}81\\,\\text{m/s}^2$.",
@@ -662,17 +694,17 @@
      "text": "Putkilinjaan tehdään säännöllisin välein U:n muotoisia mutkia. Selitä, miksi.",
      "criteria": [
       {
-       "text": "Putki pitenee, kun se lämpenee, ja lyhenee, kun se jäähtyy. Näin käy esimerkiksi silloin, kun veden lämpötila vaihtelee vuodenaikojen mukaan.",
+       "text": "Kirjoitin, että putki pitenee, kun se lämpenee, ja lyhenee, kun se jäähtyy.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Mutka joustaa, joten pituuden muutos ei siirry putken kiinnityksiin.",
+       "text": "Kirjoitin, että mutka joustaa. Siksi pituuden muutos ei mene putken kiinnityksiin.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Jos putki olisi kiinnitetty jäykästi suoraksi, lämpölaajeneminen synnyttäisi suuret voimat. Ne voisivat taivuttaa putken tai rikkoa sen kiinnitykset tai liitokset.",
+       "text": "Kirjoitin, että jos putki olisi kiinni suorana, lämpölaajeneminen aiheuttaisi suuria voimia. Ne voisivat taivuttaa putken tai rikkoa kiinnitykset tai liitokset.",
        "tag": "communication",
        "points": 1
       }
@@ -690,7 +722,7 @@
      },
      "criteria": [
       {
-       "text": "Toteaa, että paine pienenee ylöspäin mentäessä hydrostaattisen paineen verran: $p = p_1 - \\rho g h$.",
+       "text": "Kirjoitin, että ylös mentäessä paine pienenee: $p = p_1 - \\rho g h$.",
        "tag": "transfer",
        "points": 1
       },
@@ -705,7 +737,8 @@
        "detail": "$p \\approx 325\\,\\text{kPa}$."
       },
       {
-       "key": "reasonableness",
+       "text": "Vertasin painetta arvoon $169\\,\\text{kPa}$. Kirjoitin, että vesi ei kiehu.",
+       "tag": "math",
        "points": 1,
        "detail": "Paine on yhä selvästi suurempi kuin $169\\,\\text{kPa}$, joten vesi ei kiehu."
       }
@@ -759,6 +792,7 @@
   {
    "id": "fy3-k6",
    "title": "Jään sulamislämpö",
+   "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi tällaisesta mittauksesta. Ne eivät ole oikean mittauksen tuloksia.",
    "text": "Opiskelijat määrittivät jään ominaissulamislämmön. Styroksiastiassa oli $0{,}400\\,\\text{kg}$ murskattua jäätä ja $0{,}100\\,\\text{kg}$ vettä. Seoksen lämpötila oli $0\\,{}^\\circ\\text{C}$. Hetkellä $t = 0$ astiaan upotettu sähkövastus kytkettiin päälle. Seosta sekoitettiin koko ajan, ja sen lämpötila $T$ luettiin minuutin välein. Huoneen lämpötila oli $21\\,{}^\\circ\\text{C}$. Veden ominaislämpökapasiteetti on $4{,}19\\,\\tfrac{\\text{kJ}}{\\text{kg} \\cdot \\text{K}}$.\n\n| $t\\ (\\text{min})$ | $T\\ ({}^\\circ\\text{C})$ |\n|---|---|\n| $0$ | $0{,}1$ |\n| $1$ | $0{,}1$ |\n| $2$ | $0{,}2$ |\n| $3$ | $0{,}2$ |\n| $4$ | $0{,}2$ |\n| $5$ | $0{,}3$ |\n| $6$ | $0{,}3$ |\n| $7$ | $0{,}6$ |\n| $8$ | $3{,}4$ |\n| $9$ | $11{,}2$ |\n| $10$ | $19{,}1$ |\n| $11$ | $27{,}3$ |\n| $12$ | $35{,}0$ |\n| $13$ | $42{,}9$ |",
@@ -770,17 +804,17 @@
      "text": "Miksi lämpötila pysyy ensimmäiset seitsemän minuuttia lähes vakiona, vaikka vastus on päällä? Miksi lämpötila alkaa sen jälkeen nousta?",
      "criteria": [
       {
-       "text": "Alussa vastuksen antama energia kuluu jään sulamiseen, ja jään ja veden seos pysyy sulamispisteessä.",
+       "text": "Kirjoitin, että alussa vastuksen energia sulattaa jäätä. Jään ja veden seos pysyy sulamispisteessä.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Sulamisessa energia kasvattaa molekyylien välistä vuorovaikutusenergiaa, koska molekyylejä irtoaa jään säännöllisestä rakenteesta. Lämpötila kuvaa hiukkasten keskimääräistä liike-energiaa, eikä se muutu.",
+       "text": "Kirjoitin, että sulaessa energia irrottaa molekyylejä jään rakenteesta. Vuorovaikutusenergia kasvaa, mutta molekyylien keskimääräinen liike-energia ja lämpötila eivät muutu.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Kun kaikki jää on sulanut, energia lämmittää vettä, ja lämpötila alkaa nousta.",
+       "text": "Kirjoitin, että kun kaikki jää on sulanut, energia lämmittää vettä. Silloin lämpötila alkaa nousta.",
        "tag": "communication",
        "points": 1
       }
@@ -802,11 +836,16 @@
       },
       {
        "key": "graph_fit",
-       "points": 2,
-       "detail": "Alun pisteisiin ($0$–$6\\,\\text{min}$) on sovitettu vaakasuora suora. Pelkän veden lämpenemisen pisteisiin ($8$–$13$ tai $9$–$13\\,\\text{min}$) on sovitettu nouseva suora. Siirtymävaiheen piste $7\\,\\text{min}$ ei kuulu kumpaankaan suoraan."
+       "points": 1,
+       "detail": "Alun pisteisiin ($0$–$6\\,\\text{min}$) on sovitettu vaakasuora suora."
       },
       {
-       "text": "Lukee suorien leikkauskohdasta hetken $t \\approx 7{,}6\\,\\text{min}$.",
+       "text": "Sovitin pelkän veden lämpenemisen pisteisiin ($8$–$13$ tai $9$–$13\\,\\text{min}$) nousevan suoran. En ottanut $7\\,\\text{min}$:n pistettä kumpaankaan suoraan.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Luin suorien leikkauskohdasta ajan $t \\approx 7{,}6\\,\\text{min}$.",
        "tag": "graph",
        "points": 1
       }
@@ -829,7 +868,7 @@
        "detail": "Nousevan suoran kulmakerroin on noin $7{,}9\\,\\tfrac{{}^\\circ\\text{C}}{\\text{min}}$. Se luetaan suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan."
       },
       {
-       "text": "Käyttää koko vesimäärää $0{,}500\\,\\text{kg}$ ja yhteyttä $P = \\tfrac{Q}{t} = cm\\,\\tfrac{\\Delta T}{\\Delta t}$.",
+       "text": "Käytin koko vesimäärää $0{,}500\\,\\text{kg}$ ja yhtälöä $P = \\tfrac{Q}{t} = cm\\,\\tfrac{\\Delta T}{\\Delta t}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -857,7 +896,7 @@
      },
      "criteria": [
       {
-       "text": "Jään sulattamiseen kulunut energia on $Q = P\\,\\Delta t$, kun $\\Delta t$ on b-kohdassa luettu sulamisaika.",
+       "text": "Kirjoitin, että jään sulattamiseen kului energia $Q = P\\,\\Delta t$. Siinä $\\Delta t$ on b-kohdassa luettu sulamisaika.",
        "tag": "transfer",
        "points": 1
       },
@@ -885,14 +924,19 @@
      "text": "Taulukkokirjan mukaan jään ominaissulamislämpö on $333\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Arvioi mittauksen luotettavuutta. Mitkä tekijät selittävät eron, ja mihin suuntaan kukin tekijä vaikuttaa?",
      "criteria": [
       {
-       "text": "Laskee eron: tulos on noin $5\\,\\%$ pienempi kuin taulukkoarvo.",
+       "text": "Laskin, että tulos on noin $5\\,\\%$ pienempi kuin taulukkoarvo.",
        "tag": "math",
        "points": 1
       },
       {
-       "key": "error_sources",
-       "points": 2,
-       "detail": "Esimerkiksi: sulamisen aikana $0\\,{}^\\circ\\text{C}$:n seos sai lämpöä myös huoneilmasta. Siksi sulamiseen kului enemmän energiaa kuin $P\\,\\Delta t$, ja tulos jää liian pieneksi. Lämpenemisvaiheessa osa energiasta lämmitti astiaa ja vastusta. Lisäksi yli $21\\,{}^\\circ\\text{C}$:n vesi luovutti lämpöä huoneeseen. Siksi kulmakertoimesta saatu teho on todellista pienempi, ja tulos jää liian pieneksi. Jos jäässä oli sulamisvettä, sulanut jäämäärä oli pienempi kuin punnittu, ja tulos jää liian pieneksi."
+       "text": "Nimesin yhden virhelähteen ja kirjoitin, mihin suuntaan se muuttaa tulosta. Esimerkiksi: huoneilma lämmitti jääseosta, joten tulos on liian pieni.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "text": "Nimesin toisen virhelähteen, esimerkiksi astian lämpenemisen tai jään sulamisveden. Kirjoitin, mihin suuntaan se muuttaa tulosta.",
+       "tag": "experiment",
+       "points": 1
       },
       {
        "key": "conclusion",
@@ -920,6 +964,7 @@
   {
    "id": "fy3-k7",
    "title": "Vanhan omakotitalon lämmitys",
+   "rasti": true,
    "source": "example",
    "source_note": "Talon tiedot on keksitty esimerkiksi. Hiilidioksidin päästökertoimet ovat IPCC:n oletusarvoja (IPCC 2006 Guidelines for National Greenhouse Gas Inventories).",
    "text": "Vanhassa omakotitalossa pidetään sisällä lämpötila $21\\,{}^\\circ\\text{C}$. Lämmityskausi kestää vuodessa noin $5100\\,\\text{h}$, ja ulkolämpötilan keskiarvo on silloin $+1{,}0\\,{}^\\circ\\text{C}$. Taulukossa ovat talon rakennusosien pinta-alat $A$ ja U-arvot $U$. U-arvo kertoo, kuinka hyvin rakennusosa johtaa lämpöä. Ilmanvaihdon ja lämpimän käyttöveden lämmittämiseen kuluu lisäksi $8{,}0\\,\\text{MWh}$ lämpöä vuodessa.\n\n| rakennusosa | $A\\ (\\text{m}^2)$ | $U\\ \\big(\\tfrac{\\text{W}}{\\text{m}^2 \\cdot \\text{K}}\\big)$ |\n|---|---|---|\n| ulkoseinät | $140$ | $0{,}40$ |\n| yläpohja | $100$ | $0{,}25$ |\n| ikkunat | $20$ | $2{,}0$ |",
@@ -951,7 +996,7 @@
        "detail": "$P \\approx 2{,}4\\,\\text{kW}$."
       },
       {
-       "text": "Eniten lämpöä johtuu ulkoseinien kautta. Ikkunoiden kautta johtuu lähes yhtä paljon, vaikka ikkunoiden pinta-ala on vain seitsemäsosa seinien alasta. Syy on se, että ikkunoiden U-arvo on viisinkertainen.",
+       "text": "Kirjoitin, että eniten lämpöä johtuu seinistä. Ikkunoista johtuu lähes yhtä paljon, koska niiden U-arvo on viisinkertainen, vaikka pinta-ala on vain seitsemäsosa.",
        "tag": "communication",
        "points": 1
       }
@@ -978,22 +1023,28 @@
      ],
      "criteria": [
       {
-       "text": "Rakenteiden läpi johtuva energia on $E = Pt \\approx 12{,}3\\,\\text{MWh}$. Siihen lisätään ilmanvaihdon ja käyttöveden $8{,}0\\,\\text{MWh}$.",
+       "text": "Laskin, kuinka paljon energiaa johtuu rakenteiden läpi vuodessa: $E = Pt \\approx 12{,}3\\,\\text{MWh}$.",
        "tag": "math",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Lämpöpumpun sähkö on $W = \\tfrac{Q_1}{\\varepsilon} \\approx 6{,}8\\,\\text{MWh}$.",
+       "text": "Lisäsin siihen ilmanvaihdon ja käyttöveden $8{,}0\\,\\text{MWh}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Laskin lämpöpumpun sähkön. Jaoin lämmön lämpökertoimella: $W = \\tfrac{Q_1}{\\varepsilon} \\approx 6{,}8\\,\\text{MWh}$.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "text": "Suorassa sähkölämmityksessä sähköä kuluu yhtä paljon kuin lämpöä tarvitaan, noin $20\\,\\text{MWh}$.",
+       "text": "Kirjoitin, että suorassa sähkölämmityksessä sähköä kuluu yhtä paljon kuin lämpöä tarvitaan, noin $20\\,\\text{MWh}$.",
        "tag": "concept",
        "points": 1
       },
       {
-       "key": "units_precision",
+       "text": "Muunsin energiat megawattitunneiksi ja pyöristin tulokset lähtötietojen tarkkuuden mukaan.",
+       "tag": "math",
        "points": 1,
        "detail": "Yksiköt $\\text{W} \\cdot \\text{h}$ muunnetaan megawattitunneiksi."
       }
@@ -1006,17 +1057,17 @@
      "text": "Talon asukas ihmettelee, miten lämpöpumppu voi antaa taloon kolme kertaa niin paljon lämpöä kuin se kuluttaa sähköä. Eikö tämä riko energian säilymistä? Selitä.",
      "criteria": [
       {
-       "text": "Lämpöpumppu ei tuota lämpöä sähköstä, vaan se siirtää lämpöä kylmästä maaperästä lämpimään taloon.",
+       "text": "Kirjoitin, että lämpöpumppu ei tee lämpöä sähköstä. Se siirtää lämpöä kylmästä maasta lämpimään taloon.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Energia säilyy: taloon annettu lämpö on maasta otetun lämmön ja pumpun käyttämän sähköenergian summa, $Q_1 = Q_2 + W$.",
+       "text": "Kirjoitin, että talo saa maasta otetun lämmön ja sähköenergian yhteensä: $Q_1 = Q_2 + W$. Energia säilyy.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Lämpökerroin ei siis ole hyötysuhde, joten se voi olla yli yksi.",
+       "text": "Kirjoitin, että lämpökerroin ei ole hyötysuhde. Siksi se voi olla suurempi kuin yksi.",
        "tag": "communication",
        "points": 1
       }
@@ -1043,19 +1094,24 @@
      ],
      "criteria": [
       {
-       "text": "Johtumisteho pienenee $20\\,\\text{m}^2 \\cdot 1{,}1\\,\\tfrac{\\text{W}}{\\text{m}^2 \\cdot \\text{K}} \\cdot 20\\,\\text{K} = 440\\,\\text{W}$. Vuodessa se on noin $2{,}2\\,\\text{MWh}$ lämpöä.",
+       "text": "Laskin, että johtumisteho pienenee $440\\,\\text{W}$. Lämpöä säästyy vuodessa noin $2{,}2\\,\\text{MWh}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Jakaa säästyvän lämmön lämpökertoimella: sähköä säästyy noin $750\\,\\text{kWh}$ eli noin $110$ euroa vuodessa.",
+       "text": "Jaoin säästyvän lämmön lämpökertoimella. Sähköä säästyy noin $750\\,\\text{kWh}$ eli noin $110$ euroa vuodessa.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "key": "conclusion",
-       "points": 2,
-       "detail": "Vaihto maksaisi itsensä takaisin noin $80$ vuodessa, mikä on pidempi aika kuin ikkunoiden käyttöikä. Pelkkä energiansäästö ei riitä perusteeksi lämpöpumpputalossa. Suoralla sähkölämmityksellä säästö olisi kolminkertainen. Vaihto voi kannattaa myös vedon, kosteuden tai kunnon vuoksi."
+       "text": "Laskin takaisinmaksuajaksi noin $80$ vuotta. Vertasin sitä ikkunoiden käyttöikään.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että tässä lämpöpumpputalossa pelkkä energiansäästö ei riitä syyksi vaihtaa ikkunoita.",
+       "tag": "communication",
+       "points": 1
       }
      ]
     },
@@ -1080,7 +1136,7 @@
      ],
      "criteria": [
       {
-       "text": "Lämpöpumppu tarvitsee $\\tfrac{1}{3{,}0}\\,\\text{MWh}$ sähköä. Sen tuottamiseen kuluu polttoainetta $$\\begin{aligned} \\tfrac{0{,}333\\,\\text{MWh}}{0{,}40} &\\approx 0{,}83\\,\\text{MWh} \\\\ &= 3000\\,\\text{MJ} \\end{aligned}$$. Öljykattila tarvitsee $\\tfrac{1{,}0\\,\\text{MWh}}{0{,}90} \\approx 1{,}1\\,\\text{MWh} = 4000\\,\\text{MJ}$.",
+       "text": "Laskin polttoaineen määrän molemmille: lämpöpumpulle noin $3000\\,\\text{MJ}$ ja öljykattilalle noin $4000\\,\\text{MJ}$ yhtä lämpö-MWh:a kohti.",
        "tag": "transfer",
        "points": 1
       },
@@ -1090,9 +1146,14 @@
        "detail": "Päästöt ovat noin $284\\,\\text{kg}$ ja $296\\,\\text{kg}$ hiilidioksidia."
       },
       {
-       "key": "conclusion",
-       "points": 2,
-       "detail": "Väite ei pidä paikkaansa: pahimmassakin tapauksessa lämpöpumpun päästöt ovat suunnilleen samat kuin öljykattilan. Suomessa suurin osa sähköstä tuotetaan ydin-, vesi- ja tuulivoimalla. Siksi lämpöpumpun päästöt ovat todellisuudessa paljon pienemmät."
+       "text": "Vertasin päästöjä (noin $284\\,\\text{kg}$ ja $296\\,\\text{kg}$). Kirjoitin, että väite ei pidä, koska pahimmassakin tapauksessa päästöt ovat suunnilleen samat.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin myös, että Suomessa suurin osa sähköstä tulee ydin-, vesi- ja tuulivoimasta. Siksi lämpöpumpun päästöt ovat paljon pienemmät.",
+       "tag": "communication",
+       "points": 1
       }
      ]
     }

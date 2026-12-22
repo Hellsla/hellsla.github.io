@@ -159,8 +159,8 @@ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Koska vesi on $17\,{
 **Järkevyys:** c-kohdan jälkeen vettä on noin $1{,}4\,\text{kg}$, ja siitä höyrystyy noin $40\,\text{g}$. Se on noin $2{,}4\,\text{mol}$, ja ideaalikaasuna $100\,{}^\circ\text{C}$:ssa ja paineessa $101\,\text{kPa}$ se vie tilaa $V = \dfrac{nRT}{p} \approx 70\,\textsf{l}$. Kymmeniä litroja kuumaa höyryä ja kiehuvaa roisketta purkautuu kerralla, ja höyry polttaa tiivistyessään pahemmin kuin yhtä kuuma vesi. Siksi painekattilan saa avata vasta, kun paine on laskenut.
 
 ### Hyväksytään myös
-- c- ja d-kohdassa voi käyttää $117\,{}^\circ\text{C}$:n arvoa $r \approx 2{,}21 \cdot 10^6\,\text{J/kg}$; tulokset eivät muutu.
-- Jos a-kohdan kiehumislämpötila on luettu hieman eri tavalla (esimerkiksi $116$–$118\,{}^\circ\text{C}$), d-kohta arvostellaan sillä arvolla.
+- c- ja d-kohdassa voi käyttää $117\,{}^\circ\text{C}$:n arvoa $r \approx 2{,}21 \cdot 10^6\,\text{J/kg}$; tulokset eivät muutu. Täyttää d-kohdan rastin *Kirjoitin energian säilymisen yhtälön …*.
+- Jos a-kohdan kiehumislämpötila on luettu hieman eri tavalla (esimerkiksi $116$–$118\,{}^\circ\text{C}$), d-kohta arvostellaan sillä arvolla. Täyttää a-kohdan rastin *Luin kiehumislämpötilan …*.
 
 ### Yleisiä virheitä
 - Taulukosta luetaan ylipainetta $80\,\text{kPa}$ vastaava lämpötila, vaikka kiehumislämpötila riippuu kokonaispaineesta.
