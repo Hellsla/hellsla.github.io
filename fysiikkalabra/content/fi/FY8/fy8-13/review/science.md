@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 748e72c7a792cd77
+CONTENT-HASH: c4d812a0d2a8daea
+SCOPE: delta numbers,teacher-figure from 748e72c7a792cd77 base 9a71a93
 
 ## Blocking
 
@@ -10,6 +11,7 @@ CONTENT-HASH: 748e72c7a792cd77
 - sim.js beam() — in the 2-D photon fan the window flash rate falls about as 1/r, not 1/r². It is disclosed as a picture only, so C. — Optionally say so in the howto.
 
 ## Checked
+- **Delta (B 536) from 748e72c7a792cd77; earlier checks stand.** Only the source of the dose limits in lesson.md changed. The decree 1034/2018 (read on Finlex) sets $20\,\text{mSv}$ a year for a radiation worker in 13 § and $1\,\text{mSv}$ a year for the public in 14 §, both as effective dose, so the citation is right. No number changed. Hash c4d812a0d2a8daea at start and end.
 - All numbers recomputed in one script and equal to lesson-answers.py: koe 1/2 values, example 4,0 mSv, Etsi virhe 1,2 mSv, siirto 12,5 µSv and its mistakes, pysähdys, 1 Gy → 2,4·10⁻⁴ K, w_T sum 1.
 - sim.js: Ḣ = 40·(1 m/r)²·(1/2)^(x/6), H = Ḣt/60. simState keys match. Each experiment locks the other two parameters, and the slider steps reach the requested values.
 - Model limits (point source, no air attenuation, narrow beam, no background, 6,0 mm against a real 5,5 mm) and the neliölaki conditions are stated where they are used.

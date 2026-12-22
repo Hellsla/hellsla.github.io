@@ -193,7 +193,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 **Find:** the $(t, N)$ graph and a model that fits it
 **Graph:** On the horizontal axis is the time $t$ ($\text{min}$) and on the vertical axis the number of pulses $N$, both with an even scale. The eight points are marked as separate points.
 
-<svg data-fig="fy8-k3-graph" viewBox="0 0 600 420" role="img" aria-label="Graph: the calculated number of decays $N$ during 30 seconds as a function of the time $t$ in minutes. Eight measurement points decrease from 803 to 88 at the moments 0–10 minutes and lie on a decreasing, downward-convex exponential curve. Dashed lines show that the curve has halved from its initial value to about 400 at 3.2 minutes." style="max-width:100%;font-size:24px">
+<svg data-fig="fy8-k3-graph" viewBox="0 0 600 420" role="img" aria-label="Graph: the number of pulses counted $N$ during 30 seconds as a function of the time $t$ in minutes. Eight measurement points decrease from 803 to 88 at the moments 0–10 minutes and lie on a decreasing, downward-convex exponential curve. Dashed lines show that the curve has halved from its initial value to about 400 at 3.2 minutes." style="max-width:100%;font-size:24px">
   <line x1="128" y1="380" x2="128" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="166" y1="380" x2="166" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="204" y1="380" x2="204" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -535,7 +535,7 @@ The model assumes a narrow beam of radiation of one energy; real radiation also 
 
 ### Hyväksytään myös
 - In part b the net pulse rate as a function of the thickness (directly, no logarithm) and an exponential curve fitted to it (for example with a spreadsheet); then $\mu$ is obtained from the exponent of the fit.
-- In part d the result $29\text{–}33\,\text{mm}$.
+- In part d a calculated result of $30\text{–}33\,\text{mm}$, when it follows from the student's own value of $\mu$.
 - In part e the uncertainty with only $\sqrt{N}$ ($\sqrt{870} \approx 29.5$, that is, $3.4\,\%$ or $3.7\,\%$ compared with the net) earns full points when it is justified.
 
 ## fy8-k7
