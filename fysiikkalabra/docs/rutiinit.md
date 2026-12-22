@@ -41,7 +41,7 @@ Vain Python laskee vastauksen (päätös 1). Selain arpoo taulukosta rivin eikä
 | `virheet[]` | `id`, `kaava`: oppilaan näkemillä luvuilla ilman muunnosta laskettu vääräksi tarkoitettu arvo |
 | `testit[]` | `variantti`, `syote`, `vastaus`: **käsin lasketut**, vähintään 4 per variantti (tyypillinen, alaraja, yläraja, pyöristysraja) |
 
-Lausekkeissa: luvut (piste desimaalimerkkinä), nimet, `+ - * /`, `^` kokonaislukupotenssilla, sulut. Yksiköt: `m g t s min h d A K mol L Hz N Pa J W C V` ja etuliitteet `p n µ m c d h k M G T` (`kg/m^3`, `cm^2`, `km/h`, `kg*m/s^2`; vasemmalta oikealle, ei sulkuja).
+Lausekkeissa: luvut (piste desimaalimerkkinä), nimet, `+ - * /`, `^` kokonaislukupotenssilla, sulut. Yksiköt: `m g t s min h d A K mol L Hz N Pa J W C V` ja etuliitteet `p n µ m c d h k M G T`; lisäksi wattitunti `Wh`, `kWh`, `MWh` ym. (3600 J kertaa etuliite) ja `%` yksinään (dimensioton, kerroin 0,01; ei yksikkötaulukossa; tekstissä `{{a}}\,\%`) (`kg/m^3`, `cm^2`, `km/h`, `kg*m/s^2`; vasemmalta oikealle, ei sulkuja).
 
 ## Mitä generaattori takaa
 
@@ -62,7 +62,7 @@ Lausekkeissa: luvut (piste desimaalimerkkinä), nimet, `+ - * /`, `^` kokonaislu
 - Muuttujaton valinta-variantti on sallittu (`muuttujat` tyhjä): yksi rivi per konteksti, vähintään yksi käsin laskettu testi. `{{a}}` kielitiedostossa on oikean vaihtoehdon teksti.
 - Testin `vastaus` on oikean vaihtoehdon tunnus.
 
-**`kuva`** (variantin kenttä, valinnainen, kaikille tyypeille): staattinen kuva, sama kaikille variantin riveille: `"kuva": "pics/fy1/rutiini-sn.png"` (tiedosto `assets/pics/<kurssi>/`; build kopioi sen sivulle). Generaattori hylkää: puuttuvan tiedoston, yli 150 kt, muun kuin PNG:n (vain 256 värin paletti) tai WebP:n, toisen kurssin kansion. Sivun `<img>` saa `width`- ja `height`-attribuutit tiedostosta (ei asettelun hyppyä), `max-width: 100%`. **Alt-teksti on pakollinen jokaisella kielellä**: kielitiedoston variantin `kuva_alt` (`rutiini_sivu.py check` ja `check_i18n.py` vaativat sen; `kuva_alt` ilman kuvaa on virhe). Kuva sijoitetaan tilanteen ja kysymyksen väliin; sen tulee olla pieni, koska sivu lataa sen jokaisella arvonnalla.
+**`kuva`** (variantin kenttä, valinnainen, kaikille tyypeille): staattinen kuva, sama kaikille variantin riveille: `"kuva": "pics/fy1/rutiini-sn.png"` (tiedosto `assets/pics/<kurssi>/`; build kopioi sen sivulle). Generaattori hylkää: puuttuvan tiedoston, yli 150 kt, muun kuin PNG:n (vain 256 värin paletti) tai WebP:n, toisen kurssin kansion. Sivun `<img>` saa `width`- ja `height`-attribuutit tiedostosta (ei asettelun hyppyä), `max-width: 100%`. Kuva, jossa on sanoja, saa englanninkielisen version samaan kansioon nimellä `<nimi>.en.png` (101.1a); vain englanninkielinen sivu käyttää sitä. **Alt-teksti on pakollinen jokaisella kielellä**: kielitiedoston variantin `kuva_alt` (`rutiini_sivu.py check` ja `check_i18n.py` vaativat sen; `kuva_alt` ilman kuvaa on virhe). Kuva sijoitetaan tilanteen ja kysymyksen väliin; sen tulee olla pieni, koska sivu lataa sen jokaisella arvonnalla.
 
 Pohjakansio `rutiinit/_testi/` on generaattorin oma testipohja (ei julkaista, ei kielitiedostoja; `testi-r-valinta.json` valinnalle).
 
