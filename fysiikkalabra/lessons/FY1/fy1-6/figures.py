@@ -161,7 +161,7 @@ def same_fall():
         f.ball(f"fy16-sl{t}", xl, y, 11, STEEL)                   # steel: radius ∝ ∛m, 5 kg about 1,7 times wider
         f.ball(f"fy16-sh{t}", xr, y, 19, STEEL)
         if t:
-            f.vec(xl, y + 13, xl, y + 13 + v * k, COLD)
+            f.vec(xl, y + 21, xl, y + 21 + v * k, COLD)
             f.vec(xr, y + 21, xr, y + 21 + v * k, COLD)
             tip = y + 21 + v * k
             f.line(xl - 16, tip, xr + 46, tip, COLD, W_GUIDE, GUIDE_DASH)
