@@ -246,14 +246,15 @@
   undoB.addEventListener('click', () => { if (X.undo()) reload(S('siirto_undone')); else say(S('siirto_failed'), 'no'); });
   const clear = () => { view.hidden = true; view.replaceChildren(); };
 
-  file.addEventListener('change', async () => {
-    const f = file.files && file.files[0]; file.value = ''; clear();
-    if (!f || busy) return; busy = true;
+  // the preview of a backup text, from a file or from the QR codes (qr-siirto.js): the same checks, the same approval
+  const show = async (readText, name) => {
+    clear();
+    if (busy) return; busy = true;
     try {
-      const { file: doc, data } = X.validate(await X.readFile(f)); await X.verify(doc);
+      const { file: doc, data } = X.validate(await readText()); await X.verify(doc);
       const scope = doc.scope === 'all' ? null : new Set(doc.scope), pl = X.plan(data, scope), c = pl.counts;
       say('');
-      view.append(el('h3', null, S('siirto_prev_title', { name: f.name.slice(0, 80) })));
+      view.append(el('h3', null, S('siirto_prev_title', { name: String(name).slice(0, 80) })));
       const ul = el('ul'); view.append(ul);
       const li = (t) => ul.append(el('li', null, t));
       li(S('siirto_prev_courses', { list: doc.scope === 'all' ? S('siirto_scope_all') : doc.scope.join(', ') }));
@@ -284,7 +285,11 @@
       go.addEventListener('click', () => run(false));
       rb.addEventListener('click', () => { if (chk.checked) run(true); });
     } catch (e) { fail(e); } finally { busy = false; }
-  });
+  };
+  file.addEventListener('change', () => { const f = file.files && file.files[0]; file.value = ''; if (f) show(() => X.readFile(f), f.name); });
+  // the QR transfer (qr-siirto.js, loaded before this script): two more buttons on the same row, the same preview
+  if (window.flQR) window.flQR.mount({ X, S, el, btn, row, body, say, fail, status, getScope: () => (scopeAll && !scopeAll.checked ? new Set([COURSE]) : null), show,
+    busy: () => busy });
 
   try { const m = sessionStorage.getItem('ruukkilabra:siirto-viesti'); if (m) { sessionStorage.removeItem('ruukkilabra:siirto-viesti'); root.open = true; setTimeout(() => say(m, 'ok'), 0); } } catch (e) { /* none */ }
   host.append(root);
