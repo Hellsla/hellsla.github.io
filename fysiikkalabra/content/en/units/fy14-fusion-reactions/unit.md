@@ -121,7 +121,7 @@ Two nuclei are both positive, so they repel each other. To fuse, they must come 
 
 The temperature of the Sun's core is about $15.7$ million kelvin. There, the average kinetic energy of a nucleus is only $\frac{3}{2}kT \approx 2\ \text{keV}$, more than $200$ times too little. By classical physics, practically no nucleus would ever get over the barrier, and the Sun could not shine.
 
-The answer is **quantum tunnelling**. A nucleus behaves partly like a wave, and it has a small probability of appearing on the other side of the barrier without having the energy to climb over it. George Gamow found this effect in 1928 for alpha decay, and in 1929 Robert Atkinson and Fritz Houtermans used it to calculate fusion in stars. Tunnelling is most likely for the fastest nuclei and for barriers that are low and thin, so fusion needs high temperatures, and it is easiest for the hydrogen isotopes, which have the smallest charge. Because of tunnelling, deuterium and tritium already fuse readily at collision energies of about $0.1\ \text{MeV}$, well below the $0.5\ \text{MeV}$ top of the barrier, and in a reactor plasma (about $15\ \text{keV}$) the fastest nuclei do most of the fusing.
+The answer is **quantum tunnelling**. A nucleus behaves partly like a wave, and it has a small probability of appearing on the other side of the barrier without having the energy to climb over it. In 1928 George Gamow, and independently Ronald Gurney and Edward Condon, used it to explain alpha decay, and in 1929 Robert Atkinson and Fritz Houtermans used it to calculate fusion in stars. Tunnelling is most likely for the fastest nuclei and for barriers that are low and thin, so fusion needs high temperatures, and it is easiest for the hydrogen isotopes, which have the smallest charge. Because of tunnelling, deuterium and tritium already fuse readily at collision energies of about $0.1\ \text{MeV}$, well below the $0.5\ \text{MeV}$ top of the barrier, and in a reactor plasma (about $15\ \text{keV}$) the fastest nuclei do most of the fusing.
 
 ```pysahdy
 The thermal energy of a nucleus in the Sun's core is about $2\,\text{keV}$, but the Coulomb barrier is about $0.5\,\text{MeV}$. How can the Sun still fuse nuclei?
@@ -158,11 +158,11 @@ A power plant cannot simply copy the Sun:
 | --- | --- | --- |
 | fuel | protons | D and T |
 | how hot | $1.6 \cdot 10^{7}\ \text{K}$ | $1.5 \cdot 10^{8}\ \text{K}$ |
-| density | $150\ \text{g/cm}^3$ | $10^{-6}$ of air |
+| density | $150\ \text{g/cm}^3$ | $4 \cdot 10^{-10}\ \text{g/cm}^3$ |
 | held by | gravity | magnetic fields |
 | power per $\text{m}^3$ | $280\ \text{W}$ | $0.6\ \text{MW}$ |
 
-The Sun's reaction is far too slow for a machine, and its gravity holds a dense core for billions of years. A reactor must use the fastest reaction, D–T, in a thin plasma that it can hold only for seconds or less. To make enough nuclei tunnel in that short time, the plasma must be about ten times hotter than the Sun's core, which ITER plans at about $150$ million kelvin. "Hotter than the Sun" refers to the temperature only; the Sun's core has a far higher density and pressure.
+The Sun's reaction is far too slow for a machine, and its gravity holds a dense core for billions of years. A reactor must use the fastest reaction, D–T, in a thin plasma that keeps its energy only for seconds or less. To make enough nuclei tunnel in that short time, the plasma must be about ten times hotter than the Sun's core, which ITER plans at about $150$ million kelvin. "Hotter than the Sun" refers to the temperature only; the Sun's core has a far higher density and pressure.
 
 The neutron has no charge, so magnetic fields cannot hold it: it leaves the plasma with $80\ \%$ of the energy and heats the wall around it, where its energy can be collected and where it can breed new tritium from lithium. The alpha particle is charged and stays in the plasma, keeping it hot.
 
@@ -226,7 +226,7 @@ Mark Oliphant was an Australian physicist from Adelaide. In 1927 he came to the 
 
 "The Sun fuses deuterium and tritium, like a fusion reactor." The Sun fuses ordinary hydrogen through the slow proton–proton chain. D–T fusion is chosen for reactors because it is the fastest reaction at reachable temperatures; tritium hardly exists in nature and must be made.
 
-"A reactor plasma is hotter than the Sun, so it is more extreme in every way." Only the temperature is higher. The Sun's core, $150\ \text{g/cm}^3$, is more than a hundred billion times denser than a reactor plasma, which is about a million times thinner than air, and its pressure is far higher.
+"A reactor plasma is hotter than the Sun, so it is more extreme in every way." Only the temperature is higher. The Sun's core, $150\ \text{g/cm}^3$, is more than a hundred billion times denser than a reactor plasma, and its pressure is far higher. Each cubic metre of the plasma contains about 250 000 times fewer nuclei than a cubic metre of air contains molecules.
 
 "Nuclei fuse when they have enough energy to get over the Coulomb barrier." At the temperatures of the Sun and of reactors, almost all fusions happen by tunnelling, *below* the top of the barrier.
 

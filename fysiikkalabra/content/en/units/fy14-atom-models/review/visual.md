@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 07defef9cd1d0a2a
+CONTENT-HASH: 78a054c0ea3a0bab
 
 ## Blocking
+- none
 
 ## Polish
+- [Minor] opening, the two Ennusta feedbacks and check question 1 — a student does not know what a "reflector" is here, after text about thin foils — e.g. "a platinum plate used as a reflector".
 
 ## Checked
-- Delta round 5: the `absorb` correct-option feedback, rendered from preview/en/fy14-atom-models.html with the correct answer submitted at 360, 390 and 1280 px (viewed all three).
-- Inline formulas fit with no clipping or horizontal overflow (scrollWidth equals viewport at every width). Both paragraphs read cleanly, and the units are upright with a thin space.
-- `check_layout.py --width 360` was too slow to finish in this session, so the manual 360 px render stands in for it.
+- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
+- Viewed: opening paragraph with "platinum reflector"; the check prompt and feedbacks were located and measured, the prompt judged from the diff. 390 px page width, no KaTeX error.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish (English wording) 4 · accessibility 5

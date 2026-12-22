@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 31008a6234bba05e
+CONTENT-HASH: 3c81cd008f9d5321
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] tarkista task 4 — "Add one sentence to your notebook" sits directly above the main answer box — "Write one more sentence in your notebook (not in the box below)".
 
 ## Checked
-- Delta review from the PASS at f811d9ee: only change is "your notes" to "your notebook" in the task 4 prompt.
-- Capture opened (stamp matches the hash): fy14-tokamak-stellarator-stage-tarkista-1280-2.
-- New wording renders; no clipping or overflow. Other content and scores carried over, not re-judged.
+- Delta `HEAD~1..HEAD` (cd2200dd); hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), outside requests blocked.
+- Viewed: line under the Investigation 2 table ($2322\ \text{s}$ typeset, wraps cleanly). No KaTeX error or overflow.
+- The added source-note clause is source text only; it was not found in the rendered page.
 
 ## Scores
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 5 · English 4 · accessibility 4

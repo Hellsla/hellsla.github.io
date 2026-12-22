@@ -1,0 +1,10 @@
+[
+ {
+  "q": "Liuotinrintama on kulkenut lähtöviivalta $72\\,\\text{mm}$ ja täplä $18\\,\\text{mm}$. Mikä on täplän $R_\\text{f}$-arvo?",
+  "a": "$$\n\\begin{aligned}\nR_\\text{f} &= \\frac{d_\\text{aine}}{d_\\text{liuotin}} \\\\\n&= \\frac{18\\,\\text{mm}}{72\\,\\text{mm}} \\\\\n&= 0{,}25\n\\end{aligned}\n$$ Täplä kulki neljäsosan rintaman matkasta. Arvo on paljas luku, koska yksiköt supistuvat."
+ },
+ {
+  "q": "Ryhmä kirjoittaa: ”Merkintä on kirjoitettu kynällä K2.” Miten lause pitäisi muotoilla, jotta se sanoo vain sen, mitä kromatogrammi tukee?",
+  "a": "Esimerkiksi: ”Merkinnän mustenäyte on yhteensopiva kynän K2 musteen kanssa: komponentit ja niiden $R_\\text{f}$-arvot täsmäävät toistettavuuden rajoissa. Muut tutkitut kynät eroavat siitä.” Lause ei väitä, että juuri tämä kynäyksilö oli käytössä, eikä sitä, kuka kirjoitti tai milloin."
+ }
+]

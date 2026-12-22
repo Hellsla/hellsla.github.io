@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: fe9c4f5978c4f952
+CONTENT-HASH: 50a288e6ff425022
 
 ## Blocking
 None.
 
 ## Polish
-- The model answer and the criteria cover only the headline task. A short model for the final synthesis would let students check it.
-- "Have understood nuclear fusion for almost a century" is a fair simplification (C): Atkinson and Houtermans 1929, Bethe and Critchfield 1938.
+- Outside the delta, still open: "fades within about 100 years" does not name low-activation materials as its condition (audit D7), and spent fuel's long-lived part is named only as fission products, not actinides (audit D8).
 
 ## Checked
-- Delta review of one word: "Add one sentence to your notes:" is now "Add one sentence to your notebook:" (`git diff f811d9ee HEAD`; nothing else in the unit changed). No physics, number or answer is affected. The points below are from the previous PASS (content hash b95e5bcc6aa7a1b1) and still hold.
-- Read the diff (one added prompt with two parts) and the theory text.
-- Fuel, materials and cost are all taught here as open questions.
-- "All eight sessions": the eight changed prompts give one note sentence for each session, this one included.
-- "Almost a century": 1929 to 2026 is 97 years. The dates are taught in *Fusion reactions*.
-- "What has been shown from what is only planned" matches the unit's results, plans and claims.
+- Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: one feedback on the meaning of $Q$, and a source.
+- CEA release of 11 December 2026: 2,322 s on 10 December 2026, nearly 75 % longer than WEST's February 2025 record; 4.6 GJ injected at 2 MW, "a new world record for the total energy injected into a tokamak plasma". It does not call the duration a world record.
+- "In December 2026 the tokamak WEST held a plasma for more than 38 minutes": 2322 s = 38.7 min, right, and it claims no record. The option is still wrong for the reason given (a ratio of powers, not of times).
+- The sorting item with 1337 s (12 February 2025) is dated, and its feedback already says that a record stays a result "even if a later machine beats it". Its answer holds.
+- Fix review (working tree after commit 2206b2a3): `unit.json` source title now ties the world record to the 4.6 GJ, not to the duration, as CEA's release does (page opened again). The earlier Polish item on it is resolved.
+- Merge delta (3f43e997) against the version passed above (f902faab27f2435f): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.
+- Delta 42feddc1..HEAD (C3). 2.820e-12 / 8.355e-27 = 3.3752e14, shown as 3.375e14: right. Ratio 3.375e14 / 4.64e7 = 7.27e6: right.
+- From the given data without rounding, 17.6 x 1.602e-13 / (5.030 x 1.661e-27) = 3.3747e14, so the final 3.37e14 is right.
+- Delta cd2200dd (3.375 → 3.3747 in two places). 17.6 x 1.602e-13 = 2.81952e-12 J; 5.030 x 1.661e-27 = 8.35483e-27 kg; quotient 3.37472e14 J/kg: right, and it now rounds to the answer 3.37e14. Ratio / 4.64e7 = 7.27e6: right.
+- Delta 622ebf2e (worked example, "from unrounded values"). Unrounded: 3.3747e14 J/kg and 7.27e6, as shown; the rounded numbers in the fraction give 3.3752e14, which the note now explains. That Polish item is resolved.

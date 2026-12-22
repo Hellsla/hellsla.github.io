@@ -60,7 +60,7 @@
   "ep-kg-m-ilman-massaa": "Massa puuttuu laskusta. Potentiaalienergia riippuu myös massasta: $E_\\text{p}=mgh$.",
   "ep-kj-ilman-g": "Putoamiskiihtyvyys $g$ puuttuu laskusta. Potentiaalienergia on $E_\\text{p}=mgh$, ei $mh$.",
   "ep-kj-h-nelio": "Korkeus ei ole neliössä. Potentiaalienergia on suoraan verrannollinen korkeuteen: $E_\\text{p}=mgh$.",
-  "ep-kj-ei-kj": "Tulos on joulina. Kun vastaus halutaan kilojouleina, jaa tuhannella: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+  "ep-kj-ei-kj": "Tulos on jouleina. Kun vastaus halutaan kilojouleina, jaa tuhannella: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
   "ep-g-cm-ei-muunnoksia": "Massa on vielä grammoina ja korkeus senttimetreinä. Muunna ne yksiköihin $\\text{kg}$ ja $\\text{m}$: $1\\,\\text{g}=0{,}001\\,\\text{kg}$ ja $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
   "ep-g-cm-ei-cm": "Korkeus on vielä senttimetreinä. Muunna se metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
   "ep-g-cm-ei-g": "Massa on vielä grammoina. Muunna se kilogrammoiksi: $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",

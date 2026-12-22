@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a0f3206874d2d73a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: b3948e418133d401
 
-1. Blocking: none. Polish: box 1 restates the paragraph just above it and overlaps pred-tunnel and check-explain in theme, but it gives no answer to a task. Consider keeping it as a one-line recall.
-2. Checked: Box 1 follows the 'barrier' figure and its paragraph. Box 2 follows the formula paragraph, which gives p=sqrt(2mE_k), so it is answerable by one idea. No inquiry.json prediction or check duplicates either box. The first box was deleted as intended, 2 remain.
+## Blocking
+None.
+
+## Polish
+- The Taylor sentence now moves from two slits to "let very dim light bend around a needle" without saying why bands form. A half sentence would help, for example "the light passing on the two sides of the needle made bands".
+
+## Checked
+- Delta review (git diff f811d9ee HEAD of this unit only; earlier parts not re-judged).
+- The Taylor change keeps the step the student needs: very dim light, less than one photon at a time, and the bands still appear. It leads on to single electrons, and no task depends on a two-slit version of Taylor.
+- The worked example's new setting (electron diffraction) matches the comparison with atomic spacing. The later remark on electron microscopes still follows from the short wavelength. teacher.md agrees.
+- Capture: 390 px Investigate, part 1. Text and figure are legible.

@@ -1,0 +1,14 @@
+{
+ "id": "csi07-kromatografia",
+ "course": "CSI",
+ "chapter": 7,
+ "order": 3,
+ "title": "Kromatografia ja dokumenttitutkimus",
+ "description": "Erotetaan mustekynien väriaineet paperikromatografialla, mitataan Rf-arvot ja niiden toistettavuus ja verrataan lokikirjan merkintöjen mustenäytteitä koodattuihin kyniin.",
+ "kind": "common",
+ "minutes": 150,
+ "subjects": [
+  "chemistry"
+ ],
+ "sources": []
+}

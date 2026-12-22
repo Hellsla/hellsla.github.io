@@ -15,10 +15,10 @@
   {"title": "Nuclear fusion (Wikipedia): Oliphant 1934 as the first laboratory demonstration, D–T products 3.5 MeV and 14.1 MeV, Sun's core power density 276 µW/cm³", "url": "https://en.wikipedia.org/wiki/Nuclear_fusion", "checked": "2026-11-01"},
   {"title": "H. Kragh, 'Before Bethe: Early Ideas of the Sun's Generation of Energy' (arXiv:2209.00072): Gamow 1928, Atkinson and Houtermans 1929", "url": "https://arxiv.org/abs/2209.00072", "checked": "2026-11-01"},
   {"title": "Sun (Wikipedia): core temperature 15.7 million K, core density up to 150 g/cm³", "url": "https://en.wikipedia.org/wiki/Sun", "checked": "2026-11-01"},
-  {"title": "ITER, 'Hotter than the sun': 150 million °C, about ten times the Sun's core; a tokamak plasma about a million times less dense than air", "url": "https://iter.org/node/18010", "checked": "2026-11-01"},
+  {"title": "ITER, 'Hotter than the sun': 150 million °C, about ten times the Sun's core", "url": "https://iter.org/node/18010", "checked": "2026-11-01"},
   {"title": "ITER, 'The Tokamak': plasma volume 840 m³, 500 MW of fusion power (planned)", "url": "https://www.iter.org/node/2304", "checked": "2026-11-01"},
   {"title": "AME2020 atomic masses (IAEA Atomic Mass Data Center) and CODATA 2018 constants (NIST): Q-values of the pp chain and of D–T, nuclear masses of ⁴He and the neutron", "url": "https://www-nds.iaea.org/amdc/", "checked": "2026-11-01"},
-  {"title": "Heat of combustion (Wikipedia): anthracite 32.5 MJ/kg, methane 50.0 MJ/kg (energy scales)", "url": "https://en.wikipedia.org/wiki/Heat_of_combustion", "checked": "2026-11-01"}
+  {"title": "Heat of combustion (Wikipedia): anthracite 32.5 MJ/kg, methane 55.5 MJ/kg, higher heating value (energy scales)", "url": "https://en.wikipedia.org/wiki/Heat_of_combustion", "checked": "2026-11-01"}
  ],
  "media": [
   {"file": "units/fy14/pics/oliphant.jpg", "title": "Mark Oliphant in 1941", "creator": "Donald Cooksey, Lawrence Berkeley National Laboratory", "source": "https://commons.wikimedia.org/wiki/File:Sir_Mark_L._Oliphant%2C_1941.jpg", "licence": "Public domain", "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/"}
