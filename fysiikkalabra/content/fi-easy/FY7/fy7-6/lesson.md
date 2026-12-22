@@ -45,6 +45,15 @@ Magneetin S-napaa työnnetään kohti kuparirengasta. Millainen on renkaan magne
 Se on S-napa. Renkaan läpi menevä vuo kasvaa. Induktiovirran kenttä vastustaa kasvua. Siksi rengas työntää magneettia pois.
 ```
 
+### Induktiovirran suunta kolmessa vaiheessa
+Joskus lähellä ei ole magneettia, jonka napoihin voisi verrata. Silloin virran suunta päätellään vuosta. Esimerkkinä on luvun *Sähkömagneettinen induktio* tanko, joka liukuu kiskoilla oikealle. Kiskojen vasemmat päät on yhdistetty vastuksella. Magneettikenttä osoittaa paperiin sisään.
+
+1. **Vuo ja sen muutos.** Kiskot, vastus ja tanko rajaavat silmukan. Sen läpi kulkee vuo paperiin sisään. Silmukan pinta-ala kasvaa, joten vuo kasvaa.
+2. **Induktiovirran kentän suunta.** Lenzin lain mukaan induktiovirran kenttä vastustaa kasvua. Siksi se osoittaa silmukan sisällä paperista ulos.
+3. **Virran suunta.** Käytä luvun *Virtajohtimen ja käämin magneettikenttä* oikean käden sääntöä. Osoita peukalo silmukan sisällä kentän suuntaan eli paperista ulos. Silloin koukistetut sormet kiertävät virran suuntaan. Virta kiertää silmukassa vastapäivään, eli tangossa se kulkee ylöspäin.
+
+Tulos sopii voimaan. Kenttä osoittaa paperiin sisään. Ylöspäin kulkevaan virtaan kohdistuu silloin voima vasemmalle (luku *Voima virtajohtimeen: sähkömoottori ja kaiutin*). Voima on siis liikettä vastaan. Jos vuo pienenisi, induktiovirran kenttä osoittaisi samaan suuntaan kuin alkuperäinen kenttä. Virta kiertäisi silloin toiseen suuntaan.
+
 ### Lenzin laki on energian säilymistä
 Miksi induktiovirta ei voisi auttaa muutosta? Kuvitellaan, että se auttaisi. Silloin lähestyvä magneetti vetäisi rengasta puoleensa. Magneetti kiihtyisi kohti rengasta, ja vuo muuttuisi yhä nopeammin. Induktiovirta kasvaisi, ja veto voimistuisi.
 

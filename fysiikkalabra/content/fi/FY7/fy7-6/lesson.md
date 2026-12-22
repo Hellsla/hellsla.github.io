@@ -39,6 +39,15 @@ Magneetin S-napaa työnnetään kohti kuparirengasta. Millainen on renkaan magne
 Renkaan magneetin puoleinen sivu on S-napa. Renkaan läpi kulkeva vuo kasvaa, ja induktiovirran kenttä vastustaa kasvua, joten rengas hylkii magneettia.
 ```
 
+### Induktiovirran suunta kolmessa vaiheessa
+Kun lähellä ei ole magneettia, jonka napoihin voisi verrata, virran suunta päätellään vuosta. Esimerkkinä on luvun *Sähkömagneettinen induktio* tanko, joka liukuu kiskoilla oikealle. Kiskojen vasemmat päät on yhdistetty vastuksella, ja magneettikenttä osoittaa paperiin sisään.
+
+1. **Vuo ja sen muutos.** Kiskojen, vastuksen ja tangon rajaaman silmukan läpi kulkee vuo paperiin sisään. Silmukan pinta-ala kasvaa, joten vuo kasvaa.
+2. **Induktiovirran kentän suunta.** Lenzin lain mukaan induktiovirran kenttä vastustaa kasvua, joten se osoittaa silmukan sisällä paperista ulos.
+3. **Virran suunta.** Luvun *Virtajohtimen ja käämin magneettikenttä* oikean käden sääntö: kun peukalo osoittaa silmukan sisällä kentän suuntaan eli paperista ulos, koukistetut sormet kiertävät virran suuntaan. Virta kiertää silmukassa vastapäivään, eli tangossa se kulkee ylöspäin.
+
+Tulos sopii voimaan: ylöspäin kulkevaan virtaan kohdistuu paperiin sisään osoittavassa kentässä voima vasemmalle (luku *Voima virtajohtimeen: sähkömoottori ja kaiutin*), siis liikettä vastaan. Jos vuo pienenisi, induktiovirran kenttä osoittaisi samaan suuntaan kuin alkuperäinen kenttä, ja virta kiertäisi toiseen suuntaan.
+
 ### Lenzin laki on energian säilymistä
 Miksi induktiovirta ei voisi auttaa muutosta? Jos lähestyvä magneetti vetäisi rengasta puoleensa, magneetti kiihtyisi kohti rengasta, vuo muuttuisi yhä nopeammin, induktiovirta kasvaisi ja veto voimistuisi. Magneetin liike-energia ja renkaan sähköenergia kasvaisivat ilman, että kukaan tekisi työtä: syntyisi ikiliikkuja, joka tuottaa energiaa tyhjästä. Energian säilyminen estää tämän. Siksi magneettia on liikutettava voimalla, joka tekee työtä renkaan vastustavaa voimaa vastaan, ja juuri tämä työ muuttuu induktiovirran sähköenergiaksi. Virta lämmittää johdinta, joten energia päätyy lopulta johtimen sisäenergiaksi.
 
