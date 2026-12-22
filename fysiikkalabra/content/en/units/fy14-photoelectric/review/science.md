@@ -1,6 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b4c3d625aba2aa9c
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 5128edd140f02e48
 
-1. Blocking: none
-2. Checked: Box 1 (after the energy figure): hf < W, electron cannot escape and the energy becomes heat in the metal; exactly as stated in the Key idea paragraph before the figure, one answer, correct physics. Box 2 (after the electronvolt paragraph): 2.0 V gives 2.0 eV; follows directly from the definition of 1 eV just above it (|q| = e, 1 eV = 1.602e-19 J); significant figures consistent. Fences well formed (question, ---, answer), LaTeX valid. Polish: none.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review of one word: "Add one sentence to your notes:" is now "Add one sentence to your notebook:" (`git diff f811d9ee HEAD`; nothing else in the unit changed). No physics, number or answer is affected. The points below are from the previous PASS (content hash 63e1f9a180017144) and still hold.
+- Delta: only the reflection line in "4. Explain and argue", read against the guardrails and this unit's theory text.
+- The earlier blocking item is fixed. The wave model's failure is now limited to the photoelectric effect, and fusion is a yes/no prediction, not a reason the student cannot yet know.
+- "Classical physics" is used in this unit's puzzle section and summary, so the prediction builds on taught words.
+- The named chapter exists with that exact title and answers the prediction: classically practically no nucleus gets over the Coulomb barrier in the Sun; tunnelling explains fusion.
+- The last session (*Fusion in the energy system*) does ask for the collected sentences.
+- The original task, model answer and criteria are unchanged.

@@ -1,22 +1,30 @@
 VERDICT: PASS
-CONTENT-HASH: a3efa08c7bd22c4d
+CONTENT-HASH: 5d7c13396d5778dd
+SCOPE: delta numbers,teacher-figure from a428fc6abaefe6a4 base 9a71a93
 
 ## Blocking
 
 ## Polish
-- inquiry.json (siirto, Answer) — the reason for three figures lists every datum except $15\,\text{min}$. That is right under the house rule, because a time span the task sets is exact. Add "the working time $15\,\text{min}$ is exact" so that no student thinks it limits the answer to two figures.
-- inquiry.json (siirto, Reasonableness) — "less than a hundredth of the annual limit" is true but very loose: $12.5\,\mu\text{Sv}$ is $6\cdot10^{-4}$ of $20\,\text{mSv}$. "Under a thousandth" is closer.
-- assets/sims/fy8/fy8-13/sim.js beam() — the photons fly in a flat 2-D fan at a window of fixed size, so the window flashes fall roughly as $1/r$, not $1/r^2$. The `model` box already says the readings are computed. Adding "the number of dots is not the dose rate" would remove any doubt.
-- inquiry.json (tarkistus-2, Reasonableness) — the conclusion that the energy is "slightly higher than that of Cs-137" assumes concrete of the same density. Say so.
-- lesson.md (radon pysähdy) — the fraction that decays is $\ln 2\,t/T_{1/2} \approx 1.0\cdot10^{-5}$. The text's $t/T_{1/2}$ gives the same order of magnitude, so this is acceptable as it stands (C).
+- inquiry.json (siirto, Answer) — the reason for three figures omits $15\,\text{min}$. Add "the working time is exact".
+- inquiry.json (siirto, Reasonableness) — "less than a hundredth" of the limit is loose: $12.5\,\mu\text{Sv}$ is $6\cdot10^{-4}$ of $20\,\text{mSv}$. Write "under a thousandth".
+- sim.js beam() — the photons fly in a flat 2-D fan at a window of fixed size, so the window flashes fall roughly as $1/r$. Add "the number of dots is not the dose rate" to the `model` box.
+- inquiry.json (ennuste-2, third distractor's feedback) — "photons of the same energy" assumes a monoenergetic source, which the `model` box never states. Add "single-energy" there.
+- inquiry.json (tarkistus-2, Reasonableness) — "slightly higher energy than Cs-137" assumes concrete of the same density. Say so.
 
 ## Checked
-- Round-1 blocker fixed. The siirto data now have three figures ($1.80\,\text{mSv/h}$, $1.00\,\text{m}$, $3.00\,\text{m}$, $12.0\,\text{mm}$, $6.00\,\text{mm}$), the answer is $12.5\,\mu\text{Sv}$ and the stated reason matches the data.
-- I recomputed every number in one script with my own formulas and printed them beside lesson-answers.py; all agree. Covered: the sim model values ($10.0$, $4.44$, $2.50$; $10.0$, $5.00$, $1.25\,\mu\text{Sv/h}$), the STUK shares (68 %, 86 %), $\Sigma w_\text{T} = 1$, the 1 Gy heating, the worked example ($1.67\,\text{mGy}$, $33\,\text{mSv}$, $4.0\,\text{mSv}$), Etsi virhe $1.2\,\text{mSv}$, siirto $12.5$ with its mistakes $37.5/25/50/750$, and Tarkista 2 ($2.5$ at $25\,\text{cm}$).
-- These values match their sources: ICRP 103 $w_\text{R}$ and $w_\text{T}$; STUK-A263; radon $94$, $300$ and $200\,\text{Bq/m}^3$ (1044/2018); the dose limits $20$ and $1\,\text{mSv}$ (859/2018); Rn-222 $3.82\,\text{d}$; the half-value thicknesses for Cs-137 (lead ≈ $5.5\,\text{mm}$, concrete ≈ $4\,\text{cm}$).
-- The bar chart is to scale (63.5 px/mSv: 4.0, 1.1, 0.8). The lead curve matches $40\cdot2^{-d/6}$. The concrete graph starts at 80 and reaches 40 at $5.0\,\text{cm}$, as the screenshot shows.
-- sim.js computes $\dot H = 40/r^2\cdot2^{-x/6}$ and $H = \dot H t/60$. The model box states its limits (no air attenuation, no build-up, no background).
+- **Delta (B 536) from a428fc6abaefe6a4; earlier checks stand.** Only the source of the dose limits in lesson.md changed. The decree 1034/2018 (read on Finlex) sets $20\,\text{mSv}$ a year for a radiation worker in 13 § and $1\,\text{mSv}$ a year for the public in 14 §, both as effective dose, so the citation is right. No number changed. Hash 5d7c13396d5778dd at start and end.
+- The hash was the same at the start and at the end.
+- One script recomputed every number with my own formulas, and all agree:
+  - the sim values ($40/10/4.44/2.50$; $40/20/10/5/1.25\,\mu\text{Sv/h}$)
+  - the STUK shares (68 %, 86 %), $\Sigma w_\text{T}=1$ and the heating from 1 Gy
+  - the radon fraction per breath ($1.5\cdot10^{-5}$)
+  - the worked example ($1.67\,\text{mGy}$, $33$, $4.0\,\text{mSv}$)
+  - the pysähdy ($0.5$), virhe ($1.2$) and siirto ($12.5$, with mistake values $37.5/25/50/750$)
+  - tarkistus-2 ($2.5$ at $25\,\text{cm}$)
+- The values match their sources: ICRP 103, STUK-A263, the radon values $94/300/200$ (1044/2018) and the limits $20$ and $1\,\text{mSv}$ (1034/2018). The Cs-137 half-value thicknesses I computed (lead $5.3\,\text{mm}$, concrete $3.8\,\text{cm}$) agree with the text.
+- The figures are to scale: bars at 63.5 px/mSv, the lead curve follows $40\cdot2^{-d/6}$, and the concrete graph goes from 80 to 40 at $5.0\,\text{cm}$.
+- The changed sim.js computes $\dot H=40/r^2\cdot2^{-x/6}$ and $H=\dot H t/60$, the same as the `calc` box. Its limits are stated. The English controls match `howto`.
 - koe-1 and koe-2 lock the right variables, the slider steps reach every listed value, and simState gives `r`, `x` and `Hdot`.
-- Each choice item (kertaus, ennuste 1–3, virhe, tarkistus-1) has exactly one correct option, and every distractor's feedback is correct.
-- The conditions are stated where each law is used: the inverse-square law (small source, little air attenuation) and the half-value model (scattered photons, safety margin).
-- The model answers, the exit ticket and the summary agree with the theory. The content stays inside FY8's scope.
+- Every choice item has exactly one correct option, and every distractor's feedback is right.
+- Each law's conditions are stated where it is used (inverse-square law, half-value model). The mechanisms are right: the stack effect and the radon decay products.
+- The model answers, exit ticket and summary agree with the theory, within FY8 scope.

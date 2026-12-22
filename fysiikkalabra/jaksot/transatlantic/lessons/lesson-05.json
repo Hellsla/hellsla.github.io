@@ -43,9 +43,9 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read what a system is, and how a sensor voltage becomes a number the program can use ($7\\,\\text{min}$).",
-    "Read the three builds, choose one with your team and read its page ($5\\,\\text{min}$).",
-    "Write your prediction of what your system will do ($3\\,\\text{min}$)."
+    "Essential · Read what a system is, and how a sensor voltage becomes a number the program can use ($7\\,\\text{min}$).",
+    "Essential · Read the three builds, choose one with your team and read its page ($5\\,\\text{min}$).",
+    "Essential · Write your prediction of what your system will do ($3\\,\\text{min}$)."
    ],
    "class": "jk-phases",
    "list_class": "jk-strip",
@@ -255,10 +255,10 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Read the safety rules and collect the parts for your build ($4\\,\\text{min}$).",
-    "Build it, following the steps and the picture of your build ($22\\,\\text{min}$).",
-    "Test it and use the checklist when it does not work. Write each test and fix in the test log ($19\\,\\text{min}$).",
-    "Write what the result shows and how sure you are ($5\\,\\text{min}$)."
+    "Essential · Read the safety rules and collect the parts for your build ($4\\,\\text{min}$).",
+    "Essential · Build it, following the steps and the picture of your build ($22\\,\\text{min}$).",
+    "Essential · Test it and use the checklist when it does not work. Write each test and fix in the test log ($19\\,\\text{min}$).",
+    "Essential · Write what the result shows and how sure you are ($5\\,\\text{min}$)."
    ],
    "class": "jk-phases",
    "list_class": "jk-strip",
@@ -578,6 +578,11 @@
    ],
    "open": false,
    "lead": "Copy the table into your notebook. One row for each time you test."
+  },
+  {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Keep your test log: it is the evidence for this lesson's entry."
   },
   {
    "type": "teksti",
@@ -1001,6 +1006,7 @@
     "c-steps",
     "troubleshoot",
     "testlog",
+    "log-row",
     "read-result",
     "further"
    ]

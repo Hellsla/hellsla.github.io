@@ -1,21 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3dda89517560160e
+CONTENT-HASH: b2aa45f8769ad080
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md Kaava — prior knowledge lists the sine and cosine of a right triangle, but no retrieval item tests it and the derivation of $F_x = F\cos\alpha$ is one sentence; add one line under the komponentit figure ("viereinen kateetti = hypotenuusa · cos α") or a short trig item among kertaus, since the angle is measured from the horizontal here.
-- lesson.md "Ylioppilaskokeiden arviointiohjeissa…" paragraph — exam deduction talk sits between the diagram guide and the formula and is not needed to draw; shorten to one sentence or move it into the Yleinen virhekäsitys box.
-- lesson.md the eight-step list is dense for a first pass; keep it, but add the sled situation as step 3's single running example so each bullet is tied to the figure.
-- inquiry.json simulaatio `model` — the sim uses $\overline{F}$ for both rope and handle force while the text teaches $\overline{T}$; say once on the canvas label ("naru: $\overline{F}$ = $\overline{T}$") to avoid a symbol clash with the worked example.
-- inquiry.json workload — two predictions, two experiments, data task, Etsi virhe, hissi, siirto, three checks and a heavy theory section is more than an hour; the optional flags (exp-2, aineisto) help, mark siirto optional too.
+- Koe 1 intro asks for a record at 0, 30 and 60 degrees while the measure table has N, F_x and a; the F_y answer is derived from N. This works, but the table could include F_y to save a step (optional).
+- Pred-1 option "N on noin puolet G:stä" is a weak distractor; a "N = G cos α" distractor would reveal a real misconception.
+- The new scenery (trees, clouds, ice shine, shadow) is in the situation picture only; the force diagram stays clean (white background, red arrows, dashed components, blue v only in the situation picture). Keep scenery out of the force-diagram panel in later changes.
 
 ## Checked
-- Prerequisite Newton 2 is used in the worked example; the opening question (support force in oblique pull vs. standing still) is answered by exp-1, exp-2 and reflect.
-- Pred-1 and pred-2 are refutable by varying only α (F, m, mode locked); option feedback gives model values after commitment and repairs "N = G" and "N > G".
-- Exp-1 numeric (F_y = G − N from the table) makes the student act on the force diagram rather than on a formula.
-- fbd plan: identify (kertaus, check-1), select (hissi, one error per distractor, feedback names it), error (virhe), draw (check-3 with model figure, criteria), equations (exp-1, aineisto, siirto, check-2).
-- Figure catalogue marks the error and option figures as deliberately wrong; no description names the error.
-- Worked example: seven stages, diagram before equations, symbolic first, reasonableness check with sum N + T_y = G.
-- Solutions I read start from the diagram; check-3 criteria are observable and match the prompt.
-- Finnish and glossary terms (tukivoima, jännitysvoima, komponentti, kokonaisvoima) correct.
+Read the whole packet: course goals, slot, glossary, check results, lesson.md (hook, eight steps, formulas, staged worked example with eight stages, misconception, summary), the whole inquiry.json (hook, retrieval, both predictions with their feedback, sim text with model values and simplifications, Koe 1 with locked parameters and min 2, optional Koe 2, conclusion explain, interpret task, reflect, Etsi virhe, hissi select, siirto, checks 1-3 including the draw-yourself task with criteria and model answer), exit-ticket.json and sim-spec.md. Opened the before/after picture sets at 360, 390 and 1280 px (the five states: start, moving with components, push 50 deg 40 kg, push with components, steep pull) and the whole-simulation captures at 360 and 1280 px. Did not open the lesson page captures (shots); the figure bodies were omitted from the packet.
+
+Judgement: texts, controls and tasks are as before and the learning path (predict N and a, vary only the angle, read components, then theory, example, draw alone) stands. The redrawn simulation does not change what a student must work out. The arrows stay in one scale, the labels (N, G, F, F_x, F_y) are legible at 360 px, the blue velocity arrow sits only in the situation picture, colour never carries meaning alone (every arrow is named). The ice and sled drawings are recognisable and make the state (pull versus push, angle) easier to read. The readings below the figure agree with the diagram (G 196 N, N 146 N, F_x 87 N, |F_y| 50 N). The wide layout at 1280 px places the readings and controls compactly under the figures; nothing is cut off. An experiment can refute its prediction (N falls with angle, a falls with angle). Workload fits an hour (optional items marked).

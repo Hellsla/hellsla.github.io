@@ -1,6 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 475172eedc084237
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: fad1f90a236f36d5
 
-1. Blocking: none
-2. Checked: Box 1: first pp step slow because proton to neutron needs the weak interaction; agrees with paragraph (9 billion years -> 'billions of years'). Box 2: 2 keV vs 0.5 MeV, tunnelling explanation matches the paragraph; physically correct. Box 3: equal and opposite momenta (reactants' momentum negligible, a level-appropriate simplification consistent with the formula section E_n/E_alpha = m_alpha/m_n), E_k = p^2/(2m) -> lighter neutron takes the larger share; 17.6*4/5 = 14.1 MeV, 3.5 MeV. LaTeX units correct. Hash recomputed at start and end (identical). Rest of the unit not re-judged (covered by the previous report).
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review of one word: "Add one sentence to your notes:" is now "Add one sentence to your notebook:" (`git diff f811d9ee HEAD`; nothing else in the unit changed). No physics, number or answer is affected. The points below are from the previous PASS (content hash 9676e5e6f36ccd28) and still hold.
+- Read the diff (one added prompt) and the theory text.
+- "Huge gravity and billions of years" agrees with *Fusion in the laboratory*: gravity holds the dense core, and a proton waits about 9 billion years on average.
+- Several correct answers are taught here: higher temperature, D–T fuel, magnetic fields instead of gravity.

@@ -33,10 +33,10 @@
       "lead": "Input · $20\\,\\text{min}$. Your task for this part: answer one question in three sentences.",
       "ordered": true,
       "items": [
-        "Explore the comparison table below and press the buttons to compare worlds ($8\\,\\text{min}$).",
-        "Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
-        "Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
-        "Choose one question from “Choose a question” at the end of this part. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
+        "Essential · Explore the comparison table below and press the buttons to compare worlds ($8\\,\\text{min}$).",
+        "Essential · Read what a human needs and why a habitat must be strong ($5\\,\\text{min}$).",
+        "Essential · Read how heat moves and why insulation matters ($4\\,\\text{min}$).",
+        "Essential · Choose one question from “Choose a question” at the end of this part. Answer it in your notebook in three sentences with the sentence frames: one that compares, one that describes and one that justifies ($3\\,\\text{min}$)."
       ],
       "class": "jk-phases",
       "list_class": "jk-strip"
@@ -214,6 +214,20 @@
         }
       ],
       "note": "Values from NASA's planetary fact sheets, rounded (gravity of Mars: the course value). The dose rates are indicative only: they come from different instruments in different years, and the Earth figure is a person's dose in Finland from all sources, mostly radon and medical examinations, so it does not measure radiation from space. Sources are listed at the end of the page."
+    },
+    {
+      "type": "kuva",
+      "id": "moon-photo",
+      "file": "orientale-basin.webp",
+      "width": 1100,
+      "height": 1100,
+      "alt": "Grey photograph of the Moon's surface covered in craters of all sizes. In the middle, a bullseye pattern of rings surrounds a small dark plain. At the top right the surface fades into shadow.",
+      "caption": "Orientale basin on the Moon, a ring of mountains about 900 kilometres across, seen by an orbiting spacecraft. With no air or weather, the surface wears away only very slowly.",
+      "credit": {
+        "text": "Orientale Basin, mosaic of images from NASA's Lunar Reconnaissance Orbiter, 20 October 2017. Credit: NASA/GSFC/Arizona State University. Source: NASA Science. Resized, shown in greyscale. NASA Media Usage Guidelines: NASA content is generally not subject to copyright in the United States; NASA is acknowledged as the source.",
+        "url": "https://science.nasa.gov/resource/orientale-basin/"
+      },
+      "size": "small"
     },
     {
       "type": "teksti",
@@ -436,10 +450,10 @@
       "lead": "Work · $40\\,\\text{min}$. Your task for this part: find out which of three materials keeps warm water warm for longest, and use the result in a habitat concept.",
       "ordered": true,
       "items": [
-        "Predict which material keeps water warm best, and write down why. Time: $3\\,\\text{min}$.",
-        "Read the safety rules, set up four cups and take the first reading. Time: $7\\,\\text{min}$.",
-        "Take a reading every $2\\,\\text{min}$ for $20\\,\\text{min}$. Between readings, start your habitat sketch. Time: $20\\,\\text{min}$.",
-        "Draw the graph, answer the two reading questions and write your claim. Time: $10\\,\\text{min}$."
+        "Essential · Predict which material keeps water warm best, and write down why. Time: $3\\,\\text{min}$.",
+        "Essential · Read the safety rules, set up four cups and take the first reading. Time: $7\\,\\text{min}$.",
+        "Essential · Take a reading every $2\\,\\text{min}$ for $20\\,\\text{min}$. Between readings, start your habitat sketch. Time: $20\\,\\text{min}$.",
+        "Essential · Draw the graph, answer the two reading questions and write your claim. Time: $10\\,\\text{min}$."
       ],
       "class": "jk-phases",
       "list_class": "jk-strip"
@@ -464,6 +478,19 @@
         "Take every reading at the same times. The time is the same for all cups, so you can compare them directly.",
         "One thing you cannot keep equal: the layers have different thicknesses, because foil is thinner than felt. Measure each layer in $\\text{mm}$ and note it. So the test compares wrappings, material and thickness together."
       ]
+    },
+    {
+      "type": "lista",
+      "id": "shared",
+      "title": "Optional: run the same test as a team in another place",
+      "lead": "This is the one test that two groups can run in the same way and then compare in Lesson 8. It adds nothing to the work you do today. If your teacher names a partner team or another group in your class, agree these points before you start. Then your two tables can be compared.",
+      "items": [
+        "Use the same four set-ups: bare cup, felt, bubble wrap and foil.",
+        "Use the same amount of water ($200\\,\\text{mL}$), a lid on every cup and readings every $2\\,\\text{min}$ for $20\\,\\text{min}$.",
+        "Write down what you could not keep the same: the real starting temperature, the room temperature at the start and the end, the thickness of each layer in $\\text{mm}$, the kind of cup and where the probe sat.",
+        "Label your table with the team code that your teacher gives, for example T3. Do not write names on a table that leaves your notebook. Your teacher collects the tables; this page does not send or save anything."
+      ],
+      "open": false
     },
     {
       "type": "lista",
@@ -648,6 +675,11 @@
           ]
         }
       ]
+    },
+    {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Measurement results for your entry: your cooling graph and your claim."
     },
     {
       "type": "lista",
@@ -1084,6 +1116,7 @@
       "blocks": [
         "vocabulary",
         "compare",
+        "moon-photo",
         "weight",
         "fig-weight",
         "needs",
@@ -1106,6 +1139,7 @@
         "work-activities",
         "predict",
         "fair",
+        "shared",
         [
           "equipment",
           "safety"
@@ -1117,6 +1151,7 @@
         "read",
         "claim",
         "sol-claim",
+        "log-row",
         "errors"
       ]
     },

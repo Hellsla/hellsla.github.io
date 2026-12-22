@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f51b5fbd6c32e740
+CONTENT-HASH: 33e1b59b3ec92686
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lesson.md "Common misconception" — the earlier version showed the wrong value (0.30 A) beside the right one (0.20 A), which made the error concrete. Now it is only stated in words. Consider one short number pair (for example "9.0 V : 30 Ω = 0.30 A instead of 6.0 V : 30 Ω = 0.20 A") so the student sees how large the error is.
-- The Polish items of the previous report that the diff does not touch still apply: the worked example's numbers match the inquiry circuit, tarkistus-1 tests the series current rule, the ennuste-1 prompt, the crossing leads at 1280 px, and the opening question's answer in the core path.
+None.
 
 ## Checked
-- The added rule "against the current ΔV = +RI" completes the sign convention the student needs for a loop. It is consistent with the "in the direction of the current ΔV = -RI" rule beside it and with the potential graph, and it fills a gap for loops that run against the current.
-- The reworded misconception paragraph names the cause (part of the source voltage stays across R1) and gives a check with the current law. It is correct and readable, and its numbers now sit only in the worked example and inquiry.
-- The summary now says "in a loop with one source", a correct narrowing that fits the slot's loop-sum goal. The branch voltage statement is unchanged.
-- The changes add no new concept, no new text beyond one clause, and no workload.
-- Hash identical at the start and at the end (content hash with --lang en).
+Delta review of the two reworded sentences (lesson.md line 70 and line 102), whose wording is fixed by the teacher's approval.
+- Line 70, "two loops through the source": this is correct for the figure. Each loop contains the source, R1 and one of the parallel branches. It also leads straight into "the voltage across parallel branches is the same", so the learning path is unchanged.
+- Line 102, "the rise of the source, 9.0 V, equals the drops of the resistors, 3.0 V and 6.0 V, together": it uses the unsigned values. It still matches the potential graph (+9.0 V, then drops to 6.0 V and 0 V) and its aria-label, and it states Kirchhoff's voltage law more clearly. It does not disclose an answer to any task, because it describes the worked graph.
+- Neither change touches the inquiry, the exercises, the exit ticket, the figures or the page form, so none of those were re-judged.
+- The hash was 33e1b59b3ec92686 at the start and at the end.

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 39c930b50e38683d
+CONTENT-HASH: de45d22a44a4a5be
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] stage-tarkista-390-2 — the changed prompt sits in a closed optional box ("4. Selitystehtävä: Katkeava pilli"), so its new wording is not visible in any capture. I judged it from the diff. It is fluent, and it removes the ambiguous "sivulta vinosti ylhäältä". Optional: "veden pinnan läpi" could be "vedenpinnan läpi", to match "vedenpinnan kohdalla" earlier in the sentence.
+- [Minor] simulation canvas, weak reflected ray (a75/sim-390) — the halo around the faint reflected ray makes it slightly diffuse at small R; acceptable, optional: keep halo alpha proportional to R (already is).
 
 ## Checked
-- Delta: one prompt in inquiry.json changed, with no numbers, symbols or figures.
-- Opened stage-tutki-390-3 and -4, stage-selita-390-6 and stage-tarkista-390-2. The layout around the changed task is intact: no clipping, the closed box sits normally, and the self-assessment rows are unaffected.
-- The model answer and the other text did not change. Other captures were not reopened.
+- Delta (sim.js drawing only): after-captures extra-fy7-10-jalkeen-a75-1280, -a0-390, -lasi-ilma-kokonaisheijastus-390 (fi), before a75-1280 for comparison; this language's own fy7-10-sim-390 and fy7-10-sim-1280.
+- Gradients, light line under surface, lit point, beam halo and laser body: no clipping, labels (LaTeX) and angle arcs unobscured, ray colour unchanged, normal and protractor legible, TIR and normal-incidence states intact; page layout around the sim intact at 390 and 1280 px.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -269,7 +269,7 @@ m &= e \cdot E \\
 &\cdot 10^{6}\,\text{kWh} \\
 &= 2.1 \cdot 10^{9}\,\text{g}
 \end{aligned}
-$$. Substituting $1\,\text{g} = 10^{-6}\,\text{t}$: the emissions are about $2100\,\text{t}$ of carbon dioxide a year. A wind turbine burns nothing in operation, but manufacturing its steel and concrete, transporting it, building it and dismantling it cause emissions.
+$$. Substituting $1\,\text{g} = 10^{-6}\,\text{t}$: the emissions are about $2100\,\text{t}$ of carbon dioxide a year, about $5\,\text{t}$ per resident ($400$ residents), which is a reasonable order of magnitude. A wind turbine burns nothing in operation, but manufacturing its steel and concrete, transporting it, building it and dismantling it cause emissions.
 
 So its life-cycle emission factor is a few tens of grams per kilowatt-hour or less, not zero. The claim is therefore inaccurate: wind power is low-emission, and its emissions are only a fraction of the emissions of diesel, but it is not completely emission-free.
 

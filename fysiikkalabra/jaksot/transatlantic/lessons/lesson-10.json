@@ -43,10 +43,10 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "$7\\,\\text{min}$: read what happened on Apollo 13 and how a story differs from the record.",
-    "$6\\,\\text{min}$: read how a crew breathes and how electrical power and energy are shared.",
-    "$12\\,\\text{min}$: Book Club III, first in your reading group and then in a mixed group.",
-    "$4\\,\\text{min}$: read the five questions of a failure analysis and the energy budget table."
+    "Essential · $7\\,\\text{min}$: read what happened on Apollo 13 and how a story differs from the record.",
+    "Essential · $6\\,\\text{min}$: read how a crew breathes and how electrical power and energy are shared.",
+    "Essential · $12\\,\\text{min}$: Book Club III, first in your reading group and then in a mixed group.",
+    "Essential · $4\\,\\text{min}$: read the five questions of a failure analysis and the energy budget table."
    ],
    "lead": "Input · $29\\,\\text{min}$. Your task for this part: in Figure 1, find one step where a check could have stopped the chain, and say which check.",
    "ordered": true,
@@ -375,6 +375,7 @@
     "Find one decision made with too little information. What did the people know, and what did they guess?",
     "Which claim in your section can you check with a source or a calculation, and which part is story?",
     "Critical thinking: how plausible is one solution in your book? What would you need to know to be sure?",
+    "Project link: who decides when your own test fails, and what do you check first? Compare with your section.",
     "Write one sentence in your Mission Log: what did the book show you about science and human decisions?"
    ],
    "lead": "You have $4\\,\\text{min}$ in your reading group, so choose two of the questions and choose a speaker (the one who has the clearest answer). In the mixed group the speakers have $8\\,\\text{min}$: each gives one answer and the group compares them. Use your role from the list of your group. Take the next role, so that nobody has the same role twice in a row.",
@@ -423,8 +424,8 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "$11\\,\\text{min}$: energy budget. Fill the table so that the systems fit the battery.",
-    "$20\\,\\text{min}$, no longer: adapter model. Sketch, build, test and improve."
+    "Essential · $11\\,\\text{min}$: energy budget. Fill the table so that the systems fit the battery.",
+    "Essential · $20\\,\\text{min}$, no longer: adapter model. Sketch, build, test and improve."
    ],
    "lead": "Work · $31\\,\\text{min}$. Your task for this part: keep the air, the navigation, the radio and the cooling running to the end of the trip, and join a square part to a round part with a few materials.",
    "ordered": true,
@@ -658,6 +659,11 @@
     "Write two sentences. First, which systems were kept at their minimum and why. Second, what the reserve is for. If you could add one thing to the spacecraft to make the budget easier, what would it be, and what would it cost? Then open the model budget and compare it with your own. Figure 2, below the model, shows the same numbers on one axis."
    ],
    "title": "What does the budget show?"
+  },
+  {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Evidence for your entry: your energy budget table and why you gave some systems more than their minimum."
   },
   {
    "type": "lista",
@@ -1099,6 +1105,7 @@
     "budget-steps",
     "budget-record",
     "read-budget",
+    "log-row",
     "further",
     "sol-budget",
     "fig-budget"

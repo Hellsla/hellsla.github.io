@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3850539dd27b5ea0
+CONTENT-HASH: 06bc7718f55fa0c1
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-4-stage-ennusta-390-1 / open-ennusta-1280, fi-easy — the "40 W", "hyöty" and "häviö" labels inside the four small energy-flow pictures are very small at 390 px and 1280 px (~8 px) — acceptable as option thumbnails; if the figure source is ever redrawn, enlarge the labels slightly.
+- [Minor] sim (other devices) — only the initial state (hehkulamppu) was captured, so the redrawn kettle, motor, car and LED pictures were not seen; the code change is shading and decoration only — look at them at the next full review.
+- [Minor] fy2-4-stage-ennusta-390-1 — the carried-over note stays: the labels in the small option pictures are about 8 px — enlarge them if the figure is ever redrawn.
 
 ## Checked
-- fy2-4-stage-ennusta-390-1.png (phone, Ennusta stage, ennuste-2 with four option pictures) and fy2-4-open-ennusta-1280.png (laptop, 2x2 option grid, ennuste-1 closed under the optional box) in Finnish (fi-easy).
-- Pictures match their options (5 %: thin useful arrow, 90 %: thin loss arrow, 60 %, 30 % between), same scale and palette, nothing clipped or overlapping, text beside each picture reads, option cards stay equal-height with no large empty gap; no horizontal overflow.
-- ennuste-1 pictures are inside the closed optional box and were not opened in a capture; the same figure component renders them. Delta covered only the ennuste-1/2 picture options.
+- Delta: only assets/sims/fy2/fy2-4/sim.js changed (soft shadows, rim light, chevrons on the arrows, shaded bulb).
+- fy2-4-sim-1280.png and fy2-4-sim-390.png: the arrows still read as input, useful (green) and loss (orange); the widths match the powers; the chevrons are subtle and the arrow outlines are intact. The LaTeX labels P_o, P_a, P_h, η and the units are legible and unclipped. The readout, the sliders, the speed select and the closed boxes sit in order, with no overflow at 390 px.
+- The text, the figures and the exercises are unchanged and were not reopened.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

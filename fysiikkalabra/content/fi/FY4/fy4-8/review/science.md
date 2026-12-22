@@ -1,21 +1,26 @@
 VERDICT: PASS
-CONTENT-HASH: 8e2845a086eb9910
+CONTENT-HASH: fbe5e8ad28f64439
 
 ## Blocking
 
 ## Polish
-- inquiry.json pred-3, feedback of the "kaarevalla radalla" option — "Pidempi rinne on myös loivempi": the 21 m arc starts at about 58° at h = 10 m, which is steeper than the 45° ramp. It is gentler only on average (10 m over 21,4 m of track). — write "keskimäärin loivempi".
-- lesson.md:259 — "kokonaisvoiman työ on $\Sigma F\, s$" gives no sign convention here. It is right only when $\Sigma F$ is the component in the direction of motion, as in the $W = F s$ definition above. — add "(liikkeen suuntainen komponentti)" or refer back to it.
-- lesson.md:349 — the reasonableness check brings in a 24 m slope length that the task does not give. The check is correct as a hypothetical, but a student may read it as task data. — keep the "Jos" wording visible, or put the length into the task statement.
+- assets/sims/fy4/fy4-8/sim.js:1084–1086 — the new far hills on the horizon reach about 4 m on the scene's scale and sit behind the 0–5 m part of the pole and the lower ramps. They are pale and do not hide the track, so the heights are still read off the pole. — if a student ever reads the horizon as a height, lower `base` to about 1–1.5 m.
+- assets/sims/fy4/fy4-8/sim.js:1165 — `bar()` now skips any bar shorter than 0.5 px, and it also skips a negative length that the old `p.rect` would have drawn. In this model that never happens (F ≥ 0, so W ≤ 0, and E_p, E_k, E_mek ≥ 0 with the zero level at the floor). — add a comment in case W > 0 is ever added.
+- inquiry.json pred-3, feedback of the "kaarevalla radalla" option (carried over from the previous review) — "Pidempi rinne on myös loivempi": the 21 m arc starts at about 58° at h = 10 m, which is steeper than the 45° ramp. It is gentler only on average. — write "keskimäärin loivempi".
+- lesson.md:260 (carried over) — "kokonaisvoiman työ on $\Sigma F\, s$" is right only when ΣF is the component in the direction of motion. — refer back to the sign convention of W = F s.
 
 ## Checked
-- I recomputed every number in one script with my own formulas: the worked example (924,16 J; 1569,6 J; −645,44 J; 9,90 m/s; 41 %; 27 N), the cart (36 J, 6,0 m/s), the swing (4,852 m/s and its 3 mistakes), check-2 (14,69 m/s and its 3 mistakes), Etsi virhe (6,4 / 4,2 / 5,4 m/s) and the hook (28,0 m/s). All agree with lesson-answers.py, and the rounding is justified by the limiting data.
-- I solved the sim's curved-track case analytically, from $mgh_1 - F(L_1+6+L_2) = mgh_2$ with $L = R\arccos(1-h/R)$: F = 100 N gives h₂ 8,79 m, s 47,4 m, ΔE −4,74 kJ, and F = 200 N gives 7,66 m, 45,9 m, −9,19 kJ. These match the RK4 port and every feedback and model answer. v_pohja is 14,0 m/s for all masses and both tracks, and h₂ = 10,0 m without resistance.
-- sim.js: Newton's 2nd law along the arc length, energies computed from the state and W = −F s from its definition, so the energy principle comes out as a result rather than being built in. The port in lesson-answers.py is line-for-line equivalent. simState gives vpohja, h2, s and dEm.
-- Experiments: each locks the other three parameters and varies one (m, F, rata). The initial values match the intros.
-- Predictions, Etsi virhe and the checks each have exactly one correct option, and every distractor's feedback gives the right reason.
-- Theory: W = Fs (component along the motion, signed); the derivation of work–kinetic energy from a = (v₂−v₁)/t and Δx = (v₁+v₂)t/2 is correct; W_G = −ΔE_p; the energy principle and the conservation law are stated with their conditions (only the weight does work; the ground or air is at rest).
-- The normal force and chain tension do no work, which is justified. Losses are described as conversion to internal energy (no "lämmöksi"), and the total energy is conserved.
-- Figures: in "palkit" (said to be to scale) 160 − 64 = 96 px, which matches. "laakso" splits the energy into halves at half height, and its velocity arrows have the ratio 1/√2.
-- The misconception section states its condition ("vastusvoima yhtä suuri").
-- Scope: FY4 central content "mekaanisen energian säilyminen ja mekaniikan energiaperiaate"; nothing from later courses.
+- The whole packet: course goals and scope, slot, glossary, check results, lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, the full sim.js and the guardrails. I also read `git diff origin/main...HEAD -- sim.js`: only the drawing in scene() (sky, hills, supports, rail, car, arrow) and in energy() changed. geo, step (RK4, a = −g·dy/du − F/m), restart, the controls, the adapter, simState and the readout texts are unchanged.
+- The bars keep one scale k = (zero − top)/E_mek0, with W drawn down from zero and clipped at `bot`. The zero line is now redrawn over the bars' feet. The E_mek0 dashed line is unchanged.
+- The arrow keeps its tangent direction and its length rule (∝ |v|, at least 10 px), and its head is at most 0.75 of the length, so a short arrow still points the right way. The car stays tilted along the track, with its wheels on the rail.
+- Screenshots sim-t50-1280 and sim-t50-390 were taken after the change. In both the readout agrees with the bars: E_k + E_p = E_mek = 39,24 kJ at the dashed line, and v_pohja = 14,01 m/s.
+- One script recomputed every number with my own formulas: for the sim, mgh1 − F(L1 + 2B + L2) = mgh2 with L = R·acos(1 − h/R) or h/sin45°; the lesson's numbers directly.
+  - F = 100 / 200 / 300 N: h2 8,79 / 7,66 / 6,60 m; s 47,4 / 45,9 / 44,5 m; ΔE_mek = −F s = −4,74 / −9,19 / −13,36 kJ.
+  - Straight track, F = 200 N: h2 8,37 m.
+  - v_pohja = 14,0 m/s for every mass and both tracks.
+  - Worked example −645 J, 9,90 m/s, 41 %, 27 N; siirto 4,852 m/s and its mistakes; virhe 4,17 / 6,44 / 5,42 m/s; check-2 14,69 m/s and its mistakes; hook 28,0 m/s.
+  - All match lesson-answers.py, the feedback and the model answers.
+- Every choice item has exactly one correct option, and each distractor's feedback gives the right physics. exp-1, exp-2 and exp-3 each lock the other three parameters, and simState gives vpohja, h2, s and dEm.
+- Figures: "palkit" is to scale as it says (160 − 64 = 96 px). "laakso" says it is not to scale.
+- Definitions, conditions and causality follow the guardrails: the normal force does no work, losses become internal energy (no "lämmöksi"), and conservation is stated only when resistance is neglected.
+- Hash fbe5e8ad28f64439 at the start and at the end.

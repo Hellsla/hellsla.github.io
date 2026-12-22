@@ -1314,7 +1314,7 @@
         {
           "id": "a",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "What is the voltage induced in the coil during the interval $0$–$0.40\\,\\text{s}$ and during the interval $0.60$–$0.80\\,\\text{s}$?",
           "hints": [
             "What does the induced voltage depend on? What do you need to read from the graph?",
@@ -1348,7 +1348,7 @@
             },
             {
               "key": "calculation",
-              "points": 1,
+              "points": 2,
               "detail": "$$\\begin{aligned}\\lvert e_1 \\rvert &= 120 \\cdot \\dfrac{8.0 \\cdot 10^{-3}\\,\\text{Wb}}{0.40\\,\\text{s}} \\\\&= 2.4\\,\\text{V}\\end{aligned}$$ and $$\n\\begin{aligned}\n\\lvert e_3 \\rvert &= 120 \\cdot \\dfrac{3.0 \\cdot 10^{-3}\\,\\text{Wb}}{0.20\\,\\text{s}} \\\\\n&= 1.8\\,\\text{V}\n\\end{aligned}\n$$"
             },
             {
@@ -1361,7 +1361,7 @@
         {
           "id": "b",
           "kind": "calc",
-          "points": 4,
+          "points": 5,
           "text": "How much electrical energy is converted into internal energy in the coil circuit during the whole $0.80\\,\\text{s}$?",
           "hints": [
             "In which intervals does a current flow in the circuit, and in which does it not?",
@@ -1386,7 +1386,7 @@
             },
             {
               "key": "calculation",
-              "points": 1,
+              "points": 2,
               "detail": "$$\\begin{aligned}W &= \\dfrac{(2.4\\,\\text{V})^2}{8.0\\,\\Omega} \\cdot 0.40\\,\\text{s} \\\\&+ \\dfrac{(1.8\\,\\text{V})^2}{8.0\\,\\Omega} \\cdot 0.20\\,\\text{s} \\\\&= 0.72\\,\\text{W} \\cdot 0.40\\,\\text{s} \\\\&+ 0.41\\,\\text{W} \\cdot 0.20\\,\\text{s} \\\\&= 0.29\\,\\text{J} + 0.082\\,\\text{J} \\\\&\\approx 0.37\\,\\text{J}\\end{aligned}$$"
             },
             {
@@ -1399,7 +1399,7 @@
         {
           "id": "c",
           "kind": "word",
-          "points": 4,
+          "points": 5,
           "text": "Explain the direction of the induced current in the different intervals. How does the value zero of the flux, at the moment when the flux changes its sign, affect the current?",
           "hints": [
             "What does Lenz's law say about the effect of the induced current on the change of the flux? In which interval is there no current at all?",
@@ -1425,7 +1425,7 @@
             {
               "text": "Concludes that at $0.25\\,\\text{s}$ the flux is zero but its rate of change is the same as before and after ($-20\\,\\text{mWb/s}$). The induced voltage depends on the rate of change of the flux and not on its value, so the voltage is $2.4\\,\\text{V}$ and the direction of the current does not change.",
               "tag": "communication",
-              "points": 1
+              "points": 2
             }
           ]
         }

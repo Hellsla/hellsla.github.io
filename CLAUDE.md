@@ -25,7 +25,7 @@ and the map of checks `fysiikkalabra/docs/QUALITY.md`.
    is invisible to other sessions, so an item is taken by an open pull request: before starting, look at the open pull
    requests; make your first commit mark the item `Varattu: <branch>` and open the draft pull request right away. The
    pull request that finishes the item removes it from the queue.
-3. **Normally at most three workers at a time, each on a different course; when the teacher says the work is urgent, no limit** (teacher 2026-11-15). Teacher 2026-11-19: for now at most three workers at a time (was five, 2026-11-16). Teacher 2026-12-03 (B 196 in `fysiikkalabra/docs/hyvaksynnat.md`): at most five workers at a time. Teacher 2026-12-09 (B 341): at most ten workers at a time, and ten are kept until the queue starts to empty. Work on one course runs one after another
+3. **Normally at most three workers at a time, each on a different course; when the teacher says the work is urgent, no limit** (teacher 2026-11-15). Teacher 2026-11-19: for now at most three workers at a time (was five, 2026-11-16). Teacher 2026-12-03 (B 196 in `fysiikkalabra/docs/hyvaksynnat.md`): at most five workers at a time. Teacher 2026-12-09 (B 341): at most ten workers at a time, and ten are kept until the queue starts to empty. Teacher 2026-12-22 (B 539): twenty workers at a time. Teacher 2026-12-22 (B 540): ten more, about thirty at a time. Work on one course runs one after another
    (the same files). A change to anything shared (`fysiikkalabra/scripts/`, `templates/`, `site/site.css`,
    `curriculum.json`, `local-courses.json`, `lang/`, `.github/workflows/`, `.claude/`) runs alone and merges first.
 4. **Merge order.** Shared-file changes first, then content in the order the queue lists it. Before the teacher
@@ -38,8 +38,15 @@ and the map of checks `fysiikkalabra/docs/QUALITY.md`.
    word for word into `fysiikkalabra/docs/hyvaksynnat.md` on `main`. That file says what A covers and how B is recorded.
 6. **Green pull-request CI does not mean a green `main`.** The browser checks test only the pages a change can alter
    (`scripts/ci_scope.py`), and the run on `main` after the merge compares against a different base than the pull
-   request did, so it can test pages the pull request's run did not (#528 → en/fy1-1, 2026-11-13). Only the weekly
-   or a manual run tests the whole site. After a merge, look at the run on `main`.
+   request did, so it can test pages the pull request's run did not (#528 → en/fy1-1, 2026-11-13). Since work queue 83.3
+   (teacher 2026-12-13, B 415) the run on `main` is compared with the last commit of `main` whose run passed, so every
+   commit since it counts, and a change to anything shared (rule 3's list) runs the browser checks over the whole site on
+   `main` too. Since work queue 83.8a (teacher 2026-12-14 "joo", B 431, and "hyväksyn sen mutta ajo automaattisesti yöllä", B 432) a
+   shared pull request tests the whole site itself before it merges (no longer the SMOKE sample), and a push to `main` whose tree
+   (`HEAD^{tree}`) is exactly the tree that a passed whole-site pull request run tested (its artifact `tested-<tree>`) is not tested
+   again: that run (mode `reuse`) only builds and publishes the site. If `main` moved on after the pull request's run, the tree
+   differs and the run on `main` is as before. Otherwise only the nightly full run (01:30 UTC, automatic) or a manual run tests the whole site of `main` itself, and neither is ever
+   skipped; a red nightly run is a red `main` (rule 1). A `reuse` run published a site only if its own `site` job built it and `qa` passed. After a merge, look at the run on `main`.
 7. **Cost.** Keep worker sessions short; follow the model routing and budgets in `.claude/commands/lesson.md`. Planning
    and writing that changes no file in this repository belongs in a Claude project, not a Claude Code session.
 

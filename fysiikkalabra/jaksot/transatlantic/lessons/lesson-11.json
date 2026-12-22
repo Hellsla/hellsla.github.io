@@ -18,7 +18,7 @@
    "id": "fig-canvas",
    "file": "l11-canvas.svg",
    "size": "small",
-   "alt": "The Innovation Canvas as seven boxes numbered 1 to 7: Problem, User, Solution, Scientific evidence, Costs and resources, Benefits, and Impact on people and environment.",
+   "alt": "The Innovation Canvas as seven boxes numbered 1 to 7: Problem, User, Solution, Scientific evidence, Costs and resources, Limitations, and Next step.",
    "caption": "Figure 1. The Innovation Canvas has seven boxes. You fill them in today, in this order, for your Mission Project. The drawing is made for this course."
   },
   {
@@ -43,9 +43,9 @@
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Read how technology made for space is used on Earth, and who uses it ($8\\,\\text{min}$).",
-    "Read about users, customers, value, costs and impact ($8\\,\\text{min}$).",
-    "Look at the cost calculator and the pitch frames ($4\\,\\text{min}$)."
+    "Recommended · Read how technology made for space is used on Earth, and who uses it ($8\\,\\text{min}$).",
+    "Essential · Read about users, customers, value, costs and impact ($8\\,\\text{min}$).",
+    "Essential · Look at the cost calculator and the pitch frames ($4\\,\\text{min}$)."
    ],
    "lead": "Input · $20\\,\\text{min}$. Your task for this part: decide who your user is and what they need.",
    "ordered": true,
@@ -61,11 +61,12 @@
     "The user is the person who uses the solution. The customer is the person or group who pays for it. They can be different.",
     "A value proposition says what the user gains, in one sentence.",
     "Cost is the money you spend. Resources are also time, tools and help.",
-    "Scientific evidence is a measurement or a result from a test. A guess is not evidence, and the canvas should say which is which.",
-    "A solution can be commercial (someone pays for it) or non-commercial (it helps without being sold). Both can have a large impact.",
-    "Impact is what changes for people and for the environment, good and bad."
+    "Scientific evidence is a measurement or a result from a test. A guess is not evidence, and the canvas should say which is which. A company's own statement is a claim until someone independent confirms it.",
+    "A solution can be commercial (someone pays for it) or non-commercial (it helps without being sold). Both can have a large impact, and a project does not have to become a company.",
+    "Impact is what changes for people and for the environment, good and bad.",
+    "A limitation is something your solution cannot do yet, or a problem it may cause. Naming it is a strength, not a weakness."
    ],
-   "lead": "Seven ideas carry the lesson.",
+   "lead": "Eight ideas carry the lesson.",
    "open": false
   },
   {
@@ -133,6 +134,16 @@
      "pitch",
      "a short talk that explains an idea and asks for support",
      "I give a 60-second pitch."
+    ],
+    [
+     "limitation",
+     "something the solution cannot do yet, or a problem it may cause",
+     "A limitation is that it was tested only indoors."
+    ],
+    [
+     "claim",
+     "a statement that someone says is true and has not been checked by others",
+     "The company says its sensor is the most accurate. That is a claim."
     ]
    ],
    "open": false
@@ -188,7 +199,7 @@
    "text": [
     "Ask first: who has the problem? That person is the user. The customer is the one who pays, and sometimes it is another person. A school may pay for a sensor that students use. A solution fails if it solves a problem nobody has, or if the user does not want it. So talk to the user before you build more.",
     "Then write the value proposition in one sentence: what does the user gain? A frame: “For [user] who [problem], our [solution] gives [benefit], because [evidence].” Use a number from your own test when you have one.",
-    "Some solutions are sold and some are not. Commercial means that customers pay and the income pays for the work. Non-commercial means the aim is the benefit itself, for example a school project, a public service or a free program. Decide which kind your project is."
+    "Some solutions are sold and some are not. Commercial means that customers pay and the income pays for the work. Non-commercial means the aim is the benefit itself, for example a school project, a public service or a free program. Decide which kind your project is. Not every project must grow into a company. A solution that helps people and is not sold is a good result too."
    ]
   },
   {
@@ -214,7 +225,78 @@
    "id": "impact",
    "title": "Impact on people and the environment",
    "text": [
-    "Every solution changes something. Ask four questions: What does it do for the user? Who else is affected? What material and energy does it use to make and to run? What happens to it when it is no longer needed? A better answer to the last two questions makes the solution more sustainable. Write both good and bad effects. A canvas that lists only good effects is not honest."
+    "Every solution changes something. Ask four questions: What does it do for the user? Who else is affected? What material and energy does it use to make and to run? What happens to it when it is no longer needed? A better answer to the last two questions makes the solution more sustainable. Write both good and bad effects. A canvas that lists only good effects is not honest. The bad effects and the limits go in box 6, Limitations."
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "eight",
+   "title": "Eight questions for your team",
+   "text": [
+    "Every team should be able to answer eight questions about its own Mission Project. They are the canvas written as questions, so the canvas answers them. You do not need a business plan. You need honest answers and a clear line between what you know and what you guess."
+   ]
+  },
+  {
+   "type": "taulukko",
+   "id": "eight-table",
+   "title": "Eight questions",
+   "caption": "Each question has a box in the canvas",
+   "head": [
+    "Question",
+    "Canvas box",
+    "How to answer"
+   ],
+   "rows": [
+    [
+     "Who has this problem?",
+     "2 User",
+     "Someone you can name as a kind of person, such as the student gardeners. Ask two classmates, not everybody."
+    ],
+    [
+     "How serious is it?",
+     "1 Problem",
+     "How often it happens and what it costs or harms. Use a number if you have one, or write “guess”."
+    ],
+    [
+     "What solutions already exist?",
+     "3 Solution",
+     "Find one existing product or method. Say what it does well and what yours does differently."
+    ],
+    [
+     "What makes our solution useful?",
+     "3 Solution",
+     "The value sentence: what does the user gain?"
+    ],
+    [
+     "What evidence supports our claims?",
+     "4 Scientific evidence",
+     "A measured result with a unit. Mark every guess, and mark a company's claim as “company says”."
+    ],
+    [
+     "What would one prototype cost?",
+     "5 Costs and resources",
+     "The cost calculator, with prices from your teacher."
+    ],
+    [
+     "What would make the solution difficult to scale?",
+     "6 Limitations",
+     "Think of ten copies, not one: parts, time, skills, safety, price (Exercise 2)."
+    ],
+    [
+     "What would we test next?",
+     "7 Next step",
+     "The guess that matters most, and the test that would settle it. Lesson 12 uses it."
+    ]
+   ]
+  },
+  {
+   "type": "teksti",
+   "id": "claims",
+   "title": "Company claim or confirmed fact?",
+   "text": [
+    "Space companies tell their own story, and that is fair. But a statement on a company's own page is the company's claim. It tells you what the company says, not yet what is true. Sort every statement into one of three kinds.",
+    "Company says: only the company, or a text copied from it, gives this. Confirmed: an independent source also gives it, for example a space agency, a university or a news report that checked it. Measured: you or someone else measured it with a method that others can repeat.",
+    "In your canvas, write who says each claim. The cases on the Mission Projects page have a table “Who says it?” that does this for each company. Some facts there rest on the company alone, and the table says so."
    ]
   },
   {
@@ -258,6 +340,14 @@
     [
      "Ask for feedback",
      "“What was clear? What would you change?”"
+    ],
+    [
+     "Say who said it",
+     "“The company says …; we have not found an independent check.”"
+    ],
+    [
+     "Name a limit",
+     "“A limit of our solution is … . We will test … next.”"
     ]
    ],
    "open": false,
@@ -268,10 +358,10 @@
    "id": "work-activities",
    "title": "Today's activities, part 2: work",
    "items": [
-    "Look at your Mission Project from the user's side and write down what you know and what you guess ($8\\,\\text{min}$).",
-    "Fill in the Innovation Canvas ($12\\,\\text{min}$).",
-    "Fill in the cost calculator ($8\\,\\text{min}$).",
-    "Write your $60$-second pitch and give it once in pairs ($12\\,\\text{min}$)."
+    "Essential · Look at your Mission Project from the user's side and write down what you know and what you guess ($8\\,\\text{min}$).",
+    "Essential · Fill in the Innovation Canvas ($12\\,\\text{min}$).",
+    "Essential · Fill in the cost calculator ($8\\,\\text{min}$).",
+    "Essential · Write your $60$-second pitch and give it once in pairs ($12\\,\\text{min}$)."
    ],
    "lead": "Work · $40\\,\\text{min}$. Your task for this part: find out who needs your Mission Project, and say it in $60\\,\\text{s}$.",
    "ordered": true,
@@ -303,7 +393,7 @@
    "id": "step1",
    "title": "Step 1 · The user's side",
    "text": [
-    "Write down four lines about your Mission Project: who might use it, what problem it solves for them, what you know about this from your own tests, and what you only guess. Ask two classmates the question: “Would you use this, and what would stop you?” Write their answers without names. Their answers are opinions, not data, but they show you what to check next."
+    "Write down five lines about your Mission Project: who might use it, what problem it solves for them and how serious it is, one solution that already exists (a product, a method, or a case on the Mission Projects page), what you know from your own tests, and what you only guess. Ask two classmates the question: “Would you use this, and what would stop you?” Write their answers without names. Their answers are opinions, not data, but they show you what to check next."
    ]
   },
   {
@@ -311,14 +401,14 @@
    "id": "step2",
    "title": "Step 2 · Fill in the Innovation Canvas",
    "text": [
-    "Copy the table below into your notebook and fill in the seven rows in order. Keep each answer to one or two sentences. In the evidence row, write a measured result from your Lesson 2, 7 or 8 tests, with its unit. If you have no evidence yet, write “guess” and what test would give it. The example row is only an example for a made-up project."
+    "Copy the table below (the eight questions above give the answers) into your notebook and fill in the seven rows in order. Keep each answer to one or two sentences. In the evidence row, write a measured result from your Lesson 2, 7 or 8 tests, with its unit. If you have no evidence yet, write “guess” and what test would give it. The example row is only an example for a made-up project."
    ]
   },
   {
    "type": "taulukko",
    "id": "canvas",
    "title": "Innovation Canvas",
-   "caption": "The seven rows with a question and an example for an example project: a low-cost temperature logger for a school greenhouse",
+   "caption": "The seven rows with a question and an example for an example project: a low-cost temperature logger for a school greenhouse. A project does not have to be a company.",
    "head": [
     "Box",
     "Question",
@@ -327,7 +417,7 @@
    "rows": [
     [
      "1 Problem",
-     "What goes wrong, and for whom?",
+     "What goes wrong, for whom, and how serious is it?",
      "Plants in a school greenhouse freeze on cold nights and nobody notices."
     ],
     [
@@ -337,12 +427,12 @@
     ],
     [
      "3 Solution",
-     "What does it do, in one sentence?",
-     "A logger that records the temperature every $10\\,\\text{min}$ and shows the lowest value of the night."
+     "What does it do in one sentence? What does the user gain? What exists already?",
+     "A logger that records the temperature every $10\\,\\text{min}$ and shows the lowest value of the night. The gardeners know when to cover the plants. A plain thermometer exists, but it shows only the present value."
     ],
     [
      "4 Scientific evidence",
-     "What has been measured? What is a guess?",
+     "What has been measured? What is a guess? Who says each claim?",
      "Test: the logger followed a thermometer within $0.5\\,\\text{K}$ in five tries (example). Guess: it works outside in the cold."
     ],
     [
@@ -351,14 +441,14 @@
      "Parts $21.00\\,\\text{EUR}$ (see the cost calculator), plus two lessons of time."
     ],
     [
-     "6 Benefits",
-     "What does the user gain?",
-     "Fewer lost plants; the gardeners know when to cover them."
+     "6 Limitations",
+     "What can go wrong? Who else is affected, and what about material and energy? What would make it hard to make many?",
+     "Not tested outside in the cold. Uses a small battery; electronics must be recycled at the end. Wiring and checking $20$ loggers would be hard for one teacher."
     ],
     [
-     "7 Impact on people and environment",
-     "Who else is affected? What about material and energy?",
-     "Less waste of plants. Uses a small battery; electronics must be recycled at the end."
+     "7 Next step",
+     "What would we test next? Which guess matters most?",
+     "Leave the logger in the greenhouse for three cold nights and compare it with a thermometer."
     ]
    ],
    "lead": "Copy the first two columns into your notebook and write your own third column."
@@ -432,6 +522,11 @@
    ]
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Evidence for your entry: your Innovation Canvas and cost table. Mark what is still a guess."
+  },
+  {
    "type": "lista",
    "id": "further",
    "title": "Go further (optional)",
@@ -474,8 +569,8 @@
      "A total for the prototype materials, and what else is needed"
     ],
     [
-     "Impact",
-     "One good and one bad effect on people or the environment"
+     "Limits",
+     "One limit or bad effect, and the next test that would show whether it matters"
     ],
     [
      "Delivery",
@@ -704,7 +799,7 @@
    "items": [
     "Who is the user of our project, and what problem do we solve for them? Two sentences. Did this change your prediction?",
     "What is our evidence, and what is still a guess? One sentence each, with a number and a unit for the evidence.",
-    "What do the prototype materials cost, and what is the one thing we change after the feedback on our pitch? One sentence."
+    "What do the prototype materials cost, what is our next step, and what is the one thing we change after the feedback on our pitch? Two sentences."
    ],
    "lead": "$8\\,\\text{min}$, then the check yourself ($4\\,\\text{min}$) and one improvement of your pitch, shown to your partner ($3\\,\\text{min}$). Write your entry in your notebook. Keep your canvas, cost table and pitch with it. Nothing on this page saves or sends what you write.",
    "ordered": true
@@ -716,7 +811,8 @@
    "items": [
     "A school buys a sensor and students use it. Who is the user and who is the customer?",
     "A prototype needs $4$ parts at $2.50\\,\\text{EUR}$ and $1$ part at $6.00\\,\\text{EUR}$. What is the cost?",
-    "Why should the evidence box of the canvas hold a measurement, not an opinion?"
+    "Why should the evidence box of the canvas hold a measurement, not an opinion?",
+    "A company website says its device is “the most accurate in the world”. Is that evidence? What would you look for?"
    ],
    "lead": "Answer in your notebook in one sentence each, then open the answers ($4\\,\\text{min}$).",
    "ordered": true
@@ -742,6 +838,12 @@
      "text": [
       "3. An opinion can be wrong and cannot be checked by someone else. A measurement with a unit can be repeated, so a listener can trust it, and a missing measurement shows what to test next."
      ]
+    },
+    {
+     "type": "teksti",
+     "text": [
+      "4. It is only the company's claim. Look for a measurement with a unit and a method that others can repeat, or for an independent source such as an agency, a university or a news report that checked it. If you find none, write “the company says”."
+     ]
     }
    ]
   },
@@ -765,7 +867,7 @@
    "type": "linkit",
    "id": "sources",
    "title": "Sources",
-   "lead": "The NASA statements in the text are read from these pages: the number of spin-offs from the first, the Mars technology and the breweries from the second, the picture method from the third. The prices, the lifetimes, the masses and the canvas example are made-up examples for practice. No constant from the MAFY tables is used.",
+   "lead": "The NASA statements in the text are read from these pages: the number of spin-offs from the first, the Mars technology and the breweries from the second, the picture method from the third. The prices, the lifetimes, the masses and the canvas example are made-up examples for practice. No constant from the MAFY tables is used. The company statements on the Mission Projects page are sorted into the company's own claims and independent sources in its table “Who says it?”.",
    "links": [
     {
      "title": "NASA: Technology Transfer and Spinoffs",
@@ -811,6 +913,9 @@
     "cost-f",
     "cost-2",
     "impact",
+    "eight",
+    "eight-table",
+    "claims",
     "cultures",
     "language"
    ]
@@ -828,6 +933,7 @@
     "step3",
     "calc",
     "step4",
+    "log-row",
     "further"
    ]
   },

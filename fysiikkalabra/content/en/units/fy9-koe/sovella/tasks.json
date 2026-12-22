@@ -280,7 +280,7 @@
         {
           "id": "d",
           "kind": "word",
-          "points": 4,
+          "points": 3,
           "text": "The fitted line does not pass through the origin. Explain why, and assess whether it affects the result of part c.",
           "hints": [
             "What does the meter show when the length of the wire approaches zero? What else is there in the circuit besides the wire?",
@@ -289,14 +289,9 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
-              "points": 1,
-              "detail": "The line meets the $R$ axis at about $0.4\\,\\Omega$, although the resistance of a very short wire should approach zero."
-            },
-            {
               "key": "error_sources",
               "points": 2,
-              "detail": "The contact resistance of the clips and leads is in series with the wire and equal in every measurement, so it adds the same constant to every $R$. The error is systematic."
+              "detail": "The line meets the $R$ axis at about $0.4\\,\\Omega$, although the resistance of a very short wire should approach zero. The cause: the contact resistance of the clips and leads is in series with the wire and equal in every measurement, so it adds the same constant to every $R$. The error is systematic."
             },
             {
               "key": "conclusion",
@@ -389,7 +384,7 @@
         {
           "id": "c",
           "kind": "calc",
-          "points": 3,
+          "points": 4,
           "text": "Calculate the average heat flow with which energy is transferred from the tea to the surroundings during the six hours.",
           "hints": [
             "The heat flow tells how much energy is transferred per unit of time. How much energy does the tea give up in six hours?",
@@ -415,6 +410,11 @@
               "key": "units_precision",
               "points": 1,
               "detail": "$t = 6.0 \\cdot 3600\\,\\text{s}$; $P \\approx 1.5\\,\\text{W}$, two significant figures."
+            },
+            {
+              "key": "reasonableness",
+              "points": 1,
+              "detail": "The result is reasonable (any justified comparison is accepted): the power is very small, for example compared with an open mug, where the same cooling would take about ten minutes and the power would be tens of watts."
             }
           ]
         },
@@ -545,7 +545,7 @@
         {
           "id": "c",
           "kind": "word",
-          "points": 4,
+          "points": 3,
           "text": "Assess the sources of error of the experiment and say how their effect can be reduced.",
           "hints": [
             "Where can the energy shown by the energy meter go besides warming the water? Which measurements are the least exact?",
@@ -556,12 +556,7 @@
             {
               "key": "error_sources",
               "points": 2,
-              "detail": "For example, water evaporates while it is heated, the kettle is warm from the previous measurement and the thermometer measures at one point only."
-            },
-            {
-              "key": "uncertainty",
-              "points": 1,
-              "detail": "The reading of the energy meter to $0.001\\,\\text{kWh}$ is about $2\\,\\%$ of the reading $0.054\\,\\text{kWh}$ and an even larger share with small amounts of water."
+              "detail": "For example, water evaporates while it is heated, the kettle is warm from the previous measurement, the thermometer measures at one point only and the reading of the energy meter to $0.001\\,\\text{kWh}$ is about $2\\,\\%$ of the reading $0.054\\,\\text{kWh}$."
             },
             {
               "text": "Suggests measures: the lid closed, the kettle cooled, the water stirred before the reading and the measurements repeated.",

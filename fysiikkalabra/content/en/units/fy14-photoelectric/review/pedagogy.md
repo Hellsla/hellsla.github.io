@@ -1,7 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b4c3d625aba2aa9c
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 5128edd140f02e48
 
-1. Blocking: none
-   Polish: box 1 (what happens to the energy if hf<W) restates the sentence directly above the figure, so it is recall rather than thought; also appears as a distractor feedback in the inquiry (not a prediction answer). Box 2 (2.0 V gives 2.0 eV) is a one-step check that follows the eV definition paragraph.
-2. Checked: git diff: 12 additions only, no figure/text moved. Box 1 follows the figure showing hf, W and Ek,max, one idea, answerable. Box 2 follows the eV paragraph, one idea, does not duplicate pred-stop/pred-bright/checks, gives nothing away. Hash same at start and end.
+## Blocking
+None.
+
+## Polish
+- "Make a prediction: could ... also fail" is a yes/no question, not quite a prediction. Suggested: "Make a prediction: why might classical physics also fail to explain how two tiny nuclei fuse?"
+
+## Checked
+- Diff against origin/main: reflection line in check-explain only. Answerable as a reasoned guess after the session; tunnelling is not disclosed. Clear English. Does not repeat the red-laser task. Previous points ("today", keeping the sentences) are fixed.
+- Delta review since f811d9ee: "your notes" became "your notebook" in the reflection line of one Tarkista prompt. The word is natural in context and matches the task; no new finding. No captures needed.

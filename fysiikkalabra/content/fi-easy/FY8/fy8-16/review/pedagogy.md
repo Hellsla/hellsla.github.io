@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 714294d8ed502d9e
+CONTENT-HASH: 0beca83eba46d7b9
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- lesson.md "Ensimmäiset ytimet" — two parentheses in a row "(vedystä litiumiin) (luku *Massavaje ja ytimen sidosenergia*)" read clumsily; fix: "...selvästi suurin kevyimmistä ytimistä, vedystä litiumiin (luku *Massavaje ja ytimen sidosenergia*)."
+- Earlier polish items (hook gives the 2,0 % regularity away; ennuste-1 option 2 wording; 1/H0 readout unexplained in koe-1; no timeline practice item) are not touched by this diff and still stand as optional.
 
 ## Checked
-- Changed Ennusta prediction: each option shows a small qualitative sketch (labelled axes, no numbers) beside its text; the sketches give shapes only, so the student must still decide which shape the physics supports and nothing reveals the model values before the experiment.
-- Four options, each a different curve shape that matches its text; each distractor is a recognisable misconception.
-- Figures are legible and uncluttered in the 390 px capture; the option text carries the meaning, so the figure is not colour-dependent.
-- Commitment, justify and reveal-after-experiment settings are unchanged; each option's feedback still refutes or supports with model values.
-- Plain Selkeä suomi in the option texts; physics terms unchanged; workload unchanged.
-- Rest of the lesson (path, goals, staging, exit ticket) unchanged and not re-judged beyond the packet's checks.
+- Diff is wording only: "kevyimmät ytimet (vedystä litiumiin)" in the exit-ticket model answer and in the lesson text states the range of the comparison, so the claim about helium-4 is accurate and the student knows what "light" means.
+- The lesson text and the exit-ticket answer agree with each other; the qualifier adds no new concept or number, so the path, workload and staging are unchanged.
+- Finnish: "kevyimmistä" and "kevyimmät" are correct superlatives; the sentence in the exit ticket is plain and consistent.
+- The rest of the lesson stays as passed in the earlier review (predictions, koe-1, example stages, checks, exit ticket).

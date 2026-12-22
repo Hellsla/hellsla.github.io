@@ -8,13 +8,13 @@
 @font-face{font-family:"Plus Jakarta Sans";font-style:italic;font-weight:200 800;font-display:swap;src:url(../vendor/fonts/plus-jakarta-sans-latin-wght-italic.woff2) format("woff2")}
 *,*::before,*::after{box-sizing:border-box}
 [hidden]{display:none!important}
-:root{--bg:#f7f3ec;--surface:#fffdf8;--soft:#f4efe3;--front:#efeadd;--warm:#fbf1df;--ink:#14171e;--ink2:#474c5b;--line:#d9d0bb;--accent:#1a4d2e;--on-accent:#f7f3ec;--hot:#b8530a;--hot-soft:#fde9d2;--sh:rgba(26,77,46,.22);
+:root{--bg:#f7f3ec;--surface:#fffdf8;--soft:#f4efe3;--front:#efeadd;--warm:#fbf1df;--ink:#14171e;--ink2:#474c5b;--line:#d9d0bb;--accent:#1a4d2e;--on-accent:#f7f3ec;--hot:#b8530a;--hot-text:#a34a08;--hot-soft:#fde9d2;--sh:rgba(26,77,46,.22);
 --paper:#fff;--mark:#ffd0ea;--tint:#e3effa;
---la:#1a4a2c;--lb:#5f9a67;--lc:#d8a843;--ld:#c0563a;--lx:#fffdf8;
+--la:#12361f;--lb:#3d7a46;--lc:#d8a843;--ld:#c0563a;--lx:#fffdf8;
 --serif:"Fraunces","Iowan Old Style",Georgia,serif;--sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --bar:linear-gradient(90deg,#1a4b2e 0 58%,#44af4d 58% 72%,#b5d92d 72% 83%,#ffc914 83% 92%,#d76a10 92%)}
 /* Dark: neutral charcoal, green only as an accent (teacher 2026-12-05: the green-black background was too green). */
-@media (prefers-color-scheme:dark){:root{--bg:#15161a;--surface:#1e2025;--soft:#272a30;--front:#1a1c21;--warm:#2e2a21;--ink:#eeeae2;--ink2:#b4b5ba;--line:#3d4048;--accent:#8fcfa5;--on-accent:#12171a;--hot:#ffa95c;--hot-soft:#3a2c1c;--sh:rgba(0,0,0,.55);--lx:#1e2025;--paper:#292c32;--mark:#7a2f5c;--tint:#1d3346;--call:#214a33;--on-call:#f1efe8;color-scheme:dark}}
+@media (prefers-color-scheme:dark){:root{--bg:#15161a;--surface:#1e2025;--soft:#272a30;--front:#1a1c21;--warm:#2e2a21;--ink:#eeeae2;--ink2:#b4b5ba;--line:#3d4048;--accent:#8fcfa5;--on-accent:#12171a;--hot:#ffa95c;--hot-text:#ffa95c;--hot-soft:#3a2c1c;--sh:rgba(0,0,0,.55);--lx:#1e2025;--paper:#292c32;--mark:#7a2f5c;--tint:#1d3346;--call:#214a33;--on-call:#f1efe8;color-scheme:dark}}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.45 var(--sans);-webkit-text-size-adjust:100%}
 a{color:var(--accent)}
@@ -48,7 +48,7 @@ html[lang="fi"] l-t[lang="en"],html[lang="en"] l-t[lang="fi"],html[lang="fi"] .L
 .slide h3{font:700 1em/1.25 var(--sans);margin:0 0 .35em;color:var(--ink)}
 .slide p{margin:0 0 .6em}
 .slide p:last-child,.slide ul:last-child,.slide ol:last-child{margin-bottom:0}
-.eyebrow{font:700 .64em/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--hot);margin:0 0 .6em!important}
+.eyebrow{font:700 .64em/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--hot-text);margin:0 0 .6em!important}
 .lead{font-size:1.2em;line-height:1.35}
 .small{font-size:.8em}.tiny{font-size:.66em}
 .muted{color:var(--ink2)}
@@ -61,7 +61,7 @@ html[lang="fi"] l-t[lang="en"],html[lang="en"] l-t[lang="fi"],html[lang="fi"] .L
 .slide ol>li{counter-increment:n;padding-left:1.7em}
 .slide ol>li::before{content:counter(n);position:absolute;left:0;top:.08em;width:1.5em;height:1.5em;border-radius:50%;background:var(--accent);color:var(--on-accent);font:700 .72em/1.5em var(--sans);text-align:center}
 .slide b,.slide strong{font-weight:700}
-.hl{color:var(--hot);font-weight:700}
+.hl{color:var(--hot-text);font-weight:700}
 .src{margin:auto 0 0!important;padding-top:.9em;font-size:.6em;line-height:1.35;color:var(--ink2)}
 .src a{color:inherit}
 
@@ -113,10 +113,10 @@ html[lang="fi"] l-t[lang="en"],html[lang="en"] l-t[lang="fi"],html[lang="fi"] .L
 }
 .flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:.5em;margin:0;padding:0;counter-reset:fl}
 .slide ol.flow>li{flex:1 1 7em;list-style:none;margin:0;padding:.55em .7em .6em;background:var(--soft);border:1px solid var(--line);border-radius:.6em;font-size:.82em;line-height:1.25;counter-increment:fl}
-.slide ol.flow>li::before{content:counter(fl);position:static;display:block;width:auto;height:auto;border-radius:0;background:none;color:var(--hot);font:700 .8em/1.2 var(--sans);text-align:left;margin-bottom:.2em}
+.slide ol.flow>li::before{content:counter(fl);position:static;display:block;width:auto;height:auto;border-radius:0;background:none;color:var(--hot-text);font:700 .8em/1.2 var(--sans);text-align:left;margin-bottom:.2em}
 .tiles{display:grid;grid-template-columns:minmax(0,1fr);gap:.8em;margin:0;padding:0;counter-reset:tl}
 .slide ol.tiles>li{list-style:none;margin:0;padding:.8em 1em .9em;background:var(--soft);border:1px solid var(--line);border-radius:.7em;line-height:1.3;counter-increment:tl}
-.slide ol.tiles>li::before{content:counter(tl);position:static;display:block;width:auto;height:auto;border-radius:0;background:none;color:var(--hot);font:600 1.7em/1.1 var(--serif);text-align:left;margin-bottom:.15em}
+.slide ol.tiles>li::before{content:counter(tl);position:static;display:block;width:auto;height:auto;border-radius:0;background:none;color:var(--hot-text);font:600 1.7em/1.1 var(--serif);text-align:left;margin-bottom:.15em}
 @media (min-width:760px){.tiles{grid-template-columns:repeat(6,minmax(0,1fr))}.tiles>li{grid-column:span 2}.tiles.t5>li:nth-child(4){grid-column:2/span 2}}
 
 /* ---------- parts ---------- */
@@ -137,8 +137,8 @@ html[lang="fi"] l-t[lang="en"],html[lang="en"] l-t[lang="fi"],html[lang="fi"] .L
 .chips li,.chip{list-style:none;padding:.28em .85em;margin:0;border-radius:99em;background:var(--soft);border:1px solid var(--line);font-size:.82em;font-weight:600;line-height:1.3}
 .chips li::before{display:none}
 .chips.hotch li{background:var(--hot-soft)}
-.arrow{align-self:center;flex:none!important;font-size:1.6em;color:var(--hot);font-weight:700;line-height:1}
-.kpi{font:600 2.6em/1 var(--serif);color:var(--hot);margin:0}
+.arrow{align-self:center;flex:none!important;font-size:1.6em;color:var(--hot-text);font-weight:700;line-height:1}
+.kpi{font:600 2.6em/1 var(--serif);color:var(--hot-text);margin:0}
 /* a small label over a block, the Ruukkilabra mark, a list of sources */
 .lbl{font:700 .6em/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin:0 0 .5em}
 .rl{display:flex;align-items:center;gap:.6em;font:600 1.5em/1 var(--serif);color:var(--accent)}
@@ -163,13 +163,13 @@ table.t tr.grp td{background:var(--warm);font-weight:700}
 .prompt p{margin:0 0 .45em}
 .prompt ul,.prompt ol{font-size:1em;margin:0 0 .45em}
 .anno{display:grid;grid-template-columns:minmax(0,1fr);gap:.6em;align-items:center}
-.anno>.tag{font:700 .72em/1.25 var(--sans);color:var(--hot);text-transform:uppercase;letter-spacing:.08em}
+.anno>.tag{font:700 .72em/1.25 var(--sans);color:var(--hot-text);text-transform:uppercase;letter-spacing:.08em}
 @media (min-width:760px){.anno{grid-template-columns:8.2em minmax(0,1fr);gap:.6em 1em}.anno>.tag{text-align:right}}
 
 /* ---------- drawn diagrams (inline SVG) ---------- */
 .dg{display:block;width:100%;height:auto;overflow:visible}
 .dg text{font-family:var(--sans);fill:var(--ink)}
-.dg .t2{fill:var(--ink2)}.dg .ta{fill:var(--accent)}.dg .th{fill:var(--hot)}.dg .on{fill:var(--on-accent)}
+.dg .t2{fill:var(--ink2)}.dg .ta{fill:var(--accent)}.dg .th{fill:var(--hot-text)}.dg .on{fill:var(--on-accent)}
 .dg .fa{fill:var(--accent)}.dg .fs{fill:var(--soft)}.dg .fw{fill:var(--warm)}.dg .fh{fill:var(--hot)}.dg .fhs{fill:var(--hot-soft)}.dg .fsu{fill:var(--surface)}
 .dg .sa{stroke:var(--accent)}.dg .sh{stroke:var(--hot)}.dg .sl{stroke:var(--line)}.dg .s2{stroke:var(--ink2)}
 .dg .nf{fill:none}
@@ -189,7 +189,7 @@ table.t.heat{font-size:.74em}
 .sheet p{margin:0 0 .5em}
 .sheet ol,.sheet ul{font-size:1em;margin:0}
 .slide .sheet ol>li{padding-left:1.5em;margin:.55em 0}
-.slide .sheet ol>li::before{content:counter(n) ".";background:none;color:var(--hot);font:700 1em/1.32 var(--sans);width:auto;height:auto;top:0;text-align:left}
+.slide .sheet ol>li::before{content:counter(n) ".";background:none;color:var(--hot-text);font:700 1em/1.32 var(--sans);width:auto;height:auto;top:0;text-align:left}
 .gap{display:inline-block;min-width:4.6em;height:.9em;border-bottom:.09em solid currentColor;opacity:.75}
 .gap.s{min-width:2.4em}.gap.l{min-width:8em}
 .mk{background:var(--mark);border-radius:.15em;padding:0 .15em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -233,7 +233,7 @@ table.t.heat{font-size:.74em}
 .slide .quiz li{margin:0;padding:.5em .7em;border-radius:.3em;font-weight:600;line-height:1.2;display:flex;gap:.5em;align-items:center}
 .slide .quiz li::before{display:none}
 .quiz li b{flex:none;display:grid;place-items:center;width:1.5em;height:1.5em;border-radius:.3em;background:rgba(255,255,255,.22)}
-.quiz li:nth-child(1){background:#b94a30}.quiz li:nth-child(2){background:#2a67ad}.quiz li:nth-child(3){background:#a87908}.quiz li:nth-child(4){background:#2f7a47}
+.quiz li:nth-child(1){background:#b94a30}.quiz li:nth-child(2){background:#2a67ad}.quiz li:nth-child(3){background:#8f6506}.quiz li:nth-child(4){background:#2f7a47}
 .ccard{padding:.7em .9em;font-size:.6em;line-height:1.3;display:flex;flex-direction:column;gap:.5em}
 .ccard .hd{display:flex;justify-content:space-between;gap:1em;font-weight:700}
 .ccard .hd span{font-weight:400;color:var(--ink2)}
@@ -278,8 +278,17 @@ table.t tr.b2 td{background:#bcd6f0;color:#10263f}
 .prism{position:absolute;right:-4%;bottom:-16%;width:44%;opacity:.16;pointer-events:none}
 
 /* ---------- steps (shown one at a time) ---------- */
-.js .f{opacity:0;transform:translateY(.5em);transition:opacity .35s ease,transform .4s ease}
-.js .f.on{opacity:1;transform:none}
+.js .f{opacity:0;visibility:hidden;transform:translateY(.5em);transition:opacity .35s ease,transform .4s ease,visibility 0s .35s}
+.js .f.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s ease,transform .4s ease}
+
+/* a box that scrolls sideways: its own touch pan, and a visible focus ring when the keyboard reaches it (kalvot.js gives it tabindex and a name) */
+.scroll,table.t,.kv-pan{touch-action:pan-x pan-y}
+.kv-pan{overflow-x:auto;max-width:100%;padding-inline:1.2em;align-items:flex-start!important;justify-content:flex-start!important}
+.scroll:focus-visible,table.t:focus-visible,.kv-pan:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:.4em}
+/* a hint that there is more to the right: the edge fades until the box is scrolled to its end (kalvot.js sets kv-end) */
+.kv-pan:not(.kv-end),.scroll:not(.kv-end){-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 2.2em),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 2.2em),transparent)}
+/* a page shown inside a slide never takes the pointer, so the arrow keys and the swipe stay with the deck */
+iframe.bgframe,.slide iframe[data-src]{pointer-events:none}
 
 /* ---------- the control row ---------- */
 .bar{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink2)}
@@ -315,7 +324,8 @@ table.t tr.b2 td{background:#bcd6f0;color:#10263f}
  .sheet .mth{white-space:normal}
  table.t.path{font-size:.72em;min-width:46em}
  .scroll{overflow-x:auto;max-width:100%}
- .refs{columns:1;font-size:.8em}
+ .refs{columns:1;font-size:max(.8em,12px)!important}
+ .src,.lbl,.fig figcaption{font-size:max(.6em,12px)}.eyebrow{font-size:max(.64em,12px)}.tiny{font-size:max(.66em,12px)}.cite,table.t{font-size:max(.68em,12px)}
  .poster{min-height:9em}
  .pile img{position:static!important;width:auto!important}
 }
@@ -325,6 +335,9 @@ table.t tr.b2 td{background:#bcd6f0;color:#10263f}
 /* ---------- paper: one slide a page, every step shown ---------- */
 @media print{
  @page{size:13.333in 7.5in;margin:0}
+ /* paper is light whatever the screen was: the light tokens again, and the backgrounds and white texts are printed as they are */
+ :root{--bg:#f7f3ec;--surface:#fffdf8;--soft:#f4efe3;--front:#efeadd;--warm:#fbf1df;--ink:#14171e;--ink2:#474c5b;--line:#d9d0bb;--accent:#1a4d2e;--on-accent:#f7f3ec;--hot:#b8530a;--hot-text:#a34a08;--hot-soft:#fde9d2;--sh:rgba(26,77,46,.22);--paper:#fff;--mark:#ffd0ea;--tint:#e3effa;--lx:#fffdf8;--call:initial;--on-call:initial;color-scheme:light}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  html,body{height:auto;background:#fff}
  .top,.bar{display:none!important}
  .wrap,.js .wrap{display:block;height:auto;padding:0}
@@ -332,5 +345,30 @@ table.t tr.b2 td{background:#bcd6f0;color:#10263f}
  .stage,.js .stage{display:block;width:100%;max-width:none;aspect-ratio:auto;container-type:inline-size}
  .slide,.js .slide{position:relative;inset:auto;display:flex;width:100%;aspect-ratio:16/9;font-size:2.02cqw;padding:2em 2.5em 1.5em;opacity:1;visibility:visible;transform:none;
   border:0;border-radius:0;box-shadow:none;break-after:page;break-inside:avoid}
- .js .f{opacity:1;transform:none}
+ .js .f{opacity:1;visibility:visible;transform:none}
 }
+
+/* ---------- reading mode (work queue 87.4): kalvot.js takes the .js class off, so the slides are the no-JavaScript page; here only its list and its bar ---------- */
+.kv-toc{max-width:1180px;width:100%;margin:0 auto;padding:.4em 0 .8em}
+.kv-toc-h{font:700 12px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--hot-text);margin:0 0 .5em}
+.kv-toc ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:2px 24px;counter-reset:kt}
+.kv-toc li{counter-increment:kt;display:flex;gap:.6em;min-width:0}
+.kv-toc li::before{content:counter(kt);flex:none;width:1.7em;text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.kv-toc a{display:block;min-height:32px;padding:4px 0;color:var(--ink);text-decoration:none;font-size:16px;line-height:1.3;min-width:0;overflow-wrap:anywhere}
+.kv-toc a:hover{text-decoration:underline;color:var(--accent)}
+@media (min-width:900px){.kv-toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kv-read .slide{scroll-margin-top:12px}
+.kv-read .bar{position:sticky;bottom:0;background:var(--bg);padding:8px 0;justify-content:flex-end}
+.kv-read .bar>:not(.kv-mode):not(.lng){display:none}
+.bar button.kv-mode{font-size:14px;padding:0 14px}
+.kv-read .bar button.kv-mode{background:var(--accent);color:var(--on-accent)}
+@media print{.kv-toc{display:none!important}}
+
+/* ---------- notes (work queue 87.5): a deck with data-kalvot="notes"; the note under the slide, and in reading mode the explanation of the slide ---------- */
+.kv-notes{flex:none;box-sizing:border-box;max-width:1180px;width:100%;margin:8px auto 0;max-height:26vh;overflow:auto;padding:10px 14px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;font:16px/1.45 var(--sans)}
+.kv-notes[hidden]{display:none}
+.bar button.kv-nbtn[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+@media (max-width:759px){.bar button.kv-nbtn{display:none}}
+.kv-notes-on.kv-read .slide .notes{display:block;margin:1em 0 0;padding:.7em .9em;border-left:4px solid var(--accent);background:var(--soft);color:var(--ink);font-size:.82em;line-height:1.45;border-radius:0 8px 8px 0}
+.kv-notes-on.kv-read .slide .notes::before{content:attr(data-kv-label);display:block;font:700 .75em/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--hot-text);margin-bottom:.35em}
+@media print{.kv-notes{display:none!important}.kv-notes-on .slide .notes{display:none!important}}

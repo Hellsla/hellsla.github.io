@@ -28,10 +28,66 @@ check("job names of a matrix are unique", len({j["name"] for j in full["layout"]
 check("the widths are the eight of NOTES.md §8", cp.WIDTHS.split() == "360 390 640 768 1024 1280 1440 1920".split())
 check("a full run's simulation shards are 0/n … n-1/n", full["sims"] == [f"{i}/{cp.SIMS_SHARDS}" for i in range(cp.SIMS_SHARDS)])
 check("a few pages: one job per check, all eight widths in it", few == {"sims": ["0/1"], "layout": [{"name": "all widths", "widths": cp.WIDTHS, "shard": "0/1"}], "inquiry": ["0/1"], "simtext": ["0/1"]})
-check("many pages: every width still planned", sorted(w for j in many["layout"] for w in j["widths"].split()) == sorted(cp.WIDTHS.split()) and len(many["sims"]) == 5 and len(many["inquiry"]) == 2)
+check("many pages: every width still planned", sorted(w for j in many["layout"] for w in j["widths"].split()) == sorted(cp.WIDTHS.split()) and len(many["sims"]) == 5 and many["inquiry"] == ["0/1"])   # sixty ids that are no lesson: no inquiry unit, one job (83.6)
+# work queue 83.6: the inquiry jobs follow the number of units the run tests (4 per job, at most INQUIRY_SHARDS), and every unit is in exactly one of them
+real = cp.universe("inquiry")
+check("the checkout has inquiry units", len(real) > 100, str(len(real)))
+smoke = " ".join(sorted(real)[::11][:10])   # ten lessons, as a shared pull request's sample
+p10 = cp.plan(smoke)["inquiry"]
+check("ten units: five inquiry jobs of at most INQUIRY_UNITS (2) units, one round of the two workers", p10 == [f"{i}/5" for i in range(5)] and max(len(cp.select(real, smoke, s)[1]) for s in p10) <= cp.INQUIRY_UNITS, str(p10))
+check("a full run: INQUIRY_SHARDS jobs, none over 15 units", cp.INQUIRY_SHARDS >= 8 and full["inquiry"] == [f"{i}/{cp.INQUIRY_SHARDS}" for i in range(cp.INQUIRY_SHARDS)] and max(len(cp.select(real, "full", s)[1]) for s in full["inquiry"]) <= 15)
+for k in (0, 1, 4, 5, 9, 12, 33, 200):
+    ids = sorted(real)[:k] if k <= len(real) else sorted(real) + [f"x-{i}" for i in range(k - len(real))]
+    cp_universe, cp.universe = cp.universe, (lambda kind, root=cp.ROOT, _ids=ids: {i: [] for i in _ids} if kind == "inquiry" else cp_universe(kind, root))
+    try: n = cp.inquiry_shards(" ".join(ids) if ids else "none-1"); sh = [f"{i}/{n}" for i in range(n)]; got = [u for s in sh for u in cp.select({i: [] for i in ids}, " ".join(ids) or "none-1", s)[1]]
+    finally: cp.universe = cp_universe
+    check(f"{k} inquiry units: {n} jobs, each unit in exactly one, none over {cp.INQUIRY_UNITS} unless capped", sorted(got) == sorted(ids) and 1 <= n <= cp.INQUIRY_SHARDS and (n == cp.INQUIRY_SHARDS or max(len(cp.select({i: [] for i in ids}, " ".join(ids) or "none-1", s)[1]) for s in sh) <= cp.INQUIRY_UNITS), str((n, len(got))))
 check("no page: no browser job", none == {"sims": [], "layout": [], "inquiry": [], "simtext": []})
 check("a full run's picture-text shards are 0/n … n-1/n", full["simtext"] == [f"{i}/{cp.SIMTEXT_SHARDS}" for i in range(cp.SIMTEXT_SHARDS)] and many["simtext"] == ["0/1"])
 check("picture-text: the verdict lines are PASS|FAIL <page>", cp.verdict("simtext", ["preview/fy4-1"], None, 0, "PASS preview/fy4-1 23 labels\n")[0] and not cp.verdict("simtext", ["preview/fy4-1"], None, 1, "FAIL preview/fy4-1\n")[0])
+
+# work queue 83 (B 437): the shards are balanced by the measured seconds (ci_shard.py, scripts/ci_durations.json) and stay a partition
+import ci_shard
+us = [f"u{i:02d}" for i in range(40)]
+rr = lambda n, i: us[i::n]
+check("no durations: a part is every n-th unit of the sorted list, as before", all(ci_shard.pick("x", us, f"{i}/{n}", {}) == rr(n, i) for n in (1, 2, 3, 7) for i in range(n)))
+known = {"x": {u: (50 if k < 3 else 1 + k % 5) for k, u in enumerate(us)}}   # three units weigh 50, the rest 1-5
+for n in (1, 2, 3, 5, 8, 40, 60):
+    parts = [ci_shard.pick("x", us, f"{i}/{n}", known) for i in range(n)]
+    check(f"durations, {n} parts: every unit exactly once", sorted(u for p in parts for u in p) == us and sum(map(len, parts)) == len(us))
+w = ci_shard.weights("x", us, known)
+load = lambda n: [sum(w[u] for u in ci_shard.pick("x", us, f"{i}/{n}", known)) for i in range(n)]
+rrload = lambda n: [sum(w[u] for u in rr(n, i)) for i in range(n)]
+check("durations: the heaviest part is no heavier than the round robin's, and within one unit of the mean when the units allow", max(load(4)) <= max(rrload(4)) and max(load(3)) <= sum(w.values()) / 3 + max(w.values()), f"{load(3)} {rrload(3)}")
+check("a unit the file does not know weighs the median of the known ones, and nothing known weighs 1", ci_shard.weights("x", ["a", "u00", "u05"], {"x": {"u00": 10.0, "u05": 20.0}}) == {"a": 15.0, "u00": 10.0, "u05": 20.0} and ci_shard.weights("x", ["a"], {}) == {"a": 1.0})
+check("the same input gives the same parts (deterministic, ties by id)", ci_shard.pick("x", us, "1/3", known) == ci_shard.pick("x", list(reversed(us)), "1/3", known))
+check("a part is listed longest first", all(w[a] >= w[b] for p in [ci_shard.pick("x", us, "0/3", known)] for a, b in zip(p, p[1:])))
+for bad in ("3/3", "-1/2", "1/0", "x", "1"):
+    try: ci_shard.parse(bad); ok = False
+    except SystemExit: ok = True
+    check(f"--shard {bad} is refused", ok)
+real_t = ci_shard.table()
+check("scripts/ci_durations.json knows every inquiry unit of the checkout and gives them a partition in real shards", all(u in real_t.get("inquiry", {}) for u in real), "inquiry units missing from the file")
+parts20 = [cp.select(real, "full", f"{i}/20", "inquiry")[1] for i in range(20)]
+check("20 real inquiry shards cover every unit once", sorted(u for p in parts20 for u in p) == sorted(real))
+# the scripts divided with --shard: every template file, test part and page unit of theirs is in exactly one part, for 1-6 parts, and the file knows them
+import rutiini as RU
+tpl = [f.relative_to(RU.RUTIINIT).as_posix() for f in RU.template_files()]
+inq_parts = re.findall(r"^# ci-shard: (\w+)$", (HERE / "test_inquiry.py").read_text(), re.M)
+tarkka_units = re.search(r'^UNITS = (\[.*\])$', (HERE / "test_tarkka.py").read_text(), re.M)
+check("test_inquiry.py has the parts classic, main, predict and end", inq_parts == ["classic", "main", "predict", "end"], str(inq_parts))
+suites = {"rutiini": tpl + ["_rest"], "inquiry-suite": ["defs"] + [x for x in inq_parts if x != "end"], "tarkka": json.loads(tarkka_units.group(1)) if tarkka_units else []}
+check("test_tarkka.py lists its units", suites["tarkka"] == ["data", "fy8-8", "fy7-13"], str(suites["tarkka"]))
+for kind, ids in suites.items():
+    check(f"{kind}: ci_durations.json has seconds for every unit ({len(ids)})", all(u in ci_shard.table().get(kind, {}) for u in ids), str([u for u in ids if u not in ci_shard.table().get(kind, {})]))
+    for n in range(1, 7):
+        got = [u for i in range(n) for u in ci_shard.pick(kind, ids, f"{i}/{n}")]
+        check(f"{kind}: {n} parts cover every unit exactly once", sorted(got) == sorted(ids), f"{len(got)} of {len(ids)}")
+check("rutiini.py check --shard: every template file in exactly one of 2 parts", sorted(f.name for i in range(2) for f in RU.shard_files(RU.template_files(), f"{i}/2")) == sorted(f.name for f in RU.template_files()))
+import ci_durations
+rep = [{"kind": "sims", "shard": "0/2", "units": [{"id": "a", "seconds": 10.0}, {"id": "b", "seconds": 30.0}]}, {"kind": "sims", "shard": "1/2", "units": [{"id": "c", "seconds": 40.0}, {"id": "d", "seconds": 60.0}, {"id": "e", "seconds": 5.0, "alone": True}]}]
+m = ci_durations.measure(rep)["sims"]
+check("ci_durations: a slow runner's units are brought to an average runner's seconds, a unit run again alone is left out", set(m) == {"a", "b", "c", "d"} and abs(m["a"] / m["b"] - 1 / 3) < 0.01 and abs(m["c"] / m["d"] - 2 / 3) < 0.01 and m["a"] < m["c"] < m["d"] < m["b"], str(m))
 
 # the shards: every unit exactly once, for any number of shards
 units = {f"fy{c}-{i}": [] for c in range(1, 9) for i in range(1, 17)}
@@ -149,10 +205,10 @@ def scoped(names, workflow=()):
 WF = ".github/workflows/fysiikkalabra-ci.yml"
 # teacher 2026-11-11: a shared change tests the fixed sample, never the whole site (that is the weekly and the manual run)
 SM = set(ci_scope.SMOKE)
-k, w = scoped([], [WF]); check("scope: the workflow file alone is not skipped: it tests the sample", k == "pages" and set(w) == SM, f"{k} {sorted(w)}")
-k, w = scoped(["content/fi/FY3/fy3-1/lesson.md"], [WF]); check("scope: the workflow file with a lesson tests the sample and that lesson", k == "pages" and set(w) == SM | {"fy3-1"}, f"{k} {sorted(w)}")
-k, w = scoped(["templates/site.css"] + [f"site/{p}.html" for p in ("fy1-2", "fy4-3", "fy6-5", "index")]); check("scope: a style sheet change tests the sample, not every page it re-rendered", k == "pages" and set(w) == SM, f"{k} {sorted(w)}")
-k, w = scoped(["templates/sim-embed.js", "assets/sims/fy4/fy4-1/sim.js", "site/fy6-5.html"]); check("scope: a shared file with one simulation tests the sample and that simulation's lesson", k == "pages" and set(w) == SM | {"fy4-1"}, f"{k} {sorted(w)}")
+k, w = scoped([], [WF]); check("scope: the workflow file alone is not skipped: it tests the whole site (83.8a)", k == "full", f"{k} {sorted(w)}")
+k, w = scoped(["content/fi/FY3/fy3-1/lesson.md"], [WF]); check("scope: the workflow file with a lesson tests the whole site (83.8a)", k == "full", f"{k} {sorted(w)}")
+k, w = scoped(["templates/site.css"] + [f"site/{p}.html" for p in ("fy1-2", "fy4-3", "fy6-5", "index")]); check("scope: a style sheet change tests the whole site (83.8a), not page by page", k == "full", f"{k} {sorted(w)}")
+k, w = scoped(["templates/sim-embed.js", "assets/sims/fy4/fy4-1/sim.js", "site/fy6-5.html"]); check("scope: a shared file with one simulation tests the whole site (83.8a)", k == "full", f"{k} {sorted(w)}")
 check("scope: the sample fits one job per check", 0 < len(ci_scope.SMOKE) <= 12 and len(SM) == len(ci_scope.SMOKE))
 check("scope: the review system's own files test no page", scoped(["scripts/reviews.py", "scripts/test_reviews.py", "docs/presentation-only.tsv"]) == ("pages", {}), str(scoped(["scripts/reviews.py"])))
 k, w = scoped(["scripts/reviews.py", "assets/sims/fy4/fy4-1/sim.js", "site/sims/fy4/fy4-1/sim.js", "site/fy4-1.html"]); check("scope: a review rule with one simulation tests that lesson only", k == "pages" and set(w) == {"fy4-1"}, f"{k} {sorted(w)}")
@@ -161,7 +217,7 @@ k, w = scoped(["site/fy4-3.html", "site/en/fy4-3.html"]); check("scope: without 
 check("scope: a document alone tests no page", scoped(["docs/audits/2026-11-10-vaiheiden-kayttoliittyma.md"]) == ("pages", {}), str(scoped(["docs/audits/2026-11-10-vaiheiden-kayttoliittyma.md"])))
 check("scope: nothing changed tests no page", scoped([]) == ("pages", {}))
 k, w = scoped(["content/fi/FY3/fy3-1/lesson.md"]); check("scope: a lesson's text tests that lesson only", k == "pages" and list(w) == ["fy3-1"], f"{k} {w}")
-k, w = scoped(["scripts/build.py"]); check("scope: a script shared by every page tests the sample", k == "pages" and set(w) == SM, f"{k} {sorted(w)}")
+k, w = scoped(["scripts/build.py"]); check("scope: a script shared by every page tests the whole site (83.8a)", k == "full", f"{k} {sorted(w)}")
 
 # work queue 24: a koe or Sovella picture is used by that course's koe and Sovella pages, not by "no lesson" (full)
 k, w = scoped(["assets/pics/fy4/fy4-koe-fy4-k1-fbd.webp"]); check("scope: an exam picture tests that exam page only", k == "pages" and set(w) == {"FY4-koe"}, f"{k} {w}")

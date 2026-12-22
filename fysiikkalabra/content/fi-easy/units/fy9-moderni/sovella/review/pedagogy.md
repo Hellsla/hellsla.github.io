@@ -1,21 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 63ec171fbf1ed180
+CONTENT-HASH: a708aa8842e7514b
+
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-1. Sovella intro says "Nimeä ilmiö ja malli", but some prompts and titles name the model. s8 says "pienenee eksponentiaalisesti" and names the attenuation coefficient mu. s9 names "Hubblen vakio" and a line through the origin. Titles of s3 (Planckin vakio) and s5 (puoliintumisaika) name the quantity. Neutral wording would be better: "Kuvaaja näyttää annosnopeuden seinän paksuuden funktiona", with mu and H0 left for the student to introduce. The tasks still demand application (reading the graph, then solving for thickness, then an assumption), so this is not blocking.
-2. s7 depends on an external Yle article and its correction note. Parts a, d and e cannot be answered without it. Add a short fallback line in the source note: what the article says and what the correction changed. The model answer then still makes sense if the link dies.
-3. fi-easy vocabulary not explained at first use: "spektrografi" (s2), "hiiligrammaa kohti" (radiohiili exercise), "isotooppigeneraattori" (s5). Add a short gloss.
-4. s5 a: "Ota taustasäteily huomioon" gives away the main step that part b then tests (the group forgot the background). Say only "Määritä puoliintumisaika aineistosta."
-5. The packet has no docs/coverage/FY9.md, so I could not judge the coverage gaps. The unit's own hook, 6 lähtötaso items, interpret task, 4 find-the-error or claim items and the exit ticket are consistent.
+- s8 a and s9 a: the new units_precision point (unit and two significant figures) partly overlaps the calculation point, which also asks for units; harmless, as the new point names the significant-figure rule, but the calculation criterion could leave units to units_precision.
+- s9 c: the reasonableness point is earned by stating "billions of years, not seconds"; a student may also earn it by comparing with the known age of the universe, which the criterion could mention.
 
 ## Checked
-- Unit path: Pohdinta (two questions, the answer comes only after Ydinajatus), a diagnostic that maps to the chapters (lt-1 to lt-6, each distractor a real misconception with feedback that repairs it), the Tutki data task (background subtraction and gamma read behind aluminium cannot be guessed), a compact theory, application, exit ticket. Fits 75 min, and teacher.md says honestly that the long tasks are homework.
-- Sovella: 9 tasks, 136 points, parts that rise in demand. Variety: calculation (s1, s6), spectrum and redshift (s2), a graph built from data (s3, with a Planck-constant fit), claim evaluation (s4), report critique (s5, a real misconception: "older nuclei decay slower"), a source and media-literacy task (s7), graph reading (s8, s9). Each is an unfamiliar, authentic situation.
-- I recomputed s1, s2, s3, s4b, s5, s6, s8 and s9. The rubric numbers match the data.
-- Rubrics: points per part sum correctly. Shared criteria keys are used, with a specific detail. Nothing is paid for irrelevant things. Written parts are scored on observable claims.
-- Model answers: seven steps, symbolic first, a reasonableness check. Accepted alternatives and common mistakes are real (forgetting the background, mixing r and r squared, using half the energy).
-- fi-easy: short sentences, new terms explained (laskeuma, virittynyt ydin, viitearvo).
-- Workload: 75 min is realistic with the choice of tasks stated in teacher.md.
+- Weights: 4 p for a three-step graph task with a precision point, 4 p for b with reasonableness, 5 p for the long unit conversion in s9 c are sensible; tasks total 15.
+- New criteria (units_precision, reasonableness) are observable, do not duplicate other criteria, and a 16-19-year-old can tell what earns each; no new mandatory tasks.

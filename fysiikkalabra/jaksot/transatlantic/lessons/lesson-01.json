@@ -30,7 +30,7 @@
     {
       "type": "kappale",
       "id": "question-2",
-      "text": "Today you start the Space Camp. You explore a timeline of space exploration, find out what you will do in the course, write a short introduction for your partners in the United States (a partner school is not yet confirmed; your teacher tells you who reads it) and choose a challenge that science and technology could help solve. The lesson takes $75\\,\\text{min}$: $25\\,\\text{min}$ of input (this part of the page), then $35\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The work is in the second part of this lesson page, under “Today’s activities, part 2”. The exercises at the end are for homework or extra time; they are not part of the $75\\,\\text{min}$."
+      "text": "Today you start the Space Camp. You explore a timeline of space exploration, find out what you will do in the course, write a short introduction for your partners in the United States (a partner school is not yet confirmed; your teacher tells you who reads it) and choose a challenge that science and technology could help solve. The lesson takes $75\\,\\text{min}$: $25\\,\\text{min}$ of input (this part of the page), then $35\\,\\text{min}$ of work and $15\\,\\text{min}$ of wrap-up. The work is in the second part of this lesson page, under “Today’s activities, part 2”. The exercises at the end are for homework or extra time; they are not part of the $75\\,\\text{min}$. Every lesson in the course helps you answer one big question: “How can space science and technology help us solve real problems on Earth and beyond?”"
     },
     {
       "type": "lista",
@@ -38,10 +38,10 @@
       "title": "Today’s activities",
       "lead": "Input · $25\\,\\text{min}$. Your task for this part: choose the most important event on the timeline and say why.",
       "items": [
-        "Explore the timeline and the three eras of space exploration, and press the buttons to compare them ($8\\,\\text{min}$).",
-        "Read how space science reaches everyday life ($4\\,\\text{min}$).",
-        "Read what you do in this course: four missions, a book, a magazine and a pitch ($8\\,\\text{min}$).",
-        "Choose the event on the timeline that you find most important. Write one sentence with the frame “I think [event] is the most important because [reason].” ($5\\,\\text{min}$)."
+        "Essential · Explore the timeline and the three eras of space exploration, and press the buttons to compare them ($8\\,\\text{min}$).",
+        "Recommended · Read how space science reaches everyday life ($4\\,\\text{min}$).",
+        "Essential · Read what you do in this course: four missions, a book, a magazine and a pitch ($8\\,\\text{min}$).",
+        "Essential · Choose the event on the timeline that you find most important. Write one sentence with the frame “I think [event] is the most important because [reason].” ($5\\,\\text{min}$)."
       ],
       "ordered": true,
       "class": "jk-phases",
@@ -346,10 +346,10 @@
       "title": "Today’s activities, part 2: work",
       "lead": "Work · $35\\,\\text{min}$. Your task for this part: choose a challenge, write a question for it and introduce yourself.",
       "items": [
-        "Discuss in pairs which challenges science and technology could help solve and pick one. Time: $6\\,\\text{min}$.",
-        "Write your personal introduction for your partners. Time: $13\\,\\text{min}$.",
-        "Answer the initial survey, the school’s own form. Time: $10\\,\\text{min}$.",
-        "Write one research question for your challenge (the Challenge part below). Time: $6\\,\\text{min}$."
+        "Essential · Discuss in pairs which challenges science and technology could help solve and pick one. Time: $6\\,\\text{min}$.",
+        "Essential · Write your personal introduction for your partners. Time: $13\\,\\text{min}$.",
+        "Essential · Answer the initial survey, the school’s own form. Time: $10\\,\\text{min}$.",
+        "Essential · Write one research question for your challenge (the Challenge part below). Time: $6\\,\\text{min}$."
       ],
       "ordered": true,
       "class": "jk-phases",
@@ -452,6 +452,11 @@
         "Check it against the table. Change it once. Keep the better version for your Mission Log entry."
       ],
       "ordered": true
+    },
+    {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Keep your introduction sentences and your research question for your first entry."
     },
     {
       "type": "teksti",
@@ -785,7 +790,8 @@
       "blocks": [
         "challenge",
         "challenge-criteria",
-        "challenge-steps"
+        "challenge-steps",
+        "log-row"
       ]
     },
     {

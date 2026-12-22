@@ -1,22 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 78b6340b20ed733a
+CONTENT-HASH: b5e31f7f61b8a08b
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md (photo toaster-glowing, before "### Paahdin ja sen johto") — the photo sits at the end of the series/parallel section, a section away from the paragraph it illustrates — move it after the "Paahdin ja sen johto" paragraph.
-- inquiry.json tarkistus-3, criterion 4 — the prompt asks why the wires glow and the cord does not, but the fourth criterion assesses temperature levelling off, which the question does not ask and the model answer only tacks on — drop it, or add "ja miksi hehku ei jatka kasvamistaan" to the prompt.
-- inquiry.json simulaatio/model — learning goal 3 (why the temperature levels off) is only in theory text and a schematic figure; the sim deliberately has no heat loss, so the student never acts on it. Acceptable for this slot (the model states the simplification); consider a one-line pointer in Lisää tutkittavaa or the reflect prompt.
-- lesson.md Esimerkki, stage "Sijoitus" — E = 14,4 W · 300 s appears without the sum P1 + P2 = 9,6 W + 4,8 W shown; add the sum as its own row so a weaker student can follow.
-- inquiry.json ennuste-1/2 — one wrong option names the correct-looking "sama virta" or "sama jännite" reasoning; this is a good misconception distractor, but the correct option's text already contains the full rule ("suurempi resistanssi saa suuremman tehon"); fine, but keep the justification prompt from stating it.
+- lesson.md "Kaava" block, `tehonkulutus johtimessa :: P = UI` — the label says "johtimessa", but the formula holds for any component (the text says so) — fix: `sähköteho :: P = UI`.
+- inquiry.json simulaatio/koe-1 — at the "normaali" speed the glasses differ by only about 0,6 °C after 63 s (captures #3/#4), so the temperature difference is hard to see. The student mostly reads the power readouts. Fix: koe-1/koe-2 intro suggests the "nopea" speed so that "kumpi lasi lämpenee nopeammin" is visible.
+- inquiry.json ennuste-1/2 — the right option is the longest and spells out its own reasoning, and the wrong options are one-line slogans. Fix: even out the lengths. `justify` carries the argument, so keep it.
+- lesson.md "Paahdin ja sen johto" — the toaster wire and cord comparison is only worked in the theory text and in tarkistus-3, which is optional. The sim shows two resistors in glasses, not a wire and a cord. Fix: one sentence in the reflect prompt or the theory linking "suurempi R, sama I" to the wire and cord (the model answer already does).
+- lesson.md "Yleinen virhekäsitys" — "tai päinvastoin" is clumsy. Fix: "Moni ajattelee, että suuremman resistanssin vastus lämpenee aina enemmän, tai että pienemmän, koska sen läpi kulkee suurempi virta."
 
 ## Checked
-- Path: Ohm (prior) -> P = UI -> Joule -> series/parallel split; slot goals covered, nothing extra; hook question answered after the experiments (reflect, tarkistus-3).
-- Both predictions are refutable by koe-1 and koe-2 (series 4,0/8,0 W, parallel 36/18 W); each wrong option's feedback repairs its misconception; U, R1 and connection locked, only R2 varied.
-- Sim at 390 and 1280 px: readable, controls reachable, model assumptions behind a closed box, values are called model values.
-- Worked example staged, one step per stage, units and sanity check via source power; siirto task (37 min) has three hints and real slip feedback.
-- Etsi virhe and tarkistus-1 test the real misconception (U of the source in series; larger R means larger P) with feedback naming it.
-- Exit ticket tests P = UI and the square law; short.
-- Finnish: terms match the glossary, cases after units correct; no energy "lämmöksi" slips.
-- Workload: about one lesson (2 predictions, 2 experiments, 3 tasks, 3 checks).
+- Learning path: P = UI, Joulen laki, the series and parallel split, then E = Pt and the levelling of temperature. It fits the slot's two goals and builds only on fy6-3 and on earlier lessons that the text names.
+- Opening question (toaster wire and cord): committed to at the start, answered in the theory, revisited in reflect and tarkistus-3. It is not disclosed before the student acts.
+- Ennuste 1 and 2: each is refuted or supported by its own experiment (R2 varied, U, R1 and the connection locked, min 2). Wrong options carry model-value feedback that repairs the misconception, "suurempi R lämpenee aina enemmän" or "sama virta, siis sama teho". Each option's feedback is separate.
+- The sim lets P1 + P2 = UI be checked row by row. Its model assumptions (no losses, constant R, ideal source) are said at the point of use, and the numbers are called model values.
+- Worked example: 7 stages, one step each, with units, a sensible-result check against the source power, and a connection (parallel) that no exercise repeats. The error-spotting item and the transfer task (37 min, three hints, real mistake values) are good.
+- Figures (hero, energia, jako, lampo, graph, in captures #6–#10): legible at 390 px, colour never alone (labels beside the bars), descriptions give a reader who cannot see them the same data.
+- Finnish: terms match the glossary, cases after number and unit are correct ($12\,\text{V}$:n), reading level fits.
+- Phone: the sim, controls and readout are not clipped at 390 px (#2–#5); the experiment tables are legible.
+- Exit ticket: tests the core ideas, P = UI inverted and the I² dependence. The workload is about one lesson, since the retrieval, reflect and the third check are optional.

@@ -1,6 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 475172eedc084237
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: fad1f90a236f36d5
 
-1. Blocking: none
-2. Checked: built page HTML placement of every box (each follows a complete paragraph or list, none between a sentence and its formula/figure, no raw markup), captures of the stage tiles; fusion-reactions selita-390-2 opened for layout around the box
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta review from the PASS at f811d9ee: only change is "your notes" to "your notebook" in the task 4 prompt.
+- Capture opened (stamp matches the hash): fy14-fusion-reactions-stage-tarkista-1280-2.
+- New wording renders; no clipping or overflow. Other content and scores carried over, not re-judged.
+
+## Scores
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4

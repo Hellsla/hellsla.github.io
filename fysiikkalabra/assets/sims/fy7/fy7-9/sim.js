@@ -75,7 +75,7 @@ new p5((p) => {
     if (p.__H !== Hc) { p.__H = Hc; p.resizeCanvas(600, Hc); setTimeout(() => p.redraw(), 0); return; }
     const fh = narrow ? Math.round(14 * k) : Math.round((k > 1.2 ? 14 : 13) * k);
     labels = [];
-    p.background(250);
+    { const c = p.drawingContext; c.save(); const bg = c.createLinearGradient(0, 0, 0, Hc); bg.addColorStop(0, 'rgb(253,253,254)'); bg.addColorStop(1, 'rgb(242,244,247)'); c.fillStyle = bg; c.fillRect(0, 0, 600, Hc); c.restore(); }
     if (narrow) { body(m, T, 170, 100, 56, fh, true); graph(m, T, alue, 26 + fh * 3.2, 600 - 30, 250 + fh * 1.8, Hc - 18 - fh * 3.0, fh, k); }
     else { body(m, T, 92, 170, 54, fh); graph(m, T, alue, 236, 572, 52, 400 - 18 - fh * 3.0, fh, k); }
     window.simState.labels = labels;
@@ -84,25 +84,41 @@ new p5((p) => {
   // --- the hot body: an iron ball on a stand that glows in the colour of its spectrum ---
   function body(m, T, cx, cy, r, fh, side) {
     const g = m.glow, c = m.rgb, ctx = p.drawingContext;
-    if (g > 0) {                                           // halo
+    ctx.save(); ctx.translate(cx, cy + r * 1.45 + 11); ctx.scale(1, 0.1);                         // the stand's soft shadow on the table
+    const sh = ctx.createRadialGradient(0, 0, 2, 0, 0, r * 1.25); sh.addColorStop(0, 'rgba(31,41,51,0.36)'); sh.addColorStop(1, 'rgba(31,41,51,0)');
+    ctx.fillStyle = sh; ctx.beginPath(); ctx.arc(0, 0, r * 1.25, 0, 2 * Math.PI); ctx.fill(); ctx.restore();
+    if (g > 0) {                                           // halo: a wide soft one and a brighter one close to the ball
+      const cs = c.map(Math.round).join(',');
       const gr = ctx.createRadialGradient(cx, cy, r * 0.6, cx, cy, r * 2.1);
-      gr.addColorStop(0, `rgba(${c.map(Math.round).join(',')},${0.55 * g})`); gr.addColorStop(1, `rgba(${c.map(Math.round).join(',')},0)`);
+      gr.addColorStop(0, `rgba(${cs},${0.55 * g})`); gr.addColorStop(1, `rgba(${cs},0)`);
       ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(cx, cy, r * 2.1, 0, 2 * Math.PI); ctx.fill();
+      const gi = ctx.createRadialGradient(cx, cy, r * 0.9, cx, cy, r * 1.3);
+      gi.addColorStop(0, `rgba(${cs},${0.5 * g})`); gi.addColorStop(1, `rgba(${cs},0)`);
+      ctx.fillStyle = gi; ctx.beginPath(); ctx.arc(cx, cy, r * 1.3, 0, 2 * Math.PI); ctx.fill();
     }
-    p.stroke(...INKC); p.strokeWeight(2.5); p.fill(...IRONC);
-    p.rect(cx - 8, cy + r - 2, 16, r * 0.5); p.fill(...METAL); p.rect(cx - r * 0.9, cy + r * 1.45, r * 1.8, 10, 3);
+    ctx.save(); ctx.strokeStyle = `rgb(${INKC.join(',')})`; ctx.lineWidth = 2.5;                  // the rod and the foot: turned metal
+    const rodg = ctx.createLinearGradient(cx - 8, 0, cx + 8, 0); rodg.addColorStop(0, 'rgb(96,105,113)'); rodg.addColorStop(0.35, 'rgb(170,178,186)'); rodg.addColorStop(1, 'rgb(84,92,100)');
+    ctx.fillStyle = rodg; ctx.beginPath(); ctx.rect(cx - 8, cy + r - 2, 16, r * 0.5); ctx.fill(); ctx.stroke();
+    const footg = ctx.createLinearGradient(0, cy + r * 1.45, 0, cy + r * 1.45 + 10); footg.addColorStop(0, 'rgb(196,204,212)'); footg.addColorStop(1, 'rgb(112,123,136)');
+    ctx.fillStyle = footg; ctx.beginPath(); ctx.roundRect(cx - r * 0.9, cy + r * 1.45, r * 1.8, 10, 3); ctx.fill(); ctx.stroke(); ctx.restore();
     const mix = IRONC.map((v, i) => v + (c[i] - v) * g);
     const gr2 = ctx.createRadialGradient(cx - r * 0.35, cy - r * 0.35, r * 0.1, cx, cy, r);
     const hi = mix.map((v) => Math.min(255, v + 60 * (1 - g) + 40 * g));
     gr2.addColorStop(0, `rgb(${hi.map(Math.round).join(',')})`); gr2.addColorStop(1, `rgb(${mix.map((v) => Math.round(v * (0.75 + 0.25 * g))).join(',')})`);
     ctx.fillStyle = gr2; p.stroke(...INKC); p.strokeWeight(2.5); ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
+    ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, r - 1.3, 0, 2 * Math.PI); ctx.clip();            // a darker lower edge and a small glint: the ball reads as a sphere
+    const rim = ctx.createRadialGradient(cx - r * 0.1, cy - r * 0.12, r * 0.84, cx, cy, r * 1.02); rim.addColorStop(0, 'rgba(0,0,0,0)'); rim.addColorStop(1, `rgba(20,24,30,${0.28 * (1 - g)})`);   // only on the cold ball: a glowing one keeps its own colour
+    ctx.fillStyle = rim; ctx.fillRect(cx - r, cy - r, 2 * r, 2 * r);
+    ctx.fillStyle = `rgba(255,255,255,${0.5 * (1 - g)})`; ctx.beginPath(); ctx.ellipse(cx - r * 0.42, cy - r * 0.48, r * 0.2, r * 0.11, -0.7, 0, 2 * Math.PI); ctx.fill(); ctx.restore();
     // infrared: wavy arrows out of the ball at every temperature (every body radiates)
-    p.stroke(...HEATC); p.strokeWeight(2); p.noFill();
     for (const a of [-2.4, -0.7, 0.7]) {
       const ux = Math.cos(a), uy = Math.sin(a), x0 = cx + ux * (r + 8), y0 = cy + uy * (r + 8), L = r * 0.55;
-      p.beginShape(); for (let t = 0; t <= 1.001; t += 0.1) { const s = 4 * Math.sin(t * 3 * Math.PI); p.vertex(x0 + ux * L * t - uy * s, y0 + uy * L * t + ux * s); } p.endShape();
-      const xe = x0 + ux * L, ye = y0 + uy * L; p.noStroke(); p.fill(...HEATC);
-      p.triangle(xe + ux * 8, ye + uy * 8, xe - uy * 5, ye + ux * 5, xe + uy * 5, ye - ux * 5); p.stroke(...HEATC); p.noFill();
+      const xe = x0 + ux * L, ye = y0 + uy * L, head = () => p.triangle(xe + ux * 8, ye + uy * 8, xe - uy * 5, ye + ux * 5, xe + uy * 5, ye - ux * 5);
+      for (const [col, w] of [[[255, 255, 255, 200], 4.6], [HEATC, 2]]) {                         // each arrow on a white edge
+        p.stroke(...col); p.strokeWeight(w); p.noFill(); p.strokeJoin(p.ROUND);
+        p.beginShape(); for (let t = 0; t <= 1.001; t += 0.1) { const s = 4 * Math.sin(t * 3 * Math.PI); p.vertex(x0 + ux * L * t - uy * s, y0 + uy * L * t + ux * s); } p.endShape();
+        if (w > 3) { p.strokeWeight(2.6); p.fill(255); head(); } else { p.noStroke(); p.fill(...HEATC); head(); }
+      }
     }
     if (side) lab(`$T = ${tx(T, 0)}\\,\\text{K}$`, cx + r * 2.3, cy + fh * 0.35, 'l', fh, INKC);   // narrow: beside the ball
     else lab(`$T = ${tx(T, 0)}\\,\\text{K}$`, cx, cy + r * 1.45 + 18 + fh, 'c', fh, INKC);
@@ -121,20 +137,26 @@ new p5((p) => {
     [[0, '#7a1fd1'], [0.12, '#3b3bf0'], [0.3, '#1aa0e6'], [0.45, '#2fbf3f'], [0.6, '#e6e01a'], [0.75, '#f08a1a'], [1, '#c81e1e']].forEach(([o, col]) => gr.addColorStop(o, col));
     ctx.globalAlpha = 0.22; ctx.fillStyle = gr; ctx.fillRect(X(380), y1, X(750) - X(380), y0 - y1);
     ctx.globalAlpha = 1; ctx.fillRect(X(380), y0 - 9, Math.max(X(750) - X(380), 2), 9);
+    ctx.fillStyle = 'rgba(255,255,255,0.32)'; ctx.fillRect(X(380), y0 - 9, Math.max(X(750) - X(380), 2), 3);   // a line of light along the strip
     // gridlines and ticks
     p.stroke(...RULEL); p.strokeWeight(1);
     for (let v = st; v <= vmax + 1e-9; v += st) p.line(x0, Y(v), x1, Y(v));
     for (let l = R.step; l <= R.max; l += R.step) p.line(X(l), y0, X(l), y1);
     // the curve, filled faintly underneath
     const pts = []; for (let i = 0; i <= 300; i++) { const l = R.max * i / 300; pts.push([X(l), Y(i === 0 ? 0 : M(l * 1e-9, T) / 1e6 / pref[1])]); }
-    p.noStroke(); p.fill(...HEATL, 70); p.beginShape(); p.vertex(x0, y0); for (const q of pts) p.vertex(q[0], q[1]); p.vertex(x1, y0); p.endShape(p.CLOSE);
-    p.noFill(); p.stroke(...INKC); p.strokeWeight(3); p.beginShape(); for (const q of pts) p.vertex(q[0], q[1]); p.endShape();
+    ctx.save(); const ag = ctx.createLinearGradient(0, y1, 0, y0);                               // the area: deeper under the peak, fading towards the axis
+    ag.addColorStop(0, `rgba(${HEATL.join(',')},0.5)`); ag.addColorStop(1, `rgba(${HEATL.join(',')},0.12)`);
+    ctx.fillStyle = ag; ctx.beginPath(); ctx.moveTo(x0, y0); for (const q of pts) ctx.lineTo(q[0], q[1]); ctx.lineTo(x1, y0); ctx.closePath(); ctx.fill(); ctx.restore();
+    p.noFill(); p.strokeJoin(p.ROUND);
+    for (const [col, w] of [[[...HEATC, 40], 8], [INKC, 3]]) { p.stroke(...col); p.strokeWeight(w); p.beginShape(); for (const q of pts) p.vertex(q[0], q[1]); p.endShape(); }   // a warm glow under the curve
     // the peak: a dashed guide to the axis and a dot, or an arrow to the right when the peak is beyond the range
     const lm = m.lm * 1e9;
     if (lm <= R.max) {
       const xp = X(lm), yp = Y(m.Mpk / 1e6 / pref[1]);
       p.stroke(...MUTEDC); p.strokeWeight(1.5); ctx.setLineDash([6, 5]); p.line(xp, yp, xp, y0); ctx.setLineDash([]);
+      p.noStroke(); p.fill(...HEATC, 46); p.circle(xp, yp, 30);
       p.fill(...HEATC); p.stroke(255); p.strokeWeight(2); p.circle(xp, yp, 13);
+      p.noStroke(); p.fill(255, 255, 255, 180); p.circle(xp - 1.8, yp - 1.8, 3.6);
       const al = xp > x1 - fh * 3 ? 'r' : xp < x0 + fh * 3 ? 'l' : 'c';
       lab('$\\lambda_\\text{max}$', al === 'r' ? xp + fh * 0.6 : al === 'l' ? xp - fh * 0.6 : xp, yp - fh * 0.9, al, fh, HEATC);
     } else {

@@ -1,6 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b4c3d625aba2aa9c
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 5128edd140f02e48
 
-1. Blocking: none. No stray asterisks, raw $ or \n in the built HTML (the only \n are LaTeX \nu and \neq); no horizontal overflow at 390 or 1280 px; answers open cleanly and math renders.
-2. Checked: selita 390 capture 2,3,4 (figures, boxes) and rebuilt box shots 390/1280; the first box follows the energy and U_s-f figures, the eV box follows its paragraph; the earlier third box is gone.
+## Blocking
+- none
+
+## Polish
+- [Minor] tarkista task 4 — "in the last session" uses "session" where the text otherwise says "chapter"; the added paragraph is also longer than the task itself — "in the last chapter".
+
+## Checked
+- Delta review from the PASS at f811d9ee: only change is "your notes" to "your notebook" in the task 4 prompt.
+- Capture opened (stamp matches the hash): fy14-photoelectric-stage-tarkista-1280-2.
+- New wording renders; no clipping or overflow. Other content and scores carried over, not re-judged.
+
+## Scores
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4

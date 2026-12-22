@@ -105,14 +105,26 @@ new p5((p) => {
 
   // --- the scene: sky, the valley track on its supports, the measuring pole, the start height, the car and its velocity ---
   function scene(M, G, fh) {
-    grect(0, 0, SC.w, SC.gy, [[208, 230, 251], [238, 245, 249]], 0);
-    grect(0, SC.gy, SC.w, SC.h - SC.gy, [[178, 214, 160], [120, 170, 110]], 0);
+    const c = p.drawingContext;
+    grect(0, 0, SC.w, SC.gy, [[150, 200, 245], [206, 230, 251], [240, 248, 255]], 0);
+    // two ranges of far hills on the horizon, paler far away
+    const hills = (col, base, a1, f1, a2, f2, ph) => { p.noStroke(); p.fill(...col); p.beginShape(); p.vertex(0, SC.gy);
+      for (let x = 0; x <= SC.w; x += 12) p.vertex(x, SC.gy - SC.S * (base + a1 * Math.sin(x * f1 + ph) + a2 * Math.sin(x * f2 + 2 * ph))); p.vertex(SC.w, SC.gy); p.endShape(p.CLOSE); };
+    hills([176, 202, 230], 2.6, 0.9, 0.012, 0.4, 0.031, 0.5); hills([150, 196, 170], 1.3, 0.6, 0.017, 0.3, 0.043, 2.1);
+    grect(0, SC.gy, SC.w, SC.h - SC.gy, [[168, 210, 150], [140, 188, 124], [112, 164, 102]], 0);                              // the grass, lighter at the horizon
+    p.stroke(255, 255, 255, 110); p.strokeWeight(1); p.line(0, SC.gy + 0.5, SC.w, SC.gy + 0.5);
     cloud(SC.w * 0.3, SC.gy - 23 * SC.S, SC.S * 0.8); cloud(SC.w * 0.8, SC.gy - 24 * SC.S, SC.S * 0.6);
     const uTop = B + rampLen(YTOP, M.rata);
     const pts = []; for (let k = 0; k <= 160; k++) { const uu = -uTop + 2 * uTop * k / 160; const q = geo(uu, M.rata); pts.push([X(q.x), Y(q.y)]); }
-    p.stroke(196, 204, 212); p.strokeWeight(2 * U);                          // supports every 3 m under the track
-    for (let x = -24; x <= 24; x += 3) { const q = pts.reduce((b, c) => Math.abs(c[0] - X(x)) < Math.abs(b[0] - X(x)) ? c : b); if (q[1] < SC.gy - 2 && Math.abs(q[0] - X(x)) < 4) p.line(q[0], q[1] + 3, q[0], SC.gy); }
-    p.noFill(); p.stroke(...MUTEDC); p.strokeWeight(5 * U); p.beginShape(); for (const q of pts) p.vertex(q[0], q[1]); p.endShape();
+    // supports every 3 m under the track: steel posts lit from the left, each on a footing with a soft shadow
+    for (let x = -24; x <= 24; x += 3) { const q = pts.reduce((b, d) => Math.abs(d[0] - X(x)) < Math.abs(b[0] - X(x)) ? d : b); if (q[1] < SC.gy - 2 && Math.abs(q[0] - X(x)) < 4) {
+      p.strokeCap(p.SQUARE); p.stroke(150, 160, 172); p.strokeWeight(2.6 * U); p.line(q[0], q[1] + 3, q[0], SC.gy);
+      p.stroke(226, 232, 238); p.strokeWeight(1 * U); p.line(q[0] - 0.6 * U, q[1] + 3, q[0] - 0.6 * U, SC.gy); p.strokeCap(p.ROUND);
+      p.noStroke(); p.fill(40, 70, 40, 60); p.ellipse(q[0] + 2 * U, SC.gy + 1.5 * U, 12 * U, 3 * U); p.fill(128, 138, 150); p.rect(q[0] - 3 * U, SC.gy - 1.5 * U, 6 * U, 2.5 * U, 1); } }
+    // the track: a steel rail with a dark underside and a highlight along its top
+    p.noFill(); p.strokeJoin(p.ROUND);
+    p.stroke(62, 70, 80); p.strokeWeight(5 * U); p.beginShape(); for (const q of pts) p.vertex(q[0], q[1] + 1.2 * U); p.endShape();
+    p.stroke(...MUTEDC); p.strokeWeight(5 * U); p.beginShape(); for (const q of pts) p.vertex(q[0], q[1]); p.endShape();
     p.stroke(225); p.strokeWeight(1.5 * U); p.beginShape(); for (const q of pts) p.vertex(q[0], q[1] - 1); p.endShape();
     // measuring pole in the middle of the valley: ticks every 5 m, numbers on its left
     const px = X(0) - 1;
@@ -126,18 +138,32 @@ new p5((p) => {
     // the car: a red body with a rider, tilted along the track
     const cx = X(G.x), cy = Y(G.y), L = 4.2 * SC.S, H = 1.5 * SC.S;
     p.push(); p.translate(cx, cy); p.rotate(-G.ang);
-    p.noStroke(); p.fill(31, 41, 51); p.circle(-L * 0.3, -H * 0.18, H * 0.42); p.circle(L * 0.3, -H * 0.18, H * 0.42);
-    grect(-L / 2, -H * 1.25, L, H, [[226, 70, 70], [170, 34, 34]], 3);
-    p.noStroke(); p.fill(241, 223, 181); p.circle(-L * 0.12, -H * 1.55, H * 0.6); p.circle(L * 0.2, -H * 1.55, H * 0.6);
+    // the riders (plain heads and shoulders behind the body's edge), then the glossy red body, then the wheels with bright hubs
+    for (const hx of [-L * 0.12, L * 0.2]) {
+      p.noStroke(); p.fill(52, 92, 142); p.rect(hx - H * 0.36, -H * 1.36, H * 0.72, H * 0.4, H * 0.16);
+      c.save(); const hg = c.createRadialGradient(hx - H * 0.08, -H * 1.63, H * 0.04, hx, -H * 1.55, H * 0.32); hg.addColorStop(0, 'rgb(252,238,208)'); hg.addColorStop(1, 'rgb(226,200,150)');
+      c.fillStyle = hg; c.strokeStyle = 'rgba(31,41,51,0.55)'; c.lineWidth = 0.8 * U; c.beginPath(); c.arc(hx, -H * 1.55, H * 0.3, 0, 2 * Math.PI); c.fill(); c.stroke(); c.restore();
+    }
+    grect(-L / 2, -H * 1.25, L, H, [[244, 112, 104], [214, 58, 58], [156, 28, 30]], 3);
+    p.stroke(255, 255, 255, 170); p.strokeWeight(1.2 * U); p.line(-L / 2 + 4, -H * 1.25 + 2.5, L / 2 - 4, -H * 1.25 + 2.5);
+    p.stroke(255, 255, 255, 215); p.strokeWeight(1.6 * U); p.line(-L / 2 + 3, -H * 0.62, L / 2 - 3, -H * 0.62);            // a white stripe along the side
+    for (const wx of [-L * 0.3, L * 0.3]) {
+      p.noStroke(); p.fill(31, 41, 51); p.circle(wx, -H * 0.18, H * 0.46);
+      p.fill(206, 214, 224); p.circle(wx, -H * 0.18, H * 0.2);
+    }
     p.pop();
-    // velocity: blue arrow along the track from above the car
+    // velocity: blue arrow along the track from above the car (a straight shaft and a sharp filled head on a white edge)
     const v = Math.abs(w);
     if (v > 0.05) {
       const ca = Math.cos(G.ang), sa = Math.sin(G.ang), ox = cx - sa * (H * 2.3), oy = cy - ca * (H * 2.3);
       const Lv = Math.max(10, v * 2.6 * U * (narrow ? 1.4 : 1)), tx2 = ox + ca * Lv, ty2 = oy - sa * Lv;
-      p.stroke(...BLUE); p.strokeWeight(2.5 * U); p.line(ox, oy, tx2, ty2);
-      const a = Math.atan2(ty2 - oy, tx2 - ox), hd = 9 * U;
-      p.noStroke(); p.fill(...BLUE); p.triangle(tx2, ty2, tx2 - hd * Math.cos(a - 0.45), ty2 - hd * Math.sin(a - 0.45), tx2 - hd * Math.cos(a + 0.45), ty2 - hd * Math.sin(a + 0.45));
+      const a = Math.atan2(ty2 - oy, tx2 - ox), hl = Math.min(10 * U, Lv * 0.75), hw = hl * 0.45, ink = `rgb(${BLUE.join(',')})`;
+      c.save(); c.translate(ox, oy); c.rotate(a); c.lineCap = 'butt';
+      const head = () => { c.beginPath(); c.moveTo(Lv, 0); c.lineTo(Lv - hl, -hw); c.lineTo(Lv - hl * 0.8, 0); c.lineTo(Lv - hl, hw); c.closePath(); };
+      c.strokeStyle = 'rgba(255,255,255,0.95)'; c.lineWidth = 5.5 * U; c.beginPath(); c.moveTo(-1.5 * U, 0); c.lineTo(Lv - hl * 0.8, 0); c.stroke();
+      head(); c.lineWidth = 3 * U; c.lineJoin = 'round'; c.stroke();
+      c.strokeStyle = ink; c.lineWidth = 2.5 * U; c.beginPath(); c.moveTo(0, 0); c.lineTo(Lv - hl * 0.8, 0); c.stroke();
+      head(); c.fillStyle = ink; c.fill(); c.restore();
     }
     lab(`$t = ${tx(t, 2)}\\,\\text{s}$`, 10, fh + 6, 'l', fh, INKC);
   }
@@ -154,17 +180,23 @@ new p5((p) => {
   // --- the energy bars: E_p, E_k, E_mek (own colour) up from zero, W_muut down; all to one scale, E_mek,1 dashed ---
   function energy(M, Ep, Ek, Em, Em0, W, fh) {
     p.noStroke(); p.fill(255); p.rect(0, 0, EN.w, EN.h);
+    { const c = p.drawingContext; c.save(); const sg = c.createLinearGradient(0, 0, narrow ? 0 : 7, narrow ? 7 : 0); sg.addColorStop(0, 'rgba(31,41,51,0.13)'); sg.addColorStop(1, 'rgba(31,41,51,0)');
+      c.fillStyle = sg; c.fillRect(0, 0, narrow ? EN.w : 7, narrow ? 7 : EN.h); c.restore(); }                               // the panel's edge towards the scene
     p.stroke(220); p.strokeWeight(1); if (narrow) p.line(0, 0, EN.w, 0); else p.line(0, 0, 0, EN.h);
     lab(__('energia'), 10, narrow ? fh + 6 : fh + 8, 'l', fh, INKC);
     const k = (EN.zero - EN.top) / Em0, bw = narrow ? 70 : 30, xs = [0.14, 0.38, 0.62, 0.86].map((f) => EN.w * f);
     p.stroke(...INKC); p.strokeWeight(1.5 * U); p.line(8, EN.zero, EN.w - 8, EN.zero);
     dashed(8, EN.top, EN.w - 8, EN.top, MUTEDC);
     lab(__('emek1'), EN.w - 8, EN.top - 7 * U, 'r', fh, MUTEDC);
-    p.noStroke();
-    p.fill(...GREEN); p.rect(xs[0] - bw / 2, EN.zero - Ep * k, bw, Ep * k);
-    p.fill(...BLUE); p.rect(xs[1] - bw / 2, EN.zero - Ek * k, bw, Ek * k);
-    p.fill(...PURPLE); p.rect(xs[2] - bw / 2, EN.zero - Em * k, bw, Em * k);
-    p.fill(...HEATC); p.rect(xs[3] - bw / 2, EN.zero, bw, Math.min(-W * k, EN.bot - EN.zero));
+    // a bar in its colour, lit from the left, with a thin darker edge; its length is the value as before
+    const bar = (x, y, hh, col) => { if (hh < 0.5) return; const c = p.drawingContext, bg = c.createLinearGradient(x, 0, x + bw, 0); c.save();
+      bg.addColorStop(0, `rgb(${col.map((q) => Math.min(255, q + 46)).join(',')})`); bg.addColorStop(0.35, `rgb(${col.join(',')})`); bg.addColorStop(1, `rgb(${col.map((q) => Math.round(q * 0.8)).join(',')})`);
+      c.fillStyle = bg; c.fillRect(x, y, bw, hh); c.strokeStyle = `rgba(${col.map((q) => Math.round(q * 0.6)).join(',')},0.9)`; c.lineWidth = 1 * U; c.strokeRect(x, y, bw, hh); c.restore(); };
+    bar(xs[0] - bw / 2, EN.zero - Ep * k, Ep * k, GREEN);
+    bar(xs[1] - bw / 2, EN.zero - Ek * k, Ek * k, BLUE);
+    bar(xs[2] - bw / 2, EN.zero - Em * k, Em * k, PURPLE);
+    bar(xs[3] - bw / 2, EN.zero, Math.min(-W * k, EN.bot - EN.zero), HEATC);
+    p.stroke(...INKC); p.strokeWeight(1.5 * U); p.line(8, EN.zero, EN.w - 8, EN.zero);                                       // the zero line over the bars' feet
     const names = ['$E_\\text{p}$', '$E_\\text{k}$', __('emek'), __('wmuut')];
     names.forEach((s, i) => lab(s, xs[i], EN.name, 'c', fh, i === 0 ? GREEN : i === 1 ? BLUE : i === 3 ? HEATC : PURPLE));
   }

@@ -1,24 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 013a48481176fd63
+CONTENT-HASH: 928cd137429d842f
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json koe-1 `intro` — about 150 words in one paragraph beside the simulation, the longest block of the stage; on a phone it is a wall of text before the controls. Split it into "what to do" (start, cut, record) and "what to vary" (two radii, several cut points), or move the second half to a closed box.
-- inquiry.json koe-1 — the varied parameter is the radius, but the thing the prediction is about is the cutting point. The table has no column for it, so α = 90° at every row looks like repeated copies. Add a cut-position column, or tell the student to note it ("top", "left") before pressing Record.
-- inquiry.json koe-2 `measure` — s and t are recorded but the conclusion only uses v. Drop them, or ask for v/r, which would show the proportionality directly.
-- lesson.md worked example, stage "Reasonableness" — about 100 words and three checks in one paragraph (circumference times f, the formula with T, km/h). Split it into two, with the km/h comparison last.
-- lesson.md "Key idea" — the net-force remark ("the net force points to the inside of the path") pre-empts the next chapter. It is correct, but the slot only asks for velocity and speed. One sentence is enough.
+- lesson.md:130 — "points to the side of the centre of the circle, that is, to the inside of the path" is clumsy — "points towards the centre of the circle, to the inside of the path".
+- inquiry.json (ennuste-2 / koe-2) — Experiment 2's speed is the formula 2πr/T, so it confirms the program's arithmetic, not an emergent result (koe-1 is the emergent one). Acceptable here because the prediction is a proportionality; to strengthen it, have the student compute s/t from the table and compare it with the displayed v.
+- inquiry.json: koe-1 intro — a long single paragraph (about 130 words) of instructions; split into "do" and "record" lines.
+- inquiry.json: hook — "Aino feels the wind on her face" has no bearing on the question; it can go.
+- lesson.md:211 — the reasonableness block holds three checks (product, formula, km/h); one or two are enough.
 
 ## Checked
-- Learning path: the three prerequisites (velocity, Newton's first law, acceleration) are all used. The slot's goals are covered: velocity direction, v = 2πr/T, period and f. Angular quantities are avoided as scope requires.
-- Opening question: the answer is not revealed before commitment. The hook asks about speed and about the release direction. The hero figure shows tangent arrows only for the roundabout.
-- Prediction 1: four figure options, each with a plausible misconception. The sim's α = 90° and unchanged speed can refute the "radial", "curve" and "between" options. Each option's feedback names the misconception and cites a model value.
-- Prediction 2: the "four times, area" distractor is a real confusion, and its feedback repairs it. Experiment 2 can refute the "equal" option.
-- Experiments: T is locked and r varied in koe-1 and koe-2, and the reverse in koe-3. `min` 2 before the reveal. The simulation's numbers are called model values throughout.
-- Simulation (1280 px capture): puck, velocity arrow, Δv panel and readout are clear. The text sits behind the three boxes. The speed control is present. Colours: blue for velocity, with labels as well.
-- Worked example: seven stages, symbolic before numeric, unit conversions separate, and a reasonableness check.
-- Find-the-error, transfer (Earth speed, with mistake values and three hints), checks (concept with misconception-based distractors, calculation, explain with observable criteria) and the exit ticket (f and T; the radius-proportionality ratio) all test the core ideas. The checks and the exit ticket do not repeat the worked example.
-- Workload: one lesson. The optional items are marked.
-- 390 px prediction capture: figures legible and stacked in one column. Exercises not judged (reviewed apart).
+- Learning path: needs no prerequisites; the slot's goals (direction of velocity, v = 2πr/T, T and f) are met, with no angular quantities. The Miksi question is answered in the Formula section and in the reflection.
+- Predictions: both are committed before the evidence. The wrong options are the real misconceptions (radial exit, curving on, the 45° compromise, ×4 from area), and each option's feedback repairs its own.
+- Experiments: koe-1 and koe-2 can refute their predictions. In koe-1 α comes from the puck's own displacement, and T is locked while r is varied. koe-3 is optional.
+- Simulation (390 and 1280 px captures): picture, controls and readout are legible. The Δv panel sits under the picture on a phone and beside it on desktop. Usage, assumptions and calculation are behind closed boxes. The lead text is short.
+- Lesson form: figures follow the paragraphs they explain. The tangent, release, Δv and two-radii figures each teach one point. The worked example has 7 stages in the staged order. The paragraphs are short.
+- The conclusion `explain` comes after koe-1 and koe-2. Its criteria are observable, and it names model values.
+- Checks: the concept item (the roundabout) has misconception distractors. The grinder calculation uses units a student has to convert. The hammer-throw transfer has a model answer and three criteria.
+- Find-the-error, the Earth transfer task (three hints, mistake values) and the exit ticket (conversion; ratio of speeds) test the core idea.
+- Wording is idiomatic English; the terms match the glossary (period, rotation frequency, speed along the path). Not reviewed here: Finnish, exercises, task figures at 360 px.
+- Workload is about one lesson, since the optional items carry the extras.

@@ -27,3 +27,13 @@ date	lesson	course	agent	stage	model	effort	mode	round	tokens	input	output	cache
 2026-11-30T06:59Z	fy6-13	FY6	pedagogy-reviewer	review	claude-sonnet-5-5	medium	delta	2	83455	8	1195	63432	18820	25409	4	10	4		0.0717	transcript	f54d72a204a5
 2026-11-30T06:59Z	fy6-13	FY6	science-reviewer	review	claude-opus-5-5	medium	full	1	657569	20	8977	556756	91816	98628	9	97	11		0.7501	transcript	3f8b090089ad
 2026-11-30T06:59Z	fy6-13	FY6	orchestrator	orchestrate	claude-sonnet-5-5		session	2	61918947	678	74194	61554179	289896	359823	255	12394	191		14.2137	transcript	be898d0d5fc3
+2026-12-19T09:57Z	fy6-13	FY6	science-reviewer	review	claude-opus-5-5			1	1122603	32	8927	1029057	84587	91982	16	108	17		0.8074	transcript	43e3a3be321a
+2026-12-19T09:57Z	fy6-13	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5			1	78961	10	1774	52940	24237	24651	4	19	7		0.0889	transcript	dd8245681912
+2026-12-19T09:57Z	fy6-13	FY6	pedagogy-reviewer	review	claude-sonnet-5-5			1	147423	12	2236	103001	42174	42588	5	26	7		0.1484	transcript	376030223bc6
+2026-12-19T09:57Z	fy6-13	FY6	pedagogy-reviewer	review	claude-sonnet-5-5			1	115542	12	2129	81499	31902	32375	5	23	7		0.1174	transcript	ca8aed0d4cfc
+2026-12-19T09:57Z	fy6-13	FY6	pedagogy-reviewer	review	claude-sonnet-5-5			1	123393	12	2043	86468	34870	35335	5	24	7		0.1249	transcript	b812730301c5
+2026-12-19T09:57Z	fy6-13	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5			1	95134	10	2162	62777	30185	30654	4	23	7		0.1097	transcript	3c292da61af9
+2026-12-19T09:57Z	fy6-13	FY6	science-reviewer	review	claude-opus-5-5			1	865023	26	7278	772645	85074	92229	13	84	14		0.7256	transcript	3f20c4d81b68
+2026-12-19T09:57Z	fy6-13	FY6	science-reviewer	review	claude-opus-5-5			1	1714216	48	12187	1618460	83521	90786	24	273	27		0.9852	transcript	19b112267a33
+2026-12-19T09:57Z	fy6-13	FY6	visual-editorial-reviewer	review	claude-sonnet-5-5			1	80156	10	2130	53350	24666	25181	4	23	7		0.0937	transcript	6ccea1dfa127
+2026-12-19T09:57Z	fy6-13	FY6	orchestrator	orchestrate	claude-fable-5-2		session	1	133505113	615	250663	132439324	814511	174280	301	19416	349		61.9394	transcript	d6dc8be3f278

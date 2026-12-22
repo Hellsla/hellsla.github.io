@@ -1205,7 +1205,7 @@
     {
      "id": "d",
      "kind": "calc",
-     "points": 4,
+     "points": 5,
      "text": "Todellisessa potkussa pallo nousee korkeimmillaan $6{,}5\\,\\text{m}$:n korkeuteen. Laske ilmanvastuksen tekemä työ ja ilmanvastuksen keskimääräinen suuruus nousun aikana. Mitä energialle tapahtuu?",
      "hints": [
       "Mille korkeudelle pallo nousisi ilman ilmanvastusta? Mitä eroa todellisella korkeudella on energian kannalta?",
@@ -1246,6 +1246,11 @@
        "text": "Selittää, että mekaanista energiaa on noin $19\\,\\%$ vähemmän kuin ilman ilmanvastusta. Se on muuttunut ilman ja pallon sisäenergiaksi, joka siirtyy lämpönä ympäristöön.",
        "tag": "concept",
        "points": 1
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "Todellinen korkeus $6{,}5\\,\\text{m}$ on pienempi kuin ilman ilmanvastusta saatu $8{,}0\\,\\text{m}$ ja työ on negatiivinen. Vastusvoima $1{,}0\\,\\text{N}$ on pieni verrattuna painoon $mg \\approx 4{,}2\\,\\text{N}$."
       }
      ]
     }
