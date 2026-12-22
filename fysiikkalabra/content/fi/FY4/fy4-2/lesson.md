@@ -174,7 +174,10 @@ Kysytään aikaa $t$ ja nopeutta $v$ mäen alla.
 
 **Kaava ratkaistuna.** Kirjoitetaan yhtälö muotoon $\tfrac{1}{2}\,a\,t^2 + v_0\,t - \Delta x = 0$. Se on toisen asteen yhtälö $A\,t^2 + B\,t + C = 0$, jonka kertoimet ovat $A = \tfrac{1}{2}a$, $B = v_0$ ja $C = -\Delta x$. Ratkaisukaava $t = \dfrac{-B \pm \sqrt{B^2 - 4AC}}{2A}$ antaa
 ```latex
-t = \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a} = \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}
+\begin{aligned}
+t &= \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a} \\
+&= \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}
+\end{aligned}
 ```
 Miinusmerkki antaisi negatiivisen ajan, joten valitaan plusmerkki:
 ```latex

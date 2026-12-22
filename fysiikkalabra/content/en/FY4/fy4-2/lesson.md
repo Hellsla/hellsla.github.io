@@ -172,7 +172,10 @@ A cyclist reaches the top of a hill at $4.0\,\text{m/s}$ and stops pedalling. On
 
 **Formula solved.** Write the equation in the form $\tfrac{1}{2}\,a\,t^2 + v_0\,t - \Delta x = 0$. This is a quadratic equation $A\,t^2 + B\,t + C = 0$ with the coefficients $A = \tfrac{1}{2}a$, $B = v_0$ and $C = -\Delta x$. The quadratic formula $t = \dfrac{-B \pm \sqrt{B^2 - 4AC}}{2A}$ gives
 ```latex
-t = \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a} = \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}
+\begin{aligned}
+t &= \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a} \\
+&= \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}
+\end{aligned}
 ```
 The minus sign would give a negative time, so we choose the plus sign:
 ```latex

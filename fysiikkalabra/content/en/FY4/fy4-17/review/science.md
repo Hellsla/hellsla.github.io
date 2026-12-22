@@ -1,16 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 0c5ee2cf166063fd
+VERDICT: PASS
+CONTENT-HASH: 60742efe9d202ff4
 
 ## Blocking
-- **A** assets/sims/fy4/fy4-17/sim.js, `situation()`, `const y0 = …, vv = …` (this change) — the velocity arrow is clamped to the room left in the tank, so it shortens as the cube nears the bottom although the speed grows. Steel, 1.0 dm³, water: v 0.67 → 1.43 m/s, arrow 248 → 32 px. Aluminium (exp-2) sinks at a nearly constant 0.74 m/s while its arrow shrinks 233 → 35 px. No reading gives v, so the arrow is the only evidence, and it says the cube brakes. — Make the length depend on |v| only: a smaller scale with a fixed maximum, anchored where that maximum always fits.
-- **A** sim.js, `diagram()`, labels — on the English page the free-body diagram names the forces $\overline{F}_\text{noste}$, $\overline{F}_\text{p}$ and $\overline{F}_\text{v}$, but the readings and `model` box say $F_\text{buoyancy}$, $F_\text{rod}$ and $\overline{F}_\text{d}$. The checklist requires names in text and figure to match, and $\overline{F}_\text{v}$ invites reading velocity as a force. Older than this change. — Take the three labels from lang/<lang>.json.
 
 ## Polish
-- inquiry.json siirto — the load's own buoyancy is neglected; "the load stays above the water" would state it. "A third of a cubic metre of water weighs about 300 kg": the volume is $0.300\,\text{m}^3$, and the mass is 300 kg.
+- lesson.md, "Sinks, floats or rises" and the summary — "If the buoyant force is smaller than the weight, the body sinks" is meant for a fully submerged body; pine released at the surface also starts with F_buoyancy < G and then floats — add "a body completely under water".
+- inquiry.json `siirto`, Reasonableness — "A third of a cubic metre of water weighs about 300 kg": a third is 333 kg — "0.3 cubic metres of water has a mass of 300 kg".
+- inquiry.json `pred-2`, feedback of 50 % — "a lighter one less" means less dense — "a less dense one less".
 
 ## Checked
-- One script, own formulas beside lesson-answers.py: weights 4.41 / 6.38 / 9.00 / 26.5 / 76.5 N; 9.81 N; rod −5.40 and 66.7 N; 57.6 %; 89.9 %; 133 N; 6.40 cm; 288 kg; 0.320 dm³; 2.65 / 0.981 / 1.67 N; 0.886 N. All agree.
-- Sim motion re-integrated for seven settings; N = G − F is right. Steel run in the browser: N 66.7 N at rest.
-- Figures: force lengths to scale (37 %, equal, 1/0.6); 60 % and 64 % submerged; each wrong check-1 diagram has one error.
-- Archimedes' principle, its cause, floating and submerged cases, air and mean density: right, conditions stated. "Less dense one rises" is right.
-- Each choice has one correct option with right feedback; experiments isolate their variable, and simState gives the keys.
+- Previous blocking item 1 fixed: the velocity arrow's length depends only on v (code), and it is moved, not shortened, to stay in the tank. Own sweep of the free runs: greatest speed 4.1 m/s, under its 4.5 m/s scale. Seen pointing up for rising pine.
+- Previous blocking item 2 fixed, seen on the English page: the diagram says F_buoyancy, F_rod and F_d, the same names as the readings and the model box.
+- Simulation driven: steel held, rod 66.7 N up; pine held, 5.40 N down; pine rising, F_d down; steel on the bottom, N 66.7 N. No page errors.
+- Recomputed with own formulas: weights 4.41, 9.00, 26.5, 76.5 N; 9.81 N; 57.6 % and 133 N in mercury; 0.640 and 6.40 cm; 288 kg; 0.320 dm³; 2.65, 0.981, 1.67 N; 0.89 N in air; iceberg 90 %.
+- Archimedes' principle and its cause, floating condition, submerged body, air and mean density of a ship are right; the neglected motion of the liquid is stated.
+- Force diagrams seen: weight from the centre, buoyant force at the bottom face, lengths in proportion, one error in each wrong option.
+- Choices have one correct option each with right feedback; each experiment varies one parameter and records existing keys.
+- Exit ticket and model answers agree with the theory.
+- Hash the same at the start and the end.
