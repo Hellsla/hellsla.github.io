@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: de790c9ce57d595e
+CONTENT-HASH: bd9482504534d6d7
 
 ## Blocking
 
 ## Polish
-- `curriculum.json` prior fy4-5, math:trigonometria-suorakulmainen — the fi row names no force: "Vaakatasoon kulmassa α: komponentit F cos α ja F sin α"; en and fi-easy say "force F" — e.g. "Voima $F$ kulmassa $\alpha$ vaakatasoon: …".
 
 ## Checked
-- batch delta review: F cos α (horizontal) and F sin α (vertical) for an angle to the horizontal, as in the lesson's component formulas; en and fi-easy say the same as fi.
+- Delta (one Pohjatiedot row, math:trigonometria-suorakulmainen): the row now names the force F and its angle α to the horizontal; F cos α (horizontal) and F sin α (vertical) are right for that angle and match the glossary's Fx = F cos α, Fy = F sin α.
+- The previous report's Polish item (no force named) is resolved.

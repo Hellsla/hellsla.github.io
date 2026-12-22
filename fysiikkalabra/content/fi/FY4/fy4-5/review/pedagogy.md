@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: de790c9ce57d595e
+CONTENT-HASH: bd9482504534d6d7
 
 ## Blocking
 (none)
 
 ## Polish
-- `curriculum.json` (fy4-5, trigonometry row) — "Vaakatasoon kulmassa $\alpha$: ..." is elliptical and no longer says that a force $F$ is what is split. — "Voima $F$ kulmassa $\alpha$ vaakatasoon: komponentit $F\cos\alpha$ ja $F\sin\alpha$."
+(none)
 
 ## Checked
-- batch delta review: changed trigonometry row is correct and understandable; no Pohjatiedot row states how $N$ or the acceleration changes (pred-1, pred-2).
+- Delta review: the reworded trigonometry Pohjatiedot row is grammatical and now names the force $F$ and its angle to the horizontal; $F\cos\alpha$ and $F\sin\alpha$ are correct for that angle.
+- It discloses no prediction answer and adds no prerequisite jump; the lesson's components term is defined in its glossary.
