@@ -1,21 +1,22 @@
-VERDICT: FAIL
-CONTENT-HASH: 8772db91317bab3d
+VERDICT: PASS
+CONTENT-HASH: 785679f89624ea50
 
 ## Blocking
-- [Critical] solutions.md:193 (Alumiinin määrä, 390 px, model answer open) — the mass chain `2700 kg/m3 · … · 150·10^-6 m2 ≈ 20 t` runs off the screen after `10^-`; `m²` and the result `≈ 20 t` are invisible — the argument loses its result on a common phone — write it as a chain from the quantity, `$m = \rho A l = …\approx 20\,\text{t}$`, so it lays out in rows, then re-check at 360 and 390 px (or fix the shared fitting).
-- [Critical] solutions.md:228 (Hyväksytään myös, 390 px) — `0,012 N/m·(8000:300)^2 ≈ 8,5 N/m` is cut after `8,5 N`: the unit is off-screen — unreadable unit in an accepted method — start the chain with `\dfrac{F}{l} =` so it breaks into rows, or fix the shared fitting.
+- none
 
 ## Polish
 - [Minor] tasks.json fy7-s1 part d — the tick for substituting comes after the unit-and-rounding tick — move it before (every language alike).
 - [Minor] fy7-s5 b tick detail (390 px) — `d = 1/kulmakerroin` and `1/nm` are tiny stacked fractions — use `\dfrac`.
 - [Minor] fy7-s2 c tick (390 px) — the two fraction lines nearly touch (`U` above `U_{valo}`) — add row spacing in the shared tick detail.
 - [Minor] fy7-s4 spectrum figure — the "näkyvä" band label is small grey on lilac — darken it.
+- [Minor] "also accepted" list, short-circuit force (360 px) — the `F/l = …` row is scaled down to visibly smaller type — break it also after the first factor (`0,012 N/m` `· (8000:300)^2`) instead of shrinking.
 
 ## Checked
+- Round 2 (commit 3982e273): the aluminium mass chain and the F/l chain at 360, 390 and 1280 px (element crops, model answers opened by clicking); measured also at 768 px: both wrap inside their cards, results and units visible. Both Critical findings fixed. The items below are from round 1 (text otherwise unchanged).
 - Ticks, shortened tick names and "Hyväksytään myös" lists, all five tasks, 390 px (element crops of the built page); at 1280 px the lists and the ticks of tasks 1–2.
 - All 40 shortened names match the start of a tick in their task; the italics set them apart well.
 - Figures 1–6 at 390 px: clear, unclipped.
 - Stock captures: contact-1, fig-1…6-390 (composite). Remaining stock captures not opened.
 
 ## Scores
-illustrations 4 · typography 2 · Finnish 4 · accessibility 2
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

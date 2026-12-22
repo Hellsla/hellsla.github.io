@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2c4e86c758822051
+CONTENT-HASH: 182dcd469591ab8d
 
 ## Blocking
 None.
@@ -12,6 +12,7 @@ None.
 - s1 b, "Hyväksytään myös": the energy route computes W numerically before solving v, although the equation tick says "before substituting numbers".
 - s5 c, "Hyväksytään myös": the graph route names only the calculation tick, so whether the equation tick is earned is unclear.
 - s5 d, tick 3: the three accepted options are chained with commas and are hard to separate in plain Finnish. Numbering them would help without changing the meaning.
+- s3 d, model solution: in m = ρlA the symbol ρ now means density, while the same task uses ρ for resistivity. A distinct symbol or the word "density" at the formula would avoid the confusion.
 
 ## Checked
 - Delta review of the rubric change and its teacher-approved corrections (commits dc34f655, c24ea45f): ticks s3 b1, d1, d2; s4 b3; s5 a1, b1, d3, and the "Hyväksytään myös" sentences naming them. The rest rests on the earlier delta review.
@@ -19,4 +20,4 @@ None.
 - Each changed tick is something a student can see in their own answer; points and part sums unchanged.
 - Naming sentences point to the new tick openings.
 - fi-easy changed ticks and naming sentences match fi.
-- Commit 6b33601a: shortened tick-name quotations in "Hyväksytään myös"; each still identifies its tick.
+- Commit 3982e273: the two s3 formulas with the quantity in front (m =, F/l =) are correct.
