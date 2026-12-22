@@ -1,13 +1,20 @@
-VERDICT: PASS
-CONTENT-HASH: c6571058d8294089
+VERDICT: FAIL
+CONTENT-HASH: d0cdddefa5e06a54
 
 ## Blocking
-(none)
+- inquiry.json:376 (`siirto`) — the new transfer task has no `mistakes`, so a typical wrong answer (missing ln 2, ratio taken as the number of half-lives, linear decay) gets no repairing feedback; CLAUDE.md "Lesson form" 5 and docs/inquiry.md require it for the transfer task. Fix: current: no `mistakes` key; add after `hints`:
+  `"mistakes": [{"value": 10.8, "feedback": "You calculated $T_{1/2}\\ln(A_0/A)$. Divide by $\\ln 2$ as well: that gives the number of half-lives that the ratio $6.00$ corresponds to."}, {"value": 36.1, "feedback": "The ratio $A_0/A = 6.00$ is not the number of half-lives. Each half-life halves the activity, so the number $n$ satisfies $2^n = 6.00$."}, {"value": 10.0, "feedback": "You assumed that the activity decreases steadily. In each half-life half of what is *left* disappears, not half of the original."}]` (escape backslashes as in the file).
 
 ## Polish
-- The earlier polish items (a stop-and-think item after the derivation of t, the ln inverse clause, a sharper linear-halving distractor in ennuste-1, hint 3 giving C in the fit task, workload at the upper edge of one lesson) are unchanged and remain optional.
+- inquiry.json siirto, hint 3 — ‘order of magnitude’ is the wrong term for bounding. Current: ‘Check the order of magnitude: $4 < 6 < 8$, so …’. Proposed: ‘Make a rough estimate first: $4 < 6 < 8$, so …’.
+- lesson.md:162 — Current: ‘How soon is the activity $100\,\text{MBq}$?’ Proposed: ‘How long does it take for the activity to fall to $100\,\text{MBq}$?’
+- lesson.md symbols paragraph — $N$ has no unit that would tell the meanings apart. Current: ‘The unit tells which is meant:’. Proposed: ‘For $A$ and $\lambda$ the unit tells which is meant:’.
 
 ## Checked
-- Delta: only the simulation's "calc" text in inquiry.json changed. It now says that every nucleus that has not yet decayed decays in the next interval with probability lambda*dt, however long it has survived. This repairs the memoryless idea, agrees with the model box ("regardless of its age"), adds no number, and gives no answer to any prediction before the student acts.
-- Wording is natural English, and the terms are unchanged. The experiments, the figures and the exit ticket are untouched, so the earlier judgement stands.
-- Hash checked at start and end.
+- Path and opening question: predictions, three controlled experiments that can refute them, conclusion, theory; the question is answered.
+- New symbols, e and N-from-mass paragraphs follow their formulas and are followable; page form unchanged, no new figure needed.
+- Decay-law figure without the 3/4 mark is legible; its description matches.
+- Iodine stop box prepares the time calculation; answer hidden until opened.
+- siirto: situation first, question last, three progressive hints, complete solution (15,5 h checked).
+- Criteria edits are observable and match the questions; Etsi virhe now in the core path.
+- Phone and 1280 px captures: nothing clipped; hash unchanged at end.

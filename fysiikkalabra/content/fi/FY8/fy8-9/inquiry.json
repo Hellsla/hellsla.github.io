@@ -386,6 +386,20 @@
         "Aika on eksponentissa, joten jaa ensin $A_0$:lla ja ota sitten luonnollinen logaritmi: $t = T_{1/2}\\,\\tfrac{\\ln(A_0/A)}{\\ln 2}$.",
         "$\\tfrac{A_0}{A} = \\tfrac{1200\\,\\text{MBq}}{200\\,\\text{MBq}} = 6{,}00$. Tarkista suuruusluokka: $4 < 6 < 8$, joten aikaa kuluu kahden ja kolmen puoliintumisajan väliltä."
       ],
+      "mistakes": [
+        {
+          "value": 10.8,
+          "feedback": "Laskit $T_{1/2}\\ln(A_0/A)$. Jaa vielä luvulla $\\ln 2$: se kertoo, montako puoliintumisaikaa suhde $6{,}00$ vastaa."
+        },
+        {
+          "value": 36.1,
+          "feedback": "Suhde $A_0/A = 6{,}00$ ei ole puoliintumisaikojen määrä. Jokainen puoliintumisaika puolittaa aktiivisuuden, joten määrä $n$ toteuttaa yhtälön $2^n = 6{,}00$."
+        },
+        {
+          "value": 10.0,
+          "feedback": "Oletit, että aktiivisuus pienenee tasaisesti. Jokaisessa puoliintumisajassa häviää puolet *jäljellä olevasta*, ei puolta alkuperäisestä."
+        }
+      ],
       "solution": "**Annettu:** alkuaktiivisuus $A_0 = 1{,}20\\,\\text{GBq}$, loppuaktiivisuus $A = 200\\,\\text{MBq}$ ja puoliintumisaika $T_{1/2} = 6{,}01\\,\\text{h}$\n\n**Kysytty:** aika $t$ tunteina\n\n**Periaate:** Aktiivisuus pienenee hajoamislain mukaan, $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$. Aika on eksponentissa, joten se ratkaistaan logaritmin avulla.\n\n**Kaava:** $t = T_{1/2}\\,\\dfrac{\\ln(A_0/A)}{\\ln 2}$\n\n**Muunnokset:** $A_0 = 1{,}20\\,\\text{GBq} = 1200\\,\\text{MBq}$\n\n**Sijoitus:** $t = 6{,}01\\,\\text{h} \\cdot \\dfrac{\\ln 6{,}00}{\\ln 2} = 6{,}01\\,\\text{h} \\cdot 2{,}585 = 15{,}54\\,\\text{h}$\n\n**Vastaus:** $15{,}5\\,\\text{h}$, kolme merkitsevää numeroa kuten aktiivisuuksissa ja puoliintumisajassa\n\n**Järkevyys:** Koska $4 < 6 < 8$, aikaa kuluu kahden ja kolmen puoliintumisajan väliltä eli $12$–$18\\,\\text{h}$. Tulos on tällä välillä."
     },
     {

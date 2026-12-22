@@ -386,6 +386,20 @@
         "The time is in the exponent, so first divide by $A_0$ and then take the natural logarithm: $t = T_{1/2}\\,\\tfrac{\\ln(A_0/A)}{\\ln 2}$.",
         "$\\tfrac{A_0}{A} = \\tfrac{1200\\,\\text{MBq}}{200\\,\\text{MBq}} = 6.00$. Check the order of magnitude: $4 < 6 < 8$, so the time is between two and three half-lives."
       ],
+      "mistakes": [
+        {
+          "value": 10.8,
+          "feedback": "You calculated $T_{1/2}\\ln(A_0/A)$. Divide by $\\ln 2$ as well: that gives the number of half-lives that the ratio $6.00$ corresponds to."
+        },
+        {
+          "value": 36.1,
+          "feedback": "The ratio $A_0/A = 6.00$ is not the number of half-lives. Each half-life halves the activity, so the number $n$ satisfies $2^n = 6.00$."
+        },
+        {
+          "value": 10.0,
+          "feedback": "You assumed that the activity decreases steadily. In each half-life half of what is *left* disappears, not half of the original."
+        }
+      ],
       "solution": "**Given:** initial activity $A_0 = 1.20\\,\\text{GBq}$, final activity $A = 200\\,\\text{MBq}$ and half-life $T_{1/2} = 6.01\\,\\text{h}$\n\n**Asked:** the time $t$ in hours\n\n**Principle:** The activity decreases according to the decay law, $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$. The time is in the exponent, so it is solved with a logarithm.\n\n**Formula:** $t = T_{1/2}\\,\\dfrac{\\ln(A_0/A)}{\\ln 2}$\n\n**Conversions:** $A_0 = 1.20\\,\\text{GBq} = 1200\\,\\text{MBq}$\n\n**Substitution:** $t = 6.01\\,\\text{h} \\cdot \\dfrac{\\ln 6.00}{\\ln 2} = 6.01\\,\\text{h} \\cdot 2.585 = 15.54\\,\\text{h}$\n\n**Answer:** $15.5\\,\\text{h}$, three significant figures like the activities and the half-life\n\n**Reasonableness:** Since $4 < 6 < 8$, the time is between two and three half-lives, that is, $12$–$18\\,\\text{h}$. The result is in this range."
     },
     {
