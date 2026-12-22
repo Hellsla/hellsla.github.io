@@ -21,6 +21,7 @@ PUB = "sims/virtapiirilabra"
 
 
 def texts(lang):
+    if not (i18n.ROOT / "lang" / f"{lang}.json").is_file(): return {"sim": {}, "page": {}}   # (test_i18n.py builds a copy without the translations)
     s = i18n.strings(lang)
     return {"sim": s.get("sims", {}).get("virtapiirilabra", {}), "page": s.get("virtapiirilabra", {})}
 
@@ -42,7 +43,7 @@ def published(): return status()["state"] == "reviewed"
 
 def add_scripts(page_html, up=""):
     """The lab's style in the head and its scripts after KaTeX (page() adds KaTeX at the end of the body)."""
-    page_html = page_html.replace('<link rel="stylesheet" href="site.css">', f'<link rel="stylesheet" href="site.css">\n<link rel="stylesheet" href="{up}{PUB}/lab.css">', 1)
+    page_html = page_html.replace(f'<link rel="stylesheet" href="{up}site.css">', f'<link rel="stylesheet" href="{up}site.css">\n<link rel="stylesheet" href="{up}{PUB}/lab.css">', 1)
     if "katex.min.js" not in page_html:
         page_html = page_html.replace('<link rel="stylesheet" href="', f'<link rel="stylesheet" href="{up}vendor/katex/katex.min.css">\n<link rel="stylesheet" href="', 1)
         page_html = page_html.replace("</body>", f'<script src="{up}vendor/katex/katex.min.js"></script><script src="{up}vendor/katex/contrib/auto-render.min.js"></script>\n</body>', 1)

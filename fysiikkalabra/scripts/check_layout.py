@@ -145,7 +145,7 @@ JS = """() => {
   for (const e of document.querySelectorAll('main .katex-error'))   // a formula KaTeX could not parse (as split into rows, too)
     out.push({at: W(e), what: 'formula', over: 0, text: 'KaTeX error: ' + (e.getAttribute('title') || e.textContent).slice(0, 90)});
   for (const k of document.querySelectorAll('main .katex')) {
-    if (!k.checkVisibility() || k.closest('.katex-display, .eq-chain, table, svg, #sim-root')) continue;   // a calculation in rows (.eq-chain) scrolls sideways as a whole
+    if (!k.checkVisibility() || k.closest('.katex-display, .eq-chain, table, svg, #sim-root, .vl-palette')) continue;   // a calculation in rows (.eq-chain) scrolls sideways as a whole
     const box = k.closest('p, li, .steps, .stage') || k.parentElement;
     const over = Math.round(k.getBoundingClientRect().right - (k.closest('.kc-card') ? box.getBoundingClientRect().right : Math.min(box.getBoundingClientRect().right, vw)));   // a concept card's own box is the limit
     if (over > 1) { const ann = k.querySelector('annotation'); out.push({at: W(k), what: 'formula', over, text: 'inline, cannot wrap: ' + (ann ? ann.textContent.slice(0, 70) : '')}); }
@@ -157,7 +157,7 @@ JS = """() => {
   // glyph; a formula cannot rely on scrolling. (display formulas have their own check above)
   const ink = (k) => [...k.querySelectorAll('.katex-html *')].filter((e) => !e.children.length && e.textContent.trim()).reduce((m, e) => Math.max(m, e.getBoundingClientRect().right), 0);
   for (const k of document.querySelectorAll('main .katex')) {
-    if (vw > 480 || !V(k) || k.parentElement.closest('.katex') || k.closest('.katex-display, svg, #sim-root, thead, .sim-tex-layer, .fig-tex')) continue;   // a phone's width: what a student scrolls to on a laptop is not the finding
+    if (vw > 480 || !V(k) || k.parentElement.closest('.katex') || k.closest('.katex-display, svg, #sim-root, thead, .sim-tex-layer, .fig-tex, .vl-palette')) continue;   // a phone's width: what a student scrolls to on a laptop is not the finding
     let lim = vw;
     for (let a = k.parentElement; a && a !== document.body; a = a.parentElement) {
       if (getComputedStyle(a).overflowX === 'visible' || !a.clientWidth) continue;
@@ -200,7 +200,7 @@ JS = """() => {
   }
   for (const s of document.querySelectorAll('main svg')) {
     const r = s.getBoundingClientRect();
-    if (!r.width || !V(s) || s.closest('.kx-wide, .eq-chain')) continue;   // a figure drawn in two layouts (scripts/tunnistuskaavio.py: svg.fig-cols1, svg.fig-cols2, or the compact chart's svg.fig-rows1, -rows2, -rows3) shows one of them: the hidden one is display:none, has no box and is skipped here, and the one that shows is measured at this width (test_tunnistuskaavio.py); a root sign inside a wide formula's own scrolling line (lesson.js kx-wide) scrolls with it; a picture in a closed <details> has a box but is not drawn (content-visibility), and the 'open' state measures it once it shows (2026-11-11: the root sign of a display formula in fy1-4's closed sim box, laid out at the closed box's width)
+    if (!r.width || !V(s) || s.closest('.kx-wide, .eq-chain, .vl-palette')) continue;   // (.vl-palette: the circuit lab's parts row is swiped sideways on a phone, teacher 2026-12-22)   // a figure drawn in two layouts (scripts/tunnistuskaavio.py: svg.fig-cols1, svg.fig-cols2, or the compact chart's svg.fig-rows1, -rows2, -rows3) shows one of them: the hidden one is display:none, has no box and is skipped here, and the one that shows is measured at this width (test_tunnistuskaavio.py); a root sign inside a wide formula's own scrolling line (lesson.js kx-wide) scrolls with it; a picture in a closed <details> has a box but is not drawn (content-visibility), and the 'open' state measures it once it shows (2026-11-11: the root sign of a display formula in fy1-4's closed sim box, laid out at the closed box's width)
     const card = s.closest('.kc-card'), lim = card ? card.getBoundingClientRect().right : vw;   // a concept card's own box is the limit
     if (r.right > lim + 1) out.push({at: W(s), what: 'svg', over: Math.round(r.right - lim), text: s.getAttribute('aria-label') || ''});
     for (const im of s.querySelectorAll('image')) {      // a figure drawn on a picture file (scripts/figimage.py, work queue 24): the file loaded, and it fills the figure's place
@@ -436,7 +436,7 @@ with sync_playwright() as pw:
     for page_file in sorted(OUT.glob("*.html")) + [f for lang in i18n.languages()[1:] for f in sorted((OUT / lang).glob("*.html"))]:   # site/<lang>/ too
         lid = page_file.stem
         if only and lid not in only: continue
-        if lid == "index" or "-" not in lid: continue
+        if lid == "index" or ("-" not in lid and lid != "virtapiirilabra"): continue   # (virtapiirilabra: the lab's own page, B 561)
         page = b.new_page(viewport={"width": width, "height": 800})
         page.goto(page_file.as_uri())
         page.evaluate("document.fonts.ready.then(() => true)")   # measure with the page's own fonts, not a fallback
