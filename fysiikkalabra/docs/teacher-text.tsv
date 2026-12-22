@@ -78,3 +78,36 @@ date	lang	id	file	before	after	source
 2026-12-21	fi	fy8-7	content/fi/FY8/fy8-7/inquiry.json	40ef81a47ca01954	5078ec01eeee308b	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md kohta (c)
 2026-12-21	en	fy8-7	content/en/FY8/fy8-7/inquiry.json	6dcab807f15810d5	2f1f4448da17b5f2	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md kohta (c)
 2026-12-21	fi-easy	fy8-7	content/fi-easy/FY8/fy8-7/inquiry.json	3d115fa5560ff26e	e74e9a13442fb766	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md kohta (c)
+2026-12-22	en	fy2-3	content/en/FY2/fy2-3/exercises/solutions.md	e716d9fa167ae6da	b4ccf8a252192fa2	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	en	fy2-5	content/en/FY2/fy2-5/inquiry.json	cef12115f35fd2f3	fd1335549895dcee	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	en	fy2-5	content/en/FY2/fy2-5/lesson.md	ce1ef7c65c841ea3	7163179236b3222f	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	en	fy2-6	content/en/FY2/fy2-6/inquiry.json	5f4b0ee41970540e	77857190fd5605aa	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	en	fy2-6	content/en/FY2/fy2-6/lesson.md	9e0518ed534aae58	a39c2cf2d35e0cad	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	en	fy2-7	content/en/FY2/fy2-7/exercises/exercises.json	6c95e30944f81aaa	0bd0cb9107713a40	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	en	fy2-7	content/en/FY2/fy2-7/exercises/solutions.md	1ffd156944e81d9f	8c2ad65602b8f681	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	en	fy2-7	content/en/FY2/fy2-7/exit-ticket.json	ff158a746c28d5cc	f149cc53824e6781	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	en	fy2-7	content/en/FY2/fy2-7/inquiry.json	8a789a90d89881eb	0aeee9c6af79a64c	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	en	fy2-7	content/en/FY2/fy2-7/lesson.md	752e4dd11aaab61f	9c6a4a0e32549608	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	en	fy2-8	content/en/FY2/fy2-8/exercises/solutions.md	86cff9a79d4e9aeb	0657aea424715cbe	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-3	content/fi-easy/FY2/fy2-3/exercises/solutions.md	2d4afbdcf1e6d46f	8beaa4d197f42c9b	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-5	content/fi-easy/FY2/fy2-5/inquiry.json	6d7df4342b3031ef	7533bac2902a5298	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-5	content/fi-easy/FY2/fy2-5/lesson.md	e07e4a9dde76f6cf	1cffecabee643d5e	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-6	content/fi-easy/FY2/fy2-6/inquiry.json	0b66ac254effa5d7	70c2666ab09353b5	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-6	content/fi-easy/FY2/fy2-6/lesson.md	1f78b4002180eb0a	38caa9abf6f9a937	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-7	content/fi-easy/FY2/fy2-7/exercises/exercises.json	2390aa3c0b4541a0	f97d099025e24032	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-7	content/fi-easy/FY2/fy2-7/exercises/solutions.md	7a88d4104a26fc83	a7d38a4f7f4c6ac1	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-7	content/fi-easy/FY2/fy2-7/exit-ticket.json	82a919da8a0510ea	f9d820196d3cb449	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-7	content/fi-easy/FY2/fy2-7/inquiry.json	b58f7134bc517b89	e399e4cefd523517	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-7	content/fi-easy/FY2/fy2-7/lesson.md	9baaae86064cf10e	5356260a8254f935	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy2-8	content/fi-easy/FY2/fy2-8/exercises/solutions.md	6c4afde5b5bce78d	969e54992340247b	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-3	content/fi/FY2/fy2-3/exercises/solutions.md	13ef9cec1bb6041e	a46b9ac4343e5dd2	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-5	content/fi/FY2/fy2-5/inquiry.json	d542ffc6097a7298	04b44cdda6832d1a	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-5	content/fi/FY2/fy2-5/lesson.md	4b8e5b1ce1b4de51	e61ede26a2f98a28	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-6	content/fi/FY2/fy2-6/inquiry.json	e6cfefd9faeef253	214918c63fd97ef6	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-6	content/fi/FY2/fy2-6/lesson.md	8e113cd6bcb52b24	aa9f77ae3fdfd80a	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-7	content/fi/FY2/fy2-7/exercises/exercises.json	3b8266ff2eb4000e	73556be63c723004	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-7	content/fi/FY2/fy2-7/exercises/solutions.md	4701fc25577ce602	5a3a024c64ad3927	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-7	content/fi/FY2/fy2-7/exit-ticket.json	db7cd121d85eab37	2391e46d38c5af72	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-7	content/fi/FY2/fy2-7/inquiry.json	829353eac63bf456	925d70f116bffff4	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-7	content/fi/FY2/fy2-7/lesson.md	2e1442d9779ae15e	79966ef56db11e68	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
+2026-12-22	fi	fy2-8	content/fi/FY2/fy2-8/exercises/solutions.md	5381adb9d5717ef9	ae6e4e68bd692745	Koottu hyväksyntä B 2026-12-22 557 ja 577, docs/hyvaksynnat.md
