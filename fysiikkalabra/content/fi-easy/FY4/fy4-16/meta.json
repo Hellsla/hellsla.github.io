@@ -36,7 +36,7 @@
   "image": false,
   "prior": {
     "card:fy4-newtonin-toinen-laki": "Hississä ja rinteessä kirjoitetaan $\\Sigma\\overline{F} = m\\overline{a}$.",
-    "card:fy4-energiaperiaate": "Kelkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä.",
+    "card:fy4-energiaperiaate": "Pulkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä.",
     "math:trigonometria-suorakulmainen": "Rinteen korkeus on $L\\sin\\alpha$. Tukivoima on $mg\\cos\\alpha$."
   }
 }

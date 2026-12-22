@@ -20,6 +20,6 @@
   "image": false,
   "prior": {
     "card:fy1-tasainen-liike": "The uniform-motion model $s = vt$ is the starting point for position and velocity graphs.",
-    "card:fy1-kulmakerroin": "The steepness of a straight $(t, x)$ graph is read as its slope, which is the velocity."
+    "card:fy1-kulmakerroin": "The slope of a straight line is calculated from two points on it."
   }
 }

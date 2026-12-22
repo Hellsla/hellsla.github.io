@@ -21,7 +21,7 @@
   "solutions": "all",
   "image": false,
   "prior": {
-    "card:fy4-nopeus": "In Newton's first law, both the size and the direction of the velocity stay the same.",
-    "math:vektorit": "The third-law force pair is $\\overline{F}_\\text{AB} = -\\overline{F}_\\text{BA}$."
+    "card:fy4-nopeus": "Velocity has a size and a direction, and either one can change.",
+    "math:vektorit": "Forces have a direction: an opposite vector is written with a minus sign."
   }
 }

@@ -41,7 +41,7 @@
   "solutions": "all",
   "image": false,
   "prior": {
-    "card:fy1-tasainen-liike": "Paikan ja nopeuden kuvaajat alkavat tasaisen liikkeen kaavasta $s = vt$.",
-    "card:fy1-kulmakerroin": "$(t, x)$-kuvaajan suoran kulmakerroin kertoo nopeuden."
+    "card:fy1-tasainen-liike": "Paikan ja nopeuden kuvaajat perustuvat tasaisen liikkeen kaavaan $s = vt$.",
+    "card:fy1-kulmakerroin": "Suoran kulmakerroin lasketaan kahdesta suoran pisteestä."
   }
 }

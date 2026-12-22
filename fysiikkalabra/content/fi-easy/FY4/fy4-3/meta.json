@@ -43,7 +43,7 @@
   "solutions": "all",
   "image": false,
   "prior": {
-    "card:fy4-nopeus": "Newtonin ensimmäisessä laissa nopeuden suuruus ja suunta eivät muutu.",
-    "math:vektorit": "Kolmannen lain voimapari on $\\overline{F}_\\text{AB} = -\\overline{F}_\\text{BA}$."
+    "card:fy4-nopeus": "Nopeudella on suuruus ja suunta. Kumpikin voi muuttua.",
+    "math:vektorit": "Voimilla on suunta. Vastakkainen vektori merkitään miinusmerkillä."
   }
 }

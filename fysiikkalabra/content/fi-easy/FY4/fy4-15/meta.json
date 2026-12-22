@@ -50,6 +50,6 @@
     "card:fy4-painon-potentiaalienergia": "Vesivoimassa putoavalla vedellä on potentiaalienergiaa $mgh$.",
     "card:fy4-liike-energia": "Tuulivoimassa tuulen liike-energia on $\\tfrac12 mv^2$.",
     "card:fy1-tiheys": "Virtaavan veden tai ilman massa saadaan tiheydestä: $m = \\rho V$.",
-    "math:potenssit": "Tuulen teho riippuu nopeuden kolmannesta potenssista."
+    "math:potenssit": "Potenssilla lasketaan, miten suure muuttuu, kun nopeus kaksinkertaistuu."
   }
 }

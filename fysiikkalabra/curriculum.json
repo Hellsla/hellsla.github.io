@@ -805,7 +805,7 @@
           },
           {
             "to": "card:fy1-kulmakerroin",
-            "use": "$(t, x)$-kuvaajan suoran jyrkkyys luetaan kulmakertoimena, joka on nopeus."
+            "use": "Suoran kulmakerroin lasketaan kahdesta suoran pisteestä."
           }
         ],
         "sim": true,
@@ -864,7 +864,7 @@
         "prior": [
           {
             "to": "card:fy4-tasainen-liike",
-            "use": "Kumpikin liike kirjoitetaan muodossa $x = x_0 + vt$ samalle akselille."
+            "use": "Tasainen liike kirjoitetaan muodossa $x = x_0 + vt$ yhteiselle akselille."
           },
           {
             "to": "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka",
@@ -895,11 +895,11 @@
         "prior": [
           {
             "to": "card:fy4-nopeus",
-            "use": "Newtonin ensimmäisessä laissa nopeuden suuruus ja suunta säilyvät."
+            "use": "Nopeudella on suuruus ja suunta, ja kumpikin voi muuttua."
           },
           {
             "to": "math:vektorit",
-            "use": "Kolmannen lain voimapari on $\\overline{F}_\\text{AB} = -\\overline{F}_\\text{BA}$."
+            "use": "Voimilla on suunta: vastakkainen vektori merkitään miinusmerkillä."
           }
         ],
         "sim": true,
@@ -933,11 +933,11 @@
           },
           {
             "to": "card:fy4-newtonin-ensimmainen-laki",
-            "use": "Kun voimat kumoavat toisensa, kiihtyvyys on nolla."
+            "use": "Kun kokonaisvoima on nolla, kiihtyvyys on nolla."
           },
           {
             "to": "card:fy1-suoraan-verrannollisuus",
-            "use": "Tutkimuksessa $a$ on suoraan verrannollinen voimaan ja kääntäen massaan."
+            "use": "Mittauksista päätellään, ovatko suureet suoraan vai kääntäen verrannollisia."
           }
         ],
         "sim": true,
@@ -972,7 +972,7 @@
           },
           {
             "to": "math:trigonometria-suorakulmainen",
-            "use": "Vinon voiman komponentit ovat $F\\cos\\alpha$ ja $F\\sin\\alpha$."
+            "use": "Vinon voiman $F$ komponentit ovat $F\\cos\\alpha$ ja $F\\sin\\alpha$, kulma $\\alpha$."
           },
           {
             "to": "card:fy4-vuorovaikutus",
@@ -1026,7 +1026,7 @@
           },
           {
             "to": "card:fy4-voima-ja-vastavoima",
-            "use": "Narun voimat $T_1$ ja $T_2$ eivät ole voima ja vastavoima."
+            "use": "Langan vetävät voimat kahteen kappaleeseen eivät ole voima ja vastavoima."
           },
           {
             "to": "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka",
@@ -1063,15 +1063,15 @@
           },
           {
             "to": "math:trigonometria-suorakulmainen",
-            "use": "Kaltevalla tasolla paino jaetaan osiin, ja $\\mu_0 = \\tan\\alpha_0$."
+            "use": "Kaltevalla tasolla paino jaetaan komponentteihin kulman avulla."
           },
           {
             "to": "card:fy4-kiihtyvyys",
-            "use": "Kitkan vaikutus lasketaan usein nopeuden muutoksesta."
+            "use": "Liukuvan kappaleen kiihtyvyys saadaan nopeuden muutoksesta."
           },
           {
             "to": "card:fy1-kulmakerroin",
-            "use": "$(N, F_\\mu)$-kuvaajan suoran kulmakerroin on kitkakerroin $\\mu$."
+            "use": "Mittauspisteiden suoran kulmakerroin kertoo, miten voimat riippuvat toisistaan."
           }
         ],
         "sim": true,
@@ -1104,7 +1104,7 @@
         "prior": [
           {
             "to": "card:fy1-tiheys",
-            "use": "Nosteeseen tarvitaan syrjäytetyn nesteen massa $m = \\rho V$."
+            "use": "Massa saadaan tiheydestä ja tilavuudesta: $m = \\rho V$."
           },
           {
             "to": "card:fy4-tasapainoehto",
@@ -1150,11 +1150,11 @@
         "prior": [
           {
             "to": "card:fy4-newtonin-toinen-laki",
-            "use": "Putoavan kappaleen liikeyhtälö on $mg - F_\\text{v} = ma$."
+            "use": "Liikeyhtälöön merkitään suunta: alaspäin positiiviseksi."
           },
           {
             "to": "card:fy4-newtonin-ensimmainen-laki",
-            "use": "Rajanopeudella voimat kumoavat toisensa, ja nopeus pysyy vakiona."
+            "use": "Kun voimat kumoavat toisensa, nopeus ei muutu."
           },
           {
             "to": "card:fy4-tangentin-kulmakerroin",
@@ -1162,7 +1162,7 @@
           },
           {
             "to": "card:fy4-paino",
-            "use": "Paino $mg$ pysyy samana, mutta ilmanvastus kasvaa nopeuden mukana."
+            "use": "Paino $G = mg$ on putoajaan alaspäin vaikuttava voima."
           }
         ],
         "sim": true,
@@ -1189,7 +1189,7 @@
         "prior": [
           {
             "to": "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka",
-            "use": "Nousukorkeudesta saadaan liike-energian lauseke $\\tfrac12 mv^2$."
+            "use": "Ylös heitetyn kappaleen nousukorkeus lasketaan tästä liikkeestä."
           },
           {
             "to": "card:fy2-energia",
@@ -1230,7 +1230,7 @@
           },
           {
             "to": "card:fy3-mekaaninen-tyo",
-            "use": "Muiden voimien työ muuttaa mekaanista energiaa."
+            "use": "Muiden voimien kuin painon työ muuttaa mekaanista energiaa."
           },
           {
             "to": "card:fy4-newtonin-toinen-laki",
@@ -1238,7 +1238,7 @@
           },
           {
             "to": "math:potenssit",
-            "use": "Nopeus ratkaistaan neliöjuurella, esimerkiksi $v = \\sqrt{2gh}$."
+            "use": "Nopeus ratkaistaan liike-energiasta neliöjuurella: $v = \\sqrt{2E_\\text{k}/m}$."
           }
         ],
         "sim": true,
@@ -1279,7 +1279,7 @@
           },
           {
             "to": "math:potenssit",
-            "use": "Tuulen teho on verrannollinen nopeuden kolmanteen potenssiin."
+            "use": "Potenssilla lasketaan, miten suure muuttuu, kun nopeus kaksinkertaistuu."
           }
         ],
         "sim": false,
@@ -1350,7 +1350,7 @@
           },
           {
             "to": "card:fy4-energian-sailyminen",
-            "use": "Kadonnut liike-energia muuttuu sisäenergiaksi ja ääneksi."
+            "use": "Osa liike-energiasta voi muuttua sisäenergiaksi ja ääneksi."
           }
         ],
         "sim": true,
@@ -1380,11 +1380,11 @@
           },
           {
             "to": "card:fy4-kitka",
-            "use": "Tien ja renkaan kitka määrää hidastuvuuden $a = \\mu g$."
+            "use": "Vaakasuoralla tiellä täysi jarrutus antaa hidastuvuuden $a = \\mu g$."
           },
           {
             "to": "card:fy4-impulssiperiaate",
-            "use": "Pidempi pysähtymisaika pienentää voimaa turvavyössä ja turvatyynyssä."
+            "use": "Impulssiperiaate yhdistää liikemäärän muutoksen, voiman ja ajan."
           },
           {
             "to": "card:fy4-newtonin-toinen-laki",
@@ -1424,7 +1424,7 @@
           },
           {
             "to": "card:fy4-energiaperiaate",
-            "use": "Kelkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä."
+            "use": "Pulkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä."
           },
           {
             "to": "math:trigonometria-suorakulmainen",

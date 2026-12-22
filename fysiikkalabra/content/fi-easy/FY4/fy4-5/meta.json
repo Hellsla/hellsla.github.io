@@ -41,7 +41,7 @@
   "image": false,
   "prior": {
     "card:fy4-newtonin-toinen-laki": "Voimakuvion avulla kirjoitetaan liikeyhtälö $\\Sigma\\overline{F} = m\\overline{a}$.",
-    "math:trigonometria-suorakulmainen": "Vinon voiman osat ovat $F\\cos\\alpha$ ja $F\\sin\\alpha$.",
+    "math:trigonometria-suorakulmainen": "Vinon voiman $F$ osat ovat $F\\cos\\alpha$ ja $F\\sin\\alpha$, kulma on $\\alpha$.",
     "card:fy4-vuorovaikutus": "Kuvioon piirretään vain voimat, jotka vaikuttavat tähän kappaleeseen.",
     "card:fy3-paino": "Paino $G = mg$ on yksi kuvion voimista.",
     "math:vektorit": "Voimat ovat vektoreita: ne lasketaan yhteen ja jaetaan osiin."

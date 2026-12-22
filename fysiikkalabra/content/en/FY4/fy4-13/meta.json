@@ -21,7 +21,7 @@
   "prior": {
     "card:fy4-voimakuvio": "Each object gets its own free-body diagram.",
     "card:fy4-newtonin-toinen-laki": "The equations of motion of the two objects are added side by side.",
-    "card:fy4-voima-ja-vastavoima": "The string forces $T_1$ and $T_2$ are not a force and its counterforce.",
+    "card:fy4-voima-ja-vastavoima": "The thread's pulls on the two objects are not a force and its reaction force.",
     "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka": "Starting from rest, the acceleration follows from $s = \\tfrac12 a t^2$."
   }
 }

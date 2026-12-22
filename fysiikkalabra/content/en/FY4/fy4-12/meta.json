@@ -20,7 +20,7 @@
   "solutions": "all",
   "image": false,
   "prior": {
-    "card:fy4-tasainen-liike": "Both motions are written as $x = x_0 + vt$ on the same axis.",
+    "card:fy4-tasainen-liike": "Uniform motion is written as $x = x_0 + vt$ on a shared axis.",
     "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka": "In overtaking, the accelerating object's position is $x = x_0 + v_0 t + \\tfrac12 a t^2$.",
     "math:toisen-asteen-yhtalo": "The meeting condition $x_\\text{A} = x_\\text{B}$ often gives a quadratic equation."
   }
