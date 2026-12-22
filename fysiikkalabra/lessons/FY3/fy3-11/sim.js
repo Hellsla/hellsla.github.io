@@ -368,5 +368,6 @@ new p5((p) => {
     c.fillStyle = g; c.strokeStyle = 'rgba(0,0,0,0.35)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
   }
   const mix = (a, b, f) => a.map((v, i) => v + (b[i] - v) * f);
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');                  // decimal comma inside $…$
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);                  // page language's decimal sign inside LaTeX
 });

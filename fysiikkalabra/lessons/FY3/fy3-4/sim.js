@@ -231,6 +231,7 @@ new p5((p) => {
     return true;
   };
 
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);
   const fi = (x, d) => x.toFixed(d).replace('.', ',').replace('-', '−');   // Finnish decimal comma and minus sign
 });

@@ -288,5 +288,6 @@ new p5((p) => {
     }
     return [100, 20];
   };
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');          // the same inside LaTeX
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => x.toFixed(d).replace('.', DEC);          // page language's decimal sign inside LaTeX
 });

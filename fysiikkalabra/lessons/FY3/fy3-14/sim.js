@@ -269,7 +269,8 @@ new p5((p) => {
     p.noStroke(); p.fill(...(col || [35, 35, 35])); p.text(s, x0, y);
     labels.push({ s, x0, y0: y - 0.8 * size, x1: x0 + w, y1: y + 0.3 * size });
   }
-  const tx = (x, d) => { const t = x.toFixed(d); return (Number(t) === 0 ? t.replace('-', '') : t).replace('.', '{,}'); };   // decimal comma inside LaTeX, no -0,0
+  const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
+  const tx = (x, d) => { const t = x.toFixed(d); return (Number(t) === 0 ? t.replace('-', '') : t).replace('.', DEC); };   // page language's decimal sign inside LaTeX, no -0
   const tk = (J) => tx(J / 1000, J / 1000 >= 100 ? 0 : 1);                 // heat in kJ
   const DEG = '{}^\\circ\\text{C}';
 });
