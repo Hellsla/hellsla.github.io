@@ -6,11 +6,6 @@
     "laskemaan vesi- ja tuulivoimalan tehon, hyötysuhteen ja tuottaman energian.",
     "perustelemaan, miksi tuulivoimalan teho kasvaa tuulen nopeuden kolmannessa potenssissa."
   ],
-  "prior": [
-    "Potentiaalienergia on $E_\\text{p} = mgh$ ja liike-energia $E_\\text{k} = \\tfrac{1}{2}mv^2$ (luku *Liike-energia, potentiaalienergia ja mekaaninen energia*)",
-    "Kun vain painovoima tekee työtä, potentiaalienergia muuttuu liike-energiaksi ja mekaaninen energia säilyy (luku *Mekaanisen energian säilyminen ja energiaperiaate*)",
-    "Teho kertoo, kuinka nopeasti energiaa muuntuu: $P = \\tfrac{\\Delta E}{\\Delta t}$ (luku *Teho*)"
-  ],
   "activities": [
     {
       "id": "hook",

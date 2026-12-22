@@ -36,5 +36,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-mekaaninen-energia": "Tutkitaan, säilyykö $E_\\text{mek} = E_\\text{k} + E_\\text{p}$.",
+    "card:fy3-mekaaninen-tyo": "Muiden voimien tekemä työ muuttaa mekaanista energiaa.",
+    "card:fy4-newtonin-toinen-laki": "Energiaperiaate johdetaan liikeyhtälöstä ja keskinopeudesta.",
+    "math:potenssit": "Nopeus lasketaan neliöjuurella, esimerkiksi $v = \\sqrt{2gh}$."
+  }
 }

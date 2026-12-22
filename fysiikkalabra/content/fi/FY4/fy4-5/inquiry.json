@@ -6,10 +6,6 @@
     "erottamaan voimat niiden komponenteista ja päättelemään voimien yhteisvaikutuksen.",
     "muodostamaan liikeyhtälöt voimakuvion avulla."
   ],
-  "prior": [
-    "Newtonin toinen laki $\\Sigma\\overline{F} = m\\overline{a}$ luvusta *Newtonin toinen laki*",
-    "Suorakulmaisen kolmion sini ja kosini"
-  ],
   "activities": [
     {
       "id": "hook",

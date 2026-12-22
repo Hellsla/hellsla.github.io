@@ -6,10 +6,6 @@
     "laskemaan siirtymän ja nopeuden etumerkkeineen.",
     "lukemaan tasaisen liikkeen nopeuden paikan ja ajan kuvaajan kulmakertoimesta eli jyrkkyydestä."
   ],
-  "prior": [
-    "Nopeus peruskoulusta: matka jaettuna ajalla, $v = s/t$",
-    "Koordinaatiston lukeminen: akselit, yksiköt ja suoran jyrkkyys"
-  ],
   "activities": [
     {
       "id": "hook",

@@ -31,5 +31,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-newtonin-toinen-laki": "Putoavan kappaleen liikeyhtälö on $mg - F_\\text{v} = ma$.",
+    "card:fy4-newtonin-ensimmainen-laki": "Rajanopeudella voimat kumoavat toisensa ja nopeus ei muutu.",
+    "card:fy4-tangentin-kulmakerroin": "$(t, v)$-kuvaajan tangentin kulmakerroin on putoajan kiihtyvyys.",
+    "card:fy4-paino": "Paino $mg$ ei muutu, mutta ilmanvastus kasvaa, kun nopeus kasvaa."
+  }
 }

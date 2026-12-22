@@ -6,11 +6,6 @@
     "draw the free-body diagram of a body in a liquid when the buoyant force is one of the forces.",
     "calculate the buoyant force, the displaced volume and the depth of a floating body from Archimedes' principle."
   ],
-  "prior": [
-    "Pressure increases with depth in a liquid: $p = p_0 + \\rho g h$ (chapter *Pressure and hydrostatic pressure*)",
-    "The mass of a body is $m = \\rho V$ (chapter *Density: $m = \\rho V$*)",
-    "A body is at rest when the forces acting on it cancel each other, and the weight is $G = mg$ (chapter *Weight, friction and the inclined plane*)"
-  ],
   "activities": [
     {
       "id": "hook",

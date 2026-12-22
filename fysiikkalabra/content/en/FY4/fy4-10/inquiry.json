@@ -6,10 +6,6 @@
     "calculate velocities in one-dimensional collisions and explosions with the law of conservation of momentum.",
     "distinguish an elastic collision from an inelastic one by means of kinetic energy."
   ],
-  "prior": [
-    "The momentum of an object is $\\overline{p} = m\\overline{v}$, and the impulse of a constant net force changes it: $\\Delta\\overline{p} = \\Sigma\\overline{F}\\,\\Delta t$ (chapter *Momentum and impulse*)",
-    "The kinetic energy of an object is $E_\\text{k} = \\tfrac12 mv^2$, and forces such as friction change mechanical energy into internal energy (chapter *Conservation of mechanical energy and the work–energy principle*)"
-  ],
   "activities": [
     {
       "id": "hook",

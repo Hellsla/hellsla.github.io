@@ -6,11 +6,6 @@
     "laskemaan tasaisesti kiihtyvän liikkeen nopeuden, paikan ja ajan sekä lukemaan niitä $(t,v)$- ja $(t,x)$-kuvaajista.",
     "määrittämään putoamiskiihtyvyyden sovittamalla mittauspisteisiin toisen asteen polynomin."
   ],
-  "prior": [
-    "Nopeus on paikan muutos jaettuna ajan muutoksella, ja $(t,x)$-kuvaajan kulmakerroin on nopeus (luku *Paikka, nopeus ja tasainen liike kuvaajina*)",
-    "Kuinka paljon vapaasti putoavan kappaleen nopeus kasvaa yhden sekunnin aikana, kun ilmanvastus on pieni? (luku *Putoamiskiihtyvyys*)",
-    "Toisen asteen yhtälön ratkaisukaava matematiikasta"
-  ],
   "activities": [
     {
       "id": "hook",

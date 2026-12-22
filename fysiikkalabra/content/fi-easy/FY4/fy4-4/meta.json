@@ -44,5 +44,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-kiihtyvyys": "Toisesta laista saadaan kiihtyvyys. Siitä saadaan muutos $\\Delta v = a\\,\\Delta t$.",
+    "card:fy4-newtonin-ensimmainen-laki": "Kun voimat kumoavat toisensa, kiihtyvyys on nolla.",
+    "card:fy1-suoraan-verrannollisuus": "$a$ kasvaa samassa suhteessa kuin voima ja pienenee, kun massa kasvaa."
+  }
 }

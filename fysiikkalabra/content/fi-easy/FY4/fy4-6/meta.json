@@ -43,5 +43,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-voimakuvio": "Kuviosta kirjoitetaan $\\Sigma F_x = m a_x$ ja $\\Sigma F_y = m a_y$.",
+    "math:trigonometria-suorakulmainen": "Kaltevalla tasolla paino jaetaan osiin. Lisäksi $\\mu_0 = \\tan\\alpha_0$.",
+    "card:fy4-kiihtyvyys": "Kitkan vaikutus lasketaan usein nopeuden muutoksesta.",
+    "card:fy1-kulmakerroin": "$(N, F_\\mu)$-kuvaajan suoran kulmakerroin on kitkakerroin $\\mu$."
+  }
 }

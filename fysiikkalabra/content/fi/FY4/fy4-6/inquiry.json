@@ -6,10 +6,6 @@
     "piirtämään kaltevalla tasolla olevan kappaleen voimakuvion ja muodostamaan sen liikeyhtälöt.",
     "määrittämään kitkakertoimen kokeellisesti."
   ],
-  "prior": [
-    "Voimakuvion piirtäminen ja liikeyhtälöt $\\Sigma F_x = m a_x$ ja $\\Sigma F_y = m a_y$ (luku *Voimakuvio ja voimien yhteisvaikutus*)",
-    "Vinon voiman komponentit $F\\cos\\alpha$ ja $F\\sin\\alpha$ (luku *Voimakuvio ja voimien yhteisvaikutus*)"
-  ],
   "activities": [
     {
       "id": "hook",

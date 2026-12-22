@@ -17,5 +17,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-newtonin-toinen-laki": "The equation of motion of a falling object is $mg - F_\\text{v} = ma$.",
+    "card:fy4-newtonin-ensimmainen-laki": "At terminal speed the forces cancel and the velocity stays constant.",
+    "card:fy4-tangentin-kulmakerroin": "The slope of the tangent to the $(t, v)$ graph is the falling object's acceleration.",
+    "card:fy4-paino": "The weight $mg$ stays the same, but air resistance grows with speed."
+  }
 }

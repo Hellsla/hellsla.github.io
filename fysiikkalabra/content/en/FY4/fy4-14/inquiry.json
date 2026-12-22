@@ -6,10 +6,6 @@
     "draw the free-body diagram of a falling and a rising object when air resistance is not ignored.",
     "calculate the acceleration or the air resistance from the equation of motion, also when the net force points against the motion."
   ],
-  "prior": [
-    "The net force points in the direction of the acceleration, and $\\Sigma\\overline{F} = m\\overline{a}$ (the chapter *Newton's second law*)",
-    "The weight is $G = mg$, and friction opposes sliding along a surface (the chapter *Weight, friction and the inclined plane*)"
-  ],
   "activities": [
     {
       "id": "hook",

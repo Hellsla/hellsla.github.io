@@ -6,11 +6,6 @@
     "piirtämään voimakuvion ja laskemaan tukivoiman tai kiihtyvyyden, kun hissi kiihtyy.",
     "laskemaan pulkan nopeuden ja liukumismatkan sekä ilmanvastuksen tekemän työn energiaperiaatteella."
   ],
-  "prior": [
-    "Kokonaisvoima osoittaa samaan suuntaan kuin kiihtyvyys, ja $\\Sigma\\overline{F} = m\\overline{a}$ (luku *Newtonin toinen laki*)",
-    "Rinteessä tukivoima on $mg\\cos\\alpha$ ja liukukitka on $\\mu N$ (luku *Paino, kitka ja kalteva taso*)",
-    "Mekaanisen energian muutos on muiden voimien kuin painon tekemä työ (luku *Mekaanisen energian säilyminen ja energiaperiaate*)"
-  ],
   "activities": [
     {
       "id": "hook",

@@ -6,10 +6,6 @@
     "work out the direction of the net force from the acceleration, also in slowing-down motion.",
     "calculate an acceleration or a force using the free-body diagram and the equation of motion $\\Sigma F = ma$."
   ],
-  "prior": [
-    "Acceleration is the change in velocity per unit of time, $a = \\dfrac{\\Delta v}{\\Delta t}$ (chapter *Acceleration and uniformly accelerated motion*)",
-    "When the forces acting on an object cancel each other, the object is at rest or moves at constant velocity (chapter *Interaction and force: Newton's first and third laws*)"
-  ],
   "activities": [
     {
       "id": "hook",

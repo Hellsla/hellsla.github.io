@@ -6,11 +6,6 @@
     "selittämään, miksi liike-energia kasvaa nopeuden neliössä ja miksi vain potentiaalienergian muutoksella on merkitystä.",
     "tunnistamaan konservatiiviset voimat ja perustelemaan, miksi kitkaan ei liity potentiaalienergiaa."
   ],
-  "prior": [
-    "Suoraan ylös nopeudella $v$ heitetty kappale nousee korkeudelle $\\tfrac{v^2}{2g}$, kun ilmanvastus on pieni (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*)",
-    "Kappaleen paino on $G = m g$ (luku *Paino, kitka ja kalteva taso*)",
-    "Energia muuttuu muodosta toiseen ja sen yksikkö on joule (luku *Energian muuntuminen ja yksikkö joule*)"
-  ],
   "activities": [
     {
       "id": "hook",

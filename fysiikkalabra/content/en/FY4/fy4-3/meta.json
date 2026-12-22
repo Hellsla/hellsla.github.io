@@ -19,5 +19,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-nopeus": "In Newton's first law, both the size and the direction of the velocity stay the same.",
+    "math:vektorit": "The third-law force pair is $\\overline{F}_\\text{AB} = -\\overline{F}_\\text{BA}$."
+  }
 }

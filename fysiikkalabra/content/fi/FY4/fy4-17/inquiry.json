@@ -6,11 +6,6 @@
     "piirtämään voimakuvion nesteessä olevalle kappaleelle, kun noste on yksi voimista.",
     "laskemaan nosteen, syrjäytetyn tilavuuden ja kelluvan kappaleen upotussyvyyden Arkhimedeen laista."
   ],
-  "prior": [
-    "Paine kasvaa nesteessä syvyyden mukana: $p = p_0 + \\rho g h$ (luku *Paine ja hydrostaattinen paine*)",
-    "Kappaleen massa $m = \\rho V$ (luku *Tiheys*)",
-    "Kappale on levossa, kun siihen vaikuttavat voimat kumoavat toisensa, ja paino on $G = mg$ (luku *Paino, kitka ja kalteva taso*)"
-  ],
   "activities": [
     {
       "id": "hook",

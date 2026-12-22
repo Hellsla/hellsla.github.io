@@ -6,11 +6,6 @@
     "piirtämään kummallekin kappaleelle oman voimakuvion.",
     "selittämään, miksi kiihtyvän riippuvan kappaleen jännitysvoima ei ole sen paino."
   ],
-  "prior": [
-    "Newtonin toinen laki $\\Sigma\\overline{F} = m\\overline{a}$ (luku *Newtonin toinen laki*)",
-    "Voimakuvion piirtäminen ja liikeyhtälön kirjoittaminen komponenteittain (luku *Voimakuvio ja voimien yhteisvaikutus*)",
-    "Voima ja vastavoima vaikuttavat eri kappaleisiin (luku *Vuorovaikutus ja voima: Newtonin ensimmäinen ja kolmas laki*)"
-  ],
   "activities": [
     {
       "id": "hook",

@@ -22,5 +22,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-kiihtyvyys": "The second law gives the acceleration, and from it the change $\\Delta v = a\\,\\Delta t$.",
+    "card:fy4-newtonin-ensimmainen-laki": "When the forces cancel, the acceleration is zero.",
+    "card:fy1-suoraan-verrannollisuus": "In the investigation, $a$ is directly proportional to force and inversely to mass."
+  }
 }

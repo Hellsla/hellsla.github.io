@@ -6,9 +6,6 @@
     "tunnistamaan voiman ja vastavoiman ja perustelemaan, miksi ne eivät kumoa toisiaan",
     "laskemaan tuntemattoman voiman, kun kappale on levossa tai liikkuu tasaisella nopeudella"
   ],
-  "prior": [
-    "Nopeus on vektori. Tasaisessa liikkeessä sen suuruus ja suunta pysyvät samoina (luku *Paikka, nopeus ja tasainen liike kuvaajina*)"
-  ],
   "activities": [
     {
       "id": "hook",

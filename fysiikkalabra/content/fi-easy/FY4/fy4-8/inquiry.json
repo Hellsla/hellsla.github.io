@@ -6,10 +6,6 @@
     "laskemaan nopeuden tai korkeuden mekaanisen energian säilymislailla.",
     "laskemaan muiden voimien kuin painon tekemän työn energiaperiaatteella."
   ],
-  "prior": [
-    "Mekaaninen energia on liike-energian ja potentiaalienergian summa. Kaavat ovat $E_\\text{k} = \\tfrac{1}{2} mv^2$ ja $E_\\text{p} = mgh$ (luku *Liike-energia, potentiaalienergia ja mekaaninen energia*)",
-    "Voima tekee työtä, kun kappale liikkuu voiman suuntaan. Työ siirtää energiaa (luku *Työ ja energia*)"
-  ],
   "activities": [
     {
       "id": "hook",
