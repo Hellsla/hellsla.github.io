@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8217bed182aa7d58
-SCOPE: delta added-exercise from 7fda86c22f2d15e3 base 7c23a78e2fbb
+CONTENT-HASH: 712964a20abe99dc
 
 ## Blocking
 
 ## Polish
-- exercises.json fy6-7-L2-10, choice $10^{6}\,\text{J}$ feedback — "converting two hours wrongly to minutes, $2\,\text{h} = 120\,\text{min}$" calls a correct conversion wrong; the error is using minutes as seconds (same wording in the Finnish source) — e.g. "converting two hours to minutes, $120\,\text{min}$, and then using the number as seconds".
 
 ## Checked
-- fy6-7-L2-10 (en): answer $10^{8}\,\text{J}$, tolerance, level, choice texts and correct flags equal the Finnish exercise; every number in feedback and solution equals the Finnish one (scripted comparison).
-- Recomputed: $E = Pt = 8000\,\text{W} \cdot 7200\,\text{s} = 5.76\cdot10^{7}\,\text{J}$ → $10^{8}\,\text{J}$; R1 holds (5.76), R2 holds (1.5…2.5 h: $4.3\cdot10^{7}$…$7.2\cdot10^{7}\,\text{J}$, same decade).
-- Distractors: $1.6\cdot10^{4}$ (2 s), $9.6\cdot10^{5}$ (120 s), $5.8\cdot10^{10}\,\text{J}$ (kilo twice) each in its stated decade; "more than three orders of magnitude" right (factor 3600).
-- Reasons: exactly one correct; power vs energy feedback right ($\text{J/s}$).
-- Solution: $E = Pt$ symbolic first, kWh→J with MAFY factor, comparison car $3.9\cdot10^{5}\,\text{J}$, ratio ≈ 150 correct.
+- Hash 712964a20abe99dc at start and end.
+- Scope: only the `mistakes` hints of commit 91f30cc2 with the current corrections. Other differences in the packet belong to the base pull request, which another session reviews; not judged here.
+- One script: all 8 hint values, their tasks, order, answers and tolerances are the same as in the Finnish set, and so are the numbers in those task texts. The Finnish science review recomputed the values (PASS on its current hash); not recomputed again here.
+- No hint value lies inside the accepted answer range.
+- Each feedback read beside the Finnish one and this set's own task text: physics, units and terms are true and equivalent.
+- Energy, power and cost are kept apart: L2-08 2.5 kWh, L3-03 1.996 kW, L2-04 87.6 kWh is one lamp.
+- L3-02: 428 ignores the basic charges and 484.7 adds them; the shared hint is true for both.

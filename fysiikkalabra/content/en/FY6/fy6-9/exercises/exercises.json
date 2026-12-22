@@ -257,7 +257,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 12.6, "feedback": "You got the same result as the student. Find the step in their reasoning that does not hold and redo it."},
-        {"value": 11.1, "feedback": "This is the energy that goes with the battery's source voltage. The question asks for the part turned into heat in the resistances."}
+        {"value": 11.1, "feedback": "This is the energy that goes with the battery's source voltage. The question asks for the part that becomes internal energy of the resistances."}
       ]
     },
     {

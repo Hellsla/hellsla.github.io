@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 25e7e92517ba8876
-SCOPE: delta added-exercise from 5c47178de9581cdf base 59cea5741c08
+CONTENT-HASH: edb64cc625d1f829
 
 ## Blocking
-None. The previous blocker is fixed: gravity is only called negligible, no numbers from L3-02.
+(none)
 
 ## Polish
-- Reason 1 feedback still ends "eikä se vastaa mitään vaihtoehtoa": drop it.
+(none)
 
 ## Checked
-- Same numbers as fi; F = 8,2e-8 N, wrong choices and reasons recomputed correctly, each names a real error with its consequence.
-- Question split into two short sentences, question last; clearer than fi.
-- Solution Periaate and Järkevyys have shorter sentences; steps complete.
+- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
+- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
+- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
+- Round 2: fy6-10-L3-01 (value 0) now adds the unit check for a very small number (e.g. a result left in newtons); same meaning as the fi hint, answer not given.
+- Hash unchanged at start and end.

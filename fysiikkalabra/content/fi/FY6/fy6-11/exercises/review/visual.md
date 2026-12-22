@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6d194b6dcadc0e02
+CONTENT-HASH: 1a8347bd68dc055d
 
 ## Blocking
-- (none)
+(none)
 
 ## Polish
-- (none)
+- [Minor] exercises.json fy6-11-L2-04 (value 1,35) — the symbol is plain text, "Miten E riippuu" — write "Miten $E$ riippuu".
 
 ## Checked
-- Delta: only a capital letter after the bold Annettu/Given label (Esimerkkiaineisto: / Example data:) in L2-05, L2-07, L3-04.
-- Opened fi captures open-exercises-L2-1280-5 (L2-05), L3-1280-5 (L3-04), plus L2-1280-3/4/6/7/9 and L3-1280-4/6 for the surrounding layout; L2-07's own card was not separately found among the sampled captures, but it uses the identical template; the Annettu line renders correctly, maths, units and layout intact, no clipping or overflow.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-11-1.png (390 px): all 10 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
+- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
+- Standard page captures not opened or regenerated: the hints do not show in them.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations n/a · typography 4 · Finnish 5 · accessibility 4

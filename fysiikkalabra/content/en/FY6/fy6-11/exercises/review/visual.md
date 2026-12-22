@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7530badaaf7900e4
+CONTENT-HASH: da5561f782454d8e
 
 ## Blocking
-- (none)
+- none
 
 ## Polish
-- (none)
+- [Minor] fy6-11-L2-04 (1.35) — "E" is plain text (house rule NOTES §1 would rate this Major; may wait: teacher-approved text, readable, meaning unchanged) — write "$E$".
 
 ## Checked
-- Delta: only a capital letter after the bold Annettu/Given label (Esimerkkiaineisto: / Example data:) in L2-05, L2-07, L3-04.
-- Opened en open-exercises-L2-1280-5 (L2-05 GIVEN card with Example data); L2-07 and L3-04 share the template; the Annettu line renders correctly, maths, units and layout intact, no clipping or overflow.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-11-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
+- Hint text diff of commit 91f30cc2.
+- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

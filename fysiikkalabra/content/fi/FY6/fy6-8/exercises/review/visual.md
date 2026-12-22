@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: dd7347ac758b942f
-SCOPE: delta numbers,reflow from 98e8b3ffefd4cb5c base 4d1dce4
+CONTENT-HASH: 7061f581c7ba65d3
 
 ## Blocking
 (none)
@@ -9,9 +8,9 @@ SCOPE: delta numbers,reflow from 98e8b3ffefd4cb5c base 4d1dce4
 (none)
 
 ## Checked
-- Delta: diff of solutions.md, every Kaava step now a `$$\begin{aligned}` block of basic-principle equations.
-- Opened fy6-8-open-exercises-L3-1280-8 and -9 (8-22, longest seven-row Kaava).
-- Rows render one equation each, left sides right-aligned so the equals signs share a column, fractions and subscripts intact, order principle then symbolic then result; the white Kaava box fits its column, nothing clipped. No 390 px exercise captures of the solutions; the 360 px check is green.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-8-1.png (390 px): all 16 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
+- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
+- Standard page captures not opened or regenerated: the hints do not show in them.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations n/a · typography 5 · Finnish 5 · accessibility 4

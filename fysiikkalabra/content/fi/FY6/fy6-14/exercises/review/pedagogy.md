@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5bb4e6ce076f9a5c
-SCOPE: delta md-paragraphs,numbers,paragraphs,reflow,typography from 0c746c938ac9ccb7 base e238aa9
+CONTENT-HASH: 73c9cc0d5a08c2df
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- (none new; earlier polish notes stand)
+None.
 
 ## Checked
-- The Kaava/Formula step now starts from the basic principle equations (C=Q/U, W=1/2 QU, Q=CU, U=U_R+U_D, U_R=RI, P=UI) and derives the working form line by line; a student can follow each step.
-- Every changed block ends in the same expression the Sijoitus step uses; no jump or missing step.
-- Principle, Reading the graph and Model answer additions explain the reasoning and are observable, answering what each part asks.
-- Set size, levels, order and variety unchanged.
+- Commit 91f30cc2 only: 9 hints in 7 tasks; other packet differences belong to the base pull request and were not reviewed.
+- Each hint value traces to a plausible student slip that the hint addresses.
+- No hint states the answer; each points to a quantity, unit, step or relation to check.
+- No hint value is close to the accepted answer or collides with a different hint.
+- Finnish is understandable for upper secondary students.

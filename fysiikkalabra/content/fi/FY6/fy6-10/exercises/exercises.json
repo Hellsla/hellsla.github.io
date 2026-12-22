@@ -415,7 +415,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.3595, "feedback": "Laskit yhden varauksen aiheuttaman voiman. Mihin suuntiin kumpikin varaus työntää tai vetää?"},
-        {"value": 0, "feedback": "Voimat eivät kumoa toisiaan automaattisesti. Piirrä kummankin voiman suunta."}
+        {"value": 0, "feedback": "Voimat eivät kumoa toisiaan automaattisesti. Piirrä kummankin voiman suunta. Jos sait hyvin pienen luvun, tarkista yksikkö: vastaus kysytään millinewtoneina."}
       ]
     },
     {

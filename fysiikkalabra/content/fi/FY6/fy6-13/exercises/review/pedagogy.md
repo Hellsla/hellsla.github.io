@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 54f2758604c8c9f7
-SCOPE: delta added-exercise from 330f0b13549100e6 base 7c23a78e2fbb
+CONTENT-HASH: edb5c76d19eac0c4
 
 ## Blocking
 None.
 
 ## Polish
-- Extreme case 90 uF and 270 V gives 3,3 J, close to the rounding limit 3: choose C = 150 uF or state the range so that it stays clear of 3.
+- content/fi/FY6/fy6-13/exercises/exercises.json:382 (fy6-13-L2-07) — the hint says "opiskelija(n)" while the task text says "Oppilas" — "Sait saman tuloksen kuin oppilas. ..."
 
 ## Checked
-- Wrong choices: U not squared (0,015 J), uF as 1e-5 (0,45 J), uF read as mF (4,5e3 J); each recomputed correctly; car lift of 0,46 m checks.
-- W = 1/2 C U^2 is in the lesson; 4,5 J, apple comparison (about 1 J) is sound.
-- Finnish: case after number+unit correct, glossary terms used, question last.
-- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.
+- Commit 91f30cc2 only: 17 hints in 11 tasks; other packet differences belong to the base pull request and were not reviewed.
+- Each hint value traces to a plausible student slip that the hint addresses.
+- No hint states the answer; each points to a quantity, unit, step or relation to check.
+- No hint value is close to the accepted answer or collides with a different hint.
+- Finnish is understandable for upper secondary students.
+- Graph hints (L1-05: 720; L2-08: 735, 420) reproduce from the graph values.

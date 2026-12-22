@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5376a4178071797a
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography from af0ac97658e02be2 base b5600a6
+CONTENT-HASH: 311e0d68821ded32
 
 ## Blocking
 
 ## Polish
-- content/fi/FY6/fy6-6/exercises/solutions.md:96 (fy6-6-L3-01) — the chain uses $U$ both for the general $P = U^2 : R$ (lamp at its rated voltage) and for the series sum $U = U_{40} + U_{100}$; the values coincide (both 230 V), so nothing is wrong, but $U_\text{n}$ in the rating rows would keep the two meanings apart.
+- content/fi/FY6/fy6-6/exercises/exercises.json:31 — L1-03: 8.679 is U : R without the change to kilowatts. A student who forgets the square but does divide by 1000 gets 0.008679 and sees no hint. — Fix, if wanted: add the same feedback with the value 0.008679.
 
 ## Checked
-- Hash 5376a4178071797a at start and end; delta judged: the Kaava steps of 17 solutions rewritten to start from $P = UI$, $U = RI$, $E = Pt$, $Q = cm\Delta T$, the loop sum $U = U_1 + U_2$ or $P = P_1 + P_2$; paragraph splits; captions without "(esimerkkiaineisto)".
-- Every new chain is a correct derivation and ends in the form the unchanged Sijoitus substitutes into (L1-03, L1-05, L2-01…07, L2-09, L3-01…05, L1-08).
-- Conditions kept: L2-04 $E = Q$ rests on the Periaate's "koko energia lämmittää vettä eikä olomuoto muutu"; L3-04 $P' = U'^2 : R$ on constant resistance, stated in the Periaate.
-- Series chains (L2-02, L3-01, L3-05) apply the voltage law with the same current; parallel L3-03 uses energy conservation $P = P_1 + P_2$; all as the brief teaches.
-- One script recomputed every number on the touched solutions: 1996 W, 5,0 Ω, 7,83 A, 3,2 W, 15,8 V, 17,9 K, 20,4 W, 287,5 Ω, 12 Ω, 7,2 W, 12,1 K/W, 172 %, 3,0 W, 822 W, 152,5 W / 50,9 W, 780 kJ: all agree; answers.py unchanged.
-- Split paragraphs (L2-06, L3-04, L3-05): same sentences, numbers and order.
-- Caption change: removing the data-origin marker follows the teacher's rule (no provenance badge on example data) and leaves no data presented as measured that the tasks' texts contradict.
+- Judged: only the wrong-answer hints (`mistakes`) of commit 91f30cc2. The diff's other changes come from the base pull request, are reviewed there and were not judged here.
+- One script recomputed each answer and each hint value from the task data and figure points; all agree with the error the feedback describes.
+- L1-02: 47·0,20 = 9,4. L1-03: 230 : 26,5 = 8,679. L1-05: 20 : 2,0 = 10. L1-08: 3·0,80 = 2,4.
+- L2-02: 7,2, 1,6 and 4,8 W. L2-03: U² = 250. L2-04: minutes give 0,2983.
+- L2-09 (graph): 13 kW·min; tick readings as durations give 1200 kJ (answer 780 kJ).
+- L3-01: 40, 8,163 and 28,57 W. L3-02: the whole string 5750 Ω. L3-03: the whole connection 4 Ω.
+- The page's own check (templates/virhe.js) with each task's real tolerance and step, plus the matching rule copied from inquiry.js: every hint fires on its value, and none fires on the answer or on the edges of its accepted range.
+- Hash the same at the start and at the end.

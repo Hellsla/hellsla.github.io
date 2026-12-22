@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: bbbe38eac621ebce
+CONTENT-HASH: 06dd683bacf84e65
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] fy6-5-L1-08 (6,6) — 'ennen pistettä C', the task says 'kohta' and C is plain — `Mitä tapahtuu ennen kohtaa $C$?`
+- [Minor] fy6-5-L3-05 — 'R₂:n' is a Unicode subscript in plain text — `$R_2$:n`.
 
 ## Checked
-- Delta round 1: the diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, symbols, formulas or figures changed.
-- Opened (content/fi-easy/FY6/fy6-5/review/shots/): fy6-5-open-exercises-L2-1280-5 (task 5-13, now "Kolme vastusta, …"), -6 (its solution).
-- Both changed texts read correctly with a capital first letter; the series-circuit text ("Sarjapiirissä …") was read in the diff only. Table and solution layout intact.
-- Hash re-run at the end: unchanged.
+- Delta: only the wrong-answer hints of commit 91f30cc2; the packet's other differences belong to the base pull request and were not judged.
+- Opened fi-easy-fy6-5-1.png (390 px, each changed hint triggered in the built page): rendering, units, decimal comma, clipping, overflow, plain Finnish.
+- Standard page captures not remade (hints are not visible in them).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

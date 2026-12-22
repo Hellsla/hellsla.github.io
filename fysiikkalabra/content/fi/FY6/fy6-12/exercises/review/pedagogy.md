@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 870b888366bc5011
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography from fb8bc2ae3ac4c6db base b5600a6
+CONTENT-HASH: 6ff87d0c5367655b
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- The Kaava/Formula step of the model solutions now starts from the basic principle equation (F = qE, W = qU, energy conservation, Newton's laws, Coulomb) and derives the result row by row; each row follows from the previous one.
-- The derivations match the Principle step above them; no step is skipped and no new symbol appears without explanation.
-- Re-broken aligned rows keep numbers, signs and units unchanged; no task, data, level or answer changed.
-- Split solution and model-answer paragraphs read more easily, text unchanged in substance.
-- Rows are short, so they stay readable at 360 px.
+- Commit 91f30cc2 only: 10 hints in 9 tasks; other packet differences belong to the base pull request and were not reviewed.
+- Each hint value traces to a plausible student slip that the hint addresses.
+- No hint states the answer; each points to a quantity, unit, step or relation to check.
+- No hint value is close to the accepted answer or collides with a different hint.
+- Finnish is understandable for upper secondary students.

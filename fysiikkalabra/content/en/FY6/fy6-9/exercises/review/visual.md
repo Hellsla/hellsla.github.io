@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 11a5edfc26a94f6a
-SCOPE: delta wording from 750761aac39f869c base a2442fe
+CONTENT-HASH: 6259bba1f8197104
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] 9-21 task text (L3-3) — the stem's last words run under the expand icon (shared card layout, pre-existing).
-- [Minor] 9-20 Substitution (L3-3) — a ratio row begins with a bare fraction instead of the quantity.
+- none
 
 ## Checked
-- Delta (Formula blocks with \\sum \\Delta V). Captures re-made for this hash. Opened 1280 px: open-exercises-L2-1 (9-11 block), L3-3 (9-20, 9-21), L3-5 (9-19).
-- Rows aligned at `=`, `&+` continuation rows readable, no clipping.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-9-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
+- Hint text diff of commit 91f30cc2.
+- fy6-9-L2-06 (11.1) was edited during the review (uncommitted): rebuilt in scratchpad, recaptured (/tmp/claude-0/s/210242946003/scratchpad/v-9.png), judged.
+- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

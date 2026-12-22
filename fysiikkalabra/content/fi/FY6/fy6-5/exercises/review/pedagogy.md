@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5dc0b31be3d8ead4
+CONTENT-HASH: 31c8c6413ad8650c
 
 ## Blocking
 None.
@@ -8,5 +8,8 @@ None.
 None.
 
 ## Checked
-- Task texts begin naturally without the prefix (capital letter correct, sentence grammatical); the task still states what the table or data is and no task now names its method; levels and answers unchanged.
-- Delta limited to removing the prefix "Esimerkkiaineisto: "; no number, symbol, data or question changed.
+- Commit 91f30cc2 only: 12 hints in 8 tasks; other packet differences belong to the base pull request and were not reviewed.
+- Each hint value traces to a plausible student slip that the hint addresses.
+- No hint states the answer; each points to a quantity, unit, step or relation to check.
+- No hint value is close to the accepted answer or collides with a different hint.
+- Finnish is understandable for upper secondary students.

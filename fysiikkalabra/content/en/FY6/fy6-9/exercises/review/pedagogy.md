@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5aead1b0a6495138
+CONTENT-HASH: 6259bba1f8197104
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Diff is one unit string in the car/scooter battery task, "kertaa" changed to "times", so the English exercise no longer carries a Finnish unit.
-- The question asks "How many times as much ...", so the answer unit "times" reads naturally; answer 1.28 and tolerance 0.02 are unchanged.
-- No task text, level, figure or solution changed; the earlier judgement stands.
+- Scope: only the wrong-answer hints of commit 91f30cc2 and their round 2 edits.
+- Round 2: fy6-9-L2-06 hint at 11.1 now says "internal energy of the resistances": matches the task wording and the Finnish hint; does not give the result.
+- Other hints of the set were checked in round 1; other differences in the packet belong to the base pull request (another session): not judged.

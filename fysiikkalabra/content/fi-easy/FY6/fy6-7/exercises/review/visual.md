@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7472bc97c979a46f
-SCOPE: delta added-exercise from 260b819a49c95404 base 59cea5741c08
+CONTENT-HASH: 911d5dfd3980c458
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- fy6-7-open-exercises-L2-1280-12/13/14: question with "täydellä teholla", choices, reasons, solution, Vastaus/Perustelu, kinetic-energy comparison.
-- Added exercise L2-10 and its solution judged in full (Selkeä suomi); the set still reads as one; Vastaus is followed by ". Perustelu:" / "Reasoning:" without a stray semicolon.
-- No clipping or overflow; layout checks green in the packet.
+- Delta: only the wrong-answer hints of commit 91f30cc2; the packet's other differences belong to the base pull request and were not judged.
+- Opened fi-easy-fy6-7-1.png (390 px, each changed hint triggered in the built page): rendering, units, decimal comma, clipping, overflow, plain Finnish.
+- Standard page captures not remade (hints are not visible in them).
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

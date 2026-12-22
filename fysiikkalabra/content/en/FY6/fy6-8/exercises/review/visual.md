@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8c9f1e66f8a4dcab
-SCOPE: delta numbers,reflow from 9e09cd49a1072e9c base 4d1dce4
+CONTENT-HASH: 51295d6b7ab37ae7
 
 ## Blocking
 - none
@@ -9,9 +8,9 @@ SCOPE: delta numbers,reflow from 9e09cd49a1072e9c base 4d1dce4
 - none
 
 ## Checked
-- delta (solutions.md, Formula steps rewritten as aligned principle-first blocks): opened fy6-8-open-exercises-1280 captures -3 and L3-9 at 1280 px.
-- Formula blocks render in KaTeX, equals signs aligned, one equation per row, fractions and subscripts clean, no clipping or overflow; spacing to Conversions and Substitution intact.
-- Units, numbers and notation consistent with the Substitution rows.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-8-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
+- Hint text diff of commit 91f30cc2.
+- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

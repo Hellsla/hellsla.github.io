@@ -415,7 +415,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.3595, "feedback": "You worked out the force from one charge. In which directions do the two charges push or pull?"},
-        {"value": 0, "feedback": "The forces do not cancel automatically. Draw the direction of each force."}
+        {"value": 0, "feedback": "The forces do not cancel automatically. Draw the direction of each force. If you got a very small number, check the unit: the answer is asked in millinewtons."}
       ]
     },
     {

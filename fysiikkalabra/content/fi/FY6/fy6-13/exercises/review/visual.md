@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 54f2758604c8c9f7
-SCOPE: delta added-exercise from 330f0b13549100e6 base 7c23a78e2fbb
+CONTENT-HASH: edb5c76d19eac0c4
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Järkevyys of L1-11 — "salamavalo välähtää hetken yhtä suurella energialla kuin nostaisi muutaman omenan metrin ylös" is awkward — "salamavalon energia vastaa muutaman omenan nostamista metrin ylös."
-- [Minor] Oletukset — straight quotes around "noin" — use ”noin”.
+(none)
 
 ## Checked
-- fy6-13-open-exercises-1280-10 and -11 (new task 13-11: text, choices with feedback, full solution with $\tfrac{1}{2}CU^2$)
-- No separate 360 px capture; layout 360 check is green.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-13-1.png (390 px): all 17 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
+- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
+- Standard page captures not opened or regenerated: the hints do not show in them.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations n/a · typography 5 · Finnish 5 · accessibility 4

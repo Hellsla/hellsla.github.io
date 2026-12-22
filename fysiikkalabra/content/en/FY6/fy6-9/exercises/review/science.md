@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5aead1b0a6495138
+CONTENT-HASH: 6259bba1f8197104
 
 ## Blocking
-- none
 
 ## Polish
-- content/en/FY6/fy6-9/exercises/solutions.md (internal-energy task, Formula) — $U = R_\text{s} I$ reuses $U$, the terminal voltage in this chapter — write $U_\text{s} = R_\text{s} I$, as in fi (carried from the previous report).
 
 ## Checked
-- Hash 5aead1b0a6495138 at start and end (`--exercises --lang en`).
-- The diff changes only the `unit` of the car-battery vs. scooter-battery task from the Finnish "kertaa" to "times"; a dimensionless ratio, so the English unit word is right and the answer and tolerance are unchanged.
-- Recomputed the answer: usable car-battery energy $12\,\text{V} \cdot 30\,\text{Ah} = 360\,\text{Wh}$, scooter $36\,\text{V} \cdot 7.8\,\text{Ah} = 280.8\,\text{Wh}$, ratio $1.282$; it matches the answer 1.28, and the tolerance 0.02 fits two-significant-figure data (7.8 Ah).
-- No other "kertaa" unit is left in the English exercises.json.
+- Hash 6259bba1f8197104 at start and end.
+- Scope: only the `mistakes` hints of commit 91f30cc2 with the current corrections. Other differences in the packet belong to the base pull request, which another session reviews; not judged here.
+- One script: all 18 hint values, their tasks, order, answers and tolerances are the same as in the Finnish set, and so are the numbers in those task texts. The Finnish science review recomputed the values (PASS on its current hash); not recomputed again here.
+- No hint value lies inside the accepted answer range.
+- Each feedback read beside the Finnish one and this set's own task text: physics, units and terms are true and equivalent.
+- L2-06 (corrected): 11.1 Wh against "the part that becomes internal energy of the resistances"; correct term, same as the task text.
+- L2-01, L2-02: the source voltage of the battery opposes the charger, and the internal resistance is part of the path. L2-08: voltage as energy per coulomb is right.
+- L3-03: 1.62 lacks the square of the current.

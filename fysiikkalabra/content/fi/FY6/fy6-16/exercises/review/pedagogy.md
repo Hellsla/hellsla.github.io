@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 12b82b09f5af8447
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 9dcbe1d153d30989 base e238aa9
+CONTENT-HASH: 0bb3513781b9c15f
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- Earlier polish items stand unchanged (not touched by this diff).
-- Kaava-lohkon rivit ovat lyhyitä, mahtuvat 360 px:n näyttöön eikä mitään leikkaudu.
+None.
 
 ## Checked
-- Diff is the queue 8g change: the Kaava/Formula step now starts from basic-principle equations (P_k = UI_k, I = sum of I_k, Ohm's law per part, U = sum of parts, P = RI^2) and ends in the working formula; the order is principle, then derivation, then result, which a student who could not solve the task can follow.
-- Prose changes in solutions are reflow only (one sentence per paragraph); I compared the words removed and added and found no change in meaning, numbers or answers.
-- Series-resistance derivation (U_body + U_k) and the step-voltage lines are consistent with the chapter and with the previous chapter's Ohm's law; no step skipped.
-- Task texts, levels, counts and answers untouched; level mix as passed earlier.
-- Disk check: the aligned blocks render as separate lines in solutions.md (the packet diff shows them collapsed, a display artefact).
-- Hash unchanged at start and end.
+- Commit 91f30cc2 only: 19 hints in 14 tasks; other packet differences belong to the base pull request and were not reviewed.
+- Each hint value traces to a plausible student slip that the hint addresses.
+- No hint states the answer; each points to a quantity, unit, step or relation to check.
+- No hint value is close to the accepted answer or collides with a different hint.
+- Finnish is understandable for upper secondary students.
+- L2-03: range about 11,00-11,96 A accepts 11 and 11,96, rejects 12, matching the solution; hint value 13,04 lies outside it. L2-01 and L2-09 graph values reproduce.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8217bed182aa7d58
+CONTENT-HASH: 712964a20abe99dc
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-- "at full power" makes the assumption explicit in task and solution.
-- "more than three orders of magnitude" is correct (ratio 3600); "120 min" fixes the unit slip.
-- Comparison now "about 150 times as much energy as such a car has in motion": 5.76e7 / 3.9e5 = 148, correct.
-- Wrong choices each name a real error with consequence computed; matches the fi set.
+- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
+- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
+- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 25e7e92517ba8876
-SCOPE: delta added-exercise from 5c47178de9581cdf base 59cea5741c08
+CONTENT-HASH: edb64cc625d1f829
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] fy6-10-L1-02 (0,0002107) — 'Vakiossa k on metri' is unclear, k plain — `Vakion $k$ yksikössä on metri.`
 
 ## Checked
-- fy6-10-open-exercises-L2-1280-14/15/16: question, choices, reasons, solution with fractions, Vastaus/Perustelu, a = F : m block.
-- Added exercise L2-11 and its solution judged in full (Selkeä suomi); the set still reads as one; Vastaus is followed by ". Perustelu:" / "Reasoning:" without a stray semicolon.
-- No clipping or overflow; layout checks green in the packet.
+- Round 2 delta: only the changed hint; fy6-10-L3-01 (value 0): longer hint wraps cleanly, readable at 390 px, no clipping.
+- Opened the recaptured fi-easy-fy6-10-1.png. The other hints were judged in round 1; base pull request differences were not judged.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

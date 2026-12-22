@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1d250e8158d4a046
-SCOPE: delta wording from f57c156658def7ed base 0e8231e
+CONTENT-HASH: 3c2daf9527e61322
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- The bare ΣU = 0 and ΣI = 0 labels are gone from the Kaava rows of L2-04 and L3 (voltage divider with meter); the Periaate text still says the voltages are in the same loop and the currents add, so the principle stays explained.
-- Rows now start from an equation with aligned equals signs; the L2-04 row is less cramped (my earlier polish point is met).
-- Derivation order, numbers, units and answers unchanged; no new trap for the student.
+- Commit 91f30cc2 only: 7 hints in 7 tasks; other packet differences belong to the base pull request and were not reviewed.
+- Each hint value traces to a plausible student slip that the hint addresses.
+- No hint states the answer; each points to a quantity, unit, step or relation to check.
+- No hint value is close to the accepted answer or collides with a different hint.
+- Finnish is understandable for upper secondary students.

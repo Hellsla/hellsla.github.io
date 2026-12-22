@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f4c96813537f2d5f
-SCOPE: delta wording from 9074195cdd27281d base e000744
+CONTENT-HASH: 58ba194db60d32da
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Kaava blocks (level 2 parts 6 and 8, level 3 part 7, level 1 charging-current and internal-resistance tasks) — `\sum \Delta V = 0` renders the sum sign in display size, so the first row is taller than the rest and the row spacing is slightly uneven; the symbol itself reads correctly — optional: `\textstyle\sum \Delta V` or `\Sigma \Delta V`.
-- [Minor] Same blocks — the first row is not aligned at `=` with the rows below; as in the previous round, optional. For science: confirm `\sum \Delta V = 0` (potential changes round the loop) is the notation the course wants in place of `\Sigma U = 0`.
+- [Minor] exercises.json fy6-9-L2-06 (value 11,1) — "resistanssien sisäenergiaksi muuttuvaa osaa" can be read as the resistances' internal energy — write "resistansseissa sisäenergiaksi muuttuvaa osaa".
 
 ## Checked
-- fy6-9 exercises at 1280 px, solutions open: level 3 part 7 (staged charging, Kaava block with `\sum \Delta V = 0`), level 2 part 6 (resistance from the graph, Kaava block and Sijoitus), level 1 part 3 (unchanged Kaava block, for comparison).
-- `\sum \Delta V = 0` renders in KaTeX without red source, clipping or overflow; the rows below it are unchanged and readable.
-- The other changed Kaava blocks (charging current, internal resistance, relative current drop) use the same markup and were not opened separately.
+- Round 2: the changed hint fy6-9-L2-06 (value 11,1) in the recaptured sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-9-1.png (390 px): renders, wraps without clipping or overflow, meaning clear.
+- The other hints of this set are unchanged since round 1, where all were inspected on this sheet's previous capture.
+- Scope limited by the caller to the wrong-answer hints; differences from the base pull request were not judged. Standard page captures not opened (hints do not show in them).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations n/a · typography 5 · Finnish 4 · accessibility 4

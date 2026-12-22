@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c75ece6b0157834e
-SCOPE: delta added-exercise from 66cbf9bb521d16b8 base 59cea5741c08
+CONTENT-HASH: b24420ef68d159b3
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- L1-10 resembles L2-02 and L1-08 (electron count); the estimate-first step is new, so acceptable. Not marked core, and the page shows 'core' first only for marked ones.
+(none)
 
 ## Checked
-- Wrong choices are real slips: 10 uA (prefix), 1 mA (decimal slip), 1 A (6,2e18 per coulomb); each feedback computes N and rounds correctly (6,2 > 3).
-- Solution has Kysytty, Periaate, assumptions, symbols, head estimate, exact step, sanity range 9,5-10,5 mA: followable.
-- Level 1 fits: Q = It then N = Q : e, both in the lesson; estimate-first is new but small.
-- fi-easy: same numbers as fi, sentences shorter, one idea per sentence; clearer than fi.
-- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.
+- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
+- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
+- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
+- Hash unchanged at start and end.

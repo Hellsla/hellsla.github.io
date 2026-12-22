@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1286237925d4cb6c
-SCOPE: delta numbers from 2a2a90599c87d863 base 4d1dce4
+CONTENT-HASH: 3e20f168e6f95cda
 
 ## Blocking
 - none
@@ -9,8 +8,9 @@ SCOPE: delta numbers from 2a2a90599c87d863 base 4d1dce4
 - none
 
 ## Checked
-- fy6-6 shots open-exercises-1280-3, L2-1280-7, L2-1280-8, L3-1280-8: new multi-row Kaava blocks (principle equations first, then the combined form; 8 rows in the extension-lead task) render in KaTeX, equals signs aligned, fractions readable, no clipping or overflow; Sijoitus and Vastaus below unaffected.
-- Judged at 1280 px (the exercise captures exist at that width only); the Kaava steps are aligned display blocks inside the solution card and follow the same card flow at 390 px.
+- Delta: only the wrong-answer hints of commit 91f30cc2; the packet's other differences belong to the base pull request and were not judged.
+- Opened fi-easy-fy6-6-1.png (390 px, each changed hint triggered in the built page): rendering, units, decimal comma, clipping, overflow, plain Finnish.
+- Standard page captures not remade (hints are not visible in them).
 
 ## Scores
-illustrations n/a (no figure in the diff) · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

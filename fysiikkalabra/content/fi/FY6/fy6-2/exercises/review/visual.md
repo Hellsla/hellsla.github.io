@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1d250e8158d4a046
-SCOPE: delta wording from f57c156658def7ed base 0e8231e
+CONTENT-HASH: 3c2daf9527e61322
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] voltmeter-load task 2-22, Kaava block — the stacked-fraction rows sit close together vertically (last rows nearly touch) — shared aligned-block spacing, not per lesson; legible as is.
+(none)
 
 ## Checked
-- Opened fy6-2-open-exercises-L3-1280-5, -6 (voltmeter-load Kaava and Sijoitus), -7, -8, L2-1280-1..5, 7..10, 1280-1..6 and stage-exercises-390-2 for the surrounding layout.
-- Both changed Kaava blocks lost the "Sigma U = 0" and "(Sigma U/Sigma I)" annotations; remaining rows keep one "=" column, every row starts with its quantity, no clipping at 1280 px.
-- The lamp-in-series task (2-12, core card) has no open-solution capture; its four-row block uses the same component and was judged from source.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-2-1.png (390 px): all 7 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
+- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
+- Standard page captures not opened or regenerated: the hints do not show in them.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 5 · Finnish 5 · accessibility 4

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8297b7fcb30b7981
+CONTENT-HASH: 16dd6a6abe39b062
 
 ## Blocking
+- none
 
 ## Polish
-- solutions.md:269 — part c) asks whether the 16 A fuse is enough to protect the cord ("riittääkö … suojaamaan"), and the answer now says it "sopii tälle johdolle". Answer in the task's own terms, for example "riittää, koska sen nimellisvirta on johdon sallimaa virtaa pienempi". Optional.
+- none
 
 ## Checked
-- Delta only: fy6-15-L3-04 c), the reason for the 16 A fuse.
-- Recomputed with my own script: k = 0,2974 K/W, I_max = 20,50 A (21 A), ΔT(16 A) = 30,4 K, ΔT(25 A) = 74,3 K.
-- The new reason compares the rated current with the cord's allowed current (16 A < 21 A). This is the right selection rule and matches the lesson ("johto määrää, kuinka suuren virran sulake saa päästää läpi").
-- It no longer implies that a 16 A fuse trips just above 16 A, which agrees with the lesson's worked example.
-- The 25 A conclusion is right: 25 A > 21 A, so the cord could overheat without the fuse acting.
-- Rounding (50 K, two figures), the answer and its tolerance are unchanged and fit.
-- Hash the same at the start and at the end.
+- Hash 16dd6a6abe39b062 at start and end.
+- Scope: only commit 91f30cc2 (the `mistakes` hints). The other differences in the packet come from the base pull request, which another session reviews; not judged here.
+- All 6 tasks with hints recomputed in one script from the task data: the right answer agrees with the key, and every hint value is what the described error gives.
+- No hint window reaches the right answer or the "Lähellä" band; en and fi-easy have the same values.
+- L1-05 and L2-02: RI without the square is a voltage, so the question about the unit leads the right way; 176 300 W is (230 V)² : 0,30 Ω.
+- L3-05: 7,667 kΩ is 230 V : 30 mA, the whole current path.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7530badaaf7900e4
+CONTENT-HASH: da5561f782454d8e
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta only capitalises the first word of the three data lines (L2-05, L2-07, L3-04) after the bold label; no numbers, units, symbols or meaning changed.
-- The capital after the colon is consistent with the other solution headings; reading and step-by-step solutions unaffected.
+- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
+- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
+- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.

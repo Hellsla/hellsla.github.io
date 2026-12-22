@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 25e7e92517ba8876
-SCOPE: delta added-exercise from 5c47178de9581cdf base 59cea5741c08
+CONTENT-HASH: edb64cc625d1f829
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- fy6-10-L2-11 (fi-easy): answer $10^{-7}\,\text{N}$, tolerance, level, choice texts and correct flags equal the Finnish exercise; every number in feedback and solution equals the Finnish one (scripted comparison).
-- Recomputed with MAFY $k$, $e$: $F = ke^2/r^2 = 8{,}21\cdot10^{-8}\,\text{N}$ → $10^{-7}\,\text{N}$; R1 holds (8,2), R2 holds (0,50…0,60·10⁻¹⁰ m: $9{,}2$…$6{,}4\cdot10^{-8}\,\text{N}$, same decade).
-- Distractors: $r = 5{,}3\cdot10^{-9}$, $10^{-10}$, $10^{-13}\,\text{m}$ give $8{,}2\cdot10^{-12}$, $8{,}2\cdot10^{-10}$, $8{,}2\cdot10^{-4}\,\text{N}$, each in its stated decade; factor statements ($10^{4}$, $10^{2}$) right.
-- Reasons: exactly one correct; $ke^2/r = 4{,}4\cdot10^{-18}$ and $k/r^2 = 3{,}2\cdot10^{30}\,\text{N}$ correct; gravity negligible right.
-- Solution: Coulomb's law with point-charge condition stated, symbolic first; $a = F/m_e \approx 9\cdot10^{22}\,\text{m/s}^2$ correct.
+- Tiiviste edb64cc625d1f829 alussa ja lopussa.
+- Rajaus: vain commitin 91f30cc2 `mistakes`-vihjeet nykyisine korjauksineen. Paketin muut erot kuuluvat pohjana olevaan pull requestiin, jonka toinen istunto arvioi; niitä ei arvioitu tässä.
+- Yksi skripti: kaikki 17 vihjearvoa, niiden tehtävät, järjestys, vastaukset ja toleranssit ovat samat kuin suomenkielisessä sarjassa, samoin näiden tehtävätekstien luvut. Suomenkielinen science-arvio laski arvot uudelleen (PASS nykyisellä tiivisteellä); tässä niitä ei laskettu uudelleen.
+- Yksikään vihjearvo ei ole hyväksytyn vastauksen alueella.
+- Jokainen palaute luettiin suomenkielisen palautteen ja tämän sarjan tehtävätekstin rinnalla: fysiikka, yksiköt ja termit pitävät ja vastaavat toisiaan.
+- L3-01 (korjattu): 0 mN; voimat ovat tässä samaan suuntaan, ja yksikkövihje sopii myös newtoneina annettuun pieneen lukuun.
+- L1-02: vakion k yksikössä on metri; arvo on senttimetrien neliöllä laskettu. L2-03: varaus siirtyy kosketuksessa ja jakautuu tasan (tehtävä sanoo pallot samanlaisiksi).
+- L3-04: 7,293 cm on varausten välissä, missä voimat ovat samaan suuntaan. L3-05: 20,44 nC käyttää vain toisen langan poikkeamaa.

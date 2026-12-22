@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6506e0800c86d566
-SCOPE: delta added-exercise from 4a6a45e6ddeaa9ce base 7c23a78e2fbb
+CONTENT-HASH: e090e884f74da0f7
 
 ## Blocking
 None.
 
 ## Polish
-- L1-10 resembles L2-02 and L1-08 (electron count); the estimate-first step is new, so acceptable. Not marked core, and the page shows 'core' first only for marked ones.
+- content/fi/FY6/fy6-1/exercises/exercises.json:196 (fy6-1-L2-01) — the minutes hint mentions "teho watteina" in a charge task — "Aika näyttää olevan minuutteina. Ampeeri on coulombia sekunnissa: missä yksikössä ajan pitää olla?"
 
 ## Checked
-- Wrong choices are real slips: 10 uA (prefix), 1 mA (decimal slip), 1 A (6,2e18 per coulomb); each feedback computes N and rounds correctly (6,2 > 3).
-- Solution has Kysytty, Periaate, assumptions, symbols, head estimate, exact step, sanity range 9,5-10,5 mA: followable.
-- Level 1 fits: Q = It then N = Q : e, both in the lesson; estimate-first is new but small.
-- Finnish: case after number+unit correct, glossary terms used, question last.
-- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.
+- Commit 91f30cc2 only: 9 hints in 4 tasks; other packet differences belong to the base pull request and were not reviewed.
+- Each hint value traces to a plausible student slip that the hint addresses.
+- No hint states the answer; each points to a quantity, unit, step or relation to check.
+- No hint value is close to the accepted answer or collides with a different hint.
+- Finnish is understandable for upper secondary students.
+- Graph hints (L2-04: 24; L2-08: 200, 80, 35) match the figure values in solutions.md.

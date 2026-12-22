@@ -136,7 +136,7 @@
       "unit": "A",
       "tolerance": 0.042,
       "mistakes": [
-        {"value": 13.04, "feedback": "This is the stove's current in one phase. How much is left for the main fuse?"}
+        {"value": 13.04, "feedback": "This is the sauna heater's current in one phase. How much is left for the main fuse?"}
       ]
     },
     {

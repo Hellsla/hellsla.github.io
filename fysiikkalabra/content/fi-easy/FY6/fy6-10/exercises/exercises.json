@@ -415,7 +415,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.3595, "feedback": "Laskit vain yhden voiman. Mihin suuntaan toinen varaus vaikuttaa?"},
-        {"value": 0, "feedback": "Voimat eivät aina kumoa toisiaan. Piirrä niiden suunnat."}
+        {"value": 0, "feedback": "Voimat eivät aina kumoa toisiaan. Piirrä niiden suunnat. Jos sait hyvin pienen luvun, tarkista yksikkö. Vastaus kysytään millinewtoneina."}
       ]
     },
     {

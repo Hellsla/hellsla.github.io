@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1286237925d4cb6c
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography from d41d82457f2f3aac base b5600a6
+CONTENT-HASH: 3e20f168e6f95cda
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- `content/fi-easy/FY6/fy6-6/exercises/exercises.json:51` — fy6-6-L1-05: "Laske kahdesta pisteestä" voi kuulostaa kahden pisteen erotuslaskulta; suomenkielinen vihje pyytää tekemään saman laskun kahdessa pisteessä. — "Teho riippuu virran neliöstä. Tee sama lasku kahdelle pisteelle. Saatko saman tuloksen?"
 
 ## Checked
-- Kaava steps now start from basic principle equations (P = UI, U = RI, E = Pt, Kirchhoff loop law) and chain to the working formula; each added step is correct and in the order a student could reproduce.
-- Derivations are shown as aligned display lines, one equation per line: readable at 360 px.
-- Step chains match the Sijoitus step (symbols used are the ones substituted); no symbol appears without being defined in Annettu or Periaate.
-- Split paragraphs in answers/model answers change layout only, content unchanged.
-- Basic-level tasks keep the one-line Kaava where the formula is itself the principle (P = UI, E = Pt).
-- No change to task texts, figures or levels; earlier PASS findings stand.
+- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
+- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
+- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
+- Hash unchanged at start and end.

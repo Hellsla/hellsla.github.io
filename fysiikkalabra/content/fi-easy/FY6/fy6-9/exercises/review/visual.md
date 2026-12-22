@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 754be9e49009ab18
-SCOPE: delta caption-label,numbers from e41da43196589eba base b65e579
+CONTENT-HASH: 416f0eae702b3c10
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md 9-11 and the other voltage-law solutions — the Kaava now opens with "$\sum \Delta V = 0$" while the rows below use $U_\text{lat}$, $E$ and $RI$; the symbol $\Delta V$ is not named in the text. A short "(potentiaalin muutosten summa)" in Periaate would tie it together. For science: confirm $\sum \Delta V = 0$ is the notation the course uses.
+- [Minor] fy6-9-L2-06 (12,6) — hint says 'opiskelija', the task says 'oppilas' — `Sait saman tuloksen kuin oppilas.`
 
 ## Checked
-- fy6-9-open-exercises-L2-1280-1 (task 9-11: ΣΔV Kaava block, Sijoitus, Vastaus, Järkevyys), L2-1280-7 (graph task 9-17 and the neighbouring card), L3-1280-3 (9-21: five-row Kaava starting from P = UI). Re-captured at the current hash. The other new Kaava blocks (Q = It, W = UQ, η, slope derivation) judged from the diff text: each is an aligned `=` column, one step per row, symbols and units as maths, no plain-text quantities.
+- Round 2 delta: only the changed hint; fy6-9-L2-06 (11,1): energy wording now matches the task, readable at 390 px, no clipping.
+- Opened the recaptured fi-easy-fy6-9-1.png. The other hints were judged in round 1; base pull request differences were not judged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 95a5841ce0e658c8
+CONTENT-HASH: ef0f51b7a552b5f8
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Diff is punctuation only ("Answer. Reasoning:"); numbers, symbols and claims unchanged.
-- Passed exercise intact: 1.12 ohm, factor below 3 rounds down, each wrong choice names a unit slip with its R computed.
+- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
+- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
+- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.

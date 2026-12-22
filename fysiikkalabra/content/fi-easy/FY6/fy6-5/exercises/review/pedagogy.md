@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bbbe38eac621ebce
+CONTENT-HASH: 06dd683bacf84e65
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Capitalisation and sentence grammar after the change are correct in every edited task (e.g. fy8-5 mid-text removal reads "Kielen pituus on ...").
-- Diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, data, criteria or answers changed.
-- The tasks still open with the situation and end with the question; the data is plainly given, so the prefix label was redundant.
+- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
+- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
+- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
+- Hash unchanged at start and end.

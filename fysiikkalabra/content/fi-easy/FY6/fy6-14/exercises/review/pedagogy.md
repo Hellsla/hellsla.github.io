@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 89d7d344021e07ad
-SCOPE: delta md-paragraphs,numbers,paragraphs,reflow,typography from 3f48bc8fead4207e base e238aa9
+CONTENT-HASH: 8723b64847c7fedb
 
 ## Blocking
 (none)
 
 ## Polish
-- (none new; earlier polish notes stand)
+(none)
 
 ## Checked
-- The Kaava/Formula step now starts from the basic principle equations (C=Q/U, W=1/2 QU, Q=CU, U=U_R+U_D, U_R=RI, P=UI) and derives the working form line by line; a student can follow each step.
-- Every changed block ends in the same expression the Sijoitus step uses; no jump or missing step.
-- Principle, Reading the graph and Model answer additions explain the reasoning and are observable, answering what each part asks.
-- Set size, levels, order and variety unchanged.
+- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
+- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
+- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
+- Hash unchanged at start and end.
