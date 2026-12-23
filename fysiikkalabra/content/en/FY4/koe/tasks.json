@@ -279,7 +279,7 @@
        "points": 1
       },
       {
-       "text": "I split the area into a triangle ($0$–$8\\,\\text{s}$) and a rectangle ($8$–$14\\,\\text{s}$), or used the area of a trapezoid.",
+       "text": "I split the area into a triangle ($0$–$8\\,\\text{s}$) and a rectangle ($8$–$14\\,\\text{s}$), used the area of a trapezoid, or counted squares of the graph.",
        "tag": "graph",
        "points": 1
       },
@@ -413,7 +413,7 @@
      },
      "criteria": [
       {
-       "text": "I converted the speed to $\\text{m/s}$ ($54\\,\\text{km/h} = 15\\,\\text{m/s}$) and gave the deceleration in $\\text{m/s}^2$ to the precision of the data.",
+       "text": "I converted the speed to $\\text{m/s}$ ($54\\,\\text{km/h} = 15\\,\\text{m/s}$) and gave the deceleration or the braking distances, with units, to the precision of the data.",
        "tag": "math",
        "points": 1,
        "detail": "$54\\,\\text{km/h} = 15\\,\\text{m/s}$."
@@ -421,10 +421,10 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "The deceleration of the truck is $5.0\\,\\text{m/s}^2$."
+       "detail": "The deceleration of the truck is $5.0\\,\\text{m/s}^2$. Or the braking distances: the truck about $23\\,\\text{m}$, the crate with static friction at least about $29\\,\\text{m}$."
       },
       {
-       "text": "I compared the deceleration with the maximum from part b and wrote that static friction cannot slow the box as much as the truck.",
+       "text": "I compared the deceleration with the maximum from part b, or the braking distances, and wrote that static friction cannot slow the box as much as the truck.",
        "tag": "transfer",
        "points": 1
       },
@@ -543,19 +543,19 @@
      ],
      "criteria": [
       {
-       "text": "I wrote that the largest speed and shortest distance give the largest coefficient.",
+       "text": "I wrote that the largest speed and shortest distance give the largest coefficient, or counted the relative uncertainty of the speed twice because the speed is squared.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "I wrote that the smallest speed and longest distance give the smallest coefficient.",
+       "text": "I wrote that the smallest speed and longest distance give the smallest coefficient, or added the relative uncertainty of the distance to the sum.",
        "tag": "experiment",
        "points": 1
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Extreme values $0.234$ and $0.265$."
+       "detail": "Extreme values $0.234$ and $0.265$. Or the sum of the relative uncertainties, about $6\\,\\%$."
       },
       {
        "text": "I gave the result as $\\mu = 0.25 \\pm 0.02$.",
@@ -709,12 +709,12 @@
      },
      "criteria": [
       {
-       "text": "I used the impulse–momentum principle: the impulse of the force on wagon B equals the change in wagon B's momentum.",
+       "text": "I used the impulse–momentum principle on wagon B, or used it on wagon A and wrote that the forces on the two wagons are equal in size.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "text": "I calculated wagon B's change in momentum, $21\\,600\\,\\text{N}\\cdot\\text{s}$.",
+       "text": "I calculated the size of the change in momentum of wagon B or wagon A, $21\\,600\\,\\text{N}\\cdot\\text{s}$.",
        "tag": "math",
        "points": 1
       },
@@ -845,7 +845,7 @@
        "points": 1
       },
       {
-       "text": "I calculated the area between the curve and the time axis, about $447\\,\\text{N}\\cdot\\text{s}$, for example with trapezoids or by counting squares.",
+       "text": "I calculated the area between the curve and the time axis (about $447\\,\\text{N}\\cdot\\text{s}$) or the weight line (about $172\\,\\text{N}\\cdot\\text{s}$), for example with trapezoids or by counting squares.",
        "tag": "graph",
        "points": 1
       },
@@ -905,7 +905,7 @@
      },
      "criteria": [
       {
-       "text": "I used half of the flight time as the rise time because the motion is symmetrical: $h = \\tfrac{1}{2}g\\left(\\tfrac{t}{2}\\right)^2$.",
+       "text": "I used half of the flight time as the rise time because the motion is symmetrical: $h = \\tfrac{1}{2}g\\left(\\tfrac{t}{2}\\right)^2$, or $v = g\\tfrac{t}{2}$ and $h = \\tfrac{v^2}{2g}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -1034,7 +1034,8 @@
        "points": 1
       },
       {
-       "key": "fbd_equations",
+       "text": "I chose the positive direction and wrote, with signs matching the free-body diagram, $F - G = ma$ or the impulse–momentum principle $(F - G)\\,\\Delta t = m\\,\\Delta v$.",
+       "tag": "math",
        "points": 1,
        "detail": "$F - G = ma$ with up as positive."
       },
@@ -1061,14 +1062,14 @@
      },
      "criteria": [
       {
-       "text": "I used the model in which speed $v$ is stopped over a distance $s$: the average acceleration $\\tfrac{v^2}{2s}$ is inversely proportional to the compression.",
+       "text": "I used that the same speed is stopped over a shorter distance: the acceleration is inversely proportional to the compression ($\\tfrac{v^2}{2s}$, $\\tfrac{\\Delta v}{\\Delta t}$ or the compression ratio).",
        "tag": "transfer",
        "points": 1
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "The average acceleration of the thinner helmet is about $1500\\,\\text{m/s}^2$."
+       "detail": "The average acceleration of the thinner helmet is about $1500\\,\\text{m/s}^2$. Or the peak value directly, $2.4 \\cdot 950\\,\\text{m/s}^2$."
       },
       {
        "text": "I used the ratio of the peak to the average acceleration, about $1.6$, or multiplied the peak by the compression ratio $2.4$.",

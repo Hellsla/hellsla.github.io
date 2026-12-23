@@ -75,7 +75,8 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta merkitystä suoran pisteestä, tai sovitin suoran laskimella ja kirjoitin kulmakertoimen.",
+              "tag": "graph",
               "points": 1,
               "detail": "Kiihtyvyydet suorien kulmakertoimina: $a_\\text{A} \\approx 0{,}39\\,\\text{m/s}^2$ ja $a_\\text{B} \\approx 0{,}245\\,\\text{m/s}^2$."
             },
@@ -166,7 +167,7 @@
               "detail": "Käyrää on jatkettu nopeuteen $v = 0$, ja sen leikkauskohta pystyakselilla on luettu: $a_0 \\approx 0{,}45\\,\\text{m/s}^2$."
             },
             {
-              "text": "Laskin $a_0$:n avulla, että $\\mu_\\text{A} \\approx 0{,}024$, eli ilmanvastus suurensi c-kohdan arvoa noin $0{,}006$:lla, eikä toistaminen poista tätä virhettä.",
+              "text": "Laskin $a_0$:n avulla, että $\\mu_\\text{A}$ on $0{,}022\\text{–}0{,}026$, ja kirjoitin, että ilmanvastus suurensi c-kohdan arvoa eikä toistaminen poista tätä virhettä.",
               "tag": "experiment",
               "points": 1,
               "detail": "$\\mu_\\text{A} \\approx 0{,}024$. Ilmanvastus on systemaattinen virhe: se suurensi c-kohdan arvoa noin $0{,}006$:lla, mikä on enemmän kuin lukemisen epävarmuus $0{,}002$ mutta vähemmän kuin voiteiden ero $0{,}015$, eikä toistaminen poista sitä."

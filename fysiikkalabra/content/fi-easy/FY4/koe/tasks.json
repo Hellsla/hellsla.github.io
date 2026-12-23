@@ -279,7 +279,7 @@
        "points": 1
       },
       {
-       "text": "Jaoin alueen kolmioksi ($0$–$8\\,\\text{s}$) ja suorakulmioksi ($8$–$14\\,\\text{s}$) tai käytin puolisuunnikkaan pinta-alaa.",
+       "text": "Jaoin alueen kolmioksi ($0$–$8\\,\\text{s}$) ja suorakulmioksi ($8$–$14\\,\\text{s}$), käytin puolisuunnikkaan pinta-alaa tai laskin kuvaajan ruutuja.",
        "tag": "graph",
        "points": 1
       },
@@ -413,7 +413,7 @@
      },
      "criteria": [
       {
-       "text": "Muunsin nopeuden yksikköön $\\text{m/s}$ ($54\\,\\text{km/h} = 15\\,\\text{m/s}$) ja annoin hidastuvuuden yksikössä $\\text{m/s}^2$ lähtötietojen tarkkuudella.",
+       "text": "Muunsin nopeuden yksikköön $\\text{m/s}$ ($54\\,\\text{km/h} = 15\\,\\text{m/s}$). Annoin hidastuvuuden tai jarrutusmatkat yksikköineen lähtötietojen tarkkuudella.",
        "tag": "math",
        "points": 1,
        "detail": "$54\\,\\text{km/h} = 15\\,\\text{m/s}$."
@@ -421,10 +421,10 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Auton hidastuvuus on $5{,}0\\,\\text{m/s}^2$."
+       "detail": "Auton hidastuvuus on $5{,}0\\,\\text{m/s}^2$. Tai jarrutusmatkat: auto noin $23\\,\\text{m}$ ja laatikko lepokitkalla vähintään noin $29\\,\\text{m}$."
       },
       {
-       "text": "Vertasin hidastuvuutta b-kohdan suurimpaan arvoon. Kirjoitin, että lepokitka ei riitä hidastamaan laatikkoa yhtä paljon kuin autoa.",
+       "text": "Vertasin hidastuvuutta b-kohdan suurimpaan arvoon tai jarrutusmatkoja toisiinsa. Kirjoitin, että lepokitka ei riitä hidastamaan laatikkoa yhtä paljon kuin autoa.",
        "tag": "transfer",
        "points": 1
       },
@@ -543,19 +543,19 @@
      ],
      "criteria": [
       {
-       "text": "Kirjoitin, että suurin nopeus ja pienin matka antavat suurimman kertoimen.",
+       "text": "Kirjoitin, että suurin nopeus ja pienin matka antavat suurimman kertoimen. Tai laskin nopeuden suhteellisen epävarmuuden kahdesti, koska nopeus on toisessa potenssissa.",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Kirjoitin, että pienin nopeus ja suurin matka antavat pienimmän kertoimen.",
+       "text": "Kirjoitin, että pienin nopeus ja suurin matka antavat pienimmän kertoimen. Tai lisäsin summaan matkan suhteellisen epävarmuuden.",
        "tag": "experiment",
        "points": 1
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Ääriarvot ovat $0{,}234$ ja $0{,}265$."
+       "detail": "Ääriarvot ovat $0{,}234$ ja $0{,}265$. Tai suhteellisten epävarmuuksien summa, noin $6\\,\\%$."
       },
       {
        "text": "Annoin tuloksen muodossa $\\mu = 0{,}25 \\pm 0{,}02$.",
@@ -709,12 +709,12 @@
      },
      "criteria": [
       {
-       "text": "Käytin impulssiperiaatetta: vaunuun B kohdistuvan voiman impulssi on vaunun B liikemäärän muutos.",
+       "text": "Käytin impulssiperiaatetta vaunuun B. Tai käytin sitä vaunuun A ja kirjoitin, että vaunuihin kohdistuvat voimat ovat yhtä suuret.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "text": "Laskin, kuinka paljon vaunun B liikemäärä muuttuu: $21\\,600\\,\\text{N}\\cdot\\text{s}$.",
+       "text": "Laskin, kuinka paljon vaunun B tai vaunun A liikemäärä muuttuu: $21\\,600\\,\\text{N}\\cdot\\text{s}$.",
        "tag": "math",
        "points": 1
       },
@@ -845,7 +845,7 @@
        "points": 1
       },
       {
-       "text": "Laskin käyrän ja aika-akselin välisen pinta-alan, noin $447\\,\\text{N}\\cdot\\text{s}$. Käytin esimerkiksi puolisuunnikkaita tai laskin ruutuja.",
+       "text": "Laskin käyrän ja aika-akselin välisen (noin $447\\,\\text{N}\\cdot\\text{s}$) tai käyrän ja painon viivan välisen pinta-alan (noin $172\\,\\text{N}\\cdot\\text{s}$), esimerkiksi ruutuja laskemalla.",
        "tag": "graph",
        "points": 1
       },
@@ -905,7 +905,7 @@
      },
      "criteria": [
       {
-       "text": "Käytin nousuaikana puolta lentoajasta, koska liike on symmetrinen: $h = \\tfrac{1}{2}g\\left(\\tfrac{t}{2}\\right)^2$.",
+       "text": "Käytin nousuaikana puolta lentoajasta, koska liike on symmetrinen: $h = \\tfrac{1}{2}g\\left(\\tfrac{t}{2}\\right)^2$ tai $v = g\\tfrac{t}{2}$ ja $h = \\tfrac{v^2}{2g}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -1034,7 +1034,8 @@
        "points": 1
       },
       {
-       "key": "fbd_equations",
+       "text": "Valitsin positiivisen suunnan. Kirjoitin voimakuvion mukaisin etumerkein liikeyhtälön $F - G = ma$ tai impulssiperiaatteen $(F - G)\\,\\Delta t = m\\,\\Delta v$.",
+       "tag": "math",
        "points": 1,
        "detail": "$F - G = ma$, kun ylöspäin on positiivinen."
       },
@@ -1061,14 +1062,14 @@
      },
      "criteria": [
       {
-       "text": "Käytin mallia, jossa nopeus $v$ pysähtyy matkalla $s$. Keskimääräinen kiihtyvyys $\\tfrac{v^2}{2s}$ on kääntäen verrannollinen painumaan.",
+       "text": "Käytin sitä, että sama nopeus pysähtyy lyhyemmällä matkalla. Kiihtyvyys on kääntäen verrannollinen painumaan ($\\tfrac{v^2}{2s}$, $\\tfrac{\\Delta v}{\\Delta t}$ tai painumien suhde).",
        "tag": "transfer",
        "points": 1
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Ohuemman kypärän keskimääräinen kiihtyvyys on noin $1500\\,\\text{m/s}^2$."
+       "detail": "Ohuemman kypärän keskimääräinen kiihtyvyys on noin $1500\\,\\text{m/s}^2$. Tai suoraan huippuarvo $2{,}4 \\cdot 950\\,\\text{m/s}^2$."
       },
       {
        "text": "Käytin huippuarvon ja keskikiihtyvyyden suhdetta, noin $1{,}6$, tai kerroin huippuarvon painumien suhteella $2{,}4$.",

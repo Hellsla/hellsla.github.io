@@ -75,7 +75,8 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "I read the slope or other quantity from two marked points far apart on the line, or fitted the line with a calculator or spreadsheet and wrote down the slope.",
+              "tag": "graph",
               "points": 1,
               "detail": "The accelerations as the slopes of the lines: $a_\\text{A} \\approx 0.39\\,\\text{m/s}^2$ and $a_\\text{B} \\approx 0.245\\,\\text{m/s}^2$."
             },
@@ -166,7 +167,7 @@
               "detail": "The curve is extended to the speed $v = 0$, and the point where it meets the vertical axis is read: $a_0 \\approx 0.45\\,\\text{m/s}^2$."
             },
             {
-              "text": "Using $a_0$ I calculated $\\mu_\\text{A} \\approx 0.024$, so air resistance made the part c value about $0.006$ too large, and repeating the runs does not remove this error.",
+              "text": "Using $a_0$ I calculated that $\\mu_\\text{A}$ is $0.022\\text{–}0.026$ and wrote that air resistance made the part c value too large and repeating the runs does not remove this error.",
               "tag": "experiment",
               "points": 1,
               "detail": "$\\mu_\\text{A} \\approx 0.024$. Air resistance is a systematic error: it made the value of part c larger by about $0.006$, which is more than the reading uncertainty $0.002$ but less than the difference between the waxes $0.015$, and repeating the runs does not remove it."
