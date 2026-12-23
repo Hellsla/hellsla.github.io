@@ -317,7 +317,7 @@ Ellan lihakset ovat hänen sisäisiä voimiaan, eivätkä ne yksin voi muuttaa k
 **Periaate:** Auton liikkeen muuttavat vain autoon kohdistuvat ulkoiset voimat. Moottori on auton osa, joten sen voimat pyöriin ja koriin ovat sisäisiä voimia, jotka kumoavat toisensa (kolmas laki).
 **Mallivastaus:** Väite on vain osittain oikein. Moottori pyörittää etupyöriä, mutta se ei voi yksin työntää koko autoa, koska se on auton sisällä. Pyörivä rengas pyrkii liukumaan taaksepäin tien pinnan suhteen, ja tien lepokitka vastustaa tätä liukumista osoittamalla eteenpäin.
 
-Tämä tien voima vetäviin pyöriin on ulkoinen voima, joka kiihdyttää autoa. Siksi auto kiihtyy peilijäällä vain hitaasti, vaikka moottori kävisi täysillä: tien suurin mahdollinen kitka on pieni, ja jos moottori pyörittää pyöriä liian voimakkaasti, ne sutivat.
+Tämä tien voima vetäviin pyöriin on ulkoinen voima, joka kiihdyttää autoa. Siksi auto kiihtyy peilijäällä vain hitaasti, vaikka moottori kävisi täysillä: tien renkaisiin kohdistama suurin mahdollinen kitkavoima on pieni, ja jos moottori pyörittää pyöriä liian voimakkaasti, ne sutivat.
 
 ### c)
 **Kysytty:** kiihtyvän auton voimakuvio, kun ilmanvastus ja vierimisvastus otetaan huomioon

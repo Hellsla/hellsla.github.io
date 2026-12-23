@@ -7,7 +7,7 @@
 **Formula:** $\bar{t} = \dfrac{t_1 + t_2 + t_3}{3}$ and $v = \dfrac{s}{\bar{t}}$
 **Conversions:** $1\,\tfrac{\text{m}}{\text{s}} = \dfrac{0.001\,\text{km}}{\tfrac{1}{3600}\,\text{h}} = 3.6\,\tfrac{\text{km}}{\text{h}}$
 **Substitution:** $\bar{t} = \dfrac{13.52\,\text{s} + 13.90\,\text{s} + 13.71\,\text{s}}{3} = 13.71\,\text{s}$ and $v = \dfrac{100.0\,\text{m}}{13.71\,\text{s}} = 7.294\,\tfrac{\text{m}}{\text{s}} = 7.294 \cdot 3.6\,\tfrac{\text{km}}{\text{h}} = 26.26\,\tfrac{\text{km}}{\text{h}}$
-**Answer:** $v \approx 7.29\,\text{m/s} \approx 26.3\,\text{km/h}$. Three significant figures: the watch readings differ from the mean by at most $0.19\,\text{s}$, that is, by about $1.4\,\%$, so the speed is uncertain by about $0.1\,\text{m/s}$. The third figure is thus already uncertain, and a fourth is not worth giving. (The uncertainty of part b is $0.12\,\text{m/s}$.)
+**Answer:** $v \approx 7.29\,\text{m/s} \approx 26.3\,\text{km/h}$. Three significant figures: the watch readings differ from the mean by at most $0.19\,\text{s}$, that is, by about $1.4\,\%$, so the speed is uncertain by about $0.1\,\text{m/s}$. The uncertainty thus already shows in the tenths. The hundredths are kept because the uncertainty $0.12\,\text{m/s}$ (part b) is given in hundredths; a fourth figure is not worth giving.
 **Reasonableness:** About $26\,\text{km/h}$ is a brisk sprinting speed for an upper secondary student. It is clearly below the roughly $36\,\text{km/h}$ of a top sprinter and clearly above the roughly $10\,\text{km/h}$ of jogging.
 
 ### b)
@@ -1001,7 +1001,7 @@ Assumption: the speed changes steadily between the rows, the deceleration is con
 ### c)
 **Find:** why only some of the rows belong to the line of the braking, and what extending it to $8\,\text{s}$ would give
 **Principle:** A fit holds only over the interval in which its assumption is true. The model of the braking is a steady deceleration, and it describes the car only while it moves and brakes.
-**Model answer:** The rows $t = 0\ldots 2\,\text{s}$ are the reaction time: the speed is constant, $54.0\,\text{km/h}$, so the braking has not started yet. The rows $t = 7$ and $8\,\text{s}$ are the speed $0$ of a stopped car. The essential observation is that the speed changes steadily only over $2\ldots 7\,\text{s}$, so the line of the braking is fitted to the rows $t = 2\ldots 6\,\text{s}$. One line is not fitted to the whole data set.
+**Model answer:** The rows $t = 0\ldots 2\,\text{s}$ are the reaction time: the speed is constant, $54.0\,\text{km/h}$, so the braking has not started yet. The row $t = 2\,\text{s}$ is at the same time the starting point of the braking line. The rows $t = 7$ and $8\,\text{s}$ are the speed $0$ of a stopped car. The essential observation is that the speed changes steadily only over $2\ldots 7\,\text{s}$, so the line of the braking is fitted to the rows $t = 2\ldots 6\,\text{s}$. One line is not fitted to the whole data set.
 
 The line of the braking reaches zero at $t \approx 7.0\,\text{s}$. Extended to $8\,\text{s}$ it would give the speed $$\begin{aligned} &15.0\,\text{m/s} \\ &\quad - 2.99\,\text{m/s}^2 \cdot 6\,\text{s} \\ &\approx -2.9\,\text{m/s}, \end{aligned}$$
 

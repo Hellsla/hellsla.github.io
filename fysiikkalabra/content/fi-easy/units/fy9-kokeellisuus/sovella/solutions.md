@@ -285,7 +285,7 @@ Suhteellinen epävarmuus on $\tfrac{80}{2680} \approx 3\,\%$.
 
 Tiheys yksin ei kuitenkaan todista kivilajia. Taulukon arvot ovat tyypillisiä arvoja eivätkä tarkkoja rajoja. Monella muullakin kivilajilla on tiheys $2{,}6\text{–}2{,}8\,\text{g/cm}^3$. Varmuuden saa vasta, kun tiheyden lisäksi tutkitaan esimerkiksi kiven väriä, rakeita ja kovuutta.
 
-Suhteellinen epävarmuus on $\tfrac{80}{2680} \approx 3\,\%$. Tulosvälin yläraja $2760\,\text{kg/m}^3$ on vain $40\,\text{kg/m}^3$ basaltin alarajan alapuolella. Jos epävarmuus olisi suurempi, väli ulottuisi myös basaltin alueelle.
+Suhteellinen epävarmuus on $\tfrac{80}{2680} \approx 3\,\%$. Tulosvälin yläraja $2760\,\text{kg/m}^3$ on vain $40\,\text{kg/m}^3$ basaltin alarajan alapuolella. Jos epävarmuus olisi yli $120\,\text{kg/m}^3$ (noin $4{,}5\,\%$), väli ulottuisi myös basaltin alueelle.
 
 ### d)
 **Kysytty:** kumpi mittaus rajoittaa tarkkuutta enemmän ja miten tulosta tarkennetaan

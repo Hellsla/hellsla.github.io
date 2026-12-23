@@ -285,7 +285,7 @@ The relative uncertainty is $\tfrac{80}{2680} \approx 3\,\%$.
 
 Density alone does not prove the rock type, however: the table values are typical, not absolute limits, and many other rock types also have a density of $2.6\text{–}2.8\,\text{g/cm}^3$. Certainty comes only when the density is compared with, for example, the colour, grains and hardness of the stone.
 
-The relative uncertainty is $\tfrac{80}{2680} \approx 3\,\%$: the upper limit of the result, $2760\,\text{kg/m}^3$, is only $40\,\text{kg/m}^3$ below the lower limit of basalt, so a larger uncertainty would extend the interval into the basalt range as well.
+The relative uncertainty is $\tfrac{80}{2680} \approx 3\,\%$: the upper limit of the result, $2760\,\text{kg/m}^3$, is only $40\,\text{kg/m}^3$ below the lower limit of basalt, so an uncertainty of more than $120\,\text{kg/m}^3$ (about $4.5\,\%$) would extend the interval into the basalt range as well.
 
 ### d)
 **Find:** which measurement limits the precision more and how the result is made more precise
@@ -595,7 +595,7 @@ Another weakness is that there is only one reading at each current. The measurem
 **Find:** the circuit diagram of the measurement
 **Graph:** The circuit symbols are the standard ones: in the battery the long thin line is the plus terminal and the short thick line the minus terminal, the meters are circles and the variable resistor has a slanted arrow. The ammeter measures current, so it is connected in series with the battery and the variable resistor. The voltmeter measures voltage, so it is connected in parallel with the variable resistor (chapter *Measurements in an electric circuit*).
 
-<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 320" role="img" aria-label="Circuit diagram of the measurement. A rectangular loop has on the left a battery standing upright with the plus terminal at the top, at the top an ammeter, that is, a circle with A, and on the right a variable resistor, that is, a rectangle with a slanted arrow through it. The voltmeter, a circle with V, is on a wire of its own in parallel with the variable resistor: its leads join the top wire to the right of the ammeter and the bottom wire. So the ammeter is in series between the battery and the junction of the voltmeter." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9ko-s9-kaavio" viewBox="0 0 600 320" role="img" aria-label="Circuit diagram of the measurement. A rectangular loop has on the left a battery standing upright with the plus terminal at the top, at the top an ammeter, that is, a circle with A, and on the right a variable resistor, that is, a rectangle with a slanted arrow through it. The voltmeter, a circle with V, is on a wire of its own in parallel with the variable resistor: its leads join the top wire to the right of the ammeter and the bottom wire. So the ammeter is in series between the battery and the junction with the voltmeter." style="max-width:100%;font-size:24px">
   <polyline points="160,80 470,80 470,270 160,270 160,80" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
   <polyline points="380,80 380,270" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"/>
   <circle cx="380" cy="80" r="6" fill="#1f2933"/>
@@ -616,7 +616,7 @@ Another weakness is that there is only one reading at each current. The measurem
   <foreignObject x="365" y="283.5" width="210" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{variable resistor}$</div></foreignObject>
 </svg>
 
-**Model answer:** The loop has the battery, the ammeter and the variable resistor in series. The leads of the voltmeter join on both sides of the variable resistor, so the voltmeter is in parallel with it. The ammeter is between the battery and the junction of the voltmeter.
+**Model answer:** The loop has the battery, the ammeter and the variable resistor in series. The leads of the voltmeter join on both sides of the variable resistor, so the voltmeter is in parallel with it. The ammeter is between the battery and the junction with the voltmeter.
 
 ### b)
 **Given:** the $(I, U)$ table; the model $U = E - R I$; the first row $(0.10\,\text{A};\ 4.29\,\text{V})$ and the last row $(0.50\,\text{A};\ 3.37\,\text{V})$
@@ -641,7 +641,7 @@ $$
 ### c)
 **Given:** $R = 2.3\,\Omega$, the resistance of the ammeter $R_\text{A} = 0.50\,\Omega$
 **Find:** the internal resistance $R_\text{s}$ of the battery and the error of the result of part b as a percentage
-**Principle:** The ammeter is between the battery and the junction of the voltmeter, so the voltage drops across both the internal resistance of the battery and the ammeter: $U = E - (R_\text{s} + R_\text{A}) I$. The slope of the line is therefore $-(R_\text{s} + R_\text{A})$, and $R = R_\text{s} + R_\text{A}$ (chapter *Electromotive force and internal resistance*). The error is systematic.
+**Principle:** The ammeter is between the battery and the junction with the voltmeter, so the voltage drops across both the internal resistance of the battery and the ammeter: $U = E - (R_\text{s} + R_\text{A}) I$. The slope of the line is therefore $-(R_\text{s} + R_\text{A})$, and $R = R_\text{s} + R_\text{A}$ (chapter *Electromotive force and internal resistance*). The error is systematic.
 **Formula:** $R_\text{s} = R - R_\text{A}$ and the error $\dfrac{R - R_\text{s}}{R_\text{s}} \cdot 100\,\% = \dfrac{R_\text{A}}{R_\text{s}} \cdot 100\,\%$
 **Conversions:** None needed: all quantities are in ohms.
 **Substitution:** $$

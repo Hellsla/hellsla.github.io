@@ -668,7 +668,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "The relative uncertainty is $\\tfrac{80}{2680} \\approx 3\\,\\%$: the upper limit of the result, $2760\\,\\text{kg/m}^3$, is only $40\\,\\text{kg/m}^3$ below the lower limit of basalt, so a larger uncertainty would extend the interval into the basalt range as well."
+              "detail": "The relative uncertainty is $\\tfrac{80}{2680} \\approx 3\\,\\%$: the upper limit of the result, $2760\\,\\text{kg/m}^3$, is only $40\\,\\text{kg/m}^3$ below the lower limit of basalt, so an uncertainty of more than $120\\,\\text{kg/m}^3$ (about $4.5\\,\\%$) would extend the interval into the basalt range as well."
             }
           ]
         },
@@ -1409,7 +1409,7 @@
           "hints": [
             "Which model connects $\\sin\\alpha_1$ and $\\sin\\alpha_2$? What quantity is the slope of the line when $\\sin\\alpha_1$ is plotted as a function of $\\sin\\alpha_2$?",
             "$\\sin\\alpha_1 = n \\sin\\alpha_2$, so $n = \\dfrac{\\Delta(\\sin\\alpha_1)}{\\Delta(\\sin\\alpha_2)}$ is the slope of the line fitted to the points. Calculate it from two points of the line far apart.",
-            "Calculate the sines for the rows $\\alpha_1 = 22^\\circ$ and $72^\\circ$ and $\\alpha_2 = 15^\\circ$ and $41^\\circ$ and their differences."
+            "Here the first and last rows lie almost on the line. Calculate the sines for the rows $\\alpha_1 = 22^\\circ$ and $72^\\circ$ and $\\alpha_2 = 15^\\circ$ and $41^\\circ$ and their differences."
           ],
           "answer": {
             "value": 1.45,

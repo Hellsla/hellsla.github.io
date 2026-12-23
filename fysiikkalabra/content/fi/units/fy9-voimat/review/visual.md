@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6fe4417b29927f34
+CONTENT-HASH: 0eaaa04c0c9b682c
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None. (Minor: the criterion mixes a chained aligned block with trailing prose; acceptable.)
+- [Minor] fi and fi-easy sovella/solutions.md (ice): "tien suurin mahdollinen kitka" is loose. Fix: "tien renkaisiin kohdistama suurin mahdollinen kitkavoima".
 
 ## Checked
-- Changed criteria texts in packet-fi.md: LaTeX for every number with unit, aligned blocks, decimal comma/point per language, wording parity across languages.
+- Changed lines of the delta for this unit and language (diff only; no chapter page re-inspected).

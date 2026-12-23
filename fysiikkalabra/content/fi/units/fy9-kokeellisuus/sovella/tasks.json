@@ -668,7 +668,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Suhteellinen epävarmuus $\\tfrac{80}{2680} \\approx 3\\,\\%$: tulosvälin yläraja $2760\\,\\text{kg/m}^3$ jää vain $40\\,\\text{kg/m}^3$ basaltin alarajan alle, joten suurempi epävarmuus veisi välin myös basaltin alueelle."
+       "detail": "Suhteellinen epävarmuus $\\tfrac{80}{2680} \\approx 3\\,\\%$: tulosvälin yläraja $2760\\,\\text{kg/m}^3$ jää vain $40\\,\\text{kg/m}^3$ basaltin alarajan alle, joten yli $120\\,\\text{kg/m}^3$:n epävarmuus (noin $4{,}5\\,\\%$) veisi välin myös basaltin alueelle."
       }
      ]
     },
@@ -1409,7 +1409,7 @@
      "hints": [
       "Mikä malli yhdistää $\\sin\\alpha_1$:n ja $\\sin\\alpha_2$:n? Mikä suure on suoran kulmakerroin, kun $\\sin\\alpha_1$ piirretään $\\sin\\alpha_2$:n funktiona?",
       "$\\sin\\alpha_1 = n \\sin\\alpha_2$, joten $n = \\dfrac{\\Delta(\\sin\\alpha_1)}{\\Delta(\\sin\\alpha_2)}$ on pisteisiin sovitetun suoran kulmakerroin. Laske se kahdesta kaukana toisistaan olevasta suoran pisteestä.",
-      "Laske sinit rivien $\\alpha_1 = 22^\\circ$ ja $72^\\circ$ sekä $\\alpha_2 = 15^\\circ$ ja $41^\\circ$ kulmille ja niiden erotukset."
+      "Ensimmäinen ja viimeinen rivi ovat tässä lähes suoralla. Laske sinit rivien $\\alpha_1 = 22^\\circ$ ja $72^\\circ$ sekä $\\alpha_2 = 15^\\circ$ ja $41^\\circ$ kulmille ja niiden erotukset."
      ],
      "answer": {
       "value": 1.45,
