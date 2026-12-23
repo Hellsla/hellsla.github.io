@@ -147,7 +147,7 @@ def _mv_ympyra(f):
 def _mv_induktio(f):
     f.rect(2, 24, 14, 16, L, G, 1.5, 1); f.rect(16, 24, 14, 16, Q, G, 1.5, 1)
     f.rect(4, 26, 10, 12, "#ffffff", None, 0, 2); f.rect(18, 26, 10, 12, "#ffffff", None, 0, 2)
-    it(f, 9, 32, r"N", "middle", 12, 10); it(f, 23, 32, r"S", "middle", 12, 9)
+    it(f, 9, 32, r"N", "middle", 12, 13); it(f, 23, 32, r"S", "middle", 12, 9)
     iarr(f, 8, 16, 28, 16); it(f, 18, 6, r"\overline{v}", "middle", 12, 14)
     for x in (38, 45, 52): iline(f, f"M{x},18 q9,14 0,28", G, 1.8)
     iline(f, "M38,46 V55 M52,46 V55", G, 1.5)

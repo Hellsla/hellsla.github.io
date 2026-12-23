@@ -94,7 +94,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <rect x="16" y="24" width="14" height="16" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
   <rect x="4" y="26" width="10" height="12" rx="2" fill="#ffffff"/>
   <rect x="18" y="26" width="10" height="12" rx="2" fill="#ffffff"/>
-  <foreignObject x="4" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
+  <foreignObject x="2.5" y="25" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
   <foreignObject x="18.5" y="25" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$S$</div></foreignObject>
   <path d="M8,16 L28,16" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M23.2,13.4 L28,16 L23.2,18.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -283,7 +283,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <rect x="16" y="24" width="14" height="16" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
   <rect x="4" y="26" width="10" height="12" rx="2" fill="#ffffff"/>
   <rect x="18" y="26" width="10" height="12" rx="2" fill="#ffffff"/>
-  <foreignObject x="4" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
+  <foreignObject x="2.5" y="25" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
   <foreignObject x="18.5" y="25" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$S$</div></foreignObject>
   <path d="M8,16 L28,16" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M23.2,13.4 L28,16 L23.2,18.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -472,7 +472,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <rect x="16" y="24" width="14" height="16" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
   <rect x="4" y="26" width="10" height="12" rx="2" fill="#ffffff"/>
   <rect x="18" y="26" width="10" height="12" rx="2" fill="#ffffff"/>
-  <foreignObject x="4" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
+  <foreignObject x="2.5" y="25" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
   <foreignObject x="18.5" y="25" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$S$</div></foreignObject>
   <path d="M8,16 L28,16" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M23.2,13.4 L28,16 L23.2,18.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>

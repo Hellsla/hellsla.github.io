@@ -112,7 +112,7 @@ def _vo_momentit(f):
 def _vo_koysi(f):
     iline(f, "M1,50 H63")
     f.rect(1, 34, 15, 16, L, G, 1.5, 1.5); f.rect(38, 34, 14, 16, L, G, 1.5, 1.5)
-    it(f, 8.5, 43, r"m_1", "middle", 10.5, 13); it(f, 45, 43, r"m_2", "middle", 10.5, 13)
+    it(f, 8.5, 43, r"m_1", "middle", 10.5, 16); it(f, 45, 43, r"m_2", "middle", 10.5, 16)
     iline(f, "M16,43 H38", G, 1.2)
     iarr(f, 16, 43, 23, 43); iarr(f, 38, 43, 31, 43)                             # F on m2 is longer than T2: m2 speeds up
     it(f, 20, 27, r"\overline{T}_1", "middle", 10.5, 13); it(f, 34, 27, r"\overline{T}_2", "middle", 10.5, 13)

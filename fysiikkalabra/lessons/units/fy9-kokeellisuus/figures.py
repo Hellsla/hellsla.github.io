@@ -187,7 +187,7 @@ def kartta(cols=1):
         (r"\text{tulos kulmakertoimesta}", r"\to\ \text{kaukaiset pisteet}", r"k = \Delta y / \Delta x", 130, _da_kulmakerroin),
         (r"\text{malli origon kautta, suora ei}", r"\to\ \text{systemaattinen virhe}", r"b \neq 0", 80, _da_origo),
     ]
-    return K.rivit("fy9ko-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan menetelmän?}", r"\text{tehtävä kysyy, menetelmä vastaa}", rows, cols)
+    return K.rivit("fy9ko-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan menetelmän?}", r"\text{tehtävä kysyy, menetelmä vastaa}", rows, cols, slack=6)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mikä menetelmä sopii kokeellisen tehtävän kysymykseen? Jokaisen tunnusmerkin alla on kuva. '

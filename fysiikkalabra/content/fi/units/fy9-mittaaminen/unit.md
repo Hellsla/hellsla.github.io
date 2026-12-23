@@ -160,7 +160,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
   <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="64" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{toistettu mittaus}$</div></foreignObject>
+  <foreignObject x="78" y="64" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{toistettu mittaus}$</div></foreignObject>
   <foreignObject x="78" y="89" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paras arvio}$</div></foreignObject>
   <rect x="210" y="87" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="214" y="90" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
@@ -171,7 +171,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="128" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka suuri virhe on}$</div></foreignObject>
+  <foreignObject x="78" y="128" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka suuri virhe on}$</div></foreignObject>
   <foreignObject x="78" y="153" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{suhteellinen}$</div></foreignObject>
   <rect x="78" y="178" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="181" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
@@ -187,7 +187,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <circle cx="52" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
   <circle cx="52" cy="38" r="8" fill="none" stroke="#d76a10" stroke-width="1.8"/>
   </g>
-  <foreignObject x="78" y="220" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{yksi poikkeava tulos}$</div></foreignObject>
+  <foreignObject x="78" y="220" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{yksi poikkeava tulos}$</div></foreignObject>
   <foreignObject x="78" y="245" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{tarkista}$</div></foreignObject>
   <rect x="191" y="243" width="130" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="195" y="246" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{karkea virhe}$</div></foreignObject>
@@ -204,7 +204,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <path d="M19,26 L34,26" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M29.2,23.4 L34,26 L29.2,28.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <foreignObject x="78" y="292" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{poikkeama aina samaan suuntaan}$</div></foreignObject>
+  <foreignObject x="78" y="292" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{poikkeama aina samaan suuntaan}$</div></foreignObject>
   <foreignObject x="78" y="317" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{etsi syy}$</div></foreignObject>
   <rect x="182" y="315" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="186" y="318" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systemaattinen}$</div></foreignObject>
@@ -225,7 +225,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="78" y="364" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet asettuvat suoralle}$</div></foreignObject>
+  <foreignObject x="78" y="364" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet asettuvat suoralle}$</div></foreignObject>
   <foreignObject x="78" y="389" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sovita suora}$</div></foreignObject>
   <rect x="220" y="387" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="224" y="390" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
@@ -246,7 +246,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="428" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kysytään kuvaajan jyrkkyyttä}$</div></foreignObject>
+  <foreignObject x="78" y="428" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kysytään kuvaajan jyrkkyyttä}$</div></foreignObject>
   <foreignObject x="78" y="453" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kaukaiset pisteet}$</div></foreignObject>
   <rect x="78" y="478" width="120" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="481" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
@@ -268,7 +268,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <foreignObject x="50" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_1$</div></foreignObject>
   <foreignObject x="50" y="24.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_2$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="520" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kulmakertoimen epävarmuus}$</div></foreignObject>
+  <foreignObject x="78" y="520" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kulmakertoimen epävarmuus}$</div></foreignObject>
   <foreignObject x="78" y="545" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \Delta k\;\;$</div></foreignObject>
   <rect x="153" y="543" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="157" y="546" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{ääriviivat}$</div></foreignObject>
@@ -287,14 +287,14 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <circle cx="42" cy="27" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="49" cy="20" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="78" y="592" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet muodostavat käyrän}$</div></foreignObject>
+  <foreignObject x="78" y="592" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet muodostavat käyrän}$</div></foreignObject>
   <foreignObject x="78" y="617" width="115" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{uusi suure}$</div></foreignObject>
   <rect x="201" y="615" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="205" y="618" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
   <path d="M4,651.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-2" viewBox="0 0 702 344" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. Toistettu mittaus: paras arvio on keskiarvo ja hajonta on vaihteluvälin puolikas, tulos on keskiarvo plus miinus epävarmuus. Kuvassa mittaustulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka suuri virhe on: suhteellinen epävarmuus on epävarmuus jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on epävarmuuden delta x väli. Yksi poikkeava tulos: karkea virhe, tarkista tulos äläkä poista sitä perustelematta. Kuvassa yksi tulos on kaukana muista ja merkitty ympyrällä. Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana." class="fig-rows2" style="max-width:100%;font-size:19px">
-  <foreignObject x="4" y="1.5" width="287" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan menetelmän?}$</div></foreignObject>
+  <foreignObject x="4" y="1.5" width="293" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan menetelmän?}$</div></foreignObject>
   <foreignObject x="297" y="4" width="401" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{mitä aineisto antaa, mitä kysytään?}$</div></foreignObject>
   <path d="M4,29.5 h694" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,40)">
@@ -309,7 +309,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
   <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{toistettu mittaus}$</div></foreignObject>
+  <foreignObject x="78" y="48" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{toistettu mittaus}$</div></foreignObject>
   <foreignObject x="78" y="73" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paras arvio}$</div></foreignObject>
   <rect x="210" y="71" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="214" y="74" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
@@ -320,7 +320,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka suuri virhe on}$</div></foreignObject>
+  <foreignObject x="436" y="34" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka suuri virhe on}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{suhteellinen}$</div></foreignObject>
   <rect x="436" y="84" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="440" y="87" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
@@ -336,7 +336,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <circle cx="52" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
   <circle cx="52" cy="38" r="8" fill="none" stroke="#d76a10" stroke-width="1.8"/>
   </g>
-  <foreignObject x="78" y="126" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{yksi poikkeava tulos}$</div></foreignObject>
+  <foreignObject x="78" y="126" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{yksi poikkeava tulos}$</div></foreignObject>
   <foreignObject x="78" y="151" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{tarkista}$</div></foreignObject>
   <rect x="191" y="149" width="130" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="195" y="152" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{karkea virhe}$</div></foreignObject>
@@ -353,7 +353,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <path d="M19,26 L34,26" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M29.2,23.4 L34,26 L29.2,28.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <foreignObject x="436" y="126" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{poikkeama aina samaan suuntaan}$</div></foreignObject>
+  <foreignObject x="436" y="126" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{poikkeama aina samaan suuntaan}$</div></foreignObject>
   <foreignObject x="436" y="151" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{etsi syy}$</div></foreignObject>
   <rect x="540" y="149" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="544" y="152" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systemaattinen}$</div></foreignObject>
@@ -374,7 +374,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="78" y="204" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet asettuvat suoralle}$</div></foreignObject>
+  <foreignObject x="78" y="204" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet asettuvat suoralle}$</div></foreignObject>
   <foreignObject x="78" y="229" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sovita suora}$</div></foreignObject>
   <rect x="220" y="227" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="224" y="230" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
@@ -395,7 +395,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="190" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kysytään kuvaajan jyrkkyyttä}$</div></foreignObject>
+  <foreignObject x="436" y="190" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kysytään kuvaajan jyrkkyyttä}$</div></foreignObject>
   <foreignObject x="436" y="215" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kaukaiset pisteet}$</div></foreignObject>
   <rect x="436" y="240" width="120" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="440" y="243" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
@@ -417,7 +417,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <foreignObject x="50" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_1$</div></foreignObject>
   <foreignObject x="50" y="24.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_2$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="282" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kulmakertoimen epävarmuus}$</div></foreignObject>
+  <foreignObject x="78" y="282" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kulmakertoimen epävarmuus}$</div></foreignObject>
   <foreignObject x="78" y="307" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \Delta k\;\;$</div></foreignObject>
   <rect x="153" y="305" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="157" y="308" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{ääriviivat}$</div></foreignObject>
@@ -436,14 +436,14 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <circle cx="42" cy="27" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="49" cy="20" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="436" y="282" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet muodostavat käyrän}$</div></foreignObject>
+  <foreignObject x="436" y="282" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet muodostavat käyrän}$</div></foreignObject>
   <foreignObject x="436" y="307" width="115" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{uusi suure}$</div></foreignObject>
   <rect x="559" y="305" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="563" y="308" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
   <path d="M362,341.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-3" viewBox="0 0 1060 272" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. Toistettu mittaus: paras arvio on keskiarvo ja hajonta on vaihteluvälin puolikas, tulos on keskiarvo plus miinus epävarmuus. Kuvassa mittaustulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka suuri virhe on: suhteellinen epävarmuus on epävarmuus jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on epävarmuuden delta x väli. Yksi poikkeava tulos: karkea virhe, tarkista tulos äläkä poista sitä perustelematta. Kuvassa yksi tulos on kaukana muista ja merkitty ympyrällä. Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana." class="fig-rows3" style="max-width:100%;font-size:19px">
-  <foreignObject x="4" y="1.5" width="287" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan menetelmän?}$</div></foreignObject>
+  <foreignObject x="4" y="1.5" width="293" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan menetelmän?}$</div></foreignObject>
   <foreignObject x="297" y="4" width="759" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{mitä aineisto antaa, mitä kysytään?}$</div></foreignObject>
   <path d="M4,29.5 h1052" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,40)">
@@ -458,7 +458,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
   <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{toistettu mittaus}$</div></foreignObject>
+  <foreignObject x="78" y="48" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{toistettu mittaus}$</div></foreignObject>
   <foreignObject x="78" y="73" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paras arvio}$</div></foreignObject>
   <rect x="210" y="71" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="214" y="74" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
@@ -469,7 +469,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka suuri virhe on}$</div></foreignObject>
+  <foreignObject x="436" y="34" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka suuri virhe on}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{suhteellinen}$</div></foreignObject>
   <rect x="436" y="84" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="440" y="87" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
@@ -485,7 +485,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <circle cx="52" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
   <circle cx="52" cy="38" r="8" fill="none" stroke="#d76a10" stroke-width="1.8"/>
   </g>
-  <foreignObject x="794" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{yksi poikkeava tulos}$</div></foreignObject>
+  <foreignObject x="794" y="48" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{yksi poikkeava tulos}$</div></foreignObject>
   <foreignObject x="794" y="73" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{tarkista}$</div></foreignObject>
   <rect x="907" y="71" width="130" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="911" y="74" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{karkea virhe}$</div></foreignObject>
@@ -502,7 +502,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <path d="M19,26 L34,26" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M29.2,23.4 L34,26 L29.2,28.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <foreignObject x="78" y="132" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{poikkeama aina samaan suuntaan}$</div></foreignObject>
+  <foreignObject x="78" y="132" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{poikkeama aina samaan suuntaan}$</div></foreignObject>
   <foreignObject x="78" y="157" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{etsi syy}$</div></foreignObject>
   <rect x="182" y="155" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="186" y="158" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systemaattinen}$</div></foreignObject>
@@ -523,7 +523,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="436" y="132" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet asettuvat suoralle}$</div></foreignObject>
+  <foreignObject x="436" y="132" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet asettuvat suoralle}$</div></foreignObject>
   <foreignObject x="436" y="157" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sovita suora}$</div></foreignObject>
   <rect x="578" y="155" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="582" y="158" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
@@ -544,7 +544,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
   </g>
-  <foreignObject x="794" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kysytään kuvaajan jyrkkyyttä}$</div></foreignObject>
+  <foreignObject x="794" y="118" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kysytään kuvaajan jyrkkyyttä}$</div></foreignObject>
   <foreignObject x="794" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kaukaiset pisteet}$</div></foreignObject>
   <rect x="794" y="168" width="120" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="798" y="171" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
@@ -566,7 +566,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <foreignObject x="50" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_1$</div></foreignObject>
   <foreignObject x="50" y="24.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_2$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="210" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kulmakertoimen epävarmuus}$</div></foreignObject>
+  <foreignObject x="78" y="210" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kulmakertoimen epävarmuus}$</div></foreignObject>
   <foreignObject x="78" y="235" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \Delta k\;\;$</div></foreignObject>
   <rect x="153" y="233" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="157" y="236" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{ääriviivat}$</div></foreignObject>
@@ -585,7 +585,7 @@ Mittausaineistojen käsittely ja kuvaajien tulkinta ovat keskeisiä ja usein esi
   <circle cx="42" cy="27" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="49" cy="20" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="436" y="210" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet muodostavat käyrän}$</div></foreignObject>
+  <foreignObject x="436" y="210" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet muodostavat käyrän}$</div></foreignObject>
   <foreignObject x="436" y="235" width="115" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{uusi suure}$</div></foreignObject>
   <rect x="559" y="233" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="563" y="236" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>

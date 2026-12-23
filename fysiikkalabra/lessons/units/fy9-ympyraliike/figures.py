@@ -154,7 +154,7 @@ def _yl_voima(f):
     iarr(f, 22, 30, 38, 30, O); it(f, 30, 41, r"\overline{T}", "middle", 11, 12)
     iarr(f, 18, 25, 18, 7, Q); it(f, 9, 12, r"\overline{v}", "middle", 11, 14)
     f.circle(18, 30, 3.8, L, G, 1.5)
-    it(f, 44, 21, r"\Sigma\overline{F}", "middle", 11, 14)
+    it(f, 44, 21, r"\Sigma\overline{F}", "middle", 11, 18)
 
 
 def _yl_kaarre(f):

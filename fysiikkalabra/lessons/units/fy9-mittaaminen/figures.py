@@ -216,7 +216,7 @@ def kartta(cols=1):
         (r"\text{kulmakertoimen epävarmuus}", r"\to\ \Delta k\;\;", r"\text{ääriviivat}", 110, _da_aariviivat),
         (r"\text{pisteet muodostavat käyrän}", r"\to\ \text{uusi suure}", r"s\ \text{vs.}\ t^2", 100, _da_st2),
     ]
-    return K.rivit("fy9m-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan menetelmän?}", r"\text{mitä aineisto antaa, mitä kysytään?}", rows, cols)
+    return K.rivit("fy9m-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan menetelmän?}", r"\text{mitä aineisto antaa, mitä kysytään?}", rows, cols, slack=6)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. '

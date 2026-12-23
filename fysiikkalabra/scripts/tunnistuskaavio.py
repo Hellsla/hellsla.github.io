@@ -201,7 +201,7 @@ def row_height(row):
     return max(IC, _text_height(row)) + 2 * RPAD
 
 
-def _row(f, row, x0, y, h):
+def _row(f, row, x0, y, h, slack=0):
     sign, choice, law, pw, icon = row
     f.add(f'<g transform="translate({n(x0)},{n(y + (h - IC) / 2)})">'); icon(f); f.add("</g>")
     inline, lines = _inline(row), sign_lines(row)
@@ -209,7 +209,7 @@ def _row(f, row, x0, y, h):
     held = figlib.TEXTS, figlib.DECIMAL                  # the lines are in the page's language already
     figlib.TEXTS, figlib.DECIMAL = {}, "{,}"
     try:
-        for k, line in enumerate(lines): f.tex(tx, ty + SIGN_H * (k + 0.5), line, "start", INK, size=18, w=RTW)
+        for k, line in enumerate(lines): f.tex(tx, ty + SIGN_H * (k + 0.5), line, "start", INK, size=18, w=RTW + slack)
     finally: figlib.TEXTS, figlib.DECIMAL = held
     ty += SIGN_H * len(lines)
     cy = ty + LINE_H / 2
@@ -223,10 +223,12 @@ def _row(f, row, x0, y, h):
 def row_width(cols): return 2 * RM + cols * RCW + (cols - 1) * RGAP
 
 
-def rivit(fid, aria, title, question, rows, cols=1):
+def rivit(fid, aria, title, question, rows, cols=1, slack=0, qsize=17):
     """The compact chart as one <svg class="fig-rows{cols}">: the question as a heading row (one line from two columns
     on, two lines in one column), a hairline under it, then the rows in `cols` columns in reading order (1 2 3 / 4 5 6)
-    with a hairline under each; the rows of a line are as tall as the tallest of them."""
+    with a hairline under each; the rows of a line are as tall as the tallest of them. The boxes of the texts are estimates:
+    where the built page measures a heading or a sign a few units wider (test_tunnistuskaavio.py), `slack` widens those boxes
+    without moving anything; `qsize` sets the question smaller where one column cannot hold it in a language."""
     assert cols in (1, 2, 3), "one column, two for a tablet or three for a wide screen (B 301, 3)"
     W = row_width(cols)
     head = 52 if cols == 1 else 30
@@ -235,14 +237,14 @@ def rivit(fid, aria, title, question, rows, cols=1):
     ys = [head + sum(hs[:k]) for k in range(len(groups))]
     f = Fig(fid if cols == 1 else f"{fid}-{cols}", ys[-1] + hs[-1] + 2, aria, width=W, size=19, cls=f"fig-rows{cols}")
     if cols == 1:
-        f.tex(RM, 13, title, "start", INK, w=RCW); f.tex(RM, 37, question, "start", MUTED, size=17, w=RCW)
+        f.tex(RM, 13, title, "start", INK, w=RCW); f.tex(RM, 37, question, "start", MUTED, size=qsize, w=RCW)
     else:
         tw = math.ceil(visible_len(translate(title)) * 19 * 0.56 + 10)
-        f.tex(RM, 13, title, "start", INK, w=tw); f.tex(RM + tw + 6, 14, question, "start", MUTED, size=17, w=W - 2 * RM - tw - 6)
+        f.tex(RM, 13, title, "start", INK, w=tw + slack); f.tex(RM + tw + 6, 14, question, "start", MUTED, size=qsize, w=W - 2 * RM - tw - 6)
     hair = lambda x, y, w: f.add(f'<path d="M{n(x)},{n(y)} h{n(w)}" fill="none" stroke="#e3dccb" stroke-width="1" {HAIR}/>')
     hair(RM, head - 0.5, W - 2 * RM)
     for g, y, h in zip(groups, ys, hs):
         for c, r in enumerate(g):
             x = RM + c * (RCW + RGAP)
-            _row(f, r, x, y, h); hair(x, y + h - 0.5, RCW)
+            _row(f, r, x, y, h, slack); hair(x, y + h - 0.5, RCW)
     return f.svg()

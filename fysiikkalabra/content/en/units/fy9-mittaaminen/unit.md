@@ -160,7 +160,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
   <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="64" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{repeated measurement}$</div></foreignObject>
+  <foreignObject x="78" y="64" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{repeated measurement}$</div></foreignObject>
   <foreignObject x="78" y="89" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{best estimate}$</div></foreignObject>
   <rect x="229" y="87" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="233" y="90" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
@@ -171,7 +171,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="136" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how large the error is}$</div></foreignObject>
+  <foreignObject x="78" y="136" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how large the error is}$</div></foreignObject>
   <foreignObject x="78" y="161" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{relative}$</div></foreignObject>
   <rect x="191" y="159" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="195" y="162" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
@@ -187,7 +187,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <circle cx="52" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
   <circle cx="52" cy="38" r="8" fill="none" stroke="#d76a10" stroke-width="1.8"/>
   </g>
-  <foreignObject x="78" y="208" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{one outlying result}$</div></foreignObject>
+  <foreignObject x="78" y="208" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{one outlying result}$</div></foreignObject>
   <foreignObject x="78" y="233" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{check it}$</div></foreignObject>
   <rect x="182" y="231" width="130" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="186" y="234" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{gross error}$</div></foreignObject>
@@ -204,8 +204,8 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <path d="M19,26 L34,26" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M29.2,23.4 L34,26 L29.2,28.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <foreignObject x="78" y="272" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{always off in the}$</div></foreignObject>
-  <foreignObject x="78" y="294" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{same direction}$</div></foreignObject>
+  <foreignObject x="78" y="272" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{always off in the}$</div></foreignObject>
+  <foreignObject x="78" y="294" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{same direction}$</div></foreignObject>
   <foreignObject x="78" y="319" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{find the cause}$</div></foreignObject>
   <rect x="78" y="344" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="347" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systematic}$</div></foreignObject>
@@ -226,7 +226,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="78" y="386" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{points lie on a line}$</div></foreignObject>
+  <foreignObject x="78" y="386" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{points lie on a line}$</div></foreignObject>
   <foreignObject x="78" y="411" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fit a line}$</div></foreignObject>
   <rect x="191" y="409" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="195" y="412" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
@@ -247,8 +247,8 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="450" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the steepness of}$</div></foreignObject>
-  <foreignObject x="78" y="472" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the graph is asked}$</div></foreignObject>
+  <foreignObject x="78" y="450" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the steepness of}$</div></foreignObject>
+  <foreignObject x="78" y="472" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the graph is asked}$</div></foreignObject>
   <foreignObject x="78" y="497" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{far-apart points}$</div></foreignObject>
   <rect x="78" y="522" width="120" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="525" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
@@ -270,7 +270,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <foreignObject x="50" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_1$</div></foreignObject>
   <foreignObject x="50" y="24.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_2$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="564" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{uncertainty of the slope}$</div></foreignObject>
+  <foreignObject x="78" y="564" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{uncertainty of the slope}$</div></foreignObject>
   <foreignObject x="78" y="589" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \Delta k\;\;$</div></foreignObject>
   <rect x="153" y="587" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="157" y="590" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{extreme lines}$</div></foreignObject>
@@ -289,14 +289,14 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <circle cx="42" cy="27" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="49" cy="20" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="78" y="636" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the points form a curve}$</div></foreignObject>
+  <foreignObject x="78" y="636" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the points form a curve}$</div></foreignObject>
   <foreignObject x="78" y="661" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{new quantity}$</div></foreignObject>
   <rect x="220" y="659" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="224" y="662" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
   <path d="M4,695.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-2" viewBox="0 0 702 388" role="img" aria-label="Recognition chart: which method do I use? See what the task gives and what it asks. Under each sign is a picture. Repeated measurement: the best estimate is the mean and the spread is half the range, the result is the mean plus or minus the uncertainty. The picture shows the measurement results on a number line with the mean as a dashed line. How large is the error: the relative uncertainty is the uncertainty divided by the mean. The picture shows a bar for the mean with the span of the uncertainty delta x at its end. One deviating result: a gross error, check the result and do not remove it without a reason. The picture shows one result far from the others, circled. Always deviating in the same direction: a systematic error, repetition does not remove it. The picture shows all results on the same side of the true value x zero. Points lie on a line: fit a line, y is k x plus b. The picture shows measurement points near a straight line in a graph. The steepness of the graph is asked: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows a line and its slope triangle with sides delta x and delta y. Uncertainty of the slope: draw the extreme lines, the uncertainty is half the difference between the greatest and the smallest slope. The picture shows two lines through the points, the steepest k one and the gentlest k two. Points form a curve: change the quantity of an axis, for example distance as a function of the square of time, so that the graph is a straight line. The picture shows the distance s as a straight line against the square of time t." class="fig-rows2" style="max-width:100%;font-size:19px">
-  <foreignObject x="4" y="1.5" width="234" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the method?}$</div></foreignObject>
+  <foreignObject x="4" y="1.5" width="240" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the method?}$</div></foreignObject>
   <foreignObject x="244" y="4" width="454" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{what the data gives, what is asked?}$</div></foreignObject>
   <path d="M4,29.5 h694" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,34)">
@@ -311,7 +311,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
   <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="42" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{repeated measurement}$</div></foreignObject>
+  <foreignObject x="78" y="42" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{repeated measurement}$</div></foreignObject>
   <foreignObject x="78" y="67" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{best estimate}$</div></foreignObject>
   <rect x="229" y="65" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="233" y="68" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
@@ -322,7 +322,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="42" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how large the error is}$</div></foreignObject>
+  <foreignObject x="436" y="42" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how large the error is}$</div></foreignObject>
   <foreignObject x="436" y="67" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{relative}$</div></foreignObject>
   <rect x="549" y="65" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="553" y="68" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
@@ -338,7 +338,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <circle cx="52" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
   <circle cx="52" cy="38" r="8" fill="none" stroke="#d76a10" stroke-width="1.8"/>
   </g>
-  <foreignObject x="78" y="131" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{one outlying result}$</div></foreignObject>
+  <foreignObject x="78" y="131" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{one outlying result}$</div></foreignObject>
   <foreignObject x="78" y="156" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{check it}$</div></foreignObject>
   <rect x="182" y="154" width="130" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="186" y="157" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{gross error}$</div></foreignObject>
@@ -355,8 +355,8 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <path d="M19,26 L34,26" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M29.2,23.4 L34,26 L29.2,28.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <foreignObject x="436" y="106" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{always off in the}$</div></foreignObject>
-  <foreignObject x="436" y="128" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{same direction}$</div></foreignObject>
+  <foreignObject x="436" y="106" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{always off in the}$</div></foreignObject>
+  <foreignObject x="436" y="128" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{same direction}$</div></foreignObject>
   <foreignObject x="436" y="153" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{find the cause}$</div></foreignObject>
   <rect x="436" y="178" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="440" y="181" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systematic}$</div></foreignObject>
@@ -377,7 +377,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="78" y="237" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{points lie on a line}$</div></foreignObject>
+  <foreignObject x="78" y="237" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{points lie on a line}$</div></foreignObject>
   <foreignObject x="78" y="262" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fit a line}$</div></foreignObject>
   <rect x="191" y="260" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="195" y="263" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
@@ -398,8 +398,8 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="212" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the steepness of}$</div></foreignObject>
-  <foreignObject x="436" y="234" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the graph is asked}$</div></foreignObject>
+  <foreignObject x="436" y="212" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the steepness of}$</div></foreignObject>
+  <foreignObject x="436" y="234" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the graph is asked}$</div></foreignObject>
   <foreignObject x="436" y="259" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{far-apart points}$</div></foreignObject>
   <rect x="436" y="284" width="120" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="440" y="287" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
@@ -421,7 +421,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <foreignObject x="50" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_1$</div></foreignObject>
   <foreignObject x="50" y="24.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_2$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="326" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{uncertainty of the slope}$</div></foreignObject>
+  <foreignObject x="78" y="326" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{uncertainty of the slope}$</div></foreignObject>
   <foreignObject x="78" y="351" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \Delta k\;\;$</div></foreignObject>
   <rect x="153" y="349" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="157" y="352" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{extreme lines}$</div></foreignObject>
@@ -440,14 +440,14 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <circle cx="42" cy="27" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="49" cy="20" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="436" y="326" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the points form a curve}$</div></foreignObject>
+  <foreignObject x="436" y="326" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the points form a curve}$</div></foreignObject>
   <foreignObject x="436" y="351" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{new quantity}$</div></foreignObject>
   <rect x="578" y="349" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="582" y="352" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
   <path d="M362,385.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-3" viewBox="0 0 1060 282" role="img" aria-label="Recognition chart: which method do I use? See what the task gives and what it asks. Under each sign is a picture. Repeated measurement: the best estimate is the mean and the spread is half the range, the result is the mean plus or minus the uncertainty. The picture shows the measurement results on a number line with the mean as a dashed line. How large is the error: the relative uncertainty is the uncertainty divided by the mean. The picture shows a bar for the mean with the span of the uncertainty delta x at its end. One deviating result: a gross error, check the result and do not remove it without a reason. The picture shows one result far from the others, circled. Always deviating in the same direction: a systematic error, repetition does not remove it. The picture shows all results on the same side of the true value x zero. Points lie on a line: fit a line, y is k x plus b. The picture shows measurement points near a straight line in a graph. The steepness of the graph is asked: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows a line and its slope triangle with sides delta x and delta y. Uncertainty of the slope: draw the extreme lines, the uncertainty is half the difference between the greatest and the smallest slope. The picture shows two lines through the points, the steepest k one and the gentlest k two. Points form a curve: change the quantity of an axis, for example distance as a function of the square of time, so that the graph is a straight line. The picture shows the distance s as a straight line against the square of time t." class="fig-rows3" style="max-width:100%;font-size:19px">
-  <foreignObject x="4" y="1.5" width="234" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the method?}$</div></foreignObject>
+  <foreignObject x="4" y="1.5" width="240" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the method?}$</div></foreignObject>
   <foreignObject x="244" y="4" width="812" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{what the data gives, what is asked?}$</div></foreignObject>
   <path d="M4,29.5 h1052" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,34)">
@@ -462,7 +462,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
   <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="42" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{repeated measurement}$</div></foreignObject>
+  <foreignObject x="78" y="42" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{repeated measurement}$</div></foreignObject>
   <foreignObject x="78" y="67" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{best estimate}$</div></foreignObject>
   <rect x="229" y="65" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="233" y="68" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
@@ -473,7 +473,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="42" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how large the error is}$</div></foreignObject>
+  <foreignObject x="436" y="42" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how large the error is}$</div></foreignObject>
   <foreignObject x="436" y="67" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{relative}$</div></foreignObject>
   <rect x="549" y="65" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="553" y="68" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
@@ -489,7 +489,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <circle cx="52" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
   <circle cx="52" cy="38" r="8" fill="none" stroke="#d76a10" stroke-width="1.8"/>
   </g>
-  <foreignObject x="794" y="42" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{one outlying result}$</div></foreignObject>
+  <foreignObject x="794" y="42" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{one outlying result}$</div></foreignObject>
   <foreignObject x="794" y="67" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{check it}$</div></foreignObject>
   <rect x="898" y="65" width="130" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="902" y="68" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{gross error}$</div></foreignObject>
@@ -506,8 +506,8 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <path d="M19,26 L34,26" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M29.2,23.4 L34,26 L29.2,28.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <foreignObject x="78" y="106" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{always off in the}$</div></foreignObject>
-  <foreignObject x="78" y="128" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{same direction}$</div></foreignObject>
+  <foreignObject x="78" y="106" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{always off in the}$</div></foreignObject>
+  <foreignObject x="78" y="128" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{same direction}$</div></foreignObject>
   <foreignObject x="78" y="153" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{find the cause}$</div></foreignObject>
   <rect x="78" y="178" width="140" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="181" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systematic}$</div></foreignObject>
@@ -528,7 +528,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="436" y="131" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{points lie on a line}$</div></foreignObject>
+  <foreignObject x="436" y="131" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{points lie on a line}$</div></foreignObject>
   <foreignObject x="436" y="156" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fit a line}$</div></foreignObject>
   <rect x="549" y="154" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="553" y="157" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
@@ -549,8 +549,8 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
   </g>
-  <foreignObject x="794" y="106" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the steepness of}$</div></foreignObject>
-  <foreignObject x="794" y="128" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the graph is asked}$</div></foreignObject>
+  <foreignObject x="794" y="106" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the steepness of}$</div></foreignObject>
+  <foreignObject x="794" y="128" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the graph is asked}$</div></foreignObject>
   <foreignObject x="794" y="153" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{far-apart points}$</div></foreignObject>
   <rect x="794" y="178" width="120" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="798" y="181" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
@@ -572,7 +572,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <foreignObject x="50" y="5.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_1$</div></foreignObject>
   <foreignObject x="50" y="24.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$k_2$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="220" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{uncertainty of the slope}$</div></foreignObject>
+  <foreignObject x="78" y="220" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{uncertainty of the slope}$</div></foreignObject>
   <foreignObject x="78" y="245" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \Delta k\;\;$</div></foreignObject>
   <rect x="153" y="243" width="110" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="157" y="246" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{extreme lines}$</div></foreignObject>
@@ -591,7 +591,7 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <circle cx="42" cy="27" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="49" cy="20" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="436" y="220" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the points form a curve}$</div></foreignObject>
+  <foreignObject x="436" y="220" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the points form a curve}$</div></foreignObject>
   <foreignObject x="436" y="245" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{new quantity}$</div></foreignObject>
   <rect x="578" y="243" width="100" height="24" rx="7" fill="#1a4b2e"/>
   <foreignObject x="582" y="246" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
