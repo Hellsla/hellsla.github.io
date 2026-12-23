@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bea50b877665fb05
+CONTENT-HASH: cb18b948e5aa9637
 
-Delta review of the reasonableness check of s9 b and the question of s10 c; the rest not re-judged.
+Delta review of the merge of two reviewed branches; the rest is not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- s9 b: the range 12–16 degrees per kilometre could not be checked at its source: gtk.fi is not reachable from this session. The magnitude is plausible and no answer depends on it.
+None.
 
 ## Checked
-- s9 b: least squares 17.1 °C/km; the read points give 51.3/3.0 = 17.1. It is above 16, so "slightly larger, the same order of magnitude" is right, and it no longer claims to be inside the range.
-- s10 c: 0.0324/1.578 = 0.0205 kg = 20.5 g ≈ 21 g. The question now asks grams, as the answer field, the solution and the criterion do; 61 g / 3 ≈ 20 g.
-- The Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).
+- s9 a: the question now asks for the extension to 6.0 km and the constants; rubric, figure and solution show both. s9 b: 51.3/3.0 = 17.1 degrees/km, slightly above 12-16, as the check says; c still gives 109.4, about 110 degrees C.
+- s10 c: the question asks for grams; 0.0324/1.578 = 0.0205 kg = 20.5 g, answer 21 g, a third of 61 g. Question, "Find" line, answer unit and rubric agree.
+- Organ pipe: 3 x 65.4 = 196 Hz, 5 x 65.4 = 327 Hz.
+- Pool lamp: the image is above the true place, nearer the surface; solution and rubric agree.

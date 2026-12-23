@@ -1,7 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 6f99ef84c2353f14
-
-Delta review (23.12.2026) of the s9 b reasonableness sentence (12-16 degrees, GTK) and the s10 c wording (grams of the spring's own mass); the rest not re-judged.
+CONTENT-HASH: a7412fceb2940ebe
+Delta review of the merge (23.12.2026): only the combination of the two branches was judged; the rest is not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +9,7 @@ None.
 None.
 
 ## Checked
-- 360 px captures, s9 and s10 opened; the current s10 c sentence ("move, in effect, together with the mass") read in tasks.json and in the capture: natural English.
+- 360 px captures: s9 (12-16 degrees, GTK; agrees with the 17.1 result and graph) and s10 with model answers opened (grams wording matches the 21 g answer and marking).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

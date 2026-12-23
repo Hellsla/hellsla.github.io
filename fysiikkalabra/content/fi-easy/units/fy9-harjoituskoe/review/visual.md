@@ -1,7 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: f47ee82c2fba2510
-
-Delta review (23.12.2026) of the s9 b reasonableness sentence (12-16 degrees, GTK) and the s10 c wording (grams of the spring's own mass); the rest not re-judged.
+CONTENT-HASH: f2bf72168a1b8451
+Delta review of the merge (23.12.2026): only the combination of the two branches was judged; the rest is not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +9,7 @@ None.
 None.
 
 ## Checked
-- 360 px captures, s9 and s10 opened; "Määritä kuvaajasta, kuinka monta grammaa tämä osa on" is plain and clear.
+- 360 px captures: s9 (12-16 degrees, GTK; agrees with the 17.1 result and graph) and s10 with model answers opened (grams wording matches the 21 g answer and marking).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

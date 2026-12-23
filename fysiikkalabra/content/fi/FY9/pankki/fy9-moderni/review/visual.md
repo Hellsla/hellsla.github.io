@@ -1,7 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 2313bd04127e86ae
-
-Delta review (23.12.2026) of the word "higher-energy / korkeaenergisempi" in one solution line (three languages); the rest not re-judged.
+CONTENT-HASH: 00f06bbfc53c567a
+Delta review of the merge (23.12.2026): only the combination of the two branches was judged; the rest is not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +9,7 @@ None.
 None.
 
 ## Checked
-- The bank page is not built in preview/, so this was judged from the changed strings (fi, en, fi-easy) rendered with KaTeX and site.css at 360 px, not from a page capture. Wording natural, formula unchanged.
+- No bank page capture exists: the changed strings (2.32 eV, one-point feedback, 6.68, higher-energy peak, "hundred times") in fi, en and fi-easy were rendered at 360 px with KaTeX and site.css in a bare harness and looked at; numbers consistent across the three languages. Real page layout not judged.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

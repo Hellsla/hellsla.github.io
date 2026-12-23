@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: f7745c0e5566ada2
+CONTENT-HASH: 9e0282f89e0876f0
 
-Delta review of the intermediate value in s2 b and the circuit figure of the battery model; the rest not re-judged.
+Delta review of the merge of two reviewed branches; the rest is not re-judged.
 
 ## Blocking
 None.
@@ -10,6 +10,8 @@ None.
 None.
 
 ## Checked
-- s2 b: 10.4/7.5 = 1.387 h; 20 km/h · 1.387 h = 27.7 km. The old 1.39 h would have given 27.8 km, so the correction is right; the same as the solution.
-- Circuit: one unbroken series circuit of the source, R_s and R; the long plate is + at the top, I leaves the + terminal and returns to −; U is between the terminals, with R_s inside the battery.
-- The Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).
+- Circuit figure: E, R_s, U, I and R match the theory text, U = E - R_s I and the derivation. Source, R_s and R form one unbroken series loop; current leaves the + terminal.
+- Recognition chart and its text alternative: E and R_s too; no epsilon or r is left for them in the unit.
+- s2 b: 10.4 Ah / 7.5 A = 1.387 h, 20 km/h x 1.387 h = 27.7 km; solution and rubric agree.
+- Battery item: R_s = 0.30 V / 0.50 A = 0.60 ohm, E = 4.60 V from both measurements; prompt, hint, mistakes and solution agree.
+- Wire item: the new mistake value 0.6114 = (1.73/0.20) x pi x (0.15 mm)^2, correct.

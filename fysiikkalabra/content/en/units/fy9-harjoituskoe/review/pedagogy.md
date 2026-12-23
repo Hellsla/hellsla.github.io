@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 6f99ef84c2353f14
+CONTENT-HASH: a7412fceb2940ebe
 
-Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), en fy9-harjoituskoe; the rest not re-judged.
+Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +10,6 @@ None.
 None.
 
 ## Checked
-- s9 b: the reasonableness sentence now states the source and compares honestly.
-- s10 c: "how many grams" says exactly what quantity to determine.
-- en text read in the word diff; numbers' correctness is the science role's.
-- Follow-up: s10 c now reads "how many grams of the spring's own mass move, in effect, together with the mass"; natural and unambiguous, discloses nothing.
+- s9: the added request to extend the model to 6.0 km matches the graph, solution and rubric; the gradient reasonableness sentence fits the 17.1 result.
+- s10 c: task, solution and rubric all ask for grams of the spring's own mass (about 21 g).
+- Both change sets present (every added line survives); figures match figures.py.

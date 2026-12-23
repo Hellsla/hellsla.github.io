@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 7341f7d08558c33d
+CONTENT-HASH: 69fae435e295c216
 
-Delta review of the plate figure and s3 (the capacitance graph and its reading points); the rest not re-judged.
+Delta review of the merge of two reviewed branches; the rest is not re-judged.
 
 ## Blocking
 None.
@@ -10,8 +10,7 @@ None.
 None.
 
 ## Checked
-- Least squares: k = 353.7 pF·mm, b = 22.2 pF; the line gives 163.7 at 0.40 and 340.6 at 0.90 1/mm, so the points 164 and 341 are on it and are not measured points.
-- k = 177/0.50 = 354.0 pF·mm; ε₀ = 8.85·10⁻¹² F/m, 0.05 % from 8.854; b = 164 − 141.6 = 22.4 pF. Solution, criteria, tasks.json, answers.py, graph and description agree; no old reading point is left in the texts.
-- Field of c: 8.85, 8.9 and 8.8 accepted; 8.4 and 9.4 rejected.
-- Plates: field from + to −; force on the proton along the field, on the electron against it, equally long, now starting at the particle's edge.
-- The Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).
+- Capacitor energy is W = 1/2 CU^2 in the chart, spark figure, formula list and text; E is kept for the field, also in the plate figure (F = eE along the field, F = -eE against it).
+- s3: (341 - 164)/0.50 = 354.0 pF mm, eps0 = 8.85e-12 F/m, b = 164 - 141.6 = 22.4 pF. Circled points, solution, rubric, answers and answers.py agree; no old reading point is left.
+- s5: 5.67 V x 0.142 A = 0.805 W, so 0.81 W.
+- Flash item: sqrt(2 x 200 / 140e-6) = 1690 V. Mass ratio 1840, square root 43.

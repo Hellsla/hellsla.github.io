@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 165e9a5682bc83b1
+CONTENT-HASH: eda5cde4c500e88b
 
-Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), en fy9-sahkokentta; the rest not re-judged.
+Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,6 @@ None.
 None.
 
 ## Checked
-- Graph reading points (0,40; 164) and (0,90; 341) lie on the line, away from the data; slope 354, intercept 22,4 and 8,85 agree through solution, criteria and figure description. The answer 8,9 also accepts an intermediate 8,8.
-- en text read in the word diff; numbers' correctness is the science role's.
+- Capacitance task s3: reading points (0.40; 164) and (0.90; 341), slope 354, intercept 22 pF and 8.9 agree in graph, solution and rubric; 8.8 is also accepted.
+- Capacitor energy written W in the recognition chart and theory, consistent with the text beside the plates.
+- Both change sets present (every added line survives); figures match figures.py.
