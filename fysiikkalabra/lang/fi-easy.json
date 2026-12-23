@@ -2816,7 +2816,7 @@
     "page_title": "{{code}} · Haastetehtävät",
     "description": "{{code}} {{title}}: vaikeampia tehtäviä, mallivastaukset ja pisteytysohjeet. Voit arvioida oman ratkaisusi.",
     "lead": "Näissä tehtävissä kukaan ei kerro, mitä kaavaa käytetään. Päätä itse, mitkä ilmiöt ja mallit kuuluvat tilanteeseen. Ratkaise tehtävä paperille. Perustele ratkaisusi niin kuin ylioppilaskokeessa. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
-    "howto": "Ratkaise tehtävä ensin itse paperille tai tietokoneelle. Saat käyttää laskinta, taulukkokirjaa ja kuvaajaohjelmaa. Kirjoita näkyviin perustelut, kaavat, sijoitukset ja vastaukset yksiköineen.",
+    "howto": "Ratkaise tehtävä ensin itse paperille tai tietokoneelle. Saat käyttää laskinta, taulukkokirjaa ja kuvaajaohjelmaa. Kirjoita näkyviin perustelut, kaavat, sijoitukset ja vastaukset yksikköineen.",
     "points": "{{n}} p",
     "task_n": "tehtävä {{n}}",
     "task_points": {
@@ -2877,7 +2877,7 @@
     "graph_fit": "Piirsin pisteisiin sopivan suoran tai käyrän. En yhdistänyt pisteitä murtoviivaksi.",
     "graph_read": "Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan. Kirjoitin tai merkitsin pisteet näkyviin.",
     "equation": "Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla ennen kuin sijoitin lukuarvot.",
-    "calculation": "Sijoitin lukuarvot yksiköineen ja laskin tuloksen.",
+    "calculation": "Sijoitin lukuarvot yksikköineen ja laskin tuloksen.",
     "units_precision": "Kirjoitin vastaukseen yksikön ja pyöristin vastauksen lähtötietojen tarkkuuden mukaan.",
     "reasonableness": "Tarkistin, onko tulos järkevä. Vertasin sitä tuttuun arvoon tai arvioon ja kirjoitin, mitä huomasin.",
     "uncertainty": "Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina). Sanoin myös, mistä se tulee.",

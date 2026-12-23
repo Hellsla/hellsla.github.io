@@ -2955,7 +2955,7 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .kaava-moduuli{margin:2rem 0}
 .kaava-moduuli h2{scroll-margin-top:5rem}
 .kaava-page .kaavat dd .katex-display{margin:.2rem 0}
-.kaava-luvut{margin:.4rem 0 0;font-family:var(--sans);font-size:var(--fs-small);line-height:1.5;color:var(--ink-2)}
+.kaava-luvut,.kaava-huom{margin:.4rem 0 0;font-family:var(--sans);font-size:var(--fs-small);line-height:1.5;color:var(--ink-2)}
 .kaava-luvut-t{font-weight:600}
 .kc-more,.study-more{font-family:var(--sans);font-size:var(--fs-small);margin:.6rem 0 0}
 .study-sec>.study-more{max-width:var(--measure)}   /* a line of links is a paragraph too: never wider than the reading column (nain-opiskelet, check_layout line length, 2026-11-28) */

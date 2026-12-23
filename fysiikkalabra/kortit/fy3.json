@@ -258,7 +258,7 @@
    "luku": "fy3-4",
    "aihe": "fy3-voima-ja-paine",
    "kasite": "Normaalipaine",
-   "maaritelma": "Sovittu vertailupaine, jonka arvo on noin $101\\,325\\,\\text{Pa}$."
+   "maaritelma": "Sovittu vertailupaine, jonka arvo on $101\\,325\\,\\text{Pa}$ (noin $101\\,\\text{kPa}$)."
   },
   {
    "id": "fy3-hydrostaattinen-paine",
@@ -558,7 +558,7 @@
    "luku": "fy3-7",
    "aihe": "fy3-faasikaavio-ja-kosteus",
    "kasite": "Kriittinen piste",
-   "maaritelma": "Tämän lämpötilan yläpuolella kaasua ei voi nesteyttää pelkästään painetta kasvattamalla."
+   "maaritelma": "Faasikaavion piste, jonka lämpötilan yläpuolella kaasua ei voi nesteyttää pelkästään painetta kasvattamalla."
   },
   {
    "id": "fy3-kiehuminen",
@@ -658,7 +658,7 @@
    "luku": null,
    "aihe": "fy3-tyo-ja-sisaenergia",
    "kasite": "Tilavuustyö",
-   "maaritelma": "Vakiopaineessa kaasun tekemän työn suuruus riippuu paineesta ja tilavuuden muutoksesta.",
+   "maaritelma": "Vakiopaineessa kaasun tekemän työn suuruus riippuu paineesta ja tilavuuden muutoksesta. Pääsäännössä $\\Delta U = Q + W$ työ $W$ on kaasuun tehty työ, joten laajenevalle kaasulle $\\Delta U = Q - p\\Delta V$.",
    "kaava": "W = p\\Delta V",
    "kaava_puhe": "W on p kertaa delta V"
   },
@@ -673,7 +673,7 @@
   {
    "id": "fy3-isoterminen-prosessi",
    "moduuli": "FY3",
-   "luku": "fy3-2",
+   "luku": "fy3-9",
    "aihe": "fy3-tyo-ja-sisaenergia",
    "kasite": "Isoterminen prosessi",
    "maaritelma": "Lämpötila ja ideaalikaasun sisäenergia pysyvät vakioina prosessin aikana."
