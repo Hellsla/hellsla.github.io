@@ -1,18 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: beed9dc7a6f088ff
+VERDICT: PASS
+CONTENT-HASH: 309f6aa93f5981d3
 
 ## Blocking
-- assets/sims/fy4/fy4-13/sim.js (readout); content/fi/FY4/fy4-13/inquiry.json (exp-1 and exp-2 questions) — the readout prints ΣF1 and ΣF2 next to the experiments, so the answers are on screen before the student calculates them (exp-1: ΣF2 = 1,64 N at m1 = 1,0 kg; exp-2: ΣF1 = 0,74 N at m1 = 0,30 kg). The student can copy them without forming T − G or G − T. The previous report listed this as Polish; it is unchanged, and on this full review I rate it as early disclosure — remove the ΣF line from the readout (keep the values in simState) and drop the ΣF1/ΣF2 sentence in the sim activity's "calc".
 
 ## Polish
-- content/fi/FY4/fy4-13/inquiry.json (exp-1 intro) — "Testaa ennuste." although there are two predictions — "Testaa ensimmäinen ennuste."
+- content/fi/FY4/fy4-13/inquiry.json:123 — "Testaa ennuste." although there are two predictions — "Testaa ensimmäinen ennuste."
+- content/fi/FY4/fy4-13/lesson.md:176 — the step from two equations to m2 g = (m1 + m2) a is not named — "Kuvioista luetaan kaksi liikeyhtälöä. Lasketaan ne puolittain yhteen, jolloin $T$ supistuu pois:"
+- content/fi/FY4/fy4-13/inquiry.json:361-369 (Etsi virhe) — wrong-option feedback goes on to give the right answer — end each after the repair and drop the "Virhe on ..." sentence.
 
 ## Checked
-- Read lesson, inquiry, exit ticket and sim spec in full; captures: contact sheets 1–4 and the exp-1 shot (not sheets 5–8).
-- The opening question is not answered before the student predicts.
-- Experiment 1 varies only the cart mass and can refute both wrong options of prediction 1.
-- Force-diagram plan practised (error, draw, equations); the error figure has one error, and feedback names it.
-- Separate diagrams stand beside their paragraphs and read on a phone; the worked example is staged.
-- Checks and exit ticket test that T is not the weight and the third-law confusion.
-- Optional second prediction, experiment and data task keep the work to one lesson.
-- Simulation judged from captures; I did not operate its controls.
+- Read in full: lesson.md, inquiry.json, exit ticket, sim spec (from the packet). Captures: contact sheets 2–3, lab, theory, two example shots, one check solution; not the exercise sheets. Packet captures predate the readout change.
+- Built page opened at 390 and 1280 px: the readout shows weights, tension, a, v and t but no net forces, in both situations; experiment answers must be calculated.
+- Prediction before investigation; experiment 1 varies only the cart mass and can refute both wrong options.
+- Force-diagram plan practised (error, draw, equations); the error figure has one error and its feedback names it; solutions draw before equations.
+- The opening question is answered after the predictions; checks and exit ticket test T versus weight and the third-law confusion.
+- Worked example staged; optional second prediction, experiment and data task keep the work to one lesson.

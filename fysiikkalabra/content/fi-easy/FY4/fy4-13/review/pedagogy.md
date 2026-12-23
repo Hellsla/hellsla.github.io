@@ -1,16 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: b3db483436e6b31c
+VERDICT: PASS
+CONTENT-HASH: 93011bc22b52dc6f
 
 ## Blocking
-- assets/sims/fy4/fy4-13/sim.js (readout); content/fi-easy/FY4/fy4-13/inquiry.json (exp-1 and exp-2 questions) — the readout prints ΣF1 and ΣF2, so the answers are on screen before the student calculates them (exp-1: ΣF2 = 1,64 N at m1 = 1,0 kg; exp-2: ΣF1 = 0,74 N at m1 = 0,30 kg) — remove the ΣF line from the readout (keep simState) and drop the ΣF1/ΣF2 sentence in the sim activity's "calc".
 
 ## Polish
-- content/fi-easy/FY4/fy4-13/lesson.md (Ydinajatus) — "yhtä suuret, ja merkitään niitä $a$" — "Silloin niiden kiihtyvyydet ovat yhtä suuret. Merkitään kumpaakin kirjaimella $a$."
-- content/fi-easy/FY4/fy4-13/inquiry.json (exp-1 intro) — "Testaa ennuste." with two predictions — "Testaa ensimmäinen ennuste."
+- content/fi-easy/FY4/fy4-13/inquiry.json:113 — the guide says *Alusta*, the button reads "Aloita alusta" — "*Aloita alusta* palauttaa kappaleet alkuun."
+- content/fi-easy/FY4/fy4-13/lesson.md:10 — "kiihtyvyydet ovat yhtä suuret" although the directions differ — "niiden kiihtyvyyksien suuruudet ovat yhtä suuret".
+- content/fi-easy/FY4/fy4-13/inquiry.json:123 — two predictions — "Testaa ensimmäinen ennuste."
+- content/fi-easy/FY4/fy4-13/lesson.md:176 — the adding of the equations is not named — "Lasketaan yhtälöt puolittain yhteen, jolloin $T$ poistuu:"
+- content/fi-easy/FY4/fy4-13/inquiry.json:361-369 — wrong-option feedback goes on to give the right answer — drop the "Virhe on ..." sentence.
 
 ## Checked
-- Read the easy-Finnish lesson, inquiry and exit ticket in full.
-- Rendered the situation, Atwood and error figures at 390 px: labels legible, nothing overlapping.
-- Simulation judged from the shared captures; controls not operated.
-- Sentences are short; terms (väkipyörä, voimakuvio, jännitysvoima) are explained at first use.
-- Predictions come before evidence; worked example staged; draw task present.
+- Read in full: lesson.md, the student-facing strings of inquiry.json, exit ticket. Built page: simulation at both widths; figure descriptions; no fi-easy page captures.
+- Built page opened at 390 and 1280 px: the readout shows weights, tension, a, v and t but no net forces, in both situations; experiment answers must be calculated.
+- Prediction before investigation; experiment 1 varies only the cart mass and can refute both wrong options.
+- Force-diagram plan practised (error, draw, equations); the error figure has one error and its feedback names it; solutions draw before equations.
+- The opening question is answered after the predictions; checks and exit ticket test T versus weight and the third-law confusion.
+- Worked example staged; optional second prediction, experiment and data task keep the work to one lesson.
