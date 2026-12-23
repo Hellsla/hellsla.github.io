@@ -304,5 +304,12 @@ Kuvat eivät muutu. Viivoja on 6, 4 ja 1 käämin keskilinjan kummallakin puolel
 
 - FY9:n pankin `fy9-magnetismi-valo.json` (two-magnets) sanoo kysymyksessä, että viivat "lähtevät" raon puoleisista päistä: sama ongelma kuin 7.2, mutta FY9:n tiedosto.
 - Pienet löydökset 7.9–: ei kuulunut tähän.
-- `check_lesson.py`, `check_i18n.py`, `check_layout.py` ja kuvaluettelon ajo (`figcat`) tekemättä aikarajan takia. Tehtäväkuvien `two-magnets` ja `charger-points` sivunäkymiä ei katsottu (kuvat eivät muutu).
+- Tarkistukset tehty (ks. alla). Tehtäväkuvien `two-magnets` ja `charger-points` sivunäkymiä ei katsottu silmin (kuvat eivät muutu).
 - Ratkaisutiedostojen ja luonnosten muutokset tekevät katselmustiivisteet vanhentuneiksi, kunnes hyväksyntä ja carry ajetaan.
+
+## Tarkistukset (luvut 7-1, 7-2, 7-8, 7-10, 7-11, 7-13, 7-16)
+
+- `lint_lesson`, `check_latex`, `check_i18n --lesson`, `check_choices`, `figimage check FY7`, `figcat build --gate`: läpi.
+- `check_layout` 360 ja 1280 px: 21/21 sivua OK (fi, selko, en); sama tulos pohjassa `origin/main`.
+- Sivut rakennettiin nopeutetulla esikatselulla (vain lukusivut; ei luvun jälkeisiä sivuja eikä lukujen välistä navigointia).
+- Kesken: `test_inquiry` katkesi 900 s:n aikarajaan (7-1 ja 7-2: ei yhtään FAIL-riviä ennen katkoa; muista vain datan validointi ok). `test_sims` (simulaatioita ei muutettu) ja `check_layout` 390 ja 768 px ajamatta. `check_lesson.py` ei ajettu yhtenä komentona.
