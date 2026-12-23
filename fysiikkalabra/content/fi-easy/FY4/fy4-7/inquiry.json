@@ -468,26 +468,26 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Liikenneturvallisuuskampanjassa verrataan törmäystä putoamiseen. Auto ajaa nopeudella $50\\,\\text{km/h}$. Kuinka korkealla nollatason yläpuolella auton potentiaalienergia olisi yhtä suuri kuin sen liike-energia tällä nopeudella? Vastaa metreinä.",
-      "answer": 9.83186720529568,
+      "prompt": "Liikenneturvallisuuskampanjassa verrataan törmäystä putoamiseen. Auto ajaa nopeudella $60\\,\\text{km/h}$. Kuinka korkealla nollatason yläpuolella auton potentiaalienergia olisi yhtä suuri kuin sen liike-energia tällä nopeudella? Vastaa metreinä.",
+      "answer": 14.16,
       "unit": "m",
       "tolerance": 0.02,
       "hints": [
         "Kirjoita yhtälö, jossa potentiaalienergia on yhtä suuri kuin liike-energia. Mitä tapahtuu massalle?",
         "$m g h = \\tfrac{1}{2}\\,m v^2$, joten massa supistuu ja $h = \\tfrac{v^2}{2g}$. Muuta ensin nopeus yksikköön $\\text{m/s}$.",
-        "$50\\,\\text{km/h} = \\tfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13{,}9\\,\\text{m/s}$."
+        "$60\\,\\text{km/h} = \\tfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16{,}7\\,\\text{m/s}$."
       ],
       "mistakes": [
         {
-          "value": 127.4,
-          "feedback": "Sijoitit nopeuden yksikössä $\\text{km/h}$. Muuta se ensin: $50\\,\\text{km/h} = 50 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 13{,}9\\,\\text{m/s}$."
+          "value": 183.5,
+          "feedback": "Sijoitit nopeuden yksikössä $\\text{km/h}$. Muuta se ensin: $60\\,\\text{km/h} = 60 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 16{,}7\\,\\text{m/s}$."
         },
         {
-          "value": 19.66,
+          "value": 28.32,
           "feedback": "Kerroin $\\tfrac{1}{2}$ puuttuu. Liike-energia on $\\tfrac{1}{2}\\,m v^2$, joten $h = \\tfrac{v^2}{2g}$."
         }
       ],
-      "solution": "**Annettu:** nopeus $v = 50\\,\\text{km/h}$, putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$; auton massaa ei anneta\n\n**Kysytty:** korkeus $h$ nollatason yläpuolella metreinä, kun $E_\\text{p} = E_\\text{k}$\n\n**Periaate:** Liike-energia on $\\tfrac{1}{2}\\,m v^2$ ja potentiaalienergia $m g h$. Merkitään ne yhtä suuriksi. Massa on kummassakin tekijänä, joten se supistuu. Massaa ei siis tarvita. Maan pinnan lähellä korkeus on pieni, joten $g$ on vakio.\n\n**Kaava:** $m g h = \\tfrac{1}{2}\\,m v^2$, joten $h = \\dfrac{v^2}{2g}$\n\n**Muunnokset:** $50\\,\\text{km/h} = \\dfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13{,}89\\,\\text{m/s}$\n\n**Sijoitus:** $h = \\dfrac{(13{,}89\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\approx 9{,}83\\,\\text{m}$\n\n**Vastaus:** $9{,}8\\,\\text{m}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa $50\\,\\text{km/h}$.\n\n**Järkevyys:** Kerrostalon yksi kerros on noin $3\\,\\text{m}$. Törmäys nopeudella $50\\,\\text{km/h}$ vastaa energialtaan putoamista noin kolmannen kerroksen korkeudelta. Pyöristetyillä luvuilla $\\tfrac{14^2}{20} \\approx 9{,}8$, joten tulos täsmää. Korkeus ei riipu massasta, joten tulos pätee yhtä hyvin pyöräilijään."
+      "solution": "**Annettu:** nopeus $v = 60\\,\\text{km/h}$, putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$; auton massaa ei anneta\n\n**Kysytty:** korkeus $h$ nollatason yläpuolella metreinä, kun $E_\\text{p} = E_\\text{k}$\n\n**Periaate:** Liike-energia on $\\tfrac{1}{2}\\,m v^2$ ja potentiaalienergia $m g h$. Merkitään ne yhtä suuriksi. Massa on kummassakin tekijänä, joten se supistuu. Massaa ei siis tarvita. Maan pinnan lähellä korkeus on pieni, joten $g$ on vakio.\n\n**Kaava:** $m g h = \\tfrac{1}{2}\\,m v^2$, joten $h = \\dfrac{v^2}{2g}$\n\n**Muunnokset:** $60\\,\\text{km/h} = \\dfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16{,}67\\,\\text{m/s}$\n\n**Sijoitus:** $h = \\dfrac{(16{,}67\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\approx 14{,}2\\,\\text{m}$\n\n**Vastaus:** $14\\,\\text{m}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa $60\\,\\text{km/h}$.\n\n**Järkevyys:** Kerrostalon yksi kerros on noin $3\\,\\text{m}$. Törmäys nopeudella $60\\,\\text{km/h}$ vastaa energialtaan putoamista noin viidennen kerroksen korkeudelta. Pyöristetyillä luvuilla $\\tfrac{17^2}{20} \\approx 14$, joten tulos täsmää. Korkeus ei riipu massasta, joten tulos pätee yhtä hyvin pyöräilijään."
     },
     {
       "id": "tehtavat",

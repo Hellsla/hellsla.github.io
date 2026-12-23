@@ -468,26 +468,26 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Apply to a new situation",
-      "prompt": "A road safety campaign compares a collision with a fall. A car drives at a speed of $50\\,\\text{km/h}$. How high above the zero level would the potential energy of the car be equal to its kinetic energy at this speed? Answer in metres.",
-      "answer": 9.83186720529568,
+      "prompt": "A road safety campaign compares a collision with a fall. A car drives at a speed of $60\\,\\text{km/h}$. How high above the zero level would the potential energy of the car be equal to its kinetic energy at this speed? Answer in metres.",
+      "answer": 14.16,
       "unit": "m",
       "tolerance": 0.02,
       "hints": [
         "Write an equation where the potential energy is equal to the kinetic energy. What happens to the mass?",
         "$m g h = \\tfrac{1}{2}\\,m v^2$, so the mass cancels and $h = \\tfrac{v^2}{2g}$. First convert the speed to the unit $\\text{m/s}$.",
-        "$50\\,\\text{km/h} = \\tfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13.9\\,\\text{m/s}$."
+        "$60\\,\\text{km/h} = \\tfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16.7\\,\\text{m/s}$."
       ],
       "mistakes": [
         {
-          "value": 127.4,
-          "feedback": "You substituted the speed in the unit $\\text{km/h}$. Convert first: $50\\,\\text{km/h} = 50 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 13.9\\,\\text{m/s}$."
+          "value": 183.5,
+          "feedback": "You substituted the speed in the unit $\\text{km/h}$. Convert first: $60\\,\\text{km/h} = 60 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 16.7\\,\\text{m/s}$."
         },
         {
-          "value": 19.66,
+          "value": 28.32,
           "feedback": "The factor $\\tfrac{1}{2}$ is missing. Kinetic energy is $\\tfrac{1}{2}\\,m v^2$, so $h = \\tfrac{v^2}{2g}$."
         }
       ],
-      "solution": "**Given:** speed $v = 50\\,\\text{km/h}$, acceleration of free fall $g = 9.81\\,\\text{m/s}^2$; the mass of the car is not given\n\n**Find:** the height $h$ above the zero level in metres at which $E_\\text{p} = E_\\text{k}$\n\n**Principle:** Kinetic energy is $\\tfrac{1}{2}\\,m v^2$ and potential energy $m g h$. Set them equal. The mass is a factor in both, so it cancels and is not needed. Near the surface of the Earth the height is small, so $g$ is constant.\n\n**Formula:** $m g h = \\tfrac{1}{2}\\,m v^2$, so $h = \\dfrac{v^2}{2g}$\n\n**Conversions:** $50\\,\\text{km/h} = \\dfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13.89\\,\\text{m/s}$\n\n**Substitution:** $h = \\dfrac{(13.89\\,\\text{m/s})^2}{2 \\cdot 9.81\\,\\text{m/s}^2} \\approx 9.83\\,\\text{m}$\n\n**Answer:** $9.8\\,\\text{m}$, two significant figures like the speed $50\\,\\text{km/h}$.\n\n**Reasonableness:** A storey of an apartment building is about $3\\,\\text{m}$, so a collision at $50\\,\\text{km/h}$ corresponds in energy to a fall from the height of about the third storey. With rounded numbers $\\tfrac{14^2}{20} \\approx 9.8$, so the result agrees. The height does not depend on the mass, so it applies equally well to a cyclist."
+      "solution": "**Given:** speed $v = 60\\,\\text{km/h}$, acceleration of free fall $g = 9.81\\,\\text{m/s}^2$; the mass of the car is not given\n\n**Find:** the height $h$ above the zero level in metres at which $E_\\text{p} = E_\\text{k}$\n\n**Principle:** Kinetic energy is $\\tfrac{1}{2}\\,m v^2$ and potential energy $m g h$. Set them equal. The mass is a factor in both, so it cancels and is not needed. Near the surface of the Earth the height is small, so $g$ is constant.\n\n**Formula:** $m g h = \\tfrac{1}{2}\\,m v^2$, so $h = \\dfrac{v^2}{2g}$\n\n**Conversions:** $60\\,\\text{km/h} = \\dfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16.67\\,\\text{m/s}$\n\n**Substitution:** $h = \\dfrac{(16.67\\,\\text{m/s})^2}{2 \\cdot 9.81\\,\\text{m/s}^2} \\approx 14.2\\,\\text{m}$\n\n**Answer:** $14\\,\\text{m}$, two significant figures like the speed $60\\,\\text{km/h}$.\n\n**Reasonableness:** A storey of an apartment building is about $3\\,\\text{m}$, so a collision at $60\\,\\text{km/h}$ corresponds in energy to a fall from the height of about the fifth storey. With rounded numbers $\\tfrac{17^2}{20} \\approx 14$, so the result agrees. The height does not depend on the mass, so it applies equally well to a cyclist."
     },
     {
       "id": "tehtavat",
