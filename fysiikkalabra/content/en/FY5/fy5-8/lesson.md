@@ -173,7 +173,7 @@ where $F_\text{v}$ is the stretching force ($\text{N}$) and $x$ the extension ($
   <circle cx="216" cy="227" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="278" cy="184.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="340.5" cy="151.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="402.5" cy="109" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="433.5" cy="90" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="169.5" cy="253" r="8" fill="none" stroke="#c92a2a" stroke-width="2.5"/>
   <circle cx="402.5" cy="111" r="8" fill="none" stroke="#c92a2a" stroke-width="2.5"/>
   <foreignObject x="101.5" y="68" width="70" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$k = \dfrac{\Delta F_\text{v}}{\Delta x}$</div></foreignObject>

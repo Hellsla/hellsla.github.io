@@ -94,7 +94,7 @@ def rope():
 def diffraction():
     f = Fig("fy511-diff", 360, "Kaavakuva, ei mittakaavassa: tasoaalto tulee vasemmalta esteeseen, jossa on rako, ylhäältä "
             "katsottuna. Vasemmalla rako on noin neljän aallonpituuden levyinen: raon kohdalla aaltorintamat jatkavat "
-            "suorina, ja vain reunoilla ne kaartuvat hieman varjoon. Raon pisteisiin on piirretty pienet Huygensin "
+            "suorina, ja vain reunoilla ne kaartuvat hieman varjoon ja heikkenevät siellä nopeasti. Raon pisteisiin on piirretty pienet Huygensin "
             "alkeisaallot. Oikealla rako on aallonpituutta kapeampi: raon takana aaltorintamat ovat "
             "puoliympyröitä, ja aalto leviää koko alueelle raon taakse.")
     lam = 26
@@ -107,14 +107,18 @@ def diffraction():
         f.rect(x0, 44, 276, 292, GLASS, rx=8)
         xb, yc = x0 + 70, 190
         g = [f'<g clip-path="url(#{cid})">']
-        for x in (x0 + 14, x0 + 40, x0 + 66):
+        for x in (x0 + 18, x0 + 44, x0 + 70):       # one wavelength apart, the last one in the slit
             g.append(f'<line x1="{x}" y1="44" x2="{x}" y2="336" stroke="{WATER}" stroke-width="3"/>')
         for m in range(1, 9):
             r = m * lam
-            if half > lam:            # wide gap: straight in the beam, quarter circles round the edges
-                top, bot = yc - half, yc + half
-                g.append(f'<path d="M{n(xb)},{n(top - r)} A{r},{r} 0 0 1 {n(xb + r)},{n(top)} L{n(xb + r)},{n(bot)} '
-                         f'A{r},{r} 0 0 1 {n(xb)},{n(bot + r)}" fill="none" stroke="{WATER}" stroke-width="3" stroke-opacity="{1 - 0.06 * m:.2f}"/>')
+            if half > lam:            # wide gap: straight in the beam, short arcs round the edges that fade fast in the shadow
+                top, bot, op = yc - half, yc + half, 1 - 0.06 * m
+                g.append(f'<path d="M{n(xb + r)},{n(top)} V{n(bot)}" fill="none" stroke="{WATER}" stroke-width="3" stroke-opacity="{op:.2f}"/>')
+                for a0, a1, k_op in [(q, q + 5, 0.85 * (1 - q / 45) ** 1.5) for q in range(0, 45, 5)]:
+                    c0, s0, c1, s1 = (fn(math.radians(q)) * r for q in (a0, a1) for fn in (math.cos, math.sin))
+                    for y_e, sg, sw in ((top, -1, 0), (bot, 1, 1)):
+                        g.append(f'<path d="M{n(xb + c0)},{n(y_e + sg * s0)} A{r},{r} 0 0 {sw} {n(xb + c1)},{n(y_e + sg * s1)}" fill="none" '
+                                 f'stroke="{WATER}" stroke-width="3" stroke-opacity="{op * k_op:.2f}"/>')
             else:
                 g.append(f'<path d="M{n(xb)},{n(yc - r)} A{r},{r} 0 0 1 {n(xb)},{n(yc + r)}" fill="none" stroke="{WATER}" stroke-width="3" stroke-opacity="{1 - 0.08 * m:.2f}"/>')
         g.append("</g>")
