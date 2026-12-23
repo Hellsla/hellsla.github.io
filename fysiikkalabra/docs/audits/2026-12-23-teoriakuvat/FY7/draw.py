@@ -48,12 +48,11 @@ def induktio():
         f.rect(xl, top, xr - xl, bot - top, "#e7f0fb" if step != 2 else "#f0ecfd", None)
         for x in (150, 240, 330, 490, 550):
             for y in (top + 34, bot - 34):
-                if step == 2 and x < xr: continue
                 if step == 3 and x in (240, 330): continue
                 cross_mark(f, x, y, color=MUTED)
         if step == 2:
             for x in (150, 240, 330):
-                for y in (top + 34, bot - 34): dot_mark(f, x, y, CURRENT)
+                for y in (top + 34, bot - 34): dot_mark(f, x + 38, y, CURRENT)
         f.line(xl, top, 580, top, INK, 4); f.line(xl, bot, 580, bot, INK, 4)
         f.line(xl, top, xl, bot, INK, 4)
         f.rect(xl - 13, y0 + 111, 26, 60, WHITE, INK, 3)
@@ -84,20 +83,26 @@ def induktio():
     f.tex(240, top + 24, r"I", "middle", CURRENT)
     f.arrow(398, y0 + 122, 448, y0 + 122, INK, 5, 18); f.tex(452, y0 + 122, r"\overline{v}", "start", bg=True)
     f.arrow(382, y0 + 160, 282, y0 + 160, GREEN, 6, 20); f.tex(276, y0 + 160, r"\overline{F}", "end", GREEN, bg=True)
-    f.tex(300, 750, r"\text{Virran suunta: oikean käden sääntö}", "middle", MUTED)
-    f.tex(300, 790, r"\text{Voiman suunta: kämmensääntö}", "middle", MUTED)
+    f.tex(300, 750, r"\text{Virta: oikea käsi, koukistetut sormet}", "middle", MUTED)
+    f.tex(300, 790, r"\text{Voima: oikea käsi ojennettuna}", "middle", MUTED)
     f.h = 816
     return f.svg()
 
 
-def polarisaattorit():
-    """Kalvot 0°, 45°, 90° (0° = pystysuora). Amplitudi E1, E1·cos45, E1·cos²45; intensiteetit 1/2, 1/4, 1/8."""
+def polarisaattorit(ratkaisu=False):
+    """Kalvot 0°, vino, 90° (0° = pystysuora). Teoriaversiossa ei kulmaa eikä osuuksia (ne ovat tehtävien fy7-15-L3-01 ja -04
+    vastauksia); ratkaisuversiossa 45°: E1, E1·cos45, E1·cos²45 eli intensiteetit 1/2, 1/4, 1/8."""
     A = 56.0
-    f = Fig("tk7-polar", 720, "Valo katsottuna etenemissuuntaan, sähkökentän vektorit mittakaavassa. Polarisoimattoman valon "
-            "intensiteetti on I0, ja sen sähkökenttä värähtelee kaikkiin kohtisuoriin suuntiin. Ensimmäisen kalvon (0 astetta, "
-            "pystysuora) jälkeen kenttä värähtelee pystysuoraan ja intensiteetti on puolet I0:sta. Toisen kalvon (45 astetta) "
-            "jälkeen kenttä on vinossa ja lyhyempi, intensiteetti neljännes. Kolmannen kalvon (90 astetta, vaakasuora) jälkeen "
-            "kenttä on vaakasuora ja vielä lyhyempi, intensiteetti kahdeksasosa. Ilman keskimmäistä kalvoa mitään ei pääsisi läpi.")
+    mid = 45 if ratkaisu else 30
+    alku = ("Valo katsottuna etenemissuuntaan, ihanteelliset kalvot; polarisoituneen valon sähkökentän vektorit mittakaavassa. "
+            "Polarisoimattoman valon intensiteetti on I0, ja sen sähkökenttä värähtelee kaikkiin kohtisuoriin suuntiin. "
+            "Ensimmäisen kalvon (0 astetta, pystysuora) jälkeen kenttä värähtelee pystysuoraan ja intensiteetti on puolet I0:sta. ")
+    loppu = ("Toisen kalvon (45 astetta) jälkeen kenttä on vinossa ja lyhyempi, intensiteetti neljännes. Kolmannen kalvon "
+             "(90 astetta, vaakasuora) jälkeen kenttä on vaakasuora ja vielä lyhyempi, intensiteetti kahdeksasosa."
+             if ratkaisu else
+             "Toisen, vinon kalvon jälkeen kenttä on kalvon suuntainen ja lyhyempi. Kolmannen kalvon (vaakasuora) jälkeen kenttä "
+             "on vaakasuora ja vielä lyhyempi, mutta valoa pääsee yhä läpi.")
+    f = Fig("tk7-polar-r" if ratkaisu else "tk7-polar", 720, alku + loppu + " Ilman keskimmäistä kalvoa mitään ei pääsisi läpi.")
 
     def dbl(cx, cy, ang, L, color=INK, w=4):
         a = math.radians(ang); dx, dy = math.sin(a) * L, -math.cos(a) * L   # kulma pystysuorasta
@@ -119,12 +124,13 @@ def polarisaattorit():
     f.tex(150, 90, r"\text{polarisoimaton}", "middle"); f.tex(150, 126, r"\text{valo}", "middle")
     f.tex(550, 108, r"I_0", "middle")
     ys = [270, 440, 610]
-    angs = [0, 45, 90]
-    amps = [A, A * math.cos(math.radians(45)), A * math.cos(math.radians(45)) ** 2]
-    labs = [r"\tfrac{1}{2} I_0", r"\tfrac{1}{4} I_0", r"\tfrac{1}{8} I_0"]
+    angs = [0, mid, 90]
+    amps = [A, A * math.cos(math.radians(mid)), A * math.cos(math.radians(mid)) * math.sin(math.radians(mid))]
+    labs = ([r"\tfrac{1}{2} I_0", r"\tfrac{1}{4} I_0", r"\tfrac{1}{8} I_0"] if ratkaisu else
+            [r"\tfrac{1}{2} I_0", r"I_2", r"I_3"])
     for i, (y, ang, amp, lab) in enumerate(zip(ys, angs, amps, labs)):
         f.arrow(430, y - 100, 430, y - 72, MUTED, 4, 16)
-        disc(150, y, ang); f.tex(36, y, rf"{ang}^\circ", "middle")
+        disc(150, y, ang); f.tex(36, y, r"\text{vino}" if i == 1 and not ratkaisu else rf"{ang}^\circ", "middle")
         f.arrow(232, y, 340, y, MUTED, 4, 16)
         field(430, y)
         if i:                                                   # edellinen kenttä katkoviivana ja sen projektio
@@ -137,6 +143,9 @@ def polarisaattorit():
         dbl(430, y, ang, amp, COLD, 5)
         f.tex(550, y, lab, "middle")
     f.tex(300, 700, r"\text{katkoviiva: kentän suunta ennen kalvoa}", "middle", MUTED)
+    if not ratkaisu:
+        f.tex(300, 736, r"I_3 < I_2 < \tfrac{1}{2} I_0", "middle")
+        f.h = 756
     return f.svg()
 
 
@@ -194,7 +203,7 @@ def kuitu():
     f.tex(xa + 10, O[1] - R + 6, r"2a", "start", bg=True)
     f.tex(24, O[1] - Ro - cl - 24, r"\text{ydin}\ n_1", "start", COLD)
     f.tex(24, O[1] - Ri + cl + 24, r"\text{kuori}\ n_2", "start", IRON)
-    f.tex(590, 446, r"\text{ydin suurennettu}", "end", MUTED)
+    f.tex(590, 446, r"\text{ydin suurennettu, kulma ei mittakaavassa}", "end", MUTED)
     return f.svg()
 
 
@@ -207,7 +216,7 @@ def syklotroni():
     shift = cy - (min(ys) + max(ys)) / 2
     ys = [y + shift for y in ys]
     f = Fig("tk7-syklotroni", 620, "Periaatekuva ylhäältä, ei mittakaavassa. Kaksi puoliympyrän muotoista D-elektrodia, joiden "
-            "välissä on rako. Magneettikenttä osoittaa paperista ulos. Positiivinen hiukkanen lähtee raon keskeltä ja kiertää "
+            "välissä on rako. Magneettikenttä osoittaa paperista ulos. Positiivinen hiukkanen lähtee raon vasemmasta reunasta läheltä keskustaa ja kiertää "
             "myötäpäivään puoliympyrä kerrallaan: oikeassa D:ssä ylhäältä alas, vasemmassa alhaalta ylös. Jokaisella raon "
             "ylityksellä sähkökenttä kasvattaa sen vauhtia, joten puoliympyrän säde kasvaa. Raon sähkökentän suunta vaihtuu "
             "puolen kierroksen välein; kuvassa kenttä osoittaa oikealle.")
@@ -228,7 +237,7 @@ def syklotroni():
         pts_path += f" L{n(b)},{n(ys[k])} A{r:.1f},{r:.1f} 0 0 1 {n(b)},{n(ys[k + 1])}"
     pts_path += f" L{n(xr)},{n(ys[6])}"
     f.path(pts_path, "none", HOT, 3.5)
-    head(f, xr + 4, ys[6], 0, HOT, 13)
+    head(f, xr - 8, ys[6], 0, HOT, 11)
     for k in (0, 2, 4):
         head(f, xr + rs[k], (ys[k] + ys[k + 1]) / 2, 270, HOT, 12)
     for k in (1, 3, 5):
@@ -266,14 +275,12 @@ def ilmakiila():
     xs = 300.0
     f.arrow(xs, 30, xs, top(xs) - 66, INK, 3.5, 14)
     f.line(xs, top(xs) - 66, xs, yb, INK, 3.5)
-    f.arrow(xs + 26, top(xs) - 30, xs + 26, 52, COLD, 3.5, 14)
-    f.line(xs, top(xs), xs + 26, top(xs) - 30, COLD, 3.5)
-    f.arrow(xs + 56, yb - 40, xs + 56, 52, HOT, 3.5, 14)
-    f.line(xs, yb, xs + 56, yb - 40, HOT, 3.5)
-    for x, y in ((xs, top(xs)), (xs, yb)): f.circle(x, y, 5, INK)
+    f.arrow(xs + 22, top(xs + 22), xs + 22, 52, COLD, 3.5, 14)
+    f.arrow(xs + 46, yb, xs + 46, 52, HOT, 3.5, 14)
+    for x, y in ((xs, top(xs)), (xs, yb), (xs + 22, top(xs + 22)), (xs + 46, yb)): f.circle(x, y, 4.5, INK)
     f.tex(xs - 12, 40, r"\text{valo}", "end")
-    f.tex(xs + 26, 30, "1", "middle", COLD); f.tex(xs + 56, 30, "2", "middle", HOT)
-    xd = 232.0
+    f.tex(xs + 22, 30, "1", "middle", COLD); f.tex(xs + 46, 30, "2", "middle", HOT)
+    xd = 280.0
     f.arrow(xd, (top(xd) + yb) / 2, xd, top(xd), INK, 2, 9); f.arrow(xd, (top(xd) + yb) / 2, xd, yb, INK, 2, 9)
     f.tex(xd - 10, (top(xd) + yb) / 2, "d", "end")
     f.tex(400, (top(400) + yb) / 2 + 4, r"\text{ilma}", "middle")
@@ -290,7 +297,8 @@ def ilmakiila():
     return f.svg()
 
 
-FIGURES = {"induktio": induktio, "polarisaattorit": polarisaattorit, "kuitu": kuitu, "syklotroni": syklotroni, "ilmakiila": ilmakiila}
+FIGURES = {"induktio": induktio, "polarisaattorit": polarisaattorit, "kuitu": kuitu, "syklotroni": syklotroni,
+           "polarisaattorit-ratkaisu": lambda: polarisaattorit(True), "ilmakiila": ilmakiila}
 if __name__ == "__main__":
     for k, fn in FIGURES.items():
         (HERE / f"{k}.svg").write_text(fn() + "\n"); print(k)

@@ -10,9 +10,9 @@ Ei liitetty sivuille. Opettajan hyväksyntä puuttuu. Kontaktiarkki: `kontaktiar
 
 NYT: (ei lausetta)
 
-UUSI: ”Kuvassa on valokennon kytkentä ja periaatekuvaaja virrasta jännitteen funktiona kahdella valoteholla.”
+UUSI: ”Kuvassa on valokennon kytkentä ja periaatekuvaaja virrasta jännitteen funktiona samataajuisella valolla kahdella valoteholla.”
 
-**Vaihtoteksti:** Ylhäällä valokenno: valo irrottaa katodista elektroneja, jotka lentävät anodille. Ulkoisessa piirissä on virtamittari ja säädettävä jännitelähde, jonka plusnapa on katodin puolella ja miinusnapa anodin puolella, joten jännite hidastaa elektroneja. Alhaalla periaatekuvaaja virrasta I jännitteen U funktiona kahdella valoteholla. Kirkkaammalla valolla virta on kaksinkertainen, mutta kumpikin käyrä päättyy nollaan samassa kohdassa U = −U_s eli pysäytysjännitteellä.
+**Vaihtoteksti:** Ylhäällä valokenno: valo irrottaa katodista elektroneja, jotka lentävät anodille. Ulkoisessa piirissä on virtamittari ja säädettävä jännitelähde, jonka plusnapa on katodin puolella ja miinusnapa anodin puolella, joten jännite hidastaa elektroneja. Alhaalla periaatekuvaaja virrasta I jännitteen U funktiona samataajuisella valolla kahdella valoteholla. Kirkkaammalla valolla virta on kaksinkertainen, mutta kumpikin käyrä päättyy nollaan samassa kohdassa U = −U_s eli pysäytysjännitteellä. Kiihdyttävällä puolella lähteen navat on vaihdettu.
 
 **Nimiöt:** $\text{valo}$ · $\text{katodi}$ · $\text{anodi}$ · $e^-$ · $\text{A}$ · $+$ · $-$ · $\text{säädettävä jännite}\ U$ · $\text{virta}\ I$ · $U$ · $I$ · $-U_\text{s}$ · $0$ · $\text{kirkas valo}$ · $\text{himmeä valo}$ · $\text{hidastava}$ · $\text{kiihdyttävä}$ · $\text{sama}\ -U_\text{s}$
 
@@ -32,7 +32,7 @@ UUSI: ”Kuvassa näkyy, mitä kussakin vuorovaikutuksessa tulee sisään ja mit
 
 **Vaihtoteksti:** Kolme tapaa, joilla fotoni vuorovaikuttaa aineen kanssa, allekkain; periaatekuvat. Valosähköisessä absorptiossa fotoni tulee atomin elektroniin, häviää kokonaan, ja elektroni lähtee. Comptonin sironnassa fotoni tulee elektroniin, elektroni lähtee yhteen suuntaan ja pienempienerginen, pidempiaaltoinen fotoni toiseen. Parinmuodostuksessa fotoni tulee ytimen lähelle ja muuttuu elektroniksi ja positroniksi; fotonin energian on oltava vähintään 1,022 MeV.
 
-**Nimiöt:** $\text{Valosähköinen absorptio}$ · $\text{fotoni}$ · $e^-$ · $\text{fotoni häviää}$ · $\text{Comptonin sironta}$ · $\text{heikompi fotoni}$ · $\text{Parinmuodostus}$ · $e^+$ · $\text{ydin}$ · $E \geq 2 m_\text{e} c^2 = 1{,}022\,\text{MeV}$
+**Nimiöt:** $\text{Valosähköinen absorptio}$ · $\text{fotoni}$ · $e^-$ · $\text{fotoni häviää}$ · $\text{Comptonin sironta}$ · $\text{pienempienerginen fotoni}$ · $\text{Parinmuodostus}$ · $e^+$ · $\text{ydin}$ · $E \geq 2 m_\text{e} c^2 = 1{,}022\,\text{MeV}$
 
 **Huom:** Periaatekuva; liikemäärän säilyminen näkyy Comptonissa ja parinmuodostuksessa hiukkasten suunnissa. Parinmuodostus tapahtuu ytimen lähellä.
 
@@ -40,7 +40,7 @@ Kaappaukset: `vuorovaikutukset-360.png`, `vuorovaikutukset-1280.png`.
 
 ## FY8-3 suorat
 
-**Paikka:** koe/solutions.md, fy8-k2 c: kohdan ”Kuvaajan lukeminen” jälkeen.
+**Paikka:** koe/solutions.md, fy8-k2: c-kohdan lopussa ennen d-kohtaa (c:n suorat, d:n akselikohdat).
 
 **Johdantolause:**
 
@@ -50,7 +50,7 @@ Johdantolausetta ei tarvita.
 
 **Nimiöt:** $\text{Mittausalue}$ · $5{,}0$ · $5{,}5$ · $6{,}0$ · $6{,}5$ · $7{,}0$ · $1{,}8$ · $2{,}2$ · $2{,}6$ · $3{,}0$ · $U_\text{k}\ (\text{V})$ · $\text{jyrkin}$ · $\text{loivin}$ · $f\ (10^{14}\,\text{Hz})$ · $\text{Jatkettuina pystyakselille}$ · $2$ · $4$ · $6$ · $1$ · $3$ · $0$ · $+0{,}11\,\text{V}$ · $-0{,}32\,\text{V}$
 
-**Huom:** Suorat ratkaisun pisteiden kautta; kumpikin mahtuu virhepalkkeihin. Leikkaukset −0,32 V ja +0,11 V. Sama kuva tukee loppulukuraportin löydöstä 3 (origo mahtuu väliin); pisteohjetta ei muuteta tässä.
+**Huom:** Suorat ratkaisun pisteiden kautta; kumpikin mahtuu virhepalkkeihin. Leikkaukset −0,32 V ja +0,11 V. Sama kuva tukee loppulukuraportin löydöstä 3 (origo mahtuu väliin); pisteohjetta ei muuteta tässä. OPETTAJAN PÄÄTETTÄVÄ: d-kohdan mallivastaus selittää poikkeaman vain systemaattisella virheellä, vaikka kuvan mukaan origo mahtuu epävarmuuteen.
 
 Kaappaukset: `suorat-360.png`, `suorat-1280.png`.
 
@@ -80,8 +80,8 @@ Johdantolausetta ei tarvita.
 
 **Vaihtoteksti:** Periaatekuva, ei mittakaavassa. Vasemmalla pieni cesium-137-lähde, oikealla GM-putki, jonka vasemmassa päässä on ikkuna. Säteily leviää lähteestä ja osuu ikkunaan. Havaitseminen tapahtuu keskimäärin putken sisällä, tehollisessa havaintokohdassa ikkunan takana. Mittanauha näyttää etäisyyden r lähteestä ikkunaan, etäisyyden d ikkunasta havaintokohtaan ja niiden summan r + d.
 
-**Nimiöt:** $\text{lähde}$ · $\text{ikkuna}$ · $\text{GM-putki}$ · $\text{havaintokohta}$ · $r$ · $d$ · $r + d$
+**Nimiöt:** $\text{lähde}$ · $\text{ikkuna}$ · $\text{GM-putki}$ · $\text{havaintokohta}$ · $\text{ei mittakaavassa}$ · $r$ · $d$ · $r + d$
 
-**Huom:** Periaatekuva; d:n arvoa (b-kohdan vastaus) ei näytetä eikä d ole mittakaavassa.
+**Huom:** Kuva näytetään vasta b-kohdan yhteydessä, koska se paljastaa a-kohdan päätelmän. Periaatekuva; d:n arvoa (b-kohdan vastaus) ei näytetä eikä d ole mittakaavassa.
 
 Kaappaukset: `gm-putki-360.png`, `gm-putki-1280.png`.

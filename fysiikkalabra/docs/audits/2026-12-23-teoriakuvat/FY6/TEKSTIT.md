@@ -4,7 +4,7 @@ Ei liitetty sivuille. Opettajan hyväksyntä puuttuu. Kontaktiarkki: `kontaktiar
 
 ## FY6-1 ominaiskayrat
 
-**Paikka:** fy6-3/lesson.md, ### Ominaiskäyrä: kuvan `curves` jälkeen, ennen seuraavaa otsikkoa.
+**Paikka:** fy6-4/lesson.md, ## Kaava: Vastusten kokonaisresistanssi: sarjaankytkennän jännitteiden summaa (U = U₁ + U₂) käsittelevän kappaleen jälkeen (ei lukuun 3, koska sarjaankytkentä opetetaan vasta luvussa 4).
 
 **Johdantolause:**
 
@@ -26,9 +26,9 @@ Kaappaukset: `ominaiskayrat-360.png`, `ominaiskayrat-1280.png`.
 
 **Johdantolause:**
 
-NYT: ”Kun kaikki varaukset ovat samalla suoralla, samansuuntaiset voimat lasketaan yhteen ja vastakkaissuuntaiset vähennetään toisistaan.”
+NYT: (ei lausetta; nykyinen sääntölause säilyy ennallaan)
 
-UUSI: ”Kuvassa keskimmäiseen varaukseen vaikuttavat voimat ovat ensin vastakkaissuuntaiset ja sitten samansuuntaiset.”
+UUSI: ”Kuvassa keskimmäiseen varaukseen vaikuttavat voimat ovat ylemmässä tilanteessa vastakkaissuuntaiset ja alemmassa samansuuntaiset.”
 
 **Vaihtoteksti:** Kaksi tilannetta, voimanuolet mittakaavassa. Kummassakin kolme varausta on suoralla yhtä etäällä toisistaan: vasemmalla +2q, keskellä tarkasteltava varaus +q ja oikealla kolmas varaus. Ylemmässä kolmas varaus on +q: vasemman varauksen voima F1 osoittaa oikealle ja oikean voima F2 vasemmalle. F1 on kaksi kertaa niin pitkä kuin F2, ja niiden summa F osoittaa oikealle ja on yhtä pitkä kuin F2. Alemmassa kolmas varaus on −q: molemmat voimat osoittavat oikealle, ja summa F on niiden pituuksien summa.
 
@@ -46,7 +46,7 @@ Kaappaukset: `kolme-varausta-360.png`, `kolme-varausta-1280.png`.
 
 NYT: (ei lausetta)
 
-UUSI: ”Kuvassa on tämän piirimallin lataus ilman ohjauselektroniikkaa, kun akun lähdejännite kasvaa tasaisesti siirtyneen varauksen mukana.”
+UUSI: ”Kuvassa on tämän piirimallin lataus ilman ohjauselektroniikkaa, kun $R + R_\text{s} = 0{,}50\,\Omega$ ja akun lähdejännite kasvaa tasaisesti siirtyneen varauksen mukana.”
 
 **Vaihtoteksti:** Kaksi kuvaajaa mittakaavassa, yhteinen aika-akseli tunteina; yksinkertaistettu piirimalli ilman ohjauselektroniikkaa. Ylempi: laturin jännite 4,5 volttia on vaakaviiva. Akun lähdejännite E kasvaa 3,40 voltista 4,20 volttiin yhä hitaammin noin 1,6 tunnin aikana. Viivojen väli eli virtaa ajava jännite pienenee 1,1 voltista 0,3 volttiin. Alempi: latausvirta I pienenee samalla 2,2 ampeerista 0,6 ampeeriin.
 

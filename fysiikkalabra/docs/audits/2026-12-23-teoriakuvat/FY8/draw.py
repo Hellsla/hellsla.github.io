@@ -50,9 +50,9 @@ def pysaytys():
     """Valokenno vastajännitteellä ja (U, I)-kuvaaja kahdella valoteholla: sama −U_s, virta verrannollinen tehoon."""
     f = Fig("tk8-pysaytys", 800, "Ylhäällä valokenno: valo irrottaa katodista elektroneja, jotka lentävät anodille. Ulkoisessa "
             "piirissä on virtamittari ja säädettävä jännitelähde, jonka plusnapa on katodin puolella ja miinusnapa anodin "
-            "puolella, joten jännite hidastaa elektroneja. Alhaalla periaatekuvaaja virrasta I jännitteen U funktiona kahdella "
+            "puolella, joten jännite hidastaa elektroneja. Alhaalla periaatekuvaaja virrasta I jännitteen U funktiona samataajuisella valolla kahdella "
             "valoteholla. Kirkkaammalla valolla virta on kaksinkertainen, mutta kumpikin käyrä päättyy nollaan samassa "
-            "kohdassa U = −U_s eli pysäytysjännitteellä.")
+            "kohdassa U = −U_s eli pysäytysjännitteellä. Kiihdyttävällä puolella lähteen navat on vaihdettu.")
     # valokenno
     f.add(f'<ellipse cx="300" cy="140" rx="190" ry="78" fill="{GLASS}" stroke="{IRON}" stroke-width="3"/>')
     f.rect(160, 92, 16, 96, ALUMINIUM, INK, 2.5, 4)     # katodi
@@ -85,14 +85,14 @@ def pysaytys():
     def I(u, m):
         t = (u + 1) / 2.0
         return 0.0 if t <= 0 else m * (1 - (1 - min(t, 1)) ** 2)
-    for m, col in ((2.0, HEAT), (1.0, COLD)):
-        add_poly(f, [(X(-1 + i * 3 / 150), Y(I(-1 + i * 3 / 150, m))) for i in range(151)], col, 4)
+    for m, w in ((2.0, 6), (1.0, 2.5)):              # yksi väri: sama taajuus, eri teho
+        add_poly(f, [(X(-1 + i * 3 / 150), Y(I(-1 + i * 3 / 150, m))) for i in range(151)], HEAT, w)
     f.circle(X(-1), Y(0), 7, INK, WHITE, 2)
     f.line(X(-1), 720, X(-1), 732, INK, 2.5)
     f.tex(X(-1), 752, r"-U_\text{s}", "middle")
     f.tex(312, 746, "0", "start")
-    f.tex(X(1.9), Y(2) - 24, r"\text{kirkas valo}", "end", HEAT)
-    f.tex(X(1.9), Y(1) - 24, r"\text{himmeä valo}", "end", COLD)
+    f.tex(X(1.9), Y(2) - 24, r"\text{kirkas valo}", "end", INK)
+    f.tex(X(1.9), Y(1) - 24, r"\text{himmeä valo}", "end", INK)
     f.tex(40, 752, r"\text{hidastava}", "start", MUTED)
     f.tex(560, 752, r"\text{kiihdyttävä}", "end", MUTED)
     f.tex(40, 640, r"\text{sama}\ -U_\text{s}", "start")
@@ -112,9 +112,9 @@ def vuorovaikutukset():
 
     title(20, r"\text{Valosähköinen absorptio}")
     f.circle(300, 122, 58, "#f0f1f3", IRON, 2); nucleus(f, 300, 122)
-    photon(f, 24, 122, 255, 122, HEAT)
+    photon(f, 24, 84, 328, 84, HEAT)
     particle(f, 344, 84, "-"); f.arrow(358, 72, 460, 30 + 8, COLD, 4, 15)
-    f.tex(24, 92, r"\text{fotoni}", "start", HEAT)
+    f.tex(24, 56, r"\text{fotoni}", "start", HEAT)
     f.tex(470, 50, r"e^-", "start", COLD)
     f.tex(400, 158, r"\text{fotoni häviää}", "start", MUTED)
     f.line(12, 208, 588, 208, RULE, 1.5, "6 6")
@@ -126,7 +126,7 @@ def vuorovaikutukset():
     photon(f, 310, 328, 480, 260, HEAT, 38)
     f.tex(24, 310, r"\text{fotoni}", "start", HEAT)
     f.tex(438, 420, r"e^-", "start", COLD)
-    f.tex(590, 236, r"\text{heikompi fotoni}", "end", HEAT)
+    f.tex(590, 236, r"\text{pienempienerginen fotoni}", "end", HEAT)
     f.line(12, 448, 588, 448, RULE, 1.5, "6 6")
 
     title(476, r"\text{Parinmuodostus}")
@@ -225,7 +225,7 @@ def liikemaarat():
 
 def gm_putki():
     """fy8-s3 b: etäisyys r lähteestä ikkunaan, d ikkunasta teholliseen havaintokohtaan. d:n arvoa ei näytetä."""
-    f = Fig("tk8-gm", 350, "Periaatekuva, ei mittakaavassa. Vasemmalla pieni cesium-137-lähde, oikealla GM-putki, jonka "
+    f = Fig("tk8-gm", 368, "Periaatekuva, ei mittakaavassa. Vasemmalla pieni cesium-137-lähde, oikealla GM-putki, jonka "
             "vasemmassa päässä on ikkuna. Säteily leviää lähteestä ja osuu ikkunaan. Havaitseminen tapahtuu keskimäärin "
             "putken sisällä, tehollisessa havaintokohdassa ikkunan takana. Mittanauha näyttää etäisyyden r lähteestä ikkunaan, "
             "etäisyyden d ikkunasta havaintokohtaan ja niiden summan r + d.")
@@ -234,7 +234,7 @@ def gm_putki():
         k = 1.0
         x1, y1 = sx + (wx - sx) * k, y + dy * .9
         ang = math.atan2(y1 - y, x1 - sx)
-        f.arrow(sx + 26 * math.cos(ang), y + 26 * math.sin(ang), sx + 180 * math.cos(ang), y + 180 * math.sin(ang), HEAT, 2.5, 12)
+        f.arrow(sx + 26 * math.cos(ang), y + 26 * math.sin(ang), sx + 232 * math.cos(ang), y + 232 * math.sin(ang), HEAT, 2.5, 12)
     f.circle(sx, y, 20, "#ffe3c4", HEAT, 3); f.circle(sx, y, 6, HOT)
     f.rect(wx, y - 62, 240, 124, "#e9ecef", INK, 3, 10)
     f.line(wx, y - 56, wx, y + 56, COLD, 8)
@@ -249,6 +249,7 @@ def gm_putki():
         f.line(x1, yy, x2, yy, col, 2.5)
         for x in (x1, x2): f.line(x, yy - 9, x, yy + 9, col, 2.5)
         f.tex((x1 + x2) / 2, yy - 18, lab, "middle", col)
+    f.tex(590, 346, r"\text{ei mittakaavassa}", "end", MUTED)
     for x in (sx, wx, ex): f.line(x, y + 24 if x != wx else y + 62, x, 318 if x != wx else 250, MUTED, 1.5, "5 5")
     dim(sx, wx, 248, "r"); dim(wx, ex, 248, "d", CURRENT)
     dim(sx, ex, 316, r"r + d", CURRENT)
