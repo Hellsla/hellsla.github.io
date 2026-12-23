@@ -2,7 +2,7 @@
 
 > **Tutkimuskysymys:** Kuinka suuri osa putoavan veden energiasta muuttuu pienoisvoimalaitoksessa sähköksi, ja miten hyötysuhde riippuu käyttötilanteesta?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion työpöydän vieressä on korkea teline, jonka päällä on vesisäiliö. Säiliön pohjasta lähtee letku alas pienen vesiturbiinin luo. Turbiinin akselilla on generaattori, josta johdot kulkevat kuormavastukselle ja kahdelle yleismittarille, joiden näytöt ovat tyhjät. Turbiinin läpi kulkenut vesi valuu ämpäriin, joka on vaa&#x27;an päällä. Pöydällä on sekuntikello ja kuivausliina." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion työpöydän vieressä on korkea teline, jonka päällä on vesisäiliö. Säiliön pohjasta lähtee letku alas pienen vesiturbiinin luo. Turbiinin akselilla on generaattori, josta johto kulkee virtamittarin kautta kuormavastukselle ja sieltä takaisin generaattoriin. Jännitemittari on kytketty vastuksen rinnalle. Molempien yleismittarien näytöt ovat tyhjät. Turbiinin läpi kulkenut vesi valuu ämpäriin, joka on vaa&#x27;an päällä. Pöydällä on sekuntikello ja kuivausliina." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy10/fy10-vesivoima-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

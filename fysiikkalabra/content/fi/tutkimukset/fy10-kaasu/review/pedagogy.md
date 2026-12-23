@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 38c3c6b32491f083
+CONTENT-HASH: 2ec9a6f895f3a0af
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-- Setup figure shows no stand or clamp for the submerged flask although the text requires one (carried over from the previous report; figure unchanged, teacher decides).
+- Figure `setup` (also in the old picture): the `vesihaude` label overlaps the bottom of the flask outline; move it clear (teacher decides with the draft).
 
 ## Checked (delta, 2026-12-23)
 
-Delta to origin/main and the newest help-link edit at the analysis text; stand, equipment and syringe-series wording agree.
+Redrawn `setup` (asset and before/after picture viewed): stand and clamp hold the flask by the neck above the water; aria-label, text and equipment list agree. This resolves the earlier stand item. Draft picture awaits the teacher.

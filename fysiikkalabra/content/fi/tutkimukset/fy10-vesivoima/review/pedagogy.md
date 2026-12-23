@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 51cbc644090175ea
+CONTENT-HASH: 359cc697d13135ad
 
 ## Blocking
 
@@ -11,4 +11,4 @@ None.
 
 ## Checked (delta, 2026-12-23)
 
-Newest edits (nozzle wording, separate paragraph, five values of the varied quantity) read with the whole box.
+Redrawn `hero` (asset and before/after picture viewed): one loop generator, ammeter, load, generator; voltmeter across the load. Aria-label and the page's connection instructions agree. Draft picture awaits the teacher.

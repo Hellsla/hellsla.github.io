@@ -99,7 +99,8 @@ def setup():
     bath with a pressure sensor outside the bath and a temperature probe in the water."""
     f = Fig("fy10k-setup", 470, "Kaaviokuva kahdesta mittausjärjestelystä. Ylhäällä mäntäruisku, jonka tilavuus V "
             "luetaan ruiskun asteikolta, on liitetty lyhyellä letkulla paineanturiin, joka mittaa paineen p. Alhaalla "
-            "lasikolvi on upotettu vesihauteeseen. Kolvin tulpasta lähtee lyhyt letku hauteen ulkopuolella olevaan "
+            "lasikolvi on upotettu vesihauteeseen, ja statiivin koura pitää sitä kaulasta kiinni, jotta se ei nouse pintaan. "
+            "Kolvin tulpasta lähtee lyhyt letku hauteen ulkopuolella olevaan "
             "paineanturiin, joka mittaa paineen p. Hauteessa kolvin vieressä on lämpötila-anturi, joka mittaa "
             "hauteen lämpötilan theta.")
     # top: syringe and sensor
@@ -114,7 +115,7 @@ def setup():
     f.line(20, 176, 580, 176, RULE_LIGHT, 2)
     # bottom: water bath, flask, sensors
     water = grad(f, "fy10ks-water", WATER_LIGHT, WATER)
-    beaker(f, 70, 250, 280, 450, 280, water)
+    beaker(f, 75, 271, 274, 450, 282, water)
     flask(f, 180, 370, 58, 240)
     f.path("M180,224 V212 Q180,200 192,200 H478 Q498,200 498,220 V226", stroke=INK, w=7)
     sensor(f, 450, 226)
@@ -126,6 +127,11 @@ def setup():
     f.tex(372, 362, r"\theta", "start")
     f.tex(372, 396, r"\text{lämpötila-anturi}", "start", MUTED)
     f.tex(210, 432, r"\text{vesihaude}", "middle", WHITE)
+    # the stand beside the bath: its clamp holds the flask by the neck, above the rim, so the flask cannot float up
+    f.rect(44, 222, 7, 218, ALUMINIUM, INK, 2, rx=2); f.rect(25, 440, 45, 9, IRON, INK, 2, rx=2)
+    f.rect(51, 256, 112, 6, ALUMINIUM, INK, 2); f.rect(40, 252, 16, 14, IRON, INK, 2, rx=2)
+    f.rect(163, 253, 40, 13, IRON, INK, 2, rx=3)
+    f.tex(20, 202, r"\text{statiivi}", "start", MUTED)
     return f.svg()
 
 
