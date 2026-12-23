@@ -1,0 +1,98 @@
+{
+ "title": "Tasavirtapiirit ja sähköenergia",
+ "calc": {"Rp": "10*15/(10+15)", "R": "4+10*15/(10+15)", "I": "18/(4+10*15/(10+15))", "Up": "18/(4+10*15/(10+15))*10*15/(10+15)", "I2": "18/(4+10*15/(10+15))*10*15/(10+15)/10"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-tasavirta/hero", "keys": ["Virta, jännite ja resistanssi", "Kytkennät ja Kirchhoffin lait", "Teho, energia ja lähteet"],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Kytkin suljetaan. Miten lamppu $\\text{L}_1$ muuttuu?", "cols": "c46",
+   "left": [{"p": "Lähde on ihanteellinen, eli sen napajännite pysyy samana.", "f": false},
+     {"options": [{"text": "Kirkastuu"}, {"text": "Himmenee"}, {"text": "Ei muutu"}], "f": false},
+     {"p": "**Ei muutu:** $\\text{L}_1$:n yli on edelleen sama jännite. Lähteen antama virta kuitenkin kasvaa."}],
+   "right": [{"fig": "kalvo/kytkin", "f": false}],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta."},
+
+  {"type": "muistiinpano", "id": "suureet", "title": "Virta, jännite, resistanssi", "cols": "c46",
+   "left": [{"math": "I = \\frac{\\Delta Q}{\\Delta t}", "main": true},
+     {"math": "U = RI, \\quad R = \\rho\\,\\frac{\\ell}{A}", "main": true, "f": "k"},
+     {"symbols": [["$I$", "virta ($\\text{A}$)"], ["$U$", "jännite ($\\text{V}$)"], ["$R$", "resistanssi ($\\Omega$)"], ["$\\rho$", "resistiivisyys ($\\Omega\\cdot\\text{m}$)"]], "f": "k"},
+     {"p": "Virtamittari kytketään **sarjaan**, jännitemittari **rinnan**."}],
+   "right": [{"fig": "kalvo/mittarit", "f": false}]},
+
+  {"type": "muistiinpano", "id": "kytkennat", "title": "Kytkennät ja Kirchhoffin lait", "cols": "c46",
+   "left": [{"h": "Sarjassa", "f": false},
+     {"math": "R = R_1 + R_2 + \\ldots", "f": false},
+     {"h": "Rinnan"},
+     {"math": "\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\ldots", "f": "r"},
+     {"h": "Kirchhoffin lait"},
+     {"math": "\\Sigma I_\\text{t} = \\Sigma I_\\text{l}", "main": true, "f": "l"},
+     {"math": "\\Sigma \\Delta V = 0", "main": true, "f": "l"}],
+   "right": [{"fig": "kalvo/kytkennat", "f": false}]},
+
+  {"type": "teoria", "id": "teho", "title": "Teho ja energia", "cols": "c46",
+   "left": [{"math": "P = UI = RI^2 = \\frac{U^2}{R}", "main": true, "f": false},
+     {"p": "Muodot $RI^2$ ja $\\tfrac{U^2}{R}$ pätevät vain vastukselle."},
+     {"math": "W = P\\,\\Delta t"},
+     {"math": "1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}"},
+     {"p": "**Sarjassa** suurempi $R$ saa suuremman tehon, **rinnan** pienempi."}],
+   "right": [{"fig": "kalvo/mokki", "f": false}]},
+
+  {"type": "teoria", "id": "paristo", "title": "Paristo ja akku", "cols": "c46",
+   "left": [{"p": "Malli: lähdejännite $E$ ja sisäinen resistanssi $R_\\text{s}$ sarjassa.", "f": false},
+     {"math": "U = E - R_\\text{s}I", "main": true},
+     {"math": "I = \\frac{E}{R + R_\\text{s}}", "main": true},
+     {"p": "$(I, U)$-suora: pystyakselilla $E$, kulmakerroin $-R_\\text{s}$."},
+     {"p": "Akun energia on $W = UQ$. $\\text{Ah}$ on varauksen yksikkö."}],
+   "right": [{"fig": "fy9-tasavirta/napa", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Ensin kytkentä: mitä on sarjassa ja mitä rinnan. Sen jälkeen lait."},
+
+  {"type": "pohdi", "id": "virhe-virta", "title": "Virhe 1: virta ei kulu", "cols": "c46",
+   "left": [{"p": "Mittari $\\text{A}_1$ näyttää $0{,}30\\,\\text{A}$. Mitä $\\text{A}_2$ näyttää lampun jälkeen?", "f": false},
+     {"p": "**Saman virran**, $0{,}30\\,\\text{A}$.", "f": "x"},
+     {"p": "Lampussa muuttuu **energia**, ei virta."}],
+   "right": [{"fig": "kalvo/virta", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-jannite", "title": "Virhe 2: koko jännite ei ole yhden vastuksen yli", "cols": "c46",
+   "left": [{"p": "Kuinka suuri jännite on $40\\,\\Omega$:n vastuksen yli?", "f": false},
+     {"p": "**$8{,}0\\,\\text{V}$**, ei $12\\,\\text{V}$.", "f": "x"},
+     {"p": "Laske ensin virta: $I = \\tfrac{12\\,\\text{V}}{60\\,\\Omega} = 0{,}20\\,\\text{A}$, sitten $U_2 = R_2 I$."}],
+   "right": [{"fig": "kalvo/jannite", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-lamppu", "title": "Virhe 3: hehkulamppu ja Ohmin laki", "cols": "c46",
+   "left": [{"p": "Miksi lampun käyrä ei ole suora?", "f": false},
+     {"p": "**Lanka kuumenee**, ja sen resistanssi kasvaa."},
+     {"p": "Lampun resistanssi lasketaan kussakin kohdassa erikseen: $R = \\tfrac{U}{I}$."}],
+   "right": [{"fig": "kalvo/lamppu", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Kolme vastusta", "cols": "c46",
+   "left": [{"p": "Lähteen napajännite on $18\\,\\text{V}$. Vastus $4{,}0\\,\\Omega$ on sarjassa, ja sen jälkeen vastukset $10\\,\\Omega$ ja $15\\,\\Omega$ ovat rinnan.", "f": false},
+     {"p": "**a)** Kuinka suuri virta lähtee lähteestä?", "f": false},
+     {"p": "**b)** Kuinka suuri virta kulkee $10\\,\\Omega$:n vastuksessa?", "f": false}],
+   "right": [{"fig": "kalvo/esim", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: kolme vastusta", "cols": "c64",
+   "left": [{"h": "a) Ensin kokonaisresistanssi"},
+     {"math": "\\frac{1}{R_{23}} = \\frac{1}{10\\,\\Omega} + \\frac{1}{15\\,\\Omega} \\ \\Rightarrow \\ R_{23} = {n:Rp:2}\\,\\Omega"},
+     {"math": "R = 4{,}0\\,\\Omega + {n:Rp:2}\\,\\Omega = {n:R:2}\\,\\Omega"},
+     {"math": "I = \\frac{U}{R} = \\frac{18\\,\\text{V}}{{n:R:2}\\,\\Omega} = {n:I:2}\\,\\text{A}", "main": true},
+     {"h": "b) Rinnan on sama jännite"},
+     {"math": "U_{23} = R_{23}I = {n:Up:3}\\,\\text{V}"},
+     {"math": "I_2 = \\frac{U_{23}}{10\\,\\Omega} \\approx {n:I2:2}\\,\\text{A}"},
+     {"answer": "$I = {n:I:2}\\,\\text{A}$ ja $I_2 \\approx {n:I2:2}\\,\\text{A}$"}],
+   "right": [{"fig": "kalvo/esim", "f": false}],
+   "notes": "Järkevyys: 10 Ω:n haaraan menee suurempi osa virrasta kuin 15 Ω:n haaraan."},
+
+  {"type": "pohdi", "id": "mokki", "title": "Miksi mökin akku tyhjenee niin eri tahtiin?", "cols": "c46",
+   "left": [{"p": "$12\\,\\text{V}$:n akku on $100\\,\\text{Ah}$. Pelkillä valoilla se riittää yli viikon, kylmälaukun kanssa noin vuorokauden. Miksi?", "f": false},
+     {"p": "Laitteet ovat **rinnan**, joten virrat lasketaan yhteen: $0{,}50\\,\\text{A} + 4{,}0\\,\\text{A} = 4{,}5\\,\\text{A}$."},
+     {"p": "Aika on $t = \\tfrac{Q}{I}$: pelkillä valoilla $200\\,\\text{h}$, molemmilla noin $22\\,\\text{h}$."}],
+   "right": [{"fig": "kalvo/mokki", "f": false}]},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["Selvitä ensin **kytkentä**.", "**Sarjassa** sama virta, **rinnan** sama jännite.", "Virta ei kulu, energia muuttuu.", "$P = UI$ pätee aina.", "Napajännite laskee, kun virta kasvaa."]}],
+   "right": [{"fig": "kalvo/kytkennat", "f": false}]}
+ ]
+}

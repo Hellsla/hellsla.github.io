@@ -1,0 +1,17 @@
+{
+ "vastukset sarjassa": "resistors in series",
+ "vastukset rinnan": "resistors in parallel",
+ "useita haaroja tai silmukoita": "several branches or loops",
+ "johtimen mitat ja aine": "size and material of a wire",
+ "teho, aika, hinta": "power, time, price",
+ "paristo, napajännite laskee": "battery, terminal voltage falls",
+ "akun kapasiteetti Ah": "battery capacity in Ah",
+ "sama ": "same ",
+ "Kirchhoffin lait": "Kirchhoff's laws",
+ "sarjassa: sama ": "series: same ",
+ "rinnan: sama ": "parallel: same ",
+ "lamppu": "lamp",
+ "vastus": "resistor",
+ "valot ": "lights ",
+ "laukku ": "cool box "
+}
