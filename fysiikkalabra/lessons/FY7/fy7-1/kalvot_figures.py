@@ -65,8 +65,9 @@ def nail():
     f.path("M300,153 L330,142 H535 V118 H565 V188 H535 V164 H330 Z", ALUMINIUM, INK, 3)
     f.tex(336, 108, r"\text{S}", "middle")
     f.tex(505, 108, r"\text{N}", "middle")
-    f.arrow(440, 225, 320, 225, FORCE, 8, 26)
-    f.tex(460, 250, r"\overline{F}", "start", FORCE, 44)
+    f.arrow(440, 153, 262, 153, FORCE, 8, 26)  # the force starts on the body it acts on: the nail
+    f.circle(440, 153, 7, FORCE)
+    f.tex(400, 215, r"\overline{F}", "start", FORCE, 44)
     return crop(f.svg(), 8, 66, 572, 214)
 
 
