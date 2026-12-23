@@ -4,6 +4,7 @@ are the page figures' own (figures.py)."""
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, SAND_LIGHT, IRON, GLASS, COLD_LIGHT, WATER, WATER_LIGHT, METAL_EDGE, n
 from fbd import FBD, ground, FORCE
 from herolib import grad
@@ -26,7 +27,7 @@ def suunta():
     """The page's figure with more room between the word and the condition on the right, and no label broken in two."""
     svg = page.suunta()
     for word in ("venytetty", "lepopituus", "puristettu"):
-        m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\text\{%s\})' % word, svg)
+        m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\text\{%s\})' % re.escape(figlib.TEXTS.get(word, word)), svg)
         assert m, word
         svg = svg[:m.start(1)] + f"{float(m[1]) - 10:g}" + svg[m.end(1):]
     for cond in ("x &gt; 0", "x = 0", "x &lt; 0", "x > 0", "x < 0"):
@@ -49,15 +50,21 @@ def pari():
     page.wall(f, 44, 196, 276)
     page.spring(f, 44, 250, y, coils=9, amp=9)
     f.circle(256, y, 6, WHITE, INK, 2.5)
-    f.arrow(256, y, 351, y, FORCE, 4, 18)
-    f.circle(256, y, 4, FORCE)
-    f.tex(307, y - 30, r"\overline{F}_\text{v}", "middle", FORCE)
-    f.tex(160, y + 54, r"\text{käsi vetää jousta}", "middle")
     page.hand(f, 470, y, -1)
-    f.arrow(470, y, 375, y, FORCE, 4, 18)
-    f.circle(470, y, 4, FORCE)
-    f.tex(421, y - 30, r"\overline{F}", "middle", FORCE)
-    f.tex(470, y + 54, r"\text{jousi vetää kättä}", "middle")
+
+    def on_spring():
+        f.arrow(256, y, 351, y, FORCE, 4, 18)
+        f.circle(256, y, 4, FORCE)
+        f.tex(307, y - 30, r"\overline{F}_\text{v}", "middle", FORCE)
+        f.tex(160, y + 54, r"\text{käsi vetää jousta}", "middle")
+
+    def on_hand():
+        f.arrow(470, y, 375, y, FORCE, 4, 18)
+        f.circle(470, y, 4, FORCE)
+        f.tex(421, y - 30, r"\overline{F}", "middle", FORCE)
+        f.tex(470, y + 54, r"\text{jousi vetää kättä}", "middle")
+
+    step(f, "v", on_spring); step(f, "j", on_hand)
     return nowrap(f.svg())
 
 

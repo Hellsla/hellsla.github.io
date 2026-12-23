@@ -5,6 +5,7 @@ import math
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, WATER, GOOD, GLASS, ALUMINIUM, METAL_EDGE, IRON, ICE_EDGE, n
 from fbd import VELOCITY
 
@@ -71,8 +72,8 @@ def law():
 
 def rope_ends():
     svg = _page("koysi")
-    svg = _move(svg, "ennen", dy=-14, every=True)
-    for word in ("kiint", "vapaa"):
+    svg = _move(svg, figlib.TEXTS.get("ennen", "ennen"), dy=-14, every=True)
+    for word in (figlib.TEXTS.get("kiinteä pää", "kiint"), figlib.TEXTS.get("vapaa pää", "vapaa")):
         svg = _move(svg, word, dy=-14)
     return crop(svg, 0, -18, 600, 398)
 
@@ -221,9 +222,11 @@ def _harbour(f, spread):
         front(f, 20, y, 580, y, 5)
     f.arrow(60, 40, 60, 176, VELOCITY, 8, 26)
     f.tex(102, 150, r"\overline{v}", "middle", VELOCITY, 42)
-    if spread:
+    if spread:   # part b's answer: appears with the answer line
+        f.add('<g class="f" data-f="vast">')
         for k, r in enumerate((38, 118)):
             half(f, 300, 232, r, 1 - 0.18 * k, 5)
+        f.add("</g>")
     wall_h(f, 0, 288, 218, 28); wall_h(f, 312, 600, 218, 28)
 
 
@@ -241,7 +244,9 @@ def harbour():
 def harbour_sol():
     f = Fig("kal-harbs", 440, "Aallonmurtaja ylhäältä: aalto leviää kapean aukon takana puoliympyröinä koko altaaseen.", size=36)
     _harbour(f, True)
+    f.add('<g class="f" data-f="vast">')
     f.tex(525, 410, r"b < \lambda", "middle", INK, 40, 140)
+    f.add("</g>")
     f.tex(160, 418, r"\text{ei mittakaavassa}", "middle", INK, 30, 300)
     return f.svg()
 

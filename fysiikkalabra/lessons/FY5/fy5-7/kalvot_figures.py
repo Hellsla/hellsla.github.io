@@ -141,6 +141,9 @@ def ex_setup():
 
 def ex_graph():
     def marks(f, ax):
+        step(f, "x", lambda: answer(f, ax))
+
+    def answer(f, ax):
         x, y = ax.X(0.50), ax.Y(-5.0 * math.sqrt(2) / 2)
         f.line(x, ax.Y(0), x, y, COLD, 2.5, "6 5")
         f.line(ax.X(0), y, x, y, COLD, 2.5, "6 5")
@@ -175,10 +178,16 @@ def sovitus():
 
     def marks(f, ax):
         y = ax.Y(-4.4)
+        step(f, "T", lambda: period(f, ax, y))
+        step(f, "A", lambda: amp(f, ax))
+
+    def period(f, ax, y):
         for t in (0, 3.6):
             f.line(ax.X(t), ax.Y(0), ax.X(t), y - 8, MUTED, 1.5)
         page.darrow(f, ax.X(0), y, ax.X(3.6), y)
         f.tex(ax.X(1.8), y - 4, r"3T = 3{,}6\,\text{s}", "middle", INK, 24, 230, bg=True)
+
+    def amp(f, ax):
         xa = ax.X(3.9) + 20
         f.line(ax.X(3.3), ax.Y(3.0), xa + 8, ax.Y(3.0), MUTED, 1.5, "6 5")
         page.darrow(f, xa, ax.Y(0), xa, ax.Y(3.0))

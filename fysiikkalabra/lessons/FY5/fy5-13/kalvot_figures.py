@@ -4,6 +4,7 @@ import math
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE, GLASS, WATER, WATER_LIGHT, SAND_LIGHT, IRON, ALUMINIUM, n
 
 
@@ -43,7 +44,7 @@ def _row_labels(svg, letter):
 def superpos():
     """The node letters a little lower, clear of the wall's lower end."""
     svg = _row_labels(P.superposition(), "t")
-    svg, k = re.subn(r'(<foreignObject x="[\d.]+" y=")([\d.]+)("(?=[^>]*><div[^>]*>\$\\text\{S\}\$</div>))', lambda m: f"{m[1]}{float(m[2]) + 8:g}{m[3]}", svg)
+    svg, k = re.subn(r'(<foreignObject x="[\d.]+" y=")([\d.]+)("(?=[^>]*><div[^>]*>\$\\text\{%s\}\$</div>))' % figlib.TEXTS.get("S", "S"), lambda m: f"{m[1]}{float(m[2]) + 8:g}{m[3]}", svg)
     assert k == 5, k
     return re.sub(r'viewBox="-28 0 ([\d.]+) ([\d.]+)"', lambda m: f'viewBox="-28 0 {m[1]} {float(m[2]) + 8:g}"', svg, count=1)
 
