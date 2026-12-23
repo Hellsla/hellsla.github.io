@@ -103,7 +103,7 @@
      ],
      "notes": "Kysy: voiko pienellä teholla tehdä suuren työn?"},
 
-    {"type": "esimerkki", "id": "esim", "title": "Jousen venyttäminen", "cols": "c46",
+    {"type": "esimerkki", "pen": false, "id": "esim", "title": "Jousen venyttäminen", "cols": "c46",
      "left": [
        {"p": "Jousta venytetään $20\\,\\text{cm}$. Venyttävä voima kasvaa tasaisesti nollasta $40\\,\\text{N}$:iin.", "f": false},
        {"p": "**a)** Kuinka suuren työn venyttävä voima tekee?", "f": false},
@@ -112,7 +112,7 @@
      "right": [{"fig": "kalvo/spring", "f": false}],
      "notes": "Anna miettiä: miksi $40\\,\\text{N} \\cdot 0{,}20\\,\\text{m}$ ei kelpaa? Teho: työ aikayksikköä kohti, $P = W/t$."},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: jousen venyttäminen", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: jousen venyttäminen", "cols": "c64",
      "left": [
        {"p": "$s = 20\\,\\text{cm} = 0{,}20\\,\\text{m}$, $\\ F_\\text{max} = 40\\,\\text{N}$, $\\ t = 2{,}0\\,\\text{s}$", "f": false},
        {"h": "a) Voima muuttuu: työ on kolmion pinta-ala"},

@@ -334,7 +334,7 @@
    "notes": "Simulaatio sopii tähän."
   },
   {
-   "type": "esimerkki",
+   "type": "esimerkki", "pen": false,
    "id": "esim1",
    "title": "Sukeltaja ja ikkuna",
    "box": "Esimerkki 1",
@@ -361,7 +361,7 @@
    ]
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk1",
    "title": "Ratkaisu: sukeltaja ja ikkuna",
    "box": "Ratkaisu 1",

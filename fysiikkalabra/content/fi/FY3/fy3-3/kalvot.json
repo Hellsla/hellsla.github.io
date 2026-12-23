@@ -319,7 +319,7 @@
    "notes": "Kysy: ovatko hiukkaset levossa lämpötilassa $0\\,{}^\\circ\\text{C}$? Eivät: $0\\,{}^\\circ\\text{C} = 273{,}15\\,\\text{K}$, hiukkaset liikkuvat nopeasti."
   },
   {
-   "type": "esimerkki",
+   "type": "esimerkki", "pen": false,
    "id": "esim",
    "title": "Missä lämpötilassa paine olisi nolla?",
    "box": "Esimerkki",
@@ -350,7 +350,7 @@
    ]
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: nollapaineen lämpötila",
    "cols": "c46",

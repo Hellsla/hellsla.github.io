@@ -320,7 +320,7 @@
    "notes": "Kysy ensin, mitä suoran jyrkkyys tarkoittaa."
   },
   {
-   "type": "esimerkki",
+   "type": "esimerkki", "pen": false,
    "id": "esim1",
    "title": "Tutkimusrobotti",
    "cols": "c64",
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk1",
    "title": "Ratkaisu: tutkimusrobotti",
    "cols": "c64",
