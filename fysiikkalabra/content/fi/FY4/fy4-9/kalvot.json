@@ -337,7 +337,7 @@
    "notes": "Anna oppilaiden valita positiivinen suunta ennen ratkaisua."
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: tennispallo",
    "box": "Ratkaisu 1",

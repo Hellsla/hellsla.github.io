@@ -82,7 +82,7 @@
      "right": [{"fig": "kalvo/air", "f": false}],
      "notes": "Ensin voimakuviot vihkoon, sitten yhtälöt."},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: liuku ilmatyynyradalla", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: liuku ilmatyynyradalla", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
        {"p": "Ei kitkaa eikä ilmanvastusta: liu'ulle $\\qf{T} = m_1 \\qa{a}$, punnukselle $m_2 g - \\qf{T} = m_2 \\qa{a}$.", "f": false},
        {"h": "a) Lasketaan yhteen"},

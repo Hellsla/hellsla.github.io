@@ -99,7 +99,7 @@
      ],
      "right": [{"fig": "kalvo/jogger-read", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: hölkkääjä", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: hölkkääjä", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
        {"p": "Tasainen liike: $(t, x)$-kuvaaja on suora, ja nopeus on sen kulmakerroin.", "f": false},
        {"h": "a) Nopeus"},

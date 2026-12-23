@@ -88,7 +88,7 @@
      "right": [{"fig": "kalvo/ex", "f": false}],
      "notes": "Anna 5 min itse: ensin voimat, sitten akselit, vasta sitten yhtälöt."},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: laatikko lastaussillalla", "box": "Ratkaisu", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: laatikko lastaussillalla", "box": "Ratkaisu", "cols": "c64",
      "left": [
        {"h": "a) Voimakuvio ja akselit", "f": "a"},
        {"p": "$x$ rinnettä alas, $y$ pinnasta ulos.", "f": "a"},

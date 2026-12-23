@@ -96,7 +96,7 @@
      "right": [{"fig": "kalvo/scene", "f": false}],
      "notes": "Anna 5 min itse. Ensin origo ja positiivinen suunta, sitten kummankin paikkafunktio."},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: ohitus", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: ohitus", "cols": "c64",
      "left": [
        {"p": "Origo viivalla, suunta kulkusuuntaan.", "f": false},
        {"h": "a) Paikat ovat samat, positiivinen juuri"},

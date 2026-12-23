@@ -322,7 +322,7 @@
    "notes": "Voimakuvio ensin itse vihkoon, sitten ratkaisu."
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk1",
    "title": "Ratkaisu: pulkan veto",
    "box": "Ratkaisu 1",

@@ -101,7 +101,7 @@
      ],
      "right": [{"fig": "fy4-3/kone", "crop": "30 100 252 160", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: matkustajakone", "box": "Ratkaisu", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: matkustajakone", "box": "Ratkaisu", "cols": "c64",
      "left": [
        {"p": "**III laki:** kaasut työntävät kutakin moottoria eteenpäin: $\\qf{F_1} = 48\\,\\text{kN}$."},
        {"p": "**I laki:** nopeus on vakio, joten $\\Sigma\\qf{\\overline{F}} = \\overline{0}$."},

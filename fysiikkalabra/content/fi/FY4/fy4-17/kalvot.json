@@ -76,7 +76,7 @@
      ],
      "right": [{"fig": "kalvo/cube", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: kelluva puukuutio", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: kelluva puukuutio", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
        {"h": "a) Levossa, vain paino ja noste"},
        {"math": "\\rho g V_\\text{syrj} = mg \\Rightarrow V_\\text{syrj} = \\frac{m}{\\rho}"},

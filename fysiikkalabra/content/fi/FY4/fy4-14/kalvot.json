@@ -12,7 +12,10 @@
        {"options": [{"fig": "fy4-14/pred-line"}, {"fig": "fy4-14/pred-peak"}, {"fig": "fy4-14/pred-levels", "right": true}, {"fig": "fy4-14/pred-flat"}], "f": false},
        {"p": "**C:** nopeus kasvaa yhä hitaammin ja asettuu vakioksi."}
      ],
-     "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta. Testaa sitten luvun sivun simulaatiolla."},
+     "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta. Testaa sitten seuraavalla kalvolla."},
+
+    {"type": "kokeile", "id": "testaa-hyppy", "title": "Testaa: hyppy koneesta", "poster": "kalvo/poster",
+     "notes": "Käynnistä. Kysy ennuste ennen kuin kuvaaja piirtyy loppuun."},
 
     {"type": "muistiinpano", "id": "ilmanvastus", "title": "Väliaineen vastus: ilmanvastus", "cols": "c46",
      "left": [
@@ -109,7 +112,7 @@
      "right": [{"fig": "kalvo/ex-scene", "f": false}],
      "notes": "Anna oppilaiden piirtää ensin voimakuvio itse."},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: varjo avautuu", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: varjo avautuu", "cols": "c64",
      "left": [
        {"p": "$\\qf{F_\\text{v}} = 2{,}40\\,\\text{kN} = 2400\\,\\text{N}$. Vain paino ja ilmanvastus; suunta alas on positiivinen.", "f": false},
        {"h": "a) Newtonin II laki"},
@@ -121,6 +124,9 @@
      ],
      "right": [{"fig": "kalvo/ex-fbd", "f": false}],
      "notes": "Järkevyys: $F_\\text{v}$ on noin ${n:ex-ratio:2}$ kertaa paino, joten kiihtyvyys on noin kaksi kertaa $g$ ylöspäin."},
+
+    {"type": "kokeile", "id": "testaa-varjo", "title": "Testaa: varjo aukeaa", "poster": "kalvo/poster-chute",
+     "notes": "Avaa varjo simulaatiossa. Kysy: mihin kokonaisvoima osoittaa heti avaamisen jälkeen?"},
 
     {"type": "pohdi", "id": "video", "title": "Nouseeko hyppääjä, kun varjo aukeaa?",
      "left": [

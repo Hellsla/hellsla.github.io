@@ -108,7 +108,7 @@
      "right": [{"fig": "kalvo/scene", "f": false}],
      "notes": "Anna 7 min itse: voimakuvio, työkalun valinta, symbolinen ratkaisu."},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: pulkka rinteessä", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: pulkka rinteessä", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
        {"h": "a) Voimakuvio: tukivoima ei tee työtä"},
        {"math": "\\qf{N} = mg\\cos\\alpha, \\quad \\qf{F_\\mu} = \\mu mg\\cos\\alpha"},

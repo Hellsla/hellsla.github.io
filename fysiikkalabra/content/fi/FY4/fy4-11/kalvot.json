@@ -212,7 +212,7 @@
    "notes": "Anna 5 minuuttia itse. Ensin yksikkömuunnos, sitten symboliset kaavat."
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk1",
    "title": "Ratkaisu: vilkaisu puhelimeen",
    "box": "Ratkaisu",

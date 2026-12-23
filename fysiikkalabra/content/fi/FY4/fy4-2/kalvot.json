@@ -103,7 +103,7 @@
      ],
      "right": [{"fig": "kalvo/bike", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: pyöräilijä", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: pyöräilijä", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
        {"h": "a) Kiihtyvyys on vakio"},
        {"math": "\\Delta x = \\qv{v_0}\\,t + \\tfrac{1}{2}\\,\\qa{a}\\,t^2", "main": true},

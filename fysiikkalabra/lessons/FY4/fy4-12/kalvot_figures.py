@@ -134,7 +134,7 @@ def scene():
     f.tex(X(16) + 20, 58, r"6{,}0\,\text{m/s}", "middle", COLD, 34, 200)
     f.tex(X(0), 108, r"a = 2{,}0\,\text{m/s}^2", "middle", INK, 32, 270)
     _axis(f, 262, X, [(0, "0"), (16, "16")])
-    f.tex(575, 230, r"x\ (\text{m})", "end")
+    f.tex(575, 296, r"x\ (\text{m})", "end")
     f.circle(X(0), 262, 8, A_COL, WHITE, 2); f.circle(X(16), 262, 8, B_COL, WHITE, 2)
     f.tex(X(0) - 100, 170, r"\text{A}", "middle", A_COL, 36)
     f.tex(X(16) + 80, 170, r"\text{B}", "middle", B_COL, 36)

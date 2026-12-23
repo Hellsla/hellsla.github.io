@@ -117,7 +117,7 @@
      "right": [{"fig": "kalvo/example", "f": false}],
      "notes": "Anna 4 min itse: tunnetut, periaate, kaava, sijoitus."},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: tuulivoimalan teho", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: tuulivoimalan teho", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
        {"p": "$r = 60\\,\\text{m}$, $\\eta = 0{,}45$. Malli: nimellistehoa ei ole saavutettu.", "f": false},
        {"math": "P = \\tfrac12 \\eta\\rho A \\qv{v}^3, \\quad A = \\pi r^2", "main": true},
