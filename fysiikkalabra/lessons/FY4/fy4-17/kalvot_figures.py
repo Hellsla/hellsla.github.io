@@ -108,13 +108,13 @@ def depth():
         f.line(x + 30, 20, x + 30, y, INK, 3)
         f.rect(x, y, 60, 60, ALUMINIUM, INK, 3, 3)
         f.tex(x - 24, y + 30, lab, "middle", INK, 36, 40)
-    for cx, lab in ((480, "1"), (660, "2")):
+    for cx, lab in ((500, "1"), (680, "2")):
         f.tex(cx, 50, lab, "middle", INK, 36, 40)
         def arrows(cx=cx):
             d = FBD(f, 1.0, body=(cx, 200, 70, 44), a_dir=(0, 0))
             d.force("G", (0, -110), (cx, 200), "gravity", lab=(34, -8))
             d.force("T", (0, 70), (cx + 18, 178), "tension", rope=(0, 1), lab=(28, 0))
-            d.force("F_noste", (0, 40), (cx - 20, 222), "buoyancy", tex=FN, lab=(-34, 28), push=True)
+            d.force("F_noste", (0, 40), (cx - 20, 222), "buoyancy", tex=FN, lab=(-48, 16), push=True)
             d.draw()
         step(f, "eq", arrows)
     return f.svg()

@@ -41,14 +41,14 @@ XL, XR = SX - H / math.tan(math.radians(52)), SX + H / math.tan(math.radians(30)
 def _hill(f, gid):
     _snow(f, f"M8,{YB} H{n(XL)} L{SX},{SY} L{n(XR)},{YB} H592 V{YB + 24} H8 Z", gid)
     for deg, side, x, face, coat, sid in ((52, -1, SX, True, COLD, gid + "a"), (-30, 1, SX, False, GOOD, gid + "b")):
-        y = SY + 36                                   # both sleds at the same height, 36 below the summit
-        x += side * 36 / math.tan(math.radians(abs(deg)))
+        y = SY + 22                                   # both sleds at the same height, just below the summit
+        x += side * 22 / math.tan(math.radians(abs(deg)))
         page.sled(f, x, y, deg, 0.62, sid, coat=coat, face_left=face)
 
 
 def hill():
     """The question: the two sleds at the top; the flags at the stops come with the answer."""
-    f = Fig("kal-hill", 280, "Pulkkamäki, jonka vasen rinne on jyrkkä ja oikea loiva. Kumpaakin rinnettä on lähdössä pulkka samalta korkeudelta.", size=30)
+    f = Fig("kal-hill", 280, "Pulkkamäki, jonka vasen rinne on jyrkkä ja oikea loiva. Kumpaakin rinnettä on lähdössä pulkka mäen huipulta.", size=30)
     _hill(f, "kh")
     f.tex(XL - 42, 130, r"\text{jyrkkä}", "middle", INK, 30)
     f.tex(XR - 20, 120, r"\text{loiva}", "middle", INK, 30)

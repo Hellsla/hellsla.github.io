@@ -30,7 +30,7 @@
    "box": "Ennusta",
    "left": [
     {
-     "p": "Nopeudella $v$ kärry nousee korkeudelle $h$. Nyt lähtönopeus on $3v$. Kitkaa ei ole.",
+     "p": "Nopeudella $v$ kärry nousee korkeudelle $h$. Nyt lähtönopeus on $3v$. Kitkaa ja ilmanvastusta ei ole.",
      "f": false
     },
     {
@@ -152,7 +152,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Toisen kärryn massa on $m$, toisen $2m$. Kitkaa ei ole.",
+     "p": "Toisen kärryn massa on $m$, toisen $2m$. Kitkaa ja ilmanvastusta ei ole.",
      "f": false
     },
     {

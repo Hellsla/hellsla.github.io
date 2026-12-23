@@ -51,8 +51,8 @@
     {"type": "ennusta", "id": "ennuste-ohitus", "title": "Kumpi on ohitushetkellä nopeampi?",
      "left": [
        {"p": "Auto lähtee levosta samaan suuntaan samasta paikasta, jonka ohi pyöräilijä juuri ajaa. Suora tie, auton kiihtyvyys ja pyöräilijän nopeus ovat vakioita.", "f": false},
-       {"list": ["**A:** yhtä nopeita", "**B:** auto on nopeampi", "**C:** pyöräilijä on nopeampi"], "f": false},
-       {"p": "**B:** auton nopeus on silloin kaksi kertaa pyöräilijän nopeus."}
+       {"list": ["**A:** auto on nopeampi", "**B:** pyöräilijä on nopeampi", "**C:** yhtä nopeita"], "f": false},
+       {"p": "**A:** auton nopeus on silloin kaksi kertaa pyöräilijän nopeus."}
      ],
      "right": [{"fig": "kalvo/pass-start", "f": false}],
      "notes": "Jokainen valitsee ja perustelee. Perustelu lasketaan seuraavalla kalvolla."},
