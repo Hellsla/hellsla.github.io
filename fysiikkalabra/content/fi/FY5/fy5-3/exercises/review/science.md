@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8d69012d9183b87b
+CONTENT-HASH: 5864b1b519e32a52
 
 ## Blocking
 
@@ -7,9 +7,8 @@ CONTENT-HASH: 8d69012d9183b87b
 - content/fi/FY5/fy5-3/exercises/solutions.md:331 — the L1-12 Järkevyys range r = 6357…6378 km uses the polar radius, which does not apply to someone standing on the equator — keep only the range of T (464…465 m/s), or call 6357 km a deliberately rough value (carried over, not part of this diff).
 
 ## Checked
-- Judged the diff: L1-11 Muunnokset and Sijoitus, and the four approved option figures of L1-06.
-- Recomputed: T = 365 · 24 · 3600 s = 31 536 000 s = 3,1536·10⁷ s, and v = 2π · 150·10⁶ km / 3,1536·10⁷ s = 29,886 km/s, so 29,89 km/s. The rounded 3,15·10⁷ s would have given 29,92 km/s, so the correction makes the shown step consistent with its result.
-- The answer 29,9 km/s with three figures is unchanged and agrees with answers.py (29,8858).
-- The old value 3,15·10⁷ s is not left anywhere in the exercise set.
-- Option figures (drawing code): the arrows point towards the centre, away from it, along the tangent (counterclockwise at both points) and in one fixed direction. Only the tangent one is right for circular motion, and each description matches its drawing.
+- Judged the diff: the L1-12 Järkevyys sentence in solutions.md and the feedback of the L1-12 option 10² m/s in exercises.json (compared with the previous committed version).
+- Järkevyys: "vauhti on tasainen, nopeuden suunta kääntyy hyvin hitaasti" is right (one turn in 24 h, v²/r ≈ 0,034 m/s²) and corrects the earlier "nopeus on tasainen", which contradicted the lesson: the velocity changes in circular motion.
+- Recomputed: v = 2π · 6,378·10⁶ m / 86 400 s = 463,8 m/s = 1670 km/h; the range 462…465 m/s holds; r/T = 73,8 m/s, so the "noin 74 m/s" of the forgotten 2π is right.
+- Order of magnitude: 4,6 > 3 rounds up to 10³ m/s, by the same rule in the feedback, the correct option and the solution. Exactly one option is correct; the other distractors' values (11 100 m/s and 1,7·10⁶ m/s) are right.
 - The hash was the same at the start and the end.

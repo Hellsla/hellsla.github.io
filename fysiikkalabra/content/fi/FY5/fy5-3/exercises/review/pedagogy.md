@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6c604b6c3e4da780
+CONTENT-HASH: 5864b1b519e32a52
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises.json:150 (L1-12) — pyöristyssääntö selviää vasta palautteesta — lisää tehtävään: ”Jos kerroin kymmenpotenssin edessä on yli $3$, suuruusluokka on seuraava kymmenpotenssi.” Kysymys omaksi viimeiseksi virkkeekseen.
+- exercises.json (fy5-3-L1-12, vaihtoehdon $10^{2}$ palaute) — ”seuraavaan kymmenen potenssiin” on kankea — ”joten suuruusluokka pyöristetään ylöspäin seuraavaan kymmenpotenssiin.”
+- exercises.json (fy5-3-L1-12, tehtävänanto) — pyöristyssääntö selviää vasta palautteesta — lisää ennen kysymystä: ”Jos kerroin kymmenpotenssin edessä on yli $3$, suuruusluokka on seuraava kymmenpotenssi.”
 
 ## Checked
-- Päässälaskun palaute antaa nyt $4{,}4\cdot10^{2}\,\text{m/s}$, sama kuin ratkaisun arvio ($4\cdot10^{7}/9\cdot10^{4}$); aiempi ristiriita on korjattu.
-- Palaute nimeää pyöristyssäännön (kerroin yli $3$), joten $10^{3}$ on perusteltu.
-- Ratkaisun $T = 3{,}1536\cdot10^{7}\,\text{s}$ ja $29{,}89\,\text{km/s}$ täsmäävät; sijoitus on seurattavissa.
-- Taso 1 säilyy; ei toista esimerkkiä.
-- Kuvien muutokset opettajan hyväksymiä; näyttökuvia ei avattu.
+- L1-12:n palaute erottaa oikein lasketun $460\,\text{m/s}$:n (väärä pyöristys) ja $74\,\text{m/s}$:n ($2\pi$ unohtunut); molemmat virheet korjataan.
+- Luvut täsmäävät ratkaisuun ($464\,\text{m/s}$, kerroin $4{,}6$).
+- Ratkaisun Järkevyys-kohdan uusi perustelu (vauhti tasainen, suunta kääntyy hyvin hitaasti) on oppilaalle selvä ja sopii oppitunnin virhekäsitysosaan: nopeus muuttuu, vaikka sitä ei tunne.
+- Taso, tehtävänanto ja tavoitteet ennallaan; näyttökuvia ei tarvittu.
