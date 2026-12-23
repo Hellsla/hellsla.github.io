@@ -450,8 +450,22 @@
       const missing = Object.keys(initial).concat(locked, [vary]).filter((k) => !A.params || !A.params[k]);
       if (missing.length) { say(msg('exp_unsupported', { params: missing.join(', ') })); return; }
       start.disabled = false;
+      // the locked quantities as the initial state left them. A row is recorded only in this state: another koe's Alkutila,
+      // or the sim's own buttons (Alusta, playback), can change a locked control although the student cannot
+      let held = {};
+      const now = (k) => { const e = A.params[k].input, el = typeof e === 'string' ? document.querySelector(e) : e; return el ? String(el.value) : ''; };
+      const moved = () => locked.filter((k) => now(k) !== held[k]);
+      const mine = () => armed && activeExp && activeExp.id === id;
+      const alusta = typeof window.__ === 'function' ? window.__('alusta') : null;
+      document.getElementById('sim-root')?.addEventListener('click', (e) => {   // bubbles here after the sim's own handler: its Alusta keeps the locked quantities
+        const b = e.target.closest('button');
+        if (!mine() || !b || b.textContent.trim() !== alusta) return;
+        const back = {}; moved().forEach((k) => { back[k] = held[k]; });
+        if (Object.keys(back).length) A.set(back);
+      });
       start.addEventListener('click', () => {
         A.set(initial); if (P && P.at) A.set(P.at); Object.keys(A.params || {}).forEach((k) => A.lock(k, locked.includes(k))); A.lock(vary, false);   // a lock of an earlier koe (koe-2's A) is released: only this koe's own locked list stays locked
+        locked.forEach((k) => { held[k] = now(k); });
         armed = true; rec.disabled = !predicted();
         if (!predicted()) say(msg('predict_first'));
         else say(msg('exp_started', { locked: lockedNames.length ? msg('exp_started_locked', { names: lockedNames.join(', ') }) : '', vary: varyName }));
@@ -460,7 +474,7 @@
         else rec.scrollIntoView({ behavior: 'smooth', block: 'end' });
       });
       rec.addEventListener('click', () => {
-        if (!armed) { say(msg('exp_start_first')); return; }
+        if (!armed || !mine() || moved().length) { say(msg('exp_start_first')); return; }
         if (!predicted()) { say(msg('predict_first')); return; }
         const S = A.get() || {};
         if (!(vary in S) || measure.some((k) => !(k in S))) { say(msg('exp_no_value')); return; }

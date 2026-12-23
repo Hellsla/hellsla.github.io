@@ -186,7 +186,8 @@ offers free exploration.
 `scripts/test_inquiry.py <id>` runs on every lesson in `check_lesson.py` and CI: stage order and navigation, every
 rendered option with its own correct flag and feedback, right and wrong answers to plain choices, predictions that
 commit without feedback and are revealed by their experiment with the committed option's feedback, every
-experiment on the adapter (its parameters and measured keys exist, initial state, locks, two measurements, reset;
+experiment on the adapter (its parameters and measured keys exist, initial state, locks, two measurements, no row when a
+locked quantity has moved or another experiment's Alkutila is set, the sim's Alusta keeping the locked quantities, reset;
 a sim that measures after a run gets its main button pressed), forms, console errors and the 360 px fit. Without
 an id, `scripts/test_inquiry.py` covers validation messages, classic-layout compatibility, every activity type's
 rendering, prediction-before-feedback sequencing, initial conditions, locked controls, recording, reset,

@@ -302,6 +302,33 @@ def restore_checks(pg, url, lid, ex, loc, want):
     q.close()
 
 
+def locked_state_checks(pg, ex, loc, others):
+    """A row is recorded only in this experiment's own state (trial on a phone 2026-12-23, FY1 and FY2): the sim's Alusta keeps the
+    locked quantities, and a locked control that moved (playback) or another experiment's Alkutila asks for the initial state."""
+    refuse = json.loads((LROOT / "lang" / "fi.json").read_text(encoding="utf-8"))["js"]["exp_start_first"]
+    rows, rec, status = loc.locator(".exp-table tbody tr"), loc.locator(".exp-record"), loc.locator(".exp-status")
+    values = lambda: pg.evaluate(f"(ks) => ks.map((k) => ({CONTROL})(k).value)", ex["locked"])
+    n = rows.count()
+    if ex["locked"]:
+        before = values()
+        if pg.evaluate("""() => { const b = [...document.querySelectorAll('#sim-root button')].find((x) => x.textContent.trim() === window.__('alusta'));
+                if (b) b.click(); return !!b; }"""):
+            pg.wait_for_timeout(150)
+            check(f"{ex['id']}: the simulation's Alusta keeps the locked quantities", values() == before, f"{before} -> {values()}")
+        k = ex["locked"][0]
+        moved = pg.evaluate(f"""(k) => {{ const e = ({CONTROL})(k), v = e.value;
+            if (e.tagName === 'SELECT') e.selectedIndex = (e.selectedIndex + 1) % e.options.length; else e.value = Number(e.value) === Number(e.max) ? e.min : e.max;
+            return e.value !== v; }}""", k)
+        if moved:
+            rec.click(); pg.wait_for_timeout(100)
+            check(f"{ex['id']}: no row when the locked {k} has moved", rows.count() == n and status.inner_text() == refuse, f"{rows.count()} rows / {status.inner_text()}")
+    if others:
+        loc.locator(".exp-start").click(); pg.wait_for_timeout(100)
+        pg.locator(f"#{others[0]} .exp-start").dispatch_event("click"); pg.wait_for_timeout(150)
+        rec.dispatch_event("click"); pg.wait_for_timeout(100)
+        check(f"{ex['id']}: no row in the state of {others[0]}", rows.count() == n and status.inner_text() == refuse, f"{rows.count()} rows / {status.inner_text()}")
+
+
 def export_checks(pg, lid, ex, loc):
     """The table's export after two measurements (teacher 2026-11-03; Lataa CSV dropped 2026-11-04): the copy button on, the rows kept in localStorage as
     ruukkilabra:<page>:koe<n>, plain headings (th[data-plain]), numbers with a decimal comma, the copy
@@ -456,6 +483,7 @@ def generic(lid):
             check(f"{ex['id']}: a new measurement adds its own row, the earlier row is not rebuilt (2026-11-05)", kept)
             typeset_ok = loc.locator(".exp-table tbody tr").nth(1).evaluate("(tr) => ![...tr.querySelectorAll('td')].some((td) => /\\$/.test(td.textContent))")
             check(f"{ex['id']}: the new row's formulas are typeset", typeset_ok)
+            locked_state_checks(pg, ex, loc, [x["id"] for x in exps if x["id"] != ex["id"]])
             export_checks(pg, lid, ex, loc)
             restore_checks(pg, url, lid, ex, loc, rows.all_text_contents())
             loc.locator(".exp-reset").click(); pg.wait_for_timeout(150)
