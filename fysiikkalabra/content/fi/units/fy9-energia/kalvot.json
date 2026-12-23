@@ -50,6 +50,8 @@
      {"p": "Jokainen vaihe hukkaa osan vain siitä, mitä se saa."}],
    "right": [{"fig": "kalvo/chain", "f": false}]},
 
+    {"type": "kokeile", "id": "simulaatio", "title": "Kuinka suuri osa energiasta menee hyötyyn?", "sim": "fy2-4", "poster": "kalvo/hero", "notes": "Valitse laite ja kysy ensin arvio hyötysuhteesta. Vertaa nuolten paksuuksia: hyöty ja häviöt yhteensä ovat yhtä suuret kuin otettu energia."},
+
   {"type": "pohdi", "id": "virhe-nimittaja", "title": "Virhe 3: väärä nimittäjä", "cols": "c46",
    "left": [{"p": "Moottorista saadaan hyötyenergiaa $600\\,\\text{J}$ ja häviöitä on $200\\,\\text{J}$. Opiskelija laskee $\\eta = 600 : 200 = 3$. Mitä pitää jakaa millä?", "f": false},
      {"p": "Nimittäjä on **otettu** energia: $W_\\text{o} = 600\\,\\text{J} + 200\\,\\text{J} = 800\\,\\text{J}$."},

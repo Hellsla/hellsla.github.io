@@ -1,7 +1,7 @@
 # FY9-kalvot: simulaatiokalvon paikka (työjono 87.20)
 
-Simulaatiokalvoa ei ole vielä lisätty: pohja ei tue yksikkökansioiden simulaatiota. Kun tuki ja lähdeluvun
-kenttä ovat valmiit, kalvo lisätään alla olevaan paikkaan.
+Simulaatiokalvot on lisätty (fi ja en) alla oleviin paikkoihin; kuva suomenkielisistä: `simulaatiokalvot.png`.
+Opettaja näkee ne ennen julkaisua.
 
 | Sarja (fy9-) | Lähdeluku (simulaatio) | Kalvon jälkeen |
 |---|---|---|

@@ -136,6 +136,8 @@
     }
    ]
   },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Uniformly accelerated motion: predict the graph", "sim": "fy4-2", "poster": "fy9-liike/hero", "notes": "First ask what the (t, v) graph will look like. Change the initial velocity and the acceleration; also choose a negative acceleration and ask which way the arrows point."},
   {
    "type": "teoria",
    "id": "tunnista",

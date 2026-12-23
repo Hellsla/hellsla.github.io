@@ -36,6 +36,8 @@
      {"p": "Komponentit **korvaavat** painon laskussa. Ne eivät ole uusia voimia."}],
    "right": [{"fig": "fy9-voimat/kalteva", "f": false}]},
 
+    {"type": "kokeile", "id": "simulaatio", "title": "Kalteva taso: milloin laatikko lähtee liukumaan?", "sim": "fy4-6", "poster": "fy9-voimat/hero", "notes": "Ennustus ensin: mitä tapahtuu, kun kulmaa kasvatetaan? Vaihda pintaa ja massaa ja näytä painon komponentit."},
+
   {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
    "left": [{"fig": "kalvo/tunnista", "f": false}],
    "notes": "Kysy: miltä riviltä aloittaisit, jos tehtävässä sanotaan, että kelkka lähtee liikkeelle?"},

@@ -35,6 +35,8 @@
      {"p": "Breakdown when $E$ exceeds the dielectric strength: $U_\\text{max} = E_\\text{max} d$."}],
    "right": [{"fig": "kalvo/konde", "f": false}]},
 
+    {"type": "kokeile", "id": "simulaatio", "title": "Plates apart: what happens to the voltage?", "sim": "fy6-13", "poster": "fy9-sahkokentta/hero", "notes": "Compare the source connected and disconnected. First ask whether the charge or the voltage stays constant, then change the distance."},
+
   {"type": "teoria", "id": "komponentit", "title": "Components and safety", "cols": "c46",
    "left": [{"p": "An **LED** conducts in the forward direction, and its voltage $U_\\text{D}$ stays almost the same.", "f": false},
      {"math": "R = \\frac{U - U_\\text{D}}{I}", "main": true},

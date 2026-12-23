@@ -35,6 +35,8 @@
      {"p": "Läpilyönti, kun $E$ ylittää eristeen lujuuden: $U_\\text{max} = E_\\text{max} d$."}],
    "right": [{"fig": "kalvo/konde", "f": false}]},
 
+    {"type": "kokeile", "id": "simulaatio", "title": "Levyt erilleen: mitä tapahtuu jännitteelle?", "sim": "fy6-13", "poster": "fy9-sahkokentta/hero", "notes": "Vertaa kytkettyä ja irrotettua lähdettä. Kysy ensin, pysyykö varaus vai jännite vakiona, ja muuta sitten etäisyyttä."},
+
   {"type": "teoria", "id": "komponentit", "title": "Komponentit ja turvallisuus", "cols": "c46",
    "left": [{"p": "**LED** johtaa päästösuuntaan, ja sen jännite $U_\\text{D}$ pysyy lähes samana.", "f": false},
      {"math": "R = \\frac{U - U_\\text{D}}{I}", "main": true},

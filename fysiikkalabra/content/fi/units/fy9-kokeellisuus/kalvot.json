@@ -44,6 +44,8 @@
      {"p": "Sovitettuun suoraan vaikuttavat kaikki mittaukset, ja pitkällä välillä lukemavirhe on suhteessa pieni.", "f": "x"}],
    "right": [{"fig": "kalvo/slope", "f": false}]},
 
+    {"type": "kokeile", "id": "simulaatio", "title": "Mitä kulmakerroin ja vakiotermi kertovat?", "sim": "fy1-4", "poster": "kalvo/hero", "notes": "Valitse aineisto ja sovittakaa suora. Kysy, mitä kulmakerroin ja vakiotermi tarkoittavat tässä kokeessa."},
+
   {"type": "pohdi", "id": "virhe-johtopaatos", "title": "Virhe 3: mittaus ei todista", "cols": "c46",
    "left": [{"p": "Hypoteesi: $g = 9{,}81\\,\\text{m/s}^2$. Tulos: $(9{,}7 \\pm 0{,}3)\\,\\text{m/s}^2$. Mikä on johtopäätös?", "f": false},
      {"p": "Tulos **tukee** hypoteesia mutta ei todista sitä.", "f": "x"},

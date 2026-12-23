@@ -158,6 +158,8 @@
     }
    ]
   },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Inclined plane: when does the box start to slide?", "sim": "fy4-6", "poster": "fy9-voimat/hero", "notes": "Predict first: what happens as the angle grows? Change the surfaces and the mass and show the components of the weight."},
   {
    "type": "teoria",
    "id": "tunnista",

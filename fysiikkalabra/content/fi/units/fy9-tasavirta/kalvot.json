@@ -29,6 +29,8 @@
      {"math": "\\Sigma \\Delta V = 0", "main": true, "f": "l"}],
    "right": [{"fig": "kalvo/kytkennat", "f": false}]},
 
+    {"type": "kokeile", "id": "simulaatio", "title": "Sarjaan vai rinnan?", "sim": "fy6-4", "poster": "fy9-tasavirta/hero", "notes": "Valitse kytkentä. Kysy ennen vaihtoa, kasvaako vai pieneneekö päävirta; vertaa pisteiden nopeutta."},
+
   {"type": "teoria", "id": "teho", "title": "Teho ja energia", "cols": "c46",
    "left": [{"math": "P = UI = RI^2 = \\frac{U^2}{R}", "main": true, "f": false},
      {"p": "Muodot $RI^2$ ja $\\tfrac{U^2}{R}$ pätevät vain vastukselle."},

@@ -110,6 +110,8 @@
     }
    ]
   },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Sattuma ja puoliintumisaika", "sim": "fy8-9", "poster": "fy9-moderni/hero", "notes": "Arvaa ensin, montako ydintä on jäljellä kahden puoliintumisajan jälkeen. Vertaa pientä ja suurta ydinmäärää ja toista arvonta."},
   {
    "type": "teoria",
    "id": "sateily",

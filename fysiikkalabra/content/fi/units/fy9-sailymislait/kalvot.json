@@ -38,6 +38,8 @@
      {"p": "**Räjähdys:** liike-energia kasvaa, liikemäärä ei muutu."}],
    "right": [{"fig": "kalvo/types", "f": false}]},
 
+    {"type": "kokeile", "id": "simulaatio", "title": "Törmäys: mikä säilyy?", "sim": "fy4-10", "poster": "kalvo/hero", "notes": "Valitse törmäyksen tyyppi ja massat. Kysy ennen käynnistystä loppunopeuksien suunnat; vertaa liikemäärää ja liike-energiaa ennen ja jälkeen."},
+
   {"type": "teoria", "id": "pysahtyminen", "title": "Pysähtymismatka", "cols": "c46",
    "left": [{"p": "**Reaktiomatka** tasaisella nopeudella, **jarrutusmatka** vakiohidastuvuudella.", "f": false},
      {"math": "s_\\text{p} = v_0 t_\\text{r} + \\frac{v_0^2}{2a}", "main": true},

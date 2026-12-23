@@ -118,6 +118,8 @@
     }
    ]
   },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "When is a voltage induced in the coil?", "sim": "fy7-5", "poster": "fy9-magnetismi-valo/hero", "notes": "Drive the coil through the field. First ask where the voltage is zero. Change the speed, the magnetic flux density and the number of turns."},
   {
    "type": "teoria",
    "id": "valo",

@@ -200,6 +200,8 @@
     }
    ]
   },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "What do the slope and the intercept tell?", "sim": "fy1-4", "poster": "kalvo/hero", "notes": "Choose a data set and fit a line. Ask what the slope and the intercept mean in this experiment."},
   {
    "type": "pohdi",
    "id": "virhe-johtopaatos",

@@ -110,6 +110,8 @@
     }
    ]
   },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Chance and half-life", "sim": "fy8-9", "poster": "fy9-moderni/hero", "notes": "First guess how many nuclei are left after two half-lives. Compare a small and a large number of nuclei and repeat the draw."},
   {
    "type": "teoria",
    "id": "sateily",

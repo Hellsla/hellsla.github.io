@@ -118,6 +118,8 @@
     }
    ]
   },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Milloin käämiin indusoituu jännite?", "sim": "fy7-5", "poster": "fy9-magnetismi-valo/hero", "notes": "Aja käämi kentän läpi. Kysy ensin, missä kohdissa jännite on nolla. Muuta vauhtia, magneettivuon tiheyttä ja kierrosten määrää."},
   {
    "type": "teoria",
    "id": "valo",

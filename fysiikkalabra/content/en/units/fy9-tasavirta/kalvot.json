@@ -29,6 +29,8 @@
      {"math": "\\Sigma \\Delta V = 0", "main": true, "f": "l"}],
    "right": [{"fig": "kalvo/kytkennat", "f": false}]},
 
+    {"type": "kokeile", "id": "simulaatio", "title": "Series or parallel?", "sim": "fy6-4", "poster": "fy9-tasavirta/hero", "notes": "Choose the connection. Before switching, ask whether the main current grows or shrinks; compare the speed of the dots."},
+
   {"type": "teoria", "id": "teho", "title": "Power and energy", "cols": "c46",
    "left": [{"math": "P = UI = RI^2 = \\frac{U^2}{R}", "main": true, "f": false},
      {"p": "The forms $RI^2$ and $\\tfrac{U^2}{R}$ hold only for a resistor."},

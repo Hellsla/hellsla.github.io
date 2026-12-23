@@ -28,6 +28,8 @@
      {"p": "Aika-akselin alapuolinen pinta-ala on **negatiivista** siirtymää."}],
    "right": [{"fig": "fy9-liike/puolisuunnikas", "f": false}]},
 
+    {"type": "kokeile", "id": "simulaatio", "title": "Tasaisesti kiihtyvä liike: ennusta kuvaaja", "sim": "fy4-2", "poster": "fy9-liike/hero", "notes": "Kysy ensin, miltä (t, v)-kuvaaja näyttää. Muuta alkunopeutta ja kiihtyvyyttä; valitse myös negatiivinen kiihtyvyys ja kysy, mihin nuolet osoittavat."},
+
   {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
    "left": [{"fig": "kalvo/tunnista", "f": false}],
    "notes": "Kysy ensin luokalta: mistä tehtävästä tiedät, että pitää käyttää pinta-alaa?"},

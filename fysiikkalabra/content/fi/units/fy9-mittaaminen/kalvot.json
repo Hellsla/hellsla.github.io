@@ -31,6 +31,8 @@
      {"p": "Yksikkö: $[y] / [x]$. Vakiotermi $b$ on $y$, kun $x = 0$."}],
    "right": [{"fig": "kalvo/slope", "f": false}]},
 
+    {"type": "kokeile", "id": "simulaatio", "title": "Sovita suora itse", "sim": "fy1-4", "poster": "kalvo/hero", "notes": "Sovittakaa suora silmämäärin ja päätelkää kulmakertoimen yksikkö. Näytä vasta sitten laskettu paras suora."},
+
   {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä luen aineistosta?",
    "left": [{"fig": "kalvo/tunnista", "f": false}],
    "notes": "Koevastaukseen kirjoitetaan aina, mistä luettiin ja mitä luettu arvo tarkoittaa."},
