@@ -57,7 +57,7 @@ def _opt(name, desc, Fn, wrong):
     f = Fig(f"kal-opt-{name}", 340, desc, width=300, size=34)
     d = FBD(f, 1.0, body=(140, 130, 100, 60), a_dir=None, wrong=wrong)
     d.force("G", (0, -100), (140, 130), "gravity", lab=(34, -6))
-    if Fn: d.force("F_noste", (0, Fn), (110, 160), "buoyancy", tex=FN, lab=(-12, 34), push=True)
+    if Fn: d.force("F_noste", (0, Fn), (110, 160), "buoyancy", tex=FN, lab=place((-12, 34), (-14, 66 if Fn < 60 else 34)), push=True)
     d.draw()
     return f.svg()
 
@@ -87,7 +87,7 @@ def pressure():
 
 def lump():
     """Body and a water lump of the same size, each with its force diagram: the same buoyancy."""
-    f = Fig("kal-lump", 500, "Vasemmalla alumiinikappale veden alla, oikealla samankokoinen nestemöhkäle. Voimakuvioissa noste on kummallakin yhtä suuri; möhkäleen paino on nosteen suuruinen, kappaleen paino suurempi.", size=34)
+    f = Fig("kal-lump", 500, "Vasemmalla alumiinikappale veden alla, oikealla samankokoinen nestemöhkäle. Voimakuvioissa noste on kummallakin yhtä suuri; möhkäleen paino on nosteen suuruinen, kappaleen paino suurempi.", size=place(34, 28))
     for ox, title, gid in ((0, r"\text{kappale}", "kal-l1"), (320, r"\text{vesimöhkäle}", "kal-l2")):
         f.tex(ox + 140, 26, title, "middle", INK, 34, 270)
         tank(f, ox + 60, 50, 160, 130, 70, gid)
@@ -99,7 +99,7 @@ def lump():
         Gn = 162 if ox == 0 else 60
         d = FBD(f, 1.0, body=(cx, cy, 80, 46), a_dir=(0, -1) if ox == 0 else (0, 0))
         d.force("G", (0, -Gn), (cx, cy), "gravity", lab=(32, -6))
-        d.force("F_noste", (0, 60), (cx - 26, cy + 23), "buoyancy", tex=FN, lab=(-28, 30), push=True)
+        d.force("F_noste", (0, 60), (cx - 26, cy + 23), "buoyancy", tex=FN, lab=place((-28, 30), (-52, 44)), push=True)
         d.draw()
     f.line(300, 20, 300, 490, "#c9c2b2", 2, "6 6")
     return f.svg()
@@ -108,19 +108,19 @@ def lump():
 def depth():
     """Same rigid metal cube on a thread at two depths; the same three forces, so the same buoyancy."""
     f = Fig("kal-depth", 430, "Sama metallikuutio langassa kahdella syvyydellä. Molemmissa voimakuvioissa paino alas sekä jännitysvoima ja noste ylös, "
-            "samanpituisina kuvioiden välillä.", width=750, size=34)
+            "samanpituisina kuvioiden välillä.", width=place(750, 776), size=place(34, 27))
     tank(f, 30, 40, place(330, 310), 370, 90, "kal-d-w")
     for x, y, lab in ((100, 130, "1"), (240, 300, "2")):
         f.line(x + 30, 20, x + 30, y, INK, 3)
         f.rect(x, y, 60, 60, ALUMINIUM, INK, 3, 3)
         f.tex(x - 24, y + 30, lab, "middle", INK, 36, 40)
-    for cx, lab in ((500, "1"), (680, "2")):
+    for cx, lab in ((500, "1"), (place(680, 706), "2")):
         f.tex(cx, 50, lab, "middle", INK, 36, 40)
         def arrows(cx=cx):
             d = FBD(f, 1.0, body=(cx, 200, 70, 44), a_dir=(0, 0))
             d.force("G", (0, -110), (cx, 200), "gravity", lab=(34, -8))
             d.force("T", (0, 70), (cx + 18, 178), "tension", rope=(0, 1), lab=(28, 0))
-            d.force("F_noste", (0, 40), (cx - 20, 222), "buoyancy", tex=FN, lab=(-48, 16), push=True)
+            d.force("F_noste", (0, 40), (cx - 20, 222), "buoyancy", tex=FN, lab=place((-48, 16), (-42, 34)), push=True)
             d.draw()
         step(f, "eq", arrows)
     return f.svg()
@@ -141,7 +141,7 @@ def states():
             wood(f, ox + 75, by if ox == 400 else 60, 50)
         d = FBD(f, 1.0, body=(ox + 100, 300, 70, 44), a_dir=(0, -1) if ox == 0 else (0, 0) if ox == 200 else (0, 1))
         d.force("G", (0, -Gn), (ox + 100, 300), "gravity", lab=(38, -6))
-        d.force("F_noste", (0, Fn), (ox + 78, 322), "buoyancy", tex=FN, lab=(-36 if ox == 0 else -24, 24), push=True)
+        d.force("F_noste", (0, Fn), (ox + 78, 322), "buoyancy", tex=FN, lab=place((-36 if ox == 0 else -24, 24), (-36 if ox == 0 else -24, 56)), push=True)
         d.draw()
         f.tex(ox + 100, 512, rel, "middle", INK, place(30, 26), 190)
     f.line(200, 40, 200, 520, "#c9c2b2", 2, "6 6"); f.line(400, 40, 400, 530, "#c9c2b2", 2, "6 6")
