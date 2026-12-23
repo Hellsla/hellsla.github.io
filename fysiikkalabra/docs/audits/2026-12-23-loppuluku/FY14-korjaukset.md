@@ -245,11 +245,14 @@ Katselmoijien pienet ehdotukset, joita ei toteutettu: `iron-curtain` "Sort each 
 
 ## C. Kuvaluonnokset (eivät sivuilla)
 
-Kansiossa `fy14-kuvaluonnokset/`, NYT ja LUONNOS vierekkäin. Pinch- ja hohlraum-kuvat ovat sivulla kuvatiedostoina, joten hyväksytty luonnos piirretään niihin erikseen.
+Kansiossa `fy14-kuvaluonnokset/`: NYT ja LUONNOS oikean sivun päällä, puhelin 360 px ja kannettava 1280 px.
 
-1. `plasma-ionisation.png`: elektronien nuolet eivät enää osoita protoneihin.
-2. `confinement-pinch.png`: theta-pinchin virtanuoli kulkee renkaan suuntaan.
-3. `confinement-icf.png`: säteet tulevat sylinterin päiden aukoista.
+1. `plasma-ionisation.png`: elektronien nuolet eivät enää osoita protoneihin, ja elektronit ovat ruudun sisällä.
+2. `confinement-pinch.png`: theta-pinchin virta kulkee renkaita pitkin (etupuolella alas, jolloin $\overline{B}$ osoittaa oikealle). Renkaiden takapuoli on vaalea.
+3. `confinement-icf.png`: säteet tulevat sylinterin päiden aukoista ja osuvat sen seinämään. Kuvat ovat otsikoidensa kohdalla.
+4. `big-machines-hero.png`: laite on rengas, ei suora sylinteri.
 
-`big-machines`-yksikön aloituskuvasta (suora sylinteri, pitäisi olla rengas) ei ole luonnosta: se vaatii uuden piirroksen.
+Aiemmissa luonnoksissa I-merkki oli nuolen päällä ja "≥ 13.6 eV" ruudun reunalla. Kumpikaan ei näy sivulla: ne johtuivat luonnosten piirtotavasta.
+
+**Hyväksynnän jälkeen:** kansion `sivulle/` kolme webp-tiedostoa kopioidaan samannimisten päälle kansioon `assets/pics/fy14/`, ja plasmakuvaan ajetaan `plasma-ionisation.patch` sekä `units.py figures fy14-plasma`. Kolmen yksikön katselmoinnit vanhenevat silloin ja tehdään uudelleen. `piirra.py` piirtää webp-tiedostot uudestaan.
 
