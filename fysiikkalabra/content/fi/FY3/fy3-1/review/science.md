@@ -1,16 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: e6b4f91d6a0485d5
+CONTENT-HASH: 30e1de784f8879b3
 
 ## Blocking
 
 ## Polish
+- lessons/FY3/fy3-1/sim.js:112 — at 10 kg (experiment 2) the arrow is 3 px on the Moon and on Mars (3 px floor; proportional values 0.7 and 1.6 px) and 4.4 px on Earth, so it is hardly readable there, though `howto` tells the student to follow it. The ruler pointer, bars and readout carry the comparison correctly. — In `howto`, say that the arrow is easiest to follow with large masses.
+- lesson.md:97 — the formula's label says "Maan pinnalla", but the same formula is used for the Moon, Mars and Jupiter. — "taivaankappaleen pinnalla".
+- lesson.md:99 — "juuri paino antaa sille kiihtyvyyden $g$" touches force as a cause of acceleration, which the slot leaves to FY4. It is correct and points to FY4. — Could be shortened to the pointer.
+- inquiry.json, check-c2 — the scale reads 1,5 kg for a bottle of water, and the options give this as the water's mass; the bottle's own mass is ignored. — Say "vesipullo" in the options, or that the bottle's mass is not counted.
 
 ## Checked
-- Full review; the packet was regenerated during the review and the only change was the bracket removed from the prior-knowledge line in inquiry.json, which carries no physics.
-- Recomputed: 98,1 N; 1177 and 445 N; siirto 12/1,62 · 9,81 = 72,7 N (mistakes 19,44, 117,72, 7,41); check-2 8,8 m/s² (0,114, 44,9); exit 7,5 cm, 130 and 780 N.
-- Weight is presented as an interaction force that depends on the place, mass as unchanged; theory, summary, options, feedback and exit ticket agree.
-- G = mg and the proportional stretch carry their conditions; scope is FY3.
-- Figures viewed: G and 2G arrows act on the hung blocks in the ratio 1 : 2 with stretches x and 2x; the (m, G) lines fit the g values (Jupiter, Earth, Mars, Moon).
-- Simulation in a browser: G = mg, stretch and arrow proportional to G. Experiment 1 locks the body, experiment 2 the mass, and the rows record 98,1 N for 10 kg on Earth.
-- test_sims: 31 assertions pass.
+- Both round 1 blockers are fixed (browser, nine settings): the arrow is 110 px · G/2480 N with a 3 px floor, starts at the weight, and at 100 kg on Jupiter fits the canvas with its head.
+- `simState` G, stretch and arrow are proportional to G at all nine settings; bars are proportional at the current mass; the code comments and sim-spec.md agree.
+- Recomputed: robot 1177.2 and 445.2 N; retrieval 4.5 cm; calibration 3.5 N; flour 4.91 N; water 14.7 N; exit ticket 7.5 cm, 130 N, 780 N.
+- Numeric tasks: siirto 72.7 N (mistakes 19.44, 117.72, 7.41); check-2 8.8 m/s² (0.114, 44.9).
+- Every choice item has exactly one correct option; the feedback's physics and numbers hold.
+- Experiments 1 and 2 isolate mass and body; the sim gives m, g and G.
+- Graphs (F, x) and (m, G) are to scale by coordinates; force-meter figure: G and 2G act on the blocks, x and 2x; the backpack picture is consistent with 1:6 stretches.
+- Mass, weight and interaction agree in theory, summary, feedback, model answers and exit ticket; the spring's proportionality has its condition.
 - Hash the same at the start and the end.

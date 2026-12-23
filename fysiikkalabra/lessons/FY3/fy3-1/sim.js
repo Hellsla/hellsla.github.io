@@ -10,7 +10,7 @@
 // minimum bar height and a 3 px minimum arrow length, only so that the smallest weights stay visible. The bar chart compares the weight of the same mass on all four bodies.
 // Picture: a lab stand on the surface of the chosen body, a steel spring with a newton ruler (N, labelled every 500 N, ticks every 100 N) beside it and a red pointer
 // that reads the weight, a steel weight (grey: the mass, same everywhere) and a red weight arrow. Red always means the weight G
-// (arrow, pointer, bars); each body has its own colour (ground, planet discs under the bars). When m or the body changes,
+// (arrow, bars); each body has its own colour (ground, planet discs under the bars). When m or the body changes,
 // the spring settles to its new stretch with a short damped oscillation (drawing only; simState holds the rest values).
 // Depth (work queue 91, drawing only): a distant horizon in the body's colour, lit surface details, the bar chart on a white card,
 // soft shadows under the stand, the ruler and the weight (the weight's shadow tightens as it comes nearer the surface), shading on
@@ -24,7 +24,7 @@ new p5((p) => {
     { c: [168, 72, 42], l: [238, 150, 100], gr: [178, 92, 58], dk: [130, 58, 36] },
     { c: [32, 96, 168], l: [130, 190, 238], gr: [92, 140, 70], dk: [62, 106, 48] },
     { c: [168, 112, 58], l: [244, 214, 160], gr: [206, 160, 104], dk: [160, 108, 64] }];
-  const RED = [200, 40, 40];                                   // the weight G: arrow, pointer and bars
+  const RED = [200, 40, 40];                                   // the weight G: arrow and bars
   const SPRING = { x: 124, top: 40, maxLen: 190 };             // spring scale on the left
   const BARS = { x: 270, y: 60, w: 300, h: 250 };              // bar chart on the right
   const RULER = { x: 24, w: 46 }, GROUND = 372, REST = 40;     // newton ruler beside the spring, surface level, unloaded spring length
@@ -109,12 +109,12 @@ new p5((p) => {
     p.textStyle(p.NORMAL);
 
     // weight arrow: length proportional to G (3 px floor only for the smallest weights), red like every weight in the picture
-    const ax = SPRING.x + bs / 2 + 12, a0 = by + 6, aLen = Math.max(3, arrow), hl = Math.min(14, aLen), hw = Math.max(3, hl / 2);
+    const ax = bx + bs - 4, a0 = by + 6, aLen = Math.max(3, arrow), hl = Math.min(14, aLen), hw = Math.max(3, hl / 2);
     p.drawingContext.shadowColor = 'rgba(0,0,0,0.25)'; p.drawingContext.shadowBlur = 4;
-    p.fill(...RED); p.noStroke(); p.rect(ax - 2.5, a0, 5, aLen - hl);
+    p.fill(...RED); p.noStroke(); p.rect(ax - 2.5, a0, 5, aLen - hl);      // G starts at the weight (teacher B 815)
     p.triangle(ax, a0 + aLen, ax - hw, a0 + aLen - hl, ax + hw, a0 + aLen - hl);
     p.drawingContext.shadowBlur = 0;
-    p.textAlign(p.LEFT, p.CENTER); p.textSize(ts(12)); p.textStyle(p.BOLD); p.text('$G$', ax + 7, a0 + aLen / 2); p.textStyle(p.NORMAL);
+    p.textAlign(p.LEFT, p.CENTER); p.textSize(ts(12)); p.textStyle(p.BOLD); p.text('$G$', ax + 11, a0 + aLen / 2); p.textStyle(p.NORMAL);
 
     drawChart(idx, m, bars, chartFull);
     drawLegend(idx);
@@ -210,8 +210,7 @@ new p5((p) => {
     }
     p.noStroke(); p.fill(40); p.text('$\\text{N}$', x1 - 12, y0 - 1.5 * ts(10));
     c.shadowColor = 'rgba(0,0,0,0.3)'; c.shadowBlur = 3; c.shadowOffsetY = 1;
-    p.stroke(...RED); p.strokeWeight(2); p.line(x1 + 6, yS, SPRING.x - 14, yS);   // pointer at the spring end reads the weight
-    p.noStroke(); p.fill(...RED); p.triangle(x1 + 1, yS, x1 + 9, yS - 5, x1 + 9, yS + 5);
+    p.stroke(31, 41, 51); p.strokeWeight(2); p.line(x1, yS, SPRING.x - 14, yS);     // pointer at the spring end reads the weight: a dark line, no head (it is not a force)
     c.shadowColor = 'rgba(0,0,0,0)'; c.shadowBlur = 0; c.shadowOffsetY = 0;
   }
 
