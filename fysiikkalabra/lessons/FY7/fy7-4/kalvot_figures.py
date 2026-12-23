@@ -109,21 +109,21 @@ def reverse():
     for y0 in (0, 290):
         pole(f, 10, y0 + 35, 66, 210, "N")
         pole(f, 424, y0 + 35, 66, 210, "S")
-        for y in (y0 + 55, y0 + 225):
+        for y in (y0 + 14, y0 + 268):
             f.arrow(90, y, 410, y, FIELD, 4, 20)
-        f.tex(370, y0 + 24, r"\overline{B}", "middle", FIELD, 40)
-    f.line(10, 280, 490, 280, MUTED, 2, "8 8")
+        f.tex(370, y0 + 48, r"\overline{B}", "middle", FIELD, 40)
+    f.line(10, 286, 490, 286, MUTED, 2, "8 8")
     out(f, 230, 140, 26)
-    f.arrow(230, 108, 230, 26, FORCE, 8, 28)
+    f.arrow(230, 108, 230, 36, FORCE, 8, 28)
     f.tex(252, 92, r"\overline{F}", "start", FORCE, 44)
     f.tex(130, 140, r"I", "middle", CURRENT, 44)
     into(f, 230, 430, 26)
     f.tex(130, 430, r"I", "middle", CURRENT, 44)
     def F():
-        f.arrow(230, 462, 230, 544, FORCE, 8, 28)
+        f.arrow(230, 462, 230, 536, FORCE, 8, 28)
         f.tex(252, 484, r"\overline{F}", "start", FORCE, 44)
     step(f, "vast", F)
-    return crop(f.svg(), 0, 0, 500, 560)
+    return crop(f.svg(), 0, -2, 500, 576)
 
 
 def angle():
@@ -148,7 +148,7 @@ def angle():
     f.path(f"M{n(tx)},{n(ty)} L{n(tx - 22 * perp[0] - 11 * perp[1])},{n(ty - 22 * perp[1] + 11 * perp[0])} L{n(tx - 22 * perp[0] + 11 * perp[1])},{n(ty - 22 * perp[1] - 11 * perp[0])} Z", FIELD)
     f.tex(594, ty + 78, r"B\sin\alpha", "end", FIELD, 42, 260)
     into(f, cx, cy, 26, FORCE)
-    f.tex(cx + 8, cy + 62, r"\overline{F}", "start", FORCE, 46, bg=True)
+    f.tex(cx + 8, cy + 62, r"\overline{F}", "start", FORCE, 46)
     return f.svg()
 
 
@@ -170,12 +170,12 @@ def _ex1(solved):
         f.tex(494, y0 + 160, r"\overline{B}", "start", FIELD, 46)
         if deg != 90:
             f.path(f"M{cx + 72},{cy} A72,72 0 0 0 {n(cx + 72 * dx)},{n(cy + 72 * dy)}", stroke=INK, w=3)
-            f.tex(cx + 92, cy - 40, r"50^\circ", "start", INK, 40, 90, bg=True)
+            f.tex(cx + 92, cy - 40, r"50^\circ", "start", INK, 40, 90)
         if solved:
             into(f, cx, cy, 24, FORCE)
-            f.tex(cx + 30, cy + 44, r"\overline{F}", "start", FORCE, 46, bg=True)
+            f.tex(cx + 30, cy + 44, r"\overline{F}", "start", FORCE, 46)
         elif deg == 90:
-            f.tex(cx + 24, cy + 52, r"8{,}0\,\text{cm}", "start", INK, 38, 170, bg=True)
+            f.tex(cx + 24, cy + 52, r"8{,}0\,\text{cm}", "start", INK, 38, 170)
     return f.svg()
 
 
@@ -281,7 +281,7 @@ def coil():
     f.circle(cx, cy, 204, WHITE, INK, 3)
     f.circle(cx, cy, 92, NPOLE, INK, 3)
     f.tex(cx - 42, cy, r"\text{N}", "middle", INK, 44)
-    f.tex(cx, cy + 221, r"\text{S}", "middle", INK, 34)
+    f.tex(cx, cy + 221, r"\text{S}", "middle", INK, 28)
     for deg in range(0, 360, 45):
         a = math.radians(deg)
         f.arrow(cx + 100 * math.cos(a), cy - 100 * math.sin(a), cx + 184 * math.cos(a), cy - 184 * math.sin(a), FIELD, 4, 18)
@@ -290,7 +290,7 @@ def coil():
     f.line(cx, cy, cx + 140 * math.cos(a), cy - 140 * math.sin(a), INK, 4)
     f.circle(cx, cy, 8, INK)
     f.tex(cx + 48, cy - 45, "r", "middle", INK, 46)
-    f.tex(cx + 65, cy - 168, r"\overline{B}", "middle", FIELD, 40)
+    f.tex(cx + 48, cy - 162, r"\overline{B}", "middle", FIELD, 40)
     # the current clockwise, seen from the cone's side (force towards the viewer)
     a0, a1 = math.radians(128), math.radians(100)
     r = 140
@@ -298,7 +298,7 @@ def coil():
     px, py = cx + r * math.cos(a1), cy - r * math.sin(a1)
     ux, uy = math.sin(a1), math.cos(a1)
     f.path(f"M{n(px + 26 * ux)},{n(py + 26 * uy)} L{n(px - 4 * ux - 17 * uy)},{n(py - 4 * uy + 17 * ux)} L{n(px - 4 * ux + 17 * uy)},{n(py - 4 * uy - 17 * ux)} Z", CURRENT)
-    f.tex(cx - 65, cy - 168, "I", "middle", CURRENT, 44)
+    f.tex(cx - 52, cy - 165, "I", "middle", CURRENT, 44)
     return f.svg()
 
 

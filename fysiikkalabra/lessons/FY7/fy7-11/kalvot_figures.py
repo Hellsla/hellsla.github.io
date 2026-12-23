@@ -3,6 +3,7 @@ law in vector form (the page figures' refract and reflect); where the colours ar
 of the figure says so."""
 import math
 import pathlib
+import re
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, GLASS, WATER_LIGHT, WATER, SAND_LIGHT, COLD_LIGHT, COLD, IRON, HOT, GOOD, n
 
@@ -36,6 +37,22 @@ def beam(f, a, b, w=11):
 def title():
     svg = page.hero()
     return svg.replace('viewBox="0 0 1200 600"', 'viewBox="334 10 560 590"', 1)
+
+
+def _move_label(svg, tex, dy):
+    """A label of a page figure moved dy units, so that it is clear of the line under it."""
+    m = next(m for m in re.finditer(r'<foreignObject x="[\d.-]+" y="([\d.-]+)".*?</foreignObject>', svg, re.S) if tex in m[0])
+    return svg[:m.start(1)] + f"{float(m[1]) + dy:.1f}" + svg[m.end(1):]
+
+
+def n_graph():
+    """The page's graph with the label "punainen" above the curve instead of on it."""
+    return _move_label(page.n_graph(), "{punainen}", -18)
+
+
+def prism_angles():
+    """The page's figure with the delta label clear of the dashed normal."""
+    return _move_label(page.prism_angles(), r"\delta", -22)
 
 
 # --- the four options of the prediction ---
@@ -272,11 +289,11 @@ def height():
         f.path(f"M{n(x - 60)},{n(y + 16)} Q{n(x)},{n(y - 12)} {n(x + 60)},{n(y + 16)}", stroke=col, w=7)
     page.arc(f, eye, 200, 0, h, INK, 3)
     page.arc(f, eye, 215, 0, -(42 - h), RED, 3)
-    page.arc(f, eye, 110, -(42 - h), h, INK, 2.5)
+    page.arc(f, eye, 126, -(42 - h), h, INK, 2.5)
     m = direction(h / 2)
     f.tex(eye[0] + 228 * m[0], eye[1] + 228 * m[1], r"h", "middle")
     f.tex(385, 226, r"42^\circ - h", "start", RED, w=190)
-    f.tex(eye[0] + 76, eye[1] - 2, r"42^\circ", "middle", INK, bg=True)
+    f.tex(eye[0] + 86, eye[1] + 1, r"42^\circ", "middle", INK, bg=True)
     f.tex(20, S[1] - 44, r"\text{aurinko}", "start", HEAT)
     f.tex(anti[0] + 6, anti[1] + 44, r"\text{vastapiste}", "middle", MUTED)
     f.tex(590, 290, r"\text{horisontti}", "end", MUTED)
@@ -285,4 +302,4 @@ def height():
 
 FIGURES = {"title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "newton": newton,
            "surface": surface, "surface-task": surface_task, "surface-sol": surface_sol, "wave": wave, "wave-sol": wave_sol,
-           "secondary": secondary, "height": height}
+           "secondary": secondary, "height": height, "n-graph": n_graph, "prism-angles": prism_angles}

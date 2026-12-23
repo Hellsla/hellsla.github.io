@@ -41,7 +41,7 @@ def _opt(fid, deg):
     f.w = 360
     for y in (70, 160, 260, 350): f.arrow(20, y, 340, y, FIELD, 4, 20)
     _coil_end(f, 180, 210, 115, deg, 14)
-    return f.svg()
+    return f.svg().replace('viewBox="0 0 360 420"', 'viewBox="0 45 360 335"')    # no empty paper above and below
 
 
 def flux():

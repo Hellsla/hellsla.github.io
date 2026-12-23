@@ -25,7 +25,7 @@
        {"p": "Kruunulasi: punaisen $n = 1{,}5143$, violetin $n = 1{,}5302$."},
        {"p": "Väri määräytyy taajuudesta, joka ei muutu rajapinnassa."}
      ],
-     "right": [{"fig": "fy7-11/n-graph", "f": false}],
+     "right": [{"fig": "kalvo/n-graph", "f": false}],
      "notes": "Kuvaaja: kruunulasi N-BK7. Ilmassa kaikki värit etenevät käytännössä samalla nopeudella."},
 
     {"type": "tilanne", "id": "newton", "title": "Värjääkö prisma valon?", "cols": "c64",
@@ -41,7 +41,7 @@
      "left": [
        {"p": "Taittumislaki ilmasta aineeseen:", "f": false},
        {"math": "\\sin \\alpha_1 = n(\\lambda) \\sin \\alpha_2", "main": true},
-       {"symbols": [["$\\alpha_1$", "tulokulma"], ["$\\alpha_2$", "taitekulma"], ["$n(\\lambda)$", "taitekerroin"], ["$\\lambda$", "aallonpituus tyhjiössä"]]},
+       {"list": ["$\\alpha_1$ tulokulma", "$\\alpha_2$ taitekulma", "$n(\\lambda)$ taitekerroin", "$\\lambda$ aallonpituus tyhjiössä"], "f": "sym"},
        {"p": "Suurempi $n$: pienempi taitekulma eli suurempi suunnanmuutos."}
      ],
      "right": [{"fig": "kalvo/surface", "f": false}],
@@ -79,7 +79,7 @@
        {"math": "\\delta_\\text{p} = {n:k1-60-p:3}^\\circ, \\quad \\delta_\\text{v} = {n:k1-60-v:3}^\\circ", "f": "arvot"},
        {"p": "Violetti poikkeaa eniten.", "f": "arvot"}
      ],
-     "right": [{"fig": "fy7-11/prism-angles", "crop": "20 0 560 336", "f": false}],
+     "right": [{"fig": "kalvo/prism-angles", "crop": "20 0 560 336", "f": false}],
      "notes": "Ikkunalasin pinnat ovat yhdensuuntaiset, prisman vinot: siksi prisma levittää värit näkyviin."},
 
     {"type": "kokeile", "id": "aine", "title": "Missä aineessa värit erkanevat eniten?", "poster": "fy7-11/prism",

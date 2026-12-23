@@ -47,16 +47,26 @@ def circle():
     return crop(svg, 30, -52, 570, 452)
 
 
+def spectrometer():
+    """The page's figure with the selector's name lifted clear of the upper plate."""
+    spec = importlib.util.spec_from_file_location("fy72_page_figures", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    svg = page.spectrometer()
+    m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*nopeusvalitsin)', svg, re.S)
+    assert m
+    return svg[:m.start(1)] + f"{float(m[1]) - 6:g}" + svg[m.end(1):]
+
+
 def chamber(f, x, y, w, h):
     f.rect(x, y, w, h, GLASS, INK, 3, 10)
 
 
 def title():
-    f = Fig("fy72k-title", 500, "Positiivinen hiukkanen ympyräradalla magneettikentässä, joka osoittaa paperista ulos: nopeus on radan "
+    f = Fig("fy72k-title", 516, "Positiivinen hiukkanen ympyräradalla magneettikentässä, joka osoittaa paperista ulos: nopeus on radan "
             "tangentin suuntainen ja magneettinen voima osoittaa kohti keskipistettä.", width=500, size=40)
-    f.rect(0, 0, 500, 500, GLASS, None, 0, 16)
-    cx, cy, R = 240, 270, 165
-    for x, y in ((45, 55), (145, 45), (445, 55), (45, 165), (45, 380), (445, 380), (45, 465), (145, 465), (345, 465), (445, 465),
+    f.rect(0, 0, 500, 516, GLASS, None, 0, 16)
+    cx, cy, R = 240, 278, 165
+    for x, y in ((45, 55), (145, 45), (445, 55), (45, 165), (45, 380), (445, 380), (45, 478), (145, 478), (345, 478), (445, 478),
                  (165, 220), (165, 345), (290, 345), (445, 285)):
         dot(f, x, y, 11)
     f.circle(cx, cy, R, "none", INK, 3)
@@ -234,7 +244,7 @@ def selector():
     for x in (200, 285, 370):
         for y in (120, 295):
             dot(f, x, y, 14)
-    f.tex(408, 160, r"\overline{B}", "middle", FIELD, 46, 50)
+    f.tex(408, 268, r"\overline{B}", "middle", FIELD, 46, 50)
     f.line(8, 210, 512, 210, BEAM, 4, "14 10")
     f.arrow(190, 210, 340, 210, VEL, 8, 28)
     charge(f, 190, 210, True, 22)
@@ -279,4 +289,4 @@ def carbon():
 
 FIGURES = {"title": title, "opt-straight": opt_straight, "opt-down": opt_down, "opt-up": opt_up, "opt-spiral": opt_spiral,
            "angle": angle, "e-fbd": e_fbd, "deut": deut, "deut-r": deut_r, "pe": pe, "selector": selector,
-           "selector-fbd": selector_fbd, "carbon": carbon, "circle": circle}
+           "selector-fbd": selector_fbd, "carbon": carbon, "circle": circle, "spectrometer": spectrometer}

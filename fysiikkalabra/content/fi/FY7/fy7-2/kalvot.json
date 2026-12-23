@@ -19,11 +19,14 @@
     {"type": "kokeile", "id": "kokeile-kentta", "title": "Protoni magneettikentässä", "poster": "fy7-2/circle-path",
      "notes": "Tarkista ennuste: aseta kentän suunta paperiin sisään ja paina Laukaise. Muuta sitten magneettikenttää ja vauhtia. Mitä vauhdille tapahtuu matkan aikana (lukemat)?"},
 
-    {"type": "muistiinpano", "id": "voima", "title": "Magneettinen voima", "cols": "c46", "pen": true,
+    {"type": "muistiinpano", "id": "voima", "title": "Magneettinen voima", "pen": true,
      "left": [
        {"p": "Magneettikenttä vaikuttaa vain **liikkuvaan** varaukseen.", "f": false},
        {"math": "F_\\text{m} = |q| v B \\sin\\alpha", "main": true},
-       {"symbols": [["$|q|$", "varauksen suuruus ($\\text{C}$)"], ["$v$", "vauhti ($\\text{m/s}$)"], ["$B$", "magneettivuon tiheys ($\\text{T}$)"], ["$\\alpha$", "nopeuden ja kentän välinen kulma"]]},
+       {"p": "$|q|$\u2003varauksen suuruus ($\\text{C}$)", "f": "s"},
+       {"p": "$v$\u2003vauhti ($\\text{m/s}$)", "f": "s"},
+       {"p": "$B$\u2003magneettivuon tiheys ($\\text{T}$)", "f": "s"},
+       {"p": "$\\alpha$\u2003nopeuden ja kentän välinen kulma", "f": "s"},
        {"p": "$\\alpha = 90^\\circ$: suurin voima. Kentän suuntaan liikkuessa voima on nolla."}
      ],
      "right": [{"fig": "kalvo/angle", "f": false}],
@@ -103,14 +106,14 @@
        {"math": "m = \\frac{|q| B_2 r}{v}", "main": true},
        {"p": "Samalla varauksella **raskaammat ionit osuvat kauemmas**: isotoopit erottuvat."}
      ],
-     "right": [{"fig": "fy7-2/spectrometer", "f": false, "crop": "0 0 590 385"}]},
+     "right": [{"fig": "kalvo/spectrometer", "f": false, "crop": "0 0 590 385"}]},
 
     {"type": "esimerkki", "id": "esim2", "title": "Mikä ioni osui ilmaisimeen?", "box": "Esimerkki 2", "cols": "c64", "pen": false,
      "left": [
-       {"p": "Nopeusvalitsimessa $E = 7{,}50 \\cdot 10^{4}\\,\\text{V/m}$ ja $B_1 = 0{,}250\\,\\text{T}$. Yksittäin positiivisesti varattu ioni ($q = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$) kulkee läpi ja kaartuu kentässä $B_2 = 0{,}350\\,\\text{T}$.", "f": false},
+       {"p": "Nopeusvalitsimessa $E = 7{,}50 \\cdot 10^{4}\\,\\text{V/m}$ ja $B_1 = 0{,}250\\,\\text{T}$. Yksittäin positiivisesti varattu ioni ${(q = 1{,}602 \\cdot 10^{-19}\\,\\text{C})}$ kulkee läpi ja kaartuu kentässä $B_2 = 0{,}350\\,\\text{T}$.", "f": false},
        {"p": "Se osuu ilmaisimeen $21{,}3\\,\\text{cm}$:n päähän raosta.", "f": false},
        {"p": "**a)** Mikä on ionin vauhti?", "f": false},
-       {"p": "**b)** Mikä on ionin massa yksikössä $\\text{u}$ ($1\\,\\text{u} = 1{,}661 \\cdot 10^{-27}\\,\\text{kg}$)?", "f": false}
+       {"p": "**b)** Mikä on ionin massa yksikössä $\\text{u}$ ${(1\\,\\text{u} = 1{,}661 \\cdot 10^{-27}\\,\\text{kg})}$?", "f": false}
      ],
      "right": [{"fig": "kalvo/carbon", "f": false}]},
 

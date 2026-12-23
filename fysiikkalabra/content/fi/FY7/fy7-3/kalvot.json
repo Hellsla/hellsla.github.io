@@ -53,7 +53,9 @@
      "left": [
        {"p": "Magneettivuon tiheys etäisyydellä $r$ pitkästä suorasta johtimesta:", "f": false},
        {"math": "B = \\frac{\\mu_0 I}{2\\pi r}", "main": true},
-       {"symbols": [["$B$", "magneettivuon tiheys ($\\text{T}$)"], ["$I$", "virta ($\\text{A}$)"], ["$r$", "etäisyys johtimesta ($\\text{m}$)"]], "f": "s"},
+       {"p": "$B$\u2003magneettivuon tiheys ($\\text{T}$)", "f": "s"},
+       {"p": "$I$\u2003virta ($\\text{A}$)", "f": "s"},
+       {"p": "$r$\u2003etäisyys johtimesta ($\\text{m}$)", "f": "s"},
        {"p": "$\\mu_0 \\approx 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$", "f": "s"},
        {"p": "Kaksinkertainen etäisyys **puolittaa** kentän."}
      ],
@@ -94,7 +96,9 @@
      "left": [
        {"p": "Käämi paljon pidempi kuin paksu, sisällä vain ilmaa. Keskellä:", "f": false},
        {"math": "B = \\mu_0 \\frac{N I}{l}", "main": true},
-       {"symbols": [["$N$", "kierrosten lukumäärä"], ["$I$", "virta ($\\text{A}$)"], ["$l$", "pituus ($\\text{m}$)"]]},
+       {"p": "$N$\u2003kierrosten lukumäärä", "f": "s"},
+       {"p": "$I$\u2003virta ($\\text{A}$)", "f": "s"},
+       {"p": "$l$\u2003pituus ($\\text{m}$)", "f": "s"},
        {"p": "Ratkaisee **kierrostiheys** $N : l$, ei pelkkä kierrosten määrä."},
        {"p": "Käämin päässä kenttä on noin puolet keskikohdan arvosta."}
      ],

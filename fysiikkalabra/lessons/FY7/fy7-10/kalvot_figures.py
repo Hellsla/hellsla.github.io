@@ -23,11 +23,11 @@ def _water(f, fid, x, y, w, h):
 
 def title():
     a1, a2 = 50, refr(50, 1.00, 1.33)
-    f = Fig("kal710-title", 540, "Valonsäde tulee ilmasta vedenpintaan: osa heijastuu ja osa taittuu kohti normaalia.", width=560, size=38)
+    f = Fig("kal710-title", 573, "Valonsäde tulee ilmasta vedenpintaan: osa heijastuu ja osa taittuu kohti normaalia.", width=560, size=38)
     cx, cy, L = 280, 270, 260
-    _water(f, "kal710-t-w", 0, cy, 560, 270)
+    _water(f, "kal710-t-w", 0, cy, 560, 303)
     f.line(0, cy, 560, cy, INK, 3)
-    normal(f, cx, 20, 525)
+    normal(f, cx, 20, 555)
     ray(f, cx - L * S(a1), cy - L * C(a1), cx, cy, w=6, head=24)
     arc(f, cx, cy, 80, -a1, 0, w=3)
     f.tex(cx - 122 * S(25), cy - 122 * C(25), r"\alpha_1", "middle", size=42)
@@ -159,7 +159,7 @@ def directions():
         A = (cx - 160 * S(a), cy - 160 * C(a))
         W = (cx + 130 * S(w), cy + 130 * C(w))
         if up:       # the same path backwards: from the water into the air
-            ray(f, W[0], W[1], cx, cy, w=5, head=20, at=0.45)
+            ray(f, W[0], W[1], cx, cy, w=5, head=20, at=0.2)
             ray(f, cx, cy, A[0], A[1], w=5, head=20, at=0.55)
         else:
             ray(f, A[0], A[1], cx, cy, w=5, head=20, at=0.45)

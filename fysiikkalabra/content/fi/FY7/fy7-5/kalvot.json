@@ -90,7 +90,7 @@
 
     {"type": "ratkaisu", "id": "ratk1", "pen": true, "title": "Ratkaisu: heikkenevä sähkömagneetti", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
-       {"p": "$N = 80$, $\\ a = 0{,}060\\,\\text{m}$, $\\ B_1 = 0{,}45\\,\\text{T}$, $\\ B_2 = 0{,}15\\,\\text{T}$, $\\ \\Delta t = 0{,}30\\,\\text{s}$", "f": false},
+       {"p": "$N = 80$, $a = 0{,}060\\,\\text{m}$, $B_1 = 0{,}45\\,\\text{T}$, $B_2 = 0{,}15\\,\\text{T}$, $\\Delta t = 0{,}30\\,\\text{s}$", "f": false},
        {"h": "a) Kenttä kohtisuorassa kierroksia vastaan: $\\Phi = BA$"},
        {"math": "|\\Delta\\Phi| = |B_2 - B_1|\\,a^2"},
        {"math": "|\\Delta\\Phi| = 0{,}30\\,\\text{T} \\cdot (0{,}060\\,\\text{m})^2 \\approx {n:e1dPhi:2}\\,\\text{mWb}"},

@@ -23,11 +23,13 @@ def step(f, key, draw):
 
 
 def title():
-    f = Fig("kal14-title", 460, "Saippuakuplia, joiden pinnassa on kalvon paksuudesta laskettuja interferenssivärejä.", width=460, size=30)
-    f.rect(0, 0, 460, 460, "#101a2b", None, 0, 18)
+    f = Fig("kal14-title", 472, "Saippuakuplia, joiden pinnassa on kalvon paksuudesta laskettuja interferenssivärejä.", width=460, size=30)
+    f.rect(0, 0, 460, 472, "#101a2b", None, 0, 18)
+    f.add('<g transform="translate(0 6)">')
     P._bubble(f, "kal14-b1", 205, 250, 185, 30, 900, 0.95)
     P._bubble(f, "kal14-b2", 385, 80, 58, 150, 700, 0.95)
     P._bubble(f, "kal14-b3", 80, 64, 36, 200, 650, 0.95)
+    f.add("</g>")
     return f.svg()
 
 
@@ -169,7 +171,7 @@ def phase():
 def two_films():
     f = Fig("kal14-two", 760, "Saippuakalvossa ilmassa vain yläpinnan heijastus kääntää aallon; lasin pinnoitteessa molemmat heijastukset kääntävät.", size=36)
     for y0, film_fill, below, names, marks, head in (
-            (0, GLASS, WHITE, (r"\text{ilma } 1{,}00", r"\text{kalvo } 1{,}33", r"\text{ilma } 1{,}00"), 1, "saippuakalvo: 1 kääntö"),
+            (0, GLASS, "none", (r"\text{ilma } 1{,}00", r"\text{kalvo } 1{,}33", r"\text{ilma } 1{,}00"), 1, "saippuakalvo: 1 kääntö"),
             (390, FILM_COAT, GLASS_DEEP, (r"\text{ilma } 1{,}00", r"\text{pinnoite } 1{,}38", r"\text{lasi } 1{,}52"), 2, "pinnoite lasilla: 2 kääntöä")):
         f.tex(10, y0 + 26, r"\text{%s}" % head, "start", INK, 38, 580)
         yt, yb = y0 + 160, y0 + 270

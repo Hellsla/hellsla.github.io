@@ -149,7 +149,7 @@ def _coil(solved):
         f.add(f'<line x1="{x - st * 0.3:.1f}" y1="{yc - rr}" x2="{x + st * 0.3:.1f}" y2="{yc + rr}" stroke="{COPPER}" stroke-width="6" stroke-linecap="round"/>')
     f.path(f"M{x0 + st * 0.2:.1f},{yc + rr} V{yc + rr + 60} H{x0 - 60}", stroke=INK, w=3)
     f.path(f"M{x1 - st * 0.2:.1f},{yc + rr} V{yc + rr + 60} H{x1 + 60}", stroke=INK, w=3)
-    f.arrow(x0 - 50, yc + rr + 60, x0 + 8, yc + rr + 60, CURRENT, 7, 26)
+    f.arrow(x0 - 58, yc + rr + 60, x0 - 8, yc + rr + 60, CURRENT, 7, 26)
     f.tex((x0 + x1) / 2, yc + rr + 100, r"I = 2{,}50\,\text{A}", "middle", CURRENT, 36, 230)
     yd = yc - rr - 34
     f.line(x0, yd, x1, yd, INK, 3)

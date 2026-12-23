@@ -75,8 +75,8 @@ def wholly():
         for j in range(4):
             if not (i in (5, 6) and j == 1):    # room for the velocity and its letter
                 cross(f, 125 + 48 * i, 46 + 60 * j, 8, FIELD, 3.5)
-    f.rect(215, 66, 140, 140, "none", COPPER, 10, 4)
-    f.arrow(368, 136, 470, 136, VEL, 8, 28)
+    f.rect(197, 66, 144, 140, "none", COPPER, 10, 4)    # its sides run between the crosses
+    f.arrow(354, 136, 462, 136, VEL, 8, 28)
     f.tex(420, 102, r"\overline{v}", "middle", VEL, 44)
     f.tex(518, 40, r"\overline{B}", "start", FIELD, 46)
     return f.svg()
@@ -97,15 +97,19 @@ def opt_max(): return _option("k75-od", 52, "suurin", "Mittarin neula on käänt
 
 def faraday():
     f = Fig("k75-faraday", 650, "Faradayn koe kolmessa vaiheessa: magneetti työnnetään käämiin ja neula kääntyy oikealle, magneetti on paikallaan käämin sisällä ja neula on nollassa, magneetti vedetään pois ja neula kääntyy vasemmalle.", width=600, size=36)
-    for k, (title_, mx, v, angle) in enumerate(((r"\text{sisään}", 20, 1, 36), (r"\text{paikallaan}", 236, 0, 0), (r"\text{ulos}", 20, -1, -36))):
+    for k, (title_, mx, v, angle) in enumerate(((r"\text{sisään}", 20, 1, 36), (r"\text{paikallaan}", 249, 0, 0), (r"\text{ulos}", 20, -1, -36))):
         oy = 210 * k
         f.tex(20, oy + 40, title_, "start", INK, 40, 240)
         cy = oy + 130
         f.path(f"M260,{cy - 50} C300,{cy - 120} 440,{cy - 100} 470,{cy - 40}", stroke=INK, w=3)
         f.path(f"M370,{cy + 50} C420,{cy + 90} 500,{cy + 70} 524,{cy + 26}", stroke=INK, w=3)
         meter(f, 516, cy - 24, 62, angle)
-        magnet(f, mx, cy - 24, 140, 48, 32)
+        magnet(f, mx, cy - 24, 132, 48, 30)
         coil(f, 260, 370, cy, 50, 6, 5)
+        if not v:    # the magnet is inside the coil: its letters are drawn again, over the turns
+            for x, pole, colour in ((mx + 33, "S", SPOLE), (mx + 99, "N", NPOLE)):
+                f.rect(x - 14, cy - 17, 28, 34, colour, "none", 0, 6)
+                f.tex(x, cy, r"\text{%s}" % pole, "middle", INK, 30)
         if v:
             x1, x2 = (50, 160) if v > 0 else (160, 50)
             f.arrow(x1, cy - 48, x2, cy - 48, VEL, 7, 24)
@@ -177,7 +181,7 @@ def law():
     for y in (300, 370, 440):
         f.line(30, y, 470, y, FIELD, 3.5)
         f.path(f"M494,{y} l-24,-10 v20 Z", FIELD)
-    f.tex(360, 335, r"\overline{B}\ \text{kasvaa}", "start", FIELD, 38, 160)
+    f.tex(370, 335, r"\overline{B}\ \text{kasvaa}", "start", FIELD, 38, 160)
     leads(f, 160, 340, 275, 250, 100)
     meter(f, 250, 100, 78, 36)
     coil(f, 160, 340, 370, 95, 8, 8)

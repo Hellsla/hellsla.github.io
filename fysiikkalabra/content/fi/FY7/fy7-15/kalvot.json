@@ -65,7 +65,7 @@
    "id": "polarisaatio",
    "title": "Valo on poikittaista aaltoa",
    "pen": true,
-   "cols": "c64",
+   "cols": "",
    "left": [
     {
      "p": "**Polarisaatiosuunta** on suunta, johon valon **sähkökenttä** värähtelee.",
@@ -195,6 +195,7 @@
    "id": "malus",
    "title": "Malusin laki (syventävä)",
    "pen": true,
+   "cols": "",
    "left": [
     {
      "p": "Sähkökentän komponentti $E_0\\cos\\theta$ pääsee läpi.",
@@ -207,23 +208,9 @@
      "math": "I = I_0 \\cos^2\\theta",
      "main": true
     },
-    {
-     "symbols": [
-      [
-       "$I_0$",
-       "tuleva **polarisoitunut** valo"
-      ],
-      [
-       "$I$",
-       "läpi tullut valo"
-      ],
-      [
-       "$\\theta$",
-       "polarisaatio- ja läpäisysuunnan kulma"
-      ]
-     ],
-     "f": "s"
-    },
+    {"p": "$I_0$: tuleva **polarisoitunut** valo", "f": "s"},
+    {"p": "$I$: läpi tullut valo", "f": "s"},
+    {"p": "$\\theta$: polarisaatio- ja läpäisysuunnan kulma", "f": "s"},
     {
      "p": "$30^\\circ \\to 75\\,\\%$, $\\ 45^\\circ \\to 50\\,\\%$, $\\ 60^\\circ \\to 25\\,\\%$"
     }
@@ -335,6 +322,7 @@
    "id": "brewster",
    "title": "Brewsterin laki (syventävä)",
    "pen": true,
+   "cols": "",
    "left": [
     {
      "p": "**Brewsterin kulmassa** heijastunut valo on **täysin** polarisoitunutta, ja $\\alpha_2 = 90^\\circ - \\alpha_\\text{B}$.",
@@ -348,19 +336,8 @@
      "main": true,
      "f": "b"
     },
-    {
-     "symbols": [
-      [
-       "$n_1$",
-       "aine, josta valo tulee"
-      ],
-      [
-       "$n_2$",
-       "aine, johon valo taittuu"
-      ]
-     ],
-     "f": "b"
-    },
+    {"p": "$n_1$: aine, josta valo tulee", "f": "b"},
+    {"p": "$n_2$: aine, johon valo taittuu", "f": "b"},
     {
      "p": "Ilmasta veteen $\\alpha_\\text{B} = {n:brew-water:3}^\\circ$."
     }
@@ -438,8 +415,7 @@
    "right": [
     {
      "fig": "kalvo/ex2-solved",
-     "crop": "5 40 590 430",
-     "f": false
+     "crop": "5 40 590 430"
     }
    ],
    "notes": "Tarkistus taittumislailla: 1,00 · sin 60,0° ≈ 1,73 · sin 30,0°. Yksikkömuunnoksia ei tarvita."

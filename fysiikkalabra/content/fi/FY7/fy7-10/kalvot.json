@@ -105,7 +105,7 @@
      ],
      "right": [{"fig": "kalvo/ex2", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: vihreä laser akryyliin", "box": "Ratkaisu 2", "cols": "c64", "pen": false,
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: vihreä laser akryyliin", "box": "Ratkaisu 2", "cols": "", "pen": false,
      "left": [
        {"h": "a) Aaltoliikkeen perusyhtälö ilmassa, $v_1 \\approx c$"},
        {"math": "c = f\\lambda_1 \\;\\Rightarrow\\; f = \\frac{c}{\\lambda_1}"},

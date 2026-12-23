@@ -17,7 +17,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Palatkaa perusteluun oikean käden säännön jälkeen."},
 
-    {"type": "muistiinpano", "id": "voima", "pen": true, "title": "Magneettikenttä työntää virtajohdinta", "cols": "c64",
+    {"type": "muistiinpano", "id": "voima", "pen": true, "title": "Magneettikenttä työntää virtajohdinta", "cols": "c46",
      "left": [
        {"p": "Sähkövirta on varausten liikettä. Kenttä kohdistaa voiman liikkuviin elektroneihin, ja ne välittävät sen johtimeen.", "f": false},
        {"p": "Voima $\\qf{\\overline{F}}$ on **kohtisuorassa** sekä virtaa että magneettikenttää $\\overline{B}$ vastaan."},
@@ -48,7 +48,8 @@
      "left": [
        {"p": "Suora johdin homogeenisessa kentässä:", "f": false},
        {"math": "\\qf{F} = I l B \\sin\\alpha", "main": true, "f": false},
-       {"symbols": [["$\\qf{F}$", "voima ($\\text{N}$)"], ["$I$", "virta ($\\text{A}$)"], ["$l$", "pituus kentässä ($\\text{m}$)"], ["$B$", "vuon tiheys ($\\text{T}$)"], ["$\\alpha$", "johtimen ja kentän kulma"]]},
+       {"symbols": [["$\\qf{F}$", "voima ($\\text{N}$)"], ["$I$", "virta ($\\text{A}$)"], ["$l$", "pituus kentässä ($\\text{m}$)"], ["$B$", "vuon tiheys ($\\text{T}$)"]], "f": "s"},
+       {"p": "$\\alpha$\u2003johtimen ja kentän kulma", "f": "s"},
        {"p": "Voimaa synnyttää vain johtimeen kohtisuora komponentti $B\\sin\\alpha$."},
        {"p": "$\\alpha = 90^\\circ$: suurin voima. $\\alpha = 0^\\circ$: voima on nolla."},
        {"math": "1\\,\\text{T} = 1\\,\\tfrac{\\text{N}}{\\text{A}\\cdot\\text{m}}"}
@@ -59,7 +60,7 @@
     {"type": "esimerkki", "id": "esim1", "pen": false, "title": "Johdin magneetin navoissa", "box": "Esimerkki 1", "cols": "c64",
      "left": [
        {"p": "Suorasta johtimesta $8{,}0\\,\\text{cm}$ on homogeenisessa magneettikentässä, jonka magneettivuon tiheys on $0{,}12\\,\\text{T}$. Johtimessa kulkee $3{,}5\\,\\text{A}$:n virta.", "f": false},
-       {"p": "Kuinka suuri voima johtimeen kohdistuu, kun se on", "f": false},
+       {"p": "Kuinka suuri voima johtimeen kohdistuu, kun se\u00a0on", "f": false},
        {"p": "**a)** kohtisuorassa kenttää vastaan", "f": false},
        {"p": "**b)** $50^\\circ$:n kulmassa kenttään nähden?", "f": false}
      ],
@@ -106,7 +107,7 @@
      ],
      "notes": "Kysy: miksi homogeeninen kenttä ei kävisi? Kelan vastakkaisiin puoliin kohdistuvat voimat kumoaisivat toisensa."},
 
-    {"type": "esimerkki", "id": "esim2", "pen": false, "title": "Kaiuttimen puhekela", "box": "Esimerkki 2", "cols": "c64",
+    {"type": "esimerkki", "id": "esim2", "pen": false, "title": "Kaiuttimen puhekela", "box": "Esimerkki 2", "cols": "c46",
      "left": [
        {"p": "Puhekelassa on $60$ kierrosta ohutta johdinta, ja kelan säde on $1{,}3\\,\\text{cm}$. Säteittäisen kentän magneettivuon tiheys raossa on $0{,}95\\,\\text{T}$, ja kenttä on kohtisuorassa johdinta vastaan.", "f": false},
        {"p": "Kuinka suuri voima kelaan kohdistuu, kun virta on $1{,}5\\,\\text{A}$?", "f": false}

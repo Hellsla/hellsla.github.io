@@ -18,7 +18,7 @@ def crop(svg, x, y, w, h):
 
 def title():
     """The page's forge: the hearth and the glowing rod."""
-    return crop(page.hero(), 170, 0, 600, 600)
+    return crop(page.hero(), 177, 0, 586, 600)
 
 
 def _option(key, label, peak):

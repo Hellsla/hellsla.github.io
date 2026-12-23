@@ -17,10 +17,10 @@
     {"type": "kokeile", "id": "kierros", "title": "Kierrä kompassia magneetin ympäri", "poster": "fy7-1/bar-field",
      "notes": "Valitse Maan kenttä: pois ja Suunta φ = 90°. Vedä sitten kompassia magneetin ympäri. Näytä kompassiruudukko."},
 
-    {"type": "muistiinpano", "id": "navat", "title": "Magneetin navat", "cols": "c46", "pen": true,
+    {"type": "muistiinpano", "id": "navat", "title": "Magneetin navat", "cols": "c37", "pen": true,
      "left": [
        {"p": "Magneetin vaikutus on voimakkain sen päissä, **navoissa**.", "f": false},
-       {"p": "Pohjoiseen kääntyvä pää on **pohjoisnapa** $\\text{N}$, toinen **etelänapa** $\\text{S}$."},
+       {"p": "Pohjoiseen kääntyvä pää on **pohjoisnapa** $\\text{N}$, toinen **etelänapa**\u00a0$\\text{S}$."},
        {"p": "Samannimiset navat **hylkivät**, erinimiset **vetävät** toisiaan."},
        {"p": "Navat esiintyvät aina pareittain: magneetti on **magneettinen dipoli**."}
      ],
@@ -44,7 +44,7 @@
        {"p": "Viivat ovat **suljettuja silmukoita**, eivätkä ne leikkaa."},
        {"p": "Tiheät viivat: **voimakas** kenttä."}
      ],
-     "right": [{"fig": "fy7-1/bar-field", "crop": "8 8 584 364"}]},
+     "right": [{"fig": "kalvo/field", "crop": "8 8 584 364"}]},
 
     {"type": "tilanne", "id": "viila", "title": "Miksi rauta hakeutuu magneettiin?",
      "left": [{"img": "pics/fy7/horseshoe-magnet-filings.webp", "alt": "Hevosenkenkämagneetin navoille ja ympärille tarttunutta rautaviilaa.", "f": false}],

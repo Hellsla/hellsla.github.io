@@ -157,7 +157,7 @@ def setup1():
     f.line(ox + 90 * math.sin(a), oy - 90 * math.cos(a), ox + 195 * math.sin(a), oy - 195 * math.cos(a), INK, 3, "10 8")
     f.path(f"M{ox},{oy - r} A{r},{r} 0 0 1 {ox + r * math.sin(a):.1f},{oy - r * math.cos(a):.1f}", stroke=INK, w=3)
     f.tex(200, 85, r"30^\circ", "start")
-    f.tex(130, 60, r"\text{P}", "middle", MUTED)
+    f.tex(92, 60, r"\text{P}", "middle", MUTED)
     f.arrow(60, 110, 60, 45, MUTED, 4, 18)
     page.bar(f, 310, 245, 270, 70, n_right=True)
     return crop(f.svg(), 35, 25, 555, 355)
@@ -223,6 +223,17 @@ def incl_sol():
     return crop(f.svg(), 10, 0, 400, 515)
 
 
-FIGURES = {"title": title, "opt-west": lambda: _opt("kal71-ow", math.pi), "opt-south": lambda: _opt("kal71-os", -math.pi / 2),
+def field():
+    """The page's bar-magnet figure with the compasses above and below moved off the arrowheads (on that axis the field
+    stays horizontal, so the needles keep their direction)."""
+    draw = page.compass
+    page.compass = lambda f, x, y, *a: draw(f, x, {82: 62, 300: 318}.get(y, y) if x == 300 else y, *a)
+    try:
+        return page.bar_field()
+    finally:
+        page.compass = draw
+
+
+FIGURES = {"field": field, "title": title, "opt-west": lambda: _opt("kal71-ow", math.pi), "opt-south": lambda: _opt("kal71-os", -math.pi / 2),
            "opt-north": lambda: _opt("kal71-on", math.pi / 2), "opt-east": lambda: _opt("kal71-oe", 0.0), "nail": nail,
            "declination": declination, "earth": earth, "tesla": tesla, "vsum": vsum, "setup1": setup1, "tri1": tri1, "incl": incl, "incl-sol": incl_sol}

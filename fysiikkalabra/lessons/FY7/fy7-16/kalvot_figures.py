@@ -29,7 +29,7 @@ def charger():
     f.line(300, 20, 300, 370, RULE, 2, "7 6")
     f.tex(150, 30, r"z = 3\,\text{mm}", "middle", w=220)
     f.tex(450, 30, r"z = 20\,\text{mm}", "middle", w=230)
-    f.tex(150, 185, r"\text{puhelin}", "middle", w=170, bg=True)
+    f.tex(150, 152, r"\text{puhelin}", "middle", w=170, bg=True)
     f.tex(450, 115, r"\text{puhelin}", "middle", w=170, bg=True)
     f.tex(150, 345, r"\text{laturi}", "middle", w=150)
     f.tex(450, 345, r"\text{laturi}", "middle", w=150)
@@ -156,7 +156,7 @@ def hob():
     f.line(50, 258, 60, 280, MUTED, 2)
     f.tex(585, 140, r"\text{vesi}", "end", w=100)
     f.line(510, 140, 436, 140, MUTED, 2)
-    f.tex(300, 345, r"\text{kela}", "middle", w=100, bg=True)
+    f.tex(300, 440, r"\text{kela}", "middle", w=100)
     return f.svg()
 
 
@@ -226,7 +226,7 @@ def loss():
     Lh = 10 * math.log10(2) / 0.18
     ax.guide(Lh, 50); ax.point(Lh, 50, RAY)
     f.tex(ax.X(Lh) + 16, ax.Y(50) - 34, r"\approx 17\,\text{km}", "start", w=220)
-    f.tex(20, 35, r"P : P_0\ (\%)", "start", w=240)
+    f.tex(20, 22, r"P : P_0\ (\%)", "start", w=240)
     f.tex(550, 35, r"a = 0{,}18\,\text{dB/km}", "end", w=310)
     f.tex(550, 470, r"L\ (\text{km})", "end", w=200)
     return f.svg()

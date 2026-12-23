@@ -8,7 +8,7 @@
 
     {"type": "ennusta", "id": "ennuste", "title": "Lämpötila kaksinkertaistuu. Missä huippu on?", "box": "Ennusta",
      "left": [
-       {"p": "Huippu = voimakkaimman säteilyn aallonpituus. Katkoviiva: $3000\\,\\text{K}$, musta: $6000\\,\\text{K}$. Ei mittakaavassa.", "f": false},
+       {"p": "Huippu = voimakkaimman säteilyn aallonpituus. Katkoviiva: $3000\\,\\text{K}$, musta: $6000\\,\\text{K}$. Ei\u00a0mittakaavassa.", "f": false},
        {"options": [{"fig": "kalvo/opt-double"}, {"fig": "kalvo/opt-half", "right": true}, {"fig": "kalvo/opt-taller"}, {"fig": "kalvo/opt-quarter"}], "f": false},
        {"p": "**B:** huipun aallonpituus puolittuu. Kuumemman kappaleen huippu on lyhyemmällä aallonpituudella."}
      ],
@@ -102,7 +102,7 @@
      ],
      "right": [{"fig": "kalvo/wien", "f": false}]},
 
-    {"type": "esimerkki", "id": "esim2", "title": "Punertava tähti", "box": "Esimerkki 2", "cols": "c64", "pen": false,
+    {"type": "esimerkki", "id": "esim2", "title": "Punertava tähti", "box": "Esimerkki 2", "cols": "", "pen": false,
      "left": [
        {"p": "Tähden säteilyn spektrin huippu on aallonpituudella $850\\,\\text{nm}$. Oletetaan, että tähti säteilee kuin musta kappale.", "f": false},
        {"p": "**a)** Kuinka suuri on tähden pintalämpötila?", "f": false},

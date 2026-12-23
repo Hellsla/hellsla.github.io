@@ -38,7 +38,7 @@ def title():
     pts.append((460, last[1] + (460 - last[0]) / 190 * (-2 * last[1])))
     ray(f, pts, w=10, arrow_at=[1, 2, 3, 4])
     f.add('</g></g>')
-    return f.svg()
+    return view(f.svg(), "7 0 586 600")
 
 
 def _water(f, ys, h, y_top=0):
@@ -58,7 +58,7 @@ def water30():
     arc(f, hx, ys, 90, 90 + a1, 90, INK, 2.5)
     arc(f, hx, ys, 70, -90, -90 + b, INK, 2.5)
     f.tex(hx - 34, ys + 136, r"30^\circ", "middle", INK, 36, 90)
-    f.tex(hx + 52, ys - 108, r"41{,}7^\circ", "middle", INK, 36, 130)
+    f.tex(hx + 49, ys - 108, r"41{,}7^\circ", "middle", INK, 36, 130)
     f.tex(40, 190, r"\text{ilma}", "start", INK, 36)
     f.tex(40, 450, r"\text{vesi}", "start", INK, 36)
     return f.svg()
