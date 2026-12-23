@@ -1,0 +1,84 @@
+{
+ "title": "Liike kuvaajina",
+ "calc": {"v1": "0.60*25", "A1": "0.5*25*0.60*25", "A2": "0.60*25*50", "s": "0.5*25*0.60*25+0.60*25*50"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-liike/hero", "keys": ["Kulmakerroin ja pinta-ala", "Tasainen ja tasaisesti kiihtyvä liike", "Etumerkit kertovat suunnan"],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Kumpi kärry on edellä hetkellä $t_1$?", "cols": "c46",
+   "left": [{"p": "Kärryt lähtevät samasta kohdasta hetkellä $t = 0$. Suorat leikkaavat hetkellä $t_1$.", "f": false},
+     {"options": [{"text": "A on edellä", "right": true}, {"text": "B on edellä"}, {"text": "Ne ovat samassa kohdassa"}], "f": false},
+     {"p": "**A** on edellä: A:n alle jäävä pinta-ala on kaksi kertaa suurempi. Leikkauspisteessä vain nopeudet ovat samat."}],
+   "right": [{"fig": "kalvo/racers", "f": false}],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. A:n ala on suorakulmio v·t₁, B:n kolmio puolet siitä."},
+
+  {"type": "muistiinpano", "id": "mallit", "title": "Kaksi liikemallia", "cols": "c46",
+   "left": [{"h": "Tasainen liike: $v$ on vakio", "f": false},
+     {"math": "x = x_0 + vt", "main": true},
+     {"h": "Tasaisesti kiihtyvä: $a$ on vakio"},
+     {"math": "v = v_0 + at", "f": "k"},
+     {"math": "x = x_0 + v_0 t + \\tfrac{1}{2}at^2", "main": true, "f": "k"},
+     {"symbols": [["$x_0$", "alkupaikka ($\\text{m}$)"], ["$v_0$", "alkunopeus ($\\text{m/s}$)"], ["$a$", "kiihtyvyys ($\\text{m/s}^2$)"], ["$t$", "aika ($\\text{s}$)"]], "f": "k"}],
+   "right": [{"fig": "kalvo/models", "f": false}]},
+
+  {"type": "teoria", "id": "kaksi-toimintoa", "title": "Kulmakerroin alas, pinta-ala ylös", "cols": "c46",
+   "left": [{"p": "**Kulmakerroin** vie paikasta nopeuteen ja nopeudesta kiihtyvyyteen.", "f": false},
+     {"math": "v = \\frac{\\Delta x}{\\Delta t}, \\quad a = \\frac{\\Delta v}{\\Delta t}"},
+     {"p": "**Pinta-ala** vie nopeudesta siirtymään."},
+     {"p": "Aika-akselin alapuolinen pinta-ala on **negatiivista** siirtymää."}],
+   "right": [{"fig": "fy9-liike/puolisuunnikas", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Tasaisesti kiihtyvä liike: ennusta kuvaaja", "sim": "fy4-2", "poster": "fy9-liike/hero", "notes": "Kysy ensin, miltä (t, v)-kuvaaja näyttää. Muuta alkunopeutta ja kiihtyvyyttä; valitse myös negatiivinen kiihtyvyys ja kysy, mihin nuolet osoittavat."},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Kysy ensin luokalta: mistä tehtävästä tiedät, että pitää käyttää pinta-alaa?"},
+
+  {"type": "pohdi", "id": "virhe-radasta", "title": "Virhe 1: kuvaaja ei ole kuva radasta", "cols": "c46",
+   "left": [{"p": "Opiskelija sanoo: ”Viiva nousee ja tasaantuu, joten auto ajaa mäen päälle.” Mitä kuvaaja kertoo?", "f": false},
+     {"p": "**Paikka kasvaa** tasaisesti, sitten auto pysyy paikallaan. Viivan korkeus on paikka, ei mäki.", "f": "v"},
+     {"p": "Muista myös: nopeus on $\\Delta x : \\Delta t$, ei $x : t$."}],
+   "right": [{"fig": "kalvo/not-a-map", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-etumerkki", "title": "Virhe 2: miinus ei aina tarkoita hidastumista", "cols": "c46",
+   "left": [{"p": "Kummankin auton kiihtyvyys on negatiivinen. Kumpi hidastuu?", "f": false},
+     {"p": "**Ylempi.** Vauhti pienenee, kun $\\overline{a}$ ja $\\overline{v}$ ovat **vastakkaissuuntaiset**.", "f": "v"},
+     {"p": "Alemman auton vauhti kasvaa, koska suunnat ovat samat."}],
+   "right": [{"fig": "kalvo/braking", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-laki", "title": "Virhe 3: lakipisteessä kiihtyvyys ei ole nolla", "cols": "c46",
+   "left": [{"p": "Pallo heitetään vinosti ylöspäin. Mikä on sen kiihtyvyys radan korkeimmalla kohdalla, kun ilmanvastusta ei oteta huomioon?", "f": false},
+     {"p": "**$g = 9{,}81\\,\\text{m/s}^2$ alaspäin**, koko lennon ajan.", "f": "v"},
+     {"p": "Korkeimmalla kohdalla vain nopeuden pystykomponentti $v_y$ on nolla. Vaakasuora nopeus säilyy."}],
+   "right": [{"fig": "kalvo/top", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Bussi lähtee pysäkiltä", "cols": "c64",
+   "left": [{"p": "Bussi lähtee levosta ja kiihtyy tasaisesti $25\\,\\text{s}$ kiihtyvyydellä $0{,}60\\,\\text{m/s}^2$. Sen jälkeen se ajaa tasaisella nopeudella $50\\,\\text{s}$.", "f": false},
+     {"p": "**a)** Kuinka suuri on bussin nopeus kiihdytyksen lopussa?", "f": false},
+     {"p": "**b)** Kuinka pitkän matkan bussi kulkee yhteensä?", "f": false}],
+   "right": [{"fig": "kalvo/bus", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: bussi lähtee pysäkiltä", "cols": "c64",
+   "left": [{"h": "a) Nopeus tasaisesti kiihtyvässä liikkeessä"},
+     {"math": "v = v_0 + at = 0 + 0{,}60\\,\\text{m/s}^2 \\cdot 25\\,\\text{s} = {n:v1:2}\\,\\text{m/s}"},
+     {"h": "b) Matka on $(t,v)$-kuvaajan pinta-ala"},
+     {"math": "s = A_1 + A_2 = \\tfrac{1}{2}\\,v\\,t_1 + v\\,t_2", "main": true},
+     {"math": "A_1 = \\tfrac{1}{2} \\cdot {n:v1:2}\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx {n:A1:3}\\,\\text{m}"},
+     {"math": "A_2 = {n:v1:2}\\,\\text{m/s} \\cdot 50\\,\\text{s} = {n:A2:2}\\,\\text{m}"},
+     {"math": "s = A_1 + A_2 \\approx {n:s:2}\\,\\text{m}"},
+     {"answer": "$v = {n:v1:2}\\,\\text{m/s}$ ja $s \\approx {n:s:2}\\,\\text{m}$"}],
+   "right": [{"fig": "kalvo/bus-area", "f": false}],
+   "notes": "Järkevyys: 940 m 75 sekunnissa on keskimäärin noin 13 m/s, vähemmän kuin huippunopeus 15 m/s."},
+
+  {"type": "pohdi", "id": "edella", "title": "Kumpi pyöräilijä on edellä?", "cols": "c46",
+   "left": [{"p": "Kaksi pyöräilijää ajaa samaa tietä. Paikka-akseli osoittaa itään, ja molemmat ajavat **länteen**.", "f": false},
+     {"p": "**B** on edellä: sen paikkakoordinaatti on pienempi, ja ajo etenee kohti pieniä arvoja."},
+     {"p": "Kohtaaminen näkyisi leikkauspisteenä: $x_\\text{A}(t) = x_\\text{B}(t)$."}],
+   "right": [{"fig": "kalvo/cyclists", "f": false}],
+   "notes": "Kysy vielä: miten kuvaajasta näkee, kumpi ajaa kovempaa? (Yhtä kovaa: suorat ovat yhtä jyrkät.)"},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["**Kulmakerroin:** $x \\to v \\to a$", "**Pinta-ala:** $v \\to \\Delta x$", "Etumerkki kertoo **suunnan**.", "Kohtaaminen: paikat yhtä suuret. Suurin välimatka usein, kun nopeudet yhtä suuret.", "Muunna $\\text{km/h} \\to \\text{m/s}$ ennen sijoitusta."]}],
+   "right": [{"fig": "kalvo/models", "f": false}]}
+ ]
+}

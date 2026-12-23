@@ -1,0 +1,98 @@
+{
+ "title": "Mittaaminen, epävarmuus ja kuvaajat",
+ "calc": {"tb": "(8.1+8.7+8.4+8.2+8.6)/5", "dt": "(8.7-8.1)/2", "Q": "1.50/8.4", "Qmax": "1.50/8.1", "Qmin": "1.50/8.7", "dQ": "(1.50/8.1-1.50/8.7)/2"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "kalvo/hero", "keys": ["Tulos epävarmuuksineen", "Suora ja kulmakerroin", "Linearisointi, tangentti ja pinta-ala"],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Kumpi tapa antaa tarkemman jaksonajan?", "cols": "c46",
+   "left": [{"p": "Heilurin jaksonaika mitataan sekuntikellolla käsin.", "f": false},
+     {"options": [{"text": "Yksi jakso"}, {"text": "Kymmenen jaksoa, jaetaan kymmenellä", "right": true}, {"text": "Yhtä tarkat"}], "f": false},
+     {"p": "**Kymmenen jaksoa:** reaktioajan virhe jakautuu kymmenelle jaksolle."}],
+   "right": [{"fig": "kalvo/pendulum", "f": false}]},
+
+  {"type": "muistiinpano", "id": "tulos", "title": "Tulos ja sen epävarmuus", "cols": "c46",
+   "left": [{"p": "Toistetun mittauksen paras arvio on **keskiarvo** $\\bar{x}$.", "f": false},
+     {"math": "\\Delta x = \\frac{x_\\text{max} - x_\\text{min}}{2}", "main": true},
+     {"math": "\\varepsilon = \\frac{\\Delta x}{\\bar{x}} \\cdot 100\\,\\%"},
+     {"p": "Epävarmuus **yhteen** merkitsevään numeroon (kahteen, jos ensimmäinen on 1). Tulos samaan desimaaliin."}],
+   "right": [{"fig": "kalvo/range", "f": false}]},
+
+  {"type": "teoria", "id": "virhelajit", "title": "Satunnainen vai systemaattinen?", "cols": "c46",
+   "left": [{"p": "**Satunnaisvirhe** hajauttaa tuloksia. Keskiarvo vaimentaa sen vaikutusta.", "f": false},
+     {"p": "**Systemaattinen virhe** siirtää kaikkia tuloksia samaan suuntaan. Toisto ei poista sitä."},
+     {"p": "**Karkea virhe** näkyy muista poikkeavana tuloksena. Tarkista se, älä poista perustelematta."}],
+   "right": [{"fig": "kalvo/errors", "f": false}]},
+
+  {"type": "muistiinpano", "id": "suora", "title": "Suora ja kulmakerroin", "cols": "c46",
+   "left": [{"math": "y = kx + b", "main": true, "f": false},
+     {"math": "k = \\frac{\\Delta y}{\\Delta x}"},
+     {"p": "$k$ luetaan suoran **kahdesta kaukana toisistaan olevasta pisteestä**."},
+     {"p": "Yksikkö: $[y] / [x]$. Vakiotermi $b$ on $y$, kun $x = 0$."}],
+   "right": [{"fig": "kalvo/slope", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Sovita suora itse", "sim": "fy1-4", "poster": "kalvo/hero", "notes": "Sovittakaa suora silmämäärin ja päätelkää kulmakertoimen yksikkö. Näytä vasta sitten laskettu paras suora."},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä luen aineistosta?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Koevastaukseen kirjoitetaan aina, mistä luettiin ja mitä luettu arvo tarkoittaa."},
+
+  {"type": "teoria", "id": "linearisointi", "title": "Linearisointi: valitse akselit", "cols": "c46",
+   "left": [{"p": "Kirjoita malli muotoon $y = kx + b$. Levosta alkava, tasaisesti kiihtyvä liike:", "f": false},
+     {"math": "s = \\tfrac{a}{2} \\cdot t^2", "main": true},
+     {"p": "$(t^2, s)$-kuvaaja on suora, jonka kulmakerroin on $\\tfrac{a}{2}$, joten $a = 2k$."},
+     {"p": "Muita: $p = C \\cdot \\tfrac{1}{V}$ (lämpötila ja kaasun määrä vakiot) ja $m = \\rho V + m_0$ ($m_0$ on astian massa)."}],
+   "right": [{"fig": "kalvo/linearise", "f": false}]},
+
+  {"type": "teoria", "id": "lukeminen", "title": "Tangentti ja pinta-ala", "cols": "c46",
+   "left": [{"p": "**Tangentin kulmakerroin:** muutosnopeus yhdellä hetkellä, esim. $(t,s)$-kuvaajasta nopeus.", "f": false},
+     {"p": "**Pinta-ala:** $(t,v)$-kuvaajasta matka, $(x,F)$-kuvaajasta työ."},
+     {"p": "Sovite on osoitettu päteväksi vain **mitatulla alueella**."}],
+   "right": [{"fig": "kalvo/tangent", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-pisteet", "title": "Virhe 1: kulmakerroin kahdesta mittauspisteestä", "cols": "c46",
+   "left": [{"p": "Opiskelija laskee kulmakertoimen kahdesta vierekkäisestä mittauspisteestä. Miksi se on huono tapa?", "f": false},
+     {"p": "Yksittäisten pisteiden **hajonta** näkyy tuloksessa suurena.", "f": "x"},
+     {"p": "Lue suoran kahdesta **kaukana** olevasta pisteestä: $\\Delta x$ ja $\\Delta y$ ovat suuria.", "f": "x"}],
+   "right": [{"fig": "kalvo/slope-points", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-akselit", "title": "Virhe 2: mikä kuvaajassa on vialla?", "cols": "c46",
+   "left": [{"p": "Etsi kuvaajasta kaksi virhettä.", "f": false},
+     {"p": "Pystyakselilta puuttuu **yksikkö**.", "f": "x"},
+     {"p": "Aika-akselin **asteikko ei ole tasavälinen**: väli $3$–$10$ on yhtä pitkä kuin väli $1$–$2$.", "f": "x"}],
+   "right": [{"fig": "kalvo/bad-graph", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-toisto", "title": "Virhe 3: toisto korjaa kaiken?", "cols": "c46",
+   "left": [{"p": "Viivaimen alkupää on kulunut. Opiskelija asettaa puikon pään kuluneeseen päähän, mittaa $20$ kertaa ja ottaa keskiarvon. Korjautuuko virhe?", "f": false},
+     {"p": "**Ei.** Virhe on systemaattinen: sama joka mittauksessa.", "f": "x"},
+     {"p": "Korjaus: aloita mittaus ehjästä merkistä ja vähennä sen lukema.", "f": "x"}],
+   "right": [{"fig": "kalvo/ruler", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Kuinka nopeasti hanasta valuu vettä?", "cols": "c46",
+   "left": [{"p": "Hanan alla olevaan astiaan valutetaan $1{,}50\\,\\text{l}$ vettä. Täyttöajat ovat $8{,}1\\,\\text{s}$, $8{,}7\\,\\text{s}$, $8{,}4\\,\\text{s}$, $8{,}2\\,\\text{s}$ ja $8{,}6\\,\\text{s}$. Tilavuuden epävarmuus on merkityksettömän pieni.", "f": false},
+     {"p": "**a)** Ilmoita täyttöaika epävarmuuksineen.", "f": false},
+     {"p": "**b)** Määritä virtaama $Q = V : t$ epävarmuuksineen.", "f": false}],
+   "right": [{"fig": "kalvo/tap", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: virtaama hanasta", "cols": "c64",
+   "left": [{"h": "a) Keskiarvo ja vaihteluvälin puolikas"},
+     {"math": "\\bar{t} = \\frac{(8{,}1 + 8{,}7 + 8{,}4 + 8{,}2 + 8{,}6)\\,\\text{s}}{5} = {n:tb:2}\\,\\text{s}"},
+     {"math": "\\Delta t = \\frac{8{,}7\\,\\text{s} - 8{,}1\\,\\text{s}}{2} = {n:dt:1}\\,\\text{s}"},
+     {"h": "b) Virtaama ja sen rajat"},
+     {"math": "Q = \\frac{1{,}50\\,\\text{l}}{8{,}4\\,\\text{s}} \\approx {n:Q:3}\\,\\text{l/s}"},
+     {"math": "\\Delta Q = \\frac{Q_\\text{max} - Q_\\text{min}}{2}"}, {"math": "= \\tfrac{1}{2}\\left(\\frac{1{,}50\\,\\text{l}}{8{,}1\\,\\text{s}} - \\frac{1{,}50\\,\\text{l}}{8{,}7\\,\\text{s}}\\right) \\approx {n:dQ:1}\\,\\text{l/s}"},
+     {"answer": "a) $(8{,}4 \\pm 0{,}3)\\,\\text{s}$ b) $({n:Q:3} \\pm {n:dQ:1})\\,\\text{l/s}$"}],
+   "right": [{"fig": "kalvo/times", "f": false}],
+   "notes": "Suurin virtaama saadaan lyhimmällä ajalla. Suhteellinen epävarmuus on noin 4 %."},
+
+  {"type": "pohdi", "id": "ekstrapolointi", "title": "Kuinka pitkä lapsesta tulee?", "cols": "c46",
+   "left": [{"p": "Keksitty aineisto: lapsen pituus kasvaa $5$–$10$ vuoden iässä tasaisesti $6\\,\\text{cm}$ vuodessa. Suoran mukaan $40$-vuotiaana hän olisi yli kolmimetrinen. Mikä meni vikaan?", "f": false},
+     {"p": "**Ekstrapolointi:** malli on osoitettu päteväksi vain mitatulla alueella.", "f": "x"},
+     {"p": "Kasvu loppuu aikuisikään mennessä, joten oletus tasaisesta kasvusta rikkoutuu.", "f": "x"}],
+   "right": [{"fig": "kalvo/growth", "f": false}]},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["**Tulos:** $\\bar{x} \\pm \\Delta x$, sama desimaali.", "**Toisto** ei poista systemaattista virhettä.", "**Kulmakerroin** suoralta, yksiköineen.", "**Linearisoi**, kun malli ei ole suora.", "Kerro, **mistä luit** ja mitä arvo tarkoittaa."]}],
+   "right": [{"fig": "kalvo/anatomy", "f": false}]}
+ ]
+}

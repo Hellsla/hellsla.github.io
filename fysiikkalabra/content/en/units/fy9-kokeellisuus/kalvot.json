@@ -1,0 +1,370 @@
+{
+ "title": "Experimental work and its evaluation",
+ "calc": {
+  "tm": "(14.21+14.35+14.28+14.19+14.32)/5",
+  "dt": "(14.35-14.19)/2",
+  "T": "tm/10",
+  "dT": "dt/10",
+  "eps": "dt/tm*100",
+  "g": "4*pi**2*0.505/T**2"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY9 · revision",
+   "fig": "kalvo/hero",
+   "keys": [
+    "Experimental plan",
+    "Result and uncertainty",
+    "Sources of error and conclusion"
+   ],
+   "notes": "Revision lesson: prediction, summary, recognising the method, common mistakes, one worked example and discussion."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Which errors does repeating reduce?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A group times a cart five times and calculates the mean.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "All get smaller"
+      },
+      {
+       "text": "Only random ones",
+       "right": true
+      },
+      {
+       "text": "All disappear"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** A systematic error is in the same direction in every measurement, and repeating does not remove it."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/clock",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "suunnitelma",
+   "title": "A plan answers six questions",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "What is **changed**?",
+      "What is **measured**, and with what?",
+      "What is kept **constant**?",
+      "How many measurements and **repeats**?",
+      "How is the result found from a **graph**?",
+      "The largest **sources of error** and how to reduce them?"
+     ]
+    },
+    {
+     "p": "Change **one variable** at a time, otherwise you cannot tell what caused the change."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spring",
+     "crop": "90 20 330 410",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kasittely",
+   "title": "Processing the result",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\bar{x} \\pm \\Delta x, \\quad \\Delta x = \\frac{x_\\text{max} - x_\\text{min}}{2}",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "\\varepsilon = \\frac{\\Delta x}{\\bar{x}}"
+    },
+    {
+     "math": "y = kx + b, \\quad k = \\frac{\\Delta y}{\\Delta x}"
+    },
+    {
+     "p": "Read the slope from the **fitted line**, at two points far apart.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/slope",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "virheet",
+   "title": "Two types of error",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A **random error** shows as scatter in the results. Its effect is damped in the mean.",
+     "f": false
+    },
+    {
+     "p": "A **systematic error** shifts all results in the same direction."
+    },
+    {
+     "p": "It is revealed by comparing with a known value, or from the graph: the line misses the origin although the model says it should pass through it."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/target",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "tunnista",
+   "title": "How do I recognise what I need?",
+   "left": [
+    {
+     "fig": "kalvo/tunnista",
+     "f": false
+    }
+   ],
+   "notes": "Ask first: does the task want a plan, a result or an evaluation?"
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-resoluutio",
+   "title": "Mistake 1: resolution is not uncertainty",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A hand-operated stopwatch shows hundredths. What is the uncertainty of the time?",
+     "f": false
+    },
+    {
+     "p": "**Of the order of tenths of a second**, because the reaction time varies."
+    },
+    {
+     "p": "Resolution is only the smallest step shown."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/clock",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-kulmakerroin",
+   "title": "Mistake 2: slope from neighbouring points",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Which points should the slope of a line be read from?",
+     "f": false
+    },
+    {
+     "p": "**Two points on the fitted line** that are far apart.",
+     "f": "x"
+    },
+    {
+     "p": "All measurements affect the fitted line, and over a long interval the reading error is relatively small.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/slope",
+     "f": false
+    }
+   ]
+  },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "What do the slope and the intercept tell?", "sim": "fy1-4", "poster": "kalvo/hero", "notes": "Choose a data set and fit a line. Ask what the slope and the intercept mean in this experiment."},
+  {
+   "type": "pohdi",
+   "id": "virhe-johtopaatos",
+   "title": "Mistake 3: a measurement does not prove",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Hypothesis: $g = 9.81\\,\\text{m/s}^2$. Result: $(9.7 \\pm 0.3)\\,\\text{m/s}^2$. What is the conclusion?",
+     "f": false
+    },
+    {
+     "p": "The result **supports** the hypothesis but does not prove it.",
+     "f": "x"
+    },
+    {
+     "p": "The value is inside the interval, so the difference is smaller than the uncertainty.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/interval",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Period of a pendulum",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The time of ten full swings of a pendulum is measured five times: $14.21\\,\\text{s}$, $14.35\\,\\text{s}$, $14.28\\,\\text{s}$, $14.19\\,\\text{s}$ and $14.32\\,\\text{s}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** State the time of ten swings with its error estimate, and the relative uncertainty.",
+     "f": false
+    },
+    {
+     "p": "**b)** From the pivot to the centre of the bob is $0.505\\,\\text{m}$; the swing is small. Find $g$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pendulum",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Solution: period of a pendulum",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Mean and half of the range"
+    },
+    {
+     "math": "\\bar{t} = {n:tm:4}\\,\\text{s}, \\quad \\Delta t = \\frac{14.35\\,\\text{s} - 14.19\\,\\text{s}}{2} = {n:dt:1}\\,\\text{s}"
+    },
+    {
+     "math": "t = ({n:tm:4} \\pm {n:dt:1})\\,\\text{s}, \\quad \\varepsilon = \\frac{\\Delta t}{\\bar{t}} \\approx {n:eps:1}\\,\\%"
+    },
+    {
+     "h": "b) Period of a pendulum $T = 2\\pi\\sqrt{L/g}$"
+    },
+    {
+     "math": "T = \\frac{\\bar{t}}{10} = {n:T:4}\\,\\text{s}"
+    },
+    {
+     "math": "g = \\frac{4\\pi^2 L}{T^2} = \\frac{4\\pi^2 \\cdot 0.505\\,\\text{m}}{({n:T:4}\\,\\text{s})^2} \\approx {n:g:3}\\,\\text{m/s}^2"
+    },
+    {
+     "answer": "$t = ({n:tm:4} \\pm {n:dt:1})\\,\\text{s}$ and $g \\approx {n:g:3}\\,\\text{m/s}^2$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/times",
+     "f": false
+    }
+   ],
+   "notes": "Check: the result is close to 9.81 m/s². Timing ten swings reduces the relative uncertainty."
+  },
+  {
+   "type": "pohdi",
+   "id": "suunnittele",
+   "title": "What is missing from this plan?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "“I hang a mass on the spring, measure the extension and calculate the spring constant as force divided by extension.”",
+     "f": false
+    },
+    {
+     "p": "**Missing:** several masses and repeats, the measuring instrument and what is kept constant.",
+     "f": "x"
+    },
+    {
+     "p": "It is best to find the result from the **slope** of an $(x, F)$ graph and to name the sources of error.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spring",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "leikkaus",
+   "title": "What does the intercept tell you?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Different volumes of water are weighed in a beaker. The line does not pass through the origin. What follows?",
+     "f": false
+    },
+    {
+     "p": "Every weighing includes the **mass of the beaker**: a systematic error.",
+     "f": "x"
+    },
+    {
+     "p": "The error shifts the line but does not change the slope, which is the density.",
+     "f": "x"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/intercept",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "kooste",
+   "title": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "**Plan:** someone else can carry out the experiment from it.",
+      "**Result:** $\\bar{x} \\pm \\Delta x$ with its unit.",
+      "**Slope** from points of the line far apart.",
+      "**Source of error:** name, type, direction and size.",
+      "**Conclusion:** supports or does not support, never proves."
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/target",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "title": "Lämpö ja olomuodon muutokset",
+ "calc": {"etap": "100*4190*1.2*92/(2000*260)", "eta": "4190*1.2*92/(2000*260)", "mhg": "4190*1.2*92/(2000*260)*2000*60/2260000*1000", "T12": "(0.30*20+0.10*80)/0.40", "keski": "(20+80)/2"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-lampo/hero", "keys": ["Lämpö ja sisäenergia", "Lämmittäminen ja olomuodon muutos", "Energia säilyy"],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja soveltava pohdinta."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Kumpi polttaa pahemmin?", "cols": "c46",
+   "left": [{"p": "Iholle osuu yhtä suuri massa kiehuvaa vettä tai vesihöyryä.", "f": false},
+     {"options": [{"text": "Vesi"}, {"text": "Höyry", "right": true}, {"text": "Sama"}], "f": false},
+     {"p": "**B)** Höyry tiivistyy iholle ja luovuttaa ensin lämmön $Q = rm$. Sitten syntynyt vesi vielä jäähtyy."}],
+   "right": [{"fig": "kalvo/hoyry", "f": false}],
+   "notes": "r on vedelle 2260 kJ/kg, paljon enemmän kuin veden jäähtyessä 100 asteesta ihon lämpötilaan vapautuu."},
+
+  {"type": "muistiinpano", "id": "kasitteet", "title": "Lämpötila, sisäenergia ja lämpö", "cols": "c46",
+   "left": [{"p": "**Lämpötila** kuvaa hiukkasten lämpöliikettä.", "f": false},
+     {"p": "**Sisäenergia** on hiukkasten liike- ja vuorovaikutusenergiaa."},
+     {"p": "**Lämpö** on energiaa, joka siirtyy lämpötilaeron vuoksi."},
+     {"math": "T = \\theta + 273{,}15"},
+     {"math": "\\Delta U = Q + W", "main": true}],
+   "right": [{"fig": "kalvo/hiukkaset", "f": false}]},
+
+  {"type": "muistiinpano", "id": "lampomaarat", "title": "Lämmittäminen ja olomuodon muutos", "cols": "c46",
+   "left": [{"h": "Olomuoto ei muutu", "f": false},
+     {"math": "Q = cm\\Delta T", "main": true},
+     {"h": "Olomuoto muuttuu, lämpötila vakio", "f": "s"},
+     {"math": "Q = sm, \\quad Q = rm", "main": true, "f": "s"},
+     {"p": "Vesi: $c = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$."}],
+   "right": [{"fig": "kalvo/kayra", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Mihin energia menee, kun lämpötila ei muutu?", "sim": "fy3-7", "poster": "fy9-lampo/hero", "notes": "Lämmitä jäästä höyryksi. Pysäytä sulamisen aikana ja kysy, miksi lämpötila pysyy samana."},
+
+  {"type": "teoria", "id": "tasapaino", "title": "Eristetty astia: energia säilyy", "cols": "c46",
+   "left": [{"math": "Q_\\text{luovutettu} = Q_\\text{vastaanotettu}", "main": true, "f": false},
+     {"p": "Kuuma osa luovuttaa lämpöä, kylmä ottaa sen vastaan."},
+     {"p": "Jäätä sekoitettaessa tarkista ensin, **riittääkö** lämpö sulattamaan kaiken jään."},
+     {"p": "Jos lopussa on sekä jäätä että vettä, lämpötila on $0\\,{}^\\circ\\text{C}$."}],
+   "right": [{"fig": "kalvo/eristys", "f": false}]},
+
+  {"type": "teoria", "id": "siirtyminen", "title": "Lämmön siirtyminen ja laajeneminen", "cols": "c46",
+   "left": [{"p": "Lämpö siirtyy johtumalla, konvektiona ja säteilynä lämpimämmästä kylmempään.", "f": false},
+     {"math": "P = UA\\Delta T", "main": true},
+     {"math": "\\Delta l = \\alpha l_0 \\Delta T"},
+     {"math": "\\Delta V = \\gamma V_0 \\Delta T"}],
+   "right": [{"fig": "kalvo/seina", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Seuraa ensin energiaa: mistä se lähtee, mihin se menee ja muuttuuko olomuoto matkalla."},
+
+  {"type": "pohdi", "id": "virhe-sulaminen", "title": "Virhe 1: $cm\\Delta T$ sulamisessa", "cols": "c46",
+   "left": [{"p": "Opiskelija laskee jään sulattamisen: $\\Delta T = 0$, joten $Q = 0$. Missä vika?", "f": false},
+     {"p": "Sulaessa lämpötila ei muutu, mutta energiaa kuluu: **$Q = sm$**.", "f": "x"},
+     {"p": "Energia kasvattaa hiukkasten vuorovaikutusenergiaa.", "f": "x"}],
+   "right": [{"fig": "kalvo/sulaa", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-keskiarvo", "title": "Virhe 2: onko lopputila keskiarvo?", "cols": "c46",
+   "left": [{"p": "Vedet kaadetaan yhteen eristetyssä astiassa. Onko loppulämpötila ${n:keski:2}\\,{}^\\circ\\text{C}$?", "f": false},
+     {"p": "**Ei.** Massat painottavat: $\\theta = {n:T12:2}\\,{}^\\circ\\text{C}$."},
+     {"math": "\\theta = \\frac{m_1\\theta_1 + m_2\\theta_2}{m_1 + m_2}"},
+     {"p": "Kaava pätee, kun aine on sama eikä olomuoto muutu."}],
+   "right": [{"fig": "kalvo/kupit", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-reika", "title": "Virhe 3: mitä reiälle käy?", "cols": "c46",
+   "left": [{"p": "Metallilevyä lämmitetään tasaisesti. Mitä levyn reiälle tapahtuu?", "f": false},
+     {"p": "**Reikä suurenee.** Levy laajenee kuin suurennettu valokuva.", "f": "x"}],
+   "right": [{"fig": "kalvo/reika", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Vedenkeitin", "cols": "c64",
+   "left": [{"p": "Vedenkeitin, jonka teho on $2{,}0\\,\\text{kW}$, kuumentaa $1{,}2\\,\\text{kg}$ vettä lämpötilasta $8\\,{}^\\circ\\text{C}$ lämpötilaan $100\\,{}^\\circ\\text{C}$. Aikaa kuluu $260\\,\\text{s}$.", "f": false},
+     {"p": "**a)** Kuinka suuri on keittimen hyötysuhde?", "f": false},
+     {"p": "**b)** Kuinka paljon vettä höyrystyy, jos keitin jää päälle vielä $60\\,\\text{s}$:ksi ja hyötysuhde pysyy samana?", "f": false}],
+   "right": [{"fig": "kalvo/keitin", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: vedenkeitin", "cols": "c64",
+   "left": [{"h": "a) Hyöty on veteen siirtynyt lämpö"},
+     {"math": "\\eta = \\frac{Q}{E} = \\frac{cm\\Delta T}{Pt}", "main": true},
+     {"math": "\\eta = \\frac{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 1{,}2\\,\\text{kg} \\cdot 92\\,\\text{K}}{2000\\,\\text{W} \\cdot 260\\,\\text{s}} \\approx {n:etap:2}\\,\\%"},
+     {"h": "b) Lämpö höyrystää vettä"},
+     {"math": "\\eta Pt = rm \\ \\Rightarrow\\ m = \\frac{\\eta Pt}{r}"},
+     {"math": "m = \\frac{{n:eta:3} \\cdot 2000\\,\\text{W} \\cdot 60\\,\\text{s}}{2260\\,\\text{kJ/kg}} \\approx {n:mhg:2}\\,\\text{g}"},
+     {"answer": "$\\eta \\approx {n:etap:2}\\,\\%$ ja $m \\approx {n:mhg:2}\\,\\text{g}$"}],
+   "right": [{"fig": "kalvo/virta", "f": false}],
+   "notes": "Järkevyys: hyötysuhde on alle 100 %, ja häviöt lämmittävät keitintä ja huonetta."},
+
+  {"type": "pohdi", "id": "hiki", "title": "Miksi hikoilu jäähdyttää?", "cols": "c46",
+   "left": [{"p": "Hiki haihtuu iholta. Mistä haihtuminen saa energiansa?", "f": false},
+     {"p": "**Lähinnä ihosta.** Höyrystymiseen kuluu $Q = rm$.", "f": "x"},
+     {"p": "Miksi kostea ilma tuntuu tukalalta?", "f": "k"},
+     {"p": "Hiki haihtuu silloin hitaammin, joten iho jäähtyy vähemmän.", "f": "k2"}],
+   "right": [{"fig": "kalvo/hiki", "f": false}],
+   "notes": "Haihtumista tapahtuu myös kiehumispisteen alapuolella."},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["Lämpö on **siirtyvää** energiaa. Sisäenergia on kappaleella.", "$Q = cm\\Delta T$ vain, kun olomuoto ei muutu.", "Sulaminen $Q = sm$, höyrystyminen $Q = rm$.", "Eristetyssä astiassa luovutettu = vastaanotettu.", "Lämpötilaerot kelvineinä tai celsiusasteina, suhteet kelvineinä."]}],
+   "right": [{"fig": "kalvo/hiukkaset", "f": false}]}
+ ]
+}

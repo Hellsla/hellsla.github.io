@@ -1,0 +1,95 @@
+{
+ "title": "Tasapaino, ympyräliike ja gravitaatio",
+ "calc": {"v": "54/3.6", "an": "(54/3.6)**2/45", "N": "1100*(9.81-(54/3.6)**2/45)", "Nk": "1100*(9.81-(54/3.6)**2/45)/1000", "vmax": "sqrt(9.81*45)", "vmaxk": "3.6*sqrt(9.81*45)"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-ympyraliike/hero", "keys": ["Voimakuvio ensin", "Tasapaino: voimat ja momentit", "Ympyräliike ja satelliitit"],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja soveltava pohdinta."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Kummalla on suurempi normaalikiihtyvyys?", "cols": "c46", "left": [{"p": "A ja B istuvat samassa pyörivässä karusellissa. B on kaksi kertaa kauempana keskeltä.", "f": false}, {"options": [{"text": "A:lla"}, {"text": "B:llä", "right": true}, {"text": "Sama"}], "f": false}], "right": [{"p": "**B:llä**, koska $\\omega$ on sama ja $a_\\text{n} = \\omega^2 r$."}, {"fig": "kalvo/karuselli", "f": false}], "notes": "Jokainen valitsee ja perustelee. Jos joku käyttää kaavaa v²/r, muistuta: myös v muuttuu säteen mukana."},
+
+  {"type": "muistiinpano", "id": "ympyraliike", "title": "Tasainen ympyräliike", "cols": "c46",
+   "left": [{"p": "Vauhti on vakio, mutta **nopeuden suunta muuttuu**.", "f": false},
+     {"math": "v = \\omega r, \\quad \\omega = \\frac{2\\pi}{T} = 2\\pi f"},
+     {"math": "a_\\text{n} = \\frac{v^2}{r} = \\omega^2 r", "main": true},
+     {"math": "\\Sigma F = ma_\\text{n} = m\\frac{v^2}{r}", "main": true},
+     {"p": "Kokonaisvoima osoittaa radan **keskipisteeseen**."}],
+   "right": [{"fig": "kalvo/rata", "crop": "60 40 460 460", "f": false}]},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Auto kaarteessa: milloin pito loppuu?", "sim": "fy5-4", "poster": "fy9-ympyraliike/hero", "notes": "Muuta vauhtia, sädettä ja pintaa. Kysy joka kerta ensin, mikä voima pitää auton radalla."},
+
+  {"type": "muistiinpano", "id": "tasapaino", "title": "Momentti ja tasapaino", "cols": "c46",
+   "left": [{"math": "M = Fr, \\quad r = d\\sin\\alpha", "main": true, "f": false},
+     {"p": "Voiman varsi $r$ on akselin **kohtisuora** etäisyys voiman vaikutussuorasta."},
+     {"p": "Levossa olevalle kappaleelle:"},
+     {"math": "\\Sigma\\overline{F} = \\overline{0}, \\quad \\Sigma M = 0", "main": true},
+     {"p": "Valitse momenttipisteeksi tuntemattoman voiman vaikutuspiste."}],
+   "right": [{"fig": "kalvo/varsi", "f": false}]},
+
+  {"type": "teoria", "id": "gravitaatio", "title": "Satelliitti: gravitaatio kaartaa rataa", "cols": "c46",
+   "left": [{"math": "F = \\gamma\\frac{m_1 m_2}{r^2}", "main": true, "f": false},
+     {"p": "Satelliittiin vaikuttaa vain gravitaatio:"},
+     {"math": "\\gamma\\frac{Mm}{r^2} = m\\frac{v^2}{r} \\ \\Rightarrow\\ v = \\sqrt{\\frac{\\gamma M}{r}}"},
+     {"p": "Massa $m$ supistuu. Säde mitataan keskipisteestä: $r = R + h$."}],
+   "right": [{"fig": "kalvo/rata-satelliitti", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Voimakuvio piirretään aina ensin. Kysy luokalta: mikä sana tehtävässä kertoo, että kyse on tasapainosta?"},
+
+  {"type": "pohdi", "id": "virhe-keskipako", "title": "Virhe 1: keskipakoisvoima", "cols": "c46",
+   "left": [{"p": "Opiskelija piirsi vaakasuoran tien kaarteessa ajavaan autoon voiman ulospäin. Mikä kappale aiheuttaisi sen?", "f": false},
+     {"p": "**Ei mikään.** Keskeisvoima on todellisten voimien summa, tässä kitka.", "f": "x"},
+     {"math": "F_\\mu = m\\frac{v^2}{r}", "f": "x"}],
+   "right": [{"fig": "kalvo/keskipako", "f": false}],
+   "notes": "Pystysuunnassa N = G. Vaakasuunnassa vain kitka."},
+
+  {"type": "pohdi", "id": "virhe-tuet", "title": "Virhe 2: kumpi tuki kantaa enemmän?", "cols": "c46",
+   "left": [{"p": "Tasa-aineinen palkki on levossa kahden tuen varassa. Tuki A on lähempänä keskikohtaa.", "f": false},
+     {"p": "**Tuki A.** Momenttiehto keskikohdan suhteen: $N_\\text{A} r_\\text{A} = N_\\text{B} r_\\text{B}$."},
+     {"p": "Lyhyempi varsi vaatii suuremman voiman.", "f": "k"},
+     {"fig": "kalvo/tuet-voimat", "f": "k"}],
+   "right": [{"fig": "kalvo/tuet", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-paino", "title": "Virhe 3: onko painoton gravitaatioton?", "cols": "c46",
+   "left": [{"p": "Avaruusasemalla astronautti leijuu. Vaikuttaako häneen gravitaatio?", "f": false},
+     {"p": "**Vaikuttaa.** Se antaa astronautille ja asemalle saman normaalikiihtyvyyden.", "f": "x"},
+     {"p": "Molemmat putoavat vapaasti, joten lattia ei tue: $N = 0$.", "f": "x"}],
+   "right": [{"fig": "kalvo/painottomuus", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Auto nyppylän huipulla", "cols": "c64",
+   "left": [{"p": "Auton massa on $1100\\,\\text{kg}$. Se ajaa nopeudella $54\\,\\text{km/h}$ nyppylän yli, jonka huipun kaarevuussäde on $45\\,\\text{m}$.", "f": false},
+     {"p": "**a)** Kuinka suuri on tien tukivoima huipulla?", "f": false},
+     {"p": "**b)** Millä nopeudella renkaat juuri ja juuri irtoaisivat tiestä huipulla?", "f": false}],
+   "right": [{"fig": "kalvo/nyppyla", "f": false}]},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: auto nyppylän huipulla", "cols": "c64",
+   "left": [{"h": "a) Keskipisteeseen (alas) päin positiivinen"},
+     {"math": "G - N = m\\frac{v^2}{r} \\ \\Rightarrow\\ N = m\\left(g - \\frac{v^2}{r}\\right)", "main": true},
+     {"math": "v = \\frac{54}{3{,}6}\\,\\text{m/s} = {n:v:2}\\,\\text{m/s}"},
+     {"math": "N = 1100\\,\\text{kg}\\left(9{,}81\\,\\text{m/s}^2 - \\frac{({n:v:2}\\,\\text{m/s})^2}{45\\,\\text{m}}\\right) \\approx {n:Nk:2}\\,\\text{kN}"},
+     {"h": "b) Irtoamisrajalla $N = 0$"},
+     {"math": "mg = m\\frac{v^2}{r} \\ \\Rightarrow\\ v = \\sqrt{gr}"},
+     {"math": "v = \\sqrt{9{,}81\\,\\text{m/s}^2 \\cdot 45\\,\\text{m}} \\approx {n:vmax:2}\\,\\text{m/s}"},
+     {"answer": "$N \\approx {n:Nk:2}\\,\\text{kN}$ ja $v \\approx {n:vmax:2}\\,\\text{m/s}$"}],
+   "right": [{"fig": "kalvo/nyppyla-voimat", "f": false}],
+   "notes": "Järkevyys: N on pienempi kuin paino (noin 11 kN). Rajanopeus noin 76 km/h, eikä se riipu massasta."},
+
+  {"type": "pohdi", "id": "satelliitit", "title": "Kumpi satelliitti on nopeampi?", "cols": "c46",
+   "left": [{"p": "Kaksi satelliittia kiertää Maata samalla ympyräradalla. Toisen massa on kymmenkertainen.", "f": false},
+     {"p": "**Yhtä nopeat.** $v = \\sqrt{\\dfrac{\\gamma M}{r}}$ ei riipu satelliitin massasta."},
+     {"p": "Raskaampaan vaikuttaa kymmenkertainen voima, mutta sillä on myös kymmenkertainen massa."}],
+   "right": [{"fig": "kalvo/satelliitit", "f": false}]},
+
+  {"type": "pohdi", "id": "ampari", "title": "Miksi vesi ei valu pois?", "cols": "c46",
+   "left": [{"p": "Vesiämpäriä pyöritetään pystyympyrässä. Ylhäällä se on ylösalaisin. Millä ehdolla vesi pysyy sisällä?", "f": false},
+     {"p": "Veteen vaikuttavat paino ja pohjan tukivoima alas:"},
+     {"math": "mg + N = m\\frac{v^2}{r}", "f": "k"},
+     {"p": "Koska $N \\ge 0$, ylimmässä kohdassa vaaditaan $v \\ge \\sqrt{gr}$.", "f": "k"}],
+   "right": [{"fig": "kalvo/ampari", "f": false}],
+   "notes": "Jos vauhti on rajaa pienempi, vesi lähtee heittoradalle ja irtoaa pohjasta."},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["**Ensin voimakuvio**, sitten laki.", "Tasapaino: $\\Sigma\\overline{F} = \\overline{0}$ ja $\\Sigma M = 0$.", "Tasainen ympyräliike: $\\Sigma F = m\\dfrac{v^2}{r}$ keskipisteeseen päin.", "Satelliitti: gravitaatio on kokonaisvoima.", "Ei keskipakoisvoimaa. Säde, ei halkaisija. $r = R + h$."]}],
+   "right": [{"fig": "kalvo/rata", "f": false}]}
+ ]
+}

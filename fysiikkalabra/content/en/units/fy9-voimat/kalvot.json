@@ -1,0 +1,363 @@
+{
+ "title": "Forces",
+ "calc": {
+  "G": "12*9.81",
+  "Fk": "0.25*12*9.81",
+  "a": "(45-0.25*12*9.81)/12",
+  "s": "0.5*(45-0.25*12*9.81)/12*9"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY9 · revision",
+   "fig": "fy9-voimat/hero",
+   "keys": [
+    "First the **force diagram**",
+    "Then the **equation of motion** $\\Sigma\\overline{F} = m\\overline{a}$",
+    "Friction, slopes and connected objects"
+   ],
+   "notes": "The pattern of the whole lesson: force diagram, axes, equation of motion."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "What is the reaction force to the weight $\\overline{G}$?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A book rests on a table.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "Normal force on the book"
+      },
+      {
+       "text": "The book's pull on the Earth", "right": true},
+      {
+       "text": "None"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B.** The reaction force acts on the **other object** (the Earth). The normal force and the weight both act on the book."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/book",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses before the reveal. The most common answer is A."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lait",
+   "title": "Newton's three laws",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**1.** $\\Sigma\\overline{F} = \\overline{0} \\Leftrightarrow \\overline{v}$ is constant (or the object is at rest).",
+     "f": false
+    },
+    {
+     "p": "**2.** The net force gives the acceleration:"
+    },
+    {
+     "math": "\\Sigma\\overline{F} = m\\overline{a}",
+     "main": true
+    },
+    {
+     "p": "**3.** Force and reaction force:"
+    },
+    {
+     "math": "\\overline{F}_\\text{AB} = -\\overline{F}_\\text{BA}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/car-trailer",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "voimat",
+   "title": "Weight, normal force and friction",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "G = mg, \\quad g = 9.81\\,\\text{m/s}^2",
+     "f": false
+    },
+    {
+     "p": "Sliding friction, when the surfaces slide:"
+    },
+    {
+     "math": "F_{\\mu} = \\mu N"
+    },
+    {
+     "p": "Static friction is only as large as needed, at most the maximum static friction:"
+    },
+    {
+     "math": "F_{\\mu_0} = \\mu_0 N"
+    },
+    {
+     "symbols": [
+      [
+       "$N$",
+       "normal force ($\\text{N}$)"
+      ],
+      [
+       "$\\mu$",
+       "coefficient of sliding friction"
+      ],
+      [
+       "$\\mu_0$",
+       "coefficient of static friction"
+      ]
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/friction-box",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "rinne",
+   "title": "Inclined plane: components",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The weight is resolved into components:",
+     "f": false
+    },
+    {
+     "math": "G_x = mg\\sin\\alpha, \\quad G_y = mg\\cos\\alpha"
+    },
+    {
+     "p": "When there are no other perpendicular forces, $N = mg\\cos\\alpha$."
+    },
+    {
+     "p": "The components **replace** the weight in the calculation. They are not new forces."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy9-voimat/kalteva",
+     "f": false
+    }
+   ]
+  },
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Inclined plane: when does the box start to slide?", "sim": "fy4-6", "poster": "fy9-voimat/hero", "notes": "Predict first: what happens as the angle grows? Change the surfaces and the mass and show the components of the weight."},
+  {
+   "type": "teoria",
+   "id": "tunnista",
+   "title": "How do I recognise what I need?",
+   "left": [
+    {
+     "fig": "kalvo/tunnista",
+     "f": false
+    }
+   ],
+   "notes": "Ask: which row would you start from if a task says that a sledge starts to move?"
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-liike",
+   "title": "Mistake 1: a “force in the direction of motion”",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A puck has left the stick and slides on the ice. Does any force push it forward? Ignore friction and air resistance.",
+     "f": false
+    },
+    {
+     "p": "**No.** Every force has a cause, another object."
+    },
+    {
+     "p": "The velocity stays the same, because $\\Sigma\\overline{F} = \\overline{0}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/puck",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-vastavoima",
+   "title": "Mistake 2: force and reaction do not cancel",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A car pulls a trailer, and the trailer pulls the car with an equally large force. Why does the trailer still move?",
+     "f": false
+    },
+    {
+     "p": "The forces act on **different objects**."
+    },
+    {
+     "p": "Only the forces on the trailer decide how the trailer moves."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/car-trailer",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe-tuki",
+   "title": "Mistake 3: $N = mg$ does not always hold",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A passenger stands in a lift that starts upwards. How do the floor's normal force and the passenger's weight compare?",
+     "f": false
+    },
+    {
+     "p": "**$N > mg$**, because the net force must point upwards."
+    },
+    {
+     "math": "N - mg = ma \\;\\Rightarrow\\; N = m(g + a)"
+    },
+    {
+     "p": "On a slope and with a slanted pull, too, $N \\neq mg$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lift",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A box is pulled along the floor",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The mass of a box is $12\\,\\text{kg}$. It is pulled along a horizontal floor with a horizontal force of $45\\,\\text{N}$. The coefficient of sliding friction is $0.25$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How large is the box's acceleration?",
+     "f": false
+    },
+    {
+     "p": "**b)** Starting from rest, how far does it travel in $3.0\\,\\text{s}$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/friction-box",
+     "crop": "30 70 560 370",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Solution: a box is pulled",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Equation of motion for each axis"
+    },
+    {
+     "math": "N - mg = 0, \\quad F - F_{\\mu} = ma, \\quad F_{\\mu} = \\mu N"
+    },
+    {
+     "math": "a = \\frac{F - \\mu mg}{m}",
+     "main": true
+    },
+    {
+     "math": "a = \\frac{45\\,\\text{N} - {n:Fk:3}\\,\\text{N}}{12\\,\\text{kg}} \\approx {n:a:2}\\,\\text{m/s}^2"
+    },
+    {
+     "h": "b) Uniformly accelerated motion from rest"
+    },
+    {
+     "math": "s = \\tfrac{1}{2}at^2 = \\tfrac{1}{2} \\cdot {n:a:4}\\,\\text{m/s}^2 \\cdot (3.0\\,\\text{s})^2 \\approx {n:s:2}\\,\\text{m}"
+    },
+    {
+     "answer": "$a \\approx {n:a:2}\\,\\text{m/s}^2$ and $s \\approx {n:s:2}\\,\\text{m}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/friction-box",
+     "crop": "30 70 560 370",
+     "f": false
+    }
+   ],
+   "notes": "The friction force is μmg = 0.25 · 118 N ≈ 29 N, so about 16 N of the pull is left to accelerate the box."
+  },
+  {
+   "type": "pohdi",
+   "id": "rajanopeus",
+   "title": "Why does a falling person not keep accelerating?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A skydiver falls. Air resistance grows as the speed grows. What happens to the acceleration?",
+     "f": false
+    },
+    {
+     "p": "The acceleration decreases, because $\\Sigma F = mg - F_\\text{v}$ decreases."
+    },
+    {
+     "p": "When $F_\\text{v} = mg$, the acceleration is zero and the speed is the **terminal velocity**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/net-zero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "kooste",
+   "title": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "Choose the object and draw every force.",
+      "Write $\\Sigma F_x = ma_x$ and $\\Sigma F_y = ma_y$.",
+      "Friction: sliding $\\mu N$, at rest at most $\\mu_0 N$.",
+      "Connected objects: own diagram and equation for each; $T$ is usually not $mg$."
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/friction-box",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

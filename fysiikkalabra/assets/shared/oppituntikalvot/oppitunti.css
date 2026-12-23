@@ -110,6 +110,7 @@
  .js .slide,.slide{font-size:2.05cqw}
  .simbox iframe{display:none}
  .poster-fig::after{content:"Simulaatio: kokeile näytöllä";position:absolute;bottom:.5em;font:600 .7em var(--sans);color:#474c5b}
+ html[lang=en] .poster-fig::after{content:"Simulation: try it on screen"}
  .slide:has(.opts) ol.opts>li[data-right]{box-shadow:0 0 0 .22em var(--ennusta)}
 }
 

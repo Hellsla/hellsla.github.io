@@ -1,0 +1,105 @@
+{
+ "title": "Paine, kaasut ja lämpövoimakone",
+ "calc": {"p1": "101000+1000*9.81*15", "p1k": "(101000+1000*9.81*15)/1000", "T1": "6+273.15", "T2": "18+273.15", "V2": "(101000+1000*9.81*15)*2.0*(18+273.15)/(101000*(6+273.15))", "suhde": "(40+273.15)/(20+273.15)", "kas": "100*((40+273.15)/(20+273.15)-1)", "ptot": "101+180"},
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "kalvo/hero", "keys": ["Paine ja nesteen paine", "Kaasun tila", "Työ ja hyötysuhde"],
+   "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja soveltava pohdinta."},
+
+  {"type": "ennusta", "id": "ennuste", "title": "Kummassa pisteessä paine on suurempi?", "cols": "c46",
+   "left": [{"p": "Pisteet A ja B ovat samassa säiliössä yhtä syvällä.", "f": false},
+     {"options": [{"text": "A:ssa"}, {"text": "B:ssä"}, {"text": "Sama", "right": true}], "f": false},
+     {"p": "**C)** Nesteen paine riippuu vain syvyydestä ja tiheydestä, ei astian muodosta."}],
+   "right": [{"fig": "kalvo/pisteet", "f": false}],
+   "notes": "Kysy perustelu: miksi B:n yläpuolella oleva matala vesikerros ei pienennä painetta?"},
+
+  {"type": "muistiinpano", "id": "paine", "title": "Paine ja nesteen paine", "cols": "c46",
+   "left": [{"math": "p = \\frac{F}{A}", "main": true, "f": false},
+     {"p": "Hydrostaattinen paine (**ylipaine**):"},
+     {"math": "p_\\text{h} = \\rho g h", "main": true},
+     {"p": "Kokonaispaine syvyydellä $h$:"},
+     {"math": "p = p_0 + \\rho g h"},
+     {"p": "Paineen aiheuttama voima on **kohtisuorassa** pintaa vastaan."}],
+   "right": [{"fig": "kalvo/syvyys", "f": false}]},
+
+  {"type": "muistiinpano", "id": "kaasu", "title": "Kaasun tila", "cols": "c46",
+   "left": [{"math": "pV = nRT", "main": true, "f": false},
+     {"p": "Sama kaasumäärä:"},
+     {"math": "\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}", "main": true},
+     {"math": "T = \\theta + 273{,}15\\,\\text{K}"},
+     {"p": "**Kelvinit** ja **kokonaispaine**, aina."}],
+   "right": [{"fig": "kalvo/kaasu", "f": false}]},
+
+  {"type": "teoria", "id": "erikoistapaukset", "title": "Yksi suure vakiona, sama kaasumäärä",
+   "left": [{"fig": "kalvo/lait", "f": false},
+     {"math": "p_1V_1 = p_2V_2, \\qquad V \\propto T, \\qquad p \\propto T", "main": true}],
+   "notes": "Boylen laki vakiolämpötilassa, muut suoraan verrannollisuuksia vain kelvinlämpötilalla."},
+
+    {"type": "kokeile", "id": "simulaatio", "title": "Mikä pysyy vakiona?", "sim": "fy3-9", "poster": "kalvo/hero", "notes": "Valitse tilanmuutos ja kysy ensin, millainen kuvaaja syntyy. Tallenna muutama mittaus ja piirrä myös p luvun 1/V funktiona."},
+
+  {"type": "teoria", "id": "kone", "title": "Kaasun työ ja lämpövoimakone", "cols": "c46",
+   "left": [{"p": "Vakiopaineessa laajeneva kaasu tekee työn", "f": false},
+     {"math": "W_\\text{k} = p\\Delta V", "main": true},
+     {"math": "\\Delta U = Q - W_\\text{k}"},
+     {"p": "Koneen hyötysuhde ($W$ on koneen yhdessä kierroksessa tekemä työ):"},
+     {"math": "\\eta = \\frac{W}{Q_1}, \\quad W = Q_1 - Q_2", "main": true}],
+   "right": [{"fig": "kalvo/kone", "f": false}]},
+
+  {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
+   "left": [{"fig": "kalvo/tunnista", "f": false}],
+   "notes": "Kaasutehtävissä kaksi tarkistusta ennen lukuja: kelvinit ja kokonaispaine."},
+
+  {"type": "pohdi", "id": "virhe-ylipaine", "title": "Virhe 1: mikä paine kaasulakiin?", "cols": "c46",
+   "left": [{"p": "Renkaan mittari näyttää $180\\,\\text{kPa}$. Mikä paine sijoitetaan tilanyhtälöön?", "f": false},
+     {"p": "**Kokonaispaine** ${n:ptot:3}\\,\\text{kPa}$, kun ilmanpaine on $101\\,\\text{kPa}$.", "f": "x"},
+     {"p": "Mittari näyttää vain ylipaineen.", "f": "x"}],
+   "right": [{"fig": "kalvo/mittari", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-celsius", "title": "Virhe 2: kaksinkertaistuuko paine?", "cols": "c46",
+   "left": [{"p": "Jäykän astian kaasu lämpenee $20\\,{}^\\circ\\text{C}$:sta $40\\,{}^\\circ\\text{C}$:seen. Kaksinkertaistuuko paine?", "f": false},
+     {"p": "**Ei.** $p \\propto T$ vain kelvineinä:", "f": "x"},
+     {"math": "\\frac{p_2}{p_1} = \\frac{313\\,\\text{K}}{293\\,\\text{K}} \\approx {n:suhde:3}", "f": "x"},
+     {"p": "Paine kasvaa noin ${n:kas:1}\\,\\%$.", "f": "x"}],
+   "right": [{"fig": "kalvo/celsius", "f": false}]},
+
+  {"type": "pohdi", "id": "virhe-imu", "title": "Virhe 3: vetääkö imu mehua?", "cols": "c46",
+   "left": [{"p": "Mehu nousee pilliin, kun imet. Mikä työntää mehun ylös?", "f": false},
+     {"p": "**Ulkoilman paine.** Pillin sisällä paine on pienempi.", "f": "x"},
+     {"p": "Imu vain pienentää pillin painetta.", "f": "x"}],
+   "right": [{"fig": "kalvo/pilli", "f": false}]},
+
+  {"type": "esimerkki", "id": "esim", "title": "Ilmakupla nousee pintaan", "cols": "c64",
+   "left": [{"p": "Sukeltaja puhaltaa $15\\,\\text{m}$:n syvyydessä ilmakuplan, jonka tilavuus on $2{,}0\\,\\text{cm}^3$. Vesi on siellä $6\\,{}^\\circ\\text{C}$ ja pinnalla $18\\,{}^\\circ\\text{C}$. Veden tiheys on $1000\\,\\text{kg/m}^3$ ja ilmanpaine $101\\,\\text{kPa}$.", "f": false},
+     {"p": "**a)** Kuinka suuri on kuplan ilman kokonaispaine syvällä?", "f": false},
+     {"p": "**b)** Kuinka suuri on kuplan tilavuus juuri pinnan alla?", "f": false}],
+   "right": [{"fig": "kalvo/kupla", "f": false}],
+   "notes": "Oletetaan, ettei ilmaa liukene veteen ja että kuplan ilma on veden lämpötilassa."},
+
+  {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: ilmakupla", "cols": "c64",
+   "left": [{"h": "a) Ilmanpaine ja veden paine"},
+     {"math": "p_1 = p_0 + \\rho g h", "main": true},
+     {"math": "p_1 = 101\\,\\text{kPa} + 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 15\\,\\text{m} \\approx {n:p1k:3}\\,\\text{kPa}"},
+     {"h": "b) Sama ilma, kaksi tilaa: $p_2 = p_0$"},
+     {"math": "\\frac{p_1V_1}{T_1} = \\frac{p_0V_2}{T_2} \\ \\Rightarrow\\ V_2 = \\frac{p_1V_1T_2}{p_0T_1}"},
+     {"math": "V_2 = \\frac{{n:p1k:3}\\,\\text{kPa} \\cdot 2{,}0\\,\\text{cm}^3 \\cdot 291\\,\\text{K}}{101\\,\\text{kPa} \\cdot 279\\,\\text{K}} \\approx {n:V2:2}\\,\\text{cm}^3"},
+     {"answer": "$p_1 \\approx {n:p1k:2}\\,\\text{kPa}$ ja $V_2 \\approx {n:V2:2}\\,\\text{cm}^3$"}],
+   "right": [{"fig": "kalvo/kuplat", "f": false}],
+   "notes": "Järkevyys: paine pienenee alle puoleen, joten tilavuus kasvaa yli kaksinkertaiseksi."},
+
+  {"type": "pohdi", "id": "pumppu", "title": "Miksi pumppu lämpenee?", "cols": "c46",
+   "left": [{"p": "Pyöränpumpun mäntää työnnetään nopeasti. Miksi ilma lämpenee?", "f": false},
+     {"p": "Ilmaan tehdään työ, eikä lämpö ehdi siirtyä pois: $Q \\approx 0$.", "f": "x"},
+     {"math": "\\Delta U = Q + W \\approx W > 0", "f": "x"},
+     {"p": "Sisäenergia kasvaa ja ilman lämpötila nousee.", "f": "x"}],
+   "right": [{"fig": "kalvo/pumppu", "f": false}]},
+
+  {"type": "pohdi", "id": "pato", "title": "Missä vesi painaa patoa eniten?", "cols": "c46",
+   "left": [{"p": "Vettä on padon takana. Missä kohdassa vesi painaa seinän yhtä suuria osia suurimmalla voimalla?", "f": false},
+     {"p": "**Alhaalla.** Paine $\\rho g h$ kasvaa syvyyden mukana.", "f": "x"},
+     {"p": "Siksi alaosan pitää kestää suurempi voima samaa pinta-alaa kohti.", "f": "x"}],
+   "right": [{"fig": "kalvo/pato", "f": false}]},
+
+  {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
+   "left": [{"list": ["Paine $p = F/A$; nesteessä $\\rho g h$ syvyyden mukaan.", "Kaasulaissa **kelvinit** ja **kokonaispaine**.", "Vakiopaineessa $W_\\text{k} = p\\Delta V$.", "$\\Delta U = Q + W$, kaasuun tehty työ positiivinen.", "Koneen hyötysuhde $\\eta = W/Q_1$ on alle $100\\,\\%$; tässä $W$ on koneen tekemä työ."]}],
+   "right": [{"fig": "kalvo/kaasu", "f": false}]}
+ ]
+}
