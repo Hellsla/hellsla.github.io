@@ -51,7 +51,7 @@
      "right": [{"fig": "kalvo/shells", "f": false}]},
 
     {"type": "tilanne", "id": "kieli", "title": "Kitaran kieli ja atomi",
-     "left": [{"fig": "fy8-5/string", "crop": "55 30 550 300", "f": false}],
+     "left": [{"fig": "kalvo/string-plain", "crop": "55 30 550 300", "f": false}],
      "right": [
        {"p": "Kielen päät pysyvät paikallaan, joten vain **tietyt seisovat aallot** ovat mahdollisia.", "f": false},
        {"p": "Ytimen sitoman elektronin aalto voi samoin olla vain tietyissä muodoissa."},

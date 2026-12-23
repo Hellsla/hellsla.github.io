@@ -51,7 +51,7 @@
      "right": [{"fig": "kalvo/shells", "f": false}]},
 
     {"type": "tilanne", "id": "kieli", "title": "A guitar string and an atom",
-     "left": [{"fig": "fy8-5/string", "crop": "55 30 550 300", "f": false}],
+     "left": [{"fig": "kalvo/string-plain", "crop": "55 30 550 300", "f": false}],
      "right": [
        {"p": "The ends of the string stay in place, so only **certain standing waves** are possible.", "f": false},
        {"p": "In the same way, the wave of an electron bound by the nucleus can only have certain shapes."},

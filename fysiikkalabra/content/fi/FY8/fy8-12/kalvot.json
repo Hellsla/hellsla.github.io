@@ -32,7 +32,7 @@
        {"p": "Ilmassa yksi ionipari vie keskimäärin energian $W \\approx 34\\,\\text{eV}$. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on", "f": "w"},
        {"math": "n_\\text{i} = \\frac{E}{W}", "f": "w"}
      ],
-     "right": [{"fig": "fy8-12/energia", "crop": "8 8 591 274", "f": false}]},
+     "right": [{"fig": "kalvo/energy", "crop": "8 8 591 274", "f": false}]},
 
     {"type": "ennusta", "id": "ennuste", "title": "Mikä läpäisee $5\\,\\text{mm}$ alumiinia?", "box": "Ennusta",
      "left": [

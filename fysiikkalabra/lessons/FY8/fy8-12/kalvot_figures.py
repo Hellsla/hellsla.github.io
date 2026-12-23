@@ -246,3 +246,6 @@ def _tracks():
 
 
 FIGURES["tracks"] = _tracks
+
+# the page's figure without white label tags
+FIGURES["energy"] = lambda: PAGE.FIGURES["energia"]().replace("background:#ffffff;", "")

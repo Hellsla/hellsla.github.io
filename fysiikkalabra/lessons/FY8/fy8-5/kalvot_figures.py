@@ -165,3 +165,14 @@ FIGURES = {"title": title, "hook": hook, "boundary": boundary, "shells": shells,
 
 # no white tags behind labels: the slide's own colour shows through
 FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}
+
+
+# the page's figure without white label tags
+def _plain():
+    spec = importlib.util.spec_from_file_location("page_figures_fy8_5", pathlib.Path(__file__).with_name("figures.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod.FIGURES["string"]().replace("background:#ffffff;", "")
+
+
+FIGURES["string-plain"] = _plain
+
