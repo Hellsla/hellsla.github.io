@@ -18,8 +18,10 @@ Kuvat 1 ja 2 rinnakkain: `FY10-kuvat-nyt-uusi.png`.
    vesi jäähtyy lasissa noin 53–56 asteeseen. Noin 70-asteisella vedellä päästäisiin suunniteltuun 60 asteeseen.
 4. **Mikroaaltouunin käyttö (raportin kohta 43)**: kuka uunia saa käyttää.
 5. **Raportin neljä turvallisuusehdotusta** (`FY10.md`, oma osio).
-6. **Kaksi muuta kuvaa, ei muutettu:** `fy10-vesivoima`, aloituskuva (raportin kohta 41): virtamittari on kytketty kuorman rinnalle,
-   vaikka sen pitää olla sarjassa. `fy10-kaasu`, laitteistokuva: siinä ei ole statiivia, jota teksti nyt vaatii.
+6. **Kaksi kuvaluonnosta omassa commitissaan** (voi jättää pois): `FY10-kuvaluonnokset-nyt-uusi.png`.
+   - `fy10-vesivoima`, aloituskuva (raportin kohta 41): virtamittari on sarjassa ja jännitemittari kuorman rinnalla.
+   - `fy10-kaasu`, laitteistokuva: statiivin koura pitää kolvia kaulasta, kuten teksti vaatii.
+7. **`fy10-kaasu`, aloituskuva, ei muutettu:** siinäkin kolvi on veden alla ilman statiivia, ja toisen paineanturin johto päättyy tyhjään.
 
 ## Ei tehty muista syistä
 
