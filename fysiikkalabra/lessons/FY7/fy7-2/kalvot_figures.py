@@ -238,8 +238,8 @@ def selector():
             "Magneettikenttä osoittaa paperista ulos. Positiivinen ioni liikkuu levyjen välissä oikealle.", width=520, size=40)
     f.rect(40, 40, 440, 26, ALUMINIUM, INK, 3, 4)
     f.rect(40, 354, 440, 26, ALUMINIUM, INK, 3, 4)
-    f.tex(505, 53, "-", "middle", INK, 46, 30)
-    f.tex(505, 367, "+", "middle", INK, 46, 30)
+    f.tex(501, 53, "-", "middle", INK, 46, 30)
+    f.tex(501, 367, "+", "middle", INK, 46, 30)
     for x in (80, 440):
         f.arrow(x, 345, x, 80, EFIELD, 5, 24)
     f.tex(105, 110, r"\overline{E}", "start", EFIELD, 46, 60)
