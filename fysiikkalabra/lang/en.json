@@ -1323,7 +1323,7 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Blue is device A, orange is device B. The steepness of the line is the power.",
+      "selite": "Blue is device A, orange is device B. The slope is the power.",
       "rivi": "Device {{X}}: $P_\\text{{{X}}} = {{P}}\\,\\text{W}$, $E_\\text{{{X}}} = {{E}} = {{kwh}}\\,\\text{kWh}$"
     },
     "fy2-8": {
