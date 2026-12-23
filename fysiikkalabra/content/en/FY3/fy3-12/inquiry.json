@@ -120,6 +120,7 @@
     },
     {
       "id": "tase",
+      "figure": "fy3-12/balance",
       "stage": "tutki",
       "type": "interpret",
       "title": "Energy balance of the ground without and with an atmosphere",

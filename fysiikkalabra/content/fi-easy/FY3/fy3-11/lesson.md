@@ -28,6 +28,38 @@ $W = p\,\Delta V$, joten $W = 1{,}0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0{,}
 ### Lämpövoimakone toistaa liikettään
 Lämpövoimakone muuttaa lämpöä jatkuvasti työksi. Siksi sen on toistettava liikettään. Mäntä on saatava takaisin alas. Jos mäntä painetaan alas samassa paineessa, palautus vie koko kaasun tekemän työn. Palautus vaatii vähemmän työtä, jos kaasu jäähdytetään ensin pienempään paineeseen. Silloin kaasu kuitenkin luovuttaa lämpöä kylmempään ympäristöön.
 
+Kuvassa on yksinkertaistettu kierros. Kierron sisään jäävä ala on nettotyö.
+
+<svg data-fig="cycle" viewBox="0 0 600 440" role="img" aria-label="(V, p)-kaaviokuva lämpövoimakoneen kierrosta: (1) kaasua lämmitetään, ja se laajenee suuremmassa paineessa, (2) kaasu jäähdytetään samassa tilavuudessa pienempään paineeseen, (3) kaasua jäähdytetään, ja se puristetaan takaisin pienemmässä paineessa ja (4) kaasu lämmitetään samassa tilavuudessa takaisin suurempaan paineeseen. Kierron sisään jäävän suorakulmion ala on kaasun nettotyö. Laajenemisessa tehty työ on suurempi kuin paluuseen kuluva työ." style="max-width:100%;font-size:24px">
+  <line x1="79" y1="360" x2="514" y2="360" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,360 L513,366 L513,354 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="361" x2="80" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,34 L86,47 L74,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="50" y="365.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="345.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$V$</div></foreignObject>
+  <foreignObject x="70" y="3.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$p$</div></foreignObject>
+  <polygon points="206,280 416,280 416,130 206,130" fill="#e8590c" fill-opacity="0.3"/>
+  <polyline points="206,130 416,130 416,280 206,280 206,130" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="298.5" y1="130" x2="302.5" y2="130" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M323.5,130 L301.5,140 L301.5,120 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="416" y1="190" x2="416" y2="199" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M416,220 L406,198 L426,198 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="323.5" y1="280" x2="319.5" y2="280" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M298.5,280 L320.5,270 L320.5,290 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="206" y1="220" x2="206" y2="211" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M206,190 L216,212 L196,212 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="219.5" y="63.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{1. laajeneminen}$</div></foreignObject>
+  <foreignObject x="257" y="93.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{lämmitys}$</div></foreignObject>
+  <foreignObject x="426" y="180.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{2.}$</div></foreignObject>
+  <foreignObject x="426" y="224" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{jäähdytys}$</div></foreignObject>
+  <foreignObject x="244.5" y="289.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{3. puristus}$</div></foreignObject>
+  <foreignObject x="251" y="319.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{jäähdytys}$</div></foreignObject>
+  <foreignObject x="163" y="180.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{4.}$</div></foreignObject>
+  <foreignObject x="88" y="224" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\text{lämmitys}$</div></foreignObject>
+  <foreignObject x="249" y="188" width="124" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{nettotyö}$</div></foreignObject>
+  <foreignObject x="115" y="405.5" width="370" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ala = laajenemisen työ} - \text{paluun työ}$</div></foreignObject>
+</svg>
+
 <figure class="unit-photo"><img src="pics/fy3/steam-locomotive-wheel.webp" alt="Punaisen höyryveturin iso pyörä ja siihen kiinnitetty tanko läheltä."><figcaption>Höyryveturissa höyry laajenee ja työntää mäntää. Tanko muuttaa männän edestakaisen liikkeen pyörien pyörimiseksi.</figcaption></figure>
 
 Katso esimerkiksi höyryvoimalaitosta. Vesi kiehuu kattilassa. Kuuma höyry laajenee turbiinissa ja pyörittää generaattoria. Turbiinista tuleva höyry tiivistyy takaisin vedeksi lauhduttimessa. Merivesi jäähdyttää lauhdutinta. Työaine kiertää samaa rataa yhä uudelleen. Siksi sen sisäenergia on kierroksen lopussa sama kuin alussa. Energia säilyy: kuumasta lähteestä tullut lämpö $Q_1$ on yhtä suuri kuin koneen tekemä työ $W$ ja kylmempään ympäristöön luovutettu lämpö $Q_2$ yhteensä.

@@ -15,5 +15,17 @@
  "j": "i",
  "lämmitys": "warming",
  "vesi luovuttaa": "water gives out",
- "jää tarvitsee": "ice needs"
+ "jää tarvitsee": "ice needs",
+ "Kaavakuva, ei mittakaavassa: pystyakselilla lämpö Q_v, jonka vesi luovuttaa jäähtyessään 0 °C:seen ja joka kasvaa ylöspäin. Kolme rajaa jakaa akselin neljään lopputilaan. Rajan Q_j yläpuolella: kaikki jää sulaa ja astiassa on vettä yli 0 °C:ssa. Rajojen Q_j,läm ja Q_j välissä: 0 °C, jäätä ja vettä, jäätä vähemmän kuin alussa. Rajojen Q_j,läm − s·m_v ja Q_j,läm välissä: 0 °C, jäätä ja vettä, jäätä enemmän kuin alussa, koska osa vedestä jäätyy. Alimman rajan alapuolella: pelkkää jäätä alle 0 °C:ssa (mahdollista vain, kun kylmää jäätä on paljon veteen verrattuna). Jos jää on alussa 0 °C:ssa, kahta alinta aluetta ei ole.": "Schematic, not to scale: on the vertical axis the heat Q_v that the water gives off as it cools to 0 °C, increasing upwards. Three limits divide the axis into four end states. Above the limit Q_j: all the ice melts and the container holds water above 0 °C. Between the limits Q_j,läm and Q_j: 0 °C, ice and water, less ice than at the start. Between the limits Q_j,läm − s·m_v and Q_j,läm: 0 °C, ice and water, more ice than at the start because some of the water freezes. Below the lowest limit: only ice below 0 °C (possible only when there is a lot of cold ice compared with the water). If the ice is at 0 °C at the start, the two lowest regions do not exist.",
+ "vain vettä": "only water",
+ "kaikki jää sulaa": "all the ice melts",
+ "jäätä ja vettä": "ice and water",
+ "jäätä sulaa": "some ice melts",
+ "vettä jäätyy": "some water freezes",
+ "vain jäätä": "only ice",
+ "kaikki vesi jäätyy": "all the water freezes",
+ "alku: vesi ": "start: water ",
+ "alimmat alueet ovat mahdollisia vain,": "the lowest regions are possible only",
+ "kun jää on kylmää (alin: myös paljon)": "with cold ice (the lowest: also a lot)",
+ "j,läm": "ice,warm"
 }

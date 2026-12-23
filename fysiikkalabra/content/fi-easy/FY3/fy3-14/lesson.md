@@ -87,6 +87,55 @@ Lopputilanteita on neljä:
 3. Jos $Q_\text{v} < Q_\text{j,läm}$, veden jäähtyminen nollaan asteeseen ei yksin riitä. Se ei lämmitä kaikkea jäätä sulamispisteeseen. Silloin osa vedestä jäätyy. Jäätyessään vesi luovuttaa energiaa.
 4. Kaiken veden jäätyminen vapauttaa energiaa. Jos sekään ei riitä lämmittämään jäätä sulamispisteeseen, lopputilassa on pelkkää jäätä. Sen lämpötila on alle $0\,{}^\circ\text{C}$.
 
+Kuvassa sama vertailu näkyy akselilla. Etsi ensin, minkä rajojen välissä $Q_\text{v}$ on.
+
+<svg data-fig="states" viewBox="0 0 600 820" role="img" aria-label="Kaavakuva, ei mittakaavassa: pystyakselilla on lämpö Q_v, jonka vesi luovuttaa jäähtyessään 0 °C:seen. Se kasvaa ylöspäin. Kolme rajaa jakaa akselin neljään lopputilaan. Rajan Q_j yläpuolella kaikki jää sulaa, ja astiassa on vettä yli 0 °C:ssa. Rajojen Q_j,läm ja Q_j välissä lämpötila on 0 °C, astiassa on jäätä ja vettä, ja jäätä on vähemmän kuin alussa. Rajojen Q_j,läm − s·m_v ja Q_j,läm välissä lämpötila on 0 °C, astiassa on jäätä ja vettä, ja jäätä on enemmän kuin alussa, koska osa vedestä jäätyy. Alimman rajan alapuolella on pelkkää jäätä alle 0 °C:ssa (mahdollista vain, kun kylmää jäätä on paljon veteen verrattuna). Jos jää on alussa 0 °C:ssa, kahta alinta aluetta ei ole." style="max-width:100%;font-size:24px">
+  <line x1="200" y1="730" x2="200" y2="45" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M200,30 L207,46 L193,46 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="149" y="22" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$Q_\text{v}$</div></foreignObject>
+  <line x1="186" y1="200" x2="580" y2="200" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="143" y="185.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{j}$</div></foreignObject>
+  <line x1="186" y1="380" x2="580" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="93" y="365.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{j,läm}$</div></foreignObject>
+  <line x1="186" y1="560" x2="580" y2="560" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="43" y="545.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{j,läm} - s m_\text{v}$</div></foreignObject>
+  <rect x="260" y="88" width="100" height="62" fill="#a9d1f0"/>
+  <path d="M260,60 V150 H360 V60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="61.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{vain vettä}$</div></foreignObject>
+  <foreignObject x="380" y="95.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T > 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="129.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{kaikki jää sulaa}$</div></foreignObject>
+  <rect x="260" y="273" width="100" height="55" fill="#a9d1f0"/>
+  <rect x="272" y="270" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="316" y="270" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,238 V328 H360 V238" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="239.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{jäätä ja vettä}$</div></foreignObject>
+  <foreignObject x="380" y="273.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="307.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{jäätä sulaa}$</div></foreignObject>
+  <rect x="260" y="463" width="100" height="45" fill="#a9d1f0"/>
+  <rect x="277" y="480" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="313" y="480" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="262" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="328" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,418 V508 H360 V418" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="419.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{jäätä ja vettä}$</div></foreignObject>
+  <foreignObject x="380" y="453.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="487.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{vettä jäätyy}$</div></foreignObject>
+  <rect x="262" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="328" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="277" y="634" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="313" y="634" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="606" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,600 V690 H360 V600" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="601.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{vain jäätä}$</div></foreignObject>
+  <foreignObject x="380" y="635.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T < 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="669.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{kaikki vesi jäätyy}$</div></foreignObject>
+  <foreignObject x="150.5" y="729.5" width="299" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{alku: vesi } {>}\,0\,{}^\circ\text{C},\ \text{jää } {\le}\,0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="90" y="759.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alimmat alueet ovat mahdollisia vain,}$</div></foreignObject>
+  <foreignObject x="102.5" y="787.5" width="395" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kun jää on kylmää (alin: myös paljon)}$</div></foreignObject>
+</svg>
+
 Ennen kuin lasket lämpötilan, ratkaise siis, mitä olomuotoja lopputilassa on.
 
 ```pysahdy

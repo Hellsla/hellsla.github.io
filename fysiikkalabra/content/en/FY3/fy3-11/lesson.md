@@ -28,6 +28,38 @@ $W = p\,\Delta V$, so $W = 1.0\,\text{kJ}$ ($100\,000\,\text{Pa} \cdot 0.010\,\t
 ### A heat engine repeats its motion
 A heat engine turns heat into work continuously, so it has to repeat its motion. The piston has to be brought back down. If it is pressed down at the same pressure, the return takes all the work done by the gas. The return takes less work if the gas is first cooled to a lower pressure, but then the gas gives up heat to a colder environment. In a steam power plant, water boils in the boiler, the hot steam expands in the turbine and turns the generator, and the steam coming out of the turbine condenses back into water in the condenser, which is cooled by seawater. The working substance goes round the same path again and again, so at the end of a cycle its internal energy is the same as at the start. Energy is conserved: the heat $Q_1$ from the hot source equals the work $W$ done by the engine plus the heat $Q_2$ given up to the colder environment.
 
+The figure shows a simplified cycle. The area enclosed by the cycle is the net work.
+
+<svg data-fig="cycle" viewBox="0 0 600 440" role="img" aria-label="Schematic (V, p) graph of a heat engine cycle: (1) the gas is heated and expands at the higher pressure, (2) the gas is cooled at the same volume to a lower pressure, (3) the gas is cooled and compressed back at the lower pressure and (4) the gas is heated at the same volume back to the higher pressure. The area of the rectangle enclosed by the cycle is the net work of the gas: the work done in expansion is larger than the work needed for the return." style="max-width:100%;font-size:24px">
+  <line x1="79" y1="360" x2="514" y2="360" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,360 L513,366 L513,354 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="361" x2="80" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,34 L86,47 L74,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="50" y="365.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="345.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$V$</div></foreignObject>
+  <foreignObject x="70" y="3.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$p$</div></foreignObject>
+  <polygon points="206,280 416,280 416,130 206,130" fill="#e8590c" fill-opacity="0.3"/>
+  <polyline points="206,130 416,130 416,280 206,280 206,130" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="298.5" y1="130" x2="302.5" y2="130" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M323.5,130 L301.5,140 L301.5,120 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="416" y1="190" x2="416" y2="199" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M416,220 L406,198 L426,198 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="323.5" y1="280" x2="319.5" y2="280" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M298.5,280 L320.5,270 L320.5,290 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="206" y1="220" x2="206" y2="211" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M206,190 L216,212 L196,212 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="238.5" y="63.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{1. expansion}$</div></foreignObject>
+  <foreignObject x="263.5" y="93.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{heating}$</div></foreignObject>
+  <foreignObject x="426" y="180.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{2.}$</div></foreignObject>
+  <foreignObject x="426" y="224" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{cooling}$</div></foreignObject>
+  <foreignObject x="226" y="289.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{3. compression}$</div></foreignObject>
+  <foreignObject x="263.5" y="319.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{cooling}$</div></foreignObject>
+  <foreignObject x="163" y="180.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{4.}$</div></foreignObject>
+  <foreignObject x="101" y="224" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\text{heating}$</div></foreignObject>
+  <foreignObject x="256" y="188" width="110" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{net work}$</div></foreignObject>
+  <foreignObject x="90" y="405.5" width="420" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{area = work of expansion} - \text{work of return}$</div></foreignObject>
+</svg>
+
 <figure class="unit-photo"><img src="pics/fy3/steam-locomotive-wheel.webp" alt="Close-up of the large driving wheel of a red steam locomotive and the connecting rod attached to it."><figcaption>In a steam locomotive the expanding steam pushes a piston, and the connecting rod turns the piston's back-and-forth motion into the rotation of the wheels.</figcaption></figure>
 
 Experience shows that a heat engine cannot turn all the heat it receives into work; part of it must always be given up to a colder environment. This is the content of the second law of thermodynamics. The larger the temperature difference between the hot source and the cold environment compared with the temperature of the hot source (both in kelvins), the larger the share of the heat the engine can turn into work. Cyclic processes are not calculated in this course; the simulation only shows why the heat $Q_2$ cannot be avoided.

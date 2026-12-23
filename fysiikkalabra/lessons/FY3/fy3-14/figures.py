@@ -151,8 +151,45 @@ def energy_balance():
     f.tex(400, 355, '\\text{jää tarvitsee}', 'middle', w=180)
     return f.svg()
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import ICE, ICE_EDGE, INK, MUTED, WATER_LIGHT
 
-FIGURES = {"hero": hero, "energy-bars": energy_bars, "before-after": before_after, "energy-balance": energy_balance}
+
+def _cup(f, y, spots, water):
+    """A beaker 100 wide, top y; water height and the ice cubes' places (they float, or lie on the bottom)."""
+    x = 260
+    if water: f.rect(x, y + 90 - water, 100, water, WATER_LIGHT)
+    for dx, dy in spots: f.rect(x + dx, y + dy, 30, 28, ICE, ICE_EDGE, 2.5, 4)
+    f.path(f"M{x},{y} V{y+90} H{x+100} V{y}", stroke=INK, w=3)
+def states():
+    f = _fl.Fig("d3-states", 820, "Kaavakuva, ei mittakaavassa: pystyakselilla lämpö Q_v, jonka vesi luovuttaa jäähtyessään 0 °C:seen ja joka kasvaa "
+            "ylöspäin. Kolme rajaa jakaa akselin neljään lopputilaan. Rajan Q_j yläpuolella: kaikki jää sulaa ja "
+            "astiassa on vettä yli 0 °C:ssa. Rajojen Q_j,läm ja Q_j välissä: 0 °C, jäätä ja vettä, jäätä vähemmän "
+            "kuin alussa. Rajojen Q_j,läm − s·m_v ja Q_j,läm välissä: 0 °C, jäätä ja vettä, jäätä enemmän kuin "
+            "alussa, koska osa vedestä jäätyy. Alimman rajan alapuolella: pelkkää jäätä alle 0 °C:ssa (mahdollista "
+            "vain, kun kylmää jäätä on paljon veteen verrattuna). Jos jää on alussa 0 °C:ssa, kahta alinta aluetta ei ole.")
+    f.arrow(200, 730, 200, 30, INK, 3, 16)
+    f.tex(188, 40, r"Q_\text{v}", "end", size=30)
+    bounds = (200, 380, 560)
+    for y, lab in zip(bounds, (r"Q_\text{j}", r"Q_\text{j,läm}", r"Q_\text{j,läm} - s m_\text{v}")):
+        f.line(186, y, 580, y, INK, 2.5, "9 6")
+        f.tex(176, y, lab, "end")
+    rows = ((60, [], 62, r"\text{vain vettä}", r"T > 0\,{}^\circ\text{C}", r"\text{kaikki jää sulaa}"),
+            (238, [(12, 32), (56, 32)], 55, r"\text{jäätä ja vettä}", r"T = 0\,{}^\circ\text{C}", r"\text{jäätä sulaa}"),
+            (418, [(17, 62), (53, 62), (2, 36), (35, 36), (68, 36)], 45, r"\text{jäätä ja vettä}", r"T = 0\,{}^\circ\text{C}", r"\text{vettä jäätyy}"),
+            (600, [(2, 62), (35, 62), (68, 62), (17, 34), (53, 34), (35, 6)], 0, r"\text{vain jäätä}", r"T < 0\,{}^\circ\text{C}", r"\text{kaikki vesi jäätyy}"))
+    for y, spots, water, a, b, c in rows:
+        _cup(f, y, spots, water)
+        f.tex(380, y + 16, a, "start"); f.tex(380, y + 50, b, "start"); f.tex(380, y + 84, c, "start", MUTED, size=24)
+    f.tex(300, 744, r"\text{alku: vesi } {>}\,0\,{}^\circ\text{C},\ \text{jää } {\le}\,0\,{}^\circ\text{C}", "middle", MUTED, size=24)
+    f.tex(300, 774, r"\text{alimmat alueet ovat mahdollisia vain,}", "middle", size=24)
+    f.tex(300, 802, r"\text{kun jää on kylmää (alin: myös paljon)}", "middle", size=24)
+    return f.svg()
+
+
+FIGURES = {"states": states, "hero": hero, "energy-bars": energy_bars, "before-after": before_after, "energy-balance": energy_balance}
 
 REUSE = {
     "energy-bars": "safe: three heats of a water-and-ice mixture as bars, which melts and how much is to be worked out",

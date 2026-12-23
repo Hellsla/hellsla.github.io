@@ -82,6 +82,55 @@ The possible end states are:
 3. If $Q_\text{w} < Q_\text{i,warm}$, the water cooling to zero degrees is not enough on its own to warm all the ice to the melting point. Then part of the water freezes and gives out energy as it solidifies.
 4. If even the energy released when all the water freezes is not enough to warm the ice to the melting point, the end state is ice only, at a temperature below $0\,{}^\circ\text{C}$.
 
+The figure shows the same comparison on an axis: first find between which limits $Q_\text{v}$ falls.
+
+<svg data-fig="states" viewBox="0 0 600 820" role="img" aria-label="Schematic, not to scale: on the vertical axis the heat Q_v that the water gives off as it cools to 0 °C, increasing upwards. Three limits divide the axis into four end states. Above the limit Q_j: all the ice melts and the container holds water above 0 °C. Between the limits Q_j,läm and Q_j: 0 °C, ice and water, less ice than at the start. Between the limits Q_j,läm − s·m_v and Q_j,läm: 0 °C, ice and water, more ice than at the start because some of the water freezes. Below the lowest limit: only ice below 0 °C (possible only when there is a lot of cold ice compared with the water). If the ice is at 0 °C at the start, the two lowest regions do not exist." style="max-width:100%;font-size:24px">
+  <line x1="200" y1="730" x2="200" y2="45" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M200,30 L207,46 L193,46 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="149" y="22" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$Q_\text{v}$</div></foreignObject>
+  <line x1="186" y1="200" x2="580" y2="200" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="143" y="185.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i}$</div></foreignObject>
+  <line x1="186" y1="380" x2="580" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="56" y="365.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{ice,warm}$</div></foreignObject>
+  <line x1="186" y1="560" x2="580" y2="560" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <foreignObject x="6" y="545.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{ice,warm} - s m_\text{v}$</div></foreignObject>
+  <rect x="260" y="88" width="100" height="62" fill="#a9d1f0"/>
+  <path d="M260,60 V150 H360 V60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="61.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{only water}$</div></foreignObject>
+  <foreignObject x="380" y="95.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T > 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="129.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{all the ice melts}$</div></foreignObject>
+  <rect x="260" y="273" width="100" height="55" fill="#a9d1f0"/>
+  <rect x="272" y="270" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="316" y="270" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,238 V328 H360 V238" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="239.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ice and water}$</div></foreignObject>
+  <foreignObject x="380" y="273.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="307.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{some ice melts}$</div></foreignObject>
+  <rect x="260" y="463" width="100" height="45" fill="#a9d1f0"/>
+  <rect x="277" y="480" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="313" y="480" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="262" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="328" y="454" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,418 V508 H360 V418" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="419.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ice and water}$</div></foreignObject>
+  <foreignObject x="380" y="453.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="487.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{some water freezes}$</div></foreignObject>
+  <rect x="262" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="328" y="662" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="277" y="634" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="313" y="634" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <rect x="295" y="606" width="30" height="28" rx="4" fill="#a5d8ff" stroke="#4f8fbf" stroke-width="2.5"/>
+  <path d="M260,600 V690 H360 V600" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="380" y="601.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{only ice}$</div></foreignObject>
+  <foreignObject x="380" y="635.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T < 0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="380" y="669.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{all the water freezes}$</div></foreignObject>
+  <foreignObject x="138" y="729.5" width="324" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{start: water } {>}\,0\,{}^\circ\text{C},\ \text{ice } {\le}\,0\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="102.5" y="759.5" width="395" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{the lowest regions are possible only}$</div></foreignObject>
+  <foreignObject x="102.5" y="787.5" width="395" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{with cold ice (the lowest: also a lot)}$</div></foreignObject>
+</svg>
+
 So before calculating the temperature, you must work out which phases are present in the end state.
 
 ```pysahdy

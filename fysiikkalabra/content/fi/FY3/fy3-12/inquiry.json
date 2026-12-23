@@ -116,6 +116,7 @@
     },
     {
       "id": "tase",
+      "figure": "fy3-12/balance",
       "stage": "tutki",
       "type": "interpret",
       "title": "Maanpinnan energiatase ilman ilmakehää ja sen kanssa",
