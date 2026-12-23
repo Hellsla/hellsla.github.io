@@ -134,12 +134,14 @@
           },
           "criteria": [
             {
-              "key": "fbd_equations",
+              "text": "Kirjoitin liikeyhtälöt voimakuviosta valituille akseleille. Tai piirsin painon ja kokonaisvoiman $m\\tfrac{v^2}{r}$ mittakaavaan kohtisuoraan toisiaan vastaan.",
+              "tag": "math",
               "points": 1,
               "detail": "Akseli $x$ osoittaa kohti tornin akselia ja akseli $y$ ylös: $S\\sin\\theta = m\\dfrac{v^2}{r}$ ja $S\\cos\\theta - mg = 0$."
             },
             {
-              "key": "equation",
+              "text": "Johdin kulmalle lausekkeen kirjaimilla ennen lukuja. Tai laskin normaalikiihtyvyyden ja mittasin kulman mittakaavapiirroksesta.",
+              "tag": "math",
               "points": 1,
               "detail": "$\\tan\\theta = \\dfrac{v^2}{rg}$, missä $v = \\dfrac{2\\pi r}{T}$; massa supistuu."
             },
@@ -179,14 +181,14 @@
           "text": "Mallinna kuiden liikettä tasaisena ympyräliikkeenä, jota Jupiterin gravitaatio ylläpitää. Tee aineistosta kuvaaja. Mallin mukaan kuvaajan pisteisiin pitää sopia suora, joka kulkee origon kautta.",
           "criteria": [
             {
-              "text": "Kirjoitin ehdon $\\gamma\\dfrac{Mm}{r^2} = m\\dfrac{v^2}{r}$. Johdin siitä yhteyden $v^2 = \\dfrac{\\gamma M}{r}$. Valitsin kuvaajan suureet sen mukaan.",
+              "text": "Kirjoitin ehdon $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$. Johdin siitä suoran yhtälön ($v^2 = \\tfrac{\\gamma M}{r}$ tai $T^2 = \\tfrac{4\\pi^2}{\\gamma M}r^3$). Valitsin sen mukaan kuvaajan suureet.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "Ratanopeudet on laskettu yhtälöstä $v = \\dfrac{2\\pi r}{T}$ metreinä ja sekunteina, esimerkiksi Ion nopeus on $v \\approx 17{,}3\\,\\text{km/s}$."
+              "detail": "Ratanopeudet on laskettu yhtälöstä $v = \\dfrac{2\\pi r}{T}$ metreinä ja sekunteina, esimerkiksi Ion nopeus on $v \\approx 17{,}3\\,\\text{km/s}$. Tai: $r^3$ ja $T^2$ on laskettu yksiköissä $\\text{m}^3$ ja $\\text{s}^2$."
             },
             {
               "key": "graph_axes",
@@ -215,14 +217,15 @@
           },
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "Luin kulmakertoimen origon kautta kulkevalta suoralta pisteestä, joka on kaukana origosta (tai kahdesta pisteestä). Tai sovitin suoran laskimella ja kirjoitin kulmakertoimen.",
+              "tag": "graph",
               "points": 1,
               "detail": "Suoran kulmakerroin $\\gamma M \\approx 1{,}27 \\cdot 10^{17}\\,\\text{m}^3/\\text{s}^2$ on luettu suoran pisteestä, joka on kaukana origosta."
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$M = \\dfrac{k}{\\gamma}$, missä $k$ on kulmakerroin."
+              "detail": "$M = \\dfrac{k}{\\gamma}$, missä $k$ on kulmakerroin. Tai $r^3$–$T^2$-kuvaajalta $M = \\tfrac{4\\pi^2}{\\gamma k}$."
             },
             {
               "key": "units_precision",
@@ -243,14 +246,14 @@
           },
           "criteria": [
             {
-              "text": "Kirjoitin, että luotaimen kiertoajan pitää olla sama kuin Jupiterin pyörähdysaika. Yhdistin yhtälöt $v = \\dfrac{2\\pi r}{T}$ ja $v^2 = \\dfrac{\\gamma M}{r}$.",
+              "text": "Kirjoitin, että luotaimen kiertoajan on oltava Jupiterin pyörähdysaika. Liitin sen säteeseen (yhtälöistä $v = \\tfrac{2\\pi r}{T}$ ja $v^2 = \\tfrac{\\gamma M}{r}$ tai Keplerin suhteesta).",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$r^3 = \\dfrac{\\gamma M T^2}{4\\pi^2}$"
+              "detail": "$r^3 = \\dfrac{\\gamma M T^2}{4\\pi^2}$ Tai: $r = r_\\text{Io}\\left(\\tfrac{T}{T_\\text{Io}}\\right)^{2/3}$."
             },
             {
               "key": "units_precision",

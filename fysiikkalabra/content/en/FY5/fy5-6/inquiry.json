@@ -382,12 +382,12 @@
       "type": "choice",
       "title": "Find the error",
       "optional": true,
-      "prompt": "A student calculates the orbital speed of the ISS when the station orbits at an altitude of $420\\,\\text{km}$. They write\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{\\gamma M}{h}} \\\\ &= \\sqrt{\\frac{3.984 \\cdot 10^{14}}{420\\,000}}\\,\\text{m/s} \\\\ &\\approx 30.8\\,\\text{km/s} \\end{aligned}$$\n\nwhere they have calculated $\\gamma M = 6.674 \\cdot 10^{-11} \\cdot 5.97 \\cdot 10^{24}\\,\\text{m}^3/\\text{s}^2 = 3.984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$.\n\nWhere is the error?",
+      "prompt": "A student calculates the orbital speed of the ISS when the station orbits at an altitude of $420\\,\\text{km}$. They write\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{\\gamma M}{h}} \\\\ &= \\sqrt{\\frac{3.984 \\cdot 10^{14}}{420\\,000}}\\,\\text{m/s} \\\\ &\\approx 30.8\\,\\text{km/s} \\end{aligned}$$\n\nwhere they have calculated $\\gamma M = 6.674 \\cdot 10^{-11}$ $\\cdot 5.97 \\cdot 10^{24}\\,\\text{m}^3/\\text{s}^2$ $= 3.984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$.\n\nWhere is the error?",
       "choices": [
         {
           "text": "The altitude $h$ has been put in the formula, although the orbital radius is measured from the centre of the Earth: $r = R + h = 6791\\,\\text{km}$.",
           "correct": true,
-          "feedback": "Correct. The gravitational force depends on the distance from the centre of the Earth, not from the surface. With the correct radius $r = 6.791 \\cdot 10^{6}\\,\\text{m}$ the speed is $7.66\\,\\text{km/s}$. The result $30.8\\,\\text{km/s}$ is almost four times the correct speed."
+          "feedback": "Correct. The gravitational force depends on the distance from the centre of the Earth, not from the surface. With the correct radius $r = 6.791 \\cdot 10^{6}\\,\\text{m}$ the speed is $7.66\\,\\text{km/s}$. The result $30.8\\,\\text{km/s}$ is about four times the correct speed."
         },
         {
           "text": "The mass of the station should also have been put in the formula.",

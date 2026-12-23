@@ -327,8 +327,8 @@ There are $20\,625$ turns and the playing time is $74.7\,\text{min}$, so the mea
 **Find:** the orbital speed $v$ of the Earth in the unit $\text{km/s}$
 **Principle:** The orbit is modelled as a circle with the radius $r$ and the Earth moves along it uniformly, so the orbital speed is the circumference divided by the period.
 **Formula:** $v = \dfrac{2\pi r}{T}$
-**Conversions:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3.15\cdot 10^{7}\,\text{s}$. The distance can be left in kilometres, because the answer is wanted in $\text{km/s}$.
-**Substitution:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3.15\cdot 10^{7}\,\text{s}} = 29.89\,\text{km/s}$
+**Conversions:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3.1536\cdot 10^{7}\,\text{s}$. The distance can be left in kilometres, because the answer is wanted in $\text{km/s}$.
+**Substitution:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3.1536\cdot 10^{7}\,\text{s}} = 29.89\,\text{km/s}$
 **Answer:** $29.9\,\text{km/s}$, three significant figures like the data. The values of different tables differ slightly, and the answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** The Earth travels about $940\cdot 10^{6}\,\text{km}$ in a year. This is $30\,\text{km}$ every second, about a hundred times the speed of a jet plane, and that is the speed known for the Earth.
 
@@ -360,4 +360,4 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0.3333\,\tfrac{1}{\text{s}} \\ &\quad \cd
 
 **Answer:** $10^{3}\,\text{m/s}$.
 
-**Reasonableness:** With other assumptions ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) the result is $462\ldots465\,\text{m/s}$, always the same order of magnitude. The speed is about $1670\,\text{km/h}$, faster than an airliner, but we do not feel it because the motion is steady and everything around us moves along.
+**Reasonableness:** With other assumptions ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) the result is $462\ldots465\,\text{m/s}$, always the same order of magnitude. The speed is about $1670\,\text{km/h}$, faster than an airliner, but we do not feel it because the speed is constant, the direction of the velocity turns very slowly and everything around us moves along.

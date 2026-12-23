@@ -193,7 +193,7 @@ A greater force really does act on the heavier satellite, but its mass is also g
 **Answer:** the orbital speed of the heavier satellite is $7.45\,\text{km/s}$, three significant figures as in the mass of the Earth. The forces are $3.87\,\text{kN}$ and $15.5\,\text{kN}$, so the force is four times as great on the heavier satellite.
 
 The error: the student takes into account only the increase in the force but not that the mass to be accelerated also becomes four times as great. The orbital speed of the lighter satellite is the same $7.45\,\text{km/s}$.
-**Reasonableness:** The force and the circular motion agree: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7.171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, the same as $F_2$. The ISS orbits at an altitude of $400\,\text{km}$ at the speed $7.66\,\text{km/s}$, and at an altitude of $800\,\text{km}$ the speed must indeed be slightly lower.
+**Reasonableness:** The force and the circular motion agree: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7.171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, the same as $F_2$. The ISS orbits at an altitude of $400\,\text{km}$ at the speed $7.67\,\text{km/s}$, and at an altitude of $800\,\text{km}$ the speed must indeed be slightly lower.
 
 ## fy5-6-L3-04
 **Given:** $r$ and $T$ for planets b, c, d and e from the table, $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; the mass of the star is unknown
@@ -336,7 +336,7 @@ Part c): the data support the law, because the points of the five planets lie on
 
 With NASA's values the ratio $\tfrac{T^2}{a^3}$ stays the same to within about $0.2\,\%$ from Mercury to Mars and for Jupiter, and in the table of five planets the ratios differ from each other by less than $0.4\,\%$.
 
-The outermost planets deviate more: the ratio of Uranus is about $0.3\,\%$, that of Saturn about $1.3\,\%$ and that of Neptune about $2.5\,\%$ below the value of the Earth.
+For the outermost planets the ratio calculated from the table values deviates more, for Neptune by about $2.5\,\%$. This is not a deviation from Kepler's law: for these planets the mean distance and the orbital period in the table do not correspond exactly to each other.
 
 Part d): NASA's value is $687.0\,\text{d}$, so the difference is $0.1\,\text{d}$, about $0.02\,\%$.
 

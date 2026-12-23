@@ -75,7 +75,7 @@
 **Principle:** The elastic potential energy depends on the extension from the rest length, not on the change in the extension. The increase is the difference between the energies of the final and initial states. In the graph it is the difference between the areas of two triangles.
 **Formula:** $$\begin{aligned} \Delta E_\text{p} &= E_\text{p2} - E_\text{p1} \\ E_\text{p} &= \tfrac{1}{2}kx^2 \\ \Delta E_\text{p} &= \tfrac{1}{2}kx_2^2 - \tfrac{1}{2}kx_1^2 \\ &= \tfrac{1}{2}k\left(x_2^2 - x_1^2\right) \end{aligned}$$
 **Conversions:** $x_1 = 3.0\,\text{cm} = 0.030\,\text{m}$ and $x_2 = 9.0\,\text{cm} = 0.090\,\text{m}$
-**Substitution:** $\Delta E_\text{p} = \tfrac{1}{2}\cdot 150\,\tfrac{\text{N}}{\text{m}}\cdot\left((0.090\,\text{m})^2 - (0.030\,\text{m})^2\right) = 75\,\tfrac{\text{N}}{\text{m}}\cdot 0.0072\,\text{m}^2 = 0.54\,\text{J}$
+**Substitution:** $$\begin{aligned} \Delta E_\text{p} &= \tfrac{1}{2}\cdot 150\,\tfrac{\text{N}}{\text{m}} \\ &\quad \cdot\left((0.090\,\text{m})^2 - (0.030\,\text{m})^2\right) \\ &= 75\,\tfrac{\text{N}}{\text{m}}\cdot 0.0072\,\text{m}^2 \\ &= 0.54\,\text{J} \end{aligned}$$
 **Answer:** $0.54\,\text{J}$, two significant figures like the extensions.
 **Reasonableness:** At the start the energy is $0.0675\,\text{J}$ and at the end $0.6075\,\text{J}$, nine times as much, because the extension became three times as large. If $\tfrac{1}{2}k(\Delta x)^2$ had been calculated, the result would be only $0.27\,\text{J}$, which is too little: the last centimetres are stretched with an already large force.
 

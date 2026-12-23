@@ -196,7 +196,7 @@ The force from the bolt is zero only when the diver is behind the support at a d
 - In part d the depression is not converted to metres.
 
 ### Hyväksytään myös
-- In part b first the moment condition about the rear end A for the support force and then the force from the bolt from the balance of forces. This earns the ticks *I substituted the values…* (b) and *I wrote the unit…* (b).
+- In part b first the moment condition about the rear end A for the support force and then the force from the bolt from the balance of forces. This earns the ticks *I wrote the moment…* (b), *I solved the unknown…* (b), *I chose the axes…* (b), *I substituted the values…* (b) and *I wrote the unit…* (b).
 - In the free-body diagram the diver's force named as a force equal to the diver's weight, when the arrow starts from the tip of the board. This earns the ticks *I drew every force…* (a) and *I started each force…* (a).
 
 ## fy5-k3
@@ -271,7 +271,7 @@ Lower down the air is denser, the braking grows and the orbit sinks ever faster;
 
 ### Hyväksytään myös
 - In part a the share directly as the square of the ratio of the distances $\left(\tfrac{R}{R + h}\right)^2$, and the share as $85\,\%$ or $86\,\%$. This earns the ticks *I wrote the starting…* (a) and *I substituted the values…* (a).
-- In part b the speed from the normal acceleration $a_\text{n} = \tfrac{F}{m}$ and the equation $a_\text{n} = \tfrac{v^2}{r}$. This earns the ticks *I wrote that the gravitational…* (b) and *I substituted the values…* (b).
+- In part b the speed from the normal acceleration $a_\text{n} = \tfrac{F}{m}$ and the equation $a_\text{n} = \tfrac{v^2}{r}$. This earns the ticks *I wrote that the gravitational…* (b), *I solved the orbital…* (b) and *I substituted the values…* (b).
 
 ## fy5-k4
 
@@ -468,8 +468,8 @@ Because the speed of the wave on the string is constant, only the frequencies $f
 - In part d the level is assumed to decrease in direct proportion to the distance, for example $62\,\text{dB} : 8 \approx 8\,\text{dB}$.
 
 ### Hyväksytään myös
-- In part d the level with the rule $6\,\text{dB}$ for each doubling of the distance. This earns the tick *I wrote the unit…* (d).
-- In part a a description in words, when the positions of the nodes and antinodes are stated.
+- In part d the level with the rule $6\,\text{dB}$ for each doubling of the distance. This earns the ticks *I used the ratio…* (d), *I wrote the expression…* (d) and *I wrote the unit…* (d).
+- In part a a description in words, when the positions of the nodes and antinodes are stated. This earns the ticks *I drew or wrote…* (a) and *I named the nodes…* (a).
 
 ## fy5-k6
 
@@ -607,10 +607,10 @@ The result could be improved, for example, by repeats at each distance, longer d
 - In part e the lack of an echo is explained with the word "small" without a justification.
 
 ### Hyväksytään myös
-- A $(t, d)$ graph whose slope is $\tfrac{v}{2}$, or $(2d, t)$ whose slope is $\tfrac{1}{v}$, when the speed is calculated from it correctly. This earns the ticks *I put time $t$ on the horizontal…* (b) and *I substituted the values…* (c).
+- A $(t, d)$ graph whose slope is $\tfrac{v}{2}$, or $(2d, t)$ whose slope is $\tfrac{1}{v}$, when the speed is calculated from it correctly. This earns the ticks *I chose time $t$ and distance…* (b) and *I substituted the values…* (c).
 - In part c $330$–$342\,\text{m/s}$ from a line fitted by eye. This earns the ticks *I read the slope…* (c) and *I substituted the values…* (c).
-- In part d the difference of the levels with the rule $6\,\text{dB}$ for each doubling of the distance, when the result is about $13\,\text{dB}$.
-- In part e only the justification by short wavelengths: a narrow, round post reflects back only a small part of the sound and scatters it sideways. This earns the tick *I wrote that at short…* (e).
+- In part d the difference of the levels with the rule $6\,\text{dB}$ for each doubling of the distance, when the result is about $13\,\text{dB}$. This earns the tick *I calculated the change…* (d).
+- In part e only the justification by short wavelengths: a narrow, round post reflects back only a small part of the sound and scatters it sideways. This earns the ticks *I wrote that long…* (e) and *I wrote that at…* (e).
 
 ## fy5-k7
 
@@ -690,6 +690,6 @@ In addition the real attenuation of the protectors and the sensitivity of people
 - The attenuation is subtracted from the decibels twice, or the reference time is doubled in the wrong direction.
 
 ### Hyväksytään myös
-- The reference time calculated with the formula $t_\text{v} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$. This earns the tick *I substituted the values…* (b).
+- The reference time calculated with the formula $t_\text{v} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$. This earns the ticks *I determined the reference…* (b) and *I substituted the values…* (b).
 - In part c the justification by comparing the level reaching the ear with the reference level for four hours, $88\,\text{dB}$. This earns the ticks *I calculated that $83\,\text{dB}$ reaches…* (c) and *I wrote a conclusion…* (c).
 - In part e another justified recommendation, when it rests on the calculated doses and names at least two limitations of the model. This earns the ticks *I wrote a conclusion…* (e), *I wrote one limitation…* (e) and *I wrote a second…* (e).
