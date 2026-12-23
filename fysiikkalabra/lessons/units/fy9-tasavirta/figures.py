@@ -298,7 +298,7 @@ def _tv_silmukka(f):
     f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
     _res(f, 52, 14); _res(f, 92, 14)
     f.path("M72,24 A14,14 0 1 1 58,38", "none", MUTED, 2); f.path("M58,32 L54,40 L62,40 Z", MUTED)
-    _t(f, 4, 37, r"\varepsilon", INK, "start", 16); _t(f, 52, 2, r"\Delta V_1", INK, "middle", 26); _t(f, 92, 2, r"\Delta V_2", INK, "middle", 26)
+    _t(f, -2, 37, r"E", INK, "start", 9); _t(f, 52, 2, r"\Delta V_1", INK, "middle", 26); _t(f, 92, 2, r"\Delta V_2", INK, "middle", 26)
 
 
 def _tv_teho(f):
@@ -318,7 +318,7 @@ def _tv_sisainen(f):
     _res(f, 30, 26, True)
     f.line(21, 45, 39, 45, INK, 3); f.line(25, 51, 35, 51, INK, 3)
     _res(f, 72, 14); _t(f, 72, 2, r"R", INK, "middle", 12)
-    _t(f, 42, 48, r"\varepsilon", INK, "start", 12); _t(f, 38, 26, r"r", INK, "start", 10)
+    _t(f, 42, 48, r"E", INK, "start", 12); _t(f, 38, 26, r"R_\text{s}", INK, "start", 17)
     _arr(f, 124, 28, 124, 46, INK, "motion"); _t(f, 130, 37, r"I", INK, "start")
 
 
@@ -357,9 +357,9 @@ ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä
                'Sarjaan kytketyt: virta on sama ja kokonaisresistanssi on resistanssien summa. Kuvassa paristo ja kaksi vastusta R yksi ja R kaksi ovat peräkkäin samassa virtapiirissä, virta I. '
                'Rinnan kytketyt: jännite on sama ja kokonaisresistanssin käänteisluku on käänteislukujen summa. Kuvassa kaksi vastusta R yksi ja R kaksi on kytketty rinnan pariston yli. '
                'Virta haarautuu: haarapisteeseen tulevien virtojen summa on yhtä suuri kuin lähtevien. Kuvassa virta I yksi tulee haarapisteeseen ja jakautuu virroiksi I kaksi ja I kolme. '
-               'Suljettu silmukka: jännitteiden summa on nolla. Kuvassa silmukassa ovat lähdejännite epsilon ja vastusten jännitteet delta V yksi ja delta V kaksi, ja nuoli kiertää silmukan. '
+               'Suljettu silmukka: jännitteiden summa on nolla. Kuvassa silmukassa ovat lähdejännite E ja vastusten jännitteet delta V yksi ja delta V kaksi, ja nuoli kiertää silmukan. '
                'Laitteen teho tai energia: teho on jännite kertaa virta. Kuvassa lamppu on pariston yli, lampun jännite on U ja virta I. '
-               'Paristolla on sisäinen vastus: napajännite johdetaan kiertämällä piiri, jännitteiden summa on nolla. Kuvassa pariston sisään on merkitty lähdejännite epsilon ja sisäinen vastus r katkoviivalla, ja ulkoinen vastus R on piirissä.')
+               'Paristolla on sisäinen vastus: napajännite johdetaan kiertämällä piiri, jännitteiden summa on nolla. Kuvassa pariston sisään on merkitty lähdejännite E ja sisäinen resistanssi R s katkoviivalla, ja ulkoinen vastus R on piirissä.')
 
 
 # --- the hook answered ----------------------------------------------------------------------------------------

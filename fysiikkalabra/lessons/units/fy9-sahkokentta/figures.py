@@ -298,7 +298,7 @@ def _sk_kond_energia(f):
     f.line(30, 26, 72, 26, INK, 4, cap="round"); f.line(30, 46, 72, 46, INK, 4, cap="round")
     f.line(51, 8, 51, 26, INK, 2); f.line(51, 46, 51, 64, INK, 2)
     _t(f, 18, 36, r"C", INK, "end", 8); _t(f, 80, 36, r"U", INK, "start", 8)
-    f.block_arrow(100, 36, 138, 36, HEAT_LIGHT, 14, 24, 14); _t(f, 118, 20, r"E", INK)
+    f.block_arrow(100, 36, 138, 36, HEAT_LIGHT, 14, 24, 14); _t(f, 118, 20, r"W", INK)
 
 
 def _sk_led(f):
@@ -324,7 +324,7 @@ def kartta():
         (r"\text{varaus kiihtyy jännitteessä}", [r"\to\ \text{työ ja energia}"], r"QU = \tfrac12 mv^2", 150, _sk_kiihtyy, False),
         (r"\text{kondensaattorin varaus}", [r"\to\ \text{kapasitanssi}"], r"Q = CU", 100, _sk_kond_varaus, False),
         (r"\text{levykondensaattorin mitat}", [r"\to\ \text{kapasitanssi}"], r"C = \varepsilon_0\varepsilon_\text{r}A/d", 190, _sk_kond_mitat, True),
-        (r"\text{kondensaattorin energia}", [r"\to\ \text{varastoitu energia}"], r"E = \tfrac12 CU^2", 120, _sk_kond_energia, False),
+        (r"\text{kondensaattorin energia}", [r"\to\ \text{varastoitu energia}"], r"W = \tfrac12 CU^2", 120, _sk_kond_energia, False),
         (r"\text{LED tarvitsee etuvastuksen}", [r"\to\ \text{silmukka}"], r"\Sigma\Delta V = 0", 130, _sk_led, False),
     ]
     hub_h, x0, x1 = 72, 30, 372
@@ -345,7 +345,7 @@ ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä
                'Varaus kiihtyy jännitteessä: kentän työ varauksen ja jännitteen tulo on yhtä suuri kuin liike-energia. Kuvassa positiivinen varaus lähtee positiivisen levyn luota kohti negatiivista levyä nopeudella v, levyjen välillä on jännite U. '
                'Kondensaattorin varaus: varaus on kapasitanssi kertaa jännite. Kuvassa on kondensaattori, jonka levyillä on varaukset plus Q ja miinus Q ja jonka jännite on U. '
                'Levykondensaattorin mitat: kapasitanssi on tyhjiön permittiivisyys kertaa suhteellinen permittiivisyys kertaa pinta-ala jaettuna levyjen välimatkalla. Kuvassa on levykondensaattori, jonka levyjen pinta-ala on A, väli d ja välissä aine, jonka suhteellinen permittiivisyys on epsilon r. '
-               'Kondensaattorin energia: puolet kapasitanssin ja jännitteen neliön tulosta. Kuvassa kondensaattorista, kapasitanssi C ja jännite U, vapautuu energiaa E. '
+               'Kondensaattorin energia: puolet kapasitanssin ja jännitteen neliön tulosta. Kuvassa kondensaattorista, kapasitanssi C ja jännite U, vapautuu energiaa W. '
                'LED tarvitsee etuvastuksen: silmukkaan sovelletaan Kirchhoffin 2. lakia, jännitteiden summa on nolla. Kuvassa on paristo, etuvastus R ja LED sarjassa, virta I, ja LEDistä lähtee valoa.')
 
 

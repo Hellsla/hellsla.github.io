@@ -231,11 +231,15 @@ def _mv_muuntaja(f):
 
 
 def _mv_generaattori(f):
-    _mv_kentta(f)
-    f.rect(42, 20, 60, 34, "none", INK, 3, 2)
-    f.path("M118,30 A14,14 0 1 1 118,44", "none", HEAT, 2.2); f.path("M118,44 l-5,-8 l10,0 z", HEAT)
-    _t(f, 108, 8, r"\omega", HEAT, "start", 8)
-    _t(f, 72, 37, r"A", INK, "middle", 8); _t(f, 25, 23, r"\overline{B}", INK, "middle", 8)
+    """The coil turns about the dashed axis in its own plane, across the field, so the flux through it changes."""
+    _mv_kentta(f, x1=110)
+    f.line(28, 45, 134, 45, MUTED, 1.5, "5 3")
+    f.rect(47, 23, 44, 44, "none", INK, 3, 2)
+    a = [(118 + 5 * math.cos(math.radians(t)), 45 + 13 * math.sin(math.radians(t))) for t in (40, 310)]   # round the axis: a flat ellipse seen from the side
+    f.path(f"M{n(a[0][0])},{n(a[0][1])} A5,13 0 1 1 {n(a[1][0])},{n(a[1][1])}", "none", HEAT, 2.2)
+    f.path("M124,41 L117.5,36 L125,33 Z", HEAT)
+    _t(f, 118, 22, r"\omega", HEAT, "middle", 8)
+    _t(f, 69, 34, r"A", INK, "middle", 8); _t(f, 25, 23, r"\overline{B}", INK, "middle", 8)
 
 
 def _mv_taittuminen(f):
@@ -305,7 +309,7 @@ ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Tee ens
                'Hiukkanen kiertää ympyrää: magneettinen voima on keskeisvoima, ja säde on massa kertaa nopeus jaettuna varauksen ja magneettivuon tiheyden tulolla. Kuvassa hiukkanen kiertää kentässä ympyrärataa, nopeus v on tangentin suuntainen ja voima F M osoittaa keskipisteeseen. '
                'Magneettivuo muuttuu: käämiin indusoituva jännite on miinus kierrosluku kertaa vuon muutos jaettuna ajalla. Kuvassa magneetti liikkuu nopeudella v kohti käämiä ja käämin läpi menevä vuo Φ muuttuu, jolloin indusoituu jännite e. '
                'Muuntaja: kierroslukujen suhde on jännitteiden suhde. Kuvassa on rautasydän ja sen ympärillä kaksi käämiä, kierrosluvut N yksi ja N kaksi ja jännitteet U yksi ja U kaksi. '
-               'Generaattori pyörii: indusoituvan jännitteen huippuarvo on kierrosluku kertaa pinta-ala kertaa magneettivuon tiheys kertaa kaksi pii kertaa taajuus. Kuvassa suorakulmainen kela, pinta-ala A, pyörii kulmanopeudella omega magneettikentässä B. '
+               'Generaattori pyörii: indusoituvan jännitteen huippuarvo on kierrosluku kertaa pinta-ala kertaa magneettivuon tiheys kertaa kaksi pii kertaa taajuus. Kuvassa suorakulmainen kela, pinta-ala A, pyörii magneettikentässä B kulmanopeudella omega kelan tasossa olevan, kenttää B vastaan kohtisuoran akselin ympäri. '
                'Valo kulkee aineesta toiseen: taittumisessa käytetään Snellin lakia. Kuvassa valo tulee aineesta n yksi aineeseen n kaksi tulokulmalla alfa ja taittuu kulmaan beeta pinnan normaaliin nähden. '
                'Valo ei pääse ulos aineesta: kokonaisheijastuksen rajakulman sini on taitekertoimien suhde. Kuvassa valo osuu aineesta n yksi rajapintaan rajakulmalla alfa r ja heijastuu takaisin. '
                'Valo osuu hilaan: hilayhtälö on rakovälin ja kulman sinin tulo yhtä suuri kuin kertaluku kertaa aallonpituus. Kuvassa valo osuu hilaan, jonka rakoväli on d, ja taipuu suuntaan, jonka kulma on alfa.')
