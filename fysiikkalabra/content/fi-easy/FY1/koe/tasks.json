@@ -38,7 +38,7 @@
      "id": "a",
      "kind": "choice",
      "points": 2,
-     "text": "Atomin halkaisija on monta kertaa niin suuri kuin sen ytimen halkaisija. Suuruusluokka kertoo luvun koon suunnilleen. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Mikä on näiden halkaisijoiden suhteen suuruusluokka?",
+     "text": "Atomin halkaisija on monta kertaa niin suuri kuin sen ytimen halkaisija. Suuruusluokka kertoo luvun koon suunnilleen. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli 3, valitse seuraava suurempi kymmenpotenssi. Mikä on näiden halkaisijoiden suhteen suuruusluokka?",
      "options": [
       "noin $10$ kertaa suurempi",
       "noin $10^{2}$ kertaa suurempi",
