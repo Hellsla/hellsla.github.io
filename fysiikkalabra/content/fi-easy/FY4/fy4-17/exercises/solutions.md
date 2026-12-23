@@ -73,7 +73,7 @@ a 0
 ## fy4-17-L1-06
 **Annettu:** taulukosta lukema ilmassa $T_1 = 21{,}5\,\text{N}$ ja vedessä $T_2 = 6{,}8\,\text{N}$, taulukosta veden tiheys $\rho = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kappaleen tilavuus $V$ yksikössä $\text{dm}^3$
-**Periaate:** Ilmassa vaaka kannattaa koko painon, joten $T_1 = G$. Ilman nostetta ei oteta huomioon. Vedessä kappale on levossa, joten jännitysvoiman ja nosteen summa on yhtä suuri kuin paino. Noste on siis lukemien erotus. Kappale on kokonaan veden alla, joten noste on $\rho V g$. Siitä saadaan tilavuus.
+**Periaate:** Ilmassa vaaka kannattaa koko painon, joten $T_1 = G$. Ilman aiheuttamaa nostetta ei oteta huomioon. Vedessä kappale on levossa, joten jännitysvoiman ja nosteen summa on yhtä suuri kuin paino. Noste on siis lukemien erotus. Kappale on kokonaan veden alla, joten noste on $\rho V g$. Siitä saadaan tilavuus.
 **Voimakuvio:** Kappale suorakulmiona vedessä, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas, jännitysvoima $\overline{T}$ ylös ja noste $\overline{F}_\text{noste}$ alapinnasta ylös.
 ```voimakuvio
 G 21,5

@@ -254,7 +254,7 @@ Toinen virhe on sanoa, että kitka hävittää energiaa. Kitka pienentää mekaa
 
 ## Tiivistelmä
 - Mekaaninen energia $E_\text{mek} = E_\text{k} + E_\text{p}$ säilyy, kun vain paino tekee työtä. Silloin kitkan ja ilmanvastuksen voi jättää huomiotta, eikä mikään vedä tai työnnä kappaletta. Tukivoima ei tee työtä, koska se on kohtisuorassa liikettä vastaan.
-- Voima tekee työtä liikkeen suuntaisella komponentillaan, $W = F s$, kun kappale liikkuu yhteen suuntaan. Työ on positiivista liikkeen suuntaan ja negatiivista liikettä vastaan.
+- Voima tekee työtä liikkeen suuntaisella komponentillaan, $W = F s$, kun kappale liikkuu yhteen suuntaan. Työ on positiivista, kun voiman komponentti osoittaa liikkeen suuntaan, ja negatiivista, kun se osoittaa liikettä vastaan.
 - Kokonaisvoiman tekemä työ on yhtä suuri kuin liike-energian muutos, $W = \Delta E_\text{k}$.
 - Energiaperiaate: mekaanisen energian muutos on muiden voimien kuin painon tekemä työ, $\Delta E_\text{mek} = W$. Kitka ja ilmanvastus muuttavat mekaanista energiaa sisäenergiaksi, ja kokonaisenergia säilyy.
 - Paino on konservatiivinen voima, koska sen työ riippuu vain korkeuserosta. Kitka ja ilmanvastus ovat ei-konservatiivisia voimia, koska niiden työ kasvaa kuljetun matkan mukana.

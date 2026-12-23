@@ -189,7 +189,7 @@ komponentit G
 
 ### d)
 **Kysytty:** kuinka luotettava on johtopäätös "voide A liukuu paremmin"
-**Periaate:** Johtopäätös on luotettava, jos voiteiden ero on selvästi suurempi kuin tulosten epävarmuus. Sen lisäksi virhelähteet eivät saa voida kääntää eroa toisin päin.
+**Periaate:** Johtopäätös on luotettava, jos voiteiden ero on selvästi suurempi kuin tulosten epävarmuus. Lisäksi virhelähteet eivät saa olla sellaisia, että ero voisi kääntyä toisin päin.
 **Mallivastaus:** *Epävarmuus.* Pisteet ovat lähellä suoria, joten kulmakertoimen voi lukea noin $\pm 0{,}02\,\text{m/s}^2$:n tarkkuudella. Kitkakertoimessa tämä tarkoittaa $$\begin{aligned} &0{,}02\,\text{m/s}^2 : 9{,}786\,\text{m/s}^2 \\ &\approx 0{,}002 \end{aligned}$$. Rinteen kulman epävarmuus, esimerkiksi $\pm 0{,}1^\circ$, muuttaa kumpaakin kerrointa noin $0{,}002$ samaan suuntaan, joten se ei muuta eroa. Voiteiden ero $0{,}045 - 0{,}030 = 0{,}015$ on monta kertaa suurempi.
 
 *Ilmanvastus.* Ilmanvastus osoittaa rinnettä ylös kuten kitka, joten se pienentää kiihtyvyyttä. Kun ilmanvastus jätetään pois, kaikki hidastava vaikutus lasketaan kitkan syyksi. Silloin kumpikin kitkakerroin tulee todellista suuremmaksi. Ilmanvastus kasvaa nopeuden mukana. Laskussa A hiihtäjä liikkuu nopeammin, joten voiteen A kerroin on yliarvioitu enemmän. Voiteen A todellinen etu on siis vähintään yhtä suuri kuin laskettu.

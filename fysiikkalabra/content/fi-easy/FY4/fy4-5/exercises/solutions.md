@@ -23,7 +23,7 @@ a 0
 **Muunnokset:** Ruudut muunnetaan newtoneiksi: $4\cdot 10\,\text{N} = 40\,\text{N}$ ja $2{,}5\cdot 10\,\text{N} = 25\,\text{N}$.
 **Sijoitus:** $\Sigma F_y = 30\,\text{N} - 30\,\text{N} = 0$ ja $\Sigma F = 40\,\text{N} - 25\,\text{N} = 15\,\text{N}$
 **Vastaus:** $15\,\text{N}$ oikealle. Vastauksessa on kaksi merkitsevää numeroa. Ruudukosta voi lukea vain puolen ruudun tarkkuudella, eli $5\,\text{N}$:n tarkkuudella.
-**Järkevyys:** Pystysuorat voimat ovat yhtä pitkät, joten ne kumoavat toisensa. Vaakasuunnassa oikealle osoittava nuoli on puolitoista ruutua pidempi. Se on $15\,\text{N}$, joten kokonaisvoima osoittaa oikealle. Kokonaisvoima ei ole voimien suuruuksien summa $125\,\text{N}$.
+**Järkevyys:** Pystysuorat voimat ovat yhtä pitkät, joten ne kumoavat toisensa. Vaakasuunnassa oikealle osoittava nuoli on puolitoista ruutua pidempi. Tämä ero vastaa $15\,\text{N}$:n voimaa, joten kokonaisvoima osoittaa oikealle. Kokonaisvoima ei ole voimien suuruuksien summa $125\,\text{N}$.
 
 ## fy4-5-L1-03
 **Annettu:** $m = 0{,}50\,\text{kg}$, käden voima $F = 20\,\text{N}$ vaakasuoraan seinää kohti, kirja on paikallaan; $g = 9{,}81\,\text{m/s}^2$

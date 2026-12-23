@@ -263,7 +263,7 @@ Tulos on järkevä. Tuulen teho on $P : \eta \approx 4{,}9\,\text{MW}$, ja siit�
 ## fy4-15-L2-10
 **Annettu:** tehokäyrä pisteinä, tuulen nopeus kasvaa nopeudesta $9\,\text{m/s}$ nopeuteen $12\,\text{m/s}$
 **Kysytty:** tehon suhde $P_{12} : P_9$ ja sen vertailu kuutiolliseen malliin
-**Periaate:** Tuulen vertailuteho on verrannollinen nopeuden kolmanteen potenssiin. Jos hyötysuhde pysyy samana, myös sähköteho olisi. Todellisen voimalan tehokäyrä näyttää, miten sähköteho oikeasti muuttuu.
+**Periaate:** Tuulen vertailuteho on verrannollinen nopeuden kolmanteen potenssiin. Jos hyötysuhde pysyisi samana, myös sähköteho olisi verrannollinen nopeuden kolmanteen potenssiin. Todellisen voimalan tehokäyrä näyttää, miten sähköteho oikeasti muuttuu.
 **Kuvaajan lukeminen:** Nopeuden $9\,\text{m/s}$ kohdalla pisteen korkeus on noin $P_9 = 1020\,\text{kW}$. Nopeuden $12\,\text{m/s}$ kohdalla se on noin $P_{12} = 1640\,\text{kW}$. Käyrä alkaa jo taipua kohti nimellistehoa $1650\,\text{kW}$.
 **Kaava:** todellinen suhde $k = \dfrac{P_{12}}{P_9}$ ja kuutiollisen mallin suhde $k_\text{malli} = \left(\dfrac{v_2}{v_1}\right)^3$
 **Muunnokset:** Kumpikin teho on yksikössä $\text{kW}$. Yksikkö supistuu, joten muunnoksia ei tarvita.

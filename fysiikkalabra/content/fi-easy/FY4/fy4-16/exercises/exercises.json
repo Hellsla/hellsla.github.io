@@ -99,7 +99,7 @@
         },
         {
           "text": "Mekaaninen energia säilyy, koska paino ja ilmanvastus ovat yhtä suuret ja kumoavat toisensa",
-          "feedback": "Voimien summa on nolla, joten liike-energia ei muutu. Mekaaninen energia silti pienenee, koska ilmanvastus tekee matkalla negatiivista työtä. Sen suuruus on yhtä suuri kuin painon suuruus."
+          "feedback": "Voimien summa on nolla, joten liike-energia ei muutu. Mekaaninen energia silti pienenee, vaikka ilmanvastus on yhtä suuri kuin paino. Ilmanvastus tekee nimittäin matkalla negatiivista työtä."
         },
         {
           "text": "Mekaaninen energia kasvaa, koska paino tekee positiivista työtä koko ajan",

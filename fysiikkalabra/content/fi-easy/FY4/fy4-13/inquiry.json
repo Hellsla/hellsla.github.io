@@ -362,7 +362,7 @@
         },
         {
           "text": "Kuvioon pitäisi piirtää myös kärryn nopeus voimana, koska kärry liikkuu.",
-          "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Sen voi piirtää kappaleen viereen omalla värillään. Virhe on nuolessa $\\overline{G}_2$. Kärryllä ei ole mitään, mikä aiheuttaisi tämän voiman."
+          "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Sen voi piirtää kappaleen viereen omalla värillään. Virhe on nuolessa $\\overline{G}_2$. Mikään ei kohdista kärryyn tällaista voimaa."
         },
         {
           "text": "Kuviosta puuttuu kitkavoima, koska kitka vastustaa kärryn liikettä.",

@@ -415,7 +415,7 @@
         {"value": 1.472, "feedback": "Laskit painon. Pallon nopeus muuttuu vielä. Siksi ilmanvastus ei ole yhtä suuri kuin paino."},
         {"value": 0.975, "feedback": "Tämä on kokonaisvoima. Siinä ovat paino ja ilmanvastus. Ratkaise ilmanvastus."},
         {"value": 2.447, "feedback": "Tarkista voimien suunnat. Ilmanvastus vastustaa liikettä."},
-        {"value": 0.3465, "feedback": "Kulmakertoimessa tarvitaan nopeuden muutos. Tangentti ei ala nollasta."}
+        {"value": 0.3465, "feedback": "Kulmakertoimessa tarvitaan nopeuden muutos. Tangentti ei ala nollanopeudesta."}
       ]
     },
     {

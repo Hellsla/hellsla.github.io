@@ -482,7 +482,7 @@
    "rasti": true,
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi.",
-   "text": "Opiskelija tutki puupalikan ja pöydän välistä liukukitkaa. Hän työnsi palikan liukumaan vaakasuoralla pöydällä. Palikan massa on $0{,}20\\,\\text{kg}$. Valoportti on laite, joka mittaa kappaleen nopeuden, kun kappale kulkee sen ohi. Valoportti mittasi palikan nopeudeksi $v = (1{,}50 \\pm 0{,}03)\\,\\text{m/s}$. Merkintä ± kertoo mittauksen epävarmuuden eli sen, kuinka paljon tulos voi poiketa. Tämän kohdan jälkeen palikka liukui vielä matkan $s = (0{,}46 \\pm 0{,}01)\\,\\text{m}$ ja pysähtyi. Ilmanvastus on merkityksetön eli niin pieni, ettei se vaikuta.",
+   "text": "Opiskelija tutki puupalikan ja pöydän välistä liukukitkaa. Hän työnsi palikan liukumaan vaakasuoralla pöydällä. Palikan massa on $0{,}20\\,\\text{kg}$. Valoportti on laite, joka mittaa kappaleen nopeuden, kun kappale kulkee sen ohi. Valoportti mittasi palikan nopeudeksi $v = (1{,}50 \\pm 0{,}03)\\,\\text{m/s}$. Merkintä ± kertoo mittauksen epävarmuuden eli sen, kuinka paljon tulos voi poiketa. Valoportin kohdalta palikka liukui vielä matkan $s = (0{,}46 \\pm 0{,}01)\\,\\text{m}$ ja pysähtyi. Ilmanvastus on merkityksetön eli niin pieni, ettei se vaikuta.",
    "parts": [
     {
      "id": "a",

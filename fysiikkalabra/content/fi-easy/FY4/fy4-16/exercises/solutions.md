@@ -293,7 +293,7 @@ a vasen
 ## fy4-16-L2-07
 **Annettu:** viisi kulmaa $17{,}5\,{}^\circ$, $18{,}0\,{}^\circ$, $18{,}5\,{}^\circ$, $17{,}0\,{}^\circ$ ja $18{,}0\,{}^\circ$; tönäisty laatikko liukuu tasaisella nopeudella
 **Kysytty:** a) liukukitkakerroin $\mu$ kulmien keskiarvosta; b) kertoimen vaihteluväli ja vaihtelu keskiarvon ympärillä
-**Periaate:** Laatikko tönäistään liikkeelle. Jos laatikko olisi levossa, kulma riippuisi lepokitkasta. Kun tönäisty laatikko liukuu tasaisella nopeudella, kokonaisvoima on nolla. Painon rinteen suuntainen komponentti kumoaa liukukitkan. Kitka on $\mu mg\cos\alpha$, joten $\tan\alpha = \mu$. Mittauksissa on satunnaista vaihtelua. Siksi kulmaksi otetaan keskiarvo. Vaihtelua kuvataan mittausten ääriarvojen välillä.
+**Periaate:** Laatikko tönäistään liikkeelle. Muuten mitattaisiin kulma, jossa levossa oleva laatikko lähtee liukumaan, ja se kulma riippuu lepokitkasta. Kun tönäisty laatikko liukuu tasaisella nopeudella, kokonaisvoima on nolla. Painon rinteen suuntainen komponentti kumoaa liukukitkan. Kitka on $\mu mg\cos\alpha$, joten $\tan\alpha = \mu$. Mittauksissa on satunnaista vaihtelua. Siksi kulmaksi otetaan keskiarvo. Vaihtelua kuvataan mittausten ääriarvojen välillä.
 **Voimakuvio:** Piirrä laatikko suorakulmiona laudan suuntaisesti. Akseli $x$ osoittaa lautaa alas ja akseli $y$ kohtisuoraan laudasta ulos. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa suoraan alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa kohtisuoraan laudasta ulos. Liukukitka $\overline{F}_\mu$ osoittaa lautaa ylös. Voimat kumoavat toisensa rinteen suunnassa ja sitä vastaan kohtisuorassa suunnassa.
 ```voimakuvio
 pinta -17,8
