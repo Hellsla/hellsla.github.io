@@ -8,7 +8,7 @@
 
     {"type": "ennusta", "id": "ennuste-taso", "title": "Missä ajassa sama annos kertyy tasolla 94 dB?", "box": "Ennusta",
      "left": [
-       {"p": "Tasolla $85\\,\\text{dB}$ aikaa on $8\\,\\text{h}$. Kuinka pitkään suunnilleen kestää, että tasolla $94\\,\\text{dB}$ korvaan kertyy sama äänienergia?", "f": false},
+       {"p": "Työmelun ylempi toiminta-arvo vastaa $8\\,\\text{h}$:n altistusta tasolla $85\\,\\text{dB}$. Kuinka pitkään suunnilleen kestää, että tasolla $94\\,\\text{dB}$ korvaan kertyy sama äänienergia?", "f": false},
        {"options": [{"fig": "kalvo/clock-7"}, {"fig": "kalvo/clock-4"}, {"fig": "kalvo/clock-1", "right": true}, {"fig": "kalvo/clock-15"}], "f": false},
        {"p": "**C:** $9\\,\\text{dB}$ on kolme $3\\,\\text{dB}$:n askelta. Intensiteetti on $8$-kertainen, joten aika on kahdeksasosa."}
      ],
@@ -54,6 +54,7 @@
 
     {"type": "muistiinpano", "pen": false, "id": "laki", "title": "Työmelu laissa (asetus 85/2006)", "cols": "c46",
      "left": [
+       {"p": "Päivittäinen melualtistus ($8\\,\\text{h}$):", "f": false},
        {"p": "$80\\,\\text{dB(A)}$: suojaimet saataville, tietoa ja koulutusta.", "f": false},
        {"p": "$85\\,\\text{dB(A)}$: suojaimia **on käytettävä**, ja melua vähennetään suunnitelmallisesti."},
        {"p": "$87\\,\\text{dB(A)}$: raja-arvoa korvalla, suojaimet huomioon ottaen, ei saa ylittää."},
@@ -64,7 +65,7 @@
 
     {"type": "esimerkki", "id": "esim1", "title": "Rumpalin harjoitukset", "box": "Esimerkki", "cols": "c46",
      "left": [
-       {"p": "Rumpali harjoittelee $2{,}0\\,\\text{h}$ päivässä, ja melutaso hänen korvallaan on $100\\,\\text{dB}$.", "f": false},
+       {"p": "Rumpali harjoittelee $2{,}0\\,\\text{h}$ päivässä, ja melutaso hänen korvallaan ilman suojaimia on $100\\,\\text{dB}$.", "f": false},
        {"p": "Kuinka paljon kuulonsuojainten on vähintään vaimennettava, jotta annos ei ylitä ylempää toiminta-arvoa vastaavaa annosta?", "f": false}
      ],
      "right": [{"fig": "kalvo/drummer", "f": false}]},

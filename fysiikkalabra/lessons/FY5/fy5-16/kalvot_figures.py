@@ -127,7 +127,7 @@ def limits():
             "toiminta-arvo 85 dB(A) ja raja-arvo 87 dB(A). Korkeudet mittakaavassa.", size=36)
     def Y(L): return 400 - (L - 77) * 33
     f.rect(130, Y(88.5), 34, Y(80) - Y(88.5), HEAT_LIGHT, None, 0, 0)
-    f.rect(130, Y(80), 34, Y(77.5) - Y(80), GOOD_LIGHT)
+    f.rect(130, Y(80), 34, Y(77.5) - Y(80), WHITE)
     f.rect(130, Y(88.5), 34, Y(85) - Y(88.5), HOT_LIGHT)
     f.rect(130, Y(88.5), 34, Y(77.5) - Y(88.5), "none", INK, 3, 4)
     for L, col, word in ((80, HEAT, "alempi toiminta-arvo"), (85, HOT, "ylempi toiminta-arvo"), (87, INK, "raja-arvo")):
@@ -159,8 +159,9 @@ def drummer():
     f.line(455, 214, 455, 390, INK, 5)
     f.add(f'<ellipse cx="452" cy="218" rx="56" ry="10" fill="{HEAT_LIGHT}" stroke="{INK}" stroke-width="3"/>')
     f.line(30, 392, 540, 392, INK, 4)
-    f.tex(420, 62, r"100\,\text{dB}", "middle", HOT, 44, 240)
-    f.tex(420, 130, r"2{,}0\,\text{h}", "middle", INK, 44, 240)
+    f.tex(420, 50, r"\text{ilman suojaimia}", "middle", INK, 30, 300)
+    f.tex(420, 92, r"100\,\text{dB}", "middle", HOT, 44, 240)
+    f.tex(420, 145, r"2{,}0\,\text{h}", "middle", INK, 44, 240)
     return crop(f.svg(), 25, 25, 530, 385)
 
 
