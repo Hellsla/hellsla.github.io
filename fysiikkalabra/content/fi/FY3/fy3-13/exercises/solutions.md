@@ -186,7 +186,7 @@ $$\begin{aligned} k &= \dfrac{(120{,}0 - 104{,}0)\,\text{kPa}}{(80 - 20)\,{}^\ci
 **Vastaus:** $-370\,{}^\circ\text{C}$, kolme merkitsevää numeroa kuten paineissa; tulos on selvästi alle $-273{,}15\,{}^\circ\text{C}$.
 **Mallivastaus (b):** Taulukko tukee epäilyä. Paine kasvaa jokaisella $20\,{}^\circ\text{C}$:n välillä vähemmän: $6{,}6\,\text{kPa}$, $5{,}4\,\text{kPa}$ ja $4{,}0\,\text{kPa}$, eli kulmakerroin pienenee arvoista $0{,}33$ ja $0{,}27$ arvoon $0{,}20\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
 
-Erot ovat paljon suurempia kuin epävarmuus $\pm 0{,}5\,\text{kPa}$, joten kyse ei ole hajonnasta vaan mallin rikkoutumisesta: pisteet eivät ole suoralla.
+Kasvu pienenee yhteensä $2{,}6\,\text{kPa}$. Kahden paineen erotuksen epävarmuus on enintään $1{,}0\,\text{kPa}$, joten ensimmäinen ja viimeinen kasvu eroavat epävarmuutta enemmän: kyse ei ole hajonnasta vaan mallin rikkoutumisesta: pisteet eivät ole suoralla.
 
 Vuodossa kuumasta pullosta poistuu kaasua, joten ainemäärä pienenee ja paine kasvaa vähemmän kuin vuodottomassa pullossa. Päätepisteiden suoran kulmakerroin $0{,}267\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ on liian pieni, ja pieni kulmakerroin vie nollapaineen liian kauas, kohtaan $-370\,{}^\circ\text{C}$.
 **Järkevyys:** Kahden ensimmäisen pisteen kulmakerroin $0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ antaisi $20\,{}^\circ\text{C} - 104{,}0\,\text{kPa} : 0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}} = -295\,{}^\circ\text{C}$, joka on lähempänä oikeaa arvoa, koska vuotoa on ehtinyt tapahtua vähemmän. Tulos $-370\,{}^\circ\text{C}$ poikkeaa hyväksytystä arvosta $-273{,}15\,{}^\circ\text{C}$ lähes sadalla asteella, mikä on liikaa pelkäksi mittausepävarmuudeksi.

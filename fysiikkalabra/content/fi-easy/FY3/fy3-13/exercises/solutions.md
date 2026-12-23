@@ -186,7 +186,7 @@ $$\begin{aligned} k &= \dfrac{(120{,}0 - 104{,}0)\,\text{kPa}}{(80 - 20)\,{}^\ci
 **Vastaus:** $-370\,{}^\circ\text{C}$. Vastauksessa on kolme merkitsevää numeroa, kuten paineissa. Tulos on selvästi alle $-273{,}15\,{}^\circ\text{C}$.
 **Mallivastaus (b):** Taulukko tukee epäilyä. Paine kasvaa jokaisella $20\,{}^\circ\text{C}$:n välillä vähemmän: $6{,}6\,\text{kPa}$, $5{,}4\,\text{kPa}$ ja $4{,}0\,\text{kPa}$. Kulmakerroin pienenee siis arvoista $0{,}33$ ja $0{,}27$ arvoon $0{,}20\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
 
-Erot ovat paljon suurempia kuin epävarmuus $\pm 0{,}5\,\text{kPa}$. Kyse ei ole hajonnasta vaan siitä, että malli ei päde: pisteet eivät ole suoralla.
+Kasvu pienenee yhteensä $2{,}6\,\text{kPa}$. Kahden paineen erotuksen epävarmuus on enintään $1{,}0\,\text{kPa}$. Ensimmäinen ja viimeinen kasvu eroavat siis epävarmuutta enemmän. Kyse ei ole hajonnasta vaan siitä, että malli ei päde: pisteet eivät ole suoralla.
 
 Vuodossa kuumasta pullosta pääsee pois kaasua. Ainemäärä pienenee, ja paine kasvaa vähemmän kuin pullossa, joka ei vuoda.
 

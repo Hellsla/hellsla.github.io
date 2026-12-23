@@ -278,16 +278,16 @@ The total is about $250\,\text{kJ}$, about half of the food energy of a banana. 
 A U-shaped bend is flexible: its arms bend slightly, so the change in length is not transferred to the supports and devices of the pipe. If the pipe were fixed rigidly straight, thermal expansion would create such large forces that the pipe could buckle into a bend or its supports and joints could break.
 
 ### c)
-**Given:** total pressure $p_1 = 650\,\text{kPa}$, $h = 35\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ and $g = 9.81\,\text{m/s}^2$
+**Given:** total pressure $p_1 = 650\,\text{kPa}$, $h = 35.0\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ and $g = 9.81\,\text{m/s}^2$
 **Find:** the pressure of the water $p_2$ at the hill
 **Principle:** In a liquid at rest the pressure increases downwards and decreases upwards by the hydrostatic pressure $\rho g h$. The shape of the pipe does not matter, only the difference in height.
 **Formula:** $$\begin{aligned} p_\text{h} &= \rho g h \\ p_1 &= p_2 + p_\text{h} \\ p_2 &= p_1 - p_\text{h} \\ &= p_1 - \rho g h \end{aligned}$$
 **Conversions:** $p_1 = 650\,000\,\text{Pa}$
-**Substitution:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35\,\text{m} \approx 325\,000\,\text{Pa}$
+**Substitution:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35.0\,\text{m} \approx 325\,000\,\text{Pa}$
 
 $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
-**Answer:** The pressure at the hill is about $320\,\text{kPa}$, about half of the pressure at the pumping station. The height $35\,\text{m}$ may be off by $0.5\,\text{m}$, which corresponds to an uncertainty of about $5\,\text{kPa}$. The result is therefore given to two significant figures.
-**Reasonableness:** Every $10\,\text{m}$ of height reduces the pressure by about $93\,\text{kPa}$, so $35\,\text{m}$ corresponds to about $325\,\text{kPa}$. The pressure is still clearly greater than $169\,\text{kPa}$, so the water does not boil.
+**Answer:** The pressure at the hill is about $325\,\text{kPa}$, about half of the pressure at the pumping station. The result is given to three significant figures, because the pressures, the density and the height are given with three.
+**Reasonableness:** Every $10\,\text{m}$ of height reduces the pressure by about $93\,\text{kPa}$, so $35.0\,\text{m}$ corresponds to about $325\,\text{kPa}$. The pressure is still clearly greater than $169\,\text{kPa}$, so the water does not boil.
 
 ### d)
 **Given:** $p_1 = 650\,\text{kPa}$, boiling pressure $p_\text{b} = 169\,\text{kPa}$, $\rho = 947\,\text{kg/m}^3$
@@ -297,7 +297,7 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 **Conversions:** $p_1 - p_\text{b} = 650\,000\,\text{Pa} - 169\,000\,\text{Pa} = 481\,000\,\text{Pa}$
 **Substitution:** $h_\text{max} = \dfrac{481\,000\,\text{Pa}}{947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}} \approx 51.8\,\text{m}$
 **Answer:** According to the model of water at rest, the pipe can run at most about $51\,\text{m}$ above the pumping station. The real limit is lower: the pressure of flowing water decreases along the way because of friction in the pipe, so at the hill the pressure is lower than in the model of part c. That is why a safety margin is kept in the network, for example with an additional pumping station or a higher pressure.
-**Reasonableness:** The result is greater than the $35\,\text{m}$ of part c, where the pressure was still about $325\,\text{kPa}$ (unrounded value), and the remaining $156\,\text{kPa}$ corresponds to about $17\,\text{m}$ more height.
+**Reasonableness:** The result is greater than the $35.0\,\text{m}$ of part c, where the pressure was still $325\,\text{kPa}$, and the remaining $156\,\text{kPa}$ corresponds to about $17\,\text{m}$ more height.
 
 ### Yleisiä virheitä
 - The final temperature $115\,\text{K}$ is used as the change in temperature.
@@ -415,7 +415,7 @@ $P = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 0.500\,\text{kg} \cd
 
 $s = \dfrac{126\,000\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
 **Answer:** According to the measurement, the specific latent heat of fusion of ice is about $320\,\tfrac{\text{kJ}}{\text{kg}}$. Two significant figures, as the power and the time read from the graph.
-**Reasonableness:** The result is of the same order of magnitude as the value in the data book, and melting requires about $75$ times as much energy as warming a kilogram of water by one degree.
+**Reasonableness:** The result is of the same order of magnitude as the value in the data book, and melting a kilogram of ice requires about $75$ times as much energy as warming a kilogram of water by one degree.
 
 ### e)
 **Find:** the reliability of the measurement, the explanations for the difference and their directions of effect
@@ -459,7 +459,7 @@ $P = (56 + 25 + 40)\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} = 121\,\tfrac
 **Substitution:** $Q_1 = 12.3\,\text{MWh} + 8.0\,\text{MWh} \approx 20.3\,\text{MWh}$
 
 $W = \dfrac{20.3\,\text{MWh}}{3.0} \approx 6.8\,\text{MWh}$
-**Answer:** The house needs about $20\,\text{MWh}$ of heat a year. With a ground-source heat pump heating uses about $6.8\,\text{MWh}$ of electricity, and with direct electric heating about $20\,\text{MWh}$, almost three times as much.
+**Answer:** The house needs about $20\,\text{MWh}$ of heat a year. With a ground-source heat pump heating uses about $6.8\,\text{MWh}$ of electricity, and with direct electric heating about $20\,\text{MWh}$, three times as much.
 **Reasonableness:** About $20\,\text{MWh}$ a year is a typical heating energy demand of an old detached house.
 
 ### c)

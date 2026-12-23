@@ -302,7 +302,7 @@ Samoin muille väleille: lämpömäärät ovat $16{,}2$, $12{,}7$, $9{,}05$, $7{
 
 c) Kaikki kuusi $k$:ta ovat välillä $0{,}58\ldots 0{,}61\,\tfrac{\text{W}}{\text{K}}$ eli alle $3\,\%$:n päässä keskiarvostaan, vaikka teho pienenee $36{,}7\,\text{W}$:sta $8{,}59\,\text{W}$:iin.
 
-Malli sopii mittauksiin hyvin; pienet erot johtuvat lämpötilalukemien $0{,}1\,{}^\circ\text{C}$:n tarkkuudesta.
+Malli sopii mittauksiin hyvin; pienet erot johtuvat mittausepävarmuudesta.
 
 Jäähtyminen hidastuu, koska luovutettu teho on verrannollinen lämpötilaeroon huoneeseen: veden lämpötilan laskiessa ero pienenee ja teho pienenee samassa suhteessa.
 **Järkevyys:** Ensimmäisen ja viimeisen välin tehojen suhde on $\dfrac{36{,}66}{8{,}59} \approx 4{,}3$ ja lämpötilaerojen suhde $\dfrac{61{,}25}{14{,}55} \approx 4{,}2$, joten teho todella seuraa lämpötilaeroa.

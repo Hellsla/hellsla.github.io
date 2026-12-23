@@ -207,7 +207,7 @@ $$\begin{aligned} k &= \dfrac{(120.0 - 104.0)\,\text{kPa}}{(80 - 20)\,{}^\circ\t
 **Answer:** $-370\,{}^\circ\text{C}$, three significant figures, like the pressures; the result is clearly below $-273.15\,{}^\circ\text{C}$.
 **Model answer (b):** The table supports the suspicion. The pressure rises less over each $20\,{}^\circ\text{C}$ interval: $6.6\,\text{kPa}$, $5.4\,\text{kPa}$ and $4.0\,\text{kPa}$, so the slope decreases from $0.33$ and $0.27$ to $0.20\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
 
-The differences are much larger than the uncertainty $\pm 0.5\,\text{kPa}$, so this is not scatter but a breakdown of the model: the points do not lie on a line.
+The increase becomes smaller by $2.6\,\text{kPa}$ in total. The uncertainty of the difference of two pressures is at most $1.0\,\text{kPa}$, so the first and last increases differ by more than the uncertainty: this is not scatter but a breakdown of the model: the points do not lie on a line.
 
 In a leak, gas escapes from the hot flask, so the amount of substance decreases and the pressure rises less than in a flask with no leak. The slope $0.267\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ of the end-point line is too small, and a small slope takes the zero-pressure point too far away, to $-370\,{}^\circ\text{C}$.
 **Reasonableness:** The slope $0.33\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ of the first two points would give $20\,{}^\circ\text{C} - 104.0\,\text{kPa} : 0.33\,\tfrac{\text{kPa}}{{}^\circ\text{C}} = -295\,{}^\circ\text{C}$, which is closer to the correct value, because less of a leak has had time to occur. The result $-370\,{}^\circ\text{C}$ differs from the accepted value $-273.15\,{}^\circ\text{C}$ by almost a hundred degrees, which is too much to be mere measurement uncertainty.
