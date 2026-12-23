@@ -108,3 +108,7 @@
 .step .h{margin:0!important}
 .js .f{transition:opacity .2s ease}
 @media (prefers-reduced-motion:reduce){.js .f{transition:none}}
+/* the notebook note has the most lines: less air between them */
+.k-muisti .kbox{gap:.25em}.k-muisti .cols>.stack{gap:.15em}.k-muisti .slide p,.k-muisti p{margin:0;line-height:1.24}.k-muisti .bh{min-height:1.7em}
+.k-muisti .sym{margin:0}
+.k-muisti .cols{font-size:.965em}.k-muisti .math .katex{font-size:1.05em}

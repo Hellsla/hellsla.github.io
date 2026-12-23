@@ -16,9 +16,9 @@
 .kbox .cols>.stack{justify-content:space-between;gap:.35em}
 .kbox .cols>.stack.side{justify-content:center;border-left:.07em solid rgba(31,41,51,.18);padding-left:.4em}
 .slide p{line-height:1.3;margin:0}
-.math.main{align-self:flex-start;background:#e6f0e6;padding:.15em .7em;border-radius:.3em}
-.math.main .katex{font-size:1.5em}
-.k-ratk .math.main .katex{font-size:1.25em}
+.math.key{align-self:flex-start;background:#e6f0e6;padding:.15em .7em;border-radius:.3em}
+.math.key .katex{font-size:1.5em}
+.k-ratk .math.key .katex{font-size:1.25em}
 .sym{font-size:.82em;gap:.1em .8em}
 .kbox .fig>.sfig{background:transparent}
 .k-ratk .ans{background:#dcebea;border-radius:.3em;padding:.3em .7em .5em;align-self:flex-start;margin:0}

@@ -128,7 +128,7 @@ def block(b, figs, in_list=False):
     add = lambda cls: (at.replace('class="f', f'class="{cls} f') if at else f' class="{cls}"')
     if "p" in b: return f"<p{at}>{md(b['p'])}</p>"
     if "h" in b: return f'<p{add("h")}>{md(b["h"])}</p>'
-    if "math" in b: return f'<div{add("math main" if b.get("main") else "math")}>$${html.escape(b["math"], quote=False)}$$</div>'
+    if "math" in b: return f'<div{add("math key" if b.get("main") else "math")}>$${html.escape(b["math"], quote=False)}$$</div>'
     if "answer" in b: return f'<div{add("ans")}><span class="ans-l">Vastaus</span> <span class="ul2">{md(b["answer"])}</span></div>'
     if "symbols" in b: return f'<dl{add("sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(v)}</dd></div>" for k, v in b["symbols"]) + "</dl>"
     if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('f', True)})}>{md(x)}</li>" for x in b["list"]) + "</ul>"
@@ -273,6 +273,23 @@ def render(path, lang=i18n.SOURCE):
     return out
 
 
+def index_html(decks, lang):
+    """The teacher's own list of the decks, by course and chapter. No page links it (work queue 87.20, B 748)."""
+    by = {}
+    for folder, deck in decks:
+        code = courses.course_of(folder.name)
+        by.setdefault(code, []).append((int(folder.name.rsplit("-", 1)[1]), deck["title"], folder.name))
+    body = "".join(f"<h2>{code}</h2><ul>" + "".join(f'<li><a href="{lid}.html">{n}. {html.escape(t)}</a></li>' for n, t, lid in sorted(by[code])) + "</ul>"
+                   for code in sorted(by, key=lambda c: int(c[2:])))
+    return f"""<!doctype html>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Ruukkilabra | Oppituntikalvot</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png"><link rel="stylesheet" href="../site.css">
+<style>main{{max-width:38rem;margin:0 auto;padding:1.5rem 1rem}}li a{{display:inline-block;padding:.55rem 0}}</style>
+</head><body><main><h1>Oppituntikalvot</h1>{body}</main></body></html>
+"""
+
+
 def pics_of(text):
     return sorted(set(re.findall(r'src="\.\./(pics/[^"]+)"', text)))
 
@@ -284,15 +301,18 @@ def write(out, lesson=None, lang=i18n.SOURCE):
     if not paths: return []
     dest.mkdir(parents=True, exist_ok=True)
     for f in ("oppitunti.css", "simu.css", "simu.js"): shutil.copy(ASSETS / f, dest / f)
-    made = []
+    made, decks = [], []
     for p in paths:
         folder, deck = load(p, lang)
+        decks.append((folder, deck))
         for name, text in render(p, lang).items():
             (dest / name).write_text(text, encoding="utf-8"); made.append(f"{OUT_DIR}/{name}")
             for ref in pics_of(text):
                 (out / ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(courses.pic_source(ref), out / ref)
         kind, src, pub = courses.sim_dir(folder, courses.meta_of(folder)) or (None, None, None)
         if src and not (out / pub / "sim.js").is_file(): shutil.copytree(src, out / pub, dirs_exist_ok=True)
+    if not lesson:
+        (dest / "index.html").write_text(index_html(decks, lang), encoding="utf-8"); made.append(f"{OUT_DIR}/index.html")
     for src, rel in ((ROOT / "templates/vendor", "vendor"), (ROOT / "assets/shared/brand", "brand")):
         if not (out / rel).is_dir(): shutil.copytree(src, out / rel, ignore=shutil.ignore_patterns("supertonic3-v1", "ort", "digabi"))
     for src, rel in ((ROOT / "templates/site.css", "site.css"), (ROOT / "templates/sim-embed.js", "sim-embed.js"),
