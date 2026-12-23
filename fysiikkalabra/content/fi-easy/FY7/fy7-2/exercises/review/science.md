@@ -1,21 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: df2ea01fdbe93842
+CONTENT-HASH: 520f09c279bd32cb
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy7-2-L2-10, Kohta c) — still open: "Samat hiukkaset synnyttävät revontulia" is a simplification — "Samaan aikaan yläilmakehään syöksyvät hiukkaset synnyttävät revontulia" (C, fi too).
-- exercises.json (fy7-2-L1-05) — the feedback says "virta tai nopeus", but the task has only a velocity — "missä kulmassa nopeus on kenttään nähden".
-- pics/fy7/fy7-2-pick-oikea.webp — the electron's box is darker than in the three other options, which may look like a hint — same fill in all four.
+- solutions.md:277 (fy7-2-L2-10, Kohta c) — still open from the previous report, not part of this diff: "Samat hiukkaset synnyttävät revontulia" is a fair simplification (C) — optionally "Samaan aikaan yläilmakehään syöksyvät hiukkaset synnyttävät revontulia" (fi too).
 
 ## Checked
-- Nine tasks: every `mistakes` value recomputed from the task text with my own script: each is what the named error gives, none lies inside the tolerance of the right answer, and each feedback names the right cause.
-- New L2-11: $v = 1{,}03\cdot10^7$ m/s, $r = 5{,}84\cdot10^{-2}$ m, so $10^{-1}$ m; 0,95–1,05 mT gives 6,1–5,6 cm. Distractors $5{,}8\cdot10^{-5}$ m and 2,5 m and the wrong reason $r = U/B = 3{,}0\cdot10^5$ m are right. One correct option and one correct reason.
-- answers.py runs, its asserts pass and all values agree.
-- All rewritten Kaava blocks: each row follows from the basic law and leads to the substitution below.
-- L1-06 feedback on a braking force: now "nopeudelle vastakkainen", right.
-- L2-05: thumb right, fingers into the page, palm pushes up: agrees with $q\overline{v}\times\overline{B}$ and with the wording of L2-08.
-- L2-06: 78,9 % and masses 25,1 u and 25,9 u unchanged; "muistuttaa magnesiumia" is right for example data.
-- L2-10: the shorter caption is safe, because the task text says the table is invented. The paragraph splits change no physics.
-- L2-08 pictures: velocity up, field out of the page, electron: force to the left is the only right option; the others show the named errors.
-- Delta review; hash identical at the start and the end.
+- Delta review: only the diff (feedback of the mistake 3.204 in fy7-2-L1-05) was judged; the rest stands as approved earlier.
+- The new feedback is right: in $F_\text{m} = |q|vB\sin\alpha$ the angle is the one between the velocity and the field, as in the task text, the solution and the lesson. The mention of a current is gone from the whole set.
+- Recomputed from the task text: $qvB\sin 30^\circ = 1{,}602 \cdot 10^{-13}$ N (answer 1,6); without the angle 3,204; with the cosine 2,775. Both mistakes are outside the tolerance and come from the error named.
+- solutions.md L1-05 agrees with the feedback; answers.py runs and gives 1,602.
+- Hash identical at the start and the end.

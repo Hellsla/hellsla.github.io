@@ -1,15 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 80e0d96fb6147360
+VERDICT: FAIL
+CONTENT-HASH: 520f09c279bd32cb
 
 ## Blocking
-(none)
+- [Major] exercises.json rivit 98, 124, 155, 436 (uudet virhevihjeet) — symbolit ja kerroin raakatekstinä ("2π" kahdesti, "1/2", "putoamiskiihtyvyyden g") — talon sääntö: oppilaan näkemä symboli on aina LaTeXia — kirjoita "$2\\pi$", "$\\tfrac{1}{2}$" ja "$g$" (inquiry.js latoo $-merkityn vihjeen).
 
 ## Polish
-- [Minor] solutions.md Oletukset — "Painovoima ohitetaan" is fine; consider explaining "suuruusluokka" rule (kerroin yli 3) once in plain words in the task for S2 readers, e.g. "Pyöristä kymmenpotenssiksi: kerroin yli 3 siirtää seuraavaan".
+- [Minor] tehtävä 2-15 — "ionisuihkusta, joka muistuttaa magnesiumia" on S2-lukijalle epäselvä (suihku ei muistuta alkuainetta) — esim. "Suihkun ionien massat ovat lähellä magnesiumin ionien massoja."
+- [Minor] solutions.md 2-14, Järkevyys — uusi kappale alkaa "Sen massa…", viittaus jää edelliseen kappaleeseen — "H$^-$-ionin massa…".
 
 ## Checked
-- Delta: new order-of-magnitude exercise L2-11 (part 15 task and options, 16-17 solution), captures fy7-2-open-exercises-L2-1280-15/16/17 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
-- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
+- Delta: stage-exercises-390-1 ja -2 (2-6, 2-15), open-exercises-L2-1280-5 ja -6 (oikean käden sääntö, Vastaus); ei leikkautumista.
+- Uudet virhevihjeet näkyvät vasta väärän vastauksen jälkeen: arvioitu lähteestä, samoin 2-6:n vaihtoehtopalaute. Opettajan hyväksymät kuvat periytyvät.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3d4b7f7cc82460a9
+CONTENT-HASH: b9d4e07b43c995c8
 
 ## Blocking
 
 ## Polish
-- exercises.json:47 — "the angle between the current or velocity and the field": the task has only a moving proton — write "between the velocity and the field".
 
 ## Checked
-- Every new `mistakes` value recomputed in one script with my own formulas from the task text: each one is the result of the error its feedback names, and none lies within the tolerance of the right answer. The answers themselves were recomputed too and agree. (9 tasks, 12 values.)
-- L1-06 feedback: a braking force is opposite to the velocity; the correction is right (the old text had it wrong).
-- solutions.md:124: thumb along $\overline{v}$ (right), fingers along $\overline{B}$ (into the page), palm up: $\overline{v} \times \overline{B}$ points up. The same open-hand rule as in the lesson and in L2-08.
-- L3-01: equal charge and voltage give equal kinetic energy, so the feedback's hint is right; 8.333 cm is the equal-speed result.
-- L3-05: 31.9 gives 32 crossings, 16 revolutions, 1.05 µs; 2.094 µs is one crossing per revolution.
+- Delta review: only the diff (feedback of the mistake 3.204 in fy7-2-L1-05) was judged; the rest stands as approved earlier.
+- The new feedback is right: in $F_\text{m} = |q|vB\sin\alpha$ the angle is the one between the velocity and the field, as in the task text, the solution and the lesson. The mention of a current is gone from the whole set.
+- Recomputed from the task text: $qvB\sin 30^\circ = 1.602 \cdot 10^{-13}$ N (answer 1.6); without the angle 3.204; with the cosine 2.775. Both mistakes are outside the tolerance and come from the error named.
+- solutions.md L1-05 agrees with the feedback; answers.py runs and gives 1.602.
 - Hash identical at the start and the end.

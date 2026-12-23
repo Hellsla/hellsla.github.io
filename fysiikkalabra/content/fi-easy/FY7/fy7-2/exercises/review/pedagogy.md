@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 80e0d96fb6147360
-SCOPE: delta added-exercise from fd4fedc7c858c795 base 267855b7335a
+CONTENT-HASH: 520f09c279bd32cb
 
 ## Blocking
 - none
 
 ## Polish
-- exercises.json fy7-2-L2-11 — the task never says what "suuruusluokka" means or that a factor over about 3 rounds up; only the solution does. Add to the solution's Periaate one sentence: "Suuruusluokka on lähin kymmenen potenssi; kerroin yli noin 3 vie seuraavaan."
-- fy7-2-L2-11 — the head estimate (mv ≈ 9·10⁻²⁴, eB ≈ 1,6·10⁻²²) is shown without saying which rounded numbers were used; one clause would help an S2 student.
+- exercises.json:199 (L2-06) — "ionisuihkusta, joka muistuttaa magnesiumia" compares a beam with an element, unclear for an S2 reader — "Ionit muistuttavat magnesiumin ioneja."
+- exercises.json:124 (L2-01) — the set uses vauhti for speed — "Tarkista vauhti. Liike-energian kaavassa on 1/2."
 
 ## Checked
-- Level 2 fits (energy step, then radius, unit mT to T); not the worked example (neon, selector) and no repeat of L2-04/L2-08.
-- All four choices recomputed: 5,8·10⁻⁵ → 10⁻⁴, 5,8·10⁻² → 10⁻¹, 2,5 m → 10⁰; each distractor names one real error.
-- Reasons options test the formula chain; feedback repairs, not restates.
-- Solution has given, principle, symbols, estimate, exact calculation, answer, check.
-- Question is last; the task is a plausible electron-beam context.
-- Language checked: fi-easy.
+- Recomputed all new mistake values (L1-04, L1-05, L1-08, L2-01, L2-03, L2-04, L3-01, L3-02, L3-05): each matches the one slip its feedback names.
+- Feedback prompts a correction without giving the answer.
+- Braking-force feedback now says opposite to the velocity: correct.
+- Right-hand rule in the L2 solution now matches the lesson and inquiry (thumb, fingers, palm).
+- No screenshots needed: the changes are feedback strings and short wording.

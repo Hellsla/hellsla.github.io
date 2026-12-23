@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 921e42d65fea07bc
+CONTENT-HASH: 8b03328a9398cbc9
 
 ## Blocking
 
 ## Polish
-- exercises.json fy7-2-L1-05 (mistake 3.204) — "virta tai nopeus" mentions a current, but the task has only a moving proton — write "nopeus".
 
 ## Checked
-- Delta review: only the diff was judged; the rest stands as approved earlier. Hash identical at start and end.
-- Every new `mistakes` value recomputed from the task text with my own formulas, beside the correct answer: all 12 agree, each arises from the error its feedback names, and none falls in the accepted range.
-- L3-01: 2,003 cm is the difference of the radii; 8,333 cm is the equal-speed model ($r \propto m$ instead of $\sqrt m$).
-- L3-05: 32 crossings, 16 turns, 1,05 µs; counting one crossing per turn gives 2,09 µs.
-- Changed option feedback: a braking force would be opposite to the velocity. This corrects the earlier text.
-- L2-05 right-hand rule: thumb right, fingers into the page, palm pushes up; $\overline v \times \overline B$ gives the same.
-- lessons/FY7/fy7-2/answers.py runs with its asserts passing.
+- Delta review: only the diff (feedback of the mistake 3.204 in fy7-2-L1-05) was judged; the rest stands as approved earlier.
+- The new feedback is right: with $F_\text{m} = |q|vB\sin\alpha$ the angle is the one between the velocity and the field, as in the task text, the solution and the lesson. The mention of a current is gone from the whole set.
+- Recomputed from the task text: $qvB\sin 30^\circ = 1{,}602 \cdot 10^{-13}$ N (answer 1,6); without the angle 3,204; with the cosine 2,775. Both mistakes are outside the tolerance and come from the error named.
+- solutions.md L1-05 agrees with the feedback; answers.py runs and gives 1,602.
+- Hash identical at the start and the end.

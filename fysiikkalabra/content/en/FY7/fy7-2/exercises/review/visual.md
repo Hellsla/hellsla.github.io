@@ -1,13 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 4b637af1a0d56663
+VERDICT: FAIL
+CONTENT-HASH: b9d4e07b43c995c8
 
 ## Blocking
+- [Major] exercises.json lines 98, 124, 436 (new mistake feedback) — symbol and formula factor in plain text ("2π" twice, "1/2") — house rule: every symbol a student reads is LaTeX; the feedback is set in a different typeface from the solutions — write "$2\\pi$" and "$\\tfrac{1}{2}$" (inquiry.js typesets feedback containing $).
 
 ## Polish
-- [Minor] solution, closer calculation — "The factor 5.8" and similar plain-font factors are not set as maths; wrap in $…$ for consistency.
+- [Minor] solutions.md, closer calculation of the order-of-magnitude task — "The factor 5.8" is plain text — set it as $5.8$.
 
 ## Checked
-- Delta: added exercise fy7-2-L2-11 (order of magnitude), solution and feedback. Opened at full size: fy7-2-open-exercises-L2-1280-16 and -17 (task, choices, reasons, feedback, solution). The four teacher-approved pick-* pictures in the diff were not opened; they carry as teacher-figure. KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
+- Delta: open-exercises-L2-1280-5 and -6 (right-hand rule, answer; clean, nothing clipped).
+- New mistake feedback appears only after a wrong entry, so no capture shows it: judged from source, as is the 2-6 option feedback. Teacher-approved figures carried, not re-judged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · language 4 · accessibility 4
