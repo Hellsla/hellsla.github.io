@@ -328,10 +328,6 @@
       ],
       "mistakes": [
         {
-          "value": 0.4066,
-          "feedback": "You used the magnitude of the whole field, $52\\,\\mu\\text{T}$. The horizontal component produces a vertical force on the electrons of the wing, which does not move them along the wing. Only the vertical component $50\\,\\mu\\text{T}$ matters."
-        },
-        {
           "value": 0.1095,
           "feedback": "You used the horizontal component $14\\,\\mu\\text{T}$. In a horizontal wing moving horizontally the voltage is produced by the vertical component."
         }
@@ -356,10 +352,6 @@
         {
           "value": 9.925,
           "feedback": "You used the factor $10^{-6}$, which belongs to micrometres. $1\\,\\text{nm} = 10^{-9}\\,\\text{m}$, so $292\\,\\text{nm} = 2.92 \\cdot 10^{-7}\\,\\text{m}$."
-        },
-        {
-          "value": 9652,
-          "feedback": "This is the temperature in degrees Celsius. Wien's displacement law gives the absolute temperature in kelvins, and that is what is asked."
         }
       ],
       "solution": "**Given:** peak wavelength of the spectrum $\\lambda_\\text{max} = 292\\,\\text{nm}$, Wien's constant $b = 2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}$; the star radiates approximately like a black body\n\n**Find:** the surface temperature $T$ in $\\text{K}$\n\n**Principle:** The hotter a black body is, the shorter the wavelength of the peak of its spectrum, and the peak wavelength is inversely proportional to the absolute temperature (chapter *Electromagnetic radiation and the black-body spectrum*). The surface of a star radiates approximately like a black body.\n\n**Formula:** $\\lambda_\\text{max} T = b$, so $T = \\dfrac{b}{\\lambda_\\text{max}}$\n\n**Conversions:** $292\\,\\text{nm} = 292 \\cdot 10^{-9}\\,\\text{m} = 2.92 \\cdot 10^{-7}\\,\\text{m}$\n\n**Substitution:** $T = \\dfrac{2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{2.92 \\cdot 10^{-7}\\,\\text{m}} = 9925\\,\\text{K}$\n\n**Answer:** $T \\approx 9.92 \\cdot 10^3\\,\\text{K}$, three significant figures like the wavelength $292\\,\\text{nm}$.\n\n**Reasonableness:** The surface temperature of the Sun is about $5800\\,\\text{K}$, and its peak is at about $500\\,\\text{nm}$. Sirius is almost twice as hot, so its peak is at almost half the wavelength, in the ultraviolet. That is why Sirius looks bluish white."

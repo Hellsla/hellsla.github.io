@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: de045e32f94a55db
+CONTENT-HASH: 18b6b84f92d57a10
 
-Round 2 delta review, hints only. Ladder checked across all long tasks: hint 1 a guiding question, hint 2 the relation, hint 3 an intermediate step or a reasoning prompt.
+## Blocking
+none
 
-Blocking: none.
+## Polish
+none
 
-Polish: none required.
-
-Checked:
-1. s2 c h3: terminal voltage now given as emf plus R_s I; no final value stated, work remains.
-2. s3 a/b/c h3 and s6 a h2, s7 b h2: shortened to questions; the evaluation and design parts guide the reasoning without dictating the conclusion; the rubric points are not free.
-3. s5 b h3: area conversion generalised to 1 mm^2; the answer is not given.
-4. fi-easy s3 b h1, c h1: shorter sentences, short-circuit and slope explained.
-5. All three languages say the same physics.
+## Checked
+Delta 2026-12-23 (7ab19d66..f4a2cd24). Virhearvon palaute sopii virheeseen (R/l yhdestä pisteestä). Kuva T1 ja vaihtoteksti (E, R_s) yhtenäiset teorian kanssa, epsilonia ei jää. 162 W -lause ja vihjeen "lähdeteholla" ymmärrettäviä, myös fi-easyssä. Toinen delta (f4a2cd24..0b27a439): virhearvot 0,6114 ja 0,5203 molemmat samalla palautteella. Alueet eivät mene päällekkäin, ja 0,80 m:n pisteen virhe (0,528) saa taas palautteen. Aiempi Polish-huomio korjattu. Kolmas delta (10354317, tiivis tunnistuskaavio): E ja R_s (myös vaihtotekstissä). Kaikki kolme asettelua (350, 702 ja 1060 px): renderöidyt kaavanimiöt eivät mene päällekkäin. Tunnukset vastaavat jakson teoriaa, ja vaihtotekstit ovat ymmärrettäviä ("vieressä on kuva" sopii uuteen asetteluun). Teorian muu teksti ei muuttunut.

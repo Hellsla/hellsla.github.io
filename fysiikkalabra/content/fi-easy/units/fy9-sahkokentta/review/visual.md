@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9731f3837d290bba
+CONTENT-HASH: 2e3f70c904b3eb93
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] Sovella solution s1, "Sijoitus" — mixed precision (7,19 / 43,14 · 10^-6 N) before rounding to 36 µN — keep one number of figures in intermediate rows.
-- [Minor] fy9-sahkokentta-s1-fbd — body drawn as a square while the situation sketch shows a sphere — draw a small circle.
-- [Minor] "Mikä vaihe oli sinusta vaikein?" chips — "Kuvaaja" offered for tasks with no graph — for science/pedagogy: template matter, not this unit.
+None.
 
 ## Checked
-- Round 2 full review, brief: contact sheets 1–4 opened (#1–#48): opening, key concepts at 390 px (the changed "potentiaali" phrase fits, no clipping), Pohdinta, Ennusta, Tutki graph, Teoria, figures (kartta, kipina, levyt, etuvastus), Esimerkit, Sovella solutions, Tehtävät, Testaa ja arvioi, teacher page.
-- No overflow, clipped formulas or layout regressions seen; layout unchanged since round 1.
+- Delta 7ab19d66..f4a2cd24. Kieli fi-easy; vertailtu muuttuneet rivit fi-lähteeseen.
+- Ennen/jälkeen-kuva S3 avattu (fi) ja uusi kaavio renderöity 350 px:n leveydellä tällä kielellä KaTeXilla: kondensaattorikortin nimiöt $W$ eivät peitä nuolta eivätkä viivoja, koko luettava. `units.py figures --check`: ajan tasalla. aria-label vastaa kuvaa.
+- Tekstit: kertoimet $1840$ ja $\sqrt{1840}$, latausjännitteen vastaus $1690$ V kolmella numerolla (vanhaa 1,7 kV:n mainintaa ei jäänyt inquiry-tiedostoon), tehoarvo 0,81.
+- Muut muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
+- Kolmas delta 0b27a439..10354317 (tiivis asettelu, korvaa aiemman kaaviotarkastuksen): kartta (350 px), kartta-2 (702 px) ja kartta-3 (1000 px) renderöity tällä kielellä KaTeXilla ja avattu, koko sivua ei rakennettu; kondensaattorin energian $W$ (kuvake ja kaava) luettava, ei päällekkäisyyksiä. Nimiöiden bbox-tarkistus (päällekkäisyys, ylitys) tyhjä; `units.py figures --check` ajan tasalla; kolmen asettelun aria-label on sama ja vastaa kuvaa.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

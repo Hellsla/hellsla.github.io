@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 48cae6bb815d65a9
+CONTENT-HASH: 1777276cc9286287
 
-Delta review: the hints on the 30 written parts of sovella/tasks.json (s1–s8), against each part's criteria, model solution and answer.
+Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); kolmas delta 0b27a439 → 10354317; muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-1. s7 b, hint 2 (fi): the hint writes $F_E = QE$, the rubric $F = qE$. Same physics; optional replacement for one symbol set: "Sähköinen voima on $F = qE$ ja Newtonin toinen laki $F = ma$. Alfahiukkasen varaus on $q = 2e$."
+- Ei huomautettavaa.
 
 ## Checked
-- Every hint's model, symbols and sign conventions agree with the rubric: s1 ($\tan\alpha = F_\text{s}/mg$, $\sin\alpha = \tfrac{r/2}{L}$, small-angle $r^3 = \tfrac12 r_0^3$ route), s2 (charge conserved after disconnection, $C' = \varepsilon_\text{r}C$), s3 ($C$ vs $1/d$, intercept = stray capacitance), s4 (step voltage, $12\,\text{kV}$ to earth, not $20\,\text{kV}$), s5 ($P = UI$ at one load, $\eta = P/GA$), s6 ($eU = \tfrac12 mv^2$, $I = Ne$, $F = \dot m v$, $F = 2P/v$), s7 (field toward decreasing $V$, zero-level shift), s8 (series, $U_\text{D} \approx 2{,}2\,\text{V}$, round $R_\text{min}$ up).
-- Recomputed every number a hint states: $0{,}50\,\text{g} = 5{,}0\cdot10^{-4}\,\text{kg}$; $1\,\text{pF·mm} = 10^{-15}\,\text{F·m}$; $A = 0{,}0400\,\text{m}^2$; $5\,\text{cm} = 5\cdot10^{-5}\,\text{km}$; $60\,\text{cm}^2 = 0{,}0060\,\text{m}^2$; $30\cdot24\cdot3600\,\text{s}$; xenon $5{,}64\,\text{kg}$ < 1 % of $650\,\text{kg}$ (supports s6 c hint 3); $\tfrac12\dot m v^2 = UI = 1{,}76\,\text{kW}$ (s6 d); $0{,}030\,\text{A}$. All correct.
-- No hint states a part's final answer.
-- LaTeX for numbers with units, decimal commas.
+- Tunnistuskaavio (S3): W = ½CU², nuolen nimiö W ja vaihtotekstin ”energiaa W” sopivat yhteen ja teorian kaavaan; E jää kentän voimakkuudelle.
+- Massasuhde: m_p/m_e = 1836 ≈ 1840 ja √1840 = 42,9 ≈ 43. Vanhaa arvoa 1800 ei jäänyt jaksoon.
+- Defibrillaattori: √(2 · 200 J / 140 µF) = 1690,3 V ≈ 1690 V, kolme numeroa kuten lähtöarvoissa. Q = 0,237 C ja ½QU = 200 J täsmäävät.
+- s5 a: 5,67 V · 0,142 A = 0,805 W ≈ 0,81 W. Muut tehot (0,44; 0,87; 0,99; 0,96; 0,57; 0,36 W) oikein, suurin yhä 0,989 W.
+- Kolmas delta, tiivis tunnistuskaavio: kondensaattorin energiassa nuoli on W ja kaava W = ½CU², E on vain kentän voimakkuus. Muutkin kuvat oikein: samanmerkkiset varaukset hylkivät, positiivisen varauksen voima on kentän suuntaan, kenttä osoittaa plussasta miinukseen, LED on päästösuunnassa. Kaikissa kolmessa asettelussa on samat tunnukset, kaavat ja vaihtoteksti (”vieressä” / ”Beside”), ja muu teoriasivu on ennallaan.

@@ -311,7 +311,7 @@
    "mistakes": [
     {
      "value": 250.0,
-     "feedback": "Annoit energian elektronivoltteina. Muuta joulea: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$."
+     "feedback": "Annoit energian elektronivoltteina. Muuta jouleiksi: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$."
     },
     {
      "value": 6.408e-22,
@@ -732,7 +732,7 @@
     "fy6-13"
    ],
    "nimi": "Eristeellinen levykondensaattori",
-   "kysymys": "Levykondensaattorin levyt ovat neliöitä. Sivu on $20\\,\\text{cm}$. Levyjen väli on $0{,}50\\,\\text{mm}$. Väliä täyttää eriste, jonka suhteellinen permittiivisyys on $3{,}0$. Kondensaattori kytketään $12\\,\\text{V}$:n jännitelähteeseen. Laske kondensaattorin varaus nanocoulombeina.",
+   "kysymys": "Levykondensaattorin levyt ovat neliöitä. Sivu on $20\\,\\text{cm}$. Levyjen väli on $0{,}50\\,\\text{mm}$. Välin täyttää eriste, jonka suhteellinen permittiivisyys on $3{,}0$. Kondensaattori kytketään $12\\,\\text{V}$:n jännitelähteeseen. Laske kondensaattorin varaus nanocoulombeina.",
    "answer": 25.5,
    "unit": "nC",
    "tolerance": 0.02,

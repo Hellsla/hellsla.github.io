@@ -194,7 +194,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The resistivity of constantan is about $5\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$, about 30 times that of copper. So the resistance of a wire $0.2$–$1.2\\,\\text{m}$ long is a few ohms and clearly larger than the contact resistance and the resolution of the meter; for a copper wire it would be only about $0.02$–$0.1\\,\\Omega$."
+              "detail": "The resistivity of constantan is about $5\\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$, about 30 times that of copper. So the resistance of a wire $0.2$–$1.2\\,\\text{m}$ long is about $0.5$–$3\\,\\Omega$, so it is larger than the contact resistance and clearly larger than the resolution of the meter; for a copper wire it would be only about $0.02$–$0.1\\,\\Omega$."
             },
             {
               "key": "assumptions",

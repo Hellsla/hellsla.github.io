@@ -1,31 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9731f3837d290bba
+CONTENT-HASH: 2e3f70c904b3eb93
 
-Full review (round 2): only `unit.json` `key_concepts` "potentiaali" changed after round 1 (my Blocking item 1). I re-checked what that change touches and re-read all five key concepts. The round-1 numeric recomputation still holds because nothing else changed.
+Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); kolmas delta 0b27a439 → 10354317; muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-1. (carried from round 1) The kartta figure, row "kondensaattorin energia", writes $E = \tfrac12 CU^2$. The formula section uses $W$, and $E$ is the field strength. Use $W$.
-2. (carried) s4 b: $12\,\text{kV}$ is an RMS value. The peak is about $16\,\text{kV}$, which gives about $5\,\text{mm}$ in the uniform-field model. One clause naming the RMS value would do.
-3. (carried) Ydinajatus, "Siksi varausta on vain noin $0{,}9\,\mu\text{C}$": the definition sentence now sits between the cause and "Siksi". This is optional.
-4. The potentiaali card writes $E_\text{p} = qV$, but the formula section uses $V = E_\text{p}/Q$ with $Q$. The physics is the same, so this is only a symbol choice.
+- Ei huomautettavaa.
 
 ## Checked
-- The potentiaali card now reads "Kertoo, kuinka paljon sähköistä potentiaalienergiaa varauksella on yhtä varausyksikköä kohti: $E_\text{p} = qV$." This is correct (potential energy per unit charge). It agrees with unit.md's "sähköinen potentiaalienergia", with the description and contribution ("sähköinen potentiaalienergia ja potentiaali"), with Ydinajatus's "potentiaalienergiaksi" and with the inquiry solutions. "Kahden kohdan potentiaalien erotus on niiden välinen jännite" agrees with $U_{AB} = V_A - V_B$.
-- Re-read of the other key concepts:
-  - sähkökenttä: $\overline{F} = q\overline{E}$, and the force on a positive charge points along the field.
-  - kapasitanssi: $C = Q/U$, unit farad.
-  - kondensaattori: energy stored in the field between the plates, $W = \tfrac12 CU^2$.
-  - läpilyöntilujuus: about $3\,\text{MV/m}$ for air.
-  
-  All five are correct and consistent with the theory and the tasks. No guardrail is broken.
-- Round 1 (unchanged text):
-  - All 80 values were recomputed in one script and agree.
-  - Every choice item has exactly one correct option, and the distractor feedback is right.
-  - The rubric points add up (8 tasks, 125 points).
-  - The s1 force diagram is right.
-  - Significant figures and safe-side rounding are right.
-  - The scope is FY4/FY6.
-- `units.py hash` gave 9731f3837d290bba at the start and at the end.
+- Tunnistuskaavio (S3): W = ½CU², nuolen nimiö W ja vaihtotekstin ”energiaa W” sopivat yhteen ja teorian kaavaan; E jää kentän voimakkuudelle.
+- Massasuhde: m_p/m_e = 1836 ≈ 1840 ja √1840 = 42,9 ≈ 43. Vanhaa arvoa 1800 ei jäänyt jaksoon.
+- Defibrillaattori: √(2 · 200 J / 140 µF) = 1690,3 V ≈ 1690 V, kolme numeroa kuten lähtöarvoissa. Q = 0,237 C ja ½QU = 200 J täsmäävät.
+- s5 a: 5,67 V · 0,142 A = 0,805 W ≈ 0,81 W. Muut tehot (0,44; 0,87; 0,99; 0,96; 0,57; 0,36 W) oikein, suurin yhä 0,989 W.
+- Muuttuneiden rivien luvut ja väitteet vastaavat suomenkielistä lähdettä.
+- Kolmas delta, tiivis tunnistuskaavio: kondensaattorin energiassa nuoli on W ja kaava W = ½CU², E on vain kentän voimakkuus. Muutkin kuvat oikein: samanmerkkiset varaukset hylkivät, positiivisen varauksen voima on kentän suuntaan, kenttä osoittaa plussasta miinukseen, LED on päästösuunnassa. Kaikissa kolmessa asettelussa on samat tunnukset, kaavat ja vaihtoteksti (”vieressä” / ”Beside”), ja muu teoriasivu on ennallaan.

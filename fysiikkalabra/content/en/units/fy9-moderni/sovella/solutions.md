@@ -26,7 +26,7 @@ $$ and finally $1\,\text{pm} = 10^{-12}\,\text{m}$
 **Answer:** $$
 A \approx 1050\,\tfrac{\text{Bq}}{\text{kg}} = 1.05 \cdot 10^{3}\,\tfrac{\text{Bq}}{\text{kg}}
 $$, three significant figures like the half-life.
-**Reasonableness:** A little over one half-life has passed, so the concentration must be a little under half of the original, $1200\,\tfrac{\text{Bq}}{\text{kg}}$. The result is just that.
+**Reasonableness:** A little over one half-life has passed, so the concentration must be a little under half of the original, that is, a little under $1200\,\tfrac{\text{Bq}}{\text{kg}}$. The result fits this.
 
 ### c)
 **Given:** concentration $1047.6\,\tfrac{\text{Bq}}{\text{kg}}$ (part b), mass eaten $m = 5.0\,\text{kg}$, dose coefficient $1.3 \cdot 10^{-8}\,\tfrac{\text{Sv}}{\text{Bq}}$, average annual dose $H_\text{a} = 5.9\,\text{mSv}$
@@ -277,7 +277,7 @@ $$
 **Conversions:** $e \cdot 1\,\text{V} = 1\,\text{eV}$, so $W = 2.24\,\text{eV}$ directly. The wavelength $590\,\text{nm} = 590 \cdot 10^{-9}\,\text{m}$, and the energy is converted into electronvolts by dividing by $1.602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$.
 **Substitution:** $W = -e \cdot (-2.24\,\text{V}) = 2.24\,\text{eV}$ and $f_0 = -\dfrac{-2.24\,\text{V}}{4.125 \cdot 10^{-15}\,\text{V}\,\text{s}} = 5.43 \cdot 10^{14}\,\text{Hz}$. At the wavelength $590\,\text{nm}$: $f = \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{590 \cdot 10^{-9}\,\text{m}} = 5.08 \cdot 10^{14}\,\text{Hz}$ and $E = \dfrac{6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 5.08 \cdot 10^{14}\,\tfrac{1}{\text{s}}}{1.602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}} = 2.10\,\text{eV}$
 **Answer:** The work function of potassium is $W \approx 2.24\,\text{eV}$ and the threshold frequency $f_0 \approx 5.43 \cdot 10^{14}\,\text{Hz}$, three significant figures by the reading accuracy of the graph. The frequency $5.08 \cdot 10^{14}\,\text{Hz}$ of light of wavelength $590\,\text{nm}$ is below the threshold frequency, that is the energy $2.10\,\text{eV}$ of one photon is not enough to free an electron. Ten times as much light means ten times as many photons of the same kind. One photon gives its energy to one electron, so still no electrons leave, and no photocurrent arises.
-**Reasonableness:** The threshold frequency corresponds to the wavelength $\tfrac{c}{f_0} \approx 552\,\text{nm}$, green light, so yellow $590\,\text{nm}$ light is on the wrong side of the limit and all the measured violet and blue wavelengths on the right side, as in the table. The work functions of the alkali metals are about $2\,\text{eV}$, so the result is credible.
+**Reasonableness:** The threshold frequency corresponds to the wavelength $\tfrac{c}{f_0} \approx 552\,\text{nm}$, green light, so yellow $590\,\text{nm}$ light is on the wrong side of the limit and all the shorter measured wavelengths ($365$–$505\,\text{nm}$) on the right side, as in the table. The work functions of the alkali metals are about $2\,\text{eV}$, so the result is credible.
 
 ### Yleisiä virheitä
 - In part a, the wavelength is plotted on the horizontal axis, so the points are not on a straight line, or the points are joined into a broken line.

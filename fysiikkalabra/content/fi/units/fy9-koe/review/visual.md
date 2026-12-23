@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9942312e469a9a1d
-
-(one line: delta review of s2 d, s3 c, s4 c under B 312; source text only, no renders; the rest not re-judged)
+CONTENT-HASH: 87f7632c047e30e2
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] s2 d error_sources: decimal comma, 'Syy:' and units correct; nothing to change.
+None.
 
 ## Checked
-- Diff of fi tasks.json (s2 d, s3 c, s4 c criteria and points); no captures opened, source text only.
-- Math notation: $...$ intact, units as \,\Omega / \,\text{W} etc., \cdot not x; JSON parses.
-- Terms consistent across fi, en, fi-easy (contact resistance, systematic error, reasonableness criterion); merged criteria read as one sentence group, lengths acceptable.
+- Delta 7ab19d66..f4a2cd24. Kieli fi; vertailtu muuttuneet rivit fi-lähteeseen.
+- Tekstit: konstantaanilangan resistanssiväli $0{,}5$–$3\,\Omega$ sekä ratkaisussa että pisteytysperusteessa; lauseet yhtäpitävät.
+- Muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
+- Toinen delta f4a2cd24..0b27a439, vain lähdetekstistä (ei renderöintiä): konstantaanilangan sanamuoto ”suurempi kuin kosketusresistanssi” ratkaisussa ja pisteytyksessä; kieli, välit, merkinnät ja JSON kunnossa.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

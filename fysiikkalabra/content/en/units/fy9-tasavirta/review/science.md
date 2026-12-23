@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: de045e32f94a55db
+CONTENT-HASH: 18b6b84f92d57a10
 
-Delta review round 2 (work queue 11c): the hints changed since round 1 (s2 c h3, s2 d h2, s3 a h3, s4 a h3, s5 b h3, s5 c h3, s6 a h2, s7 b h2), and all other hints re-read against the fi hints, each part's rubric, answer and `sovella/solutions.md`.
+Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); toinen delta f4a2cd24 → 0b27a439; kolmas delta 0b27a439 → 10354317; muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-None. Both round 1 items are fixed: s2 d, hint 2 now writes $W_\text{bat}$ as the rubric and solution do, and s6 a, hint 2 writes $W = Pt$.
+- Ei huomautettavaa.
 
 ## Checked
-- s2 c, h3: terminal voltage during charging is the emf plus $R_\text{s} I$, agreeing with $U_\text{ch} = E + (R + R_\text{s})I$; no number given.
-- s3 a, h3; s5 b, h3; s5 c, h3; s7 b, h2: the same physics as the fi hints, correct and consistent with the solutions ($P_\text{max} \approx 0.09\,\text{W}$ in s5 b); no conclusion dictated.
-- s4 a, h3: $1\,\text{mm}^2 = 10^{-6}\,\text{m}^2$ is correct.
-- Symbols match the en rubric ($U_\text{ch}$, $W_\text{ch}$, $W_\text{bat}$, $R_\text{s}$, $I_\text{k}$); decimal points; no hint states a final answer.
+- Tunnistuskaavio (T1), kuva katsottu: E on kummassakin kortissa lähteen symbolin vieressä ja R_s sisäisen vastuksen vieressä pariston katkoviivan sisällä; ulkoinen R on erikseen. Napaisuus (pitkä viiva +) sopii silmukan nuoleen ja virran suuntaan. Vaihtoteksti sanoo saman; ε ja epsilon eivät jääneet jaksoon.
+- Tunnistamaton lanka: 1,73 Ω / 0,20 m · 7,069 · 10⁻⁸ m² = 0,6114 µΩ·m, poikkeama vastauksesta 22 %, joten palaute näkyy. Se kuvaa virheen oikein (R₀ ≈ 0,30 Ω mukana) ja sopii ratkaisun 22 %:iin.
+- s1 a: 13,5 V · 12,0 A = 162 W, ”runsaan sadan watin” oikein.
+- Muuttuneiden rivien luvut ja väitteet vastaavat suomenkielistä lähdettä.
+- Toinen delta: yhden pisteen virhearvot ovat 0,6114 (lyhin lanka, 22 %) ja 0,5203 (7,36 Ω / 1,00 m · 7,069 · 10⁻⁸ m² = 0,5203 µΩ·m, 4,1 %). Molemmat syntyvät samasta virheestä, joten sama palaute on oikea kummallekin. 0,5203 jää toleranssin 3 % ulkopuolelle eli ei ole oikea vastaus.
+- Kolmas delta, tiivis tunnistuskaavio: E on lähteen vieressä kummassakin piirissä, ja R_s on sisäisen vastuksen vieressä E:n kanssa katkoviivan sisällä; ulkoinen R on sen ulkopuolella. Virta ja silmukan nuoli lähtevät plusnavasta (pitkä viiva). ε ei esiinny jaksossa. Kaikissa kolmessa asettelussa on samat tunnukset, kaavat ja vaihtoteksti (”vieressä” / ”Beside”), ja muu teoriasivu on ennallaan.
