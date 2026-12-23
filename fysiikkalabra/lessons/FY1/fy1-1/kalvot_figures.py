@@ -38,21 +38,23 @@ def axis():
     Y = lambda e: 540 - (e + 15) * 12
     f.arrow(x, 560, x, 22, INK, 3, 16)
     for e, name, size in ((-15, "protoni", "10^{-15}"), (-10, "vetyatomi", "10^{-10}"), (0, "ihminen", "10^{0}"), (7, "Maa", "10^{7}"),
-                          (21, "Linnunrata", "10^{21}"), (27, "maailmankaikkeus", "10^{27}")):
+                          (21, "Linnunrata", "10^{21}"), (27, "havaittava maailmankaikkeus", "10^{27}")):
         y = Y(e)
         f.line(x - 12, y, x + 12, y, INK, 3); f.circle(x, y, 8, COLD, WHITE, 2)
         f.tex(x - 22, y, size, "end", MUTED, 32)
-        f.tex(x + 26, y, rf"\text{{{name}}}", "start", INK, 32)
+        f.tex(x + 26, y, rf"\text{{{name}}}", "start", INK, 32, 450)
     f.tex(x, 586, r"d\ (\text{m})", "middle", INK, 30, 120)
     return f.svg()
 
 
 def matter():
     page = _page()
-    f = Fig("kal-matter", 600, "Aineen rakenne ylhäältä alas, ei mittakaavassa: vesimolekyyli, atomi, ydin, protoni ja neutroni sekä kvarkki ja elektroni.", size=32)
+    f = Fig("kal-matter", 600, "Aineen rakenne ylhäältä alas, ei mittakaavassa: vesimolekyyli, atomi, ydin, protoni ja neutroni sekä kvarkki. Elektroni on erillinen haara suoraan atomista.", size=32)
     xi, ys = 70, [62, 180, 298, 416, 534]
     for y in ys[:-1]:
         f.arrow(xi, y + 45, xi, y + 72, MUTED, 3, 12)
+    # the electron is not part of a proton: its own branch from the atom
+    f.line(xi - 44, ys[1], 8, ys[1], COLD, 3); f.line(8, ys[1], 8, ys[4], COLD, 3); f.arrow(8, ys[4], xi - 45, ys[4], COLD, 3, 12)
     y = ys[0]
     for sg in (-1, 1): f.circle(xi + sg * 27, y + 16, 17, WHITE, INK, 2.5)
     f.circle(xi, y - 4, 27, HOT, INK, 2.5)
@@ -61,9 +63,9 @@ def matter():
     f.circle(xi + 30, y - 17, 6, COLD, WHITE, 2); f.circle(xi - 25, y + 21, 6, COLD, WHITE, 2)
     page._nucleus(f, xi, ys[2], 40)
     page._proton(f, xi, ys[3], 40)
-    f.circle(xi - 16, ys[4], 9, HOT, WHITE, 2); f.circle(xi + 16, ys[4], 9, COLD, WHITE, 2)
+    f.circle(xi, ys[4], 9, HOT, WHITE, 2); f.circle(xi - 32, ys[4], 9, COLD, WHITE, 2)
     rows = [("vesimolekyyli", r"3\cdot10^{-10}\,\text{m}"), ("atomi", r"10^{-10}\,\text{m}"), ("ydin", r"10^{-15}\text{–}10^{-14}\,\text{m}"),
-            ("protoni, neutroni", r"10^{-15}\,\text{m}"), ("kvarkki, elektroni", r"{<}\,10^{-18}\,\text{m}")]
+            ("protoni, neutroni", r"10^{-15}\,\text{m}"), ("elektroni, kvarkki", r"{<}\,10^{-18}\,\text{m}")]
     for (name, size), y in zip(rows, ys):
         f.tex(150, y - 20, rf"\text{{{name}}}", "start", INK, 32)
         f.tex(150, y + 24, size, "start", COLD, 32, 440)
@@ -71,7 +73,7 @@ def matter():
 
 
 def stadium():
-    f = Fig("kal-stadium", 420, "Vertaus: jos atomi olisi jalkapallostadionin kokoinen, ydin olisi keskellä herneen kokoinen. Herne on piirretty liian suureksi.", size=32)
+    f = Fig("kal-stadium", 470, "Vertaus: jos atomi olisi jalkapallostadionin kokoinen, ydin olisi keskellä herneen kokoinen. Herne on piirretty liian suureksi.", size=32)
     cx, cy = 300, 190
     f.add(f'<ellipse cx="{cx}" cy="{cy}" rx="290" ry="155" fill="{ALUMINIUM}" stroke="{INK}" stroke-width="3"/>')
     f.add(f'<ellipse cx="{cx}" cy="{cy}" rx="250" ry="122" fill="{GOOD_LIGHT}" stroke="{GOOD}" stroke-width="2.5"/>')
@@ -85,20 +87,21 @@ def stadium():
     f.line(cx - 290, 380, cx + 290, 380, INK, 2.5)
     for x in (cx - 290, cx + 290): f.line(x, 368, x, 392, INK, 2.5)
     f.tex(cx, 404, r"\approx 200\,\text{m}", "middle", INK, 32, 220)
+    f.tex(cx, 448, r"\text{herne piirretty liian suureksi}", "middle", MUTED, 30, 520)
     return f.svg()
 
 
 def address():
     f = Fig("kal-address", 560, "Maan osoite sisäkkäisinä laatikoina, ei mittakaavassa: havaittava maailmankaikkeus, Virgon superjoukko, Paikallinen ryhmä, "
             "Linnunrata, Aurinkokunta sekä Maa ja Kuu.", size=30)
-    levels = [("maailmankaikkeus", "10^{27}", WHITE), ("Virgon superjoukko", "10^{24}", GLASS), ("Paikallinen ryhmä", "10^{23}", COLD_LIGHT),
-              ("Linnunrata", "10^{21}", ICE), ("Aurinkokunta", "10^{13}", HEAT_LIGHT), ("Maa ja Kuu", "10^{9}", WHITE)]
+    levels = [("havaittava maailmankaikkeus", "10^{27}", WHITE), ("Virgon superjoukko", "10^{24}", GLASS), ("Paikallinen ryhmä", "10^{23}", COLD_LIGHT),
+              ("Linnunrata", "10^{21}", ICE), ("planeettojen alue", "10^{13}", HEAT_LIGHT), ("Maa ja Kuu", "10^{9}", WHITE)]
     step = 88
     for i, (name, size, col) in enumerate(levels):
         x0, y0 = 4 + i * 9, 6 + i * step
         x1, y1 = 596 - i * 9, 554 - i * 4
         f.rect(x0, y0, x1 - x0, y1 - y0, col, HEAT if i == 4 else COLD, 2.5, 12)
-        f.tex(x0 + 18, y0 + 44, rf"\text{{{name}}}", "start", INK, 30)
+        f.tex(x0 + 18, y0 + 44, rf"\text{{{name}}}", "start", INK, 30, 430)
         f.tex(x1 - 18, y0 + 44, size + r"\,\text{m}", "end", MUTED, 30)
     return f.svg()
 
@@ -119,7 +122,11 @@ def objects():
         elif i == 4: f.add(f'<ellipse cx="{x}" cy="{y}" rx="34" ry="21" fill="{HOT_LIGHT}"/><ellipse cx="{x + 9}" cy="{y - 5}" rx="20" ry="12" fill="{COLD_LIGHT}"/>')
         else:
             f.add(f'<ellipse cx="{x}" cy="{y}" rx="38" ry="13" fill="{COLD_LIGHT}" stroke="{COLD}" stroke-width="2"/>'); f.circle(x, y, 6, HEAT, None)
-        f.tex(104, y, rf"\text{{{name}}}", "start", INK, 32)
+        if i == 3:
+            f.tex(104, y - 18, rf"\text{{{name}}}", "start", INK, 32, 300)
+            f.tex(104, y + 20, r"\text{(Linnunradan)}", "start", MUTED, 28, 340)
+        else:
+            f.tex(104, y, rf"\text{{{name}}}", "start", INK, 32)
         f.tex(590, y, size + r"\,\text{m}", "end", MUTED, 32, 220)
     return f.svg()
 
@@ -139,7 +146,7 @@ def forces():
     # electromagnetic
     f.circle(385, 150, 28, HOT, INK, 2.5); f.tex(385, 150, "+", "middle", WHITE, 34, 40)
     f.circle(520, 150, 17, COLD, INK, 2.5); f.tex(520, 148, "-", "middle", WHITE, 30, 30)
-    f.arrow(498, 150, 458, 150, HOT, 6, 18); f.arrow(418, 150, 450, 150, HOT, 6, 18)
+    f.arrow(498, 150, 464, 150, HOT, 6, 18); f.arrow(418, 150, 452, 150, HOT, 6, 18)
     f.tex(450, 250, r"\text{atomi}", "middle", MUTED, 28, 290)
     # strong: a nucleus and a proton with its quarks
     page._nucleus(f, 85, 425, 44)
