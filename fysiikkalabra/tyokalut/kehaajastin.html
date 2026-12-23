@@ -113,7 +113,7 @@
     margin:.03em 0 .18em;
   }
 
-  .card.done .time{ color:var(--pink); }
+  .card.done .time{ color:var(--navy); background:var(--pink); width:fit-content; margin-left:auto; margin-right:auto; padding:0 .25em; border-radius:.2em; }
 
   .track{
     height:10px;
@@ -990,13 +990,20 @@
   });
 
   document.addEventListener("keydown", function(e){
-    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
     if (e.code === "Space" && !(e.target instanceof HTMLButtonElement) && !(e.target instanceof HTMLInputElement)){
       e.preventDefault();
       running() ? pause() : start();
     }
     if (TOOL && (e.key === "f" || e.key === "F") && !(e.target instanceof HTMLInputElement)) toggleFs();
   });
+
+  // a button pressed with the mouse or a finger gives up the focus, so Space starts and stops again (a keyboard press keeps it)
+  document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("button"); if (e.detail > 0 && b && document.activeElement === b) b.blur(); });
+  // ask before a reload or a link throws away a running or paused countdown
+  window.addEventListener("beforeunload", function(e){ if (running() || (remainingMs > 0 && remainingMs < totalMs)){ e.preventDefault(); e.returnValue = ""; } });
+  // Space and F pressed on the page that holds this one (ajastin.html), before anything in the frame has been clicked
+  window.addEventListener("message", function(e){ var d = e.data; if (!d || d.kehaajastin !== "key" || e.source !== window.parent || window.parent === window) return; if (d.key === " ") running() ? pause() : start(); else if (d.key === "f" && TOOL) toggleFs(); });
 
   // background tabs throttle intervals; resync when the page becomes visible
   document.addEventListener("visibilitychange", function(){ if (running()) update(); });

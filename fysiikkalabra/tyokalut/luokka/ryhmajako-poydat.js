@@ -8,16 +8,16 @@
   'use strict';
   const mount = document.getElementById('tool');
   if (!mount || !window.LuokkaGroups) return;
-  const { LANG, el, esc, say, COLOURS } = window.LuokkaUI, R = window.LuokkaRandom, G = window.LuokkaGroups;
+  const { LANG, el, esc, say, keepWork, COLOURS } = window.LuokkaUI, R = window.LuokkaRandom, G = window.LuokkaGroups;
   const T = {
     fi: { view: 'Näkymä', lists: 'Ryhmät', tables: 'Pöydät', tcount: 'Pöytiä', seats: 'Paikkoja pöydässä', place: 'Jaa pöytiin', again: 'Jaa uudelleen',
       png: 'Lataa PNG', svg: 'Lataa SVG', sel: 'Valittu pöytä', table: 'Pöytä {n}', tname: 'Pöydän {n} nimi', move: 'Siirrä', moveLbl: 'Siirrä pöytää: {t}',
       left: 'Vasemmalle', right: 'Oikealle', up: 'Ylös', down: 'Alas', lock: 'Lukitse pöytä', locked: 'Lukittu', colour: 'Väri', seatsOf: 'Paikkoja', free: 'vapaa',
-      few: 'Paikkoja {s}, jaettavia {n}', add: 'Lisää pöytä', del: 'Poista viimeinen pöytä', map: 'Pöytäkartta', done: 'Jaettu {t} pöytään', empty: 'Tyhjä paikka' },
+      few: 'Paikkoja {s}, jaettavia {n}', add: 'Lisää pöytä', del: 'Poista viimeinen pöytä', map: 'Pöytäkartta', done: 'Jaettu {t} pöytään', empty: 'Tyhjä paikka', unseated: 'Ilman paikkaa: {n}' },
     en: { view: 'View', lists: 'Groups', tables: 'Tables', tcount: 'Tables', seats: 'Seats per table', place: 'Seat at tables', again: 'Seat again',
       png: 'Download PNG', svg: 'Download SVG', sel: 'Selected table', table: 'Table {n}', tname: 'Name of table {n}', move: 'Move', moveLbl: 'Move the table: {t}',
       left: 'Left', right: 'Right', up: 'Up', down: 'Down', lock: 'Lock the table', locked: 'Locked', colour: 'Colour', seatsOf: 'Seats', free: 'free',
-      few: 'Seats {s}, people {n}', add: 'Add a table', del: 'Remove the last table', map: 'Table map', done: 'Seated at {t} tables', empty: 'Empty seat' },
+      few: 'Seats {s}, people {n}', add: 'Add a table', del: 'Remove the last table', map: 'Table map', done: 'Seated at {t} tables', empty: 'Empty seat', unseated: 'Without a seat: {n}' },
   }[LANG];
   const f = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
   const $ = (id) => document.getElementById(id);
@@ -64,13 +64,22 @@
     area.innerHTML = tables.map((t, i) => {
       const chips = Array.from({ length: t.seats }, (_, k) => t.people[k] != null
         ? `<li>${esc(t.people[k])}</li>` : `<li class="empty" aria-label="${esc(T.empty)}"><span aria-hidden="true">–</span></li>`).join('');
-      return `<div class="tbl${i === sel ? ' sel' : ''}${t.locked ? ' lk' : ''}" data-id="${t.id}" style="left:${t.x.toFixed(2)}%;top:${t.y.toFixed(2)}%;--c:${COLOURS[t.colour][2]};--tink:${COLOURS[t.colour][3]}">` +
+      return `<div class="tbl${G.who() === 'list' ? ' names' : ''}${i === sel ? ' sel' : ''}${t.locked ? ' lk' : ''}" data-id="${t.id}" style="left:${t.x.toFixed(2)}%;top:${t.y.toFixed(2)}%;--c:${COLOURS[t.colour][2]};--tink:${COLOURS[t.colour][3]}">` +
         `<div class="thead"><input class="tn" type="text" maxlength="20" value="${esc(t.name)}" aria-label="${esc(f(T.tname, { n: i + 1 }))}" data-i="${i}" autocomplete="off">` +
         `<button type="button" class="thandle" data-i="${i}" aria-label="${esc(f(T.moveLbl, { t: t.name }))}" aria-pressed="${i === sel}"><span aria-hidden="true">✥</span> ${esc(T.move)}</button></div>` +
         `<ul class="tseats">${chips}</ul>${t.locked ? `<p class="tlock">${esc(T.locked)}</p>` : ''}</div>`;
     }).join('');
     $('tcount').textContent = tables.length; $('tadd').disabled = tables.length >= MAXT; $('tdel').disabled = tables.length <= 1;
     editor();
+    area.classList.toggle('names', G.who() === 'list');
+    unseated();
+  }
+  // after a seat or a table has been taken away, say at once how many are left without a seat
+  function unseated() {
+    if (!placed || mount.dataset.view !== 'tables') return;
+    const seated = new Set(tables.flatMap((t) => t.people)), n = G.people().filter((p) => !seated.has(p)).length, msg = $('msg');
+    const text = n ? f(T.unseated, { n }) : '';
+    if (msg.textContent !== text) msg.textContent = text;
   }
   function editor() {
     const t = cur(); if (!t) return;
@@ -154,10 +163,12 @@
       render(); place();
     }
     $('msg').textContent = '';
+    unseated();
   }
   $('v-lists').addEventListener('click', () => view('lists'));
   $('v-tables').addEventListener('click', () => view('tables'));
   mount.dataset.view = 'lists';
+  keepWork(() => tables.some((t) => t.locked || t.moved));
 
   // ---- the picture of the map (PNG, SVG) --------------------------------------------------------------------
   // one list of shapes and texts, drawn by canvas for the PNG and written as SVG text for the SVG: the same picture

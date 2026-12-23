@@ -28,7 +28,7 @@
       pTpl: 'Pohjat', pTplName: 'Pohjan nimi', pSave: 'Tallenna pohja', pOpen: 'Avaa', pRemove: 'Poista', pClear: 'Poista kaikki pohjat', pNoTpl: 'Ei tallennettuja pohjia.',
       pPriv: 'Pohja tallentuu vain tämän laitteen selaimeen, kun painat Tallenna.', pSaved: 'Pohja tallennettu.', pNoStore: 'Selain ei salli tallennusta.',
       pConfirm: 'Poistetaanko kaikki tallennetut pohjat tästä selaimesta?', pNeedName: 'Anna pohjalle nimi.', pChange: 'Vaihe vaihtui:',
-      pSoundHint: 'Äänimerkki vaiheen vaihtuessa', pDefault: ['Aloitus', 'Teoria', 'Parikeskustelu', 'Harjoittelu', 'Kokeellinen työ', 'Yhteenveto'], pNew: 'Uusi vaihe',
+      pSoundHint: 'Äänimerkki vaiheen vaihtuessa', pBack: 'Palaa tuntiin', swUndo: 'Kumoa', pDefault: ['Aloitus', 'Teoria', 'Parikeskustelu', 'Harjoittelu', 'Kokeellinen työ', 'Yhteenveto'], pNew: 'Uusi vaihe',
     },
     en: {
       start: 'Start', pause: 'Pause', resume: 'Resume', reset: 'Reset', fs: 'Full screen', fsExit: 'Exit full screen',
@@ -43,7 +43,7 @@
       pTpl: 'Templates', pTplName: 'Template name', pSave: 'Save template', pOpen: 'Open', pRemove: 'Delete', pClear: 'Delete all templates', pNoTpl: 'No saved templates.',
       pPriv: 'A template is saved only in this device’s browser, when you press Save.', pSaved: 'Template saved.', pNoStore: 'The browser does not allow saving.',
       pConfirm: 'Delete all saved templates from this browser?', pNeedName: 'Give the template a name.', pChange: 'Phase changed:',
-      pSoundHint: 'Sound signal when the phase changes', pDefault: ['Start', 'Theory', 'Pair discussion', 'Practice', 'Experiment', 'Summary'], pNew: 'New phase',
+      pSoundHint: 'Sound signal when the phase changes', pBack: 'Back to the lesson', swUndo: 'Undo', pDefault: ['Start', 'Theory', 'Pair discussion', 'Practice', 'Experiment', 'Summary'], pNew: 'New phase',
     },
   }[LANG];
 
@@ -103,11 +103,15 @@
   // shortcuts act only when no control has the focus (a button keeps its own Space)
   function keys(map) {
     document.addEventListener('keydown', (e) => {
-      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
       const t = e.target; if (t && t !== document.body && /^(INPUT|TEXTAREA|SELECT|BUTTON|A|SUMMARY)$/.test(t.tagName)) return;
       const f = map[e.key === ' ' ? ' ' : e.key.toLowerCase()]; if (f) { e.preventDefault(); f(); }
     });
   }
+  // a button pressed with the mouse or a finger gives up the focus, so Space is the page's again (a keyboard press keeps it)
+  document.addEventListener('click', (e) => { const b = e.target.closest && e.target.closest('button'); if (e.detail > 0 && b && document.activeElement === b) b.blur(); });
+  // ask before a reload, a link or closing throws away a running or measured time
+  const keepWork = (has) => addEventListener('beforeunload', (e) => { if (has()) { e.preventDefault(); e.returnValue = ''; } });
   const onVisible = (f) => { document.addEventListener('visibilitychange', f); window.addEventListener('focus', f); window.addEventListener('pageshow', f); };
 
   // =====================================================================================================
@@ -120,13 +124,14 @@
         <p class="sr" role="status" data-r="live"></p>
         <div class="controls"><button type="button" class="btn primary big" data-r="go"></button><button type="button" class="btn big" data-r="lap">${I.flag}<span>${S.swLap}</span></button>
           <button type="button" class="btn big" data-r="reset">${I.reset}<span>${S.reset}</span></button>
+          <button type="button" class="btn big" data-r="undo" hidden>${S.swUndo}</button>
           <button type="button" class="btn" data-r="exp" aria-pressed="false">${I.exp}<span>${S.swExp}</span></button>
           <button type="button" class="btn" data-r="csv">${I.down}<span>${S.swExport}</span></button>${fsButton()}</div>
         <dl class="stats" data-r="stats"></dl><p class="tip">${esc(S.swTip)}</p>
         <div class="lapwrap" data-r="wrap"></div></div>
         <p class="hint">${S.swHint}</p></section>`;
     const box = $('#box'), time = $('[data-r="time"]'), go = $('[data-r="go"]');
-    let acc = 0, t0 = null, laps = [], timerId = null;   // laps: the total time of each lap, ms
+    let acc = 0, t0 = null, laps = [], timerId = null, before = null;   // before: what the last reset threw away   // laps: the total time of each lap, ms
     const now = () => performance.now();
     const elapsed = () => acc + (t0 === null ? 0 : now() - t0);
     const toggleFs = fullscreen(box, $('[data-r="fs"]'));
@@ -154,12 +159,18 @@
     }
     function structure() { $('[data-r="wrap"]').innerHTML = table(); stats(); render(); }
     function toggle() {
-      if (t0 === null) { t0 = now(); timerId = setInterval(render, 40); }
+      if (t0 === null) { before = null; $('[data-r="undo"]').hidden = true; t0 = now(); timerId = setInterval(render, 40); }
       else { acc += now() - t0; t0 = null; clearInterval(timerId); live(`${S.swSay} ${fmtUp(acc)}`); }
       render();
     }
     function lap() { if (t0 === null) return; laps.push(elapsed()); structure(); }
-    function reset() { acc = 0; t0 = null; laps = []; clearInterval(timerId); structure(); }
+    function reset() {
+      const e = elapsed(); if (e > 0 || laps.length) before = { e, laps };
+      acc = 0; t0 = null; laps = []; clearInterval(timerId); $('[data-r="undo"]').hidden = !before; structure();
+    }
+    function undo() { if (!before) return; acc = before.e; laps = before.laps; before = null; $('[data-r="undo"]').hidden = true; structure(); }
+    $('[data-r="undo"]').addEventListener('click', undo);
+    keepWork(() => t0 !== null || acc > 0 || laps.length > 0);
     function csv() {
       const e = elapsed(), rows = ['n,type,interval_s,total_s']; let prev = 0;
       laps.forEach((t, i) => { rows.push(`${i + 1},lap,${((t - prev) / 1000).toFixed(3)},${(t / 1000).toFixed(3)}`); prev = t; });
@@ -199,7 +210,7 @@
   function pacing() {
     let phases = S.pDefault.map((n, i) => ({ n, m: [5, 15, 5, 25, 20, 5][i] }));
     let templates = (() => { const r = store.read(KEY); return r ? cleanTemplates(r) : []; })();
-    let mode = 'edit', acc = 0, t0 = null, lastIdx = -1, over = false;   // run: acc = ms elapsed before the running stretch, t0 = start of it
+    let mode = 'edit', acc = 0, t0 = null, lastIdx = -1, over = false, started = false, sound = false, dirty = false;   // run: acc = ms elapsed before the running stretch, t0 = start of it
     const now = () => Date.now();
     const clampM = (v) => Math.min(180, Math.max(1, parseInt(v, 10) || 1));
     host.innerHTML = `<section class="box pc" id="box" aria-label="${esc(S.pName)}"><div data-r="view"></div><p class="sr" role="status" data-r="live"></p></section>`;
@@ -212,7 +223,7 @@
 
     // ---- edit view ----
     function renderEdit(focus) {
-      mode = 'edit'; t0 = null; acc = 0; setTitle('');
+      mode = 'edit'; setTitle('');   // a lesson that has been started keeps running on the clock
       view.innerHTML =
         `<div class="editor"><h2>${S.pPhases}</h2><ol>${phases.map((p, i) =>
           `<li><div class="fld"><label>${S.pName1} ${i + 1}<input type="text" maxlength="40" value="${esc(p.n)}" data-i="${i}" data-f="n"></label></div>
@@ -222,7 +233,7 @@
               <button type="button" class="btn" data-a="del" data-i="${i}" aria-label="${esc(S.pDel + ': ' + (p.n || S.pPhase + ' ' + (i + 1)))}"${phases.length === 1 ? ' disabled' : ''}>${I.del}</button></div></li>`).join('')}</ol>
           <p class="sum" data-r="sum"></p>
           <div class="controls" style="justify-content:flex-start;margin-top:.75rem"><button type="button" class="btn" data-a="add"${phases.length >= 20 ? ' disabled' : ''}>${I.plus}<span>${S.pAdd}</span></button>
-            <button type="button" class="btn primary big" data-a="begin">${I.play}<span>${S.pBegin}</span></button></div></div>
+            ${started && !over ? `<button type="button" class="btn primary big" data-a="back">${I.play}<span>${S.pBack}</span></button>` : ''}<button type="button" class="btn${started && !over ? '' : ' primary'} big" data-a="begin">${I.play}<span>${S.pBegin}</span></button></div></div>
         <div class="tpl"><h2>${S.pTpl}</h2><p class="msg" data-r="tmsg" role="status"></p>${tplList()}
           <div class="save"><label>${S.pTplName}<input type="text" maxlength="40" data-r="tname"></label><button type="button" class="btn" data-a="save">${I.save}<span>${S.pSave}</span></button></div>
           <p class="hint" style="margin:0">${S.pPriv}</p></div>`;
@@ -240,7 +251,7 @@
     function persist() { return store.write(KEY, JSON.stringify({ v: 1, templates })); }
 
     // ---- run view ----
-    function renderRun() {
+    function renderRun(resume) {
       mode = 'run'; lastIdx = -1; over = false;
       view.innerHTML =
         `<div class="stage"><h2 class="now-name" data-r="name" aria-live="off"></h2>
@@ -253,7 +264,10 @@
           <ol class="plist" data-r="plist">${phases.map((p) => `<li><span class="st"></span><span class="nm">${esc(p.n || S.pPhase)}</span><span class="mi">${p.m} ${S.min}</span></li>`).join('')}</ol></div>
         <p class="hint">${S.hint}</p>`;
       toggleFs = fullscreen(box, $('[data-r="fs"]'));
-      acc = 0; t0 = now(); update(true);
+      $('[data-r="sound"]').checked = sound;
+      $('[data-r="sound"]').addEventListener('change', (ev) => { sound = ev.target.checked; if (sound) audio(); });
+      if (!resume) { acc = 0; t0 = now(); }
+      started = true; update(true);
     }
     function update(first) {
       if (mode !== 'run') return;
@@ -291,8 +305,8 @@
       if (a === 'up') move(i, -1); else if (a === 'down') move(i, 1);
       else if (a === 'del') { phases.splice(i, 1); renderEdit(`[data-a="del"][data-i="${Math.min(i, phases.length - 1)}"]`); }
       else if (a === 'add') { phases.push({ n: S.pNew, m: 5 }); renderEdit(`input[data-i="${phases.length - 1}"][data-f="n"]`); }
-      else if (a === 'begin') { if ($('[data-r="sound"]')) audio(); renderRun(); const g = $('[data-a="go"]'); if (g) g.focus(); }
-      else if (a === 'edit') { renderEdit('[data-a="begin"]'); }
+      else if (a === 'begin' || a === 'back') { if (sound) audio(); renderRun(a === 'back'); const g = $('[data-a="go"]'); if (g) g.focus(); }
+      else if (a === 'edit') { renderEdit('[data-a="back"]'); }
       else if (a === 'go') { if ($('[data-r="sound"]') && $('[data-r="sound"]').checked) audio(); toggleRun(); }
       else if (a === 'reset') { acc = 0; t0 = null; lastIdx = -1; update(true); }
       else if (a === 'next') { const k = idxAt(elapsed()); if (k !== -1) jump(bounds()[k][1]); }
@@ -301,7 +315,7 @@
         const n = $('[data-r="tname"]').value.trim().slice(0, 40); if (!n) { tmsg(S.pNeedName, true); return; }
         const t = { name: n, phases: phases.map((p) => ({ n: p.n.slice(0, 40), m: p.m })) }, k = templates.findIndex((x) => x.name === n);
         const old = templates.slice(); if (k >= 0) templates[k] = t; else if (templates.length < 20) templates.push(t); else { tmsg(S.pNoStore, true); return; }
-        if (persist()) { renderEdit(); tmsg(S.pSaved); live(S.pSaved); } else { templates = old; tmsg(S.pNoStore, true); }
+        if (persist()) { dirty = false; renderEdit(); tmsg(S.pSaved); live(S.pSaved); } else { templates = old; tmsg(S.pNoStore, true); }
       }
       else if (a === 'open') { phases = templates[i].phases.map((p) => ({ n: p.n, m: p.m })); renderEdit('[data-a="begin"]'); }
       else if (a === 'rm') { templates.splice(i, 1); persist(); renderEdit(); }
@@ -309,10 +323,13 @@
     });
     host.addEventListener('input', (ev) => {
       const t = ev.target; if (!t.dataset || t.dataset.f === undefined) return; const p = phases[+t.dataset.i]; if (!p) return;
+      dirty = true;
       if (t.dataset.f === 'n') p.n = t.value.slice(0, 40); else { const m = parseInt(t.value, 10); if (m >= 1 && m <= 180) p.m = m; }
       sum();
     });
     host.addEventListener('change', (ev) => { const t = ev.target; if (t.dataset && t.dataset.f === 'm') { t.value = phases[+t.dataset.i].m = clampM(t.value); sum(); } });
+    host.addEventListener('click', (ev) => { const b = ev.target.closest('[data-a]'); if (!b) return; if (['up', 'down', 'del', 'add'].includes(b.dataset.a)) dirty = true; else if (b.dataset.a === 'open') dirty = false; });
+    keepWork(() => dirty || (started && elapsed() < total()));
     keys({ ' ': toggleRun, f: () => { if (mode === 'run') toggleFs(); } });
     setInterval(() => update(false), 250); onVisible(() => update(false));
     renderEdit();

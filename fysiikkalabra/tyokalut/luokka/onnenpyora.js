@@ -5,7 +5,7 @@
    marks and sounds stays in Ruukkitaulu (tyokalut/luokkanaytto.html), which this page links to and does not copy. */
 (() => {
   'use strict';
-  const { LANG, el, esc, say, big } = window.LuokkaUI, R = window.LuokkaRandom;
+  const { LANG, el, esc, say, big, keepWork } = window.LuokkaUI, R = window.LuokkaRandom;
   const T = {
     fi: { h1: 'Onnenpyörä', mode: 'Pyörän sisältö', nums: 'Numerot', list: 'Oma lista', count: 'Numeroita', count_u: '1 – N',
       listLabel: 'Yksi vaihtoehto per rivi', ph: 'Esimerkiksi:\nTehtävä 3\nEnergia\nVoima', spin: 'Pyöräytä', skip: 'Ohita animaatio',
@@ -19,7 +19,7 @@
       got: 'Drawn: {x}', wheel: 'Lucky wheel: {n} options', names: 'With names and marks: Ruukkitaulu', left: '{n} left' },
   }[LANG];
   const f = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
-  const MAX = 40, LABELS = 24;
+  const MAX = 40;
   // segment fills with the text colour that reads on them (navy on pale, white on dark; every pair is at least 4.5:1)
   const FILLS = [['#012169', '#ffffff'], ['#fde4ee', '#012169'], ['#3b5bb5', '#ffffff'], ['#fca5c7', '#0b1638'], ['#dbe3f5', '#012169'], ['#8a1d52', '#ffffff']];
 
@@ -41,7 +41,7 @@
 
   const $ = (id) => document.getElementById(id);
   const svg = $('wheel'), reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let mode = 'nums', items = [], out = new Set(), angle = 0, drawnList = [], spinning = null;
+  let mode = 'nums', items = [], out = new Set(), angle = 0, drawnList = [], spinning = null, shown = null;   // shown: the drawn option that has been removed but stays under the pointer until the next turn
 
   // ---- options -------------------------------------------------------------------------------
   function readItems() {
@@ -60,8 +60,8 @@
   // ---- drawing the wheel ---------------------------------------------------------------------
   const pt = (r, a) => [r * Math.sin(a * Math.PI / 180), -r * Math.cos(a * Math.PI / 180)];
   function draw() {
-    const act = active(), n = act.length;
-    let h = '';
+    const act = items.filter((x) => !out.has(x.key) || x.key === shown), n = act.length;
+    let h = '', ring = '';
     if (n === 0) {
       h = `<circle r="100" fill="#f3f5f9" stroke="#012169" stroke-width="3"/>`;
     } else if (n === 1) {
@@ -72,10 +72,11 @@
         let c = i % FILLS.length; if (i === n - 1 && c === 0) c = 3;
         const [a0, a1] = [i * seg, (i + 1) * seg], [x0, y0] = pt(100, a0), [x1, y1] = pt(100, a1);
         h += `<path d="M0 0 L${x0.toFixed(2)} ${y0.toFixed(2)} A100 100 0 ${seg > 180 ? 1 : 0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)} Z" fill="${FILLS[c][0]}" stroke="#fff" stroke-width="1.5"/>`;
-        if (n <= LABELS) h += label(x.text, a0 + seg / 2, seg, FILLS[c][1], n);
+        if (x.key === shown) ring = `<path class="hit" d="M0 0 L${x0.toFixed(2)} ${y0.toFixed(2)} A100 100 0 ${seg > 180 ? 1 : 0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)} Z" fill="none" stroke="#e0679f" stroke-width="4"/>`;
+        h += label(x.text, a0 + seg / 2, seg, FILLS[c][1], n);
       });
     }
-    h += `<circle r="9" fill="#fff" stroke="#012169" stroke-width="2.5"/><circle r="100" fill="none" stroke="#012169" stroke-width="3"/>`;
+    h += ring + `<circle r="9" fill="#fff" stroke="#012169" stroke-width="2.5"/><circle r="100" fill="none" stroke="#012169" stroke-width="3"/>`;
     svg.innerHTML = `<g id="rot" transform="rotate(${angle})">${h}</g>`;
     svg.setAttribute('aria-label', f(T.wheel, { n }));
   }
@@ -83,8 +84,8 @@
     const short = text.length > 16 ? text.slice(0, 15) + '…' : text;
     const font = 'font-family="Lato,Arial,sans-serif" font-weight="900"';
     if (text.length <= 3) {                                  // a number or a short mark: upright, easy to read from afar
-      const [x, y] = seg >= 360 ? [0, -55] : pt(68, mid);
-      const size = Math.max(7, Math.min(24, n > 12 ? 2 * Math.PI * 68 / n * 0.55 : 24));
+      const r = n > 24 ? 84 : 68, [x, y] = seg >= 360 ? [0, -55] : pt(r, mid);   // many options: further out, where the segment is wider
+      const size = Math.max(7, Math.min(24, n > 12 ? 2 * Math.PI * r / n * 0.55 : 24));
       return `<text class="up" data-x="${x.toFixed(1)}" data-y="${y.toFixed(1)}" transform="rotate(${(-angle).toFixed(2)} ${x.toFixed(1)} ${y.toFixed(1)})" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" dominant-baseline="central" ${font} font-size="${size.toFixed(1)}" fill="${color}">${esc(short)}</text>`;
     }
     const arc = seg >= 360 ? 60 : 2 * 62 * Math.sin(Math.min(seg, 170) * Math.PI / 360);
@@ -123,13 +124,14 @@
     draw();
     const x = act[stop.index];
     showResult(x.text);
-    if ($('drop').checked) { out.add(x.key); draw(); }
+    if ($('drop').checked) { out.add(x.key); shown = x.key; draw(); }
     status();
     $('spin').focus();
   }
   function spin() {
     if (spinning) return;
     const act = active(); if (!act.length) return;
+    if (shown !== null) { shown = null; draw(); }
     $('result').textContent = T.none;
     const stop = R.wheelStop(act.length, angle, 4 + R.int(3));
     if (reduce()) { angle = stop.angle; finish(stop, act); return; }
@@ -151,6 +153,7 @@
   // ---- wiring --------------------------------------------------------------------------------
   function rebuild() {
     const was = new Set(out);
+    shown = null;
     items = readItems();
     out = new Set(items.filter((x) => was.has(x.key)).map((x) => x.key));
     draw(); status();
@@ -168,10 +171,11 @@
   $('lines').addEventListener('input', rebuild);
   $('spin').addEventListener('click', spin);
   $('skip').addEventListener('click', skip);
-  $('restore').addEventListener('click', () => { skip(); out = new Set(); drawnList = []; $('result').textContent = T.none; draw(); status(); say(f(T.wheel, { n: items.length })); });
+  $('restore').addEventListener('click', () => { skip(); out = new Set(); shown = null; drawnList = []; $('result').textContent = T.none; draw(); status(); say(f(T.wheel, { n: items.length })); });
   $('drop').addEventListener('change', status);
   document.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { if (spinning && !(e.target.closest && e.target.closest('textarea, input'))) { e.preventDefault(); skip(); } } });
   big(mount, $('bigOpen'), $('bigClose'));
+  keepWork(() => !!spinning || drawnList.length > 0 || $('lines').value.trim() !== '');
   setMode('nums');
   window.LuokkaWheel = { state: () => ({ mode, items: items.map((x) => x.text), out: [...out], angle, drawn: drawnList.slice(), spinning: !!spinning }) };
 })();

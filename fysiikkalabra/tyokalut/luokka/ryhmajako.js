@@ -5,7 +5,7 @@
    and nothing is sent. A large view shows the groups for the whole room. */
 (() => {
   'use strict';
-  const { LANG, el, esc, say, big } = window.LuokkaUI, R = window.LuokkaRandom;
+  const { LANG, el, esc, say, big, keepWork } = window.LuokkaUI, R = window.LuokkaRandom;
   const T = {
     fi: { h1: 'Ryhmäjako', who: 'Jaettavat', nums: 'Numerot', list: 'Oma lista', students: 'Oppilaita', by: 'Jako', groups: 'Ryhmien määrä', size: 'Ryhmän koko',
       value: 'Määrä', listLabel: 'Yksi per rivi', ph: 'Esimerkiksi:\nA\nB\nC', split: 'Jaa', again: 'Jaa uudelleen', bigOpen: 'Suuri näyttö', bigClose: 'Sulje',
@@ -33,20 +33,32 @@
     `<section class="result-area list-only" aria-live="off"><p class="sizes" id="sizes"></p><ol class="groups" id="out"></ol></section></div>`;
 
   const $ = (id) => document.getElementById(id);
-  let who = 'nums', by = 'groups', done = false;
+  let who = 'nums', by = 'groups', done = false, asked = false;   // asked: the teacher has made a split (the first one is made by the page)
 
   function people() {
     if (who === 'nums') {
       const n = Math.max(0, Math.min(MAXN, parseInt($('n').value, 10) || 0));
       return Array.from({ length: n }, (_, i) => String(i + 1));
     }
-    return $('lines').value.split('\n').map((s) => s.trim()).filter(Boolean).slice(0, MAXN).map(shortName);
+    return distinct($('lines').value.split('\n').map((s) => s.trim()).filter(Boolean).slice(0, MAXN));
+  }
+  // two people never get the same label (the table map tells people apart by it): "Aino T" twice becomes "Aino Te" and "Aino Tu",
+  // and lines that are the same all the way are numbered
+  function distinct(lines) {
+    const names = lines.map((l) => shortName(l, 1));
+    const twice = (a) => a.filter((n) => a.indexOf(n) !== a.lastIndexOf(n));
+    for (let len = 2; len <= 40; len++) {
+      const same = new Set(twice(names)); if (!same.size) break;
+      names.forEach((n, i) => { if (same.has(n)) names[i] = shortName(lines[i], len); });
+    }
+    const used = new Set();
+    return names.map((n) => { let out = n; for (let k = 2; used.has(out); k++) out = `${n} (${k})`; used.add(out); return out; });
   }
   // "Aino Maria Virtanen" -> "Aino V" (first name and the initial of the last name), like Ruukkitaulu's names; one word stays
-  function shortName(line) {
+  function shortName(line, len) {
     if (!$('short').checked) return line;
     const w = line.split(/\s+/);
-    return w.length < 2 ? line : w[0] + ' ' + Array.from(w[w.length - 1])[0].toUpperCase();
+    return w.length < 2 ? line : w[0] + ' ' + Array.from(w[w.length - 1]).slice(0, len).map((c, i) => (i ? c : c.toUpperCase())).join('');
   }
   function doSplit() {
     const ppl = people(), msg = $('msg');
@@ -79,11 +91,12 @@
   $('w-list').addEventListener('click', () => { setWho('list'); $('lines').focus(); });
   $('b-groups').addEventListener('click', () => setBy('groups'));
   $('b-size').addEventListener('click', () => setBy('size'));
-  $('split').addEventListener('click', doSplit);
+  $('split').addEventListener('click', () => { asked = true; doSplit(); });
   $('short').addEventListener('change', () => { $('lc').textContent = f(T.listCount, { n: people().length }); });
   $('lines').addEventListener('input', () => { $('lc').textContent = f(T.listCount, { n: people().length }); });
-  mount.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); doSplit(); } });
+  mount.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); asked = true; doSplit(); } });
   big(mount, $('bigOpen'), $('bigClose'));
   doSplit();
-  window.LuokkaGroups = { people, mount, groups: () => [...document.querySelectorAll('#out > li')].map((li) => [...li.querySelectorAll('.chips li')].map((x) => x.textContent)) };
+  keepWork(() => asked || $('lines').value.trim() !== '');
+  window.LuokkaGroups = { people, who: () => who, mount, groups: () => [...document.querySelectorAll('#out > li')].map((li) => [...li.querySelectorAll('.chips li')].map((x) => x.textContent)) };
 })();
