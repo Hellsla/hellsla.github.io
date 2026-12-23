@@ -48,9 +48,9 @@ def tunnista():
 
 
 def carousel():
-    f = Fig("kal-ym-karuselli", 520, "Karuselli ylhäältä. Lapsi A istuu lähellä keskipistettä ja lapsi B kaksi kertaa niin "
+    f = Fig("kal-ym-karuselli", 520, width=720, label="Karuselli ylhäältä. Lapsi A istuu lähellä keskipistettä ja lapsi B kaksi kertaa niin "
             "kaukana samalla säteellä.", size=40)
-    cx, cy = 300, 260
+    cx, cy = 360, 260
     f.circle(cx, cy, 240, SAND_LIGHT, SAND, 4)
     f.circle(cx, cy, 110, "none", MUTED, 3)
     f.circle(cx, cy, 220, "none", MUTED, 3)
