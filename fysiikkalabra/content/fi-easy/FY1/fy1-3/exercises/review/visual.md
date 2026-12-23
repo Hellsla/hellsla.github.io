@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e5bcbd089c103054
+CONTENT-HASH: cfd733a51236801f
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json fy1-3-L1-10 — litre as \textsf{l} renders like the digit 1 ("150 l" reads as "1501") — write $\text{L}$ or the word litraa if the project convention allows.
-- [Minor] solutions.md fy1-3-L1-10 Mallivastaus — repeats the formula of Kaava; fine but could carry the estimate.
-- [Minor] solutions.md fy1-3-L1-10 Kysytty — still "Suuruusluokka tarkoittaa lähintä kymmenpotenssia", unlike the new task wording — align.
+- [Minor] exercises.json fy1-3-L3-06 — the new paragraph repeats the previous one ("neutriinot näyttivät kulkevan valoa nopeammin") — start with "Neutriinojen matka oli $730\,\text{km}$." (for pedagogy: it also states what a) and c) ask).
+- [Minor] solutions.md fy1-3-L1-10 Kysytty — "lähintä kymmenpotenssia" differs from the task's rule with $3$ — align.
+- [Minor] exercises.json fy1-3-L1-10 — litre "l" can read as the digit 1 — use $\text{L}$ or litraa if the convention allows.
 
 ## Checked
-- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy1-3-L1-10 (teacher-approved wording B 588).
-- Looked at: fi-easy-fy1-3-L1-10-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
+- Delta: fy1-3-L3-06 task text at 390 and 1280 px and the start of the opened solution at 1280 (own captures from preview/fi-easy/fy1-3.html): paragraphs, units and link render, no clipping.
+- fi-easy-fy1-3-L1-10-390.png.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

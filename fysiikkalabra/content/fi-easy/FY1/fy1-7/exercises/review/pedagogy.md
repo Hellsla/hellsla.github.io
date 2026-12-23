@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7474438f4b729b0f
+CONTENT-HASH: a023e933704b6d93
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json:143 (fy1-7-L1-10, correct option) — "Ilman tiheys on noin $1\,\text{kg/m}^3$" while the task gives $1{,}29$; write "$1{,}29\,\text{kg/m}^3 \approx 1\,\text{kg/m}^3$" or compute 180 · 1,29 ≈ 230 kg.
+- exercises.json:97 (oil and water, "vierekkäin" option): the feedback does not answer the "under ten percent" reason. Add "Pienikin tiheysero riittää."
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L1-10: 2,3·10^2 kg gives 10^2 kg; distractors consistent. Followable; no disclosure.
+- Delta review: three reworded distractors in the oil-and-water multiple choice.
+- Each now carries one nameable misconception (viscosity as density, small difference gives no layering, density depends on amount) with a reason like the correct option's.
+- Existing feedback still fits each option; correct answer unchanged; Finnish clear.

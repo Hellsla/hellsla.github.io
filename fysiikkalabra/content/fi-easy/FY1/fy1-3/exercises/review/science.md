@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e5bcbd089c103054
+CONTENT-HASH: cfd733a51236801f
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi-easy/FY1/fy1-3/exercises/exercises.json:113, solutions.md:301 and :309 (fy1-3-L1-10) — "litra vettä painaa noin 1 kg" uses the everyday verb for a mass; the task then asks for "massa". C at this level, but "litran vettä massa on noin $1\,\text{kg}$" keeps mass and weight apart before FY2.
-- exercises.json:137 (option $10^{4}$) — "ammeen tilavuudeksi oletetaan $10\,\text{m}^3$" states a wrong guess rather than a reasoning error; the earlier wording (litres confused with cubic metres) named the slip. Optional.
-- solutions.md:300 (fy1-3-L1-10, Kysytty) — still defines the order of magnitude as "lähin kymmenpotenssi", while the task now states the over-3 rule. The result is the same here, but the two definitions could be given in the same words (C).
+- content/fi-easy/FY1/fy1-3/exercises/solutions.md:300 (L1-10, Kysytty) — still says "lähintä kymmenpotenssia" while the task states the over-3 rule; same result here (C) — use the task's words.
+- content/fi-easy/FY1/fy1-3/exercises/exercises.json:113, solutions.md:301 and :309 (L1-10) — "painaa noin $1\,\text{kg}$" is the everyday verb for a mass (C) — "litran vettä massa on noin $1\,\text{kg}$".
+- content/fi-easy/FY1/fy1-3/exercises/exercises.json (L3-06) — the new paragraph now answers most of a) and the first question of c), so these parts test reading more than source use — a question for pedagogy; the physics is right.
 
 ## Checked
-- Scope: only the changed definition of the order of magnitude in fy1-3-L1-10 was reviewed (a power of ten; a factor over 3 takes the next larger one). The rest of the set was not reviewed again; older Polish items are carried over.
-- L1-10: m = 150 l · 1 kg/l = 1.5·10^2 kg, factor 1.5 < 3 → 10^2 kg, as keyed. Wrong options 1, 10 and 10^4 kg are exact powers. Extremes 100…250 kg stay 10^2.
-- The task's choices, feedback and its solution were read against the rule: no contradiction in any value or in the keyed answer.
+- Delta review: L1-10 (order-of-magnitude rule) and L3-06 (new source summary in the task), with their solutions.
+- L1-10 recomputed: $150\,\text{kg}$, factor 1.5 < 3 → $10^{2}\,\text{kg}$, as keyed; wrong options are exact powers; 100…250 kg stay $10^{2}$.
+- L3-06 new paragraph: $730\,\text{km}$, $20\,\text{cm}$ and under $10\,\text{ns}$ agree with the solution; a loose fibre connector in the timing and later speeds not above $c$ agree with model answer c).
+- L3-06 recomputed: $t = 2{,}435\,\text{ms}$, $\Delta t/t = 0{,}002464\,\%$, $c\,\Delta t = 18{,}0\,\text{m}$, equal to answers.py, exercises.json and the solution; $0{,}0025\,\%$ is inside the 3 % tolerance.
+- L3-06: the text does not name the kind of error, so the systematic/random question stays open; the solution's reasoning is right.
+- The source page itself was not opened; the paragraph was compared with the solution.
+- Hash the same at start and end.

@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e5bcbd089c103054
+CONTENT-HASH: cfd733a51236801f
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json fy1-3-L1-10, option 10^4 feedback — "ammeen tilavuudeksi oletetaan 10 m³" names the size slip only loosely; say "litroja ja kuutiometrejä sekoitetaan: 150 l on 0,150 m³, ei 10 m³".
-- The task asks for everyday knowledge (tub volume) with no hint; fine for an estimate, but "tavallinen kylpyamme" in the text would rule out a pool-sized picture.
-- Option 10^3 (1 m³ of water) is missing; it is the most natural slip (l → m³ by 1000). Consider swapping 10^4 for it.
+- exercises.json fy1-3-L3-06 text: the new summary paragraph answers much of a) (20 cm, under 10 ns) and c) (loose connector, later measurements) by copying. If a) and c) should ask for more than reading, ask instead e.g. "Vertaa 60 ns:n poikkeamaa ajan tarkkuuteen" in a).
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L1-10: 150 kg gives 10^2 kg. The definition now stands in its own sentences after "Valitse suuruusluokka", which is clearer. No disclosure.
+- Delta review: added Finnish summary of the English CERN source; it is task material, so it is not a disclosed solution. The student still has to justify systematic vs. random error, the surprise, b) and d).
+- Summary agrees with the model solution (730 km, 20 cm, 10 ns, fibre connector, later results).
+- Short sentences, readable for selkosuomi; data still needed for b) (60 ns) is in b).

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 740aee77ea0bd317
+CONTENT-HASH: 30dd07858ad09afc
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json fy1-2-L2-09 text — same processor context (3,2 GHz) as L2-01; consider a different one (e.g. a 2,4 GHz wifi radio). The task now gives $1\,\text{Hz}=1/\text{s}$ but not $1\,\text{GHz}=10^{9}\,\text{Hz}$; acceptable if the lesson teaches the prefix, otherwise add it.
-- Reason 4 feedback "noin 2,5 kertaa Kuun etäisyys" is correct now; the reason is a nameable slip (frequency number used as cycle count).
-- Option 10^-4 feedback: "Yksikköä ei muuteta metreiksi" would read better as "Tulos jää kilometreiksi, mutta se luetaan metreinä."
+- None.
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L2-09: 9,4·10^-2 m gives 10^-1 m; each distractor value also rounds to its stated option. Followable; no disclosure.
+- Delta review of fy1-2-L3-04: the text now gives the units of L, g and m, which the dimension analysis needs; solution consistent (a = 1/2, b = -1/2, c = 0, 2,00 s).
+- Two new opt-in hints are graded (write the units, then compare exponents); the second gives c = 0 but leaves a, b and T to the student.
+- Finnish is clear; level 3 still justified (derivation and ratio).
+- figures.json text change: teacher-approved, not re-judged.
