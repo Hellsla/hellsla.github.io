@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ee6eede508ba0b1f
+CONTENT-HASH: 356d639fdb5aeebf
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta: the losses sentence in the Järkevyys text is clear, and its direction is right (with losses the true c is smaller).
-- No task, answer or figure changed.
+- Delta (L1-09 Periaate): dropping "joten energia säilyy" loses no step; constant temperature, all heat to the change of state and the role of r are still explained.
+- The remaining sentence "Lämpö otetaan keittolevyltä." reads correctly and matches the task's question.

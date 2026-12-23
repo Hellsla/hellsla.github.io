@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 50916d77f03ddd03
+CONTENT-HASH: 94f829d48c3c04a2
 
 ## Blocking
+None.
 
 ## Polish
-- lessons/FY3/fy3-1/sim.js:112 — the 3 px floor gives a 1 kg weight the same arrow on the Moon, Mars and Earth (proportional lengths 0.24, 0.54 and 1.44 px), though `howto` (inquiry.json:112) tells the student to follow it. Ruler, bars and readout stay right, and experiment 2 (10 kg) is distorted only on the Moon (3 instead of 2.4 px). — Add to `howto` that the arrow is easiest to compare with large masses.
-- lesson.md:97 — the formula's label says "Maan pinnalla", but the lesson uses the same formula for the Moon, Mars and Jupiter. — "taivaankappaleen pinnalla".
-- lesson.md:84 — nowhere is it said that the force meter shows the weight when the body hangs at rest; the space-station caption shows a case where it would not. Every use here is at rest, so no claim is wrong. — Add "kun kappale riippuu paikallaan" once.
-- inquiry.json, check-c2 — the scale shows 1,5 kg for a bottle of water, and the options give this as the water's mass. — Say that the bottle's own mass is not counted.
+- lesson.md:97 — the formula's label says "Maan pinnalla", but the lesson uses the formula for the Moon, Mars and Jupiter too — "taivaankappaleen pinnalla".
 
 ## Checked
-- Simulation in the browser, four bodies with 1, 10 and 30 kg: G = mg, stretch = 190 px · G/750 N and arrow = 110 px · G/750 N in `simState`.
-- Ruler 0–750 N: the pointer reads 294 N (30 kg, Earth) and 744 N (30 kg, Jupiter); that arrow fits the canvas. Bars match their axis.
-- Experiments 1 and 2 isolate mass and body; the initial 10 kg and the suggested 10–30 kg fit the new slider range; the sim gives m, g and G.
-- Recomputed: predictions 98.1, 294 and 248 N; robot 1177.2 and 445.2 N; springs 9.0, 4.5 and 7.5 cm; calibration 3.5 N; flour 4.91 N; water 14.7 N; astronaut 130 and 785 N (780 with two figures).
-- Numeric tasks: siirto 72.7 N (mistakes 19.44, 117.72, 7.41); check-2 8.8 m/s² (0.114, 44.9).
-- Every choice item has exactly one correct option; the feedback's physics holds.
-- Graphs (F, x) and (m, G) are to scale by coordinates; force meter x and 2x, G and 2G on the blocks; backpack stretches about 1:6.
-- Mass, weight and interaction agree in theory, summary, model answers and exit ticket; the spring's proportionality has its condition; force as a cause of motion only points to FY4.
-- Hash unchanged at the end.
+- Delta review: read the packet, the changed `howto` and exp-1 `intro` with their neighbours, the formula section and most of sim.js. The rest of the lesson was not reread, and its unchanged exercises and checks were not recomputed.
+- The lesson was edited during this review: the packet's version said 70 N in `howto`, which was wrong; the version judged here says 20 N. That number is the only difference between the two (git diff), so the review was redone for it alone.
+- "Below 20 N not to scale" is right: only the 3 px floor (sim.js:112) breaks the proportion, at 3 · 750 N/110 = 20.5 N. Drawn lengths in the browser: 16.2 N → 3.00 px (floor), 22.3 N → 3.26 px, 37.1 N → 5.44 px, 98.1 N → 14.39 px, 744 N → 109.12 px; from 22.3 N up all 0.1467 px/N.
+- Simulation run on the built Finnish page (its sim.js is identical to the lesson's; the languages share it) at 12 settings, 1–30 kg on all four bodies: G = mg right at all of them.
+- "The bar height does not change": true; bars stay 14.4, 32.9, 87.0 and 220 px at every mass, because the scale is m · 24.8 m/s².
+- "Read the weight above the bar": each bar has its value above it (98.1 N at 10 kg on Earth in the capture).
+- exp-1 still locks the body, varies the mass and records G; 10, 20 and 30 kg lie on the slider.
+- Force meter figure's new alt text (G on the left, 2G on the right, twice as long) agrees with the figure. The other lesson.md change ("yksikköineen") is wording only.
+- Hash the same before and after writing this final version.

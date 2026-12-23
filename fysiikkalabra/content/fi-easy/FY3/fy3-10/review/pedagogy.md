@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 520bb360e1b564f0
+CONTENT-HASH: 14f0d1f0af8483b5
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:80 — Tutki holds weighing, comparison, inference, two experiments, a table, a calculation and a conclusion; heavy for one lesson — consider marking the constant calculation or the inference optional.
+None new.
 
 ## Checked
-- The prediction commits before evidence; exp-1 changes only N and can refute it.
-- Weighing and simulation data are labelled as example values; the conclusion asks which results rest on the model and which on weighing.
-- Figures follow their paragraphs and are legible at 390 px.
-- Balloon example staged, with unit conversions and a sanity check.
-- Check options use particle-model and Celsius-ratio misconceptions.
-- The opening question is answered only in theory and example.
+- Delta review: the packet's diff, previous report and the changed lines in lesson.md, not the whole chapter again.
+- "Kun käytetään tätä ainemäärää" (lesson.md:62) reads clearly and keeps the link to the mean amount.
+- "yksikköineen" (lesson.md:168) is correct.
+- "tarkkuutta" added twice (lesson.md:187): says correctly that the data limit precision, not the quantity.
+- New hero picture (top captures, 390 and 1280 px): legible, matches its aria-label, does not answer the opening question.
+- Other captures were not reopened; the packet says check_lesson.py has not been run for fi-easy.

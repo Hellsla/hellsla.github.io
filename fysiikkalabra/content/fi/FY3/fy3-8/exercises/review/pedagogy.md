@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0065bf6e94895144
+CONTENT-HASH: 0471c4206702f700
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY3/fy3-8/exercises/solutions.md:312 — "yhden kelvinin väli on 3,8 mm/K": an interval is a length — "yhtä kelviniä vastaa asteikolla 3,8 mm".
-- content/fi/FY3/fy3-8/exercises/solutions.md:258 — the check uses 10,4 m, below the stated minimum — use 10,42 m.
+None.
 
 ## Checked
-- Delta: L2-07 now states the rounding (tenth of a metre, upwards); answer 10,5 m and the Vastaus line agree.
-- L3-03 answer 457 with tolerance 0,02 still accepts the solution's 460 cm³.
-- L3-04 and the thermometer task: rewording followable; tolerance 0,02 accepts 76 mm.
-- NASA link spelling corrected.
+- Delta: only the NASA source link (sea-level to sea-leve). The odd spelling is right: requested today, sea-leve answers 200 and sea-level 404.
+- Task text, data, answer and unit unchanged in the diff.
+- Read the packet (diff, brief, previous report) only; no captures or other tasks re-read.

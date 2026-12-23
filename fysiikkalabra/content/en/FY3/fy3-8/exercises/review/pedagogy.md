@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: cfc5dbbdbd9b15d7
+CONTENT-HASH: 6717636076b545ec
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: rounding instructions and answer lines of the lower-limit tasks are clearer and consistent.
-- Petrol answer 457 cm³ with tolerance 0.02 also accepts the stated 460 cm³.
-- Thermometer task: tighter tolerance and wording fixes; scale-spacing explanation correct.
-- Source link spelling fixed (sea-level). Judged from the diff and files; captures not opened.
+- Delta: only the NASA source link (sea-level to sea-leve). The odd spelling is right: requested today, sea-leve answers 200 and sea-level 404.
+- Task text, data, answer and unit unchanged in the diff.
+- Read the packet (diff, brief, previous report) only; no captures or other tasks re-read.

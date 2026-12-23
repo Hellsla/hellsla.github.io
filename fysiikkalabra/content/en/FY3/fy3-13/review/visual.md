@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fd4a02bd5f12819e
+CONTENT-HASH: 471e9b53524445f0
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+
 
 ## Checked
-- stage-tutki-390-1…4 and contact-3: inquiry tasks, graphs, worked example layout.
-- The reworded hints, solutions and conclusion model are collapsed in the captures; judged from the diff.
+- top-390, intro-1280, fig-1-390, fig-4-390, stage-herata-390, stage-sovella-390-1, stage-tutki-390-3.
+- New learning goal and hook read well; hero picture clear.
+- Limit-line exercise is collapsed in the captures: its SVG is identical to the previous one apart from the alt text (compared by script); new alt text read in the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

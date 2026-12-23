@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 50916d77f03ddd03
+CONTENT-HASH: 94f829d48c3c04a2
 
 ## Blocking
 
 ## Polish
-- [Minor] lessons/FY3/fy3-1/sim.js, weight arrow at small G (own renders: Kuu 1 and 10 kg, Jupiter 1 kg) — the arrow is a flat red sliver inside the weight's upper edge; only "G" shows where it is. The previous Major is otherwise resolved (10 kg Maa visible, 30 kg clear, Jupiter fits) — a dark or white 1 px outline on the arrow would help, keeping the length proportional.
-- [Minor] sim.js, arrow origin — for science: the weight arrow starts near the upper right edge of the block, not at its centre (teacher's B 815 comment in the code); confirm this is acceptable as a force diagram.
-- [Minor] fy3-1-scene.webp — for science: the alt text says the extensions are to scale (1:6), but the unstretched spring length is not shown; check the drawn lengths support the claim.
+- [Minor] sim canvas, fy3-1-sim-390 — at small weights the red arrow is barely visible beside "G" — outline it, keeping the length honest.
 
 ## Checked
-- contact-1, -2, -3; sim-390, sim-1280; open-tarkista-1280-1, -2, -3 (reflowed calculation rows read well).
-- Scene picture (webp): Earth backpack now hangs free, both panels clear.
-- Own renders of the simulation at 390 and 1280: Kuu 1 and 10 kg, Maa 10 and 30 kg, Jupiter 1 and 30 kg. Ruler 0–700 N readable, dark pointer not mistaken for a force, arrows inside the canvas.
-- Delta only; motion frames: none exist.
+- Delta: sim-390, exp-exp-1-390-1 (new intro), stage-tutki-390-1, example-390-1.
+- Captures are stamped d62c7e1a3bf15876. The content changed during this review (b32de680df: howto limit 70 N to 20 N, the only fi change); that line is in the collapsed Käyttöohje, shown in no capture, and was judged from the diff. preview/fy3-1.html still says 70 N, so no recapture (no build). Contact sheets not opened.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

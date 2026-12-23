@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 6734a7fdd7292a97
+CONTENT-HASH: 5626efde793da640
 
 ## Blocking
-None.
 
 ## Polish
-- content/fi/FY3/fy3-14/review/shots/fy3-14-exp-koe-1-390-1.png — the readout "Lopputila: T = 0,0 °C, jäätä jäljellä 24,7 g" and the energy bars answer prediction 1 before Sekoita is pressed — show the final state only after mixing.
+- lessons/FY3/fy3-14/sim.js — the readout ("Lopputila: T = 0,0 °C, jäätä jäljellä 24,7 g") and bars answer prediction 1 before Sekoita is pressed — show the final state only after mixing.
+- content/fi/FY3/fy3-14/inquiry.json:95 (ennuste-2 feedback) — revealed at koe-2's second row, it states the 12.6 g that koe-2's numeric question asks; kept in Polish because it is only a subtraction of the two rows just recorded — replace that question with one the reveal does not answer (e.g. the heat used to warm the ice), or drop it.
+- content/fi/FY3/fy3-14/inquiry.json:81 (ennuste-2 prompt) — "In both experiments some ice is left" at 25 °C gives away that ice is left at 20 °C (prediction 1) — ask only for the difference.
+- content/fi/FY3/fy3-14/inquiry.json:326 — "yhtä suuri kuin jään sulaminen ja sulamisveden lämpeneminen" — "yhtä suuri kuin jään sulamiseen ja sulamisveden lämpenemiseen kuluva lämpö".
 
 ## Checked
-- Drink question comes first; prediction 1 is committed before the investigation and Koe 1 varies only water temperature.
-- Johtopäätös asks for the threshold and its energy argument.
-- Before-after, energy-bar and threshold graph figures are legible at 390 px and sit with their text; colour carries labels.
-- Simulation shows melting, remaining ice and Q bars clearly at 390 and 1280 px.
-- Four end states are listed before calculating; worked example is staged with a sense check.
-- Core checks test concepts with misconception distractors; exercise levels 7, 7, 5.
+- Fix confirmed: prediction 1's correct-option feedback no longer states 26.6 °C, so koe-1's question and the conclusion prompt are open.
+- Full packet of this language read: lesson.md, inquiry.json, exit ticket, sim-spec.
+- Contact sheets 1-4 of this language viewed; exercise-only sheets and single captures not opened.
+- No new preview run; reveal timing judged from test_inquiry.py and the previous round's preview.
+- Path, prerequisites, opening question, variable control, staged example, check distractors and exit ticket are sound.
+- Figures legible and beside their text; phone captures show nothing clipped that blocks use.
+- Core path fits one lesson (secondary items optional).
+- Exercises not judged (reviewed apart).

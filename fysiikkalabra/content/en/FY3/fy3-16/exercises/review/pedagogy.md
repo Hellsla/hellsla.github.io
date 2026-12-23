@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b22bf5aa6a9fe392
+CONTENT-HASH: bb79016734cd0018
 
 ## Blocking
 (none)
@@ -8,4 +8,5 @@ CONTENT-HASH: b22bf5aa6a9fe392
 (none)
 
 ## Checked
-- Delta: the reasonableness sentence about neglected losses is clearer and keeps the direction of the error.
+- Delta (L1-09 Principle): dropping "so energy is conserved" loses no step; constant temperature, all heat to the change of state and the role of r are still explained.
+- The remaining sentence "The heat is taken from the hob." reads correctly and matches the question.

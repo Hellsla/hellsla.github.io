@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: fd621d0ff8150f0b
+CONTENT-HASH: 24a1be395256e179
 
 ## Blocking
 
 ## Polish
-- content/en/FY3/fy3-14/inquiry.json (ennuste-1, correct-choice feedback) — states 26.6 °C, the answer to experiment 1's question — delete the last sentence.
-- content/en/FY3/fy3-14/inquiry.json (ennuste-2 prompt) — "In both experiments some ice is left" hints at prediction 1 — reword.
-- content/en/FY3/fy3-14/inquiry.json (hook question) — "why does not all the ice always melt?" — "why does all the ice not always melt?"
-- content/en/FY3/fy3-14/lesson.md (worked example) — 6.05 is shown and then rounded to 6.0 — write 6.046.
-- lessons/FY3/fy3-14/sim.js — decimal commas on the English page, while the lesson uses points.
+- lessons/FY3/fy3-14/sim.js — the readout ("Final state: T = 0,0 °C, ice left 24,7 g") and bars answer prediction 1 before Mix is pressed; the English page also shows decimal commas — show the final state only after mixing, with decimal points.
+- content/en/FY3/fy3-14/inquiry.json:99 (ennuste-2 feedback) — revealed at koe-2's second row, it states the 12.6 g that koe-2's numeric question asks; kept in Polish because it is only a subtraction of the two rows just recorded — replace that question with one the reveal does not answer (e.g. the heat used to warm the ice), or drop it.
+- content/en/FY3/fy3-14/inquiry.json:85 (ennuste-2 prompt) — "In both experiments some ice is left" at 25 °C gives away that ice is left at 20 °C (prediction 1) — ask only for the difference.
+- content/en/FY3/fy3-14/inquiry.json:20 — "why does not all the ice always melt?" — "why does all the ice not always melt?"
 
 ## Checked
-- Previous Blocking fixed: the states figure and its description use Q_w, m_w, Q_i and Q_i,warm, matching the text.
-- Path builds on fy3-6 and fy3-7 and answers both opening questions.
-- Predictions can be refuted; each experiment varies one quantity.
-- Worked example staged; transfer and checks give misconception feedback.
-- Figures sit by their paragraphs and are legible; simulation readable at 390 and 1280 px.
+- Fix confirmed: prediction 1's correct-option feedback no longer states 26.6 °C, so koe-1's question and the conclusion prompt are open.
+- Full packet of this language read: lesson.md, inquiry.json, exit ticket, sim-spec.
+- Contact sheets 1-3 of this language viewed; exercise-only sheets and single captures not opened.
+- No new preview run; reveal timing judged from test_inquiry.py and the previous round's preview.
+- Path, prerequisites, opening question, variable control, staged example, check distractors and exit ticket are sound.
+- Figures legible and beside their text; phone captures show nothing clipped that blocks use.
+- Core path fits one lesson (secondary items optional).
 - Exercises not judged (reviewed apart).

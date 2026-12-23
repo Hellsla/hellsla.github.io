@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: cf5ab8b3b57d5de5
+CONTENT-HASH: d51a88448bf98301
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: lähdelinkin kirjoitusvirhe korjattu (sea-level).
-- "Yhden kelvinin väli" on selkeämpi kuin "asteikon tiheys"; laskut ennallaan. Kuvakaappauksia ei avattu.
+- Delta: only the NASA source link (sea-level to sea-leve). The odd spelling is right: requested today, sea-leve answers 200 and sea-level 404.
+- Task text, data, answer and unit unchanged in the diff.
+- Read the packet (diff, brief, previous report) only; no captures or other tasks re-read.

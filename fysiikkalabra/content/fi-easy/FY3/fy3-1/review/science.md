@@ -1,24 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 70d244c03a1bdfe5
+CONTENT-HASH: 861e966bb618aa24
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:116 — the howto tells the student to follow the weight arrow, but at the 10 kg of exp-2 it is 2,4 px on Kuu (drawn at the 3 px floor, sim.js:112) and 5,4 px on Mars; under about 20 N the drawn length is not proportional — point the student to the pointer and the bars for the smallest weights.
-- lesson.md:89 — "Kuun vuorovaikutus on heikompi" names only one party of the interaction — "Kuun ja astronautin välinen vuorovaikutus on heikompi".
-- lesson.md:99 — "Juuri paino antaa sille kiihtyvyyden g" is correct and refers to FY4, but touches the slot's limit (force is not treated as the cause of a change of motion) — do not extend it.
-- lesson.md:14 — the aria-label says each body's weight G is an arrow, but the right-hand arrow is the pair's total weight 2G — "kappaleiden yhteinen paino 2G".
-- inquiry.json:417 — a check-3 criterion asks for G = mg, which the prompt does not name — add the formula to the prompt.
+- lesson.md:89 — "Kuun vuorovaikutus on heikompi" names one party only — "Kuun ja astronautin välinen vuorovaikutus" (repeated from the previous report).
 
 ## Checked
-- All inquiry, example, pause-box and exit-ticket numbers recomputed in one script: all agree.
-- Numeric tasks: 72,7 N and 8,8 m/s², mistake values (19,44; 117,72; 7,41; 0,114; 44,9), hints and solutions right; two significant figures justified.
-- Choice items: exactly one correct option each; distractors wrong, feedback physics and numbers right.
-- Simulation run on the built page (same sim.js) at 10, 20, 30 kg Maa, 10 kg Kuu and Jupiter, 1 kg Kuu, 30 kg Jupiter: G = mg; stretch, arrow and bars proportional to G; pointer agrees with the 750 N ruler; 744 N fits the scale and canvas.
-- exp-1 locks the body, exp-2 the mass; simState gives m, g and G; the suggested values lie in the 1–30 kg range and match the feedback of pred-1 and pred-2.
-- Graphs force-extension and weight-mass recomputed from the coordinates: to scale.
-- Forcemeter: x : 2x and G : 2G drawn 1 : 2; the scene's springs are compatible with 1 : 6 (unloaded length not shown).
-- Conditions stated: spring not overstretched, g at the surface, Jupiter's cloud tops, constant g in the model.
-- Mass, weight and force definitions agree across theory, summary, checks and exit ticket.
-- Scope: no vectors or Newton's laws used.
+- Delta review: read the packet, the changed `howto` and exp-1 `intro` with their neighbours, the formula section and most of sim.js. The rest of the lesson was not reread, and its unchanged exercises and checks were not recomputed.
+- The lesson was edited during this review: the packet's version said 70 N in `howto`, which was wrong; the version judged here says 20 N. That number is the only difference between the two (git diff), so the review was redone for it alone.
+- "Below 20 N not to scale" is right: only the 3 px floor (sim.js:112) breaks the proportion, at 3 · 750 N/110 = 20.5 N. Drawn lengths in the browser: 16.2 N → 3.00 px (floor), 22.3 N → 3.26 px, 37.1 N → 5.44 px, 98.1 N → 14.39 px, 744 N → 109.12 px; from 22.3 N up all 0.1467 px/N.
+- Simulation run on the built Finnish page (its sim.js is identical to the lesson's; the languages share it) at 12 settings, 1–30 kg on all four bodies: G = mg right at all of them.
+- "The bar height does not change": true; bars stay 14.4, 32.9, 87.0 and 220 px at every mass, because the scale is m · 24.8 m/s².
+- "Read the weight above the bar": each bar has its value above it (98.1 N at 10 kg on Earth in the capture).
+- exp-1 still locks the body, varies the mass and records G; 10, 20 and 30 kg lie on the slider.
+- Force meter figure's new alt text (G on the left, 2G on the right, twice as long) agrees with the figure. The other lesson.md change ("yksikköineen") is wording only.
+- Hash the same before and after writing this final version.

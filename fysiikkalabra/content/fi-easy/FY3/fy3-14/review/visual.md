@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0d7cff64468e3cb2
+CONTENT-HASH: 74c7ce7c9c11bcc6
 
 ## Blocking
 
 ## Polish
+- [Minor] fig-4-390 (states figure) — footnote "kun jää on kylmä (alin: myös paljon)" is a cryptic fragment in plain Finnish — "Alimpaan tarvitaan lisäksi paljon jäätä."
 
 ## Checked
-- Delta: open-tarkista-1280-1, theory-1280-3, stage-selita-390-4, fig-2-390, fig-3-390, sim-390, sim-t100-1280.
-- Uusi tehtävänanto, kuvat, simulaatio ja Sekoita-painike ehjät.
-- Siirto-tehtävän ratkaisu ja Tiivistelmän kohta eivät näy avattuina; arvioitu diffistä. aria-label luettu diffistä.
+- Delta: sim-390, sim-t50-390, sim-t100-390, sim-1280, sim-t100-1280, fig-1..5-390, theory-1280-2, -3.
+- New answer feedbacks and model wording read from the diff.
+- A prediction feedback was shortened during this review (read from git diff); captures predate it.
+- Contact sheets were not opened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

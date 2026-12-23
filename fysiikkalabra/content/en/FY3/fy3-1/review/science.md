@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: ebc9306d432a7034
+CONTENT-HASH: 0bb1f00c2b501591
 
 ## Blocking
 None.
 
 ## Polish
-1. lessons/FY3/fy3-1/sim.js:112 — the 3 px arrow floor still acts at the smallest weights: all of 1 kg on the Moon, Mars and Earth draw the same 3 px arrow, and at 10 kg on the Moon (proportional 2.4 px) it looks like a flat dash. Experiment 2 at 10 kg otherwise reads correctly (14.4 px Earth, 36.4 px Jupiter) — say in `howto` that the very smallest arrows have a minimum length.
-2. content/en/FY3/fy3-1/inquiry.json:107 — "a force meter measures it regardless of what is under the meter" holds when the meter is held at rest (the Cupola photo shows the free-fall case) — add "as long as the meter is held still".
-3. content/en/FY3/fy3-1/inquiry.json:117 — "at the surface of the celestial body": the simulation draws ground on Jupiter, while the lesson says the value is for the cloud tops — repeat that here.
-4. lessons/FY3/fy3-1/sim.js:112 — the weight arrow is at the right-hand edge of the weight, not on its centre line — centre it if the mass label allows.
+- inquiry.json:107 — "a force meter measures it regardless of what is under the meter" holds when the meter is held still — add that (repeated from the previous report).
 
 ## Checked
-- Recomputed: worked example 1177.2 N and 445.2 N; 70 kg → 687 N; ratios 0.165 and 0.378; self-check 9.0 cm; exit ticket 7.5 cm, 129.6 N, 784.8 N.
-- Inquiry: 4.5 cm; 98.1, 294.3 and 248 N; 3.5 N; 4.91 N; 72.67 N; 14.7 N; 8.8 m/s²; every mistake value (19.44, 117.72, 7.41, 0.114, 44.9) comes from the error its feedback names.
-- Each choice item has exactly one correct option; distractors are wrong and their feedback is right.
-- Both graphs are to scale: points and line ends recomputed from the coordinates.
-- Force meter figure: extensions x and 2x, arrows G and 2G in the ratio 1 : 2. The backpack picture fits a 1 : 6 extension for a plausible unloaded length.
-- Simulation run on the English preview at seven settings (1–30 kg, all four bodies): g and G right; stretch and arrow in simState proportional to G; bars proportional to g; no page errors.
-- New 750 N scale: the largest weight, 744 N, stays on the ruler and its 109 px arrow fits the canvas; pointer reads 294 N and 744 N correctly.
-- Experiments: each locks the other parameter, and simState gives the measured keys; the masses the text names are within 1–30 kg.
-- Scope: G = mg and force as a measure of interaction only; Newton's second law is deferred to FY4.
+- Delta review: read the packet, the changed `howto` and exp-1 `intro` with their neighbours, the formula section and most of sim.js. The rest of the lesson was not reread, and its unchanged exercises and checks were not recomputed.
+- The lesson was edited during this review: the packet's version said 70 N in `howto`, which was wrong; the version judged here says 20 N. That number is the only difference between the two (git diff), so the review was redone for it alone.
+- "Below 20 N not to scale" is right: only the 3 px floor (sim.js:112) breaks the proportion, at 3 · 750 N/110 = 20.5 N. Drawn lengths in the browser: 16.2 N → 3.00 px (floor), 22.3 N → 3.26 px, 37.1 N → 5.44 px, 98.1 N → 14.39 px, 744 N → 109.12 px; from 22.3 N up all 0.1467 px/N.
+- Simulation run on the built Finnish page (its sim.js is identical to the lesson's; the languages share it) at 12 settings, 1–30 kg on all four bodies: G = mg right at all of them.
+- "The bar height does not change": true; bars stay 14.4, 32.9, 87.0 and 220 px at every mass, because the scale is m · 24.8 m/s².
+- "Read the weight above the bar": each bar has its value above it (98.1 N at 10 kg on Earth in the capture).
+- exp-1 still locks the body, varies the mass and records G; 10, 20 and 30 kg lie on the slider.
+- Force meter figure's new alt text (G on the left, 2G on the right, twice as long) agrees with the figure.
+- Hash the same before and after writing this final version.
