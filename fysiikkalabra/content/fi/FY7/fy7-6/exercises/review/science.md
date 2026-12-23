@@ -1,17 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: b84b4be25a1a3d4b
+VERDICT: PASS
+CONTENT-HASH: 133cf60014ded8b5
 
 ## Blocking
-- B — solutions.md:109 (fy7-6-L2-04, Järkevyys) — "ja lisäksi pyörrevirtajarrun voima pienenee" is stated without a condition for a train at 250 km/h. The force falls with the speed only below the critical speed; a fast train's rail brake can be above it, where the force stays nearly constant or even grows as the train slows. The lesson now carries the condition "tavallisilla vauhdeilla"; the solution does not. — End the sentence at "$P = F v$", or write "ja pienillä vauhdeilla myös pyörrevirtajarrun voima pienenee".
 
 ## Polish
 
 ## Checked
-- Delta review: only the diff was judged; the rest stands as approved earlier. Hash identical at start and end.
-- Every new `mistakes` value recomputed from the task text with my own formulas, beside the correct answer: all 11 agree, each arises from the error its feedback names, and none falls in the accepted range.
-- L1-03: 57,6 kJ is $\tfrac12 m (v_1 - v_2)^2$ and 108,9 kJ the initial kinetic energy; correct 100,8 kJ.
-- L3-01: one drop 0,00145 K, fifty drops 0,0727 K.
-- L2-04 answer 4,17 MW is right; the finding concerns only the reasonableness check.
-- Time-voltage data task: 0,40 s to 0,10 s is a quarter, and the voltage grows 3,8-fold, "noin nelinkertaiseksi".
-- Core-plate solution: at constant volume and resistivity $P \propto E^2$ and $E \propto d$, so $P \propto d^2$. The new mechanism is right and replaces the constant-resistance claim.
-- lessons/FY7/fy7-6/answers.py runs with its asserts passing.
+- Delta review: only the diff and what it touches were judged. Hash identical at the start and the end.
+- L2-04: the claim that the braking force also falls is gone. "The power falls as the speed falls: P = Fv" holds for an eddy-current brake below and above its critical speed. The answer 4.17 MW is right (hundreds of heaters of 6-10 kW).
+- L2-02, value 0.001: 0.015 V / 15 ohm = 0.001 A, so "you used the voltage of one turn only" now names the right error.
+- All 11 `mistakes` values in 9 tasks recomputed in one script from the task text: each is the result of the error its feedback names, and none is within the tolerance of the right answer. The 9 answers agree within 1.5 %.
+- L2-07: the time falls to a quarter (0.40 s to 0.10 s), the voltage grows 3.8-fold; products 0.102-0.108 Wb, flux change 0.349 mWb.
+- L3-05: at the same volume, resistivity and alternating field, P is proportional to E^2 and E to d, so P is proportional to d^2; the task states the conditions. k = 1.201 W/mm^2, P = 0.147 W, ratio 8.2.
+- The Blocking item of the previous report (L2-04) is corrected.
+- `lessons/FY7/fy7-6/answers.py` runs with its asserts passing.

@@ -335,7 +335,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 17.32, "feedback": "Mikä jännite on alussa, kun käämi on kohtisuorassa kenttää vastaan? Valitse funktio sen mukaan."}
+        {"value": 17.32, "feedback": "Mikä jännite on alussa ($t = 0$), kun käämi on kohtisuorassa kenttää vastaan? Valitse funktio sen mukaan."}
       ]
     },
     {

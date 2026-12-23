@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 717a9c39ae038357
+CONTENT-HASH: 574c3b0fd8089813
 
 ## Blocking
 
 ## Polish
-- exercises.json:149 (L2-02, value 0.001) — the value is the current that the voltage of one turn would give, not a voltage — write "You used the voltage of one turn only".
-- solutions.md:119 (L2-04) — the braking force becomes smaller with decreasing speed "at ordinary speeds", as the lesson now says — add the same words (C).
 
 ## Checked
-- Every new `mistakes` value recomputed in one script with my own formulas from the task text: each one is the result of the error its feedback names, and none lies within the tolerance of the right answer. The answers themselves were recomputed too and agree. (9 tasks, 11 values.)
-- L2-04: 4.17 MW equals some hundreds of sauna heaters of 6–10 kW; $P = Fv$ falls with the speed.
-- L2-07: the time shortens to a quarter (0.40 to 0.10 s), the voltage grows 3.8-fold; the products 0.102–0.108 Wb agree.
-- L3-05: with constant volume, resistivity and alternating field, the induced electric field is proportional to $d$ and the power to its square, so $P \propto d^2$. The new reason is right and replaces the "same resistance" argument, which was not; the task states the conditions (thin sheets, same volume and field).
-- The subscript and SUM/AVG changes alter no formula.
-- Hash identical at the start and the end.
+- Delta review: only the diff and what it touches were judged. Hash identical at the start and the end.
+- L2-04: the claim that the braking force also falls is gone. "The power falls as the speed falls: P = Fv" holds for an eddy-current brake below and above its critical speed. The answer 4.17 MW is right (hundreds of heaters of 6-10 kW).
+- L2-02, value 0.001: 0.015 V / 15 ohm = 0.001 A, so "you used the voltage of one turn only" now names the right error.
+- All 11 `mistakes` values in 9 tasks recomputed in one script from the task text: each is the result of the error its feedback names, and none is within the tolerance of the right answer. The 9 answers agree within 1.5 %.
+- Both Polish items of the previous report are settled.
