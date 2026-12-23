@@ -19,8 +19,8 @@ def title():
     body = art[art.index(">") + 1:art.rindex("</svg>")]
     again = re.sub(r'(id="|url\(#|href="#)', r'\1b-', body)   # the second copy gets ids of its own
     return (f'<svg data-style="house" viewBox="0 0 600 615" role="img" {label}><rect width="600" height="615" fill="#f6f1e6"/>'
-            f'<svg x="0" y="10" width="600" height="232" viewBox="0 150 764 300">{body}</svg>'
-            f'<svg x="120" y="245" width="360" height="360" viewBox="796 108 384 384">{again}</svg></svg>')
+            f'<svg x="0" y="10" width="600" height="232" viewBox="6 150 762 300">{body}</svg>'
+            f'<svg x="120" y="245" width="360" height="360" viewBox="788 106 388 388">{again}</svg></svg>')
 
 
 def cycle():
