@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f56bf6e35ec278fb
+CONTENT-HASH: a3e8189a728b7497
 
 ## Blocking
 (none)
@@ -11,6 +11,7 @@ CONTENT-HASH: f56bf6e35ec278fb
 - [Minor] for science: solutions.md 5 a and 5 b use different ranges for visible light — use one.
 
 ## Checked
+- Delta after the merge: the only change since the previous full review is one rubric row of task fy8-k4 (tasks.json): the inequality is now two formulas, split before ">". Checked that row in the built page with details open at 360, 390 and 1280 px: no overflow, full-size maths, clean break, no KaTeX errors. Everything else rests on the previous full review:
 - Own captures of preview/fi-easy/FY8-koe.html with details open: whole page as a contact overview at 1280 px; question 1 b read at full size.
 - Graphs "fy8-k2-lines" and ln R as element captures at 360 px (same drawings as fi, where all were opened).
 - Simplified text of tasks.json and solutions.md read as source (formulas stripped): short, natural sentences. No KaTeX errors.
