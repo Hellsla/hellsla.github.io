@@ -1225,6 +1225,8 @@ ol.parts>li{display:grid;grid-template-columns:1.8rem minmax(0,1fr) auto;gap:.2r
 ol.parts>li>.hints{min-width:0;grid-column:2/-1;display:flex;flex-wrap:wrap;gap:0 1.2rem;margin:.1rem 0 0}   /* a part's hints under its text, closed ones on one row (work queue 11c) */
 @media (max-width:600px){ol.parts>li>.hints details>div{margin-left:0}}   /* the box fills its column; the 1.2rem of .hints details>div (line 910) overrode the phone rule above it (11c PR 2, 390 px) */
 ol.parts>li>form.long-check{grid-column:2/-1;min-width:0;margin:.2rem 0 0}   /* a calculation part's field under its text and hints, the whole width of the text column (work queue 26a) */
+ol.parts>li>.task-fig{grid-column:2/-1;min-width:0}   /* a part's figure under its text, not in the narrow letter column (25 px wide without this; test_part_figure.py) */
+@media (max-width:600px){ol.parts>li>.task-fig{grid-column:1/-1;margin-inline:-.25rem}}   /* on a phone the whole row and .25rem into the card's padding: at 360 px at least 300 px wide */
 ol.parts>li>.hints details{margin:0;min-width:0;max-width:100%}ol.parts>li>.hints details[open]{flex:1 1 100%}ol.parts>li>.hints summary{display:inline-flex;align-items:center;min-height:40px;cursor:pointer}
 .part-id{font-weight:700}.pts{font:600 var(--fs-small) var(--sans);color:var(--ink-2);white-space:nowrap}
 details.reveal{margin:1rem 0 0;border-top:1px solid var(--line)}
