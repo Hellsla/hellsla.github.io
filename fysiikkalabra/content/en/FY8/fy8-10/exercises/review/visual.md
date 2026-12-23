@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 62fdaec3a4624aa0
+CONTENT-HASH: d2c7eb4cdba6f082
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] solutions.md, 10-14 (L2-05) Substitution — for science: uranium-238 shows $\Delta m = 1.934202\,\text{u}$, but the new table mass $238.050787\,\text{u}$ gives $1.934203\,\text{u}$ ($E_\text{B}$ and $\tfrac{E_\text{B}}{A}$ unchanged) — correct the last digit.
+- [Minor] 10-23 Reasonableness (unchanged text) — a boxed formula sits between "(" and ")." and breaks the sentence — keep the short product inline.
 
 ## Checked
-- Delta: changed task texts, options and solutions captured at 390 px from the built en page with every level and solution open (scratchpad snip-ex10-en); no KaTeX errors, page width 390.
-- Lines inside display equations read in the captured solution blocks where shown; no full-page recapture of unchanged exercises.
+- Own captures of the built en page, tasks 10-14 (L2-05) and 10-23 (L3-04) with answer and solution open, at 390 and 1280 px (scratchpad vis-ex10/cols-en-*).
+- Changed values (238.050787; 235.043928; 3.90300·10⁻²⁵; 0.186022) render in tables and equation rows; no KaTeX errors, page width 390/1280, tables and rows fit.
+- Delta only; other tasks not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5
