@@ -93,7 +93,7 @@
 **Periaate:** Teräs on ferromagneettinen. Sen atomidipolit muodostavat alkeisalueita. Magnetoimattomassa kappaleessa alkeisalueiden suunnat vaihtelevat. Ulkoinen kenttä järjestää alkeisalueet, ja teräksessä järjestys säilyy osittain myös kentän poistuttua. Riittävän korkeassa lämpötilassa atomien lämpöliike rikkoo atomidipolien järjestyksen.
 **Mallivastaus:** Aluksi liittimen alkeisalueet osoittavat eri suuntiin, ja niiden vaikutukset kumoavat toisensa. Vedä magneetin napaa liitintä pitkin aina samaan suuntaan. Silloin magneetin kenttä kääntää alkeisalueita ja kasvattaa niitä, joiden suunta on kentän suuntainen. Teräksessä moni alkeisalue jää järjestykseen, kun magneetti viedään pois.
 
-Siksi liittimestä tulee kestomagneetti, jolla on oma pohjoisnapa ja etelänapa. Se magnetoi nastat ja vetää niitä. Kuumenna liitin riittävän kuumaksi (raudan Curie-lämpötila on noin $770\,{}^\circ\text{C}$). Silloin atomien lämpöliike sekoittaa atomidipolien järjestyksen, ja alkeisalueet katoavat. Jäähtyessä alkeisalueet syntyvät uudelleen mutta satunnaisiin suuntiin. Siksi liitin ei enää ole magneetti.
+Siksi liittimestä tulee kestomagneetti, jolla on oma pohjoisnapa ja etelänapa. Se magnetoi nastat ja vetää niitä. Sitten liitin kuumennetaan riittävän kuumaksi (raudan Curie-lämpötila on noin $770\,{}^\circ\text{C}$). Silloin atomien lämpöliike sekoittaa atomidipolien järjestyksen, ja alkeisalueet katoavat. Jäähtyessä alkeisalueet syntyvät uudelleen mutta satunnaisiin suuntiin. Siksi liitin ei enää ole magneetti.
 
 ## fy7-1-L3-03
 **Annettu:** Helsinki $B_1 = 53\,\mu\text{T}$ ja $I_1 = 74^\circ$, Longyearbyen $B_2 = 55\,\mu\text{T}$ ja $I_2 = 82{,}5^\circ$ vaakatason alapuolelle
