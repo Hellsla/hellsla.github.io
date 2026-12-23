@@ -1,0 +1,177 @@
+{
+  "title": "Satelliitit ja planeetat ympyräradalla",
+  "calc": {"v_km": "sqrt(6.674e-11*5.97e24/(6.371e6+420e3))/1000", "r6": "(6.371e6+420e3)/1e6", "gm14": "6.674e-11*5.97e24/1e14", "titan_M": "4*pi**2*1.222e9**3/(6.674e-11*(15.95*86400)**2)/1e26", "titan_T": "15.95*86400/1e6"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY5 · luku 6", "fig": "kalvo/title",
+     "keys": ["Gravitaatio on satelliitin **ainoa voima**", "Ratanopeus $v$ ja kiertoaika $T$", "**Painottomuus**"],
+     "notes": "Paljasta nuolet yksi kerrallaan: nopeus, voima, kiihtyvyys. Kysy joka kerta ensin, mihin suuntaan nuoli osoittaa."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Hieman liian pieni nopeus. Mitä satelliitille tapahtuu?", "box": "Ennusta",
+     "left": [
+       {"p": "Satelliitti lähtee vaakasuoraan $400\\,\\text{km}$:n korkeudelta hitaammin kuin ympyrärata vaatisi.", "f": false},
+       {"options": [{"fig": "fy5-6/opt-path-down"}, {"fig": "fy5-6/opt-path-small"}, {"fig": "fy5-6/opt-path-ellipse", "right": true}, {"fig": "fy5-6/opt-path-still"}], "crop": "50 40 300 300", "f": false},
+       {"p": "**C:** rata kaartuu jyrkemmin kuin ympyrä. Satelliitti laskeutuu ja palaa lähtökorkeudelle tai osuu Maahan."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testataan seuraavalla kalvolla."},
+
+    {"type": "kokeile", "id": "laukaise", "poster": "fy5-6/cannon",
+     "notes": "Kysy ensin: millä nopeudella rata on ympyrä? Korkeus $400\\,\\text{km}$. Muuta lähtönopeutta pienin askelin ja vertaa radan alinta ja ylintä korkeutta."},
+
+    {"type": "muistiinpano", "id": "satelliitti", "title": "Satelliitti ympyräradalla", "cols": "c46",
+     "left": [
+       {"p": "**Satelliitti** kiertää toista kappaletta gravitaation varassa. Sen rata on **kiertorata**.", "f": false},
+       {"p": "Ainoa voima on gravitaatiovoima, joten se on **kokonaisvoima**."},
+       {"math": "\\qf{\\Sigma\\overline{F}} = m\\,\\qa{\\overline{a}_\\text{n}}", "main": true},
+       {"p": "$\\qf{\\overline{F}}$ on kohtisuorassa nopeuteen nähden: **vauhti** pysyy, **suunta** muuttuu."}
+     ],
+     "right": [
+       {"fig": "kalvo/orbit", "f": false},
+       {"p": "Kuva ei ole mittakaavassa.", "f": false}
+     ]},
+
+    {"type": "pohdi", "id": "putoaa", "title": "Satelliitti putoaa koko ajan. Miksi se ei osu Maahan?", "cols": "c46",
+     "left": [
+       {"p": "Ilman gravitaatiota satelliitti jatkaisi suoraan radan tangentin suuntaan.", "f": false},
+       {"p": "Gravitaatio taivuttaa rataa. Sopivalla vauhdilla rata kaartuu samaa tahtia kuin Maan pinta sen alla."},
+       {"p": "Silloin etäisyys Maan keskipisteestä pysyy samana: rata on **ympyrä**."}
+     ],
+     "right": [
+       {"fig": "fy5-6/cannon", "crop": "84 30 506 345", "f": false},
+       {"p": "Kuva ei ole mittakaavassa.", "f": false}
+     ]},
+
+    {"type": "ennusta", "id": "massa", "title": "Kumman pitää liikkua nopeammin?", "cols": "c46", "box": "Ennusta",
+     "left": [
+       {"p": "Kuutiosatelliitti ($1\\,\\text{kg}$) ja avaruusasema ($420\\,000\\,\\text{kg}$) kiertävät ympyrärataa samalla korkeudella. Kumman pitää liikkua nopeammin?", "f": false},
+       {"p": "**Ei kummankaan:** nopeus on sama."},
+       {"p": "Raskaampaan vaikuttaa suurempi gravitaatiovoima, mutta se tarvitsee myös suuremman voiman kääntyäkseen."}
+     ],
+     "right": [
+       {"fig": "kalvo/mass", "f": false},
+       {"p": "Kuva ei ole mittakaavassa.", "f": false}
+     ],
+     "notes": "Jokainen päättää ja perustelee ennen paljastusta. Seuraavalla kalvolla massa supistuu pois yhtälöstä."},
+
+    {"type": "muistiinpano", "id": "ratanopeus", "title": "Ratanopeus ja kiertoaika", "cols": "c64",
+     "left": [
+       {"p": "Gravitaatiovoima on ympyräliikkeen kokonaisvoima:", "f": false},
+       {"math": "\\qf{\\gamma \\frac{Mm}{r^2}} = \\frac{m\\qv{v}^2}{r}", "f": "a"},
+       {"math": "\\qv{v} = \\sqrt{\\frac{\\gamma M}{r}}, \\qquad T = \\frac{2\\pi r}{\\qv{v}}", "main": true, "f": "b"},
+       {"symbols": [["$M$", "keskuskappaleen massa"], ["$r = R + h$", "radan säde keskipisteestä"], ["$\\gamma$", "$6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$"]], "f": "b"},
+       {"p": "Satelliitin massa $m$ **supistuu pois**.", "f": "c"}
+     ],
+     "right": [
+       {"fig": "kalvo/radius", "f": false},
+       {"p": "Kuva ei ole mittakaavassa.", "f": false}
+     ],
+     "notes": "Korosta: kaavaan sijoitetaan $r = R + h$, ei korkeutta $h$."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Kansainvälinen avaruusasema ISS", "box": "Esimerkki 1", "cols": "c64",
+     "left": [
+       {"p": "ISS kiertää Maata lähes ympyrärataa noin $420\\,\\text{km}$:n korkeudella.", "f": false},
+       {"p": "Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja säde $6371\\,\\text{km}$.", "f": false},
+       {"p": "**a)** Laske aseman ratanopeus.", "f": false},
+       {"p": "**b)** Laske aseman kiertoaika.", "f": false}
+     ],
+     "right": [
+       {"fig": "kalvo/iss", "f": false},
+       {"p": "Kuva ei ole mittakaavassa.", "f": false}
+     ]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: ISS", "box": "Ratkaisu 1", "cols": "c64", "pen": true,
+     "left": [
+       {"p": "$r = R + h = 6371\\,\\text{km} + 420\\,\\text{km} = {n:r6:4} \\cdot 10^{6}\\,\\text{m}$", "f": false},
+       {"h": "a) Gravitaatiovoima on kokonaisvoima"},
+       {"math": "\\qf{\\gamma \\frac{Mm}{r^2}} = \\frac{m\\qv{v}^2}{r} \\;\\Rightarrow\\; \\qv{v} = \\sqrt{\\frac{\\gamma M}{r}}"},
+       {"math": "\\qv{v} = \\sqrt{\\frac{{n:gm14:4} \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2}{{n:r6:4} \\cdot 10^{6}\\,\\text{m}}} \\approx {n:ex-v:4}\\,\\text{m/s}"},
+       {"h": "b) Yhdellä kierroksella kuljetaan $2\\pi r$"},
+       {"math": "T = \\frac{2\\pi r}{\\qv{v}} = \\frac{2\\pi \\cdot {n:r6:4} \\cdot 10^{6}\\,\\text{m}}{{n:ex-v:4}\\,\\text{m/s}} \\approx {n:ex-T-s:3}\\,\\text{s}"},
+       {"answer": "$\\qv{v} \\approx {n:v_km:3}\\,\\text{km/s}$ ja $T \\approx {n:ex-T-min:3}\\,\\text{min}$"}
+     ],
+     "right": [
+       {"fig": "kalvo/iss", "f": false},
+       {"p": "Kuva ei ole mittakaavassa.", "f": false}
+     ],
+     "notes": "Järkevyys: NASAn mukaan ISS kiertää Maan noin $92{,}9\\,\\text{min}$:ssa. Aivan maanpinnan tasolla nopeus olisi noin $7{,}9\\,\\text{km/s}$."},
+
+    {"type": "tilanne", "id": "kauempana", "title": "Kauempana kiertävä on hitaampi", "cols": "c46",
+     "left": [
+       {"p": "Mitä suurempi radan säde $r$, sitä **pienempi ratanopeus** $\\qv{v}$.", "f": false},
+       {"p": "Rata on pidempi ja vauhti pienempi, joten kiertoaika kasvaa nopeasti."},
+       {"p": "ISS kiertää Maan noin puolessatoista tunnissa, Kuu noin $27\\,\\text{d}$:ssä."}
+     ],
+     "right": [
+       {"fig": "kalvo/vr", "crop": "20 20 590 340", "f": false}
+     ]},
+
+    {"type": "tilanne", "id": "geo", "title": "Geostationaarinen rata", "cols": "c46",
+     "left": [
+       {"p": "Satelliitti kiertää **päiväntasaajan** yläpuolella samaan suuntaan kuin Maa pyörii.", "f": false},
+       {"p": "Kiertoaika on Maan pyörähdysaika $23\\,\\text{h}\\;56\\,\\text{min}$."},
+       {"p": "Siksi se näyttää pysyvän taivaalla paikallaan."},
+       {"p": "Kaikilla sama korkeus, noin $35\\,800\\,\\text{km}$."}
+     ],
+     "right": [
+       {"fig": "kalvo/geo", "f": false},
+       {"p": "Kuva ei ole mittakaavassa.", "f": false}
+     ]},
+
+    {"type": "pohdi", "id": "leijuu", "title": "Miksi astronautti leijuu ISS:llä?", "cols": "c46",
+     "left": [
+       {"p": "$420\\,\\text{km}$:n korkeudella $\\qa{g} \\approx {n:g-iss:2}\\,\\text{m/s}^2$, noin $88\\,\\%$ maanpinnan arvosta.", "f": false},
+       {"p": "Gravitaatio siis vaikuttaa. Miksi vaaka näyttäisi silti nollaa?", "f": false},
+       {"p": "Asema ja astronautti **putoavat vapaasti** samalla kiihtyvyydellä."}
+     ],
+     "right": [
+       {"img": "pics/fy5/iss-from-soyuz.webp", "alt": "Kansainvälinen avaruusasema aurinkopaneeleineen, alla Maan pilvinen pinta.", "f": false}
+     ]},
+
+    {"type": "muistiinpano", "id": "painottomuus", "title": "Painottomuus", "cols": "c46",
+     "left": [
+       {"p": "**Painottomuus** on tuettomuutta ja yhteistä vapaata putoamista.", "f": false},
+       {"p": "Vaikuttaa vain gravitaatio, ja kappale putoaa samalla kiihtyvyydellä kuin ympäristönsä."},
+       {"math": "N = 0", "main": true},
+       {"p": "Tukivoima on nolla, vaikka **paino vaikuttaa** koko ajan."},
+       {"p": "Kuvassa $70\\,\\text{kg}$:n astronautti: paino $\\qf{F}$ on maanpinnalla ${n:G-70-surface:3}\\,\\text{N}$ ja asemalla ${n:G-70-iss:3}\\,\\text{N}$."}
+     ],
+     "right": [
+       {"fig": "kalvo/paino", "crop": "50 6 530 366", "f": false}
+     ]},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Paljonko Saturnus painaa?", "box": "Esimerkki 2", "cols": "c64",
+     "left": [
+       {"p": "Titan-kuu kiertää Saturnusta lähes ympyrärataa, jonka säde on $1{,}222 \\cdot 10^{9}\\,\\text{m}$.", "f": false},
+       {"p": "Yksi kierros kestää $15{,}95\\,\\text{d}$.", "f": false},
+       {"p": "Laske Saturnuksen massa.", "f": false}
+     ],
+     "right": [
+       {"fig": "kalvo/titan", "f": false},
+       {"p": "Kuva ei ole mittakaavassa.", "f": false}
+     ]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: Saturnuksen massa", "box": "Ratkaisu 2", "cols": "c64",
+     "left": [
+       {"p": "$T = 15{,}95 \\cdot 86\\,400\\,\\text{s} = {n:titan_T:4} \\cdot 10^{6}\\,\\text{s}$", "f": false},
+       {"math": "\\qf{\\gamma \\frac{Mm}{r^2}} = \\frac{m\\qv{v}^2}{r}, \\quad \\qv{v} = \\frac{2\\pi r}{T}"},
+       {"math": "M = \\frac{4\\pi^2 r^3}{\\gamma T^2}", "main": true},
+       {"math": "M = \\frac{4\\pi^2 \\cdot (1{,}222 \\cdot 10^{9}\\,\\text{m})^3}{6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2} \\cdot ({n:titan_T:4} \\cdot 10^{6}\\,\\text{s})^2}"},
+       {"answer": "$M \\approx {n:titan_M:3} \\cdot 10^{26}\\,\\text{kg}$"}
+     ],
+     "right": [
+       {"fig": "kalvo/titan", "f": false},
+       {"p": "Kuva ei ole mittakaavassa.", "f": false}
+     ],
+     "notes": "Järkevyys: Saturnus on jättiläisplaneetta, ja sen massa on lähes sata kertaa Maan massa $5{,}97 \\cdot 10^{24}\\,\\text{kg}$."},
+
+    {"type": "tilanne", "id": "malli", "title": "Milloin ympyrämalli pätee?", "cols": "c46",
+     "left": [
+       {"list": ["Keskuskappale on paljon satelliittia massiivisempi.", "Muut voimat, kuten ilmanvastus, ovat pieniä.", "Rata on lähes ympyrä."], "f": true},
+       {"p": "Maan rata: sopii hyvin. Halleyn komeetta: **ei sovi**."}
+     ],
+     "right": [
+       {"fig": "fy5-6/radat", "f": false},
+       {"p": "Kumpikin rata on omassa mittakaavassaan.", "f": false}
+     ],
+     "notes": "Lopuksi: pyydä paria selittämään omin sanoin, miksi ISS ei putoa Maahan ja miksi astronautit leijuvat."}
+  ]
+}
