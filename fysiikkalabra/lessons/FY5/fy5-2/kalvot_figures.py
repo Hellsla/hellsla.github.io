@@ -192,7 +192,7 @@ def log_solution():
     f.rect(80, cy - hh, 440, 2 * hh, SAND_LIGHT, GRAIN, 2.5, 6)
     d = FBD(f, 0.2, body=(300, cy, 440, 2 * hh), a_dir=(0, 0), draw_body=False)
     d.force("G", (0, -G), (300, cy), kind="gravity", lab=(26, -4))
-    d.force("N_A", (0, NA), (X(0.0) + 1, cy + hh), kind="normal", surface=0, tex=r"\overline{N}_\text{A}", lab=(28, 2))
+    d.force("N_A", (0, NA), (X(0.0) + 1, cy + hh), kind="normal", surface=0, tex=r"\overline{N}_\text{A}", lab=(40, 2))
     d.force("N_B", (0, NB), (X(3.0), cy + hh), kind="normal", surface=0, tex=r"\overline{N}_\text{B}", lab=(28, 10))
     d.draw()
     cmark(f, 300, cy, 7)
