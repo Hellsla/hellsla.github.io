@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 06d9580f40051a04
+CONTENT-HASH: 537536fa539ca786
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-1/inquiry.json:285 — "**Kuvaajan lukeminen:**" heads the reading of a table. — "**Taulukon lukeminen:**".
-- content/fi/FY8/fy8-1/inquiry.json:165 — the red-light prediction is revealed only by the optional experiment (Koe 3), while the conclusion asks about red light. — Make koe-1 core.
-- content/fi/FY8/fy8-1/lesson.md (pysäytysjännite) — the example uses $0{,}78\,\text{eV}$ where the lesson's violet case gives $0{,}70\,\text{eV}$. — Use 0,70.
+- lesson.md:6 — the hero figure (unchanged, approved) shows the bright red lamp releasing no electrons, so it answers the hook's "Painuvatko lehdet nyt nopeammin?" and hints at Ennuste 2 (red light on sodium). — Teacher's call: if the figure is next revised, leave the red case's outcome open.
 
 ## Checked
-- Full packet read: opening question, predictions, experiments, conclusion, theory, example, checks, exit ticket follow one path on the slot's goals.
-- New photocell figure sits after the text that introduces stopping voltage; circuit, polarity, both intensities and the common $-U_\text{s}$ legible at 390 px.
-- The curves differ by thickness and label, not colour alone.
-- Frequency graph capture legible at 390 px; slope and threshold frequencies labelled.
-- Simulation at 390 px: new retarding-voltage control, current and stopping voltage understandable; instructions explain them.
-- Experiments lock the voltage at zero, so predictions are not affected by the new control.
-- Worked example staged; option feedback names the misconception.
-- Exercises not judged here.
+- Delta review: read the delta packet (diff, previous report); also grep extracts of lesson.md and inquiry.json: hook, review item, both predictions with options, red/zinc mentions.
+- The earlier Blocking is resolved: lead, opening question and reflect prompt no longer say that colour decides.
+- The plate is recharged before the red lamp; the earlier Polish is fixed.
+- The theory still states that bright red light releases no electrons from zinc, so the hook's question is answered.
+- Rest of the lesson rests on the earlier PASS; not re-read. No captures opened.

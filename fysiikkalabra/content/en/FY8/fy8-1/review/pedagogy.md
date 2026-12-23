@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 183439e29f909ed2
+CONTENT-HASH: fd4551fe7767093e
 
 ## Blocking
 
 ## Polish
-- content/en/FY8/fy8-1/inquiry.json:463 — prediction 2 is revealed only by koe-1, which sits under "More to investigate", and the conclusion also asks about red light — keep koe-1 on the core path (source-wide).
+- lesson.md:6 — the hero figure (unchanged, approved) shows the bright red lamp releasing no electrons, so it answers the hook's "Do the leaves now drop faster?" and hints at the red-light prediction. — Teacher's call: if the figure is next revised, leave the red case's outcome open.
 
 ## Checked
-- Full packet read (lesson, inquiry, exit ticket, sim spec): predictions precede evidence; experiments, conclusion, theory, example and checks follow the slot's goals.
-- Values agree: 3.06 and 1.91 eV, 0.70 eV, threshold 525 nm, transfer 653 nm.
-- Option feedback names each misconception; example staged; solutions can be followed step by step.
-- Built preview captured at 390 px: ilmio, energia, kuvaaja, photocell circuit with I–U graph and exercise graph labelled in English and legible; photocell polarity slows the electrons.
-- No horizontal overflow or page errors at 390 and 1280 px.
-- Simulation not re-operated (change is in figures).
-- Exercises not judged. Hash unchanged.
+- Delta review: read the English packet's diff, previous report and instructions; one grep of lesson.md for "bright red".
+- The earlier Blocking is resolved: lead, opening question and reflect prompt no longer say that colour decides.
+- The plate is recharged before the red lamp; the earlier Polish is fixed.
+- The theory still states that bright red light releases no electrons from zinc.
+- Predictions not re-read in English; they are not in the diff. The hero was judged from the Finnish description.
+- No captures opened.

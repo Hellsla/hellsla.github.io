@@ -95,7 +95,7 @@ def aktiivisuus():
     A0, T = LA.CHK_A0, LA.CHK_T
     f = Fig("fy89-akt", 380, "Kuvaaja mittakaavassa: tuntemattoman radioaktiivisen näytteen aktiivisuus kilobecquereleinä ajan "
             "funktiona, aika nollasta 20 tuntiin, ruudukon väli 1 tunti ja 50 kilobecquerelia. Aktiivisuus on alussa 720 "
-            "kilobecquerelia ja pienenee yhä loivemmin.")
+            "kilobecquerelia ja pienenee yhä loivemmin. Käyrän lukemat 4, 8, 12, 16 ja 20 h kohdalla ovat noin 414, 238, 136, 78 ja 45 kBq.")
     ax = Axes(f, (100, 312), (476, 58), x=(0, 20), y=(0, 800), xticks=list(range(1, 21)), yticks=list(range(50, 801, 50)),
               xlabel=r"t\ (\text{h})", ylabel=r"A\ (\text{kBq})",
               xfmt=lambda v: fi(v) if v % 4 == 0 else "", yfmt=lambda v: fi(v) if v % 200 == 0 else "")

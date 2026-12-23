@@ -14,7 +14,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Sairaalan isotooppiosastolla potilaalle annetaan merkkiainetta, jossa on radioaktiivista teknetium-$99\\text{m}$:ää. Aamulla valmisteen aktiivisuus on $740\\,\\text{MBq}$, kuuden tunnin kuluttua noin $370\\,\\text{MBq}$ ja seuraavien kuuden tunnin kuluttua noin $185\\,\\text{MBq}$. Sama aikataulu toistuu joka päivä, jokaisessa sairaalassa. Silti yksittäisen teknetiumytimen hajoamishetki on täysin sattumanvarainen: kukaan ei voi sanoa, hajoaako se seuraavalla sekunnilla vai vasta huomenna.",
+      "text": "Sairaalan isotooppiosastolla potilaalle annetaan merkkiainetta, jossa on radioaktiivista teknetium-$99\\text{m}$:ää. Aamulla valmisteen aktiivisuus on $740\\,\\text{MBq}$ ja kuuden tunnin kuluttua noin $370\\,\\text{MBq}$. Sama aikataulu toistuu joka päivä, jokaisessa sairaalassa. Silti yksittäisen teknetiumytimen hajoamishetki on täysin sattumanvarainen: kukaan ei voi sanoa, hajoaako se seuraavalla sekunnilla vai vasta huomenna.",
       "question": "Miten sattumanvaraisesti hajoavien ytimien joukko voi noudattaa näin täsmällistä aikataulua?"
     },
     {
@@ -291,7 +291,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi teknetiumvalmisteen aktiivisuus puolittuu joka kerta kuudessa tunnissa, vaikka yksittäisen ytimen hajoamishetkeä ei voi tietää? Mitä tapahtuisi, jos valmisteessa olisi vain kymmenen ydintä?",
+      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi teknetiumvalmisteen aktiivisuus pienenee niin säännöllisesti, vaikka yksittäisen ytimen hajoamishetkeä ei voi tietää? Mitä tapahtuisi, jos valmisteessa olisi vain kymmenen ydintä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"

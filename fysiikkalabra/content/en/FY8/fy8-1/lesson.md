@@ -1,6 +1,6 @@
 # The photoelectric effect and the photon
 
-> **Why** does even weak short-wavelength ultraviolet light release electrons from a zinc plate, while bright red light does not release a single one?
+> **Why** can light sometimes release electrons from a metal and sometimes not?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: on a laboratory bench there are two glass-domed electroscopes with a shiny zinc plate on top of each. Above the left one a small ultraviolet lamp glows violet, small blue electrons fly from the plate and the leaves of the electroscope hang down. Above the right one a large red lamp shines brightly, but no electrons are released and the leaves of the electroscope are still apart." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-1-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

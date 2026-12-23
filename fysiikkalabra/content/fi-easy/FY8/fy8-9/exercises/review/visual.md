@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7b818bba76b573be
+CONTENT-HASH: 28091f8adfd339f9
 
 ## Blocking
 (none)
@@ -8,8 +8,9 @@ CONTENT-HASH: 7b818bba76b573be
 (none)
 
 ## Checked
-- Delta: changed task texts, options and solutions captured at 390 px from the built fi-easy page with every level and solution open (scratchpad snip-ex9-fi-easy); no KaTeX errors, page width 390.
-- Lines inside display equations read in the captured solution blocks where shown; no full-page recapture of unchanged exercises.
+- Delta (figure `aktiivisuus`, used by exercise 9-19: curve readings added to its description; teacher-approved text not re-judged).
+- Own captures of preview/fi-easy/fy8-9.html: exercise 9-19 with answer and solution open at 390 and 1280 px; the plain-Finnish description read from the DOM.
+- Graph legible, unchanged; no KaTeX errors or page overflow. Other exercises not recaptured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

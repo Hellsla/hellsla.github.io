@@ -14,7 +14,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "In the isotope department of a hospital a patient is given a tracer that contains radioactive technetium-$99\\text{m}$. In the morning the activity of the preparation is $740\\,\\text{MBq}$, after six hours about $370\\,\\text{MBq}$ and after another six hours about $185\\,\\text{MBq}$. The same schedule repeats every day, in every hospital. Yet the moment of decay of a single technetium nucleus is completely random: nobody can say whether it decays during the next second or only tomorrow.",
+      "text": "In the isotope department of a hospital a patient is given a tracer that contains radioactive technetium-$99\\text{m}$. In the morning the activity of the preparation is $740\\,\\text{MBq}$ and after six hours about $370\\,\\text{MBq}$. The same schedule repeats every day, in every hospital. Yet the moment of decay of a single technetium nucleus is completely random: nobody can say whether it decays during the next second or only tomorrow.",
       "question": "How can a group of randomly decaying nuclei follow such a precise schedule?"
     },
     {
@@ -291,7 +291,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the values of the model in the experiments. Then return to the question at the start: why does the activity of the technetium preparation halve every time in six hours, even though the moment of decay of a single nucleus cannot be known? What would happen if the preparation contained only ten nuclei?",
+      "prompt": "Compare your predictions with the values of the model in the experiments. Then return to the question at the start: why does the activity of the technetium preparation decrease so regularly, even though the moment of decay of a single nucleus cannot be known? What would happen if the preparation contained only ten nuclei?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"

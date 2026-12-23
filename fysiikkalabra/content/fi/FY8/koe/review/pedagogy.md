@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 16f856358324453b
+CONTENT-HASH: 11340ebbda04904b
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/koe/solutions.md:287 (fy8-k2 d) — the accepted remark names no error source, yet it earns the tick for naming one, although the task says "Nimeä yksi virhelähde" — also ask for a named source, or say which words of the tick the remark satisfies.
+- tasks.json:306 (fy8-k2 d), :98 (fy8-k1 e) — both statements give $eU_\text{k} \approx hf$, the model that fy8-k2 b asks the student to use. — k2 d: "vaikka yksinkertainen malli ennustaa suoran origon kautta".
+- tasks.json:850 (fy8-k6 c) — "heikennyslain vakio ... (luku Ionisoiva säteily ja elimistö)" points to the model that k6 b asks the student to choose, and an exam should not send the student to a chapter. — Drop the chapter reference.
+- tasks.json (fy8-k1) — no item or task examines the development of the universe (fy8-16) or wave-particle duality (fy8-4), although cosmology is a listed central content. — Replace one decay or dose item (g or i), which Osa 2–3 also cover, with a cosmology item.
+- tasks.json:64 (figure fy8-k1-stop, lessons/FY8/koe/figures.py:16) — the description gives the frequencies but not the voltages of the four points. — Add $0{,}37$, $0{,}78$, $1{,}20$ and $1{,}61$ V.
+- tasks.json:690 (fy8-k5 b) — the self-marking sentence now includes "ellei fotoni ionisoi atomia", which a correct answer about visible light need not mention. — "... täsmälleen kahden tason erotus (ionisoivaa fotonia ei tarvitse mainita)".
 
 ## Checked
-- Delta since commit 217cd7d84b (git diff of the exam files): a solution figure for fy8-k2 c (solutions.md, figures.py); tasks.json unchanged, so earlier findings stand.
-- The figure shows the steepest and shallowest lines inside all five error bars, then their intercepts: it teaches the uncertainty method and supports the accepted remark in d.
-- Rendered from the built page: two stacked panels, colour with word labels and values; legible.
-- It is in the solution only, so it discloses nothing before the student answers.
+- Read the whole packet (2004 lines): all tasks, rubrics, solutions, answers.py, figure source.
+- Levels, choice structure, point sums and workload (120 min) fit; Osa 3 tasks differ in kind.
+- MC distractors are real student errors; solutions are complete and staged.
+- The new ionisation condition in k5 b and its solution is consistent and discloses nothing.
+- Judged from the packet alone; no page captures opened.

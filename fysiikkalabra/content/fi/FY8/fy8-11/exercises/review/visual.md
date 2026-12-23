@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c3c134567554661f
-SCOPE: delta numbers,reflow from cfaa581d1da02d25 base 4b05399
+CONTENT-HASH: f8c242a147aeb278
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 11-11 task text (L2-1280-3, not part of the diff) — the reaction display wraps with "+ U → …" under the neutron and the next sentence starts with a stray ". Atomimassat ovat: uraani-235 235,0439282 u, …" — put the period inside/after the display so the sentence does not open with it, and write "uraani-235: $235{,}0439282\,\text{u}$" with a colon.
-- [Minor] No 390/360 px capture of an opened exercise solution (only 1280 px exist); phone width rests on `check_layout.py` 360/390 passing.
+- [Minor] 11-23 opened solution, Reasonableness (unchanged line) — the student sees the internal id "L3-03", while cards are numbered 11-N — use the card number shown on the page.
+- [Minor] 11-23 task text — "lyhytikäisen näytteen aktiivisuutta. Kuvassa on yhden lyhytikäisen radionuklidin näytteen" repeats itself — "Ydinvoimalan laboratoriossa mitataan näytteen aktiivisuutta. Kuvassa on yhden lyhytikäisen radionuklidin näytteen aktiivisuus ajan funktiona."
 
 ## Checked
-- Delta: solutions.md Kaava steps of 11-1, 11-2, 11-4, 11-5, 11-6, 11-8, 11-9 and others re-set as "Q = Dm c^2, josta" plus an aligned block.
-- Opened contact sheets #49-#60 and #61-#72, full-size L2-1280-3 and L2-1280-4 (11-10, 11-11 solution). Principle first, then one equation per row, equals aligned, upright units, decimal comma, display fractions; blocks inside the solution cards, nothing clipped. Short Kaava lines (11-2) stay inline, which suits them.
+- Own Playwright captures of the built preview at 360 px (packet listed none), in scratchpad vis-811c/.
+- Opened with solutions: 11-9, 11-18, 11-19, 11-8, 11-16, 11-17, 11-23 (tasks, answers, worked solutions, both graphs).
+- 11-16 new option feedback: rendered and new wording confirmed in the page text; only its first line was seen in the capture.
+- No .katex-error, scrollWidth 360. Not opened: 1280 px, contact sheets, unchanged tasks; figure aria-labels not judged visually.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

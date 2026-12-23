@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bf709b3c79be776c
+CONTENT-HASH: d4229dfd1e757b62
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] content/en/FY8/fy8-16/meta.json, prior card "Doppler effect" — "is observed longer (Doppler effect)" is awkward and repeats the card title — "The wavelength from a receding source is observed to be longer."
+(none)
 
 ## Checked
-- Delta, own captures of the built en page at 390 and 1280 px: Prior knowledge box; Prediction 2 pending note with quoted part name; calcium-line transfer task with hints and solution (417.0 nm, 260 Mpc) and wrong-value feedback; year-conversion feedback (365.25, 390 px).
-- Binding-energy figure at 390 px.
-- No KaTeX errors, page width 390/1280.
+- Delta: opening question.
+- Own Playwright captures of preview/en/fy8-16.html at 360 and 1280 px (top, plus the unchanged reflection prompt), viewed as contact sheets (1280 scaled down).
+- The two-part question is clear and grammatical; the layout above the opening illustration holds; no horizontal overflow. Nothing else reopened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

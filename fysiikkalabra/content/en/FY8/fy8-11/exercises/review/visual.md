@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f295ca0facf15d25
+CONTENT-HASH: 770538296068b525
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Task 11-16 solution, binding-energy calculation — the seven rows are set one by one, so the equals signs do not line up — use one aligned chain for each quantity.
-- [Minor] Task 11-17 graph at 360 px — tick labels are very small for a graph that is read — use a larger type size.
+- [Minor] 11-23 opened solution, Reasonableness (unchanged line) — the student sees the internal id "L3-03", while cards are numbered 11-N — use the card number shown on the page.
+- [Minor] 11-23 task text — "A short-lived sample's activity ... one short-lived radionuclide" repeats itself — "The activity of a sample is measured in a nuclear power plant laboratory."
 
 ## Checked
-- Changed cards at 360 and 1280 px: 11-3, 11-9, 11-20 with a mistake value entered (feedback wraps, maths renders).
-- 11-16 with a wrong option answered and the solution open (reworded "argument" sentences); 11-17 solution open (reworded Reasonableness).
-- No clipping; scrollWidth equals viewport.
+- Own Playwright captures of the built preview at 360 px (packet listed none), in scratchpad vis-811c/.
+- Opened with solutions: 11-9, 11-18, 11-19, 11-8, 11-16, 11-17, 11-23 (tasks, answers, worked solutions, both graphs).
+- 11-16 new option feedback: rendered and new wording confirmed in the page text; only its first line was seen in the capture.
+- No .katex-error, scrollWidth 360. Not opened: 1280 px, contact sheets, unchanged tasks; figure aria-labels not judged visually.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

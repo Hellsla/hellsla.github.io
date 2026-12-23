@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 183439e29f909ed2
+CONTENT-HASH: fd4551fe7767093e
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] figure pysaytys, label "same −U_s" — the minus is set as a binary operator ("same  − U_s"), unlike the tick "−U_s" below — group it as {-U_\text{s}}.
-- [Minor] lesson.md, stopping-voltage paragraph — the illustration still uses 0.78 eV and 0.78 V while the sodium case gives 0.70 eV (carried; needs approval).
+(none)
 
 ## Checked
-- Delta: new photocell circuit and current–voltage figure with its lead-in sentence, and the reworded "How to use" box.
-- Opened pys-360, pys-1280, ctx-360, ctx-1280 and the opened simulation info boxes at 360 px (preview page).
-- Source polarity, electron direction, the two saturation levels and the common −U_s match the alt text; no overlaps or clipping; no KaTeX errors or horizontal overflow.
-- Simulation readouts and controls unchanged by the diff; not reopened.
+- Delta: opening question, hook text and hook question, reflection prompt.
+- Own Playwright viewport captures of preview/en/fy8-1.html at 360 px only (page top, hook, reflection), viewed as one sheet; the hero figure shows in the top capture.
+- English natural and consistent; LaTeX renders; page scrollWidth 360. No 1280 px capture; other figures and sections not reopened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

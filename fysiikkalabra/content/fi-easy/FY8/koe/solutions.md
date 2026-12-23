@@ -489,11 +489,11 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 ### b)
 **Annettu:** vetykaasu perustilassa $n = 1$
 **Kysytty:** miksi näkyvän valon alueella ei ole absorptioviivoja ja pisin absorboituva aallonpituus
-**Periaate:** Atomi absorboi fotonin vain, jos fotonin energia on täsmälleen jonkin sallitun tasoparin energiaero. Perustilassa olevan atomin pienin mahdollinen energianotto on siirtymä $1 \to 2$.
+**Periaate:** Ellei fotoni ionisoi atomia, atomi absorboi sen vain, jos fotonin energia on täsmälleen jonkin sallitun tasoparin energiaero. Perustilassa olevan atomin pienin mahdollinen energianotto on siirtymä $1 \to 2$.
 **Kaava:** $$\begin{aligned} E &= E_2 - E_1 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E_2 - E_1} \end{aligned}$$
 **Muunnokset:** $E_2 - E_1 = -3{,}4\,\text{eV} + 13{,}6\,\text{eV} = 10{,}2\,\text{eV} = 1{,}634 \cdot 10^{-18}\,\text{J}$
 **Sijoitus:** Ensin $$\begin{aligned} hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\ &= 1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Sitten $\lambda = \dfrac{hc}{E_2 - E_1} = \dfrac{1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}634 \cdot 10^{-18}\,\text{J}} \approx 1{,}216 \cdot 10^{-7}\,\text{m}$
-**Vastaus:** Perustilassa oleva vety absorboi vain fotoneja, joiden energia on täsmälleen sama kuin kahden energiatason erotus. Pienin tällainen energia on $10{,}2\,\text{eV}$ (siirtymä $1 \to 2$). Näkyvän valon fotonien energiat ovat noin $1{,}7\text{–}3{,}3\,\text{eV}$. Ne eivät riitä viemään atomia perustilalta yhdellekään ylemmälle tasolle. Siksi kylmään vetykaasuun ei synny absorptioviivoja näkyvälle alueelle. Pisin absorboituva aallonpituus on noin $122\,\text{nm}$ eli ultravioletti.
+**Vastaus:** Ellei fotoni ionisoi atomia, perustilassa oleva vety absorboi vain fotoneja, joiden energia on täsmälleen sama kuin kahden energiatason erotus. Pienin tällainen energia on $10{,}2\,\text{eV}$ (siirtymä $1 \to 2$). Näkyvän valon fotonien energiat ovat noin $1{,}7\text{–}3{,}3\,\text{eV}$. Ne eivät riitä viemään atomia perustilalta yhdellekään ylemmälle tasolle. Siksi kylmään vetykaasuun ei synny absorptioviivoja näkyvälle alueelle. Pisin absorboituva aallonpituus on noin $122\,\text{nm}$ eli ultravioletti.
 **Järkevyys:** Tulos on Lymanin sarjan ensimmäinen viiva, ja se on ultraviolettia. Näkyvät Balmerin viivat vaativat, että atomi on jo virittyneessä tilassa $n = 2$. Niin tapahtuu vasta kuumassa kaasussa.
 
 ### c)

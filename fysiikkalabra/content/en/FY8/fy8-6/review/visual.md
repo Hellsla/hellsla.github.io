@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5cb5d6eb96831c03
+CONTENT-HASH: e004e6a8fb79f15b
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md, Example 1 answer and reasonableness — "The value of the group for the Planck constant" and "the result of the group" are stiff — "The group's value for the Planck constant", "the group's result".
+(none)
 
 ## Checked
-- Delta: corrected exercise-graph points, the fit line extended towards the origin, Example 1 values, prior-knowledge cards, translated figure descriptions.
-- Opened sovitus-1280, fy8-6/ryhma at 1280 and 360, prior-360 and example-360 with all steps shown (preview page).
-- The six point colours follow the new wavelengths; dashed extension cuts the axis just below zero as described; calculation rows aligned; no clipping, overflow or KaTeX errors at either width.
+- Delta: opening question and reflection prompt.
+- Own Playwright captures of preview/en/fy8-6.html at 360 and 1280 px (top, reflection), viewed as contact sheets (1280 scaled down).
+- The question reads well and matches the opening illustration; no clipping or horizontal overflow. Nothing else reopened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

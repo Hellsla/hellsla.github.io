@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 24d46756fa1c1f8a
+CONTENT-HASH: 12c50a54374f1c9e
 
 ## Blocking
 
 ## Polish
+- inquiry.json, "kertaus" and `prior` — the previous report's optional item ("vain" and ionising photons) concerns text this diff does not change.
 
 ## Checked
-- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
-- Calcium K line at 417.0 nm: z = 23.6/393.4 = 0.059990 (below the chapter's limit 0.1, so v = cz holds), v = 17 985 km/s, d = 256.9 Mpc, answer 260 Mpc to two figures as in H0. Tolerance 1 % accepts 257 and 260.
-- Mistakes 242.4 (divided by 417.0 nm), 256 900 (c in m/s) and 17 985 (the speed) recomputed: right.
-- Reasonableness: 6 %, 18 000 : 70 ≈ 260, about 2.5 times the distance of Coma (100 Mpc): right.
+- Delta review. Read: the diff (one sentence, the opening question), the previous report, the hook, the reflection prompt, and by search the passages on Hubble's law in lesson.md. The rest of the lesson was not read again.
+- The new question is sound: the lines of distant galaxies are shifted towards red, and "miten siirtymä riippuu galaksin etäisyydestä" has one answer in the lesson: the farther, the larger, with v = H₀d and v = cz for a small z.
+- The theory answers both halves in words and as a formula, and the worked example uses the same relation.
+- The question no longer gives the direction of the dependence before the theory, and the hook does not state it either.
+- "Kaukaisten galaksien" keeps the condition that nearby galaxies can be exceptions; the hook says "lähes jokaisen".
+- The reflection prompt returns to the hook's own question, which did not change; no contradiction.
+- No screenshot opened: no figure is in the diff.
+- Hash the same at the start and the end.

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f59e2d612fb8f167
+CONTENT-HASH: 506df3569a2ee7b4
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta, own captures of the built fi-easy page at 390 and 1280 px: Pohjatiedot box; calcium-line transfer task with hints and solution (417,0 nm, 260 Mpc) and wrong-value feedback (c in m/s); year-conversion feedback (365,25, 390 px).
-- Binding-energy figure at 390 px.
-- No KaTeX errors, page width 390/1280.
+- Delta: opening question.
+- Own Playwright captures of preview/fi-easy/fy8-16.html at 360 and 1280 px (top, plus the unchanged reflection prompt), viewed as contact sheets (1280 scaled down).
+- The two-part question is clear and grammatical; the layout above the opening illustration holds; no horizontal overflow. Nothing else reopened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
