@@ -571,3 +571,22 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy2-5	content/fi/FY2/fy2-5/inquiry.json	e4d701a59d39fb61	e91717c695adf07a	Koottu hyväksyntä B 2026-12-23 766, docs/hyvaksynnat.md
 2026-12-23	en	fy2-5	content/en/FY2/fy2-5/inquiry.json	7bfbef7d8f580911	e445425d848222ba	Koottu hyväksyntä B 2026-12-23 766, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy2-5	content/fi-easy/FY2/fy2-5/inquiry.json	380d67661a631eb8	827f750b8801e0cd	Koottu hyväksyntä B 2026-12-23 766, docs/hyvaksynnat.md
+2026-12-23	fi	fy7-2	content/fi/FY7/fy7-2/exercises/exercises.json	d95914c395a2c398	0727346942ca2771	B 801 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	en	fy7-2	content/en/FY7/fy7-2/exercises/exercises.json	fe02b1645d6917f7	5fc0bd54ce294b0b	B 801 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy7-2	content/fi-easy/FY7/fy7-2/exercises/exercises.json	084e58db7a87bc24	1c7a0fd90f787f8b	B 801 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi	fy7-4	content/fi/FY7/fy7-4/exercises/exercises.json	ce3297eba376eb94	2b456273e66488c5	B 784 task figures (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	en	fy7-4	content/en/FY7/fy7-4/exercises/exercises.json	ad86b8a871eee7a5	2daedbefdc71d75b	B 784 task figures (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	en	fy7-4	content/en/FY7/fy7-4/figures.json	1ec2f82afb41897e	3f011443221bc2b7	B 784 task figures (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy7-4	content/fi-easy/FY7/fy7-4/exercises/exercises.json	9db7a743df7b8871	81b114bd67e4b14b	B 784 task figures (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy7-4	content/fi-easy/FY7/fy7-4/figures.json	d05a932ff74bc00d	2e51595f0b66ebc3	B 784 task figures (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi	fy7-7	content/fi/FY7/fy7-7/exercises/exercises.json	592c47350e81e625	7b2c57f10bea5cdf	B 819 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	en	fy7-7	content/en/FY7/fy7-7/exercises/exercises.json	48e521791db9bd92	03793fdc0910dad6	B 819 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy7-7	content/fi-easy/FY7/fy7-7/exercises/exercises.json	0eb8b97614844d30	5f5d2f7a08b834ef	B 819 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi	fy7-9	content/fi/FY7/fy7-9/exercises/solutions.md	821d9eb010224606	586e486c0d51be99	B 803 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	en	fy7-9	content/en/FY7/fy7-9/exercises/solutions.md	591f4138b7e222b6	f0958017e858c1c9	B 803 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy7-9	content/fi-easy/FY7/fy7-9/exercises/solutions.md	436bca4aa74ef7ab	8d5f523c3dfebd4b	B 803 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi	fy7-13	content/fi/FY7/fy7-13/exercises/exercises.json	b7f23d5c69539935	7d641d72486e9cc8	B 803 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	en	fy7-14	content/en/FY7/fy7-14/exercises/solutions.md	9c1f184238d2f701	1297d542b8a4be50	B 803 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/exercises/exercises.json	e90ceac8e5202762	6c93431ae9375c6e	B 816 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/inquiry.json	56f4840ce5bc3c2e	c636b7db60b86583	B 796 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/lesson.md	2cab87f9624f4b76	e1e6b5c6879642ad	B 796 (teacher via B 782), docs/hyvaksynnat.md
