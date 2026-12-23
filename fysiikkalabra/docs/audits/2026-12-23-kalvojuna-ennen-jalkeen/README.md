@@ -75,3 +75,9 @@ Arkit (20 kalvoa): FY9-1.jpg, FY9-2.jpg, FY9-3.jpg
 Pelkkä asettelu (2): fy9-tasavirta k2, fy9-ympyraliike k2
 
 Vain vaiheistus tms., valmis näkymä ennallaan: fy9-aallot k6, fy9-energia k9, fy9-lampo k5, fy9-moderni k5, fy9-voimat k12, fy9-ympyraliike k4
+
+## Lisäarkit: hyväksyttyjen arkkien jälkeen muuttuneet (LISA-1.jpg … LISA-15.jpg)
+
+Vertailu: hyväksytyt 163 kalvon arkit (68a25d91) ja nykyinen. 113 kalvoa: pienten löydösten haarat FY1–FY3 (#2022)
+ja FY4–FY5 (#2006), fy8-11:n vaihtoehto C (≈ 3200) ja vastauksen alleviivaus murtoluvun alle (yksi esimerkki, fy6-8;
+sama tyyli koskee kaikkia murtolukuvastauksia).

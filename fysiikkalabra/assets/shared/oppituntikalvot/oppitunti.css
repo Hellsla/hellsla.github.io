@@ -48,7 +48,7 @@
 .sym div{display:flex;gap:.45em;align-items:baseline}.sym dt{font-weight:700}.sym dd{margin:0}
 .ans{font-weight:700}.k-ratk .ans{background:var(--tint);border-radius:.3em;padding:.3em .7em .5em;align-self:flex-start;margin:0}
 .ans-l{font:800 .82em/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-right:.5em}
-.ul2 .katex{display:inline-block;max-width:100%;border-bottom:.14em double var(--c);padding-bottom:.08em}
+.ul2 .katex{border-bottom:.14em double var(--c);padding-bottom:.08em}.ul2 .katex:has(.mfrac){display:inline-block;max-width:100%}
 /* pictures sit on light paper whatever the theme: their labels are dark ink */
 .slide figure{margin:0}
 .kbox .fig{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center}
