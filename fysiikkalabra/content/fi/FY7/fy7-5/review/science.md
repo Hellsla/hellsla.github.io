@@ -1,22 +1,21 @@
-VERDICT: FAIL
-CONTENT-HASH: aa0d9e65b4251071
+VERDICT: PASS
+CONTENT-HASH: 0db112225106a440
 
 ## Blocking
-- assets/sims/fy7/fy7-5/sim.js:37, 44 — **A** — in "liikuta itse" the voltage uses a low-pass-filtered speed (0,15 s) but the flux uses the unfiltered position, so the graphs disagree. Mouse drag to x = 0,05 m, then held still (B = 0,20 T, N = 10): Φ stays at 1,00 mWb while e reads −48, −31, −20, −13, −8, −5 mV over about 0,35 s, a clear tail over a flat Φ(t). This contradicts the central claim (constant flux, zero voltage) and the goal of reading e from the slope of Φ(t). A full entry at 0,5 m/s gives ∫e dt = −13,7 mV·s, not −NΔΦ = −20 mV·s. The model box does not mention the filter. — Smooth the motion, not the voltage: move the coil at the smoothed speed (`hand.x += hand.v * dt`, clamped, settling at the target), or use the actual speed `step / dt`. Update the assertion expecting 38,6 mV (tests/sims/fy7-5.json:178). A sentence about the delay alone would leave the wrong graph.
 
 ## Polish
+- assets/sims/fy7/fy7-5/sim.js:37, 48 — in "liikuta itse" the frame in which the coil crosses a field edge takes e from the side it ends on, so that one point differs from the slope of Φ (drag test: e = 0 while Φ rose 1,97 → 2,00 mWb; −41,8 mV where the mean slope gives −30 mV). It lasts one frame and never shows a voltage at constant flux. — Record e = −N(Φ_new − Φ_old) : dt, or leave it.
+- inquiry.json:104, `model` — "jännite lasketaan vauhdistasi": the coil follows the pointer with a short delay, and e comes from the coil's speed. — "jännite lasketaan käämin todellisesta vauhdista".
+- inquiry.json:103, `howto` — in "liikuta itse" the slider "Käämin vauhti" sets only the arrow-key speed. — Say so.
 - inquiry.json:94, ennuste-vauhti, third option — "jännite kasvaa arvosta −20,0 mV arvoon −40,0 mV": the signed value falls. — "jännitteen suuruus kasvaa".
-- sim.js:131 — in "liikuta itse" the slider still says "Käämin vauhti", though it only sets the arrow-key speed. — Say so in the howto.
-- inquiry.json:197, criterion 3 — at 0,15 m/s the recorded values give −30,0 · 0,67 = −20,1 mV·s. — "likimain sama".
-- lessons/FY7/fy7-5/lesson-answers.py:20 — v = 0,30 m/s is beyond the slider (0,20 m/s). — Use 0,05 and 0,15.
+- inquiry.json:197, johtopaatos, criterion 3 — at 0,15 m/s the recorded values give −30,0 · 0,67 = −20,1 mV·s. — "likimain sama".
 
 ## Checked
-- All lesson, inquiry and exit-ticket numbers recomputed: they match.
-- Constant-speed run: −NBlv, 0, +NBlv, l : v and Φ = Bl² are right in the code.
-- koe-1 isolates v, koe-2 isolates N; a locked control forces the constant-speed run.
-- Hand mode in steady motion reaches the right voltage and sign; at rest wholly inside, e = 0.
-- Graph figure is to scale (0,5/1,5/2,5/3,5 s, 2,0 mWb, ±20 mV).
-- Rod figure: the electron's magnetic force points down, lower end negative, E down, F_s up.
-- Flux figure: 5, 3 and 0 field lines through the loop.
-- Each choice item has exactly one correct option.
-- Conditions of Φ = BA and e = vBl, and average versus instantaneous voltage, are stated; scope is within FY7.
+- Round 1 blocker resolved: mouse drag to x = 0,05 m, then held (B = 0,20 T, N = 10): Φ settles at 1,00 mWb and e falls to 0 together with it; no voltage over a flat Φ(t).
+- Frame by frame in the browser (four drags: in, inside, out, back), e equals −NΔΦ/Δt within 0,1 mV except in the edge-crossing frames.
+- ∫e dt against −NΔΦ in those drags: −10,4/−10,0; −9,7/−10,0; 19,3/20,0; −18,4/−20,0 mV·s; the rest is the edge frames.
+- Signs right in both directions and at both edges; e = 0 after release and wholly inside; speed limit 0,5 m/s holds.
+- Test expectation 40,0 mV is right: N B l v = 10 · 0,20 · 0,10 · 0,20 V; 38,6 mV was the old filter's lag. The tolerance (0,02) is unchanged, so the assertion is not loosened.
+- Constant-speed run and its results do not use the changed code; koe-1 and koe-2 still isolate v and N, and a locked control forces that run.
+- All lesson, inquiry and exit-ticket numbers recomputed with own formulas: they match.
+- Lesson text, options, model answers and conditions of Φ = BA and e = vBl: no error found; scope within FY7.

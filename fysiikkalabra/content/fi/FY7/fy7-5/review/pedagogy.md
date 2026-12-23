@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: aa0d9e65b4251071
+CONTENT-HASH: 0db112225106a440
 
 ## Blocking
 (none)
 
 ## Polish
-- assets/sims/fy7/fy7-5/sim.js — in "liikuta itse" the slider "Käämin vauhti $v = 0{,}10\,\text{m/s}$" stays shown although the hand sets the speed; hide it or mark it "ei käytössä".
-- content/fi/FY7/fy7-5/inquiry.json:104 — two consecutive sentences begin "Kun liikutat käämiä itse"; write "Kun liikutat käämiä itse, jännite lasketaan vauhdistasi, joka on enintään $0{,}5\,\text{m/s}$."
+- content/fi/FY7/fy7-5/inquiry.json:104 — two consecutive sentences begin "Kun liikutat käämiä itse", and the second does not say that key steps move at the slider's speed; write "Kun liikutat käämiä itse, jännite lasketaan sen todellisesta vauhdista. Raahattaessa vauhti on enintään $0{,}5\\,\\text{m/s}$, ja nuolinäppäimillä käämi liikkuu valitulla vauhdilla $v$."
 - content/fi/FY7/fy7-5/inquiry.json:67 — "yhtä paljon kenttää tulee käämin alueelle kuin sieltä lähtee" suggests a flowing field; write "Kentän sisällä käämin läpi kulkeva vuo $BA$ pysyy samana, koska kenttä ja pinta-ala eivät muutu."
 - content/fi/FY7/fy7-5/exit-ticket.json:7 — clumsy; write "Käämin läpi kulkeva magneettivuo kasvaa, kaartuu tasaisesti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
 - content/fi/FY7/fy7-5/inquiry.json:321 — "Mikä tangon elektroneihin kohdistuu" lacks the noun; write "Mikä voima kohdistuu tangon elektroneihin, kun tanko liikkuu kentässä, ja mihin elektronit siirtyvät?"
 
 ## Checked
-- Path: Faraday, flux, law, graph, moving rod; dynamo question answered; slot goals, no self-induction.
-- Both predictions are argued before evidence and refutable by Koe 1; wrong-option feedback names the misconception.
-- Koe 1 and 2 lock the other variables; $e\cdot\Delta t$ leads to the law; conclusion criteria observable.
-- Drag mode (opened at 390 and 1280): flux and voltage follow the hand, zero inside the field; Kirjaa stays disabled, so it cannot enter experiment tables.
-- Choosing drag mode after Alkutila at 1280 reverts to vakiovauhdilla; no dead end seen.
-- Worked example: seven stages, unit conversion explicit; transfer and error-spotting feedback repair mistakes.
-- Figures legible at 390 and beside their text at 1280.
-- Exit ticket tests flux and rate of change; check 2 distractors misconception-based.
-- Phone captures: nothing clipped; readout understandable.
+- Changed since the round 1 PASS: coil-motion smoothing in sim.js and its test expectation; judged from code, preview not run.
+- e now uses the speed of the same step as the drawn Φ, so e is its slope; this supports the flux-rate idea.
+- Stopping or wholly inside/outside the field gives e = 0 without a lag that would contradict the graph.
+- Easing (0,05 s) is short enough to feel direct; a key step gives a brief pulse at no more than the chosen v.
+- Guided experiments still force constant speed; hand runs cannot be recorded, so variable control is unchanged.
+- The model text remains true of the new code.
+- Lesson text, inquiry and exit ticket judgements carry over from round 1.
