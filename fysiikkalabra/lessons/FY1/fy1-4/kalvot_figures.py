@@ -77,8 +77,8 @@ def fit():
     a.line(cart, HEAT, 3, "10 8")
     a.line([(0, 0), (7, 3.5)], INK, 4)
     a.points(cart)
-    f.line(248, 312, 288, 312, INK, 4); f.tex(298, 312, r"\text{sovitettu suora}", "start", INK, 30, 270, True)
-    f.line(248, 352, 288, 352, HEAT, 3, "10 8"); f.tex(298, 352, r"\text{murtoviiva: ei näin}", "start", HEAT, 30, 296, True)
+    f.line(248, 288, 288, 288, INK, 4); f.tex(298, 288, r"\text{sovitettu suora}", "start", INK, 30, 270, True)
+    f.line(248, 328, 288, 328, HEAT, 3, "10 8"); f.tex(298, 328, r"\text{murtoviiva: ei näin}", "start", HEAT, 30, 296, True)
     return f.svg()
 
 
@@ -105,7 +105,7 @@ def range_():
     a.points(_page().CART)
     y = a.y0 - 22
     f.line(a.X(1), y, a.X(6), y, GOOD, 5); f.line(a.X(1), y - 12, a.X(1), y + 12, GOOD, 5); f.line(a.X(6), y - 12, a.X(6), y + 12, GOOD, 5)
-    f.tex(a.X(6) + 14, a.y0 - 48, r"\text{interpolointi}", "start", GOOD, 30, 220, True)
+    f.tex(a.X(4.4), a.y0 - 48, r"\text{interpolointi}", "middle", GOOD, 28, 200, True)
     f.tex(a.X(8.3), a.Y(2.9), r"\text{ekstra-}", "middle", HEAT, 30, 150)
     f.tex(a.X(8.3), a.Y(2.4), r"\text{polointi}", "middle", HEAT, 30, 150)
     return f.svg()
