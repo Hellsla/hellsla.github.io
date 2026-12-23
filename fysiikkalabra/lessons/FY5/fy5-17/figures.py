@@ -58,9 +58,9 @@ def kaiku():
 
 
 def taajuus():
-    f = Fig("fy517-taajuus", 372, "Kaavakuva: kaksi ultraäänianturia vierekkäin lähettää pulssin samaan kudokseen. Vasemmalla "
+    f = Fig("fy517-taajuus", 404, "Kaavakuva: kaksi ultraäänianturia vierekkäin lähettää pulssin samaan kudokseen. Vasemmalla "
             "taajuus on 3 MHz ja aallonpituus noin 0,5 mm, oikealla taajuus 12 MHz ja aallonpituus noin 0,13 mm. Aaltorintamien "
-            "välit on suurennettu, mutta niiden suhde neljä yhteen on oikea. Vasemman aallon rintamat haalistuvat hitaasti ja "
+            "välit on suurennettu noin 30-kertaisiksi, mutta niiden suhde neljä yhteen on oikea. Vasemman aallon rintamat haalistuvat hitaasti ja "
             "ulottuvat noin 17 cm:n syvyyteen, oikean aallon rintamat haalistuvat jo noin 4 cm:n syvyydellä. Syvyysasteikko "
             "vasemmalla on senttimetreinä.")
     top, per_cm = 76, 16.0                     # tissue starts at y = 76, 16 units per centimetre
@@ -90,6 +90,7 @@ def taajuus():
         f.line(cx - 96, yr, cx + 96, yr, MUTED, 1.5, "6 5")
     f.tex(230, 356, r"\lambda \approx 0{,}5\,\text{mm}", "middle", w=170)
     f.tex(450, 356, r"\lambda \approx 0{,}13\,\text{mm}", "middle", w=180)
+    f.tex(300, 388, r"\text{aaltorintamien välit suurennettu noin 30-kertaisiksi}", "middle", MUTED, w=530)
     return f.svg()
 
 
@@ -130,7 +131,7 @@ def maapallo():
         ray(-deg, "9 6", HEAT)
     # an S ray that meets the outer core and stops there
     a = math.radians(-24)
-    x2, y2 = cx + rc * math.sin(math.radians(-150)), cy - rc * math.cos(math.radians(-150))
+    x2, y2 = cx + rc * math.sin(a), cy - rc * math.cos(a)     # the near face of the core
     f.line(ex, ey, x2, y2, HEAT, 2.5, "9 6")
     f.line(x2 - 8, y2 - 8, x2 + 8, y2 + 8, HEAT, 3)
     f.line(x2 - 8, y2 + 8, x2 + 8, y2 - 8, HEAT, 3)
@@ -208,7 +209,7 @@ def a_scan():
     ax = Axes(f, (96, 286), (470, 60), x=(0, 110), y=(0, 1.0), xticks=list(range(5, 111, 5)), yticks=[0.25, 0.5, 0.75, 1.0],
               xlabel=r"t\ (\mu\text{s})", ylabel=r"\text{kaiun voimakkuus}", xfmt=lambda v: fi(v) if v % 20 == 0 else "",
               yfmt=lambda v: "", origin_label=True)
-    peaks = [(1.0, 1.0, 0.9), (20, 0.40, 0.9), (50, 0.26, 0.9), (90, 0.82, 0.9)]
+    peaks = [(0.0, 1.0, 0.9), (20, 0.40, 0.9), (50, 0.26, 0.9), (90, 0.82, 0.9)]
     amp = lambda t: min(0.98, sum(h * math.exp(-((t - t0) / s) ** 2) for t0, h, s in peaks))
     ax.line([(k * 0.1, amp(k * 0.1)) for k in range(0, 1101)], INK, 3)
     for t0, h, _ in peaks[1:]:

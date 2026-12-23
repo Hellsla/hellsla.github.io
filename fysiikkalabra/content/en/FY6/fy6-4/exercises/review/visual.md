@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cdf30d1f28121f1a
-SCOPE: delta numbers from 934ed52fd84979e7 base a2442fe
+CONTENT-HASH: 794429b20955f5b7
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] 4-21 solution (L3-3) — the last Formula row still writes $R_1/2$ with a slash inside a fraction — write the nested fraction or a colon.
-- [Minor] Formula blocks with fractions in every row (4-21, 4-13) are tight vertically; shared mathlayout row spacing, not a per-lesson fix.
+- None.
 
 ## Checked
-- Diff `git diff a2442fe -- content/en/FY6/fy6-4/exercises` read: 11 Formula blocks only, bare $\Sigma U$/$\Sigma I$ labels removed, rows read `X &= ...`.
-- Captures (content/en/FY6/fy6-4/review/shots) opened: open-exercises-L3-1280-3 (4-21, longest block: equals signs in one column, nothing clipped) and the earlier L1/L2/L3 open-solution captures (4-1, 4-10, 4-13, L3-6 corrected circuit); layout survived.
+- Delta review of the diff.
+- Own 390 px captures from preview/en (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed answer-box sentence of the task card.
+- The added "exact" flag changes no visible text; wrong-number feedback not triggered.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

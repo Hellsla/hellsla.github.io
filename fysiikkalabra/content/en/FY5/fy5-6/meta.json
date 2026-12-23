@@ -17,5 +17,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-normaalikiihtyvyys": "In circular motion the acceleration towards the centre is $a_\\text{n} = \\tfrac{v^2}{r}$.",
+    "card:fy5-ratanopeus": "Orbital speed and period are linked: $v = \\tfrac{2\\pi r}{T}$.",
+    "card:fy5-gravitaatiovoima": "The gravitational force is $F = \\gamma \\tfrac{Mm}{r^2}$, where $r$ is the distance between centres.",
+    "card:fy5-gravitaatiokentan-voimakkuus": "At distance $r$ from the centre, the acceleration of free fall is $g = \\gamma \\tfrac{M}{r^2}$.",
+    "math:potenssit": "The speed is solved with a square root, and the numbers are powers of ten."
+  }
 }

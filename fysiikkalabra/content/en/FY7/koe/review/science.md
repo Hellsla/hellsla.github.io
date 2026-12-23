@@ -1,30 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 73652b446a2beff7
+CONTENT-HASH: d7b16ca9d83de4c1
 
 ## Blocking
 None.
 
 ## Polish
-- k2 d, Periaate: "when the velocity is perpendicular to the field" attaches the condition to the wrong claim (carried over). The magnetic force is always perpendicular to both; v ⊥ B is what makes the path a circle.
-- k7 c, Hyväksytään myös: could accept uncertainties combined in quadrature (2.6 %); same conclusion.
-- k2 a: the task says Δ(r²) ≈ 2rΔr, the model answer writes "=". Use ≈ in both.
-- k7 d, Reasonableness: skin at 33 °C is called "an object at room temperature" (carried over; same in the Finnish).
+- solutions.md, k2 d Principle (class B; the Finnish has the same): the force is perpendicular to velocity and field at every angle, so the "when" clause belongs to the circular path. NYT: "is perpendicular to both the velocity and the field, when the velocity is perpendicular to the field." -> UUSI: "is always perpendicular to both the velocity and the field. Here the velocity is also perpendicular to the field, so $\sin\alpha = 1$."
+- solutions.md, k7 d Reasonableness: skin is at 33 °C. NYT: "as it should be for an object at room temperature" -> UUSI: "as it should be for an object near room temperature"
 
 ## Checked
-- Own script from the task data agrees with answers.py, tasks.json and solutions.md:
-  - k1: d 0.08 V; i 73.7°.
-  - k2: 1.739e11 C/kg; extreme slopes 1.690e-5 and 1.859e-5 m²/V, so ±0.084e11 C/kg.
-  - k3: 0.30 V, 0.50 A, 0.060 N, 0.15 W = I²R.
-  - k4: 40 Hz, 12.37 V, 0.0516 T, 2788 turns, 3.72 A.
-  - k5: 3.327, 3.347, 3.321 µm; ±27, 12, 6 nm; k = 6.
-  - k6: 1.728 MW (14.4 %), 57.1 kW (0.48 %); 500 turns; 334 175 €/a; 8.98 a (9.67 a with transformer losses).
-  - k7: b = 2.758e-3 m K, 4.8 % low; T against 1/λ gives slope b; 9.47 µm; 5269 K.
-- k7 c, new sum: 0.0346 at 2200 K and 0.0330 at 3000 K, so "3–3.5 %" and "3.5 %" are right. 4.8 % is still larger and all five products λT are low, so "probably systematic" stands. Solution and rubric agree.
-- k2 a, new hint Δ(r²) ≈ 2rΔr: right for Δr much smaller than r; matches rubric, solution and drawn bars.
-- Terms: "magnetic flux density" everywhere a value or symbol B is named; "cladding" and "grating spacing" are unchanged and match the English chapter fy7-13's usual wording for the grating.
-- Against the Finnish exam: same points, correct options, answers, tolerances and criteria.
-- Rubric points sum to each part; criteria ask only what the task gives.
-- Osa 1: exactly one correct option per item, distractors wrong, explanations right.
-- Lenz direction, energy argument, emissivity shift, thin film and scope are in order.
-- Figures checked from source, not on a rendered page.
-- practice.py check: OK. Hash 73652b446a2beff7 at start and end.
+Full read in the earlier round, plus the delta from f60eb315eb to HEAD: k1 c and e justifications, k2 b radius 6.6 cm, the k3 statement (rails in the plane of the paper), k5 d Principle, the k4 figure description (I recomputed the zeros and peaks), and the moved label in the k7 graph (viewed on the built page). No new error; k3 b still gives an upward current in the rod.
+
+Earlier round:
+- Read in full: tasks.json and solutions.md, figures.json, figures.py, the exam brief and scope in the packet, docs/physics-guardrails.md. Of answers.py I read the output and only the end of the code (k6–k7).
+- Viewed all four rendered figures (k1 flux, k2 graph, k4 sine, k7 graph): values, axes and read-off points agree with the data and the solutions.
+- Computed with my own script: k1 c, d (and its distractors), h, i; k2 a–c, including a search for the extreme lines through all five error bars (1.690 and 1.859·10⁻⁵ m²/V, giving 1.85 and 1.68·10¹¹ C/kg); k3 a, c and the heating power; k4 a–c; k5 a–c with the uncertainties; k6 a–c, the voltage drop and the variant with transformer losses; k7 a–e with the combined uncertainties. All agree. Points per part equal the sums of the criteria (15 p and 20 p tasks).
+- Judged by reasoning: k1 a, b, e, f, g, j (one correct option each, every distractor wrong), k2 d, k3 b and d (current upwards in the rod), k4 d, k5 d, k6 d. Scope: no FY8 physics.
+- Not read: the first part of answers.py, the Finnish version (only the k2 d sentence compared).

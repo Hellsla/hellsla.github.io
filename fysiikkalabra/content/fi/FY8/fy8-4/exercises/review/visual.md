@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: aac0725e1d1b7540
+CONTENT-HASH: 5ad8d9e1ab18ff71
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md fy8-4-L3-05 (task 4-25), Järkevyys — the calculation inside parentheses is set as its own block, leaving "(" at a line end and "), ja aallonpituus" starting a line (390 and 1280 px) — make it a sentence of its own: "Fotonin energia on $E = …$."
-- [Minor] solutions.md fy8-4-L3-05, same paragraph — "mikä on saman suuruusluokan" reads awkwardly — "eli muutokset ovat samaa suuruusluokkaa".
+- [Minor] solution figure "liikemaarat" at 360 px — vector labels and the three value lines are very small (about 9 px) — enlarge the figure text or shorten the figure's height.
 
 ## Checked
-- Delta: the seven new mistake feedbacks (4-12, 4-14 and two level 3 tasks), each triggered with its wrong value and captured at 390 and 1280 px from the built Finnish page.
-- The changed Järkevyys blocks of L2-04 (power) and L3-05 (momentum triangle) at 390 and 1280 px.
-- contact-6 and contact-7 for the surrounding layout of levels 1–3.
-- No KaTeX errors; page width 390 and 1280.
+- Delta: new momentum-triangle figure in the L3-05 solution, own captures at 360 and 1280 px (lm): p = p' + p_e drawn head to tail, θ = 120°, lengths in proportion to the values, matches the alt text; nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

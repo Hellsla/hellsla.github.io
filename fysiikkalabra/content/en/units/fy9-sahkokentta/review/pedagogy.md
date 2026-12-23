@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2c8e64e6c3a1c418
+CONTENT-HASH: e422b7f23ed8d623
 
-Ladders (30 parts, three hints each, same physics in all three languages) follow question, relation, intermediate step, and agree with rubrics and model solutions. No hint states a final answer.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
-Blocking
+## Blocking
 none
 
-Polish
-1. s3 b, hint 2 (en): Hint 2 gives $C = \varepsilon_0 A\cdot\frac1d$, i.e. the quantity $1/d$ (a rubric point). Drop that line; ask only which quantity is $x$.
-2. s5 b, hint 1 (en): "Mitataanko nämä kaksi lukemaa yhtä aikaa" and "Vertaa taulukon tehoihin" hand over the main error_sources point (2 p). Let the student find it: ask only what the product of open-circuit voltage and short-circuit current describes. Hint 3's significant-figure question is acceptable.
-3. s8 a, hint 3: "käyrä on lähes pystysuora" gives the graph_read point; ask what the curve does between 5 and 30 mA.
-4. s2 d, hint 3: it names discharging as the safety step; ask first, keep as is if the teacher prefers.
-5. s1 d, hint 3: dividing the equations is the whole method; acceptable as a last rung.
+## Polish
+none
 
-Checked: ladder order and length, evaluation and design parts (s4, s5 b-c, s8 d) guide without dictating; fi-easy sentences short (longest 16 words), physics intact; en matches fi.
+## Checked
+s3 c–d: lukupisteet (0,40; 164) ja (0,90; 341) ovat suoralla mittauspisteiden välissä (vihjeen "ei mittauspisteitä" mukaisesti). Laskettu: k = 177/0,50 = 354,0 pF·mm, ε0 = 8,85 → 8,9 · 10⁻¹² F/m, b = 22,4 pF. Pisteytys, tarkistusarvot (toleranssi suhteellinen, 8,8 kelpaa) ja "Hyväksytään myös" (353,7 → 8,8) ovat keskenään ristiriidattomat; vanhoja lukuja (93, 376, 353,8, 22,2, 8,84) ei jäänyt jaksoon. Kuvaaja renderöity omassa testisivussa (fi, noin 340 px, ei valmis sivu): laput eivät peitä pisteitä. Aiemmasta deltasta: k:n sovitus tehtävän taulukosta 353,73 pF·mm, teacher.md:n kuvaviittaukset luettavia. en vastaa fi-lähdettä muutetuilla riveillä (pisteet, luvut, desimaalipiste).

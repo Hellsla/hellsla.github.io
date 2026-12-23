@@ -1,23 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 5718b7f99b02bd79
+CONTENT-HASH: 2fca4434c01bfa19
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:185 (exp-2), 343 (conclusion) — no experiment is `"core": true`, so only exp-1 is in view; the mass-in-vacuum test (slot goal, reveals pred-2), the air experiment and the conclusion sit under "More to investigate", which a student may skip. — Set `"core": true` on exp-2 (or exp-3).
-- assets/sims/fy1/fy1-6 (readout) — in vacuum the readout shows "v : t = 9.81 m/s²" beside exp-1, whose question asks the student to calculate Δv/Δt, so it can be copied. — Ask for something the readout does not show (e.g. Δv from 1.0 s to 3.0 s), or add to the question what v : t has to do with the calculated quotient.
-- assets/sims/fy1/fy1-6 (graph) — in vacuum series B covers series A, so one line shows although the legend names two. — Dash B or widen A.
-- lesson.md:45 (figure same-fall) — the 5 kg ball is larger, while the paragraph beside it and the simulation compare balls of the same size. — Draw both the same size.
-- inquiry.json:357 — the criterion about model values asks for something the prompt at line 352 does not. — Add "Say also where the numbers come from."
+- Major, not fully resolved (hero / prediction 2): the text no longer states the Moon result, but the hero picture still shows it. Hammer and feather fall side by side to one dashed line, and the alt text says they are at the same height at every moment. A student who knows the Moon has no air can read off "same speed" before predicting. I hold this below Blocking: it takes reading the picture and carrying it over to two balls of 1 kg and 8 kg. The image is teacher-approved and unchanged; a later version could show only the moment of release, with matching alt text.
+- Minor: the hero's growing gaps (also in the alt text) hint that the speed increases, though not that it does so steadily (prediction 1).
+- Earlier point stands: experiments 2 and 3 (the mass comparison) are behind "more to explore" on a phone.
+- Earlier point stands: the start-state box names the parameter differently from the control ("environment").
+- Experiment 1 already answers prediction 2; lesson.md line 43 calls a model an experiment; the exit ticket does not test the mass idea.
 
 ## Checked
-- Learning path: retrieval, predictions, experiments, theory, staged example, transfer; slot goals met, nothing beyond FY1.
-- Predictions precede evidence; exp-1 to exp-3 can refute the wrong options; air values emerge from the drag model and can refute "mass never matters".
-- The Moon hook largely gives away pred-2's direction; the student still has to transfer it to 1 kg and 8 kg balls: acceptable.
-- Variable control: only the varied quantity is unlocked in each experiment; vacuum results are called model values.
-- Figures sit beside their paragraphs at 1280 px and are legible at 390 px; hero shows the Miksi question.
-- Worked example: seven stages, symbolic first, conversion explained, reasonableness.
-- Simulation at 390 and 1280 px: controls and readout readable, explanations in closed boxes, locked controls marked.
-- Checks and feedback target real misconceptions; explain criteria observable; exit ticket tests v = gt with another g.
-- Workload fits one lesson; data task, reflection and error task optional.
-- English reads cleanly; "free fall" is still to be added to the glossary. Exercises not judged.
+- Delta review over the previous PASS (1c7204215a688cf8): the opening question and the hook text, not a new full review.
+- Hook, opening question and review question (pr-matka) no longer state that hammer and feather land together.
+- Hero image viewed; its alt text read.
+- Later text still fits: the conclusion prompt does not refer to the opening; the reflect prompt returns to the hammer and feather after the experiments and theory, where "equally fast on the Moon" is established.
+- reviews.py hash 2fca4434c01bfa19.

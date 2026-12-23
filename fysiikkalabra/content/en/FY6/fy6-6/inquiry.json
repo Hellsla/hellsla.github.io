@@ -283,7 +283,7 @@
       "prompt": "The resistors $R_1 = 4.0\\,\\Omega$ and $R_2 = 8.0\\,\\Omega$ are connected in series to a $12\\,\\text{V}$ voltage source. A student calculates the powers of the resistors like this:\n\n$$\\begin{aligned} P_1 &= \\frac{(12\\,\\text{V})^2}{4.0\\,\\Omega} = 36\\,\\text{W} \\\\ P_2 &= \\frac{(12\\,\\text{V})^2}{8.0\\,\\Omega} = 18\\,\\text{W} \\end{aligned}$$\n\nWhere is the error?",
       "choices": [
         {
-          "text": "The full voltage of the source is not across the resistors: the current is $1.0\\,\\text{A}$, so the powers are $4.0\\,\\text{W}$ and $8.0\\,\\text{W}$.",
+          "text": "The full voltage of the source is not across each resistor: the current is $1.0\\,\\text{A}$, so the powers are $4.0\\,\\text{W}$ and $8.0\\,\\text{W}$.",
           "correct": true,
           "feedback": "Correct. In a series connection the voltage of the source is shared among the resistors: $U_1 = 4.0\\,\\text{V}$ and $U_2 = 8.0\\,\\text{V}$. The error could have been noticed from conservation of energy: the student's powers add up to $54\\,\\text{W}$, but the source gives only $12\\,\\text{V} \\cdot 1.0\\,\\text{A} = 12\\,\\text{W}$."
         },

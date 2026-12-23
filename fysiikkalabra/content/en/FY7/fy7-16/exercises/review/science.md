@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1158a87cfa9aa918
+CONTENT-HASH: aa45646d019fccf8
 
 ## Blocking
 
 ## Polish
+- exercises.json:118 (L2-01, mistake 0.56) — "rotation frequency" is not the quantity f of a charger, where nothing rotates — "The frequency and the angular frequency are different quantities".
+- solutions.md:256 (L2-09, Reasonableness) — 4.40 V and 2.95 V are the simulation's values for 3 mm and 6 mm; the sentence does not name the distances — add them.
 
 ## Checked
-- Delta: the Formula steps became aligned derivations; no number, answer, unit or tolerance changed.
-- The decibel chain is right: $\lg(P_0/P) = A/(10\,\text{dB})$, so $P = P_0\cdot 10^{-A/(10\,\text{dB})}$. So are $L = A/a$ and the slope $a = A/L = \Delta A/\Delta L$ (a line through the origin, since $A = aL$).
-- The induction hob: $\Phi_0 = B_0\pi r^2$, $e_0 = 2\pi f\Phi_0$, $U = e_0/\sqrt2$ and $P = e_0^2/(2R)$. With equal powers, $f_\text{C} = f\sqrt{R_\text{C}/R_\text{A}}$. Right.
-- Charging distance: $e_0 = N\cdot 2\pi f\Phi_0$, and linear interpolation for $\Phi_\text{min}$. Turns ratio: $e_0'/e_0 = \Phi_0'/\Phi_0$ at the same $N$ and $f$. Right.
-- Heating time: $\eta P t = cm\Delta T$ is a balance written first. The fibre delay: $v = c/n$ and $t = nL/c$.
-- The English Formula LaTeX is the same as the passed Finnish one in all 21 solutions (compared by script).
-- Hash 1158a87cfa9aa918 at the start and at the end.
+- Scope: the delta only (mistake feedback, "exact" for L3-01, L2-09 solution, charger-points picture).
+- L3-01: 1172 : 111.1 = 10.55, so 11 sections and 10 amplifiers; the answer is a count, so exact is right.
+- L3-02: 3.192 kW is e0²/R, the power from peak values; the new feedback names that error.
+- L2-09 recomputed from the two-coil flux: ratio 0.669; 4.40 V becomes 2.94-2.95 V; lines at equal flux steps 6 and 4 per side, 12 and 8 in all.
+- Picture charger-points looked at: 6 and 4 dark lines on each side, and the current and field directions agree.
+- All mistake values and answers equal the Finnish ones (script), and every feedback names the same error; no value lies inside a tolerance.
+- Hash the same at the start and the end.

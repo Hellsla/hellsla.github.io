@@ -118,7 +118,7 @@ Jaksonaika ei ole kiinteä ominaisuus, koska se muuttuu taajuuden mukana. Se ei 
 **Annettu:** kuuden peräkkäisen huipun ajat taulukossa: ensimmäinen $t_1 = 0{,}42\,\text{s}$ ja kuudes $t_6 = 3{,}47\,\text{s}$
 **Kysytty:** värähtelyn taajuus $f$ hertseinä
 **Periaate:** Kahden peräkkäisen huipun väli on yksi jaksonaika. Huipussa kappale on samassa paikassa ja liikkeen vaihe on sama. Ensimmäisen ja kuudennen huipun välissä on viisi jaksoa, ei kuutta. Kun käytät koko mittaussarjaa, lukemisen epätarkkuus jakautuu usealle jaksolle. Taajuus saadaan jaksonajan käänteislukuna.
-**Taulukon lukeminen:** Taulukosta luetaan ensimmäisen huipun aika $0{,}42\,\text{s}$ ja kuudennen huipun aika $3{,}47\,\text{s}$. Niiden väliin mahtuu viisi huippujen väliä.
+**Kuvaajan lukeminen:** Taulukosta luetaan ensimmäisen huipun aika $0{,}42\,\text{s}$ ja kuudennen huipun aika $3{,}47\,\text{s}$. Niiden väliin mahtuu viisi huippujen väliä.
 **Kaava:** $$\begin{aligned} t_6 - t_1 &= 5T \\ T &= \dfrac{t_6 - t_1}{5} \\ f &= \dfrac{1}{T} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Ajat ovat sekunteina, joten taajuus tulee hertseinä.
 **Sijoitus:** $T = \dfrac{3{,}47\,\text{s} - 0{,}42\,\text{s}}{5} = \dfrac{3{,}05\,\text{s}}{5} = 0{,}61\,\text{s}$, joten $f = \dfrac{1}{0{,}61\,\text{s}} = 1{,}639\,\text{Hz}$
@@ -141,7 +141,7 @@ Käsin ajanotossa virhe on samaa suuruusluokkaa riippumatta heilahdusten määr�
 **Annettu:** tasapainoaseman ohitukset hetkinä $0{,}00\,\text{s}$ (ylös), $0{,}37\,\text{s}$ (alas), $0{,}75\,\text{s}$ (ylös), $1{,}12\,\text{s}$ (alas) ja $1{,}49\,\text{s}$ (ylös). Oppilaan tulos on $T = 0{,}37\,\text{s}$.
 **Kysytty:** oppilaan virhe ja oikea taajuus $f$ hertseinä
 **Periaate:** Jaksonaika on aika, jonka kuluttua kappale on samassa paikassa ja liikkuu samaan suuntaan. Peräkkäisissä ohituksissa suunta vaihtuu (taulukossa ylös ja alas vuorotellen). Niiden väli on siis vain puoli jaksoa. Täysi jakso mitataan samansuuntaisten ohitusten väliltä.
-**Taulukon lukeminen:** Taulukosta valitaan vain ylöspäin tapahtuvat ohitukset hetkinä $0{,}00\,\text{s}$, $0{,}75\,\text{s}$ ja $1{,}49\,\text{s}$. Ensimmäisen ja viimeisen väliin mahtuu kaksi täyttä jaksoa.
+**Kuvaajan lukeminen:** Taulukosta valitaan vain ylöspäin tapahtuvat ohitukset hetkinä $0{,}00\,\text{s}$, $0{,}75\,\text{s}$ ja $1{,}49\,\text{s}$. Ensimmäisen ja viimeisen väliin mahtuu kaksi täyttä jaksoa.
 **Kaava:** $$\begin{aligned} t_5 - t_1 &= 2T \\ T &= \dfrac{t_5 - t_1}{2} \\ f &= \dfrac{1}{T} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Ajat ovat sekunteina.
 **Sijoitus:** Ylöspäin ohitukset ovat hetkinä $t_1 = 0{,}00\,\text{s}$, $t_3 = 0{,}75\,\text{s}$ ja $t_5 = 1{,}49\,\text{s}$. Niiden välillä on kaksi jaksoa. $T = \dfrac{1{,}49\,\text{s} - 0{,}00\,\text{s}}{2} = 0{,}745\,\text{s}$ ja $f = \dfrac{1}{0{,}745\,\text{s}} = 1{,}342\,\text{Hz}$

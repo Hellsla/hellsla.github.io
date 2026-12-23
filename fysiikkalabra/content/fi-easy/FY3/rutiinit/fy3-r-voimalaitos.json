@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Voimalaitoksen energiaketju",
+ "variantit": {
+  "polttoaine": {
+   "tilanne": "Kuvassa on voimalaitoksen teho eri vaiheissa. $P_\\text{o}$ on polttoaineen teho. $P_3$ on sähköteho. Laitos tekee sähköenergiaa $E_\\text{s}={{e}}\\,\\text{MWh}$.",
+   "kysymys": "Kuinka paljon polttoaineen energiaa kuluu? Anna vastaus megawattitunteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytään polttoaineen energia $E_\\text{o}$. Annettu: $E_\\text{s}={{e}}\\,\\text{MWh}$. Kuvasta: $P_\\text{o}={{po}}\\,\\text{MW}$ ja $P_3={{pe}}\\,\\text{MW}$.",
+    "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa polttoaineen energiasta muuttuu sähköksi.",
+    "**Kaava.** $\\eta=\\dfrac{P_3}{P_\\text{o}}=\\dfrac{E_\\text{s}}{E_\\text{o}}$, eli $E_\\text{o}=\\dfrac{P_\\text{o}}{P_3}E_\\text{s}$",
+    "**Muunnokset.** Et tarvitse muunnoksia. Tehojen yksiköt supistuvat.",
+    "**Sijoitus.** $E_\\text{o}=\\dfrac{{{po}}\\,\\text{MW}}{{{pe}}\\,\\text{MW}}\\cdot {{e}}\\,\\text{MWh}$",
+    "**Vastaus.** $E_\\text{o}\\approx {{a}}\\,\\text{MWh}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Polttoaineen energiaa kuluu noin kolme kertaa enemmän kuin sähköä saadaan."
+   ],
+   "kuva_alt": "Pylväät: polttoaine 400 MW, kattilan jälkeen 350 MW, höyrykierron jälkeen 150 MW ja sähkö 140 MW."
+  },
+  "sahkoteho": {
+   "tilanne": "Voimalaitoksen polttoaineteho on $P_\\text{o}={{p}}\\,\\text{MW}$. Hyötysuhteet ovat: kattila ${{e1}}\\,\\%$, höyrykierto ${{e2}}\\,\\%$ sekä generaattori ja muuntaja yhteensä ${{e3}}\\,\\%$.",
+   "kysymys": "Mikä on laitoksen sähköteho? Anna vastaus megawatteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytään sähköteho $P_\\text{s}$. Annettu: $P_\\text{o}={{p}}\\,\\text{MW}$ ja kolme hyötysuhdetta.",
+    "**Periaate.** Jokainen vaihe saa tehon edellisestä vaiheesta. Siksi hyötysuhteet kerrotaan keskenään.",
+    "**Kaava.** $P_\\text{s}=\\eta_1\\eta_2\\eta_3P_\\text{o}$",
+    "**Muunnokset.** Muuta prosentit desimaaliluvuiksi. Esimerkiksi $50\\,\\%=0{,}50$.",
+    "**Sijoitus.** $P_\\text{s}={{e1}}\\,\\%\\cdot {{e2}}\\,\\%\\cdot {{e3}}\\,\\%\\cdot {{p}}\\,\\text{MW}$",
+    "**Vastaus.** $P_\\text{s}\\approx {{a}}\\,\\text{MW}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Sähköteho on alle puolet polttoainetehosta."
+   ]
+  }
+ },
+ "virheet": {
+  "kertoi": "Kerroit hyötysuhteella. Polttoaineen energiaa kuluu enemmän kuin sähköä saadaan. Siksi jaa hyötysuhteella.",
+  "pylvas": "Luit väärän pylvään. Sähköteho on viimeinen pylväs $P_3$.",
+  "yksi": "Käytit vain yhtä hyötysuhdetta. Kerro kaikki hyötysuhteet."
+ }
+}

@@ -7,7 +7,11 @@
       "text": "Pariston lähdejännite on $1{,}58\\,\\text{V}$ ja sisäinen resistanssi $0{,}25\\,\\Omega$. Paristosta otetaan virta $0{,}80\\,\\text{A}$. Kuinka suuri on pariston napajännite?",
       "answer": 1.38,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2, "feedback": "Tämä on sisäisen resistanssin jännite. Miten se liittyy lähdejännitteeseen ja napajännitteeseen?"},
+        {"value": 1.78, "feedback": "Kun paristosta otetaan virtaa, onko napajännite suurempi vai pienempi kuin lähdejännite?"}
+      ]
     },
     {
       "id": "fy6-8-L1-02",
@@ -31,7 +35,10 @@
       "text": "Kolme samanlaista paristoa on kytketty rinnan. Kunkin pariston sisäinen resistanssi on $0{,}45\\,\\Omega$. Kuinka suuri on paristoryhmän sisäinen resistanssi?",
       "answer": 0.15,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.35, "feedback": "Laskit sisäiset resistanssit kuin paristot olisivat sarjassa. Miten paristot on tässä kytketty?"}
+      ]
     },
     {
       "id": "fy6-8-L1-05",
@@ -109,7 +116,11 @@
       "text": "Uuden pariston lähdejännite on $1{,}50\\,\\text{V}$. Kun paristosta otetaan virta $0{,}50\\,\\text{A}$, sen napajännite on $1{,}31\\,\\text{V}$. Kuinka suuri on pariston sisäinen resistanssi?",
       "answer": 0.38,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.62, "feedback": "Jännite jaettuna virralla antaa ulkoisen kuorman resistanssin. Sisäinen resistanssi näkyy siinä, miten napajännite muuttuu."},
+        {"value": 3, "feedback": "Lähdejännite jaettuna virralla antaa koko piirin resistanssin. Mikä osa siitä on pariston sisällä?"}
+      ]
     }
   ],
   "level2": [
@@ -119,7 +130,11 @@
       "text": "Paristoon kytketään vuorotellen kaksi eri kuormitusvastusta. Ensimmäisellä vastuksella virta on $0{,}20\\,\\text{A}$ ja napajännite $4{,}30\\,\\text{V}$, toisella virta on $0{,}80\\,\\text{A}$ ja napajännite $3{,}70\\,\\text{V}$. Kuinka suuri on pariston sisäinen resistanssi?",
       "answer": 1.0,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 21.5, "feedback": "Jännite jaettuna virralla antaa ulkoisen kuorman resistanssin. Sisäinen resistanssi näkyy siinä, miten napajännite muuttuu."},
+        {"value": 4.625, "feedback": "Jännite jaettuna virralla antaa ulkoisen kuorman resistanssin. Sisäinen resistanssi näkyy siinä, miten napajännite muuttuu."}
+      ]
     },
     {
       "id": "fy6-8-L2-02",
@@ -135,7 +150,11 @@
       "text": "Taskulampun lamppu, jonka resistanssi on $3{,}0\\,\\Omega$, kytketään paristoon, jonka lähdejännite on $4{,}5\\,\\text{V}$ ja sisäinen resistanssi $1{,}5\\,\\Omega$. Lampun resistanssi oletetaan vakioksi. Kuinka suuri on lampun teho?",
       "answer": 3.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.75, "feedback": "Paristolla on sisäinen resistanssi. Mitä se tekee virralle?"},
+        {"value": 4.5, "feedback": "Tämä on pariston kehittämä teho. Kaikki siitä ei päädy lamppuun."}
+      ]
     },
     {
       "id": "fy6-8-L2-04",
@@ -144,7 +163,11 @@
       "text": "Kaksi paristoa on kytketty sarjaan, ja niiden kuormana on vastus $2{,}4\\,\\Omega$. Kummankin pariston lähdejännite on $1{,}5\\,\\text{V}$ ja sisäinen resistanssi $0{,}30\\,\\Omega$. Kuinka suuri virta kulkee vastuksen läpi?",
       "answer": 1.0,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.25, "feedback": "Paristolla on sisäinen resistanssi. Mitä se tekee virralle?"},
+        {"value": 1.111, "feedback": "Sarjassa on kaksi paristoa. Kuinka monen sisäisen resistanssin läpi virta kulkee?"}
+      ]
     },
     {
       "id": "fy6-8-L2-05",
@@ -347,7 +370,11 @@
       "figure": "fy6-8/ex-graph-car",
       "answer": 0.02,
       "unit": "Ω",
-      "tolerance": 0.04
+      "tolerance": 0.04,
+      "mistakes": [
+        {"value": 0.22, "feedback": "Jännite jaettuna virralla antaa ulkoisen kuorman resistanssin. Sisäinen resistanssi näkyy siinä, miten napajännite muuttuu."},
+        {"value": 0.028, "feedback": "Jännite jaettuna virralla antaa ulkoisen kuorman resistanssin. Sisäinen resistanssi näkyy siinä, miten napajännite muuttuu."}
+      ]
     }
   ],
   "level3": [
@@ -357,15 +384,22 @@
       "text": "Retkivalaisimessa on kaksi samanlaista paristoa rinnan, jotta valaisin toimisi pidempään. Kummankin pariston lähdejännite on $1{,}5\\,\\text{V}$ ja sisäinen resistanssi $0{,}40\\,\\Omega$. Valaisimen lampun resistanssi on $0{,}80\\,\\Omega$, ja sen oletetaan pysyvän vakiona. Kuinka suuri virta kulkee kunkin pariston läpi?",
       "answer": 0.75,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "Tämä on lampun virta. Miten virta jakautuu rinnakkaisille paristoille?"}
+      ]
     },
     {
-      "id": "fy6-8-L3-02",
+      "id": "fy6-8-L3-02", "figure": "fy6-8/task-cells",
       "level": 3,
       "text": "Taskulamppuun asetetaan kolme paristoa sarjaan, mutta yksi niistä asetetaan vahingossa väärin päin. Kunkin pariston lähdejännite on $1{,}5\\,\\text{V}$ ja sisäinen resistanssi $0{,}25\\,\\Omega$. Lampun resistanssi on $4{,}0\\,\\Omega$, ja sen oletetaan pysyvän vakiona. Kuinka suuri virta kulkee lampun läpi?",
       "answer": 0.315789,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.9474, "feedback": "Yksi paristo on väärin päin. Vaikuttaako sen lähdejännite samaan suuntaan kuin muiden?"},
+        {"value": 0.375, "feedback": "Paristolla on sisäinen resistanssi. Mitä se tekee virralle?"}
+      ]
     },
     {
       "id": "fy6-8-L3-03",

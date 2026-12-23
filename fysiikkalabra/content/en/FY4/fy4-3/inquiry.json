@@ -32,7 +32,7 @@
         },
         {
           "text": "The velocity increases steadily, because the position increases all the time.",
-          "feedback": "The position increases, but by the same amount every second, so the velocity stays the same. An increasing velocity would show in the $(t, x)$ graph as a curve bending upwards (chapter *Position, velocity and uniform motion as graphs*)."
+          "feedback": "The position increases, but by the same amount every second, so the velocity stays the same. An increasing velocity would show in the $(t, x)$ graph as a curve bending upwards (chapter *Acceleration and uniformly accelerated motion*)."
         },
         {
           "text": "The stone is at rest, because the graph is straight and not curved.",

@@ -1,31 +1,25 @@
 VERDICT: PASS
-CONTENT-HASH: 18840f3bc3f94960
+CONTENT-HASH: aa4afd9432d5afb9
 
 ## Blocking
-None.
+None. Both earlier findings are fixed: k1 e (air drag on the slow magnet is small, so it does not explain the difference) and k2 b (radius about 6,6 cm at 240 V).
 
 ## Polish
-- k2 d, Periaate: "kun nopeus on kohtisuorassa kenttään" attaches the condition to the wrong claim (carried over). The magnetic force is always perpendicular to both; v ⊥ B is what makes the path a circle.
-- k7 c, Hyväksytään myös: could accept uncertainties combined in quadrature (2.6 %); same conclusion.
-- k2 a: the task says Δ(r²) ≈ 2rΔr, the model answer writes "=". Use ≈ in both.
-- k1 d: "magneettivuon Φ muutos ajan funktiona näkyy kuvassa" can be read as a graph of ΔΦ; "Kuvassa on magneettivuo Φ ajan funktiona" is exact (carried over).
-- k3 d: "vastus [saisi] lämpöä" could be "vastuksen sisäenergia kasvaisi" (carried over).
+- k1 e): NYT "ja nopeus pysyy vakiona" -> UUSI "ja nopeus on lyhyen alun jälkeen lähes vakio".
+- k2 d) Periaate: the magnetic force is perpendicular to the velocity and the field at every angle. Delete ", kun nopeus on kohtisuorassa kenttään".
+- k3 a) Järkevyys: NYT "noin kymmenesosa voltista" -> UUSI "muutama kymmenesosa volttia" (the result is 0,30 V).
+- k3 d): the rubric asks for "tekee negatiivista työtä", which the model answer never says. NYT "Oikeassa tilanteessa magneettinen voima vastustaa liikettä." -> UUSI "Oikeassa tilanteessa magneettinen voima vastustaa liikettä ja tekee negatiivista työtä."
 
 ## Checked
-- Own script from the task data agrees with answers.py, tasks.json and solutions.md:
-  - k1: d 0.08 V; i 73.7°.
-  - k2: 1.739e11 C/kg; extreme slopes 1.690e-5 and 1.859e-5 m²/V, so ±0.084e11 C/kg.
-  - k3: 0.30 V, 0.50 A, 0.060 N, 0.15 W = I²R.
-  - k4: 40 Hz, 12.37 V, 0.0516 T, 2788 turns, 3.72 A.
-  - k5: 3.327, 3.347, 3.321 µm; ±27, 12, 6 nm; k = 6.
-  - k6: 1.728 MW (14.4 %), 57.1 kW (0.48 %); 500 turns; 334 175 €/a; 8.98 a (9.67 a with transformer losses).
-  - k7: b = 2.758e-3 m K, 4.8 % low; T against 1/λ gives slope b; 9.47 µm; 5269 K.
-- k7 c, new sum: 0.0346 at 2200 K and 0.0330 at 3000 K, so "3–3.5 %" and "3.5 %" are right. 4.8 % is still larger and all five products λT are low, so "probably systematic" stands. Solution and rubric agree.
-- k2 a, new hint Δ(r²) ≈ 2rΔr: right for Δr much smaller than r; matches rubric, solution and drawn bars.
-- Terms: magneettivuon tiheys, hilavakio and kuori are used throughout; no old form is left. The added explanation of hilavakio (distance between two adjacent slits) is right.
-- Against the Finnish exam: same points, correct options, answers, tolerances and criteria.
-- Rubric points sum to each part; criteria ask only what the task gives.
-- Osa 1: exactly one correct option per item, distractors wrong, explanations right.
-- Lenz direction, energy argument, emissivity shift, thin film and scope are in order.
-- Figures checked from source, not on a rendered page.
-- practice.py check: OK. Hash 18840f3bc3f94960 at start and end.
+Full read in the earlier round (tasks.json, solutions.md, figures.json, figures.py, answers.py, all 4 figures; hash ae032786194f55cd), with my own calculation of k1 d, h, i; k2 a-c; k3 a, c, d; k4 a-c; k5 a-c; k6 a-d; k7 b-e. All agreed.
+
+Delta f60eb315eb..HEAD, every change read:
+- k1 c: currents and distance named; the formula and the answer F are unchanged and right.
+- k1 e and k2 b: the fixes above.
+- k3 text: parallel rails in the plane of the paper, one above the other. This fits the field into the page, the current upwards in the rod and e = vBl.
+- k5 d Periaate: path difference written correctly.
+- k6 d: at half the power the loss is a quarter. Right, as the loss goes as the square of the current at constant voltage.
+- k7 graph: the label (2,0; 550) has moved below the line. Looked at the rendered figure: the label still belongs to the right point.
+- k4 graph description: 6,25, 12,5, 18,75 and 25 ms match T = 25 ms and the peak 17,5 V.
+
+practice.py check: OK.

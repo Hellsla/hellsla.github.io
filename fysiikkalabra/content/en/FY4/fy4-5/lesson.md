@@ -2,7 +2,7 @@
 
 > **Why** can a sled press on the ground beneath it differently when it is pulled upward at an angle by a rope than when it simply stands still?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a winter yard. On the left a sled stands still and has sunk deep into the snow. On the right a child pulls an identical sled by a rope slanting upwards, and the track it leaves in the snow is shallower." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a winter yard. On the left a sled stands still in the snow. On the right a child pulls an identical sled by a rope slanting upwards." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -38,7 +38,7 @@ A free-body diagram is always drawn with the same eight steps. They are worth go
 3. **Draw the object and the forces.** Draw the object simplified to a rectangle. Draw one arrow for each force, starting at the point where the force acts. The arrow of a pushing force may also end at that point.
     - The weight $\overline{G}$ points straight down.
     - The normal force $\overline{N}$ is perpendicular to the contact surface and pushes the object away from the surface. It does not always point up: a ceiling pushes down and a wall pushes sideways.
-    - The friction force $\overline{F}_\mu$ is parallel to the contact surface. Its direction comes from the direction in which the object slides, or tends to slide, relative to the surface. It does not always oppose the velocity. The friction arrow starts at a corner of the contact surface, outside the object, or ends there. It is not drawn along a side of the object from the middle of the side.
+    - The friction force $\overline{F}_\mu$ is parallel to the contact surface. Its direction comes from the direction in which the object slides, or tends to slide, relative to the surface. It does not always oppose the velocity. The friction arrow starts at a corner of the contact surface and points outwards, away from the object, or ends at that corner. It is not drawn along a side of the object from the middle of the side.
     - The tension $\overline{T}$ acts along the rope and pulls the object toward the rope.
     - Air drag is drawn only when the situation and its assumptions call for it.
 4. **Name the forces.** Give each force its own symbol. Two similar forces are told apart with subscripts, for example $\overline{T}_1$ and $\overline{T}_2$.

@@ -193,7 +193,7 @@ Pallopinta ei kelpaa, koska mittaustulokset hajaantuvat eri etäisyyksille. Pilv
 ## fy8-5-L1-07
 **Kysytty:** mitä $5000$ mittauksen pistepilvi kuvaa.
 **Periaate:** Todennäköisyystulkinnan mukaan aalto ei kerro hiukkasen paikkaa vaan sen, kuinka todennäköisesti hiukkanen havaitaan kussakin kohdassa. Yksittäinen mittaus antaa yhden satunnaisen tuloksen, ja jakauma näkyy vasta monesta mittauksesta.
-**Mallivastaus:** Pilvi kuvaa mittaustulosten jakaumaa: pisteitä on eniten siellä, missä elektroni havaitaan todennäköisimmin, joten pilvi on tiheimmillään ytimen lähellä. Jokainen piste on oma, toisista riippumaton mittaustulos, joten pisteet eivät ole elektronin reitti. Sumenemisselitys ei kelpaa, koska jokainen mittaus löytää elektronin tarkasti yhdestä kohdasta, ja pilvi syntyy vasta tulosten kertymisestä. Elektroni ei myöskään hajoa osiin, vaan jokaisessa mittauksessa havaitaan kokonainen elektroni.
+**Mallivastaus:** Pilvi kuvaa mittaustulosten jakaumaa: pisteitä on eniten siellä, missä elektroni havaitaan todennäköisimmin, joten pilvi on tiheimmillään ytimen lähellä. Jokainen piste on oma, toisista riippumaton mittaustulos, joten pisteet eivät ole elektronin reitti. Mittalaitteen kohina ei kelpaa selitykseksi, koska jokainen piste on yhtä pätevä mittaustulos, ja pilvi syntyy vasta tulosten kertymisestä. Elektroni ei myöskään hajoa osiin, vaan jokaisessa mittauksessa havaitaan kokonainen elektroni.
 
 ## fy8-5-L1-08
 **Annettu:** alikuori $4\text{f}$; f-alikuorella on seitsemän orbitaalia; orbitaalilla enintään kaksi elektronia

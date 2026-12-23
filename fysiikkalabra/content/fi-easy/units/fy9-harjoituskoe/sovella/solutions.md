@@ -162,7 +162,7 @@ $$ ja $\dfrac{\Delta L}{L_0} = \dfrac{-3{,}62 \cdot 10^{-4}\,\text{m}}{1{,}31\,\
 **Periaate:** Putken päät määräävät, missä seisovan aallon solmut ja kuvut ovat. Suljetussa päässä ilma ei pääse liikkumaan, joten siellä on solmu. Avoimessa päässä on kupu.
 **Mallivastaus:** Tulpatun pillin suljetussa päässä on solmu ja avoimessa päässä kupu. Siksi perusvärähtelyssä pillin pituus on vain neljäsosa aallonpituudesta: $\lambda_1 = 4L$. Perustaajuus on $f_1 = \tfrac{v}{4L} = \tfrac{343{,}2\,\text{m/s}}{4 \cdot 1{,}31\,\text{m}} \approx 65{,}5\,\text{Hz}$. Se on puolet avoimen pillin perustaajuudesta, joten sävel on oktaavin matalampi.
 
-Lisäksi tulpatussa pillissä voi syntyä vain perustaajuuden parittomia kerrannaisia $3f_1, 5f_1, \ldots$ ($197\,\text{Hz}$, $328\,\text{Hz}$, …). Syy on se, että suljetussa päässä täytyy aina olla solmu. Avoimessa pillissä syntyvät kaikki kerrannaiset. Siksi tulpatun pillin sointiväri eli äänen laatu on erilainen. Ääni on pehmeämpi ja kuulostaa ontommalta.
+Lisäksi tulpatussa pillissä voi syntyä vain perustaajuuden parittomia kerrannaisia $3f_1, 5f_1, \ldots$ ($196\,\text{Hz}$, $327\,\text{Hz}$, …). Syy on se, että suljetussa päässä täytyy aina olla solmu. Avoimessa pillissä syntyvät kaikki kerrannaiset. Siksi tulpatun pillin sointiväri eli äänen laatu on erilainen. Ääni on pehmeämpi ja kuulostaa ontommalta.
 
 ### Yleisiä virheitä
 - a-kohdassa avoimelle putkelle käytetään neljäsosa-aallonpituutta. Silloin taajuudeksi tulee $65{,}5\,\text{Hz}$.
@@ -279,7 +279,7 @@ Siksi lämpötila nousee paljon korkeammaksi, ennen kuin luovutettu teho on yht�
 **Järkevyys:** Voima on yhtä suuri kuin noin $120\,\text{kg}$:n massan paino. Ikkuna täytyy siis tehdä paksusta lasista. Se sopii altaan valaisimiin.
 
 ### e)
-**Kysytty:** miksi valaisin näyttää reunalta katsottuna matalammalla kuin se on
+**Kysytty:** miksi valaisin näyttää reunalta katsottuna olevan lähempänä pintaa kuin se on
 **Periaate:** Valo taittuu vedestä ilmaan poispäin pinnan normaalista. Silmä ja aivot olettavat, että valo on kulkenut suoraan.
 **Mallivastaus:** Valaisimesta lähtevät säteet taittuvat vedenpinnassa poispäin normaalista. Niiden suunta siis loivenee. Kun taittunut säde tulee silmään, silmä jatkaa sitä suoraan taaksepäin. Jatkeet leikkaavat toisensa ylempänä kuin valaisimen todellinen paikka. Siksi valaisin ja altaan pohja näyttävät olevan lähempänä pintaa kuin $2{,}40\,\text{m}$:n syvyydessä.
 
@@ -493,10 +493,12 @@ $$
   <polyline points="90,115 92.5,110.5 95,105.5 97.5,101 100,96.5 102.5,92.5 105,88 107.5,84 110,80 112.5,76.5 115,73 117.5,70 120,67 122.5,64.5 125,62 127.5,60 130,58.5 132.5,57.5 135,56.5 137.5,56 140,55.5 142.5,56 145,56.5 147.5,57.5 150,58.5 152.5,60 155,62 157.5,64.5 160,67 162.5,70 165,73 167.5,76.5 170,80 172.5,84 175,88 177.5,92.5 180,96.5 182.5,101 185,105.5 187.5,110.5 190,115 192.5,119.5 195,124.5 197.5,129 200,133.5 202.5,137.5 205,142 207.5,146 210,150 212.5,153.5 215,157 217.5,160 220,163 222.5,165.5 225,168 227.5,170 230,171.5 232.5,172.5 235,173.5 237.5,174 240,174.5 242.5,174 245,173.5 247.5,172.5 250,171.5 252.5,170 255,168 257.5,165.5 260,163 262.5,160 265,157 267.5,153.5 270,150 272.5,146 275,142 277.5,137.5 280,133.5 282.5,129 285,124.5 287.5,119.5 290,115 292.5,110.5 295,105.5 297.5,101 300,96.5 302.5,92.5 305,88 307.5,84 310,80 312.5,76.5 315,73 317.5,70 320,67 322.5,64.5 325,62 327.5,60 330,58.5 332.5,57.5 335,56.5 337.5,56 340,55.5 342.5,56 345,56.5 347.5,57.5 350,58.5 352.5,60 355,62 357.5,64.5 360,67 362.5,70 365,73 367.5,76.5 370,80 372.5,84 375,88 377.5,92.5 380,96.5 382.5,101 385,105.5 387.5,110.5 390,115 392.5,119.5 395,124.5 397.5,129 400,133.5 402.5,137.5 405,142 407.5,146 410,150 412.5,153.5 415,157 417.5,160 420,163 422.5,165.5 425,168 427.5,170 430,171.5 432.5,172.5 435,173.5 437.5,174 440,174.5 442.5,174 445,173.5 447.5,172.5 450,171.5 452.5,170 455,168 457.5,165.5 460,163 462.5,160 465,157 467.5,153.5 470,150 472.5,146 475,142 477.5,137.5 480,133.5 482.5,129 485,124.5 487.5,119.5 490,115" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <polyline points="90,464 92.5,464 95,463.5 97.5,462.5 100,461.5 102.5,459.5 105,458 107.5,455.5 110,453 112.5,450 115,447 117.5,443.5 120,440 122.5,436 125,432 127.5,427.5 130,423.5 132.5,419 135,414.5 137.5,409.5 140,405 142.5,400.5 145,395.5 147.5,391 150,386.5 152.5,382.5 155,378 157.5,374 160,370 162.5,366.5 165,363 167.5,360 170,357 172.5,354.5 175,352 177.5,350.5 180,348.5 182.5,347.5 185,346.5 187.5,346 190,346 192.5,346 195,346.5 197.5,347.5 200,348.5 202.5,350.5 205,352 207.5,354.5 210,357 212.5,360 215,363 217.5,366.5 220,370 222.5,374 225,378 227.5,382.5 230,386.5 232.5,391 235,395.5 237.5,400.5 240,405 242.5,409.5 245,414.5 247.5,419 250,423.5 252.5,427.5 255,432 257.5,436 260,440 262.5,443.5 265,447 267.5,450 270,453 272.5,455.5 275,458 277.5,459.5 280,461.5 282.5,462.5 285,463.5 287.5,464 290,464 292.5,464 295,463.5 297.5,462.5 300,461.5 302.5,459.5 305,458 307.5,455.5 310,453 312.5,450 315,447 317.5,443.5 320,440 322.5,436 325,432 327.5,427.5 330,423.5 332.5,419 335,414.5 337.5,409.5 340,405 342.5,400.5 345,395.5 347.5,391 350,386.5 352.5,382.5 355,378 357.5,374 360,370 362.5,366.5 365,363 367.5,360 370,357 372.5,354.5 375,352 377.5,350.5 380,348.5 382.5,347.5 385,346.5 387.5,346 390,346 392.5,346 395,346.5 397.5,347.5 400,348.5 402.5,350.5 405,352 407.5,354.5 410,357 412.5,360 415,363 417.5,366.5 420,370 422.5,374 425,378 427.5,382.5 430,386.5 432.5,391 435,395.5 437.5,400.5 440,405 442.5,409.5 445,414.5 447.5,419 450,423.5 452.5,427.5 455,432 457.5,436 460,440 462.5,443.5 465,447 467.5,450 470,453 472.5,455.5 475,458 477.5,459.5 480,461.5 482.5,462.5 485,463.5 487.5,464 490,464" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <line x1="140" y1="55.5" x2="140" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="190" y1="115" x2="190" y2="346" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="190" y1="115" x2="190" y2="202" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="190" y1="232" x2="190" y2="346" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="240" y1="174.5" x2="240" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="340" y1="55.5" x2="340" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="390" y1="115" x2="390" y2="346" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="390" y1="115" x2="390" y2="202" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="390" y1="232" x2="390" y2="346" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="440" y1="174.5" x2="440" y2="405" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
 </svg>
 
@@ -687,7 +689,7 @@ Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan, ennen kuin
 **Kysytty:** mittausten kuvaaja ja siihen sovitettu malli
 **Kuvaaja:** Lämpötila piirretään pystyakselille ja syvyys vaaka-akselille. Pisteet ovat lähes suoralla, joten niihin sovitetaan suora. Suoraa ei pakoteta kulkemaan origon kautta, koska maanpinnan lämpötila ei ole $0\,{}^\circ\text{C}$. Ohjelman sovite on $T = 17{,}1\,\tfrac{{}^\circ\text{C}}{\text{km}} \cdot z + 6{,}7\,{}^\circ\text{C}$. Suoraa jatketaan katkoviivalla syvyyteen $6{,}0\,\text{km}$. Jatko merkitään ekstrapolaatioksi, koska sillä välillä ei ole mittauksia.
 
-<svg data-fig="fy9-harjoituskoe-s9-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: kallion lämpötila T celsiusasteina syvyyden z funktiona kilometreinä. Kuvaajassa on kuusi mittauspistettä syvyyksillä 0,5–3,0 km. Pisteet nousevat suoraan 15 asteesta 58 asteeseen. Sovitettu suora alkaa pystyakselilta noin 6,7 asteesta. Mitatulla välillä suora on yhtenäinen viiva. Syvyydestä 3 km syvyyteen 6 km se on katkoviiva, ja syvyydessä 6 km se on noin 109 astetta. Suoralta luetut pisteet (0 km; 6,7 °C) ja (3,0 km; 58,0 °C) on ympyröity." style="max-width:100%;font-size:24px">
+<svg data-fig="fy9-harjoituskoe-s9-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: kallion lämpötila T celsiusasteina syvyyden z funktiona kilometreinä. Kuvaajassa on kuusi mittauspistettä syvyyksillä 0,5–3,0 km. Pisteet nousevat suoraan 15 asteesta 58 asteeseen. Sovitettu suora alkaa pystyakselilta noin 6,7 asteesta. Mitatulla välillä suora on yhtenäinen viiva. Syvyydestä 3 km syvyyteen 6 km se on katkoviiva, ja syvyydessä 6 km se on noin 109 astetta. Suoralta luetut pisteet (0,75 km; 19,5 °C) ja (2,75 km; 53,7 °C) on ympyröity." style="max-width:100%;font-size:24px">
   <line x1="150" y1="380" x2="150" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="210" y1="380" x2="210" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="270" y1="380" x2="270" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -735,18 +737,20 @@ Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan, ennen kuin
   <polyline points="270,225.5 450,88.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 8"/>
   <line x1="450" y1="88.5" x2="450" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="90" y1="88.5" x2="450" y2="88.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="90" cy="362" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="270" cy="225.5" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="135" cy="328" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="255" cy="236.5" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
   <circle cx="120" cy="339" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="150" cy="318" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="180" cy="293.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="210" cy="270" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="240" cy="249" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="270" cy="225.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="144" y="346.5" width="105" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0;\ 6{,}7\,{}^\circ\text{C})$</span></div></foreignObject>
-  <foreignObject x="286" y="239.5" width="167" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(3{,}0\,\text{km};\ 58{,}0\,{}^\circ\text{C})$</span></div></foreignObject>
+  <circle cx="90" cy="362" r="6" fill="#e8590c"/>
+  <foreignObject x="19" y="350" width="60" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$6{,}7\,{}^\circ\text{C}$</span></div></foreignObject>
+  <foreignObject x="151" y="338" width="178" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0{,}75\,\text{km};\ 19{,}5\,{}^\circ\text{C})$</span></div></foreignObject>
+  <foreignObject x="271" y="246.5" width="178" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(2{,}75\,\text{km};\ 53{,}7\,{}^\circ\text{C})$</span></div></foreignObject>
   <foreignObject x="364" y="50.5" width="70" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\approx 109\,{}^\circ\text{C}$</span></div></foreignObject>
-  <foreignObject x="313" y="176" width="154" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{ekstrapolaatio}$</span></div></foreignObject>
+  <foreignObject x="212" y="112" width="154" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{ekstrapolaatio}$</span></div></foreignObject>
 </svg>
 
 **Mallivastaus:** Mitatulla välillä kallion lämpötila nousee tasaisesti, kun syvyys kasvaa. Pisteet poikkeavat suorasta vain muutaman asteen kymmenyksen. Sovitteen vakiotermi on $6{,}7\,{}^\circ\text{C}$. Se on lämpötila, jonka suora antaa maanpinnalla. Se on lähellä Suomen vuoden keskilämpötilaa. Kulmakerroin kertoo, kuinka paljon lämpötila nousee yhtä kilometriä kohti.
@@ -755,12 +759,12 @@ Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan, ennen kuin
 **Annettu:** a-kohdan sovitettu suora
 **Kysytty:** lämpötilan nousu kilometriä kohti eli suoran kulmakerroin $k$
 **Periaate:** Kulmakerroin luetaan sovitetulta suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan. Mittauspisteitä ei käytetä.
-**Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0\,\text{km};\ 6{,}7\,{}^\circ\text{C})$ ja $(3{,}0\,\text{km};\ 58{,}0\,{}^\circ\text{C})$.
+**Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0{,}75\,\text{km};\ 19{,}5\,{}^\circ\text{C})$ ja $(2{,}75\,\text{km};\ 53{,}7\,{}^\circ\text{C})$.
 **Kaava:** $k = \dfrac{\Delta T}{\Delta z}$
 **Muunnokset:** Ei tarvita. Lämpötilan muutos on sama celsiusasteina ja kelvineinä.
-**Sijoitus:** $k = \dfrac{58{,}0\,{}^\circ\text{C} - 6{,}7\,{}^\circ\text{C}}{3{,}0\,\text{km} - 0\,\text{km}} = \dfrac{51{,}3\,{}^\circ\text{C}}{3{,}0\,\text{km}} = 17{,}1\,\tfrac{{}^\circ\text{C}}{\text{km}}$
+**Sijoitus:** $k = \dfrac{53{,}7\,{}^\circ\text{C} - 19{,}5\,{}^\circ\text{C}}{2{,}75\,\text{km} - 0{,}75\,\text{km}} = \dfrac{34{,}2\,{}^\circ\text{C}}{2{,}00\,\text{km}} = 17{,}1\,\tfrac{{}^\circ\text{C}}{\text{km}}$
 **Vastaus:** Lämpötila nousee noin $17{,}1\,\tfrac{{}^\circ\text{C}}{\text{km}}$. Tuloksessa on kolme merkitsevää numeroa, kuten lämpötiloissa.
-**Järkevyys:** Suomessa kallioperän lämpötila nousee yleensä noin $15$–$20$ astetta kilometriä kohti. Tulos on tällä välillä.
+**Järkevyys:** Suomessa kallioperän lämpötila nousee noin $12$–$16$ astetta kilometriä kohti (GTK). Tulos on hieman suurempi, mutta se on samaa suuruusluokkaa.
 
 ### c)
 **Annettu:** sovite $T = 17{,}11\,\tfrac{{}^\circ\text{C}}{\text{km}} \cdot z + 6{,}67\,{}^\circ\text{C}$, syvyys $z = 6{,}0\,\text{km}$
@@ -824,63 +828,62 @@ Kallion hiukkaset alkavat liikkua enemmän. Se tarkoittaa, että kallion sisäen
 
 Suoraa ei pakoteta kulkemaan origon kautta, koska myös jousi itse värähtelee.
 
-<svg data-fig="fy9-harjoituskoe-s10-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: värähdysjakson neliö T² neliösekunteina punnuksen massan m funktiona kilogrammoina. Kuvaajassa on kuusi mittauspistettä massoilla 0,100–0,600 kg. Pisteet nousevat suoraan. Sovitettu suora leikkaa pystyakselin vähän origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0 kg; 0,032 s²) ja (0,600 kg; 0,979 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg." style="max-width:100%;font-size:24px">
-  <line x1="145.5" y1="380" x2="145.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="201.5" y1="380" x2="201.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="257" y1="380" x2="257" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="313" y1="380" x2="313" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="368.5" y1="380" x2="368.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="424.5" y1="380" x2="424.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+<svg data-fig="fy9-harjoituskoe-s10-graph" viewBox="0 0 600 430" role="img" aria-label="Kuvaaja: värähdysjakson neliö T² neliösekunteina punnuksen massan m funktiona kilogrammoina. Kuvaajassa on kuusi mittauspistettä massoilla 0,100–0,600 kg. Pisteet nousevat suoraan. Sovitettu suora leikkaa pystyakselin vähän origon yläpuolella, noin arvossa 0,032 s². Suoralta luetut pisteet (0,150 kg; 0,269 s²) ja (0,550 kg; 0,900 s²) on ympyröity. Kulmakerroin on noin 1,58 s²/kg." style="max-width:100%;font-size:24px">
+  <line x1="154.5" y1="380" x2="154.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="208.5" y1="380" x2="208.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="263" y1="380" x2="263" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="317" y1="380" x2="317" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="371.5" y1="380" x2="371.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="425.5" y1="380" x2="425.5" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="480" y1="380" x2="480" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="326.5" x2="480" y2="326.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="273.5" x2="480" y2="273.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="220" x2="480" y2="220" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="166.5" x2="480" y2="166.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="113.5" x2="480" y2="113.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="60" x2="480" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="89" y1="380" x2="494" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="100" y1="326.5" x2="480" y2="326.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="273.5" x2="480" y2="273.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="220" x2="480" y2="220" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="166.5" x2="480" y2="166.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="113.5" x2="480" y2="113.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="60" x2="480" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="380" x2="494" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M506,380 L493,386 L493,374 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="90" y1="381" x2="90" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M90,34 L96,47 L84,47 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="145.5" y1="380" x2="145.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="201.5" y1="380" x2="201.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="179" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}2$</div></foreignObject>
-  <line x1="257" y1="380" x2="257" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="313" y1="380" x2="313" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="290.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}4$</div></foreignObject>
-  <line x1="368.5" y1="380" x2="368.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="424.5" y1="380" x2="424.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="402" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}6$</div></foreignObject>
+  <line x1="100" y1="381" x2="100" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,34 L106,47 L94,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="154.5" y1="380" x2="154.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="208.5" y1="380" x2="208.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="186" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}2$</div></foreignObject>
+  <line x1="263" y1="380" x2="263" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="317" y1="380" x2="317" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="294.5" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}4$</div></foreignObject>
+  <line x1="371.5" y1="380" x2="371.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="425.5" y1="380" x2="425.5" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="403" y="389.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0{,}6$</div></foreignObject>
   <line x1="480" y1="380" x2="480" y2="387" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="83" y1="326.5" x2="90" y2="326.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="33" y="312" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}2$</div></foreignObject>
-  <line x1="83" y1="273.5" x2="90" y2="273.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="33" y="259" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}4$</div></foreignObject>
-  <line x1="83" y1="220" x2="90" y2="220" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="33" y="205.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}6$</div></foreignObject>
-  <line x1="83" y1="166.5" x2="90" y2="166.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="33" y="152" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}8$</div></foreignObject>
-  <line x1="83" y1="113.5" x2="90" y2="113.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="33" y="99" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1{,}0$</div></foreignObject>
-  <line x1="83" y1="60" x2="90" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="33" y="45.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1{,}2$</div></foreignObject>
-  <foreignObject x="60" y="385.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <line x1="93" y1="326.5" x2="100" y2="326.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="312" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}2$</div></foreignObject>
+  <line x1="93" y1="273.5" x2="100" y2="273.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="259" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}4$</div></foreignObject>
+  <line x1="93" y1="220" x2="100" y2="220" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="205.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}6$</div></foreignObject>
+  <line x1="93" y1="166.5" x2="100" y2="166.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="152" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}8$</div></foreignObject>
+  <line x1="93" y1="113.5" x2="100" y2="113.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="99" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1{,}0$</div></foreignObject>
+  <line x1="93" y1="60" x2="100" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="45.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1{,}2$</div></foreignObject>
+  <foreignObject x="70" y="385.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="512" y="365.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$m\ (\text{kg})$</div></foreignObject>
-  <foreignObject x="80" y="3.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T^2\ (\text{s}^2)$</div></foreignObject>
-  <polyline points="90,371.5 480,76.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="90" cy="371.5" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <circle cx="424.5" cy="119" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="424.5" y1="119" x2="424.5" y2="380" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="90" y1="119" x2="424.5" y2="119" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="145.5" cy="329" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="201.5" cy="288.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="257" cy="244.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="313" cy="201" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="368.5" cy="162.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="424.5" cy="118.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <line x1="100" y1="373.5" x2="136" y2="360" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="140" y="347" width="149" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0;\ 0{,}032\,\text{s}^2)$</span></div></foreignObject>
-  <foreignObject x="199.5" y="77" width="209" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0{,}600\,\text{kg};\ 0{,}979\,\text{s}^2)$</span></div></foreignObject>
+  <foreignObject x="90" y="3.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T^2\ (\text{s}^2)$</div></foreignObject>
+  <polyline points="100,371.5 480,76.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="181.5" cy="308" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="398.5" cy="140" r="10" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <circle cx="100" cy="371.5" r="6" fill="#e8590c"/>
+  <circle cx="154.5" cy="329" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="208.5" cy="288.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="263" cy="244.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="317" cy="201" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="371.5" cy="162.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="425.5" cy="118.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="-2" y="359.5" width="91" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$0{,}032\,\text{s}^2$</span></div></foreignObject>
+  <foreignObject x="197.5" y="322" width="209" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0{,}150\,\text{kg};\ 0{,}269\,\text{s}^2)$</span></div></foreignObject>
+  <foreignObject x="173.5" y="98" width="209" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(0{,}550\,\text{kg};\ 0{,}900\,\text{s}^2)$</span></div></foreignObject>
   <foreignObject x="222" y="285.5" width="258" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{kulmakerroin} \approx 1{,}58\,\tfrac{\text{s}^2}{\text{kg}}$</span></div></foreignObject>
 </svg>
 
@@ -890,16 +893,16 @@ Suoraa ei pakoteta kulkemaan origon kautta, koska myös jousi itse värähtelee.
 **Annettu:** a-kohdan sovitettu suora
 **Kysytty:** jousivakio $k$
 **Periaate:** Mallin $T^2 = \tfrac{4\pi^2}{k}(m + m_\text{j})$ mukaan suoran kulmakerroin on $\tfrac{4\pi^2}{k}$. Kulmakerroin luetaan sovitetulta suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan.
-**Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0\,\text{kg};\ 0{,}032\,\text{s}^2)$ ja $(0{,}600\,\text{kg};\ 0{,}979\,\text{s}^2)$. Kulmakerroin on siis $\dfrac{0{,}979\,\text{s}^2 - 0{,}032\,\text{s}^2}{0{,}600\,\text{kg}} = 1{,}578\,\tfrac{\text{s}^2}{\text{kg}}$.
+**Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0{,}150\,\text{kg};\ 0{,}269\,\text{s}^2)$ ja $(0{,}550\,\text{kg};\ 0{,}900\,\text{s}^2)$. Kulmakerroin on siis $\dfrac{0{,}900\,\text{s}^2 - 0{,}269\,\text{s}^2}{0{,}550\,\text{kg} - 0{,}150\,\text{kg}} \approx 1{,}578\,\tfrac{\text{s}^2}{\text{kg}}$.
 **Kaava:** suoran $T^2 = am + b$ kulmakerroin on $a = \dfrac{4\pi^2}{k}$, joten $k = \dfrac{4\pi^2}{a}$
 **Muunnokset:** Ei tarvita: $\tfrac{\text{kg}}{\text{s}^2} = \tfrac{\text{N}}{\text{m}}$.
-**Sijoitus:** $k = \dfrac{4\pi^2}{1{,}578\,\text{s}^2/\text{kg}} = 25{,}01\,\tfrac{\text{kg}}{\text{s}^2}$
+**Sijoitus:** $k = \dfrac{4\pi^2}{1{,}578\,\text{s}^2/\text{kg}} = 25{,}02\,\tfrac{\text{kg}}{\text{s}^2}$
 **Vastaus:** $k \approx 25{,}0\,\tfrac{\text{N}}{\text{m}}$. Tuloksessa on kolme merkitsevää numeroa, kuten mittauksissa.
 **Järkevyys:** Tällainen jousi venyy $1\,\text{kg}$:n punnuksella $\tfrac{9{,}81\,\text{N}}{25\,\text{N/m}} \approx 0{,}39\,\text{m}$. Se sopii koulun kierrejouselle.
 
 ### c)
 **Annettu:** a-kohdan suora: kulmakerroin $1{,}578\,\tfrac{\text{s}^2}{\text{kg}}$, vakiotermi $b = 0{,}0324\,\text{s}^2$; jousen massa $61\,\text{g}$
-**Kysytty:** miksi suora ei kulje origon kautta ja kuinka suuri osa $m_\text{j}$ jousen massasta värähtelee punnuksen mukana
+**Kysytty:** miksi suora ei kulje origon kautta ja kuinka monta grammaa ($m_\text{j}$) jousen omasta massasta värähtelee punnuksen mukana
 **Periaate:** Punnuksen lisäksi myös jousi liikkuu. Jousen alapää liikkuu punnuksen mukana, ja yläpää on paikallaan. Jousen liike vaikuttaa siis samalla tavalla kuin jos osa jousen massasta olisi punnuksessa. Värähtelevä massa on $m + m_\text{j}$. Silloin $T^2 = \tfrac{4\pi^2}{k}(m + m_\text{j})$, ja suora leikkaa massa-akselin kohdassa $m = -m_\text{j}$.
 **Kuvaajan lukeminen:** Kun $T^2 = 0$, sovitteesta saadaan $0 = 1{,}578\,\tfrac{\text{s}^2}{\text{kg}} \cdot m + 0{,}0324\,\text{s}^2$. Siksi suora leikkaa massa-akselin kohdassa $m = -\tfrac{b}{\text{kulmakerroin}}$.
 **Kaava:** $T^2 = \dfrac{4\pi^2}{k}(m + m_\text{j}) = am + am_\text{j}$, joten $b = am_\text{j}$ ja $m_\text{j} = \dfrac{b}{a}$

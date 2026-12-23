@@ -1,19 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: ae9268d2c79b7c5f
+CONTENT-HASH: 5f2e060547079e71
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-13/exercises/solutions.md (16 Kaava steps) — the added lead "Kirjoita Newtonin toinen laki …" is an instruction in a model solution; the brief's lesson and the other steps use the passive ("Kirjoitetaan …").
-- solutions.md:429 (Kaava) — "jokaiselle kappaleelle erikseen" with only one equation, $T = m_1 a$, written; the generic lead does not fit a one-body step — "Kärryn liikeyhtälö $\Sigma F = ma$: vaakasuunnassa vaikuttaa vain $T$".
-- solutions.md:12 and 28 (L1 Kaava) — "$\Sigma F = ma$. $T = ma$" (and "$mg - T = ma$") jump from the law to the body's equation; a few words ("Vaakasuunnassa kokonaisvoima on $T$", "Kokonaisvoima on $mg - T$") make the step visible.
-- solutions.md (many Kaava steps) — a sentence beginning with a formula ("… suunta. $T = m_1 a$ …"); "Silloin $T = m_1 a$ …" reads better.
+- solutions.md:187 (L3-01) — F is defined as the rope's force on the axle (down), but the wheel's diagram and equation use the axle's force on the wheel (up). 2T is right — say that the two are equal and opposite by the third law.
+- solutions.md:203 (L3-01) — the axle force is below the total weight "because the counterweight accelerates down", yet the cabin accelerates up — say that the heavier body accelerates down.
+- exercises.json:90, 337, 346 (L1-08, L3-02, L3-03) — air resistance is not said to be neglected, as in most tasks — add it.
+- exercises.json:50 (L1-06) — the pulley is light but not said to be frictionless, while the feedback uses one T for both bodies — add it. T < G₂ holds anyway.
+- figure malli-ketju (L2-01) — the crane's rope hangs from a hatched, fixed ceiling although the crates accelerate up — draw a crane hook instead.
 
 ## Checked
-- Hash ae9268d2c79b7c5f at the start and the end; since 062f457c28^ only `**Kaava:**` lines of solutions.md changed (numbers, answers, tolerances, tasks, ids, exercises.json, answers.py unchanged); every change only prepends the basic law to the existing derivation, which is kept verbatim.
-- Each body's equation matches its stated positive direction: cart $T = m_1 a$, hanging mass $m_2 g - T = m_2 a$, Atwood $T - m_1 g = m_1 a$, stacked lift $T_1 - T_2 - m_1 g = m_1 a$, train couplings $K_{12} - K_{23} = m_2 a$.
-- Static cases rightly from $\Sigma F = 0$ (hanging body at rest; pulley axle $F_\text{akseli} = 2T$ for a light pulley at rest).
-- Symbolic results unchanged and correct: $a = m_2 g/(m_1 + m_2)$, $T = 2m_1 m_2 g/(m_1 + m_2)$, $m_2 = m_1 T_\text{max}/(g m_1 - T_\text{max})$, $m_1 = m_2(g/a - 1)$, $g = kM$.
-- Data task: $a = 2s/t^2$ now from $s = \tfrac12 a t^2$ (start from rest), as in the brief's lesson.
-- Notation the same as the brief's lesson ($T$, $m_1$, $m_2$, positive direction per body).
-- Captures: none opened (fi-easy judged from text and the packet).
+- Mode: full. All 23 tasks and solutions read in full; every formula and number compared by script with the Finnish version: the same apart from three repeated symbols in L3-06.
+- Every numeric answer recomputed from the task text with own equations (each pair solved as a linear system): all agree within tolerance.
+- L2-05: slope 9.77 m/s². L2-06: 3.41 and 3.49 N. L2-07: 1.96 m/s². L2-08: T = 3.14 N in both. L3-01: 18.8 kN. L3-02: 0.4405 kg, rounded to the safe side.
+- L3-04: 0.50 m/s²; 15, 6.0, 27 kN; reordered 21 kN. L3-05: 0.920, 0.930, 0.877, 0.907 kg, mean 0.909 kg; 1.67 m/s. L3-06: 1.21 kg.
+- L3-04 now explains the equal coupling forces by the light coupling, not by the third law: right.
+- Mistake values of L2-09 and L3-06 match their feedback and lie outside the tolerance.
+- Each choice has one right option (L2-08 also one right reason); the feedback is right.
+- Figures viewed as rendered in the preview: crate and wagon arrows agree with 881, 491, 330, 294 N and 27, 15, 6 kN; the graph points and masses match the tasks; none gives its answer away.
+- Not opened: the packet's captures, and the small diagrams drawn from the solutions' data (I judged the data).
+- Hash the same at the start and the end.

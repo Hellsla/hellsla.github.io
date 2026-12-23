@@ -16,7 +16,7 @@ fy7-2/pick-ylos	diagram	fy7-2-pick-ylos.webp	0	0	298.5	251.2
 fy7-2/spectrometer	diagram	fy7-2-spectrometer.webp	0	0	600	415		
 fy7-2/track-sign	diagram	fy7-2-track-sign.webp	2.5	0	594.1	334.2		
 fy7-3/coil-dims	diagram	fy7-3-coil-dims.webp	0	1.2	597	338.3		[2]
-fy7-3/coil-field	diagram	fy7-3-coil-field.webp	0	0	600	370	{"0":[-6,4],"1":[7,4]}	
+fy7-3/coil-field	diagram	fy7-3-coil-field.webp	0	0	600	360		
 fy7-3/electromagnet	diagram	fy7-3-electromagnet.webp	1.2	1.2	597	366.9	{"4":[-14,0]}	
 fy7-3/hero	illustration	fy7-3-hero.webp						
 fy7-3/wire-field	diagram	fy7-3-wire-field.webp	0	1.2	600	380		
@@ -34,7 +34,7 @@ fy7-5/rod	diagram	fy7-5-rod.webp	1.2	0	597	365.7	{"2":[0,8]}
 fy7-5/scene	illustration	fy7-5-scene.webp						
 fy7-6/core	diagram	fy7-6-core.webp	0	0	600	351.2		
 fy7-6/hero	illustration	fy7-6-hero.webp						
-fy7-6/ring	diagram	fy7-6-ring.webp	0	0	600	368.8	{"8":[0,16],"16":[0,16]}	
+fy7-6/ring	diagram	fy7-6-ring.webp	0	0	600	368.8		
 fy7-6/scene	illustration	fy7-6-scene.webp						
 fy7-6/tube	diagram	fy7-6-tube.webp	0	0	600	388.8		
 fy7-7/derive	diagram	fy7-7-derive.webp	-1.3	-1.3	603	370.6		[0, 2, 3, 5]

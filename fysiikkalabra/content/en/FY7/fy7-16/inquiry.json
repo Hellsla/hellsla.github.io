@@ -159,7 +159,7 @@
         {
           "text": "About $1$–$2\\,\\%$, because the glass attenuates the light in the same proportion on every kilometre.",
           "correct": true,
-          "feedback": "Correct. The attenuation is at most $0.18\\,\\text{dB/km}$, so over $100\\,\\text{km}$ it is $18\\,\\text{dB}$, and $10^{-1.8} \\approx 1.6\\,\\%$ of the power is left. The receiver still detects the pulses, and on longer links the light is amplified on the way."
+          "feedback": "Correct. The attenuation is at most $0.18\\,\\text{dB/km}$, so over $100\\,\\text{km}$ it is at most $18\\,\\text{dB}$, and at least $10^{-1.8} \\approx 1.6\\,\\%$ of the power is left. The receiver still detects the pulses, and on longer links the light is amplified on the way."
         },
         {
           "text": "Practically none, because the light is attenuated completely within a few kilometres.",
@@ -206,10 +206,6 @@
         {
           "key": "e0",
           "label": "e_0 (V)"
-        },
-        {
-          "key": "osuus",
-          "label": "share (%)"
         }
       ],
       "min": 4,
@@ -234,7 +230,7 @@
             "feedback": "You divided the wrong way round. The share that is left is smaller than $100\\,\\%$: divide the voltage at $20\\,\\text{mm}$ by the voltage at $3\\,\\text{mm}$."
           }
         ],
-        "solution": "**Given:** simulation readouts with a transmitter coil of radius $R_1 = 20\\,\\text{mm}$: $e_0 = 4.404\\,\\text{V}$ at a distance of $3\\,\\text{mm}$ and $e_0 = 0.8692\\,\\text{V}$ at a distance of $20\\,\\text{mm}$\n\n**Find:** the share of the voltage that is left, as a percentage\n\n**Principle:** The current in the transmitter coil stays the same, so the ratio of the voltages tells how much the flux through the receiver has decreased. The voltage is proportional to the flux, because $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ and $N_2$ and $f$ stay the same.\n\n**Formula:** share $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Conversions:** Not needed: both voltages are in volts, and the unit cancels.\n\n**Substitution:** share $= \\dfrac{0.8692\\,\\text{V}}{4.404\\,\\text{V}} \\cdot 100\\,\\% = 19.74\\,\\%$\n\n**Answer:** about $19.7\\,\\%$, that is about a fifth, to three significant figures like the readouts.\n\n**Reasonableness:** The readout share shows the same value $19.7\\,\\%$ at a distance of $20\\,\\text{mm}$. In the picture six field lines pass through the receiver at $3\\,\\text{mm}$ and only one at $20\\,\\text{mm}$, which fits about a fifth."
+        "solution": "**Given:** simulation readouts with a transmitter coil of radius $R_1 = 20\\,\\text{mm}$: $e_0 = 4.404\\,\\text{V}$ at a distance of $3\\,\\text{mm}$ and $e_0 = 0.8692\\,\\text{V}$ at a distance of $20\\,\\text{mm}$\n\n**Find:** the share of the voltage that is left, as a percentage\n\n**Principle:** The current in the transmitter coil stays the same, so the ratio of the voltages tells how much the flux through the receiver has decreased. The voltage is proportional to the flux, because $e_0 = N_2 \\cdot 2\\pi f \\cdot \\Phi_0$ and $N_2$ and $f$ stay the same.\n\n**Formula:** share $= \\dfrac{e_0(20\\,\\text{mm})}{e_0(3\\,\\text{mm})} \\cdot 100\\,\\%$\n\n**Conversions:** Not needed: both voltages are in volts, and the unit cancels.\n\n**Substitution:** share $= \\dfrac{0.8692\\,\\text{V}}{4.404\\,\\text{V}} \\cdot 100\\,\\% = 19.74\\,\\%$\n\n**Answer:** about $19.7\\,\\%$, that is about a fifth, to three significant figures like the readouts.\n\n**Reasonableness:** In the picture on each side of the centre line six field lines pass through the receiver at $3\\,\\text{mm}$ and only one at $20\\,\\text{mm}$, which fits about a fifth."
       }
     },
     {
@@ -454,6 +450,10 @@
       "mistakes": [
         {
           "value": 40,
+          "feedback": "You read the number $0.60$ as the share that is lost. It is the exponent of a power of ten: $10^{-0.60} \\approx 25\\,\\%$."
+        },
+        {
+          "value": 94,
           "feedback": "You subtracted the decibels directly from the percentage. The decibel scale is logarithmic: $6\\,\\text{dB}$ leaves $10^{-0.6} \\approx 25\\,\\%$ of the power."
         },
         {

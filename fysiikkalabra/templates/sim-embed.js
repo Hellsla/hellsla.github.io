@@ -106,6 +106,8 @@ window.flSimPanels = ({ onChange, names } = {}) => {
   let fontGen = 0;                             // bumped when a web font (KaTeX's) finishes loading: label sizes measured before it are stale
   const onFont = new Set(), simWakers = new Set();   // the on-demand sims to draw again with new metrics, or after an adapter call
   window.flSimWake = () => simWakers.forEach((f) => f());
+  const simKeepers = new Set();                       // each sim's switch: keep drawing off screen while its experiment is in view
+  window.flSimKeep = (on) => simKeepers.forEach((f) => f(!!on));
   const fontLoaded = () => { fontGen++; onFont.forEach((f) => f()); };
   try { document.fonts.addEventListener('loadingdone', fontLoaded); document.fonts.ready.then(fontLoaded); } catch (e) { /* no FontFaceSet */ }
   // the sims without motion of their own (2026-11-05): checked by scripts/test_sims.py, which fails a listed sim that
@@ -457,9 +459,12 @@ window.flSimPanels = ({ onChange, names } = {}) => {
           if ('ResizeObserver' in window) new ResizeObserver(resized).observe(root());
           else window.addEventListener('resize', resized);
           if ('IntersectionObserver' in window) {
-            new IntersectionObserver((entries) => {
-              entries.forEach((en) => { if (onDemand && !animated) { if (en.isIntersecting) wake(); } else if (en.isIntersecting) loop.call(p); else p.noLoop(); });
-            }, { rootMargin: '120px 0px' }).observe(p.canvas);
+            // the sketch rests off screen, but not while the experiment that uses it is in view: on a phone Kirjaa is hundreds
+            // of pixels below the picture, and a run left there has to reach its end (inquiry.js calls window.flSimKeep)
+            let seen = false, kept = false;
+            const sync = () => { if (onDemand && !animated) { if (seen || kept) wake(); } else if (seen || kept) loop.call(p); else p.noLoop(); };
+            new IntersectionObserver((entries) => { seen = entries[entries.length - 1].isIntersecting; sync(); }, { rootMargin: '120px 0px' }).observe(p.canvas);
+            simKeepers.add((on) => { if (on !== kept) { kept = on; sync(); } });
           }
           if (reduced) p.frameRate(12);
           if (font && document.fonts && document.fonts.load) {

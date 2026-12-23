@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3ef6a29a65f3b1d9
+CONTENT-HASH: baca4dfb24b0d009
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] exercises/solutions.md L3-04 "Periaate" — two independent clauses joined without a comma — "… massa ei enää kasva, mutta etäisyys kasvaa."
 
 ## Checked
-- Delta (fi): built preview; wrong values typed in L2-03 (both), L3-01 and L3-05 to open the new feedback, at 390 and 1280 px: scratchpad vis816ex fi-{390,1280}-L2-03-fb0/fb1, L3-01-fb0, L3-05-fb0. Text reads well, $z = 0$ renders, nothing clipped.
-- L3-02 card with solution open (fi-{390,1280}-L3-02-card): 7,27 MeV in answer, Vastaus and Järkevyys; chains intact.
-- Packet captures open-exercises-L3-1280-2 and -3: cards and layout intact.
-- No KaTeX errors; page width equals viewport.
+- Delta (fi), preview/fy8-16.html, solutions open; captures in scratchpad vis-816/delta.
+- L3-04: fi-360-L3-04, fi-1280-L3-04: the changed sentence reads well and wraps cleanly.
+- L1-01 (511,0 nm, 0,0512): fi-360-L1-01. L3-03 (70,0; 1,30·10² Mpc): fi-360-L3-03, fi-1280-L3-03.
+- No KaTeX or page errors; page width equals viewport at 360 and 1280. The sticky bar across element captures is a capture artefact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

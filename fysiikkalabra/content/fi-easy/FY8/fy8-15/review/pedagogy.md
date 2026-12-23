@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: b1084bcb902dc168
+CONTENT-HASH: 93fef00823f88b99
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Scope reads as full because inquiry.json changed; as instructed, only the last commit's changes were judged, the rest rests on the earlier PASS.
-- Transfer task is now pi- -> mu- + antineutrino: solvable from the lesson's particle table and mass-energy relation, new to the student, not given away by the lesson; hints, both mistake messages and the solution follow the new data.
-- Scales figure and its description now show five electrons, consistent with each other.
+- Judged as the change since the last figure review (git diff): one line in figures.py, shared with the Finnish version; lesson, inquiry and exit ticket not in the diff.
+- The person in the hero is now to scale with the detector and still recognisable (viewed in the Finnish build).

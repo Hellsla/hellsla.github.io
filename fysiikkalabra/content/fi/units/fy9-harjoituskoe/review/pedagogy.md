@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8f7846df7039553c
+CONTENT-HASH: 62b98181d093810a
+
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+none
 
 ## Polish
-- Rakenne-osion rivi "Kokeessa on 12 tehtävää ... vastaat seitsemään" ja uusi lause (oikeassa kokeessa seitsemän, tässä kahdeksan) sopivat yhteen, mutta lause tulee vasta taulukon jälkeen; se voisi olla heti taulukon edessä, jolloin "kahdeksasta" ei ehdi hämmentää.
-- Edellisen raportin Polish-kohdat (rengas/renkaan, s11 a periaate ennen kaavaa, fi-easy-termit, d-kohdan kolme kysymystä) ovat tämän muutoksen ulkopuolella.
+- content/fi/units/fy9-harjoituskoe/inquiry.json (Osa I:n aloitusteksti) ja teacher.md (rivit 3, 19, 20, 21, 31): pisteyksikkö on yhä muodossa `$2$ p`, `$20$ p` jne., kun unit.md:ssä se on `$2\,\text{p}$`.
 
 ## Checked
-- Aikasuunnitelma 25+60+4·35+2·55+25 = 360 min; Osa I 10 kohtaa × 6 min = 60 min, teksti, kuvan aria-label, figures.py ja teacher.md täsmäävät.
-- Redrawn plan-kuva: lohkojen mittasuhteet ja jakoviivat (35 min / 55 min) vastaavat lukuja; värit eivät ole ainoa tieto, minuutit on kirjoitettu.
-- Uusi lause on selkeä, tasoltaan sopiva 16–19-vuotiaille ja selittää kahdeksan tehtävän syyn.
-- Opettajan ohje (aikasuunnitelma, kuusi minuuttia per Osan I kohta) on yhdenmukainen sivun kanssa.
-- teacher.md 75 min -tuntijako: (1) 25 + 8 × 6 = 73 min, (4) 55 + 2 × 6 = 67 min; luvut täsmäävät, kaikki Osan I kymmenen kohtaa tulevat tehdyiksi ja jako mahtuu 75 min:iin, joten opettaja voi käyttää sitä sellaisenaan.
+s9 b: lukupisteet (0,75; 19,5) ja (2,75; 53,7) suoralla mittauspisteiden välissä, k = 34,2/2,00 = 17,1 °C/km; GTK:n 12–16 °C/km ja sanamuoto johdonmukainen, 15–20 ei jäänyt jaksoon. s10: (0,150; 0,269) ja (0,550; 0,900), k = 25,02 → 25,0 N/m ennallaan; c-kohta kysyy grammoja (tehtävä ja Kysytty), vastaus 20,5 g sopii. Kuvien vaihtotekstit vastaavat kuvia. Kuvat arkilta s8–s10 (360 ja 1280 px, fi): pisteet, oranssi leikkauspiste arvolappuineen ja ekstrapolaatio luettavia, ei päällekkäisyyksiä. Aiemmasta deltasta: s11 b:n katkoviivat eivät kulje lukujen läpi. Lähdekieli fi.

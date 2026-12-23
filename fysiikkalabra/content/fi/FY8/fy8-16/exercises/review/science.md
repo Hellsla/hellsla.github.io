@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 55f156f413f047d5
+CONTENT-HASH: baca4dfb24b0d009
 
 ## Blocking
 
 ## Polish
-- exercises.json:8 and :325 (L1-01, L3-03) — dividing by the observed wavelength gives 0.0487 and 126 Mpc; both are now not accepted, but they fall in the 2–5 % band and get "Lähellä – tarkista pyöristys", which points to rounding and not to the wrong wavelength — accept, or choose a larger shift later.
-- solutions.md:513 (L3-06 b) — still two precisions, 4.2·10² Mpc and about 416 Mpc — keep the first.
+- exercises.json:332 (L3-04) — the text says the speeds "on mitattu", while only the solution calls the table "esimerkkiaineisto" — say "esimerkkiaineisto" in the task or caption too (old text, not part of this delta).
+- solutions.md:513 (L3-06 b) — still two precisions, 4.2·10² Mpc and about 416 Mpc — keep the first (from the earlier report).
+- exercises.json:8 and :325 (L1-01, L3-03) — dividing by the observed wavelength gets the rounding hint, not one about the wrong wavelength — carried over from the earlier report, not rechecked now.
 
 ## Checked
-- Delta review: L1-01 and L3-03 (data, answers, solutions, answers.py lines) and the new mistake hints of L2-03, L3-01 and L3-05. Unchanged tasks stand on the earlier PASS.
-- L1-01 recomputed: 24.9 nm / 486.1 nm = 0.05122, shown 0.0512; three figures from 24.9 nm. The check text (about 25 nm, about 5 %) is right. Matches row 12 of the approved list.
-- L3-03 recomputed: z = 19.9/656.3 = 0.030322, v = 9090.5 km/s, d = 129.86 Mpc, shown 1.30·10² Mpc; H0 = 70.0 and 19.9 nm both have three figures. The other two lines give 130.3 and 130.4 Mpc, the same answer. Matches row 13.
-- z is about 0.03 and 0.05, below the lesson's limit of about 0.1 for v = cz.
-- Answer check run with `flJudge`: 0.0512, 0.05122, 129.9, 130 and 130.4 accepted; 0.0487 and 126 are not.
-- Mistake values recomputed: 0.00117 eV (photon now), 1.064e-6 eV (divided by 1100), 12.5 % (neutrons only), 8.175 K (z used as the stretch). Each hint names its error.
-- All 19 numeric answers agree with answers.py within tolerance.
+- Delta review: only the Periaate sentence of L3-04 (solutions.md:414). Everything else stands on the earlier PASS.
+- The new sentence is right: farther out the mass inside the orbit no longer grows while the distance does, so the speed falls. The old "ulommas tuleva massa" did not say which mass counts.
+- It fits the table: v²r for the model column is 3.42, 3.84, 3.81, 3.84 and 3.83 ·10⁵ (km/s)²·kpc at 10, 15, 20, 25 and 30 kpc, so the visible mass inside the orbit is constant from about 15 kpc outwards.
+- For the observed column v²r keeps growing (4.28 to 13.6 ·10⁵), which supports the conclusion of extra unseen mass in c).
+- L3-04 recomputed: +2.9 %, −38.9 %, ratio 1.885, shown 1.88; agrees with the solution and the stored answer.
+- Scope: the sentence is qualitative and needs no gravity calculation, as the exercise bank asks.
+- Consistent with the rest of the solution and the glossary's "pimeä aine".
 - Hash the same at the start and at the end.

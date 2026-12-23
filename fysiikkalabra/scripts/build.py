@@ -825,9 +825,9 @@ def page(title, body, crumbs, name, description, main_class="reading", full_titl
 
 def description_of(meta, lesson_md):
     """The motivating question makes the best one-line description; fall back to the first goal."""
-    why = T("lesson.why_marker")
-    m = re.search(rf"^> \*\*{re.escape(why)}\*\*\s*(.+)$", lesson_md, re.M)
-    if m: return why + " " + re.sub(r"[*_`]", "", m.group(1)).strip()
+    words = "|".join(re.escape(T(k)) for k in ("lesson.why_marker", "lesson.what_marker"))
+    m = re.search(rf"^> \*\*({words})\*\*\s*(.+)$", lesson_md, re.M)
+    if m: return m.group(1) + " " + re.sub(r"[*_`]", "", m.group(2)).strip()
     goals = [re.sub(rf"^(LOPS \w+:|{re.escape(T('lesson.goal_note'))}:)\s*", "", g) for g in meta.get("goals", [])]
     return (meta["title"] + ". " + (goals[0] if goals else "")).strip()
 
@@ -902,6 +902,15 @@ def data_table(d):
     return f'<table class="exp-table ex-data">{cap}<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>'
 
 
+def exercise_reason(e):
+    """The second stage of a two-stage task (teacher 2026-11-05): the reason for the answer, chosen from options; after
+    a multiple choice or after a number ("reasons" with its optional "reason_prompt")."""
+    if not e.get("reasons"): return ""
+    md = lambda t: nbsp_units(render_md(t))
+    return inquiry.choice_html({"prompt": e.get("reason_prompt") or T("lesson.choose_reason"), "choices": e["reasons"]},
+                               md, e["id"].rsplit("-L", 1)[0], e["id"] + "-why")
+
+
 def exercise_choice(e):
     """A conceptual multiple-choice exercise ("choices", teacher 2026-11-04): the same component as an inquiry choice
     (inquiry.choice_html, inquiry.js: feedback for the chosen option, one change, then the correct one), in an
@@ -914,9 +923,7 @@ def exercise_choice(e):
         return inquiry.order_html({"prompt": e.get("prompt") or T("lesson.choose_order"), "order": e["order"]}, md, lid, e["id"])
     layout = "figures" if any(c.get("figure") for c in e["choices"]) else "list"   # options drawn as graphs or force diagrams
     html = inquiry.choice_html({"prompt": e.get("prompt") or T("lesson.choose"), "choices": e["choices"], "layout": layout}, md, lid, e["id"])
-    if e.get("reasons"):                                       # two-stage: the answer, then the reason for it (teacher 2026-11-05)
-        html += inquiry.choice_html({"prompt": e.get("reason_prompt") or T("lesson.choose_reason"), "choices": e["reasons"]}, md, lid, e["id"] + "-why")
-    return html
+    return html + exercise_reason(e)
 
 
 
@@ -961,7 +968,8 @@ def exercise_html(e, solution_html, read=None, core=False, num=None, level=None)
     fig = figcat.figure_html(e["figure"], T.lang, read) if e.get("figure") else ""   # a figure by its id (scripts/figcat.py)
     if e.get("data") and fig: fig = f'<div class="data-fig">{data_table(e["data"])}{fig}</div>'   # a small table and a figure in a row: side by side where both fit, stacked on a phone (work queue 22, teacher 2026-11-19)
     else: fig = (data_table(e["data"]) if e.get("data") else "") + fig
-    fig = fig + (exercise_choice(e) if e.get("choices") or e.get("statements") or e.get("order") else "")
+    if e.get("choices") or e.get("statements") or e.get("order"): fig += exercise_choice(e)
+    else: check += exercise_reason(e)   # the answer first, then its reason
     # an exercise's own hints (teacher 2026-11-12, e.g. a MAFY table task: the table's name): closed boxes under the
     # task, opened by a tap, a click or the keyboard, never by hovering (a phone has no pointer to hover with)
     hints = e.get("hints") or []
@@ -1026,8 +1034,9 @@ def rebase(html):
     """A page of another language lives in site/<lang>/ and shares the assets of site/ (style, scripts, vendor/, the
     simulations and pictures): every relative src, href, poster and data-base that is not a page gets the prefix ../ .
     Every page passes here, so here a figure shown twice gets its own definition ids (svgids.py, teacher 2026-10-29)
-    and a figure is never drawn larger than it was designed (figsize.py, teacher 2026-11-12)."""
-    html = figsize.natural(svgids.namespace(html))
+    and a figure is never drawn larger than it was designed (figsize.py, teacher 2026-11-12),
+    and its number fields get a keyboard with a minus sign when an answer is negative (inquiry.minus_keys)."""
+    html = inquiry.minus_keys(figsize.natural(svgids.namespace(html)))
     if svgids.duplicates(html): sys.exit(f"ERROR: repeated ids on a page: {', '.join(svgids.duplicates(html))} (scripts/svgids.py)")
     if not UP: return html
     keep = lambda v: re.match(r"[a-z]+:|#|/|\.\./", v) or re.match(r"[\w.-]+\.html([#?]|$)", v) or v == "manifest.webmanifest"   # the manifest is each language's own
@@ -1375,7 +1384,7 @@ def build_pankki(lang, out, unit_pub):
             if t.get("figure"): copy_pics(uid, [json.dumps({"figure": t["figure"]})])
         name = f"{uid}-pankki.html"; code = d["course"]
         body = (f'<header class="practice-head"><span class="eyebrow ch-no">{esc(code)} · {T("site.chapter_n", n=units.number(uid))}</span><h1>{esc(d["title"])}</h1>'
-                f'<p class="kt-abitti"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
+                f'<p class="kt-abitti bank-back"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
                 f'<section class="stage bank-stage" id="pankki"><div class="visually-hidden"><h2>{T("lesson.exercises")}</h2></div>{"".join(cards)}</section>')
         html = (texts(tpl).replace("{{title}}", esc(f'{d["title"]} · {T("coach.heat_h")}')).replace("{{course}}", code).replace("{{notice}}", "")
                 .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))

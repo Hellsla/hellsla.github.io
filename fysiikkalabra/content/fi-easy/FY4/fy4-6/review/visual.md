@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f4bd7953762fd9f4
+CONTENT-HASH: fceaef7a66eca0e9
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim canvas, 360 px — the new wall has faint vertical lines in the Tilannekuva panel (360 px, "Jälkeen"). They are subtle but add nothing. Optional: fade them further.
-- [Minor] sim canvas — the hinge ring at the plank's lower end is small at 360–390 px. It is still readable, so no change is needed.
+- [Minor] inquiry.json exp-1 intro / sim graph — "piste muuttuu renkaaksi" relies on a very small difference at 390 px (solid dot versus small ring, both inside a dark circle) — also name the readout "laatikko liukuu", or enlarge the ring.
+- [Minor] sim boxes (untouched) — "Mallin oletukset ja selitys" sits above a separate "Mallin oletukset" — rename or merge.
 
 ## Checked
-- review/shots/fy4-6-sim-390.png (the whole simulation at 390 px), fy4-6-lab-1280.png (the simulation at 1280 px).
-- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-6-ennen-jalkeen.png (360, 390 and 1280 px; five states: at rest, components, sliding, plastic 4,0 kg at 30°, rubber 45°) and fy4-6-koko-360.png (before and after).
-- Delta: only the drawing changed. Positions, LaTeX labels (N, F_μ, G, G_x, G_y, α, v), the readout, the controls and the text are unchanged. Nothing is clipped or overlapping. Force arrows stay red, v stays blue. The graph point has a halo and a ring and stays distinct from the grid. Wall, floor, plank, post, box and hinge read clearly and the scene is physically unchanged. I did not open the figures or the rest of the page (the diff does not touch them).
+- Delta, fresh captures: contact-1 (figures 13–16, the replaced "Valitse" pictures, at about 274 px), contact-2, contact-5.
+- stage-tutki-390-1 and -2 (new exp-1 intro), exp-exp-2-390-1 (ring while sliding, enlarged crop).
+- example-390-2 ("yksikköineen", layout intact), open-tarkista-1280-3 (22° solution and diagram).
+- The "lepokitka" walking answer was not opened on screen (collapsed; one word, judged from the diff). Wrong-answer feedback not captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

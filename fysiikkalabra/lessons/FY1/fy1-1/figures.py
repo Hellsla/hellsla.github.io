@@ -289,7 +289,7 @@ def interactions():
     f.circle(sx, sy, 20, HEAT_LIGHT, HEAT, 2.5)
     ex, ey = sx + 96, sy
     f.circle(ex, ey, 10, WATER, INK, 2)
-    f.arrow(ex - 13, ey, sx + 32, sy, HOT, 3, 12)
+    f.arrow(ex - 9, ey, sx + 32, sy, HOT, 3, 12)
     f.tex(sx + 66, sy - 22, r"\overline{F}", "middle", HOT, w=30)
     f.tex(x + W / 2, y + 176, r"\text{Maa kiertää Aurinkoa}", "middle")
     # electromagnetic: a nucleus (+) and an electron (−) attract
@@ -298,7 +298,7 @@ def interactions():
     f.circle(nx, ny, 18, HOT, INK, 2); f.tex(nx, ny, r"+", "middle", WHITE, w=24)
     ex = x + 210
     f.circle(ex, ny, 11, COLD, INK, 2); f.tex(ex, ny, r"-", "middle", WHITE, w=20)
-    f.arrow(ex - 14, ny, ex - 52, ny, HOT, 3, 12); f.arrow(nx + 21, ny, nx + 59, ny, HOT, 3, 12)
+    f.arrow(ex - 10, ny, ex - 52, ny, HOT, 3, 12); f.arrow(nx + 17, ny, nx + 59, ny, HOT, 3, 12)
     f.tex(nx, ny + 38, r"\text{ydin}", "middle"); f.tex(ex, ny + 36, r"\text{elektroni}", "middle")
     f.tex(x + W / 2, y + 176, r"\text{atomi pysyy koossa}", "middle")
     # strong: a nucleus and, magnified, a proton with its quarks
@@ -393,8 +393,42 @@ def rain_field():
         f.add(f'<line x1="{n(x)}" y1="{n(y)}" x2="{n(x - 6)}" y2="{n(y + 18)}" stroke="#4f6f8f" stroke-width="1.5" opacity="0.55" stroke-linecap="round"/>')
     return f.svg()
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, INK, MUTED, WHITE
 
-FIGURES = {"hero": hero, "scale-axis": scale_axis, "ladder": ladder, "eclipse": eclipse, "rain-field": rain_field,
+
+def magnitude():
+    f = _fl.Fig("d1-magnitude", 372, "Kymmenpotenssien väli 10^3–10^4 suurennettuna kymmenpotenssiakselilla, jossa akselin "
+            "puoliväli on luvun 3,2 · 10^3 kohdalla (noin 3 · 10^3). Puolivälin vasemmalla puolella olevien lukujen "
+            "suuruusluokka on 10^3 ja oikealla puolella olevien 10^4. Esimerkiksi 8,8 · 10^3 on oikealla puolella, "
+            "joten sen suuruusluokka on 10^4. Akseli on mittakaavassa: kertoimet 2, 3, …, 9 eivät ole tasavälein.")
+    x0, x1, y = 40, 560, 200
+    X = lambda m: x0 + (x1 - x0) * math.log10(m)          # m is the coefficient 1…10
+    mid = X(math.sqrt(10))
+    f.rect(x0, y - 36, mid - x0, 36, COLD_LIGHT); f.rect(mid, y - 36, x1 - mid, 36, HEAT_LIGHT)
+    f.line(x0 - 10, y, x1 + 10, y, INK, 3)
+    for m in range(1, 11):
+        f.line(X(m), y - 8 if 1 < m < 10 else y - 14, X(m), y + 8 if 1 < m < 10 else y + 14, INK, 2 if 1 < m < 10 else 3)
+    for m in (2, 3, 4, 5, 7):
+        f.tex(X(m), y + 28, str(m), "middle", MUTED, size=24)
+    f.tex(x0, y + 46, r"10^{3}", "middle", size=30); f.tex(x1, y + 46, r"10^{4}", "middle", size=30)
+    f.line(mid, 96, mid, y + 14, INK, 2.5, "7 5"); f.line(mid, y + 44, mid, y + 68, INK, 2.5, "7 5")
+    f.tex(mid, y + 90, r"\text{akselin puoliväli}", "middle")
+    f.tex(mid, y + 122, r"3{,}2 \cdot 10^{3} \approx 3 \cdot 10^{3}", "middle")
+    f.tex((x0 + mid) / 2, 140, r"\text{lähin: } 10^{3}", "middle", COLD)
+    f.tex((mid + x1) / 2 - 20, 140, r"\text{lähin: } 10^{4}", "middle", HEAT)
+    px = X(8.8)
+    f.circle(px, y, 8, INK, WHITE, 2)
+    f.line(px, y - 10, px, 62, MUTED, 1.5)
+    f.tex(px + 20, 42, r"8{,}8 \cdot 10^{3}", "end")
+    f.arrow(px + 6, y - 16, x1 - 4, y - 16, INK, 3, 14)
+    f.tex(x0 + 260, 355, r"8{,}8 \cdot 10^{3} \rightarrow \text{suuruusluokka } 10^{4}", "middle", size=28)
+    return f.svg()
+
+
+FIGURES = {"magnitude": magnitude, "hero": hero, "scale-axis": scale_axis, "ladder": ladder, "eclipse": eclipse, "rain-field": rain_field,
            "matter-ladder": matter_ladder, "atom-stadium": atom_stadium, "cosmic-address": cosmic_address,
            "object-types": object_types, "interactions": interactions, "scale-marks": scale_marks}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative

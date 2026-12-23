@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f534f162374df703
+CONTENT-HASH: 71f9066adcb82697
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Diff is punctuation only: "Vastaus. Perustelu:" split; no number, symbol or claim changed.
-- Earlier-passed exercise (L3 order of magnitude, R = rho l : A, 1,12 ohm, factor below 3 rounds down) unchanged; wrong choices still recompute correctly.
+- Delta: the added graph-reading step of L1-06 follows the principle and leads to the model answer; "kaukana origosta" in the fit task is correct.

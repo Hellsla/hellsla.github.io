@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 8bdf79b54402e34b
+CONTENT-HASH: 6041ed5216cd464b
 
 ## Blocking
 
 ## Polish
-- Block 3 (canteen): the answer largely restates the jälkikaiunta paragraph just above, so it is a recall check, not a reasoning one. Acceptable for a stop-and-think; if wanted, ask what happens to the level at the far end of the room.
-
-## Vanhan sisällön löydökset
-- inquiry.json ennuste-1/ennuste-2 `pending`: "Teoriatiivistelmän" instead of the house stage name "Teoria" (CLAUDE.md Lesson page 5).
+- lesson.md:293 — the worked example writes $t = t_0/2^{\,n}$, but the formula section names this $t_\text{ref}$ — write "Set the reference time equal to the exposure time, $t_\text{ref} = t = t_0/2^{\,n}$".
+- lesson.md:66 — the law paragraph is about 200 words, a wall of text on a phone — split before "The exposure limit value" (the other languages likewise).
+- lesson.md:239, 258 — the noise-cancelling and loudspeaker paragraphs exceed 120 words — split at "The method works best" and "Energy changes".
+- Page, "How this has been asked in the matriculation exam" (capture #33; source yo/tehtavat.json, not a lesson file) — the English page shows a Finnish topic, "ideaalimallin rajat äänen vaimenemisessa" — translate it in the shared data.
+- inquiry.json:90 — "even though they have no thick cups" sits uneasily with the theory's "dampened by the cups" — write "even without thick cups".
 
 ## Checked
-Scope: only the three pysahdy blocks (teacher 2026-11-20). English text matches the Finnish blocks.
-- Block 1 (pain, after the hearing-damage paragraph and scale figure): answerable from the paragraph (pain only at about 120 dB, hair cells do not regenerate); does not give away the hook's answer (level and time).
-- Block 2 (115 dB, after the formula and exposure figure): n = 30/3 = 10, 8 h / 1024 = 28,1 s correct; uses the just-taught formula; differs from the 94 dB of the prediction and the 100 dB of the worked example, so nothing later is given away.
-- Block 3 (canteen, after the decay figure): physics correct (reflections fill the room, slow decay, raised voices); consistent with the text; sits in Teoria, after the Tutki stage, so it does not pre-empt the investigation.
-- Rendering at 360 px with answers opened: no overflow (page width 360), 17 px text, summary 40 px high, formulas intact (checked block 2 visually).
-- Hash at start and end equal.
+- Previous Blocker fixed: figure `exposure` shows $t_\text{ref}$ on the axis, annotation and aria-label (capture #4); no $t_\text{v}$ left in the English text files.
+- Path: the opening question and hook are answered; slot goals covered (noise, control, reverberation, anti-noise, loudspeaker, microphone).
+- Predictions precede evidence; table and sound-level data give the student something to act on; no simulation is needed.
+- Option feedback in inquiry.json repairs the misconception behind each wrong option.
+- Figures sit by their paragraphs and are legible at 390 px; worked example staged in seven steps.
+- Numeric inquiry solutions are complete and followable; exit ticket tests dose and hearing strain.
+- Captures viewed: contact sheets 1–3 (#1–#36); nothing clipped.

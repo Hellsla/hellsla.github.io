@@ -1,23 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2dcb121ee258a617
+CONTENT-HASH: cc227d32acfa56b2
 
 ## Blocking
 None.
 
 ## Polish
-- Spectrum figure (Lue FFT-spektri, fig-2): the y-axis label is "korkeus". In a lesson about äänenkorkeus this reads as pitch. Use "voimakkuus" or "suhteellinen voimakkuus".
-- fi-easy: "aaltorintama" is used from the Doppler section on (and in the sim) but is never explained in one clause where it first appears ("kohta, jossa aallon tihentymä on samalla hetkellä"). "Oktaavi", "yläsävel" and "ominaistaajuus" are also thinly explained for S2 students. A short gloss at first use is enough.
-- Ennuste 1 changes the situation from the hook (on the line, not beside the road). The prompt says so, and the correct feedback explains the roadside case. Consider one sentence in the hook feedback or the reflect task that connects the two, since the opening question is answered only through the reflect task, which is optional.
-- Ennuste 1 and 2 feedback gives model values (444, 571, 520 Hz) for each wrong option. This is fine after the reveal, but the first wrong option of Ennuste 2 ("kumpikin yhtä korkean") would be clearer if it named which quantity differs: the aallonpituus, not the relative speed.
-- Workload: core path is about an hour (2 predictions, 2 experiments, conclusion, FFT task, beat graph). Doppler formulas are optional and the example is optional. Check that the example (Sovella) is not skipped by students who need the formula for the exercises.
+1. content/fi-easy/FY5/fy5-14/lesson.md:384 — the closed-pipe spacing is stated without its reason — "Toisesta päästä suljetussa putkessa soivat vain perustaajuuden parittomat monikerrat (1, 3, 5 …). Siksi väli on kaksi kertaa perustaajuus."
+2. content/fi-easy/FY5/fy5-14/inquiry.json:212 (johtopaatos) — the prompt says before koe-2 is run that the two cases differ, part of prediction 2 — "Vertaa liikkuvan lähteen ja liikkuvan kuulijan taajuuksia samalla nopeudella. Ovatko ne samat? Perustele."
+3. lessons/FY5/fy5-14/figures.py:254 (spektri-tehtava) — the y-axis label "korkeus" reads as pitch in the task that asks for pitch — label it "voimakkuus" (alt text too; approved-figure rules apply).
 
 ## Checked
-- Path: Pohdinta, retrieval (optional), two predictions with justify, sim, two experiments (3 required rows each), conclusion, FFT and beat interpretation, theory, reflect, example, error spotting, transfer, exercises, three checks and exit ticket. It covers the slot goals: speed, pitch, harmonic series, FFT, infra/ultrasound, beats and Doppler.
-- Experiments can refute their predictions. Koe 1 gives f_A at 0, 34 and 102 m/s (constant for each speed, differs from f0), koe 2 gives the same speeds for the moving listener, so the two tables are comparable. Locked: mode and f0. The sim computes from wavefront geometry, not from the formula, so the result emerges.
-- No answer disclosed before commitment: predictions are revealed after the experiments (min 3); the misconception text is in a closed box.
-- Sim at 390 and 1280 px: picture, f-axis and readout visible; usage, assumptions and calculation behind closed boxes; lead is short; the sim sits beside the experiment at 1280 px.
-- Figures: seen the spectrum capture (legible, no answer given beyond the data needed). Descriptions give a non-visual reader the data. The theory figure "sointi" shows a similar spectrum, but the task uses different frequencies, so it does not give the answer.
-- Interpret tasks need the figure. The numeric beat task has a graded hint ladder and mistake feedback that repairs (T vs f, 0.5 s).
-- Choice distractors are misconception-based: peak height as pitch, mean frequency, sign error. Explain criteria are observable.
-- Staged example (7 stages), units converted, reasonableness check present. Finnish is clear.
-- Exercises were not reviewed here (own packet).
+- Delta: the FFT paragraph now gives peak spacing = fundamental for a string or open pipe and twice it for a pipe closed at one end; correct and followable from the standing-wave prerequisite.
+- Removing "and the spacing of the peaks" from the third misconception avoids contradicting the closed-pipe case; the point (lowest, not strongest, peak) remains.
+- Theory example, FFT task feedback and self-assessment use string-like harmonic spectra; no contradiction with the new sentences.
+- No answer disclosed earlier than before; figures, inquiry sequence and workload unchanged.

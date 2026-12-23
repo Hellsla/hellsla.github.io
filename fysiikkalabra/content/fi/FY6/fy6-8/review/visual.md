@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0361693443bfaaba
+CONTENT-HASH: 099cfae485e31029
 
 ## Blocking
-(ei mitään)
+- None.
 
 ## Polish
-- [Minor] sim 390 px — jännitemittarin teksti $U = 1{,}455\,\text{V}$ osuu pariston katkoviivakehyksen oikeaan reunaan (valkoinen taustalaatta pitää sen luettavana) — siirrä tekstiä hieman oikealle, jos koodia muutetaan uudelleen.
+- None.
 
 ## Checked
-- sim-390, sim-1280 (alkutila), ennen-jälkeen-kuva 360/390/1280 px, kolme tilaa (uusi paristo, rinnan, sarjaan kytkin auki).
-- Delta: vain sim.js (tausta, varjot, pallot, hehku). Asettelu säilyi: ei leikkautumista, kuvaaja ja piiri luettavia, akselit, yksiköt ja LaTeX-tunnisteet ennallaan, violetti virta ja sininen jännite erottuvat.
+- Delta review of the diff (table precision in the three experiments).
+- Own 390 px captures from preview (details open, hidden parts revealed; page width 390 px, no KaTeX errors): experiment 1 after "Aseta alkutila" and one recorded row: I and U show three decimals with a decimal comma, table fits. Experiments 2 and 3 use the same setting and were not recorded.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

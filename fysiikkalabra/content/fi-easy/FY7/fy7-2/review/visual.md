@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b5a975b864472d94
+CONTENT-HASH: 82e27ba60cba53dd
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-2…5 (opt-radius) — the dashed grey semicircle (original path) is explained only in the aria-label — say it in the prompt or label it.
-- [Minor] fig-2…5 — the field marks have irregular holes, so the uniform field looks patchy — draw a regular grid behind the arcs.
 
 ## Checked
-- delta: fig-2…5-390, stage-ennusta-390-2, open-ennusta-1280-1: "rako" and "ilmaisin" whole in all four options; radii r/2, r, 2r, 4r read correctly.
+- Delta: inquiry choice feedback (speed stays; direction turns) at 390 px: wording fluent, value renders, fits.
+- Working-tree delta: "Yleinen virhekäsitys" sentence (now "increases the speed") and the inquiry feedback with sqrt 2: opened at 390 px, maths renders, nothing clipped.
+- preview/ predated the latter edit: rendered from a scratchpad copy of the built page with the two new strings substituted. Targeted captures only.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

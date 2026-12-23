@@ -458,7 +458,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$\\mu_0 \\approx 1{,}27 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$; tulokset $1{,}22$–$1{,}32 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$ hyväksytään."
+              "detail": "$\\mu_0 \\approx 1{,}27 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$; tulokset $1{,}22$–$1{,}31 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$ hyväksytään."
             },
             {
               "key": "reasonableness",
@@ -688,7 +688,7 @@
           "hints": [
             "Missä ryhmän laskussa oletus voi pettää? Milloin approksimaatio $\\sin\\theta \\approx \\tan\\theta$ on hyvä?",
             "Vertaa ryhmän käyttämää suhdetta $\\dfrac{x}{L}$ tangentista laskettuun $\\sin\\theta$:aan kummallekin kertaluvulle. Kumman kertaluvun virhe on suurempi? Miksi?",
-            "Tarkista kolmas johtopäätös. Mikä ehto kolmannen kertaluvun maksimille pätee? Laske a-kohdan aallonpituudella $\\sin\\theta_3$ ja kulma $\\theta_3$. Laske sitten etäisyys $x_3 = L\\tan\\theta_3$. Mahtuuko maksimi seinälle? Onko se kirkas?"
+            "Tarkista hilaa koskeva johtopäätös. Mikä ehto kolmannen kertaluvun maksimille pätee? Laske a-kohdan aallonpituudella $\\sin\\theta_3$ ja kulma $\\theta_3$. Laske sitten etäisyys $x_3 = L\\tan\\theta_3$. Mahtuuko maksimi seinälle? Onko se kirkas?"
           ],
           "criteria": [
             {
@@ -960,7 +960,7 @@
           "text": "Lue aineistosta LHC:n kehän pituus. Lue myös, kuinka monta kierrosta protonit kiertävät sekunnissa. Laske näistä protonien vauhti ja vertaa sitä valon nopeuteen. Mitä vertailusta voi päätellä ja mitä ei? Ota huomioon, millä tarkkuudella aineiston luvut on annettu.",
           "hints": [
             "Mitä tietoja tarvitset vauhdin laskemiseen? Etsi ne CERNin sivun kohdasta *Facts and figures*.",
-            "Vauhti on $v = \\dfrac{s}{t}$. Protoni kiertää $N$ kierrosta sekunnissa, ja kehän pituus on $\\ell$. Silloin matka sekunnissa on $s = Nl$.",
+            "Vauhti on $v = \\dfrac{s}{t}$. Protoni kiertää $N$ kierrosta sekunnissa, ja kehän pituus on $l$. Silloin matka sekunnissa on $s = Nl$.",
             "Sijoita kehän pituus metreinä ja kierrosten määrä sekunnissa. Vertaa vauhtia valon nopeuteen osamäärällä $\\dfrac{v}{c}$. Kuinka monta merkitsevää numeroa aineiston luvuissa on? Mitä erosta voi sen perusteella päätellä?"
           ],
           "answer": {
@@ -1226,6 +1226,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Kuinka suuri on pienin tulokulma, jolla valo heijastuu kokonaan? Valo tulee akryylistä ilmaan.",
           "hints": [
@@ -1717,6 +1718,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Jännite on $U = N\\,\\dfrac{\\Delta\\Phi}{\\Delta t}$. Kuinka suuri on yhden kierroksen läpi kulkevan vuon muutos $\\Delta\\Phi$, kun magneetti liikkuu käämissä $1{,}0\\,\\text{cm}$ ja jännite on suurimmillaan?",
           "hints": [
@@ -1786,6 +1788,7 @@
         {
           "id": "e",
           "kind": "calc",
+          "check": false,
           "points": 3,
           "text": "Arvioi sovituksen avulla jännite pudotuskorkeudella $1{,}00\\,\\text{m}$. Onko arvio luotettava?",
           "hints": [
@@ -1885,6 +1888,7 @@
         {
           "id": "b",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Kuinka suuri on $^{20}\\text{Ne}^+$-ionin radan säde toisessa magneettikentässä?",
           "hints": [
@@ -1922,6 +1926,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Ionilähteessä on myös $^{22}\\text{Ne}^+$-ioneja. Kuinka kaukana toisistaan ilmaisimeen osuvat $^{20}\\text{Ne}^+$- ja $^{22}\\text{Ne}^+$-ionit?",
           "hints": [
@@ -2047,6 +2052,7 @@
         {
           "id": "b",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Määritä napojen välisen magneettikentän magneettivuon tiheys.",
           "hints": [
@@ -2111,6 +2117,7 @@
         {
           "id": "d",
           "kind": "calc",
+          "check": false,
           "points": 3,
           "text": "Magneettikenttä on tasainen vain $4{,}6\\,\\text{cm}$:n matkalla johtimessa. Laske magneettivuon tiheys tämän pituuden avulla. Arvioi, kuinka paljon tulos muuttuu kohtaan b verrattuna.",
           "hints": [
@@ -2355,7 +2362,7 @@
           "id": "a",
           "kind": "calc",
           "points": 3,
-          "text": "Kuinka monta kierrosta toisiokäämissä on? Oleta, että muuntaja on ihanteellinen jännitteiden suhteen.",
+          "text": "Kuinka monta kierrosta toisiokäämissä on? Oleta, että muuntaja on ideaalinen jännitteiden suhteen.",
           "hints": [
             "Mikä suure muuntajassa on kierrosten suhteen mukainen?",
             "Muuntajan jännitteiden suhde on sama kuin kierroslukujen suhde: $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$."

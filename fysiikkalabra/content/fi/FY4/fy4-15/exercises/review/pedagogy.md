@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a0231a4da0af5ae3
+CONTENT-HASH: b99d568ac0d1d6f3
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- content/fi/FY4/fy4-15/exercises/solutions.md, fy4-15-L2-10 — the readings are written 1020 and 1640 kW but justified as 'about two figures' — say the readings are accurate to about 20 kW, so the ratio is given to two figures.
 
 ## Checked
-- L2-11: both feedbacks now carry the unit (125 N, a force, not a power), which closes my earlier polish; the physics (½ρAv² is force, ρAv the mass flow) is stated correctly.
-- The 10^2 W feedback names the slip (v in the second power) and why the third power follows, without disclosing the answer.
-- Järkevyys: efficiency "noin 0,4…0,5" is more accurate and fits the estimate context.
-- Answer 10^3 W and the other choices unchanged.
+- Delta: graph-reading tasks now 61 MWh and 1.6 with tolerance 0.05, which accepts reasonable readings.
+- Solutions use the same rounded readings and explain the precision.
+- Mistake feedback (unit, time unit, power instead of energy, cube ratio, speed ratio, difference) does not overlap the answers and repairs the step.

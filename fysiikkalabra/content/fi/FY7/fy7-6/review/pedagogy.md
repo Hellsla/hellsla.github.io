@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 4b12d65f6315baf5
+CONTENT-HASH: 75b1373a10e13ad0
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:42 — the new three-step direction section has no figure of the rails, rod, field and current (the reader must picture the loop from the earlier chapter); add a small one beside the three steps.
-- lesson.md:85 — "raon välisessä seinässä" is not meaningful Finnish — "Pienemmät pyörrevirrat kiertävät yhä raon ympärillä olevassa seinässä, joten jarrutus ei katoa kokonaan."
-- inquiry.json:49 — "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the copper and aluminium ordering before the student commits — move it to the feedback.
+- lessons/FY7/fy7-6/figures.py:303,320 — induction figure step 2 draws B_ind in violet, the current colour; elsewhere B is green — use the field colour.
+- lesson.md:336 — description says "Lasipinnan alla näkyy leikkauskuvana kuparinen kela", but the picture shows only a violet loop at the pan base — "Kattilan pohjassa näkyy violetti silmukka, joka kuvaa pyörrevirtaa."
+- inquiry.json:49 — (carried) "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the order before commitment — move it to the feedback.
+- inquiry.json:364 — "enemmän kuin potentiaalienergiaa vähenee" — "enemmän kuin potentiaalienergia vähenee".
+- inquiry.json:213 — "on lopussa vauhdissa $4{,}43\,\text{m/s}$" — "sen vauhti on lopussa $4{,}43\,\text{m/s}$".
 
 ## Checked
-- Path: prior induction chapter, hook, two predictions with refuting model values, simulation, two controlled experiments, conclusion, theory, staged example, transfer, checks, exit ticket; the opening question is answered.
-- New steps: flux, induced field, current direction follow logically, agree with the force on the rod and cover the decreasing-flux case.
-- "Poikkileikkauksen läpi kulkeva vuo" is consistent in theory and feedback.
-- Slit tube run in the preview at 390 px: small violet loops appear beside the slit, matching the new howto sentence.
-- Theory at 1280 px and 390 px, simulation, figures and example captures: legible, nothing clipped.
-- Exercises not judged (separate review).
+- Path, predictions before evidence, one-variable experiments, conclusion, staged example, transfer task, checks and exit ticket fit the slot; the opening question is answered.
+- Figures (ring, induction steps, tube, energy, core) legible at 390 px; simulation usable at 390 and 1280 px, no page errors.
+- Own captures from a fresh preview build; theory photo and the other simulation tubes not viewed.
+- Hash identical at start and end. Exercises not judged.

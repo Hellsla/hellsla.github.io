@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bfd2b75276935490
+CONTENT-HASH: de439f1b045bdec8
 
 ## Blocking
+- none
 
 ## Polish
+- [Minor] opt-iss-in (prediction option, 390 px; unchanged) — the ΣF label sits on the Earth disc's outline — move it beside the arrow.
 
 ## Checked
-- Delta: only inquiry.json changed (the value of one wrong-answer feedback in the numeric question, 30.8 to 31.6). It changes no displayed text, figure or formula layout; the feedback text and its LaTeX are unchanged.
-- Opened fy5-6-stage-ennusta-390-2.png to confirm the inquiry stage layout, the maths rendering and the orbit figure survived at 390 px: no clipping, units upright, figure legible, velocity blue.
-- Source diff read: the new value is consistent with the feedback text (the altitude used in place of r), no presentation issue.
+- Delta: experiment 1 question (now multiple choice) and the Mars mass task (unit 10^23 kg).
+- Both rendered at 390 px from the current preview, hints and solution open: options, chains and answer legible, nothing clipped.
+- Option feedback read in the source: natural English.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

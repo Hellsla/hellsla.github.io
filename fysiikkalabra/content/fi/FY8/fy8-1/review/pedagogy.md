@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 78376b279ce3fdca
+CONTENT-HASH: 537536fa539ca786
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-1/inquiry.json:285 — "**Kuvaajan lukeminen:**" heads the reading of a table. — "**Taulukon lukeminen:**".
+- lesson.md:6 — the hero figure (unchanged, approved) shows the bright red lamp releasing no electrons, so it answers the hook's "Painuvatko lehdet nyt nopeammin?" and hints at Ennuste 2 (red light on sodium). — Teacher's call: if the figure is next revised, leave the red case's outcome open.
 
 ## Checked
-- Retitled experiments read in page order: Koe 1 and Koe 2 visible, Koe 3 under "Lisää tutkittavaa" (1280 px capture).
-- "Testaa ennuste 1/2" intros and both predictions' reveal targets (by id) still match the right experiments.
-- The solution's "punaisen valon kokeessa nähdään" no longer cites a number or assumes the optional experiment was done.
-- No other numbered experiment reference in inquiry.json or lesson.md is left stale.
+- Delta review: read the delta packet (diff, previous report); also grep extracts of lesson.md and inquiry.json: hook, review item, both predictions with options, red/zinc mentions.
+- The earlier Blocking is resolved: lead, opening question and reflect prompt no longer say that colour decides.
+- The plate is recharged before the red lamp; the earlier Polish is fixed.
+- The theory still states that bright red light releases no electrons from zinc, so the hook's question is answered.
+- Rest of the lesson rests on the earlier PASS; not re-read. No captures opened.

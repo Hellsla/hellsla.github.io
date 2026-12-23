@@ -194,5 +194,8 @@
   "expected": 1,
   "tol": 0,
   "note": "the obstacle's readout names the point P"
- }
+ },
+ {"setup": "{ const s=document.querySelectorAll('#sim-root select')[0]; s.value='kiintea'; s.dispatchEvent(new Event('input',{bubbles:true})); s.dispatchEvent(new Event('change',{bubbles:true})); }", "expr": "simText('#sim-root').includes(\"Nuoli näyttää pulssin kulkusuunnan.\") ? 1 : 0", "expected": 1, "tol": 0, "note": "the legend of the rope"},
+ {"setup": "{ const s=document.querySelectorAll('#sim-root select')[0]; s.value='seina'; s.dispatchEvent(new Event('input',{bubbles:true})); s.dispatchEvent(new Event('change',{bubbles:true})); }", "expr": "simText('#sim-root').includes(\"Sininen: tuleva aalto, vihreä: heijastunut aalto.\") ? 1 : 0", "expected": 1, "tol": 0, "note": "the legend of the wall"},
+ {"setup": "{ const s=document.querySelectorAll('#sim-root select')[0]; s.value='rako'; s.dispatchEvent(new Event('input',{bubbles:true})); s.dispatchEvent(new Event('change',{bubbles:true})); }", "expr": "simText('#sim-root').includes(\"Aalto tulee altaaseen vasemmalta.\") ? 1 : 0", "expected": 1, "tol": 0, "note": "the legend of the basin"}
 ]

@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 10e193e3b10fca9c
-SCOPE: delta wording from e905c2c9ca243e0d base 29052af
+CONTENT-HASH: f2bb44e5f49631ea
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: `"exact": true` added to answers that are whole counts (orders, dots, electrons, orbitals, levels, transitions); no text, number, unit, tolerance or solution changed.
-- Each flagged answer is a count or an index that cannot sensibly be rounded, so the exact check fits the task and does not make it harder to read.
-- No effect on the learning path, levels, figures, Finnish wording or phone layout; the earlier PASS stands.
-- Language checked: en. Hash 10e193e3b10fca9c at start and end.
+- Delta only: "exact": true on count and integer-charge answers; none of them can sensibly be rounded.
+- New mistake values each match one real error: L2-02 177.4 MeV (pion forgotten), L2-03 2.427 pm (one particle only), L3-02 0.899·10^14 J (antimatter only).
+- L3-04: 1.593 MeV (total kinetic energy) and 1.308 MeV (rest energies not subtracted) match the data.
+- Each feedback asks about the missed step without giving the answer.
+- "Vertices of the two Vs" reads better than "tips of the V" in the bubble-chamber task.
+- Teacher-approved solutions.md and figure text not re-judged.
+- Hash identical at start and end.

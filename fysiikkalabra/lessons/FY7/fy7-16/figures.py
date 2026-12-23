@@ -98,8 +98,8 @@ def charger():
             "kaksi paneelia. Kummassakin alhaalla on latausalusta, jonka sisällä lähetinkäämi, ja sen yläpuolella "
             "puhelin, jonka pohjassa on samankokoinen vastaanotinkäämi. Lähetinkäämin vaihtovirta synnyttää "
             "magneettikentän, jonka vihreät kenttäviivat kiertävät käämin johtimien ympäri ja kulkevat käämin keskeltä "
-            "ylöspäin; vihreä kolmio käämin keskellä näyttää kentän suunnan. Vasemmalla puhelin on 3 millimetrin päässä, ja kuusi kenttäviivaa kulkee vastaanotinkäämin läpi. "
-            "Oikealla puhelin on 20 millimetrin päässä, ja vastaanottimen läpi kulkee vain yksi viiva; muut viivat "
+            "ylöspäin; vihreä kolmio käämin keskellä näyttää kentän suunnan. Vasemmalla puhelin on 3 millimetrin päässä, ja kuusi kenttäviivaa kulkee vastaanotinkäämin läpi keskilinjan kummallakin puolella. "
+            "Oikealla puhelin on 20 millimetrin päässä, ja vastaanottimen läpi kulkee vain yksi viiva kummallakin puolella; muut viivat "
             "kääntyvät takaisin jo ennen puhelinta. Vastaanottimen läpi kulkevat viivat on piirretty tummemmin.")
     _panel(f, 150, 3.0, "a")
     _panel(f, 450, 20.0, "b")

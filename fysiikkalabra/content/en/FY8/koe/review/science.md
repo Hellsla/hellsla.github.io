@@ -1,21 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 95b930d6b7c79f05
+CONTENT-HASH: c48cafba78995ba8
 
 ## Blocking
 
 ## Polish
-- k3 a, tasks.json:367, solutions.md:277 and 317 — the replacement left a stray comma: "a smooth, curve that is concave up" → "a smooth curve that is concave up". Change the quoted tick in solutions.md:317 together with the tick itself.
-- k2 c, tasks.json:277 — the tolerance 0.33 means 0.40–0.80, while the accepted answers say 0.5–0.8. The exam page has no answer field for this part, so no student answer is judged by it.
-- k3 d, solutions.md:302 — Find does not mention the comparison with √N that the task now asks for; the answer step does make it.
-- k3 d tick 2 says "scatter √N", the task "standard deviation √N": use the task's term.
+- k5 b, tasks.json:690 — the tick now names the ionisation exception, which the task does not ask for, so a student who marks strictly could lose the point for a complete answer — move the exception to the tick's `detail`, or say that it is not required.
+- k1 c, tasks.json:73 and its justification — "absorb only photons whose energy corresponds to the difference of the energy levels" lacks the exception that k5 b now states — for example "The lines arise when the atoms absorb photons whose energy …".
+- k3 a, tasks.json:367 and solutions.md — stray comma, "a smooth, curve that is concave up"; change the quoted tick with it (carried over).
+- k2 c, tasks.json:277 — the tolerance 0.33 means 0.40–0.80, while the accepted answers say 0.5–0.8 (carried over).
+- k3 d, solutions — Find does not mention the comparison with √N that the task asks for (carried over).
 
 ## Checked
-- Delta review: judged only the changes since the version I passed: the intro sentence and k2 c, k3 text, k3 a, k3 d, k4 source note, k4 a, k4 d, k5 a and k7 a.
-- k3 a: an exponential decay has a positive second derivative, so "concave up" is right, in the graph's description too.
-- k4: 30 MJ/kg is the heat of combustion of coal, as the task text says; the source note now agrees. The k4 a detail now names two correct ways, u with 931.5 MeV or kg with c².
-- k4 d: 28.30, 2.22 and 8.48 MeV from the masses; 28.3 − 2.2 − 8.5 = 17.6 MeV. Both explanations in the tick are right.
-- k2 c: 7.37 and 6.18 · 10⁻³⁴ J s, half the difference 0.597 · 10⁻³⁴.
-- k3 d: deviations 3–16 pulses against √N of 9–28; √803/803 = 3.5 %. The task now asks what tick 2 requires.
-- k5 a: 6.563 · 10⁻⁷ m from the numbers shown, so 6.56 is right. k7 a: 0.321.
-- Intro: the reasonableness ticks of k3 c, k5 a and k7 b are now asked for.
-- The changed texts agree with the Finnish exam; practice.py check: OK, 120 points offered.
+- The whole packet read: all tasks, options, rubrics, solutions, answers.py and figures.py; every number recomputed in my own script.
+- k5 b change: the ionisation condition is right in the principle, the answer and the tick. Ionisation from the ground state needs at least 13.6 eV, so the longest absorbed wavelength is still 121.6 nm, and visible photons still cause no absorption.
+- k5: 656.5 nm, 121.6 nm, 6.20 − 3.4 = 2.80 eV, ionisation limit of n = 2 at 365 nm.
+- k1: one correct option in each of the ten items; 5.4, 2.7 V, 20 h, 5·10⁷, 3.7·10⁻¹⁹ J.
+- k2: h = 6.81·10⁻³⁴ J s, extremes 7.37 and 6.18, uncertainty 0.60; intercepts −0.32 and +0.11 V; voltages 0.02–0.07 V below hf/e.
+- k3: 3.18 min, 0.218 1/min, 30.5 pulses, 3.5 %; deviations at most 16 pulses.
+- k4: 28.30, 7.07 and 17.59 MeV; 3.37·10¹⁴ J/kg, 1.1·10⁷ times coal.
+- k6: 0.1137 1/mm, 6.10 mm, 31.4 mm rounded up to 32 mm, 3.9 %.
+- k7: 0.321, 1540 MBq, 511 keV, 2.43 pm, 5.32 mSv, 90 %; carbon-11 0.0022 and 2.7 TBq.
+- The five figures drawn from their code agree with the data; every part's ticks add up, 20 + 2 · 15 + 20 = 70 p.

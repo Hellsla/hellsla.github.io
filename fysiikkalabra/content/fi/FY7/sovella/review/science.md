@@ -1,24 +1,31 @@
 VERDICT: PASS
-CONTENT-HASH: b1adef22b9b88866
+CONTENT-HASH: 002dbea345a82798
 
 ## Blocking
 None.
 
 ## Polish
-- fy7-s4 c (carried from round 2, still open): "kolme merkitsevää numeroa kuten taitekertoimissa" does not hold for θ. θ depends on n₁² − n₂², so n₂ = 1,42 ± 0,005 gives 12,0–15,5°. Either give θ ≈ 14° or justify three figures.
-- fy7-s2 c Kaava: N, B and A appear only to cancel in κ. A clause saying they stay constant would help, and the Periaate already says so. Not an error.
+1. solutions.md, fy7-s1 d (Järkevyys): the task gives no slit size. NYT: "Ero on paljon raon kokoa suurempi, joten magneetti erottaa isotoopit varmasti." -> UUSI: "Magneetti erottaa isotoopit, kun rako on selvästi tätä eroa kapeampi."
+2. solutions.md, fy7-s5 d: the second order of 589 nm exists only below about 850 lines/mm. NYT: "Siksi tarvitaan lisäksi tiheämpi hila, jossa kulmat ovat suurempia, tai tarkempi goniometri." -> UUSI: "Siksi tarvitaan lisäksi tarkempi goniometri tai tiheämpi hila, jossa kulmat ovat suurempia (toinen kertaluku näkyy vain, kun viivoja on alle noin $850$ millimetrillä)."
+3. solutions.md, fy7-s5 d: averaging the two sides removes the tilt error only to first order. NYT: "mikä poistaa hilan kallistuksen aiheuttaman virheen" -> UUSI: "mikä pienentää hilan kallistuksen aiheuttamaa virhettä"
+4. solutions.md, fy7-s3 d: ρ is resistivity in part a. NYT: "$m = \rho l A = 2700" -> UUSI: "$m = \rho_\text{Al} l A = 2700"
+5. tasks.json, fy7-s4 e (new): the spectrum in part a is the slab's, not the plate's. NYT: "vähän levyn spektrin huipun" -> UUSI: "vähän aihion spektrin huipun"
+6. solutions.md, fy7-s4 a (new): part d separates surface and inside. NYT: "Aihion lämpötila on" -> UUSI: "Aihion pinnan lämpötila on"
 
 ## Checked
-- Work queue 8g rewrote the Kaava steps. I checked each one symbolically: it starts from the basic law, the derivation is valid, and its last symbolic form is the one the Sijoitus step uses.
-  - s1 b: W = eU → ½mv² → v. s1 c: F_s = F_m → E = vB_s → U_s = vB_s d. s1 d: F_m = ma_r → B = m₁₁v/(er), r₁₀ = (m₁₀/m₁₁) r, Δx = 2(r − r₁₀).
-  - s2 b: f_p = f/14, v = πD f_p. s2 c: U = NBA·2πf/√2 and f = 14v/(πD) give U = κv with κ = 28NBA/(√2 D), which is correct; κ cancels in the ratio. s2 e: η = P_valo/P_otto with P_otto = Fv gives F = P_valo/(ηv).
-  - s3 a and b: R = ρl/A, I = P/U, P_h = RI² = ρ(l/A)(P/U)². s3 c: U = U_R + U_k. s3 e: F/l = IB = μ₀I²/(2πr) and G/l = ρ_Al A g.
-  - s4 c: n₁ sin α_r = n₂ sin 90°, β = 90° − α_r, θ = arcsin(n₁ sin β). s4 e: Δs = 2nd = λ/2 → d = λ/(4n); the Periaate states the k = 0 condition. s5 b: slope = 1/d, N = 1 mm/d.
-- I recomputed every number from the task data in my own script, side by side with tasks.json and answers.py. All agree:
-  - s1: 7,251·10⁵ m/s; 2900 V; 0,2069 T; 7,24 cm; v₁₀ 7,60·10⁵ m/s; mass ratio 0,910.
-  - s2: 33,3 Hz; 9,90 V; 18,85 km/h; 11,42 km/h; 0,955 N.
-  - s3: 9,40 Ω; 846 kW; 27,97 kW; 17,18 kV; 513 V; 4538 mm²; 7,60 cm; 20 t and 613 t; 0,012 and 8,53 N/m; 3,97 N/m (2,15× the weight; 0,30 %).
-  - s4: 1449 K (1176 °C); ±36 K; 80,44°; 13,84°; 362 nm; 2nd = 1000 nm.
-  - s5: slope 6,003·10⁻⁴ /nm (600 /mm); 589,1 nm; 586,4 and 591,8 nm; first order 20,64° and 20,70°; second order 44,84° and 44,97°.
-- No number, answer, task or rubric changed. The physics, scope, rubrics, point sums and Hyväksytään myös methods are as judged in round 2.
-- The content hash is b1adef22b9b88866 at both the start and the end of the review.
+Full read (earlier round, hash a870fabdd2784e55): tasks.json (s1–s5), solutions.md, answers.py, figures.py, docs/physics-guardrails.md.
+
+Computed with my own script, from the task data:
+- s1: 7,251·10⁵ m/s; 2900 V; 0,2069 T; 7,24 cm; energy ratio 0,9095; directions from v × B.
+- s2: 33,3 Hz, 9,90 V; 18,8 km/h; 11,42 km/h; 0,955 N.
+- s3: 846 kW, 14,1 %; 27,97 kW; 17,18 kV; 4537 mm², 7,6 cm, 613 t; 0,012 and 8,53 N/m; weight 3,97 N/m.
+- s4: 1176 °C; ±36 K; 80,44°, 13,84°; 362 nm; strong at 500 nm.
+- s5: six angles agree with the table; 600,3 lines/mm; 589,1 ± 3 nm; He–Na 0,05° and 0,14°.
+All word parts judged against their rubrics.
+
+Six figures viewed (unchanged since); force diagram correct. Page layout and other languages not reviewed.
+
+Delta f60eb315eb..HEAD, every changed line:
+- s2 c: the limit 11,42 km/h is rounded up to 12 (a minimum goes to the safe side); answer, tolerance (11,4–12,6), criterion, solution and accepted range agree.
+- s4 e: λ = 2,0 µm now comes from part a; 362 nm still follows.
+- Answer sentences in s1 d, s2 a, s3 a–c, s4 a, s4 c, s5 b: values unchanged.

@@ -4,7 +4,7 @@
   "learn": [
     "selittämään, miten vesi- ja tuulivoimala muuntavat veden potentiaalienergiaa ja tuulen liike-energiaa sähköksi.",
     "laskemaan vesi- ja tuulivoimalan tehon, hyötysuhteen ja tuottaman energian.",
-    "perustelemaan, miksi tuulivoimalan teho kasvaa tuulen nopeuden kolmannessa potenssissa."
+    "perustelemaan, miksi tuulivoimalan teho riippuu voimakkaasti tuulen nopeudesta."
   ],
   "prior": [
     "Potentiaalienergia on $E_\\text{p} = mgh$ ja liike-energia $E_\\text{k} = \\tfrac{1}{2}mv^2$ (luku *Liike-energia, potentiaalienergia ja mekaaninen energia*)",
@@ -38,7 +38,7 @@
         },
         {
           "text": "Kahdeksan kertaa suurempi, koska nopeus on kaavassa kolmannessa potenssissa.",
-          "feedback": "Liike-energian kaavassa nopeus on toisessa potenssissa, $E_\\text{k} = \\tfrac{1}{2}mv^2$, joten kerroin on $2^2 = 4$. Kolmas potenssi tulee vastaan vasta tuulivoimalan tehossa, kun mukaan tulee myös sekunnissa virtaavan ilman määrä."
+          "feedback": "Liike-energian kaavassa nopeus on toisessa potenssissa, $E_\\text{k} = \\tfrac{1}{2}mv^2$, joten kerroin on $2^2 = 4$. Kysymys koskee yhtä ilmakuutiota, jonka massa on sama kummallakin tuulella."
         }
       ]
     },
@@ -173,7 +173,7 @@
       "criteria": [
         "Vastaus kertoo, että vesivoimalan teho on verrannollinen putouskorkeuteen, ja perustelee sen Vuoksen voimalaitosten tehojen ja putouskorkeuksien suhteella.",
         "Vastaus selittää, että korkeammalta putoavalla vedellä on enemmän potentiaalienergiaa kilogrammaa kohden ($mgh$).",
-        "Vastaus kertoo, että tuulivoimalan teho kasvaa tuulen nopeuden kaksinkertaistuessa lähes kahdeksankertaiseksi, ja käyttää taulukon arvoja.",
+        "Vastaus kertoo, että tuulivoimalan teho kasvaa tuulen nopeuden kaksinkertaistuessa noin kahdeksankertaiseksi (taulukossa noin $8{,}9$-kertaiseksi), ja käyttää taulukon arvoja.",
         "Vastaus selittää kahdeksankertaistumisen sillä, että ilmaa virtaa sekunnissa kaksi kertaa enemmän ja jokaisella kilogrammalla on nelinkertainen liike-energia."
       ],
       "model": "Vuoksen vesi virtaa sekä Tainionkosken että Imatran läpi, joten virtaama on lähes sama. Imatran putouskorkeus $24\\,\\text{m}$ on noin kolme kertaa Tainionkosken $7{,}8\\,\\text{m}$, ja Imatran teho $192\\,\\text{MW}$ on noin kolme kertaa Tainionkosken $62\\,\\text{MW}$. Teho on siis verrannollinen putouskorkeuteen, koska jokaisen vesikilogramman potentiaalienergia $mgh$ on verrannollinen korkeuteen. Lisäksi teho kasvaa, kun sekunnissa putoavaa vettä on enemmän. Tuulivoimalan teho kasvaa tuulen nopeudesta $5\\,\\text{m/s}$ nopeuteen $10\\,\\text{m/s}$ $144\\,\\text{kW}$:sta $1285\\,\\text{kW}$:iin eli noin $8{,}9$-kertaiseksi. Kaksinkertaisella tuulella roottorin läpi virtaa sekunnissa kaksi kertaa enemmän ilmaa, ja jokaisella ilmakilogrammalla on liike-energiaa $\\tfrac{1}{2}mv^2$ neljä kertaa enemmän, joten teho kasvaa noin $2 \\cdot 4 = 8$ -kertaiseksi."

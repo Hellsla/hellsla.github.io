@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7a388ffce526bd0f
+CONTENT-HASH: a64ba7aec5d7f104
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] exercises.json fy8-3-L2-03 (task 3-11), feedback for 248 — "lähtö- ja lopputason" while the solutions now say "päätetaso" throughout — "lähtö- ja päätetason".
+(none)
 
 ## Checked
-- Delta only, own captures from preview/ at 360 and 1280 px (`?ratkaisut=1`): every new mistake feedback of the eleven tasks that have them, each typed in and checked, shot with its card.
-- Opened solutions of L1-06, L3-01 and L3-04 (tasks 3-6, 3-19, 3-22), including the new rounding answer 366 THz.
-- L3-04 field: 365,3 and 366 accepted, 365 gives "Lähellä".
-- No katex-error, no horizontal overflow, no page errors.
+- Delta is one `exact` flag on a count answer, no visible text or figure. Captured task card 3-14 (fy8-3-L2-06) at 360 and 1280 px as a layout check (opened 1280): energy-level figure, table and answer field intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

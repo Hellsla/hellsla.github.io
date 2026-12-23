@@ -6,7 +6,11 @@
       "text": "The refractive index of a soap film is $1.33$, and at one point its thickness is $420\\,\\text{nm}$. Light arrives at normal incidence on the film. What is the path difference between the waves reflected from the two surfaces of the film? Give your answer in nanometres.",
       "answer": 1117.2,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 840, "feedback": "You did not use the refractive index of the film. The wavelength and the optical path differ inside a material from those in air."},
+        {"value": 558.6, "feedback": "The wave reflected from the back surface crosses the film twice."}
+      ]
     },
     {
       "id": "fy7-14-L1-02",
@@ -14,7 +18,10 @@
       "text": "The wavelength of red laser light in air is $633\\,\\text{nm}$. What is the wavelength of the light in magnesium fluoride, whose refractive index is $1.38$?",
       "answer": 458.6957,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 873.5, "feedback": "You multiplied by the refractive index. The frequency does not change at the boundary but the speed drops: what happens to the wavelength?"}
+      ]
     },
     {
       "id": "fy7-14-L1-03",
@@ -22,7 +29,11 @@
       "text": "An $\\text{MgF}_2$ coating ($n = 1.38$) is evaporated onto the glass of a camera lens so that light of wavelength $500\\,\\text{nm}$ is reflected as little as possible. The refractive index of the glass is $1.52$, and the light arrives at normal incidence. How thick is the thinnest such coating?",
       "answer": 90.5797,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 125, "feedback": "You did not use the refractive index of the film. The wavelength and the optical path differ inside a material from those in air."},
+        {"value": 181.2, "feedback": "Check the interference condition. Look at each surface separately: is the reflected wave inverted there? Use this to work out what path difference weakens the reflection."}
+      ]
     },
     {
       "id": "fy7-14-L1-04",
@@ -31,7 +42,11 @@
       "text": "The refractive index of a soap film is $1.33$, and there is air on both sides of it. Light arrives at normal incidence on the film. How thick is the thinnest film that reflects light of wavelength $600\\,\\text{nm}$ most strongly?",
       "answer": 112.782,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 225.6, "feedback": "Check the interference condition. Think about at which surface the reflected wave is inverted and what fraction of a wavelength the path difference must be."},
+        {"value": 150, "feedback": "You did not use the refractive index of the film. The wavelength and the optical path differ inside a material from those in air."}
+      ]
     },
     {
       "id": "fy7-14-L1-05",
@@ -85,7 +100,10 @@
       ],
       "answer": 96.9388,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 193.9, "feedback": "Check the interference condition. Think about at which surface the reflected wave is inverted and what fraction of a wavelength the path difference must be."}
+      ]
     },
     {
       "id": "fy7-14-L1-08",
@@ -96,7 +114,11 @@
       ],
       "answer": 1.5,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.128, "feedback": "You did not use the refractive index of the film. The wavelength and the optical path differ inside a material from those in air."},
+        {"value": 0.75, "feedback": "The wave reflected from the back surface crosses the film twice."}
+      ]
     },
     {
       "id": "fy7-14-L1-09",
@@ -116,7 +138,7 @@
         },
         {
           "text": "$d = \\dfrac{\\lambda}{n}$",
-          "feedback": "Here the thickness of the film has been taken as the path difference only once. The wave reflected from the lower surface travels through the film back and forth, so the path difference is $2nd$, not $nd$."
+          "feedback": "Here the path difference has been taken as only one film thickness. The wave reflected from the lower surface travels through the film back and forth, so the path difference is $2nd$, not $nd$."
         },
         {
           "text": "$d = \\dfrac{\\lambda}{2n}$",
@@ -142,7 +164,10 @@
       "text": "The thickness of a soap film ($n = 1.33$) is $240\\,\\text{nm}$ at one point, and there is air on both sides of it. White light arrives at normal incidence on the film. Which wavelength of visible light ($400$–$700\\,\\text{nm}$) is missing from the reflected light?",
       "answer": 638.4,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 480, "feedback": "You did not use the refractive index of the film. The wavelength and the optical path differ inside a material from those in air."}
+      ]
     },
     {
       "id": "fy7-14-L2-02",
@@ -150,7 +175,10 @@
       "text": "A glass lens ($n = 1.52$) has a $110\\,\\text{nm}$ thick $\\text{MgF}_2$ coating ($n = 1.38$) on its surface. Light arrives at normal incidence on the coating. For which wavelength of visible light ($400$–$700\\,\\text{nm}$) is the reflection from the coating weakest?",
       "answer": 607.2,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 440, "feedback": "You did not use the refractive index of the film. The wavelength and the optical path differ inside a material from those in air."}
+      ]
     },
     {
       "id": "fy7-14-L2-03",
@@ -158,7 +186,11 @@
       "text": "An $\\text{MgF}_2$ coating ($n = 1.38$) is made on glass ($n = 1.52$) so that it reflects light of wavelength $520\\,\\text{nm}$ as little as possible at normal incidence. The manufacturer wants a layer thicker than the thinnest possible. How thick is the second thinnest coating that reflects this wavelength most weakly?",
       "answer": 282.6087,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 94.2, "feedback": "This is the thinnest possible coating. The question asks for the second thinnest."},
+        {"value": 390, "feedback": "You did not use the refractive index of the film. The wavelength and the optical path differ inside a material from those in air."}
+      ]
     },
     {
       "id": "fy7-14-L2-04",
@@ -166,7 +198,10 @@
       "text": "In a beam splitter a thin titanium dioxide layer is made on glass ($n = 1.52$) so that it reflects light of wavelength $550\\,\\text{nm}$ as much as possible. Assume that the refractive index of the layer is $2.30$ and that the light arrives from air at normal incidence on the layer. How thick is the thinnest such layer?",
       "answer": 59.7826,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 119.6, "feedback": "Check the interference condition. Think about at which surface the reflected wave is inverted and what fraction of a wavelength the path difference must be."}
+      ]
     },
     {
       "id": "fy7-14-L2-05",
@@ -179,7 +214,7 @@
       ],
       "answer": 1.315,
       "unit": "",
-      "tolerance": 0.04,
+      "tolerance": 0.045,
       "data": {
         "caption": "Wavelength reflected most strongly as a function of the thickness of a soap film",
         "columns": [
@@ -220,7 +255,10 @@
       ],
       "answer": 443.3333,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 665, "feedback": "This is the value from the student's reasoning. Is the wave inverted on reflection at either surface?"}
+      ]
     },
     {
       "id": "fy7-14-L2-07",
@@ -275,7 +313,10 @@
             "1.64"
           ]
         ]
-      }
+      },
+            "mistakes": [
+              {"value": 195.7, "feedback": "Check the interference condition. Look at each surface separately: is the reflected wave inverted there? Use this to work out what path difference weakens the reflection."}
+            ]
     },
     {
       "id": "fy7-14-L2-08",
@@ -333,7 +374,7 @@
         },
         {
           "text": "The thickness is a quarter of the wavelength in vacuum, $d = \\lambda : 4 = 137.5\\,\\text{nm}$.",
-          "feedback": "A quarter applies to the wavelength in the coating, not in air. In the coating the wavelength is $\\lambda : n$, so $d = \\lambda : (4n) = 99.6\\,\\text{nm}$. The result has same order of magnitude, but the reasoning is wrong."
+          "feedback": "A quarter applies to the wavelength in the coating, not in air. In the coating the wavelength is $\\lambda : n$, so $d = \\lambda : (4n) = 99.6\\,\\text{nm}$. The result has the same order of magnitude, but the reasoning is wrong."
         },
         {
           "text": "The wavelength is in nanometres, so the thickness is just the number $99.6$ with no conversion to metres.",
@@ -349,13 +390,17 @@
       "text": "A soap film ($n = 1.33$) made in a vertical wire frame is lit with the yellow light of a sodium lamp, with wavelength $589\\,\\text{nm}$, arriving at normal incidence on the film.\n\nGravity thins the film at the top, and the topmost part of the film looks black. Below it bright and dark horizontal bands alternate, and the film gets thicker downwards.\n\nHow thick is the film at the second dark band, when the topmost black region is not counted as a band?",
       "answer": 442.8571,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 221.4, "feedback": "This is where the first dark stripe is. The black region at the top does not count as a stripe."},
+        {"value": 332.1, "feedback": "This is where a bright stripe is. Check the condition for a dark stripe."}
+      ]
     },
     {
       "id": "fy7-14-L3-02",
       "level": 3,
-      "text": "A camera objective has four separate glass lenses, that is, eight surfaces at which light passes from air into glass or from glass into air. Each surface is coated so that it reflects $1.3\\,\\%$ of the light arriving at it at normal incidence.\n\nAssume that the glass does not absorb light and that light reflected once no longer reaches the sensor.\n\nWhat percentage of the light entering the objective gets through it?",
-      "answer": 90.0611,
+      "text": "An old camera objective has four separate glass lenses, that is, eight surfaces at which light passes from air into glass or from glass into air. The surfaces are not coated, and each of them reflects $4.3\\,\\%$ of the light arriving at it at normal incidence.\n\nAssume that the glass does not absorb light and that light reflected once no longer reaches the sensor.\n\nWhat percentage of the light entering the objective gets through it?",
+      "answer": 70.36,
       "unit": "%",
       "tolerance": 0.02
     },
@@ -365,7 +410,10 @@
       "text": "A soap film ($n = 1.33$) is in air, and white light arrives at normal incidence on the film. In the visible range the film reflects most strongly the wavelengths $630\\,\\text{nm}$ and $450\\,\\text{nm}$, and there are no other strongly reflected wavelengths between them. How thick is the film?",
       "answer": 592.1053,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 787.5, "feedback": "You did not use the refractive index of the film. The wavelength and the optical path differ inside a material from those in air."}
+      ]
     },
     {
       "id": "fy7-14-L3-04",
@@ -382,6 +430,7 @@
     {
       "id": "fy7-14-L3-05",
       "level": 3,
+      "figure": "fy7-14/ilmakiila",
       "text": "Extension task. Two identical glass plates ($n = 1.52$) are placed on top of each other so that they touch along one edge. A thin foil is placed between the plates at the other edge, and an air wedge ($n = 1.00$) is left between the plates.\n\nThe wedge is lit from above at normal incidence with the light of a sodium lamp, whose wavelength is $589\\,\\text{nm}$. Seen from above, evenly spaced dark fringes appear. Consider only the light reflected from the two surfaces of the air layer.\n\nThe table gives the distance $x$ of the dark fringes from the line of contact. The fringe $k = 0$ is the line of contact. The foil is at a distance $L = 80\\,\\text{mm}$ from the line of contact.\n\na) Deduce which of the surfaces of the air layer inverts the reflected wave, and justify why the line of contact is dark.\n\nb) Draw a graph in which the distance $x$ of the fringe is a function of the order (the ordinal number of the fringe) $k$, and fit a line to the points. Determine the fringe spacing $\\Delta x$. By how much does the thickness of the air layer increase from one fringe to the next?\n\nc) How thick is the foil? Give your answer in micrometres.\n\nThe answer box takes the thickness of part c).",
       "kind": [
         "data",
@@ -391,7 +440,7 @@
       ],
       "answer": 12.423,
       "unit": "µm",
-      "tolerance": 0.04,
+      "tolerance": 0.045,
       "data": {
         "caption": "Positions of the dark fringes in the air wedge",
         "columns": [
@@ -432,7 +481,10 @@
             "15.2"
           ]
         ]
-      }
+      },
+            "mistakes": [
+              {"value": 24.85, "feedback": "Check how much the air layer thickens from one stripe to the next. The light crosses the layer twice."}
+            ]
     },
     {
       "id": "fy7-14-L3-06",

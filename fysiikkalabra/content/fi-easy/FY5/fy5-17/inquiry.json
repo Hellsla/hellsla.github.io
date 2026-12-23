@@ -282,7 +282,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Maan ydin",
-      "prompt": "Seismografiasemat, jotka ovat yli noin $103^\\circ$:n kulmaetäisyydellä järistyksestä, havaitsevat järistyksen P-aallot. Ne eivät havaitse suoraan saapuvia S-aaltoja. Mikä tämän selittää?",
+      "prompt": "Seismografiasemat, jotka ovat yli noin $145^\\circ$:n kulmaetäisyydellä järistyksestä, havaitsevat järistyksen P-aallot. Ne eivät havaitse suoraan saapuvia S-aaltoja. Mikä tämän selittää?",
       "choices": [
         {
           "text": "Maan ulkoydin on nestettä, eikä poikittainen S-aalto etene nesteessä.",
@@ -323,7 +323,7 @@
           "feedback": "Tämä on koko matka, jonka pulssi kulkee. Pulssi kulkee silmän läpi kahdesti, joten silmän pituus on puolet tästä."
         }
       ],
-      "solution": "**Annettu:** kaikujen aikaero $\\Delta t = 31{,}0\\,\\mu\\text{s}$, äänen nopeus silmässä $v = 1550\\,\\text{m/s}$\n\n**Kysytty:** silmän pituus $d$ senttimetreinä\n\n**Periaate:** Kaikujen aikaerossa pulssi kulkee sarveiskalvolta verkkokalvolle ja takaisin. Se kulkee siis silmän pituuden kahdesti. Nopeus oletetaan samaksi koko matkalla.\n\n**Kaava:** $2d = v \\Delta t$, joten $d = \\dfrac{v \\Delta t}{2}$\n\n**Muunnokset:** $31{,}0\\,\\mu\\text{s} = 31{,}0 \\cdot 10^{-6}\\,\\text{s}$; lopuksi $1\\,\\text{m} = 100\\,\\text{cm}$.\n\n**Sijoitus:** $d = \\dfrac{1550\\,\\text{m/s} \\cdot 31{,}0 \\cdot 10^{-6}\\,\\text{s}}{2} = 0{,}024\\,025\\,\\text{m} = 2{,}40\\,\\text{cm}$\n\n**Vastaus:** $2{,}40\\,\\text{cm}$, kolme merkitsevää numeroa kuten aikaerossa $31{,}0\\,\\mu\\text{s}$.\n\n**Järkevyys:** Aikuisen silmämunan halkaisija on noin $2{,}4\\,\\text{cm}$, joten tulos on uskottava. Jos paluumatka olisi unohtunut, silmä olisi ollut lähes $5\\,\\text{cm}$ pitkä. Se olisi selvästi liikaa."
+      "solution": "**Annettu:** kaikujen aikaero $\\Delta t = 31{,}0\\,\\mu\\text{s}$, äänen nopeus silmässä $v = 1550\\,\\text{m/s}$\n\n**Kysytty:** silmän pituus $d$ senttimetreinä\n\n**Periaate:** Kaikujen aikaero on aika, jossa pulssi kulkee sarveiskalvolta verkkokalvolle ja takaisin. Se kulkee siis silmän pituuden kahdesti. Nopeus oletetaan samaksi koko matkalla.\n\n**Kaava:** $2d = v \\Delta t$, joten $d = \\dfrac{v \\Delta t}{2}$\n\n**Muunnokset:** $31{,}0\\,\\mu\\text{s} = 31{,}0 \\cdot 10^{-6}\\,\\text{s}$; lopuksi $1\\,\\text{m} = 100\\,\\text{cm}$.\n\n**Sijoitus:** $d = \\dfrac{1550\\,\\text{m/s} \\cdot 31{,}0 \\cdot 10^{-6}\\,\\text{s}}{2} = 0{,}024\\,025\\,\\text{m} = 2{,}40\\,\\text{cm}$\n\n**Vastaus:** $2{,}40\\,\\text{cm}$, kolme merkitsevää numeroa kuten aikaerossa $31{,}0\\,\\mu\\text{s}$.\n\n**Järkevyys:** Aikuisen silmämunan halkaisija on noin $2{,}4\\,\\text{cm}$, joten tulos on uskottava. Jos paluumatka olisi unohtunut, silmä olisi ollut lähes $5\\,\\text{cm}$ pitkä. Se olisi selvästi liikaa."
     },
     {
       "id": "tarkistus-3",

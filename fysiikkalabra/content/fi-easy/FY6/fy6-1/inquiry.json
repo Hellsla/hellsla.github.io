@@ -107,7 +107,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Simulaation johto on täynnä vapaita elektroneja. Sulje ja avaa kytkin ja vaihda paristojen ja lamppujen määrää. Mittaa, kuinka paljon varausta kulkee kohtien $A$ ja $B$ läpi.",
-      "howto": "Valitse paristojen määrä (jokainen $1{,}5\\,\\text{V}$) ja lamppujen määrä. Valitse myös, onko kytkin suljettu vai auki. Paina *Mittaa*. Simulaatio laskee ajan $10{,}0\\,\\text{s}$ ne siniset pisteet, jotka kulkevat poikkileikkausten $A$ ja $B$ läpi. Se näyttää varaukset $Q_A$ ja $Q_B$ kuvan alla. Poikkileikkaus $A$ on yläjohdossa ennen lamppuja. Poikkileikkaus $B$ on oikean reunan paluujohdossa lamppujen jälkeen. Kun muutat asetusta tai painat *Nollaa*, mittaus tyhjenee. *Nopeus* muuttaa vain kuvan vauhtia. Mittaus kestää aina simulaation aikaa $10{,}0\\,\\text{s}$.",
+      "howto": "Valitse paristojen määrä (jokainen $1{,}5\\,\\text{V}$) ja lamppujen määrä. Valitse myös, onko kytkin suljettu vai auki. Paina *Mittaa*. Mittaus kestää $10{,}0\\,\\text{s}$. Sen aikana simulaatio laskee ne siniset pisteet, jotka kulkevat poikkileikkausten $A$ ja $B$ läpi. Se näyttää varaukset $Q_A$ ja $Q_B$ kuvan alla. Poikkileikkaus $A$ on yläjohdossa ennen lamppuja. Poikkileikkaus $B$ on oikean reunan paluujohdossa lamppujen jälkeen. Kun muutat asetusta tai painat *Nollaa*, mittaus tyhjenee. *Nopeus* muuttaa vain kuvan vauhtia. Mittaus kestää aina simulaation aikaa $10{,}0\\,\\text{s}$.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Yksi sininen piste esittää elektronijoukkoa, jonka varaus on yhteensä $0{,}05\\,\\text{C}$. Se on noin $3 \\cdot 10^{17}$ elektronia. Kuvassa elektronien liike on suurennettu hyvin paljon. Oikeasti ne etenevät johdossa alle millimetrin sekunnissa. Mallissa jokainen lamppu vastustaa virtaa samalla tavalla riippumatta jännitteestä. Todellisen hehkulampun virta kasvaa jännitteen mukana selvästi hitaammin. Johtojen ja paristojen oma vastus jätetään huomiotta. Mallissa varaus ei synny eikä katoa missään piirin kohdassa. Siksi $Q_A = Q_B$ on mallin ominaisuus eikä erillinen mittaus. Todellisilla virtamittareilla mitattuna tulos on sama.",
       "calc": "Mittari laskee pisteet, jotka kulkevat poikkileikkauksen läpi, ja kertoo niiden lukumäärän pisteen varauksella $0{,}05\\,\\text{C}$. Virran saat itse laskemalla $I = Q/t$, kun $t = 10{,}0\\,\\text{s}$. Lampun kirkkaus kasvaa lampun tehon mukana."
     },
@@ -400,7 +400,7 @@
           "text": "",
           "figure": "fy6-1/valinta-a",
           "correct": true,
-          "feedback": "Oikein. Paristo, kaksi lampun merkkiä ja kytkin ovat samassa suljetussa silmukassa. Kun kytkin avataan, silmukka katkeaa ja molemmat lamput sammuvat."
+          "feedback": "Oikein. Paristo, kaksi lampun merkkiä ja kytkin ovat samassa silmukassa. Kun kytkin avataan, silmukka katkeaa ja molemmat lamput sammuvat."
         },
         {
           "text": "",

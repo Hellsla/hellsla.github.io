@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 30dd07858ad09afc
+CONTENT-HASH: 79dd361826e3499d
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- None.
+- none
 
 ## Checked
-- Delta review of fy1-2-L3-04: the text now gives the units of L, g and m, which the dimension analysis needs; solution consistent (a = 1/2, b = -1/2, c = 0, 2,00 s).
-- Two new opt-in hints are graded (write the units, then compare exponents); the second gives c = 0 but leaves a, b and T to the student.
-- Finnish is clear; level 3 still justified (derivation and ratio).
-- figures.json text change: teacher-approved, not re-judged.
+- solutions.md speed task: 70,376 km/h and 19,549 m/s are consistent with the answer 19,5 m/s and can be followed.
+- Delta only; hash unchanged from start to end.

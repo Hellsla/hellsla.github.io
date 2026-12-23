@@ -1,18 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 34221b9358bcd6e0
-
-Mode: full review of the English translation (task 88.4b, round 1) against the approved Finnish exam (fi science PASS 23c2983a3073bdec).
+CONTENT-HASH: 4038c3c08e9ad9ed
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k4: "swing" is defined in the statement as a full back-and-forth motion, so the physics is right; the glossary-style word "period" could be added once ("the period $T$, the duration of one swing").
-- fy1-k5 a, rubric `reasonableness` detail "The density lies between the densities of metals" reads a little oddly in English; "is in the range of metal densities" says what the solution means. Language only.
+- fy1-k7 a, criterion 1: one point now covers both the direction and the kind of the air error. The rubric does not say what a student gets who gives only the direction.
+- fy1-k7 a, criterion 2: pressing the stack flat should be enough. The tag "math" no longer fits.
+- fy1-k7, common mistakes, item 1: no part now asks how to measure one sheet.
+- fy1-k4 b: the rubric does not say how to grade a student who keeps 16.8 s in part a and gets (1.5 ± 0.1) s.
+- fy1-k2 b, reading the graph: (0 min; 15.0 cm) is also a table measurement, so "not measurement points" is not exact.
+- fy1-k4 a, criterion 1: "as a probable gross error" would match criterion 3 better.
+- fy1-k5 d: "another justified way" should cover all three criteria.
 
 ## Checked
-- Structure: a script walked fi and en tasks.json key by key: same sections, choose rules, max 70 p, part kinds, points, criteria keys and points, `correct` indices, answers, units and tolerances, and every number in every string (decimal comma vs point normalised). No difference.
-- solutions.md: 429 non-empty lines in both; the numbers agree line by line. Differences: only SVG text coordinates and word order. Figure labels and aria-labels are in English with decimal points; no Finnish left in the figures.
-- Own recomputation (independent formulas): k1 f 16.8 -> 17 km/h; j 0.80, 2.7, 2.0, 7.9 g/cm^3 -> A, C, B, D; i v = 4.9 m/s for both; d units (1/s, 1/(m^2 s), s/m, m/s); e 4.5e-8 m. k2 k = -0.118 cm/min, t = 110 min. k3 t = 642.9 s, s = 2057 m, from Aaro's start 343 s; extremes 1.80 and 2.35 km; relative 6 % vs 14 % (13 % from the half-spread). k4 mean 14.22 s, T = 1.422 s, dT = 0.03 s, 16.8/1.422 = 11.8 swings. k5 7.68, 7.11, 8.35 g/cm^3; brass 8.5 outside. k6 g = 9.675 m/s^2, 1.4 % below 9.81; 11.6 m/s = 41.8 km/h -> 42 (42.4 with 9.81, same rounding); three times the largest measured speed. k7 102 um, +-2 um, 784 kg/m^3 -> 780. All match answers.py output and the text.
-- Physics wording in English: fundamental interactions, SI base quantities, extrapolation, gross/systematic/random error, air resistance mechanism (grows with speed, filter approaches a constant speed), density below water because of air between the fibres. Guardrails: no definition, model condition or causal claim changed in translation; every option and distractor keeps its truth value; rubric criteria ask only what the tasks give.
-- Hash 34221b9358bcd6e0 at start and end.
+- This is a short delta over the previous science.md (FAIL, two items in fy1-k7 a). Only the model answer of k7 a and its criteria 1 and 4 changed since then; they were judged with the task text. The points below stand from that review. No page or capture was viewed.
+- Item 1 is resolved: the model answer and criterion 1 now say that the air error is systematic, with the right reason (it always makes the result too large). This fits the principle line.
+- Item 2 is resolved: criterion 4 accepts another justified way, for example checking the zero against another ruler, so a correct answer no longer loses the point. The model answer need not list it.
+- k7 a: the direction of the air error, the constant shift by a wrong zero, the line missing the origin and the difference of two readings are right physics.
+- a with b: no contradiction. A free fit gives slope 0.102 mm and intercept 0.0 mm, so the data show no zero error.
+- b–d: the line through the origin gives 0.102 mm per sheet, largest deviation 0.6 mm; (102 ± 2) µm; 784 kg/m³, uncertainty about 15, given as about 20.
+- Points: 4 + 6 + 5 + 5 = 20.

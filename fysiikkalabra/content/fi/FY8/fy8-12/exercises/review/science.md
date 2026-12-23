@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e61997c5044876b3
+CONTENT-HASH: 5a5a350a166d2ce4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Read (Finnish): the diff since my FAIL (only two feedback texts changed); task text, answer, `mistakes` and full solution of L1-01, L1-03, L1-04, L1-07, L2-01 and L2-02; the beta/gamma task L2-07 with its options and feedback; answers.py. The other tasks are unchanged and were not read again.
-- Both blocking items are fixed: L1-01 (81.1) and L1-04 (92.33) now say "Tämä on säteestä poistuva osa. Kumpaa kysyttiin?". That is right for a narrow beam whether a photon is absorbed or scattered, and agrees with L2-07.
-- All nine values recomputed from the task texts: 100 - 18.896 = 81.104; 18/8 = 2.25; 100 - 7.675 = 92.325; 1215/0.75 = 1620; 1215 - 90 = 1125; 1260/180 = 7.0; lead only 28.358; concrete only 2.859; sum 31.217. All agree.
-- The six answers recomputed: 18.9 %, 6.0 mm, 7.67 %, 1530 per min, 6.60 1/s, 0.811 %; the solutions reach the same values.
-- The answer check (`flJudge` in templates/virhe.js) answers "no" for all nine, so each feedback can show.
-- The feedback of L1-03, L1-07, L2-01 and L2-02 names the error that gives each number; none gives the answer away.
+- Delta review: the changes are the tolerances of L3-04 (0.04 → 0.02) and L3-05 (0.03 → 0.02). Unchanged tasks stand on the earlier PASS.
+- L3-04 recomputed from the table with background 40: half-value thicknesses 12,32, 11,87, 11,88, 11,93 and 11,93 mm, mean 11,99 mm, so 12,0 mm; the material is iron.
+- L3-04 accepts 11,76–12,24 mm. The task fixes the method (mean of the values from 6–30 mm), so the narrower range fits. A line fit to ln N gives 11,90 mm and is accepted too.
+- L3-05 recomputed: net rate 16,40 1/s, transmitted part 0,365, activity 2,997 kBq, so 3,0 kBq. The accepted range 2,94–3,06 kBq holds the unrounded value and values from sensibly rounded steps (16,4; 0,365; 0,36 gives 3,04).
+- Both solutions show the same values as my own.
+- The accepted ranges are computed from key and tolerance; the answer check itself was not run.
+- Hash read once, after the last change of the set.

@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e61997c5044876b3
+CONTENT-HASH: 5a5a350a166d2ce4
 
 ## Blocking
 
 ## Polish
 
-- exercises.json — fy8-12-L2-02, mistake 31.22 (unchanged, noted earlier): "joka pääsi ensimmäisestä" is clipped — "Toinen este vaimentaa vain sitä säteilyä, joka pääsi ensimmäisen läpi. Miten osuudet yhdistetään?"
-
 ## Checked
-
-- Delta: feedback for 81.1 (L1-01) and 92.33 (L1-04) now says "säteestä poistuva osa", correct since scattered photons are not stopped or left in the water, and consistent with the lesson.
-- Both values are still the complement of the answer (100 − 18.9; 100 − 7.67), so the feedback fits the error and discloses no answer value.
+- Delta: tolerances of fy8-12-L3-04 (12,0 mm, now 2 %) and fy8-12-L3-05 (3,0 kBq, now 2 %).
+- L3-04: the mean of the per-measurement values in the solution rounds to 12,0 mm; 11,76–12,24 mm leaves room for rounding in the steps.
+- L3-05: the unrounded 2,997 kBq and the shown 3,0 kBq are both inside the range; the data are tabulated, so no reading spread.

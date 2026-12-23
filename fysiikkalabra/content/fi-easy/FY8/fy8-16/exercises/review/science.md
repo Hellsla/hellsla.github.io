@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 733a2bf0c142fe0b
+CONTENT-HASH: 36afae29e99b1ac0
 
 ## Blocking
 
 ## Polish
-- exercises.json:8 and :325 (L1-01, L3-03) — dividing by the observed wavelength gives 0.0487 and 126 Mpc; both are now not accepted, but they fall in the 2–5 % band and get "Lähellä", which points to rounding and not to the wrong wavelength — accept, or choose a larger shift later.
-- solutions.md:517 (L3-06 b) — still two precisions, 4.2·10² Mpc and about 416 Mpc — keep the first.
+- exercises.json:332 (L3-04) — the text says the speeds "on mitattu", while only the solution calls the table "esimerkkiaineisto" — say "esimerkkiaineisto" in the task or caption too (old text, not part of this delta).
+- solutions.md:416 (L3-04) — the split into two sentences drops the fi version's "koska", so the cause is only implied — e.g. "Syy on se, että ulompana radan sisään jäävä massa ei enää kasva, mutta etäisyys kasvaa."
+- solutions.md:517 (L3-06 b) — still two precisions, 4.2·10² Mpc and about 416 Mpc — keep the first (from the earlier report).
+- exercises.json:8 and :325 (L1-01, L3-03) — dividing by the observed wavelength gets the rounding hint, not one about the wrong wavelength — carried over from the earlier report, not rechecked now.
 
 ## Checked
-- Delta review: L1-01 and L3-03 (data, answers, solutions, answers.py lines), the new mistake hints of L2-03, L3-01 and L3-05, and the source named for H0 = 67.4. Unchanged tasks stand on the earlier PASS.
-- L1-01 recomputed: 24.9 nm / 486.1 nm = 0.05122, shown 0.0512; three figures from 24.9 nm; "noin 25 nm" and "noin viisi prosenttia" are right. Matches row 12 of the approved list.
-- L3-03 recomputed: z = 0.030322, v = 9090.5 km/s, d = 129.86 Mpc, shown 1.30·10² Mpc; H0 = 70.0 and 19.9 nm both have three figures. The other two lines give 130.3 and 130.4 Mpc. Matches row 13.
-- Answer check run with `flJudge`: 0.0512, 0.05122, 129.9, 130 and 130.4 accepted; 0.0487 and 126 are not.
-- Mistake values recomputed: 0.00117 eV, 1.064e-6 eV, 12.5 % and 8.175 K. The simpler hints name the right errors.
-- Planck Collaboration 2018 is the right source for 67.4 km/s/Mpc; the task's data did not change.
-- All 19 numeric answers agree with answers.py within tolerance.
+- Delta review: only the Periaate sentence of L3-04 (solutions.md:416). Everything else stands on the earlier PASS.
+- The new sentence is right: farther out the mass inside the orbit no longer grows while the distance does, so the speed falls. The old "Ulommas tuleva massa" did not say which mass counts.
+- It fits the table: v²r for the model column is 3.42, 3.84, 3.81, 3.84 and 3.83 ·10⁵ (km/s)²·kpc at 10, 15, 20, 25 and 30 kpc, so the visible mass inside the orbit is constant from about 15 kpc outwards.
+- For the observed column v²r keeps growing (4.28 to 13.6 ·10⁵), which supports the conclusion of extra unseen mass in c).
+- L3-04 recomputed: +2.9 %, −38.9 %, ratio 1.885, shown 1.88; agrees with the solution and the stored answer.
+- Says the same as the fi version; qualitative, no gravity calculation, as the exercise bank asks.
 - Hash the same at the start and at the end.

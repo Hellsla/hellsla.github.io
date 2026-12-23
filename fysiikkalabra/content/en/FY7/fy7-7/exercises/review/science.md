@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bc8bf714e0733a08
+CONTENT-HASH: 587462c14547afe0
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:132 (Kaava row of the deviation, not changed in this round) — the factor $\cdot 100\,\%$ still starts its own row after the fraction; it reads correctly, but one row would match the substitution row below it.
+- content/en/FY7/fy7-5 and fy7-6 (outside this set) still write the average voltage as $e_\text{ka}$ — this set now writes $e_\text{avg}$ — use the same subscript there: "$e_\text{ka}$" → "$e_\text{avg}$".
 
 ## Checked
-- Delta round 2: compared with the version passed in round 1 (commit 1ec494e0df) with the row markup (aligned, row breaks, alignment marks, formula delimiters) stripped: exercises.json and solutions.md are character-identical apart from that markup; no number, sign, unit or word changed. answers.py unchanged.
-- L2-07 task text: the quoted student calculation now reads $I = P : U$ $= 60\,\text{W} : 163\,\text{V}$ $= 0.37\,\text{A}$ as three adjacent formulas inside the quotation; same chain, same planted error, $60 : 163 = 0.368$.
-- solutions.md:113 (share of nominal power): rows are now "$= \dfrac{2.254 \cdot 10^{9}\,\text{W}}{8358 \cdot 10^{6}\,\text{W}} \cdot 100\,\%$" and "$= 26.97\,\%$"; the factor $100\,\%$ stays with its fraction. Recomputed: $19.8 \cdot 10^{12}\,\text{Wh} : 8784\,\text{h} = 2.254 \cdot 10^{9}\,\text{W}$, share $26.97\,\%$.
-- solutions.md:134 (deviation): rows "$= \dfrac{|8.2\,\text{V} - 8.0\,\text{V}|}{8.2\,\text{V}} \cdot 100\,\%$" and "$= 2.44\,\%$"; recomputed $2.44\,\%$. Each row starts with its relation and the chain reads correctly.
-- Hash identical at start and end.
+- L2-06 recomputed: prediction 8.2 V, |8.0 − 8.2| : 8.2 = 2.439 %. With tolerance 0.02 the accepted range is 2.39–2.49 %: 2.4 is accepted, 2.5 (deviation divided by the measured value) is not. The task asks for the deviation from the prediction, so this is right.
+- L3-02: 40 W = (40 V)² : 40 Ω uses the peak value; right 20 W. L3-05: 113.7 W = (150.8 V)² : 8.0 Ω; right 56.85 W. The new feedback names this error and the right rule (average power from rms values) for both.
+- solutions.md: only the subscript ka → avg changed; 4 · 0.00025 Wb : 2.0 s = 0.50 mV and : 0.50 s = 2.0 mV recomputed.
+- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
+- Delta review of the diff and the solutions it touches. Hash 587462c14547afe0 at the start and the end.

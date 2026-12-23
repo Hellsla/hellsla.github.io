@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 14fcacdf9dc35454
+CONTENT-HASH: e9730de29572413d
 
 ## Blocking
 
 ## Polish
+- lesson.md:168 — earlier item (add "yleensä" to "pisteet eivät ole täsmälleen mallin käyrällä") concerns text this diff does not change and was not judged again.
 
 ## Checked
-- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
-- Mistake rows 71.8 and 69.5 s removed; the +B warning is now in hint 2. Own least-squares fit: with B, C = 0.010127 1/s and T½ = 68.45 s; without B, 71.8 s. So "without it the half-life becomes too long" is right.
-- Answer 68.4 s ± 1 % accepts 68.6 s from the hint's C = 0.0101 and rejects 71.8 s and the literature value 69.5 s. The remaining mistakes (98.7 s, 0.0101) are right.
-- Changed items compared with the Finnish text mechanically: the same numbers in the changed tasks, hints, feedback and solutions.
+- Delta review. Read: the diff, the previous report, the hook, and the opening lines of the theory (in part). The rest of the lesson was not read again.
+- The diff changes one word, "näin" to "niin", in the opening question (lesson.md:3) and the reflection prompt (inquiry.json:294), the same as in the Finnish version. The physical claim is unchanged: the activity of a preparation with very many nuclei falls regularly although one nucleus decays at random.
+- The reflection still asks what would happen with only ten nuclei, so the condition of a large number stays in view.
+- Hook number recomputed with T½ = 6.01 h: 740 MBq falls to 370.4 MBq in 6 h, so "noin 370 MBq" is right.
+- "Näin säännöllisesti" is no longer found in lesson.md or inquiry.json; the two places agree.
+- No screenshot opened: no figure is in the diff.
+- Hash the same at the start and just before writing.

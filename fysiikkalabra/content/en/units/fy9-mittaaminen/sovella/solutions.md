@@ -56,6 +56,7 @@ The three timekeepers work in the same way, so the average part of the delays is
 \end{aligned}
 $$.
 - In part b, the typical $0.2\,\text{s}$ of hand timing as the uncertainty of the time, when the choice is justified. Then $\Delta v \approx 0.1\,\text{m/s}$ and $v = (7.3 \pm 0.1)\,\text{m/s}$ are also accepted.
+- In part c, a comparison watch by watch, if the answer assumes that the same timekeeper timed both runners: Liisa's time is shorter on every watch (differences $0.28\,\text{s}$, $0.22\,\text{s}$ and $0.25\,\text{s}$), so the measurements suggest that Liisa was faster.
 - In part d, a mention that a timekeeper $100\,\text{m}$ away who reacts to the sound of a starting pistol would start the watch even later, because sound travels the distance in about $0.3\,\text{s}$.
 - In part d, a justified estimate of the direction of the error, for example that the measured time is probably shorter than the true time, when the answer states that the conclusion rests on an assumption about the sizes of the delays.
 

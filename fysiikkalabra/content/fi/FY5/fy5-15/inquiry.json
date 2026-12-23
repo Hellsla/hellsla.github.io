@@ -64,7 +64,7 @@
         },
         {
           "text": "Noin $22\\,\\text{dB}$, koska sama teho jakautuu nelinkertaiselle alalle.",
-          "feedback": "Alan kasvu on oikea havainto, ja mallin arvoissa intensiteetti putoaakin neljäsosaan, $0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$. Taso ei kuitenkaan jaeta neljällä: se on $84{,}0\\,\\text{dB}$. Desibeleissä nelinkertainen intensiteettiero on vain noin $6\\,\\text{dB}$."
+          "feedback": "Alan kasvu on oikea havainto, ja mallin arvoissa intensiteetti putoaakin neljäsosaan, $0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$. Tasoa ei kuitenkaan jaeta neljällä: se on $84{,}0\\,\\text{dB}$. Desibeleissä nelinkertainen intensiteettiero on vain noin $6\\,\\text{dB}$."
         },
         {
           "text": "Noin $84\\,\\text{dB}$, koska nelinkertainen intensiteettiero näkyy tasossa vain muutamana desibelinä.",

@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 24d46756fa1c1f8a
+CONTENT-HASH: 12c50a54374f1c9e
 
 ## Blocking
 
 ## Polish
+- inquiry.json:95 — older than this change: the prompt of Ennuste 2 says "sitä nopeammin, mitä kauempana ne ovat", which answers Ennuste 1 if the closed "Lisää ennusteita" box is opened first. — "Lähes kaikki galaksit loittonevat meistä. Mikä selitys sopii havaintoon?"
 
 ## Checked
-- Scope reads as full because inquiry.json changed; as instructed, only the last commit's changes were judged, the rest rests on the earlier PASS.
-- Calcium K transfer now uses 417.0 nm (z about 0.06, within the lesson's small-redshift limit z < 0.1); hints, mistake values and solution agree. The rounded answer 260 Mpc is accepted by the page's 2 % rule.
+- Delta review: previous report, diff, hook, lead and both predictions with their options.
+- The new lead asks how the shift depends on distance and no longer gives the direction; all four graphs of Ennuste 1 stay plausible. The earlier polish on the lead is resolved.
+- Ennusta capture (part 1) opened; it predates this change, which does not touch that stage.
+- Ennuste 2 box checked closed by default in the built preview.
+- Rest of the lesson rests on the earlier PASS; not re-read.

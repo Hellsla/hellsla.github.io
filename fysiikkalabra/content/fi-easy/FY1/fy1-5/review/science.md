@@ -1,11 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 57cbe7c2f98cb1a9
+CONTENT-HASH: 709b27aace2d2c58
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md, "Kaava: Tasainen liike" — "Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan" is not true of the whole chapter: the walker in the stop-and-think under "Lineaarinen malli" has v = −2,0 m/s — limit the sentence to the calculated examples.
-- lesson.md, "Yksikkömuunnokset" — the added sentences say twice that the time is in days ("Aika on vuorokausina", "Aika on valmiiksi vuorokausina") — keep one.
+- lesson.md:69 — "Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan" does not hold for the walker with v = −2,0 m/s in the stop-and-think above — limit it to the calculated examples.
+- inquiry.json:266 — "Se pienenee tasaisesti" is not exact: the ratios are 0,90; 0,75; 0,63; 0,63; 0,56 m/s, falling fast at first and then slowly — drop "tasaisesti".
+- inquiry.json:236 — "Kuljettu matka on siis aina suoraan verrannollinen aikaan" — add "tasaisessa liikkeessä".
+- lesson.md:165 — the text says twice that the time is in days — keep one.
 
 ## Checked
-- batch delta review: the three changed passages of lesson.md judged in context. Recomputed: 6,0 m + 2,0 m/s · 4,0 s = 14 m (agrees with the misconception section); 15,341 km/s · 86 400 s/vrk = 1 325 462 km/vrk; 0,0088602 AU/vrk; 25,89 AU in 2922 d. The keskivauhti note (distance in MAFY, position here, signed quotient = velocity, absolute value = speed) is right and agrees with "Lineaarinen malli" and the summary. The unit reason (all terms in the same unit) is right. The diff changes no choice; figures approved by the teacher were not re-judged. The later one-word edit (yksiköinä → yksikköinä) was judged too: no physics changes.
+- All numbers recomputed in one script from the task data.
+- Voyager 2: 2922 d, 1 325 462 km/vrk, 0,0088602 AU/vrk, 144,89 AU = 2,17·10^10 km; 15 Feb 2026 (2659 d) 142,56 AU, 0,5 AU from JPL's Earth distance.
+- Solar gravity integrated 2018–2026: speed falls 0,087 km/s, distance 0,08 AU below the model, as the text says ("noin 0,1 km/s", "vajaat 0,1 AU").
+- Stop-and-thinks 18 m, −2,0 m/s, 25 m/s; formula example 14 m; misconception 10 and 14 m; error-spotting 23 m.
+- Example data: least squares 0,49 m/s and 0,44 m; about 0,5 m/s and 0,4 m right.
+- Transfer 390 m (mistakes 1092, 270); check s0 = 4,0 m (7, 3); exit ticket 30 km and 10 m.
+- Figures: graph lines, s0 = 5 m and slope triangle 6 m / 2 s to scale; carts and brackets evenly spaced, v is a velocity arrow; option graphs match their options; hero marks evenly spaced.
+- Sim: s = s0 + vt, triangle 2–6 s gives v, range fits 60 m; experiments vary only t, simState gives s and ds; assumptions stated.
+- Position, distance, velocity sign and speed kept apart; proportionality limited to s0 = 0 for position.
+- One correct option in every choice; feedback right; FY1 scope kept.

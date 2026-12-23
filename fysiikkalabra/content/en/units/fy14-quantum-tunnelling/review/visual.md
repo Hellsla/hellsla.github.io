@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6d921ab4799b160e
+CONTENT-HASH: df02ac0f68c0463f
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 6d921ab4799b160e
 - none
 
 ## Checked
-- Delta, round 2; capture stamp matches the hash.
-- stage-sovella-390-2 and -1280-2: both values sit in the answer box on two aligned rows; the explanation below starts as a full sentence; no overflow.
-- stage-sovella-390-1 and -1280-1: the opened solution and layout around it intact.
+- Delta review of `git diff origin/main HEAD` for this unit, not a full review. Fresh preview built from the current tree (English only, into the session scratchpad), served locally; changed places shown with details and feedback opened, at 390 and 1280 px. No KaTeX error, raw LaTeX, horizontal overflow or clipping. 
+- Viewed: barrier feedback, table lead-in, the Sun paragraph with the deuteron, positron and neutrino explanations.
 
-## Scores (not re-judged)
-illustrations 5 · typography 5 · Finnish (English wording) 5 · accessibility 5
+## Scores (delta; unchanged content not re-judged)
+illustrations 5 · typography 5 · English 5 · accessibility 5

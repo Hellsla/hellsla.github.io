@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9b47b5576d88981b
+CONTENT-HASH: 3e087ddfac7f308a
 
 ## Blocking
-None.
+None. Earlier blocker (k3 orientation) fixed: the text now places the rails in the paper plane, one above the other, running sideways; direction in b) is unambiguous without a figure.
 
 ## Polish
-- k7-c: rubric and solution add the relative uncertainties (about 3,5 %). A student who combines them in quadrature (about 2,6 %) reaches the same conclusion; say in "Hyväksytään myös" that this earns the point.
-- k1: in e, f and j the right option is clearly the longest; shorten it or lengthen the distractors.
-- Sijoitus steps do not use the last symbolic form in k3-c, k4-c ($I_1$), k6-a and k6-c (numbers correct).
-- k6 statement: "tehon $12\,\text{MW}$ vastaavan energian vuodessa $4000\,\text{h}$ ajan" is heavy; "Puisto tuottaa tehoa $12\,\text{MW}$ vuodessa $4000\,\text{h}$ ajan" reads better.
+- k2 c (`tasks.json`, `solutions.md` Hyväksytään myös): origon kautta piirretyt ääriarvosuorat (malli $r^2=kU$, kuten k7:ssä vaaditaan) antavat $(1{,}76\pm0{,}02)\cdot10^{11}$. NYT: (ei mainintaa) -> UUSI: "Origon kautta virhepalkkien sisään piirretyt suorat ja niistä saatu pienempi epävarmuus hyväksytään."
+- k4 teksti: NYT: "Käämi pyörii tasaisesti homogeenisessa magneettikentässä" -> UUSI: "... magneettikentässä, akseli kohtisuorassa kenttää vastaan".
+- k4 a detail: NYT: "peräkkäisten nollakohtien väli on $12{,}5\,\text{ms}$" -> UUSI: "joka toisen nollakohdan väli on $25\,\text{ms}$".
+- k5 b conclusion: detail vaatii kertalukujen 2 ja 3 eron pohdintaa, jota ei kysytä. UUSI (tehtävän loppuun): "Ovatko tulokset yhtäpitäviä epävarmuuksien rajoissa?"
+- k6 a, k7 b ja d details: NYT: "Muuntaa ..." -> UUSI: "Muunnin ...".
+- k6 b: virta $600\,\text{A}$ on jo a:ssa laskettu; kysy mieluummin $110\,\text{kV}$:n puolen kierrosluku toisin päin annettuna.
+- k7 (Osa 3): a ja b nimeävät Wienin lain ja tehtävä pysyy yhdessä luvussa (ohje: mallia ei nimetä, useita lukuja). UUSI a: "Sovita pisteisiin fysikaalisen mallin mukainen suora."
+- Osa 1: taittumislaki (fy7-10) puuttuu koko kokeesta rajakulmaa lukuun ottamatta; e-kohdan oikea vaihtoehto erottuu pituudellaan.
 
 ## Checked
-- Read all of tasks.json, solutions.md, answers.py output and figures.py; captures: the three task and two model figures (390 px), contact sheets 1, 3 and 5.
-- Changes since the last PASS (git diff): hilavakio, kuori, magneettivuon tiheys, the given relation in k2-a, the linear sum in k7-c. Terms are consistent; no leftovers; the k2-a hint does not disclose a result or remove the assessed steps (squares, bars, fit).
-- Independent application: k6-a and k7-a name no model; source data, rising parts and evaluation endings; variety across the basic and applied tasks. Rubrics are specific, common mistakes real, workload fits 120 min. Figures are legible and do not give away an answer before the model answer is opened.
+Full read (earlier round; computed k1 d, g, h, i, k2 b, c, k3 a–c, k4 a–c, k5 a–c, k6 a–d, k7 b–e) + delta f60eb315eb..HEAD: k3 text; solutions k1 c, e, k2 b radius (6,6 cm), k5 d, k6 d wording; k4-sin description; k7 graph label (viewed at 360 px: clear). No new errors. Not viewed: 1280 px; old reports not read.

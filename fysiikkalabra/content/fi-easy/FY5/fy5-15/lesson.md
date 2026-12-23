@@ -14,7 +14,7 @@
 ### Pistemäinen lähde ja etäisyys
 Pieni äänilähde, joka säteilee tasaisesti joka suuntaan, on pistemäinen lähde. Oletetaan, että ääni ei heijastu eikä ilma vaimenna sitä. Silloin lähteen koko teho $P$ kulkee jokaisen lähdettä ympäröivän pallopinnan läpi. Pallon pinta-ala $4\pi r^2$ kasvaa etäisyyden $r$ neliönä. Kaksinkertaisella etäisyydellä sama teho jakautuu nelinkertaiselle alalle. Kolminkertaisella etäisyydellä ala on yhdeksänkertainen. Intensiteetti on siis kääntäen verrannollinen etäisyyden neliöön. Tätä sanotaan **etäisyyden neliön käänteislaiksi**. Todellisuudessa seinät ja maa heijastavat ääntä. Sisätiloissa intensiteetti pienenee siksi hitaammin.
 
-<svg data-fig="kartio" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa: pistemäinen äänilähde on vasemmalla. Siitä lähtevät säteet rajaavat kartion, joka leikkaa kolme neliötä etäisyyksillä r, 2r ja 3r. Lähin neliö on yksi ruutu, jonka pinta-ala on A. Etäisyydellä 2r kartio peittää neljä samankokoista ruutua eli pinta-alan 4A. Etäisyydellä 3r se peittää yhdeksän ruutua eli 9A. Sama teho jakautuu yhä suuremmalle alalle, joten intensiteetti on I, I/4 ja I/9. Ruutujen väri vaalenee samassa suhteessa." style="max-width:100%;font-size:24px">
+<svg data-fig="kartio" viewBox="0 0 600 340" role="img" aria-label="Kaavakuva, ei mittakaavassa: pistemäinen äänilähde on vasemmalla. Siitä lähtevät säteet rajaavat kartion, joka leikkaa kolme neliötä etäisyyksillä r, 2r ja 3r. Lähin neliö on yksi ruutu, jonka pinta-ala on A. Etäisyydellä 2r kartio peittää neljä samankokoista ruutua eli pinta-alan 4A. Etäisyydellä 3r se peittää yhdeksän ruutua eli 9A. Sama teho jakautuu yhä suuremmalle alalle, joten intensiteetti on I, I/4 ja I/9. Ruutujen väri vaalenee, kun intensiteetti pienenee." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-15-kartio.webp" x="1.2" y="1.2" width="597" height="349.5" preserveAspectRatio="none"/>
   <foreignObject x="42" y="197.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$P$</div></foreignObject>
   <foreignObject x="176.5" y="115.5" width="49" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$A,\ I$</div></foreignObject>
@@ -85,7 +85,7 @@ Intensiteetin vaihteluväli on siis hyvin laaja. Siksi äänen voimakkuutta kuva
 ```pysahdy
 Äänen intensiteetti tulee tuhatkertaiseksi. Kuinka monta desibeliä taso kasvaa?
 ---
-Tuhatkertainen on kolme kymmenkertaista peräkkäin. Taso kasvaa $3 \cdot 10\,\text{dB} = 30\,\text{dB}$.
+Tuhatkertainen saadaan, kun intensiteetti kerrotaan kolme kertaa peräkkäin kymmenellä. Taso kasvaa $3 \cdot 10\,\text{dB} = 30\,\text{dB}$.
 ```
 
 Korva ei ole yhtä herkkä kaikille taajuuksille. Matalat ja hyvin korkeat äänet kuulostavat samalla intensiteetillä hiljaisemmilta kuin äänet, joiden taajuus on noin $1000$–$4000\,\text{Hz}$. Siksi melumittarit painottavat taajuuksia korvan herkkyyden mukaan. Tällainen painotettu lukema merkitään $\text{dB(A)}$. Tavalliset melumittarit näyttävät usein A-painotettua äänenpainetasoa. Tässä luvussa lasketaan painottamattomia intensiteettitasoja.

@@ -203,27 +203,27 @@
       ],
       "min": 2,
       "question": {
-        "type": "numeric",
-        "prompt": "Millä lähtönopeudella satelliitti kiertää ympyrärataa $400\\,\\text{km}$:n korkeudella? Vastaa kilometreinä sekunnissa kahden desimaalin tarkkuudella.",
-        "answer": 7.67,
-        "unit": "km/s",
-        "tolerance": 0.001,
-        "hints": [
-          "Kun nopeus on liian pieni, alin korkeus jää alle $400\\,\\text{km}$:n. Kun nopeus on liian suuri, ylin korkeus nousee yli $400\\,\\text{km}$:n. Kumpaan suuntaan nopeutta pitää muuttaa?",
-          "Puolita väli. Jos $7{,}60\\,\\text{km/s}$ on liian pieni ja $7{,}70\\,\\text{km/s}$ liian suuri, kokeile $7{,}65\\,\\text{km/s}$ ja jatka siitä.",
-          "Rata on ympyrä, kun gravitaatiovoima on juuri se voima, jota ympyräliike vaatii: $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$. Voit tarkistaa tuloksen laskulla. Laske $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, kun $r = 6771\\,\\text{km}$."
-        ],
-        "mistakes": [
+        "type": "choice",
+        "prompt": "Millä näistä lähtönopeuksista rata on lähimpänä ympyrää, kun satelliitti lähtee $400\\,\\text{km}$:n korkeudelta?",
+        "choices": [
           {
-            "value": 7.6,
-            "feedback": "Nopeudella $7{,}60\\,\\text{km/s}$ alin korkeus on noin $155\\,\\text{km}$, joten rata ei ole ympyrä. Kasvata nopeutta pienin askelin, kunnes alin ja ylin korkeus ovat lähes samat."
+            "text": "$7{,}60\\,\\text{km/s}$",
+            "feedback": "Alin korkeus on noin $155\\,\\text{km}$. Ylin korkeus on noin $400\\,\\text{km}$. Rata ei ole ympyrä."
           },
           {
-            "value": 31.6,
-            "feedback": "Laskussa on käytetty korkeutta $h = 400\\,\\text{km}$ etäisyyden $r$ paikalla. Radan säde mitataan Maan keskipisteestä: $r = 6371\\,\\text{km} + 400\\,\\text{km} = 6771\\,\\text{km}$."
+            "text": "$7{,}67\\,\\text{km/s}$",
+            "correct": true,
+            "feedback": "Alin korkeus on noin $396\\,\\text{km}$. Ylin korkeus on noin $400\\,\\text{km}$. Rata on lähes ympyrä. Laskemalla saadaan sama tulos kaavalla $v = \\sqrt{\\tfrac{\\gamma M}{r}}$. Tässä $\\gamma M \\approx 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$ ja $r = R + h = 6771\\,\\text{km}$. Siksi $v \\approx 7{,}67\\,\\text{km/s}$."
+          },
+          {
+            "text": "$7{,}70\\,\\text{km/s}$",
+            "feedback": "Alin korkeus on noin $400\\,\\text{km}$. Ylin korkeus on noin $503\\,\\text{km}$. Rata ei ole ympyrä."
+          },
+          {
+            "text": "$7{,}75\\,\\text{km/s}$",
+            "feedback": "Alin korkeus on noin $400\\,\\text{km}$. Ylin korkeus on noin $686\\,\\text{km}$. Rata ei ole ympyrä."
           }
-        ],
-        "solution": "**Annettu:** lähtökorkeus $h = 400\\,\\text{km}$; simulaatiossa $M = 5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja $R = 6371\\,\\text{km}$; $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$\n\n**Kysytty:** ympyräradan lähtönopeus $v$ yksikössä km/s\n\n**Periaate:** Simulaatiossa ympyrärata löytyy nopeudella, jolla radan alin ja ylin korkeus ovat yhtä suuret. Tuloksen voi tarkistaa laskemalla. Satelliittiin vaikuttaa vain gravitaatio, joten se on ympyräliikkeen kokonaisvoima, $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$.\n\n**Kaava:** $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$, josta massa $m$ supistuu ja $v = \\sqrt{\\dfrac{\\gamma M}{r}}$, missä $r = R + h$\n\n**Muunnokset:** $r = 6371\\,\\text{km} + 400\\,\\text{km} = 6771\\,\\text{km} = 6{,}771 \\cdot 10^{6}\\,\\text{m}$\n\n**Sijoitus:** $$\\begin{aligned} \\gamma M &= 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2} \\\\ &\\quad \\cdot 5{,}97 \\cdot 10^{24}\\,\\text{kg} \\\\ &= 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2 \\end{aligned}$$, joten $v = \\sqrt{\\dfrac{3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2}{6{,}771 \\cdot 10^{6}\\,\\text{m}}} = 7671\\,\\text{m/s} = 7{,}671\\,\\text{km/s}$\n\n**Vastaus:** $7{,}67\\,\\text{km/s}$, kahdella desimaalilla, koska simulaation nopeussäätimen askel on $0{,}01\\,\\text{km/s}$.\n\n**Järkevyys:** Simulaatiossa nopeudella $7{,}67\\,\\text{km/s}$ alin korkeus on noin $396\\,\\text{km}$ ja ylin $400\\,\\text{km}$, ja nopeudella $7{,}68\\,\\text{km/s}$ ylin korkeus nousee noin $432\\,\\text{km}$:iin, joten ympyräradan nopeus on näiden välissä. Tulos on hieman suurempi kuin esimerkin ISS:n $7{,}66\\,\\text{km/s}$, koska rata on $20\\,\\text{km}$ alempana."
+        ]
       }
     },
     {
@@ -322,7 +322,7 @@
         "koe-2"
       ],
       "prompt": "Kirjoita taulukoidesi perusteella vastaus. Mitä radalle tapahtui, kun lähtönopeus oli liian pieni tai liian suuri? Millä nopeudella rata oli ympyrä? Vaikuttiko satelliitin massa rataan, vaikka gravitaatiovoima muuttui? Mikä voima pitää satelliitin ympyräradalla?",
-      "model": "Kun lähtönopeus oli $7{,}00\\,\\text{km/s}$, satelliitti törmäsi Maahan. Nopeudella $7{,}60\\,\\text{km/s}$ se laskeutui noin $155\\,\\text{km}$:n korkeudelle ja palasi lähtökorkeudelle. Nopeudella $8{,}00\\,\\text{km/s}$ se nousi noin $1700\\,\\text{km}$:n korkeudelle. Ympyrärata syntyi noin nopeudella $7{,}67\\,\\text{km/s}$, jolloin alin ja ylin korkeus olivat lähes samat. Kokeessa 2 kaikki massat kiersivät saman radan noin $92{,}4\\,\\text{min}$:ssa, vaikka gravitaatiovoima kasvoi massan mukana ($8{,}69\\,\\text{N}$, $8{,}69\\,\\text{kN}$, $3{,}65\\,\\text{MN}$). Satelliitin pitää radallaan Maan gravitaatiovoima. Se on ainoa voima ja siis kokonaisvoima. Ympyräradalla se on juuri ympyräliikkeen vaatima voima $\\tfrac{mv^2}{r}$. Molemmat ovat verrannollisia massaan, joten massa ei vaikuta ratanopeuteen. Arvot ovat mallin arvoja.",
+      "model": "Kun lähtönopeus oli $7{,}00\\,\\text{km/s}$, satelliitti törmäsi Maahan. Nopeudella $7{,}60\\,\\text{km/s}$ se laskeutui noin $155\\,\\text{km}$:n korkeudelle ja palasi lähtökorkeudelle. Nopeudella $8{,}00\\,\\text{km/s}$ se nousi noin $1700\\,\\text{km}$:n korkeudelle. Ympyrärata syntyi noin nopeudella $7{,}67\\,\\text{km/s}$, jolloin alin ja ylin korkeus olivat lähes samat. Kokeessa 2 kaikki massat kiersivät saman radan noin $92{,}4\\,\\text{min}$:ssa, vaikka gravitaatiovoima kasvoi massan mukana ($8{,}69\\,\\text{N}$, $8{,}69\\,\\text{kN}$, $3{,}65\\,\\text{MN}$). Maan gravitaatiovoima pitää satelliitin radallaan. Se on ainoa voima ja siis kokonaisvoima. Ympyräradalla se on juuri ympyräliikkeen vaatima voima $\\tfrac{mv^2}{r}$. Molemmat ovat verrannollisia massaan, joten massa ei vaikuta ratanopeuteen. Arvot ovat mallin arvoja.",
       "criteria": [
         "Vastaus kertoo, että liian pienellä nopeudella satelliitti laskeutui tai törmäsi Maahan. Liian suurella nopeudella se nousi kauemmas.",
         "Vastauksessa on omista lukemista ympyräradan nopeus, noin $7{,}7\\,\\text{km/s}$ $400\\,\\text{km}$:n korkeudella.",
@@ -382,12 +382,12 @@
       "type": "choice",
       "title": "Etsi virhe",
       "optional": true,
-      "prompt": "Opiskelija laskee ISS:n ratanopeuden. Asema kiertää $420\\,\\text{km}$:n korkeudella. Hän kirjoittaa\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{\\gamma M}{h}} \\\\ &= \\sqrt{\\frac{3{,}984 \\cdot 10^{14}}{420\\,000}}\\,\\text{m/s} \\\\ &\\approx 30{,}8\\,\\text{km/s} \\end{aligned}$$\n\nHän on laskenut $\\gamma M = 6{,}674 \\cdot 10^{-11} \\cdot 5{,}97 \\cdot 10^{24}\\,\\text{m}^3/\\text{s}^2 = 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$.\n\nMissä on virhe?",
+      "prompt": "Opiskelija laskee ISS:n ratanopeuden. Asema kiertää $420\\,\\text{km}$:n korkeudella. Hän kirjoittaa\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{\\gamma M}{h}} \\\\ &= \\sqrt{\\frac{3{,}984 \\cdot 10^{14}}{420\\,000}}\\,\\text{m/s} \\\\ &\\approx 30{,}8\\,\\text{km/s} \\end{aligned}$$\n\nHän on laskenut $\\gamma M = 6{,}674 \\cdot 10^{-11}$ $\\cdot 5{,}97 \\cdot 10^{24}\\,\\text{m}^3/\\text{s}^2$ $= 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$.\n\nMissä on virhe?",
       "choices": [
         {
           "text": "Kaavaan on sijoitettu korkeus $h$. Radan säde mitataan kuitenkin Maan keskipisteestä: $r = R + h = 6791\\,\\text{km}$.",
           "correct": true,
-          "feedback": "Oikein. Gravitaatiovoima riippuu etäisyydestä Maan keskipisteeseen. Se ei riipu etäisyydestä maanpintaan. Oikealla säteellä $r = 6{,}791 \\cdot 10^{6}\\,\\text{m}$ nopeus on $7{,}66\\,\\text{km/s}$. Väärä tulos $30{,}8\\,\\text{km/s}$ on lähes neljä kertaa liian suuri."
+          "feedback": "Oikein. Gravitaatiovoima riippuu etäisyydestä Maan keskipisteeseen. Se ei riipu etäisyydestä maanpintaan. Oikealla säteellä $r = 6{,}791 \\cdot 10^{6}\\,\\text{m}$ nopeus on $7{,}66\\,\\text{km/s}$. Väärä tulos $30{,}8\\,\\text{km/s}$ on noin neljä kertaa liian suuri."
         },
         {
           "text": "Kaavaan olisi pitänyt sijoittaa myös aseman massa.",
@@ -462,9 +462,9 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Marsin massa sen kuun radasta",
-      "prompt": "Marsin kuu Phobos kiertää Marsia lähes ympyrärataa. Radan säde on $9376\\,\\text{km}$ ja kiertoaika $7\\,\\text{h}\\;39\\,\\text{min}$. Laske Marsin massa kilogrammoina. Kirjoita kymmenen potenssi e-merkinnällä. Esimerkiksi $5{,}00 \\cdot 10^{23}$ kirjoitetaan 5,00e23.",
-      "answer": 6.43e+23,
-      "unit": "kg",
+      "prompt": "Marsin kuu Phobos kiertää Marsia lähes ympyrärataa. Radan säde on $9376\\,\\text{km}$ ja kiertoaika $7\\,\\text{h}\\;39\\,\\text{min}$. Laske Marsin massa. Anna vastaus yksikössä $10^{23}\\,\\text{kg}$.",
+      "answer": 6.43,
+      "unit": "10²³ kg",
       "tolerance": 0.02,
       "hints": [
         "Phobokseen vaikuttaa vain Marsin gravitaatio. Mikä yhtälö kertoo, että gravitaatiovoima on ympyräliikkeen kokonaisvoima?",
@@ -473,7 +473,7 @@
       ],
       "mistakes": [
         {
-          "value": 6.89e+23,
+          "value": 6.89,
           "feedback": "Kiertoaika on kirjoitettu muodossa $7{,}39\\,\\text{h}$. Aika $7\\,\\text{h}\\;39\\,\\text{min}$ on $7 \\cdot 3600\\,\\text{s} + 39 \\cdot 60\\,\\text{s} = 27\\,540\\,\\text{s}$."
         }
       ],

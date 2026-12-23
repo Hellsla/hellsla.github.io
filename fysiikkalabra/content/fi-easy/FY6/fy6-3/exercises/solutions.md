@@ -122,6 +122,7 @@
 ## fy6-3-L1-06
 **Kysytty:** mitä origon kautta kulkeva suora ominaiskäyrä kertoo komponentista.
 **Periaate:** Ominaiskäyrä näyttää, miten jännite ja virta riippuvat toisistaan. Jos käyrä on origon kautta kulkeva suora, jännite on suoraan verrannollinen virtaan. Kun toinen kaksinkertaistuu, myös toinen kaksinkertaistuu. Silloin suhde $R = U : I$ on joka pisteessä sama. Suoran kulmakerroin on resistanssi.
+**Kuvaajan lukeminen:** Kuvaajasta katsotaan kaksi asiaa. Käyrä on suora, ja se kulkee origon kautta. Vaaka-akselilla on virta $I$ ja pystyakselilla jännite $U$. Siksi suoran kulmakerroin on suhde $U : I$.
 **Mallivastaus:** Komponentti noudattaa Ohmin lakia, koska jännite on suoraan verrannollinen virtaan. Resistanssi $R = U : I$ on vakio. Resistanssi ei kasva jännitteen mukana, sillä silloin käyrä olisi kaareva. Resistanssi ei myöskään ole nolla. Origon kautta kulkeminen kertoo vain, että nollajännitteellä virtakin on nolla. Pelkkä virran ja jännitteen yhtäaikainen kasvu ei todista verrannollisuutta. Sen osoittaa vasta se, että suhde $U : I$ on vakio.
 
 ## fy6-3-L1-07

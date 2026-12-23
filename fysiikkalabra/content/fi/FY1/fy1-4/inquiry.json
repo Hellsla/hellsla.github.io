@@ -94,12 +94,12 @@
           "feedback": "Esimerkkiaineisto kumoaa tämän. Punnittiin lasin ja nesteen yhteismassa, ja tyhjälläkin lasilla on massa. Jos suora pakotetaan origon kautta kulmakertoimella $0{,}80\\,\\text{g/ml}$, keskimääräinen poikkeama on noin $61\\,\\text{g}$, kun se oikealla vakiotermillä on vain noin $1\\,\\text{g}$."
         },
         {
-          "text": "Tyhjän mittalasin massan kohdalle, koska kun nestettä on nolla, jäljelle jää vain lasi.",
+          "text": "Tyhjän lasin massan kohdalle, koska ilman nestettä jäljelle jää lasi.",
           "correct": true,
           "feedback": "Esimerkkiaineisto tukee tätä: poikkeama $d$ on pienin, kun vakiotermi on noin $61\\,\\text{g}$ ($d \\approx 1\\,\\text{g}$), ja se on tyhjän lasin massa. Vakiotermi $b$ on $y$:n arvo silloin, kun $x = 0$."
         },
         {
-          "text": "Ensimmäisen mittauspisteen kohdalle, noin $78{,}5\\,\\text{g}$.",
+          "text": "Ensimmäisen mittauspisteen kohdalle, koska suora alkaa siitä, noin $78{,}5\\,\\text{g}$.",
           "feedback": "Esimerkkiaineisto kumoaa tämän. Ensimmäisessä pisteessä on jo $20\\,\\text{ml}$ nestettä. Suora jatkuu vasemmalle, ja sitä pitkin massa pienenee noin $0{,}80\\,\\text{g}$ jokaista vähennettyä millilitraa kohti (sama kulmakerroin kuin Kokeessa 2). Nesteen $20\\,\\text{ml} \\cdot 0{,}80\\,\\text{g/ml} = 16\\,\\text{g}$ verran pienempi massa on $V = 0$ kohdassa $78{,}5\\,\\text{g} - 16\\,\\text{g}$ eli noin $61$–$63\\,\\text{g}$."
         }
       ]
@@ -349,8 +349,8 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Sovella uuteen tilanteeseen",
-      "prompt": "Kasvin pituutta $h$ seurattiin vuorokausien $t$ funktiona, ja mittauspisteisiin sovitettu suora kulkee pisteiden $(2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$ kautta. Kuinka monen vuorokauden kuluttua mittauksen alusta kasvi on suoran mukaan $20\\,\\text{cm}$ pitkä, kun suoraa jatketaan mittausalueen yli? Vastaa vuorokausina.",
-      "answer": 20,
+      "prompt": "Kasvin pituutta $h$ seurattiin vuorokausien $t$ funktiona, ja mittauspisteisiin sovitettu suora kulkee pisteiden $(2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$ kautta. Kuinka monen vuorokauden kuluttua mittauksen alusta kasvi on suoran mukaan $28\\,\\text{cm}$ pitkä, kun suoraa jatketaan mittausalueen yli? Vastaa vuorokausina.",
+      "answer": 30,
       "unit": "vrk",
       "tolerance": 0.02,
       "hints": [
@@ -360,15 +360,15 @@
       ],
       "mistakes": [
         {
-          "value": 25,
-          "feedback": "Laskit $t = h : k = 20 : 0{,}80$ ikään kuin suora kulkisi origon kautta. Suoralla on vakiotermi $b = 4{,}0\\,\\text{cm}$: kasvi oli jo $4{,}0\\,\\text{cm}$ pitkä mittauksen alussa, joten tarvitaan $t = (h - b) : k$."
+          "value": 35,
+          "feedback": "Laskit $t = h : k = 28 : 0{,}80$ ikään kuin suora kulkisi origon kautta. Suoralla on vakiotermi $b = 4{,}0\\,\\text{cm}$: kasvi oli jo $4{,}0\\,\\text{cm}$ pitkä mittauksen alussa, joten tarvitaan $t = (h - b) : k$."
         },
         {
-          "value": 16,
-          "feedback": "Vähensit vakiotermin ($20 - 4{,}0 = 16\\,\\text{cm}$), mutta et jakanut tulosta kulmakertoimella. Pituuden muutos $16\\,\\text{cm}$ jaetaan kasvuvauhdilla $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$, jolloin saadaan aika."
+          "value": 24,
+          "feedback": "Vähensit vakiotermin ($28 - 4{,}0 = 24\\,\\text{cm}$), mutta et jakanut tulosta kulmakertoimella. Pituuden muutos $24\\,\\text{cm}$ jaetaan kasvuvauhdilla $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$, jolloin saadaan aika."
         }
       ],
-      "solution": "**Annettu:** suoran pisteet $(t_1;\\ h_1) = (2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(t_2;\\ h_2) = (10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$; pituus $h = 20\\,\\text{cm}$\n\n**Kysytty:** aika $t$, jolla $h = 20\\,\\text{cm}$\n\n**Periaate:** Kasvu on tasaista, joten pituus noudattaa suoraa $h = kt + b$. Kulmakerroin lasketaan suoran kahdesta kaukana toisistaan olevasta pisteestä ja vakiotermi yhdestä pisteestä. Aika ratkaistaan yhtälöstä, kun pituus tunnetaan. Ennuste ulottuu mitatun alueen ulkopuolelle ja olettaa kasvun jatkuvan samanlaisena.\n\n**Kaava:** $k = \\dfrac{h_2 - h_1}{t_2 - t_1}$, $b = h_1 - k t_1$ ja $h = kt + b$, josta\n\n$$t = \\frac{h - b}{k}$$\n\n**Muunnokset:** Ei tarvita: pituudet ovat senttimetreinä ja ajat vuorokausina.\n\n**Sijoitus:** $k = \\dfrac{12{,}0\\,\\text{cm} - 5{,}6\\,\\text{cm}}{10{,}0\\,\\text{vrk} - 2{,}0\\,\\text{vrk}} = 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$, $$\\begin{aligned} b &= 5{,}6\\,\\text{cm} - 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} \\cdot 2{,}0\\,\\text{vrk} \\\\ &= 4{,}0\\,\\text{cm} \\end{aligned}$$ ja $t = \\dfrac{20\\,\\text{cm} - 4{,}0\\,\\text{cm}}{0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}} = 20\\,\\text{vrk}$\n\n**Vastaus:** $20\\,\\text{vrk}$, kaksi merkitsevää numeroa, koska kulmakerroin $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$ on kahden numeron tarkkuudella.\n\n**Järkevyys:** Kasvi on 20 vuorokaudessa kasvanut $20\\,\\text{vrk} \\cdot 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} = 16\\,\\text{cm}$ alkupituudesta $4{,}0\\,\\text{cm}$, eli $4{,}0\\,\\text{cm} + 16\\,\\text{cm} = 20\\,\\text{cm}$. Todellisuudessa kasvu ei välttämättä jatku samanlaisena, joten ennuste on vain arvio.",
+      "solution": "**Annettu:** suoran pisteet $(t_1;\\ h_1) = (2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(t_2;\\ h_2) = (10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$; pituus $h = 28\\,\\text{cm}$\n\n**Kysytty:** aika $t$, jolla $h = 28\\,\\text{cm}$\n\n**Periaate:** Kasvu on tasaista, joten pituus noudattaa suoraa $h = kt + b$. Kulmakerroin lasketaan suoran kahdesta kaukana toisistaan olevasta pisteestä ja vakiotermi yhdestä pisteestä. Aika ratkaistaan yhtälöstä, kun pituus tunnetaan. Ennuste ulottuu mitatun alueen ulkopuolelle ja olettaa kasvun jatkuvan samanlaisena.\n\n**Kaava:** $k = \\dfrac{h_2 - h_1}{t_2 - t_1}$, $b = h_1 - k t_1$ ja $h = kt + b$, josta\n\n$$t = \\frac{h - b}{k}$$\n\n**Muunnokset:** Ei tarvita: pituudet ovat senttimetreinä ja ajat vuorokausina.\n\n**Sijoitus:** $k = \\dfrac{12{,}0\\,\\text{cm} - 5{,}6\\,\\text{cm}}{10{,}0\\,\\text{vrk} - 2{,}0\\,\\text{vrk}} = 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$, $$\\begin{aligned} b &= 5{,}6\\,\\text{cm} - 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} \\cdot 2{,}0\\,\\text{vrk} \\\\ &= 4{,}0\\,\\text{cm} \\end{aligned}$$ ja $t = \\dfrac{28\\,\\text{cm} - 4{,}0\\,\\text{cm}}{0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}} = 30\\,\\text{vrk}$\n\n**Vastaus:** $30\\,\\text{vrk}$, kaksi merkitsevää numeroa, koska kulmakerroin $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$ on kahden numeron tarkkuudella.\n\n**Järkevyys:** Kasvi on 30 vuorokaudessa kasvanut $30\\,\\text{vrk} \\cdot 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} = 24\\,\\text{cm}$ alkupituudesta $4{,}0\\,\\text{cm}$, eli $4{,}0\\,\\text{cm} + 24\\,\\text{cm} = 28\\,\\text{cm}$. Todellisuudessa kasvu ei välttämättä jatku samanlaisena, joten ennuste on vain arvio.",
       "optional": true
     },
     {
@@ -389,9 +389,9 @@
           "feedback": "Suoraan verrannollisuudessa suora kulkee origon kautta, eli $b = 0$. Suora kuvaaja yksin ei riitä: vakiotermin pitää olla nolla."
         },
         {
-          "text": "Kaksinkertainen $x$ ei anna kaksinkertaista $y$:tä, koska $y = kx + b$ ja $b$ ei ole nolla.",
+          "text": "Kaksinkertainen $x$ ei anna kaksinkertaista $y$:tä, koska $b \\neq 0$.",
           "correct": true,
-          "feedback": "Oikein. Jos $x$ kaksinkertaistuu, $kx$ kaksinkertaistuu mutta $b$ pysyy samana, joten $y$ ei kaksinkertaistu. Esimerkiksi taksimatka, jossa on alkumaksu, ei maksa kaksinkertaista kaksinkertaisella matkalla."
+          "feedback": "Oikein. Tässä $y = kx + b$. Jos $x$ kaksinkertaistuu, $kx$ kaksinkertaistuu mutta $b$ pysyy samana, joten $y$ ei kaksinkertaistu. Esimerkiksi taksimatka, jossa on alkumaksu, ei maksa kaksinkertaista kaksinkertaisella matkalla."
         },
         {
           "text": "Kulmakerroin on nolla, koska suora ei lähde origosta.",
@@ -411,8 +411,8 @@
           "feedback": "Murtoviiva seuraisi myös jokaisen mittauksen satunnaista virhettä. Toisen mittauskerran pisteet olisivat vähän muualla, ja viiva olisi erilainen, vaikka ilmiö on sama. Suora kuvaa ilmiön yleistä riippuvuutta."
         },
         {
-          "text": "Suora piirretään pisteiden joukon keskeltä niin, että pisteitä on sen molemmin puolin suunnilleen yhtä paljon.",
-          "feedback": "Oikein. Satunnaisvirheiden vuoksi pisteet poikkeavat suorasta kumpaankin suuntaan. Hyvä sovitus kulkee lähellä kaikkia pisteitä, eikä sen tarvitse osua yhteenkään.",
+          "text": "Suora vedetään pisteiden keskeltä, niin että pisteitä jää sen molemmin puolin.",
+          "feedback": "Oikein. Satunnaisvirheiden vuoksi pisteet poikkeavat suorasta kumpaankin suuntaan. Pisteitä jää suoran molemmin puolin suunnilleen yhtä paljon. Hyvä sovitus kulkee lähellä kaikkia pisteitä, eikä sen tarvitse osua yhteenkään.",
           "correct": true
         },
         {
@@ -420,7 +420,7 @@
           "feedback": "Kaksi pistettä kertoo suoran suunnan huonosti: kummassakin on oma mittausvirheensä, ja se vaikuttaa suoran jyrkkyyteen. Sovituksessa otetaan huomioon kaikki pisteet."
         },
         {
-          "text": "Suora piirretään aina origon kautta, koska kaksi suuretta ovat verrannolliset.",
+          "text": "Suora piirretään aina origon kautta, koska suureet ovat verrannolliset.",
           "feedback": "Suoran ei tarvitse kulkea origon kautta. Suoraan verrannollisuudessa näin on, mutta jos pisteet osoittavat suoran leikkaavan $y$-akselin muualla, vakiotermi $b$ ei ole nolla ja suora piirretään pisteiden mukaan."
         }
       ]
@@ -430,8 +430,8 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Laskenta",
-      "prompt": "Patikkaretken matka $s$ ajan $t$ funktiona noudattaa mittauksiin sovitettua suoraa, joka kulkee pisteiden $(1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$ kautta. Retkeläinen oli siis jo kulkenut matkaa, kun kello käynnistettiin. Oletetaan, että hän jatkaa samaa vauhtia myös viimeisen mittauksen jälkeen. Kuinka monen tunnin kohdalla matka on $25\\,\\text{km}$? Vastaa tunteina.",
-      "answer": 7.0,
+      "prompt": "Patikkaretken matka $s$ ajan $t$ funktiona noudattaa mittauksiin sovitettua suoraa, joka kulkee pisteiden $(1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$ kautta. Retkeläinen oli siis jo kulkenut matkaa, kun kello käynnistettiin. Oletetaan, että hän jatkaa samaa vauhtia myös viimeisen mittauksen jälkeen. Kuinka monen tunnin kohdalla matka on $22\\,\\text{km}$? Vastaa tunteina.",
+      "answer": 6.0,
       "unit": "h",
       "tolerance": 0.02,
       "hints": [
@@ -441,15 +441,15 @@
       ],
       "mistakes": [
         {
-          "value": 8.3,
-          "feedback": "Laskit $t = s : k = 25 : 3{,}0$ ikään kuin suora kulkisi origon kautta. Vakiotermi $b = 4{,}0\\,\\text{km}$ on matka kellon käynnistyshetkellä, joten $t = (25 - 4{,}0) : 3{,}0$."
+          "value": 7.3,
+          "feedback": "Laskit $t = s : k = 22 : 3{,}0$ ikään kuin suora kulkisi origon kautta. Vakiotermi $b = 4{,}0\\,\\text{km}$ on matka kellon käynnistyshetkellä, joten $t = (22 - 4{,}0) : 3{,}0$."
         },
         {
-          "value": 5.5,
-          "feedback": "Vaihdoit kulmakertoimen ja vakiotermin: suora $s = 4{,}0\\,t + 3{,}0$ antaisi $t = (25 - 3{,}0) : 4{,}0 = 5{,}5\\,\\text{h}$. Oikeassa suorassa kulmakerroin on $3{,}0\\,\\text{km/h}$ (nopeus) ja vakiotermi $4{,}0\\,\\text{km}$ (matka kellon käynnistyshetkellä)."
+          "value": 4.75,
+          "feedback": "Vaihdoit kulmakertoimen ja vakiotermin: suora $s = 4{,}0\\,t + 3{,}0$ antaisi $t = (22 - 3{,}0) : 4{,}0 = 4{,}75\\,\\text{h}$. Oikeassa suorassa kulmakerroin on $3{,}0\\,\\text{km/h}$ (nopeus) ja vakiotermi $4{,}0\\,\\text{km}$ (matka kellon käynnistyshetkellä)."
         }
       ],
-      "solution": "**Annettu:** suoran pisteet $(t_1;\\ s_1) = (1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(t_2;\\ s_2) = (5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$; matka $s = 25\\,\\text{km}$\n\n**Kysytty:** aika $t$, jolla $s = 25\\,\\text{km}$\n\n**Periaate:** Matka kasvaa tasaisesti, joten matka noudattaa suoraa $s = kt + b$. Kulmakerroin lasketaan suoran kahdesta pisteestä ja vakiotermi yhdestä, ja aika ratkaistaan suoran yhtälöstä.\n\n**Kaava:** $k = \\dfrac{s_2 - s_1}{t_2 - t_1}$, $b = s_1 - kt_1$ ja $s = kt + b$, josta\n\n$$t = \\frac{s - b}{k}$$\n\n**Muunnokset:** Ei tarvita: matkat ovat kilometreinä ja ajat tunteina.\n\n**Sijoitus:** $k = \\dfrac{19{,}0\\,\\text{km} - 7{,}0\\,\\text{km}}{5{,}0\\,\\text{h} - 1{,}0\\,\\text{h}} = 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$, $b = 7{,}0\\,\\text{km} - 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1{,}0\\,\\text{h} = 4{,}0\\,\\text{km}$ ja $t = \\dfrac{25\\,\\text{km} - 4{,}0\\,\\text{km}}{3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}} = 7{,}0\\,\\text{h}$\n\n**Vastaus:** $7{,}0\\,\\text{h}$, kaksi merkitsevää numeroa kuten kulmakertoimessa $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$.\n\n**Järkevyys:** Tarkistus: $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 7{,}0\\,\\text{h} + 4{,}0\\,\\text{km} = 25\\,\\text{km}$. Vauhti $3{,}0\\,\\text{km/h}$ on kävelyn luokkaa. Aika on lyhyempi kuin $25\\,\\text{km} : 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\approx 8{,}3\\,\\text{h}$, koska lähtömatka $4{,}0\\,\\text{km}$ on jo kuljettu. Aika $7{,}0\\,\\text{h}$ on mittausten ulkopuolella, joten tulos pätee vain, jos vauhti todella pysyy samana."
+      "solution": "**Annettu:** suoran pisteet $(t_1;\\ s_1) = (1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(t_2;\\ s_2) = (5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$; matka $s = 22\\,\\text{km}$\n\n**Kysytty:** aika $t$, jolla $s = 22\\,\\text{km}$\n\n**Periaate:** Matka kasvaa tasaisesti, joten matka noudattaa suoraa $s = kt + b$. Kulmakerroin lasketaan suoran kahdesta pisteestä ja vakiotermi yhdestä, ja aika ratkaistaan suoran yhtälöstä.\n\n**Kaava:** $k = \\dfrac{s_2 - s_1}{t_2 - t_1}$, $b = s_1 - kt_1$ ja $s = kt + b$, josta\n\n$$t = \\frac{s - b}{k}$$\n\n**Muunnokset:** Ei tarvita: matkat ovat kilometreinä ja ajat tunteina.\n\n**Sijoitus:** $k = \\dfrac{19{,}0\\,\\text{km} - 7{,}0\\,\\text{km}}{5{,}0\\,\\text{h} - 1{,}0\\,\\text{h}} = 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$, $b = 7{,}0\\,\\text{km} - 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1{,}0\\,\\text{h} = 4{,}0\\,\\text{km}$ ja $t = \\dfrac{22\\,\\text{km} - 4{,}0\\,\\text{km}}{3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}} = 6{,}0\\,\\text{h}$\n\n**Vastaus:** $6{,}0\\,\\text{h}$, kaksi merkitsevää numeroa kuten kulmakertoimessa $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$.\n\n**Järkevyys:** Tarkistus: $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 6{,}0\\,\\text{h} + 4{,}0\\,\\text{km} = 22\\,\\text{km}$. Vauhti $3{,}0\\,\\text{km/h}$ on kävelyn luokkaa. Aika on lyhyempi kuin $22\\,\\text{km} : 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\approx 7{,}3\\,\\text{h}$, koska lähtömatka $4{,}0\\,\\text{km}$ on jo kuljettu. Aika $6{,}0\\,\\text{h}$ on mittausten ulkopuolella, joten tulos pätee vain, jos vauhti todella pysyy samana."
     },
     {
       "id": "tarkistus-3",

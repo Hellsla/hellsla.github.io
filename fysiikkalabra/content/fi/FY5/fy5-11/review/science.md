@@ -1,13 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 4002b072615a7fce
+CONTENT-HASH: 02c8d808a1a711b1
 
 ## Blocking
+None.
 
 ## Polish
-- assets/sims/fy5/fy5-11/sim.js:106 — the rako readout still shows θ in whole degrees (`tx(theta, 0)`: 9°, 18°), while ennuste-3 feedback and the johtopaatos model answer quote 8,7° and 17,6° (carried from round 1). Fix: show one decimal, or quote 9° and 18°.
+None.
 
 ## Checked
-- inquiry.json koe-3 intro "jonka sisällä aalto on voimakas kaukana raosta": correct and more exact than before. The sim's dashed lines (sim.js:244) are drawn at `theta = thetaHalf(b, λ)`, the far-field half-amplitude angle (sim.js:11, 31). Near the slit the field does not yet have that angular shape, so the added "kaukana raosta" states the condition the angle needs.
-- lesson.md:64 ripple-model caption "heikompi ja heikkenee sivuille päin": recomputed the single-slit far-field amplitude sin(π b sinθ/λ)/(π b sinθ/λ) for b = λ. It falls steadily from 1 at 0° to 0 at 90° (0,95 / 0,64 / 0,28 / 0,06 at 10/30/50/70°), and the half-amplitude angle is ≈ 37°, matching the sim's 37,4° at b = λ. The claim is right and agrees with the theory and the sim. The contrast caveat and the "no reflected wave" note remain.
-- The two changed sentences contain no numbers or symbols. Nothing else in the lesson depends on them; predictions, feedback and experiment setups are unchanged from the version I passed.
-- Content hash 4002b072615a7fce at the start and at the end.
+- Read: the whole packet (lesson.md, inquiry.json, lesson-answers.py, exit ticket, sim-spec, sim.js, guardrails). The exercise set has its own report.
+- Looked at: 7 figure captures and the simulation at 1280 and 390 px (rope situation; the wall, gap and obstacle were checked in the code only).
+- Spreading angle from my own half-amplitude formula sin(u)/u, u = πb sinθ/λ: 90°, 37.1°, 17.6° and 8.7° for b = 1, 2, 4 and 8 cm at λ = 2 cm; 11.6° and 23.7° for b/λ = 3 and 1.5. The model's 37.4°, 11.7° and 23.8° differ only through its finite number of sources.
+- siirto 55° and tarkistus-2 1.5; bands 53.9–56.1° and 1.47–1.53 hold none of the listed mistakes (35, 145; 150, 0.00135).
+- Corner check in siirto: turns 110° + 70° = 180°, so the ray returns antiparallel.
+- Rope model: image pulse inverted at the fixed end, upright at the free end, the free end reaching 2A = 6.0 cm; return after 4.0 s.
+- Huygens proof and figure 6: AD = BC = vΔt gives equal right triangles, so β = α.
+- Options: exactly one correct in each choice task; the feedback on amplitude, transmitted wave and b/λ is right.
+- Experiments: koe-3 varies only b and koe-4 only λ; both measure b/λ and θ.
+- Wording "b < λ: koko alue; b ≈ λ: suuri" is the same in the theory, conclusion, feedback and tarkistus-3.

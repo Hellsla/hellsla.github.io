@@ -243,7 +243,7 @@
    "type": "explain",
    "practice": "Read *Planning a measurement* again in [Investigate](#tutki).",
    "title": "Plan the photoelectric measurement",
-   "pair": "Pair work: plan together, then each of you writes the plan on your own worksheet.",
+   "pair": "Pair work: plan together, then each of you writes the plan in your own notebook.",
    "prompt": "Discuss with a partner and write a short plan for the photoelectric station: the research question, the independent, dependent and controlled variables, how many LEDs you will measure and how you will estimate the uncertainty of one stopping voltage.",
    "model": "Our research question is how the stopping voltage depends on the frequency of the light, and what Planck's constant is. We will change the LED, so the wavelength and the frequency are the independent variable. We will measure the stopping voltage, the dependent variable. We will keep the photocell and the metal plate the same. We will measure every LED the station has, at least four, because a line needs several points. The uncertainty of one stopping voltage is about one or two steps of the voltmeter's last digit, because it is hard to see exactly when the current reaches zero; we will find each stopping voltage twice and compare.",
    "criteria": [
@@ -353,7 +353,7 @@
     "In most spreadsheets: make a scatter chart, add a linear trendline and show its equation. The slope is in ${\\text{V/Hz} = \\text{V} \\cdot \\text{s}}$.",
     "For $\\Delta h$, draw the steepest and least steep lines through the first and last point moved by ${\\pm \\Delta U_\\text{s}}$, as in the worked example."
    ],
-   "model": "We plotted the stopping voltage on the vertical axis and the frequency $f = c/\\lambda$, from ${4.54 \\cdot 10^{14}\\ \\text{Hz}}$ to ${7.59 \\cdot 10^{14}\\ \\text{Hz}}$, on the horizontal axis. The five points lay close to a straight line, and the spreadsheet fit gave the slope ${4.10 \\cdot 10^{-15}\\ \\text{V} \\cdot \\text{s}}$, so ${h = e\\,k = 6.57 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$. The steepest and least steep lines gave ${\\Delta h \\approx 0.2 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$, so ${h = (6.6 \\pm 0.2) \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$. This is about $1\\ \\%$ smaller than the accepted value, which lies inside our uncertainty. (These are the numbers of the spare data; your own will differ.)",
+   "model": "We plotted the stopping voltage on the vertical axis and the frequency $f = c/\\lambda$, from ${4.54 \\cdot 10^{14}\\ \\text{Hz}}$ to ${7.59 \\cdot 10^{14}\\ \\text{Hz}}$, on the horizontal axis. The five points lay close to a straight line, and the spreadsheet fit gave the slope ${4.10 \\cdot 10^{-15}\\ \\text{V} \\cdot \\text{s}}$, so ${h = e\\,k = 6.57 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$. The steepest and least steep lines gave ${\\Delta h \\approx 0.21 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$, rounded up to $0.3$, so ${h = (6.6 \\pm 0.3) \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}}$. This is about $1\\ \\%$ smaller than the accepted value, which lies inside our uncertainty. (These are the numbers of the spare data; your own will differ.)",
    "criteria": [
     "The answer says which quantity is on which axis and that the points lie close to a line (or where they do not).",
     "The answer gives $h = e\\,k$ with a unit, and an uncertainty $\\Delta h$ found from the graph.",

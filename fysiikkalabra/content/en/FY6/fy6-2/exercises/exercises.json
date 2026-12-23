@@ -7,7 +7,10 @@
       "text": "The voltage of a car battery is measured with a multimeter on the range $20\\,\\text{V}$, and the display shows $12.46\\,\\text{V}$. On this range the resolution is $0.01\\,\\text{V}$, and according to the manual the error limit is $\\pm(0.5\\,\\% + 2\\ \\text{digits})$. How large is the error limit of the reading? Give the answer in volts.",
       "answer": 0.0823,
       "unit": "V",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.0623, "feedback": "The error limit has two parts. Did you include both?"}
+      ]
     },
     {
       "id": "fy6-2-L1-02",
@@ -15,7 +18,10 @@
       "text": "The current of an LED strip is measured on the range $200\\,\\text{mA}$ of a multimeter, and the display shows $146.3\\,\\text{mA}$. On this range the resolution is $0.1\\,\\text{mA}$, and the error limit is $\\pm(1.0\\,\\% + 2\\ \\text{digits})$. How large is the error limit of the reading? Give the answer in milliamperes.",
       "answer": 1.663,
       "unit": "mA",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 1.463, "feedback": "The error limit has two parts. Did you include both?"}
+      ]
     },
     {
       "id": "fy6-2-L1-03",
@@ -39,7 +45,10 @@
       "text": "The voltage of a new AA battery is measured on the range $2\\,\\text{V}$ and the reading is $1.587\\,\\text{V}$. On this range the resolution is $0.001\\,\\text{V}$ and the error limit $\\pm(0.5\\,\\% + 2\\ \\text{digits})$. How large is the error limit of the reading? Give the answer in volts.",
       "answer": 0.009935,
       "unit": "V",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.007935, "feedback": "The error limit has two parts. Did you include both?"}
+      ]
     },
     {
       "id": "fy6-2-L1-06",
@@ -112,7 +121,10 @@
       "text": "The voltage of a solar cell is measured on the range $20\\,\\text{V}$ of a multimeter, and the display shows $5.98\\,\\text{V}$. On this range the resolution is $0.01\\,\\text{V}$ and the error limit $\\pm(0.5\\,\\% + 2\\ \\text{digits})$. State the measurement result in the form $U \\pm \\Delta U$. Enter the error limit $\\Delta U$ in volts in the answer box.",
       "answer": 0.0499,
       "unit": "V",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.0299, "feedback": "The error limit has two parts. Did you include both?"}
+      ]
     }
   ],
   "level2": [
@@ -122,7 +134,10 @@
       "text": "The current of a small motor is measured on the range $10\\,\\text{A}$ of a multimeter, and the display shows $0.35\\,\\text{A}$. On this range the resolution is $0.01\\,\\text{A}$ and the error limit $\\pm(2.0\\,\\% + 3\\ \\text{digits})$. What percentage of the reading is the error limit?",
       "answer": 10.57,
       "unit": "%",
-      "tolerance": 0.08
+      "tolerance": 0.08,
+      "mistakes": [
+        {"value": 2, "feedback": "The error limit has two parts. Did you include both?"}
+      ]
     },
     {
       "id": "fy6-2-L2-02",
@@ -130,7 +145,10 @@
       "text": "A student records the current of a lamp as $0.0875\\,\\text{A}$. The student measured the current on the range $200\\,\\text{mA}$ of a multimeter, whose resolution is $0.1\\,\\text{mA}$ and error limit $\\pm(1.0\\,\\% + 2\\ \\text{digits})$. How large is the error limit of the reading? Give the answer in amperes.",
       "answer": 0.001075,
       "unit": "A",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.000875, "feedback": "The error limit has two parts. Did you include both?"}
+      ]
     },
     {
       "id": "fy6-2-L2-03",
@@ -147,7 +165,10 @@
       "text": "A student wants to measure the voltage of a lamp, but by mistake connects the voltmeter in series with the lamp in a circuit that has only a $9.0\\,\\text{V}$ battery, a lamp and the meter. The resistance of the voltmeter is very large compared with the resistance of the lamp. The lamp goes out. What does the voltmeter show? Give the answer in volts.",
       "answer": 9.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0, "feedback": "The current is very small because the meter's resistance is large. Where does the battery voltage go?"}
+      ]
     },
     {
       "id": "fy6-2-L2-05",

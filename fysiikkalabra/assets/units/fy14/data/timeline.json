@@ -1662,7 +1662,7 @@
       "people": [],
       "country": "Germany",
       "place": "Garching",
-      "facility": "asdex-upgrade",
+      "facility": "asdex",
       "biography": null,
       "sources": [
         {
@@ -2490,7 +2490,7 @@
       "era": "cooperation",
       "theme": "device",
       "title": "WEST's 22-minute plasma",
-      "text": "The WEST tokamak at Cadarache kept a plasma going for 1,337 seconds, more than 22 minutes, at the time a new record for a tokamak. It ran at lower temperatures than a reactor would, but its tungsten walls and cooling systems coped with the long heat load. Such tests show whether ITER-type components survive real conditions.",
+      "text": "The WEST tokamak at Cadarache kept a plasma going for 1,337 seconds, more than 22 minutes, which the CEA called a world record. It ran at lower temperatures than a reactor would, but its tungsten walls and cooling systems coped with the long heat load. Such tests show whether ITER-type components survive real conditions.",
       "people": [],
       "country": "France",
       "place": "Cadarache",

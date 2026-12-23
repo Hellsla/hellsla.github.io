@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7ca4440b4926905b
+CONTENT-HASH: 1c1d2ee4f59dd8ae
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta, at 360 and 1280 px: the fission, fusion and balance figures (new velocity labels in the velocity blue, redrawn nuclei, decimal points; nothing clipped or overlapping, fusion labels readable on a phone).
-- Worked example step 7, "Reasonableness", reworded with binding energies (360 px): reads clearly, maths wraps cleanly.
-- Prior knowledge box, five cards, at 360 px; scrollWidth equals viewport at both widths.
+- Delta: redrawn power-plant figure (separate sea water in and out, feed-water return to the steam generator) and the lowered "sea water" label.
+- Opened reaktori-1280 and reaktori-360 (preview page).
+- Arrow directions form a consistent cycle, the picture matches its description, the label is clear of the arrows; no overlap, clipping, KaTeX errors or horizontal overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

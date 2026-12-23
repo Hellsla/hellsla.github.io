@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 09666e1310eb30bb
+CONTENT-HASH: f18511ddc758753c
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 09666e1310eb30bb
 - none
 
 ## Checked
-- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
-- Viewed: the Geiger and Marsden timeline card (only change here). Wraps cleanly; no overflow or KaTeX error.
+- Delta review of `git diff origin/main HEAD` for this unit, not a full review. Fresh preview built from the current tree (English only, into the session scratchpad), served locally; changed places shown with details and feedback opened, at 390 and 1280 px. No KaTeX error, raw LaTeX, horizontal overflow or clipping. 
+- Viewed: the solution's ratio 1.67 (three places), wraps cleanly.
 
-## Scores
+## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Energia rakenteen läpi",
+ "variantit": {
+  "vuorokausi": {
+   "tilanne": {
+    "seina": "Talon ulkoseinän U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$. Pinta-ala on $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$. Ulkona on koko vuorokauden $-{{tu}}\\,{}^\\circ\\text{C}$.",
+    "ikkuna": "Ikkunan U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$. Pinta-ala on $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$. Ulkona on koko vuorokauden $-{{tu}}\\,{}^\\circ\\text{C}$.",
+    "ovi": "Ulko-oven U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$. Pinta-ala on $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$. Ulkona on koko vuorokauden $-{{tu}}\\,{}^\\circ\\text{C}$.",
+    "katto": "Talon yläpohjan U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$. Pinta-ala on $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$. Ulkona on koko vuorokauden $-{{tu}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "Kuinka paljon energiaa siirtyy ulos yhdessä vuorokaudessa? Anna vastaus kilowattitunteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytään energia $E$. Annettu: $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$, $A={{ala}}\\,\\text{m}^2$ ja aika $\\Delta t=24\\,\\text{h}$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$. Ulkona on $-{{tu}}\\,{}^\\circ\\text{C}$.",
+    "**Periaate.** U-arvon avulla lasketaan teho. Energia on teho kertaa aika.",
+    "**Kaava.** $P=UA\\Delta T$ ja $E=P\\Delta t$, siis $E=UA\\Delta T\\Delta t$",
+    "**Muunnokset.** $1\\,\\text{kWh}=1000\\,\\text{Wh}$. Siksi jaa wattitunnit tuhannella. Lämpötilaero on $\\Delta T=({{ts}}+{{tu}})\\,\\text{K}$",
+    "**Sijoitus.** $E={{u}}\\,\\tfrac{\\text{W}}{\\text{m}^2\\text{K}}\\cdot {{ala}}\\,\\text{m}^2\\cdot({{ts}}+{{tu}})\\,\\text{K}\\cdot 24\\,\\text{h}$",
+    "**Vastaus.** $E\\approx {{a}}\\,\\text{kWh}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Suurempi U-arvo, ala tai lämpötilaero kuluttaa enemmän energiaa."
+   ]
+  }
+ },
+ "virheet": {
+  "erotus": "Ulkona on pakkasta. Lämpötilaero on lukujen summa.",
+  "ilman-alaa": "Pinta-ala puuttuu laskusta."
+ }
+}

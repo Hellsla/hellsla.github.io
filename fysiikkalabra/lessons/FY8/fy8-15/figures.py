@@ -93,7 +93,7 @@ def hero():
     f.path("M" + " L".join(star) + " Z", HEAT_LIGHT, HEAT, 2)
     f.circle(cx, cy, 7, WHITE, INK, 2)
     # a person for scale, right of the detector
-    H.person(f, 960, 560, shirt=COLD, sc=1.0)
+    H.person(f, 860, 560, shirt=COLD, sc=0.17)            # to scale with a detector about 15 m high
     return f.svg()
 
 

@@ -1,0 +1,263 @@
+{
+ "v": 1,
+ "id": "fy5-r-interferenssi",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-12"
+ ],
+ "taito": "interferenssin-tyyppi",
+ "siemen": 20261726,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "vahvistava",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-interferenssi.png",
+   "muuttujat": {
+    "s1": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "s2": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "l400",
+     "alue": {
+      "l": [
+       "0.400",
+       "0.400"
+      ],
+      "s1": [
+       "1.00",
+       "5.00"
+      ],
+      "s2": [
+       "1.00",
+       "5.00"
+      ]
+     }
+    },
+    {
+     "id": "l600",
+     "alue": {
+      "l": [
+       "0.600",
+       "0.600"
+      ],
+      "s1": [
+       "1.00",
+       "5.00"
+      ],
+      "s2": [
+       "1.00",
+       "5.00"
+      ]
+     }
+    },
+    {
+     "id": "l900",
+     "alue": {
+      "l": [
+       "0.900",
+       "0.900"
+      ],
+      "s1": [
+       "1.00",
+       "5.00"
+      ],
+      "s2": [
+       "1.00",
+       "5.00"
+      ]
+     }
+    }
+   ],
+   "rajoitteet": [
+    "cos(360 * (s1 - s2) / l) >= 0.999999",
+    "s1 > s2",
+    "s1 - s2 <= 4 * l"
+   ],
+   "oikea": "vahvistava",
+   "vaihtoehdot": [
+    {
+     "id": "vahvistava"
+    },
+    {
+     "id": "heikentava",
+     "virhe": "vaarin"
+    }
+   ]
+  },
+  {
+   "id": "heikentava",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-interferenssi.png",
+   "muuttujat": {
+    "s1": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "s2": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "l400",
+     "alue": {
+      "l": [
+       "0.400",
+       "0.400"
+      ],
+      "s1": [
+       "1.00",
+       "5.00"
+      ],
+      "s2": [
+       "1.00",
+       "5.00"
+      ]
+     }
+    },
+    {
+     "id": "l600",
+     "alue": {
+      "l": [
+       "0.600",
+       "0.600"
+      ],
+      "s1": [
+       "1.00",
+       "5.00"
+      ],
+      "s2": [
+       "1.00",
+       "5.00"
+      ]
+     }
+    },
+    {
+     "id": "l900",
+     "alue": {
+      "l": [
+       "0.900",
+       "0.900"
+      ],
+      "s1": [
+       "1.00",
+       "5.00"
+      ],
+      "s2": [
+       "1.00",
+       "5.00"
+      ]
+     }
+    }
+   ],
+   "rajoitteet": [
+    "cos(360 * (s1 - s2) / l) <= -0.999999",
+    "s1 > s2",
+    "s1 - s2 <= 4 * l"
+   ],
+   "oikea": "heikentava",
+   "vaihtoehdot": [
+    {
+     "id": "vahvistava",
+     "virhe": "vaarin"
+    },
+    {
+     "id": "heikentava"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "vahvistava",
+   "syote": {
+    "s1": "3.90",
+    "s2": "2.10",
+    "l": "0.900"
+   },
+   "vastaus": "vahvistava"
+  },
+  {
+   "variantti": "vahvistava",
+   "syote": {
+    "s1": "2.80",
+    "s2": "2.00",
+    "l": "0.400"
+   },
+   "vastaus": "vahvistava"
+  },
+  {
+   "variantti": "vahvistava",
+   "syote": {
+    "s1": "4.40",
+    "s2": "2.00",
+    "l": "0.600"
+   },
+   "vastaus": "vahvistava"
+  },
+  {
+   "variantti": "vahvistava",
+   "syote": {
+    "s1": "5.00",
+    "s2": "1.40",
+    "l": "0.900"
+   },
+   "vastaus": "vahvistava"
+  },
+  {
+   "variantti": "heikentava",
+   "syote": {
+    "s1": "3.90",
+    "s2": "2.55",
+    "l": "0.900"
+   },
+   "vastaus": "heikentava"
+  },
+  {
+   "variantti": "heikentava",
+   "syote": {
+    "s1": "2.60",
+    "s2": "2.00",
+    "l": "0.400"
+   },
+   "vastaus": "heikentava"
+  },
+  {
+   "variantti": "heikentava",
+   "syote": {
+    "s1": "4.10",
+    "s2": "2.00",
+    "l": "0.600"
+   },
+   "vastaus": "heikentava"
+  },
+  {
+   "variantti": "heikentava",
+   "syote": {
+    "s1": "5.00",
+    "s2": "1.85",
+    "l": "0.900"
+   },
+   "vastaus": "heikentava"
+  }
+ ]
+}

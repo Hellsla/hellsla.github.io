@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ba38374f9b8a2a45
+CONTENT-HASH: 7bba268e3481139f
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L1-10: 1,5·10^4 V gives 10^4 V; distractors consistent. Followable; no disclosure.
+- Delta only (packet diff).
+- hints checked against L2-04 and L3-01: they state what stays constant without the answer; solution c) is clearer.

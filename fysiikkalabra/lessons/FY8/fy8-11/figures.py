@@ -68,7 +68,7 @@ def sidosenergia_read():
     f = Fig("fy811-bpnr", 380, "Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina "
             "massaluvun funktiona, massaluku 20:stä 240:een, pystyakseli 7,0:sta 9,0:aan. Ruudukon väli on vaakasuunnassa "
             "10 ja pystysuunnassa 0,1 megaelektronivolttia. Käyrä on korkeimmillaan noin massaluvun 60 kohdalla ja laskee "
-            "loivasti raskaita ytimiä kohti. Pystyakselissa on katkosmerkki, koska akseli ei ala nollasta.")
+            "loivasti raskaita ytimiä kohti. Pystyakselissa on katkosmerkki, koska akseli ei ala nollasta. Käyrältä luettuna E_B/A on massaluvulla 60 noin 8,8, 100: 8,7, 150: 8,3, 200: 7,9 ja 240: 7,6 megaelektronivolttia.")
     ax = Axes(f, (96, 318), (500, 72), x=(20, 240), y=(7.0, 9.0), xticks=list(range(30, 241, 10)),
               yticks=[7.0 + 0.1 * k for k in range(1, 21)], xlabel="A", ylabel=r"E_\text{B}/A\ (\text{MeV})",
               xfmt=lambda v: fi(v) if v % 40 == 0 else "", yfmt=lambda v: fi(round(v, 1)) if abs(v * 2 - round(v * 2)) < 1e-9 else "",
@@ -156,9 +156,11 @@ def reaktori():
     # condenser and sea water
     f.path("M395,226 L395,280", stroke=MUTED, w=6)
     f.rect(350, 280, 90, 50, COLD_LIGHT, INK, 3, 8)
-    f.arrow(440, 300, 560, 300, COLD, 5, 16)
-    f.tex(452, 336, r"\text{merivesi}", "start", COLD)
-    f.path("M350,305 L300,305 L300,262", stroke=COLD, w=5)
+    f.arrow(560, 292, 442, 292, COLD, 5, 16)          # sea water in
+    f.arrow(440, 318, 560, 318, COLD, 5, 16)          # sea water out
+    f.tex(452, 350, r"\text{merivesi}", "start", COLD)
+    f.path("M350,305 L326,305 L326,245 L312,245", stroke=MUTED, w=6)   # feed water back, the secondary circuit
+    f.arrow(316, 245, 301, 245, MUTED, 6, 14)
     return f.svg()
 
 

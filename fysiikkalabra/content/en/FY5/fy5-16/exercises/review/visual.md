@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a44fd4204ae2b916
-none
+CONTENT-HASH: d499830091e2707a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Formula blocks of 16-16 and the dose task: the introductory sentence "Let I_ref be …" is fine, but the stacked fractions are tightly spaced between rows; legible. Shared component spacing.
+(none)
 
 ## Checked
-- Delta (solutions.md only). Opened open-exercises-L2-6 and L3-5: Formula blocks (up to nine rows, sums, powers of 2) aligned at =, no clipping or overflow, Substitution blocks unchanged and consistent with them.
-- Did not open every capture: layout and a11y checks cover the rest.
+- Delta: open-exercises-L2-1280-12 (fy5-16-L2-10 answer line and new part c paragraph); renders cleanly.
+- open-exercises-L3-1280-6, -8: surrounding layout intact, "reference dose" wording consistent.
+- Task source text, 125 % sentence and the two new figure descriptions judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

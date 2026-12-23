@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8f03fd90c8b2d88d
-SCOPE: delta added-exercise from 97cb48e5f93cd565 base 16be6589b711
+CONTENT-HASH: 6e4a01131259f258
 
 ## Blocking
-(none)
+none
 
 ## Polish
-1. fy5-5-L2-10 choice `10^-2` feedback: "säde on muunnettu kymmenen kertaa liian suureksi" then "g pienenee satasosaan" is right, but name the slip once as "km → m kertoimella 10^4".
-2. Reason 2 ("etäisyys on melkein nolla") is a good misconception; add that g would then grow without limit, to show why it cannot be right.
+none
 
 ## Checked
-- g = γM/R^2 = 1,62 m/s^2 is right; every distractor value (0,016; 162; 1,6e6) follows from its named unit slip.
-- Two-part structure (magnitude, then the reasoning) lets the student argue the principle; mass of the dropped body cancelling is made explicit.
-- Solution is step by step and the factor-3 rule is shown.
-- Level 2 fits; it differs from the other g-tasks by asking for the order of magnitude.
-- Text only.
+- Scope narrowed by the coordinator: only the `mistakes` hints added against origin/claude/5d-fy5 were judged; the other changes in the packet's diff were not reviewed here (another session).
+- Each added hint read against its task text and the wrong value: the likely error behind the number matches what the hint says.
+- Hints guide towards the error without stating the correct number.
+- Finnish clarity and correctness of the added hints.

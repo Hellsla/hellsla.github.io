@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6b516f7900757ba8
+CONTENT-HASH: b375ef39876d37c2
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] fy5-5-L2-10 reason 1 feedback — "väärä noin kertoimella $R \approx 10^{6}$" mixes a length with a factor — say "väärä noin kertoimella $10^{6}$".
+- [Minor] exercises.json fy5-5-L2-10 text (L2-1280-12) — the rule "kerroin kymmenpotenssin edessä" is abstract for an S2 reader — add an example: "Esimerkiksi luvussa $5\cdot10^{2}$ kerroin on $5$, joten valitse $10^{3}$."
+- [Minor] exercises.json fy5-5-L2-10 text — the instruction "Valitse suuruusluokka" comes before the definition, so the task does not end with what to do — move "Valitse suuruusluokka." to the end.
 
 ## Checked
-- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy5-5-L2-10 (teacher-approved wording B 588).
-- Looked at: fi-easy-fy5-5-L2-10-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
+- Delta: fy5-5-L2-10 task text, choices, shown feedback and full solution in fy5-5-open-exercises-L2-1280-12, -13, -14 (current for this hash): LaTeX renders, decimal commas, units upright, text inside the card; the solution's "alle 3" matches the new instruction.
+- fy5-5-stage-exercises-390-2, -3: the exercise list and option figures keep their layout at 390 px (L2-10 itself sits in the closed level 2 box there).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

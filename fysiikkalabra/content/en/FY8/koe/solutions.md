@@ -168,6 +168,104 @@ The option $16\,\text{h}$ is four half-lives, when the activity is still $0.20\,
 **Answer:** $h = (6.8 \pm 0.6) \cdot 10^{-34}\,\text{J}\,\text{s}$. The known value $6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$ is in this interval, so the measurement is consistent with the known value.
 **Reasonableness:** The relative uncertainty is about $9\,\%$, which suits a measurement of five points in which every voltage has an uncertainty of $\pm 0.05\,\text{V}$, that is, $2$–$3\,\%$ of the reading.
 
+<svg data-fig="fy8-k2-lines" viewBox="0 0 600 950" role="img" aria-label="Two graphs of the threshold voltage of LEDs as a function of frequency, drawn to scale. The upper one shows the measured range: five points with error bars of plus or minus 0.05 volts, and the steepest and the shallowest line, both passing inside all the bars. In the lower one the lines are extended as dashed lines to the vertical axis at zero frequency: the steepest crosses the axis at −0.32 volts and the shallowest at +0.11 volts, so the origin lies between them." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="1.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Measured range}$</div></foreignObject>
+  <line x1="181.5" y1="430" x2="181.5" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="263" y1="430" x2="263" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="344.5" y1="430" x2="344.5" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="426" y1="430" x2="426" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="507.5" y1="430" x2="507.5" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="404.5" x2="540" y2="404.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="303" x2="540" y2="303" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="201.5" x2="540" y2="201.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="100" x2="540" y2="100" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="99" y1="430" x2="554" y2="430" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M566,430 L553,436 L553,424 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="431" x2="100" y2="86" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,74 L106,87 L94,87 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="181.5" y1="430" x2="181.5" y2="437" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="159" y="439.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5.0$</div></foreignObject>
+  <line x1="263" y1="430" x2="263" y2="437" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="240.5" y="439.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$5.5$</div></foreignObject>
+  <line x1="344.5" y1="430" x2="344.5" y2="437" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="322" y="439.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6.0$</div></foreignObject>
+  <line x1="426" y1="430" x2="426" y2="437" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="403.5" y="439.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6.5$</div></foreignObject>
+  <line x1="507.5" y1="430" x2="507.5" y2="437" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="485" y="439.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$7.0$</div></foreignObject>
+  <line x1="93" y1="404.5" x2="100" y2="404.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="390" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1.8$</div></foreignObject>
+  <line x1="93" y1="303" x2="100" y2="303" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="288.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2.2$</div></foreignObject>
+  <line x1="93" y1="201.5" x2="100" y2="201.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="187" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2.6$</div></foreignObject>
+  <line x1="93" y1="100" x2="100" y2="100" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="43" y="85.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$3.0$</div></foreignObject>
+  <foreignObject x="90" y="43.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U_\text{k}\ (\text{V})$</div></foreignObject>
+  <polyline points="124.5,399 523.5,112.5" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="124.5,378.5 523.5,138.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="148.5" y1="389.5" x2="148.5" y2="364" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="141.5" y1="389.5" x2="155.5" y2="389.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="141.5" y1="364" x2="155.5" y2="364" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="148.5" cy="376.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="194.5" y1="349" x2="194.5" y2="323.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="187.5" y1="349" x2="201.5" y2="349" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="187.5" y1="323.5" x2="201.5" y2="323.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="194.5" cy="336" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="297.5" y1="288" x2="297.5" y2="262.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="290.5" y1="288" x2="304.5" y2="288" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="290.5" y1="262.5" x2="304.5" y2="262.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="297.5" cy="275" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="406" y1="209" x2="406" y2="184" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="399" y1="209" x2="413" y2="209" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="399" y1="184" x2="413" y2="184" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="406" cy="196.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="503" y1="153.5" x2="503" y2="128" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="496" y1="153.5" x2="510" y2="153.5" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="496" y1="128" x2="510" y2="128" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <circle cx="503" cy="140.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="220" y="141.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{steepest}$</span></div></foreignObject>
+  <foreignObject x="401.5" y="268.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{shallowest}$</span></div></foreignObject>
+  <foreignObject x="453" y="469.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$f\ (10^{14}\,\text{Hz})$</div></foreignObject>
+  <line x1="12" y1="508" x2="588" y2="508" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="519.5" width="320" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Extended to the vertical axis}$</div></foreignObject>
+  <line x1="222" y1="856" x2="222" y2="616" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="344.5" y1="856" x2="344.5" y2="616" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="466.5" y1="856" x2="466.5" y2="616" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="749.5" x2="540" y2="749.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="682.5" x2="540" y2="682.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="616" x2="540" y2="616" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="100" y1="856" x2="100" y2="816" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="99" y1="816" x2="554" y2="816" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M566,816 L553,822 L553,810 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="100" y1="817" x2="100" y2="602" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M100,590 L106,603 L94,603 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="222" y1="816" x2="222" y2="823" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="212" y="865.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="344.5" y1="816" x2="344.5" y2="823" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="334.5" y="865.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="466.5" y1="816" x2="466.5" y2="823" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="456.5" y="865.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="93" y1="749.5" x2="100" y2="749.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="68" y="735" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="93" y1="682.5" x2="100" y2="682.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="68" y="668" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="93" y1="616" x2="100" y2="616" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="68" y="601.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$3$</div></foreignObject>
+  <foreignObject x="90" y="559.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U_\text{k}\ (\text{V})$</div></foreignObject>
+  <polyline points="100,837 384,694.5" fill="none" stroke="#c92a2a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 7"/>
+  <polyline points="384,694.5 528,622.5" fill="none" stroke="#c92a2a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="100" cy="837" r="7" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
+  <polyline points="100,809 384,689" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 7"/>
+  <polyline points="384,689 528,628.5" fill="none" stroke="#1971c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="100" cy="809" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="66" y="801.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="126" y="754.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$+0.11\,\text{V}$</span></div></foreignObject>
+  <line x1="136" y1="783" x2="105" y2="804" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="128" y="836.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$-0.32\,\text{V}$</span></div></foreignObject>
+  <foreignObject x="453" y="899.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$f\ (10^{14}\,\text{Hz})$</div></foreignObject>
+</svg>
+
 ### d)
 **Find:** a source of error that explains the deviation of the line from the origin
 **Principle:** If the model $eU_\text{k} = hf$ held exactly, the line would pass through the origin. A systematic error that affects all the measurements equally shifts the line but does not change its slope.
@@ -381,11 +479,11 @@ Deuterium and tritium nuclei have a positive charge, so they repel each other el
 ### b)
 **Given:** hydrogen gas in the ground state $n = 1$
 **Find:** why there are no absorption lines in the region of visible light, and the longest wavelength that is absorbed
-**Principle:** An atom absorbs a photon only if the energy of the photon is exactly the energy difference of some allowed pair of levels. For an atom in the ground state the smallest possible absorption of energy is the transition $1 \to 2$.
+**Principle:** Unless the photon ionises it, an atom absorbs a photon only if the energy of the photon is exactly the energy difference of some allowed pair of levels. For an atom in the ground state the smallest possible absorption of energy is the transition $1 \to 2$.
 **Formula:** $$\begin{aligned} E &= E_2 - E_1 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E_2 - E_1} \end{aligned}$$
 **Conversions:** $E_2 - E_1 = -3.4\,\text{eV} + 13.6\,\text{eV} = 10.2\,\text{eV} = 1.634 \cdot 10^{-18}\,\text{J}$
 **Substitution:** First $$\begin{aligned} hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\ &= 1.986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Then $\lambda = \dfrac{hc}{E_2 - E_1} = \dfrac{1.986 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.634 \cdot 10^{-18}\,\text{J}} \approx 1.216 \cdot 10^{-7}\,\text{m}$
-**Answer:** Hydrogen in the ground state absorbs only photons whose energy exactly matches a transition to a higher level. The smallest such energy is $10.2\,\text{eV}$ (the transition $1 \to 2$). The energies of photons of visible light are about $1.7\text{–}3.3\,\text{eV}$, so they are not enough to take the atom from the ground state to any higher level, and no absorption lines are formed in cold hydrogen gas in the visible region. The longest wavelength that is absorbed is about $122\,\text{nm}$, that is, ultraviolet.
+**Answer:** Unless the photon ionises the atom, hydrogen in the ground state absorbs only photons whose energy exactly matches a transition to a higher level. The smallest such energy is $10.2\,\text{eV}$ (the transition $1 \to 2$). The energies of photons of visible light are about $1.7\text{–}3.3\,\text{eV}$, so they are not enough to take the atom from the ground state to any higher level, and no absorption lines are formed in cold hydrogen gas in the visible region. The longest wavelength that is absorbed is about $122\,\text{nm}$, that is, ultraviolet.
 **Reasonableness:** The result is the first line of the Lyman series, in the ultraviolet. The visible Balmer lines require the atom to be already in the excited state $n = 2$, which happens only in a hot gas.
 
 ### c)

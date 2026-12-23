@@ -160,8 +160,9 @@ new p5((p) => {
   }
   function motion(x0, y, val, scale, col, name, fh) {                      // a thin arrow with an open head beside the cart
     if (Math.abs(val) < 0.02) return;
-    const dir = Math.sign(val), room = dir > 0 ? W - 8 - x0 : x0 - 6;
-    const L = dir * Math.max(10, Math.min(Math.abs(val) * scale, room)), x2 = x0 + L;
+    const dir = Math.sign(val), L = dir * Math.max(10, Math.abs(val) * scale);
+    x0 = dir > 0 ? Math.min(x0, W - 8 - L) : Math.max(x0, 6 - L);               // near the edge the tail moves, the length stays
+    const x2 = x0 + L;
     const shaft = () => { p.line(x0, y, x2, y); p.line(x2, y, x2 - dir * 8 * U, y - 5 * U); p.line(x2, y, x2 - dir * 8 * U, y + 5 * U); };
     p.stroke(255, 255, 255, 215); p.strokeWeight(5.5 * U); shaft(); p.stroke(...col); p.strokeWeight(2.5 * U); shaft();   // on a white edge
     p.textSize(fh); const w = p.textWidth(name);

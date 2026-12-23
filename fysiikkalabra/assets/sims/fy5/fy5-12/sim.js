@@ -5,21 +5,29 @@
 // 8,0 cm; the readout gives s1, s2, the path difference Δs = |s1 − s2|, Δs/λ and the amplitude at P, which the sim finds
 // by adding the two waves at P over one period (largest |y1 + y2| of 360 samples), so the result emerges from the sum.
 // The right (or lower) panel draws y1, y2 and y1 + y2 at P against time. Nodal lines Δs = (n + ½)λ on request.
+// Work queue 58.2: P is free in the plane: its distance L from the line of the sources is a slider (2–10 cm, 8 at the
+// start), and P is dragged in the picture (sim-embed.js flSimDrag, slider mode: the sliders x and L stay the truth) or
+// moved with the arrow keys (0,5 cm a press). The sources may have a phase difference k (0…1 period in steps of ⅛): S2
+// lags, y_2 = A sin(2π(f t − s_2/λ − k)). At P the waves cancel when (s_2 − s_1)/λ + k = n + ½, so the nodal lines are the
+// hyperbola branches s_2 − s_1 = (n + ½ − k)λ for every integer n with |s_2 − s_1| < d: with k = 0 the old symmetric
+// lines, with k = ½ the centre line x = 0 itself. The amplitude at P still comes from the summed waves. While an
+// experiment has locked a control, L is 8,0 cm and k is 0 as its texts assume.
 // Time is slowed: the speed select scales simulated time (hidas 0,05 ×, normaali 0,1 ×, nopea 0,25 ×).
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
-  const L = 8.0, A = 1.0, V = 20.0, NS = 360;
+  const A = 1.0, V = 20.0, NS = 360;
+  let L = 8.0;                                                           // cm, P's distance from the line of the sources (slider)
   const BLUE = [47, 116, 181], VIOLET = [112, 72, 232], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], RULEC = [201, 194, 178], GRID = [227, 220, 203];
   const DARK = [22, 78, 132], LIGHT = [238, 247, 253];
   // geometry: wide 600 x 400 (tank left, signals right); narrow (sim-root < 500 px) 600 x 790, stacked
   const WIDE = { H: 400, fw: 360, fh: 400, sc: 15, ox: 180, oy: 372, cell: 4, gx0: 392, gx1: 566, rows: [86, 186, 308], amp: 24, gy: 0 };
   const NARROW = { H: 790, fw: 600, fh: 400, sc: 25, ox: 300, oy: 380, cell: 5, gx0: 96, gx1: 520, rows: [500, 600, 720], amp: 24, gy: 400 };
   let G = WIDE, narrow = false, sk = 1, fs = 13, labels = [];
-  let btn, selSpeed, slD, slL, slX, lD, lL, lX, cbNodal, readout;
+  let btn, selSpeed, slD, slL, slX, slY, slK, lD, lL, lX, lY, lK, cbNodal, readout;
   let t = 0, running = true, off = null, offCtx = null, img = null, r1 = null, r2 = null, cacheKey = '';
 
-  const params = () => ({ d: Number(slD.value()), lam: Number(slL.value()), x: Number(slX.value()) });
-  const wave = (s, lam, f, tt) => A * Math.sin(2 * Math.PI * (f * tt - s / lam));
+  const params = () => ({ d: Number(slD.value()), lam: Number(slL.value()), x: Number(slX.value()), L: Number(slY.value()), k: Number(slK.value()) });
+  const wave = (s, lam, f, tt, k = 0) => A * Math.sin(2 * Math.PI * (f * tt - s / lam - k));   // k: the source's lag in periods
 
   p.setup = () => {
     p.createCanvas(600, 400).parent('sim-root');
@@ -32,29 +40,45 @@ new p5((p) => {
     const l1 = p.createElement('label').parent(controls); lD = p.createSpan('').parent(l1); slD = p.createSlider(2, 10, 6, 0.5).parent(l1);
     const l2 = p.createElement('label').parent(controls); lL = p.createSpan('').parent(l2); slL = p.createSlider(1, 4, 2, 0.5).parent(l2);
     const l3 = p.createElement('label').parent(controls); lX = p.createSpan('').parent(l3); slX = p.createSlider(-11, 11, 0, 0.1).parent(l3);
+    const l4 = p.createElement('label').parent(controls); lY = p.createSpan('').parent(l4); slY = p.createSlider(2, 10, 8, 0.1).parent(l4);
+    const l5 = p.createElement('label').parent(controls); lK = p.createSpan('').parent(l5); slK = p.createSlider(0, 1, 0, 0.125).parent(l5);
     const lk = p.createElement('label').parent(controls); cbNodal = p.createCheckbox('', false).parent(lk); p.createSpan(__('solmuviivat')).parent(lk);
     p.textFont('Arial');
+    // P is dragged in the tank or moved with the arrow keys: both write the sliders x and L (a locked one stays)
+    if (window.flSimDrag) window.flSimDrag(p.canvas, {
+      handles: () => [{ id: 'P', x: G.ox + Number(slX.value()) * G.sc, y: G.oy - Number(slY.value()) * G.sc, r: 10 * sk }],
+      params: { x: slX.elt, L: slY.elt },
+      toParams: (x, y) => ({ x: (x - G.ox) / G.sc, L: (G.oy - y) / G.sc }),
+      keys: { ArrowLeft: { x: -5 }, ArrowRight: { x: 5 }, ArrowUp: { L: 5 }, ArrowDown: { L: -5 } },
+    });
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({
-      params: { d: { input: slD.elt, unit: 'cm' }, lam: { input: slL.elt, unit: 'cm' }, x: { input: slX.elt, unit: 'cm' } },
-      reset: () => { slD.value(6); slL.value(2); slX.value(0); cbNodal.checked(false); t = 0; running = true; },
+      params: { d: { input: slD.elt, unit: 'cm' }, lam: { input: slL.elt, unit: 'cm' }, x: { input: slX.elt, unit: 'cm' }, L: { input: slY.elt, unit: 'cm' }, vaihe: { input: slK.elt, unit: '' } },
+      reset: () => { slD.value(6); slL.value(2); slX.value(0); slY.value(8); slK.value(0); cbNodal.checked(false); t = 0; running = true; },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
 
   p.draw = () => {   // the speed select scales simulated time, so it changes only the pace
+    // an experiment (it locks d, λ or x) is written for L = 8,0 cm and sources in phase
+    const exp = [slD, slL, slX].some((q) => q.elt.disabled);
+    if (exp) { if (Number(slY.value()) !== 8) slY.value(8); if (Number(slK.value()) !== 0) slK.value(0); }
+    for (const q of [slY, slK]) if (exp && !q.elt.disabled) { q.elt.disabled = true; q.elt.dataset.exp = '1'; } else if (!exp && q.elt.dataset.exp) { q.elt.disabled = false; delete q.elt.dataset.exp; }
     const P = params(), f = V / P.lam;
+    L = P.L;
     if (running) t += Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value());
     const s1 = Math.hypot(P.x + P.d / 2, L), s2 = Math.hypot(P.x - P.d / 2, L), ds = Math.abs(s1 - s2);
     let AP = 0;                                                        // the amplitude at P from the sum of the two waves
-    for (let k = 0; k < NS; k++) { const tt = k / NS / f; AP = Math.max(AP, Math.abs(wave(s1, P.lam, f, tt) + wave(s2, P.lam, f, tt))); }
+    for (let k = 0; k < NS; k++) { const tt = k / NS / f; AP = Math.max(AP, Math.abs(wave(s1, P.lam, f, tt) + wave(s2, P.lam, f, tt, P.k))); }
     lD.html(__('vali', { d: tx(P.d, 1) }));
     lL.html(__('aallonpituus', { l: tx(P.lam, 1) }));
     lX.html(__('paikka', { x: tx(P.x, 1) }));
+    lY.html(__('etaisyys', { L: tx(P.L, 1) }));
+    lK.html(__('vaihe', { f: '$' + String(P.k).replace('.', DEC) + '$' }));
     const bt = running ? __('pysayta') : __('kaynnista');
     if (btn.elt.textContent !== bt) btn.elt.textContent = bt;
     readout.html(__('lukemat', { s1: tx(s1, 2), s2: tx(s2, 2), ds: tx(ds, 2), r: tx(ds / P.lam, 2), ap: tx(AP, 1), f: sig2(f) }));
-    window.simState = { d: P.d, lam: P.lam, x: P.x, L, A, v: V, f, s1, s2, ds, ratio: ds / P.lam, AP, t, running, nodal: cbNodal.checked(), narrow, labels: null };
+    window.simState = { d: P.d, lam: P.lam, x: P.x, L, vaihe: P.k, A, v: V, f, s1, s2, ds, ratio: ds / P.lam, AP, t, running, nodal: cbNodal.checked(), solmut: nodalDiffs(P), narrow, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500;
     const k = Math.max(1, 600 / cw);
@@ -69,6 +93,13 @@ new p5((p) => {
     signals(P, f, s1, s2, AP);
     window.simState.labels = labels;
   };
+
+  // the nodal lines: the signed path differences s2 − s1 = (n + ½ − k)λ that fit between the sources (|s2 − s1| < d)
+  function nodalDiffs(P) {
+    const out = [];
+    for (let n = -Math.ceil(P.d / P.lam) - 2; n <= Math.ceil(P.d / P.lam) + 2; n++) { const dl = (n + 0.5 - P.k) * P.lam; if (Math.abs(dl) < P.d - 1e-9) out.push(dl); }
+    return out;
+  }
 
   // --- the ripple tank from above: the summed surface as a colour map, the sources, the line and P ---
   function tank(P, f, s1, s2) {
@@ -85,7 +116,7 @@ new p5((p) => {
     }
     const ph = 2 * Math.PI * f * t, kk = 2 * Math.PI / P.lam, D = img.data;
     for (let q = 0; q < cols * rows; q++) {
-      const u = (Math.sin(ph - kk * r1[q]) + Math.sin(ph - kk * r2[q]) + 2) / 4;
+      const u = (Math.sin(ph - kk * r1[q]) + Math.sin(ph - kk * r2[q] - 2 * Math.PI * P.k) + 2) / 4;
       D[4 * q] = DARK[0] + (LIGHT[0] - DARK[0]) * u; D[4 * q + 1] = DARK[1] + (LIGHT[1] - DARK[1]) * u;
       D[4 * q + 2] = DARK[2] + (LIGHT[2] - DARK[2]) * u; D[4 * q + 3] = 255;
     }
@@ -102,13 +133,11 @@ new p5((p) => {
     if (cbNodal.checked()) {
       c.save(); c.beginPath(); c.rect(0, 0, fw, fh); c.clip();
       p.noFill(); p.stroke(255, 255, 255); p.strokeWeight(2 * sk); p.drawingContext.setLineDash([7 * sk, 5 * sk]);
-      for (let n = 0; (n + 0.5) * P.lam < P.d; n++) {
-        const a = (n + 0.5) * P.lam / 2, cc = P.d / 2, b = Math.sqrt(cc * cc - a * a);
-        for (const sgn of [-1, 1]) {
-          p.beginShape();
-          for (let y = (oy - fh) / sc - 1; y <= oy / sc + 1; y += 0.2) p.vertex(X(sgn * a * Math.sqrt(1 + y * y / (b * b))), Y(y));
-          p.endShape();
-        }
+      for (const dl of nodalDiffs(P)) {                                 // each line: s2 − s1 = dl, the branch on the side of the nearer source
+        const a = Math.abs(dl) / 2, cc = P.d / 2, b = Math.sqrt(cc * cc - a * a), sgn = dl > 0 ? -1 : 1;
+        p.beginShape();
+        for (let y = (oy - fh) / sc - 1; y <= oy / sc + 1; y += 0.2) p.vertex(X(sgn * a * Math.sqrt(1 + y * y / (b * b))), Y(y));
+        p.endShape();
       }
       p.drawingContext.setLineDash([]); c.restore();
     }
@@ -132,7 +161,8 @@ new p5((p) => {
     lab(__('lbl_p'), X(P.x) + 12 * sk, Y(L) - 12 * sk, 'l', INKC, true);
     lab(__('lbl_ds1'), (X(-P.d / 2) + X(P.x)) / 2 - 8 * sk, (Y(0) + Y(L)) / 2, 'r', INKC, true);
     lab(__('lbl_ds2'), (X(P.d / 2) + X(P.x)) / 2 + 8 * sk, (Y(0) + Y(L)) / 2, 'l', INKC, true);
-    lab(__('lbl_line'), 10, Y(L) + 18 * sk, 'l', INKC, true);
+    if (P.x < 0) lab(__('lbl_line_l', { L: tx(L, 1) }), fw - 10, Y(L) - 8 * sk, 'r', INKC, true);   // above the line on the side P is not on: clear of P, the paths and the sources
+    else lab(__('lbl_line_l', { L: tx(L, 1) }), 10, Y(L) - 8 * sk, 'l', INKC, true);
     c.save(); const pg = c.createLinearGradient(0, narrow ? G.gy : 0, 0, G.H);   // the signal panel: paper, with a soft shadow at its edge
     pg.addColorStop(0, 'rgb(255,255,255)'); pg.addColorStop(1, 'rgb(246,248,251)'); c.fillStyle = pg;
     if (narrow) c.fillRect(0, G.gy, 600, G.H - G.gy); else c.fillRect(fw, 0, 600 - fw, 400);
@@ -149,8 +179,8 @@ new p5((p) => {
     const { gx0, gx1, rows, amp } = G, T = 1 / f, win = 2 * T;
     const X = (tt) => gx0 + (tt - (t - win)) / win * (gx1 - gx0);
     const traces = [[rows[0], 1, (tt) => wave(s1, P.lam, f, tt), BLUE, __('lbl_y1')],
-                    [rows[1], 1, (tt) => wave(s2, P.lam, f, tt), VIOLET, __('lbl_y2')],
-                    [rows[2], 2, (tt) => wave(s1, P.lam, f, tt) + wave(s2, P.lam, f, tt), INKC, __('lbl_sum')]];
+                    [rows[1], 1, (tt) => wave(s2, P.lam, f, tt, P.k), VIOLET, __('lbl_y2')],
+                    [rows[2], 2, (tt) => wave(s1, P.lam, f, tt) + wave(s2, P.lam, f, tt, P.k), INKC, __('lbl_sum')]];
     lab(__('lbl_otsikko'), (gx0 + gx1) / 2, rows[0] - 2 * amp - 14 * sk, 'c', INKC);
     for (const [yc, span, fn, col, name] of traces) {
       const top = yc - span * amp - 4 * sk, bot = yc + span * amp + 4 * sk;

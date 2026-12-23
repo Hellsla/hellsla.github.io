@@ -44,7 +44,7 @@
 **Principle:** The more the refractive indices at an interface differ, the stronger the reflected wave is. When the waves reflected from the upper and lower surfaces of the coating are equally strong, they can cancel each other completely.
 
 At normal incidence this happens when the refractive index of the coating is the square root of the refractive index of the lens material, as stated in the chapter: then $1.00 : n_\text{c} = n_\text{c} : n_\text{plastic}$.
-**Formula:** $$\begin{aligned} \frac{1{,}00}{n_\text{c}} &= \frac{n_\text{c}}{n_\text{plastic}} \\ n_\text{c}^2 &= n_\text{plastic} \\ n_\text{c} &= \sqrt{n_\text{plastic}} \end{aligned}$$
+**Formula:** $$\begin{aligned} \frac{1.00}{n_\text{c}} &= \frac{n_\text{c}}{n_\text{plastic}} \\ n_\text{c}^2 &= n_\text{plastic} \\ n_\text{c} &= \sqrt{n_\text{plastic}} \end{aligned}$$
 **Conversions:** Not needed: the refractive indices have no unit.
 **Substitution:** $n_\text{c} = \sqrt{1.60} = 1.2649$
 **Answer:** $1.26$, three significant figures like the refractive index $1.60$.
@@ -80,7 +80,7 @@ There is one inversion, so the waves reinforce each other when $2nd = (k + \tfra
 **Formula:** $$\begin{aligned} \Delta s &= 2nd \\ \frac{\Delta s}{\lambda} &= \frac{2nd}{\lambda} \end{aligned}$$
 **Conversions:** Not needed: the thickness and the wavelength are both in nanometres.
 **Substitution:** $\Delta s = 2 \cdot 1.33 \cdot 300\,\text{nm} = 798\,\text{nm}$, so $\dfrac{\Delta s}{\lambda} = \dfrac{798\,\text{nm}}{532\,\text{nm}} = 1.5$
-**Answer:** $1.5$ wavelengths, two significant figures like the thickness $300\,\text{nm}$.
+**Answer:** $1.50$ wavelengths, three significant figures like the thickness $300\,\text{nm}$.
 **Reasonableness:** The path difference is greater than twice the thickness of the film, $600\,\text{nm}$, because the wavelength in the film is shorter. The result $1.5 = 1 + \tfrac{1}{2}$ is of the form $k + \tfrac{1}{2}$ with $k = 1$, so the soap film reflects green laser light strongly at this point.
 
 ## fy7-14-L1-09
@@ -127,7 +127,7 @@ The thickness is $1.2$ times as great, and $1.2 \cdot 532\,\text{nm}$ is $638.4\
 
 ## fy7-14-L2-03
 **Given:** refractive index of the coating $n = 1.38$, of the glass $1.52$, wavelength $\lambda = 520\,\text{nm}$, normal incidence
-**Find:** the thickness $d$ of the second thinnest destructive coating, in nanometres
+**Find:** the thickness $d$ of the second thinnest coating giving destructive interference, in nanometres
 **Principle:** Both reflections invert the wave ($1.00 \to 1.38 \to 1.52$), so the inversions cancel each other, and the waves weaken each other when $2nd = (k + \tfrac{1}{2})\lambda$. The thinnest coating is $k = 0$, so the second thinnest is given by $k = 1$.
 **Formula:** $$\begin{aligned} 2nd &= (k + \tfrac{1}{2})\lambda \\ k = 1:\ 2nd &= \tfrac{3}{2}\lambda \\ d &= \frac{3\lambda}{4n} \end{aligned}$$
 **Conversions:** Not needed: the wavelength and the thickness are both in nanometres.
@@ -157,7 +157,7 @@ The order is deduced from the slope: with $k = 0$ we get $n = \tfrac{1}{4} \cdot
 **Formula:** $$\begin{aligned} a &= \frac{\Delta\lambda}{\Delta d} \\ \lambda &= \frac{2n}{k + \frac{1}{2}}\,d \\ a &= \frac{2n}{k + \frac{1}{2}} \\ k = 0:\ a &= 4n \\ n &= \frac{a}{4} \end{aligned}$$
 **Conversions:** Not needed: the thickness and the wavelength are both in nanometres, and the slope has no unit.
 **Substitution:** $a = \dfrac{692\,\text{nm} - 482\,\text{nm}}{130\,\text{nm} - 90\,\text{nm}} = \dfrac{210\,\text{nm}}{40\,\text{nm}} = 5.25$. With $k = 1$ we would get $n = 0.75 \cdot 5.25 = 3.9$, which is far from the refractive index of soapy water. With $k = 0$ we get $n = \dfrac{5.25}{4} = 1.31$.
-**Answer:** $1.3$, two significant figures, because the line is fitted by eye. A fit by eye varies, so about $1.26$–$1.37$ is a good answer.
+**Answer:** $1.3$, two significant figures, because the line is fitted by eye. A fit by eye varies, so about $1.27$–$1.36$ is a good answer.
 **Reasonableness:** The order is $k = 0$, because only it gives a refractive index that suits soapy water. Check: in the row $d = 110\,\text{nm}$ the formula $\lambda = 4nd$ gives $4 \cdot 1.3 \cdot 110\,\text{nm} = 572\,\text{nm}$, and the table has $584\,\text{nm}$; the difference is less than $3\,\%$. All the wavelengths are in the visible range $400$–$700\,\text{nm}$, as they should be.
 
 ## fy7-14-L2-06
@@ -233,14 +233,14 @@ The film thickens downwards, so the next dark bands are in order $k = 1$ and $k 
 **Reasonableness:** The first dark band is at a thickness of $$\begin{aligned} &589\,\text{nm} : (2 \cdot 1.33) \\ &= 221\,\text{nm} \end{aligned}$$, and the second is twice that, because between consecutive dark bands the thickness always grows by the same amount, $\lambda : (2n)$. The thickness is less than a micrometre, as is fitting for a thin film.
 
 ## fy7-14-L3-02
-**Given:** eight surfaces, each of which reflects $1.3\,\%$ of the light arriving at it; the glass does not absorb light, and reflected light does not return to the sensor
+**Given:** eight surfaces, each of which reflects $4.3\,\%$ of the light arriving at it; the glass does not absorb light, and reflected light does not return to the sensor
 **Find:** the percentage of light that gets through the objective
-**Principle:** Light does not disappear in the coating: what is not reflected goes through the surface. Through each surface therefore passes $98.7\,\%$ of the light arriving at it, since $100\,\% - 1.3\,\% = 98.7\,\%$. The next surface receives only the light that passed the previous one, so the fractions are multiplied together eight times.
+**Principle:** Light does not disappear at the surface: what is not reflected goes through the surface. Through each surface therefore passes $95.7\,\%$ of the light arriving at it, since $100\,\% - 4.3\,\% = 95.7\,\%$. The next surface receives only the light that passed the previous one, so the fractions are multiplied together eight times.
 **Formula:** $$\begin{aligned} I_1 &= (1 - R)I_0 \\ I_8 &= (1 - R)I_7 = \ldots \\ \frac{I_\text{out}}{I_0} &= (1 - R)^8 \end{aligned}$$
-**Conversions:** $R = 1.3\,\% = 0.013$. Finally the fraction is multiplied by one hundred to give a percentage.
-**Substitution:** $\dfrac{I_\text{out}}{I_0} = (1 - 0.013)^8 = 0.987^8 = 0.9006 = 90.06\,\%$
-**Answer:** $90\,\%$, two significant figures like the reflected fraction $1.3\,\%$.
-**Reasonableness:** Estimate: the eight surfaces reflect altogether about $8 \cdot 1.3\,\% \approx 10\,\%$, so about $90\,\%$ gets through. Without coatings each surface would reflect about $4.26\,\%$, and only $(1 - 0.0426)^8 \approx 70.6\,\%$ would get through. The coatings thus increase the light reaching the sensor by about $19$ percentage points, that is, by a good quarter ($90.06 : 70.6 \approx 1.28$), and reduce ghost images.
+**Conversions:** $R = 4.3\,\% = 0.043$. Finally the fraction is multiplied by one hundred to give a percentage.
+**Substitution:** $\dfrac{I_\text{out}}{I_0} = (1 - 0.043)^8 = 0.957^8 = 0.7036 = 70.36\,\%$
+**Answer:** $70\,\%$, two significant figures like the reflected fraction $4.3\,\%$.
+**Reasonableness:** If the losses at the eight surfaces were simply added together, $100\,\% - 8 \cdot 4.3\,\% \approx 66\,\%$ would get through. The correct result is slightly greater, because each surface receives less light than the previous one. If the surfaces were coated so that each reflected only $1.3\,\%$, $(1 - 0.013)^8 \approx 90\,\%$ would get through. The coatings would thus increase the light reaching the sensor by about $20$ percentage points, that is, by a good quarter ($90.06 : 70.36 \approx 1.28$), and reduce ghost images.
 
 ## fy7-14-L3-03
 **Given:** refractive index of the soap film $n = 1.33$, air on both sides, most strongly reflected wavelengths $\lambda_1 = 630\,\text{nm}$ and $\lambda_2 = 450\,\text{nm}$, none between them
@@ -304,7 +304,7 @@ The point $(0;\ 0.05\,\text{mm})$ is where the fitted line crosses the vertical 
 **Formula:** $$\begin{aligned} \Delta x &= \frac{x_2 - x_1}{k_2 - k_1} \\ 2d &= k\lambda \\ \Delta d &= \frac{\lambda}{2} \\ D &= \frac{L}{\Delta x} \cdot \Delta d \\ &= \frac{L}{\Delta x} \cdot \frac{\lambda}{2} \end{aligned}$$
 **Conversions:** $\dfrac{\lambda}{2} = \dfrac{589\,\text{nm}}{2} = 294.5\,\text{nm} = 0.2945\,\mu\text{m}$, because $1\,\mu\text{m} = 1000\,\text{nm}$. The distances $L$ and $\Delta x$ are both in millimetres, so their ratio has no unit.
 **Substitution:** $\Delta x = \dfrac{15.2\,\text{mm} - 0.05\,\text{mm}}{8 - 0} = 1.894\,\text{mm}$. The thickness increases by $294.5\,\text{nm}$ from one fringe to the next. Over the distance $L$ there are $\dfrac{80\,\text{mm}}{1.894\,\text{mm}} = 42.24$ fringes, so $D = 42.24 \cdot 0.2945\,\mu\text{m} = 12.44\,\mu\text{m} \approx 12\,\mu\text{m}$.
-**Answer:** $12\,\mu\text{m}$, two significant figures, because the distance $L = 80\,\text{mm}$ is given with two digits and the line is fitted by eye. A fit by eye varies, so about $11.9$–$12.9\,\mu\text{m}$ is a good answer.
+**Answer:** $12\,\mu\text{m}$, two significant figures, because the distance $L = 80\,\text{mm}$ is given with two digits and the line is fitted by eye. A fit by eye varies, so about $12.0$–$12.9\,\mu\text{m}$ is a good answer.
 **Reasonableness:** Check at the eighth fringe: the thickness of the air layer is $8 \cdot 294.5\,\text{nm} = 2.36\,\mu\text{m}$, and $\dfrac{2.36\,\mu\text{m}}{12.44\,\mu\text{m}} = 0.19 = \dfrac{15.2\,\text{mm}}{80\,\text{mm}}$, so the thickness of the wedge increases directly with the distance. The thickness of the foil is of the order of ten micrometres, like thin aluminium foil.
 
 ## fy7-14-L3-06

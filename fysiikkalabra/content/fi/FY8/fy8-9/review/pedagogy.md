@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0b859d162b3ad25f
+CONTENT-HASH: ad8810f2feec3ab1
 
 ## Blocking
 
 ## Polish
+- inquiry.json:5 — carried over, not re-read: "puoliintuu aina samassa ajassa" on the first screen hints at Ennuste 1. — "selittämään, miten satunnaisesti hajoavista ytimistä muodostuu säännöllinen hajoamislaki."
+- inquiry.json (sovitus) — carried over: a non-optional task needs Graphical Analysis Pro. — "Jos ohjelmaa ei ole, avaa vihje 3."
+- inquiry.json — carried over: the workload fills a whole hour. — Mark "virhe" optional.
 
 ## Checked
-- Scope reads as full because inquiry.json changed; as instructed, only the last commit's changes were judged, the rest rests on the earlier PASS.
-- Fit task: the check for the constant term +B moved into hint 2. The removed messages could not fire (69.5 s is accepted as correct and 71.8 s is judged close), so no working feedback is lost; no answer is disclosed before the attempt.
+- Delta review: read the packet's header, previous report, diff, capture list and instructions only.
+- "näin säännöllisesti" is now "niin säännöllisesti" in the lead and the reflect prompt; correct Finnish, discloses nothing.
+- The rest rests on the earlier PASS; not re-read. No captures opened.

@@ -1,0 +1,110 @@
+{
+ "v": 1,
+ "id": "fy5-r-momentti",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-1"
+ ],
+ "taito": "vinon-voiman-momentti",
+ "siemen": 20261725,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "tanko",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-momentti.png",
+   "muuttujat": {
+    "F": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "d": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "al": {
+     "yksikko": "°",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "tanko",
+     "alue": {
+      "F": [
+       "25.0",
+       "95.0"
+      ],
+      "d": [
+       "0.150",
+       "0.450"
+      ],
+      "al": [
+       "25.0",
+       "75.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F * d * sin(al)",
+    "yksikko": "N*m",
+    "sn": [
+     "F",
+     "d",
+     "al"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ilman-sin",
+     "kaava": "F * d"
+    },
+    {
+     "id": "kosini",
+     "kaava": "F * d * cos(al)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "tanko",
+   "syote": {
+    "F": "85.0",
+    "d": "0.320",
+    "al": "55.0"
+   },
+   "vastaus": "22.3"
+  },
+  {
+   "variantti": "tanko",
+   "syote": {
+    "F": "25.0",
+    "d": "0.150",
+    "al": "25.0"
+   },
+   "vastaus": "1.58"
+  },
+  {
+   "variantti": "tanko",
+   "syote": {
+    "F": "95.0",
+    "d": "0.450",
+    "al": "70.0"
+   },
+   "vastaus": "40.2"
+  },
+  {
+   "variantti": "tanko",
+   "syote": {
+    "F": "42.5",
+    "d": "0.275",
+    "al": "32.5"
+   },
+   "vastaus": "6.28"
+  }
+ ]
+}

@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 95b930d6b7c79f05
+CONTENT-HASH: c48cafba78995ba8
 
 ## Blocking
-None.
 
 ## Polish
-- content/en/FY8/koe/solutions.md:189 (fy8-k2 d) — the accepted remark names no error source, yet it earns the tick "I named a source of error ..." although the task asks to name one — say how the remark satisfies the tick, or also ask for a named source.
+- tasks.json:306 (fy8-k2 d), :98 (fy8-k1 e) — both statements give $eU_\text{k} \approx hf$, the model that fy8-k2 b asks the student to use. — k2 d: "although the simple model predicts a line through the origin".
+- tasks.json:850 (fy8-k6 c) — "constant of the attenuation law ... (chapter *Ionising radiation and the body*)" points to the model that k6 b asks the student to choose, and sends the student to a chapter in an exam. — Drop the chapter reference.
+- tasks.json (fy8-k1) — no item or task examines the development of the universe (fy8-16) or wave-particle duality (fy8-4), although cosmology is a listed central content. — Replace item g or i with a cosmology item.
+- tasks.json:690 (fy8-k5 b) — the self-marking sentence includes "unless the photon ionises the atom", which a correct answer about visible light need not mention. — "... the difference of two levels (ionising photons need not be mentioned)".
+- tasks.json:367, solutions.md:375, 415 (fy8-k3 a) — "a smooth, curve that is concave up" is broken English. — "a smooth, concave-up curve".
 
 ## Checked
-- Delta since commit c7c9d1e001 (tasks.json, solutions.md, figures.json); earlier findings on unchanged text stand.
-- k3 d now asks to compare the deviations with $\sqrt{N}$, which its tick already required; k4 d's tick accepts the binding-energy argument.
-- k7 a says which nuclei the fraction refers to; k3's measuring times match the table.
-- The intro tells the student to assess reasonableness in calculation tasks.
-- "Concave up" replaces "downward convex" in figure description, tick, model answer and accepted method; clearer for a student.
-- "Coal" for the heat of combustion and "using either ... units" in the k4 detail read correctly.
-- k2 c: accepted range and tolerance 0.33 now agree closely; k5 a shows $6.56 \cdot 10^{-7}\,\text{m}$.
+- Read the whole packet (2004 lines): all tasks, rubrics, solutions, answers.py, figure source.
+- Levels, choice structure, point sums and workload (120 min) fit; Part 3 tasks differ in kind.
+- MC distractors are real student errors; solutions are complete and staged.
+- The new ionisation condition in k5 b and its solution is consistent and discloses nothing.
+- Built page shows "Common mistakes" and "Also accepted" in English; no page captures opened.

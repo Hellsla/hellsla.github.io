@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 83b3326dfe3c6071
+CONTENT-HASH: 0aa3485100cebeac
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] extra-fy4-13-jalkeen-karry-raskas-390 — once the weight has reached the floor, the orange/blue labels $\overline{v}$, $\overline{a}$ sit on the tan floor strip and read with lower contrast than on the wall — give those two labels a light halo, or leave as is (position unchanged).
+- [Minor] sim, cart mode, m1 = 0,30 kg, m2 = 1,0 kg, end of run, 1280 px: the orange $\overline{a}$ label beside the hanging mass touches the right edge of the situation panel — move both fall arrows about 6 units left.
+- [Minor] sim, same masses, 390 and 1280 px: the tips of the fall arrows cross the floor line into the floor (labels stay clear) — shorten them or end the run slightly higher.
+- [Minor] sim, free-body diagrams at extreme masses: $\overline{N}$ (0,30/1,0 kg) and $\overline{G}_2$ (1,5/0,30 kg) sit on the body's outline (diagram code unchanged).
 
 ## Checked
-- Extra captures after the change: karry-liike 390 and 1280, karry-raskas 390, kaksi-liike 390, kaksi-m1-raskas 1280, koko-360; before: kaksi-m1-raskas 1280.
-- Sim frames sim-t50-1280. Layout survived: nothing clipped, no horizontal overflow at 360 or 390 px, controls and readout intact.
-- Redrawn scene (wall, floor, table, rod, spoked pulley, wheeled cart, steel weights) is restrained, consistent across states. The v (blue) and a (orange) arrows with white edge stay distinct from the red forces; all labels are LaTeX; the force diagrams are unchanged.
-- Readout numbers use the decimal point on the English page ($9.81\,\text{N}$, $3.27\,\text{m/s}^2$, $t=0.43\,\text{s}$).
-- Pre-existing, not from this diff: in kaksi-m1-raskas the $\overline{G}_2$ label touches the box edge in the force diagram (same before).
+- Delta. Fresh screenshot.py --no-build captures; opened fig-6-390 and example-390-1/-2 (atwood and esimerkki at the new heights), contact-1, sim-390-1/-2.
+- malli-atwood model picture, opened at 390 px: labels clear, nothing clipped.
+- Cart mode, all 16 mass pairs run to the end at 390 and 1280 px in this language: label boxes measured (no label-label overlap); canvases viewed at four pairs (fi page). The hanging mass's $\overline{v}$ no longer lands on the floor line; earlier Polish fixed.
+- Two-mass mode and the unchanged figures not re-inspected; teacher-approved figures.json/inquiry.json text not judged separately.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8dec908a1f4c66c3
+CONTENT-HASH: e006801dde2c2cb9
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta since the previous PASS: one word in the last task's prompt, "your notes" to "your notebook" (git diff, confirmed as the only content change).
-- Capture opened: stage-tarkista-390-3 (taken before the word change, so it shows the position and layout, not the new word).
-- The new word renders from plain text with no layout effect; unchanged content not re-judged.
-
-## Scores
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+- Delta review (diff against origin/main, working tree), not a full review.
+- unit.md runaway-electron paragraph; feedback on total plasma energy; answer option "accompanied when it travelled"; kelvin prompt and the `{}\cdot` unit label. Sorting task fx-ic-sort: all 7 items show, Check gives per-item feedback and a score, no overflow.
+- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.

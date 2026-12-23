@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: eb83f9c2dd5b88f6
+CONTENT-HASH: 1b5f9e90c1f458b9
 
 ## Blocking
 None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Delta review: diff f811d9ee..HEAD only. Visible photon range updated in the theory and the reasonableness check; 3.06 eV still sits near the top of the range, so the check reads the same.
-- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.
+Delta review only (diff origin/main..HEAD of this unit since its previous PASS, not the whole unit). New intensity wording (howto, word match) against the simulation model text; 'practically always ... ordinary laser' in the model answer; 6.596 recomputed; {}\cdot unit string (source only). No browser rendering: the Python here lacks the markdown and playwright modules.

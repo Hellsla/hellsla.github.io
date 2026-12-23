@@ -1,7 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 58f7c7f235348d17
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: ac9d49c4a61d5146
 
-1. Blocking: none
-   Polish: none. Both boxes are short, answerable from the paragraph just read, and well placed.
-2. Checked: each added box for answerability from the preceding paragraph, one idea, short, question last, answer teaches the reason, position (not inside derivation, worked example or list; not pre-empting the next paragraph), duplication with inquiry.json, reading level.
+## Blocking
+None.
+
+## Polish
+1. hero aria-label: the tall grey block that the two left pipes lead to is not named. Replace 'and two pipes on the left' with 'and two pipes to a tall grey block on the left'.
+
+## Checked
+Delta review of commit bf0cff288 only (one aria-label). The whole hero label was read against the picture: hall, crane, ring vessel, blue coils around the tube, central column, pipes, box on legs on the right and five small people match; 'D-shaped' is gone and the language is clear. The picture file is unchanged since it was viewed as PNG for the previous review. Not rendered in a browser or heard with a screen reader.

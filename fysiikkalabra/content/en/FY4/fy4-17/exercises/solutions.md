@@ -94,7 +94,7 @@ a 0
 
 Statement 5 holds, because the buoyant force acts on every object immersed in a liquid, including a sinking one.
 
-Statement 2 is false, because the buoyant force does not depend on the substance or the weight of the object. Statement 4 is false, because the buoyant force equals the weight only when the object is at rest or floats, and for a sinking object the buoyant force is smaller than the weight.
+Statement 2 is false, because the buoyant force does not depend on the substance or the weight of the object. Statement 4 is false, because the buoyant force equals the weight only when the object is at rest and no other force acts on it, as when it floats, and for a sinking object the buoyant force is smaller than the weight.
 
 ## fy4-17-L1-08
 **Given:** $V = 2.00\,\text{dm}^3$, half of the volume is under water, from the table $\rho = 1000\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$
@@ -192,12 +192,12 @@ a 0
 **Conversions:** All the quantities are in SI units, so no conversions are needed.
 **Substitution:** $h = \dfrac{1.20 \cdot 10^5\,\text{kg}}{1000\,\text{kg/m}^3 \cdot 6.00\,\text{m} \cdot 20.0\,\text{m}} = \dfrac{1.20 \cdot 10^5\,\text{kg}}{1.20 \cdot 10^5\,\text{kg/m}} = 1.00\,\text{m}$
 **Answer:** $1.00\,\text{m}$, three significant figures like the mass and the dimensions.
-**Reasonableness:** The displaced volume is $120\,\text{m}^3 \cdot 1.00 = 120\,\text{m}^3$, and its mass $1.20 \cdot 10^5\,\text{kg}$ is the same as the mass of the barge. A depth of a metre is suitable for a heavy but shallow barge.
+**Reasonableness:** The displaced volume is $120\,\text{m}^2 \cdot 1.00\,\text{m} = 120\,\text{m}^3$, and its mass $1.20 \cdot 10^5\,\text{kg}$ is the same as the mass of the barge. A depth of a metre is suitable for a heavy but shallow barge.
 
 ## fy4-17-L2-06
-**Find:** how the depth of the ship changes when the ship moves from fresh water to sea water.
+**Find:** how the draught of the ship changes when the ship moves from fresh water to sea water.
 **Principle:** The ship floats at rest, so the buoyant force equals the weight, $\rho V_\text{disp} g = G$. The weight of the ship is the same in the river and in the sea, so the product $\rho V_\text{disp}$ stays the same. If the density $\rho$ increases, the displaced volume $V_\text{disp}$ decreases.
-**Model answer:** The ship rises slightly higher in the sea. In the river the ship displaces a volume $V_1 = \dfrac{G}{\rho_1 g}$ and in the sea $V_2 = \dfrac{G}{\rho_2 g}$, and because $\rho_2 = 1.02 \cdot 10^3\,\text{kg/m}^3$ is greater than $\rho_1 = 1000\,\text{kg/m}^3$, the volume is smaller, by about two per cent. The depth does not stay the same, because the buoyant force depends on the density of the liquid. The idea that the ship sinks deeper in salt water is a common misunderstanding.
+**Model answer:** The ship rises slightly higher in the sea. In the river the ship displaces a volume $V_1 = \dfrac{G}{\rho_1 g}$ and in the sea $V_2 = \dfrac{G}{\rho_2 g}$, and because $\rho_2 = 1.02 \cdot 10^3\,\text{kg/m}^3$ is greater than $\rho_1 = 1000\,\text{kg/m}^3$, the volume is smaller, by about two per cent. The draught does not stay the same, because the buoyant force depends on the density of the liquid. The idea that the ship sinks deeper in salt water is a common misunderstanding.
 
 ## fy4-17-L2-07
 **Given:** mass of the shell $m_0 = 2.00\,\text{kg}$, $V = 10.0\,\text{m}^3$, $\rho_\text{He} = 0.179\,\text{kg/m}^3$, from the table $\rho_\text{air} = 1.29\,\text{kg/m}^3$; $g = 9.81\,\text{m/s}^2$

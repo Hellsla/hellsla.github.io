@@ -141,12 +141,12 @@
       "prompt": "Group C investigates how the number of batteries affects the speed of a toy car. It first runs a new car with two batteries on the floor and then an old car with four batteries on a carpet. The speed is lower the second time. What is the most important flaw in the plan?",
       "choices": [
         {
-          "text": "Several things change at the same time: the batteries, the car and the surface. You cannot tell what caused the change in speed.",
+          "text": "The batteries, the car and the surface change at the same time, so you cannot tell the cause.",
           "correct": true,
           "feedback": "Correct. In a fair experiment you change only the number of batteries and keep the car and the surface the same. Now the slowing down could be due to the carpet, the old car or the batteries, and the measurement does not separate them."
         },
         {
-          "text": "The number of batteries should be measured and not chosen by yourself.",
+          "text": "The number of batteries should not be chosen by yourself; it should always be measured in the experiment.",
           "feedback": "The investigator chooses the number of batteries, because that is the thing whose effect is being investigated. What is measured is the speed of the car. The worst flaw is still that other things change as well."
         },
         {
@@ -192,9 +192,9 @@
       "prompt": "A student plans an experiment in which the speed of the car is $0.60\\,\\text{m/s}$ and the uncertainty of the time is $0.2\\,\\text{s}$. The limit of the relative uncertainty is $5\\,\\%$. They calculate the shortest distance:\n\n$$\\begin{aligned} s_\\text{min} &= \\frac{v\\,\\Delta t}{\\varepsilon_\\text{max}} \\\\ &= \\frac{0.60\\,\\text{m/s} \\cdot 0.2\\,\\text{s}}{5} \\\\ &= 0.024\\,\\text{m} \\end{aligned}$$\n\nWhere is the error?",
       "choices": [
         {
-          "text": "The percentage was not converted to a decimal number: $5\\,\\% = 0.050$, so the correct distance is $$\\begin{aligned} &0.60\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 0.2\\,\\text{s} : 0.050 \\\\ &= 2.4\\,\\text{m} \\end{aligned}$$.",
+          "text": "The percentage was not converted to a decimal number: $5\\,\\% = 0.050$.",
           "correct": true,
-          "feedback": "Correct. The relative uncertainty $\\varepsilon$ is a quotient, so $5\\,\\%$ must be substituted as the number $0.050$. The error could have been noticed with a reasonableness check: you cannot measure a distance of a couple of centimetres with a hand stopwatch when the time is under a second."
+          "feedback": "Correct. The correct distance is $s = 2.4\\,\\text{m}$. As a calculation: $$\\begin{aligned} &0.60\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 0.2\\,\\text{s} : 0.050 \\\\ &= 2.4\\,\\text{m} \\end{aligned}$$. The relative uncertainty $\\varepsilon$ is a quotient, so $5\\,\\%$ must be substituted as the number $0.050$. The error could have been noticed with a reasonableness check: you cannot measure a distance of a couple of centimetres with a hand stopwatch when the time is under a second."
         },
         {
           "text": "The formula is wrong: the distance should be calculated by dividing the uncertainty by the speed.",
@@ -272,12 +272,12 @@
           "feedback": "This is an opinion, not a hypothesis. No measurement tells what \"good\" means. A hypothesis must lead to a measurable prediction."
         },
         {
-          "text": "If the axles of the car are oiled, the car travels the same distance in a shorter time than before oiling.",
+          "text": "If the axles are oiled, the car travels the same distance in a shorter time.",
           "correct": true,
           "feedback": "Correct. The hypothesis predicts a measurable difference (the time gets shorter), and a measurement can show it to be wrong. In a fair experiment the car, the batteries, the distance and the surface are kept the same."
         },
         {
-          "text": "Let us investigate what happens to the axles of the car with oil.",
+          "text": "Let us investigate what happens to the axles of the car when oil is added to them.",
           "feedback": "This is a topic, not a hypothesis. It has no prediction that a measurement could disprove."
         },
         {

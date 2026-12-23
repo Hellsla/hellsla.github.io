@@ -7,7 +7,10 @@
       "text": "FM-radiokanava lähettää taajuudella $94{,}0\\,\\text{MHz}$. Kuinka suuri on radioaallon aallonpituus? Radioaallon nopeus ilmassa on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.",
       "answer": 3.1915,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3133, "feedback": "Jaoit väärin päin. Kirjoita aaltoliikkeen perusyhtälö ja ratkaise siitä aallonpituus."}
+      ]
     },
     {
       "id": "fy7-9-L1-02",
@@ -78,7 +81,10 @@
       "text": "GPS-satelliitti kiertää Maata noin $20\\,200\\,\\text{km}$:n korkeudella. Kuinka kauan satelliitin radiosignaalilla kestää kulkea suoraan vastaanottimen yläpuolella olevasta satelliitista vastaanottimeen? Radioaallon nopeus on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$. Anna vastaus millisekunteina.",
       "answer": 67.3333,
       "unit": "ms",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 134.7, "feedback": "Laskit edestakaisen matkan. Signaali kulkee vain yhteen suuntaan."}
+      ]
     },
     {
       "id": "fy7-9-L1-08",
@@ -140,7 +146,10 @@
       "text": "Puulämmitteisen pizzauunin holvin sisäpinnan lämpötila on $450\\,{}^\\circ\\text{C}$. Millä aallonpituudella holvin lähettämän säteilyn spektrin huippu on, kun holvi oletetaan mustaksi kappaleeksi? Anna vastaus mikrometreinä.",
       "answer": 4.0075,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.44, "feedback": "Sijoitit lämpötilan celsiusasteina. Wienin siirtymälaissa lämpötila on absoluuttinen lämpötila."}
+      ]
     },
     {
       "id": "fy7-9-L2-02",
@@ -157,7 +166,11 @@
       "text": "Rautalevy lämmitetään $27\\,{}^\\circ\\text{C}$:sta $327\\,{}^\\circ\\text{C}$:een. Kuinka monta mikrometriä levyn lämpösäteilyn spektrin huippu siirtyy? Levy oletetaan mustaksi kappaleeksi.",
       "answer": 4.8264,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 98.47, "feedback": "Sijoitit lämpötilan celsiusasteina. Wienin siirtymälaissa lämpötila on absoluuttinen lämpötila."},
+        {"value": 9.66, "feedback": "Laske huipun aallonpituus erikseen kummassakin lämpötilassa ja vertaa niitä."}
+      ]
     },
     {
       "id": "fy7-9-L2-04",
@@ -209,7 +222,10 @@
       ],
       "answer": 1.6344,
       "unit": "µm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.932, "feedback": "Tämä on tehtävässä annettu virheellinen ratkaisu. Missä yksikössä lämpötilan pitää olla Wienin laissa?"}
+      ]
     },
     {
       "id": "fy7-9-L2-07",
@@ -355,7 +371,10 @@
       "text": "Lämpökamera havaitsee infrapunasäteilyä aallonpituuksilla $8{,}0\\,\\mu\\text{m}$–$14\\,\\mu\\text{m}$. Kameran aallonpituusväli on valittu niin, että tavallisten kappaleiden säteilyn spektrin huippu osuu sille. Mikä on korkein lämpötila, jossa mustan kappaleen spektrin huippu on vielä kameran aallonpituusvälillä? Anna vastaus celsiusasteina.",
       "answer": 89.1,
       "unit": "°C",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": -66.15, "feedback": "Käytit välin väärää päätä. Kumpi aallonpituus vastaa korkeinta lämpötilaa?"}
+      ]
     },
     {
       "id": "fy7-9-L3-03",
@@ -363,7 +382,10 @@
       "text": "Apollo-lentojen astronautit jättivät Kuun pinnalle heijastimia. Maasta lähetetty laserpulssi heijastuu niistä takaisin, ja pulssin lähtö- ja paluuhetken välinen aika on $2{,}56\\,\\text{s}$. Kuinka kaukana heijastin on Maasta? Valon nopeus on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$. Anna vastaus kilometreinä.",
       "answer": 384000.0,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 768000, "feedback": "Aika kattaa koko edestakaisen matkan. Kysytään etäisyyttä yhteen suuntaan."}
+      ]
     },
     {
       "id": "fy7-9-L3-04",

@@ -20,5 +20,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-nopeus": "Acceleration is the change of velocity divided by time, and velocity has a sign.",
+    "card:fy1-kulmakerroin": "The slope of a straight $(t, v)$ graph is the acceleration.",
+    "math:toisen-asteen-yhtalo": "The time is solved from $x = x_0 + v_0 t + \\tfrac12 a t^2$ with the quadratic formula."
+  }
 }

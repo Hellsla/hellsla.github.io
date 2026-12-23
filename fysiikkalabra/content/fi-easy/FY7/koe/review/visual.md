@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 18840f3bc3f94960
+CONTENT-HASH: aa4afd9432d5afb9
 
 ## Blocking
 
 ## Polish
-- [Minor] fy7-k2 graph — the white boxes of the two point labels hide stretches of the fit line and sit beside neighbouring points (same shared drawing as the Finnish) — move them clear of the line.
-- [Minor] k7 c) Sijoitus (390 px) — the two inline \tfrac fractions with units are very small — use \dfrac.
+- [Minor] tasks.json, fy7-k1 d. NYT: "magneettivuon $\Phi$ muutos ajan funktiona näkyy kuvassa" -> UUSI: "magneettivuo $\Phi$ ajan funktiona näkyy kuvassa".
+- [Minor] tasks.json, rubric details k6 a, k7 b, k7 d. NYT: "Muuntaa …" -> UUSI: "Muunsin …".
+- [Minor] tasks.json, fy7-k7 c rubric. NYT: "kaikki pisteet ovat samalla puolella" -> UUSI: "kaikki tulot $\lambda_\text{max} T$ ovat kirjallisuuden arvoa pienempiä".
+- [Minor] Shared fi-easy strings. NYT: "vastaa kaikkiin kohtiin." -> UUSI: "Vastaa kaikkiin kohtiin." (likewise "valitse …").
 
 ## Checked
-- preview/fi-easy/FY7-koe.html captured at 390 px (own captures, all boxes open): k1 i ("kuori"), k2 a (Δ(r²) sentence), k5 a–b ("hilavakio", explained where the task first asks it), k7 c (summed uncertainty). No KaTeX errors, no horizontal overflow, clear Finnish.
-- k4 b "magneettivuon tiheys" checked in the source diff and on the Finnish captures. Figures 1–4 judged from the Finnish captures.
-- Not re-read: unchanged text; its earlier PASS is relied on.
+- Full read (earlier round) + delta of these changes (diff f60eb315eb..HEAD): k1 c and e, k2 b Järkevyys, k3 situation, k5 d Periaate, k6 d Mallivastaus, k7 graph label, the e(t) figure description.
+- Captures of preview/fi-easy/FY7-koe.html at 390 and 1280 px of the changed places (the figure description read from the diff).
+- The earlier Major (k6 d) is fixed, as is the k7 label that cut the line. No new error found; no KaTeX errors or overflow.
+- Computed values: none (visual role).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

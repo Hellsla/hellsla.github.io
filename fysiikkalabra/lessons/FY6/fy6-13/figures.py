@@ -247,7 +247,7 @@ def hero():
 
 # --- chapter task tarkistus-2: four I(t) graphs on identical axes (options of one multiple-choice task) --------------
 def _opt_current(fid, desc, fn, zero=False, pts=None):
-    f = new(fid, 220, "Kuvaaja: virta I ajan t funktiona, aika-akseli 0–10 ja virta-akseli 0–1,25 samassa mittakaavassa. " + desc)
+    f = new(fid, 220, "Kuvaaja: virta I ajan t funktiona, akseleilla ei ole lukuja; kaikissa vaihtoehdoissa on samat akselit. " + desc)
     ax = Axes(f, (92, 190), (470, 150), x=(0, 10), y=(0, 1.25), xticks=[], yticks=[], xlabel=r"t", ylabel=r"I",
               origin_label=False)
     if fn is not None:

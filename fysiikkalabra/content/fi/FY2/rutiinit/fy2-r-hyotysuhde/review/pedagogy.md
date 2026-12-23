@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b74a67ef4721de80
+CONTENT-HASH: dc655d2009ec5bf7
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy eta-teho: "Tätä osaa sanotaan hyötytehoksi" can be read as naming the share; say "Hyödyllistä tehoa sanotaan hyötytehoksi."
-- fi-easy eta-teho: "hyötyteho" is not explained in the situation.
-- fi-easy: the parenthesis separates "hyötyenergiaa" from its value (eta-energia moottori and laturi, otettu moottori). A separate sentence, as in keitin, would read more easily.
+- fi-easy eta-haviot: "Häviöt ovat energia, josta ei ole hyötyä." reads better as "Häviöt ovat energiaa, josta ei ole hyötyä."
+- fi-easy teho-haviot: "Laskit häviöiden osuuden." could be "Laskit häviötehon osuuden." as in Finnish.
 
 ## Checked
-Delta: diff of the fi-easy texts against HEAD (template, three languages, sample rows as reviewed before). The sentence "Tämä on hyötyenergiaa (energiaa, jonka haluamme saada)." is now in the otettu keitin and ledi contexts, so every otettu context explains the term before the solution; that polish note is closed. The glosses are plain for an S2 student and give no answer away. No new capture: only running text changed.
+Delta re-review: read `git diff` of fi-easy in place in the solution steps against the Finnish. The HEAD copy gives the previous PASS hash, and in the working tree only the fi-easy file of this template differs. No new capture or full packet read.
+
+The eta-teho principle now names the useful power and explains "hyötyteho" (closes the earlier polish note). Both feedback lines name the slip (losses instead of useful part) and say "osuus otetusta energiasta/tehosta" as in Finnish.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 076f5a9db3695f3e
+CONTENT-HASH: 806deebb68917c7b
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 076f5a9db3695f3e
 - none
 
 ## Checked
-- Delta, round 2; capture stamp matches the hash.
-- fx-3-390-1, fx-3-390-2, fx-3-1280: the energy-scales chart, buttons and sources load again; "Where the numbers come from" wraps between operators, nothing clipped.
-- src-360.png: the same list at 360 px, nothing clipped.
+- Delta review of `git diff origin/main HEAD` for this unit, not a full review. Fresh preview built from the current tree (English only, into the session scratchpad), served locally; changed places shown with details and feedback opened, at 390 and 1280 px. No KaTeX error, raw LaTeX, horizontal overflow or clipping. 
+- Viewed: the 1934 letter bullet (the fixed deuterium-nucleus formula renders), positron sentence, speeds line of the reaction component, its surroundings.
 
-## Scores (not re-judged)
+## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 06ba6f297e70e37e
+CONTENT-HASH: 5b32c5f709af1321
 
 ## Blocking
 
 ## Polish
-- solutions.md (L1-04, Formula) — the step ends with "From the graph $t$ is also read directly…" after the derived formula, so the graph reading the task asks for comes second — say first that $t$ is read at the intersection, then give $x_\text{A} = x_\text{B}$ as the calculation check that the substitution performs.
+- solutions.md:184 (L2-07) — "because B … is slower at first" is not alone the reason that A is still ahead at 10 s — add "and has not yet caught up at 10 s (A 120 m, B 100 m)".
+- exercises.json:65 (L1-06) — "A meeting can be seen only from a (t,x) graph" is stricter than the solution, which also allows comparing the position functions — "The intersection is a meeting only in a (t,x) graph".
+- solutions.md:29 (L1-03) — "In accelerated motion the average velocity is half of the final velocity" holds for uniform acceleration from rest, as here (C) — add "from rest".
 
 ## Checked
-- Hash 06ba6f297e70e37e at start and end; only solutions.md changed; no answer, tolerance, task or id changed.
-- Captures: none opened; judged from the text and the packet's diff.
-- Uniform-motion meetings (L1-01, L1-02, L1-05, L2-01, L2-02, L2-03, L2-05, L1-07): each now starts from $x = x_0 + vt$, writes both positions, sets $x_\text{A} = x_\text{B}$ and solves symbolically; final forms unchanged.
-- L1-01, L1-04, L2-04: substitutions now put the signed $v_\text{B}$ into $v_\text{A} - v_\text{B}$ ($2.0 - (-3.0)$, $6.0 - (-2.0)$, as L2-03 already did), consistent with the symbolic form; results 4.0, 5.0, 3.75 s unchanged.
-- L2-04: $s = x_\text{B} - x_\text{A}$, $t = (x_{0\text{B}} - s)/(v_\text{A} - v_\text{B}) = 30/8.0 = 3.75\,\text{s}$ right.
-- Accelerated meetings (L3-01, L3-02, L3-03, L2-06, L3-05): $x = x_0 + v_0 t + \tfrac12 at^2$ from rest; quadratics and the chosen roots right (L3-01 smaller root 2.0 s with $x_{0\text{R}} = -8.0\,\text{m}$).
-- L3-02: $s_\text{min} = -x_{0\text{R}} - v^2/(2a)$ re-derived at $t = v/a$; $20 - 16 = 4.0\,\text{m}$, now substituted into the last symbolic form.
-- L2-07: $s = v_\text{A}t - \tfrac12 a_\text{B}t^2$, maximum at $t = v_\text{A}/a_\text{B} = 6.0\,\text{s}$, $s_\text{max} = \tfrac12 t v_\text{A} = 36\,\text{m}$ right.
-- L3-04: relative advance $\tfrac12 at^2$ from $x_\text{c} - x_\text{T}$; unchanged numbers.
-- Paragraph splits (L1-06, L1-08, L2-08, L3-04, L3-05) move no claim; no "higher line means ahead" wording introduced.
+- Scope of this check: only the change since my FAIL (hash 646f9f262a60284f) was read, one sentence in solutions.md, L2-07; git shows no other change to the set.
+- L2-07, the blocking item: fixed. "A is ahead during the whole time of the table" now limits the claim to 0–10 s.
+- Recomputed 12.0·t − ½·2.0·t² for L2-07: 0, 20, 32, 36, 32, 20 m at 0, 2, 4, 6, 8, 10 s; B catches up only at 12 s, outside the table. The distance does decrease from 6 s to 10 s.
+- The changed sentence agrees with the rest of the L2-07 solution, the task text and the answer 36 m at 6.0 s.
+- Not repeated now, from the FAIL report: all 18 numeric answers recomputed; all task texts, options, feedback and solutions read; the L3-04 delta judged right.
+- The figures were then judged from descriptions and code, not looked at as pictures; not looked at now either.
+- The two last Polish items are repeated from the FAIL report; their lines are unchanged.
+- Hash the same at the start and the end.

@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3c1e3f7566fe9163
+CONTENT-HASH: 0a7d339b9d37b522
 
-Delta review of long task 5 a prompt and answer sentence, and teacher.md points (15 p each, 125 total); the rest not re-judged.
+Delta review (23.12.2026) of tolerances (s7 a, s7 d, s8 a, s8 b now show answer fields), the impulse icon, the buffer graph (fy4-9/pysaytys-ilman) and the "difference of the energies" wording; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
 None.
+
 ## Checked
-- s5a-fi-360, s5sol-fi-360: sign instruction, answer with sign, no clipping. teacher.md read in the diff.
+- 360 px captures, theory card (impulse icon: ball touches wall, labels free), s7 and s8 with the new fields (m, m/s, N s, m/s: aligned, not clipped), puskurit graph, aineisto.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

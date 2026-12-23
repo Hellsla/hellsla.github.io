@@ -45,9 +45,9 @@ Pohja kuumenee ja lämmittää ruoan. Lasi on sähköeriste, joten siihen ei syn
 ## fy7-6-L1-06
 **Kysytty:** mitä kuparirenkaassa tapahtuu, kun magneetin N-napa vedetään pois
 **Periaate:** Lenzin lain mukaan induktiovirran kenttä vastustaa vuon muutosta. Vuo tarkoittaa renkaan läpi kulkevan magneettikentän määrää. Kun magneetti menee kauemmas, vuo pienenee. Silloin induktiovirran kenttä yrittää pitää vuon ennallaan. Renkaan keskellä se osoittaa samaan suuntaan kuin magneetin kenttä.
-**Mallivastaus:** Vuo renkaan läpi pienenee. Induktiovirran kenttä yrittää pitää vuon ennallaan, joten renkaan magneetin puoleiselle sivulle syntyy S-napa. S-napa vetää N-napaa puoleensa. Rengas siis vetää magneettia puoleensa ja vastustaa sen loittonemista. Ensimmäinen vaihtoehto (rengas hylkii magneettia) kuvaa lähestyvää magneettia, jolloin vuo kasvaa.
+**Mallivastaus:** Vuo renkaan läpi pienenee. Induktiovirran kenttä yrittää pitää vuon ennallaan, joten renkaan magneetin puoleiselle sivulle syntyy S-napa. S-napa vetää N-napaa puoleensa. Rengas siis vetää magneettia puoleensa ja vastustaa sen loittonemista. Vaihtoehto, jossa induktiovirran kenttä vastustaa magneetin kenttää ja rengas hylkii magneettia, kuvaa lähestyvää magneettia, jolloin vuo kasvaa.
 
-Toinen vaihtoehto on väärä, koska loittonevan magneetin vuo pienenee. Neljäs vaihtoehto on väärä, koska induktio ei tarvitse ferromagneettista ainetta. Se tarvitsee sähköä johtavan suljetun silmukan, ja kupari johtaa sähköä hyvin. Rengas vastustaa magneetin liikettä, joten magneettia liikuttava henkilö tekee työtä. Työ muuttuu renkaan sähköenergiaksi ja sisäenergiaksi.
+Vaihtoehto, jossa vuo kasvaa, on väärä, koska loittonevan magneetin vuo pienenee. Vaihtoehto, jossa virtaa ei synny, on väärä, koska induktio ei tarvitse ferromagneettista ainetta. Se tarvitsee sähköä johtavan suljetun silmukan, ja kupari johtaa sähköä hyvin. Rengas vastustaa magneetin liikettä, joten magneettia liikuttava henkilö tekee työtä. Työ muuttuu renkaan sähköenergiaksi ja sisäenergiaksi.
 
 ## fy7-6-L1-07
 **Kysytty:** miksi magneetti putoaa alumiiniputkessa hitaammin kuin muoviputkessa
@@ -104,7 +104,7 @@ Vaihtoehto, jossa alumiini vetää magneettia, on väärä: alumiini ei ole ferr
 **Muunnokset:** $F = 60\,\text{kN} = 60 \cdot 1000\,\text{N} = 60\,000\,\text{N}$ ja $v = 250\,\text{km/h} = 250 \cdot \dfrac{1000\,\text{m}}{3600\,\text{s}} = 69{,}44\,\text{m/s}$. Lopuksi $1\,\text{MW} = 10^{6}\,\text{W}$.
 **Sijoitus:** $P = 60\,000\,\text{N} \cdot 69{,}44\,\text{m/s} = 4\,166\,667\,\text{W} = 4{,}1667\,\text{MW}$
 **Vastaus:** $4{,}2\,\text{MW}$, kaksi merkitsevää numeroa kuten voimassa $60\,\text{kN}$.
-**Järkevyys:** Teho on suuri, satojen sähkökiukaiden verran. Tämä sopii suurella vauhdilla kulkevan raskaan junan jarruun. Kun junan vauhti pienenee, myös teho pienenee, sillä se on verrannollinen vauhtiin ja pyörrevirtajarrun voimakin pienenee.
+**Järkevyys:** Teho on suuri, satojen sähkökiukaiden verran. Tämä sopii suurella vauhdilla kulkevan raskaan junan jarruun. Kun junan vauhti pienenee, myös teho pienenee: $P = F v$.
 
 ## fy7-6-L2-05
 **Annettu:** magneetin massa $m = 20\,\text{g}$, putken pituus $h = 1{,}00\,\text{m}$, paksuseinäisen putken viisi putoamisaikaa taulukossa, ohutseinäisen putken keskiarvo $4{,}0\,\text{s}$, $g = 9{,}81\,\text{m/s}^2$ (esimerkkiaineisto)
@@ -133,7 +133,7 @@ Magneetti kiihtyisi kohti rengasta, vuon muutos nopeutuisi ja induktiovirta kasv
 **Muunnokset:** Lopuksi $1\,\text{Wb} = 1000\,\text{mWb}$. Yksikkö $1\,\text{V} \cdot \text{s} = 1\,\text{Wb}$.
 **Sijoitus:** Tulot ovat $0{,}40\,\text{s} \cdot 0{,}27\,\text{V} = 0{,}108\,\text{Wb}$, $0{,}25\,\text{s} \cdot 0{,}41\,\text{V} = 0{,}1025\,\text{Wb}$, $0{,}20\,\text{s} \cdot 0{,}53\,\text{V} = 0{,}106\,\text{Wb}$ ja $0{,}10\,\text{s} \cdot 1{,}02\,\text{V} = 0{,}102\,\text{Wb}$. Summa on $0{,}4185\,\text{Wb}$, joten keskiarvo on $0{,}10463\,\text{Wb}$ ja $\Delta\Phi = \dfrac{0{,}10463\,\text{Wb}}{300} = 3{,}488 \cdot 10^{-4}\,\text{Wb} = 0{,}3488\,\text{mWb}$
 **Vastaus:** $0{,}35\,\text{mWb}$, kaksi merkitsevää numeroa kuten jännitteissä. Kohta c): tulo $e \cdot \Delta t$ on lähes sama kaikilla nopeuksilla, joten $e = \dfrac{N \Delta\Phi}{\Delta t}$. Jännite on siis kääntäen verrannollinen aikaan.
-**Järkevyys:** Tulo $e \cdot \Delta t$ on jokaisessa mittauksessa noin $0{,}10\,\text{Wb}$ (välillä $0{,}102\ldots0{,}108\,\text{Wb}$). Aika $\Delta t$ muuttuu nelinkertaiseksi ($0{,}40\,\text{s}$ ja $0{,}10\,\text{s}$), ja jännite kasvaa vastaavasti noin nelinkertaiseksi ($0{,}27\,\text{V}$ ja $1{,}02\,\text{V}$). Kun tulo on vakio, $e = \dfrac{\text{vakio}}{\Delta t}$. Jännite on siis kääntäen verrannollinen aikaan. Nopeampi työntö synnyttää suuremman jännitteen.
+**Järkevyys:** Tulo $e \cdot \Delta t$ on jokaisessa mittauksessa noin $0{,}10\,\text{Wb}$ (välillä $0{,}102\ldots0{,}108\,\text{Wb}$). Aika $\Delta t$ lyhenee neljäsosaan ($0{,}40\,\text{s}$:sta $0{,}10\,\text{s}$:iin), ja jännite kasvaa vastaavasti noin nelinkertaiseksi ($0{,}27\,\text{V}$ ja $1{,}02\,\text{V}$). Kun tulo on vakio, $e = \dfrac{\text{vakio}}{\Delta t}$. Jännite on siis kääntäen verrannollinen aikaan. Nopeampi työntö synnyttää suuremman jännitteen.
 
 ## fy7-6-L3-01
 **Annettu:** magneetin massa $m = 20\,\text{g}$, putken pituus $h = 1{,}00\,\text{m}$, pudotuksia $n = 50$, vauhti lopussa $v = 0{,}15\,\text{m/s}$, putken massa $m_\text{p} = 0{,}35\,\text{kg}$, kuparin ominaislämpökapasiteetti $c = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $g = 9{,}81\,\text{m/s}^2$
@@ -180,7 +180,7 @@ Kuvaajan kaarevuus ja mittausarvojen pyöristys tekevät siitä hieman suuremman
 **Kysytty:** teho $P$ wateissa, kun $d = 0{,}35\,\text{mm}$ (lisäksi riippuvuus $P(d)$ ja vertailu paksumpaan levyyn)
 **Periaate:** Jos teho on verrannollinen paksuuden neliöön, suhde $P : d^2$ on vakio $k$. Uusi teho on silloin $P = k d^2$. Fysikaalinen syy on tämä: muuttuva vuo synnyttää levyyn pyörrevirtoja. Lenzin lain mukaan ne vastustavat muutosta ja muuttavat sähköenergiaa sisäenergiaksi.
 
-Levyn paksuus rajaa virtasilmukan kokoa. Ohuessa levyssä silmukan pinta-ala on pieni, joten vuon muutos ja induktiojännite ovat pieniä. Kun resistanssi pysyy samana, teho kasvaa jännitteen neliönä. Ohut levy vähentää siksi häviötä paljon.
+Levyn paksuus rajaa virtasilmukan kokoa. Ohuessa levyssä silmukan pinta-ala on pieni, joten vuon muutos ja induktiojännite ovat pieniä. Sydämen tilavuus ja raudan resistiivisyys pysyvät samoina. Siksi teho on verrannollinen levyyn indusoituvan sähkökentän neliöön. Kenttä on verrannollinen levyn paksuuteen, joten teho on verrannollinen paksuuden neliöön. Ohut levy vähentää siksi häviötä paljon.
 **Kaava:** $P = k d^2$, josta $k = \dfrac{P}{d^2}$
 **Muunnokset:** Ei tarvita: $k$ saadaan yksikössä $\tfrac{\text{W}}{\text{mm}^2}$.
 **Sijoitus:** Suhteet ovat $\dfrac{1{,}21}{1{,}00^2} = 1{,}21$, $\dfrac{0{,}76}{0{,}80^2} = 1{,}19$, $\dfrac{0{,}31}{0{,}50^2} = 1{,}24$ ja $\dfrac{0{,}073}{0{,}25^2} = 1{,}17$ yksikössä $\tfrac{\text{W}}{\text{mm}^2}$. Summa on $4{,}805\,\tfrac{\text{W}}{\text{mm}^2}$, joten $k = 1{,}201\,\tfrac{\text{W}}{\text{mm}^2}$ ja $P = 1{,}201\,\tfrac{\text{W}}{\text{mm}^2} \cdot (0{,}35\,\text{mm})^2 = 0{,}147\,\text{W}$

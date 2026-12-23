@@ -77,7 +77,7 @@ fy8-6	333	h \approx ek	h \approx ek
 fy8-6	424	h = ek = \frac{e\,(U_2 - U_1)}{f_2 - f_1}	h = ek = \frac{e\,(U_2 - U_1)}{f_2 - f_1}					
 fy8-6	435	h = \frac{e\,(U_2 - U_1)}{f_2 - f_1}	h = \frac{e\,(U_2 - U_1)}{f_2 - f_1}					
 fy8-6	435	= \frac{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1{,}22\,\text{V}}{3{,}00 \cdot 10^{14}\,\tfrac{1}{\text{s}}}	= \frac{1.602 \cdot 10^{-19}\,\text{C} \cdot 1.22\,\text{V}}{3.00 \cdot 10^{14}\,\tfrac{1}{\text{s}}}					
-fy8-6	435	= 6{,}515 \cdot 10^{-34}\,\text{J}\,\text{s}	= 6.515 \cdot 10^{-34}\,\text{J}\,\text{s}					
+fy8-6	435	= 6{,}5148 \cdot 10^{-34}\,\text{J}\,\text{s}	= 6.5148 \cdot 10^{-34}\,\text{J}\,\text{s}					
 fy8-7	204	hf = E_2 - E_1	hf = E_2 - E_1					
 fy8-7	204	\lambda = \frac{hc}{E_2 - E_1}	\lambda = \frac{hc}{E_2 - E_1}					
 fy8-7	213	P = \frac{N}{t} \cdot hf	P = \frac{N}{t} \cdot hf					

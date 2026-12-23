@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 98a3c515ae84860f
-SCOPE: delta added-exercise from 45fdfdfb9c1b9d20 base 16be6589b711
+CONTENT-HASH: 552f926b55ec4a1c
+
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy5-6-L1-12 — the second chain uses $g$ for the field strength then $F = mg$; fine, but the estimate line "7·6·7 : 16" is dense; consider a short aligned chain.
 
 ## Checked
-- Opened fy5-6 open-exercises-1280-12 and -13 (6-12 task, feedback, full solution). Chains aligned, first row starts with the quantity, all numbers with LaTeX units, no overflow.
+- Delta review, current en preview at 390 px: both exercise figures; opened 6-6 (89 % feedback), 6-23, 6-25 tasks and solutions: maths and units render, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

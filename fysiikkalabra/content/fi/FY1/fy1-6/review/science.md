@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: af26a451bcee56c7
+CONTENT-HASH: 1fc63bf34ab66ad1
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:43 — the text never says that the Moon has no atmosphere, the link that answers the Miksi question. — Add "Kuussa ei ole ilmakehää, joten ilmanvastusta ei ole".
-- assets/sims/fy1/fy1-6/sim.js:127 — in vacuum at 4 s the velocity arrow (55 px) starts at the ball (y = 340) and ends about 35 px below the ground line (y = 360). — Shorten the arrow scale.
-- inquiry.json:357 — "en mittauksia" should be "eivät mittauksia".
+- inquiry.json:359: "Kokeiden 1 ja 2 luvut ovat simulaation mallin arvoja" can be read as if experiment 3's were not.
+- lesson.md:55, 60, 188 and inquiry.json:552: what matters is a large area relative to the mass.
+- inquiry.json:321: the data text does not say that air resistance is negligible for the steel ball.
+- lesson.md:5: the hero picture (and its aria-label) still shows the hammer and the feather at the same height, so it still gives the result before the predictions.
 
 ## Checked
-- Round 1 blocker (same-fall) is fixed: measured tips are 199,0 and 198,6 units at 1 s, 382,8 and 382,4 at 2 s, all on the dashed line; arrows equally long, 1 : 2 between the moments. The aria-label is now true.
-- Every number recomputed with my own formulas: exp-1 9,81; siirto 11,1; check-2 3,058 s; example 14,715 m/s = 52,97 km/h; exit ticket 4,86, 29,4 and 6,06; retrieval 1,08 m/s; listed mistake values. All agree with the texts.
-- Example data: least squares through the origin 9,78 m/s², drawn line 9,81, largest deviation 0,044 m/s.
-- Air model: own numerical integration gives 10,5, 27,5 and 37,5 m/s (0,1, 1 and 10 kg, 4 s), as in the sim and the model answer.
-- Simulation run in the browser at the values of experiments 1–3: simState gives vA and vB as the texts say; each setup isolates its varied parameter.
-- Choices: exactly one correct option each; distractors and feedback are right.
-- free-fall and vt-graph: positions, gaps, arrows, points and slope triangle to scale.
-- Hero, strobe photo and check-1 option graphs agree with their captions and texts.
-- Conditions of v = gt (no air, from rest) and Δv = gΔt are stated where used; the drag claim has its size and speed condition; scope stays in FY1.
+- This is a delta review, not a new full review. It judges only the diff since version 1ee3a2b5937c7010 (PASS), which rests on the full audit in audit-science.md. No page was built and no captures were viewed.
+- lesson.md:3, opening question: no false presupposition; the lesson answers both parts (equal acceleration without air resistance, line 43; air resistance on the feather, lines 55 and 60).
+- inquiry.json:18, hook: the Apollo 15 facts kept are right (1971, Scott, hammer, falcon feather, released together). The home result is right for a fall in air. The hook question is unchanged and is now open.
+- What relied on the removed sentence still holds: the feedback at inquiry.json:231 names the Moon drop as evidence, and the prompt at line 376 and the model answer at line 552 state the equal fall themselves.
+- The recap task after the hook still agrees: 1.4 m : 1.3 s = 1.1 m/s, and a fall of 1.4 m at 1.62 m/s² takes 1.31 s.
+- Everything else, and the other polish items, stands as in the previous report.

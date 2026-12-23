@@ -5,7 +5,7 @@
 **Kaava:** $I_1 = \tfrac{1}{2} I_0$
 **Muunnokset:** Ei tarvita: intensiteetti pysyy yksikössä $\text{W/m}^2$.
 **Sijoitus:** $I_1 = \tfrac{1}{2} \cdot 640\,\text{W/m}^2 = 320\,\text{W/m}^2$
-**Vastaus:** $320\,\text{W/m}^2$, kaksi tai kolme merkitsevää numeroa kuten intensiteetissä $640\,\text{W/m}^2$.
+**Vastaus:** $320\,\text{W/m}^2$, kolme merkitsevää numeroa kuten intensiteetissä $640\,\text{W/m}^2$.
 **Järkevyys:** Läpi tullut valo on polarisoitunutta, ja sen intensiteetti on pienempi kuin tulevan valon. Todellinen kalvo päästäisi läpi hieman vähemmän, koska se absorboi vähän myös läpäisysuuntaista valoa.
 
 ## fy7-15-L1-02
@@ -211,6 +211,9 @@ Opiskelijan kulma on $90^\circ - 53{,}67^\circ = 36{,}33^\circ$ eli taitekulma e
 **Muunnokset:** Ei tarvita: kulmat ovat asteina ja osuus muunnetaan prosenteiksi kertomalla luvulla $100$.
 **Sijoitus:** $$\begin{aligned} &I_3 \\ &= \tfrac{1}{2} \cdot 960\,\text{W/m}^2 \cdot \cos^2 45^\circ \cdot \sin^2 45^\circ \\ &= 480\,\text{W/m}^2 \cdot 0{,}500 \cdot 0{,}500 \\ &= 120\,\text{W/m}^2 \end{aligned}$$ ja $\dfrac{I_3}{I_0} = \dfrac{120\,\text{W/m}^2}{960\,\text{W/m}^2} = 0{,}125 = 12{,}5\,\%$
 **Vastaus:** $12{,}5\,\%$ eli $120\,\text{W/m}^2$. Tulos on tarkka, koska ihanteellisesta mallista seuraa täsmälleen $\tfrac{1}{8} = 0{,}125$. Intensiteetti on suurin kulmalla $45^\circ$. Kulmilla $15^\circ$ ja $75^\circ$ lauseke antaa saman arvon $30\,\text{W/m}^2$, koska $\sin 2\theta$ on sama kulmilla $\theta$ ja $90^\circ - \theta$.
+
+<svg data-fig="fy7-15/polarisaattorit-ratkaisu"></svg>
+
 **Järkevyys:** Taulukon suurin lukema $114\,\text{W/m}^2$ on lähellä laskettua $120\,\text{W/m}^2$, ja kulmalla $15^\circ$ laskettu $30\,\text{W/m}^2$ vastaa taulukon lukemaa $32\,\text{W/m}^2$. Lukemat poikkeavat lasketuista muutaman $\text{W/m}^2$ molempiin suuntiin (kulmalla $60^\circ$ lukema $93\,\text{W/m}^2$ on yli lasketun $90\,\text{W/m}^2$), mikä on mittausepävarmuutta. Osuus $12{,}5\,\%$ on alle ensimmäisen polarisaattorin päästämän $50\,\%$, kuten pitää.
 **Mallivastaus (kohta c):** Ensimmäisen jälkeen valo on polarisoitunutta kohtisuoraan viimeisen läpäisysuuntaan nähden, joten viimeinen sulkisi sen. Keskimmäinen päästää läpi vain oman läpäisysuuntansa suuntaisen komponentin, joten sen jälkeen valo on polarisoitunutta sen suuntaan. Silloin valolla on komponentti myös viimeisen läpäisysuunnassa, ja osa pääsee läpi. Polarisaattori ei vain vaimenna valoa: läpi tulleen valon polarisaatiosuunta on aina polarisaattorin läpäisysuunta, ja osa valosta absorboituu.
 
@@ -256,8 +259,8 @@ Kun kallistus on yli $33{,}2^\circ$, tavallinen lasi olisi parempi. Polarisoimat
 **Kaava:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{t} \\ \cos^2\theta &= \frac{E - E_\text{t}}{E_0} \\ \theta &= \cos^{-1}\sqrt{\frac{E - E_\text{t}}{E_0}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: kaikki lukemat ovat luksiyksikössä, ja $\cos^2\theta$ on yksikötön luku.
 **Sijoitus:** $\cos^2\theta = \dfrac{200\,\text{lx} - 15\,\text{lx}}{360\,\text{lx}} = 0{,}514$ ja $\theta = \cos^{-1}\sqrt{0{,}514} = \cos^{-1} 0{,}717 = 44{,}2^\circ$
-**Vastaus:** $44^\circ$, kaksi merkitsevää numeroa kuvaajan lukutarkkuuden mukaan. Hyvä vastaus on $43\text{–}46^\circ$.
-**Järkevyys:** Lukema $200\,\text{lx}$ on lähellä väliä, jonka keskikohta $195\,\text{lx}$ vastaa kulmaa $45^\circ$ ($\cos^2 45^\circ = 0{,}50$), joten kulman pitää olla hieman alle $45^\circ$. Tarkistus: $360\,\text{lx} \cdot \cos^2 44{,}2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0{,}514 + 15\,\text{lx} = 200\,\text{lx}$.
+**Vastaus:** $44^\circ$, kaksi merkitsevää numeroa kuvaajan lukutarkkuuden mukaan. Hyvä vastaus on $43\text{–}45^\circ$.
+**Järkevyys:** Lukema $200\,\text{lx}$ on lähellä lukemavälin keskikohtaa $195\,\text{lx}$, joka vastaa kulmaa $45^\circ$ ($\cos^2 45^\circ = 0{,}50$), joten kulman pitää olla hieman alle $45^\circ$. Tarkistus: $360\,\text{lx} \cdot \cos^2 44{,}2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0{,}514 + 15\,\text{lx} = 200\,\text{lx}$.
 
 ## fy7-15-L2-09
 **Kysytty:** miksi polarisaatiosuotimen asento vaikuttaa ikkunalasin heijastukseen mutta ei juuri ikkunan takana oleviin tavaroihin, ja miksi heijastus kirkastuu neljänneskierroksen jälkeen

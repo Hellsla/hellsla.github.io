@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: c8437a8e3387cbf1
+CONTENT-HASH: dcaea8bd5161ffe0
+
 ## Blocking
+None.
 
 ## Polish
-- solutions.md fy4-k7 c) Annettu gives $a = 600\,\text{m/s}^2$, Sijoitus uses $603\,\text{m/s}^2$; give $603$ in Annettu (carried over).
-- solutions.md fy4-k7 d) Kaava: $F$ in "$W = -Fs$ … $F = ma$" is the total stopping force, while in c) $F$ is the helmet's force ($F - G = ma$); write $\Sigma F$ here (carried over).
-- solutions.md fy4-k4 a): Periaate names the mekaniikan energiaperiaate and Kaava the työperiaate. Both hold here, but one name would be cleaner (carried over).
-- solutions.md fy4-k7 c) Järkevyys "noin $60$ kertaa": $3063/49{,}1 \approx 62$. Fine as "noin" (C).
+- solutions.md:394 (k6 c) — "kahden lähes yhtä suuren luvun erotus": the numbers are 447 and 275, not almost equal. Part e and the rubric say "two large numbers"; use that here too. The rounding to two figures is right.
+- solutions.md:416 (k6 e) — the task asks which method is worth improving, the answer says "Kumpaakin voi parantaa". Name one with its reason, for example the video, whose uncertainty (14 %) is the known one.
+- solutions.md:467 (k7 d) — F in the work principle is the net force; in part c F is the helmet's force. Say so, or write ΣF.
 
 ## Checked
-- Delta check (task 88.4b, B 535) on hash c8437a8e3387cbf1. The only change since hash b565685129de9eed is one number in solutions.md fy4-k6 b), Mallivastaus: "noin hetkestä $0{,}33\,\text{s}$ alkaen" is now $0{,}34\,\text{s}$ (`git diff` shows this one line; tasks.json is unchanged).
-- The new value is right: between $1100\,\text{N}$ at $0{,}30\,\text{s}$ and $600\,\text{N}$ at $0{,}35\,\text{s}$ the straight line crosses $687\,\text{N}$ at $0{,}341\,\text{s}$, and the smooth curve drawn in the figure crosses the weight line at about $0{,}342\,\text{s}$. The LaTeX, decimal comma and unit are correct.
-- Nothing else in the exam gives this crossing time: the task text, the rubric, the figure's aria-label and parts c)–e) agree with the change, and no answer depends on it. `practice.py check FY4/koe` is OK.
-- The points below are from the earlier full review and were not recomputed in this delta check; the change does not touch them.
-- Earlier full review, round 2 on hash b565685129de9eed. Since my last PASS (6e3dceaaae) the exam text has changed in only two places: the k3 model FBD became a webp image with the same labels, and the k6 e) frame times are now $0{,}523$/$0{,}457\,\text{s}$ (my earlier polish item). tasks.json, answers.py and figures.py did not change.
-- I recomputed every number in one script with my own formulas, and all of them match: k1 f $120/196/392\,\text{N}$; k1 h $I = 6{,}0\,\text{N·s}$, $v = 14\,\text{m/s}$ (the distractors $28$, $14\,000$ and $2{,}6$ each come from the error named in the solution); k1 i $67/44/33\,\%$; k2 $a = 0{,}95$ (also $0{,}9517$ from a fit through the origin), $s = 76\,\text{m}$ (trapezoids on the raw data give $76{,}2$), $\Sigma F = 30{,}4\,\text{kN}$; k3 $3{,}92$, $5{,}0$, $2{,}94\,\text{m/s}^2$; k4 $\mu = 0{,}249$ with range $0{,}234$–$0{,}265$, and the relative uncertainties $2\,\%$ (speed) and $2{,}2\,\%$ (distance); k5 $0{,}60\,\text{m/s}$, $16{,}2\,\text{kJ}$, $27\,\text{kN}$ (the same from A's side); k6 $m = 70{,}0\,\text{kg}$, area $447{,}2\,\text{N·s}$, net $172{,}4\,\text{N·s}$, $v = 2{,}46\,\text{m/s}$ (Simpson's rule gives $2{,}52$, inside the tolerance), $h = 0{,}309$ / $0{,}294\,\text{m}$ with range $0{,}256$–$0{,}336\,\text{m}$, a $4{,}7\,\%$ difference, and a $1\,\%$ area error giving $2{,}6\,\%$ in $v$; k7 $5{,}42\,\text{m/s}$, $603\,\text{m/s}^2$, $3063\,\text{N}$; the half-sine area gives $5{,}44\,\text{m/s}$ and the stopping distance $2{,}44\,\text{cm}$, consistent with $2{,}4\,\text{cm}$; then $a_1 = 613$, $a_2 = 1472$, peak $2280\,\text{m/s}^2$ ($\pi/2$ scaling gives $2311$), margin $6{,}9\,\%$, and the $25\,\text{km/h}$ energy ratio is $1{,}64$.
-- Osa 1: each item has exactly one correct option, and each distractor's reasoning is right (Newton's 3rd law pair, $N < G$ when decelerating upward, friction is static friction rather than its maximum, $v \propto \sqrt{h}$, an airbag lowers the average force and not the impulse).
-- Figures (fig-1, 2, 3, 7 captures): the $(t,v)$ options A–D; FBD A is right and B, C, D each carry exactly their one stated error (invented $\overline{F}$, friction up the slope, vertical $\overline{N}$); the impulse triangle peaks at $1500\,\text{N}$ at $4\,\text{ms}$ and ends at $8\,\text{ms}$; the half-sine peaks at $950$ at $4{,}5\,\text{ms}$ and ends at $9{,}0\,\text{ms}$. All agree with the text.
-- Physics wording: "sisäenergiaksi" is used, never "lämmöksi"; lepokitka/lähtökitka/liukukitka are used correctly; the k3 FBD has static friction forward and no motive force; every model states its conditions (no air resistance, a symmetric flight, unchanged pulse shape, $\mu$ independent of $N$).
-- Scope: everything is within FY4's central contents. Each rubric part's points add up to its total, and the exam totals 70 p.
-- The hash was b565685129de9eed at the start and at the end of that full review, and c8437a8e3387cbf1 at the start and at the end of this delta check.
+- Read in full, not only the diff: every task, option, rubric and solution in this language, at this hash.
+- The previous Blocking item (k7 b) is fixed: "iskun alussa ja lopussa vaahtomuovin voima ja siksi kiihtyvyys ovat kuvaajan mukaan pieniä". The cause is now the force, as in the rubric and k1 b.
+- Own script, all calculated answers agree: k2 0.95 m/s², 76 m, 30.4 kN; k3 3.92, 5.0, 2.94 m/s², distances 22.5 and 28.7 m; k4 0.249 (0.234–0.265), one at a time 0.010 and 0.005–0.006; k5 0.60 m/s, 16.2 kJ, 27 kN (same from wagon A); k6 70.0 kg, 2.46 m/s, 0.309 m, 0.294 m (0.256–0.336); k7 5.42 m/s, 603 m/s², 3063 N, 2280 m/s² (other accepted routes 2311–2319), margin 6.9 %, energy ratio 1.64.
+- k7 data are consistent: the half sine gives 5.44 m/s and a compression of 2.44 cm.
+- Osa 1: one correct option in each item; the reasons for the distractors are right.
+- Points: 20 + 60 + 40 = 120 offered, 70 maximum; criteria sum to every part. Invented data are marked as invented.
+- Force diagrams, pictures opened: k1 e A is right and B–D have one error each; k3 has N = G and friction 0.26 G. The other graphs were judged from the code and coordinates, not from a render; the built page was not opened.
+- Scope: FY4 only. practice.py check OK. Hash the same at the start and the end.

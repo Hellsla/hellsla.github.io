@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bcaa8360645c2cc7
+CONTENT-HASH: 2afbeee1b74a6af9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review: one Reasonableness step changed (the protactinium-234m fit); earlier checks stand.
-- "After subtracting the background" is the right operation: 380 - 5 = 375, half of it 188; 211 - 5 = 206 at 60 s and 165 - 5 = 160 at 80 s, so the half falls at about 67-68 s by interpolation.
-- T½ = ln 2 / 0.01013 = 68.43 s recomputed; 68.4 s differs from 69.5 s by 1.6 %.
-- The brackets moved out of the formulas change no number.
+- Delta review. Read: the diff, the previous report, the start of the theory (random decay of one nucleus, regular behaviour of a large group), and a search for the removed value. The rest of the lesson was not read again.
+- Hook number recomputed with a half-life of 6.01 h: 740 MBq falls to 370.4 MBq in 6 h, so "about 370 MBq" is right.
+- The removed value 185 MBq is not used in the text of lesson.md, inquiry.json or the exit ticket.
+- "Decrease so regularly" is true for a preparation with a large number of nuclei. The theory gives the condition (in a small group chance shows), and the reflection asks about ten nuclei.
+- The changed sentences say the same as the Finnish ones; the reflection prompt repeats the new question.
+- No screenshot opened: no figure is in the diff.
+- Hash the same at the start and the end.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 15e0937e99c4fcb5
+CONTENT-HASH: 93fef00823f88b99
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] ATLAS photo at 390 px — the portrait picture is only about 115 px wide and left-aligned (not new) — centre it or let it be larger.
+(none)
 
 ## Checked
-- Batch delta review: changed passages captured at 390 px from the built fi-easy page (details and choices opened; scratchpad snip-les15-fi-easy); no KaTeX errors, page width 390.
-- fig-1…fig-7 and both detector photos at 390 px.
+- Delta: redrawn hero and "skaalat" (same drawings as fi, which were captured at 360 and 1280 px; hero webp opened) against the plain-language alt texts: they agree.
+- Pion-decay transfer task opening on the fi-easy page at 1280 px (t-0-1280): short sentences, reaction renders; rest of the text judged from inquiry.json.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

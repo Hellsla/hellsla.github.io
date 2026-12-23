@@ -37,5 +37,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-jaksonaika": "Jaksonaika $T$ on yhden jakson kesto. Taajuus on $f = \\tfrac{1}{T}$.",
+    "card:fy5-hooken-laki": "Harmoninen voima $F = -kx$ osoittaa kohti tasapainoasemaa.",
+    "card:fy5-jousen-potentiaalienergia": "Venytetyn tai puristetun jousen potentiaalienergia on $\\tfrac{1}{2}kx^2$.",
+    "card:fy4-mekaaninen-energia": "Kun kitkaa ja ilmanvastusta ei ole, summa $\\tfrac{1}{2}mv^2 + E_\\text{p}$ pysyy samana.",
+    "card:fy4-voimakomponentti": "Sinin avulla saat painosta $mg$ sen osan, joka on radan suuntainen."
+  }
 }

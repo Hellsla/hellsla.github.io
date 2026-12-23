@@ -37,7 +37,7 @@
         },
         {
           "text": "The electron of a hydrogen atom absorbs a photon whenever its energy is enough for ionisation.",
-          "feedback": "An ionising photon can have any energy, so it would not produce narrow lines. The lines come from transitions from one energy level to another: the energy of the photon must be exactly the difference between the levels (chapter *Spectra reveal the energy levels of atoms*)."
+          "feedback": "An ionising photon can have any large enough energy, so it would not produce narrow lines. The lines come from transitions from one energy level to another: the energy of the photon must be exactly the difference between the levels (chapter *Spectra reveal the energy levels of atoms*)."
         },
         {
           "text": "The colour of hydrogen gas determines which wavelengths are missing from the spectrum of the light.",

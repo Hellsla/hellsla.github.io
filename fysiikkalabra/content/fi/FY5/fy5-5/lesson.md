@@ -59,7 +59,7 @@ Etäisyys Maan keskipisteestä eli Maan säde, noin $6378\,\text{km}$. Etäisyys
 
 Etäisyys on kaavassa toisessa potenssissa. Kun etäisyys kaksinkertaistuu, voima pienenee neljäsosaan, ja kun etäisyys kolminkertaistuu, yhdeksäsosaan. Kun taas toinen massa kaksinkertaistuu, myös voima kaksinkertaistuu. Gravitaatiovoima pienenee etäisyyden kasvaessa nopeasti, mutta se ei koskaan muutu tarkalleen nollaksi. Kuvaaja näyttää voiman, kun kummankin kappaleen massa on $10\,\text{t}$.
 
-<svg data-fig="kuvaaja" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: vaaka-akselilla kappaleiden keskipisteiden etäisyys r metreinä nollasta kymmeneen, pystyakselilla gravitaatiovoima F mikronewtoneina nollasta 1800:aan, kun kummankin kappaleen massa on 10 tonnia. Laskevan käyrän pisteet ovat r = 2 m, F = 1670 µN; r = 4 m, F = 417 µN; r = 6 m, F = 185 µN; r = 8 m, F = 104 µN ja r = 10 m, F = 66,7 µN. Katkoviivat näyttävät, että kun etäisyys kaksinkertaistuu kahdesta neljään metriin, voima pienenee neljäsosaan." style="max-width:100%;font-size:24px">
+<svg data-fig="kuvaaja" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: vaaka-akselilla kappaleiden keskipisteiden etäisyys r metreinä nollasta kymmeneen, pystyakselilla gravitaatiovoima F mikronewtoneina nollasta 1800:aan, kun kummankin kappaleen massa on 10 tonnia. Laskevan käyrän pisteet ovat r = 2 m, F = 1670 µN; r = 4 m, F = 417 µN; r = 6 m, F = 185 µN; r = 8 m, F noin 100 µN ja r = 10 m, F = 66,7 µN. Katkoviivat näyttävät, että kun etäisyys kaksinkertaistuu kahdesta neljään metriin, voima pienenee neljäsosaan." style="max-width:100%;font-size:24px">
   <line x1="173" y1="306" x2="173" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="249.5" y1="306" x2="249.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="326.5" y1="306" x2="326.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -110,7 +110,7 @@ Etäisyys on kaavassa toisessa potenssissa. Kun etäisyys kaksinkertaistuu, voim
 ```pysahdy
 Kuvaajan mukaan voima on $417\,\mu\text{N}$, kun etäisyys on $4\,\text{m}$. Mikä se on, kun etäisyys on $8\,\text{m}$?
 ---
-Etäisyys kaksinkertaistuu, joten voima pienenee neljäsosaan: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. Sama arvo luetaan kuvaajasta.
+Etäisyys kaksinkertaistuu, joten voima pienenee neljäsosaan: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. Kuvaajasta luetaan noin $100\,\mu\text{N}$.
 ```
 
 ## Painovoima ja gravitaatiokenttä
@@ -136,7 +136,7 @@ missä $M$ on kentän synnyttävän kappaleen massa (kg) ja $r$ etäisyys sen ke
 </svg>
 
 ### Kenttä eri taivaankappaleilla
-Taulukon kentän voimakkuudet on laskettu kaavasta $g = \gamma \tfrac{M}{R^2}$ NASAn planeettataulukon (Planetary Fact Sheet) massoista ja päiväntasaajan säteistä. Maan arvo $9{,}80\,\text{m/s}^2$ on laskettu ilman Maan pyörimisen vaikutusta; mitattu arvo on hieman erilainen, ja tämän kirjan tehtävissä käytetään arvoa $9{,}81\,\text{m/s}^2$. Kappaleen massa on sama kaikkialla, mutta sen paino riippuu siitä, minkä taivaankappaleen kentässä se on.
+Taulukon kentän voimakkuudet on laskettu kaavasta $g = \gamma \tfrac{M}{R^2}$ NASAn planeettataulukon (Planetary Fact Sheet) massoista ja päiväntasaajan säteistä. Laskussa on käytetty tarkempia massoja kuin taulukossa, joten viimeinen numero voi poiketa omasta laskustasi. Maan arvo $9{,}80\,\text{m/s}^2$ on laskettu ilman Maan pyörimisen vaikutusta; mitattu arvo on hieman erilainen, ja tämän kirjan tehtävissä käytetään arvoa $9{,}81\,\text{m/s}^2$. Kappaleen massa on sama kaikkialla, mutta sen paino riippuu siitä, minkä taivaankappaleen kentässä se on.
 
 | Kappale | massa $M$ (kg) | säde $R$ (km) | $g$ ($\text{m/s}^2$) |
 |---|---|---|---|
@@ -164,7 +164,7 @@ Maan pinnalla mitattu putoamiskiihtyvyys vaihtelee välillä $9{,}78\text{–}9{
 ## Gravitaatio maailmankaikkeudessa
 Gravitaatio on perusvuorovaikutuksista heikoin, mutta suurissa mittakaavoissa se on ratkaiseva. Sähköiset voimat ovat paljon voimakkaampia, mutta positiiviset ja negatiiviset varaukset kumoavat toistensa vaikutukset, joten suuret kappaleet ovat lähes sähköisesti neutraaleja. Gravitaatio taas on aina vetävä: jokainen massa lisää vetoa, eikä mikään kumoa sitä. Lisäksi gravitaation vaikutus ulottuu kauas, koska $\tfrac{1}{r^2}$ pienenee mutta ei koskaan muutu nollaksi.
 
-<svg data-fig="rakenteet" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva kolmessa vaiheessa vasemmalta oikealle, ei mittakaavassa. Ensin lähes tasainen kaasu- ja pölypilvi, jossa on hieman tiheämpi kohta. Sitten tiheämmät kohdat ovat kasvaneet, ja nuolet näyttävät ympäröivän aineen virtaavan niitä kohti. Lopuksi tiheimpään kohtaan on syntynyt tähti, jonka ympärillä kiertää litteä kiekko ja pieniä planeettoja. Vaiheiden välillä on aikaa kuvaavat nuolet." style="max-width:100%;font-size:24px">
+<svg data-fig="rakenteet" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva kolmessa vaiheessa vasemmalta oikealle, ei mittakaavassa. Ensin lähes tasainen kaasupilvi, jossa on hieman tiheämpi kohta. Sitten tiheämmät kohdat ovat kasvaneet, ja nuolet näyttävät ympäröivän aineen virtaavan niitä kohti. Lopuksi tiheimpään kohtaan on syntynyt tähti, jonka ympärillä kiertää litteä kiekko ja pieniä planeettoja. Vaiheiden välillä on aikaa kuvaavat nuolet." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-5-rakenteet.webp" x="0" y="1.2" width="600" height="340" preserveAspectRatio="none"/>
   <foreignObject x="33.5" y="275.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kaasupilvi}$</div></foreignObject>
   <foreignObject x="233.5" y="275.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{tihentymiä}$</div></foreignObject>
@@ -217,7 +217,7 @@ F = \gamma \frac{M m}{r^2}
 
 <!-- vaihe -->
 
-**Järkevyys.** Pyöristetyillä luvuilla $7 \cdot 10^{-11} \cdot \tfrac{6 \cdot 10^{24} \cdot 7 \cdot 10^{22}}{(4 \cdot 10^{8})^2}\,\text{N} \approx 1{,}8 \cdot 10^{20}\,\text{N}$, joten suuruusluokka on oikea. Voima on valtava, mutta Kuun kiihtyvyys on silti vain $a = \tfrac{F}{m} \approx 2{,}7 \cdot 10^{-3}\,\text{m/s}^2$, koska Kuun massa on suuri.
+**Järkevyys.** Pyöristetyillä luvuilla $7 \cdot 10^{-11} \cdot \tfrac{6 \cdot 10^{24} \cdot 7 \cdot 10^{22}}{(4 \cdot 10^{8})^2}\,\text{N} \approx 1{,}8 \cdot 10^{20}\,\text{N}$, joten suuruusluokka on oikea. Voima on valtava, mutta Kuun kiihtyvyys on silti vain $a = \tfrac{F}{m} = \gamma \tfrac{M}{r^2} \approx 2{,}7 \cdot 10^{-3}\,\text{m/s}^2$, koska Kuu on kaukana Maasta. Kuun oma massa supistuu pois.
 
 ## Yleinen virhekäsitys
 ”Maa vetää Kuuta voimakkaammin kuin Kuu Maata, koska Maa on paljon suurempi.” Gravitaatio on vuorovaikutus, joten Newtonin kolmannen lain mukaan voimat ovat aina yhtä suuret ja vastakkaissuuntaiset. Massojen ero näkyy kiihtyvyyksissä: sama voima kiihdyttää kevyempää kappaletta enemmän. Toinen yleinen käsitys on, että gravitaatio loppuu ilmakehän yläpuolella. Se kuitenkin vain heikkenee etäisyyden kasvaessa: esimerkiksi $300\,\text{km}$:n korkeudella kentän voimakkuus on vielä noin $8{,}9\,\text{m/s}^2$.

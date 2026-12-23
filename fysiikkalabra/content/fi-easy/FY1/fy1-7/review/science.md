@@ -1,9 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c38558cd59c4c7e7
+CONTENT-HASH: 87fbc103f4f00f1e
 
 ## Blocking
 
 ## Polish
+- inquiry.json (glass-and-liquid question, correct option) — "ei ole suoraan verrannollinen" no longer says to what — add "tilavuuteen".
 
 ## Checked
-batch delta review: solution of the unknown-metal task recomputed from its table: line through the origin fitted to five points 8,966 → 8,97 g/cm³ (new text right; a free fit gives 8,962), two-point slope 179,2 g / 20,0 cm³ = 8,96 g/cm³, single row 8,97 g/cm³; the answer 8,96 and the copper conclusion are unchanged. Ennuste 2 option figures checked from the figures.py data and alt texts, not from a render: slopes 81/30 = 2,70 and 315/40 = 7,88 g/cm³, swapped in opt-shallower, intercepts 40 g and 60 g in opt-offset, one common line in opt-same; each shows its option's claim, and one option is correct.
+- batch delta review: ratios $m:V$, slope $63{,}0:80=0{,}79\,\text{g/cm}^3$, $0{,}675\,\text{kg}$, oil $5{,}4\cdot10^{-4}\,\text{m}^3$ right; one correct option in each changed choice; the difference's uncertainty $0{,}5+0{,}5=1{,}0\,\text{ml}$ is right as the stated worst case, and the max/min method is sound; hash the same at start and end.

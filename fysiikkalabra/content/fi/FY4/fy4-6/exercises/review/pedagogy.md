@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 272905bb6f97da37
-SCOPE: delta added-exercise from 525d746e2d9a472a base 7c23a78e2fbb
+CONTENT-HASH: d34f78e9e7263a2d
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi/FY4/fy4-6/exercises/solutions.md (fy4-6-L2-04) — still writes the maximum static friction as $F_\text{max}$, while L1 solutions and the lesson write $F_{\mu 0}$ — align the notation when the task is next edited.
 
 ## Checked
-- L1-10: static friction F = μ0·mg with given μ0 suits level 1; no repeat of L1-07 or the core tasks.
-- Answer 10^3 N (490 N, factor 4,9 > 3) correct; the feedbacks check (14 N, 50, 4,8·10^3 N).
-- Distractors are real slips (ice coefficient, mass instead of weight, g twice); feedback explains the principle.
-- Solution staged, with ± range of μ0 and a lived comparison (≈ 50 kg weight).
-- The wording "vähintään" correctly signals the maximum static friction.
-- Finnish correct.
+- Delta review; unchanged tasks rest on the previous PASS.
+- L2-01 new data (20 degrees, 8,0 m/s in 4,0 s): a = 2,0 m/s², μ = 0,147, shown as 0,15; steps complete and followable.
+- Diagram, equations and reasonableness check (tan 20° = 0,36, snow range) agree with the new values.
+- Tolerance 0,02: the shown 0,15 is accepted; the N = mg slip (0,138) is not.
+- Still a two-step Level 2 task, unlike the worked example; no captures needed for changed numbers.

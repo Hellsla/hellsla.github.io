@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 73652b446a2beff7
+CONTENT-HASH: d7b16ca9d83de4c1
 
 ## Blocking
-None.
+None. The earlier finding is fixed: the fy7-k4-sin description (figures.py and figures.json) now gives zeros and extremes instead of stating the peak value and period as answers.
 
 ## Polish
-- k7-c: rubric and solution add the relative uncertainties (about 3.5 %). Accept combining them in quadrature (about 2.6 %) under "Also accepted"; the conclusion is the same.
-- k1: in e, f and j the right option is clearly the longest; shorten it or lengthen the distractors.
-- k6 statement: "produces the energy corresponding to the power $12\,\text{MW}$ for $4000\,\text{h}$ a year" is heavy; "produces $12\,\text{MW}$ for $4000\,\text{h}$ a year" is enough.
-- Sijoitus steps do not use the last symbolic form in k3-c, k4-c, k6-a and k6-c (numbers correct).
+- tasks.json k7 a: "Fit to the points a straight line according to Wien's displacement law." names the model -> "Present the data so that a straight line can be fitted to them, and fit it."
+- tasks.json k6 b: "Determine the number of turns on the $20\,\text{kV}$ side and the current." -> "Determine the number of turns and the current on the $20\,\text{kV}$ side." The current is already found in a.
+- k6 closely repeats Sovella fy7-s3.
+- solutions.md k2 "Hyväksytään myös": accept extreme lines through the origin, about (1.76 ± 0.02)·10¹¹ C/kg.
 
 ## Checked
-- Read the English intro, statements and options and the changed solution and rubric lines; task ids, points, correct keys, figures and answer values match the Finnish exam, and tasks.json numbers match it.
-- Changes since the last PASS (git diff): hilavakio, kuori, magneettivuon tiheys, the given relation in k2-a, the linear sum in k7-c. Terms are consistent; no leftovers; the k2-a hint does not disclose a result or remove the assessed steps (squares, bars, fit).
-- The built preview shows English solution headings. The Finnish captures were used for layout and figures; the English page's layout was not judged.
-- Demand, rubric and workload as in the Finnish exam.
+Full read (earlier round) + delta f60eb315eb..HEAD: k1 c and e justifications, k2 b reasonableness (6.6 cm agrees with the data), k3 task text (now unambiguous without a sketch), k5 d principle, k7 graph label move (viewed in the built page), k4 figure description (read in the built page).

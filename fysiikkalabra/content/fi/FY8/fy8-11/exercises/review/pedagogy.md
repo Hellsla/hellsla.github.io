@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c3c134567554661f
-SCOPE: delta md-paragraphs,numbers,reflow,typography from d47b4a3baee11581 base 64d4935
+CONTENT-HASH: f8c242a147aeb278
 
 ## Blocking
-(none)
 
 ## Polish
-- fy8-11-L3-04: the Kaava step opens with the linearised ln A = ln A0 − λt (the Periaate names A = A0 e^(−λt)); put the decay law first. L3-05 is a list of formulas, not simplified to one chain; acceptable.
+- exercises/solutions.md:154 — "ja $E = Q$ josta" — "Yhden reaktion energia on $E = Q$. Tästä saadaan".
+- exercises/solutions.md:533 — subject-verb agreement in the two-point check, if "antaa" still follows "Kaksi ... pistettä" — "antavat".
+- exercises/solutions.md:542 — internal id "tehtävää L3-01" in student text — drop the parenthesis.
 
 ## Checked
-- Read every Kaava step of the set from solutions.md: basic law first, derived formula after, symbolic simplification to the end; the Sijoitus rows use the last symbolic form.
-- Q = Δm c² precedes the mass sums (L1-01, L1-04, L2-03); E = Pt and E = NQ precede combined results (L2-01, L3-01).
-- Numbers, answers and tolerances unchanged; the rows are short aligned chains, fine on a phone.
-- Principle explained before the formula; the diagram order and levels (1, 2, 3) are as passed earlier.
+- Delta review: read the fi packet (header, brief, previous report, diff, figure section) and, for en and fi-easy, the diff and figure parts (command output was partly truncated; not every hunk or the full previous report re-read).
+- Previous Blocking fixed: the sidosenergia-luku description now gives 60: 8.8; 100: 8.7; 150: 8.3; 200: 7.9; 240: 7.6 MeV.
+- L2-09 is solvable from the description; the 160 MeV answer and the lesson check's A = 118 and 236 are not given.
+- New answer 4.53 kg and the significant-figure lines are consistent.
+- New short-lived-sample context for the fy8-9 activity task removes the implausible interim-storage wording; the half-life is still read from data.
+- New numeric-mistake feedback guides without giving the answer.
+- No captures viewed; lesson, inquiry and simulation not opened.

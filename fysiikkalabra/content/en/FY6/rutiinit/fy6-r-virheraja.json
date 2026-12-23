@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "The error limit of a multimeter",
+ "variantit": {
+  "jannite": {
+   "tilanne": "A multimeter measures a voltage on the range $2\\,\\text{V}$. The reading is ${{U}}\\,\\text{V}$ and the resolution of the range (the smallest step of the display) is ${{r}}\\,\\text{V}$. The maker gives the error limit as $\\pm({{p}}\\,\\%+2\\ \\text{digits})$.",
+   "kysymys": "What is the error limit of the reading?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the reading ${{U}}\\,\\text{V}$, the resolution ${{r}}\\,\\text{V}$ and the error limit $\\pm({{p}}\\,\\%+2\\ \\text{digits})$. Asked: the error limit.",
+    "**Principle.** The error limit is a percentage of the reading plus a few smallest steps of the display.",
+    "**Formula.** $\\Delta x=p\\cdot x+2\\cdot r$, where $x$ is the reading.",
+    "**Conversion.** Write the percentage as a decimal.",
+    "**Substitution.** $\\Delta x={{p}}\\,\\%\\cdot {{U}}\\,\\text{V}+2\\cdot {{r}}\\,\\text{V}$",
+    "**Answer.** $\\Delta x={{a}}\\,\\text{V}$. The error limit is rounded to one significant figure, like an error estimate.",
+    "**Check.** The error limit is much smaller than the reading."
+   ]
+  },
+  "virta": {
+   "tilanne": "A multimeter measures a current on the range $200\\,\\text{mA}$. The reading is ${{I}}\\,\\text{mA}$ and the resolution of the range (the smallest step of the display) is ${{r}}\\,\\text{mA}$. The maker gives the error limit as $\\pm({{p}}\\,\\%+2\\ \\text{digits})$.",
+   "kysymys": "What is the error limit of the reading?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the reading ${{I}}\\,\\text{mA}$, the resolution ${{r}}\\,\\text{mA}$ and the error limit $\\pm({{p}}\\,\\%+2\\ \\text{digits})$. Asked: the error limit.",
+    "**Principle.** The error limit is a percentage of the reading plus a few smallest steps of the display.",
+    "**Formula.** $\\Delta x=p\\cdot x+2\\cdot r$, where $x$ is the reading.",
+    "**Conversion.** Write the percentage as a decimal.",
+    "**Substitution.** $\\Delta x={{p}}\\,\\%\\cdot {{I}}\\,\\text{mA}+2\\cdot {{r}}\\,\\text{mA}$",
+    "**Answer.** $\\Delta x={{a}}\\,\\text{mA}$. The error limit is rounded to one significant figure, like an error estimate.",
+    "**Check.** The error limit is much smaller than the reading."
+   ]
+  }
+ },
+ "virheet": {
+  "jannite-prosentti": "The digit part is missing: add the steps of the display too.",
+  "jannite-numerot": "The percentage part is missing: add the share of the reading too.",
+  "virta-prosentti": "The digit part is missing: add the steps of the display too.",
+  "virta-numerot": "The percentage part is missing: add the share of the reading too."
+ }
+}

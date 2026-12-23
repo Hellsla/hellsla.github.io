@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a013dbc7e633f71e
-none
+CONTENT-HASH: 53c66744e27545f2
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] solutions.md 2-19 (tukki), Kaava — the last row writes `m g \cdot \tfrac{L}{2}` while the row above has `\tfrac{1}{2} m g L`; use one form for the same product.
-- [Minor] Kaava blocks with `\tfrac` in an aligned display (2-3, 2-17) have small fractions; `\dfrac` would read better in display. Not blocking.
+- [Minor] exercise 2-13 table — the long caption wraps into a very narrow column on a phone — shorten the caption or let it span the card (shared table style).
+- [Minor] bench and chair solutions, "Formula" step: the hand-made row break stays on the laptop too, and in the chair chain (`gathered`) the "=" alignment is lost and "+ m x" stands centred alone — keep `aligned` with an aligned continuation row, or wrap on phones only in the shared layout. May wait: correct and readable.
 
 ## Checked
-- Delta, Kaava rewrites in solutions.md (start from ΣM = 0 or ΣF = 0, simplified symbolically, then Sijoitus unchanged). Opened open-exercises-1280-1 (2-1), L3-1280-3 (kyltti, 5 rows), L3-1280-4 (2-19), L3-1280-6 (tikkaat, 8 rows), L3-1280-8, L3-1280-9, L3-1280-10 (tuoli, centre of mass with interpolation formula).
-- Layout survived at 1280 px with solutions open: Kaava rows align at `=`, one equation per row, no clipping or overlap, Sijoitus rows unchanged, units upright with thin space.
-- The `&\quad` continuation rows (2-12, 2-17, 2-18) are not opened; the pictures `fy5-2-hylly` and `fy5-2-kyltti` are teacher-approved and not judged.
+- Delta (c8e480ef46), own captures of the current preview page, solutions open: the bench and chair formula chains and the neighbouring formula blocks at 360, 390, 1280 px (montages viewed).
+- Measured: no sideways scroll in these blocks, no page overflow or KaTeX errors.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

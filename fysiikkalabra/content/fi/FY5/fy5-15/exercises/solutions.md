@@ -34,7 +34,7 @@
 **Periaate:** Sireeni toimii pistemäisenä lähteenä: kun ääni ei heijastu eikä vaimene, koko teho kulkee sireeniä ympäröivän $25\,\text{m}$:n säteisen pallopinnan läpi ja jakautuu sille tasaisesti.
 **Kaava:** $$\begin{aligned} I &= \dfrac{P}{A} \\ A &= 4\pi r^2 \\ I &= \dfrac{P}{4\pi r^2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: teho on watteina ja etäisyys metreinä.
-**Sijoitus:** $I = \dfrac{2{,}0\,\text{W}}{4\pi \cdot (25\,\text{m})^2} = \dfrac{2{,}0\,\text{W}}{7854\,\text{m}^2} = 2{,}55 \cdot 10^{-4}\,\text{W/m}^2 = 0{,}000255\,\text{W/m}^2$
+**Sijoitus:** $I = \dfrac{2{,}0\,\text{W}}{4\pi \cdot (25\,\text{m})^2} = \dfrac{2{,}0\,\text{W}}{7854\,\text{m}^2} = 2{,}546 \cdot 10^{-4}\,\text{W/m}^2 = 0{,}0002546\,\text{W/m}^2$
 **Vastaus:** $0{,}00025\,\text{W/m}^2$, kaksi merkitsevää numeroa kuten teho $2{,}0\,\text{W}$ ja etäisyys $25\,\text{m}$.
 **Järkevyys:** Pallon pinta-ala on noin $8000\,\text{m}^2$, ja $$\begin{aligned} &2\,\text{W} : 8000\,\text{m}^2 \\ &= 0{,}00025\,\text{W/m}^2 \end{aligned}$$. Tasona tämä on noin $84\,\text{dB}$, mikä on sireenille $25\,\text{m}$:n päässä uskottava.
 
@@ -108,14 +108,14 @@ $\dfrac{I_2}{I_1} = 10^{4}$
 Kadun intensiteetti on siis noin $10\,000$-kertainen. Suhde $2$ syntyy, kun desibelilukemia verrataan kuin tavallisia lukuja, suhde $40$, kun erotus luetaan suoraan suhteeksi, ja suhde $10^{40}$, kun erotus jätetään jakamatta $10\,\text{dB}$:llä.
 
 ## fy5-15-L3-01
-**Annettu:** katsojia $N = 12\,000$, yhden huudon taso kentän keskellä $L_1 = 42\,\text{dB}$, kuulutusjärjestelmän taso yksinään $L_K = 80\,\text{dB}$; huudot ovat yhtä voimakkaita ja kaikki lähteet toisistaan riippumattomia
-**Kysytty:** kaikkien äänien yhteistaso $L$ desibeleinä
+**Annettu:** katsojia $N = 12\,000$, yhden huudon taso kentän keskellä $L_1 = 42{,}0\,\text{dB}$, kuulutusjärjestelmän taso yksinään $L_K = 80{,}0\,\text{dB}$; huudot ovat yhtä voimakkaita ja kaikki lähteet toisistaan riippumattomia
+**Kysytty:** intensiteettitason nousu $\Delta L$ desibeleinä tasosta $L_K$ kaikkien äänien yhteistasoon $L$
 **Periaate:** Riippumattomien lähteiden intensiteetit lasketaan yhteen, desibelejä ei. Ensin lasketaan huutojen yhteistaso: kun jokainen huuto tuottaa saman intensiteetin $I_1$, huutojen intensiteetti on $N I_1$. Sitten huutojen ja kuulutuksen intensiteetit lasketaan yhteen.
-**Kaava:** $$\begin{aligned} L_H &= 10\,\text{dB} \cdot \lg \dfrac{N I_1}{I_0} \\ &= L_1 + 10\,\text{dB} \cdot \lg N \\ I_H &= I_0 \cdot 10^{\,L_H/(10\,\text{dB})} \\ I_K &= I_0 \cdot 10^{\,L_K/(10\,\text{dB})} \\ L &= 10\,\text{dB} \cdot \lg \dfrac{I_H + I_K}{I_0} \end{aligned}$$
+**Kaava:** $$\begin{aligned} L_H &= 10\,\text{dB} \cdot \lg \dfrac{N I_1}{I_0} \\ &= L_1 + 10\,\text{dB} \cdot \lg N \\ I_H &= I_0 \cdot 10^{\,L_H/(10\,\text{dB})} \\ I_K &= I_0 \cdot 10^{\,L_K/(10\,\text{dB})} \\ L &= 10\,\text{dB} \cdot \lg \dfrac{I_H + I_K}{I_0} \\ \Delta L &= L - L_K \end{aligned}$$
 **Muunnokset:** Ei tarvita: tasot ovat desibeleinä, $N$ on paljas luku ja intensiteetit yksikössä $\text{W/m}^2$.
-**Sijoitus:** $L_H = 42\,\text{dB} + 10\,\text{dB} \cdot \lg 12\,000 = 42\,\text{dB} + 40{,}79\,\text{dB} = 82{,}79\,\text{dB}$, joten $I_H = 10^{-12}\,\text{W/m}^2 \cdot 10^{8{,}279} = 1{,}90 \cdot 10^{-4}\,\text{W/m}^2$ ja $I_K = 10^{-12}\,\text{W/m}^2 \cdot 10^{8} = 1{,}0 \cdot 10^{-4}\,\text{W/m}^2$, joten $L = 10\,\text{dB} \cdot \lg \dfrac{2{,}90 \cdot 10^{-4}\,\text{W/m}^2}{1{,}0 \cdot 10^{-12}\,\text{W/m}^2} = 84{,}63\,\text{dB}$
-**Vastaus:** $85\,\text{dB}$, kokonaisina desibeleinä, koska tasot on annettu kokonaisina desibeleinä.
-**Järkevyys:** $10\,000$ lähdettä lisäisi tasoa tasan $40\,\text{dB}$, joten huudot yksin ovat noin $83\,\text{dB}$. Kuulutus on huutoja hiljaisempi, joten se nostaa yhteistasoa alle $3\,\text{dB}$, ja $2\,\text{dB}$ sopii. Desibelien summa $12\,000 \cdot 42\,\text{dB} + 80\,\text{dB}$ olisi järjetön. Oikeassa hallissa heijastukset nostavat tasoa vielä lisää.
+**Sijoitus:** $L_H = 42\,\text{dB} + 10\,\text{dB} \cdot \lg 12\,000 = 42\,\text{dB} + 40{,}79\,\text{dB} = 82{,}79\,\text{dB}$, joten $I_H = 10^{-12}\,\text{W/m}^2 \cdot 10^{8{,}279} = 1{,}90 \cdot 10^{-4}\,\text{W/m}^2$ ja $I_K = 10^{-12}\,\text{W/m}^2 \cdot 10^{8} = 1{,}0 \cdot 10^{-4}\,\text{W/m}^2$, joten $L = 10\,\text{dB} \cdot \lg \dfrac{2{,}90 \cdot 10^{-4}\,\text{W/m}^2}{1{,}0 \cdot 10^{-12}\,\text{W/m}^2} = 84{,}63\,\text{dB}$ ja $\Delta L = 84{,}63\,\text{dB} - 80\,\text{dB} = 4{,}63\,\text{dB}$
+**Vastaus:** $4{,}6\,\text{dB}$, yhden desimaalin tarkkuudella.
+**Järkevyys:** $10\,000$ lähdettä lisäisi tasoa tasan $40\,\text{dB}$, joten huudot yksin ovat noin $83\,\text{dB}$. Kuulutus on huutoja hiljaisempi, joten yhteistaso on alle $3\,\text{dB}$ huutojen tasoa korkeampi, ja noin $2\,\text{dB}$ sopii: nousu tasosta $80\,\text{dB}$ on siis noin $5\,\text{dB}$. Desibelien summa $12\,000 \cdot 42\,\text{dB} + 80\,\text{dB}$ olisi järjetön. Oikeassa hallissa heijastukset nostavat tasoa vielä lisää.
 
 ## fy5-15-L3-02
 **Annettu:** taso $L_1 = 30\,\text{dB}$ etäisyydellä $r_1 = 0{,}50\,\text{m}$, kuulokynnyksen taso $L_2 = 0\,\text{dB}$; pistemäinen lähde, tasainen leviäminen, ei heijastuksia, vaimenemista eikä taustaääniä
@@ -230,7 +230,7 @@ k &= 10^{\,4{,}0\,\text{dB}/(10\,\text{dB})} \\
 \end{aligned}
 ```
 **Vastaus:** $2{,}5$, kaksi merkitsevää numeroa kuten keskimääräisessä virheessä $4{,}0\,\text{dB}$. Puhelin ylittää tason keskimäärin $4{,}0\,\text{dB}$ eli arvioi intensiteetin noin $2{,}5$-kertaiseksi. Kohdan c) tulos: tasolla $90{,}0\,\text{dB}$ virhe olisi odotettu $+4\,\text{dB}$, mutta puhelin näyttää $1{,}4\,\text{dB}$ liian vähän, joten lukema ei seuraa muita; mikrofoni todennäköisesti kyllästyy (ylikuormittuu) kovalla äänellä.
-**Järkevyys:** Kolme desibeliä vastaisi kaksinkertaista intensiteettiä ja viisi desibeliä intensiteettiä $10^{0{,}5} = 3{,}2$-kertaiseksi, joten $4{,}0\,\text{dB}$ antaa luvun $2$ ja $3{,}2$ väliltä, ja $2{,}5$ on. Systemaattinen virhe korjataan vähentämällä lukemista noin $4\,\text{dB}$, mutta korjaus on pätevä vain mitatulla alueella $50\,\text{dB}$–$80\,\text{dB}$.
+**Järkevyys:** Kolme desibeliä vastaisi kaksinkertaista intensiteettiä ja viisi desibeliä $10^{0{,}5} = 3{,}2$-kertaista intensiteettiä, joten $4{,}0\,\text{dB}$ antaa luvun $2$ ja $3{,}2$ väliltä, ja $2{,}5$ on. Systemaattinen virhe korjataan vähentämällä lukemista noin $4\,\text{dB}$, mutta korjaus on pätevä vain mitatulla alueella $50\,\text{dB}$–$80\,\text{dB}$.
 
 ## fy5-15-L3-04
 **Annettu:** taulukosta etäisyydet $5{,}0\,\text{m}$, $10{,}0\,\text{m}$, $20{,}0\,\text{m}$ ja $40{,}0\,\text{m}$ sekä tasot $91{,}1\,\text{dB}$, $84{,}8\,\text{dB}$, $79{,}3\,\text{dB}$ ja $72{,}6\,\text{dB}$; raja-arvo $L_\text{raja} = 55\,\text{dB}$ ja kuulokynnys $I_0 = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2$; pistemäinen lähde, tasainen leviäminen, ei heijastuksia eikä vaimenemista
@@ -249,7 +249,7 @@ r &= \sqrt{\dfrac{0{,}3945\,\text{W}}{4\pi \cdot 3{,}162 \cdot 10^{-7}\,\text{W/
 **Vastaus:** Kohdan b) tulos on $3{,}2 \cdot 10^{2}\,\text{m}$, kaksi merkitsevää numeroa, koska raja-arvo $55\,\text{dB}$ on annettu täysinä desibeleinä ja $\pm 0{,}5\,\text{dB}$ muuttaa etäisyyttä välillä $297\,\text{m}$–$334\,\text{m}$. Tulos $315\,\text{m}$ pyöristetään ylöspäin, turvalliselle puolelle, koska $55\,\text{dB}$ on raja-arvo. Kohdan a) ääniteho on noin $0{,}39\,\text{W}$.
 **Järkevyys:** Taso laskee $6{,}0\,\text{dB}$ jokaisella etäisyyden kaksinkertaistumisella. Tasosta $72{,}6\,\text{dB}$ kohdassa $40\,\text{m}$ tasoon $55\,\text{dB}$ on noin $17{,}6\,\text{dB}$ eli noin $2{,}9$ kaksinkertaistumista, joten etäisyys on noin $40\,\text{m} \cdot 2^{2{,}9} \approx 300\,\text{m}$, mikä sopii tulokseen $3{,}2 \cdot 10^{2}\,\text{m}$. **Perustelu (kohta c):** Yksittäinen lukema sisältää mittausvirhettä: tehoarviot vaihtelevat välillä $0{,}366\,\text{W}$–$0{,}428\,\text{W}$, joten keskiarvo tasoittaa virheen.
 
-Pitkällä matkalla ilman ääntä vaimentava vaikutus, maan ja kasvillisuuden vaimennus, tuuli ja lämpötilakerrokset sekä heijastukset rakennuksista voivat poiketa mallista, koska malli ei sisällä niitä; todellinen taso voi olla pienempi tai suurempi kuin malli ennustaa (ilman ja maan vaimennus pienentää sitä yleensä, heijastukset suurentavat), joten tulos $3{,}2 \cdot 10^{2}\,\text{m}$ on arvio.
+Pitkällä matkalla ilman ääntä vaimentavan vaikutuksen, maan ja kasvillisuuden vaimennuksen, tuulen ja lämpötilakerrosten sekä rakennusten heijastusten takia todellinen taso voi poiketa mallista, koska malli ei sisällä niitä; todellinen taso voi olla pienempi tai suurempi kuin malli ennustaa (ilman ja maan vaimennus pienentää sitä yleensä, heijastukset suurentavat), joten tulos $3{,}2 \cdot 10^{2}\,\text{m}$ on arvio.
 
 ## fy5-15-L3-05
 **Annettu:** kitaravahvistimen teho $P_1 = 0{,}20\,\text{W}$, rumpusetin taso $L_2 = 90\,\text{dB}$ etäisyydellä $r_2 = 2{,}0\,\text{m}$, kuuntelijan etäisyys $r = 8{,}0\,\text{m}$, tavoitetaso $L_\text{raja} = 70\,\text{dB}$ ja $I_0 = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2$; lähteet ovat samassa paikassa, riippumattomia ja pistemäisiä

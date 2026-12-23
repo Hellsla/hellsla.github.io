@@ -133,7 +133,7 @@ When the tyre does not slip, the point of the tyre touching the ground is moment
 The body goes round the path, so the direction of the tangent keeps turning, and the velocity changes even though the speed stays the same.
 **Model answer:** The velocity is along the tangent of the path, because the body moves in the direction of the path at every moment. The velocity does not point towards the centre: the body stays at the same distance from the centre, so it does not move towards it.
 
-Nor does it point away from the centre, because no force pushes the body outwards; when the string breaks, the body continues along the tangent. The direction of the velocity does not stay fixed but turns through a whole revolution during one revolution, even though the speed is constant.
+Nor does it point away from the centre, because the distance of the body from the centre does not grow; when the string breaks, the body continues along the tangent. The direction of the velocity does not stay fixed but turns through a whole revolution during one revolution, even though the speed is constant.
 
 ## fy5-3-L1-07
 **Given:** rotation frequency $f = 3000\,\tfrac{1}{\text{min}}$
@@ -156,8 +156,8 @@ Nor does it point away from the centre, because no force pushes the body outward
 **Reasonableness:** In an hour the tip travels the circumference, about $754\,\text{mm}$. At the constant speed $0.21\,\text{mm/s}$ the distance travelled in an hour is $$\begin{aligned} &0.2094\,\text{mm/s} \cdot 3600\,\text{s} \\ &= 754\,\text{mm} \end{aligned}$$, the same as the circumference. The hand moves so slowly that the motion cannot be seen by eye.
 
 ## fy5-3-L1-09
-**Find:** how the tangential speed $v$ of the child changes when the radius increases from $1.2\,\text{m}$ to $2.4\,\text{m}$ and the frequency of rotation decreases from $16\,\tfrac{1}{\text{min}}$ to $8.0\,\tfrac{1}{\text{min}}$.
-**Principle:** In both situations the child is in uniform circular motion, and the tangential speed is $v = 2\pi r f$. The tangential speed is therefore directly proportional to both the radius and the frequency of rotation, and the changes of both must be taken into account.
+**Find:** how the speed $v$ of the child changes when the radius increases from $1.2\,\text{m}$ to $2.4\,\text{m}$ and the frequency of rotation decreases from $16\,\tfrac{1}{\text{min}}$ to $8.0\,\tfrac{1}{\text{min}}$.
+**Principle:** In both situations the child is in uniform circular motion, and the speed is $v = 2\pi r f$. The speed is therefore directly proportional to both the radius and the frequency of rotation, and the changes of both must be taken into account.
 
 When the ratio is calculated, the frequency of rotation does not need to be converted to the unit $\tfrac{1}{\text{s}}$, because the conversion factor cancels.
 **Model answer:** The radius doubles:
@@ -168,13 +168,13 @@ The frequency of rotation is halved:
 
 $\dfrac{f_2}{f_1} = \dfrac{8.0\,\tfrac{1}{\text{min}}}{16\,\tfrac{1}{\text{min}}} = 0.50$
 
-The ratio of the tangential speeds:
+The ratio of the speeds:
 
 $\dfrac{v_2}{v_1} = \dfrac{2\pi r_2 f_2}{2\pi r_1 f_1}$
 
 $\dfrac{v_2}{v_1} = 2.0 \cdot 0.50$, that is, $\dfrac{v_2}{v_1} = 1.0$
 
-The tangential speed stays the same. Check: at the start $f_1 = \tfrac{16}{60\,\text{s}} \approx 0.267\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_1 &= 2\pi \cdot 1.2\,\text{m} \cdot 0.267\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. At the end $f_2 = \tfrac{8.0}{60\,\text{s}} \approx 0.133\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_2 &= 2\pi \cdot 2.4\,\text{m} \cdot 0.133\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. The increase of the radius alone would double the tangential speed, and the slowing down alone would halve it. The period doubles, but the tangential speed is proportional to the frequency of rotation and not to the period.
+The speed stays the same. Check: at the start $f_1 = \tfrac{16}{60\,\text{s}} \approx 0.267\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_1 &= 2\pi \cdot 1.2\,\text{m} \cdot 0.267\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. At the end $f_2 = \tfrac{8.0}{60\,\text{s}} \approx 0.133\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_2 &= 2\pi \cdot 2.4\,\text{m} \cdot 0.133\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. The increase of the radius alone would double the speed, and the slowing down alone would halve it. The period doubles, but the speed is proportional to the frequency of rotation and not to the period.
 
 ## fy5-3-L2-05
 **Given:** times for ten revolutions $t_{10}$: $41.2\,\text{s}$, $40.6\,\text{s}$, $41.8\,\text{s}$, $40.9\,\text{s}$ and $41.5\,\text{s}$; distance of the seat from the axis $r = 2.1\,\text{m}$
@@ -210,7 +210,7 @@ v_{\text{low}} &= \frac{2\pi \cdot 6.92 \cdot 10^{6}\,\text{m}}{5730\,\text{s}} 
 v_{\text{nav}} &= \frac{2\pi \cdot 26.56 \cdot 10^{6}\,\text{m}}{43\,074\,\text{s}} \\
 &= 3874\,\text{m/s} \\
 v_{\text{geo}} &= \frac{2\pi \cdot 42.16 \cdot 10^{6}\,\text{m}}{86\,160\,\text{s}} \\
-&= 3075\,\text{m/s}
+&= 3074.5\,\text{m/s}
 \end{aligned}
 ```
 **Answer:** a) The speeds are $7.59\,\text{km/s}$, $3.87\,\text{km/s}$ and, for the geostationary satellite, $3.07\,\text{km/s}$, three significant figures like the values in the table. b) The satellite farther away is slower: the radius of the orbit grows from top to bottom in the table, but the speed decreases. The answer box gets $3.07\,\text{km/s}$.
@@ -218,7 +218,7 @@ v_{\text{geo}} &= \frac{2\pi \cdot 42.16 \cdot 10^{6}\,\text{m}}{86\,160\,\text{
 
 The circumference is $$\begin{aligned} &2\pi \cdot 42.16 \cdot 10^{6}\,\text{m} \\ &= 2.649 \cdot 10^{8}\,\text{m} \end{aligned}$$, and $$\begin{aligned} &3075\,\text{m/s} \cdot 86\,160\,\text{s} \\ &= 2.649 \cdot 10^{8}\,\text{m} \end{aligned}$$.
 
-In the data the circumference grows farther away, but the period grows even more: a revolution in the low orbit is about $15$ times shorter than in the geostationary one, whereas the circumference is only about $6$ times shorter.
+In the data the circumference is longer for the orbits farther out, but the period grows even more: a revolution in the low orbit is about $15$ times shorter than in the geostationary one, whereas the circumference is only about $6$ times shorter.
 
 ## fy5-3-L2-07
 **Given:** diameter of the tyre $d = 64\,\text{cm}$, rotation frequency $f = 8.0\,\tfrac{1}{\text{s}}$; the result of the student $32\,\text{m/s}$
@@ -241,7 +241,7 @@ v &= 2\pi \cdot 0.32\,\text{m} \cdot 8.0\,\tfrac{1}{\text{s}} \\
 **Find:** the speeds of the launch sites, the difference $\Delta v$ between the speeds from Kourou and Plesetsk in $\text{m/s}$, and the speed from Kourou as a percentage of the speed in low orbit
 **Principle:** The Earth rotates as a rigid body, so every place goes round the axis of the Earth in uniform circular motion with the period $T$.
 
-The path of a place is a circle of latitude whose radius is $r = R\cos\varphi$: the radius $R$ drawn from the centre of the Earth to the place makes the angle $\varphi$ with the plane of the equator, and the distance of the place from the axis is the part of this radius in the direction of the equator, $R\cos\varphi$.
+The path of a place is a circle of latitude whose radius is $r = R\cos\varphi$: the radius $R$ drawn from the centre of the Earth to the place makes the angle $\varphi$ with the plane of the equator, and the distance of the place from the axis is the component of this radius parallel to the equatorial plane, $R\cos\varphi$.
 
 A rocket launched eastwards gets the speed of the place as its initial speed.
 **Formula:** $$\begin{aligned} r &= R\cos\varphi \\ v &= \dfrac{2\pi r}{T} \\ v &= \dfrac{2\pi R\cos\varphi}{T} \end{aligned}$$
@@ -307,14 +307,14 @@ t &= \frac{5378\,\text{m}}{1.2\,\text{m/s}} \\
 c) The laser follows the groove at a constant speed, and farther out the groove goes round a larger circle.
 
 Since $v = 2\pi r f$, at the same speed the rotation frequency must decrease as the radius grows. The answer box gets the playing time $75\,\text{min}$.
-**Reasonableness:** The playing time $75\,\text{min}$ corresponds to the playing time of an ordinary CD, which is about $74$–$80\,\text{min}$. The rotation frequency decreases in the ratio $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, and $458 \cdot \dfrac{25}{58} = 197$, as at the calculated end.
+**Reasonableness:** The playing time $75\,\text{min}$ corresponds to the playing time of an ordinary CD, which is about $74$–$80\,\text{min}$. The rotation frequency decreases in the ratio $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, and $458 \cdot \dfrac{25}{58} \approx 197$, apart from rounding the same as the calculated end value $198\,\tfrac{1}{\text{min}}$.
 
 There are $20\,625$ turns and the playing time is $74.7\,\text{min}$, so the mean rotation frequency is $\dfrac{20\,625}{74.7\,\text{min}} = 276\,\tfrac{1}{\text{min}}$, which lies between $458\,\tfrac{1}{\text{min}}$ at the start and $198\,\tfrac{1}{\text{min}}$ at the end.
 
 ## fy5-3-L1-10
 **Given:** period $T = 5.0\,\text{s}$; the distance of the point $B$ from the centre is read from the figure
-**Find:** orbital speed $v$ of the point $B$ in the unit $\text{m/s}$
-**Principle:** The carousel rotates uniformly, so every point moves in a circle with the same period. The orbital speed is the distance travelled in one revolution, the circumference $2\pi r$, divided by the period $T$.
+**Find:** the speed $v$ of the point $B$ in the unit $\text{m/s}$
+**Principle:** The carousel rotates uniformly, so every point moves in a circle with the same period. The speed is the distance travelled in one revolution, the circumference $2\pi r$, divided by the period $T$.
 **Reading the figure:** The dimension line below the radius shows the distance of the point $B$ from the centre: $r = 1.80\,\text{m}$. The distance of the point $A$ is not needed here.
 **Formula:** $v = \dfrac{2\pi r}{T}$
 **Conversions:** The data is in SI units, so no conversions are needed.
@@ -327,15 +327,15 @@ There are $20\,625$ turns and the playing time is $74.7\,\text{min}$, so the mea
 **Find:** the orbital speed $v$ of the Earth in the unit $\text{km/s}$
 **Principle:** The orbit is modelled as a circle with the radius $r$ and the Earth moves along it uniformly, so the orbital speed is the circumference divided by the period.
 **Formula:** $v = \dfrac{2\pi r}{T}$
-**Conversions:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3.15\cdot 10^{7}\,\text{s}$. The distance can be left in kilometres, because the answer is wanted in $\text{km/s}$.
-**Substitution:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3.15\cdot 10^{7}\,\text{s}} = 29.89\,\text{km/s}$
+**Conversions:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3.1536\cdot 10^{7}\,\text{s}$. The distance can be left in kilometres, because the answer is wanted in $\text{km/s}$.
+**Substitution:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3.1536\cdot 10^{7}\,\text{s}} = 29.89\,\text{km/s}$
 **Answer:** $29.9\,\text{km/s}$, three significant figures like the data. The values of different tables differ slightly, and the answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** The Earth travels about $940\cdot 10^{6}\,\text{km}$ in a year. This is $30\,\text{km}$ every second, about a hundred times the speed of a jet plane, and that is the speed known for the Earth.
 
 ## fy5-3-L2-08
 **Given:** frequency $f = 20\,\tfrac{1}{\text{min}}$; the distances $r_\text{A} = 0.60\,\text{m}$ and $r_\text{B} = 1.80\,\text{m}$ are read from the figure
-**Find:** the difference $v_\text{B} - v_\text{A}$ of the orbital speeds in the unit $\text{m/s}$
-**Principle:** Every point of a rigid carousel has the same frequency, so the orbital speed of a point is $v = 2\pi r f$ and the points differ only by their radius.
+**Find:** the difference $v_\text{B} - v_\text{A}$ of the speeds in the unit $\text{m/s}$
+**Principle:** Every point of a rigid carousel has the same frequency, so the speed of a point is $v = 2\pi r f$ and the points differ only by their radius.
 **Reading the figure:** The dimension lines show $r_\text{A} = 0.60\,\text{m}$ and $r_\text{B} = 1.80\,\text{m}$, both measured from the centre.
 **Formula:** $$\begin{aligned} v_\text{A} &= 2\pi f r_\text{A} \\ v_\text{B} &= 2\pi f r_\text{B} \\ \Delta v &= v_\text{B} - v_\text{A} \\ \Delta v &= 2\pi f\,(r_\text{B} - r_\text{A}) \end{aligned}$$
 **Conversions:** $f = 20\,\tfrac{1}{\text{min}} = \dfrac{20}{60\,\text{s}} = 0.3333\,\tfrac{1}{\text{s}}$
@@ -346,7 +346,7 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0.3333\,\tfrac{1}{\text{s}} \\ &\quad \cd
 **Reasonableness:** Separately $v_\text{B} = 3.77\,\text{m/s}$ and $v_\text{A} = 1.26\,\text{m/s}$, and the difference is $2.51\,\text{m/s}$. The point $B$ is three times as far from the centre, so its speed is three times as great.
 
 ## fy5-3-L1-12
-**Asked:** the order of magnitude of the orbital speed $v$ of a person standing at the equator.
+**Asked:** the order of magnitude of the speed $v$ of a person standing at the equator.
 **Principle:** As the Earth turns, the person moves along a circle whose radius is the Earth's radius $r$, and one turn takes a day $T$. The speed is the circumference divided by the period, $v = \dfrac{2\pi r}{T}$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
@@ -360,4 +360,4 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0.3333\,\tfrac{1}{\text{s}} \\ &\quad \cd
 
 **Answer:** $10^{3}\,\text{m/s}$.
 
-**Reasonableness:** With other assumptions ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) the result is $462\ldots465\,\text{m/s}$, always the same order of magnitude. The speed is about $1670\,\text{km/h}$, faster than an airliner, but we do not feel it because the motion is steady and everything around us moves along.
+**Reasonableness:** With other assumptions ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) the result is $462\ldots465\,\text{m/s}$, always the same order of magnitude. The speed is about $1670\,\text{km/h}$, faster than an airliner, but we do not feel it because the speed is constant, the direction of the velocity turns very slowly and everything around us moves along.

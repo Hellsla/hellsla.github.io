@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 606a310183904b78
+CONTENT-HASH: f3cf541ae24f431e
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:411 (fy2-7-L2-11) — 'tens of gigajoules' for about 16 GJ is a stretch — 'more than ten gigajoules'.
+- exercises.json fy2-7-L3-04: optionally add after "Give your answer in megawatt-hours." the sentence "The answer box takes the result of part b)."
+- solutions.md (fy2-7-L2-11): "tens of gigajoules" for about 16 GJ -> "more than ten gigajoules" (carried).
 
 ## Checked
-- Reason options are now parallel; the correct one (hours give kWh, 1 kWh = 3.6e6 J) is not longer or more detailed than the rest.
-- Each distractor has one error (unit kW ignored, momentary as mean power, Wh as kWh) and its feedback fits.
+- Delta review: fy2-7-L3-04 with the 20 % network loss (task, solution, answer 7.5 MWh); 6000 kWh / 0.80 = 7500 kWh, difference 1.5 MWh = 20 % of 7.5 recomputed; no 9 % value is left in the task or solution. A, B, C savings unchanged, A still largest.
+- English matches the Finnish in data, answer and steps.

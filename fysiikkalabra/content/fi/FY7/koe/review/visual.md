@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9b47b5576d88981b
+CONTENT-HASH: 3e087ddfac7f308a
 
 ## Blocking
+None. The four earlier findings are fixed: k1 c sentence, k5 d Periaate, k6 d wording, and the k7 graph label no longer covers the fitted line or guides (390 and 1280).
 
 ## Polish
-- [Minor] fy7-k2 graph — the white boxes of "(80; 1,4)" and "(240; 4,3)" hide stretches of the fit line, and each sits beside a neighbouring point (120 V, 200 V) — move them clear of the line, e.g. below right of 80 V and above left of 240 V.
-- [Minor] k7 c) Kysytty — "onko se satunnaista vai systemaattista" does not agree with "poikkeama" — "onko se satunnainen vai systemaattinen".
-- [Minor] k7 c) Sijoitus (390 px) — the two inline \tfrac fractions with units are very small — use \dfrac.
+- [Minor] solutions.md k4 a. NYT: "Käyrän ylin kohta on viiden voltin ruudukon kohdalla $15$ V ja $20$ V välissä, keskellä" -> UUSI: "Käyrän huippu on ruudukon $15\,\text{V}$:n ja $20\,\text{V}$:n viivojen puolivälissä".
+- [Minor] solutions.md k5 b. NYT: "parhaana arviona ja luotettavin kertaluku" -> UUSI: "sen paras arvio ja luotettavin kertaluku".
+- [Minor] solutions.md k7 e. NYT: "malliin, joka on mitattu vain välillä" -> UUSI: "malliin, jota on testattu vain välillä".
+- [Minor] solutions.md k2 c. NYT: "mikä sopii säteen lukemaan $\pm 1$ mm" -> UUSI: "mikä sopii säteen lukuepävarmuuteen $\pm 1\,\text{mm}$".
+- [Minor] solutions.md k7 c Sijoitus: `\tfrac` terms are tiny at 390 px -> `\dfrac`.
 
 ## Checked
-- Captures current for this hash. Opened contact sheets 1–5 and 10; page-390-13 (k2 a) and page-390-55 (k7 c) at full size; figures 1–4, the k2 graph also enlarged.
-- Changes since the last PASS: "kuoren" (k1 i), "magneettivuon tiheys", "hilavakio", the Δ(r²) sentence in k2 a, the summed uncertainty in k7 c. All render as LaTeX, nothing clipped, terms consistent in this exam.
-- Unchanged text beyond these was only triaged on the contact sheets; its earlier PASS is relied on.
+- Full read (earlier round): packet tasks.json and solutions.md, whole page at 390 px with every Mallivastaus open, 4 figures at 390 and 1280.
+- Delta f60eb315eb..HEAD: k1 c, k1 e, k2 b Järkevyys, k3 task text, k5 d, k6 d, k7 a graph label; diff read and each captured at 390 and 1280 (preview/FY7-koe.html). No KaTeX errors or page overflow.
+- Values not recomputed (science role).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

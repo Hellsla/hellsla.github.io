@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bb1c3c7915fabd0a
+CONTENT-HASH: 975d0ea4b94cd160
 
-Delta review of geostationary task prompt and reasonableness paragraph, and the phone task answer (27 km/h); the rest not re-judged.
+Delta review (23.12.2026) of the geostationary-orbit figure (polar view, Earth, dish, labels) and its description, 24.0 h in aineisto-geo; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-None.
+- [Minor] figure fy9yl-geo (lessons/units/fy9-ympyraliike/figures.py, size=20 and size=22 labels) — the new "seen from above the North Pole" and "6 h later" labels are small and grey at 360 px (still readable) — raise both to size 24.
+
 ## Checked
-- geoq-easy-360, geosol-easy-360, geosol-easy-1280: wraps cleanly, LaTeX units, no answer field implied for the explanation. Phone answer checked against its solution text (27 km/h, 27,6 before rounding down).
+- 360 px captures, theory card crop with the figure and the added sentence in the text, aineisto-geo captured (diff read for the wording).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

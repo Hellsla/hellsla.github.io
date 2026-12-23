@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: dda1fc1a2d37acfa
+CONTENT-HASH: c75e88dbe4b07d14
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json siirto, mallivastaus — "Silloin jännite jää laitteelle eikä johtoon" tulee ennen jännitehäviön selitystä ($U = RI$); järjestys kääntäen (ensin jännitehäviö, sitten seuraus laitteelle) olisi helpompi seurata.
-- Edellisen kierroksen Polish-kohdat (säätimet vastus/lamppu-tilassa, kriteeri 4, lesson.md:233, koe-1 vihje 3, siirron valinnaisuus) ovat edelleen voimassa, mutta eivät estä.
+None.
 
 ## Checked
-- Diff: kriteeri 3 ja mallivastaus korvaavat virheellisen väitteen ("johdin lämpenee vaarallisesti") jännitehäviöperustelulla; molemmat sanovat saman asian, joten itsearviointi vastaa malliin.
-- Uusi kriteeri on havaittava ja vastaa siirtotehtävän kysymystä pitkästä jatkojohdosta.
-- Malliesimerkki käyttää samaa $U = RI$ -kaavaa kuin teoria; termit vastaavat sanastoa; suomi kieliopillisesti kunnossa.
-- Muu oppitunti ennallaan, kuten edellisellä kierroksella hyväksytty.
+- Packet text read: lesson, inquiry sequence (predictions before evidence, controlled experiments, option feedback, transfer), checks, exit ticket.
+- Changed figure(s) (micro: electron paths now turn at ions): geometry rendered from figures.py with raw LaTeX labels; label layout not judged. Packet captures predate the last figure fix and were not opened.

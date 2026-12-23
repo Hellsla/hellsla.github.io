@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 15de5711b08a5820
+CONTENT-HASH: e5052d2a750a67aa
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, 390 and 360 px — the orange acceleration arrow of car A and the blue arrow of cyclist B sit over the vehicle's roof and head, so the arrow and the vehicle touch. Same as before the change and readable. Optionally lift the arrows a few pixels.
-- [Minor] extra-fy4-12-jalkeen-koko-360 — the ruler's tick numbers (0, 20, 40 …) touch the top edge of lane B. Nothing is clipped. Optionally add a few pixels of space under the ruler band.
-- [Minor] sim canvas — the glow under the lines is faint where A and B overlap, so the two lines are a little harder to tell apart at the meetings. The sharp markers and the dark meeting rings keep them distinguishable.
+- [Minor] sim road, 390 px — arrows for small speeds (about $1$–$2\,\text{m/s}$; car at $t=1\,\text{s}$ in case 3, bus in case 5) shrink to a small head with a white rim, direction hard to see — draw the halo thinner for short arrows or scale all arrows up by one common factor.
+- [Minor] sim case 5, bus — the orange $\overline{a}$ arrow lies over the windows (readable) — could sit above the roof.
+- [Minor] lesson.md and figures.json, first figure description — "Schematic figure, to scale" reads as self-contradictory — "Diagram, to scale".
 
 ## Checked
-- Extra states before and after at 390 and 1280 px: t2-kaynnissa (after 390), t3-kiihtyva (before and after 1280), t5-bussi (before and after 390, after 1280). I compared them for layout, arrows, ruler, graph and halos.
-- extra-fy4-12-jalkeen-koko-360: whole simulation with controls on a 360 px phone. Readout and slider label use the decimal point (10.0 m, 4.0 m/s, -2.0 m/s, 0.0 s) and are LaTeX-set. Controls, case select and closed boxes are intact, with no overflow.
-- fy4-12-sim-1280: opening state with the white graph card, the lanes and the legend.
-- Not opened: the other sim motion frames, the lesson figures and the rest of the page. The diff only touches sim.js, so I judged only the drawing. The velocity arrow stays blue and the acceleration arrow orange, and the label and position layout are unchanged.
+- Own captures of preview/en: simulation road in cases 1–5 at several moments (390 and 1280 px): arrows clear of the cyclist's and runner's heads, lengths grow with v and a, none leaves the canvas.
+- Whole simulation card at 1280 px; case 5 canvas with graph at 390 px; 390 px close-up of short arrows.
+- Prior-knowledge block at 390 px: text and maths render, links and wrapping fine.
+- Figure descriptions judged from the diff; drawings unchanged, not reopened. No KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

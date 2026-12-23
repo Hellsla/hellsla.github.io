@@ -606,7 +606,7 @@
        "points": 1
       },
       {
-       "text": "I wrote that the final state therefore has less mass, or a greater total binding energy ($28.3\\,\\text{MeV} > 2.2\\,\\text{MeV} + 8.5\\,\\text{MeV}$), and the difference is released as energy.",
+       "text": "I wrote that the final state therefore has less mass, or a greater total binding energy ($28.3\\,\\text{MeV}$ $> 2.2\\,\\text{MeV} + 8.5\\,\\text{MeV}$), and the difference is released as energy.",
        "tag": "concept",
        "points": 1
       },
@@ -687,7 +687,7 @@
      },
      "criteria": [
       {
-       "text": "I wrote that an atom absorbs only a photon whose energy is exactly the difference of two levels.",
+       "text": "I wrote that an atom absorbs only a photon whose energy is exactly the difference of two levels, unless the photon ionises the atom.",
        "tag": "concept",
        "points": 1
       },

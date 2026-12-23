@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f10e9d39ee6a7796
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 8c98dafd882aa211 base 64d4935
+CONTENT-HASH: d817987e0ba91575
 
 ## Blocking
-(none)
 
 ## Polish
-- fy8-11-L2-02: 'E = Q' on its own is cryptic; write 'energia reaktiota kohti on E = Q'.
+- exercises/solutions.md:154 — "ja $E = Q$ josta" — "Yhden reaktion energia on $E = Q$. Tästä saadaan".
+- exercises/solutions.md:535 — "Kaksi ... pistettä ... antaa" — "antavat".
+- exercises/solutions.md:546 — internal id "tehtävää L3-01" in student text — drop the parenthesis.
 
 ## Checked
-- Fusion and fission tasks (L1-01, L1-04, L2-02, L2-03, L3-02) state Q = Δm c² first, then Δm = m_alku − m_loppu, then the masses of each side, then Q symbolically; the student sees where each term comes from.
-- L3-01 and L3-05 chain E = Pt, E = NQ, N, m before any number.
-- Only Kaava lines and whitespace changed (normalised diff); numbers and answers unchanged.
-- L2-09 Kaava explains why 200 nucleons appear on both sides before the simplification.
+- Delta review: read every hunk of this packet's diff, the previous report and the figure section.
+- Previous Blocking fixed: the sidosenergia-luku description now gives 60: 8.8; 100: 8.7; 150: 8.3; 200: 7.9; 240: 7.6 MeV (translation in figures.json checked).
+- L2-09 is solvable from the description; the 160 MeV answer and the lesson check's A = 118 and 236 are not given.
+- New answer 4.53 kg and the significant-figure lines are consistent.
+- New short-lived-sample context for the fy8-9 activity task removes the implausible interim-storage wording; the half-life is still read from data.
+- New numeric-mistake feedback guides without giving the answer.
+- No captures viewed; lesson, inquiry and simulation not opened.

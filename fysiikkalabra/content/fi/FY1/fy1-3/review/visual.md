@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 7a3ea44cfb0dfaf5
+CONTENT-HASH: 188dcf28a4d7c9aa
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] sim readout — the unchanged two earlier Minor notes (faint plot-card outline, pale speed streaks) still apply; optional.
+- none
 
 ## Checked
-- Delta: sim.js only; the decimal sign inside LaTeX now follows the page language (Finnish default `{,}` kept).
-- Opened fy1-3-sim-390, fy1-3-sim-t50-390, fy1-3-sim-1280 and fy1-3-sim-t100-1280.
-- Readouts show the decimal comma correctly in Finnish ($2{,}18\,\text{s}$, $-0{,}220\,\text{s}$), units upright, axis ticks and T and mean markers legible, nothing clipped, layout intact at 390 and 1280 px.
-- Not reopened: figures, example, theory and exercises (unchanged).
+- Delta: diff of lesson.md, inquiry.json, figures.py (Δt_sys arrow now ink).
+- fig-2-390 (arrow and label read, no clipping), fig-row-1280.
+- example-390-1 ("yksikköineen" renders), stage-sovella-390-3 (coin task, 1,8 g).
+- stage-tarkista-390-1/2, open-tarkista-1280-2/3/4 (new times, hints, solution, 2,1 %), contact-3.
+- Exp-3 feedback is in no capture I opened; judged from the diff (wording clear, maths delimited).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

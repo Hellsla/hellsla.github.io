@@ -103,7 +103,7 @@ Kerroin $6{,}3$ on yli $3$, joten luku pyöristyy ylöspäin ja suuruusluokka on
 **Kaava:** $$\begin{aligned} \tan\theta &= \frac{x}{L} \\ d\sin\theta &= k\lambda \\ d &= \frac{k\lambda}{\sin\theta} \\ d &= \frac{1\,\text{mm}}{N} \\ N &= \frac{1\,\text{mm}}{d} \end{aligned}$$
 **Muunnokset:** $x = 66{,}8\,\text{cm} : 2 = 33{,}4\,\text{cm} = 33{,}4 \cdot 0{,}01\,\text{m} = 0{,}334\,\text{m}$, $532\,\text{nm} = 532 \cdot 10^{-9}\,\text{m}$ ja $1\,\text{mm} = 1 \cdot 10^{-3}\,\text{m}$.
 **Sijoitus:** $\theta = \tan^{-1}\dfrac{0{,}334\,\text{m}}{1{,}00\,\text{m}} = 18{,}47^\circ$, $d = \dfrac{532 \cdot 10^{-9}\,\text{m}}{\sin 18{,}47^\circ} = \dfrac{532 \cdot 10^{-9}\,\text{m}}{0{,}3168} = 1{,}679 \cdot 10^{-6}\,\text{m}$ ja $N = \dfrac{1 \cdot 10^{-3}\,\text{m}}{1{,}679 \cdot 10^{-6}\,\text{m}} = 595{,}5$
-**Vastaus:** noin $596$ viivaa millimetrillä, kolme merkitsevää numeroa kuten etäisyydet. Hila on todennäköisesti valmistajan $600$ viivan millimetrihila, ja ero johtuu mittausepävarmuudesta.
+**Vastaus:** noin $595$ viivaa millimetrillä, kolme merkitsevää numeroa kuten etäisyydet. Hila on todennäköisesti valmistajan $600$ viivan millimetrihila, ja ero johtuu mittausepävarmuudesta.
 **Järkevyys:** Kun hilassa on $600$ viivaa millimetrillä, vihreän valon ensimmäinen maksimi on $18{,}6^\circ$:n kulmassa, mikä on lähellä saatua $18{,}5^\circ$:a. Tarkistus: $$\begin{aligned} &1{,}679\,\mu\text{m} \cdot 0{,}3168 \\ &= 0{,}532\,\mu\text{m} \end{aligned}$$.
 
 ## fy7-13-L2-04

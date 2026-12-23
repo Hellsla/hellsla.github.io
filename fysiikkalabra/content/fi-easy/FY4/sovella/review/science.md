@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 5b99d8f82d884a08
+CONTENT-HASH: 0f324d6b33ef064f
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/sovella/solutions.md fy4-s3 d) Periaate — "Kappaleen nopeus muuttuu vain, kun siihen vaikuttaa voima (Newtonin ensimmäinen laki)": the law speaks of a non-zero total force; write "kokonaisvoima".
-- solutions.md fy4-s3 b) Järkevyys — "Noin $40\,\%$ siitä kuluu peltien rutistumiseen": the loss is $67\,\text{kJ}$ of $158\,\text{kJ}$ ($42\,\%$), and the energy is not used up; "muuttuu peltien muodonmuutoksessa sisäenergiaksi" matches the chapter's wording.
-- solutions.md fy4-s2 a) Kaava — the new lead names the law, but Periaate already says why it applies; the repeated "Lähtölavalla … levossa" sentence could be cut to one clause (taste).
+- solutions.md:403 (s3 e) — the calculated value is called a lower limit; that holds only if the friction coefficient and the locked wheels are as given (the next two bullets) — say "for this assumption alone".
+- solutions.md:392 (s3 d, Principle) — "only when a force acts" — more exact: "only when the net force is not zero".
+- solutions.md:378 (s3 b) — kinetic energy "goes into" crumpling — say that it becomes mainly internal energy.
+- solutions.md:336 (s2, accepted methods) — the quoted tick has "yksikköineen", the page tick has the accepted "yksiköineen" — quote the tick as the page shows it.
 
 ## Checked
-- Hash 5b99d8f82d884a08 at the start and the end; since 062f457c28^ only seven `**Kaava:**` lines of solutions.md changed (s1 c, s2 a–c, s3 a–c); tasks.json, answers.py, numbers, answers, points and ids unchanged.
-- Every rewritten Kaava now starts from the basic law ($\Sigma F = ma$ with $F_\mu = \mu N$; $E_{\text{p}0} + E_{\text{k}0} = E_\text{p} + E_\text{k}$; $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$ with $W = -F_\text{vast}s$ and $W = -\mu mg s$, signs right; $p_\text{ennen} = p_\text{jälkeen}$; $I = F_\text{ka}\Delta t = \Delta p$), simplifies symbolically and substitutes into the last form.
-- Recomputed independently: s1 $a_\text{A} = 0{,}39$, $a_\text{B} = 0{,}245\,\text{m/s}^2$, $g\sin\alpha = 0{,}684$, $g\cos\alpha = 9{,}786\,\text{m/s}^2$, $\mu_\text{A} = 0{,}030$, $\mu_\text{B} = 0{,}045$, $a_0 = 0{,}449$, $\mu_\text{A0} = 0{,}024$; s2 $17{,}2\,\text{m/s} = 61{,}8\,\text{km/h}$, $F_\text{vast} = 29{,}1\,\text{N}$, lost $0{,}574$, $13{,}6\,\text{m/s}$; s3 $7{,}86$, $13{,}6\,\text{m/s} = 49\,\text{km/h}$, $4455\,\text{N}$ ($6{,}7\,mg$), friction impulse $2605\,\text{N·s}$ ($11\,\%$), $v_\text{B,max} = 15{,}2\,\text{m/s}$: all equal answers.py.
-- s1 d–e: air resistance biases both $\mu$ upward and A more (faster run); systematic, not removed by repetition; conclusion holds. Correct.
-- s2: cable force perpendicular to motion does no work (frictionless model); d) friction ∝ mass, air resistance not; true speed between the two estimates; brake sized on the larger value with safety margins stated.
-- s3: momentum across the short collision only, kinetic energy not; e) friction during collision makes the estimate a lower bound; $\mu$ needed for 40 km/h ≈ 0,50.
-- Every part answerable with FY4 chapters; assumptions stated in the task texts.
-- Captures: none opened (fi-easy judged from text and the packet).
+- Delta review: only the change since hash 9b89414aa97646f2 was read (commit e1f0236d30): fy4-s1 e, "laskujen toistaminen" -> "mäenlaskujen toistaminen" in tasks.json, with the nearby s1 text as context. Physics, data, answers and points are unchanged. solutions.md (e) still says "laskujen toistaminen", which reads correctly there. The files at c136763753 give the old hash: nothing else hashed differs.
+- Not re-read now; Polish and the items below come from the earlier full reading (hash 9b89414aa97646f2), which covered every task, rubric and solution in this language.
+- Own script: all 10 answers lie inside their tolerances. s1 μ 0.030 and 0.045 (own least-squares slopes 0.390 and 0.245 m/s²), a₀ 0.449 m/s², μ 0.024; s2 17.2 m/s, 29.1 N, 13.6 m/s; s3 7.86 m/s, 13.6 m/s (49 km/h), 4455 N = 6.7 times the weight.
+- s1: the two tables fit together: integrating a = 0.449 − 0.00432v² from 2.10 m/s gives 5.19 m/s at 8 s (table 5.23), so the correction of 0.006 is sound. Air resistance overestimates A more than B, so the conclusion stands; repeating does not remove a systematic error.
+- s2 d: with only part of the resistance growing with mass, the speed is 11.2–13.6 m/s; neither is given as a safe maximum.
+- s3: friction during the collision at most 2600 N·s (11 %), v_B at most 15.2 m/s; under 40 km/h would need μ below 0.50; energy 158 → 91 kJ (42 %).
+- Rubrics: 19 + 14 + 16 = 49 points, sums right; other methods accepted; invented and simulated data marked.
+- Figures drawn from the code and the collision picture opened: skier forces, components and a right; momentum arrows equal, velocity ratio 0.58. Built page not opened.
+- Scope: FY4 only. practice.py check OK.

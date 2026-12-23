@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a93411d4035748e5
+CONTENT-HASH: b681b52adf62c63b
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json exp-3 question.prompt — "Piirrä kuvaajasta lukemillasi pisteillä tangentin kulmakerroin" is clumsy Finnish, and the points are given in the prompt, so the student does not read them off. Fix: "Laske annetuilla pisteillä tangentin kulmakerroin ja vastaa, mikä on kärryn hetkellinen nopeus tällä hetkellä."
-- inquiry.json simulaatio.howto — "sininen katkoviiva" is the tangent. At 360 px in the before/after picture the tangent looks nearly solid. Check that the dash is visible at that width, or say "sininen viiva".
-- lesson.md "Kolmas virhe": the misconception text is correct but long (about 110 words). It is closed by default, so this is only a note.
+- lesson.md (figure "strobe") — the dashed divider still cuts the top of the label "hidastuva liike, kuvat 1 s välein" at 390 px. — Move the label down.
+- inquiry.json:65 (pred-1) — no student would reason "koska kolmas sekunti on kolmas". — "Kolme kertaa pidemmän matkan, koska nopeus on kolmannen sekunnin lopussa kolminkertainen."
+- inquiry.json:280 (exp-3) — "Laske kuvaajasta lukemillasi pisteillä" although the points are given, and the recorded table already shows v = 6,0 m/s. — "Laske näiden pisteiden avulla tangentin kulmakerroin"; record only x.
+- lesson.md:158 (gull photo) — follows the fitting text and the text gives the student nothing to read from it. — Move it to the acceleration paragraph and point to the spacing of the birds.
+- inquiry.json (putoaminen) — the slot's experimental goal (determining g) sits in the closed "Lisää tutkittavaa" box. — Consider making it core.
 
 ## Checked
-- Read the whole packet: course goals and slot, lesson.md with the stage example, inquiry.json (hook, retrieval, both predictions, sim text, experiments 1–3, conclusion, interpret task, reflection, Etsi virhe, transfer task, three checks), exit-ticket.json, sim-spec.md, the capture list and the judging questions. The figure bodies are omitted in the packet, so I did not judge them.
-- Compared fy4-2-ennen-jalkeen.png and fy4-2-koko-360.png (the 390 and 1280 px states are in the first). The change is only in the drawing: a richer scene (sky, hills, road), a clearer car, and the current-point marker with a halo on both graphs. Texts, controls and tasks are unchanged.
-- The sim still teaches what the inquiry needs. The pale strobe cars, the blue v arrow and the orange a arrow stay distinct and are not colour-only (labelled with LaTeX $\overline{v}$ and $\overline{a}$). The tangent, the shaded area, and the darker negative area (v<0, exp-2) remain visible in all states.
-- Experiments can still refute their predictions. Exp-1 gives 1,0, 3,0 and 5,0 m, exp-2 gives v = 2, 0, −2 m/s with a = −2 m/s² constant, and exp-3 gives a tangent slope of 6 m/s. The exp-3 prompt endpoints (1,8 s; 1,8 m) and (4,2 s; 16,2 m) are consistent with x = t² at t = 3 s.
-- Predictions: each wrong option carries feedback that repairs its misconception, and no answer is given before commitment (tested). The workload is one lesson: three experiments, one interpret task and one transfer task.
-- Phone: at 360 px the readout and sliders are legible and nothing is clipped; the readout shows only labels and values. The decorative circle clipped in the top-right corner of the canvas is the same before and after, and it is not content.
-- Finnish and terms (kiihtyvyys, hetkellinen nopeus, tasaisesti kiihtyvä liike) match the glossary. I found no wrong term.
-- Not opened: the captured lesson pages, because the change is limited to the simulation drawing. The exercise set is reviewed apart.
+- Full review: lesson text, inquiry and exit ticket read in the packet.
+- Captures: contact-1, example part 1, exp-2, exp-3, lab 1280, check-2 graph.
+- pred-1 and pred-2 are each refutable by their experiment; nothing disclosed before commitment.
+- Changed simulation: graphs, ghost carts and labelled v and a arrows read clearly at 390 and 1280 px; tangent ends match exp-3's points; negative-velocity scaling checked in code, not run.
+- Theory figures, later example stages, exit-ticket page and exercises were not opened.

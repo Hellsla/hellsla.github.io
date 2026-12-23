@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b1084bcb902dc168
+CONTENT-HASH: 93fef00823f88b99
 
 ## Blocking
+(none)
 
 ## Polish
-- Figure skaalat — a faint outline of the removed electron remains at the lower left of the atom (about 157, 453 of the picture); no wrong physics — clean the picture.
+- inquiry.json, tarkistus-2 (hint 2, mistake 0,333 and the solution) — "Kvarkin d̄ varaus" calls an antiquark a quark in the very item that tests the difference — "Antikvarkin d̄ varaus".
+- inquiry.json:11 — "Massa ja energia ovat sama asia eri muodossa" is loose — "Massaa vastaa energia E = mc²".
+- Figure skaalat — a faint outline of the removed sixth electron remains at the lower left of the atom; no wrong physics — clean the picture (carried).
 
 ## Checked
-- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
-- New transfer task π⁻ → μ⁻ + antineutrino: Q = 139.570 − 105.658 = 33.912 MeV; mistakes 245.2 and 139.6 right with right feedback. Charge −1 = −1 + 0 and lepton number 0 = 1 − 1 hold and agree with the chapter's table.
-- Reasonableness: m_μ/m_π = 0.757, so about a quarter is released; 33.912 / 0.782 = 43, over forty: right. Three decimals follow from the masses. Pions do decay quickly high in the atmosphere.
-- Figure skaalat viewed: five electrons and five red protons, so the atom is now neutral; the description says five.
-- Changed items compared with the Finnish text mechanically: the same numbers in the changed tasks, hints, feedback and solutions.
+- Every line that differs from the fi version read; numbers, reactions and right options are the same as in fi.
+- Changes since the last PASS: the pictures of the hero and `skaalat`.
+- Hero and `skaalat` viewed: they agree with their alt texts; five electrons and five protons, proton uud.
+- The other five figures viewed: charges, 511 keV, 1,022 MeV and the W⁻ vertex right.
+- Recomputed: neutron decay 0,782 MeV; pion decay 33,912 MeV and its mistakes; muon/electron 207; force ratio 1,2·10³⁶; quark masses 1 % of the proton's.
+- q, B and L summed for every reaction of the tables, the electron capture and the exit ticket: as stated.
+- Conditions kept in the easier text: conservation laws necessary, not always sufficient; proton decay not observed.
+- Hash the same at the start and the end. Not checked from sources: PDG values, the proton lifetime limit.

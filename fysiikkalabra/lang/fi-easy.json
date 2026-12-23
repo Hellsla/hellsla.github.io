@@ -220,6 +220,7 @@
     "notice_legacy": "Prototyyppiversio: tämä oppitunti on tehty ennen nykyistä tarkistustapaa. Se odottaa uudistusta. Sisältö voi vielä muuttua.",
     "notice_draft": "Luonnos: tätä oppituntia ei ole vielä tarkistettu.",
     "why_marker": "Miksi",
+    "what_marker": "Mikä",
     "goal_note": "Täsmennys",
     "kc_title": "Luvun tärkeät käsitteet",
     "kc_optional": "Vapaaehtoinen",
@@ -1374,7 +1375,19 @@
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
-      "nopea": "nopea"
+      "nopea": "nopea",
+      "kuvio_valinta": "Voimakuvio",
+      "valmis": "valmis",
+      "rakenna": "rakenna itse",
+      "tarkista": "Tarkista",
+      "p_paino": "paino $\\overline{G}$",
+      "p_tuki": "tukivoima $\\overline{N}$",
+      "p_naru": "narun tai kahvan voima $\\overline{F}$",
+      "p_kitka": "kitka $\\overline{F}_\\mu$",
+      "p_liike": "liikevoima",
+      "k_voimat": "Kaikki kappaleeseen vaikuttavat voimat ovat mukana. Kuviossa ei ole keksittyjä voimia.",
+      "k_suunnat": "Jokainen voima osoittaa oikeaan suuntaan.",
+      "k_suuruudet": "Nuolten pituudet ovat oikeassa suhteessa, kun suuruudet tiedetään. Voimia ei ole sekoitettu komponentteihin, nopeuteen tai kiihtyvyyteen."
     },
     "fy4-4": {
       "kaynnista": "Käynnistä",
@@ -1498,8 +1511,8 @@
       "vk2": "$\\text{Punnuksen voimakuvio}$",
       "vk1_kaksi": "$\\text{Kappaleen }m_1\\text{ voimakuvio}$",
       "vk2_kaksi": "$\\text{Kappaleen }m_2\\text{ voimakuvio}$",
-      "lukemat1": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br>$\\Sigma F_1 = {{s1}}\\,\\text{N}$, $\\Sigma F_2 = {{s2}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$",
-      "lukemat2": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br>$\\Sigma F_1 = {{s1}}\\,\\text{N}$, $\\Sigma F_2 = {{s2}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$"
+      "lukemat1": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$",
+      "lukemat2": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-7": {
       "kaynnista": "Käynnistä",
@@ -1799,7 +1812,10 @@
       "lbl_y2": "$y_2$",
       "lbl_sum": "$y_1 + y_2$",
       "lbl_t": "$t$",
-      "lbl_ap": "$\\pm A_\\text{P}$"
+      "lbl_ap": "$\\pm A_\\text{P}$",
+      "vaihe": "Lähteiden vaihe-ero: {{f}} jaksoa",
+      "etaisyys": "Viivan etäisyys lähteistä $L = {{L}}\\,\\text{cm}$",
+      "lbl_line_l": "$L = {{L}}\\,\\text{cm}$"
     },
     "fy5-13": {
       "tilanne": "Tilanne",
@@ -1836,7 +1852,9 @@
       "lbl_b": "Raon leveys $b = {{b}}\\,\\text{cm}$",
       "lbl_b_este": "Esteen leveys $b = {{b}}\\,\\text{cm}$",
       "huygens": "Näytä alkeisaallot",
-      "selite": "Sininen: tuleva aalto, vihreä: heijastunut aalto. Altaassa aalto tulee vasemmalta.",
+      "selite_koysi": "Nuoli näyttää, mihin suuntaan pulssi kulkee.",
+      "selite_seina": "Sininen: tuleva aalto, vihreä: heijastunut aalto.",
+      "selite_allas": "Aalto tulee altaaseen vasemmalta.",
       "lukemat_koysi": "$t = {{t}}\\,\\text{s}$: lähtevän pulssin poikkeama $y = +{{y0}}\\,\\text{cm}$<br><strong>Heijastuneen pulssin poikkeama $y_\\text{h} = {{yh}}\\,\\text{cm}$</strong><br>Köyden pään poikkeama $y_\\text{pää} = {{ye}}\\,\\text{cm}$",
       "lukemat_seina": "Tulokulma $\\alpha = {{a}}^\\circ$<br><strong>Heijastuskulma $\\beta = {{be}}^\\circ$</strong><br>Heijastuneen säteen ja seinän pinnan välinen kulma ${{pi}}^\\circ$",
       "lukemat_rako": "$\\lambda = {{l}}\\,\\text{cm}$, $b = {{b}}\\,\\text{cm}$, $b/\\lambda = {{s}}$<br><strong>Leviämiskulma $\\theta = {{th}}^\\circ$</strong>",
@@ -1958,7 +1976,12 @@
       "sulake": "$\\text{sulake paloi}$",
       "com": "$\\text{COM}$",
       "vma": "$\\text{V}\\ \\text{mA}$",
-      "a10": "$10\\,\\text{A}$"
+      "a10": "$10\\,\\text{A}$",
+      "pos_ei": "ei kytketty",
+      "sama_johdin_rivi": "Molemmat mittapäät ovat samassa johtimessa. Niiden välillä ei ole jännitettä.",
+      "punainen_paa": "punainen mittapää",
+      "musta_paa": "musta mittapää",
+      "ei_kytketty_rivi": "Mittari ei ole kytketty piiriin"
     },
     "fy6-1": {
       "mittaa": "Mittaa",
@@ -2279,7 +2302,8 @@
       "vastus": "Etuvastus $R = {{R}}\\,\\Omega$",
       "valo": "Irradianssi $G = {{G}}\\,\\text{W/m}^2$",
       "kuorma": "Kuormitusvastus $R = {{R}}\\,\\Omega$",
-      "selite": "Violetti nuoli: virran suunta. Oranssi suorakulmio: kennon teho.",
+      "selite_led": "Violetti nuoli: virran suunta.",
+      "selite_kenno": "Violetti nuoli: virran suunta. Oranssi suorakulmio: kennon teho.",
       "lukemat-led": "<strong>Virta $I = {{I}}\\,\\text{mA}$</strong><br>Diodin jännite $U_\\text{D} = {{UD}}\\,\\text{V}$, vastuksen jännite $U_R = {{UR}}\\,\\text{V}$<br>Diodin teho $P_\\text{D} = {{PD}}\\,\\text{mW}$",
       "lukemat-kenno": "Jännite $U = {{U}}\\,\\text{V}$, virta $I = {{I}}\\,\\text{mA}$<br><strong>Teho $P = {{P}}\\,\\text{W}$</strong><br>Oikosulkuvirta $I_\\text{k} = {{Ik}}\\,\\text{mA}$, tyhjäkäyntijännite $U_\\text{t} = {{Ut}}\\,\\text{V}$",
       "ylikuorma": "$\\text{virta yli } 20\\,\\text{mA}$",
@@ -2369,6 +2393,14 @@
       "akseli_ulos": "$P_\\text{ulos}\\ (\\text{mW})$"
     },
     "fy7-8": {
+      "values": {"linja": "voimajohto"},
+      "nakyma": "Näkymä",
+      "muuntaja": "muuntaja",
+      "linja": "voimajohto",
+      "n1": "Ensiökäämin kierroksia $N_1 = {{n}}$",
+      "n2": "Toisiokäämin kierroksia $N_2 = {{n}}$",
+      "r": "Kuorman resistanssi $R = {{R}}\\,\\Omega$",
+      "lukemat_muuntaja": "$U_1 = {{u1}}\\,\\text{V}$ (vaihtojännite), $U_2 = {{u2}}\\,\\text{V}$<br>$I_1 = {{i1}}\\,\\text{A}$, $I_2 = {{i2}}\\,\\text{A}$, $P = {{p}}\\,\\text{W}$",
       "jannite": "Siirtojännite $U = {{U}}\\,\\text{kV}$",
       "teho": "Teho $P = {{P}}\\,\\text{MW}$",
       "pituus": "Johdon pituus $l = {{l}}\\,\\text{km}$",
@@ -2395,7 +2427,11 @@
       "selite": "Vihreät ristit: kenttä osoittaa paperiin päin. Sininen nuoli: käämin nopeus. Tummempi vihreä: alue, jossa vuo kulkee käämin läpi.",
       "lukemat": "<strong>Induktiojännite $e = {{e}}\\,\\text{mV}$</strong><br>Magneettivuo $\\Phi = {{Phi}}\\,\\text{mWb}$, aika $t = {{t}}\\,\\text{s}$",
       "tulos": "<br>Läpikulku: sisääntulossa $e = {{e1}}\\,\\text{mV}$ ajan $\\Delta t = {{dt}}\\,\\text{s}$, kentän sisällä $e = {{e2}}\\,\\text{mV}$",
-      "odottaa": "<br>Aja käämi kentän läpi. Läpikulun lukemat näkyvät sitten tässä."
+      "odottaa": "<br>Aja käämi kentän läpi. Läpikulun lukemat näkyvät sitten tässä.",
+      "kaami_nimi": "käämi",
+      "liike": "Liike",
+      "vakio": "samalla vauhdilla",
+      "itse": "liikuta itse"
     },
     "fy7-6": {
       "pudota": "Pudota",
@@ -2530,6 +2566,13 @@
       "lahetin": "lähetinkäämi"
     },
     "fy7-13": {
+      "values": {"hila": "hila"},
+      "raot": "Raot",
+      "kaksi": "kaksi rakoa",
+      "yksi": "yksi rako",
+      "d": "Rakojen väli $d = {{d}}\\,\\mu\\text{m}$",
+      "b": "Raon leveys $b = {{b}}\\,\\mu\\text{m}$",
+      "intensiteetti": "intensiteetti",
       "N": "Viivatiheys $N = {{n}}$ viivaa millimetrillä",
       "lambda": "Aallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "L": "Varjostimen etäisyys $L = {{L}}\\,\\text{m}$",
@@ -2759,6 +2802,9 @@
       "ei_kuvaa_kanvas": "$\\text{ei kuvaa}$"
     },
     "fy4-17": {
+      "F_noste": "$\\overline{F}_\\text{noste}$",
+      "F_sauva": "$\\overline{F}_\\text{p}$",
+      "F_vastus": "$\\overline{F}_\\text{v}$",
       "kaynnista": "Käynnistä",
       "tauko": "Tauko",
       "jatka": "Jatka",
@@ -2803,7 +2849,7 @@
     "page_title": "{{code}} · Haastetehtävät",
     "description": "{{code}} {{title}}: vaikeampia tehtäviä, mallivastaukset ja pisteytysohjeet. Voit arvioida oman ratkaisusi.",
     "lead": "Näissä tehtävissä kukaan ei kerro, mitä kaavaa käytetään. Päätä itse, mitkä ilmiöt ja mallit kuuluvat tilanteeseen. Ratkaise tehtävä paperille. Perustele ratkaisusi niin kuin ylioppilaskokeessa. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
-    "howto": "Ratkaise tehtävä ensin itse paperille tai tietokoneelle. Saat käyttää laskinta, taulukkokirjaa ja kuvaajaohjelmaa. Kirjoita näkyviin perustelut, kaavat, sijoitukset ja vastaukset yksiköineen.",
+    "howto": "Ratkaise tehtävä ensin itse paperille tai tietokoneelle. Saat käyttää laskinta, taulukkokirjaa ja kuvaajaohjelmaa. Kirjoita näkyviin perustelut, kaavat, sijoitukset ja vastaukset yksikköineen.",
     "points": "{{n}} p",
     "task_n": "tehtävä {{n}}",
     "task_points": {
@@ -2864,7 +2910,7 @@
     "graph_fit": "Piirsin pisteisiin sopivan suoran tai käyrän. En yhdistänyt pisteitä murtoviivaksi.",
     "graph_read": "Luin kulmakertoimen tai muun suureen kuvaajasta. Käytin kahta pistettä, jotka ovat suoralla kaukana toisistaan. Kirjoitin tai merkitsin pisteet näkyviin.",
     "equation": "Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla ennen kuin sijoitin lukuarvot.",
-    "calculation": "Sijoitin lukuarvot yksiköineen ja laskin tuloksen.",
+    "calculation": "Sijoitin lukuarvot yksikköineen ja laskin tuloksen.",
     "units_precision": "Kirjoitin vastaukseen yksikön ja pyöristin vastauksen lähtötietojen tarkkuuden mukaan.",
     "reasonableness": "Tarkistin, onko tulos järkevä. Vertasin sitä tuttuun arvoon tai arvioon ja kirjoitin, mitä huomasin.",
     "uncertainty": "Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina). Sanoin myös, mistä se tulee.",
@@ -3381,8 +3427,32 @@
     "tier_1": "Rutiini",
     "tier_2": "Perus",
     "tier_3": "YO-tyyli",
-    "heat_comp": {"concept": "Käsitteet", "math": "Laskenta", "graph": "Kuvaajat", "experiment": "Kokeellisuus", "communication": "Selittäminen", "transfer": "Soveltaminen"},
-    "heat_unit": {"fy9-koe": "Koe", "fy9-mittaaminen": "Mittaus", "fy9-kokeellisuus": "Koetyö", "fy9-energia": "Energia", "fy9-lampo": "Lämpö", "fy9-kaasut": "Kaasut", "fy9-liike": "Liike", "fy9-voimat": "Voimat", "fy9-sailymislait": "Säilymis", "fy9-ympyraliike": "Ympyrä", "fy9-aallot": "Aallot", "fy9-tasavirta": "Virta", "fy9-sahkokentta": "Kenttä", "fy9-magnetismi-valo": "Magn.", "fy9-moderni": "Moderni", "fy9-harjoituskoe": "Harjoit."},
+    "heat_comp": {
+      "concept": "Käsitteet",
+      "math": "Laskenta",
+      "graph": "Kuvaajat",
+      "experiment": "Kokeellisuus",
+      "communication": "Selittäminen",
+      "transfer": "Soveltaminen"
+    },
+    "heat_unit": {
+      "fy9-koe": "Koe",
+      "fy9-mittaaminen": "Mittaus",
+      "fy9-kokeellisuus": "Koetyö",
+      "fy9-energia": "Energia",
+      "fy9-lampo": "Lämpö",
+      "fy9-kaasut": "Kaasut",
+      "fy9-liike": "Liike",
+      "fy9-voimat": "Voimat",
+      "fy9-sailymislait": "Säilymis",
+      "fy9-ympyraliike": "Ympyrä",
+      "fy9-aallot": "Aallot",
+      "fy9-tasavirta": "Virta",
+      "fy9-sahkokentta": "Kenttä",
+      "fy9-magnetismi-valo": "Magn.",
+      "fy9-moderni": "Moderni",
+      "fy9-harjoituskoe": "Harjoit."
+    },
     "title": "Valmentaja",
     "description": "Valmentaja ehdottaa tehtäviä sen mukaan, mitä olet jo tehnyt tällä laitteella.",
     "diag": "Aloita diagnoosilla",
@@ -3544,7 +3614,7 @@
     "rules": "Kokeen osat",
     "rule_all": "vastaa kaikkiin kohtiin. Saat enintään {{max}} p.",
     "rule_choose": "valitse {{n}} tehtävästä {{choose}}. Yksi tehtävä on {{points}} p. Tästä osasta saat enintään {{max}} p.",
-    "max": "Kokeesta saat enintään {{max}} p. Tehtävien pisteet ovat yhteensä {{offered}} p, mutta kaikki tehtävät eivät lasketa.",
+    "max": "Kokeesta saat enintään {{max}} p. Tehtävien pisteet ovat yhteensä {{offered}} p, mutta kaikkia tehtäviä ei lasketa.",
     "minutes": "Varaa aikaa noin {{minutes}} minuuttia.",
     "howto": "Kirjoita ratkaisut paperille tai tietokoneelle. Saat käyttää laskinta, taulukkokirjaa ja kuvaajaohjelmaa. Avaa mallivastaus vasta, kun koko koe on valmis.",
     "correct": "Oikea vastaus: {{option}}",

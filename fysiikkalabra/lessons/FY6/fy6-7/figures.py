@@ -31,6 +31,7 @@ def power_time():
     f.rect(ax.X(0), ax.Y(0.10), ax.X(2.0) - ax.X(0), ax.Y(0) - ax.Y(0.10), fill, INK, 2)
     # kettle: 2,0 kW for 0,10 h
     f.rect(ax.X(0), ax.Y(2.0), ax.X(0.10) - ax.X(0), ax.Y(0) - ax.Y(2.0), fill, INK, 2)
+    f.line(ax.X(0), ax.Y(0.10), ax.X(0.10), ax.Y(0.10), INK, 2, "4 3")          # the television is on from t = 0, also behind the kettle's area
     f.tex(ax.X(0.10) + 14, ax.Y(2.0) - 2, r"\text{vedenkeitin}", "start", w=150, bg=True)
     f.tex(ax.X(0.10) + 14, ax.Y(2.0) + 30, r"E = 0{,}20\,\text{kWh}", "start", w=170, bg=True)
     f.tex(ax.X(1.0), ax.Y(0.10) - 50, r"\text{televisio}", "middle", w=130, bg=True)

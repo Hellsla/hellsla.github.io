@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f74428be12fa4613
+CONTENT-HASH: 002dbea345a82798
 
 ## Blocking
-- none
+None. Both earlier findings are fixed: the s1 a list renders as a list, and the eight Vastaus blocks now read as whole sentences.
 
 ## Polish
-- [Minor] solutions.md, "Alumiinin määrä" (v-1280-0, v-390-0, v-360-0) — the second formula now begins with `\cdot`, which KaTeX sets as an ordinary symbol: at 1280 it reads "m ·150", with a gap before the dot and none after, and on a phone the second line starts with a tight "·150" — end the first formula instead: `$2700\,\text{kg/m}^3 \cdot 5{,}0 \cdot 10^{4}\,\text{m} \cdot {}$ $150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$` (the same in en and fi-easy).
+- [Minor] tasks.json s4 e (new text). NYT: "vähän levyn spektrin huipun aallonpituudella" -> UUSI: "vähän aihion spektrin huipun aallonpituudella" ("levy" can be taken for the window pane).
+- [Minor] fy7-s1-implanter: the label $\overline{B}$ touches the chamber frame -> move it about 8 px inward.
+- [Minor] s5 d. NYT: "Kulmina ero on vain $20{,}64^\circ$ ja $20{,}70^\circ$ eli noin $0{,}05^\circ$" -> UUSI: "Maksimit ovat kulmissa $20{,}64^\circ$ ja $20{,}70^\circ$, joten eroa on vain noin $0{,}05^\circ$".
+- [Minor] s4 e. NYT: "kumpikin kääntää aallon" -> UUSI: "kumpikin kääntää aallon vaiheen".
+- [Minor] s1 d Vastaus. NYT: "$B \approx 0{,}207\,\text{T}$ ja $\Delta x" -> UUSI: "$B \approx 0{,}207\,\text{T}$, ja $\Delta x".
 
 ## Checked
-- Delta: the diff of fi solutions.md (three formulas split, nothing else).
-- d5/fi-360-0, fi-390-0 (boron mass ratio) and fi-360-2, fi-390-2 (short-circuit force): both wrap before ≈, readable, nothing clipped, spacing sound.
-- Own renders of the aluminium mass paragraph at 360, 390 and 1280 px (scratchpad v-*-0.png): wraps at the split, nothing clipped, units and exponents intact.
-- Figures and the rest of the page are unchanged and were not reopened.
+- Full read (earlier round): packet tasks.json and solutions.md, whole page at 390 px with every Mallivastaus open, 6 figures at 390 and 1280.
+- Delta f60eb315eb..HEAD: s1 a list, Vastaus of s1 d, s2 a, s2 c, s3 a–c, s4 a, s4 c, s5 b, s2 c rounding and rubric, s4 e task and Annettu; diff read. Captured at 390 and 1280 (preview/FY7-sovella.html): the list, s1 d, s2 a, s2 c Sijoitus note, s3 b, s3 c, s4 a, s4 c, s5 b, s4 e. s2 c Vastaus and s3 a also captured at both widths.
+- No KaTeX errors or page overflow. Values not recomputed (science role).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

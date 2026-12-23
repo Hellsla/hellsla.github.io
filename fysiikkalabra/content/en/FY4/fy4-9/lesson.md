@@ -2,7 +2,7 @@
 
 > **Why** can a high jumper fall backwards over the bar onto a thick mat without getting hurt, even though a similar fall onto hard ground would be dangerous?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a high jump at an outdoor stadium on a summer day. In the middle the jumper arches backwards over the bar, and under the bar is a thick blue landing mat. A dashed line shows the path of the jumper, curving over the bar and down onto the mat. In the background are the stands and the running track, and next to the mat there is grass." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a high jump at an outdoor stadium on a summer day. The jumper crosses the bar with their back towards it: the body is arched above the bar, the head and shoulders are already past it and the legs follow. A dashed line shows the path of the jumper, curving over the bar and down onto a thick blue landing mat. In the background are the stands and the running track." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-9-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -128,9 +128,9 @@ The same applies to stopping. When a moving object is stopped, the change in its
 </svg>
 
 ```pysahdy
-A cart stops against a hard and against a soft buffer. Why does the soft buffer exert a smaller force on the cart?
+A cart stops against a hard and against a soft bumper. Why does the soft bumper exert a smaller force on the cart?
 ---
-In both cases the change in momentum and the impulse are equal. The soft buffer stops the cart over a longer time, so a smaller force is enough.
+In both cases the change in momentum and the impulse are equal. The soft bumper stops the cart over a longer time, so a smaller force is enough.
 ```
 
 ### Rebounding changes momentum more than stopping
@@ -171,7 +171,7 @@ On the left is the impulse of the net force and on the right the change in momen
 ```kaavat
 impulse-momentum principle :: \overline{I} = \Delta\overline{p}
 ```
-where $\Delta\overline{p} = \overline{p} - \overline{p}_0$ is the change in momentum ($\text{kg}\cdot\text{m/s}$) and $\overline{I}$ the impulse of the net force acting on the object ($\text{N}\cdot\text{s}$). In words: the momentum of an object changes by as much as the net force gives it impulse. For example, when a $2.0\,\text{kg}$ cart is pushed in the direction of motion with a net force of $4.0\,\text{N}$ for $0.50\,\text{s}$, the impulse is $2.0\,\text{N}\cdot\text{s}$, and the velocity of the cart increases by $1.0\,\text{m/s}$.
+where $\Delta\overline{p} = \overline{p} - \overline{p}_0$ is the change in momentum ($\text{kg}\cdot\text{m/s}$) and $\overline{I}$ the impulse of the net force acting on the object ($\text{N}\cdot\text{s}$). In words: the change in an object's momentum is equal to the impulse that the net force gives it. For example, when a $2.0\,\text{kg}$ cart is pushed in the direction of motion with a net force of $4.0\,\text{N}$ for $0.50\,\text{s}$, the impulse is $2.0\,\text{N}\cdot\text{s}$, and the velocity of the cart increases by $1.0\,\text{m/s}$.
 
 ### Signs in one dimension
 Before calculating, a positive direction is chosen. Velocities, momenta and forces that point in the opposite direction get a minus sign. When a ball rebounds straight back from a wall at the same speed and the positive direction is towards the wall, $p_0 = mv$ and $p = -mv$, so $\Delta p = -mv - mv = -2mv$. The change points away from the wall, in the same direction as the force of the wall on the ball.
@@ -194,7 +194,7 @@ In a collision the force is not constant: it grows from zero to its greatest val
 ```latex
 F_\text{avg} = \frac{|\Delta p|}{\Delta t}
 ```
-where $F_\text{avg}$ is the average force ($\text{N}$), $|\Delta p|$ the magnitude of the change in momentum ($\text{kg}\cdot\text{m/s}$) and $\Delta t$ the duration of the collision ($\text{s}$). The formula gives the magnitude of the average force. The $x$-component of the average force is signed, $F_{\text{avg},x} = \tfrac{\Delta p_x}{\Delta t}$; for example, the component of the force of a stopping bumper is negative when the cart moves in the positive direction. In the graph the average force is the height of the rectangle whose area is the same as the area under the curve. The greatest magnitude of a changing force is always larger than the magnitude of the average force.
+where $F_\text{avg}$ is the average force ($\text{N}$), $|\Delta p|$ the magnitude of the change in momentum ($\text{kg}\cdot\text{m/s}$) and $\Delta t$ the duration of the collision ($\text{s}$). The formula gives the magnitude of the average force. The $x$-component of the average force is signed, $F_{\text{avg},x} = \tfrac{\Delta p_x}{\Delta t}$; for example, the component of the force of a stopping bumper is negative when the cart moves in the positive direction. In the graph the average force is the height of the rectangle whose area is the same as the area under the curve. The greatest magnitude of a changing force is always at least as large as the magnitude of the average force.
 
 <svg data-fig="keskivoima" viewBox="0 0 600 330" role="img" aria-label="Diagram, no numerical values: during a collision the force F grows from zero to its greatest value and falls back to zero during the time interval Delta t. The area under the curve is the impulse I. A rectangle drawn with dashed lines, whose height is the average force F_avg and whose width is Delta t, has the same area as the region under the curve." style="max-width:100%;font-size:24px">
   <line x1="79" y1="262" x2="484" y2="262" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>

@@ -56,9 +56,15 @@ def plate_model(d, L=0.20, N=40):
 
 
 def plate_lines(E, d, count, L=0.20, xlim=0.15, ylim=0.085, ds=0.0006):
-    out = []
-    for i in range(count):
-        x, y = -L / 2 + (i + 0.5) * L / count, d / 2 - 1e-4
+    """count lines, half on each side of the middle, with the same flux between neighbours in the plane y = 0: the density
+    of the lines is then the field strength there. Each is traced from the middle to the lower plate and mirrored up."""
+    out = []; step, h = 0.0166, 1e-4                                       # step: the spacing at the middle, in metres
+    x, flux, starts = 0.0, 0.0, []
+    while len(starts) < count // 2:
+        flux += abs(E(x + h / 2, 0.0)[1]) * h; x += h
+        if flux >= (len(starts) + 0.5) * step * abs(E(0.0, 0.0)[1]): starts.append(x)
+    for x0 in [-x for x in reversed(starts)] + starts:
+        x, y = x0, 0.0
         pts = [(x, y)]
         for k in range(1500):
             ex, ey = E(x, y); e = math.hypot(ex, ey)
@@ -68,10 +74,13 @@ def plate_lines(E, d, count, L=0.20, xlim=0.15, ylim=0.085, ds=0.0006):
             if abs(x) > xlim or abs(y) > ylim:
                 break
             if y <= -d / 2 and abs(x) <= L / 2 + 0.002:
-                pts.append((x, -d / 2)); break
-            if k % 3 == 2:
+                pts = [p for p in pts if p[1] > -d / 2 + 0.002]         # beside the strips of the model the field is grainy
+                (xa, ya), (xb, yb) = pts[-2], pts[-1]
+                xe = xb + (xb - xa) * (yb + d / 2) / max(ya - yb, 1e-6)      # straight on to the plate, never past its end
+                pts.append((max(-L / 2 + 0.001, min(L / 2 - 0.001, xe)), -d / 2)); break
+            if k % 6 == 5:
                 pts.append((x, y))
-        out.append(pts)
+        out.append([(px, -py) for px, py in reversed(pts[1:])] + pts)
     return out
 
 
@@ -124,7 +133,7 @@ def field_between(f, cx, cy, sc, d, count, ylim=0.085):
     E = plate_model(d)
     for pts in plate_lines(E, d, count, ylim=ylim):
         P = [(cx + x * sc, cy - y * sc) for x, y in pts]
-        polyline(f, P, FIELD, 2)
+        f.path("M" + " L".join(f"{x:.2f},{y:.2f}" for x, y in P), stroke=FIELD, w=2, extra='stroke-linejoin="round"')
         if len(P) > 4:
             head_on(f, P, FIELD)
 
@@ -147,10 +156,10 @@ def testivaraus():
         f.arrow(px, 112, px + 86, 112, FIELD, 4, 16)
         f.tex(px + 50, 84, r"\overline{E}", "middle", FIELD, w=40)
         if sign > 0:
-            f.arrow(px + 14, 170, px + 96, 170, FORCE, 4, 16)
+            f.arrow(px + 12, 170, px + 96, 170, FORCE, 4, 16)
             f.tex(px + 64, 142, r"\overline{F}", "middle", FORCE, w=40)
         else:
-            f.arrow(px - 14, 170, px - 92, 170, FORCE, 4, 16)
+            f.arrow(px - 12, 170, px - 92, 170, FORCE, 4, 16)
             f.tex(px - 60, 142, r"\overline{F}", "middle", FORCE, w=40)
         f.tex(ox + 150, 280, r"\overline{F} = q\overline{E}", "middle", w=170)
     return f.svg()
@@ -162,7 +171,8 @@ def kenttaviivat():
             "lähtee tasaisesti joka suuntaan kaksitoista vihreää suoraa kenttäviivaa nuolet ulospäin; viivat harvenevat "
             "kauempana varauksesta. Oikealla positiivinen ja yhtä suuri negatiivinen varaus vierekkäin. Kenttäviivat lähtevät "
             "positiivisesta varauksesta ja kaartuvat negatiiviseen varaukseen; viivat ovat tiheimmillään varausten "
-            "lähellä ja niiden välissä. Viivat eivät leikkaa toisiaan.")
+            "lähellä ja niiden välissä. Viivat eivät leikkaa toisiaan. Kuvan reunaan katkeavat viivat jatkuvat kuvan "
+            "ulkopuolella, ja negatiiviseen varaukseen tulee yhtä monta viivaa kuin positiivisesta lähtee.")
     f.line(250, 20, 250, 320, RULE, 2, "6 6")
     # a point charge
     cx, cy = 125, 165
@@ -189,13 +199,16 @@ def kenttaviivat():
         for _ in range(900):
             ex, ey = E(x, y); e = math.hypot(ex, ey)
             x, y = x + ex / e * 1.5, y + ey / e * 1.5
-            if math.hypot(x - qb[0], y - qb[1]) < 24 or not (262 < x < 588 and 26 < y < 290):
+            if math.hypot(x - qb[0], y - qb[1]) < 24 or not (272 < x < 588 and 40 < y < 290):
                 break
             pts.append((x, y))
-        pts = pts[::4] + [pts[-1]]
-        polyline(f, pts, FIELD, 2)
-        if len(pts) > 6:
-            head_on(f, pts, FIELD)
+        pts = pts[::2] + [pts[-1]]
+        # a line cut by the frame comes back to -Q: its mirror image about the middle, x = 430, run the other way
+        cut = math.hypot(x - qb[0], y - qb[1]) >= 24
+        for line in [pts] + ([[(qa[0] + qb[0] - px, py) for px, py in reversed(pts)]] if cut else []):
+            polyline(f, line, FIELD, 2)
+            if len(line) > 6:
+                head_on(f, line, FIELD)
     big_charge(f, *qa, 1, 22)
     big_charge(f, *qb, -1, 22)
     f.tex(430, 312, r"+Q \text{ ja } -Q", "middle", w=170)
@@ -217,7 +230,7 @@ def levyt(points=False):
                 "viivat kaartuvat ulospäin ja harvenevat. Levyjen välissä on kaksi samanlaista positiivista palloa eri kohdissa, "
                 "ja kumpaankin kohdistuu yhtä suuri punainen voimanuoli F alaspäin, kentän suuntaan.")
     cx, cy, sc, d = 300, 172, 2000, 0.06
-    field_between(f, cx, cy, sc, d, 12, ylim=0.08)
+    field_between(f, cx, cy, sc, d, 14, ylim=0.08)
     top, bot = cy - d / 2 * sc, cy + d / 2 * sc
     plate(f, 100, 500, top, 1)
     plate(f, 100, 500, bot, -1)
@@ -232,7 +245,7 @@ def levyt(points=False):
             charge(f, x, y, 1)
             f.arrow(x, y + 13, x, y + 54, FORCE, 4, 15)
             f.tex(x + 12, y + 38, r"\overline{F}", "start", FORCE, w=40, bg=True)
-        f.tex(540, cy, r"\overline{E}", "start", FIELD, w=40)
+        f.tex(556, cy, r"\overline{E}", "start", FIELD, w=40)
     return f.svg()
 
 
@@ -262,7 +275,7 @@ def tyo():
     f.line(xq, top + 22, xq, bot - 10, MUTED, 2, "6 5")
     charge(f, xq, top + 30, 1)
     f.tex(xq - 20, top + 30, "q", "end", w=26, bg=True)
-    f.arrow(xq, top + 44, xq, top + 104, FORCE, 4, 15)
+    f.arrow(xq, top + 42, xq, top + 104, FORCE, 4, 15)
     f.tex(xq + 12, top + 82, r"\overline{F} = q\overline{E}", "start", FORCE, w=130, bg=True)
     # the distance d
     xd = 552
@@ -321,9 +334,9 @@ def elektroni():
     f.tex(108, ym + 26, r"\overline{v}", "middle", VEL, w=36)
     xe = 320; ye = ym - 70 * ((xe - x0) / (x1 - x0)) ** 2
     charge(f, xe, ye, -1)
-    f.arrow(xe - 8, ye - 14, xe - 8, ye - 60, FORCE, 4, 15)
+    f.arrow(xe - 8, ye - 8, xe - 8, ye - 60, FORCE, 4, 15)
     f.tex(xe - 18, ye - 46, r"\overline{F}", "end", FORCE, w=40, bg=True)
-    f.arrow(xe + 10, ye - 14, xe + 10, ye - 50, ACC, 4, 15)
+    f.arrow(xe + 10, ye - 6, xe + 10, ye - 50, ACC, 4, 15)
     f.tex(xe + 20, ye - 40, r"\overline{a}", "start", ACC, w=36, bg=True)
     f.tex(60, ym + 34, r"-e", "middle", w=40)
     return f.svg()
@@ -518,7 +531,7 @@ def _opt_electron(name, desc, e_down, f_dir):
     f.tex(cx - 22, cy, r"-", "end", w=24, bg=True)
     if f_dir:
         s = -1 if f_dir == "up" else 1
-        f.arrow(cx, cy + s * 18, cx, cy + s * 62, FORCE, 4, 15)
+        f.arrow(cx, cy + s * 14, cx, cy + s * 62, FORCE, 4, 15)
         f.tex(cx + 14, cy + s * 42, r"\overline{F}", "start", FORCE, w=40, bg=True)
     return f.svg()
 

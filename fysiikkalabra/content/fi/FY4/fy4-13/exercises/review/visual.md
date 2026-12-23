@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 703dc8fddc98e45f
+CONTENT-HASH: bde6056cbfba8069
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md Kaava lines — "..., joten ..., joten ..." chains repeat "joten"; optional smoother "ja".
+- [Minor] 7-18 Voimakuvio: the text lists the wheel's forces, but the diagram draws only the cabin and counterweight — add the wheel or drop that sentence.
+- [Minor] 7-18 Sijoitus, 390 px: $T$ stands alone on the first line and $\cdot\,9{,}81\,\text{m/s}^2$ on its own line — put $T =$ with the fraction.
+- [Minor] 7-21 task, 390 px: the data table caption wraps to one or two words per line (shared table style).
 
 ## Checked
-- fy4-13-open-exercises-L2-1280-6.png (Atwood task): Kaava starts from Newton's second law per body, T − m1g = m1a, derives m2; force figure beside it intact; Sijoitus rows aligned, nothing clipped.
-- Other changed Kaava lines read in the diff: basic equations before the derived formula, numbers and answers unchanged.
+- Delta, 390 px, details opened, own element captures of the built preview: 7-18 and 7-21 cards, figures vaunut, ex-atwood, ex-kaksi-koetta.
+- The reworded 7-21 solution text and the vaunut figure render; arrow pairs read as equal.
+- No .katex-error, no horizontal scroll. 1280 px and other tasks not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

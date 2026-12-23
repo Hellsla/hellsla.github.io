@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8607a19c4ea3f167
+CONTENT-HASH: e004e6a8fb79f15b
 
 ## Blocking
 
 ## Polish
-- exit-ticket.json:3 — for a laser diode, "threshold" usually means the lasing threshold current — say "the voltage at which it starts to conduct" (carried over).
-- inquiry.json:306 — "about 0.1 V lower … for every LED": the data give 0.06–0.12 V — write "0.06–0.12 V lower" (carried over).
-- inquiry.json:114 and 213 — "as in real LEDs" is unconditional, while lesson.md says the difference is no universal value — "as in many real LEDs" (carried over).
+- The three polish items of the previous report (exit ticket "threshold"; "about 0.1 V lower"; "as in real LEDs") concern text this diff does not change.
 
 ## Checked
-- Read in full (English): lesson.md (each figure as its alt text and labels, not looked at as a picture), inquiry.json, exit-ticket.json, meta.json, figures.json; the git diff since the passed version. sim.js and lesson-answers.py, shared by all languages, were read with the Finnish lesson. This replaces my earlier report of today, written from the diff alone.
-- The change: 1.602e-19 C x 1.22 V / 3.00e14 Hz = 6.5148e-34 J s, so 6.51e-34 J s and -1.7 % are right; 6.52 was a double rounding. No old value is left.
-- Six-LED line: my fit gives 4.054e-15 V s, -0.050 V, h = 6.494e-34 J s (-2.0 %); the redrawn dashed line now cuts the axis below zero, as the English alt text says.
-- Theory numbers (1.97 V, 2.5 V, gap ratio 1.4, 6.7e-34), the model currents at 2.20 V, the red LED's I–U values, U_k = 1.880 V, transfer 953.8 nm, check 2 6.675e-34 J s and exit ticket 3.06 V recomputed: all agree with the English text.
-- Every choice has exactly one right option; the English feedback, hints, mistakes and model answers say the same physics as the Finnish.
-- meta.json: the five new prior-knowledge lines are right.
-- Energy: "internal energy … transferred to the surroundings as heat"; colour from the energy gap, brightness from the current, throughout.
+- Delta review. Read: the diff, the previous report, the start of the theory, and by search the reflection prompt and the threshold-voltage passages of lesson.md. The rest of the lesson was not read again.
+- The new question "why do LEDs of different colours light up at different voltages" is true in the lesson's model: colour sets hf ≈ E_g, and eU_k ≈ hf, so the threshold voltage differs. The theory and the summary answer it.
+- It no longer says which colour needs the higher voltage; the summary still teaches the direction (shorter wavelength, greater threshold voltage).
+- The reflection prompt repeats the same question, and both say the same as the Finnish.
+- No number, formula, option or experiment is in the diff. No screenshot opened.
+- Hash the same at the start and the end.

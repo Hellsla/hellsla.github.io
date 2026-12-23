@@ -1,7 +1,7 @@
 [
   {
-    "q": "Voimala tuottaa vuorokaudessa $0{,}14\\,\\text{TJ}$. Kotitalous käyttää $50\\,\\text{MJ}$. Kuinka monen kotitalouden vuorokauden tarpeen tuotanto kattaa?",
-    "a": "$0{,}14\\,\\text{TJ} = 140\\,000\\,\\text{MJ}$. Lasketaan $140\\,000\\,\\text{MJ} : 50\\,\\text{MJ} = 2800$. Tuotanto kattaa $2800$ kotitalouden vuorokauden tarpeen."
+    "q": "Voimala tuottaa vuorokaudessa $0{,}14\\,\\text{TJ}$. Kotitalous käyttää vuorokaudessa $50\\,\\text{MJ}$. Kuinka monelle kotitaloudelle voimalan vuorokaudessa tuottama energia riittää yhdeksi vuorokaudeksi?",
+    "a": "$0{,}14\\,\\text{TJ} = 140\\,000\\,\\text{MJ}$. Lasketaan $140\\,000\\,\\text{MJ} : 50\\,\\text{MJ} = 2800$. Energia riittää $2800$ kotitaloudelle yhdeksi vuorokaudeksi."
   },
   {
     "q": "Taskulampun paristo luovuttaa $12\\,\\text{kJ}$, josta $3\\,\\text{kJ}$ muuttuu valoksi. Mihin loput $9\\,\\text{kJ}$ muuttuvat? Miksi energiaa ei ole kadonnut?",

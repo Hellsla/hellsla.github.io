@@ -60,6 +60,6 @@
   "mp-lisa-ei-muunnosta": "Muunna pinta-ala neliömetreiksi ja paine kilopascaleiksi.",
   "mp-lisa-kerroin-vaarin": "Muunsit pinta-alan väärin: $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$. Paine kysytään kilopascaleina.",
   "mp-m-ei-muunnosta": "Muunna $\\text{kPa}$ pascaleiksi ja $\\text{cm}^{2}$ neliömetreiksi.",
-  "mp-m-ei-g": "$g$ puuttuu: paino on $mg$, joten $m=\\Delta p\\,A/g$."
+  "mp-m-ei-g": "Tarkista yksiköt ja jako $g$:llä: $m=\\Delta p\\,A/g$, jossa $\\Delta p$ on pascaleina ja $A$ neliömetreinä."
  }
 }

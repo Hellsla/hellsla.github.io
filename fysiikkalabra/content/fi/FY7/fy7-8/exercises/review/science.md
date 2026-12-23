@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9d097573ebce40fc
-SCOPE: delta numbers,reflow from 619f4ca1980ab94e base c48271b
+CONTENT-HASH: 622ecbb9da6428a6
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md:189 (L3-04, Kaava): the row $R = 0{,}040\,\tfrac{\Omega}{\text{km}} \cdot s$ is still missing, though Sijoitus a) uses it. Put it back as the first row of the chain.
-- solutions.md (L3-04, Sijoitus): the chain now ends at $R P^2 t\,(1/U_\text{A}^2 - 1/U_\text{B}^2)\cdot\text{hinta}$, but Sijoitus still goes through $I$, $P_\text{h}$ and $E$ step by step. That is fine because parts a) and b) ask for those values. A one-line substitution into the final form would show that it gives the same $1{,}515\cdot 10^{6}\,\text{€}$.
+- solutions.md:239 (L2-09, reasonableness) — with the line of L3-04 (0.040 Ω per kilometre of line) 4.0 Ω is a line of 100 km, not hundreds — "Muutaman ohmin resistanssi sopii satojen kilometrien voimajohdolle." → "Muutaman ohmin resistanssi sopii noin sadan kilometrin voimajohdolle."
 
 ## Checked
-- Delta: only the Kaava lines of L3-04 and L2-09 changed. No number, answer, Muunnokset or Sijoitus changed. The hash was the same at the start and the end.
-- L3-04: $E = P_\text{h} t = R P^2 t / U^2$ is correct at constant $P$ and $R$ (two-wire model, as Periaate says).
-- L3-04: säästö $= (E_\text{A} - E_\text{B})\cdot\text{hinta} = R P^2 t\,(1/U_\text{A}^2 - 1/U_\text{B}^2)\cdot\text{hinta}$ is correct, with the same $R$, $P$ and $t$ for both options.
-- L3-04, recomputed from the final form: $6{,}0\,\Omega$, $200\,\text{MW}$, $8760\,\text{h}$, $220/400\,\text{kV}$, $50\,\text{€/MWh}$ give $1{,}5149\cdot 10^{6}\,\text{€}$. The step-by-step route and answers.py give the same ($1{,}514901$).
-- L2-09: $R = P_\text{h}/I^2 = 0{,}030\,P/(P/U)^2 = 0{,}030\,U^2/P$ is correct algebra. This closes my earlier polish item.
-- L2-09, recomputed: $0{,}030\cdot(200\cdot10^{3}\,\text{V})^2 / (200\cdot10^{6}\,\text{W}) = 6{,}0\,\Omega$. This matches Sijoitus and answers.py.
-- Both new final forms are dimensionally right ($\Omega\cdot\text{W}^2\cdot\text{h}/\text{V}^2 = \text{Wh}$; $\text{V}^2/\text{W} = \Omega$).
+- L2-09 recomputed: P_h = 0.020 · 200 MW = 4.0 MW, I = 1000 A, R = 4.0 Ω; it agrees with answers.py, the key and the solution. At 100 kV the share is 8.0 %, as the check says.
+- Figure loss-graph-curve drawn and looked at: the curve is 4.0 Ω · P/U², so it passes (200 kV; 2.0 %) and (100 kV; 8.0 %), both grid points; the description says the same and neither gives R.
+- L3-05: P₀ = 0.6 kW, a = 1.3/6400 = 2.03 · 10⁻⁴ kW⁻¹, P_out = 54.35 kW. The reason for the row is right: a loss read to ±0.1 kW has the smallest relative error where the loss is largest.
+- L3-05: rows 20, 40 and 60 kW give 49.0, 56.6 and 55.5 kW. Tolerance 0.1 accepts 48.9–59.8 kW, so every defensible row passes, and 60 kW read straight from the table does not.
+- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
+- Delta review of the diff and the solutions it touches. Hash 622ecbb9da6428a6 at the start and the end.

@@ -17,5 +17,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Wave speed, frequency and wavelength: $v = f\\lambda$.",
+    "card:fy5-poikittainen-aaltoliike": "A wave can be transverse or longitudinal.",
+    "card:fy5-heijastuminen": "At a boundary between two materials, part of a wave is reflected back.",
+    "card:fy5-diffraktio": "The longer the wavelength compared with the obstacle, the more the wave bends.",
+    "card:fy5-kuuloalue": "A person hears frequencies from about $20\\,\\text{Hz}$ to $20\\,\\text{kHz}$."
+  }
 }

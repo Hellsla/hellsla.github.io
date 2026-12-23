@@ -5,7 +5,7 @@
   "goals": [
     "LOPS FY6: batteries and the charging circuit of a battery",
     "LOPS FY6: electric power and Joule's law",
-    "LOPS FY6: electrical safety: fuse, enclosure rating (IP rating) and dielectric strength",
+    "LOPS FY6: electrical safety: fuse, protection class and dielectric strength",
     "Clarification: an applied chapter, not a review: the ideas of the module are combined in a new, everyday situation"
   ],
   "prerequisites": [
@@ -19,5 +19,12 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-nimellisjannite": "A battery's energy is nominal voltage times capacity: $W = UQ$.",
+    "card:fy6-sahkoenergia": "At constant power $E = Pt$, and a device's mains current is $I = P : U$.",
+    "card:fy6-sulake": "A fuse protects a cable from overheating.",
+    "card:fy6-vikavirtasuoja": "A residual current device protects a person from leakage current.",
+    "card:fy2-hyotysuhde": "Efficiency is the useful energy divided by the energy taken in."
+  }
 }

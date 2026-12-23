@@ -606,7 +606,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että lopussa massa on pienempi tai kokonaissidosenergia suurempi ($28{,}3\\,\\text{MeV} > 2{,}2\\,\\text{MeV} + 8{,}5\\,\\text{MeV}$). Erotus vapautuu energiana.",
+       "text": "Kirjoitin, että lopussa massa on pienempi tai kokonaissidosenergia suurempi ($28{,}3\\,\\text{MeV}$ $> 2{,}2\\,\\text{MeV} + 8{,}5\\,\\text{MeV}$). Erotus vapautuu energiana.",
        "tag": "concept",
        "points": 1
       },
@@ -687,7 +687,7 @@
      },
      "criteria": [
       {
-       "text": "Kirjoitin, että atomi absorboi vain fotonin, jonka energia on täsmälleen kahden tason erotus.",
+       "text": "Kirjoitin, että atomi absorboi vain fotonin, jonka energia on täsmälleen kahden tason erotus, ellei fotoni ionisoi atomia.",
        "tag": "concept",
        "points": 1
       },

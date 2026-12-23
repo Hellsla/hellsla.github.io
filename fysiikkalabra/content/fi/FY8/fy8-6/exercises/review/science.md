@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: dc18568ac6652a0b
+CONTENT-HASH: 5dfeae0cb974ad6b
 
 ## Blocking
 
 ## Polish
-- lessons/FY8/fy8-6/answers.py:25 — the comment still ends "-> 0,0625 eV" while the shown answer is 0,06 eV — update the comment when the file is next edited.
+- solutions.md, L3-05 Periaate — "Samalla menetelmällä mitatut LEDit ovat samalla suoralla": the lesson says that the difference varies from LED to LED — write "ovat likimain samalla suoralla".
+- answers.py:25 — the comment still ends "-> 0,0625 eV" while the shown answer is 0,06 eV (carried over).
 
 ## Checked
-- Read (Finnish): the diff since the passed version; task text, answer, `mistakes` and full solution of L1-01, L1-04, L1-05, L2-04 and L3-03; task and solution of L2-07 and L3-04; answers.py. The other tasks are unchanged and were not read again.
-- L2-07 recomputed: hc/e (1/620 nm - 1/640 nm) = 0.0625 eV. Wavelengths off by 0.5 nm in opposite directions give 0.0594 and 0.0656 eV, so "0,059…0,066 eV" and one significant figure (0,06 eV) are right.
-- Tolerance 0.05 run through `flJudge` (templates/virhe.js): 0,06, 0,0625 and 0,063 are accepted, 0,05 and 0,07 are not. The old 0.03 did not by itself accept the shown answer 0,06 (4 % from 0.0625).
-- L2-07 Sijoitus, Vastaus, Järkevyys, exercises.json and answers.py agree.
-- Mistake values recomputed: L1-01 1.95 (eV); L1-04 hc/1.42 in nm = 1.399e-16; L1-05 4.10e-15/e = 25 593; L2-04 hc/(e x 110 nm) = 11.27 eV; L3-03 15 mW/20 mA = 75 %. Each feedback names the error that gives its number, and none gives the answer away.
-- `flJudge` answers "no" for all five, so each feedback can show.
-- The answers of those tasks recomputed: 3.124e-19 J, 873.2 nm, 6.568e-34 J s, 0.5413 eV, 22.08 %; the solutions reach the same values.
+- Full review: read every task, choice, feedback, mistake hint and solution, and part of answers.py.
+- All numeric answers recomputed with my own formulas; keys and solutions agree (level 1: 3,124 · 10⁻¹⁹ J, 2,362 eV, 4,612 · 10¹⁴ Hz, 873,2 nm, 6,568 · 10⁻³⁴ J s, 539,1 nm, 6,242).
+- L2-05: fit to the five points 1,90–2,30 V gives 61,5 mA/V and U_k = 1,857 V. The tolerance 0.02 accepts 1,823–1,897 V, so neither 1,80 V nor hc/(eλ) = 1,908 V passes.
+- L2-06 +3,65 %, L2-07 0,0625 eV, L2-08 (6,38 ± 0,34) · 10⁻³⁴ J s; the accepted value is inside, one right conclusion.
+- L2-09 and L2-10 read from the redrawn graph (viewed): the line passes (5,8; 2,30) and (7,0; 2,80); 516,9 nm and 0,095 V. The tolerances allow a sensible reading error and the rounded 0,1 V.
+- L3-01 and L3-04 fits: 4,212 and 4,208 · 10⁻¹⁵ V s, h 6,748 and 6,742 · 10⁻³⁴ J s; a constant offset leaves the slope as it is.
+- L3-02 2,4 · 10⁻³⁵ J s, L3-03 22,1 %, L3-05 486 nm, ends 477 and 496 nm.
+- Mistake values 1,399 · 10⁻¹⁶, 11,27 and 75 come from the errors their hints name.
+- The answer check was not run; ranges are computed from key and tolerance.

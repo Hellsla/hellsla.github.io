@@ -80,7 +80,8 @@ new p5((p) => {
     }
     lF.html(__('voima', { F: tx(m.F, 0) })); lD.html(__('etaisyys', { d: tx(m.d, 2) })); lA.html(__('kulma', { a: tx(m.al, 0) }));
     const tila = tulos === null ? __('ei_yritetty') : tulos ? __('aukesi') : __('ei_liiku');
-    readout.html(__('lukemat', { F: tx(m.F, 0), d: tx(m.d, 2), a: tx(m.al, 0), r: tx(m.r, 3), M: tx(m.M, 1), tila: tila }));
+    const veil = slA.elt.disabled && !slF.elt.disabled;                  // experiment 1 (angle locked, force free) asks for M: keep it out of the readout
+    readout.html(__('lukemat', { F: tx(m.F, 0), d: tx(m.d, 2), a: tx(m.al, 0), r: tx(m.r, 3), M: veil ? '?' : tx(m.M, 1), tila: tila }));
     const fh = Math.round((narrow ? 14 : 13) * k), U = narrow ? 0.8 * k : Math.max(1, 0.8 * k);
     labels = [];
     p.background(250);
