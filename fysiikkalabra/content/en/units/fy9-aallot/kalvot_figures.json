@@ -15,7 +15,7 @@
  "kaiku": "echo",
  "takana ": "behind ",
  "edessä ": "in front ",
- "ilmapatsas soi, vesi ei": "the air column sounds, not the water",
+ "ilmapatsas soi, vesi ei": "air sounds, not water",
  "kieli": "string",
  "avoin putki": "open tube",
  "suljettu putki": "closed tube",
@@ -29,5 +29,16 @@
  "ilma ": "air ",
  "vesi ": "water ",
  "jousi tai heiluri (pieni kulma)": "spring or pendulum (small angle)",
- "Kuvitus: uimahalli poikkileikkauksena. Taustalla laatoitettu seinä ja korkeat ikkunat. Vasemmalla allasreunalla on uinninvalvojan korkea tuoli, jonka käsinojalta roikkuu pilli. Pillistä lähtee ilmaan tiheästi toisiaan seuraavia aaltorintamien kaaria kohti allasta. Oikealla allas sivulta nähtynä: vesi, pinnalla ratamerkkiköysi kohoineen ja pohjalla tumma ratamerkintä. Veden alla samat aaltorintamat jatkuvat noin neljä kertaa harvempina.": "Illustration: a swimming hall in cross-section. In the background a tiled wall and tall windows. On the left, at the edge of the pool, is the lifeguard's tall chair, with a whistle hanging from its armrest. From the whistle, closely spaced arcs of wavefronts spread through the air towards the pool. On the right the pool seen from the side: water, a lane rope with floats on the surface and a dark lane marking on the bottom. Under the water the same wavefronts continue about four times farther apart."
+ "Kuvitus: uimahalli poikkileikkauksena. Taustalla laatoitettu seinä ja korkeat ikkunat. Vasemmalla allasreunalla on uinninvalvojan korkea tuoli, jonka käsinojalta roikkuu pilli. Pillistä lähtee ilmaan tiheästi toisiaan seuraavia aaltorintamien kaaria kohti allasta. Oikealla allas sivulta nähtynä: vesi, pinnalla ratamerkkiköysi kohoineen ja pohjalla tumma ratamerkintä. Veden alla samat aaltorintamat jatkuvat noin neljä kertaa harvempina.": "Illustration: a swimming hall in cross-section. In the background a tiled wall and tall windows. On the left, at the edge of the pool, is the lifeguard's tall chair, with a whistle hanging from its armrest. From the whistle, closely spaced arcs of wavefronts spread through the air towards the pool. On the right the pool seen from the side: water, a lane rope with floats on the surface and a dark lane marking on the bottom. Under the water the same wavefronts continue about four times farther apart.",
+ "Aalto narussa: harmaa katkoviiva on alkuperäinen aalto ja sininen uusi aalto.": "A wave on a string: the grey dashed line is the original wave and the blue one the new wave.",
+ "Harmonisen värähtelyn paikka x ajan t funktiona on sinimuotoinen käyrä, joka alkaa kohdasta x = A. Amplitudi A on merkitty tasapainoasemasta huippuun ja jaksonaika T kahden huipun väliin.": "The position x of simple harmonic motion as a function of time t is a sine curve that starts at x = A. The amplitude A is marked from the equilibrium position to a crest and the period T between two crests.",
+ "Kaksi aaltoa ja niiden summa. Vasemmalla aallot ovat samassa vaiheessa ja summa on kaksinkertainen, oikealla vastakkaisessa vaiheessa ja summa on nolla.": "Two waves and their sum. On the left the waves are in phase and the sum is twice as large; on the right they are in opposite phase and the sum is zero.",
+ "Kolme seisovaa aaltoa perustaajuudella, kaikki pituudeltaan L: kieli, avoin putki ja toisesta päästä suljettu putki. S on solmu ja K kupu.": "Three standing waves at the fundamental frequency, all of length L: a string, an open pipe and a pipe closed at one end. S is a node and K an antinode.",
+ "Liikkuvan äänilähteen aaltorintamat: liikkeen edessä tiheämmässä ja takana harvemmassa.": "Wavefronts of a moving sound source: closer together ahead of the motion and farther apart behind it.",
+ "Tunnistuskaavio: mitä tehtävässä kerrotaan ja mitä käytetään.": "Recognition chart: what the task tells you and what to use.",
+ "Kaksi samannäköistä kuvaajaa: ylempi on yhden kohdan poikkeama ajan funktiona, josta luetaan jaksonaika T. Alempi on narun muoto yhdellä hetkellä, josta luetaan aallonpituus lambda.": "Two similar-looking graphs: the upper one is the displacement of one point as a function of time, from which the period T is read. The lower one is the shape of the string at one instant, from which the wavelength lambda is read.",
+ "Sama 3,0 kHz vihellys ilmassa ja vedessä yhden metrin matkalla. Ilmassa aallonpituus on lyhyt, vedessä pitkä.": "The same 3.0 kHz whistle in air and in water over a distance of one metre. The wavelength is short in air and long in water.",
+ "Huutaja seisoo vastapäätä kalliota. Ääni kulkee kalliolle ja kaikuna takaisin: matka on kaksi kertaa etäisyys d.": "A shouting person stands facing a cliff. The sound travels to the cliff and back as an echo: the distance is twice d.",
+ "Vaunu on kiinnitetty jousella seinään vaakasuoralla kitkattomalla alustalla. Vaunu vedetään tasapainoasemasta amplitudin A verran ja päästetään irti.": "A cart is attached to a wall by a spring on a horizontal frictionless surface. The cart is pulled the amplitude A away from equilibrium and released.",
+ "Kaksi samanlaista koeputkea, joiden suulle puhalletaan. Vasemmassa on vähän vettä ja pitkä ilmapatsas, oikeassa paljon vettä ja lyhyt ilmapatsas.": "Two identical test tubes that are blown across at the mouth. The left one has little water and a long air column, the right one much water and a short air column."
 }

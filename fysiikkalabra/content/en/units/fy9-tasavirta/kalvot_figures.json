@@ -13,5 +13,14 @@
  "lamppu": "lamp",
  "vastus": "resistor",
  "valot ": "lights ",
- "laukku ": "cool box "
+ "laukku ": "cool box ",
+ "Ihanteellinen jännitelähde, lamppu 1 ja sen rinnalla lamppu 2, jonka haarassa on avoin kytkin.": "An ideal voltage source, lamp 1 and in parallel with it lamp 2, whose branch has an open switch.",
+ "Virtapiiri: virtamittari A sarjassa vastuksen kanssa ja jännitemittari V vastuksen rinnalla.": "A circuit: ammeter A in series with a resistor and voltmeter V in parallel with the resistor.",
+ "Ylhäällä kaksi vastusta sarjassa, alhaalla rinnan.": "Two resistors in series at the top, in parallel at the bottom.",
+ "12 V:n akku, johon LED-valot 6,0 W ja kylmälaukku 48 W on kytketty rinnan.": "A 12 V battery with 6.0 W LED lights and a 48 W cool box connected in parallel.",
+ "Tunnistuskaavio: mitä tehtävässä kerrotaan ja mitä käytetään.": "Recognition chart: what the task tells you and what to use.",
+ "Sarjapiiri, jossa lampun molemmin puolin on virtamittari.": "A series circuit with an ammeter on both sides of the lamp.",
+ "Lähde 12 V ja sarjassa vastukset 20 ohmia ja 40 ohmia.": "A 12 V source with resistors of 20 ohms and 40 ohms in series.",
+ "Hehkulampun ja vastuksen virta jännitteen funktiona: vastuksella suora, lampulla kaartuva käyrä.": "Current as a function of voltage for a filament lamp and a resistor: a straight line for the resistor, a bending curve for the lamp.",
+ "18 V:n lähde, vastus 4,0 ohmia sarjassa ja sen jälkeen rinnan vastukset 10 ohmia ja 15 ohmia.": "An 18 V source, a 4.0 ohm resistor in series and after it 10 ohm and 15 ohm resistors in parallel."
 }

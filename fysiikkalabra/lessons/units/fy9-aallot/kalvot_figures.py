@@ -77,7 +77,7 @@ def opt_double(): return _option(3, 1)
 
 
 def graphs():
-    f = Fig("kal-aa-kuvaajat", 680, "Kaksi samannäköistä kuvaajaa: ylempi on yhden kohdan poikkeama ajan funktiona, josta luetaan "
+    f = Fig("kal-aa-kuvaajat", 710, "Kaksi samannäköistä kuvaajaa: ylempi on yhden kohdan poikkeama ajan funktiona, josta luetaan "
             "jaksonaika T. Alempi on narun muoto yhdellä hetkellä, josta luetaan aallonpituus lambda.", size=40)
     for y0, xl, lab, title, col in ((200, r"t", r"T", r"\text{yksi kohta, aika kuluu}", COLD),
                                     (540, r"x", r"\lambda", r"\text{koko naru, yksi hetki}", VELOCITY)):
@@ -186,7 +186,7 @@ def standing():
 
 
 def interference():
-    f = Fig("kal-aa-interf", 520, "Kaksi aaltoa ja niiden summa. Vasemmalla aallot ovat samassa vaiheessa ja summa on kaksinkertainen, "
+    f = Fig("kal-aa-interf", 540, "Kaksi aaltoa ja niiden summa. Vasemmalla aallot ovat samassa vaiheessa ja summa on kaksinkertainen, "
             "oikealla vastakkaisessa vaiheessa ja summa on nolla.", size=40)
     for x, ph, lab, head in ((20, 1, "vahvistuu", r"\Delta s = \lambda"), (320, -1, "heikkenee", r"\Delta s = \lambda/2")):
         f.tex(x + 130, 30, head, "middle", INK, 40, 260)

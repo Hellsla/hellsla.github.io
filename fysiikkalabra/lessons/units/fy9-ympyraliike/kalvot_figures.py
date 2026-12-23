@@ -107,7 +107,7 @@ def centrifugal():
         f.arrow(210, road, 90, road, FORCE, 9, 30)
         f.tex(130, road + 45, r"\overline{F}_\mu", "middle", FORCE, 46)
         f.line(440, road - 90, 490, road - 20, HOT, 9, cap="round"); f.line(490, road - 90, 440, road - 20, HOT, 9, cap="round")
-        f.tex(500, road - 125, r"\text{ei ole!}", "middle", HOT, 40, 180)
+        f.tex(465, road - 125, r"\text{ei ole!}", "middle", HOT, 40, 250)
     step(f, "x", answer)
     return f.svg()
 

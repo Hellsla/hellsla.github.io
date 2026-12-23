@@ -123,7 +123,7 @@ def bus(answer=False):
 
 def bus_area():
     f = Fig("kal-li-bussi2", 420, "Bussin nopeuskuvaaja, jonka alle jäävä alue on jaettu kolmioon ja suorakulmioon.", size=34)
-    ax = _ax(f, (80, 340), (500, 50), 86, 19, r"t\,(\text{s})", r"v\,(\text{m/s})", xt=(25, 75), yt=(15,))
+    ax = _ax(f, (80, 340), (465, 50), 86, 19, r"t\,(\text{s})", r"v\,(\text{m/s})", xt=(25, 75), yt=(15,))
     ax.area([(0, 0), (25, 15), (25, 0)], GOOD_LIGHT, 0.95); ax.area([(25, 0), (25, 15), (75, 15), (75, 0)], COLD_LIGHT, 0.9)
     ax.line([(0, 0), (25, 15), (75, 15)], COLD, 7)
     f.tex(ax.X(17), ax.Y(3.5), r"A_1", "middle", INK, 40); f.tex(ax.X(50), ax.Y(7), r"A_2", "middle", INK, 40)

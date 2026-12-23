@@ -89,7 +89,7 @@ def pendulum():
 def slope_points():
     f = Fig("kal-mi-pisteet", 480, "Mittauspisteet ja niihin sovitettu suora. Kulmakerroin luetaan suoran kahdesta kaukana toisistaan "
             "olevasta pisteestä.", size=34)
-    ax = Axes(f, (80, 410), (520, 60), x=(0, 8), y=(0, 8), xticks=[], yticks=[], xlabel=r"x", ylabel=r"y", grid=False, arrow_room=28)
+    ax = Axes(f, (80, 410), (520, 80), x=(0, 8), y=(0, 8), xticks=[], yticks=[], xlabel=r"x", ylabel=r"y", grid=False, arrow_room=28)
     ax.line([(0, 1.0), (7.6, 7.08)], INK, 5)
     for x, y in ((1, 2.1), (2, 2.3), (3, 3.7), (4, 3.9), (5, 5.3), (6, 5.5), (7, 6.8)): ax.point(x, y, COLD, 12)
     f.add(OPEN)

@@ -22,7 +22,7 @@
  "Viisi mitattua aikaa lukusuoralla, keskiarvo ja virhearvio.": "Five measured times on a number line, with the mean and the error estimate.",
  "Teline, josta riippuu jousi ja punnus, ja jousen vieressä pystysuora viivain.": "A stand with a spring and a mass hanging from it, and a vertical ruler beside the spring.",
  "Massan kuvaaja tilavuuden funktiona: suora, joka leikkaa pystyakselin kohdassa 85 grammaa.": "Graph of mass against volume: a line meeting the vertical axis at 85 grams.",
- "pitäisi kulkea origosta, ei kulje": "should pass the origin, does not",
+ "pitäisi kulkea origosta, ei kulje": "misses the origin, should not",
  "Heiluri: ohuen langan päässä punnus, pituus L ripustuspisteestä punnuksen keskipisteeseen, punnus heilahtaa pienessä kulmassa.": "Pendulum: a bob on a thin string, length L from the pivot to the centre of the bob, swinging through a small angle.",
  "Kuvitus: koulun laboratorion pöytä. Vasemmalla teräksisessä telineessä riippuu langan varassa kuparinen heilurin punnus, joka on heilahtanut sivuun; katkoviivakaari näyttää heilahduksen. Pöydällä on metrimitta ja sekuntikello. Oikealla on avoin vihko, jonka ruudukolla on mittauspisteitä ja niiden lomitse vedetty suora. Kuvassa ei ole tekstiä.": "Illustration: a school laboratory bench. On the left, a copper pendulum bob hangs on a string from a steel stand and has swung to one side; a dashed arc shows the swing. On the bench are a metre rule and a stopwatch. On the right is an open notebook whose grid shows measurement points and a straight line drawn among them. The picture has no text."
 }

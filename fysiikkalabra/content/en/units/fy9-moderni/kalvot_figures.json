@@ -26,5 +26,6 @@
  "a": "l",
  "gammasäteilyn suojan paksuus": "thickness of gamma shielding",
  "veden ionisaatio": "ionisation of water",
- "fotonin energia (log)": "photon energy (log)"
+ "fotonin energia (log)": "photon energy (log)",
+ "MBq": "MBq"
 }

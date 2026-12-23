@@ -66,7 +66,7 @@ def field_force(q=False):
 
 def inverse_square():
     f = Fig("kal-sk-neliö", 460, "Coulombin voima etäisyyden funktiona: kaksinkertaisella etäisyydellä voima on neljäsosa.", size=40)
-    ax = Axes(f, (100, 370), (550, 40), x=(0, 3.4), y=(0, 1.15), xticks=[], yticks=[], xlabel=r"r", ylabel=r"F", grid=False, arrow_room=28)
+    ax = Axes(f, (100, 370), (525, 40), x=(0, 3.4), y=(0, 1.15), xticks=[], yticks=[], xlabel=r"r", ylabel=r"F", grid=False, arrow_room=28)
     ax.curve(lambda x: 1 / (x * x), 0.95, 3.2, FORCE, 7)
     for x, y in ((1, 1), (2, 0.25)):
         if x == 2: f.add('<g class="f" data-f="x">')

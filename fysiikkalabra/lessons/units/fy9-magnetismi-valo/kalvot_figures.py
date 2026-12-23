@@ -103,7 +103,7 @@ def line_figure():
     f.arrow(156, 180, 156, 224, INK, 3, 14)
     f.arrow(156, 180, 156, 136, INK, 3, 14)
     f.tex(176, 182, "U", "start", INK, 44)
-    f.tex(75, 300, r"\text{voimala}", "middle", INK, 36, 200)
+    f.tex(100, 300, r"\text{voimala}", "middle", INK, 36, 200)
     f.tex(525, 300, r"\text{kylä}", "middle", INK, 36, 160)
     return f.svg()
 
