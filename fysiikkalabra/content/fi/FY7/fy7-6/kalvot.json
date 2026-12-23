@@ -1,0 +1,148 @@
+{
+  "id": "fy7-6",
+  "title": "Lenzin laki ja pyörrevirrat",
+  "calc": {"coil_e": "400*0.60e-3/0.030"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 6", "fig": "kalvo/title",
+     "keys": ["**Lenzin laki**: induktiovirta vastustaa muutosta", "**Pyörrevirrat** metallikappaleessa", "Jarrutuksen teho $P = Fv$"],
+     "notes": "Paljasta nuolet yksi kerrallaan: nopeus, induktiovirran kenttä, voima. Kysy joka kerta ensin suunta."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Kumpi ehtii ensin kupariputken läpi?", "box": "Ennusta",
+     "left": [
+       {"p": "Magneetti ja samankokoinen, yhtä raskas **magnetoimaton teräskappale** pudotetaan samaan aikaan.", "f": false},
+       {"p": "**A** magneetti ensin", "f": false},
+       {"p": "**B** molemmat yhtä aikaa", "f": false},
+       {"p": "**C** teräskappale ensin", "f": false},
+       {"p": "**D** magneetti tarttuu kupariin eikä putoa", "f": false},
+       {"p": "**Oikein: C.** Vain liikkuva magneetti muuttaa vuota putken seinässä, joten vain sitä jarrutetaan."}
+     ],
+     "right": [{"fig": "kalvo/two-bodies", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kupari ei ole ferromagneettinen aine."},
+
+    {"type": "kokeile", "id": "pudotus", "title": "Magneetti ja teräskappale kupariputkessa", "poster": "kalvo/two-bodies",
+     "notes": "Pudota ensin magneetti, sitten valitse Kappale: magnetoimaton teräskappale. Katso energiapylväitä."},
+
+    {"type": "muistiinpano", "id": "lenz", "title": "Lenzin laki", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "**Induktiovirran** suunta on sellainen, että sen oma magneettikenttä **vastustaa muutosta**, joka virran synnyttää.", "f": false},
+       {"p": "N-napa lähestyy: vuo renkaan läpi **kasvaa**.", "f": "i"},
+       {"p": "Renkaan magneetin puoleinen sivu on **N-napa**.", "f": "i"},
+       {"p": "Rengas **hylkii** magneettia.", "f": "F"}
+     ],
+     "right": [{"fig": "kalvo/ring-near", "f": false}]},
+
+    {"type": "tilanne", "id": "loittonee", "title": "Magneetti vedetään pois",
+     "left": [{"fig": "kalvo/ring-away", "f": false}],
+     "right": [
+       {"p": "Mihin suuntaan virta kiertää nyt?", "f": false},
+       {"p": "Vuo **pienenee**, joten virta kiertää toiseen suuntaan.", "f": "i"},
+       {"p": "Magneetin puoleinen sivu on **S-napa**.", "f": "i"},
+       {"p": "Rengas **vetää** magneettia takaisin.", "f": "F"}
+     ],
+     "notes": "Lenzin laki vastustaa kentän muutosta, ei kenttää: tässä $\\overline{B}_\\text{ind}$ on samaan suuntaan kuin magneetin kenttä."},
+
+    {"type": "pohdi", "id": "energia-pohdi", "title": "Miksi virta ei voisi auttaa muutosta?",
+     "left": [
+       {"p": "Oletetaan, että rengas **vetäisi** lähestyvää magneettia puoleensa. Mitä siitä seuraisi?", "f": false},
+       {"p": "Magneetti kiihtyisi, vuo muuttuisi nopeammin ja veto voimistuisi."},
+       {"p": "Energiaa syntyisi tyhjästä: **ikiliikkuja**."},
+       {"p": "Siksi magneettia liikutettaessa tehdään työtä, joka muuttuu sähköenergiaksi ja lopulta johtimen **sisäenergiaksi**."}
+     ],
+     "right": [{"fig": "kalvo/what-if", "f": false}]},
+
+    {"type": "muistiinpano", "id": "kolme-vaihetta", "title": "Virran suunta kolmessa vaiheessa", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "**1. Vuo:** vuo paperiin sisään **kasvaa**, koska silmukan pinta-ala kasvaa.", "f": false},
+       {"p": "**2. Kenttä:** $\\overline{B}_\\text{ind}$ vastustaa kasvua: **paperista ulos**.", "f": "k"},
+       {"p": "**3. Virta:** oikean käden sääntö: **vastapäivään**, tangossa ylöspäin.", "f": "s"},
+       {"p": "Tankoon kohdistuva voima osoittaa vasemmalle, liikettä vastaan.", "f": "s"}
+     ],
+     "right": [{"fig": "kalvo/rod", "f": false}],
+     "notes": "Jos vuo pienenisi, induktiovirran kenttä osoittaisi samaan suuntaan kuin alkuperäinen kenttä."},
+
+    {"type": "muistiinpano", "id": "pyorrevirta", "title": "Pyörrevirrat", "pen": true,
+     "left": [
+       {"p": "Muuttuva vuo synnyttää umpinaiseen metalliin suljettuja virtasilmukoita, **pyörrevirtoja**.", "f": false},
+       {"p": "Magneetin **alapuolella** vuo kasvaa: pyörrevirta **hylkii** magneettia.", "f": "b"},
+       {"p": "**Yläpuolella** vuo pienenee: pyörrevirta **vetää** sitä.", "f": "a"},
+       {"p": "Molemmat jarruttavat. Kun $F_\\text{j} = G$, vauhti on **vakio**.", "f": "F"},
+       {"p": "Mitä suurempi vauhti, sitä suurempi jarruttava voima.", "f": "F"}
+     ],
+     "right": [{"fig": "kalvo/tube", "f": false}]},
+
+    {"type": "kokeile", "id": "putket", "title": "Muovi, alumiini, kupari ja raollinen putki", "poster": "kalvo/two-bodies",
+     "notes": "Kysy ennuste ennen raollista putkea: rako katkaisee putken ympäri kiertävät virrat, mutta pienemmät pyörrevirrat jäävät. Alumiini johtaa kuparia huonommin."},
+
+    {"type": "muistiinpano", "id": "energia", "title": "Minne energia menee?", "pen": true,
+     "left": [
+       {"p": "Potentiaalienergia muuttuu liike-energiaksi ja putken sisäenergiaksi:", "f": false},
+       {"math": "mgh = \\tfrac{1}{2} m v^2 + Q", "f": "q"},
+       {"math": "Q = mgh - \\tfrac{1}{2} m v^2", "main": true, "f": "q"},
+       {"p": "Tasaisella vauhdilla $F = mg$, ja jarrutuksen teho on", "f": "p"},
+       {"math": "P = F v", "main": true, "f": "p"},
+       {"symbols": [["$Q$", "sisäenergia ($\\text{J}$)"], ["$F$", "voima ($\\text{N}$)"], ["$v$", "vauhti ($\\text{m/s}$)"]], "f": "p"}
+     ],
+     "right": [{"fig": "fy7-6/energy", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Magneetti kupariputkessa", "box": "Esimerkki 1", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "$25\\,\\text{g}$:n magneetti putoaa $1{,}20\\,\\text{m}$:n kupariputken läpi $8{,}0\\,\\text{s}$:ssa, lähes koko matkan tasaisella vauhdilla.", "f": false},
+       {"p": "**a)** Mikä on magneetin vauhti?", "f": false},
+       {"p": "**b)** Kuinka paljon putken sisäenergia kasvaa?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/drop", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: magneetti kupariputkessa", "box": "Ratkaisu 1", "pen": true, "cols": "c64",
+     "left": [
+       {"p": "$m = 0{,}025\\,\\text{kg}$. Ilmanvastus on merkityksetön.", "f": false},
+       {"h": "a) Tasainen vauhti"},
+       {"math": "v = \\frac{h}{t} = \\frac{1{,}20\\,\\text{m}}{8{,}0\\,\\text{s}} = {n:ex-v:2}\\,\\text{m/s}"},
+       {"h": "b) Energia säilyy"},
+       {"math": "mgh = \\tfrac{1}{2} m v^2 + Q \\;\\Rightarrow\\; Q = m\\left(gh - \\tfrac{1}{2} v^2\\right)", "main": true},
+       {"math": "\\begin{aligned} Q &= 0{,}025\\,\\text{kg} \\cdot \\left(9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 1{,}20\\,\\text{m} - \\tfrac{1}{2} (0{,}15\\,\\tfrac{\\text{m}}{\\text{s}})^2\\right) \\\\ &\\approx {n:ex-Q:2}\\,\\text{J} \\end{aligned}"},
+       {"answer": "$v = {n:ex-v:2}\\,\\text{m/s}$ ja $Q \\approx {n:ex-Q:2}\\,\\text{J}$"}
+     ],
+     "right": [{"fig": "kalvo/drop", "f": false}],
+     "notes": "Järkevyys: liike-energiaksi jää vain noin $0{,}1\\,\\%$, joten lähes kaikki lämmittää putkea. Kaksi merkitsevää numeroa kuten massassa ja ajassa."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Magneetti työnnetään käämiin", "box": "Esimerkki 2", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "Vastuksella suljetussa käämissä on $400$ kierrosta. Magneetin N-napa työnnetään käämiin, ja yhden kierroksen läpi kulkeva vuo kasvaa tasaisesti $0{,}60\\,\\text{mWb}$ ajassa $0{,}030\\,\\text{s}$.", "f": false},
+       {"p": "**a)** Kuinka suuri induktiojännite syntyy?", "f": false},
+       {"p": "**b)** Kumpi napa syntyy käämin magneetin puoleiseen päähän? Hylkiikö vai vetääkö käämi magneettia?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/coil", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: magneetti ja käämi", "box": "Ratkaisu 2", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "$\\Delta\\Phi = 0{,}60\\,\\text{mWb} = 0{,}00060\\,\\text{Wb}$", "f": false},
+       {"h": "a) Induktiolaki, suuruus ilman miinusmerkkiä"},
+       {"math": "e = N \\frac{\\Delta\\Phi}{\\Delta t}", "main": true},
+       {"math": "e = 400 \\cdot \\frac{0{,}00060\\,\\text{Wb}}{0{,}030\\,\\text{s}} = {n:coil_e:2}\\,\\text{V}"},
+       {"h": "b) Lenzin laki", "f": "p"},
+       {"p": "Vuo kasvaa, joten induktiovirran kenttä vastustaa kasvua: päähän syntyy **N-napa**, ja käämi **hylkii** magneettia.", "f": "p"},
+       {"answer": "$e = {n:coil_e:2}\\,\\text{V}$; N-napa, käämi hylkii"}
+     ],
+     "right": [{"fig": "kalvo/coil-ans", "f": false}],
+     "notes": "Järkevyys: yhteen kierrokseen indusoituu $0{,}020\\,\\text{V}$, ja $400$ kierroksen jännitteet lasketaan yhteen."},
+
+    {"type": "tilanne", "id": "sovellukset", "title": "Pyörrevirrat hyötykäytössä",
+     "left": [
+       {"img": "pics/fy7/eddy-current-brake.webp", "alt": "Junan pyörrevirtajarru: akselilla metallilevy ja sen vieressä jarruyksikkö.", "f": false},
+       {"p": "**Pyörrevirtajarru:** ei kuluvia jarrupaloja. Hitaassa vauhdissa jarrutus heikkenee.", "f": false}
+     ],
+     "right": [
+       {"img": "pics/fy7/induction-hob.webp", "alt": "Induktioliesi ja teräskattila.", "f": false},
+       {"p": "**Induktioliesi:** pyörrevirrat lämmittävät kattilan pohjaa. Lasi ei johda sähköä.", "f": false}
+     ],
+     "notes": "Myös metallinilmaisin: metallin pyörrevirtojen kenttä havaitaan ilmaisimen kelassa."},
+
+    {"type": "pohdi", "id": "sydan", "title": "Miksi muuntajan sydän on levyistä?",
+     "left": [
+       {"p": "Muuntajan rautasydämessä magneettikenttä vaihtelee jatkuvasti.", "f": false},
+       {"p": "Umpinaisessa sydämessä kiertäisivät **suuret pyörrevirrat**, jotka kuumentaisivat sitä."},
+       {"p": "Eristetyissä levyissä virrat jäävät **pieniksi**, joten energiaa hukkaantuu vähemmän."}
+     ],
+     "right": [{"fig": "fy7-6/core", "crop": "34 2 548 336", "f": false}]}
+  ]
+}
