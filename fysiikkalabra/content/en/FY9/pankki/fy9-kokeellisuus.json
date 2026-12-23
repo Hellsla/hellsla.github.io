@@ -206,6 +206,10 @@
     {
      "value": 0.4,
      "feedback": "That is the whole range. The uncertainty is half of it."
+    },
+    {
+     "value": 14.4,
+     "feedback": "This is the mean of the times. The question asks for the uncertainty, which describes the spread of the results."
     }
    ],
    "ratkaisu": [
@@ -345,6 +349,10 @@
     {
      "value": 2.5,
      "feedback": "You divided the voltage by the current. That would be the resistance in $\\Omega$. Power is the product of voltage and current."
+    },
+    {
+     "value": 0.4,
+     "feedback": "You divided the current by the voltage. Power is the product of voltage and current."
     }
    ],
    "ratkaisu": [
@@ -374,6 +382,10 @@
     {
      "value": 0.22,
      "feedback": "You divided the power by the time. Energy is obtained by multiplying power by time."
+    },
+    {
+     "value": 4.5,
+     "feedback": "You divided the time by the power. Power tells how much energy is transferred every second."
     }
    ],
    "ratkaisu": [
@@ -593,6 +605,10 @@
     {
      "value": 1,
      "feedback": "That is the scale division. The uncertainty is estimated as half of it."
+    },
+    {
+     "value": 0.05,
+     "feedback": "Your value seems to be in centimetres. The answer was asked for in millimetres."
     }
    ],
    "ratkaisu": [
@@ -773,6 +789,10 @@
     {
      "value": 102.5,
      "feedback": "This is the pressure at $+100\\,{}^\\circ\\text{C}$. The sign of the temperature was forgotten: when the temperature falls, the pressure of the gas decreases."
+    },
+    {
+     "value": -27.5,
+     "feedback": "You used only the slope. The line does not pass through the origin, so add the pressure at $0\\,{}^\\circ\\text{C}$."
     }
    ],
    "ratkaisu": [

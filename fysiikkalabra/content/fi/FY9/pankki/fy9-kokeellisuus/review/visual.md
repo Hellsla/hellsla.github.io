@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 74b095ada5be2333
+CONTENT-HASH: 503ea4a24febb66d
 
-Round 3 (delta). Checked: read p-2 JSON in fi, en and fi-easy (no figure field remains; stem and solution fully text). No numbers or units in p-2, so no typography issue. Wording is fluent and consistent with the unit's terms (muutettava, mitattava, vakio; en independent, dependent, controlled); fi-easy uses short sentences and explains "vakiona eli samoina". Round-2 captures of the other tasks are unaffected by this change.
+Delta: uudet mistakes-palautteet, p-6, p-10, p-11, p-17, p-22 (5 uutta kohtaa); fi, en, fi-easy. Arvioitu vain palautteiden kieli, LaTeX, desimaalipilkku/piste ja näkyvän palautteen asettelu (diff ja kuvakaappaukset). LaTeX renderöityy, fi ja fi-easy käyttävät pilkkua ja en pistettä, palaute rivittyy ilman leikkautumista tai ylivuotoa.
+Avatut kuvat: fi ja fi-easy: kaikki 390 px; en: p-10, p-11, p-22 390 px; p-22 1280 px kolmella kielellä, fi p-10 1280 px.
 
 ## Blocking
-None.
+(ei mitään)
 
 ## Polish
-- Round-2 Polish items stand (p-19 unit typesetting, p-22/23/28 axis labels cut in preview, p-15 fi-easy "puuttuvat", p-8 ellipsis spacing, decimal comma in the library's "Oikea vastaus").
+(ei mitään)

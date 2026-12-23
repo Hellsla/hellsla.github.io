@@ -125,6 +125,14 @@
         {
           "value": 245.25,
           "feedback": "Tämä on pelkkä hydrostaattinen paine. Kokonaispaineeseen kuuluu myös paine pinnalla."
+        },
+        {
+          "value": 346250,
+          "feedback": "Annoit paineen pascaleina. Vastaus pyydettiin kilopascaleina."
+        },
+        {
+          "value": 126,
+          "feedback": "Tarkista hydrostaattisen paineen lauseke $\\rho g h$. Yksi tekijä puuttuu."
         }
       ],
       "ratkaisu": [
@@ -261,6 +269,10 @@
         {
           "value": 100,
           "feedback": "Tämä on kuvan paine tilavuudella $20\\,\\text{ml}$. Tilavuus on tässä $50\\,\\text{ml}$, ja paine pienenee tilavuuden kasvaessa."
+        },
+        {
+          "value": 250,
+          "feedback": "Laskit niin, että paine kasvaa tilavuuden kasvaessa. Katso kuvasta, mihin suuntaan paine muuttuu."
         }
       ],
       "ratkaisu": [
@@ -292,6 +304,14 @@
         {
           "value": 140,
           "feedback": "Tämä on viimeinen kuvan piste $350\\,\\text{K}$:ssa. Lämpötila on nyt $400\\,\\text{K}$, joten paine on vielä suurempi."
+        },
+        {
+          "value": 90,
+          "feedback": "Laskit kuin paine pienenisi lämmetessä. Jäykässä astiassa paine on suoraan verrannollinen kelvinlämpötilaan."
+        },
+        {
+          "value": 122.5,
+          "feedback": "Laskit kuin paine pienenisi lämmetessä. Jäykässä astiassa paine on suoraan verrannollinen kelvinlämpötilaan."
         }
       ],
       "ratkaisu": [
