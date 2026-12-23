@@ -372,7 +372,7 @@
       "type": "choice",
       "title": "Etsi virhe",
       "optional": true,
-      "prompt": "Opiskelija laskee ISS:n ratanopeuden, kun asema kiertää $420\\,\\text{km}$:n korkeudella. Hän kirjoittaa\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{\\gamma M}{h}} \\\\ &= \\sqrt{\\frac{3{,}984 \\cdot 10^{14}}{420\\,000}}\\,\\text{m/s} \\\\ &\\approx 30{,}8\\,\\text{km/s} \\end{aligned}$$\n\nmissä hän on laskenut $\\gamma M = 6{,}674 \\cdot 10^{-11} \\cdot 5{,}97 \\cdot 10^{24}\\,\\text{m}^3/\\text{s}^2 = 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$.\n\nMissä on virhe?",
+      "prompt": "Opiskelija laskee ISS:n ratanopeuden, kun asema kiertää $420\\,\\text{km}$:n korkeudella. Hän kirjoittaa\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{\\gamma M}{h}} \\\\ &= \\sqrt{\\frac{3{,}984 \\cdot 10^{14}}{420\\,000}}\\,\\text{m/s} \\\\ &\\approx 30{,}8\\,\\text{km/s} \\end{aligned}$$\n\nmissä hän on laskenut $\\gamma M = 6{,}674 \\cdot 10^{-11}$ $\\cdot 5{,}97 \\cdot 10^{24}\\,\\text{m}^3/\\text{s}^2$ $= 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$.\n\nMissä on virhe?",
       "choices": [
         {
           "text": "Kaavaan on sijoitettu korkeus $h$, vaikka radan säde mitataan Maan keskipisteestä: $r = R + h = 6791\\,\\text{km}$.",

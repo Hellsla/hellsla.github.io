@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1d4695db40bc2abe
+CONTENT-HASH: d6f6e2e4f4e0a0bf
 
 ## Blocking
 
 ## Polish
-- [Minor] sim at 390 px — the sheet $y_1+y_2$ label and the pale plot band are faint against the white panel; optional slightly stronger band tint.
+- [Minor] inquiry.json `howto` (ennallaan) — vaihe-eron ja viivan etäisyyden liukuja ei esitellä — lisää esim. "Liu'uilla voit muuttaa myös viivan etäisyyttä $L$ ja lähteiden vaihe-eroa."
 
 ## Checked
-- Delta only (sim.js graphics: tank rim shading, rimmed paths, shaded sources and P, signal panel shadow, plot-area band, rimmed curves).
-- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-12-ennen-jalkeen.png: all four states at 360, 390 and 1280 px, before and after.
-- fy5-12-sim-390 and fy5-12-sim-1280: labels, readout, controls, no clipping; paths S1-P and S2-P read on both dark and light water; curves and dots distinct; labels still LaTeX; colours unchanged.
+- Delta: one feedback sentence in inquiry.json (wavelength of audible sound, choice 3 of the recap question).
+- Own renders of that question with the feedback open, from the current preview/ at 390 and 1280 px: LaTeX renders, decimal mark correct, unit and wording read well, card layout intact, no horizontal overflow.
+- Existing captures are current for this hash (not reopened: the changed feedback was judged in own renders).
+- Not opened: figures, theory, simulation, exercises (unchanged).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -173,7 +173,7 @@ Keskipakovoima ei ole voima, joka vaikuttaa astronauttiin inertiaalikoordinaatis
 **Muunnokset:** $r = 6371\,\text{km} + 800\,\text{km} = 7171\,\text{km} = 7{,}171 \cdot 10^{6}\,\text{m}$; lopuksi $1\,\text{km/s} = 1000\,\text{m/s}$.
 **Sijoitus:** $\gamma M = 3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. a) $F_1 = \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 500\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 3874\,\text{N}$ ja $F_2 = \dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2 \cdot 2000\,\text{kg}}{(7{,}171 \cdot 10^{6}\,\text{m})^2} = 15\,496\,\text{N}$. b) $v = \sqrt{\dfrac{3{,}984 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{7{,}171 \cdot 10^{6}\,\text{m}}} = 7454\,\text{m/s} = 7{,}454\,\text{km/s}$
 **Vastaus:** raskaamman satelliitin ratanopeus on $7{,}45\,\text{km/s}$, kolme merkitsevää numeroa kuten Maan massassa. Voimat ovat $3{,}87\,\text{kN}$ ja $15{,}5\,\text{kN}$, ja voima on neljä kertaa suurempi raskaammalla. Virhe: oppilas ottaa huomioon vain voiman kasvun mutta ei sitä, että myös kiihdytettävä massa kasvaa nelinkertaiseksi. Kevyen satelliitin ratanopeus on sama $7{,}45\,\text{km/s}$.
-**Järkevyys:** Voima ja ympyräliike täsmäävät: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7{,}171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, sama kuin $F_2$. ISS kiertää $400\,\text{km}$:n korkeudella nopeudella $7{,}66\,\text{km/s}$, ja $800\,\text{km}$:n korkeudella nopeuden pitääkin olla hieman pienempi.
+**Järkevyys:** Voima ja ympyräliike täsmäävät: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7{,}171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, sama kuin $F_2$. ISS kiertää $400\,\text{km}$:n korkeudella nopeudella $7{,}67\,\text{km/s}$, ja $800\,\text{km}$:n korkeudella nopeuden pitääkin olla hieman pienempi.
 
 ## fy5-6-L3-04
 **Annettu:** taulukosta $r$ ja $T$ planeetoille b, c, d ja e, $\gamma = 6{,}674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; tähden massa tuntematon
@@ -296,7 +296,7 @@ $$
 
 Kohta c): aineisto tukee lakia, sillä viiden planeetan pisteet ovat samalla origon kautta kulkevalla suoralla, vaikka $a^3$ kasvaa Merkuriuksesta Jupiteriin yli $2000$-kertaiseksi. Viisi planeettaa ei silti todista lakia yleisesti.
 
-NASAn arvoilla suhde $\tfrac{T^2}{a^3}$ pysyy samana noin $0{,}2\,\%$:n tarkkuudella Merkuriuksesta Marsiin ja Jupiteriin, ja viiden planeetan taulukossa suhteet eroavat toisistaan alle $0{,}4\,\%$. Uloimmilla planeetoilla poikkeama on suurempi: Uranuksen suhde on noin $0{,}3\,\%$, Saturnuksen noin $1{,}3\,\%$ ja Neptunuksen noin $2{,}5\,\%$ Maan arvoa pienempi.
+NASAn arvoilla suhde $\tfrac{T^2}{a^3}$ pysyy samana noin $0{,}2\,\%$:n tarkkuudella Merkuriuksesta Marsiin ja Jupiteriin, ja viiden planeetan taulukossa suhteet eroavat toisistaan alle $0{,}4\,\%$. Uloimmilla planeetoilla taulukon luvuista laskettu suhde poikkeaa enemmän, Neptunuksella noin $2{,}5\,\%$. Se ei ole poikkeama Keplerin laista: näillä planeetoilla taulukon keskietäisyys ja kiertoaika eivät vastaa tarkasti toisiaan.
 
 Kohta d): NASAn arvo on $687{,}0\,\text{d}$, joten ero on $0{,}1\,\text{d}$ eli noin $0{,}02\,\%$.
 

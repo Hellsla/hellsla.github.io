@@ -36,7 +36,7 @@
     },
     {
      "text": "$170\\,000\\,\\text{m}$, koska $\\lambda = v \\cdot f$.",
-     "feedback": "Tulo $v \\cdot f$ antaa yksikön $\\tfrac{\\text{m}}{\\text{s}^2}$, ei metriä. Aallonpituus on nopeus jaettuna taajuudella: $\\lambda = \\tfrac{v}{f} = 0{,}68\\,\\text{m}$. Ääniaallon aallonpituus on kuuloalueella senttimetreistä kymmeniin metreihin."
+     "feedback": "Tulo $v \\cdot f$ antaa yksikön $\\tfrac{\\text{m}}{\\text{s}^2}$, ei metriä. Aallonpituus on nopeus jaettuna taajuudella: $\\lambda = \\tfrac{v}{f} = 0{,}68\\,\\text{m}$. Ääniaallon aallonpituus on kuuloalueella parista senttimetristä noin $17\\,\\text{m}$:iin."
     }
    ],
    "optional": true
@@ -107,10 +107,10 @@
    "id": "simulaatio",
    "stage": "tutki",
    "type": "sim",
-   "text": "Aaltoaltaan kaksi lähdettä värähtelee samassa tahdissa. Siirrä pistettä P katkoviivaa pitkin ja katso, missä vesi värähtelee voimakkaasti ja missä se on lähes levossa.",
-   "howto": "Kuva esittää aaltoallasta ylhäältä: vaalea kohta on aallonharja ja tumma aallonpohja. Säädä *Lähteiden väli* $d$, *Aallonpituus* $\\lambda$ ja *Pisteen P paikka* $x$ katkoviivalla, joka on $L = 8{,}0\\,\\text{cm}$:n päässä lähteistä. Oikealla (puhelimessa alla) näkyy kummankin aallon poikkeama pisteessä P, sininen $y_1$ lähteestä $S_1$ ja violetti $y_2$ lähteestä $S_2$, sekä niiden summa mustana. Lukemat kertovat etäisyydet $s_1$ ja $s_2$, matkaeron $\\Delta s$, suhteen $\\tfrac{\\Delta s}{\\lambda}$ ja amplitudin $A_\\text{P}$ pisteessä P. *Näytä solmuviivat* piirtää viivat, joilla vesi pysyy levossa. *Nopeus* muuttaa vain animaation tahtia; liike on hidastettu.",
-   "model": "Lähteet ovat pistemäisiä ja värähtelevät samassa vaiheessa samalla taajuudella. Kumpikin lähettää ympyränmuotoisen siniaallon, jonka amplitudi on $1{,}0\\,\\text{mm}$. Amplitudin pieneneminen etäisyyden kasvaessa jätetään huomiotta, samoin heijastukset altaan reunoista ja vaimeneminen. Aallon nopeus on $20\\,\\text{cm/s}$. Kaikki luvut ovat mallin arvoja, eivät mitattuja.",
-   "calc": "Lähteet ovat kohdissa $(-\\tfrac{d}{2}, 0)$ ja $(\\tfrac{d}{2}, 0)$ ja piste P kohdassa $(x, L)$, joten $s_1 = \\sqrt{(x + \\tfrac{d}{2})^2 + L^2}$ ja $s_2 = \\sqrt{(x - \\tfrac{d}{2})^2 + L^2}$. Taajuus on $f = \\tfrac{v}{\\lambda}$. Kummankin aallon poikkeama on $y_i = A \\sin\\left(2\\pi\\left(f t - \\tfrac{s_i}{\\lambda}\\right)\\right)$, ja veden poikkeama on superpositio $y = y_1 + y_2$. Amplitudi $A_\\text{P}$ on summan $|y_1 + y_2|$ suurin arvo yhden jakson aikana, laskettuna $360$ hetkestä. Kuvan värit lasketaan samasta summasta altaan jokaisessa kohdassa."
+   "text": "Aaltoaltaan kaksi lähdettä värähtelee samalla taajuudella. Siirrä pistettä P ja katso, missä vesi värähtelee voimakkaasti ja missä se on lähes levossa.",
+   "howto": "Kuva esittää aaltoallasta ylhäältä: vaalea kohta on aallonharja ja tumma aallonpohja. Säädä lähteiden väliä $d$ ja aallonpituutta $\\lambda$. Raahaa pistettä P kuvassa tai siirrä sitä liu'uilla tai nuolinäppäimillä. Oikealla (puhelimessa alla) näkyy kummankin aallon poikkeama pisteessä P, sininen $y_1$ lähteestä $S_1$ ja violetti $y_2$ lähteestä $S_2$, sekä niiden summa mustana. Lukemat kertovat etäisyydet $s_1$ ja $s_2$, matkaeron $\\Delta s$, suhteen $\\tfrac{\\Delta s}{\\lambda}$ ja amplitudin $A_\\text{P}$ pisteessä P. *Näytä solmuviivat* piirtää viivat, joilla vesi pysyy levossa. *Nopeus* muuttaa vain animaation tahtia; liike on hidastettu.",
+   "model": "Lähteet ovat pistemäisiä ja värähtelevät samalla taajuudella. Aluksi ne ovat samassa vaiheessa. Kumpikin lähettää ympyränmuotoisen siniaallon, jonka amplitudi on $1{,}0\\,\\text{mm}$. Amplitudin pieneneminen etäisyyden kasvaessa jätetään huomiotta, samoin heijastukset altaan reunoista ja vaimeneminen. Aallon nopeus on $20\\,\\text{cm/s}$. Kaikki luvut ovat mallin arvoja, eivät mitattuja.",
+   "calc": "Lähteet ovat kohdissa $(-\\tfrac{d}{2}, 0)$ ja $(\\tfrac{d}{2}, 0)$ ja piste P kohdassa $(x, L)$, joten $s_1 = \\sqrt{(x + \\tfrac{d}{2})^2 + L^2}$ ja $s_2 = \\sqrt{(x - \\tfrac{d}{2})^2 + L^2}$. Taajuus on $f = \\tfrac{v}{\\lambda}$. Kummankin aallon poikkeama on $y_i = A \\sin\\left(2\\pi\\left(f t - \\tfrac{s_i}{\\lambda}\\right)\\right)$, ja veden poikkeama on superpositio $y = y_1 + y_2$. Jos lähteillä on vaihe-ero, lähteen $S_2$ aalto on sen verran jäljessä. Amplitudi $A_\\text{P}$ on summan $|y_1 + y_2|$ suurin arvo yhden jakson aikana, laskettuna $360$ hetkestä. Kuvan värit lasketaan samasta summasta altaan jokaisessa kohdassa."
   },
   {
    "id": "koe-1",

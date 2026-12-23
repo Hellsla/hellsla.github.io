@@ -1791,7 +1791,10 @@
       "lbl_y2": "$y_2$",
       "lbl_sum": "$y_1 + y_2$",
       "lbl_t": "$t$",
-      "lbl_ap": "$\\pm A_\\text{P}$"
+      "lbl_ap": "$\\pm A_\\text{P}$",
+      "vaihe": "Phase difference of the sources: {{f}} of a period",
+      "etaisyys": "Distance of the line from the sources $L = {{L}}\\,\\text{cm}$",
+      "lbl_line_l": "$L = {{L}}\\,\\text{cm}$"
     },
     "fy5-11": {
       "kaynnista": "Start",

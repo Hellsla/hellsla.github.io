@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 330028742104c0ba
+CONTENT-HASH: 5ffc6c4c03fb8a4f
 
 ## Blocking
 
 ## Polish
-- [Minor] sim 390 px — the "poikkeama pisteessä P" caption sits tight against the lower edge of the wave field; a few pixels of space would help.
+- [Minor] inquiry.json "Käyttöohje" (ennallaan) — vaihe-eron ja viivan etäisyyden liukuja ei esitellä, eikä sanaa vaihe-ero selitetä — lisää esim. "Liu'uilla voit myös siirtää katkoviivaa. Voit myös asettaa, kuinka paljon lähde S2 on jäljessä lähteestä S1."
 
 ## Checked
-- Delta: only the simulation's drawing code changed (water rim shading, paths with a pale rim, shadowed sources and P, signal panel shadow, graph-paper plot area, curves with a pale rim).
-- fy5-12-sim-390 and fy5-12-sim-1280 opened: labels, paths, P, S1/S2 and the curves are legible; nothing clipped or overlapping; controls and readout intact.
-- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-12-ennen-jalkeen.png opened: all states (360, 390 and 1280 px; start, P on a nodal line, d=10 cm, d=3 cm) are better or equal after the change. Colours are unchanged, the paths read on dark and light water, and the small-amplitude trace is still visible.
-- Not opened: figures, exercises and text (unchanged).
+- Delta: one feedback sentence in inquiry.json (wavelength of audible sound, choice 3 of the recap question).
+- Own renders of that question with the feedback open, from the current preview/ at 390 and 1280 px: LaTeX renders, decimal mark correct, unit and wording read well, card layout intact, no horizontal overflow.
+- Existing captures are stale (e7e3923edaa3743b) and were not used; own renders of the current preview/ instead.
+- Not opened: figures, theory, simulation, exercises (unchanged).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -394,7 +394,7 @@
           },
           "criteria": [
             {
-              "text": "Uses the energy of the oscillation: at an extreme position the energy $\\tfrac{1}{2}kA^2$ is entirely elastic potential energy of the spring, and at the equilibrium position entirely kinetic energy, and the oscillating mass is the hanging mass plus the added mass of part c, in the model $m_\\text{eff} = m + \\tfrac{1}{3}m_\\text{s}$.",
+              "text": "Uses the energy of the oscillation: at an extreme position the energy $\\tfrac{1}{2}kA^2$ is entirely potential energy, and at the equilibrium position entirely kinetic energy, and the oscillating mass is the hanging mass plus the added mass of part c, in the model $m_\\text{eff} = m + \\tfrac{1}{3}m_\\text{s}$.",
               "tag": "transfer",
               "points": 1
             },
