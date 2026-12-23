@@ -1,18 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: 9a64007889814346
+VERDICT: FAIL
+CONTENT-HASH: 0114b3e13c1db6ce
 
 ## Blocking
+- solutions.md:222 (L1-07) — A: "Pöydän paino lattiaan kuuluu …" puts a weight in the table–floor interaction. The lesson defines weight as the Earth's gravitational force, and this task's feedback says it acts on the table — write "Pöydän voima lattiaan kuuluu pöydän ja lattian vuorovaikutukseen. Pöydän paino on Maan voima pöytään."
 
 ## Polish
-- lessons/FY4/fy4-3/figures.py, `anturit` description — it calls A the light and B the heavy cart, but neither the task texts nor the drawing says so — drop the two words or say it in the tasks too.
+- solutions.md:227 (L1-08) — "eli lasta vastaan" is unclear: the rope pulls the child towards the sled — drop the words.
+- solutions.md:239 (L2-05; L1-02 likewise) — the text says a long rectangle, but the drawn body is the ordinary 120 × 70 box — draw it longer or drop the word.
+- solutions.md:61 (L1-04) — the road's force F is drawn from the middle of the front side; in L3-04 the road's force is at the road surface — draw it at the surface.
+- exercises.json (L1-03, first-law reason) — (carried over) the feedback does not say that the skater starts to move — add it.
 
 ## Checked
-- Mode: full. exercises.json, solutions.md, answers.py and the figure sources read in full.
-- All 19 numeric answers recomputed with my own formulas: every one agrees with answers.py and is inside its tolerance (e.g. L1-05 6.38 N, L2-03 834 N, L2-04 8.94 kN, L3-04 450 N and 480 N, L3-05 3.40 N).
-- Choice and reason tasks (L1-01, L1-03, L1-06, L1-07, L2-07, L2-08): one right option each; the feedback gives the physical reason.
-- First law and third law are kept apart in every solution; no third-law pair stands in one diagram.
-- karry-hevonen (new): T = 450 N equally long in both diagrams, F_r backwards at the rear of the cart, F_t forwards on the horse, the air resistances push on the front; the vertical arrows are said to be shortened. Agrees with the equations.
-- anturit: the readings at 0.10 s are −4.02 N and 3.94 N, and at 0.15 s 0.03 N and 0.01 N; the drawing gives 4.0 N and 0.10 s as the tasks ask.
-- Conditions stated: massless rope, no stick force, constant velocity, the hot air included in the balloon's weight.
-- L3-05: the speed gains fall in step with F − 3.4 N, so the example data fit the model.
+- Mode: delta. The two new diagrams judged in context; the Finnish solutions.md was not re-read in full. The blocking sentence is outside the diff and was missed earlier; it was found in the full en and fi-easy reviews.
+- All 19 numeric answers recomputed with my own formulas: each is within tolerance and agrees with answers.py.
+- Task numbers, data tables, tolerances and answers compared by script across fi, en and fi-easy: no difference. All 14 diagram specs are identical.
+- L2-05 diagram (preview render): only the two pulls on the rope, equal and opposite, starting at its ends. Leaving out G agrees with "weight ignored". Labels F_A and F_S match the text and the equation.
+- L3-05 diagram: G from the centre, N from the contact surface beside it, the rope's force forwards, friction backwards from the rear bottom corner. 3.4 N each way and 8 N each way, one scale, sum zero. The text says the G and N lengths are chosen. Labels F_ka and F_k match.
+- No third-law pair stands in one diagram; no velocity or acceleration is drawn as a force.
+- The other 12 spec diagrams, karry-hevonen and anturit viewed as rendered in the preview; labels match the solutions as far as the delta needs.
 - Hash the same at the start and the end.
