@@ -4,6 +4,7 @@ import importlib.util
 import math
 import pathlib
 import re
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, GLASS, IRON, METAL_EDGE, ALUMINIUM, RULE_LIGHT, HOT, COLD, n
 
 RAY = "#e64980"
@@ -139,13 +140,6 @@ def white_q():
                 y = yc + s * (sx - gx) * t
                 beam(f, gx, yc, sx, y, color, 6)
                 f.circle(sx + 9, y, 13, color, None, 0)
-            if lam == 0.45:                                  # the second order of blue still hits the screen
-                t2 = math.tan(math.asin(2 * lam / (1000 / 600)))
-                for s in (-1, 1):
-                    y2 = yc + s * (sx - gx) * t2
-                    beam(f, gx, yc, sx, y2, color, 4)
-                    f.circle(sx + 9, y2, 11, color, None, 0)
-                f.tex(sx + 30, yc - (sx - gx) * t2, r"k = 2", "start", color, 34, 100)
             f.tex(sx + 30, yc - (sx - gx) * t + off, r"\text{%s}" % name, "start", color, 34, 150)
     step(f, "a", spread)
     grating(f, gx, yc, 150)
@@ -178,7 +172,8 @@ def geometry():
 
 def pattern():
     """The page's graph with the axis named as a relative intensity."""
-    return _relabel(_page("pattern"), r"\text{intensiteetti}", dw=190).replace(r"\text{intensiteetti}", r"\text{suhteellinen intensiteetti}")
+    axis = figlib.translate(r"\text{intensiteetti}")  # as the page figure wrote it in this language
+    return _relabel(_page("pattern"), axis, dw=190).replace(axis, figlib.translate(r"\text{suhteellinen intensiteetti}"))
 
 
 def setup():

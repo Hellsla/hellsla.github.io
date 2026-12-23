@@ -4,6 +4,7 @@ import importlib.util
 import math
 import pathlib
 import re
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, GLASS, ALUMINIUM, METAL_EDGE, HOT, HOT_LIGHT, COLD, COLD_LIGHT, GOOD, n
 from fbd import FBD
 
@@ -41,7 +42,7 @@ def circle():
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
     svg = page.circle_path()
     for name, dy in (("paperista ulos", -48), ("myötäpäivään", 40)):
-        m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*%s)' % name, svg, re.S)
+        m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*%s)' % re.escape(figlib.TEXTS.get(name, name)), svg, re.S)
         assert m, name
         svg = svg[:m.start(1)] + f"{float(m[1]) + dy:g}" + svg[m.end(1):]
     return crop(svg, 30, -52, 570, 452)
@@ -52,7 +53,7 @@ def spectrometer():
     spec = importlib.util.spec_from_file_location("fy72_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
     svg = page.spectrometer()
-    m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*nopeusvalitsin)', svg, re.S)
+    m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*%s)' % re.escape(figlib.TEXTS.get("nopeusvalitsin", "nopeusvalitsin")), svg, re.S)
     assert m
     return svg[:m.start(1)] + f"{float(m[1]) - 6:g}" + svg[m.end(1):]
 
@@ -69,18 +70,20 @@ def title():
     for x, y in ((45, 55), (145, 45), (445, 55), (45, 165), (45, 380), (445, 380), (45, 478), (145, 478), (345, 478), (445, 478),
                  (165, 220), (165, 345), (290, 345), (445, 285)):
         dot(f, x, y, 11)
-    f.circle(cx, cy, R, "none", INK, 3)
-    f.circle(cx, cy, 6, INK)
     px, py = cx, cy - R
-    f.line(cx, cy, cx - R * math.cos(math.radians(20)), cy + R * math.sin(math.radians(20)), MUTED, 3, "9 7")
-    f.tex(cx - 90, cy, "r", "middle", INK, 44)
+
+    def orbit():
+        f.circle(cx, cy, R, "none", INK, 3)
+        f.circle(cx, cy, 6, INK)
+        f.line(cx, cy, cx - R * math.cos(math.radians(20)), cy + R * math.sin(math.radians(20)), MUTED, 3, "9 7")
+        f.tex(cx - 90, cy, "r", "middle", INK, 44)
     def v():
         f.arrow(px, py, px + 160, py, VEL, 8, 28)
         f.tex(px + 140, py - 40, r"\overline{v}", "middle", VEL, 46)
     def F():
         f.arrow(px, py, px, py + 115, FORCE, 8, 28)
         f.tex(px + 20, py + 100, r"\overline{F}_\text{m}", "start", FORCE, 46)
-    step(f, "v", v); step(f, "F", F)
+    step(f, "v", v); step(f, "F", lambda: (orbit(), F()))
     charge(f, px, py, True, 22)
     return f.svg()
 
@@ -272,7 +275,7 @@ def _ms_base(fid, label):
     f.line(10, 60, 150, 60, BEAM, 5)
     f.arrow(10, 60, 62, 60, BEAM, 5, 22)
     f.rect(136, 90, 14, 340, INK)
-    f.tex(125, 420, r"\text{ilmaisin}", "end", INK, 34, 125)
+    f.tex(125, 420, r"\text{ilmaisin}", "end", INK, 28 if figlib.TEXTS else 34, 125)
     return f
 
 

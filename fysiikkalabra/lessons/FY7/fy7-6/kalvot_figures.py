@@ -57,13 +57,10 @@ def _ring_force(f, approach):
 
 
 def title():
-    f = Fig("kal76-title", 420, "Magneetin N-napa lähestyy kuparirengasta: nopeus, induktiovirran kenttä ja magneettiin kohdistuva voima.", size=40)
+    f = Fig("kal76-title", 420, "Magneetin N-napa lähestyy kuparirengasta nopeudella v.", size=40)
     _ring_base(f)
     step(f, "v", lambda: _ring_v(f, True))
-    step(f, "B", lambda: _ring_current(f, True))
-    step(f, "F", lambda: _ring_force(f, True))
     return page_crop(f.svg(), 5, 40, 550, 360)
-
 
 def page_crop(svg, x, y, w, h):
     import re
@@ -213,5 +210,53 @@ def coil_ans():
     return page_crop(f.svg(), 5, 15, 560, 370)
 
 
-FIGURES = {"title": title, "ring-near": ring_near, "ring-away": ring_away, "what-if": what_if, "two-bodies": two_bodies,
+def core():
+    RULE = page.RULE
+    FIELD = page.FIELD
+    METAL_EDGE = page.METAL_EDGE
+    IRON = page.IRON
+    INK = page.INK
+    CURRENT = page.CURRENT
+    SAND_LIGHT = page.SAND_LIGHT
+    H = page.H
+    f = Fig("kal76-core", 340, "Kaksi periaatekuvaa muuntajan rautasydämen poikkileikkauksesta, ei mittakaavassa. "
+            "Vaihtuva magneettikenttä osoittaa sydämen pituussuunnassa paperiin päin, mitä kuvaavat vihreät ristit. "
+            "Vasemmalla umpinainen rautasydän: siinä kiertää yksi suuri pyörrevirtasilmukka koko poikkileikkauksen "
+            "ympäri. Oikealla sydän on koottu ohuista levyistä, joiden välissä on eristekerros: pyörrevirrat kiertävät "
+            "vain kunkin kapean levyn sisällä pieninä ja heikkoina silmukoina.")
+    f.tex(150, 28, r"\text{umpinainen sydän}", "middle", w=220)
+    f.tex(450, 28, r"\text{levyistä koottu sydän}", "middle", w=250)
+    f.line(300, 20, 300, 330, RULE, 2, "6 6")
+    def crosses(x0, y0, w, h):
+        for i in range(3):
+            for j in range(3):
+                cx, cy = x0 + w * (i + 1) / 4, y0 + h * (j + 1) / 4
+                f.line(cx - 7, cy - 7, cx + 7, cy + 7, FIELD, 2.5); f.line(cx + 7, cy - 7, cx - 7, cy + 7, FIELD, 2.5)
+    # solid core: one big loop
+    x0, y0, w, h = 50, 86, 200, 194
+    f.rect(x0, y0, w, h, H.grad(f, "kal76c-iron", METAL_EDGE, IRON), INK, 2.5, 4)
+    crosses(x0, y0, w, h)
+    def big():
+        f.rect(x0 + 18, y0 + 18, w - 36, h - 36, "none", CURRENT, 3.5, 22)
+        f.path(f"M{x0 + 94},{y0 + 18} l14,-7 v14 Z", CURRENT)               # anticlockwise: on the top side to the left
+        f.tex(x0 + 100, y0 + h + 30, r"\text{suuri pyörrevirta}", "middle", w=200)
+    step(f, "a", big)
+    # laminated core: five sheets with insulation between them, a thin loop in each
+    x0 = 350
+    sw = 32
+    for k in range(5):
+        xs = x0 + k * (sw + 10)
+        f.rect(xs, y0, sw, h, H.grad(f, f"kal76c-sheet{k}", METAL_EDGE, IRON), INK, 2, 2)
+        step(f, "b", lambda: f.rect(xs + 7, y0 + 16, sw - 14, h - 32, "none", CURRENT, 2, 8))
+        if k < 4: f.rect(xs + sw, y0, 10, h, SAND_LIGHT, INK, 1, 0)
+    for i in range(5):
+        for j in range(3):
+            cx, cy = x0 + (sw + 10) * i + sw / 2, y0 + h * (j + 1) / 4
+            f.line(cx - 4, cy - 4, cx + 4, cy + 4, FIELD, 2); f.line(cx + 4, cy - 4, cx - 4, cy + 4, FIELD, 2)
+    step(f, "b", lambda: f.tex(x0 + 100, y0 + h + 30, r"\text{eristetyt levyt}", "middle", w=190))
+    f.tex(x0 + 100, y0 - 22, r"\overline{B}\ \text{paperiin}", "middle", FIELD, w=170)
+    return f.svg()
+
+
+FIGURES = {"core": core, "title": title, "ring-near": ring_near, "ring-away": ring_away, "what-if": what_if, "two-bodies": two_bodies,
            "tube": tube, "rod": rod, "drop": drop, "coil": coil, "coil-ans": coil_ans}

@@ -4,7 +4,7 @@
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 10", "fig": "kalvo/title",
      "keys": ["**Heijastuslaki** $\\beta = \\alpha_1$", "**Taitekerroin** $n = c : v$", "**Taittumislaki** $n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2$"],
-     "notes": "Kysy ennen paljastusta: mihin valo menee, kun se osuu veden pintaan? Paljasta ensin heijastunut, sitten taittunut säde."},
+     "notes": "Kysy: mihin valo menee, kun se osuu veden pintaan? Älä vielä vastaa: seuraava kalvo on ennuste."},
 
     {"type": "ennusta", "id": "ennuste", "title": "Laser osuu ilmasta veteen. Miten säde jatkaa?", "box": "Ennusta",
      "left": [

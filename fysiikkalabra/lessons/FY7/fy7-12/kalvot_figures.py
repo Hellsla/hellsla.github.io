@@ -152,8 +152,8 @@ def _ex(fid, label, solved):
     arc(f, hx, y1, 56, 90, 173, INK, 2.5)
     f.line(hx - 42, y1 + 32, 300, 310, MUTED, 2)
     f.tex(290, 334, r"\alpha = 83^\circ", "middle", INK, 40, 210)
-    f.tex(24, 108, r"\text{kuori } n_2 = 1{,}46", "start", INK, 40, 300)
-    f.tex(24, 404, r"\text{ydin } n_1 = 1{,}48", "start", INK, 40, 300)
+    f.tex(24, 108, r"\text{kuori } n_2 = 1{,}46", "start", INK, 40, 380)
+    f.tex(24, 404, r"\text{ydin } n_1 = 1{,}48", "start", INK, 40, 380)
     f.line(120, 378, 120, 244, MUTED, 2)
     return view(f.svg(), "0 50 600 380")
 

@@ -237,6 +237,9 @@ def wien():
     return f.svg()
 
 
+def step(f, key, draw):
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
 def camera():
     f = Fig("kal79-camera", 480, "Pimeässä huoneessa lämpökamera on suunnattu ihmiseen.", size=36)
     f.rect(0, 0, 600, 480, "#101a2b", None, 0, 16)
@@ -247,9 +250,11 @@ def camera():
     f.rect(50, 195, 135, 100, ALUMINIUM, WHITE, 4, 14)
     f.circle(188, 245, 32, IRON, WHITE, 4)
     f.rect(92, 295, 36, 90, METAL_EDGE, WHITE, 3, 8)
-    for y in (185, 245, 305):
-        f.path("M" + " L".join(f"{n(365 - i * 4)},{n(y + (245 - y) * i / 33 * 0.4 + 11 * math.sin(i * 0.8))}" for i in range(30)), stroke=HEAT_LIGHT, w=5)
-        f.arrow(249, y + (245 - y) * 0.36, 224, y + (245 - y) * 0.42, HEAT_LIGHT, 5, 16)
+    def waves_in():
+        for y in (185, 245, 305):
+            f.path("M" + " L".join(f"{n(365 - i * 4)},{n(y + (245 - y) * i / 33 * 0.4 + 11 * math.sin(i * 0.8))}" for i in range(30)), stroke=HEAT_LIGHT, w=5)
+            f.arrow(249, y + (245 - y) * 0.36, 224, y + (245 - y) * 0.42, HEAT_LIGHT, 5, 16)
+    step(f, "a", waves_in)
     f.tex(150, 140, r"\text{lämpökamera}", "middle", WHITE, 36, 260)
     return f.svg()
 

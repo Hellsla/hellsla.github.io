@@ -102,12 +102,16 @@ def states():
     return f.svg()
 
 
+def step(f, key, draw):
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
 def three():
     f = Fig("kal715-three", 500, "Vinosti sivulta: lampun valo ja kolme polarisaattoria peräkkäin. Ensimmäisen "
             "läpäisysuunta on pystysuora, keskimmäisen 45 asteen kulmassa ja viimeisen vaakasuora.", width=600, size=40)
     y = 250
     page.lamp(f, 46, y)
-    f.line(78, y, 560, y, RAY, 3)
+    f.line(78, y, 180, y, RAY, 6)
+    step(f, "a", lambda: (f.line(180, y, 330, y, RAY, 4), f.line(330, y, 480, y, RAY, 2.5), f.line(480, y, 560, y, RAY, 1.2)))
     for k, (x, a) in enumerate(((180, 0), (330, 45), (480, 90))):
         page.disc(f, x, y, 115, a, f"kal715t-{k}")
         t = math.radians(a)

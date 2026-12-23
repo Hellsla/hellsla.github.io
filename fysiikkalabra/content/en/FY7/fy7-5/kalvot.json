@@ -1,0 +1,149 @@
+{
+  "title": "Electro\u00admagnetic induction",
+  "calc": {"e1dPhi": "0.30*0.060**2*1000", "e1e": "80*0.30*0.060**2/0.30", "e2e": "1.6*0.35*0.60", "e2dPhi": "0.35*0.60*1.6*2.0"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 5", "fig": "kalvo/title",
+     "keys": ["Magnetic flux $\\Phi = BA$", "**Law of induction**: a change in flux produces a voltage", "A moving conductor $e = vBl$"],
+     "notes": "Why does a bicycle dynamo light the lamp only while the wheel is turning? Reveal the motion of the magnet and then the meter. Before the meter, ask what it will show."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "The coil is completely inside the field. What does the meter show?",
+     "left": [
+       {"p": "The speed stays the same. On **entering** the field the needle deflected to the right.", "f": false},
+       {"fig": "kalvo/wholly", "f": false},
+       {"options": [{"fig": "kalvo/opt-same"}, {"fig": "kalvo/opt-zero", "right": true}, {"fig": "kalvo/opt-rev"}, {"fig": "kalvo/opt-max"}], "f": false},
+       {"p": "**B:** zero. The magnetic flux through the coil does not change."}
+     ],
+     "notes": "Everyone chooses and gives a reason before the reveal. Then test it in the simulation."},
+
+    {"type": "kokeile", "id": "kentta", "title": "Drive the coil through the field. When is there a voltage?", "poster": "kalvo/wholly",
+     "notes": "Press Start. Follow the graphs: when is the voltage zero and when not? Compare with your prediction."},
+
+    {"type": "tilanne", "id": "faraday", "title": "Faraday's observation (1831)", "cols": "c46",
+     "right": [{"fig": "kalvo/faraday", "f": false}],
+     "left": [
+       {"p": "A magnet at rest does **not** produce a voltage, even if it is strong."},
+       {"p": "A moving magnet **does**. In and out: the needle deflects in opposite directions."},
+       {"p": "Faster motion and more turns: a greater voltage."}
+     ],
+     "notes": "The same happens if the magnet is at rest and the coil is moved."},
+
+    {"type": "muistiinpano", "id": "induktio", "pen": true, "title": "Electromagnetic induction", "cols": "c46",
+     "left": [
+       {"p": "An **induced voltage** appears in a coil when the **magnetic flux** through each turn **changes**.", "f": false},
+       {"p": "The phenomenon is **electromagnetic induction**."},
+       {"p": "In a closed circuit the voltage produces an **induced current**."},
+       {"p": "The flux changes when the magnet or coil moves, the coil turns, the area changes or the current of a nearby electromagnet is switched on."}
+     ],
+     "right": [{"fig": "kalvo/ways", "f": false}]},
+
+    {"type": "muistiinpano", "id": "vuo", "pen": true, "title": "Magnetic flux", "cols": "c46",
+     "left": [
+       {"p": "The flux tells how much field passes through a loop.", "f": false},
+       {"p": "When the field is **perpendicular** to the plane of the loop:"},
+       {"math": "\\Phi = BA", "main": true},
+       {"symbols": [["$\\Phi$", "flux ($\\text{Wb}$)"], ["$B$", "flux density ($\\text{T}$)"], ["$A$", "area ($\\text{m}^2$)"]]},
+       {"math": "1\\,\\text{Wb} = 1\\,\\text{T}\\cdot\\text{m}^2"}
+     ],
+     "right": [{"fig": "kalvo/flux", "f": false}]},
+
+    {"type": "pohdi", "id": "kaanna", "title": "The field stays constant. Why does turning the coil produce a voltage?", "cols": "c64",
+     "left": [
+       {"p": "A coil is in a strong, unchanging field. It is turned gradually so that its plane becomes parallel to the field.", "f": false},
+       {"p": "The **flux through the coil changes** from $BA$ to zero, although the field does not change."},
+       {"p": "A coil at rest in the same field would get no voltage."}
+     ],
+     "right": [{"fig": "kalvo/turn", "f": false}]},
+
+    {"type": "muistiinpano", "id": "laki", "pen": true, "title": "Faraday's law of induction", "cols": "c46",
+     "left": [
+       {"math": "e_\\text{ka} = -N\\frac{\\Delta\\Phi}{\\Delta t}", "main": true, "f": false},
+       {"symbols": [["$e_\\text{ka}$", "voltage ($\\text{V}$)"], ["$N$", "turns"], ["$\\Delta\\Phi$", "change ($\\text{Wb}$)"], ["$\\Delta t$", "time ($\\text{s}$)"]]},
+       {"p": "$e_\\text{ka}$ is the **average** voltage and $\\Delta\\Phi$ the change in flux through **one turn**."},
+       {"p": "The turns are in series: each adds the same amount to the voltage."},
+       {"p": "Magnitude: $|e_\\text{ka}| = N\\,\\dfrac{|\\Delta\\Phi|}{\\Delta t}$. The minus gives the direction."}
+     ],
+     "right": [{"fig": "kalvo/law", "f": false}],
+     "notes": "If the flux changes steadily, the voltage is constant and written $e$. The direction is discussed in the chapter Lenz's law and eddy currents."},
+
+    {"type": "teoria", "id": "kuvaaja", "pen": false, "title": "The voltage depends on how steep the flux graph is", "cols": "c46",
+     "left": [
+       {"p": "A coil ($N = 10$) passes through a region of field.", "f": false},
+       {"p": "$\\Delta\\Phi : \\Delta t$ is the **slope** of the graph $(t, \\Phi)$, and $e = -N \\cdot \\text{slope}$.", "f": "e"},
+       {"p": "Flux grows: the voltage is constant."},
+       {"p": "Flux greatest but constant: the voltage is **zero**."},
+       {"p": "Flux decreases: an equal voltage of opposite sign."}
+     ],
+     "right": [{"fig": "kalvo/graph", "f": false}],
+     "notes": "Before the reveal, ask what the voltage graph looks like. The voltage depends not on the size of the flux but on how steeply it changes."},
+
+    {"type": "kokeile", "id": "vauhti", "title": "Speed $0.10 \\to 0.20\\,\\text{m/s}$. What happens to the voltage and its duration?", "poster": "kalvo/graph",
+     "notes": "Run at $0.10\\,\\text{m/s}$ and $0.20\\,\\text{m/s}$; ask for a prediction first. The voltage doubles and the duration halves. Then try Turns $5$ and $20$."},
+
+    {"type": "esimerkki", "id": "esim1", "pen": false, "title": "A weakening electromagnet", "box": "Example 1", "cols": "c64",
+     "left": [
+       {"p": "A square coil has $80$ turns, and its side is $6.0\\,\\text{cm}$. The field is uniform and along the axis of the coil.", "f": false},
+       {"p": "The magnetic flux density decreases steadily from $0.45\\,\\text{T}$ to $0.15\\,\\text{T}$ in $0.30\\,\\text{s}$.", "f": false},
+       {"p": "**a)** How much does the flux through one turn change?", "f": false},
+       {"p": "**b)** How large is the voltage induced in the coil?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex1", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "pen": true, "title": "Solution: a weakening electromagnet", "box": "Solution 1", "cols": "c64",
+     "left": [
+       {"p": "$N = 80$, $a = 0.060\\,\\text{m}$, $B_1 = 0.45\\,\\text{T}$, $B_2 = 0.15\\,\\text{T}$, $\\Delta t = 0.30\\,\\text{s}$", "f": false},
+       {"h": "a) Field perpendicular to the turns: $\\Phi = BA$"},
+       {"math": "|\\Delta\\Phi| = |B_2 - B_1|\\,a^2"},
+       {"math": "|\\Delta\\Phi| = 0.30\\,\\text{T} \\cdot (0.060\\,\\text{m})^2 \\approx {n:e1dPhi:2}\\,\\text{mWb}"},
+       {"h": "b) Law of induction"},
+       {"math": "|e| = N\\frac{|\\Delta\\Phi|}{\\Delta t} = \\frac{N\\,|B_2 - B_1|\\,a^2}{\\Delta t}", "main": true},
+       {"math": "|e| = \\frac{80 \\cdot 0.30\\,\\text{T} \\cdot (0.060\\,\\text{m})^2}{0.30\\,\\text{s}} \\approx {n:e1e:2}\\,\\text{V}"},
+       {"answer": "a) ${n:e1dPhi:2}\\,\\text{mWb}$, b) ${n:e1e:2}\\,\\text{V}$"}
+     ],
+     "right": [{"fig": "kalvo/ex1", "f": false}],
+     "notes": "Reasonableness: one turn would give $1.08\\,\\text{mWb} : 0.30\\,\\text{s} = 3.6\\,\\text{mV}$, and $80$ turns give $80$ times that voltage. Two significant figures, as in the given values."},
+
+    {"type": "muistiinpano", "id": "tanko", "pen": true, "title": "A moving conductor: $e = vBl$", "cols": "c46",
+     "left": [
+       {"p": "The magnetic force moves the electrons of the rod to one end.", "f": "Fm"},
+       {"p": "An electric field appears between the ends. The shift stops when $F_\\text{s} = F_\\text{m}$:", "f": "Es"},
+       {"math": "|q|E = |q|vB \\;\\Rightarrow\\; E = vB", "f": "Es"},
+       {"p": "The voltage is the field times the length:"},
+       {"math": "e = vBl", "main": true},
+       {"p": "Uniform field; velocity, rod and field mutually **perpendicular**."}
+     ],
+     "right": [{"fig": "kalvo/rod", "f": false}],
+     "notes": "Before the reveal, ask which way the force on the electron points. The electron's charge is negative: the force is downwards, although $\\overline{v} \\times \\overline{B}$ would point upwards."},
+
+    {"type": "esimerkki", "id": "esim2", "pen": false, "title": "A rod on rails", "box": "Example 2", "cols": "c64",
+     "left": [
+       {"p": "A rod slides on rails at $1.6\\,\\text{m/s}$. The rails are $0.60\\,\\text{m}$ apart, and the flux density of the uniform field perpendicular to their plane is $0.35\\,\\text{T}$.", "f": false},
+       {"p": "**a)** How large a voltage is induced between the ends of the rod?", "f": false},
+       {"p": "**b)** How much does the flux through the loop grow in $2.0\\,\\text{s}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex2", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "pen": false, "title": "Solution: a rod on rails", "box": "Solution 2", "cols": "c64",
+     "left": [
+       {"p": "$v = 1.6\\,\\text{m/s}$, $\\ l = 0.60\\,\\text{m}$, $\\ B = 0.35\\,\\text{T}$, $\\ \\Delta t = 2.0\\,\\text{s}$", "f": false},
+       {"h": "a) Velocity, rod and field perpendicular"},
+       {"math": "e = vBl", "main": true},
+       {"math": "e = 1.6\\,\\text{m/s} \\cdot 0.35\\,\\text{T} \\cdot 0.60\\,\\text{m} \\approx {n:e2e:2}\\,\\text{V}"},
+       {"h": "b) The area grows: $\\Delta A = l\\,v\\,\\Delta t$"},
+       {"math": "\\Delta\\Phi = B\\,\\Delta A = B\\,l\\,v\\,\\Delta t"},
+       {"math": "\\Delta\\Phi = 0.35\\,\\text{T} \\cdot 0.60\\,\\text{m} \\cdot 1.6\\,\\text{m/s} \\cdot 2.0\\,\\text{s} \\approx {n:e2dPhi:2}\\,\\text{Wb}"},
+       {"answer": "a) ${n:e2e:2}\\,\\text{V}$, b) ${n:e2dPhi:2}\\,\\text{Wb}$"}
+     ],
+     "right": [{"fig": "kalvo/ex2s", "f": false}],
+     "notes": "Reasonableness: the law of induction gives the same voltage, $\\Delta\\Phi : \\Delta t = 0.67\\,\\text{Wb} : 2.0\\,\\text{s} \\approx 0.34\\,\\text{V}$."},
+
+    {"type": "pohdi", "id": "dynamo", "title": "Why does a dynamo light the lamp only while the wheel is turning?", "cols": "c46",
+     "left": [
+       {"p": "A hub dynamo contains no battery or accumulator.", "f": false},
+       {"p": "A ring magnet **turns** with the hub around fixed coils: the **flux** through the coils **changes**."},
+       {"p": "When the wheel stands still, nothing changes and the lamp stays dark."},
+       {"img": "pics/fy7/shake-flashlight.webp", "alt": "A transparent shake torch; a copper coil is visible inside the body."},
+       {"p": "In a shake torch a magnet slides through a coil."}
+     ],
+     "right": [{"fig": "kalvo/dynamo", "f": false}]}
+  ]
+}
