@@ -28,7 +28,7 @@
    "kysymys": "Mikä on laitteen hyötysuhde prosentteina?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $P_\\text{a}={{pa}}\\,\\text{W}$, $P_\\text{o}={{po}}\\,\\text{W}$. Kysytty: hyötysuhde $\\eta$.",
-    "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa laitteeseen otetusta tehosta on hyötyä. Tätä osaa sanotaan hyötytehoksi.",
+    "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa laitteeseen otetusta tehosta on hyötytehoa. Hyötyteho on teho, josta on hyötyä.",
     "**Kaava.** $\\eta=\\dfrac{P_\\text{a}}{P_\\text{o}}$",
     "**Muunnokset.** Ei tarvita, koska molemmat tehot ovat samassa yksikössä. Suhdeluku muutetaan prosenteiksi kertomalla se luvulla $100\\,\\%$.",
     "**Laskeminen.** $\\eta=\\dfrac{ {{pa}}\\,\\text{W} }{ {{po}}\\,\\text{W} }\\cdot100\\,\\%$",
@@ -73,10 +73,10 @@
  },
  "virheet": {
   "eta-kaanteinen": "Jako meni väärin päin. Hyötysuhde on hyötyenergia jaettuna otetulla energialla.",
-  "eta-haviot": "Laskit häviöiden osuuden. Häviöt ovat energia, josta ei ole hyötyä. Hyötysuhde on hyötyenergian osuus.",
+  "eta-haviot": "Laskit häviöiden osuuden. Häviöt ovat energia, josta ei ole hyötyä. Hyötysuhde on hyötyenergian osuus otetusta energiasta.",
   "eta-suhdeluku": "Tulos on vielä suhdeluku. Muuta se prosenteiksi: kerro se luvulla $100\\,\\%$.",
   "teho-kaanteinen": "Jako meni väärin päin. Hyötysuhde on hyötyteho jaettuna otetulla teholla.",
-  "teho-haviot": "Laskit häviöiden osuuden. Häviöteho on teho, josta ei ole hyötyä. Hyötysuhde on hyötytehon osuus.",
+  "teho-haviot": "Laskit häviöiden osuuden. Häviöteho on teho, josta ei ole hyötyä. Hyötysuhde on hyötytehon osuus otetusta tehosta.",
   "teho-suhdeluku": "Tulos on vielä suhdeluku. Muuta se prosenteiksi: kerro se luvulla $100\\,\\%$.",
   "hyoty-ei-prosentti": "Käytit prosenttilukua sellaisenaan. Muuta se ensin luvuksi: $1\\,\\%=0{,}01$.",
   "hyoty-jaettu": "Jaoit otetun energian hyötysuhteella. Hyötyenergia on osa otetusta energiasta: $E_\\text{a}=\\eta\\,E_\\text{o}$.",

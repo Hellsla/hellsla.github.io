@@ -101,7 +101,7 @@ $$.
 **Kaava:** $\Delta E_\text{a} = \dfrac{E_\text{h}}{2}$ ja $\eta' = \dfrac{E_\text{a} + \Delta E_\text{a}}{E_\text{o}}$
 **Muunnokset:** Ei tarvita: kaikki energiat ovat kilojouleina. Prosentit saadaan kertomalla suhdeluku luvulla $100\,\%$.
 **Sijoitus:** Pumpun A häviöt puolitettuna antavat kasvut $300 : 2 = 150\,\text{kJ}$, $80 : 2 = 40\,\text{kJ}$ ja $20 : 2 = 10\,\text{kJ}$; pumpun B kasvut ovat $40 : 2 = 20\,\text{kJ}$ ja $200 : 2 = 100\,\text{kJ}$. Suurin kasvu on pumpun A kitkan puolittamisesta, $\Delta E_\text{a} = 150\,\text{kJ}$. Uusi hyötysuhde on $\eta'_\text{A} = \dfrac{400\,\text{kJ} + 150\,\text{kJ}}{800\,\text{kJ}} = 0{,}6875 = 69\,\%$. Insinöörin ehdotus eli pumpun B käämien puolittaminen antaa $\eta'_\text{B} = \dfrac{160\,\text{kJ} + 100\,\text{kJ}}{400\,\text{kJ}} = 0{,}65 = 65\,\%$.
-**Vastaus:** Kannattaa puolittaa pumpun A laakerien kitka. Hyötyenergia kasvaa silloin $1{,}5 \cdot 10^{2}\,\text{kJ}$ eli $150\,\text{kJ}$, taulukon arvojen tarkkuudella, ja pumpun A hyötysuhde nousee arvosta $50\,\%$ arvoon $69\,\%$. Insinöörin ehdotus lisäisi hyötyenergiaa vain $100\,\text{kJ}$, vaikka pumppu B on hyötysuhteeltaan huonompi, koska hyötysuhde kertoo hyötyosuuden eikä häviön suuruutta joulemäärinä. Pumpun B hyötysuhde nousee enemmän prosenttiyksikköinä ($25$ yksikköä vastaan $19$), mutta pumppu A saa suuremman otetun energian vuoksi enemmän hyötyenergiaa, $150\,\text{kJ}$ vastaan $100\,\text{kJ}$; kummankin pumpun arvot koskevat samaa käyntiaikaa, joten kilojoulet ovat vertailukelpoisia.
+**Vastaus:** Kannattaa puolittaa pumpun A laakerien kitka. Hyötyenergia kasvaa silloin $1{,}5 \cdot 10^{2}\,\text{kJ}$ eli $150\,\text{kJ}$, taulukon arvojen tarkkuudella, ja pumpun A hyötysuhde nousee arvosta $50\,\%$ arvoon $69\,\%$. Insinöörin ehdotus lisäisi hyötyenergiaa vain $100\,\text{kJ}$. Pumpun B hyötysuhde on kyllä huonompi. Hyötysuhde kertoo kuitenkin vain hyötyenergian osuuden. Se ei kerro, kuinka monta joulea häviö on. Pumpun B hyötysuhde nousee enemmän prosenttiyksikköinä ($25$ yksikköä vastaan $19$), mutta pumppu A saa suuremman otetun energian vuoksi enemmän hyötyenergiaa, $150\,\text{kJ}$ vastaan $100\,\text{kJ}$; kummankin pumpun arvot koskevat samaa käyntiaikaa, joten kilojoulet ovat vertailukelpoisia.
 **Järkevyys:** Pumpun A uusi energiajakauma on hyöty $550\,\text{kJ}$ ja häviöt $150 + 80 + 20 = 250\,\text{kJ}$, yhteensä $800\,\text{kJ}$ kuten otettu energia. Kasvu $150\,\text{kJ}$ on pienempi kuin pumpun A kaikki häviöt $400\,\text{kJ}$, kuten pitää. Tulos pätee vain oletuksella, että säästynyt energia muuttuu hyödyksi.
 
 ## fy2-4-L3-02
@@ -117,7 +117,7 @@ $$.
 &500\,000\,\text{J} : 1200\,\text{W} \\
 &= 417\,\text{s}
 \end{aligned}
-$$. Aika on nyt viisinkertainen, ja se vastaa hyötysuhdetta $20\,\%$.
+$$. Tehtävän paneelilla aika on viisinkertainen tähän verrattuna, ja se vastaa hyötysuhdetta $20\,\%$.
 
 ## fy2-4-L3-03
 **Annettu:** kuvasta moottoriin tuleva sähköenergia $E_\text{o} = 240\,\text{J}$ sekä nuolten paksuudet ruutuina: tuleva nuoli $d_\text{o} = 8$ ruutua ja hyötyenergian nuoli $d_\text{a} = 2$ ruutua; uuden moottorin hyötysuhde $\eta' = 90\,\%$. Oletukset: uusi moottori tuottaa saman hyötyenergian ja sen hyötysuhde on $90\,\%$ myös tällä kuormalla.

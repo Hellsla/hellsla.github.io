@@ -323,7 +323,7 @@
     {
       "id": "fy2-2-L3-03",
       "level": 3,
-      "text": "Ydinvoimalayksikön reaktorissa vapautuu vuorokaudessa energiaa $370\\,\\text{TJ}$. Sen vapauttamiseen halkeaa noin $4{,}5\\,\\text{kg}$ uraani-235:tä. Kuinka monta litraa bensiiniä pitäisi polttaa, jotta saataisiin sama energia? Litrassa bensiiniä on energiaa $32\\,\\text{MJ}$. Vertaa tulosta uraanin määrään.",
+      "text": "Ydinvoimalayksikön reaktorissa vapautuu vuorokaudessa energiaa $370\\,\\text{TJ}$. Tämä energia vapautuu, kun noin $4{,}5\\,\\text{kg}$ uraani-235:tä halkeaa. Kuinka monta litraa bensiiniä pitäisi polttaa, jotta saataisiin sama energia? Litrassa bensiiniä on energiaa $32\\,\\text{MJ}$. Vertaa tulosta uraanin määrään.",
       "answer": 12000000.0,
       "unit": "l",
       "tolerance": 0.05

@@ -99,7 +99,7 @@ $$
 **Muunnokset:** Yksikkö $\text{MJ}$ supistuu: $\text{g/MJ} \cdot \text{MJ/kWh} = \text{g/kWh}$.
 **Sijoitus:** $e_\text{kWh} = 69\,\text{g/MJ} \cdot 3{,}6\,\text{MJ/kWh} = 248{,}4\,\text{g/kWh}$
 **Vastaus:** $250\,\text{g/kWh}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimessa $69\,\text{g/MJ}$.
-**Järkevyys:** Pyöristetyillä luvuilla $70 \cdot 3{,}6 = 252$. Tämä on lähellä tulosta. Luku on päästö polttoaineen energiaa kohti. Se ei ole koko elinkaari. Siksi se ei ole sama asia kuin taulukon sähkön päästökerroin. Taulukon $\text{g/kWh}$ tarkoittaa tuotettua sähköä. Tämä luku tarkoittaa poltettua polttoainetta. Sähköä kohti päästö olisi suurempi. Voimalassa vain osa polttoaineen energiasta muuttuu sähköksi, ja loput on hukkalämpöä.
+**Järkevyys:** Pyöristetyillä luvuilla $70 \cdot 3{,}6 = 252$. Tämä on lähellä tulosta. Luku on päästö polttoaineen energiaa kohti. Siinä ei ole mukana koko elinkaarta. Siksi se ei ole sama asia kuin taulukon sähkön päästökerroin. Taulukon $\text{g/kWh}$ tarkoittaa tuotettua sähköä. Tämä luku tarkoittaa poltettua polttoainetta. Sähköä kohti päästö olisi suurempi. Voimalassa vain osa polttoaineen energiasta muuttuu sähköksi, ja loput on hukkalämpöä.
 
 ## fy2-8-L3-01
 **Annettu:** bensiiniauto $V = 6{,}0\,\textsf{l}$ sadalla kilometrillä, $32\,\text{MJ/}\textsf{l}$, $69\,\text{g/MJ}$; sähköauto $E = 18\,\text{kWh}$ sadalla kilometrillä

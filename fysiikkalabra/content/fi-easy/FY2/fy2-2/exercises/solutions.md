@@ -226,7 +226,7 @@ $$. Järjestys pienimmästä suurimpaan: omakotitalo, maatila, vesivoimala, kauk
 &3\,200\,000\,\text{GJ} : 70\,\text{GJ} \\
 &\approx 46\,000
 \end{aligned}
-$$ taloa). Energioita ei vertailla lukuarvoista. Yksiköt on muunnettava.
+$$ taloa). Lukuarvoja ei voi verrata, ennen kuin yksiköt on muunnettu.
 
 ## fy2-2-L3-05
 **Annettu:** ruoan energiat $1{,}4\,\text{MJ}$, $3200\,\text{kJ}$, $650\,\text{kJ}$, $0{,}0042\,\text{GJ}$ ja $900\,\text{kJ}$; kulutus $E_\text{perus} = 10{,}2\,\text{MJ}$ päivässä; kävely $s = 5{,}0\,\text{km}$ päivässä, $250\,\text{kJ/km}$; rasvan energia $37\,\text{MJ/kg}$; aika $30$ vuorokautta

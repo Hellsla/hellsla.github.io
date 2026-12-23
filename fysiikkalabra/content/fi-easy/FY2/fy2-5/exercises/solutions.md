@@ -277,7 +277,7 @@ Arvio: bensiinillä on yli $40\,\text{MJ}$ kilogrammaa kohti, mutta sitä on vai
 
 ## fy2-5-L2-09
 **Annettu:** bensiinin massa $m_\text{b} = 12\,\text{kg}$; lämpöarvot luetaan kuvasta: bensiini $H_\text{b} = 43\,\tfrac{\text{MJ}}{\text{kg}}$, polttopuu $H_\text{p} = 15\,\tfrac{\text{MJ}}{\text{kg}}$
-**Kysytty:** polttopuun massa $m_\text{p}$, kun energia on yhtä suuri
+**Kysytty:** polttopuun massa $m_\text{p}$, josta vapautuu yhtä paljon energiaa kuin bensiinistä
 **Periaate:** Kummastakin polttoaineesta vapautuu energiaa $E = Hm$. Energioiden pitää olla yhtä suuret. Lasketaan ensin bensiinin energia. Sitten lasketaan, kuinka paljon polttopuuta tarvitaan.
 **Kuvaajan lukeminen:** Lämpöarvot on kirjoitettu pylväiden päihin. Bensiinin pylvään päässä on $43$ ja polttopuun pylvään päässä $15$. Akselin yksikkö on $\text{MJ/kg}$. Siis $H_\text{b} = 43\,\tfrac{\text{MJ}}{\text{kg}}$ ja $H_\text{p} = 15\,\tfrac{\text{MJ}}{\text{kg}}$.
 **Kaava:** $E = Hm$ kummallekin polttoaineelle ja energioiden on oltava yhtä suuret, $E_\text{p} = E_\text{b}$, joten $H_\text{p}m_\text{p} = H_\text{b}m_\text{b}$ ja $m_\text{p} = \dfrac{H_\text{b}m_\text{b}}{H_\text{p}}$
