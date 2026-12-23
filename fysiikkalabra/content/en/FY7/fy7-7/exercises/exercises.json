@@ -346,7 +346,7 @@
       "unit": "W",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 40, "feedback": "This is the peak value, or uses it as it is. The quantity asked for is found from rms (effective) values."}
+        {"value": 40, "feedback": "You used the peak value. The average power is calculated from rms values."}
       ]
     },
     {
@@ -417,7 +417,7 @@
       "unit": "W",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 113.7, "feedback": "This is the peak value, or uses it as it is. The quantity asked for is found from rms (effective) values."},
+        {"value": 113.7, "feedback": "You used the peak value. The average power is calculated from rms values."},
         {"value": 22.21, "feedback": "This is the power at the lower rotation frequency. The answer box asks for the higher frequency."}
       ]
     }

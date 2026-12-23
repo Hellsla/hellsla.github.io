@@ -346,7 +346,7 @@
       "unit": "W",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 40, "feedback": "Tämä on huippuarvo tai käyttää sitä sellaisenaan. Kysytty suure lasketaan tehollisarvoista."}
+        {"value": 40, "feedback": "Käytit huippuarvoa. Keskimääräinen teho lasketaan tehollisarvoista."}
       ]
     },
     {
@@ -417,7 +417,7 @@
       "unit": "W",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 113.7, "feedback": "Tämä on huippuarvo tai käyttää sitä sellaisenaan. Kysytty suure lasketaan tehollisarvoista."},
+        {"value": 113.7, "feedback": "Käytit huippuarvoa. Keskimääräinen teho lasketaan tehollisarvoista."},
         {"value": 22.21, "feedback": "Tämä on teho pienemmällä pyörimistaajuudella. Vastauskenttään pyydettiin suuremman taajuuden tehoa."}
       ]
     }
