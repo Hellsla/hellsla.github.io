@@ -69,14 +69,14 @@
 **Järkevyys:** Kahden sekunnin mittauksessa ajanoton epävarmuus $0{,}20\,\text{s}$ on kymmenesosa kokonaisajasta. Tulos on kaksinkertainen esimerkiksi $5\,\%$:n rajaan verrattuna. Siksi lyhyt matka on huono valinta.
 
 ## fy1-8-L2-03
-**Annettu:** pisteet $(t_1, s_1) = (2{,}0\,\text{s}, 90\,\text{cm})$ ja $(t_2, s_2) = (8{,}0\,\text{s}, 342\,\text{cm})$
+**Annettu:** pisteet $(t_1, s_1) = (2{,}0\,\text{s}, 110\,\text{cm})$ ja $(t_2, s_2) = (8{,}0\,\text{s}, 362\,\text{cm})$
 **Kysytty:** nopeus $v$ yksikössä $\text{m/s}$
 **Periaate:** Liike on tasaista, joten matka muuttuu ajan mukana tasaisesti. Nopeus on matkan muutoksen ja ajan muutoksen suhde. Se on sama asia kuin kulmakerroin kahden pisteen välillä.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
-**Muunnokset:** Muutetaan matkat metreiksi: $90\,\text{cm} = 0{,}90\,\text{m}$ ja $342\,\text{cm} = 3{,}42\,\text{m}$.
-**Sijoitus:** $v = \dfrac{3{,}42\,\text{m} - 0{,}90\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{2{,}52\,\text{m}}{6{,}0\,\text{s}} = 0{,}42\,\text{m/s}$
+**Muunnokset:** Muutetaan matkat metreiksi: $110\,\text{cm} = 1{,}10\,\text{m}$ ja $362\,\text{cm} = 3{,}62\,\text{m}$.
+**Sijoitus:** $v = \dfrac{3{,}62\,\text{m} - 1{,}10\,\text{m}}{8{,}0\,\text{s} - 2{,}0\,\text{s}} = \dfrac{2{,}52\,\text{m}}{6{,}0\,\text{s}} = 0{,}42\,\text{m/s}$
 **Vastaus:** $0{,}42\,\text{m/s}$, kaksi merkitsevää numeroa, koska aikojen erotus $6{,}0\,\text{s}$ on annettu kahdella numerolla.
-**Järkevyys:** Pisteiden välillä on kulunut $6{,}0\,\text{s}$, ja matka on kasvanut vajaat kolme metriä. Siksi nopeus on noin $\tfrac{2{,}5\,\text{m}}{6\,\text{s}} \approx 0{,}4\,\text{m/s}$. Suora leikkaa matka-akselin kohdassa $s_0 = 0{,}90\,\text{m} - 0{,}42\,\text{m/s} \cdot 2{,}0\,\text{s} \approx 0{,}06\,\text{m}$. Suora kulkee siis lähes origon kautta.
+**Järkevyys:** Pisteiden välillä on kulunut $6{,}0\,\text{s}$, ja matka on kasvanut vajaat kolme metriä. Siksi nopeus on noin $\tfrac{2{,}5\,\text{m}}{6\,\text{s}} \approx 0{,}4\,\text{m/s}$. Suora leikkaa matka-akselin kohdassa $s_0 = 1{,}10\,\text{m} - 0{,}42\,\text{m/s} \cdot 2{,}0\,\text{s} = 0{,}26\,\text{m}$. Suora ei siis kulje origon kautta. Siksi nopeutta ei saa laskea suhteesta $s_2 : t_2$.
 
 ## fy1-8-L2-04
 **Annettu:** hypoteesin ennustama nopeus $v_\text{enn} = 0{,}500\,\text{m/s}$, mitattu nopeus $v_\text{mit} = 0{,}420\,\text{m/s}$

@@ -239,7 +239,7 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
 ### c)
 **Find:** why the duration of ten swings is measured
 **Principle:** The biggest source of error in a time taken by hand is the reaction time when starting and stopping the clock.
-**Model answer:** The variation of the reaction time, about $0.1$–$0.2\,\text{s}$, is about the same whether one or ten swings are measured. Of the time $1.4\,\text{s}$ of one swing it would be $7$–$14\,\%$. When ten swings are measured and the result is divided by ten, the same error is shared by ten swings, and the error per swing is only a tenth. The relative uncertainty therefore becomes a tenth.
+**Model answer:** The variation of the reaction time, about $0.1$–$0.2\,\text{s}$, is about the same whether one or ten swings are measured. Of the time $1.4\,\text{s}$ of one swing it would be $7$–$14\,\%$. When ten swings are measured and the result is divided by ten, the same error is shared by ten swings, and the error per swing is only a tenth. The relative uncertainty therefore falls to a tenth of its previous value.
 
 ### d)
 **Find:** the kind of error and whether repeating reveals it
@@ -281,7 +281,7 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
 ### d)
 **Find:** ways to improve the measurement
 **Principle:** The result is limited by the measurement of the volume: a small change in volume is read from a coarse scale.
-**Model answer:** Use more screws, for example a hundred, so the water surface rises by about $60\,\text{ml}$ and the relative share of the same reading precision drops to a fifth. Use a narrower measuring cylinder with a denser scale. No air bubbles may stay on the screws, as they would increase the volume, and the screws are weighed dry before immersing.
+**Model answer:** Use more screws, for example a hundred, so the water surface rises by about $60\,\text{ml}$ and the relative uncertainty caused by the same reading precision drops to a fifth. Use a narrower measuring cylinder with a denser scale. No air bubbles may stay on the screws, as they would increase the volume, and the screws are weighed dry before immersing.
 
 ### Yleisiä virheitä
 - The final reading of the water, $62.5\,\text{ml}$, is taken as the volume and not the difference.

@@ -408,7 +408,7 @@
        "points": 1
       },
       {
-       "text": "Toteaa, että kohtaamispaikan suhteellinen epävarmuus (noin $14\\,\\%$) on yli kaksinkertainen Elinan nopeuden suhteelliseen epävarmuuteen ($6\\,\\%$) verrattuna. Selittää syyn: suurempi nopeus pidentää Elinan etumatkaa ja pienentää erotusnopeutta, joten vaikutukset summautuvat eli laskevat yhteen.",
+       "text": "Toteaa, että kohtaamispaikan suhteellinen epävarmuus (noin $14\\,\\%$) on yli kaksinkertainen Elinan nopeuden suhteelliseen epävarmuuteen ($6\\,\\%$) verrattuna. Selittää syyn: suurempi nopeus pidentää Elinan etumatkaa ja pienentää erotusnopeutta, joten vaikutukset summautuvat eli ne lasketaan yhteen.",
        "tag": "communication",
        "points": 2
       }

@@ -79,7 +79,7 @@ Valitse mittausalue niin, että mitattava suure on selvästi suurempi kuin mitta
 - mittaukset taulukkona yksiköineen
 - havainnot, esimerkiksi "auto kääntyi sivuun".
 
-Kirjaa lukemat sellaisenaan. Silloin kirjaus pysyy objektiivisena eli ei muutu omien odotusten mukaiseksi. Älä poista tai korjaa hiljaa mittausta, joka näyttää oudolta. Merkitse se ja kirjaa, mitä silloin tapahtui. Lyhyt esimerkki:
+Kirjaa lukemat sellaisenaan. Silloin kirjaus pysyy objektiivisena eli ei muutu omien odotusten mukaiseksi. Älä poista tai korjaa outoa mittausta kertomatta siitä. Merkitse se ja kirjaa, mitä silloin tapahtui. Lyhyt esimerkki:
 
 | $s\ (\text{m})$ | $t_1\ (\text{s})$ | $t_2\ (\text{s})$ | $t_3\ (\text{s})$ | huomio |
 |---|---|---|---|---|

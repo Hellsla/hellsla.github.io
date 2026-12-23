@@ -1,6 +1,6 @@
 [
   {
-    "q": "A nucleus contains protons, which repel each other electrically. Which fundamental interaction still holds the nucleus together, and why does it not pull atoms that are farther apart together?",
+    "q": "A nucleus contains protons, which repel each other electrically. Which fundamental interaction still holds the nucleus together, and why does it not pull together atoms that are farther apart?",
     "a": "The strong interaction, more precisely its residual effect between protons and neutrons. At distances the size of a nucleus, about $10^{-15}\\,\\text{m}$, it is stronger than the electric repulsion of the protons, but it does not reach beyond the nucleus, so the nuclei of different atoms are not pulled together by it."
   },
   {

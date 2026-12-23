@@ -203,17 +203,17 @@ Lopuksi kävelijä on $2\,\text{m}$:n päässä lähtöpaikastaan. Kuvaajan luke
 ### c)
 **Kysytty:** kohtaamispaikan epävarmuus ja syy sen suuruuteen
 **Periaate:** Kohtaamispaikka lasketaan Elinan nopeuden ääriarvoilla $3{,}0\,\text{m/s}$ ja $3{,}4\,\text{m/s}$ samalla tavalla kuin b-kohdassa.
-**Mallivastaus:** Kun $v_\text{E} = 3{,}0\,\text{m/s}$, Elinalla on $900\,\text{m}$:n etumatka. Aaro kuroo eron umpeen nopeudella $3{,}0\,\text{m/s}$, joten aikaa kuluu $300\,\text{s}$. Paikka on $6{,}0\,\tfrac{\text{m}}{\text{s}} \cdot 300\,\text{s} = 1{,}8\,\text{km}$.
+**Mallivastaus:** Kun $v_\text{E} = 3{,}0\,\text{m/s}$, Elinalla on $900\,\text{m}$:n etumatka. Aaron ja Elinan välinen ero pienenee nopeudella $3{,}0\,\text{m/s}$, kunnes Aaro saavuttaa Elinan. Siksi aikaa kuluu $300\,\text{s}$. Paikka on $6{,}0\,\tfrac{\text{m}}{\text{s}} \cdot 300\,\text{s} = 1{,}8\,\text{km}$.
 
 Kun $v_\text{E} = 3{,}4\,\text{m/s}$, etumatka on $1020\,\text{m}$ ja erotusnopeus $2{,}6\,\text{m/s}$. Aikaa kuluu noin $390\,\text{s}$, ja paikka on noin $2{,}4\,\text{km}$.
 
 Kohtaamispaikka on siis $s \approx (2{,}1 \pm 0{,}3)\,\text{km}$.
-Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$, mutta kohtaamispaikan suhteellinen epävarmuus on $\tfrac{0{,}3}{2{,}1} \approx 14\,\%$. Se on yli kaksinkertainen. Syy on se, että Elinan nopeus vaikuttaa kohtaamiseen kahdella tavalla samaan suuntaan. Suurempi nopeus pidentää hänen etumatkaansa (noin $6\,\%$). Samalla se pienentää erotusnopeutta $v_\text{A} - v_\text{E}$, jolla Aaro kuroo etumatkaa umpeen (noin $7\,\%$). Molemmat vaikutukset kasvattavat saavuttamiseen kuluvaa aikaa, joten niiden suhteelliset epävarmuudet summautuvat eli laskevat yhteen: $6\,\% + 7\,\% \approx 13\,\%$. Kohtaamispaikka $s = v_\text{A}(t - t_0)$ on suoraan verrannollinen tähän aikaan eli kasvaa samassa suhteessa. Sen suhteellinen epävarmuus on siis yhtä suuri. Pyöristetyistä ääriarvoista laskettuna se on noin $14\,\%$.
+Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$, mutta kohtaamispaikan suhteellinen epävarmuus on $\tfrac{0{,}3}{2{,}1} \approx 14\,\%$. Se on yli kaksinkertainen. Syy on se, että Elinan nopeus vaikuttaa kohtaamiseen kahdella tavalla samaan suuntaan. Suurempi nopeus pidentää hänen etumatkaansa (noin $6\,\%$). Samalla se pienentää erotusnopeutta $v_\text{A} - v_\text{E}$ (noin $7\,\%$). Erotusnopeus on nopeus, jolla Aaron ja Elinan välinen ero pienenee. Molemmat vaikutukset kasvattavat saavuttamiseen kuluvaa aikaa, joten niiden suhteelliset epävarmuudet summautuvat eli ne lasketaan yhteen: $6\,\% + 7\,\% \approx 13\,\%$. Kohtaamispaikka $s = v_\text{A}(t - t_0)$ on suoraan verrannollinen tähän aikaan eli kasvaa samassa suhteessa. Sen suhteellinen epävarmuus on siis yhtä suuri. Pyöristetyistä ääriarvoista laskettuna se on noin $14\,\%$.
 
 ### Yleisiä virheitä
 - Aaron paikaksi kirjoitetaan $s_\text{A} = v_\text{A}t$, jolloin Aaro lähtisi samaan aikaan kuin Elina.
 - Minuutit ja sekunnit sekoitetaan: $5{,}0\,\text{min}$ sijoitetaan lukuna $5{,}0$ nopeuden yksikön $\text{m/s}$ kanssa.
-- Aika ilmoitetaan Aaron lähdöstä, mutta sitä ei kerrota.
+- Aika ilmoitetaan Aaron lähdöstä laskettuna, mutta vastauksessa ei sanota tätä.
 
 ### Hyväksytään myös
 - Aika ilmoitetaan Aaron lähdöstä, noin $340\,\text{s} \approx 5{,}7\,\text{min}$, kun se sanotaan vastauksessa.

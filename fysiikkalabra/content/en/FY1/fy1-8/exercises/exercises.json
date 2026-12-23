@@ -206,7 +206,7 @@
     {
       "id": "fy1-8-L2-03",
       "level": 2,
-      "text": "In a lab record the position of a car is $90\\,\\text{cm}$ when $2.0\\,\\text{s}$ has passed, and $342\\,\\text{cm}$ when $8.0\\,\\text{s}$ has passed. Assume the motion is uniform. What is the speed of the car? Answer in m/s.",
+      "text": "In a lab record the position of a car is $110\\,\\text{cm}$ when $2.0\\,\\text{s}$ has passed, and $362\\,\\text{cm}$ when $8.0\\,\\text{s}$ has passed. Assume the motion is uniform. What is the speed of the car? Answer in m/s.",
       "answer": 0.42,
       "unit": "m/s",
       "tolerance": 0.02
@@ -363,9 +363,10 @@
       "id": "fy1-8-L3-03",
       "level": 3,
       "text": "A time of $60\\,\\text{min}$ has been set aside for an investigation. Assembling and testing the equipment takes $12\\,\\text{min}$, and the measurement is made at six different distances. Each measurement repeat takes $2.0\\,\\text{min}$, including returning to the start and recording. How many repeats can be done for each distance, when the number of repeats is the same at every distance?",
-      "answer": 4.0,
+      "answer": 4,
       "unit": "repeats",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy1-8-L3-04",

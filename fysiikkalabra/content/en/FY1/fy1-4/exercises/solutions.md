@@ -21,7 +21,7 @@ The points are on the line and far apart, so the reading error has only a small 
 **Reasonableness:** In 30 minutes the surface rises about $0.5\,\tfrac{\text{cm}}{\text{min}} \cdot 30\,\text{min} = 15\,\text{cm}$ from the starting height of $12\,\text{cm}$, so the height is about $27\,\text{cm}$, which is greater than at the start, as it should be when the pool is filling.
 
 ## fy1-4-L1-03
-**Given:** the line $h = 0.60\,\tfrac{\text{cm}}{\text{day}} \cdot t + 4.0\,\text{cm}$, that is, $k = 0.60\,\tfrac{\text{cm}}{\text{day}}$ and $b = 4.0\,\text{cm}$; length $h = 10\,\text{cm}$
+**Given:** the line $h = 0.60\,\tfrac{\text{cm}}{\text{day}} \cdot t + 4.0\,\text{cm}$, that is, $k = 0.60\,\tfrac{\text{cm}}{\text{day}}$ and $b = 4.0\,\text{cm}$; height $h = 10\,\text{cm}$
 **Find:** the time $t$ in days
 **Principle:** The line gives the length as a function of time. Here the length is known and the time is asked for, so the equation of the line is solved for the time.
 **Formula:** $$\begin{aligned} h &= k t + b \\ k t &= h - b \\ t &= \dfrac{h - b}{k} \end{aligned}$$
