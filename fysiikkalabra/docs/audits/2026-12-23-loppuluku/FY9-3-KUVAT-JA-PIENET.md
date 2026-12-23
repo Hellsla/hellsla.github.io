@@ -528,6 +528,16 @@ Vanhassa kuvassa kela pyöri paperin tasossa. Silloin sen läpi kulkeva vuo ei m
 
 > 6.269
 
+**fi**, `content/fi/FY9/pankki/fy9-moderni.json`, p-20 · 1.feedback
+
+**NYT:**
+
+> Käytit pelkkää toista pistettä.
+
+**UUSI:**
+
+> Käytit vain yhtä pistettä.
+
 **en**, `content/en/FY9/pankki/fy9-moderni.json`, p-20 · 1.value
 
 **NYT:**
@@ -547,6 +557,16 @@ Vanhassa kuvassa kela pyöri paperin tasossa. Silloin sen läpi kulkeva vuo ei m
 **UUSI:**
 
 > 6.269
+
+**fi-easy**, `content/fi-easy/FY9/pankki/fy9-moderni.json`, p-20 · 1.feedback
+
+**NYT:**
+
+> Käytit vain toista pistettä.
+
+**UUSI:**
+
+> Käytit vain yhtä pistettä.
 
 ## F6
 
@@ -818,7 +838,7 @@ Vanhassa kuvassa kela pyöri paperin tasossa. Silloin sen läpi kulkeva vuo ei m
 
 **UUSI:**
 
-> Mitattavan resistanssin pitää erottua kosketusresistanssista ja olla selvästi suurempi kuin mittarien erotuskyky.
+> Mitattavan resistanssin pitää olla suurempi kuin kosketusresistanssi ja selvästi suurempi kuin mittarien erotuskyky.
 
 **fi**, `content/fi/units/fy9-koe/sovella/solutions.md`, rivi 64
 
@@ -838,7 +858,7 @@ Vanhassa kuvassa kela pyöri paperin tasossa. Silloin sen läpi kulkeva vuo ei m
 
 **UUSI:**
 
-> Siksi $0{,}2$–$1{,}2\,\text{m}$ pitkän langan resistanssi on noin $0{,}5$–$3\,\Omega$, joten se erottuu kosketusresistanssista ja on selvästi suurempi kuin mittarin erotuskyky; kuparilangalla se olisi vain noin $0{,}02$–$0{,}1\,\Omega$.
+> Siksi $0{,}2$–$1{,}2\,\text{m}$ pitkän langan resistanssi on noin $0{,}5$–$3\,\Omega$, joten se on suurempi kuin kosketusresistanssi ja selvästi suurempi kuin mittarin erotuskyky; kuparilangalla se olisi vain noin $0{,}02$–$0{,}1\,\Omega$.
 
 **en**, `content/en/units/fy9-koe/sovella/solutions.md`, rivi 63
 
@@ -848,7 +868,7 @@ Vanhassa kuvassa kela pyöri paperin tasossa. Silloin sen läpi kulkeva vuo ei m
 
 **UUSI:**
 
-> The resistance to be measured must stand out from the contact resistance and be clearly greater than the resolution of the meters.
+> The resistance to be measured must be greater than the contact resistance and clearly greater than the resolution of the meters.
 
 **en**, `content/en/units/fy9-koe/sovella/solutions.md`, rivi 64
 
@@ -868,7 +888,7 @@ Vanhassa kuvassa kela pyöri paperin tasossa. Silloin sen läpi kulkeva vuo ei m
 
 **UUSI:**
 
-> So the resistance of a wire $0.2$–$1.2\,\text{m}$ long is about $0.5$–$3\,\Omega$, so it stands out from the contact resistance and is clearly larger than the resolution of the meter; for a copper wire it would be only about $0.02$–$0.1\,\Omega$.
+> So the resistance of a wire $0.2$–$1.2\,\text{m}$ long is about $0.5$–$3\,\Omega$, so it is larger than the contact resistance and clearly larger than the resolution of the meter; for a copper wire it would be only about $0.02$–$0.1\,\Omega$.
 
 **fi-easy**, `content/fi-easy/units/fy9-koe/sovella/solutions.md`, rivi 63
 
@@ -878,7 +898,7 @@ Vanhassa kuvassa kela pyöri paperin tasossa. Silloin sen läpi kulkeva vuo ei m
 
 **UUSI:**
 
-> Mitattavan resistanssin pitää erottua kosketusresistanssista ja olla selvästi suurempi kuin mittarien erotuskyky.
+> Mitattavan resistanssin pitää olla suurempi kuin kosketusresistanssi ja selvästi suurempi kuin mittarien erotuskyky.
 
 **fi-easy**, `content/fi-easy/units/fy9-koe/sovella/solutions.md`, rivi 64
 
@@ -898,4 +918,4 @@ Vanhassa kuvassa kela pyöri paperin tasossa. Silloin sen läpi kulkeva vuo ei m
 
 **UUSI:**
 
-> Siksi $0{,}2$–$1{,}2\,\text{m}$ pitkän langan resistanssi on noin $0{,}5$–$3\,\Omega$. Se erottuu kosketusresistanssista ja on selvästi suurempi kuin mittarin erotuskyky.
+> Siksi $0{,}2$–$1{,}2\,\text{m}$ pitkän langan resistanssi on noin $0{,}5$–$3\,\Omega$. Se on suurempi kuin kosketusresistanssi ja selvästi suurempi kuin mittarin erotuskyky.
