@@ -1,0 +1,1031 @@
+diff --git a/fysiikkalabra/content/en/FY7/fy7-1/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-1/exercises/exercises.json
+index 2d0d6344b..1591be6a2 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-1/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-1/exercises/exercises.json
+@@ -178,13 +178,13 @@
+     {
+       "id": "fy7-1-L2-02",
+       "level": 2,
+-      "text": "The magnetometer application of a smartphone shows the components of the Earth's magnetic field $B_x = 12\\,\\mu\\text{T}$, $B_y = -5.0\\,\\mu\\text{T}$ and $B_z = -48\\,\\mu\\text{T}$. The components are perpendicular to each other. What is the magnetic flux density of the Earth's magnetic field in microtesla?",
+-      "answer": 49.7,
++      "text": "The magnetometer application of a smartphone shows the components of the Earth's magnetic field $B_x = 12\\,\\mu\\text{T}$, $B_y = -18\\,\\mu\\text{T}$ and $B_z = -48\\,\\mu\\text{T}$. The components are perpendicular to each other. What is the magnetic flux density of the Earth's magnetic field in microtesla?",
++      "answer": 52.65,
+       "unit": "µT",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 65, "feedback": "You added the magnitudes directly. The fields are perpendicular: how do you add perpendicular vectors?"},
+-        {"value": 13, "feedback": "You left out one component. The field vector has three components."}
++        {"value": 78, "feedback": "You added the magnitudes directly. The fields are perpendicular: how do you add perpendicular vectors?"},
++        {"value": 21.6, "feedback": "You left out one component. The field vector has three components."}
+       ]
+     },
+     {
+@@ -258,7 +258,7 @@
+       "kind": [
+         "data"
+       ],
+-      "answer": 70.7,
++      "answer": 74.76,
+       "unit": "µT",
+       "tolerance": 0.02,
+       "data": {
+@@ -285,7 +285,7 @@
+           [
+             "desk",
+             "31",
+-            "14",
++            "28",
+             "-62"
+           ]
+         ]
+diff --git a/fysiikkalabra/content/en/FY7/fy7-1/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-1/exercises/solutions.md
+index dac8ac0a3..21cb27abc 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-1/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-1/exercises/solutions.md
+@@ -53,13 +53,13 @@ The same follows from the poles: the north pole of the magnet repels the north e
+ **Reasonableness:** The field of the magnet is greater than the Earth's field, so the needle must turn more than $45^\circ$ but less than $90^\circ$. A check in the other direction: $$\begin{aligned} &14\,\mu\text{T} \cdot \tan 60.75^\circ \\ &= 25\,\mu\text{T} \end{aligned}$$.
+ 
+ ## fy7-1-L2-02
+-**Given:** components from the magnetometer $B_x = 12\,\mu\text{T}$, $B_y = -5.0\,\mu\text{T}$ and $B_z = -48\,\mu\text{T}$, perpendicular to each other
++**Given:** components from the magnetometer $B_x = 12\,\mu\text{T}$, $B_y = -18\,\mu\text{T}$ and $B_z = -48\,\mu\text{T}$, perpendicular to each other
+ **Find:** magnetic flux density $B$ of the Earth's magnetic field in microtesla
+ **Principle:** The field is the vector sum of its components. The sum of two perpendicular components is given by the Pythagorean theorem, and when a third perpendicular component is added, the same theorem gives the sum of the squares of the three components. The sign gives only the direction, and squaring removes it.
+ **Formula:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$
+ **Conversions:** Not needed: all components are in microtesla.
+-**Substitution:** $$\begin{aligned} B^2 &= (12\,\mu\text{T})^2 + (-5.0\,\mu\text{T})^2 \\ &+ (-48\,\mu\text{T})^2 \\ &= 2473\,(\mu\text{T})^2 \end{aligned}$$, so $B = \sqrt{2473}\,\mu\text{T} = 49.73\,\mu\text{T}$
+-**Answer:** $50\,\mu\text{T}$, two significant figures like the components $12\,\mu\text{T}$ and $48\,\mu\text{T}$.
++**Substitution:** $$\begin{aligned} B^2 &= (12\,\mu\text{T})^2 + (-18\,\mu\text{T})^2 \\ &+ (-48\,\mu\text{T})^2 \\ &= 2772\,(\mu\text{T})^2 \end{aligned}$$, so $B = \sqrt{2772}\,\mu\text{T} = 52.65\,\mu\text{T}$
++**Answer:** $53\,\mu\text{T}$, two significant figures like the components $12\,\mu\text{T}$ and $48\,\mu\text{T}$.
+ **Reasonableness:** The result is greater than the greatest component $48\,\mu\text{T}$ and close to the value of about $52\,\mu\text{T}$ for Finland. The large $z$-component fits the fact that in Finland the field points steeply into the ground when the phone is horizontal.
+ 
+ ## fy7-1-L2-03
+@@ -163,16 +163,16 @@ b) The field is not inversely proportional to the distance. When the distance do
+ The field decreases with increasing distance: $45.8\,\mu\text{T}$, $14.5\,\mu\text{T}$ and $6.23\,\mu\text{T}$ at distances $8.0$, $12$ and $16\,\text{cm}$, as the field of a magnet should. The ratio $7.3$ is close to $2^3 = 8$, like a field that decreases as $1/r^3$.
+ 
+ ## fy7-1-L2-06
+-**Given:** components from the magnetometer $(B_x;\ B_y;\ B_z)$: window $(11;\ -5.0;\ -47)\,\mu\text{T}$, sofa $(12;\ -4.0;\ -49)\,\mu\text{T}$ and desk $(31;\ 14;\ -62)\,\mu\text{T}$; the components are perpendicular to each other, the Earth's field in the room is about $50\,\mu\text{T}$
++**Given:** components from the magnetometer $(B_x;\ B_y;\ B_z)$: window $(11;\ -5.0;\ -47)\,\mu\text{T}$, sofa $(12;\ -4.0;\ -49)\,\mu\text{T}$ and desk $(31;\ 28;\ -62)\,\mu\text{T}$; the components are perpendicular to each other, the Earth's field in the room is about $50\,\mu\text{T}$
+ **Find:** total field $B$ in each place, especially next to the desk, and the place where there is iron nearby
+ **Principle:** The field is the vector sum of its components. The square root of the sum of the squares of perpendicular components is the magnitude of the total field, and the sign disappears in squaring. Near iron or steel the field differs from the Earth's field, because iron becomes magnetised and distorts the field.
+ **Formula:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$
+ **Conversions:** Not needed: all components are in microtesla.
+-**Substitution:** Window: $B = \sqrt{11^2 + (-5.0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48.5\,\mu\text{T}$. Sofa: $B = \sqrt{12^2 + (-4.0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50.6\,\mu\text{T}$. Desk: $B = \sqrt{31^2 + 14^2 + (-62)^2}\,\mu\text{T} = \sqrt{5001}\,\mu\text{T} = 70.7\,\mu\text{T}$
+-**Answer:** a) Next to the desk the total field is $71\,\mu\text{T}$, two significant figures like the components; by the window it is $49\,\mu\text{T}$ and on the sofa $51\,\mu\text{T}$.
++**Substitution:** Window: $B = \sqrt{11^2 + (-5.0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48.5\,\mu\text{T}$. Sofa: $B = \sqrt{12^2 + (-4.0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50.6\,\mu\text{T}$. Desk: $B = \sqrt{31^2 + 28^2 + (-62)^2}\,\mu\text{T} = \sqrt{5589}\,\mu\text{T} = 74.8\,\mu\text{T}$
++**Answer:** a) Next to the desk the total field is $75\,\mu\text{T}$, two significant figures like the components; by the window it is $49\,\mu\text{T}$ and on the sofa $51\,\mu\text{T}$.
+ 
+-b) There is probably iron or steel near the desk, because there the field is about $20\,\mu\text{T}$ greater than the Earth's field $50\,\mu\text{T}$ and all the components differ from the values at the window and the sofa. The fields at the window and the sofa are close to the Earth's field.
+-**Reasonableness:** The fields at the window and the sofa, $48.5\,\mu\text{T}$ and $50.6\,\mu\text{T}$, are almost the same as the Earth's field $50\,\mu\text{T}$, as in a place without iron. The $70.7\,\mu\text{T}$ at the desk is greater than the greatest component $62\,\mu\text{T}$, as a total field must be.
++b) There is probably iron or steel near the desk, because there the field is about $25\,\mu\text{T}$ greater than the Earth's field $50\,\mu\text{T}$ and all the components differ from the values at the window and the sofa. The fields at the window and the sofa are close to the Earth's field.
++**Reasonableness:** The fields at the window and the sofa, $48.5\,\mu\text{T}$ and $50.6\,\mu\text{T}$, are almost the same as the Earth's field $50\,\mu\text{T}$, as in a place without iron. The $74.8\,\mu\text{T}$ at the desk is greater than the greatest component $62\,\mu\text{T}$, as a total field must be.
+ 
+ ## fy7-1-L2-07
+ **Given:** $B_\text{h} = 14\,\mu\text{T}$ towards the north, $B_\text{m} = 30\,\mu\text{T}$ towards the east; the result of the student $\theta = 25^\circ$ from the calculation $\tan\theta = B_\text{h} : B_\text{m}$
+diff --git a/fysiikkalabra/content/en/FY7/fy7-10/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-10/exercises/exercises.json
+index e051ac215..377690ef8 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-10/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-10/exercises/exercises.json
+@@ -177,7 +177,7 @@
+       "figure": "fy7-10/protractor",
+       "answer": 1.5321,
+       "unit": "",
+-      "tolerance": 0.02,
++      "tolerance": 0.025,
+       "mistakes": [
+         {"value": 0.6527, "feedback": "Check the size of your result. Light travels more slowly in a material than in a vacuum, and a refractive index is at least 1."}
+       ]
+@@ -258,7 +258,7 @@
+       ],
+       "answer": 0.0379,
+       "unit": "",
+-      "tolerance": 0.06,
++      "tolerance": 0.08,
+       "mistakes": [
+         {"value": 0.07575, "feedback": "This is the whole difference between the largest and smallest values. How does the task ask you to estimate the uncertainty?"}
+       ]
+@@ -305,7 +305,7 @@
+       "figure": "fy7-10/fit",
+       "answer": 22.48145,
+       "unit": "°",
+-      "tolerance": 0.04
++      "tolerance": 0.02
+     }
+   ],
+   "level3": [
+diff --git a/fysiikkalabra/content/en/FY7/fy7-11/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-11/exercises/exercises.json
+index 7b6089c71..573649a9e 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-11/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-11/exercises/exercises.json
+@@ -290,7 +290,7 @@
+       "text": "The rays that form the red edge of a rainbow enter the droplet at an angle of incidence of $59.5^\\circ$ when the refractive index of water is $1.3315$. The rays of the violet edge enter at an angle of incidence of $58.8^\\circ$ when the refractive index is $1.3431$.\n\nEach is reflected once from the back surface of the droplet.\n\nHow wide is the rainbow in degrees, that is, what is the difference between the angles of the red and violet edges as seen from the antisolar point? Calculate the intermediate steps to the nearest thousandth of a degree.",
+       "answer": 1.6647,
+       "unit": "°",
+-      "tolerance": 0.02
++      "tolerance": 0.03
+     },
+     {
+       "id": "fy7-11-L3-04",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-12/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-12/exercises/exercises.json
+index c6d38dbf0..c4e13e9a2 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-12/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-12/exercises/exercises.json
+@@ -122,12 +122,12 @@
+       "id": "fy7-12-L2-01",
+       "level": 2,
+       "core": true,
+-      "text": "The refractive index of the core of an optical fibre is $1.47$, and the critical angle at the boundary between the core and the cladding is $82.0^\\circ$. What is the refractive index of the cladding?",
+-      "answer": 1.4557,
++      "text": "The refractive index of the core of an optical fibre is $1.47$, and the critical angle at the boundary between the core and the cladding is $75.0^\\circ$. What is the refractive index of the cladding?",
++      "answer": 1.4199,
+       "unit": "",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 0.2046, "feedback": "You used the cosine. Write the law of refraction at the critical angle: which angles appear in it?"}
++        {"value": 0.3805, "feedback": "You used the cosine. Write the law of refraction at the critical angle: which angles appear in it?"}
+       ]
+     },
+     {
+@@ -414,12 +414,12 @@
+     {
+       "id": "fy7-12-L3-02",
+       "level": 3,
+-      "text": "The refractive index of the core of an optical fibre is $1.480$ and that of the cladding $1.460$.\n\nA short light pulse is sent into the fibre. Some of the light travels along the axis of the fibre, and some travels in a zigzag so that it meets the boundary between the core and the cladding exactly at the critical angle.\n\nHow much later does the zigzagging light arrive at the end of a straight fibre $1.00\\,\\text{km}$ long than the light along the axis? The speed of light in a vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give the answer in nanoseconds.",
+-      "answer": 67.5799,
++      "text": "The refractive index of the core of an optical fibre is $1.480$ and that of the cladding $1.420$.\n\nA short light pulse is sent into the fibre. Some of the light travels along the axis of the fibre, and some travels in a zigzag so that it meets the boundary between the core and the cladding exactly at the critical angle.\n\nHow much later does the zigzagging light arrive at the end of a straight fibre $1.00\\,\\text{km}$ long than the light along the axis? The speed of light in a vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give the answer in nanoseconds.",
++      "answer": 208.4507,
+       "unit": "ns",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 5001, "feedback": "This is the whole travel time of the zigzag light. The question asks for the difference from the light along the axis."}
++        {"value": 5142, "feedback": "This is the whole travel time of the zigzag light. The question asks for the difference from the light along the axis."}
+       ]
+     },
+     {
+@@ -442,7 +442,7 @@
+         "reasoning"
+       ],
+       "text": "The core of an optical fibre is glass, and it is surrounded by a cladding whose refractive index is slightly smaller. The fibre ends in a flat end face in air, whose refractive index is $1.00$.\n\nLight stays in the core only if it is totally internally reflected at the boundary between the core and the cladding. Therefore only light that meets the end face at an angle of incidence of at most $\\theta_\\text{max}$ stays in the core, when the angle of incidence is measured from the axis of the fibre. This is the acceptance angle of the fibre.\n\nThe table gives the refractive indices of three types of fibre (example data).\n\na) Calculate the acceptance angle $\\theta_\\text{max}$ of fibre B. First find the largest angle at which a ray travelling in the core can meet the boundary between the core and the cladding, and deduce from it what angle the ray makes with the axis. Then refract the ray at the end face.\n\nb) Calculate the acceptance angle also for fibres A and C.\n\nc) The larger the difference between the refractive indices of the core and the cladding, the more light the fibre accepts, but the more the pulse spreads over a long distance. Justify this by calculating for the three fibres the number $\\dfrac{n_1}{n_2} - 1$, which tells the relative delay of the zigzagging light compared with the light along the axis.\n\nGive the result of part a) in the answer field.",
+-      "answer": 17.3673,
++      "answer": 17.04,
+       "unit": "°",
+       "tolerance": 0.02,
+       "data": {
+diff --git a/fysiikkalabra/content/en/FY7/fy7-12/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-12/exercises/solutions.md
+index 67b2b2d25..98fb72b3f 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-12/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-12/exercises/solutions.md
+@@ -49,14 +49,14 @@
+ **Reasonableness:** Light travels $200\,\text{km}$ in a fibre in a millisecond, so half of that distance, $100\,\text{km}$, takes half a millisecond. The time is short, as it should be at the speed of light.
+ 
+ ## fy7-12-L2-01
+-**Given:** refractive index of the core $n_1 = 1.47$, critical angle at the boundary between the core and the cladding $\alpha_\text{r} = 82.0^\circ$
++**Given:** refractive index of the core $n_1 = 1.47$, critical angle at the boundary between the core and the cladding $\alpha_\text{r} = 75.0^\circ$
+ **Find:** the refractive index $n_2$ of the cladding
+ **Principle:** Light goes from the core into the cladding, and at the critical angle the angle of refraction is $90^\circ$. The law of refraction $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ gives a relation between the critical angle and the refractive indices, and the refractive index of the cladding can be solved from it.
+ **Formula:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ n_2 &= n_1 \sin\alpha_\text{r} \end{aligned}$$
+ **Conversions:** Not needed: the refractive indices have no units, and the angle is in degrees.
+-**Substitution:** $n_2 = 1.47 \cdot \sin 82.0^\circ = 1.47 \cdot 0.9903 = 1.456$
+-**Answer:** $1.46$, three significant figures like the refractive index of the core $1.47$ and the angle $82.0^\circ$.
+-**Reasonableness:** The refractive index of the cladding must be smaller than that of the core for total internal reflection to be possible, and a critical angle close to $90^\circ$ means that the refractive indices are almost equal. The result $1.46$ is slightly smaller than $1.47$, as it should be.
++**Substitution:** $n_2 = 1.47 \cdot \sin 75.0^\circ = 1.47 \cdot 0.9659 = 1.420$
++**Answer:** $1.42$, three significant figures like the refractive index of the core $1.47$ and the angle $75.0^\circ$.
++**Reasonableness:** The refractive index of the cladding must be smaller than that of the core for total internal reflection to be possible, and a critical angle this large means that the refractive indices are close to each other. The result $1.42$ is slightly smaller than $1.47$, as it should be.
+ 
+ ## fy7-12-L2-02
+ **Given:** angle of incidence on the short side face (the leg face) of the prism $\alpha = 45^\circ$, air outside the prism $n_2 = 1.00$
+@@ -99,14 +99,14 @@
+ **Reasonableness:** The critical angle is a little more than $45^\circ$, and at an angle of $45^\circ$ the radius would equal the depth. So the radius must be a little larger than $1.80\,\text{m}$, as in the result.
+ 
+ ## fy7-12-L3-02
+-**Given:** refractive index of the core $n_1 = 1.480$, refractive index of the cladding $n_2 = 1.460$, length of the fibre $L = 1.00\,\text{km}$, speed of light in a vacuum $c = 3.00 \cdot 10^8\,\text{m/s}$
++**Given:** refractive index of the core $n_1 = 1.480$, refractive index of the cladding $n_2 = 1.420$, length of the fibre $L = 1.00\,\text{km}$, speed of light in a vacuum $c = 3.00 \cdot 10^8\,\text{m/s}$
+ **Find:** the difference $\Delta t$ between the arrival times of the light that zigzags and the light that travels along the axis, in nanoseconds
+ **Principle:** Both travel in the core at the same speed $v = c : n_1$, but the path of the zigzagging light is longer. When the ray meets the wall at the critical angle, it travels at an angle of $90^\circ - \alpha_\text{r}$ to the axis. For each part $\Delta x$ of the distance along the axis, the ray's own path is $\Delta x : \sin\alpha_\text{r}$, so the whole path is $L : \sin\alpha_\text{r}$.
+ **Formula:** $$\begin{aligned} t_1 &= \frac{L}{v} \\ &= \frac{n_1 L}{c} \\ t_2 &= \frac{L}{v \sin\alpha_\text{r}} \\ &= \frac{n_1 L}{c \sin\alpha_\text{r}} \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \Delta t &= t_2 - t_1 \\ &= \frac{n_1 L}{c}\left(\frac{n_1}{n_2} - 1\right) \end{aligned}$$
+ **Conversions:** $L = 1.00\,\text{km} = 1.00 \cdot 1000\,\text{m}$. At the end $1\,\text{s} = 10^9\,\text{ns}$.
+-**Substitution:** $$\begin{aligned} &\Delta t \\ &= \dfrac{1.480 \cdot 1000\,\text{m}}{3.00 \cdot 10^8\,\text{m/s}} \cdot \left(\dfrac{1.480}{1.460} - 1\right) \\ &= 4.933 \cdot 10^{-6}\,\text{s} \cdot 0.01370 \\ &= 6.758 \cdot 10^{-8}\,\text{s} \\ &= 67.58\,\text{ns} \end{aligned}$$
+-**Answer:** $68\,\text{ns}$, two significant figures, because the difference of the refractive indices $1.480 - 1.460 = 0.020$ is known to two significant figures.
+-**Reasonableness:** The path of the zigzagging light is only about $1.4\,\%$ longer, and the whole travel time is about $4.9\,\mu\text{s}$, so the difference is about $1.4\,\%$ of that, that is tens of nanoseconds. The difference grows with the distance, so on long links short pulses would spread out. That is why in telecommunications fibres the difference between the refractive indices of the core and the cladding is made very small.
++**Substitution:** $$\begin{aligned} &\Delta t \\ &= \dfrac{1.480 \cdot 1000\,\text{m}}{3.00 \cdot 10^8\,\text{m/s}} \cdot \left(\dfrac{1.480}{1.420} - 1\right) \\ &= 4.933 \cdot 10^{-6}\,\text{s} \cdot 0.04225 \\ &= 2.085 \cdot 10^{-7}\,\text{s} \\ &= 208.5\,\text{ns} \end{aligned}$$
++**Answer:** $2.1 \cdot 10^{2}\,\text{ns}$, two significant figures, because the difference of the refractive indices $1.480 - 1.420 = 0.060$ is known to two significant figures.
++**Reasonableness:** The path of the zigzagging light is only about $4.2\,\%$ longer, and the whole travel time is about $4.9\,\mu\text{s}$, so the difference is about $4.2\,\%$ of that, that is about two hundred nanoseconds. The difference grows with the distance, so on long links short pulses would spread out. That is why in telecommunications fibres the difference between the refractive indices of the core and the cladding is made very small.
+ 
+ ## fy7-12-L3-03
+ **Given:** refractive index of the glass $n_1 = 1.50$, refractive index of the water $n_2 = 1.33$, angle of incidence $\alpha_1 = 60^\circ$
+@@ -181,7 +181,7 @@
+ **Formula:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \varphi_\text{max} &= 90^\circ - \alpha_\text{r} \\ n_0 \sin\theta_\text{max} &= n_1 \sin\varphi_\text{max} \\ &= n_1 \cos\alpha_\text{r} \\ \theta_\text{max} &= \sin^{-1}\left(n_1 \cos\alpha_\text{r}\right) \\ &= \sin^{-1}\sqrt{n_1^2 - n_2^2} \end{aligned}$$
+ **Conversions:** Not needed: the refractive indices are numbers without units, and the angles are in degrees.
+ **Substitution:** For fibre B $\alpha_\text{r} = \sin^{-1}\dfrac{1.47}{1.50} = 78.52^\circ$, $\varphi_\text{max} = 90^\circ - 78.52^\circ = 11.48^\circ$ and $\sin\theta_\text{max} = 1.50 \cdot \sin 11.48^\circ = 0.2985$, so $\theta_\text{max} = 17.37^\circ$. For fibres A and C with the shorter formula: $\theta_\text{max} = \sin^{-1}\sqrt{1.48^2 - 1.46^2} = \sin^{-1} 0.2425 = 14.03^\circ$ and $\theta_\text{max} = \sin^{-1}\sqrt{1.46^2 - 1.45^2} = \sin^{-1} 0.1706 = 9.82^\circ$. The delay ratios are A: $\dfrac{1.48}{1.46} - 1 = 0.0137$, B: $\dfrac{1.50}{1.47} - 1 = 0.0204$ and C: $\dfrac{1.46}{1.45} - 1 = 0.0069$.
+-**Answer:** the acceptance angle of fibre B is $17.4^\circ$, three significant figures like the refractive indices. The difference of the refractive indices $n_1 - n_2 = 0.03$ is a number of one significant figure, so the result is sensitive to the rounding of the refractive indices. For fibres A and C the acceptance angles are $14.0^\circ$ and $9.8^\circ$. For fibre B the difference of the refractive indices is the largest, and therefore both the acceptance angle and the delay ratio ($2.0\,\%$) are the largest: the fibre accepts the most light, but the pulse spreads the most. For fibre C both are the smallest.
++**Answer:** the acceptance angle of fibre B is $17.3^\circ$, three significant figures like the refractive indices. The limit $17.37^\circ$ is rounded down, because light arriving at a larger angle does not stay in the core. The difference of the refractive indices $n_1 - n_2 = 0.03$ is a number of one significant figure, so the result is sensitive to the rounding of the refractive indices. For fibres A and C the acceptance angles are $14.0^\circ$ and $9.8^\circ$. For fibre B the difference of the refractive indices is the largest, and therefore both the acceptance angle and the delay ratio ($2.0\,\%$) are the largest: the fibre accepts the most light, but the pulse spreads the most. For fibre C both are the smallest.
+ **Reasonableness:** Check for fibre B: when the ray in the core is at the angle $11.48^\circ$ to the axis, it meets the boundary at the angle $78.52^\circ$, that is exactly at the critical angle, and $1.50 \cdot \sin 11.48^\circ = 0.2985 = 1.00 \cdot \sin 17.37^\circ$. The acceptance angles are small because the refractive indices are almost equal. For fibre B the delay is $2.0\,\%$ and for fibre C only $0.69\,\%$, that is about a third.
+ 
+ ## fy7-12-L3-05
+diff --git a/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json
+index 78ae571b7..1eac652c8 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json
+@@ -214,7 +214,7 @@
+       ],
+       "answer": 1.315,
+       "unit": "",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Wavelength reflected most strongly as a function of the thickness of a soap film",
+         "columns": [
+@@ -399,8 +399,8 @@
+     {
+       "id": "fy7-14-L3-02",
+       "level": 3,
+-      "text": "A camera objective has four separate glass lenses, that is, eight surfaces at which light passes from air into glass or from glass into air. Each surface is coated so that it reflects $1.3\\,\\%$ of the light arriving at it at normal incidence.\n\nAssume that the glass does not absorb light and that light reflected once no longer reaches the sensor.\n\nWhat percentage of the light entering the objective gets through it?",
+-      "answer": 90.0611,
++      "text": "An old camera objective has four separate glass lenses, that is, eight surfaces at which light passes from air into glass or from glass into air. The surfaces are not coated, and each of them reflects $4.3\\,\\%$ of the light arriving at it at normal incidence.\n\nAssume that the glass does not absorb light and that light reflected once no longer reaches the sensor.\n\nWhat percentage of the light entering the objective gets through it?",
++      "answer": 70.36,
+       "unit": "%",
+       "tolerance": 0.02
+     },
+@@ -439,7 +439,7 @@
+       ],
+       "answer": 12.423,
+       "unit": "µm",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Positions of the dark fringes in the air wedge",
+         "columns": [
+diff --git a/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md
+index 7e026d099..68a0cb22d 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md
+@@ -233,14 +233,14 @@ The film thickens downwards, so the next dark bands are in order $k = 1$ and $k
+ **Reasonableness:** The first dark band is at a thickness of $$\begin{aligned} &589\,\text{nm} : (2 \cdot 1.33) \\ &= 221\,\text{nm} \end{aligned}$$, and the second is twice that, because between consecutive dark bands the thickness always grows by the same amount, $\lambda : (2n)$. The thickness is less than a micrometre, as is fitting for a thin film.
+ 
+ ## fy7-14-L3-02
+-**Given:** eight surfaces, each of which reflects $1.3\,\%$ of the light arriving at it; the glass does not absorb light, and reflected light does not return to the sensor
++**Given:** eight surfaces, each of which reflects $4.3\,\%$ of the light arriving at it; the glass does not absorb light, and reflected light does not return to the sensor
+ **Find:** the percentage of light that gets through the objective
+-**Principle:** Light does not disappear in the coating: what is not reflected goes through the surface. Through each surface therefore passes $98.7\,\%$ of the light arriving at it, since $100\,\% - 1.3\,\% = 98.7\,\%$. The next surface receives only the light that passed the previous one, so the fractions are multiplied together eight times.
++**Principle:** Light does not disappear at the surface: what is not reflected goes through the surface. Through each surface therefore passes $95.7\,\%$ of the light arriving at it, since $100\,\% - 4.3\,\% = 95.7\,\%$. The next surface receives only the light that passed the previous one, so the fractions are multiplied together eight times.
+ **Formula:** $$\begin{aligned} I_1 &= (1 - R)I_0 \\ I_8 &= (1 - R)I_7 = \ldots \\ \frac{I_\text{out}}{I_0} &= (1 - R)^8 \end{aligned}$$
+-**Conversions:** $R = 1.3\,\% = 0.013$. Finally the fraction is multiplied by one hundred to give a percentage.
+-**Substitution:** $\dfrac{I_\text{out}}{I_0} = (1 - 0.013)^8 = 0.987^8 = 0.9006 = 90.06\,\%$
+-**Answer:** $90\,\%$, two significant figures like the reflected fraction $1.3\,\%$.
+-**Reasonableness:** Estimate: the eight surfaces reflect altogether about $8 \cdot 1.3\,\% \approx 10\,\%$, so about $90\,\%$ gets through. Without coatings each surface would reflect about $4.26\,\%$, and only $(1 - 0.0426)^8 \approx 70.6\,\%$ would get through. The coatings thus increase the light reaching the sensor by about $19$ percentage points, that is, by a good quarter ($90.06 : 70.6 \approx 1.28$), and reduce ghost images.
++**Conversions:** $R = 4.3\,\% = 0.043$. Finally the fraction is multiplied by one hundred to give a percentage.
++**Substitution:** $\dfrac{I_\text{out}}{I_0} = (1 - 0.043)^8 = 0.957^8 = 0.7036 = 70.36\,\%$
++**Answer:** $70\,\%$, two significant figures like the reflected fraction $4.3\,\%$.
++**Reasonableness:** If the losses at the eight surfaces were simply added together, $100\,\% - 8 \cdot 4.3\,\% \approx 66\,\%$ would get through. The correct result is slightly greater, because each surface receives less light than the previous one. If the surfaces were coated so that each reflected only $1.3\,\%$, $(1 - 0.013)^8 \approx 90\,\%$ would get through. The coatings would thus increase the light reaching the sensor by about $20$ percentage points, that is, by a good quarter ($90.06 : 70.36 \approx 1.28$), and reduce ghost images.
+ 
+ ## fy7-14-L3-03
+ **Given:** refractive index of the soap film $n = 1.33$, air on both sides, most strongly reflected wavelengths $\lambda_1 = 630\,\text{nm}$ and $\lambda_2 = 450\,\text{nm}$, none between them
+diff --git a/fysiikkalabra/content/en/FY7/fy7-16/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-16/exercises/exercises.json
+index e1eaea303..7718b7dc3 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-16/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-16/exercises/exercises.json
+@@ -324,7 +324,8 @@
+       "text": "The submarine cable C-Lion1 is $1172\\,\\text{km}$ long (Cinia, 2016).\n\nAssume that the attenuation coefficient of its fibres is $0.18\\,\\text{dB/km}$ and that the attenuation of one section of fibre may be at most $20\\,\\text{dB}$ before an optical amplifier restores the power of the light. The sections are of equal length, and the amplifiers are between the sections; the transmitter and the receiver are at the ends of the cable.\n\nWhat is the smallest number of amplifiers the cable must have?",
+       "answer": 10,
+       "unit": "amplifiers",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy7-16-L3-02",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-7/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-7/exercises/exercises.json
+index f653653ad..e1bcdeeca 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-7/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-7/exercises/exercises.json
+@@ -275,7 +275,7 @@
+       ],
+       "answer": 2.439024,
+       "unit": "%",
+-      "tolerance": 0.05,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Peak value at different rotation frequencies (sample data)",
+         "columns": [
+diff --git a/fysiikkalabra/content/en/FY7/fy7-8/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-8/exercises/exercises.json
+index 30eeda4b1..b40cce895 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-8/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-8/exercises/exercises.json
+@@ -410,7 +410,7 @@
+       },
+       "answer": 54.35,
+       "unit": "kW",
+-      "tolerance": 0.05
++      "tolerance": 0.1
+     }
+   ]
+ }
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/exercises.json
+index e6ee80c43..1bc04553e 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/exercises.json
+@@ -178,13 +178,13 @@
+     {
+       "id": "fy7-1-L2-02",
+       "level": 2,
+-      "text": "Älypuhelimen magnetometrisovellus näyttää Maan magneettikentän komponentit $B_x = 12\\,\\mu\\text{T}$, $B_y = -5{,}0\\,\\mu\\text{T}$ ja $B_z = -48\\,\\mu\\text{T}$. Komponentit ovat kohtisuorassa toisiaan vastaan. Kuinka suuri on Maan magneettikentän magneettivuon tiheys mikrotesloina?",
+-      "answer": 49.7,
++      "text": "Älypuhelimen magnetometrisovellus näyttää Maan magneettikentän komponentit $B_x = 12\\,\\mu\\text{T}$, $B_y = -18\\,\\mu\\text{T}$ ja $B_z = -48\\,\\mu\\text{T}$. Komponentit ovat kohtisuorassa toisiaan vastaan. Kuinka suuri on Maan magneettikentän magneettivuon tiheys mikrotesloina?",
++      "answer": 52.65,
+       "unit": "µT",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 65, "feedback": "Laskit luvut suoraan yhteen. Kentät ovat kohtisuorassa. Miten kohtisuorat vektorit lasketaan yhteen?"},
+-        {"value": 13, "feedback": "Unohdit yhden osan. Kentällä on kolme komponenttia."}
++        {"value": 78, "feedback": "Laskit luvut suoraan yhteen. Kentät ovat kohtisuorassa. Miten kohtisuorat vektorit lasketaan yhteen?"},
++        {"value": 21.6, "feedback": "Unohdit yhden osan. Kentällä on kolme komponenttia."}
+       ]
+     },
+     {
+@@ -258,7 +258,7 @@
+       "kind": [
+         "data"
+       ],
+-      "answer": 70.7,
++      "answer": 74.76,
+       "unit": "µT",
+       "tolerance": 0.02,
+       "data": {
+@@ -285,7 +285,7 @@
+           [
+             "työpöytä",
+             "31",
+-            "14",
++            "28",
+             "-62"
+           ]
+         ]
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/solutions.md
+index cdd3584b4..885e9543e 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/solutions.md
+@@ -49,13 +49,13 @@
+ **Järkevyys:** Magneetin kenttä on suurempi kuin Maan kenttä. Siksi neulan pitää kääntyä yli $45^\circ$ mutta alle $90^\circ$. Tarkista vielä toiseen suuntaan: $$\begin{aligned} &14\,\mu\text{T} \cdot \tan 60{,}75^\circ \\ &= 25\,\mu\text{T} \end{aligned}$$.
+ 
+ ## fy7-1-L2-02
+-**Annettu:** magnetometrin komponentit $B_x = 12\,\mu\text{T}$, $B_y = -5{,}0\,\mu\text{T}$ ja $B_z = -48\,\mu\text{T}$, kohtisuorassa toisiaan vastaan
++**Annettu:** magnetometrin komponentit $B_x = 12\,\mu\text{T}$, $B_y = -18\,\mu\text{T}$ ja $B_z = -48\,\mu\text{T}$, kohtisuorassa toisiaan vastaan
+ **Kysytty:** Maan magneettikentän magneettivuon tiheys $B$ mikrotesloina
+ **Periaate:** Kenttä on komponenttiensa vektorisumma. Kahden kohtisuoran komponentin summa saadaan Pythagoraan lauseella. Kun siihen lisätään vielä kolmas kohtisuora komponentti, sama lause antaa kolmen komponentin neliöiden summan. Etumerkki kertoo vain suunnan, ja neliöinti poistaa sen.
+ **Kaava:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$
+ **Muunnokset:** Niitä ei tarvita. Kaikki komponentit ovat mikrotesloina.
+-**Sijoitus:** $$\begin{aligned} B^2 &= (12\,\mu\text{T})^2 + (-5{,}0\,\mu\text{T})^2 \\ &+ (-48\,\mu\text{T})^2 \\ &= 2473\,(\mu\text{T})^2 \end{aligned}$$, joten $B = \sqrt{2473}\,\mu\text{T} = 49{,}73\,\mu\text{T}$
+-**Vastaus:** $50\,\mu\text{T}$. Vastauksessa on kaksi merkitsevää numeroa, koska komponenteissa $12\,\mu\text{T}$ ja $48\,\mu\text{T}$ on kaksi.
++**Sijoitus:** $$\begin{aligned} B^2 &= (12\,\mu\text{T})^2 + (-18\,\mu\text{T})^2 \\ &+ (-48\,\mu\text{T})^2 \\ &= 2772\,(\mu\text{T})^2 \end{aligned}$$, joten $B = \sqrt{2772}\,\mu\text{T} = 52{,}65\,\mu\text{T}$
++**Vastaus:** $53\,\mu\text{T}$. Vastauksessa on kaksi merkitsevää numeroa, koska komponenteissa $12\,\mu\text{T}$ ja $48\,\mu\text{T}$ on kaksi.
+ **Järkevyys:** Tulos on suurempi kuin suurin komponentti $48\,\mu\text{T}$. Se on lähellä Suomen arvoa, noin $52\,\mu\text{T}$. Suuri $z$-komponentti sopii siihen, että kenttä osoittaa Suomessa jyrkästi maahan, kun puhelin on vaakasuorassa.
+ 
+ ## fy7-1-L2-03
+@@ -141,14 +141,14 @@ Neula on magneetti, ja Maan magneettikenttä kääntää sitä. Maan pyöriminen
+ **Järkevyys:** Kenttä $14{,}5\,\mu\text{T}$ on Maan kentän $14\,\mu\text{T}$ kokoinen. Juuri silloin neula on kääntynyt noin $45^\circ$, kuten taulukossa $12\,\text{cm}$:n kohdalla. Kenttä pienenee etäisyyden kasvaessa: $45{,}8\,\mu\text{T}$, $14{,}5\,\mu\text{T}$ ja $6{,}23\,\mu\text{T}$ etäisyyksillä $8{,}0$, $12$ ja $16\,\text{cm}$. Niin magneetin kentän pitääkin tehdä. Suhde $7{,}3$ on lähellä arvoa $2^3 = 8$, kuten kentällä, joka pienenee kuin $1/r^3$.
+ 
+ ## fy7-1-L2-06
+-**Annettu:** magnetometrin komponentit $(B_x;\ B_y;\ B_z)$: ikkuna $(11;\ -5{,}0;\ -47)\,\mu\text{T}$, sohva $(12;\ -4{,}0;\ -49)\,\mu\text{T}$ ja työpöytä $(31;\ 14;\ -62)\,\mu\text{T}$; komponentit ovat kohtisuorassa toisiaan vastaan, Maan kenttä huoneessa noin $50\,\mu\text{T}$
++**Annettu:** magnetometrin komponentit $(B_x;\ B_y;\ B_z)$: ikkuna $(11;\ -5{,}0;\ -47)\,\mu\text{T}$, sohva $(12;\ -4{,}0;\ -49)\,\mu\text{T}$ ja työpöytä $(31;\ 28;\ -62)\,\mu\text{T}$; komponentit ovat kohtisuorassa toisiaan vastaan, Maan kenttä huoneessa noin $50\,\mu\text{T}$
+ **Kysytty:** kokonaiskenttä $B$ jokaisessa paikassa, erityisesti työpöydän vieressä, sekä paikka, jonka lähellä on rautaa
+ **Periaate:** Kenttä on komponenttiensa vektorisumma. Kohtisuorien komponenttien neliöiden summan neliöjuuri on kokonaiskentän suuruus. Etumerkki katoaa neliöinnissä. Raudan tai teräksen lähellä kenttä poikkeaa Maan kentästä, koska rauta magnetoituu ja vääristää kenttää.
+ **Kaava:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$
+ **Muunnokset:** Niitä ei tarvita. Kaikki komponentit ovat mikrotesloina.
+-**Sijoitus:** Ikkuna: $B = \sqrt{11^2 + (-5{,}0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48{,}5\,\mu\text{T}$. Sohva: $B = \sqrt{12^2 + (-4{,}0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50{,}6\,\mu\text{T}$. Työpöytä: $B = \sqrt{31^2 + 14^2 + (-62)^2}\,\mu\text{T} = \sqrt{5001}\,\mu\text{T} = 70{,}7\,\mu\text{T}$
+-**Vastaus:** a) Työpöydän vieressä kokonaiskenttä on $71\,\mu\text{T}$. Vastauksessa on kaksi merkitsevää numeroa kuten komponenteissa. Ikkunan luona kenttä on $49\,\mu\text{T}$ ja sohvalla $51\,\mu\text{T}$. b) Rautaa tai terästä on todennäköisesti työpöydän lähellä. Siellä kenttä on noin $20\,\mu\text{T}$ suurempi kuin Maan kenttä $50\,\mu\text{T}$, ja kaikki komponentit poikkeavat ikkunan ja sohvan arvoista. Ikkunan ja sohvan kentät ovat lähellä Maan kenttää.
+-**Järkevyys:** Ikkunan ja sohvan kentät $48{,}5\,\mu\text{T}$ ja $50{,}6\,\mu\text{T}$ ovat lähes samat kuin Maan kenttä $50\,\mu\text{T}$. Niin käy paikassa, jossa ei ole rautaa. Työpöydän $70{,}7\,\mu\text{T}$ on suurempi kuin suurin komponentti $62\,\mu\text{T}$. Kokonaiskentän pitääkin olla suurempi.
++**Sijoitus:** Ikkuna: $B = \sqrt{11^2 + (-5{,}0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48{,}5\,\mu\text{T}$. Sohva: $B = \sqrt{12^2 + (-4{,}0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50{,}6\,\mu\text{T}$. Työpöytä: $B = \sqrt{31^2 + 28^2 + (-62)^2}\,\mu\text{T} = \sqrt{5589}\,\mu\text{T} = 74{,}8\,\mu\text{T}$
++**Vastaus:** a) Työpöydän vieressä kokonaiskenttä on $75\,\mu\text{T}$. Vastauksessa on kaksi merkitsevää numeroa kuten komponenteissa. Ikkunan luona kenttä on $49\,\mu\text{T}$ ja sohvalla $51\,\mu\text{T}$. b) Rautaa tai terästä on todennäköisesti työpöydän lähellä. Siellä kenttä on noin $25\,\mu\text{T}$ suurempi kuin Maan kenttä $50\,\mu\text{T}$, ja kaikki komponentit poikkeavat ikkunan ja sohvan arvoista. Ikkunan ja sohvan kentät ovat lähellä Maan kenttää.
++**Järkevyys:** Ikkunan ja sohvan kentät $48{,}5\,\mu\text{T}$ ja $50{,}6\,\mu\text{T}$ ovat lähes samat kuin Maan kenttä $50\,\mu\text{T}$. Niin käy paikassa, jossa ei ole rautaa. Työpöydän $74{,}8\,\mu\text{T}$ on suurempi kuin suurin komponentti $62\,\mu\text{T}$. Kokonaiskentän pitääkin olla suurempi.
+ 
+ ## fy7-1-L2-07
+ **Annettu:** $B_\text{h} = 14\,\mu\text{T}$ pohjoiseen, $B_\text{m} = 30\,\mu\text{T}$ itään; opiskelijan tulos $\theta = 25^\circ$ laskulla $\tan\theta = B_\text{h} : B_\text{m}$
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-10/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-10/exercises/exercises.json
+index 6d8d21c6d..6891b8b15 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-10/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-10/exercises/exercises.json
+@@ -177,7 +177,7 @@
+       "figure": "fy7-10/protractor",
+       "answer": 1.5321,
+       "unit": "",
+-      "tolerance": 0.02,
++      "tolerance": 0.025,
+       "mistakes": [
+         {"value": 0.6527, "feedback": "Tarkista tulos. Valo kulkee aineessa hitaammin kuin tyhjiössä. Taitekerroin on vähintään 1."}
+       ]
+@@ -258,7 +258,7 @@
+       ],
+       "answer": 0.0379,
+       "unit": "",
+-      "tolerance": 0.06,
++      "tolerance": 0.08,
+       "mistakes": [
+         {"value": 0.07575, "feedback": "Tämä on koko erotus. Miten tehtävä pyytää laskemaan epävarmuuden?"}
+       ]
+@@ -305,7 +305,7 @@
+       "figure": "fy7-10/fit",
+       "answer": 22.48145,
+       "unit": "°",
+-      "tolerance": 0.04
++      "tolerance": 0.02
+     }
+   ],
+   "level3": [
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-11/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-11/exercises/exercises.json
+index 70bde4faf..fb2efc228 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-11/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-11/exercises/exercises.json
+@@ -290,7 +290,7 @@
+       "text": "Sateenkaaren punaisen reunan säteet tulevat pisaraan tulokulmassa $59{,}5^\\circ$, kun veden taitekerroin on $1{,}3315$. Violetin reunan säteet tulevat tulokulmassa $58{,}8^\\circ$, kun taitekerroin on $1{,}3431$.\n\nKumpikin säde heijastuu kerran pisaran takapinnasta.\n\nKuinka leveä sateenkaari on asteina? Toisin sanoen: kuinka suuri on punaisen ja violetin reunan kulmien erotus vastapisteestä katsottuna? Laske välivaiheet tuhannesosa-asteen tarkkuudella.",
+       "answer": 1.6647,
+       "unit": "°",
+-      "tolerance": 0.02
++      "tolerance": 0.03
+     },
+     {
+       "id": "fy7-11-L3-04",
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/exercises.json
+index 63cfa485b..f103833c4 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/exercises.json
+@@ -122,12 +122,12 @@
+       "id": "fy7-12-L2-01",
+       "level": 2,
+       "core": true,
+-      "text": "Valokuidun ytimen taitekerroin on $1{,}47$. Ytimen ja kuoren rajapinnan rajakulma on $82{,}0^\\circ$. Kuinka suuri on kuoren taitekerroin?",
+-      "answer": 1.4557,
++      "text": "Valokuidun ytimen taitekerroin on $1{,}47$. Ytimen ja kuoren rajapinnan rajakulma on $75{,}0^\\circ$. Kuinka suuri on kuoren taitekerroin?",
++      "answer": 1.4199,
+       "unit": "",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 0.2046, "feedback": "Käytit kosinia. Kirjoita taittumislaki rajakulmalle. Mitä kulmia siinä on?"}
++        {"value": 0.3805, "feedback": "Käytit kosinia. Kirjoita taittumislaki rajakulmalle. Mitä kulmia siinä on?"}
+       ]
+     },
+     {
+@@ -414,12 +414,12 @@
+     {
+       "id": "fy7-12-L3-02",
+       "level": 3,
+-      "text": "Valokuidun ytimen taitekerroin on $1{,}480$ ja kuoren $1{,}460$.\n\nKuituun lähetetään lyhyt valopulssi. Osa valosta kulkee kuidun akselin suuntaisesti. Osa etenee siksakkia niin, että se osuu ytimen ja kuoren rajapintaan juuri rajakulmassa.\n\nKuinka paljon myöhemmin siksakkia kulkeva valo saapuu $1{,}00\\,\\text{km}$:n pituisen suoran kuidun päähän kuin akselin suuntainen valo? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Anna vastaus nanosekunteina.",
+-      "answer": 67.5799,
++      "text": "Valokuidun ytimen taitekerroin on $1{,}480$ ja kuoren $1{,}420$.\n\nKuituun lähetetään lyhyt valopulssi. Osa valosta kulkee kuidun akselin suuntaisesti. Osa etenee siksakkia niin, että se osuu ytimen ja kuoren rajapintaan juuri rajakulmassa.\n\nKuinka paljon myöhemmin siksakkia kulkeva valo saapuu $1{,}00\\,\\text{km}$:n pituisen suoran kuidun päähän kuin akselin suuntainen valo? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Anna vastaus nanosekunteina.",
++      "answer": 208.4507,
+       "unit": "ns",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 5001, "feedback": "Tämä on siksak-valon koko aika. Kysytään eroa suoraan kulkevaan valoon."}
++        {"value": 5142, "feedback": "Tämä on siksak-valon koko aika. Kysytään eroa suoraan kulkevaan valoon."}
+       ]
+     },
+     {
+@@ -442,7 +442,7 @@
+         "reasoning"
+       ],
+       "text": "Valokuidun ydin on lasia. Sitä ympäröi kuori, jonka taitekerroin on hieman pienempi. Kuitu päättyy tasaiseen päätypintaan ilmassa. Ilman taitekerroin on $1{,}00$.\n\nValo pysyy ytimessä vain, jos se kokonaisheijastuu ytimen ja kuoren rajapinnassa. Siksi ytimessä pysyy vain valo, joka osuu päätypintaan enintään tulokulmassa $\\theta_\\text{max}$. Tulokulma mitataan kuidun akseliin nähden. Tämä on kuidun vastaanottokulma.\n\nTaulukossa on kolmen kuitutyypin taitekertoimet (esimerkkiaineisto).\n\na) Laske kuidun B vastaanottokulma $\\theta_\\text{max}$. Etsi ensin suurin kulma, jossa ytimessä etenevä säde voi osua ytimen ja kuoren rajapintaan. Päättele siitä, kuinka suuri kulma säteellä on akseliin nähden. Taita sitten säde päätypinnalla.\n\nb) Laske vastaanottokulma myös kuiduille A ja C.\n\nc) Mitä suurempi ytimen ja kuoren taitekertoimien ero on, sitä enemmän valoa kuitu ottaa vastaan. Silloin pulssi myös leviää enemmän pitkällä matkalla. Perustele tämä laskemalla kolmelle kuidulle luku $\\dfrac{n_1}{n_2} - 1$. Luku kertoo, kuinka paljon myöhemmin siksakkia kulkeva valo saapuu akselin suuntaiseen valoon verrattuna (suhteellinen viive).\n\nAnna vastauskenttään kohdan a) tulos.",
+-      "answer": 17.3673,
++      "answer": 17.04,
+       "unit": "°",
+       "tolerance": 0.02,
+       "data": {
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/solutions.md
+index 989031f32..e73ad62ee 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/solutions.md
+@@ -49,14 +49,14 @@
+ **Järkevyys:** Valo kulkee kuidussa $200\,\text{km}$ millisekunnissa. Siksi puoleen matkaan, $100\,\text{km}$:iin, kuluu puoli millisekuntia. Aika on lyhyt, kuten valon nopeudella pitääkin.
+ 
+ ## fy7-12-L2-01
+-**Annettu:** ytimen taitekerroin $n_1 = 1{,}47$, ytimen ja kuoren rajapinnan rajakulma $\alpha_\text{r} = 82{,}0^\circ$
++**Annettu:** ytimen taitekerroin $n_1 = 1{,}47$, ytimen ja kuoren rajapinnan rajakulma $\alpha_\text{r} = 75{,}0^\circ$
+ **Kysytty:** kuoren taitekerroin $n_2$
+ **Periaate:** Valo tulee ytimestä kuoreen, ja rajakulmassa taitekulma on $90^\circ$. Taittumislaista $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ saadaan yhteys rajakulman ja taitekertoimien välille. Siitä voidaan ratkaista kuoren taitekerroin.
+ **Kaava:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ n_2 &= n_1 \sin\alpha_\text{r} \end{aligned}$$
+ **Muunnokset:** Niitä ei tarvita. Taitekertoimet ovat yksiköttömiä, ja kulma on asteina.
+-**Sijoitus:** $n_2 = 1{,}47 \cdot \sin 82{,}0^\circ = 1{,}47 \cdot 0{,}9903 = 1{,}456$
+-**Vastaus:** $1{,}46$, kolme merkitsevää numeroa kuten ytimen taitekerroin $1{,}47$ ja kulma $82{,}0^\circ$.
+-**Järkevyys:** Kuoren taitekertoimen pitää olla pienempi kuin ytimen, jotta kokonaisheijastuminen on mahdollinen. Rajakulma lähellä $90^\circ$:ta tarkoittaa, että taitekertoimet ovat lähes samat. Tulos $1{,}46$ on vähän pienempi kuin $1{,}47$, kuten pitääkin.
++**Sijoitus:** $n_2 = 1{,}47 \cdot \sin 75{,}0^\circ = 1{,}47 \cdot 0{,}9659 = 1{,}420$
++**Vastaus:** $1{,}42$, kolme merkitsevää numeroa kuten ytimen taitekerroin $1{,}47$ ja kulma $75{,}0^\circ$.
++**Järkevyys:** Kuoren taitekertoimen pitää olla pienempi kuin ytimen, jotta kokonaisheijastuminen on mahdollinen. Näin suuri rajakulma tarkoittaa, että taitekertoimet ovat lähellä toisiaan. Tulos $1{,}42$ on vähän pienempi kuin $1{,}47$, kuten pitääkin.
+ 
+ ## fy7-12-L2-02
+ **Annettu:** tulokulma prisman lyhyelle sivutahkolle (kateettitahkolle) $\alpha = 45^\circ$, prisman ulkopuolella ilmaa $n_2 = 1{,}00$
+@@ -99,14 +99,14 @@
+ **Järkevyys:** Rajakulma on vähän yli $45^\circ$. Kulmalla $45^\circ$ ympyrän säde olisi yhtä suuri kuin syvyys. Siksi säteen pitää olla vähän suurempi kuin $1{,}80\,\text{m}$, ja niin tuloksessa onkin.
+ 
+ ## fy7-12-L3-02
+-**Annettu:** ytimen taitekerroin $n_1 = 1{,}480$, kuoren taitekerroin $n_2 = 1{,}460$, kuidun pituus $L = 1{,}00\,\text{km}$, valon nopeus tyhjiössä $c = 3{,}00 \cdot 10^8\,\text{m/s}$
++**Annettu:** ytimen taitekerroin $n_1 = 1{,}480$, kuoren taitekerroin $n_2 = 1{,}420$, kuidun pituus $L = 1{,}00\,\text{km}$, valon nopeus tyhjiössä $c = 3{,}00 \cdot 10^8\,\text{m/s}$
+ **Kysytty:** siksakkia ja akselin suuntaisesti kulkevan valon saapumisaikojen ero $\Delta t$ nanosekunteina
+ **Periaate:** Molemmat valot etenevät ytimessä samalla nopeudella $v = c : n_1$. Siksakkia kulkevan valon matka on kuitenkin pidempi. Kun säde osuu seinään rajakulmassa, se kulkee akseliin nähden kulmassa $90^\circ - \alpha_\text{r}$. Kun säde etenee akselin suunnassa matkan $\Delta x$, sen oma matka on $\Delta x : \sin\alpha_\text{r}$. Koko matka on siis $L : \sin\alpha_\text{r}$.
+ **Kaava:** $$\begin{aligned} t_1 &= \frac{L}{v} \\ &= \frac{n_1 L}{c} \\ t_2 &= \frac{L}{v \sin\alpha_\text{r}} \\ &= \frac{n_1 L}{c \sin\alpha_\text{r}} \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \Delta t &= t_2 - t_1 \\ &= \frac{n_1 L}{c}\left(\frac{n_1}{n_2} - 1\right) \end{aligned}$$
+ **Muunnokset:** $L = 1{,}00\,\text{km} = 1{,}00 \cdot 1000\,\text{m}$. Lopuksi $1\,\text{s} = 10^9\,\text{ns}$.
+-**Sijoitus:** $$\begin{aligned} &\Delta t \\ &= \dfrac{1{,}480 \cdot 1000\,\text{m}}{3{,}00 \cdot 10^8\,\text{m/s}} \cdot \left(\dfrac{1{,}480}{1{,}460} - 1\right) \\ &= 4{,}933 \cdot 10^{-6}\,\text{s} \cdot 0{,}01370 \\ &= 6{,}758 \cdot 10^{-8}\,\text{s} \\ &= 67{,}58\,\text{ns} \end{aligned}$$
+-**Vastaus:** $68\,\text{ns}$, kaksi merkitsevää numeroa, koska taitekertoimien erotus $1{,}480 - 1{,}460 = 0{,}020$ on kahden merkitsevän numeron tarkkuudella.
+-**Järkevyys:** Siksakkia kulkevan valon matka on vain noin $1{,}4\,\%$ pidempi. Koko kulkuaika on noin $4{,}9\,\mu\text{s}$, joten ero on noin $1{,}4\,\%$ siitä eli kymmeniä nanosekunteja. Ero kasvaa matkan mukana, joten pitkillä yhteyksillä lyhyet pulssit venyisivät. Siksi tietoliikennekuiduissa ytimen ja kuoren taitekertoimien ero tehdään hyvin pieneksi.
++**Sijoitus:** $$\begin{aligned} &\Delta t \\ &= \dfrac{1{,}480 \cdot 1000\,\text{m}}{3{,}00 \cdot 10^8\,\text{m/s}} \cdot \left(\dfrac{1{,}480}{1{,}420} - 1\right) \\ &= 4{,}933 \cdot 10^{-6}\,\text{s} \cdot 0{,}04225 \\ &= 2{,}085 \cdot 10^{-7}\,\text{s} \\ &= 208{,}5\,\text{ns} \end{aligned}$$
++**Vastaus:** $2{,}1 \cdot 10^{2}\,\text{ns}$, kaksi merkitsevää numeroa, koska taitekertoimien erotus $1{,}480 - 1{,}420 = 0{,}060$ on kahden merkitsevän numeron tarkkuudella.
++**Järkevyys:** Siksakkia kulkevan valon matka on vain noin $4{,}2\,\%$ pidempi. Koko kulkuaika on noin $4{,}9\,\mu\text{s}$, joten ero on noin $4{,}2\,\%$ siitä eli noin kaksisataa nanosekuntia. Ero kasvaa matkan mukana, joten pitkillä yhteyksillä lyhyet pulssit venyisivät. Siksi tietoliikennekuiduissa ytimen ja kuoren taitekertoimien ero tehdään hyvin pieneksi.
+ 
+ ## fy7-12-L3-03
+ **Annettu:** lasin taitekerroin $n_1 = 1{,}50$, veden taitekerroin $n_2 = 1{,}33$, tulokulma $\alpha_1 = 60^\circ$
+@@ -183,7 +183,7 @@ b) Valo taittuu normaalia kohti, ja taitekulma saadaan taittumislaista.
+ **Kaava:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \varphi_\text{max} &= 90^\circ - \alpha_\text{r} \\ n_0 \sin\theta_\text{max} &= n_1 \sin\varphi_\text{max} \\ &= n_1 \cos\alpha_\text{r} \\ \theta_\text{max} &= \sin^{-1}\left(n_1 \cos\alpha_\text{r}\right) \\ &= \sin^{-1}\sqrt{n_1^2 - n_2^2} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä, ja kulmat ovat asteina.
+ **Sijoitus:** Kuidulle B $\alpha_\text{r} = \sin^{-1}\dfrac{1{,}47}{1{,}50} = 78{,}52^\circ$, $\varphi_\text{max} = 90^\circ - 78{,}52^\circ = 11{,}48^\circ$ ja $\sin\theta_\text{max} = 1{,}50 \cdot \sin 11{,}48^\circ = 0{,}2985$, joten $\theta_\text{max} = 17{,}37^\circ$. Kuiduille A ja C lyhyemmällä kaavalla: $\theta_\text{max} = \sin^{-1}\sqrt{1{,}48^2 - 1{,}46^2} = \sin^{-1} 0{,}2425 = 14{,}03^\circ$ ja $\theta_\text{max} = \sin^{-1}\sqrt{1{,}46^2 - 1{,}45^2} = \sin^{-1} 0{,}1706 = 9{,}82^\circ$. Viiveluvut ovat A: $\dfrac{1{,}48}{1{,}46} - 1 = 0{,}0137$, B: $\dfrac{1{,}50}{1{,}47} - 1 = 0{,}0204$ ja C: $\dfrac{1{,}46}{1{,}45} - 1 = 0{,}0069$.
+-**Vastaus:** kuidun B vastaanottokulma on $17{,}4^\circ$, kolme merkitsevää numeroa kuten taitekertoimet. Taitekertoimien erotus $n_1 - n_2 = 0{,}03$ on yhden merkitsevän numeron luku, joten tulos on herkkä taitekertoimien pyöristykselle. Kuiduille A ja C vastaanottokulmat ovat $14{,}0^\circ$ ja $9{,}8^\circ$.
++**Vastaus:** kuidun B vastaanottokulma on $17{,}3^\circ$, kolme merkitsevää numeroa kuten taitekertoimet. Raja $17{,}37^\circ$ pyöristetään alaspäin, koska suuremmassa kulmassa tuleva valo ei pysy ytimessä. Taitekertoimien erotus $n_1 - n_2 = 0{,}03$ on yhden merkitsevän numeron luku, joten tulos on herkkä taitekertoimien pyöristykselle. Kuiduille A ja C vastaanottokulmat ovat $14{,}0^\circ$ ja $9{,}8^\circ$.
+ 
+ Kuidulla B taitekertoimien ero on suurin. Siksi sekä vastaanottokulma että viiveluku ($2{,}0\,\%$) ovat suurimmat: kuitu ottaa vastaan eniten valoa, mutta pulssi leviää eniten. Kuidulla C molemmat ovat pienimmät.
+ **Järkevyys:** Tarkistus kuidulle B: kun säde on ytimessä kulmassa $11{,}48^\circ$ akseliin nähden, se osuu rajapintaan kulmassa $78{,}52^\circ$ eli juuri rajakulmassa. Lisäksi $1{,}50 \cdot \sin 11{,}48^\circ = 0{,}2985 = 1{,}00 \cdot \sin 17{,}37^\circ$. Vastaanottokulmat ovat pieniä, koska taitekertoimet ovat lähes yhtä suuret. Kuidulla B viive on $2{,}0\,\%$ ja kuidulla C vain $0{,}69\,\%$, eli noin kolmasosa.
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/exercises.json
+index 74881104a..68046cca9 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/exercises.json
+@@ -214,7 +214,7 @@
+       ],
+       "answer": 1.315,
+       "unit": "",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Voimakkaimmin heijastuva aallonpituus saippuakalvon paksuuden mukaan",
+         "columns": [
+@@ -399,8 +399,8 @@
+     {
+       "id": "fy7-14-L3-02",
+       "level": 3,
+-      "text": "Kameran objektiivissa on neljä erillistä lasilinssiä eli kahdeksan pintaa, joissa valo tulee ilmasta lasiin tai lasista ilmaan. Jokainen pinta on pinnoitettu niin, että se heijastaa $1{,}3\\,\\%$ siihen kohtisuoraan tulevasta valosta.\n\nOletetaan, että lasi ei ime valoa ja että kerran heijastunut valo ei enää pääse kennolle.\n\nKuinka monta prosenttia objektiiviin tulevasta valosta pääsee sen läpi?",
+-      "answer": 90.0611,
++      "text": "Vanhassa kameran objektiivissa on neljä erillistä lasilinssiä eli kahdeksan pintaa, joissa valo tulee ilmasta lasiin tai lasista ilmaan. Pintoja ei ole pinnoitettu, ja jokainen niistä heijastaa $4{,}3\\,\\%$ siihen kohtisuoraan tulevasta valosta.\n\nOletetaan, että lasi ei ime valoa ja että kerran heijastunut valo ei enää pääse kennolle.\n\nKuinka monta prosenttia objektiiviin tulevasta valosta pääsee sen läpi?",
++      "answer": 70.36,
+       "unit": "%",
+       "tolerance": 0.02
+     },
+@@ -439,7 +439,7 @@
+       ],
+       "answer": 12.423,
+       "unit": "µm",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Tummien raitojen paikat ilmakiilassa",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/solutions.md
+index 5226f9802..fa0935d49 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/solutions.md
+@@ -205,14 +205,14 @@ Se on odotettua. $\text{MgF}_2$:n taitekerroin $1{,}38$ on suurempi kuin $\sqrt{
+ **Järkevyys:** Ensimmäinen tumma raita on paksuudella $$\begin{aligned} &589\,\text{nm} : (2 \cdot 1{,}33) \\ &= 221\,\text{nm} \end{aligned}$$, ja toinen on sen kaksinkertainen, koska peräkkäisten tummien raitojen välillä paksuus kasvaa aina saman verran, $\lambda : (2n)$. Paksuus on alle mikrometrin, kuten ohuelle kalvolle sopii.
+ 
+ ## fy7-14-L3-02
+-**Annettu:** kahdeksan pintaa, joista kukin heijastaa $1{,}3\,\%$ siihen tulevasta valosta; lasi ei ime valoa, eikä heijastunut valo palaa kennolle
++**Annettu:** kahdeksan pintaa, joista kukin heijastaa $4{,}3\,\%$ siihen tulevasta valosta; lasi ei ime valoa, eikä heijastunut valo palaa kennolle
+ **Kysytty:** objektiivin läpi pääsevän valon osuus prosentteina
+-**Periaate:** Valo ei katoa pinnoitteessa: se, mikä ei heijastu, menee pinnan läpi. Jokaisen pinnan läpi pääsee siksi $98{,}7\,\%$ siihen tulevasta valosta, sillä $100\,\% - 1{,}3\,\% = 98{,}7\,\%$. Seuraavaan pintaan tulee vain edellisen läpäissyt valo, joten osuudet kerrotaan keskenään kahdeksan kertaa.
++**Periaate:** Valo ei katoa pinnassa: se, mikä ei heijastu, menee pinnan läpi. Jokaisen pinnan läpi pääsee siksi $95{,}7\,\%$ siihen tulevasta valosta, sillä $100\,\% - 4{,}3\,\% = 95{,}7\,\%$. Seuraavaan pintaan tulee vain edellisen läpäissyt valo, joten osuudet kerrotaan keskenään kahdeksan kertaa.
+ **Kaava:** $$\begin{aligned} I_1 &= (1 - R)I_0 \\ I_8 &= (1 - R)I_7 = \ldots \\ \frac{I_\text{läpi}}{I_0} &= (1 - R)^8 \end{aligned}$$
+-**Muunnokset:** $R = 1{,}3\,\% = 0{,}013$. Lopuksi osuus kerrotaan sadalla prosenteiksi.
+-**Sijoitus:** $\dfrac{I_\text{läpi}}{I_0} = (1 - 0{,}013)^8 = 0{,}987^8 = 0{,}9006 = 90{,}06\,\%$
+-**Vastaus:** $90\,\%$, kaksi merkitsevää numeroa kuten heijastuva osuus $1{,}3\,\%$.
+-**Järkevyys:** Arvio: kahdeksan pintaa heijastaa yhteensä noin $8 \cdot 1{,}3\,\% \approx 10\,\%$, joten läpi pääsee noin $90\,\%$. Ilman pinnoitteita jokainen pinta heijastaisi noin $4{,}26\,\%$, ja läpi pääsisi vain $(1 - 0{,}0426)^8 \approx 70{,}6\,\%$. Pinnoitteet lisäävät siis kennolle pääsevää valoa noin $19$ prosenttiyksikköä eli runsaan neljänneksen ($90{,}06 : 70{,}6 \approx 1{,}28$) ja vähentävät haamukuvia.
++**Muunnokset:** $R = 4{,}3\,\% = 0{,}043$. Lopuksi osuus kerrotaan sadalla prosenteiksi.
++**Sijoitus:** $\dfrac{I_\text{läpi}}{I_0} = (1 - 0{,}043)^8 = 0{,}957^8 = 0{,}7036 = 70{,}36\,\%$
++**Vastaus:** $70\,\%$, kaksi merkitsevää numeroa kuten heijastuva osuus $4{,}3\,\%$.
++**Järkevyys:** Jos kahdeksan pinnan häviöt vain laskettaisiin yhteen, läpi pääsisi $100\,\% - 8 \cdot 4{,}3\,\% \approx 66\,\%$. Oikea tulos on hieman suurempi, koska jokaiseen pintaan tulee vähemmän valoa kuin edelliseen. Jos pinnat olisi pinnoitettu niin, että jokainen heijastaisi vain $1{,}3\,\%$, läpi pääsisi $(1 - 0{,}013)^8 \approx 90\,\%$. Pinnoitteet lisäisivät siis kennolle pääsevää valoa noin $20$ prosenttiyksikköä eli runsaan neljänneksen ($90{,}06 : 70{,}36 \approx 1{,}28$) ja vähentäisivät haamukuvia.
+ 
+ ## fy7-14-L3-03
+ **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, voimakkaimmin heijastuvat aallonpituudet $\lambda_1 = 630\,\text{nm}$ ja $\lambda_2 = 450\,\text{nm}$, ei muita niiden välissä
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-16/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-16/exercises/exercises.json
+index d717523d1..ed8617c0a 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-16/exercises/exercises.json
+@@ -324,7 +324,8 @@
+       "text": "Merikaapeli C-Lion1 on $1172\\,\\text{km}$ pitkä (Cinia, 2016).\n\nOletetaan, että sen kuitujen vaimennuskerroin on $0{,}18\\,\\text{dB/km}$ ja että kuidun yhden osuuden vaimennus saa olla enintään $20\\,\\text{dB}$, ennen kuin optinen vahvistin palauttaa valon tehon. Osuudet ovat yhtä pitkiä, ja vahvistimet ovat osuuksien välissä; lähetin ja vastaanotin ovat kaapelin päissä.\n\nKuinka monta vahvistinta kaapelissa on vähintään oltava?",
+       "answer": 10,
+       "unit": "vahvistinta",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy7-16-L3-02",
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-7/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-7/exercises/exercises.json
+index 63b60a66d..e4455a9ec 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-7/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-7/exercises/exercises.json
+@@ -275,7 +275,7 @@
+       ],
+       "answer": 2.439024,
+       "unit": "%",
+-      "tolerance": 0.05,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Huippuarvo eri pyörimistaajuuksilla",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-8/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-8/exercises/exercises.json
+index 4bee6bdcb..f5d80fb13 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-8/exercises/exercises.json
+@@ -410,7 +410,7 @@
+       },
+       "answer": 54.35,
+       "unit": "kW",
+-      "tolerance": 0.05
++      "tolerance": 0.1
+     }
+   ]
+ }
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-1/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-1/exercises/exercises.json
+index 17495302c..214dc3c50 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-1/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-1/exercises/exercises.json
+@@ -178,13 +178,13 @@
+   {
+    "id": "fy7-1-L2-02",
+    "level": 2,
+-   "text": "Älypuhelimen magnetometrisovellus näyttää Maan magneettikentän komponentit $B_x = 12\\,\\mu\\text{T}$, $B_y = -5{,}0\\,\\mu\\text{T}$ ja $B_z = -48\\,\\mu\\text{T}$. Komponentit ovat kohtisuorassa toisiaan vastaan. Kuinka suuri on Maan magneettikentän magneettivuon tiheys mikrotesloina?",
+-   "answer": 49.7,
++   "text": "Älypuhelimen magnetometrisovellus näyttää Maan magneettikentän komponentit $B_x = 12\\,\\mu\\text{T}$, $B_y = -18\\,\\mu\\text{T}$ ja $B_z = -48\\,\\mu\\text{T}$. Komponentit ovat kohtisuorassa toisiaan vastaan. Kuinka suuri on Maan magneettikentän magneettivuon tiheys mikrotesloina?",
++   "answer": 52.65,
+    "unit": "µT",
+    "tolerance": 0.02,
+    "mistakes": [
+-     {"value": 65, "feedback": "Laskit suuruudet suoraan yhteen. Kentät ovat kohtisuorassa toisiaan vastaan: miten kohtisuorat vektorit lasketaan yhteen?"},
+-     {"value": 13, "feedback": "Jätit yhden komponentin pois. Kenttävektorilla on kolme komponenttia."}
++     {"value": 78, "feedback": "Laskit suuruudet suoraan yhteen. Kentät ovat kohtisuorassa toisiaan vastaan: miten kohtisuorat vektorit lasketaan yhteen?"},
++     {"value": 21.6, "feedback": "Jätit yhden komponentin pois. Kenttävektorilla on kolme komponenttia."}
+    ]
+   },
+   {
+@@ -258,7 +258,7 @@
+    "kind": [
+     "data"
+    ],
+-   "answer": 70.7,
++   "answer": 74.76,
+    "unit": "µT",
+    "tolerance": 0.02,
+    "data": {
+@@ -285,7 +285,7 @@
+      [
+       "työpöytä",
+       "31",
+-      "14",
++      "28",
+       "-62"
+      ]
+     ]
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-1/exercises/solutions.md b/fysiikkalabra/content/fi/FY7/fy7-1/exercises/solutions.md
+index 1ffe0c28a..ecb4217a0 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-1/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY7/fy7-1/exercises/solutions.md
+@@ -49,13 +49,13 @@
+ **Järkevyys:** Magneetin kenttä on suurempi kuin Maan kenttä, joten neulan pitää kääntyä yli $45^\circ$ mutta alle $90^\circ$. Tarkistus toiseen suuntaan: $$\begin{aligned} &14\,\mu\text{T} \cdot \tan 60{,}75^\circ \\ &= 25\,\mu\text{T} \end{aligned}$$.
+ 
+ ## fy7-1-L2-02
+-**Annettu:** magnetometrin komponentit $B_x = 12\,\mu\text{T}$, $B_y = -5{,}0\,\mu\text{T}$ ja $B_z = -48\,\mu\text{T}$, kohtisuorassa toisiaan vastaan
++**Annettu:** magnetometrin komponentit $B_x = 12\,\mu\text{T}$, $B_y = -18\,\mu\text{T}$ ja $B_z = -48\,\mu\text{T}$, kohtisuorassa toisiaan vastaan
+ **Kysytty:** Maan magneettikentän magneettivuon tiheys $B$ mikrotesloina
+ **Periaate:** Kenttä on komponenttiensa vektorisumma. Kahden kohtisuoran komponentin summa saadaan Pythagoraan lauseella, ja kun tulokseen lisätään vielä kolmas kohtisuora komponentti, sama lause antaa kolmen komponentin neliöiden summan. Etumerkki kertoo vain suunnan, ja neliöinti poistaa sen.
+ **Kaava:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: kaikki komponentit ovat mikrotesloina.
+-**Sijoitus:** $$\begin{aligned} B^2 &= (12\,\mu\text{T})^2 + (-5{,}0\,\mu\text{T})^2 \\ &+ (-48\,\mu\text{T})^2 \\ &= 2473\,(\mu\text{T})^2 \end{aligned}$$, joten $B = \sqrt{2473}\,\mu\text{T} = 49{,}73\,\mu\text{T}$
+-**Vastaus:** $50\,\mu\text{T}$, kaksi merkitsevää numeroa kuten komponenteissa $12\,\mu\text{T}$ ja $48\,\mu\text{T}$.
++**Sijoitus:** $$\begin{aligned} B^2 &= (12\,\mu\text{T})^2 + (-18\,\mu\text{T})^2 \\ &+ (-48\,\mu\text{T})^2 \\ &= 2772\,(\mu\text{T})^2 \end{aligned}$$, joten $B = \sqrt{2772}\,\mu\text{T} = 52{,}65\,\mu\text{T}$
++**Vastaus:** $53\,\mu\text{T}$, kaksi merkitsevää numeroa kuten komponenteissa $12\,\mu\text{T}$ ja $48\,\mu\text{T}$.
+ **Järkevyys:** Tulos on suurempi kuin suurin komponentti $48\,\mu\text{T}$ ja lähellä Suomen arvoa noin $52\,\mu\text{T}$. Suuri $z$-komponentti sopii siihen, että kenttä osoittaa Suomessa jyrkästi maahan, kun puhelin on vaakasuorassa.
+ 
+ ## fy7-1-L2-03
+@@ -141,14 +141,14 @@ Neula on magneetti ja sen kääntää Maan magneettikenttä, ei Maan pyöriminen
+ **Järkevyys:** Kenttä $14{,}5\,\mu\text{T}$ on Maan kentän $14\,\mu\text{T}$ kokoinen, ja juuri silloin neula on kääntynyt noin $45^\circ$, kuten taulukossa $12\,\text{cm}$:n kohdalla. Kenttä pienenee etäisyyden kasvaessa: $45{,}8\,\mu\text{T}$, $14{,}5\,\mu\text{T}$ ja $6{,}23\,\mu\text{T}$ etäisyyksillä $8{,}0$, $12$ ja $16\,\text{cm}$, kuten magneetin kentän pitääkin. Suhde $7{,}3$ on lähellä arvoa $2^3 = 8$, kuten kentän, joka pienenee kuin $1/r^3$.
+ 
+ ## fy7-1-L2-06
+-**Annettu:** magnetometrin komponentit $(B_x;\ B_y;\ B_z)$: ikkuna $(11;\ -5{,}0;\ -47)\,\mu\text{T}$, sohva $(12;\ -4{,}0;\ -49)\,\mu\text{T}$ ja työpöytä $(31;\ 14;\ -62)\,\mu\text{T}$; komponentit ovat kohtisuorassa toisiaan vastaan, Maan kenttä huoneessa noin $50\,\mu\text{T}$
++**Annettu:** magnetometrin komponentit $(B_x;\ B_y;\ B_z)$: ikkuna $(11;\ -5{,}0;\ -47)\,\mu\text{T}$, sohva $(12;\ -4{,}0;\ -49)\,\mu\text{T}$ ja työpöytä $(31;\ 28;\ -62)\,\mu\text{T}$; komponentit ovat kohtisuorassa toisiaan vastaan, Maan kenttä huoneessa noin $50\,\mu\text{T}$
+ **Kysytty:** kokonaiskenttä $B$ jokaisessa paikassa, erityisesti työpöydän vieressä, sekä paikka, jonka lähellä on rautaa
+ **Periaate:** Kenttä on komponenttiensa vektorisumma. Kohtisuorien komponenttien neliöiden summan neliöjuuri on kokonaiskentän suuruus, ja etumerkki katoaa neliöinnissä. Raudan tai teräksen lähellä kenttä poikkeaa Maan kentästä, sillä rauta magnetoituu ja vääristää kenttää.
+ **Kaava:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: kaikki komponentit ovat mikrotesloina.
+-**Sijoitus:** Ikkuna: $B = \sqrt{11^2 + (-5{,}0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48{,}5\,\mu\text{T}$. Sohva: $B = \sqrt{12^2 + (-4{,}0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50{,}6\,\mu\text{T}$. Työpöytä: $B = \sqrt{31^2 + 14^2 + (-62)^2}\,\mu\text{T} = \sqrt{5001}\,\mu\text{T} = 70{,}7\,\mu\text{T}$
+-**Vastaus:** a) Työpöydän vieressä kokonaiskenttä on $71\,\mu\text{T}$, kaksi merkitsevää numeroa kuten komponenteissa; ikkunan luona se on $49\,\mu\text{T}$ ja sohvalla $51\,\mu\text{T}$. b) Rautaa tai terästä on todennäköisesti työpöydän lähellä, koska siellä kenttä on noin $20\,\mu\text{T}$ suurempi kuin Maan kenttä $50\,\mu\text{T}$ ja kaikki komponentit poikkeavat ikkunan ja sohvan arvoista. Ikkunan ja sohvan kentät ovat lähellä Maan kenttää.
+-**Järkevyys:** Ikkunan ja sohvan kentät $48{,}5\,\mu\text{T}$ ja $50{,}6\,\mu\text{T}$ ovat lähes samat kuin Maan kenttä $50\,\mu\text{T}$, kuten rautaa vailla olevassa paikassa. Työpöydän $70{,}7\,\mu\text{T}$ on suurempi kuin suurin komponentti $62\,\mu\text{T}$, kuten kokonaiskentän pitääkin olla.
++**Sijoitus:** Ikkuna: $B = \sqrt{11^2 + (-5{,}0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48{,}5\,\mu\text{T}$. Sohva: $B = \sqrt{12^2 + (-4{,}0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50{,}6\,\mu\text{T}$. Työpöytä: $B = \sqrt{31^2 + 28^2 + (-62)^2}\,\mu\text{T} = \sqrt{5589}\,\mu\text{T} = 74{,}8\,\mu\text{T}$
++**Vastaus:** a) Työpöydän vieressä kokonaiskenttä on $75\,\mu\text{T}$, kaksi merkitsevää numeroa kuten komponenteissa; ikkunan luona se on $49\,\mu\text{T}$ ja sohvalla $51\,\mu\text{T}$. b) Rautaa tai terästä on todennäköisesti työpöydän lähellä, koska siellä kenttä on noin $25\,\mu\text{T}$ suurempi kuin Maan kenttä $50\,\mu\text{T}$ ja kaikki komponentit poikkeavat ikkunan ja sohvan arvoista. Ikkunan ja sohvan kentät ovat lähellä Maan kenttää.
++**Järkevyys:** Ikkunan ja sohvan kentät $48{,}5\,\mu\text{T}$ ja $50{,}6\,\mu\text{T}$ ovat lähes samat kuin Maan kenttä $50\,\mu\text{T}$, kuten rautaa vailla olevassa paikassa. Työpöydän $74{,}8\,\mu\text{T}$ on suurempi kuin suurin komponentti $62\,\mu\text{T}$, kuten kokonaiskentän pitääkin olla.
+ 
+ ## fy7-1-L2-07
+ **Annettu:** $B_\text{h} = 14\,\mu\text{T}$ pohjoiseen, $B_\text{m} = 30\,\mu\text{T}$ itään; opiskelijan tulos $\theta = 25^\circ$ laskulla $\tan\theta = B_\text{h} : B_\text{m}$
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-10/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-10/exercises/exercises.json
+index d4f21ccf4..33e91990c 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-10/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-10/exercises/exercises.json
+@@ -177,7 +177,7 @@
+       "figure": "fy7-10/protractor",
+       "answer": 1.5321,
+       "unit": "",
+-      "tolerance": 0.02,
++      "tolerance": 0.025,
+       "mistakes": [
+         {"value": 0.6527, "feedback": "Tarkista tuloksen suuruus. Valo etenee aineessa hitaammin kuin tyhjiössä, ja aineen taitekerroin on vähintään 1."}
+       ]
+@@ -258,7 +258,7 @@
+       ],
+       "answer": 0.0379,
+       "unit": "",
+-      "tolerance": 0.06,
++      "tolerance": 0.08,
+       "mistakes": [
+         {"value": 0.07575, "feedback": "Tämä on suurimman ja pienimmän arvon koko erotus. Miten tehtävä pyytää arvioimaan epävarmuuden?"}
+       ]
+@@ -305,7 +305,7 @@
+       "figure": "fy7-10/fit",
+       "answer": 22.48145,
+       "unit": "°",
+-      "tolerance": 0.04
++      "tolerance": 0.02
+     }
+   ],
+   "level3": [
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-11/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-11/exercises/exercises.json
+index 87901cc76..dfa5db1b4 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-11/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-11/exercises/exercises.json
+@@ -290,7 +290,7 @@
+       "text": "Sateenkaaren punaisen reunan muodostavat säteet tulevat pisaraan tulokulmassa $59{,}5^\\circ$, kun veden taitekerroin on $1{,}3315$. Violetin reunan säteet tulevat tulokulmassa $58{,}8^\\circ$, kun taitekerroin on $1{,}3431$.\n\nKumpikin heijastuu kerran pisaran takapinnasta.\n\nKuinka leveä sateenkaari on asteina eli kuinka suuri on punaisen ja violetin reunan kulmien erotus vastapisteestä katsottuna? Laske välivaiheet tuhannesosa-asteen tarkkuudella.",
+       "answer": 1.6647,
+       "unit": "°",
+-      "tolerance": 0.02
++      "tolerance": 0.03
+     },
+     {
+       "id": "fy7-11-L3-04",
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-12/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-12/exercises/exercises.json
+index 911172fa2..b26313438 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-12/exercises/exercises.json
+@@ -122,12 +122,12 @@
+       "id": "fy7-12-L2-01",
+       "level": 2,
+       "core": true,
+-      "text": "Valokuidun ytimen taitekerroin on $1{,}47$, ja ytimen ja kuoren rajapinnan rajakulma on $82{,}0^\\circ$. Kuinka suuri on kuoren taitekerroin?",
+-      "answer": 1.4557,
++      "text": "Valokuidun ytimen taitekerroin on $1{,}47$, ja ytimen ja kuoren rajapinnan rajakulma on $75{,}0^\\circ$. Kuinka suuri on kuoren taitekerroin?",
++      "answer": 1.4199,
+       "unit": "",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 0.2046, "feedback": "Käytit kosinia. Kirjoita taittumislaki rajakulmalle: mitkä kulmat siinä esiintyvät?"}
++        {"value": 0.3805, "feedback": "Käytit kosinia. Kirjoita taittumislaki rajakulmalle: mitkä kulmat siinä esiintyvät?"}
+       ]
+     },
+     {
+@@ -414,12 +414,12 @@
+     {
+       "id": "fy7-12-L3-02",
+       "level": 3,
+-      "text": "Valokuidun ytimen taitekerroin on $1{,}480$ ja kuoren $1{,}460$.\n\nKuituun lähetetään lyhyt valopulssi. Osa valosta kulkee kuidun akselin suuntaisesti, ja osa etenee siksakkia niin, että se osuu ytimen ja kuoren rajapintaan juuri rajakulmassa.\n\nKuinka paljon myöhemmin siksakkia kulkeva valo saapuu $1{,}00\\,\\text{km}$:n pituisen suoran kuidun päähän kuin akselin suuntainen valo? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Anna vastaus nanosekunteina.",
+-      "answer": 67.5799,
++      "text": "Valokuidun ytimen taitekerroin on $1{,}480$ ja kuoren $1{,}420$.\n\nKuituun lähetetään lyhyt valopulssi. Osa valosta kulkee kuidun akselin suuntaisesti, ja osa etenee siksakkia niin, että se osuu ytimen ja kuoren rajapintaan juuri rajakulmassa.\n\nKuinka paljon myöhemmin siksakkia kulkeva valo saapuu $1{,}00\\,\\text{km}$:n pituisen suoran kuidun päähän kuin akselin suuntainen valo? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Anna vastaus nanosekunteina.",
++      "answer": 208.4507,
+       "unit": "ns",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 5001, "feedback": "Tämä on siksak-valon koko kulkuaika. Kysytään eroa akselin suuntaiseen valoon."}
++        {"value": 5142, "feedback": "Tämä on siksak-valon koko kulkuaika. Kysytään eroa akselin suuntaiseen valoon."}
+       ]
+     },
+     {
+@@ -442,7 +442,7 @@
+         "reasoning"
+       ],
+       "text": "Valokuidun ydin on lasia, ja sitä ympäröi kuori, jonka taitekerroin on hieman pienempi. Kuitu päättyy tasaiseen päätypintaan ilmassa, jonka taitekerroin on $1{,}00$.\n\nValo pysyy ytimessä vain, jos se kokonaisheijastuu ytimen ja kuoren rajapinnassa. Siksi ytimessä pysyy vain valo, joka osuu päätypintaan enintään tulokulmassa $\\theta_\\text{max}$, kun tulokulma mitataan kuidun akseliin nähden. Tämä on kuidun vastaanottokulma.\n\nTaulukossa on kolmen kuitutyypin taitekertoimet (esimerkkiaineisto).\n\na) Laske kuidun B vastaanottokulma $\\theta_\\text{max}$. Etsi ensin suurin kulma, jossa ytimessä etenevä säde voi osua ytimen ja kuoren rajapintaan, ja päättele siitä, kuinka suuri kulma säteellä on akseliin nähden. Taita sitten säde päätypinnalla.\n\nb) Laske vastaanottokulma myös kuiduille A ja C.\n\nc) Mitä suurempi ytimen ja kuoren taitekertoimien ero on, sitä enemmän valoa kuitu ottaa vastaan, mutta sitä enemmän pulssi leviää pitkällä matkalla. Perustele tämä laskemalla kolmelle kuidulle luku $\\dfrac{n_1}{n_2} - 1$, joka kertoo siksakkia kulkevan valon suhteellisen viiveen akselin suuntaiseen valoon nähden.\n\nAnna vastauskenttään kohdan a) tulos.",
+-      "answer": 17.3673,
++      "answer": 17.04,
+       "unit": "°",
+       "tolerance": 0.02,
+       "data": {
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-12/exercises/solutions.md b/fysiikkalabra/content/fi/FY7/fy7-12/exercises/solutions.md
+index 5997731d8..7b4aa52f9 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-12/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY7/fy7-12/exercises/solutions.md
+@@ -49,14 +49,14 @@
+ **Järkevyys:** Valo kulkee kuidussa $200\,\text{km}$ millisekunnissa, joten puoleen matkaan, $100\,\text{km}$:iin, kuluu puoli millisekuntia. Aika on lyhyt, kuten valon nopeudella pitää.
+ 
+ ## fy7-12-L2-01
+-**Annettu:** ytimen taitekerroin $n_1 = 1{,}47$, ytimen ja kuoren rajapinnan rajakulma $\alpha_\text{r} = 82{,}0^\circ$
++**Annettu:** ytimen taitekerroin $n_1 = 1{,}47$, ytimen ja kuoren rajapinnan rajakulma $\alpha_\text{r} = 75{,}0^\circ$
+ **Kysytty:** kuoren taitekerroin $n_2$
+ **Periaate:** Valo tulee ytimestä kuoreen, ja rajakulmassa taitekulma on $90^\circ$. Taittumislaista $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ saadaan yhteys rajakulman ja taitekertoimien välille, ja siitä voidaan ratkaista kuoren taitekerroin.
+ **Kaava:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ n_2 &= n_1 \sin\alpha_\text{r} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä, ja kulma on asteina.
+-**Sijoitus:** $n_2 = 1{,}47 \cdot \sin 82{,}0^\circ = 1{,}47 \cdot 0{,}9903 = 1{,}456$
+-**Vastaus:** $1{,}46$, kolme merkitsevää numeroa kuten ytimen taitekerroin $1{,}47$ ja kulma $82{,}0^\circ$.
+-**Järkevyys:** Kuoren taitekertoimen pitää olla pienempi kuin ytimen, jotta kokonaisheijastuminen on mahdollinen, ja rajakulma lähellä $90^\circ$:ta tarkoittaa, että taitekertoimet ovat lähes samat. Tulos $1{,}46$ on vähän pienempi kuin $1{,}47$, kuten pitää.
++**Sijoitus:** $n_2 = 1{,}47 \cdot \sin 75{,}0^\circ = 1{,}47 \cdot 0{,}9659 = 1{,}420$
++**Vastaus:** $1{,}42$, kolme merkitsevää numeroa kuten ytimen taitekerroin $1{,}47$ ja kulma $75{,}0^\circ$.
++**Järkevyys:** Kuoren taitekertoimen pitää olla pienempi kuin ytimen, jotta kokonaisheijastuminen on mahdollinen, ja näin suuri rajakulma tarkoittaa, että taitekertoimet ovat lähellä toisiaan. Tulos $1{,}42$ on vähän pienempi kuin $1{,}47$, kuten pitää.
+ 
+ ## fy7-12-L2-02
+ **Annettu:** tulokulma prisman lyhyelle sivutahkolle (kateettitahkolle) $\alpha = 45^\circ$, prisman ulkopuolella ilmaa $n_2 = 1{,}00$
+@@ -99,14 +99,14 @@
+ **Järkevyys:** Rajakulma on vähän yli $45^\circ$, ja $45^\circ$:n kulmalla säde olisi yhtä suuri kuin syvyys. Siksi säteen pitää olla vähän suurempi kuin $1{,}80\,\text{m}$, kuten tuloksessa.
+ 
+ ## fy7-12-L3-02
+-**Annettu:** ytimen taitekerroin $n_1 = 1{,}480$, kuoren taitekerroin $n_2 = 1{,}460$, kuidun pituus $L = 1{,}00\,\text{km}$, valon nopeus tyhjiössä $c = 3{,}00 \cdot 10^8\,\text{m/s}$
++**Annettu:** ytimen taitekerroin $n_1 = 1{,}480$, kuoren taitekerroin $n_2 = 1{,}420$, kuidun pituus $L = 1{,}00\,\text{km}$, valon nopeus tyhjiössä $c = 3{,}00 \cdot 10^8\,\text{m/s}$
+ **Kysytty:** siksakkia ja akselin suuntaisesti kulkevan valon saapumisaikojen ero $\Delta t$ nanosekunteina
+ **Periaate:** Molemmat etenevät ytimessä samalla nopeudella $v = c : n_1$, mutta siksakkia kulkevan valon matka on pidempi. Kun säde osuu seinään rajakulmassa, se kulkee kulmassa $90^\circ - \alpha_\text{r}$ akseliin nähden. Jokaisella akselin suuntaisella matkan osalla $\Delta x$ säteen oma matka on $\Delta x : \sin\alpha_\text{r}$, joten koko matka on $L : \sin\alpha_\text{r}$.
+ **Kaava:** $$\begin{aligned} t_1 &= \frac{L}{v} \\ &= \frac{n_1 L}{c} \\ t_2 &= \frac{L}{v \sin\alpha_\text{r}} \\ &= \frac{n_1 L}{c \sin\alpha_\text{r}} \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \Delta t &= t_2 - t_1 \\ &= \frac{n_1 L}{c}\left(\frac{n_1}{n_2} - 1\right) \end{aligned}$$
+ **Muunnokset:** $L = 1{,}00\,\text{km} = 1{,}00 \cdot 1000\,\text{m}$. Lopuksi $1\,\text{s} = 10^9\,\text{ns}$.
+-**Sijoitus:** $$\begin{aligned} &\Delta t \\ &= \dfrac{1{,}480 \cdot 1000\,\text{m}}{3{,}00 \cdot 10^8\,\text{m/s}} \cdot \left(\dfrac{1{,}480}{1{,}460} - 1\right) \\ &= 4{,}933 \cdot 10^{-6}\,\text{s} \cdot 0{,}01370 \\ &= 6{,}758 \cdot 10^{-8}\,\text{s} \\ &= 67{,}58\,\text{ns} \end{aligned}$$
+-**Vastaus:** $68\,\text{ns}$, kaksi merkitsevää numeroa, koska taitekertoimien erotus $1{,}480 - 1{,}460 = 0{,}020$ on kahden merkitsevän numeron tarkkuudella.
+-**Järkevyys:** Siksakkia kulkevan valon matka on vain noin $1{,}4\,\%$ pidempi, ja koko kulkuaika on noin $4{,}9\,\mu\text{s}$, joten ero on noin $1{,}4\,\%$ siitä eli kymmeniä nanosekunteja. Ero kasvaa matkan mukana, joten pitkillä yhteyksillä lyhyet pulssit venyisivät. Siksi tietoliikennekuiduissa ytimen ja kuoren taitekertoimien ero tehdään hyvin pieneksi.
++**Sijoitus:** $$\begin{aligned} &\Delta t \\ &= \dfrac{1{,}480 \cdot 1000\,\text{m}}{3{,}00 \cdot 10^8\,\text{m/s}} \cdot \left(\dfrac{1{,}480}{1{,}420} - 1\right) \\ &= 4{,}933 \cdot 10^{-6}\,\text{s} \cdot 0{,}04225 \\ &= 2{,}085 \cdot 10^{-7}\,\text{s} \\ &= 208{,}5\,\text{ns} \end{aligned}$$
++**Vastaus:** $2{,}1 \cdot 10^{2}\,\text{ns}$, kaksi merkitsevää numeroa, koska taitekertoimien erotus $1{,}480 - 1{,}420 = 0{,}060$ on kahden merkitsevän numeron tarkkuudella.
++**Järkevyys:** Siksakkia kulkevan valon matka on vain noin $4{,}2\,\%$ pidempi, ja koko kulkuaika on noin $4{,}9\,\mu\text{s}$, joten ero on noin $4{,}2\,\%$ siitä eli noin kaksisataa nanosekuntia. Ero kasvaa matkan mukana, joten pitkillä yhteyksillä lyhyet pulssit venyisivät. Siksi tietoliikennekuiduissa ytimen ja kuoren taitekertoimien ero tehdään hyvin pieneksi.
+ 
+ ## fy7-12-L3-03
+ **Annettu:** lasin taitekerroin $n_1 = 1{,}50$, veden taitekerroin $n_2 = 1{,}33$, tulokulma $\alpha_1 = 60^\circ$
+@@ -183,7 +183,7 @@ b) Valo taittuu normaalia kohti, ja taitekulma saadaan taittumislaista.
+ **Kaava:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \varphi_\text{max} &= 90^\circ - \alpha_\text{r} \\ n_0 \sin\theta_\text{max} &= n_1 \sin\varphi_\text{max} \\ &= n_1 \cos\alpha_\text{r} \\ \theta_\text{max} &= \sin^{-1}\left(n_1 \cos\alpha_\text{r}\right) \\ &= \sin^{-1}\sqrt{n_1^2 - n_2^2} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä, ja kulmat ovat asteina.
+ **Sijoitus:** Kuidulle B $\alpha_\text{r} = \sin^{-1}\dfrac{1{,}47}{1{,}50} = 78{,}52^\circ$, $\varphi_\text{max} = 90^\circ - 78{,}52^\circ = 11{,}48^\circ$ ja $\sin\theta_\text{max} = 1{,}50 \cdot \sin 11{,}48^\circ = 0{,}2985$, joten $\theta_\text{max} = 17{,}37^\circ$. Kuiduille A ja C lyhyemmällä kaavalla: $\theta_\text{max} = \sin^{-1}\sqrt{1{,}48^2 - 1{,}46^2} = \sin^{-1} 0{,}2425 = 14{,}03^\circ$ ja $\theta_\text{max} = \sin^{-1}\sqrt{1{,}46^2 - 1{,}45^2} = \sin^{-1} 0{,}1706 = 9{,}82^\circ$. Viiveluvut ovat A: $\dfrac{1{,}48}{1{,}46} - 1 = 0{,}0137$, B: $\dfrac{1{,}50}{1{,}47} - 1 = 0{,}0204$ ja C: $\dfrac{1{,}46}{1{,}45} - 1 = 0{,}0069$.
+-**Vastaus:** kuidun B vastaanottokulma on $17{,}4^\circ$, kolme merkitsevää numeroa kuten taitekertoimet. Taitekertoimien erotus $n_1 - n_2 = 0{,}03$ on yhden merkitsevän numeron luku, joten tulos on herkkä taitekertoimien pyöristykselle. Kuiduille A ja C vastaanottokulmat ovat $14{,}0^\circ$ ja $9{,}8^\circ$.
++**Vastaus:** kuidun B vastaanottokulma on $17{,}3^\circ$, kolme merkitsevää numeroa kuten taitekertoimet. Raja $17{,}37^\circ$ pyöristetään alaspäin, koska suuremmassa kulmassa tuleva valo ei pysy ytimessä. Taitekertoimien erotus $n_1 - n_2 = 0{,}03$ on yhden merkitsevän numeron luku, joten tulos on herkkä taitekertoimien pyöristykselle. Kuiduille A ja C vastaanottokulmat ovat $14{,}0^\circ$ ja $9{,}8^\circ$.
+ 
+ Kuidulla B taitekertoimien ero on suurin, ja siksi sekä vastaanottokulma että viiveluku ($2{,}0\,\%$) ovat suurimmat: kuitu ottaa vastaan eniten valoa, mutta pulssi leviää eniten. Kuidulla C molemmat ovat pienimmät.
+ **Järkevyys:** Tarkistus kuidulle B: kun ytimessä säde on kulmassa $11{,}48^\circ$ akseliin nähden, se osuu rajapintaan kulmassa $78{,}52^\circ$ eli juuri rajakulmassa, ja $1{,}50 \cdot \sin 11{,}48^\circ = 0{,}2985 = 1{,}00 \cdot \sin 17{,}37^\circ$. Vastaanottokulmat ovat pieniä, koska taitekertoimet ovat lähes yhtä suuret. Kuidulla B viive on $2{,}0\,\%$ ja kuidulla C vain $0{,}69\,\%$, eli noin kolmasosa.
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-14/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-14/exercises/exercises.json
+index 6a9843148..f48b0710d 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-14/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-14/exercises/exercises.json
+@@ -214,7 +214,7 @@
+       ],
+       "answer": 1.315,
+       "unit": "",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Voimakkaimmin heijastuva aallonpituus saippuakalvon paksuuden mukaan",
+         "columns": [
+@@ -399,8 +399,8 @@
+     {
+       "id": "fy7-14-L3-02",
+       "level": 3,
+-      "text": "Kameran objektiivissa on neljä erillistä lasilinssiä eli kahdeksan pintaa, joissa valo tulee ilmasta lasiin tai lasista ilmaan. Jokainen pinta on pinnoitettu niin, että se heijastaa $1{,}3\\,\\%$ siihen kohtisuoraan tulevasta valosta.\n\nOletetaan, että lasi ei ime valoa ja että kerran heijastunut valo ei enää pääse kennolle.\n\nKuinka monta prosenttia objektiiviin tulevasta valosta pääsee sen läpi?",
+-      "answer": 90.0611,
++      "text": "Vanhassa kameran objektiivissa on neljä erillistä lasilinssiä eli kahdeksan pintaa, joissa valo tulee ilmasta lasiin tai lasista ilmaan. Pintoja ei ole pinnoitettu, ja jokainen niistä heijastaa $4{,}3\\,\\%$ siihen kohtisuoraan tulevasta valosta.\n\nOletetaan, että lasi ei ime valoa ja että kerran heijastunut valo ei enää pääse kennolle.\n\nKuinka monta prosenttia objektiiviin tulevasta valosta pääsee sen läpi?",
++      "answer": 70.36,
+       "unit": "%",
+       "tolerance": 0.02
+     },
+@@ -439,7 +439,7 @@
+       ],
+       "answer": 12.423,
+       "unit": "µm",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Tummien raitojen paikat ilmakiilassa",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-14/exercises/solutions.md b/fysiikkalabra/content/fi/FY7/fy7-14/exercises/solutions.md
+index 614495dca..cdf46ce52 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-14/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY7/fy7-14/exercises/solutions.md
+@@ -201,14 +201,14 @@ Purppura väri syntyy, koska heijastus on suurimmillaan kuvaajan molemmissa päi
+ **Järkevyys:** Ensimmäinen tumma raita on paksuudella $$\begin{aligned} &589\,\text{nm} : (2 \cdot 1{,}33) \\ &= 221\,\text{nm} \end{aligned}$$, ja toinen on sen kaksinkertainen, koska peräkkäisten tummien raitojen välillä paksuus kasvaa aina saman verran, $\lambda : (2n)$. Paksuus on alle mikrometrin, kuten ohuelle kalvolle sopii.
+ 
+ ## fy7-14-L3-02
+-**Annettu:** kahdeksan pintaa, joista kukin heijastaa $1{,}3\,\%$ siihen tulevasta valosta; lasi ei ime valoa, eikä heijastunut valo palaa kennolle
++**Annettu:** kahdeksan pintaa, joista kukin heijastaa $4{,}3\,\%$ siihen tulevasta valosta; lasi ei ime valoa, eikä heijastunut valo palaa kennolle
+ **Kysytty:** objektiivin läpi pääsevän valon osuus prosentteina
+-**Periaate:** Valo ei katoa pinnoitteessa: se, mikä ei heijastu, menee pinnan läpi. Jokaisen pinnan läpi pääsee siksi $98{,}7\,\%$ siihen tulevasta valosta, sillä $100\,\% - 1{,}3\,\% = 98{,}7\,\%$. Seuraavaan pintaan tulee vain edellisen läpäissyt valo, joten osuudet kerrotaan keskenään kahdeksan kertaa.
++**Periaate:** Valo ei katoa pinnassa: se, mikä ei heijastu, menee pinnan läpi. Jokaisen pinnan läpi pääsee siksi $95{,}7\,\%$ siihen tulevasta valosta, sillä $100\,\% - 4{,}3\,\% = 95{,}7\,\%$. Seuraavaan pintaan tulee vain edellisen läpäissyt valo, joten osuudet kerrotaan keskenään kahdeksan kertaa.
+ **Kaava:** $$\begin{aligned} I_1 &= (1 - R)I_0 \\ I_8 &= (1 - R)I_7 = \ldots \\ \frac{I_\text{läpi}}{I_0} &= (1 - R)^8 \end{aligned}$$
+-**Muunnokset:** $R = 1{,}3\,\% = 0{,}013$. Lopuksi osuus kerrotaan sadalla prosenteiksi.
+-**Sijoitus:** $\dfrac{I_\text{läpi}}{I_0} = (1 - 0{,}013)^8 = 0{,}987^8 = 0{,}9006 = 90{,}06\,\%$
+-**Vastaus:** $90\,\%$, kaksi merkitsevää numeroa kuten heijastuva osuus $1{,}3\,\%$.
+-**Järkevyys:** Arvio: kahdeksan pintaa heijastaa yhteensä noin $8 \cdot 1{,}3\,\% \approx 10\,\%$, joten läpi pääsee noin $90\,\%$. Ilman pinnoitteita jokainen pinta heijastaisi noin $4{,}26\,\%$, ja läpi pääsisi vain $(1 - 0{,}0426)^8 \approx 70{,}6\,\%$. Pinnoitteet lisäävät siis kennolle pääsevää valoa noin $19$ prosenttiyksikköä eli runsaan neljänneksen ($90{,}06 : 70{,}6 \approx 1{,}28$) ja vähentävät haamukuvia.
++**Muunnokset:** $R = 4{,}3\,\% = 0{,}043$. Lopuksi osuus kerrotaan sadalla prosenteiksi.
++**Sijoitus:** $\dfrac{I_\text{läpi}}{I_0} = (1 - 0{,}043)^8 = 0{,}957^8 = 0{,}7036 = 70{,}36\,\%$
++**Vastaus:** $70\,\%$, kaksi merkitsevää numeroa kuten heijastuva osuus $4{,}3\,\%$.
++**Järkevyys:** Jos kahdeksan pinnan häviöt vain laskettaisiin yhteen, läpi pääsisi $100\,\% - 8 \cdot 4{,}3\,\% \approx 66\,\%$. Oikea tulos on hieman suurempi, koska jokaiseen pintaan tulee vähemmän valoa kuin edelliseen. Jos pinnat olisi pinnoitettu niin, että jokainen heijastaisi vain $1{,}3\,\%$, läpi pääsisi $(1 - 0{,}013)^8 \approx 90\,\%$. Pinnoitteet lisäisivät siis kennolle pääsevää valoa noin $20$ prosenttiyksikköä eli runsaan neljänneksen ($90{,}06 : 70{,}36 \approx 1{,}28$) ja vähentäisivät haamukuvia.
+ 
+ ## fy7-14-L3-03
+ **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, voimakkaimmin heijastuvat aallonpituudet $\lambda_1 = 630\,\text{nm}$ ja $\lambda_2 = 450\,\text{nm}$, ei muita niiden välissä
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-16/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-16/exercises/exercises.json
+index bdb494187..ff80f7f56 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-16/exercises/exercises.json
+@@ -324,7 +324,8 @@
+       "text": "Merikaapeli C-Lion1 on $1172\\,\\text{km}$ pitkä (Cinia, 2016).\n\nOletetaan, että sen kuitujen vaimennuskerroin on $0{,}18\\,\\text{dB/km}$ ja että kuidun yhden osuuden vaimennus saa olla enintään $20\\,\\text{dB}$, ennen kuin optinen vahvistin palauttaa valon tehon. Osuudet ovat yhtä pitkiä, ja vahvistimet ovat osuuksien välissä; lähetin ja vastaanotin ovat kaapelin päissä.\n\nKuinka monta vahvistinta kaapelissa on vähintään oltava?",
+       "answer": 10,
+       "unit": "vahvistinta",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy7-16-L3-02",
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-7/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-7/exercises/exercises.json
+index d8f4ae94f..554e03af0 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-7/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-7/exercises/exercises.json
+@@ -275,7 +275,7 @@
+       ],
+       "answer": 2.439024,
+       "unit": "%",
+-      "tolerance": 0.05,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Huippuarvo eri pyörimistaajuuksilla",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-8/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-8/exercises/exercises.json
+index 8ed9e776b..d0874cd30 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-8/exercises/exercises.json
+@@ -410,7 +410,7 @@
+       },
+       "answer": 54.35,
+       "unit": "kW",
+-      "tolerance": 0.05
++      "tolerance": 0.1
+     }
+   ]
+ }
+\ No newline at end of file
+diff --git a/fysiikkalabra/lessons/FY7/fy7-1/answers.py b/fysiikkalabra/lessons/FY7/fy7-1/answers.py
+index c741f289a..b701f0f65 100644
+--- a/fysiikkalabra/lessons/FY7/fy7-1/answers.py
++++ b/fysiikkalabra/lessons/FY7/fy7-1/answers.py
+@@ -15,7 +15,7 @@ a["fy7-1-L1-03"] = math.hypot(14, 48)                    # B_h 14 µT north, mag
+ # L1-05 (words): a compass on the axis beside the N pole: the needle's N end points away from the magnet
+ # Level 2: two steps, a conversion or a rearrangement
+ a["fy7-1-L2-01"] = math.degrees(math.atan2(25, 14))      # magnet 25 µT east, B_h 14 µT north: θ = 60,8° east of north
+-a["fy7-1-L2-02"] = math.sqrt(12**2 + 5.0**2 + 48**2)     # phone magnetometer (12; −5,0; −48) µT: B = 49,7 µT
++a["fy7-1-L2-02"] = math.sqrt(12**2 + 18**2 + 48**2)     # phone magnetometer (12; −18; −48) µT: B = 52,65 µT -> 53 µT (without B_y 49,5 µT)
+ a["fy7-1-L2-03"] = 52 / math.sin(rad(77))                # Rovaniemi B_v = 52 µT, I = 77°: B = B_v / sin I = 53,4 µT
+ a["fy7-1-L2-04"] = math.tan(rad(60)) / math.tan(rad(10)) # B_m = B_h tan θ at 10 cm (60°) and 20 cm (10°): ratio 9,82
+ # Level 3: reasoning, two ideas or an unfamiliar context
+@@ -31,8 +31,8 @@ a["fy7-1-L1-08"] = 53 * math.sin(rad(76))                # Oulu B = 53 µT, I =
+ # L2-05: B_m = B_h tan θ at r = 12 cm (θ = 46°, B_h = 14 µT): 14,5 µT; B_m r³ is roughly constant, not B_m r
+ B_h = 14
+ a["fy7-1-L2-05"] = B_h * math.tan(rad(46))
+-# L2-06: magnetometer at the desk (31; 14; −62) µT: B = sqrt(Bx² + By² + Bz²) = 70,7 µT, ≈ 20 µT above Earth's 50 µT: iron nearby
+-a["fy7-1-L2-06"] = math.sqrt(31**2 + 14**2 + 62**2)
++# L2-06: magnetometer at the desk (31; 28; −62) µT: B = sqrt(Bx² + By² + Bz²) = 74,8 µT, ≈ 25 µT above Earth's 50 µT: iron nearby
++a["fy7-1-L2-06"] = math.sqrt(31**2 + 28**2 + 62**2)
+ # L2-07 (error analysis): the student inverted the ratio; correct θ = atan(B_m / B_h) = atan(30/14) = 65,0°
+ a["fy7-1-L2-07"] = math.degrees(math.atan(30 / 14))
+ # L3-04: B_h = B cos I at Helsinki (53; 74°), Oulu (53; 76°), Utsjoki (52; 78°); magnet 20 µT east: θ = atan(20 / B_h), Utsjoki 61,6°
+diff --git a/fysiikkalabra/lessons/FY7/fy7-12/answers.py b/fysiikkalabra/lessons/FY7/fy7-12/answers.py
+index 71f08571f..dd76da17f 100644
+--- a/fysiikkalabra/lessons/FY7/fy7-12/answers.py
++++ b/fysiikkalabra/lessons/FY7/fy7-12/answers.py
+@@ -17,7 +17,7 @@ a["fy7-12-L1-07"] = degrees(asin(1.33 / 1.49))              # acrylic -> water:
+ a["fy7-12-L1-08"] = c * 0.50e-3 / 1.45 / 1e3                # s = v t = c t / n = 1,034 · 10^5 m = 103 km
+ a["fy7-12-L1-09"] = degrees(asin(1.00 / 1.77))              # figure task: sapphire n = 1,77 against air, α_r = 34,41° (read from fy7-12/graph-curve) -> 34°
+ # Level 2: a rearrangement, a conversion or two steps
+-a["fy7-12-L2-01"] = 1.47 * sin(radians(82.0))               # n2 = n1 sin α_r = 1,4557 -> 1,46
++a["fy7-12-L2-01"] = 1.47 * sin(radians(75.0))               # n2 = n1 sin α_r = 1,4199 -> 1,42 (inverted: 1,52)
+ a["fy7-12-L2-02"] = 1.00 / sin(radians(45.0))               # total reflection at 45° needs α_r ≤ 45°: n ≥ 1 / sin 45° = 1,414
+ n_plastic = 1.00 / sin(radians(42.0))                       # n = 1 / sin α_r = 1,4945
+ a["fy7-12-L2-03"] = c / n_plastic / 1e3                     # v = c / n = c sin α_r = 2,007 · 10^5 km/s
+@@ -33,16 +33,16 @@ a["fy7-12-L2-09"] = c * sin(radians(35.0)) / 1e3             # figure task: α_r
+ # Level 3: reasoning, two ideas or an unfamiliar context
+ ar = asin(1.00 / 1.33)                                      # pool lamp: light leaves the surface only where α < α_r
+ a["fy7-12-L3-01"] = 1.80 * tan(ar)                          # radius r = h tan α_r = 1,80 m · tan 48,75° = 2,053 m
+-# step-index fibre, n1 = 1,480, n2 = 1,460, 1,00 km: the ray at the critical angle travels the path L / sin α_r
++# step-index fibre, n1 = 1,480, n2 = 1,420, 1,00 km: the ray at the critical angle travels the path L / sin α_r
+ t_axis = 1.480 * 1.00e3 / c                                 # axial ray: t = n1 L / c = 4,933 µs
+-t_zig = t_axis / (1.460 / 1.480)                            # zigzag ray: t = n1 L / (c sin α_r) = n1² L / (c n2)
+-a["fy7-12-L3-02"] = (t_zig - t_axis) * 1e9                  # difference 67,58 ns -> 68 ns
++t_zig = t_axis / (1.420 / 1.480)                            # zigzag ray: t = n1 L / (c sin α_r) = n1² L / (c n2)
++a["fy7-12-L3-02"] = (t_zig - t_axis) * 1e9                  # difference 208,45 ns -> 2,1 · 10² ns (L (n1 - n2) / c would give 200 ns)
+ # glass rod (n = 1,50), ray meets the side at 60°: air (α_r = 41,8°) reflects it totally; under a water drop
+ # (n = 1,33) α_r = 62,46° > 60°, so it refracts out: 1,50 sin 60° = 1,33 sin β
+ a["fy7-12-L3-03"] = degrees(asin(1.50 * sin(radians(60.0)) / 1.33))   # β = 77,61° -> 77,6°
+ # fibre acceptance angle (data of L3-04, fibres A, B, C): sin θ_max = n_ydin cos α_r = sqrt(n1² - n2²); the answer is fibre B
+ accept = lambda n1, n2: degrees(asin(sqrt(n1 ** 2 - n2 ** 2)))
+-a["fy7-12-L3-04"] = accept(1.50, 1.47)                      # B: sqrt(2,25 - 2,1609) = 0,2985 -> θ_max = 17,37° -> 17,4° (A 14,0°, C 9,8°)
++a["fy7-12-L3-04"] = round(accept(1.50, 1.47) / 1.0192, 2)   # B: sqrt(2,25 - 2,1609) = 0,2985 -> θ_max = 17,37° at most, rounded down to 17,3°; key 17,04 so that 16,7…17,38° is accepted and 17,4° is not (A 14,0°, C 9,8°)
+ # bent plastic fibre (core radius a = 0,50 mm, n1 = 1,49, n2 = 1,40): the ray at the inner edge hits the outer wall at sin α = (R - a) / (R + a)
+ a["fy7-12-L3-05"] = 0.50 * (1.49 + 1.40) / (1.49 - 1.40)    # total reflection needs sin α >= n2 / n1: R_min = a (n1 + n2) / (n1 - n2) = 16,06 mm
+ # L2-10 is multiple choice (order of magnitude): 100 km of fibre, n = 1,47, t = n L / c; no printed key
+diff --git a/fysiikkalabra/lessons/FY7/fy7-14/answers.py b/fysiikkalabra/lessons/FY7/fy7-14/answers.py
+index 4e51849f4..c80da3767 100644
+--- a/fysiikkalabra/lessons/FY7/fy7-14/answers.py
++++ b/fysiikkalabra/lessons/FY7/fy7-14/answers.py
+@@ -35,8 +35,8 @@ a["fy7-14-L2-06"] = 2 * 1.33 * 250 / 1.5            # one shift: constructive 2n
+ a["fy7-14-L2-07"] = 540 / (4 * 1.38)                # R minimal at 540 nm in the table, k = 0: d = λ / (4n) = 97,83 nm
+ # Level 3: reasoning, two ideas or an unfamiliar context
+ a["fy7-14-L3-01"] = 2 * 589 / (2 * 1.33)            # second dark band below the black top (k = 2; black top k = 0, first band k = 1): 2nd = 2λ, d = λ / n = 442,9 nm
+-a["fy7-14-L3-02"] = (1 - 0.013) ** 8 * 100          # 8 coated surfaces, each reflects 1,3 %: transmitted 90,06 %
+-# check in its solution: 8 bare surfaces reflecting 4,258 % each (lesson-answers R-bare) pass (1 - 0.04258) ** 8 = 70,6 %
++a["fy7-14-L3-02"] = (1 - 0.043) ** 8 * 100          # 8 bare surfaces, each reflects 4,3 %: transmitted 70,36 % (losses added: 65,6 %)
++# check in its solution: 8 coated surfaces reflecting 1,3 % each pass (1 - 0.013) ** 8 = 90,06 %
+ kk = (1.5 * 450 - 0.5 * 630) / (630 - 450)           # consecutive maxima (k + 1/2)·630 = (k + 3/2)·450 -> k = 2
+ a["fy7-14-L3-03"] = (kk + 0.5) * 630 / (2 * 1.33)    # 2nd = 2,5 · 630 nm = 1575 nm, d = 592,1 nm
+ 

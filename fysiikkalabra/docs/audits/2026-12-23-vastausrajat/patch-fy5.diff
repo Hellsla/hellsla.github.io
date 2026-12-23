@@ -1,0 +1,889 @@
+diff --git a/fysiikkalabra/content/en/FY5/fy5-1/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-1/exercises/exercises.json
+index 0c47a6404..d41baf792 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-1/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-1/exercises/exercises.json
+@@ -189,8 +189,8 @@
+     {
+       "id": "fy5-1-L2-04",
+       "level": 2,
+-      "text": "The lever of a water-pipe shut-off valve is $0.25\\,\\text{m}$ long, and the valve turns only with a moment of $50\\,\\text{Nm}$. The lever is pulled at its end so that the force makes an angle of $60^\\circ$ with the extension of the lever. How large a force is needed?",
+-      "answer": 231,
++      "text": "The lever of a water-pipe shut-off valve is $0.25\\,\\text{m}$ long, and the valve turns only with a moment of $50\\,\\text{Nm}$. The lever is pulled at its end so that the force makes an angle of $60^\\circ$ with the extension of the lever. What is the smallest force needed?",
++      "answer": 235.9,
+       "unit": "N",
+       "tolerance": 0.02,
+       "mistakes": [
+@@ -306,8 +306,8 @@
+     {
+       "id": "fy5-1-L3-01",
+       "level": 3,
+-      "text": "A cyclist's foot presses the pedal straight down with a force of $500\\,\\text{N}$. The distance of the pedal from the axis of the crank is $0.175\\,\\text{m}$. The crank points forwards and $45^\\circ$ below the horizontal.\n\nIn which position of the crank would the same force give the greatest moment and in which zero? What is the moment of the foot's force about the axis of the crank when the crank is in this $45^\\circ$ position?",
+-      "answer": 61.9,
++      "text": "A cyclist's foot presses the pedal straight down with a force of $500\\,\\text{N}$. The distance of the pedal from the axis of the crank is $0.175\\,\\text{m}$. The crank points forwards and $30^\\circ$ below the horizontal.\n\nIn which position of the crank would the same force give the greatest moment and in which zero? What is the moment of the foot's force about the axis of the crank when the crank is in this $30^\\circ$ position?",
++      "answer": 75.8,
+       "unit": "Nm",
+       "tolerance": 0.02,
+       "mistakes": [
+diff --git a/fysiikkalabra/content/en/FY5/fy5-1/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-1/exercises/solutions.md
+index d87990ec3..52d90ab59 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-1/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-1/exercises/solutions.md
+@@ -143,7 +143,7 @@ The larger force $40\,\text{N}$ does not decide the direction of rotation, becau
+ **Formula:** $$\begin{aligned} M &= Fr \\ r &= d\sin\alpha \\ M &= Fd\sin\alpha \\ F &= \dfrac{M}{d\sin\alpha} \end{aligned}$$
+ **Conversions:** The moment is in newton metres and the distance in metres, so no conversions are needed.
+ **Substitution:** $F = \dfrac{50\,\text{Nm}}{0.25\,\text{m}\cdot\sin 60^\circ} = \dfrac{50\,\text{Nm}}{0.2165\,\text{m}} = 230.9\,\text{N}$
+-**Answer:** $231\,\text{N} \approx 2.3 \cdot 10^{2}\,\text{N}$, two significant figures like the moment $50\,\text{Nm}$ and the length $0.25\,\text{m}$.
++**Answer:** at least $2.4 \cdot 10^{2}\,\text{N}$, two significant figures like the moment $50\,\text{Nm}$ and the length $0.25\,\text{m}$. The limit $231\,\text{N}$ is rounded up, because a smaller force does not turn the valve.
+ **Reasonableness:** With a perpendicular pull, $50\,\text{Nm} : 0.25\,\text{m} = 200\,\text{N}$ would be enough. An oblique pull needs more, because the lever arm is only $\sin 60^\circ \approx 0.87$ times the length of the lever: $200\,\text{N} : 0.87 \approx 230\,\text{N}$, the same as $231\,\text{N}$ to the accuracy of the roundings.
+ 
+ ## fy5-1-L2-05
+@@ -187,18 +187,18 @@ The force is perpendicular to the handle, so the correct lever arm is the distan
+ **Reasonableness:** The correct lever arm is shorter than the measured one, so the correct moment is smaller than the student's result: $21.6\,\text{Nm} < 24.3\,\text{Nm}$. Check: $90\,\text{N}\cdot 0.240\,\text{m}$ is about $90\cdot 0.24 \approx 22$, and the size of the error is $90\,\text{N}\cdot 0.030\,\text{m} = 2.7\,\text{Nm}$, the same as the difference $24.3\,\text{Nm} - 21.6\,\text{Nm}$.
+ 
+ ## fy5-1-L3-01
+-**Given:** force of the foot $F = 500\,\text{N}$ straight down, distance of the pedal from the axis $d = 0.175\,\text{m}$, crank $45^\circ$ below the horizontal
++**Given:** force of the foot $F = 500\,\text{N}$ straight down, distance of the pedal from the axis $d = 0.175\,\text{m}$, crank $30^\circ$ below the horizontal
+ **Find:** moment $M$ of the force about the axis of the crank in the unit $\text{Nm}$, and the positions in which the moment is greatest and zero
+ **Principle:** The crank rotates about its axis, so the turning effect of the foot's force is given by its moment $M = Fr$. The force is vertical, so its line of action is the vertical line through the pedal, and the lever arm is the horizontal distance of the pedal from the axis.
+ 
+-It is greatest when the crank is horizontal ($r = d$) and zero when the crank is vertical, because then the line of action passes through the axis. In the position $45^\circ$ the horizontal distance is the side adjacent to the angle.
+-**Formula:** $$\begin{aligned} M &= Fr \\ r &= d\cos 45^\circ \\ M &= Fd\cos 45^\circ \end{aligned}$$
++It is greatest when the crank is horizontal ($r = d$) and zero when the crank is vertical, because then the line of action passes through the axis. In the position $30^\circ$ the horizontal distance is the side adjacent to the angle.
++**Formula:** $$\begin{aligned} M &= Fr \\ r &= d\cos 30^\circ \\ M &= Fd\cos 30^\circ \end{aligned}$$
+ **Conversions:** The force is in newtons and the distance in metres, so no conversions are needed.
+-**Substitution:** $M = 500\,\text{N}\cdot 0.175\,\text{m}\cdot\cos 45^\circ = 87.5\,\text{Nm}\cdot 0.7071 = 61.87\,\text{Nm}$
+-**Answer:** $61.9\,\text{Nm}$, three significant figures like the distance $0.175\,\text{m}$. The moment is greatest, $87.5\,\text{Nm}$, when the crank is horizontal pointing forwards, and zero when the crank points straight down or up.
++**Substitution:** $M = 500\,\text{N}\cdot 0.175\,\text{m}\cdot\cos 30^\circ = 87.5\,\text{Nm}\cdot 0.8660 = 75.78\,\text{Nm}$
++**Answer:** $75.8\,\text{Nm}$, three significant figures like the distance $0.175\,\text{m}$. The moment is greatest, $87.5\,\text{Nm}$, when the crank is horizontal pointing forwards, and zero when the crank points straight down or up.
+ **Reasonableness:** The result lies between the moment of a horizontal crank, $87.5\,\text{Nm}$, and zero, as it should.
+ 
+-The formula $r = d\sin\alpha$ gives the same: the angle between the force and the extension of the crank is $45^\circ$, and $\sin 45^\circ = \cos 45^\circ$. This is why the same vertical force gives the greatest moment when the crank is horizontal at the front, that is, pointing in the direction of travel.
++The formula $r = d\sin\alpha$ gives the same: the angle between the force and the extension of the crank is $60^\circ$, and $\sin 60^\circ = \cos 30^\circ$. This is why the same vertical force gives the greatest moment when the crank is horizontal at the front, that is, pointing in the direction of travel.
+ 
+ ## fy5-1-L3-02
+ **Given:** adult's force $F_1 = 50\,\text{N}$ and lever arm $r_1 = 0.40\,\text{m}$, child's force $F_2 = 20\,\text{N}$; both push perpendicular to the gate
+diff --git a/fysiikkalabra/content/en/FY5/fy5-12/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-12/exercises/exercises.json
+index 20e149981..2a18f43e4 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-12/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-12/exercises/exercises.json
+@@ -383,7 +383,8 @@
+       "text": "On a sports field two loudspeakers in phase are $3.0\\,\\text{m}$ apart, and they play a sound with a frequency of $340\\,\\text{Hz}$. The speed of sound is $340\\,\\text{m/s}$.\n\nA listener walks along a long straight path that runs in front of the loudspeakers parallel to the line between them, from far to the left to far to the right.\n\nHow many quiet spots does the listener pass? Justify why there are only a finite number of quiet spots. Assume that the sound is not reflected from anywhere.",
+       "answer": 6,
+       "unit": "spots",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy5-12-L3-02",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json
+index 92f7e4d88..f96409271 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json
+@@ -34,12 +34,12 @@
+     {
+       "id": "fy5-14-L1-04",
+       "level": 1,
+-      "text": "Extension task. An ice-cream van drives straight away from a listener at $15.0\\,\\text{m/s}$ and plays a melody, one note of which is $415\\,\\text{Hz}$. What frequency of this note does a listener at rest hear? The air is calm, and the speed of sound is $340\\,\\text{m/s}$.",
+-      "answer": 397,
++      "text": "Extension task. A train travels straight away from a listener at $60.0\\,\\text{m/s}$ and sounds a horn with a frequency of $415\\,\\text{Hz}$. What frequency does a listener at rest hear? The air is calm, and the speed of sound is $340\\,\\text{m/s}$.",
++      "answer": 353,
+       "unit": "Hz",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 434.2, "feedback": "The source is moving away. Does the heard frequency go up or down?"}
++        {"value": 503.9, "feedback": "The source is moving away. Does the heard frequency go up or down?"}
+       ]
+     },
+     {
+@@ -216,7 +216,8 @@
+       "text": "A piano tuner strikes a tuning fork with a frequency of $262\\,\\text{Hz}$ and at the same time plays a piano string that sounds slightly lower than the tuning fork. He counts $15$ loud moments, that is, beats, in $5.0\\,\\text{s}$. What is the frequency of the string?",
+       "answer": 259,
+       "unit": "Hz",
+-      "tolerance": 0.003
++      "tolerance": 0.003,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L2-02",
+@@ -233,12 +234,12 @@
+     {
+       "id": "fy5-14-L2-03",
+       "level": 2,
+-      "text": "Extension task. A driver drives at $90.0\\,\\text{km/h}$ straight towards a junction where a stationary warning siren sounds at $650\\,\\text{Hz}$. What frequency does the driver hear? The air is calm, and the speed of sound is $340\\,\\text{m/s}$.",
+-      "answer": 698,
++      "text": "Extension task. A train driver drives at $180\\,\\text{km/h}$ straight towards a station where a stationary warning siren sounds at $650\\,\\text{Hz}$. What frequency does the driver hear? The air is calm, and the speed of sound is $340\\,\\text{m/s}$.",
++      "answer": 746,
+       "unit": "Hz",
+       "tolerance": 0.003,
+       "mistakes": [
+-        {"value": 602.2, "feedback": "The driver is approaching the siren. Does the listener hear a higher or a lower sound?"}
++        {"value": 554.4, "feedback": "The driver is approaching the siren. Does the listener hear a higher or a lower sound?"}
+       ]
+     },
+     {
+@@ -247,7 +248,7 @@
+       "text": "Extension task. The engine of a racing car sounds at $425\\,\\text{Hz}$ in the pit at rest. When the car drives at the same engine speed straight away from a spectator standing on the extension of the straight, the spectator hears the frequency $398\\,\\text{Hz}$. How fast is the car moving? The air is calm, and the speed of sound is $340\\,\\text{m/s}$.",
+       "answer": 23,
+       "unit": "m/s",
+-      "tolerance": 0.03
++      "tolerance": 0.04
+     },
+     {
+       "id": "fy5-14-L2-05",
+@@ -336,11 +337,11 @@
+     {
+       "id": "fy5-14-L2-07",
+       "level": 2,
+-      "text": "Extension task. A student solves a problem: a car drives at $30.0\\,\\text{m/s}$ straight towards a listener at rest and sounds a horn with a frequency of $500\\,\\text{Hz}$. The speed of sound is $340\\,\\text{m/s}$.\n\nThe student uses the formula $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ and gets the frequency heard $544\\,\\text{Hz}$.\n\nWhat is the error in the student's solution? Calculate the correct frequency heard.",
++      "text": "Extension task. A student solves a problem: a train travels at $60.0\\,\\text{m/s}$ towards a listener standing at rest beside the track and sounds a horn with a frequency of $500\\,\\text{Hz}$. The speed of sound is $340\\,\\text{m/s}$.\n\nThe student uses the formula $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ and gets the frequency heard $588\\,\\text{Hz}$.\n\nWhat is the error in the student's solution? Calculate the correct frequency heard.",
+       "kind": [
+         "error"
+       ],
+-      "answer": 548,
++      "answer": 607,
+       "unit": "Hz",
+       "tolerance": 0.002
+     },
+@@ -403,7 +404,8 @@
+       "text": "A violinist plays the A string at the same time as a $440\\,\\text{Hz}$ reference note and hears a beat frequency of $4\\,\\text{Hz}$, that is, four loud moments every second. When she tightens the string slightly, the beat frequency grows to $6\\,\\text{Hz}$. What was the frequency of the string before tightening? Justify why the answer is unique.",
+       "answer": 444,
+       "unit": "Hz",
+-      "tolerance": 0.002
++      "tolerance": 0.002,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L3-03",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-14/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-14/exercises/solutions.md
+index 3c92cb050..04aa23922 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-14/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-14/exercises/solutions.md
+@@ -29,14 +29,14 @@
+ **Reasonableness:** The members of the series are $147\,\text{Hz}$, $294\,\text{Hz}$, $441\,\text{Hz}$ and $588\,\text{Hz}$, so the fourth member is two octaves above the fundamental: two doublings give four times the frequency.
+ 
+ ## fy5-14-L1-04
+-**Given:** frequency of the note $f_0 = 415\,\text{Hz}$, speed of the car $v_\text{L} = 15.0\,\text{m/s}$ away from the listener, speed of sound $v = 340\,\text{m/s}$
++**Given:** frequency of the horn $f_0 = 415\,\text{Hz}$, speed of the train $v_\text{L} = 60.0\,\text{m/s}$ away from the listener, speed of sound $v = 340\,\text{m/s}$
+ **Find:** the frequency heard $f$
+ **Principle:** The sound source moves and the listener is at rest, so we use the Doppler formula for a moving source. The source moves away, so the wavefronts spread out behind it and the frequency heard is lower than $f_0$: the denominator gets a plus sign.
+ **Formula:** $$\begin{aligned} f &= \dfrac{v}{\lambda} \\ \lambda &= (v + v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f &= f_0 \cdot \dfrac{v}{v + v_\text{L}} \end{aligned}$$
+ **Conversions:** None needed: the speeds are in $\text{m/s}$ and the frequency in hertz.
+-**Substitution:** $f = 415\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{340\,\text{m/s} + 15.0\,\text{m/s}} = 415\,\text{Hz} \cdot \dfrac{340}{355} = 397.46\,\text{Hz}$
+-**Answer:** $397\,\text{Hz}$, three significant figures like the given data.
+-**Reasonableness:** The frequency drops because the source moves away. The speed of the car is about $4.4\,\%$ of the speed of sound, and the frequency drops by about $\tfrac{415 - 397}{415} \approx 4.3\,\%$, so the change is of the same order as the ratio of the speeds.
++**Substitution:** $f = 415\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{340\,\text{m/s} + 60.0\,\text{m/s}} = 415\,\text{Hz} \cdot \dfrac{340}{400} = 352.75\,\text{Hz}$
++**Answer:** $353\,\text{Hz}$, three significant figures like the given data.
++**Reasonableness:** The frequency drops because the source moves away. The speed of the train is about $18\,\%$ of the speed of sound, and the frequency drops by about $\tfrac{415 - 353}{415} \approx 15\,\%$, so the change is of the same order as the ratio of the speeds.
+ 
+ ## fy5-14-L1-05
+ **Find:** the class of each sound: infrasound, audible sound or ultrasound
+@@ -85,14 +85,14 @@ Statement 5 is true. At the moment of passing, the frequency drops. Behind a car
+ **Reasonableness:** Sound travels $\tfrac{1480}{340} \approx 4.4$ times as fast in water as in air, and at the same frequency the wavelength grows in the same ratio: $0.850\,\text{m} \cdot 4.35 \approx 3.7\,\text{m}$.
+ 
+ ## fy5-14-L2-03
+-**Given:** frequency of the siren $f_0 = 650\,\text{Hz}$, speed of the driver $v_\text{H} = 90.0\,\text{km/h}$ towards the siren, speed of sound $v = 340\,\text{m/s}$
++**Given:** frequency of the siren $f_0 = 650\,\text{Hz}$, speed of the driver $v_\text{H} = 180\,\text{km/h}$ towards the siren, speed of sound $v = 340\,\text{m/s}$
+ **Find:** the frequency heard by the driver $f$
+ **Principle:** The source is at rest and the listener moves, so the wavelength does not change, but the driver meets the wavefronts more often, because they approach at speed $v + v_\text{H}$. We use the Doppler formula for a moving listener with the plus sign for approaching.
+ **Formula:** $$\begin{aligned} v_\text{rel} &= v + v_\text{H} \\ \lambda &= v T_0 = \dfrac{v}{f_0} \\ f &= \dfrac{v_\text{rel}}{\lambda} \\ f &= f_0 \cdot \dfrac{v + v_\text{H}}{v} \end{aligned}$$
+-**Conversions:** $v_\text{H} = 90.0\,\tfrac{\text{km}}{\text{h}} = 90.0 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 25.0\,\tfrac{\text{m}}{\text{s}}$
+-**Substitution:** $f = 650\,\text{Hz} \cdot \dfrac{340\,\text{m/s} + 25.0\,\text{m/s}}{340\,\text{m/s}} = 650\,\text{Hz} \cdot \dfrac{365}{340} = 697.79\,\text{Hz}$
+-**Answer:** $698\,\text{Hz}$, three significant figures like the given data.
+-**Reasonableness:** The frequency rises because the driver approaches. The rise is $f_0 \cdot \tfrac{v_\text{H}}{v} = 650\,\text{Hz} \cdot \tfrac{25.0}{340} \approx 48\,\text{Hz}$, which is about $7\,\%$, like the ratio of the speeds $\tfrac{25}{340}$.
++**Conversions:** $v_\text{H} = 180\,\tfrac{\text{km}}{\text{h}} = 180 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 50.0\,\tfrac{\text{m}}{\text{s}}$
++**Substitution:** $f = 650\,\text{Hz} \cdot \dfrac{340\,\text{m/s} + 50.0\,\text{m/s}}{340\,\text{m/s}} = 650\,\text{Hz} \cdot \dfrac{390}{340} = 745.59\,\text{Hz}$
++**Answer:** $746\,\text{Hz}$, three significant figures like the given data.
++**Reasonableness:** The frequency rises because the driver approaches. The rise is $f_0 \cdot \tfrac{v_\text{H}}{v} = 650\,\text{Hz} \cdot \tfrac{50.0}{340} \approx 96\,\text{Hz}$, which is about $15\,\%$, like the ratio of the speeds $\tfrac{50}{340}$.
+ 
+ ## fy5-14-L2-04
+ **Given:** frequency of the engine at rest $f_0 = 425\,\text{Hz}$, frequency heard as the car moves away $f = 398\,\text{Hz}$, speed of sound $v = 340\,\text{m/s}$
+@@ -182,17 +182,17 @@ As the distance decreases, only the loudness of the sound grows. At the moment o
+ **Reasonableness:** The multiples $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ and $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ match the peaks in the table. The small differences come from the FFT reading the frequencies to about one hertz. The frequency $262\,\text{Hz}$ is middle C, which suits both instruments.
+ 
+ ## fy5-14-L2-07
+-**Given:** speed of the car $v_\text{L} = 30.0\,\text{m/s}$, frequency of the horn $f_0 = 500\,\text{Hz}$, speed of sound $v = 340\,\text{m/s}$, the student's result $544\,\text{Hz}$
++**Given:** speed of the train $v_\text{L} = 60.0\,\text{m/s}$, frequency of the horn $f_0 = 500\,\text{Hz}$, speed of sound $v = 340\,\text{m/s}$, the student's result $588\,\text{Hz}$
+ **Find:** the student's error and the correct frequency heard $f$
+-**Principle:** The student used a formula that applies to a moving listener. Here the listener is at rest and the sound source, the car, is moving, so the formula for a moving source applies.
++**Principle:** The student used a formula that applies to a moving listener. Here the listener is at rest and the sound source, the train, is moving, so the formula for a moving source applies.
+ 
+-The motion of the source shortens the wavelength in front of the source ($\lambda = (v - v_\text{L}) T_0$), whereas the motion of a listener does not change the wavelength. The car approaches, so the sign is chosen so that $f > f_0$.
++The motion of the source shortens the wavelength in front of the source ($\lambda = (v - v_\text{L}) T_0$), whereas the motion of a listener does not change the wavelength. The train approaches, so the sign is chosen so that $f > f_0$.
+ **Formula:** $$\begin{aligned} f &= \dfrac{v}{\lambda} \\ \lambda &= (v - v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f &= f_0 \cdot \dfrac{v}{v - v_\text{L}} \end{aligned}$$
+ **Conversions:** None needed: the speeds are already in m/s.
+ **Substitution:**
+-$\begin{aligned} f &= 500\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{(340 - 30.0)\,\text{m/s}} \\ &= 500\,\text{Hz} \cdot \dfrac{340}{310.0} \\ &= 548.4\,\text{Hz} \end{aligned}$
+-**Answer:** $548\,\text{Hz}$, three significant figures like the given data. The student's value $544\,\text{Hz}$ is about $4\,\text{Hz}$ too small.
+-**Reasonableness:** The frequency rises because the car approaches: $548\,\text{Hz} > 500\,\text{Hz}$. The estimate for a small speed, $f_0 \cdot \tfrac{v_\text{L}}{v} = 500\,\text{Hz} \cdot \tfrac{30.0}{340} \approx 44\,\text{Hz}$, is close to the actual rise of $48\,\text{Hz}$, and the actual rise is slightly greater, because the denominator contains $v - v_\text{L}$.
++$\begin{aligned} f &= 500\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{(340 - 60.0)\,\text{m/s}} \\ &= 500\,\text{Hz} \cdot \dfrac{340}{280.0} \\ &= 607.1\,\text{Hz} \end{aligned}$
++**Answer:** $607\,\text{Hz}$, three significant figures like the given data. The student's value $588\,\text{Hz}$ is about $19\,\text{Hz}$ too small.
++**Reasonableness:** The frequency rises because the train approaches: $607\,\text{Hz} > 500\,\text{Hz}$. The estimate for a small speed, $f_0 \cdot \tfrac{v_\text{L}}{v} = 500\,\text{Hz} \cdot \tfrac{60.0}{340} \approx 88\,\text{Hz}$, is of the same order of magnitude as the actual rise of $107\,\text{Hz}$, and the actual rise is greater, because the denominator contains $v - v_\text{L}$.
+ 
+ ## fy5-14-L3-04
+ **Given:** frequency of the probe $f_0 = 4.00\,\text{MHz} = 4.00 \cdot 10^6\,\text{Hz}$, speed of sound in tissue $v = 1540\,\text{m/s}$, frequency changes $\Delta f$ in the table, blood flows straight towards the probe
+diff --git a/fysiikkalabra/content/en/FY5/fy5-16/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-16/exercises/exercises.json
+index e03fb3926..6362f69ac 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-16/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-16/exercises/exercises.json
+@@ -369,7 +369,7 @@
+       "text": "A warehouse worker spends $4.0\\,\\text{h}$ of the working day at the loading dock, where the noise level is $88\\,\\text{dB}$, and the remaining $4.0\\,\\text{h}$ in the packing room, where the level is $82\\,\\text{dB}$. What percentage is the worker's daily dose of the dose that corresponds to the upper action value ($8\\,\\text{h}$ at a level of $85\\,\\text{dB}$)?",
+       "answer": 125,
+       "unit": "%",
+-      "tolerance": 0.02,
++      "tolerance": 0.04,
+       "mistakes": [
+         {"value": 100, "feedback": "Decibels cannot be averaged. Calculate the dose of each period separately and combine them."}
+       ]
+diff --git a/fysiikkalabra/content/en/FY5/fy5-9/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-9/exercises/exercises.json
+index 1d5e76da1..d2d460fce 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-9/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-9/exercises/exercises.json
+@@ -431,12 +431,12 @@
+     {
+       "id": "fy5-9-L3-02",
+       "level": 3,
+-      "text": "When a passenger of mass $80\\,\\text{kg}$ sits in a car of mass $1200\\,\\text{kg}$, the body of the car sinks $3.0\\,\\text{cm}$ lower on its suspension. Model the whole car with the passenger as one body on one spring and neglect the shock absorbers. What is the period of the vertical oscillation of the car body when the car drives into a pothole with the passenger on board?",
+-      "answer": 1.389844,
++      "text": "When three passengers with a total mass of $240\\,\\text{kg}$ sit in a small car of mass $800\\,\\text{kg}$, the body of the car sinks $9.5\\,\\text{cm}$ lower on its suspension. Model the whole car with the passengers as one body on one spring and neglect the shock absorbers. What is the period of the vertical oscillation of the car body when the car drives into a pothole with the passengers on board?",
++      "answer": 1.287143,
+       "unit": "s",
+       "tolerance": 0.03,
+       "mistakes": [
+-        {"value": 0.3475, "feedback": "The whole body and the passenger oscillate. Which mass belongs in the formula?"}
++        {"value": 0.6183, "feedback": "The whole body and the passengers oscillate. Which mass belongs in the formula?"}
+       ]
+     },
+     {
+diff --git a/fysiikkalabra/content/en/FY5/fy5-9/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-9/exercises/solutions.md
+index b6eedd18f..aaf2084a7 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-9/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-9/exercises/solutions.md
+@@ -107,15 +107,15 @@ $$, so $v = \sqrt{400\,\tfrac{1}{\text{s}^2} \cdot 0.00750\,\text{m}^2} = \sqrt{
+ **Reasonableness:** At the equilibrium position the speed would be $A\sqrt{\tfrac{k}{m}} = 0.100\,\text{m} \cdot 20\,\tfrac{1}{\text{s}} = 2.0\,\text{m/s}$. At half the amplitude the spring holds only a quarter of the energy, because $\left(\tfrac{1}{2}\right)^2 = \tfrac{1}{4}$, so three quarters of it is kinetic energy and the speed is $\sqrt{0.75} \approx 0.87$ times the greatest, that is, $1.7\,\text{m/s}$. So the speed is not half of the greatest.
+ 
+ ## fy5-9-L3-02
+-**Given:** mass of the passenger $m_\text{p} = 80\,\text{kg}$, mass of the car $1200\,\text{kg}$, sinking $\Delta x = 3.0\,\text{cm}$, $g = 9.81\,\text{m/s}^2$; model: one body on one spring, no damping
++**Given:** total mass of the passengers $m_\text{p} = 240\,\text{kg}$, mass of the car $800\,\text{kg}$, sinking $\Delta x = 9.5\,\text{cm}$, $g = 9.81\,\text{m/s}^2$; model: one body on one spring, no damping
+ **Find:** the period $T$ of the oscillation of the car body in $\text{s}$
+-**Principle:** Two ideas. First the spring constant: when the passenger has sat down and the car is at rest again, the extra force of the spring equals the weight of the passenger, so $k\Delta x = m_\text{p}g$.
++**Principle:** Two ideas. First the spring constant: when the passengers have sat down and the car is at rest again, the extra force of the spring equals the weight of the passengers, so $k\Delta x = m_\text{p}g$.
+ 
+-Then the period: in vertical oscillation the weight only shifts the equilibrium position, so the period is $2\pi\sqrt{\tfrac{m}{k}}$, where $m$ is the whole oscillating mass, the car and the passenger.
++Then the period: in vertical oscillation the weight only shifts the equilibrium position, so the period is $2\pi\sqrt{\tfrac{m}{k}}$, where $m$ is the whole oscillating mass, the car and the passengers.
+ **Formula:** $$\begin{aligned} m_\text{p}g &= k\,\Delta x \\ k &= \dfrac{m_\text{p}g}{\Delta x} \\ T &= 2\pi\sqrt{\dfrac{m}{k}} \\ &= 2\pi\sqrt{\dfrac{m\,\Delta x}{m_\text{p}g}} \end{aligned}$$
+-**Conversions:** $\Delta x = 3.0\,\text{cm} = 3.0 \cdot 0.01\,\text{m} = 0.030\,\text{m}$; the oscillating mass $m = 1200\,\text{kg} + 80\,\text{kg} = 1280\,\text{kg}$
+-**Substitution:** $k = \dfrac{80\,\text{kg} \cdot 9.81\,\text{m/s}^2}{0.030\,\text{m}} = 26\,160\,\text{N/m}$ and $T = 2\pi\sqrt{\dfrac{1280\,\text{kg}}{26\,160\,\text{N/m}}} = 2\pi\sqrt{0.04893\,\text{s}^2} = 2\pi \cdot 0.2212\,\text{s} = 1.390\,\text{s}$
+-**Answer:** $1.4\,\text{s}$, two significant figures as in the sinking $3.0\,\text{cm}$.
++**Conversions:** $\Delta x = 9.5\,\text{cm} = 9.5 \cdot 0.01\,\text{m} = 0.095\,\text{m}$; the oscillating mass $m = 800\,\text{kg} + 240\,\text{kg} = 1040\,\text{kg}$
++**Substitution:** $k = \dfrac{240\,\text{kg} \cdot 9.81\,\text{m/s}^2}{0.095\,\text{m}} = 24\,783\,\text{N/m}$ and $T = 2\pi\sqrt{\dfrac{1040\,\text{kg}}{24\,783\,\text{N/m}}} = 2\pi\sqrt{0.04196\,\text{s}^2} = 2\pi \cdot 0.2049\,\text{s} = 1.287\,\text{s}$
++**Answer:** $1.3\,\text{s}$, two significant figures as in the sinking $9.5\,\text{cm}$.
+ **Reasonableness:** Cars rock on their suspension with periods of about a second, so the result is of the right order of magnitude. In reality the shock absorbers damp the oscillation to one or two swings, and each wheel has its own spring, so the model gives only the order of magnitude.
+ 
+ ## fy5-9-L3-03
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-1/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-1/exercises/exercises.json
+index 7e5d9e43b..83d0ea6b2 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-1/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-1/exercises/exercises.json
+@@ -189,8 +189,8 @@
+     {
+       "id": "fy5-1-L2-04",
+       "level": 2,
+-      "text": "Vesijohdon sulkuventtiilin vipu on $0{,}25\\,\\text{m}$ pitkä, ja venttiili kääntyy vasta $50\\,\\text{Nm}$:n momentilla. Vipua vedetään sen päästä niin, että voima on $60^\\circ$:n kulmassa vivun jatkeeseen nähden. Kuinka suuri voima tarvitaan?",
+-      "answer": 231,
++      "text": "Vesijohdon sulkuventtiilin vipu on $0{,}25\\,\\text{m}$ pitkä, ja venttiili kääntyy vasta $50\\,\\text{Nm}$:n momentilla. Vipua vedetään sen päästä niin, että voima on $60^\\circ$:n kulmassa vivun jatkeeseen nähden. Kuinka suuri voima vähintään tarvitaan?",
++      "answer": 235.9,
+       "unit": "N",
+       "tolerance": 0.02,
+       "mistakes": [
+@@ -306,8 +306,8 @@
+     {
+       "id": "fy5-1-L3-01",
+       "level": 3,
+-      "text": "Pyöräilijän jalka painaa poljinta suoraan alaspäin $500\\,\\text{N}$:n voimalla. Polkimen etäisyys kammen akselista on $0{,}175\\,\\text{m}$. Kampi osoittaa eteenpäin ja on $45^\\circ$ vaakatason alapuolella.\n\nMissä kammen asennossa sama voima antaisi suurimman momentin? Missä asennossa momentti olisi nolla? Kuinka suuri on jalan voiman momentti kammen akselin suhteen, kun kampi on tässä $45^\\circ$:n asennossa?",
+-      "answer": 61.9,
++      "text": "Pyöräilijän jalka painaa poljinta suoraan alaspäin $500\\,\\text{N}$:n voimalla. Polkimen etäisyys kammen akselista on $0{,}175\\,\\text{m}$. Kampi osoittaa eteenpäin ja on $30^\\circ$ vaakatason alapuolella.\n\nMissä kammen asennossa sama voima antaisi suurimman momentin? Missä asennossa momentti olisi nolla? Kuinka suuri on jalan voiman momentti kammen akselin suhteen, kun kampi on tässä $30^\\circ$:n asennossa?",
++      "answer": 75.8,
+       "unit": "Nm",
+       "tolerance": 0.02,
+       "mistakes": [
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-1/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-1/exercises/solutions.md
+index 693b5fbd7..3127a0ba4 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-1/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-1/exercises/solutions.md
+@@ -129,7 +129,7 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella. Pidempi
+ **Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\sin\alpha \\ M &= Fd\sin\alpha \\ F &= \dfrac{M}{d\sin\alpha} \end{aligned}$$
+ **Muunnokset:** Momentti on newtonmetreinä ja etäisyys metreinä. Muunnoksia ei tarvita.
+ **Sijoitus:** $F = \dfrac{50\,\text{Nm}}{0{,}25\,\text{m}\cdot\sin 60^\circ} = \dfrac{50\,\text{Nm}}{0{,}2165\,\text{m}} = 230{,}9\,\text{N}$
+-**Vastaus:** $231\,\text{N} \approx 2{,}3 \cdot 10^{2}\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, koska momentissa $50\,\text{Nm}$ ja pituudessa $0{,}25\,\text{m}$ on kaksi.
++**Vastaus:** vähintään $2{,}4 \cdot 10^{2}\,\text{N}$. Raja $231\,\text{N}$ pyöristetään ylöspäin, koska pienempi voima ei käännä venttiiliä. Vastauksessa on kaksi merkitsevää numeroa, koska momentissa $50\,\text{Nm}$ ja pituudessa $0{,}25\,\text{m}$ on kaksi.
+ **Järkevyys:** Kohtisuoraan vetäen riittäisi $50\,\text{Nm} : 0{,}25\,\text{m} = 200\,\text{N}$. Vino veto vaatii enemmän, koska varsi on vain $\sin 60^\circ \approx 0{,}87$ kertaa vivun pituus. Siksi $200\,\text{N} : 0{,}87 \approx 230\,\text{N}$. Se on sama kuin $231\,\text{N}$ pyöristysten tarkkuudella.
+ 
+ ## fy5-1-L2-05
+@@ -163,16 +163,16 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella. Pidempi
+ **Järkevyys:** Oikea varsi on lyhyempi kuin mitattu. Siksi oikea momentti on pienempi kuin oppilaan tulos: $21{,}6\,\text{Nm} < 24{,}3\,\text{Nm}$. Tarkistus: $90\,\text{N}\cdot 0{,}240\,\text{m}$ on noin $90\cdot 0{,}24 \approx 22$. Virheen suuruus on $90\,\text{N}\cdot 0{,}030\,\text{m} = 2{,}7\,\text{Nm}$. Se on sama kuin erotus $24{,}3\,\text{Nm} - 21{,}6\,\text{Nm}$.
+ 
+ ## fy5-1-L3-01
+-**Annettu:** jalan voima $F = 500\,\text{N}$ suoraan alaspäin, polkimen etäisyys akselista $d = 0{,}175\,\text{m}$, kampi $45^\circ$ vaakatason alapuolella
++**Annettu:** jalan voima $F = 500\,\text{N}$ suoraan alaspäin, polkimen etäisyys akselista $d = 0{,}175\,\text{m}$, kampi $30^\circ$ vaakatason alapuolella
+ **Kysytty:** voiman momentti $M$ kammen akselin suhteen yksikössä $\text{Nm}$ sekä asennot, joissa momentti on suurin ja nolla
+ **Periaate:** Kampi kiertyy akselinsa ympäri. Siksi jalan voiman vääntövaikutuksen kertoo sen momentti $M = Fr$. Voima on pystysuora, joten sen vaikutussuora on polkimen kautta kulkeva pystysuora. Varsi on polkimen vaakasuora etäisyys akselista.
+ 
+-Varsi on suurin, kun kampi on vaakasuorassa ($r = d$). Varsi on nolla, kun kampi on pystysuorassa, koska silloin vaikutussuora kulkee akselin kautta. Asennossa $45^\circ$ vaakasuora etäisyys on kulman viereinen kateetti.
+-**Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\cos 45^\circ \\ M &= Fd\cos 45^\circ \end{aligned}$$
++Varsi on suurin, kun kampi on vaakasuorassa ($r = d$). Varsi on nolla, kun kampi on pystysuorassa, koska silloin vaikutussuora kulkee akselin kautta. Asennossa $30^\circ$ vaakasuora etäisyys on kulman viereinen kateetti.
++**Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\cos 30^\circ \\ M &= Fd\cos 30^\circ \end{aligned}$$
+ **Muunnokset:** Voima on newtoneina ja etäisyys metreinä. Muunnoksia ei tarvita.
+-**Sijoitus:** $M = 500\,\text{N}\cdot 0{,}175\,\text{m}\cdot\cos 45^\circ = 87{,}5\,\text{Nm}\cdot 0{,}7071 = 61{,}87\,\text{Nm}$
+-**Vastaus:** $61{,}9\,\text{Nm}$. Vastauksessa on kolme merkitsevää numeroa, koska etäisyydessä $0{,}175\,\text{m}$ on kolme. Momentti on suurin, $87{,}5\,\text{Nm}$, kun kampi on vaakasuorassa eteenpäin. Momentti on nolla, kun kampi osoittaa suoraan alas tai ylös.
+-**Järkevyys:** Tulos on vaakasuoran kammen momentin $87{,}5\,\text{Nm}$ ja nollan välissä, kuten pitää. Kaava $r = d\sin\alpha$ antaa saman tuloksen. Voiman ja kammen jatkeen välinen kulma on $45^\circ$, ja $\sin 45^\circ = \cos 45^\circ$. Siksi sama pystysuora voima antaa suurimman momentin, kun kampi on edessä vaakasuorassa eli osoittaa ajosuuntaan.
++**Sijoitus:** $M = 500\,\text{N}\cdot 0{,}175\,\text{m}\cdot\cos 30^\circ = 87{,}5\,\text{Nm}\cdot 0{,}8660 = 75{,}78\,\text{Nm}$
++**Vastaus:** $75{,}8\,\text{Nm}$. Vastauksessa on kolme merkitsevää numeroa, koska etäisyydessä $0{,}175\,\text{m}$ on kolme. Momentti on suurin, $87{,}5\,\text{Nm}$, kun kampi on vaakasuorassa eteenpäin. Momentti on nolla, kun kampi osoittaa suoraan alas tai ylös.
++**Järkevyys:** Tulos on vaakasuoran kammen momentin $87{,}5\,\text{Nm}$ ja nollan välissä, kuten pitää. Kaava $r = d\sin\alpha$ antaa saman tuloksen. Voiman ja kammen jatkeen välinen kulma on $60^\circ$, ja $\sin 60^\circ = \cos 30^\circ$. Siksi sama pystysuora voima antaa suurimman momentin, kun kampi on edessä vaakasuorassa eli osoittaa ajosuuntaan.
+ 
+ ## fy5-1-L3-02
+ **Annettu:** aikuisen voima $F_1 = 50\,\text{N}$ ja varsi $r_1 = 0{,}40\,\text{m}$, lapsen voima $F_2 = 20\,\text{N}$; molemmat työntävät kohtisuoraan porttia vastaan
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-12/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-12/exercises/exercises.json
+index ab6622abd..81761a536 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-12/exercises/exercises.json
+@@ -383,7 +383,8 @@
+       "text": "Urheilukentällä kaksi kaiutinta on samassa vaiheessa $3{,}0\\,\\text{m}$:n päässä toisistaan. Ne soittavat ääntä, jonka taajuus on $340\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nKuulija kävelee pitkää suoraa polkua kaukaa vasemmalta kauas oikealle. Polku kulkee kaiuttimien edessä kaiuttimien välisen suoran suuntaisesti.\n\nKuinka monen hiljaisen kohdan ohi kuulija kulkee? Perustele, miksi hiljaisia kohtia on vain rajallinen määrä. Oleta, ettei ääni heijastu mistään.",
+       "answer": 6,
+       "unit": "kpl",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy5-12-L3-02",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json
+index c67ce24fe..423caf4eb 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json
+@@ -34,12 +34,12 @@
+     {
+       "id": "fy5-14-L1-04",
+       "level": 1,
+-      "text": "Syventävä tehtävä. Jäätelöauto ajaa suoraan poispäin kuulijasta nopeudella $15{,}0\\,\\text{m/s}$ ja soittaa melodiaa. Yksi melodian sävel on $415\\,\\text{Hz}$. Minkä taajuuden paikallaan oleva kuulija kuulee tästä sävelestä? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+-      "answer": 397,
++      "text": "Syventävä tehtävä. Juna ajaa suoraan poispäin kuulijasta nopeudella $60{,}0\\,\\text{m/s}$ ja antaa äänimerkin. Äänimerkin taajuus on $415\\,\\text{Hz}$. Minkä taajuuden paikallaan oleva kuulija kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
++      "answer": 353,
+       "unit": "Hz",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 434.2, "feedback": "Lähde menee pois päin. Kasvaako vai pieneneekö kuultu taajuus?"}
++        {"value": 503.9, "feedback": "Lähde menee pois päin. Kasvaako vai pieneneekö kuultu taajuus?"}
+       ]
+     },
+     {
+@@ -216,7 +216,8 @@
+       "text": "Pianonvirittäjä lyö äänirautaa, jonka taajuus on $262\\,\\text{Hz}$. Samalla hän soittaa pianon kieltä, joka kuulostaa hieman ääniraudan ääntä matalammalta. Hän laskee $15$ voimakasta hetkeä eli huojahdusta $5{,}0\\,\\text{s}$:ssa. Mikä on kielen taajuus?",
+       "answer": 259,
+       "unit": "Hz",
+-      "tolerance": 0.003
++      "tolerance": 0.003,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L2-02",
+@@ -233,12 +234,12 @@
+     {
+       "id": "fy5-14-L2-03",
+       "level": 2,
+-      "text": "Syventävä tehtävä. Autoilija ajaa nopeudella $90{,}0\\,\\text{km/h}$ suoraan kohti risteystä, jossa paikallaan oleva hälytyssireeni soi taajuudella $650\\,\\text{Hz}$. Minkä taajuuden autoilija kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+-      "answer": 698,
++      "text": "Syventävä tehtävä. Junan kuljettaja ajaa nopeudella $180\\,\\text{km/h}$ suoraan kohti asemaa, jossa paikallaan oleva hälytyssireeni soi taajuudella $650\\,\\text{Hz}$. Minkä taajuuden kuljettaja kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
++      "answer": 746,
+       "unit": "Hz",
+       "tolerance": 0.003,
+       "mistakes": [
+-        {"value": 602.2, "feedback": "Autoilija lähestyy sireeniä. Kuuleeko hän korkeamman vai matalamman äänen?"}
++        {"value": 554.4, "feedback": "Kuljettaja lähestyy sireeniä. Kuuleeko hän korkeamman vai matalamman äänen?"}
+       ]
+     },
+     {
+@@ -247,7 +248,7 @@
+       "text": "Syventävä tehtävä. Kilpa-auton moottori soi varikolla paikallaan taajuudella $425\\,\\text{Hz}$. Auto ajaa samalla kierrosluvulla suoraan poispäin katsojasta, joka seisoo radan suoran jatkeella. Katsoja kuulee taajuuden $398\\,\\text{Hz}$. Kuinka suuri on auton nopeus? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+       "answer": 23,
+       "unit": "m/s",
+-      "tolerance": 0.03
++      "tolerance": 0.04
+     },
+     {
+       "id": "fy5-14-L2-05",
+@@ -336,11 +337,11 @@
+     {
+       "id": "fy5-14-L2-07",
+       "level": 2,
+-      "text": "Syventävä tehtävä. Opiskelija ratkaisee tehtävän: auto ajaa nopeudella $30{,}0\\,\\text{m/s}$ suoraan kohti paikallaan olevaa kuulijaa ja soittaa torvea, jonka taajuus on $500\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nOpiskelija käyttää kaavaa $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ ja saa kuulluksi taajuudeksi $544\\,\\text{Hz}$.\n\nMikä virhe opiskelijan ratkaisussa on? Laske oikea kuultu taajuus.",
++      "text": "Syventävä tehtävä. Opiskelija ratkaisee tehtävän: juna ajaa nopeudella $60{,}0\\,\\text{m/s}$ kohti kuulijaa, joka seisoo paikallaan radan vieressä, ja soittaa torvea, jonka taajuus on $500\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nOpiskelija käyttää kaavaa $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ ja saa kuulluksi taajuudeksi $588\\,\\text{Hz}$.\n\nMikä virhe opiskelijan ratkaisussa on? Laske oikea kuultu taajuus.",
+       "kind": [
+         "error"
+       ],
+-      "answer": 548,
++      "answer": 607,
+       "unit": "Hz",
+       "tolerance": 0.002
+     },
+@@ -403,7 +404,8 @@
+       "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa. Hän kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vastaus on yksikäsitteinen.",
+       "answer": 444,
+       "unit": "Hz",
+-      "tolerance": 0.002
++      "tolerance": 0.002,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L3-03",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md
+index deb804492..c960aae0a 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md
+@@ -29,14 +29,14 @@
+ **Järkevyys:** Sarjan jäsenet ovat $147\,\text{Hz}$, $294\,\text{Hz}$, $441\,\text{Hz}$ ja $588\,\text{Hz}$. Neljäs jäsen on kahden oktaavin päässä perustaajuudesta. Kaksi kaksinkertaistusta antaa nelinkertaisen taajuuden.
+ 
+ ## fy5-14-L1-04
+-**Annettu:** sävelen taajuus $f_0 = 415\,\text{Hz}$, auton nopeus $v_\text{L} = 15{,}0\,\text{m/s}$ poispäin kuulijasta, äänen nopeus $v = 340\,\text{m/s}$
++**Annettu:** äänimerkin taajuus $f_0 = 415\,\text{Hz}$, junan nopeus $v_\text{L} = 60{,}0\,\text{m/s}$ poispäin kuulijasta, äänen nopeus $v = 340\,\text{m/s}$
+ **Kysytty:** kuultu taajuus $f$
+ **Periaate:** Äänilähde liikkuu ja kuulija on paikallaan, joten käytetään liikkuvan lähteen Dopplerin kaavaa. Lähde loittonee. Aaltorintamat harvenevat sen takana, ja kuultu taajuus on pienempi kuin $f_0$. Nimittäjään tulee siksi plusmerkki.
+ **Kaava:** $$\begin{aligned} f &= \dfrac{v}{\lambda} \\ \lambda &= (v + v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f &= f_0 \cdot \dfrac{v}{v + v_\text{L}} \end{aligned}$$
+ **Muunnokset:** Ei tarvita. Nopeudet ovat yksikössä $\text{m/s}$ ja taajuus hertseinä.
+-**Sijoitus:** $f = 415\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{340\,\text{m/s} + 15{,}0\,\text{m/s}} = 415\,\text{Hz} \cdot \dfrac{340}{355} = 397{,}46\,\text{Hz}$
+-**Vastaus:** $397\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
+-**Järkevyys:** Taajuus laskee, koska lähde loittonee. Auton nopeus on noin $4{,}4\,\%$ äänen nopeudesta. Taajuus laskee noin $\tfrac{415 - 397}{415} \approx 4{,}3\,\%$. Muutos on siis samaa kokoluokkaa kuin nopeuksien suhde.
++**Sijoitus:** $f = 415\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{340\,\text{m/s} + 60{,}0\,\text{m/s}} = 415\,\text{Hz} \cdot \dfrac{340}{400} = 352{,}75\,\text{Hz}$
++**Vastaus:** $353\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
++**Järkevyys:** Taajuus laskee, koska lähde loittonee. Junan nopeus on noin $18\,\%$ äänen nopeudesta. Taajuus laskee noin $\tfrac{415 - 353}{415} \approx 15\,\%$. Muutos on siis samaa kokoluokkaa kuin nopeuksien suhde.
+ 
+ ## fy5-14-L1-05
+ **Kysytty:** kunkin äänen luokka: infraääni, kuultava ääni tai ultraääni
+@@ -79,14 +79,14 @@ Väite 5 on tosi. Ohitushetkellä taajuus laskee. Loittonevan auton takana aallo
+ **Järkevyys:** Ääni kulkee vedessä $\tfrac{1480}{340} \approx 4{,}4$ kertaa nopeammin kuin ilmassa. Samalla taajuudella aallonpituus kasvaa samassa suhteessa: $0{,}850\,\text{m} \cdot 4{,}35 \approx 3{,}7\,\text{m}$.
+ 
+ ## fy5-14-L2-03
+-**Annettu:** sireenin taajuus $f_0 = 650\,\text{Hz}$, autoilijan nopeus $v_\text{H} = 90{,}0\,\text{km/h}$ kohti sireeniä, äänen nopeus $v = 340\,\text{m/s}$
+-**Kysytty:** autoilijan kuulema taajuus $f$
+-**Periaate:** Lähde on paikallaan ja kuulija liikkuu. Aallonpituus ei siis muutu. Autoilija kohtaa aaltorintamat kuitenkin useammin, koska ne lähestyvät häntä nopeudella $v + v_\text{H}$. Käytetään liikkuvan kuulijan Dopplerin kaavaa. Lähestymisessä merkki on plus.
++**Annettu:** sireenin taajuus $f_0 = 650\,\text{Hz}$, kuljettajan nopeus $v_\text{H} = 180\,\text{km/h}$ kohti sireeniä, äänen nopeus $v = 340\,\text{m/s}$
++**Kysytty:** kuljettajan kuulema taajuus $f$
++**Periaate:** Lähde on paikallaan ja kuulija liikkuu. Aallonpituus ei siis muutu. Kuljettaja kohtaa aaltorintamat kuitenkin useammin, koska ne lähestyvät häntä nopeudella $v + v_\text{H}$. Käytetään liikkuvan kuulijan Dopplerin kaavaa. Lähestymisessä merkki on plus.
+ **Kaava:** $$\begin{aligned} v_\text{rel} &= v + v_\text{H} \\ \lambda &= v T_0 = \dfrac{v}{f_0} \\ f &= \dfrac{v_\text{rel}}{\lambda} \\ f &= f_0 \cdot \dfrac{v + v_\text{H}}{v} \end{aligned}$$
+-**Muunnokset:** $v_\text{H} = 90{,}0\,\tfrac{\text{km}}{\text{h}} = 90{,}0 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 25{,}0\,\tfrac{\text{m}}{\text{s}}$
+-**Sijoitus:** $f = 650\,\text{Hz} \cdot \dfrac{340\,\text{m/s} + 25{,}0\,\text{m/s}}{340\,\text{m/s}} = 650\,\text{Hz} \cdot \dfrac{365}{340} = 697{,}79\,\text{Hz}$
+-**Vastaus:** $698\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
+-**Järkevyys:** Taajuus nousee, koska autoilija lähestyy. Nousu on $f_0 \cdot \tfrac{v_\text{H}}{v} = 650\,\text{Hz} \cdot \tfrac{25{,}0}{340} \approx 48\,\text{Hz}$. Se on noin $7\,\%$ kuten nopeuksien suhde $\tfrac{25}{340}$.
++**Muunnokset:** $v_\text{H} = 180\,\tfrac{\text{km}}{\text{h}} = 180 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 50{,}0\,\tfrac{\text{m}}{\text{s}}$
++**Sijoitus:** $f = 650\,\text{Hz} \cdot \dfrac{340\,\text{m/s} + 50{,}0\,\text{m/s}}{340\,\text{m/s}} = 650\,\text{Hz} \cdot \dfrac{390}{340} = 745{,}59\,\text{Hz}$
++**Vastaus:** $746\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
++**Järkevyys:** Taajuus nousee, koska kuljettaja lähestyy. Nousu on $f_0 \cdot \tfrac{v_\text{H}}{v} = 650\,\text{Hz} \cdot \tfrac{50{,}0}{340} \approx 96\,\text{Hz}$. Se on noin $15\,\%$ kuten nopeuksien suhde $\tfrac{50}{340}$.
+ 
+ ## fy5-14-L2-04
+ **Annettu:** moottorin taajuus paikallaan $f_0 = 425\,\text{Hz}$, kuultu taajuus auton loitotessa $f = 398\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$
+@@ -170,15 +170,15 @@ Klarinetin ilmapatsas värähtelee siis kuin putki, jonka toinen pää on suljet
+ **Järkevyys:** Monikerrat $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ ja $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ vastaavat taulukon piikkejä. Pienet erot johtuvat siitä, että FFT lukee taajuudet noin hertsin tarkkuudella. Taajuus $262\,\text{Hz}$ on keski-C. Se sopii molemmille soittimille.
+ 
+ ## fy5-14-L2-07
+-**Annettu:** auton nopeus $v_\text{L} = 30{,}0\,\text{m/s}$, torven taajuus $f_0 = 500\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$, opiskelijan tulos $544\,\text{Hz}$
++**Annettu:** junan nopeus $v_\text{L} = 60{,}0\,\text{m/s}$, torven taajuus $f_0 = 500\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$, opiskelijan tulos $588\,\text{Hz}$
+ **Kysytty:** opiskelijan virhe ja oikea kuultu taajuus $f$
+-**Periaate:** Opiskelija käytti kaavaa, joka koskee liikkuvaa kuulijaa. Tässä kuulija on paikallaan ja äänilähde eli auto liikkuu. Siksi pätee liikkuvan lähteen kaava. Lähteen liike lyhentää aallonpituutta lähteen edessä ($\lambda = (v - v_\text{L}) T_0$). Kuulijan liike ei muuta aallonpituutta. Auto lähestyy, joten merkki valitaan niin, että $f > f_0$.
++**Periaate:** Opiskelija käytti kaavaa, joka koskee liikkuvaa kuulijaa. Tässä kuulija on paikallaan ja äänilähde eli juna liikkuu. Siksi pätee liikkuvan lähteen kaava. Lähteen liike lyhentää aallonpituutta lähteen edessä ($\lambda = (v - v_\text{L}) T_0$). Kuulijan liike ei muuta aallonpituutta. Juna lähestyy, joten merkki valitaan niin, että $f > f_0$.
+ **Kaava:** $$\begin{aligned} f &= \dfrac{v}{\lambda} \\ \lambda &= (v - v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f &= f_0 \cdot \dfrac{v}{v - v_\text{L}} \end{aligned}$$
+ **Muunnokset:** Ei tarvita. Nopeudet ovat jo yksikössä m/s.
+ **Sijoitus:**
+-$\begin{aligned} f &= 500\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{(340 - 30{,}0)\,\text{m/s}} \\ &= 500\,\text{Hz} \cdot \dfrac{340}{310{,}0} \\ &= 548{,}4\,\text{Hz} \end{aligned}$
+-**Vastaus:** $548\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Opiskelijan arvo $544\,\text{Hz}$ on noin $4\,\text{Hz}$ liian pieni.
+-**Järkevyys:** Taajuus nousee, koska auto lähestyy: $548\,\text{Hz} > 500\,\text{Hz}$. Arvio pienelle nopeudelle on $f_0 \cdot \tfrac{v_\text{L}}{v} = 500\,\text{Hz} \cdot \tfrac{30{,}0}{340} \approx 44\,\text{Hz}$. Se on lähellä todellista nousua $48\,\text{Hz}$. Todellinen nousu on hieman suurempi, koska nimittäjässä on $v - v_\text{L}$.
++$\begin{aligned} f &= 500\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{(340 - 60{,}0)\,\text{m/s}} \\ &= 500\,\text{Hz} \cdot \dfrac{340}{280{,}0} \\ &= 607{,}1\,\text{Hz} \end{aligned}$
++**Vastaus:** $607\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Opiskelijan arvo $588\,\text{Hz}$ on noin $19\,\text{Hz}$ liian pieni.
++**Järkevyys:** Taajuus nousee, koska juna lähestyy: $607\,\text{Hz} > 500\,\text{Hz}$. Arvio pienelle nopeudelle on $f_0 \cdot \tfrac{v_\text{L}}{v} = 500\,\text{Hz} \cdot \tfrac{60{,}0}{340} \approx 88\,\text{Hz}$. Se on samaa suuruusluokkaa kuin todellinen nousu $107\,\text{Hz}$. Todellinen nousu on suurempi, koska nimittäjässä on $v - v_\text{L}$.
+ 
+ ## fy5-14-L3-04
+ **Annettu:** anturin taajuus $f_0 = 4{,}00\,\text{MHz} = 4{,}00 \cdot 10^6\,\text{Hz}$, äänen nopeus kudoksessa $v = 1540\,\text{m/s}$, taajuuden muutokset $\Delta f$ taulukossa, veri virtaa suoraan kohti anturia
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json
+index 9fa996c56..436941ca8 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json
+@@ -369,7 +369,7 @@
+       "text": "Varastotyöntekijä on työpäivästään $4{,}0\\,\\text{h}$ lastauslaiturilla, jossa melutaso on $88\\,\\text{dB}$. Loput $4{,}0\\,\\text{h}$ hän on pakkaamossa, jossa taso on $82\\,\\text{dB}$. Kuinka monta prosenttia hänen päivän annoksensa on ylempää toiminta-arvoa ($8\\,\\text{h}$ tasolla $85\\,\\text{dB}$) vastaavasta annoksesta?",
+       "answer": 125,
+       "unit": "%",
+-      "tolerance": 0.02,
++      "tolerance": 0.04,
+       "mistakes": [
+         {"value": 100, "feedback": "Desibeleistä ei voi ottaa keskiarvoa. Laske kummankin jakson annos erikseen."}
+       ]
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/exercises.json
+index 8b023313e..2f4808ca7 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/exercises.json
+@@ -431,12 +431,12 @@
+     {
+       "id": "fy5-9-L3-02",
+       "level": 3,
+-      "text": "Auton massa on $1200\\,\\text{kg}$. Kun $80\\,\\text{kg}$:n matkustaja istuu autoon, auton kori painuu jousituksen varassa $3{,}0\\,\\text{cm}$ alemmas. Mallinnetaan koko auto matkustajineen yhtenä kappaleena yhden jousen varassa. Iskunvaimentimet jätetään huomiotta. Kuinka suuri on korin pystysuoran värähtelyn jaksonaika, kun auto ajaa kuoppaan matkustaja kyydissään?",
+-      "answer": 1.389844,
++      "text": "Pienen auton massa on $800\\,\\text{kg}$. Kun kolme matkustajaa istuu autoon, auton kori painuu jousituksen varassa $9{,}5\\,\\text{cm}$ alemmas. Matkustajien massa on yhteensä $240\\,\\text{kg}$. Mallinnetaan koko auto matkustajineen yhtenä kappaleena yhden jousen varassa. Iskunvaimentimet jätetään huomiotta. Kuinka suuri on korin pystysuoran värähtelyn jaksonaika, kun auto ajaa kuoppaan matkustajat kyydissään?",
++      "answer": 1.287143,
+       "unit": "s",
+       "tolerance": 0.03,
+       "mistakes": [
+-        {"value": 0.3475, "feedback": "Koko auto ja matkustaja värähtelevät. Mikä massa kuuluu kaavaan?"}
++        {"value": 0.6183, "feedback": "Koko auto ja matkustajat värähtelevät. Mikä massa kuuluu kaavaan?"}
+       ]
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/solutions.md
+index 155231e43..6125a7978 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/solutions.md
+@@ -105,13 +105,13 @@ $$, joten $v = \sqrt{400\,\tfrac{1}{\text{s}^2} \cdot 0{,}00750\,\text{m}^2} = \
+ **Järkevyys:** Tasapainoasemassa nopeus olisi $A\sqrt{\tfrac{k}{m}} = 0{,}100\,\text{m} \cdot 20\,\tfrac{1}{\text{s}} = 2{,}0\,\text{m/s}$. Puolessa amplitudissa jousessa on vasta neljäsosa energiasta, koska $\left(\tfrac{1}{2}\right)^2 = \tfrac{1}{4}$. Liike-energiaa on siis kolme neljäsosaa, ja nopeus on $\sqrt{0{,}75} \approx 0{,}87$-kertainen eli $1{,}7\,\text{m/s}$. Nopeus ei siis ole puolet suurimmasta.
+ 
+ ## fy5-9-L3-02
+-**Annettu:** matkustajan massa $m_\text{p} = 80\,\text{kg}$, auton massa $1200\,\text{kg}$, painuma $\Delta x = 3{,}0\,\text{cm}$, $g = 9{,}81\,\text{m/s}^2$; malli: yksi kappale yhden jousen varassa, ei vaimennusta
++**Annettu:** matkustajien yhteismassa $m_\text{p} = 240\,\text{kg}$, auton massa $800\,\text{kg}$, painuma $\Delta x = 9{,}5\,\text{cm}$, $g = 9{,}81\,\text{m/s}^2$; malli: yksi kappale yhden jousen varassa, ei vaimennusta
+ **Kysytty:** korin värähtelyn jaksonaika $T$ yksikössä $\text{s}$
+-**Periaate:** Tehtävässä on kaksi ideaa. Ensin lasketaan jousivakio. Kun matkustaja on istunut ja auto on taas levossa, jousen lisävoima on yhtä suuri kuin matkustajan paino. Siksi $k\Delta x = m_\text{p}g$. Sitten lasketaan jaksonaika. Pystysuorassa värähtelyssä paino siirtää vain tasapainoasemaa, joten jaksonaika on $2\pi\sqrt{\tfrac{m}{k}}$. Tässä $m$ on koko värähtelevä massa eli auto ja matkustaja.
++**Periaate:** Tehtävässä on kaksi ideaa. Ensin lasketaan jousivakio. Kun matkustajat ovat istuneet ja auto on taas levossa, jousen lisävoima on yhtä suuri kuin matkustajien paino. Siksi $k\Delta x = m_\text{p}g$. Sitten lasketaan jaksonaika. Pystysuorassa värähtelyssä paino siirtää vain tasapainoasemaa, joten jaksonaika on $2\pi\sqrt{\tfrac{m}{k}}$. Tässä $m$ on koko värähtelevä massa eli auto ja matkustajat.
+ **Kaava:** $$\begin{aligned} m_\text{p}g &= k\,\Delta x \\ k &= \dfrac{m_\text{p}g}{\Delta x} \\ T &= 2\pi\sqrt{\dfrac{m}{k}} \\ &= 2\pi\sqrt{\dfrac{m\,\Delta x}{m_\text{p}g}} \end{aligned}$$
+-**Muunnokset:** $\Delta x = 3{,}0\,\text{cm} = 3{,}0 \cdot 0{,}01\,\text{m} = 0{,}030\,\text{m}$; värähtelevä massa $m = 1200\,\text{kg} + 80\,\text{kg} = 1280\,\text{kg}$
+-**Sijoitus:** $k = \dfrac{80\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{0{,}030\,\text{m}} = 26\,160\,\text{N/m}$ ja $T = 2\pi\sqrt{\dfrac{1280\,\text{kg}}{26\,160\,\text{N/m}}} = 2\pi\sqrt{0{,}04893\,\text{s}^2} = 2\pi \cdot 0{,}2212\,\text{s} = 1{,}390\,\text{s}$
+-**Vastaus:** $1{,}4\,\text{s}$, kaksi merkitsevää numeroa kuten painumassa $3{,}0\,\text{cm}$.
++**Muunnokset:** $\Delta x = 9{,}5\,\text{cm} = 9{,}5 \cdot 0{,}01\,\text{m} = 0{,}095\,\text{m}$; värähtelevä massa $m = 800\,\text{kg} + 240\,\text{kg} = 1040\,\text{kg}$
++**Sijoitus:** $k = \dfrac{240\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{0{,}095\,\text{m}} = 24\,783\,\text{N/m}$ ja $T = 2\pi\sqrt{\dfrac{1040\,\text{kg}}{24\,783\,\text{N/m}}} = 2\pi\sqrt{0{,}04196\,\text{s}^2} = 2\pi \cdot 0{,}2049\,\text{s} = 1{,}287\,\text{s}$
++**Vastaus:** $1{,}3\,\text{s}$, kaksi merkitsevää numeroa kuten painumassa $9{,}5\,\text{cm}$.
+ **Järkevyys:** Autot keinuvat jousituksellaan noin sekunnin jaksoissa, joten tulos on oikeaa suuruusluokkaa. Todellisuudessa iskunvaimentimet vaimentavat värähtelyn yhteen tai kahteen heilahdukseen. Lisäksi jokaisella pyörällä on oma jousensa. Malli kertoo siis vain suuruusluokan.
+ 
+ ## fy5-9-L3-03
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-1/exercises/exercises.json b/fysiikkalabra/content/fi/FY5/fy5-1/exercises/exercises.json
+index f94d098c3..1ab8abb8e 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-1/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY5/fy5-1/exercises/exercises.json
+@@ -189,8 +189,8 @@
+   {
+    "id": "fy5-1-L2-04",
+    "level": 2,
+-   "text": "Vesijohdon sulkuventtiilin vipu on $0{,}25\\,\\text{m}$ pitkä, ja venttiili kääntyy vasta $50\\,\\text{Nm}$:n momentilla. Vipua vedetään sen päästä niin, että voima on $60^\\circ$:n kulmassa vivun jatkeeseen nähden. Kuinka suuri voima tarvitaan?",
+-   "answer": 231,
++   "text": "Vesijohdon sulkuventtiilin vipu on $0{,}25\\,\\text{m}$ pitkä, ja venttiili kääntyy vasta $50\\,\\text{Nm}$:n momentilla. Vipua vedetään sen päästä niin, että voima on $60^\\circ$:n kulmassa vivun jatkeeseen nähden. Kuinka suuri voima vähintään tarvitaan?",
++   "answer": 235.9,
+    "unit": "N",
+    "tolerance": 0.02,
+    "mistakes": [
+@@ -306,8 +306,8 @@
+   {
+    "id": "fy5-1-L3-01",
+    "level": 3,
+-   "text": "Pyöräilijän jalka painaa poljinta suoraan alaspäin $500\\,\\text{N}$:n voimalla. Polkimen etäisyys kammen akselista on $0{,}175\\,\\text{m}$. Kampi osoittaa eteenpäin ja $45^\\circ$ vaakatason alapuolelle.\n\nMissä kammen asennossa sama voima antaisi suurimman momentin ja missä nollan? Kuinka suuri on jalan voiman momentti kammen akselin suhteen kammen ollessa tässä $45^\\circ$:n asennossa?",
+-   "answer": 61.9,
++   "text": "Pyöräilijän jalka painaa poljinta suoraan alaspäin $500\\,\\text{N}$:n voimalla. Polkimen etäisyys kammen akselista on $0{,}175\\,\\text{m}$. Kampi osoittaa eteenpäin ja $30^\\circ$ vaakatason alapuolelle.\n\nMissä kammen asennossa sama voima antaisi suurimman momentin ja missä nollan? Kuinka suuri on jalan voiman momentti kammen akselin suhteen kammen ollessa tässä $30^\\circ$:n asennossa?",
++   "answer": 75.8,
+    "unit": "Nm",
+    "tolerance": 0.02,
+    "mistakes": [
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-1/exercises/solutions.md b/fysiikkalabra/content/fi/FY5/fy5-1/exercises/solutions.md
+index 9d4d0b06c..2879100e1 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-1/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY5/fy5-1/exercises/solutions.md
+@@ -129,7 +129,7 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella, vaikka
+ **Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\sin\alpha \\ M &= Fd\sin\alpha \\ F &= \dfrac{M}{d\sin\alpha} \end{aligned}$$
+ **Muunnokset:** Momentti on newtonmetreinä ja etäisyys metreinä, joten muunnoksia ei tarvita.
+ **Sijoitus:** $F = \dfrac{50\,\text{Nm}}{0{,}25\,\text{m}\cdot\sin 60^\circ} = \dfrac{50\,\text{Nm}}{0{,}2165\,\text{m}} = 230{,}9\,\text{N}$
+-**Vastaus:** $231\,\text{N} \approx 2{,}3 \cdot 10^{2}\,\text{N}$, kaksi merkitsevää numeroa kuten momentissa $50\,\text{Nm}$ ja pituudessa $0{,}25\,\text{m}$.
++**Vastaus:** vähintään $2{,}4 \cdot 10^{2}\,\text{N}$, kaksi merkitsevää numeroa kuten momentissa $50\,\text{Nm}$ ja pituudessa $0{,}25\,\text{m}$. Raja $231\,\text{N}$ pyöristetään ylöspäin, koska pienempi voima ei käännä venttiiliä.
+ **Järkevyys:** Kohtisuoraan vetäen riittäisi $50\,\text{Nm} : 0{,}25\,\text{m} = 200\,\text{N}$. Vino veto vaatii enemmän, koska varsi on vain $\sin 60^\circ \approx 0{,}87$ kertaa vivun pituus: $200\,\text{N} : 0{,}87 \approx 230\,\text{N}$, sama kuin $231\,\text{N}$ pyöristysten tarkkuudella.
+ 
+ ## fy5-1-L2-05
+@@ -163,16 +163,16 @@ Lauseke $M d\sin\alpha$ antaisi suuremman voiman pidemmällä avaimella, vaikka
+ **Järkevyys:** Oikea varsi on lyhyempi kuin mitattu, joten oikea momentti on pienempi kuin oppilaan tulos: $21{,}6\,\text{Nm} < 24{,}3\,\text{Nm}$. Tarkistus: $90\,\text{N}\cdot 0{,}240\,\text{m}$ on noin $90\cdot 0{,}24 \approx 22$, ja virheen suuruus on $90\,\text{N}\cdot 0{,}030\,\text{m} = 2{,}7\,\text{Nm}$, sama kuin erotus $24{,}3\,\text{Nm} - 21{,}6\,\text{Nm}$.
+ 
+ ## fy5-1-L3-01
+-**Annettu:** jalan voima $F = 500\,\text{N}$ suoraan alaspäin, polkimen etäisyys akselista $d = 0{,}175\,\text{m}$, kampi $45^\circ$ vaakatason alapuolella
++**Annettu:** jalan voima $F = 500\,\text{N}$ suoraan alaspäin, polkimen etäisyys akselista $d = 0{,}175\,\text{m}$, kampi $30^\circ$ vaakatason alapuolella
+ **Kysytty:** voiman momentti $M$ kammen akselin suhteen yksikössä $\text{Nm}$ sekä asennot, joissa momentti on suurin ja nolla
+ **Periaate:** Kampi kiertyy akselinsa ympäri, joten jalan voiman vääntövaikutuksen kertoo sen momentti $M = Fr$. Voima on pystysuora, joten sen vaikutussuora on polkimen kautta kulkeva pystysuora, ja varsi on polkimen vaakasuora etäisyys akselista.
+ 
+-Se on suurin, kun kampi on vaakasuorassa ($r = d$), ja nolla, kun kampi on pystysuorassa, koska silloin vaikutussuora kulkee akselin kautta. Asennossa $45^\circ$ vaakasuora etäisyys on kulman viereinen kateetti.
+-**Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\cos 45^\circ \\ M &= Fd\cos 45^\circ \end{aligned}$$
++Se on suurin, kun kampi on vaakasuorassa ($r = d$), ja nolla, kun kampi on pystysuorassa, koska silloin vaikutussuora kulkee akselin kautta. Asennossa $30^\circ$ vaakasuora etäisyys on kulman viereinen kateetti.
++**Kaava:** $$\begin{aligned} M &= Fr \\ r &= d\cos 30^\circ \\ M &= Fd\cos 30^\circ \end{aligned}$$
+ **Muunnokset:** Voima on newtoneina ja etäisyys metreinä, joten muunnoksia ei tarvita.
+-**Sijoitus:** $M = 500\,\text{N}\cdot 0{,}175\,\text{m}\cdot\cos 45^\circ = 87{,}5\,\text{Nm}\cdot 0{,}7071 = 61{,}87\,\text{Nm}$
+-**Vastaus:** $61{,}9\,\text{Nm}$, kolme merkitsevää numeroa kuten etäisyydessä $0{,}175\,\text{m}$. Momentti on suurin, $87{,}5\,\text{Nm}$, kun kampi on vaakasuorassa eteenpäin, ja nolla, kun kampi osoittaa suoraan alas tai ylös.
+-**Järkevyys:** Tulos on vaakasuoran kammen momentin $87{,}5\,\text{Nm}$ ja nollan välissä, kuten pitää. Kaavalla $r = d\sin\alpha$ saadaan sama: voiman ja kammen jatkeen välinen kulma on $45^\circ$, ja $\sin 45^\circ = \cos 45^\circ$. Siksi sama pystysuora voima antaa suurimman momentin, kun kampi on edessä vaakasuorassa eli osoittaa ajosuuntaan.
++**Sijoitus:** $M = 500\,\text{N}\cdot 0{,}175\,\text{m}\cdot\cos 30^\circ = 87{,}5\,\text{Nm}\cdot 0{,}8660 = 75{,}78\,\text{Nm}$
++**Vastaus:** $75{,}8\,\text{Nm}$, kolme merkitsevää numeroa kuten etäisyydessä $0{,}175\,\text{m}$. Momentti on suurin, $87{,}5\,\text{Nm}$, kun kampi on vaakasuorassa eteenpäin, ja nolla, kun kampi osoittaa suoraan alas tai ylös.
++**Järkevyys:** Tulos on vaakasuoran kammen momentin $87{,}5\,\text{Nm}$ ja nollan välissä, kuten pitää. Kaavalla $r = d\sin\alpha$ saadaan sama: voiman ja kammen jatkeen välinen kulma on $60^\circ$, ja $\sin 60^\circ = \cos 30^\circ$. Siksi sama pystysuora voima antaa suurimman momentin, kun kampi on edessä vaakasuorassa eli osoittaa ajosuuntaan.
+ 
+ ## fy5-1-L3-02
+ **Annettu:** aikuisen voima $F_1 = 50\,\text{N}$ ja varsi $r_1 = 0{,}40\,\text{m}$, lapsen voima $F_2 = 20\,\text{N}$; molemmat työntävät kohtisuoraan porttia vastaan
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-12/exercises/exercises.json b/fysiikkalabra/content/fi/FY5/fy5-12/exercises/exercises.json
+index 0a2699ff4..52177b010 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY5/fy5-12/exercises/exercises.json
+@@ -349,7 +349,8 @@
+       "text": "Urheilukentällä kaksi samassa vaiheessa olevaa kaiutinta on $3{,}0\\,\\text{m}$:n päässä toisistaan, ja ne soittavat ääntä, jonka taajuus on $340\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nKuulija kävelee pitkää suoraa polkua, joka kulkee kaiuttimien edessä kaiuttimien välisen suoran suuntaisesti, kaukaa vasemmalta kauas oikealle.\n\nKuinka monen hiljaisen kohdan ohi hän kulkee? Perustele, miksi hiljaisia kohtia on vain rajallinen määrä. Oleta, ettei ääni heijastu mistään.",
+       "answer": 6,
+       "unit": "kpl",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy5-12-L3-02",
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-14/exercises/exercises.json b/fysiikkalabra/content/fi/FY5/fy5-14/exercises/exercises.json
+index 33f0be199..a49a7b705 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-14/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY5/fy5-14/exercises/exercises.json
+@@ -34,12 +34,12 @@
+     {
+       "id": "fy5-14-L1-04",
+       "level": 1,
+-      "text": "Syventävä tehtävä. Jäätelöauto ajaa suoraan poispäin kuulijasta nopeudella $15{,}0\\,\\text{m/s}$ ja soittaa melodiaa, jonka yksi sävel on $415\\,\\text{Hz}$. Minkä taajuuden paikallaan oleva kuulija kuulee tästä sävelestä? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+-      "answer": 397,
++      "text": "Syventävä tehtävä. Juna ajaa suoraan poispäin kuulijasta nopeudella $60{,}0\\,\\text{m/s}$ ja antaa äänimerkin, jonka taajuus on $415\\,\\text{Hz}$. Minkä taajuuden paikallaan oleva kuulija kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
++      "answer": 353,
+       "unit": "Hz",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 434.2, "feedback": "Lähde loittonee. Kasvaako vai pieneneekö kuultu taajuus?"}
++        {"value": 503.9, "feedback": "Lähde loittonee. Kasvaako vai pieneneekö kuultu taajuus?"}
+       ]
+     },
+     {
+@@ -216,7 +216,8 @@
+       "text": "Pianonvirittäjä lyö äänirautaa, jonka taajuus on $262\\,\\text{Hz}$, ja soittaa samalla pianon kieltä, joka kuulostaa hieman ääniraudan ääntä matalammalta. Hän laskee $15$ voimakasta hetkeä eli huojahdusta $5{,}0\\,\\text{s}$:ssa. Mikä on kielen taajuus?",
+       "answer": 259,
+       "unit": "Hz",
+-      "tolerance": 0.003
++      "tolerance": 0.003,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L2-02",
+@@ -233,12 +234,12 @@
+     {
+       "id": "fy5-14-L2-03",
+       "level": 2,
+-      "text": "Syventävä tehtävä. Autoilija ajaa nopeudella $90{,}0\\,\\text{km/h}$ suoraan kohti risteystä, jossa paikallaan oleva hälytyssireeni soi taajuudella $650\\,\\text{Hz}$. Minkä taajuuden autoilija kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+-      "answer": 698,
++      "text": "Syventävä tehtävä. Junan kuljettaja ajaa nopeudella $180\\,\\text{km/h}$ suoraan kohti asemaa, jossa paikallaan oleva hälytyssireeni soi taajuudella $650\\,\\text{Hz}$. Minkä taajuuden kuljettaja kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
++      "answer": 746,
+       "unit": "Hz",
+       "tolerance": 0.003,
+       "mistakes": [
+-        {"value": 602.2, "feedback": "Autoilija lähestyy sireeniä. Kuuleeko kuulija korkeamman vai matalamman äänen?"}
++        {"value": 554.4, "feedback": "Kuljettaja lähestyy sireeniä. Kuuleeko kuulija korkeamman vai matalamman äänen?"}
+       ]
+     },
+     {
+@@ -247,7 +248,7 @@
+       "text": "Syventävä tehtävä. Kilpa-auton moottori soi varikolla paikallaan taajuudella $425\\,\\text{Hz}$. Kun auto ajaa samalla kierrosluvulla suoraan poispäin katsojasta, joka seisoo radan suoran jatkeella, katsoja kuulee taajuuden $398\\,\\text{Hz}$. Kuinka suuri on auton nopeus? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+       "answer": 23,
+       "unit": "m/s",
+-      "tolerance": 0.03
++      "tolerance": 0.04
+     },
+     {
+       "id": "fy5-14-L2-05",
+@@ -336,11 +337,11 @@
+     {
+       "id": "fy5-14-L2-07",
+       "level": 2,
+-      "text": "Syventävä tehtävä. Opiskelija ratkaisee tehtävän: auto ajaa nopeudella $30{,}0\\,\\text{m/s}$ suoraan kohti paikallaan olevaa kuulijaa ja soittaa torvea, jonka taajuus on $500\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nOpiskelija käyttää kaavaa $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ ja saa kuulluksi taajuudeksi $544\\,\\text{Hz}$.\n\nMikä virhe opiskelijan ratkaisussa on? Laske oikea kuultu taajuus.",
++      "text": "Syventävä tehtävä. Opiskelija ratkaisee tehtävän: juna ajaa nopeudella $60{,}0\\,\\text{m/s}$ kohti kuulijaa, joka seisoo paikallaan radan vieressä, ja soittaa torvea, jonka taajuus on $500\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nOpiskelija käyttää kaavaa $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ ja saa kuulluksi taajuudeksi $588\\,\\text{Hz}$.\n\nMikä virhe opiskelijan ratkaisussa on? Laske oikea kuultu taajuus.",
+       "kind": [
+         "error"
+       ],
+-      "answer": 548,
++      "answer": 607,
+       "unit": "Hz",
+       "tolerance": 0.002
+     },
+@@ -403,7 +404,8 @@
+       "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa ja kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vastaus on yksikäsitteinen.",
+       "answer": 444,
+       "unit": "Hz",
+-      "tolerance": 0.002
++      "tolerance": 0.002,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L3-03",
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-14/exercises/solutions.md b/fysiikkalabra/content/fi/FY5/fy5-14/exercises/solutions.md
+index 65f005de3..172c1b045 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-14/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY5/fy5-14/exercises/solutions.md
+@@ -29,14 +29,14 @@
+ **Järkevyys:** Sarjan jäsenet ovat $147\,\text{Hz}$, $294\,\text{Hz}$, $441\,\text{Hz}$ ja $588\,\text{Hz}$, joten neljäs jäsen on kahden oktaavin päässä perustaajuudesta: kaksi kaksinkertaistusta antaa nelinkertaisen taajuuden.
+ 
+ ## fy5-14-L1-04
+-**Annettu:** sävelen taajuus $f_0 = 415\,\text{Hz}$, auton nopeus $v_\text{L} = 15{,}0\,\text{m/s}$ poispäin kuulijasta, äänen nopeus $v = 340\,\text{m/s}$
++**Annettu:** äänimerkin taajuus $f_0 = 415\,\text{Hz}$, junan nopeus $v_\text{L} = 60{,}0\,\text{m/s}$ poispäin kuulijasta, äänen nopeus $v = 340\,\text{m/s}$
+ **Kysytty:** kuultu taajuus $f$
+ **Periaate:** Äänilähde liikkuu ja kuulija on paikallaan, joten käytetään liikkuvan lähteen Dopplerin kaavaa. Lähde loittonee, joten aaltorintamat harvenevat sen takana ja kuultu taajuus on pienempi kuin $f_0$: nimittäjään tulee plusmerkki.
+ **Kaava:** $$\begin{aligned} f &= \dfrac{v}{\lambda} \\ \lambda &= (v + v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f &= f_0 \cdot \dfrac{v}{v + v_\text{L}} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: nopeudet ovat yksikössä $\text{m/s}$ ja taajuus hertseinä.
+-**Sijoitus:** $f = 415\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{340\,\text{m/s} + 15{,}0\,\text{m/s}} = 415\,\text{Hz} \cdot \dfrac{340}{355} = 397{,}46\,\text{Hz}$
+-**Vastaus:** $397\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
+-**Järkevyys:** Taajuus laskee, koska lähde loittonee. Auton nopeus on noin $4{,}4\,\%$ äänen nopeudesta, ja taajuus laskee noin $\tfrac{415 - 397}{415} \approx 4{,}3\,\%$, eli muutos on samaa kokoluokkaa kuin nopeuksien suhde.
++**Sijoitus:** $f = 415\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{340\,\text{m/s} + 60{,}0\,\text{m/s}} = 415\,\text{Hz} \cdot \dfrac{340}{400} = 352{,}75\,\text{Hz}$
++**Vastaus:** $353\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
++**Järkevyys:** Taajuus laskee, koska lähde loittonee. Junan nopeus on noin $18\,\%$ äänen nopeudesta, ja taajuus laskee noin $\tfrac{415 - 353}{415} \approx 15\,\%$, eli muutos on samaa kokoluokkaa kuin nopeuksien suhde.
+ 
+ ## fy5-14-L1-05
+ **Kysytty:** kunkin äänen luokka: infraääni, kuultava ääni tai ultraääni
+@@ -79,14 +79,14 @@ Väite 5 on tosi. Ohitushetkellä taajuus laskee. Loittonevan auton takana aallo
+ **Järkevyys:** Ääni kulkee vedessä $\tfrac{1480}{340} \approx 4{,}4$ kertaa nopeammin kuin ilmassa, ja samalla taajuudella aallonpituus kasvaa samassa suhteessa: $0{,}850\,\text{m} \cdot 4{,}35 \approx 3{,}7\,\text{m}$.
+ 
+ ## fy5-14-L2-03
+-**Annettu:** sireenin taajuus $f_0 = 650\,\text{Hz}$, autoilijan nopeus $v_\text{H} = 90{,}0\,\text{km/h}$ kohti sireeniä, äänen nopeus $v = 340\,\text{m/s}$
+-**Kysytty:** autoilijan kuulema taajuus $f$
+-**Periaate:** Lähde on paikallaan ja kuulija liikkuu, joten aallonpituus ei muutu, mutta autoilija kohtaa aaltorintamat useammin, koska ne lähestyvät häntä nopeudella $v + v_\text{H}$. Käytetään liikkuvan kuulijan Dopplerin kaavaa lähestymisen plusmerkillä.
++**Annettu:** sireenin taajuus $f_0 = 650\,\text{Hz}$, kuljettajan nopeus $v_\text{H} = 180\,\text{km/h}$ kohti sireeniä, äänen nopeus $v = 340\,\text{m/s}$
++**Kysytty:** kuljettajan kuulema taajuus $f$
++**Periaate:** Lähde on paikallaan ja kuulija liikkuu, joten aallonpituus ei muutu, mutta kuljettaja kohtaa aaltorintamat useammin, koska ne lähestyvät häntä nopeudella $v + v_\text{H}$. Käytetään liikkuvan kuulijan Dopplerin kaavaa lähestymisen plusmerkillä.
+ **Kaava:** $$\begin{aligned} v_\text{rel} &= v + v_\text{H} \\ \lambda &= v T_0 = \dfrac{v}{f_0} \\ f &= \dfrac{v_\text{rel}}{\lambda} \\ f &= f_0 \cdot \dfrac{v + v_\text{H}}{v} \end{aligned}$$
+-**Muunnokset:** $v_\text{H} = 90{,}0\,\tfrac{\text{km}}{\text{h}} = 90{,}0 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 25{,}0\,\tfrac{\text{m}}{\text{s}}$
+-**Sijoitus:** $f = 650\,\text{Hz} \cdot \dfrac{340\,\text{m/s} + 25{,}0\,\text{m/s}}{340\,\text{m/s}} = 650\,\text{Hz} \cdot \dfrac{365}{340} = 697{,}79\,\text{Hz}$
+-**Vastaus:** $698\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
+-**Järkevyys:** Taajuus nousee, koska autoilija lähestyy. Nousu on $f_0 \cdot \tfrac{v_\text{H}}{v} = 650\,\text{Hz} \cdot \tfrac{25{,}0}{340} \approx 48\,\text{Hz}$, mikä on noin $7\,\%$ kuten nopeuksien suhde $\tfrac{25}{340}$.
++**Muunnokset:** $v_\text{H} = 180\,\tfrac{\text{km}}{\text{h}} = 180 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 50{,}0\,\tfrac{\text{m}}{\text{s}}$
++**Sijoitus:** $f = 650\,\text{Hz} \cdot \dfrac{340\,\text{m/s} + 50{,}0\,\text{m/s}}{340\,\text{m/s}} = 650\,\text{Hz} \cdot \dfrac{390}{340} = 745{,}59\,\text{Hz}$
++**Vastaus:** $746\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
++**Järkevyys:** Taajuus nousee, koska kuljettaja lähestyy. Nousu on $f_0 \cdot \tfrac{v_\text{H}}{v} = 650\,\text{Hz} \cdot \tfrac{50{,}0}{340} \approx 96\,\text{Hz}$, mikä on noin $15\,\%$ kuten nopeuksien suhde $\tfrac{50}{340}$.
+ 
+ ## fy5-14-L2-04
+ **Annettu:** moottorin taajuus paikallaan $f_0 = 425\,\text{Hz}$, kuultu taajuus auton loitotessa $f = 398\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$
+@@ -170,15 +170,15 @@ Vain parittomat monikerrat ovat toisesta päästä suljetun putken ominaistaajuu
+ **Järkevyys:** Monikerrat $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ ja $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ vastaavat taulukon piikkejä. Pienet erot johtuvat siitä, että FFT lukee taajuudet noin hertsin tarkkuudella. Taajuus $262\,\text{Hz}$ on keski-C:n kohdalla, joka sopii molemmille soittimille.
+ 
+ ## fy5-14-L2-07
+-**Annettu:** auton nopeus $v_\text{L} = 30{,}0\,\text{m/s}$, torven taajuus $f_0 = 500\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$, opiskelijan tulos $544\,\text{Hz}$
++**Annettu:** junan nopeus $v_\text{L} = 60{,}0\,\text{m/s}$, torven taajuus $f_0 = 500\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$, opiskelijan tulos $588\,\text{Hz}$
+ **Kysytty:** opiskelijan virhe ja oikea kuultu taajuus $f$
+-**Periaate:** Opiskelija käytti kaavaa, joka koskee liikkuvaa kuulijaa. Tässä kuulija on paikallaan ja äänilähde eli auto liikkuu, joten pätee liikkuvan lähteen kaava. Lähteen liike lyhentää aallonpituutta lähteen edessä ($\lambda = (v - v_\text{L}) T_0$), kun taas kuulijan liike ei muuta aallonpituutta. Auto lähestyy, joten merkki valitaan niin, että $f > f_0$.
++**Periaate:** Opiskelija käytti kaavaa, joka koskee liikkuvaa kuulijaa. Tässä kuulija on paikallaan ja äänilähde eli juna liikkuu, joten pätee liikkuvan lähteen kaava. Lähteen liike lyhentää aallonpituutta lähteen edessä ($\lambda = (v - v_\text{L}) T_0$), kun taas kuulijan liike ei muuta aallonpituutta. Juna lähestyy, joten merkki valitaan niin, että $f > f_0$.
+ **Kaava:** $$\begin{aligned} f &= \dfrac{v}{\lambda} \\ \lambda &= (v - v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f &= f_0 \cdot \dfrac{v}{v - v_\text{L}} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: nopeudet ovat jo yksikössä m/s.
+ **Sijoitus:**
+-$\begin{aligned} f &= 500\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{(340 - 30{,}0)\,\text{m/s}} \\ &= 500\,\text{Hz} \cdot \dfrac{340}{310{,}0} \\ &= 548{,}4\,\text{Hz} \end{aligned}$
+-**Vastaus:** $548\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Opiskelijan arvo $544\,\text{Hz}$ on noin $4\,\text{Hz}$ liian pieni.
+-**Järkevyys:** Taajuus nousee, koska auto lähestyy: $548\,\text{Hz} > 500\,\text{Hz}$. Pienen nopeuden arvio $f_0 \cdot \tfrac{v_\text{L}}{v} = 500\,\text{Hz} \cdot \tfrac{30{,}0}{340} \approx 44\,\text{Hz}$ on lähellä todellista nousua $48\,\text{Hz}$, ja todellinen nousu on hieman suurempi, koska nimittäjässä on $v - v_\text{L}$.
++$\begin{aligned} f &= 500\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{(340 - 60{,}0)\,\text{m/s}} \\ &= 500\,\text{Hz} \cdot \dfrac{340}{280{,}0} \\ &= 607{,}1\,\text{Hz} \end{aligned}$
++**Vastaus:** $607\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Opiskelijan arvo $588\,\text{Hz}$ on noin $19\,\text{Hz}$ liian pieni.
++**Järkevyys:** Taajuus nousee, koska juna lähestyy: $607\,\text{Hz} > 500\,\text{Hz}$. Pienen nopeuden arvio $f_0 \cdot \tfrac{v_\text{L}}{v} = 500\,\text{Hz} \cdot \tfrac{60{,}0}{340} \approx 88\,\text{Hz}$ on samaa suuruusluokkaa kuin todellinen nousu $107\,\text{Hz}$, ja todellinen nousu on suurempi, koska nimittäjässä on $v - v_\text{L}$.
+ 
+ ## fy5-14-L3-04
+ **Annettu:** anturin taajuus $f_0 = 4{,}00\,\text{MHz} = 4{,}00 \cdot 10^6\,\text{Hz}$, äänen nopeus kudoksessa $v = 1540\,\text{m/s}$, taajuuden muutokset $\Delta f$ taulukossa, veri virtaa suoraan kohti anturia
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-16/exercises/exercises.json b/fysiikkalabra/content/fi/FY5/fy5-16/exercises/exercises.json
+index f026b215d..8c0e70b68 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY5/fy5-16/exercises/exercises.json
+@@ -369,7 +369,7 @@
+       "text": "Varastotyöntekijä on työpäivästään $4{,}0\\,\\text{h}$ lastauslaiturilla, jossa melutaso on $88\\,\\text{dB}$, ja loput $4{,}0\\,\\text{h}$ pakkaamossa, jossa taso on $82\\,\\text{dB}$. Kuinka monta prosenttia hänen päivän annoksensa on ylempää toiminta-arvoa ($8\\,\\text{h}$ tasolla $85\\,\\text{dB}$) vastaavasta annoksesta?",
+       "answer": 125,
+       "unit": "%",
+-      "tolerance": 0.02,
++      "tolerance": 0.04,
+       "mistakes": [
+         {"value": 100, "feedback": "Desibeleistä ei voi ottaa keskiarvoa. Laske kummankin jakson annos erikseen ja yhdistä."}
+       ]
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-9/exercises/exercises.json b/fysiikkalabra/content/fi/FY5/fy5-9/exercises/exercises.json
+index 08fd77452..9c01303ac 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-9/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY5/fy5-9/exercises/exercises.json
+@@ -61,7 +61,7 @@
+   ],
+   "level3": [
+     {"id": "fy5-9-L3-01", "level": 3, "text": "Kappale, jonka massa on $0{,}50\\,\\text{kg}$, värähtelee kitkattomasti jousen varassa. Jousen jousivakio on $200\\,\\text{N/m}$ ja värähtelyn amplitudi $0{,}100\\,\\text{m}$. Kuinka suuri on kappaleen nopeus, kun se on $0{,}0500\\,\\text{m}$:n päässä tasapainoasemasta?", "answer": 1.732051, "unit": "m/s", "tolerance": 0.02, "mistakes": [{"value": 2, "feedback": "Tämä on suurin nopeus, joka saavutetaan tasapainoasemassa. Kappale on muualla."}, {"value": 1, "feedback": "Nopeus ei muutu suoraan verrannollisesti etäisyyteen. Käytä energian säilymistä."}]},
+-    {"id": "fy5-9-L3-02", "level": 3, "text": "Kun $80\\,\\text{kg}$:n matkustaja istuu $1200\\,\\text{kg}$:n autoon, auton kori painuu jousituksen varassa $3{,}0\\,\\text{cm}$ alemmas. Mallinnetaan koko auto matkustajineen yhtenä kappaleena yhden jousen varassa ja jätetään iskunvaimentimet huomiotta. Kuinka suuri on korin pystysuoran värähtelyn jaksonaika, kun auto ajaa kuoppaan matkustaja kyydissään?", "answer": 1.389844, "unit": "s", "tolerance": 0.03, "mistakes": [{"value": 0.3475, "feedback": "Koko kori ja matkustaja värähtelevät. Mikä massa kaavaan kuuluu?"}]},
++    {"id": "fy5-9-L3-02", "level": 3, "text": "Kun kolme matkustajaa, yhteensä $240\\,\\text{kg}$, istuu pieneen $800\\,\\text{kg}$:n autoon, auton kori painuu jousituksen varassa $9{,}5\\,\\text{cm}$ alemmas. Mallinnetaan koko auto matkustajineen yhtenä kappaleena yhden jousen varassa ja jätetään iskunvaimentimet huomiotta. Kuinka suuri on korin pystysuoran värähtelyn jaksonaika, kun auto ajaa kuoppaan matkustajat kyydissään?", "answer": 1.287143, "unit": "s", "tolerance": 0.03, "mistakes": [{"value": 0.6183, "feedback": "Koko kori ja matkustajat värähtelevät. Mikä massa kaavaan kuuluu?"}]},
+     {"id": "fy5-9-L3-03", "level": 3, "text": "Heilurikellon heiluri on $0{,}994\\,\\text{m}$ pitkä, ja kello käy keväällä täsmälleen oikein. Kesän helteellä heilurin tanko pitenee lämpölaajenemisen vuoksi $0{,}50\\,\\text{mm}$. Kello laskee heilahduksia ja olettaa jokaisen jakson yhtä pitkäksi kuin keväällä. Heilahdukset ovat pieniä. Kuinka monta sekuntia kello jätättää vuorokaudessa?", "answer": 21.722188, "unit": "s", "tolerance": 0.03},
+     {"id": "fy5-9-L3-04", "level": 3, "text": "Opiskelija tutkii pystysuorassa jousessa värähtelevää punnusta eri massoilla (esimerkkiaineisto). Taulukossa on punnuksen massa $m$ ja jaksonaika $T$. Värähtely on pientä ja vaimenematonta.\n\nJousen oma massa värähtelee punnuksen mukana, joten mittausten mukaan $T^2 = \\dfrac{4\\pi^2}{k}(m + m_0)$, missä $m_0$ on jousen vaikutusta kuvaava lisämassa.\n\na) Laske $T^2$, piirrä $(m, T^2)$-kuvaaja ja sovita pisteisiin suora. Määritä suoran kulmakertoimesta jousen jousivakio $k$.\n\nb) Määritä lisämassa $m_0$ suoran ja $T^2$-akselin leikkauspisteestä. Kuinka monta prosenttia liian pieneksi jousivakio tulisi, jos se laskettaisiin pelkästään kevyimmän punnuksen mittauksesta kaavalla $T = 2\\pi\\sqrt{m/k}$?\n\nVastaa laatikkoon kohdan a) jousivakio.", "kind": ["data", "graph", "model"], "answer": 25.145489, "unit": "N/m", "tolerance": 0.05, "data": {"caption": "Jaksonaika punnuksen massan funktiona", "columns": ["$m\\,(\\text{kg})$", "$T\\,(\\text{s})$"], "rows": [["0.050", "0.334"], ["0.100", "0.433"], ["0.150", "0.521"], ["0.200", "0.587"], ["0.250", "0.656"], ["0.300", "0.708"]]}},
+     {"id": "fy5-9-L3-05", "level": 3, "text": "Matemaattisen heilurin pituus on $1{,}20\\,\\text{m}$. Kuula nostetaan niin, että lanka on $10{,}0\\,{}^\\circ$ kulmassa pystysuoraan nähden, ja päästetään irti levosta. Kuula käsitellään pistemäisenä, langan massa ja ilmanvastus jätetään huomiotta.\n\na) Kuinka kauan kuulalla kestää kulkea ääriasennosta alimpaan kohtaan?\n\nb) Laske kuulan suurin nopeus energian säilymisen avulla. Kuinka korkealla alimman kohdan yläpuolella kuula on ääriasennossa?\n\nc) Laske sama nopeus mallilla, jossa heiluri on harmoninen värähtelijä, jonka amplitudi on kaarenpituus $A = l\\alpha_0$ ja jousivakiota vastaa $\\tfrac{mg}{l}$. Kuinka monta prosenttia tulokset eroavat ja miksi?\n\nVastaa laatikkoon kohdan b) suurin nopeus.", "kind": ["model", "reasoning"], "answer": 0.598069, "unit": "m/s", "tolerance": 0.02}
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-9/exercises/solutions.md b/fysiikkalabra/content/fi/FY5/fy5-9/exercises/solutions.md
+index 6006ad2fb..9cdfd2cdf 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-9/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY5/fy5-9/exercises/solutions.md
+@@ -105,13 +105,13 @@ $$, joten $v = \sqrt{400\,\tfrac{1}{\text{s}^2} \cdot 0{,}00750\,\text{m}^2} = \
+ **Järkevyys:** Tasapainoasemassa nopeus olisi $A\sqrt{\tfrac{k}{m}} = 0{,}100\,\text{m} \cdot 20\,\tfrac{1}{\text{s}} = 2{,}0\,\text{m/s}$. Puolessa amplitudissa jousessa on vasta neljäsosa energiasta, koska $\left(\tfrac{1}{2}\right)^2 = \tfrac{1}{4}$, joten liike-energiaa on kolme neljäsosaa ja nopeus on $\sqrt{0{,}75} \approx 0{,}87$-kertainen eli $1{,}7\,\text{m/s}$. Nopeus ei siis ole puolet suurimmasta.
+ 
+ ## fy5-9-L3-02
+-**Annettu:** matkustajan massa $m_\text{p} = 80\,\text{kg}$, auton massa $1200\,\text{kg}$, painuma $\Delta x = 3{,}0\,\text{cm}$, $g = 9{,}81\,\text{m/s}^2$; malli: yksi kappale yhden jousen varassa, ei vaimennusta
++**Annettu:** matkustajien yhteismassa $m_\text{p} = 240\,\text{kg}$, auton massa $800\,\text{kg}$, painuma $\Delta x = 9{,}5\,\text{cm}$, $g = 9{,}81\,\text{m/s}^2$; malli: yksi kappale yhden jousen varassa, ei vaimennusta
+ **Kysytty:** korin värähtelyn jaksonaika $T$ yksikössä $\text{s}$
+-**Periaate:** Kaksi ideaa. Ensin jousivakio: kun matkustaja on istunut ja auto on taas levossa, jousen lisävoima on yhtä suuri kuin matkustajan paino, joten $k\Delta x = m_\text{p}g$. Sitten jaksonaika: pystysuorassa värähtelyssä paino siirtää vain tasapainoasemaa, joten jaksonaika on $2\pi\sqrt{\tfrac{m}{k}}$, missä $m$ on koko värähtelevä massa, auto ja matkustaja.
++**Periaate:** Kaksi ideaa. Ensin jousivakio: kun matkustajat ovat istuneet ja auto on taas levossa, jousen lisävoima on yhtä suuri kuin matkustajien paino, joten $k\Delta x = m_\text{p}g$. Sitten jaksonaika: pystysuorassa värähtelyssä paino siirtää vain tasapainoasemaa, joten jaksonaika on $2\pi\sqrt{\tfrac{m}{k}}$, missä $m$ on koko värähtelevä massa, auto ja matkustajat.
+ **Kaava:** $$\begin{aligned} m_\text{p}g &= k\,\Delta x \\ k &= \dfrac{m_\text{p}g}{\Delta x} \\ T &= 2\pi\sqrt{\dfrac{m}{k}} \\ &= 2\pi\sqrt{\dfrac{m\,\Delta x}{m_\text{p}g}} \end{aligned}$$
+-**Muunnokset:** $\Delta x = 3{,}0\,\text{cm} = 3{,}0 \cdot 0{,}01\,\text{m} = 0{,}030\,\text{m}$; värähtelevä massa $m = 1200\,\text{kg} + 80\,\text{kg} = 1280\,\text{kg}$
+-**Sijoitus:** $k = \dfrac{80\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{0{,}030\,\text{m}} = 26\,160\,\text{N/m}$ ja $T = 2\pi\sqrt{\dfrac{1280\,\text{kg}}{26\,160\,\text{N/m}}} = 2\pi\sqrt{0{,}04893\,\text{s}^2} = 2\pi \cdot 0{,}2212\,\text{s} = 1{,}390\,\text{s}$
+-**Vastaus:** $1{,}4\,\text{s}$, kaksi merkitsevää numeroa kuten painumassa $3{,}0\,\text{cm}$.
++**Muunnokset:** $\Delta x = 9{,}5\,\text{cm} = 9{,}5 \cdot 0{,}01\,\text{m} = 0{,}095\,\text{m}$; värähtelevä massa $m = 800\,\text{kg} + 240\,\text{kg} = 1040\,\text{kg}$
++**Sijoitus:** $k = \dfrac{240\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{0{,}095\,\text{m}} = 24\,783\,\text{N/m}$ ja $T = 2\pi\sqrt{\dfrac{1040\,\text{kg}}{24\,783\,\text{N/m}}} = 2\pi\sqrt{0{,}04196\,\text{s}^2} = 2\pi \cdot 0{,}2049\,\text{s} = 1{,}287\,\text{s}$
++**Vastaus:** $1{,}3\,\text{s}$, kaksi merkitsevää numeroa kuten painumassa $9{,}5\,\text{cm}$.
+ **Järkevyys:** Autot keinuvat jousituksellaan noin sekunnin jaksoissa, joten tulos on oikeaa suuruusluokkaa. Todellisuudessa iskunvaimentimet vaimentavat värähtelyn yhteen tai kahteen heilahdukseen, ja jokaisella pyörällä on oma jousensa, joten malli kertoo vain suuruusluokan.
+ 
+ ## fy5-9-L3-03
+diff --git a/fysiikkalabra/lessons/FY5/fy5-1/answers.py b/fysiikkalabra/lessons/FY5/fy5-1/answers.py
+index 4b4c65ff0..4a96715c6 100644
+--- a/fysiikkalabra/lessons/FY5/fy5-1/answers.py
++++ b/fysiikkalabra/lessons/FY5/fy5-1/answers.py
+@@ -17,9 +17,9 @@ a["fy5-1-L1-05"] = 18 / 60                          # arm: r = M / F = 0,30 m
+ a["fy5-1-L2-01"] = 40 * 0.75 * s(35)                # door pulled by a rope at 35° to the door: M = F d sin α = 17,2 Nm
+ a["fy5-1-L2-02"] = 85 * (35 / 100)                  # 35 cm = 0,35 m: M = 29,75 Nm ≈ 30 Nm
+ a["fy5-1-L2-03"] = 30 * 0.50 - 40 * 0.20            # ΣM = 15 Nm − 8,0 Nm = 7,0 Nm (counterclockwise)
+-a["fy5-1-L2-04"] = 50 / (0.25 * s(60))              # valve lever: F = M / (d sin α) = 231 N
++a["fy5-1-L2-04"] = round(50 / (0.25 * s(60)) / 0.979, 1)   # valve lever: F = M / (d sin α) = 230,9 N at least, rounded up to 2,4 · 10² N; key 235,9 so that 230,9…240,9 N is accepted and 230 N is not
+ # Level 3: reasoning
+-a["fy5-1-L3-01"] = 500 * 0.175 * c(45)              # pedal 45° below the horizontal, force straight down: r = d cos 45° → 61,9 Nm
++a["fy5-1-L3-01"] = 500 * 0.175 * c(30)              # pedal 30° below the horizontal, force straight down: r = d cos 30° → 75,8 Nm (sin 30° would give 43,8 Nm)
+ a["fy5-1-L3-02"] = (50 * 0.40) / 20                 # equal moments: r = F₁r₁ / F₂ = 1,0 m
+ a["fy5-1-L3-03"] = 120 * 0.20 + 120 * 0.20          # cross wrench, two opposite hands both turning the same way: ΣM = 48 Nm
+ # Added exercises (the multiple-choice tasks L1-06 and L1-07 have no number)
+diff --git a/fysiikkalabra/lessons/FY5/fy5-14/answers.py b/fysiikkalabra/lessons/FY5/fy5-14/answers.py
+index 94df996b5..d6843d06b 100644
+--- a/fysiikkalabra/lessons/FY5/fy5-14/answers.py
++++ b/fysiikkalabra/lessons/FY5/fy5-14/answers.py
+@@ -10,20 +10,20 @@ a = {}
+ a["fy5-14-L1-01"] = 2 * 86.0 / 0.505                      # echo: v = 2d/t = 172,0 m / 0,505 s = 340,6 m/s -> 341 m/s
+ a["fy5-14-L1-02"] = V / 45.0e3 * 1000                     # bat 45,0 kHz: λ = v/f = 7,556 mm -> 7,56 mm
+ a["fy5-14-L1-03"] = 4 * 147                               # f4 = 4 f1 = 588 Hz
+-a["fy5-14-L1-04"] = 415 * V / (V + 15.0)                  # ice-cream van receding: 415 · 340/355 = 397,5 Hz -> 397 Hz
++a["fy5-14-L1-04"] = 415 * V / (V + 60.0)                  # train receding: 415 · 340/400 = 352,75 Hz -> 353 Hz (listener formula would give 342 Hz)
+ # L1-05 classification (answer in words): 12 Hz infra, 440 Hz audible, 35 kHz ultra, 2,5 MHz ultra
+ a["fy5-14-L1-08"] = 1 / abs(392 - 398)                    # beats: f_h = 6 Hz, T_h = 1/6 s = 0,167 s
+ # L1-06, L1-07 multiple choice (answers in words): pitch = frequency; approaching source: constant f > f0
+ # Level 2: two steps, a conversion or a rearrangement
+ a["fy5-14-L2-01"] = 262 - 15 / 5.0                        # piano: 15 beats in 5,0 s: f_h = 3,0 Hz; the string is lower: 259 Hz
+ a["fy5-14-L2-02"] = 1480 / (V / 0.850)                    # f = 340/0,850 = 400 Hz is kept; in water λ = 1480/400 = 3,70 m
+-a["fy5-14-L2-03"] = 650 * (V + 90.0 / 3.6) / V            # driver 90,0 km/h = 25,0 m/s towards a siren: 697,8 Hz -> 698 Hz
++a["fy5-14-L2-03"] = 650 * (V + 180 / 3.6) / V            # train driver 180 km/h = 50,0 m/s towards a siren: 745,6 Hz -> 746 Hz (source formula would give 762 Hz)
+ a["fy5-14-L2-04"] = V * (425 / 398 - 1)                   # receding source, f0 = 425 Hz, heard 398 Hz: v_s = 23,07 m/s -> 23 m/s
+ _fka = (431 + 429 + 432 + 430) / 4                        # horn approaching: mean 430,5 Hz
+ a["fy5-14-L2-05"] = V * (1 - 392 / _fka)                  # v_s = V (1 - f0/f_ka) = 30,41 m/s -> 30,4 m/s
+ # L2-06 spectrum peaks 262, 524, 785, 1047, 1309 Hz: f1 = 1309/5 = 261,8 Hz -> 262 Hz
+ a["fy5-14-L2-06"] = round(1309 / 5)
+-a["fy5-14-L2-07"] = 500 * V / (V - 30.0)                  # source approaching (not the listener formula): 548,4 Hz -> 548 Hz
++a["fy5-14-L2-07"] = 500 * V / (V - 60.0)                  # source approaching (not the listener formula, 588 Hz): 607,1 Hz -> 607 Hz
+ # Level 3: reasoning or an unfamiliar context
+ # L3-01 siren 476 Hz approaching and 404 Hz receding: f1/f2 = (v + v_s)/(v − v_s) -> v_s = v (f1 − f2)/(f1 + f2)
+ a["fy5-14-L3-01"] = V * (476 - 404) / (476 + 404)         # 27,82 m/s -> 28 m/s
+diff --git a/fysiikkalabra/lessons/FY5/fy5-9/answers.py b/fysiikkalabra/lessons/FY5/fy5-9/answers.py
+index 9e279bbd1..6e3ed1399 100644
+--- a/fysiikkalabra/lessons/FY5/fy5-9/answers.py
++++ b/fysiikkalabra/lessons/FY5/fy5-9/answers.py
+@@ -21,8 +21,8 @@ a["fy5-9-L2-04"] = 2.00 * math.sqrt(g / g_mars)           # T ∝ 1/√g: T_Mars
+ # Level 3: reasoning, two ideas or an unfamiliar context
+ k31, m31, A31, x31 = 200, 0.50, 0.100, 0.0500
+ a["fy5-9-L3-01"] = math.sqrt(k31 / m31 * (A31 ** 2 - x31 ** 2))   # ½kA² = ½mv² + ½kx² -> v = √(k/m (A² − x²)) = √(400 · 0,0075) = 1,7321 m/s
+-k32 = 80 * g / 0.030                                      # car sinks 3,0 cm under an 80 kg passenger: k = mg/Δx = 26 160 N/m
+-a["fy5-9-L3-02"] = 2 * pi * math.sqrt((1200 + 80) / k32)  # T = 2π√(1280 kg / 26 160 N/m) = 1,3898 s -> 1,4 s
++k32 = 240 * g / 0.095                                     # car sinks 9,5 cm under three passengers, 240 kg: k = mg/Δx = 24 783 N/m
++a["fy5-9-L3-02"] = 2 * pi * math.sqrt((800 + 240) / k32)  # T = 2π√(1040 kg / 24 783 N/m) = 1,2871 s -> 1,3 s (without the passengers 1,13 s)
+ l33, dl33 = 0.994, 0.50e-3                                # clock pendulum 0,994 m lengthens by 0,50 mm in the summer heat
+ ratio = math.sqrt((l33 + dl33) / l33)                     # T'/T = √(l'/l) = 1,0002515
+ a["fy5-9-L3-03"] = 86400 * (1 - 1 / ratio)                # the clock counts 86 400 s / T' swings of T each: it loses 86 400 s (1 − T/T') = 21,73 s -> 22 s

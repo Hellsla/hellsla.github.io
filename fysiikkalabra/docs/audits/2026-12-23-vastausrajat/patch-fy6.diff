@@ -1,0 +1,187 @@
+diff --git a/fysiikkalabra/content/en/FY6/fy6-15/exercises/exercises.json b/fysiikkalabra/content/en/FY6/fy6-15/exercises/exercises.json
+index c9fb2ffec..f1e5c76fb 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-15/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY6/fy6-15/exercises/exercises.json
+@@ -309,8 +309,8 @@
+     {
+       "id": "fy6-15-L3-02",
+       "level": 3,
+-      "text": "A person touches the frame of a faulty device whose voltage relative to the ground is $230\\,\\text{V}$. The resistance of the body from hand to feet is $1.5\\,\\text{k}\\Omega$, but they wear undamaged, dry rubber-soled shoes, and the resistance of the shoes and the dry floor together is $100\\,\\text{k}\\Omega$. They do not touch anything else earthed at the same time.\n\nHow large a current flows through the body? Answer in milliamperes.",
+-      "answer": 2.26601,
++      "text": "A person touches the frame of a faulty device whose voltage relative to the ground is $230\\,\\text{V}$. The resistance of the body from hand to feet is $1.5\\,\\text{k}\\Omega$, but they wear undamaged, dry rubber-soled shoes, and the resistance of the shoes and the dry floor together is $30\\,\\text{k}\\Omega$. They do not touch anything else earthed at the same time.\n\nHow large a current flows through the body? Answer in milliamperes.",
++      "answer": 7.301587,
+       "unit": "mA",
+       "tolerance": 0.02,
+       "mistakes": [
+diff --git a/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md
+index 712184ed5..8916e7d1a 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md
+@@ -264,13 +264,13 @@ A $25\,\text{A}$ fuse does not cut off a current of $22\,\text{A}$, so the cable
+ The cable therefore heats up much more than it was designed to withstand, and the insulation can melt and catch fire. This is why a fuse must not be replaced with a larger one.
+ 
+ ## fy6-15-L3-02
+-**Given:** voltage $U = 230\,\text{V}$, resistance of the body $R_\text{body} = 1.5\,\text{k}\Omega$, resistance of the shoes and the floor $R_\text{sh} = 100\,\text{k}\Omega$
++**Given:** voltage $U = 230\,\text{V}$, resistance of the body $R_\text{body} = 1.5\,\text{k}\Omega$, resistance of the shoes and the floor $R_\text{sh} = 30\,\text{k}\Omega$
+ **Find:** the current $I$ through the body in milliamperes
+ **Principle:** The current flows through the body, the shoes and the floor one after another, so the resistances are in series and their total resistance is the sum (chapter *Resistors in series and in parallel*). The same current flows through each, and it is obtained from Ohm's law with the total resistance.
+ **Formula:** $$\begin{aligned} U_\text{body} &= R_\text{body}I \\ U_\text{sh} &= R_\text{sh}I \\ U &= U_\text{body} + U_\text{sh} \\ &= (R_\text{body} + R_\text{sh})I \\ I &= \dfrac{U}{R_\text{body} + R_\text{sh}} \end{aligned}$$
+-**Conversions:** $R_\text{body} = 1.5 \cdot 1000\,\Omega = 1500\,\Omega$ and $R_\text{sh} = 100 \cdot 1000\,\Omega = 100\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
+-**Substitution:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 100\,000\,\Omega} = \dfrac{230\,\text{V}}{101\,500\,\Omega} = 0.002266\,\text{A} = 2.3\,\text{mA}$
+-**Answer:** $2.3\,\text{mA}$, two significant figures like the resistance of the body $1.5\,\text{k}\Omega$.
++**Conversions:** $R_\text{body} = 1.5 \cdot 1000\,\Omega = 1500\,\Omega$ and $R_\text{sh} = 30 \cdot 1000\,\Omega = 30\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
++**Substitution:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 30\,000\,\Omega} = \dfrac{230\,\text{V}}{31\,500\,\Omega} = 0.007302\,\text{A} = 7.3\,\text{mA}$
++**Answer:** $7.3\,\text{mA}$, two significant figures like the resistance of the body $1.5\,\text{k}\Omega$.
+ **Reasonableness:** Without shoes the current would be $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, over the limit for the danger of ventricular fibrillation. Shoes and a dry floor reduce the current below the let-go threshold $10\,\text{mA}$, but the current is felt, because it is over the threshold of perception $0.5\,\text{mA}$.
+ 
+ A wet floor, a damaged shoe or touching a tap or an earthed device at the same time would bypass the shoes completely, so shoes are not protection.
+diff --git a/fysiikkalabra/content/en/FY6/fy6-4/exercises/exercises.json b/fysiikkalabra/content/en/FY6/fy6-4/exercises/exercises.json
+index f907e960b..1e2938538 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-4/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY6/fy6-4/exercises/exercises.json
+@@ -355,6 +355,7 @@
+       "answer": 4,
+       "unit": "times",
+       "tolerance": 0.02,
++      "exact": true,
+       "mistakes": [
+         {"value": 0.25, "feedback": "The ratio is the wrong way round. In which connection is the current larger?"}
+       ]
+@@ -411,7 +412,7 @@
+         "reasoning",
+         "model"
+       ],
+-      "text": "Repairing a device requires a resistance of exactly $470\\,\\Omega$, but there is no suitable resistor. In stock there are resistors of the E12 series, one of each: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1.2\\,\\text{k}\\Omega$, $1.5\\,\\text{k}\\Omega$, $2.7\\,\\text{k}\\Omega$ and $5.6\\,\\text{k}\\Omega$ (example data). A series or parallel connection is made of two different resistors.\n\na) Choose two resistors and the way of connecting them that give a total resistance as close to $470\\,\\Omega$ as possible. Justify with calculations why the other connections are worse.\n\nb) Calculate the total resistance of the chosen connection and its deviation from $470\\,\\Omega$ as a percentage of $470\\,\\Omega$.\n\nThe answer box takes the deviation of part b as a percentage.",
++      "text": "Repairing a device requires a resistance of exactly $470\\,\\Omega$, but there is no suitable resistor. In stock there are resistors of the E12 series, one of each: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1.2\\,\\text{k}\\Omega$, $1.5\\,\\text{k}\\Omega$, $2.7\\,\\text{k}\\Omega$ and $5.6\\,\\text{k}\\Omega$ (example data). A series or parallel connection is made of two different resistors.\n\na) Choose two resistors and the way of connecting them that give a total resistance as close to $470\\,\\Omega$ as possible. Justify with calculations why the other connections are worse.\n\nb) Calculate the total resistance of the chosen connection and its deviation from $470\\,\\Omega$ as a percentage of $470\\,\\Omega$.\n\nThe answer box takes the absolute value of the deviation of part b as a percentage.",
+       "answer": 1.32,
+       "unit": "%",
+       "tolerance": 0.05
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
+index 561c730fe..15c9c7b6f 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
+@@ -309,8 +309,8 @@
+     {
+       "id": "fy6-15-L3-02",
+       "level": 3,
+-      "text": "Ihminen koskettaa rikkinäisen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Kehon resistanssi kädestä jalkoihin on $1{,}5\\,\\text{k}\\Omega$. Hänellä on kuitenkin ehjät, kuivat kumipohjaiset kengät, ja kenkien ja kuivan lattian resistanssi on yhteensä $100\\,\\text{k}\\Omega$. Hän ei koske samalla mihinkään muuhun maadoitettuun.\n\nKuinka suuri virta kulkee kehon läpi? Vastaa milliampeereina.",
+-      "answer": 2.26601,
++      "text": "Ihminen koskettaa rikkinäisen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Kehon resistanssi kädestä jalkoihin on $1{,}5\\,\\text{k}\\Omega$. Hänellä on kuitenkin ehjät, kuivat kumipohjaiset kengät, ja kenkien ja kuivan lattian resistanssi on yhteensä $30\\,\\text{k}\\Omega$. Hän ei koske samalla mihinkään muuhun maadoitettuun.\n\nKuinka suuri virta kulkee kehon läpi? Vastaa milliampeereina.",
++      "answer": 7.301587,
+       "unit": "mA",
+       "tolerance": 0.02,
+       "mistakes": [
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md
+index 27050ae58..3e7fb8ff6 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md
+@@ -208,13 +208,13 @@ Rakennuksen kiinteään sähköverkkoon liitettävän laitteiston asentaa sähk
+ **Järkevyys:** Virta on vähän yli kaksinkertainen, joten teho on vähän yli nelinkertainen, sillä $2^2 = 4$. Johto kuumenee siis paljon enemmän kuin mitä sen on suunniteltu kestämään. Eriste voi sulaa ja syttyä palamaan. Tästä syystä sulaketta ei saa vaihtaa suurempaan.
+ 
+ ## fy6-15-L3-02
+-**Annettu:** jännite $U = 230\,\text{V}$, kehon resistanssi $R_\text{keho} = 1{,}5\,\text{k}\Omega$, kenkien ja lattian resistanssi $R_\text{k} = 100\,\text{k}\Omega$
++**Annettu:** jännite $U = 230\,\text{V}$, kehon resistanssi $R_\text{keho} = 1{,}5\,\text{k}\Omega$, kenkien ja lattian resistanssi $R_\text{k} = 30\,\text{k}\Omega$
+ **Kysytty:** kehon läpi kulkeva virta $I$ milliampeereina
+ **Periaate:** Virta kulkee kehon, kenkien ja lattian läpi peräkkäin. Resistanssit ovat siis sarjassa, ja kokonaisresistanssi on niiden summa (luku *Vastusten sarja- ja rinnankytkennät*). Sama virta kulkee jokaisen läpi, ja se saadaan Ohmin laista kokonaisresistanssin avulla.
+ **Kaava:** $$\begin{aligned} U_\text{keho} &= R_\text{keho}I \\ U_\text{k} &= R_\text{k}I \\ U &= U_\text{keho} + U_\text{k} \\ &= (R_\text{keho} + R_\text{k})I \\ I &= \dfrac{U}{R_\text{keho} + R_\text{k}} \end{aligned}$$
+-**Muunnokset:** $R_\text{keho} = 1{,}5 \cdot 1000\,\Omega = 1500\,\Omega$ ja $R_\text{k} = 100 \cdot 1000\,\Omega = 100\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
+-**Sijoitus:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 100\,000\,\Omega} = \dfrac{230\,\text{V}}{101\,500\,\Omega} = 0{,}002266\,\text{A} = 2{,}3\,\text{mA}$
+-**Vastaus:** $2{,}3\,\text{mA}$, kaksi merkitsevää numeroa kuten kehon resistanssissa $1{,}5\,\text{k}\Omega$.
++**Muunnokset:** $R_\text{keho} = 1{,}5 \cdot 1000\,\Omega = 1500\,\Omega$ ja $R_\text{k} = 30 \cdot 1000\,\Omega = 30\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
++**Sijoitus:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 30\,000\,\Omega} = \dfrac{230\,\text{V}}{31\,500\,\Omega} = 0{,}007302\,\text{A} = 7{,}3\,\text{mA}$
++**Vastaus:** $7{,}3\,\text{mA}$, kaksi merkitsevää numeroa kuten kehon resistanssissa $1{,}5\,\text{k}\Omega$.
+ **Järkevyys:** Ilman kenkiä virta olisi $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, joka on yli kammiovärinän vaaran rajan. Kengät ja kuiva lattia pienentävät virran alle irrottamiskynnyksen $10\,\text{mA}$. Virta kuitenkin tuntuu, koska se on yli tuntokynnyksen $0{,}5\,\text{mA}$. Märkä lattia, vahingoittunut kenkä tai samanaikainen kosketus esimerkiksi hanaan tai maadoitettuun laitteeseen ohittaisi kengät kokonaan. Kengät eivät siis ole suoja.
+ 
+ ## fy6-15-L3-03
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
+index 34a58a438..bcccd9655 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
+@@ -355,6 +355,7 @@
+       "answer": 4,
+       "unit": "kertaa",
+       "tolerance": 0.02,
++      "exact": true,
+       "mistakes": [
+         {"value": 0.25, "feedback": "Suhde on väärin päin. Kummassa virta on suurempi?"}
+       ]
+@@ -411,7 +412,7 @@
+         "reasoning",
+         "model"
+       ],
+-      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa. Kokonaisresistanssin pitää olla mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuilla, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi. Laske myös sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeama prosentteina.",
++      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa. Kokonaisresistanssin pitää olla mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuilla, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi. Laske myös sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeama prosentteina ilman etumerkkiä.",
+       "answer": 1.32,
+       "unit": "%",
+       "tolerance": 0.05
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-15/exercises/exercises.json b/fysiikkalabra/content/fi/FY6/fy6-15/exercises/exercises.json
+index 3d3ec9d44..80f698c34 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-15/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY6/fy6-15/exercises/exercises.json
+@@ -309,8 +309,8 @@
+     {
+       "id": "fy6-15-L3-02",
+       "level": 3,
+-      "text": "Ihminen koskettaa vioittuneen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Kehon resistanssi kädestä jalkoihin on $1{,}5\\,\\text{k}\\Omega$, mutta hänellä on ehjät, kuivat kumipohjaiset kengät, ja kenkien ja kuivan lattian resistanssi on yhteensä $100\\,\\text{k}\\Omega$. Hän ei koske samalla mihinkään muuhun maadoitettuun.\n\nKuinka suuri virta kulkee kehon läpi? Vastaa milliampeereina.",
+-      "answer": 2.26601,
++      "text": "Ihminen koskettaa vioittuneen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Kehon resistanssi kädestä jalkoihin on $1{,}5\\,\\text{k}\\Omega$, mutta hänellä on ehjät, kuivat kumipohjaiset kengät, ja kenkien ja kuivan lattian resistanssi on yhteensä $30\\,\\text{k}\\Omega$. Hän ei koske samalla mihinkään muuhun maadoitettuun.\n\nKuinka suuri virta kulkee kehon läpi? Vastaa milliampeereina.",
++      "answer": 7.301587,
+       "unit": "mA",
+       "tolerance": 0.02,
+       "mistakes": [
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-15/exercises/solutions.md b/fysiikkalabra/content/fi/FY6/fy6-15/exercises/solutions.md
+index 820f66933..fdba4f165 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY6/fy6-15/exercises/solutions.md
+@@ -232,13 +232,13 @@ Rakennuksen kiinteään sähköverkkoon liitettävän laitteiston asentaa sähk
+ **Järkevyys:** Virta on vähän yli kaksinkertainen, joten teho on vähän yli nelinkertainen, sillä $2^2 = 4$. Johto kuumenee siis paljon enemmän kuin se on suunniteltu kestämään, ja eriste voi sulaa ja syttyä. Tästä syystä sulaketta ei saa vaihtaa suurempaan.
+ 
+ ## fy6-15-L3-02
+-**Annettu:** jännite $U = 230\,\text{V}$, kehon resistanssi $R_\text{keho} = 1{,}5\,\text{k}\Omega$, kenkien ja lattian resistanssi $R_\text{k} = 100\,\text{k}\Omega$
++**Annettu:** jännite $U = 230\,\text{V}$, kehon resistanssi $R_\text{keho} = 1{,}5\,\text{k}\Omega$, kenkien ja lattian resistanssi $R_\text{k} = 30\,\text{k}\Omega$
+ **Kysytty:** kehon läpi kulkeva virta $I$ milliampeereina
+ **Periaate:** Virta kulkee kehon, kenkien ja lattian läpi peräkkäin, joten resistanssit ovat sarjassa ja niiden kokonaisresistanssi on summa (luku *Vastusten sarja- ja rinnankytkennät*). Sama virta kulkee jokaisen läpi, ja se saadaan Ohmin laista kokonaisresistanssin avulla.
+ **Kaava:** $$\begin{aligned} U_\text{keho} &= R_\text{keho}I \\ U_\text{k} &= R_\text{k}I \\ U &= U_\text{keho} + U_\text{k} \\ &= (R_\text{keho} + R_\text{k})I \\ I &= \dfrac{U}{R_\text{keho} + R_\text{k}} \end{aligned}$$
+-**Muunnokset:** $R_\text{keho} = 1{,}5 \cdot 1000\,\Omega = 1500\,\Omega$ ja $R_\text{k} = 100 \cdot 1000\,\Omega = 100\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
+-**Sijoitus:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 100\,000\,\Omega} = \dfrac{230\,\text{V}}{101\,500\,\Omega} = 0{,}002266\,\text{A} = 2{,}3\,\text{mA}$
+-**Vastaus:** $2{,}3\,\text{mA}$, kaksi merkitsevää numeroa kuten kehon resistanssissa $1{,}5\,\text{k}\Omega$.
++**Muunnokset:** $R_\text{keho} = 1{,}5 \cdot 1000\,\Omega = 1500\,\Omega$ ja $R_\text{k} = 30 \cdot 1000\,\Omega = 30\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
++**Sijoitus:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 30\,000\,\Omega} = \dfrac{230\,\text{V}}{31\,500\,\Omega} = 0{,}007302\,\text{A} = 7{,}3\,\text{mA}$
++**Vastaus:** $7{,}3\,\text{mA}$, kaksi merkitsevää numeroa kuten kehon resistanssissa $1{,}5\,\text{k}\Omega$.
+ **Järkevyys:** Ilman kenkiä virta olisi $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, yli kammiovärinän vaaran rajan. Kengät ja kuiva lattia pienentävät virran alle irrottamiskynnyksen $10\,\text{mA}$, mutta virta tuntuu, koska se on yli tuntokynnyksen $0{,}5\,\text{mA}$. Märkä lattia, vahingoittunut kenkä tai samanaikainen kosketus esimerkiksi hanaan tai maadoitettuun laitteeseen ohittaisi kengät kokonaan, joten kengät eivät ole suoja.
+ 
+ ## fy6-15-L3-03
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json b/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json
+index 9ec01a687..23fd58cb3 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json
+@@ -355,6 +355,7 @@
+       "answer": 4,
+       "unit": "kertaa",
+       "tolerance": 0.02,
++      "exact": true,
+       "mistakes": [
+         {"value": 0.25, "feedback": "Suhde on väärin päin. Kummassa kytkennässä virta on suurempi?"}
+       ]
+@@ -411,7 +412,7 @@
+         "reasoning",
+         "model"
+       ],
+-      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa, jolla kokonaisresistanssi on mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuin, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeama prosentteina.",
++      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa, jolla kokonaisresistanssi on mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuin, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeaman itseisarvo prosentteina.",
+       "answer": 1.32,
+       "unit": "%",
+       "tolerance": 0.05
+diff --git a/fysiikkalabra/lessons/FY6/fy6-15/answers.py b/fysiikkalabra/lessons/FY6/fy6-15/answers.py
+index de0e78f7e..dd8438172 100644
+--- a/fysiikkalabra/lessons/FY6/fy6-15/answers.py
++++ b/fysiikkalabra/lessons/FY6/fy6-15/answers.py
+@@ -23,7 +23,7 @@ a["fy6-15-L2-04"] = 10e-3 * 1.5e3                          # I below 10 mA throu
+ P10 = 0.50 * 10 ** 2                                       # wires 0,50 Ohm at the design current 10 A: 50 W
+ P22 = 0.50 * 22 ** 2                                       # at 22 A behind a 25 A fuse: 242 W
+ a["fy6-15-L3-01"] = P22 / P10                              # (22 : 10)^2 = 4,84 times
+-a["fy6-15-L3-02"] = U / (1.5e3 + 100e3) * 1e3              # body 1,5 kOhm + shoes and floor 100 kOhm in series: 2,27 mA
++a["fy6-15-L3-02"] = U / (1.5e3 + 30e3) * 1e3               # body 1,5 kOhm + shoes and floor 30 kOhm in series: 7,30 mA (without the body 7,67 mA)
+ # figure fy6-15/ex-askel: V(r) = 1200 V·m / r; feet at 2,0 m and 3,0 m read 600 V and 400 V on gridlines
+ U_step = 1200 / 2.0 - 1200 / 3.0                           # step voltage 200 V
+ a["fy6-15-L3-03"] = U_step / 4.0e3 * 1e3                   # foot to foot 4,0 kOhm: I = 200 V : 4,0 kOhm = 50 mA

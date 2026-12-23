@@ -1,0 +1,907 @@
+diff --git a/fysiikkalabra/content/en/FY8/fy8-12/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-12/exercises/exercises.json
+index 806abdc22..f4305ed34 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-12/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-12/exercises/exercises.json
+@@ -397,7 +397,7 @@
+       ],
+       "answer": 12.0,
+       "unit": "mm",
+-      "tolerance": 0.04,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Pulses of a GM counter in $60\\,\\text{s}$ behind the plates",
+         "columns": [
+@@ -443,7 +443,7 @@
+       ],
+       "answer": 3.0,
+       "unit": "kBq",
+-      "tolerance": 0.03,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Pulses of a GM counter in $60\\,\\text{s}$ periods",
+         "columns": [
+diff --git a/fysiikkalabra/content/en/FY8/fy8-15/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-15/exercises/exercises.json
+index 14975c49c..e40c00fa5 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-15/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-15/exercises/exercises.json
+@@ -6,7 +6,8 @@
+       "text": "The baryon $\\Delta^{++}$ is made of three $u$ quarks. Calculate its charge as a multiple of the elementary charge $e$. Quark charges: $u$ ($+\\tfrac{2}{3}e$), $d$ and $s$ ($-\\tfrac{1}{3}e$); the charge of an antiquark is opposite.",
+       "answer": 2,
+       "unit": "e",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-02",
+@@ -15,7 +16,8 @@
+       "text": "The antiproton $\\bar{p}$ is made of the antiquarks $\\bar{u}\\,\\bar{u}\\,\\bar{d}$. Calculate its charge as a multiple of the elementary charge $e$. Quark charges: $u$ ($+\\tfrac{2}{3}e$), $d$ and $s$ ($-\\tfrac{1}{3}e$); the charge of an antiquark is opposite.",
+       "answer": -1,
+       "unit": "e",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-03",
+@@ -23,7 +25,8 @@
+       "text": "The antineutron is made of three antiquarks $\\bar{u}\\,\\bar{d}\\,\\bar{d}$. What is its baryon number $B$?",
+       "answer": -1,
+       "unit": "",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-04",
+@@ -114,7 +117,8 @@
+       ],
+       "answer": 1,
+       "unit": "e",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-09",
+@@ -165,7 +169,8 @@
+       "text": "The figure shows the elementary particles of the standard model as boxes, and the charge of each particle is marked. Each box is one particle, and antiparticles are not counted.\n\na) Read from the figure how many boxes are electrically neutral particles.\n\nb) How many of these neutral particles are leptons?\n\nThe answer box takes the result of part a).",
+       "answer": 7,
+       "unit": "",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     }
+   ],
+   "level2": [
+@@ -219,6 +224,7 @@
+       "answer": 5,
+       "unit": "",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Quark combinations",
+         "columns": [
+@@ -269,6 +275,7 @@
+       "answer": 3,
+       "unit": "",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Reactions",
+         "columns": [
+@@ -381,7 +388,8 @@
+       "text": "Extension task.\n\nAntineutrinos were first observed in 1956 next to a nuclear reactor by the reaction $\\bar{\\nu}_e + p \\to n + X$. Deduce from the conservation of charge, baryon number and lepton number which particle $X$ is. What is the lepton number $L$ of the particle $X$?",
+       "answer": -1,
+       "unit": "",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L3-04",
+diff --git a/fysiikkalabra/content/en/FY8/fy8-16/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-16/exercises/exercises.json
+index 41fad550f..845afe705 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-16/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-16/exercises/exercises.json
+@@ -4,8 +4,8 @@
+       "id": "fy8-16-L1-01",
+       "level": 1,
+       "core": true,
+-      "text": "The wavelength of the blue-green $\\text{H}\\beta$ line of hydrogen in the laboratory is $486.1\\,\\text{nm}$. In the spectrum of a galaxy the same line appears at a wavelength of $492.4\\,\\text{nm}$. What is the redshift $z$ of the galaxy?",
+-      "answer": 0.01296,
++      "text": "The wavelength of the blue-green $\\text{H}\\beta$ line of hydrogen in the laboratory is $486.1\\,\\text{nm}$. In the spectrum of a galaxy the same line appears at a wavelength of $511.0\\,\\text{nm}$. What is the redshift $z$ of the galaxy?",
++      "answer": 0.05122,
+       "unit": "",
+       "tolerance": 0.02
+     },
+@@ -321,7 +321,7 @@
+     {
+       "id": "fy8-16-L3-03",
+       "level": 3,
+-      "text": "The spectrum of a galaxy shows three absorption lines of hydrogen at wavelengths $447.2\\,\\text{nm}$, $500.9\\,\\text{nm}$ and $676.2\\,\\text{nm}$. In the laboratory the wavelengths of the hydrogen lines are $434.0\\,\\text{nm}$, $486.1\\,\\text{nm}$ and $656.3\\,\\text{nm}$.\n\nWork out which line of the galaxy corresponds to which laboratory line, and calculate the distance of the galaxy.\n\nThe Hubble constant is $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ and the speed of light $c = 2.998 \\cdot 10^{5}\\,\\text{km/s}$. Give the answer in megaparsecs.",
++      "text": "The spectrum of a galaxy shows three absorption lines of hydrogen at wavelengths $447.2\\,\\text{nm}$, $500.9\\,\\text{nm}$ and $676.2\\,\\text{nm}$. In the laboratory the wavelengths of the hydrogen lines are $434.0\\,\\text{nm}$, $486.1\\,\\text{nm}$ and $656.3\\,\\text{nm}$.\n\nWork out which line of the galaxy corresponds to which laboratory line, and calculate the distance of the galaxy.\n\nThe Hubble constant is $H_0 = 70.0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ and the speed of light $c = 2.998 \\cdot 10^{5}\\,\\text{km/s}$. Give the answer in megaparsecs.",
+       "answer": 129.9,
+       "unit": "Mpc",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/en/FY8/fy8-16/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-16/exercises/solutions.md
+index 51eae7635..8e7c0b223 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-16/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-16/exercises/solutions.md
+@@ -1,5 +1,5 @@
+ ## fy8-16-L1-01
+-**Given:** wavelength of the $\text{H}\beta$ line in the laboratory $\lambda_0 = 486.1\,\text{nm}$ and in the spectrum of the galaxy $\lambda = 492.4\,\text{nm}$
++**Given:** wavelength of the $\text{H}\beta$ line in the laboratory $\lambda_0 = 486.1\,\text{nm}$ and in the spectrum of the galaxy $\lambda = 511.0\,\text{nm}$
+ 
+ **Asked:** the redshift $z$, a pure number without a unit
+ 
+@@ -9,11 +9,11 @@
+ 
+ **Conversions:** None needed: both wavelengths are in nanometres, and the unit cancels.
+ 
+-**Substitution:** $z = \dfrac{492.4\,\text{nm} - 486.1\,\text{nm}}{486.1\,\text{nm}} = \dfrac{6.3\,\text{nm}}{486.1\,\text{nm}} = 0.01296$
++**Substitution:** $z = \dfrac{511.0\,\text{nm} - 486.1\,\text{nm}}{486.1\,\text{nm}} = \dfrac{24.9\,\text{nm}}{486.1\,\text{nm}} = 0.05122$
+ 
+-**Answer:** $0.013$, two significant figures, as in the wavelength difference $6.3\,\text{nm}$.
++**Answer:** $0.0512$, three significant figures, as in the wavelength difference $24.9\,\text{nm}$.
+ 
+-**Reasonableness:** The line shifted by about $6\,\text{nm}$, a little over one percent of its wavelength, so $z \approx 0.01$ is of the right order of magnitude. The redshift is positive because the line shifted to a longer wavelength.
++**Reasonableness:** The line shifted by about $25\,\text{nm}$, about five percent of its wavelength, so $z \approx 0.05$ is of the right order of magnitude. The redshift is positive because the line shifted to a longer wavelength.
+ 
+ ## fy8-16-L1-02
+ **Given:** redshift $z = 0.0250$, speed of light $c = 2.998 \cdot 10^{5}\,\text{km/s}$
+@@ -257,7 +257,7 @@ $$
+ **Reasonableness:** $Q > 0$, so the reaction releases energy, as it must in fusion to the left of the peak of the binding energy curve. Per nucleon, the energy released is $7.27\,\text{MeV} : 12 \approx 0.6\,\text{MeV}$, which matches the rise of the curve from $7.07\,\text{MeV}$ for helium-4 to $7.68\,\text{MeV}$ for carbon-12.
+ 
+ ## fy8-16-L3-03
+-**Given:** lines of the galaxy $447.2\,\text{nm}$, $500.9\,\text{nm}$ and $676.2\,\text{nm}$; laboratory lines $434.0\,\text{nm}$, $486.1\,\text{nm}$ and $656.3\,\text{nm}$; $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2.998 \cdot 10^{5}\,\text{km/s}$
++**Given:** lines of the galaxy $447.2\,\text{nm}$, $500.9\,\text{nm}$ and $676.2\,\text{nm}$; laboratory lines $434.0\,\text{nm}$, $486.1\,\text{nm}$ and $656.3\,\text{nm}$; $H_0 = 70.0\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2.998 \cdot 10^{5}\,\text{km/s}$
+ 
+ **Asked:** the distance of the galaxy $d$ in megaparsecs
+ 
+@@ -277,9 +277,9 @@ $$
+ 
+ **Conversions:** None needed: the nanometres and the kilometres per second cancel.
+ 
+-**Substitution:** $z = \dfrac{676.2\,\text{nm} - 656.3\,\text{nm}}{656.3\,\text{nm}} = \dfrac{19.9\,\text{nm}}{656.3\,\text{nm}} = 0.030322$, $v = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.030322 = 9090.5\,\text{km/s}$ and $d = \dfrac{9090.5\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129.9\,\text{Mpc}$
++**Substitution:** $z = \dfrac{676.2\,\text{nm} - 656.3\,\text{nm}}{656.3\,\text{nm}} = \dfrac{19.9\,\text{nm}}{656.3\,\text{nm}} = 0.030322$, $v = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.030322 = 9090.5\,\text{km/s}$ and $d = \dfrac{9090.5\,\text{km/s}}{70.0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129.9\,\text{Mpc}$
+ 
+-**Answer:** $1.3 \cdot 10^{2}\,\text{Mpc}$, two significant figures, as in the Hubble constant $70\,\tfrac{\text{km/s}}{\text{Mpc}}$.
++**Answer:** $1.30 \cdot 10^{2}\,\text{Mpc}$, three significant figures, as in the Hubble constant $70.0\,\tfrac{\text{km/s}}{\text{Mpc}}$.
+ 
+ **Reasonableness:** The shifts $13.2\,\text{nm}$, $14.8\,\text{nm}$ and $19.9\,\text{nm}$ are not equal, but each is $3.0\,\%$ of its own wavelength, as it should be in redshift. Estimate: $$
+ \begin{aligned}
+diff --git a/fysiikkalabra/content/en/FY8/fy8-3/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-3/exercises/exercises.json
+index 7c5b295c7..4934effc5 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-3/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-3/exercises/exercises.json
+@@ -205,6 +205,7 @@
+       "answer": 3,
+       "unit": "",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Photons sent to the atom",
+         "columns": [
+@@ -383,7 +384,7 @@
+         "reasoning",
+         "model"
+       ],
+-      "answer": 365,
++      "answer": 372.6,
+       "unit": "THz",
+       "tolerance": 0.02,
+       "data": {
+diff --git a/fysiikkalabra/content/en/FY8/fy8-3/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-3/exercises/solutions.md
+index f59bd5aff..7caa2adc2 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-3/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-3/exercises/solutions.md
+@@ -354,7 +354,7 @@ Ionisation from state $m$ requires the energy $0 - E_m$, and the energy of the p
+ - Final level $m = 3$: $E_\text{u} = -1.5111\,\text{eV} + 0.6610\,\text{eV} = -0.8501\,\text{eV}$, $n_\text{u} = 4.00$, then $n_\text{u} = 5.00$ and $n_\text{u} = 6.00$. The lines are the transitions $4 \to 3$, $5 \to 3$ and $6 \to 3$.
+ 
+ Ionisation from state $3$ requires $1.5111\,\text{eV} = 1.5111 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 2.4209 \cdot 10^{-19}\,\text{J}$ and $f_\text{ion} = \dfrac{2.4209 \cdot 10^{-19}\,\text{J}}{6.626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 3.653 \cdot 10^{14}\,\text{Hz} = 365.3\,\text{THz}$
+-**Answer:** $365\,\text{THz}$, that is $3.65 \cdot 10^{14}\,\text{Hz}$, three significant figures, as in the value $13.6\,\text{eV}$; the uncertainty of the wavelengths, $\pm 1\,\text{nm}$, is less than $0.1\,\%$. The limit corresponds to the wavelength $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, which is near infrared.
++**Answer:** $366\,\text{THz}$, that is $3.66 \cdot 10^{14}\,\text{Hz}$, three significant figures, as in the value $13.6\,\text{eV}$; the uncertainty of the wavelengths, $\pm 1\,\text{nm}$, is less than $0.1\,\%$. The lower limit $365.3\,\text{THz}$ is rounded up so that the energy of the photon is enough. The limit corresponds to the wavelength $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, which is near infrared.
+ **Reasonableness:** The threshold wavelength $821\,\text{nm}$ is shorter than any of the observed lines ($1094$–$1876\,\text{nm}$), as it should be for a series: the shortest possible wavelength of a series corresponds to a transition from an infinitely high level.
+ 
+ The line $4 \to 3$ is the longest of the series and has the smallest energy, $0.661\,\text{eV}$, so this also agrees.
+diff --git a/fysiikkalabra/content/en/FY8/fy8-5/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-5/exercises/exercises.json
+index 3743b5b5c..f658e05dc 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-5/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-5/exercises/exercises.json
+@@ -183,7 +183,7 @@
+       "id": "fy8-5-L2-04",
+       "level": 2,
+       "text": "The electron of a hydrogen atom is in the shell $n = 2$. What is the greatest wavelength at which a photon can still release the electron from the atom? Give the answer in nanometres.",
+-      "answer": 365,
++      "answer": 357.8,
+       "unit": "nm",
+       "tolerance": 0.02,
+       "mistakes": [
+@@ -292,7 +292,8 @@
+       "figure": "fy8-5/nodes",
+       "answer": 10,
+       "unit": "electrons",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-5-L2-09",
+diff --git a/fysiikkalabra/content/en/FY8/fy8-5/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-5/exercises/solutions.md
+index 38c435973..5a833da9b 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-5/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-5/exercises/solutions.md
+@@ -129,7 +129,7 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
+ &= 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}
+ \end{aligned}
+ $$ and then $\lambda_\text{max} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5.4468 \cdot 10^{-19}\,\text{J}} = 3.6470 \cdot 10^{-7}\,\text{m} = 364.70\,\text{nm}$
+-**Answer:** $365\,\text{nm}$, three significant figures like the energy $13.6\,\text{eV}$.
++**Answer:** $364\,\text{nm}$, three significant figures like the energy $13.6\,\text{eV}$. The upper limit $364.7\,\text{nm}$ is rounded down, because the energy of a photon with a longer wavelength is not enough.
+ **Reasonableness:** The energy $3.4\,\text{eV}$ is slightly above the energy of a photon of violet light, so the wavelength is just outside the visible range, in the ultraviolet (UVA). Visible light with a longer wavelength does not release an electron from the shell $n = 2$.
+ 
+ ## fy8-5-L3-01
+diff --git a/fysiikkalabra/content/en/FY8/fy8-6/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-6/exercises/exercises.json
+index e79d4595e..772b4544b 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-6/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-6/exercises/exercises.json
+@@ -146,7 +146,7 @@
+       ],
+       "answer": 1.86,
+       "unit": "V",
+-      "tolerance": 0.03,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Current of a red LED as a function of voltage (sample data)",
+         "columns": [
+diff --git a/fysiikkalabra/content/en/FY8/fy8-7/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-7/exercises/exercises.json
+index 71638cf73..03d5f9a53 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-7/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-7/exercises/exercises.json
+@@ -345,7 +345,7 @@
+       "id": "fy8-7-L3-01",
+       "level": 3,
+       "text": "The rod of a ruby laser has $1.0 \\cdot 10^{19}$ chromium ions, and the laser transition ends in the ground state. The wavelength of the green light of the pump lamp is $550\\,\\text{nm}$, and each absorbed pump photon lifts one ion to the upper laser level.\n\nEstimate how much energy of the pump light the ions must absorb at least for a population inversion to appear. Assume that the ions do not have time to decay during the pumping. Give the answer in joules ($h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$).",
+-      "answer": 1.8,
++      "answer": 1.855,
+       "unit": "J",
+       "tolerance": 0.02,
+       "mistakes": [
+diff --git a/fysiikkalabra/content/en/FY8/fy8-7/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-7/exercises/solutions.md
+index d6cd3d7b1..5dd44213e 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-7/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-7/exercises/solutions.md
+@@ -187,7 +187,7 @@ $$
+ 
+ **Substitution:** $E = \dfrac{1.0 \cdot 10^{19}}{2} \cdot \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 5.0 \cdot 10^{18} \cdot 3.6118 \cdot 10^{-19}\,\text{J} = 1.8059\,\text{J}$
+ 
+-**Answer:** $1.8\,\text{J}$, two significant figures like the number of ions $1.0 \cdot 10^{19}$; the inversion requires slightly more than this.
++**Answer:** at least $1.9\,\text{J}$, two significant figures like the number of ions $1.0 \cdot 10^{19}$. The limit $1.81\,\text{J}$ is rounded up, because a smaller energy is not enough for the inversion.
+ 
+ **Reasonableness:** The estimate is a lower limit: in reality the ions decay already during the pumping and only a small part of the light of a flash lamp is absorbed, so the lamp has to produce much more energy. That is why a three-level ruby laser needs a powerful flash lamp.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-12/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY8/fy8-12/exercises/exercises.json
+index 857710628..ab47c112d 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-12/exercises/exercises.json
+@@ -397,7 +397,7 @@
+       ],
+       "answer": 12.0,
+       "unit": "mm",
+-      "tolerance": 0.04,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "GM-mittarin pulssit $60\\,\\text{s}$:ssa levyjen takana",
+         "columns": [
+@@ -443,7 +443,7 @@
+       ],
+       "answer": 3.0,
+       "unit": "kBq",
+-      "tolerance": 0.03,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "GM-mittarin pulssit $60\\,\\text{s}$:n jaksoissa",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-15/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY8/fy8-15/exercises/exercises.json
+index d9395d535..ff539ca65 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-15/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-15/exercises/exercises.json
+@@ -6,7 +6,8 @@
+       "text": "Baryoni $\\Delta^{++}$ koostuu kolmesta $u$-kvarkista. Laske sen varaus alkeisvarauksen $e$ monikertana. Kvarkkien varaukset: $u$ ($+\\tfrac{2}{3}e$), $d$ ja $s$ ($-\\tfrac{1}{3}e$). Antikvarkin varaus on vastakkainen kuin kvarkin varaus.",
+       "answer": 2,
+       "unit": "e",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-02",
+@@ -15,7 +16,8 @@
+       "text": "Antiprotoni $\\bar{p}$ koostuu antikvarkeista $\\bar{u}\\,\\bar{u}\\,\\bar{d}$. Laske sen varaus alkeisvarauksen $e$ monikertana. Kvarkkien varaukset: $u$ ($+\\tfrac{2}{3}e$), $d$ ja $s$ ($-\\tfrac{1}{3}e$). Antikvarkin varaus on vastakkainen kuin kvarkin varaus.",
+       "answer": -1,
+       "unit": "e",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-03",
+@@ -23,7 +25,8 @@
+       "text": "Antineutroni koostuu kolmesta antikvarkista $\\bar{u}\\,\\bar{d}\\,\\bar{d}$. Mikä on sen baryoniluku $B$?",
+       "answer": -1,
+       "unit": "",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-04",
+@@ -114,7 +117,8 @@
+       ],
+       "answer": 1,
+       "unit": "e",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-09",
+@@ -165,7 +169,8 @@
+       "text": "Kuvassa ovat standardimallin perushiukkaset. Jokainen ruutu on yksi hiukkanen, ja ruudussa on hiukkasen varaus. Antihiukkasia ei lasketa mukaan. Sähköisesti neutraalin hiukkasen varaus on $0$.\n\na) Lue kuvasta, kuinka monta ruutua on neutraaleja hiukkasia.\n\nb) Kuinka moni näistä neutraaleista hiukkasista on leptoni?\n\nVastauslaatikkoon tulee a-kohdan tulos.",
+       "answer": 7,
+       "unit": "",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     }
+   ],
+   "level2": [
+@@ -219,6 +224,7 @@
+       "answer": 5,
+       "unit": "",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Kvarkkiyhdistelmiä",
+         "columns": [
+@@ -269,6 +275,7 @@
+       "answer": 3,
+       "unit": "",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Reaktioita",
+         "columns": [
+@@ -381,7 +388,8 @@
+       "text": "Syventävä tehtävä.\n\nAntineutriinot havaittiin ensimmäisen kerran vuonna 1956 ydinreaktorin vieressä reaktiolla $\\bar{\\nu}_e + p \\to n + X$. Päättele varauksen, baryoniluvun ja leptoniluvun säilymisestä, mikä hiukkanen $X$ on. Mikä on hiukkasen $X$ leptoniluku $L$?",
+       "answer": -1,
+       "unit": "",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L3-04",
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-16/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY8/fy8-16/exercises/exercises.json
+index 51742756b..bf9fed7a5 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-16/exercises/exercises.json
+@@ -4,8 +4,8 @@
+       "id": "fy8-16-L1-01",
+       "level": 1,
+       "core": true,
+-      "text": "Vedyn sinivihreän $\\text{H}\\beta$-viivan aallonpituus laboratoriossa on $486{,}1\\,\\text{nm}$. Erään galaksin spektrissä sama viiva näkyy aallonpituudella $492{,}4\\,\\text{nm}$. Kuinka suuri on galaksin punasiirtymä $z$?",
+-      "answer": 0.01296,
++      "text": "Vedyn sinivihreän $\\text{H}\\beta$-viivan aallonpituus laboratoriossa on $486{,}1\\,\\text{nm}$. Erään galaksin spektrissä sama viiva näkyy aallonpituudella $511{,}0\\,\\text{nm}$. Kuinka suuri on galaksin punasiirtymä $z$?",
++      "answer": 0.05122,
+       "unit": "",
+       "tolerance": 0.02
+     },
+@@ -321,7 +321,7 @@
+     {
+       "id": "fy8-16-L3-03",
+       "level": 3,
+-      "text": "Galaksin spektrissä näkyy vedyn kolme absorptioviivaa aallonpituuksilla $447{,}2\\,\\text{nm}$, $500{,}9\\,\\text{nm}$ ja $676{,}2\\,\\text{nm}$. Laboratoriossa vedyn viivojen aallonpituudet ovat $434{,}0\\,\\text{nm}$, $486{,}1\\,\\text{nm}$ ja $656{,}3\\,\\text{nm}$.\n\nPäättele, mikä galaksin viiva vastaa mitäkin laboratorion viivaa. Laske sitten galaksin etäisyys.\n\nHubblen vakio on $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja valon nopeus $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$. Anna vastaus megaparsekeina.",
++      "text": "Galaksin spektrissä näkyy vedyn kolme absorptioviivaa aallonpituuksilla $447{,}2\\,\\text{nm}$, $500{,}9\\,\\text{nm}$ ja $676{,}2\\,\\text{nm}$. Laboratoriossa vedyn viivojen aallonpituudet ovat $434{,}0\\,\\text{nm}$, $486{,}1\\,\\text{nm}$ ja $656{,}3\\,\\text{nm}$.\n\nPäättele, mikä galaksin viiva vastaa mitäkin laboratorion viivaa. Laske sitten galaksin etäisyys.\n\nHubblen vakio on $H_0 = 70{,}0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja valon nopeus $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$. Anna vastaus megaparsekeina.",
+       "answer": 129.9,
+       "unit": "Mpc",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-16/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY8/fy8-16/exercises/solutions.md
+index 7b6f99cbf..20b1f8375 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-16/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-16/exercises/solutions.md
+@@ -1,5 +1,5 @@
+ ## fy8-16-L1-01
+-**Annettu:** $\text{H}\beta$-viivan aallonpituus laboratoriossa $\lambda_0 = 486{,}1\,\text{nm}$ ja galaksin spektrissä $\lambda = 492{,}4\,\text{nm}$
++**Annettu:** $\text{H}\beta$-viivan aallonpituus laboratoriossa $\lambda_0 = 486{,}1\,\text{nm}$ ja galaksin spektrissä $\lambda = 511{,}0\,\text{nm}$
+ 
+ **Kysytty:** punasiirtymä $z$. Se on pelkkä luku ilman yksikköä.
+ 
+@@ -9,11 +9,11 @@
+ 
+ **Muunnokset:** Niitä ei tarvita. Molemmat aallonpituudet ovat nanometreinä, ja yksikkö supistuu pois.
+ 
+-**Sijoitus:** $z = \dfrac{492{,}4\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{6{,}3\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}01296$
++**Sijoitus:** $z = \dfrac{511{,}0\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{24{,}9\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}05122$
+ 
+-**Vastaus:** $0{,}013$. Vastauksessa on kaksi merkitsevää numeroa, koska aallonpituuksien erotus $6{,}3\,\text{nm}$ on annettu kahdella merkitsevällä numerolla.
++**Vastaus:** $0{,}0512$. Vastauksessa on kolme merkitsevää numeroa, koska aallonpituuksien erotus $24{,}9\,\text{nm}$ on kolme merkitsevää numeroa.
+ 
+-**Järkevyys:** Viiva siirtyi noin $6\,\text{nm}$. Se on hieman yli prosentin aallonpituudesta, joten $z \approx 0{,}01$ on oikeaa suuruusluokkaa. Punasiirtymä on positiivinen, koska viiva siirtyi pidempään aallonpituuteen.
++**Järkevyys:** Viiva siirtyi noin $25\,\text{nm}$. Se on noin viisi prosenttia aallonpituudesta, joten $z \approx 0{,}05$ on oikeaa suuruusluokkaa. Punasiirtymä on positiivinen, koska viiva siirtyi pidempään aallonpituuteen.
+ 
+ ## fy8-16-L1-02
+ **Annettu:** punasiirtymä $z = 0{,}0250$ ja valon nopeus $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
+@@ -255,7 +255,7 @@ $$
+ **Järkevyys:** $Q > 0$, joten reaktio vapauttaa energiaa. Näin pitää olla fuusiossa sidosenergiakäyrän huipun vasemmalla puolella. Nukleonia kohti energiaa vapautuu $7{,}27\,\text{MeV} : 12 \approx 0{,}6\,\text{MeV}$. Se vastaa käyrän nousua helium-4:n arvosta $7{,}07\,\text{MeV}$ hiili-12:n arvoon $7{,}68\,\text{MeV}$.
+ 
+ ## fy8-16-L3-03
+-**Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$, laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$, $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
++**Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$, laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$, $H_0 = 70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
+ 
+ **Kysytty:** galaksin etäisyys $d$ megaparsekeina
+ 
+@@ -275,9 +275,9 @@ $$
+ 
+ **Muunnokset:** Niitä ei tarvita. Nanometrit ja kilometrit sekunnissa supistuvat pois.
+ 
+-**Sijoitus:** $z = \dfrac{676{,}2\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} = \dfrac{19{,}9\,\text{nm}}{656{,}3\,\text{nm}} = 0{,}030322$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}030322 = 9090{,}5\,\text{km/s}$ ja $d = \dfrac{9090{,}5\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129{,}9\,\text{Mpc}$
++**Sijoitus:** $z = \dfrac{676{,}2\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} = \dfrac{19{,}9\,\text{nm}}{656{,}3\,\text{nm}} = 0{,}030322$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}030322 = 9090{,}5\,\text{km/s}$ ja $d = \dfrac{9090{,}5\,\text{km/s}}{70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129{,}9\,\text{Mpc}$
+ 
+-**Vastaus:** $1{,}3 \cdot 10^{2}\,\text{Mpc}$. Vastauksessa on kaksi merkitsevää numeroa, koska Hubblen vakio $70\,\tfrac{\text{km/s}}{\text{Mpc}}$ on annettu kahdella merkitsevällä numerolla.
++**Vastaus:** $1{,}30 \cdot 10^{2}\,\text{Mpc}$. Vastauksessa on kolme merkitsevää numeroa, koska Hubblen vakio $70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$ on annettu kolmella merkitsevällä numerolla.
+ 
+ **Järkevyys:** Siirtymät $13{,}2\,\text{nm}$, $14{,}8\,\text{nm}$ ja $19{,}9\,\text{nm}$ eivät ole yhtä suuria. Kukin niistä on kuitenkin $3{,}0\,\%$ viivan omasta aallonpituudesta, kuten punasiirtymässä pitää olla. Arvio: $$
+ \begin{aligned}
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-3/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY8/fy8-3/exercises/exercises.json
+index df3022d17..3dba3399e 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-3/exercises/exercises.json
+@@ -205,6 +205,7 @@
+       "answer": 3,
+       "unit": "",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Atomiin lähetetyt fotonit",
+         "columns": [
+@@ -383,7 +384,7 @@
+         "reasoning",
+         "model"
+       ],
+-      "answer": 365,
++      "answer": 372.6,
+       "unit": "THz",
+       "tolerance": 0.02,
+       "data": {
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-3/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY8/fy8-3/exercises/solutions.md
+index 4935a29b8..a09fd1e68 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-3/exercises/solutions.md
+@@ -330,7 +330,7 @@ Elektroni voi siirtyä vain tasolta toiselle. Siksi fotonin energia on aina jonk
+ - Päätetaso $m = 3$: $E_\text{y} = -1{,}5111\,\text{eV} + 0{,}6610\,\text{eV} = -0{,}8501\,\text{eV}$, $n_\text{y} = 4{,}00$, sitten $n_\text{y} = 5{,}00$ ja $n_\text{y} = 6{,}00$. Viivat ovat siirtymiä $4 \to 3$, $5 \to 3$ ja $6 \to 3$.
+ 
+ Ionisaatioon tilasta $3$ tarvitaan $1{,}5111\,\text{eV} = 1{,}5111 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 2{,}4209 \cdot 10^{-19}\,\text{J}$ ja $f_\text{ion} = \dfrac{2{,}4209 \cdot 10^{-19}\,\text{J}}{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 3{,}653 \cdot 10^{14}\,\text{Hz} = 365{,}3\,\text{THz}$
+-**Vastaus:** $365\,\text{THz}$ eli $3{,}65 \cdot 10^{14}\,\text{Hz}$. Vastauksessa on kolme merkitsevää numeroa, kuten arvossa $13{,}6\,\text{eV}$. Aallonpituuksien epävarmuus $\pm 1\,\text{nm}$ on alle $0{,}1\,\%$. Rajaa vastaa aallonpituus $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, joka on lähi-infrapunaa.
++**Vastaus:** $366\,\text{THz}$ eli $3{,}66 \cdot 10^{14}\,\text{Hz}$. Vastauksessa on kolme merkitsevää numeroa, kuten arvossa $13{,}6\,\text{eV}$. Aallonpituuksien epävarmuus $\pm 1\,\text{nm}$ on alle $0{,}1\,\%$. Alaraja $365{,}3\,\text{THz}$ pyöristetään ylöspäin, jotta fotonin energia riittää. Rajaa vastaa aallonpituus $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, joka on lähi-infrapunaa.
+ **Järkevyys:** Raja-aallonpituus $821\,\text{nm}$ on lyhyempi kuin mikään havaituista viivoista ($1094$–$1876\,\text{nm}$). Näin sarjassa pitääkin olla: sarjan lyhin mahdollinen aallonpituus vastaa siirtymää äärettömän korkealta tasolta. Viiva $4 \to 3$ on sarjan pisin ja energialtaan pienin, $0{,}661\,\text{eV}$, joten sekin täsmää.
+ 
+ ## fy8-3-L3-05
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-5/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY8/fy8-5/exercises/exercises.json
+index a86ed7415..3d052ee21 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-5/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-5/exercises/exercises.json
+@@ -183,7 +183,7 @@
+       "id": "fy8-5-L2-04",
+       "level": 2,
+       "text": "Vetyatomin elektroni on kuorella $n = 2$. Mikä on suurin aallonpituus, jolla fotoni voi vielä irrottaa elektronin atomista? Anna vastaus nanometreinä.",
+-      "answer": 365,
++      "answer": 357.8,
+       "unit": "nm",
+       "tolerance": 0.02,
+       "mistakes": [
+@@ -292,7 +292,8 @@
+       "figure": "fy8-5/nodes",
+       "answer": 10,
+       "unit": "kpl",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-5-L2-09",
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-5/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY8/fy8-5/exercises/solutions.md
+index 134657aa7..a7d74d7c2 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-5/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-5/exercises/solutions.md
+@@ -129,7 +129,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
+ &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
+ \end{aligned}
+ $$. Sitten $\lambda_\text{max} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5{,}4468 \cdot 10^{-19}\,\text{J}} = 3{,}6470 \cdot 10^{-7}\,\text{m} = 364{,}70\,\text{nm}$
+-**Vastaus:** $365\,\text{nm}$. Vastauksessa on kolme merkitsevää numeroa, koska energiassa $13{,}6\,\text{eV}$ on kolme.
++**Vastaus:** $364\,\text{nm}$. Vastauksessa on kolme merkitsevää numeroa, koska energiassa $13{,}6\,\text{eV}$ on kolme. Yläraja $364{,}7\,\text{nm}$ pyöristetään alaspäin, koska pidempiaaltoisen fotonin energia ei riitä.
+ **Järkevyys:** Energia $3{,}4\,\text{eV}$ on hieman yli violetin valon fotonin energian. Aallonpituus on siis ultraviolettia, juuri näkyvän alueen ulkopuolella. Tätä pidempiaaltoinen näkyvä valo ei irrota elektronia kuorelta $n = 2$.
+ 
+ ## fy8-5-L3-01
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-6/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY8/fy8-6/exercises/exercises.json
+index e585afe99..a2eb9791b 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-6/exercises/exercises.json
+@@ -146,7 +146,7 @@
+       ],
+       "answer": 1.86,
+       "unit": "V",
+-      "tolerance": 0.03,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Punaisen LEDin virta jännitteen funktiona",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-7/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY8/fy8-7/exercises/exercises.json
+index 60949bede..c9667291f 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-7/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-7/exercises/exercises.json
+@@ -345,7 +345,7 @@
+       "id": "fy8-7-L3-01",
+       "level": 3,
+       "text": "Rubiinilaserin sauvassa on $1{,}0 \\cdot 10^{19}$ kromi-ionia. Lasersiirtymä päättyy perustilaan. Pumppauslampun vihreän valon aallonpituus on $550\\,\\text{nm}$. Jokainen absorboitunut pumppausfotoni nostaa yhden ionin ylemmälle lasertasolle.\n\nArvioi, kuinka paljon pumppausvalon energiaa ionien on vähintään absorboitava, jotta populaatioinversio syntyy. Oleta, että ionit eivät ehdi purkautua pumppauksen aikana. Anna vastaus jouleina ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).",
+-      "answer": 1.8,
++      "answer": 1.855,
+       "unit": "J",
+       "tolerance": 0.02,
+       "mistakes": [
+diff --git a/fysiikkalabra/content/fi-easy/FY8/fy8-7/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY8/fy8-7/exercises/solutions.md
+index 6fb7a6d1d..4a4c9125b 100644
+--- a/fysiikkalabra/content/fi-easy/FY8/fy8-7/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY8/fy8-7/exercises/solutions.md
+@@ -181,7 +181,7 @@ E &= \dfrac{N}{2} \cdot \dfrac{hc}{\lambda}
+ $$
+ **Muunnokset:** $\lambda = 550\,\text{nm} = 550 \cdot 10^{-9}\,\text{m}$.
+ **Sijoitus:** $E = \dfrac{1{,}0 \cdot 10^{19}}{2} \cdot \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 5{,}0 \cdot 10^{18} \cdot 3{,}6118 \cdot 10^{-19}\,\text{J} = 1{,}8059\,\text{J}$
+-**Vastaus:** $1{,}8\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa, kuten ionien määrässä $1{,}0 \cdot 10^{19}$. Inversio vaatii hieman tätä enemmän.
++**Vastaus:** vähintään $1{,}9\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa, kuten ionien määrässä $1{,}0 \cdot 10^{19}$. Raja $1{,}81\,\text{J}$ pyöristetään ylöspäin, koska pienempi energia ei riitä inversioon.
+ **Järkevyys:** Tulos on alaraja. Todellisuudessa ionit purkautuvat jo pumppauksen aikana, ja salamalampun valosta absorboituu vain pieni osa. Lampun on siis tuotettava paljon enemmän energiaa. Siksi kolmitasoinen rubiinilaser tarvitsee voimakkaan salamalampun. Yksi pumppausfotoni, $3{,}6 \cdot 10^{-19}\,\text{J}$ eli $2{,}25\,\text{eV}$, on vihreää valoa, kuten pitääkin.
+ 
+ ## fy8-7-L3-02
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-12/exercises/exercises.json b/fysiikkalabra/content/fi/FY8/fy8-12/exercises/exercises.json
+index 713f68b40..38fba5fe6 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY8/fy8-12/exercises/exercises.json
+@@ -397,7 +397,7 @@
+       ],
+       "answer": 12.0,
+       "unit": "mm",
+-      "tolerance": 0.04,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "GM-mittarin pulssit $60\\,\\text{s}$:ssa levyjen takana",
+         "columns": [
+@@ -443,7 +443,7 @@
+       ],
+       "answer": 3.0,
+       "unit": "kBq",
+-      "tolerance": 0.03,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "GM-mittarin pulssit $60\\,\\text{s}$:n jaksoissa",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-15/exercises/exercises.json b/fysiikkalabra/content/fi/FY8/fy8-15/exercises/exercises.json
+index dfd109673..dbb3e3e27 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-15/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY8/fy8-15/exercises/exercises.json
+@@ -6,7 +6,8 @@
+       "text": "Baryoni $\\Delta^{++}$ koostuu kolmesta $u$-kvarkista. Laske sen varaus alkeisvarauksen $e$ monikertana. Kvarkkien varaukset: $u$ ($+\\tfrac{2}{3}e$), $d$ ja $s$ ($-\\tfrac{1}{3}e$); antikvarkin varaus on vastakkainen.",
+       "answer": 2,
+       "unit": "e",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-02",
+@@ -15,7 +16,8 @@
+       "text": "Antiprotoni $\\bar{p}$ koostuu antikvarkeista $\\bar{u}\\,\\bar{u}\\,\\bar{d}$. Laske sen varaus alkeisvarauksen $e$ monikertana. Kvarkkien varaukset: $u$ ($+\\tfrac{2}{3}e$), $d$ ja $s$ ($-\\tfrac{1}{3}e$); antikvarkin varaus on vastakkainen.",
+       "answer": -1,
+       "unit": "e",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-03",
+@@ -23,7 +25,8 @@
+       "text": "Antineutroni koostuu kolmesta antikvarkista $\\bar{u}\\,\\bar{d}\\,\\bar{d}$. Mikä on sen baryoniluku $B$?",
+       "answer": -1,
+       "unit": "",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-04",
+@@ -114,7 +117,8 @@
+       ],
+       "answer": 1,
+       "unit": "e",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L1-09",
+@@ -165,7 +169,8 @@
+       "text": "Kuvassa ovat standardimallin perushiukkaset ruutuina, ja jokaisen hiukkasen varaus on merkitty. Jokainen ruutu on yksi hiukkanen, eikä antihiukkasia lasketa mukaan.\n\na) Lue kuvasta, kuinka monta ruutua on sähköisesti neutraaleja hiukkasia.\n\nb) Kuinka moni näistä neutraaleista hiukkasista on leptoni?\n\nVastauslaatikkoon tulee a-kohdan tulos.",
+       "answer": 7,
+       "unit": "",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     }
+   ],
+   "level2": [
+@@ -219,6 +224,7 @@
+       "answer": 5,
+       "unit": "",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Kvarkkiyhdistelmiä",
+         "columns": [
+@@ -269,6 +275,7 @@
+       "answer": 3,
+       "unit": "",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Reaktioita",
+         "columns": [
+@@ -381,7 +388,8 @@
+       "text": "Syventävä tehtävä.\n\nAntineutriinot havaittiin ensimmäisen kerran vuonna 1956 ydinreaktorin vieressä reaktiolla $\\bar{\\nu}_e + p \\to n + X$. Päättele varauksen, baryoniluvun ja leptoniluvun säilymisestä, mikä hiukkanen $X$ on. Mikä on hiukkasen $X$ leptoniluku $L$?",
+       "answer": -1,
+       "unit": "",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-15-L3-04",
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-16/exercises/exercises.json b/fysiikkalabra/content/fi/FY8/fy8-16/exercises/exercises.json
+index 833088a1c..5f1141fcd 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY8/fy8-16/exercises/exercises.json
+@@ -4,8 +4,8 @@
+       "id": "fy8-16-L1-01",
+       "level": 1,
+       "core": true,
+-      "text": "Vedyn sinivihreän $\\text{H}\\beta$-viivan aallonpituus laboratoriossa on $486{,}1\\,\\text{nm}$. Erään galaksin spektrissä sama viiva näkyy aallonpituudella $492{,}4\\,\\text{nm}$. Kuinka suuri on galaksin punasiirtymä $z$?",
+-      "answer": 0.01296,
++      "text": "Vedyn sinivihreän $\\text{H}\\beta$-viivan aallonpituus laboratoriossa on $486{,}1\\,\\text{nm}$. Erään galaksin spektrissä sama viiva näkyy aallonpituudella $511{,}0\\,\\text{nm}$. Kuinka suuri on galaksin punasiirtymä $z$?",
++      "answer": 0.05122,
+       "unit": "",
+       "tolerance": 0.02
+     },
+@@ -321,7 +321,7 @@
+     {
+       "id": "fy8-16-L3-03",
+       "level": 3,
+-      "text": "Galaksin spektrissä näkyy vedyn kolme absorptioviivaa aallonpituuksilla $447{,}2\\,\\text{nm}$, $500{,}9\\,\\text{nm}$ ja $676{,}2\\,\\text{nm}$. Laboratoriossa vedyn viivojen aallonpituudet ovat $434{,}0\\,\\text{nm}$, $486{,}1\\,\\text{nm}$ ja $656{,}3\\,\\text{nm}$.\n\nPäättele, mikä galaksin viiva vastaa mitäkin laboratorion viivaa, ja laske galaksin etäisyys.\n\nHubblen vakio on $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja valon nopeus $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$. Anna vastaus megaparsekeina.",
++      "text": "Galaksin spektrissä näkyy vedyn kolme absorptioviivaa aallonpituuksilla $447{,}2\\,\\text{nm}$, $500{,}9\\,\\text{nm}$ ja $676{,}2\\,\\text{nm}$. Laboratoriossa vedyn viivojen aallonpituudet ovat $434{,}0\\,\\text{nm}$, $486{,}1\\,\\text{nm}$ ja $656{,}3\\,\\text{nm}$.\n\nPäättele, mikä galaksin viiva vastaa mitäkin laboratorion viivaa, ja laske galaksin etäisyys.\n\nHubblen vakio on $H_0 = 70{,}0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja valon nopeus $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$. Anna vastaus megaparsekeina.",
+       "answer": 129.9,
+       "unit": "Mpc",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-16/exercises/solutions.md b/fysiikkalabra/content/fi/FY8/fy8-16/exercises/solutions.md
+index 60e697fb1..629298fcd 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-16/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY8/fy8-16/exercises/solutions.md
+@@ -1,5 +1,5 @@
+ ## fy8-16-L1-01
+-**Annettu:** $\text{H}\beta$-viivan aallonpituus laboratoriossa $\lambda_0 = 486{,}1\,\text{nm}$ ja galaksin spektrissä $\lambda = 492{,}4\,\text{nm}$
++**Annettu:** $\text{H}\beta$-viivan aallonpituus laboratoriossa $\lambda_0 = 486{,}1\,\text{nm}$ ja galaksin spektrissä $\lambda = 511{,}0\,\text{nm}$
+ 
+ **Kysytty:** punasiirtymä $z$, paljas luku ilman yksikköä
+ 
+@@ -9,11 +9,11 @@
+ 
+ **Muunnokset:** Ei tarvita: molemmat aallonpituudet ovat nanometreinä, ja yksikkö supistuu.
+ 
+-**Sijoitus:** $z = \dfrac{492{,}4\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{6{,}3\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}01296$
++**Sijoitus:** $z = \dfrac{511{,}0\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{24{,}9\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}05122$
+ 
+-**Vastaus:** $0{,}013$, kaksi merkitsevää numeroa kuten aallonpituuksien erotuksessa $6{,}3\,\text{nm}$.
++**Vastaus:** $0{,}0512$, kolme merkitsevää numeroa kuten aallonpituuksien erotuksessa $24{,}9\,\text{nm}$.
+ 
+-**Järkevyys:** Viiva siirtyi noin $6\,\text{nm}$ eli hieman yli prosentin aallonpituudestaan, joten $z \approx 0{,}01$ on oikeaa suuruusluokkaa. Punasiirtymä on positiivinen, koska viiva siirtyi pidempään aallonpituuteen.
++**Järkevyys:** Viiva siirtyi noin $25\,\text{nm}$ eli noin viisi prosenttia aallonpituudestaan, joten $z \approx 0{,}05$ on oikeaa suuruusluokkaa. Punasiirtymä on positiivinen, koska viiva siirtyi pidempään aallonpituuteen.
+ 
+ ## fy8-16-L1-02
+ **Annettu:** punasiirtymä $z = 0{,}0250$, valon nopeus $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
+@@ -255,7 +255,7 @@ $$
+ **Järkevyys:** $Q > 0$, joten reaktio vapauttaa energiaa, kuten fuusiossa sidosenergiakäyrän huipun vasemmalla puolella pitää. Nukleonia kohti energiaa vapautuu $7{,}27\,\text{MeV} : 12 \approx 0{,}6\,\text{MeV}$, mikä vastaa käyrän nousua helium-4:n $7{,}07\,\text{MeV}$:stä hiili-12:n $7{,}68\,\text{MeV}$:iin.
+ 
+ ## fy8-16-L3-03
+-**Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$; laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$; $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
++**Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$; laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$; $H_0 = 70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
+ 
+ **Kysytty:** galaksin etäisyys $d$ megaparsekeina
+ 
+@@ -273,9 +273,9 @@ $$
+ 
+ **Muunnokset:** Ei tarvita: nanometrit ja kilometrit sekunnissa supistuvat.
+ 
+-**Sijoitus:** $z = \dfrac{676{,}2\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} = \dfrac{19{,}9\,\text{nm}}{656{,}3\,\text{nm}} = 0{,}030322$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}030322 = 9090{,}5\,\text{km/s}$ ja $d = \dfrac{9090{,}5\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129{,}9\,\text{Mpc}$
++**Sijoitus:** $z = \dfrac{676{,}2\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} = \dfrac{19{,}9\,\text{nm}}{656{,}3\,\text{nm}} = 0{,}030322$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}030322 = 9090{,}5\,\text{km/s}$ ja $d = \dfrac{9090{,}5\,\text{km/s}}{70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129{,}9\,\text{Mpc}$
+ 
+-**Vastaus:** $1{,}3 \cdot 10^{2}\,\text{Mpc}$, kaksi merkitsevää numeroa kuten Hubblen vakiossa $70\,\tfrac{\text{km/s}}{\text{Mpc}}$.
++**Vastaus:** $1{,}30 \cdot 10^{2}\,\text{Mpc}$, kolme merkitsevää numeroa kuten Hubblen vakiossa $70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$.
+ 
+ **Järkevyys:** Siirtymät $13{,}2\,\text{nm}$, $14{,}8\,\text{nm}$ ja $19{,}9\,\text{nm}$ eivät ole yhtä suuria, mutta kukin on $3{,}0\,\%$ omasta aallonpituudestaan, kuten punasiirtymässä pitää. Arvio: $$
+ \begin{aligned}
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-3/exercises/exercises.json b/fysiikkalabra/content/fi/FY8/fy8-3/exercises/exercises.json
+index 9371e11ae..7d8eae9f2 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY8/fy8-3/exercises/exercises.json
+@@ -205,6 +205,7 @@
+       "answer": 3,
+       "unit": "",
+       "tolerance": 0.02,
++      "exact": true,
+       "data": {
+         "caption": "Atomiin lähetetyt fotonit",
+         "columns": [
+@@ -383,7 +384,7 @@
+         "reasoning",
+         "model"
+       ],
+-      "answer": 365,
++      "answer": 372.6,
+       "unit": "THz",
+       "tolerance": 0.02,
+       "data": {
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-3/exercises/solutions.md b/fysiikkalabra/content/fi/FY8/fy8-3/exercises/solutions.md
+index b623dd077..e20d02da4 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY8/fy8-3/exercises/solutions.md
+@@ -332,7 +332,7 @@ Viivaspektri syntyy, koska atomin energiatasot ovat kvantittuneet: elektroni voi
+ - Päätetaso $m = 3$: $E_\text{y} = -1{,}5111\,\text{eV} + 0{,}6610\,\text{eV} = -0{,}8501\,\text{eV}$, $n_\text{y} = 4{,}00$, sitten $n_\text{y} = 5{,}00$ ja $n_\text{y} = 6{,}00$. Viivat ovat siirtymiä $4 \to 3$, $5 \to 3$ ja $6 \to 3$.
+ 
+ Ionisaatioon tilasta $3$ tarvitaan $1{,}5111\,\text{eV} = 1{,}5111 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 2{,}4209 \cdot 10^{-19}\,\text{J}$ ja $f_\text{ion} = \dfrac{2{,}4209 \cdot 10^{-19}\,\text{J}}{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 3{,}653 \cdot 10^{14}\,\text{Hz} = 365{,}3\,\text{THz}$
+-**Vastaus:** $365\,\text{THz}$ eli $3{,}65 \cdot 10^{14}\,\text{Hz}$, kolme merkitsevää numeroa kuten arvossa $13{,}6\,\text{eV}$; aallonpituuksien epävarmuus $\pm 1\,\text{nm}$ on alle $0{,}1\,\%$. Rajaa vastaa aallonpituus $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, joka on lähi-infrapunaa.
++**Vastaus:** $366\,\text{THz}$ eli $3{,}66 \cdot 10^{14}\,\text{Hz}$, kolme merkitsevää numeroa kuten arvossa $13{,}6\,\text{eV}$; aallonpituuksien epävarmuus $\pm 1\,\text{nm}$ on alle $0{,}1\,\%$. Alaraja $365{,}3\,\text{THz}$ pyöristetään ylöspäin, jotta fotonin energia riittää. Rajaa vastaa aallonpituus $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, joka on lähi-infrapunaa.
+ **Järkevyys:** Raja-aallonpituus $821\,\text{nm}$ on lyhyempi kuin mikään havaituista viivoista ($1094$–$1876\,\text{nm}$), kuten sarjan pitää olla: sarjan lyhin mahdollinen aallonpituus vastaa siirtymää äärettömän korkealta tasolta. Viiva $4 \to 3$ on sarjan pisin ja energialtaan pienin, $0{,}661\,\text{eV}$, joten sekin täsmää.
+ 
+ ## fy8-3-L3-05
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-5/exercises/exercises.json b/fysiikkalabra/content/fi/FY8/fy8-5/exercises/exercises.json
+index da958cb60..88d7e671e 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-5/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY8/fy8-5/exercises/exercises.json
+@@ -183,7 +183,7 @@
+       "id": "fy8-5-L2-04",
+       "level": 2,
+       "text": "Vetyatomin elektroni on kuorella $n = 2$. Mikä on suurin aallonpituus, jolla fotoni voi vielä irrottaa elektronin atomista? Anna vastaus nanometreinä.",
+-      "answer": 365,
++      "answer": 357.8,
+       "unit": "nm",
+       "tolerance": 0.02,
+       "mistakes": [
+@@ -292,7 +292,8 @@
+       "figure": "fy8-5/nodes",
+       "answer": 10,
+       "unit": "kpl",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy8-5-L2-09",
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-5/exercises/solutions.md b/fysiikkalabra/content/fi/FY8/fy8-5/exercises/solutions.md
+index 5be5dc01b..df5d0fd5a 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-5/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY8/fy8-5/exercises/solutions.md
+@@ -129,7 +129,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
+ &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
+ \end{aligned}
+ $$ ja sitten $\lambda_\text{max} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5{,}4468 \cdot 10^{-19}\,\text{J}} = 3{,}6470 \cdot 10^{-7}\,\text{m} = 364{,}70\,\text{nm}$
+-**Vastaus:** $365\,\text{nm}$, kolme merkitsevää numeroa kuten energiassa $13{,}6\,\text{eV}$.
++**Vastaus:** $364\,\text{nm}$, kolme merkitsevää numeroa kuten energiassa $13{,}6\,\text{eV}$. Yläraja $364{,}7\,\text{nm}$ pyöristetään alaspäin, koska pidempiaaltoisen fotonin energia ei riitä.
+ **Järkevyys:** Energia $3{,}4\,\text{eV}$ on hieman yli violetin valon fotonin energian, joten aallonpituus on juuri näkyvän alueen ulkopuolella, ultraviolettialueella (UVA). Tätä pidempiaaltoinen näkyvä valo ei irrota elektronia kuorelta $n = 2$.
+ 
+ ## fy8-5-L3-01
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-6/exercises/exercises.json b/fysiikkalabra/content/fi/FY8/fy8-6/exercises/exercises.json
+index 2b88c84cf..03c23cd72 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY8/fy8-6/exercises/exercises.json
+@@ -146,7 +146,7 @@
+       ],
+       "answer": 1.86,
+       "unit": "V",
+-      "tolerance": 0.03,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Punaisen LEDin virta jännitteen funktiona",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-7/exercises/exercises.json b/fysiikkalabra/content/fi/FY8/fy8-7/exercises/exercises.json
+index 9263d4457..96cb60b84 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-7/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY8/fy8-7/exercises/exercises.json
+@@ -345,7 +345,7 @@
+       "id": "fy8-7-L3-01",
+       "level": 3,
+       "text": "Rubiinilaserin sauvassa on $1{,}0 \\cdot 10^{19}$ kromi-ionia, ja lasersiirtymä päättyy perustilaan. Pumppauslampun vihreän valon aallonpituus on $550\\,\\text{nm}$, ja jokainen absorboitunut pumppausfotoni nostaa yhden ionin ylemmälle lasertasolle.\n\nArvioi, kuinka paljon pumppausvalon energiaa ionien on vähintään absorboitava, jotta populaatioinversio syntyy. Oleta, että ionit eivät ehdi purkautua pumppauksen aikana. Anna vastaus jouleina ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).",
+-      "answer": 1.8,
++      "answer": 1.855,
+       "unit": "J",
+       "tolerance": 0.02,
+       "mistakes": [
+diff --git a/fysiikkalabra/content/fi/FY8/fy8-7/exercises/solutions.md b/fysiikkalabra/content/fi/FY8/fy8-7/exercises/solutions.md
+index 9a036f843..51a97cee4 100644
+--- a/fysiikkalabra/content/fi/FY8/fy8-7/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY8/fy8-7/exercises/solutions.md
+@@ -181,7 +181,7 @@ E &= \dfrac{N}{2} \cdot \dfrac{hc}{\lambda}
+ $$
+ **Muunnokset:** $\lambda = 550\,\text{nm} = 550 \cdot 10^{-9}\,\text{m}$.
+ **Sijoitus:** $E = \dfrac{1{,}0 \cdot 10^{19}}{2} \cdot \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 5{,}0 \cdot 10^{18} \cdot 3{,}6118 \cdot 10^{-19}\,\text{J} = 1{,}8059\,\text{J}$
+-**Vastaus:** $1{,}8\,\text{J}$, kaksi merkitsevää numeroa kuten ionien määrässä $1{,}0 \cdot 10^{19}$; inversio vaatii hieman tätä enemmän.
++**Vastaus:** vähintään $1{,}9\,\text{J}$, kaksi merkitsevää numeroa kuten ionien määrässä $1{,}0 \cdot 10^{19}$. Raja $1{,}81\,\text{J}$ pyöristetään ylöspäin, koska pienempi energia ei riitä inversioon.
+ **Järkevyys:** Arvio on alaraja: todellisuudessa ionit purkautuvat jo pumppauksen aikana ja salamalampun valosta vain pieni osa absorboituu, joten lampun on tuotettava paljon enemmän energiaa. Tästä syystä kolmitasoinen rubiinilaser tarvitsee voimakkaan salamalampun. Yksi pumppausfotoni, $3{,}6 \cdot 10^{-19}\,\text{J}$ eli $2{,}25\,\text{eV}$, on vihreää valoa, kuten pitää.
+ 
+ ## fy8-7-L3-02
+diff --git a/fysiikkalabra/lessons/FY8/fy8-16/answers.py b/fysiikkalabra/lessons/FY8/fy8-16/answers.py
+index c723ff011..155eff2c1 100644
+--- a/fysiikkalabra/lessons/FY8/fy8-16/answers.py
++++ b/fysiikkalabra/lessons/FY8/fy8-16/answers.py
+@@ -10,7 +10,7 @@ C_KMS, MPC_KM, YEAR_S = 2.998e5, 3.086e19, 3.156e7
+ H, C, EV = 6.626e-34, 2.998e8, 1.602e-19
+ a = {}
+ # Level 1: one formula, values given
+-a["fy8-16-L1-01"] = (492.4 - 486.1) / 486.1            # Hβ 486,1 -> 492,4 nm: Δλ = 6,3 nm, z = 0,01296 -> 0,013
++a["fy8-16-L1-01"] = (511.0 - 486.1) / 486.1            # Hβ 486,1 -> 511,0 nm: Δλ = 24,9 nm, z = 0,05122 -> 0,0512 (divided by the observed wavelength 0,0487)
+ a["fy8-16-L1-02"] = C_KMS * 0.0250                     # z = 0,0250: v = 7495 km/s -> 7,50 · 10³ km/s
+ a["fy8-16-L1-03"] = 70 * 120                           # d = 120 Mpc: v = 8400 km/s -> 8,4 · 10³ km/s
+ a["fy8-16-L1-04"] = 5250 / 70                          # v = 5250 km/s: d = 75 Mpc
+@@ -27,7 +27,7 @@ n_, p_ = 1, 7                                          # neutrons : protons = 1
+ a["fy8-16-L3-01"] = 100 * (2 * n_) / (n_ + p_)         # helium mass fraction 2/8 = 25 % (n and p masses taken equal)
+ a["fy8-16-L3-02"] = (3 * 4.002603 - 12.000000) * 931.5   # 3 He-4 -> C-12: 0,007809 u, Q = 7,274 MeV
+ z3 = (676.2 - 656.3) / 656.3                           # the longest line is Hα: Δλ = 19,9 nm, z = 0,030322 (Hβ 500,9 and Hγ 447,2 agree)
+-a["fy8-16-L3-03"] = C_KMS * z3 / 70                    # v = 9091 km/s, d = 129,9 Mpc -> 1,3 · 10² Mpc
++a["fy8-16-L3-03"] = C_KMS * z3 / 70.0                  # v = 9091 km/s, d = 129,9 Mpc -> 1,30 · 10² Mpc (H0 = 70,0 has three figures)
+ # Exercise-bank additions (L1-06, L1-08, L2-07 and L2-08 are multiple choice without a number; the others below)
+ # L2-08: z_A = 6,6 / 656,3 = 0,010056, z_B = 14,6 / 486,1 = 0,030035; d_B / d_A = z_B / z_A = 2,99 -> about 3,0
+ a["fy8-16-L1-07"] = 12800 / 185                         # d = 185 Mpc, v = 12 800 km/s: H0 = 69,19 -> 69,2 km/s/Mpc
+diff --git a/fysiikkalabra/lessons/FY8/fy8-3/answers.py b/fysiikkalabra/lessons/FY8/fy8-3/answers.py
+index 11787d4da..bb583c4dd 100644
+--- a/fysiikkalabra/lessons/FY8/fy8-3/answers.py
++++ b/fysiikkalabra/lessons/FY8/fy8-3/answers.py
+@@ -49,7 +49,7 @@ a["fy8-3-L2-07"] = En(5) - En(1)                          # correct 5 -> 1 photo
+ lines = [1876, 1282, 1094]
+ m_ok = [m for m in (1, 2, 3) if all(abs((E1 / -(En(m) + h * c / (l * 1e-9) / e)) ** 0.5 - round((E1 / -(En(m) + h * c / (l * 1e-9) / e)) ** 0.5)) < 0.02 for l in lines)]
+ assert m_ok == [3]
+-a["fy8-3-L3-04"] = -En(3) * e / h / 1e12                   # f = 1,511 eV / h = 3,653e14 Hz = 365,3 THz
++a["fy8-3-L3-04"] = round(-En(3) * e / h / 1e12 / 0.9805, 1)   # f = 1,511 eV / h = 3,653e14 Hz = 365,3 THz at least, rounded up to 366 THz; key 372,6 so that 365,3 THz is accepted and 365 THz is not
+ # L3-05: lines 102,6 / 121,6 / 486,1 / 656,3 / 1875 nm are 3->1, 2->1, 4->2, 3->2, 4->3: excitation to n = 4; source photon E_4 - E_1 = 12,75 eV
+ a["fy8-3-L3-05"] = lam_nm(En(4) - En(1))                   # 97,25 nm -> 97,3 nm
+ def _oom_fy8_3_L2_10():
+diff --git a/fysiikkalabra/lessons/FY8/fy8-5/answers.py b/fysiikkalabra/lessons/FY8/fy8-5/answers.py
+index 0230807a5..9dcf0daae 100644
+--- a/fysiikkalabra/lessons/FY8/fy8-5/answers.py
++++ b/fysiikkalabra/lessons/FY8/fy8-5/answers.py
+@@ -18,7 +18,7 @@ dE = (E(3) - E(1)) * e                                    # 3p -> 1s: 12,089 eV
+ a["fy8-5-L2-01"] = h * c / dE * 1e9                       # lambda = hc / dE = 1,0257e-7 m = 102,6 nm
+ a["fy8-5-L2-02"] = 18 - 2 - 8                             # argon 18 e: shells 1 and 2 full (2 + 8), outermost n = 3 holds 8
+ a["fy8-5-L2-03"] = (0.90 - 0.50) * 2400                   # between the 50 % and 90 % boundaries: 0,40 * 2400 = 960
+-a["fy8-5-L2-04"] = h * c / (-E(2) * e) * 1e9              # ionising from n = 2 needs 3,40 eV = 5,4468e-19 J: lambda_max = 364,7 nm
++a["fy8-5-L2-04"] = round(h * c / (-E(2) * e) * 1e9 / 1.0193, 1)   # ionising from n = 2 needs 3,40 eV = 5,4468e-19 J: lambda_max = 364,7 nm at most, rounded down to 364 nm; key 357,8 so that 364,7 nm is accepted and 365 nm is not
+ # Level 3: reasoning or an unfamiliar context
+ Eph = h * c / 97.3e-9 / e                                 # photon 97,3 nm: 2,0416e-18 J = 12,744 eV
+ n_up = math.sqrt(13.6 / (13.6 - Eph))                     # E_n = -13,6 + 12,744 = -0,856 eV -> n = 3,99 -> shell 4
+diff --git a/fysiikkalabra/lessons/FY8/fy8-7/answers.py b/fysiikkalabra/lessons/FY8/fy8-7/answers.py
+index 4ad48a5cf..f6acfbb11 100644
+--- a/fysiikkalabra/lessons/FY8/fy8-7/answers.py
++++ b/fysiikkalabra/lessons/FY8/fy8-7/answers.py
+@@ -27,7 +27,7 @@ diodes = [(405, 10), (520, 6.0), (650, 5.0), (980, 4.0)]   # (nm, mW)
+ rate = [p * 1e-3 * l * 1e-9 / hc for l, p in diodes]      # N/t = P lambda / hc: 2,039e16; 1,571e16; 1,636e16; 1,973e16 1/s
+ a["fy8-7-L2-06"] = max(rate) / min(rate)                  # 2,0388e16 / 1,5706e16 = 1,298 -> 1,3
+ # Level 3: reasoning or an unfamiliar context
+-a["fy8-7-L3-01"] = 0.5 * 1.0e19 * hc / 550e-9             # just over half of 1,0e19 ions lifted, one 550 nm photon each: 1,806 J -> 1,8 J
++a["fy8-7-L3-01"] = round(0.5 * 1.0e19 * hc / 550e-9 + 0.049, 3)   # just over half of 1,0e19 ions lifted, one 550 nm photon each: 1,806 J at least, rounded up to 1,9 J; key 1,855 so that 1,806…1,9 J is accepted and 1,8 J is not
+ a["fy8-7-L3-02"] = 0.5 * 1.0 * 808e-9 / hc                # 1,0 W of 808 nm: 4,067e18 pump photons/s -> as many 1064 nm, half as many 532 nm: 2,03e18
+ a["fy8-7-L3-03"] = c / (650e-9 * 5.0e9)                   # (hc/lambda) : (hf_q) = c / (lambda f_q) = 9,22e4
+ a["fy8-7-L3-04"] = 100 * (15.0 * 1070e-9 / hc) / (20.0 * 976e-9 / hc)   # 8,0796e19 / 9,8265e19 = 0,8222 -> 82,2 %
