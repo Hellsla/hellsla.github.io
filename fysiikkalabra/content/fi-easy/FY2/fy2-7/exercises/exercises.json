@@ -406,7 +406,7 @@
         },
         {
           "text": "Teho on $0{,}5\\,\\text{kW}$ ja aika $8760\\,\\text{h}$, joten $E = Pt$ antaa kilowattitunteja. Ne muunnetaan jouleiksi kertoimella $3{,}6\\cdot10^{6}\\,\\text{J/kWh}$.",
-          "feedback": "Oikein: $E = Pt$ pätee, kun keskiteho tiedetään. Yksi $1\\,\\text{kWh}$ on energia: sen verran energiaa kuluu, kun teho $1\\,\\text{kW}$ on käytössä yhden tunnin, eli $3{,}6\\cdot10^{6}\\,\\text{J}$.",
+          "feedback": "Oikein: $E = Pt$ pätee, kun keskiteho tiedetään. $1\\,\\text{kWh}$ on energia: sen verran energiaa kuluu, kun teho $1\\,\\text{kW}$ on käytössä yhden tunnin, eli $3{,}6\\cdot10^{6}\\,\\text{J}$.",
           "correct": true
         },
         {

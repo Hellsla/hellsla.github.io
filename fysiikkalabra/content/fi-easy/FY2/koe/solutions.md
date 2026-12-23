@@ -245,12 +245,12 @@ $$
 **Annettu:** kesäkuu $880\,\text{kWh}$, heinäkuu $860\,\text{kWh}$, syyskuu $440\,\text{kWh}$; jokaisen lukeman epävarmuus $\pm 20\,\text{kWh}$
 **Kysytty:** onko kuukausien ero todellinen
 **Periaate:** Ero on todellinen vain, jos se on suurempi kuin lukemien epävarmuus. Kahden lukeman erotuksen epävarmuus on enintään lukemien epävarmuuksien summa.
-**Mallivastaus:** Epävarmuusväli on väli, johon oikea arvo kuuluu. Kesäkuun epävarmuusväli on $860\ldots 900\,\text{kWh}$ ja heinäkuun $840\ldots 880\,\text{kWh}$, ja välit menevät päällekkäin. Ero on
+**Mallivastaus:** Epävarmuusväli on väli, jolla oikea arvo todennäköisesti on. Kesäkuun epävarmuusväli on $860\ldots 900\,\text{kWh}$ ja heinäkuun $840\ldots 880\,\text{kWh}$, ja välit menevät päällekkäin. Ero on
 
 $$
 \begin{aligned}
 \Delta E &= 880\,\text{kWh} - 860\,\text{kWh} \\
-&= 20\,\text{kWh},
+&= 20\,\text{kWh}.
 \end{aligned}
 $$
 
@@ -259,7 +259,7 @@ Erotuksen epävarmuus on enintään $20\,\text{kWh} + 20\,\text{kWh} = 40\,\text
 $$
 \begin{aligned}
 \Delta E &= 880\,\text{kWh} - 440\,\text{kWh} \\
-&= 440\,\text{kWh},
+&= 440\,\text{kWh}.
 \end{aligned}
 $$
 

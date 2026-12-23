@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c445c48d4308dd13
+CONTENT-HASH: dc44dd2074528251
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] solutions.md fy2-s1 d): a one-sentence paragraph about biomass share (as in fi); join it to the one before.
+- [Minor] solutions.md fy2-s1 a) Given — "annual consumption E = 380 GWh" is stated twice (as in fi) — delete the repetition.
 
 ## Checked
-- Round 2, full. Captures exist in fi only (screenshot.py), so I read the en source (solutions.md fy2-s2 e and the s1 blocks, tasks.json) against the fi captures page-390-25, -26, -7, -13 and contact-2/-3. The en s2 e) rows are cut exactly as the fi ones (m_1, m_2 and the coal chain as aligned rows with the result on its own row), so the clipping seen in round 1 cannot recur. Units, decimal point and `\cdot` in order; the source/URL line is plain text and wraps. No figures. The en text was not seen rendered: judged from source. Hash unchanged at the end.
+- Captures made from the built translation preview with a scratchpad copy of screenshot.py (it captures practice pages in fi only).
+- contact-1 to -7 (contact-8 not opened); FY2-sovella-page-390-3 and -10 at full size (materials list; changed solar-park sentence). No figures.
+- The changed sentence reads correctly; no clipping or overflow seen.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish (English) 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

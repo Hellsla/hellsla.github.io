@@ -63,7 +63,7 @@ $$
 &0.11 \cdot 10\,\text{MW} \cdot 8760\,\text{h} \\
 &\approx 9.6\,\text{GWh}
 \end{aligned}
-$$, so $40$ parks produce about $385\,\text{GWh}$ per year. In winter, according to the table, only $4\,\%$ of that comes, about $15\,\text{GWh}$, which corresponds to an average power of $\dfrac{15\,400\,\text{MWh}}{2160\,\text{h}} \approx 7\,\text{MW}$. An evening in January is dark, so the power at the peak is zero. Solar electricity is mostly produced in summer, when consumption is at its lowest.
+$$, so $40$ parks produce about $385\,\text{GWh}$ per year. According to the table, only $4\,\%$ of that, about $15\,\text{GWh}$, is produced in winter, which corresponds to an average power of $\dfrac{15\,400\,\text{MWh}}{2160\,\text{h}} \approx 7\,\text{MW}$. An evening in January is dark, so the power at the peak is zero. Solar electricity is mostly produced in summer, when consumption is at its lowest.
 
 On a calm, frosty evening power could be produced by
 

@@ -12,7 +12,7 @@
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka monta tuulivoimalaa tarvitaan? Voimaloiden pitää tuottaa vuodessa yhtä paljon sähköä kuin kaupunki kuluttaa. Laske sitten kaupungin sähköntuotannon vuotuinen päästö. Koko vuosikulutus tuotetaan kivihiilellä, maakaasulla tai tuulivoimalla. Kuinka monta prosenttia päästö pienenee kummassakin vaihtoehdossa, kun vertaat kivihiileen?",
+          "text": "Kuinka monta tuulivoimalaa tarvitaan? Voimaloiden pitää tuottaa vuodessa yhtä paljon sähköä kuin kaupunki kuluttaa. Laske sitten kaupungin sähköntuotannon vuotuinen päästö. Tee lasku kolmessa eri tapauksessa: koko vuosikulutus tuotetaan joko kivihiilellä, maakaasulla tai tuulivoimalla. Kuinka monta prosenttia päästö pienenee kummassakin vaihtoehdossa, kun vertaat kivihiileen?",
           "answer": [
             {
               "name": "n",
@@ -222,7 +222,7 @@
           "id": "c",
           "kind": "word",
           "points": 4,
-          "text": "Selvitä kummankin lähteen tarkasteluraja. Tarkasteluraja kertoo, mitä asioita luku sisältää. Koskeeko luku vain sähköä vai kaikkea energiaa? Koskevatko päästöt vain sitä aikaa, kun voimala on käytössä? Vai koskevatko ne koko elinkaarta, eli voimalan rakentamisesta sen purkamiseen? Mitä muita oletuksia luvussa on? Kuinka epävarma luku on?",
+          "text": "Selvitä kummankin lähteen tarkasteluraja. Tarkasteluraja kertoo, mitä asioita luku sisältää. Koskeeko luku vain sähköä vai kaikkea energiaa? Koskevatko päästöt vain sitä aikaa, kun voimala on käytössä? Vai koskevatko ne koko elinkaarta, eli koko aikaa voimalan rakentamisesta sen purkamiseen? Mitä muita oletuksia luvussa on? Kuinka epävarma luku on?",
           "criteria": [
             {
               "text": "Kummastakin lähteestä on kerrottu, koskeeko luku sähköä vai kaikkea energiaa. Jos lähde ei kerro sitä, se on todettu.",

@@ -352,7 +352,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "3. Food and fuel",
-      "prompt": "The nutrition label of a chocolate bar gives its energy content as $22\\,\\text{MJ/kg}$, and the heat of combustion of air-dried firewood is $15\\,\\text{MJ/kg}$. Which claim is correct?",
+      "prompt": "From the nutrition label of a chocolate bar, its energy content works out to $22\\,\\text{MJ/kg}$, and the heat of combustion of air-dried firewood is $15\\,\\text{MJ/kg}$. Which claim is correct?",
       "choices": [
         {
           "text": "The unit is the same, but the chocolate figure describes the energy the body gets and the wood figure the energy released in burning.",
@@ -402,7 +402,7 @@
       "title": "5. Explain",
       "optional": true,
       "prompt": "A ten-kilogram sack of wood pellets and a ten-kilogram can of petrol are burnt. Which releases more energy, and how much? Also explain why released energy is not the same as the energy obtained as useful energy.",
-      "model": "The heat of combustion of pellets is about $17\\,\\text{MJ/kg}$ and that of petrol about $43\\,\\text{MJ/kg}$. By the law $E = Hm$, the pellets release $17\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 10\\,\\text{kg} = 170\\,\\text{MJ}$ and the petrol $43\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 10\\,\\text{kg} = 430\\,\\text{MJ}$, so about $2.5$ times as much energy is released from the petrol. Only part of the energy released is transformed into a useful form, because part of the heat leaves with the flue gases and the surroundings in the boiler or the engine. The share that is useful is calculated with efficiency.",
+      "model": "The heat of combustion of pellets is about $17\\,\\text{MJ/kg}$ and that of petrol about $43\\,\\text{MJ/kg}$. By the law $E = Hm$, the pellets release $17\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 10\\,\\text{kg} = 170\\,\\text{MJ}$ and the petrol $43\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 10\\,\\text{kg} = 430\\,\\text{MJ}$, so about $2.5$ times as much energy is released from the petrol. Only part of the energy released is transformed into a useful form, because in a boiler or an engine part of the heat is lost with the flue gases and to the surroundings. The share that is useful is calculated with efficiency.",
       "criteria": [
         "I use the law $E = Hm$ and the mass in kilograms.",
         "I say that more energy is released from petrol because its heat of combustion is greater.",

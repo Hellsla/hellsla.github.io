@@ -168,7 +168,7 @@
     {
       "id": "fy2-5-L2-04",
       "level": 2,
-      "text": "Henkilöauto tarvitsee $100\\,\\text{km}$:n ajamiseen liikkumiseen hyötyenergiaa $48\\,\\text{MJ}$. Moottorin hyötysuhde on $25\\,\\%$. Bensiinin lämpöarvo on $43\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Kuinka monta kilogrammaa bensiiniä kuluu $100\\,\\text{km}$:n matkalla? Anna vastaus kilogrammoina.",
+      "text": "Henkilöauto tarvitsee $100\\,\\text{km}$:n ajamiseen hyötyenergiaa $48\\,\\text{MJ}$. Moottorin hyötysuhde on $25\\,\\%$. Bensiinin lämpöarvo on $43\\,\\tfrac{\\text{MJ}}{\\text{kg}}$. Kuinka monta kilogrammaa bensiiniä kuluu $100\\,\\text{km}$:n matkalla? Anna vastaus kilogrammoina.",
       "answer": 4.5,
       "unit": "kg",
       "tolerance": 0.02
@@ -177,7 +177,7 @@
       "id": "fy2-5-L2-05",
       "level": 2,
       "core": true,
-      "text": "Taulukossa on esimerkkiaineisto polttopuun tehollisesta lämpöarvosta eri kosteuksilla. Tehollinen lämpöarvo on se energia, joka puusta oikeasti saadaan lämmitykseen. Saunan lämmitykseen tarvitaan polttopuusta energiaa $200\\,\\text{MJ}$.\n\nLaske taulukon lämpöarvoilla tarvittava puun massa, kun kosteus on $20\\,\\%$ ja kun se on $40\\,\\%$. Kuinka monta kilogrammaa enemmän kosteaa ($40\\,\\%$) puuta tarvitaan kuin ilmakuivaa ($20\\,\\%$) puuta? Anna vastaus kilogrammoina.",
+      "text": "Taulukossa on esimerkkiaineisto polttopuun tehollisesta lämpöarvosta eri kosteuksilla. Tehollisessa lämpöarvossa ei lasketa mukaan lämpöä, joka vapautuisi, jos savukaasun vesihöyry tiivistyisi vedeksi. Saunan lämmitykseen tarvitaan polttopuusta energiaa $200\\,\\text{MJ}$.\n\nLaske taulukon lämpöarvoilla tarvittava puun massa, kun kosteus on $20\\,\\%$ ja kun se on $40\\,\\%$. Kuinka monta kilogrammaa enemmän kosteaa ($40\\,\\%$) puuta tarvitaan kuin ilmakuivaa ($20\\,\\%$) puuta? Anna vastaus kilogrammoina.",
       "kind": [
         "data",
         "reasoning"

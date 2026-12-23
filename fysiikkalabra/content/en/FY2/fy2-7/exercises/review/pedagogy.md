@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5119e5e8210a619b
-SCOPE: delta added-exercise from e71142d3db2d7718 base 16be6589b711
+CONTENT-HASH: 06f7ceccc42b525e
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- solutions.md:411 (fy2-7-L2-11) — "tens of gigajoules" for about 16 GJ is a stretch — "more than ten gigajoules".
 
 ## Checked
-- The solution labels are now English and match the other solutions (Asked ... Reasonableness); the earlier blocking finding is closed.
-- Numbers: 0.5 kW x 8760 h = 4380 kWh = 1.58e10 J; the distractors land on their powers of ten (1.6e7, 1.3e9, 1.6e11).
-- The reasoning options separate the unit slip, peak against mean power and kWh taken as 3600 J, and each feedback repairs the slip.
-- Level 2 fits (E = Pt, kWh to J, estimate); it repeats no other exercise, and as a model/reasoning task it adds to the mix.
-- The solution is staged with an extremes check and a reasonableness step.
+- "In a day" / "In a week" fix the task sentences (L1-09, L2-09).
+- E_in to E_sent is complete and matches the other fy2-7 solutions; arithmetic unchanged.
+- L2-11: "large flat" in the task and the reasonableness step agrees with the extremes 0.25...0.9 kW (small one-person flat to big family flat).
+- L2-11 feedback states that kWh is an energy, repairing the kW/kWh confusion.
+- L3-04: "roof (top-floor ceiling)" is used in the text, table, part C and the Given line.

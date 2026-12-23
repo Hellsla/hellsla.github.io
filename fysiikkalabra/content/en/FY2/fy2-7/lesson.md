@@ -190,7 +190,7 @@ Many people think that energy disappears in transmission loss. Energy does not d
 
 Another mistake is to take the loss percentage of the energy that arrives. The percentage must be taken of the sent energy: if the loss is $9.0\,\%$ and $245\,\text{MWh}$ arrives, the sent energy is not $245\,\text{MWh} + 0.090 \cdot 245\,\text{MWh}$ but $245\,\text{MWh} : 0.910$.
 
-A third mistake is to think that the loss is subtracted from the percentage as a unit: a loss of $4\,\%$ does not mean $4\,\text{MWh}$ but four hundredths of the sent energy.
+A third mistake is to subtract the loss percentage as if it were an amount of energy: a loss of $4\,\%$ does not mean $4\,\text{MWh}$ but four hundredths of the sent energy.
 
 ## Summary
 

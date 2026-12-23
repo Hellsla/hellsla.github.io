@@ -313,7 +313,7 @@ When the time is halved and the energy stays the same, the power doubles. The po
 ## fy2-3-L3-06
 **Given:** power $P = 2.0\,\text{kW}$ and time $\Delta t = 4\,\text{h}$ (the time is set by the task and exact), market price $h = -5.0\,\text{snt/kWh}$ and comparison price $+15\,\text{snt/kWh}$.
 
-From the article (Yle, 16.8.2023, accessed 16.11.2026): the price can fall below zero if there is more production than consumption; the sales margin of Vaasan sähkö, for example, is $0.41\,\text{snt/kWh}$, and Vaasan sähkö treats a negative hourly price as zero.
+From the article (Yle, 16 August 2023, accessed 16 November 2026): the price can fall below zero if there is more production than consumption; the sales margin of Vaasan sähkö, for example, is $0.41\,\text{snt/kWh}$, and Vaasan sähkö treats a negative hourly price as zero.
 **Find:** a) when the price can be negative; b) the energy $E$ and the cost $C$ in $\text{snt}$; c) the comparison with the price $+15\,\text{snt/kWh}$ and why a negative price is not free electricity; d) the effect of storage and of timing consumption
 **Principle:** An appliance at a steady power uses the energy $E = P\,\Delta t$, and the cost is the energy times the price per unit of energy, $C = h E$. The price is given per kilowatt-hour, so the energy is calculated in kilowatt-hours.
 **Formula:** $E = P\,\Delta t$ and $C = h E$, so $C = h\,P\,\Delta t$.
@@ -330,7 +330,7 @@ $$\begin{aligned} C &= 15\,\text{snt/kWh} \cdot 8.0\,\text{kWh} \\ &= 120\,\text
 
 For Vaasan sähkö the energy part is zero, and the sales margin is:
 
-$$\begin{aligned} C_\text{väl} &= 0.41\,\text{snt/kWh} \cdot 8.0\,\text{kWh} \\ &= 3.28\,\text{snt} \end{aligned}$$
+$$\begin{aligned} C_\text{margin} &= 0.41\,\text{snt/kWh} \cdot 8.0\,\text{kWh} \\ &= 3.28\,\text{snt} \end{aligned}$$
 **Answer:** b) $E = 8.0\,\text{kWh}$ and $C = -40\,\text{snt} = -0.40\,€$, two significant figures as in the power $2.0\,\text{kW}$ and the price $-5.0\,\text{snt/kWh}$; four hours is exact. The minus sign means that the bill gets a credit.
 
 In addition: a) According to the article the exchange price can fall below zero when more electricity is produced than consumed, for example when a lot of electricity is on offer and consumption is small. Then the producer has to pay for the electricity to be taken from the grid.

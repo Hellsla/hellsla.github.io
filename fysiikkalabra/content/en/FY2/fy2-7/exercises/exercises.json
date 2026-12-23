@@ -92,7 +92,7 @@
     {
       "id": "fy2-7-L1-09",
       "level": 1,
-      "text": "A day, $500\\,\\text{kWh}$ of electrical energy is fed into the grid, and $4.0\\,\\%$ of the energy fed in is lost in the grid. Convert the loss to joules: look up the conversion between the kilowatt-hour and the joule in the MAFY table (mafytaulukot.fi). How much energy is lost? Give the answer in megajoules.",
+      "text": "In a day, $500\\,\\text{kWh}$ of electrical energy is fed into the grid, and $4.0\\,\\%$ of the energy fed in is lost in the grid. Convert the loss to joules: look up the conversion between the kilowatt-hour and the joule in the MAFY table (mafytaulukot.fi). How much energy is lost? Give the answer in megajoules.",
       "lookup": "MAFY",
       "answer": 72,
       "unit": "MJ",
@@ -297,7 +297,7 @@
     {
       "id": "fy2-7-L2-09",
       "level": 2,
-      "text": "The figure shows the energy flows of an electricity grid and a district heating network. A week, $250\\,\\text{MWh}$ of energy is fed into each of the two. Read from the figure what share of the energy fed in is lost in each network. How much more energy is lost in the district heating network than in the electricity grid in a week? Give the answer in megawatt-hours.",
+      "text": "The figure shows the energy flows of an electricity grid and a district heating network. In a week, $250\\,\\text{MWh}$ of energy is fed into each of the two. Read from the figure what share of the energy fed in is lost in each network. How much more energy is lost in the district heating network than in the electricity grid in a week? Give the answer in megawatt-hours.",
       "figure": "fy2-7/sankey",
       "answer": 12.5,
       "unit": "MWh",
@@ -406,7 +406,7 @@
         },
         {
           "text": "The power is $0.5\\,\\text{kW}$ and the time $8760\\,\\text{h}$, so $E = Pt$ gives kilowatt-hours. They are converted to joules with the factor $3.6\\cdot10^{6}\\,\\text{J/kWh}$.",
-          "feedback": "Correct: $E = Pt$ holds when the mean power is known, and $1\\,\\text{kWh}$ is the power $1\\,\\text{kW}$ for one hour, $3.6\\cdot10^{6}\\,\\text{J}$.",
+          "feedback": "Correct: $E = Pt$ holds when the mean power is known, and $1\\,\\text{kWh}$ is the energy used at a power of $1\\,\\text{kW}$ in one hour, that is, $3.6\\cdot10^{6}\\,\\text{J}$.",
           "correct": true
         },
         {
@@ -448,7 +448,7 @@
     {
       "id": "fy2-7-L3-04",
       "level": 3,
-      "text": "The table contains an example data set of the average power of the heat losses of a detached house during the heating season, by building part. The house gets its heat from a district heating network whose loss is $9.0\\,\\%$ of the sent energy. Assume that the loss of the network is $9.0\\,\\%$ of the sent energy also after the improvement. The heating season is $5000\\,\\text{h}$. Three improvements are considered: A) insulating the external walls reduces the loss power of the walls by $50\\,\\%$, B) replacing the windows reduces the loss power of the windows by $40\\,\\%$, and C) extra insulation of the upper floor reduces the loss power of the upper floor by $60\\,\\%$.\n\na) Calculate the thermal energy that each improvement saves in the house during the heating season and choose the improvement that saves the most.\n\nb) How much less energy must the heating plant feed into the network during the heating season when the house carries out this improvement? Give your answer in megawatt-hours.\n\nc) Justify your choice in writing, and explain why the saving of the heating plant is greater than the saving of the house.",
+      "text": "The table contains an example data set of the average power of the heat losses of a detached house during the heating season, by building part. The house gets its heat from a district heating network whose loss is $9.0\\,\\%$ of the sent energy. Assume that the loss of the network is $9.0\\,\\%$ of the sent energy also after the improvement. The heating season is $5000\\,\\text{h}$. Three improvements are considered: A) insulating the external walls reduces the loss power of the walls by $50\\,\\%$, B) replacing the windows reduces the loss power of the windows by $40\\,\\%$, and C) extra insulation of the roof (top-floor ceiling) reduces the loss power of the roof by $60\\,\\%$.\n\na) Calculate the thermal energy that each improvement saves in the house during the heating season and choose the improvement that saves the most.\n\nb) How much less energy must the heating plant feed into the network during the heating season when the house carries out this improvement? Give your answer in megawatt-hours.\n\nc) Justify your choice in writing, and explain why the saving of the heating plant is greater than the saving of the house.",
       "kind": [
         "data",
         "reasoning"
@@ -468,7 +468,7 @@
             "2.4"
           ],
           [
-            "upper floor",
+            "roof (top-floor ceiling)",
             "1.5"
           ],
           [

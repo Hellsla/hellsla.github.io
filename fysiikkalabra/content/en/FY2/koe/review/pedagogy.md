@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0adc12bb231bdc39
+CONTENT-HASH: cc34ef8338e96298
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- tasks.json fy2-k7-d — criteria 2 and 3 reward the same idea (how food and electricity are produced); merge them or give the third point to a separate idea.
-- tasks.json fy2-k7-b — the reasonableness criterion "About five bananas" is just the answer; ask for a comparison such as with the daily food energy of about $10\,\text{MJ}$, as in the solution.
-- tasks.json fy2-k2-d — a point is tied to "About $4.3\,\text{kWh}$" although the question asks for no number; give the point for naming heat in the charger, cables and battery.
-- tasks.json fy2-k6 table — write the column heads as times ("03:00", "09:00", "18:00"); "at $3$" reads badly.
+- tasks.json fy2-k7-d — the criteria "whole chain" (2 p) and "production decides emissions" (1 p) reward nearly the same idea; merge them or ask for a separate idea.
+- tasks.json fy2-k7-b — the reasonableness criterion "About five bananas" only repeats the answer; ask for a comparison, as the solution does with about $10\,\text{MJ}$ a day.
+- tasks.json fy2-k2-d — a point is tied to "About $4.3\,\text{kWh}$" although no number is asked; give it for naming the heat in charger, cables and battery.
+- solutions.md fy2-k1 j — the radiation balance model and effective radiation temperature are beyond FY2; use plain wording.
+- tasks.json fy2-k6 table — "at $3$" reads badly as a column head; write "03:00".
 
 ## Checked
-- Structure and points match the guideline: 10 items, four 15 p tasks (choose two), two 20 p tasks (choose one), maximum 70; fits 120 minutes.
-- Chapter spread fy2-1 to fy2-8; distractors are real errors; no demanding part names its formula.
-- Parts rise from accessible to judgement; k6 and k7 differ in kind and end with evaluation.
-- Solutions are staged, principles explained, tolerances accept the rounded answers; common mistakes are realistic.
-- k4 graph, uncertainty and data-reading parts are answerable from the given data.
-- Full exam in the packet read; practice.py check OK. Page captures not opened.
+- Ten choice items with real-error distractors; four 15 p and two 20 p tasks; maximum 70, fits 120 minutes.
+- No demanding part names its formula; k6 and k7 differ in kind and end with evaluation.
+- k7-a model answer and k3-d criterion rewordings are clearer and keep the same physics.
+- Solutions are staged; common mistakes realistic; practice.py check OK; the k4 figure label is in English.

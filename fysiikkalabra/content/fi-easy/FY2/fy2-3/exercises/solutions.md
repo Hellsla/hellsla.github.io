@@ -297,7 +297,7 @@ Kun aika puolittuu ja energia pysyy samana, teho kasvaa kaksinkertaiseksi. Teho 
 **Kaava:** $P = \dfrac{\Delta E}{\Delta t}$, josta $\Delta E = P\,\Delta t$
 **Muunnokset:** $P = 5{,}0 \cdot 735{,}5\,\text{W} = 3677{,}5\,\text{W}$ ja $\Delta t = 30 \cdot 60\,\text{s} = 1800\,\text{s}$. Lopuksi $1\,\text{MJ} = 10^{6}\,\text{J}$.
 **Sijoitus:** $\Delta E = 3677{,}5\,\text{W} \cdot 1800\,\text{s} = 6\,619\,500\,\text{J} \approx 6{,}6\,\text{MJ}$
-**Vastaus:** Moottori tuottaa mekaanista energiaa noin $6{,}6\,\text{MJ}$. Hevosvoiman arvo $735{,}5\,\text{W}$ on MAFY-taulukosta (yksikkömuunnoksia). Eri taulukoiden arvot poikkeavat vähän toisistaan. Vastaus hyväksytään, kun se on noin $\pm 4\,\%$ sisällä.
+**Vastaus:** Moottori tuottaa mekaanista energiaa noin $6{,}6\,\text{MJ}$. Hevosvoiman arvo $735{,}5\,\text{W}$ on MAFY-taulukosta (yksikkömuunnoksia). Eri taulukoiden arvot poikkeavat vähän toisistaan. Vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Tee karkea arvio: $3{,}7\,\text{kW} \cdot 1800\,\text{s} \approx 6{,}7\,\text{MJ}$. Teho on noin $3{,}7\,\text{kW}$. Se on lähes kaksi kertaa vedenkeittimen tehon suuruinen. Puolessa tunnissa energiaa muuntuu noin $1{,}8\,\text{kWh}$. Se on järkevä määrä.
 
 ## fy2-3-L1-10

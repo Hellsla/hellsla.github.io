@@ -60,7 +60,7 @@
         },
         {
           "text": "To obtain one megajoule, $43\\,\\text{kg}$ of petrol has to be burned.",
-          "feedback": "The interpretation is the wrong way round: one kilogram releases $43\\,\\text{MJ}$, not $43\\,\\text{kg}$ one megajoule."
+          "feedback": "The interpretation is the wrong way round: one kilogram releases $43\\,\\text{MJ}$; it is not the case that $43\\,\\text{kg}$ releases one megajoule."
         },
         {
           "text": "Burning a kilogram creates $43\\,\\text{MJ}$ of energy that did not exist before.",
@@ -177,7 +177,7 @@
       "id": "fy2-5-L2-05",
       "level": 2,
       "core": true,
-      "text": "The table gives example data on the effective heat of combustion of firewood at different moisture contents. Heating a sauna requires an energy of $200\\,\\text{MJ}$ released from firewood.\n\nUsing the heats of combustion in the table, calculate the mass of wood needed when the moisture content is $20\\,\\%$ and when it is $40\\,\\%$. How many kilograms more moist ($40\\,\\%$) wood is needed than air-dried ($20\\,\\%$) wood? Give the answer in kilograms.",
+      "text": "The table gives example data on the net heat of combustion of firewood at different moisture contents. Heating a sauna requires an energy of $200\\,\\text{MJ}$ released from firewood.\n\nUsing the heats of combustion in the table, calculate the mass of wood needed when the moisture content is $20\\,\\%$ and when it is $40\\,\\%$. How many kilograms more moist ($40\\,\\%$) wood is needed than air-dried ($20\\,\\%$) wood? Give the answer in kilograms.",
       "kind": [
         "data",
         "reasoning"
@@ -186,7 +186,7 @@
       "unit": "kg",
       "tolerance": 0.02,
       "data": {
-        "caption": "Effective heat of combustion of firewood by moisture content",
+        "caption": "Net heat of combustion of firewood by moisture content",
         "columns": [
           "Moisture content $(\\%)$",
           "$H\\,(\\text{MJ/kg})$"

@@ -601,7 +601,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Epävarmuusväli on väli, johon oikea arvo kuuluu. Lukemien epävarmuusvälit ovat $860\\ldots 900\\,\\text{kWh}$ ja $840\\ldots 880\\,\\text{kWh}$. Erotuksen epävarmuus on enintään $40\\,\\text{kWh}$."
+       "detail": "Epävarmuusväli on väli, jolla oikea arvo todennäköisesti on. Lukemien epävarmuusvälit ovat $860\\ldots 900\\,\\text{kWh}$ ja $840\\ldots 880\\,\\text{kWh}$. Erotuksen epävarmuus on enintään $40\\,\\text{kWh}$."
       },
       {
        "text": "Kesä- ja heinäkuun ero $20\\,\\text{kWh}$ on pienempi kuin epävarmuus, joten ei voi olla varma, että ero on todellinen.",

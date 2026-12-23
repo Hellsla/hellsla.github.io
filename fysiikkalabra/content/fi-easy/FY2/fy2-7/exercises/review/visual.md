@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 49df6a58b4ea100d
-SCOPE: delta added-exercise from fdb80f05d22b84c9 base 16be6589b711
+CONTENT-HASH: 3a32918a7756d1d5
 
 ## Blocking
 - none
@@ -9,7 +8,8 @@ SCOPE: delta added-exercise from fdb80f05d22b84c9 base 16be6589b711
 - none
 
 ## Checked
-- Delta fy2-7-L2-11: fy2-7-open-exercises-L2-1280-14.png (full solution, Järkevyys). Earlier blocking fixed: "Joule on pieni yksikkö" and "gigajoulea" now correct; maths renders cleanly, no clipping. Source text checked for the choices and reasons.
+- Delta: contact-5 (level 1 opened at 1280 px); fy2-7-open-exercises-1280-8.png at full size ("kelpaa noin ±4 %:n tarkkuudella").
+- The split "1 kWh on energia" feedback (collapsed in captures) judged from the diff; it reads clearly and its maths is unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

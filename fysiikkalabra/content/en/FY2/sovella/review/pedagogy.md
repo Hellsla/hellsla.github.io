@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c445c48d4308dd13
+CONTENT-HASH: dc44dd2074528251
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- fy2-s1 a) bundles three asks (turbine count, three emissions, two percentages) in one part; it is dense but each has its own criterion, so acceptable.
-- fy2-s2 e) offers an alternative path for questions whose figure is not an emission factor; the criteria cover it, but a student on such a question gets less guidance than the model answer shows.
-- Total workload is 32 points over two tasks; sources for s2 take real search time. Fitting for a module-end 1 op course, but keep it a two-lesson task.
-- English version: same structure, points, answers and criteria as the Finnish; terms consistent (no Finnish leakage found in the text).
+- solutions.md fy2-s1 a) Given — the annual consumption $E = 380\,\text{GWh}$ is listed twice; delete the second.
+- tasks.json fy2-s1-a — one part asks for the turbine count, three emissions and two percentages; dense, though each has its own criterion.
 
 ## Checked
-- Both tasks demand independent application in an authentic or invented-and-labelled situation (source_note names IPCC AR5 factors as real, rest as example values). The text names no formula; the capacity factor k is defined, not the model E = k P t.
-- s1 parts rise in demand: calculation (a), seasonal data and energy vs power (b), peak power from the table (c), written recommendation with counter-argument and assumptions (d). Energy vs power confusion is the real transfer test; the data supports it (58 vs 55 MW average, 7 MW in calm).
-- Rubrics are fair and specific: points for reasoning, not for the chosen production method; "Hyväksytään myös" lists genuinely different valid answers; no points for irrelevant things. Biomass factor caveat is honest.
-- s2 gives a structured template, lets students choose the question, accepts "not comparable" as a conclusion, and avoids rejecting a source by publisher; the invented source 2 is labelled as invented.
-- Solutions follow the seven steps with symbolic-first chains, reasonableness checks and learnable explanations; common mistakes are real (rounding down 27.1, nominal power, GWh/kWh, energy vs power, "päästötön").
-- Variety: calculation and data modelling vs source criticism. Scope: no FY3 content (no work, Q = cmΔT, chain efficiency).
-- practice.py check OK; hash matches the packet.
+- Both tasks demand independent application: authentic or labelled-invented data, no model named, rising demand from calculation to a justified recommendation and source criticism.
+- Rubrics reward reasoning, not the chosen method; accepted alternatives are genuinely different.
+- Worked solutions can be followed; common mistakes are real (rounding 27.1 down, rated power, energy against power).
+- fy2-s1 c) rewording now states plainly that 4 % of the parks' output is produced in winter.
+- Workload (32 p, a source search) fits a module-end task; no FY3 content; practice.py check OK.
+- docs/coverage/FY2.md is not in the packet and was not judged.

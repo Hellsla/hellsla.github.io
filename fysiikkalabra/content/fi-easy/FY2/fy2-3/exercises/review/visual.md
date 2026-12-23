@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3e723463eef7e068
-SCOPE: delta added-exercise from c529e76089cfdaf1 base 16be6589b711
+CONTENT-HASH: c4f3c88fd15749c2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-3-L2-09 Kaava symbolein — the display fraction $P=\tfrac{\Delta E}{\Delta t}$ is set small (\tfrac) on its own row — use \dfrac.
-- [Minor] fy2-3-L2-09 reason 4 feedback — unit "J s" written as plain text inside \text — use $\text{J}\cdot\text{s}$.
-- [Minor] fy2-3-L2-09 Tarkempi lasku — "Kerroin 1,2 on alle 3" has plain numbers — write $1{,}2$ and $3$ as in the other new tasks.
+- none
 
 ## Checked
-- Delta fy2-3-L2-09: fy2-3-open-exercises-L2-1280-7.png (solution open); task, choices and reasons read from packet source. Layout and rows fine.
+- Delta: contact-5; fy2-3-open-exercises-1280-8.png at full size (hevosvoima task: Vastaus and Järkevyys).
+- "noin ±4 %:n tarkkuudella" and "lähes kaksi kertaa vedenkeittimen tehon suuruinen" read naturally; maths, spacing and the surrounding layout are intact.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

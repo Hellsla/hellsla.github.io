@@ -284,7 +284,7 @@ Tuloksessa on kaksi merkitsevää numeroa, kuten energiassa $14\,\text{GWh}$.
 Osuus on alle yksi, koska tuuli ei puhalla aina.
 
 ## Yleinen virhekäsitys
-Nimellisteho ei kerro, kuinka paljon sähköä voimala todella tuottaa. Ajatellaan tuulivoimalaa, jonka nimellisteho on $5\,\text{MW}$. Oletetaan, että tuuli puhaltaisi aina oikealla nopeudella. Todellisuudessa voimala tuottaa vuodessa vain noin kolmanneksen siitä energiasta. Uusiutuva ei myöskään tarkoita, että energiaa on saatavilla koko ajan. Tuuli ja aurinko ovat uusiutuvia, mutta ne riippuvat säästä.
+Nimellisteho ei kerro, kuinka paljon sähköä voimala todella tuottaa. Ajatellaan tuulivoimalaa, jonka nimellisteho on $5\,\text{MW}$. Jos tuuli puhaltaisi aina oikealla nopeudella, voimala tuottaisi vuodessa tietyn määrän energiaa. Todellisuudessa se tuottaa vuodessa vain noin kolmanneksen siitä energiasta. Uusiutuva ei myöskään tarkoita, että energiaa on saatavilla koko ajan. Tuuli ja aurinko ovat uusiutuvia, mutta ne riippuvat säästä.
 
 ## Tiivistelmä
 - Voimalaitos muuttaa luonnonvaran energian sähköksi. Energia säilyy, mutta osa muuttuu hukkalämmöksi.

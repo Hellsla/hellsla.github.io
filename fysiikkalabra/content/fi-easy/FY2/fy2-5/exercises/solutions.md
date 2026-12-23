@@ -272,7 +272,7 @@ Arvio: bensiinillä on yli $40\,\text{MJ}$ kilogrammaa kohti, mutta sitä on vai
 **Kaava:** $E = Hm$
 **Muunnokset:** Ei tarvita: massa on kilogrammoina ja lämpöarvo on megajouleina kilogrammaa kohti.
 **Sijoitus:** $E = 26{,}7\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0{,}50\,\text{kg} = 13{,}35\,\text{MJ}$
-**Vastaus:** $E \approx 13\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}50\,\text{kg}$. Lämpöarvo $26{,}7\,\tfrac{\text{MJ}}{\text{kg}}$ on MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja). Eri taulukoiden arvot eroavat vähän. Vastaus kelpaa, kun se on noin $\pm 4\,\%$ sisällä.
+**Vastaus:** $E \approx 13\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}50\,\text{kg}$. Lämpöarvo $26{,}7\,\tfrac{\text{MJ}}{\text{kg}}$ on MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja). Eri taulukoiden arvot eroavat vähän. Vastaus kelpaa noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Etanolin lämpöarvo on noin kaksi kolmasosaa bensiinin lämpöarvosta $43\,\tfrac{\text{MJ}}{\text{kg}}$. Arvio: $25\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0{,}5\,\text{kg} \approx 12\,\text{MJ}$. Tulos on oikeaa suuruusluokkaa.
 
 ## fy2-5-L2-09

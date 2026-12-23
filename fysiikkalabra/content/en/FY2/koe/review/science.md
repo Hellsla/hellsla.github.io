@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0adc12bb231bdc39
+CONTENT-HASH: cc34ef8338e96298
 
 ## Blocking
 
 ## Polish
-- fy2-k1 j) solution — it uses "simple radiation balance model" and "effective radiation temperature"; chapter fy2-8 now describes the -18 °C in plain words. — Use the chapter's wording (C).
+- solutions.md, fy2-k1 j) — carried: "simple radiation balance model" and "effective radiation temperature" go beyond FY2's qualitative greenhouse effect. — Say it in plain words (C).
 
 ## Checked
-- Mode: delta review of fy2-k1 c) and j) (tasks.json, solutions.md, answers.py), the only changes since the last recorded PASS (git diff). The rest of the exam was not re-judged in this round; it rests on the earlier PASS.
-- c) recomputed: 12 Wh · 3600 = 43 200 J, about 43 kJ (two figures); key is option 3 (index 2), equal to answers.py. Distractors 432 J, 12 kJ and 43 MJ are all wrong, and the solution explains the 12 kJ mistake. No leftover of 15 Wh or 54 kJ.
-- 12 Wh is a realistic capacity for a portable speaker's battery.
-- j) option 1 is the only true one (most of the solar radiation passes, thermal radiation is slowed). Option 2 is false (most reaches the ground), option 3 is false in both halves, option 4 mixes in the ozone layer.
-- j) solution agrees: visible light passes almost freely, thermal radiation is absorbed; -18 °C recomputed as -18.6 °C (albedo 0.30). Qualitative, inside FY2 scope.
-- practice.py check FY2/koe: OK. Hash the same at the start and the end.
+- Full packet read; hash cc34ef8338e96298 at the start and the end. New changes: a k3 d criterion and the k7 a model answer.
+- k3 d: the wood "has grown over recent decades and taken its carbon from the atmosphere". Right, and it now agrees with the solution.
+- k7 a: the chemical energy is converted in the muscles, about three quarters into heat, which fits 25 %. The earlier wording placed the pedals in the muscles.
+- k1: exactly one correct option in each of a–j; 43.2 kJ, 50 and 60 Wh, 70 %, 12.5 MW.
+- k2: 38.4 and 42.7 kWh, 3.88 h, 5.12 €. k3: 4484 and 1686 kg; 8538 and 5328 kg.
+- k4: 5325 kWh, 35.5 %, 0.61 kW, 10.1 %; differences 20 and 440 against 40 kWh.
+- k5: 175.2 GWh, 8176 houses (8400 from the rounded value). k6: 40.9 and 7.8 %, export 3500 and import 1900 MW, 69.6 GWh, 4640, 23.7 and 34.7 TWh; from consumption 55 and 7 %.
+- k7: 2.16 MJ, 4.8 bananas, 2.67 h; without the efficiency 3.3 h.
+- All agree with answers.py and with fi (script). Points: 20; 15 for each Part 2 task; 20 for each Part 3 task; the criteria add up.
