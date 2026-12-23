@@ -93,8 +93,15 @@ Auto vaihtui junaksi, koska kaavat eroavat vasta nopeudella, jolla auto tai jä�
 
 Jos S3 toteutetaan, siirretyt avaimet (fy5-1-L2-04, fy7-12-L3-04, fy8-3-L3-04, fy8-5-L2-04, fy8-7-L3-01) voi palauttaa tarkoiksi raja-arvoiksi.
 
-## Vain opettajan hyväksymät kohdat (B 851)
+## Vain opettajan hyväksymät kohdat (B 851 ja B 889)
 
-`patch-fy*.diff` sisältää myös muutoksia, joita rivi B 851 ei kata (vain toleranssi tai `exact`, ja fy6-4-L3-05:n teksti). Hyväksytyt 18 tehtävää:
-FY5 ja FY8 ovat jo kurssihaaroissa samoilla avaimilla. FY6:lle ja FY7:lle on rajattu paikka: `paikka-b851-fy6.diff` (fy6-15-L3-02) ja
-`paikka-b851-fy7.diff` (fy7-1-L2-02, L2-06, fy7-12-L2-01, L3-02, L3-04, fy7-14-L3-02).
+Käytä kursseihin näitä paikkoja, älä `patch-fy*.diff`-tiedostoja. Paikat on tehty viimeistelyhaarojen kärkiin 23.12. klo 15 UTC.
+
+| Paikka | B 889 (29 kohtaa) | B 851, vielä puuttuva |
+|---|---|---|
+| `paikka-jatko-fy5.diff` | 5 | – (on jo haarassa) |
+| `paikka-jatko-fy6.diff` | 2 | – (on jo haarassa) |
+| `paikka-jatko-fy7.diff` | 9 | 6: fy7-1-L2-02, L2-06, fy7-12-L2-01, L3-02, L3-04, fy7-14-L3-02 |
+| `paikka-jatko-fy8.diff` | 13 | – (on jo haarassa) |
+
+Ajettu paikoille: `lint_lesson.py`, `check_latex.py`, `answers.py`, `answers_shown.py` ja `check_i18n.py`. Tehtäväsarjojen katselmoinnit vanhenevat.

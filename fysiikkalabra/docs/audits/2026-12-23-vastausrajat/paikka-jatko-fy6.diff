@@ -1,0 +1,63 @@
+diff --git a/fysiikkalabra/content/en/FY6/fy6-4/exercises/exercises.json b/fysiikkalabra/content/en/FY6/fy6-4/exercises/exercises.json
+index f907e960b..1e2938538 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-4/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY6/fy6-4/exercises/exercises.json
+@@ -355,6 +355,7 @@
+       "answer": 4,
+       "unit": "times",
+       "tolerance": 0.02,
++      "exact": true,
+       "mistakes": [
+         {"value": 0.25, "feedback": "The ratio is the wrong way round. In which connection is the current larger?"}
+       ]
+@@ -411,7 +412,7 @@
+         "reasoning",
+         "model"
+       ],
+-      "text": "Repairing a device requires a resistance of exactly $470\\,\\Omega$, but there is no suitable resistor. In stock there are resistors of the E12 series, one of each: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1.2\\,\\text{k}\\Omega$, $1.5\\,\\text{k}\\Omega$, $2.7\\,\\text{k}\\Omega$ and $5.6\\,\\text{k}\\Omega$ (example data). A series or parallel connection is made of two different resistors.\n\na) Choose two resistors and the way of connecting them that give a total resistance as close to $470\\,\\Omega$ as possible. Justify with calculations why the other connections are worse.\n\nb) Calculate the total resistance of the chosen connection and its deviation from $470\\,\\Omega$ as a percentage of $470\\,\\Omega$.\n\nThe answer box takes the deviation of part b as a percentage.",
++      "text": "Repairing a device requires a resistance of exactly $470\\,\\Omega$, but there is no suitable resistor. In stock there are resistors of the E12 series, one of each: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1.2\\,\\text{k}\\Omega$, $1.5\\,\\text{k}\\Omega$, $2.7\\,\\text{k}\\Omega$ and $5.6\\,\\text{k}\\Omega$ (example data). A series or parallel connection is made of two different resistors.\n\na) Choose two resistors and the way of connecting them that give a total resistance as close to $470\\,\\Omega$ as possible. Justify with calculations why the other connections are worse.\n\nb) Calculate the total resistance of the chosen connection and its deviation from $470\\,\\Omega$ as a percentage of $470\\,\\Omega$.\n\nThe answer box takes the absolute value of the deviation of part b as a percentage.",
+       "answer": 1.32,
+       "unit": "%",
+       "tolerance": 0.05
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
+index eb9a64818..e225ca501 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
+@@ -355,6 +355,7 @@
+       "answer": 4,
+       "unit": "kertaa",
+       "tolerance": 0.02,
++      "exact": true,
+       "mistakes": [
+         {"value": 0.25, "feedback": "Suhde on väärin päin. Kummassa virta on suurempi?"}
+       ]
+@@ -411,7 +412,7 @@
+         "reasoning",
+         "model"
+       ],
+-      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa. Kokonaisresistanssin pitää olla mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuilla, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi. Laske myös sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeama prosentteina.",
++      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa. Kokonaisresistanssin pitää olla mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuilla, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi. Laske myös sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeama prosentteina ilman etumerkkiä.",
+       "answer": 1.32,
+       "unit": "%",
+       "tolerance": 0.05
+diff --git a/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json b/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json
+index fab56234d..801b12e7d 100644
+--- a/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY6/fy6-4/exercises/exercises.json
+@@ -355,6 +355,7 @@
+       "answer": 4,
+       "unit": "kertaa",
+       "tolerance": 0.02,
++      "exact": true,
+       "mistakes": [
+         {"value": 0.25, "feedback": "Suhde on väärin päin. Kummassa kytkennässä virta on suurempi?"}
+       ]
+@@ -411,7 +412,7 @@
+         "reasoning",
+         "model"
+       ],
+-      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa, jolla kokonaisresistanssi on mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuin, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeama prosentteina.",
++      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa, jolla kokonaisresistanssi on mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuin, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeaman itseisarvo prosentteina.",
+       "answer": 1.32,
+       "unit": "%",
+       "tolerance": 0.05

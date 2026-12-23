@@ -81,6 +81,50 @@ index dac8ac0a3..21cb27abc 100644
  
  ## fy7-1-L2-07
  **Given:** $B_\text{h} = 14\,\mu\text{T}$ towards the north, $B_\text{m} = 30\,\mu\text{T}$ towards the east; the result of the student $\theta = 25^\circ$ from the calculation $\tan\theta = B_\text{h} : B_\text{m}$
+diff --git a/fysiikkalabra/content/en/FY7/fy7-10/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-10/exercises/exercises.json
+index e051ac215..377690ef8 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-10/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-10/exercises/exercises.json
+@@ -177,7 +177,7 @@
+       "figure": "fy7-10/protractor",
+       "answer": 1.5321,
+       "unit": "",
+-      "tolerance": 0.02,
++      "tolerance": 0.025,
+       "mistakes": [
+         {"value": 0.6527, "feedback": "Check the size of your result. Light travels more slowly in a material than in a vacuum, and a refractive index is at least 1."}
+       ]
+@@ -258,7 +258,7 @@
+       ],
+       "answer": 0.0379,
+       "unit": "",
+-      "tolerance": 0.06,
++      "tolerance": 0.08,
+       "mistakes": [
+         {"value": 0.07575, "feedback": "This is the whole difference between the largest and smallest values. How does the task ask you to estimate the uncertainty?"}
+       ]
+@@ -305,7 +305,7 @@
+       "figure": "fy7-10/fit",
+       "answer": 22.48145,
+       "unit": "°",
+-      "tolerance": 0.04
++      "tolerance": 0.02
+     }
+   ],
+   "level3": [
+diff --git a/fysiikkalabra/content/en/FY7/fy7-11/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-11/exercises/exercises.json
+index 7b6089c71..573649a9e 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-11/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-11/exercises/exercises.json
+@@ -290,7 +290,7 @@
+       "text": "The rays that form the red edge of a rainbow enter the droplet at an angle of incidence of $59.5^\\circ$ when the refractive index of water is $1.3315$. The rays of the violet edge enter at an angle of incidence of $58.8^\\circ$ when the refractive index is $1.3431$.\n\nEach is reflected once from the back surface of the droplet.\n\nHow wide is the rainbow in degrees, that is, what is the difference between the angles of the red and violet edges as seen from the antisolar point? Calculate the intermediate steps to the nearest thousandth of a degree.",
+       "answer": 1.6647,
+       "unit": "°",
+-      "tolerance": 0.02
++      "tolerance": 0.03
+     },
+     {
+       "id": "fy7-11-L3-04",
 diff --git a/fysiikkalabra/content/en/FY7/fy7-12/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-12/exercises/exercises.json
 index c6d38dbf0..c4e13e9a2 100644
 --- a/fysiikkalabra/content/en/FY7/fy7-12/exercises/exercises.json
@@ -178,9 +222,18 @@ index 67b2b2d25..98fb72b3f 100644
  
  ## fy7-12-L3-05
 diff --git a/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json
-index 78c09df03..ec8a27dcc 100644
+index 78c09df03..29c2698a7 100644
 --- a/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json
 +++ b/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json
+@@ -214,7 +214,7 @@
+       ],
+       "answer": 1.315,
+       "unit": "",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Wavelength reflected most strongly as a function of the thickness of a soap film",
+         "columns": [
 @@ -399,8 +399,8 @@
      {
        "id": "fy7-14-L3-02",
@@ -192,6 +245,15 @@ index 78c09df03..ec8a27dcc 100644
        "unit": "%",
        "tolerance": 0.02
      },
+@@ -439,7 +439,7 @@
+       ],
+       "answer": 12.423,
+       "unit": "µm",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Positions of the dark fringes in the air wedge",
+         "columns": [
 diff --git a/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md
 index b738b6d7c..fc76245db 100644
 --- a/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md
@@ -217,6 +279,46 @@ index b738b6d7c..fc76245db 100644
  
  ## fy7-14-L3-03
  **Given:** refractive index of the soap film $n = 1.33$, air on both sides, most strongly reflected wavelengths $\lambda_1 = 630\,\text{nm}$ and $\lambda_2 = 450\,\text{nm}$, none between them
+diff --git a/fysiikkalabra/content/en/FY7/fy7-16/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-16/exercises/exercises.json
+index e1eaea303..7718b7dc3 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-16/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-16/exercises/exercises.json
+@@ -324,7 +324,8 @@
+       "text": "The submarine cable C-Lion1 is $1172\\,\\text{km}$ long (Cinia, 2016).\n\nAssume that the attenuation coefficient of its fibres is $0.18\\,\\text{dB/km}$ and that the attenuation of one section of fibre may be at most $20\\,\\text{dB}$ before an optical amplifier restores the power of the light. The sections are of equal length, and the amplifiers are between the sections; the transmitter and the receiver are at the ends of the cable.\n\nWhat is the smallest number of amplifiers the cable must have?",
+       "answer": 10,
+       "unit": "amplifiers",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy7-16-L3-02",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-7/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-7/exercises/exercises.json
+index f653653ad..e1bcdeeca 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-7/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-7/exercises/exercises.json
+@@ -275,7 +275,7 @@
+       ],
+       "answer": 2.439024,
+       "unit": "%",
+-      "tolerance": 0.05,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Peak value at different rotation frequencies (sample data)",
+         "columns": [
+diff --git a/fysiikkalabra/content/en/FY7/fy7-8/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-8/exercises/exercises.json
+index 30eeda4b1..b40cce895 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-8/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-8/exercises/exercises.json
+@@ -410,7 +410,7 @@
+       },
+       "answer": 54.35,
+       "unit": "kW",
+-      "tolerance": 0.05
++      "tolerance": 0.1
+     }
+   ]
+ }
 diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/exercises.json
 index 53ba37b38..5d0c0a4fe 100644
 --- a/fysiikkalabra/content/fi-easy/FY7/fy7-1/exercises/exercises.json
@@ -297,6 +399,50 @@ index b1668fc66..c6118f611 100644
  
  ## fy7-1-L2-07
  **Annettu:** $B_\text{h} = 14\,\mu\text{T}$ pohjoiseen, $B_\text{m} = 30\,\mu\text{T}$ itään; opiskelijan tulos $\theta = 25^\circ$ laskulla $\tan\theta = B_\text{h} : B_\text{m}$
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-10/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-10/exercises/exercises.json
+index 6d8d21c6d..6891b8b15 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-10/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-10/exercises/exercises.json
+@@ -177,7 +177,7 @@
+       "figure": "fy7-10/protractor",
+       "answer": 1.5321,
+       "unit": "",
+-      "tolerance": 0.02,
++      "tolerance": 0.025,
+       "mistakes": [
+         {"value": 0.6527, "feedback": "Tarkista tulos. Valo kulkee aineessa hitaammin kuin tyhjiössä. Taitekerroin on vähintään 1."}
+       ]
+@@ -258,7 +258,7 @@
+       ],
+       "answer": 0.0379,
+       "unit": "",
+-      "tolerance": 0.06,
++      "tolerance": 0.08,
+       "mistakes": [
+         {"value": 0.07575, "feedback": "Tämä on koko erotus. Miten tehtävä pyytää laskemaan epävarmuuden?"}
+       ]
+@@ -305,7 +305,7 @@
+       "figure": "fy7-10/fit",
+       "answer": 22.48145,
+       "unit": "°",
+-      "tolerance": 0.04
++      "tolerance": 0.02
+     }
+   ],
+   "level3": [
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-11/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-11/exercises/exercises.json
+index 70bde4faf..fb2efc228 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-11/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-11/exercises/exercises.json
+@@ -290,7 +290,7 @@
+       "text": "Sateenkaaren punaisen reunan säteet tulevat pisaraan tulokulmassa $59{,}5^\\circ$, kun veden taitekerroin on $1{,}3315$. Violetin reunan säteet tulevat tulokulmassa $58{,}8^\\circ$, kun taitekerroin on $1{,}3431$.\n\nKumpikin säde heijastuu kerran pisaran takapinnasta.\n\nKuinka leveä sateenkaari on asteina? Toisin sanoen: kuinka suuri on punaisen ja violetin reunan kulmien erotus vastapisteestä katsottuna? Laske välivaiheet tuhannesosa-asteen tarkkuudella.",
+       "answer": 1.6647,
+       "unit": "°",
+-      "tolerance": 0.02
++      "tolerance": 0.03
+     },
+     {
+       "id": "fy7-11-L3-04",
 diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/exercises.json
 index 63cfa485b..f103833c4 100644
 --- a/fysiikkalabra/content/fi-easy/FY7/fy7-12/exercises/exercises.json
@@ -394,9 +540,18 @@ index 989031f32..e73ad62ee 100644
  Kuidulla B taitekertoimien ero on suurin. Siksi sekä vastaanottokulma että viiveluku ($2{,}0\,\%$) ovat suurimmat: kuitu ottaa vastaan eniten valoa, mutta pulssi leviää eniten. Kuidulla C molemmat ovat pienimmät.
  **Järkevyys:** Tarkistus kuidulle B: kun säde on ytimessä kulmassa $11{,}48^\circ$ akseliin nähden, se osuu rajapintaan kulmassa $78{,}52^\circ$ eli juuri rajakulmassa. Lisäksi $1{,}50 \cdot \sin 11{,}48^\circ = 0{,}2985 = 1{,}00 \cdot \sin 17{,}37^\circ$. Vastaanottokulmat ovat pieniä, koska taitekertoimet ovat lähes yhtä suuret. Kuidulla B viive on $2{,}0\,\%$ ja kuidulla C vain $0{,}69\,\%$, eli noin kolmasosa.
 diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/exercises.json
-index 74881104a..b413feb49 100644
+index 74881104a..68046cca9 100644
 --- a/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/exercises.json
 +++ b/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/exercises.json
+@@ -214,7 +214,7 @@
+       ],
+       "answer": 1.315,
+       "unit": "",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Voimakkaimmin heijastuva aallonpituus saippuakalvon paksuuden mukaan",
+         "columns": [
 @@ -399,8 +399,8 @@
      {
        "id": "fy7-14-L3-02",
@@ -408,6 +563,15 @@ index 74881104a..b413feb49 100644
        "unit": "%",
        "tolerance": 0.02
      },
+@@ -439,7 +439,7 @@
+       ],
+       "answer": 12.423,
+       "unit": "µm",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Tummien raitojen paikat ilmakiilassa",
+         "columns": [
 diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/solutions.md
 index 5226f9802..fa0935d49 100644
 --- a/fysiikkalabra/content/fi-easy/FY7/fy7-14/exercises/solutions.md
@@ -433,6 +597,46 @@ index 5226f9802..fa0935d49 100644
  
  ## fy7-14-L3-03
  **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, voimakkaimmin heijastuvat aallonpituudet $\lambda_1 = 630\,\text{nm}$ ja $\lambda_2 = 450\,\text{nm}$, ei muita niiden välissä
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-16/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-16/exercises/exercises.json
+index d717523d1..ed8617c0a 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-16/exercises/exercises.json
+@@ -324,7 +324,8 @@
+       "text": "Merikaapeli C-Lion1 on $1172\\,\\text{km}$ pitkä (Cinia, 2016).\n\nOletetaan, että sen kuitujen vaimennuskerroin on $0{,}18\\,\\text{dB/km}$ ja että kuidun yhden osuuden vaimennus saa olla enintään $20\\,\\text{dB}$, ennen kuin optinen vahvistin palauttaa valon tehon. Osuudet ovat yhtä pitkiä, ja vahvistimet ovat osuuksien välissä; lähetin ja vastaanotin ovat kaapelin päissä.\n\nKuinka monta vahvistinta kaapelissa on vähintään oltava?",
+       "answer": 10,
+       "unit": "vahvistinta",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy7-16-L3-02",
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-7/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-7/exercises/exercises.json
+index 63b60a66d..e4455a9ec 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-7/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-7/exercises/exercises.json
+@@ -275,7 +275,7 @@
+       ],
+       "answer": 2.439024,
+       "unit": "%",
+-      "tolerance": 0.05,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Huippuarvo eri pyörimistaajuuksilla",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi-easy/FY7/fy7-8/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY7/fy7-8/exercises/exercises.json
+index 4bee6bdcb..f5d80fb13 100644
+--- a/fysiikkalabra/content/fi-easy/FY7/fy7-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY7/fy7-8/exercises/exercises.json
+@@ -410,7 +410,7 @@
+       },
+       "answer": 54.35,
+       "unit": "kW",
+-      "tolerance": 0.05
++      "tolerance": 0.1
+     }
+   ]
+ }
 diff --git a/fysiikkalabra/content/fi/FY7/fy7-1/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-1/exercises/exercises.json
 index 17495302c..214dc3c50 100644
 --- a/fysiikkalabra/content/fi/FY7/fy7-1/exercises/exercises.json
@@ -513,6 +717,50 @@ index 1ffe0c28a..ecb4217a0 100644
  
  ## fy7-1-L2-07
  **Annettu:** $B_\text{h} = 14\,\mu\text{T}$ pohjoiseen, $B_\text{m} = 30\,\mu\text{T}$ itään; opiskelijan tulos $\theta = 25^\circ$ laskulla $\tan\theta = B_\text{h} : B_\text{m}$
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-10/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-10/exercises/exercises.json
+index d4f21ccf4..33e91990c 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-10/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-10/exercises/exercises.json
+@@ -177,7 +177,7 @@
+       "figure": "fy7-10/protractor",
+       "answer": 1.5321,
+       "unit": "",
+-      "tolerance": 0.02,
++      "tolerance": 0.025,
+       "mistakes": [
+         {"value": 0.6527, "feedback": "Tarkista tuloksen suuruus. Valo etenee aineessa hitaammin kuin tyhjiössä, ja aineen taitekerroin on vähintään 1."}
+       ]
+@@ -258,7 +258,7 @@
+       ],
+       "answer": 0.0379,
+       "unit": "",
+-      "tolerance": 0.06,
++      "tolerance": 0.08,
+       "mistakes": [
+         {"value": 0.07575, "feedback": "Tämä on suurimman ja pienimmän arvon koko erotus. Miten tehtävä pyytää arvioimaan epävarmuuden?"}
+       ]
+@@ -305,7 +305,7 @@
+       "figure": "fy7-10/fit",
+       "answer": 22.48145,
+       "unit": "°",
+-      "tolerance": 0.04
++      "tolerance": 0.02
+     }
+   ],
+   "level3": [
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-11/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-11/exercises/exercises.json
+index 87901cc76..dfa5db1b4 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-11/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-11/exercises/exercises.json
+@@ -290,7 +290,7 @@
+       "text": "Sateenkaaren punaisen reunan muodostavat säteet tulevat pisaraan tulokulmassa $59{,}5^\\circ$, kun veden taitekerroin on $1{,}3315$. Violetin reunan säteet tulevat tulokulmassa $58{,}8^\\circ$, kun taitekerroin on $1{,}3431$.\n\nKumpikin heijastuu kerran pisaran takapinnasta.\n\nKuinka leveä sateenkaari on asteina eli kuinka suuri on punaisen ja violetin reunan kulmien erotus vastapisteestä katsottuna? Laske välivaiheet tuhannesosa-asteen tarkkuudella.",
+       "answer": 1.6647,
+       "unit": "°",
+-      "tolerance": 0.02
++      "tolerance": 0.03
+     },
+     {
+       "id": "fy7-11-L3-04",
 diff --git a/fysiikkalabra/content/fi/FY7/fy7-12/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-12/exercises/exercises.json
 index 911172fa2..b26313438 100644
 --- a/fysiikkalabra/content/fi/FY7/fy7-12/exercises/exercises.json
@@ -610,9 +858,18 @@ index 5997731d8..7b4aa52f9 100644
  Kuidulla B taitekertoimien ero on suurin, ja siksi sekä vastaanottokulma että viiveluku ($2{,}0\,\%$) ovat suurimmat: kuitu ottaa vastaan eniten valoa, mutta pulssi leviää eniten. Kuidulla C molemmat ovat pienimmät.
  **Järkevyys:** Tarkistus kuidulle B: kun ytimessä säde on kulmassa $11{,}48^\circ$ akseliin nähden, se osuu rajapintaan kulmassa $78{,}52^\circ$ eli juuri rajakulmassa, ja $1{,}50 \cdot \sin 11{,}48^\circ = 0{,}2985 = 1{,}00 \cdot \sin 17{,}37^\circ$. Vastaanottokulmat ovat pieniä, koska taitekertoimet ovat lähes yhtä suuret. Kuidulla B viive on $2{,}0\,\%$ ja kuidulla C vain $0{,}69\,\%$, eli noin kolmasosa.
 diff --git a/fysiikkalabra/content/fi/FY7/fy7-14/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-14/exercises/exercises.json
-index 6a9843148..0225cfd5f 100644
+index 6a9843148..f48b0710d 100644
 --- a/fysiikkalabra/content/fi/FY7/fy7-14/exercises/exercises.json
 +++ b/fysiikkalabra/content/fi/FY7/fy7-14/exercises/exercises.json
+@@ -214,7 +214,7 @@
+       ],
+       "answer": 1.315,
+       "unit": "",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Voimakkaimmin heijastuva aallonpituus saippuakalvon paksuuden mukaan",
+         "columns": [
 @@ -399,8 +399,8 @@
      {
        "id": "fy7-14-L3-02",
@@ -624,6 +881,15 @@ index 6a9843148..0225cfd5f 100644
        "unit": "%",
        "tolerance": 0.02
      },
+@@ -439,7 +439,7 @@
+       ],
+       "answer": 12.423,
+       "unit": "µm",
+-      "tolerance": 0.04,
++      "tolerance": 0.045,
+       "data": {
+         "caption": "Tummien raitojen paikat ilmakiilassa",
+         "columns": [
 diff --git a/fysiikkalabra/content/fi/FY7/fy7-14/exercises/solutions.md b/fysiikkalabra/content/fi/FY7/fy7-14/exercises/solutions.md
 index 614495dca..cdf46ce52 100644
 --- a/fysiikkalabra/content/fi/FY7/fy7-14/exercises/solutions.md
@@ -649,6 +915,47 @@ index 614495dca..cdf46ce52 100644
  
  ## fy7-14-L3-03
  **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, voimakkaimmin heijastuvat aallonpituudet $\lambda_1 = 630\,\text{nm}$ ja $\lambda_2 = 450\,\text{nm}$, ei muita niiden välissä
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-16/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-16/exercises/exercises.json
+index bdb494187..ff80f7f56 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-16/exercises/exercises.json
+@@ -324,7 +324,8 @@
+       "text": "Merikaapeli C-Lion1 on $1172\\,\\text{km}$ pitkä (Cinia, 2016).\n\nOletetaan, että sen kuitujen vaimennuskerroin on $0{,}18\\,\\text{dB/km}$ ja että kuidun yhden osuuden vaimennus saa olla enintään $20\\,\\text{dB}$, ennen kuin optinen vahvistin palauttaa valon tehon. Osuudet ovat yhtä pitkiä, ja vahvistimet ovat osuuksien välissä; lähetin ja vastaanotin ovat kaapelin päissä.\n\nKuinka monta vahvistinta kaapelissa on vähintään oltava?",
+       "answer": 10,
+       "unit": "vahvistinta",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy7-16-L3-02",
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-7/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-7/exercises/exercises.json
+index d8f4ae94f..554e03af0 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-7/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-7/exercises/exercises.json
+@@ -275,7 +275,7 @@
+       ],
+       "answer": 2.439024,
+       "unit": "%",
+-      "tolerance": 0.05,
++      "tolerance": 0.02,
+       "data": {
+         "caption": "Huippuarvo eri pyörimistaajuuksilla",
+         "columns": [
+diff --git a/fysiikkalabra/content/fi/FY7/fy7-8/exercises/exercises.json b/fysiikkalabra/content/fi/FY7/fy7-8/exercises/exercises.json
+index 8ed9e776b..d0874cd30 100644
+--- a/fysiikkalabra/content/fi/FY7/fy7-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY7/fy7-8/exercises/exercises.json
+@@ -410,7 +410,7 @@
+       },
+       "answer": 54.35,
+       "unit": "kW",
+-      "tolerance": 0.05
++      "tolerance": 0.1
+     }
+   ]
+ }
+\ No newline at end of file
 diff --git a/fysiikkalabra/lessons/FY7/fy7-1/answers.py b/fysiikkalabra/lessons/FY7/fy7-1/answers.py
 index c741f289a..b701f0f65 100644
 --- a/fysiikkalabra/lessons/FY7/fy7-1/answers.py

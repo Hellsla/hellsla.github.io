@@ -1,0 +1,180 @@
+diff --git a/fysiikkalabra/content/en/FY5/fy5-12/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-12/exercises/exercises.json
+index 20e149981..2a18f43e4 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-12/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-12/exercises/exercises.json
+@@ -383,7 +383,8 @@
+       "text": "On a sports field two loudspeakers in phase are $3.0\\,\\text{m}$ apart, and they play a sound with a frequency of $340\\,\\text{Hz}$. The speed of sound is $340\\,\\text{m/s}$.\n\nA listener walks along a long straight path that runs in front of the loudspeakers parallel to the line between them, from far to the left to far to the right.\n\nHow many quiet spots does the listener pass? Justify why there are only a finite number of quiet spots. Assume that the sound is not reflected from anywhere.",
+       "answer": 6,
+       "unit": "spots",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy5-12-L3-02",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json
+index fccbe2529..51fbb3401 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json
+@@ -216,7 +216,8 @@
+       "text": "A piano tuner strikes a tuning fork with a frequency of $262\\,\\text{Hz}$ and at the same time plays a piano string that sounds slightly lower than the tuning fork. He counts $15$ loud moments, that is, beats, in $5.0\\,\\text{s}$. What is the frequency of the string?",
+       "answer": 259,
+       "unit": "Hz",
+-      "tolerance": 0.003
++      "tolerance": 0.003,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L2-02",
+@@ -247,7 +248,7 @@
+       "text": "Extension task. The engine of a racing car sounds at $425\\,\\text{Hz}$ in the pit at rest. When the car drives at the same engine speed straight away from a spectator standing on the extension of the straight, the spectator hears the frequency $398\\,\\text{Hz}$. How fast is the car moving? The air is calm, and the speed of sound is $340\\,\\text{m/s}$.",
+       "answer": 23,
+       "unit": "m/s",
+-      "tolerance": 0.03
++      "tolerance": 0.04
+     },
+     {
+       "id": "fy5-14-L2-05",
+@@ -403,7 +404,8 @@
+       "text": "A violinist plays the A string at the same time as a $440\\,\\text{Hz}$ reference note and hears a beat frequency of $4\\,\\text{Hz}$, that is, four loud moments every second. When she tightens the string slightly, the beat frequency grows to $6\\,\\text{Hz}$. What was the frequency of the string before tightening? Justify why the answer is unique.",
+       "answer": 444,
+       "unit": "Hz",
+-      "tolerance": 0.002
++      "tolerance": 0.002,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L3-03",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-16/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-16/exercises/exercises.json
+index e03fb3926..6362f69ac 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-16/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-16/exercises/exercises.json
+@@ -369,7 +369,7 @@
+       "text": "A warehouse worker spends $4.0\\,\\text{h}$ of the working day at the loading dock, where the noise level is $88\\,\\text{dB}$, and the remaining $4.0\\,\\text{h}$ in the packing room, where the level is $82\\,\\text{dB}$. What percentage is the worker's daily dose of the dose that corresponds to the upper action value ($8\\,\\text{h}$ at a level of $85\\,\\text{dB}$)?",
+       "answer": 125,
+       "unit": "%",
+-      "tolerance": 0.02,
++      "tolerance": 0.04,
+       "mistakes": [
+         {"value": 100, "feedback": "Decibels cannot be averaged. Calculate the dose of each period separately and combine them."}
+       ]
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-12/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-12/exercises/exercises.json
+index 8afa1aca1..678cfdd02 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-12/exercises/exercises.json
+@@ -383,7 +383,8 @@
+       "text": "Urheilukentällä kaksi kaiutinta on samassa vaiheessa $3{,}0\\,\\text{m}$:n päässä toisistaan. Ne soittavat ääntä, jonka taajuus on $340\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nKuulija kävelee pitkää suoraa polkua kaukaa vasemmalta kauas oikealle. Polku kulkee kaiuttimien edessä kaiuttimien välisen suoran suuntaisesti.\n\nKuinka monen hiljaisen kohdan ohi kuulija kulkee? Perustele, miksi hiljaisia kohtia on vain rajallinen määrä. Oleta, ettei ääni heijastu mistään.",
+       "answer": 6,
+       "unit": "kpl",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy5-12-L3-02",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json
+index 2dc0c7ebf..37a1642bd 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json
+@@ -216,7 +216,8 @@
+       "text": "Pianonvirittäjä lyö äänirautaa, jonka taajuus on $262\\,\\text{Hz}$. Samalla hän soittaa pianon kieltä, joka kuulostaa hieman ääniraudan ääntä matalammalta. Hän laskee $15$ voimakasta hetkeä eli huojahdusta $5{,}0\\,\\text{s}$:ssa. Mikä on kielen taajuus?",
+       "answer": 259,
+       "unit": "Hz",
+-      "tolerance": 0.003
++      "tolerance": 0.003,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L2-02",
+@@ -247,7 +248,7 @@
+       "text": "Syventävä tehtävä. Kilpa-auton moottori soi varikolla paikallaan taajuudella $425\\,\\text{Hz}$. Auto ajaa samalla kierrosluvulla suoraan poispäin katsojasta, joka seisoo radan suoran jatkeella. Katsoja kuulee taajuuden $398\\,\\text{Hz}$. Kuinka suuri on auton nopeus? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+       "answer": 23,
+       "unit": "m/s",
+-      "tolerance": 0.03
++      "tolerance": 0.04
+     },
+     {
+       "id": "fy5-14-L2-05",
+@@ -403,7 +404,8 @@
+       "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa. Hän kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vain yksi vastaus on mahdollinen.",
+       "answer": 444,
+       "unit": "Hz",
+-      "tolerance": 0.002
++      "tolerance": 0.002,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L3-03",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json
+index 20cdc7ac7..1f95b9e9d 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json
+@@ -369,7 +369,7 @@
+       "text": "Varastotyöntekijä on työpäivästään $4{,}0\\,\\text{h}$ lastauslaiturilla, jossa melutaso on $88\\,\\text{dB}$. Loput $4{,}0\\,\\text{h}$ hän on pakkaamossa, jossa taso on $82\\,\\text{dB}$. Kuinka monta prosenttia hänen päivän annoksensa on ylempää toiminta-arvoa ($8\\,\\text{h}$ tasolla $85\\,\\text{dB}$) vastaavasta annoksesta?",
+       "answer": 125,
+       "unit": "%",
+-      "tolerance": 0.02,
++      "tolerance": 0.04,
+       "mistakes": [
+         {"value": 100, "feedback": "Desibeleistä ei voi ottaa keskiarvoa. Laske ensin kummankin jakson annos erikseen. Yhdistä sitten annokset."}
+       ]
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-12/exercises/exercises.json b/fysiikkalabra/content/fi/FY5/fy5-12/exercises/exercises.json
+index 9a709e9c2..944e1c86c 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY5/fy5-12/exercises/exercises.json
+@@ -349,7 +349,8 @@
+       "text": "Urheilukentällä kaksi samassa vaiheessa olevaa kaiutinta on $3{,}0\\,\\text{m}$:n päässä toisistaan, ja ne soittavat ääntä, jonka taajuus on $340\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nKuulija kävelee pitkää suoraa polkua, joka kulkee kaiuttimien edessä kaiuttimien välisen suoran suuntaisesti, kaukaa vasemmalta kauas oikealle.\n\nKuinka monen hiljaisen kohdan ohi hän kulkee? Perustele, miksi hiljaisia kohtia on vain rajallinen määrä. Oleta, ettei ääni heijastu mistään.",
+       "answer": 6,
+       "unit": "kpl",
+-      "tolerance": 0.02
++      "tolerance": 0.02,
++      "exact": true
+     },
+     {
+       "id": "fy5-12-L3-02",
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-14/exercises/exercises.json b/fysiikkalabra/content/fi/FY5/fy5-14/exercises/exercises.json
+index d4d619287..a49a7b705 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-14/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY5/fy5-14/exercises/exercises.json
+@@ -216,7 +216,8 @@
+       "text": "Pianonvirittäjä lyö äänirautaa, jonka taajuus on $262\\,\\text{Hz}$, ja soittaa samalla pianon kieltä, joka kuulostaa hieman ääniraudan ääntä matalammalta. Hän laskee $15$ voimakasta hetkeä eli huojahdusta $5{,}0\\,\\text{s}$:ssa. Mikä on kielen taajuus?",
+       "answer": 259,
+       "unit": "Hz",
+-      "tolerance": 0.003
++      "tolerance": 0.003,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L2-02",
+@@ -247,7 +248,7 @@
+       "text": "Syventävä tehtävä. Kilpa-auton moottori soi varikolla paikallaan taajuudella $425\\,\\text{Hz}$. Kun auto ajaa samalla kierrosluvulla suoraan poispäin katsojasta, joka seisoo radan suoran jatkeella, katsoja kuulee taajuuden $398\\,\\text{Hz}$. Kuinka suuri on auton nopeus? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+       "answer": 23,
+       "unit": "m/s",
+-      "tolerance": 0.03
++      "tolerance": 0.04
+     },
+     {
+       "id": "fy5-14-L2-05",
+@@ -403,7 +404,8 @@
+       "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa ja kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vastaus on yksikäsitteinen.",
+       "answer": 444,
+       "unit": "Hz",
+-      "tolerance": 0.002
++      "tolerance": 0.002,
++      "exact": true
+     },
+     {
+       "id": "fy5-14-L3-03",
+diff --git a/fysiikkalabra/content/fi/FY5/fy5-16/exercises/exercises.json b/fysiikkalabra/content/fi/FY5/fy5-16/exercises/exercises.json
+index f026b215d..8c0e70b68 100644
+--- a/fysiikkalabra/content/fi/FY5/fy5-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY5/fy5-16/exercises/exercises.json
+@@ -369,7 +369,7 @@
+       "text": "Varastotyöntekijä on työpäivästään $4{,}0\\,\\text{h}$ lastauslaiturilla, jossa melutaso on $88\\,\\text{dB}$, ja loput $4{,}0\\,\\text{h}$ pakkaamossa, jossa taso on $82\\,\\text{dB}$. Kuinka monta prosenttia hänen päivän annoksensa on ylempää toiminta-arvoa ($8\\,\\text{h}$ tasolla $85\\,\\text{dB}$) vastaavasta annoksesta?",
+       "answer": 125,
+       "unit": "%",
+-      "tolerance": 0.02,
++      "tolerance": 0.04,
+       "mistakes": [
+         {"value": 100, "feedback": "Desibeleistä ei voi ottaa keskiarvoa. Laske kummankin jakson annos erikseen ja yhdistä."}
+       ]
