@@ -2,19 +2,20 @@ VERDICT: PASS
 CONTENT-HASH: 8292d24667a54818
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] solutions.md fy3-s3 d — the closing paragraph "Laskettu aika on suuntaa antava arvio …" renders inside the third bullet — add a blank line before it.
-- [Minor] solutions.md fy3-s3 a Järkevyys — "noin 2,5-osaan" is unidiomatic — "Paine pienenee noustessa niin, että se on lopussa noin $\tfrac{1}{2{,}5}$ alkuperäisestä."
-- [Minor] solutions.md fy3-s3 b Järkevyys — "paitsi lämpenemisen osuutta" is awkward — "mutta lämpenemisen vaikutus puuttuu."
-- [Minor] Vastaus lines (s1 c, s2 a, s2 d) — text after the boxed value reads as a fragment or starts lowercase — write full sentences.
+- [Minor] 3a Järkevyys — "Paine pienenee noustessa noin 2,5-osaan" is not natural Finnish and is hard for an S2 reader — "Pinnalla paine on noin 2,5 kertaa pienempi kuin pohjalla." (same phrase in fi).
+- [Minor] 2b mallivastaus — "Ruoka kypsyy…" starts on a new line inside a paragraph — join it, or make a real paragraph break.
+- [Minor] "Pisteytä oma vastauksesi · enintään 15 p" at 390 px — "p" drops alone to the next line — non-breaking space in the shared template.
+- [Minor] 2d vastaus — starts with lower-case "noin 3 %" — "Noin".
+- [Minor] rubrics — "Laskee…" and "Kirjoitin…" mix two voices in one card — use one (shared criteria; for the teacher).
 
 ## Checked
-- Own Playwright captures of preview/fi-easy/FY3-sovella.html with solutions opened (no rebuild), 390 and 1280 px: opening with the new lead sentence, the pressure cooker model answer with the rewritten sentence, a Järkevyys block.
-- Graph fig-easy-390-0.
-- Whole page: no horizontal overflow, KaTeX errors, raw dollar signs or script errors at either width.
-- Focused on the changes since the previous PASS; the other tiles were not re-read.
+- Own Playwright captures of preview/fi-easy/FY3-sovella.html, all details opened, no rebuild: every full-page tile at 390 px (three tasks, tables, graph, mallivastaukset, rubrics, footer).
+- Every 1280 px tile at reduced scale (my crop cut the left edge), plus uncropped frames of the opening and graph.
+- Solar graph: axes, units, points, curve and tangent legible; decimal commas correct.
+- No horizontal overflow, KaTeX errors, raw dollar signs or script errors. Figure enlargement not tested.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

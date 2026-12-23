@@ -5,13 +5,20 @@ CONTENT-HASH: 084b999868939624
 None.
 
 ## Polish
-1. solutions.md, s2 d, and the answer in tasks.json: 4190 · 17 : (2.26 · 10^6) = 0.03152, which rounds to 0.032, not 0.031. The final answer (about 3 %) and the tolerance are unaffected. The same value is in the easy Finnish version.
-2. solutions.md, s3 c: the bracket is broken in "(part d) estimates the effect of warming)".
-3. solutions.md, s3 d: the conclusion ("The calculated time is a rough estimate...") has run into the last bullet, about temperature. It should be a paragraph of its own.
+1. s2 d, solutions.md and the answer in tasks.json: 4190 · 17 : (2.26 · 10^6) = 0.0315, which rounds to 0.032, not 0.031. The answer given (about 3 %) and the tolerance are unaffected.
+2. s2 d, last criterion: the statement does not ask for a danger or an assumption. A full account of what happens (steam and boiling water burst out) comes close to it, but adding "What danger is there?" would make the point fair.
+3. solutions.md, s3 c: broken bracket, "(part d) estimates the effect of warming)".
+4. solutions.md, s3 d: the conclusion has run into the temperature bullet. The model answer also gives no overall judgement of shorter or longer, only one per assumption.
+5. s2 table: 232.3 kPa at 125 °C; steam tables give about 232.2. The row is not used.
 
 ## Checked
-- The only change since the version passed before is the reasonableness of s2 a: the temperature lies between the table values as the pressure lies relative to the two table pressures. Right: both are 40 % of the way.
-- One script recomputed every number again. s1: 237 W, 0.594, loss 118.7 W, balance about 60 K above the air. s2: 117.0 °C, 0.127 kg, 3.15 %, about 70 l of steam; with r at 117 °C 0.130 kg. s3: 248.15 kPa, 10.3 cm³, 14.7 l, 725 l, 36.3 min, 89 min at the surface, 37 °C/6 °C ratio 1.11.
-- Points equal their criteria (15 + 15 + 15). The assumptions the solutions use are stated in the tasks.
-- Safety wording follows the guardrails. The scope is FY3 only. The model-made data of s1 is declared.
-- The hash was the same at the start and the end.
+- Full review: read all of tasks.json (every rubric and detail), solutions.md, figures.json, answers.py and figures.py. No diff was used. Of the Finnish original, only the s2 d criterion and value were looked at.
+- Recomputed with my own script from the task data:
+  - s1: 237 W (chords 229 and 223 W, inside the accepted range), 0.594, loss 118.7 W, balance about 61 K above the air. The table follows the declared model within 0.14 K.
+  - s2: 117.0 °C, 0.127 kg (0.130 with r at 117 °C), 3.15 %, 43 g, 2.4 mol, about 70 l.
+  - s3: 248.15 kPa, 10.3 cm³, 14.7 l, 725 l, 36.3 min, 89 min at the surface, warming +11 %.
+- Directions of every assumption in s1 e and s3 d are right.
+- Boiling, flash vaporisation and heat-loss mechanisms are right. Breathing and lid safety follow the guardrails.
+- Points add up (15 + 15 + 15); scope is FY3; the s1 data are declared as calculated.
+- Figure: drew the model graph; tangent, chord and points agree with the data. Labels were read as source, not typeset; the built page was not opened.
+- Hash the same at the start and the end.
