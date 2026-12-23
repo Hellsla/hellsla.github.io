@@ -20,18 +20,20 @@ Kun FY1–FY8:n viimeistelyt ovat mainissa, puhtaasta mainista kansiossa `fysiik
 Sen jälkeen `booklets/` commitoidaan omaan PR:ään. Koeajo ilman `--publish`ia (4 ydintä, 3 kurssia rinnakkain) kesti
 8–9 minuuttia; sivuston rakennus sitä ennen noin 10 minuuttia.
 
-## Odottaa opettajan sanoja (ei viety)
+## Opettajan hyväksymät tekstit (B 762, viety)
 
-**6. Tulostusohje** (`lang/*.json`, `booklets.print_2`), ehdotus:
-- fi: "Tulosta vihkotulostuksena (A4 vaaka, kaksipuolinen, käännä lyhyeltä reunalta), taita ja nido. Kuvat ovat värillisiä: nopeus, kiihtyvyys ja voima erottuvat väreistä."
-- en: "Print as a booklet (A4 landscape, both sides, flip on the short edge), then fold and staple. The figures are in colour: velocity, acceleration and force are told apart by colour."
-- fi-easy: "Valitse tulostimesta vihkotulostus (A4 vaaka, kaksipuolinen, käännä lyhyeltä reunalta). Taita ja nido. Tulosta väreillä, koska kuvissa on värejä."
+**6. Tulostusohje** (`booklets.print_2`): "Tulosta vihkotulostuksena (A4 vaaka, kaksipuolinen, käännä lyhyeltä
+reunalta), taita ja nido." en ja fi-easy pysyvällä hyväksynnällä A1.
+
+**12. Painoksen päiväys** etukannen alareunassa: "Painos 23.12.2026" (en "Edition 23 December 2026"), päivä on vihkon
+rakennus- eli julkaisupäivä, sama kuin `booklets.json`:iin kirjattu. Näyte: `04-kansi.webp`.
+
+Selkosuomenkielisiä vihkoja ei julkaista vielä (B 762).
+
+## Odottaa opettajan sanoja (ei viety)
 
 **10. Selkosuomen merkintä kanteen:** paikka on valmis. Lisätään `scripts/print_book.py`:n `TEXT["fi-easy"]`-riville
 `"lang_mark": "Selkeä suomi"` (ehdotettu teksti).
-
-**12. Painoksen päiväys kanteen:** ehdotus etukannen alareunaan "Painos 2027 · tulostettu pvm 23.12.2026"
-(versio `korjaukset.current_version()`, päivä rakennuspäivä). Toteutus on noin viisi riviä `front_html`:ssä.
 
 ## Kirjattu, ei korjata nyt
 

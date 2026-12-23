@@ -10,7 +10,7 @@ whole chapters, module boundaries preferred, the pages of every part a multiple 
 A part is: front cover, inside cover (the course contents, with the parts), the chapters (page numbers run through the course,
 chapter 1 is page 1), blank filler pages, back cover.
 Reads the built site/ pages (not committed), so build the site first. Needs playwright, segno, pypdf and reportlab."""
-import argparse, html, io, json, pathlib, re, sys
+import argparse, datetime, html, io, json, pathlib, re, sys
 
 import segno
 from pypdf import PdfReader, PdfWriter, PageObject, Transformation
@@ -31,13 +31,13 @@ A5 = (148 * MM, 210 * MM)
 TEXT = {
     "fi": {"qr": "Simulaatio, tehtävät ja malliratkaisut verkossa", "toc": "Sisällys",
            "course_qr": "Kurssi verkossa", "note": "Teoria ja esimerkit verkkomateriaalista Ruukkilabra",
-           "cover_part": "{course}, osa {k}/{n}", "toc_part": "Osa {k}/{n} · luvut {a}–{b}", "toc_part_one": "Osa {k}/{n} · luku {a}"},
+           "cover_part": "{course}, osa {k}/{n}", "toc_part": "Osa {k}/{n} · luvut {a}–{b}", "toc_part_one": "Osa {k}/{n} · luku {a}", "edition": "Painos {date}"},
     "fi-easy": {"qr": "Simulaatio, tehtävät ja ratkaisut verkossa", "toc": "Sisällys",
                 "course_qr": "Kurssi verkossa", "note": "Teoria ja esimerkit verkkomateriaalista Ruukkilabra",
-                "cover_part": "{course}, osa {k}/{n}", "toc_part": "Osa {k}/{n} · luvut {a}–{b}", "toc_part_one": "Osa {k}/{n} · luku {a}"},
+                "cover_part": "{course}, osa {k}/{n}", "toc_part": "Osa {k}/{n} · luvut {a}–{b}", "toc_part_one": "Osa {k}/{n} · luku {a}", "edition": "Painos {date}"},
     "en": {"qr": "Simulation, tasks and model solutions online", "toc": "Contents",
            "course_qr": "The course online", "note": "Theory and worked examples from Ruukkilabra",
-           "cover_part": "{course}, part {k}/{n}", "toc_part": "Part {k}/{n} · chapters {a}–{b}", "toc_part_one": "Part {k}/{n} · chapter {a}"},
+           "cover_part": "{course}, part {k}/{n}", "toc_part": "Part {k}/{n} · chapters {a}–{b}", "toc_part_one": "Part {k}/{n} · chapter {a}", "edition": "Edition {date}"},
 }
 
 # The book keeps the opening (title, question, picture, goals), the theory and the worked examples. Everything a
@@ -253,6 +253,7 @@ h1{font:600 20pt/1.22 "Fraunces",Georgia,serif;margin:4mm 0 0;max-width:112mm;co
 .illu{display:block;width:58.2mm;height:47.6mm;margin:-1mm 0 0 auto}
 .foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:6mm}
 .school{width:54mm;height:auto}
+.edition{font-size:8pt;color:#474c5b;white-space:nowrap}
 .back{break-before:page;justify-content:space-between;align-items:center;text-align:center}
 .back .symbol{width:30mm;height:auto;margin-top:10mm}
 .back .note{font-size:9pt;color:#474c5b;margin:6mm 0 0;max-width:90mm;line-height:1.45}
@@ -294,9 +295,16 @@ def _lang_mark(t):
     return f'<p class="lang-mark">{html.escape(t["lang_mark"])}</p>' if t.get("lang_mark") else ""
 
 
-def front_html(course, lang, course_title, titles, starts, bounds, part, illu_dir=None):
+def edition_line(lang, date):
+    """The cover's edition line (B 762, teacher 2026-12-23): the booklet's publication day."""
+    text = (f"{date.day} {('January February March April May June July August September October November December').split()[date.month - 1]} "
+            f"{date.year}" if lang == "en" else f"{date.day}.{date.month}.{date.year}" )
+    return TEXT[lang]["edition"].format(date=text)
+
+
+def front_html(course, lang, course_title, titles, starts, bounds, part, illu_dir=None, date=None):
     """The front cover and the inside cover of part `part` (1-based). titles: the chapters' titles as HTML; starts: the page number
-    of each chapter (chapter 1 is page 1); bounds: the parts as (first chapter, end chapter) pairs."""
+    of each chapter (chapter 1 is page 1); bounds: the parts as (first chapter, end chapter) pairs; date: the publication day (today)."""
     t = TEXT[lang]
     n = len(bounds)
     a, b = bounds[part - 1]
@@ -313,7 +321,7 @@ def front_html(course, lang, course_title, titles, starts, bounds, part, illu_di
                       f'<div class="rule"></div><div class="code">{course}<span>{html.escape(t["cover_part"].format(course="", k=part, n=n))}</span></div>'
                       f'<h1>{html.escape(course_title)}</h1>{_lang_mark(t)}<ul class="chs">{chs}</ul>{ill_html}'
                       f'<div class="foot"><img class="school" src="{(BRAND / "kiviruukin-lukio-rivi-musta.svg").as_uri()}" '
-                      f'alt="Kiviruukin lukio"></div></div>'
+                      f'alt="Kiviruukin lukio"><span class="edition">{html.escape(edition_line(lang, date or datetime.date.today()))}</span></div></div>'
                       f'<h2>{t["toc"]}</h2><ol>{rows}</ol>')
 
 
@@ -431,9 +439,10 @@ def main():
         starts = [1 + sum(sizes[:i]) for i in range(len(sizes))]       # chapter 1 is page 1
         bounds = choose_parts(course, a.lang, sizes, a.max_sheets)
         fronts = []
+        today = datetime.date.today()                              # the cover's edition day and booklets.json's
         for k in range(1, len(bounds) + 1):
             front_file = out / f".{course}-{a.lang}-front.html"        # a file, so the page may load KaTeX's file:// CSS
-            front_file.write_text(front_html(course, a.lang, course_title, titles, starts, bounds, k), encoding="utf-8")
+            front_file.write_text(front_html(course, a.lang, course_title, titles, starts, bounds, k, date=today), encoding="utf-8")
             page.goto(front_file.as_uri(), wait_until="networkidle")
             front_file.unlink()
             front = PdfReader(io.BytesIO(page.pdf(format="A5", prefer_css_page_size=True)))
@@ -449,7 +458,6 @@ def main():
     if a.publish:
         import booklets
         booklets.forget(course, a.lang)          # an earlier cut of this course and language is replaced as a whole
-    import datetime
     for k, (fa, fb) in enumerate(bounds, 1):
         book = PdfWriter()
         for pg in fronts[k - 1].pages:
@@ -469,7 +477,7 @@ def main():
         print(f"{course}-{a.lang} part {k}/{len(bounds)}: chapters {fa + 1}-{fb}, {sum(sizes[fa:fb])} chapter pages, "
               f"{n} A5 pages ({pad} blank), {n // 4} A4 sheets; {a5.name}")
         if a.publish:   # Vihkot (teacher 2026-11-07): the page lists booklets/; build.py copies it to site/vihkot/
-            booklets.record(course, a.lang, k, len(bounds), fa + 1, fb, a5, n, a.max_sheets, datetime.date.today().isoformat())
+            booklets.record(course, a.lang, k, len(bounds), fa + 1, fb, a5, n, a.max_sheets, today.isoformat())
     if a.publish:
         print("published the A5 files to booklets/; rebuild the site (python scripts/build.py)")
 
