@@ -302,5 +302,26 @@ with sync_playwright() as pw:
     pg.goto((SITE / f"{OPEN}.html").as_uri() + "#" + stages[5]); pg.wait_for_timeout(1200)
     expect("82.1: a link with its own anchor (the teacher's) opens that stage whatever the record says",
            pg.evaluate("(id) => { const t = document.getElementById(id).getBoundingClientRect().top; return t > 0 && t < 200; }", stages[5]))
+    # the large tile on a phone (teacher 2026-12-23): two columns from 360 px, the rows it had under that; in fi, en and fi-easy
+    TILE = ("(() => { const b = document.getElementById('jatka'), R = (e) => e.getBoundingClientRect(), t = R(b), x = R(b.querySelector('.tile-start-text')), c = [...b.querySelectorAll('a.button, button')].map(R);"
+            " return { fits: document.documentElement.scrollWidth <= innerWidth && [x, ...c].every(r => r.left >= t.left && r.right <= t.right + .5 && r.top >= t.top && r.bottom <= t.bottom + .5),"
+            " big: c.every(r => r.width >= 44 && r.height >= 44), beside: c.every(r => r.left >= x.right - .5), stacked: c.length < 2 || c[0].bottom <= c[1].top, n: c.length, h: Math.round(t.height) }; })()")
+    for pre in ("", "en/", "fi-easy/"):
+        if not (SITE / pre / "index.html").is_file(): continue
+        for w in (320, 360, 390):
+            for started in (False, True):
+                pg = b.new_page(viewport={"width": w, "height": 740}); pg.goto((SITE / pre / "index.html").as_uri())
+                if started:
+                    pg.evaluate("([pre, f]) => { localStorage.setItem('ruukkilabra:' + pre + f, JSON.stringify({ done: ['a'], of: 7 })); localStorage.setItem('ruukkilabra:viimeisin', JSON.stringify({ pre, file: f + '.html', num: 'FY1 · 8', title: 'Oma kokeellinen tutkimus: suunnittelu, toteutus ja raportointi', n: 4, of: 7 })); }", [pre, "fy1-8"])
+                    pg.reload(); pg.wait_for_timeout(150)
+                t = pg.evaluate(TILE)
+                expect(f"{pre}index.html at {w} px, {'started' if started else 'new'}: the large tile holds its text and its 44 px buttons, {'beside the text, Jatka over Tyhjennä' if w >= 360 else 'in rows'}, no sideways scroll",
+                       t["fits"] and t["big"] and t["n"] == (2 if started else 1) and (t["beside"] and t["stacked"]) == (w >= 360), t)
+                if started and w == 360:   # the narrowest two-column tile: every word of every chapter name fits the text column, so none is cut inside a syllable
+                    wide = pg.evaluate("(() => { const t = document.querySelector('.tile-start-title'), col = t.getBoundingClientRect().width, s = document.createElement('span'); s.style.cssText = 'white-space:nowrap;position:absolute;visibility:hidden'; t.append(s);"
+                                       " const ws = new Set(); document.querySelectorAll('a.tile[data-chapters]').forEach(a => JSON.parse(a.dataset.chapters).forEach(c => String(c[2]).replace(/\\$[^$]*\\$/g, 'x').split(/\\s+/).forEach(x => x.split(/(?<=-)/).forEach(y => ws.add(y)))));"
+                                       " const out = [...ws].filter(x => { s.textContent = x; return s.getBoundingClientRect().width > col; }); s.remove(); return out; })()")
+                    expect(f"{pre}index.html at 360 px: no word of a chapter name is wider than the large tile's text column", not wide, wide)
+                pg.close()
     b.close()
 print("\n" + ("all passed" if not fails else f"{fails} failed")); sys.exit(1 if fails else 0)
