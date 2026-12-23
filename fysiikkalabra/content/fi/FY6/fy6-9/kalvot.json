@@ -1,0 +1,157 @@
+{
+ "title": "Akut ja latauspiiri",
+ "slides": [
+  {"type": "title", "id": "otsikko", "eyebrow": "FY6 · luku 9", "fig": "kalvo/title",
+   "keys": ["**Paristo** ja **akku**", "Akun **kapasiteetti** $Q$ ja energia $W$", "**Latauspiiri** ja latausvirta $I$"],
+   "notes": "Paljasta virran suunta. Kysy ensin: mihin suuntaan virta kulkee akun läpi, kun akkua ladataan?"},
+
+  {"type": "tilanne", "id": "miksi", "title": "Miksi viimeiset prosentit kestävät?", "cols": "c64",
+   "left": [{"img": "pics/fy6/fy6-9-hero.webp", "alt": "Älypuhelin latautuu puisella pöydällä illalla.", "f": false}],
+   "right": [
+     {"p": "Puhelimen akussa on jäljellä $10\\,\\%$.", "f": false},
+     {"p": "Puolessa tunnissa varaustaso nousee noin puoleen."},
+     {"p": "Viimeiset kymmenen prosenttia vievät lähes yhtä kauan kuin koko alkuosa."},
+     {"p": "Laturi on koko ajan sama. **Mikä muuttuu?**"}
+   ],
+   "notes": "Kerää selitykset ja kirjaa ne taululle. Niihin palataan kalvolla 14."},
+
+  {"type": "ennusta", "id": "ennuste1", "title": "Miten latausvirta muuttuu?", "box": "Ennusta",
+   "left": [
+     {"p": "Tyhjää akkukennoa ladataan laturilla, jonka jännite pysyy $4{,}5\\,\\text{V}$:ssa. Alussa virta on ${n:sim-I:2}\\,\\text{A}$.", "f": false},
+     {"options": [{"fig": "kalvo/opt-const"}, {"fig": "kalvo/opt-rise"}, {"fig": "kalvo/opt-fall", "right": true}, {"fig": "kalvo/opt-hump"}], "f": false},
+     {"p": "**C:** lähdejännite kasvaa, joten sen ero laturin jännitteeseen pienenee."}
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkistakaa kokeella seuraavalla kalvolla."},
+
+  {"type": "kokeile", "id": "koe1", "title": "Koe 1: muuta vain latauksen kestoa", "poster": "fy6-9/latauspiiri",
+   "notes": "$U_\\text{lat} = 4{,}5\\,\\text{V}$, $R = 0{,}40\\,\\Omega$, alussa tyhjä. Kestot $0$, $0{,}5$, $1{,}0$ ja $1{,}5\\,\\text{h}$. Mallin virta: ${n:koe1-t0.0-I:2}$, ${n:koe1-t0.5-I:2}$, ${n:koe1-t1.0-I:2}$ ja ${n:koe1-t1.5-I:2}\\,\\text{A}$."},
+
+  {"type": "tilanne", "id": "akku", "title": "Paristo, akku ja virran suunta", "cols": "c46",
+   "left": [
+     {"p": "**Paristo** on kertakäyttöinen, **akku** ladattava.", "f": false},
+     {"p": "Purkautuessa kemiallista energiaa muuttuu sähköenergiaksi."},
+     {"p": "Ladattaessa virta kulkee akun sisällä **plusnavalta miinusnavalle**."},
+     {"p": "Akku on neutraali sekä täynnä että tyhjänä."}
+   ],
+   "right": [{"fig": "fy6-9/purku-lataus", "crop": "0 0 600 384", "f": false}],
+   "notes": "Akku ei varastoi varausta vaan kemiallista energiaa."},
+
+  {"type": "muistiinpano", "id": "kapasiteetti", "title": "Akun kapasiteetti", "cols": "c46",
+   "left": [
+     {"p": "**Kapasiteetti** $Q$: varaus, jonka täysi akku siirtää piirin läpi ennen tyhjenemistä.", "f": false},
+     {"p": "Kun virta on vakio:", "f": false},
+     {"math": "Q = It", "main": true},
+     {"p": "$1\\,\\text{Ah} = 3600\\,\\text{C}$"},
+     {"p": "Akun energia ($U$ nimellisjännite):", "f": "w"},
+     {"math": "W = UQ", "main": true, "f": "w"},
+     {"p": "$1\\,\\text{Wh} = 3600\\,\\text{J}$", "f": "w"}
+   ],
+   "right": [{"fig": "fy6-9/kapasiteetti", "crop": "20 0 566 336", "f": false}],
+   "notes": "Kuvaajan alle jäävä pinta-ala on varaus: $0{,}50\\,\\text{A} \\cdot 4{,}0\\,\\text{h} = 2{,}0\\,\\text{Ah}$."},
+
+  {"type": "pohdi", "id": "vertailu", "title": "Kummassa on enemmän energiaa?", "cols": "c46",
+   "left": [
+     {"p": "Varavirtalähde vai kannettavan tietokoneen akku?", "f": false},
+     {"p": "Varavirtalähde:", "f": "a"},
+     {"math": "W = 3{,}7\\,\\text{V} \\cdot 10{,}0\\,\\text{Ah} = {n:mis-pb:2}\\,\\text{Wh}", "f": "a"},
+     {"p": "Kannettava:", "f": "a"},
+     {"math": "W = 11{,}4\\,\\text{V} \\cdot 4{,}0\\,\\text{Ah} = {n:mis-laptop:3}\\,\\text{Wh}", "f": "a"},
+     {"answer": "**Kannettavan akussa.**", "f": "a"},
+     {"p": "Ampeeritunti on varauksen yksikkö, ei energian.", "f": "a"}
+   ],
+   "right": [{"fig": "kalvo/banks", "f": false}],
+   "notes": "Moni vertaa pelkkiä milliampeeritunteja. Pyydä arvaus ennen laskua."},
+
+  {"type": "muistiinpano", "id": "latauspiiri", "title": "Latauspiiri ja latausvirta", "cols": "c46",
+   "left": [
+     {"p": "Jännitelaki silmukassa:", "f": false},
+     {"math": "U_\\text{lat} - RI - R_\\text{s} I - E = 0", "f": false},
+     {"math": "I = \\frac{U_\\text{lat} - E}{R + R_\\text{s}}", "main": true},
+     {"p": "Akku latautuu vain, kun $U_\\text{lat} > E$."},
+     {"p": "Napajännite latauksessa:", "f": "u"},
+     {"math": "U = E + R_\\text{s} I", "f": "u"}
+   ],
+   "right": [{"fig": "fy6-9/latauspiiri", "crop": "30 26 564 326", "f": false}],
+   "notes": "$R$ on laturin ja johtojen resistanssi, $R_\\text{s}$ akun sisäinen resistanssi ja $E$ lähdejännite."},
+
+  {"type": "tilanne", "id": "potentiaali", "title": "Potentiaali latauspiirin silmukassa", "cols": "c64",
+   "left": [{"fig": "kalvo/potential", "crop": "28 0 572 340", "f": false}],
+   "right": [
+     {"p": "Laturissa potentiaali **nousee** $4{,}5\\,\\text{V}$.", "f": false},
+     {"p": "Vastuksessa $R$ ja sisäisessä resistanssissa se **laskee**."},
+     {"p": "Akussa se laskee vielä $E$:n verran."},
+     {"p": "Akun plusnavassa $3{,}62\\,\\text{V}$ on napajännite."}
+   ],
+   "notes": "$R = 0{,}40\\,\\Omega$, $R_\\text{s} = 0{,}10\\,\\Omega$, $E = 3{,}40\\,\\text{V}$, $I = 2{,}2\\,\\text{A}$. Nousu $4{,}5\\,\\text{V} = 0{,}88 + 0{,}22 + 3{,}40\\,\\text{V}$."},
+
+  {"type": "esimerkki", "id": "esim", "title": "Akkukennon lataaminen", "box": "Esimerkki 1", "cols": "c46",
+   "left": [
+     {"p": "Akkukennon lähdejännite on $3{,}70\\,\\text{V}$ ja sisäinen resistanssi $0{,}10\\,\\Omega$. Laturin jännite on $4{,}20\\,\\text{V}$, ja laturin ja johtojen resistanssi on $0{,}15\\,\\Omega$.", "f": false},
+     {"p": "**a)** Kuinka suuri on latausvirta?", "f": false},
+     {"p": "**b)** Mikä on kennon napajännite latauksen aikana?", "f": false}
+   ],
+   "right": [{"fig": "kalvo/ex", "f": false}],
+   "notes": "Sama esimerkki on luvun sivulla. Kysy ensin: mikä luvuista on $E$ ja mikä $U_\\text{lat}$?"},
+
+  {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: akkukennon lataaminen", "box": "Ratkaisu 1", "cols": "c64",
+   "left": [
+     {"h": "a) Jännitelaki, ratkaistaan virta"},
+     {"math": "I = \\frac{U_\\text{lat} - E}{R + R_\\text{s}}", "main": true},
+     {"math": "I = \\frac{4{,}20\\,\\text{V} - 3{,}70\\,\\text{V}}{0{,}15\\,\\Omega + 0{,}10\\,\\Omega} = {n:ex-I:2}\\,\\text{A}"},
+     {"h": "b) Latauksessa napajännite on suurempi kuin $E$"},
+     {"math": "U = E + R_\\text{s} I = 3{,}70\\,\\text{V} + 0{,}10\\,\\Omega \\cdot {n:ex-I:2}\\,\\text{A} = {n:ex-U:3}\\,\\text{V}"},
+     {"answer": "$I = {n:ex-I:2}\\,\\text{A}$ ja $U = {n:ex-U:3}\\,\\text{V}$"}
+   ],
+   "right": [{"fig": "kalvo/ex-i", "f": false}],
+   "notes": "Järkevyys: $4{,}20\\,\\text{V} - 0{,}15\\,\\Omega \\cdot 2{,}0\\,\\text{A} = 3{,}90\\,\\text{V}$. Ilman $E$:tä virraksi tulisi ${n:ex-noE:3}\\,\\text{A}$."},
+
+  {"type": "ennusta", "id": "ennuste2", "title": "Mitä liian pieni laturin jännite tekee?", "box": "Ennusta", "cols": "c46",
+   "left": [
+     {"p": "Kennon lähdejännite on $4{,}04\\,\\text{V}$ ja laturin vain $3{,}6\\,\\text{V}$. Laturissa ei ole diodia.", "f": false},
+     {"p": "**A** Kenno latautuu hitaammin.", "f": false},
+     {"p": "**B** Virtaa ei kulje.", "f": false},
+     {"p": "**C** Kenno purkautuu laturiin.", "f": false},
+     {"p": "**D** Kenno latautuu kuten ennenkin.", "f": false},
+     {"answer": "**C.** Virta kääntyy: $I = {n:koe2-U3.6-I:2}\\,\\text{A}$.", "f": "a"}
+   ],
+   "right": [{"fig": "kalvo/low", "f": false}],
+   "notes": "Jokainen valitsee ennen paljastusta. $I = (3{,}6 - 4{,}04)\\,\\text{V} : 0{,}50\\,\\Omega$."},
+
+  {"type": "kokeile", "id": "koe2", "title": "Koe 2: muuta vain laturin jännitettä", "poster": "fy6-9/latauspiiri",
+   "notes": "Varaustaso alussa $80\\,\\%$, kesto $0$, $R = 0{,}40\\,\\Omega$. $U_\\text{lat}$ = $3{,}6$, $4{,}0$, $4{,}2$ ja $4{,}6\\,\\text{V}$. Mallin virta: ${n:koe2-U3.6-I:2}$, ${n:koe2-U4.0-I:1}$, ${n:koe2-U4.2-I:2}$ ja ${n:koe2-U4.6-I:3}\\,\\text{A}$."},
+
+  {"type": "pohdi", "id": "hidastuu", "title": "Selitä nyt: miksi lataus hidastuu lopussa?", "cols": "c46",
+   "left": [
+     {"p": "Laturin jännite pysyy samana.", "f": false},
+     {"p": "Akun lähdejännite $E$ **kasvaa**, kun akku latautuu.", "f": "a"},
+     {"p": "Erotus $U_\\text{lat} - E$ pienenee, joten virta $I$ pienenee.", "f": "a"},
+     {"p": "(Kuvaaja on mallista.) Oikea litiumioniakku: ensin virta on likimain vakio, ja jännitteen ylärajalla virta pienenee vähitellen.", "f": "b"}
+   ],
+   "right": [{"fig": "kalvo/it", "f": false}],
+   "notes": "Palaa alun selityksiin. Kuvaaja on yksinkertaistetusta mallista; todellista akkua ohjaa elektroniikka."},
+
+  {"type": "muistiinpano", "id": "energia", "title": "Energia latauksessa", "cols": "c46",
+   "left": [
+     {"p": "Laturin antama energia:", "f": false},
+     {"math": "W_\\text{lat} = U_\\text{lat} Q", "f": false},
+     {"p": "Vain lähdejännitteen osuus varastoituu kemialliseksi energiaksi."},
+     {"p": "Loput muuttuvat resistanssien $R$ ja $R_\\text{s}$ sisäenergiaksi."},
+     {"math": "\\eta = \\frac{W_\\text{akku}}{W_\\text{lat}}", "main": true, "f": "e"},
+     {"p": "Kuvan akku: $\\eta \\approx {n:full-eta:2}\\,\\%$", "f": "e"}
+   ],
+   "right": [{"fig": "fy6-9/energia", "crop": "24 24 560 310", "f": false}],
+   "notes": "Kuvassa $2{,}0\\,\\text{Ah}$:n akku ladataan tyhjästä täyteen $4{,}5\\,\\text{V}$:n laturilla: $9{,}0\\,\\text{Wh}$ laturista, $7{,}6\\,\\text{Wh}$ akkuun."},
+
+  {"type": "pohdi", "id": "pikalataus", "title": "Mitä nopeampi lataus maksaa?", "cols": "c46",
+   "left": [
+     {"p": "Tyhjä kenno ladataan täyteen laturilla $4{,}4\\,\\text{V}$, $4{,}6\\,\\text{V}$ tai $5{,}0\\,\\text{V}$.", "f": false},
+     {"p": "Mallin kenno: $2{,}0\\,\\text{Ah}$, $R + R_\\text{s} = 0{,}50\\,\\Omega$.", "f": false},
+     {"p": "Suurempi jännite: suurempi virta ja nopeampi lataus.", "f": "a"},
+     {"p": "Latausaika: ${n:koe3-U4.4-tfull:2}\\,\\text{h}$, ${n:koe3-U4.6-tfull:2}\\,\\text{h}$ ja ${n:koe3-U5.0-tfull:2}\\,\\text{h}$", "f": "a"},
+     {"p": "Hyötysuhde: ${n:koe3-U4.4-eta:2}\\,\\%$, ${n:koe3-U4.6-eta:2}\\,\\%$ ja ${n:koe3-U5.0-eta:2}\\,\\%$", "f": "b"},
+     {"answer": "Suurempi osa energiasta muuttuu sisäenergiaksi.", "f": "b"}
+   ],
+   "right": [{"fig": "kalvo/fast", "f": false}],
+   "notes": "Kysy ensin, mitä suurempi laturin jännite tekee virralle. Luvut ovat mallin laskemia, eivät mittauksia."}
+ ]
+}

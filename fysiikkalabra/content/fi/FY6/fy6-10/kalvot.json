@@ -1,0 +1,443 @@
+{
+ "title": "Sähkövaraus ja Coulombin laki",
+ "calc": {
+  "F4": "8.988*12*8.0/0.060**2/100000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 10",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Sähkövaraus** ja alkeisvaraus",
+    "Varaus **säilyy**",
+    "**Coulombin laki**"
+   ],
+   "notes": "Paljasta nuolet: erimerkkiset vetävät, samanmerkkiset hylkivät. Kysy ensin, mihin suuntaan voimat osoittavat."
+  },
+  {
+   "type": "tilanne",
+   "id": "herata",
+   "title": "Miksi ilmapallo jää kiinni seinään?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-10/hero",
+     "crop": "230 70 730 480",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Villapaitaan hierottu ilmapallo pysyy seinässä ilman teippiä.",
+     "f": false
+    },
+    {
+     "p": "Hiuksiin hierottu kampa nostaa paperisilppua.",
+     "f": false
+    },
+    {
+     "p": "**Seinä ja paperi eivät ole varautuneet.** Miksi veto syntyy?"
+    }
+   ],
+   "notes": "Näytä ilmapallo ja seinä. Kerää arvaukset taululle; niihin palataan kalvolla 7."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "varaus",
+   "title": "Sähkövaraus ja alkeisvaraus",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Sähkövaraus** $Q$, yksikkö coulombi $\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "Protoni $+e$, elektroni $-e$. Pienin vapaana esiintyvä varaus on **alkeisvaraus** $e$.",
+     "f": false
+    },
+    {
+     "math": "Q = ne",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "p": "$Q$ tässä varauksen suuruus, $n$: ylimääräisten tai puuttuvien elektronien määrä",
+     "f": "k"
+    },
+    {
+     "p": "$e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$",
+     "f": "k"
+    },
+    {
+     "p": "Kappale on varautunut, kun elektroneja on enemmän tai vähemmän kuin protoneja."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/signs",
+     "f": false
+    }
+   ],
+   "notes": "Varaus on aina kokonaisluku kertaa alkeisvaraus. Kysy: voiko varaus olla $0{,}5e$? (Ei.) Ilmapallo $-50\\,\\text{nC}$: noin $3{,}1 \\cdot 10^{11}$ ylimääräistä elektronia."
+  },
+  {
+   "type": "tilanne",
+   "id": "hankaus",
+   "title": "Hankaus siirtää elektroneja",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/hankaus",
+     "crop": "0 0 600 350",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Ilmapalloa hierotaan villaan."
+    },
+    {
+     "p": "Elektroneja siirtyy villasta palloon."
+    },
+    {
+     "p": "Pallo saa **negatiivisen** ja villa yhtä suuren **positiivisen** varauksen."
+    }
+   ],
+   "notes": "Korosta: hankaus ei synnytä varausta. Protonit pysyvät atomien ytimissä."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sailyminen",
+   "title": "Varauksen säilymislaki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Varausta **ei synny eikä häviä**.",
+     "f": false
+    },
+    {
+     "p": "Eristetyn systeemin kokonaisvaraus pysyy samana.",
+     "f": false
+    },
+    {
+     "p": "Varautua voi **hankauksessa**, **kosketuksessa** ja **influenssissa**."
+    },
+    {
+     "p": "Kaksi samanlaista metallipalloa jakaa kosketuksessa yhteisen varauksensa **tasan**.",
+     "f": "after"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/touch",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ennen paljastusta: mikä on kummankin varaus kosketuksen jälkeen?"
+  },
+  {
+   "type": "tilanne",
+   "id": "influenssi",
+   "title": "Influenssi ja polarisoituminen",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-10/influenssi",
+     "crop": "0 0 600 348",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Johde:** vapaat elektronit siirtyvät. Pallo pysyy neutraalina; varatuksi se jää vain, jos se yhdistetään hetkeksi maahan."
+    },
+    {
+     "p": "**Eriste:** molekyylit **polarisoituvat**."
+    },
+    {
+     "p": "Vastakkaismerkkinen varaus on lähempänä, joten veto voittaa."
+    }
+   ],
+   "notes": "Voima heikkenee etäisyyden kasvaessa, siksi lähempi varaus ratkaisee."
+  },
+  {
+   "type": "pohdi",
+   "id": "seina",
+   "title": "Miksi pallo pysyy seinässä? Kuka on oikeassa?",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Aino:** pallo vetää seinästä elektroneja itseensä, ja seinä varautuu positiiviseksi.",
+     "f": false
+    },
+    {
+     "p": "**Bea:** seinän molekyylien varaukset siirtyvät hieman, ja lähempänä olevat positiiviset päät vetävät palloa enemmän kuin negatiiviset hylkivät.",
+     "f": false
+    },
+    {
+     "p": "**Cem:** varattu kappale vetää kaikkia kappaleita kuten Maa.",
+     "f": false
+    },
+    {
+     "p": "**Bea.** Seinä pysyy neutraalina.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wall",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Negatiivinen pallo hylkii elektroneja, eikä seinästä siirry palloon varausta. Cem: samanmerkkiset varaukset hylkivät, joten ilmiö ei ole gravitaation kaltainen."
+  },
+  {
+   "type": "tilanne",
+   "id": "kipina",
+   "title": "Kipinä ovenkahvassa",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/spark",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Kuivana talvipäivänä kehosta purkautuu varaus, tyypillisesti **alle mikrocoulombin**."
+    },
+    {
+     "p": "Purkaus kestää noin mikrosekunnin."
+    },
+    {
+     "p": "Virta on hetken **ampeerin luokkaa**: $I = Q : t$."
+    }
+   ],
+   "notes": "Salamassa virta on paljon suurempi. Sähkövirta on varauksen siirtymistä."
+  },
+  {
+   "type": "tilanne",
+   "id": "kentta",
+   "title": "Varauksen ympärillä on sähkökenttä",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-10/kentta",
+     "crop": "0 0 600 325",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Kenttäviivan suunta** on voiman suunta pieneen positiiviseen testivaraukseen."
+    },
+    {
+     "p": "Positiivisesta ulospäin, negatiiviseen sisäänpäin."
+    },
+    {
+     "p": "Lähellä viivat ovat tiheässä: kenttä on voimakas."
+    }
+   ],
+   "notes": "Kentän voimakkuutta lasketaan vasta luvussa Homogeeninen sähkökenttä."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Etäisyys kaksinkertaistuu. Mitä voimalle käy?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Kaksi $+20\\,\\text{nC}$:n palloa: etäisyydellä $3{,}0\\,\\text{cm}$ voima on $F_0$. Ne siirretään $6{,}0\\,\\text{cm}$:n päähän.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** voima pienenee neljäsosaan."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee. Tarkistetaan seuraavaksi simulaatiolla."
+  },
+  {
+   "type": "kokeile",
+   "id": "etaisyys",
+   "title": "Mittaa: voima etäisyyden funktiona",
+   "poster": "fy6-10/coulomb",
+   "notes": "Varaukset $+20\\,\\text{nC}$. Lue voima etäisyyksillä $3{,}0$, $6{,}0$ ja $12\\,\\text{cm}$ ($4{,}0$; $1{,}0$; $0{,}25\\,\\text{mN}$). Merkitse pisteet ja vaihda vaaka-akseli etäisyyden neliön käänteisluvuksi. Lopuksi näytä kenttäviivat."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "coulomb",
+   "title": "Coulombin laki",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "F = k\\,\\frac{\\lvert q_1 q_2 \\rvert}{r^2}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "p": "$F$ voima ($\\text{N}$), $q_1, q_2$ varaukset ($\\text{C}$), $r$ etäisyys ($\\text{m}$)",
+     "f": "k"
+    },
+    {
+     "math": "k = 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N}\\,\\text{m}^2}{\\text{C}^2}",
+     "f": "k"
+    },
+    {
+     "p": "Kaksinkertainen etäisyys: voima **neljäsosaan**."
+    },
+    {
+     "p": "Voima ja vastavoima: $\\qf{\\overline{F}_{12}} = -\\qf{\\overline{F}_{21}}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-10/coulomb",
+     "crop": "0 0 600 364",
+     "f": false
+    }
+   ],
+   "notes": "Pistevaraukset; palloilla etäisyys mitataan keskipisteiden välillä. Suunta päätellään merkeistä."
+  },
+  {
+   "type": "pohdi",
+   "id": "vastavoima",
+   "title": "Pallon 2 varaus kaksinkertaistetaan. Miten voimat muuttuvat?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Ensin kumpikin varaus on $+20\\,\\text{nC}$. Pallon 2 varaus kasvatetaan $+40\\,\\text{nC}$:iin, etäisyys sama.",
+     "f": false
+    },
+    {
+     "p": "Kumpi voima kasvaa: palloon 1 vai palloon 2 vaikuttava?",
+     "f": false
+    },
+    {
+     "p": "**Molemmat kaksinkertaistuvat** ja pysyvät yhtä suurina.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/unequal",
+     "f": false
+    }
+   ],
+   "notes": "Yleinen virhe: suurempi varaus vaikuttaisi suuremmalla voimalla. Voit näyttää tämän simulaatiolla."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Kaksi palloa eristetangoilla",
+   "box": "Esimerkki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Pienten pallojen varaukset ovat $+12\\,\\text{nC}$ ja $-8{,}0\\,\\text{nC}$. Keskipisteiden etäisyys on $6{,}0\\,\\text{cm}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Vetävätkö vai hylkivätkö pallot toisiaan?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suuri on pallojen välinen sähköinen voima?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rods",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "title": "Ratkaisu: kaksi palloa",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Suunta merkeistä",
+     "f": "dir"
+    },
+    {
+     "p": "Erimerkkiset varaukset: pallot **vetävät** toisiaan.",
+     "f": "dir"
+    },
+    {
+     "h": "b) Coulombin laki, pistevaraukset"
+    },
+    {
+     "math": "F = k\\,\\frac{\\lvert q_1 q_2 \\rvert}{r^2}",
+     "main": true
+    },
+    {
+     "math": "F = 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N}\\,\\text{m}^2}{\\text{C}^2} \\cdot \\frac{12 \\cdot 10^{-9}\\,\\text{C} \\cdot 8{,}0 \\cdot 10^{-9}\\,\\text{C}}{(0{,}060\\,\\text{m})^2}"
+    },
+    {
+     "math": "F = {n:F4:4} \\cdot 10^{-4}\\,\\text{N}"
+    },
+    {
+     "answer": "Pallot vetävät toisiaan voimalla $F \\approx {n:esim-F:2}\\,\\text{mN}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rods-f",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: $10^{10} \\cdot 10^{-16} : 0{,}004 \\approx 2{,}5 \\cdot 10^{-4}$ (yksikkö $\\text{N}$). Voima vastaa noin ${n:esim-paino-mg:2}\\,\\text{mg}$:n massan painoa. Puolet lyhyemmällä etäisyydellä ${n:esim-F-puolet:2}\\,\\text{mN}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kolme",
+   "title": "Mikä on kokonaisvoima keskimmäiseen?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kaksi yhtä suurta samanmerkkistä varausta on samalla suoralla eri puolilla, yhtä kaukana keskimmäisestä.",
+     "f": false
+    },
+    {
+     "math": "\\qf{\\overline{F}} = \\qf{\\overline{F}_1} + \\qf{\\overline{F}_2}",
+     "f": false
+    },
+    {
+     "p": "**Nolla:** voimat ovat yhtä suuret ja vastakkaissuuntaiset, $\\overline{F} = \\overline{0}$.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/three",
+     "f": false
+    }
+   ],
+   "notes": "Usean varauksen voimat lasketaan erikseen ja summataan vektoreina."
+  }
+ ]
+}

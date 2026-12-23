@@ -141,7 +141,31 @@ def voltage():
     return crop(svg, -45, 0, 645, 346)
 
 
-FIGURES = {"symbols": symbols, "lamp-current": lamp_current, "voltage": voltage,
+def everyday():
+    """The three voltages of the table: an AA cell, a phone battery and a car battery."""
+    f = Fig("kal61-everyday", 560, "AA-paristo 1,5 volttia, puhelimen akku 3,7 volttia ja auton akku 12 volttia.", size=36)
+    # AA cell
+    f.rect(80, 70, 90, 190, "#2f6fbf", INK, 3, 10)
+    f.rect(108, 50, 34, 20, "#d0d5db", INK, 3, 3)
+    f.rect(80, 215, 90, 45, "#d0d5db", INK, 3, 6)
+    f.tex(125, 130, r"+", "middle", WHITE, 46)
+    f.tex(125, 305, r"1{,}5\,\text{V}", "middle", INK, 40, 170)
+    # phone
+    f.rect(245, 60, 120, 205, "#1f2933", INK, 3, 20)
+    f.rect(255, 78, 100, 160, "#eef0f2", None, 0, 6)
+    f.rect(284, 130, 42, 66, "none", INK, 4, 6); f.rect(296, 120, 18, 10, INK)
+    f.rect(290, 165, 30, 26, "#2f9e44")
+    f.circle(305, 251, 6, "#eef0f2")
+    f.tex(305, 305, r"3{,}7\,\text{V}", "middle", INK, 40, 170)
+    # car battery
+    f.rect(420, 110, 170, 150, "#3a414b", INK, 3, 8)
+    f.rect(440, 85, 36, 25, "#c92a2a", INK, 3, 3); f.rect(534, 85, 36, 25, "#1f2933", INK, 3, 3)
+    f.tex(458, 140, r"+", "middle", WHITE, 46); f.tex(552, 140, r"-", "middle", WHITE, 46)
+    f.tex(505, 305, r"12\,\text{V}", "middle", INK, 40, 170)
+    return crop(f.svg(), 60, 30, 550, 310)
+
+
+FIGURES = {"everyday": everyday, "symbols": symbols, "lamp-current": lamp_current, "voltage": voltage,
            "title": title, "bars-more-a": bars_more_a, "bars-equal": bars_equal, "bars-zero": bars_zero, "bars-more-b": bars_more_b,
            "loop-open": loop_open, "loop-resistor": loop_resistor, "loop-right": loop_right, "loop-one": loop_one,
            "spread": spread, "two-batteries": two_batteries}
