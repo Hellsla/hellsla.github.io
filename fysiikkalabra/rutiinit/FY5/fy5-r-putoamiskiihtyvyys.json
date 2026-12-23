@@ -55,6 +55,9 @@
     ],
     "tarkistus": "tavallinen"
    },
+   "rajoitteet": [
+    "x <= 2.5 * y^3"
+   ],
    "virheet": [
     {
      "id": "ei-neliota",
@@ -90,10 +93,10 @@
    "variantti": "planeetta",
    "syote": {
     "x": "8.95",
-    "y": "1.15",
+    "y": "1.85",
     "g": "9.81"
    },
-   "vastaus": "66.4"
+   "vastaus": "25.7"
   },
   {
    "variantti": "planeetta",

@@ -8,7 +8,7 @@
    },
    "kysymys": "How large is the acceleration of free fall on the surface of the planet?",
    "ratkaisu": [
-    "**Given and asked.** Given: $M_\\text{p}={{x}}\\,M$, $R_\\text{p}={{y}}\\,R$, $g=9.81\\,\\text{m/s}^2$. Asked: the acceleration of free fall $g_\\text{p}$",
+    "**Given and asked.** Given: $M$ and $R$ are the mass and radius of the Earth: $M_\\text{p}={{x}}\\,M$, $R_\\text{p}={{y}}\\,R$, $g=9.81\\,\\text{m/s}^2$. Asked: the acceleration of free fall $g_\\text{p}$",
     "**Principle.** At the surface the weight is the gravitational force, so $g=\\gamma M/R^2$. In the ratio of the planet to the Earth the constant $\\gamma$ cancels.",
     "**Formula.** $g=\\gamma\\dfrac{M}{R^2}$, $g_\\text{p}=\\gamma\\dfrac{M_\\text{p}}{R_\\text{p}^2}$, $g_\\text{p}=g\\cdot\\dfrac{M_\\text{p}/M}{(R_\\text{p}/R)^2}$",
     "**Conversions.** None needed: the units already match.",

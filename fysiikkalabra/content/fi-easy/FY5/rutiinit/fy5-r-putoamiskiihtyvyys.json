@@ -8,12 +8,12 @@
    },
    "kysymys": "Kuinka suuri putoamiskiihtyvyys on planeetan pinnalla?",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Annettu: $M_\\text{p}={{x}}\\,M$, $R_\\text{p}={{y}}\\,R$, $g=9{,}81\\,\\text{m/s}^2$. Kysytty: putoamiskiihtyvyys $g_\\text{p}$",
+    "**Annettu ja kysytty.** Annettu: $M$ on Maan massa ja $R$ Maan säde: $M_\\text{p}={{x}}\\,M$, $R_\\text{p}={{y}}\\,R$, $g=9{,}81\\,\\text{m/s}^2$. Kysytty: putoamiskiihtyvyys $g_\\text{p}$",
     "**Periaate.** Pinnalla paino on gravitaatiovoima, joten $g=\\gamma M/R^2$. Kun planeettaa verrataan Maahan, vakio $\\gamma$ häviää laskusta.",
     "**Kaava.** $g=\\gamma\\dfrac{M}{R^2}$, $g_\\text{p}=\\gamma\\dfrac{M_\\text{p}}{R_\\text{p}^2}$, $g_\\text{p}=g\\cdot\\dfrac{M_\\text{p}/M}{(R_\\text{p}/R)^2}$",
     "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
     "**Laskeminen.** $g_\\text{p}=9{,}81\\,\\text{m/s}^2\\cdot\\dfrac{ {{x}} }{ {{y}}^2 }$",
-    "**Vastaus.** $g_\\text{p}={{a}}\\,\\text{m/s}^2$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $g_\\text{p}={{a}}\\,\\text{m/s}^2$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Iso massa kasvattaa putoamiskiihtyvyyttä. Iso säde pienentää sitä."
    ]
   }

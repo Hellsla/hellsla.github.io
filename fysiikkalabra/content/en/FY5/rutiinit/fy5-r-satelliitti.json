@@ -4,7 +4,7 @@
  "variantit": {
   "nopeus": {
    "tilanne": {
-    "*": "A satellite moves around the Earth in a circular orbit at a height of ${{h}}\\,\\text{km}$. The radius of the Earth is ${{R}}\\,\\text{km}$."
+    "*": "A satellite moves around the Earth in a circular orbit at a height of ${{h}}\\,\\text{km}$. The radius of the Earth is ${{R}}\\,\\text{km}$. The product of the gravitational constant and the mass of the Earth is $\\gamma M=398.6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$."
    },
    "kysymys": "What is the speed of the satellite in its orbit?",
    "ratkaisu": [
@@ -16,23 +16,23 @@
     "**Answer.** $v={{a}}\\,\\text{km/s}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** A satellite in a low orbit moves at about $8\\,\\text{km/s}$"
    ],
-   "kuva_alt": "The Earth, a circular orbit around it and a satellite. R is the radius of the Earth and h the height of the orbit above the surface."
+   "kuva_alt": "The Earth, a circular orbit around it and a satellite. R is the radius of the Earth and h the height of the orbit above the surface. Not to scale."
   },
   "kiertoaika": {
    "tilanne": {
-    "*": "A satellite moves around the Earth in a circular orbit at a height of ${{h}}\\,\\text{km}$. The radius of the Earth is ${{R}}\\,\\text{km}$."
+    "*": "A satellite moves around the Earth in a circular orbit at a height of ${{h}}\\,\\text{km}$. The radius of the Earth is ${{R}}\\,\\text{km}$. The product of the gravitational constant and the mass of the Earth is $\\gamma M=398.6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$."
    },
    "kysymys": "How long does one orbit take?",
    "ratkaisu": [
     "**Given and asked.** Given: $h={{h}}\\,\\text{km}$, $R={{R}}\\,\\text{km}$, $\\gamma M=398.6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$. Asked: the period $T$",
     "**Principle.** Gravity is the only force and gives the normal acceleration. The radius of the orbit is $r=R+h$",
-    "**Formula.** $r=R+h$, $v=\\sqrt{\\dfrac{\\gamma M}{r}}$, $T=\\dfrac{2\\pi r}{v}$",
+    "**Formula.** $r=R+h$, $v=\\sqrt{\\dfrac{\\gamma M}{r}}$, $T=\\dfrac{2\\pi r}{v}$, $T=2\\pi\\sqrt{\\dfrac{r^3}{\\gamma M}}$",
     "**Conversions.** Kilometres to metres: $1\\,\\text{km}=1000\\,\\text{m}$. At the end $1\\,\\text{min}=60\\,\\text{s}$",
     "**Substitution.** $T=2\\pi\\sqrt{\\dfrac{(({{R}}+{{h}})\\cdot10^3\\,\\text{m})^3}{ 398.6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg} }}$",
     "**Answer.** $T={{a}}\\,\\text{min}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** In a low orbit one revolution takes about an hour and a half."
    ],
-   "kuva_alt": "The Earth, a circular orbit around it and a satellite. R is the radius of the Earth and h the height of the orbit above the surface."
+   "kuva_alt": "The Earth, a circular orbit around it and a satellite. R is the radius of the Earth and h the height of the orbit above the surface. Not to scale."
   }
  },
  "virheet": {

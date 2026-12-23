@@ -9,11 +9,11 @@
    "kysymys": "Kuinka suuri kappaleen nopeus on enimmillään?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin nopeus $v$",
-    "**Periaate.** Energia säilyy. Kauimpana energia on jousessa. Keskikohdassa se on liike-energiaa.",
-    "**Kaava.** $\\dfrac{1}{2}kA^2=\\dfrac{1}{2}mv^2$, $v=A\\sqrt{\\dfrac{k}{m}}$",
+    "**Periaate.** Energia säilyy. Kun kappale on kauimpana keskikohdasta, energia on jousessa. Keskikohdassa se on liike-energiaa.",
+    "**Kaava.** $\\tfrac{1}{2}kA^2=\\tfrac{1}{2}mv^2$, $v=A\\sqrt{\\dfrac{k}{m}}$",
     "**Muunnokset.** Muunna amplitudi metreiksi: $1\\,\\text{cm}=10^{-2}\\,\\text{m}$",
     "**Laskeminen.** $v={{A}}\\cdot10^{-2}\\,\\text{m}\\cdot\\sqrt{\\dfrac{ {{k}}\\,\\text{N/m} }{ {{m}}\\,\\text{kg} }}$",
-    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Jäykkä jousi ja iso amplitudi antavat ison nopeuden."
    ]
   }

@@ -20,7 +20,7 @@
   },
   "heiluri": {
    "tilanne": {
-    "*": "Heilurin langan pituus on ${{l}}\\,\\text{m}$. Heiluri heilahtelee pienin kulmin."
+    "*": "Heilurin pituus on ${{l}}\\,\\text{m}$. Heiluri heilahtelee pienin kulmin."
    },
    "kysymys": "Mikä on värähtelyn jaksonaika?",
    "ratkaisu": [

@@ -88,8 +88,8 @@ def spring_pic():
 def pendulum_pic():
     """A pendulum: support, string of length l, bob; no forces."""
     m = module("fy5-9")
-    f = m.Fig("rutiini-heiluri", 330, "Kuvaaja")
-    px, py, L, al = 260, 36, 240, math.radians(14)
+    f = m.Fig("rutiini-heiluri", 220, "Kuvaaja")
+    px, py, L, al = 260, 36, 140, math.radians(22)
     f.rect(px - 60, py - 14, 120, 14, m.IRON, m.INK, 2)
     f.line(px, py, px, py + L + 30, m.MUTED, 1.5, "6 5")
     bx, by = px + L * math.sin(al), py + L * math.cos(al)
@@ -103,7 +103,7 @@ def pendulum_pic():
 NO_WORDS = {"nyppyla-huippu": ["nyppylän huippu"], "nyppyla-notko": ["notkon pohja"], "lankku": ["lankku"],
             "kaiku": ["geeli", "rasva", "lihas", "luu", "pulssi", "kaiut"]}
 # name: (svg, crop box as shares of the drawing (left, top, right, bottom))
-PICS = {"satelliitti": (satellite_pic, (0, 0, 1, 1)), "jousi": (spring_pic, (0, 0, 1, 1)), "heiluri": (pendulum_pic, (0, 0, 1, 1)),
+PICS = {"satelliitti": (satellite_pic, (0, 0, 1, 1)), "jousi": (spring_pic, (0, 0, 0.74, 1)), "heiluri": (pendulum_pic, (0, 0, 1, 1)),
         "lankku": (lambda: figure("fy5-2", "lankku"), (0, 0, 1, 1)),
         "nyppyla-huippu": (lambda: figure("fy5-4", "nyppyla"), (0, 0, 0.495, 0.37)),
         "nyppyla-notko": (lambda: figure("fy5-4", "nyppyla"), (0.505, 0, 1, 0.37)),

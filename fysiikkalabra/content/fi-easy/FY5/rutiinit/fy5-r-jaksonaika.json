@@ -13,14 +13,14 @@
     "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$",
     "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
     "**Laskeminen.** $T=2\\pi\\sqrt{\\dfrac{ {{m}}\\,\\text{kg} }{ {{k}}\\,\\text{N/m} }}$",
-    "**Vastaus.** $T={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $T={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Iso massa hidastaa värähtelyä. Jäykkä jousi nopeuttaa sitä."
    ],
    "kuva_alt": "Kuvassa punnus on jousen päässä. Jousi on kiinni seinässä."
   },
   "heiluri": {
    "tilanne": {
-    "*": "Heilurin langan pituus on ${{l}}\\,\\text{m}$. Heiluri heilahtaa vain vähän puolelta toiselle."
+    "*": "Heilurin pituus on ${{l}}\\,\\text{m}$. Heiluri heilahtaa vain vähän puolelta toiselle."
    },
    "kysymys": "Mikä on jaksonaika (yhden edestakaisen liikkeen kesto)?",
    "ratkaisu": [
@@ -29,7 +29,7 @@
     "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{l}{g}}$",
     "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
     "**Laskeminen.** $T=2\\pi\\sqrt{\\dfrac{ {{l}}\\,\\text{m} }{ 9{,}81\\,\\text{m/s}^2 }}$",
-    "**Vastaus.** $T={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Vastaus.** $T={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Metrin heilurin jaksonaika on noin $2\\,\\text{s}$. Pidempi heiluri on hitaampi."
    ],
    "kuva_alt": "Kuvassa punnus roikkuu langassa. Langan pituus on l."

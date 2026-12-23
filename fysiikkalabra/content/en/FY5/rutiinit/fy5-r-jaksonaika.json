@@ -20,12 +20,12 @@
   },
   "heiluri": {
    "tilanne": {
-    "*": "A pendulum has a string of length ${{l}}\\,\\text{m}$. It swings through small angles."
+    "*": "The length of a pendulum is ${{l}}\\,\\text{m}$. It swings through small angles."
    },
    "kysymys": "What is the period of the oscillation?",
    "ratkaisu": [
     "**Given and asked.** Given: $l={{l}}\\,\\text{m}$, $g=9.81\\,\\text{m/s}^2$. Asked: the period $T$",
-    "**Principle.** For small angles the period of a pendulum depends on the length of the string and on g, not on the mass.",
+    "**Principle.** For small angles the period of a pendulum depends on the length and on the acceleration of free fall, not on the mass.",
     "**Formula.** $T=2\\pi\\sqrt{\\dfrac{l}{g}}$",
     "**Conversions.** None needed: the units already match.",
     "**Substitution.** $T=2\\pi\\sqrt{\\dfrac{ {{l}}\\,\\text{m} }{ 9.81\\,\\text{m/s}^2 }}$",
