@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0b2be1e63a96f75b
+CONTENT-HASH: 456987fa809ed599
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-s1: R_int and I_sc here, R_s and I_k in the chapter on internal resistance (open since the previous report).
+- Carried over from the previous report, not re-examined: fy6-s1: R_int and I_sc here, R_s and I_k in the chapter on internal resistance.
 
 ## Checked
-- One script with my own formulas recomputed s2–s4: 2.5 A, 16.7 W, 1.76 A, 18.7 W, 4.29 A, 8.57 V; 1.8·10⁻⁷ N, 13.4 m/s, 14 %, 3.2·10⁻⁹ N; 14.85 J, 6.86 J, 46.2 %, 26.4 A. s1 checked by hand: 1.2 Ω, 4.60 V, 2.0 W, 13 %.
-- Points: 15 in each task, and every part is the sum of its criteria.
-- s1 c: the 8 % tolerance (12.0–14.0 %) fits the accepted R_int 1.1–1.3 Ω, which gives 12.1–14.0 %.
-- s2 d: the voltage of the lamps is now in the task, the solution and the rubric. s2 c: the new detail answers all three things asked.
-- s3 c: the task asks for the fraction and where the rest goes; the solution gives 14 % and 3.1·10⁻⁸ J to the air.
-- s4 c: the comparison with a small battery is in the task, the rubric and the solution.
-- The check result "formulas differ from Finnish" (s2 d) is only a line break.
-- Made-up data are said to be made up.
-- Hash the same at the start and at the end.
+- This review covered only the change since the version science passed (hash 0b2be1e63a96f75b, commit 1f413c550f; the hash was recomputed from that commit and matches). The rest of the page was not re-reviewed; the earlier PASS stands for it.
+- solutions.md: identical to the passed version; its fy6-s2 d formula was already on more lines there.
+- tasks.json fy6-s4 b, rubric detail "calculation": the alternative line for the energy change is now a two-line display formula instead of inline. Same symbols and numbers.
+- A script compared solutions.md and all strings of tasks.json in both versions with the line breaks, alignment marks, math delimiters and spaces removed: identical, so no symbol, number or unit changed.
+- Changed rubric line recomputed: 0.5 * 330e-6 F * ((300 V)^2 - (220 V)^2) = 6.86 J; 0.462 * 14.85 J = 6.86 J.
+- Read as source; the fit on a phone screen was not checked here (visual review).
+- Content hash the same at the start and at the end.

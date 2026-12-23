@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 80b27768c6d767ed
+CONTENT-HASH: 7c556f542d3f3549
 
 ## Blocking
 None.
 
 ## Polish
-- tasks.json, fy6-s3 c: the task now asks for the share of the work, but no rubric line requires it. "Vertasin sitä kentän tekemään työhön $3{,}6 \cdot 10^{-8}\,\text{J}$." -> "Laskin, että siitä tulee liike-energiaksi noin $14\,\%$ kentän työstä $3{,}6 \cdot 10^{-8}\,\text{J}$."
-- Coverage: graph construction from data stays thin (fy6-s1 a only, as docs/coverage/FY6.md says).
+None for this change.
 
 ## Checked
-- Packet: four unfamiliar, authentic tasks with source material and rising parts; no prompt names the formula; rubrics specific, solutions complete, common mistakes real; workload and variety fit the course.
-- Changed lines (sanity-check sentence, tolerance, s2 c detail, s3 c, s4 c) still match their solutions.
-- docs/coverage/FY6.md read.
+- This review covered only the change since the last PASS (git diff 1f413c550f..HEAD of solutions.md and tasks.json): only two re-wrapped formulas: fy6-s2 d in solutions.md and the last formula of the fy6-s4 b rubric detail in tasks.json. The rest of the page was not re-reviewed.
+- Values, units and the order of the solution steps are unchanged; the continuation line starts with "+" (s2 d) or "=" (s4 b), so the wrapped formula stays readable.
+- Not built or captured; the phone-width fit is for the visual review.

@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f5242dda286c62e4
+CONTENT-HASH: c8cd574216e8a441
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- sovella/tasks.json:251 (s2 c) — conclusion detail repeats what criteria 1–2 already score — ”Rinnankytketyt lamput vaikuttavat toisiinsa, koska kaapelilla on resistanssi: yhden haaran muutos muuttaa toisen lampun jännitettä.”
-- sovella/tasks.json:386 (s3 c) — the prompt asks for the share, the criterion does not name it — ”… ja laskin, että vain noin $14\,\%$ työstä muuttuu liike-energiaksi.”
-- sovella/tasks.json:378 (s3 c) — ”päättele, minne loput siirtyy” — ”päättele, minne loppuosa siirtyy.”
-- sovella/tasks.json:544 (s4 c) — the comparison has no number to compare with — add to the detail ”pieni paristo antaa yleensä enintään muutaman ampeerin”.
-- sovella/tasks.json:259 (s2 d) — ”akustosta tulee nyt kulkemaan” — ”Kuinka suuri virta akustosta kulkee nyt?”.
+None for this change.
 
 ## Checked
-- Delta since the last passing report: intro sentence, s1 c tolerance, s2 c conclusion, s3 c and s4 c prompts, s2 d and solution wording.
-- s3 c and s4 c additions are answered in the model solutions and raise the demand slightly; workload unchanged.
-- s2 d solution now lists lamp voltage among the asked quantities.
+- This review covered only the change since the last PASS (git diff 1f413c550f..HEAD of solutions.md and tasks.json): only two re-wrapped formulas: fy6-s2 d in solutions.md and the last formula of the fy6-s4 b rubric detail in tasks.json. The rest of the page was not re-reviewed.
+- Values, units and the order of the solution steps are unchanged; the continuation line starts with "+" (s2 d) or "=" (s4 b), so the wrapped formula stays readable.
+- Not built or captured; the phone-width fit is for the visual review.

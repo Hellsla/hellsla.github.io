@@ -1,5 +1,5 @@
 # Packet: FY6-sovella (Sovella itsenäisesti, fi)
-Role: **visual** (`.claude/agents/visual-editorial-reviewer.md`). Mode: **full**. Content hash now: `f5242dda286c62e4`.
+Role: **visual** (`.claude/agents/visual-editorial-reviewer.md`). Mode: **full**. Content hash now: `c8cd574216e8a441`.
 House rules: `CLAUDE.md` (in your context). This is not a lesson: no inquiry stages, no exercises; judge the page as the Sovella itsenäisesti it is (an investigation: the student's working instructions by working mode, the figures and set-up sketches, the data tables and graphs, the teacher's notes; a guide: the screenshots of the software are the school's own and are judged for legibility and fit, not redrawn).
 
 ## Your standard (docs/EDITORIAL_QUALITY_STANDARD.md: severity and dimensions 7–10)
@@ -711,7 +711,7 @@ whitespace anywhere.
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\quad \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $\\Delta W = 0{,}462 \\cdot 14{,}85\\,\\text{J} = 6{,}86\\,\\text{J}$."
+              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\quad \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $$\\begin{aligned} \\Delta W &= 0{,}462 \\cdot 14{,}85\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$."
             },
             {
               "text": "Vertasin energian osuutta (noin $46\\,\\%$) jännitteen pienenemiseen (noin $27\\,\\%$) ja kirjoitin, että energia riippuu jännitteen neliöstä.",
@@ -909,7 +909,7 @@ Lähdejännitteeseen vaikutus on pieni, koska pienimmällä virralla mitattiin e
 **Annettu:** $E = 12{,}0\,\text{V}$, $R_\text{k} = 0{,}80\,\Omega$, $R_\text{A} = 6{,}0\,\Omega$, $R_\text{B} = 12\,\Omega$, uusi lamppu C $12\,\text{V},\ 36\,\text{W}$, sulake $3{,}15\,\text{A}$ ja kaapelin raja $4{,}0\,\text{A}$
 **Kysytty:** akuston virta $I$ kolmella lampulla, sulakkeen toiminta ja lamppujen jännite
 **Periaate:** Lamput ovat edelleen rinnan, joten niillä on yhteinen jännite ja resistanssit lasketaan yhteen käänteislukuina. Kaapeli on sarjassa kaikkien kanssa. Sulake on virtapiirin suojalaite: se palaa ja katkaisee piirin, jos virta ylittää sen nimellisvirran liian pitkään.
-**Kaava:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{r}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{r}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} + \dfrac{1}{R_\text{C}} \\ E - R_\text{k} I - R_\text{r} I &= 0 \\ I &= \dfrac{E}{R_\text{k} + R_\text{r}} \end{aligned}$$
+**Kaava:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{r}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} \\ &\quad + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{r}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} \\ &\quad + \dfrac{1}{R_\text{C}} \\ E - R_\text{k} I - R_\text{r} I &= 0 \\ I &= \dfrac{E}{R_\text{k} + R_\text{r}} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $R_\text{C} = \dfrac{(12\,\text{V})^2}{36\,\text{W}} = 4{,}0\,\Omega$ ja $\dfrac{1}{R_\text{r}} = \dfrac{1}{6{,}0\,\Omega} + \dfrac{1}{12\,\Omega} + \dfrac{1}{4{,}0\,\Omega} = \dfrac{2 + 1 + 3}{12\,\Omega} = \dfrac{1}{2{,}0\,\Omega}$, joten $R_\text{r} = 2{,}0\,\Omega$. Virta on $I = \dfrac{12{,}0\,\text{V}}{0{,}80\,\Omega + 2{,}0\,\Omega} = \dfrac{12{,}0\,\text{V}}{2{,}8\,\Omega} = 4{,}3\,\text{A}$.
 **Vastaus:** $I \approx 4{,}3\,\text{A}$.
@@ -1058,7 +1058,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/contact-8.png | contact sheet: captures #85–#96 | 1260×1932 | 3245 |
 | review/shots/contact-9.png | contact sheet: captures #97–#108 | 1260×1224 | 2056 |
 | review/shots/contact-10.png | contact sheet: captures #109–#120 | 1260×1224 | 2056 |
-| review/shots/contact-11.png | contact sheet: captures #121–#123 | 1260×416 | 698 |
+| review/shots/contact-11.png | contact sheet: captures #121–#124 | 1260×416 | 698 |
 | review/shots/FY6-sovella-top-390.png | #1 first screen at 390 px | 390×844 | 438 |
 | review/shots/FY6-sovella-page-390-1.png | #2 the whole page at 390 px, every box open (teacher's notes included) (part 1/43) | 366×1408 | 687 |
 | review/shots/FY6-sovella-page-390-2.png | #3 the whole page at 390 px, every box open (teacher's notes included) (part 2/43) | 366×1408 | 687 |
@@ -1102,7 +1102,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/FY6-sovella-page-390-40.png | #41 the whole page at 390 px, every box open (teacher's notes included) (part 40/43) | 366×1408 | 687 |
 | review/shots/FY6-sovella-page-390-41.png | #42 the whole page at 390 px, every box open (teacher's notes included) (part 41/43) | 366×1408 | 687 |
 | review/shots/FY6-sovella-page-390-42.png | #43 the whole page at 390 px, every box open (teacher's notes included) (part 42/43) | 366×1408 | 687 |
-| review/shots/FY6-sovella-page-390-43.png | #44 the whole page at 390 px, every box open (teacher's notes included) (part 43/43) | 366×618 | 301 |
+| review/shots/FY6-sovella-page-390-43.png | #44 the whole page at 390 px, every box open (teacher's notes included) (part 43/43) | 366×785 | 383 |
 | review/shots/FY6-sovella-fig-1-390.png | #45 figure 1 in “1Taskulampun paristo 15 p”: Kytkentäkaavio, ei mittakaavassa: pariston mittaus. Vasemmalla on tutkittava paristo, plus | 332×182 | 80 |
 | review/shots/FY6-sovella-fig-2-390.png | #46 figure 2 in “Mallivastaus”: Kuvaaja: pariston napajännite U voltteina virran I funktiona ampeereina. Kuusi mustaa pist | 306×202 | 82 |
 | review/shots/FY6-sovella-fig-3-390.png | #47 figure 3 in “2Mökin pihavalot 15 p”: Kytkentäkaavio, ei mittakaavassa: mökin valaistus. Vasemmalla on 12 voltin akku, plusnapa  | 332×176 | 77 |
@@ -1129,7 +1129,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/FY6-sovella-stage-fy6-s2-390-8.png | #68 inquiry stage Mökin pihavalot 15 p (part 8/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s2-390-9.png | #69 inquiry stage Mökin pihavalot 15 p (part 9/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s2-390-10.png | #70 inquiry stage Mökin pihavalot 15 p (part 10/11) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s2-390-11.png | #71 inquiry stage Mökin pihavalot 15 p (part 11/11) | 366×991 | 483 |
+| review/shots/FY6-sovella-stage-fy6-s2-390-11.png | #71 inquiry stage Mökin pihavalot 15 p (part 11/11) | 366×1076 | 525 |
 | review/shots/FY6-sovella-stage-fy6-s3-390-1.png | #72 inquiry stage Ruiskumaalaus 16 p (part 1/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s3-390-2.png | #73 inquiry stage Ruiskumaalaus 16 p (part 2/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s3-390-3.png | #74 inquiry stage Ruiskumaalaus 16 p (part 3/10) | 366×1408 | 687 |
@@ -1149,39 +1149,40 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/FY6-sovella-stage-fy6-s4-390-7.png | #88 inquiry stage Kameran salama 14 p (part 7/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-8.png | #89 inquiry stage Kameran salama 14 p (part 8/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-9.png | #90 inquiry stage Kameran salama 14 p (part 9/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-10.png | #91 inquiry stage Kameran salama 14 p (part 10/10) | 366×792 | 386 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-10.png | #91 inquiry stage Kameran salama 14 p (part 10/10) | 366×875 | 427 |
 | review/shots/FY6-sovella-top-1280.png | #92 first screen at 1280 px | 1280×900 | 1536 |
-| review/shots/FY6-sovella-page-1280-1.png | #93 the whole page at 1280 px, every box open (teacher's notes included) (part 1/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-2.png | #94 the whole page at 1280 px, every box open (teacher's notes included) (part 2/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-3.png | #95 the whole page at 1280 px, every box open (teacher's notes included) (part 3/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-4.png | #96 the whole page at 1280 px, every box open (teacher's notes included) (part 4/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-5.png | #97 the whole page at 1280 px, every box open (teacher's notes included) (part 5/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-6.png | #98 the whole page at 1280 px, every box open (teacher's notes included) (part 6/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-7.png | #99 the whole page at 1280 px, every box open (teacher's notes included) (part 7/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-8.png | #100 the whole page at 1280 px, every box open (teacher's notes included) (part 8/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-9.png | #101 the whole page at 1280 px, every box open (teacher's notes included) (part 9/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-10.png | #102 the whole page at 1280 px, every box open (teacher's notes included) (part 10/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-11.png | #103 the whole page at 1280 px, every box open (teacher's notes included) (part 11/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-12.png | #104 the whole page at 1280 px, every box open (teacher's notes included) (part 12/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-13.png | #105 the whole page at 1280 px, every box open (teacher's notes included) (part 13/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-14.png | #106 the whole page at 1280 px, every box open (teacher's notes included) (part 14/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-15.png | #107 the whole page at 1280 px, every box open (teacher's notes included) (part 15/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-16.png | #108 the whole page at 1280 px, every box open (teacher's notes included) (part 16/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-17.png | #109 the whole page at 1280 px, every box open (teacher's notes included) (part 17/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-18.png | #110 the whole page at 1280 px, every box open (teacher's notes included) (part 18/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-19.png | #111 the whole page at 1280 px, every box open (teacher's notes included) (part 19/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-20.png | #112 the whole page at 1280 px, every box open (teacher's notes included) (part 20/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-21.png | #113 the whole page at 1280 px, every box open (teacher's notes included) (part 21/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-22.png | #114 the whole page at 1280 px, every box open (teacher's notes included) (part 22/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-23.png | #115 the whole page at 1280 px, every box open (teacher's notes included) (part 23/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-24.png | #116 the whole page at 1280 px, every box open (teacher's notes included) (part 24/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-25.png | #117 the whole page at 1280 px, every box open (teacher's notes included) (part 25/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-26.png | #118 the whole page at 1280 px, every box open (teacher's notes included) (part 26/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-27.png | #119 the whole page at 1280 px, every box open (teacher's notes included) (part 27/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-28.png | #120 the whole page at 1280 px, every box open (teacher's notes included) (part 28/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-29.png | #121 the whole page at 1280 px, every box open (teacher's notes included) (part 29/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-30.png | #122 the whole page at 1280 px, every box open (teacher's notes included) (part 30/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-31.png | #123 the whole page at 1280 px, every box open (teacher's notes included) (part 31/31) | 1160×1379 | 2132 |
+| review/shots/FY6-sovella-page-1280-1.png | #93 the whole page at 1280 px, every box open (teacher's notes included) (part 1/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-2.png | #94 the whole page at 1280 px, every box open (teacher's notes included) (part 2/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-3.png | #95 the whole page at 1280 px, every box open (teacher's notes included) (part 3/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-4.png | #96 the whole page at 1280 px, every box open (teacher's notes included) (part 4/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-5.png | #97 the whole page at 1280 px, every box open (teacher's notes included) (part 5/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-6.png | #98 the whole page at 1280 px, every box open (teacher's notes included) (part 6/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-7.png | #99 the whole page at 1280 px, every box open (teacher's notes included) (part 7/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-8.png | #100 the whole page at 1280 px, every box open (teacher's notes included) (part 8/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-9.png | #101 the whole page at 1280 px, every box open (teacher's notes included) (part 9/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-10.png | #102 the whole page at 1280 px, every box open (teacher's notes included) (part 10/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-11.png | #103 the whole page at 1280 px, every box open (teacher's notes included) (part 11/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-12.png | #104 the whole page at 1280 px, every box open (teacher's notes included) (part 12/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-13.png | #105 the whole page at 1280 px, every box open (teacher's notes included) (part 13/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-14.png | #106 the whole page at 1280 px, every box open (teacher's notes included) (part 14/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-15.png | #107 the whole page at 1280 px, every box open (teacher's notes included) (part 15/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-16.png | #108 the whole page at 1280 px, every box open (teacher's notes included) (part 16/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-17.png | #109 the whole page at 1280 px, every box open (teacher's notes included) (part 17/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-18.png | #110 the whole page at 1280 px, every box open (teacher's notes included) (part 18/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-19.png | #111 the whole page at 1280 px, every box open (teacher's notes included) (part 19/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-20.png | #112 the whole page at 1280 px, every box open (teacher's notes included) (part 20/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-21.png | #113 the whole page at 1280 px, every box open (teacher's notes included) (part 21/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-22.png | #114 the whole page at 1280 px, every box open (teacher's notes included) (part 22/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-23.png | #115 the whole page at 1280 px, every box open (teacher's notes included) (part 23/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-24.png | #116 the whole page at 1280 px, every box open (teacher's notes included) (part 24/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-25.png | #117 the whole page at 1280 px, every box open (teacher's notes included) (part 25/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-26.png | #118 the whole page at 1280 px, every box open (teacher's notes included) (part 26/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-27.png | #119 the whole page at 1280 px, every box open (teacher's notes included) (part 27/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-28.png | #120 the whole page at 1280 px, every box open (teacher's notes included) (part 28/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-29.png | #121 the whole page at 1280 px, every box open (teacher's notes included) (part 29/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-30.png | #122 the whole page at 1280 px, every box open (teacher's notes included) (part 30/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-31.png | #123 the whole page at 1280 px, every box open (teacher's notes included) (part 31/32) | 1160×1408 | 2177 |
+| review/shots/FY6-sovella-page-1280-32.png | #124 the whole page at 1280 px, every box open (teacher's notes included) (part 32/32) | 1160×96 | 148 |
 
 ## Report: write `content/fi/FY6/sovella/review/visual.md` with the Write tool (format and severities: .claude/agents/visual-editorial-reviewer.md), under 400 words; a report only in your reply is not recorded: the gate reads the file
 Line 1 `VERDICT: PASS` or `VERDICT: FAIL`; line 2 `CONTENT-HASH: <output of python3 scripts/practice.py hash FY6>` run at the start and again at the end. Then `## Blocking` (FAIL if and only if non-empty; `[Critical|Major] file/figure — problem — why it matters — fix`), `## Polish` (at most five `[Minor]`), `## Checked` (the captures you opened; at most ten lines), `## Scores` (illustrations · typography · Finnish · accessibility, 1–5). A PASS needs the captures: if you could not look, FAIL with `visual verification incomplete`. Never edit any file but your report.

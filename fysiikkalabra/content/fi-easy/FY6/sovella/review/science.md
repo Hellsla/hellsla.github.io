@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 80b27768c6d767ed
+CONTENT-HASH: 7c556f542d3f3549
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- tasks.json:87 (s1 c), also solutions.md — "siirtyy lämpönä pariston sisäiseen resistanssiin": the electrical energy becomes internal energy there, heat goes to the surroundings — "muuttuu sisäenergiaksi pariston sisäisessä resistanssissa"
+- Carried over from the previous report, not re-examined: fy6-s1 c (tasks.json and solutions.md): "siirtyy lämpönä pariston sisäiseen resistanssiin" could be "muuttuu sisäenergiaksi pariston sisäisessä resistanssissa".
 
 ## Checked
-- Every number of the four tasks recomputed with my own formulas; all agree.
-- s1: E = 4,6 V, R_s = 1,2 Ω, 13 %; the 8 % tolerance suits a value read from a graph; drift 0,06 Ω and scatter 0,08 Ω.
-- s2: 2,5 A, 16,7 W, 18,7 W, 4,3 A; the changed criterion asks what the task asks. A small overcurrent may not blow the fuse: right.
-- s3: 13,4 m/s, 14 % to kinetic energy; the new wording asks for exactly what the criteria reward.
-- s4: 14,85 J, 6,86 J, 26,4 A, 0,30 A. Opening the device is refused; discharge and the voltage check belong to a professional.
-- Points and accepted methods fit the parts; example data are labelled; no later-course physics.
+- This review covered only the change since the version science passed (hash 80b27768c6d767ed, commit 1f413c550f; the hash was recomputed from that commit and matches). The rest of the page was not re-reviewed; the earlier PASS stands for it.
+- solutions.md fy6-s2 d: the U/R and 1/R sum lines each broken before the R_C term. The plus sign moves to the new line with its term; every term, sign and index is kept.
+- tasks.json fy6-s4 b, rubric detail "calculation": the alternative line for the energy change is now a two-line display formula instead of inline. Same symbols and numbers.
+- A script compared solutions.md and all strings of tasks.json in both versions with the line breaks, alignment marks, math delimiters and spaces removed: identical, so no symbol, number or unit changed.
+- Changed rubric line recomputed: 0.5 * 330e-6 F * ((300 V)^2 - (220 V)^2) = 6.86 J; 0.462 * 14.85 J = 6.86 J.
+- Read as source; the fit on a phone screen was not checked here (visual review).
 - Content hash the same at the start and at the end.
