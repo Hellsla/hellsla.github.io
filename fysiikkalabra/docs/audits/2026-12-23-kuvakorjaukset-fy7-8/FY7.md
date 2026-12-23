@@ -80,22 +80,22 @@ Valokuvaa (Commons, CC BY-SA) ei muokattu; vaihtoteksti ja kuvateksti vastaavat 
 
 ## 7.6 fy7-11 scene
 
-Kastelija on selin katsojaan kaaren keskiakselilla; letku ja suihku on piirretty uudelleen (WebP:n pikselimuokkaus ja `figures.py`). Huomaa: maalatussa kuvassa suihku kaartuu kaaren takaa pisaroihin, mikä kannattaa opettajan katsoa erikseen.
+Kyse on luvun lopun pikkukuvasta (`data-fig="scene"`, puutarhan kastelu), ei aloituskuvasta. Kastelija on selin katsojaan kaaren keskiakselilla. Suihku on lyhyt yhtenäinen kaari suuttimesta eteenpäin (katsojasta poispäin), ja se päättyy hienoon sumuun kaaren sisäpuolella (WebP:n pikselimuokkaus ja `figures.py`). Oma ennen/jälkeen-pari: [FY7-7.6-ennen-jalkeen.png](FY7-7.6-ennen-jalkeen.png).
 
 **Vaihtoteksti, suomi**
 
 - NYT: Kuvitus: puutarhassa nurmikkoa kastellaan letkulla. Vesisuihkun pisaroissa näkyy pieni sateenkaari, kun aurinko paistaa kastelijan selän takaa.
-- UUSI: Kuvitus: kesäsateen jälkeen pellon ja metsän yllä on kirkas sateenkaari, jonka ulkoreunalla on punainen ja sisäreunalla violetti. Sen ulkopuolella näkyy himmeämpi toinen sateenkaari, jossa värit ovat päinvastaisessa järjestyksessä, ja kaarten välissä taivas on tummempi. Taustalla on harmaita sadepilviä. Etualalla ihminen seisoo selin katsojaan ja katsoo kaarta.
+- UUSI: Kuvitus: puutarhassa nurmikkoa kastellaan letkulla. Kastelija seisoo selin katsojaan, ja aurinko paistaa hänen selkänsä takaa. Hänen edessään vesisuihkun pisaroissa näkyy pieni sateenkaari.
 
 **Vaihtoteksti, englanti**
 
 - NYT: Illustration: in a garden a lawn is being watered with a hose. A small rainbow is visible in the droplets of the water jet when the sun shines from behind the person watering.
-- UUSI: Illustration: after a summer shower a bright rainbow arches over a field and forest, red on its outer edge and violet on its inner edge. Outside it a fainter second rainbow is visible with the colours in the opposite order, and the sky between the arcs is darker. Grey rain clouds are in the background. In the foreground a person stands with their back to the viewer, looking at the arc.
+- UUSI: Illustration: in a garden a lawn is being watered with a hose. The person watering stands with their back to the viewer, and the sun shines from behind them. In front of them a small rainbow is visible in the droplets of the water jet.
 
 **Vaihtoteksti, selkosuomi**
 
 - NYT: Kuvitus: puutarhassa kastellaan nurmikkoa letkulla. Vesisuihkun pisaroissa näkyy pieni sateenkaari, kun aurinko paistaa kastelijan selän takaa.
-- UUSI: Kuvitus: kesäsateen jälkeen pellon ja metsän yllä on kirkas sateenkaari. Sen ulkoreunalla on punainen ja sisäreunalla violetti. Sen ulkopuolella näkyy himmeämpi toinen sateenkaari, jossa värit ovat päinvastaisessa järjestyksessä. Kaarten välissä taivas on tummempi. Taustalla on harmaita sadepilviä. Etualalla ihminen seisoo selin katsojaan ja katsoo kaarta.
+- UUSI: Kuvitus: puutarhassa kastellaan nurmikkoa letkulla. Kastelija seisoo selin katsojaan. Aurinko paistaa hänen selkänsä takaa. Hänen edessään vesisuihkun pisaroissa näkyy pieni sateenkaari.
 
 ## 7.7 fy7-13 white
 

@@ -320,6 +320,6 @@ Kolmas virhe on ajatella, että sateenkaari on esine, joka on tietyssä paikassa
 - Sateenkaaressa valo taittuu pisaraan, heijastuu sen takapinnasta ja taittuu ulos. Punainen näkyy noin $42^\circ$:n kulmassa ja violetti noin $40{,}6^\circ$:n kulmassa vastapisteestä, joten punainen on ulkoreunalla.
 - Sateenkaari näkyy, kun aurinko on selän takana ja alle $42^\circ$:n korkeudella. Sivukaaressa valo heijastuu kahdesti, ja värit ovat päinvastaisessa järjestyksessä.
 
-<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: puutarhassa kastellaan nurmikkoa letkulla. Vesisuihkun pisaroissa näkyy pieni sateenkaari, kun aurinko paistaa kastelijan selän takaa." style="max-width:100%;font-size:24px">
+<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Kuvitus: puutarhassa kastellaan nurmikkoa letkulla. Kastelija seisoo selin katsojaan. Aurinko paistaa hänen selkänsä takaa. Hänen edessään vesisuihkun pisaroissa näkyy pieni sateenkaari." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-11-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
 </svg>

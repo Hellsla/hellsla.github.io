@@ -427,7 +427,10 @@ def scene():
     # the gardener seen from behind on the bow's axis, the Sun behind them and the viewer (hair covers the whole head);
     # the hose and the water jet going away into the picture
     f.path("M409,292 C390,340 250,352 24,338", stroke=GOOD, w=6, extra='stroke-linecap="round"')
-    f.path("M455,290 C500,235 500,160 470,158", stroke=WATER_LIGHT, w=5, extra='stroke-linecap="round"')
+    f.path("M455,290 C460,278 463,268 464,252", stroke=WATER_LIGHT, w=4, extra='stroke-linecap="round"')   # short, going away
+    for k in range(26):                                                          # its fine spray
+        r, a = 6 + 17 * H.rnd(k, 7), math.radians(-150 + 125 * H.rnd(k + 40, 7))
+        f.circle(464 + 0.9 * r * math.cos(a), 254 + r * math.sin(a), 1.8 - H.rnd(k, 7), WATER_LIGHT)
     H.person(f, 430, 352, shirt=COLD, sc=0.5)
     f.circle(430, 352 - 298 * 0.5, 31 * 0.5, INK)
     f.path("M450,286 L457,272", stroke=GOOD, w=8, extra='stroke-linecap="round"')

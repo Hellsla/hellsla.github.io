@@ -294,6 +294,6 @@ Many people think that a prism colours light or that the colours are created in 
 - In a rainbow light is refracted into a droplet, reflected from its back surface and refracted out. Red is seen at about $42^\circ$ and violet at about $40.6^\circ$ from the antisolar point, so red is on the outer edge.
 - A rainbow is seen when the sun is behind you and lower than $42^\circ$. In the secondary bow the light is reflected twice, and the colours are in the opposite order.
 
-<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: in a garden a lawn is being watered with a hose. A small rainbow is visible in the droplets of the water jet when the sun shines from behind the person watering." style="max-width:100%;font-size:24px">
+<svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: in a garden a lawn is being watered with a hose. The person watering stands with their back to the viewer, and the sun shines from behind them. In front of them a small rainbow is visible in the droplets of the water jet." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-11-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
 </svg>
