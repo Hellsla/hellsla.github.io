@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c2cc084a249cf82d
+CONTENT-HASH: b68b6dd481377ab4
 
 ## Blocking
-
-none
+None.
 
 ## Polish
-
-- Block 3 (A-kuvaus, taajuustaulukko, maanjäristysaallot): the answer ("surface waves are slower, arrive last") is already stated in the paragraph above ("vielä hitaampia" / "even slower"). The question is recall, not a thought. Better: ask which arrives first of P, S and surface waves and why the damage is still greatest there, or ask the student to estimate the delay from the given speeds. Not blocking: it is answerable and checks reading.
-- Block 1: it models the echo-depth step (round trip, halve) that exercises later ask with other numbers. Acceptable as a worked check; keep the exercise numbers different from 26 µs / 1540 m/s (they are).
-- Block 2 is the strongest: one idea, answerable from the table paragraph and v = f lambda, and it prepares the frequency-versus-depth trade-off.
+- content/fi/FY5/fy5-17/exercises/exercises.json:356 — L2-09 asks the depth of echo C on the same A-scan whose worked solution in "Tutki: kaikukäyrän lukeminen" (inquiry.json:131) already prints d_C = 6,93 cm — give L2-09 its own A-scan with other echo times.
+- content/fi/FY5/fy5-17/inquiry.json:253 — only the correct option of "virhe" states a finished result and the longest reasoning, which cues it — give each distractor a result too.
+- content/fi/FY5/fy5-17/lesson.md:336 — "Yleinen virhekäsitys" is one paragraph of about 120 words — split the three mistakes into separate paragraphs.
+- content/fi/FY5/fy5-17/inquiry.json:53 — "Teoriatiivistelmä" (also lines 85, 208) is not the stage name — write "Teoria-vaihe" in the right case.
 
 ## Checked
-
-- All three blocks (fy5-17, fi): placement after the matching paragraph (A-scan; frequency table; earthquake waves, the third after the figure that follows the paragraph, so slightly distant but same topic); physics correct (1540 m/s x 26 µs = 4.0 cm, depth 2.0 cm; lambda halves at fixed v; surface waves slow, largest amplitude); wording and language fine; nothing given away that exercises, inquiry or exit ticket later ask.
-- Rendering: the built site/ page predates the blocks (0 stop-think elements), so I could not view opened answers at 360 px; CSS (.stop-think, 2.5 rem summary, small-screen padding) looks sound. Rebuild and let the visual reviewer confirm.
-
-## Vanhan sisällön löydökset
-
-none
+- Predictions before evidence; the table and A-scan give the student data to act on.
+- All figures legible and next to their paragraphs; data tables show decimal commas.
+- Seven-stage example; opening question (depth, gel) answered.
+- Checks use misconception distractors; exit ticket tests the core ideas.
+- One lesson's workload.

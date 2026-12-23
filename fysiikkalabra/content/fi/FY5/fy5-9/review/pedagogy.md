@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c24efa7647528e01
+CONTENT-HASH: 2169a94803eae92d
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lesson.md:74 — kappale on noin 125 sanaa — aloita uusi kappale virkkeestä "Kaava pätee myös pystysuoraan riippuvaan jouseen."
-- lesson.md:82 — "osuus x/A" annetaan perustelematta — lisää "(kolmiot ovat yhdenmuotoiset: säde A, poikkeama x)", mieluiten pieni kuva ympyrästä ja varjosta.
+- content/fi/FY5/fy5-9/lesson.md:74 — the paragraph after the period formula runs to about 130 words — split before "Kaava pätee myös pystysuoraan riippuvaan jouseen".
+- content/fi/FY5/fy5-9/inquiry.json:652 — self-assessment criterion in present tense ("Nimeän ..."), unlike the others — write "Nimesin ... ja perustelin ...".
+- content/fi/FY5/fy5-9/inquiry.json:528 — one distractor of "virhe" (unit) is weak — replace it with a real misconception.
 
 ## Checked
-- Delta: neljä lisäystä (käyrän alkuvaihe, pystyjousi, ympyräliikeperustelu, pienen kulman lukuesimerkki).
-- Kosini- ja sinikäyrän ero selitetään luvun Värähtelyn suureet yhtälöön nähden; estää todellisen sekaannuksen.
-- Pystyjousen päättely (kx0 = mg, kokonaisvoima kx) on seurattavissa vaihe vaiheelta.
-- Ympyräliikeperustelu etenee v, a_n, komponentti, vertailu jousen yhtälöön; hyppyä ei ole.
-- Luku 10° = 0,1745 rad, sin 10° = 0,1736 tekee likiarvon käsin kosketeltavaksi.
-- Lisäykset ovat teoriavaiheessa kokeiden jälkeen: ennusteiden vastaus ei paljastu aiemmin.
-- Teorian sivu 1280 px: kuvat kappaleidensa vieressä, ei leikkautumista.
+- Predictions precede the evidence; each experiment can refute its prediction.
+- Period is measured from the simulated motion, not quoted from the formula.
+- Figures legible and by their paragraphs; tarkistus-2 graph does not give the answer away.
+- Worked example staged; exercises not repeated in the lesson checks; no disclosure.
+- Workload on the high side; optional parts are marked.

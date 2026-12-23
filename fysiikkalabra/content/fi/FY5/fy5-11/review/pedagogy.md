@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7c66a47dfb574326
+CONTENT-HASH: 46d1fa70ff526b4f
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:70 — the feedback says the angle is the same at any wavelength, but Koe 1 locks the wavelength — invite the student to try another wavelength in the free simulation.
-- inquiry.json:308 — the self-assessment criterion about model values is not asked in the prompt — drop it or ask for it.
-- assets/sims/fy5/fy5-11/sim.js — sliders and the wavelet checkbox with no effect in the chosen situation stay enabled (rope: all three sliders and the checkbox) — hide or disable them by situation.
-- lesson.md:56 — the Diffraction paragraph is well over 120 words — split before the sentence on a slit many wavelengths wide.
+- content/fi/FY5/fy5-11/inquiry.json:44 — the option saying the result depends on wavelength cannot be tested while koe-1 locks λ — invite the student to repeat with another wavelength afterwards.
+- content/fi/FY5/fy5-11/lesson.md:56 — the diffraction paragraph is well over 120 words — split before "Jos rako on monta aallonpituutta leveä".
+- content/fi/FY5/fy5-11/inquiry.json:293 — a criterion expects the model's values although the prompt does not ask for them — ask for them in the prompt.
+- simulation, rope setting — the λ, angle and slit sliders stay enabled though they do nothing — disable or hide them.
 
 ## Checked
-- Simulation legend (the change) driven in this language's preview: rope, wall, and slit/obstacle each name what is drawn; no page errors.
-- Learning path from fy5-10; the opening question is answered by diffraction and the reflection step.
-- Three predictions precede the evidence; experiments 1-3 can refute the wrong options; feedback repairs the misconception.
-- Figures sit by their paragraphs and are legible; none discloses a task answer.
-- Worked example staged in seven steps; transfer and check solutions complete; exit ticket tests the core ideas.
-- Phone and 1280 px simulation captures: controls and readouts usable.
-- Shared template, not this lesson: experiment 3 sits in the closed "more to investigate" box.
+- Predictions before evidence; experiments can refute them.
+- Seven-stage worked example; figures legible by their paragraphs.
+- Feedback repairs the misconception; no answer disclosed before commitment.
+- Exit ticket tests the core idea; one lesson's workload.
