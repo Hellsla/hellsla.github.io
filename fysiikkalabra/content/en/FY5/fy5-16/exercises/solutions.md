@@ -235,7 +235,10 @@ D &= 2.0 + 1.0 + 0.375 \\
 \end{aligned}$$
 Part b:
 $$\begin{aligned}
-2^{\,\Delta L / (3\,\text{dB})} &\ge 3.375 \\
+2^{\,\Delta L / (3\,\text{dB})} &\ge 3.375
+\end{aligned}$$
+The unknown is in the exponent, so we take $\lg$ of both sides. Since $\lg(2^x) = x \cdot \lg 2$, we get $\dfrac{\Delta L}{3\,\text{dB}} \cdot \lg 2 \ge \lg 3.375$.
+$$\begin{aligned}
 \Delta L &\ge 3\,\text{dB} \cdot \frac{\lg 3.375}{\lg 2} \\
 &= 3\,\text{dB} \cdot 1.755 \\
 &= 5.26\,\text{dB}
@@ -269,23 +272,23 @@ That does not guarantee safe hearing, but it reduces the strain clearly.
 
 ## fy5-16-L1-09
 **Given:** from the figure, the lawn mower's level $L = 90\,\text{dB}$; reference $L_0 = 85\,\text{dB}$ and $t_0 = 8\,\text{h}$
-**Asked:** the reference time $t_\text{v}$ in hours
+**Asked:** the reference time $t_\text{ref}$ in hours
 **Principle:** Noise exposure is calculated as an energy average: every rise of $3\,\text{dB}$ doubles the intensity and halves the time in which the same dose builds up.
 **Reading the graph:** On the scale the lawn mower's mark is at $90\,\text{dB}$, inside the red hearing-damage range that starts at $85\,\text{dB}$.
-**Formula:** Let $I_\text{v}$ be the intensity at level $L_0$. $$\begin{aligned} n &= \dfrac{L - L_0}{3\,\text{dB}} \\ I &= 2^{\,n}\,I_\text{v} \\ I\,t_\text{v} &= I_\text{v}\,t_0 \\ t_\text{v} &= t_0\,\dfrac{I_\text{v}}{I} = \dfrac{t_0}{2^{\,n}} \end{aligned}$$
+**Formula:** Let $I_\text{ref}$ be the intensity at level $L_0$. $$\begin{aligned} n &= \dfrac{L - L_0}{3\,\text{dB}} \\ I &= 2^{\,n}\,I_\text{ref} \\ I\,t_\text{ref} &= I_\text{ref}\,t_0 \\ t_\text{ref} &= t_0\,\dfrac{I_\text{ref}}{I} = \dfrac{t_0}{2^{\,n}} \end{aligned}$$
 **Conversions:** None needed: the levels are in decibels and the time comes out in hours.
-**Substitution:** $n = \dfrac{90\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = \dfrac{5}{3}$, $t_\text{v} = \dfrac{8\,\text{h}}{2^{5/3}} = \dfrac{8\,\text{h}}{3.175} = 2.52\,\text{h}$
+**Substitution:** $n = \dfrac{90\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = \dfrac{5}{3}$, $t_\text{ref} = \dfrac{8\,\text{h}}{2^{5/3}} = \dfrac{8\,\text{h}}{3.175} = 2.52\,\text{h}$
 **Answer:** $2.5\,\text{h}$. The level is read from the figure as a whole decibel and the rule is an estimate, so two significant figures are enough.
 **Reasonableness:** $90\,\text{dB}$ lies between $88\,\text{dB}$ ($4\,\text{h}$) and $91\,\text{dB}$ ($2\,\text{h}$), closer to the higher level $91\,\text{dB}$, and $2.5\,\text{h}$ lies between two and four hours, closer to two hours.
 
 ## fy5-16-L2-09
 **Given:** from the figure, the rock concert's level $L = 105\,\text{dB}$; the earplugs' attenuation $\Delta L = 12\,\text{dB}$; reference $L_0 = 85\,\text{dB}$ and $t_0 = 8\,\text{h}$
-**Asked:** the reference time $t_\text{v}$ in minutes
+**Asked:** the reference time $t_\text{ref}$ in minutes
 **Principle:** The earplugs lower the level at the ear, and the dose depends on the level at the ear. Every rise of $3\,\text{dB}$ halves the reference time, because noise exposure is calculated as an energy average.
 **Reading the graph:** The rock concert's mark is on the scale at $105\,\text{dB}$, in the hearing-damage range.
-**Formula:** Let $I_\text{v}$ be the intensity at level $L_0$. $$\begin{aligned} L_\text{ear} &= L - \Delta L \\ n &= \dfrac{L_\text{ear} - L_0}{3\,\text{dB}} \\ I &= 2^{\,n}\,I_\text{v} \\ I\,t_\text{v} &= I_\text{v}\,t_0 \\ t_\text{v} &= t_0\,\dfrac{I_\text{v}}{I} = \dfrac{t_0}{2^{\,n}} \end{aligned}$$
+**Formula:** Let $I_\text{ref}$ be the intensity at level $L_0$. $$\begin{aligned} L_\text{ear} &= L - \Delta L \\ n &= \dfrac{L_\text{ear} - L_0}{3\,\text{dB}} \\ I &= 2^{\,n}\,I_\text{ref} \\ I\,t_\text{ref} &= I_\text{ref}\,t_0 \\ t_\text{ref} &= t_0\,\dfrac{I_\text{ref}}{I} = \dfrac{t_0}{2^{\,n}} \end{aligned}$$
 **Conversions:** $t_0 = 8\,\text{h} = 8 \cdot 60\,\text{min} = 480\,\text{min}$.
-**Substitution:** $L_\text{ear} = 105\,\text{dB} - 12\,\text{dB} = 93\,\text{dB}$, $n = \dfrac{93\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = \dfrac{8}{3}$, $t_\text{v} = \dfrac{480\,\text{min}}{2^{8/3}} = \dfrac{480\,\text{min}}{6.350} = 75.6\,\text{min}$
+**Substitution:** $L_\text{ear} = 105\,\text{dB} - 12\,\text{dB} = 93\,\text{dB}$, $n = \dfrac{93\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = \dfrac{8}{3}$, $t_\text{ref} = \dfrac{480\,\text{min}}{2^{8/3}} = \dfrac{480\,\text{min}}{6.350} = 75.6\,\text{min}$
 **Answer:** $76\,\text{min}$. The level is read from the figure as a whole decibel and the rule is an estimate, so two significant figures are enough.
 **Reasonableness:** The level at the ear is $8\,\text{dB}$ above the reference, between $6\,\text{dB}$ ($120\,\text{min}$) and $9\,\text{dB}$ ($60\,\text{min}$), so about $76\,\text{min}$ is right. Without earplugs the time would be only $4.7\,\text{min}$, so the earplugs lengthen it about sixteenfold.
 

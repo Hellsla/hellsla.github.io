@@ -45,7 +45,7 @@ Etenemissuunnan suuntaisesti. Aalto on siis pitkittäinen: tihentymät etenevät
 ## Kaava: Aaltoliikkeen perusyhtälö
 **Aallonpituus** $\lambda$ on kahden peräkkäisen harjan tai kahden peräkkäisen tihentymän välinen etäisyys. Se on lyhin etäisyys kahden sellaisen kohdan välillä, jotka liikkuvat täsmälleen samalla tavalla. Kun lähde tekee yhden täyden värähdyksen eli yhden jaksonajan $T$ aikana, aalto etenee tasan yhden aallonpituuden. Kuvan neljä hetkeä näyttävät, miten jokainen jaksonajan neljännes vie aaltoa neljäsosan aallonpituudesta eteenpäin.
 
-<svg data-fig="birth" viewBox="0 0 600 420" role="img" aria-label="Kaavakuva: narun pää alkaa heilua ylös ja alas, ja narusta on piirretty neljä kuvaa allekkain hetkillä neljäsosa jaksonajasta, puolet, kolme neljäsosaa ja koko jaksonaika. Katkoviiva näyttää, mihin asti aalto on kunakin hetkenä edennyt: neljäsosan aallonpituudesta, puolet, kolme neljäsosaa ja koko aallonpituuden. Alimman kuvan alla mittajana näyttää, että yhden jaksonajan aikana aalto on edennyt yhden aallonpituuden. Rintaman takana naru on levossa." class="fig-anim" style="max-width:100%;font-size:24px">
+<svg data-fig="birth" viewBox="0 0 600 420" role="img" aria-label="Kaavakuva: narun pää alkaa heilua ylös ja alas, ja narusta on piirretty neljä kuvaa allekkain hetkillä neljäsosa jaksonajasta, puolet, kolme neljäsosaa ja koko jaksonaika. Katkoviiva näyttää, mihin asti aalto on kunakin hetkenä edennyt: neljäsosan aallonpituudesta, puolet, kolme neljäsosaa ja koko aallonpituuden. Alimman kuvan alla mittajana näyttää, että yhden jaksonajan aikana aalto on edennyt yhden aallonpituuden. Rintaman edellä naru on levossa." class="fig-anim" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-10-birth.webp" x="0" y="0" width="600" height="425" preserveAspectRatio="none"/>
   <foreignObject x="40" y="43.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$t = \tfrac{1}{4}T$</div></foreignObject>
   <foreignObject x="40" y="125.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$t = \tfrac{1}{2}T$</div></foreignObject>
@@ -160,7 +160,7 @@ Aaltoa voi kuvata kahdella kuvaajalla, jotka näyttävät samanlaisilta siniaall
 </svg>
 
 ## Esimerkki
-Pitkä naru on vedetty kireälle pihan poikki. Kun narun päätä heilautetaan kerran, syntyvä pulssi kulkee $6{,}0\,\text{m}$:n matkan $2{,}5\,\text{s}$:ssa. Sitten samaa narua heilutetaan tasaisesti taajuudella $3{,}0\,\text{Hz}$, eikä narun jännitys muutu. Kuinka pitkä on syntyvän aallon aallonpituus?
+Pitkä, paksu köysi on viritetty löysästi pihan poikki. Kun köyden päätä heilautetaan kerran, syntyvä pulssi kulkee $6{,}0\,\text{m}$:n matkan $2{,}5\,\text{s}$:ssa. Sitten samaa köyttä heilutetaan tasaisesti taajuudella $3{,}0\,\text{Hz}$, eikä köyden jännitys muutu. Kuinka pitkä on syntyvän aallon aallonpituus?
 
 <!-- vaihe -->
 
@@ -170,7 +170,7 @@ Kysytään aallonpituutta $\lambda$.
 
 <!-- vaihe -->
 
-**Periaate.** Aallon nopeus riippuu väliaineen ominaisuuksista, tässä narun jännityksestä ja massasta pituusyksikköä kohti, ei siitä, tehdäänkö narussa pulssi vai jaksollinen aalto. Siksi jaksollinen aalto etenee samalla nopeudella $v$ kuin pulssi, ja pulssi etenee tasaisesti, joten $v = \tfrac{s}{t}$. Aallonpituus saadaan sitten perusyhtälöstä $v = f\lambda$.
+**Periaate.** Aallon nopeus riippuu väliaineen ominaisuuksista, tässä köyden jännityksestä ja massasta pituusyksikköä kohti, ei siitä, tehdäänkö köydessä pulssi vai jaksollinen aalto. Siksi jaksollinen aalto etenee samalla nopeudella $v$ kuin pulssi, ja pulssi etenee tasaisesti, joten $v = \tfrac{s}{t}$. Aallonpituus saadaan sitten perusyhtälöstä $v = f\lambda$.
 
 <!-- vaihe -->
 

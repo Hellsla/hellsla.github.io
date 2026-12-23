@@ -132,7 +132,7 @@ Se ei osoita myöskään poispäin keskipisteestä, koska mikään voima ei työ
 **Kaava:** $T = \dfrac{1}{f}$
 **Muunnokset:** $f = 3000\,\tfrac{1}{\text{min}} = \dfrac{3000}{60\,\text{s}} = 50\,\tfrac{1}{\text{s}}$
 **Sijoitus:** $T = \dfrac{1}{50\,\tfrac{1}{\text{s}}} = 0{,}020\,\text{s}$
-**Vastaus:** $0{,}020\,\text{s}$, kaksi merkitsevää numeroa. Tulos annetaan kahdella merkitsevällä numerolla, kuten sen pyöristetyssä muodossa ilmoitetaan.
+**Vastaus:** $0{,}020\,\text{s}$, kaksi merkitsevää numeroa.
 **Järkevyys:** Kun yksi kierros kestää $0{,}020\,\text{s}$, kierroksia mahtuu sekunnissa $\dfrac{1\,\text{s}}{0{,}020\,\text{s}} = 50$, mikä on sama kuin muunnettu pyörimistaajuus. Moottorin ääni on nopeaa surinaa, joten kierros kestää murto-osan sekunnista.
 
 ## fy5-3-L1-08
@@ -295,8 +295,8 @@ Koska $v = 2\pi r f$, samalla ratanopeudella pyörimistaajuuden täytyy pienenty
 **Kysytty:** Maan ratanopeus $v$ yksikössä $\text{km/s}$
 **Periaate:** Rata oletetaan ympyräksi, jonka säde on $r$, ja Maa kulkee sitä pitkin tasaisesti. Ratanopeus on siis ympyrän kehä jaettuna kierrosajalla.
 **Kaava:** $v = \dfrac{2\pi r}{T}$
-**Muunnokset:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3{,}15\cdot 10^{7}\,\text{s}$. Etäisyys voidaan jättää kilometreiksi, koska vastaus halutaan yksikössä $\text{km/s}$.
-**Sijoitus:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3{,}15\cdot 10^{7}\,\text{s}} = 29{,}89\,\text{km/s}$
+**Muunnokset:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3{,}1536\cdot 10^{7}\,\text{s}$. Etäisyys voidaan jättää kilometreiksi, koska vastaus halutaan yksikössä $\text{km/s}$.
+**Sijoitus:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3{,}1536\cdot 10^{7}\,\text{s}} = 29{,}89\,\text{km/s}$
 **Vastaus:** $29{,}9\,\text{km/s}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Maa kulkee vuodessa noin $940\cdot 10^{6}\,\text{km}$. Se on $30\,\text{km}$ joka sekunti, noin sata kertaa lentokoneen nopeus, ja juuri tämän suuruiseksi Maan ratanopeus tunnetaan.
 
@@ -328,4 +328,4 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0{,}3333\,\tfrac{1}{\text{s}} \\ &\quad \
 
 **Vastaus:** $10^{3}\,\text{m/s}$.
 
-**Järkevyys:** Eri oletuksilla ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) tulos on $462\ldots465\,\text{m/s}$ eli aina sama suuruusluokka. Nopeus on noin $1670\,\text{km/h}$, lentokonetta suurempi, mutta emme tunne sitä, koska nopeus on tasainen ja kaikki ympärillämme liikkuu mukana.
+**Järkevyys:** Eri oletuksilla ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) tulos on $462\ldots465\,\text{m/s}$ eli aina sama suuruusluokka. Nopeus on noin $1670\,\text{km/h}$, lentokonetta suurempi, mutta emme tunne sitä, koska vauhti on tasainen, nopeuden suunta kääntyy hyvin hitaasti ja kaikki ympärillämme liikkuu mukana.

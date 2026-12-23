@@ -124,6 +124,16 @@ T = \frac{2\pi r}{v}
 ```
 where $T$ is the orbital period ($\text{s}$). The orbit of a faraway satellite is longer and its speed lower, so the orbital period grows quickly as the distance grows: the ISS goes round the Earth in about an hour and a half, the Moon in about $27\,\text{d}$. When the radius and the orbital period of a satellite are measured, the same equation can also be solved for the mass $M$ of the central body. This is how, for example, the masses of the Earth, the Sun and Mars have been determined.
 
+### Orbital period and orbital radius
+Often the orbital period is known but the speed is not. Then the speed is eliminated from the equations: $v = \tfrac{2\pi r}{T}$ is substituted into the equation $v^2 = \tfrac{\gamma M}{r}$.
+```latex
+\begin{aligned}
+\frac{4\pi^2 r^2}{T^2} &= \frac{\gamma M}{r} \\
+r^3 &= \frac{\gamma M T^2}{4\pi^2}
+\end{aligned}
+```
+where $r$ is the radius of the orbit ($\text{m}$), $T$ the orbital period ($\text{s}$), $M$ the mass of the central body ($\text{kg}$) and $\gamma$ the gravitational constant. The radius is obtained with a cube root, and the same equation gives the mass of the central body: $M = \tfrac{4\pi^2 r^3}{\gamma T^2}$. So the orbital period determines the orbital radius. With $T = 23\,\text{h}\;56\,\text{min} = 86\,160\,\text{s}$ we get $r \approx 4.22 \cdot 10^{7}\,\text{m}$, so the orbit is about $35\,800\,\text{km}$ above the surface of the Earth.
+
 ```pysahdy
 A satellite orbits in a circle at a speed of $3.0\,\text{km/s}$, and one revolution takes $4.0\,\text{h}$. How long is the orbit?
 ---

@@ -313,8 +313,8 @@ There are $20\,625$ turns and the playing time is $74.7\,\text{min}$, so the mea
 
 ## fy5-3-L1-10
 **Given:** period $T = 5.0\,\text{s}$; the distance of the point $B$ from the centre is read from the figure
-**Find:** orbital speed $v$ of the point $B$ in the unit $\text{m/s}$
-**Principle:** The carousel rotates uniformly, so every point moves in a circle with the same period. The orbital speed is the distance travelled in one revolution, the circumference $2\pi r$, divided by the period $T$.
+**Find:** the speed $v$ of the point $B$ in the unit $\text{m/s}$
+**Principle:** The carousel rotates uniformly, so every point moves in a circle with the same period. The speed is the distance travelled in one revolution, the circumference $2\pi r$, divided by the period $T$.
 **Reading the figure:** The dimension line below the radius shows the distance of the point $B$ from the centre: $r = 1.80\,\text{m}$. The distance of the point $A$ is not needed here.
 **Formula:** $v = \dfrac{2\pi r}{T}$
 **Conversions:** The data is in SI units, so no conversions are needed.
@@ -327,15 +327,15 @@ There are $20\,625$ turns and the playing time is $74.7\,\text{min}$, so the mea
 **Find:** the orbital speed $v$ of the Earth in the unit $\text{km/s}$
 **Principle:** The orbit is modelled as a circle with the radius $r$ and the Earth moves along it uniformly, so the orbital speed is the circumference divided by the period.
 **Formula:** $v = \dfrac{2\pi r}{T}$
-**Conversions:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3.15\cdot 10^{7}\,\text{s}$. The distance can be left in kilometres, because the answer is wanted in $\text{km/s}$.
-**Substitution:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3.15\cdot 10^{7}\,\text{s}} = 29.89\,\text{km/s}$
+**Conversions:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3.1536\cdot 10^{7}\,\text{s}$. The distance can be left in kilometres, because the answer is wanted in $\text{km/s}$.
+**Substitution:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3.1536\cdot 10^{7}\,\text{s}} = 29.89\,\text{km/s}$
 **Answer:** $29.9\,\text{km/s}$, three significant figures like the data. The values of different tables differ slightly, and the answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** The Earth travels about $940\cdot 10^{6}\,\text{km}$ in a year. This is $30\,\text{km}$ every second, about a hundred times the speed of a jet plane, and that is the speed known for the Earth.
 
 ## fy5-3-L2-08
 **Given:** frequency $f = 20\,\tfrac{1}{\text{min}}$; the distances $r_\text{A} = 0.60\,\text{m}$ and $r_\text{B} = 1.80\,\text{m}$ are read from the figure
-**Find:** the difference $v_\text{B} - v_\text{A}$ of the orbital speeds in the unit $\text{m/s}$
-**Principle:** Every point of a rigid carousel has the same frequency, so the orbital speed of a point is $v = 2\pi r f$ and the points differ only by their radius.
+**Find:** the difference $v_\text{B} - v_\text{A}$ of the speeds in the unit $\text{m/s}$
+**Principle:** Every point of a rigid carousel has the same frequency, so the speed of a point is $v = 2\pi r f$ and the points differ only by their radius.
 **Reading the figure:** The dimension lines show $r_\text{A} = 0.60\,\text{m}$ and $r_\text{B} = 1.80\,\text{m}$, both measured from the centre.
 **Formula:** $$\begin{aligned} v_\text{A} &= 2\pi f r_\text{A} \\ v_\text{B} &= 2\pi f r_\text{B} \\ \Delta v &= v_\text{B} - v_\text{A} \\ \Delta v &= 2\pi f\,(r_\text{B} - r_\text{A}) \end{aligned}$$
 **Conversions:** $f = 20\,\tfrac{1}{\text{min}} = \dfrac{20}{60\,\text{s}} = 0.3333\,\tfrac{1}{\text{s}}$
@@ -346,7 +346,7 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0.3333\,\tfrac{1}{\text{s}} \\ &\quad \cd
 **Reasonableness:** Separately $v_\text{B} = 3.77\,\text{m/s}$ and $v_\text{A} = 1.26\,\text{m/s}$, and the difference is $2.51\,\text{m/s}$. The point $B$ is three times as far from the centre, so its speed is three times as great.
 
 ## fy5-3-L1-12
-**Asked:** the order of magnitude of the orbital speed $v$ of a person standing at the equator.
+**Asked:** the order of magnitude of the speed $v$ of a person standing at the equator.
 **Principle:** As the Earth turns, the person moves along a circle whose radius is the Earth's radius $r$, and one turn takes a day $T$. The speed is the circumference divided by the period, $v = \dfrac{2\pi r}{T}$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
@@ -360,4 +360,4 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0.3333\,\tfrac{1}{\text{s}} \\ &\quad \cd
 
 **Answer:** $10^{3}\,\text{m/s}$.
 
-**Reasonableness:** With other assumptions ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) the result is $462\ldots465\,\text{m/s}$, always the same order of magnitude. The speed is about $1670\,\text{km/h}$, faster than an airliner, but we do not feel it because the motion is steady and everything around us moves along.
+**Reasonableness:** With other assumptions ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) the result is $462\ldots465\,\text{m/s}$, always the same order of magnitude. The speed is about $1670\,\text{km/h}$, faster than an airliner, but we do not feel it because the speed is constant, the direction of the velocity turns very slowly and everything around us moves along.

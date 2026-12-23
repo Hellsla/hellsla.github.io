@@ -255,7 +255,7 @@
       "stage": "tutki",
       "type": "explain",
       "title": "Tee itse FFT-kuvaaja",
-      "prompt": "Tee äänestä FFT-kuvaaja koulun mittausohjelmalla (esimerkiksi Graphical Analysis) ja mikrofonilla tai äänianturilla. Työvaiheet ovat ohjelmasta riippumatta samat:\n\n1. Kytke mikrofoni ja tarkista, että ohjelma näyttää paineen tai äänisignaalin ajan funktiona.\n2. Valitse suuri mittaustaajuus, esimerkiksi $20\\,000$ näytettä sekunnissa, ja lyhyt mittausaika, esimerkiksi $0{,}1\\,\\text{s}$. Mittaustaajuuden on oltava vähintään kaksi kertaa niin suuri kuin suurin taajuus, jonka haluat nähdä.\n3. Soita ääni lähellä mikrofonia: lyö äänirautaa, soita soittimella pitkä sävel tai laula vokaali. Aloita mittaus, kun ääni soi tasaisesti.\n4. Tarkista aikakuvaaja. Siinä pitää näkyä jaksollinen käyrä, joka ei leikkaudu ylä- tai alareunasta.\n5. Valitse kuvaajan tyypiksi FFT. Lue piikkien taajuudet esimerkiksi tutkimistyökalulla.\n\nJos sinulla ei ole mikrofonia, käytä tätä keksittyä esimerkkiaineistoa: $440\\,\\text{Hz}$:n äänirauta, yksi piikki $440\\,\\text{Hz}$; sama sävel laulettuna, piikit $440$, $880$, $1320$ ja $1760\\,\\text{Hz}$, joiden voimakkuudet ovat suhteessa $1{,}0 : 0{,}6 : 0{,}4 : 0{,}2$. Muuten mittaa ainakin kaksi ääntä, esimerkiksi äänirauta ja oma äänesi samalla sävelellä. Kirjaa kummastakin perustaajuus ja muiden näkyvien piikkien taajuudet (enintään kolme). Ovatko ne perustaajuuden monikertoja? Miten spektrit eroavat, ja mitä ero kertoo sointivärista?",
+      "prompt": "Tee äänestä FFT-kuvaaja koulun mittausohjelmalla (esimerkiksi Graphical Analysis) ja mikrofonilla tai äänianturilla. Työvaiheet ovat ohjelmasta riippumatta samat:\n\n1. Kytke mikrofoni ja tarkista, että ohjelma näyttää paineen tai äänisignaalin ajan funktiona.\n2. Valitse suuri mittaustaajuus, esimerkiksi $20\\,000$ näytettä sekunnissa, ja lyhyt mittausaika, esimerkiksi $0{,}1\\,\\text{s}$. Mittaustaajuuden on oltava vähintään kaksi kertaa niin suuri kuin suurin taajuus, jonka haluat nähdä.\n3. Soita ääni lähellä mikrofonia: lyö äänirautaa, soita soittimella pitkä sävel tai laula vokaali. Aloita mittaus, kun ääni soi tasaisesti.\n4. Tarkista aikakuvaaja. Siinä pitää näkyä jaksollinen käyrä, joka ei leikkaudu ylä- tai alareunasta.\n5. Valitse kuvaajan tyypiksi FFT. Lue piikkien taajuudet esimerkiksi tutkimistyökalulla.\n\nJos sinulla ei ole mikrofonia, käytä tätä keksittyä esimerkkiaineistoa: $440\\,\\text{Hz}$:n äänirauta, yksi piikki $440\\,\\text{Hz}$; sama sävel laulettuna, piikit $440$, $880$, $1320$ ja $1760\\,\\text{Hz}$, joiden voimakkuudet ovat suhteessa $1{,}0 : 0{,}6 : 0{,}4 : 0{,}2$. Muuten mittaa ainakin kaksi ääntä, esimerkiksi äänirauta ja oma äänesi samalla sävelellä. Kirjaa kummastakin perustaajuus ja muiden näkyvien piikkien taajuudet (enintään kolme). Ovatko ne perustaajuuden monikertoja? Miten spektrit eroavat, ja mitä ero kertoo sointiväristä?",
       "model": "Esimerkiksi $440\\,\\text{Hz}$:n ääniraudan spektrissä on yksi selvä piikki noin $440\\,\\text{Hz}$:n kohdalla. Kun laulaja laulaa vokaalia a samalla sävelellä, spektrissä on piikit noin $440\\,\\text{Hz}$:n, $880\\,\\text{Hz}$:n, $1320\\,\\text{Hz}$:n ja $1760\\,\\text{Hz}$:n kohdalla. Ne ovat perustaajuuden kokonaislukukertoja. Äänenkorkeus on sama, koska perustaajuus on sama. Sointiväri on erilainen. Laulussa on voimakkaita yläsäveliä, ja ääniraudassa niitä ei juuri ole. Mitatut taajuudet poikkeavat muutaman hertsin. Mittausajan $0{,}1\\,\\text{s}$ spektri erottelee taajuudet vain noin $\\tfrac{1}{0{,}1\\,\\text{s}} = 10\\,\\text{Hz}$:n välein.",
       "criteria": [
         "Kirjasin kummastakin äänestä perustaajuuden ja muiden näkyvien piikkien taajuudet (enintään kolme).",
@@ -279,7 +279,7 @@
         "unit": "Hz",
         "tolerance": 0.05,
         "hints": [
-          "Voimakas hetki on kohta, jossa täytetty alue on leveimmillään. Millä hetkillä niitä on?",
+          "Voimakas hetki on kohta, jossa täytetty alue on korkeimmillaan. Millä hetkillä niitä on?",
           "Kahden peräkkäisen voimakkaan hetken väli on huojunnan jaksonaika $T_\\text{H}$, ja $f_\\text{H} = \\tfrac{1}{T_\\text{H}}$.",
           "Voimakkaat hetket ovat $0\\,\\text{s}$, $0{,}25\\,\\text{s}$, $0{,}50\\,\\text{s}$ … eli $T_\\text{H} = 0{,}25\\,\\text{s}$."
         ],
@@ -293,7 +293,7 @@
             "feedback": "$0{,}25\\,\\text{s}$ on huojunnan jaksonaika $T_\\text{H}$. Huojuntataajuus on sen käänteisluku, $f_\\text{H} = \\tfrac{1}{T_\\text{H}}$."
           }
         ],
-        "solution": "**Annettu:** kuvaajasta voimakkaat hetket (täytetty alue leveimmillään) $t = 0$, $0{,}25$, $0{,}50$, $0{,}75$ ja $1{,}00\\,\\text{s}$\n\n**Kysytty:** huojuntataajuus $f_\\text{H}$ hertseinä\n\n**Periaate:** Kaksi lähes samantaajuista ääntä vahvistavat toisiaan, kun ne ovat samassa vaiheessa. Ne heikentävät toisiaan, kun ne ovat vastakkaisissa vaiheissa. Voimakkaiden hetkien väli on huojunnan jaksonaika $T_\\text{H}$. Voimakkaita hetkiä on sekunnissa $f_\\text{H}$.\n\n**Kuvaajan lukeminen:** Täytetty alue on leveimmillään hetkillä $0\\,\\text{s}$, $0{,}25\\,\\text{s}$, $0{,}50\\,\\text{s}$, $0{,}75\\,\\text{s}$ ja $1{,}00\\,\\text{s}$. Sekunnissa on siis neljä väliä. Kahden peräkkäisen voimakkaan hetken väli on $T_\\text{H} = 0{,}25\\,\\text{s}$.\n\n**Kaava:** $f_\\text{H} = \\dfrac{1}{T_\\text{H}}$\n\n**Muunnokset:** Aika on jo sekunteina, joten taajuus tulee hertseinä ($\\tfrac{1}{\\text{s}} = \\text{Hz}$).\n\n**Sijoitus:** $f_\\text{H} = \\dfrac{1}{0{,}25\\,\\text{s}} = 4{,}0\\,\\text{Hz}$\n\n**Vastaus:** $4{,}0\\,\\text{Hz}$. Vastauksessa on kaksi merkitsevää numeroa kuten kuvaajasta luetussa ajassa $0{,}25\\,\\text{s}$.\n\n**Järkevyys:** Kuvaajassa on sekunnissa neljä kapenevaa kohtaa ja neljä väliä voimakkaiden hetkien välillä. Se vastaa neljää huojahdusta sekunnissa. Jos toinen ääniraudoista on $440\\,\\text{Hz}$, toinen on $f_\\text{H} = |f_1 - f_2|$ mukaan joko $436\\,\\text{Hz}$ tai $444\\,\\text{Hz}$. Ero on alle $10\\,\\text{Hz}$, joten huojunta kuuluu selvästi."
+        "solution": "**Annettu:** kuvaajasta voimakkaat hetket (täytetty alue korkeimmillaan) $t = 0$, $0{,}25$, $0{,}50$, $0{,}75$ ja $1{,}00\\,\\text{s}$\n\n**Kysytty:** huojuntataajuus $f_\\text{H}$ hertseinä\n\n**Periaate:** Kaksi lähes samantaajuista ääntä vahvistavat toisiaan, kun ne ovat samassa vaiheessa. Ne heikentävät toisiaan, kun ne ovat vastakkaisissa vaiheissa. Voimakkaiden hetkien väli on huojunnan jaksonaika $T_\\text{H}$. Voimakkaita hetkiä on sekunnissa $f_\\text{H}$.\n\n**Kuvaajan lukeminen:** Täytetty alue on korkeimmillaan hetkillä $0\\,\\text{s}$, $0{,}25\\,\\text{s}$, $0{,}50\\,\\text{s}$, $0{,}75\\,\\text{s}$ ja $1{,}00\\,\\text{s}$. Sekunnissa on siis neljä väliä. Kahden peräkkäisen voimakkaan hetken väli on $T_\\text{H} = 0{,}25\\,\\text{s}$.\n\n**Kaava:** $f_\\text{H} = \\dfrac{1}{T_\\text{H}}$\n\n**Muunnokset:** Aika on jo sekunteina, joten taajuus tulee hertseinä ($\\tfrac{1}{\\text{s}} = \\text{Hz}$).\n\n**Sijoitus:** $f_\\text{H} = \\dfrac{1}{0{,}25\\,\\text{s}} = 4{,}0\\,\\text{Hz}$\n\n**Vastaus:** $4{,}0\\,\\text{Hz}$. Vastauksessa on kaksi merkitsevää numeroa kuten kuvaajasta luetussa ajassa $0{,}25\\,\\text{s}$.\n\n**Järkevyys:** Kuvaajassa on sekunnissa neljä kapenevaa kohtaa ja neljä väliä voimakkaiden hetkien välillä. Se vastaa neljää huojahdusta sekunnissa. Jos toinen ääniraudoista on $440\\,\\text{Hz}$, toinen on $f_\\text{H} = |f_1 - f_2|$ mukaan joko $436\\,\\text{Hz}$ tai $444\\,\\text{Hz}$. Ero on alle $10\\,\\text{Hz}$, joten huojunta kuuluu selvästi."
       }
     },
     {
@@ -333,8 +333,16 @@
       "type": "theory",
       "sections": [
         "Esimerkki"
+      ]
+    },
+    {
+      "id": "esimerkki-doppler",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Syventävä esimerkki"
       ],
-      "title": "Syventävä: esimerkki",
+      "title": "Syventävä: junan äänimerkki",
       "optional": true
     },
     {

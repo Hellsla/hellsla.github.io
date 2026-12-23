@@ -316,7 +316,7 @@ Huilu, viulu ja laulaja voivat tuottaa saman sävelen, ja silti ne kuulostavat e
 ```latex
 f_n = n f_1, \quad n = 1, 2, 3, \ldots
 ```
-missä $f_n$ on sarjan $n$:s taajuus (Hz) ja $f_1$ on perustaajuus (Hz). Äänenkorkeuden kuulemme perustaajuudesta. Sointiväri riippuu siitä, kuinka voimakkaita yläsävelet ovat perustaajuuteen verrattuna. Äänirauta tuottaa lähes puhtaan siniaallon, jossa on vain perustaajuus.
+missä $f_n$ on sarjan $n$:s taajuus (Hz) ja $f_1$ on perustaajuus (Hz). Sarjan jäseniä kutsutaan osasäveliksi eli harmonisiksi. Ensimmäinen osasävel on perustaajuus $f_1$. Toinen osasävel $2f_1$ on ensimmäinen yläsävel. Äänenkorkeuden kuulemme perustaajuudesta. Sointiväri riippuu siitä, kuinka voimakkaita yläsävelet ovat perustaajuuteen verrattuna. Äänirauta tuottaa lähes puhtaan siniaallon, jossa on vain perustaajuus.
 
 <svg data-fig="sointi" viewBox="0 0 600 372" role="img" aria-label="Kaavakuva kahdesta äänestä, joilla on sama perustaajuus 220 hertsiä. Ylhäällä äänirauta, alhaalla kitara. Vasemmalla paine ajan funktiona: ääniraudan käyrä on siniaalto, kitaran käyrä on mutkikkaampi, mutta kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: äänirauralla on yksi piikki 220 hertsin kohdalla, kitaralla piikit 220, 440, 660, 880 ja 1100 hertsin kohdalla eli perustaajuuden monikerroilla, ja piikit pienenevät taajuuden kasvaessa." style="max-width:100%;font-size:24px">
   <foreignObject x="171" y="7.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$p(t)$</div></foreignObject>
@@ -421,7 +421,7 @@ Huojuntataajuus on $|220\,\text{Hz} - 224\,\text{Hz}| = 4\,\text{Hz}$. Voimakkai
 
 Huojuntaa käytetään soittimien virittämiseen. Kun kieltä kiristetään kohti viritysäänen taajuutta, huojunta hidastuu. Huojunta lakkaa, kun taajuudet ovat samat. Huojunta erottuu selvästi, kun taajuusero on enintään noin $10\,\text{Hz}$. Suuremmalla erolla korva kuulee karhean äänen tai kaksi eri ääntä.
 
-<figure class="unit-photo"><img src="pics/fy5/ambulance-panning.webp" alt="Valkoinen ambulanssi ajaa kadulla. Tausta on sumea."><figcaption>Ambulanssi ajaa Torontossa. Kun ambulanssi tulee kohti, sireeni kuulostaa korkeammalta. Kun se menee poispäin, sireeni kuulostaa matalammalta.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy5/ambulance-panning.webp" alt="Valkoinen ambulanssi ajaa kadulla. Tausta on sumea."><figcaption>Ambulanssi ajaa Torontossa. Kamera kääntyi auton mukana, joten tausta on epäterävä. Kun ambulanssi tulee kohti, sireeni kuulostaa korkeammalta. Kun se menee poispäin, sireeni kuulostaa matalammalta.</figcaption></figure>
 
 ### Dopplerin ilmiö, kun lähde liikkuu
 Ajatellaan, että äänilähde liikkuu. Jokainen aaltorintama lähtee siitä kohdasta, jossa lähde on sillä hetkellä. Rintama leviää ilmassa nopeudella $v$ joka suuntaan. Lähteen jaksonaika on $T_0 = \tfrac{1}{f_0}$. Sinä aikana edellinen rintama etenee matkan $v T_0$. Lähde ehtii kulkea sen perässä matkan $v_\text{L} T_0$. Lähteen edessä rintamien väli eli aallonpituus on siksi $(v - v_\text{L}) T_0$. Lähteen takana se on $(v + v_\text{L}) T_0$. Paikallaan oleva kuulija kuulee taajuuden $f = \tfrac{v}{\lambda}$. Siksi lähestyvän lähteen ääni kuulostaa korkeammalta ja loittonevan matalammalta.
@@ -468,6 +468,39 @@ missä $v_\text{H}$ on kuulijan eli havaitsijan nopeus (m/s) ja muut suureet ova
 Oikean kaavan voi tarkistaa säännöllä. Lähestyminen nostaa kuultua taajuutta ja loittoneminen laskee sitä. Valitse siis kaava, joka antaa lähestyttäessä $f > f_0$ ja loitottaessa $f < f_0$. Nopeudet mitataan ilman suhteen. Ilma on paikallaan eli tuulta ei ole. Kaavat koskevat liikettä lähteen ja kuulijan välisellä suoralla. Ne pätevät, kun vain toinen liikkuu ja lähteen nopeus on pienempi kuin äänen nopeus. Kun nopeus on paljon pienempi kuin äänen nopeus, molemmat kaavat antavat lähes saman muutoksen. Se on noin $f_0 \cdot \tfrac{v_\text{L}}{v}$ tai $f_0 \cdot \tfrac{v_\text{H}}{v}$.
 
 ## Esimerkki
+Viulun A-kieltä viritetään ääniraudalla, jonka taajuus on $440\,\text{Hz}$. Kieli ja äänirauta soivat yhtä aikaa. Silloin kuuluu $3$ voimakasta hetkeä sekunnissa. Kun kieltä kiristetään hieman, huojunta hidastuu. Mikä oli kielen taajuus ennen kiristämistä?
+
+<!-- vaihe -->
+
+**Tunnetut ja kysytty.** Ääniraudan taajuus on $f_\text{rauta} = 440\,\text{Hz}$ ja huojuntataajuus $f_\text{H} = 3\,\text{Hz}$. Kiristäminen hidastaa huojuntaa.
+
+Kysytään kielen taajuutta $f_\text{kieli}$ ennen kiristämistä.
+
+<!-- vaihe -->
+
+**Periaate.** Huojuntataajuus on taajuuksien erotuksen suuruus, $f_\text{H} = |f_1 - f_2|$. Se ei kerro, kumpi taajuus on suurempi. Siksi tarvitaan toinen havainto.
+
+<!-- vaihe -->
+
+**Kaava ratkaistuna.** $f_\text{kieli} = f_\text{rauta} - f_\text{H}$ tai $f_\text{kieli} = f_\text{rauta} + f_\text{H}$.
+
+<!-- vaihe -->
+
+**Yksikkömuunnokset.** Molemmat taajuudet ovat hertseinä, joten muunnoksia ei tarvita.
+
+<!-- vaihe -->
+
+**Sijoitus.** $440\,\text{Hz} - 3\,\text{Hz} = 437\,\text{Hz}$ tai $440\,\text{Hz} + 3\,\text{Hz} = 443\,\text{Hz}$.
+
+<!-- vaihe -->
+
+**Tulos.** Kiristäminen kasvattaa aallon nopeutta kielessä ja nostaa taajuutta (luku *Seisova aalto: solmut, kuvut ja ominaistaajuudet*). Huojunta hidastui, joten ero pieneni. Kieli oli siis ääniraudan alapuolella: $437\,\text{Hz}$.
+
+<!-- vaihe -->
+
+**Järkevyys.** Jos kieli olisi ollut $443\,\text{Hz}$, kiristäminen olisi kasvattanut eroa. Silloin huojunta olisi nopeutunut.
+
+## Syventävä esimerkki
 Juna ajaa suoraa rataa tasaisella nopeudella $108\,\text{km/h}$ ja soittaa äänimerkkiä. Äänimerkin taajuus on $311\,\text{Hz}$. Matkustaja seisoo laiturilla aivan radan vieressä. Juna tulee suoraan häntä kohti ja loittonee suoraan hänestä poispäin. Minkä taajuuden matkustaja kuulee junan lähestyessä ja minkä sen loitotessa? Kuinka paljon taajuus laskee ohitushetkellä? Ilma on tyyntä, ja äänen nopeus on $340\,\text{m/s}$.
 
 <!-- vaihe -->

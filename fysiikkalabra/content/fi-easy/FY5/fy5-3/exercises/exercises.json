@@ -147,7 +147,7 @@
   {
    "id": "fy5-3-L1-12",
    "level": 1,
-   "text": "Maan päiväntasaajan säde on $6378\\,\\text{km}$ (MAFY). Maa pyörähtää akselinsa ympäri noin $24\\,\\text{h}$:ssa. Arvioi ensin päässä, kuinka nopeasti päiväntasaajalla seisova ihminen kulkee Maan pyörimisen vuoksi. Valitse sopiva suuruusluokka. Suuruusluokka on lähin kymmenpotenssi.",
+   "text": "Maan päiväntasaajan säde on $6378\\,\\text{km}$ (MAFY). Maa pyörähtää akselinsa ympäri noin $24\\,\\text{h}$:ssa. Arvioi ensin päässä, kuinka nopeasti päiväntasaajalla seisova ihminen kulkee Maan pyörimisen vuoksi. Valitse sopiva suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
    "kind": [
     "model",
     "reasoning"
@@ -158,11 +158,11 @@
    "choices": [
     {
      "text": "$10^{2}\\,\\text{m/s}$",
-     "feedback": "Virhe: nopeudeksi on laskettu säde jaettuna ajalla, eli $2\\pi$ on unohtunut. Silloin $v \\approx 74\\,\\text{m/s}$. Yhdellä kierroksella kuljettu matka on kehä $2\\pi r$, ei säde."
+     "feedback": "Jos sait noin $460\\,\\text{m/s}$, lasku on oikein. Suuruusluokka on kuitenkin $10^{3}\\,\\text{m/s}$. Kerroin $4{,}6$ on yli $3$, joten pyöristetään ylöspäin seuraavaan kymmenen potenssiin. Jos sait noin $74\\,\\text{m/s}$, jaoit säteen ajalla ja $2\\pi$ unohtui. Yhdellä kierroksella kuljettu matka on kehä $2\\pi r$."
     },
     {
      "text": "$10^{3}\\,\\text{m/s}$",
-     "feedback": "Oikein: kehä on noin $2\\pi \\cdot 6{,}4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$. Aika on noin $9\\cdot10^{4}\\,\\text{s}$. Nopeus on siis noin $4{,}6\\cdot10^{2}\\,\\text{m/s}$, eli satoja metrejä sekunnissa ja lähempänä tuhatta.",
+     "feedback": "Oikein: kehä on noin $2\\pi \\cdot 6{,}4\\cdot10^{6}\\,\\text{m} \\approx 4\\cdot10^{7}\\,\\text{m}$. Aika on noin $9\\cdot10^{4}\\,\\text{s}$. Nopeus on siis noin $4{,}4\\cdot10^{2}\\,\\text{m/s}$. Kerroin $4{,}4$ on yli $3$, joten suuruusluokka on $10^{3}\\,\\text{m/s}$.",
      "correct": true
     },
     {

@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a1fd095c7205aad8
-SCOPE: delta added-exercise from fd9908d0a3796bfd base 16be6589b711
+CONTENT-HASH: 76917683acd2a7c6
 
 ## Blocking
+None.
 
 ## Polish
-- fy5-3-L1-12 solution vs correct-option feedback: the head estimate gives 4.4·10^2 m/s, the feedback and the closer calculation 4.6·10^2 m/s; say "about 4.5·10^2" in one place or use one value.
-- The rounding rule (nearest power of ten, boundary about 3) appears only in the solution; a Level 1 student may answer 10^2 for 4.6·10^2. Name the rule in the task or in the correct-option feedback.
+- content/en/FY5/fy5-3/exercises/exercises.json (L1-12, feedback of $10^{2}$): the head estimate in the same task gives 440 m/s, not 460 - "If you got about $440\ldots460\,\text{m/s}$, ... the factor is above $3$".
+- content/en/FY5/fy5-3/exercises/exercises.json (L1-12, task text): the rounding rule appears only in feedback and solution - add "If the factor in front of the power of ten is above $3$, the order of magnitude is the next power of ten." and keep the question last.
 
 ## Checked
-- The earlier Blocking (broken brace placeholder in the 10^6 feedback) is fixed: it now reads $v \approx 1.7\cdot10^{6}\,\text{m/s}$.
-- Level 1 fits: one formula v = 2πr/T and a rough estimate; it does not repeat L1-11 (Earth round the Sun) or the worked example, and L3-04 uses the rotation in a different, harder way.
-- The distractor errors are real misconceptions (no 2π, T = 1 h, hours not converted), and each feedback names its error.
-- The situation comes first and the question last; the context (speed at the equator) is recognisable and uses only what the lesson teaches.
-- The solution follows the step form: symbols, estimate, closer calculation, reasonableness; it can be followed by a student who could not solve the task.
-- The mix of kinds in the set (model/reasoning added) is acceptable; the level counts exceed the minimums.
+- New $10^{2}$ feedback covers both routes to that choice: correct value rounded wrongly, and missing $2\pi$ (about 74 m/s, recomputed).
+- Each route gets its own repair; neither contradicts the other choices' feedback.
+- Solution: 464 m/s, factor 4.6, order 10^3 agree with the feedback.
+- New Reasonableness wording (constant speed, direction turns slowly) is physically right and replaces the loose "steady motion".
+- Figures unchanged in this diff; no captures needed.

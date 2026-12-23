@@ -45,7 +45,7 @@ Parallel to the direction of travel. The wave is therefore longitudinal: the com
 ## Formula: The fundamental equation of wave motion
 The **wavelength** $\lambda$ is the distance between two successive crests or two successive compressions. It is the shortest distance between two points that move in exactly the same way. When the source makes one full vibration, that is, during one period $T$, the wave travels exactly one wavelength. The four moments in the figure show how each quarter of a period takes the wave a quarter of a wavelength further.
 
-<svg data-fig="birth" viewBox="0 0 600 420" role="img" aria-label="Schematic diagram: the end of a rope starts to shake up and down, and the rope is drawn in four pictures one below the other at the moments a quarter of a period, a half, three quarters and a whole period. A dashed line shows how far the wave has travelled at each moment: a quarter of a wavelength, a half, three quarters and a whole wavelength. Below the lowest picture a measuring bar shows that during one period the wave has travelled one wavelength. Behind the front the rope is at rest." class="fig-anim" style="max-width:100%;font-size:24px">
+<svg data-fig="birth" viewBox="0 0 600 420" role="img" aria-label="Schematic diagram: the end of a rope starts to shake up and down, and the rope is drawn in four pictures one below the other at the moments a quarter of a period, a half, three quarters and a whole period. A dashed line shows how far the wave has travelled at each moment: a quarter of a wavelength, a half, three quarters and a whole wavelength. Below the lowest picture a measuring bar shows that during one period the wave has travelled one wavelength. Ahead of the front the rope is at rest." class="fig-anim" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-10-birth.webp" x="0" y="0" width="600" height="425" preserveAspectRatio="none"/>
   <foreignObject x="40" y="43.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$t = \tfrac{1}{4}T$</div></foreignObject>
   <foreignObject x="40" y="125.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$t = \tfrac{1}{2}T$</div></foreignObject>
@@ -160,7 +160,7 @@ A wave can be described by two graphs that look like similar sine waves. A **sna
 </svg>
 
 ## Worked example
-A long rope is stretched taut across a yard. When the end of the rope is flicked once, the pulse travels a distance of $6.0\,\text{m}$ in $2.5\,\text{s}$. Then the same rope is shaken steadily at a frequency of $3.0\,\text{Hz}$, and the tension of the rope does not change. What is the wavelength of the wave that forms?
+A long, thick rope is strung loosely across a yard. When the end of the rope is flicked once, the pulse travels a distance of $6.0\,\text{m}$ in $2.5\,\text{s}$. Then the same rope is shaken steadily at a frequency of $3.0\,\text{Hz}$, and the tension of the rope does not change. What is the wavelength of the wave that forms?
 
 <!-- vaihe -->
 

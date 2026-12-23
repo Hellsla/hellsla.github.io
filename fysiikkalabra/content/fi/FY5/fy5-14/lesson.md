@@ -316,9 +316,9 @@ Huilu, viulu ja laulaja voivat tuottaa saman sävelen, ja silti ne kuulostavat e
 ```latex
 f_n = n f_1, \quad n = 1, 2, 3, \ldots
 ```
-missä $f_n$ on sarjan $n$:s taajuus (Hz) ja $f_1$ perustaajuus (Hz). Äänenkorkeuden kuulemme perustaajuudesta. Sointiväri riippuu siitä, kuinka voimakkaita yläsävelet ovat perustaajuuteen verrattuna. Äänirauta tuottaa lähes puhtaan siniaallon, jossa on vain perustaajuus.
+missä $f_n$ on sarjan $n$:s taajuus (Hz) ja $f_1$ perustaajuus (Hz). Sarjan jäseniä kutsutaan osasäveliksi eli harmonisiksi: ensimmäinen osasävel on perustaajuus $f_1$, ja toinen osasävel $2f_1$ on ensimmäinen yläsävel. Äänenkorkeuden kuulemme perustaajuudesta. Sointiväri riippuu siitä, kuinka voimakkaita yläsävelet ovat perustaajuuteen verrattuna. Äänirauta tuottaa lähes puhtaan siniaallon, jossa on vain perustaajuus.
 
-<svg data-fig="sointi" viewBox="0 0 600 372" role="img" aria-label="Kaavakuva kahdesta äänestä, joilla on sama perustaajuus 220 hertsiä. Ylhäällä äänirauta, alhaalla kitara. Vasemmalla paine ajan funktiona: ääniraudan käyrä on siniaalto, kitaran käyrä on mutkikkaampi, mutta kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: äänirauralla on yksi piikki 220 hertsin kohdalla, kitaralla piikit 220, 440, 660, 880 ja 1100 hertsin kohdalla eli perustaajuuden monikerroilla, ja piikit pienenevät taajuuden kasvaessa." style="max-width:100%;font-size:24px">
+<svg data-fig="sointi" viewBox="0 0 600 372" role="img" aria-label="Kaavakuva kahdesta äänestä, joilla on sama perustaajuus 220 hertsiä. Ylhäällä äänirauta, alhaalla kitara. Vasemmalla paine ajan funktiona: ääniraudan käyrä on siniaalto, kitaran käyrä on mutkikkaampi, mutta kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: ääniraudalla on yksi piikki 220 hertsin kohdalla, kitaralla piikit 220, 440, 660, 880 ja 1100 hertsin kohdalla eli perustaajuuden monikerroilla, ja piikit pienenevät taajuuden kasvaessa." style="max-width:100%;font-size:24px">
   <foreignObject x="171" y="7.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$p(t)$</div></foreignObject>
   <foreignObject x="377.5" y="7.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{spektri}$</div></foreignObject>
   <foreignObject x="16" y="31.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{äänirauta}$</div></foreignObject>
@@ -468,6 +468,39 @@ missä $v_\text{H}$ on kuulijan eli havaitsijan nopeus (m/s) ja muut suureet kut
 Oikean kaavan voi tarkistaa säännöllä: lähestyminen nostaa kuultua taajuutta ja loittoneminen laskee sitä. Valitse siis kaava, joka antaa lähestyttäessä $f > f_0$ ja loitottaessa $f < f_0$. Nopeudet mitataan ilman suhteen, kun ilma on paikallaan eli tuulta ei ole. Kaavat koskevat liikettä lähteen ja kuulijan välisellä suoralla, ja ne pätevät, kun vain toinen liikkuu ja lähteen nopeus on pienempi kuin äänen nopeus. Kun nopeus on paljon pienempi kuin äänen nopeus, molemmat kaavat antavat lähes saman muutoksen, noin $f_0 \cdot \tfrac{v_\text{L}}{v}$ tai $f_0 \cdot \tfrac{v_\text{H}}{v}$.
 
 ## Esimerkki
+Viulun A-kieltä viritetään ääniraudalla, jonka taajuus on $440\,\text{Hz}$. Kun kieli ja äänirauta soivat yhtä aikaa, kuuluu $3$ voimakasta hetkeä sekunnissa. Kun kieltä kiristetään hieman, huojunta hidastuu. Mikä oli kielen taajuus ennen kiristämistä?
+
+<!-- vaihe -->
+
+**Tunnetut ja kysytty.** Ääniraudan taajuus $f_\text{rauta} = 440\,\text{Hz}$ ja huojuntataajuus $f_\text{H} = 3\,\text{Hz}$. Kiristäminen hidastaa huojuntaa.
+
+Kysytään kielen taajuutta $f_\text{kieli}$ ennen kiristämistä.
+
+<!-- vaihe -->
+
+**Periaate.** Huojuntataajuus on taajuuksien erotuksen suuruus, $f_\text{H} = |f_1 - f_2|$. Se ei kerro, kumpi taajuus on suurempi, joten tarvitaan toinen havainto.
+
+<!-- vaihe -->
+
+**Kaava ratkaistuna.** $f_\text{kieli} = f_\text{rauta} - f_\text{H}$ tai $f_\text{kieli} = f_\text{rauta} + f_\text{H}$.
+
+<!-- vaihe -->
+
+**Yksikkömuunnokset.** Molemmat taajuudet ovat hertseinä, joten muunnoksia ei tarvita.
+
+<!-- vaihe -->
+
+**Sijoitus.** $440\,\text{Hz} - 3\,\text{Hz} = 437\,\text{Hz}$ tai $440\,\text{Hz} + 3\,\text{Hz} = 443\,\text{Hz}$.
+
+<!-- vaihe -->
+
+**Tulos.** Kiristäminen kasvattaa aallon nopeutta kielessä ja nostaa taajuutta (luku *Seisova aalto: solmut, kuvut ja ominaistaajuudet*). Huojunta hidastui, joten ero pieneni, eli kieli oli ääniraudan alapuolella: $437\,\text{Hz}$.
+
+<!-- vaihe -->
+
+**Järkevyys.** Jos kieli olisi ollut $443\,\text{Hz}$, kiristäminen olisi kasvattanut eroa ja huojunta olisi nopeutunut.
+
+## Syventävä esimerkki
 Juna ajaa suoraa rataa tasaisella nopeudella $108\,\text{km/h}$ ja soittaa äänimerkkiä, jonka taajuus on $311\,\text{Hz}$. Matkustaja seisoo laiturilla aivan radan vieressä, joten juna tulee suoraan häntä kohti ja loittonee suoraan hänestä poispäin. Minkä taajuuden matkustaja kuulee junan lähestyessä ja minkä sen loitotessa, ja kuinka paljon taajuus laskee ohitushetkellä? Ilma on tyyntä, ja äänen nopeus on $340\,\text{m/s}$.
 
 <!-- vaihe -->
