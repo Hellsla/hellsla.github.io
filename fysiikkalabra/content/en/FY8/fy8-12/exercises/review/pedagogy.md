@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 43c972323ddebaa0
+CONTENT-HASH: f13ef606b0831274
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- The diff only changes decimal commas to points in two solutions (2.5, 0.17678, 141.42, 3.9120 and so on); numbers, steps, answers and tolerances are unchanged.
-- Both solutions still show conversions, substitution, answer and reasonableness check in order, and each can be followed.
-- Rounding explanations (two significant figures; round up to the safe side) are intact.
-- Hash identical at start and end.
+- Delta: common-mistake feedback in L1-01, L1-03, L1-04, L1-07, L2-01 and L2-02.
+- Each value follows from one recognisable error: complement (81.1; 92.33), 18/8 (2.25), background kept or wrongly subtracted (1620, 1125, 7), one barrier only (28.36; 2.859), shares added (31.22).
+- Each feedback fits its error, states no answer value and is plain English.
+- The approved solutions.md text change was not reviewed here.
