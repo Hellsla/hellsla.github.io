@@ -54,3 +54,9 @@ Lisäksi: sähkökenttä s3 c "noin 354 pF·mm" → "noin 353,7 pF·mm" (sovitus
 Jätetty pois: jaetut asiat (`mathlayout.py`:n rivitys ennen kymmenpotenssia, itsearvion väriruutujen tekstit, kortin "Lähtötasotesti"-otsikko
 `lang/fi.json`:ssa, opettajan sivun osioiden nimet, jotka ovat samat 15 jaksossa) ja makuasiat (käskymuoto Periaate-kohdassa, pisteytysrivien
 persoona, tunnistuskaavion väripaletti).
+
+## Hyväksynnät (`docs/hyvaksynnat.md`)
+- B 943: tasavirran E → W, s3 c:n 353,7 pF·mm ja en "the emf E".
+- B 946: kohdat 2–12.
+- B 949: kuvat 13 (`fy9-magnetismi-valo/rajakulma`) ja 15 (`fy9-harjoituskoe-s11-graph`), kirjattu `docs/teacher-figures.tsv`:hen.
+- B 945 jää käyttämättä: sähkökentän s3 b:n kuva otetaan #2009:stä (B 881, kohta 9.11), kun haara yhdistetään mainiin.
