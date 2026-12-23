@@ -85,3 +85,25 @@ pull requestinaan yksin (CLAUDE.md, sääntö 3) testeineen (`test_home.py`, `te
 
 `ennen-360-jatka.png`, `ennen-360-uusi.png`, `ennen-1280-jatka.png`, `ennen-1280-uusi.png`, `A-360-*.png`,
 `B-360-*.png`, `C-360-jatka.png`, `B-1280-jatka.png` (sama kuin ennen), `ennen-360-valikko.png`, `ennen-360-kieli.png`.
+
+## Lisäys 2026-12-23: tarvitaanko B:tä vielä, kun pikalinkkejä on kaksi?
+
+Valikon muutos (#1968) siirtää Kaavat ja Käsitetakomon valikon Materiaalit-kohtaan, joten etusivulle jäävät pikalinkit
+Simulaatiot ja YO-kertaus. Ne mahtuvat 360 px:ssä yhdelle riville ilman vieritystä. Kuvassa vasemmalta: nyt (`main`),
+valikon muutoksen jälkeen, ja sen päälle vaihtoehto B.
+
+![Nyt, valikon muutoksen jälkeen, ja B sen päälle](pikalinkit-ja-B-360-jatka.png)
+
+Uusi kävijä:
+
+![Sama, uusi kävijä](pikalinkit-ja-B-360-uusi.png)
+
+| | Pikalinkit | Jatka-laatta | FY1-laatta alkaa |
+|---|---|---|---|
+| Nyt (`main`) | 94 px, kaksi riviä | 193 px | 571 px |
+| Valikon muutoksen jälkeen | 44 px, yksi rivi | 193 px | 520 px (−51) |
+| + vaihtoehto B | 44 px | 138 px | 452 px (−119) |
+
+B:stä jää jäljelle Jatka-laatan kaksi saraketta ja otsikon pienemmät välit (68 px lisää). Vierivää pikalinkkiriviä ei
+enää tarvita. Ilman B:tä FY1-laatasta näkyy 740 px:n ruudulla nimi ja kysymys mutta ei edistymispalkkia; B:n kanssa koko
+FY1-laatta ja FY2:n alku.
