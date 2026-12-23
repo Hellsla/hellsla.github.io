@@ -69,7 +69,7 @@ How many joules is $4.2\,\text{kJ}$? How many megajoules is $3000\,\text{kJ}$?
 $4.2\,\text{kJ} = 4.2 \cdot 1000\,\text{J} = 4200\,\text{J}$. Since $1\,\text{MJ} = 1000\,\text{kJ}$, $3000\,\text{kJ} = 3\,\text{MJ}$.
 ```
 
-The orders of magnitude of everyday energies are collected in the figure, where each small step is a factor of ten and each marked step a factor of 1000 (chapter *Physics as a science and the scales of the universe*). When the orders of magnitude of two energies are very different, one division is enough for the comparison: the ratio of the $32\,\text{MJ}$ of a litre of petrol to the $10\,\text{MJ}$ of a day's food is $32\,\text{MJ} : 10\,\text{MJ} \approx 3$.
+The orders of magnitude of everyday energies are collected in the figure, where each small step is a factor of ten and each marked step a factor of 1000 (chapter *Physics as a science and the scales of the universe*). Two energies can be compared with one division when they are in the same unit: the ratio of the $32\,\text{MJ}$ of a litre of petrol to the $10\,\text{MJ}$ of a day's food is $32\,\text{MJ} : 10\,\text{MJ} \approx 3$.
 
 <svg data-fig="tikapuut" viewBox="0 0 600 372" role="img" aria-label="Scale diagram: energy in joules on a power-of-ten scale from 1 J to 10 TJ and beyond. Each small step is a factor of ten and each marked step a factor of 1000. An apple lifted one metre is about 1 J, a burning match about 1 kJ, a day&#x27;s food about 10 MJ, a 50-litre petrol tank about 1.6 GJ, and the Olkiluoto 3 nuclear power plant produces about 140 TJ of electricity in a day." style="max-width:100%;font-size:24px">
   <line x1="66" y1="292" x2="574" y2="292" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
