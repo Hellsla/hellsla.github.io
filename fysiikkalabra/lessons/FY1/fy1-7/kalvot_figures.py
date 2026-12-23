@@ -3,7 +3,7 @@ large labels for the classroom screen. Values are the page's."""
 import re
 import pathlib
 import importlib.util
-from figlib import Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, GOOD, RULE, ALUMINIUM, IRON, SAND_LIGHT
+from figlib import RULE_LIGHT, Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, GOOD, RULE, ALUMINIUM, IRON, SAND_LIGHT
 
 
 def _page():
@@ -43,13 +43,19 @@ class _Ax:
 def _num(v): return f"{v:g}".replace(".", "{,}")
 
 
+def _wall(top):
+    """The hero's tiled wall (herolib.tiles, 75 units) continued upwards above the illustration."""
+    d = "".join(f"M{x},0V{top}" for x in range(0, 1201, 75)) + "".join(f"M0,{y}H1200" for y in range(top - 75, 0, -75))
+    return f'<path d="{d}" fill="none" stroke="{RULE_LIGHT}" stroke-width="2"/>'
+
+
 def title():
     """The page's opening illustration, its sky and ground continued so that it fills the title slide's box."""
     art = _page().hero()
     label = re.search(r'aria-label="[^"]*"', art).group(0)
     body = art[art.index(">") + 1:art.rindex("</svg>")]
     return (f'<svg data-style="house" viewBox="0 0 1200 1134" role="img" {label}><rect width="1200" height="600" fill="#ffffff"/>'
-            f'<rect y="600" width="1200" height="534" fill="#e3dccb"/><svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
+            f'<rect y="600" width="1200" height="534" fill="#e3dccb"/>{_wall(267)}<svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
 
 
 def _cubes(fid, label, masses, names=True):
@@ -74,7 +80,7 @@ def cubes_mass():
 
 def graph():
     f = Fig("kal-mv", 500, "Massa tilavuuden funktiona: vesi 1,00, alumiini 2,70 ja rauta 7,87 g/cm³ antavat origon kautta kulkevat suorat; mitä jyrkempi suora, sitä suurempi tiheys.", size=32)
-    a = _Ax(f, (0, 34), (0, 200), [5, 10, 20, 30], [50, 100, 150, 200], r"V\ (\text{cm}^3)", r"m\ (\text{g})", h=500)
+    a = _Ax(f, (0, 34), (0, 200), [10, 20, 30], [50, 100, 150, 200], r"V\ (\text{cm}^3)", r"m\ (\text{g})", h=500)
     a.line([(0, 0), (24, 24)], COLD, 5)
     a.line([(0, 0), (24, 64.8)], HEAT, 5)
     a.line([(0, 0), (24, 188.9)], IRON, 5)
@@ -221,7 +227,7 @@ FIGURES.update({"m-rho-v": m_rho_v, "units": units, "densities": densities, "two
 
 def graph3():
     f = Fig("kal-mv3", 500, "Massa tilavuuden funktiona raudalle, alumiinille ja vedelle. Raudan suoralla tilavuuden kolminkertaistuessa 5:stä 15 cm³:iin massa kolminkertaistuu 39 g:sta 118 g:aan.", size=32)
-    a = _Ax(f, (0, 34), (0, 200), [5, 10, 15, 20, 30], [50, 100, 150, 200], r"V\ (\text{cm}^3)", r"m\ (\text{g})", h=500)
+    a = _Ax(f, (0, 34), (0, 200), [5, 10, 15, 20, 25, 30], [50, 100, 150, 200], r"V\ (\text{cm}^3)", r"m\ (\text{g})", h=500)
     a.line([(0, 0), (24, 24)], COLD, 5)
     a.line([(0, 0), (24, 64.8)], HEAT, 5)
     a.line([(0, 0), (24, 188.9)], IRON, 5)
