@@ -54,7 +54,7 @@
      "left": [
        {"p": "Momenttiehto pätee **jokaisen pisteen** suhteen.", "f": false},
        {"p": "Valitse **tuntemattoman voiman vaikutuspiste**: sen varsi on nolla."},
-       {"p": "Vino voima jaetaan komponentteihin. Vain kohtisuora komponentti antaa momentin:"},
+       {"p": "Vino voima jaetaan komponentteihin. Saranan suhteen vain kohtisuora komponentti antaa momentin:"},
        {"math": "M = F\\sin\\alpha \\cdot r"}
      ],
      "right": [{"fig": "fy5-2/komponentit", "crop": "20 30 560 260", "f": false}]},
@@ -75,7 +75,7 @@
 
     {"type": "ennusta", "id": "ennuste2", "title": "Laatikkoa siirretään oikealle. Missä se on, kun lankku alkaa kaatua?", "box": "Ennusta",
      "left": [
-       {"p": "Lankun massa on $20\\,\\text{kg}$ ja laatikon $40\\,\\text{kg}$.", "f": false},
+       {"p": "Lankun pituus $4{,}0\\,\\text{m}$; tuet $0{,}5\\,\\text{m}$:n ja $3{,}0\\,\\text{m}$:n päässä vasemmasta päästä. Lankku $20\\,\\text{kg}$, laatikko $40\\,\\text{kg}$.", "f": false},
        {"options": [{"fig": "kalvo/tip-a"}, {"fig": "kalvo/tip-b", "right": true}, {"fig": "kalvo/tip-c"}], "crop": "180 36 220 146", "f": false},
        {"p": "**A** heti tuen ohi, **B** vähän matkaa tuen ohi, **C** vasta lankun päässä", "f": false},
        {"p": "**B:** lankun ja laatikon **yhteinen painopiste** on silloin tuen 2 kohdalla."}
@@ -86,7 +86,7 @@
      "left": [
        {"p": "Purkin paino kiertää lankkua pukin ympäri yhteen suuntaan.", "f": false},
        {"p": "Mikä kiertää toiseen suuntaan?", "f": false},
-       {"p": "**Lankun oma paino** pukkien välissä. Lankku kaatuu vasta, kun yhteinen painopiste on pukin ohi."}
+       {"p": "**Lankun ja maalarin painot** pukkien välissä. Lankku kaatuu vasta, kun lankun, maalarin ja purkin yhteinen painopiste on pukin ohi."}
      ],
      "right": [{"img": "pics/fy5/fy5-2-hero.webp", "alt": "Maalari seisoo lankulla, joka on kahden maalauspukin päällä; maalipurkki on ulokkeella.", "f": false}]},
 
