@@ -3,6 +3,7 @@ resistor, meter, terminals, outline, current arrowhead) and the colours are thos
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE
 
 _spec = importlib.util.spec_from_file_location("fy68_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -147,6 +148,25 @@ def car():
     f.line(520, 214, 520, 164, INK, 3)
     f.tex(520, 440, r"\text{moottori}", "middle", w=190)
     return crop(f.svg(), 0, 0, 620, 465)
+
+# English labels of these figures; the page's own strings come from the chapter's figures.json.
+EN = {
+    'Auton akun malli, jonka napoihin on kytketty rinnan ajovalo ja käynnistysmoottori; moottorin haarassa on suljettu kytkin.': 'A model of a car battery with a headlight and a starter motor connected in parallel to its terminals; there is a closed switch in the motor branch.',
+    'Kytkentäkaavio: pariston malli, kuormitusvastus R ja jännitemittari pariston navoissa; virta I kiertää silmukkaa.': 'Circuit diagram: the battery model, a load resistor R and a voltmeter across the battery terminals; the current I goes round the loop.',
+    'Napajännite U virran I funktiona: pisteet käyrällä, joka laskee ensin hitaasti ja sitten yhä jyrkemmin, ja pisteet päättyvät äkkiä suurimman virran kohdalla.': 'Terminal voltage U as a function of current I: points on a curve that first falls slowly and then ever more steeply, and the points end abruptly at the maximum current.',
+    'Napajännite U virran I funktiona: pisteet nousevalla suoralla, napajännite kasvaa virran kasvaessa.': 'Terminal voltage U as a function of current I: points on a rising straight line, the terminal voltage grows as the current grows.',
+    'Napajännite U virran I funktiona: pisteet tasaisesti laskevalla suoralla, napajännite pienenee saman verran jokaista virran lisäampeeria kohti.': 'Terminal voltage U as a function of current I: points on a steadily falling straight line, the terminal voltage decreases by the same amount for each additional ampere of current.',
+    'Napajännite U virran I funktiona: pisteet tasaisesti vaakasuoralla suoralla, napajännite ei muutu virran kasvaessa.': 'Terminal voltage U as a function of current I: points evenly on a horizontal line, the terminal voltage does not change as the current grows.',
+    'Oikosulku: pariston navat on yhdistetty johtimella. Virta on oikosulkuvirta.': 'Short circuit: the battery terminals are joined by a wire. The current is the short-circuit current.',
+    'Pariston malli ja kuormitusvastus: virta I, sisäisen resistanssin jännite Rs I ja napajännite U.': 'The battery model and a load resistor: current I, the voltage Rs I across the internal resistance and the terminal voltage U.',
+    'Pariston napoihin on kytketty pelkkä jännitemittari; paristosta ei oteta virtaa.': 'Only a voltmeter is connected to the battery terminals; no current is drawn from the battery.',
+    'Paristoon on kytketty vastus 1,0 ohmia. Sen rinnalle on kytketty toinen samanlainen paristo, plusnapa plusnapaan ja miinusnapa miinusnapaan.': 'A 1.0-ohm resistor is connected to a battery. A second similar battery is connected in parallel with it, positive terminal to positive and negative to negative.',
+    'ajovalo': 'headlight',
+    'akku': 'battery',
+    'moottori': 'motor',
+}
+if figlib.DECIMAL != "{,}":
+    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"title": title, "circuit": circuit, "open": open_meter, "short": short, "parallel": parallel, "car": car,

@@ -3,6 +3,7 @@ the page's figures (figures.py, called here)."""
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, HOT, HOT_LIGHT, GOOD, WATER, HEAT, HEAT_LIGHT, SAND_LIGHT, ALUMINIUM, n
 
 _spec = importlib.util.spec_from_file_location("fy614_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -182,6 +183,26 @@ def kenno():
     f.tex(ax.X(0) + 20, ax.Y(176), r"I_\text{k}", "start", INK, 32, 60)
     f.tex(ax.X(6) + 20, ax.Y(30), r"U_\text{t}", "start", INK, 32, 60)
     return crop(f.svg(), 10, 5, 650, 390)
+
+# English labels of these figures; the page's own strings come from the chapter's figures.json.
+EN = {
+    'Aurinkopaneelin (U, I)-käyrä, toimintapiste ja suorakulmio, jonka pinta-ala on teho.': '(U, I) curve of a solar panel, the operating point and a rectangle whose area is the power.',
+    'Aurinkopaneelin (U, I)-käyrät kahdella irradianssilla: valon puolittuessa oikosulkuvirta puolittuu, tyhjäkäyntijännite muuttuu vain vähän.': '(U, I) curves of a solar panel at two irradiances: when the light is halved, the short-circuit current halves and the open-circuit voltage changes only slightly.',
+    'Hehkulamppu palaa, kummin päin pariston kytkee. LED palaa vain oikein päin.': 'A filament lamp lights up whichever way the battery is connected. An LED lights up only the right way round.',
+    'Kytkentäkaavio: 9,0 V:n lähde, etuvastus ja vihreä LED sarjassa päästösuunnassa.': 'Circuit diagram: a 9.0 V source, a series resistor and a green LED in series in the forward direction.',
+    'LED ja vastus': 'LED and resistor',
+    'Pieni aurinkopaneeli, jonka kyljessä lukee 6 V ja 200 mA.': 'A small solar panel with 6 V and 200 mA marked on its side.',
+    'Piidiodin, punaisen ja sinisen LEDin ominaiskäyrät: virta alkaa kasvaa jyrkästi vasta kynnysjännitteen yläpuolella.': 'Characteristic curves of a silicon diode and a red and a blue LED: the current starts to rise steeply only above the threshold voltage.',
+    'Punaisen LEDin ominaiskäyrä ja kaksi toimintapistettä: lähteen jännitteellä 3,0 V virta on 3,5 mA ja 6,0 V:lla 12,4 mA.': 'Characteristic curve of a red LED and two operating points: with a source voltage of 3.0 V the current is 3.5 mA and with 6.0 V 12.4 mA.',
+    'Pylväs: 3,3 V:n lähde jakautuu LEDin 1,8 V:ksi ja vastuksen 1,5 V:ksi.': 'Bar: a 3.3 V source divides into 1.8 V across the LED and 1.5 V across the resistor.',
+    'Pylväs: lähteen jännite 5,0 V jakautuu LEDin ja vastuksen jännitteiksi.': 'Bar: a source voltage of 5.0 V divides into the voltages of the LED and the resistor.',
+    'hehkulamppu': 'filament lamp',
+    'pii': 'Si',
+    'punainen': 'red',
+    'sininen': 'blue',
+}
+if figlib.DECIMAL != "{,}":
+    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"curves": curves, "kenno": kenno, "lamps": lamps, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "points": points, "split": split,

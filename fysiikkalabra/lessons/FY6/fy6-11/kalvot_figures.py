@@ -2,6 +2,7 @@
 are drawn with the functions of the page's figures.py, so the colours and symbols are the same."""
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, ALUMINIUM, METAL_EDGE, n
 
 _spec = importlib.util.spec_from_file_location("fy611_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -177,6 +178,22 @@ def drop_fbd():
     f.circle(300, 205, 6, INK)
     f.tex(380, 205, r"\text{öljypisara}", "start", MUTED, 30, 140)
     return cut(f.svg(), 190, 35, 340, 345)
+
+# English labels of these figures; the page's own strings come from the chapter's figures.json.
+EN = {
+    'Elektroni tulee vasemmalta vaakasuorassa kahden levyn väliin; ylempi levy on positiivinen, alempi negatiivinen.': 'An electron enters horizontally from the left between two plates; the upper plate is positive, the lower negative.',
+    'Ilmanpuhdistimen levyt sivulta: ylempi levy positiivinen, alempi negatiivinen. Ilma virtaa vasemmalta oikealle, ja positiivisesti varattu pölyhiukkanen ajautuu alalevylle.': 'Air cleaner plates from the side: the upper plate positive, the lower negative. Air flows from left to right, and a positively charged dust particle drifts onto the lower plate.',
+    'Kaksi levyparia samalla jännitteellä U: vasemman levyjen etäisyys on d ja oikean 2d. Kummassakin on sama positiivinen pallo.': 'Two pairs of plates at the same voltage U: the plate distance is d on the left and 2d on the right. Each has the same positive ball.',
+    'Kaksi vaakasuoraa levyä, joiden välinen jännite on 600 volttia ja etäisyys 3,0 senttimetriä; vihreät kenttäviivat osoittavat alas.': 'Two horizontal plates with a voltage of 600 volts between them and a distance of 3.0 centimetres; green field lines point down.',
+    'Kaksi yhdensuuntaista levyä, ylempi positiivinen ja alempi negatiivinen, niiden välissä vihreät kenttäviivat ja positiivinen pallo, johon kohdistuu voima alaspäin.': 'Two parallel plates, the upper positive and the lower negative, with green field lines between them and a positive ball with a downward force on it.',
+    'Sama kohta levyjen välissä kahdesti: vasemmalla testivaraus q ja voima F, oikealla testivaraus 2q ja kaksi kertaa niin pitkä voima 2F.': 'The same point between the plates twice: on the left a test charge q and force F, on the right a test charge 2q and a force 2F twice as long.',
+    'Voimakuvio: leijuvaan pisaraan vaikuttavat paino G alaspäin ja yhtä suuri sähköinen voima ylöspäin.': 'Force diagram: the weight G downwards and an equal electric force upwards act on a levitating droplet.',
+    'ilma': 'air',
+    'Öljypisara leijuu paikallaan kahden vaakasuoran levyn välissä; ylempi levy on positiivinen. Levyjen etäisyys on 6,0 millimetriä ja jännite 600 volttia.': 'An oil droplet hovers at rest between two horizontal plates; the upper plate is positive. The plate distance is 6.0 millimetres and the voltage 600 volts.',
+    'öljypisara': 'oil droplet',
+}
+if figlib.DECIMAL != "{,}":
+    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"title": title, "double": double, "gap": gap, "two-gaps": two_gaps, "electron-start": electron_start,

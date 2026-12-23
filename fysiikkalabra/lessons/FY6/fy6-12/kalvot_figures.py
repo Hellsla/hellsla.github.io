@@ -3,6 +3,7 @@ page's own (figures.py): field green, force red, velocity blue, equipotential li
 import importlib.util
 import pathlib
 import re
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE, COLD_LIGHT, GOOD_LIGHT, ALUMINIUM
 from fbd import VELOCITY
 
@@ -187,6 +188,26 @@ def energy():
             f.tex(bx + 35, zero + 36, sym, "middle", w=60)
         f.tex(gx + 80, zero + 90, lab, "middle", w=170)
     return crop(f.svg(), 10, 0, 440, 430)
+
+# English labels of these figures; the page's own strings come from the chapter's figures.json.
+EN = {
+    'Elektroni levyjen välissä; ylälevy positiivinen ja alalevy negatiivinen.': 'An electron between plates; the upper plate positive and the lower negative.',
+    'Kaksi levyparia, kummankin jännite 500 V. Vasemmalla levyjen väli on 2,5 cm, oikealla 10 cm. Protoni lähtee levosta positiiviselta levyltä.': 'Two pairs of plates, each at 500 V. The plate distance is 2.5 cm on the left and 10 cm on the right. A proton starts from rest at the positive plate.',
+    'Kaksi levyä, niiden välissä kenttä E. Positiiviseen varaukseen vaikuttaa voima, ja se lähtee liikkeelle kohti pienempää potentiaalia.': 'Two plates with a field E between them. A force acts on a positive charge, and it starts moving towards lower potential.',
+    'Levyjen välinen kohta, jonka potentiaali on V, ja siinä varaus q.': 'A point between the plates with potential V, and a charge q there.',
+    'Levyt 200 V ja 0 V. Katkoviivalla, jonka potentiaali on 150 V, ovat protoni ja elektroni.': 'Plates at 200 V and 0 V. A proton and an electron are on a dashed line with a potential of 150 V.',
+    'Levyt 200 V ja 0 V. Protoni lähtee kohti pienempää potentiaalia ja elektroni kohti suurempaa.': 'Plates at 200 V and 0 V. The proton starts towards lower potential and the electron towards higher.',
+    'Positiivista varausta siirretään tasapotentiaaliviivaa pitkin oikealle. Sähköinen voima osoittaa alaspäin, kohtisuoraan siirtymää vastaan.': 'A positive charge is moved to the right along an equipotential line. The electric force points down, perpendicular to the displacement.',
+    'Protonin energiat: alussa potentiaalienergia 200 eV ja liike-energia nolla, lopussa potentiaalienergia nolla ja liike-energia 200 eV.': 'Energies of a proton: at the start potential energy 200 eV and kinetic energy zero, at the end potential energy zero and kinetic energy 200 eV.',
+    'Revontulielektroni kulkee potentiaalista nolla potentiaaliin 3,0 kV; alempana on ilmakehä, joka hehkuu vihreänä. Alussa elektroni on levossa.': 'An aurora electron travels from potential zero to potential 3.0 kV; lower down is the atmosphere, glowing green. At the start the electron is at rest.',
+    'Revontulielektroni kulkee potentiaalista nolla potentiaaliin 3,0 kV; alempana on ilmakehä, joka hehkuu vihreänä. Nopeus osoittaa alaspäin.': 'An aurora electron travels from potential zero to potential 3.0 kV; lower down is the atmosphere, glowing green. The velocity points down.',
+    'ilmakehä': 'atmosphere',
+    'kummassakin': 'in both',
+    'protoni, ': 'proton, ',
+    'siirtymä': 'displacement',
+}
+if figlib.DECIMAL != "{,}":
+    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"energy": energy, "title": title, "point-q": point_q, "point150": point150, "along": along, "both": both, "gaps": gaps,

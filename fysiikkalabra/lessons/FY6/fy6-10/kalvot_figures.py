@@ -5,6 +5,7 @@ import math
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, GLASS, IRON, SAND, SAND_LIGHT, SAND_DARK, PAPER, ALUMINIUM, n
 
 _spec = importlib.util.spec_from_file_location("fy610_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -226,6 +227,29 @@ def _rods(fid, forces):
 
 def rods(): return _rods("kal-rods", False)
 def rods_f(): return _rods("kal-rodsf", True)
+
+# English labels of these figures; the page's own strings come from the chapter's figures.json.
+EN = {
+    'Kaksi erimerkkistä varausta etäisyydellä r vetävät toisiaan puoleensa yhtä suurilla voimilla; kaksi samanmerkkistä hylkivät toisiaan.': 'Two unlike charges a distance r apart attract each other with forces of equal size; two like charges repel each other.',
+    'Kaksi pientä metallipalloa eristetangoilla, keskipisteiden etäisyys 6,0 senttimetriä; varaukset +12 nC ja −8,0 nC.': 'Two small metal spheres on insulating rods, 6.0 centimetres between their centres; charges +12 nC and −8.0 nC.',
+    'Kaksi positiivista palloa 6,0 senttimetrin etäisyydellä; voimanuolet poispäin toisistaan, pituus 0.25 kertaa alkuperäinen.': 'Two positive spheres 6.0 centimetres apart; force arrows pointing away from each other, length 0.25 times the original.',
+    'Kaksi positiivista palloa 6,0 senttimetrin etäisyydellä; voimanuolet poispäin toisistaan, pituus 0.5 kertaa alkuperäinen.': 'Two positive spheres 6.0 centimetres apart; force arrows pointing away from each other, length 0.5 times the original.',
+    'Kaksi positiivista palloa 6,0 senttimetrin etäisyydellä; voimanuolet poispäin toisistaan, pituus 0.9 kertaa alkuperäinen.': 'Two positive spheres 6.0 centimetres apart; force arrows pointing away from each other, length 0.9 times the original.',
+    'Kaksi positiivista palloa 6,0 senttimetrin etäisyydellä; voimanuolet poispäin toisistaan, pituus 1.0 kertaa alkuperäinen.': 'Two positive spheres 6.0 centimetres apart; force arrows pointing away from each other, length 1.0 times the original.',
+    'Kaksi samanlaista metallipalloa: ennen kosketusta varaukset ovat +12 nC ja 0 nC, kosketuksen jälkeen kumpikin +6 nC.': 'Two identical metal spheres: before touching the charges are +12 nC and 0 nC, after touching each has +6 nC.',
+    'Kolme varausta samalla suoralla: keskimmäisen molemmilla puolilla yhtä kaukana yhtä suuri positiivinen varaus.': 'Three charges on the same line: an equal positive charge at the same distance on both sides of the middle one.',
+    'Käden etusormi lähestyy oven kahvaa, ja niiden välissä näkyy kipinä.': 'An index finger approaches a door handle, and a spark is seen between them.',
+    'Negatiivisesti varattu ilmapallo neutraalin seinän vieressä.': 'A negatively charged balloon next to a neutral wall.',
+    'Pallon 1 varaus on +20 nC ja pallon 2 varaus +40 nC; molempiin vaikuttaa yhtä suuri voima.': 'The charge of sphere 1 is +20 nC and that of sphere 2 is +40 nC; a force of equal size acts on both.',
+    'Samanmerkkiset varaukset hylkivät toisiaan, erimerkkiset vetävät toisiaan puoleensa.': 'Like charges repel each other, unlike charges attract each other.',
+    'ennen kosketusta': 'before touching',
+    'erimerkkiset vetävät': 'unlike attract',
+    'kipinä': 'spark',
+    'kosketuksen jälkeen': 'after touching',
+    'samanmerkkiset hylkivät': 'like repel',
+}
+if figlib.DECIMAL != "{,}":
+    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"title": title, "hankaus": hankaus, "signs": signs, "touch": touch, "wall": wall, "spark": spark, "opt-a": opt_a, "opt-b": opt_b,

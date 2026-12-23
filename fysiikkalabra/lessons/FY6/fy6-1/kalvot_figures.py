@@ -3,6 +3,7 @@ whose functions are called here; colours as there (current violet, electrons blu
 import importlib.util
 import pathlib
 import re
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, COLD, RULE
 
 _spec = importlib.util.spec_from_file_location("fy61_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -163,6 +164,25 @@ def everyday():
     f.tex(458, 140, r"+", "middle", WHITE, 46); f.tex(552, 140, r"-", "middle", WHITE, 46)
     f.tex(505, 305, r"12\,\text{V}", "middle", INK, 40, 170)
     return crop(f.svg(), 60, 30, 550, 310)
+
+# English labels of these figures; the page's own strings come from the chapter's figures.json.
+EN = {
+    'AA-paristo 1,5 volttia, puhelimen akku 3,7 volttia ja auton akku 12 volttia.': 'AA battery 1.5 volts, phone battery 3.7 volts and car battery 12 volts.',
+    'Kaksi paristoa vierekkäin: 1,5 voltin paristo ja 3,0 voltin paristo.': 'Two batteries side by side: a 1.5-volt battery and a 3.0-volt battery.',
+    'Kaksi paristokennoa, lamppu ja avoin kytkin samassa silmukassa.': 'Two battery cells, a lamp and an open switch in the same loop.',
+    'Kaksi paristokennoa, lamppu ja suljettu kytkin samassa silmukassa.': 'Two battery cells, a lamp and a closed switch in the same loop.',
+    'Kaksi paristokennoa, vastus ja suljettu kytkin samassa silmukassa.': 'Two battery cells, a resistor and a closed switch in the same loop.',
+    'Kytkentäkaavion piirrosmerkit: paristo, lamppu, vastus, ampeerimittari, avoin kytkin, suljettu kytkin, johdin, liitoskohta ja volttimittari.': 'Circuit diagram symbols: battery, lamp, resistor, ammeter, open switch, closed switch, wire, junction and voltmeter.',
+    'Paristo, suljettu kytkin ja lamppu samassa silmukassa. Virta on 0,25 ampeeria, ja lamppu palaa 12 minuuttia.': 'A battery, a closed switch and a lamp in the same loop. The current is 0.25 amperes, and the lamp is lit for 12 minutes.',
+    'Pylväät: Q A ja Q B ovat yhtä suuret.': 'Bars: Q A and Q B are equal.',
+    'Pylväät: Q A on suurempi kuin Q B.': 'Bars: Q A is greater than Q B.',
+    'Pylväät: Q B on nolla.': 'Bars: Q B is zero.',
+    'Pylväät: Q B on suurempi kuin Q A.': 'Bars: Q B is greater than Q A.',
+    'Suljettu virtapiiri: paristo, kytkin ja lamppu. Vapaita elektroneja on koko johdossa, ja siniset nuolet näyttävät, että ne liikkuvat kaikkialla yhtä aikaa.': 'A closed circuit: a battery, a switch and a lamp. There are free electrons all along the wire, and blue arrows show that they move everywhere at the same time.',
+    'Yksi paristokenno, lamppu ja suljettu kytkin samassa silmukassa.': 'One battery cell, a lamp and a closed switch in the same loop.',
+}
+if figlib.DECIMAL != "{,}":
+    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"everyday": everyday, "symbols": symbols, "lamp-current": lamp_current, "voltage": voltage,

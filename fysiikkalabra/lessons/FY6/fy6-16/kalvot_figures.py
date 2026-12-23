@@ -4,6 +4,7 @@ import base64
 import importlib.util
 import pathlib
 import re
+import figlib
 from figlib import Fig, fi, n, INK, MUTED, WHITE, RULE, ALUMINIUM, METAL_EDGE, IRON, COPPER, SAND, SAND_LIGHT, HEAT, \
     HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, GOOD, GOOD_LIGHT, ICE
 
@@ -236,6 +237,67 @@ def curve():
     m = re.search(r'<foreignObject x="([\d.]+)" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*99\\,)', svg)
     assert m
     return svg[:m.start()] + f'<foreignObject x="{float(m[1]) + 66:g}" y="{float(m[2]) - 36:g}"' + svg[m.end():]
+
+# English labels of these figures; the page's own strings come from the chapter's figures.json.
+EN = {
+    '1 vaihe': '1 phase',
+    '1,7 kertaa': '1.7 times',
+    '2-kertainen': '2 times',
+    '3 kertaa': '3 times',
+    '3 vaihetta': '3 phases',
+    '4-kertainen': '4 times',
+    '8-kertainen': '8 times',
+    'Akku, jonka energia on 64 kilowattituntia: varaustaso nousee 20 prosentista 80 prosenttiin.': 'A battery with an energy of 64 kilowatt-hours: the charge level rises from 20 percent to 80 percent.',
+    'Energiavirta: verkosta otettu energia kulkee latausasemaan ja akkuun. Osa muuttuu laturin, johtojen ja akun sisäenergiaksi, joka siirtyy lämpönä ympäristöön.': 'Energy flow: the energy taken from the grid goes into the charging station and the battery. Part of it becomes internal energy of the charger, the cables and the battery, which is transferred as heat to the surroundings.',
+    'Kaavakuva, ei mittakaavassa: sähkökeskus, jossa pääsulakkeet 3 kertaa 25 ampeeria ja kolme ryhmää: kiuas, pistorasiat ja latausaseman oma ryhmä, jossa on 30 milliampeerin vikavirtasuoja.': "Diagram, not to scale: a distribution board with main fuses of 3 times 25 amperes and three circuits: sauna heater, sockets and the charging station's own circuit, which has a 30-milliampere residual current device.",
+    'Kelattu jatkojohto ja löystynyt liitos vanhassa pistorasiassa: kumpikin kuumenee.': 'A coiled extension cord and a loose joint in an old socket: both get hot.',
+    'Kolme vaihejohdinta L1, L2, L3 ja nollajohdin N sähkökeskuksesta latausasemalle. Jokaisen vaiheen ja nollan välillä on 230 volttia.': 'Three phase conductors L1, L2, L3 and the neutral conductor N from the distribution board to the charging station. There are 230 volts between each phase and the neutral.',
+    'L1 yli': 'over',
+    'Latausajat palkkeina, kolmivaiheinen 1,7 kertaa nopeammin.': 'Charging times as bars, three-phase 1.7 times faster.',
+    'Latausajat palkkeina, kolmivaiheinen 3 kertaa nopeammin.': 'Charging times as bars, three-phase 3 times faster.',
+    'Latausajat palkkeina, kolmivaiheinen hitaammin .': 'Charging times as bars, three-phase slower .',
+    'Latausajat palkkeina, kolmivaiheinen yhtä nopeasti.': 'Charging times as bars, three-phase equally fast.',
+    'Lämpenemisteho: 2-kertainen.': 'Heating power: 2 times.',
+    'Lämpenemisteho: 4-kertainen.': 'Heating power: 4 times.',
+    'Lämpenemisteho: 8-kertainen.': 'Heating power: 8 times.',
+    'Lämpenemisteho: sama.': 'Heating power: the same.',
+    'Pylväskuvaaja: 40 kilowattitunnin lataus kestää pistorasiasta noin 26 tuntia, yksivaiheisella asemalla noin 12 tuntia ja kolmivaiheisella noin 4,0 tuntia. Kymmenen tunnin yöraja on katkoviiva.': 'Bar chart: charging 40 kilowatt-hours takes about 26 hours from a socket, about 12 hours with a single-phase station and about 4.0 hours with a three-phase one. The ten-hour night limit is a dashed line.',
+    'Sulake suojaa johtoa: liian suuri sulake päästää johtoon virran, joka kuumentaa johtoa ja eristettä.': 'A fuse protects the cable: too large a fuse lets into the cable a current that heats the conductor and the insulation.',
+    'Talvi-ilta: punainen omakotitalo, seinällä latausasema, josta kaapeli kulkee sähköautoon.': 'Winter evening: a red detached house with a charging station on the wall, from which a cable runs to an electric car.',
+    'Vaiheiden virrat palkkeina pääsulakkeen 25 ampeerin rajaan verrattuna: ei mitään: oma ryhmä kullakin.': 'Phase currents as bars compared with the 25-ampere limit of the main fuse: nothing: own circuit for each.',
+    'Vaiheiden virrat palkkeina pääsulakkeen 25 ampeerin rajaan verrattuna: kaikki kolme yli rajan.': 'Phase currents as bars compared with the 25-ampere limit of the main fuse: all three over the limit.',
+    'Vaiheiden virrat palkkeina pääsulakkeen 25 ampeerin rajaan verrattuna: tasan jaettuna alle rajan.': 'Phase currents as bars compared with the 25-ampere limit of the main fuse: shared evenly, under the limit.',
+    'Vaiheiden virrat palkkeina pääsulakkeen 25 ampeerin rajaan verrattuna: vain L1 yli.': 'Phase currents as bars compared with the 25-ampere limit of the main fuse: only L1 over.',
+    'akku': 'battery',
+    'alle rajan': 'under the limit',
+    'asema': 'station',
+    'asema, 1 vaihe, 16 A': 'station, 1 phase, 16 A',
+    'asema, 3 vaihetta, 16 A': 'station, 3 phases, 16 A',
+    'ei mitään: oma': 'nothing: own',
+    'hitaammin': 'slower',
+    'häviöt: sisäenergiaa,': 'losses: internal energy,',
+    'johto kuumenee': 'cable gets hot',
+    'kaikki kolme': 'all three',
+    'keskus': 'board',
+    'liitos': 'joint',
+    'lämpönä ympäristöön': 'as heat to surroundings',
+    'm kelalla': 'm on reel',
+    'nopeammin': 'faster',
+    'nopeasti': 'fast',
+    'oma ryhmä': 'own circuit',
+    'pistorasia, 8 A': 'socket, 8 A',
+    'ryhmä kullakin': 'circuit for each',
+    'sama': 'same',
+    'sulake': 'fuse',
+    'tai vuorottelu': 'or taking turns',
+    'tasan jaettuna': 'shared evenly',
+    'vain': 'only L1',
+    'yhtä': 'equally',
+    'yli rajan': 'over the limit',
+    'yö, 10 h': 'night, 10 h',
+}
+if figlib.DECIMAL != "{,}":
+    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"title": title, "home": home, "flow": flow, "three": three, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c,

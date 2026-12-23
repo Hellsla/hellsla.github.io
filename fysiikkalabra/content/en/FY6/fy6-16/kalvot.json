@@ -333,7 +333,7 @@
    "type": "muistiinpano",
    "id": "ryhma",
    "title": "A charging station: own circuit and RCD",
-   "cols": "c46",
+   "cols": "c55",
    "left": [
     {
      "p": "A **fuse** protects the cable. Its size is chosen by the cross-sectional area of the cable.",

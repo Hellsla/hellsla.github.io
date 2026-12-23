@@ -135,7 +135,7 @@
    "id": "esim",
    "title": "Iron and vacuum cleaner",
    "box": "Example",
-   "cols": "c46",
+   "cols": "c55",
    "left": [
     {
      "p": "An iron ($1.6\\,\\text{kW}$) and a vacuum cleaner ($0.90\\,\\text{kW}$) are connected to the same circuit, protected by a $10\\,\\text{A}$ fuse. The devices are on mains voltage (figure), and their power factor is assumed to be approximately one.",
@@ -274,7 +274,7 @@
    "type": "tilanne",
    "id": "vvs",
    "title": "The residual current device compares two currents",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
      "fig": "fy6-15/vikavirtasuoja",

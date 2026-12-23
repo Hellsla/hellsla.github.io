@@ -4,6 +4,7 @@ import re
 import math
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, Axes, fi, INK, MUTED, WHITE, ALUMINIUM, METAL_EDGE, IRON, HEAT, HEAT_LIGHT, HOT, COLD_LIGHT, COLD, \
     GOOD_LIGHT, SAND, SAND_LIGHT, PAPER, n
 
@@ -262,6 +263,32 @@ def lamp_meter():
     bulb(f, 160, 200, 2.0)
     page.meter(f, 350, 90, 180, 240)
     return f.svg()
+
+# English labels of these figures; the page's own strings come from the chapter's figures.json.
+EN = {
+    'Jääkaappi': 'Fridge',
+    'Kaavakuva: teho P pystyakselilla ja aika t vaaka-akselilla. Vakioteholla energia E on suorakulmion pinta-ala.': 'Diagram: power P on the vertical axis and time t on the horizontal axis. At constant power the energy E is the area of a rectangle.',
+    'Kiuas, jonka teho on 6,0 kW, käy 1,5 tuntia, ja televisio, jonka teho on 100 W, käy 90 tuntia: sama energia.': 'A sauna heater of 6.0 kW runs for 1.5 hours, and a television of 100 W runs for 90 hours: the same energy.',
+    'Kuvaaja mittakaavassa: vedenkeittimen 2,0 kW ajan 0,10 h ja television 0,10 kW ajan 2,0 h. Kummankin pinta-ala on 0,20 kWh.': "Graph to scale: a kettle's 2.0 kW for 0.10 h and a television's 0.10 kW for 2.0 h. The area of each is 0.20 kWh.",
+    'Kylpyhuoneen leikkauskuva: lattian sisällä kulkee lämmityskaapeli, ja lämpöä siirtyy lattiasta ylös.': 'Cross-section of a bathroom: a heating cable runs inside the floor, and heat is transferred upwards from the floor.',
+    'Lamppu ja sähkömittari.': 'A lamp and an electricity meter.',
+    'Sähkökiuas': 'Sauna heater',
+    'Sähkömittari keskellä, ja siihen on liitetty vedenkeitin, jääkaappi, televisio ja sähkökiuas.': 'An electricity meter in the middle, with a kettle, a fridge, a television and a sauna heater connected to it.',
+    'Sähkömittari laskutuskauden alussa ja lopussa: kauden energia on lukemien erotus.': 'An electricity meter at the start and at the end of a billing period: the energy of the period is the difference of the readings.',
+    'Televisio ja sen jatkojohto kytkimellä pois päältä': 'Television and its extension cord switched off',
+    'Vedenkeitin': 'Kettle',
+    'Vedenkeitin ja jääkaappi yhtä paljon': 'Kettle and fridge equally',
+    'Vedenkeitin ja kello': 'Kettle and clock',
+    'Vedenkeitin, jonka teho on 2000 wattia, on kytketty 230 voltin pistorasiaan.': 'A kettle with a power of 2000 watts is connected to a 230-volt socket.',
+    'Vedenkeitin, jonka teho on 2000 wattia, on päällä 15 minuuttia.': 'A kettle with a power of 2000 watts is on for 15 minutes.',
+    'Vedenkeitintä ja jääkaappia ei voi verrata': 'Kettle and fridge cannot be compared',
+    'Viisi lamppua': 'Five lamps',
+    'kauden alussa': 'at the start',
+    'lopussa': 'at the end',
+    'lukemien erotus': 'reading difference',
+}
+if figlib.DECIMAL != "{,}":
+    for k, v in EN.items(): figlib.TEXTS.setdefault(k, v)
 
 
 FIGURES = {"title": title, "opt-kettle": opt_kettle, "opt-fridge": opt_fridge, "opt-equal": opt_equal, "opt-unknown": opt_unknown,
