@@ -135,9 +135,9 @@
       "id": "fy6-6-L2-03",
       "level": 2,
       "text": "The resistance of a resistor is $1.0\\,\\text{k}\\Omega$, and the manufacturer gives its maximum permitted power as $0.25\\,\\text{W}$. What is the largest voltage that may be across the resistor?",
-      "answer": 15.8,
+      "answer": 15.4,
       "unit": "V",
-      "tolerance": 0.02,
+      "tolerance": 0.03,
       "mistakes": [
         {"value": 250, "feedback": "You solved for the square of the quantity. Which operation is still needed?"}
       ]

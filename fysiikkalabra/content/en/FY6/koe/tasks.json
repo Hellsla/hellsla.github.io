@@ -308,7 +308,7 @@
      "id": "d",
      "kind": "calc",
      "points": 4,
-     "text": "The lamp and the resistor are connected in series, and the series connection is connected to a $6.0\\,\\text{V}$ voltage source. Using the graphs, determine the current in the circuit and the voltage of the lamp.",
+     "text": "The lamp and the resistor are connected in series, and the series connection is connected to a $6.0\\,\\text{V}$ voltage source. Using the graphs, determine the current in the circuit and the voltage of the lamp. Find the current at which the sum of the voltages is $6.0\\,\\text{V}$.",
      "answer": [
       {
        "name": "I",

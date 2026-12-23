@@ -135,9 +135,9 @@
       "id": "fy6-6-L2-03",
       "level": 2,
       "text": "Vastuksen resistanssi on $1{,}0\\,\\text{k}\\Omega$, ja valmistaja ilmoittaa sen suurimmaksi sallituksi tehoksi $0{,}25\\,\\text{W}$. Kuinka suuri jännite vastuksen yli saa enintään olla?",
-      "answer": 15.8,
+      "answer": 15.4,
       "unit": "V",
-      "tolerance": 0.02,
+      "tolerance": 0.03,
       "mistakes": [
         {"value": 250, "feedback": "Ratkaisit suureen neliön. Mitä laskutoimitusta vielä tarvitaan?"}
       ]

@@ -267,6 +267,7 @@ def task_house():
     ax = Axes(f, (84, 290), (470, 60), x=(18, 22), y=(0, 8), xticks=[18, 19, 20, 21, 22],
               yticks=[1, 2, 3, 4, 5, 6, 7, 8], xlabel=r"t\ (\text{h})", ylabel=r"P\ (\text{kW})",
               xfmt=lambda v: str(int(round(v))))
+    f.tex(84, 314, "18", "middle")   # Axes draws no number at the start of a time axis that does not begin at 0
     ax.line([(18, 2), (19, 2), (19, 5), (20, 5), (20, 7), (21, 7), (21, 3), (22, 3)], HEAT, 3)
     return f.svg()
 

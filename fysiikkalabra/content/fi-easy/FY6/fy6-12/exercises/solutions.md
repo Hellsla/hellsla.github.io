@@ -4,7 +4,7 @@
 **Periaate:** Kun varaus siirtyy potentiaalieron $U$ läpi, sähkökenttä tekee työn $qU$. Protoni on positiivinen ja kulkee positiiviselta levyltä negatiiviselle eli kohti pienempää potentiaalia. Siksi työ on positiivinen.
 **Kaava:** $W = qU$, missä $q = e$, joten $W = eU$
 **Muunnokset:** Ei tarvita: $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$.
-**Sijoitus:** $W = 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 240\,\text{V} = 3{,}845 \cdot 10^{-17}\,\text{J}$
+**Sijoitus:** $W = 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 240\,\text{V} = 3{,}8448 \cdot 10^{-17}\,\text{J}$
 **Vastaus:** $3{,}84 \cdot 10^{-17}\,\text{J}$. Vastauksessa on kolme merkitsevää numeroa kuten jännitteessä $240\,\text{V}$.
 **Järkevyys:** Elektronivoltteina työ on $240\,\text{eV}$, ja $$\begin{aligned} &240 \cdot 1{,}6 \cdot 10^{-19}\,\text{J} \\ &\approx 3{,}8 \cdot 10^{-17}\,\text{J} \end{aligned}$$. Yhden hiukkasen energia on hyvin pieni joulemäärä, kuten pitääkin.
 

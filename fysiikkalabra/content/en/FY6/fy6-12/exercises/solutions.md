@@ -4,7 +4,7 @@
 **Principle:** When a charge moves through a potential difference $U$, the electric field does the work $qU$. The proton is positive and travels from the positive plate to the negative one, that is, toward a lower potential, so the work is positive.
 **Formula:** $W = qU$, where $q = e$, so $W = eU$
 **Conversions:** Not needed: $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$.
-**Substitution:** $W = 1.602 \cdot 10^{-19}\,\text{C} \cdot 240\,\text{V} = 3.845 \cdot 10^{-17}\,\text{J}$
+**Substitution:** $W = 1.602 \cdot 10^{-19}\,\text{C} \cdot 240\,\text{V} = 3.8448 \cdot 10^{-17}\,\text{J}$
 **Answer:** $3.84 \cdot 10^{-17}\,\text{J}$, three significant figures like the voltage $240\,\text{V}$.
 **Reasonableness:** In electronvolts the work is $240\,\text{eV}$, and $$\begin{aligned} &240 \cdot 1.6 \cdot 10^{-19}\,\text{J} \\ &\approx 3.8 \cdot 10^{-17}\,\text{J} \end{aligned}$$. The energy of one particle is a very small number of joules, as it should be.
 

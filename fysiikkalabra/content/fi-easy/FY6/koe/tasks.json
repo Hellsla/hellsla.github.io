@@ -308,7 +308,7 @@
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "Lamppu ja vastus kytketään sarjaan. Sarjakytkentä liitetään $6{,}0\\,\\text{V}$:n jännitelähteeseen. Määritä kuvaajien avulla piirissä kulkeva virta ja lampun jännite.",
+          "text": "Lamppu ja vastus kytketään sarjaan. Sarjakytkentä liitetään $6{,}0\\,\\text{V}$:n jännitelähteeseen. Määritä kuvaajien avulla piirissä kulkeva virta ja lampun jännite. Etsi virta, jolla jännitteiden summa on $6{,}0\\,\\text{V}$.",
           "answer": [
             {
               "name": "I",
