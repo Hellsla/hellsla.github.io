@@ -465,7 +465,7 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "5. Explain and transfer",
-      "prompt": "A family wants to reduce its electricity bill. Explain why both the power of a device and its usage time must be taken into account, and give two ways to reduce consumption.",
+      "prompt": "A family wants to reduce its electricity bill. Explain why both the power of a device and its usage time must be taken into account, and give two ways to reduce consumption. One of them must concern a small device that is on for a long time.",
       "criteria": [
         "I say that energy is power times time, $E = P\\,t$.",
         "I mention that the size of the bill depends on the amount of kWh and the price.",

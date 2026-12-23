@@ -465,7 +465,7 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "5. Selitä ja siirrä",
-      "prompt": "Perhe haluaa pienentää sähkölaskuaan. Selitä, miksi sekä laitteen teho että käyttöaika pitää ottaa huomioon, ja anna kaksi keinoa vähentää kulutusta.",
+      "prompt": "Perhe haluaa pienentää sähkölaskuaan. Selitä, miksi sekä laitteen teho että käyttöaika pitää ottaa huomioon, ja anna kaksi keinoa vähentää kulutusta. Toisen keinon pitää koskea pientä laitetta, joka on päällä pitkään.",
       "criteria": [
         "Sanon, että energia on teho kertaa aika, $E = P\\,t$.",
         "Mainitsen, että laskun suuruus riippuu kWh-määrästä ja hinnasta.",
