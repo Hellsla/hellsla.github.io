@@ -308,9 +308,11 @@ Rajalla $T_\text{v,min}$ veden luovuttama lämpö $c_\text{v} m_\text{v} (T_\tex
 
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} \Delta T_\text{v} &= Q_\text{j} \\
-&\quad + c_\text{v} (m_\text{v} + m_\text{j}) (T - 0\,{}^\circ\text{C}) \\
+&\quad + c_\text{v} (m_\text{v} + m_\text{j}) \\
+&\qquad \cdot (T - 0\,{}^\circ\text{C}) \\
 Q_\text{j} &= c_\text{v} m_\text{v} \Delta T_\text{v} \\
-&\quad - c_\text{v} (m_\text{v} + m_\text{j}) (T - 0\,{}^\circ\text{C}) \\
+&\quad - c_\text{v} (m_\text{v} + m_\text{j}) \\
+&\qquad \cdot (T - 0\,{}^\circ\text{C}) \\
 Q_\text{j} &= c_\text{j} m_\text{j} \Delta T_\text{j} \\
 &\quad + s m_\text{j} \\
 \Delta T_\text{j} &= \dfrac{Q_\text{j} - s m_\text{j}}{c_\text{j} m_\text{j}} \\

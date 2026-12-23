@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1dd62aa028306745
+CONTENT-HASH: 0dc7d22c591c955e
 
 ## Blocking
 
 ## Polish
-- lesson.md:235 (summary) — T = (Q − Q)/(c(m + m)) still lacks the '0 °C +' of the theory formula — add it. The numbers are right.
-- inquiry.json (sim box calc) — 'Muuten jäätä jää, lämpötila on 0 °C.' on menettänyt ja-sanan — 'jäätä jää ja lämpötila on'.
+- lesson.md:235 (summary) — T = (Q_v − Q_j)/(c_v(m_v + m_j)) lacks the '0 °C +' of the theory formula — add it. The numbers are right.
 
 ## Checked
-- The condition Q_water ≥ c_ice·m_ice·ΔT_ice for m_s is right and now the same in the summary, the calc text, the theory paragraph before the formula and sim.js (case 2).
-- Below the condition the formula gives a negative mass (0.2 kg at 5 °C, 0.3 kg ice at −10 °C: 4190 J < 6300 J, −6.3 g): some water freezes, as the text says.
-- Exception recomputed: 0.1 kg at 10 °C with 0.5 kg ice at −40 °C: all the water freezes and T < 0 °C; it does not contradict the new sentence.
-- Equality gives zero melted mass and T = 0 °C: '≥' is right.
+- Summary: 'Q_v < Q_j' is the same condition as the old 'pienempi kuin', and 'Q_v ≥ c_j·m_j·ΔT_j' the same as 'vähintään'; both signs are right.
+- The two conditions agree with cases 2 and 3 of the theory; 'lisäksi' correctly limits the m_s formula to case 2.
+- 'Muuten osa vedestä jäätyy' still refers to Q_v < c_j·m_j·ΔT_j, and the exception (all water freezes, T < 0 °C) still follows it.
+- Equality gives m_s = 0 and T = 0 °C, so '≥' is right.
 - Delta review; hash the same at the start and the end.

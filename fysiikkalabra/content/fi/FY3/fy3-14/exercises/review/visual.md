@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2c59726a907213de
+CONTENT-HASH: 37b4ae15cd1920e4
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] 9-21 Kaava — the sentence naming the terms ("Vesi luovuttaa jäähtyessään …") comes after both equation blocks and has no final period — move it before the first block and end it with a period.
-- [Minor] 9-21 second Kaava block — the rows do not share one equals column — put long left sides on their own rows.
+- [Minor] solutions.md, L3-05 (9-23) Kaava — the sentence after the equations, "Raja on $T_\text{v,min}$", has no final period — add one.
 
 ## Checked
-- open-exercises L2-1280-4..6 and L3-1280-1..9: the re-set Formula steps render, operators correct, nothing clipped.
-- At 1280 px the split rows rejoin; no capture shows the solutions at phone width, so that rests on the diff and check_layout (360/390 px OK).
+- open-exercises L3-1280-1..10 (from the lesson folder's shots): 9-23 Kaava re-split rows rejoin, $\cdot$ and brackets correct, aligned at the equals signs, nothing clipped.
+- No capture shows this solution at phone width; that rests on the diff, which only shortens rows.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

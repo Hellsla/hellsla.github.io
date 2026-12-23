@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1dd62aa028306745
+CONTENT-HASH: 0dc7d22c591c955e
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] lesson.md summary bullet — the second "Jos $Q_\text{v}$ on vähintään …" does not show that it narrows the first condition — write "Jos lisäksi …".
+None.
 
 ## Checked
-- theory-1280-3, stage-selita-390-3/-4, stage-sovella-390-1, sim-390: layout intact, formulas and graph legible.
-- The changed summary bullet and the sim's calculation text are collapsed in these captures: judged from the diff plus the packet's layout checks (360 to 1280 px).
+- theory-1280-3, stage-selita-390-4: layout around the summary intact, graph legible.
+- The summary stays collapsed in these captures: the changed bullet ($Q_\text{v} < Q_\text{j}$, $Q_\text{v} \ge c_\text{j} m_\text{j} \Delta T_\text{j}$, "Jos lisäksi") is judged from the diff; the two conditions are inline maths and read clearly. My earlier polish point is resolved.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
