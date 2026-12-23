@@ -221,7 +221,7 @@ def circuit():
 
 
 def drop():
-    f = Fig("kal-drop", 440, "Siirtojännite U on johtimien välinen jännite, mutta yhden johtimen resistanssin yli on vain pieni osa jännitehäviöstä R I.", size=36)
+    f = Fig("kal-drop", 440, "Siirtojännite U on johtimien välinen jännite, mutta kummankin johtimen resistanssin yli on vain RI/2, pieni osa siirtojännitteestä.", size=36)
     _circuit(f, 120, 320)
     f.line(160, 140, 160, 300, MUTED, 3, "10 8")
     f.tex(178, 220, r"U = 400\,\text{kV}", "start", INK, 36, 240)

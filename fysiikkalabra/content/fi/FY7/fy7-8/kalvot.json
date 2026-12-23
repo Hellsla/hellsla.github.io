@@ -10,7 +10,7 @@
      "left": [
        {"p": "Jännitettä ensin nostetaan valtavasti ja sitten lasketaan vaiheittain.", "f": false},
        {"p": "Se vaatii kalliita muuntajia ja korkeita pylväitä."},
-       {"p": "Suuri jännite tarkoittaa **pientä virtaa**, ja pieni virta **pieniä häviöitä**. Tänään perustellaan miksi."}
+       {"p": "Kun siirretään **sama teho**, suuri jännite tarkoittaa **pientä virtaa**, ja pieni virta **pieniä häviöitä**. Tänään perustellaan miksi."}
      ],
      "right": [{"img": "pics/fy7/fy7-8-hero.webp", "alt": "Kuvitus: voimalaitos, pitkä voimajohto ja kaukana näkyvä kaupunki.", "f": false}],
      "notes": "Kerää arvaukset taululle ennen viimeistä vaihetta. Voimajohdot: kantaverkko 400, 220 ja 110 kV."},
@@ -43,7 +43,7 @@
 
     {"type": "muistiinpano", "id": "muuntosuhde", "title": "Kierrokset määräävät jännitteen", "cols": "c46", "pen": true,
      "left": [
-       {"p": "Sama muuttuva vuo lävistää joka kierroksen: joka kierrokseen indusoituu sama jännite $u$.", "f": false},
+       {"p": "Ideaalisessa muuntajassa sama muuttuva vuo lävistää joka kierroksen: joka kierrokseen indusoituu sama jännite $u$.", "f": false},
        {"math": "U_1 = N_1 u, \\quad U_2 = N_2 u"},
        {"p": "Jaetaan yhtälöt puolittain:"},
        {"math": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2}", "main": true},
@@ -96,10 +96,10 @@
        {"math": "P = UI \\;\\Rightarrow\\; I = \\frac{P}{U}"},
        {"math": "P_\\text{h} = RI^2 = \\frac{RP^2}{U^2}", "main": true},
        {"p": "$R$ johtimien yhteinen resistanssi, $I$ johdon virta."},
-       {"p": "Kaksinkertainen $U$: häviöteho pienenee **neljäsosaan**."}
+       {"p": "Sama teho, kaksinkertainen $U$: häviöteho pienenee **neljäsosaan**."}
      ],
      "right": [{"fig": "kalvo/circuit", "f": false}],
-     "notes": "Kaksijohtiminen malli on yksinkertaistus. Kantaverkko on kolmivaiheinen, ja 400 kV on pääjännite."},
+     "notes": "Kaksijohtiminen malli on yksinkertaistus. Kantaverkko on kolmivaiheinen, ja 400 kV on pääjännite. Vaihtovirran nuolet näyttävät hetkellisen suunnan."},
 
     {"type": "tilanne", "id": "verkko", "title": "Sähkön matka kotiin",
      "left": [
