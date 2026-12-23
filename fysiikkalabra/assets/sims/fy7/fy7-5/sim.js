@@ -99,7 +99,7 @@ new p5((p) => {
     };
     // the coil as a handle in "liikuta itse": dragged, it follows the pointer; the arrow keys step it by 1 cm at the slider's speed
     if (window.flSimDrag) window.flSimDrag(p.canvas, {
-      handles: () => (manual() ? [{ id: 'kaami', x: CX(hand.x - L / 2), y: (G.rTop + G.rBot) / 2, r: L * PXM / 2, label: __('liike'),
+      handles: () => (manual() ? [{ id: 'kaami', x: CX(hand.x - L / 2), y: (G.rTop + G.rBot) / 2, r: L * PXM / 2, label: __('kaami_nimi'),
                                    value: `x = ${tx(hand.x, 2)} m, e = ${tx(handE(params()), 1)} mV` }] : []),
       onDrag: (x, y, h, phase) => {
         hand.held = phase !== 'end'; hand.lim = VMAX; hand.frozen = false;

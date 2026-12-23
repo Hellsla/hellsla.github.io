@@ -2458,6 +2458,7 @@
       "lukemat": "<strong>Induktiojännite $e = {{e}}\\,\\text{mV}$</strong><br>Magneettivuo $\\Phi = {{Phi}}\\,\\text{mWb}$, aika $t = {{t}}\\,\\text{s}$",
       "tulos": "<br>Läpikulku: sisääntulossa $e = {{e1}}\\,\\text{mV}$ ajan $\\Delta t = {{dt}}\\,\\text{s}$, kentän sisällä $e = {{e2}}\\,\\text{mV}$",
       "odottaa": "<br>Aja käämi kentän läpi, niin läpikulun lukemat näkyvät tässä.",
+      "kaami_nimi": "käämi",
       "liike": "Liike",
       "vakio": "vakiovauhdilla",
       "itse": "liikuta itse"
