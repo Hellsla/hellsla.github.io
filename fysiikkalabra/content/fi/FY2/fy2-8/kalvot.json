@@ -71,6 +71,10 @@
    "notes": "Yksinkertaisen säteilytasapainomallin efektiivinen lämpötila on noin $-18\\,{}^\\circ\\text{C}$, maanpinnan keskilämpötila noin $+15\\,{}^\\circ\\text{C}$. Luku ei ole tarkka ennuste, koska myös pilvet ja jääpeite muuttuisivat.",
    "left": [
     {
+     "p": "Aurinko paistaisi yhtä voimakkaasti kuin nyt.",
+     "f": false
+    },
+    {
      "p": "**A:** maanpinta lämpenisi",
      "f": false
     },
@@ -189,7 +193,7 @@
      "f": false
     },
     {
-     "p": "Summa jaetaan koko elinkaaren energialla."
+     "p": "Summa jaetaan elinkaaren aikana tuotetulla energialla."
     },
     {
      "p": "Muut kasvihuonekaasut muunnetaan **hiilidioksidiekvivalenteiksi** ($\\text{CO}_2$-ekv.)."
@@ -285,7 +289,7 @@
      "p": "Vesivoima: padot muuttavat jokia. Ydinvoima: radioaktiivinen jäte."
     },
     {
-     "p": "**Kestävä energiatalous** ei vie tulevilta sukupolvilta mahdollisuuksia."
+     "p": "**Kestävä energiatalous** täyttää nykyiset tarpeet viemättä tulevilta sukupolvilta mahdollisuuksia."
     }
    ]
   },
@@ -355,7 +359,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "Esimerkkinä oleva liikuntahalli käyttää vuodessa $25\\,\\text{MWh}$ sähköä. Vertaa biomassaa ($230\\,\\text{g/kWh}$) ja vesivoimaa ($24\\,\\text{g/kWh}$).",
+     "p": "Esimerkkinä oleva liikuntahalli käyttää vuodessa $25\\,\\text{MWh}$ sähköä. Vertaa elinkaaren päästöjä. Päästökerroin on biomassalla $230\\,\\text{g/kWh}$ ja vesivoimalla $24\\,\\text{g/kWh}$.",
      "f": false
     },
     {
@@ -400,7 +404,7 @@
      "p": "Polton $\\text{CO}_2$ on laskettu nollaksi, ja sitoutuminen takaisin vie vuosikymmeniä."
     },
     {
-     "answer": "a) noin ${n:d:2}\\,\\text{t}$, b) polton $\\text{CO}_2$"
+     "answer": "a) noin ${n:d:2}\\,\\text{t}$ ($\\text{CO}_2$-ekv.), b) polton $\\text{CO}_2$"
     }
    ],
    "right": [
