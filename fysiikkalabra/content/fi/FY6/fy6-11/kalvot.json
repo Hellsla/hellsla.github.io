@@ -405,7 +405,7 @@
    "notes": "Palaa alun kysymykseen. Sama periaate on voimalaitosten sähkösuodattimissa."
   },
   {
-   "type": "tilanne",
+   "type": "esimerkki",
    "id": "esim",
    "title": "Leijuva öljypisara",
    "box": "Esimerkki",
@@ -440,7 +440,7 @@
    "notes": "Anna ensin aikaa: mitkä voimat vaikuttavat, ja mihin suuntaan?"
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: leijuva öljypisara",
    "box": "Ratkaisu",

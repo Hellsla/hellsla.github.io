@@ -182,24 +182,6 @@ def _fi(x, d):
     return f"{x:.{d}f}".replace(".", "{,}")
 
 
-def split():
-    """Series, 6,0 V, R1 = 100 ohm: how the voltage is shared when only R2 changes (the model's values)."""
-    f = Fig("kal64-split", 470, "Kolme pylvästä: kun R2 on 50, 100 tai 200 ohmia, jännitteet U1 ja U2 ovat 4,0 ja 2,0 V, 3,0 ja 3,0 V sekä 2,0 ja 4,0 V. Summa on aina 6,0 V.", size=30)
-    x0, W = 30, 540
-    for i, R2 in enumerate((50, 100, 200)):
-        y = 20 + 150 * i
-        def row(R2=R2, y=y):
-            I = 6.0 / (100 + R2)
-            w1 = W * 100 * I / 6.0
-            f.tex(300, y + 16, rf"R_2 = {R2}\,\Omega:\ I = {_fi(I * 1000, 0)}\,\text{{mA}}", "middle", INK, w=540)
-            f.rect(x0, y + 46, w1, 70, "#a5d8ff", INK, 2.5)
-            f.rect(x0 + w1, y + 46, W - w1, 70, "#ffd8a8", INK, 2.5)
-            f.tex(x0 + w1 / 2, y + 81, rf"{_fi(100 * I, 1)}\,\text{{V}}", "middle", INK, w=150)
-            f.tex(x0 + w1 + (W - w1) / 2, y + 81, rf"{_fi(R2 * I, 1)}\,\text{{V}}", "middle", INK, w=150)
-        step(f, f"r{i}", row)
-    return f.svg()
-
-
 def branches():
     """Parallel, 6,0 V, R1 = 100 ohm: the branch currents when only R2 changes (the model's values)."""
     f = Fig("kal64-branches", 470, "Kolme pylvästä: kun R2 on 200, 100 tai 50 ohmia, haaravirta I1 on aina 60 mA, I2 on 30, 60 tai 120 mA ja pariston virta niiden summa.", size=30)
@@ -217,5 +199,5 @@ def branches():
     return f.svg()
 
 
-FIGURES = {"mixed-steps": mixed_steps, "both": both, "split": split, "branches": branches, "title": title, "series-q": series_q, "par-q": par_q, "broken-series": broken_series, "broken-parallel": broken_parallel,
+FIGURES = {"mixed-steps": mixed_steps, "both": both, "branches": branches, "title": title, "series-q": series_q, "par-q": par_q, "broken-series": broken_series, "broken-parallel": broken_parallel,
            "replace": replace, "low-high": low_high, "two-series": two_series, "example": example, "example-i": example_i}

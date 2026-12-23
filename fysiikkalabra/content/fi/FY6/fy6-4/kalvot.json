@@ -75,32 +75,11 @@
    "notes": "$R_1$ on virran suunnassa ensimmäisenä. Jokainen valitsee ja perustelee ennen paljastusta. Perustelu: varausta ei katoa, ja samalla virralla $U = RI$."
   },
   {
-   "type": "tilanne",
+   "type": "kokeile",
    "id": "koe1",
-   "title": "Sarjassa: vain R₂ muuttuu",
-   "cols": "c64",
-   "left": [
-    {
-     "fig": "kalvo/split",
-     "f": false
-    }
-   ],
-   "right": [
-    {
-     "p": "$6{,}0\\,\\text{V}$ ja $R_1 = 100\\,\\Omega$. Mallin arvot.",
-     "f": false
-    },
-    {
-     "p": "Pylvään vasen osa on $U_1$, oikea $U_2$."
-    },
-    {
-     "p": "Virta on **sama** kummassakin vastuksessa."
-    },
-    {
-     "p": "Jännitteet summautuvat: $U_1 + U_2 = 6{,}0\\,\\text{V}$."
-    }
-   ],
-   "notes": "Kysy ennen jokaista riviä: mitä virralle ja jännitteille käy? Sama koe on luvun simulaatiossa."
+   "title": "Sarjassa: muuta vain vastusta R₂",
+   "poster": "kalvo/series-q",
+   "notes": "Alussa sarja, $6{,}0\\,\\text{V}$, $R_1 = 100\\,\\Omega$ ja $R_2 = 50\\,\\Omega$. Vaihda $R_2$: $100\\,\\Omega$ ja $200\\,\\Omega$. Kysy ennen jokaista: onko virta sama kummassakin vastuksessa, ja mikä on jännitteiden summa?"
   },
   {
    "type": "ennusta",
@@ -138,6 +117,13 @@
    "notes": "Kummankin vastuksen yli on pariston jännite, joten haaravirta on $60\\,\\text{mA}$ kummassakin. Kokonaisresistanssi on $50\\,\\Omega$."
   },
   {
+   "type": "kokeile",
+   "id": "sim-rinnan",
+   "title": "Kytke rinnan: muuttuuko I₁, kun R₂ muuttuu?",
+   "poster": "kalvo/par-q",
+   "notes": "Valitse kytkentä rinnan ja $R_2 = 100\\,\\Omega$. Kokeile sitten $200\\,\\Omega$ ja $50\\,\\Omega$. Seuraa $I_1$, $I$ ja $R$. Seuraava kalvo kokoaa mallin arvot."
+  },
+  {
    "type": "tilanne",
    "id": "koe2",
    "title": "Rinnan: vain R₂ muuttuu",
@@ -163,7 +149,7 @@
      "p": "Kokonaisresistanssi on aina pienempi kuin pienempi vastuksista."
     }
    ],
-   "notes": "Mallin arvot: $R = {n:koe2-R2-200-R:3}\\,\\Omega$, ${n:koe2-R2-100-R:3}\\,\\Omega$ ja ${n:koe2-R2-50-R:3}\\,\\Omega$. Sama koe on luvun simulaatiossa."
+   "notes": "Mallin arvot: $R = {n:koe2-R2-200-R:3}\\,\\Omega$, ${n:koe2-R2-100-R:3}\\,\\Omega$ ja ${n:koe2-R2-50-R:3}\\,\\Omega$. Kokoa tulokset edellisen kalvon simulaatiosta."
   },
   {
    "type": "muistiinpano",
@@ -422,7 +408,7 @@
    "notes": "Paristoa pidetään ihanteellisena, ja johtimien resistanssi jätetään huomiotta. Anna oppilaiden merkitä rinnakkaisosa ensin."
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: sekakytkentä",
    "box": "Ratkaisu 1",

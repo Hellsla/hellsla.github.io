@@ -373,7 +373,7 @@
    ]
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: kaksi palloa",
    "box": "Ratkaisu",

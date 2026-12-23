@@ -319,7 +319,7 @@
    ]
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk1",
    "title": "Ratkaisu: auton lisälämmitin",
    "box": "Ratkaisu 1",

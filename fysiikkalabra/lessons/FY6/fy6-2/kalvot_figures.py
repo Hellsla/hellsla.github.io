@@ -102,10 +102,6 @@ def across():
     return _meter_loop("kal62-par", "Jännitemittari lampun rinnalla näyttää 1,50 V, ja lamppu palaa. Sarjassa lampun kanssa on vastus.", True)
 
 
-def series():
-    return _meter_loop("kal62-ser", "Jännitemittari sarjassa lampun ja vastuksen kanssa näyttää 4,50 V, ja lamppu ei pala.", False)
-
-
 def _opt(fid, label, h1, h2):
     f = Fig(fid, 300, label, size=40)
     base = 230
@@ -252,6 +248,6 @@ def bands():
     return svg
 
 
-FIGURES = {"title": title, "gaps": gaps, "readings": readings, "across": across, "series": series, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d,
+FIGURES = {"title": title, "gaps": gaps, "readings": readings, "across": across, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d,
            "reversed": reversed_leads, "ammeter-across": ammeter_across, "volt-series": volt_series, "ranges": ranges,
            "two-displays": two_displays, "small": small_reading, "big": big_range, "multimeter": multimeter, "wrong": wrong, "bands": bands, "limit": limit}

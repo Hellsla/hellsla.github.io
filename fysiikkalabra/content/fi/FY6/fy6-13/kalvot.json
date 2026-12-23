@@ -404,7 +404,7 @@
    ]
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: kameran salamalaite",
    "box": "Ratkaisu",

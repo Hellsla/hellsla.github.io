@@ -94,7 +94,7 @@
      ],
      "right": [{"fig": "kalvo/wire-l", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: konstantaanivastus", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: konstantaanivastus", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
        {"p": "$R = 12\\,\\Omega$, $\\ A = 0{,}20 \\cdot 10^{-6}\\,\\text{m}^2$, $\\ \\rho = 5{,}0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$", "f": false},
        {"h": "a) Tasapaksu lanka samaa ainetta"},

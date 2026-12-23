@@ -159,7 +159,7 @@
    "notes": "Oppilaat laskevat ensin itse."
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: silitysrauta ja pölynimuri",
    "box": "Ratkaisu",

@@ -73,7 +73,7 @@
      ],
      "right": [{"fig": "kalvo/battery", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: yölataus", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: yölataus", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
        {"p": "$W_\\text{akku} = 0{,}60 \\cdot 64\\,\\text{kWh} = 38{,}4\\,\\text{kWh}$", "f": false},
        {"p": "$P = 3UI = {n:ex-P:4}\\,\\text{kW}$", "f": false},

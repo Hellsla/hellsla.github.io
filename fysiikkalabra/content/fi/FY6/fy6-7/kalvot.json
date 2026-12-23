@@ -347,7 +347,7 @@
    "notes": "Anna opiskelijoiden muuntaa aika tunneiksi itse ennen ratkaisua."
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk1",
    "title": "Ratkaisu: lattialämmitys",
    "cols": "c64",

@@ -300,7 +300,7 @@
    "notes": "Sama esimerkki on luvun sivulla. Kysy ensin: mikä luvuista on $E$ ja mikä $U$?"
   },
   {
-   "type": "ratkaisu",
+   "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu",
    "box": "Ratkaisu 1",

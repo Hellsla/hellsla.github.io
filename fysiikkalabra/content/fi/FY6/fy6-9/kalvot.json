@@ -93,7 +93,7 @@
    "right": [{"fig": "kalvo/ex", "f": false}],
    "notes": "Sama esimerkki on luvun sivulla. Kysy ensin: mikä luvuista on $E$ ja mikä $U_\\text{lat}$?"},
 
-  {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: akkukennon lataaminen", "box": "Ratkaisu 1", "cols": "c64",
+  {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: akkukennon lataaminen", "box": "Ratkaisu 1", "cols": "c64",
    "left": [
      {"h": "a) Jännitelaki, ratkaistaan virta"},
      {"math": "I = \\frac{U_\\text{lat} - E}{R + R_\\text{s}}", "main": true},

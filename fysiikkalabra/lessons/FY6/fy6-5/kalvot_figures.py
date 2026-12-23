@@ -1,9 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). The circuit symbols (wire, resistor,
 source, node, meter, current arrowhead), the bird and the colours are those of the page's figures.py."""
-import json
 import re
-import subprocess
-import sys
 import pathlib
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, RULE, IRON, METAL_EDGE, ICE
@@ -154,30 +151,6 @@ def bird():
     return crop(f.svg(), 0, 40, 600, 370)
 
 
-def branches():
-    """Koe 1: the model's currents when only R3 changes (lesson-answers.py): I2 and I3 stacked give I1."""
-    r = subprocess.run([sys.executable, "-I", str(pathlib.Path(__file__).with_name("lesson-answers.py"))],
-                       capture_output=True, text=True, check=True)
-    a = json.loads(r.stdout.strip().splitlines()[-1])
-    f = fig("kal65-branches", 440, "Pylväät: kun R3 on 30, 60 ja 120 ohmia, haaravirtojen I2 ja I3 summa on joka kerta pääjohtimen virta I1: 0,36 A, 0,30 A ja 0,26 A.", 34)
-    base, k = 370, 750
-    f.line(40, base, 580, base, INK, 4)
-    num = lambda v: f"{v:.2f}".replace(".", "{,}")
-    for x, R3, key in ((130, 30, "a"), (310, 60, "b"), (490, 120, "c")):
-        def bar(x=x, R3=R3):
-            I1, I2, I3 = (a[f"koe1-R3-{R3}-{n}"] for n in ("I1", "I2", "I3"))
-            f.rect(x - 55, base - k * I2, 110, k * I2, "#d9d0fa", CUR, 3)
-            f.rect(x - 55, base - k * (I2 + I3), 110, k * I3, WHITE, CUR, 3)
-            f.tex(x, base - k * I2 / 2, "I_2", "middle", INK, w=60)
-            if k * I3 >= 50: f.tex(x, base - k * I2 - k * I3 / 2, "I_3", "middle", INK, w=60)
-            else: f.tex(x + 76, base - k * I2 - k * I3 / 2, "I_3", "middle", INK, w=44)
-            f.tex(x, base - k * I1 - 30, num(I1) + r"\,\text{A}", "middle", CUR, w=150)
-        step(f, key, bar)
-        f.tex(x, base + 36, rf"{R3}\,\Omega", "middle", INK, w=140)
-    f.tex(40, 14, r"R_3\ \text{muuttuu}", "start", INK, w=240)
-    return crop(f.svg(), 20, -20, 580, 460)
-
-
 def two_series():
     f = fig("kal65-two", 360, "Yhden silmukan piiri: jännitelähde ja sarjassa vastukset R1 = 20 ohmia ja R2 = 10 ohmia.", 36)
     L, R, T, B, mid = 80, 540, 100, 300, 200
@@ -192,5 +165,5 @@ def two_series():
     return crop(f.svg(), 8, 25, 562, 310)
 
 
-FIGURES = {"branches": branches, "two-series": two_series, "title": title, "junction-080": junction_080, "meters": meters, "zero": zero, "example": example,
+FIGURES = {"two-series": two_series, "title": title, "junction-080": junction_080, "meters": meters, "zero": zero, "example": example,
            "example-solved": example_solved, "bird": bird}
