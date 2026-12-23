@@ -125,7 +125,7 @@
    "choices": [
     {
      "text": "$0{,}15\\,\\text{A}$. Lamput kuluttavat puolet virrasta.",
-     "feedback": "Virta ei kulu lampuissa. Lamput muuttavat energiaa valoksi ja lämmöksi. Niiden läpi kulkee yhtä paljon varausta kuin niihin tulee."
+     "feedback": "Virta ei kulu lampuissa. Lamput muuttavat sähköenergiaa valoksi ja sisäenergiaksi. Niiden läpi kulkee yhtä paljon varausta kuin niihin tulee."
     },
     {
      "text": "$0\\,\\text{A}$. Lamput kuluttavat koko virran.",

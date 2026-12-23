@@ -87,7 +87,7 @@
     {
       "id": "fy1-1-L1-08",
       "level": 1,
-      "text": "Hiekanjyvän halkaisijan suuruusluokka on $10^{-3}\\,\\text{m}$. Viruksen halkaisijan suuruusluokka on $10^{-7}\\,\\text{m}$. Suuruusluokka on lähin kymmenpotenssi. Kuinka monta kertaa suurempi hiekanjyvä on virusta suuruusluokkien perusteella?",
+      "text": "Hiekanjyvän halkaisijan suuruusluokka on $10^{-3}\\,\\text{m}$. Viruksen halkaisijan suuruusluokka on $10^{-7}\\,\\text{m}$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Kuinka monta kertaa suurempi hiekanjyvä on virusta suuruusluokkien perusteella?",
       "kind": [
         "model"
       ],
@@ -142,7 +142,7 @@
     {
       "id": "fy1-1-L1-11",
       "level": 1,
-      "text": "Vetyatomin halkaisija on noin $1\\cdot10^{-10}\\,\\text{m}$. Hiuksen paksuus on noin $7\\cdot10^{-5}\\,\\text{m}$. Vetyatomit laitetaan jonoon vierekkäin. Jono on yhtä pitkä kuin hiuksen paksuus. Arvioi ensin päässä, minkä suuruusluokan lukumäärä atomeja jonoon mahtuu. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Vetyatomin halkaisija on noin $1\\cdot10^{-10}\\,\\text{m}$. Hiuksen paksuus on noin $7\\cdot10^{-5}\\,\\text{m}$. Vetyatomit laitetaan jonoon vierekkäin. Jono on yhtä pitkä kuin hiuksen paksuus. Arvioi ensin päässä, minkä suuruusluokan lukumäärä atomeja jonoon mahtuu. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

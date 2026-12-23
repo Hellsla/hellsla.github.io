@@ -2,7 +2,7 @@
 
 - **0–5 min, Pohdinta.** Saaren merikaapeli. Opiskelijat arvioivat parin kanssa, miksi kaapelissa käytetään suurta jännitettä. Vastausta ei anneta vielä: se on teoriatiivistelmän Ydinajatus-osan lopussa ($230\,\text{V}$: virta $174\,\text{A}$ ja häviö $15\,\text{kW}$ eli $38\,\%$; $20\,\text{kV}$: virta $2{,}0\,\text{A}$ ja häviö $2{,}0\,\text{W}$).
 - **5–15 min, Ennusta (lähtötasotesti).** Kuusi kysymystä yksin, ilman muistiinpanoja. Pyydä opiskelijoita kirjoittamaan vihkoon väärin menneiden kysymysten numerot.
-- **15–25 min, Tutki.** Magneetti neljässä putkessa pareittain: miksi metalliputket jarruttavat, vaikka magneetti ei tartu niihin, miksi kupari jarruttaa alumiinia enemmän ja miksi rako poistaa jarrutuksen. Pura yhdessä: muoviputken aika on vapaan pudotuksen aika, ja tasaisessa putoamisessa koko potentiaalienergian väheneminen muuttuu putken sisäenergiaksi.
+- **15–25 min, Tutki.** Magneetti kolmessa putkessa pareittain: miksi metalliputket jarruttavat, vaikka magneetti ei tartu niihin, ja miksi kupari jarruttaa alumiinia enemmän. Pura yhdessä: muoviputken aika on vapaan pudotuksen aika, ja tasaisessa putoamisessa koko potentiaalienergian väheneminen muuttuu putken sisäenergiaksi.
 - **25–35 min, Teoriatiivistelmä.** Käy tunnistuskaavio läpi rivi kerrallaan: mistä tehtävän sanoista tunnistaa voimat kentässä, induktion ja valon. Kysy jokaisen kaavan kohdalla, mikä on sen ehto (kohtisuora nopeus, pitkä johdin, vaihtojännite, $n_1 > n_2$, polarisoitunut valo). Palaa Pohdintaan siirtokuvan avulla.
 - **35–55 min, Sovella.** Neljä monivalintaa pareittain (noin $6\,\text{min}$), sitten neljä laskua yksin. Nopeat jatkavat ilman vihjeitä; hitaat käyttävät vihjeitä yksi kerrallaan ja tekevät tunnilla vain laskut *Lentokoneen siivet* ja *Sukeltajan ikkuna*, muut kotona. Jos aika loppuu, laskut *Siriuksen lämpötila* ja *Öljykalvo lätäkössä* ovat kaikille kotitehtäviä. Vähimmäismäärä kaikille tunnilla on neljä tehtävää: monivalinnat *Lue kuvaaja: generaattorin jännite* ja *Mikä hiukkanen: kaartuva rata* sekä laskut *Lentokoneen siivet* ja *Sukeltajan ikkuna*.
 - **55–65 min, Tarkista osaamisesi ja exit ticket.** Yksin: käsite- ja laskutehtävä sekä exit ticket. Selitystehtävä (hyppäävä rengas) on kotitehtävä, ja se arvioidaan kriteereillä itse.
@@ -21,7 +21,7 @@ Ennusta-kysymykset ovat diagnostinen testi, eivät arvosana. Jokainen kysymys va
 Jos yli kolmannes ryhmästä vastaa väärin kysymykseen 2 (tyypillinen vastaus ”suuri jännite”), näytä taululla induktiolaki ja kysy, mikä muuttuu, kun magneetti on paikallaan: vuo on suuri mutta vakio, joten $\tfrac{\Delta\Phi}{\Delta t} = 0$. Tarkista osaamisesi -kysymys 1 ja selitystehtävä palaavat samaan virheeseen. Kysymyksen 3 virheisiin (”rengas hylkii aina”) palataan Tutki-tehtävässä ja hyppäävän renkaan selityksessä, kysymyksen 6 virheeseen (”violetti poikkeaa eniten”) pitkässä tehtävässä *Värit kuplassa, sateenkaaressa ja CD-levyssä*.
 
 ## Parityö
-- Tutki: toinen selittää muovi- ja kupariputken eron, toinen kupariputken ja raollisen putken eron; sitten lasketaan teho yhdessä.
+- Tutki: toinen selittää muovi- ja kupariputken eron, toinen kupari- ja alumiiniputken eron; sitten lasketaan teho yhdessä.
 - Sovella-monivalinnat: kumpikin valitsee ensin itse ja perustelee vasta sitten parilleen. Vastataan vasta, kun pari on samaa mieltä.
 - Pitkässä tehtävässä *Värit kuplassa, sateenkaaressa ja CD-levyssä* (sanallinen) parit voivat kirjoittaa vastaukset yhdessä ja arvioida ne toisen parin kanssa pisteytyksellä.
 

@@ -161,7 +161,7 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: j
 ## fy1-1-L2-06
 **Annettu:** taulukosta $d = a\cdot10^{n}\,\text{m}$: ihminen $1{,}7\cdot10^{0}$, Maa $1{,}27\cdot10^{7}$, Aurinko $1{,}39\cdot10^{9}$ ja Linnunrata $9{,}46\cdot10^{20}$
 **Kysytty:** kohteiden suuruusluokat ja suuruusluokkien ero ihmisen ja Linnunradan välillä
-**Periaate:** Luvun $a\cdot10^{n}$ suuruusluokka on lähin kymmenpotenssi: se on $10^{n}$, kun $a$ on alle noin $3$, ja $10^{n+1}$, kun $a$ on yli noin $3$. Suuruusluokkien ero on eksponenttien erotus.
+**Periaate:** Luvun $a\cdot10^{n}$ suuruusluokka on kymmenpotenssi: se on $10^{n}$, kun $a$ on alle noin $3$, ja $10^{n+1}$, kun $a$ on yli noin $3$. Suuruusluokkien ero on eksponenttien erotus.
 **Kaava:** $$\begin{aligned} \text{askelia} &= n_\text{suurempi} - n_\text{pienempi} \\ &= n_\text{Linnunrata} - n_\text{ihminen} \end{aligned}$$ Tässä $n$ on suuruusluokan eksponentti.
 **Muunnokset:** Ei tarvita: eksponentit ovat yksiköttömiä lukuja.
 **Sijoitus:** Ihminen $1{,}7 < 3$, joten $10^{0}\,\text{m}$. Maa $1{,}27 < 3$, joten $10^{7}\,\text{m}$. Aurinko $1{,}39 < 3$, joten $10^{9}\,\text{m}$. Linnunrata $9{,}46 > 3$, joten $10^{20+1} = 10^{21}\,\text{m}$. Siis $\text{askelia} = 21 - 0 = 21$.

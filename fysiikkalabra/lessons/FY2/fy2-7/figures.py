@@ -263,7 +263,7 @@ def opt_loss_01():
 
 
 def opt_loss_4():
-    return _loss_option("fy27-ol4", _LOSS + "Häviön nuoli on ohut: noin kaksikymmenttäviidesosa syötetystä energiasta.", 0.04)
+    return _loss_option("fy27-ol4", _LOSS + "Häviön nuoli on ohut: noin kaksikymmentäviidesosa syötetystä energiasta.", 0.04)
 
 
 def opt_loss_25():
@@ -308,8 +308,38 @@ def opt_pipe_same():
 def opt_pipe_none():
     return _pipe_option("fy27-op-none", _PIPE + "Kummastakaan putkesta ei lähde ympäristöön lämpönuolia.", 0, 0)
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import ALUMINIUM, HOT, INK, IRON, RULE, n
 
-FIGURES = {"hero": hero, "grid": grid, "district": district, "storage": storage, "sankey": sankey,
+
+def _wave(f, x, y, h):
+    f.path(f"M{n(x)},{n(y)} q-9,{n(-h/6)} 0,{n(-h/3)} t0,{n(-h/3)} t0,{n(-h/3)}", stroke=HOT, w=3.5)
+    f.path(f"M{n(x)},{n(y-h-14)} l-7,13 h14 Z", HOT)
+def lines():
+    f = _fl.Fig("d2-lines", 620, "Kaaviokuva, ei mittakaavassa: kaksi voimalinjaa, joissa on samanlainen johdin, siirtää saman tehon P. Ylemmässä jännite "
+            "on pieni ja sähkövirta suuri (leveä nuoli), ja johdin lämpenee paljon (monta lämpönuolta). Alemmassa "
+            "jännite on suuri ja sähkövirta pieni (kapea nuoli), ja johdin lämpenee vähän (yksi lämpönuoli).")
+    f.tex(300, 24, r"\text{sama siirretty teho } P", "middle", size=28)
+    for k, (top, wid, waves, t1, t2) in enumerate(((70, 46, 5, r"\text{pieni jännite, suuri virta}", r"\text{johdin lämpenee paljon}"),
+                                                   (370, 12, 1, r"\text{suuri jännite, pieni virta}", r"\text{johdin lämpenee vähän}"))):
+        yw = top + 120
+        f.tex(300, top, t1, "middle")
+        f.rect(20, yw - 45, 100, 90, ALUMINIUM, INK, 2.5, 8); f.tex(70, yw, r"\text{lähde}", "middle", size=24)
+        f.rect(480, yw - 45, 100, 90, "#eef5f9", INK, 2.5, 8); f.tex(530, yw, r"\text{käyttö}", "middle", size=24)
+        f.line(120, yw, 480, yw, IRON, 8)
+        f.block_arrow(150, yw + 40, 450, yw + 40, INK, wid / 2 + 4, wid + 6, 30)
+        f.tex(300, yw + 40 + wid / 2 + 26, r"\text{virta } I", "middle")
+        for i in range(waves):
+            x = 300 if waves == 1 else 170 + i * 65
+            _wave(f, x, yw - 12, 48)
+        f.tex(300, yw + wid / 2 + 100, t2, "middle", HOT)
+    f.line(20, 340, 580, 340, RULE, 2, "8 6")
+    return f.svg()
+
+
+FIGURES = {"lines": lines, "hero": hero, "grid": grid, "district": district, "storage": storage, "sankey": sankey,
            "opt-loss-01": opt_loss_01, "opt-loss-4": opt_loss_4, "opt-loss-25": opt_loss_25, "opt-loss-50": opt_loss_50,
            "opt-pipe-thin": opt_pipe_thin, "opt-pipe-thick": opt_pipe_thick, "opt-pipe-same": opt_pipe_same, "opt-pipe-none": opt_pipe_none}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative

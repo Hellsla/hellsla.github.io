@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: fcef4760da7dd749
+CONTENT-HASH: dd4a32ae9241c78b
+
 ## Blocking
-(none)
+- none
+
 ## Polish
-(none)
+- fy3-10-L2-10 text: the task asks to estimate n and only then defines the order of magnitude; optional: say that the order of magnitude of n is asked.
+
 ## Checked
-- Delta: only the feedback of one wrong option of fy3-10-L2-10 changed.
-- The new feedback says the result would be the same for any room, even a cupboard; this still repairs the misconception (volume left out of n = p/RT) and no longer depends on the student's own room size.
-- No number or symbol is left that the lesson does not teach; the Finnish is correct.
-- The option's text and the other options, the solution and the level are unchanged from the earlier PASS. Captures not opened.
+- Only the changed sentence in the task text of fy3-10-L2-10 was reviewed: the factor-3 rule is clear, the student can apply it, it does not give the answer away, and it agrees with the stated answer and its solution.

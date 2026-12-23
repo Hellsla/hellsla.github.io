@@ -54,6 +54,10 @@
     {
      "value": 12.05,
      "feedback": "Your sum is correct, but the mean also requires dividing by the number of measurements $n = 5$."
+    },
+    {
+     "value": 3.013,
+     "feedback": "Check the number you divide by. Count the measurements."
     }
    ],
    "ratkaisu": [
@@ -220,6 +224,10 @@
     {
      "value": 129.6,
      "feedback": "You multiplied by $3.6$. When converting $\\text{km/h}$ to $\\text{m/s}$, divide by $3.6$."
+    },
+    {
+     "value": 36000,
+     "feedback": "You converted only kilometres to metres. Convert the hour to seconds too."
     }
    ],
    "ratkaisu": [
@@ -287,6 +295,10 @@
     {
      "value": 13.6,
      "feedback": "You read only the right end. The rod starts at $2.0\\,\\text{cm}$, so subtract the reading of the left end."
+    },
+    {
+     "value": 116,
+     "feedback": "Your value seems to be in millimetres. The answer was asked for in centimetres."
     }
    ],
    "ratkaisu": [
@@ -317,6 +329,10 @@
     {
      "value": 50,
      "feedback": "You read only the final volume. The volume of the object is the rise of the surface, that is, final volume minus initial volume."
+    },
+    {
+     "value": 40,
+     "feedback": "This is the volume of water before the object was lowered in. The object's volume shows in how much the level rises."
     }
    ],
    "ratkaisu": [
@@ -637,6 +653,10 @@
     {
      "value": 2.9,
      "feedback": "You used the whole range. The uncertainty is half of the range, that is, $0.3\\,\\text{cm}$."
+    },
+    {
+     "value": 0.01463,
+     "feedback": "You gave the ratio as a decimal. The answer was asked for in per cent."
     }
    ],
    "ratkaisu": [

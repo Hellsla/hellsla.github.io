@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 37ae6d8a6964846e
+CONTENT-HASH: 3351b6aecc6897e7
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+- exercises.json fy3-10-L2-10 — the question never asks for a "suuruusluokka" before defining it; add "Valitse suuruusluokka." before the definition.
+
 ## Checked
-- Diff: the feedback of the distractor "n = p/(RT)" in L2-10 no longer quotes a number (41 mol), so it cannot clash with the key.
-- It still repairs the misconception: V belongs in the equation, and the result would be the same for a closet.
-- The other distractor feedbacks (floor area, °C, R = 0,0831) are unchanged and their numbers hold.
-- Judged from the packet diff and context; captures not opened. Hash unchanged at start and end.
+Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
+L2-10: 6,9·10^3 mol gives 10^4 mol; distractors consistent. Followable with the choices; no disclosure.

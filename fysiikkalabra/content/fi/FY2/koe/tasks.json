@@ -40,10 +40,10 @@
      "points": 2,
      "text": "Pyöräilijän polkupyörässä on dynamo, joka sytyttää lampun. Mikä energian muuntumisten ketju kuvaa tilannetta parhaiten?",
      "options": [
-      "sähköenergia → liike-energia → säteilyenergia",
+      "sähköenergia → liike-energia → kemiallinen energia → säteilyenergia",
       "ravinnon kemiallinen energia → liike-energia → sähköenergia → säteilyenergia",
-      "liike-energia → kemiallinen energia → säteilyenergia",
-      "säteilyenergia → sähköenergia → liike-energia"
+      "liike-energia → kemiallinen energia → sähköenergia → säteilyenergia",
+      "säteilyenergia → sähköenergia → liike-energia → kemiallinen energia"
      ],
      "correct": 1,
      "tag": "concept"
@@ -54,10 +54,10 @@
      "points": 2,
      "text": "Pallo pudotetaan lattialle, ja se pomppaa joka kerta matalammalle, kunnes jää lattialle. Mikä väite pitää paikkansa?",
      "options": [
-      "Energia muuttuu vähitellen pallon ja lattian lämpöenergiaksi ja ääneksi, eikä kokonaisenergia muutu.",
-      "Pallon energia häviää vähitellen.",
-      "Energia muuttuu pallon potentiaalienergiaksi, joka jää lattialle.",
-      "Energia säilyy vain, jos pallo pomppaa yhtä korkealle."
+      "Energia muuttuu lämpöenergiaksi ja ääneksi, eikä kokonaisenergia muutu.",
+      "Pallon energia häviää vähitellen, koska pallo lopulta pysähtyy lattialle.",
+      "Energia muuttuu pallon potentiaalienergiaksi, joka jää talteen lattialle.",
+      "Energia säilyy vain, jos pallo pomppaa joka kerta yhtä korkealle kuin ennen."
      ],
      "correct": 0,
      "tag": "concept"
@@ -66,12 +66,12 @@
      "id": "c",
      "kind": "choice",
      "points": 2,
-     "text": "Puhelimen akkuun mahtuu $15\\,\\text{Wh}$ energiaa. Kuinka paljon se on jouleina?",
+     "text": "Kannettavan kaiuttimen akkuun mahtuu $12\\,\\text{Wh}$ energiaa. Kuinka paljon se on jouleina?",
      "options": [
-      "$540\\,\\text{J}$",
-      "$15\\,\\text{kJ}$",
-      "$54\\,\\text{kJ}$",
-      "$54\\,\\text{MJ}$"
+      "$432\\,\\text{J}$",
+      "$12\\,\\text{kJ}$",
+      "$43\\,\\text{kJ}$",
+      "$43\\,\\text{MJ}$"
      ],
      "correct": 2,
      "tag": "math"
@@ -166,10 +166,10 @@
      "points": 2,
      "text": "Mikä väite kasvihuoneilmiöstä pitää paikkansa?",
      "options": [
-      "Kasvihuonekaasut päästävät Auringon säteilyn lähes esteettä läpi, mutta hidastavat Maan lähettämän lämpösäteilyn poistumista avaruuteen.",
-      "Kasvihuonekaasut estävät Auringon säteilyä pääsemästä maanpinnalle.",
-      "Ilman kasvihuoneilmiötä Maan pinta olisi nykyistä lämpimämpi.",
-      "Kasvihuoneilmiö johtuu otsonikerroksen ohenemisesta."
+      "Kasvihuonekaasut päästävät Auringon säteilyn suurelta osin läpi ja hidastavat Maan lämpösäteilyn poistumista.",
+      "Kasvihuonekaasut pysäyttävät Auringon säteilyn ilmakehään, joten maanpinta lämpenee ylhäältä päin.",
+      "Kasvihuonekaasut päästävät lämpösäteilyn läpi, ja ilman niitä maanpinta olisi nykyistä lämpimämpi.",
+      "Kasvihuonekaasut ohentavat otsonikerrosta, jolloin Auringon säteilyä pääsee maanpinnalle enemmän."
      ],
      "correct": 0,
      "tag": "concept"
@@ -476,7 +476,7 @@
    "title": "Aurinkopaneelit katolla",
    "source": "example",
    "source_note": "Tuotantoluvut on laadittu esimerkiksi eteläsuomalaisen talon aurinkovoimalasta.",
-   "text": "Omakotitalon katolla on aurinkopaneelijärjestelmä, jonka huipputeho on $6{,}0\\,\\text{kW}$. Taulukossa on järjestelmän tuottama sähköenergia kunakin kuukautena. Jokainen taulukon lukema on mitattu epävarmuudella $\\pm 20\\,\\text{kWh}$. Talo käyttää sähköä noin $15\\,000\\,\\text{kWh}$ vuodessa.\n\n| kuukausi | $E\\ (\\text{kWh})$ |\n|---|---|\n| tammikuu | $40$ |\n| helmikuu | $150$ |\n| maaliskuu | $420$ |\n| huhtikuu | $680$ |\n| toukokuu | $870$ |\n| kesäkuu | $880$ |\n| heinäkuu | $860$ |\n| elokuu | $700$ |\n| syyskuu | $440$ |\n| lokakuu | $210$ |\n| marraskuu | $60$ |\n| joulukuu | $15$ |",
+   "text": "Omakotitalon katolla on aurinkopaneelijärjestelmä, jonka huipputeho on $6{,}0\\,\\text{kW}$. Taulukossa on järjestelmän tuottama sähköenergia kunakin kuukautena. Kesä-, heinä- ja syyskuun lukemien epävarmuus on $\\pm 20\\,\\text{kWh}$. Talo käyttää sähköä noin $15\\,000\\,\\text{kWh}$ vuodessa.\n\n| kuukausi | $E\\ (\\text{kWh})$ |\n|---|---|\n| tammikuu | $40$ |\n| helmikuu | $150$ |\n| maaliskuu | $420$ |\n| huhtikuu | $680$ |\n| toukokuu | $870$ |\n| kesäkuu | $880$ |\n| heinäkuu | $860$ |\n| elokuu | $700$ |\n| syyskuu | $440$ |\n| lokakuu | $210$ |\n| marraskuu | $60$ |\n| joulukuu | $15$ |",
    "parts": [
     {
      "id": "a",
@@ -620,14 +620,15 @@
     "fy2-3",
     "fy2-6",
     "fy2-8",
-    "fy1-4"
+    "fy1-4",
+    "fy1-3"
    ],
    "links": {
     "graph": "fy1-4",
     "communication": "fy2-8",
     "math": "fy2-3",
     "concept": "fy2-6",
-    "experiment": "fy2-3"
+    "experiment": "fy1-3"
    }
   },
   {

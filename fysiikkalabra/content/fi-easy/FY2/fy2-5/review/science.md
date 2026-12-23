@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d51611d0871a2502
+CONTENT-HASH: 6a539ceb756cfc2e
 
 ## Blocking
+None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Delta: Ennuste 2 now asks only which number is larger per kilogram: 2200 kJ / 0,100 kg = 22 MJ/kg > 15 MJ/kg, recomputed; exactly one correct option ("Suklaan luku on suurempi"), both distractors really wrong, their feedback gives the right conversion.
-- The correct option's feedback keeps the guardrail distinction (elimistön hyödynnettävissä oleva energia vs. palamisessa vapautuva) and that fuels are compared by heating values.
-- Removed sentence in the chocolate investigation text: the distinction is still taught in lesson.md:242, the investigation solution (inquiry.json:194), the explain criterion (:208) and the concept check (:355-368).
-- Same physics and numbers as the Finnish version.
+- Delta: The "prior" item is split in two with nothing lost: the joule is credited to its own chapter and 1 kWh = 3.6 MJ to the chapter on power, where it is derived (1000 W · 3600 s).
+- Hint of the unit task: same chapter reference; 43 MJ : 3,6 = 11,9 kWh.
+- Explain model answer recomputed: 17 · 10 = 170 MJ, 43 · 10 = 430 MJ, ratio 2.5; the corrected loss sentence (with the flue gases and to the surroundings) names both paths rightly.
+- Hash the same at the start and the end.

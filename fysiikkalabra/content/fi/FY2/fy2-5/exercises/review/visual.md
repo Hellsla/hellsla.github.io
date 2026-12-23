@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 355d4ee453391fe6
+CONTENT-HASH: 4969eabe7e823409
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-5-L1-10 Tarkempi lasku — "0,72 kg/l: 1250 MJ" ja "0,78 kg/l: 2031 MJ" näyttävät jakolaskuilta, koska projektissa kaksoispiste on jakomerkki — kirjoita "antaa 1250 MJ" / "antaa 2031 MJ".
+- none
 
 ## Checked
-- fy2-5-open-exercises-1280-9.png (L1-10 solution: Tarkempi lasku with the new ≈, Vastaus, new Järkevyys block). The changed lines in exercises.json (feedback 1500 MJ, "megajoulea", tynnyri 159 l) read from the diff; layout survived, no clipping.
+- 390 px: the lämpöarvo choice with the shortened correct option and its feedback; the model answer with the E = Hm chain (aligned, fits).
+- 390 px: the reworded car task text ("ajamiseen hyötyenergiaa").
+- contact-1 (page layout).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

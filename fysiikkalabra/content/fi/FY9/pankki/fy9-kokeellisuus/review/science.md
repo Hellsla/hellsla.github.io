@@ -1,10 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 74b095ada5be2333
+CONTENT-HASH: 503ea4a24febb66d
 
-Checked (round 3, delta): I read `git diff HEAD~2 -- content/*/FY9/pankki`. In this unit's bank files the only change is p-2, in fi, en and fi-easy: the `figure` (fy1-8/setup) was removed, and the title, the stem and the conclusion step of the solution were reworded. The fi-easy file also gained a trailing newline. I re-read p-2 in full in all three languages.
+Delta review: 5 new mistake entries. Scope: only the new `mistakes` entries (B 593) in fi, en and fi-easy. The rest of the bank, and the Polish items of earlier rounds, were not judged again.
 
-p-2 (fi, en, fi-easy): the stem now states the experiment itself: time measured as a function of the distance. That makes the time the dependent variable and the distance the independent one, so exactly one option (the time) is correct. Every distractor's feedback is true: the distance is varied, the car, the surface and the batteries are controlled, and the tape is an instrument. The text and the solution no longer refer to a figure. The three languages mean the same thing, and the options, the correct flag and the feedback are unchanged.
+## Blocking
+None.
 
 ## Polish
-- p-2: the batteries (feedback, solution) and the measuring tape (option) were details of the removed figure. They still make sense for a toy-car experiment, and no answer depends on them.
-- These carry over from round 2: p-13 (en) still lacks the agent of $\overline{F}$, the pull of the rope. p-8 (fi, fi-easy) has "vuoroin toiseen ja vuoroin toiseen suuntaan". The tier-2 numeric solutions p-22, p-26 and p-28 give no reason for their number of figures.
+- p-6: with the 3 % tolerance the entry also matches the single readings 14,2–14,6 s. A student who types one of them is told that it is the mean. The hint about the uncertainty still applies.
+
+## Checked
+I recomputed every wrong value from the task text in Python:
+- p-6, 14,4: the mean of the five times (72,0 / 5). Uncertainty as the spread of the results agrees with the task's half-range method.
+- p-10, 0,4: 4,0 A / 10,0 V. p-11, 4,5: 180 s / 40 W. Both are inverted divisions, as described.
+- p-17, 0,05: 0,5 mm = 0,05 cm.
+- p-22, −27,5: 0,275 kPa/°C · (−100 °C), without the constant term 75 kPa. The line does not pass through the origin on the Celsius axis, so the feedback is right.
+
+The values are the same in all three languages, and the feedback says the same thing in each. No feedback states the answer. An entry applies within the task's own tolerance (templates/inquiry.js part 4), so normally rounded forms of these values match too. The content hash was the same at the start and at the end.
