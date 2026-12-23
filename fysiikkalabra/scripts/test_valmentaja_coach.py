@@ -322,6 +322,10 @@ with sync_playwright() as pw:
             nrows = p.locator("#coach-heat tbody tr").count()
             expect(f"{lang} {w}px: the heat map has a row for every unit of the index and six competency columns", nrows == len(idx["units"]) and p.locator("#coach-heat thead th").count() == 6 and nrows == 16, nrows)
             st_now = p.evaluate("([i, l]) => window.flCoach.cells(l, i, window.flCoach.today(), null)", [idx, log])
+            t1 = next(t for t in idx["tasks"] if t["check"] == "auto" and t["kind"] in ("choice", "numeric") and len(t["comp"] if isinstance(t["comp"], list) else list(t["comp"])) == 1)
+            kk = t1["unit"] + "|" + (t1["comp"][0] if isinstance(t1["comp"], list) else list(t1["comp"])[0])
+            one_state = lambda res: p.evaluate("([i, l, k]) => window.flCoach.cells(l, i, window.flCoach.today(), null)[k].state", [idx, [row("2026-11-20", t1["id"], result=res)], kk])
+            expect(f"{lang} {w}px: one wrong first attempt puts the cell at Harjoittele; one right one stays Näyttöä vähän (76.5-B)", one_state("no") == "practise" and one_state("ok") == "few", (one_state("no"), one_state("ok")))
             wrong = [x for x in p.evaluate("() => [...document.querySelectorAll('#coach-heat button.hm')].map((e) => [e.dataset.k, [...e.classList], e.getAttribute('aria-label'), e.querySelector('.hm-mark').textContent])")
                      if ("s-" + st_now[x[0]]["state"]) not in x[1] or not x[3].strip() or T["state_" + st_now[x[0]]["state"]] not in x[2] or not re.search(r"\d", x[2])]
             expect(f"{lang} {w}px: every cell shows the state of the competency model as a class, a mark and a name that holds the state word and the number of tasks", hb.count() > 0 and not wrong, wrong[:2])
