@@ -286,4 +286,4 @@ $$, so $E_\text{food} = 10.35\,\text{MJ}$. The use is $E_\text{use} = 10.2\,\tex
 
 **Answer:** $10^{7}\,\text{J}$.
 
-**Reasonableness:** With other reasonable assumptions ($1800\ldots2500\,\text{kcal}$) the result is $7.5\cdot10^{6}\ldots1.05\cdot10^{7}\,\text{J}$, always the same order of magnitude. The number is sensible: it is about $8\,\text{MJ}$, and according to the chapter *Energy transformations and the unit joule* a day's food is about $10\,\text{MJ}$.
+**Reasonableness:** With other reasonable assumptions ($1800\ldots2500\,\text{kcal}$) the result is $7.5\cdot10^{6}\ldots1.05\cdot10^{7}\,\text{J}$, always the same order of magnitude. The number is sensible: it is about $8\,\text{MJ}$, and according to the chapter *Energy transformations and the joule* a day's food is about $10\,\text{MJ}$.

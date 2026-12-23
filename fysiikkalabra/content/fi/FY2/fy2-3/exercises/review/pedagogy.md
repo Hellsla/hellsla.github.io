@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 9a67b097b131f953
+CONTENT-HASH: e723e9012b223a75
 
 ## Blocking
 - none
@@ -8,4 +8,5 @@ CONTENT-HASH: 9a67b097b131f953
 - none
 
 ## Checked
-- Only the changed sentence in the task text of fy2-3-L2-09 was reviewed: the factor-3 rule is clear, the student can apply it, it does not give the answer away, and it agrees with the stated answer and its solution.
+- L2-09 reasons: four parallel short statements, one error each; correct option no longer cued by length; feedback still matches.
+- Solutions: 30 kW : 2 kW = 15 and 3,7 kW is nearly twice a 2 kW kettle; the comparisons are now checkable.

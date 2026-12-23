@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4149fa6e7e5610b2
+CONTENT-HASH: 238410ca7cc62650
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 4149fa6e7e5610b2
 - none
 
 ## Checked
-- Delta: the changed sentence(s) in the worked solution fy2-7-L2-11. Easy-Finnish sentences are short and clear.
-- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
-- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
+- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L2-11 card (four reworded options, all feedback).
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

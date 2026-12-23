@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 82eecf4a59175fb2
+CONTENT-HASH: 461755be508f81a0
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md L3-03 Vastaus — the rounding reason still names 240 J (three significant figures by the house rule); the limiting data are η = 90 % and the square readings (2 and 8); name those (carried from the previous report, outside this diff).
+- solutions.md fy2-4-L3-03 Answer — carried over, outside this diff: two figures are justified by 240 J, which has three — name the 90 % efficiency as the limiting datum.
 
 ## Checked
-- Hash 82eecf4a59175fb2 at the start and the end; delta judged against the current L3-01 task, table, solution and answers.py.
-- Recomputed in one script: halving gives 150, 40, 10 (A) and 20, 100 kJ (B), greatest 150 kJ = answer (unit kJ, tolerance 2 %, unchanged in answers.py and exercises.json); η_A 50 % → 68,75 % ≈ 69 %, η_B 40 % → 65 %; rises 18,75 ≈ 19 and 25 percentage points, as the new Vastaus says; A after the change 550 + 150 + 80 + 20 = 800 kJ.
-- The added condition {'fi': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"', 'en': '"The values of both pumps cover the same running time"', 'fi-easy': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"'} is exactly the one the cross-pump comparison of kilojoules needs (my earlier Polish item, now closed, B fixed).
-- The new justification (gain in kJ per pump) matches the question the task now asks; the Kysytty line in solutions.md was changed to match, so task, solution and answer agree.
-- "Efficiency tells the useful share, not the size of a loss in joules" is right; the contrast "B gains more percentage points, A gains more useful energy because it takes in more energy" is correct physics and a fair distractor-explaining point.
-- The table data and the assumptions (input energy unchanged, the halved loss becomes useful) are unchanged; scope stays at one device's efficiency.
+- L2-07 recomputed: A 1.5/2.0 = 0.75, B 400/500 = 0.80; losses 25 % and 20 % of the power taken, so the new key's reason is right and the solution states the same shares.
+- L2-07 distractors: useful power of A is 3.75 times that of B ("many times" is loose but fair), yet its efficiency is lower; losses are 0.5 kW and 0.1 kW, not equal; ratios can be compared. Exactly one option is correct, the feedback fits, and `answer` equals the key.
+- L2-08 (rewording only): 2500 W · 240 s = 600 kJ, losses 240 kJ, efficiency 360/600 = 60 %; only line 4 is wrong.
+- Hash the same at the start and the end.

@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0b65978f3da66036
+CONTENT-HASH: 4acb531c3ea95b20
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- exercises.json fy2-5-L1-04 — two uses of $E = Hm$ with a rearrangement is level 2 work — accept as an easy lead-in, or return to a one-step task.
+- exercises.json fy2-5-L1-04 — bare question with no situation — add a first sentence such as 'A heating plant burns milled peat.'
 
 ## Checked
-- Only the changed sentence in the task text of fy2-5-L1-10 was reviewed: the factor-3 rule is clear, the student can apply it, it does not give the answer away, and it agrees with the stated answer and its solution.
+- Heat-of-combustion statement and its distractor feedback are clearer and say the same physics.
+- 'Net heat of combustion' is used in both the task text and the table caption.
+- Rest of the diff judged in context; teacher-approved text changes not re-judged.

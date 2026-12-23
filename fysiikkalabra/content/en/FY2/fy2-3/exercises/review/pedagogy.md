@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a9fdfe94ac2190fa
+CONTENT-HASH: 44145f9030584dc3
 
 ## Blocking
 - none
@@ -8,4 +8,6 @@ CONTENT-HASH: a9fdfe94ac2190fa
 - none
 
 ## Checked
-- Only the changed sentence in the task text of fy2-3-L2-09 was reviewed: the factor-3 rule is clear, the student can apply it, it does not give the answer away, and it agrees with the stated answer and its solution.
+- Reason options are now parallel in length and form; the correct one is no longer the most detailed.
+- Each distractor keeps one recognisable error and its own feedback still fits (energy as power, eating time only, multiplying).
+- L2 reasonableness: 30 kW / 2 kW = 15, correct.

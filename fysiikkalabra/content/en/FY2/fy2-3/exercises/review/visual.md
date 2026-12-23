@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a9fdfe94ac2190fa
+CONTENT-HASH: 44145f9030584dc3
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-3-L2-09 feedback of 10^1 W — the second-level claim "a day is about 10^5 s, a tenth of the assumed value" reads slightly abruptly — optional: "ten times smaller than the assumed value".
+- none
 
 ## Checked
-- Delta: only the changed sentence in the task text of fy2-3-L2-09: "The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than 3, choose the next larger power of ten."
-- Opened en-fy2-3-L2-09-390.png and -1280.png: wrapping, maths typography and language are fine; no clipping.
+- Own 390 px captures of the built preview/en page (packet captures stale), every details and feedback opened: L2-09 card (four reworded options, all feedback); solution reasonableness paragraph ("about 15 times").
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- "snt" kept as a known limitation.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

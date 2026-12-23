@@ -701,7 +701,7 @@
    ],
    "figure": "fy8-6/ryhma",
    "nimi": "Planck's constant from LEDs",
-   "kysymys": "A group measured the threshold voltage $U_\\text{k}$ with LEDs of different colours as a function of the frequency $f$ of the light. The figure shows the measurement points and a fitted line that passes through the points $(4.6 \\cdot 10^{14}\\,\\text{Hz};\\ 1.80\\,\\text{V})$ and $(7.0 \\cdot 10^{14}\\,\\text{Hz};\\ 2.80\\,\\text{V})$. Calculate Planck's constant from the slope of the line, given that $eU_\\text{k} = hf - W$ and $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. Give the answer in the unit $10^{-34}\\,\\text{J s}$.",
+   "kysymys": "A group measured the threshold voltage $U_\\text{k}$ with LEDs of different colours as a function of the frequency $f$ of the light. The figure shows the measurement points and a fitted line that passes through the points $(4.6 \\cdot 10^{14}\\,\\text{Hz};\\ 1.80\\,\\text{V})$ and $(7.0 \\cdot 10^{14}\\,\\text{Hz};\\ 2.80\\,\\text{V})$. Calculate Planck's constant from the slope of the line: in the model $eU_\\text{k} \\approx hf$ the slope is $\\dfrac{h}{e}$, and $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$.",
    "answer": 6.675,
    "unit": "10⁻³⁴ J s",
    "tolerance": 0.03,
@@ -712,12 +712,12 @@
     },
     {
      "value": 6.408,
-     "feedback": "You used only one of the points. The line does not pass through the origin, because $eU_\\text{k} = hf - W$. Only the slope gives $\\dfrac{h}{e}$, and it is obtained from the difference of two points."
+     "feedback": "You used only one of the points. The fitted line does not pass exactly through the origin, because $eU_\\text{k} \\approx hf$ is an approximate model. Only the slope gives $\\dfrac{h}{e}$, and it is obtained from the difference of two points."
     }
    ],
    "ratkaisu": [
     "**From the figure:** The slope of the line is $k = \\dfrac{\\Delta U_\\text{k}}{\\Delta f} = \\dfrac{2.80\\,\\text{V} - 1.80\\,\\text{V}}{7.0 \\cdot 10^{14}\\,\\text{Hz} - 4.6 \\cdot 10^{14}\\,\\text{Hz}} = 4.17 \\cdot 10^{-15}\\,\\text{V s}$.",
-    "**Principle:** From the condition $eU_\\text{k} = hf - W$ we get $U_\\text{k} = \\dfrac{h}{e}f - \\dfrac{W}{e}$, so the slope is $k = \\dfrac{h}{e}$ and $h = ek$.",
+    "**Principle:** In the model $eU_\\text{k} \\approx hf$ the threshold voltage grows with frequency with the slope $k = \\dfrac{h}{e}$, so $h = ek$. The small constant term of the fit does not affect the slope.",
     "**Substitution:** $h = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4.17 \\cdot 10^{-15}\\,\\text{V s} = 6.67 \\cdot 10^{-34}\\,\\text{J s}$.",
     "**Reasonableness:** The result differs from the table value $6.626 \\cdot 10^{-34}\\,\\text{J s}$ by less than one percent. The measurement was successful."
    ]

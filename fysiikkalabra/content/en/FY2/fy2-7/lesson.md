@@ -29,7 +29,7 @@ The **electricity grid** carries electrical energy from the power plant to the h
 
 ### Why long distances use high voltage
 
-The same power can be transferred in two ways: with a low voltage and a large electric current, or with a high voltage and a small electric current. A wire gets hotter the larger the current in it is, and the energy used for heating is a loss. So long distances are covered with a high voltage, which keeps the current and the loss small. The exact connection between voltage, current and loss belongs to later courses on electricity.
+Electric current tells how much electric charge flows through a wire in a second; its unit is the ampere ($\text{A}$). Voltage tells how much energy each amount of charge carries with it; its unit is the volt ($\text{V}$). The power transferred depends on both: the more energy each charge carries, the less charge needs to flow. The same power can be transferred in two ways: with a low voltage and a large electric current, or with a high voltage and a small electric current. A wire gets hotter the larger the current in it is, and the energy used for heating is a loss. So long distances are covered with a high voltage, which keeps the current and the loss small. The exact connection between voltage, current and loss belongs to later courses on electricity.
 
 A transformer raises the voltage at the power plant and lowers it again close to the user. In a good transformer the loss is very small.
 
@@ -57,7 +57,7 @@ In the low-voltage line. There the current is larger, and a larger current heats
 
 ### Transmission loss
 
-In the electricity grid some of the electrical energy is converted into internal energy in the wires and other equipment, and this is transferred as heat to the surroundings. In the district heating network, energy is transferred as heat from the hot water through the pipes and insulation to the surroundings. In both cases the users get less energy than is fed into the network. This is called **transmission loss**. The energy does not disappear (chapter *Forms of energy and conservation of energy*), but the loss is useless to the user.
+In the electricity grid some of the electrical energy is converted into heat in the wires and other equipment, and this is transferred to the surroundings. In the district heating network, energy is transferred as heat from the hot water through the pipes and insulation to the surroundings. In both cases the users get less energy than is fed into the network. This is called **transmission loss**. The energy does not disappear (chapter *Forms of energy and conservation of energy*), but the loss is useless to the user.
 
 In Finland the losses of the electricity grid in 2024 were about $4\,\%$ of electricity consumption, when consumption was about $83\,\text{TWh}$ (Finnish Energy, Sähkövuosi 2024). In this chapter consumption is used as the energy sent into the electricity grid, so $4\,\%$ is a share of it. About $36\,\text{TWh}$ was supplied to the district heating network in 2024 and about $32.7\,\text{TWh}$ was used by customers, so about $9\,\%$ was left on the way (Finnish Energy, Kaukolämpötilasto 2024; the share is calculated from the difference, so it is an estimate). The loss of district heating is relatively larger because hot water is clearly warmer than its surroundings: the greater the temperature difference to the surroundings, the more heat escapes, and heat gets through the insulation along the whole length of the pipework.
 
@@ -186,15 +186,15 @@ $$, so the energy is conserved.
 
 ## Common misconception
 
-Many people think that energy disappears in transmission loss. Energy does not disappear. In the electricity grid some of the electrical energy is converted into internal energy in the wires, and in the district heating network energy passes from the hot water through the pipes. In both cases the energy is finally transferred as heat to the surroundings, and the user gets no benefit from it.
+Many people think that energy disappears in transmission loss. Energy does not disappear. In the electricity grid some of the electrical energy is converted into heat in the wires, and in the district heating network energy passes from the hot water through the pipes. In both cases the energy is finally transferred as heat to the surroundings, and the user gets no benefit from it.
 
 Another mistake is to take the loss percentage of the energy that arrives. The percentage must be taken of the sent energy: if the loss is $9.0\,\%$ and $245\,\text{MWh}$ arrives, the sent energy is not $245\,\text{MWh} + 0.090 \cdot 245\,\text{MWh}$ but $245\,\text{MWh} : 0.910$.
 
-A third mistake is to think that the loss is subtracted from the percentage as a unit: a loss of $4\,\%$ does not mean $4\,\text{MWh}$ but four hundredths of the sent energy.
+A third mistake is to subtract the loss percentage as if it were an amount of energy: a loss of $4\,\%$ does not mean $4\,\text{MWh}$ but four hundredths of the sent energy.
 
 ## Summary
 
 - Electrical energy is transferred in the electricity grid, long distances at high voltage, because then the current is small and the loss caused by heating of the wires is small. Transformers raise and lower the voltage.
-- Thermal energy is transferred in the district heating network as hot water in insulated pipes. In transmission loss, electrical energy is converted into internal energy in the wires, and energy passes from the hot water through the pipes; in both, the energy is transferred as heat to the surroundings. In Finland the losses were about $4\,\%$ in the electricity grid and about $9\,\%$ in the district heating network (Finnish Energy, 2024).
+- Thermal energy is transferred in the district heating network as hot water in insulated pipes. In transmission loss, electrical energy is converted into heat in the wires, and energy passes from the hot water through the pipes; in both, the energy is transferred as heat to the surroundings. In Finland the losses were about $4\,\%$ in the electricity grid and about $9\,\%$ in the district heating network (Finnish Energy, 2024).
 - Transmission loss $E_\text{loss} = E_\text{sent} - E_\text{arrived}$ and efficiency of the transfer $\eta = E_\text{arrived} : E_\text{sent}$. The loss percentage is taken of the sent energy.
 - Stores (battery, pumped-storage plant, heat store) transfer energy in time, but in them too some of the energy turns into heat.

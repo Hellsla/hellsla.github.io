@@ -158,20 +158,20 @@
       "stage": "tutki",
       "type": "choice",
       "title": "Predict: a magnet in a copper tube",
-      "prompt": "A neodymium magnet is dropped into a vertical copper tube $1.00\\,\\text{m}$ long. The magnet does not stick to copper. What happens? And what if the wall of the tube has a lengthwise slit?",
+      "prompt": "A neodymium magnet is dropped into a vertical copper tube $1.00\\,\\text{m}$ long. The magnet does not stick to copper. What happens?",
       "choices": [
         {
           "text": "The magnet falls almost freely, as in a plastic tube, because it does not stick to copper and copper is not magnetic.",
           "feedback": "Magnetic attraction is not the cause, but copper conducts electricity. The falling magnet changes the flux through the wall of the tube, so a voltage and eddy currents are induced in the wall. By Lenz's law the field of the currents opposes the change in flux and brakes the magnet. Review the chapter *Lenz's law and eddy currents*."
         },
         {
-          "text": "The magnet slows down because eddy currents brake it; the slit cuts the path of the currents, so the braking in the slit tube is much smaller.",
+          "text": "The magnet falls much more slowly than in a plastic tube because eddy currents brake it.",
           "correct": true,
-          "feedback": "Correct. The changing flux induces eddy currents in the wall, and by Lenz's law their field opposes the change, that is, brakes the magnet. The slit stops the current from circulating around the tube, so the braking in the slit tube stays small. The data that follow show how much."
+          "feedback": "Correct. The changing flux induces eddy currents in the wall, and by Lenz's law their field opposes the change, that is, brakes the magnet. The data that follow show how much."
         },
         {
-          "text": "The magnet slows down equally in the slit tube and the whole tube, because the slit is only a narrow strip of the wall.",
-          "feedback": "The eddy current circulates around the whole tube, and even a narrow slit cuts its path. The current can no longer circulate and the braking based on it weakens a lot. Review the chapter *Lenz's law and eddy currents*."
+          "text": "The magnet stops in the tube because the eddy currents cancel its weight.",
+          "feedback": "The flux of a magnet at rest does not change in the wall, so no eddy currents are induced and nothing brakes it. The magnet therefore cannot stop in the tube."
         }
       ]
     },
@@ -179,10 +179,10 @@
       "id": "aineisto",
       "stage": "tutki",
       "type": "interpret",
-      "title": "A magnet in four tubes",
+      "title": "A magnet in three tubes",
       "source": "example",
       "source_note": "Invented example: the time for the plastic tube is calculated from free fall, and the times for the metal tubes are of the order of magnitude of school experiments.",
-      "text": "In a physics lesson the same $12.0\\,\\text{g}$ neodymium magnet was dropped into four vertical tubes $1.00\\,\\text{m}$ long. The tubes have the same diameter, and the magnet does not stick to any of them. The fall time was read from a slow-motion phone video.\n\n| Tube | $t\\ (\\text{s})$ |\n|---|---|\n| plastic | $0.46$ |\n| aluminium | $3.4$ |\n| copper | $6.3$ |\n| copper with a lengthwise slit | $0.62$ |\n\nFirst think about why the metal tubes slow the magnet down although it does not stick to them, and why the slit changes the result. Answer below with the number for the copper tube. The model answer compares all the tubes.",
+      "text": "In a physics lesson the same $12.0\\,\\text{g}$ neodymium magnet was dropped into three vertical tubes $1.00\\,\\text{m}$ long. The tubes have the same diameter, and the magnet does not stick to any of them. The fall time was read from a slow-motion phone video.\n\n| Tube | $t\\ (\\text{s})$ |\n|---|---|\n| plastic | $0.46$ |\n| aluminium | $3.4$ |\n| copper | $6.3$ |\n\nFirst think about why the metal tubes slow the magnet down although it does not stick to them. Answer below with the number for the copper tube. The model answer compares all the tubes.",
       "question": {
         "type": "numeric",
         "prompt": "At what rate does the potential energy of the magnet turn into internal energy of the copper tube? Answer in milliwatts.",
@@ -208,7 +208,7 @@
             "feedback": "This is the power in watts. Answer in milliwatts: $1\\,\\text{W} = 1000\\,\\text{mW}$."
           }
         ],
-        "solution": "**Given:** mass of the magnet $m = 12.0\\,\\text{g}$, length of the tube $h = 1.00\\,\\text{m}$, fall time in the copper tube $t = 6.3\\,\\text{s}$, $g = 9.81\\,\\text{m/s}^2$; assumption: the braking force grows with speed, so the speed settles at an almost constant value for the whole distance\n\n**Find:** the power $P$ at which potential energy turns into internal energy of the copper tube, in $\\text{mW}$\n\n**Principle:** The falling magnet changes the magnetic flux through the tube, so eddy currents are induced in the metal tube. By Lenz's law their field opposes the change and brakes the magnet, and the currents heat the tube (chapter *Lenz's law and eddy currents*). The braking force grows with speed, so in a long tube the speed settles at an almost constant value. Then by Newton's first law the braking force is equal to the weight, and the kinetic energy does not change: the whole decrease in potential energy turns into internal energy. Power is force times speed.\n\n**Formula:** $v = \\dfrac{h}{t}$, $F = mg$ and $P = Fv = \\dfrac{mgh}{t}$\n\n**Conversions:** $12.0\\,\\text{g} = 12.0 \\cdot 0.001\\,\\text{kg} = 0.0120\\,\\text{kg}$ and finally $1\\,\\text{W} = 1000\\,\\text{mW}$\n\n**Substitution:** $v = \\dfrac{1.00\\,\\text{m}}{6.3\\,\\text{s}} = 0.159\\,\\text{m/s}$, so $P = 0.0120\\,\\text{kg} \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 0.159\\,\\tfrac{\\text{m}}{\\text{s}} = 0.01869\\,\\text{W} = 18.69\\,\\text{mW}$\n\n**Answer:** $P \\approx 19\\,\\text{mW}$, two significant figures like the fall time $6.3\\,\\text{s}$.\n\n**Reasonableness:** The plastic tube does not brake: the free-fall time is $\\sqrt{\\tfrac{2h}{g}} = \\sqrt{\\tfrac{2 \\cdot 1.00\\,\\text{m}}{9.81\\,\\text{m/s}^2}} \\approx 0.45\\,\\text{s}$, the same as the measured $0.46\\,\\text{s}$.\n\nThe resistivity of copper is smaller than that of aluminium, so the eddy currents and the braking are stronger. In the aluminium tube the power is $\\tfrac{0.0120\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot 1.00\\,\\text{m}}{3.4\\,\\text{s}} \\approx 35\\,\\text{mW}$, larger, because the same energy is converted in a shorter time.\n\nThe slit cuts the path of the currents circling the tube, so the braking stays small. At the end of the copper tube the kinetic energy is only $\\tfrac12 \\cdot 0.0120\\,\\text{kg} \\cdot (0.159\\,\\text{m/s})^2 \\approx 0.15\\,\\text{mJ}$, while $118\\,\\text{mJ}$ of potential energy was released."
+        "solution": "**Given:** mass of the magnet $m = 12.0\\,\\text{g}$, length of the tube $h = 1.00\\,\\text{m}$, fall time in the copper tube $t = 6.3\\,\\text{s}$, $g = 9.81\\,\\text{m/s}^2$; assumption: the braking force grows with speed, so the speed settles at an almost constant value for the whole distance\n\n**Find:** the power $P$ at which potential energy turns into internal energy of the copper tube, in $\\text{mW}$\n\n**Principle:** The falling magnet changes the magnetic flux through the tube, so eddy currents are induced in the metal tube. By Lenz's law their field opposes the change and brakes the magnet, and the currents heat the tube (chapter *Lenz's law and eddy currents*). The braking force grows with speed, so in a long tube the speed settles at an almost constant value. Then by Newton's first law the braking force is equal to the weight, and the kinetic energy does not change: the whole decrease in potential energy turns into internal energy. Power is force times speed.\n\n**Formula:** $v = \\dfrac{h}{t}$, $F = mg$ and $P = Fv = \\dfrac{mgh}{t}$\n\n**Conversions:** $12.0\\,\\text{g} = 12.0 \\cdot 0.001\\,\\text{kg} = 0.0120\\,\\text{kg}$ and finally $1\\,\\text{W} = 1000\\,\\text{mW}$\n\n**Substitution:** $v = \\dfrac{1.00\\,\\text{m}}{6.3\\,\\text{s}} = 0.159\\,\\text{m/s}$, so $P = 0.0120\\,\\text{kg} \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 0.159\\,\\tfrac{\\text{m}}{\\text{s}} = 0.01869\\,\\text{W} = 18.69\\,\\text{mW}$\n\n**Answer:** $P \\approx 19\\,\\text{mW}$, two significant figures like the fall time $6.3\\,\\text{s}$.\n\n**Reasonableness:** The plastic tube does not brake: the free-fall time is $\\sqrt{\\tfrac{2h}{g}} = \\sqrt{\\tfrac{2 \\cdot 1.00\\,\\text{m}}{9.81\\,\\text{m/s}^2}} \\approx 0.45\\,\\text{s}$, the same as the measured $0.46\\,\\text{s}$.\n\nThe resistivity of copper is smaller than that of aluminium, so the eddy currents and the braking are stronger. In the aluminium tube the power is $\\tfrac{0.0120\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot 1.00\\,\\text{m}}{3.4\\,\\text{s}} \\approx 35\\,\\text{mW}$, larger, because the same energy is converted in a shorter time.\n\nAt the end of the copper tube the kinetic energy is only $\\tfrac12 \\cdot 0.0120\\,\\text{kg} \\cdot (0.159\\,\\text{m/s})^2 \\approx 0.15\\,\\text{mJ}$, while $118\\,\\text{mJ}$ of potential energy was released."
       }
     },
     {

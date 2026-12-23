@@ -210,7 +210,7 @@ $$. The energy of wind power grew to about $20.0 : 1.5 \approx 13$ times, so a g
 
 ## fy2-6-L2-06
 **Given:** farms A $30\,\text{MW}$, $84\,\text{GWh}$; B $60\,\text{MW}$, $150\,\text{GWh}$; C $12\,\text{MW}$, $35\,\text{GWh}$; year $8760\,\text{h}$
-**Find:** the share of the average power of the rated power for each farm, and whether the student's claim is correct
+**Find:** the average power as a share of the rated power for each farm, and whether the student's claim is correct
 **Principle:** The average power is the annual energy divided by the number of hours in a year, $P_\text{avg} = E : t$. Its share of the rated power tells how well the rated power is used. The annual energy also depends on the size of the rated power, so the greatest annual energy does not tell the share.
 **Formula:** $E = P_\text{avg}\, t$, so $P_\text{avg} = \dfrac{E}{t}$, and $o = \dfrac{P_\text{avg}}{P_\text{rated}}$
 **Conversions:** $E_\text{A} = 84\,\text{GWh} = 84\,000\,\text{MWh}$, $E_\text{B} = 150\,000\,\text{MWh}$ and $E_\text{C} = 35\,000\,\text{MWh}$.
