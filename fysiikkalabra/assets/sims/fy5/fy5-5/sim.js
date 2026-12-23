@@ -112,11 +112,10 @@ new p5((p) => {
     lab('$m_2$', x2 + R2 + 6 * U, cy + fh * 0.35, 'l', fh, [255, 255, 255]);
     // forces: from above each centre, towards the other body, the same scale
     const LF1 = M.F1 / uF * BAR, LF2 = M.F2 / uF * BAR;
-    guide(x1, cy - R1, L.yF1); guide(x2, cy - R2, L.yF2);
-    arrow(x1, L.yF1, x1 + LF1, L.yF1, RED, 3.2 * U, 12 * U);
-    arrow(x2, L.yF2, x2 - LF2, L.yF2, RED, 3.2 * U, 12 * U);
-    lab('$\\overline{F}_1$', x1 - 8 * U, L.yF1 + fh * 0.35, 'r', fh, [255, 168, 168]);
-    lab('$\\overline{F}_2$', x2 + 8 * U, L.yF2 + fh * 0.35, 'l', fh, [255, 168, 168]);
+    arrow(x1, cy - 5 * U, x1 + LF1, cy - 5 * U, RED, 3.2 * U, 12 * U);                   // a force starts in the body (teacher B 815)
+    arrow(x2, cy + 5 * U, x2 - LF2, cy + 5 * U, RED, 3.2 * U, 12 * U);
+    lab('$\\overline{F}_1$', x1 - 2 * U, cy - Math.max(R1, R2, 1.1 * fh) - 6 * U, 'r', fh, [255, 168, 168]);
+    lab('$\\overline{F}_2$', x2 + 4 * U, cy + Math.max(R1, R2, 1.1 * fh) + fh * 0.9, 'l', fh, [255, 168, 168]);
     // accelerations: from below each centre, towards the other body, the same scale
     const LA1 = M.a1 / uA * BAR, LA2 = M.a2 / uA * BAR;
     guide(x1, cy + R1, L.yA1); guide(x2, cy + R2, L.yA2);

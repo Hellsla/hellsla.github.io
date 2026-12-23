@@ -168,7 +168,7 @@ def rakenteet():
         f.circle(c[0] + rr * math.cos(a), c[1] + rr * math.sin(a), 3, MUTED)
     for c in ((262, 118), (330, 182)):
         for a in (0.4, 2.2, 4.0, 5.6):
-            f.arrow(c[0] + 62 * math.cos(a), c[1] + 62 * math.sin(a), c[0] + 40 * math.cos(a), c[1] + 40 * math.sin(a), FORCE, 2.5, 10)
+            f.arrow(c[0] + 62 * math.cos(a), c[1] + 62 * math.sin(a), c[0] + 40 * math.cos(a), c[1] + 40 * math.sin(a), INK, 2.5, 10)
     f.add(f'<ellipse cx="500" cy="150" rx="86" ry="22" fill="{HEAT_LIGHT}" fill-opacity="0.45" stroke="{HEAT}" stroke-width="1.5"/>')
     f.defs_add(f'<radialGradient id="fy55-star" cx="0.45" cy="0.45" r="0.6"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="{HEAT}"/></radialGradient>')
     f.circle(500, 150, 26, "url(#fy55-star)")
@@ -196,8 +196,8 @@ def _pick_pair(fid, label, ln):
     f.arrow(309, 130, 239, 130, FORCE, 4.5, 16)
     f.tex(274, 156, r"\overline{F}_1", "middle", FORCE)
     if ln:
-        f.arrow(147, 90, 147 + ln, 90, FORCE, 4.5, 16)
-        f.tex(147 + ln / 2, 62, r"\overline{F}_2", "middle", FORCE)
+        f.arrow(139, 90, 139 + ln, 90, FORCE, 4.5, 16)
+        f.tex(139 + ln / 2, 62, r"\overline{F}_2", "middle", FORCE)
     return f.svg()
 
 
