@@ -1,0 +1,167 @@
+{
+  "id": "fy8-15",
+  "title": "Standardimalli: perushiukkaset",
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · luku 15", "fig": "kalvo/title",
+     "keys": ["**Kvarkit** ja **leptonit**", "Neljä **perusvuorovaikutusta**", "Mitkä reaktiot ovat mahdollisia?"],
+     "notes": "Kuvassa on hiukkasilmaisimen pääty: keskellä kaksi protonia on törmännyt. Kysy, mistä aine koostuu, kun se pilkotaan niin pieniin osiin kuin osataan."},
+
+    {"type": "pohdi", "id": "arvoitus", "title": "Miksi neutroni hajoaa mutta protoni ei?", "cols": "c46",
+     "left": [
+       {"p": "Ytimestä irrotettu **vapaa neutroni** muuttuu keskimäärin noin $15\\,\\text{min}$ kuluttua protoniksi, elektroniksi ja antineutriinoksi.", "f": false},
+       {"p": "**Protonin** hajoamista ei ole havaittu koskaan.", "f": false},
+       {"p": "Molemmat koostuvat kolmesta kvarkista. Mikä tekee eron?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/np", "f": false}],
+     "notes": "Kerää arvaukset taululle. Vastausta ei anneta vielä: siihen palataan kalvolla 12."},
+
+    {"type": "muistiinpano", "id": "perushiukkaset", "title": "Perushiukkaset ja standardimalli", "cols": "c46",
+     "left": [
+       {"p": "**Perushiukkaset** eli alkeishiukkaset: hiukkasia, joiden ei tiedetä koostuvan pienemmistä osista, esimerkiksi elektroni ja kvarkit."},
+       {"p": "Kokeiden mukaan ne ovat pienempiä kuin noin $10^{-18}\\,\\text{m}$."},
+       {"p": "**Standardimalli** on teoria siitä, mitä perushiukkasia on ja miten ne vuorovaikuttavat."},
+       {"p": "Protoni ja neutroni **eivät** ole alkeishiukkasia: kummassakin on kolme kvarkkia."}
+     ],
+     "right": [{"fig": "kalvo/scales", "f": false}],
+     "notes": "Atomi, ydin, protoni: jokainen on edellisen suurennos."},
+
+    {"type": "ennusta", "id": "varaukset", "title": "Mitkä ovat kvarkkien varaukset?", "cols": "c64",
+     "left": [
+       {"p": "Protoni $uud$: varaus $+e$. Neutroni $udd$: varaus $0$. Mikä vaihtoehto sopii **molempiin**?", "f": false},
+       {"list": ["**A:** $u$: $+e$ ja $d$: $0$", "**B:** $u$: $+e$ ja $d$: $-e$", "**C:** $u$: $+\\tfrac{2}{3}e$ ja $d$: $-\\tfrac{1}{3}e$", "**D:** $u$ ja $d$: $+\\tfrac{1}{3}e$"], "f": false},
+       {"p": "**C.** Protoni: $\\left(\\tfrac{2}{3} + \\tfrac{2}{3} - \\tfrac{1}{3}\\right)e = +e$"},
+       {"p": "Neutroni: $\\left(\\tfrac{2}{3} - \\tfrac{1}{3} - \\tfrac{1}{3}\\right)e = 0$"}
+     ],
+     "right": [{"fig": "kalvo/charges", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kaikki vaihtoehdot antavat protonille $+e$, mutta vain C antaa neutronille $0$."},
+
+    {"type": "tilanne", "id": "taulukko", "title": "Kvarkit ja leptonit", "cols": "c46",
+     "left": [
+       {"p": "Aineen perushiukkaset: kuusi **kvarkkia** ja kuusi **leptonia**."},
+       {"p": "Kolme **sukupolvea**: I, II ja III. Toisen ja kolmannen sukupolven hiukkaset ovat raskaampia."},
+       {"p": "Tavallinen aine: $u$, $d$ ja $e^-$."},
+       {"p": "Leptonit eivät koostu kvarkeista, eikä vahva vuorovaikutus vaikuta niihin."}
+     ],
+     "right": [{"fig": "fy8-15/taulukko", "crop": "0 0 600 378", "f": false}],
+     "notes": "Myonin massa on noin $207$ kertaa elektronin massa. Raskaat kvarkit ja varatut leptonit hajoavat nopeasti kevyemmiksi, joten niitä syntyy vain suurienergisissä törmäyksissä."},
+
+    {"type": "tilanne", "id": "hadronit", "title": "Hadronit koostuvat kvarkeista", "cols": "c46",
+     "left": [
+       {"p": "**Baryoni:** kolme kvarkkia, esimerkiksi protoni $uud$ ja neutroni $udd$."},
+       {"p": "**Mesoni:** kvarkki ja antikvarkki, esimerkiksi pioni $\\pi^+ = u\\bar{d}$."},
+       {"p": "Hadronin varaus on kvarkkien varausten summa."},
+       {"p": "**Vapaata kvarkkia** ei ole havaittu: irti repimiseen kuluva energia synnyttää uusia hadroneja."}
+     ],
+     "right": [{"fig": "kalvo/hadrons", "f": false}]},
+
+    {"type": "tilanne", "id": "antihiukkaset", "title": "Antihiukkaset ja annihilaatio", "cols": "c46",
+     "left": [
+       {"p": "**Antihiukkanen:** sama massa, vastakkainen varaus (esimerkiksi positroni $e^+$)."},
+       {"p": "Kun elektroni ja positroni ovat **lähes levossa** ja annihiloituvat, syntyy kaksi vastakkaisiin suuntiin lähtevää fotonia, kumpikin ${n:annih-keV:3}\\,\\text{keV}$."},
+       {"p": "**Parinmuodostus:** fotoni voi ytimen lähellä muuttua pariksi $e^-$ ja $e^+$ vain, jos $hf \\ge {n:pair-MeV:4}\\,\\text{MeV}$."}
+     ],
+     "right": [{"fig": "kalvo/annihilation", "f": false}],
+     "notes": "Antihiukkasen massa ja energia ovat positiiviset. Myös baryoni- ja leptoniluku ovat vastakkaiset. Sovellus: PET-kuvaus."},
+
+    {"type": "tilanne", "id": "vuorovaikutukset", "title": "Neljä perusvuorovaikutusta", "cols": "c64",
+     "left": [
+       {"p": "**Vahva:** gluoni $g$ (kvarkit)", "f": "a"},
+       {"p": "**Sähkömagneettinen:** fotoni $\\gamma$ (varatut hiukkaset)", "f": "b"},
+       {"p": "**Heikko:** $W^+$, $W^-$ ja $Z^0$ (kvarkit ja leptonit)", "f": "c"},
+       {"p": "**Gravitaatio:** gravitoni, hypoteettinen (kaikki). Ei kuulu standardimalliin.", "f": "d"},
+       {"p": "Vuorovaikutus välittyy, kun hiukkaset lähettävät ja absorboivat **välittäjähiukkasia**."}
+     ],
+     "right": [{"fig": "fy8-15/valittaja", "crop": "0 5 540 320", "f": false}, {"p": "Kun kaksi elektronia hylkii toisiaan, ne vaihtavat fotoneja.", "f": false}],
+     "notes": "Kantama: sähkömagneettinen ja gravitaatio rajaton, vahva noin $10^{-15}\\,\\text{m}$, heikko noin $10^{-18}\\,\\text{m}$. Kysy: kahden protonin sähköinen hylkiminen on noin $10^{36}$ kertaa gravitaatiota suurempi, miksi planeettoja silti hallitsee gravitaatio? Vastaus: suuret kappaleet ovat lähes neutraaleja, mutta massat summautuvat."},
+
+    {"type": "muistiinpano", "id": "sailymislait", "title": "Säilymislait hiukkasreaktioissa", "cols": "c46",
+     "left": [
+       {"p": "**Varaus** $q$ (yksikkönä $e$) säilyy kaikissa tunnetuissa ilmiöissä."},
+       {"p": "Tavanomaisissa hiukkasreaktioissa säilyvät myös **baryoniluku** $B$ ja **leptoniluku** $L$."},
+       {"math": "B = \\frac{n_\\text{q} - n_{\\bar{\\text{q}}}}{3}", "main": true},
+       {"p": "$n_\\text{q}$, $n_{\\bar{\\text{q}}}$: kvarkkien ja antikvarkkien määrä."},
+       {"p": "$L$: leptoni $+1$, antileptoni $-1$, muut $0$."}
+     ],
+     "right": [{"fig": "kalvo/qbl", "f": false}],
+     "notes": "$B$ ja kokonaisleptoniluku ovat kokeissa erittäin hyvin toteutuvia sääntöjä, eivät ehdottomia luonnonlakeja kuten varauksen säilyminen."},
+
+    {"type": "pohdi", "id": "reaktiot", "title": "Mikä reaktio on mahdollinen?", "cols": "c46",
+     "left": [
+       {"p": "Laske $q$, $B$ ja $L$ kummallakin puolella.", "f": false},
+       {"math": "\\text{1)}\\ \\ n \\to p + e^-", "f": false},
+       {"math": "\\text{2)}\\ \\ p + p \\to p + p + \\pi^0", "f": false},
+       {"math": "\\text{3)}\\ \\ p + p \\to p + p + n", "f": false},
+       {"p": "**1)** Ei: $L$ muuttuu $0 \\to 1$."},
+       {"p": "**2)** Kyllä, jos törmäyksen energia riittää: $q$, $B$ ja $L$ säilyvät. Reaktio on havaittu."},
+       {"p": "**3)** Ei: $B$ muuttuu $2 \\to 3$."}
+     ],
+     "right": [{"fig": "kalvo/qbl", "f": false}],
+     "notes": "Parityö. Huomaa: säilymislait ovat välttämättömiä ehtoja, eivät yksin riittäviä. Seuraavan kalvon ehto $Q > 0$ koskee yhden hiukkasen hajoamista, ei törmäystä."},
+
+    {"type": "muistiinpano", "id": "hajoaminen", "title": "Milloin hiukkanen voi hajota?", "cols": "c46",
+     "left": [
+       {"p": "Itsestään vain **kevyemmiksi** hiukkasiksi:"},
+       {"math": "Q = (m_\\text{alku} - m_\\text{loppu})\\,c^2 > 0", "main": true, "f": "q"},
+       {"symbols": [["$Q$", "vapautuva energia"], ["$m_\\text{alku}$", "hajoavan hiukkasen massa"], ["$m_\\text{loppu}$", "syntyvien massojen summa"]], "f": "q"},
+       {"p": "Lisäksi $q$, $B$ ja $L$ säilyvät. Ehdot ovat **välttämättömiä**, eivät aina riittäviä."}
+     ],
+     "right": [{"fig": "kalvo/mass-bars", "f": false}],
+     "notes": "Kun massat ovat yksikössä $\\text{MeV}/c^2$, $c^2$ supistuu ja $Q$ saadaan suoraan megaelektronivoltteina."},
+
+    {"type": "pohdi", "id": "protoni", "title": "Miksi protoni ei hajoa?", "cols": "c46",
+     "left": [
+       {"p": "Palaa alun kysymykseen: käytä baryonilukua ja massoja.", "f": false},
+       {"p": "**Neutroni** on protonia raskaampi: se voi hajota protoniksi.", "f": "n"},
+       {"p": "Standardimallin tavallisissa matalaenergiaisissa reaktioissa $B$ säilyy, ja **protoni on kevyin baryoni**.", "f": "p"},
+       {"p": "Vapaan protonin hajoamista ei ole havaittu. Jotkin standardimallia laajentavat teoriat voisivat sallia sen."}
+     ],
+     "right": [{"fig": "kalvo/proton-mass", "f": false}],
+     "notes": "Kokeet: hajoamiselle $p \\to e^+ + \\pi^0$ eliniän alaraja on yli $10^{34}$ vuotta."},
+
+    {"type": "esimerkki", "id": "esim", "title": "Vapaan neutronin hajoaminen", "cols": "c64",
+     "left": [
+       {"p": "Vapaa neutroni hajoaa: $n \\to p + e^- + \\bar{\\nu}_e$.", "f": false},
+       {"p": "$m_n = 939{,}565\\,\\tfrac{\\text{MeV}}{c^2}$, $m_p = 938{,}272\\,\\tfrac{\\text{MeV}}{c^2}$", "f": false},
+       {"p": "$m_e = 0{,}511\\,\\tfrac{\\text{MeV}}{c^2}$", "f": false},
+       {"p": "Antineutriinon massa on alle $1\\,\\tfrac{\\text{eV}}{c^2}$, joten sitä ei oteta huomioon.", "f": false},
+       {"p": "**a)** Näytä, että $q$, $B$ ja $L$ säilyvät.", "f": false},
+       {"p": "**b)** Kuinka paljon energiaa vapautuu?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/decay", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: neutronin hajoaminen", "cols": "c64",
+     "left": [
+       {"h": "a) Summat ennen ja jälkeen"},
+       {"math": "q:\\ \\ 0 = (+1) + (-1) + 0"},
+       {"math": "B:\\ \\ 1 = 1 + 0 + 0"},
+       {"math": "L:\\ \\ 0 = 0 + 1 + (-1)"},
+       {"h": "b) Massojen erotus vapautuu energiana"},
+       {"math": "Q = (m_n - m_p - m_e)\\,c^2", "main": true},
+       {"math": "Q = (939{,}565 - 938{,}272 - 0{,}511)\\,\\text{MeV}", "f": "q2"},
+       {"math": "Q = {n:esim-Q:3}\\,\\text{MeV}", "f": "q2"},
+       {"answer": "Kaikki kolme säilyvät, ja $Q = {n:esim-Q:3}\\,\\text{MeV}$. Energia siirtyy syntyvien hiukkasten liike-energiaksi."}
+     ],
+     "right": [{"fig": "kalvo/decay", "f": false}],
+     "notes": "Järkevyys: neutroni on ${n:esim-diff:4}\\,\\text{MeV}/c^2$ protonia raskaampi, ja elektronin massa on jo vähennetty. Ilman antineutriinoa $L$ olisi lopussa $1$."},
+
+    {"type": "tilanne", "id": "beeta", "title": "Beetahajoaminen kvarkkitasolla", "cols": "c46",
+     "left": [
+       {"p": "Yksi neutronin $d$-kvarkki muuttuu $u$-kvarkiksi: $udd \\to uud$."},
+       {"math": "d \\to u + W^-"},
+       {"math": "W^- \\to e^- + \\bar{\\nu}_e"},
+       {"p": "Muutoksen aiheuttaa **heikko vuorovaikutus**."}
+     ],
+     "right": [{"fig": "fy8-15/beeta", "crop": "10 15 550 325", "f": false}],
+     "notes": "$W^-$ on hyvin raskas, noin $80\\,\\text{GeV}/c^2$, eikä ehdi kulkea mitattavaa matkaa. Beeta plus: ytimen protonin $u$ muuttuu $d$:ksi $W^+$:n välityksellä, ja syntyy positroni ja neutriino. Vapaa protoni ei voi muuttua näin, koska neutroni on raskaampi; ytimessä energia saadaan ytimen massaerosta. $W^-$ on vain hyvin lyhytikäinen välivaihe, ei lopputuote: massaehto koskee alku- ja lopputilaa."},
+
+    {"type": "pohdi", "id": "massa", "title": "Mistä protonin massa tulee?", "cols": "c46",
+     "left": [
+       {"p": "Onko protonin massa sen kolmen kvarkin massojen summa?", "f": false},
+       {"p": "**Ei.** Kvarkkien massat ovat vain noin ${n:quark-share:1}\\,\\%$ protonin massasta.", "f": "bar"},
+       {"p": "Loppu on kvarkkeja sitovan vahvan vuorovaikutuksen energiaa: $m = \\tfrac{E}{c^2}$."},
+       {"p": "Kvarkit saavat oman massansa vuorovaikutuksesta **Higgsin kentän** kanssa. Higgsin bosoni löydettiin CERNissä vuonna 2012."}
+     ],
+     "right": [{"fig": "kalvo/proton-share", "f": false}],
+     "notes": "Higgsin kenttä antaa massan myös varatuille leptoneille sekä $W$- ja $Z$-bosoneille; fotoni ja gluoni ovat massattomia. LHC on $27\\,\\text{km}$ pitkä rengas, ja Suomi on ollut CERNin jäsen vuodesta 1991."}
+  ]
+}

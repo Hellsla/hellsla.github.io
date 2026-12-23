@@ -1,0 +1,395 @@
+{
+ "title": "Vetyatomin energiatasot ja Bohrin malli",
+ "calc": {
+  "k3": "-13.6/9",
+  "k2": "-13.6/4",
+  "dE": "13.6/4-13.6/9",
+  "J": "(13.6/4-13.6/9)*1.602e-19",
+  "hc": "6.626e-34*2.998e8",
+  "lam": "6.626e-34*2.998e8/((13.6/4-13.6/9)*1.602e-19)*1e9"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY8 · luku 3",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Energiatasot** $E_n$",
+    "Siirtymän **fotoni**",
+    "**Bohrin malli**"
+   ],
+   "notes": "Paljasta yksi kerrallaan: elektroni siirtyy, fotoni lähtee, fotonin energia $hf$."
+  },
+  {
+   "type": "tilanne",
+   "id": "ilmio",
+   "title": "Vetylampun valo hilan läpi",
+   "cols": "",
+   "left": [
+    {
+     "img": "pics/fy8/hydrogen-discharge-tube.webp",
+     "alt": "Pitkä lasiputki mustalla pohjalla; putken kapea keskiosa hehkuu vaaleanpunaisena.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lines",
+     "f": "s"
+    },
+    {
+     "p": "Sateenkaaren sijaan näkyy selvästi vain **neljä kapeaa viivaa**. Miksi juuri nämä?",
+     "f": "s"
+    }
+   ],
+   "notes": "Näytä putki ja hila, jos ne ovat käytössä. Kerää ensin arvauksia; kysymykseen palataan lopussa."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Lähtötaso nousee. Mitä aallonpituudelle käy?",
+   "left": [
+    {
+     "p": "Elektroni putoaa tasolle $n = 2$ tasoilta $n = 3$, $4$, $5$ ja $6$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy8-3/opt-nousee"
+      },
+      {
+       "fig": "fy8-3/opt-loivenee",
+       "right": true
+      },
+      {
+       "fig": "fy8-3/opt-tasaisesti"
+      },
+      {
+       "fig": "fy8-3/opt-vaakasuora"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** aallonpituus lyhenee, ja viivat tulevat yhä lähemmäs toisiaan."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee. Paljasta vasta simulaation jälkeen tai palaa tähän."
+  },
+  {
+   "type": "kokeile",
+   "id": "balmer",
+   "title": "Muuta vain lähtötasoa, alempi taso 2",
+   "poster": "fy8-3/levels",
+   "notes": "Emissio, $n_\\text{a} = 2$. Paina Siirtymä tasoilta $3$–$6$ ja kirjaa $hf$ ja $\\lambda$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tasot",
+   "title": "Energiatasot",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vetyatomin energia voi saada vain tiettyjä arvoja, **energiatasoja**:",
+     "f": false
+    },
+    {
+     "math": "E_n = -\\frac{13{,}6\\,\\text{eV}}{n^2}, \\quad n = 1, 2, 3, \\ldots",
+     "key": true
+    },
+    {
+     "p": "**Perustila** on $n = 1$, **viritystilat** ovat $n = 2, 3, \\ldots$"
+    },
+    {
+     "p": "**Ionisaatioenergia** perustilasta on $13{,}6\\,\\text{eV}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/levels",
+     "f": false
+    }
+   ],
+   "notes": "Nolla = elektroni levossa kaukana protonista. Siksi sidotun elektronin energia on negatiivinen."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "fotoni",
+   "title": "Siirtymän fotoni",
+   "cols": "",
+   "left": [
+    {
+     "p": "Kun elektroni siirtyy alemmalle tasolle, **tasojen erotus** lähtee yhtenä fotonina.",
+     "f": false
+    },
+    {
+     "math": "hf = E_\\text{y} - E_\\text{a}",
+     "key": true
+    },
+    {
+     "math": "\\lambda = \\frac{hc}{E_\\text{y} - E_\\text{a}}"
+    },
+    {
+     "p": "$hc \\approx 1240\\,\\text{eV nm}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/emit",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Siirtymä $4 \\to 2$: onko fotonin energia $0{,}85\\,\\text{eV}$?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Opiskelija laskee: $E_4 = -0{,}85\\,\\text{eV}$, joten $\\lambda = \\dfrac{hc}{0{,}85\\,\\text{eV}} \\approx 1460\\,\\text{nm}$. Missä on virhe?",
+     "f": false
+    },
+    {
+     "p": "Fotoni ei kanna tason energiaa vaan **tasojen erotuksen** $E_4 - E_2 = 2{,}55\\,\\text{eV}$.",
+     "f": "ans"
+    },
+    {
+     "p": "Silloin $\\lambda = 486\\,\\text{nm}$, syaani viiva.",
+     "f": "ans"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mistake",
+     "f": false
+    }
+   ],
+   "notes": "Parit keskustelevat ensin."
+  },
+  {
+   "type": "tilanne",
+   "id": "sarjat",
+   "title": "Sama alempi taso, sama sarja",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/series",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Lyman**, tasolle $1$: ultravioletti",
+     "f": "l"
+    },
+    {
+     "p": "**Balmer**, tasolle $2$: näkyvä ja lähi-UV",
+     "f": "b"
+    },
+    {
+     "p": "**Paschen**, tasolle $3$: infrapuna",
+     "f": "p"
+    }
+   ],
+   "notes": "Kysy ennen paljastusta: missä sarjassa energiaerot ovat suurimmat? Kuvassa tasojen $1$ ja $2$ väli on lyhennetty: todellinen ero on $10{,}2\\,\\text{eV}$."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Vetylampun punainen viiva",
+   "cols": "",
+   "left": [
+    {
+     "p": "Vetylampun punainen viiva syntyy, kun elektroni siirtyy tasolta $n = 3$ tasolle $n = 2$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri on syntyvän fotonin energia?",
+     "f": false
+    },
+    {
+     "p": "**b)** Mikä on fotonin aallonpituus?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/red",
+     "f": false
+    }
+   ],
+   "notes": "$h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$."
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: punainen viiva",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Energia säilyy: fotoni saa tasojen erotuksen"
+    },
+    {
+     "math": "hf = E_3 - E_2 = -\\frac{13{,}6\\,\\text{eV}}{9} + \\frac{13{,}6\\,\\text{eV}}{4} \\approx {n:dE:3}\\,\\text{eV}"
+    },
+    {
+     "h": "b) Fotonin energia on $\\frac{hc}{\\lambda}$"
+    },
+    {
+     "math": "\\lambda = \\frac{hc}{E_3 - E_2}",
+     "key": true
+    },
+    {
+     "math": "\\lambda = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2{,}998 \\cdot 10^{8}\\,\\text{m/s}}{{n:dE:4} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}} \\approx {n:lam:3}\\,\\text{nm}"
+    },
+    {
+     "answer": "$hf \\approx {n:dE:3}\\,\\text{eV}$ ja $\\lambda \\approx {n:lam:3}\\,\\text{nm}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/red-done",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: $656\\,\\text{nm}$ on punaista valoa, ja juuri se viiva spektrissä näkyy."
+  },
+  {
+   "type": "pohdi",
+   "id": "liian",
+   "title": "Fotoni osuu atomiin. Mitä tapahtuu?",
+   "left": [
+    {
+     "fig": "kalvo/photon-in",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Atomi on perustilassa. Virittäminen tasolle $2$ vaatii $10{,}2\\,\\text{eV}$ ja tasolle $3$ puolestaan $12{,}1\\,\\text{eV}$. Irrottaminen vaatii $13{,}6\\,\\text{eV}$.",
+     "f": false
+    },
+    {
+     "p": "Fotoni **menee ohi**: $11{,}0\\,\\text{eV}$ ei ole minkään tasoparin erotus.",
+     "f": "a"
+    }
+   ],
+   "cols": "c64",
+   "notes": "Jokainen ennustaa: tasolle $2$, tasojen väliin, ionisaatio vai ohi? Testataan seuraavaksi: paljasta vastaus vasta simulaation jälkeen."
+  },
+  {
+   "type": "kokeile",
+   "id": "absorptio",
+   "title": "Valitse absorptio: mitkä fotonit absorboituvat?",
+   "poster": "fy8-3/absorption",
+   "notes": "Absorptio, $n_\\text{a} = 1$. Lähetä $10{,}20$, $11{,}00$, $12{,}10$ ja $14{,}00\\,\\text{eV}$. Simulaatio hyväksyy $0{,}03\\,\\text{eV}$:n poikkeaman."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "absorptiosaanto",
+   "title": "Absorptio ja ionisaatio",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Atomi absorboi fotonin **vain, jos** sen energia on **täsmälleen** tasojen erotus.",
+     "f": false
+    },
+    {
+     "p": "**Poikkeus, ionisaatio:** jos $hf$ on vähintään ionisaatioenergia, elektroni voi **irrota**, ja ylimäärä jää sen liike-energiaksi."
+    },
+    {
+     "p": "Esimerkiksi perustilasta:",
+     "f": "ek"
+    },
+    {
+     "math": "E_\\text{k} = 14{,}0\\,\\text{eV} - 13{,}6\\,\\text{eV} = 0{,}4\\,\\text{eV}",
+     "f": "ek"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/absorb",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "bohr",
+   "title": "Bohrin malli, 1913",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/bohr",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Mallissa elektroni kiertää protonia vain **sallituilla radoilla** eikä säteile niillä."
+    },
+    {
+     "p": "Malli antaa vedylle **oikeat energiatasot**."
+    },
+    {
+     "p": "Malli toimii vain **yhden elektronin** atomeille, eikä elektronilla todellisuudessa ole rataa."
+    }
+   ],
+   "notes": "Radan säde kasvaa kuten $n^2$. Aaltomekaaninen malli säilyttää energiatasot ja hylkää radat. Simulaation radat ovat kaavamaisia."
+  },
+  {
+   "type": "tilanne",
+   "id": "sumu",
+   "title": "Orionin sumun punainen hehku",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy8/orion-nebula.webp",
+     "alt": "Kaasusumu avaruudessa: punertavia ja violetteja pilviä ja kirkkaita tähtiä.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Osa sumun hehkusta on vedyn punaista $656\\,\\text{nm}$:n valoa.",
+     "f": false
+    },
+    {
+     "p": "Sama siirtymä $3 \\to 2$ kuin vetylampussa.",
+     "f": "a"
+    }
+   ],
+   "notes": "Kysy ennen paljastusta: mikä siirtymä?"
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Miksi näkyy selvästi juuri neljä viivaa?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/lines",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Ne ovat siirtymät tasoilta $3$, $4$, $5$ ja $6$ tasolle $2$.",
+     "f": "a"
+    },
+    {
+     "p": "Tasolle $1$ päättyvät ovat ultraviolettia ja tasolle $3$ päättyvät infrapunaa.",
+     "f": "b"
+    },
+    {
+     "p": "Balmerin sarjan seuraavat viivat ovat himmeitä ja violetilla reunalla.",
+     "f": "c"
+    }
+   ],
+   "notes": "Jokainen kirjoittaa perustelun ennen paljastusta."
+  }
+ ]
+}

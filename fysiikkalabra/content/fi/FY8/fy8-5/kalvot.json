@@ -1,0 +1,124 @@
+{
+  "title": "Aaltomekaaninen atomimalli ja orbitaalit",
+  "calc": {"dE": "13.6/4 - 13.6/9", "dE19": "(13.6/4 - 13.6/9)*1.602", "hc25": "6.626*2.998/10"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · luku 5", "fig": "kalvo/title",
+     "keys": ["Elektronin tila on **seisova aalto**", "**Todennäköisyys** havaita elektroni", "**Orbitaalit** ja elektronikuoret"],
+     "notes": "Kuvassa on 2p-orbitaalin mittaustuloksia. Kysy, mitä yksi piste tarkoittaa, mutta älä vielä vastaa."},
+
+    {"type": "pohdi", "id": "kysymys", "title": "Mitä kemian kirjan orbitaalikuva esittää?", "cols": "c46",
+     "left": [
+       {"p": "Kemian kirjassa hiiliatomin elektronit on piirretty sinisinä pilvinä eikä ratoina.", "f": false},
+       {"p": "Bohrin mallissa elektroni kiertää ydintä ympyrärataa.", "f": false},
+       {"p": "Aaltomallissa elektronilla **ei ole rataa**. Pilvi kertoo, missä elektroni **todennäköisesti havaitaan**."}
+     ],
+     "right": [{"fig": "kalvo/hook", "crop": "25 30 560 325", "f": false}],
+     "notes": "Jokainen kirjoittaa oman arvauksensa ennen paljastusta. Kertaa: elektronit muodostavat kaksoisraossa interferenssikuvion."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "1s-elektronin etäisyys ytimestä mitataan 5000 kertaa", "box": "Ennusta",
+     "left": [
+       {"p": "Millainen on etäisyyksien jakauma?", "f": false},
+       {"options": [{"fig": "fy8-5/opt-piikki"}, {"fig": "fy8-5/opt-kumpu", "right": true}, {"fig": "fy8-5/opt-laskeva"}, {"fig": "fy8-5/opt-tasainen"}], "crop": "0 0 372 300", "f": false},
+       {"p": "**B:** etäisyydet vaihtelevat, ja yleisin niistä on noin $0{,}053\\,\\text{nm}$."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa sitten simulaation histogrammiin."},
+
+    {"type": "kokeile", "id": "raja", "title": "Osuuko aina 90 % mittauksista 90 %:n rajan sisään?", "poster": "fy8-5/cloud",
+     "notes": "Kysy otsikon ennuste ennen kuin avaat tämän kalvon. Aseta tila 1s ja raja 90 %. Sitten N = 10, muutama Uusi mittaussarja, ja sama arvolla N = 1000."},
+
+    {"type": "muistiinpano", "id": "orbitaali", "title": "Orbitaali ja todennäköisyys", "cols": "c64",
+     "left": [
+       {"p": "**Orbitaali** kuvaa elektronin kvanttitilaa eli atomin sallittua seisovaa aaltoa.", "f": false},
+       {"p": "Se määrää, millä todennäköisyydellä elektroni havaitaan eri kohdissa."},
+       {"p": "Monesta mittauksesta:", "f": "p"},
+       {"math": "P \\approx \\frac{k}{N}", "main": true, "f": "p"},
+       {"symbols": [["$k$", "alueeseen osuneiden mittausten määrä"], ["$N$", "kaikkien mittausten määrä"]], "f": "p"},
+       {"p": "Raja, esimerkiksi $90\\,\\%$, on **sovittu kynnys** eikä seinä."}
+     ],
+     "right": [{"fig": "kalvo/boundary", "f": false}],
+     "notes": "Arvio tarkentuu, kun N kasvaa. Kuva on läpivalaisu: osa harmaista pisteistä on rajan edessä tai takana."},
+
+    {"type": "kokeile", "id": "etaisyys", "title": "Kuinka kaukana elektroni havaitaan?", "poster": "fy8-5/cloud",
+     "notes": "Aseta N = 5000 ja raja 90 %. Vertaa tiloja 1s, 2s ja 2p: yleisin etäisyys ja rajan suurin etäisyys R."},
+
+    {"type": "pohdi", "id": "kuori", "title": "Pilvi on tihein ytimen kohdalla. Miksi yleisin etäisyys ei ole nolla?",
+     "left": [
+       {"p": "Vertaa pientä palloa ytimen ympärillä ja ohutta pallokuorta kauempana.", "f": false},
+       {"p": "Pallokuoreen mahtuu **enemmän tilavuutta**, mutta kauempana pilvi harvenee."},
+       {"p": "Siksi $1\\text{s}$-elektroni havaitaan useimmin noin $0{,}053\\,\\text{nm}$:n etäisyydellä. Se on Bohrin mallin pienimmän radan säde."},
+       {"p": "Se on **yleisin etäisyys**, ei elektronin kulkema reitti."}
+     ],
+     "right": [{"fig": "kalvo/shells", "f": false}]},
+
+    {"type": "tilanne", "id": "kieli", "title": "Kitaran kieli ja atomi",
+     "left": [{"fig": "fy8-5/string", "crop": "55 30 550 300", "f": false}],
+     "right": [
+       {"p": "Kielen päät pysyvät paikallaan, joten vain **tietyt seisovat aallot** ovat mahdollisia.", "f": false},
+       {"p": "Ytimen sitoman elektronin aalto voi samoin olla vain tietyissä muodoissa."},
+       {"p": "Jokaisella muodolla on oma energiansa: energia on **kvantittunut**."}
+     ],
+     "notes": "Kysy: voiko kieli värähdellä puolentoista kuvun tavalla? Atomissa aalto on kolmiulotteinen, ja solmut ovat pintoja."},
+
+    {"type": "pohdi", "id": "solmut", "title": "Tilan aallossa on kaksi solmua. Mikä on $n$?", "cols": "c46",
+     "left": [
+       {"p": "Kuoren $n$ tilassa on $n - 1$ solmua. Solmupinnalla elektronia ei havaita.", "f": false},
+       {"p": "Vetyatomissa enemmän solmuja tarkoittaa suurempaa energiaa.", "f": false},
+       {"p": "$n - 1 = 2$, joten **$n = 3$**."},
+       {"p": "Energia on **suurempi** kuin tiloissa $n = 2$."}
+     ],
+     "right": [{"fig": "fy8-5/nodes", "crop": "40 60 545 285", "f": false}, {"p": "Periaatekuva, ei mittakaavassa.", "f": false}]},
+
+    {"type": "muistiinpano", "id": "kuoret", "title": "Vetyatomin energiatasot ja kuoret", "cols": "c46",
+     "left": [
+       {"math": "E_n = -\\frac{13{,}6\\,\\text{eV}}{n^2}", "main": true, "f": false},
+       {"p": "Vetyatomissa energia riippuu vain pääkvanttiluvusta $n$."},
+       {"p": "Alikuorilla s, p, d ja f on $1$, $3$, $5$ ja $7$ orbitaalia.", "f": "a"},
+       {"p": "Kuorella $n$ on $n^2$ orbitaalia.", "f": "a"},
+       {"p": "Orbitaalilla on enintään kaksi elektronia, ja niillä on vastakkainen spin (Paulin kieltosääntö).", "f": "b"},
+       {"math": "N_\\text{max} = 2n^2", "f": "b"}
+     ],
+     "right": [{"fig": "kalvo/levels", "f": false}],
+     "notes": "Kysy: montako elektronia mahtuu 3p-alikuorelle? (Kolme orbitaalia, enintään 6.) Kuorille 1–4: 2, 8, 18 ja 32 elektronia."},
+
+    {"type": "tilanne", "id": "hiili", "title": "Hiilen kuusi elektronia",
+     "left": [{"fig": "kalvo/carbon", "f": false}],
+     "right": [
+       {"p": "Monen elektronin atomissa elektronit hylkivät toisiaan, joten $2\\text{s}$ on alempana kuin $2\\text{p}$.", "f": false},
+       {"p": "Perustilassa orbitaalit täyttyvät alimmasta energiasta alkaen.", "f": false},
+       {"math": "1\\text{s}^2\\,2\\text{s}^2\\,2\\text{p}^2", "f": "c2p"},
+       {"p": "Uloimman kuoren **valenssielektronit** ratkaisevat, millaisia sidoksia atomi muodostaa."}
+     ],
+     "notes": "Paljasta alikuori kerrallaan ja kysy ennen jokaista, montako elektronia sille tulee."},
+
+    {"type": "esimerkki", "id": "esim", "title": "Vedyn fotoni", "box": "Esimerkki",
+     "left": [
+       {"p": "Vetyatomin elektroni siirtyy $3\\text{d}$-orbitaalilta $2\\text{p}$-orbitaalille, ja atomi lähettää fotonin.", "f": false},
+       {"p": "**a)** Kuinka suuri on fotonin energia elektronivoltteina?", "f": false},
+       {"p": "**b)** Mikä on fotonin aallonpituus?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/transition-q", "crop": "5 55 550 340", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: vedyn fotoni", "box": "Ratkaisu", "cols": "c64",
+     "left": [
+       {"h": "a) Energia säilyy: fotoni saa tilojen energiaeron"},
+       {"math": "hf = E_3 - E_2 = -\\frac{13{,}6\\,\\text{eV}}{3^2} + \\frac{13{,}6\\,\\text{eV}}{2^2} = {n:dE:5}\\,\\text{eV}"},
+       {"h": "b) Ratkaistaan aallonpituus"},
+       {"math": "hf = \\frac{hc}{\\lambda} \\;\\Rightarrow\\; \\lambda = \\frac{hc}{E_3 - E_2}", "main": true},
+       {"math": "E_3 - E_2 = {n:dE:5} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = {n:dE19:5} \\cdot 10^{-19}\\,\\text{J}"},
+       {"math": "\\lambda = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2{,}998 \\cdot 10^{8}\\,\\text{m/s}}{{n:dE19:5} \\cdot 10^{-19}\\,\\text{J}}"},
+       {"math": "\\lambda \\approx {n:ex-lambda-nm:3}\\,\\text{nm}"},
+       {"answer": "$E \\approx {n:dE:3}\\,\\text{eV}$ ja $\\lambda \\approx {n:ex-lambda-nm:3}\\,\\text{nm}$"}
+     ],
+     "right": [{"fig": "kalvo/transition", "crop": "5 55 550 340", "f": false}],
+     "notes": "Järkevyys: 656 nm on vedyn spektrin punainen viiva. Siirtymä 3s → 2p antaisi saman viivan, koska alkutilan energia on sama."},
+
+    {"type": "pohdi", "id": "tuuletin", "title": "”Elektroni kiitää niin nopeasti, että rata näyttää pilveltä.” Onko näin?",
+     "left": [{"fig": "kalvo/fan", "f": false}],
+     "right": [
+       {"p": "**Ei.** Aaltomallissa elektronilla ei ole rataa, joka voisi sumentua."},
+       {"p": "Yksi paikanmittaus antaa **yhden pisteen**."},
+       {"p": "Pilvi näkyy, kun mittaus tehdään monessa samassa tilassa olevassa atomissa."}
+     ],
+     "notes": "Lopetus: palaa alun kysymykseen. Mitä orbitaalin kuva esittää?"}
+  ]
+}

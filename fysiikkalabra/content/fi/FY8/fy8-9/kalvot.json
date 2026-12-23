@@ -1,0 +1,136 @@
+{
+  "title": "Hajoamislaki ja puoliintumisaika",
+  "calc": {"f18_A": "450*0.5**(240/110)", "f18_halves": "240/110", "f18_N12": "450e6/(ln2/(110*60))/1e12"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · luku 9", "fig": "kalvo/title",
+     "keys": ["Hajoaminen on **satunnaista**", "**Puoliintumisaika** $T_{1/2}$", "**Aktiivisuus** $A = \\lambda N$"],
+     "notes": "Kysy: mikä kuvassa kertoo, että ydin on jo hajonnut? Oranssi on hajoamaton, harmaa rengas hajonnut."},
+
+    {"type": "ennusta", "id": "ennuste1", "title": "Kuinka monta ydintä on jäljellä?", "box": "Ennusta", "cols": "c46",
+     "left": [
+       {"p": "Näytteessä on $1600$ samanlaista radioaktiivista ydintä. Puoliintumisaika on $20\\,\\text{s}$: sinä aikana puolet ytimistä hajoaa.", "f": false},
+       {"p": "Kuinka monta hajoamatonta ydintä on suunnilleen $40\\,\\text{s}$:n kuluttua?", "f": false},
+       {"p": "**A)** ei yhtään", "f": false},
+       {"p": "**B)** noin $400$", "f": false},
+       {"p": "**C)** sitä ei voi ennustaa", "f": false},
+       {"answer": "**B:** toisessa puoliintumisajassa hajoaa puolet **jäljellä olevista**."}
+     ],
+     "right": [{"fig": "kalvo/predict", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee. Älä paljasta vielä: palaa tähän simulaation jälkeen."},
+
+    {"type": "kokeile", "id": "sim", "title": "Mitkä ytimet hajoavat?", "poster": "kalvo/title",
+     "notes": "Aseta ytimiä alussa $1600$, puoliintumisaika $20\\,\\text{s}$, sarja 1. Katso $N$ hetkillä $20$, $40$ ja $60\\,\\text{s}$. Palaa sitten ennusteeseen."},
+
+    {"type": "ennusta", "id": "ennuste2", "title": "Pieni ja suuri näyte", "box": "Ennusta", "cols": "c46",
+     "left": [
+       {"p": "Samaa isotooppia on kahdessa näytteessä. Kuinka suuri **osuus** ytimistä on hajoamatta yhden puoliintumisajan kuluttua?", "f": false},
+       {"p": "Koe toistetaan monta kertaa. Mitä voit ennustaa?", "f": false},
+       {"answer": "Kummassakin **keskimäärin** puolet, mutta **pienessä näytteessä** osuus vaihtelee kokeesta toiseen enemmän."}
+     ],
+     "right": [{"fig": "kalvo/small-large", "f": false}],
+     "notes": "Testaa simulaatiossa: $20$ ydintä, $T_{1/2} = 20\\,\\text{s}$, $t = 20\\,\\text{s}$, vaihda sarjaa 1–5. Sama $1600$ ytimellä."},
+
+    {"type": "muistiinpano", "id": "puoliintumisaika", "title": "Puoliintumisaika", "cols": "c46",
+     "left": [
+       {"p": "Yksittäisen ytimen hajoamishetkeä **ei voi ennustaa**.", "f": false},
+       {"p": "**Puoliintumisaika** $T_{1/2}$ on aika, jonka kuluessa puolet näytteen hajoamattomista ytimistä hajoaa."},
+       {"p": "Se on isotoopin ominaisuus. Se ei riipu näytteen koosta."},
+       {"p": "Puolittuminen koskee suurta ydinjoukkoa: pienessä joukossa sattuma näkyy."}
+     ],
+     "right": [{"fig": "kalvo/ydin", "f": false}]},
+
+    {"type": "muistiinpano", "id": "hajoamislaki", "title": "Hajoamislaki", "cols": "c46",
+     "left": [
+       {"math": "N = N_0 \\left(\\frac{1}{2}\\right)^{t/T_{1/2}}", "main": true, "f": false},
+       {"p": "$N$ on hajoamattomien ytimien määrä hetkellä $t$, $N_0$ määrä hetkellä $t = 0$ ja $T_{1/2}$ puoliintumisaika."},
+       {"p": "Ajalla $t$ ja puoliintumisajalla on oltava **sama yksikkö**."},
+       {"p": "Laki kuvaa **suurta** ydinjoukkoa."}
+     ],
+     "right": [{"fig": "fy8-9/kuvaaja", "f": false}],
+     "notes": "Eksponentti $t/T_{1/2}$ on kuluneiden puoliintumisaikojen määrä. Sen ei tarvitse olla kokonaisluku."},
+
+    {"type": "pohdi", "id": "muisti", "title": "Onko vanha ydin jo vuorossa?", "cols": "c46",
+     "left": [
+       {"p": "Näytteessä on aluksi $8000$ ydintä. Eräs ydin on säilynyt hajoamatta **kaksi puoliintumisaikaa**.", "f": false},
+       {"p": "Millä todennäköisyydellä se hajoaa seuraavan puoliintumisajan aikana?", "f": false},
+       {"p": "Jäljellä olevista noin $2000$ ytimestä hajoaa noin puolet eli noin $1000$."},
+       {"answer": "Todennäköisyys on $0{,}50$, sama kuin juuri syntyneellä ytimellä. **Ydin ei vanhene.**"}
+     ],
+     "right": [{"fig": "kalvo/memory", "f": false}]},
+
+    {"type": "muistiinpano", "id": "aktiivisuus", "title": "Aktiivisuus ja hajoamisvakio", "cols": "c46",
+     "left": [
+       {"p": "**Aktiivisuus** $A$ on hajoamisten määrä aikayksikössä: $1\\,\\text{Bq} = 1\\,\\tfrac{1}{\\text{s}}$.", "f": false},
+       {"math": "A = \\lambda N", "main": true},
+       {"math": "\\lambda = \\frac{\\ln 2}{T_{1/2}}"},
+       {"p": "$\\lambda$ on **hajoamisvakio**, yksikkö $\\tfrac{1}{\\text{s}}$."},
+       {"math": "N = N_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}} = N_0\\,e^{-\\lambda t}"},
+       {"p": "Aktiivisuus pienenee samaa lakia: $A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$."}
+     ],
+     "right": [{"fig": "kalvo/geiger", "f": false}, {"p": "Mittari laskee **pulsseja**, ei aktiivisuutta.", "f": false}],
+     "notes": "Huom: tässä $A$ ja $N$ eivät ole massa- ja neutroniluku, eikä $\\lambda$ aallonpituus. Mittari ei mittaa aktiivisuutta suoraan: se laskee pulsseja, ja mukana on taustasäteily."},
+
+    {"type": "tilanne", "id": "isotoopit", "title": "Minuuteista miljardeihin vuosiin", "cols": "c46",
+     "left": [
+       {"p": "Sairaalan isotooppikuvauksessa käytetään **teknetium-99m**:ää, PET-kuvauksessa **fluori-18**:aa.", "f": false},
+       {"p": "Yksikkö $\\text{d}$ on vuorokausi ja $\\text{a}$ vuosi.", "f": false},
+       {"p": "Aineen B puoliintumisaika on kaksinkertainen aineeseen A verrattuna. Kumman **hajoamisvakio** on suurempi?"},
+       {"answer": "**A:n**, kaksinkertainen, koska $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$."}
+     ],
+     "right": [{"fig": "kalvo/halflives", "f": false}, {"p": "Ei mittakaavassa: nuoli näyttää vain järjestyksen.", "f": false}],
+     "notes": "Kuva ei ole mittakaavassa: nuoli näyttää vain järjestyksen lyhyimmästä pisimpään."},
+
+    {"type": "tilanne", "id": "sovitus", "title": "Puoliintumisaika mittauksista", "cols": "c46",
+     "left": [
+       {"p": "Barium-137m:n pulssimäärä $10\\,\\text{s}$:n jaksoissa (**simuloitu** esimerkkiaineisto).", "f": false},
+       {"p": "Pisteisiin sovitetaan $y = A\\,e^{-Ct} + B$. Mitä $C$ ja $B$ ovat?"},
+       {"p": "$C$ on hajoamisvakio $\\lambda$ ja $B$ taustasäteilyn pulssimäärä."},
+       {"math": "T_{1/2} = \\frac{\\ln 2}{C} = \\frac{0{,}6931}{0{,}004564\\,\\tfrac{1}{\\text{s}}} \\approx {n:ba-T-fit:3}\\,\\text{s}"}
+     ],
+     "right": [{"fig": "kalvo/sovitus", "f": false}],
+     "notes": "Kirjallisuusarvo on $2{,}552\\,\\text{min} = 153\\,\\text{s}$. Sovituksen $A$ on pulssimäärä hetkellä $t = 0$ ilman taustaa, ei aktiivisuus."},
+
+    {"type": "esimerkki", "id": "esim", "title": "PET-kuvauksen valmiste", "box": "Esimerkki", "cols": "c46",
+     "left": [
+       {"p": "PET-kuvaukseen valmistetun fluori-18-valmisteen aktiivisuus on $450\\,\\text{MBq}$. Fluori-18:n puoliintumisaika on $110\\,\\text{min}$.", "f": false},
+       {"p": "**a)** Kuinka suuri aktiivisuus on $4{,}00\\,\\text{h}$ myöhemmin?", "f": false},
+       {"p": "**b)** Kuinka monta fluori-18-ydintä valmisteessa oli aluksi?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/dose", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: PET-kuvauksen valmiste", "box": "Ratkaisu",
+     "left": [
+       {"p": "$A_0 = 450\\,\\text{MBq}$, $T_{1/2} = 110\\,\\text{min}$", "f": false}, {"p": "$t = 4{,}00\\,\\text{h} = 240\\,\\text{min}$", "f": false},
+       {"h": "a) Hajoamislaki aktiivisuudelle"},
+       {"math": "A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}"},
+       {"math": "A = 450\\,\\text{MBq} \\cdot \\left(\\tfrac{1}{2}\\right)^{240/110} \\approx {n:f18_A:3}\\,\\text{MBq}", "f": "p"},
+       {"h": "b) $A_0 = \\lambda N_0$ ja $\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$"},
+       {"math": "N_0 = \\frac{A_0}{\\lambda} = \\frac{A_0\\,T_{1/2}}{\\ln 2}"},
+       {"math": "N_0 = \\frac{450 \\cdot 10^{6}\\,\\tfrac{1}{\\text{s}} \\cdot 110 \\cdot 60\\,\\text{s}}{\\ln 2} \\approx {n:f18_N12:3} \\cdot 10^{12}"},
+       {"answer": "a) ${n:f18_A:3}\\,\\text{MBq}$ b) ${n:f18_N12:3} \\cdot 10^{12}$"}
+     ],
+     "right": [{"fig": "kalvo/decay-f18", "f": false}],
+     "notes": "Järkevyys: $240\\,\\text{min}$ on vähän yli kaksi puoliintumisaikaa, joten aktiivisuuden pitää olla vähän alle $450\\,\\text{MBq} : 4$."},
+
+    {"type": "pohdi", "id": "kaksi-naytetta", "title": "Kumpi näyte on aktiivisempi?", "cols": "c46",
+     "left": [
+       {"p": "Näytteissä P ja Q on **yhtä monta** radioaktiivista ydintä.", "f": false},
+       {"p": "Kumman aktiivisuus on suurempi nyt? Entä vuoden kuluttua? Perustele yhtälöllä $A = \\lambda N$.", "f": false},
+       {"p": "**Nyt P:** lyhyempi puoliintumisaika, suurempi $\\lambda$."},
+       {"p": "**Vuoden kuluttua Q:** **teknetium-99m**-ytimet ovat käytännössä kaikki hajonneet."}
+     ],
+     "right": [{"fig": "kalvo/two-samples", "f": false}],
+     "notes": "Vuodessa teknetium-99m:lle kuluu noin $1460$ puoliintumisaikaa. Cesiumista on jäljellä yli $97\\,\\%$. Sama kysymys on tutkimuksessa: jos tutkimus tehdään tunnin jälkeen, käytä tätä kalvoa sen purkuna."},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "Miten sattuma voi noudattaa aikataulua?", "cols": "c46",
+     "left": [
+       {"p": "Teknetium-99m-valmisteen aktiivisuus puolittuu noin kuudessa tunnissa, joka päivä ja joka sairaalassa.", "f": false},
+       {"p": "Silti yhdenkään ytimen hajoamishetkeä ei tiedetä. Miten tämä on mahdollista?", "f": false},
+       {"p": "Jokaisella ytimellä on **sama hajoamistodennäköisyys** aikayksikössä."},
+       {"p": "Kun ytimiä on **hyvin paljon**, tietyssä ajassa hajoaa lähes sama osuus."},
+       {"p": "Entä jos ytimiä olisi vain kymmenen?"}
+     ],
+     "right": [{"fig": "kalvo/hook", "f": false}],
+     "notes": "Kymmenellä ytimellä sattuma näkyisi: jäljelle jäävä osuus voisi poiketa puolesta selvästi."}
+  ]
+}

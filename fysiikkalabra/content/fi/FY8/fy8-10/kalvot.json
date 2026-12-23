@@ -1,0 +1,411 @@
+{
+ "title": "Massavaje ja ytimen sidosenergia",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY8 · luku 10",
+   "fig": "kalvo/title",
+   "keys": [
+    "Massavaje $\\Delta m$",
+    "Sidosenergia $E_\\text{B}$",
+    "Reaktioenergia $Q$"
+   ],
+   "notes": "Kysy ennen nuolia: kuppien sisältö on sama, kaksi protonia ja kaksi neutronia. Miksi vaaka ei ole tasapainossa? Kuvan kallistus on liioiteltu."
+  },
+  {
+   "type": "pohdi",
+   "id": "hook",
+   "title": "Mihin massa on mennyt?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Samat hiukkaset: kaksi protonia, kaksi neutronia ja kaksi elektronia. Helium-4-atomina ne ovat **kevyempiä** kuin erillään.",
+     "f": false
+    },
+    {
+     "p": "Puuttuva massa ei ole kadonnutta ainetta."
+    },
+    {
+     "p": "Kun nukleonit sitoutuivat ytimeksi, **energiaa vapautui**. Ytimen energia ja siksi myös massa pieneni."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/massat",
+     "f": false
+    }
+   ],
+   "notes": "Anna parien ehdottaa selitys ennen paljastusta. Huomauta, että pystyakseli on katkaistu."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "massavaje",
+   "title": "Massavaje",
+   "left": [
+    {
+     "p": "**Massavaje** $\\Delta m$ kertoo, kuinka paljon ydin on kevyempi kuin sen nukleonit erillään.",
+     "f": false
+    },
+    {
+     "math": "\\Delta m = Z\\,m_\\text{H} + N\\,m_\\text{n} - m_\\text{atomi}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$Z$",
+       "protonien määrä"
+      ],
+      [
+       "$N = A - Z$",
+       "neutronien määrä"
+      ],
+      [
+       "$m_\\text{H}$",
+       "vetyatomin ${}^{1}\\text{H}$ massa"
+      ],
+      [
+       "$m_\\text{n}$",
+       "neutronin massa"
+      ],
+      [
+       "$m_\\text{atomi}$",
+       "atomin massa"
+      ]
+     ],
+     "f": "k"
+    },
+    {
+     "p": "Atomimassayksikkö: $1\\,\\text{u} = \\tfrac{1}{12}$ hiili-12-atomin massasta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/defect",
+     "f": false
+    }
+   ],
+   "notes": "Taulukoiden massat ovat atomien massoja: elektronit ovat mukana."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sidosenergia",
+   "title": "Sidosenergia",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Sidosenergia** $E_\\text{B}$ vapautuu, kun ydin muodostuu, ja sama energia tarvitaan ytimen hajottamiseen nukleoneiksi.",
+     "f": false
+    },
+    {
+     "math": "E_\\text{B} = \\Delta m\\,c^2",
+     "main": true
+    },
+    {
+     "p": "Kun $\\Delta m$ on atomimassayksikköinä, sijoita:"
+    },
+    {
+     "math": "1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}"
+    },
+    {
+     "p": "Silloin $c^2$ supistuu ja energia saadaan megaelektronivoltteina."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energia",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "arki",
+   "title": "Miksi massan muutosta ei huomaa arjessa?",
+   "left": [
+    {
+     "fig": "kalvo/arki",
+     "f": false,
+     "crop": "30 110 560 310"
+    }
+   ],
+   "right": [
+    {
+     "p": "Massaa $1{,}00\\,\\text{g}$ vastaa energia $E = mc^2$, noin $10^{14}\\,\\text{J}$."
+    },
+    {
+     "p": "Kun hiili palaa, massa pienenee vain noin **kymmenesmiljardisosan**."
+    },
+    {
+     "p": "Useimmissa ytimissä massavaje on noin $0{,}8$–$0{,}9\\,\\%$ atomin massasta; helium-4:llä ja uraani-238:lla noin $0{,}8\\,\\%$."
+    }
+   ],
+   "notes": "Massan ja energian ekvivalenssi koskee kaikkia energian muutoksia; arjessa muutos on vain mittaamattoman pieni."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Miten sidosenergia nukleonia kohti muuttuu deuteriumista uraaniin?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "options": [
+      {
+       "fig": "fy8-10/opt-kasvaa"
+      },
+      {
+       "fig": "fy8-10/opt-vakio"
+      },
+      {
+       "fig": "fy8-10/opt-huippu",
+       "right": true
+      },
+      {
+       "fig": "fy8-10/opt-laskee"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** kasvaa ensin jyrkästi, on suurin keskiraskailla ytimillä ja pienenee loivasti raskaimpia kohti."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee. Älä paljasta ennen simulaatiota, jos haluat oppilaiden löytävän muodon itse."
+  },
+  {
+   "type": "kokeile",
+   "id": "simu",
+   "title": "Punnitse ytimiä ja kerää käyrä",
+   "poster": "fy8-10/kayra-points",
+   "notes": "Valitse Ydin-valikosta vety-2, helium-4, litium-7, hiili-12, happi-16, sitten rauta-56, nikkeli-62, lyijy-208 ja uraani-238. Paina lopuksi Näytä kaikki ytimet. Vaa'an kallistus on liioiteltu."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sidososuus",
+   "title": "Sidosenergia nukleonia kohti",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Sidoksen lujuutta vertaillaan suureella",
+     "f": false
+    },
+    {
+     "math": "\\frac{E_\\text{B}}{A}",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$A$ = massaluku eli nukleonien määrä.",
+     "f": false
+    },
+    {
+     "p": "**Mitä suurempi, sitä tiiviimmin sidottu ydin.**"
+    },
+    {
+     "p": "Suurin, noin $8{,}8\\,\\text{MeV}$, on **rauta-56:lla ja nikkeli-62:lla**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/curve-rule",
+     "f": false,
+     "crop": "60 0 540 345"
+    }
+   ],
+   "notes": "Helium-4 on poikkeuksellisen tiiviisti sidottu: se on piikki naapureidensa yläpuolella."
+  },
+  {
+   "type": "pohdi",
+   "id": "hopea-lyijy",
+   "title": "Kumpi on tiiviimmin sidottu, hopea-107 vai lyijy-208?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Hopea-107: $E_\\text{B} = {n:Ag107-EB:4}\\,\\text{MeV}$",
+     "f": false
+    },
+    {
+     "p": "Lyijy-208: $E_\\text{B} = {n:Pb208-EB:6}\\,\\text{MeV}$",
+     "f": false
+    },
+    {
+     "math": "\\text{Ag:}\\ \\ \\tfrac{E_\\text{B}}{A} = \\tfrac{{n:Ag107-EB:4}\\,\\text{MeV}}{107} \\approx {n:Ag107-EBA:4}\\,\\text{MeV}"
+    },
+    {
+     "math": "\\text{Pb:}\\ \\ \\tfrac{E_\\text{B}}{A} = \\tfrac{{n:Pb208-EB:6}\\,\\text{MeV}}{208} \\approx {n:Pb208-EBA:4}\\,\\text{MeV}"
+    },
+    {
+     "p": "**Hopea**, vaikka lyijyn koko sidosenergia on suurempi: lyijyssä on enemmän nukleoneja."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/nuclei",
+     "f": false
+    }
+   ],
+   "notes": "Miksi raskailla pienempi: vahva vuorovaikutus vaikuttaa vain lähinaapureiden välillä, protonien sähköinen hylkiminen koko ytimen yli."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Typpi-14:n sidosenergia",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Typpi-14-atomin ${}^{14}_{7}\\text{N}$ massa on $14{,}003074\\,\\text{u}$. $m_\\text{H} = 1{,}007825\\,\\text{u}$ ja $m_\\text{n} = 1{,}008665\\,\\text{u}$.",
+     "f": false
+    },
+    {
+     "p": "Atomimassayksikkö $\\text{u}$ vastaa massaa $931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri on ytimen sidosenergia?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suuri on sidosenergia nukleonia kohti?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/n14",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: typpi-14",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$Z = 7$, $N = 14 - 7 = 7$, $\\ 1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$",
+     "f": false
+    },
+    {
+     "h": "a) Ydin on kevyempi kuin erilliset nukleonit"
+    },
+    {
+     "math": "\\Delta m = Z\\,m_\\text{H} + N\\,m_\\text{n} - m_\\text{atomi}"
+    },
+    {
+     "math": "\\begin{aligned} \\Delta m &= 7 \\cdot 1{,}007825\\,\\text{u} + 7 \\cdot 1{,}008665\\,\\text{u} \\\\ &\\quad - 14{,}003074\\,\\text{u} = {n:N14-dm:6}\\,\\text{u} \\end{aligned}"
+    },
+    {
+     "math": "E_\\text{B} = \\Delta m\\,c^2 = {n:N14-dm:6} \\cdot 931{,}5\\,\\text{MeV} \\approx {n:N14-EB:4}\\,\\text{MeV}"
+    },
+    {
+     "h": "b) Jaetaan nukleonien määrällä"
+    },
+    {
+     "math": "\\frac{E_\\text{B}}{A} = \\frac{{n:N14-EB:5}\\,\\text{MeV}}{14} \\approx {n:N14-EBA:4}\\,\\text{MeV}"
+    },
+    {
+     "answer": "$E_\\text{B} \\approx {n:N14-EB:4}\\,\\text{MeV}$ ja $\\tfrac{E_\\text{B}}{A} \\approx {n:N14-EBA:4}\\,\\text{MeV}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/n14",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: $\\Delta m$ on noin $0{,}8\\,\\%$ atomin massasta. Tulos löytyy myös simulaatiosta: valitse typpi-14."
+  },
+  {
+   "type": "pohdi",
+   "id": "fuusio-fissio",
+   "title": "Milloin ydinreaktio vapauttaa energiaa?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Tarkastellaan reaktioita, joissa protonien ja neutronien lukumäärät eivät muutu. Mihin suuntaan käyrällä pitää siirtyä?",
+     "f": false
+    },
+    {
+     "p": "Energiaa vapautuu, kun syntyvät ytimet ovat **tiiviimmin sidottuja** kuin alkuperäiset."
+    },
+    {
+     "p": "Kevyiden ytimien yhtyminen on **fuusio**.",
+     "f": "fu"
+    },
+    {
+     "p": "Raskaan ytimen halkeaminen on **fissio**.",
+     "f": "fi"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/curve-arrows",
+     "f": false,
+     "crop": "60 0 540 345"
+    }
+   ],
+   "notes": "Fissio ja fuusio käsitellään tarkemmin seuraavassa luvussa Fissio, fuusio ja ydinvoima."
+  },
+  {
+   "type": "tilanne",
+   "id": "alfa",
+   "title": "Uraani-238:n alfahajoaminen",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "{}^{238}_{92}\\text{U} \\to {}^{234}_{90}\\text{Th} + {}^{4}_{2}\\text{He}",
+     "f": false
+    },
+    {
+     "math": "Q = (m_\\text{alku} - m_\\text{loppu})\\,c^2",
+     "main": true
+    },
+    {
+     "p": "Massa pienenee $0{,}004583\\,\\text{u}$, joten",
+     "f": "q"
+    },
+    {
+     "math": "Q = 0{,}004583 \\cdot 931{,}5\\,\\text{MeV} \\approx {n:u238-alpha-Q:3}\\,\\text{MeV}",
+     "f": "q"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/reaktio",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ennen paljastusta: säilyykö massa, säilyykö massaluku? Kun $Q > 0$, energia vapautuu liike-energiaksi ja gammasäteilyksi. Atomimassat käyvät, koska elektroneja on molemmin puolin yhtä monta."
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Lopuksi: miksi vetyatomi eikä protoni?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Massavajeen laskussa käytetään vetyatomin massaa, kun ytimen massana on atomin massa. Miksi?",
+     "f": false
+    },
+    {
+     "p": "Atomin massaan sisältyvät sen $Z$ elektronia. $Z$ vetyatomissa on yhtä monta.",
+     "f": "e"
+    },
+    {
+     "p": "Elektronien massat **kumoutuvat**, ja jäljelle jää ytimen massavaje.",
+     "f": "e"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/electrons",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen vastaa ensin vihkoon tai parille, sitten paljastus."
+  }
+ ]
+}
