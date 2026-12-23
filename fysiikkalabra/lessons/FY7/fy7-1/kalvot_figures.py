@@ -95,17 +95,27 @@ def declination():
 
 
 def tesla():
-    """The orders of magnitude on a logarithmic scale from 10 µT to 100 T."""
-    f = Fig("kal71-tesla", 560, "Magneettivuon tiheyden suuruusluokkia logaritmisella asteikolla: Maa noin 52 mikroteslaa, jääkaappimagneetti noin 5 milliteslaa, neodyymimagneetti noin 0,5 teslaa, magneettikuvaus 1,5–3 teslaa ja laboratoriomagneetti noin 45 teslaa.", size=30)
-    rows = [(r"\text{Maa, Etelä-Suomi}", r"52\,\mu\text{T}", 52e-6), (r"\text{jääkaappimagneetti}", r"5\,\text{mT}", 5e-3),
-            (r"\text{neodyymimagneetti}", r"0{,}5\,\text{T}", .5), (r"\text{magneettikuvaus}", r"1{,}5\text{–}3\,\text{T}", 3), (r"\text{laboratorio}", r"45\,\text{T}", 45)]
+    """The orders of magnitude on a logarithmic scale from 10 µT to 100 T, the scale drawn under the bars."""
+    f = Fig("kal71-tesla", 620, "Magneettivuon tiheyden suuruusluokkia logaritmisella asteikolla 10 mikroteslasta 100 teslaan: Maa noin 52 mikroteslaa, jääkaappimagneetti noin 5 milliteslaa, neodyymimagneetti noin 0,5 teslaa, magneettikuvaus 1,5–3 teslaa ja laboratoriomagneetti noin 45 teslaa.", size=30)
+    x0, W = 50, 500
+    X = lambda B: x0 + (math.log10(B) + 5) / 7 * W
+    rows = [(r"\text{Maa, Etelä-Suomi}", r"\text{noin }52\,\mu\text{T}", 52e-6), (r"\text{jääkaappimagneetti}", r"\text{noin }5\,\text{mT}", 5e-3),
+            (r"\text{neodyymimagneetti}", r"\text{noin }0{,}5\,\text{T}", .5), (r"\text{magneettikuvaus}", r"1{,}5\text{–}3\,\text{T}", 3), (r"\text{laboratorio}", r"\text{noin }45\,\text{T}", 45)]
     for i, (name, val, B) in enumerate(rows):
-        y = 40 + 108 * i
-        f.tex(10, y, name, "start", INK, 32, w=360)
-        f.tex(590, y, val, "end", INK, 32, w=200)
-        f.rect(10, y + 30, 580, 22, "#e3dccb", None, 0, 11)
-        f.rect(10, y + 30, (math.log10(B) + 5) / 7 * 580, 22, FIELD, None, 0, 11)
-    return crop(f.svg(), 0, 4, 600, 528)
+        y = 30 + 92 * i
+        f.tex(10, y, name, "start", INK, 30, w=340)
+        f.tex(590, y, val, "end", INK, 30, w=230)
+        f.rect(x0, y + 28, W, 20, "#e3dccb")
+        f.rect(x0, y + 28, X(B) - x0, 20, FIELD)
+    ay = 486
+    f.line(x0, ay, x0 + W, ay, INK, 3)
+    for k in range(8):
+        x = x0 + k / 7 * W
+        f.line(x, ay, x, ay + 12, INK, 3)
+    for B, lab in ((1e-5, r"10\,\mu\text{T}"), (1e-3, r"1\,\text{mT}"), (.1, r"0{,}1\,\text{T}"), (100, r"100\,\text{T}")):
+        f.tex(X(B), ay + 40, lab, "middle", INK, 28, w=110)
+    f.tex(300, ay + 98, r"\text{logaritminen asteikko}", "middle", INK, 30, w=360)
+    return crop(f.svg(), 0, 4, 600, 610)
 
 
 def earth():
@@ -191,9 +201,9 @@ def incl():
 
 def incl_sol():
     """The same field with its components, drawn tall for the narrow column beside the solution."""
-    f = Fig("kal71-incls", 500, "Sivulta nähtynä: kenttä B jaettuna vaakakomponenttiin B_h pohjoiseen ja pystykomponenttiin B_v alas; inklinaatio I on B:n ja vaakatason välinen kulma.", size=34)
+    f = Fig("kal71-incls", 515, "Sivulta nähtynä: kenttä B jaettuna vaakakomponenttiin B_h pohjoiseen ja pystykomponenttiin B_v alas; inklinaatio I on B:n ja vaakatason välinen kulma.", size=34)
     gy, ox = 140, 150
-    f.rect(20, gy, 380, 350, "#f1dfb5")
+    f.rect(20, gy, 380, 370, "#f1dfb5")
     f.line(20, gy, 400, gy, INK, 4)
     I = math.radians(74); L = 320
     ex, ey = ox + L * math.cos(I), gy + L * math.sin(I)
@@ -204,13 +214,13 @@ def incl_sol():
     f.arrow(ox, gy, ex, ey, FIELD, 9, 30)
     rr = 70
     f.path(f"M{ox + rr},{gy} A{rr},{rr} 0 0 1 {ox + rr * math.cos(I):.1f},{gy + rr * math.sin(I):.1f}", stroke=INK, w=3)
-    f.tex(ex + 16, gy + 52, "I", "start")
+    f.tex(ox + 40, gy + 28, "I", "middle")
     f.tex(ox + 46, gy - 40, r"\overline{B}_\text{h}", "middle")
     f.tex(ox - 18, gy + 180, r"\overline{B}_\text{v}", "end")
-    f.tex(ex + 18, gy + 180, r"\overline{B}", "start")
+    f.tex(ex + 4, ey + 34, r"\overline{B}", "middle")
     f.tex(200, 36, r"\text{pohjoinen}", "end", w=200)
     f.arrow(230, 36, 340, 36, INK, 4, 20)
-    return crop(f.svg(), 10, 0, 400, 500)
+    return crop(f.svg(), 10, 0, 400, 515)
 
 
 FIGURES = {"title": title, "opt-west": lambda: _opt("kal71-ow", math.pi), "opt-south": lambda: _opt("kal71-os", -math.pi / 2),
