@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 50ffe8c82ceb5c83
-none
+CONTENT-HASH: c0d0b070e730b701
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] solutions.md 8-18 Kaava — `\tfrac{1}{2}kx^2` on the left-hand side is small next to `mgh`; legible, optionally `\dfrac` in the display row.
+- [Minor] exercises.json fy5-8-L3-04 (8-20) — "eri painoisia" is one compound — write "eripainoisia".
+- [Minor] exercises.json, "Yksi neliö näyttää jääneen pois" — "neliö" can read as a shape — "Neliöön korottaminen näyttää unohtuneen."
 
 ## Checked
-- Delta: only the Kaava block of 8-18 changed (now E_alku = E_loppu, then the energies, then h solved). Opened open-exercises-L3-1280-2 (task text, Periaate, Kaava rows) and L3-1280-3 (Muunnokset, Sijoitus, Vastaus, Järkevyys, next task).
-- Three rows align at `=`, KaTeX clean, subscripts `\text{alku}`/`\text{loppu}` legible, no clipping or overflow; Sijoitus, answer 0,18 m and the surrounding layout unchanged.
+- Delta: feedback texts and the 8-20 wording. Opened fy5-8-open-exercises-L3-1280-5.png (8-20 task, table, answer field) and a reduced montage of L3-1280-4…9: layout intact.
+- Wrong-answer feedback is hidden in the captures; judged from the packet diff (plain text in the shared feedback box).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

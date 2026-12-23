@@ -132,7 +132,7 @@
         },
         {
           "text": "Gravity is so weak there that the astronaut does not feel it at all.",
-          "feedback": "Gravity is not weak: on an astronaut of $70\\,\\text{kg}$ a weight of about $605\\,\\text{N}$ acts on the ISS, compared with $687\\,\\text{N}$ at the surface of the Earth. The floating is due to the astronaut and the station falling together."
+          "feedback": "Gravity is not weak: an astronaut of $70\\,\\text{kg}$ on the ISS has a weight of about $605\\,\\text{N}$, compared with $687\\,\\text{N}$ at the surface of the Earth. The floating is due to the astronaut and the station falling together."
         },
         {
           "text": "The astronaut and the station fall freely with the same acceleration, so the floor does not press on them.",
@@ -203,27 +203,27 @@
       ],
       "min": 2,
       "question": {
-        "type": "numeric",
-        "prompt": "At what launch speed does the satellite orbit in a circle at an altitude of $400\\,\\text{km}$? Answer in kilometres per second to two decimal places.",
-        "answer": 7.67,
-        "unit": "km/s",
-        "tolerance": 0.001,
-        "hints": [
-          "When the speed is too low, the lowest altitude stays below $400\\,\\text{km}$; when it is too high, the highest altitude rises above $400\\,\\text{km}$. In which direction must the speed be changed?",
-          "Halve the interval: if $7.60\\,\\text{km/s}$ is too low and $7.70\\,\\text{km/s}$ too high, try $7.65\\,\\text{km/s}$ and continue from there.",
-          "A circular orbit is obtained when the gravitational force is exactly the force required by the circular motion: $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$. You can check the result by calculating $v = \\sqrt{\\tfrac{\\gamma M}{r}}$ with $r = 6771\\,\\text{km}$."
-        ],
-        "mistakes": [
+        "type": "choice",
+        "prompt": "Which of these launch speeds gives an orbit from $400\\,\\text{km}$ altitude that is closest to a circle?",
+        "choices": [
           {
-            "value": 7.6,
-            "feedback": "At the speed $7.60\\,\\text{km/s}$ the lowest altitude is about $155\\,\\text{km}$, so the orbit is not a circle. Increase the speed in small steps until the lowest and highest altitudes are almost the same."
+            "text": "$7.60\\,\\text{km/s}$",
+            "feedback": "The lowest altitude is about $155\\,\\text{km}$ and the highest $400\\,\\text{km}$, so the orbit is not a circle."
           },
           {
-            "value": 31.6,
-            "feedback": "In the calculation you put the altitude $h = 400\\,\\text{km}$ in place of the distance $r$. The orbital radius is measured from the centre of the Earth: $r = 6371\\,\\text{km} + 400\\,\\text{km} = 6771\\,\\text{km}$."
+            "text": "$7.67\\,\\text{km/s}$",
+            "correct": true,
+            "feedback": "The lowest altitude is about $396\\,\\text{km}$ and the highest $400\\,\\text{km}$, so the orbit is almost a circle. Calculation with $v = \\sqrt{\\tfrac{\\gamma M}{r}}$ gives the same. Here $\\gamma M \\approx 3.984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$ and $r = R + h = 6771\\,\\text{km}$, so $v \\approx 7.67\\,\\text{km/s}$."
+          },
+          {
+            "text": "$7.70\\,\\text{km/s}$",
+            "feedback": "The lowest altitude is about $400\\,\\text{km}$ and the highest $503\\,\\text{km}$, so the orbit is not a circle."
+          },
+          {
+            "text": "$7.75\\,\\text{km/s}$",
+            "feedback": "The lowest altitude is about $400\\,\\text{km}$ and the highest $686\\,\\text{km}$, so the orbit is not a circle."
           }
-        ],
-        "solution": "**Given:** launch altitude $h = 400\\,\\text{km}$; in the simulation $M = 5.97 \\cdot 10^{24}\\,\\text{kg}$ and $R = 6371\\,\\text{km}$; $\\gamma = 6.674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$\n\n**Find:** the launch speed $v$ of the circular orbit in km/s\n\n**Principle:** In the simulation the circular orbit is found at the speed at which the lowest and highest altitudes of the orbit are equal. The result can be checked by calculation: only gravity acts on the satellite, so it is the net force of the circular motion, $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$.\n\n**Formula:** $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$, from which the mass $m$ cancels and $v = \\sqrt{\\dfrac{\\gamma M}{r}}$, where $r = R + h$\n\n**Conversions:** $r = 6371\\,\\text{km} + 400\\,\\text{km} = 6771\\,\\text{km} = 6.771 \\cdot 10^{6}\\,\\text{m}$\n\n**Substitution:** $$\\begin{aligned} \\gamma M &= 6.674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2} \\\\ &\\quad \\cdot 5.97 \\cdot 10^{24}\\,\\text{kg} \\\\ &= 3.984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2 \\end{aligned}$$, so $v = \\sqrt{\\dfrac{3.984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2}{6.771 \\cdot 10^{6}\\,\\text{m}}} = 7671\\,\\text{m/s} = 7.671\\,\\text{km/s}$\n\n**Answer:** $7.67\\,\\text{km/s}$, to two decimal places, because the step of the speed slider of the simulation is $0.01\\,\\text{km/s}$.\n\n**Reasonableness:** In the simulation at the speed $7.67\\,\\text{km/s}$ the lowest altitude is about $396\\,\\text{km}$ and the highest $400\\,\\text{km}$, and at the speed $7.68\\,\\text{km/s}$ the highest altitude rises to about $432\\,\\text{km}$, so the speed of the circular orbit lies between these. The result is slightly greater than the $7.66\\,\\text{km/s}$ of the ISS in the example, because the orbit is $20\\,\\text{km}$ lower."
+        ]
       }
     },
     {
@@ -382,12 +382,12 @@
       "type": "choice",
       "title": "Find the error",
       "optional": true,
-      "prompt": "A student calculates the orbital speed of the ISS when the station orbits at an altitude of $420\\,\\text{km}$. They write\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{\\gamma M}{h}} \\\\ &= \\sqrt{\\frac{3.984 \\cdot 10^{14}}{420\\,000}}\\,\\text{m/s} \\\\ &\\approx 30.8\\,\\text{km/s} \\end{aligned}$$\n\nwhere they have calculated $\\gamma M = 6.674 \\cdot 10^{-11} \\cdot 5.97 \\cdot 10^{24}\\,\\text{m}^3/\\text{s}^2 = 3.984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$.\n\nWhere is the error?",
+      "prompt": "A student calculates the orbital speed of the ISS when the station orbits at an altitude of $420\\,\\text{km}$. They write\n\n$$\\begin{aligned} v &= \\sqrt{\\frac{\\gamma M}{h}} \\\\ &= \\sqrt{\\frac{3.984 \\cdot 10^{14}}{420\\,000}}\\,\\text{m/s} \\\\ &\\approx 30.8\\,\\text{km/s} \\end{aligned}$$\n\nwhere they have calculated $\\gamma M = 6.674 \\cdot 10^{-11}$ $\\cdot 5.97 \\cdot 10^{24}\\,\\text{m}^3/\\text{s}^2$ $= 3.984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2$.\n\nWhere is the error?",
       "choices": [
         {
           "text": "The altitude $h$ has been put in the formula, although the orbital radius is measured from the centre of the Earth: $r = R + h = 6791\\,\\text{km}$.",
           "correct": true,
-          "feedback": "Correct. The gravitational force depends on the distance from the centre of the Earth, not from the surface. With the correct radius $r = 6.791 \\cdot 10^{6}\\,\\text{m}$ the speed is $7.66\\,\\text{km/s}$. The result $30.8\\,\\text{km/s}$ is almost four times the correct speed."
+          "feedback": "Correct. The gravitational force depends on the distance from the centre of the Earth, not from the surface. With the correct radius $r = 6.791 \\cdot 10^{6}\\,\\text{m}$ the speed is $7.66\\,\\text{km/s}$. The result $30.8\\,\\text{km/s}$ is about four times the correct speed."
         },
         {
           "text": "The mass of the station should also have been put in the formula.",
@@ -462,9 +462,9 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. The mass of Mars from the orbit of its moon",
-      "prompt": "The moon of Mars, Phobos, orbits Mars in a nearly circular orbit of radius $9376\\,\\text{km}$, and its orbital period is $7\\,\\text{h}\\;39\\,\\text{min}$. Calculate the mass of Mars in kilograms. Write the power of ten with the e notation: for example, $5.00 \\cdot 10^{23}$ is written 5.00e23.",
-      "answer": 6.43e+23,
-      "unit": "kg",
+      "prompt": "The moon of Mars, Phobos, orbits Mars in a nearly circular orbit of radius $9376\\,\\text{km}$, and its orbital period is $7\\,\\text{h}\\;39\\,\\text{min}$. Calculate the mass of Mars. Give the answer in units of $10^{23}\\,\\text{kg}$.",
+      "answer": 6.43,
+      "unit": "10²³ kg",
       "tolerance": 0.02,
       "hints": [
         "Only the gravity of Mars acts on Phobos. Which equation says that the gravitational force is the net force of the circular motion?",
@@ -473,7 +473,7 @@
       ],
       "mistakes": [
         {
-          "value": 6.89e+23,
+          "value": 6.89,
           "feedback": "You wrote the orbital period as $7.39\\,\\text{h}$. The time $7\\,\\text{h}\\;39\\,\\text{min}$ is $7 \\cdot 3600\\,\\text{s} + 39 \\cdot 60\\,\\text{s} = 27\\,540\\,\\text{s}$."
         }
       ],

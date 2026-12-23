@@ -7,7 +7,10 @@
       "text": "Raskauden seurannassa ultraäänilaite lähettää pulssin vatsan iholta. Sikiön pään pinnalta heijastunut kaiku palaa anturiin $91{,}0\\,\\mu\\text{s}$:n kuluttua. Ääni etenee kudoksessa nopeudella $1540\\,\\text{m/s}$. Kuinka syvällä ihon pinnasta sikiön pää on? Anna vastaus senttimetreinä.",
       "answer": 7.01,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 14.01, "feedback": "Mieti, minkä matkan ääni kulkee mitatussa ajassa. Kulkeeko ääni vain menomatkan vai myös takaisin?"}
+      ]
     },
     {
       "id": "fy5-17-L1-02",
@@ -23,7 +26,10 @@
       "text": "Veneen kaikuluotain lähettää äänipulssin suoraan alaspäin järveen. Kaiku pohjasta palaa $32{,}0\\,\\text{ms}$:n kuluttua. Ääni etenee järvivedessä nopeudella $1480\\,\\text{m/s}$. Kuinka syvä järvi on tässä kohdassa? Anna vastaus metreinä.",
       "answer": 23.7,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 47.36, "feedback": "Mieti, minkä matkan ääni kulkee mitatussa ajassa. Kulkeeko ääni vain menomatkan vai myös takaisin?"}
+      ]
     },
     {
       "id": "fy5-17-L1-04",
@@ -31,7 +37,10 @@
       "text": "Lepakko huomaa yöperhosen: kaiku palaa $15\\,\\text{ms}$ äännähdyksen jälkeen. Ääni etenee ilmassa nopeudella $343\\,\\text{m/s}$. Kuinka kaukana yöperhonen on? Oletetaan, että lepakko ja perhonen pysyvät tänä aikana paikallaan. Anna vastaus metreinä.",
       "answer": 2.6,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.145, "feedback": "Mieti, minkä matkan ääni kulkee mitatussa ajassa. Kulkeeko ääni vain menomatkan vai myös takaisin?"}
+      ]
     },
     {
       "id": "fy5-17-L1-05",
@@ -39,7 +48,10 @@
       "text": "Tsunami tulee mannerjalustalle eli matalalle merialueelle rannikon edustalla, jossa meri on $50\\,\\text{m}$ syvä. Aallonpituus on paljon suurempi kuin syvyys. Kuinka suuri on tsunamin nopeus? Anna vastaus metreinä sekunnissa.",
       "answer": 22,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 490.5, "feedback": "Tarkista nopeuden kaava matalassa vedessä. Mikä viimeinen laskutoimitus puuttuu?"}
+      ]
     },
     {
       "id": "fy5-17-L1-06",
@@ -142,6 +154,9 @@
       "tolerance": 0.04,
       "hints": [
         "Arvo löytyy MAFY-taulukon kohdasta *Aaltoliike*, taulukosta *Äänen nopeuksia eri väliaineissa*."
+      ],
+      "mistakes": [
+        {"value": 28.04, "feedback": "Mieti, minkä matkan ääni kulkee mitatussa ajassa. Kulkeeko ääni vain menomatkan vai myös takaisin?"}
       ]
     }
   ],
@@ -162,15 +177,21 @@
       "text": "Kilpirauhasen kuvassa halutaan erottaa toisistaan rakenteet, joiden väli on $0{,}300\\,\\text{mm}$. Oletetaan, että kaksi rajapintaa erottuu toisistaan, kun niiden väli on vähintään kaksi aallonpituutta. Ääni etenee kudoksessa nopeudella $1540\\,\\text{m/s}$. Mikä on pienin taajuus, jolla tämä onnistuu? Anna vastaus megahertseinä.",
       "answer": 10.3,
       "unit": "MHz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.133, "feedback": "Kuinka monen aallonpituuden päässä rajapintojen pitää olla, että ne erottuvat?"}
+      ]
     },
     {
       "id": "fy5-17-L2-03",
       "level": 2,
       "text": "Ultraäänilaite lähettää uuden pulssin vasta, kun edellisen pulssin kaiku syvimmästä kuvattavasta kohdasta on palannut. Vatsaa kuvataan $20\\,\\text{cm}$:n syvyyteen asti, ja ääni etenee kudoksessa nopeudella $1540\\,\\text{m/s}$. Kuinka monta pulssia sekunnissa laite voi enintään lähettää? Anna vastaus kilohertseinä (kilohertsi tarkoittaa tuhatta pulssia sekunnissa).",
-      "answer": 3.9,
+      "answer": 3.85,
       "unit": "kHz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.7, "feedback": "Mieti, minkä matkan ääni kulkee ennen seuraavaa pulssia. Kulkeeko ääni vain menomatkan vai myös takaisin?"}
+      ]
     },
     {
       "id": "fy5-17-L2-04",
@@ -178,7 +199,10 @@
       "text": "Seismografiasema havaitsee, että S-aalto saapuu $14{,}0\\,\\text{s}$ P-aallon jälkeen. P-aallon nopeus on $6{,}0\\,\\text{km/s}$ ja S-aallon $3{,}5\\,\\text{km/s}$. Kuinka monta sekuntia ennen P-aallon saapumista järistys tapahtui? Anna vastaus sekunteina.",
       "answer": 20,
       "unit": "s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 33.6, "feedback": "Tämä on S-aallon kulkuaika. Kysytään aikaa ennen P-aallon tuloa."}
+      ]
     },
     {
       "id": "fy5-17-L2-05",
@@ -288,7 +312,7 @@
         "concept",
         "reasoning"
       ],
-      "text": "Kaksi seismografiasemaa A ja B mittaa saman maanjäristyksen. Asemalla A S-aalto saapuu $8{,}0\\,\\text{s}$ P-aallon jälkeen. Asemalla B S-aalto saapuu $24{,}0\\,\\text{s}$ P-aallon jälkeen. Asemat eivät tiedä, milloin järistys tapahtui.\n\nOletetaan, että P-aallon nopeus on $6{,}0\\,\\text{km/s}$ ja S-aallon nopeus $3{,}5\\,\\text{km/s}$ koko matkalla kummallekin asemalle. Luvut ovat esimerkkiarvoja.\n\nMiten asemien etäisyydet järistyksen alkukohdasta suhtautuvat toisiinsa eli kumpi on kauempana ja kuinka paljon?",
+      "text": "Kaksi seismografiasemaa A ja B mittaa saman maanjäristyksen. Asemalla A S-aalto saapuu $8{,}0\\,\\text{s}$ P-aallon jälkeen. Asemalla B S-aalto saapuu $24{,}0\\,\\text{s}$ P-aallon jälkeen. Asemat eivät tiedä, milloin järistys tapahtui.\n\nOletetaan, että P-aallon nopeus on $6{,}0\\,\\text{km/s}$ ja S-aallon nopeus $3{,}5\\,\\text{km/s}$ koko matkalla kummallekin asemalle. Luvut ovat esimerkkiarvoja.\n\nMiten asemien etäisyydet järistyksen alkukohdasta suhtautuvat toisiinsa eli kumpi on kauempana ja kuinka monta kertaa kauempana?",
       "answer": "Asema B on kolme kertaa niin kaukana järistyksestä kuin asema A.",
       "unit": "",
       "tolerance": 0.02,
@@ -331,11 +355,14 @@
     {
       "id": "fy5-17-L2-09",
       "level": 2,
-      "text": "Kuvassa on ultraäänilaitteen A-kuvaus reidestä. A-kuvaus näyttää kaiut ajan funktiona. Kaiut A, B ja C tulevat kolmelta kudosrajalta. Anturi on ihon pinnalla, ja pulssi lähtee hetkellä nolla. Ääni etenee kudoksessa nopeudella $1540\\,\\text{m/s}$. Kaiku C tulee reisiluun pinnalta. Lue kuvasta kaiun C hetki. Kuinka syvällä ihon pinnasta luun pinta on? Anna vastaus senttimetreinä.",
+      "text": "Kuvassa on ultraäänilaitteen A-kuvaus reidestä. A-kuvaus näyttää kaiut ajan funktiona. Kaiut A, B ja C tulevat kolmelta kudosrajalta. Anturi on ihon pinnalla, ja pulssi lähtee hetkellä nolla. Ääni etenee kudoksessa nopeudella $1540\\,\\text{m/s}$. Kaiku C tulee reisiluun pinnalta. Lue kuvasta kaikujen A ja C hetket. Kuinka kaukana toisistaan rajapinnat A ja C ovat syvyyssuunnassa? Anna vastaus senttimetreinä.",
       "figure": "fy5-17/a-scan",
-      "answer": 6.93,
+      "answer": 5.39,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10.78, "feedback": "Mieti, minkä matkan ääni kulkee mitatussa ajassa. Kulkeeko ääni vain menomatkan vai myös takaisin?"}
+      ]
     },
     {
       "id": "fy5-17-L2-10",
@@ -357,15 +384,18 @@
       "text": "Lepakko lentää suoraan kohti ladon seinää nopeudella $10\\,\\text{m/s}$ ja päästää äännähdyksen. Se kuulee kaiun seinästä $40\\,\\text{ms}$ myöhemmin. Ääni etenee ilmassa nopeudella $343\\,\\text{m/s}$. Kuinka kaukana seinästä lepakko oli, kun se päästi äännähdyksen? Anna vastaus metreinä.",
       "answer": 7.06,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 14.12, "feedback": "Mieti, minkä matkan ääni kulkee mitatussa ajassa. Kulkeeko ääni vain menomatkan vai myös takaisin?"}
+      ]
     },
     {
       "id": "fy5-17-L3-02",
       "level": 3,
-      "text": "Ihon alla on $4{,}0\\,\\text{cm}$ paksu rasvakerros, jossa ääni etenee nopeudella $1450\\,\\text{m/s}$. Sen alla on lihas, jossa ääni etenee nopeudella $1580\\,\\text{m/s}$. Lihaskerroksen alapinnalta palaa kaiku $80{,}0\\,\\mu\\text{s}$ pulssin lähettämisen jälkeen. Kuinka syvällä ihon pinnasta rajapinta oikeasti on? Anna vastaus senttimetreinä.",
-      "answer": 5.96,
+      "text": "Ihon alla on $4{,}0\\,\\text{cm}$ paksu rasvakerros, jossa ääni etenee nopeudella $1450\\,\\text{m/s}$. Sen alla on lihas, jossa ääni etenee nopeudella $1580\\,\\text{m/s}$. Lihaskerroksen alapinnalta palaa kaiku $80{,}0\\,\\mu\\text{s}$ pulssin lähettämisen jälkeen. Kuinka paksu lihaskerros on? Anna vastaus senttimetreinä.",
+      "answer": 1.96,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.021
     },
     {
       "id": "fy5-17-L3-03",
@@ -373,7 +403,10 @@
       "text": "Valtamerellä, jonka syvyys on $4000\\,\\text{m}$, tsunamin aallonpituus on $200\\,\\text{km}$. Tsunami etenee rannikolle, jossa veden syvyys on $10\\,\\text{m}$. Aallon jaksonaika pysyy samana koko matkan. Mikä on tsunamin aallonpituus rannikon matalassa vedessä? Anna vastaus kilometreinä.",
       "answer": 10,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.5, "feedback": "Nopeus ei ole suoraan verrannollinen syvyyteen. Katso nopeuden kaavaa."}
+      ]
     },
     {
       "id": "fy5-17-L3-04",
@@ -421,7 +454,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Merenpohjan järistys synnyttää tsunamin. Tsunami etenee suoraan rannikolle kolmen osuuden kautta. Taulukossa on osuuksien pituudet ja veden syvyydet (esimerkkiaineisto). Oletetaan, että syvyys on jokaisella osuudella vakio. Oletetaan myös, että aallonpituus on kaikilla osuuksilla noin $200\\,\\text{km}$ valtamerellä ja yli $10\\,\\text{km}$ myös rannikolla. Aallon nopeus noudattaa kaavaa $v = \\sqrt{g h}$.\n\na) Laske tsunamin kulkuaika jokaisella osuudella ja koko matkalla.\n\nb) Vertaa osuuksien 1 ja 3 kulkuaikoja. Selitä, miksi lyhyin osuus vie kuitenkin yli puolet osuuden 1 ajasta. Perustele myös, miksi kaava on käypä viimeisellä osuudella.\n\nVastauslaatikkoon kirjoitetaan a-kohdan koko matkan kulkuaika minuutteina.",
+      "text": "Merenpohjan järistys synnyttää tsunamin. Tsunami etenee suoraan rannikolle kolmen osuuden kautta. Taulukossa on osuuksien pituudet ja veden syvyydet (esimerkkiaineisto). Oletetaan, että syvyys on jokaisella osuudella vakio. Oletetaan myös, että aallonpituus on valtamerellä noin $200\\,\\text{km}$ ja rannikollakin yli $10\\,\\text{km}$, eli se on kaikilla osuuksilla paljon suurempi kuin veden syvyys. Aallon nopeus noudattaa kaavaa $v = \\sqrt{g h}$.\n\na) Laske tsunamin kulkuaika jokaisella osuudella ja koko matkalla.\n\nb) Vertaa osuuksien 1 ja 3 kulkuaikoja. Selitä, miksi lyhyin osuus vie kuitenkin yli puolet osuuden 1 ajasta. Perustele myös, miksi kaavaa voi käyttää viimeisellä osuudella.\n\nVastauslaatikkoon kirjoitetaan a-kohdan koko matkan kulkuaika minuutteina.",
       "answer": 57,
       "unit": "min",
       "tolerance": 0.03,

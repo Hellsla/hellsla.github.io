@@ -16,5 +16,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-ratanopeus": "The speed on the circle is $v = \\tfrac{2\\pi r}{T}$, and the velocity keeps changing direction.",
+    "card:fy4-newtonin-toinen-laki": "Net force and acceleration point the same way: $\\Sigma\\overline{F} = m\\overline{a}$.",
+    "card:fy4-voimakuvio": "The free-body diagram shows which forces make up the net force.",
+    "card:fy4-paino": "On a hump and in a dip, one of the forces is the weight $G = mg$.",
+    "card:fy4-lepokitka": "Static friction is at most $\\mu_0 N$."
+  }
 }

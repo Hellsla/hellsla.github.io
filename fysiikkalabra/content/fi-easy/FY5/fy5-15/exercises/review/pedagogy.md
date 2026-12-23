@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c8f0184bb231b4f0
+CONTENT-HASH: b5b98399966a24b9
 
 ## Blocking
-None.
 
 ## Polish
-- Choice 10^-3 feedback is awkward ("vastaisi tulosta vain, jos"); write "Tämä on teho wateissa, ei intensiteetti."
-- Solution's sensibility check adds a decibel calculation not asked; fine but long on a phone.
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L2-10: 8,0·10^-7 W/m^2 (factor over 3) gives 10^-6; distractors consistent. Followable; no disclosure.
+- Delta only: L3-01 question, answer, tolerance, solution and answers.py.
+- The task is in short clear sentences, asks for the rise and states the precision, which the data support.
+- Tolerance 0.02 is relative, so $4{,}6\,\text{dB}$ is accepted.
+- The solution reaches $\Delta L = 4{,}63\,\text{dB}$ step by step and checks it for reasonableness.

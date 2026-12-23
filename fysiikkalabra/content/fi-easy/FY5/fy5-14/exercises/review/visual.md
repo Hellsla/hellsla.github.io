@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e30e1c2845449ab0
-SCOPE: delta added-exercise from 089bb944e1a97cda base 16be6589b711
+CONTENT-HASH: e0e8d3fa9993c374
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] solutions.md fy5-14-L2-07 (14-18), Muunnokset — the unit "m/s" is plain text on a line the delta did not change — write $\text{m/s}$.
 
 ## Checked
-- Delta: fy5-14-L1-11 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
+- Delta, solutions open at 1280 px: open-exercises-1280-4 (14-4), open-exercises-L2-1280-3 (14-14), -7 (14-18), -10 (14-20), composed side by side at 75 %.
+- New numbers, cm answer box and chains render; nothing clipped; the short sentences of Selkeä suomi read clearly.
+- Other changed lines judged from the diff. No figures changed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

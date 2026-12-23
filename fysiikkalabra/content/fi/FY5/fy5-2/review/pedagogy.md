@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: b59aae31de987181
+CONTENT-HASH: 9fa7ec3c62b83341
 
 ## Blocking
 
 ## Polish
-- Sim backdrop (390 px): the sand floor gradient runs into the "Voimakuvio" panel with little separation; harmless, the label stays legible.
+- content/fi/FY5/fy5-2/lesson.md:64 — the Momenttipisteen valinta paragraph is far over 120 words — split before "Jos voima ei ole kohtisuorassa" and before "Kuvassa tangon".
+- content/fi/FY5/fy5-2/lesson.md:38 — the kaatuminen paragraph is also long — start a new paragraph at "Kaatuminen on kiertymistä".
+- content/fi/FY5/fy5-2/inquiry.json:125 — Koe 1 asks for "ainakin kolmella" positions but the experiment reveals after two (line 159) — set "min" to 3 or write "ainakin kahdella".
 
 ## Checked
-- Full review because sim.js changed; the change is graphics only. The 390 and 1280 px captures show the same texts, numbers, sliders, readout and boxes (Käyttöohje, Mallin oletukset, Laskennan selitys) as the lesson describes.
-- Tilannekuva: wood-grain plank, crate and wooden supports are recognisable and uncluttered; the xpp dashed line and the floor scale are legible; the green or red ball is not the only carrier (the readout says "lankku on tasapainossa"); the force diagram keeps red arrows with labels, drawn to one scale, and the shading adds no clutter and no answer.
-- The learning path is intact: hook, optional retrieval, two predictions refutable by koe-1 and koe-2 (min 2, locked parameters), sim, conclusion explain, worked example in 7 stages, error-spotting, own drawing, transfer, checks, exit ticket; one lesson's workload.
-- Slot goals met (both equilibrium conditions, moment point, support forces, tipping, components); feedback is gated on commitment and repairs the misconceptions (equal halves, longer arm, both grow, tips as soon as past the support).
-- The sim is meaningful to move: the support forces and the xpp change with the sliders; the model says its simplifications; values are called model values.
-- Finnish and terms (tasapaino, momenttiehto, painopiste, tukivoima) match the glossary.
+- Read: full pedagogy packet (lesson, inquiry, exit ticket, sim-spec); contact sheets 1–2, lab-1280, theory-1280 1–2, sovella-390-2, ennusta-390-2, exp-koe-2-390-1, tarkista-1280-2. Exercise set not judged.
+- Opening question answered by both experiments and theory; goals match slot, fy5-1 recalled.
+- Both predictions are committed before evidence; the experiments can refute each wrong option (support forces, tipping at 3,5 m).
+- Variable control: each experiment varies one quantity; checked values 49/147 N, 47 N, x_pp 3,0 m.
+- Force diagrams: error item has one recognisable error, the student draws the springboard alone, diagrams precede equations.
+- Worked example staged in seven steps; hirsi figure matches text.
+- Simulation readable at 390 and 1280 px; long texts behind closed boxes.
+- Exit ticket tests the two equilibrium conditions.

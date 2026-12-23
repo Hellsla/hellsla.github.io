@@ -105,12 +105,12 @@ The rotation period of Mars is almost the same as that of the Earth, but its mas
 **Find:** the change in the orbital speed $\Delta v = v_2 - v_1$ in metres per second
 **Principle:** The orbit stays nearly a circle all the time, so at both altitudes the orbital speed is the circular-orbit speed determined by gravity. Braking lowers the orbit, and the circular-orbit speed is greater lower down, so the station ends up moving faster.
 **Formula:** $$\begin{aligned} \Sigma F &= m a_\text{n} \\ \gamma\dfrac{Mm}{r^2} &= m\dfrac{v^2}{r} \\ v &= \sqrt{\dfrac{\gamma M}{r}} \\ \Delta v &= v_2 - v_1 \\ v_1 &= \sqrt{\dfrac{\gamma M}{R + h_1}} \\ v_2 &= \sqrt{\dfrac{\gamma M}{R + h_2}} \end{aligned}$$
-**Conversions:** $r_1 = 6771\,\text{km} = 6.771 \cdot 10^{6}\,\text{m}$, $r_2 = 6769\,\text{km} = 6.769 \cdot 10^{6}\,\text{m}$, and $\gamma M = 3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. The two speeds are almost equal and their difference is only about one metre per second, so intermediate results are not rounded before the subtraction: the speeds are calculated to two decimal places and only then subtracted.
-**Substitution:** $v_1 = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6.771 \cdot 10^{6}\,\text{m}}} = 7671.03\,\text{m/s}$, $v_2 = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6.769 \cdot 10^{6}\,\text{m}}} = 7672.17\,\text{m/s}$, so $\Delta v = 7672.17\,\text{m/s} - 7671.03\,\text{m/s} = 1.13\,\text{m/s}$
+**Conversions:** $r_1 = 6771\,\text{km} = 6.771 \cdot 10^{6}\,\text{m}$, $r_2 = 6769\,\text{km} = 6.769 \cdot 10^{6}\,\text{m}$, and $\gamma M = 3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. The two speeds are almost equal and their difference is only about one metre per second, so intermediate results are not rounded before the subtraction: the speeds are calculated to three decimal places and only then subtracted.
+**Substitution:** $v_1 = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6.771 \cdot 10^{6}\,\text{m}}} = 7671.033\,\text{m/s}$, $v_2 = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6.769 \cdot 10^{6}\,\text{m}}} = 7672.166\,\text{m/s}$, so $\Delta v = 7672.166\,\text{m/s} - 7671.033\,\text{m/s} = 1.133\,\text{m/s}$
 **Answer:** The orbital speed increases by about $1.13\,\text{m/s}$. Three significant figures as in the mass of the Earth $5.97 \cdot 10^{24}\,\text{kg}$: the altitudes are here treated as exact values of the model, because the task gives no measurement uncertainty for them.
 
-The difference $2\,\text{km}$ of altitudes measured to the nearest kilometre would have only one significant figure, and the result would be about $1\,\text{m/s}$.
-**Reasonableness:** The radius decreases by only $2\,\text{km}$, about $0.03\,\%$, so the change in speed is small: $1.13\,\text{m/s}$ is about $0.015\,\%$ of the speed $7671\,\text{m/s}$, which fits such a small change in radius. The sign is positive, although the air brakes the station: the orbit descends, and lower down gravity requires a greater speed.
+The difference of $2\,\text{km}$ between altitudes measured to the nearest kilometre would have only one significant figure, and the result would be about $1\,\text{m/s}$.
+**Reasonableness:** The radius decreases by only $2\,\text{km}$, about $0.03\,\%$, so the change in speed is small: $1.13\,\text{m/s}$ is about $0.015\,\%$ of the speed $7671\,\text{m/s}$, which fits such a small change in radius. The sign is positive, although the air resists the motion of the station: the orbit descends, and lower down gravity requires a greater speed.
 
 ## fy5-6-L3-03
 **Given:** mass of the Earth $M = 5.97 \cdot 10^{24}\,\text{kg}$ and radius $R = 6371\,\text{km}$, $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; the Earth is assumed to be a sphere
@@ -128,12 +128,12 @@ The real rotation period, about $24\,\text{h}$, is about $17$ times longer, so w
 
 ## fy5-6-L1-06
 **Find:** why the astronaut floats on the space station although the gravity of the Earth acts on him or her.
-**Principle:** At the altitude of the station the distance from the centre of the Earth is about $6\,\%$ greater than at the surface, so the gravitational force is still about $88\,\%$ of its value at the surface.
+**Principle:** At the altitude of the station the distance from the centre of the Earth is about $6\,\%$ greater than at the surface, so the gravitational force is still about $89\,\%$ of its value at the surface.
 
 The station and the astronaut move under gravity alone with the same acceleration, that is, they are in free fall. Weightlessness means the absence of a normal force, not the absence of gravity.
 **Model answer:** The astronaut and the station are in free fall with the same acceleration, so the station does not push the astronaut with a normal force. He or she floats inside the station although the gravitational force acts on him or her.
 
-The option saying that gravity is almost absent at that altitude is wrong, because the force is still about $88\,\%$ of its value at the surface.
+The option saying that gravity is almost absent at that altitude is wrong, because the force is still about $89\,\%$ of its value at the surface.
 
 The centrifugal force is not a force acting on the astronaut in an inertial frame, so it is not needed in the explanation: gravity is the only force and it is the net force of the circular motion, so the forces do not cancel each other.
 
@@ -193,7 +193,7 @@ A greater force really does act on the heavier satellite, but its mass is also g
 **Answer:** the orbital speed of the heavier satellite is $7.45\,\text{km/s}$, three significant figures as in the mass of the Earth. The forces are $3.87\,\text{kN}$ and $15.5\,\text{kN}$, so the force is four times as great on the heavier satellite.
 
 The error: the student takes into account only the increase in the force but not that the mass to be accelerated also becomes four times as great. The orbital speed of the lighter satellite is the same $7.45\,\text{km/s}$.
-**Reasonableness:** The force and the circular motion agree: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7.171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, the same as $F_2$. The ISS orbits at an altitude of $400\,\text{km}$ at the speed $7.66\,\text{km/s}$, and at an altitude of $800\,\text{km}$ the speed must indeed be slightly lower.
+**Reasonableness:** The force and the circular motion agree: $\tfrac{m v^2}{r} = \tfrac{2000\,\text{kg} \cdot (7454\,\text{m/s})^2}{7.171 \cdot 10^{6}\,\text{m}} = 15\,496\,\text{N}$, the same as $F_2$. The ISS orbits at an altitude of $400\,\text{km}$ at the speed $7.67\,\text{km/s}$, and at an altitude of $800\,\text{km}$ the speed must indeed be slightly lower.
 
 ## fy5-6-L3-04
 **Given:** $r$ and $T$ for planets b, c, d and e from the table, $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; the mass of the star is unknown
@@ -217,7 +217,7 @@ The correct orbital period is about $15.7\,\text{d}$, and the listed $7.82\,\tex
 Explanation: for each revolution two dimmings of brightness have been interpreted as transits (for example also the moment when the planet passes behind the star), or the transits of two different planets have been mixed up, so that the observed interval is half of the real orbital period.
 **Reasonableness:** The mass of the star is $$\begin{aligned} &1.588 \cdot 10^{30}\,\text{kg} : 1.99 \cdot 10^{30}\,\text{kg} \\ &\approx 0.80 \end{aligned}$$ solar masses, which is of the order of magnitude of an ordinary star.
 
-The corrected orbital period of planet d fits its position in the orbit: it lies between those of planets c ($7.57\,\text{d}$) and e ($31.4\,\text{d}$), just as the orbital radius $17.0 \cdot 10^{9}\,\text{m}$ lies between the radii $10.5 \cdot 10^{9}\,\text{m}$ and $27.0 \cdot 10^{9}\,\text{m}$.
+The corrected orbital period of planet d fits the position of its orbit: it lies between those of planets c ($7.57\,\text{d}$) and e ($31.4\,\text{d}$), just as the orbital radius $17.0 \cdot 10^{9}\,\text{m}$ lies between the radii $10.5 \cdot 10^{9}\,\text{m}$ and $27.0 \cdot 10^{9}\,\text{m}$.
 
 ## fy5-6-L3-05
 **Given:** altitudes $h_\text{A} = 400\,\text{km}$ and $h_\text{B} = 1000\,\text{km}$, mass of the Earth $M = 5.97 \cdot 10^{24}\,\text{kg}$ and radius $R = 6371\,\text{km}$, $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; air resistance and the effect of the masses of the satellites are assumed to be negligible
@@ -336,7 +336,7 @@ Part c): the data support the law, because the points of the five planets lie on
 
 With NASA's values the ratio $\tfrac{T^2}{a^3}$ stays the same to within about $0.2\,\%$ from Mercury to Mars and for Jupiter, and in the table of five planets the ratios differ from each other by less than $0.4\,\%$.
 
-The outermost planets deviate more: the ratio of Uranus is about $0.3\,\%$, that of Saturn about $1.3\,\%$ and that of Neptune about $2.5\,\%$ below the value of the Earth.
+For the outermost planets the ratio calculated from the table values deviates more, for Neptune by about $2.5\,\%$. This is not a deviation from Kepler's law: for these planets the mean distance and the orbital period in the table do not correspond exactly to each other.
 
 Part d): NASA's value is $687.0\,\text{d}$, so the difference is $0.1\,\text{d}$, about $0.02\,\%$.
 

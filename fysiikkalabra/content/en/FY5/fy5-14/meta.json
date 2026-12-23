@@ -24,5 +24,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-pitkittainen-aaltoliike": "In a longitudinal wave the vibration is along the direction of travel.",
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Wave speed, frequency and wavelength: $v = f\\lambda$.",
+    "card:fy5-summa-aalto": "The displacements of meeting waves are added.",
+    "card:fy5-perustaajuus": "On a string, or a tube open at both ends, the natural frequencies are multiples of the lowest."
+  }
 }

@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 089ea515c7adfd26
+CONTENT-HASH: 8960cb5680b68c75
 
 ## Blocking
 
 ## Polish
-- [Minor] Pisteytys-otsikko ("Pisteytä oma vastauksesi · enintään 20 p") – 390 px:n leveydellä yksittäinen "p" jää omalle riville (contact-6 #70, contact-11 #123) – käytä sitomatonta välilyöntiä ("20 p") tai lyhennä otsikkoa.
-- [Minor] Johdanto ja kokeen rakenne – pistemäärät "enintään 20 p", "120 p:n" ovat tavallista tekstiä, vaikka muut luvut ja yksiköt ovat LaTeXia – "p" ei ole SI-yksikkö, joten jätä sellaisenaan, mutta pidä muoto yhtenäisenä kaikkialla (esim. "20 p" aina sitomattomalla välilyönnillä).
-- [Minor] fy5-k3-fbd – $\overline{v}$ ja $\overline{a}$ alkavat eri korkeudelta kuin $\overline{F}$ ja ovat eri pituisia – nuolet vaikuttavat irrallisilta; piirrä $\overline{F}$ ja $\overline{a}$ samalta lähtökohdalta ja samaan suuntaan, $\overline{v}$ kamerasta sivulle.
-- [Minor] Mallivastauksen SIJOITUS-lohkot – välitulos 7671 m/s on neljällä merkitsevällä numerolla, vastaus kolmella (7,67 km/s) – ok, mutta kerro lyhyesti, että välitulos pyöristetään vasta lopuksi.
+- [Minor] Pisteytysotsikot "… enintään 15 p" / "20 p" — 390 px:llä "p" jää yksin riville — sitomaton välilyönti (jaettu malli).
+- [Minor] Osien ohjerivi ("vastaa 2 tehtävään 4:stä …") alkaa omalla rivillään pienellä kirjaimella — iso alkukirjain (jaettu malli).
+- [Minor] solutions.md fy5-k1 a — M₂:n laskuketju nousee erilliseen laatikkoon keskelle virkettä "… = 30 Nm ja [laatikko]." — kirjoita M₂ omaksi virkkeekseen.
 
 ## Checked
-- Avattu: FY5-koe-top-1280, fig-1…fig-8 (390 px: värähtelykuvaajat, taajuuskuvaajat, hyppylauta, voimakuvio, satelliittikamera, T²(l)-kuvaaja, seisovat aallot, 2d(t)-kuvaaja).
-- Contact sheets 1, 6 ja 11 (kokeen alku, pisteytys, osat 2 ja 3, mallivastaukset, yleiset virheet).
-- Page 1280 part 20 (laskuketju, Kaava-lohko, yhtäsuuruusmerkit kohdakkain) ja osa-2-390-12 (sijoitusrivit ja Järkevyys puhelimella).
-- Kuvissa nimiöt LaTeXia, akselit ja yksiköt merkitty, mittauspisteet ja sovitettu suora eroteltu, voima punainen/nopeus sininen/kiihtyvyys oranssi.
+- Delta by the caller's scope (packet says full): since the last full PASS only the panel B label in figure fy5-k oscillation moved; text unchanged, so its Polish items are carried.
+- Own captures of the current preview page: that figure at 360, 390, 1280 px (label clear); all 8 figures at 390 px; first screen at 390 px.
+- No page overflow or KaTeX errors at 360, 390, 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -121,7 +121,7 @@ def ranges():
 def timbre():
     f = Fig("fy514-timbre", 372, "Kaavakuva kahdesta äänestä, joilla on sama perustaajuus 220 hertsiä. Ylhäällä äänirauta, alhaalla "
             "kitara. Vasemmalla paine ajan funktiona: ääniraudan käyrä on siniaalto, kitaran käyrä on mutkikkaampi, mutta "
-            "kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: äänirauralla on yksi "
+            "kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: ääniraudalla on yksi "
             "piikki 220 hertsin kohdalla, kitaralla piikit 220, 440, 660, 880 ja 1100 hertsin kohdalla eli perustaajuuden "
             "monikerroilla, ja piikit pienenevät taajuuden kasvaessa.")
     amps = ((1.0,), (1.0, 0.62, 0.42, 0.24, 0.14))
@@ -265,8 +265,8 @@ def beats_task():
     so the band between the envelope ±2A|cos(π Δf t)| is filled (lesson-answers huojunta-*). Loud moments 0,25 s apart."""
     f = Fig("fy514-huoj", 300, "Kuvaaja: kahden yhtä aikaa soivan ääniraudan yhteinen ääni mikrofonilla mitattuna, paine ajan funktiona "
             "nollasta yhteen sekuntiin. Aika-akselilla apuviivat 0,1 sekunnin välein ja lukuarvot 0,2 sekunnin välein. Värähtely on niin tiheää, "
-            "että se näkyy täytettynä sinisenä alueena. Alueen leveys vaihtelee: se on suurimmillaan hetkillä 0, 0,25, 0,50, "
-            "0,75 ja 1,00 sekuntia ja kapenee lähes nollaan näiden puolivälissä.")
+            "että se näkyy täytettynä sinisenä alueena. Alueen korkeus vaihtelee: se on suurimmillaan hetkillä 0, 0,25, 0,50, "
+            "0,75 ja 1,00 sekuntia ja madaltuu lähes nollaan näiden puolivälissä.")
     ax = Axes(f, (80, 262), (480, 64), x=(0, 1.0), y=(-1.2, 1.2), xticks=[0.1 * k for k in range(1, 11)], yticks=[],
               xlabel=r"t\ (\text{s})", ylabel=r"p",
               xfmt=lambda v: ("0{,}" + str(round(v * 10)) if round(v * 10) < 10 else "1{,}0") if round(v * 10) % 2 == 0 else "")

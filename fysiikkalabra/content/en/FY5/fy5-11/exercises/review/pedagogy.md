@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 2ad7083dd45f5c91
-none
+CONTENT-HASH: eff179880a88aacb
 
 ## Blocking
-(none)
 
 ## Polish
-- solutions.md:152 (L2-06 Reasonableness) — a stray "c)" in the middle of the paragraph, left over from merging two sentences, and the same ratios are stated twice (the rule, then the matching observations) — delete "c) " and the repeated list, or keep only the observation-to-ratio matching.
-- solutions.md:300, 311 (L2-09, L2-10) — heading "Reading the graph" for a diagram — "Reading the figure" (carried over from my last report).
-- solutions.md:~138 (L2-09 Reasonableness) — the side claim that 0.32 m/s is "typical for small ripples" is unprepared; the period check already shows the result is consistent — delete the sentence (carried over from my last report).
-- solutions.md:139, 243 (L2-06, L3-03 Kaava) — these steps are still the combined form $\lambda = v/f$ plus the ratio. Every other Kaava step now starts from basic equations, so for consistency write $v = f\lambda$ first, then $\lambda = v/f$.
+- solutions.md:152 — L2-06 puts a second "c)" and the evidence for the rule under Reasonableness, while the Answer states the rule before any ratio of the other gaps is shown — move the ratios and the matching observations into the solution before the Answer and keep only a check under Reasonableness.
+- solutions.md:269 — L2-08 ranks by $\lambda : b$, while L1-07, L2-06 and L2-10 use $b/\lambda$; a weaker student can read the order backwards — use $b/\lambda$ here too (a smaller ratio means more spreading).
+- solutions.md:305 — L2-09 ends with an unexplained limit (a wave of $8.0\,\text{cm}$ cannot exceed about $4.5\,\text{Hz}$) that the student cannot follow or use — delete the sentence.
+- exercises.json:311 — L2-10 "How many times the new wavelength $\lambda$ is the width of the gap $b$" is hard to parse — "What is the width of the gap $b$ divided by the new wavelength $\lambda$, that is, the ratio $b/\lambda$ at the new frequency?"
+- exercises.json:126 — L2-01 describes a front touching $A$ and then $B$ with no picture; the triangle is the hard part — add a figure of wall, $A$, $B$, ray and front without the angle marked inside the triangle.
 
 ## Checked
-- Full set re-read: 20+ exercises over three levels, none repeats the worked example, and together they cover reflection (fixed and free end, law of reflection, echo), diffraction and the b/lambda rule.
-- Rewritten Kaava steps (L1-05, 08, 09, 10, 11, L2-04, 05, 07, 10, L3-02, 03, 04) read as aligned `aligned` blocks. Each starts from a basic equation (s = vt, s = 2d, v = f lambda, phi = alpha + beta) and is solved symbolically to the end. The display flattening in the delta diff is only an artefact of the diff. Every step has its own justification.
-- Stage order Given, Find, Principle, Formula, Conversions, Substitution, Answer, Reasonableness is kept. Symbolic form comes before substitution, and every chain starts with the quantity.
-- L2-05 formula chain (t4, t1, difference, v) shows how the unknown delay cancels, which a student could not otherwise reach alone.
-- Paragraph splits in the model answers and the Principle paragraphs (L1-04, 06, 07, L2-05, L3-01 to 04) give one idea per paragraph, and no content was lost.
-- L2-09 and L2-10 figure `fy5-11/rako-ruudukko`: needed to read lambda and b; its description matches the picture and does not give the answer. v = f lambda = 32 cm/s and b/lambda' = 3.0 verified.
-- The L2-10 constant-speed assumption is stated in the task and in the solution.
-- Level 3 tasks (echo-sounding profile, radio versus light behind a mountain) are unfamiliar contexts with reasoned justifications. The numbers were rechecked (333 m, 3.00 m, 0.500 m).
-- Phone usability was judged from the source layout (aligned blocks wrap), not from the captures.
+- Read the whole exercise packet: all 23 tasks and solutions. Captures: exercise stage parts 1–2 at 390 px, the ordering solution and the grid-figure task at 1280 px.
+- The packet's exercise brief is empty, so "no task repeats the worked example" and the lesson's notation could not be checked.
+- Counts 8 + 10 + 5; levels rise from single relations to data, graph reading, ordering and modelling.
+- Mistake feedback targets real errors (one-way distance, angle from the surface, squares not converted).
+- The grid figure gives the values needed without giving the answer; its description is equivalent.
+- L2-08 ratios and order, and the L3-04 depths and $35^\circ$ slope, are consistent.
+- Solutions can be followed step by step.

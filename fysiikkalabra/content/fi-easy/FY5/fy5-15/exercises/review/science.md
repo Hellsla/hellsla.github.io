@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c8f0184bb231b4f0
+CONTENT-HASH: b5b98399966a24b9
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- `exercises/solutions.md:116` (L3-01, Sijoitus) — still writes 42 dB and 80 dB where the data are now 42,0 dB and 80,0 dB, and $I_K$ as 1,0 · 10⁻⁴ W/m² beside $I_H$ = 1,90 · 10⁻⁴ W/m² — write 42,0, 80,0 and 1,00.
 
 ## Checked
-- Scope: only the changed definition of the order of magnitude in fy5-15-L2-10 was reviewed (a power of ten; a factor over 3 takes the next larger one). The rest of the set was not reviewed again; older Polish items are carried over.
-- L2-10: I = 10^-3/(4π·10²) = 7.96·10^-7 W/m², factor 8.0 > 3 → 10^-6 W/m², as keyed. Wrong options: 8·10^-11 → 10^-10, 10^-5 and 10^-3 exact. Extremes 5.5·10^-7…1.2·10^-6 stay 10^-6.
-- The task's choices, feedback and its solution were read against the rule: no contradiction in any value or in the keyed answer.
+- Delta: only the L3-01 text (42,0 dB, 80,0 dB, answer to one decimal) and the Annettu line changed; the rest of the set was not reviewed again.
+- L3-01 recomputed: shouts 82,79 dB, all sources 84,63 dB, rise 4,63 dB; key, solution and answers.py agree.
+- One decimal fits data given to 0,1 dB; the window 4,54–4,72 dB accepts 4,6 and rejects 5,8, 3,0 and 2,8 (the usual mistakes).
+- The simpler wording keeps every assumption: equal intensities, independent sources, the announcement already on when the shouting starts.
+- Hash the same at the start and the end.

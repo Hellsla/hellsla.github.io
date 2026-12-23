@@ -1,15 +1,15 @@
 ## fy5-s1
 
 ### a)
-**Given:** load $m = 2.0\,\text{t} = 2000\,\text{kg}$, jib $m_\text{p} = 4.0\,\text{t}$ and $r_\text{p} = 12\,\text{m}$, counterweight $m_\text{v} = 9.0\,\text{t}$ and $r_\text{v} = 10\,\text{m}$
+**Given:** load $m = 2.0\,\text{t} = 2000\,\text{kg}$, jib $m_\text{j} = 4.0\,\text{t}$ and $r_\text{j} = 12\,\text{m}$, counterweight $m_\text{c} = 9.0\,\text{t}$ and $r_\text{c} = 10\,\text{m}$
 **Find:** the distance $r$ of the trolley from the axis of the tower when the total moment of the weights is zero
 **Principle:** Three weights act on the jib: the weight of the load at the trolley (through the cable), the weight of the jib itself at its centre of mass, and the weight of the counterweight. The jib turns about the vertical axis of the tower, but the vertical weights are parallel to this axis and do not turn the jib about it.
 
 The weights tend to tip the jib in its vertical plane, so the moments are calculated about the horizontal moment axis A, which passes through the tower perpendicular to this plane. The lever arm of each weight is the perpendicular distance of its line of action from the axis A.
 
 The weights are vertical and the axis horizontal, so the lever arm is the horizontal distance of the weight from the axis of the tower. The load and the weight of the jib turn the jib towards the side of the load, the counterweight in the opposite direction. In equilibrium with respect to rotation the sum of the moments is zero.
-**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ \Sigma M &= m_\text{p} g r_\text{p} + m g r - m_\text{v} g r_\text{v} = 0 \\ m g r &= m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p} \\ r &= \dfrac{m_\text{v} r_\text{v} - m_\text{p} r_\text{p}}{m} \end{aligned}$$
-**Conversions:** $1\,\text{t} = 1000\,\text{kg}$, so $m_\text{p} = 4000\,\text{kg}$ and $m_\text{v} = 9000\,\text{kg}$.
+**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ \Sigma M &= m_\text{j} g r_\text{j} + m g r - m_\text{c} g r_\text{c} = 0 \\ m g r &= m_\text{c} g r_\text{c} - m_\text{j} g r_\text{j} \\ r &= \dfrac{m_\text{c} r_\text{c} - m_\text{j} r_\text{j}}{m} \end{aligned}$$
+**Conversions:** $1\,\text{t} = 1000\,\text{kg}$, so $m_\text{j} = 4000\,\text{kg}$ and $m_\text{c} = 9000\,\text{kg}$.
 **Substitution:** $r = \dfrac{9000\,\text{kg} \cdot 10\,\text{m} - 4000\,\text{kg} \cdot 12\,\text{m}}{2000\,\text{kg}} = \dfrac{42\,000\,\text{kg}\cdot\text{m}}{2000\,\text{kg}} = 21\,\text{m}$
 **Answer:** $r \approx 21\,\text{m}$, two significant figures like the distances and masses.
 **Reasonableness:** The moment of the counterweight is about twice the moment of the jib, so the load has to make up the difference. A light load has to be far out, and the point is within the $40\,\text{m}$ length of the jib.
@@ -18,9 +18,9 @@ The weights are vertical and the axis horizontal, so the lever arm is the horizo
 **Given:** the data of part a, trolley at the tip of the jib $r_\text{max} = 40\,\text{m}$, permitted total moment $M_\text{max} = 600\,\text{kNm}$ and $g = 9.81\,\text{m/s}^2$
 **Find:** the greatest load $m$ at the tip of the jib
 **Principle:** When the load is at the tip, the total moment points towards the side of the load, and with the greatest permitted load it is equal to the limit. The moments are calculated about the moment axis A as in part a, with the positive direction of rotation towards the side of the load.
-**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ M_\text{max} &= m g r_\text{max} + m_\text{p} g r_\text{p} - m_\text{v} g r_\text{v} \\ m g r_\text{max} &= M_\text{max} + m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p} \\ m &= \dfrac{M_\text{max} + m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p}}{g r_\text{max}} \end{aligned}$$
+**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ M_\text{max} &= m g r_\text{max} + m_\text{j} g r_\text{j} - m_\text{c} g r_\text{c} \\ m g r_\text{max} &= M_\text{max} + m_\text{c} g r_\text{c} - m_\text{j} g r_\text{j} \\ m &= \dfrac{M_\text{max} + m_\text{c} g r_\text{c} - m_\text{j} g r_\text{j}}{g r_\text{max}} \end{aligned}$$
 **Conversions:** $M_\text{max} = 600\,\text{kNm} = 600\,000\,\text{Nm}$
-**Substitution:** $m_\text{p} g r_\text{p} = 4000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 12\,\text{m} = 470\,880\,\text{Nm}$ and $m_\text{v} g r_\text{v} = 9000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 10\,\text{m} = 882\,900\,\text{Nm}$. The moment of the load may therefore be $600\,000\,\text{Nm} + 882\,900\,\text{Nm}$ $- 470\,880\,\text{Nm}$ $= 1\,012\,020\,\text{Nm}$, so $m = \dfrac{1\,012\,020\,\text{Nm}}{9.81\,\text{m/s}^2 \cdot 40\,\text{m}} = 2579\,\text{kg}$
+**Substitution:** $m_\text{j} g r_\text{j} = 4000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 12\,\text{m} = 470\,880\,\text{Nm}$ and $m_\text{c} g r_\text{c} = 9000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 10\,\text{m} = 882\,900\,\text{Nm}$. The moment of the load may therefore be $600\,000\,\text{Nm} + 882\,900\,\text{Nm}$ $- 470\,880\,\text{Nm}$ $= 1\,012\,020\,\text{Nm}$, so $m = \dfrac{1\,012\,020\,\text{Nm}}{9.81\,\text{m/s}^2 \cdot 40\,\text{m}} = 2579\,\text{kg}$
 **Answer:** $m \approx 2.5\,\text{t}$. The load may be at most $2579\,\text{kg}$, so the value is rounded down to two significant figures: $2.6\,\text{t}$ would exceed the limit (total moment $608\,\text{kNm}$).
 **Reasonableness:** Without a load the total moment is $$\begin{aligned} &882.9\,\text{kNm} - 470.9\,\text{kNm} \\ &= 412\,\text{kNm} \end{aligned}$$ towards the counterweight, so the limit is not exceeded even by the empty crane. The load at the tip is smaller than the load the crane carries closer to the tower, as in the load charts of cranes.
 
@@ -31,7 +31,7 @@ The weights are vertical and the axis horizontal, so the lever arm is the horizo
 
 *The empty crane.* Without a load the total moment points towards the counterweight: now it is $412\,\text{kNm}$. An addition of two tonnes increases it by $$\begin{aligned} &2000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 10\,\text{m} \\ &= 196.2\,\text{kNm} \end{aligned}$$, so the total moment becomes $608\,\text{kNm}$. This exceeds the limit of $600\,\text{kNm}$, and the tower is overloaded on the side of the counterweight whenever there is no load on the hook.
 
-*How much could be added.* For the empty crane there is room of $$600\,\text{kNm} - 412\,\text{kNm} = 188\,\text{kNm}$$ below the limit, so the counterweight can be increased by at most $$\begin{aligned} &188\,000\,\text{Nm} : (9.81\,\text{m/s}^2 \cdot 10\,\text{m}) \\ &\approx 1.9\,\text{t} \end{aligned}$$. Then the greatest load at the tip would be $$1200\,\text{kNm} : 392.4\,\text{m}^2/\text{s}^2 \approx 3.0\,\text{t}$$.
+*How much could be added.* For the empty crane there is room of $$600\,\text{kNm} - 412\,\text{kNm} = 188\,\text{kNm}$$ below the limit, so the counterweight can be increased by at most $$\begin{aligned} &188\,000\,\text{Nm} : (9.81\,\text{m/s}^2 \cdot 10\,\text{m}) \\ &\approx 1.9\,\text{t} \end{aligned}$$. Then the moment of the load at the tip may be at most $$\begin{aligned} &600\,\text{kNm} + 1071\,\text{kNm} - 471\,\text{kNm} \\ &= 1200\,\text{kNm} \end{aligned}$$, where $1071\,\text{kNm}$ is the moment of the counterweight after the addition and $471\,\text{kNm}$ that of the jib. So the greatest load at the tip would be $$\begin{aligned} m &= \dfrac{M}{g r} \\ &= \dfrac{1\,200\,000\,\text{Nm}}{9.81\,\text{m/s}^2 \cdot 40\,\text{m}} \\ &\approx 3060\,\text{kg} \end{aligned}$$, that is, rounded down, $3.0\,\text{t}$.
 
 *Conclusion.* The suggestion does not work as it stands. In the model of the problem the counterweight is dimensioned so that the limit is not exceeded with the empty or the fully loaded crane. Instead of two tonnes, the counterweight could be increased by at most about $1.9\,\text{t}$, and the lifting capacity cannot be increased further without a sturdier tower.
 
@@ -87,7 +87,7 @@ In the model picture the angle of the cable has been drawn much larger than in t
 
 *The operator's explanation.* There is no real centrifugal force: no body pulls the load outwards, and there is no outward force in the free-body diagram. When the jib starts to turn, the load tends to continue straight ahead because of its inertia. That is why it stays on the outer edge of the circle and the cable tilts, until the horizontal component of the tension is enough to turn the motion of the load onto a circular path.
 
-So the load is not thrown outwards but lags behind its straight path only by as much as the cable needs to pull it towards the centre.
+So the load is not thrown outwards. It tends to continue straight on and departs from the circular path of the trolley only as much as the cable needs to be able to turn it.
 
 ### e)
 **Given:** the radius $r = 21\,\text{m}$ of part a, period $T = 90\,\text{s}$, cable length $15\,\text{m}$ and $g = 9.81\,\text{m/s}^2$
@@ -104,9 +104,9 @@ The tilt moves the load only by centimetres, so the distance of the trolley, $21
 Steady turning therefore hardly matters in lifting work. A sudden start or stop, on the other hand, makes the load swing, because the cable cannot immediately give the load the same acceleration as the trolley.
 
 ### Hyväksytään myös
-- The moments of parts a and b can be calculated as products of mass and distance without the acceleration of free fall, when $g$ cancels, as long as in part b the limit is changed to the same form: $$\begin{aligned} &600\,000\,\text{Nm} : 9.81\,\text{m/s}^2 \\ &\approx 61\,160\,\text{kg}\cdot\text{m} \end{aligned}$$.
-- In part b the answers $2.5\,\text{t}$, $2500\,\text{kg}$ and $2579\,\text{kg}$ are accepted.
-- In part e the angle may also be obtained by drawing the forces to scale when the centripetal acceleration has been calculated correctly, and $0.6^\circ$ is accepted as the answer.
+- The moments of parts a and b can be calculated as products of mass and distance without the acceleration of free fall, when $g$ cancels, as long as in part b the limit is changed to the same form: $$\begin{aligned} &600\,000\,\text{Nm} : 9.81\,\text{m/s}^2 \\ &\approx 61\,160\,\text{kg}\cdot\text{m} \end{aligned}$$. This earns the ticks *I calculated the moments…* (a) and *I wrote the starting…* (b).
+- In part b the answers $2.5\,\text{t}$, $2500\,\text{kg}$ and $2579\,\text{kg}$ are accepted. This earns the tick *I wrote the unit…* (b).
+- In part e the angle may also be obtained by drawing the forces to scale when the centripetal acceleration has been calculated correctly, and $0.6^\circ$ is accepted as the answer. This earns the ticks *I wrote the equations…* (e), *I derived an expression…* (e) and *I wrote the unit…* (e).
 
 ### Yleisiä virheitä
 - The moments are thought to be calculated about the vertical slewing axis of the tower, although the vertical weights do not turn the jib about it. The moments of the weights are calculated about the horizontal moment axis A.
@@ -236,9 +236,9 @@ The mass of the moon cancels from the equation, leaving $v^2 = \dfrac{\gamma M}{
 - the mass of Jupiter pulls as if it were concentrated at its centre, which holds well for a spherically symmetric body.
 
 ### Hyväksytään myös
-- In part a the graph can also be drawn from the quantities $r^3$ and $T^2$, because the model gives $T^2 = \dfrac{4\pi^2}{\gamma M}\,r^3$; then in part b $M = \dfrac{4\pi^2}{\gamma k}$. The points then cluster near the origin, so the slope should be read near the point of Callisto.
-- In part b slopes of $1.22\text{–}1.32 \cdot 10^{17}\,\text{m}^3/\text{s}^2$ and masses of $1.8\text{–}2.0 \cdot 10^{27}\,\text{kg}$ are accepted. A fit through the origin by a calculator or spreadsheet is also accepted.
-- Part c can also be calculated from the period alone and a Kepler-type comparison with some moon, for example $r = r_\text{Io}\,\left(\tfrac{T}{T_\text{Io}}\right)^{2/3}$, as long as the relationship is justified from the circular-orbit model.
+- In part a the graph can also be drawn from the quantities $r^3$ and $T^2$, because the model gives $T^2 = \dfrac{4\pi^2}{\gamma M}\,r^3$; then in part b $M = \dfrac{4\pi^2}{\gamma k}$. The points then cluster near the origin, so the slope should be read near the point of Callisto. This earns the ticks *I wrote the condition…* (a), *I substituted the values…* (a), *I labelled both axes…* (a), *I marked each measurement…* (a) and *I drew a straight…* (a).
+- In part b slopes of $1.22\text{–}1.32 \cdot 10^{17}\,\text{m}^3/\text{s}^2$ and masses of $1.8\text{–}2.0 \cdot 10^{27}\,\text{kg}$ are accepted. A fit through the origin by a calculator or spreadsheet is also accepted. This earns the ticks *I read the slope…* (b) and *I wrote the unit…* (b).
+- Part c can also be calculated from the period alone and a Kepler-type comparison with some moon, for example $r = r_\text{Io}\,\left(\tfrac{T}{T_\text{Io}}\right)^{2/3}$, as long as the relationship is justified from the circular-orbit model. This earns the ticks *I wrote that the orbital…* (c), *I wrote the starting…* (c) and *I wrote the unit…* (c).
 
 ### Yleisiä virheitä
 - The orbital speed is calculated in kilometres and days, but $\gamma$ is substituted in base units.
@@ -367,10 +367,10 @@ For a vertical spring the weight only shifts the equilibrium position, so the di
 **Reasonableness:** The period is about $$\begin{aligned} &2\pi\sqrt{0.265\,\text{kg} : 19.9\,\text{N/m}} \\ &\approx 0.73\,\text{s} \end{aligned}$$, and during a period the mass travels $4A = 20\,\text{cm}$, so its average speed is about $0.28\,\text{m/s}$. The greatest speed is larger than this, as it should be. A massless spring would give a slightly larger speed, about $0.45\,\text{m/s}$, because then no energy goes into moving the spring.
 
 ### Hyväksytään myös
-- In part b slopes of $1.95\text{–}2.02\,\text{s}^2/\text{kg}$ and the spring constants calculated from them, $19.5\text{–}20.2\,\text{N/m}$, are accepted, as is a line fitted by a calculator or spreadsheet ($19.9\,\text{N/m}$).
-- The graph of part a can also be drawn from the quantities $m$ and $T^2$ with the mass on a gram scale; in part b the unit must then be converted.
-- In part c the deviation can also be explained by a systematic error, when the explanation is justified and it is stated that an addition of constant size does not change the slope.
-- In part d, $v_\text{max} \approx 0.45\,\text{m/s}$ calculated with a massless spring earns two points when the student says that the mass of the spring is ignored and justifies the assumption: the point for the energy principle (the first criterion without the effective mass) and the point for the equation (with the mass $m$).
+- In part b slopes of $1.95\text{–}2.02\,\text{s}^2/\text{kg}$ and the spring constants calculated from them, $19.5\text{–}20.2\,\text{N/m}$, are accepted, as is a line fitted by a calculator or spreadsheet ($19.9\,\text{N/m}$). This earns the ticks *I read the slope…* (b) and *I wrote the unit…* (b).
+- The graph of part a can also be drawn from the quantities $m$ and $T^2$ with the mass on a gram scale; in part b the unit must then be converted. This earns the ticks *I labelled both axes…* (a) and *I wrote the unit…* (b).
+- In part c the deviation can also be explained by a systematic error in the mass (for example the mass of the hook is missing), when the explanation is justified and it is stated that an addition of constant size to the mass does not change the slope. This earns the tick *I named the main…* (c).
+- In part d, $v_\text{max} \approx 0.45\,\text{m/s}$ calculated with a massless spring earns two points when the student says that the mass of the spring is ignored and justifies the assumption: the point for the energy principle (the first criterion without the effective mass) and the point for the equation (with the mass $m$). This earns the ticks *I used conservation of energy…* (d without the effective mass) and *I wrote the starting…* (d).
 
 The point for the result requires the model the task asks for. The added mass of $14\,\text{g}$ from the intercept of part c, which gives the same $0.43\,\text{m/s}$, is also accepted.
 
@@ -446,9 +446,9 @@ Near an extended source the level does not rise by $6\,\text{dB}$ every time the
 The exposure is probably smaller than the estimate of part d, but only a measurement tells whether hearing protection is needed. Even staying below an action value does not guarantee safe hearing, so hearing protection is worth using in loud practices.
 
 ### Hyväksytään myös
-- In part a the period can also be read from the duration of two or three periods; answers of $240\text{–}260\,\text{Hz}$ are accepted.
-- In part c the answers $5\,\text{Hz}$ and $5.2\,\text{Hz}$ are accepted. The change can also be calculated from the ratio $\dfrac{\Delta f}{f} = \dfrac{\Delta v}{v}$.
-- In part d the change of level can also be calculated from the intensities: $I_1 = 10^{-12}\,\tfrac{\text{W}}{\text{m}^2} \cdot 10^{8.8}$ and $I_2 = 4I_1$.
+- In part a the period can also be read from the duration of two or three periods; answers of $240\text{–}260\,\text{Hz}$ are accepted. This earns the ticks *I took the period…* (a) and *I wrote the unit…* (a).
+- In part c the answers $5\,\text{Hz}$ and $5.2\,\text{Hz}$ are accepted. The change can also be calculated from the ratio $\dfrac{\Delta f}{f} = \dfrac{\Delta v}{v}$. This earns the ticks *I substituted the values…* (c) and *I wrote the unit…* (c).
+- In part d the change of level can also be calculated from the intensities: $I_1 = 10^{-12}\,\tfrac{\text{W}}{\text{m}^2} \cdot 10^{8.8}$ and $I_2 = 4I_1$. This earns the ticks *I wrote that halving the distance quadruples the intensity…* (d), *I wrote the starting…* (d) and *I wrote the unit…* (d).
 
 ### Yleisiä virheitä
 - In part a the distance between two adjacent peaks, $2.0\,\text{ms}$, is taken as the period, which wrongly gives a frequency of $500\,\text{Hz}$.

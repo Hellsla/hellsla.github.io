@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4002b072615a7fce
+CONTENT-HASH: 02c8d808a1a711b1
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, rope situations — the shading (rope shadow, dark edge, light strand) is subtle at 360 px; the rope stays clearly legible, so no change.
+- [Minor] figure "koysi" — the v-bar labels sit very close to the arrowheads (fixed end "ennen", free end "jälkeen"), without touching; uneven against the other two — next time the picture or label is redrawn, give all four the same gap.
+- [Minor] figure "koysi" — "ennen" and "jälkeen" start about 6–8 viewBox units from the left edge and the divider, under the 12-unit margin; nothing is clipped — widen the margin when the figure is redrawn.
 
 ## Checked
-- Delta: two changed sentences. fy5-11-exp-koe-3-390-1: koe 3 intro now ends "…jonka sisällä aalto on voimakas kaukana raosta."; reads fluently, KaTeX numbers and units intact, no clipping, the sim and its dashed angle lines sit right below.
-- fy5-11-theory-1280-2: the ripple-tank photo caption "Todellisuudessa aalto on raon takana heikompi ja heikkenee sivuille päin; …" wraps cleanly beside the photo; the photo, caption and source line are intact, nothing overlaps; the surrounding paragraphs, the figure pair and the Heijastuslaki figure kept their layout.
-- Earlier round (sim.js drawing only, carried from the previous PASS): six situations in the before/after audit image; labels, colours and controls unchanged.
+- Delta: own captures of figure "koysi" from the current preview page (fi) at 360, 390 and 1280 px; 2x enlargement of fi 360.
+- All four v-bar labels clear of the arrowheads; "ennen"/"jälkeen" clear of arrows, divider and edge; no page overflow, KaTeX or script errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

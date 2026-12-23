@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c8f0184bb231b4f0
+CONTENT-HASH: b5b98399966a24b9
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] solutions.md fy5-15-L3-01 (15-20) Sijoitus — 42 dB and 80 dB lack the decimal the givens now have (42,0 / 80,0) — write 42{,}0 and 80{,}0 in the substitution.
 
 ## Checked
-- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy5-15-L2-10 (teacher-approved wording B 588).
-- Looked at: fi-easy-fy5-15-L2-10-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
+- Delta: open-exercises-L3-1280-1, -2 (15-20 task, answer, solution, reasonableness); captures regenerated for this hash; clear short sentences, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

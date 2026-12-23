@@ -2,7 +2,7 @@
 
 > **Miksi** karusellin reunalla seisova lapsi kiitää paljon lujempaa kuin keskitangon vieressä seisova, vaikka molemmat tekevät kierroksen yhtä nopeasti?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: leikkikentän karuselli pyörii kesäpäivänä. Toinen lapsi seisoo karusellin reunalla. Toinen lapsi seisoo lähellä keskitankoa. Kummankin kohdalla on sininen nuoli liikkeen suuntaan. Nuoli on radan tangentin suuntainen. Reunalla seisovan lapsen nuoli on kaksi kertaa niin pitkä kuin keskellä seisovan." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: leikkikentän karuselli pyörii kesäpäivänä. Toinen lapsi seisoo karusellin reunalla. Toinen lapsi seisoo lähellä keskitankoa." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -75,7 +75,7 @@ missä $v$ on ratanopeus ($\text{m/s}$), $r$ radan säde ($\text{m}$), $T$ kierr
 
 Kaavasta näkyy alun kysymyksen vastaus. Karusellin kaikki kohdat tekevät kierroksen samassa ajassa $T$. Reunalla seisova lapsi kiertää kuitenkin suuremman ympyrän. Kun kierrosaika on sama, ratanopeus on suoraan verrannollinen säteeseen. Lapsi, joka seisoo kaksi kertaa kauempana keskipisteestä, kulkee samassa ajassa kaksi kertaa pidemmän matkan. Hänen ratanopeutensa on siis kaksinkertainen. Samalla säteellä kierrosajan puolittaminen kaksinkertaistaa ratanopeuden.
 
-<svg data-fig="two-radii" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva ylhäältä: kaksi kohtaa A ja B ovat samalla säteellä pyörivässä karusellissa. A on etäisyydellä r keskipisteestä ja B etäisyydellä 2r. Samassa ajassa kumpikin kiertyy yhtä suuren osan kierroksesta. B:n kulkema kaari on kuitenkin kaksi kertaa niin pitkä. B:n sininen nopeusvektori on kaksi kertaa niin pitkä kuin A:n. Mittasuhteet ovat oikeat." style="max-width:100%;font-size:24px">
+<svg data-fig="two-radii" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva ylhäältä: kaksi kohtaa A ja B ovat pyörivässä karusellissa samalla suoralla, joka alkaa keskipisteestä. A on etäisyydellä r keskipisteestä ja B etäisyydellä 2r. Samassa ajassa kumpikin kiertyy yhtä suuren osan kierroksesta. B:n kulkema kaari on kuitenkin kaksi kertaa niin pitkä. B:n sininen nopeusvektori on kaksi kertaa niin pitkä kuin A:n. Mittasuhteet ovat oikeat." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-3-two-radii.webp" x="-1.2" y="0" width="600" height="388.8" preserveAspectRatio="none"/>
   <foreignObject x="240" y="315.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
   <foreignObject x="380" y="315.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{B}$</div></foreignObject>

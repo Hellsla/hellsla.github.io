@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ffec7298bd4caedc
+CONTENT-HASH: 9641a73fac02e800
 
 ## Blocking
 
 ## Polish
-- Sim at 390 px: the "Tuki 1" label sits beside the Alusta button, slightly offset from its slider; not part of this change, optional.
+- lesson.md:3 — "uloke" (and "maalauspukki") are never explained, although "uloke" is in the opening question — on first use: "ulokkeelle eli sille lankun osalle, joka ulottuu pukin yli".
+- inquiry.json:18 — the hook describes the overhang without naming it, so the student meets "uloke" unconnected — add "Tätä pukin yli ulottuvaa osaa sanotaan ulokkeeksi."
 
 ## Checked
-- Only the simulation's drawing changed (shading, gradient, backdrop); the learning path, predictions, experiments, example, checks and exit ticket are as in the earlier pass (inquiry.json and lesson text unchanged in substance).
-- 390 and 1280 px captures: the situation picture (planks, supports 1 and 2, box, centre-of-mass line with green marker, metre scale) and the free-body figure (G, F_k, N1, N2) are recognisable and uncluttered; the backdrop adds no clutter, arrows stay red and labelled, so colour is never the only carrier (the marker is also described in the howto text).
-- Arrow lengths and the readout (N1, N2, x_pp, moments) are consistent; no text, number or control changed.
-- Simulation makes sense with its readout and gives the model values the experiments need.
+- Read the whole full packet (lines 1–808): lesson text, inquiry, exit ticket, sim spec.
+- Captures: contact sheets 1–2, simulation and koe-2 at 390 px, Ennusta, worked example. Exercises not judged.
+- Path goes from fy5-1 moment to two conditions, support forces and tipping; both opening questions are answered; slot goals covered.
+- Both predictions precede evidence; koe-1 and koe-2 can refute every wrong option (values 147/49 N, 47 N at 3,2 m, 0 N at 3,5 m agree).
+- Feedback repairs the underlying misconception; option figures do not mark the answer.
+- Locked variables are appropriate; the simulation is legible on a phone.
+- Force diagrams: error task with one recognisable error, unaided drawing task, diagram before equations in solutions.
+- Worked example is staged and checkable; checks and exit ticket test the core idea; workload about one lesson.
