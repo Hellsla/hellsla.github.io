@@ -48,6 +48,28 @@ def jobs_of(text):
     return out
 
 
+def workflow_errors(text):
+    """Why a workflow file would not parse (GitHub then runs no job at all). With PyYAML the file is parsed; CI's Python has none,
+    so an unquoted `name:` holding ': ' (the mistake that happened) is also looked for by line, outside `run: |` blocks."""
+    out, block = [], None
+    for n, l in enumerate(text.split("\n"), 1):
+        indent = len(l) - len(l.lstrip())
+        if block is not None:
+            if not l.strip() or indent > block: continue
+            block = None
+        m = re.match(r"^(\s*(?:- )?)[\w-]+:\s+[|>][+-]?\s*$", l)
+        if m: block = len(m.group(1)); continue
+        m = re.match(r"^\s*(?:- )?name:\s+([^\"'{|>\[].*)$", l)
+        if m and re.search(r": |:$", m.group(1).split(" #")[0]): out.append(f"line {n}: unquoted ': ' in a name")
+    try:
+        import yaml
+    except ImportError:
+        return out
+    try: yaml.safe_load(text)
+    except yaml.YAMLError as e: out.append(str(e).replace("\n", " "))
+    return out
+
+
 def commands(job_lines):
     """The commands of a job's `run:` steps, in order (see the docstring)."""
     out, i = [], 0
@@ -257,6 +279,10 @@ for n in ("checks-1", "checks-4", "checks-8", "checks-9", "checks-11", "checks-1
     check(f"{n} downloads no build artifact", "name: built-" not in "\n".join(J[n]))
 check("checks-15 is gone: the determinism check is build-site-b and qa's manifest comparison (the former check is not lost)", "checks-15" not in J)
 every = set(J) - {"qa"}
+# one build date per run: every job that builds the site takes the commit's time (luvut.py today()), so two renders of a commit cannot differ by the day
+for n in ("plan", "build-preview", "build-site-b"):
+    L = "\n".join(J[n])
+    check(f"{n} sets SOURCE_DATE_EPOCH from the commit before it builds", 'SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)' in L and L.index("SOURCE_DATE_EPOCH=") < L.index("scripts/build.py"))
 check("qa waits for every other job", set(qa) == every, f"missing: {sorted(every - set(qa))}; extra: {sorted(set(qa) - every)}")
 check("inquiry waits for mode and plan only (its workers build their pages)", (needs_of(J["inquiry"]) or []) == ["mode", "plan"], str(needs_of(J["inquiry"])))
 check("layout waits for mode and plan only (plan uploads the site it opens)", (needs_of(J["layout"]) or []) == ["mode", "plan"], str(needs_of(J["layout"])))
@@ -301,6 +327,18 @@ check("deploy: the deploy's `site` is uploaded by the site job on every push run
 D = (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text()
 check("deploy: publishes the `site` artifact of the run's own head_sha after a passed run (a scoped run's site is whole)", "workflow_run.head_sha" in D and "name: site" in D and "conclusion == 'success'" in D and "event != 'pull_request'" in D)
 check("the deploy workflow never cancels a deploy that is running", "cancel-in-progress: false" in (HERE.parents[1] / ".github/workflows/ruukkilabra-deploy.yml").read_text())
+
+# work queue 83 (CI throughput): a full-history checkout leaves out large old blobs (a third of the time of a full fetch), and never every blob
+CO = [l for l in text.splitlines() if "fetch-depth: 0" in l and not l.lstrip().startswith("#")]
+check("checkout: every full-history checkout has filter blob:limit=100k (the text files of the history come with the fetch; blob:none would fetch them one by one)",
+      bool(CO) and all("filter: 'blob:limit=100k'" in l for l in CO), str([l.strip() for l in CO if "filter: 'blob:limit=100k'" not in l]))
+
+# an invalid workflow file never runs, so this test cannot save it in CI: run it before pushing a workflow change (work queue 102.3)
+BAD = "jobs:\n  a:\n    steps:\n      - name: the index (work queue 86.1): cases\n        run: x\n"
+check("yaml: a step name with an unquoted ': ' is found", workflow_errors(BAD) != [], "not found")
+check("yaml: a quoted name and a run block with ': ' pass", workflow_errors('jobs:\n  a:\n    steps:\n      - name: "x: y"\n        run: |\n          echo name: a: b\n') == [], str(workflow_errors('jobs:\n  a:\n    steps:\n      - name: "x: y"\n        run: |\n          echo name: a: b\n')))
+for f in sorted(WF.parent.glob("*.yml")):
+    check(f"yaml: {f.name} parses", workflow_errors(f.read_text(encoding="utf-8")) == [], str(workflow_errors(f.read_text(encoding="utf-8"))))
 
 print(f"\n{passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)

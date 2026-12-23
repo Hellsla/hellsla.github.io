@@ -29,7 +29,8 @@
         "turn a problem and a user need into one research question that a measurement can answer;",
         "name the independent, dependent and controlled variables of a test and write a hypothesis with a reason;",
         "count the runs and the minutes of a test and shrink a project that is too big;",
-        "complete a one-page Mission Proposal with its eight parts and check another team's proposal."
+        "complete a one-page Mission Proposal with its eight parts and check another team's proposal;",
+        "explain your research question and hypothesis, and give feedback on a proposal, in English."
       ],
       "lead": "By the end of this lesson you can:"
     },
@@ -452,7 +453,7 @@
         [
           "B1 · Send a sensor up the hill",
           "How does air pressure change with height, and how small a change can your sensor detect?",
-          "Read two sensors at two heights."
+          "Read one sensor at two heights."
         ],
         [
           "B2 · Finland and Florida from space",
@@ -668,6 +669,11 @@
       ],
       "ordered": true,
       "lead": "$10\\,\\text{min}$. If your teacher has set up a shared document with your partner team, you can use it instead of a swap in the room."
+    },
+    {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Your first plan: keep your proposal and the feedback that you got on it."
     },
     {
       "type": "teksti",
@@ -974,7 +980,8 @@
       "blocks": [
         "challenge",
         "challenge-criteria",
-        "challenge-steps"
+        "challenge-steps",
+        "log-row"
       ]
     },
     {

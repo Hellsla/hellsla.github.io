@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 2a15b643f209f0dd
+CONTENT-HASH: 82f36f1570996348
 
 ## Blocking
 
 ## Polish
-- lesson.md theta-graph aria-label — "n = 1,332", while the text uses 1,3315 — write 1,3315.
-- lesson.md Sivukaari — "violetti … noin 54°", while the model gives 53,5° (red 50,5°) — write "noin 53,5°".
-- inquiry.json siirto solution — the reason for 2 significant figures is weak: the data fix tan β_p − tan β_v = 0,01270 to three figures — give 25,4 mm, or state that 2 figures is a deliberate choice (the tolerance accepts both).
-- lesson.md Tiivistelmä, 4th bullet — "alle 42°:n korkeudella" leaves out "tasaisella maalla", which the theory states — add it.
-- inquiry.json hook — "sivusateenkaareksi", while the lesson's term is "sivukaari" — use one term.
+- inquiry.json koe-2 (shared templates/inquiry.js:420) — recording at α₁ = 30° or below puts the word "null" in the results table, because violet does not leave the prism. The recommended 40–80° never do — show "–" for a null reading in the shared table.
+- inquiry.json:67, 224 — "4,4°" for A = 70°, but the readout and the results table show 4,45 (4.446) — write 4,45.
+- inquiry.json:86 — "palaa takaisin aurinkoa kohti, kääntyneenä noin 42°": the total turning in the theory is about 138°; 42° is the angle to the sun's direction — write "palaa takaisin aurinkoa kohti, noin 42°:n kulmassa auringon suuntaan nähden".
+- lesson.md:96 — "violetti … noin 54°": the model gives 53.50° (red 50.50°) — "noin 53,5°" is closer.
+- lesson.md:321 — "alle 42°:n korkeudella" omits "tasaisella maalla", which the theory states — add it.
 
 ## Checked
-- One script (my own formulas, brute-force rainbow extrema) printed my values beside lesson-answers.py; all agree. Crown speeds 198 111 / 196 053 km/s. Worked example 34,88° / 34,47°, Δ 0,41°. Bow 42,30° / 40,63°, secondary 50,5° / 53,5°, θ(90°) 14,7°. Pysähdy 12°, exit ticket −8°.
-- Koe-1 Δδ 0,53 / 0,70 / 0,94 / 1,40 / 4,45°. Koe-2 minimum 38,43° at α₁ ≈ 49,2°, 40,0° at 40°, 50,3° at 80°. Flint 3,92°, water 0,85°. Virhe 39,2 / 91,8 / 34,5°. Siirto 25,40 mm (mistakes 11,23 and 3464 mm). Tarkistus-2 1945,9 km/s.
-- The sim diff changes only drawing (vignette, screen, prism gradient and inner line, glows, colour-bar frame). model(), refraction, TIR, the deviation sign, simState and the adapter are unchanged.
-- The sim's Cauchy fits give 1,5143 / 1,5302 and 1,3315 / 1,3431 at 656,3 / 404,7 nm. The fi-easy capture at 1280 px reads 38,4° / 39,8°, Δ 1,40°, as recomputed.
-- Before/after captures (alku; flint A60 α40; flint A70 α25 TIR; water A30 α70; 390 and 1280 px): the ray geometry, the colour order and the TIR reflection are unchanged.
-- Koe-1 and koe-2 each vary one parameter and lock the others. simState carries dP, dV and dd.
-- The derivations of α₂ + α₃ = A, δ = α₁ + α₄ − A and θ = 4β − 2α are right.
-- The simplified sentences keep every condition of the full text: parallel pane, frequency kept, "yhtälöt pätevät, kun säde pääsee ulos".
-- Causality is right (UV absorption, Alexander's band). Each choice item has one correct option, and its distractor feedback is right.
-- Scope: within FY7 refraction.
+- Changed assertion: dd === null is right. At A = 60°, α₁ = 30° violet is totally reflected (n sin α₃ > 1), so δ_v and Δδ do not exist; the old 0 claimed "no deviation, no spread". In the browser dP = 51.07°, dV = dd = null, 6 colours leave.
+- Simulation: Snell, total reflection and the sign of δ are right; my own δ matches at every setting tried. No ray meets the base first.
+- Index data against the SCHOTT (N-BK7, F2) and Daimon–Masumura dispersion formulas: the table agrees within 0.0001.
+- Koe 1: Δδ 0.527 / 0.702 / 0.942 / 1.395 / 4.446°. Koe 2: red 40.0° at 40°, minimum 38.43° at 49°, 50.25° at 80°. Flint 3.92°, water 0.85°. One parameter varies, the others are locked.
+- Worked example 34.88° / 34.47°, difference 0.41°; error task 39.2 / 91.8 / 34.5°.
+- Transfer 25.40 mm (mistakes 11.23 and 3464 mm); check 2 1945.9 km/s; crown glass 198 111 / 196 053 km/s.
+- Rainbow by brute force: 42.30° at α = 59.5°, 40.63°; secondary 50.50° / 53.50°; θ(90°) = 14.7°.
+- Figures: colour order, crossing rays in the droplet, the passing rays in the observer figure and all prism angles are right.
+- Choice items: one correct option each, distractors wrong, feedback right.
+- Text: the easy Finnish was read in full. Its simplifications and the key_concepts are correct, and "sivukaari" in the hook now matches the theory.

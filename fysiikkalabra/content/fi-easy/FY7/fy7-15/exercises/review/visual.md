@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 78036c61f2dcfb14
+CONTENT-HASH: 7893f2cef22234f0
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] exercises/solutions.md fy7-15-L1-06 — "Veden pinnasta" stands beside "Vedenpinnan häikäisy" and "Vedenpinnasta" in the same solution — write "Vedenpinnasta".
 
 ## Checked
-- Delta (work queue 8g: Kaava step rewritten into aligned display blocks, fi-easy). Opened full-size at 1280 px with solutions open: fy7-15-open-exercises-L2-1280-3 (15-14 Brewster Kaava) and L3-1280-2 (15-22 Kaava and the Malus check block). Formulas render and align, the order principle, symbolic steps, then substitution holds, blocks sit inside the solution card with no clipping, overflow or red KaTeX. The neighbouring blocks are unaffected. No figures changed. No 390 px solution capture exists in this packet, so the phone wrap of the longest chains was not judged.
+- Delta: one sentence in the Principle of fy7-15-L1-06 (no maths, no figure). Opened fy7-15-stage-exercises-390-1: the task card (15-6) is intact.
+- Its solution is closed in that capture and no other capture opened shows it; the new wording was judged from the diff. No exercise visual packet existed, so the diff was read with git.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1df8e8ce2166a8e6
+CONTENT-HASH: 75c7f25401f27e18
 
 ## Blocking
 (none)
 
 ## Polish
-(none new; the earlier Polish items stand)
+- inquiry.json calc — "the centre of the tumour" for the line share reads as one tumour; the share now counts lines near either tumour in the two-tumour case.
+- The earlier Polish items stand.
 
 ## Checked
-- Delta: the feedback of the correct option in ennuste-2 (inquiry.json:88) now reads "when N was 200, 32 %" instead of the earlier "N was 10 and 20, 30 % and 20 %".
-- The change fixes a real inconsistency: the old parenthesis gave small-N shares as evidence for "about a third at large N". The new wording ties the claim to N = 200.
-- 32 % agrees with "about a third" and with the sim readout (osuus 32.9 % at N = 82, 35 % at N = 40).
-- The feedback still names the evidence, shows the chance variation at small N and discloses nothing before the student commits.
-- The change touches no other prediction, experiment or figure, so the earlier PASS stands.
+- Judged the changes since the last PASS: Am-241 half-life 433 a, the photon energy ratio 150 000–300 000, and the sim.js share reading (any tumour).
+- The range matches visible photons of about 1.7–3.3 eV against 511 keV and supports the same point about rejecting scattered photons.
+- The share change affects only the two-tumour case. Predictions 1–2 and Koe use one tumour, so the quoted values (32 % at N = 200) and the refutation stay valid.
+- The reading now agrees with the distance reading, which already used the nearest tumour.
+- 433 a is consistent in the lesson and the exercise set; the "about 2 % in ten years" conclusion holds.
+- No answer is disclosed earlier; figures and activities are otherwise unchanged.

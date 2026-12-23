@@ -38,7 +38,7 @@
      "id": "a",
      "kind": "choice",
      "points": 2,
-     "text": "Metallilevyyn osuu monokromaattista ultraviolettivaloa, ja valosähköinen ilmiö tapahtuu. Valon taajuus pysyy samana, mutta sen intensiteetti kaksinkertaistetaan. Miten irtoavien elektronien suurin liike-energia ja irtoavien elektronien lukumäärä aikayksikössä muuttuvat?",
+     "text": "Metallilevyyn osuu yksiväristä ultraviolettivaloa, ja valosähköinen ilmiö tapahtuu. Valon taajuus pysyy samana, mutta sen intensiteetti kaksinkertaistetaan. Miten irtoavien elektronien suurin liike-energia ja irtoavien elektronien lukumäärä aikayksikössä muuttuvat?",
      "options": [
       "Suurin liike-energia kaksinkertaistuu, ja elektronien lukumäärä pysyy samana.",
       "Suurin liike-energia pysyy samana, ja elektronien lukumäärä kaksinkertaistuu.",
@@ -296,7 +296,7 @@
       {
        "key": "error_sources",
        "points": 2,
-       "detail": "Nimeää virhelähteen ja päättelee sen suunnan oikein (väärän suunnan lähde ansaitsee enintään 1 p): pisteet ovat mallin $\\tfrac{hf}{e}$ alapuolella (suora leikkaa pystyakselin noin $-0{,}1\\,\\text{V}$:ssa). Esimerkiksi LEDin spektri on leveä ja kaistaväli on huipun fotonin energiaa pienempi; vaikutus kulmakertoimeen on perusteltava, sillä värin mukaan muuttuva virhe voi muuttaa myös kulmakerrointa."
+       "detail": "Nimeää virhelähteen ja päättelee sen suunnan oikein (väärän suunnan lähde ansaitsee enintään 1 p): pisteet ovat mallin $\\tfrac{hf}{e}$ alapuolella (suora leikkaa pystyakselin noin $-0{,}1\\,\\text{V}$:ssa). Esimerkiksi LEDin spektri on leveä ja energia-aukko on huipun fotonin energiaa pienempi; vaikutus kulmakertoimeen on perusteltava, sillä värin mukaan muuttuva virhe voi muuttaa myös kulmakerrointa."
       }
      ]
     }
@@ -790,7 +790,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Määritä kuvaajan avulla lyijyn vaimennuskerroin ja puoliintumispaksuus.",
+     "text": "Määritä kuvaajan avulla lyijyn vaimennuskerroin $\\mu$ ja puoliintumispaksuus. Vaimennuskerroin $\\mu$ on heikennyslain vakio, kun laki kirjoitetaan nettopulssinopeudelle (luku *Ionisoiva säteily ja elimistö*).",
      "answer": [
       {
        "name": "mu",

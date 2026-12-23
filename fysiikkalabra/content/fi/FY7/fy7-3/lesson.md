@@ -143,7 +143,7 @@ Kaavan mukaan $B = \mu_0 \tfrac{N I}{l} = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{
 ```
 
 ### Magneettivuon tiheyden määrittäminen käämin sisällä
-Kenttää mitataan magneettikenttäanturilla, jonka kärki asetetaan käämin keskelle akselin suuntaiseksi. Virtaa muutetaan virtalähteellä, ja jokaisella virralla kirjataan virta ja anturin lukema $B$. Kun mittauspisteet piirretään $(I, B)$-koordinaatistoon esimerkiksi Vernier Graphical Analysis -ohjelmalla, niihin sovitetaan suora $B = A I + B_0$. Kaavan mukaan kulmakerroin on $A = \mu_0 \tfrac{N}{l}$, joten mittauksesta saadaan tyhjiön permeabiliteetille arvio $\mu_0 = A l : N$. Kun kulmakertoimen epävarmuus on $\Delta A$ ja pituuden $\Delta l$, tuloksen suhteellinen epävarmuus arvioidaan laskemalla tekijöiden suhteelliset epävarmuudet yhteen: $\Delta \mu_0 : \mu_0 = \Delta A : A + \Delta l : l$. Vakiotermi $B_0$ on yleensä pieni: siihen vaikuttavat anturin nollakohta ja Maan magneettikenttä.
+Kenttää mitataan magneettikenttäanturilla, jonka kärki asetetaan käämin keskelle akselin suuntaiseksi. Virtaa muutetaan virtalähteellä, ja jokaisella virralla kirjataan virta ja anturin lukema $B$. Kun mittauspisteet piirretään $(I, B)$-koordinaatistoon esimerkiksi Vernier Graphical Analysis -ohjelmalla, niihin sovitetaan suora $B = k I + B_0$. Kaavan mukaan kulmakerroin on $k = \mu_0 \tfrac{N}{l}$, joten mittauksesta saadaan tyhjiön permeabiliteetille arvio $\mu_0 = k l : N$. Kun kulmakertoimen epävarmuus on $\Delta k$ ja pituuden $\Delta l$, tuloksen suhteellinen epävarmuus arvioidaan laskemalla tekijöiden suhteelliset epävarmuudet yhteen: $\Delta \mu_0 : \mu_0 = \Delta k : k + \Delta l : l$. Vakiotermi $B_0$ on yleensä pieni: siihen vaikuttavat anturin nollakohta ja Maan magneettikenttä.
 
 ## Esimerkki
 Koulun käämissä on $600$ kierrosta, ja sen pituus on $15{,}0\,\text{cm}$. Käämissä kulkee virta $2{,}50\,\text{A}$. Kuinka suuri on magneettivuon tiheys käämin keskellä? Kuinka moninkertainen se on Maan magneettikenttään $50\,\mu\text{T}$ verrattuna? Käämi on pitkä paksuuteensa verrattuna, ja sen sisällä on ilmaa.
@@ -164,7 +164,7 @@ Kysytään magneettivuon tiheyttä $B$ käämin keskellä ja sen suhdetta Maan k
 ```latex
 \begin{aligned}
 &B = \mu_0 \frac{N I}{l} \\
-&k = \frac{B}{B_\text{Maa}}
+&\frac{B}{B_\text{Maa}}
 \end{aligned}
 ```
 
@@ -181,7 +181,7 @@ Kysytään magneettivuon tiheyttä $B$ käämin keskellä ja sen suhdetta Maan k
 &= 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \\
 &\quad \cdot \frac{600 \cdot 2{,}50\,\text{A}}{0{,}150\,\text{m}} \\
 &= 0{,}012566\,\text{T} \\[6pt]
-&k = \frac{0{,}012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}} \\
+&\frac{B}{B_\text{Maa}} = \frac{0{,}012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}} \\
 &= 251{,}3
 \end{aligned}
 ```
@@ -204,4 +204,4 @@ Toinen virhe on luulla, että käämin kenttä riippuu kierrosten kokonaismäär
 - Pitkän suoran johtimen kenttä on $B = \tfrac{\mu_0 I}{2\pi r}$: se kasvaa virran mukana ja heikkenee etäisyyden kasvaessa.
 - Pitkän käämin sisällä kenttä on lähes homogeeninen, $B = \mu_0 \tfrac{N I}{l}$. Se riippuu kierrostiheydestä $N : l$ ja virrasta. Ulkona käämin kenttä on kuin sauvamagneetin.
 - Rautasydän tekee käämistä sähkömagneetin, jonka kenttä on moninkertainen ja jonka voi kytkeä päälle ja pois.
-- Mittaamalla $B$ virran funktiona ja sovittamalla suoran saadaan kulmakertoimesta $\mu_0 = A l : N$.
+- Mittaamalla $B$ virran funktiona ja sovittamalla suoran saadaan kulmakertoimesta $\mu_0 = k l : N$.

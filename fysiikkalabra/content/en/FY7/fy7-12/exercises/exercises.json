@@ -261,19 +261,23 @@
       "choices": [
         {
           "text": "Some of the light is refracted into the air, and some is reflected into the water.",
+          "figure": "fy7-12/pick-vesi-part",
           "feedback": "This holds when the angle of incidence is smaller than the critical angle. Here the angle of incidence measured from the normal is $90^\\circ - 40.0^\\circ = 50.0^\\circ$, and it is larger than the critical angle, so there is no refracted beam."
         },
         {
           "text": "All the light is reflected from the water surface back into the water.",
+          "figure": "fy7-12/pick-vesi-all",
           "correct": true,
           "feedback": "Correct: the beam is totally internally reflected, and no light gets from the water surface into the air."
         },
         {
           "text": "All the light is refracted into the air, and none is reflected.",
+          "figure": "fy7-12/pick-vesi-refr",
           "feedback": "This assumes that a transparent boundary lets all the light through. Some light is always reflected at a boundary, and here the angle of incidence $50.0^\\circ$ is larger than the critical angle, so all the light is reflected."
         },
         {
           "text": "The light is refracted into the air and travels along the water surface.",
+          "figure": "fy7-12/pick-vesi-along",
           "feedback": "The angle of refraction is $90^\\circ$ only when the angle of incidence is exactly the critical angle. The angle of incidence $50.0^\\circ$ is larger than the critical angle, so the law of refraction gives no angle of refraction and the light is totally reflected."
         }
       ],

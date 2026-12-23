@@ -79,7 +79,7 @@ m = e \cdot E
 ```
 missä $m$ on päästö ($\text{g}$ tai $\text{kg}$ hiilidioksidiekvivalenttia), $e$ **päästökerroin** ($\text{g/kWh}$) ja $E$ energia ($\text{kWh}$).
 
-Päästökerroin kertoo, montako grammaa hiilidioksidiekvivalenttia syntyy yhtä kilowattituntia kohti. Yksikkö kulkee mukana: kun $\text{g/kWh}$ kerrotaan kilowattitunneilla, jäljelle jäävät grammat. Kilowattitunti on energian yksikkö, $1\,\text{kWh} = 1000\,\text{W} \cdot 3600\,\text{s} = 3{,}6\,\text{MJ}$. Samalla tavalla lasketaan myös polttoaineen päästö, kun kerroin on esimerkiksi $\text{g/MJ}$ ja energia megajoulina.
+Päästökerroin kertoo, montako grammaa hiilidioksidiekvivalenttia syntyy yhtä kilowattituntia kohti. Yksikkö kulkee mukana: kun $\text{g/kWh}$ kerrotaan kilowattitunneilla, jäljelle jäävät grammat. Kilowattitunti on energian yksikkö, $1\,\text{kWh} = 1000\,\text{W} \cdot 3600\,\text{s} = 3{,}6\,\text{MJ}$. Samalla tavalla lasketaan myös polttoaineen päästö, kun kerroin on esimerkiksi $\text{g/MJ}$ ja energia megajouleina.
 
 | Tuotantotapa | $e\ (\text{g/kWh})$ |
 |---|---|
