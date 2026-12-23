@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: abef4a3379a73a7d
+CONTENT-HASH: 28736f5134816233
 
 ## Blocking
 None.
@@ -12,7 +12,6 @@ None.
 - Choosing fy5-k2 + fy5-k3 gives no data graph, uncertainty or waves task (guideline: any two meet the core).
 
 ## Checked
-- Changes since the last PASS: fy5-k2 c now asks for a justification and its criterion matches it; fy5-k7 e asks for breaks and two assumptions with their effect, matching the rubric (earlier polish resolved); k4 slope precision and k6 a rounding are consistent between rubric and solution.
-- Structure, points and choice rules; choice items test understanding with real misconceptions; no task figure reveals an answer.
-- Osa 2 and 3: independent application with rising demand, student-drawn force diagrams placed before equations in solutions; worked solutions and common mistakes usable; workload fits 120 min.
-- Selkeä suomi: terms explained at first use; data and rubric match the Finnish changes.
+- Delta: one label offset in lessons/FY5/koe/figures.py (graph B of fy5-k1 e).
+- Rendered the figure from source at 360 px: T and 2T legible on graphs A-D, B's labels clear of the curve, no answer disclosed.
+- Tasks, rubrics and solutions unchanged since the last PASS; previous polish carried over.

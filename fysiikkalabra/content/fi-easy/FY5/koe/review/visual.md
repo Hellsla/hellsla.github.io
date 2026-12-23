@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: abef4a3379a73a7d
+CONTENT-HASH: 28736f5134816233
 
 ## Blocking
 
@@ -11,9 +11,9 @@ CONTENT-HASH: abef4a3379a73a7d
 - [Minor] kuvio fy5-k1-doppler: paneelien katkoviiva kulkee kuvaajien A ja B nollien läpi. Siirrä viivaa tai merkintöjä.
 
 ## Checked
-- Koko katselmointi omista kaappauksista (preview/fi-easy/FY5-koe.html, kaikki avattuna).
-- 390 px: kaikki 15 koontiarkkia; suljettu alku. 1280 px: alku ja koontiarkki 2.
-- Edellisen kierroksen leikkautuminen (k2 b) korjattu; 360, 390 ja 1280 px: ei leikkautumista, ylivuotoa eikä KaTeX-virheitä.
+- Delta by the caller's scope (packet says full): since the last full PASS only the panel B label in figure fy5-k oscillation moved; text unchanged, so its Polish items are carried.
+- Own captures of the current preview page: that figure at 360, 390, 1280 px (label clear); all 8 figures at 390 px; first screen at 390 px.
+- No page overflow or KaTeX errors at 360, 390, 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

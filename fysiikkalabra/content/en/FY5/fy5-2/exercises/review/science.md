@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2ca1cb7faace2607
+CONTENT-HASH: c51037e2dc67c308
 
 ## Blocking
 
 ## Polish
-- lessons/FY5/fy5-2/answers.py:49 — the comment still ends "-> 4,6 m", while the solution rounds down to 4.5 m — update it (carried over).
+- lessons/FY5/fy5-2/answers.py:49 — the L3-04 comment still ends "-> 4,6 m"; the solution rounds down to 4,5 m — update it (carried over).
 
 ## Checked
-- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
-- Side by side with answers.py: all 19 numbers agree; own least-squares slope gives 61.9 kg, own mean 110.2 g, own ladder model 4.575 m, chair limit 52.97°.
-- Every mistake value follows from the error its hint names.
-- Upper limits are rounded down and the reason is given; sums of moments and forces checked for each beam.
-- L2-08: only one line of the student's solution is wrong.
-- Crowbar, plank, shelf, paint can and sign figures viewed: numbers agree with the tasks, now in English, and no asked force is shown.
+- Delta review: only the two formulas of the bench task (forgotten weight) and L3-05 changed in commit c8e480ef46.
+- Script comparison of solutions.md before and after, without line breaks, alignment marks and the aligned/gathered name: identical, so no term, sign or symbol was gained or lost.
+- Bench: the minus sign goes with the person's moment to the new line; N2 recomputed 209,9 N.
+- L3-05: the plus sign goes with the person's term to the new line; limit 42,22 cm, angle 52,97° and the 0,528 m of the longer base recomputed.
+- Other answers were not recomputed: task data and answers.py are unchanged since the passed version.
 - Hash the same at the start and the end.

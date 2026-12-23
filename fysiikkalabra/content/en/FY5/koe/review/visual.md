@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3d20c2f310ff0400
+CONTENT-HASH: 32cfcd7a18dfa511
 
 ## Blocking
 
@@ -11,10 +11,9 @@ CONTENT-HASH: 3d20c2f310ff0400
 - [Minor] fy5-k5: "a kantele" is not explained. "a kantele (a Finnish plucked string instrument)".
 
 ## Checked
-- Full review on own captures of preview/en/FY5-koe.html (screenshot.py cannot capture a translated exam), everything open.
-- 390 px: all 15 contact sheets; figures 1–8, Doppler divider also enlarged; closed top.
-- 1280 px: contact sheets 0–2 of 5.
-- Measured at 360, 390, 1280 px: no clipping, no page overflow, no KaTeX errors.
+- Delta by the caller's scope (packet says full): since the last full PASS only the panel B label in figure fy5-k oscillation moved; text unchanged, so its Polish items are carried.
+- Own captures of the current preview page: that figure at 360, 390, 1280 px (label clear); all 8 figures at 390 px; first screen at 390 px.
+- No page overflow or KaTeX errors at 360, 390, 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4

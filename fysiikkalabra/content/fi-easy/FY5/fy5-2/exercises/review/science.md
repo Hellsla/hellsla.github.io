@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2ee6b73ff0203b3b
+CONTENT-HASH: 53c66744e27545f2
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY5/fy5-2/exercises/exercises.json:112 — L1-08, mistake 0,8: a student who measures from the right end also gets 2,4 m − 1,6 m = 0,8 m, but the feedback speaks only of the plank's mass — add "Kummasta päästä mittaat?".
-- lessons/FY5/fy5-2/answers.py:49 — the L3-04 comment still ends "-> 4,6 m"; the solution now gives 4,5 m (rounded down) — update the comment.
+- content/fi-easy/FY5/fy5-2/exercises/exercises.json:112 — L1-08, mistake 0,8: measuring from the right end also gives 0,8 m — add "Kummasta päästä mittaat?" (carried over).
+- lessons/FY5/fy5-2/answers.py:49 — the L3-04 comment still ends "-> 4,6 m"; the solution rounds down to 4,5 m — update it (carried over).
 
 ## Checked
-- Judged the diff only: the `mistakes` of thirteen tasks, L2-05 b, L3-04 and the three situation figures.
-- Every mistake value recomputed from its wrong model; all agree and are the same as in the Finnish set (6,667; 0,3333; 1860, 413,3; 117,7, 6; 0,2, 0,4; 2; 0,8; 147,2, 122,6; 327, 457,8; 6,34, 23,96; 392,4, 96,25; 141,3; 157, 98,1, 113,3).
-- Each simplified feedback fits its value; none lies within 5 % of the right answer.
-- L2-05 b: "pienenee lineaarisesti" is right; the old "suoraan verrannollisesti" was wrong, because N₁ has a constant term.
-- L3-04: own model gives 4,5753 m, rounded down to 4,5 m as an upper limit; the key 4,575 with 2 % accepts both 4,5 and 4,6. μ₀ is used in the task and every row of the solution, no plain μ left.
-- Figures (the same drawings as in the Finnish set, opened there): lengths, masses and weights agree with the tasks, to scale; no asked force shown.
-- Answers, units, tolerances and figure ids are the same as in the Finnish set (compared by script).
+- Delta review: only the two formulas of the bench task (forgotten weight) and L3-05 changed in commit c8e480ef46.
+- Script comparison of solutions.md before and after, without line breaks, alignment marks and the aligned/gathered name: identical, so no term, sign or symbol was gained or lost.
+- Bench: the minus sign goes with the person's moment to the new line; N2 recomputed 209,9 N.
+- L3-05: the plus sign goes with the person's term to the new line; limit 42,22 cm, angle 52,97° and the 0,528 m of the longer base recomputed.
+- Other answers were not recomputed: task data and answers.py are unchanged since the passed version.
+- Wording changed since the last report outside that commit (L1-06 feedback and solution, L2-05) judged too: net force zero leaves the centre of mass at rest, the point of application affects turning; N1 depends linearly on x.
+- The shelf figure (teacher-approved, redrawn since) rendered from figures.py: d/2 along the base, h/2 along the front, centre of mass vertically above P; right.
 - Hash the same at the start and the end.

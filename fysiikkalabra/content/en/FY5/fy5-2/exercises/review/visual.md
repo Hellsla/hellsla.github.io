@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2ca1cb7faace2607
+CONTENT-HASH: c51037e2dc67c308
 
 ## Blocking
 
 ## Polish
-- [Minor] 2-14 solution, first formula box: scrolls sideways by about 30 px on a phone; break the longest line.
 - [Minor] ex-hylly figure (2-11): the d/2 and h/2 labels are very small at 390 px; use non-compact fractions at the next figure change.
 - [Minor] 2-21 table caption: 'as a function of the lean' reads as cut off; write 'of the lean angle'.
+- [Minor] bench and chair solutions, "Formula" step: the hand-made row break stays on the laptop too, and in the chair chain (`gathered`) the "=" alignment is lost and "+ m x" stands centred alone — keep `aligned` with an aligned continuation row, or wrap on phones only in the shared layout. May wait: correct and readable.
 
 ## Checked
-- Delta review, current en preview at 390 px: all five exercise figures (bookshelf included); opened tasks and solutions 2-11, 2-14, 2-20, 2-21.
+- Delta (c8e480ef46), own captures of the current preview page, solutions open: the bench and chair formula chains and the neighbouring formula blocks at 360, 390, 1280 px (montages viewed).
+- Measured: no sideways scroll in these blocks, no page overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4

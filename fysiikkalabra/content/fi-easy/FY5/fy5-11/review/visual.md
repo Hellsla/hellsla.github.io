@@ -1,14 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: dcc6f352192c7637
+VERDICT: FAIL
+CONTENT-HASH: 9a20bb6c44bd5a90
 
 ## Blocking
+- [Major] fy5-11 figure "koysi", free end, "after" panel (360, 390, 1280 px) — the arrowhead runs through the v-bar label — the velocity vector symbol is struck through. The arrows are in the picture file (tip at about x=443), not at the figures.py position (460); moving the label from x=407 to 419 pushed it onto the arrow (ink about 439–451) — set the right label at x="401" (ink ends about 433), the left one at 115–119; in figures.py set the label apart from xc.
 
 ## Polish
 
 ## Checked
-- Delta review of the fi-easy lesson since the previous visual report (source diff read).
-- all fig-*-390 captures (one montage); changed pictures (diffraktio; rako-ruudukko checked in exercise cards 11-17 and 11-18) with their labels.
-- Pohjatiedot opened at 390; changed figure descriptions judged from the diff.
+- Delta (c8e480ef46), own captures of the current preview page: figure "koysi" at 360, 390, 1280 px (all 9 renders over fi/en/fi-easy viewed; 3x zoom of fi 360 and en 1280; label boxes measured).
+- Fixed-end "after" label and both "before" labels are clear; no page overflow or KaTeX errors.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 3 · typography 4 · Finnish 4 · accessibility 4

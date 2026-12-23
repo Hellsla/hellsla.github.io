@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4696c07df8f70372
+CONTENT-HASH: 53c66744e27545f2
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Read the diff of exercises.json and solutions.md since the version last passed (base 015eaf3), not the whole set again.
-- Feedback and solution rewordings are plainer and keep their physics; "riippuu paikasta x lineaarisesti" and the graph reading are clear.
-- The tilted-shelf figure (fy5-2/hylly) rendered with its labels: d/2, h/2, α and P are legible and give no angle.
+- Delta: only two formula blocks in solutions.md got line breaks (bench task, chair task).
+- Rendered both at 358 px with KaTeX (fi, en; fi-easy has the same TeX as fi): they fit, algebra and order unchanged, followable.
+- No change to tasks, levels, feedback or disclosure; previous polish carried over.

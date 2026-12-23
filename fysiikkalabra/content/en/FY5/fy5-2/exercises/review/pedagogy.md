@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2ca1cb7faace2607
+CONTENT-HASH: c51037e2dc67c308
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Re-review by targeted check: diff of exercises.json, solutions.md and figure texts since the last passed report, not a full re-read of the set.
-- Subscripts renamed to readable English ones (pers, b, lad, w, c) consistently in tasks, table heading and solutions; "reference point" feedback; ladder wording; the exercise figures' descriptions and labels are now translated.
+- Delta: only two formula blocks in solutions.md got line breaks (bench task, chair task).
+- Rendered both at 358 px with KaTeX (fi, en; fi-easy has the same TeX as fi): they fit, algebra and order unchanged, followable.
+- No change to tasks, levels, feedback or disclosure; previous polish carried over.

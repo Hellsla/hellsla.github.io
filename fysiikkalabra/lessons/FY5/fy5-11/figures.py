@@ -60,7 +60,7 @@ def rope_panel(f, x0, y0, fixed, after):
     else:
         f.rect(xe - 3, y0 - 62, 6, 124, METAL_EDGE, rx=3)
         f.add(f'<ellipse cx="{xe}" cy="{y0}" rx="11" ry="5" fill="none" stroke="{INK}" stroke-width="2.5"/>')
-    xc = x0 + (174 if after else 90)
+    xc = x0 + (162 if after else 90)
     sgn = -1 if (fixed and after) else 1
     pts = []
     for i in range(0, 221):
@@ -84,9 +84,9 @@ def rope():
     f.line(300, 40, 300, 368, RULE, 2, "6 6")
     f.line(12, 204, 588, 204, RULE_LIGHT, 1.5)
     for x0, fixed in ((12, True), (312, False)):
-        f.tex(x0 + 4, 60, r"\text{ennen}", "start", MUTED)
+        f.tex(x0 - 6, 60, r"\text{ennen}", "start", MUTED)
         rope_panel(f, x0, 140, fixed, False)
-        f.tex(x0 + 4, 226, r"\text{jälkeen}", "start", MUTED)
+        f.tex(x0 - 6, 226, r"\text{jälkeen}", "start", MUTED)
         rope_panel(f, x0, 300, fixed, True)
     return f.svg()
 

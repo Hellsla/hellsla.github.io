@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cf42bf39ea2e2d32
+CONTENT-HASH: 8960cb5680b68c75
 
 ## Blocking
 None.
@@ -12,7 +12,6 @@ None.
 - fy5-k5 b reasonableness: "on oktaavin perustaajuutta korkeampi" is awkward; write "on oktaavia perustaajuutta korkeampi".
 
 ## Checked
-- Changes since the last PASS: fy5-k7 e now asks what its rubric awards (b–e calculations, breaks, two assumptions with their effect); fy5-k2 c asks "Perustele" and its criterion matches; fy5-k6 a accepts 330 or 333 m/s.
-- fy5-k1 e figure (from source; captures predate the change): T and 2T are marked on all five graphs, the description gives the same information, no answer disclosed.
-- Structure, points and choice rules; choice items test understanding with real misconceptions.
-- Osa 2 and 3: independent application, rising demand, force diagrams drawn by the student and placed before equations in solutions; no task figure reveals an answer; workload fits 120 min.
+- Delta: one label offset in lessons/FY5/koe/figures.py (graph B of fy5-k1 e).
+- Rendered the figure from source at 360 px: T and 2T legible on graphs A-D, B's labels clear of the curve, no answer disclosed.
+- Tasks, rubrics and solutions unchanged since the last PASS; previous polish carried over.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cf42bf39ea2e2d32
+CONTENT-HASH: 8960cb5680b68c75
 
 ## Blocking
 
@@ -9,10 +9,9 @@ CONTENT-HASH: cf42bf39ea2e2d32
 - [Minor] solutions.md fy5-k1 a — M₂:n laskuketju nousee erilliseen laatikkoon keskelle virkettä "… = 30 Nm ja [laatikko]." — kirjoita M₂ omaksi virkkeekseen.
 
 ## Checked
-- Full review, fi: figures fig-1…fig-8 at 390 px.
-- Contact sheets 1–6 and 13–17 (390 px page parts, 1280 px page); top-1280.
-- page-390-7, -14, -16 at full size (k1 solutions, k2 model force diagram and rubric).
-- Contact sheets 7–12 (repeat stage captures) not opened.
+- Delta by the caller's scope (packet says full): since the last full PASS only the panel B label in figure fy5-k oscillation moved; text unchanged, so its Polish items are carried.
+- Own captures of the current preview page: that figure at 360, 390, 1280 px (label clear); all 8 figures at 390 px; first screen at 390 px.
+- No page overflow or KaTeX errors at 360, 390, 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
