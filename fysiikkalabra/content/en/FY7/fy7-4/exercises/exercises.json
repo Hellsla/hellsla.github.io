@@ -10,7 +10,7 @@
       "tolerance": 0.02
     },
     {
-      "id": "fy7-4-L1-02",
+      "id": "fy7-4-L1-02", "figure": "fy7-4/task-angle",
       "level": 1,
       "text": "Between the poles of an electromagnet is a straight piece of wire $15\\,\\text{cm}$ long, at an angle of $40^\\circ$ to the magnetic field. The current in the wire is $8.0\\,\\text{A}$ and the magnetic flux density is $0.25\\,\\text{T}$. How large is the force on the piece of wire?",
       "answer": 0.19,
@@ -49,7 +49,7 @@
       "tolerance": 0.02
     },
     {
-      "id": "fy7-4-L1-06",
+      "id": "fy7-4-L1-06", "figure": "fy7-4/task-top-view",
       "level": 1,
       "core": true,
       "text": "A horizontal straight wire is in a magnetic field that points horizontally north. The current in the wire flows horizontally east. In which direction does the magnetic field push the wire?",

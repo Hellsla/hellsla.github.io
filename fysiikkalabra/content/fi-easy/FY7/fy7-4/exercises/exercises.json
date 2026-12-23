@@ -10,7 +10,7 @@
       "tolerance": 0.02
     },
     {
-      "id": "fy7-4-L1-02",
+      "id": "fy7-4-L1-02", "figure": "fy7-4/task-angle",
       "level": 1,
       "text": "Sähkömagneetin napojen välissä on $15\\,\\text{cm}$:n pituinen suora johdinosa. Se on $40^\\circ$:n kulmassa magneettikenttään nähden. Johtimen virta on $8{,}0\\,\\text{A}$ ja magneettivuon tiheys $0{,}25\\,\\text{T}$. Kuinka suuri voima johdinosaan kohdistuu?",
       "answer": 0.19,
@@ -49,7 +49,7 @@
       "tolerance": 0.02
     },
     {
-      "id": "fy7-4-L1-06",
+      "id": "fy7-4-L1-06", "figure": "fy7-4/task-top-view",
       "level": 1,
       "core": true,
       "text": "Vaakasuora suora johdin on magneettikentässä. Kenttä osoittaa vaakasuoraan pohjoiseen. Johtimessa kulkee virta vaakasuoraan itään. Mihin suuntaan magneettikenttä työntää johdinta?",

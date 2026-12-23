@@ -28,5 +28,6 @@
  "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on paikka x käämin akselilla keskeltä (keski) käämin päähän (pää) ja pystyakselilla magneettivuon tiheys suhteessa keskikohdan arvoon. Katkoviiva on arvossa 1, keskikohdan arvossa. Käyrä pysyy keskellä lähes tasaisena ja kasvaa käämin päässä arvoon noin 1,4.": "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on paikka x käämin akselilla keskeltä (keski) käämin päähän (pää) ja pystyakselilla magneettivuon tiheys suhteessa keskikohdan arvoon. Katkoviiva on arvossa 1, keskikohdan arvossa. Käyrä pysyy keskellä lähes tasaisena ja kasvaa käämin päässä arvoon noin 1,4.",
  "keski": "keski",
  "pohjoinen": "pohjoinen",
- "pää": "pää"
+ "pää": "pää",
+ "Kaavakuva: kaksi pitkää yhdensuuntaista suoraa johdinta 10 cm:n etäisyydellä toisistaan. Vasemman johtimen virta on 4,0 A ja oikean 6,0 A, ja virrat ovat samansuuntaiset.": "Kaavakuva. Kaksi pitkää suoraa johdinta on yhdensuuntaisina 10 cm:n etäisyydellä toisistaan. Vasemman johtimen virta on 4,0 A ja oikean 6,0 A. Virrat kulkevat samaan suuntaan."
 }
