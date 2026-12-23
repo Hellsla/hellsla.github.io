@@ -1,0 +1,118 @@
+{
+  "title": "Kappaleen tasapaino: voimat ja momentit",
+  "calc": {"G20": "20*9.81", "n2": "G20*1.5/2.0", "n1": "G20-n2", "half": "60*9.81/2"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY5 · luku 2", "fig": "kalvo/title",
+     "keys": ["**Voimien** summa on nolla", "**Momenttien** summa on nolla", "**Painopiste** ja kaatuminen"],
+     "notes": "Kysy: kuinka kauas ulokkeelle maalipurkin voi viedä, ennen kuin lankku kaatuu? Palataan tähän kalvolla 12."},
+
+    {"type": "kokeile", "id": "tutustu", "title": "Lankku kahden tuen varassa", "poster": "fy5-2/lankku",
+     "notes": "Näytä liukusäätimet: tuet 1 ja 2, laatikko ja sen massa. Voimakuvio on alhaalla. Älä vielä siirrä tukea 2 kohti keskikohtaa; ensin ennuste."},
+
+    {"type": "ennusta", "id": "ennuste1", "title": "Tukea 2 siirretään kohti lankun keskikohtaa. Miten tukivoimat muuttuvat?", "box": "Ennusta",
+     "left": [
+       {"p": "Aluksi tuet ovat yhtä kaukana lankun keskikohdasta. Tuki 1 pysyy paikallaan.", "f": false},
+       {"options": [{"fig": "fy5-2/opt-equal"}, {"fig": "fy5-2/opt-moved", "right": true}, {"fig": "fy5-2/opt-far"}, {"fig": "fy5-2/opt-both"}], "crop": "30 88 340 176", "f": false},
+       {"p": "**B:** siirretty tuki kantaa enemmän ja toinen vähemmän. Summa pysyy samana."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta."},
+
+    {"type": "kokeile", "id": "koe1", "title": "Siirrä tukea 2. Mikä pysyy samana?", "poster": "fy5-2/lankku",
+     "notes": "Valitse laatikon massaksi *ei laatikkoa*. Tuki 1 kohdassa $0{,}5\\,\\text{m}$. Tuki 2: $3{,}5\\,\\text{m}$, $3{,}0\\,\\text{m}$, $2{,}5\\,\\text{m}$. Viimeisessä $N_1 \\approx {n:n1:2}\\,\\text{N}$ ja $N_2 \\approx {n:n2:3}\\,\\text{N}$, summa ${n:G20:3}\\,\\text{N}$ on lankun paino."},
+
+    {"type": "muistiinpano", "id": "tasapaino", "title": "Tasapaino",
+     "left": [
+       {"p": "Kappale on **tasapainossa**, kun se ei lähde etenemään eikä kiertymään.", "f": false},
+       {"math": "\\Sigma\\overline{F} = \\overline{0} \\qquad \\Sigma M = 0", "main": true},
+       {"symbols": [["$\\Sigma\\overline{F}$", "voimien vektorisumma ($\\text{N}$)"], ["$\\Sigma M$", "momenttien summa ($\\text{Nm}$), $M = Fr$"]]},
+       {"p": "Vastapäivään kiertävä momentti on positiivinen."}
+     ],
+     "right": [{"fig": "kalvo/pair", "f": false}],
+     "notes": "Ensimmäinen on tasapainoehto etenemisen suhteen, toinen momenttiehto. Kuvan oikeassa tapauksessa voimien summa on nolla, mutta viivain kiertyy."},
+
+    {"type": "muistiinpano", "id": "painopiste", "title": "Painopiste", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Koko paino voidaan ajatella vaikuttavaksi **painopisteessä**.", "f": false},
+       {"p": "Tasa-aineisen ja symmetrisen kappaleen painopiste on sen keskellä."},
+       {"p": "Kahden kappaleen yhteinen painopiste on lähempänä raskaampaa:"},
+       {"math": "x_\\text{pp} = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}"}
+     ],
+     "right": [{"fig": "kalvo/centre", "f": false}]},
+
+    {"type": "muistiinpano", "id": "kaksi-tukea", "title": "Kaksi tukea", "cols": "c46",
+     "left": [
+       {"p": "Momentit **painopisteen** suhteen: painon varsi on nolla.", "f": false},
+       {"math": "N_2 r_2 - N_1 r_1 = 0"},
+       {"math": "N_1 r_1 = N_2 r_2", "main": true, "f": "r"},
+       {"p": "Painopistettä **lähempänä** oleva tuki kantaa **enemmän**.", "f": "r"},
+       {"math": "N_1 + N_2 = G"}
+     ],
+     "right": [{"fig": "fy5-2/lankku", "crop": "50 30 500 250", "f": false}],
+     "notes": "Yleinen virhe: kauempi tuki kantaisi enemmän, koska sen varsi on pidempi."},
+
+    {"type": "muistiinpano", "id": "momenttipiste", "title": "Momenttipisteen valinta", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Momenttiehto pätee **jokaisen pisteen** suhteen.", "f": false},
+       {"p": "Valitse **tuntemattoman voiman vaikutuspiste**: sen varsi on nolla."},
+       {"p": "Vino voima jaetaan komponentteihin. Vain kohtisuora komponentti antaa momentin:"},
+       {"math": "M = F\\sin\\alpha \\cdot r"}
+     ],
+     "right": [{"fig": "fy5-2/komponentit", "crop": "20 30 560 260", "f": false}]},
+
+    {"type": "tilanne", "id": "lauta", "title": "Hyppylauta: mihin suuntaan pultti vetää lautaa?",
+     "left": [{"fig": "fy5-2/lauta", "f": false}, {"p": "**Alas:** muuten momentit tuen suhteen eivät kumoudu."}],
+     "right": [{"fig": "fy5-2/lauta-voimat", "crop": "40 10 540 380"}],
+     "notes": "Piirtäkää ensin itse. $\\overline{G}$ ja $\\overline{F}_\\text{h}$ kiertävät lautaa tuen suhteen myötäpäivään, joten pultin voiman on kierrettävä vastapäivään."},
+
+    {"type": "muistiinpano", "id": "kaatuminen", "title": "Milloin kappale kaatuu?", "cols": "c46",
+     "left": [
+       {"p": "**Tukipinta**: alue, jonka kosketuskohdat alustaan rajaavat.", "f": false},
+       {"p": "Painopisteen kautta kulkeva pystysuora osuu tukipinnalle: kappale **pysyy pystyssä**."},
+       {"p": "Suora osuu tukipinnan ulkopuolelle: painon momentti reunan suhteen **kaataa** kappaleen."}
+     ],
+     "right": [{"fig": "fy5-2/kaatuu", "f": false}],
+     "notes": "Kitka estää liukumisen, joten laatikot voivat vain pysyä paikallaan tai kaatua."},
+
+    {"type": "ennusta", "id": "ennuste2", "title": "Laatikkoa siirretään oikealle. Missä se on, kun lankku alkaa kaatua?", "box": "Ennusta",
+     "left": [
+       {"p": "Lankun massa on $20\\,\\text{kg}$ ja laatikon $40\\,\\text{kg}$.", "f": false},
+       {"options": [{"fig": "kalvo/tip-a"}, {"fig": "kalvo/tip-b", "right": true}, {"fig": "kalvo/tip-c"}], "crop": "180 36 220 146", "f": false},
+       {"p": "**A** heti tuen ohi, **B** vähän matkaa tuen ohi, **C** vasta lankun päässä", "f": false},
+       {"p": "**B:** lankun ja laatikon **yhteinen painopiste** on silloin tuen 2 kohdalla."}
+     ],
+     "notes": "Testaa simulaatiossa (palaa kalvolle 4): tuet $0{,}5\\,\\text{m}$ ja $3{,}0\\,\\text{m}$, laatikko $40\\,\\text{kg}$. $N_1$ on nolla, kun laatikko on kohdassa ${n:koe2-raja-xk:2}\\,\\text{m}$."},
+
+    {"type": "pohdi", "id": "maalari", "title": "Miksi maalipurkin voi viedä pukin ohi?", "cols": "c46",
+     "left": [
+       {"p": "Purkin paino kiertää lankkua pukin ympäri yhteen suuntaan.", "f": false},
+       {"p": "Mikä kiertää toiseen suuntaan?", "f": false},
+       {"p": "**Lankun oma paino** pukkien välissä. Lankku kaatuu vasta, kun yhteinen painopiste on pukin ohi."}
+     ],
+     "right": [{"img": "pics/fy5/fy5-2-hero.webp", "alt": "Maalari seisoo lankulla, joka on kahden maalauspukin päällä; maalipurkki on ulokkeella.", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim", "title": "Hirren kantajat", "box": "Esimerkki", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Tasa-aineisen hirren pituus on $4{,}00\\,\\text{m}$ ja massa $60{,}0\\,\\text{kg}$. A kannattelee etupäätä, B on $1{,}00\\,\\text{m}$:n päässä takapäästä.", "f": false},
+       {"p": "Kuinka suurella voimalla kumpikin kantaa?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/log", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: hirren kantajat",
+     "left": [
+       {"p": "$G = mg = {n:esim-G:4}\\,\\text{N}$. Varret A:sta: $2{,}00\\,\\text{m}$ ja $3{,}00\\,\\text{m}$.", "f": false},
+       {"h": "a) Momenttiehto A:n suhteen"},
+       {"math": "N_\\text{B} \\cdot 3{,}00\\,\\text{m} - G \\cdot 2{,}00\\,\\text{m} = 0"},
+       {"math": "N_\\text{B} = \\frac{{n:esim-G:4}\\,\\text{N} \\cdot 2{,}00\\,\\text{m}}{3{,}00\\,\\text{m}} = {n:esim-NB:4}\\,\\text{N}"},
+       {"h": "b) Voimien summa on nolla"},
+       {"math": "N_\\text{A} = G - N_\\text{B} = {n:esim-NA:4}\\,\\text{N}"},
+       {"answer": "A: ${n:esim-NA:3}\\,\\text{N}$, B: ${n:esim-NB:3}\\,\\text{N}$"}
+     ],
+     "right": [{"fig": "fy5-2/hirsi", "crop": "46 78 500 238", "f": false}],
+     "notes": "Järkevyys: ${n:esim-NA:3}\\,\\text{N} + {n:esim-NB:3}\\,\\text{N}$ on hirren paino pyöristyksen tarkkuudella, ja lähempänä painopistettä oleva B kantaa kaksinkertaisesti."},
+
+    {"type": "pohdi", "id": "kantaja-paahan", "title": "B siirtyy takapäähän. Mitä voimille käy?",
+     "left": [{"fig": "kalvo/log-end", "crop": "20 56 560 372", "f": false}],
+     "right": [{"fig": "kalvo/log-end-fbd", "crop": "40 92 520 200"}, {"p": "Yhtä kaukana painopisteestä:", "f": "v"}, {"math": "N_\\text{A} = N_\\text{B} = G/2 \\approx {n:half:3}\\,\\text{N}", "f": "v"}],
+     "notes": "Kertaa lopuksi: kaksi tasapainoehtoa, momenttipisteen valinta ja yhteinen painopiste."}
+  ]
+}
