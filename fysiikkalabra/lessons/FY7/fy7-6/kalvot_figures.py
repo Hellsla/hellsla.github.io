@@ -53,7 +53,7 @@ def _ring_current(f, approach):
 
 def _ring_force(f, approach):
     _force_from(f, 170, 243, 30 if approach else 310)
-    f.tex(30 if approach else 290, 295, r"\overline{F}", "start", FORCE, 44)
+    f.tex(30 if approach else 215, 300, r"\overline{F}", "start", FORCE, 44)
 
 
 def title():
@@ -132,7 +132,7 @@ def tube():
         f.tex(cx - 145, y, "I", "end", CURRENT, 40)
         f.tex(cx - 40, y, r"\overline{B}_\text{ind}", "start", FIELD, 36, 90)
     def forces():
-        x = cx + 3
+        x = cx + 6
         f.arrow(x, 260, x, 385, FORCE, 7, 22); f.tex(x + 20, 362, r"\overline{G}", "start", FORCE, 40)
         f.arrow(x, 260, x, 135, FORCE, 7, 22); f.tex(x + 20, 158, r"\overline{F}_\text{j}", "start", FORCE, 40)
         f.circle(x, 260, 7, FORCE)
