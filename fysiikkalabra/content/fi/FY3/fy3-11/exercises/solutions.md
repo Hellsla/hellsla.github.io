@@ -192,7 +192,7 @@ $$
 ## fy3-11-L2-05
 **Annettu:** polttoaineen lämpöarvo $H = 43\,\text{MJ/kg}$. Teho ja kulutus: $20{,}0\,\text{kW}$ ja $7{,}9\,\text{kg/h}$; $40{,}0\,\text{kW}$ ja $11{,}6\,\text{kg/h}$; $60{,}0\,\text{kW}$ ja $16{,}0\,\text{kg/h}$; $80{,}0\,\text{kW}$ ja $22{,}5\,\text{kg/h}$
 **Kysytty:** moottorin suurin hyötysuhde $\eta$ prosentteina
-**Periaate:** Moottori on lämpövoimakone, ja sen hyötysuhde on mekaanisen tehon osuus polttoaineen palamisessa vapautuvasta tehosta. Polttoaineteho on kulutus kertaa lämpöarvo. Hyötysuhde lasketaan jokaiselle kuormalle erikseen, ja suurin valitaan.
+**Periaate:** Moottori on lämpövoimakone, ja sen hyötysuhde on mekaanisen tehon osuus polttoaineen palamisessa vapautuvasta tehosta. Polttoaineteho $P_1$ on kulutus kertaa lämpöarvo. Hyötysuhde lasketaan jokaiselle kuormalle erikseen, ja suurin valitaan.
 **Kaava:** $$\begin{aligned} \eta &= \dfrac{P}{P_1} \\
 P_1 &= q_m H \\
 \eta &= \dfrac{P}{q_m H}
