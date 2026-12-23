@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 46b32be765272078
+CONTENT-HASH: a7ea1911a8aaaa1a
 
 ## Blocking
 
 ## Polish
+- [Minor] meta.json Pohjatiedot "Voima ja vastavoima" — "Muistat Newtonin kolmannen lain. Se kertoo…" tells the student what they remember — write "Newtonin kolmas laki kertoo voimasta ja vastavoimasta."
 
 ## Checked
-- batch delta review: fig-1…11-390, fig-row-1280, sim-390, stage-selita-390-3…6.
+- Delta review of the fi-easy lesson since the previous visual report (source diff read).
+- all fig-*-390 captures (one montage); changed pictures (rakenteet) with their labels.
+- Pohjatiedot opened at 390; changed text re-rendered at 390.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2ee6b73ff0203b3b
+CONTENT-HASH: 4696c07df8f70372
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] exercises.json, new feedback for the value 117.7 — "Lankkua kannattaa useampi tuki" can be read as "is worth it" — "Lankkua kannattelee useampi kuin yksi tuki."
+- [Minor] exercise 2-13 table — the long caption wraps into a very narrow column on a phone — shorten the caption or let it span the card (shared table style).
 
 ## Checked
-- Delta. Captures current for this hash.
-- contact-7 (2-14…2-20: ladder solution with $\mu_0$, 4,5 m answer, approved purkki drawing). Aligned rows intact, no clipping.
-- Drawings are the same as the Finnish ones opened in full (sorkkarauta, lankku). New feedback judged from the diff.
+- Delta review of the fi-easy exercise set since the previous visual report (source diff read).
+- Cards 2-4, 2-6, 2-13 at 390 px with options, feedback and solutions open.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

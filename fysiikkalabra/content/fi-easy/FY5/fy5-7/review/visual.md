@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8245d9f2e05222ce
+CONTENT-HASH: eab4ec0da70d1f23
 
 ## Blocking
 
 ## Polish
-- [Minor] sim panel at 1280 px: the "malli" label and marker sit close to the dashed line and the wall shadow at the panel edge; fine, but keep an eye on contrast of the label on the lit wall.
+- [Minor] lesson.md "Sinin argumentti …" (theory-1280-2) — "argumentti" is no longer explained — write "Sinin argumentti eli luku, josta sini lasketaan, $\tfrac{2\pi t}{T}$, on kulma radiaaneina."
 
 ## Checked
-- delta (sim.js drawing only): opened sim-390, sim-t50-390 and sim-t25-1280. The steel bracket, spring and weight, the blue model marker with white rim, the graph-paper plot area, the curve rim and the "now" markers are all legible. Black points, the blue curve and the ring stay distinct. Nothing clipped, no overflow, text and controls unchanged.
+- Delta review of the fi-easy lesson since the previous visual report (source diff read).
+- all fig-*-390 captures (one montage); changed pictures (none) with their labels.
+- theory-1280-2 and -3, Tiivistelmä opened at 390 (display formula fits), Pohjatiedot opened at 390.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

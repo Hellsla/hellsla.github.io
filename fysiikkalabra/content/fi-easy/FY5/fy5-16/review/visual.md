@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c4ccc1ee6f113759
+CONTENT-HASH: 9ad91d1e98bb60e6
 
 ## Blocking
 
 ## Polish
+- [Minor] meta.json Pohjatiedot "Diffraktio" — "Pidempi aallonpituus taipuu enemmän": a wavelength does not bend — write "Pidempiaaltoinen aalto taipuu enemmän."
 
 ## Checked
-- batch delta review: fig-8-390, stage-selita-390-5…7: the two-line energy chains are legible and unclipped.
+- Delta review of the fi-easy lesson since the previous visual report (source diff read).
+- all fig-*-390 captures (one montage); changed pictures (control, transducers) with their labels.
+- Pohjatiedot opened at 390; changed text re-rendered at 390.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

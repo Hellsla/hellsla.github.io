@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 18999f2b07d53ce9
+CONTENT-HASH: f809e1a265ecdf36
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, feedback for 25 s: the unit "m/s" after "nopeuden yksikkö" is plain text beside LaTeX units; set it as $\text{m/s}$.
-- [Minor] sim-390: the velocity arrow is labelled $v$, the theory figures use $\overline{v}$ (fy5-11 now does in its sim).
-- [Minor] example box title "Pulssi narussa": the problem and steps say "köysi"; rename to "Pulssi köydessä" (example-names.json).
 
 ## Checked
-- batch delta review: fig-row-1280, sim-390; 25 s feedback from diff and source (hidden until answered).
+- Delta review of the fi-easy lesson since the previous visual report (source diff read).
+- all fig-*-390 captures (one montage); changed pictures (types) with their labels.
+- Pohjatiedot opened at 390; changed option text re-rendered at 390: clearer than before.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
