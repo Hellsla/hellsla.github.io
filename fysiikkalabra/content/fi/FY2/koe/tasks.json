@@ -442,7 +442,7 @@
      "text": "Pellettien palamisessa vapautuu c-kohdan mukaan enemmän hiilidioksidia kuin öljyn palamisessa. Millä edellytyksillä pellettilämmitys voi silti olla ilmaston kannalta öljylämmitystä parempi vaihtoehto? Perustele.",
      "criteria": [
       {
-       "text": "Erottaa hiilen alkuperän: pellettien hiili on peräisin ilmakehästä lähivuosikymmeninä kasvaneesta puusta, öljyn hiili miljoonia vuosia maassa olleesta fossiilisesta varastosta.",
+       "text": "Erottaa hiilen alkuperän: pellettien hiili on peräisin ilmakehästä viime vuosikymmeninä kasvaneesta puusta, öljyn hiili miljoonia vuosia maassa olleesta fossiilisesta varastosta.",
        "tag": "concept",
        "points": 2
       },
