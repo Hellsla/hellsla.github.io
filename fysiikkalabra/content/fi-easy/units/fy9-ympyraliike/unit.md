@@ -133,13 +133,13 @@ Radan keskipisteeseen. Kiihtyvyys osoittaa sinne, ja kokonaisvoima osoittaa sama
   <path d="M46.00000000000001,-1.0333209967908061 A52,52 0 0 1 71.21000315663483,34.97029476131962" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   <path d="M39.0,11.091034656191333 A38,38 0 0 1 57.42269461446391,37.40136924865665" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   <rect x="48" y="12" width="18" height="12" rx="3" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
-  <line x1="57" y1="18" x2="39" y2="27" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M33,30 L38.5,23.5 L41.5,30 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="15" y="17.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:#c92a2a">$\overline{F}$</div></foreignObject>
-  <line x1="63" y1="12" x2="86" y2="20" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="87" y1="20" x2="78" y2="22" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
-  <line x1="87" y1="20" x2="80.5" y2="13.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
-  <foreignObject x="93" y="7.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="57" y1="18" x2="40.5" y2="29.5" stroke="#c92a2a" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M35,33.5 L39.5,26 L43.5,32 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="21" y="21.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="62" y1="25.5" x2="74.5" y2="43.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="75" y1="44.5" x2="67" y2="40.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="75" y1="44.5" x2="74.5" y2="35.5" stroke="#1971c2" stroke-width="2" stroke-linecap="round"/>
+  <foreignObject x="81" y="34" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$\overline{v}$</div></foreignObject>
   </g>
   <line x1="14" y1="1327" x2="30" y2="1327" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
   <rect x="30" y="1208" width="342" height="238" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>

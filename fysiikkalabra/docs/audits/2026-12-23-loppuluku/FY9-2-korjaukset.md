@@ -29,12 +29,12 @@ Numero viittaa raportin kohtaan. Alla on suomenkielinen teksti; muut kielet sano
 | Aallot, Pysähdy ja mieti | "Kaksi samassa vaiheessa värähtelevää lähdettä on havaintopisteestä matkaeron ½λ päässä." | "Kahdesta samassa vaiheessa värähtelevästä lähteestä havaintopisteeseen kuljettujen matkojen ero on ½λ." |
 | Aallot, opettajan ohje | "palataan Tutki-tehtävässä ja Pohdinnan vastauksessa" | "palataan Pohdinnan vastauksessa" |
 
-## Odottaa opettajan päätöstä: kaksi kuvaa
+## Kuvat
 
-Luonnokset ennen ja jälkeen: `fy9-2-kuvaluonnokset/ennen-jalkeen.png`. Kuvia ei ole liitetty sivuille.
+Ennen ja jälkeen: `fy9-2-kuvaluonnokset/ennen-jalkeen.png`.
 
-- **Kohta 4, kartan kaarrekortti:** nopeusnuoli käännetään radan tangentin suuntaiseksi.
-- **Kohta 5, `fy5-2/hylly`:** mitta h/2 siirretään oikeaan paikkaan. Kuva on FY5:n kuva, joten korjaus näkyy myös siellä.
+- **Kohta 4, kartan kaarrekortti:** nopeusnuoli on radan tangentin suuntainen ja voima osoittaa kaarteen keskipisteeseen. Kuva on viety yksikköön fy9-ympyraliike (fi, en, fi-easy). Vaihtoteksti ei muutu.
+- **Kohta 5, `fy5-2/hylly`:** ei tässä haarassa. Kuva on korjattu FY5:n haarassa `claude/kuvakorjaukset-fy5` (h/2 ja d/2), ja FY9:n pankki käyttää sitä. Arkin alempi luonnos on vanhentunut.
 
 ## Ei korjattu
 

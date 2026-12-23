@@ -236,8 +236,10 @@ def _yl_kaarre(f):
     f.path(f"M{cx + (r - 14) * math.cos(math.radians(-60))},{cy + (r - 14) * math.sin(math.radians(-60))} A{r - 14},{r - 14} 0 0 1 {cx + (r - 14) * math.cos(math.radians(-10))},{cy + (r - 14) * math.sin(math.radians(-10))}", "none", INK, 3)
     px, py = cx + (r - 7) * math.cos(math.radians(-35)), cy + (r - 7) * math.sin(math.radians(-35))
     f.rect(px - 9, py - 6, 18, 12, "#adb5bd", INK, 2, 3)
-    _arr(f, px, py, px - 24, py + 12, FORCE); _t(f, px - 34, py + 6, r"\overline{F}", FORCE, "end", 8)
-    _arr(f, px + 6, py - 6, px + 30, py + 2, VELOCITY, "motion"); _t(f, px + 36, py - 4, r"\overline{v}", VELOCITY, "start")
+    _arr(f, px, py, px - 22, py + 15.4, FORCE); _t(f, px - 28, py + 10, r"\overline{F}", FORCE, "end", 8)   # to the centre of the curve
+    tx, ty = math.sin(math.radians(35)), math.cos(math.radians(35))                                    # the tangent of the road at the car
+    _arr(f, px + 9 * tx, py + 9 * ty, px + 32 * tx, py + 32 * ty, VELOCITY, "motion")
+    _t(f, px + 32 * tx + 6, py + 32 * ty - 4, r"\overline{v}", VELOCITY, "start")
 
 
 def _yl_gravitaatio(f):
