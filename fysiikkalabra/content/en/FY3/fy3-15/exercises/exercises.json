@@ -291,7 +291,7 @@
         {
           "text": "$10^{3}\\,\\text{t}$",
           "correct": true,
-          "feedback": "Correct: the fuel power is $P_\\text{o} = \\tfrac{P_\\text{s}}{\\eta} = 500\\,\\text{MW}$, when $P_\\text{s} = 200\\,\\text{MW}$ and $\\eta = 0.400$. In a day the energy used is $E = P_\\text{o}t \\approx 4.3 \\cdot 10^{13}\\,\\text{J}$, when $t = 86\\,400\\,\\text{s}$. The coal is $m = \\tfrac{E}{H}$, about $1.7 \\cdot 10^{6}\\,\\text{kg} \\approx 1700\\,\\text{t}$. The number is closer to $10^{3}\\,\\text{t}$ than to $10^{4}\\,\\text{t}$, both linearly and on a power-of-ten scale."
+          "feedback": "Correct: the fuel power is $P_\\text{o} = \\tfrac{P_\\text{s}}{\\eta} = 500\\,\\text{MW}$, when $P_\\text{s} = 200\\,\\text{MW}$ and $\\eta = 0.400$. In a day the energy used is $E = P_\\text{o}t \\approx 4.3 \\cdot 10^{13}\\,\\text{J}$, when $t = 86\\,400\\,\\text{s}$. The coal is $m = \\tfrac{E}{H}$, about $1.7 \\cdot 10^{6}\\,\\text{kg} \\approx 1700\\,\\text{t}$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{3}\\,\\text{t}$."
         },
         {
           "text": "$10^{4}\\,\\text{t}$",
@@ -319,7 +319,7 @@
         },
         {
           "text": "The result $1.7 \\cdot 10^{6}\\,\\text{kg}$ has the order of magnitude $10^{7}\\,\\text{kg}$, because a number is always rounded up.",
-          "feedback": "We round to the nearest power of ten, not up. The factor $1.7$ is closer to $1$ than to $10$, so the order of magnitude is $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
+          "feedback": "The next larger power of ten is chosen only when the factor is greater than $3$. The factor $1.7$ is below $3$, so the order of magnitude is $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
         }
       ]
     }

@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 39ed6e1f5e0af79b
+CONTENT-HASH: 8d2bf74d2e681c4a
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md fy3-4-L1-09: the closing sentence still argues by distance (9.81·10^6 is closer to 10^7 than to 10^6), not by the factor-3 rule now stated in Principle; write that 9.81 is greater than 3, so the order of magnitude is 10^7 Pa (same result).
+None.
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- L1-09 (9.81·10^6 Pa gives 10^7 Pa) agrees with the rule.
-- Hash the same at start and end.
+Delta: only the changed order-of-magnitude justifications (factor-3 rule, B 769) and the text they touch.
+- L1-09: correct-option feedback and solution both give 9.8·10^6 Pa, factor above 3, so 10^7 Pa, as the Principle states; the earlier Polish (argument by distance) is fixed.
+- No answer is shown before the student commits.

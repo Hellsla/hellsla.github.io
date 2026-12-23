@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6b3bf19a1ccfff6f
+CONTENT-HASH: 0748ed1b3ee565f3
 
 ## Blocking
 None.
 
 ## Polish
-- fy3-15-L2-10: the same solution's Principle (and the feedback of the "always round up" reason in exercises.json, line 322) still says to round to the nearest power of ten (closer to 1 than to 10), while the closing sentence now uses the factor-3 rule. Same result for 1.7, but the student meets two rules; align both with the factor-3 rule.
-- solutions.md fy3-15-L2-10: "the factor 1.7" reads more easily if the mass is written as 1.7·10^3 t rather than 1700 t.
+- fy3-15-L2-08 (unchanged): "order of magnitude" is used for the value 500 MW, which by the factor-3 rule has order 10^9 W; ask for the approximate thermal power instead.
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- L2-10: 1.728·10^3 t has factor 1.7 < 3, so 10^3 t; the rationale is shorter and clearer than before.
-- Hash the same at start and end.
+Delta: only the changed order-of-magnitude justifications (factor-3 rule, B 769) and the text they touch.
+- L2-10: feedback, the "always round up" reason and the solution's Principle and close now give one rule; 1.7 below 3 gives 10^3 t. The earlier Polish on two rules is fixed.
+- No answer is shown before the student commits.

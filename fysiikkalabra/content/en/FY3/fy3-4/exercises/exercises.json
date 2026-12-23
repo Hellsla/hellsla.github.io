@@ -134,7 +134,7 @@
         {
           "text": "$10^{7}\\,\\text{Pa}$",
           "correct": true,
-          "feedback": "Correct: $\\rho g h \\approx 1000 \\cdot 9.81 \\cdot 1000\\,\\text{Pa}$, that is, $\\rho g h \\approx 9.8 \\cdot 10^{6}\\,\\text{Pa}$. It is closest to the power of ten $10^{7}$."
+          "feedback": "Correct: $\\rho g h \\approx 1000 \\cdot 9.81 \\cdot 1000\\,\\text{Pa}$, that is, $\\rho g h \\approx 9.8 \\cdot 10^{6}\\,\\text{Pa}$. The factor $9.8$ is greater than $3$, so the order of magnitude is $10^{7}\\,\\text{Pa}$."
         },
         {
           "text": "$10^{8}\\,\\text{Pa}$",
