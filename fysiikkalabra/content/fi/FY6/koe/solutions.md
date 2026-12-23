@@ -246,8 +246,8 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
 - Kohdassa d lampun resistanssiksi otetaan $20\,\Omega$, jolloin virraksi saadaan $6{,}0\,\text{V} : 38\,\Omega \approx 0{,}16\,\text{A}$. Lampun resistanssi on kuitenkin pienempi, koska sen jännite on sarjaankytkennässä pienempi kuin $6{,}0\,\text{V}$.
 
 ### Hyväksytään myös
-- Kohdassa b pienimmän neliösumman suoran kulmakerroin tai yksittäisten pisteiden $U : I$ -arvojen keskiarvo, kun tulos on $17{,}5\text{–}18{,}5\,\Omega$.
-- Kohdassa d summakäyrän piirtäminen; tulos $0{,}18\text{–}0{,}20\,\text{A}$ ja $2{,}4\text{–}2{,}8\,\text{V}$.
+- Kohdassa b pienimmän neliösumman suoran kulmakerroin tai yksittäisten pisteiden $U : I$ -arvojen keskiarvo, kun tulos on $17{,}5\text{–}18{,}5\,\Omega$. Täyttää rastin *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- Kohdassa d summakäyrän piirtäminen; tulos $0{,}18\text{–}0{,}20\,\text{A}$ ja $2{,}4\text{–}2{,}8\,\text{V}$. Täyttää rastit *Etsin kuvaajista virran, jolla…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).
 
 ## fy6-k3
 
@@ -303,8 +303,8 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 - Kohdassa c kytkennän 1 lähteen virraksi otetaan yhden haaran virta.
 
 ### Hyväksytään myös
-- Kohdassa b ääriarvomenetelmä: $\tfrac{2{,}945\,\text{V}}{231\,\Omega} \approx 12{,}7\,\text{mA}$ ja $\tfrac{3{,}015\,\text{V}}{209\,\Omega} \approx 14{,}4\,\text{mA}$, eli $I \approx (13{,}6 \pm 0{,}8)\,\text{mA}$.
-- Kohdassa d kumpi tahansa suositus, kun se perustellaan virran vaihtelulla ja tehon kulutuksella.
+- Kohdassa b ääriarvomenetelmä: $\tfrac{2{,}945\,\text{V}}{231\,\Omega} \approx 12{,}7\,\text{mA}$ ja $\tfrac{3{,}015\,\text{V}}{209\,\Omega} \approx 14{,}4\,\text{mA}$, eli $I \approx (13{,}6 \pm 0{,}8)\,\text{mA}$. Täyttää rastit *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin mittauksen epävarmuudelle suuruuden…* (b).
+- Kohdassa d kumpi tahansa suositus, kun se perustellaan virran vaihtelulla ja tehon kulutuksella. Täyttää rastin *Annoin suosituksen ja kirjoitin…* (d).
 
 ## fy6-k4
 
@@ -355,7 +355,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 - Vuorokaudeksi otetaan $24\,\text{s}$ tai $1440\,\text{s}$.
 
 ### Hyväksytään myös
-- Kohdassa b liikeyhtälö: $a = \tfrac{eE}{m}$ ja tasaisesti kiihtyvän liikkeen yhtälö $v^2 = 2ad$, joka antaa saman nopeuden.
+- Kohdassa b liikeyhtälö: $a = \tfrac{eE}{m}$ ja tasaisesti kiihtyvän liikkeen yhtälö $v^2 = 2ad$, joka antaa saman nopeuden. Täyttää rastit *Ratkaisin nopeuden symbolein ennen…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
 
 ## fy6-k5
 
@@ -406,8 +406,8 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 - Kohdassa c virta lasketaan Ohmin lailla vakioresistanssista, vaikka ohjauselektroniikka pitää valon tehon vakiona.
 
 ### Hyväksytään myös
-- Kohdassa c selitys ilman jännitteen muutosnopeuden lukuarvoja, kun virtojen ja jännitteen pienenemisen yhteys perustellaan.
-- Kohdassa d valinta, jossa otetaan huomioon myös kondensaattorin koko tai hinta, kun molemmat paloajat on laskettu ja jännitteen raja-arvon riski arvioitu.
+- Kohdassa c selitys ilman jännitteen muutosnopeuden lukuarvoja, kun virtojen ja jännitteen pienenemisen yhteys perustellaan. Täyttää rastin *Kirjoitin, että suurempi virta…* (c).
+- Kohdassa d valinta, jossa otetaan huomioon myös kondensaattorin koko tai hinta, kun molemmat paloajat on laskettu ja jännitteen raja-arvon riski arvioitu. Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa…* (d).
 
 ## fy6-k6
 
@@ -547,10 +547,10 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 - Kulmakertoimesta lasketaan $q$ unohtamalla neliöjuuri.
 
 ### Hyväksytään myös
-- Kohdassa b tulon $Fr^2$ laskeminen jokaiselle mittaukselle, kun todetaan sen olevan vakio etäisyyksillä $r \ge 5\,\text{cm}$, tai logaritminen kuvaaja, jonka kulmakerroin on $-2$.
-- Kohdissa b ja e opiskelijan oma perusteltu sovitus; e-kohdan prosenttiero lasketaan oman suoran ennusteesta.
-- Kohdassa d luotettavimmiksi rajattu väli $6\text{–}10\,\text{cm}$, kun rajaus perustellaan.
-- Kohdassa c kulmakerroin pienimmän neliösumman suorasta; tulos $24\text{–}26\,\text{nC}$.
+- Kohdassa b tulon $Fr^2$ laskeminen jokaiselle mittaukselle, kun todetaan sen olevan vakio etäisyyksillä $r \ge 5\,\text{cm}$, tai logaritminen kuvaaja, jonka kulmakerroin on $-2$. Täyttää rastit *Valitsin muuttujat, joilla riippuvuus…* (b) ja *Kirjoitin johtopäätöksen, joka vastaa…* (b).
+- Kohdissa b ja e opiskelijan oma perusteltu sovitus; e-kohdan prosenttiero lasketaan oman suoran ennusteesta. Täyttää rastit *Piirsin pisteisiin sopivan suoran…* (b) ja *Laskin eron suoran ennusteeseen…* (e).
+- Kohdassa d luotettavimmiksi rajattu väli $6\text{–}10\,\text{cm}$, kun rajaus perustellaan. Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa…* (d).
+- Kohdassa c kulmakerroin pienimmän neliösumman suorasta; tulos $24\text{–}26\,\text{nC}$. Täyttää rastit *Sijoitin lukuarvot yksiköineen ja laskin…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
 - Kohdassa e lisäselityksenä varauksen vuotaminen ilmaan, kun todetaan, ettei se yksin selitä, miksi poikkeama on vain lyhyillä etäisyyksillä.
 
 ## fy6-k7
@@ -645,6 +645,6 @@ Siksi tehoa siirretään suurella jännitteellä myös sähköverkossa.
 - Kohdassa d päätellään pelkästä suojajänniterajasta, että akuston paljaisiin napoihin on turvallista koskea, tai oikosulkua pidetään vaarattomana pienen jännitteen vuoksi.
 
 ### Hyväksytään myös
-- Kohdassa c virran tarkempi arvio, noin $100\,\text{A}$, kun napajännitteen pieneneminen otetaan huomioon.
-- Kohdassa e tarkempi ratkaisu yhtälöstä $P = (E - RI)\,I$: virta noin $470\,\text{A}$, kaapelin lämpöteho noin $870\,\text{W}$ ja akuston noin $110\,\text{W}$.
-- Kohdassa d oikosulkuvirta, johon on lisätty kaapelin tai jakoavaimen resistanssi, kun valinta perustellaan.
+- Kohdassa c virran tarkempi arvio, noin $100\,\text{A}$, kun napajännitteen pieneneminen otetaan huomioon. Täyttää rastit *Laskin akuston sisäisen resistanssin…* (c) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (c).
+- Kohdassa e tarkempi ratkaisu yhtälöstä $P = (E - RI)\,I$: virta noin $470\,\text{A}$, kaapelin lämpöteho noin $870\,\text{W}$ ja akuston noin $110\,\text{W}$. Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa…* (e).
+- Kohdassa d oikosulkuvirta, johon on lisätty kaapelin tai jakoavaimen resistanssi, kun valinta perustellaan. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).
