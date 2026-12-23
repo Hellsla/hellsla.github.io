@@ -72,8 +72,8 @@ def fit():
     a.line(cart, HEAT, 3, "10 8")
     a.line([(0, 0), (7, 3.5)], INK, 4)
     a.points(cart)
-    f.line(240, 302, 290, 302, INK, 4); f.tex(302, 302, r"\text{sovitettu suora}", "start", INK, 30, 280)
-    f.line(240, 344, 290, 344, HEAT, 3, "10 8"); f.tex(302, 344, r"\text{murtoviiva: ei näin}", "start", HEAT, 30, 320)
+    f.line(272, 302, 322, 302, INK, 4); f.tex(334, 302, r"\text{sovitettu suora}", "start", INK, 30, 280)
+    f.line(272, 344, 322, 344, HEAT, 3, "10 8"); f.tex(334, 344, r"\text{murtoviiva: ei näin}", "start", HEAT, 30, 320)
     return f.svg()
 
 
@@ -140,7 +140,8 @@ def _kettle(fid, label, fitted):
     a.points(data)
     if fitted:
         for t, T, name, dx, dy in ((0, 20, "A", 18, 30), (5, 60, "B", 4, 36)):
-            f.circle(a.X(t), a.Y(T), 17, "none", HEAT, 4)
+            cx, cy = a.X(t), a.Y(T)
+            f.line(cx - 13, cy - 13, cx + 13, cy + 13, HEAT, 5); f.line(cx - 13, cy + 13, cx + 13, cy - 13, HEAT, 5)
             f.tex(a.X(t) + dx, a.Y(T) + dy, name, "start", HEAT, 34, 40)
         f.tex(a.X(2.5) + 8, a.y0 - 24, r"2{,}5\,\text{min}", "start", GOOD, 30, 170, True)
     return f.svg()
