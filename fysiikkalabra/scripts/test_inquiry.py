@@ -552,13 +552,14 @@ check("sim activity: a long text from before 2026-10-26 goes behind one box", le
 # a lesson without inquiry.json renders in the classic layout: build a copy of fy3-2 without the file in a temporary root
 with tempfile.TemporaryDirectory() as tmp:
     troot = pathlib.Path(tmp)
-    for n in ("templates", "lang", "curriculum.json", "competencies.json", "glossary.json"):
+    for n in ("templates", "lang", "yo", "curriculum.json", "competencies.json", "glossary.json"):
         src = ROOT / n
         if src.is_dir(): shutil.copytree(src, troot / n)
         elif src.exists(): shutil.copy(src, troot / n)
     shutil.copytree(folder, troot / "content/fi/FY3/fy3-2", ignore=shutil.ignore_patterns("review", "packet-*"))
     shutil.copytree(ROOT / "lessons/FY3/fy3-2", troot / "lessons/FY3/fy3-2", ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(ROOT / "assets/pics/fy3", troot / "assets/pics/fy3")   # the lesson's photograph and its credit (photos.json)
+    shutil.copytree(ROOT / "assets/pics/fy2", troot / "assets/pics/fy2")   # the FY2 routine pages' own pictures (101.1); every build draws them
     (troot / "content/fi/FY3/fy3-2/inquiry.json").unlink(); (troot / "content/fi/FY3/fy3-2/lesson.md").write_text(named)
     env = {**os.environ, "FYSIIKKALABRA_ROOT": tmp}
     r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-2"], capture_output=True, text=True, cwd=ROOT, env=env)
@@ -821,13 +822,14 @@ check("predict: an experiment without the field renders as before", "exp-predict
 # the page: a copy of fy3-2 whose exp-1 asks for W at s = 20 m (hidden until locked) and whose exp-2 asks for P near zero
 with tempfile.TemporaryDirectory() as tmp:
     troot = pathlib.Path(tmp)
-    for n in ("templates", "lang", "curriculum.json", "competencies.json", "glossary.json"):
+    for n in ("templates", "lang", "yo", "curriculum.json", "competencies.json", "glossary.json"):
         src = ROOT / n
         if src.is_dir(): shutil.copytree(src, troot / n)
         elif src.exists(): shutil.copy(src, troot / n)
     shutil.copytree(folder, troot / "content/fi/FY3/fy3-2", ignore=shutil.ignore_patterns("review", "packet-*"))
     shutil.copytree(ROOT / "lessons/FY3/fy3-2", troot / "lessons/FY3/fy3-2", ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(ROOT / "assets/pics/fy3", troot / "assets/pics/fy3")
+    shutil.copytree(ROOT / "assets/pics/fy2", troot / "assets/pics/fy2")   # the FY2 routine pages' own pictures (101.1); every build draws them
     d = copy.deepcopy(good)
     act(d, "exp-1")["predict"] = dict(_pr)
     act(d, "exp-2")["predict"] = {"key": "P", "unit": "W", "tolerance": 0.05, "abs": 0.2, "prompt": "Arvioi teho $P$."}
