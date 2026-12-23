@@ -403,14 +403,15 @@ PRIOR = """() => { const out = [], ds = [...document.querySelectorAll('details.p
   }
   return out; }"""
 
-# the five self-assessment levels are one row at every width, each a 40 px target (see "sarow" above)
+# the five self-assessment levels are one row at every width, each a 40 px target (see "sarow" above); 39.9, because Chromium rounds to 1/64 px
+# and gives 39.984 for a 40 px row far down a very long page (fi-easy/fy9-magnetismi-valo at 1920 px; teacher 2026-12-23)
 SAROW = """() => { const out = [];
   for (const g of document.querySelectorAll('.sa-opts')) {
     if (!g.checkVisibility()) continue;
     const os = [...g.querySelectorAll('.sa-opt')].map((o) => o.getBoundingClientRect()), id = g.closest('[id]');
     const at = id ? '#' + id.id : 'fieldset';
     if (os.length && os.some((r) => Math.abs(r.top - os[0].top) > 2)) out.push({what: 'sarow', over: 0, at, text: 'the self-assessment levels are not on one row'});
-    else if (os.some((r) => r.width < 40 || r.height < 40)) out.push({what: 'sarow', over: 0, at, text: 'a self-assessment level is under 40 px wide or high'});
+    else if (os.some((r) => r.width < 39.9 || r.height < 39.9)) out.push({what: 'sarow', over: 0, at, text: 'a self-assessment level is under 40 px wide or high'});
   }
   return out; }"""
 
