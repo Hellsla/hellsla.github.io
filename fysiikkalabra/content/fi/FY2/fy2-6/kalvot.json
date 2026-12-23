@@ -111,6 +111,9 @@
     },
     {
      "p": "**Perusvoima** (ydinvoima): teho lähes vakio, mutta sitä voi tarvittaessa laskea."
+    },
+    {
+     "p": "Ryhmät eivät sulje toisiaan pois: vesivoimakin riippuu sateista."
     }
    ],
    "right": [
@@ -251,7 +254,7 @@
   {
    "type": "tilanne",
    "id": "suuruus",
-   "title": "Yksittäisten voimaloiden tehot",
+   "title": "Yksittäisten voimaloiden nimellistehot",
    "cols": "c64",
    "left": [
     {
@@ -287,6 +290,9 @@
     {
      "p": "Pylvään korkeus on kulutus.",
      "f": false
+    },
+    {
+     "p": "Arvot ovat vuorokauden keskitehoja."
     },
     {
      "p": "Ydinvoima pysyy samana, tuulivoima vaihtelee."
@@ -334,7 +340,11 @@
      "f": false
     },
     {
-     "p": "**Periaate:** energia on teho kertaa aika."
+     "p": "$P_\\text{nim} = 5{,}0\\,\\text{MW} = 5000\\,\\text{kW}$",
+     "f": false
+    },
+    {
+     "p": "**Periaate:** energia on **keskiteho** kertaa aika."
     },
     {
      "math": "E = P_\\text{ka}t",
@@ -398,7 +408,7 @@
      "h": "a) Keskiteho"
     },
     {
-     "math": "P_\\text{ka} = \\frac{E}{t} = \\frac{1{,}9 \\cdot 10^{3}\\,\\text{MWh}}{8760\\,\\text{h}} = {n:sk:2}\\,\\text{MW}",
+     "math": "P_\\text{ka} = \\frac{E}{t} = \\frac{1{,}9 \\cdot 10^{3}\\,\\text{MWh}}{8760\\,\\text{h}} = {n:sk:3}\\,\\text{MW}",
      "main": true
     },
     {
@@ -408,7 +418,7 @@
      "h": "b) Talojen määrä"
     },
     {
-     "math": "N = \\frac{1{,}9 \\cdot 10^{3}\\,\\text{MWh}}{18\\,\\text{MWh}} \\approx 110"
+     "math": "N = \\frac{E}{E_\\text{talo}} = \\frac{1{,}9 \\cdot 10^{3}\\,\\text{MWh}}{18\\,\\text{MWh}} \\approx 110"
     },
     {
      "answer": "a) $0{,}22\\,\\text{MW}$, $11\\,\\%$ b) noin $110$ talon kulutus"
