@@ -115,7 +115,7 @@ Väite 5 on tosi. Ohitushetkellä taajuus laskee. Loittonevan auton takana aallo
 
 Jos kieli olisi ollut $436\,\text{Hz}$, kiristäminen olisi vienyt sitä kohti $440\,\text{Hz}$:ä. Silloin huojunta olisi hidastunut.
 
-<svg data-fig="fy5-14/huojunta"></svg>
+<svg data-fig="fy5-14/huojunta-ratkaisu"></svg>
 
 **Kaava:** $f_\text{H} = |f - f_0|$, ja kun $f > f_0$, $f = f_0 + f_\text{H}$
 **Muunnokset:** Ei tarvita. Kaikki taajuudet ovat hertseinä.

@@ -100,7 +100,7 @@ As the listener moves away from the perpendicular bisector to either side, the p
 
 In the figure the path is $4.0\,\text{m}$ in front of the loudspeakers; the number of quiet points does not depend on the distance.
 
-<svg data-fig="fy5-12/matkaero"></svg>
+<svg data-fig="fy5-12/matkaero-ratkaisu"></svg>
 
 **Formula:** $\lambda = \dfrac{v}{f}$ and the condition $\left(n + \tfrac{1}{2}\right)\lambda < d$; when there are $k$ numbers $n$ that meet the condition, $N = 2k$
 **Conversions:** None needed: the speed is in $\text{m/s}$ and the frequency in hertz, so the wavelength comes out in metres like $d$.

@@ -94,7 +94,7 @@ Se lähestyy arvoa $d$ vasta hyvin kaukana sivulla. Kun kuulija etääntyy keski
 
 Kuvassa polku on $4{,}0\,\text{m}$ kaiuttimien edessä. Hiljaisten kohtien lukumäärä ei riipu etäisyydestä.
 
-<svg data-fig="fy5-12/matkaero"></svg>
+<svg data-fig="fy5-12/matkaero-ratkaisu"></svg>
 
 **Kaava:** $\lambda = \dfrac{v}{f}$ ja ehto $\left(n + \tfrac{1}{2}\right)\lambda < d$. Kun ehdon täyttäviä lukuja $n$ on $k$ kappaletta, $N = 2k$.
 **Muunnokset:** Ei tarvita. Nopeus on yksikössä $\text{m/s}$ ja taajuus hertseinä, joten aallonpituus saadaan metreinä kuten $d$.

@@ -378,7 +378,7 @@ def huojunta():
     f0, fH, df = 440, 4, 2
     lo, hi = f0 - fH, f0 + fH
     assert abs(lo + df - f0) == 2 and abs(hi + df - f0) == 6
-    f = Fig("fy514-huojunta", 340, "Taajuusakseli 434 hertsistä 448 hertsiin. Viritysääni on 440 Hz. Kielen taajuus voi olla joko "
+    f = Fig("fy514-huojunta-ratkaisu", 340, "Taajuusakseli 434 hertsistä 448 hertsiin. Viritysääni on 440 Hz. Kielen taajuus voi olla joko "
             "436 Hz tai 444 Hz, koska kummankin ero viritysääneen on 4 Hz. Kiristäminen nostaa taajuutta 2 Hz. Taajuudesta 436 Hz "
             "kieli siirtyy 438 hertsiin ja ero pienenee 2 hertsiin, joten huojunta hidastuu. Taajuudesta 444 Hz kieli siirtyy 446 "
             "hertsiin ja ero kasvaa 6 hertsiin, joten huojunta nopeutuu, kuten havaittiin.")
@@ -407,12 +407,12 @@ def huojunta():
     return f.svg()
 
 
-FIGURES = {"huojunta": huojunta, "pick-rise": pick_f_rise, "pick-same": pick_f_same, "pick-lower": pick_f_lower, "pick-higher": pick_f_higher,
+FIGURES = {"huojunta-ratkaisu": huojunta, "pick-rise": pick_f_rise, "pick-same": pick_f_same, "pick-lower": pick_f_lower, "pick-higher": pick_f_higher,
            "hero": hero, "pitkittainen": longitudinal, "alueet": ranges, "sointi": timbre, "huojunta": beats,
            "doppler": doppler, "spektri-tehtava": spectrum_task, "huojunta-tehtava": beats_task}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
-    "huojunta": 'reveals: the solution of task fy5-14-L3-02 (the frequencies 436/444 Hz and which one it is)',
+    "huojunta-ratkaisu": 'reveals: the solution of task fy5-14-L3-02 (the frequencies 436/444 Hz and which one it is)',
     "pick-rise": "safe: one option of task fy5-14-L1-07 (heard frequency rising), no verdict",
     "pick-same": "safe: one option of task fy5-14-L1-07 (heard frequency equal to f0), no verdict",
     "pick-lower": "safe: one option of task fy5-14-L1-07 (constant, lower than f0), no verdict",

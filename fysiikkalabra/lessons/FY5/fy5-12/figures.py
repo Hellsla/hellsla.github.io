@@ -270,7 +270,7 @@ def matkaero():
     ds = lambda x: abs(math.hypot(x + d / 2, D) - math.hypot(x - d / 2, D))
     xs = [math.sqrt((h / 2) ** 2 * (1 + D * D / ((d / 2) ** 2 - (h / 2) ** 2))) for h in (0.5, 1.5, 2.5)]
     assert all(abs(ds(x) - h) < 1e-9 for x, h in zip(xs, (0.5, 1.5, 2.5))) and xs[-1] < 10
-    f = Fig("fy512-matkaero", 390, "Kuvaaja mittakaavassa: matkaero Δs metreinä kuulijan paikan x funktiona, kun x on mitattu "
+    f = Fig("fy512-matkaero-ratkaisu", 390, "Kuvaaja mittakaavassa: matkaero Δs metreinä kuulijan paikan x funktiona, kun x on mitattu "
             "keskinormaalilta polkua pitkin ja polku on 4,0 m kaiuttimien edessä. Käyrä on V-muotoinen: nolla kohdassa x = 0 ja "
             "nousee kummallakin puolella loiveten kohti kaiuttimien väliä 3,0 m, jota se ei saavuta. Vaakaviivat ovat matkaeroilla "
             "0,5 m, 1,5 m ja 2,5 m. Käyrä leikkaa kunkin kahdesti, yhteensä kuusi hiljaista kohtaa.")
@@ -289,10 +289,10 @@ def matkaero():
     return f.svg()
 
 
-FIGURES = {"matkaero": matkaero, "hero": hero, "pulssit": pulses, "kuvio": pattern, "matkaero": path_difference, "ehdot": conditions, "fourier": fourier, "ruudukko-tehtava": speaker_grid}
+FIGURES = {"matkaero-ratkaisu": matkaero, "hero": hero, "pulssit": pulses, "kuvio": pattern, "matkaero": path_difference, "ehdot": conditions, "fourier": fourier, "ruudukko-tehtava": speaker_grid}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
-    "matkaero": 'reveals: the six quiet points of the solution of task fy5-12-L3-01',
+    "matkaero-ratkaisu": 'reveals: the six quiet points of the solution of task fy5-12-L3-01',
     "pulssit": "reveals: pulses add while they overlap and pass through each other unchanged",
     "kuvio": "reveals: antinodal lines at Δs = 0 and λ, nodal lines at λ/2 and 3λ/2 for d = 2λ",
     "matkaero": "safe: geometry of s1, s2 and Δs = s1 − s2 without numbers",
