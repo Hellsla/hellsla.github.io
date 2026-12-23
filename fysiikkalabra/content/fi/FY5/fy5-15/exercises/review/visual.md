@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fa10c33a8f72943a
+CONTENT-HASH: ec68c790e26f8da3
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md task 15-5 answer line (older text, carried) — the text after the answer box starts with a stray semicolon ("; kerroin 100 on tarkka") — make it its own sentence.
-- [Minor] solutions.md fy5-15-L3-04 (teacher-approved sentence) — "todellinen taso voi poiketa mallista" is repeated in the next clause — drop the first clause's repetition when next edited.
+- [Minor] solutions.md fy5-15-L3-01 (15-20) Sijoitus — 42 dB and 80 dB are written without the decimal the givens now have (42,0 / 80,0) — write 42{,}0 and 80{,}0 in the substitution.
 
 ## Checked
-- Delta; captures current for this hash.
-- open-exercises-1280-6, -7: graph with the new 50 and 0 axis labels, legible, no overlap.
-- stage-exercises-390-1…3 and open-exercises-L2-1280-2…7: layout intact.
-- The revised long-distance sentence judged from the diff.
+- Delta: open-exercises-L3-1280-1, -2 (15-20 task, answer, solution, reasonableness); captures regenerated for this hash; aligned blocks wrap cleanly, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

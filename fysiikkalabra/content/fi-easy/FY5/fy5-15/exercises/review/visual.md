@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ea596c40bc02bbd1
+CONTENT-HASH: b5b98399966a24b9
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md L3-04 (card 15-23) — the justification of part c) sits inside the "Järkevyys" box — move it to its own model-answer block.
+- [Minor] solutions.md fy5-15-L3-01 (15-20) Sijoitus — 42 dB and 80 dB lack the decimal the givens now have (42,0 / 80,0) — write 42{,}0 and 80{,}0 in the substitution.
 
 ## Checked
-- Delta review of the fi-easy exercise set since the previous visual report (source diff read).
-- Cards 15-2, 15-3, 15-6, 15-23 and graph cards 15-9, 15-18 at 390 px, all open; the graph matches its description (axis from 50 dB).
+- Delta: open-exercises-L3-1280-1, -2 (15-20 task, answer, solution, reasonableness); captures regenerated for this hash; clear short sentences, nothing clipped.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
