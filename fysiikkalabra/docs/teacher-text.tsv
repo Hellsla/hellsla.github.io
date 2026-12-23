@@ -209,3 +209,114 @@ date	lang	id	file	before	after	source
 2026-12-22	fi-easy	fy7-8	content/fi-easy/FY7/fy7-8/inquiry.json	fc0bd93794d02a3d	6eff4670840027a0	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
 2026-12-22	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/lesson.md	2bd1b9feeaf9ba85	1a570ab1971bc577	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
 2026-12-22	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/exercises/solutions.md	3bec93777ac40788	a0067c2311a1ffaa	Koordinaattori 2026-12-22 opettajan yövaltuudella B 635, docs/hyvaksynnat.md B 662
+2026-12-22	en	fy7-4	content/en/FY7/fy7-4/meta.json	35ec5d33d7353dbb	6d54bbd55e2c8d1c	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-4	prior:fy7-4.json	e3b0c44298fc1c14	40126664b6a0eeb7	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-1	content/en/FY7/fy7-1/meta.json	d4b2720f6f4cd618	4a2744bef6673a91	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-1	prior:fy7-1.json	e3b0c44298fc1c14	420491865e42afc8	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-1	content/fi-easy/FY7/fy7-1/meta.json	68b1208b8d041549	89c510e07c39a87e	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-2	content/en/FY7/fy7-2/meta.json	57268dedd35556b3	0867d127b21c0173	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-2	prior:fy7-2.json	e3b0c44298fc1c14	c59ae2f8cc010aca	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-2	content/fi-easy/FY7/fy7-2/meta.json	7639c660ccb3ddd3	389784033f858f2a	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-3	content/en/FY7/fy7-3/meta.json	1ebe8139a2a9239d	42949a8e95c86a45	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-3	prior:fy7-3.json	e3b0c44298fc1c14	0cb48a4a0c93242b	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-3	content/fi-easy/FY7/fy7-3/meta.json	9760117ddde1be52	b273ce1b93f10ca8	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-4	content/fi-easy/FY7/fy7-4/meta.json	6c64fb7fd911f05d	b927b892ee1f3436	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-5	content/en/FY7/fy7-5/meta.json	351579c0fac985b9	549cac34133680b1	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-5	prior:fy7-5.json	e3b0c44298fc1c14	d1def7681adcfec9	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-5	content/fi-easy/FY7/fy7-5/meta.json	5de5d66ccaa12e78	586de0b4d1ee9c30	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-6	content/en/FY7/fy7-6/meta.json	9e41c39cbb7c061e	8f0462fb939a1c4a	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-6	prior:fy7-6.json	e3b0c44298fc1c14	0129266d961b8e1c	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-6	content/fi-easy/FY7/fy7-6/meta.json	0a3661922e5499bc	085cf41029db0668	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-7	content/en/FY7/fy7-7/meta.json	cfb3dcf0361ca860	c65fbe53d0ad26e1	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-7	prior:fy7-7.json	e3b0c44298fc1c14	982c9ac126b09d0f	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-7	content/fi-easy/FY7/fy7-7/meta.json	a21d7737b463e2ef	d384538b60ccd083	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-8	content/en/FY7/fy7-8/meta.json	98a4d555da634527	ddeeff2cb7eaf182	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-8	prior:fy7-8.json	e3b0c44298fc1c14	df470a6d275baeb7	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-8	content/fi-easy/FY7/fy7-8/meta.json	b926cee133dc7d99	a244ec9ed6064327	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-9	content/en/FY7/fy7-9/meta.json	f09aff98c6689331	f666ee6fb236b9f1	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-9	prior:fy7-9.json	e3b0c44298fc1c14	ab7619bc0895673a	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-9	content/fi-easy/FY7/fy7-9/meta.json	fd076f5853f52f98	74f88955af13f52d	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-10	content/en/FY7/fy7-10/meta.json	32fc26f7387264cb	1b4640485dcf8d29	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-10	prior:fy7-10.json	e3b0c44298fc1c14	9c88a8c361c9a89f	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-10	content/fi-easy/FY7/fy7-10/meta.json	df335b52384086e8	ec434aa81e92a867	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-11	content/en/FY7/fy7-11/meta.json	4374970b81d9d45b	beeb4ef35c96435d	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-11	prior:fy7-11.json	e3b0c44298fc1c14	d3e5eb5fa594e3b1	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-11	content/fi-easy/FY7/fy7-11/meta.json	642df7a303ebc958	ffce15b6b4903ef3	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-12	content/en/FY7/fy7-12/meta.json	3116b34cf0347ae7	ee390f19888f9a5f	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-12	prior:fy7-12.json	e3b0c44298fc1c14	ff3918a7c8085f14	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-12	content/fi-easy/FY7/fy7-12/meta.json	57a0f946cf34fc3d	c61245fa19555271	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-13	content/en/FY7/fy7-13/meta.json	8703b5d213e8bf15	e5a39be1df31d864	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-13	prior:fy7-13.json	e3b0c44298fc1c14	4c97bbee18871098	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-13	content/fi-easy/FY7/fy7-13/meta.json	b62845ac18c60600	d3786d40203de75a	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-14	content/en/FY7/fy7-14/meta.json	321049500a523695	c01c23921f4d6a65	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-14	prior:fy7-14.json	e3b0c44298fc1c14	b5c62200c29fc41a	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-14	content/fi-easy/FY7/fy7-14/meta.json	32ecc70aa0169239	0f948fcd48fdb290	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-15	content/en/FY7/fy7-15/meta.json	2f84a7a6c77e3e69	82942bf26cba818f	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-15	prior:fy7-15.json	e3b0c44298fc1c14	36c5f987a8aa46b4	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/meta.json	5ca325206b1a925a	99ad12abe9a9b596	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-16	content/en/FY7/fy7-16/meta.json	71d6d3e46c5f285c	7b3d7622664c0188	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-16	prior:fy7-16.json	e3b0c44298fc1c14	e0a095bceee9c5ff	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/meta.json	740ec2f3e7b8068f	4988f1cfdcd7a950	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
+2026-12-22	en	fy7-1	content/en/FY7/fy7-1/meta.json	4a2744bef6673a91	cd10efa55b018899	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-1	prior:fy7-1.json	420491865e42afc8	6a49ca99e3e9299e	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	fi-easy	fy7-1	content/fi-easy/FY7/fy7-1/meta.json	89c510e07c39a87e	38fc3b1a997913bf	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-10	content/en/FY7/fy7-10/meta.json	1b4640485dcf8d29	605edad4b0b429f5	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-10	prior:fy7-10.json	9c88a8c361c9a89f	c4b8a6f99fc30f58	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	fi-easy	fy7-10	content/fi-easy/FY7/fy7-10/meta.json	ec434aa81e92a867	8314203e650676ae	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-11	content/en/FY7/fy7-11/meta.json	beeb4ef35c96435d	600e31efe5b9c648	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-11	prior:fy7-11.json	d3e5eb5fa594e3b1	b4bd937be707767f	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	fi-easy	fy7-11	content/fi-easy/FY7/fy7-11/meta.json	ffce15b6b4903ef3	bb6eeeaeb8509a0b	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-13	content/en/FY7/fy7-13/meta.json	e5a39be1df31d864	24ffc19cb779dfc1	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-13	prior:fy7-13.json	4c97bbee18871098	df846a88ec30f82a	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	fi-easy	fy7-13	content/fi-easy/FY7/fy7-13/meta.json	d3786d40203de75a	634804ef83f96f13	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-16	content/en/FY7/fy7-16/meta.json	7b3d7622664c0188	0303609acabeb247	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-16	prior:fy7-16.json	e0a095bceee9c5ff	fa81a44205a33967	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/meta.json	4988f1cfdcd7a950	8da23d4317a6d7e2	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-3	content/en/FY7/fy7-3/meta.json	42949a8e95c86a45	858df506c40d72af	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-3	prior:fy7-3.json	0cb48a4a0c93242b	f435662a296ec68f	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	fi-easy	fy7-3	content/fi-easy/FY7/fy7-3/meta.json	b273ce1b93f10ca8	99f6712162e392f3	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-6	content/en/FY7/fy7-6/meta.json	8f0462fb939a1c4a	4bbd2ac88a8d2212	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-6	prior:fy7-6.json	0129266d961b8e1c	ed12908ffae5fbce	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	fi-easy	fy7-6	content/fi-easy/FY7/fy7-6/meta.json	085cf41029db0668	7f39837b307415a9	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-7	content/en/FY7/fy7-7/meta.json	c65fbe53d0ad26e1	e77bc147f999dd8f	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-7	prior:fy7-7.json	982c9ac126b09d0f	205a6479ec4ef651	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	fi-easy	fy7-7	content/fi-easy/FY7/fy7-7/meta.json	d384538b60ccd083	b1e7a7f27e9c38c1	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-8	content/en/FY7/fy7-8/meta.json	ddeeff2cb7eaf182	37db3c765a7069ed	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-8	prior:fy7-8.json	df470a6d275baeb7	eb1afe48638817ec	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	fi-easy	fy7-8	content/fi-easy/FY7/fy7-8/meta.json	a244ec9ed6064327	ddda66b267d04444	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-9	content/en/FY7/fy7-9/meta.json	f666ee6fb236b9f1	41fe038c452a6e9e	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-9	prior:fy7-9.json	ab7619bc0895673a	cd24291fe0a8929c	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	fi-easy	fy7-9	content/fi-easy/FY7/fy7-9/meta.json	74f88955af13f52d	c20ecc5346d289d2	B 653 (docs/hyvaksynnat.md, haara claude/b639-kirjaus): koordinaattori hyväksyi opettajan yövaltuudella B 635, "Hyväksy automaattisesti yön aikana kaikki"
+2026-12-22	en	fy7-1	content/en/FY7/fy7-1/meta.json	d4b2720f6f4cd618	cd10efa55b018899	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-1	prior:fy7-1.json	e3b0c44298fc1c14	6a49ca99e3e9299e	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	fi-easy	fy7-1	content/fi-easy/FY7/fy7-1/meta.json	68b1208b8d041549	38fc3b1a997913bf	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-3	content/en/FY7/fy7-3/meta.json	1ebe8139a2a9239d	858df506c40d72af	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-3	prior:fy7-3.json	e3b0c44298fc1c14	f435662a296ec68f	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	fi-easy	fy7-3	content/fi-easy/FY7/fy7-3/meta.json	9760117ddde1be52	99f6712162e392f3	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-6	content/en/FY7/fy7-6/meta.json	9e41c39cbb7c061e	4bbd2ac88a8d2212	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-6	prior:fy7-6.json	e3b0c44298fc1c14	ed12908ffae5fbce	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	fi-easy	fy7-6	content/fi-easy/FY7/fy7-6/meta.json	0a3661922e5499bc	7f39837b307415a9	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-7	content/en/FY7/fy7-7/meta.json	cfb3dcf0361ca860	e77bc147f999dd8f	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-7	prior:fy7-7.json	e3b0c44298fc1c14	205a6479ec4ef651	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	fi-easy	fy7-7	content/fi-easy/FY7/fy7-7/meta.json	a21d7737b463e2ef	b1e7a7f27e9c38c1	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-8	content/en/FY7/fy7-8/meta.json	98a4d555da634527	37db3c765a7069ed	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-8	prior:fy7-8.json	e3b0c44298fc1c14	eb1afe48638817ec	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	fi-easy	fy7-8	content/fi-easy/FY7/fy7-8/meta.json	b926cee133dc7d99	ddda66b267d04444	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-9	content/en/FY7/fy7-9/meta.json	f09aff98c6689331	41fe038c452a6e9e	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-9	prior:fy7-9.json	e3b0c44298fc1c14	cd24291fe0a8929c	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	fi-easy	fy7-9	content/fi-easy/FY7/fy7-9/meta.json	fd076f5853f52f98	c20ecc5346d289d2	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-10	content/en/FY7/fy7-10/meta.json	32fc26f7387264cb	605edad4b0b429f5	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-10	prior:fy7-10.json	e3b0c44298fc1c14	c4b8a6f99fc30f58	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	fi-easy	fy7-10	content/fi-easy/FY7/fy7-10/meta.json	df335b52384086e8	8314203e650676ae	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-11	content/en/FY7/fy7-11/meta.json	4374970b81d9d45b	600e31efe5b9c648	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-11	prior:fy7-11.json	e3b0c44298fc1c14	b4bd937be707767f	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	fi-easy	fy7-11	content/fi-easy/FY7/fy7-11/meta.json	642df7a303ebc958	bb6eeeaeb8509a0b	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-13	content/en/FY7/fy7-13/meta.json	8703b5d213e8bf15	24ffc19cb779dfc1	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-13	prior:fy7-13.json	e3b0c44298fc1c14	df846a88ec30f82a	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	fi-easy	fy7-13	content/fi-easy/FY7/fy7-13/meta.json	b62845ac18c60600	634804ef83f96f13	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-16	content/en/FY7/fy7-16/meta.json	71d6d3e46c5f285c	0303609acabeb247	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-16	prior:fy7-16.json	e3b0c44298fc1c14	fa81a44205a33967	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/meta.json	740ec2f3e7b8068f	8da23d4317a6d7e2	B 590 (PR #1787) ja B 653 (haara claude/b639-kirjaus, yövaltuus B 635): rivit opettajan hyväksymät, korjaukset koordinaattorin hyväksymät
+2026-12-22	en	fy7-13	content/en/FY7/fy7-13/meta.json	8703b5d213e8bf15	3aa0c66722bf9372	B 590 (PR #1787) sekä B 653 ja B 667 (koordinaattorin hyväksymät korjaukset, yövaltuus B 635)
+2026-12-22	en	fy7-13	prior:fy7-13.json	e3b0c44298fc1c14	6a3bf4f6d4c90412	B 590 (PR #1787) sekä B 653 ja B 667 (koordinaattorin hyväksymät korjaukset, yövaltuus B 635)
+2026-12-22	fi-easy	fy7-13	content/fi-easy/FY7/fy7-13/meta.json	b62845ac18c60600	b4642a02cc23a207	B 590 (PR #1787) sekä B 653 ja B 667 (koordinaattorin hyväksymät korjaukset, yövaltuus B 635)
