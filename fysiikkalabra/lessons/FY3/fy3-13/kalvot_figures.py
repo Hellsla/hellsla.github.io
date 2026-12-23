@@ -316,6 +316,31 @@ def opt_d():
                               f.path("M205,155 C228,134 248,114 272,90", "none", COLD, 7)))
 
 
-FIGURES = {"title": title, "two-lines": two_lines_fit, "read": read_points, "extrapolation": extrapolation,
+def _page():
+    spec = importlib.util.spec_from_file_location("fy33_page_bg", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    return page
+
+
+def _no_wall(svg):
+    """Without the white wall painted behind the picture (teacher B 825)."""
+    svg, n = re.subn(r'<rect x="0" y="0" width="1200" height="600" fill="#ffffff"[^>]*/>', "", svg)
+    assert n == 1
+    return svg
+
+
+def _snow(svg):
+    """Snow and the foot of the sky in a light blue instead of white (teacher B 825)."""
+    svg = svg.replace('stop-color="#ffffff"', 'stop-color="#cfe3f7"')
+    svg, n = re.subn(r'(<path d="M0,(?:250|300) [^"]*" fill=)"#ffffff"', r'\1"#dbe9f7"', svg)
+    assert n >= 1
+    return svg
+
+
+def lab():
+    return _no_wall(_page().hero())
+
+
+FIGURES = {"lab": lab, "title": title, "two-lines": two_lines_fit, "read": read_points, "extrapolation": extrapolation,
            "formula": formula, "far": how_far, "measured": whole_clean, "lines": lines_exact, "fan": fan, "interval": interval,
            "steps": steps, "thermometer": thermometer, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d}

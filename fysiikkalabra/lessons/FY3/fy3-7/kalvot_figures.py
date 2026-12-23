@@ -11,7 +11,7 @@ def title():
     """The page's opening illustration cut to the pot on the stove, so it fills the title slide's box."""
     spec = importlib.util.spec_from_file_location("fy37_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
-    return re.sub(r'viewBox="[^"]*"', 'viewBox="360 20 480 580"', page.hero(), count=1)
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="360 20 480 580"', _no_wall(page.hero()), count=1)
 
 
 def _bars(fid, melt, boil):
@@ -197,5 +197,30 @@ def boiler_dm():
     return _boiler("k37-boildm", "Sama koejärjestely: vaa'an lukema on pienentynyt 128 grammaa.", True)
 
 
-FIGURES = {"bars-a": bars_a, "bars-b": bars_b, "bars-c": bars_c, "bars-d": bars_d, "curve-flat": curve_flat, "curve-num": curve_num,
+def _page():
+    spec = importlib.util.spec_from_file_location("fy37_page_bg", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    return page
+
+
+def _no_wall(svg):
+    """Without the white wall painted behind the picture (teacher B 825)."""
+    svg, n = re.subn(r'<rect x="0" y="0" width="1200" height="600" fill="#ffffff"[^>]*/>', "", svg)
+    assert n == 1
+    return svg
+
+
+def _snow(svg):
+    """Snow and the foot of the sky in a light blue instead of white (teacher B 825)."""
+    svg = svg.replace('stop-color="#ffffff"', 'stop-color="#cfe3f7"')
+    svg, n = re.subn(r'(<path d="M0,(?:250|300) [^"]*" fill=)"#ffffff"', r'\1"#dbe9f7"', svg)
+    assert n >= 1
+    return svg
+
+
+def winter():
+    return _snow(_page().scene())
+
+
+FIGURES = {"winter": winter, "bars-a": bars_a, "bars-b": bars_b, "bars-c": bars_c, "bars-d": bars_d, "curve-flat": curve_flat, "curve-num": curve_num,
            "title": title, "phase": phase, "jar": jar, "vapour-curve": vapour_curve, "glass": glass, "boiler": boiler, "boiler-dm": boiler_dm}

@@ -1,5 +1,8 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in the page's figures:
 cold blue, hot red, metal grey, dimension lines ink. Expansions are exaggerated."""
+import importlib.util
+import pathlib
+import re
 from figlib import (Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HOT, HOT_LIGHT, ALUMINIUM, METAL_EDGE, IRON, ICE, ICE_EDGE,
                     WATER_LIGHT, WATER, GLASS, SAND, SAND_DARK, n)
 
@@ -236,6 +239,43 @@ def lake():
     return f.svg()
 
 
-FIGURES = {"title": title, "opt-grow": opt_grow, "opt-apart": opt_apart, "opt-more": opt_more, "opt-ends": opt_ends,
+def _page():
+    spec = importlib.util.spec_from_file_location("fy38_page_bg", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    return page
+
+
+def _no_wall(svg):
+    """Without the white wall painted behind the picture (teacher B 825)."""
+    svg, n = re.subn(r'<rect x="0" y="0" width="1200" height="600" fill="#ffffff"[^>]*/>', "", svg)
+    assert n == 1
+    return svg
+
+
+def _snow(svg):
+    """Snow and the foot of the sky in a light blue instead of white (teacher B 825)."""
+    svg = svg.replace('stop-color="#ffffff"', 'stop-color="#cfe3f7"')
+    svg, n = re.subn(r'(<path d="M0,(?:250|300) [^"]*" fill=)"#ffffff"', r'\1"#dbe9f7"', svg)
+    assert n >= 1
+    return svg
+
+
+def hole_smaller():
+    return _page().opt_hole_smaller().replace('fill="#ffffff"', 'fill="#fffdf8"')
+
+
+def hole_same():
+    return _page().opt_hole_same().replace('fill="#ffffff"', 'fill="#fffdf8"')
+
+
+def hole_larger():
+    return _page().opt_hole_larger().replace('fill="#ffffff"', 'fill="#fffdf8"')
+
+
+def hole_oval():
+    return _page().opt_hole_oval().replace('fill="#ffffff"', 'fill="#fffdf8"')
+
+
+FIGURES = {"hole-smaller": hole_smaller, "hole-same": hole_same, "hole-larger": hole_larger, "hole-oval": hole_oval, "title": title, "opt-grow": opt_grow, "opt-apart": opt_apart, "opt-more": opt_more, "opt-ends": opt_ends,
            "particles": particles, "swing": swing, "rod": rod, "three-temps": three_temps, "wires": wires, "bridge": bridge,
            "joint": joint, "volume": volume, "thermometer": thermometer, "lake": lake}

@@ -226,5 +226,30 @@ def system():
     return svg
 
 
-FIGURES = {"system": system, "title": title, "tyre": tyre, "volume": volume, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d,
+def _page():
+    spec = importlib.util.spec_from_file_location("fy33_page_bg", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    return page
+
+
+def _no_wall(svg):
+    """Without the white wall painted behind the picture (teacher B 825)."""
+    svg, n = re.subn(r'<rect x="0" y="0" width="1200" height="600" fill="#ffffff"[^>]*/>', "", svg)
+    assert n == 1
+    return svg
+
+
+def _snow(svg):
+    """Snow and the foot of the sky in a light blue instead of white (teacher B 825)."""
+    svg = svg.replace('stop-color="#ffffff"', 'stop-color="#cfe3f7"')
+    svg, n = re.subn(r'(<path d="M0,(?:250|300) [^"]*" fill=)"#ffffff"', r'\1"#dbe9f7"', svg)
+    assert n >= 1
+    return svg
+
+
+def scene():
+    return _snow(_page().scene())
+
+
+FIGURES = {"scene": scene, "system": system, "title": title, "tyre": tyre, "volume": volume, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d,
            "scales": scales, "rule": rule, "thermo": thermo, "check": check, "vessel": vessel, "extrap": extrap, "jar": jar}
