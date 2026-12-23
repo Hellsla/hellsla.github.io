@@ -417,10 +417,10 @@ $$ and $t = \dfrac{6.914 \cdot 10^{7}\,\text{J}}{3000\,\text{W}} = 23\,045\,\tex
 **Reasonableness:** The energy received by the water is $\tfrac{6.914 \cdot 10^{7}\,\text{J}}{3.6 \cdot 10^{6}\,\text{J/kWh}} = 19.2\,\text{kWh}$, and $3.0\,\text{kW} \cdot 6.4\,\text{h} = 19.2\,\text{kWh}$. The heating fits into the night hours, and it costs about $19.2\,\text{kWh} \cdot 0.14\,\tfrac{\text{€}}{\text{kWh}} \approx 2.7\,\text{€}$. Heat losses lengthen the time slightly.
 
 ### b)
-**Given:** heat loss $E = 1.6\,\text{kWh}$ per day, price $a = 14\,\text{c/kWh}$
+**Given:** heat loss $W = 1.6\,\text{kWh}$ per day, price $a = 14\,\text{c/kWh}$
 **Find:** the average power $P$ of the losses and the annual cost $K$
 **Principle:** The average power is the energy divided by the time (chapter *Electric power and the heating of a resistor*). The thermostat of the heater replaces the losses with electricity, so the lost energy costs the same as electricity (chapter *Electrical energy at home*).
-**Formula:** $P = \dfrac{E}{t}$ and $K = a \cdot 365E$
+**Formula:** $P = \dfrac{W}{t}$ and $K = a \cdot 365W$
 **Conversions:** $1.6\,\text{kWh} = 1600\,\text{Wh}$, $1\,\text{d} = 24\,\text{h}$ and $14\,\text{c/kWh} = 0.14\,\text{€/kWh}$
 **Substitution:** $P = \dfrac{1600\,\text{Wh}}{24\,\text{h}} = 66.7\,\text{W}$, in a year $365 \cdot 1.6\,\text{kWh} = 584\,\text{kWh}$ and $K = 0.14\,\tfrac{\text{€}}{\text{kWh}} \cdot 584\,\text{kWh} = 81.8\,\text{€}$
 **Answer:** The average power of the losses is $P \approx 67\,\text{W}$, and the losses cost about $82\,\text{€}$ a year. The precision is two significant figures like the loss $1.6\,\text{kWh}$ and the price $14\,\text{c/kWh}$.
@@ -438,19 +438,19 @@ $$ and $t = \dfrac{6.914 \cdot 10^{7}\,\text{J}}{3000\,\text{W}} = 23\,045\,\tex
 
 ### d)
 **Given:** duration of the shower $10\,\text{min}$, water flow $8.0\,\text{l/min}$, temperature of the shower water $40\,{}^\circ\text{C}$, temperature of the cold water $15\,{}^\circ\text{C}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
-**Find:** the electrical energy $E$ needed for the hot water of the shower
+**Find:** the electrical energy $W$ needed for the hot water of the shower
 **Principle:** The shower water has been heated from $15\,{}^\circ\text{C}$ to $40\,{}^\circ\text{C}$, so the energy it has received is $cm\Delta T$ (chapter *Heating and cooling of matter*). The same energy has come from the resistor of the heater as electrical energy, because the efficiency of the resistor is practically $100\,\%$; it does not matter whether water at $70\,{}^\circ\text{C}$ is mixed with cold water, because the end result is the same amount of water at $40\,{}^\circ\text{C}$.
-**Formula:** $E = cm\Delta T$
+**Formula:** $W = cm\Delta T$
 **Conversions:** $m = 10 \cdot 8.0\,\text{kg} = 80\,\text{kg}$, $\Delta T = 40\,{}^\circ\text{C} - 15\,{}^\circ\text{C} = 25\,\text{K}$ and finally $1\,\text{kWh} = 3.6 \cdot 10^{6}\,\text{J}$
 **Substitution:** $$
 \begin{aligned}
-E &= 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 80\,\text{kg} \cdot 25\,\text{K} \\
+W &= 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 80\,\text{kg} \cdot 25\,\text{K} \\
 &= 8.38 \cdot 10^{6}\,\text{J} \\
 &= \dfrac{8.38 \cdot 10^{6}\,\text{J}}{3.6 \cdot 10^{6}\,\text{J/kWh}} \\
 &= 2.33\,\text{kWh}
 \end{aligned}
 $$
-**Answer:** The shower corresponds to about $E \approx 2.3\,\text{kWh}$ of electrical energy, two significant figures like the water flow $8.0\,\text{l/min}$.
+**Answer:** The shower corresponds to about $W \approx 2.3\,\text{kWh}$ of electrical energy, two significant figures like the water flow $8.0\,\text{l/min}$.
 **Reasonableness:** The shower costs about $2.33\,\text{kWh} \cdot 0.14\,\tfrac{\text{€}}{\text{kWh}} \approx 33\,\text{c}$. A full heater ($19.2\,\text{kWh}$) is enough for about $\tfrac{19.2}{2.33} \approx 8$ such showers; the same result is reached by noticing that about $36\,\text{l}$ of water at $70\,{}^\circ\text{C}$ is needed for the shower water.
 
 ### Yleisiä virheitä

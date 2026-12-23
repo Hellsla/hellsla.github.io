@@ -831,7 +831,7 @@
           "text": "What is the average power of the heat losses of the heater, and how much do the losses cost in a year?",
           "hints": [
             "The heater gives off energy to its surroundings per day. Which quantity tells how fast energy is transferred?",
-            "Power is energy divided by time: $P = \\dfrac{E}{t}$. The energy in a year is the energy per day times the number of days in a year, and the cost is the energy times the unit price.",
+            "Power is energy divided by time: $P = \\dfrac{W}{t}$. The energy in a year is the energy per day times the number of days in a year, and the cost is the energy times the unit price.",
             "Convert the units: $1.6\\,\\text{kWh} = 1600\\,\\text{Wh}$ and a day is $24\\,\\text{h}$. Calculate the energy lost in a year in kilowatt-hours before the cost."
           ],
           "answer": {
@@ -843,7 +843,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$P = \\dfrac{E}{t}$ and the energy for a year $365 \\cdot 1.6\\,\\text{kWh}$"
+              "detail": "$P = \\dfrac{W}{t}$ and the energy for a year $365 \\cdot 1.6\\,\\text{kWh}$"
             },
             {
               "key": "calculation",
@@ -902,7 +902,7 @@
           "text": "A shower uses $8.0\\,\\text{l}$ of water at $40\\,{}^\\circ\\text{C}$ per minute for $10\\,\\text{min}$. How much electrical energy does the hot water of the shower correspond to, when the water has been heated from $15\\,{}^\\circ\\text{C}$?",
           "hints": [
             "What happens to the water that is heated for the shower? How large is the mass of the water, and how much does its temperature rise from the cold water?",
-            "The energy needed to heat the water is $E = cm\\Delta T$. Electrical energy in kilowatt-hours follows from joules: $1\\,\\text{kWh} = 3.6 \\cdot 10^6\\,\\text{J}$.",
+            "The energy needed to heat the water is $W = cm\\Delta T$. Electrical energy in kilowatt-hours follows from joules: $1\\,\\text{kWh} = 3.6 \\cdot 10^6\\,\\text{J}$.",
             "Calculate the mass: $8.0\\,\\text{l}$ of water is used per minute for $10\\,\\text{min}$, and the mass of one litre is $1.0\\,\\text{kg}$. The change in temperature is the difference between the temperatures of the shower water and the cold water. Finally convert joules to kilowatt-hours."
           ],
           "answer": {
@@ -914,7 +914,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$E = cm\\Delta T$, where $m = 80\\,\\text{kg}$ and $\\Delta T = 25\\,\\text{K}$"
+              "detail": "$W = cm\\Delta T$, where $m = 80\\,\\text{kg}$ and $\\Delta T = 25\\,\\text{K}$"
             },
             {
               "key": "calculation",

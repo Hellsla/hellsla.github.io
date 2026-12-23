@@ -54,8 +54,8 @@ def linear_graph():
         f.circle(ax.X(x), ax.Y(y), 11, "none", INK, 1.5)
         ax.guide(x, y, COLD)
     f.circle(ax.X(0), ax.Y(line(0)), 7, HEAT, None)
-    f.tex(ax.X(0.04), ax.Y(line(0)) - 26, r"22\,\text{pF}", "start", HEAT, bg=True)
-    f.tex(ax.X(0.30), ax.Y(330), r"k \approx 354\,\text{pF}\cdot\text{mm}", "start", INK, bg=True)
+    f.tex(ax.X(0) - 11, ax.Y(line(0)), r"22\,\text{pF}", "end", HEAT, bg=True)   # left of the axis, beside its point: the label must not cover a measured point or the dashed part
+    f.tex(ax.X(0.42), ax.Y(400) - 26, r"k \approx 354\,\text{pF}\cdot\text{mm}", "start", INK, bg=True)
     return f.svg()
 
 
