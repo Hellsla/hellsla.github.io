@@ -1,0 +1,305 @@
+diff --git a/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json b/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json
+index 19d09ce1d..e3fdb1576 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json
+@@ -98,7 +98,7 @@
+     {
+       "id": "fy1-1-L1-09",
+       "level": 1,
+-      "text": "Assume an eclipse in which the Moon just barely covers the Sun completely. The Sun and the Moon then look approximately equally large in the sky. The distance of the Moon from the Earth is $3.84\\cdot10^{8}\\,\\text{m}$, the diameter of the Moon is $3.47\\cdot10^{6}\\,\\text{m}$ and the diameter of the Sun is $1.39\\cdot10^{9}\\,\\text{m}$.\n\nAn object looks equally large when its distance is as many times the distance of the Moon as its diameter is times the diameter of the Moon. Which value is a reasonable estimate for the distance of the Earth from the Sun?",
++      "text": "Assume an eclipse in which the Moon just barely covers the Sun completely. The Sun and the Moon then look approximately equally large in the sky. The distance of the Moon from the Earth is $3.84\\cdot10^{8}\\,\\text{m}$, the diameter of the Moon is $3.47\\cdot10^{6}\\,\\text{m}$ and the diameter of the Sun is $1.39\\cdot10^{9}\\,\\text{m}$.\n\nAn object looks as large as the Moon when the ratio of its distance to the Moon's distance equals the ratio of its diameter to the Moon's diameter. Which value is a reasonable estimate for the distance of the Earth from the Sun?",
+       "figure": "fy1-1/eclipse",
+       "kind": [
+         "concept",
+diff --git a/fysiikkalabra/content/en/FY1/fy1-1/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-1/exercises/solutions.md
+index 825a6a147..b2d9419b0 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-1/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-1/exercises/solutions.md
+@@ -46,7 +46,7 @@
+ **Formula:** $$\begin{aligned} k &= \dfrac{d_\text{larger}}{d_\text{smaller}} \\ &= \dfrac{d_\text{hair}}{d_\text{cell}} \end{aligned}$$
+ **Conversions:** Not needed: both lengths are in metres, so the units cancel and $k$ is just a number.
+ **Substitution:** $k = \dfrac{7.0\cdot10^{-5}\,\text{m}}{7.5\cdot10^{-6}\,\text{m}} = 9.33$
+-**Answer:** $9.3$ times; two significant figures like the given measurements ($9.33$ also fits in the field).
++**Answer:** $9.3$ times; two significant figures like the given measurements ($9.33$ is also accepted in the answer box).
+ **Reasonableness:** The orders of magnitude are $10^{-4}\,\text{m}$ and $10^{-5}\,\text{m}$, so the difference is one order of magnitude, that is, about tenfold. The result $9.3$ is close to ten, so it makes sense.
+ 
+ ## fy1-1-L2-01
+@@ -66,7 +66,7 @@
+ **Formula:** $$\begin{aligned} s &= c\,t \\ t &= \dfrac{s}{c} \end{aligned}$$
+ **Conversions:** One year is $3.156\cdot10^{7}\,\text{s}$, so the number of years is found by dividing the seconds by the seconds in one year: how many times a year fits in the time.
+ **Substitution:** $t = \dfrac{4.0\cdot10^{16}\,\text{m}}{2.998\cdot10^{8}\,\text{m/s}} = 1.334\cdot10^{8}\,\text{s}$ and in years $$\begin{aligned} &1.334\cdot10^{8}\,\text{s} : 3.156\cdot10^{7}\,\text{s} \\ &= 4.23 \end{aligned}$$, so $t = 4.23\,\text{a}$
+-**Answer:** $4.2\,\text{a}$, two significant figures like the distance $4.0\cdot10^{16}\,\text{m}$ ($4.23$ also fits in the field).
++**Answer:** $4.2\,\text{a}$, two significant figures like the distance $4.0\cdot10^{16}\,\text{m}$ ($4.23$ is also accepted in the answer box).
+ **Reasonableness:** One light-year is $9.46\cdot10^{15}\,\text{m}$ and the distance is about $4$ light-years ($4.0\cdot10^{16} : 9.46\cdot10^{15}$ $\approx 4.2$), so the time is about $4$ years. The result agrees.
+ 
+ ## fy1-1-L2-03
+@@ -76,7 +76,7 @@
+ **Formula:** $$\begin{aligned} s &= N\,h \\ N &= \dfrac{s}{h} \end{aligned}$$
+ **Conversions:** The lengths are in the same unit, so the result is just a number. When given in millions, the $10^{6}$ is left out: $1\text{ million} = 10^{6}$.
+ **Substitution:** $N = \dfrac{4.0\cdot10^{7}\,\text{m}}{1.7\,\text{m}} = \dfrac{4.0}{1.7}\cdot10^{7} = 2.35\cdot10^{7} = 23.5\cdot10^{6}$
+-**Answer:** $24$ million people, that is $2.4\cdot10^{7}$, two significant figures like the given data ($23.5$ also fits in the field).
++**Answer:** $24$ million people, that is $2.4\cdot10^{7}$, two significant figures like the given data ($23.5$ is also accepted in the answer box).
+ **Reasonableness:** If a person were $2\,\text{m}$ tall, $4.0\cdot10^{7}\,\text{m} : 2\,\text{m} = 2.0\cdot10^{7}$ people would fit in the line. The real height is a little smaller, so a few more people fit. The result $2.4\cdot10^{7}$ agrees with this.
+ 
+ ## fy1-1-L2-04
+@@ -98,7 +98,7 @@ As solid spheres, fewer Earths would fit, because there would be empty space bet
+ **Formula:** $$\begin{aligned} \dfrac{r_\text{model}}{r} &= \dfrac{d_\text{model}}{d_\text{E}} \\ r_\text{model} &= r\cdot\dfrac{d_\text{model}}{d_\text{E}} \\ &= d_\text{model}\cdot\dfrac{r}{d_\text{E}} \end{aligned}$$
+ **Conversions:** $d_\text{model} = 1.0\,\text{cm} = 0.010\,\text{m}$, so that the result comes out in metres.
+ **Substitution:** $r_\text{model} = 0.010\,\text{m}\cdot\dfrac{1.50\cdot10^{11}\,\text{m}}{1.27\cdot10^{7}\,\text{m}} = 0.010\,\text{m}\cdot1.18\cdot10^{4} = 118\,\text{m}$
+-**Answer:** $120\,\text{m}$, that is $1.2\cdot10^{2}\,\text{m}$, two significant figures like the diameter $1.0\,\text{cm}$ ($118$ also fits in the field).
++**Answer:** $120\,\text{m}$, that is $1.2\cdot10^{2}\,\text{m}$, two significant figures like the diameter $1.0\,\text{cm}$ ($118$ is also accepted in the answer box).
+ **Reasonableness:** The distance is about $10^{4}$ Earth diameters, so $10^{4}\cdot1\,\text{cm} = 10^{4}\,\text{cm} = 100\,\text{m}$. The result $118\,\text{m}$ is of this order: space is mostly empty.
+ 
+ ## fy1-1-L3-02
+@@ -118,7 +118,7 @@ As solid spheres, fewer Earths would fit, because there would be empty space bet
+ **Formula:** $$\begin{aligned} M &= \dfrac{w_\text{v}}{d_\text{v}} \\ w_\text{c} &= M\,d_\text{c} \end{aligned}$$
+ **Conversions:** $w_\text{v} = 5.0\,\text{cm} = 0.050\,\text{m}$, so that the lengths are in the same unit.
+ **Substitution:** $M = \dfrac{0.050\,\text{m}}{1.0\cdot10^{-7}\,\text{m}} = 5.0\cdot10^{5}$ and $w_\text{c} = 5.0\cdot10^{5}\cdot7.5\cdot10^{-6}\,\text{m} = 3.75\,\text{m} = 375\,\text{cm}$
+-**Answer:** $380\,\text{cm}$, that is $3.8\cdot10^{2}\,\text{cm}$, two significant figures like the given measurements ($375$ also fits in the field).
++**Answer:** $380\,\text{cm}$, that is $3.8\cdot10^{2}\,\text{cm}$, two significant figures like the given measurements ($375$ is also accepted in the answer box).
+ **Reasonableness:** The red blood cell is about $75$ times the size of the virus ($7.5\cdot10^{-6} : 1.0\cdot10^{-7} = 75$), so in the picture it is also $75\cdot5.0\,\text{cm} = 375\,\text{cm}$. The result is the same, and the picture would be over three metres wide.
+ 
+ ## fy1-1-L1-06
+@@ -161,7 +161,7 @@ The ratio of the given orders of magnitude is exactly $10^{4}$, but it does not
+ **Formula:** $$\begin{aligned} \dfrac{r_\text{model,J}}{r_\text{model,N}} &= \dfrac{r_\text{Jupiter}}{r_\text{Neptune}} \\ r_\text{model,J} &= r_\text{model,N}\cdot\dfrac{r_\text{Jupiter}}{r_\text{Neptune}} \end{aligned}$$
+ **Conversions:** $r_\text{model,N} = 2.0\,\text{m} = 2.0\cdot100\,\text{cm} = 200\,\text{cm}$. The astronomical units cancel from the ratio.
+ **Substitution:** $r_\text{model,J} = 200\,\text{cm}\cdot\dfrac{5.20\,\text{AU}}{30.1\,\text{AU}} = 200\,\text{cm}\cdot0.1727 = 34.6\,\text{cm}$
+-**Answer:** $35\,\text{cm}$, two significant figures like the length $2.0\,\text{m}$ of the model ($34.6$ also fits in the field). The planet closest to the point $1.0\,\text{m}$ is Uranus: the point $100\,\text{cm}$ corresponds to the real distance $$\begin{aligned} &100\,\text{cm} : 200\,\text{cm} \\ &\cdot30.1\,\text{AU} \\ &= 15.05\,\text{AU} \end{aligned}$$, which is closer to the value of Uranus, $19.2\,\text{AU}$ (difference $4.15\,\text{AU}$), than to the value of Saturn, $9.58\,\text{AU}$ (difference $5.47\,\text{AU}$).
++**Answer:** $35\,\text{cm}$, two significant figures like the length $2.0\,\text{m}$ of the model ($34.6$ is also accepted in the answer box). The planet closest to the point $1.0\,\text{m}$ is Uranus: the point $100\,\text{cm}$ corresponds to the real distance $$\begin{aligned} &100\,\text{cm} : 200\,\text{cm} \\ &\cdot30.1\,\text{AU} \\ &= 15.05\,\text{AU} \end{aligned}$$, which is closer to the value of Uranus, $19.2\,\text{AU}$ (difference $4.15\,\text{AU}$), than to the value of Saturn, $9.58\,\text{AU}$ (difference $5.47\,\text{AU}$).
+ **Reasonableness:** Jupiter is about $5\,\text{AU}$ away and Neptune about $30\,\text{AU}$, so Jupiter is about a sixth of the distance of Neptune. A sixth of $200\,\text{cm}$ is about $33\,\text{cm}$, and the result $34.6\,\text{cm}$ is close to it. The Earth would be only about $6.6\,\text{cm}$ from the Sun in the model.
+ 
+ ## fy1-1-L2-06
+@@ -191,7 +191,7 @@ The height of the stack is read from the fitted line at $N = 300$, not directly
+ 
+ When a value is read from the scale of an instrument, the uncertainty of the reading can in a simple case be estimated as half of the reading precision $0.5\,\text{mm}$, here about $0.25\,\text{mm}$.
+ 
+-The height of the stack, $30.6\,\text{mm}$, is large compared with that, and the share of the reading is divided among $300$ sheets: $0.25\,\text{mm} : 300 \approx 0.001\,\text{mm}$ per sheet. This is only the share of the reading.
++The height of the stack, $30.6\,\text{mm}$, is large compared with that, and the reading uncertainty is divided among $300$ sheets: $0.25\,\text{mm} : 300 \approx 0.001\,\text{mm}$ per sheet. This is only the contribution of the reading uncertainty.
+ 
+ The total uncertainty of the measurement is also affected by other sources of error, such as the stack pressed by hand and the scatter of the points of about $\pm0.3\,\text{mm}$, so the total uncertainty is larger and the answer is given with two significant figures.
+ **Reasonableness:** A sheet of copy paper is, as is familiar, about $0.1\,\text{mm}$ thick, and a ream of $500$ sheets is $500\cdot0.10\,\text{mm} = 50\,\text{mm}$, about five centimetres thick.
+@@ -203,7 +203,7 @@ The total uncertainty of the measurement is also affected by other sources of er
+ **Formula:** $$\begin{aligned} V_\text{rain} &= h\,A \\ V_\text{drop} &= \dfrac{4}{3}\pi r^{3} \\ N &= \dfrac{V_\text{rain}}{V_\text{drop}} \end{aligned}$$
+ **Conversions:** $h = 5.0\,\text{mm/h}\cdot(10 : 60)\,\text{h} = 0.833\,\text{mm} = 8.33\cdot10^{-4}\,\text{m}$ and $r = 2.0\,\text{mm} : 2 = 1.0\cdot10^{-3}\,\text{m}$.
+ **Substitution:** $V_\text{rain} = 8.33\cdot10^{-4}\,\text{m}\cdot6.0\cdot10^{3}\,\text{m}^2 = 5.0\,\text{m}^3$ and $V_\text{drop} = \dfrac{4}{3}\pi\left(1.0\cdot10^{-3}\,\text{m}\right)^{3} = 4.19\cdot10^{-9}\,\text{m}^3$, so $N = \dfrac{5.0\,\text{m}^3}{4.19\cdot10^{-9}\,\text{m}^3} = 1.19\cdot10^{9}$
+-**Answer:** about $1.2$ billion drops, two significant figures like the measured given values ($1.19$ fits in the field).
++**Answer:** about $1.2$ billion drops, two significant figures like the measured given values ($1.19$ is accepted in the answer box).
+ 
+ The duration $10\,\text{min}$ is an exact, chosen time span, so it does not limit the precision. If the intensity of the rain, the duration or the area is $20\,\%$ too large, $N$ increases by $20\,\%$.
+ 
+@@ -226,7 +226,7 @@ So the model and the observation agree as closely as the comparison allows, and
+ ## fy1-1-L1-09
+ **Given:** distance of the Moon $3.84\cdot10^{8}\,\text{m}$, diameter of the Moon $3.47\cdot10^{6}\,\text{m}$, diameter of the Sun $1.39\cdot10^{9}\,\text{m}$; in an eclipse the Sun and the Moon look equally large.
+ **Find:** the distance of the Earth from the Sun $d_\text{S}$, chosen from four options that differ in order of magnitude.
+-**Principle:** An object looks equally large when its distance is as many times the distance of the Moon as its diameter is times the diameter of the Moon. In the eclipse assumed in the task the Sun and the Moon look approximately equally large, so the ratio of the distances is approximately the same as the ratio of the diameters.
++**Principle:** An object looks as large as the Moon when the ratio of its distance to the Moon's distance equals the ratio of its diameter to the Moon's diameter. In the eclipse assumed in the task the Sun and the Moon look approximately equally large, so the ratio of the distances is approximately the same as the ratio of the diameters.
+ **Model answer:** The ratio of the diameters is $\dfrac{1.39\cdot10^{9}\,\text{m}}{3.47\cdot10^{6}\,\text{m}}\approx400$, so $$\begin{aligned} d_\text{S}&\approx400\cdot3.84\cdot10^{8}\,\text{m} \\ &\approx1.5\cdot10^{11}\,\text{m} \end{aligned}$$. This is the correct answer.
+ 
+ The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon, so the Sun would be closer than the Moon. The value $1.5\cdot10^{9}\,\text{m}$ is only about $4$ times the distance of the Moon, and the value $1.5\cdot10^{13}\,\text{m}$ about $39\,000$ times; neither matches the factor $400$.
+diff --git a/fysiikkalabra/content/en/FY1/fy1-1/exit-ticket.json b/fysiikkalabra/content/en/FY1/fy1-1/exit-ticket.json
+index add9a15ee..59f16fb79 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-1/exit-ticket.json
++++ b/fysiikkalabra/content/en/FY1/fy1-1/exit-ticket.json
+@@ -1,6 +1,6 @@
+ [
+   {
+-    "q": "A nucleus contains protons, which repel each other electrically. Which fundamental interaction still holds the nucleus together, and why does it not pull atoms that are farther apart together?",
++    "q": "A nucleus contains protons, which repel each other electrically. Which fundamental interaction still holds the nucleus together, and why does it not pull together atoms that are farther apart?",
+     "a": "The strong interaction, more precisely its residual effect between protons and neutrons. At distances the size of a nucleus, about $10^{-15}\\,\\text{m}$, it is stronger than the electric repulsion of the protons, but it does not reach beyond the nucleus, so the nuclei of different atoms are not pulled together by it."
+   },
+   {
+diff --git a/fysiikkalabra/content/en/FY1/fy1-1/inquiry.json b/fysiikkalabra/content/en/FY1/fy1-1/inquiry.json
+index f4cf1e589..3c752894c 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-1/inquiry.json
++++ b/fysiikkalabra/content/en/FY1/fy1-1/inquiry.json
+@@ -416,12 +416,12 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Optional: measuring the size of Earth",
+-      "prompt": "Two surveyors stand on the same north–south line at a distance of $8.0\\cdot10^{2}\\,\\text{km}$ from each other. At midday the Sun is directly overhead for one, but a vertical stick of the other surveyor casts a shadow showing that the Sun's ray is at an angle of $7.2^\\circ$ to the stick. The Sun is so far away that its rays are parallel, so the angle $7.2^\\circ$ is also the arc angle between the surveyors as seen from the centre of Earth. Earth is a sphere. What is the diameter of Earth? Answer in kilometres.",
++      "prompt": "Two surveyors stand on the same north–south line at a distance of $8.0\\cdot10^{2}\\,\\text{km}$ from each other. At midday the Sun is directly overhead for one, but a vertical stick of the other surveyor casts a shadow showing that the Sun's ray is at an angle of $7.2^\\circ$ to the stick. The Sun is so far away that its rays are parallel, so the angle $7.2^\\circ$ is also the central angle between the surveyors, as seen from the centre of Earth. Earth is a sphere. What is the diameter of Earth? Answer in kilometres.",
+       "answer": 12732,
+       "unit": "km",
+       "tolerance": 0.03,
+       "hints": [
+-        "Around the whole globe the arc angle is $360^\\circ$. How many times does the angle $7.2^\\circ$ fit in it?",
++        "Around the whole globe the central angle is $360^\\circ$. How many times does the angle $7.2^\\circ$ fit in it?",
+         "The circumference is $C = \\dfrac{360^\\circ}{7.2^\\circ}\\cdot s$, where $s$ is the distance between the surveyors. The diameter is found from the circumference of a circle $C = \\pi d$.",
+         "$\\dfrac{360^\\circ}{7.2^\\circ} = 50$, so $C = 50\\cdot8.0\\cdot10^{2}\\,\\text{km}$. Then $d = \\dfrac{C}{\\pi}$."
+       ],
+@@ -439,7 +439,7 @@
+           "feedback": "This is the length of one degree on the surface of Earth, $\\dfrac{800\\,\\text{km}}{7.2}$. The whole circumference has 360 degrees, and the diameter is found only from the circumference."
+         }
+       ],
+-      "solution": "**Given:** the distance between the surveyors $s = 8.0\\cdot10^{2}\\,\\text{km}$ and the arc angle $\\alpha = 7.2^\\circ$; Earth is a sphere\n\n**Find:** the diameter of Earth $d$ in kilometres\n\n**Principle:** The distance between the surveyors is the same fraction of the circumference as the angle $7.2^\\circ$ is of the whole turn $360^\\circ$. The diameter is found from the circumference, because the circumference of a circle is $\\pi$ times the diameter.\n\n**Formula:** $\\dfrac{s}{C} = \\dfrac{\\alpha}{360^\\circ}$, so $C = \\dfrac{360^\\circ}{\\alpha}\\,s$, and $C = \\pi d$, so $d = \\dfrac{C}{\\pi} = \\dfrac{360^\\circ\\,s}{\\pi\\,\\alpha}$\n\n**Conversions:** Not needed: the distance is already in kilometres and the angles are in the same unit (degrees), so the angle units cancel.\n\n**Substitution:** $d = \\dfrac{360^\\circ\\cdot8.0\\cdot10^{2}\\,\\text{km}}{\\pi\\cdot7.2^\\circ} = \\dfrac{4.0\\cdot10^{4}\\,\\text{km}}{\\pi} = 1.27\\cdot10^{4}\\,\\text{km}$\n\n**Answer:** $1.3\\cdot10^{4}\\,\\text{km}$, that is, about $13\\,000\\,\\text{km}$, two significant figures like the given measurements ($12\\,700$ also fits in the field).\n\n**Reasonableness:** The known diameter of Earth is $$\\begin{aligned} &1.27\\cdot10^{7}\\,\\text{m} \\\\ &= 1.27\\cdot10^{4}\\,\\text{km} \\end{aligned}$$, and the result agrees. The circumference $4.0\\cdot10^{4}\\,\\text{km}$ is of the order $10^{4}\\,\\text{km}$, which corresponds to the size of the globe.",
++      "solution": "**Given:** the distance between the surveyors $s = 8.0\\cdot10^{2}\\,\\text{km}$ and the central angle $\\alpha = 7.2^\\circ$; Earth is a sphere\n\n**Find:** the diameter of Earth $d$ in kilometres\n\n**Principle:** The distance between the surveyors is the same fraction of the circumference as the angle $7.2^\\circ$ is of the whole turn $360^\\circ$. The diameter is found from the circumference, because the circumference of a circle is $\\pi$ times the diameter.\n\n**Formula:** $\\dfrac{s}{C} = \\dfrac{\\alpha}{360^\\circ}$, so $C = \\dfrac{360^\\circ}{\\alpha}\\,s$, and $C = \\pi d$, so $d = \\dfrac{C}{\\pi} = \\dfrac{360^\\circ\\,s}{\\pi\\,\\alpha}$\n\n**Conversions:** Not needed: the distance is already in kilometres and the angles are in the same unit (degrees), so the angle units cancel.\n\n**Substitution:** $d = \\dfrac{360^\\circ\\cdot8.0\\cdot10^{2}\\,\\text{km}}{\\pi\\cdot7.2^\\circ} = \\dfrac{4.0\\cdot10^{4}\\,\\text{km}}{\\pi} = 1.27\\cdot10^{4}\\,\\text{km}$\n\n**Answer:** $1.3\\cdot10^{4}\\,\\text{km}$, that is, about $13\\,000\\,\\text{km}$, two significant figures like the given measurements ($12\\,700$ is also accepted in the answer box).\n\n**Reasonableness:** The known diameter of Earth is $$\\begin{aligned} &1.27\\cdot10^{7}\\,\\text{m} \\\\ &= 1.27\\cdot10^{4}\\,\\text{km} \\end{aligned}$$, and the result agrees. The circumference $4.0\\cdot10^{4}\\,\\text{km}$ is of the order $10^{4}\\,\\text{km}$, which corresponds to the size of the globe.",
+       "optional": true
+     },
+     {
+diff --git a/fysiikkalabra/content/en/FY1/fy1-2/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-2/exercises/solutions.md
+index 0201a820d..e0fe429c2 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-2/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-2/exercises/solutions.md
+@@ -30,7 +30,7 @@
+ 
+ 
+ ## fy1-2-L1-04
+-**Given:** a picture in which an aluminium rod is next to a ruler and the ends of the rod are at the scale of the ruler
++**Given:** a picture in which an aluminium rod is next to a ruler and the ends of the rod lie against the scale of the ruler
+ **Find:** the length $l$ of the rod in millimetres
+ **Principle:** The rod does not start at the zero mark of the ruler, so the length is not the reading at the right end but the difference between the readings at the two ends. A quantity does not change when the unit is changed, so in place of the centimetre we write its value in millimetres.
+ **Reading the figure:** The left end is at $x_1 = 2.0\,\text{cm}$ (two long marks from zero). The right end is at $x_2 = 13.6\,\text{cm}$ (thirteen long marks and six millimetre marks after that). Both ends fall on a millimetre mark, so the readings are taken to the nearest millimetre.
+diff --git a/fysiikkalabra/content/en/FY1/fy1-2/inquiry.json b/fysiikkalabra/content/en/FY1/fy1-2/inquiry.json
+index 5735a312e..179d17617 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-2/inquiry.json
++++ b/fysiikkalabra/content/en/FY1/fy1-2/inquiry.json
+@@ -99,7 +99,7 @@
+         },
+         {
+           "text": "In seconds, because light is so fast.",
+-          "feedback": "The values of the model refute this: the light travel time is $3340\\,\\text{s}$, so in seconds the value is much greater than $6.68\\,\\text{AU}$. Light is fast, but the second is a small unit, so the value is thousands."
++          "feedback": "The values of the model refute this: the light travel time is $3340\\,\\text{s}$, so in seconds the value is much greater than in astronomical units ($6.68\\,\\text{AU}$). Light is fast, but the second is a small unit, so the value is thousands."
+         },
+         {
+           "text": "The same in all, because the distance is the same.",
+@@ -113,7 +113,7 @@
+       "type": "sim",
+       "text": "Scroll through the Solar System, where the diameter of the Moon is one pixel. Jump to an object, travel at the speed of light and read the distance in kilometres, in AU and as the travel time of light.",
+       "howto": "Scroll the picture by dragging, with the mouse wheel or with the arrow keys (Shift enlarges the step) or with the arrow buttons: the longer you hold a button, the faster the picture scrolls. The slider moves the view to a distance $d = 10^{n}\\,\\text{km}$ from the Sun, and the jump buttons take you straight to the Sun, a planet or Voyager 2. *Travel at the speed of light* sends a pulse of light from the centre of the view; *Speed* tells how many times faster than real time the time passes (1, 100 or 10 000 times), and the elapsed time and the distance travelled are shown in the numbers. *Reset* returns the view to the Sun. The field *Voyager 2 day* chooses the day for which the position of the probe is calculated; by default it is today. The distance of the centre of the view is read in three ways: in kilometres, in AU and as the travel time of light.",
+-      "model": "The picture is to true scale in the direction of the distance: one pixel is the diameter of the Moon, $3474\\,\\text{km}$. The planets are drawn on one straight line starting from the Sun at their mean distances, that is the semi-major axes of their orbits (JPL, *Approximate Positions of the Planets*), and their sizes are equatorial diameters (NASA). In reality the planets are on different sides of the Sun. Voyager 2 is marked with an enlarged symbol, because the probe itself is much smaller than one pixel in the picture.\n\nThe distance, speed and signal travel time of Voyager 2 are **values calculated by the model**, not measurements (initial data: Burlaga et al. 2019, *Nature Astronomy*, and NASA/JPL). The model assumes that the probe moves at a constant speed of $15.341\\,\\text{km/s}$ starting from the crossing of the heliopause, the edge of the bubble of the solar wind, on 2018-11-05, when the distance from the Sun was $119.0\\,\\text{AU}$. The speed is the value at the crossing; the Sun's pull reduces it by only about $0.1\\,\\text{km/s}$ over 2018–2026. The signal travel time is calculated from the distance to the Sun. The Earth is at most about $1\\,\\text{AU}$ nearer to or farther from the Sun, so the signal travel time to the Earth differs from the one shown by at most about eight minutes. The speed of light is $c = 299\\,792\\,458\\,\\text{m/s}$, and *Speed* changes only the pace of the animation, not the elapsed time or the distance.",
++      "model": "The picture is to true scale in the direction of the distance: one pixel is the diameter of the Moon, $3474\\,\\text{km}$. The planets are drawn on one straight line starting from the Sun at their mean distances, that is the semi-major axes of their orbits (JPL, *Approximate Positions of the Planets*), and their sizes are equatorial diameters (NASA). In reality the planets are on different sides of the Sun. Voyager 2 is marked with an enlarged symbol, because the probe itself is much smaller than one pixel in the picture.\n\nThe distance, speed and signal travel time of Voyager 2 are **values calculated by the model**, not measurements (initial data: Burlaga et al. 2019, *Nature Astronomy*, and NASA/JPL). The model assumes that the probe moves at a constant speed of $15.341\\,\\text{km/s}$ starting from the crossing of the heliopause, the edge of the bubble of the solar wind, on 2018-11-05, when the distance from the Sun was $119.0\\,\\text{AU}$. The speed is the value at the crossing; the Sun's pull reduces it by only about $0.1\\,\\text{km/s}$ over 2018–2026. The signal travel time is calculated from the distance to the Sun. The Earth is at most about $1\\,\\text{AU}$ nearer to or farther from the probe than the Sun is, so the signal travel time to the Earth differs from the one shown by at most about eight minutes. The speed of light is $c = 299\\,792\\,458\\,\\text{m/s}$, and *Speed* changes only the pace of the animation, not the elapsed time or the distance.",
+       "calc": "The number of pixels is obtained by dividing the length by the diameter of the Moon:\n\n$$N = \\frac{d}{3474\\,\\text{km}}\\cdot1\\,\\text{px}$$\n\nFor example, the width of the Sun is $\\tfrac{1.392\\cdot10^{6}\\,\\text{km}}{3474\\,\\text{km}}\\cdot1\\,\\text{px} = 401\\,\\text{px}$. The distance in AU is $\\tfrac{d}{1.496\\cdot10^{8}\\,\\text{km}}$, and the travel time of light is\n\n$$t = \\frac{d}{c}\\qquad c = 2.998\\cdot10^{5}\\,\\text{km/s}$$\n\nWhen travelling, the distance travelled is $s = ct$ and the elapsed time $t = s : c$; the speed setting only tells how many seconds of the light's travel time pass in one second of viewing. The distance of Voyager 2 on day $t$ in the model is\n\n$$d = d_0 + v\\,(t - t_0)$$\n\nwhere $d_0 = 119.0\\,\\text{AU}$, $v = 15.341\\,\\text{km/s}$ and $t_0$ is 2018-11-05. The formula is used here as a ready-made model, and you do not need to solve it yourself."
+     },
+     {
+diff --git a/fysiikkalabra/content/en/FY1/fy1-3/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-3/exercises/solutions.md
+index 4d01949b0..d90a02318 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-3/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-3/exercises/solutions.md
+@@ -200,7 +200,7 @@ Timing ten revolutions reduces the relative share of the reaction time: the erro
+ **Answer:** $+0.94\,\text{ml}$. The readings are three-figure numbers, and since the error estimate $\Delta V_\text{A} = 0.15\,\text{ml}$ is to hundredths, the deviation is also given in hundredths. Series A is more repeatable ($0.15\,\text{ml} < 0.55\,\text{ml}$), but all its results are over $50\,\text{ml}$, so it has a systematic error.
+ 
+ The mean of series B is closer to the true value, although its scatter is larger.
+-**Reasonableness:** All of A's results are on the same side of the true value, and the deviation $0.94\,\text{ml}$ is a multiple of the scatter $\Delta V_\text{A} = 0.15\,\text{ml}$, so the deviation is probably not random. Good repeatability therefore does not guarantee a correct result.
++**Reasonableness:** All of A's results are on the same side of the true value, and the deviation $0.94\,\text{ml}$ is many times larger than the scatter $\Delta V_\text{A} = 0.15\,\text{ml}$, so the deviation is probably not random. Good repeatability therefore does not guarantee a correct result.
+ 
+ ## fy1-3-L2-07
+ **Given:** period $T \approx 1.5\,\text{s}$; uncertainty due to reaction time for the whole measured time $\Delta t = 0.2\,\text{s}$ (an estimate); required relative uncertainty at most $1\,\%$
+diff --git a/fysiikkalabra/content/en/FY1/fy1-3/figures.json b/fysiikkalabra/content/en/FY1/fy1-3/figures.json
+index f1143d5e4..134139617 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-3/figures.json
++++ b/fysiikkalabra/content/en/FY1/fy1-3/figures.json
+@@ -1,5 +1,5 @@
+ {
+- "Kuvitus: luokan pöydällä kalteva alumiinikouru, jota pitkin teräskuula vierii. Etualalla kymmenen kättä pitää sekuntikelloja; niiden viisarit ovat pysähtyneet hieman eri kohtiin, vaikka ne mittasivat samaa vierimistä.": "Illustration: a sloping aluminium channel on a classroom table, with a steel ball rolling down it. In the foreground ten hands hold stopwatches; their hands have stopped at slightly different places, although they timed the same roll.",
++ "Kuvitus: luokan pöydällä kalteva alumiinikouru, jota pitkin teräskuula vierii. Etualalla kymmenen kättä pitää sekuntikelloja; niiden viisarit ovat pysähtyneet hieman eri kohtiin, vaikka ne mittasivat samaa vierimistä.": "Illustration: a sloping aluminium channel on a classroom table, with a steel ball rolling down it. In the foreground ten hands hold stopwatches; the stopwatch needles have stopped at slightly different places, although they timed the same roll.",
+  "Kaavakuva samasta mittauksesta kahdella tavalla, aika-akseli mittakaavassa. Ylhäällä on satunnaisvirhe: kymmenen tulosta hajaantuu oikean arvon 2,40 s molemmin puolin, ja keskiarvo 2,41 s on lähellä oikeaa arvoa. Alhaalla on systemaattinen virhe: kymmenen tulosta on tiiviissä ryhmässä, mutta ryhmä on kokonaan oikean arvon oikealla puolella ja keskiarvo 2,59 s on noin 0,19 s liian suuri.": "Schematic of the same measurement in two ways, time axis to scale. At the top is random error: ten results scatter on both sides of the true value 2.40 s, and the mean 2.41 s is close to the true value. At the bottom is systematic error: ten results are in a tight group, but the group is entirely to the right of the true value and the mean 2.59 s is about 0.19 s too large.",
+  "Satunnaisvirhe: tulokset hajaantuvat": "Random error: the results scatter",
+  "oikea arvo": "true value",
+diff --git a/fysiikkalabra/content/en/FY1/fy1-3/lesson.md b/fysiikkalabra/content/en/FY1/fy1-3/lesson.md
+index 572cba8ef..8320adfdd 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-3/lesson.md
++++ b/fysiikkalabra/content/en/FY1/fy1-3/lesson.md
+@@ -2,7 +2,7 @@
+ 
+ > **Why** do ten students get ten different results for the rolling time of the same ball, even though they all use the same stopwatch?
+ 
+-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a sloping aluminium channel on a classroom table, with a steel ball rolling down it. In the foreground ten hands hold stopwatches; their hands have stopped at slightly different places, although they timed the same roll." class="fig-hero" style="max-width:100%;font-size:24px">
++<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a sloping aluminium channel on a classroom table, with a steel ball rolling down it. In the foreground ten hands hold stopwatches; the stopwatch needles have stopped at slightly different places, although they timed the same roll." class="fig-hero" style="max-width:100%;font-size:24px">
+   <image href="pics/fy1/fy1-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
+ </svg>
+ 
+diff --git a/fysiikkalabra/content/en/FY1/fy1-4/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-4/exercises/solutions.md
+index 0928fd6c4..ba7c99eac 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-4/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-4/exercises/solutions.md
+@@ -21,7 +21,7 @@ The points are on the line and far apart, so the reading error has only a small
+ **Reasonableness:** In 30 minutes the surface rises about $0.5\,\tfrac{\text{cm}}{\text{min}} \cdot 30\,\text{min} = 15\,\text{cm}$ from the starting height of $12\,\text{cm}$, so the height is about $27\,\text{cm}$, which is greater than at the start, as it should be when the pool is filling.
+ 
+ ## fy1-4-L1-03
+-**Given:** the line $h = 0.60\,\tfrac{\text{cm}}{\text{day}} \cdot t + 4.0\,\text{cm}$, that is, $k = 0.60\,\tfrac{\text{cm}}{\text{day}}$ and $b = 4.0\,\text{cm}$; length $h = 10\,\text{cm}$
++**Given:** the line $h = 0.60\,\tfrac{\text{cm}}{\text{day}} \cdot t + 4.0\,\text{cm}$, that is, $k = 0.60\,\tfrac{\text{cm}}{\text{day}}$ and $b = 4.0\,\text{cm}$; height $h = 10\,\text{cm}$
+ **Find:** the time $t$ in days
+ **Principle:** The line gives the length as a function of time. Here the length is known and the time is asked for, so the equation of the line is solved for the time.
+ **Formula:** $$\begin{aligned} h &= k t + b \\ k t &= h - b \\ t &= \dfrac{h - b}{k} \end{aligned}$$
+diff --git a/fysiikkalabra/content/en/FY1/fy1-5/exercises/exercises.json b/fysiikkalabra/content/en/FY1/fy1-5/exercises/exercises.json
+index c57ce4980..d6ea6532c 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-5/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY1/fy1-5/exercises/exercises.json
+@@ -234,7 +234,7 @@
+         {
+           "text": "Graph B",
+           "figure": "fy1-5/pick-vt",
+-          "feedback": "This is a $(t, v)$ graph: the vertical axis shows the speed $v$, not the position $s$. In it, standing still is $v = 0$ and steady walking is a horizontal line, but in a position graph a horizontal line means staying in place. You cannot see from this graph where the walker is, nor that she is at $6.0\\,\\text{m}$ at the start. Even as a velocity graph B would not be right: the position decreases on the way back, so the velocity $v = \\Delta s : \\Delta t = -1.0\\,\\text{m/s}$ is negative."
++          "feedback": "This is a $(t, v)$ graph: the vertical axis shows the velocity $v$, not the position $s$. In it, standing still is $v = 0$ and steady walking is a horizontal line, but in a position graph a horizontal line means staying in place. You cannot see from this graph where the walker is, nor that she is at $6.0\\,\\text{m}$ at the start. Even as a velocity graph B would not be right: the position decreases on the way back, so the velocity $v = \\Delta s : \\Delta t = -1.0\\,\\text{m/s}$ is negative."
+         },
+         {
+           "text": "Graph C",
+diff --git a/fysiikkalabra/content/en/FY1/fy1-6/exercises/exercises.json b/fysiikkalabra/content/en/FY1/fy1-6/exercises/exercises.json
+index 419e93561..b75647bba 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-6/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY1/fy1-6/exercises/exercises.json
+@@ -292,7 +292,7 @@
+     {
+       "id": "fy1-6-L2-07",
+       "level": 2,
+-      "text": "Students measure the acceleration of free fall with two light gates placed one below the other vertically. The speed of an object $5.0\\,\\text{cm}$ long, dropped from rest, is obtained at each gate from the length of the object and the time $\\Delta t_\\text{light}$ for which the light is blocked.\n\nThe moment of the drop is not known accurately, but a clock measures the moments $t$ when the blocking of the light is halfway in time. At that moment the speed of the object equals its average speed during the blocking.\n\nCalculate the acceleration of free fall from the measurements in the table. Explain why $g$ can be obtained from the speeds at the two gates even though the moment of the drop is not known.",
++      "text": "Students measure the acceleration of free fall with two light gates placed one below the other vertically. The speed of an object $5.0\\,\\text{cm}$ long, dropped from rest, is obtained at each gate from the length of the object and the time $\\Delta t_\\text{light}$ for which the light is blocked.\n\nThe moment of the drop is not known accurately, but a clock records, for each gate, the time $t$ at the midpoint of the interval during which the light is blocked. At that moment the speed of the object equals its average speed during the blocking.\n\nCalculate the acceleration of free fall from the measurements in the table. Explain why $g$ can be obtained from the speeds at the two gates even though the moment of the drop is not known.",
+       "figure": "fy1-6/light-gates",
+       "kind": [
+         "data",
+diff --git a/fysiikkalabra/content/en/FY1/fy1-7/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-7/exercises/solutions.md
+index 1472cbcad..0503b90e3 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-7/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-7/exercises/solutions.md
+@@ -354,7 +354,7 @@ Data on eight planets would also not be enough for a general law, even if it sho
+ - calculated the mean density of the Earth and Saturn with $\rho = 6m : (\pi d^3)$ and converted the mass and diameter to SI units
+ - compared the results with NASA's values and said that the Earth's difference is small and Saturn's about $10\,\%$
+ - explained Saturn's larger difference by the flattening caused by rotation: a sphere calculated from the equatorial diameter is too large
+-- refuted the claim with counterexamples from the table, for example large but sparse Jupiter and small but dense Mercury
++- refuted the claim with counterexamples from the table, for example large but low-density Jupiter and small but dense Mercury
+ 
+ ## fy1-7-L2-10
+ **Given:** masses and volumes of the aluminium block read in the simulation. Example measurement on 16 November 2026; your own numbers depend on the masses you chose.
+diff --git a/fysiikkalabra/content/en/FY1/fy1-8/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-8/exercises/solutions.md
+index 5644efdf5..f0ef77836 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-8/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-8/exercises/solutions.md
+@@ -205,14 +205,14 @@ An experiment is not said to prove a hypothesis for certain, and the sentence 
+ 
+ The data does not support the claim “the hypothesis was correct”, because the difference $0.04\,\text{s}$ is as large as the uncertainty $0.04\,\text{s}$ and the intervals overlap; a smaller mean alone is not enough.
+ 
+-The claim “there were few errors” does not hold either: the hand-timing uncertainty is a multiple of the difference.
++The claim “there were few errors” does not hold either: the hand-timing uncertainty is several times as large as the difference.
+ 
+ The claim “the experiment went well” is too strong, because the experiment could not show a difference.
+ 
+ Better sentences: “The difference of the means $0.04\,\text{s}$ is as large as the uncertainty $0.04\,\text{s}$, so the data does not show a difference in the travel times of the balls; however, this does not prove that mass has no effect.”
+ 
+ and “The hand-timing uncertainty $0.15\,\text{s}$ is about $3.8$ times the difference, so in future a photogate should be used and the number of repeats increased.”
+-**Reasonableness:** When the uncertainty of the hand stopwatch is a multiple of the measured difference, a small difference ($0.04\,\text{s}$, about $1.3\,\%$ of the time) does not stand out reliably from the measurement error. The conclusion “no difference can be shown” is therefore suitably cautious. No deviating measurement was removed and the hypothesis was not declared certain.
++**Reasonableness:** When the uncertainty of the hand stopwatch is several times as large as the measured difference, a small difference ($0.04\,\text{s}$, about $1.3\,\%$ of the time) does not stand out reliably from the measurement error. The conclusion “no difference can be shown” is therefore suitably cautious. No deviating measurement was removed and the hypothesis was not declared certain.
+ 
+ ## fy1-8-L3-05
+ **Given:** temperatures of the preliminary experiment in the glass container: $80.0\,{}^\circ\text{C}$ at $0.0\,\text{min}$ and $74.0\,{}^\circ\text{C}$ at $3.0\,\text{min}$; uncertainty of the fall $\Delta T_\text{fall} = 1.0\,\text{K}$, largest allowed relative uncertainty $\varepsilon_\text{max} = 5.0\,\%$
+diff --git a/fysiikkalabra/content/en/FY1/koe/solutions.md b/fysiikkalabra/content/en/FY1/koe/solutions.md
+index 401ac91e6..cdaff4c17 100644
+--- a/fysiikkalabra/content/en/FY1/koe/solutions.md
++++ b/fysiikkalabra/content/en/FY1/koe/solutions.md
+@@ -239,7 +239,7 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
+ ### c)
+ **Find:** why the duration of ten swings is measured
+ **Principle:** The biggest source of error in a time taken by hand is the reaction time when starting and stopping the clock.
+-**Model answer:** The variation of the reaction time, about $0.1$–$0.2\,\text{s}$, is about the same whether one or ten swings are measured. Of the time $1.4\,\text{s}$ of one swing it would be $7$–$14\,\%$. When ten swings are measured and the result is divided by ten, the same error is shared by ten swings, and the error per swing is only a tenth. The relative uncertainty therefore becomes a tenth.
++**Model answer:** The variation of the reaction time, about $0.1$–$0.2\,\text{s}$, is about the same whether one or ten swings are measured. Of the time $1.4\,\text{s}$ of one swing it would be $7$–$14\,\%$. When ten swings are measured and the result is divided by ten, the same error is shared by ten swings, and the error per swing is only a tenth. The relative uncertainty therefore falls to a tenth of its previous value.
+ 
+ ### d)
+ **Find:** the kind of error and whether repeating reveals it
+@@ -281,7 +281,7 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
+ ### d)
+ **Find:** ways to improve the measurement
+ **Principle:** The result is limited by the measurement of the volume: a small change in volume is read from a coarse scale.
+-**Model answer:** Use more screws, for example a hundred, so the water surface rises by about $60\,\text{ml}$ and the relative share of the same reading precision drops to a fifth. Use a narrower measuring cylinder with a denser scale. No air bubbles may stay on the screws, as they would increase the volume, and the screws are weighed dry before immersing.
++**Model answer:** Use more screws, for example a hundred, so the water surface rises by about $60\,\text{ml}$ and the relative uncertainty caused by the same reading precision drops to a fifth. Use a narrower measuring cylinder with a denser scale. No air bubbles may stay on the screws, as they would increase the volume, and the screws are weighed dry before immersing.
+ 
+ ### Yleisiä virheitä
+ - The final reading of the water, $62.5\,\text{ml}$, is taken as the volume and not the difference.
