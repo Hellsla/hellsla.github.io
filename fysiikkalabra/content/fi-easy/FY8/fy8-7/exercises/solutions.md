@@ -181,7 +181,7 @@ E &= \dfrac{N}{2} \cdot \dfrac{hc}{\lambda}
 $$
 **Muunnokset:** $\lambda = 550\,\text{nm} = 550 \cdot 10^{-9}\,\text{m}$.
 **Sijoitus:** $E = \dfrac{1{,}0 \cdot 10^{19}}{2} \cdot \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 5{,}0 \cdot 10^{18} \cdot 3{,}6118 \cdot 10^{-19}\,\text{J} = 1{,}8059\,\text{J}$
-**Vastaus:** $1{,}9\,\text{J}$. Kysytään pienintä energiaa, joten $1{,}8059\,\text{J}$ pyöristetään ylöspäin. Vastauksessa on kaksi merkitsevää numeroa, kuten ionien määrässä $1{,}0 \cdot 10^{19}$.
+**Vastaus:** vähintään $1{,}9\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa, kuten ionien määrässä $1{,}0 \cdot 10^{19}$. Raja $1{,}81\,\text{J}$ pyöristetään ylöspäin, koska pienempi energia ei riitä inversioon.
 **Järkevyys:** Tulos on alaraja. Todellisuudessa ionit purkautuvat jo pumppauksen aikana, ja salamalampun valosta absorboituu vain pieni osa. Lampun on siis tuotettava paljon enemmän energiaa. Siksi kolmitasoinen rubiinilaser tarvitsee voimakkaan salamalampun. Yksi pumppausfotoni, $3{,}6 \cdot 10^{-19}\,\text{J}$ eli $2{,}25\,\text{eV}$, on vihreää valoa, kuten pitääkin.
 
 ## fy8-7-L3-02
