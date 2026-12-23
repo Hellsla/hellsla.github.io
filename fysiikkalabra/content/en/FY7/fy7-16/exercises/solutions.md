@@ -248,7 +248,7 @@ In a base that conducts very well (aluminium, copper) the field of the eddy curr
 **Given:** $e_0 = 4.2\,\text{V}$ at $3\,\text{mm}$, the frequency, the number of turns and the current of the transmitter coil do not change, the numbers of lines to be read from the figure
 **Find:** the peak voltage $e_0'$ at $6\,\text{mm}$ in volts
 **Principle:** The peak voltage is $e_0 = N \cdot 2\pi f \cdot \Phi_0$. When $N$ and $f$ stay the same, $e_0$ is proportional to the flux $\Phi_0$. The field lines of the figure are drawn at equal flux steps, so the number $n$ of lines passing through the receiver coil is proportional to the flux and therefore to the voltage.
-**Reading the graph:** Count the darker lines that pass through the receiver coil. On the left ($3\,\text{mm}$) there are $6$ and on the right ($6\,\text{mm}$) $4$.
+**Reading the graph:** Count the darker lines that pass through the receiver coil. On the left ($3\,\text{mm}$) there are $6$ and on the right ($6\,\text{mm}$) $4$ on each side of the centre line of the coil. If you count both sides, you get $12$ and $8$; the ratio is the same.
 **Formula:** $$\begin{aligned} e_0 &= N \cdot 2\pi f \cdot \Phi_0 \\ e_0' &= N \cdot 2\pi f \cdot \Phi_0' \\ \frac{e_0'}{e_0} &= \frac{\Phi_0'}{\Phi_0} \\ &= \frac{n'}{n} \\ e_0' &= e_0 \cdot \frac{n'}{n} \end{aligned}$$
 **Conversions:** Not needed: the ratio of the numbers of lines has no unit, and the voltage stays in volts.
 **Substitution:** $e_0' = 4.2\,\text{V} \cdot \dfrac{4}{6} = 2.8\,\text{V}$

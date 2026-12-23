@@ -173,7 +173,9 @@ def white():
             "violetti 400 nm poikkeaa vähiten, 6,9 astetta, ja punainen 700 nm eniten, 12,1 astetta. Alhaalla "
             "varjostin edestä nähtynä metrin etäisyydellä hilasta: keskellä valkoinen täplä ja kummallakin puolella "
             "ensimmäisen ja toisen kertaluvun spektri, violetti sisäreunalla ja punainen ulkoreunalla. Kolmannen "
-            "kertaluvun spektri alkaa jo toisen kertaluvun spektrin sisältä, joten ne menevät osittain päällekkäin.")
+            "kertaluvun spektri alkaa jo toisen kertaluvun spektrin sisältä, joten ne menevät osittain päällekkäin. Päällekkäisellä "
+            "alueella, noin 39–46 senttimetrin päässä keskeltä, toisen kertaluvun värit on piirretty kaistan yläpuoliskoon ja "
+            "kolmannen alapuoliskoon.")
     d = 1e-3 / 300
     gx, yc, sx = 150, 120, 490                               # grating, axis, screen in the top view
     f.line(24, yc, gx, yc, INK, 7); f.line(24, yc, gx, yc, WHITE, 4)
@@ -201,7 +203,10 @@ def white():
         for s in (-1, 1):
             for lam in range(400, 701, 4):
                 x = 100 * math.tan(math.asin(k * lam * 1e-9 / d))           # cm on the screen
-                f.rect(cx + s * x * sc - 1.5, ys + 4, 3.5, hs - 8, colour(lam), extra='fill-opacity="0.75"')
+                y, h = ys + 4, hs - 8
+                if k == 3 and x < 100 * math.tan(math.asin(2 * 700e-9 / d)):   # overlap with k = 2: k = 3 in the lower half
+                    y, h = ys + hs / 2, hs / 2 - 4
+                f.rect(cx + s * x * sc - 1.5, y, 3.5, h, colour(lam), extra='fill-opacity="0.75"')
     f.add('</g>')
     f.circle(cx, ys + hs / 2, 9, WHITE)
     f.rect(x0, ys, x1 - x0, hs, "none", INK, 2, 3)
@@ -369,40 +374,109 @@ def spectrum_q():
 
 
 def hero():
-    """The opening illustration: in a dark classroom a laser shines through a grating slide; a row of red spots on the wall."""
+    """The opening illustration, in true perspective (a pinhole camera), so that straight rays stay straight: a laser, a
+    grating slide across the beam and a screen across it; k = 0 goes straight on, the orders ±1…±3 are symmetric about it
+    (sin θ_k = 0.13 k, spot at L tan θ_k)."""
     f = H.hero("fy713-hero", "Kuvitus: pimeä luokkahuone. Pöydällä vasemmalla on laserosoitin pienellä telineellä, ja sen "
-               "edessä diakehykseen kiinnitetty ohut läpinäkyvä kalvo. Laserin säde kulkee kalvon läpi, ja kalvosta "
-               "lähtee viuhkana heikkoja säteitä oikealla olevalle valkoiselle seinätaululle. Taululla on vaakasuora "
-               "rivi tasavälisiä punaisia valopisteitä; keskimmäinen on kirkkain, ja reunoja kohti pisteet himmenevät.")
-    f.rect(0, 0, 1200, 600, H.grad(f, "fy713h-wall", INK, IRON))
-    f.rect(0, 430, 1200, 170, H.grad(f, "fy713h-table", SAND, GRAIN))
-    f.line(0, 430, 1200, 430, INK, 3)
-    # the whiteboard on the right, seen at a slant
-    bx = [(760, 110), (1150, 60), (1150, 420), (760, 400)]
-    f.path("M" + " L".join(f"{x},{y}" for x, y in bx) + " Z", RULE_LIGHT, INK, 4)
-    f.path("M772,122 L1138,76 L1138,408 L772,390 Z", WHITE)
-    # the laser pointer on a stand and the grating slide
-    f.rect(150, 392, 26, 38, IRON, INK, 3, 3)
-    f.rect(70, 362, 190, 32, ALUMINIUM, INK, 3, 10)
-    f.rect(232, 366, 28, 24, METAL_EDGE, INK, 2, 4)
-    f.rect(90, 362, 18, 32, IRON)
-    f.rect(392, 420, 56, 12, IRON, INK, 3, 2)
-    f.rect(404, 316, 32, 108, WHITE, INK, 3, 4)
-    f.rect(412, 334, 16, 72, COLD_LIGHT, INK, 2, 2)
-    # the beams: the laser to the slide, then a fan to the spots on the board
-    gx, gy = 420, 378
-    f.line(260, 378, gx, gy, RAY, 5)
-    spots = []
-    for k in range(-3, 4):
-        x = 955 + 64 * k; y = 238 - 6 * k                     # along the slanted board
-        spots.append((k, x, y))
-        f.add(f'<line x1="{gx}" y1="{gy}" x2="{x}" y2="{y}" stroke="{RAY}" stroke-width="3" stroke-opacity="{0.5 - 0.1 * abs(k):.2f}"/>')
-    f.defs_add(f'<radialGradient id="fy713h-glow"><stop offset="0" stop-color="{WHITE}"/><stop offset="0.3" '
-               f'stop-color="{RAY}"/><stop offset="1" stop-color="{RAY}" stop-opacity="0"/></radialGradient>')
-    for k, x, y in spots:
-        r = 34 - 6 * abs(k)
-        f.circle(x, y, r, "url(#fy713h-glow)")
-        f.circle(x, y, 7 - abs(k), RAY)
+               "edessä diakehykseen kiinnitetty ohut läpinäkyvä kalvo. Laserin säde kulkee kalvoon, ja kalvosta lähtee "
+               "viuhkana säteitä valkoiselle varjostimelle. Keskimmäinen säde jatkaa suoraan, ja muut taipuvat "
+               "symmetrisesti sen molemmille puolille. Varjostimella on vaakasuora rivi punaisia valopisteitä; "
+               "keskimmäinen on kirkkain, ja reunoja kohti pisteet himmenevät.")
+    L, zb = 2.0, 0.42                                   # grating → screen, height of the beam above the table
+    yaw, pitch, dist = math.radians(43), math.radians(17), 4.6
+    fw = (math.cos(yaw) * math.cos(pitch), math.sin(yaw) * math.cos(pitch), -math.sin(pitch))
+    rt = (math.sin(yaw), -math.cos(yaw), 0.0)
+    up = (rt[1] * fw[2] - rt[2] * fw[1], rt[2] * fw[0] - rt[0] * fw[2], rt[0] * fw[1] - rt[1] * fw[0])
+    C = tuple(t - dist * d for t, d in zip((0.55, 0.0, 0.3), fw))
+    def raw(p):
+        v = [a - b for a, b in zip(p, C)]
+        z = sum(a * b for a, b in zip(v, fw))
+        return sum(a * b for a, b in zip(v, rt)) / z, -sum(a * b for a, b in zip(v, up)) / z
+    key = [raw(p) for p in ((-1.2, 0, zb + 0.1), (-1.2, 0, 0), (L, 1.02, 0.98), (L, -1.02, 0.98), (L, -1.02, 0.0), (L, 1.02, 0.0))]
+    xs, ys = [k[0] for k in key], [k[1] for k in key]
+    s = min(1090 / (max(xs) - min(xs)), 470 / (max(ys) - min(ys)))
+    ox, oy = 600 - s * (max(xs) + min(xs)) / 2, 318 - s * (max(ys) + min(ys)) / 2
+    def P(u, v, z):
+        x, y = raw((u, v, z)); return ox + s * x, oy + s * y
+    def poly(pts, fill, stroke=INK, w=3, extra=""):
+        f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in (P(*p) for p in pts)) + " Z", fill, stroke, w, extra)
+    def seg(a, b, color, w, extra=""):
+        (x1, y1), (x2, y2) = P(*a), P(*b)
+        f.path(f"M{n(x1)},{n(y1)} L{n(x2)},{n(y2)}", stroke=color, w=w, extra='stroke-linecap="round" ' + extra)
+    def box(u0, u1, v0, v1, z0, z1, side, end, top):            # the three faces the camera sees
+        poly([(u0, v0, z0), (u0, v1, z0), (u0, v1, z1), (u0, v0, z1)], end)
+        poly([(u0, v0, z0), (u1, v0, z0), (u1, v0, z1), (u0, v0, z1)], side)
+        poly([(u0, v0, z1), (u1, v0, z1), (u1, v1, z1), (u0, v1, z1)], top)
+
+    # the dark room: wall, a night window and a blackboard shelf
+    f.rect(0, 0, 1200, 600, H.grad(f, "fy713h-wall", "#1f2b3d", "#465468"))
+    f.rect(80, 56, 190, 170, H.grad(f, "fy713h-night", "#172a4f", "#2f4f7f"), "#0f1826", 8, 3)
+    f.line(175, 56, 175, 226, "#0f1826", 6); f.line(80, 141, 270, 141, "#0f1826", 6)
+    for k in range(14): f.circle(92 + 166 * H.rnd(k, 11), 68 + 66 * H.rnd(k + 30, 11), 1.6, "#cfe0ff")
+    f.rect(68, 226, 214, 12, "#5d6a7d", "#0f1826", 3, 3)
+    # the table, its far edge behind the screen
+    y_edge = P(L + 0.25, 0, 0)[1]
+    y_edge = min(y_edge, 410)
+    f.rect(0, y_edge, 1200, 600 - y_edge, H.grad(f, "fy713h-table", "#e2bb74", "#a97a3c", y1=y_edge, y2=600))
+    f.line(0, y_edge, 1200, y_edge, INK, 3)
+    f.rect(0, y_edge + 1, 1200, 600 - y_edge, "#111a2b", extra='fill-opacity="0.28"')
+    for k in range(5):
+        y = y_edge + 24 + k * k * 8 + k * 16
+        f.path(f"M0,{n(y)} q300,{n(5 - k)} 600,0 t600,0", stroke="#6f4d24", w=1.6, extra='stroke-opacity="0.45"')
+    def shadow(u, v, ru, rv):
+        pts = [(u + ru * math.cos(a / 12 * math.pi), v + rv * math.sin(a / 12 * math.pi), 0) for a in range(24)]
+        poly(pts, "#000000", None, 0, 'fill-opacity="0.24"')
+
+    # the screen across the beam, on two feet
+    shadow(L + 0.02, 0, 0.14, 1.0)
+    for v in (-0.72, 0.72): box(L - 0.14, L + 0.1, v - 0.05, v + 0.05, 0, 0.05, "#5b6775", "#48525f", "#8994a3")
+    for v in (-0.72, 0.72): seg((L, v, 0.04), (L, v, 0.14), "#5b6775", 9)
+    scr = lambda w, z0, z1: [(L, w, z0), (L, -w, z0), (L, -w, z1), (L, w, z1)]
+    poly(scr(1.0, 0.1, 0.95), "#cfc8ba", INK, 4)
+    poly(scr(0.955, 0.14, 0.91), "#f4f3ef", "#b9b2a4", 2)
+
+    # the orders on the screen: symmetric about the straight-on beam; −v is to the camera's right
+    orders = [(k, L * math.tan(math.asin(0.13 * abs(k))) * (1 if k > 0 else -1)) for k in (-3, -2, -1, 0, 1, 2, 3)]
+    bright = {0: (1.0, 0.150, 6.5), 1: (0.85, 0.120, 4.4), 2: (0.68, 0.100, 3.4), 3: (0.54, 0.084, 2.8)}
+    f.defs_add(f'<radialGradient id="fy713h-glow"><stop offset="0" stop-color="{RAY}"/><stop offset="0.45" stop-color="{RAY}" '
+               f'stop-opacity="0.75"/><stop offset="1" stop-color="{RAY}" stop-opacity="0"/></radialGradient>')
+    def disc(v, r, fill, extra=""):
+        poly([(L, v + r * math.cos(a / 16 * math.pi), zb + r * math.sin(a / 16 * math.pi)) for a in range(32)], fill, None, 0, extra)
+    for k, v in orders:
+        op, rg, _ = bright[abs(k)]
+        disc(v, rg, "url(#fy713h-glow)", f'fill-opacity="{op}"')
+    # rays behind the slide
+    for k, v in sorted(orders, key=lambda o: -abs(o[0])):
+        op, _, w = bright[abs(k)]
+        seg((0, 0, zb), (L, v, zb), RAY, w * 2.6, f'stroke-opacity="{op * 0.16:.2f}"')
+        seg((0, 0, zb), (L, v, zb), RAY, w, f'stroke-opacity="{op:.2f}"')
+    for k, v in orders:
+        op, rg, _ = bright[abs(k)]
+        disc(v, rg * 0.36, RAY)
+        disc(v, rg * 0.15, "#ffd6e6", f'fill-opacity="{op}"')
+
+    # the grating slide across the beam
+    shadow(0.02, 0, 0.14, 0.26)
+    box(-0.09, 0.09, -0.19, 0.19, 0, 0.06, "#5b6775", "#48525f", "#8994a3")
+    outer = [(0, 0.17, 0.06), (0, -0.17, 0.06), (0, -0.17, zb + 0.22), (0, 0.17, zb + 0.22)]
+    hole = [(0, 0.11, zb - 0.13), (0, 0.11, zb + 0.14), (0, -0.11, zb + 0.14), (0, -0.11, zb - 0.13)]
+    d = "".join("M" + " L".join(f"{n(x)},{n(y)}" for x, y in (P(*p) for p in q)) + " Z" for q in (outer, hole))
+    f.path(d, "#f1f3f5", INK, 3, 'fill-rule="evenodd"')
+    poly(hole, "#bfe3ff", INK, 2.5, 'fill-opacity="0.28"')
+    for v in (-0.06, -0.02, 0.02, 0.06):
+        seg((0, v, zb - 0.11), (0, v, zb + 0.12), "#e8f5ff", 1.4, 'stroke-opacity="0.5"')
+
+    # the incoming beam, the laser and its stand
+    seg((-0.66, 0, zb), (0, 0, zb), RAY, 17, 'stroke-opacity="0.18"')
+    seg((-0.66, 0, zb), (0, 0, zb), RAY, 6.5)
+    gx, gy = P(0, 0, zb); f.circle(gx, gy, 7, "#ffd6e6", RAY, 3)
+    shadow(-0.92, 0, 0.22, 0.2)
+    box(-1.04, -0.8, -0.13, 0.13, 0, 0.06, "#5b6775", "#48525f", "#8994a3")
+    seg((-0.92, 0, 0.06), (-0.92, 0, zb - 0.07), INK, 19)
+    seg((-0.92, 0, 0.06), (-0.92, 0, zb - 0.07), "#7d8896", 12)
+    box(-1.2, -0.66, -0.07, 0.07, zb - 0.07, zb + 0.07, "#c3ccd6", "#8a95a3", "#e6ebf0")
+    box(-0.72, -0.66, -0.075, 0.075, zb - 0.075, zb + 0.075, "#6b7685", "#55606e", "#97a2b0")
+    seg((-0.98, -0.072, zb + 0.005), (-0.9, -0.072, zb + 0.005), "#e03a3a", 9)
     return f.svg()
 
 

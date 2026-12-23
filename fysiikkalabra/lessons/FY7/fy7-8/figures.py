@@ -53,7 +53,7 @@ def transformer():
     f.line(533, 169, 557, 193, INK, 1.5); f.line(557, 169, 533, 193, INK, 1.5)
     f.tex(545, 232, r"U_2", "middle")
     # current arrows on the leads
-    f.arrow(112, 120, 84, 120, CURRENT, 2.5, 11)
+    f.arrow(84, 120, 112, 120, CURRENT, 2.5, 11)
     f.tex(98, 98, r"I_1", "middle", CURRENT)
     f.arrow(488, 142, 520, 142, CURRENT, 2.5, 11)
     f.tex(504, 120, r"I_2", "middle", CURRENT)
