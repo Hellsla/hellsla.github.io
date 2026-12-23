@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: e567af214f0f8c88
+CONTENT-HASH: a8ed4baa2b2f5b28
 
 ## Blocking
 
 ## Polish
-- inquiry.json, `ennuste-kierto` (correct option), `johtopaatos` (criterion 3) and lesson.md, Malusin laki — NYT "aluksi hitaasti ja sitten nopeammin" -> UUSI "aluksi hitaasti, sitten nopeammin ja lopussa taas hitaammin": the graph and the `johtopaatos` model answer (12,5; 25; 12,5 percentage points) show the slowing near 90°. (Repeated.)
-- inquiry.json, `tarkistus-3`, last criterion — NYT "Luen kokeen 1 taulukosta, että …" -> UUSI "Kerron kokeen 1 taulukon tai laskun perusteella, että …": the prompt does not ask for the table, and a calculated 12,5 % is also right. (Repeated.)
+- inquiry.json, `ennuste-kierto` (correct option), and lesson.md, Malusin laki — "aluksi hitaasti ja sitten nopeammin" leaves out that the decrease slows again near 90° — add "ja lopussa taas hitaammin". (Repeated.)
+- inquiry.json, `tarkistus-3`, last criterion — asks for reading the table, which the prompt does not; a calculated 12,5 % is also right — "Kerron kokeen 1 taulukon tai laskun perusteella, että …". (Repeated.)
 
 ## Checked
-- Full review; every number recomputed with own formulas from the task texts.
-- Simulation change: the angle between the axes is now min(d, 180° − d). Run in the browser at 11 settings: 0° and 180° both read 0°, and 170° with 10° reads 20°; I1, I2, I3 and cos² agree with my own Malus chain at every setting.
-- Simulation picture: hatching, wave plane and the views along the beam agree; the wave's amplitude follows √I; limits are stated.
-- Experiments: `koe-1` varies θ3, `koe-kalvo` θ1, `koe-2` θ2, the rest locked or without effect; model values 50,0; 46,7; 37,5; 12,5; 0 % and 12,5 % at 45° with three films are right.
-- Numeric: 37,5 %; 2,128 m; 2,066 mW and every mistake value (75; 43,3; 33,3; 1,203; 1,279; 3,214; 1,033; 2,934) are right.
-- Line fit: gradient 360,7 lx, constant term 14,6 lx, uncertainty of the gradient 2,4 lx.
-- Worked example 281,8 -> 282 W/m²; `virhe` 25 W/m²; Brewster 53,1°, 56,3° and refracted 36,9° (Snell agrees).
-- Figures: components, three films, glare, Brewster (right angle, dots only in the reflected ray) and fit show the right physics.
-- Choices: one correct option each, distractors wrong, feedback right; explain answers and exit ticket agree with the theory.
-- Scope: Malus and Brewster are marked as extension; the core path is qualitative.
+- Changed assertion (simState.d = 20 for θ1 = 170°, θ3 = 10°) is right: a transmission axis is a line, so 160° apart is the acute angle 20°; cos² 160° = cos² 20° = 0.883 and I3 = 44.15 % either way.
+- Run on this page: 170°/10° shows 20°, 180°/0° shows 0°, 0°/90° shows 90°, 0°/95° shows 85°; I3 and cos² agree with each. `test_sims.py fy7-15` passes.
+- No text, `calc` box or experiment contradicts the acute angle; the experiments with two films use 0–90°.
+- Read in full: lesson.md, inquiry.json, exit-ticket.json, sim.js.
+- Figures (rendered): four option graphs, cos² graph, components, Brewster, fit, three films, glare: directions and values agree with the text.
+- Recomputed: Malus shares, two- and three-film series, Brewster 53.1° and 56.3°, worked example 281.8 W/m², fit 360.7 lx, 14.6 lx and ±2.4 lx, lake 2.128 m, laser 2.066 mW, every listed mistake value.
+- Experiments: each locks the other parameters that matter and varies one; model limits are stated.
+- One correct option in each choice task; distractors and feedback right.
