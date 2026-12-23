@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 49030d9464648b8c
+CONTENT-HASH: bbf2c2624de1e256
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Own Playwright captures at 390 px from preview/fi-easy/fy4-7.html: both changed task cards (figure, input, longest feedback open), and a close-up of the 3.976 feedback: "g" now renders as maths.
-- All 5 new mistake values entered and checked: each shows its own feedback, no KaTeX errors, page width 390 px. The other feedbacks were read as rendered text and in the diff.
-- Delta only; wider layouts not captured.
+- Delta: the one changed feedback (L2-09, value 3.976). Own Playwright captures of that task card from preview/fi-easy/fy4-7.html at 390 and 1280 px, the value entered and checked so the new feedback is open.
+- The sentence reads naturally and wraps inside the card; graph, input and Answer/Solution row intact; no KaTeX errors in the card, page width equals the viewport at both widths.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
