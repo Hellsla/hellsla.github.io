@@ -216,7 +216,7 @@ def kartta(cols=1):
         (r"\text{lähde tai havaitsija liikkuu}", r"\to\ \text{taajuus muuttuu}", r"\text{Doppler}", 124, _aa_doppler),
         (r"\text{äänen voimakkuus desibeleinä}", r"\to\ \text{intensiteettitaso}", r"L = 10\lg(I/I_0)\,\text{dB}", 190, _aa_desibeli),
     ]
-    return _low_root(K.rivit("fy9aa-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{liike vai aalto? katso tunnusmerkki}", rows, cols))
+    return _low_root(K.rivit("fy9aa-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{liike vai aalto? katso tunnusmerkki}", rows, cols, mid=True))
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita kysymällä, onko tehtävässä liike vai aalto, ja katso, mikä tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on tilannekuva. '

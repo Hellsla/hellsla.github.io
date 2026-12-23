@@ -16,7 +16,7 @@ In which direction does the electric force act on an electron when the field poi
 The electron's charge is negative, so the force points against the field, that is, to the left.
 ```
 
-<svg data-fig="kartta" viewBox="0 0 344 712" role="img" aria-label="Recognition chart: how do I know which law to use? Draw the situation first and see which sign of the task fits. Beside each sign is a situation picture. Two charged bodies: the Coulomb force is the Coulomb constant times the product of the charges divided by the square of the distance. The picture shows two charges of the same sign, Q one and Q two, at a distance r, with the Coulomb forces pushing them apart. A charge in an electric field: field strength is force divided by charge. The picture shows a positive charge Q in an electric field E, with the force F pointing in the direction of the field. A uniform field between plates: voltage is field strength times distance. The picture shows two plates, the upper one positive, a uniform field E pointing down and the gap d between the plates. A charge accelerates through a voltage: the work of the field, the product of charge and voltage, equals the kinetic energy. The picture shows a positive charge leaving the positive plate towards the negative one at velocity v, with a voltage U between the plates. Charge of a capacitor: charge is capacitance times voltage. The picture shows a capacitor with the charges plus Q and minus Q on its plates and the voltage U across it. Dimensions of a plate capacitor: capacitance is the permittivity of vacuum times the relative permittivity times the area divided by the distance between the plates. The picture shows a plate capacitor with plate area A, gap d and a material of relative permittivity epsilon r between the plates. Energy of a capacitor: half of the product of capacitance and the square of voltage. The picture shows energy E released from a capacitor of capacitance C and voltage U. An LED needs a series resistor: Kirchhoff&#x27;s second law applies to the loop, the voltages add up to zero. The picture shows a cell, a series resistor R and an LED in series, current I, with light coming from the LED." class="fig-rows1" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta" viewBox="0 0 344 720" role="img" aria-label="Recognition chart: how do I know which law to use? Draw the situation first and see which sign of the task fits. Beside each sign is a situation picture. Two charged bodies: the Coulomb force is the Coulomb constant times the product of the charges divided by the square of the distance. The picture shows two charges of the same sign, Q one and Q two, at a distance r, with the Coulomb forces pushing them apart. A charge in an electric field: field strength is force divided by charge. The picture shows a positive charge Q in an electric field E, with the force F pointing in the direction of the field. A uniform field between plates: voltage is field strength times distance. The picture shows two plates, the upper one positive, a uniform field E pointing down and the gap d between the plates. A charge accelerates through a voltage: the work of the field, the product of charge and voltage, equals the kinetic energy. The picture shows a positive charge leaving the positive plate towards the negative one at velocity v, with a voltage U between the plates. Charge of a capacitor: charge is capacitance times voltage. The picture shows a capacitor with the charges plus Q and minus Q on its plates and the voltage U across it. Dimensions of a plate capacitor: capacitance is the permittivity of vacuum times the relative permittivity times the area divided by the distance between the plates. The picture shows a plate capacitor with plate area A, gap d and a material of relative permittivity epsilon r between the plates. Energy of a capacitor: half of the product of capacitance and the square of voltage. The picture shows energy E released from a capacitor of capacitance C and voltage U. An LED needs a series resistor: Kirchhoff&#x27;s second law applies to the loop, the voltages add up to zero. The picture shows a cell, a series resistor R and an LED in series, current I, with light coming from the LED." class="fig-rows1" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="336" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
   <foreignObject x="4" y="27.5" width="336" height="19" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:16px;color:#6b7480">$\text{draw the situation first, then the sign}$</div></foreignObject>
   <path d="M4,51.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
@@ -39,7 +39,7 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="78" y="64" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{two charged bodies}$</div></foreignObject>
   <foreignObject x="78" y="89" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{force}$</div></foreignObject>
   <rect x="162" y="87" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="90" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_E = kQ_1Q_2/r^2$</div></foreignObject>
+  <foreignObject x="166" y="88.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_E = kQ_1Q_2/r^2$</div></foreignObject>
   <path d="M4,123.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,134)">
   <path d="M1,22 L63,22" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round"/>
@@ -60,7 +60,7 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="78" y="128" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a charge in an electric field}$</div></foreignObject>
   <foreignObject x="78" y="153" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{field strength}$</div></foreignObject>
   <rect x="78" y="178" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="181" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = F_E/Q$</div></foreignObject>
+  <foreignObject x="82" y="179.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = F_E/Q$</div></foreignObject>
   <path d="M4,207.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,218)">
   <path d="M4,14 H42 M4,50 H42" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -81,9 +81,9 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="78" y="212" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{uniform field between plates}$</div></foreignObject>
   <foreignObject x="78" y="237" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{voltage and distance}$</div></foreignObject>
   <rect x="78" y="262" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="265" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = Ed$</div></foreignObject>
+  <foreignObject x="82" y="263.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = Ed$</div></foreignObject>
   <path d="M4,291.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,313)">
+  <g transform="translate(4,315)">
   <path d="M13,6 V46 M51,6 V46" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M2,12 h6 M5,9 v6" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M2,26 h6 M5,23 v6" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -102,10 +102,10 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="78" y="296" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a charge accelerated}$</div></foreignObject>
   <foreignObject x="78" y="318" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{by a voltage}$</div></foreignObject>
   <foreignObject x="78" y="343" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work and energy}$</div></foreignObject>
-  <rect x="78" y="368" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="78" y="368" width="150" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="371" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$QU = \tfrac12 mv^2$</div></foreignObject>
-  <path d="M4,397.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,402)">
+  <path d="M4,401.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,406)">
   <path d="M20,24 H44 M20,40 H44" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M32,8 V24 M32,40 V56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="46" y="13" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$+Q$</div></foreignObject>
@@ -113,12 +113,12 @@ The electron's charge is negative, so the force points against the field, that i
   <path d="M13,24 V40 M10,24 h6 M10,40 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="0" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$U$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="410" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{charge of a capacitor}$</div></foreignObject>
-  <foreignObject x="78" y="435" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
-  <rect x="220" y="433" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="224" y="436" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = CU$</div></foreignObject>
-  <path d="M4,469.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,480)">
+  <foreignObject x="78" y="414" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{charge of a capacitor}$</div></foreignObject>
+  <foreignObject x="78" y="439" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
+  <rect x="220" y="437" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="224" y="438.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = CU$</div></foreignObject>
+  <path d="M4,473.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,484)">
   <rect x="6" y="23" width="38" height="22" fill="#dfe6d5"/>
   <rect x="6" y="17" width="38" height="6" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
   <rect x="6" y="45" width="38" height="6" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -127,26 +127,26 @@ The electron's charge is negative, so the force points against the field, that i
   <path d="M50,23 V45 M47,23 h6 M47,45 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="53.5" y="27" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$d$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="474" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{dimensions of a plate capacitor}$</div></foreignObject>
-  <foreignObject x="78" y="499" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
-  <rect x="78" y="524" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="527" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$C = \varepsilon_0\varepsilon_\text{r}A/d$</div></foreignObject>
-  <path d="M4,553.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,564)">
+  <foreignObject x="78" y="478" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{dimensions of a plate capacitor}$</div></foreignObject>
+  <foreignObject x="78" y="503" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
+  <rect x="78" y="528" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="529.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$C = \varepsilon_0\varepsilon_\text{r}A/d$</div></foreignObject>
+  <path d="M4,557.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,570)">
   <path d="M10,24 H34 M10,40 H34" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M22,8 V24 M22,40 V56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="-1" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$C$</div></foreignObject>
   <foreignObject x="35" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$U$</div></foreignObject>
-  <path d="M46,32 L63,32" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
+  <path d="M49,32 L63,32" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
   <path d="M56.9,28.6 L63,32 L56.9,35.4" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="49" y="12" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$E$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="558" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{energy of a capacitor}$</div></foreignObject>
-  <foreignObject x="78" y="583" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{stored energy}$</div></foreignObject>
-  <rect x="78" y="608" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="611" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \tfrac12 CU^2$</div></foreignObject>
-  <path d="M4,637.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,642)">
+  <foreignObject x="78" y="562" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{energy of a capacitor}$</div></foreignObject>
+  <foreignObject x="78" y="587" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{stored energy}$</div></foreignObject>
+  <rect x="78" y="612" width="120" height="28" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="615" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \tfrac12 CU^2$</div></foreignObject>
+  <path d="M4,645.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,650)">
   <path d="M8,24 V16 H14 M30,16 H38 M50,16 H56 V54 H8 V32" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M2,24 H14" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M4.5,32 H11.5" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -162,13 +162,13 @@ The electron's charge is negative, so the force points against the field, that i
   <path d="M58.6,41.2 L56,46 L53.4,41.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="58" y="30" width="8" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$I$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="650" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{an LED needs a series resistor}$</div></foreignObject>
-  <foreignObject x="78" y="675" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{loop}$</div></foreignObject>
-  <rect x="153" y="673" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="157" y="676" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
-  <path d="M4,709.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="78" y="658" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{an LED needs a series resistor}$</div></foreignObject>
+  <foreignObject x="78" y="683" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{loop}$</div></foreignObject>
+  <rect x="153" y="681" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="157" y="682.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
+  <path d="M4,717.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
-<svg data-fig="kartta-2" viewBox="0 0 702 390" role="img" aria-label="Recognition chart: how do I know which law to use? Draw the situation first and see which sign of the task fits. Beside each sign is a situation picture. Two charged bodies: the Coulomb force is the Coulomb constant times the product of the charges divided by the square of the distance. The picture shows two charges of the same sign, Q one and Q two, at a distance r, with the Coulomb forces pushing them apart. A charge in an electric field: field strength is force divided by charge. The picture shows a positive charge Q in an electric field E, with the force F pointing in the direction of the field. A uniform field between plates: voltage is field strength times distance. The picture shows two plates, the upper one positive, a uniform field E pointing down and the gap d between the plates. A charge accelerates through a voltage: the work of the field, the product of charge and voltage, equals the kinetic energy. The picture shows a positive charge leaving the positive plate towards the negative one at velocity v, with a voltage U between the plates. Charge of a capacitor: charge is capacitance times voltage. The picture shows a capacitor with the charges plus Q and minus Q on its plates and the voltage U across it. Dimensions of a plate capacitor: capacitance is the permittivity of vacuum times the relative permittivity times the area divided by the distance between the plates. The picture shows a plate capacitor with plate area A, gap d and a material of relative permittivity epsilon r between the plates. Energy of a capacitor: half of the product of capacitance and the square of voltage. The picture shows energy E released from a capacitor of capacitance C and voltage U. An LED needs a series resistor: Kirchhoff&#x27;s second law applies to the loop, the voltages add up to zero. The picture shows a cell, a series resistor R and an LED in series, current I, with light coming from the LED." class="fig-rows2" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta-2" viewBox="0 0 702 398" role="img" aria-label="Recognition chart: how do I know which law to use? Draw the situation first and see which sign of the task fits. Beside each sign is a situation picture. Two charged bodies: the Coulomb force is the Coulomb constant times the product of the charges divided by the square of the distance. The picture shows two charges of the same sign, Q one and Q two, at a distance r, with the Coulomb forces pushing them apart. A charge in an electric field: field strength is force divided by charge. The picture shows a positive charge Q in an electric field E, with the force F pointing in the direction of the field. A uniform field between plates: voltage is field strength times distance. The picture shows two plates, the upper one positive, a uniform field E pointing down and the gap d between the plates. A charge accelerates through a voltage: the work of the field, the product of charge and voltage, equals the kinetic energy. The picture shows a positive charge leaving the positive plate towards the negative one at velocity v, with a voltage U between the plates. Charge of a capacitor: charge is capacitance times voltage. The picture shows a capacitor with the charges plus Q and minus Q on its plates and the voltage U across it. Dimensions of a plate capacitor: capacitance is the permittivity of vacuum times the relative permittivity times the area divided by the distance between the plates. The picture shows a plate capacitor with plate area A, gap d and a material of relative permittivity epsilon r between the plates. Energy of a capacitor: half of the product of capacitance and the square of voltage. The picture shows energy E released from a capacitor of capacitance C and voltage U. An LED needs a series resistor: Kirchhoff&#x27;s second law applies to the loop, the voltages add up to zero. The picture shows a cell, a series resistor R and an LED in series, current I, with light coming from the LED." class="fig-rows2" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="202" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
   <foreignObject x="212" y="4.5" width="486" height="19" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:16px;color:#6b7480">$\text{draw the situation first, then the sign}$</div></foreignObject>
   <path d="M4,29.5 h694" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
@@ -191,7 +191,7 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="78" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{two charged bodies}$</div></foreignObject>
   <foreignObject x="78" y="73" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{force}$</div></foreignObject>
   <rect x="162" y="71" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="74" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_E = kQ_1Q_2/r^2$</div></foreignObject>
+  <foreignObject x="166" y="72.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_E = kQ_1Q_2/r^2$</div></foreignObject>
   <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,40)">
   <path d="M1,22 L63,22" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round"/>
@@ -212,9 +212,9 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a charge in an electric field}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{field strength}$</div></foreignObject>
   <rect x="436" y="84" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="87" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = F_E/Q$</div></foreignObject>
+  <foreignObject x="440" y="85.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = F_E/Q$</div></foreignObject>
   <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,135)">
+  <g transform="translate(4,137)">
   <path d="M4,14 H42 M4,50 H42" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M7,6 h6 M10,3 v6" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M20,6 h6 M23,3 v6" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -230,12 +230,12 @@ The electron's charge is negative, so the force points against the field, that i
   <path d="M49,14 V50 M46,14 h6 M46,50 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="54.5" y="25" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$d$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="129" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{uniform field between plates}$</div></foreignObject>
-  <foreignObject x="78" y="154" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{voltage and distance}$</div></foreignObject>
-  <rect x="78" y="179" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="182" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = Ed$</div></foreignObject>
-  <path d="M4,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,135)">
+  <foreignObject x="78" y="131" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{uniform field between plates}$</div></foreignObject>
+  <foreignObject x="78" y="156" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{voltage and distance}$</div></foreignObject>
+  <rect x="78" y="181" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="182.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = Ed$</div></foreignObject>
+  <path d="M4,223.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,137)">
   <path d="M13,6 V46 M51,6 V46" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M2,12 h6 M5,9 v6" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M2,26 h6 M5,23 v6" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -254,10 +254,10 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a charge accelerated}$</div></foreignObject>
   <foreignObject x="436" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{by a voltage}$</div></foreignObject>
   <foreignObject x="436" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work and energy}$</div></foreignObject>
-  <rect x="436" y="190" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="436" y="190" width="150" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="440" y="193" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$QU = \tfrac12 mv^2$</div></foreignObject>
-  <path d="M362,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,230)">
+  <path d="M362,223.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,234)">
   <path d="M20,24 H44 M20,40 H44" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M32,8 V24 M32,40 V56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="46" y="13" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$+Q$</div></foreignObject>
@@ -265,12 +265,12 @@ The electron's charge is negative, so the force points against the field, that i
   <path d="M13,24 V40 M10,24 h6 M10,40 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="0" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$U$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="238" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{charge of a capacitor}$</div></foreignObject>
-  <foreignObject x="78" y="263" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
-  <rect x="220" y="261" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="224" y="264" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = CU$</div></foreignObject>
-  <path d="M4,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,230)">
+  <foreignObject x="78" y="242" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{charge of a capacitor}$</div></foreignObject>
+  <foreignObject x="78" y="267" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
+  <rect x="220" y="265" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="224" y="266.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = CU$</div></foreignObject>
+  <path d="M4,307.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,234)">
   <rect x="6" y="23" width="38" height="22" fill="#dfe6d5"/>
   <rect x="6" y="17" width="38" height="6" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
   <rect x="6" y="45" width="38" height="6" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -279,26 +279,26 @@ The electron's charge is negative, so the force points against the field, that i
   <path d="M50,23 V45 M47,23 h6 M47,45 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="53.5" y="27" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$d$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{dimensions of a plate capacitor}$</div></foreignObject>
-  <foreignObject x="436" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
-  <rect x="436" y="274" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="277" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$C = \varepsilon_0\varepsilon_\text{r}A/d$</div></foreignObject>
-  <path d="M362,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,314)">
+  <foreignObject x="436" y="228" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{dimensions of a plate capacitor}$</div></foreignObject>
+  <foreignObject x="436" y="253" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
+  <rect x="436" y="278" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="279.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$C = \varepsilon_0\varepsilon_\text{r}A/d$</div></foreignObject>
+  <path d="M362,307.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,320)">
   <path d="M10,24 H34 M10,40 H34" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M22,8 V24 M22,40 V56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="-1" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$C$</div></foreignObject>
   <foreignObject x="35" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$U$</div></foreignObject>
-  <path d="M46,32 L63,32" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
+  <path d="M49,32 L63,32" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
   <path d="M56.9,28.6 L63,32 L56.9,35.4" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="49" y="12" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$E$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="308" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{energy of a capacitor}$</div></foreignObject>
-  <foreignObject x="78" y="333" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{stored energy}$</div></foreignObject>
-  <rect x="78" y="358" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="361" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \tfrac12 CU^2$</div></foreignObject>
-  <path d="M4,387.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,314)">
+  <foreignObject x="78" y="312" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{energy of a capacitor}$</div></foreignObject>
+  <foreignObject x="78" y="337" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{stored energy}$</div></foreignObject>
+  <rect x="78" y="362" width="120" height="28" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="365" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \tfrac12 CU^2$</div></foreignObject>
+  <path d="M4,395.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,320)">
   <path d="M8,24 V16 H14 M30,16 H38 M50,16 H56 V54 H8 V32" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M2,24 H14" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M4.5,32 H11.5" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -314,13 +314,13 @@ The electron's charge is negative, so the force points against the field, that i
   <path d="M58.6,41.2 L56,46 L53.4,41.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="58" y="30" width="8" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$I$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="322" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{an LED needs a series resistor}$</div></foreignObject>
-  <foreignObject x="436" y="347" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{loop}$</div></foreignObject>
-  <rect x="511" y="345" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="515" y="348" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
-  <path d="M362,387.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="436" y="328" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{an LED needs a series resistor}$</div></foreignObject>
+  <foreignObject x="436" y="353" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{loop}$</div></foreignObject>
+  <rect x="511" y="351" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="515" y="352.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
+  <path d="M362,395.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
-<svg data-fig="kartta-3" viewBox="0 0 1060 306" role="img" aria-label="Recognition chart: how do I know which law to use? Draw the situation first and see which sign of the task fits. Beside each sign is a situation picture. Two charged bodies: the Coulomb force is the Coulomb constant times the product of the charges divided by the square of the distance. The picture shows two charges of the same sign, Q one and Q two, at a distance r, with the Coulomb forces pushing them apart. A charge in an electric field: field strength is force divided by charge. The picture shows a positive charge Q in an electric field E, with the force F pointing in the direction of the field. A uniform field between plates: voltage is field strength times distance. The picture shows two plates, the upper one positive, a uniform field E pointing down and the gap d between the plates. A charge accelerates through a voltage: the work of the field, the product of charge and voltage, equals the kinetic energy. The picture shows a positive charge leaving the positive plate towards the negative one at velocity v, with a voltage U between the plates. Charge of a capacitor: charge is capacitance times voltage. The picture shows a capacitor with the charges plus Q and minus Q on its plates and the voltage U across it. Dimensions of a plate capacitor: capacitance is the permittivity of vacuum times the relative permittivity times the area divided by the distance between the plates. The picture shows a plate capacitor with plate area A, gap d and a material of relative permittivity epsilon r between the plates. Energy of a capacitor: half of the product of capacitance and the square of voltage. The picture shows energy E released from a capacitor of capacitance C and voltage U. An LED needs a series resistor: Kirchhoff&#x27;s second law applies to the loop, the voltages add up to zero. The picture shows a cell, a series resistor R and an LED in series, current I, with light coming from the LED." class="fig-rows3" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta-3" viewBox="0 0 1060 314" role="img" aria-label="Recognition chart: how do I know which law to use? Draw the situation first and see which sign of the task fits. Beside each sign is a situation picture. Two charged bodies: the Coulomb force is the Coulomb constant times the product of the charges divided by the square of the distance. The picture shows two charges of the same sign, Q one and Q two, at a distance r, with the Coulomb forces pushing them apart. A charge in an electric field: field strength is force divided by charge. The picture shows a positive charge Q in an electric field E, with the force F pointing in the direction of the field. A uniform field between plates: voltage is field strength times distance. The picture shows two plates, the upper one positive, a uniform field E pointing down and the gap d between the plates. A charge accelerates through a voltage: the work of the field, the product of charge and voltage, equals the kinetic energy. The picture shows a positive charge leaving the positive plate towards the negative one at velocity v, with a voltage U between the plates. Charge of a capacitor: charge is capacitance times voltage. The picture shows a capacitor with the charges plus Q and minus Q on its plates and the voltage U across it. Dimensions of a plate capacitor: capacitance is the permittivity of vacuum times the relative permittivity times the area divided by the distance between the plates. The picture shows a plate capacitor with plate area A, gap d and a material of relative permittivity epsilon r between the plates. Energy of a capacitor: half of the product of capacitance and the square of voltage. The picture shows energy E released from a capacitor of capacitance C and voltage U. An LED needs a series resistor: Kirchhoff&#x27;s second law applies to the loop, the voltages add up to zero. The picture shows a cell, a series resistor R and an LED in series, current I, with light coming from the LED." class="fig-rows3" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="202" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the law?}$</div></foreignObject>
   <foreignObject x="212" y="4.5" width="844" height="19" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:16px;color:#6b7480">$\text{draw the situation first, then the sign}$</div></foreignObject>
   <path d="M4,29.5 h1052" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
@@ -343,7 +343,7 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="78" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{two charged bodies}$</div></foreignObject>
   <foreignObject x="78" y="73" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{force}$</div></foreignObject>
   <rect x="162" y="71" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="74" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_E = kQ_1Q_2/r^2$</div></foreignObject>
+  <foreignObject x="166" y="72.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_E = kQ_1Q_2/r^2$</div></foreignObject>
   <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,40)">
   <path d="M1,22 L63,22" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round"/>
@@ -364,7 +364,7 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a charge in an electric field}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{field strength}$</div></foreignObject>
   <rect x="436" y="84" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="87" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = F_E/Q$</div></foreignObject>
+  <foreignObject x="440" y="85.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = F_E/Q$</div></foreignObject>
   <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,40)">
   <path d="M4,14 H42 M4,50 H42" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -385,9 +385,9 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="794" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{uniform field between plates}$</div></foreignObject>
   <foreignObject x="794" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{voltage and distance}$</div></foreignObject>
   <rect x="794" y="84" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="87" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = Ed$</div></foreignObject>
+  <foreignObject x="798" y="85.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = Ed$</div></foreignObject>
   <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,135)">
+  <g transform="translate(4,137)">
   <path d="M13,6 V46 M51,6 V46" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M2,12 h6 M5,9 v6" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M2,26 h6 M5,23 v6" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -406,10 +406,10 @@ The electron's charge is negative, so the force points against the field, that i
   <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a charge accelerated}$</div></foreignObject>
   <foreignObject x="78" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{by a voltage}$</div></foreignObject>
   <foreignObject x="78" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{work and energy}$</div></foreignObject>
-  <rect x="78" y="190" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="78" y="190" width="150" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="193" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$QU = \tfrac12 mv^2$</div></foreignObject>
-  <path d="M4,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,135)">
+  <path d="M4,223.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,137)">
   <path d="M20,24 H44 M20,40 H44" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M32,8 V24 M32,40 V56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="46" y="13" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$+Q$</div></foreignObject>
@@ -417,12 +417,12 @@ The electron's charge is negative, so the force points against the field, that i
   <path d="M13,24 V40 M10,24 h6 M10,40 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="0" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$U$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="143" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{charge of a capacitor}$</div></foreignObject>
-  <foreignObject x="436" y="168" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
-  <rect x="578" y="166" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="582" y="169" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = CU$</div></foreignObject>
-  <path d="M362,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(720,135)">
+  <foreignObject x="436" y="145" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{charge of a capacitor}$</div></foreignObject>
+  <foreignObject x="436" y="170" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
+  <rect x="578" y="168" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="582" y="169.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = CU$</div></foreignObject>
+  <path d="M362,223.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,137)">
   <rect x="6" y="23" width="38" height="22" fill="#dfe6d5"/>
   <rect x="6" y="17" width="38" height="6" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
   <rect x="6" y="45" width="38" height="6" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -431,26 +431,26 @@ The electron's charge is negative, so the force points against the field, that i
   <path d="M50,23 V45 M47,23 h6 M47,45 h6" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="53.5" y="27" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$d$</div></foreignObject>
   </g>
-  <foreignObject x="794" y="129" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{dimensions of a plate capacitor}$</div></foreignObject>
-  <foreignObject x="794" y="154" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
-  <rect x="794" y="179" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="182" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$C = \varepsilon_0\varepsilon_\text{r}A/d$</div></foreignObject>
-  <path d="M720,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,230)">
+  <foreignObject x="794" y="131" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{dimensions of a plate capacitor}$</div></foreignObject>
+  <foreignObject x="794" y="156" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{capacitance}$</div></foreignObject>
+  <rect x="794" y="181" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="182.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$C = \varepsilon_0\varepsilon_\text{r}A/d$</div></foreignObject>
+  <path d="M720,223.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,236)">
   <path d="M10,24 H34 M10,40 H34" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M22,8 V24 M22,40 V56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="-1" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$C$</div></foreignObject>
   <foreignObject x="35" y="25" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$U$</div></foreignObject>
-  <path d="M46,32 L63,32" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
+  <path d="M49,32 L63,32" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round"/>
   <path d="M56.9,28.6 L63,32 L56.9,35.4" fill="none" stroke="#d76a10" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="49" y="12" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$E$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{energy of a capacitor}$</div></foreignObject>
-  <foreignObject x="78" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{stored energy}$</div></foreignObject>
-  <rect x="78" y="274" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="277" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \tfrac12 CU^2$</div></foreignObject>
-  <path d="M4,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,230)">
+  <foreignObject x="78" y="228" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{energy of a capacitor}$</div></foreignObject>
+  <foreignObject x="78" y="253" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{stored energy}$</div></foreignObject>
+  <rect x="78" y="278" width="120" height="28" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="281" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \tfrac12 CU^2$</div></foreignObject>
+  <path d="M4,311.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,236)">
   <path d="M8,24 V16 H14 M30,16 H38 M50,16 H56 V54 H8 V32" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M2,24 H14" fill="none" stroke="#1a4b2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M4.5,32 H11.5" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -466,11 +466,11 @@ The electron's charge is negative, so the force points against the field, that i
   <path d="M58.6,41.2 L56,46 L53.4,41.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="58" y="30" width="8" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$I$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="238" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{an LED needs a series resistor}$</div></foreignObject>
-  <foreignObject x="436" y="263" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{loop}$</div></foreignObject>
-  <rect x="511" y="261" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="515" y="264" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
-  <path d="M362,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="436" y="244" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{an LED needs a series resistor}$</div></foreignObject>
+  <foreignObject x="436" y="269" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{loop}$</div></foreignObject>
+  <rect x="511" y="267" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="515" y="268.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
+  <path d="M362,311.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 
 The spark of the opening is solved with these laws. When you walk on a woollen rug, charge builds up on your body, and because of induction a charge of opposite sign moves to the nearby surface of the metal plate of the handle. The spark jumps when the field in the air gap exceeds the dielectric strength of air, about $3\,\text{MV/m}$. A spark of about $3\,\text{mm}$ therefore tells of a voltage of about $9\,\text{kV}$.

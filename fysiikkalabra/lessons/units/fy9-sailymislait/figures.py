@@ -123,7 +123,7 @@ def _sl_tyo(f):
     iline(f, "M3,44 H61")
     f.rect(14, 28, 16, 16, L, G, 1.5, 1.5)
     iarr(f, 30, 34, 48, 34); it(f, 40, 23, r"\overline{F}", "middle", 11, 12)
-    iarr(f, 14, 39, 3, 39); it(f, 6, 29, r"\overline{F}_{\mu}", "middle", 11, 14)
+    iarr(f, 14, 39, 3, 39); it(f, 5.5, 28, r"\overline{F}_{\mu}", "middle", 11, 14)
     iline(f, "M14,58 H56 M14,54 v8 M56,54 v8", G, 1.2); it(f, 37, 51, r"s", "middle", 11, 8)
 
 
@@ -186,7 +186,7 @@ def kartta(cols=1):
         (r"\text{voima vaikuttaa tietyn ajan}", r"\to\ \text{impulssi}", r"\overline{I} = \Delta\overline{p}", 116, _sl_impulssi),
         (r"\text{teho tai hyötysuhde kysytään}", r"\to\ \text{hyötysuhde}", r"\eta = P_\text{a}/P_\text{o}", 124, _sl_hyoty),
     ]
-    return K.rivit("fy9sl-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{ensin tunnusmerkki, sitten laki}", rows, cols)
+    return K.rivit("fy9sl-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{ensin tunnusmerkki, sitten laki}", rows, cols, mid=True)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso ensin tehtävän tunnusmerkki. Jokaisen tunnusmerkin alla on tilannekuva. '

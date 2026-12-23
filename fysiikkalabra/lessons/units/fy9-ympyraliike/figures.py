@@ -154,7 +154,7 @@ def _yl_voima(f):
     iarr(f, 22, 30, 38, 30, O); it(f, 30, 41, r"\overline{T}", "middle", 11, 12)
     iarr(f, 18, 25, 18, 7, Q); it(f, 9, 12, r"\overline{v}", "middle", 11, 14)
     f.circle(18, 30, 3.8, L, G, 1.5)
-    it(f, 44, 21, r"\Sigma\overline{F}", "middle", 11, 18)
+    it(f, 43, 17.5, r"\Sigma\overline{F}", "middle", 11, 18)
 
 
 def _yl_kaarre(f):
@@ -207,7 +207,7 @@ def kartta(cols=1):
         (r"\text{putoamiskiihtyvyys kysytään}", r"\to\ \text{paino on gravitaatiota}", r"mg = \gamma Mm/r^2", 170, _yl_paino),
         (r"\text{satelliitti kiertää}", r"\to\ \text{gravitaatio kaartaa}", r"\gamma Mm/r^2 = mv^2/r", 200, _yl_satelliitti),
     ]
-    return K.rivit("fy9yl-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{voimakuvio ensin, sitten tunnusmerkki}", rows, cols)
+    return K.rivit("fy9yl-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{voimakuvio ensin, sitten tunnusmerkki}", rows, cols, mid=True)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä ensin voimakuvio ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. '

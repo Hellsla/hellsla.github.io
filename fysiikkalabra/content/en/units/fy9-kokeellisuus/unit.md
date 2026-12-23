@@ -160,7 +160,7 @@ Why is only one variable changed at a time in an experiment?
 If two variables changed at the same time, the cause of the change in the result could not be inferred: either one could have caused it.
 ```
 
-<svg data-fig="kartta" viewBox="0 0 344 618" role="img" aria-label="Recognition chart: which method fits the question of an experimental task? Under each sign is a picture. There are many measurement results: the best estimate is the mean, the sum of the results divided by their number. The picture shows the results on a number line with the mean as a dashed line. How much does the result vary: half the range, the greatest minus the smallest result divided by two. The picture marks the span between the smallest and the greatest result as two delta x. Give the final result: the mean plus or minus the error estimate. The picture shows the span of the error estimate around the mean. Is the uncertainty small: the relative uncertainty is the error estimate divided by the mean. The picture shows a bar for the mean with the span of the error estimate delta x at its end. The quantities depend linearly: fit a line y is k x plus b. The picture shows measurement points near a straight line. A result from the slope: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows the slope triangle of the line with sides delta x and delta y. The model goes through the origin but the line does not: the constant b is not zero, which points to a systematic error. The picture shows a line crossing the y axis at b and a dashed line through the origin below it." class="fig-rows1" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta" viewBox="0 0 344 622" role="img" aria-label="Recognition chart: which method fits the question of an experimental task? Under each sign is a picture. There are many measurement results: the best estimate is the mean, the sum of the results divided by their number. The picture shows the results on a number line with the mean as a dashed line. How much does the result vary: half the range, the greatest minus the smallest result divided by two. The picture marks the span between the smallest and the greatest result as two delta x. Give the final result: the mean plus or minus the error estimate. The picture shows the span of the error estimate around the mean. Is the uncertainty small: the relative uncertainty is the error estimate divided by the mean. The picture shows a bar for the mean with the span of the error estimate delta x at its end. The quantities depend linearly: fit a line y is k x plus b. The picture shows measurement points near a straight line. A result from the slope: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows the slope triangle of the line with sides delta x and delta y. The model goes through the origin but the line does not: the constant b is not zero, which points to a systematic error. The picture shows a line crossing the y axis at b and a dashed line through the origin below it." class="fig-rows1" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="336" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the method?}$</div></foreignObject>
   <foreignObject x="4" y="27" width="336" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{the task asks, the method answers}$</div></foreignObject>
   <path d="M4,51.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
@@ -179,9 +179,9 @@ If two variables changed at the same time, the cause of the change in the result
   <foreignObject x="78" y="56" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{there are many results}$</div></foreignObject>
   <foreignObject x="78" y="81" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{best estimate}$</div></foreignObject>
   <rect x="78" y="106" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="109" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} = ∑ x_i / n$</div></foreignObject>
+  <foreignObject x="82" y="107.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} = ∑ x_i / n$</div></foreignObject>
   <path d="M4,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,146)">
+  <g transform="translate(4,148)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -196,33 +196,33 @@ If two variables changed at the same time, the cause of the change in the result
   </g>
   <foreignObject x="78" y="140" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how much does the result vary?}$</div></foreignObject>
   <foreignObject x="78" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{half the range}$</div></foreignObject>
-  <rect x="78" y="190" width="160" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="78" y="190" width="160" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="193" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{x_\text{max} - x_\text{min}}{2}$</div></foreignObject>
-  <path d="M4,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,230)">
+  <path d="M4,223.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,234)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="31" cy="38" r="4" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
   <path d="M14,38 H50 M14,32 v12 M50,32 v12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="4" y="13" width="56" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x} \pm \Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="224" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state the final result}$</div></foreignObject>
-  <foreignObject x="78" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{with the error estimate}$</div></foreignObject>
-  <rect x="78" y="274" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="277" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
-  <path d="M4,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,314)">
+  <foreignObject x="78" y="228" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state the final result}$</div></foreignObject>
+  <foreignObject x="78" y="253" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{with the error estimate}$</div></foreignObject>
+  <rect x="78" y="278" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="279.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
+  <path d="M4,307.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,318)">
   <rect x="6" y="32" width="40" height="14" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <foreignObject x="19" y="32" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="308" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{is the uncertainty small?}$</div></foreignObject>
-  <foreignObject x="78" y="333" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{relative uncertainty}$</div></foreignObject>
-  <rect x="78" y="358" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="361" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x / \bar{x}$</div></foreignObject>
-  <path d="M4,387.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,392)">
+  <foreignObject x="78" y="312" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{is the uncertainty small?}$</div></foreignObject>
+  <foreignObject x="78" y="337" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{relative uncertainty}$</div></foreignObject>
+  <rect x="78" y="362" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="363.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x / \bar{x}$</div></foreignObject>
+  <path d="M4,391.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,396)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -238,12 +238,12 @@ If two variables changed at the same time, the cause of the change in the result
   <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="78" y="400" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the quantities depend linearly}$</div></foreignObject>
-  <foreignObject x="78" y="425" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fit a line}$</div></foreignObject>
-  <rect x="191" y="423" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="426" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
-  <path d="M4,459.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,470)">
+  <foreignObject x="78" y="404" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the quantities depend linearly}$</div></foreignObject>
+  <foreignObject x="78" y="429" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fit a line}$</div></foreignObject>
+  <rect x="191" y="427" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="195" y="428.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
+  <path d="M4,463.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,474)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -259,12 +259,12 @@ If two variables changed at the same time, the cause of the change in the result
   <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="464" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{result from the slope}$</div></foreignObject>
-  <foreignObject x="78" y="489" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{far-apart points}$</div></foreignObject>
-  <rect x="78" y="514" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="517" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y / \Delta x$</div></foreignObject>
-  <path d="M4,543.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,548)">
+  <foreignObject x="78" y="468" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{result from the slope}$</div></foreignObject>
+  <foreignObject x="78" y="493" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{far-apart points}$</div></foreignObject>
+  <rect x="78" y="518" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="519.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y / \Delta x$</div></foreignObject>
+  <path d="M4,547.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,552)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -281,17 +281,17 @@ If two variables changed at the same time, the cause of the change in the result
   <circle cx="9" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
   <foreignObject x="-1" y="24.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$b$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="556" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{model through origin, line not}$</div></foreignObject>
-  <foreignObject x="78" y="581" width="172" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{systematic error}$</div></foreignObject>
-  <rect x="258" y="579" width="80" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="262" y="582" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$b \neq 0$</div></foreignObject>
-  <path d="M4,615.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="78" y="560" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{model through origin, line not}$</div></foreignObject>
+  <foreignObject x="78" y="585" width="172" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{systematic error}$</div></foreignObject>
+  <rect x="258" y="583" width="80" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="262" y="584.5" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$b \neq 0$</div></foreignObject>
+  <path d="M4,619.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
-<svg data-fig="kartta-2" viewBox="0 0 702 356" role="img" aria-label="Recognition chart: which method fits the question of an experimental task? Under each sign is a picture. There are many measurement results: the best estimate is the mean, the sum of the results divided by their number. The picture shows the results on a number line with the mean as a dashed line. How much does the result vary: half the range, the greatest minus the smallest result divided by two. The picture marks the span between the smallest and the greatest result as two delta x. Give the final result: the mean plus or minus the error estimate. The picture shows the span of the error estimate around the mean. Is the uncertainty small: the relative uncertainty is the error estimate divided by the mean. The picture shows a bar for the mean with the span of the error estimate delta x at its end. The quantities depend linearly: fit a line y is k x plus b. The picture shows measurement points near a straight line. A result from the slope: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows the slope triangle of the line with sides delta x and delta y. The model goes through the origin but the line does not: the constant b is not zero, which points to a systematic error. The picture shows a line crossing the y axis at b and a dashed line through the origin below it." class="fig-rows2" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta-2" viewBox="0 0 702 360" role="img" aria-label="Recognition chart: which method fits the question of an experimental task? Under each sign is a picture. There are many measurement results: the best estimate is the mean, the sum of the results divided by their number. The picture shows the results on a number line with the mean as a dashed line. How much does the result vary: half the range, the greatest minus the smallest result divided by two. The picture marks the span between the smallest and the greatest result as two delta x. Give the final result: the mean plus or minus the error estimate. The picture shows the span of the error estimate around the mean. Is the uncertainty small: the relative uncertainty is the error estimate divided by the mean. The picture shows a bar for the mean with the span of the error estimate delta x at its end. The quantities depend linearly: fit a line y is k x plus b. The picture shows measurement points near a straight line. A result from the slope: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows the slope triangle of the line with sides delta x and delta y. The model goes through the origin but the line does not: the constant b is not zero, which points to a systematic error. The picture shows a line crossing the y axis at b and a dashed line through the origin below it." class="fig-rows2" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="240" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the method?}$</div></foreignObject>
   <foreignObject x="244" y="4" width="454" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{the task asks, the method answers}$</div></foreignObject>
   <path d="M4,29.5 h694" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,40)">
+  <g transform="translate(4,42)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -303,12 +303,12 @@ If two variables changed at the same time, the cause of the change in the result
   <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
   <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="34" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{there are many results}$</div></foreignObject>
-  <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{best estimate}$</div></foreignObject>
-  <rect x="78" y="84" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="87" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} = ∑ x_i / n$</div></foreignObject>
-  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,40)">
+  <foreignObject x="78" y="36" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{there are many results}$</div></foreignObject>
+  <foreignObject x="78" y="61" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{best estimate}$</div></foreignObject>
+  <rect x="78" y="86" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="87.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} = ∑ x_i / n$</div></foreignObject>
+  <path d="M4,117.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,42)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -323,33 +323,33 @@ If two variables changed at the same time, the cause of the change in the result
   </g>
   <foreignObject x="436" y="34" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how much does the result vary?}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{half the range}$</div></foreignObject>
-  <rect x="436" y="84" width="160" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="436" y="84" width="160" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="440" y="87" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{x_\text{max} - x_\text{min}}{2}$</div></foreignObject>
-  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,124)">
+  <path d="M362,117.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,128)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="31" cy="38" r="4" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
   <path d="M14,38 H50 M14,32 v12 M50,32 v12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="4" y="13" width="56" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x} \pm \Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="118" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state the final result}$</div></foreignObject>
-  <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{with the error estimate}$</div></foreignObject>
-  <rect x="78" y="168" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="171" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
-  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,124)">
+  <foreignObject x="78" y="122" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state the final result}$</div></foreignObject>
+  <foreignObject x="78" y="147" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{with the error estimate}$</div></foreignObject>
+  <rect x="78" y="172" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="173.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
+  <path d="M4,201.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,128)">
   <rect x="6" y="32" width="40" height="14" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <foreignObject x="19" y="32" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="118" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{is the uncertainty small?}$</div></foreignObject>
-  <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{relative uncertainty}$</div></foreignObject>
-  <rect x="436" y="168" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="171" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x / \bar{x}$</div></foreignObject>
-  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,208)">
+  <foreignObject x="436" y="122" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{is the uncertainty small?}$</div></foreignObject>
+  <foreignObject x="436" y="147" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{relative uncertainty}$</div></foreignObject>
+  <rect x="436" y="172" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="173.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x / \bar{x}$</div></foreignObject>
+  <path d="M362,201.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,212)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -365,12 +365,12 @@ If two variables changed at the same time, the cause of the change in the result
   <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="78" y="216" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the quantities depend linearly}$</div></foreignObject>
-  <foreignObject x="78" y="241" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fit a line}$</div></foreignObject>
-  <rect x="191" y="239" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="242" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
-  <path d="M4,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,208)">
+  <foreignObject x="78" y="220" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the quantities depend linearly}$</div></foreignObject>
+  <foreignObject x="78" y="245" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fit a line}$</div></foreignObject>
+  <rect x="191" y="243" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="195" y="244.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
+  <path d="M4,285.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,212)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -386,12 +386,12 @@ If two variables changed at the same time, the cause of the change in the result
   <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="202" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{result from the slope}$</div></foreignObject>
-  <foreignObject x="436" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{far-apart points}$</div></foreignObject>
-  <rect x="436" y="252" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="255" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y / \Delta x$</div></foreignObject>
-  <path d="M362,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,286)">
+  <foreignObject x="436" y="206" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{result from the slope}$</div></foreignObject>
+  <foreignObject x="436" y="231" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{far-apart points}$</div></foreignObject>
+  <rect x="436" y="256" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="257.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y / \Delta x$</div></foreignObject>
+  <path d="M362,285.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,290)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -408,17 +408,17 @@ If two variables changed at the same time, the cause of the change in the result
   <circle cx="9" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
   <foreignObject x="-1" y="24.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$b$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="294" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{model through origin, line not}$</div></foreignObject>
-  <foreignObject x="78" y="319" width="172" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{systematic error}$</div></foreignObject>
-  <rect x="258" y="317" width="80" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="262" y="320" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$b \neq 0$</div></foreignObject>
-  <path d="M4,353.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="78" y="298" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{model through origin, line not}$</div></foreignObject>
+  <foreignObject x="78" y="323" width="172" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{systematic error}$</div></foreignObject>
+  <rect x="258" y="321" width="80" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="262" y="322.5" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$b \neq 0$</div></foreignObject>
+  <path d="M4,357.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
-<svg data-fig="kartta-3" viewBox="0 0 1060 272" role="img" aria-label="Recognition chart: which method fits the question of an experimental task? Under each sign is a picture. There are many measurement results: the best estimate is the mean, the sum of the results divided by their number. The picture shows the results on a number line with the mean as a dashed line. How much does the result vary: half the range, the greatest minus the smallest result divided by two. The picture marks the span between the smallest and the greatest result as two delta x. Give the final result: the mean plus or minus the error estimate. The picture shows the span of the error estimate around the mean. Is the uncertainty small: the relative uncertainty is the error estimate divided by the mean. The picture shows a bar for the mean with the span of the error estimate delta x at its end. The quantities depend linearly: fit a line y is k x plus b. The picture shows measurement points near a straight line. A result from the slope: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows the slope triangle of the line with sides delta x and delta y. The model goes through the origin but the line does not: the constant b is not zero, which points to a systematic error. The picture shows a line crossing the y axis at b and a dashed line through the origin below it." class="fig-rows3" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta-3" viewBox="0 0 1060 276" role="img" aria-label="Recognition chart: which method fits the question of an experimental task? Under each sign is a picture. There are many measurement results: the best estimate is the mean, the sum of the results divided by their number. The picture shows the results on a number line with the mean as a dashed line. How much does the result vary: half the range, the greatest minus the smallest result divided by two. The picture marks the span between the smallest and the greatest result as two delta x. Give the final result: the mean plus or minus the error estimate. The picture shows the span of the error estimate around the mean. Is the uncertainty small: the relative uncertainty is the error estimate divided by the mean. The picture shows a bar for the mean with the span of the error estimate delta x at its end. The quantities depend linearly: fit a line y is k x plus b. The picture shows measurement points near a straight line. A result from the slope: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows the slope triangle of the line with sides delta x and delta y. The model goes through the origin but the line does not: the constant b is not zero, which points to a systematic error. The picture shows a line crossing the y axis at b and a dashed line through the origin below it." class="fig-rows3" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="240" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{how do I tell the method?}$</div></foreignObject>
   <foreignObject x="244" y="4" width="812" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{the task asks, the method answers}$</div></foreignObject>
   <path d="M4,29.5 h1052" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,40)">
+  <g transform="translate(4,42)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -430,12 +430,12 @@ If two variables changed at the same time, the cause of the change in the result
   <path d="M30.7,16 V50" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
   <foreignObject x="24" y="1" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="34" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{there are many results}$</div></foreignObject>
-  <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{best estimate}$</div></foreignObject>
-  <rect x="78" y="84" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="87" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} = ∑ x_i / n$</div></foreignObject>
-  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,40)">
+  <foreignObject x="78" y="36" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{there are many results}$</div></foreignObject>
+  <foreignObject x="78" y="61" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{best estimate}$</div></foreignObject>
+  <rect x="78" y="86" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="87.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} = ∑ x_i / n$</div></foreignObject>
+  <path d="M4,117.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,42)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="12" cy="38" r="3.2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -450,33 +450,33 @@ If two variables changed at the same time, the cause of the change in the result
   </g>
   <foreignObject x="436" y="34" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how much does the result vary?}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{half the range}$</div></foreignObject>
-  <rect x="436" y="84" width="160" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="436" y="84" width="160" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="440" y="87" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{x_\text{max} - x_\text{min}}{2}$</div></foreignObject>
-  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(720,40)">
+  <path d="M362,117.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,42)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M56.1,43.8 L60,46 L56.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="31" cy="38" r="4" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.5"/>
   <path d="M14,38 H50 M14,32 v12 M50,32 v12" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="4" y="13" width="56" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x} \pm \Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="794" y="34" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state the final result}$</div></foreignObject>
-  <foreignObject x="794" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{with the error estimate}$</div></foreignObject>
-  <rect x="794" y="84" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="87" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
-  <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,124)">
+  <foreignObject x="794" y="36" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state the final result}$</div></foreignObject>
+  <foreignObject x="794" y="61" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{with the error estimate}$</div></foreignObject>
+  <rect x="794" y="86" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="87.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
+  <path d="M720,117.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,128)">
   <rect x="6" y="32" width="40" height="14" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
   <foreignObject x="19" y="32" width="14" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\bar{x}$</div></foreignObject>
   <path d="M38,20 H54 M38,15 v10 M54,15 v10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="36" y="0" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="118" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{is the uncertainty small?}$</div></foreignObject>
-  <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{relative uncertainty}$</div></foreignObject>
-  <rect x="78" y="168" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="171" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x / \bar{x}$</div></foreignObject>
-  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,124)">
+  <foreignObject x="78" y="122" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{is the uncertainty small?}$</div></foreignObject>
+  <foreignObject x="78" y="147" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{relative uncertainty}$</div></foreignObject>
+  <rect x="78" y="172" width="150" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="173.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x / \bar{x}$</div></foreignObject>
+  <path d="M4,201.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,128)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -492,12 +492,12 @@ If two variables changed at the same time, the cause of the change in the result
   <circle cx="49" cy="21" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   <circle cx="56" cy="14" r="2.8" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
   </g>
-  <foreignObject x="436" y="132" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the quantities depend linearly}$</div></foreignObject>
-  <foreignObject x="436" y="157" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fit a line}$</div></foreignObject>
-  <rect x="549" y="155" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="553" y="158" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
-  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(720,124)">
+  <foreignObject x="436" y="136" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the quantities depend linearly}$</div></foreignObject>
+  <foreignObject x="436" y="161" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fit a line}$</div></foreignObject>
+  <rect x="549" y="159" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="553" y="160.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
+  <path d="M362,201.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,128)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -513,12 +513,12 @@ If two variables changed at the same time, the cause of the change in the result
   <foreignObject x="28" y="40.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   <foreignObject x="50" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1a4b2e">$\Delta y$</div></foreignObject>
   </g>
-  <foreignObject x="794" y="118" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{result from the slope}$</div></foreignObject>
-  <foreignObject x="794" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{far-apart points}$</div></foreignObject>
-  <rect x="794" y="168" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="171" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y / \Delta x$</div></foreignObject>
-  <path d="M720,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,202)">
+  <foreignObject x="794" y="122" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{result from the slope}$</div></foreignObject>
+  <foreignObject x="794" y="147" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{far-apart points}$</div></foreignObject>
+  <rect x="794" y="172" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="173.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y / \Delta x$</div></foreignObject>
+  <path d="M720,201.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,206)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -535,11 +535,11 @@ If two variables changed at the same time, the cause of the change in the result
   <circle cx="9" cy="38" r="3.2" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.3"/>
   <foreignObject x="-1" y="24.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$b$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="210" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{model through origin, line not}$</div></foreignObject>
-  <foreignObject x="78" y="235" width="172" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{systematic error}$</div></foreignObject>
-  <rect x="258" y="233" width="80" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="262" y="236" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$b \neq 0$</div></foreignObject>
-  <path d="M4,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="78" y="214" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{model through origin, line not}$</div></foreignObject>
+  <foreignObject x="78" y="239" width="172" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{systematic error}$</div></foreignObject>
+  <rect x="258" y="237" width="80" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="262" y="238.5" width="72" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$b \neq 0$</div></foreignObject>
+  <path d="M4,273.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 
 ### Error, uncertainty and resolution

@@ -138,7 +138,7 @@ def _mo_kvanttihyppy(f):
 def _mo_hajoaminen(f):
     pts = [f"{13 + 44 * i / 40:.1f},{52 - 38 * math.exp(-3 * i / 40):.1f}" for i in range(41)]
     iaxes(f, r"t", None, 13, 52, 62, 4)
-    it(f, 24, 6, r"N", "middle", 12, 11); it(f, 5, 15, r"N_0", "middle", 12, 16)
+    it(f, 24, 6, r"N", "middle", 12, 11); it(f, 4.5, 15, r"N_0", "middle", 12, 16)
     iline(f, "M" + " L".join(pts), O, 2)
 
 
@@ -198,7 +198,7 @@ def kartta(cols=1):
         (r"\text{etäisyys lähteestä muuttuu}", r"\to\ \text{pistemäinen lähde}", r"\dot{H} \propto 1/r^2", 120, _mo_pistemainen),
         (r"\text{säteily läpäisee aineen}", r"\to\ \text{heikeneminen}", r"I = I_0 e^{-\mu x}", 140, _mo_heikeneminen),
     ]
-    return K.rivit("fy9mo-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{mikä suure annetaan? sitten tunnusmerkki}", rows, cols)
+    return K.rivit("fy9mo-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{mikä suure annetaan? sitten tunnusmerkki}", rows, cols, mid=True)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso ensin, mikä suure tehtävässä annetaan, ja sitten, mikä tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on kuva. '

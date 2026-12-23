@@ -41,7 +41,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="64" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a particle moves in a field}$</div></foreignObject>
   <foreignObject x="78" y="89" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{force}$</div></foreignObject>
   <rect x="162" y="87" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="90" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = QvB_\perp$</div></foreignObject>
+  <foreignObject x="166" y="88.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = QvB_\perp$</div></foreignObject>
   <path d="M4,123.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,131)">
   <path d="M2.5,4.5 l5,5 M2.5,9.5 l5,-5" fill="none" stroke="#7d9a86" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -64,7 +64,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="150" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{wire in a field}$</div></foreignObject>
   <foreignObject x="78" y="175" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{force}$</div></foreignObject>
   <rect x="162" y="173" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="176" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = I\ell B_\perp$</div></foreignObject>
+  <foreignObject x="166" y="174.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = I\ell B_\perp$</div></foreignObject>
   <path d="M4,201.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,212)">
   <path d="M1.5,2.5 l5,5 M1.5,7.5 l5,-5" fill="none" stroke="#7d9a86" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -87,7 +87,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="206" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a particle moves in a circle}$</div></foreignObject>
   <foreignObject x="78" y="231" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{centripetal force}$</div></foreignObject>
   <rect x="78" y="256" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="259" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$r = mv/(QB)$</div></foreignObject>
+  <foreignObject x="82" y="257.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$r = mv/(QB)$</div></foreignObject>
   <path d="M4,285.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,296)">
   <rect x="2" y="24" width="14" height="16" rx="1" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -109,7 +109,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="290" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the magnetic flux changes}$</div></foreignObject>
   <foreignObject x="78" y="315" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{induction}$</div></foreignObject>
   <rect x="78" y="340" width="170" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="343" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$e = -N\Delta\Phi/\Delta t$</div></foreignObject>
+  <foreignObject x="82" y="341.5" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$e = -N\Delta\Phi/\Delta t$</div></foreignObject>
   <path d="M4,369.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,380)">
   <path d="M18,10 H46 V46 H18 Z" fill="none" stroke="#7d9a86" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -127,7 +127,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="374" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{transformer}$</div></foreignObject>
   <foreignObject x="78" y="399" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{turns and voltage}$</div></foreignObject>
   <rect x="78" y="424" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="427" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N_1/N_2 = U_1/U_2$</div></foreignObject>
+  <foreignObject x="82" y="425.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N_1/N_2 = U_1/U_2$</div></foreignObject>
   <path d="M4,453.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,464)">
   <path d="M3.5,4.5 l5,5 M3.5,9.5 l5,-5" fill="none" stroke="#7d9a86" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -147,7 +147,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="458" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a generator rotates}$</div></foreignObject>
   <foreignObject x="78" y="483" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{peak voltage}$</div></foreignObject>
   <rect x="78" y="508" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="511" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$u_0 = NAB\,2\pi f$</div></foreignObject>
+  <foreignObject x="82" y="509.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$u_0 = NAB\,2\pi f$</div></foreignObject>
   <path d="M4,537.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,542)">
   <rect x="1" y="32" width="62" height="30" fill="#dfe6d5"/>
@@ -155,17 +155,17 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <path d="M32,6 V60" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
   <path d="M8,8 L32,32" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M30.5,26.7 L32,32 L26.7,30.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M32,32 L45,58" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M45.3,52.3 L45,58 L40.6,54.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32,32 L47.5,56.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M47.0,51.1 L47.5,56.5 L42.6,53.9" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="20" y="6" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\alpha$</div></foreignObject>
-  <foreignObject x="32" y="49" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\beta$</div></foreignObject>
+  <foreignObject x="34" y="48" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\beta$</div></foreignObject>
   <foreignObject x="47" y="5" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_1$</div></foreignObject>
   <foreignObject x="47" y="46" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_2$</div></foreignObject>
   </g>
   <foreignObject x="78" y="550" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light enters another medium}$</div></foreignObject>
   <foreignObject x="78" y="575" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{refraction}$</div></foreignObject>
   <rect x="210" y="573" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="214" y="576" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{Snell's law}$</div></foreignObject>
+  <foreignObject x="214" y="574.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{Snell's law}$</div></foreignObject>
   <path d="M4,609.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,631)">
   <rect x="1" y="32" width="62" height="30" fill="#dfe6d5"/>
@@ -178,13 +178,13 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <path d="M32,45 A13,13 0 0 1 22.3,40.7" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="15" y="48" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\alpha_\text{r}$</div></foreignObject>
   <foreignObject x="47" y="5" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_2$</div></foreignObject>
-  <foreignObject x="47" y="51" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_1$</div></foreignObject>
+  <foreignObject x="0" y="34" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_1$</div></foreignObject>
   </g>
   <foreignObject x="78" y="614" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light cannot get}$</div></foreignObject>
   <foreignObject x="78" y="636" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{out of a medium}$</div></foreignObject>
   <foreignObject x="78" y="661" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{total reflection}$</div></foreignObject>
   <rect x="78" y="686" width="170" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="689" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\sin\alpha_\text{r} = n_2/n_1$</div></foreignObject>
+  <foreignObject x="82" y="687.5" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\sin\alpha_\text{r} = n_2/n_1$</div></foreignObject>
   <path d="M4,715.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,726)">
   <path d="M24,4 V15 M24,23 V28 M24,36 V41 M24,49 V60" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -202,7 +202,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="720" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light hits a grating}$</div></foreignObject>
   <foreignObject x="78" y="745" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{interference}$</div></foreignObject>
   <rect x="78" y="770" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="773" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$d\sin\alpha = n\lambda$</div></foreignObject>
+  <foreignObject x="82" y="771.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$d\sin\alpha = n\lambda$</div></foreignObject>
   <path d="M4,799.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-2" viewBox="0 0 702 468" role="img" aria-label="Recognition chart: how do I know which law to use? First make a picture and mark the directions, then see which sign of the task fits. Beside each sign is a picture; a magnetic field into the page is drawn as crosses. A particle moves in a field: the magnetic force is the charge times the velocity times the perpendicular flux density. The picture shows a positive particle moving at velocity v in field B, with the force F M perpendicular to the velocity. A current-carrying wire in a field: the force is the current times the length of the wire times the perpendicular flux density. The picture shows a current I in a wire in field B, with the force F M perpendicular to the wire. A particle goes in a circle: the magnetic force is the centripetal force, and the radius is mass times velocity divided by the product of charge and flux density. The picture shows a particle going round a circular path in the field, the velocity v tangent to the path and the force F M pointing to the centre. The magnetic flux changes: the voltage induced in a coil is minus the number of turns times the change in flux divided by time. The picture shows a magnet moving at velocity v towards a coil, the flux Phi through the coil changing and a voltage e induced. Transformer: the ratio of the numbers of turns is the ratio of the voltages. The picture shows an iron core with two coils round it, the numbers of turns N one and N two and the voltages U one and U two. A generator turns: the peak value of the induced voltage is the number of turns times area times flux density times two pi times frequency. The picture shows a rectangular coil of area A rotating at angular velocity omega in a magnetic field B. Light goes from one medium to another: use Snell&#x27;s law. The picture shows light going from medium n one to medium n two at angle of incidence alpha and bending to angle beta from the normal of the surface. Light cannot get out of a medium: the sine of the critical angle is the ratio of the refractive indices. The picture shows light in medium n one hitting the boundary at the critical angle alpha r and reflecting back. Light hits a grating: the grating equation, the product of the slit spacing and the sine of the angle equals the order times the wavelength. The picture shows light hitting a grating of slit spacing d and bending in a direction at angle alpha." class="fig-rows2" style="max-width:100%;font-size:19px">
@@ -230,7 +230,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="45" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a particle moves in a field}$</div></foreignObject>
   <foreignObject x="78" y="70" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{force}$</div></foreignObject>
   <rect x="162" y="68" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="71" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = QvB_\perp$</div></foreignObject>
+  <foreignObject x="166" y="69.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = QvB_\perp$</div></foreignObject>
   <path d="M4,107.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,37)">
   <path d="M2.5,4.5 l5,5 M2.5,9.5 l5,-5" fill="none" stroke="#7d9a86" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -253,7 +253,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="436" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{wire in a field}$</div></foreignObject>
   <foreignObject x="436" y="81" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{force}$</div></foreignObject>
   <rect x="520" y="79" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="524" y="82" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = I\ell B_\perp$</div></foreignObject>
+  <foreignObject x="524" y="80.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = I\ell B_\perp$</div></foreignObject>
   <path d="M362,107.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,118)">
   <path d="M1.5,2.5 l5,5 M1.5,7.5 l5,-5" fill="none" stroke="#7d9a86" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -276,7 +276,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="112" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a particle moves in a circle}$</div></foreignObject>
   <foreignObject x="78" y="137" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{centripetal force}$</div></foreignObject>
   <rect x="78" y="162" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="165" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$r = mv/(QB)$</div></foreignObject>
+  <foreignObject x="82" y="163.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$r = mv/(QB)$</div></foreignObject>
   <path d="M4,191.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,118)">
   <rect x="2" y="24" width="14" height="16" rx="1" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -298,7 +298,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="436" y="112" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the magnetic flux changes}$</div></foreignObject>
   <foreignObject x="436" y="137" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{induction}$</div></foreignObject>
   <rect x="436" y="162" width="170" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="165" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$e = -N\Delta\Phi/\Delta t$</div></foreignObject>
+  <foreignObject x="440" y="163.5" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$e = -N\Delta\Phi/\Delta t$</div></foreignObject>
   <path d="M362,191.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,202)">
   <path d="M18,10 H46 V46 H18 Z" fill="none" stroke="#7d9a86" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -316,7 +316,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="196" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{transformer}$</div></foreignObject>
   <foreignObject x="78" y="221" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{turns and voltage}$</div></foreignObject>
   <rect x="78" y="246" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="249" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N_1/N_2 = U_1/U_2$</div></foreignObject>
+  <foreignObject x="82" y="247.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N_1/N_2 = U_1/U_2$</div></foreignObject>
   <path d="M4,275.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,202)">
   <path d="M3.5,4.5 l5,5 M3.5,9.5 l5,-5" fill="none" stroke="#7d9a86" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -336,7 +336,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="436" y="196" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a generator rotates}$</div></foreignObject>
   <foreignObject x="436" y="221" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{peak voltage}$</div></foreignObject>
   <rect x="436" y="246" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="249" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$u_0 = NAB\,2\pi f$</div></foreignObject>
+  <foreignObject x="440" y="247.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$u_0 = NAB\,2\pi f$</div></foreignObject>
   <path d="M362,275.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,297)">
   <rect x="1" y="32" width="62" height="30" fill="#dfe6d5"/>
@@ -344,17 +344,17 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <path d="M32,6 V60" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
   <path d="M8,8 L32,32" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M30.5,26.7 L32,32 L26.7,30.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M32,32 L45,58" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M45.3,52.3 L45,58 L40.6,54.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32,32 L47.5,56.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M47.0,51.1 L47.5,56.5 L42.6,53.9" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="20" y="6" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\alpha$</div></foreignObject>
-  <foreignObject x="32" y="49" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\beta$</div></foreignObject>
+  <foreignObject x="34" y="48" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\beta$</div></foreignObject>
   <foreignObject x="47" y="5" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_1$</div></foreignObject>
   <foreignObject x="47" y="46" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_2$</div></foreignObject>
   </g>
   <foreignObject x="78" y="305" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light enters another medium}$</div></foreignObject>
   <foreignObject x="78" y="330" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{refraction}$</div></foreignObject>
   <rect x="210" y="328" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="214" y="331" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{Snell's law}$</div></foreignObject>
+  <foreignObject x="214" y="329.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{Snell's law}$</div></foreignObject>
   <path d="M4,381.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,297)">
   <rect x="1" y="32" width="62" height="30" fill="#dfe6d5"/>
@@ -367,13 +367,13 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <path d="M32,45 A13,13 0 0 1 22.3,40.7" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="15" y="48" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\alpha_\text{r}$</div></foreignObject>
   <foreignObject x="47" y="5" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_2$</div></foreignObject>
-  <foreignObject x="47" y="51" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_1$</div></foreignObject>
+  <foreignObject x="0" y="34" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_1$</div></foreignObject>
   </g>
   <foreignObject x="436" y="280" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light cannot get}$</div></foreignObject>
   <foreignObject x="436" y="302" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{out of a medium}$</div></foreignObject>
   <foreignObject x="436" y="327" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{total reflection}$</div></foreignObject>
   <rect x="436" y="352" width="170" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="355" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\sin\alpha_\text{r} = n_2/n_1$</div></foreignObject>
+  <foreignObject x="440" y="353.5" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\sin\alpha_\text{r} = n_2/n_1$</div></foreignObject>
   <path d="M362,381.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,392)">
   <path d="M24,4 V15 M24,23 V28 M24,36 V41 M24,49 V60" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -391,7 +391,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="386" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light hits a grating}$</div></foreignObject>
   <foreignObject x="78" y="411" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{interference}$</div></foreignObject>
   <rect x="78" y="436" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="439" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$d\sin\alpha = n\lambda$</div></foreignObject>
+  <foreignObject x="82" y="437.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$d\sin\alpha = n\lambda$</div></foreignObject>
   <path d="M4,465.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-3" viewBox="0 0 1060 306" role="img" aria-label="Recognition chart: how do I know which law to use? First make a picture and mark the directions, then see which sign of the task fits. Beside each sign is a picture; a magnetic field into the page is drawn as crosses. A particle moves in a field: the magnetic force is the charge times the velocity times the perpendicular flux density. The picture shows a positive particle moving at velocity v in field B, with the force F M perpendicular to the velocity. A current-carrying wire in a field: the force is the current times the length of the wire times the perpendicular flux density. The picture shows a current I in a wire in field B, with the force F M perpendicular to the wire. A particle goes in a circle: the magnetic force is the centripetal force, and the radius is mass times velocity divided by the product of charge and flux density. The picture shows a particle going round a circular path in the field, the velocity v tangent to the path and the force F M pointing to the centre. The magnetic flux changes: the voltage induced in a coil is minus the number of turns times the change in flux divided by time. The picture shows a magnet moving at velocity v towards a coil, the flux Phi through the coil changing and a voltage e induced. Transformer: the ratio of the numbers of turns is the ratio of the voltages. The picture shows an iron core with two coils round it, the numbers of turns N one and N two and the voltages U one and U two. A generator turns: the peak value of the induced voltage is the number of turns times area times flux density times two pi times frequency. The picture shows a rectangular coil of area A rotating at angular velocity omega in a magnetic field B. Light goes from one medium to another: use Snell&#x27;s law. The picture shows light going from medium n one to medium n two at angle of incidence alpha and bending to angle beta from the normal of the surface. Light cannot get out of a medium: the sine of the critical angle is the ratio of the refractive indices. The picture shows light in medium n one hitting the boundary at the critical angle alpha r and reflecting back. Light hits a grating: the grating equation, the product of the slit spacing and the sine of the angle equals the order times the wavelength. The picture shows light hitting a grating of slit spacing d and bending in a direction at angle alpha." class="fig-rows3" style="max-width:100%;font-size:19px">
@@ -419,7 +419,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a particle moves in a field}$</div></foreignObject>
   <foreignObject x="78" y="73" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{force}$</div></foreignObject>
   <rect x="162" y="71" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="74" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = QvB_\perp$</div></foreignObject>
+  <foreignObject x="166" y="72.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = QvB_\perp$</div></foreignObject>
   <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,40)">
   <path d="M2.5,4.5 l5,5 M2.5,9.5 l5,-5" fill="none" stroke="#7d9a86" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -442,7 +442,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="436" y="59" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{wire in a field}$</div></foreignObject>
   <foreignObject x="436" y="84" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{force}$</div></foreignObject>
   <rect x="520" y="82" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="524" y="85" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = I\ell B_\perp$</div></foreignObject>
+  <foreignObject x="524" y="83.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$F_\text{M} = I\ell B_\perp$</div></foreignObject>
   <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,40)">
   <path d="M1.5,2.5 l5,5 M1.5,7.5 l5,-5" fill="none" stroke="#7d9a86" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -465,7 +465,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="794" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a particle moves in a circle}$</div></foreignObject>
   <foreignObject x="794" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{centripetal force}$</div></foreignObject>
   <rect x="794" y="84" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="87" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$r = mv/(QB)$</div></foreignObject>
+  <foreignObject x="798" y="85.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$r = mv/(QB)$</div></foreignObject>
   <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,124)">
   <rect x="2" y="24" width="14" height="16" rx="1" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -487,7 +487,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the magnetic flux changes}$</div></foreignObject>
   <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{induction}$</div></foreignObject>
   <rect x="78" y="168" width="170" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="171" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$e = -N\Delta\Phi/\Delta t$</div></foreignObject>
+  <foreignObject x="82" y="169.5" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$e = -N\Delta\Phi/\Delta t$</div></foreignObject>
   <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,124)">
   <path d="M18,10 H46 V46 H18 Z" fill="none" stroke="#7d9a86" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -505,7 +505,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{transformer}$</div></foreignObject>
   <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{turns and voltage}$</div></foreignObject>
   <rect x="436" y="168" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="171" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N_1/N_2 = U_1/U_2$</div></foreignObject>
+  <foreignObject x="440" y="169.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N_1/N_2 = U_1/U_2$</div></foreignObject>
   <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,124)">
   <path d="M3.5,4.5 l5,5 M3.5,9.5 l5,-5" fill="none" stroke="#7d9a86" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -525,7 +525,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="794" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a generator rotates}$</div></foreignObject>
   <foreignObject x="794" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{peak voltage}$</div></foreignObject>
   <rect x="794" y="168" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="171" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$u_0 = NAB\,2\pi f$</div></foreignObject>
+  <foreignObject x="798" y="169.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$u_0 = NAB\,2\pi f$</div></foreignObject>
   <path d="M720,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,219)">
   <rect x="1" y="32" width="62" height="30" fill="#dfe6d5"/>
@@ -533,17 +533,17 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <path d="M32,6 V60" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
   <path d="M8,8 L32,32" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
   <path d="M30.5,26.7 L32,32 L26.7,30.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M32,32 L45,58" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M45.3,52.3 L45,58 L40.6,54.7" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32,32 L47.5,56.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M47.0,51.1 L47.5,56.5 L42.6,53.9" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="20" y="6" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\alpha$</div></foreignObject>
-  <foreignObject x="32" y="49" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\beta$</div></foreignObject>
+  <foreignObject x="34" y="48" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\beta$</div></foreignObject>
   <foreignObject x="47" y="5" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_1$</div></foreignObject>
   <foreignObject x="47" y="46" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_2$</div></foreignObject>
   </g>
   <foreignObject x="78" y="227" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light enters another medium}$</div></foreignObject>
   <foreignObject x="78" y="252" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{refraction}$</div></foreignObject>
   <rect x="210" y="250" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="214" y="253" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{Snell's law}$</div></foreignObject>
+  <foreignObject x="214" y="251.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{Snell's law}$</div></foreignObject>
   <path d="M4,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,219)">
   <rect x="1" y="32" width="62" height="30" fill="#dfe6d5"/>
@@ -556,13 +556,13 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <path d="M32,45 A13,13 0 0 1 22.3,40.7" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="15" y="48" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\alpha_\text{r}$</div></foreignObject>
   <foreignObject x="47" y="5" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_2$</div></foreignObject>
-  <foreignObject x="47" y="51" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_1$</div></foreignObject>
+  <foreignObject x="0" y="34" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$n_1$</div></foreignObject>
   </g>
   <foreignObject x="436" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light cannot get}$</div></foreignObject>
   <foreignObject x="436" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{out of a medium}$</div></foreignObject>
   <foreignObject x="436" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{total reflection}$</div></foreignObject>
   <rect x="436" y="274" width="170" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="277" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\sin\alpha_\text{r} = n_2/n_1$</div></foreignObject>
+  <foreignObject x="440" y="275.5" width="162" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\sin\alpha_\text{r} = n_2/n_1$</div></foreignObject>
   <path d="M362,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,219)">
   <path d="M24,4 V15 M24,23 V28 M24,36 V41 M24,49 V60" fill="none" stroke="#1a4b2e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -580,7 +580,7 @@ The magnetic flux must change. If the flux stays the same, no voltage is induced
   <foreignObject x="794" y="213" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light hits a grating}$</div></foreignObject>
   <foreignObject x="794" y="238" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{interference}$</div></foreignObject>
   <rect x="794" y="263" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="266" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$d\sin\alpha = n\lambda$</div></foreignObject>
+  <foreignObject x="798" y="264.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$d\sin\alpha = n\lambda$</div></foreignObject>
   <path d="M720,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 

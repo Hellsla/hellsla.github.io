@@ -163,7 +163,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="64" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{toistettu mittaus}$</div></foreignObject>
   <foreignObject x="78" y="89" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paras arvio}$</div></foreignObject>
   <rect x="210" y="87" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="214" y="90" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
+  <foreignObject x="214" y="88.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
   <path d="M4,123.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,134)">
   <rect x="6" y="32" width="40" height="14" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -174,7 +174,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="128" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka suuri virhe on}$</div></foreignObject>
   <foreignObject x="78" y="153" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{suhteellinen}$</div></foreignObject>
   <rect x="78" y="178" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="181" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
+  <foreignObject x="82" y="179.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
   <path d="M4,207.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,212)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -190,7 +190,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="220" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{yksi poikkeava tulos}$</div></foreignObject>
   <foreignObject x="78" y="245" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{tarkista}$</div></foreignObject>
   <rect x="191" y="243" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="246" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{karkea virhe}$</div></foreignObject>
+  <foreignObject x="195" y="244.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{karkea virhe}$</div></foreignObject>
   <path d="M4,279.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,284)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -207,7 +207,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="292" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{poikkeama aina samaan suuntaan}$</div></foreignObject>
   <foreignObject x="78" y="317" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{etsi syy}$</div></foreignObject>
   <rect x="182" y="315" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="318" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systemaattinen}$</div></foreignObject>
+  <foreignObject x="186" y="316.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systemaattinen}$</div></foreignObject>
   <path d="M4,351.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,356)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -228,7 +228,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="364" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet ovat suoralla}$</div></foreignObject>
   <foreignObject x="78" y="389" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sovita suora}$</div></foreignObject>
   <rect x="220" y="387" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="224" y="390" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
+  <foreignObject x="224" y="388.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
   <path d="M4,423.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,434)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -249,7 +249,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="428" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kysytään kuvaajan jyrkkyyttä}$</div></foreignObject>
   <foreignObject x="78" y="453" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kaukaiset pisteet}$</div></foreignObject>
   <rect x="78" y="478" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="481" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
+  <foreignObject x="82" y="479.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
   <path d="M4,507.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,512)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -271,7 +271,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="520" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kulmakertoimen epävarmuus}$</div></foreignObject>
   <foreignObject x="78" y="545" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \Delta k\;\;$</div></foreignObject>
   <rect x="153" y="543" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="157" y="546" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{ääriviivat}$</div></foreignObject>
+  <foreignObject x="157" y="544.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{ääriviivat}$</div></foreignObject>
   <path d="M4,579.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,584)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -290,7 +290,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="592" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet muodostavat käyrän}$</div></foreignObject>
   <foreignObject x="78" y="617" width="115" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{uusi suure}$</div></foreignObject>
   <rect x="201" y="615" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="205" y="618" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
+  <foreignObject x="205" y="616.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
   <path d="M4,651.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-2" viewBox="0 0 702 344" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. Toistettu mittaus: paras arvio on keskiarvo ja hajonta on vaihteluvälin puolikas, tulos on keskiarvo plus miinus epävarmuus. Kuvassa mittaustulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka suuri virhe on: suhteellinen epävarmuus on epävarmuus jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on epävarmuuden delta x väli. Yksi poikkeava tulos: karkea virhe, tarkista tulos äläkä poista sitä perustelematta. Kuvassa yksi tulos on kaukana muista ja merkitty ympyrällä. Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana." class="fig-rows2" style="max-width:100%;font-size:19px">
@@ -312,7 +312,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="48" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{toistettu mittaus}$</div></foreignObject>
   <foreignObject x="78" y="73" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paras arvio}$</div></foreignObject>
   <rect x="210" y="71" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="214" y="74" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
+  <foreignObject x="214" y="72.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
   <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,40)">
   <rect x="6" y="32" width="40" height="14" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -323,7 +323,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="436" y="34" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka suuri virhe on}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{suhteellinen}$</div></foreignObject>
   <rect x="436" y="84" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="87" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
+  <foreignObject x="440" y="85.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
   <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,118)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -339,7 +339,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="126" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{yksi poikkeava tulos}$</div></foreignObject>
   <foreignObject x="78" y="151" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{tarkista}$</div></foreignObject>
   <rect x="191" y="149" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="152" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{karkea virhe}$</div></foreignObject>
+  <foreignObject x="195" y="150.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{karkea virhe}$</div></foreignObject>
   <path d="M4,185.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,118)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -356,7 +356,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="436" y="126" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{poikkeama aina samaan suuntaan}$</div></foreignObject>
   <foreignObject x="436" y="151" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{etsi syy}$</div></foreignObject>
   <rect x="540" y="149" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="544" y="152" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systemaattinen}$</div></foreignObject>
+  <foreignObject x="544" y="150.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systemaattinen}$</div></foreignObject>
   <path d="M362,185.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,196)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -377,7 +377,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="204" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet ovat suoralla}$</div></foreignObject>
   <foreignObject x="78" y="229" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sovita suora}$</div></foreignObject>
   <rect x="220" y="227" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="224" y="230" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
+  <foreignObject x="224" y="228.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
   <path d="M4,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,196)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -398,7 +398,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="436" y="190" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kysytään kuvaajan jyrkkyyttä}$</div></foreignObject>
   <foreignObject x="436" y="215" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kaukaiset pisteet}$</div></foreignObject>
   <rect x="436" y="240" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="243" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
+  <foreignObject x="440" y="241.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
   <path d="M362,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,274)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -420,7 +420,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="282" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kulmakertoimen epävarmuus}$</div></foreignObject>
   <foreignObject x="78" y="307" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \Delta k\;\;$</div></foreignObject>
   <rect x="153" y="305" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="157" y="308" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{ääriviivat}$</div></foreignObject>
+  <foreignObject x="157" y="306.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{ääriviivat}$</div></foreignObject>
   <path d="M4,341.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,274)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -439,7 +439,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="436" y="282" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet muodostavat käyrän}$</div></foreignObject>
   <foreignObject x="436" y="307" width="115" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{uusi suure}$</div></foreignObject>
   <rect x="559" y="305" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="563" y="308" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
+  <foreignObject x="563" y="306.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
   <path d="M362,341.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-3" viewBox="0 0 1060 272" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. Toistettu mittaus: paras arvio on keskiarvo ja hajonta on vaihteluvälin puolikas, tulos on keskiarvo plus miinus epävarmuus. Kuvassa mittaustulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka suuri virhe on: suhteellinen epävarmuus on epävarmuus jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on epävarmuuden delta x väli. Yksi poikkeava tulos: karkea virhe, tarkista tulos äläkä poista sitä perustelematta. Kuvassa yksi tulos on kaukana muista ja merkitty ympyrällä. Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana." class="fig-rows3" style="max-width:100%;font-size:19px">
@@ -461,7 +461,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="48" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{toistettu mittaus}$</div></foreignObject>
   <foreignObject x="78" y="73" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paras arvio}$</div></foreignObject>
   <rect x="210" y="71" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="214" y="74" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
+  <foreignObject x="214" y="72.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\bar{x} \pm \Delta x$</div></foreignObject>
   <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,40)">
   <rect x="6" y="32" width="40" height="14" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -472,7 +472,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="436" y="34" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kuinka suuri virhe on}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{suhteellinen}$</div></foreignObject>
   <rect x="436" y="84" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="87" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
+  <foreignObject x="440" y="85.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\varepsilon = \Delta x/\bar{x}$</div></foreignObject>
   <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,40)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -488,7 +488,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="794" y="48" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{yksi poikkeava tulos}$</div></foreignObject>
   <foreignObject x="794" y="73" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{tarkista}$</div></foreignObject>
   <rect x="907" y="71" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="911" y="74" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{karkea virhe}$</div></foreignObject>
+  <foreignObject x="911" y="72.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{karkea virhe}$</div></foreignObject>
   <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,124)">
   <path d="M4,46 L60,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -505,7 +505,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="132" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{poikkeama aina samaan suuntaan}$</div></foreignObject>
   <foreignObject x="78" y="157" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{etsi syy}$</div></foreignObject>
   <rect x="182" y="155" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="158" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systemaattinen}$</div></foreignObject>
+  <foreignObject x="186" y="156.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{systemaattinen}$</div></foreignObject>
   <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,124)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -526,7 +526,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="436" y="132" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet ovat suoralla}$</div></foreignObject>
   <foreignObject x="436" y="157" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sovita suora}$</div></foreignObject>
   <rect x="578" y="155" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="582" y="158" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
+  <foreignObject x="582" y="156.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$y = kx + b$</div></foreignObject>
   <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,124)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -547,7 +547,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="794" y="118" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kysytään kuvaajan jyrkkyyttä}$</div></foreignObject>
   <foreignObject x="794" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kaukaiset pisteet}$</div></foreignObject>
   <rect x="794" y="168" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="171" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
+  <foreignObject x="798" y="169.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$k = \Delta y/\Delta x$</div></foreignObject>
   <path d="M720,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,202)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -569,7 +569,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="78" y="210" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kulmakertoimen epävarmuus}$</div></foreignObject>
   <foreignObject x="78" y="235" width="67" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \Delta k\;\;$</div></foreignObject>
   <rect x="153" y="233" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="157" y="236" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{ääriviivat}$</div></foreignObject>
+  <foreignObject x="157" y="234.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{ääriviivat}$</div></foreignObject>
   <path d="M4,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,202)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -588,7 +588,7 @@ Melkein jokaisessa fysiikan ylioppilaskokeessa on tehtävä, jossa annetaan mitt
   <foreignObject x="436" y="210" width="268" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{pisteet muodostavat käyrän}$</div></foreignObject>
   <foreignObject x="436" y="235" width="115" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{uusi suure}$</div></foreignObject>
   <rect x="559" y="233" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="563" y="236" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
+  <foreignObject x="563" y="234.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$s\ \text{vs.}\ t^2$</div></foreignObject>
   <path d="M362,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 

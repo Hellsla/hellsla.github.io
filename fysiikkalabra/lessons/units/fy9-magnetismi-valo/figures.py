@@ -175,10 +175,10 @@ def _mv_rajapinta(f, y=32):
 
 def _mv_taittuminen(f):
     _mv_rajapinta(f)
-    a, b = math.radians(45), math.radians(27)
+    a, b = math.radians(45), math.radians(32)
     iarr(f, 32 - 34 * math.sin(a), 32 - 34 * math.cos(a), 32, 32)
     iarr(f, 32, 32, 32 + 29 * math.sin(b), 32 + 29 * math.cos(b))
-    it(f, 25, 13, r"\alpha", "middle", 12, 10); it(f, 37, 56, r"\beta", "middle", 12, 10)
+    it(f, 25, 13, r"\alpha", "middle", 12, 10); it(f, 39, 55, r"\beta", "middle", 12, 10)
     it(f, 55, 12, r"n_1", "middle", 12, 16); it(f, 55, 53, r"n_2", "middle", 12, 16)
 
 
@@ -189,7 +189,7 @@ def _mv_kokonaisheijastus(f):
     iarr(f, 32, 32, 32 + 36 * math.sin(a), 32 + 36 * math.cos(a))
     iline(f, f"M32,45 A13,13 0 0 1 {32 - 13 * math.sin(a):.1f},{32 + 13 * math.cos(a):.1f}", G, 1.2)
     it(f, 23, 55, r"\alpha_\text{r}", "middle", 12, 16)
-    it(f, 55, 12, r"n_2", "middle", 12, 16); it(f, 55, 58, r"n_1", "middle", 12, 16)
+    it(f, 55, 12, r"n_2", "middle", 12, 16); it(f, 8, 41, r"n_1", "middle", 12, 16)
 
 
 def _mv_hila(f):
@@ -217,7 +217,7 @@ def kartta(cols=1):
         (r"\text{valo ei pääse ulos aineesta}", r"\to\ \text{kokonaisheijastus}", r"\sin\alpha_\text{r} = n_2/n_1", 170, _mv_kokonaisheijastus),
         (r"\text{valo osuu hilaan}", r"\to\ \text{interferenssi}", r"d\sin\alpha = n\lambda", 150, _mv_hila),
     ]
-    return K.rivit("fy9mv-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{kuva ja suunnat ensin, sitten tunnusmerkki}", rows, cols)
+    return K.rivit("fy9mv-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{kuva ja suunnat ensin, sitten tunnusmerkki}", rows, cols, mid=True)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Tee ensin kuva ja merkitse suunnat, ja katso sitten, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on kuva; paperin sisään suuntautuva magneettikenttä on piirretty rasteina. '

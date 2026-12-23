@@ -168,7 +168,7 @@ def kartta(cols=1):
         (r"\text{alkaa juuri liukua}", r"\to\ \text{lähtökitka}", r"F_{\mu_0} = \mu_0 N", 116, _vo_lahto),
         (r"\text{putoaa, ilmanvastus, nopeus tasaantuu}", r"\to\ \text{voimat tasapainossa}", r"F_\text{v} = G", 88, _vo_putoaa),
     ]
-    return K.rivit("fy9vo-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{voimakuvio ensin, sitten tunnusmerkki}", rows, cols)
+    return K.rivit("fy9vo-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{voimakuvio ensin, sitten tunnusmerkki}", rows, cols, mid=True)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita voimakuviosta ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on pieni tilannekuva. '

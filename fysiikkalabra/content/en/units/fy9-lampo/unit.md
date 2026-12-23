@@ -37,7 +37,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="78" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state does not}$</div></foreignObject>
   <foreignObject x="78" y="103" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heating}$</div></foreignObject>
   <rect x="182" y="101" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="104" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
+  <foreignObject x="186" y="102.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
   <path d="M4,129.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,134)">
   <rect x="17" y="20" width="22" height="22" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -53,7 +53,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="142" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ice melts or water freezes}$</div></foreignObject>
   <foreignObject x="78" y="167" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heat of fusion}$</div></foreignObject>
   <rect x="229" y="165" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="233" y="168" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
+  <foreignObject x="233" y="166.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
   <path d="M4,201.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,212)">
   <rect x="13" y="27" width="36" height="17" fill="#dfe6d5"/>
@@ -72,7 +72,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="206" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{water boils or steam condenses}$</div></foreignObject>
   <foreignObject x="78" y="231" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heat of vaporisation}$</div></foreignObject>
   <rect x="78" y="256" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="259" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
+  <foreignObject x="82" y="257.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
   <path d="M4,285.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,296)">
   <rect x="2" y="8" width="60" height="38" rx="5" fill="none" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -87,7 +87,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="290" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{insulated vessel, mixing}$</div></foreignObject>
   <foreignObject x="78" y="315" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{thermal equilibrium}$</div></foreignObject>
   <rect x="78" y="340" width="250" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="343" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{released} = Q_\text{absorbed}$</div></foreignObject>
+  <foreignObject x="82" y="341.5" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{released} = Q_\text{absorbed}$</div></foreignObject>
   <path d="M4,369.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,380)">
   <rect x="4" y="17" width="42" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -101,7 +101,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="374" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{length of an object changes}$</div></foreignObject>
   <foreignObject x="78" y="399" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{thermal expansion}$</div></foreignObject>
   <rect x="78" y="424" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="427" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
+  <foreignObject x="82" y="425.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
   <path d="M4,453.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,464)">
   <path d="M16,8 H28 V34 a13,13 0 1 1 -12,0 Z" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
@@ -115,7 +115,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="458" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{volume of a liquid changes}$</div></foreignObject>
   <foreignObject x="78" y="483" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{thermal expansion}$</div></foreignObject>
   <rect x="78" y="508" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="511" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
+  <foreignObject x="82" y="509.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
   <path d="M4,537.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,542)">
   <rect x="23" y="4" width="18" height="56" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -131,7 +131,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="550" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{heat conducts through a wall}$</div></foreignObject>
   <foreignObject x="78" y="575" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{U-value}$</div></foreignObject>
   <rect x="182" y="573" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="576" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
+  <foreignObject x="186" y="574.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
   <path d="M4,609.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-2" viewBox="0 0 702 350" role="img" aria-label="Recognition chart: how do I know which law to use? Ask what happens to the substance and see which sign of the task fits. Beside each sign is a situation picture. Temperature changes, state does not: heating, the amount of heat is specific heat capacity times mass times the change in temperature. The picture shows heat Q supplied to a body of mass m and a thermometer rising by delta T. Ice melts or water freezes: heat of fusion, the amount of heat is specific heat of fusion times mass. The picture shows a piece of ice of mass m melting into water when heat Q is supplied. Water boils or steam condenses: heat of vaporisation, the amount of heat is specific heat of vaporisation times mass. The picture shows water boiling in a pot, with bubbles rising and steam forming when heat Q is supplied. Insulated vessel, mixing: thermal equilibrium, the heat given off equals the heat received. The picture shows, in an insulated vessel, a hot body giving off heat Q l to a cold body, which receives heat Q v. The length of a body changes: thermal expansion, the length is the original length times one plus the temperature coefficient of length times the change in temperature. The picture shows a rod of length l zero that is longer, length l, when warmed, with the change in length delta l. The volume of a liquid changes: thermal expansion, the volume is the original volume times one plus the temperature coefficient of volume times the change in temperature. The picture shows the surface of a liquid rising from volume V zero to volume V as the temperature changes by delta T. Heat conducts through a wall: the U-value, the power is the U-value times the area times the temperature difference. The picture shows heat flowing at power P through a wall of area A, with temperatures T one and T two on its sides." class="fig-rows2" style="max-width:100%;font-size:19px">
@@ -153,7 +153,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state does not}$</div></foreignObject>
   <foreignObject x="78" y="81" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heating}$</div></foreignObject>
   <rect x="182" y="79" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="82" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
+  <foreignObject x="186" y="80.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
   <path d="M4,107.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,37)">
   <rect x="17" y="20" width="22" height="22" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -169,7 +169,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="436" y="45" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ice melts or water freezes}$</div></foreignObject>
   <foreignObject x="436" y="70" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heat of fusion}$</div></foreignObject>
   <rect x="587" y="68" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="591" y="71" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
+  <foreignObject x="591" y="69.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
   <path d="M362,107.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,118)">
   <rect x="13" y="27" width="36" height="17" fill="#dfe6d5"/>
@@ -188,7 +188,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="112" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{water boils or steam condenses}$</div></foreignObject>
   <foreignObject x="78" y="137" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heat of vaporisation}$</div></foreignObject>
   <rect x="78" y="162" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="165" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
+  <foreignObject x="82" y="163.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
   <path d="M4,191.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,118)">
   <rect x="2" y="8" width="60" height="38" rx="5" fill="none" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -203,7 +203,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="436" y="112" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{insulated vessel, mixing}$</div></foreignObject>
   <foreignObject x="436" y="137" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{thermal equilibrium}$</div></foreignObject>
   <rect x="436" y="162" width="250" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="165" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{released} = Q_\text{absorbed}$</div></foreignObject>
+  <foreignObject x="440" y="163.5" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{released} = Q_\text{absorbed}$</div></foreignObject>
   <path d="M362,191.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,202)">
   <rect x="4" y="17" width="42" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -217,7 +217,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="196" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{length of an object changes}$</div></foreignObject>
   <foreignObject x="78" y="221" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{thermal expansion}$</div></foreignObject>
   <rect x="78" y="246" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="249" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
+  <foreignObject x="82" y="247.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
   <path d="M4,275.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,202)">
   <path d="M16,8 H28 V34 a13,13 0 1 1 -12,0 Z" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
@@ -231,7 +231,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="436" y="196" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{volume of a liquid changes}$</div></foreignObject>
   <foreignObject x="436" y="221" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{thermal expansion}$</div></foreignObject>
   <rect x="436" y="246" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="249" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
+  <foreignObject x="440" y="247.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
   <path d="M362,275.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,280)">
   <rect x="23" y="4" width="18" height="56" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -247,7 +247,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="288" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{heat conducts through a wall}$</div></foreignObject>
   <foreignObject x="78" y="313" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{U-value}$</div></foreignObject>
   <rect x="182" y="311" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="314" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
+  <foreignObject x="186" y="312.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
   <path d="M4,347.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-3" viewBox="0 0 1060 272" role="img" aria-label="Recognition chart: how do I know which law to use? Ask what happens to the substance and see which sign of the task fits. Beside each sign is a situation picture. Temperature changes, state does not: heating, the amount of heat is specific heat capacity times mass times the change in temperature. The picture shows heat Q supplied to a body of mass m and a thermometer rising by delta T. Ice melts or water freezes: heat of fusion, the amount of heat is specific heat of fusion times mass. The picture shows a piece of ice of mass m melting into water when heat Q is supplied. Water boils or steam condenses: heat of vaporisation, the amount of heat is specific heat of vaporisation times mass. The picture shows water boiling in a pot, with bubbles rising and steam forming when heat Q is supplied. Insulated vessel, mixing: thermal equilibrium, the heat given off equals the heat received. The picture shows, in an insulated vessel, a hot body giving off heat Q l to a cold body, which receives heat Q v. The length of a body changes: thermal expansion, the length is the original length times one plus the temperature coefficient of length times the change in temperature. The picture shows a rod of length l zero that is longer, length l, when warmed, with the change in length delta l. The volume of a liquid changes: thermal expansion, the volume is the original volume times one plus the temperature coefficient of volume times the change in temperature. The picture shows the surface of a liquid rising from volume V zero to volume V as the temperature changes by delta T. Heat conducts through a wall: the U-value, the power is the U-value times the area times the temperature difference. The picture shows heat flowing at power P through a wall of area A, with temperatures T one and T two on its sides." class="fig-rows3" style="max-width:100%;font-size:19px">
@@ -269,7 +269,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="59" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{state does not}$</div></foreignObject>
   <foreignObject x="78" y="84" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heating}$</div></foreignObject>
   <rect x="182" y="82" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="85" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
+  <foreignObject x="186" y="83.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
   <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,40)">
   <rect x="17" y="20" width="22" height="22" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -285,7 +285,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="436" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ice melts or water freezes}$</div></foreignObject>
   <foreignObject x="436" y="73" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heat of fusion}$</div></foreignObject>
   <rect x="587" y="71" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="591" y="74" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
+  <foreignObject x="591" y="72.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
   <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,40)">
   <rect x="13" y="27" width="36" height="17" fill="#dfe6d5"/>
@@ -304,7 +304,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="794" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{water boils or steam condenses}$</div></foreignObject>
   <foreignObject x="794" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heat of vaporisation}$</div></foreignObject>
   <rect x="794" y="84" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="87" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
+  <foreignObject x="798" y="85.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
   <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,124)">
   <rect x="2" y="8" width="60" height="38" rx="5" fill="none" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -319,7 +319,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{insulated vessel, mixing}$</div></foreignObject>
   <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{thermal equilibrium}$</div></foreignObject>
   <rect x="78" y="168" width="250" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="171" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{released} = Q_\text{absorbed}$</div></foreignObject>
+  <foreignObject x="82" y="169.5" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{released} = Q_\text{absorbed}$</div></foreignObject>
   <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,124)">
   <rect x="4" y="17" width="42" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -333,7 +333,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{length of an object changes}$</div></foreignObject>
   <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{thermal expansion}$</div></foreignObject>
   <rect x="436" y="168" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="171" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
+  <foreignObject x="440" y="169.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
   <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,124)">
   <path d="M16,8 H28 V34 a13,13 0 1 1 -12,0 Z" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
@@ -347,7 +347,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="794" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{volume of a liquid changes}$</div></foreignObject>
   <foreignObject x="794" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{thermal expansion}$</div></foreignObject>
   <rect x="794" y="168" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="171" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
+  <foreignObject x="798" y="169.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
   <path d="M720,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,202)">
   <rect x="23" y="4" width="18" height="56" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -363,7 +363,7 @@ Every problem of the lesson comes back to conservation of energy. Heat transferr
   <foreignObject x="78" y="210" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{heat conducts through a wall}$</div></foreignObject>
   <foreignObject x="78" y="235" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{U-value}$</div></foreignObject>
   <rect x="182" y="233" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="236" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
+  <foreignObject x="186" y="234.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
   <path d="M4,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 

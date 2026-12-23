@@ -217,7 +217,7 @@ def _sk_kond_mitat(f):
 def _sk_kond_energia(f):
     iline(f, "M10,24 H34 M10,40 H34", G, 3.5); iline(f, "M22,8 V24 M22,40 V56", G, 1.5)
     it(f, 4, 32, r"C", "middle", 12, 10); it(f, 40, 32, r"U", "middle", 12, 10)
-    iarr(f, 46, 32, 63, 32, O, 3, 7); it(f, 54, 19, r"E", "middle", 12, 10)
+    iarr(f, 49, 32, 63, 32, O, 3, 7); it(f, 54, 19, r"E", "middle", 12, 10)
 
 
 def _sk_led(f):
@@ -245,7 +245,7 @@ def kartta(cols=1):
         (r"\text{kondensaattorin energia}", r"\to\ \text{varastoitu energia}", r"E = \tfrac12 CU^2", 120, _sk_kond_energia),
         (r"\text{LED tarvitsee etuvastuksen}", r"\to\ \text{silmukka}", r"\Sigma\Delta V = 0", 130, _sk_led),
     ]
-    return K.rivit("fy9sk-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{piirrä tilanne ensin, sitten tunnusmerkki}", rows, cols, qsize=16)
+    return K.rivit("fy9sk-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{piirrä tilanne ensin, sitten tunnusmerkki}", rows, cols, qsize=16, mid=True)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä tilanne ensin ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on tilannekuva. '

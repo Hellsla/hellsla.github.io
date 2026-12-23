@@ -163,7 +163,7 @@ def kartta(cols=1):
         (r"\text{nesteen tilavuus muuttuu}", r"\to\ \text{lämpölaajeneminen}", r"V = V_0(1 + \gamma\Delta T)", 190, _la_tilavuus),
         (r"\text{lämpö johtuu seinän läpi}", r"\to\ \text{U-arvo}", r"P = UA\Delta T", 140, _la_johtuminen),
     ]
-    return K.rivit("fy9la-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{mitä aineelle tapahtuu?}", rows, cols)
+    return K.rivit("fy9la-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{mitä aineelle tapahtuu?}", rows, cols, mid=True)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on tilannekuva. '

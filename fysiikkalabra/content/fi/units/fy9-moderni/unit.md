@@ -32,7 +32,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="78" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{tai aallonpituus}$</div></foreignObject>
   <foreignObject x="78" y="103" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fotonin energia}$</div></foreignObject>
   <rect x="78" y="128" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="131" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
+  <foreignObject x="82" y="129.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
   <path d="M4,157.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,168)">
   <rect x="2" y="46" width="60" height="11" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -50,7 +50,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="162" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{valo irrottaa elektroneja}$</div></foreignObject>
   <foreignObject x="78" y="187" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{valosähköinen ilmiö}$</div></foreignObject>
   <rect x="78" y="212" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="215" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
+  <foreignObject x="82" y="213.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
   <path d="M4,241.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,252)">
   <path d="M18,12 H50 M18,52 H50" fill="none" stroke="#1a4b2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -66,7 +66,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="246" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{atomi lähettää tai absorboi}$</div></foreignObject>
   <foreignObject x="78" y="271" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kvanttihyppy}$</div></foreignObject>
   <rect x="78" y="296" width="160" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="299" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{y} - E_\text{a}$</div></foreignObject>
+  <foreignObject x="82" y="297.5" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{y} - E_\text{a}$</div></foreignObject>
   <path d="M4,325.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,336)">
   <path d="M13,52 L62,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -75,13 +75,13 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <path d="M10.8,7.9 L13,4 L15.2,7.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="47.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$t$</div></foreignObject>
   <foreignObject x="18.5" y="-1" width="11" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
-  <foreignObject x="-3" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
+  <foreignObject x="-3.5" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
   <path d="M13.0,14.0 L14.1,16.7 L15.2,19.3 L16.3,21.7 L17.4,23.8 L18.5,25.9 L19.6,27.8 L20.7,29.5 L21.8,31.1 L22.9,32.7 L24.0,34.1 L25.1,35.3 L26.2,36.6 L27.3,37.7 L28.4,38.7 L29.5,39.7 L30.6,40.6 L31.7,41.4 L32.8,42.1 L33.9,42.9 L35.0,43.5 L36.1,44.1 L37.2,44.7 L38.3,45.2 L39.4,45.7 L40.5,46.2 L41.6,46.6 L42.7,47.0 L43.8,47.3 L44.9,47.7 L46.0,48.0 L47.1,48.3 L48.2,48.6 L49.3,48.8 L50.4,49.0 L51.5,49.2 L52.6,49.4 L53.7,49.6 L54.8,49.8 L55.9,50.0 L57.0,50.1" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <foreignObject x="78" y="330" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ydin hajoaa ajan kuluessa}$</div></foreignObject>
   <foreignObject x="78" y="355" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{hajoamislaki}$</div></foreignObject>
   <rect x="78" y="380" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="383" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
+  <foreignObject x="82" y="381.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
   <path d="M4,409.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,414)">
   <circle cx="11" cy="28" r="4" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
@@ -103,7 +103,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="422" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{montako hajoamista sekunnissa}$</div></foreignObject>
   <foreignObject x="78" y="447" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{aktiivisuus}$</div></foreignObject>
   <rect x="220" y="445" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="224" y="448" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
+  <foreignObject x="224" y="446.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
   <path d="M4,481.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,492)">
   <circle cx="13" cy="27" r="12" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -121,7 +121,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="486" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ydinreaktion massaero}$</div></foreignObject>
   <foreignObject x="78" y="511" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{vapautuva energia}$</div></foreignObject>
   <rect x="78" y="536" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="539" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
+  <foreignObject x="82" y="537.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
   <path d="M4,565.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,576)">
   <path d="M4,12 L28,12" fill="none" stroke="#d76a10" stroke-width="4" stroke-linecap="round"/>
@@ -138,7 +138,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="570" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{säteilyn laji otetaan huomioon}$</div></foreignObject>
   <foreignObject x="78" y="595" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{ekvivalenttiannos}$</div></foreignObject>
   <rect x="78" y="620" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="623" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
+  <foreignObject x="82" y="621.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
   <path d="M4,649.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,660)">
   <circle cx="6" cy="26" r="4.5" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.2"/>
@@ -155,7 +155,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="654" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{etäisyys lähteestä muuttuu}$</div></foreignObject>
   <foreignObject x="78" y="679" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{pistemäinen lähde}$</div></foreignObject>
   <rect x="78" y="704" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="707" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
+  <foreignObject x="82" y="705.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
   <path d="M4,733.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,744)">
   <rect x="22" y="6" width="20" height="40" rx="2" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -171,7 +171,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="738" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{säteily läpäisee aineen}$</div></foreignObject>
   <foreignObject x="78" y="763" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heikeneminen}$</div></foreignObject>
   <rect x="78" y="788" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="791" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
+  <foreignObject x="82" y="789.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
   <path d="M4,817.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-2" viewBox="0 0 702 474" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso ensin, mikä suure tehtävässä annetaan, ja sitten, mikä tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on kuva. Fotonin taajuus tai aallonpituus: fotonin energia on Planckin vakio kertaa taajuus. Kuvassa on valoaalto, jonka aallonpituus lambda on merkitty ja jonka fotonin energia on h f. Valo irrottaa elektroneja: valosähköisessä ilmiössä fotonin energia on irrotustyö plus elektronin suurin liike-energia. Kuvassa valo osuu metallilevyyn ja levystä irtoaa elektroni, jolla on liike-energia E k. Atomi lähettää tai absorboi: kvanttihyppy, fotonin energia on ylemmän ja alemman energiatason erotus. Kuvassa on kaksi energiatasoa, E y ja E a, ja tasojen välillä lähtee fotoni, jonka energia on h f. Ydin hajoaa ajan kuluessa: hajoamislaki, jäljellä oleva määrä on alkumäärä kertaa e potenssiin miinus hajoamisvakio kertaa aika. Kuvassa on laskeva eksponenttikäyrä, joka alkaa arvosta N nolla. Montako hajoamista sekunnissa: aktiivisuus on hajoamisvakio kertaa ytimien määrä. Kuvassa on joukko ytimiä, N kappaletta, ja niistä lähtee säteilyä, aktiivisuus A. Ydinreaktion massaero: vapautuva energia on massaero kertaa valonnopeuden neliö. Kuvassa massa m yksi muuttuu kahdeksi kevyemmäksi hiukkaseksi, massaero on delta m, ja energiaa E vapautuu. Säteilyn laji otetaan huomioon: ekvivalenttiannos on säteilyn painokerroin kertaa absorboitunut annos. Kuvassa on kolme erilaista säteilyä, alfa, beeta ja gamma. Etäisyys lähteestä muuttuu: pistemäisen lähteen annosnopeus on kääntäen verrannollinen etäisyyden neliöön. Kuvassa pistemäinen lähde lähettää säteilyä kaikkiin suuntiin ja etäisyydet r ja kaksi r on merkitty. Säteily läpäisee aineen: heikennyslaki, intensiteetti on alkuintensiteetti kertaa e potenssiin miinus heikennyskerroin kertaa paksuus. Kuvassa leveä säteilykeila I nolla heikkenee ainekerroksen, paksuus x, läpi kapeammaksi keilaksi I." class="fig-rows2" style="max-width:100%;font-size:19px">
@@ -190,7 +190,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{tai aallonpituus}$</div></foreignObject>
   <foreignObject x="78" y="81" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fotonin energia}$</div></foreignObject>
   <rect x="78" y="106" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="109" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
+  <foreignObject x="82" y="107.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
   <path d="M4,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,51)">
   <rect x="2" y="46" width="60" height="11" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -208,7 +208,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="436" y="45" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{valo irrottaa elektroneja}$</div></foreignObject>
   <foreignObject x="436" y="70" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{valosähköinen ilmiö}$</div></foreignObject>
   <rect x="436" y="95" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="98" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
+  <foreignObject x="440" y="96.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
   <path d="M362,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,146)">
   <path d="M18,12 H50 M18,52 H50" fill="none" stroke="#1a4b2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -224,7 +224,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{atomi lähettää tai absorboi}$</div></foreignObject>
   <foreignObject x="78" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kvanttihyppy}$</div></foreignObject>
   <rect x="78" y="190" width="160" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="193" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{y} - E_\text{a}$</div></foreignObject>
+  <foreignObject x="82" y="191.5" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{y} - E_\text{a}$</div></foreignObject>
   <path d="M4,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,146)">
   <path d="M13,52 L62,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -233,13 +233,13 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <path d="M10.8,7.9 L13,4 L15.2,7.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="47.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$t$</div></foreignObject>
   <foreignObject x="18.5" y="-1" width="11" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
-  <foreignObject x="-3" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
+  <foreignObject x="-3.5" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
   <path d="M13.0,14.0 L14.1,16.7 L15.2,19.3 L16.3,21.7 L17.4,23.8 L18.5,25.9 L19.6,27.8 L20.7,29.5 L21.8,31.1 L22.9,32.7 L24.0,34.1 L25.1,35.3 L26.2,36.6 L27.3,37.7 L28.4,38.7 L29.5,39.7 L30.6,40.6 L31.7,41.4 L32.8,42.1 L33.9,42.9 L35.0,43.5 L36.1,44.1 L37.2,44.7 L38.3,45.2 L39.4,45.7 L40.5,46.2 L41.6,46.6 L42.7,47.0 L43.8,47.3 L44.9,47.7 L46.0,48.0 L47.1,48.3 L48.2,48.6 L49.3,48.8 L50.4,49.0 L51.5,49.2 L52.6,49.4 L53.7,49.6 L54.8,49.8 L55.9,50.0 L57.0,50.1" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <foreignObject x="436" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ydin hajoaa ajan kuluessa}$</div></foreignObject>
   <foreignObject x="436" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{hajoamislaki}$</div></foreignObject>
   <rect x="436" y="190" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="193" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
+  <foreignObject x="440" y="191.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
   <path d="M362,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,230)">
   <circle cx="11" cy="28" r="4" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
@@ -261,7 +261,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="238" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{montako hajoamista sekunnissa}$</div></foreignObject>
   <foreignObject x="78" y="263" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{aktiivisuus}$</div></foreignObject>
   <rect x="220" y="261" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="224" y="264" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
+  <foreignObject x="224" y="262.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
   <path d="M4,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,230)">
   <circle cx="13" cy="27" r="12" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -279,7 +279,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="436" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ydinreaktion massaero}$</div></foreignObject>
   <foreignObject x="436" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{vapautuva energia}$</div></foreignObject>
   <rect x="436" y="274" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="277" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
+  <foreignObject x="440" y="275.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
   <path d="M362,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,314)">
   <path d="M4,12 L28,12" fill="none" stroke="#d76a10" stroke-width="4" stroke-linecap="round"/>
@@ -296,7 +296,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="308" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{säteilyn laji otetaan huomioon}$</div></foreignObject>
   <foreignObject x="78" y="333" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{ekvivalenttiannos}$</div></foreignObject>
   <rect x="78" y="358" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="361" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
+  <foreignObject x="82" y="359.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
   <path d="M4,387.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,314)">
   <circle cx="6" cy="26" r="4.5" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.2"/>
@@ -313,7 +313,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="436" y="308" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{etäisyys lähteestä muuttuu}$</div></foreignObject>
   <foreignObject x="436" y="333" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{pistemäinen lähde}$</div></foreignObject>
   <rect x="436" y="358" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="361" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
+  <foreignObject x="440" y="359.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
   <path d="M362,387.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,398)">
   <rect x="22" y="6" width="20" height="40" rx="2" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -329,7 +329,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="392" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{säteily läpäisee aineen}$</div></foreignObject>
   <foreignObject x="78" y="417" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heikeneminen}$</div></foreignObject>
   <rect x="78" y="442" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="445" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
+  <foreignObject x="82" y="443.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
   <path d="M4,471.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-3" viewBox="0 0 1060 306" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso ensin, mikä suure tehtävässä annetaan, ja sitten, mikä tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on kuva. Fotonin taajuus tai aallonpituus: fotonin energia on Planckin vakio kertaa taajuus. Kuvassa on valoaalto, jonka aallonpituus lambda on merkitty ja jonka fotonin energia on h f. Valo irrottaa elektroneja: valosähköisessä ilmiössä fotonin energia on irrotustyö plus elektronin suurin liike-energia. Kuvassa valo osuu metallilevyyn ja levystä irtoaa elektroni, jolla on liike-energia E k. Atomi lähettää tai absorboi: kvanttihyppy, fotonin energia on ylemmän ja alemman energiatason erotus. Kuvassa on kaksi energiatasoa, E y ja E a, ja tasojen välillä lähtee fotoni, jonka energia on h f. Ydin hajoaa ajan kuluessa: hajoamislaki, jäljellä oleva määrä on alkumäärä kertaa e potenssiin miinus hajoamisvakio kertaa aika. Kuvassa on laskeva eksponenttikäyrä, joka alkaa arvosta N nolla. Montako hajoamista sekunnissa: aktiivisuus on hajoamisvakio kertaa ytimien määrä. Kuvassa on joukko ytimiä, N kappaletta, ja niistä lähtee säteilyä, aktiivisuus A. Ydinreaktion massaero: vapautuva energia on massaero kertaa valonnopeuden neliö. Kuvassa massa m yksi muuttuu kahdeksi kevyemmäksi hiukkaseksi, massaero on delta m, ja energiaa E vapautuu. Säteilyn laji otetaan huomioon: ekvivalenttiannos on säteilyn painokerroin kertaa absorboitunut annos. Kuvassa on kolme erilaista säteilyä, alfa, beeta ja gamma. Etäisyys lähteestä muuttuu: pistemäisen lähteen annosnopeus on kääntäen verrannollinen etäisyyden neliöön. Kuvassa pistemäinen lähde lähettää säteilyä kaikkiin suuntiin ja etäisyydet r ja kaksi r on merkitty. Säteily läpäisee aineen: heikennyslaki, intensiteetti on alkuintensiteetti kertaa e potenssiin miinus heikennyskerroin kertaa paksuus. Kuvassa leveä säteilykeila I nolla heikkenee ainekerroksen, paksuus x, läpi kapeammaksi keilaksi I." class="fig-rows3" style="max-width:100%;font-size:19px">
@@ -348,7 +348,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{tai aallonpituus}$</div></foreignObject>
   <foreignObject x="78" y="81" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{fotonin energia}$</div></foreignObject>
   <rect x="78" y="106" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="109" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
+  <foreignObject x="82" y="107.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
   <path d="M4,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,51)">
   <rect x="2" y="46" width="60" height="11" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -366,7 +366,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="436" y="45" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{valo irrottaa elektroneja}$</div></foreignObject>
   <foreignObject x="436" y="70" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{valosähköinen ilmiö}$</div></foreignObject>
   <rect x="436" y="95" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="98" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
+  <foreignObject x="440" y="96.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
   <path d="M362,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,51)">
   <path d="M18,12 H50 M18,52 H50" fill="none" stroke="#1a4b2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -382,7 +382,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="794" y="45" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{atomi lähettää tai absorboi}$</div></foreignObject>
   <foreignObject x="794" y="70" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kvanttihyppy}$</div></foreignObject>
   <rect x="794" y="95" width="160" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="98" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{y} - E_\text{a}$</div></foreignObject>
+  <foreignObject x="798" y="96.5" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{y} - E_\text{a}$</div></foreignObject>
   <path d="M720,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,146)">
   <path d="M13,52 L62,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -391,13 +391,13 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <path d="M10.8,7.9 L13,4 L15.2,7.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="47.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$t$</div></foreignObject>
   <foreignObject x="18.5" y="-1" width="11" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
-  <foreignObject x="-3" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
+  <foreignObject x="-3.5" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
   <path d="M13.0,14.0 L14.1,16.7 L15.2,19.3 L16.3,21.7 L17.4,23.8 L18.5,25.9 L19.6,27.8 L20.7,29.5 L21.8,31.1 L22.9,32.7 L24.0,34.1 L25.1,35.3 L26.2,36.6 L27.3,37.7 L28.4,38.7 L29.5,39.7 L30.6,40.6 L31.7,41.4 L32.8,42.1 L33.9,42.9 L35.0,43.5 L36.1,44.1 L37.2,44.7 L38.3,45.2 L39.4,45.7 L40.5,46.2 L41.6,46.6 L42.7,47.0 L43.8,47.3 L44.9,47.7 L46.0,48.0 L47.1,48.3 L48.2,48.6 L49.3,48.8 L50.4,49.0 L51.5,49.2 L52.6,49.4 L53.7,49.6 L54.8,49.8 L55.9,50.0 L57.0,50.1" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <foreignObject x="78" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ydin hajoaa ajan kuluessa}$</div></foreignObject>
   <foreignObject x="78" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{hajoamislaki}$</div></foreignObject>
   <rect x="78" y="190" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="193" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
+  <foreignObject x="82" y="191.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
   <path d="M4,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,146)">
   <circle cx="11" cy="28" r="4" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
@@ -419,7 +419,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="436" y="154" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{montako hajoamista sekunnissa}$</div></foreignObject>
   <foreignObject x="436" y="179" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{aktiivisuus}$</div></foreignObject>
   <rect x="578" y="177" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="582" y="180" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
+  <foreignObject x="582" y="178.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
   <path d="M362,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,146)">
   <circle cx="13" cy="27" r="12" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -437,7 +437,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="794" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{ydinreaktion massaero}$</div></foreignObject>
   <foreignObject x="794" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{vapautuva energia}$</div></foreignObject>
   <rect x="794" y="190" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="193" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
+  <foreignObject x="798" y="191.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
   <path d="M720,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,230)">
   <path d="M4,12 L28,12" fill="none" stroke="#d76a10" stroke-width="4" stroke-linecap="round"/>
@@ -454,7 +454,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="78" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{säteilyn laji otetaan huomioon}$</div></foreignObject>
   <foreignObject x="78" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{ekvivalenttiannos}$</div></foreignObject>
   <rect x="78" y="274" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="277" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
+  <foreignObject x="82" y="275.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
   <path d="M4,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,230)">
   <circle cx="6" cy="26" r="4.5" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.2"/>
@@ -471,7 +471,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="436" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{etäisyys lähteestä muuttuu}$</div></foreignObject>
   <foreignObject x="436" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{pistemäinen lähde}$</div></foreignObject>
   <rect x="436" y="274" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="277" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
+  <foreignObject x="440" y="275.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
   <path d="M362,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,230)">
   <rect x="22" y="6" width="20" height="40" rx="2" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -487,7 +487,7 @@ Yksi fotoni luovuttaa energiansa yhdelle elektronille.
   <foreignObject x="794" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{säteily läpäisee aineen}$</div></foreignObject>
   <foreignObject x="794" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{heikeneminen}$</div></foreignObject>
   <rect x="794" y="274" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="277" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
+  <foreignObject x="798" y="275.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
   <path d="M720,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 

@@ -32,7 +32,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="78" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{wavelength of a photon}$</div></foreignObject>
   <foreignObject x="78" y="103" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{photon energy}$</div></foreignObject>
   <rect x="229" y="101" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="233" y="104" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
+  <foreignObject x="233" y="102.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
   <path d="M4,129.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,140)">
   <rect x="2" y="46" width="60" height="11" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -50,7 +50,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="134" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light ejects electrons}$</div></foreignObject>
   <foreignObject x="78" y="159" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{photoelectric effect}$</div></foreignObject>
   <rect x="78" y="184" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="187" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
+  <foreignObject x="82" y="185.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
   <path d="M4,213.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,224)">
   <path d="M18,12 H50 M18,52 H50" fill="none" stroke="#1a4b2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -66,7 +66,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="218" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{an atom emits or absorbs}$</div></foreignObject>
   <foreignObject x="78" y="243" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{quantum jump}$</div></foreignObject>
   <rect x="78" y="268" width="160" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="271" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{u} - E_\text{l}$</div></foreignObject>
+  <foreignObject x="82" y="269.5" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{u} - E_\text{l}$</div></foreignObject>
   <path d="M4,297.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,302)">
   <path d="M13,52 L62,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -75,13 +75,13 @@ One photon gives its energy to one electron.
   <path d="M10.8,7.9 L13,4 L15.2,7.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="47.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$t$</div></foreignObject>
   <foreignObject x="18.5" y="-1" width="11" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
-  <foreignObject x="-3" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
+  <foreignObject x="-3.5" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
   <path d="M13.0,14.0 L14.1,16.7 L15.2,19.3 L16.3,21.7 L17.4,23.8 L18.5,25.9 L19.6,27.8 L20.7,29.5 L21.8,31.1 L22.9,32.7 L24.0,34.1 L25.1,35.3 L26.2,36.6 L27.3,37.7 L28.4,38.7 L29.5,39.7 L30.6,40.6 L31.7,41.4 L32.8,42.1 L33.9,42.9 L35.0,43.5 L36.1,44.1 L37.2,44.7 L38.3,45.2 L39.4,45.7 L40.5,46.2 L41.6,46.6 L42.7,47.0 L43.8,47.3 L44.9,47.7 L46.0,48.0 L47.1,48.3 L48.2,48.6 L49.3,48.8 L50.4,49.0 L51.5,49.2 L52.6,49.4 L53.7,49.6 L54.8,49.8 L55.9,50.0 L57.0,50.1" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <foreignObject x="78" y="310" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a nucleus decays as time passes}$</div></foreignObject>
   <foreignObject x="78" y="335" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{decay law}$</div></foreignObject>
   <rect x="191" y="333" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="336" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
+  <foreignObject x="195" y="334.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
   <path d="M4,369.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,374)">
   <circle cx="11" cy="28" r="4" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
@@ -103,7 +103,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="382" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how many decays per second}$</div></foreignObject>
   <foreignObject x="78" y="407" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{activity}$</div></foreignObject>
   <rect x="191" y="405" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="408" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
+  <foreignObject x="195" y="406.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
   <path d="M4,441.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,463)">
   <circle cx="13" cy="27" r="12" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -122,7 +122,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="468" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a nuclear reaction}$</div></foreignObject>
   <foreignObject x="78" y="493" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{released energy}$</div></foreignObject>
   <rect x="78" y="518" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="521" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
+  <foreignObject x="82" y="519.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
   <path d="M4,547.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,558)">
   <path d="M4,12 L28,12" fill="none" stroke="#d76a10" stroke-width="4" stroke-linecap="round"/>
@@ -139,7 +139,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="552" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the type of radiation matters}$</div></foreignObject>
   <foreignObject x="78" y="577" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{equivalent dose}$</div></foreignObject>
   <rect x="78" y="602" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="605" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
+  <foreignObject x="82" y="603.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
   <path d="M4,631.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,639)">
   <circle cx="6" cy="26" r="4.5" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.2"/>
@@ -157,7 +157,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="658" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the source changes}$</div></foreignObject>
   <foreignObject x="78" y="683" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{point source}$</div></foreignObject>
   <rect x="220" y="681" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="224" y="684" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
+  <foreignObject x="224" y="682.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
   <path d="M4,709.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,720)">
   <rect x="22" y="6" width="20" height="40" rx="2" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -173,7 +173,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="714" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{radiation passes through matter}$</div></foreignObject>
   <foreignObject x="78" y="739" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{attenuation}$</div></foreignObject>
   <rect x="78" y="764" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="767" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
+  <foreignObject x="82" y="765.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
   <path d="M4,793.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-2" viewBox="0 0 702 474" role="img" aria-label="Recognition chart: how do I know which law to use? First see which quantity the task gives, then which sign fits. Beside each sign is a picture. Photon frequency or wavelength: the photon energy is Planck&#x27;s constant times the frequency. The picture shows a light wave with its wavelength lambda marked and a photon energy of h f. Light releases electrons: in the photoelectric effect the photon energy is the work function plus the greatest kinetic energy of the electron. The picture shows light hitting a metal plate and an electron with kinetic energy E k leaving it. An atom emits or absorbs: a quantum jump, the photon energy is the difference of the upper and the lower energy level. The picture shows two energy levels, E y and E a, and a photon of energy h f leaving between them. A nucleus decays over time: the law of decay, the amount left is the initial amount times e to the power of minus the decay constant times time. The picture shows a falling exponential curve starting at N zero. How many decays per second: activity is the decay constant times the number of nuclei. The picture shows a set of N nuclei giving off radiation, the activity A. Mass difference of a nuclear reaction: the released energy is the mass difference times the square of the speed of light. The picture shows mass m one turning into two lighter particles, the mass difference delta m, and energy E released. The kind of radiation is taken into account: the equivalent dose is the radiation weighting factor times the absorbed dose. The picture shows three different kinds of radiation, alpha, beta and gamma. The distance from the source changes: the dose rate of a point source is inversely proportional to the square of the distance. The picture shows a point source radiating in all directions with the distances r and two r marked. Radiation passes through matter: the attenuation law, the intensity is the initial intensity times e to the power of minus the attenuation coefficient times the thickness. The picture shows a wide beam I zero narrowing to a thinner beam I after passing a layer of thickness x." class="fig-rows2" style="max-width:100%;font-size:19px">
@@ -192,7 +192,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="59" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{wavelength of a photon}$</div></foreignObject>
   <foreignObject x="78" y="84" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{photon energy}$</div></foreignObject>
   <rect x="229" y="82" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="233" y="85" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
+  <foreignObject x="233" y="83.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
   <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,40)">
   <rect x="2" y="46" width="60" height="11" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -210,7 +210,7 @@ One photon gives its energy to one electron.
   <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light ejects electrons}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{photoelectric effect}$</div></foreignObject>
   <rect x="436" y="84" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="87" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
+  <foreignObject x="440" y="85.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
   <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,124)">
   <path d="M18,12 H50 M18,52 H50" fill="none" stroke="#1a4b2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -226,7 +226,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{an atom emits or absorbs}$</div></foreignObject>
   <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{quantum jump}$</div></foreignObject>
   <rect x="78" y="168" width="160" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="171" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{u} - E_\text{l}$</div></foreignObject>
+  <foreignObject x="82" y="169.5" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{u} - E_\text{l}$</div></foreignObject>
   <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,124)">
   <path d="M13,52 L62,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -235,13 +235,13 @@ One photon gives its energy to one electron.
   <path d="M10.8,7.9 L13,4 L15.2,7.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="47.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$t$</div></foreignObject>
   <foreignObject x="18.5" y="-1" width="11" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
-  <foreignObject x="-3" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
+  <foreignObject x="-3.5" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
   <path d="M13.0,14.0 L14.1,16.7 L15.2,19.3 L16.3,21.7 L17.4,23.8 L18.5,25.9 L19.6,27.8 L20.7,29.5 L21.8,31.1 L22.9,32.7 L24.0,34.1 L25.1,35.3 L26.2,36.6 L27.3,37.7 L28.4,38.7 L29.5,39.7 L30.6,40.6 L31.7,41.4 L32.8,42.1 L33.9,42.9 L35.0,43.5 L36.1,44.1 L37.2,44.7 L38.3,45.2 L39.4,45.7 L40.5,46.2 L41.6,46.6 L42.7,47.0 L43.8,47.3 L44.9,47.7 L46.0,48.0 L47.1,48.3 L48.2,48.6 L49.3,48.8 L50.4,49.0 L51.5,49.2 L52.6,49.4 L53.7,49.6 L54.8,49.8 L55.9,50.0 L57.0,50.1" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <foreignObject x="436" y="132" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a nucleus decays as time passes}$</div></foreignObject>
   <foreignObject x="436" y="157" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{decay law}$</div></foreignObject>
   <rect x="549" y="155" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="553" y="158" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
+  <foreignObject x="553" y="156.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
   <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,219)">
   <circle cx="11" cy="28" r="4" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
@@ -263,7 +263,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="227" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how many decays per second}$</div></foreignObject>
   <foreignObject x="78" y="252" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{activity}$</div></foreignObject>
   <rect x="191" y="250" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="253" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
+  <foreignObject x="195" y="251.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
   <path d="M4,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,219)">
   <circle cx="13" cy="27" r="12" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -282,7 +282,7 @@ One photon gives its energy to one electron.
   <foreignObject x="436" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a nuclear reaction}$</div></foreignObject>
   <foreignObject x="436" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{released energy}$</div></foreignObject>
   <rect x="436" y="274" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="277" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
+  <foreignObject x="440" y="275.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
   <path d="M362,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,314)">
   <path d="M4,12 L28,12" fill="none" stroke="#d76a10" stroke-width="4" stroke-linecap="round"/>
@@ -299,7 +299,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="308" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the type of radiation matters}$</div></foreignObject>
   <foreignObject x="78" y="333" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{equivalent dose}$</div></foreignObject>
   <rect x="78" y="358" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="361" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
+  <foreignObject x="82" y="359.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
   <path d="M4,387.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,314)">
   <circle cx="6" cy="26" r="4.5" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.2"/>
@@ -317,7 +317,7 @@ One photon gives its energy to one electron.
   <foreignObject x="436" y="333" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the source changes}$</div></foreignObject>
   <foreignObject x="436" y="358" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{point source}$</div></foreignObject>
   <rect x="578" y="356" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="582" y="359" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
+  <foreignObject x="582" y="357.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
   <path d="M362,387.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,398)">
   <rect x="22" y="6" width="20" height="40" rx="2" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -333,7 +333,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="392" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{radiation passes through matter}$</div></foreignObject>
   <foreignObject x="78" y="417" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{attenuation}$</div></foreignObject>
   <rect x="78" y="442" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="445" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
+  <foreignObject x="82" y="443.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
   <path d="M4,471.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-3" viewBox="0 0 1060 306" role="img" aria-label="Recognition chart: how do I know which law to use? First see which quantity the task gives, then which sign fits. Beside each sign is a picture. Photon frequency or wavelength: the photon energy is Planck&#x27;s constant times the frequency. The picture shows a light wave with its wavelength lambda marked and a photon energy of h f. Light releases electrons: in the photoelectric effect the photon energy is the work function plus the greatest kinetic energy of the electron. The picture shows light hitting a metal plate and an electron with kinetic energy E k leaving it. An atom emits or absorbs: a quantum jump, the photon energy is the difference of the upper and the lower energy level. The picture shows two energy levels, E y and E a, and a photon of energy h f leaving between them. A nucleus decays over time: the law of decay, the amount left is the initial amount times e to the power of minus the decay constant times time. The picture shows a falling exponential curve starting at N zero. How many decays per second: activity is the decay constant times the number of nuclei. The picture shows a set of N nuclei giving off radiation, the activity A. Mass difference of a nuclear reaction: the released energy is the mass difference times the square of the speed of light. The picture shows mass m one turning into two lighter particles, the mass difference delta m, and energy E released. The kind of radiation is taken into account: the equivalent dose is the radiation weighting factor times the absorbed dose. The picture shows three different kinds of radiation, alpha, beta and gamma. The distance from the source changes: the dose rate of a point source is inversely proportional to the square of the distance. The picture shows a point source radiating in all directions with the distances r and two r marked. Radiation passes through matter: the attenuation law, the intensity is the initial intensity times e to the power of minus the attenuation coefficient times the thickness. The picture shows a wide beam I zero narrowing to a thinner beam I after passing a layer of thickness x." class="fig-rows3" style="max-width:100%;font-size:19px">
@@ -352,7 +352,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="59" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{wavelength of a photon}$</div></foreignObject>
   <foreignObject x="78" y="84" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{photon energy}$</div></foreignObject>
   <rect x="229" y="82" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="233" y="85" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
+  <foreignObject x="233" y="83.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = hf$</div></foreignObject>
   <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,40)">
   <rect x="2" y="46" width="60" height="11" rx="1" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -370,7 +370,7 @@ One photon gives its energy to one electron.
   <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{light ejects electrons}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{photoelectric effect}$</div></foreignObject>
   <rect x="436" y="84" width="190" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="87" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
+  <foreignObject x="440" y="85.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = W + E_\text{k,max}$</div></foreignObject>
   <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,40)">
   <path d="M18,12 H50 M18,52 H50" fill="none" stroke="#1a4b2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -386,7 +386,7 @@ One photon gives its energy to one electron.
   <foreignObject x="794" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{an atom emits or absorbs}$</div></foreignObject>
   <foreignObject x="794" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{quantum jump}$</div></foreignObject>
   <rect x="794" y="84" width="160" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="87" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{u} - E_\text{l}$</div></foreignObject>
+  <foreignObject x="798" y="85.5" width="152" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$hf = E_\text{u} - E_\text{l}$</div></foreignObject>
   <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,135)">
   <path d="M13,52 L62,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -395,13 +395,13 @@ One photon gives its energy to one electron.
   <path d="M10.8,7.9 L13,4 L15.2,7.9" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="47.5" y="53" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$t$</div></foreignObject>
   <foreignObject x="18.5" y="-1" width="11" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N$</div></foreignObject>
-  <foreignObject x="-3" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
+  <foreignObject x="-3.5" y="8" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$N_0$</div></foreignObject>
   <path d="M13.0,14.0 L14.1,16.7 L15.2,19.3 L16.3,21.7 L17.4,23.8 L18.5,25.9 L19.6,27.8 L20.7,29.5 L21.8,31.1 L22.9,32.7 L24.0,34.1 L25.1,35.3 L26.2,36.6 L27.3,37.7 L28.4,38.7 L29.5,39.7 L30.6,40.6 L31.7,41.4 L32.8,42.1 L33.9,42.9 L35.0,43.5 L36.1,44.1 L37.2,44.7 L38.3,45.2 L39.4,45.7 L40.5,46.2 L41.6,46.6 L42.7,47.0 L43.8,47.3 L44.9,47.7 L46.0,48.0 L47.1,48.3 L48.2,48.6 L49.3,48.8 L50.4,49.0 L51.5,49.2 L52.6,49.4 L53.7,49.6 L54.8,49.8 L55.9,50.0 L57.0,50.1" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <foreignObject x="78" y="143" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a nucleus decays as time passes}$</div></foreignObject>
   <foreignObject x="78" y="168" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{decay law}$</div></foreignObject>
   <rect x="191" y="166" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="169" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
+  <foreignObject x="195" y="167.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$N = N_0 e^{-\lambda t}$</div></foreignObject>
   <path d="M4,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,135)">
   <circle cx="11" cy="28" r="4" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.3"/>
@@ -423,7 +423,7 @@ One photon gives its energy to one electron.
   <foreignObject x="436" y="143" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{how many decays per second}$</div></foreignObject>
   <foreignObject x="436" y="168" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{activity}$</div></foreignObject>
   <rect x="549" y="166" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="553" y="169" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
+  <foreignObject x="553" y="167.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$A = \lambda N$</div></foreignObject>
   <path d="M362,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,135)">
   <circle cx="13" cy="27" r="12" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -442,7 +442,7 @@ One photon gives its energy to one electron.
   <foreignObject x="794" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{a nuclear reaction}$</div></foreignObject>
   <foreignObject x="794" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{released energy}$</div></foreignObject>
   <rect x="794" y="190" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="193" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
+  <foreignObject x="798" y="191.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$E = \Delta m c^2$</div></foreignObject>
   <path d="M720,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,230)">
   <path d="M4,12 L28,12" fill="none" stroke="#d76a10" stroke-width="4" stroke-linecap="round"/>
@@ -459,7 +459,7 @@ One photon gives its energy to one electron.
   <foreignObject x="78" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the type of radiation matters}$</div></foreignObject>
   <foreignObject x="78" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{equivalent dose}$</div></foreignObject>
   <rect x="78" y="274" width="110" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="277" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
+  <foreignObject x="82" y="275.5" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$H = w_\text{R} D$</div></foreignObject>
   <path d="M4,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,230)">
   <circle cx="6" cy="26" r="4.5" fill="#d76a10" stroke="#1a4b2e" stroke-width="1.2"/>
@@ -477,7 +477,7 @@ One photon gives its energy to one electron.
   <foreignObject x="436" y="249" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{the source changes}$</div></foreignObject>
   <foreignObject x="436" y="274" width="134" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{point source}$</div></foreignObject>
   <rect x="578" y="272" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="582" y="275" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
+  <foreignObject x="582" y="273.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\dot{H} \propto 1/r^2$</div></foreignObject>
   <path d="M362,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,230)">
   <rect x="22" y="6" width="20" height="40" rx="2" fill="#7d9a86" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -493,7 +493,7 @@ One photon gives its energy to one electron.
   <foreignObject x="794" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{radiation passes through matter}$</div></foreignObject>
   <foreignObject x="794" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{attenuation}$</div></foreignObject>
   <rect x="794" y="274" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="277" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
+  <foreignObject x="798" y="275.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = I_0 e^{-\mu x}$</div></foreignObject>
   <path d="M720,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 

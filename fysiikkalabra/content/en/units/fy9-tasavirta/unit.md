@@ -33,7 +33,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="64" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{charge flows in a time}$</div></foreignObject>
   <foreignObject x="78" y="89" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{current}$</div></foreignObject>
   <rect x="182" y="87" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="90" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = \Delta Q/\Delta t$</div></foreignObject>
+  <foreignObject x="186" y="88.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = \Delta Q/\Delta t$</div></foreignObject>
   <path d="M4,123.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,128)">
   <path d="M8,29 V16 H22 M38,16 H56 V54 H8 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -50,7 +50,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="136" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{voltage and current are known}$</div></foreignObject>
   <foreignObject x="78" y="161" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{resistance}$</div></foreignObject>
   <rect x="210" y="159" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="214" y="162" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = RI$</div></foreignObject>
+  <foreignObject x="214" y="160.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = RI$</div></foreignObject>
   <path d="M4,195.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,203)">
   <rect x="3" y="20" width="42" height="20" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -66,7 +66,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="222" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{material of a wire}$</div></foreignObject>
   <foreignObject x="78" y="247" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{resistance}$</div></foreignObject>
   <rect x="210" y="245" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="214" y="248" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R = \rho\ell/A$</div></foreignObject>
+  <foreignObject x="214" y="246.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R = \rho\ell/A$</div></foreignObject>
   <path d="M4,273.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,284)">
   <path d="M8,29 V18 H13 M29,18 H35 M51,18 H56 V54 H8 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -83,7 +83,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="278" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{connected in series}$</div></foreignObject>
   <foreignObject x="78" y="303" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{same current}$</div></foreignObject>
   <rect x="78" y="328" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="331" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R_\text{tot} = \Sigma R$</div></foreignObject>
+  <foreignObject x="82" y="329.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R_\text{tot} = \Sigma R$</div></foreignObject>
   <path d="M4,357.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,368)">
   <path d="M7,29 V10 H42 M7,35 V54 H42 M19,10 V24 M19,40 V54 M42,10 V24 M42,40 V54" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -101,7 +101,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="362" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{connected in parallel}$</div></foreignObject>
   <foreignObject x="78" y="387" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{same voltage}$</div></foreignObject>
   <rect x="78" y="412" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="415" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$1/R_\text{tot} = \Sigma 1/R$</div></foreignObject>
+  <foreignObject x="82" y="413.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$1/R_\text{tot} = \Sigma 1/R$</div></foreignObject>
   <path d="M4,441.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,452)">
   <path d="M2,32 H28 L58,10 M28,32 L58,54" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -119,7 +119,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="446" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{current branches}$</div></foreignObject>
   <foreignObject x="78" y="471" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{junction}$</div></foreignObject>
   <rect x="78" y="496" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="499" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma I_\text{in} = \Sigma I_\text{out}$</div></foreignObject>
+  <foreignObject x="82" y="497.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma I_\text{in} = \Sigma I_\text{out}$</div></foreignObject>
   <path d="M4,525.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,530)">
   <path d="M10,29 V18 H16 M30,18 H38 M52,18 H60 V58 H10 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -131,12 +131,12 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="35" y="-1" width="26" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta V_2$</div></foreignObject>
   <path d="M37,30 a10,10 0 1 1 -10,10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M23,43.5 L27,39.5 L31,43.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="13.5" y="24" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\varepsilon$</div></foreignObject>
+  <foreignObject x="15.5" y="24" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\varepsilon$</div></foreignObject>
   </g>
   <foreignObject x="78" y="538" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{closed loop}$</div></foreignObject>
   <foreignObject x="78" y="563" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{voltages}$</div></foreignObject>
   <rect x="191" y="561" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="564" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
+  <foreignObject x="195" y="562.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
   <path d="M4,597.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,602)">
   <path d="M8,29 V20 H22 M38,20 H56 V56 H8 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -154,7 +154,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="610" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{power or energy of a device}$</div></foreignObject>
   <foreignObject x="78" y="635" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{power}$</div></foreignObject>
   <rect x="162" y="633" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="166" y="636" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UI$</div></foreignObject>
+  <foreignObject x="166" y="634.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UI$</div></foreignObject>
   <path d="M4,669.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,691)">
   <rect x="2" y="5" width="27" height="55" rx="4" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-dasharray="3 2.5"/>
@@ -174,7 +174,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="696" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{internal resistance}$</div></foreignObject>
   <foreignObject x="78" y="721" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{derive by a loop}$</div></foreignObject>
   <rect x="78" y="746" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="749" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
+  <foreignObject x="82" y="747.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
   <path d="M4,775.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-2" viewBox="0 0 702 450" role="img" aria-label="Recognition chart: how do I know which law to use? Draw the circuit diagram first and see which sign of the task fits. Beside each sign is a circuit picture. Charge passes in a time: current is charge divided by time. The picture shows positive charges passing through the cross-section of a wire, the charge delta Q, with the current I pointing right. Voltage and current are known: resistance follows from Ohm&#x27;s law, voltage is resistance times current. The picture shows a cell and a resistor R with a voltage U across it and a current I through it. Dimensions and material of a wire: resistance is resistivity times length divided by cross-sectional area. The picture shows a wire of length l, cross-sectional area A and resistivity rho. In series: the current is the same and the total resistance is the sum of the resistances. The picture shows a cell and two resistors R one and R two one after another in the same circuit, current I. In parallel: the voltage is the same and the reciprocal of the total resistance is the sum of the reciprocals. The picture shows two resistors R one and R two connected in parallel across a cell. The current branches: the currents into a junction add up to the currents out. The picture shows a current I one entering a junction and splitting into currents I two and I three. Closed loop: the voltages add up to zero. The picture shows a loop with the source voltage epsilon and the resistor voltages delta V one and delta V two, and an arrow going round the loop. Power or energy of a device: power is voltage times current. The picture shows a lamp across a cell, with the lamp voltage U and the current I. A cell has an internal resistance: find the terminal voltage by going round the loop, the voltages add up to zero. The picture shows the source voltage epsilon and the internal resistance r inside the cell, marked with a dashed line, and an external resistor R in the circuit." class="fig-rows2" style="max-width:100%;font-size:19px">
@@ -200,7 +200,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="42" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{charge flows in a time}$</div></foreignObject>
   <foreignObject x="78" y="67" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{current}$</div></foreignObject>
   <rect x="182" y="65" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="68" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = \Delta Q/\Delta t$</div></foreignObject>
+  <foreignObject x="186" y="66.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = \Delta Q/\Delta t$</div></foreignObject>
   <path d="M4,101.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,34)">
   <path d="M8,29 V16 H22 M38,16 H56 V54 H8 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -217,7 +217,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="436" y="42" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{voltage and current are known}$</div></foreignObject>
   <foreignObject x="436" y="67" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{resistance}$</div></foreignObject>
   <rect x="568" y="65" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="572" y="68" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = RI$</div></foreignObject>
+  <foreignObject x="572" y="66.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = RI$</div></foreignObject>
   <path d="M362,101.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,112)">
   <rect x="3" y="20" width="42" height="20" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -233,7 +233,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="131" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{material of a wire}$</div></foreignObject>
   <foreignObject x="78" y="156" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{resistance}$</div></foreignObject>
   <rect x="210" y="154" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="214" y="157" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R = \rho\ell/A$</div></foreignObject>
+  <foreignObject x="214" y="155.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R = \rho\ell/A$</div></foreignObject>
   <path d="M4,185.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,112)">
   <path d="M8,29 V18 H13 M29,18 H35 M51,18 H56 V54 H8 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -250,7 +250,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="436" y="106" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{connected in series}$</div></foreignObject>
   <foreignObject x="436" y="131" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{same current}$</div></foreignObject>
   <rect x="436" y="156" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="159" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R_\text{tot} = \Sigma R$</div></foreignObject>
+  <foreignObject x="440" y="157.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R_\text{tot} = \Sigma R$</div></foreignObject>
   <path d="M362,185.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,196)">
   <path d="M7,29 V10 H42 M7,35 V54 H42 M19,10 V24 M19,40 V54 M42,10 V24 M42,40 V54" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -268,7 +268,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="190" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{connected in parallel}$</div></foreignObject>
   <foreignObject x="78" y="215" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{same voltage}$</div></foreignObject>
   <rect x="78" y="240" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="243" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$1/R_\text{tot} = \Sigma 1/R$</div></foreignObject>
+  <foreignObject x="82" y="241.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$1/R_\text{tot} = \Sigma 1/R$</div></foreignObject>
   <path d="M4,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,196)">
   <path d="M2,32 H28 L58,10 M28,32 L58,54" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -286,7 +286,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="436" y="190" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{current branches}$</div></foreignObject>
   <foreignObject x="436" y="215" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{junction}$</div></foreignObject>
   <rect x="436" y="240" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="243" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma I_\text{in} = \Sigma I_\text{out}$</div></foreignObject>
+  <foreignObject x="440" y="241.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma I_\text{in} = \Sigma I_\text{out}$</div></foreignObject>
   <path d="M362,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,274)">
   <path d="M10,29 V18 H16 M30,18 H38 M52,18 H60 V58 H10 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -298,12 +298,12 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="35" y="-1" width="26" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta V_2$</div></foreignObject>
   <path d="M37,30 a10,10 0 1 1 -10,10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M23,43.5 L27,39.5 L31,43.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="13.5" y="24" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\varepsilon$</div></foreignObject>
+  <foreignObject x="15.5" y="24" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\varepsilon$</div></foreignObject>
   </g>
   <foreignObject x="78" y="282" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{closed loop}$</div></foreignObject>
   <foreignObject x="78" y="307" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{voltages}$</div></foreignObject>
   <rect x="191" y="305" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="308" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
+  <foreignObject x="195" y="306.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
   <path d="M4,341.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,274)">
   <path d="M8,29 V20 H22 M38,20 H56 V56 H8 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -321,7 +321,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="436" y="282" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{power or energy of a device}$</div></foreignObject>
   <foreignObject x="436" y="307" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{power}$</div></foreignObject>
   <rect x="520" y="305" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="524" y="308" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UI$</div></foreignObject>
+  <foreignObject x="524" y="306.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UI$</div></foreignObject>
   <path d="M362,341.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,363)">
   <rect x="2" y="5" width="27" height="55" rx="4" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-dasharray="3 2.5"/>
@@ -341,7 +341,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="368" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{internal resistance}$</div></foreignObject>
   <foreignObject x="78" y="393" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{derive by a loop}$</div></foreignObject>
   <rect x="78" y="418" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="421" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
+  <foreignObject x="82" y="419.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
   <path d="M4,447.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 <svg data-fig="kartta-3" viewBox="0 0 1060 300" role="img" aria-label="Recognition chart: how do I know which law to use? Draw the circuit diagram first and see which sign of the task fits. Beside each sign is a circuit picture. Charge passes in a time: current is charge divided by time. The picture shows positive charges passing through the cross-section of a wire, the charge delta Q, with the current I pointing right. Voltage and current are known: resistance follows from Ohm&#x27;s law, voltage is resistance times current. The picture shows a cell and a resistor R with a voltage U across it and a current I through it. Dimensions and material of a wire: resistance is resistivity times length divided by cross-sectional area. The picture shows a wire of length l, cross-sectional area A and resistivity rho. In series: the current is the same and the total resistance is the sum of the resistances. The picture shows a cell and two resistors R one and R two one after another in the same circuit, current I. In parallel: the voltage is the same and the reciprocal of the total resistance is the sum of the reciprocals. The picture shows two resistors R one and R two connected in parallel across a cell. The current branches: the currents into a junction add up to the currents out. The picture shows a current I one entering a junction and splitting into currents I two and I three. Closed loop: the voltages add up to zero. The picture shows a loop with the source voltage epsilon and the resistor voltages delta V one and delta V two, and an arrow going round the loop. Power or energy of a device: power is voltage times current. The picture shows a lamp across a cell, with the lamp voltage U and the current I. A cell has an internal resistance: find the terminal voltage by going round the loop, the voltages add up to zero. The picture shows the source voltage epsilon and the internal resistance r inside the cell, marked with a dashed line, and an external resistor R in the circuit." class="fig-rows3" style="max-width:100%;font-size:19px">
@@ -367,7 +367,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="45" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{charge flows in a time}$</div></foreignObject>
   <foreignObject x="78" y="70" width="96" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{current}$</div></foreignObject>
   <rect x="182" y="68" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="186" y="71" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = \Delta Q/\Delta t$</div></foreignObject>
+  <foreignObject x="186" y="69.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$I = \Delta Q/\Delta t$</div></foreignObject>
   <path d="M4,107.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,37)">
   <path d="M8,29 V16 H22 M38,16 H56 V54 H8 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -384,7 +384,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="436" y="45" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{voltage and current are known}$</div></foreignObject>
   <foreignObject x="436" y="70" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{resistance}$</div></foreignObject>
   <rect x="568" y="68" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="572" y="71" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = RI$</div></foreignObject>
+  <foreignObject x="572" y="69.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$U = RI$</div></foreignObject>
   <path d="M362,107.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,37)">
   <rect x="3" y="20" width="42" height="20" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
@@ -400,7 +400,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="794" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{material of a wire}$</div></foreignObject>
   <foreignObject x="794" y="81" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{resistance}$</div></foreignObject>
   <rect x="926" y="79" width="120" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="930" y="82" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R = \rho\ell/A$</div></foreignObject>
+  <foreignObject x="930" y="80.5" width="112" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R = \rho\ell/A$</div></foreignObject>
   <path d="M720,107.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,118)">
   <path d="M8,29 V18 H13 M29,18 H35 M51,18 H56 V54 H8 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -417,7 +417,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="78" y="112" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{connected in series}$</div></foreignObject>
   <foreignObject x="78" y="137" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{same current}$</div></foreignObject>
   <rect x="78" y="162" width="140" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="165" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R_\text{tot} = \Sigma R$</div></foreignObject>
+  <foreignObject x="82" y="163.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$R_\text{tot} = \Sigma R$</div></foreignObject>
   <path d="M4,191.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,118)">
   <path d="M7,29 V10 H42 M7,35 V54 H42 M19,10 V24 M19,40 V54 M42,10 V24 M42,40 V54" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -435,7 +435,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="436" y="112" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{connected in parallel}$</div></foreignObject>
   <foreignObject x="436" y="137" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{same voltage}$</div></foreignObject>
   <rect x="436" y="162" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="165" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$1/R_\text{tot} = \Sigma 1/R$</div></foreignObject>
+  <foreignObject x="440" y="163.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$1/R_\text{tot} = \Sigma 1/R$</div></foreignObject>
   <path d="M362,191.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,118)">
   <path d="M2,32 H28 L58,10 M28,32 L58,54" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -453,7 +453,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="794" y="112" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{current branches}$</div></foreignObject>
   <foreignObject x="794" y="137" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{junction}$</div></foreignObject>
   <rect x="794" y="162" width="150" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="165" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma I_\text{in} = \Sigma I_\text{out}$</div></foreignObject>
+  <foreignObject x="798" y="163.5" width="142" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma I_\text{in} = \Sigma I_\text{out}$</div></foreignObject>
   <path d="M720,191.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,213)">
   <path d="M10,29 V18 H16 M30,18 H38 M52,18 H60 V58 H10 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -465,12 +465,12 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="35" y="-1" width="26" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta V_2$</div></foreignObject>
   <path d="M37,30 a10,10 0 1 1 -10,10" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M23,43.5 L27,39.5 L31,43.5" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <foreignObject x="13.5" y="24" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\varepsilon$</div></foreignObject>
+  <foreignObject x="15.5" y="24" width="9" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\varepsilon$</div></foreignObject>
   </g>
   <foreignObject x="78" y="221" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{closed loop}$</div></foreignObject>
   <foreignObject x="78" y="246" width="105" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{voltages}$</div></foreignObject>
   <rect x="191" y="244" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="195" y="247" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
+  <foreignObject x="195" y="245.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
   <path d="M4,297.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,213)">
   <path d="M8,29 V20 H22 M38,20 H56 V56 H8 V35" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -488,7 +488,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="436" y="221" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{power or energy of a device}$</div></foreignObject>
   <foreignObject x="436" y="246" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{power}$</div></foreignObject>
   <rect x="520" y="244" width="100" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="524" y="247" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UI$</div></foreignObject>
+  <foreignObject x="524" y="245.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UI$</div></foreignObject>
   <path d="M362,297.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(720,213)">
   <rect x="2" y="5" width="27" height="55" rx="4" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-dasharray="3 2.5"/>
@@ -508,7 +508,7 @@ In a direct-current circuit the source maintains a **voltage**, and the voltage 
   <foreignObject x="794" y="218" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{internal resistance}$</div></foreignObject>
   <foreignObject x="794" y="243" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{derive by a loop}$</div></foreignObject>
   <rect x="794" y="268" width="130" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="271" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
+  <foreignObject x="798" y="269.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Sigma\Delta V = 0$</div></foreignObject>
   <path d="M720,297.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 

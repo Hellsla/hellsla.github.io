@@ -174,7 +174,7 @@ def kartta(cols=1):
         (r"\text{polttoaine, lämpöarvo}", r"\to\ \text{palamislämpö}", r"Q = Hm", 76, _en_poltto),
         (r"\text{voima siirtää matkan}", r"\to\ \text{työ}", r"W = Fs", 76, _en_tyo),
     ]
-    return K.rivit("fy9en-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{energialajit ensin, sitten tunnusmerkki}", rows, cols)
+    return K.rivit("fy9en-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{energialajit ensin, sitten tunnusmerkki}", rows, cols, mid=True)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita luettelemalla energialajit ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. '

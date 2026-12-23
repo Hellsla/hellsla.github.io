@@ -205,7 +205,7 @@ def _tv_silmukka(f):
     _vastus(f, 23, 18); _vastus(f, 45, 18)
     it(f, 19, 6, r"\Delta V_1", "middle", 12, 26); it(f, 48, 6, r"\Delta V_2", "middle", 12, 26)
     iline(f, "M37,30 a10,10 0 1 1 -10,10", O, 2); iline(f, "M23,43.5 L27,39.5 L31,43.5", O, 2)
-    it(f, 18, 31, r"\varepsilon", "middle", 12, 9)
+    it(f, 20, 31, r"\varepsilon", "middle", 12, 9)
 
 
 def _tv_teho(f):
@@ -242,7 +242,7 @@ def kartta(cols=1):
         (r"\text{laitteen teho tai energia}", r"\to\ \text{teho}", r"P = UI", 100, _tv_teho),
         (r"\text{paristolla on sisäinen vastus}", r"\to\ \text{johda silmukalla}", r"\Sigma\Delta V = 0", 130, _tv_sisainen),
     ]
-    return K.rivit("fy9tv-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{piirrä kytkentä ensin, sitten tunnusmerkki}", rows, cols)
+    return K.rivit("fy9tv-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{piirrä kytkentä ensin, sitten tunnusmerkki}", rows, cols, mid=True)
 
 
 ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä kytkentäkaavio ensin ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on piirikuva. '
