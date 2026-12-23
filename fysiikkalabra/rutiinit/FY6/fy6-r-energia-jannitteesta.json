@@ -1,0 +1,185 @@
+{
+ "v": 1,
+ "id": "fy6-r-energia-jannitteesta",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-12"
+ ],
+ "taito": "kentan-antama-energia",
+ "siemen": 20262310,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ioni",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "q": {
+     "yksikko": "eV/V",
+     "sn": 1
+    },
+    "U": {
+     "yksikko": "kV",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "alfa",
+     "alue": {
+      "q": [
+       "2",
+       "2"
+      ],
+      "U": [
+       "0.101",
+       "9.99"
+      ]
+     }
+    },
+    {
+     "id": "ioni",
+     "alue": {
+      "q": [
+       "3",
+       "3"
+      ],
+      "U": [
+       "0.101",
+       "9.99"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "q*U",
+    "yksikko": "keV",
+    "sn": "U",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ioni-yksi-e",
+     "kaava": "U"
+    },
+    {
+     "id": "ioni-kv",
+     "kaava": "q*U*1000"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-kentta.png"
+  },
+  {
+   "id": "pallo",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "Q": {
+     "yksikko": "nC",
+     "sn": 3
+    },
+    "U": {
+     "yksikko": "kV",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pallo",
+     "alue": {
+      "Q": [
+       "10.0",
+       "99.0"
+      ],
+      "U": [
+       "1.01",
+       "9.99"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "Q*U",
+    "yksikko": "µJ",
+    "sn": [
+     "Q",
+     "U"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "pallo-jako",
+     "kaava": "Q/U"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-kentta.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ioni",
+   "syote": {
+    "q": "2",
+    "U": "2.50"
+   },
+   "vastaus": "5.00"
+  },
+  {
+   "variantti": "ioni",
+   "syote": {
+    "q": "2",
+    "U": "0.101"
+   },
+   "vastaus": "0.202"
+  },
+  {
+   "variantti": "ioni",
+   "syote": {
+    "q": "3",
+    "U": "9.99"
+   },
+   "vastaus": "30.0"
+  },
+  {
+   "variantti": "ioni",
+   "syote": {
+    "q": "2",
+    "U": "9.99"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "pallo",
+   "syote": {
+    "Q": "25.0",
+    "U": "3.20"
+   },
+   "vastaus": "80.0"
+  },
+  {
+   "variantti": "pallo",
+   "syote": {
+    "Q": "99.0",
+    "U": "9.99"
+   },
+   "vastaus": "989"
+  },
+  {
+   "variantti": "pallo",
+   "syote": {
+    "Q": "47.0",
+    "U": "2.30"
+   },
+   "vastaus": "108"
+  },
+  {
+   "variantti": "pallo",
+   "syote": {
+    "Q": "20.3",
+    "U": "4.58"
+   },
+   "vastaus": "93.0"
+  }
+ ]
+}

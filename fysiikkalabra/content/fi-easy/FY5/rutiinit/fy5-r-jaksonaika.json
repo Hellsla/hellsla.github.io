@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "nimi": "Jaksonaika",
+ "variantit": {
+  "jousi": {
+   "tilanne": {
+    "*": "Punnus värähtelee jousen päässä. Punnuksen massa on ${{m}}\\,\\text{kg}$. Jousivakio (jousen jäykkyys) on ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "Mikä on jaksonaika (yhden edestakaisen liikkeen kesto)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $k={{k}}\\,\\text{N/m}$. Kysytty: jaksonaika $T$",
+    "**Periaate.** Jousessa jaksonaika riippuu massasta ja jousivakiosta. Liikkeen laajuus ei vaikuta.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $T=2\\pi\\sqrt{\\dfrac{ {{m}}\\,\\text{kg} }{ {{k}}\\,\\text{N/m} }}$",
+    "**Vastaus.** $T={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Iso massa hidastaa värähtelyä. Jäykkä jousi nopeuttaa sitä."
+   ],
+   "kuva_alt": "Kuvassa punnus on jousen päässä. Jousi on kiinni seinässä."
+  },
+  "heiluri": {
+   "tilanne": {
+    "*": "Heilurin pituus on ${{l}}\\,\\text{m}$. Heiluri heilahtaa vain vähän puolelta toiselle."
+   },
+   "kysymys": "Mikä on jaksonaika (yhden edestakaisen liikkeen kesto)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{m}$, $g=9{,}81\\,\\text{m/s}^2$. Kysytty: jaksonaika $T$",
+    "**Periaate.** Kun heiluri heilahtaa vähän, jaksonaika riippuu langan pituudesta ja putoamiskiihtyvyydestä. Massa ei vaikuta.",
+    "**Kaava.** $T=2\\pi\\sqrt{\\dfrac{l}{g}}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $T=2\\pi\\sqrt{\\dfrac{ {{l}}\\,\\text{m} }{ 9{,}81\\,\\text{m/s}^2 }}$",
+    "**Vastaus.** $T={{a}}\\,\\text{s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Metrin heilurin jaksonaika on noin $2\\,\\text{s}$. Pidempi heiluri on hitaampi."
+   ],
+   "kuva_alt": "Kuvassa punnus roikkuu langassa. Langan pituus on l."
+  }
+ },
+ "virheet": {
+  "nurin": "Juuren sisällä suureet ovat väärin päin.",
+  "ilman-juurta": "Muista ottaa neliöjuuri.",
+  "ilman-kaksipii": "Kaavassa on myös $2\\pi$."
+ }
+}

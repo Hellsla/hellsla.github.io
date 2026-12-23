@@ -6,8 +6,18 @@
   const frame = document.querySelector('iframe.ajastin-kehys');
   if (!frame) return;
   const full = () => document.fullscreenElement === frame;
+  const min = parseFloat(new URLSearchParams(location.search).get('min'));   // ajastin.html?min=10
+  if (min > 0 && min <= 999) frame.setAttribute('src', frame.getAttribute('src').replace(/([?&]min=)[^&]*/, '$1' + min));
   let want = false;
   const settle = () => { if (!want && full() && document.exitFullscreen) document.exitFullscreen().catch(() => {}); };
+  // Space and F work also before the frame has been clicked: they are passed on to the ring timer
+  addEventListener('keydown', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || (e.target !== document.body && e.target !== document.documentElement)) return;
+    const key = e.key.toLowerCase();
+    if (key !== ' ' && key !== 'f') return;
+    e.preventDefault();
+    frame.contentWindow.postMessage({ kehaajastin: 'key', key }, '*');
+  });
   addEventListener('message', (e) => {
     if (e.source !== frame.contentWindow || !e.data) return;
     if (e.data.kehaajastin === 'h' && !full() && e.data.h > 0) frame.style.height = e.data.h + 'px';

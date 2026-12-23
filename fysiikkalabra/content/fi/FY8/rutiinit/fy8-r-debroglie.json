@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Elektronin de Broglien aallonpituus",
+ "variantit": {
+  "debroglie-v": {
+   "tilanne": {
+    "rako": "Elektronien kaksoisrakokokeessa jokainen elektroni liikkuu nopeudella ${{v}}\\cdot10^{6}\\,\\text{m/s}$. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja elektronin massa $m_\\text{e}=9{,}109\\cdot10^{-31}\\,\\text{kg}$.",
+    "putki": "Tyhjiöputkessa elektronisuihkun elektronit liikkuvat nopeudella ${{v}}\\cdot10^{6}\\,\\text{m/s}$. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja elektronin massa $m_\\text{e}=9{,}109\\cdot10^{-31}\\,\\text{kg}$.",
+    "kide": "Kidediffraktiokokeessa elektronit osuvat ohueen kiteeseen nopeudella ${{v}}\\cdot10^{6}\\,\\text{m/s}$. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja elektronin massa $m_\\text{e}=9{,}109\\cdot10^{-31}\\,\\text{kg}$."
+   },
+   "kysymys": "Mikä on elektronin de Broglien aallonpituus yksikössä $\\text{pm}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\cdot10^{6}\\,\\text{m/s}$, $h$ ja $m_\\text{e}$. Kysytty: aallonpituus $\\lambda$ yksikössä $\\text{pm}$.",
+    "**Periaate.** Liikkuvalla hiukkasella on de Broglien aallonpituus, joka on sitä lyhyempi, mitä suurempi on hiukkasen liikemäärä.",
+    "**Kaava.** $\\lambda=\\dfrac{h}{p}$ ja $p=m_\\text{e}v$, joten $\\lambda=\\dfrac{h}{m_\\text{e}v}$.",
+    "**Muunnokset.** $1\\,\\text{pm}=10^{-12}\\,\\text{m}$. Nopeus on jo yksikössä $\\text{m/s}$, kun kymmenpotenssi on mukana.",
+    "**Sijoitus.** $\\begin{aligned}\\lambda&=\\dfrac{6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}}{9{,}109\\cdot10^{-31}\\,\\text{kg}\\cdot v}\\\\v&={{v}}\\cdot10^{6}\\,\\text{m/s}\\end{aligned}$",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{pm}$. Annetuissa arvoissa on kolme merkitsevää numeroa, joten vastauksessa on kolme.",
+    "**Järkevyys.** Aallonpituus on atomien koon ($10^{-10}\\,\\text{m}$) luokkaa, joten se voi näkyä diffraktiona kiteessä. Nopeus on alle $4\\,\\%$ valon nopeudesta, joten suhteellisuuskorjausta ei tarvita."
+   ]
+  },
+  "debroglie-u": {
+   "tilanne": {
+    "tykki": "Elektronitykissä elektroni kiihdytetään levosta jännitteellä ${{U}}\\,\\text{V}$. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja elektronin massa $m_\\text{e}=9{,}109\\cdot10^{-31}\\,\\text{kg}$. Alkeisvaraus on $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "pinta": "Kiteen pintaa tutkitaan elektroneilla, jotka on kiihdytetty levosta jännitteellä ${{U}}\\,\\text{V}$. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja elektronin massa $m_\\text{e}=9{,}109\\cdot10^{-31}\\,\\text{kg}$. Alkeisvaraus on $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "putki": "Diffraktioputkessa elektroni kiihdytetään levosta jännitteellä ${{U}}\\,\\text{V}$ ennen kuin se osuu grafiittikalvoon. Planckin vakio on $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja elektronin massa $m_\\text{e}=9{,}109\\cdot10^{-31}\\,\\text{kg}$. Alkeisvaraus on $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on elektronin de Broglien aallonpituus yksikössä $\\text{pm}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $h$, $m_\\text{e}$ ja $e$. Kysytty: aallonpituus $\\lambda$ yksikössä $\\text{pm}$.",
+    "**Periaate.** Sähkökenttä tekee elektroniin työn $eU$, joka muuttuu liike-energiaksi. Liike-energiasta saadaan liikemäärä, ja liikemäärästä de Broglien aallonpituus.",
+    "**Kaava.** $eU=\\dfrac{p^2}{2m_\\text{e}}$, joten $p=\\sqrt{2m_\\text{e}eU}$ ja $\\lambda=\\dfrac{h}{p}=\\dfrac{h}{\\sqrt{2m_\\text{e}eU}}$.",
+    "**Muunnokset.** $1\\,\\text{pm}=10^{-12}\\,\\text{m}$. Muut yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $\\begin{aligned}\\lambda&=\\dfrac{6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}}{\\sqrt{D}}\\\\D&=2\\cdot9{,}109\\cdot10^{-31}\\,\\text{kg}\\\\&\\quad\\cdot1{,}602\\cdot10^{-19}\\,\\text{C}\\cdot{{U}}\\,\\text{V}\\end{aligned}$",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{pm}$. Annetuissa arvoissa on kolme merkitsevää numeroa, joten vastauksessa on kolme.",
+    "**Järkevyys.** Aallonpituus on atomien koon luokkaa, joten elektronit voivat diffraktoitua kiteessä. Suurempi jännite antaisi lyhyemmän aallonpituuden."
+   ]
+  }
+ },
+ "virheet": {
+  "db-v-ei-potenssia": "Nopeudesta puuttuu kymmenpotenssi $10^{6}$. Sijoita koko nopeus, myös $10^{6}$.",
+  "db-v-metreina": "Tulos on metreinä. Muunna se pikometreiksi: $1\\,\\text{pm}=10^{-12}\\,\\text{m}$.",
+  "db-v-kaanteinen": "Jako on väärin päin. De Broglien aallonpituus on $\\lambda=h/p$, jossa $p$ on nimittäjässä.",
+  "db-u-ei-kaksi": "Juuren alta puuttuu tekijä 2. Koska $eU=p^2/(2m_\\text{e})$, liikemäärä on $p=\\sqrt{2m_\\text{e}eU}$.",
+  "db-u-ei-juurta": "Neliöjuuri puuttuu. Liikemäärä on $p=\\sqrt{2m_\\text{e}eU}$, ei $2m_\\text{e}eU$.",
+  "db-u-metreina": "Tulos on metreinä. Muunna se pikometreiksi: $1\\,\\text{pm}=10^{-12}\\,\\text{m}$."
+ }
+}

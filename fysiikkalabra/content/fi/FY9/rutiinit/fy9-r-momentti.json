@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Voiman momentti",
+ "variantit": {
+  "mm-nm": {
+   "tilanne": {
+    "jakoavain": "Mutteria kierretään jakoavaimella. Voima kohdistuu kohtisuorasti avaimen varteen. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{m}$.",
+    "ovi": "Ovea työnnetään kohtisuorasti oven pintaa vasten. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{m}$.",
+    "poljin": "Pyöräilijä painaa poljinta kohtisuorasti polkimen varteen. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Laske voiman momentti akselin suhteen.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $r={{r}}\\,\\text{m}$. Kysytty: voiman momentti $M$.",
+    "**Periaate.** Voiman momentti on voiman ja voiman varren tulo. Varsi on akselin kohtisuora etäisyys voiman vaikutussuorasta.",
+    "**Kaava.** $M=Fr$",
+    "**Muunnokset.** Ei tarvita: voima on newtoneina ja varsi metreinä.",
+    "**Sijoitus.** $M={{F}}\\,\\text{N}\\cdot{{r}}\\,\\text{m}$",
+    "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx{{F}}\\,\\text{N}$."
+   ]
+  },
+  "mm-cm": {
+   "tilanne": {
+    "jakoavain": "Pultti kiristetään jakoavaimella. Voima kohdistuu kohtisuorasti avaimen varteen. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{cm}$.",
+    "kahva": "Ovenkahvaa painetaan alaspäin kohtisuorasti kahvan vartta vasten. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{cm}$.",
+    "hana": "Vesihanan vipua vedetään kohtisuorasti vipuun nähden. Voima on ${{F}}\\,\\text{N}$ ja voiman varsi ${{r}}\\,\\text{cm}$."
+   },
+   "kysymys": "Laske voiman momentti akselin suhteen yksikössä $\\text{Nm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $r={{r}}\\,\\text{cm}$. Kysytty: voiman momentti $M$.",
+    "**Periaate.** Voiman momentti on voiman ja voiman varren tulo. Varsi on akselin kohtisuora etäisyys voiman vaikutussuorasta.",
+    "**Kaava.** $M=Fr$",
+    "**Muunnokset.** Varsi muunnetaan metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Sijoitus.** $M={{F}}\\,\\text{N}\\cdot{{r}}\\cdot0{,}01\\,\\text{m}$",
+    "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{F}}\\,\\text{N}}\\approx{{r}}\\cdot0{,}01\\,\\text{m}$."
+   ]
+  },
+  "mm-massa": {
+   "tilanne": {
+    "lauta": "Lapsi, jonka massa on ${{m}}\\,\\text{kg}$, istuu keinulaudalla etäisyydellä ${{r}}\\,\\text{m}$ tukipisteestä. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "amparimuuri": "Ämpäri, jonka massa sisältöineen on ${{m}}\\,\\text{kg}$, riippuu vaakasuorassa orressa etäisyydellä ${{r}}\\,\\text{m}$ orren kiinnityskohdasta. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kyltti": "Kyltti, jonka massa on ${{m}}\\,\\text{kg}$, riippuu vaakasuorasta tangosta etäisyydellä ${{r}}\\,\\text{m}$ seinästä. Putoamiskiihtyvyys on $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Kuinka suuri on painon momentti tukipisteen suhteen?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $r={{r}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: voiman momentti $M$.",
+    "**Periaate.** Voiman momentti on voiman ja voiman varren tulo. Varsi on akselin kohtisuora etäisyys voiman vaikutussuorasta.",
+    "**Kaava.** $M=Fr$",
+    "**Muunnokset.** Massasta saadaan voima painolla $G=mg$.",
+    "**Sijoitus.** $M=mgr={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}$",
+    "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{Nm} }{{{r}}\\,\\text{m}}\\approx mg$."
+   ]
+  }
+ },
+ "virheet": {
+  "mm-nm-jako": "Voimaa ei jaeta varrella. Momentti on voima kertaa varsi.",
+  "mm-nm-kaanteinen": "Momentti ei ole varren ja voiman osamäärä. Se on niiden tulo.",
+  "mm-cm-ei-cm": "Varsi on vielä senttimetreinä. Muunna se metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+  "mm-cm-jako": "Voimaa ei jaeta varrella. Momentti on voima kertaa varsi.",
+  "mm-massa-ilman-g": "Massa ei ole voima. Momenttiin tarvitaan paino $mg$.",
+  "mm-massa-ilman-r": "Varsi puuttuu. Momentti on voiman ja varren tulo."
+ }
+}

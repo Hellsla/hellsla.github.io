@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Kahden kappaleen kohtaaminen",
+ "variantit": {
+  "kohti": {
+   "tilanne": {
+    "juoksijat": "Suoralla juoksuradalla kaksi juoksijaa on ${{d}}\\,\\text{m}$ päässä toisistaan. He juoksevat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\\,\\text{m/s}$ ja ${{v2}}\\,\\text{m/s}$.",
+    "pyorailijat": "Suoralla pyörätiellä kaksi pyöräilijää on ${{d}}\\,\\text{m}$ päässä toisistaan. He polkevat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\\,\\text{m/s}$ ja ${{v2}}\\,\\text{m/s}$.",
+    "veneet": "Kaksi kilpasoutuvenettä on tyynellä järvellä ${{d}}\\,\\text{m}$ päässä toisistaan. Ne soutavat samaan aikaan toisiaan kohti nopeuksilla ${{v1}}\\,\\text{m/s}$ ja ${{v2}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Kuinka pitkä aika kuluu kohtaamiseen?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: välimatka $d={{d}}\\,\\text{m}$, nopeudet $v_1={{v1}}\\,\\text{m/s}$ ja $v_2={{v2}}\\,\\text{m/s}$. Kysytty: aika $t$.",
+    "**Periaate.** Kappaleet kohtaavat, kun ne ovat samassa paikassa samalla hetkellä. Valitaan origo ensimmäisen lähtöpaikkaan ja positiivinen suunta toista kohti.",
+    "**Kaava.** $x_1=v_1t$ ja $x_2=d-v_2t$. Kohtaamisessa $x_1=x_2$, joten $v_1t=d-v_2t$ eli $t=\\dfrac{d}{v_1+v_2}$.",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat $\\text{m}$ ja $\\text{m/s}$.",
+    "**Sijoitus.** $t=\\dfrac{{{d}}\\,\\text{m}}{{{v1}}\\,\\text{m/s}+{{v2}}\\,\\text{m/s}}$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Toisiaan kohti liikuttaessa välimatka lyhenee nopeuksien summan verran sekunnissa, joten aika on lyhyempi kuin yksin liikkuvalla kappaleella."
+   ]
+  },
+  "saavutus": {
+   "tilanne": {
+    "juoksijat": "Suoralla juoksuradalla nopeampi juoksija on ${{d}}\\,\\text{m}$ hitaamman takana. Molemmat juoksevat samaan suuntaan: nopeampi nopeudella ${{v1}}\\,\\text{m/s}$ ja hitaampi nopeudella ${{v2}}\\,\\text{m/s}$.",
+    "pyorailijat": "Suoralla tiellä nopeampi pyöräilijä on ${{d}}\\,\\text{m}$ hitaamman takana. Molemmat polkevat samaan suuntaan: nopeampi nopeudella ${{v1}}\\,\\text{m/s}$ ja hitaampi nopeudella ${{v2}}\\,\\text{m/s}$.",
+    "veneet": "Tyynellä järvellä nopeampi vene on ${{d}}\\,\\text{m}$ hitaamman takana. Molemmat kulkevat samaan suuntaan: nopeampi nopeudella ${{v1}}\\,\\text{m/s}$ ja hitaampi nopeudella ${{v2}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Kuinka pitkässä ajassa nopeampi saavuttaa hitaamman?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: välimatka $d={{d}}\\,\\text{m}$, nopeudet $v_1={{v1}}\\,\\text{m/s}$ ja $v_2={{v2}}\\,\\text{m/s}$. Kysytty: aika $t$.",
+    "**Periaate.** Takana tuleva saavuttaa edellä kulkevan, kun ne ovat samassa paikassa samalla hetkellä. Valitaan origo takana kulkevan lähtöpaikkaan ja positiivinen suunta liikesuuntaan.",
+    "**Kaava.** $x_1=v_1t$ ja $x_2=d+v_2t$. Saavutushetkellä $x_1=x_2$, joten $v_1t=d+v_2t$ eli $t=\\dfrac{d}{v_1-v_2}$.",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat $\\text{m}$ ja $\\text{m/s}$.",
+    "**Sijoitus.** $t=\\dfrac{{{d}}\\,\\text{m}}{{{v1}}\\,\\text{m/s}-{{v2}}\\,\\text{m/s}}$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Välimatka lyhenee vain nopeuksien erotuksen verran sekunnissa, joten saavuttaminen kestää kauemmin kuin matka $d$ nopeamman omalla nopeudella."
+   ]
+  }
+ },
+ "virheet": {
+  "ko-vahennys": "Vähensit nopeudet toisistaan. Kun kappaleet liikkuvat toisiaan kohti, välimatka lyhenee kummankin liikkeen vuoksi, joten nopeudet lasketaan yhteen.",
+  "ko-yksinopeus": "Käytit vain yhtä nopeutta. Myös toinen kappale liikkuu, joten sen nopeus on otettava mukaan.",
+  "sa-summa": "Laskit nopeudet yhteen. Kun molemmat kulkevat samaan suuntaan, edellä kulkeva pakenee, joten välimatka lyhenee vain nopeuksien erotuksen verran.",
+  "sa-yksinopeus": "Käytit vain nopeamman nopeutta. Edellä kulkeva liikkuu koko ajan eteenpäin, joten sen nopeus on otettava mukaan."
+ }
+}

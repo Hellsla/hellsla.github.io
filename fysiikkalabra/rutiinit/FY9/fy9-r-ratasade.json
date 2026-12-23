@@ -1,0 +1,281 @@
+{
+ "v": 1,
+ "id": "fy9-r-ratasade",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-magnetismi-valo"
+ ],
+ "taito": "ratasade",
+ "siemen": 20261442,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kentta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "r1": {
+     "yksikko": "cm",
+     "sn": 2
+    },
+    "b1": {
+     "yksikko": "mN/A/m",
+     "sn": 2
+    },
+    "b2": {
+     "yksikko": "mN/A/m",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "protoni",
+     "alue": {
+      "r1": [
+       "5.0",
+       "25"
+      ],
+      "b1": [
+       "20",
+       "95"
+      ],
+      "b2": [
+       "20",
+       "95"
+      ]
+     }
+    },
+    {
+     "id": "ioni",
+     "alue": {
+      "r1": [
+       "5.0",
+       "25"
+      ],
+      "b1": [
+       "20",
+       "95"
+      ],
+      "b2": [
+       "20",
+       "95"
+      ]
+     }
+    },
+    {
+     "id": "alfa",
+     "alue": {
+      "r1": [
+       "5.0",
+       "25"
+      ],
+      "b1": [
+       "20",
+       "95"
+      ],
+      "b2": [
+       "20",
+       "95"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "r1 * b1 / b2",
+    "yksikko": "cm",
+    "sn": [
+     "r1",
+     "b1",
+     "b2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kentta-kaanteinen",
+     "kaava": "r1 * b2 / b1"
+    },
+    {
+     "id": "kentta-ennallaan",
+     "kaava": "r1"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 2.0",
+    "vastaus <= 60"
+   ],
+   "kuva": "pics/fy9/fy9-magnetismi-valo-ympyra.webp"
+  },
+  {
+   "id": "nopeus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "r1": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "v1": {
+     "yksikko": "km/s",
+     "sn": 3
+    },
+    "v2": {
+     "yksikko": "km/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "protoni",
+     "alue": {
+      "r1": [
+       "5.00",
+       "25.0"
+      ],
+      "v1": [
+       "200",
+       "950"
+      ],
+      "v2": [
+       "200",
+       "950"
+      ]
+     }
+    },
+    {
+     "id": "ioni",
+     "alue": {
+      "r1": [
+       "5.00",
+       "25.0"
+      ],
+      "v1": [
+       "200",
+       "950"
+      ],
+      "v2": [
+       "200",
+       "950"
+      ]
+     }
+    },
+    {
+     "id": "alfa",
+     "alue": {
+      "r1": [
+       "5.00",
+       "25.0"
+      ],
+      "v1": [
+       "200",
+       "950"
+      ],
+      "v2": [
+       "200",
+       "950"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "r1 * v2 / v1",
+    "yksikko": "cm",
+    "sn": [
+     "r1",
+     "v1",
+     "v2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "nopeus-kaanteinen",
+     "kaava": "r1 * v1 / v2"
+    },
+    {
+     "id": "nopeus-ennallaan",
+     "kaava": "r1"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 2.0",
+    "vastaus <= 60"
+   ],
+   "kuva": "pics/fy9/fy9-magnetismi-valo-ympyra.webp"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kentta",
+   "syote": {
+    "r1": "12",
+    "b1": "40",
+    "b2": "60"
+   },
+   "vastaus": "8.0"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "r1": "5.0",
+    "b1": "20",
+    "b2": "40"
+   },
+   "vastaus": "2.5"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "r1": "25",
+    "b1": "90",
+    "b2": "40"
+   },
+   "vastaus": "56"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "r1": "11",
+    "b1": "47",
+    "b2": "31"
+   },
+   "vastaus": "17"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "r1": "12.0",
+    "v1": "400",
+    "v2": "500"
+   },
+   "vastaus": "15.0"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "r1": "5.00",
+    "v1": "500",
+    "v2": "200"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "r1": "25.0",
+    "v1": "400",
+    "v2": "950"
+   },
+   "vastaus": "59.4"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "r1": "13.7",
+    "v1": "312",
+    "v2": "648"
+   },
+   "vastaus": "28.5"
+  }
+ ]
+}

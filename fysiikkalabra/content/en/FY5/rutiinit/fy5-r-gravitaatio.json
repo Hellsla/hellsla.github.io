@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "nimi": "Gravitational force",
+ "variantit": {
+  "pallot": {
+   "tilanne": {
+    "*": "Two lead spheres have the masses ${{m1}}\\,\\text{kg}$ and ${{m2}}\\,\\text{kg}$. Their centres are ${{r}}\\,\\text{cm}$ apart."
+   },
+   "kysymys": "With how large a gravitational force do the spheres attract each other?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $r={{r}}\\,\\text{cm}$. Asked: the gravitational force $F$",
+    "**Principle.** Law of gravitation: two bodies attract each other with a force that falls with the square of the distance, measured between the centres.",
+    "**Formula.** $F=\\gamma\\dfrac{m_1m_2}{r^2}$, $\\gamma=6.674\\cdot10^{-11}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}^2$",
+    "**Conversions.** At the end, $1\\,\\text{nN}=10^{-9}\\,\\text{N}$. Distance to metres: $r={{r}}\\,\\text{cm}={{r}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Substitution.** $F=6.674\\cdot10^{-11}\\,\\dfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}\\cdot\\dfrac{ {{m1}}\\,\\text{kg}\\cdot{{m2}}\\,\\text{kg} }{({{r}}\\cdot10^{-2}\\,\\text{m})^2}$",
+    "**Answer.** $F={{a}}\\,\\text{nN}$. The least precise given value has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The force is tiny, as it should be between everyday objects."
+   ]
+  }
+ },
+ "virheet": {
+  "ei-neliota": "In the law of gravitation the distance is squared.",
+  "cm": "Convert the distance to metres before substituting."
+ }
+}

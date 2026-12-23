@@ -1,0 +1,44 @@
+/* The simulation page inside a slide: the lesson's own simulation filling the frame, the picture as large as the height
+   allows and the controls in a column beside it, so that its labels can be read from the back of a room.
+   "sim-expanded" is the lesson page's own enlarged state (templates/sim-embed.js): the canvas may grow past 600 px. */
+html,body{height:100%;margin:0;background:#fff;overflow:hidden}
+.simpage #sim.sim-expanded{position:static;inset:auto;margin:0;border:0;border-radius:0;padding:6px 10px;background:#fff;width:100%;max-width:none;height:100%;box-sizing:border-box;overflow:auto;font-size:1.8vw;line-height:1.35;box-shadow:none}
+.simpage #sim #sim-root{display:grid;grid-template-columns:minmax(0,calc((100vh - 14px) * 1.5)) minmax(22vw,1fr);grid-template-rows:auto 1fr;column-gap:22px;align-items:start;justify-content:center;width:100%;max-width:none;height:auto}
+.simpage #sim #sim-root>.sim-canvas,.simpage #sim #sim-root>canvas{grid-column:1;grid-row:1/span 2;width:100%;margin:0}
+.simpage #sim #sim-root>.controls{grid-column:2;grid-row:1;flex-direction:column;align-items:stretch;gap:14px;margin:0}
+.simpage #sim #sim-root>.readout{grid-column:2;grid-row:2;margin:10px 0 0;line-height:1.35;font-size:1.65vw}
+.simpage #sim #sim-root label,.simpage #sim #sim-root button,.simpage #sim #sim-root select{font-size:1.8vw;flex:none}
+.simpage #sim #sim-root button{min-height:56px}
+.simpage #sim #sim-root details,.simpage #sim #sim-root .note,.simpage .fl-big,.simpage .sim-big,.simpage #sim>button{display:none}
+/* a narrow frame (a phone): the picture and the controls under one another, the page scrolls */
+@media (max-width:900px){
+ .simpage #sim.sim-expanded{font-size:17px}
+ .simpage #sim #sim-root{display:block}
+ .simpage #sim #sim-root>.readout{font-size:16px}
+ .simpage #sim #sim-root label,.simpage #sim #sim-root button,.simpage #sim #sim-root select{font-size:17px}
+}
+/* the drawing fills the frame and the controls keep a column of their own, whatever their words are: everything in the
+   column wraps inside it. The canvas is scaled by CSS only; the simulation is not changed. */
+@media (min-width:901px){
+ .simpage #sim #sim-root{grid-template-columns:minmax(0,1fr) 27vw;column-gap:1.2vw}
+ .simpage #sim #sim-root>.sim-canvas,.simpage #sim #sim-root>canvas{align-self:center;justify-self:center;width:100%;max-width:calc((100vh - 18px) * var(--sim-ar-x,1.5))}
+ .simpage #sim #sim-root>.sim-canvas canvas{width:100%!important;height:auto!important;max-height:none!important;max-width:none!important}
+ .simpage #sim #sim-root>.controls,.simpage #sim #sim-root>.readout{min-width:0;max-width:100%;overflow-wrap:break-word}
+ .simpage #sim #sim-root .controls :is(div,fieldset,label,select,input,button){min-width:0;max-width:100%;box-sizing:border-box}
+ .simpage #sim #sim-root .controls label{display:block;white-space:normal}
+ .simpage #sim #sim-root .controls select,.simpage #sim #sim-root .controls input[type=range]{display:block}
+ .simpage #sim #sim-root .controls button{width:100%;white-space:normal;height:auto;min-height:1.9em;line-height:1.2;padding:.15em .4em}
+ .simpage #sim #sim-root .controls select,.simpage #sim #sim-root .controls input[type=range]{width:100%}
+ .simpage #sim #sim-root .controls{gap:.35em}
+ .simpage #sim #sim-root>.readout{white-space:normal}
+ .simpage #sim.sim-expanded{display:flex;flex-direction:column;justify-content:safe center}
+ .simpage #sim #sim-root .controls label,.simpage #sim #sim-root .controls button,.simpage #sim #sim-root .controls select{font-size:calc(1.8vw * var(--fit,1))}
+ .simpage #sim #sim-root>.controls,.simpage #sim #sim-root>.readout{font-size:calc(1.65vw * var(--fit,1))}
+ .simpage #sim #sim-root>.readout{font-size:calc(1.65vw * var(--fit,1) * var(--long,1))}
+}
+@media (min-width:901px){.simpage #sim #sim-root>.readout .katex-html{display:inline-flex;flex-wrap:wrap;max-width:100%;vertical-align:bottom}}
+@media (min-width:901px){
+ .simpage #sim.wide #sim-root{grid-template-columns:minmax(0,1fr) 44vw}
+ .simpage #sim.wide #sim-root>.controls{display:grid;grid-template-columns:1fr 1fr;align-content:start;column-gap:1vw}
+}
+.simpage #sim #sim-root .controls small.chosen{display:block;font-size:.9em;line-height:1.25;white-space:normal}

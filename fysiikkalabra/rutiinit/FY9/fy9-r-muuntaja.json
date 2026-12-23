@@ -1,0 +1,361 @@
+{
+ "v": 1,
+ "id": "fy9-r-muuntaja",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-magnetismi-valo"
+ ],
+ "taito": "muuntaja",
+ "siemen": 20261481,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "u2",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u1": {
+     "yksikko": "kV",
+     "sn": 3,
+     "alue": [
+      "19.5",
+      "21.0"
+     ]
+    },
+    "n1": {
+     "yksikko": "m/m",
+     "sn": 4,
+     "alue": [
+      "5001",
+      "7499"
+     ]
+    },
+    "n2": {
+     "yksikko": "m/m",
+     "sn": 3,
+     "alue": [
+      "101",
+      "149"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "mokki"
+    },
+    {
+     "id": "talo"
+    },
+    {
+     "id": "ranta"
+    }
+   ],
+   "vastaus": {
+    "kaava": "u1 * n2 / n1",
+    "yksikko": "V",
+    "sn": [
+     "u1",
+     "n2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "u2-ei-muunnosta",
+     "kaava": "u1 * n2 / n1"
+    },
+    {
+     "id": "u2-kaanteinen",
+     "kaava": "u1 * 1000 * n1 / n2"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 385",
+    "vastaus <= 425"
+   ],
+   "kuva": "pics/fy9/fy9-magnetismi-valo-hero.webp"
+  },
+  {
+   "id": "i2",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i1": {
+     "yksikko": "A",
+     "sn": 2
+    },
+    "n1": {
+     "yksikko": "m/m",
+     "sn": 3,
+     "alue": [
+      "501",
+      "999"
+     ]
+    },
+    "n2": {
+     "yksikko": "m/m",
+     "sn": 2,
+     "alue": [
+      "31",
+      "59"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "halogeeni",
+     "alue": {
+      "i1": [
+       "0.10",
+       "0.40"
+      ]
+     }
+    },
+    {
+     "id": "pienoisrata",
+     "alue": {
+      "i1": [
+       "0.050",
+       "0.20"
+      ]
+     }
+    },
+    {
+     "id": "ovikello",
+     "alue": {
+      "i1": [
+       "0.020",
+       "0.10"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "i1 * n1 / n2",
+    "yksikko": "A",
+    "sn": [
+     "i1",
+     "n2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "i2-kaanteinen",
+     "kaava": "i1 * n2 / n1"
+    },
+    {
+     "id": "i2-pelkka-suhde",
+     "kaava": "n1 / n2"
+    }
+   ],
+   "rajoitteet": [
+    "n1 / n2 >= 12",
+    "n1 / n2 <= 20"
+   ]
+  },
+  {
+   "id": "u1",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u2": {
+     "yksikko": "V",
+     "sn": 3,
+     "alue": [
+      "390",
+      "420"
+     ]
+    },
+    "n1": {
+     "yksikko": "m/m",
+     "sn": 4,
+     "alue": [
+      "5001",
+      "7499"
+     ]
+    },
+    "n2": {
+     "yksikko": "m/m",
+     "sn": 3,
+     "alue": [
+      "101",
+      "149"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "mokki"
+    },
+    {
+     "id": "talo"
+    },
+    {
+     "id": "ranta"
+    }
+   ],
+   "vastaus": {
+    "kaava": "u2 * n1 / n2",
+    "yksikko": "kV",
+    "sn": [
+     "u2",
+     "n2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "u1-ei-muunnosta",
+     "kaava": "u2 * n1 / n2"
+    },
+    {
+     "id": "u1-kaanteinen",
+     "kaava": "u2 * n2 / n1 / 1000"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 19.5",
+    "vastaus <= 21.0"
+   ],
+   "kuva": "pics/fy9/fy9-magnetismi-valo-hero.webp"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "u2",
+   "syote": {
+    "u1": "20.0",
+    "n1": "6000",
+    "n2": "120"
+   },
+   "vastaus": "400"
+  },
+  {
+   "variantti": "u2",
+   "syote": {
+    "u1": "19.5",
+    "n1": "5001",
+    "n2": "101"
+   },
+   "vastaus": "394"
+  },
+  {
+   "variantti": "u2",
+   "syote": {
+    "u1": "21.0",
+    "n1": "7499",
+    "n2": "149"
+   },
+   "vastaus": "417"
+  },
+  {
+   "variantti": "u2",
+   "syote": {
+    "u1": "20.5",
+    "n1": "6000",
+    "n2": "119"
+   },
+   "vastaus": "407"
+  },
+  {
+   "variantti": "u2",
+   "syote": {
+    "u1": "20.0",
+    "n1": "5120",
+    "n2": "101"
+   },
+   "vastaus": "395"
+  },
+  {
+   "variantti": "i2",
+   "syote": {
+    "i1": "0.20",
+    "n1": "690",
+    "n2": "37"
+   },
+   "vastaus": "3.7"
+  },
+  {
+   "variantti": "i2",
+   "syote": {
+    "i1": "0.10",
+    "n1": "501",
+    "n2": "41"
+   },
+   "vastaus": "1.2"
+  },
+  {
+   "variantti": "i2",
+   "syote": {
+    "i1": "0.40",
+    "n1": "999",
+    "n2": "51"
+   },
+   "vastaus": "7.8"
+  },
+  {
+   "variantti": "i2",
+   "syote": {
+    "i1": "0.050",
+    "n1": "600",
+    "n2": "45"
+   },
+   "vastaus": "0.67"
+  },
+  {
+   "variantti": "i2",
+   "syote": {
+    "i1": "0.25",
+    "n1": "850",
+    "n2": "51"
+   },
+   "vastaus": "4.2"
+  },
+  {
+   "variantti": "u1",
+   "syote": {
+    "u2": "400",
+    "n1": "6000",
+    "n2": "120"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "u1",
+   "syote": {
+    "u2": "390",
+    "n1": "5100",
+    "n2": "101"
+   },
+   "vastaus": "19.7"
+  },
+  {
+   "variantti": "u1",
+   "syote": {
+    "u2": "420",
+    "n1": "6000",
+    "n2": "125"
+   },
+   "vastaus": "20.2"
+  },
+  {
+   "variantti": "u1",
+   "syote": {
+    "u2": "405",
+    "n1": "7001",
+    "n2": "140"
+   },
+   "vastaus": "20.3"
+  },
+  {
+   "variantti": "u1",
+   "syote": {
+    "u2": "410",
+    "n1": "5500",
+    "n2": "111"
+   },
+   "vastaus": "20.3"
+  }
+ ]
+}
