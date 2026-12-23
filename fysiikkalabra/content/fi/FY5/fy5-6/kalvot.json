@@ -8,9 +8,9 @@
 
     {"type": "ennusta", "id": "ennuste", "title": "Hieman liian pieni nopeus. Mitä satelliitille tapahtuu?", "box": "Ennusta",
      "left": [
-       {"p": "Satelliitti lähtee vaakasuoraan $400\\,\\text{km}$:n korkeudelta hitaammin kuin ympyrärata vaatisi.", "f": false},
+       {"p": "Satelliitti lähtee vaakasuoraan $400\\,\\text{km}$:n korkeudelta hitaammin kuin ympyrärata vaatisi. Ilmanvastusta ei oteta huomioon.", "f": false},
        {"options": [{"fig": "fy5-6/opt-path-down"}, {"fig": "fy5-6/opt-path-small"}, {"fig": "fy5-6/opt-path-ellipse", "right": true}, {"fig": "fy5-6/opt-path-still"}], "crop": "50 40 300 300", "f": false},
-       {"p": "**C:** rata kaartuu jyrkemmin kuin ympyrä. Satelliitti laskeutuu ja palaa lähtökorkeudelle tai osuu Maahan."}
+       {"p": "**C:** rata kaartuu jyrkemmin kuin ympyrä. Satelliitti laskeutuu ja palaa lähtökorkeudelle. Jos nopeus on paljon liian pieni, se osuu Maahan."}
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testataan seuraavalla kalvolla."},
 
@@ -138,7 +138,7 @@
        {"fig": "kalvo/paino", "crop": "50 6 530 366", "f": false}
      ]},
 
-    {"type": "esimerkki", "id": "esim2", "title": "Paljonko Saturnus painaa?", "box": "Esimerkki 2", "cols": "c64",
+    {"type": "esimerkki", "id": "esim2", "title": "Kuinka suuri on Saturnuksen massa?", "box": "Esimerkki 2", "cols": "c64",
      "left": [
        {"p": "Titan-kuu kiertää Saturnusta lähes ympyrärataa, jonka säde on $1{,}222 \\cdot 10^{9}\\,\\text{m}$.", "f": false},
        {"p": "Yksi kierros kestää $15{,}95\\,\\text{d}$.", "f": false},
@@ -147,7 +147,8 @@
      "right": [
        {"fig": "kalvo/titan", "f": false},
        {"p": "Kuva ei ole mittakaavassa.", "f": false}
-     ]},
+     ],
+     "notes": "Lähtöarvot: NASA, Saturnian Satellite Fact Sheet."},
 
     {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: Saturnuksen massa", "box": "Ratkaisu 2", "cols": "c64",
      "left": [
