@@ -1,0 +1,458 @@
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json
+index f1643f1f..56332c88 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json
+@@ -352,7 +352,7 @@
+     {
+       "id": "fy1-1-L3-01",
+       "level": 3,
+-      "text": "Tehdään pienoismalli, jossa Maa on $1{,}0\\,\\text{cm}$ halkaisijaltaan oleva pallo. Kaikki muut etäisyydet piirretään samassa mittakaavassa. Maan etäisyys Auringosta on $1{,}50\\cdot10^{11}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Kuinka kauas pallosta Aurinko olisi pienoismallissa?",
++      "text": "Tehdään pienoismalli. Siinä Maa on pallo, jonka halkaisija on $1{,}0\\,\\text{cm}$. Kaikki muut etäisyydet piirretään samassa mittakaavassa. Maan etäisyys Auringosta on $1{,}50\\cdot10^{11}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Kuinka kauas pallosta Aurinko olisi pienoismallissa?",
+       "answer": 118,
+       "unit": "m",
+       "tolerance": 0.02
+@@ -376,7 +376,7 @@
+     {
+       "id": "fy1-1-L3-04",
+       "level": 3,
+-      "text": "Arvioi, kuinka monta sadepisaraa putoaa jalkapallokentälle yhden sadekuuron aikana.\n\nKäytä näitä oletuksia. Kuuro kasvattaa kentälle kertyvän vesikerroksen paksuutta nopeudella $5{,}0\\,\\text{mm/h}$ ja kestää $10\\,\\text{min}$. Kentän ala on $6{,}0\\cdot10^{3}\\,\\text{m}^2$. Jokainen pisara on pallo, jonka halkaisija on $2{,}0\\,\\text{mm}$. Pallon tilavuus on $V = 4\\pi r^{3}/3$.\n\nKuinka monta pisaraa kentälle putoaa miljardeina? Mikä oletuksista vaikuttaa tulokseen eniten, jos sen arvo on $20\\,\\%$ liian suuri? Selitä, miksi. Perustele laskemalla.",
++      "text": "Arvioi, kuinka monta sadepisaraa putoaa jalkapallokentälle yhden sadekuuron aikana.\n\nKäytä näitä oletuksia. Kuuron aikana kentälle kertyy vettä. Vesikerros paksunee nopeudella $5{,}0\\,\\text{mm/h}$. Kuuro kestää $10\\,\\text{min}$. Kentän ala on $6{,}0\\cdot10^{3}\\,\\text{m}^2$. Jokainen pisara on pallo, jonka halkaisija on $2{,}0\\,\\text{mm}$. Pallon tilavuus on $V = 4\\pi r^{3}/3$.\n\nKuinka monta pisaraa kentälle putoaa miljardeina? Mikä oletuksista vaikuttaa tulokseen eniten, jos sen arvo on $20\\,\\%$ liian suuri? Selitä, miksi. Perustele laskemalla.",
+       "figure": "fy1-1/rain-field",
+       "kind": [
+         "reasoning",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/solutions.md
+index 09be354b..9a093ed1 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/solutions.md
+@@ -179,7 +179,7 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus. J
+ **Vastaus:** $0{,}10\,\text{mm}$, kaksi merkitsevää numeroa. Suora sovitetaan silmämääräisesti, ja pinon korkeudessa on muitakin virhelähteitä kuin viivaimen lukeminen. Silmämääräinen sovitus vaihtelee, joten noin $0{,}097\text{–}0{,}107\,\text{mm}$ on hyvä vastaus.
+ **Mallivastaus pinon eduista:** Yhden arkin paksuus on noin $0{,}1\,\text{mm}$. Se on paljon pienempi kuin viivaimen asteikkoväli $1\,\text{mm}$, joten yksittäisestä arkista ei saisi mitään luettua.
+ 
+-Kun mittalaitteen asteikolta luetaan arvo, lukeman epävarmuutta voidaan yksinkertaisessa tilanteessa arvioida esimerkiksi puoleksi lukematarkkuudesta $0{,}5\,\text{mm}$. Tässä se on noin $0{,}25\,\text{mm}$. Pinon korkeus $30{,}6\,\text{mm}$ on siihen nähden suuri, ja lukemisen osuus jakautuu $300$ arkille: $0{,}25\,\text{mm} : 300 \approx 0{,}001\,\text{mm}$ yhtä arkkia kohti. Tämä on vain lukeman osuus.
++Kun mittalaitteen asteikolta luetaan arvo, lukeman epävarmuudeksi voidaan yksinkertaisessa tilanteessa arvioida esimerkiksi puolet lukematarkkuudesta. Lukematarkkuus on $0{,}5\,\text{mm}$, joten epävarmuus on noin $0{,}25\,\text{mm}$. Pinon korkeus $30{,}6\,\text{mm}$ on siihen nähden suuri, ja lukemisen osuus jakautuu $300$ arkille: $0{,}25\,\text{mm} : 300 \approx 0{,}001\,\text{mm}$ yhtä arkkia kohti. Tämä on vain lukeman osuus.
+ 
+ Mittauksen kokonaisepävarmuuteen vaikuttavat myös muut virhelähteet, kuten käsin painettu pino ja pisteiden hajonta noin $\pm0{,}3\,\text{mm}$. Kokonaisepävarmuus on siksi suurempi, ja vastaus annetaan kahdella merkitsevällä numerolla.
+ **Järkevyys:** Kopiopaperin arkki on tuttuun tapaan noin $0{,}1\,\text{mm}$ paksu. Nippu, jossa on $500$ arkkia, on $500\cdot0{,}10\,\text{mm} = 50\,\text{mm}$ eli noin viiden sentin paksuinen.
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-1/inquiry.json b/fysiikkalabra/content/fi-easy/FY1/fy1-1/inquiry.json
+index 4cb01cfd..b36cb46a 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-1/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-1/inquiry.json
+@@ -416,7 +416,7 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Valinnainen: Maan koko mitataan",
+-      "prompt": "Kaksi mittaajaa seisoo samalla pohjois–etelä-suoralla etäisyyden $8{,}0\\cdot10^{2}\\,\\text{km}$ päässä toisistaan. Keskipäivällä Aurinko on toisen kohdalla suoraan pään päällä. Toisen mittaajan pystysuora tikku heittää varjon. Varjo kertoo, että auringonsäteet tulevat $7{,}2^\\circ$:n kulmassa tikkuun nähden. Aurinko on niin kaukana, että sen säteet ovat yhdensuuntaiset. Siksi kulma $7{,}2^\\circ$ on myös mittaajien välinen kaarikulma Maan keskipisteestä. Maa on pallo. Mikä on Maan halkaisija? Vastaa kilometreinä.",
++      "prompt": "Kaksi mittaajaa seisoo samalla pohjois–etelä-suoralla etäisyyden $8{,}0\\cdot10^{2}\\,\\text{km}$ päässä toisistaan. Keskipäivällä Aurinko on ensimmäisen mittaajan kohdalla suoraan pään päällä. Toisen mittaajan pystysuora tikku heittää varjon. Varjo kertoo, että auringonsäteet tulevat $7{,}2^\\circ$:n kulmassa tikkuun nähden. Aurinko on niin kaukana, että sen säteet ovat yhdensuuntaiset. Siksi mittaajien välinen kulma Maan keskipisteestä katsottuna on myös $7{,}2^\\circ$. Tätä kulmaa sanotaan kaarikulmaksi. Maa on pallo. Mikä on Maan halkaisija? Vastaa kilometreinä.",
+       "answer": 12732,
+       "unit": "km",
+       "tolerance": 0.03,
+@@ -538,7 +538,7 @@
+         "Perustelen laskemalla, että Linnunrata ($10^{21}\\,\\text{m}$) ja atomi ($10^{-10}\\,\\text{m}$) eroavat noin 31 suuruusluokkaa. Siksi kuvaan ei mahdu molempia.",
+         "Sanon, että simulaatio on malli. Se näyttää yhden mittakaavan kerrallaan, ja sen koot ovat pyöristettyjä."
+       ],
+-      "model": "Suuruusluokkien ero kertoo, montako kymmenpotenssin askelta kohteiden koot ovat toisistaan. Jokainen askel on kymmenkertainen koko. Jos ero on viisi, suurempi kohde on noin $10^{5}$ eli satatuhatta kertaa suurempi. Linnunrata on suuruusluokkaa $10^{21}\\,\\text{m}$ ja vetyatomi $10^{-10}\\,\\text{m}$, joten ero on $21 - (-10) = 31$ suuruusluokkaa. Jos Linnunrata täyttää kuvan, atomin koko olisi murto-osa pikselistä. Päinvastoin käy samoin. Siksi simulaatio on malli, joka piirtää kohteet oikeassa kokosuhteessa vain yhdelle mittakaavalle kerrallaan. Mallin koot ovat pyöristettyjä arvoja, ja niiden tarkkuus vaihtelee.",
++      "model": "Suuruusluokkien ero kertoo, montako kymmenpotenssin askelta kohteiden koot ovat toisistaan. Jokainen askel on kymmenkertainen koko. Jos ero on viisi, suurempi kohde on noin $10^{5}$ eli satatuhatta kertaa suurempi. Linnunrata on suuruusluokkaa $10^{21}\\,\\text{m}$ ja vetyatomi $10^{-10}\\,\\text{m}$, joten ero on $21 - (-10) = 31$ suuruusluokkaa. Jos Linnunrata täyttäisi kuvan, atomin koko olisi vain murto-osa pikselistä. Jos taas atomi täyttäisi kuvan, Linnunrata ei mahtuisi kuvaan. Siksi simulaatio on malli, joka piirtää kohteet oikeassa kokosuhteessa vain yhdelle mittakaavalle kerrallaan. Mallin koot ovat pyöristettyjä arvoja, ja niiden tarkkuus vaihtelee.",
+       "optional": true
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/exercises.json
+index 70270d73..48087131 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/exercises.json
+@@ -318,7 +318,7 @@
+       "choices": [
+         {
+           "text": "$10^{-4}\\,\\text{m}$",
+-          "feedback": "Virhe: lasket nopeuden kilometreinä, $c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$. Silloin $s = \\tfrac{c}{f} = 9{,}4\\cdot10^{-5}\\,\\text{km}$. Yksikköä ei muuteta metreiksi. Metreinä matka on tuhat kertaa suurempi, $9{,}4\\cdot10^{-2}\\,\\text{m}$."
++          "feedback": "Virhe: käytit nopeuden yksikkönä kilometriä sekunnissa, $c = 2{,}998\\cdot10^{5}\\,\\text{km/s}$. Silloin $s = \\tfrac{c}{f} = 9{,}4\\cdot10^{-5}\\,\\text{km}$. Virhe on, että tulosta ei muutettu kilometreistä metreiksi. Metreinä matka on tuhat kertaa suurempi, $9{,}4\\cdot10^{-2}\\,\\text{m}$."
+         },
+         {
+           "text": "$10^{-2}\\,\\text{m}$",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/solutions.md
+index bd81b5d5..973f9891 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/solutions.md
+@@ -222,7 +222,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
+ **Kaava:** $$\begin{aligned} s &= c\,t \\ t &= \dfrac{s}{c} \end{aligned}$$
+ **Muunnokset:** Nopeus on yksikössä $\text{m/s}$, joten matka muutetaan metreiksi: $s = 384\,400\,\text{km} = 384\,400\cdot10^{3}\,\text{m} = 3{,}844\cdot10^{8}\,\text{m}$.
+ **Sijoitus:** $t = \dfrac{3{,}844\cdot10^{8}\,\text{m}}{2{,}998\cdot10^{8}\,\text{m/s}} = 1{,}282\,\text{s} \approx 1{,}28\,\text{s}$
+-**Vastaus:** $t \approx 1{,}28\,\text{s}$ kolmella merkitsevällä numerolla. Kuun etäisyys MAFY-taulukossa (Aurinkokunta) on keskiarvo keskipisteestä keskipisteeseen. Signaalin matka ei ole tarkalleen se, joten kolme merkitsevää numeroa riittää. Vastaus hyväksytään, kun se on enintään noin $\pm 4\,\%$ oikeasta arvosta.
++**Vastaus:** $t \approx 1{,}28\,\text{s}$ kolmella merkitsevällä numerolla. Kuun etäisyys MAFY-taulukossa (Aurinkokunta) on keskiarvo keskipisteestä keskipisteeseen. Signaalin matka ei ole tarkalleen se, joten kolme merkitsevää numeroa riittää. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+ **Järkevyys:** Valo kulkee noin $3\cdot10^{8}\,\text{m}$ sekunnissa. Kuun etäisyys on noin $4\cdot10^{8}\,\text{m}$. Siksi kulkuaika on vähän yli sekunnin. Tulos sopii siihen.
+ 
+ ## fy1-2-L2-08
+@@ -296,4 +296,4 @@ $$\begin{aligned}
+ 
+ **Vastaus:** $10^{-1}\,\text{m}$.
+ 
+-**Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain noin kymmenen senttimetriä. Siksi kellosignaalin nopeuden raja alkaa näkyä jo piirilevyn mitoissa.
++**Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain noin kymmenen senttimetriä. Se on samaa kokoluokkaa kuin piirilevyn mitat. Siksi alkaa näkyä, että kellosignaalin nopeudella on raja.
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-2/lesson.md b/fysiikkalabra/content/fi-easy/FY1/fy1-2/lesson.md
+index df723c72..e4e4491f 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-2/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-2/lesson.md
+@@ -144,7 +144,7 @@ Yksikkö valitaan niin, että lukuarvo on helppo lukea. Luvussa *Fysiikka tietee
+ Esimerkiksi vetyatomin halkaisija on $0{,}11\,\text{nm}$ ja protonin halkaisija $1{,}7\,\text{fm}$. Yksikkö ei muuta kokoa. Se muuttaa vain kirjoitustapaa. Astronominen yksikkö ja valovuosi eivät ole SI-yksiköitä. Ne on kuitenkin määritelty metreinä, joten ne voi aina muuntaa metreiksi.
+ 
+ ### Merkitsevät numerot
+-Lukuarvon **merkitsevät numerot** kertovat, kuinka tarkasti suure tunnetaan. Laske mukaan kaikki numerot ensimmäisestä nollasta eroavasta numerosta alkaen. Myös desimaaliluvun loppunollat ovat merkitseviä. Luvussa $0{,}0250\,\text{m}$ on kolme merkitsevää numeroa ja luvussa $3{,}0\,\text{m}$ kaksi. Kymmenpotenssimuoto näyttää tarkkuuden: luvussa $3{,}00\cdot10^{8}$ on kolme merkitsevää numeroa ja luvussa $3\cdot10^{8}$ yksi. Pelkässä kokonaisluvussa loppunollat voivat olla merkitseviä tai vain paikanvaraajia. Luvusta $384\,400\,\text{km}$ ei näe, onko tarkkuus sata, kymmenen vai yksi kilometri. Kirjoita siksi tarkkuus näkyviin kymmenpotenssimuodossa, esimerkiksi $3{,}844\cdot10^{5}\,\text{km}$ (neljä merkitsevää numeroa).
++Lukuarvon **merkitsevät numerot** kertovat, kuinka tarkasti suure tunnetaan. Aloita ensimmäisestä numerosta, joka ei ole nolla, ja laske siitä alkaen kaikki numerot. Myös desimaaliluvun loppunollat ovat merkitseviä. Luvussa $0{,}0250\,\text{m}$ on kolme merkitsevää numeroa ja luvussa $3{,}0\,\text{m}$ kaksi. Kymmenpotenssimuoto näyttää tarkkuuden: luvussa $3{,}00\cdot10^{8}$ on kolme merkitsevää numeroa ja luvussa $3\cdot10^{8}$ yksi. Pelkässä kokonaisluvussa loppunollat voivat olla merkitseviä tai vain paikanvaraajia. Luvusta $384\,400\,\text{km}$ ei näe, onko tarkkuus sata, kymmenen vai yksi kilometri. Kirjoita siksi tarkkuus näkyviin kymmenpotenssimuodossa, esimerkiksi $3{,}844\cdot10^{5}\,\text{km}$ (neljä merkitsevää numeroa).
+ 
+ Tämän kirjan tehtävissä mitatun tai nimellisarvon loppunollat luetaan merkitseviksi, ellei tehtävä toisin sano. Luvussa $230\,\text{V}$ on kolme merkitsevää numeroa. Tehtävän asettama aikaväli tai lukumäärä, kuten $10\,\text{min}$, on sen sijaan tarkka. Se ei rajoita tuloksen merkitseviä numeroita.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/solutions.md
+index f705dee5..de134a79 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/solutions.md
+@@ -234,7 +234,7 @@ Epävarmuus $0{,}2\,\text{s}$ sallii vain kymmenesosasekunnin tarkkuuden, esimer
+ **Kaava:** $$\begin{aligned} \bar{x} &= \dfrac{x_1 + x_2 + x_3 + x_4 + x_5}{5} \\ \text{poikkeama} &= \dfrac{\bar{x} - \rho_\text{taulukko}}{\rho_\text{taulukko}}\cdot100\,\% \end{aligned}$$
+ **Muunnokset:** Kaikki tiheydet ovat yksikössä $\text{g/cm}^3$, joten muunnoksia ei tarvita. Poikkeama on luku ilman yksikköä, ja se kerrotaan sadalla prosenteiksi.
+ **Sijoitus:** $$\begin{aligned} \bar{x} &= \dfrac{\begin{matrix} 1{,}004 + 1{,}012 + 1{,}008 \\ {} + 1{,}014 + 1{,}012 \end{matrix}}{5}\,\dfrac{\text{g}}{\text{cm}^3} \\ &= 1{,}010\,\dfrac{\text{g}}{\text{cm}^3} \end{aligned}$$ ja $$\begin{aligned} &\text{poikkeama} \\ &= \dfrac{1{,}010 - 0{,}998206}{0{,}998206} \\ &\cdot100\,\% \\ &= 1{,}18\,\% \end{aligned}$$
+-**Vastaus:** $1{,}2\,\%$ (tarkemmin $1{,}18\,\%$). Vastauksessa on kaksi merkitsevää numeroa, koska erotuksella $$\begin{aligned} &1{,}010\,\text{g/cm}^3 \\ &- 0{,}998\,\text{g/cm}^3 \\ &= 0{,}012\,\text{g/cm}^3 \end{aligned}$$ on kaksi merkitsevää numeroa. Taulukon arvo on MAFY-taulukosta (veden tiheys eri lämpötiloissa). Vastaus hyväksytään, kun se on enintään noin $\pm 4\,\%$ oikeasta arvosta.
++**Vastaus:** $1{,}2\,\%$ (tarkemmin $1{,}18\,\%$). Vastauksessa on kaksi merkitsevää numeroa, koska erotuksella $$\begin{aligned} &1{,}010\,\text{g/cm}^3 \\ &- 0{,}998\,\text{g/cm}^3 \\ &= 0{,}012\,\text{g/cm}^3 \end{aligned}$$ on kaksi merkitsevää numeroa. Taulukon arvo on MAFY-taulukosta (veden tiheys eri lämpötiloissa). Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+ 
+ Lisäksi: virhearvio on $$\begin{aligned} \Delta x &= \tfrac{1{,}014 - 1{,}004}{2}\,\text{g/cm}^3 \\ &= 0{,}005\,\text{g/cm}^3 \end{aligned}$$. Väli $\bar{x} \pm \Delta x$ on $1{,}005\ldots1{,}015\,\text{g/cm}^3$, eikä taulukon arvo ole siinä. Mittauksissa on siis todennäköisesti systemaattinen virhe.
+ **Järkevyys:** Kaikki mittaukset ovat taulukon arvoa suurempia, ja poikkeama on yli prosentin. Veden tiheys on kuitenkin noin $1\,\text{g/cm}^3$, joten keskiarvo on oikean kokoinen ja poikkeama pieni.
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-4/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-4/exercises/solutions.md
+index ddd51b67..4de29db4 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-4/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-4/exercises/solutions.md
+@@ -223,7 +223,7 @@ Rivit 1 ja 2 ovat oikein: pisteet luetaan sovitetulta suoralta kaukana toisistaa
+ **Kaava:** $$\begin{aligned} m &= kV \\ &= \rho V \end{aligned}$$
+ **Muunnokset:** $$\begin{aligned} &2{,}70\cdot10^{3}\,\text{kg/m}^3 \\ &= 2{,}70\,\text{g/cm}^3 \end{aligned}$$, koska $1\,\text{kg} = 10^{3}\,\text{g}$ ja $1\,\text{m}^3 = 10^{6}\,\text{cm}^3$. Silloin tilavuus voidaan käyttää kuutiosenttimetreinä, ja massa tulee grammoina.
+ **Sijoitus:** $m = 2{,}70\,\dfrac{\text{g}}{\text{cm}^3} \cdot 45\,\text{cm}^3 = 121{,}5\,\text{g}$
+-**Vastaus:** $m \approx 1{,}2\cdot10^{2}\,\text{g}$ (laskettu arvo $121{,}5\,\text{g}$), kaksi merkitsevää numeroa kuten tilavuudessa $45\,\text{cm}^3$. Tiheys on MAFY-taulukosta (kiinteiden aineiden tiheyksiä). Vastaus hyväksytään, kun se on enintään noin $\pm 4\,\%$ oikeasta arvosta.
++**Vastaus:** $m \approx 1{,}2\cdot10^{2}\,\text{g}$ (laskettu arvo $121{,}5\,\text{g}$), kaksi merkitsevää numeroa kuten tilavuudessa $45\,\text{cm}^3$. Tiheys on MAFY-taulukosta (kiinteiden aineiden tiheyksiä). Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+ **Järkevyys:** Alumiini on noin kolme kertaa vettä tiheämpää. Jos vettä olisi $45\,\text{cm}^3$, sen massa olisi noin $45\,\text{g}$. Tulos $121{,}5\,\text{g}$ on noin $2{,}7$-kertainen siihen nähden.
+ 
+ ## fy1-4-L2-09
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-5/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-5/exercises/exercises.json
+index d439f895..6b39abc4 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-5/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-5/exercises/exercises.json
+@@ -234,7 +234,7 @@
+         {
+           "text": "Kuvaaja B",
+           "figure": "fy1-5/pick-vt",
+-          "feedback": "Tämä on $(t, v)$-kuvaaja. Pystyakselilla on nopeus $v$, ei paikka $s$. Siinä paikallaan seisominen on $v = 0$ ja tasainen kävely vaakasuora viiva. Paikan kuvaajassa vaakasuora viiva taas tarkoittaa paikallaan oloa. Tästä kuvaajasta ei näe, missä kävelijä on, eikä sitä, että hän on alussa kohdassa $6{,}0\\,\\text{m}$. Nopeuskuvaajanakaan B ei olisi oikein. Paikka pienenee paluumatkalla, joten nopeus $v = \\Delta s : \\Delta t = -1{,}0\\,\\text{m/s}$ on negatiivinen."
++          "feedback": "Tämä on $(t, v)$-kuvaaja. Pystyakselilla on nopeus $v$, ei paikka $s$. Siinä paikallaan seisominen on $v = 0$ ja tasainen kävely vaakasuora viiva. Paikan kuvaajassa vaakasuora viiva taas tarkoittaa paikallaan oloa. Tästä kuvaajasta ei näe, missä kävelijä on, eikä sitä, että hän on alussa kohdassa $6{,}0\\,\\text{m}$. B olisi väärin myös nopeuden kuvaajana. Paikka pienenee paluumatkalla, joten nopeus $v = \\Delta s : \\Delta t = -1{,}0\\,\\text{m/s}$ on negatiivinen."
+         },
+         {
+           "text": "Kuvaaja C",
+@@ -283,7 +283,7 @@
+       "reasons": [
+         {
+           "text": "Aika on matka jaettuna vauhdilla, $t = s/v$. Tulos muutetaan tunneista sekunneiksi.",
+-          "feedback": "Oikein: $t = s/v$ antaa $36\\,\\text{h}$. Kun $1\\,\\text{h} = 3600\\,\\text{s}$, tulos on sekunteina.",
++          "feedback": "Oikein: $t = s/v$ antaa $36\\,\\text{h}$. Tulos muunnetaan sekunneiksi: $1\\,\\text{h} = 3600\\,\\text{s}$.",
+           "correct": true
+         },
+         {
+@@ -330,7 +330,7 @@
+     {
+       "id": "fy1-5-L3-04",
+       "level": 3,
+-      "text": "Pyöräilijän paikka $s$ radan alusta mitattiin videoanalyysillä eli videokuvasta kuva kuvalta mittaamalla ajan $t$ funktiona. Piirrä pisteistä kuvaaja.\n\nPyöräilijän nopeus muuttuu kesken matkan. Siksi liikettä ei voi mallintaa yhdellä suoralla. Etsi taulukosta hetki, jolloin nopeus muuttuu. Mallinna liike kahtena tasaisena osana.\n\nLaske mallin avulla pyöräilijän keskinopeus aikavälillä $5{,}0\\text{–}35\\,\\text{s}$. Keskinopeus on paikan muutos jaettuna aikavälin pituudella. Hetkeä $35\\,\\text{s}$ ei ole taulukossa. Miksi keskinopeus ei ole osien nopeuksien keskiarvo?",
++      "text": "Pyöräilijän paikka $s$ radan alusta mitattiin ajan $t$ funktiona videoanalyysillä. Videoanalyysissä paikka mitataan videosta kuva kuvalta. Piirrä pisteistä kuvaaja.\n\nPyöräilijän nopeus muuttuu kesken matkan. Siksi liikettä ei voi mallintaa yhdellä suoralla. Etsi taulukosta hetki, jolloin nopeus muuttuu. Mallinna liike kahtena tasaisena osana.\n\nLaske mallin avulla pyöräilijän keskinopeus aikavälillä $5{,}0\\text{–}35\\,\\text{s}$. Keskinopeus on paikan muutos jaettuna aikavälin pituudella. Hetkeä $35\\,\\text{s}$ ei ole taulukossa. Miksi keskinopeus ei ole osien nopeuksien keskiarvo?",
+       "kind": [
+         "data",
+         "graph",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-5/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-5/exercises/solutions.md
+index 128cad72..d5d899eb 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-5/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-5/exercises/solutions.md
+@@ -22,7 +22,7 @@
+ **Annettu:** kuvaaja, jossa kävelijän paikka $s$ on ajan $t$ funktiona suora viiva origosta; liike jatkuu tasaisena kuvaajan ulkopuolella; matka $s = 150\,\text{m}$
+ **Kysytty:** aika $t$ sekunteina, kun matka on $150\,\text{m}$
+ **Periaate:** Suora viiva origosta tarkoittaa tasaista liikettä. Viivan kulmakerroin on nopeus. Kun nopeus tunnetaan, aika saadaan jakamalla matka nopeudella. Näin saa ajan myös kuvaajan ulkopuolella.
+-**Kuvaajan lukeminen:** Viiva kulkee ruudukon risteyksen kautta, jossa $t_1 = 0\,\text{s}$ ja $s_1 = 0\,\text{m}$ (origo). Se kulkee myös risteyksen kautta, jossa $t_2 = 8\,\text{s}$ ja $s_2 = 20\,\text{m}$. Muut risteykset ovat esimerkiksi $(4\,\text{s};\,10\,\text{m})$ ja $(10\,\text{s};\,25\,\text{m})$. Lukema on tarkka ruudukosta. Siksi vastauksen hyväksytään poikkeavan korkeintaan $3\,\%$.
++**Kuvaajan lukeminen:** Viiva kulkee ruudukon risteyksen kautta, jossa $t_1 = 0\,\text{s}$ ja $s_1 = 0\,\text{m}$ (origo). Se kulkee myös risteyksen kautta, jossa $t_2 = 8\,\text{s}$ ja $s_2 = 20\,\text{m}$. Muut risteykset ovat esimerkiksi $(4\,\text{s};\,10\,\text{m})$ ja $(10\,\text{s};\,25\,\text{m})$. Lukema on tarkka ruudukosta. Siksi hyväksytään vastaus, joka poikkeaa enintään $3\,\%$.
+ **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ s &= vt \\ t &= \dfrac{s}{v} \end{aligned}$$
+ **Muunnokset:** Ei tarvita. Matka on metreinä ja aika sekunteina.
+ **Sijoitus:** $v = \dfrac{20\,\text{m} - 0\,\text{m}}{8\,\text{s} - 0\,\text{s}} = 2{,}5\,\dfrac{\text{m}}{\text{s}}$ ja $t = \dfrac{150\,\text{m}}{2{,}5\,\frac{\text{m}}{\text{s}}} = 60\,\text{s}$
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-5/inquiry.json b/fysiikkalabra/content/fi-easy/FY1/fy1-5/inquiry.json
+index 012016c8..a277181c 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-5/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-5/inquiry.json
+@@ -66,7 +66,7 @@
+           "feedback": "Mallin arvot kumoavat tämän. Malli laskee paikat täsmälleen, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat täsmälleen suoralla. Hajontaa on vasta oikeassa mittausaineistossa. Siitä on esimerkki Tutki-osassa."
+         },
+         {
+-          "text": "Käyrällä, joka lähtee origosta ja nousee sitä jyrkemmin, mitä pidemmälle aika kuluu. Kärry kiihtyy.",
++          "text": "Käyrällä, joka lähtee origosta ja nousee sitä jyrkemmin, mitä pidemmälle aika kuluu, koska kärry kiihtyy.",
+           "figure": "fy1-5/opt-curve",
+           "feedback": "Mallin arvot kumoavat tämän. Kärry liikkuu tasaisesti, joten se kulkee yhtä pitkän matkan joka sekunnissa. Aika kaksinkertaistuu ja paikka kaksinkertaistuu, esimerkiksi $4{,}0\\,\\text{m}$ ja $8{,}0\\,\\text{m}$. Siksi pisteet ovat suoralla eivätkä käyrällä. Käyrä kuvaisi kiihtyvää liikettä."
+         }
+@@ -232,7 +232,7 @@
+         "koe-1",
+         "koe-2"
+       ],
+-      "prompt": "Kirjoita taulukoidesi perusteella. Milloin paikka on suoraan verrannollinen aikaan? Milloin vain matka on? Mitä osamäärä $\\Delta s : t$ kertoo liikkeestä?",
++      "prompt": "Kirjoita taulukoidesi perusteella. Milloin paikka on suoraan verrannollinen aikaan? Milloin vain matka on suoraan verrannollinen aikaan? Mitä osamäärä $\\Delta s : t$ kertoo liikkeestä?",
+       "model": "Kokeessa 1 alkupaikka oli nolla. Paikan ja ajan osamäärä $s : t$ oli joka rivillä $2{,}0\\,\\text{m/s}$ eli nopeus. Paikka oli siis suoraan verrannollinen aikaan. Kokeessa 2 alkupaikka oli $6{,}0\\,\\text{m}$. Paikan osamäärä muuttui, esimerkiksi $10\\,\\text{m} : 2{,}0\\,\\text{s} = 5{,}0\\,\\text{m/s}$ ja $14\\,\\text{m} : 4{,}0\\,\\text{s} = 3{,}5\\,\\text{m/s}$. Matkan osamäärä $\\Delta s : t$ oli kuitenkin joka rivillä $2{,}0\\,\\text{m/s}$. Kuljettu matka on siis aina suoraan verrannollinen aikaan. Paikka on verrannollinen vain silloin, kun alkupaikka on nolla. Osamäärä $\\Delta s : t$ on nopeus. Arvot ovat mallin laskemia arvoja. Malli olettaa vakionopeuden eikä kitkaa.",
+       "criteria": [
+         "Sanoin, että paikka on verrannollinen aikaan vain, kun alkupaikka on nolla.",
+@@ -437,7 +437,7 @@
+         "Perustelin, miksi arvo on mallin arvo: nopeus ei ole täysin vakio, koska Auringon vetovoima hidastaa luotainta.",
+         "Vertasin mallia JPL:n arvoon ja arvioin, kuinka tarkasti vertailu voi mallia testata."
+       ],
+-      "model": "Luotaimen nopeus on lähes vakio. Siksi sen etäisyys Auringosta kasvaa yhtä paljon jokaista sekuntia kohti: $s = s_0 + vt$. Tässä $s_0 = 119{,}0\\,\\text{AU}$ heliopaussin ylityksen hetkellä 5. marraskuuta 2018 ja $v = 15{,}341\\,\\text{km/s}$. Tällä mallilla etäisyys on 5. marraskuuta 2026 noin $144{,}9\\,\\text{AU}$. Arvo on mallin arvo, koska nopeus ei ole täysin vakio. Auringon vetovoima hidastaa luotainta hieman. Malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\\,\\text{AU}$. JPL ilmoitti helmikuussa 2026 luotaimen etäisyydeksi Maasta $143{,}05\\,\\text{AU}$. Maa kiertää Aurinkoa. Siksi luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta vuoden mittaan jopa noin $1\\,\\text{AU}$. Malli ja havainto täsmäävät eli sopivat yhteen noin $1\\,\\text{AU}$:n tarkkuudella, mikä on alle prosentti etäisyydestä. Tarkemmin tämä vertailu ei mallia testaa. Malli sopii silti muutaman vuoden tarkasteluun.",
++      "model": "Luotaimen nopeus on lähes vakio. Siksi sen etäisyys Auringosta kasvaa yhtä paljon jokaista sekuntia kohti: $s = s_0 + vt$. Tässä $s_0 = 119{,}0\\,\\text{AU}$ heliopaussin ylityksen hetkellä 5. marraskuuta 2018 ja $v = 15{,}341\\,\\text{km/s}$. Tällä mallilla etäisyys on 5. marraskuuta 2026 noin $144{,}9\\,\\text{AU}$. Arvo on mallin arvo, koska nopeus ei ole täysin vakio. Auringon vetovoima hidastaa luotainta hieman. Malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\\,\\text{AU}$. JPL ilmoitti helmikuussa 2026 luotaimen etäisyydeksi Maasta $143{,}05\\,\\text{AU}$. Maa kiertää Aurinkoa. Siksi luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta vuoden mittaan jopa noin $1\\,\\text{AU}$. Malli ja havainto täsmäävät eli sopivat yhteen noin $1\\,\\text{AU}$:n tarkkuudella, mikä on alle prosentti etäisyydestä. Tällä vertailulla mallia ei voi testata tätä tarkemmin. Malli sopii silti muutaman vuoden tarkasteluun.",
+       "optional": true
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-5/lesson.md b/fysiikkalabra/content/fi-easy/FY1/fy1-5/lesson.md
+index eabe54e1..0ff0c111 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-5/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-5/lesson.md
+@@ -190,7 +190,7 @@ Sama malli antaa 15. helmikuuta 2026 etäisyydeksi Auringosta $142{,}6\,\text{AU
+ 
+ Maa kiertää Aurinkoa. Siksi luotaimen etäisyys Maasta poikkeaa sen etäisyydestä Auringosta vuoden mittaan jopa noin $1\,\text{AU}$.
+ 
+-Mallin ja havainnon ero on noin $0{,}5\,\text{AU}$. Se on pienempi kuin etäisyyden vaihtelu vuoden aikana (noin $1\,\text{AU}$). Malli ja havainto täsmäävät eli sopivat yhteen noin $1\,\text{AU}$:n tarkkuudella. Tarkemmin tämä vertailu ei mallia testaa. Ero on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
++Mallin ja havainnon ero on noin $0{,}5\,\text{AU}$. Se on pienempi kuin etäisyyden vaihtelu vuoden aikana (noin $1\,\text{AU}$). Malli ja havainto täsmäävät eli sopivat yhteen noin $1\,\text{AU}$:n tarkkuudella. Tällä vertailulla mallia ei voi testata tätä tarkemmin. Ero on alle prosentti etäisyydestä, joten vakionopeusmalli sopii muutaman vuoden ennusteisiin.
+ 
+ ## Yleinen virhekäsitys
+ Moni ajattelee, että tasaisessa liikkeessä paikka kaksinkertaistuu, kun aika kaksinkertaistuu. Näin käy vain, jos liike alkaa nollakohdasta. Kärry on alussa kohdassa $s_0 = 6\,\text{m}$ ja etenee nopeudella $2{,}0\,\text{m/s}$. Hetkellä $2{,}0\,\text{s}$ se on paikassa $10\,\text{m}$ ja hetkellä $4{,}0\,\text{s}$ paikassa $14\,\text{m}$. Se ei ole $20\,\text{m}$:ssä. Matka sen sijaan kaksinkertaistuu: $4{,}0\,\text{m}$ muuttuu $8{,}0\,\text{m}$:ksi. Toinen virhe on laskea nopeus paikan ja ajan osamääränä $s : t$. Nopeus on kuitenkin paikan muutoksen ja aikavälin osamäärä. Kun $s_0 \neq 0$, nopeus on $\Delta s : \Delta t$, ei $s : t$.
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-6/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-6/exercises/exercises.json
+index 78377dda..2d96acdd 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-6/exercises/exercises.json
+@@ -175,7 +175,7 @@
+     {
+       "id": "fy1-6-L2-02",
+       "level": 2,
+-      "text": "Kuvassa on kahdella ilmattomalla planeetalla levosta pudotettujen kappaleiden $(t, v)$-kuvaajat. Planeetan A kappale on pudotettu, ja siitä on kulunut $5{,}0\\,\\text{s}$. Kuinka monen sekunnin kuluttua pudotuksesta planeetan B kappaleella on sama nopeus kuin planeetan A kappaleella on tällöin?",
++      "text": "Kuvassa on kahdella ilmattomalla planeetalla levosta pudotettujen kappaleiden $(t, v)$-kuvaajat. Planeetan A kappaleen pudottamisesta on kulunut $5{,}0\\,\\text{s}$. Kuinka monen sekunnin kuluttua pudotuksesta planeetan B kappaleella on sama nopeus kuin planeetan A kappaleella on tällöin?",
+       "figure": "fy1-6/two-planets",
+       "answer": 2.5,
+       "unit": "s",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-6/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-6/exercises/solutions.md
+index 87cd8e00..da1bea62 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-6/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-6/exercises/solutions.md
+@@ -166,7 +166,7 @@
+ ## fy1-6-L2-07
+ **Annettu:** kappaleen pituus $L = 5{,}0\,\text{cm}$; portti 1: $\Delta t_\text{valo,1} = 25{,}0\,\text{ms}$ ja valokatkoksen puolivälin hetki $t_1 = 0{,}320\,\text{s}$; portti 2: $\Delta t_\text{valo,2} = 11{,}1\,\text{ms}$ ja valokatkoksen puolivälin hetki $t_2 = 0{,}575\,\text{s}$
+ **Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\text{m/s}^2$
+-**Periaate:** Kappaleen nopeus portissa on kappaleen pituus jaettuna ajalla, jonka valo on ollut katkennut: $v = \dfrac{L}{\Delta t_\text{valo}}$.
++**Periaate:** Kappaleen nopeus portissa on kappaleen pituus jaettuna ajalla, jonka valo on ollut katki: $v = \dfrac{L}{\Delta t_\text{valo}}$.
+ 
+ Tämä on keskinopeus katkoksen aikana. Tasaisesti kiihtyvässä liikkeessä se on yhtä suuri kuin nopeus katkoksen puolivälissä. Siksi kello merkitsee hetken, jolloin katkos on puolivälissä.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/exercises.json
+index 4559437f..4777fb4d 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/exercises.json
+@@ -60,7 +60,7 @@
+         },
+         {
+           "text": "Tiheys puolittuu, koska kappale on nyt puolta pienempi.",
+-          "feedback": "Massa ja tilavuus puolittuvat, mutta tiheys ei. Tiheys on massan ja tilavuuden suhde. Kun molemmat pienenevät yhtä paljon, suhde ei muutu."
++          "feedback": "Massa ja tilavuus puolittuvat, mutta tiheys ei. Tiheys on massan ja tilavuuden suhde. Kun molemmat pienenevät samassa suhteessa, suhde ei muutu."
+         },
+         {
+           "text": "Tiheys kaksinkertaistuu, koska pala on tiiviimpi.",
+@@ -463,7 +463,7 @@
+     {
+       "id": "fy1-7-L3-04",
+       "level": 3,
+-      "text": "Oppilas määrittää metallikappaleen tiheyden vedensiirtomenetelmällä. Kappaleen massa on $113\\,\\text{g}$. Mittalasin lukema ennen upotusta on $50{,}0\\,\\text{ml}$ ja upotuksen jälkeen $62{,}0\\,\\text{ml}$.\n\nJälkeenpäin oppilas huomaa, että kappaleen pintaan oli jäänyt ilmakupla. Kuplan tilavuus on $2{,}0\\,\\text{ml}$.\n\nMikä on kappaleen todellinen tiheys yksikössä $\\text{g/cm}^3$? Laske myös tiheys, jonka oppilas sai alun perin, ja sen prosenttivirhe. Päättele taulukosta, mitä metallia kumpikin tiheys antaisi olettaa. Kerro myös, miten kupla olisi voitu poistaa tai huomata.",
++      "text": "Oppilas määrittää metallikappaleen tiheyden vedensiirtomenetelmällä. Kappaleen massa on $113\\,\\text{g}$. Mittalasin lukema ennen upotusta on $50{,}0\\,\\text{ml}$ ja upotuksen jälkeen $62{,}0\\,\\text{ml}$.\n\nJälkeenpäin oppilas huomaa, että kappaleen pintaan oli jäänyt ilmakupla. Kuplan tilavuus on $2{,}0\\,\\text{ml}$.\n\nMikä on kappaleen todellinen tiheys yksikössä $\\text{g/cm}^3$? Laske myös tiheys, jonka oppilas sai alun perin, ja sen prosenttivirhe. Päättele taulukon avulla, mitä metallia kappale voisi olla kummankin tiheyden perusteella. Kerro myös, miten kupla olisi voitu poistaa tai huomata.",
+       "kind": [
+         "data",
+         "error",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/solutions.md
+index 109997e8..abb55317 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/solutions.md
+@@ -96,7 +96,7 @@
+ **Kaava:** $$\begin{aligned} m &= \rho_\text{Al} V_\text{Al} \\ m &= \rho_\text{Cu} V_\text{Cu} \\ \rho_\text{Al} V_\text{Al} &= \rho_\text{Cu} V_\text{Cu} \\ \dfrac{V_\text{Al}}{V_\text{Cu}} &= \dfrac{\rho_\text{Cu}}{\rho_\text{Al}} \end{aligned}$$
+ **Muunnokset:** Ei tarvita. Tiheydet ovat samassa yksikössä. Massa $m$ supistuu pois.
+ **Sijoitus:** $\dfrac{V_\text{Al}}{V_\text{Cu}} = \dfrac{8960\,\tfrac{\text{kg}}{\text{m}^3}}{2700\,\tfrac{\text{kg}}{\text{m}^3}} = 3{,}32$
+-**Mallivastaus b):** Vain kuparikappaleen täytyy olla ontto. Jos kappaleet olisivat umpinaisia ja samankokoisia, kuparikappale olisi noin $3{,}3$ kertaa niin massiivinen kuin alumiinikappale, koska kuparin tiheys on suurempi. Massojen ollessa yhtä suuret kuparikappaleessa on oltava onkalo, jossa ei ole ainetta, jolloin sen ainetilavuus on pienempi kuin ulkomitoista näkyvä tilavuus. Alumiinikappale voi olla umpinainen. Jos kumpikin on ontto, kuparikappaleen onkalon täytyy silti olla suhteellisesti suurempi.
++**Mallivastaus b):** Vain kuparikappaleen täytyy olla ontto. Jos kappaleet olisivat umpinaisia ja samankokoisia, kuparikappale olisi noin $3{,}3$ kertaa niin massiivinen kuin alumiinikappale, koska kuparin tiheys on suurempi. Massat ovat kuitenkin yhtä suuret. Siksi kuparikappaleessa on oltava onkalo eli tyhjä kohta, jossa ei ole ainetta. Silloin kuparin tilavuus on pienempi kuin ulkomitoista näkyvä tilavuus. Alumiinikappale voi olla umpinainen. Jos kumpikin on ontto, kuparikappaleen onkalon täytyy silti olla suhteellisesti suurempi.
+ 
+ **Vastaus:** $3{,}32$ kertaa. Vastauksessa on kolme merkitsevää numeroa. Taulukon tiheydet on annettu kolmen merkitsevän numeron tarkkuudella ($8{,}96\,\text{g/cm}^3$ ja $2{,}70\,\text{g/cm}^3$).
+ **Järkevyys:** Alumiinin tiheys on pienempi. Siksi alumiinia tarvitaan suurempi tilavuus, jotta massa on sama. Kerro luku $2700$ kokonaisluvuilla $3$ ja $4$: $3 \cdot 2700 = 8100$ ja $4 \cdot 2700 = 10\,800$. Suhde $8960 : 2700$ on siis kolmen ja neljän välissä ja lähempänä kolmea. Tulos $3{,}32$ sopii tähän.
+@@ -114,7 +114,7 @@
+ **Kaava:** $$\begin{aligned} m_i &= \rho_i V_i \\ \bar{\rho} &= \dfrac{m_1 + m_2}{V_1 + V_2} \\ &= \dfrac{\rho_1 V_1 + \rho_2 V_2}{V_1 + V_2} \end{aligned}$$
+ **Muunnokset:** Ei tarvita. Kaikki suureet ovat yksiköissä $\text{g}$ ja $\text{cm}^3$.
+ **Sijoitus:** Massat ovat $m_1 = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3} \cdot 100\,\text{cm}^3 = 270\,\text{g}$ ja $m_2 = 7{,}87\,\tfrac{\text{g}}{\text{cm}^3} \cdot 50\,\text{cm}^3 = 393{,}5\,\text{g}$, joten $\bar{\rho} = \dfrac{270\,\text{g} + 393{,}5\,\text{g}}{150\,\text{cm}^3} = 4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$
+-**Mallivastaus b):** Tulos on liian suuri. Keskiarvo kohtelee kumpaakin ainetta yhtä painavasti, mutta alumiinia on kaksinkertainen tilavuus. Siksi keskitiheyden täytyy olla lähempänä alumiinin tiheyttä $2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ kuin raudan tiheyttä $7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$, eli alle välin keskikohdan $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$. Oikea arvo $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on tosiaan sen alapuolella. Ilmakuplat kasvattavat kappaleen tilavuutta, mutta niiden massa on lähes nolla. Kun $\bar{\rho} = m : V$ ja massa pysyy samana mutta tilavuus kasvaa, keskitiheys pienenee.
++**Mallivastaus b):** Tulos on liian suuri. Keskiarvossa kumpikin aine vaikuttaa tulokseen yhtä paljon, mutta alumiinin tilavuus on kaksinkertainen. Siksi keskitiheyden täytyy olla lähempänä alumiinin tiheyttä $2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$ kuin raudan tiheyttä $7{,}87\,\tfrac{\text{g}}{\text{cm}^3}$, eli alle välin keskikohdan $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$. Oikea arvo $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$ on tosiaan sen alapuolella. Ilmakuplat kasvattavat kappaleen tilavuutta, mutta niiden massa on lähes nolla. Kun $\bar{\rho} = m : V$ ja massa pysyy samana mutta tilavuus kasvaa, keskitiheys pienenee.
+ 
+ **Vastaus:** $4{,}42\,\tfrac{\text{g}}{\text{cm}^3}$. Vastauksessa on kolme merkitsevää numeroa kuten taulukon tiheyksissä $2{,}70\,\text{g/cm}^3$ ja $7{,}87\,\text{g/cm}^3$. Tilavuudet $100\,\text{cm}^3$ ja $50\,\text{cm}^3$ ovat tarkkoja arvoja. Ne eivät rajoita tarkkuutta.
+ **Järkevyys:** Tulos on alumiinin ja raudan tiheyksien välissä. Se on lähempänä alumiinia, koska alumiinin tilavuus on kaksi kertaa niin suuri kuin raudan. Kahden tiheyden tavallinen keskiarvo $5{,}3\,\tfrac{\text{g}}{\text{cm}^3}$ olisi liian suuri.
+@@ -165,7 +165,7 @@
+ **Muunnokset:** Ei tarvita. Massa on grammoina ja tilavuus kuutiosenttimetreinä, kuten kysytty yksikkö $\text{g/cm}^3$.
+ **Sijoitus:** $\rho = \dfrac{135\,\text{g} - 0\,\text{g}}{50{,}0\,\text{cm}^3 - 0\,\text{cm}^3} = 2{,}70\,\tfrac{\text{g}}{\text{cm}^3}$
+ **Vastaus:** $2{,}7\,\tfrac{\text{g}}{\text{cm}^3}$, kaksi merkitsevää numeroa, koska suora sovitetaan silmällä. Silmällä sovitus vaihtelee. Siksi noin $2{,}62\text{–}2{,}78\,\text{g/cm}^3$ on hyvä vastaus. Taulukossa alumiinin tiheys on $2{,}70\,\text{g/cm}^3$. Aine on siis alumiinia.
+-**Järkevyys:** Suora pakotettiin kulkemaan origon kautta. Siksi tarkistetaan sen sijaan, että pisteet ovat suoran molemmin puolin. Niin ne ovat: kaksi pistettä on suoran alapuolella ja kolme yläpuolella. Tarkistus: $27{,}3\,\text{g} : 10{,}0\,\text{cm}^3 = 2{,}73\,\tfrac{\text{g}}{\text{cm}^3}$ ja $135{,}4\,\text{g} : 50{,}0\,\text{cm}^3 = 2{,}71\,\tfrac{\text{g}}{\text{cm}^3}$. Jokainen piste antaa lähes saman arvon.
++**Järkevyys:** Suora pakotettiin kulkemaan origon kautta. Siksi tarkistetaan toinen asia: pisteiden pitää olla suoran molemmin puolin. Niin ne ovat: kaksi pistettä on suoran alapuolella ja kolme yläpuolella. Tarkistus: $27{,}3\,\text{g} : 10{,}0\,\text{cm}^3 = 2{,}73\,\tfrac{\text{g}}{\text{cm}^3}$ ja $135{,}4\,\text{g} : 50{,}0\,\text{cm}^3 = 2{,}71\,\tfrac{\text{g}}{\text{cm}^3}$. Jokainen piste antaa lähes saman arvon.
+ 
+ ## fy1-7-L2-06
+ **Annettu:** taulukon mittauspisteet $(V;\ m_\text{yht})$: $(20{,}0\,\text{cm}^3;\ 103{,}6\,\text{g})$, $(40{,}0\,\text{cm}^3;\ 121{,}2\,\text{g})$, $(60{,}0\,\text{cm}^3;\ 140{,}5\,\text{g})$, $(80{,}0\,\text{cm}^3;\ 158{,}9\,\text{g})$ ja $(100{,}0\,\text{cm}^3;\ 176{,}8\,\text{g})$
+@@ -311,7 +311,7 @@ Ero johtuu mallista, ei laskuvirheestä.
+ 
+ Malli olettaa, että planeetta on pallo.
+ 
+-Saturnus pyörähtää akselinsa ympäri noin $11$ tunnissa. Nopeasti pyörivä kaasupallo on litistynyt eli vähän lytyssä.
++Saturnus pyörähtää akselinsa ympäri noin $11$ tunnissa. Nopeasti pyörivä kaasupallo on litistynyt eli litteämpi kuin pallo.
+ 
+ Navalta navalle se on selvästi kapeampi kuin päiväntasaajalta. Päiväntasaajan halkaisijasta laskettu pallo on siksi liian suuri, ja kun tilavuus on liian suuri, laskettu tiheys jää liian pieneksi.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-7/inquiry.json b/fysiikkalabra/content/fi-easy/FY1/fy1-7/inquiry.json
+index 4fa82352..9f94ab76 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-7/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-7/inquiry.json
+@@ -30,7 +30,7 @@
+         {
+           "text": "$6{,}4\\cdot10^{-5}\\,\\text{m}^3$",
+           "correct": true,
+-          "feedback": "Oikein: $$\\begin{aligned} V &= a^{3} \\\\ &= (4{,}0\\cdot10^{-2}\\,\\text{m})^{3} \\\\ &= 6{,}4\\cdot10^{-5}\\,\\text{m}^3 \\end{aligned}$$. Pituus muunnetaan ensin metreiksi. Tilavuudessa pituus on kolmannessa potenssissa, joten myös kymmenpotenssi on: $(10^{-2})^{3} = 10^{-6}$ (luku *Suureet, yksiköt ja SI-järjestelmä*)."
++          "feedback": "Oikein: $$\\begin{aligned} V &= a^{3} \\\\ &= (4{,}0\\cdot10^{-2}\\,\\text{m})^{3} \\\\ &= 6{,}4\\cdot10^{-5}\\,\\text{m}^3 \\end{aligned}$$. Pituus muunnetaan ensin metreiksi. Tilavuudessa pituus on kolmannessa potenssissa, joten myös kymmenpotenssi korotetaan kolmanteen potenssiin: $(10^{-2})^{3} = 10^{-6}$ (luku *Suureet, yksiköt ja SI-järjestelmä*)."
+         },
+         {
+           "text": "$64\\,\\text{m}^3$",
+@@ -131,7 +131,7 @@
+           },
+           {
+             "text": "Suhde $m : V$ vaihtelee luvusta $2{,}68$ lukuun $2{,}72$, joten massa ei ole verrannollinen tilavuuteen.",
+-            "feedback": "Mittaustuloksissa on aina pientä vaihtelua (luku *Mittaaminen ja mittauksen luotettavuus*). Jokainen suhde poikkeaa suhteiden keskiarvosta alle prosentin. Poikkeamissa ei ole systemaattista suuntaa. Suhde on siis käytännössä vakio."
++            "feedback": "Mittaustuloksissa on aina pientä vaihtelua (luku *Mittaaminen ja mittauksen luotettavuus*). Jokainen suhde poikkeaa suhteiden keskiarvosta alle prosentin. Poikkeamissa ei näy säännöllistä suuntaa. Suhde on siis käytännössä vakio."
+           }
+         ]
+       }
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/exercises.json
+index 091a5067..59c33e5c 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-8/exercises/exercises.json
+@@ -403,7 +403,7 @@
+     {
+       "id": "fy1-8-L3-05",
+       "level": 3,
+-      "text": "Oppilas suunnittelee tutkimuksen kysymykseen ”Riippuuko veden jäähtymisnopeus astian materiaalista?” Hän kaataa yhtä monta desilitraa $80\\,{}^\\circ\\text{C}$ vettä kolmeen samankokoiseen astiaan (lasi, metalli, muovi). Hän lukee lämpötilan joka minuutti. Muutettava muuttuja on astian materiaali. Mitattava muuttuja on lämpötilan lasku.\n\nEsikokeen lasiastian lämpötilat ovat taulukossa. Arvioi alun jäähtymisnopeus taulukon kolmen ensimmäisen minuutin muutoksesta. Lämpötilan laskun epävarmuudeksi arvioidaan $\\Delta T_\\text{lasku} = 1{,}0\\,\\text{K}$. Laskun suhteellisen epävarmuuden halutaan olevan enintään $5{,}0\\,\\%$. Oleta, että alun jäähtymisnopeus on kaikissa astioissa suunnilleen sama kuin lasiastiassa. Oleta myös, että nopeus pysyy vakiona.\n\nKuinka pitkä mittausjakso vähintään pitää suunnitella? Nimeä lisäksi kolme vakioitavaa suuretta perusteluineen ja kerro, miten kolmen astian jäähtymiskäyriä verrataan.",
++      "text": "Oppilas suunnittelee tutkimuksen kysymykseen ”Riippuuko veden jäähtymisnopeus astian materiaalista?” Hän kaataa yhtä monta desilitraa $80\\,{}^\\circ\\text{C}$ vettä kolmeen samankokoiseen astiaan (lasi, metalli, muovi). Hän lukee lämpötilan joka minuutti. Muutettava muuttuja on astian materiaali. Mitattava muuttuja on lämpötilan lasku.\n\nEsikokeen lasiastian lämpötilat ovat taulukossa. Arvioi alun jäähtymisnopeus taulukon kolmen ensimmäisen minuutin muutoksesta. Lämpötilan laskun epävarmuudeksi arvioidaan $\\Delta T_\\text{lasku} = 1{,}0\\,\\text{K}$. Lämpötilan laskun suhteellinen epävarmuus saa olla enintään $5{,}0\\,\\%$. Oleta, että alun jäähtymisnopeus on kaikissa astioissa suunnilleen sama kuin lasiastiassa. Oleta myös, että nopeus pysyy vakiona.\n\nKuinka pitkä mittausjakso vähintään pitää suunnitella? Nimeä lisäksi kolme vakioitavaa suuretta perusteluineen ja kerro, miten kolmen astian jäähtymiskäyriä verrataan.",
+       "kind": [
+         "data",
+         "model",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-8/lesson.md b/fysiikkalabra/content/fi-easy/FY1/fy1-8/lesson.md
+index 4c0f3188..c5ca6f93 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-8/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-8/lesson.md
+@@ -99,7 +99,7 @@ Kirjaa lukemat sellaisenaan. Silloin kirjaus pysyy objektiivisena eli ei muutu o
+ Johtopäätös on vain niin vahva kuin aineisto. Jos mittaukset vastaavat ennustetta epävarmuuden rajoissa, hypoteesi on saanut tukea. Sitä ei silti ole todistettu.
+ 
+ ## Kaava: Suhteellinen epävarmuus ja mittausalueen valinta
+-Käsin mitatun ajan epävarmuus $\Delta t$ johtuu pääosin reaktioajasta. Tässä $\Delta t$ on ajan epävarmuus. Näin oli myös luvussa *Mittaaminen ja mittauksen luotettavuus*. Se ei ole aikaväli, kuten liikkeen luvuissa. Se on lähes sama lyhyessä ja pitkässä mittauksessa. Siksi mittauksen laatua kuvaa **suhteellinen epävarmuus**. Se tarkoittaa epävarmuutta suhteessa mitattuun arvoon. Suhteellinen epävarmuus saa olla enintään $\varepsilon_\text{max}$. Silloin mitattavan ajan pitää olla vähintään
++Käsin mitatun ajan epävarmuus $\Delta t$ johtuu pääosin reaktioajasta. Tässä $\Delta t$ on ajan epävarmuus. Näin oli myös luvussa *Mittaaminen ja mittauksen luotettavuus*. Se ei ole aikaväli. Liikkeen luvuissa $\Delta t$ tarkoitti aikaväliä. Ajan epävarmuus on lähes sama lyhyessä ja pitkässä mittauksessa. Siksi mittauksen laatua kuvaa **suhteellinen epävarmuus**. Se tarkoittaa epävarmuutta suhteessa mitattuun arvoon. Suhteellinen epävarmuus saa olla enintään $\varepsilon_\text{max}$. Silloin mitattavan ajan pitää olla vähintään
+ ```latex
+ \begin{aligned}
+ \varepsilon &= \frac{\Delta t}{t} \\
+@@ -215,7 +215,7 @@ Moni ajattelee, että tutkimus on epäonnistunut, jos mittaus ei tue hypoteesia.
+ Toinen yleinen virhe on pitää yhtä mittausta riittävänä. Yksi lukema ei kerro, kuinka paljon tulos vaihtelee. Siksi satunnaisvirheen aiheuttamaa hajontaa ei voi arvioida. Kolmas virhe on valita tulokseen sopivat mittaukset ja jättää muut pois. Kaikki mittaukset kirjataan, ja poikkeava mittaus selitetään tai merkitään.
+ 
+ ## Tiivistelmä
+-- Tutkimus alkaa kysymyksestä, jonka voi mitata. Siinä on myös hypoteesi, jonka voi testata ja joka voi osoittautua vääräksi.
++- Tutkimus alkaa kysymyksestä, johon voi vastata mittaamalla. Tutkimuksessa on myös hypoteesi, jonka voi testata ja joka voi osoittautua vääräksi.
+ - Reilussa kokeessa muutetaan yhtä muuttujaa, mitataan toista ja pidetään muut vakioina.
+ - Mittaus suunnitellaan etukäteen: mittausalue, pisteiden määrä, toistot ja vakioidut asiat. Esikoe tarkistaa suunnitelman.
+ - Pöytäkirjaan kirjataan lukemat, yksiköt, välineet ja havainnot kokeen aikana. Mitään mittausta ei poisteta hiljaa.
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-8/meta.json b/fysiikkalabra/content/fi-easy/FY1/fy1-8/meta.json
+index 51adb92e..7cf6e681 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-8/meta.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-8/meta.json
+@@ -29,7 +29,7 @@
+     },
+     {
+       "term": "muuttuja",
+-      "explain": "Suure, jonka arvo voi muuttua kokeessa. Yhtä muutetaan, toista mitataan ja muut pidetään samoina."
++      "explain": "Suure tai muu asia, joka voi vaihdella kokeessa. Yhtä muutetaan, toista mitataan ja muut pidetään samoina."
+     },
+     {
+       "term": "mittauspöytäkirja",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/koe/solutions.md b/fysiikkalabra/content/fi-easy/FY1/koe/solutions.md
+index fa10f16d..5282076c 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/koe/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/koe/solutions.md
+@@ -203,17 +203,17 @@ Lopuksi kävelijä on $2\,\text{m}$:n päässä lähtöpaikastaan. Kuvaajan luke
+ ### c)
+ **Kysytty:** kohtaamispaikan epävarmuus ja syy sen suuruuteen
+ **Periaate:** Kohtaamispaikka lasketaan Elinan nopeuden ääriarvoilla $3{,}0\,\text{m/s}$ ja $3{,}4\,\text{m/s}$ samalla tavalla kuin b-kohdassa.
+-**Mallivastaus:** Kun $v_\text{E} = 3{,}0\,\text{m/s}$, Elinalla on $900\,\text{m}$:n etumatka. Aaro kuroo eron umpeen nopeudella $3{,}0\,\text{m/s}$, joten aikaa kuluu $300\,\text{s}$. Paikka on $6{,}0\,\tfrac{\text{m}}{\text{s}} \cdot 300\,\text{s} = 1{,}8\,\text{km}$.
++**Mallivastaus:** Kun $v_\text{E} = 3{,}0\,\text{m/s}$, Elinalla on $900\,\text{m}$:n etumatka. Aaron ja Elinan välinen ero pienenee nopeudella $3{,}0\,\text{m/s}$, kunnes Aaro saavuttaa Elinan. Siksi aikaa kuluu $300\,\text{s}$. Paikka on $6{,}0\,\tfrac{\text{m}}{\text{s}} \cdot 300\,\text{s} = 1{,}8\,\text{km}$.
+ 
+ Kun $v_\text{E} = 3{,}4\,\text{m/s}$, etumatka on $1020\,\text{m}$ ja erotusnopeus $2{,}6\,\text{m/s}$. Aikaa kuluu noin $390\,\text{s}$, ja paikka on noin $2{,}4\,\text{km}$.
+ 
+ Kohtaamispaikka on siis $s \approx (2{,}1 \pm 0{,}3)\,\text{km}$.
+-Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$, mutta kohtaamispaikan suhteellinen epävarmuus on $\tfrac{0{,}3}{2{,}1} \approx 14\,\%$. Se on yli kaksinkertainen. Syy on se, että Elinan nopeus vaikuttaa kohtaamiseen kahdella tavalla samaan suuntaan. Suurempi nopeus pidentää hänen etumatkaansa (noin $6\,\%$). Samalla se pienentää erotusnopeutta $v_\text{A} - v_\text{E}$, jolla Aaro kuroo etumatkaa umpeen (noin $7\,\%$). Molemmat vaikutukset kasvattavat saavuttamiseen kuluvaa aikaa, joten niiden suhteelliset epävarmuudet summautuvat eli laskevat yhteen: $6\,\% + 7\,\% \approx 13\,\%$. Kohtaamispaikka $s = v_\text{A}(t - t_0)$ on suoraan verrannollinen tähän aikaan eli kasvaa samassa suhteessa. Sen suhteellinen epävarmuus on siis yhtä suuri. Pyöristetyistä ääriarvoista laskettuna se on noin $14\,\%$.
++Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$, mutta kohtaamispaikan suhteellinen epävarmuus on $\tfrac{0{,}3}{2{,}1} \approx 14\,\%$. Se on yli kaksinkertainen. Syy on se, että Elinan nopeus vaikuttaa kohtaamiseen kahdella tavalla samaan suuntaan. Suurempi nopeus pidentää hänen etumatkaansa (noin $6\,\%$). Samalla se pienentää erotusnopeutta $v_\text{A} - v_\text{E}$, jolla Aaron ja Elinan välinen ero pienenee (noin $7\,\%$). Molemmat vaikutukset kasvattavat saavuttamiseen kuluvaa aikaa, joten niiden suhteelliset epävarmuudet summautuvat eli ne lasketaan yhteen: $6\,\% + 7\,\% \approx 13\,\%$. Kohtaamispaikka $s = v_\text{A}(t - t_0)$ on suoraan verrannollinen tähän aikaan eli kasvaa samassa suhteessa. Sen suhteellinen epävarmuus on siis yhtä suuri. Pyöristetyistä ääriarvoista laskettuna se on noin $14\,\%$.
+ 
+ ### Yleisiä virheitä
+ - Aaron paikaksi kirjoitetaan $s_\text{A} = v_\text{A}t$, jolloin Aaro lähtisi samaan aikaan kuin Elina.
+ - Minuutit ja sekunnit sekoitetaan: $5{,}0\,\text{min}$ sijoitetaan lukuna $5{,}0$ nopeuden yksikön $\text{m/s}$ kanssa.
+-- Aika ilmoitetaan Aaron lähdöstä, mutta sitä ei kerrota.
++- Aika ilmoitetaan Aaron lähdöstä laskettuna, mutta vastauksessa ei sanota tätä.
+ 
+ ### Hyväksytään myös
+ - Aika ilmoitetaan Aaron lähdöstä, noin $340\,\text{s} \approx 5{,}7\,\text{min}$, kun se sanotaan vastauksessa.
+diff --git a/fysiikkalabra/content/fi-easy/FY1/koe/tasks.json b/fysiikkalabra/content/fi-easy/FY1/koe/tasks.json
+index 8f5fd24e..e2c456fc 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/koe/tasks.json
++++ b/fysiikkalabra/content/fi-easy/FY1/koe/tasks.json
+@@ -408,7 +408,7 @@
+        "points": 1
+       },
+       {
+-       "text": "Toteaa, että kohtaamispaikan suhteellinen epävarmuus (noin $14\\,\\%$) on yli kaksinkertainen Elinan nopeuden suhteelliseen epävarmuuteen ($6\\,\\%$) verrattuna. Selittää syyn: suurempi nopeus pidentää Elinan etumatkaa ja pienentää erotusnopeutta, joten vaikutukset summautuvat eli laskevat yhteen.",
++       "text": "Toteaa, että kohtaamispaikan suhteellinen epävarmuus (noin $14\\,\\%$) on yli kaksinkertainen Elinan nopeuden suhteelliseen epävarmuuteen ($6\\,\\%$) verrattuna. Selittää syyn: suurempi nopeus pidentää Elinan etumatkaa ja pienentää erotusnopeutta, joten vaikutukset summautuvat eli ne lasketaan yhteen.",
+        "tag": "communication",
+        "points": 2
+       }
+diff --git a/fysiikkalabra/content/fi-easy/FY1/rutiinit/fy1-r-ratkaise.json b/fysiikkalabra/content/fi-easy/FY1/rutiinit/fy1-r-ratkaise.json
+index 23529381..ad27baa7 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/rutiinit/fy1-r-ratkaise.json
++++ b/fysiikkalabra/content/fi-easy/FY1/rutiinit/fy1-r-ratkaise.json
+@@ -10,12 +10,12 @@
+    "kysymys": "Laske tilavuus yksikössä $\\text{cm}^{3}$.",
+    "ratkaisu": [
+     "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{g}$, $\\rho={{r}}\\,\\text{g/cm}^{3}$. Kysytty: tilavuus $V$ yksikössä $\\text{cm}^{3}$.",
+-    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kaavasta symbolit ja sijoita luvut vasta sitten.",
++    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kysytty suure kaavasta symboleilla ja sijoita luvut vasta sitten.",
+     "**Kaava.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ V=\\dfrac{m}{\\rho}$. Kerro kumpikin puoli $V$:llä ja jaa sitten $\\rho$:lla.",
+     "**Muunnokset.** Ei tarvita: $\\text{g}$, $\\text{g/cm}^{3}$ ja $\\text{cm}^{3}$ sopivat yhteen.",
+     "**Laskeminen.** $V=\\dfrac{ {{m}}\\,\\text{g} }{ {{r}}\\,\\text{g/cm}^{3} }$",
+     "**Vastaus.** $V={{a}}\\,\\text{cm}^{3}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+-    "**Onko järkevä?** Kerro takaisin: $\\rho V\\approx{{m}}\\,\\text{g}$."
++    "**Onko järkevä?** Tarkista kertolaskulla: $\\rho V\\approx{{m}}\\,\\text{g}$."
+    ]
+   },
+   "massa": {
+@@ -26,7 +26,7 @@
+    "kysymys": "Laske massa yksikössä $\\text{g}$.",
+    "ratkaisu": [
+     "**Annettu ja kysytty.** Annettu: $V={{V}}\\,\\text{cm}^{3}$, $\\rho={{r}}\\,\\text{g/cm}^{3}$. Kysytty: massa $m$ yksikössä $\\text{g}$.",
+-    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kaavasta symbolit ja sijoita luvut vasta sitten.",
++    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kysytty suure kaavasta symboleilla ja sijoita luvut vasta sitten.",
+     "**Kaava.** $\\rho=\\dfrac{m}{V}\\ \\Rightarrow\\ m=\\rho V$. Kerro kumpikin puoli $V$:llä.",
+     "**Muunnokset.** Ei tarvita: $\\text{g/cm}^{3}\\cdot\\text{cm}^{3}=\\text{g}$.",
+     "**Laskeminen.** $m={{r}}\\,\\text{g/cm}^{3}\\cdot{{V}}\\,\\text{cm}^{3}$",
+@@ -43,7 +43,7 @@
+    "kysymys": "Laske, kuinka kauan kulkeminen kestää. Anna aika yksikössä $\\text{s}$.",
+    "ratkaisu": [
+     "**Annettu ja kysytty.** Annettu: $s={{s}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: aika $t$ yksikössä $\\text{s}$.",
+-    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kaavasta symbolit ja sijoita luvut vasta sitten.",
++    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kysytty suure kaavasta symboleilla ja sijoita luvut vasta sitten.",
+     "**Kaava.** $v=\\dfrac{s}{t}\\ \\Rightarrow\\ t=\\dfrac{s}{v}$. Kerro kumpikin puoli $t$:llä ja jaa sitten $v$:llä.",
+     "**Muunnokset.** Ei tarvita: $\\text{m}/(\\text{m/s})=\\text{s}$.",
+     "**Laskeminen.** $t=\\dfrac{ {{s}}\\,\\text{m} }{ {{v}}\\,\\text{m/s} }$",
+@@ -60,7 +60,7 @@
+    "kysymys": "Laske kuljettu matka yksikössä $\\text{m}$.",
+    "ratkaisu": [
+     "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $t={{t}}\\,\\text{s}$. Kysytty: matka $s$ yksikössä $\\text{m}$.",
+-    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kaavasta symbolit ja sijoita luvut vasta sitten.",
++    "**Periaate.** Kaava kertoo, miten suureet liittyvät toisiinsa. Kun kaksi suuretta tunnetaan, kolmannen voi laskea. Ratkaise ensin kysytty suure kaavasta symboleilla ja sijoita luvut vasta sitten.",
+     "**Kaava.** $v=\\dfrac{s}{t}\\ \\Rightarrow\\ s=v\\,t$. Kerro kumpikin puoli $t$:llä.",
+     "**Muunnokset.** Ei tarvita: $\\text{m/s}\\cdot\\text{s}=\\text{m}$.",
+     "**Laskeminen.** $s={{v}}\\,\\text{m/s}\\cdot{{t}}\\,\\text{s}$",
