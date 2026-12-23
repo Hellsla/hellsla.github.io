@@ -2,14 +2,14 @@ VERDICT: PASS
 CONTENT-HASH: 5f2d6410921f4e7b
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] figure "tyo", first panel at 390 px — the v label touches the velocity arrowhead — move the label a few px right.
-- [Minor] lesson.md, Yleinen virhekäsitys — carried over, not re-checked: several misconceptions in one paragraph.
+- [Minor] fig-3-390 (work signs) — the $\overline{v}$ labels sit tight against the velocity arrowheads — move them a few units right.
 
 ## Checked
-- New fy4-8-tyo picture captured at 390 px from the built page: arrows, forces (red), velocity (blue) and captions legible, matches its description.
-- fy4-8-intro-1280.png (changed learning goal reads well); fy4-8-fig-row-1280.png.
+- Packet diff is empty; captures retaken: contact-1, top-390, intro-1280, fig-3-390.
+- Opening, simulation frames, theory figures and worked example on the contact sheet: no clipping or overflow seen.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
