@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f10e9d39ee6a7796
-SCOPE: delta numbers,reflow from 98f3808a9f419fe0 base 4b05399
+CONTENT-HASH: bbb26f9a2fd4a0dd
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Kaava rows: the block now stacks every step, incl. the repeated "E = hf, f = c/lambda" opener; acceptable, no change asked.
+- [Minor] 11-21 table (360 px, not part of the diff) — the caption wraps into three narrow lines above a narrow table — let the caption use the card width.
 
 ## Checked
-- Delta (solutions.md, Kaava step re-set as aligned blocks). Source read; rendered the built fi-easy page at 390 px with every solution open and opened the three tallest Kaava blocks (own captures; the packet has no phone-width solution shots) plus lesson-level capture open-exercises-1280.
-- Result: one equation per row, equals signs aligned, fractions and subscripts legible, no clipping, scrollWidth 390, no KaTeX element beyond the viewport; the rest of the solution (Sijoitus, Vastaus, Järkevyys) unchanged.
-- Other captures not opened.
+- Own Playwright captures of the built preview at 360 px (the packet listed none); in vis-811/: fb, solend, figs, data sheets.
+- 11-3, 11-9, 11-20 new mistake feedback (values entered); 11-21 task text; 11-23 graph card; reworded Järkevyys in the opened 11-17 solution.
+- Feedback wraps inside the cards, maths renders, no .katex-error, scrollWidth 360.
+- Not opened: 1280 px, contact sheets, the unchanged tasks. The figure description (aria-label) is not visible and was judged from the packet diff only.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
