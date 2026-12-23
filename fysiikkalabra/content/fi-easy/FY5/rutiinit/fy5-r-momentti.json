@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Vinon voiman momentti",
+ "variantit": {
+  "tanko": {
+   "tilanne": {
+    "*": "Tangon päähän vaikuttaa voima ${{F}}\\,\\text{N}$. Matka kiertoakselilta voimaan on ${{d}}\\,\\text{m}$. Voiman ja tangon välinen kulma on $\\alpha={{al}}^\\circ$."
+   },
+   "kysymys": "Kuinka suuri on voiman momentti (kiertävä vaikutus) akselin suhteen?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $d={{d}}\\,\\text{m}$, $\\alpha={{al}}^\\circ$. Kysytty: momentti $M$",
+    "**Periaate.** Voiman varsi $r$ on lyhin matka akselilta voiman suoralle, $r=d\\sin\\alpha$",
+    "**Kaava.** $M=Fr=Fd\\sin\\alpha$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Laita laskin astetilaan.",
+    "**Laskeminen.** $M={{F}}\\,\\text{N}\\cdot{{d}}\\,\\text{m}\\cdot\\sin {{al}}^\\circ$",
+    "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Vino voima kiertää vähemmän kuin kohtisuora voima. Siksi $M<Fd$"
+   ],
+   "kuva_alt": "Kuvassa on tanko. Akseli on vasemmassa päässä. Voima F vaikuttaa oikeaan päähän kulmassa α. d on matka akselilta voimaan."
+  }
+ },
+ "virheet": {
+  "ilman-sin": "Voima on vino, joten varsi ei ole $d$. Varsi on $d\\sin\\alpha$.",
+  "kosini": "Varsi on $d\\sin\\alpha$, ei $d\\cos\\alpha$."
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "nimi": "Greatest speed in a curve",
+ "variantit": {
+  "ms": {
+   "tilanne": {
+    "*": "A car drives round a curve on a horizontal road. The radius of the curve is ${{r}}\\,\\text{m}$ and the coefficient of static friction between the tyres and the road is $\\mu_0={{mu}}$."
+   },
+   "kysymys": "What is the greatest speed at which the car stays in the curve?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $r={{r}}\\,\\text{m}$, $\\mu_0={{mu}}$, $g=9.81\\,\\text{m/s}^2$. Asked: the greatest speed $v$",
+    "**Principle.** Static friction gives the car its normal acceleration. At the greatest speed the friction is fully developed, and the normal force is $N=mg$",
+    "**Formula.** $\\mu_0 mg=m\\dfrac{v^2}{r}$, $v=\\sqrt{\\mu_0 gr}$",
+    "**Conversions.** No unit conversions are needed.",
+    "**Substitution.** $v=\\sqrt{ {{mu}}\\cdot9.81\\,\\text{m/s}^2\\cdot{{r}}\\,\\text{m} }$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The mass cancels. A slippery road or a tight curve lowers the greatest speed."
+   ],
+   "kuva_alt": "A road curve seen from above: a car on the arc and the radius r to the centre."
+  },
+  "kmh": {
+   "tilanne": {
+    "*": "A car drives round a curve on a horizontal road. The radius of the curve is ${{r}}\\,\\text{m}$ and the coefficient of static friction between the tyres and the road is $\\mu_0={{mu}}$."
+   },
+   "kysymys": "What is the greatest speed at which the car stays in the curve? Give the answer in $\\text{km/h}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $r={{r}}\\,\\text{m}$, $\\mu_0={{mu}}$, $g=9.81\\,\\text{m/s}^2$. Asked: the greatest speed $v$",
+    "**Principle.** Static friction gives the car its normal acceleration. At the greatest speed the friction is fully developed, and the normal force is $N=mg$",
+    "**Formula.** $\\mu_0 mg=m\\dfrac{v^2}{r}$, $v=\\sqrt{\\mu_0 gr}$",
+    "**Conversions.** At the end $1\\,\\text{m/s}=3.6\\,\\text{km/h}$",
+    "**Substitution.** $v=\\sqrt{ {{mu}}\\cdot9.81\\,\\text{m/s}^2\\cdot{{r}}\\,\\text{m} }$",
+    "**Answer.** $v={{a}}\\,\\text{km/h}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The mass cancels. A slippery road or a tight curve lowers the greatest speed."
+   ],
+   "kuva_alt": "A road curve seen from above: a car on the arc and the radius r to the centre."
+  }
+ },
+ "virheet": {
+  "ilman-juurta": "Solve for $v^2$ and take the square root.",
+  "ilman-juurta-kmh": "Solve for $v^2$ and take the square root before converting.",
+  "ilman-g": "The friction is $\\mu_0 mg$, so $g$ is under the root too.",
+  "ei-muunnosta": "The result is in $\\text{m/s}$. Convert: $1\\,\\text{m/s}=3.6\\,\\text{km/h}$."
+ }
+}

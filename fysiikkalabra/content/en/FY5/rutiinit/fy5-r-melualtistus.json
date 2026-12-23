@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "nimi": "Reference time of noise exposure",
+ "variantit": {
+  "aika": {
+   "tilanne": {
+    "*": "The noise level at a worker's ear is $L={{L}}\\,\\text{dB(A)}$. The upper action value $85\\,\\text{dB(A)}$ corresponds to eight hours of exposure, and every $3\\,\\text{dB}$ increase halves the time."
+   },
+   "kysymys": "What is the reference exposure time at this noise level?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $L={{L}}\\,\\text{dB(A)}$, $L_0=85\\,\\text{dB(A)}$, $t_0=8\\,\\text{h}$. Asked: the reference time $t_\\text{v}$",
+    "**Principle.** Every $3\\,\\text{dB}$ more doubles the sound energy, so the same dose is reached in half the time.",
+    "**Formula.** $n=\\dfrac{L-L_0}{3\\,\\text{dB}}$, $t_\\text{v}=\\dfrac{t_0}{2^{n}}$",
+    "**Conversions.** Hours to minutes: $8\\,\\text{h}=480\\,\\text{min}$",
+    "**Substitution.** $t_\\text{v}=\\dfrac{480\\,\\text{min}}{2^{({{L}}-85)/3}}$",
+    "**Answer.** $t_\\text{v}={{a}}\\,\\text{min}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The time is less than eight hours because the level exceeds $85\\,\\text{dB}$"
+   ]
+  }
+ },
+ "virheet": {
+  "jaettu-n": "The time is halved $n$ times, so divide by $2^n$, not by $n$.",
+  "ilman-askelta": "One halving corresponds to $3\\,\\text{dB}$: first compute $n=(L-L_0)/3\\,\\text{dB}$."
+ }
+}

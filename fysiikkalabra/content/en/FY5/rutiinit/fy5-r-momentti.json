@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Moment of an oblique force",
+ "variantit": {
+  "tanko": {
+   "tilanne": {
+    "*": "A force of ${{F}}\\,\\text{N}$ acts at the end of a bar, ${{d}}\\,\\text{m}$ from the axis. The force makes an angle of $\\alpha={{al}}^\\circ$ with the bar."
+   },
+   "kysymys": "What is the moment of the force about the axis?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F={{F}}\\,\\text{N}$, $d={{d}}\\,\\text{m}$, $\\alpha={{al}}^\\circ$. Asked: the moment $M$",
+    "**Principle.** The lever arm $r$ is the perpendicular distance from the axis to the line of action of the force, $r=d\\sin\\alpha$",
+    "**Formula.** $M=Fr=Fd\\sin\\alpha$",
+    "**Conversions.** No unit conversions are needed. Set the calculator to degrees.",
+    "**Substitution.** $M={{F}}\\,\\text{N}\\cdot{{d}}\\,\\text{m}\\cdot\\sin {{al}}^\\circ$",
+    "**Answer.** $M={{a}}\\,\\text{Nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** An oblique force turns less than a perpendicular one, so $M<Fd$"
+   ],
+   "kuva_alt": "A bar with the axis at its left end. The force F points from the right end at the angle α; d is the distance from the axis to the force."
+  }
+ },
+ "virheet": {
+  "ilman-sin": "The lever arm is not $d$ because the force is oblique. It is $d\\sin\\alpha$.",
+  "kosini": "The lever arm is $d\\sin\\alpha$, not $d\\cos\\alpha$."
+ }
+}

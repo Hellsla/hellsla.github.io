@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Maanjäristyksen etäisyys",
+ "variantit": {
+  "asema": {
+   "tilanne": {
+    "*": "Maanjäristyksessä syntyy P-aaltoja ja S-aaltoja. P-aaltojen nopeus on ${{vP}}\\,\\text{km/s}$ ja S-aaltojen ${{vS}}\\,\\text{km/s}$. Mittari havaitsee S-aallot ${{dt}}\\,\\text{s}$ P-aaltojen jälkeen."
+   },
+   "kysymys": "Kuinka kaukana mittausasema on järistyksen alkupaikasta?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v_\\text{P}={{vP}}\\,\\text{km/s}$, $v_\\text{S}={{vS}}\\,\\text{km/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Kysytty: etäisyys $d$",
+    "**Periaate.** Molemmat aallot kulkevat saman matkan $d$. Hitaampi S-aalto tulee myöhemmin.",
+    "**Kaava.** $\\Delta t=\\dfrac{d}{v_\\text{S}}-\\dfrac{d}{v_\\text{P}}$, $d=\\dfrac{v_\\text{P}v_\\text{S}}{v_\\text{P}-v_\\text{S}}\\,\\Delta t$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Nopeus on $\\text{km/s}$, joten vastaus on kilometreinä.",
+    "**Laskeminen.** $d=\\dfrac{ {{vP}}\\,\\text{km/s}\\cdot{{vS}}\\,\\text{km/s} }{ {{vP}}\\,\\text{km/s}-{{vS}}\\,\\text{km/s} }\\cdot{{dt}}\\,\\text{s}$",
+    "**Vastaus.** $d={{a}}\\,\\text{km}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Iso aikaero tarkoittaa, että järistys on kaukana."
+   ],
+   "kuva_alt": "Kuvassa tähti on järistyksen alkukohta. Laatikko on mittausasema. d on niiden välimatka."
+  }
+ },
+ "virheet": {
+  "vain-s": "$v_\\text{S}\\Delta t$ ei ole matka. $\\Delta t$ on aikojen ero.",
+  "erotus": "Nopeuksien ero kertaa aika ei ole matka. Aloita yhtälöstä $\\Delta t=\\dfrac{d}{v_\\text{S}}-\\dfrac{d}{v_\\text{P}}$."
+ }
+}
