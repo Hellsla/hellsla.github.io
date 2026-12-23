@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2ae8b55f2867f4ca
+CONTENT-HASH: 7ceb0da34ff1d769
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md fy3-k6 d) — "Annettu" lists Δt = 7,6 min, but Muunnokset and the rubric compute with 7,61 min, which appears unannounced — write Δt ≈ 7,61 min (guard digit) in the given line.
-- [Minor] for science: solutions.md fy3-k4 a) and rubric — the shown terms 20 + 400 + 503 add to 923 kJ, while the result and answer are 922 kJ (rounded terms) — show one more digit in the terms (20,1; 399,6; 502,8).
+- [Minor] solutions.md:427 (k6 e) — the conclusion ("Koska virhelähteet … ala- ja yläpuolella.") sits inside the third error-source bullet — start a new paragraph after the list.
+- [Minor] Part instructions "vastaa kaikkiin kohtiin …", "vastaa 2 tehtävään …" start lowercase under the headings — capitalise (template).
+- [Minor] Self-assessment lists mix "Kirjoitin …" with "Toteaa / Laskee …" — use one person.
+- [Minor] solutions.md:481 (near; k7 d) — "9000 € : 112 €/a" while the text says 110 euroa — show "≈ 112 €" first.
+- [Minor] fig-3/fig-4 at 390 px — tick and in-plot labels are small (about 10 px) — enlarge the figure text.
 
 ## Checked
-- Delta review only; figures and unchanged tasks not re-judged.
-- Opened (captures current for this hash): page-390-27 (k4 a answer), -31 (k4 a rubric), -44 (k6 d given and conversion), -48 and -49 (k6 d rubric), contact sheets 3-5.
-- Changed lines: "922 kJ" (answer and rubric) and "7,61 min" (conversion and rubric) render correctly, decimal comma, upright units, no clipping at 390 px. No 1280 px capture opened: only number strings changed.
-- `practice.py hash` at end matches.
+- Full review; captures current for this hash.
+- All four figures (fig-1 to fig-4-390), top-1280, page-1280-1, -2, -21, -26, and the whole page at 390 px (page-390-1 to -62, every box open).
+- Graphs have axes with units, data and fit distinct; tables, formulas, rubric controls fit; no clipping or overflow.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7170611c28d3b0b4
-SCOPE: delta added-exercise from 78c192e9688da8a6 base 59cea5741c08
+CONTENT-HASH: c3e81eb50e13e7d3
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] solutions.md fy3-7-L1-10 Järkevyys — the fraction in "ΔT = Q/(cm)" sits mid-sentence and enlarges the line; acceptable, optional: put the formula after a colon.
+- [Minor] exercises.json (tasks that gained a constant) — the data sentence follows the question or instruction — move it before the question in a later edit.
+- [Minor] for science: solutions.md:396 fy3-7-L1-10 — Oletukset uses s = 333 kJ/kg (MAFY), the other tasks now give s = 334 kJ/kg — check which value the chapter should use.
 
 ## Checked
-- Delta: fy3-7-L1-10 (fy3-7-open-exercises-1280-10): Oletukset, Kaava, Arvio, Tarkempi lasku, Vastaus, Järkevyys. The earlier unit defect is fixed: c = 4,19 kJ/(kg·K), m = 2,0 kg, cm = 8,4 kJ/K; the vague last sentence is now explicit. Layout fine.
+- Delta: constants in task texts, the pick-melt choice drawings (task 8-6), L1-10 and L3-04 Järkevyys.
+- Captures (current for this hash): stage-exercises-390-1, -2; open-exercises-1280-4, -5, -6, -7, -10; L3-1280-8; contact montage of level 1 and tarkista.
+- Four sketch graphs distinct and legible at 390 px, axes T and t labelled, choices whole clickable rows; long task texts wrap cleanly; nothing clipped.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

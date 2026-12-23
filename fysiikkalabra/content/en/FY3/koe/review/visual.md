@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 07a093f695fa2c21
+CONTENT-HASH: cf54e55f14f9f3cd
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] solutions.md fy3-k6 d) — "Given" lists Δt = 7.6 min, but Muunnokset and the rubric compute with 7.61 min, which appears unannounced — write Δt ≈ 7.61 min (guard digit) in the given line.
-- [Minor] for science: solutions.md fy3-k4 a) and rubric — the shown terms 20 + 400 + 503 add to 923 kJ, while the result and answer are 922 kJ (rounded terms) — show one more digit in the terms (20.1; 399.6; 502.8).
+- [Minor] tasks.json:629 (5a, untouched text) — 'water at $115$ degrees' — write $115\,{}^\circ\text{C}$.
+- [Minor] tasks.json:309 and solutions.md:130 — the rubric says the shift changes the result 'by about 10 °C', the model answer 'about 9 °C' — use one value.
+- [Minor] tasks.json:1083 (7e rubric) — a display block with small fractions splits the sentence — set inline or use \dfrac.
+- [Minor] lang/en.json:3482 — 'Skills from chapters' while the page label reads 'Skills from the chapters' — match the label.
+- [Minor] solutions.md:247 (4d) — substitutions omit the units inside the product — write units with each factor.
 
 ## Checked
-- Delta review only. Only Finnish captures exist, so no English capture was opened: the four changed lines were judged from solutions.md and tasks.json.
-- Layout reference (Finnish): page-390-27 (k4 a answer), -31 (k4 a rubric), -44 (k6 d given and conversion), -48 and -49 (k6 d rubric), contact sheets 3-5.
-- "922 kJ" and "7.61 min": decimal point, LaTeX units, same numbers as Finnish; the English sentence stays correct without "about".
-- `practice.py hash --lang en` at end matches.
+- screenshot.py does not capture translated exams, so I took my own Playwright captures of preview/en/FY3-koe.html with solutions opened, not rebuilding the page.
+- page-1280-01..49 and page-390-01..64 (all tiles), fig-1..4-390.
+- All four graphs are labelled and legible at 390; no clipping, horizontal overflow, KaTeX errors or raw dollar signs.
+- Hash re-run at start and end; unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 5

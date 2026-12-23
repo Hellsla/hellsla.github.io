@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 13b36b1ee92b66ca
+CONTENT-HASH: 4a2d1e2b71a82d1e
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] solutions.md fy3-k6 d) — "Annettu" lists Δt = 7,6 min, but Muunnokset and the rubric compute with 7,61 min, which appears unannounced — write Δt ≈ 7,61 min (guard digit) in the given line.
-- [Minor] for science: solutions.md fy3-k4 a) and rubric — the shown terms 20 + 400 + 503 add to 923 kJ, while the result and answer are 922 kJ (rounded terms) — show one more digit in the terms (20,1; 399,6; 502,8).
+- [Minor] lang/fi-easy.json:3474 (bold line under "Kokeen osat"; shared file, fix first) — "kaikki tehtävät eivät lasketa" is ungrammatical — "Tehtävien pisteet ovat yhteensä {{offered}} p, mutta kaikkia tehtäviä ei lasketa mukaan."
+- [Minor] koe/solutions.md:191 fy3-k3 d) — "Vain loput energiasta jäi" has wrong agreement — "Vain loppu energiasta jäi".
+- [Minor] koe/solutions.md:427 fy3-k6 e) — the overall conclusion sits inside the third list item — separate paragraph after the list.
+- [Minor] part headings (page-390-01) — the line under each "Osa" heading starts in lower case ("vastaa kaikkiin kohtiin") — capitalise in that position.
 
 ## Checked
-- Delta review only. Only Finnish captures exist, so no selkosuomi capture was opened: the four changed lines were judged from solutions.md and tasks.json.
-- Layout reference (Finnish): page-390-27 (k4 a answer), -31 (k4 a rubric), -44 (k6 d given and conversion), -48 and -49 (k6 d rubric), contact sheets 3-5.
-- "922 kJ" and "7,61 min": decimal comma, LaTeX units, same maths as Finnish; the sentences stay clear without "noin".
-- `practice.py hash --lang fi-easy` at end matches.
+- Own captures of the built fi-easy page, every box open: all 62 tiles at 390 px and 48 at 1280 px in reduced montages; page-390-01 and -56 and fig-1 to fig-4 at 390 px full size.
+- Graphs: quantities, units and ticks readable; data points distinct from fitted lines.
+- Model answers, rubrics and aligned equations: no clipping; page width 390/1280 with no overflow, no KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

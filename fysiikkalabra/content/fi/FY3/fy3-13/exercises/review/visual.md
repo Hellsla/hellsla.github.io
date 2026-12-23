@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d2c7feba8c482539
+CONTENT-HASH: 96513eab08924a97
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy3-13-L3-03 (4-22) Järkevyys: "Suhde 1,86" is in plain text. Fix: "Suhde $1{,}86$".
+- [Minor] solutions.md:189 (L2-07 Mallivastaus b) — two colons in one sentence ("… enemmän: kyse ei ole … rikkoutumisesta: pisteet …") — "… enemmän. Kyse ei ole hajonnasta vaan mallin rikkoutumisesta: pisteet eivät ole suoralla."
 
 ## Checked
-- Delta: L2-01 Järkevyys and the L3-03 solution (Kysytty, Periaate, Järkevyys, new Mallivastaus), 1280 px, solutions open.
-- fy3-13-open-exercises-L2-1280-1, -2 (4-10) and L3-1280-4, -5 (4-22, with 4-23 after it).
-- New prose and model answer read naturally, boxes aligned, nothing clipped, layout intact.
-- Hash same at start and end.
+- Delta review (L2-07 Mallivastaus b, L3-05 Mallivastaus c "asteen osia"); captures current for this hash.
+- Opened: fy3-13-open-exercises-L2-1280-8 at full size; montage of L2-1280-8 to -13 and L3-1280-6 to -10.
+- New prose renders with correct numbers and units, boxes aligned, nothing clipped. 390 px relies on the packet's layout checks.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

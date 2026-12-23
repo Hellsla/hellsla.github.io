@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 4e24d7fa02c2763f
+CONTENT-HASH: 071bec06fdaa1bd5
 
 ## Blocking
+None.
 
 ## Polish
-- none
+- [Minor] exercises.json (tasks that gained a constant) — the data sentence now follows the question — move it before the question in a later edit.
+- [Minor] solutions.md:12 (and similar Annettu lines) — says "taulukosta c = 450" although the task now gives c — write "(annettu)".
 
 ## Checked
-- Delta: fy3-6-L3-03 formula (fi-easy), captures fy3-6-open-exercises-L3-1280-3 and -4, current for this hash.
-- The reason (Q = cmΔT) now stands on its own row, clearly apart from ΔT; the previous Major finding is resolved.
-- Surrounding solution and card layout intact; KaTeX renders, no clipping.
-- No phone capture of the opened solution; 360/390 px rely on the packet's layout checks.
+- Delta: added heat capacities in task texts; fy3-6-L3-05 "Pienet erot johtuvat mittausepävarmuudesta."
+- Captures (current for this hash): open-exercises-1280-1, L2-1280-4, L3-1280-9.
+- LaTeX units in the new sentences render, wrap cleanly, nothing clipped.
+- No 390 px capture of open solutions.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

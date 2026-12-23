@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 20cdd746575dd971
-SCOPE: delta added-exercise from ccb612016d41f41b base 59cea5741c08
+CONTENT-HASH: 9f598862aff5df6f
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] solutions.md fy3-8-L2-11 — the aligned block ends with a comma and ", siis 4,8·10^-1 m" continues below it; fold the continuation into the chain or end the block without a comma.
+- [Minor] solutions.md:254 fy3-8-L2-07 Järkevyys — the check still uses 10,4 m while Vastaus now says 10,42 m and at least 10,5 m — use 10,42 m.
 
 ## Checked
-- Delta: fy3-8-L2-11 (open-exercises-L2-1280-16, -17): chain, 1/K fractions, Arvio päässä, Järkevyys. Nothing clipped.
+- Delta: fy3-8-L2-07 answer 10,5 m and Vastaus, fy3-8-L3-04 "yhden desimaalin tarkkuudella", L3-05 "kahden numeron arvoja".
+- Captures (current for this hash): open-exercises-L2-1280-9, L3-1280-6, -9; montage of all level 2 and 3 captures.
+- Aligned blocks and new sentences render, nothing clipped.
+- figures.json change (choice descriptions reworded) read from the diff history; no 390 px capture of open solutions.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

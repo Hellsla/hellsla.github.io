@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f68701b76c72b34e
-SCOPE: delta added-exercise from d5da62db5dfdd014 base 7c23a78e2fbb
+CONTENT-HASH: 5bd7e8e06877e01d
 
 ## Blocking
 
 ## Polish
-- [Minor] fy3-8-L2-11 Tarkempi lasku — the chain ends with a comma and the "siis 4,8·10^-1 m" continues outside it; acceptable, but a plain full stop after 0,48 m and a new sentence would read cleaner.
-- [Minor] fy3-8-L2-11 Arvio päässä — "Pyöristys tuottaa tässä kymmenkertaisen virheen" is a good pointer; add that the rounded estimate $10^{-1}\,\text{m}$ is therefore not the answer, so a student does not stop there.
+- [Minor] for science: solutions.md:277 (L3-04 Vastaus) — the task now asks one decimal (13,2 mm), but the answer adds "alaraja pyöristetään ylöspäin: vähintään 14 mm", which a student can read as a second answer — keep one, or say explicitly that 14 mm is the two-figure installation value.
 
 ## Checked
-- Delta, added exercise only: fy3-8-open-exercises-L2-1280-15 (task 10-20, both choice sets, feedback, Vastaus) and -16 (whole solution, aligned Tarkempi lasku block, Järkevyys).
-- Judged typography (aligned chains, order principle > symbols > substitution > result), Finnish, no figure involved, the set reading as one; layout checks by the packet.
+- Delta review (L2-07 c answer 10,5 m, L3-04 precision instruction, L3-05 "kahden numeron arvoja"); captures current for this hash.
+- Opened: fy3-8-open-exercises-L2-1280-9 and L3-1280-7 at full size; montage of L2-1280-9 to -13 and L3-1280-6 to -10.
+- Changed lines render with decimal comma and upright units, aligned blocks intact, nothing clipped. 390 px relies on the packet's layout checks.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
