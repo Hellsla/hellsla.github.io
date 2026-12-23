@@ -356,7 +356,8 @@ Q_\text{out} &= rm_\text{s} \\
 &\quad + c\,m_\text{s}(100\,{}^\circ\text{C} - T) \\
 cM(T - T_0) &= rm_\text{s} \\
 &\quad + c\,m_\text{s}(100\,{}^\circ\text{C} - T) \\
-cM(T - T_0) &= m_\text{s}\,(r + c\,(100\,{}^\circ\text{C} - T)) \\
+cM(T - T_0) &= m_\text{s}\,(r \\
+&\quad + c\,(100\,{}^\circ\text{C} - T)) \\
 m_\text{s} &= \dfrac{cM(T - T_0)}{r + c\,(100\,{}^\circ\text{C} - T)}
 \end{aligned}
 $$
