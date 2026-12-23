@@ -43,6 +43,13 @@ def keys(page):
     return page.evaluate("Object.keys(localStorage).sort()")
 
 
+def tuo(page, path):
+    """Valitsee tuontitiedoston ja odottaa, että sivu on lukenut sen (FileReader on asynkroninen): viesti tai esikatselu."""
+    page.evaluate("document.getElementById('tila').textContent = ''")
+    page.set_input_files("#tuo-tiedosto", path)
+    page.wait_for_function("document.getElementById('tila').textContent !== '' || !document.getElementById('esikatselu').hidden")
+
+
 with sync_playwright() as pw:
     b = launch(pw)
     ctx = b.new_context(viewport={"width": 1280, "height": 800}, accept_downloads=True)
@@ -92,29 +99,29 @@ with sync_playwright() as pw:
     check(data["format"] == "ruukkilabra-csi" and data["versio"] == 1 and len(data["taulu"]) == 1, "export file has format, version and the row")
     page.evaluate("localStorage.clear()"); page.reload()
     check(page.locator("#rivit .row").count() == 0, "cleared")
-    page.set_input_files("#tuo-tiedosto", str(tmp))
+    tuo(page, str(tmp))
     check(page.locator("#esikatselu").is_visible() and "1 riviä" in page.locator("#esi-teksti").inner_text(), "import shows a preview first")
     check(page.locator("#rivit .row").count() == 0, "nothing changed before the user accepts")
     page.locator("#yhdista").click()
     check(page.locator("#rivit .row").count() == 1, "import merged the row")
     page.locator("#p-luku").select_option("csi01")
     check("Päiväkirjan testimerkintä" in page.locator("#p-lista").inner_text(), "import restored the diary entry")
-    page.set_input_files("#tuo-tiedosto", str(tmp)); page.locator("#yhdista").click()
+    tuo(page, str(tmp)); page.locator("#yhdista").click()
     check(page.locator("#rivit .row").count() == 1, "importing the same file twice does not duplicate")
 
     bad = pathlib.Path(tmp.parent / "vieras.json"); bad.write_text('{"format":"muu","versio":1}')
-    page.set_input_files("#tuo-tiedosto", str(bad))
+    tuo(page, str(bad))
     check(page.locator("#tila").inner_text() != "" and page.locator("#esikatselu").is_hidden() and page.locator("#rivit .row").count() == 1, "a foreign file is refused, nothing changes")
-    bad.write_text("ei json"); page.set_input_files("#tuo-tiedosto", str(bad))
+    bad.write_text("ei json"); tuo(page, str(bad))
     check("JSON" in page.locator("#tila").inner_text(), "a broken file is refused")
     near = page.locator("p.near")   # the visible copy of the message, beside the export/import buttons
     check(near.count() == 1 and "JSON" in near.inner_text() and near.get_attribute("aria-hidden") == "true"
           and near.evaluate("e => e.closest('section').id") == "vienti", "the message is shown beside the action, once, hidden from screen readers")
     evil = {"format": "ruukkilabra-csi", "versio": 1, "taulu": [{"id": "x1", "todiste": "<img src=x onerror=window.__pwn=1>", "havaittu": "<b>x</b>", "tukee": ["H9", "H2"], "luotettavuus": 99}], "paivakirja": {}}
     old = {"format": "ruukkilabra-csi", "versio": 1, "taulu": [{"id": "vanha", "todiste": "EV-08", "havaittu": "vanha rivi"}], "paivakirja": {}}
-    bad.write_text(json.dumps(old)); page.set_input_files("#tuo-tiedosto", str(bad)); page.locator("#yhdista").click()
+    bad.write_text(json.dumps(old)); tuo(page, str(bad)); page.locator("#yhdista").click()
     check("EV-08" in page.locator("#rivit .row input[type=text]").evaluate_all("i => i.map(e => e.value)") and not errs, "a row of an evidence that is not shown imports and stays")
-    bad.write_text(json.dumps(evil)); page.set_input_files("#tuo-tiedosto", str(bad)); page.locator("#yhdista").click()
+    bad.write_text(json.dumps(evil)); tuo(page, str(bad)); page.locator("#yhdista").click()
     check(page.evaluate("window.__pwn") is None and page.locator("#rivit .row b").count() == 0, "imported text is shown as text, never as HTML")
     r2 = [r for r in json.loads(page.evaluate("localStorage.getItem('csi:taulu')")) if r["id"] == "x1"][0]
     check(r2["tukee"] == ["H2"] and r2["luotettavuus"] == 0, "import drops unknown hypotheses and out-of-range values")
