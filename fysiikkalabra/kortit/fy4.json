@@ -444,7 +444,7 @@
   {
    "id": "fy4-noste",
    "moduuli": "FY4",
-   "luku": "fy4-6",
+   "luku": "fy4-17",
    "aihe": "fy4-kitka-ja-vastusvoimat",
    "kasite": "Noste",
    "maaritelma": "Nesteen tai kaasun kappaleeseen kohdistama ylöspäin suuntautuva voima."
@@ -760,6 +760,16 @@
    "aihe": "fy4-tyo-ja-mekaaninen-energia",
    "kasite": "Virtaama",
    "maaritelma": "Kertoo, montako kuutiometriä vettä virtaa sekunnissa turbiinien läpi; yksikkö $\\text{m}^3\\text{/s}$.",
+   "kaava": "Q = \\dfrac{V}{t}",
+   "kaava_puhe": "Q on V jaettuna t:llä"
+  },
+  {
+   "id": "fy4-vesivoimalan-teho",
+   "moduuli": "FY4",
+   "luku": "fy4-15",
+   "aihe": "fy4-tyo-ja-mekaaninen-energia",
+   "kasite": "Vesivoimalan teho",
+   "maaritelma": "Voimalan sähköteho riippuu hyötysuhteesta $\\eta$, veden tiheydestä $\\rho$, virtaamasta $Q$ ja putouskorkeudesta $h$.",
    "kaava": "P = \\eta \\rho Q g h",
    "kaava_puhe": "P on eeta kertaa roo kertaa Q kertaa g kertaa h"
   },
