@@ -119,9 +119,9 @@ Poikittainen aalto tarvitsee väliaineen, joka vastustaa muodon muuttumista. Kun
   <path d="M214,30 Q164,58 107.5,69" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 6"/>
   <path d="M214,30 Q144,100 56,144.5" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 6"/>
   <path d="M214,30 Q148,140.5 50.5,225" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 6"/>
-  <line x1="214" y1="30" x2="168.5" y2="274.5" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
-  <line x1="160.5" y1="266.5" x2="176.5" y2="282.5" stroke="#e8590c" stroke-width="3" stroke-linecap="butt"/>
-  <line x1="160.5" y1="282.5" x2="176.5" y2="266.5" stroke="#e8590c" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="214" y1="30" x2="177" y2="113" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+  <line x1="169" y1="105" x2="185" y2="121" stroke="#e8590c" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="169" y1="121" x2="185" y2="105" stroke="#e8590c" stroke-width="3" stroke-linecap="butt"/>
   <polyline points="383.5,235 380.5,246.5 377,257.5 372.5,268.5 367,279 361,289 354.5,298.5 347.5,307.5 339.5,316.5 331,324.5 322.5,332 313,339 303,345.5 293,351 282.5,356 271.5,360.5 260,364 249,366.5 237.5,368.5 225.5,369.5 214,370 202.5,369.5 190.5,368.5 179,366.5 168,364 156.5,360.5 145.5,356 135,351 125,345.5 115,339 105.5,332 97,324.5 88.5,316.5 80.5,307.5 73.5,298.5 67,289 61,279 55.5,268.5 51,257.5 47.5,246.5 44.5,235" fill="none" stroke="#6b7480" stroke-width="5" stroke-linecap="round"/>
   <path d="M214,18 L217,26 L225.5,26.5 L219,31.5 L221,39.5 L214,35 L207,39.5 L209,31.5 L202.5,26.5 L211,26 Z" fill="#e8590c" stroke="#1f2933" stroke-width="1.5" stroke-linejoin="round"/>
   <foreignObject x="396" y="25.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{järistys}$</div></foreignObject>
