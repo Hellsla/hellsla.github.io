@@ -232,27 +232,27 @@ o_\text{C} &= 4.0\,\text{MW} : 12\,\text{MW} = 0.33
 **Reasonableness:** If farm B ran at its rated power the whole year, it would produce $60\,\text{MW} \cdot 8760\,\text{h} = 525\,600\,\text{MWh} \approx 526\,\text{GWh}$, and $150 : 526 = 0.29$. All the shares are below one and of the order of a third, as is typical for wind power, because the wind varies.
 
 ## fy2-6-L2-07
-**Given:** emission factors coal $820\,\text{g/kWh}$ and wind power $12\,\text{g/kWh}$, the city's electricity $E = 2.0\,\text{TWh}$ per year
-**Find:** the emission saved, in carbon dioxide equivalent, from the life-cycle emissions that belong to one year's electricity production, in millions of tonnes, when coal is replaced by wind power; the best choice
-**Principle:** The emission is the emission factor multiplied by the energy produced. The saving is the difference between the emissions of coal and wind power, because the energy is the same in both.
-**Formula:** $m = kE$, so $\Delta m = m_\text{coal} - m_\text{wind} = k_\text{coal} E - k_\text{wind} E = (k_\text{coal} - k_\text{wind})\, E$
-**Conversions:** $2.0\,\text{TWh} = 2.0 \cdot 10^{9}\,\text{kWh}$. Finally grams into tonnes: $1.616 \cdot 10^{12}\,\text{g} = 1.616 \cdot 10^{12} : 10^{6}\,\text{t} = 1.616 \cdot 10^{6}\,\text{t}$.
+**Given:** emission factors coal $820\,\text{g/kWh}$ and solar power $45\,\text{g/kWh}$, the city's electricity $E = 2.2\,\text{TWh}$ per year
+**Find:** the emission saved, in carbon dioxide equivalent, from the life-cycle emissions that belong to one year's electricity production, in millions of tonnes, when coal is replaced by solar power; the best choice
+**Principle:** The emission is the emission factor multiplied by the energy produced. The saving is the difference between the emissions of coal and solar power, because the energy is the same in both.
+**Formula:** $m = kE$, so $\Delta m = m_\text{coal} - m_\text{solar} = k_\text{coal} E - k_\text{solar} E = (k_\text{coal} - k_\text{solar})\, E$
+**Conversions:** $2.2\,\text{TWh} = 2.2 \cdot 10^{9}\,\text{kWh}$. Finally grams into tonnes: $1.705 \cdot 10^{12}\,\text{g} = 1.705 \cdot 10^{12} : 10^{6}\,\text{t} = 1.705 \cdot 10^{6}\,\text{t}$.
 **Substitution:** $$
 \begin{aligned}
-\Delta m &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
-&\cdot 2.0 \cdot 10^{9}\,\text{kWh} \\
-&= 808\,\text{g/kWh} \cdot 2.0 \\
+\Delta m &= (820\,\text{g/kWh} - 45\,\text{g/kWh}) \\
+&\cdot 2.2 \cdot 10^{9}\,\text{kWh} \\
+&= 775\,\text{g/kWh} \cdot 2.2 \\
 &\cdot 10^{9}\,\text{kWh} \\
-&= 1.616 \cdot 10^{12}\,\text{g} \\
-&= 1.616 \cdot 10^{6}\,\text{t}
+&= 1.705 \cdot 10^{12}\,\text{g} \\
+&= 1.705 \cdot 10^{6}\,\text{t}
 \end{aligned}
 $$
-**Answer:** About $1.6$ million tonnes of carbon dioxide equivalent per year, two significant figures like the energy $2.0\,\text{TWh}$.
+**Answer:** About $1.7$ million tonnes of carbon dioxide equivalent per year, two significant figures like the energy $2.2\,\text{TWh}$.
 
 On the basis of emissions and lifetime the best choice is nuclear power: its emission factor $12\,\text{g/kWh}$ is the smallest (as small as that of wind power) and its lifetime $60\,\text{a}$ is the longest.
 
 The table does not tell the controllability of power, the costs, the weather dependence, the land use or the waste, all of which affect the choice. For example, wind power and solar power are weather-dependent and need regulating power.
-**Reasonableness:** The emissions of coal are $820 : 12 \approx 68$ times the emissions of wind power, so almost the whole emission of coal, $820\,\text{g/kWh} \cdot 2.0 \cdot 10^{9}\,\text{kWh} = 1.64 \cdot 10^{6}\,\text{t}$, is saved, and $1.616 : 1.64 = 0.99$.
+**Reasonableness:** The emissions of coal are $820 : 45 \approx 18$ times the emissions of solar power, so most of the emission of coal, $820\,\text{g/kWh} \cdot 2.2 \cdot 10^{9}\,\text{kWh} = 1.804 \cdot 10^{6}\,\text{t}$, is saved, and $1.705 : 1.804 \approx 0.95$.
 
 ## fy2-6-L3-01
 **Given:** consumption $11\,\text{GW}$, nuclear power $3.5\,\text{GW}$, rated power of wind power $9.0\,\text{GW}$ and actual power $4.0\,\%$ of it

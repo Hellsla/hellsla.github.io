@@ -10,7 +10,7 @@
    "kuva_alt": "Kuvaaja: energia E (kJ) ajan t (s) funktiona. Laitteiden A ja B suorat alkavat origosta, ja A nousee jyrkemmin. Suora A kulkee pisteen (40 s; 60 kJ) ja suora B pisteen (40 s; 20 kJ) kautta. Aika-akseli on 0–80 s ja energia-akseli 0–120 kJ.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{s}$ ja suora A kuvaajasta. Kysytty: energia $E$ kilojouleina.",
-    "**Periaate.** Teho on energia jaettuna ajalla. Kuvaajassa jyrkempi suora tarkoittaa suurempaa tehoa. Teho saadaan suorasta, kun luetaan yksi selvä ruutuviivojen risteyskohta.",
+    "**Periaate.** Teho on energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho: jyrkempi suora tarkoittaa suurempaa tehoa. Teho luetaan suoralta yhdestä selvästä ruutuviivojen risteyskohdasta.",
     "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=Pt$",
     "**Muunnokset.** Yksiköt sopivat: $\\text{kW}$ kertaa $\\text{s}$ on $\\text{kJ}$. Suora A kulkee ruudukon pisteen $(40\\,\\text{s};\\ 60\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}}=1{,}50\\,\\text{kW}$",
     "**Laskeminen.** $E=Pt={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}$",
@@ -26,7 +26,7 @@
    "kuva_alt": "Kuvaaja: energia E (kJ) ajan t (s) funktiona. Laitteiden A ja B suorat alkavat origosta, ja A nousee jyrkemmin. Suora A kulkee pisteen (40 s; 60 kJ) ja suora B pisteen (40 s; 20 kJ) kautta. Aika-akseli on 0–80 s ja energia-akseli 0–120 kJ.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{s}$ ja suora B kuvaajasta. Kysytty: energia $E$ kilojouleina.",
-    "**Periaate.** Teho on energia jaettuna ajalla. Kuvaajassa jyrkempi suora tarkoittaa suurempaa tehoa. Teho saadaan suorasta, kun luetaan yksi selvä ruutuviivojen risteyskohta.",
+    "**Periaate.** Teho on energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho: jyrkempi suora tarkoittaa suurempaa tehoa. Teho luetaan suoralta yhdestä selvästä ruutuviivojen risteyskohdasta.",
     "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=Pt$",
     "**Muunnokset.** Yksiköt sopivat: $\\text{kW}$ kertaa $\\text{s}$ on $\\text{kJ}$. Suora B kulkee ruudukon pisteen $(40\\,\\text{s};\\ 20\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{20\\,\\text{kJ}}{40\\,\\text{s}}=0{,}500\\,\\text{kW}$",
     "**Laskeminen.** $E=Pt={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}$",
@@ -42,7 +42,7 @@
    "kuva_alt": "Kuvaaja: energia E (kJ) ajan t (s) funktiona. Laitteiden A ja B suorat alkavat origosta, ja A nousee jyrkemmin. Suora A kulkee pisteen (40 s; 60 kJ) ja suora B pisteen (40 s; 20 kJ) kautta. Aika-akseli on 0–80 s ja energia-akseli 0–120 kJ.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E={{e}}\\,\\text{kJ}$ ja suora A kuvaajasta. Kysytty: aika $t$ sekunteina.",
-    "**Periaate.** Teho on energia jaettuna ajalla. Kuvaajassa jyrkempi suora tarkoittaa suurempaa tehoa. Teho saadaan suorasta, kun luetaan yksi selvä ruutuviivojen risteyskohta.",
+    "**Periaate.** Teho on energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho: jyrkempi suora tarkoittaa suurempaa tehoa. Teho luetaan suoralta yhdestä selvästä ruutuviivojen risteyskohdasta.",
     "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ t=\\dfrac{E}{P}$",
     "**Muunnokset.** Yksiköt sopivat: $\\text{kJ}$ jaettuna $\\text{kW}$:lla on $\\text{s}$. Suora A kulkee ruudukon pisteen $(40\\,\\text{s};\\ 60\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}}=1{,}50\\,\\text{kW}$",
     "**Laskeminen.** $t=\\dfrac{E}{P}=\\dfrac{ {{e}}\\,\\text{kJ} }{ {{P}}\\,\\text{kW} }$",
@@ -58,7 +58,7 @@
    "kuva_alt": "Kuvaaja: energia E (kJ) ajan t (s) funktiona. Laitteiden A ja B suorat alkavat origosta, ja A nousee jyrkemmin. Suora A kulkee pisteen (40 s; 60 kJ) ja suora B pisteen (40 s; 20 kJ) kautta. Aika-akseli on 0–80 s ja energia-akseli 0–120 kJ.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E={{e}}\\,\\text{kJ}$ ja suora B kuvaajasta. Kysytty: aika $t$ sekunteina.",
-    "**Periaate.** Teho on energia jaettuna ajalla. Kuvaajassa jyrkempi suora tarkoittaa suurempaa tehoa. Teho saadaan suorasta, kun luetaan yksi selvä ruutuviivojen risteyskohta.",
+    "**Periaate.** Teho on energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho: jyrkempi suora tarkoittaa suurempaa tehoa. Teho luetaan suoralta yhdestä selvästä ruutuviivojen risteyskohdasta.",
     "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ t=\\dfrac{E}{P}$",
     "**Muunnokset.** Yksiköt sopivat: $\\text{kJ}$ jaettuna $\\text{kW}$:lla on $\\text{s}$. Suora B kulkee ruudukon pisteen $(40\\,\\text{s};\\ 20\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{20\\,\\text{kJ}}{40\\,\\text{s}}=0{,}500\\,\\text{kW}$",
     "**Laskeminen.** $t=\\dfrac{E}{P}=\\dfrac{ {{e}}\\,\\text{kJ} }{ {{P}}\\,\\text{kW} }$",

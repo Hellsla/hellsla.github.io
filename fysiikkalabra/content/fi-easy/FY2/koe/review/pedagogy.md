@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a8e2d6db5eb3b716
+CONTENT-HASH: 5e903e5b7c520ac8
 
 ## Blocking
 - none
@@ -9,7 +9,8 @@ CONTENT-HASH: a8e2d6db5eb3b716
 - tasks.json fy2-k2-d — a point is tied to about 4.3 kWh although no number is asked — give it for naming the heat in charger, cables and battery.
 
 ## Checked
-- Muutokset viime hyväksynnän (c6e31a3) jälkeen arvioitu.
-- k1 a ja b: vaihtoehdot rinnakkaisia, yksi virhe häiritsijää kohti, oikeat vastaukset ennallaan.
-- k4: epävarmuus annetaan kesä-, heinä- ja syyskuulle, joita e-kohta käyttää; ratkaisu vastaa tehtävää.
-- Ratkaisujen pilkut vain välimerkkimuutos.
+- Delta-uusintakatselmointi: kaksi muutettua virkettä (B 847) solutions.md:ssä; koko koetta ei luettu uudelleen.
+- Aiemmassa deltassa (B 847) tiiviste vastasi sitä edeltävää PASSia (a8e2d6db5eb3b716), joten muuta ei ole muuttunut.
+- k3 d: 'viime vuosikymmeninä' vastaa fi-versiota ja arviointikriteeriä; 4 p saa edelleen.
+- k7 d: S2-lukijalle selkeä, sama merkitys kuin fi; kaikki 6 p saa edelleen.
+- Delta B 868: k5 b:n lisäkysymys 'Miksi kaikkea ei saada talteen?' kysyy juuri sen, mistä 1 p:n kriteeri antaa pisteen; mallivastaus vastaa siihen. Koko koetta ei luettu uudelleen.

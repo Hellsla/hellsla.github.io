@@ -145,7 +145,7 @@ The mass in kilograms is $0.250\,\text{kg}$, because the heat of combustion is e
 Wet wood gives less energy per kilogram than dry wood, because part of its mass is water, which does not burn, and in addition part of the released energy is used to vaporise this water. This is why the firewood in the table is air-dried (moisture $20\text{–}25\,\%$) and the peat is milled peat with a moisture of $40\text{–}50\,\%$. Drier wood gives more: in the MAFY tables the heating value of dry wood is $16.2\,\text{MJ/kg}$. Completely dry wood gives even more, about $19\,\text{MJ/kg}$.
 
 ```pysahdy
-Two kilograms of firewood have the same mass, but one is dry and the other wet. Which one releases more energy, and why?
+You have two one-kilogram batches of firewood: one is dry and the other wet. Which one releases more energy, and why?
 ---
 The dry one. In wet wood part of the mass is water, which does not burn, and part of the energy goes into evaporating the water.
 ```

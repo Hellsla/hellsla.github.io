@@ -668,7 +668,7 @@
      "id": "b",
      "kind": "word",
      "points": 4,
-     "text": "Where does the electrical energy used by the servers finally end up? Justify your answer with conservation of energy.",
+     "text": "Where does the electrical energy used by the servers finally end up? Justify your answer with conservation of energy. Why is it not possible to recover all of it?",
      "criteria": [
       {
        "text": "Almost all of the electrical energy finally becomes heat; the computing does not store a significant amount of energy.",

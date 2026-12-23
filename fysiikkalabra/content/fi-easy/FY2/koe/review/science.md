@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: a8e2d6db5eb3b716
+CONTENT-HASH: 5e903e5b7c520ac8
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md fy2-k4 e) — the two equations now end in a comma, but the next sentence starts with a capital ("Erotuksen …", "Se on …"). Form only.
-- solutions.md fy2-k4 e) Annettu/Periaate — "jokaisen lukeman" means the three listed readings and is right in place. "Ero on todellinen vain, jos …": a smaller difference may be real, it only cannot be shown (carried, C). — "Eroa voi pitää todellisena vain, jos …"
-- solutions.md fy2-k1 j) — "säteilytasapainomalli" and "efektiivinen säteilylämpötila" go beyond FY2's qualitative greenhouse effect; say it in plain words (carried, C).
+- Carried from the previous report, outside this delta (C): k4 e) comma before a capital letter after two equations, "Ero on todellinen vain, jos …"; k1 j) radiation balance terms.
 
 ## Checked
-- Delta from git: options of k1 a) and b), the uncertainty sentence and skill links of k4, punctuation in solutions k4 e). The delta, k1 a)–b) and k4 e) were read; the rest is unchanged since the last pass.
-- The changed texts say the same physics as the Finnish ones; correct options are at the same places in all ten items.
-- k1 a): only the chain food → kinetic → electrical → radiant is right; the lengthened distractors start from electricity or light, or put chemical energy where the dynamo has none.
-- k1 b): energy to thermal energy and sound, total unchanged, is right; "disappears", "stored as potential energy on the floor" and "conserved only if it bounces as high" are false. The solutions still answer the options.
-- k1 c–j: unchanged, one correct option in each.
-- k4: the ± 20 kWh now covers the June, July and September readings, exactly those part e) uses; no other part needs an uncertainty, and December's 15 kWh can no longer be negative. The skill link to fy1-3 (measurement and uncertainty) is right.
-- k2: 38,4 and 42,7 kWh, 3,88 h, 5,12 €. k3: 4484 and 1686 kg; 8538 and 5328 kg. k4: 5325 kWh, 35,5 %, 0,61 kW, 10,1 %.
-- k5: 175,2 GWh, 8176 → 8200 houses. k6: 40,9 and 7,8 %, 69,6 GWh, 4640, 23,7 and 34,7 TWh. k7: 2,16 MJ, 4,8, 2,67 h. All agree with tasks.json and answers.py.
-- Points: 20, 15 for each Osa 2 task, 20 for each Osa 3 task; the criteria add up.
-- Hash a8e2d6db5eb3b716 at the start and at the end.
+- Newest delta: the previous commit's files give 92f8140e810b9408, the hash of the previous PASS; the only difference since is the question added to fy2-k5 b in tasks.json.
+- k5 b): the added question asks for what criterion 3 (1 p) scores, that part of the heat escapes to the surroundings, and the model answer's last sentence answers it. The points still add up (2 + 1 + 1 = 4).
+- k5 b) agrees with the task's 70 % recovery and with part c). Recomputed k5 a) and c): 175.2 GWh, 122.6 GWh, 8176 ≈ 8200 houses (8400 from 180 GWh).
+- The three languages ask the same. Newest hash 5e903e5b7c520ac8 at the start and at the end.
+- Earlier delta (hash 92f8140e810b9408): The files at git HEAD give a8e2d6db5eb3b716, the hash of the previous PASS; the only difference since is two sentences in solutions.md.
+- k3 d): "viime vuosikymmeninä" is right: the carbon was bound in the past, before felling. It agrees with the task, with rubric criterion 1 (same words) and with the Finnish text.
+- k7 d): for the same distance the useful energy is the same, so input energy goes as 1/efficiency: 0,80/0,25 = 3,2 ("more than three times") and 0,25/0,80 = 0,31 ("about a third"). The new sentence compares electrical energy with food energy in the right direction and agrees with parts b) and c), the task and rubric criterion 1.
+- Both changed sentences say the same as the Finnish ones.
+- Read: model answers k3 d) and k7 d) with their tasks and rubrics, and k7 a)–c). The other tasks and numbers were not recomputed; they are unchanged since the last pass.
+- Hash 92f8140e810b9408 at the start and at the end of that review.

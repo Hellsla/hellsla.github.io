@@ -141,8 +141,8 @@
       "id": "fy2-8-L2-02",
       "level": 2,
       "core": true,
-      "text": "Esimerkkitalous käyttää sähköä $3600\\,\\text{kWh}$ vuodessa. Sähkö tuotettiin ensin kivihiilellä ($820\\,\\text{g/kWh}$), mutta talous siirtyy ostamaan tuulisähköä ($12\\,\\text{g/kWh}$). Kuinka monta tonnia hiilidioksidiekvivalenttia vuosittaiset päästöt pienenevät? Anna vastaus tonneina.",
-      "answer": 2.9,
+      "text": "Esimerkkitalous käyttää sähköä $3600\\,\\text{kWh}$ vuodessa. Sähkö tuotettiin ensin kivihiilellä ($820\\,\\text{g/kWh}$), mutta talous siirtyy ostamaan kattopaneeleilla tuotettua sähköä ($41\\,\\text{g/kWh}$). Kuinka monta tonnia hiilidioksidiekvivalenttia vuosittaiset päästöt pienenevät? Anna vastaus tonneina.",
+      "answer": 2.8044,
       "unit": "t",
       "tolerance": 0.02
     },
@@ -552,15 +552,15 @@
     {
       "id": "fy2-8-L3-04",
       "level": 3,
-      "text": "Taulukossa on ilmakehän hiilidioksidipitoisuus $c$ eri vuosina (NOAA:n Mauna Loan mittausaseman vuosikeskiarvot, pyöristetty kokonaisiksi ppm-arvoiksi).\n\na) Laske pitoisuuden keskimääräinen kasvunopeus kullakin kahdenkymmenen vuoden jaksolla.\n\nb) Ennusta pitoisuus vuonna $2040$ suoralla, joka jatkaa viimeisen jakson ($2000$–$2020$) kasvunopeudella pisteestä $2020$. Anna ennuste yksikössä ppm.\n\nc) Vertaa ennustetta ennusteeseen, joka saataisiin koko aineiston kasvunopeudella ($1960$–$2020$), ja perustele, kumpi ennuste on uskottavampi ja kuinka pitkälle suoraan mallina voi luottaa.",
+      "text": "Taulukossa on ilmakehän hiilidioksidipitoisuus $c$ eri vuosina (NOAA:n Mauna Loan mittausaseman vuosikeskiarvot, pyöristetty kokonaisiksi ppm-arvoiksi).\n\na) Laske pitoisuuden keskimääräinen kasvunopeus kullakin kahdenkymmenen vuoden jaksolla.\n\nb) Ennusta pitoisuus vuonna $2040$ suoralla, joka jatkaa viimeisen jakson ($2000$–$2020$) kasvunopeudella pisteestä $2020$. Anna ennuste yksikössä ppm.\n\nc) Vertaa ennustetta ennusteeseen, joka saataisiin koko aineiston kasvunopeudella ($1960$–$2020$), ja perustele, kumpi ennuste on uskottavampi ja kuinka pitkälle suoraan mallina voi luottaa.\n\nVastauskenttään tulee kohdan b) ennustettu kasvu vuodesta $2020$ vuoteen $2040$ yksikössä ppm.",
       "kind": [
         "data",
         "model",
         "reasoning"
       ],
-      "answer": 458,
+      "answer": 44,
       "unit": "ppm",
-      "tolerance": 0.01,
+      "tolerance": 0.02,
       "data": {
         "caption": "Ilmakehän hiilidioksidipitoisuus, Mauna Loa (NOAA)",
         "columns": [

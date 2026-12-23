@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a8e2d6db5eb3b716
+CONTENT-HASH: 5e903e5b7c520ac8
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy2-k4 e) — both equations now end with a comma but the next sentence starts with a capital ("…20 kWh, Erotuksen epävarmuus…", "…440 kWh, Se on yli…") — restore the full stop in both.
+- [Minor] solutions fy2-k5 b — the Kysytty/Find line still names only where the energy ends up, not the added "why not all of it" (the model answer does answer it) — add it to the line.
 
 ## Checked
-- Own 390 px captures of preview/fi-easy/FY2-koe.html (packet captures stale), all boxes open: the whole page in tiles on two contact images, the bar chart, task 1 at full size (changed options a, b), task 4 intro and table, the June/July paragraph.
-- Options and arrow chains wrap cleanly; no overflow, no KaTeX errors.
+- Delta: k3 d wording, k5 b question, k7 d sentence; wraps cleanly, no clipping or overflow seen.
+- Opened: koe-fie-fy2-k3-390-2; k5-390-1; k7-390-1, -2. Other captures not opened.
+- The earlier report's fy2-k4 e comma polish no longer matches the source (grep).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
