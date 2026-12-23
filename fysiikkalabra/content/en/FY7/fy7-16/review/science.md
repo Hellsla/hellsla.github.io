@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a8a7f838eec89f78
+CONTENT-HASH: ec085371f7ca83fb
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:175 (simulaatio, howto) — in koe-1 at 30 mm and koe-2 at R₁ = 10 mm no line passes through the receiver although e₀ is 0.445 V and 0.285 V. NYT: "so the number of lines passing through the receiver tells the size of the flux." -> UUSI: "so the number of lines passing through the receiver tells roughly the size of the flux. If no line passes through, the flux is small but not zero."
-- inquiry.json:63 (ennuste-etaisyys, "About half") — the same feedback says half is lost by 9 mm, under half the coil radius. NYT: "The field weakens steeply once the distance becomes as large as the radius of the coil." -> UUSI: "The flux through the receiver falls steeply even at distances smaller than the radius of the coil."
-- inquiry.json:153, 157, 166 (ennuste-kuitu, wrong options) — 0.18 dB/km is a maximum, as the theory and the correct option now say. NYT: "about $1.6\,\%$ of the power" -> UUSI: "at least about $1.6\,\%$ of the power".
-- lesson.md, figure charger, aria-label — the green triangle is drawn only in the right panel. NYT: "the green triangle at the centre of the coil shows" -> UUSI: "the green triangle in the right-hand panel shows".
+- inquiry.json:175 (howto) — at 30 mm (koe-1) and R₁ = 10 mm (koe-2) no line passes through the receiver although e₀ is 0.445 V and 0.285 V. NYT: "so the number of lines passing through the receiver tells the size of the flux." -> UUSI: "so the number of lines passing through the receiver tells roughly the size of the flux. If no line passes through, the flux is small but not zero."
+- inquiry.json:63 — the same feedback says half is lost by 9 mm. NYT: "The field weakens steeply once the distance becomes as large as the radius of the coil." -> UUSI: "The flux through the receiver falls steeply even at distances smaller than the radius of the coil."
+- lesson.md, Summary, third item — the theory says the glass warms from the pan. NYT: "and glass, which does not conduct electricity, not at all." -> UUSI: "and glass, which does not conduct electricity, does not heat up by itself at all."
 
 ## Checked
-- Read in full: lesson.md, inquiry.json (every option, feedback, hint, mistake, solution, model answer, criterion), lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js. No earlier report was used.
-- Computed with own code: flux and e₀ by a Neumann integral (independent of the elliptic formula) at z = 3–40 mm and R₁ = 10–40 mm; shares; best radius near 35 mm. All agree.
-- Computed with own code: worked example, both pysahdy numbers, half-distance, 100 km share, graph end points, delay per km, mittaus-lataus and its mistakes, siirto and its mistakes, tarkistus-2 and its mistakes, exit ticket. All agree.
-- Simulation run in the browser at 11 settings: Φ₀, e₀, share and line counts match; both experiments isolate their varied parameter.
-- Figures from the built page: charger field direction and line counts, hob eddy current opposite to the coil current, attenuation graph; hob photo.
-- Causes: induction, eddy currents, ferromagnetic base, aluminium, ferrite, fibre losses.
-- Exactly one correct option in each choice task.
-- Not judged: exercises/. Not verified against sources: Ravenscraft and Corning values.
+- Read in full: lesson.md, inquiry.json, exit-ticket.json; compared with the Finnish: same numbers, conditions and correct options. Exercises not judged.
+- Own Neumann integral (not the lesson's elliptic formula): Φ₀ 0.5006 µWb at 3 mm; e₀ 4.404 / 1.957 / 0.869 / 0.445 V at 3 / 10 / 20 / 30 mm; share 19.74 %; about half at 9 mm; R₁ 10–40 mm at 20 mm, largest near 35 mm. All agree.
+- Sim run in the built page at z = 20 mm, R₁ = 20 mm (all eight settings in fi): simState matches these values. Current ×/• and the field arrow agree by the right-hand rule.
+- Recomputed: 47.3 % and 79.7 % (charging data); 16.7 km, 1.6 %, 13 %, 35 % and 16 % (fibre); 4.9 µs/km; example 0.0502 mW; siirto 0.775 mT; check 25.1 %; mistake values.
+- Figure charger: six lines and one line through the receiver match the calculated flux (6.5 and 1.28 steps). Hob: eddy current opposite to the coil's, outer lines reach the base.
+- Every choice item has exactly one correct option; koe-1 and koe-2 each vary one parameter.
+- Models and limits stated: ferromagnetism not required in principle, A = aL for a uniform fibre, open receiver, no ferrite in the sim.

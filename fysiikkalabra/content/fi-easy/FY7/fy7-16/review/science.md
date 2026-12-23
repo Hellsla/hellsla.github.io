@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 46d2b151c166aab0
+CONTENT-HASH: 551414415ce340e8
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md (Miksi etäisyys ratkaisee) — in the charger figure the triangle is visible only in the right panel; the left one is hidden by the phone. NYT: "Vihreä kolmio näyttää kentän suunnan käämin keskellä." -> UUSI: "Oikeanpuoleisessa kuvassa vihreä kolmio näyttää kentän suunnan käämin keskellä."
-- exit-ticket.json (answer 2; the same wording is in content/fi) — "twice to a tenth" is unclear. NYT: "ja kaksi kertaa kymmenesosaan on sadasosa." -> UUSI: "ja kymmenesosan kymmenesosa on sadasosa."
+- inquiry.json:175 (howto) — B-tyyppinen tarkennus: 30 mm:n päässä (koe 1) ja säteellä 10 mm (koe 2) yhtään viivaa ei kulje vastaanottimen läpi, vaikka e₀ on 0,445 V ja 0,285 V. NYT: "Siksi vastaanottimen läpi kulkevien viivojen määrä kertoo vuon suuruuden." -> UUSI: "Siksi vastaanottimen läpi kulkevien viivojen määrä kertoo vuon suuruuden likimain. Jos yhtään viivaa ei kulje läpi, vuo on pieni mutta ei nolla."
+- inquiry.json:63 — sama palaute sanoo puolet hävinneen jo 9 mm:ssä, alle puolessa säteestä. NYT: "Kenttä heikkenee jyrkästi, kun etäisyys tulee käämin säteen suuruiseksi." -> UUSI: "Vuo vastaanottimen läpi pienenee jyrkästi jo käämin sädettä pienemmillä etäisyyksillä."
+- inquiry.json:321 — NYT: "Lisäys verrataan" -> UUSI: "Lisäystä verrataan" (kieli).
+- exit-ticket.json:8 — NYT: "ja kaksi kertaa kymmenesosaan on sadasosa." -> UUSI: "ja kymmenesosan kymmenesosa on sadasosa."
 
 ## Checked
-- Read in full: lesson.md, inquiry.json, exit-ticket.json, lesson-answers.py, sim-spec.md, sim.js. Also meta.json in full; figures.json only in part (long alt texts cut at 900 characters).
-- Computed myself, coil model by a numerical Neumann integral (not the lesson's elliptic integrals): Φ0 = 0,501 µWb and e0 = 4,40 / 1,96 / 0,869 / 0,445 V at 3 / 10 / 20 / 30 mm; 19,7 % at 20 mm; half left at about 9 mm; radii 10–40 mm at 20 mm (0,285 … 1,25 at 35 mm, 1,23 V at 40 mm); best radius 20 mm at 3 mm.
-- Computed myself: charging data 47,3 % with its mistakes and 79,7 % misaligned; fibre 16,7 km, 1,6 %, 9,0 dB giving 13 %, graph ends 35 % and 16 %, delay 4,9 µs/km; worked example 0,0502 mW; siirto 0,775 mT with its three mistakes; tarkistus-2 25,1 %.
-- By hand only: virhe (1 %), exit ticket (20 dB), tarkistus-2's mistakes.
-- Simulation: simState on the page matches at all ten settings tried; both experiments isolate the varied parameter; no load, no ferrite and constant current are stated.
-- Mechanisms: eddy currents, skin layer and ferromagnetic base, glass not heated by induction, attenuation separate from total reflection; one correct option each.
-- Figures viewed: charger (six lines and one line, matching the flux ratio), hob (eddy current opposite to the coil), graph. The hero was partly covered in the capture.
-- Not judged: the exercise set and its figures; the Ravenscraft and Corning sources were not opened, their figures are taken as quoted.
+- Read in full: lesson.md, inquiry.json, exit-ticket.json; compared with the Finnish: same numbers, conditions and correct options. Exercises not judged.
+- Own Neumann integral (not the lesson's elliptic formula): Φ₀ 0.5006 µWb at 3 mm; e₀ 4.404 / 1.957 / 0.869 / 0.445 V at 3 / 10 / 20 / 30 mm; share 19.74 %; about half at 9 mm; R₁ 10–40 mm at 20 mm, largest near 35 mm. All agree.
+- Sim run in the built page at z = 20 mm, R₁ = 20 mm (all eight settings in fi): simState matches these values. Current ×/• and the field arrow agree by the right-hand rule.
+- Recomputed: 47.3 % and 79.7 % (charging data); 16.7 km, 1.6 %, 13 %, 35 % and 16 % (fibre); 4.9 µs/km; example 0.0502 mW; siirto 0.775 mT; check 25.1 %; mistake values.
+- Figure charger: six lines and one line through the receiver match the calculated flux (6.5 and 1.28 steps). Hob: eddy current opposite to the coil's, outer lines reach the base.
+- Every choice item has exactly one correct option; koe-1 and koe-2 each vary one parameter.
+- Models and limits stated: ferromagnetism not required in principle, A = aL for a uniform fibre, open receiver, no ferrite in the sim.

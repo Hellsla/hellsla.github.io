@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 39be1bc636be6324
+CONTENT-HASH: c400d0975171fdb9
 
 ## Blocking
 
 ## Polish
-- [Minor] Example 3 title (carried) — "Two polarizers" beside "polariser" elsewhere — write "Two polarisers".
-- [Minor] opt-kierto graphs, Prediction 1 (carried; capture unchanged, not reopened) — axis I : I1 uses I1, which the prompt does not define — add that it is the intensity after the first film.
-- [Minor] sim lamp light (carried; simulation unchanged) — the foreshortened arrows' heads pile up — scale the head size with the arrow length.
+- [Minor] lesson.md, figure polarisaattorit: the purple dotted projection lines are unexplained, and purple is the palette's momentum colour; make them muted grey (#6b7480), dotted.
+- [Minor] lesson.md, figure polarisaattorit: the field after each film is blue (the velocity colour), while the simulation's legend uses brown for the oscillation direction; use the same brown.
 
 ## Checked
-- Delta: "contribution" wording (hint 2 and solution of the measured-data task, theory paragraph on the built page), "a few lux", "When both lenses are polarised".
-- contact-3 and open-tarkista-1280-2.
-- Own 390 px renders of the opened #sovitus, #tarkistus-3 (model answer revealed) and #malus-koe: nothing clipped, maths renders, aligned gradient calculation reads well.
-- Captures regenerated in a scratch copy of the project.
+- en-15-fig-390 (new figure polarisaattorit): legible, labels clear of shapes, order and shrinking arrows read; en-15-fig-1280: placement; alt text read in source.
+- en-15-sim-390: readout and canvas intact at the default angles (the changed angle branch, over 90°, not set).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

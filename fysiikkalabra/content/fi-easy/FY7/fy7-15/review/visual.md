@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 13ff92bd60601657
+CONTENT-HASH: ec497d50cf044e18
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, tarkistus-3 prompt: "toista linssiä" and "Hän katsoo ensin … Sen takana" are hard to follow. Suggestion: "Hän katsoo seinää kahden linssin läpi: toinen on tutkittava linssi ja toinen varmasti polaroitu. Sitten hän kiertää varmasti polaroitua linssiä."
-- [Minor] inquiry.json, johtopaatos model: "12,5 prosenttiyksikköä alkuperäisestä" is awkward, and "prosenttiyksikkö" is a hard word. Suggestion: "se pieneni 12,5 prosenttiyksikköä (lampun valosta)", with a short explanation of the word.
-- [Minor] Ennuste 1 graphs: the prompt does not define I1. Add "I1 on intensiteetti ensimmäisen kalvon jälkeen."
-- [Minor] stage-tarkista-390-1 (shared component, not this lesson's text): the self-assessment buttons show only colours at 390 px, without visible level names. Fix in the shared template if this is not intended.
+- [Minor] lesson.md, figure polarisaattorit: the purple dotted projection lines are unexplained, and purple is the palette's momentum colour; make them muted grey (#6b7480), dotted.
+- [Minor] lesson.md, figure polarisaattorit: the field after each film is blue (the velocity colour), while the simulation's legend uses brown for the oscillation direction; use the same brown.
 
 ## Checked
-contact-1, open-tarkista-1280-1, open-tarkista-1280-2, stage-tarkista-390-1.
-The round 2 blocking item is resolved: the tarkistus-3 model answer now says "Kun molemmat linssit ovat polaroituja, tilanne on sama kuin kokeessa 1." The model answer is locked in the captures and was read from source.
-The other delta changes rest on the round 2 inspection; in this round they were only spot-checked in the captures above.
+- fieasy-15-fig-390 (new figure polarisaattorit): legible, labels clear of shapes, order and shrinking arrows read; alt text read in source.
+- fieasy-15-sim-390: readout and canvas intact at the default angles (the changed angle branch, over 90°, not set).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

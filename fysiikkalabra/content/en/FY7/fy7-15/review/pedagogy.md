@@ -1,25 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 39be1bc636be6324
+CONTENT-HASH: c400d0975171fdb9
 
 ## Blocking
 
-(none)
-
 ## Polish
-
-- content/en/FY7/fy7-15/inquiry.json:558 (tarkistus-3) — the criterion "I read from the table of Experiment 1" asks for something the question does not; a correct answer reasoned another way fails it. — "I say that 12.5 % of the light from the wall passes through both lenses at 60°."
-- content/en/FY7/fy7-15/inquiry.json:239 (koe-2) — the three-film experiment, called core in `contribution`, folds into "More to investigate", so prediction 3 is easily left untested. — mark it core, or accept the two-visible layout.
-- content/en/FY7/fy7-15/inquiry.json:159 (koe-1) — the inert "P2 (off)" slider stays adjustable while the other fixed controls are locked. — add theta2 to `locked`.
-- content/en/FY7/fy7-15/lesson.md:145,176 — paragraphs of about 155–170 words ("Two polarisers", "Displays and 3D films"). — split (the 3D part into its own paragraph).
-- example-names.json:214 — "Two polarizers" is US spelling; the lesson uses "polarisers". — "Two polarisers".
+- `inquiry.json:45` (ennuste-kierto) — the option graphs use I : I_1, which is not yet defined. NYT: "How does the intensity of the light passing through the analyser change?" -> UUSI: add "In the graphs $I_1$ is the intensity after the first film."
+- `lesson.md:153` — "In the figure" follows the two-film picture but means the next one. NYT: "In the figure the middle film is tilted" -> UUSI: "In the next figure, with three films, the middle film is tilted"
+- `inquiry.json:148` (koe-1) — the inert P2 slider stays active. NYT: locked ["n","theta1"] -> UUSI: ["n","theta1","theta2"]
+- `inquiry.json:548` (tarkistus-3) — the criterion scores the source of the value. NYT: "I read from the table of Experiment 1 that at an angle of $60^\circ$ $12.5\,\%$ gets through." -> UUSI: "I say that at an angle of $60^\circ$ $12.5\,\%$ gets through."
+- `lesson.md`, `inquiry.json` — the same person is "a fisher" and "an angler". NYT: "A fisher looks at a lake" -> UUSI: "An angler looks at a lake" (also esimerkki-lasit's "A fisher").
 
 ## Checked
-
-- Path from recap through predictions, simulation, theory and examples to checks is followable; opening question answered; slot goals held, calculations marked extension.
-- Predictions 1–3 precede the evidence and each can be refuted by its experiment; wrong options have their own repairing feedback.
-- Four option graphs match their texts and are legible at 390 px.
-- Simulation at 390 and 1280 px and set-up experiment states: labels and readouts understandable, nothing clipped.
-- Phone-display data interpretation gives the student data to act on; fit figure does not state the gradient.
-- Worked example staged in seven steps; exit ticket tests the core idea.
-- Theory figures sit after their paragraphs and are legible.
-- Hash unchanged at the end. Exercises not judged.
+- Full read: lesson, inquiry, solutions, exit ticket.
+- Predictions precede the evidence; each can be refuted by its experiment.
+- Display measurement and line fit give data to act on.
+- Worked example staged in seven steps.
+- English figure labels legible at 390 px.
+- Simulation behaviour judged from the Finnish page (same code).
+- Hash unchanged at the end; exercises not judged.

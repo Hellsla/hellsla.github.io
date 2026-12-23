@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 81208fb24c6d05ff
+CONTENT-HASH: f5717b01d12f21cf
 
 ## Blocking
 
 ## Polish
-- [Minor] syklotroni — B marks are grey, E arrows purple and the path red (the force colour) — B green, E brown as in the spectrometer, path purple.
-- [Minor] lesson.md, cyclotron sentence — repeats the photo caption and leaves the growing radius unsaid — add ", so the radius of its path grows."
 
 ## Checked
-- Delta on the previous FAIL: jalkeen-en-360 and -1280 (syklotroni). "q > 0" no longer covers the path, the particle or the arrowheads; the spiral is unbroken and the label readable.
+- Delta (learning goal rephrased): en-2-goals-390 opened; wording fluent, completes its heading, list wraps cleanly.
+- en-2-goals-1280 captured but not opened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
