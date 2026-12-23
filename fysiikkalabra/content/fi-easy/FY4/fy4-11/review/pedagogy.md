@@ -1,18 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6174be4a2f5ab0b7
+CONTENT-HASH: 18c8869929ad0571
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md "Hidastuvuus kitkasta": "täysin kehittynyt lepokitka eli lähtökitka" is not opened for an S2 reader. Write "lähtökitka eli suurin mahdollinen lepokitka (täysin kehittynyt lepokitka)".
-- inquiry.json kertaus and pred-3: the optional retrieval's correct option ("pysähtymisaika pitenee") is pred-3's answer, so pred-3 is no real prediction for a student who did it. Let kertaus ask impulse without the seat belt.
-- lesson.md "Pysähtyminen alkaa reaktiosta" and "Sama liikemäärän muutos": paragraphs over about 120 words; split each.
-
+- content/fi-easy/FY4/fy4-11/lesson.md:221 — "täysin kehittynyt lepokitka eli lähtökitka" is hard for an S2 reader — "lähtökitka eli suurin mahdollinen lepokitka (täysin kehittynyt lepokitka)".
 
 ## Checked
-- Full packet: both Miksi questions answered; reaction/braking distance, impulse and safety goals met; no later material.
-- The μ to μ0 change is consistent in text, formula and summary.
-- exp-1 and exp-2 lock the controlled settings and can refute pred-1 and pred-2; interpret and statistics tasks act on data.
-- Staged example, solutions, hints and mistake feedback followable; exit ticket tests the core ideas.
-- Own captures at 390 and 1280 px (packet listed none): sim runs, unclipped; figures legible. The sim shows both "Mallin oletukset ja selitys" and "Mallin oletukset" boxes (for the visual reviewer).
+- Delta only: new retrieval item (impulse, ball stopped by a wall); 300 N is correct and both distractors are recognisable errors with feedback naming them.
+- The retrieval no longer gives pred-3's answer (belt lengthens the stopping time), so pred-3 stays a real prediction.
+- Read: the packet and the changed item, pred-3 and lesson.md line 221. No captures opened; rest of the lesson as approved earlier.

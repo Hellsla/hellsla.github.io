@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3c9288017fc87d2e
+CONTENT-HASH: 47b1c0974edfbb86
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/fi/FY4/fy4-11/inquiry.json:108 — pred-3 repeats the retrieval item "kertaus" (line 23), whose feedback already gives the answer, so it is recall rather than a prediction — make kertaus ask only impulse (for example a ball stopped in two different times) or drop pred-3.
+(none)
 
 ## Checked
-- Full packet: stopping distance, reaction time, road condition and belt/airbag goals; the opening question is answered.
-- Koe 1 and 2 vary only speed and can refute predictions 1 and 2; data and statistics items require interpretation.
-- New μ0 and lähtökitka wording is consistent with the ABS paragraph and the glossary rule.
-- Figures at 390 px and simulation at 390 and 1280 px: legible, colour labelled.
-- Staged example, hints, mistake feedback, checks and exit ticket can be followed; optional items keep the load to a lesson.
+- Delta only: new retrieval item (impulse, ball stopped by a wall); 300 N is correct and both distractors are recognisable errors with feedback naming them.
+- The retrieval no longer gives pred-3's answer (belt lengthens the stopping time), so pred-3 stays a real prediction.
+- Read: the packet and the changed item, pred-3 on disk. No captures opened; rest of the lesson as approved earlier.

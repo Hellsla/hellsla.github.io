@@ -99,14 +99,14 @@
 **Järkevyys:** Vastusvoimat veivät $3{,}3\,\text{kJ}$ eli noin kolmanneksen potentiaalienergiasta $9{,}4\,\text{kJ}$. Noin $13\,\text{m/s}$:n nopeudella pyöräilijän ilmanvastus on muutamia kymmeniä newtoneja, joten keskiarvo $22\,\text{N}$ koko mäelle on uskottava.
 
 ## fy4-8-L3-02
-**Annettu:** $m = 500\,\text{kg}$, ensimmäisen huipun korkeus $h_1 = 35{,}0\,\text{m}$, nopeus siellä $v_1 = 2{,}0\,\text{m/s}$, ratamatka $s = 120\,\text{m}$, vastusvoima $F_\text{vast} = 150\,\text{N}$, $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** $m = 500\,\text{kg}$, ensimmäisen huipun korkeus $h_1 = 35{,}0\,\text{m}$, nopeus siellä $v_1 = 6{,}0\,\text{m/s}$, ratamatka $s = 120\,\text{m}$, vastusvoima $F_\text{vast} = 150\,\text{N}$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** seuraavan mäen suurin korkeus $h_2$ yksikössä $\text{m}$
 **Periaate:** Vaunuun vaikuttavat paino, radan tukivoima ja vastusvoima. Tukivoima ei tee työtä, ja vastusvoima tekee työn $-F_\text{vast} s$, joten käytetään energiaperiaatetta. Korkeimmalle mäelle vaunu pääsee, kun sen nopeus huipulla on juuri ja juuri nolla. Nollataso valitaan maahan.
 **Kaava:** Energiaperiaate: $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$. Nollataso on maassa: $E_{\text{p}0} = mgh_1$, $E_{\text{k}0} = \tfrac{1}{2} mv_1^2$, $E_\text{p} = mgh_2$ ja huipulla $E_\text{k} = 0$. Vastusvoima on liikettä vastaan, joten $W = -F_\text{vast} s$. Siis $$\begin{aligned} &mgh_1 + \tfrac{1}{2} mv_1^2 - F_\text{vast} s \\ &= mgh_2 \end{aligned}$$, josta $h_2 = h_1 + \dfrac{v_1^2}{2 \cdot g} - \dfrac{F_\text{vast} s}{mg}$
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
-**Sijoitus:** $\dfrac{v_1^2}{2g} = \dfrac{(2{,}0\,\text{m/s})^2}{2 \cdot 9{,}81\,\text{m/s}^2} = 0{,}204\,\text{m}$ ja $\dfrac{F_\text{vast} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9{,}81\,\text{m/s}^2} = 3{,}670\,\text{m}$, joten $h_2 = (35{,}0 + 0{,}204 - 3{,}670)\,\text{m} = 31{,}53\,\text{m}$
-**Vastaus:** enintään $31{,}5\,\text{m}$, kolme merkitsevää numeroa kuten korkeudessa $35{,}0\,\text{m}$.
-**Järkevyys:** Vastusvoima vie $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$, mikä vastaa noin $3{,}7\,\text{m}$:n korkeutta $500\,\text{kg}$:n vaunulle, ja alun pieni nopeus lisää vain $0{,}2\,\text{m}$. Mäki on siis vähän matalampi kuin edellinen, kuten vuoristoradoissa. Todellisuudessa mäki tehdään vielä matalammaksi, jotta vaunu ylittää huipun vauhdilla.
+**Sijoitus:** $\dfrac{v_1^2}{2g} = \dfrac{(6{,}0\,\text{m/s})^2}{2 \cdot 9{,}81\,\text{m/s}^2} = 1{,}835\,\text{m}$ ja $\dfrac{F_\text{vast} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9{,}81\,\text{m/s}^2} = 3{,}670\,\text{m}$, joten $h_2 = (35{,}0 + 1{,}835 - 3{,}670)\,\text{m} = 33{,}165\,\text{m}$
+**Vastaus:** enintään $33{,}1\,\text{m}$. Tulos annetaan kolmella merkitsevällä numerolla kuten korkeus $35{,}0\,\text{m}$, ja yläraja pyöristetään alaspäin, jotta vaunu varmasti pääsee huipulle.
+**Järkevyys:** Vastusvoima vie $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$, mikä vastaa noin $3{,}7\,\text{m}$:n korkeutta $500\,\text{kg}$:n vaunulle, ja nopeus ensimmäisellä huipulla lisää $1{,}8\,\text{m}$. Mäki on siis vähän matalampi kuin edellinen, kuten vuoristoradoissa. Todellisuudessa mäki tehdään vielä matalammaksi, jotta vaunu ylittää huipun vauhdilla.
 
 ## fy4-8-L3-03
 **Annettu:** korkeus $h = 20{,}0\,\text{m}$, alkunopeus $v_1 = 12{,}0\,\text{m/s}$ kulmassa $35^\circ$ vaakatasoon nähden, $g = 9{,}81\,\text{m/s}^2$; ilmanvastus jätetään huomiotta

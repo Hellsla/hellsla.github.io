@@ -241,7 +241,7 @@ Kysytään kiihtyvyyttä $a$ ja kitkavoimaa $F_\mu$.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 &F_\mu = \mu mg\cos\alpha \\

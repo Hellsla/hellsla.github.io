@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 32d944b17e8bef16
+CONTENT-HASH: b681b52adf62c63b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json free-fall fit task — "Vastaa yksikössä m/s²." and the worked example's "(m, m/s, m/s²)" are plain text (untouched) — set in LaTeX at the next edit.
-- [Minor] theory/experiment — the fit is written with $s$ in the experiment — say once that $s$ is the distance fallen.
+- [Minor] assets/pics/fy4/fy4-2-hero.webp — the first, shortest velocity arrow lies against the brown railing and is hard to see on a phone — at the next picture edit move it off the post or give it a light edge.
 
 ## Checked
-- Delta with no changed lines; fresh captures at this hash (--no-motion).
-- contact-1, contact-2 (figures, opening, sim, worked example, stages); fy4-2-fig-3-390. Layout intact, nothing clipped.
+- Delta: sim.js arrow placement. Fresh captures at this hash.
+- contact-1 (opening, sim initial and 25/50/100 %, figures 1-7).
+- Simulation arrows: swept v0 (-6..6), a (-3..3) and t (0..6, step 1) at 360, 390 and 1280 px (fi) and 390 px (en, fi-easy), 1183 states each: every canvas label inside; arrow ends inside by the code's clamp, confirmed by eye in six extreme states (fi, 390 px).
+- Arrows keep their length; near an edge they slide inwards and stay clearly above the cart.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

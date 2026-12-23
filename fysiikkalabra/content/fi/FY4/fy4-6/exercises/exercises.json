@@ -171,10 +171,10 @@
       "id": "fy4-6-L2-01",
       "level": 2,
       "core": true,
-      "text": "Pulkka lähtee levossa liukumaan $12^\\circ$:n kaltevuuskulman mäessä ja saavuttaa $4{,}0\\,\\text{s}$:ssa nopeuden $3{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio. Kuinka suuri on pulkan ja lumen välinen liukukitkakerroin? Ilmanvastus jätetään huomiotta.",
-      "answer": 0.13,
+      "text": "Pulkka lähtee levossa liukumaan $20^\\circ$:n kaltevuuskulman mäessä ja saavuttaa $4{,}0\\,\\text{s}$:ssa nopeuden $8{,}0\\,\\text{m/s}$. Kiihtyvyys on vakio. Kuinka suuri on pulkan ja lumen välinen liukukitkakerroin? Ilmanvastus jätetään huomiotta.",
+      "answer": 0.14701,
       "unit": "",
-      "tolerance": 0.04,
+      "tolerance": 0.02,
       "fbd": "equations"
     },
     {

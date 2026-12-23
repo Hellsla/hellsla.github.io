@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b9122cfc5cd1551d
+CONTENT-HASH: 30e3e1804c520451
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] theory figure 2 vs "Deceleration from friction" — the figure labels the friction $\overline{F}_\mu$, the text now $F_{\mu 0}$. The figure shows friction in general, so it is readable; a note for a later figure round.
+- [Minor] Prior knowledge, Friction — writes $a = \mu g$, the lesson text $\mu_0$ — align at a later edit (for science: which is meant).
 
 ## Checked
-- theory-1280-1 to -4, stage-selita-390-5, open-tarkista-1280-2 and -3.
-- $\mu_0$, $F_{\mu 0}$ and $a=\mu_0 g$ render cleanly, subscripts legible, nothing clipped; $70.6\,\text{m}$ agrees between text and figure.
-- Transfer solution's reworded Reasonableness (own Playwright captures of the built preview page, 390 px): clear.
-- Summary bullet (closed box) judged from the diff.
+- Own 390 px Playwright captures of the built preview/ page (not rebuilt; packet captures stale, not used).
+- #kertaus: question, all three options and all three feedbacks, correct one included: KaTeX renders, the calculation breaks before the second equals sign, no overflow.
+- Opened prior-knowledge box.
+- Reworded braking-distance feedback (27.4 m to 165 m), opened: clear, fits.
+- Delta: recall question, that feedback, prior/meta line. Figures and theory not reopened (unchanged).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

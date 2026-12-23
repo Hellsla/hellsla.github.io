@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 10e558ce68f8862b
+CONTENT-HASH: 025693d7727420e1
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 7-9 solution model picture at 390 px — panel titles and force labels are small (about 11–12 px) — enlarge the labels in the picture layout.
+- [Minor] 7-18 Voimakuvio: the text lists the wheel's forces, but the diagram draws only the cabin and counterweight — add the wheel or drop that sentence.
+- [Minor] 7-18 Sijoitus, 390 px: $T$ stands alone on the first line and $\cdot\,9.81\,\text{m/s}^2$ on its own line — put $T =$ with the fraction.
+- [Minor] 7-21 task, 390 px: the data table caption wraps to one or two words per line (shared table style).
 
 ## Checked
-- Own 390 px captures from the rebuilt preview (scratchpad visfix/), not screenshot.py; solutions open; no KaTeX errors in the captured page.
-- 7-9 (model picture), 7-12 (ex-atwood), 7-16 ("experiment 1/2" now English), 7-17, 7-18, 7-22, 7-23.
-- The earlier FAIL is fixed: English labels and English descriptions on ex-kaksi-koetta and ex-atwood (read from the page).
-- New wrong-answer feedback read in the packet diff, not triggered on the page. 1280 px not captured.
+- Delta, 390 px, details opened, own element captures of the built preview: 7-18 and 7-21 cards, figures vaunut, ex-atwood, ex-kaksi-koetta.
+- 7-18 answer $18\,800\,\text{N}$ consistent in the Vastaus box and answer text; vaunut figure clear, arrow pairs equal.
+- Reworded choice feedback judged from the diff only. No .katex-error. 1280 px and other tasks not re-captured.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

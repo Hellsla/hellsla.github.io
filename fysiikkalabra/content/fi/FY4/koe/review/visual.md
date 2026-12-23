@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 4b8f113100c9f127
+CONTENT-HASH: e1eefd55803c6391
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] koe, k4 a first criterion at 390 px: the opening bracket ends a line and its formula starts the next. Reword as "eli ½mv² − μmgs = 0" without brackets.
-- [Minor] solutions.md, k2 "Hyväksytään myös" at 390 px: the range "0–8 s" breaks before the dash. Keep the range in one LaTeX span.
-- [Minor] koe, k7 b first criterion: the hint "Δt = 9,0 ms." only repeats the value already in the criterion. Drop the hint.
-- [Minor] koe, Sijoitus rows at 390 px: stacked unit fractions are small inside nested fractions. Write the unit once on the result row.
+- [Minor] k1 e figure D: the normal-force arrowhead runs into its label N — move the label beside the arrow.
+- [Minor] 390 px: ranges break at the dash ("0 / –8 s", which can read as minus eight; "20– / 40 cm", "2,3– / 2,6"), and k4 a rubric leaves "(" at a line end — keep each in one span.
+- [Minor] k7 b first tick: the hint "Δt = 9,0 ms." repeats the tick; k7 c repeats "F − G = ma" — drop the repeats.
+- [Minor] solution figures (k2, k3) have labels about 10–12 px at 390 px (legible) — enlarge; stacked unit fractions in Sijoitus rows are very small.
+- [Minor] part subheadings begin lowercase ("vastaa 2 tehtävään 4:stä") — capitalise (shared string).
 
 ## Checked
-- Full: own 390 px captures of the whole preview page (35 tiles, all boxes open), k1–k7 with criteria and model answers.
-- Figures: k1 a graphs, k1 e free-body options, k1 h F–t, k2 v–t, k3 free-body diagram, k6 F–t, k7 a–t: legible, nothing clipped.
-- Recent text changes (k2 accepted route, k4 c wording, k4 d prompt, k7 b value) render correctly. No KaTeX errors, page width 390 px. 1280 px not captured.
+- Full mode; own Playwright captures of preview/ (not screenshot.py), details opened, at 390 px: whole fi page read.
+- All seven figures enlarged; all "⇒" chains (k3–k7) inspected: each breaks before "⇒" or stays on one line, so the previous blocking defect is fixed.
+- 1280 px: three samples only (k1 a, k4 a solution, k7 graph).
+- No horizontal overflow or KaTeX errors at 390 or 1280 px.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
-
-## Note
-1280 px checked 2026-12-23 (changed spots of koe tasks.json and solutions.md since 74fb528ca8^, preview build, details opened): render correctly, nothing clipped or overflowing, no KaTeX errors. No finding.
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

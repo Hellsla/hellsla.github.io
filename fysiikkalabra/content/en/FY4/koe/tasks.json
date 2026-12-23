@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: uniform and uniformly accelerated motion, Newton's laws, free-body diagrams and the equation of motion, weight and friction, mechanical energy and the work–energy principle, and momentum, impulse and collisions. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: uniform and uniformly accelerated motion, Newton's laws, free-body diagrams and the equation of motion, weight and friction, mechanical energy and the work–energy principle, and momentum, impulse and collisions. Use $g = 9.81\\,\\text{m/s}^2$ for the acceleration of free fall. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps. In calculation tasks, also briefly assess whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -32,7 +32,7 @@
   {
    "id": "fy4-k1",
    "title": "Multiple choice",
-   "text": "Choose one option in each part. A correct answer is worth $2$ p; a wrong or missing answer $0$ p.",
+   "text": "Choose one option in each part. A correct answer is worth $2$ points; a wrong or missing answer $0$ points.",
    "parts": [
     {
      "id": "a",
@@ -836,7 +836,7 @@
      "answer": {
       "value": 2.46,
       "unit": "m/s",
-      "tolerance": 0.06
+      "tolerance": 0.07
      },
      "criteria": [
       {
@@ -874,7 +874,7 @@
      "answer": {
       "value": 0.309,
       "unit": "m",
-      "tolerance": 0.1
+      "tolerance": 0.13
      },
      "criteria": [
       {
@@ -1058,7 +1058,7 @@
      "answer": {
       "value": 2280,
       "unit": "m/s^2",
-      "tolerance": 0.05
+      "tolerance": 0.06
      },
      "criteria": [
       {

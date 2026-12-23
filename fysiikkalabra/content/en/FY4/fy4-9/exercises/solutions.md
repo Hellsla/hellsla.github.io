@@ -108,7 +108,7 @@ When the force and the time are at their greatest, the momentum to be stopped, a
 **Formula:** $I = \Delta p$, $I = F\,\Delta t$ and $p = mv$, so $F\,\Delta t = mv_0 - 0$, so $v_0 = \dfrac{F\,\Delta t}{m}$
 **Conversions:** $F = 10\,\text{kN} = 10\,000\,\text{N}$; finally the answer is converted to $\text{km/h}$ by multiplying by $3.6$, since $1\,\text{m/s} = 3.6\,\text{km/h}$.
 **Substitution:** $v_0 = \dfrac{10\,000\,\text{N} \cdot 0.12\,\text{s}}{75\,\text{kg}} = \dfrac{1200\,\text{N}\cdot\text{s}}{75\,\text{kg}} = 16\,\text{m/s} = 16 \cdot 3.6\,\text{km/h} = 57.6\,\text{km/h}$
-**Answer:** $58\,\text{km/h}$, two significant figures like the mass $75\,\text{kg}$ and the time $0.12\,\text{s}$.
+**Answer:** at most $57\,\text{km/h}$. The calculated limit $57.6\,\text{km/h}$ is rounded down so that the force does not exceed $10\,\text{kN}$.
 **Reasonableness:** The velocity corresponds to an ordinary speed on a country road or a main city street, and seat belt tests use velocities of the same order of magnitude. The force of the belt, $10\,\text{kN}$, is about $14$ times the weight of the passenger, $75\,\text{kg} \cdot 9.81\,\text{m/s}^2 \approx 740\,\text{N}$, which shows why a higher collision velocity would be dangerous.
 
 ## fy4-9-L3-03

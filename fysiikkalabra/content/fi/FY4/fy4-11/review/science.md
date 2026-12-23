@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3c9288017fc87d2e
+CONTENT-HASH: 47b1c0974edfbb86
 
 ## Blocking
 
 ## Polish
-- lessons/FY4/fy4-11/lesson-answers.py, comment above `mu-dry` — still says "a = μ g, μ = 0,92" — write μ₀.
-- exercises/solutions.md:66–73, 86–89, 359 (reviewed apart, for the exercise set's next change) — braking "niin lujaa kuin pito sallii" still uses F_μ = μN with an unnamed "kitkakerroin", while the lesson now uses μ₀. The locked-wheel task (277–284) rightly keeps the liukukitkakerroin μ.
+- inquiry.json:31 (and the three feedbacks) — the data have two significant figures, but 300 N reads as three by the house rule — could be written $3{,}0 \cdot 10^2\,\text{N}$.
 
 ## Checked
-- batch delta review: at full grip without sliding the friction is lähtökitka F_μ0 = μ₀N, so a = μ₀g; it agrees with the ABS paragraph and with fy4-6's terms and symbols (the diagram's F_μ is fy4-6's convention). Recomputed: 9,0/9,81 = 0,92; stopping distance at 100 km/h 70,6 m; speed at 25 m from 60 km/h 40,7 km/h, so both corrected comments are right.
+- Delta review: only the packet and its diff were read, not the rest of the lesson. The files the packet marks "text change approved by the teacher" were not opened.
+- New recall item: the wall stops the ball, so |Δp| = 3.0 kg·m/s and F = |Δp|/Δt = 3.0/0.010 = 300 N; the unit kg·m/s² = N is right. "Average force" and "stops" are stated, so the model's condition is there.
+- Exactly one option is correct. 0.030 N is the product 3.0 · 0.010 and 3.0 N is the bare momentum change; both feedbacks name that mistake correctly.
+- The item agrees with the impulse law in the prerequisite list and stays inside FY4's scope.

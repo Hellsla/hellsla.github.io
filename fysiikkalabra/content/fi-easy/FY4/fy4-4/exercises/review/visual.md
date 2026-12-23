@@ -8,8 +8,8 @@ CONTENT-HASH: 3be49da97b979642
 (none)
 
 ## Checked
-- Changed spot at 390 px: question b) on a fair measurement (wording and layout good).
-- Own captures from the current preview/ build; 1280 px not captured.
+- No changes since the passed version (same hash, empty diff). Looked at one own 390 px element capture from the built preview: task fy4-4-L2-06 (question b, data table): renders correctly, no KaTeX errors, page width 390 px.
+- 1280 px and the rest of the set were not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,16 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 5ac44a5de22e9476
+CONTENT-HASH: 9e6dfb202bd58a6b
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi/FY4/fy4-12/inquiry.json: pred-3 options "pienenee koko ajan" and "suurimmillaan heti alussa" differ only in curve shape; make one a distinct claim (carried).
-- assets/sims/fy4/fy4-12 case name "5: juoksija ja bussi" lists B before A; "5: bussi ja juoksija" matches the lead.
+- content/fi/FY4/fy4-12/inquiry.json:107 (pred-3) and :212 (exp-2 intro) — every option graph ends at t = 8 s and the intro suggests 3,0 s and 8,0 s, which gives away the opening question's "milloin" — end the graphs' time axis without a zero mark or suggest other sampling times.
+- content/fi/FY4/fy4-12/lesson.md:214 — the paragraph on why the car must reach double speed is one long block — split it after "eikä se ole kohtaamishetki".
+- content/fi/FY4/fy4-12/lesson.md:88 — "Kuvaajassa ylempänä…" and the next sentence repeat the leikkaus statement — drop "Kohtaamishetkellä kappaleiden kuvaajat leikkaavat toisensa."
+- assets/sims/fy4/fy4-12/sim.js — at 390 px the velocity arrow for 2 m/s is only a small head — give short arrows a little more scale.
 
 ## Checked
-- Scope: changes against origin/main and the report's carried findings; the rest of the packet was not reread.
-- Lead text now names both pairs of bodies (cases 1–4 car and cyclist, case 5 bus and runner) and agrees with How to use.
-- Case 5 simulation (rendered at 390 px mid-run): bus and runner told apart by shape, lane letter and colour; velocity arrows visible; meeting ring shown.
-- Summary bullet: the added condition (the one behind eventually becomes faster) makes the greatest-lead claim correct and stays clear.
-- No prediction or experiment answer is newly disclosed.
+- Full review: whole packet (lesson, inquiry, exit ticket, sim spec) and captures; sim run at 390 px in cases 1, 3 and 5 (no page errors, meeting rings and graph correct).
+- Hook question is answered by Koe 2, the conclusion, theory and the worked example.
+- Predictions about place, speed and lead are not disclosed; experiments can refute each wrong option.
+- One variable (time) per experiment, case locked; optional bus case shows two meetings.
+- Option graphs are legible at 390 px and their claims match.
+- Worked example staged; solutions followable.
+- Checks and exit ticket test the core confusion (same place is not same speed).
+- Workload fits one lesson; no force plan in this unit.

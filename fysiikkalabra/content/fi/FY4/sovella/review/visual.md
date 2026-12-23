@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 83acefea854d6012
+CONTENT-HASH: d063b07795a84415
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions (task 1 b, task 3 e) — lists written with "- " show as hyphen lines, not list bullets — use real markdown lists.
-- [Minor] "Pisteytä oma vastauksesi · enintään 19 p" (also 14 p, 16 p) wraps between number and p at 390 px — join with a non-breaking space.
-- [Minor] task 1 b model figure (skier) — the label G_x sits on the box outline — move it outward.
-- [Minor] "Hyväksytään myös" quoted tick names end in "…." — drop the final period after the ellipsis.
+- [Minor] model answers (task 1 b, task 3 e; carried, not re-checked): "- " lists show as hyphen lines — use real markdown lists.
+- [Minor] task 1 b skier figure (carried): label G_x sits on the box outline — move it outward.
+- [Minor] for science (carried): task 3 "Yleisiä virheitä" blames c-kohta for a wrong km/h conversion, but c has none — point it to b.
+- [Minor] tasks 1 and 3 (carried): Hyväksytään myös comes before Yleisiä virheitä, task 2 and the exam the reverse — use one order.
 
 ## Checked
-- Own 390 px tiles c1–c3, c5 (current captures also made with screenshot.py); every box open, all three tasks, marking lists and model answers; the five figures at 390 px; 1280 px opening and graph from preview. No KaTeX errors, width 390 px.
+- Delta only: the one change since the previous report, task 3 e question ("mäenlaskujen toistaminen"), viewed at 390 and 1280 px on the built preview/ (own Playwright captures, not screenshot.py).
+- The new wording renders and fits; page width equals viewport, no .katex-error or script errors.
+- Figures and the rest of the page were not reopened; they rest on the previous report. "yksiköineen" is accepted, so that note is dropped.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 5 · accessibility 4
-
-## Note
-1280 px checked 2026-12-23: git diff 74fb528ca8^ HEAD shows no changed sovella content file in fi, so there was no changed spot to inspect; the page loads without script errors. No finding.

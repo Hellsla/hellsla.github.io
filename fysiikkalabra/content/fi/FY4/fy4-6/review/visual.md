@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a437916af997eb48
+CONTENT-HASH: 8cc57acb095cbe9a
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] inquiry.json Koe 1 intro — the current point already has a dark ring at rest, so "piste muuttuu renkaaksi" is easy to misread — "piste muuttuu onttoksi punaiseksi renkaaksi" (at the next teacher-approved text edit).
 
 ## Checked
-- Delta with no changed lines; fresh captures at this hash (--no-motion).
-- contact-1 (opening, sim, figures). Layout intact, nothing clipped.
+- Delta: four valitse pictures, Koe 1 intro, check-2 (22°), one word in the worked example.
+- contact-1; own 390 px captures of the valitse card (arrows, lengths, labels match the alt texts, no overlaps), the Koe 1 card, and check-2 with wrong-answer feedback, hints, solution and the 22° force diagram open.
+- The sim's sliding state was not run (sim unchanged).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

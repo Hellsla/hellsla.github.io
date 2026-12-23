@@ -177,7 +177,7 @@ Kysytään kiihtyvyyttä $a$ ja tukivoimaa $N$.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 &a = \frac{T\cos\alpha - F_\mu}{m} \\

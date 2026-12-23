@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d7da807c5835becc
+CONTENT-HASH: 8a16a3650b97c396
 
 ## Blocking
 
 ## Polish
-- [Minor] sim case 5, runner, 390 px — the dark, thin legs are faint on the dark road — use lighter limb colours or a pale edge.
-- [Minor] sim case 5, bus, 390 and 1280 px — the orange $\overline{a}$ arrow lies over the windows; readable thanks to its white edge — it could sit above the roof.
-- [Minor] sim cases 1–4, cyclist (seen in the unchanged shared code, Finnish captures of cases 1 and 3) — the blue $\overline{v}$ arrow covers part of the head — lift it as for the runner.
+- [Minor] sim road, 390 px — arrows for small speeds (about $1$–$2\,\text{m/s}$; car at $t=1\,\text{s}$ in case 3, bus in case 5) shrink to a small head with a white rim, direction hard to see — draw the halo thinner for short arrows or scale all arrows up by one common factor.
+- [Minor] sim case 5, bus — the orange $\overline{a}$ arrow lies over the windows (readable) — could sit above the roof.
 
 ## Checked
-- The packet and its captures predate this hash, so I judged own captures of the built preview page and the inquiry.json diff.
-- Case 5 at $t = 2$ and $8\,\text{s}$ (390 px) and $t = 8\,\text{s}$ (1280 px): the blue arrow is clear of the runner's head.
-- Whole simulation card with controls and readout at 390 px: nothing clipped.
-- Lead text at 390 px: it matches the picture (car and cyclist in cases 1–4, bus and runner in case 5); short, clear sentences suited to selkeä suomi.
+- Own captures of preview/fi-easy: simulation road in cases 1–5 at several moments (390 px): arrows clear of the cyclist's and runner's heads, lengths grow with v and a, none leaves the canvas.
+- Whole simulation card at 390 px (case 5, t = 12 s): controls, graph and readout intact.
+- Pohjatiedot block at 390 px: short clear sentences, maths renders, nothing clipped.
+- No KaTeX errors or horizontal overflow.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

@@ -17,8 +17,8 @@ def hero():
     the gaps grow 1 : 3 : 5 : 7 and its velocity arrow grows by the same amount each step."""
     f = H.hero("fy42-hero", "Kuvitus: kevyen liikenteen silta joen yllä kesäpäivänä. Sillan keskellä nuori pudottaa kiven kaiteen yli, "
                "ja rannalla ystävä kuvaa putoamista puhelimella. Kivi on piirretty viiteen kohtaan yhtä pitkin aikavälein: "
-               "välit kasvavat alaspäin suhteessa 1 : 3 : 5 : 7, ja kiven vieressä oleva sininen nopeusnuoli pitenee joka "
-               "kerta yhtä paljon. Oikealla oleva mittatikku näyttää viisi korkeutta: sen vuorotellen sävytetyt osat ovat kiven kulkemat matkat, ja ne kasvavat 1 : 3 : 5 : 7. Alimmassa kohdassa kivi osuu veteen ja vesi roiskuu. Mittakaava ei ole tarkka, välien suhteet ovat.")
+               "välit kasvavat alaspäin, ja kiven vieressä oleva sininen nopeusnuoli pitenee joka "
+               "kerta yhtä paljon. Oikealla oleva mittatikku näyttää viisi korkeutta: sen vuorotellen sävytetyt osat ovat kiven kulkemat matkat, ja ne kasvavat alaspäin. Alimmassa kohdassa kivi osuu veteen ja vesi roiskuu. Mittakaava ei ole tarkka.")
     H.sky(f, "fy42h", 380, ICE, GLASS)
     H.sun(f, "fy42h", 1060, 92, 44, rays=False)
     for bx, by, w in ((330, 60, 22), (366, 46, 18), (700, 104, 20)):     # swallows far away

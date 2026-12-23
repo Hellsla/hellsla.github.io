@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: c2e6e105929ef0cb
+CONTENT-HASH: beed9dc7a6f088ff
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure 6 (atwood) — "voimakuvio: kevyempi" and "raskaampi" start close to the dashed vertical divider (about 3 px at 390, 5 px at 1280), though nothing touches — if the figure is next edited, move both labels a few units right.
+- [Minor] sim, cart mode, m1 = 0,30 kg, m2 = 1,0 kg, end of run, 1280 px: the orange $\overline{a}$ label beside the hanging mass touches the right edge of the situation panel — move both fall arrows about 6 units left.
+- [Minor] sim, same masses, 390 and 1280 px: the tips of the fall arrows cross the floor line into the floor (labels stay clear) — shorten them or end the run slightly higher.
+- [Minor] sim, free-body diagrams at extreme masses: $\overline{N}$ (0,30/1,0 kg) and $\overline{G}_2$ (1,5/0,30 kg) sit on the body's outline (diagram code unchanged).
 
 ## Checked
-- Delta: the two free-body-diagram labels of the pulley figure (now x=305); the dashed dividers belong to the background picture (x about 301, rule y about 193) and did not move.
-- Re-captured with screenshot.py --no-build; opened element captures of the figure at 390 and 1280 px and fy4-13-fig-6-390.
-- Label boxes measured at both widths: clear of both dashed lines and inside the 600-unit figure.
-- No other figure or page part re-inspected.
+- Delta. Fresh screenshot.py --no-build captures; opened fig-6-390 and example-390-1/-2 (atwood and esimerkki at the new heights), esimerkki element at 1280 px.
+- malli-atwood model picture, opened at 390 px: labels clear, nothing clipped.
+- Cart mode, all 16 mass pairs run to the end at 390 and 1280 px in this language: label boxes measured (no label-label overlap); canvases viewed at four pairs. The hanging mass's $\overline{v}$ no longer lands on the floor line; earlier Polish fixed.
+- Two-mass mode and the unchanged figures not re-inspected.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

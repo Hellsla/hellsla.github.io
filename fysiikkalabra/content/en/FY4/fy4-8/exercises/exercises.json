@@ -415,8 +415,8 @@
     {
       "id": "fy4-8-L3-02",
       "level": 3,
-      "text": "A roller coaster car with a mass of $500\\,\\text{kg}$ including passengers goes over the top of a $35.0\\,\\text{m}$ high hill at a speed of $2.0\\,\\text{m/s}$. The track to the top of the next hill is $120\\,\\text{m}$ long, and an average resistive force of $150\\,\\text{N}$ acts on the car all the way. What is the greatest height the next hill may have so that the car reaches its top?",
-      "answer": 31.534149,
+      "text": "A roller coaster car with a mass of $500\\,\\text{kg}$ including passengers goes over the top of a $35.0\\,\\text{m}$ high hill at a speed of $6.0\\,\\text{m/s}$. The track to the top of the next hill is $120\\,\\text{m}$ long, and an average resistive force of $150\\,\\text{N}$ acts on the car all the way. What is the greatest height the next hill may have so that the car reaches its top?",
+      "answer": 33.165138,
       "unit": "m",
       "tolerance": 0.02
     },
