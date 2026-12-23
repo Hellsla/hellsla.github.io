@@ -190,7 +190,7 @@ Moni ajattelee, että siirtohäviössä energia katoaa. Energia ei katoa. Sähk�
 
 Toinen virhe on laskea häviöprosentti perille tulevasta energiasta. Prosentti pitää laskea lähtevästä energiasta. Oletetaan, että häviö on $9{,}0\,\%$ ja perille tulee $245\,\text{MWh}$. Silloin lähtevä energia ei ole $245\,\text{MWh} + 0{,}090 \cdot 245\,\text{MWh}$. Se on $245\,\text{MWh} : 0{,}910$.
 
-Kolmas virhe on ajatella, että häviö vähennetään prosentista yksikkönä. Häviö $4\,\%$ ei tarkoita $4\,\text{MWh}$. Se tarkoittaa neljää sadasosaa lähtevästä energiasta.
+Kolmas virhe on vähentää häviöprosentti energiasta niin kuin se olisi energiamäärä. Häviö $4\,\%$ ei tarkoita $4\,\text{MWh}$. Se tarkoittaa neljää sadasosaa lähtevästä energiasta.
 
 ## Tiivistelmä
 

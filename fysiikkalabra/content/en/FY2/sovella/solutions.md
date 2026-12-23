@@ -105,7 +105,7 @@ $$ per year.
 
 That is about $95\,\%$ less than with coal ($3.1 \cdot 10^{5}\,\text{t}$) and clearly less than with natural gas alone ($1.9 \cdot 10^{5}\,\text{t}$). Wind power alone ($4.2 \cdot 10^{3}\,\text{t}$) would have lower emissions, but it does not cover the peak.
 
-*Peak.* On a calm, frosty evening the biomass plant ($40\,\text{MW}$), hydropower ($20\,\text{MW}$) and the wind turbines (below $0.05 \cdot 90\,\text{MW} \approx 4.5\,\text{MW}$) give about $65\,\text{MW}$ in total. The remaining $15\,\text{MW}$ or so is bought from the grid, or part of the consumption, such as electric heating, is shifted a few hours later.
+*Peak.* On a calm, frosty evening the biomass plant ($40\,\text{MW}$), hydropower ($20\,\text{MW}$) and the wind turbines (below $0.05 \cdot 90\,\text{MW} \approx 4.5\,\text{MW}$) give at least $60\,\text{MW}$ and at most about $65\,\text{MW}$ in total. The remaining $15$–$20\,\text{MW}$ or so is bought from the grid, or part of the consumption, such as electric heating, is shifted a few hours later.
 
 *Other arguments.* The combination does not depend on a single fuel or a single kind of weather: wind power has no fuel, and the power of hydropower and biomass can be adjusted. The wind turbines take up land and change the landscape. The biomass plant needs wood chips, but only about a sixth of what it would need at the table's typical capacity factor, $0.70$.
 
