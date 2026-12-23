@@ -46,13 +46,14 @@
   <foreignObject x="296" y="295" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_\text{h}$</div></foreignObject>
   <line x1="190" y1="390" x2="190" y2="236.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M190,219.5 L198,237.5 L182,237.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="191.5" y="268" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <foreignObject x="154.5" y="302" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
   <line x1="203.5" y1="396.5" x2="240" y2="396.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M257,396.5 L239,404.5 L239,388 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="256.5" y="366" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{f}$</div></foreignObject>
   <line x1="333.5" y1="82" x2="297" y2="82" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M280,82 L298,74 L298,90 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="235.5" y="63.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}_\text{s}$</div></foreignObject>
+  <line x1="235" y1="247.5" x2="257.5" y2="247.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
   <line x1="173" y1="382" x2="98.5" y2="347.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
   <line x1="273.5" y1="166.5" x2="199.5" y2="131.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
   <line x1="104" y1="350" x2="204.5" y2="134" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
