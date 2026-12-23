@@ -447,7 +447,7 @@ Videon tarkkuutta rajoittaa kuvanopeus. Suurempi kuvanopeus pienentäisi epävar
 **Kaava:** $a = \dfrac{\Delta v}{\Delta t}$
 **Muunnokset:** $9{,}0\,\text{ms} = 0{,}0090\,\text{s}$
 **Sijoitus:** $a = \dfrac{5{,}42\,\tfrac{\text{m}}{\text{s}}}{0{,}0090\,\text{s}} \approx 600\,\tfrac{\text{m}}{\text{s}^2}$
-**Vastaus:** Pysähtyminen kestää $9{,}0\,\text{ms}$, ja keskimääräinen kiihtyvyys on noin $600\,\text{m/s}^2$ eli noin $61$ kertaa $g$. Huippuarvo $950\,\text{m/s}^2$ on suurempi, koska kiihtyvyys ei ole vakio. Iskun alussa vaahtomuovi on vasta alkanut painua, ja lopussa nopeus on jo pieni. Siksi kiihtyvyys on näinä hetkinä pieni. Keskiarvon on siksi oltava huippuarvoa pienempi.
+**Vastaus:** Pysähtyminen kestää $9{,}0\,\text{ms}$, ja keskimääräinen kiihtyvyys on noin $600\,\text{m/s}^2$ eli noin $61$ kertaa $g$. Huippuarvo $950\,\text{m/s}^2$ on suurempi, koska kiihtyvyys ei ole vakio. Kuvaajan mukaan vaahtomuovin voima on iskun alussa ja lopussa pieni. Siksi myös kiihtyvyys on silloin pieni. Keskiarvon on siksi oltava huippuarvoa pienempi.
 **Järkevyys:** Kuvaajan alle jäävä pinta-ala on nopeuden muutos. Kaaren alle jää noin $0{,}64$ kertaa sitä ympäröivän suorakulmion ala: $0{,}64 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} \cdot 0{,}0090\,\text{s} \approx 5{,}5\,\text{m/s}$. Tulos on lähes sama kuin a-kohdan nopeus.
 
 ### c)

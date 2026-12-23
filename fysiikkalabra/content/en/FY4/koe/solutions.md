@@ -447,7 +447,7 @@ The accuracy of the video is limited by the frame rate: a higher frame rate woul
 **Formula:** $a = \dfrac{\Delta v}{\Delta t}$
 **Conversions:** $9.0\,\text{ms} = 0.0090\,\text{s}$
 **Substitution:** $a = \dfrac{5.42\,\tfrac{\text{m}}{\text{s}}}{0.0090\,\text{s}} \approx 600\,\tfrac{\text{m}}{\text{s}^2}$
-**Answer:** The stopping takes $9.0\,\text{ms}$, and the average acceleration is about $600\,\text{m/s}^2$, that is, about $61$ times $g$. The peak value $950\,\text{m/s}^2$ is greater because the acceleration is not constant: at the start of the impact the foam has only begun to compress, and at the end the speed is already small, so the acceleration is small at these moments. The average must therefore be smaller than the peak value.
+**Answer:** The stopping takes $9.0\,\text{ms}$, and the average acceleration is about $600\,\text{m/s}^2$, that is, about $61$ times $g$. The peak value $950\,\text{m/s}^2$ is greater because the acceleration is not constant: as the graph shows, the force of the foam, and so the acceleration, is small at the start and the end of the impact. The average must therefore be smaller than the peak value.
 **Reasonableness:** The area under the graph is the change in speed. The area under the arc is about $0.64$ times the area of the rectangle around it: $0.64 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} \cdot 0.0090\,\text{s} \approx 5.5\,\text{m/s}$, almost the same as the speed of part a.
 
 ### c)
