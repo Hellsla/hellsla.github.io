@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0dc7d22c591c955e
+CONTENT-HASH: 0d7cff64468e3cb2
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- theory-1280-3, stage-selita-390-4: layout around the summary intact, graph legible.
-- The summary stays collapsed in these captures: the changed bullet ($Q_\text{v} < Q_\text{j}$, $Q_\text{v} \ge c_\text{j} m_\text{j} \Delta T_\text{j}$, "Jos lisäksi") is judged from the diff; the two conditions are inline maths and read clearly. My earlier polish point is resolved.
+- Delta: open-tarkista-1280-1, theory-1280-3, stage-selita-390-4, fig-2-390, fig-3-390, sim-390, sim-t100-1280.
+- Uusi tehtävänanto, kuvat, simulaatio ja Sekoita-painike ehjät.
+- Siirto-tehtävän ratkaisu ja Tiivistelmän kohta eivät näy avattuina; arvioitu diffistä. aria-label luettu diffistä.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

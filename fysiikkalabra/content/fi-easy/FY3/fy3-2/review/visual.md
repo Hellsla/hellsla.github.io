@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3c9ec2c226ba01f6
+CONTENT-HASH: acc92e335497580a
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry (stage-ennusta-390-1, stage-tutki-390-2) — core Koe 2 tests Ennuste 2, which sits under "Lisää ennusteita" — consider moving Ennuste 2 to the core path (for pedagogy).
 
 ## Checked
-- Delta: top-390, intro-1280 (new Miksi question: two short, clear sentences, suitable for Selkeä suomi; no clipping, hero intact), stage-ennusta-390-1 (Ennuste 1 now outside the fold), stage-tutki-390-2 (Koe 2 marked Ydintehtävä, layout intact).
+- Delta: sim-390, sim-t100-1280, open-tarkista-1280-1 ja -2.
+- Vedä-painike ja liike näkyvät oikein.
+- Muutettu 590 J -palaute ei näy missään kuvassa; arvioitu diffistä (sama palautekomponentti).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

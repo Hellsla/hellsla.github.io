@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: db7d784a8208138f
+CONTENT-HASH: e6b4f91d6a0485d5
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: figures and sim-390 (contact grid), open-tarkista-1280 (exit ticket 2, graph solution), theory-1280, stage-sovella, stage-exercises-390, fig-row-1280; diff read in source. Answered choice feedback in the changed tasks is not shown in the captures: judged from source.
+- Delta: fy3-1-sim-390, lab-1280, exp-exp-2-390-1, contact-1: the removed note and "(sama kaikkialla)" leave the readout and layout intact; the selector shows its names.
+- The changed "prior" line does not show in the captures: judged from source.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

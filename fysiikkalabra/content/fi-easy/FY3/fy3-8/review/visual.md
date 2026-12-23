@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ffed5da2cea05f8b
+CONTENT-HASH: c25c95fcdd72dadb
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json howto, model, feedback — sama suure on sekä "keskimääräinen etäisyys" että "keskietäisyys". Selitä kerran: "Punainen katkoviiva on keskietäisyys eli hiukkasten keskimääräinen etäisyys."
-- [Minor] inquiry.json howto ja palaute — "hila" ja "hiukkashila" ovat selittämättömiä uusia sanoja. Kirjoita "Mikromallin ja sauvan katkoviiva on …" ja "Simulaation mikromalli piirtää värähtelyn symmetrisenä."
-- [Minor] inquiry.json howto — "potentiaalienergia" ja "sidos" tulevat ilman selitystä. Lisää esimerkiksi: "Sidos tarkoittaa voimia, jotka pitävät kaksi hiukkasta yhdessä."
+- [Minor] content/fi-easy/FY3/fy3-8/inquiry.json:316 — "Oikein. … Oikein $$…$$": toinen "Oikein" toistaa eikä muodosta virkettä — "Oikein lasketaan näin: $$…$$".
 
 ## Checked
-- Delta (potential energy graph added to the sim; howto, model, feedback, experiment intro). Captures: sim-390, sim-t100-390, stage-tutki-390-1, open-ennusta-1280-2.
-- Own extra captures at 390 px: canvas with aluminium at 120 °C, and the opened "Käyttöohje" text.
-- Finnish canvas labels are KaTeX; nothing is clipped or overlapping; the layout around the sim survived.
+- Delta: open-ennusta-1280-1 ja -2, stage-sovella-390-3.
+- Nimet Bea/Aino näkyvät oikein, 2x2-asettelu ehjä, muualla ei viittauksia vanhoihin nimiin (grep).
+- Etsi virhe -kortti ei näy avattuna; lyhennetty valinta arvioitu diffistä.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

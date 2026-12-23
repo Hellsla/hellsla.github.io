@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 72637fbfe635287a
+CONTENT-HASH: 02fa8c6b6b5583c5
 
 ## Blocking
 
 ## Polish
-- [Minor] exit-ticket.json question 2 — "$c_\text{vesi} = 4190$" stands without its unit and the parenthesis hangs after the question — write both values with units, before the question sentence.
 
 ## Checked
-- batch delta review: figures and sim-390 (contact grid), open-exit-1280, stage-sovella, stage-exercises-390-1; diff read in source. Answered choice feedback in the changed tasks is not shown in the captures: judged from source.
+- Delta (button handler only): fy3-6-sim-390, sim-t100-390 (Upota runs to equilibrium, graph complete), lab-1280-1. No clipping or overlap; no text or figure changed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
