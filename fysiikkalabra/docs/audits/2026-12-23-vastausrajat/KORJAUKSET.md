@@ -97,11 +97,11 @@ Jos S3 toteutetaan, siirretyt avaimet (fy5-1-L2-04, fy7-12-L3-04, fy8-3-L3-04, f
 
 Käytä kursseihin näitä paikkoja, älä `patch-fy*.diff`-tiedostoja. Paikat on tehty viimeistelyhaarojen kärkiin 23.12. klo 15 UTC.
 
-| Paikka | B 889 (29 kohtaa) | B 851, vielä puuttuva |
+| Paikka | B 889 (29 kohtaa) | B 851 |
 |---|---|---|
 | `paikka-jatko-fy5.diff` | 5 | – (on jo haarassa) |
 | `paikka-jatko-fy6.diff` | 2 | – (on jo haarassa) |
-| `paikka-jatko-fy7.diff` | 9 | 6: fy7-1-L2-02, L2-06, fy7-12-L2-01, L3-02, L3-04, fy7-14-L3-02 |
+| `paikka-jatko-fy7.diff` (tehty haaran `claude/fy7-jatko` kärkeen c0ddb9135) | 9 | – (on jo jatkohaarassa) |
 | `paikka-jatko-fy8.diff` | 13 | – (on jo haarassa) |
 
 Ajettu paikoille: `lint_lesson.py`, `check_latex.py`, `answers.py`, `answers_shown.py` ja `check_i18n.py`. Tehtäväsarjojen katselmoinnit vanhenevat.
