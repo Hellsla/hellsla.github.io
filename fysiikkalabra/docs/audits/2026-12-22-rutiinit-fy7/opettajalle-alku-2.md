@@ -1,6 +1,6 @@
 # FY7:n rutiinit, erä 2: seitsemän uutta pohjaa
 
-Hyväksytyn aiheluettelon 12 aihetta olivat valmiit, joten nämä aiheet ovat uusia: ne eivät toista FY7:n ensimmäistä erää eivätkä FY9:n pohjia. Kaikki seitsemän läpäisivät luonnontieteen, pedagogiikan ja visuaalisen katselmoinnin. Kuva on viidessä (71 %). Kaikki tekstit: [TEKSTIT-2.md](TEKSTIT-2.md).
+Hyväksytyn aiheluettelon 12 aihetta olivat valmiit, joten nämä aiheet ovat uusia: ne eivät toista FY7:n ensimmäistä erää eivätkä FY9:n pohjia. Kaikki seitsemän läpäisivät luonnontieteen, pedagogiikan ja visuaalisen katselmoinnin. Kuva on viidessä (71 %); Malusin laissa kuva on vain kahden polarisaattorin variantissa, joten sen esimerkkikortissa (13–19 alla) kuvaa ei näy. Kaikki tekstit: [TEKSTIT-2.md](TEKSTIT-2.md).
 
 ## Päätettävät (suositus perässä)
 
