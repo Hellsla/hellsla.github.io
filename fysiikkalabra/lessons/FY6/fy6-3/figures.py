@@ -99,9 +99,9 @@ def micro():
                 else: f.add(f'<circle cx="{cx}" cy="{cy}" r="15" fill="{WHITE}" fill-opacity="0.5"/>')
                 f.circle(cx, cy, 11, METAL_EDGE, INK, 1.5)
                 f.line(cx - 5, cy, cx + 5, cy, WHITE, 2); f.line(cx, cy - 5, cx, cy + 5, WHITE, 2)
-        # one electron's path: straight stretches between collisions, from right to left
-        pts = ([(x0 + 244, 112), (x0 + 170, 120), (x0 + 120, 106), (x0 + 40, 118)] if not hot else
-               [(x0 + 244, 112), (x0 + 214, 128), (x0 + 186, 104), (x0 + 152, 126), (x0 + 120, 102), (x0 + 88, 128), (x0 + 58, 106), (x0 + 30, 120)])
+        # one electron's path: straight stretches between collisions, each turn at an ion's ring, from right to left
+        pts = ([(x0 + 244, 112), (x0 + 176, 101), (x0 + 128, 126), (x0 + 40, 118)] if not hot else
+               [(x0 + 244, 112), (x0 + 224, 120), (x0 + 176, 107), (x0 + 128, 120), (x0 + 80, 107), (x0 + 40, 114)])
         f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts), stroke=COLD, w=2, extra='stroke-dasharray="5 4"')
         for a, b in pts[1:-1]:
             f.circle(a, b, 3, COLD)

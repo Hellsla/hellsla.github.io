@@ -170,14 +170,14 @@ IRONLIKE = "#9aa3ad"
 U2 = [0.0, 0.50, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0]
 IR2 = [0, 28, 55, 112, 166, 223, 277, 334]
 IL2 = [0, 76, 112, 165, 204, 241, 270, 300]
-I2D = 189                                                 # mA, the series current (answers.py)
+I2D = 190                                                 # mA, the series current (answers.py)
 
 
 def characteristics():
     f = Fig("fy6-k2-graph", 460, "Kuvaaja: jännite U voltteina virran I funktiona milliampeereina. Vastuksen mittauspisteet ovat "
             "sinisiä ympyröitä origon kautta kulkevalla suoralla, joka kulkee pisteen 300 mA ja 5,4 V kautta. Lampun mittauspisteet ovat "
             "oransseja ympyröitä origosta alkavalla, ylöspäin kaartuvalla käyrällä, joka päättyy pisteeseen 300 mA ja 6,0 V. "
-            "Käyrät leikkaavat noin 260 milliampeerin kohdalla. Pystysuora katkoviiva virran 189 mA kohdalla osoittaa sarjaankytkennän: "
+            "Käyrät leikkaavat noin 260 milliampeerin kohdalla. Pystysuora katkoviiva virran 190 mA kohdalla osoittaa sarjaankytkennän: "
             "vastuksen jännite 3,4 V ja lampun jännite 2,6 V, yhteensä 6,0 V.")
     ax = Axes(f, (90, 400), (470, 70), x=(0, 350), y=(0, 7), xticks=[50 * i for i in range(1, 8)], yticks=list(range(1, 8)),
               xlabel=r"I\ (\text{mA})", ylabel=r"U\ (\text{V})")
@@ -189,8 +189,8 @@ def characteristics():
     for u, i in zip(U2, IL2): ax.point(i, u, HEAT)
     f.tex(ax.X(345), ax.Y(6.8), r"\text{vastus}", "end", COLD)
     f.tex(ax.X(300) - 14, ax.Y(6.0), r"\text{lamppu}", "end", HEAT, bg=True)          # at the end of its curve
-    # the two readings at 189 mA, each at the height it is read and joined to its point by a thin leader: there is no
-    # room for a label between the 189 mA line and the 300 mA guide
+    # the two readings at 190 mA, each at the height it is read and joined to its point by a thin leader: there is no
+    # room for a label between the 190 mA line and the 300 mA guide
     for u, x_lab, anchor, tex, col in ((3.4, ax.X(0) + 12, "start", r"U_R \approx 3{,}4\,\text{V}", COLD),
                                        (2.6, ax.X(300) + 12, "start", r"U_\text{L} \approx 2{,}6\,\text{V}", HEAT)):
         x0, y0 = ax.X(I2D), ax.Y(u)
@@ -198,7 +198,7 @@ def characteristics():
         f.line(x0 + (6 if x_lab > x0 else -6), y0, x_end, y0, MUTED, 1)
         f.circle(x0, y0, 3, MUTED)
         f.tex(x_lab, y0, tex, anchor, col, bg=True)
-    f.tex(ax.X(I2D) + 8, ax.Y(0.45), r"189\,\text{mA}", "start", MUTED, bg=True)
+    f.tex(ax.X(I2D) + 8, ax.Y(0.45), r"190\,\text{mA}", "start", MUTED, bg=True)
     return f.svg()
 
 
