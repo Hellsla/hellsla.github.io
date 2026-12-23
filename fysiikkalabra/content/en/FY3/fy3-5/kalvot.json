@@ -342,18 +342,18 @@
    "id": "esim1",
    "title": "The air in the pump",
    "box": "Example",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
     {
-     "p": "A pump piston is pushed down: the surroundings do $150\\,\\text{J}$ of work on the air. Meanwhile $40\\,\\text{J}$ of heat flows from the air out through the cylinder walls.",
+     "p": "The piston of a pump is pushed down, and the surroundings do $150\\,\\text{J}$ of work on the air. At the same time, a quantity of heat of $40\\,\\text{J}$ is transferred from the air through the cylinder walls to the surroundings.",
      "f": false
     },
     {
-     "p": "**a)** How much does the air's internal energy change?",
+     "p": "**a)** By how much does the internal energy of the air change?",
      "f": false
     },
     {
-     "p": "**b)** Pumping is so slow that the internal energy stays the same. The work is still $150\\,\\text{J}$. What is $Q$?",
+     "p": "**b)** The pumping is done so slowly that the internal energy does not change. The work is still $150\\,\\text{J}$. What is $Q$?",
      "f": false
     }
    ],
@@ -412,14 +412,14 @@
    "id": "kooste",
    "title": "Take these with you",
    "box": "Summary",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
     {
      "list": [
-      "**Internal energy** $U$: the particles' kinetic energy plus their interaction energy.",
-      "**Heat:** energy transfer due to a temperature difference; the amount is $Q$.",
+      "**Internal energy** $U$: the sum of the kinetic energy of the particles and the energy of their interactions.",
+      "**Heat:** the transfer of energy due to a temperature difference; the amount transferred is the quantity of heat $Q$.",
       "$\\Delta U = Q + W$, signs according to the direction.",
-      "An isolated system conserves its total energy."
+      "In an isolated system, the total energy is conserved."
      ]
     },
     {

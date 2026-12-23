@@ -286,10 +286,10 @@
    "id": "esim",
    "title": "Where is absolute zero?",
    "box": "Example",
-   "cols": "",
+   "cols": "c64",
    "left": [
     {
-     "p": "Model data with scatter added: air pressure in a sealed flask at $10\\ldots 100\\,{}^\\circ\\text{C}$. Best-fit line points: $(0\\,{}^\\circ\\text{C};\\ 101.3\\,\\text{kPa})$ and $(100\\,{}^\\circ\\text{C};\\ 138.0\\,\\text{kPa})$.",
+     "p": "Example data (calculated from the model, scatter added): the pressure of the air in a sealed flask in the range $10\\ldots 100\\,{}^\\circ\\text{C}$. Points on the best-fit line: $(0\\,{}^\\circ\\text{C};\\ 101.3\\,\\text{kPa})$ and $(100\\,{}^\\circ\\text{C};\\ 138.0\\,\\text{kPa})$.",
      "f": false
     },
     {
@@ -297,17 +297,18 @@
      "f": false
     },
     {
-     "p": "**a)** Find the zero-pressure temperature $\\theta_0$.",
+     "p": "**a)** Determine the temperature at zero pressure $\\theta_0$.",
      "f": false
     },
     {
-     "p": "**b)** Estimate its uncertainty.",
+     "p": "**b)** Estimate the uncertainty of the result.",
      "f": false
     }
    ],
    "right": [
     {
      "fig": "kalvo/read",
+     "crop": "14 -4 642 524",
      "f": false
     }
    ],
