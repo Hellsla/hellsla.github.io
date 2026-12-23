@@ -165,9 +165,13 @@
      "feedback": "Magneettinen vetovoima ei ole syy, mutta kupari johtaa sähköä. Putoava magneetti muuttaa putken seinän läpi kulkevaa vuota, joten seinään indusoituu jännite ja pyörrevirtoja. Lenzin lain mukaan virtojen kenttä vastustaa vuon muutosta ja jarruttaa magneettia. Kertaa luvussa *Lenzin laki ja pyörrevirrat*."
     },
     {
-     "text": "Magneetti hidastuu, koska pyörrevirrat jarruttavat sitä.",
+     "text": "Magneetti putoaa paljon hitaammin kuin muoviputkessa, koska pyörrevirrat jarruttavat sitä.",
      "correct": true,
      "feedback": "Oikein. Muuttuva vuo indusoi seinään pyörrevirtoja, ja Lenzin lain mukaan niiden kenttä vastustaa muutosta eli jarruttaa magneettia. Seuraava aineisto kertoo, kuinka paljon."
+    },
+    {
+     "text": "Magneetti pysähtyy putkeen, koska pyörrevirrat kumoavat sen painon.",
+     "feedback": "Paikallaan olevan magneetin vuo seinässä ei muutu, joten pyörrevirtoja ei synny eikä mikään jarruta. Magneetti ei siis voi pysähtyä putkeen."
     }
    ]
   },

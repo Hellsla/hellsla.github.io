@@ -165,9 +165,13 @@
           "feedback": "Magnetic attraction is not the cause, but copper conducts electricity. The falling magnet changes the flux through the wall of the tube, so a voltage and eddy currents are induced in the wall. By Lenz's law the field of the currents opposes the change in flux and brakes the magnet. Review the chapter *Lenz's law and eddy currents*."
         },
         {
-          "text": "The magnet slows down because eddy currents brake it.",
+          "text": "The magnet falls much more slowly than in a plastic tube because eddy currents brake it.",
           "correct": true,
           "feedback": "Correct. The changing flux induces eddy currents in the wall, and by Lenz's law their field opposes the change, that is, brakes the magnet. The data that follow show how much."
+        },
+        {
+          "text": "The magnet stops in the tube because the eddy currents cancel its weight.",
+          "feedback": "The flux of a magnet at rest does not change in the wall, so no eddy currents are induced and nothing brakes it. The magnet therefore cannot stop in the tube."
         }
       ]
     },
