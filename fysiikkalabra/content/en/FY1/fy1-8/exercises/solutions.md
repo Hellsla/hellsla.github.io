@@ -130,7 +130,7 @@ The amount of water and the size of the sugar cube are controlled, that is, they
 **Principle:** A good research question is precise and can be answered by measuring. It names one variable that is changed and one quantity that is measured, and the experiment can be done with the equipment available.
 **Model answer:** A good question is “How does the length of the pendulum string affect the length of the period?” The length of the string can be changed, the period can be measured, and the other factors can be kept the same.
 
-The questions “What is a pendulum like?” and “Why does a pendulum swing at all?” are too vague or too broad for one experiment.
+The questions “What is a pendulum like and what parts is it made of?” and “Why does a pendulum swing back and forth at all?” are too vague or too broad for one experiment.
 
 The question “Is a pendulum nice?” does not concern a measurable quantity.
 

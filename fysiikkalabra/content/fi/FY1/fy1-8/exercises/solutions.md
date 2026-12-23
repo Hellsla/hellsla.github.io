@@ -126,7 +126,7 @@
 ## fy1-8-L1-07
 **Kysytty:** mikä esitetyistä kysymyksistä on hyvä tutkimuskysymys.
 **Periaate:** Hyvä tutkimuskysymys on täsmällinen ja siihen voi vastata mittaamalla. Siinä nimetään yksi muutettava suure ja yksi mitattava suure, ja koe on toteutettavissa käytettävissä olevilla välineillä.
-**Mallivastaus:** Hyvä kysymys on ”Miten heilurin langan pituus vaikuttaa heilahdusajan pituuteen?” Langan pituutta voi muuttaa, heilahdusajan voi mitata, ja muut tekijät voi pitää samoina. Kysymykset ”Millainen heiluri on?” ja ”Miksi heiluri ylipäätään heiluu?” ovat liian väljiä tai laajoja yhdelle kokeelle. Kysymys ”Onko heiluri kiva?” ei koske mitattavaa suuretta.
+**Mallivastaus:** Hyvä kysymys on ”Miten heilurin langan pituus vaikuttaa heilahdusajan pituuteen?” Langan pituutta voi muuttaa, heilahdusajan voi mitata, ja muut tekijät voi pitää samoina. Kysymykset ”Millainen heiluri on ja mistä osista se on tehty?” ja ”Miksi heiluri ylipäätään heiluu edestakaisin?” ovat liian väljiä tai laajoja yhdelle kokeelle. Kysymys ”Onko heiluri kiva?” ei koske mitattavaa suuretta.
 
 ## fy1-8-L1-08
 **Kysytty:** mikä lause kuuluu raportin tuloksiin eikä pohdintaan tai johtopäätökseen.
