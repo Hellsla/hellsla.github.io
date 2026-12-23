@@ -48,7 +48,7 @@
 
     {"type": "pohdi", "id": "kaanna", "title": "Kenttä pysyy vakiona. Syntyykö jännite, kun käämiä käännetään?", "cols": "c64",
      "left": [
-       {"p": "Käämi on voimakkaassa, muuttumattomassa kentässä. Se käännetään vähitellen kentän suuntaiseksi.", "f": false},
+       {"p": "Käämi on voimakkaassa, muuttumattomassa kentässä. Se käännetään vähitellen niin, että sen taso on kentän suuntainen.", "f": false},
        {"p": "**Kyllä.** Käämin läpi kulkeva **vuo muuttuu**, vaikka kenttä ei muutu."},
        {"p": "Paikallaan oleva käämi samassa kentässä ei saisi jännitettä."}
      ],
@@ -81,7 +81,7 @@
 
     {"type": "esimerkki", "id": "esim1", "pen": false, "title": "Heikkenevä sähkömagneetti", "box": "Esimerkki 1", "cols": "c64",
      "left": [
-       {"p": "Neliön muotoisessa käämissä on $80$ kierrosta, ja sen sivu on $6{,}0\\,\\text{cm}$. Kenttä on käämin akselin suuntainen.", "f": false},
+       {"p": "Neliön muotoisessa käämissä on $80$ kierrosta, ja sen sivu on $6{,}0\\,\\text{cm}$. Kenttä on homogeeninen ja käämin akselin suuntainen.", "f": false},
        {"p": "Magneettivuon tiheys pienenee tasaisesti arvosta $0{,}45\\,\\text{T}$ arvoon $0{,}15\\,\\text{T}$ ajassa $0{,}30\\,\\text{s}$.", "f": false},
        {"p": "**a)** Kuinka paljon yhden kierroksen vuo muuttuu?", "f": false},
        {"p": "**b)** Kuinka suuri induktiojännite käämiin syntyy?", "f": false}
@@ -109,14 +109,14 @@
        {"math": "|q|E = |q|vB \\;\\Rightarrow\\; E = vB", "f": "Es"},
        {"p": "Jännite on kentän ja pituuden tulo:"},
        {"math": "e = vBl", "main": true},
-       {"p": "Nopeus, tanko ja kenttä keskenään **kohtisuorassa**."}
+       {"p": "Kenttä homogeeninen; nopeus, tanko ja kenttä keskenään **kohtisuorassa**."}
      ],
      "right": [{"fig": "kalvo/rod", "f": false}],
      "notes": "Kysy ennen paljastusta, mihin suuntaan elektroniin kohdistuva voima osoittaa. Elektronin varaus on negatiivinen: voima on alaspäin, vaikka $\\overline{v} \\times \\overline{B}$ osoittaisi ylöspäin."},
 
     {"type": "esimerkki", "id": "esim2", "pen": false, "title": "Tanko kiskoilla", "box": "Esimerkki 2", "cols": "c64",
      "left": [
-       {"p": "Tanko liukuu kiskoilla vauhdilla $1{,}6\\,\\text{m/s}$. Kiskojen väli on $0{,}60\\,\\text{m}$, ja niiden tasoa vastaan kohtisuoran kentän magneettivuon tiheys on $0{,}35\\,\\text{T}$.", "f": false},
+       {"p": "Tanko liukuu kiskoilla vauhdilla $1{,}6\\,\\text{m/s}$. Kiskojen väli on $0{,}60\\,\\text{m}$, ja niiden tasoa vastaan kohtisuoran homogeenisen kentän magneettivuon tiheys on $0{,}35\\,\\text{T}$.", "f": false},
        {"p": "**a)** Kuinka suuri jännite tangon päiden välille syntyy?", "f": false},
        {"p": "**b)** Kuinka paljon silmukan läpi kulkeva vuo kasvaa ajassa $2{,}0\\,\\text{s}$?", "f": false}
      ],

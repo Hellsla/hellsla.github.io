@@ -145,7 +145,8 @@ def flux():
     f = Fig("k75-flux", 600, "Kolme silmukan asentoa vaakasuorassa kentässä: kohtisuorassa vuo on B kertaa A, vinossa pienempi ja kentän suuntaisena nolla.", width=580, size=40)
     for k, (tilt, label) in enumerate(((0, r"\Phi = BA"), (55, r"\Phi < BA"), (90, r"\Phi = 0"))):
         cy = 100 + 200 * k
-        ys = [cy - 75 + 30 * j for j in range(6)]
+        # in the parallel case no line runs through the loop's outline
+        ys = [cy + d for d in ((-75, -50, -30, 30, 50, 75) if tilt == 90 else (-75, -45, -15, 15, 45, 75))]
         for y in ys:
             f.line(20, y, 270, y, FIELD, 3.5)
             f.path(f"M284,{y} l-22,-9 v18 Z", FIELD)
@@ -172,11 +173,11 @@ def turn():
 
 
 def law():
-    f = Fig("k75-law", 540, "Käämi, jossa on N kierrosta, magneettikentässä, joka on käämin akselin suuntainen. Käämin päät on kytketty jännitemittariin, joka näyttää jännitteen e.", width=520, size=40)
+    f = Fig("k75-law", 540, "Käämi, jossa on N kierrosta, magneettikentässä, joka on käämin akselin suuntainen. Magneettivuon tiheys kasvaa, ja käämin päihin kytketty jännitemittari näyttää jännitteen e.", width=520, size=40)
     for y in (300, 370, 440):
         f.line(30, y, 470, y, FIELD, 3.5)
         f.path(f"M494,{y} l-24,-10 v20 Z", FIELD)
-    f.tex(490, 262, r"\overline{B}", "end", FIELD, 46)
+    f.tex(360, 335, r"\overline{B}\ \text{kasvaa}", "start", FIELD, 38, 160)
     leads(f, 160, 340, 275, 250, 100)
     meter(f, 250, 100, 78, 36)
     coil(f, 160, 340, 370, 95, 8, 8)
@@ -226,12 +227,12 @@ def _ex1(solved):
     f.path("M205,257 C205,310 220,330 232,352", stroke=INK, w=3)
     f.path("M315,257 C315,310 300,330 288,352", stroke=INK, w=3)
     if solved:
-        meter(f, 260, 390, 46, 36)
+        meter(f, 260, 390, 46, -36)    # the field weakens: the other way from a field that grows
     else:
         f.circle(260, 390, 46, WHITE, INK, 3.5); f.tex(260, 390, r"\text{V}", "middle", INK, 40)
     f.tex(260, 470, r"0{,}45\,\text{T} \to 0{,}15\,\text{T}", "middle", INK, 40, 420)
     if solved:
-        f.tex(330, 390, r"e \approx 0{,}29\,\text{V}", "start", INK, 36, 180)
+        f.tex(330, 390, r"|e| \approx 0{,}29\,\text{V}", "start", INK, 32, 205)
     else:
         f.tex(330, 390, "e = ?", "start", INK, 40, 130)
     f.tex(260, 24, r"a = 6{,}0\,\text{cm}", "middle", INK, 40, 300)
@@ -300,26 +301,43 @@ def ex2s(): return _ex2(True)
 
 
 def dynamo():
-    f = Fig("k75-dynamo", 560, "Periaatekuva napadynamosta: rengasmagneetti, jossa N- ja S-navat vuorottelevat, pyörii navan mukana kiinteän käämin ympäri. Käämin päät on kytketty lamppuun.", width=600, size=38)
-    cx, cy = 250, 280
-    f.path(f"M{cx + 74},{cy + 74} L{cx + 170},{cy + 170} C440,500 470,512 508,508", stroke=INK, w=4)
+    f = Fig("k75-dynamo", 570, "Periaatekuva napadynamosta: rengasmagneetti, jossa N- ja S-navat vuorottelevat, pyörii navan mukana. Keskellä on kiinteät käämit säteittäisten rautasydänten ympärillä, jokaisen käämin akseli kohti magneettinapaa. Käämeiltä lähtee kaksi johdinta lamppuun.", width=600, size=38)
+    cx, cy = 250, 270
+    pt = lambda r, a: f"{n(cx + r * math.cos(a))},{n(cy - r * math.sin(a))}"
     for k in range(8):
         a0, a1 = math.radians(45 * k), math.radians(45 * (k + 1))
-        pt = lambda r, a: f"{n(cx + r * math.cos(a))},{n(cy - r * math.sin(a))}"
-        f.path(f"M{pt(210, a0)} A210,210 0 0 0 {pt(210, a1)} L{pt(140, a1)} A140,140 0 0 1 {pt(140, a0)} Z", NPOLE if k % 2 == 0 else SPOLE, INK, 3)
+        f.path(f"M{pt(210, a0)} A210,210 0 0 0 {pt(210, a1)} L{pt(146, a1)} A146,146 0 0 1 {pt(146, a0)} Z", NPOLE if k % 2 == 0 else SPOLE, INK, 3)
         am = (a0 + a1) / 2
-        f.tex(cx + 175 * math.cos(am), cy - 175 * math.sin(am), r"\text{N}" if k % 2 == 0 else r"\text{S}", "middle", INK, 36)
-    f.circle(cx, cy, 104, WHITE, COPPER, 16)
-    f.circle(cx, cy, 24, IRON, INK, 3)
-    f.tex(cx, cy + 56, r"\text{käämi}", "middle", INK, 34, 130)
-    r = 238
+        f.tex(cx + 178 * math.cos(am), cy - 178 * math.sin(am), r"\text{N}" if k % 2 == 0 else r"\text{S}", "middle", INK, 36)
+    # the fixed iron cores, one towards each pole, with a coil round each
+    for k in range(8):
+        deg = 22.5 + 45 * k
+        f.add(f'<g transform="rotate({-deg} {cx} {cy})">')
+        f.rect(cx + 20, cy - 11, 112, 22, IRON, INK, 2.5, 2)
+        f.rect(cx + 124, cy - 21, 12, 42, IRON, INK, 2.5, 3)
+        for j in range(5):
+            x = cx + 62 + 12 * j
+            f.line(x - 3, cy - 20, x + 3, cy + 20, COPPER, 7, cap="round")
+        f.add("</g>")
+    f.circle(cx, cy, 34, IRON, INK, 3)
+    # two leads from two coils to the lamp, in front of the ring, between the letters
+    leads_ = []
+    for coil_deg, lead_deg, end in ((-22.5, -41.5, "C420,490 450,480 510,490"), (-67.5, -48.5, "C380,500 420,535 510,522")):
+        leads_.append(f"M{pt(100, math.radians(coil_deg))} L{pt(146, math.radians(lead_deg))} L{pt(214, math.radians(lead_deg))} {end}")
+    for d in leads_:
+        f.path(d, stroke=WHITE, w=9)
+    for d in leads_:
+        f.path(d, stroke=INK, w=4)
+    r = 236
     a0, a1 = math.radians(60), math.radians(120)
     f.path(f"M{n(cx + r * math.cos(a0))},{n(cy - r * math.sin(a0))} A{r},{r} 0 0 0 {n(cx + r * math.cos(a1))},{n(cy - r * math.sin(a1))}", stroke=VEL, w=9)
     px, py = cx + r * math.cos(a1), cy - r * math.sin(a1)
     ux, uy = -math.sin(a1), -math.cos(a1)
     f.path(f"M{n(px + 30 * ux)},{n(py + 30 * uy)} L{n(px - 16 * uy)},{n(py + 16 * ux)} L{n(px + 16 * uy)},{n(py - 16 * ux)} Z", VEL)
-    f.circle(540, 500, 34, "#ffd43b", INK, 3)
-    f.tex(540, 440, r"\text{lamppu}", "middle", INK, 34, 130)
+    f.circle(540, 504, 34, "#ffd43b", INK, 3)
+    f.tex(540, 444, r"\text{lamppu}", "middle", INK, 34, 130)
+    f.tex(20, 540, r"\text{käämit}", "start", INK, 36, 130)
+    f.line(82, 518, cx - 88 * math.cos(math.radians(67.5)) - 10, cy + 88 * math.sin(math.radians(67.5)) + 8, MUTED, 3)
     return f.svg()
 
 
