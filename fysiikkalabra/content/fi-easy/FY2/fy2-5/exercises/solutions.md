@@ -135,7 +135,7 @@ $$. Hyötysuhteella $35\,\%$ saadaan $35\,\%$ siitä eli $35\,\text{MW}$. Se on 
 ## fy2-5-L1-06
 **Kysytty:** mitä bensiinin lämpöarvo $H = 43\,\tfrac{\text{MJ}}{\text{kg}}$ kertoo
 **Periaate:** Lämpöarvo kertoo, kuinka paljon energiaa vapautuu, kun polttoainetta palaa yksi massayksikkö. Siksi sen yksikkö $\text{MJ/kg}$ on energia jaettuna massalla. Lämpöarvo ei ole lämpötila. Energiaa ei myöskään synny tyhjästä: kemiallinen energia muuttuu lämmöksi ja valoksi.
-**Mallivastaus:** Yhdestä kilogrammasta bensiiniä vapautuu palaessa energiaa $43\,\text{MJ}$. Kahdesta kilogrammasta vapautuu kaksi kertaa niin paljon: $$
+**Mallivastaus:** Kilogrammasta bensiiniä vapautuu palaessa energiaa $43\,\text{MJ}$. Kahdesta kilogrammasta vapautuu kaksi kertaa niin paljon: $$
 \begin{aligned}
 E &= Hm \\
 &= 43\,\tfrac{\text{MJ}}{\text{kg}} \cdot 2{,}0\,\text{kg} \\

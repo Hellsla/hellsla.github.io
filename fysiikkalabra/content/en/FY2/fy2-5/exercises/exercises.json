@@ -50,7 +50,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "When one kilogram of petrol burns, an energy of $43\\,\\text{MJ}$ is released.",
+      "answer": "Burning one kilogram of petrol releases $43\\,\\text{MJ}$ of energy.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -67,7 +67,7 @@
           "feedback": "Energy is not created from nothing. The chemical energy of petrol is transformed into heat and light when it burns."
         },
         {
-          "text": "When one kilogram of petrol burns, an energy of $43\\,\\text{MJ}$ is released.",
+          "text": "Burning one kilogram of petrol releases $43\\,\\text{MJ}$ of energy.",
           "correct": true,
           "feedback": "Correct: the heat of combustion is the energy released per unit of mass, so $1.0\\,\\text{kg}$ of petrol releases $43\\,\\text{MJ}$ and $E = Hm$."
         }

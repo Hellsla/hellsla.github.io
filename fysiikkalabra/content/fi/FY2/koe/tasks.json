@@ -40,10 +40,10 @@
      "points": 2,
      "text": "Pyöräilijän polkupyörässä on dynamo, joka sytyttää lampun. Mikä energian muuntumisten ketju kuvaa tilannetta parhaiten?",
      "options": [
-      "sähköenergia → liike-energia → säteilyenergia",
+      "sähköenergia → liike-energia → kemiallinen energia → säteilyenergia",
       "ravinnon kemiallinen energia → liike-energia → sähköenergia → säteilyenergia",
-      "liike-energia → kemiallinen energia → säteilyenergia",
-      "säteilyenergia → sähköenergia → liike-energia"
+      "liike-energia → kemiallinen energia → sähköenergia → säteilyenergia",
+      "säteilyenergia → sähköenergia → liike-energia → kemiallinen energia"
      ],
      "correct": 1,
      "tag": "concept"
@@ -54,10 +54,10 @@
      "points": 2,
      "text": "Pallo pudotetaan lattialle, ja se pomppaa joka kerta matalammalle, kunnes jää lattialle. Mikä väite pitää paikkansa?",
      "options": [
-      "Energia muuttuu vähitellen pallon ja lattian lämpöenergiaksi ja ääneksi, eikä kokonaisenergia muutu.",
-      "Pallon energia häviää vähitellen.",
-      "Energia muuttuu pallon potentiaalienergiaksi, joka jää lattialle.",
-      "Energia säilyy vain, jos pallo pomppaa yhtä korkealle."
+      "Energia muuttuu lämpöenergiaksi ja ääneksi, eikä kokonaisenergia muutu.",
+      "Pallon energia häviää vähitellen, koska pallo lopulta pysähtyy lattialle.",
+      "Energia muuttuu pallon potentiaalienergiaksi, joka jää talteen lattialle.",
+      "Energia säilyy vain, jos pallo pomppaa joka kerta yhtä korkealle kuin ennen."
      ],
      "correct": 0,
      "tag": "concept"

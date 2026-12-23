@@ -40,10 +40,10 @@
      "points": 2,
      "text": "A cyclist's bicycle has a dynamo that lights a lamp. Which chain of energy transformations describes the situation best?",
      "options": [
-      "electrical energy → kinetic energy → radiant energy",
+      "electrical energy → kinetic energy → chemical energy → radiant energy",
       "chemical energy of food → kinetic energy → electrical energy → radiant energy",
-      "kinetic energy → chemical energy → radiant energy",
-      "radiant energy → electrical energy → kinetic energy"
+      "kinetic energy → chemical energy → electrical energy → radiant energy",
+      "radiant energy → electrical energy → kinetic energy → chemical energy"
      ],
      "correct": 1,
      "tag": "concept"
@@ -54,10 +54,10 @@
      "points": 2,
      "text": "A ball is dropped on the floor and it bounces lower each time until it comes to rest on the floor. Which statement is true?",
      "options": [
-      "The energy gradually becomes thermal energy of the ball and the floor, and sound, and the total energy does not change.",
-      "The energy of the ball gradually disappears.",
-      "The energy becomes potential energy of the ball, which stays on the floor.",
-      "Energy is conserved only if the ball bounces back to the same height."
+      "The energy becomes thermal energy and sound, and the total energy does not change.",
+      "The energy of the ball gradually disappears, because the ball finally comes to rest on the floor.",
+      "The energy becomes potential energy of the ball, which stays stored on the floor.",
+      "Energy is conserved only if the ball bounces back to the same height as before every time."
      ],
      "correct": 0,
      "tag": "concept"

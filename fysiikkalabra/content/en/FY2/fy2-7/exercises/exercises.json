@@ -401,20 +401,20 @@
       "reason_prompt": "Which reasoning produces your answer?",
       "reasons": [
         {
-          "text": "The power $0.5\\,\\text{kW}$ is multiplied directly by the number of seconds in a year, $3.2\\cdot10^{7}\\,\\text{s}$, and the result is read as joules.",
+          "text": "The power $0.5\\,\\text{kW}$ is multiplied by the seconds in a year, $3.2\\cdot10^{7}\\,\\text{s}$, and the product is directly in joules.",
           "feedback": "The unit is missed: the product is $1.6\\cdot10^{7}\\,\\text{kJ}$, because the power is in kilowatts. In joules the result is $1.6\\cdot10^{10}\\,\\text{J}$, a thousand times larger."
         },
         {
-          "text": "The power is $0.5\\,\\text{kW}$ and the time $8760\\,\\text{h}$, so $E = Pt$ gives kilowatt-hours. They are converted to joules with the factor $3.6\\cdot10^{6}\\,\\text{J/kWh}$.",
+          "text": "When the time is in hours, $E = Pt$ gives kilowatt-hours, and $1\\,\\text{kWh}$ is $3.6\\cdot10^{6}\\,\\text{J}$.",
           "feedback": "Correct: $E = Pt$ holds when the mean power is known, and $1\\,\\text{kWh}$ is the power $1\\,\\text{kW}$ for one hour, $3.6\\cdot10^{6}\\,\\text{J}$.",
           "correct": true
         },
         {
-          "text": "A household's power can be several kilowatts at a moment, so $5\\,\\text{kW}$ is a fair mean power.",
+          "text": "The momentary power can be several kilowatts, so $5\\,\\text{kW}$ is a fair mean power.",
           "feedback": "A peak power is not a mean power: most devices are off most of the time. The power $5\\,\\text{kW}$ would give $43\\,800\\,\\text{kWh}$ or $1.6\\cdot10^{11}\\,\\text{J}$ in a year, ten times as much."
         },
         {
-          "text": "A kilowatt-hour is $3600\\,\\text{J}$ because an hour has $3600\\,\\text{s}$, so $4380\\,\\text{kWh}$ is $4380\\cdot 3600\\,\\text{J}$.",
+          "text": "An hour has $3600\\,\\text{s}$, so $1\\,\\text{kWh}$ is $3600\\,\\text{J}$ and the factor is $3600\\,\\text{J/kWh}$.",
           "feedback": "The seconds of an hour give only a watt-hour: $1\\,\\text{Wh} = 3600\\,\\text{J}$. A kilowatt-hour is a thousand times more, $3.6\\cdot10^{6}\\,\\text{J}$. The product $4380\\cdot 3600\\,\\text{J} = 1.6\\cdot10^{7}\\,\\text{J}$ would be a thousandth of the right value."
         }
       ]
