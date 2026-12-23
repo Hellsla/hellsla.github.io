@@ -468,7 +468,7 @@
       "prompt": "Liiketunnistin mittaa etäisyyden jousen varassa värähtelevään punnukseen. Oletetaan, että Graphical Analysis Pron sinisovitus $y = A \\sin(Bt + C) + D$ antaa arvot $A = 0{,}052\\,\\text{m}$, $B = 7{,}85\\,\\tfrac{1}{\\text{s}}$, $C = 0{,}01$ ja $D = 0{,}430\\,\\text{m}$. Mitä kukin luku kertoo punnuksen liikkeestä? Mikä on värähtelyn jaksonaika ja taajuus?",
       "criteria": [
         "Sanon, että $A = 0{,}052\\,\\text{m}$ on amplitudi eli suurin poikkeama tasapainoasemasta, ja $D = 0{,}430\\,\\text{m}$ tasapainoaseman etäisyys tunnistimesta.",
-        "Lasken jaksonajan $T = \\tfrac{2\\pi}{B} = 0{,}800\\,\\text{s}$ ja taajuuden $f = \\tfrac{1}{T} = 1{,}25\\,\\text{Hz}$ yksiköineen.",
+        "Lasken jaksonajan $T = \\tfrac{2\\pi}{B} = 0{,}800\\,\\text{s}$ ja taajuuden $f = \\tfrac{1}{T} = 1{,}25\\,\\text{Hz}$ yksikköineen.",
         "Selitän, että $C \\approx 0$ tarkoittaa, että ajanotto alkoi, kun punnus ohitti tasapainoaseman positiiviseen suuntaan."
       ],
       "model": "Amplitudi $A = 0{,}052\\,\\text{m} = 5{,}2\\,\\text{cm}$ on punnuksen suurin poikkeama tasapainoasemasta. Vakio $D = 0{,}430\\,\\text{m}$ on etäisyys tunnistimesta tasapainoasemaan. Punnus liikkuu siis etäisyyksien $0{,}378\\,\\text{m}$ ja $0{,}482\\,\\text{m}$ välillä. Vakiosta $B = \\tfrac{2\\pi}{T}$ saadaan jaksonaika $T = \\tfrac{2\\pi}{7{,}85\\,\\tfrac{1}{\\text{s}}} = 0{,}800\\,\\text{s}$ ja taajuus $f = \\tfrac{1}{T} = 1{,}25\\,\\text{Hz}$. Vakio $C \\approx 0$ kertoo vaiheen. Hetkellä $t = 0$ punnus oli tasapainoasemassa ja liikkui positiiviseen suuntaan eli poispäin tunnistimesta, koska etäisyys alkoi kasvaa.",

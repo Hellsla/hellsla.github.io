@@ -287,7 +287,7 @@ Kysytään jousivakiota $k$ ja jousen potentiaalienergiaa $E_\text{p}$.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 &k = \frac{mg}{x} \\

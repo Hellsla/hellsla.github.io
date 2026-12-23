@@ -241,7 +241,7 @@ Ainoa vaakasuora voima on kitka, joten se osoittaa kohti keskipistettä. Renkaat
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 &F_\mu = m\frac{v^2}{r} \\

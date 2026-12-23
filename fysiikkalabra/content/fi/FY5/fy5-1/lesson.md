@@ -144,7 +144,7 @@ Kysytään voiman momenttia $M$ ja sitä, riittääkö se.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 M &= F d\sin\alpha \\

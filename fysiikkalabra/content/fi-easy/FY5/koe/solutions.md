@@ -200,7 +200,7 @@ Pultin voima on nolla vasta, kun hyppääjä on tuen takana etäisyydellä $x$ n
 - Kohdassa d painumaa ei muunneta metreiksi.
 
 ### Hyväksytään myös
-- Kohdassa b lasketaan ensin tukivoima momenttiehdolla takapään A suhteen. Sitten lasketaan pultin voima voimien tasapainosta. Tämä täyttää rastit *Kirjoitin momenttiehdon tuen B…* (b), *Ratkaisin momenttiehdosta tuntemattoman voiman…* (b), *Valitsin akselit ja positiivisen…* (b), *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- Kohdassa b lasketaan ensin tukivoima momenttiehdolla takapään A suhteen. Sitten lasketaan pultin voima voimien tasapainosta. Tämä täyttää rastit *Kirjoitin momenttiehdon tuen B…* (b), *Ratkaisin momenttiehdosta tuntemattoman voiman…* (b), *Valitsin akselit ja positiivisen…* (b), *Sijoitin lukuarvot yksikköineen ja laskin…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
 - Voimakuviossa hyppääjän voima on nimetty hyppääjän painon suuruiseksi voimaksi, kun nuoli lähtee laudan kärjestä. Tämä täyttää rastit *Piirsin jokaisen kappaleeseen vaikuttavan…* (a) ja *Aloitin jokaisen voimanuolen kappaleesta…* (a).
 
 ## fy5-k3
@@ -274,8 +274,8 @@ Alempana ilma on tiheämpää, jarrutus kasvaa ja rata madaltuu yhä nopeammin. 
 - Kohdassa d ajatellaan, että ilmanvastus pienentää ratanopeutta.
 
 ### Hyväksytään myös
-- Kohdassa a osuus lasketaan suoraan etäisyyksien suhteen neliönä $\left(\tfrac{R}{R + h}\right)^2$, ja osuudeksi kelpaa $85\,\%$ tai $86\,\%$. Tämä täyttää rastit *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn…* (a) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (a).
-- Kohdassa b nopeus lasketaan normaalikiihtyvyydestä $a_\text{n} = \tfrac{F}{m}$ ja yhtälöstä $a_\text{n} = \tfrac{v^2}{r}$. Tämä täyttää rastit *Kirjoitin, että gravitaatiovoima antaa…* (b), *Ratkaisin ratanopeuden kirjaimilla ennen…* (b) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (b).
+- Kohdassa a osuus lasketaan suoraan etäisyyksien suhteen neliönä $\left(\tfrac{R}{R + h}\right)^2$, ja osuudeksi kelpaa $85\,\%$ tai $86\,\%$. Tämä täyttää rastit *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn…* (a) ja *Sijoitin lukuarvot yksikköineen ja laskin…* (a).
+- Kohdassa b nopeus lasketaan normaalikiihtyvyydestä $a_\text{n} = \tfrac{F}{m}$ ja yhtälöstä $a_\text{n} = \tfrac{v^2}{r}$. Tämä täyttää rastit *Kirjoitin, että gravitaatiovoima antaa…* (b), *Ratkaisin ratanopeuden kirjaimilla ennen…* (b) ja *Sijoitin lukuarvot yksikköineen ja laskin…* (b).
 
 ## fy5-k4
 
@@ -615,8 +615,8 @@ Tulosta parantaisivat esimerkiksi nämä:
 - Kohdassa e kaiun puuttuminen selitetään sanalla ”pieni” ilman perustelua.
 
 ### Hyväksytään myös
-- Kuvaaja $(t, d)$, jonka kulmakerroin on $\tfrac{v}{2}$, tai kuvaaja $(2d, t)$, jonka kulmakerroin on $\tfrac{1}{v}$, kun nopeus lasketaan siitä oikein. Tämä täyttää rastit *Valitsin kuvaajan suureiksi ajan…* (b) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (c).
-- Kohdassa c silmämääräisesti sovitetusta suorasta saatu tulos $330$–$342\,\text{m/s}$. Tämä täyttää rastit *Luin kulmakertoimen tai muun…* (c) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (c).
+- Kuvaaja $(t, d)$, jonka kulmakerroin on $\tfrac{v}{2}$, tai kuvaaja $(2d, t)$, jonka kulmakerroin on $\tfrac{1}{v}$, kun nopeus lasketaan siitä oikein. Tämä täyttää rastit *Valitsin kuvaajan suureiksi ajan…* (b) ja *Sijoitin lukuarvot yksikköineen ja laskin…* (c).
+- Kohdassa c silmämääräisesti sovitetusta suorasta saatu tulos $330$–$342\,\text{m/s}$. Tämä täyttää rastit *Luin kulmakertoimen tai muun…* (c) ja *Sijoitin lukuarvot yksikköineen ja laskin…* (c).
 - Kohdassa d tasojen ero säännöllä $6\,\text{dB}$ jokaista matkan kaksinkertaistumista kohti, kun tulos on noin $13\,\text{dB}$. Tämä täyttää rastin *Laskin kaiun tason muutoksen…* (d).
 - Kohdassa e pelkkä lyhyiden aallonpituuksien perustelu: kapea, pyöreä pylväs heijastaa takaisin vain pienen osan äänestä ja hajottaa sen sivuille. Tämä täyttää rastit *Kirjoitin, että pitkät aallot…* (e) ja *Kirjoitin, että lyhyillä aallonpituuksilla…* (e).
 
@@ -698,6 +698,6 @@ Lisäksi suojainten todellinen vaimennus ja ihmisten kuulon herkkyys vaihtelevat
 - Desibeleistä vähennetään vaimennus kaksi kertaa, tai vertailuaikaa kaksinkertaistetaan väärään suuntaan.
 
 ### Hyväksytään myös
-- Vertailuaika laskettuna kaavalla $t_\text{v} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$. Tämä täyttää rastit *Määritin vertailuajan puolittamalla sen kuusi…* (b) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (b).
+- Vertailuaika laskettuna kaavalla $t_\text{v} = 8\,\text{h} \cdot 2^{(85\,\text{dB} - L)/(3\,\text{dB})}$. Tämä täyttää rastit *Määritin vertailuajan puolittamalla sen kuusi…* (b) ja *Sijoitin lukuarvot yksikköineen ja laskin…* (b).
 - Kohdassa c perustelu vertaamalla korvalle tulevaa tasoa neljän tunnin vertailutasoon $88\,\text{dB}$. Tämä täyttää rastit *Laskin, että tulppien kanssa…* (c) ja *Kirjoitin johtopäätöksen, joka vastaa…* (c).
 - Kohdassa e muu perusteltu suositus, kun se nojaa laskettuihin annoksiin ja nimeää vähintään kaksi mallin rajoitusta. Tämä täyttää rastit *Kirjoitin johtopäätöksen, joka vastaa…* (e), *Kirjoitin yhden mallin rajoituksen…* (e) ja *Kirjoitin toisen, erilaisen rajoituksen…* (e).

@@ -236,7 +236,7 @@ Kuun massa supistuu yhtälöstä, ja jäljelle jää $v^2 = \dfrac{\gamma M}{r}$
 - Jupiterin massa vetää kuin se olisi keskipisteeseen keskittynyt, mikä pätee pallosymmetriselle kappaleelle hyvin.
 
 ### Hyväksytään myös
-- a-kohdassa kuvaajan voi piirtää myös suureista $r^3$ ja $T^2$, koska mallista seuraa $T^2 = \dfrac{4\pi^2}{\gamma M}\,r^3$; silloin b-kohdassa $M = \dfrac{4\pi^2}{\gamma k}$. Pisteet kasautuvat silloin origon lähelle, joten kulmakerroin kannattaa lukea Kalliston pisteen läheltä. Täyttää rastit *Kirjoitin ehdon $\gamma\tfrac{Mm}{r^2} = m\tfrac{v^2}{r}$, johdin…* (a), *Sijoitin lukuarvot yksiköineen ja laskin…* (a), *Merkitsin kuvaajan kummallekin akselille…* (a), *Merkitsin jokaisen mittauksen omaksi…* (a) ja *Piirsin pisteisiin sopivan suoran…* (a).
+- a-kohdassa kuvaajan voi piirtää myös suureista $r^3$ ja $T^2$, koska mallista seuraa $T^2 = \dfrac{4\pi^2}{\gamma M}\,r^3$; silloin b-kohdassa $M = \dfrac{4\pi^2}{\gamma k}$. Pisteet kasautuvat silloin origon lähelle, joten kulmakerroin kannattaa lukea Kalliston pisteen läheltä. Täyttää rastit *Kirjoitin ehdon $\gamma\tfrac{Mm}{r^2} = m\tfrac{v^2}{r}$, johdin…* (a), *Sijoitin lukuarvot yksikköineen ja laskin…* (a), *Merkitsin kuvaajan kummallekin akselille…* (a), *Merkitsin jokaisen mittauksen omaksi…* (a) ja *Piirsin pisteisiin sopivan suoran…* (a).
 - b-kohdassa kulmakertoimet $1{,}22\text{–}1{,}32 \cdot 10^{17}\,\text{m}^3/\text{s}^2$ ja massat $1{,}8\text{–}2{,}0 \cdot 10^{27}\,\text{kg}$ hyväksytään. Myös laskimen tai taulukkolaskennan sovitus origon kautta hyväksytään. Täyttää rastit *Luin kulmakertoimen origon kautta…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
 - c-kohdan voi laskea myös pelkästä kiertoajasta ja Kepler-tyyppisestä vertailusta johonkin kuuhun, esimerkiksi $r = r_\text{Io}\,\left(\tfrac{T}{T_\text{Io}}\right)^{2/3}$, kunhan yhteys on perusteltu ympyräratamallista. Täyttää rastit *Kirjoitin, että luotaimen kiertoajan…* (c), *Kirjoitin lähtöyhtälön ja ratkaisin…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
 
@@ -447,7 +447,7 @@ Altistus on todennäköisesti pienempi kuin d-kohdan arvio, mutta vain mittaus k
 
 ### Hyväksytään myös
 - a-kohdassa jaksonajan voi lukea myös kahden tai kolmen jakson kestosta; vastaukset $240\text{–}260\,\text{Hz}$ hyväksytään. Täyttää rastit *Otin jaksonajaksi koko toistuvan…* (a) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (a).
-- c-kohdassa vastaukset $5\,\text{Hz}$ ja $5{,}2\,\text{Hz}$ hyväksytään. Muutoksen voi laskea myös suhteesta $\dfrac{\Delta f}{f} = \dfrac{\Delta v}{v}$. Täyttää rastit *Sijoitin lukuarvot yksiköineen ja laskin…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
+- c-kohdassa vastaukset $5\,\text{Hz}$ ja $5{,}2\,\text{Hz}$ hyväksytään. Muutoksen voi laskea myös suhteesta $\dfrac{\Delta f}{f} = \dfrac{\Delta v}{v}$. Täyttää rastit *Sijoitin lukuarvot yksikköineen ja laskin…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
 - d-kohdassa tason muutoksen voi laskea myös intensiteeteistä: $I_1 = 10^{-12}\,\tfrac{\text{W}}{\text{m}^2} \cdot 10^{8{,}8}$ ja $I_2 = 4I_1$. Täyttää rastit *Kirjoitin, että puolet pienempi etäisyys nelinkertaistaa intensiteetin…* (d), *Kirjoitin lähtöyhtälön ja ratkaisin…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).
 
 ### Yleisiä virheitä

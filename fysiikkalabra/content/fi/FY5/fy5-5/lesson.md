@@ -200,7 +200,7 @@ F = \gamma \frac{M m}{r^2}
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan arvot yksiköineen:
+**Sijoitus.** Sijoitetaan arvot yksikköineen:
 
 ```latex
 \begin{aligned}
