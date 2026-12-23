@@ -168,7 +168,7 @@ $$ litres, so about ten million litres is the right order of magnitude. The litr
 **Model answer:** The correct answer is $1000\,\text{kJ}$. The value $1000\,\text{J}$ is only $1\,\text{kJ}$, the value $1\,000\,000\,\text{kJ}$ is $1\,\text{GJ}$, and the value $1000\,\text{GJ}$ is a million times too large.
 **Reasonableness:** The megajoule is a larger unit than the kilojoule, so the same energy is a greater number in kilojoules. Check: $$
 \begin{aligned}
-&1000\,\text{kJ} \cdot 1000 \\
+&1000 \cdot 1000\,\text{J} \\
 &= 1\,000\,000\,\text{J}
 \end{aligned}
 $$.

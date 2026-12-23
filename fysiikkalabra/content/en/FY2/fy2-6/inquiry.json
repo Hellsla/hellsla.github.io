@@ -144,30 +144,30 @@
       "text": "The table shows an example week in January: the power of consumption, nuclear power and wind power as daily averages in gigawatts. The combined rated power of Finnish wind turbines was about $8\\,\\text{GW}$ at the end of 2024.\n\n| Day | Consumption $(\\text{GW})$ | Nuclear $(\\text{GW})$ | Wind $(\\text{GW})$ |\n|---|---|---|---|\n| Mon | $11.3$ | $4.3$ | $6.4$ |\n| Tue | $11.9$ | $4.3$ | $5.1$ |\n| Wed | $12.6$ | $4.3$ | $2.2$ |\n| Thu | $13.1$ | $4.3$ | $0.4$ |\n| Fri | $12.7$ | $4.3$ | $1.1$ |\n| Sat | $11.4$ | $4.3$ | $3.6$ |\n| Sun | $10.8$ | $4.3$ | $5.8$ |",
       "question": {
         "type": "numeric",
-        "prompt": "The rest of the consumption is produced in other ways: with hydropower, fuel-fired power plants and imported electricity. How much power had to be produced in these other ways on Thursday? Give the answer in gigawatts.",
-        "answer": 8.4,
+        "prompt": "The rest of the consumption is produced in other ways: with hydropower, fuel-fired power plants and imported electricity. How much power had to be produced in these other ways on Friday? Give the answer in gigawatts.",
+        "answer": 7.3,
         "unit": "GW",
         "tolerance": 0.02,
         "hints": [
           "Production must match consumption at every moment: the sum of the powers of all sources equals consumption.",
           "The power of the other sources is the part of consumption that nuclear and wind power do not cover.",
-          "$$\n\\begin{aligned}\nP_\\text{other} &= 13.1\\,\\text{GW} - 4.3\\,\\text{GW} \\\\\n&- 0.4\\,\\text{GW}\n\\end{aligned}\n$$."
+          "$$\n\\begin{aligned}\nP_\\text{other} &= 12.7\\,\\text{GW} - 4.3\\,\\text{GW} \\\\\n&- 1.1\\,\\text{GW}\n\\end{aligned}\n$$."
         ],
         "mistakes": [
           {
-            "value": 8.8,
-            "feedback": "You subtracted only nuclear power from consumption. Wind power also produced $0.4\\,\\text{GW}$ on Thursday."
+            "value": 8.4,
+            "feedback": "You subtracted only nuclear power from consumption. Wind power also produced $1.1\\,\\text{GW}$ on Friday."
           },
           {
-            "value": 12.7,
-            "feedback": "You subtracted only wind power from consumption. Nuclear power produced $4.3\\,\\text{GW}$ on Thursday."
+            "value": 11.6,
+            "feedback": "You subtracted only wind power from consumption. Nuclear power produced $4.3\\,\\text{GW}$ on Friday."
           },
           {
             "value": 0.6,
-            "feedback": "This is the figure for Monday, when the wind blew well. Calculate in the same way from the Thursday row."
+            "feedback": "This is the figure for Monday, when the wind blew well. Calculate in the same way from the Friday row."
           }
         ],
-        "solution": "**Given:** consumption on Thursday $P_\\text{cons} = 13.1\\,\\text{GW}$, power of nuclear power $P_\\text{n} = 4.3\\,\\text{GW}$ and power of wind power $P_\\text{wind} = 0.4\\,\\text{GW}$ (from the table)\n\n**Find:** the power $P_\\text{other}$ of the other ways of producing electricity in gigawatts\n\n**Principle:** Electricity cannot be stored in the grid, so production must match consumption at every moment: the sum of the powers of all sources is the power of consumption. The part that nuclear and wind power do not produce must be produced in other ways.\n\nIn the figure the height of a bar is the consumption, and the top part is what nuclear and wind power do not cover.\n\n<svg data-fig=\"fy2-6/week\"></svg>\n\n**Formula:** $P_\\text{cons} = P_\\text{n} + P_\\text{wind} + P_\\text{other}$, so $$\n\\begin{aligned}\nP_\\text{other} &= P_\\text{cons} \\\\\n&- P_\\text{n} - P_\\text{wind}\n\\end{aligned}\n$$\n\n**Conversions:** Not needed: all powers are in gigawatts.\n\n**Substitution:** $$\n\\begin{aligned}\nP_\\text{other} &= 13.1\\,\\text{GW} - 4.3\\,\\text{GW} \\\\\n&- 0.4\\,\\text{GW} \\\\\n&= 8.4\\,\\text{GW}\n\\end{aligned}\n$$\n\n**Answer:** $8.4\\,\\text{GW}$, to one decimal place like the powers in the table, because the difference is as precise as the numbers it is calculated from.\n\n**Reasonableness:** The result is smaller than consumption, as it should be. On Monday the same calculation gives only $$\n\\begin{aligned}\n&11.3\\,\\text{GW} - 4.3\\,\\text{GW} - 6.4\\,\\text{GW} \\\\\n&= 0.6\\,\\text{GW}\n\\end{aligned}\n$$, so the other power plants had to raise their power many times over on Thursday, because the wind died down."
+        "solution": "**Given:** consumption on Friday $P_\\text{cons} = 12.7\\,\\text{GW}$, power of nuclear power $P_\\text{n} = 4.3\\,\\text{GW}$ and power of wind power $P_\\text{wind} = 1.1\\,\\text{GW}$ (from the table)\n\n**Find:** the power $P_\\text{other}$ of the other ways of producing electricity in gigawatts\n\n**Principle:** Electricity cannot be stored in the grid, so production must match consumption at every moment: the sum of the powers of all sources is the power of consumption. The part that nuclear and wind power do not produce must be produced in other ways.\n\nIn the figure the height of a bar is the consumption, and the top part is what nuclear and wind power do not cover.\n\n<svg data-fig=\"fy2-6/week\"></svg>\n\n**Formula:** $P_\\text{cons} = P_\\text{n} + P_\\text{wind} + P_\\text{other}$, so $$\n\\begin{aligned}\nP_\\text{other} &= P_\\text{cons} \\\\\n&- P_\\text{n} - P_\\text{wind}\n\\end{aligned}\n$$\n\n**Conversions:** Not needed: all powers are in gigawatts.\n\n**Substitution:** $$\n\\begin{aligned}\nP_\\text{other} &= 12.7\\,\\text{GW} - 4.3\\,\\text{GW} \\\\\n&- 1.1\\,\\text{GW} \\\\\n&= 7.3\\,\\text{GW}\n\\end{aligned}\n$$\n\n**Answer:** $7.3\\,\\text{GW}$, to one decimal place like the powers in the table, because the difference is as precise as the numbers it is calculated from.\n\n**Reasonableness:** The result is smaller than consumption, as it should be. On Monday the same calculation gives only $$\n\\begin{aligned}\n&11.3\\,\\text{GW} - 4.3\\,\\text{GW} - 6.4\\,\\text{GW} \\\\\n&= 0.6\\,\\text{GW}\n\\end{aligned}\n$$, so the other power plants had to raise their power many times over on Friday, because the wind died down."
       }
     },
     {
@@ -371,7 +371,7 @@
           "feedback": "The result is correct in megawatt-hours. A gigawatt-hour is a thousand times a megawatt-hour: $8760\\,\\text{MWh} = 8.76 \\cdot 1000\\,\\text{MWh} = 8.76\\,\\text{GWh}$."
         }
       ],
-      "solution": "**Given:** average power $P = 1.0\\,\\text{MW}$, time $t = 8760\\,\\text{h}$\n\n**Find:** the annual energy $E$ in gigawatt-hours\n\n**Principle:** The average power is the power at which the plant would produce the same energy steadily, so $E = P t$.\n\n**Formula:** $E = P t$\n\n**Conversions:** $1.0\\,\\text{MW} = 1.0 \\cdot 1000\\,\\text{kW} = 1000\\,\\text{kW}$ and finally $1\\,\\text{GWh} = 10^{6}\\,\\text{kWh}$.\n\n**Substitution:** $E = 1000\\,\\text{kW} \\cdot 8760\\,\\text{h} = 8\\,760\\,000\\,\\text{kWh} = 8.76 \\cdot 10^{6}\\,\\text{kWh} = 8.76\\,\\text{GWh}$\n\n**Answer:** $8.8\\,\\text{GWh}$, two significant figures like the average power $1.0\\,\\text{MW}$.\n\n**Reasonableness:** Estimate: $1\\,\\text{MW} \\cdot 9000\\,\\text{h} = 9000\\,\\text{MWh} = 9 \\cdot 1000\\,\\text{MWh} = 9\\,\\text{GWh}$. The annual energy of a single power plant is gigawatt-hours, not terawatt-hours, which fits the size of one power plant."
+      "solution": "**Given:** average power $P = 1.0\\,\\text{MW}$, time $t = 8760\\,\\text{h}$\n\n**Find:** the annual energy $E$ in gigawatt-hours\n\n**Principle:** The average power is the power at which the plant would produce the same energy steadily, so $E = P t$.\n\n**Formula:** $E = P t$\n\n**Conversions:** $1.0\\,\\text{MW} = 1.0 \\cdot 1000\\,\\text{kW} = 1000\\,\\text{kW}$ and finally $1\\,\\text{GWh} = 10^{6}\\,\\text{kWh}$.\n\n**Substitution:** $E = 1000\\,\\text{kW} \\cdot 8760\\,\\text{h} = 8\\,760\\,000\\,\\text{kWh} = 8.76 \\cdot 10^{6}\\,\\text{kWh} = 8.76\\,\\text{GWh}$\n\n**Answer:** $8.8\\,\\text{GWh}$, two significant figures like the average power $1.0\\,\\text{MW}$.\n\n**Reasonableness:** Estimate: $1\\,\\text{MW} \\cdot 9000\\,\\text{h} = 9000\\,\\text{MWh} = 9 \\cdot 1000\\,\\text{MWh} = 9\\,\\text{GWh}$. The annual energy of a single wind turbine is measured in gigawatt-hours, not terawatt-hours, so the result fits the size of one turbine."
     },
     {
       "id": "tarkistus-3",

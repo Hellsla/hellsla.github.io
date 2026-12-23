@@ -164,7 +164,7 @@ $$ litraa, joten kymmenisen miljoonaa litraa on oikea suuruusluokka. Litrat jä�
 **Mallivastaus:** Oikea vastaus on $1000\,\text{kJ}$. Arvo $1000\,\text{J}$ on vain $1\,\text{kJ}$, arvo $1\,000\,000\,\text{kJ}$ on $1\,\text{GJ}$ ja arvo $1000\,\text{GJ}$ on miljoona kertaa liian suuri.
 **Järkevyys:** Megajoule on suurempi yksikkö kuin kilojoule, joten sama energia on kilojouleina suurempi luku. Tarkistus: $$
 \begin{aligned}
-&1000\,\text{kJ} \cdot 1000 \\
+&1000 \cdot 1000\,\text{J} \\
 &= 1\,000\,000\,\text{J}
 \end{aligned}
 $$.
