@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d74c6b2b0025538b
+CONTENT-HASH: 553c85c7d14c1bea
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-- {fi,en,fi-easy}-fy7-r-kiertoaika.png (360 px, all variants, solutions open); the three source JSONs' texts and alt texts. No clipping; no figure.
+- Delta: diff from 9169e7d3; {fi,en,fi-easy}-fy7-r-kiertoaika.png (360 px, solutions open).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 5

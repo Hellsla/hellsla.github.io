@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b3b674bd4aa1eee9
+CONTENT-HASH: a19a0c8c8017effc
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] figure fy7-5-flux: no surface normal, α or B is shown, so the angle in the question cannot be read from it; add a normal and α to the tilted loop.
+- [Minor] figure fy7-5-flux: no normal, α or B shown; add them to the tilted loop.
 
 ## Checked
-- {fi,en,fi-easy}-fy7-r-magneettivuo.png (360 px, all variants, solutions open); the three source JSONs' texts and alt texts.
+- Delta: diff from 9169e7d3; {fi,en,fi-easy}-fy7-r-magneettivuo.png (360 px, solutions open).
 
 ## Scores
 illustrations 3 · typography 4 · Finnish 4 · accessibility 4

@@ -1,14 +1,12 @@
-VERDICT: PASS
-CONTENT-HASH: 457e002eb4a8ef4f
+VERDICT: FAIL
+CONTENT-HASH: 946c36c82d25dfbe
 
 ## Blocking
-None.
+- **A**, nopeus and kentta, stage 5, fi/en/fi-easy (new in this delta): the denominator is now written $qB$ and $qv$, with $qB=\ldots$ and $qv=\ldots$ given as positive numbers. The given data and the formula stage use $|q|$. In the electron context $q<0$, so "$qB=1{,}602\cdot10^{-19}\,\text{C}\cdot B$" is false and contradicts stage 3. Write $|q|B$ and $|q|v$, in the fraction and in the "missä / where / Tässä" part.
 
 ## Polish
-- voima, Järkevyys (fi, en): "massa on vielä pienempi" compares a mass with a charge or force, which have different units. Better, as in fi-easy: the particle is very light, so its acceleration is large.
-- en kentta: "a force of … acts on it" should be "a magnetic force", as in fi.
+None new; the two notes of round 1 are optional.
 
 ## Checked
-- All 12 hand tests and all 57 packet rows (answers and every error value) recomputed with own formulas: 0 differences.
-- Ranges: v at most 2.99e7 m/s (0.1c), B 0.05–2 T, charges e and 2e; realistic. Three significant figures correct.
-- F = |q|vB sin α with α between velocity and field; error causes and feedback match their values. No figure.
+- Delta judged in three languages. Splitting the denominator keeps the value (magnitudes) and units right.
+- Neutral template unchanged, so the round 1 recomputation (12 tests, 57 rows, 0 differences) stands.

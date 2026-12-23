@@ -1,14 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: c2d188ad9d413476
+VERDICT: PASS
+CONTENT-HASH: 24ca547b043790cc
 
 ## Blocking
-- **A**, figure, both variants: fy7-14-reflections shows a film with air on both sides (soap film). The region below is as white as above, and the transmitted ray bends away from the normal, back to its original direction. In the task glass (n = 1.52) lies under the coating, so the ray must bend towards the normal. This matters: with air below only one reflection is inverted and 2nd = ½λ would be the constructive condition, the opposite of the solution. Use a figure with glass below the film (and name the glass in the alt), or remove `kuva` and `kuva_alt`.
+None.
 
 ## Polish
-- Stage 2 could give the reason for both inversions: the index grows at both surfaces (1.00 < n < 1.52).
-- paksuus-puoli feedback: "matkaero on 2nd" is the optical path difference; aallonpituus-ei-n already says so in fi and en.
+- Stage 2 could say why both reflections change phase: the index grows at both surfaces (1.00 < n < 1.52).
 
 ## Checked
-- All 12 hand tests and all 38 packet rows (answers and every error value) recomputed with own formulas: 0 differences.
-- n 1.20–1.45 < 1.52, so two inversions and d = λ/(4n) are right; wavelengths 401–699 nm, thickness 69–146 nm.
-- Error causes and feedback; three languages agree.
+- New figure viewed: air, coating, glass; both reflected rays leave parallel; the ray bends towards the normal at both surfaces. Angles measured from the picture (39.8°, 27.9°, 25.0°) give n about 1.37 and 1.52. d spans the coating.
+- Alts in three languages match the picture.
+- Phase change of half a wavelength at both surfaces, 2nd = ½λ: right.
+- Neutral template: only the picture path changed, so the round 1 recomputation (12 tests, 38 rows, 0 differences) stands.

@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 457e002eb4a8ef4f
+VERDICT: PASS
+CONTENT-HASH: 2b53859fb239332d
 
 ## Blocking
-- [Major] variants `nopeus` and `kentta`, all languages: the Substitution row is cut off at the right edge at 360 px ("sin 3…", "10^6 m/…"); the factor sin α and the closing units are hidden, with no cue to scroll. Fix: let the fraction fit (break or restructure it in the shared layout or template) and re-capture at 360 px.
+None.
 
 ## Polish
-- [Minor] variant `voima`: the substitution wraps between the mantissa and its power of ten ("6,05 · | 10^6"); keep the number whole.
+- [Minor] variants `nopeus`, `kentta`: substitution writes qB, qv while the formula has |q|; use |q|.
+- [Minor] variant `voima`: line breaks between mantissa and power of ten; keep the number whole.
 
 ## Checked
-- {fi,en,fi-easy}-fy7-r-hiukkasvoima.png (360 px, all variants, solutions open); the three source JSONs' texts and alt texts.
+- Delta: diff from 9169e7d3; {fi,en,fi-easy}-fy7-r-hiukkasvoima.png (360 px, solutions open). Round 1 clipping fixed.
 
 ## Scores
-illustrations 4 · typography 2 · Finnish 4 · accessibility 3
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

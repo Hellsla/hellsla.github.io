@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b3b674bd4aa1eee9
+CONTENT-HASH: a19a0c8c8017effc
 
 ## Blocking
 - none
 
 ## Polish
-- The figure shows three loop orientations but no normal or angle α, the usual confusion (normal vs plane). Add a normal and α to the tilted loop.
-- kulma "Järkevyys" (angle above 0°) checks little; say e.g. that cos α is between 0 and 1.
+- The figure shows no normal or angle α; add them to the tilted loop.
 
 ## Checked
-Checked: template texts (fi, fi-easy, en), value ranges, steps, error feedback, 360 px captures (fi, fi-easy).
+Delta: uniform field stated (fi, fi-easy, en diffs).

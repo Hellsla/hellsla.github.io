@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c2d188ad9d413476
+CONTENT-HASH: d010c002c29718f6
 
 ## Blocking
 - none
 
 ## Polish
-- "Valo kääntyy" / "is inverted" can read as a change of direction; write "valoaallon vaihe kääntyy" (fi-easy: explain it in one sentence).
-- aallonpituus-puoli feedback ("λ on kaksi kertaa 2nd") nearly states the rearranged formula; naming the condition would be enough.
-- The figure has no d, n or 1,52 labels.
+- aallonpituus-puoli feedback nearly states the rearranged formula.
+- The figure has no n labels.
 
 ## Checked
-Checked: template texts (fi, fi-easy, en), value ranges, steps, error feedback, 360 px captures (fi, fi-easy).
+Delta: new figure (air, coating, glass, d; fi capture), phase wording, alt text.
