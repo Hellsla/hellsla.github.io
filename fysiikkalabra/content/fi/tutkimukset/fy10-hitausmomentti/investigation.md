@@ -260,7 +260,7 @@ Arvioi lopuksi, kuinka hyvin koe tai demonstraatio havainnollistaa pyörimismä�
 
 - Pidä rengasta akselin kahvoista ja pyöritä sitä. Yritä kääntää akselin suuntaa, ja vertaa tuntumaa siihen, kun rengas ei pyöri.
 - Opettajan luvalla: istu pyörivällä jakkaralla jalat irti lattiasta ja pidä pyörivää rengasta akseli pystyssä. Käännä renkaan akseli toisin päin ja havainnoi jakkaraa.
-- Ripusta pyörivä rengas narusta toisesta akselin päästä akseli vaakasuorassa ja havainnoi, mitä akseli tekee.
+- Varmista ensin, että naru kestää renkaan painon. Ripusta pyörivä rengas narusta toisesta akselin päästä akseli vaakasuorassa ja havainnoi, mitä akseli tekee. Pidä kiinni akselin kahvasta, kunnes naru kannattaa renkaan.
 
 Mieti jokaisessa: mikä on systeemi, vaikuttaako siihen ulkoinen momentti ja minkä akselin suhteen, ja mikä pyörimismäärän osa säilyy?
 :::

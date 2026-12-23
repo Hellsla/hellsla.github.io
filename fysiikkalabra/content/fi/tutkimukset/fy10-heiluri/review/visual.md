@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c2660e7771ff31ab
+CONTENT-HASH: ee9961732fa08e3e
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] prerequisites: "Jousivärähtelijä ja heiluri" is listed twice; merge into one entry.
+- [Minor] (still open) prerequisites list "Jousivärähtelijä ja heiluri" twice.
 
 ## Checked (delta, 2026-12-23)
-- Phone and 1280 px page strips; page-390-13 (changed hint box) full size. New sentences read well, no clipping.
+- Fresh captures, equipment row and Valmistelu: page-390-3, 13, 14; page-1280-2, 9, 10. New wording reads clearly; no clipping.
