@@ -168,8 +168,7 @@ def car_fbd():
 
 
 def wrong_fbd():
-    svg = _side("kal54-wrongf", "Voimakuvio autosta takaa kaarteessa: paino G, tukivoima N, kitka kohti keskipistettä ja lisäksi erillinen "
-                "keskeisvoiman nuoli kohti keskipistettä.", 1000.0, 4.0, extra=True)
+    svg = _side("kal54-wrongf", "Voimakuvio autosta takaa kaarteessa: paino G alas, tukivoima N ylös sekä vasemmalle kaksi nuolta, F µ ja F keskeis.", 1000.0, 4.0, extra=True)
     return crop(svg, 80, 50, 450, 320)
 
 

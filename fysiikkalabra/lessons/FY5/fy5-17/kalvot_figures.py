@@ -192,11 +192,14 @@ def quake():
 
 def summary():
     f = Fig("kal-summary", 480, "Vertailu: ultraäänessä yksi aalto kulkee rajapintaan ja takaisin; maanjäristyksessä kaksi aaltoa kulkee saman matkan yhteen suuntaan.", size=38)
+    f.add('<g class="f" data-f="kaiku">')   # each half appears with its text
     f.tex(20, 34, r"\text{kaiku: edestakaisin}", "start", INK, 40, 500)
     probe(f, 20, 90, 80, 60)
     f.line(540, 70, 540, 200, INK, 7)
     f.arrow(112, 112, 528, 112, COLD, 6, 22)
     f.arrow(528, 160, 112, 160, COLD, 4, 20)
+    f.add("</g>")
+    f.add('<g class="f" data-f="jarist">')
     f.line(20, 235, 580, 235, RULE, 3)
     f.tex(20, 280, r"\text{järistys: kaksi aaltoa}", "start", INK, 40, 500)
     f.path(" ".join(("M" if k == 0 else "L") + f"{n(50 + (30 if k % 2 == 0 else 13) * math.sin(k * math.pi / 8))},{n(390 - (30 if k % 2 == 0 else 13) * math.cos(k * math.pi / 8))}" for k in range(16)) + " Z", HEAT, INK, 2)
@@ -206,6 +209,7 @@ def summary():
     f.arrow(468, 416, 498, 416, HEAT, 5, 22)
     f.tex(300, 340, r"\text{P}", "middle", INK, 42)
     f.tex(300, 452, r"\text{S}", "middle", HEAT, 42)
+    f.add("</g>")
     return f.svg()
 
 
