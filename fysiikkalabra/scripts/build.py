@@ -46,6 +46,7 @@ if SITE.name == "site.tmp":
     atexit.register(lambda: shutil.rmtree(SITE, ignore_errors=True))   # a failed build leaves nothing behind (already gone after the swap)
 else:
     SITE.mkdir(exist_ok=True)                         # preview/ is shared by agents building at the same time, so it is never wiped
+LEFT = {p: p.stat().st_mtime_ns for p in SITE.rglob("*.html")}   # pages of earlier builds: one this run does not write again may predate a page it builds
 TPL = ROOT / "templates"
 for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "qr-siirto.js", "edistyminen.js", "poista.js", "virhe.js", "haku.js"): shutil.copy(TPL / f, SITE / f)
 card_files = concept_cards.publish(SITE)   # site/kortit/<module>.json, read by Käsitetakomo (scripts/concept_cards.py)
@@ -2078,7 +2079,7 @@ for _page in SITE.rglob("*.html"):
     if 'class="prior-link"' in _new or 'class="prior-row"' in _new:   # check 12: a prior-knowledge link must lead to a built page
         _new, _w, _e = needs.fix_links(_new, _page.parent)
         for _m in _w: print(f"WARNING {_page.relative_to(SITE)}: {_m}")
-        if _e: sys.exit("\n".join(f"{_page.relative_to(SITE)}: {_m}" for _m in _e))
+        if _e and LEFT.get(_page) != _page.stat().st_mtime_ns: sys.exit("\n".join(f"{_page.relative_to(SITE)}: {_m}" for _m in _e))
     if tablefit.EN_ONLY in _new and "\u00ad" in _new:   # 71.5: a unit written in English never carries Finnish soft hyphens, in any site language
         sys.exit(f"{_page.relative_to(SITE)}: English-only unit content has soft hyphens (Finnish hyphenation of English words, scripts/tablefit.py finnish_page)")
     if _new != _old: _page.write_text(_new)
