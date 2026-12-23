@@ -130,7 +130,7 @@ def mug():
         f.path(f"M{cx + dx},180 q-26,-32 0,-68 q26,-32 0,-68", "none", HOT, 7)
     f.line(30, 520, 570, 520, INK, 5)
     f.block_arrow(430, 190, 560, 90, HEAT_LIGHT, shaft=30, head=70, headlen=46)
-    f.tex(520, 195, r"\text{lämpö}", "middle", INK, 40, 150)
+    f.tex(520, 195, r"\text{lämpö }", "middle", INK, 40, 150)
     return f.svg()
 
 

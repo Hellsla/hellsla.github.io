@@ -109,7 +109,7 @@
      "p": "**Weather-dependent** (wind, sun): the power varies with the weather."
     },
     {
-     "p": "**Adjustable** (hydro, fuel): the power can be regulated."
+     "p": "**Controllable** (hydro, fuel): the power can be adjusted."
     },
     {
      "p": "**Base load** (nuclear): the power is almost constant but can be lowered if needed."
@@ -283,7 +283,7 @@
    ],
    "right": [
     {
-     "p": "Each gap on the axis is **ten times** the previous one.",
+     "p": "Each step on the axis is **ten times** the one before.",
      "f": false
     },
     {

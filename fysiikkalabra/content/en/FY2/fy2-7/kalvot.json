@@ -22,7 +22,7 @@
   {
    "type": "pohdi",
    "id": "miksi",
-   "title": "Why do power lines carry hundreds of kilovolts?",
+   "title": "Why is the voltage in power lines hundreds of kilovolts?",
    "left": [
     {
      "p": "A wall socket gives $230\\,\\text{V}$, but the voltage in the lines crossing a field is much higher.",
@@ -62,7 +62,7 @@
    ],
    "right": [
     {
-     "fig": "fy2-7/grid",
+     "fig": "kalvo/grid",
      "f": false
     }
    ]
@@ -316,7 +316,7 @@
      "p": "The loss is $9.0\\,\\%$ of the energy sent."
     },
     {
-     "p": "How much energy arrives, and how much of it is lost?"
+     "p": "How much energy arrives, and how much is lost?"
     }
    ],
    "right": [

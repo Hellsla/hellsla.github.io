@@ -1,5 +1,7 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>")."""
+import importlib.util
 import math
+import pathlib
 from figlib import Fig, INK, MUTED, HOT, HEAT_LIGHT, COPPER, COLD
 
 GREEN = "#2b8a3e"
@@ -115,4 +117,24 @@ def leaks():
     return f.svg()
 
 
-FIGURES = {"pylons": pylons, "voltages": voltages, "heatnet": heatnet, "leaks": leaks, "heat": heat, "heat-end": heat_end, "block": block, "block-end": block_end}
+def grid():
+    """The chapter's grid figure; a longer word for "muuntaja" (English) is raised above the chimney and the pylon."""
+    spec = importlib.util.spec_from_file_location("fy27_page_figures", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+
+    class Moved(page.Fig):
+        raised = False
+
+        def tex(self, x, y, s, *a, **k):
+            if s == r"\text{muuntaja}" and k.get("size") == 20: x, y, self.raised = 135, 30, True
+            return super().tex(x, y, s, *a, **k)
+
+        def line(self, x1, y1, *a, **k):
+            if self.raised and (x1, y1) == (130, 118): y1 = 48      # its leader line reaches up to the raised word
+            return super().line(x1, y1, *a, **k)
+
+    page.Fig = Moved
+    return page.grid()
+
+
+FIGURES = {"grid": grid, "pylons": pylons, "voltages": voltages, "heatnet": heatnet, "leaks": leaks, "heat": heat, "heat-end": heat_end, "block": block, "block-end": block_end}
