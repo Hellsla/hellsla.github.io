@@ -1,10 +1,9 @@
-VERDICT: FAIL
-CONTENT-HASH: 713f8c60d6dd7e54
+VERDICT: PASS
+CONTENT-HASH: c9ad74b3e485cb2f
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → 2d2e4b29); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- [Major] exit-ticket.json (poistumislipun vastaus, kWh-tehtävä) — energia on edelleen $E = Pt$, vaikka teoria sanoo, että energialle käytetään kirjainta $W$, koska $E$ on lähdejännite; muu jakso korjattiin tässä deltassa, tämä jäi aiemmasta Major-löydöksestä — NYT `E &= Pt`, UUSI `W &= Pt` (fi, en ja fi-easy).
 
 ## Polish
 - [Minor] unit.md "Paristo ja akku": johdon jälkeen irrallinen toistettu kortti $I = \Delta Q/\Delta t$ ja "missä $Q$ on ...". Ilman korttia: "Akun kapasiteetti $Q$ ($\text{Ah}$ tai $\text{C}$) on varaus, jonka akku antaa: $Q = It$."
@@ -19,6 +18,7 @@ Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältö
 - En katsonut: teoria-390-02, -13…39, muita tehtavat-koosteita, muita 1280 px:n kaappauksia kuin contact-4.
 - Ei leikkautumista, vaakaylivuotoa eikä rikkinäistä KaTeXia nähdyssä.
 - Delta 2026-12-23: Diffin E → W -rivit (inquiry.json, s6 tasks.json ja solutions.md) ja lainausmerkit; renderöidyt kohdat 390 px (vedenkeitin, s6, poistumislippu), tunnistuskaavio 390 px; haku koko jakson jäljelle jääneistä energian E-merkinnöistä.
+- Korjaus bd04c4f4 → 2d2e4b29: poistumislipun vastaus ja s6 d:n pisteytyksen laskurivi ($W$) diffistä ja renderöityinä 390 px; aiempi Major korjattu, ei KaTeX-virheitä eikä vaakaylivuotoa.
 
 ## Scores
 illustrations 5 · typography 3 · Finnish 4 · accessibility 5

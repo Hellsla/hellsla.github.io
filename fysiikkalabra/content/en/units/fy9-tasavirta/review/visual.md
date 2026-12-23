@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: a4a59ba5bcdf183c
+VERDICT: PASS
+CONTENT-HASH: 72a4334770064faa
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → 2d2e4b29); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- [Major] exit-ticket.json (poistumislipun vastaus, kWh-tehtävä) — energia on edelleen $E = Pt$, vaikka teoria sanoo, että energialle käytetään kirjainta $W$, koska $E$ on lähdejännite; muu jakso korjattiin tässä deltassa, tämä jäi aiemmasta Major-löydöksestä — NYT `E &= Pt`, UUSI `W &= Pt` (fi, en ja fi-easy).
 
 ## Polish
 
 ## Checked
 - Diffi fi-lähdettä vasten (W, emf kolmen kaavion aria-labeleissa ja figures.json); tunnistuskaavio renderöity 390 px; poistumislippu lähteestä ja preview-sivun HTML:stä; vihjeiden W-kaavat renderöity 390 px.
+- Korjaus bd04c4f4 → 2d2e4b29: poistumislipun vastaus ja s6 d:n pisteytyksen laskurivi ($W$) diffistä ja renderöityinä 390 px; aiempi Major korjattu, ei KaTeX-virheitä eikä vaakaylivuotoa.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

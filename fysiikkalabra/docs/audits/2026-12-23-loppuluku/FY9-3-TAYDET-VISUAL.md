@@ -16,7 +16,8 @@ moderni fysiikka, harjoituskoe ja koe.
 | sähkökenttä | FAIL | kuvaaja s3 b: laput peittivät mittauspisteen, katkoviivan ja osan suorasta |
 | tasavirta | FAIL | energian tunnus E, vaikka teoria sanoo W |
 
-Kumpikin on korjattu tässä haarassa. Korjatut sivut pitää vielä katselmoida uudelleen; siihen asti niiden raportit ovat FAIL ja vanhentuneita.
+Taulukko kertoo tuloksen ennen korjauksia. Kumpikin on korjattu tässä haarassa, ja muutokset on katselmoitu deltoina kaikissa rooleissa ja kielissä
+(54 raporttia, kaikki PASS). Tasavirran kaksi viimeistä kohtaa (poistumislippu, s6 d:n pisteytys) löytyivät vasta deltakatselmoinnissa.
 Kuvat ennen ja jälkeen: `kuvat/fy9-sahkokentta-s3-ennen-jalkeen-360.png` ja `-1280.png`.
 
 ## Pienet huomiot, NYT ja UUSI
