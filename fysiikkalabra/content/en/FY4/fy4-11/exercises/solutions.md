@@ -67,14 +67,14 @@ The belt lengthens the time $\Delta t$ in which the change takes place, because 
 The belt does not slow the passenger before the collision and does not take part of their momentum: the passenger moves with the car until the car stops.
 
 ## fy4-11-L1-08
-**Given:** coefficient of friction $\mu = 0.75$, horizontal road, full grip; $g = 9.81\,\text{m/s}^2$
+**Given:** coefficient of static friction $\mu_0 = 0.75$, horizontal road, full grip; $g = 9.81\,\text{m/s}^2$
 **Find:** the deceleration of the car $a$ in $\text{m/s}^2$
-**Principle:** On a horizontal road the car does not accelerate vertically, so the normal force equals the weight, $N = mg$. In full braking the friction $F_\mu = \mu N$ is the only horizontal force, so by Newton's second law $\mu mg = ma$. The mass cancels.
-**Formula:** $\Sigma F = ma$, $F_\mu = \mu N$ and $N = mg$, so $\mu m g = m a$ and $a = \mu g$
+**Principle:** On a horizontal road the car does not accelerate vertically, so the normal force equals the weight, $N = mg$. In full braking the friction $F_{\mu 0} = \mu_0 N$ is the only horizontal force, so by Newton's second law $\mu_0 mg = ma$. The mass cancels.
+**Formula:** $\Sigma F = ma$, $F_{\mu 0} = \mu_0 N$ and $N = mg$, so $\mu_0 m g = m a$ and $a = \mu_0 g$
 **Conversions:** The quantities are in SI units, so no conversions are needed.
 **Substitution:** $a = 0.75 \cdot 9.81\,\text{m/s}^2 = 7.358\,\text{m/s}^2$
 **Answer:** $7.4\,\text{m/s}^2$, two significant figures like the coefficient of friction $0.75$.
-**Reasonableness:** The coefficient of friction is smaller than on dry asphalt ($0.92$), so the deceleration is smaller than the $9.0\,\text{m/s}^2$ of dry asphalt. It is, however, about $2.5$ times that on snow ($\mu = 0.30$ gives about $2.9\,\text{m/s}^2$), as is the ratio of the coefficients of friction, $0.75 : 0.30 = 2.5$.
+**Reasonableness:** The coefficient of friction is smaller than on dry asphalt ($0.92$), so the deceleration is smaller than the $9.0\,\text{m/s}^2$ of dry asphalt. It is, however, about $2.5$ times that on snow ($\mu_0 = 0.30$ gives about $2.9\,\text{m/s}^2$), as is the ratio of the coefficients of friction, $0.75 : 0.30 = 2.5$.
 
 ## fy4-11-L2-01
 **Given:** $v_0 = 90\,\text{km/h}$, reaction time $t_\text{r} = 1.5\,\text{s}$, deceleration $a = 7.5\,\text{m/s}^2$
@@ -87,10 +87,10 @@ The belt does not slow the passenger before the collision and does not take part
 **Reasonableness:** The reaction distance and the braking distance are of the same order of magnitude, about $40\,\text{m}$ each. The stopping distance is almost $80\,\text{m}$, as can be expected at motorway speed. A long reaction time adds as much distance as the whole braking.
 
 ## fy4-11-L2-02
-**Given:** $v_0 = 100\,\text{km/h}$, coefficient of friction $\mu = 0.30$, horizontal road; $g = 9.81\,\text{m/s}^2$
+**Given:** $v_0 = 100\,\text{km/h}$, coefficient of static friction $\mu_0 = 0.30$, horizontal road; $g = 9.81\,\text{m/s}^2$
 **Find:** the braking distance $s_\text{b}$ in $\text{m}$
-**Principle:** On a horizontal road friction is the only horizontal force and the normal force equals the weight, so full grip gives the deceleration $a = \mu g$. The deceleration is constant, so the braking distance is the area of the triangle on the $(t,v)$ graph.
-**Formula:** $\Sigma F = ma$, $F_\mu = \mu N$ and $N = mg$, so $\mu m g = m a$ and $a = \mu g$. In addition, $s_\text{b} = \tfrac{1}{2}\,v_0\,t_\text{b}$ and $t_\text{b} = \dfrac{v_0}{a}$, so $s_\text{b} = \dfrac{v_0^2}{2a} = \dfrac{v_0^2}{2\mu g}$
+**Principle:** On a horizontal road friction is the only horizontal force and the normal force equals the weight, so full grip gives the deceleration $a = \mu_0 g$. The deceleration is constant, so the braking distance is the area of the triangle on the $(t,v)$ graph.
+**Formula:** $\Sigma F = ma$, $F_{\mu 0} = \mu_0 N$ and $N = mg$, so $\mu_0 m g = m a$ and $a = \mu_0 g$. In addition, $s_\text{b} = \tfrac{1}{2}\,v_0\,t_\text{b}$ and $t_\text{b} = \dfrac{v_0}{a}$, so $s_\text{b} = \dfrac{v_0^2}{2a} = \dfrac{v_0^2}{2\mu_0 g}$
 **Conversions:** $100\,\text{km/h} = \dfrac{100 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 27.78\,\text{m/s}$
 **Substitution:** $s_\text{b} = \dfrac{(27.78\,\text{m/s})^2}{2 \cdot 0.30 \cdot 9.81\,\text{m/s}^2} = \dfrac{771.6\,\text{m}^2/\text{s}^2}{5.886\,\text{m/s}^2} = 131.1\,\text{m}$
 **Answer:** $130\,\text{m}$ (that is, $1.3 \cdot 10^2\,\text{m}$), two significant figures like the coefficient of friction $0.30$.
@@ -254,7 +254,7 @@ s_\text{stop} &= 22.22\,\text{m/s} \cdot 1.2\,\text{s} \\
 \end{aligned}
 ```
 **Answer:** a) $t_\text{r} \approx 1.2\,\text{s}$ and $a \approx 5.1\,\text{m/s}^2$. b) $66\,\text{km/h}$, two significant figures like the reaction time $1.2\,\text{s}$ and the deceleration. c) The stopping distance at $80\,\text{km/h}$ is about $75\,\text{m}$, which is clearly more than the visibility distance $55\,\text{m}$. The limit $80\,\text{km/h}$ is not suitable for a wet road on this stretch, because the car would not be able to stop before the obstacle: it would slow down only to a speed of about $51\,\text{km/h}$ before hitting the obstacle. For example, at $60\,\text{km/h}$ the stopping distance is about $47\,\text{m}$, so a temporary limit of $60\,\text{km/h}$ would be enough according to the data. The conclusion applies to a wet road and the reaction time of the example data.
-**Reasonableness:** The deceleration $5.1\,\text{m/s}^2$ corresponds to a coefficient of friction $\mu = \dfrac{5.1}{9.81} = 0.52$, which is plausible for wet asphalt and smaller than $0.92$ for dry asphalt. A reaction time of $1.2\,\text{s}$ is typical. Check: at $66\,\text{km/h} = 18.3\,\text{m/s}$ we get $18.3\,\text{m/s} \cdot 1.2\,\text{s} + \dfrac{(18.3\,\text{m/s})^2}{2 \cdot 5.1\,\text{m/s}^2} = 22.0\,\text{m} + 32.8\,\text{m} = 54.8\,\text{m} \approx 55\,\text{m}$. At $80\,\text{km/h}$ the speed at the obstacle would be $\sqrt{(22.22\,\text{m/s})^2 - 2 \cdot 5.1\,\text{m/s}^2 \cdot (55 - 26.7)\,\text{m}} = 14.3\,\text{m/s} \approx 51\,\text{km/h}$.
+**Reasonableness:** The deceleration $5.1\,\text{m/s}^2$ corresponds to a coefficient of static friction $\mu_0 = \dfrac{5.1}{9.81} = 0.52$, which is plausible for wet asphalt and smaller than $0.92$ for dry asphalt. A reaction time of $1.2\,\text{s}$ is typical. Check: at $66\,\text{km/h} = 18.3\,\text{m/s}$ we get $18.3\,\text{m/s} \cdot 1.2\,\text{s} + \dfrac{(18.3\,\text{m/s})^2}{2 \cdot 5.1\,\text{m/s}^2} = 22.0\,\text{m} + 32.8\,\text{m} = 54.8\,\text{m} \approx 55\,\text{m}$. At $80\,\text{km/h}$ the speed at the obstacle would be $\sqrt{(22.22\,\text{m/s})^2 - 2 \cdot 5.1\,\text{m/s}^2 \cdot (55 - 26.7)\,\text{m}} = 14.3\,\text{m/s} \approx 51\,\text{km/h}$.
 
 ## fy4-11-L3-05
 **Given:** $m = 80.0\,\text{kg}$, $v_0 = 15.0\,\text{m/s}$ ($54\,\text{km/h}$), speeds $15.0$; $13.4$; $10.1$; $5.6$; $2.2$; $0.7$ and $0.0\,\text{m/s}$ at the times $0$; $20$; $40$; $60$; $80$; $100$ and $120\,\text{ms}$
@@ -342,7 +342,7 @@ In part d the deceleration is explained with Newton's second law, because on a h
 The points $(40;\ 7)$, $(60;\ 15)$, $(80;\ 27)$ and $(100;\ 43)$ of the graph are not on one straight line. Through them runs a curve that bends upwards, a parabola that starts from the origin: the greater the speed, the more steeply the braking distance grows.
 **Formula:** The braking time follows from the definition of the deceleration $a = \dfrac{v_0}{t_\text{b}}$, so $t_\text{b} = \dfrac{v_0}{a}$. The braking distance is the area of the triangle $s_\text{b} = \tfrac{1}{2}\,v_0\,t_\text{b}$, so $s_\text{b} = \dfrac{v_0^2}{2a}$. The reaction distance is $s_\text{r} = v_0\,t_\text{r}$ and the stopping distance $s_\text{stop} = s_\text{r} + s_\text{b}$.
 
-If the car cannot stop, the distance $s = d - s_\text{r}$ is left for braking. Stopping from the speed $v$ would still need the distance $\dfrac{v^2}{2a}$, so $\dfrac{v_0^2}{2a} = s + \dfrac{v^2}{2a}$, that is, $v^2 = v_0^2 - 2as$. In part d Newton's second law $\Sigma F = ma$ gives $\mu mg = ma$, so $\mu = \dfrac{a}{g}$. The collision speed is $v = \sqrt{v_0^2 - 2a\,(d - v_0\,t_\text{r})}$
+If the car cannot stop, the distance $s = d - s_\text{r}$ is left for braking. Stopping from the speed $v$ would still need the distance $\dfrac{v^2}{2a}$, so $\dfrac{v_0^2}{2a} = s + \dfrac{v^2}{2a}$, that is, $v^2 = v_0^2 - 2as$. In part d Newton's second law $\Sigma F = ma$ gives $\mu_0 mg = ma$, so $\mu_0 = \dfrac{a}{g}$. The collision speed is $v = \sqrt{v_0^2 - 2a\,(d - v_0\,t_\text{r})}$
 **Conversions:** $40\,\text{km/h} = \dfrac{40 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 11.11\,\text{m/s}$. In the same way $60\,\text{km/h} \approx 16.67\,\text{m/s}$, $80\,\text{km/h} \approx 22.22\,\text{m/s}$ and $100\,\text{km/h} \approx 27.78\,\text{m/s}$. The calculations use the unrounded values. Finally $1\,\text{m/s} = 3.6\,\text{km/h}$.
 **Substitution:** b) At $40\,\text{km/h}$ the braking distance is
 ```latex
@@ -379,7 +379,7 @@ s_\text{b} &= \frac{(22.22\,\text{m/s})^2}{2 \cdot 1.5\,\text{m/s}^2} \\
 &= 164.6\,\text{m}
 \end{aligned}
 ```
-and the stopping distance $s_\text{stop} = 22.22\,\text{m} + 164.6\,\text{m} = 186.8\,\text{m}$. The coefficients of friction are $\mu = \dfrac{9\,\text{m/s}^2}{9.81\,\text{m/s}^2} = 0.92$ on the dry road and $\mu = \dfrac{1.5\,\text{m/s}^2}{9.81\,\text{m/s}^2} = 0.15$ on the icy road.
+and the stopping distance $s_\text{stop} = 22.22\,\text{m} + 164.6\,\text{m} = 186.8\,\text{m}$. The coefficients of friction are $\mu_0 = \dfrac{9\,\text{m/s}^2}{9.81\,\text{m/s}^2} = 0.92$ on the dry road and $\mu_0 = \dfrac{1.5\,\text{m/s}^2}{9.81\,\text{m/s}^2} = 0.15$ on the icy road.
 **Answer:** c) The collision speed is about $69\,\text{km/h}$ when the initial speed of the car is $100\,\text{km/h}$. The answer has two significant figures, because the calculator gives the distances to the nearest metre, that is, to two figures, and the distance $50\,\text{m}$ has two figures. The reaction time $1\,\text{s}$ and the deceleration $9\,\text{m/s}^2$ are agreed values of the model, so the result is indicative. At $80\,\text{km/h}$ the car of the model stops about $0.3\,\text{m}$ before the obstacle. The calculator shows $50\,\text{m}$ because of the rounding. The margin is much smaller than the uncertainty of the model, since the real reaction time and deceleration vary. In practice one therefore cannot count on stopping.
 
 In addition: a) The table and the shape of the graph are under Reading the graph.
@@ -388,7 +388,7 @@ b) The calculated braking distances are, when rounded, the same as the calculato
 
 d) The stopping distance is about $50\,\text{m}$ on the dry road and about $187\,\text{m}$ on the icy road, as in the calculator. The reaction distance is the same, but the braking distance is sixfold, because the deceleration is one sixth ($9 : 1.5 = 6$).
 
-In the vertical direction the weight and the normal force cancel each other. The only horizontal force is the friction between the tyres and the road, so $\mu mg = ma$ and $a = \mu g$. The mass cancels.
+In the vertical direction the weight and the normal force cancel each other. The only horizontal force is the friction between the tyres and the road, so $\mu_0 mg = ma$ and $a = \mu_0 g$. The mass cancels.
 
 On ice the coefficient of friction is about $0.15$ and on a dry road about $0.92$, so on ice the friction and the deceleration are much smaller.
 

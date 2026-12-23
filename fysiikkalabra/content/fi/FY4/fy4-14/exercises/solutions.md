@@ -93,7 +93,7 @@ G 0,05003
 F_v 0,03002 ylös työntö @ala
 a alas
 ```
-**Kaava:** $G - F_\text{v} = ma$, eli $mg - 0{,}600\,mg = ma$. Massa supistuu: $a = 0{,}400\,g$
+**Kaava:** $G - F_\text{v} = ma$, eli $mg - 0{,}600\,mg = ma$. Massa supistuu: $a = 0{,}400 \cdot g$
 **Muunnokset:** Massa supistuu pois, joten grammoja ei tarvitse muuntaa.
 **Sijoitus:** $a = 0{,}400\cdot 9{,}81\,\text{m/s}^2 = 3{,}924\,\text{m/s}^2$
 **Vastaus:** $3{,}92\,\text{m/s}^2$ alaspäin, kolme merkitsevää numeroa kuten prosenttiluvussa $60{,}0\,\%$.

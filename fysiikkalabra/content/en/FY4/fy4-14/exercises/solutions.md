@@ -101,7 +101,7 @@ G 0,05003
 F_v 0,03002 ylös työntö @ala
 a alas
 ```
-**Formula:** $G - F_\text{v} = ma$, that is $mg - 0.600\,mg = ma$. The mass cancels: $a = 0.400\,g$
+**Formula:** $G - F_\text{v} = ma$, that is $mg - 0.600\,mg = ma$. The mass cancels: $a = 0.400 \cdot g$
 **Conversions:** The mass cancels, so the grams need not be converted.
 **Substitution:** $a = 0.400\cdot 9.81\,\text{m/s}^2 = 3.924\,\text{m/s}^2$
 **Answer:** $3.92\,\text{m/s}^2$ downward, three significant figures like the percentage $60.0\,\%$.
