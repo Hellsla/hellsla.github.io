@@ -283,7 +283,7 @@ $$\begin{aligned} c &= \dfrac{200\,\text{W} \cdot 60\,\text{s}}{0{,}50\,\text{kg
 
 a) Ensimmäisestä minuutista saadaan $c \approx 4300\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$. Se on vain noin $2\,\%$ taulukkoarvoa suurempi.
 
-b) Teho on vakio, mutta lämpötilan nousu pienenee $5{,}6\,\text{K}$:sta $3{,}4\,\text{K}$:iin minuutissa. Lämmin vesi ja astia luovuttavat nimittäin ympäristöön yhä enemmän lämpöä. Alussa häviöt ovat pienet. Siksi $c$ kannattaa sovittaa kuvaajan alkuosaan, jossa vastuksen energia lämmittää lähes kokonaan vettä.
+b) Teho on vakio, mutta lämpötilan nousu pienenee $5{,}6\,\text{K}$:sta $3{,}4\,\text{K}$:iin minuutissa. Lämmin vesi ja astia luovuttavat nimittäin ympäristöön yhä enemmän lämpöä. Alussa häviöt ovat pienet. Siksi $c$ kannattaa määrittää kuvaajan alkuosasta, jossa vastuksen energia lämmittää lähes kokonaan vettä.
 
 **Järkevyys:** Häviöteho on noin $41\,\%$ vastuksen $200\,\text{W}$:n tehosta. Loppua kohti kaartuva käyrä sopii tähän. Lämpötilaero huoneeseen on välillä keskimäärin $60{,}2\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} \approx 40\,\text{K}$. Häviö on siis noin $81\,\text{W} : 40\,\text{K} \approx 2\,\text{W/K}$, mikä on tavallisen avoimen astian suuruusluokkaa. Alussa häviö on vain noin $2\,\tfrac{\text{W}}{\text{K}} \cdot 3\,\text{K} \approx 6\,\text{W}$ eli noin $3\,\%$ tehosta. Siksi a)-kohdan $c$ on vain muutaman prosentin liian suuri.
 
@@ -368,7 +368,7 @@ Toiseksi veden massa pienenee. $Q = cm\Delta T$ on suoraan verrannollinen massaa
 
 Astia vaikuttaa siihen, kuinka nopeasti energia siirtyy. Laakeassa astiassa veden pinta-ala on suuri. Kansi estää haihtumisen. Metalli johtaa lämpöä paremmin kuin muovi. Myös astia itse jäähtyy, ja sen lämpökapasiteetti on $C = cm$.
 
-Olosuhteista vaikuttavat pakastimen lämpötila, ilman liike ja astian alusta. Kuuma astia voi esimerkiksi sulattaa huurretta eli ohutta jäätä altaan. Silloin astia koskettaa kylmää hyllyä paremmin.
+Olosuhteista vaikuttavat pakastimen lämpötila, ilman liike ja astian alusta. Kuuma astia voi esimerkiksi sulattaa huurretta eli ohutta jäätä, joka on astian alla. Silloin astia koskettaa kylmää hyllyä paremmin.
 
 d) Otetaan kaksi samanlaista astiaa. Kumpaankin pannaan sama massa vettä samasta hanasta, esimerkiksi $0{,}20\,\text{kg}$. Toisen näytteen alkulämpötila on esimerkiksi $80\,{}^\circ\text{C}$ ja toisen $20\,{}^\circ\text{C}$.
 

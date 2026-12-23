@@ -122,7 +122,7 @@
 ## fy3-13-L1-06
 **Kysytty:** mitä lämpötila $0\,\text{K}$ eli absoluuttinen nollapiste tarkoittaa.
 **Periaate:** Lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta. Kelvinasteikko alkaa lämpötilasta, jota alempaa ei ole. Siinä hiukkasten energia on pienimmillään.
-**Mallivastaus:** Absoluuttinen nollapiste on alin mahdollinen lämpötila, $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Silloin hiukkasten keskimääräinen liike-energia on pienimmillään. Se ei ole veden jäätymispiste ($273{,}15\,\text{K}$). Hiukkaset eivät myöskään pysähdy. Kyse on pienimmästä mahdollisesta energiasta, ja tarkempi selitys kuuluu myöhempään kurssiin. Kaikki kaasut eivät myöskään muutu nesteiksi juuri siinä lämpötilassa. Lämpötila riippuu aineesta.
+**Mallivastaus:** Absoluuttinen nollapiste on alin mahdollinen lämpötila, $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Silloin hiukkasten keskimääräinen liike-energia on pienimmillään. Se ei ole veden jäätymispiste ($273{,}15\,\text{K}$). Hiukkaset eivät myöskään pysähdy. Kyse on pienimmästä mahdollisesta energiasta, ja tarkempi selitys kuuluu myöhempään kurssiin. Kaikki kaasut eivät myöskään muutu nesteiksi juuri siinä lämpötilassa. Lämpötila, jossa kaasu muuttuu nesteeksi, riippuu aineesta.
 
 ## fy3-13-L1-07
 **Annettu:** typen kiehumispiste $\theta = -195{,}8\,{}^\circ\text{C}$

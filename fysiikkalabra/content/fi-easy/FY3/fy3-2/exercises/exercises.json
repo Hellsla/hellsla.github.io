@@ -257,7 +257,7 @@
       "choices": [
         {
           "text": "Työ on $2\\,W_1$.",
-          "feedback": "Tässä oletetaan, että työ kasvaa samassa suhteessa kuin matka, aivan kuin voima olisi vakio. Nyt myös voima kaksinkertaistuu. Siksi työ on kuvaajan pinta-ala eikä pelkkä matkan kerrannainen."
+          "feedback": "Tämä vastaus olettaa, että työ kasvaa samassa suhteessa kuin matka, aivan kuin voima olisi vakio. Nyt myös voima kaksinkertaistuu. Siksi työ on kuvaajan pinta-ala eikä pelkkä matkan kerrannainen."
         },
         {
           "text": "Työ on $3\\,W_1$.",

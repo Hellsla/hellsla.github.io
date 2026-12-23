@@ -163,7 +163,7 @@
         "unit": "K",
         "tolerance": 0.02,
         "hints": [
-          "Kuinka paljon lähtevän tehon on vielä kasvettava rivin ”heti jälkeen” arvosta? Silloin ylimäärä on nolla.",
+          "Kuinka paljon lähtevän tehon on vielä kasvettava rivin ”heti jälkeen” arvosta, jotta ylimäärä on nolla?",
           "Lähtevä teho kasvaa $1{,}2\\,\\text{W/m}^2$ jokaista lämpenemisen kelviniä kohti. Ylimäärä on heti muutoksen jälkeen $3{,}6\\,\\text{W/m}^2$.",
           "Tarvittava lämpeneminen on $\\dfrac{3{,}6\\,\\text{W/m}^2}{1{,}2\\,\\text{W/(m}^2\\text{K)}}$."
         ],

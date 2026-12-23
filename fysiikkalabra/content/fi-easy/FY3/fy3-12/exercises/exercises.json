@@ -110,7 +110,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "Lämpöä siirtyy kokonaisuutena sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
+      "answer": "Kun molemmat suunnat lasketaan yhteen, lämpöä siirtyy sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -122,13 +122,13 @@
         {
           "text": "Lämpöä siirtyy seinän läpi yhtä paljon kumpaankin suuntaan, joten sisälämpötila pysyy ilman lämmitystäkin samana.",
           "figure": "fy3-12/pick-wall-equal",
-          "feedback": "Lämpötilaero saa energiaa siirtymään kokonaisuutena sisältä ulos. Jos lämmitystä ei ole, sisälämpötila laskee, kunnes ero on poistunut."
+          "feedback": "Kun molemmat suunnat lasketaan yhteen, lämpötilaero saa energiaa siirtymään sisältä ulos. Jos lämmitystä ei ole, sisälämpötila laskee, kunnes ero on poistunut."
         },
         {
-          "text": "Lämpöä siirtyy kokonaisuutena sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
+          "text": "Kun molemmat suunnat lasketaan yhteen, lämpöä siirtyy sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
           "figure": "fy3-12/pick-wall-net",
           "correct": true,
-          "feedback": "Oikein: energiaa siirtyy kokonaisuutena lämpimästä sisältä kylmään ulos. Lämpösäteilyä lähtee kyllä myös kylmästä ulkoa sisälle, mutta lämpimämmästä lähtee enemmän."
+          "feedback": "Oikein: kun molemmat suunnat lasketaan yhteen, energiaa siirtyy lämpimästä sisältä kylmään ulos. Lämpösäteilyä lähtee kyllä myös kylmästä ulkoa sisälle, mutta lämpimämmästä lähtee enemmän."
         },
         {
           "text": "Lämpöä siirtyy sisältä ulos vain, jos seinässä on aukko, koska umpinaisen seinän läpi ei johdu lämpöä.",

@@ -122,7 +122,7 @@ missä $G$ on paino (N), $m$ massa (kg), $g = 9{,}81\,\text{m/s}^2$ ja $h$ nosto
   <foreignObject x="372" y="235.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$W = m\,g\,h$</div></foreignObject>
 </svg>
 
-Teho on työ jaettuna työhön kuluneella ajalla. Liike on tasaista ja voima on liikkeen suuntainen. Silloin teho saadaan myös voiman ja nopeuden tulona, koska $s/t = v$:
+Teho on työ jaettuna työhön kuluneella ajalla. Jos liike on tasaista ja voima on liikkeen suuntainen, teho saadaan myös voiman ja nopeuden tulona, koska $s/t = v$:
 ```kaavat
 teho :: P = \frac{W}{t} = F v
 ```

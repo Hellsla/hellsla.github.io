@@ -322,7 +322,7 @@ Kone A: $\eta_\text{A} = \dfrac{120\,\text{kJ}}{400\,\text{kJ}} = 0{,}30$
 
 Kone B: $\eta_\text{B} = \dfrac{120\,\text{kJ}}{300\,\text{kJ}} = 0{,}40$
 
-Koneet tekevät saman työn, mutta hyötysuhde ei ole siksi sama. Koneen A ylimääräiset $100\,\text{kJ}$ lämpöä eivät muutu työksi, vaan siirtyvät kylmempään ympäristöön ($Q_2 = Q_1 - W$, eli $280\,\text{kJ}$ ja $180\,\text{kJ}$). Myöskään otetun lämmön suuruus ei yksin ratkaise, vaan vertailuun tarvitaan osuus $W/Q_1$. Tulos on järkevä: molemmat hyötysuhteet jäävät alle $100\,\%$:n, kuten lämpövoimakoneella pitääkin.
+Koneet tekevät saman työn, mutta se ei tarkoita, että niillä olisi sama hyötysuhde. Koneen A ylimääräiset $100\,\text{kJ}$ lämpöä eivät muutu työksi, vaan siirtyvät kylmempään ympäristöön ($Q_2 = Q_1 - W$, eli $280\,\text{kJ}$ ja $180\,\text{kJ}$). Myöskään otetun lämmön suuruus ei yksin ratkaise, vaan vertailuun tarvitaan osuus $W/Q_1$. Tulos on järkevä: molemmat hyötysuhteet jäävät alle $100\,\%$:n, kuten lämpövoimakoneella pitääkin.
 
 ## fy3-11-L1-09
 **Annettu:** paine $p = 1\,\text{atm}$ on vakio. Tilavuuden muutos on $\Delta V = 2{,}0\,\textsf{l}$. Taulukosta (MAFY-taulukko, yksikkömuunnoksia, paine) $1\,\text{atm} = 101\,325\,\text{Pa}$.

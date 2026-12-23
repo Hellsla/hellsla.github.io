@@ -59,7 +59,7 @@ Ideaalikaasu on mikromalli. Mallissa hiukkaset ovat pistemäisiä. Ne vaikuttava
 Todelliset kaasut noudattavat mallia hyvin tavallisissa oloissa. Malli ei toimi hyvin suurissa paineissa eikä matalissa lämpötiloissa. Silloin hiukkaset ovat lähellä toisiaan. Niiden välinen vetovoima tiivistää kaasun nesteeksi.
 
 ## Kaava: Ideaalikaasun tilanyhtälö
-Esimerkkipunnituksesta saadaan luku, joka on kaikille kaasuille sama. Se lasketaan näin: paine kerrotaan tilavuudella, ja tulo jaetaan ainemäärällä ja kelvinlämpötilalla. Neljän kaasun keskimääräinen ainemäärä on $0{,}2071\,\text{mol}$. Sillä luku on
+Esimerkkipunnituksesta saadaan luku, joka on kaikille kaasuille sama. Se lasketaan näin: paine kerrotaan tilavuudella, ja tulo jaetaan ainemäärällä ja kelvinlämpötilalla. Neljän kaasun keskimääräinen ainemäärä on $0{,}2071\,\text{mol}$. Kun käytetään tätä ainemäärää, luku on
 ```latex
 \begin{aligned}
 R &= \frac{pV}{nT} \\
@@ -184,7 +184,7 @@ m &= nM \\
 &\approx 0{,}83\,\text{g}
 \end{aligned}
 ```
-Pallossa on $0{,}21\,\text{mol}$ heliumia, ja sen massa on $0{,}83\,\text{g}$. Tilavuus $5{,}0\,\textsf{l}$ rajoittaa ainemäärää. Massaa rajoittaa myös moolimassa $4{,}0\,\text{g/mol}$. Kummassakin on kaksi numeroa, joten tulokset annetaan kahdella merkitsevällä numerolla. Paine $101\,\text{kPa}$ ja lämpötila $293\,\text{K}$ ovat kolmen numeron arvoja. Ne eivät rajoita tulosta.
+Pallossa on $0{,}21\,\text{mol}$ heliumia, ja sen massa on $0{,}83\,\text{g}$. Tilavuus $5{,}0\,\textsf{l}$ rajoittaa ainemäärän tarkkuutta. Massan tarkkuutta rajoittaa myös moolimassa $4{,}0\,\text{g/mol}$. Kummassakin on kaksi numeroa, joten tulokset annetaan kahdella merkitsevällä numerolla. Paine $101\,\text{kPa}$ ja lämpötila $293\,\text{K}$ ovat kolmen numeron arvoja. Ne eivät rajoita tulosta.
 
 <!-- vaihe -->
 

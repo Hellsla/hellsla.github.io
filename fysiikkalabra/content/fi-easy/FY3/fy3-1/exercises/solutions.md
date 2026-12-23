@@ -161,7 +161,7 @@ $$
 
 ## fy3-1-L1-07
 **Kysytty:** minkä kahden kappaleen välistä vuorovaikutusta kirjan paino kuvaa.
-**Periaate:** Voima kertoo, kuinka voimakas on kahden kappaleen välinen vuorovaikutus. Paino kertoo, kuinka voimakas on Maan ja kappaleen välinen vetovoima. Toinen osapuoli on siis aina Maa (tai muu taivaankappale). Toinen osapuoli on punnittava kappale.
+**Periaate:** Voima kertoo, kuinka voimakas on kahden kappaleen välinen vuorovaikutus. Paino kertoo, kuinka voimakas on Maan ja kappaleen välinen vetovoima. Yksi osapuoli on siis aina Maa (tai muu taivaankappale). Toinen osapuoli on punnittava kappale.
 **Mallivastaus:** Kirjan paino kuvaa Maan ja kirjan välistä vuorovaikutusta, koska Maa vetää kirjaa puoleensa. Voimamittari ei ole vuorovaikutuksen osapuoli. Se on väline, jonka jousen venymästä voima luetaan. Myöskään ilma ei aiheuta painoa. Vetovoima vaikuttaa ilmattomassakin tilassa.
 
 ## fy3-1-L1-08
@@ -206,7 +206,7 @@ $$
 **Annettu:** voimamittarin lukema $4{,}9\,\text{N}$ Maassa; taulukosta $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** a) virhe oppilaan päättelyssä; b) kappaleen massa $m$ kilogrammoina
 **Periaate:** Voimamittari mittaa voimaa. Jousen venymä kertoo, kuinka voimakas on Maan ja kappaleen välinen vuorovaikutus. Newtoneina oleva lukema on siis paino $G$, ei massa. Massan saa painosta vasta, kun tietää paikan $g$:n: $G = m g$.
-**Mallivastaus a):** Oppilas on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima. Sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$. Se on noin kymmenesosa lukemasta $4{,}9$ eli paljon pienempi kuin $4{,}9\,\text{kg}$.
+**Mallivastaus a):** Oppilas on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima. Sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$. Siksi massan lukuarvo on noin kymmenesosa lukemasta $4{,}9$. Massa on siis paljon pienempi kuin $4{,}9\,\text{kg}$.
 **Kaava:** $$\begin{aligned} G &= m g \\
 m &= \dfrac{G}{g}
 \end{aligned}

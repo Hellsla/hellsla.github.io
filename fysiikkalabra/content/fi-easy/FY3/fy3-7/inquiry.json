@@ -114,7 +114,7 @@
       "type": "choice",
       "layout": "models",
       "title": "Ennuste 3: miksi lämpötila ei nouse?",
-      "prompt": "Sulamisen aikana jään ja veden seoksen lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa, vaikka kuumennin toimii koko ajan. Kolme opiskelijaa selittää tämän. Kenen selitys sopii siihen, että vakio-osan kesto kasvaa massan mukana?",
+      "prompt": "Sulamisen aikana jään ja veden seoksen lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa, vaikka kuumennin toimii koko ajan. Kolme opiskelijaa selittää tämän. Kenen selitys sopii siihen, että vakio-osan eli kuvaajan vaakasuoran osan kesto kasvaa massan mukana?",
       "justify": true,
       "reveal": {
         "after": "exp-2",

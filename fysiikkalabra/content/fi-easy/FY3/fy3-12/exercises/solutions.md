@@ -135,10 +135,10 @@ Se lisää ultraviolettisäteilyä, mutta se ei juuri lämmitä maapalloa. Kasvi
 
 ## fy3-12-L1-08
 **Kysytty:** mikä väite lämmön siirtymisestä seinän läpi on oikein, kun sisällä on $21\,{}^\circ\text{C}$ ja ulkona $-15\,{}^\circ\text{C}$
-**Periaate:** Lämpötilaero siirtää energiaa lämpimästä kappaleesta kylmempään. Kokonaisuutena energiaa siirtyy siis lämpimästä kylmään. Lämpösäteilyä lähtee molemmista, mutta lämpimämmästä lähtee enemmän. Siirtyvä asia on energia, ei kylmyys.
-**Mallivastaus:** Lämpöä siirtyy kokonaisuutena sisältä ulos, koska lämpötilaero siirtää energiaa lämpimästä kylmempään. Kylmyys ei siirry mihinkään. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Lämpöä ei siirry yhtä paljon molempiin suuntiin.
+**Periaate:** Lämpötilaero siirtää energiaa lämpimästä kappaleesta kylmempään. Kun molemmat suunnat lasketaan yhteen, energiaa siirtyy siis lämpimästä kylmään. Lämpösäteilyä lähtee molemmista, mutta lämpimämmästä lähtee enemmän. Siirtyvä asia on energia, ei kylmyys.
+**Mallivastaus:** Kun molemmat suunnat lasketaan yhteen, lämpöä siirtyy sisältä ulos, koska lämpötilaero siirtää energiaa lämpimästä kylmempään. Kylmyys ei siirry mihinkään. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Lämpöä ei siirry yhtä paljon molempiin suuntiin.
 
-Silloin sisälämpötila pysyisi samana ilman lämmitystäkin, eikä niin käy pakkasella. Lämpö johtuu myös umpinaisen seinän läpi. Eristys vain pienentää tehoa, joka seinän läpi kulkee.
+Jos lämpöä siirtyisi yhtä paljon molempiin suuntiin, sisälämpötila pysyisi samana ilman lämmitystäkin. Pakkasella niin ei käy. Lämpö johtuu myös umpinaisen seinän läpi. Eristys vain pienentää tehoa, joka seinän läpi kulkee.
 
 ## fy3-12-L2-05
 **Annettu:** $m = 0{,}25\,\text{kg}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, alkulämpötila $80{,}0\,{}^\circ\text{C}$; taulukosta ajan $t = 10\,\text{min}$ kohdalla $T_\text{A} = 69{,}0\,{}^\circ\text{C}$ (avoin) ja $T_\text{B} = 73{,}0\,{}^\circ\text{C}$ (kansi)
