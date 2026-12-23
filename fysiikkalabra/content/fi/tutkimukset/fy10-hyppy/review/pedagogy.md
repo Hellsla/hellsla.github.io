@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d851c6b8f267c458
+CONTENT-HASH: be9d57cd573aa1bd
 
 ## Blocking
 
@@ -9,6 +9,6 @@ None.
 
 None.
 
-## Checked (delta 2026-11-23)
+## Checked (delta, 2026-12-23)
 
-- Diff since the last pass: only the aria-label of the forces figure gained the prefix "Kaaviokuva:". The description still gives a screen-reader user the same data (equal arrows at rest, N longer than G with an upward acceleration arrow while pushing off) and does not state the answer to a task. No change to tasks, tables, feedback or workload.
+Table rows now match the five jumps asked for; teacher sentence on mass agrees with the student page.

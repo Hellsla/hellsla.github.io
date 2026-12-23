@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 41226f41e1427776
+CONTENT-HASH: e1518bcb8be6e24d
 
 ## Blocking
 
@@ -7,4 +7,8 @@ None.
 
 ## Polish
 
-None. Delta: only the aria-label of the efficiency graph changed ("Kuvaaja:" to "Mallikuvaaja:"). It tells a screen-reader user the figure is a model with no measured points, which fits the description's last sentence; the description still gives no answer away. No other lesson text or physics touched.
+- investigation.md, guided box (teacher decides, wording is approved): "mieluiten suuttimen koolla" could be put in parentheses so it does not read as preferring flow over height.
+
+## Checked (delta, 2026-12-23)
+
+The tap sentence now follows "Pidä toinen niistä ja kuorma vakiona.", so "niistä" refers to flow and height (earlier polish item resolved); the paragraph reads consistently.

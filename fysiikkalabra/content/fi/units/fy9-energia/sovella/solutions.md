@@ -245,7 +245,7 @@ Lisäksi asukkaat lämmittävät taloa, ja ikkunoista tuleva auringonsäteily li
 **Periaate:** Vuoden energia on keskiteho kertaa vuoden tunnit (luku *Energiantuotantotavat ja niiden vertailu*). Sähköverkossa tuotannon on kuitenkin vastattava kulutusta joka hetki, joten energian lisäksi on tarkasteltava tehoa ja varastoa.
 **Mallivastaus:** Tuulivoimaloiden keskiteho on $P_\text{ka} = k\,N\,P_\text{nim}$ ja vuoden energia $E = P_\text{ka}\,t$, missä keskiteho on osuus $k = 0{,}30$ nimellistehosta, voimaloita on $N = 2$ ja nimellisteho on $P_\text{nim} = 1{,}0\,\text{MW}$. Keskiteho on $0{,}30 \cdot 2 \cdot 1{,}0\,\text{MW} = 0{,}60\,\text{MW}$, joten vuodessa ne tuottavat $0{,}60\,\text{MW} \cdot 8760\,\text{h} \approx 5{,}3\,\text{GWh}$. Se on enemmän kuin saaren kulutus $3{,}0\,\text{GWh}$, joten väitteen ensimmäinen osa pitää vuoden energian osalta.
 
-Sähköä ei kuitenkaan voi käyttää silloin, kun sitä tuotetaan vuoden aikana keskimäärin: tyynellä tuulivoimalat eivät tuota mitään. Täysi akku kattaa talven huippukulutuksen vain $2{,}0\,\text{MWh} : 1{,}2\,\text{MW} \approx 1{,}7$ tuntia, ja tyyni pakkasjakso voi kestää päiviä. Dieseliä ei siksi voi purkaa, ellei saarelle saada muuta säätövoimaa tai yhteyttä mantereen verkkoon.
+Vuoden keskiarvo ei kuitenkaan riitä, koska sähköä on tuotettava joka hetki yhtä paljon kuin sitä kulutetaan: tyynellä tuulivoimalat eivät tuota mitään. Täysi akku kattaa talven huippukulutuksen vain $2{,}0\,\text{MWh} : 1{,}2\,\text{MW} \approx 1{,}7$ tuntia, ja tyyni pakkasjakso voi kestää päiviä. Dieseliä ei siksi voi purkaa, ellei saarelle saada muuta säätövoimaa tai yhteyttä mantereen verkkoon.
 
 ### b)
 **Kysytty:** vaihtoehtojen vertailu ainakin kolmella perusteella ja perusteltu suositus

@@ -151,8 +151,8 @@ def model():
     f = Fig("fy10h-model", 420, "Kuvaaja: voimalevyn tukivoima N ajan t funktiona mallin mukaan, ilman lukuarvoja. "
             "Vaakasuora katkoviiva on paino G. Kuvaajaan on merkitty numeroin kuusi vaihetta: 1 tasainen osa painon "
             "kohdalla, 2 notko painon alapuolella, 3 korkea huippu painon yläpuolella, joka laskee nollaan, 4 nollaosa, "
-            "5 jyrkkä ja korkea huippu sekä 6 paluu painon tasolle. Ennen irtoamista painon alapuolelle jäävä alue on "
-            "merkitty miinusmerkillä ja yläpuolelle jäävä alue plusmerkillä. Nollaosan pituus on merkitty t lento. "
+            "5 jyrkkä ja korkea huippu sekä 6 paluu painon tasolle. Ennen irtoamista painon alapuolelle jäävät kaksi "
+            "aluetta, notko ja ponnistuksen loppu, on merkitty miinusmerkillä ja yläpuolelle jäävä alue plusmerkillä. Nollaosan pituus on merkitty t lento. "
             "Kuvaajassa ei ole mittauspisteitä.")
     tmax = _END + 0.12
     ax = Axes(f, (70, 360), (480, 60), x=(0, tmax), y=(0, PEAK * 1.08), xticks=[], yticks=[], xlabel=r"t",
@@ -160,12 +160,17 @@ def model():
     up = [(t, curve(t)) for t in [T_DIP + (T_OFF - T_DIP) * k / 300 for k in range(301)]]
     ax.area([(T_DIP, 1)] + [(t, min(v, 1)) for t, v in up if t <= T_CROSS] + [(T_CROSS, 1)], COLD_LIGHT, 0.8)
     ax.area([(T_CROSS, 1)] + [(t, max(v, 1)) for t, v in up if t >= T_CROSS] + [(T_OFF, 1)], HEAT_LIGHT, 0.8)
+    end = [(t, v) for t, v in up if t > T_PEAK and v <= 1]                  # the end of the push: N falls below G before take-off
+    ax.area([(end[0][0], 1)] + end + [(T_OFF, 1)], COLD_LIGHT, 0.8)
     f.line(ax.X(0), ax.Y(1), ax.X(tmax), ax.Y(1), MUTED, 2, "6 5")
     f.tex(ax.X(0) - 10, ax.Y(1), r"G", "end", MUTED)
     ax.curve(curve, 0, tmax, INK, 3, steps=600)
     # the signs of the areas
-    f.tex(ax.X((T_DIP + T_CROSS) / 2), ax.Y(0.8), r"\boldsymbol{-}", "middle", size=32)
+    f.tex(ax.X(T_LOW) - 1, ax.Y(0.76), r"\boldsymbol{-}", "middle", size=22)
     f.tex(ax.X((T_PEAK + T_HOLD) / 2), ax.Y(1.5), r"\boldsymbol{+}", "middle", size=32)
+    tx, ty = ax.X(T_OFF) + 26, ax.Y(1.55)                                    # the narrow area's sign stands beside it, with a leader
+    f.line(ax.X((end[0][0] + T_OFF) / 2) + 3, ax.Y(0.75), tx - 6, ty + 10, MUTED, 1.5)
+    f.tex(tx, ty, r"\boldsymbol{-}", "middle", size=32)
     # flight time between take-off and touch-down
     yb = ax.Y(0) + 20                                   # the flight time under the time axis
     f.line(ax.X(T_OFF), yb, ax.X(T_LAND), yb, INK, 2)

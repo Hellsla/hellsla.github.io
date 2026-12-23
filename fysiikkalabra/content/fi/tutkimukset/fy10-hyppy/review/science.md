@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d851c6b8f267c458
+CONTENT-HASH: be9d57cd573aa1bd
 
 ## Blocking
 None.
@@ -7,5 +7,7 @@ None.
 ## Polish
 None.
 
-## Checked (delta 2026-11-23)
-Diff since 6f7dff5c0a~3: only the forces figure's aria-label (investigation.md and figures.py) gained the prefix "Kaaviokuva:". The description still matches the physics: at rest N = G (equal arrows, G from the centre down, N from the contact surface up); during the push N > G and the acceleration a points up, drawn as a separate orange arrow beside the body, not as a force. investigation.json and teacher.md unchanged. No physics or mathematics changed; earlier PASS (9fdb422985439073) stands.
+## Checked (delta, 2026-12-23)
+- Both tables now have five rows, as the guided mode asks for at least five jumps. Columns are unchanged.
+- teacher.md: the mass need not be told to others or written in the report. This now agrees with the safety text, the report section and v0 = g I/G, which needs only the impulse as a multiple of the weight.
+- Figure and formulas unchanged since round 4.
