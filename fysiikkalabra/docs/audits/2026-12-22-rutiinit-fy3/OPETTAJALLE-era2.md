@@ -2,13 +2,13 @@
 
 Neljä pohjaa. Jokaisesta on yksi valmis esimerkkitehtävä puhelimen leveydellä (390 px) ja sen vastaus. Kaikki tekstit kolmella kielellä: [TEKSTIT-era2.md](TEKSTIT-era2.md).
 
-**Pohjia ei ole katselmoitu**, joten ne eivät näy sivustolla. Generaattorin ja merkintöjen tarkistukset sekä selaintesti menivät läpi.
+Tiede-, pedagogiikka- ja ulkoasukatselmointi: kaikki neljä PASS (kaksi kierrosta, B 723). Raportit: `content/fi/FY3/rutiinit/<pohja>/review/`. Tekstit ja kuvat odottavat hyväksyntää.
 
 ## 1. Loppulämpötila sekoituksessa
 
 <img src="kaappaukset/fy3-r-sekoitus-fi-390.png" width="390" alt="Loppulämpötila sekoituksessa: esimerkkitehtävä">
 
-**Vastaus:** $21{,}0\,{}^\circ\text{C}$
+**Vastaus:** $19{,}7\,{}^\circ\text{C}$
 
 Variantit: loppu.
 
@@ -16,7 +16,7 @@ Variantit: loppu.
 
 <img src="kaappaukset/fy3-r-kosteus-fi-390.png" width="390" alt="Suhteellinen kosteus: esimerkkitehtävä">
 
-**Vastaus:** $25{,}7\,\%$
+**Vastaus:** $78{,}5\,\%$
 
 Variantit: phi.
 
@@ -24,7 +24,7 @@ Variantit: phi.
 
 <img src="kaappaukset/fy3-r-voimalaitos-fi-390.png" width="390" alt="Voimalaitoksen energiaketju: esimerkkitehtävä">
 
-**Vastaus:** $249\,\text{MWh}$
+**Vastaus:** $88{,}0\,\text{MWh}$
 
 Variantit: polttoaine, sahkoteho.
 
@@ -32,11 +32,11 @@ Variantit: polttoaine, sahkoteho.
 
 <img src="kaappaukset/fy3-r-uarvo-energia-fi-390.png" width="390" alt="Energia rakenteen läpi: esimerkkitehtävä">
 
-**Vastaus:** $8{,}58\,\text{kWh}$
+**Vastaus:** $7{,}98\,\text{kWh}$
 
 Variantit: vuorokausi.
 
-## Avoimet kohdat
+## Päätettävät
 
-1. **Katselmoinnit** (tiede, pedagogiikka, ulkoasu) on ajamatta. Suositus: ajetaan ennen tekstien hyväksyntää.
-2. **Voimalaitoksen pylväskuvassa** ruudukon väli on 50 MW, joten sähkötehon 140 MW lukeminen kuvasta on epätarkkaa. Suositus: arvot pylväiden päälle, jos katselmoija pitää sitä ongelmana.
+1. **Tekstit ja kuvat.** Suositus: hyväksy.
+2. **Katselmoijien viimeistelyehdotukset** (ei estäviä) ovat raporteissa, esim. sekoitusastian lämpenemistä ei mainita. Suositus: tehdään myöhemmin yhtenä kierroksena, koska jokainen tekstimuutos vaatii uuden katselmoinnin.

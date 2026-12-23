@@ -17,7 +17,7 @@
    "kuva_alt": "Pylväät: polttoaine 400 MW, kattilan jälkeen 350 MW, höyrykierron jälkeen 150 MW ja sähkö 140 MW."
   },
   "sahkoteho": {
-   "tilanne": "Voimalaitoksen polttoaineteho on $P_\\text{o}={{p}}\\,\\text{MW}$. Hyötysuhteet ovat: kattila ${{e1}}\\,\\%$, höyrykierto ${{e2}}\\,\\%$ sekä generaattori ja muuntaja ${{e3}}\\,\\%$.",
+   "tilanne": "Voimalaitoksen polttoaineteho on $P_\\text{o}={{p}}\\,\\text{MW}$. Hyötysuhteet ovat: kattila ${{e1}}\\,\\%$, höyrykierto ${{e2}}\\,\\%$ sekä generaattori ja muuntaja yhteensä ${{e3}}\\,\\%$.",
    "kysymys": "Mikä on laitoksen sähköteho? Anna vastaus megawatteina.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Kysytään sähköteho $P_\\text{s}$. Annettu: $P_\\text{o}={{p}}\\,\\text{MW}$ ja kolme hyötysuhdetta.",
@@ -31,7 +31,7 @@
   }
  },
  "virheet": {
-  "kertoi": "Kerroit hyötysuhteella. Jaa hyötysuhteella.",
+  "kertoi": "Kerroit hyötysuhteella. Polttoaineen energiaa kuluu enemmän kuin sähköä saadaan. Siksi jaa hyötysuhteella.",
   "pylvas": "Luit väärän pylvään. Sähköteho on viimeinen pylväs $P_3$.",
   "yksi": "Käytit vain yhtä hyötysuhdetta. Kerro kaikki hyötysuhteet."
  }

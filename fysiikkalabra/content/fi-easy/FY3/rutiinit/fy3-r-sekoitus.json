@@ -14,9 +14,9 @@
     "**Periaate.** Pala antaa lämpöä vedelle. Annettu lämpö on yhtä suuri kuin saatu lämpö.",
     "**Kaava.** $Q_1=Q_2$, eli $c_1m_1(t_1-t)=c_2m_2(t-t_2)$. Ratkaise: $t=\\dfrac{c_1m_1t_1+c_2m_2t_2}{c_1m_1+c_2m_2}$",
     "**Muunnokset.** Et tarvitse muunnoksia. Celsiusasteet käyvät, koska yhtälössä on lämpötilaeroja.",
-    "**Sijoitus.** Lämpökapasiteetit ovat: $C_1={{c}}\\cdot {{m1}}\\,\\tfrac{\\text{J}}{\\text{K}}$ ja $C_2={{cw}}\\cdot {{m2}}\\,\\tfrac{\\text{J}}{\\text{K}}$ Näillä: $t=\\dfrac{C_1\\cdot {{t1}}+C_2\\cdot {{t2}}}{C_1+C_2}\\,{}^\\circ\\text{C}$",
+    "**Sijoitus.** Lämpökapasiteeteilla $C_1={{c}}\\cdot {{m1}}\\,\\tfrac{\\text{J}}{\\text{K}}$ ja $C_2={{cw}}\\cdot {{m2}}\\,\\tfrac{\\text{J}}{\\text{K}}$ saadaan: $t=\\dfrac{C_1\\cdot {{t1}}+C_2\\cdot {{t2}}}{C_1+C_2}\\,{}^\\circ\\text{C}$",
     "**Vastaus.** $t\\approx {{a}}\\,{}^\\circ\\text{C}$ (kolme merkitsevää numeroa).",
-    "**Tarkistus.** Loppulämpötila on alkulämpötilojen välissä. Se on lähellä veden lämpötilaa."
+    "**Tarkistus.** Loppulämpötila on alkulämpötilojen välissä. Se on lähempänä veden lämpötilaa kuin palan lämpötilaa."
    ],
    "kuva_alt": "Kuva: ominaislämpökapasiteetit, yksikkö J/(kg·K). Vesi 4190, jää 2100, alumiini 900, hiekka 800, rauta 450 ja kupari 385."
   }

@@ -1,6 +1,6 @@
 # FY3:n rutiiniharjoitukset, erä 2: tekstit hyväksyttäväksi (työjono 103.3)
 
-Neljä pohjaa, kolme kieltä. Jokaisesta variantista näytetään yksi generaattorin poimima esimerkki. Pohjia ei ole vielä katselmoitu, joten tekstit voivat muuttua.
+Neljä pohjaa, kolme kieltä. Jokaisesta variantista näytetään yksi generaattorin poimima esimerkki. Tiede-, pedagogiikka- ja ulkoasukatselmointi: kaikki neljä PASS.
 
 ## 1. Loppulämpötila sekoituksessa (`fy3-r-sekoitus`)
 
@@ -21,7 +21,7 @@ Rautakappale, jonka massa on $m_1=0{,}352\,\text{kg}$ ja lämpötila $82{,}5\,{}
 2. **Periaate.** Kappaleen luovuttama lämpö siirtyy veteen: luovutettu lämpö on yhtä suuri kuin vastaanotettu.
 3. **Kaava.** $Q_1=Q_2$, eli $c_1m_1(t_1-t)=c_2m_2(t-t_2)$. Siitä $t=\dfrac{c_1m_1t_1+c_2m_2t_2}{c_1m_1+c_2m_2}$
 4. **Muunnokset.** Ei muunnoksia: yhtälössä on vain lämpötilojen eroja, joten celsiusasteet käyvät.
-5. **Sijoitus.** Lämpökapasiteetit ovat: $C_1=450\cdot 0{,}352\,\tfrac{\text{J}}{\text{K}}$ ja $C_2=4190\cdot 0{,}692\,\tfrac{\text{J}}{\text{K}}$ Näillä: $t=\dfrac{C_1\cdot 82{,}5+C_2\cdot 12{,}8}{C_1+C_2}\,{}^\circ\text{C}$
+5. **Sijoitus.** Lämpökapasiteeteilla $C_1=450\cdot 0{,}352\,\tfrac{\text{J}}{\text{K}}$ ja $C_2=4190\cdot 0{,}692\,\tfrac{\text{J}}{\text{K}}$ saadaan: $t=\dfrac{C_1\cdot 82{,}5+C_2\cdot 12{,}8}{C_1+C_2}\,{}^\circ\text{C}$
 6. **Vastaus.** $t\approx 16{,}4\,{}^\circ\text{C}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Loppulämpötila on alkulämpötilojen välissä ja lähempänä veden lämpötilaa, koska veden ominaislämpökapasiteetti on suuri.
 
@@ -41,7 +41,7 @@ An iron block of mass $m_1=0.352\,\text{kg}$ at the temperature $82.5\,{}^\circ\
 2. **Principle.** The heat given by the block goes into the water: heat released equals heat received.
 3. **Equation.** $Q_1=Q_2$, that is $c_1m_1(t_1-t)=c_2m_2(t-t_2)$. Solved for the temperature: $t=\dfrac{c_1m_1t_1+c_2m_2t_2}{c_1m_1+c_2m_2}$
 4. **Conversions.** None: only temperature differences appear in the equation, so degrees Celsius work.
-5. **Substitution.** The heat capacities are: $C_1=450\cdot 0.352\,\tfrac{\text{J}}{\text{K}}$ and $C_2=4190\cdot 0.692\,\tfrac{\text{J}}{\text{K}}$ With these: $t=\dfrac{C_1\cdot 82.5+C_2\cdot 12.8}{C_1+C_2}\,{}^\circ\text{C}$
+5. **Substitution.** With the heat capacities $C_1=450\cdot 0.352\,\tfrac{\text{J}}{\text{K}}$ and $C_2=4190\cdot 0.692\,\tfrac{\text{J}}{\text{K}}$ we get: $t=\dfrac{C_1\cdot 82.5+C_2\cdot 12.8}{C_1+C_2}\,{}^\circ\text{C}$
 6. **Answer.** $t\approx 16.4\,{}^\circ\text{C}$ (three significant figures).
 7. **Check.** The final temperature lies between the starting temperatures and closer to that of the water, because water has a large specific heat capacity.
 
@@ -61,9 +61,9 @@ Kuuma rautapala upotetaan veteen. Palan massa on $m_1=0{,}352\,\text{kg}$ ja lä
 2. **Periaate.** Pala antaa lämpöä vedelle. Annettu lämpö on yhtä suuri kuin saatu lämpö.
 3. **Kaava.** $Q_1=Q_2$, eli $c_1m_1(t_1-t)=c_2m_2(t-t_2)$. Ratkaise: $t=\dfrac{c_1m_1t_1+c_2m_2t_2}{c_1m_1+c_2m_2}$
 4. **Muunnokset.** Et tarvitse muunnoksia. Celsiusasteet käyvät, koska yhtälössä on lämpötilaeroja.
-5. **Sijoitus.** Lämpökapasiteetit ovat: $C_1=450\cdot 0{,}352\,\tfrac{\text{J}}{\text{K}}$ ja $C_2=4190\cdot 0{,}692\,\tfrac{\text{J}}{\text{K}}$ Näillä: $t=\dfrac{C_1\cdot 82{,}5+C_2\cdot 12{,}8}{C_1+C_2}\,{}^\circ\text{C}$
+5. **Sijoitus.** Lämpökapasiteeteilla $C_1=450\cdot 0{,}352\,\tfrac{\text{J}}{\text{K}}$ ja $C_2=4190\cdot 0{,}692\,\tfrac{\text{J}}{\text{K}}$ saadaan: $t=\dfrac{C_1\cdot 82{,}5+C_2\cdot 12{,}8}{C_1+C_2}\,{}^\circ\text{C}$
 6. **Vastaus.** $t\approx 16{,}4\,{}^\circ\text{C}$ (kolme merkitsevää numeroa).
-7. **Tarkistus.** Loppulämpötila on alkulämpötilojen välissä. Se on lähellä veden lämpötilaa.
+7. **Tarkistus.** Loppulämpötila on alkulämpötilojen välissä. Se on lähempänä veden lämpötilaa kuin palan lämpötilaa.
 
 Kuvan vaihtoehtoinen teksti: Kuva: ominaislämpökapasiteetit, yksikkö J/(kg·K). Vesi 4190, jää 2100, alumiini 900, hiekka 800, rauta 450 ja kupari 385.
 
@@ -183,7 +183,7 @@ Kuvassa on voimalaitoksen teho eri vaiheissa. $P_\text{o}$ on polttoaineen teho.
 
 Kuvan vaihtoehtoinen teksti: Pylväät: polttoaine 400 MW, kattilan jälkeen 350 MW, höyrykierron jälkeen 150 MW ja sähkö 140 MW.
 
-- palaute `kertoi`: Kerroit hyötysuhteella. Jaa hyötysuhteella.
+- palaute `kertoi`: Kerroit hyötysuhteella. Polttoaineen energiaa kuluu enemmän kuin sähköä saadaan. Siksi jaa hyötysuhteella.
 - palaute `pylvas`: Luit väärän pylvään. Sähköteho on viimeinen pylväs $P_3$.
 
 ### Variantti `sahkoteho`, vastaus 167 MW
@@ -220,7 +220,7 @@ The fuel power of a power plant is $P_\text{o}=488\,\text{MW}$. The efficiency o
 
 **selkosuomi** · Voimalaitoksen energiaketju
 
-Voimalaitoksen polttoaineteho on $P_\text{o}=488\,\text{MW}$. Hyötysuhteet ovat: kattila $90{,}9\,\%$, höyrykierto $38{,}6\,\%$ sekä generaattori ja muuntaja $97{,}5\,\%$. Mikä on laitoksen sähköteho? Anna vastaus megawatteina.
+Voimalaitoksen polttoaineteho on $P_\text{o}=488\,\text{MW}$. Hyötysuhteet ovat: kattila $90{,}9\,\%$, höyrykierto $38{,}6\,\%$ sekä generaattori ja muuntaja yhteensä $97{,}5\,\%$. Mikä on laitoksen sähköteho? Anna vastaus megawatteina.
 
 1. **Annettu ja kysytty.** Kysytään sähköteho $P_\text{s}$. Annettu: $P_\text{o}=488\,\text{MW}$ ja kolme hyötysuhdetta.
 2. **Periaate.** Jokainen vaihe saa tehon edellisestä vaiheesta. Siksi hyötysuhteet kerrotaan keskenään.
@@ -246,11 +246,11 @@ Ulko-oven U-arvo on $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$ ja pinta-ala $A=1{,}
 - tilanne `ikkuna`: Ikkunan U-arvo on $U=0{,}919\,\text{W/(m}^2\cdot\text{K)}$ ja pinta-ala $A=3{,}25\,\text{m}^2$. Sisällä on $20{,}7\,{}^\circ\text{C}$ ja ulkona koko vuorokauden $-15{,}8\,{}^\circ\text{C}$.
 - tilanne `katto`: Talon yläpohjan U-arvo on $U=0{,}119\,\text{W/(m}^2\cdot\text{K)}$ ja pinta-ala $A=53{,}2\,\text{m}^2$. Sisällä on $21{,}6\,{}^\circ\text{C}$ ja ulkona koko vuorokauden $-2{,}73\,{}^\circ\text{C}$.
 
-1. **Annettu ja kysytty.** Kysytty: energia $E$. Annettu: $U$, $A=1{,}80\,\text{m}^2$, lämpötilat ja aika $\Delta t=24\,\text{h}$.
+1. **Annettu ja kysytty.** Kysytty: energia $E$. Annettu: $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$, $A=1{,}80\,\text{m}^2$, sisällä $19{,}0\,{}^\circ\text{C}$, ulkona $-1{,}00\,{}^\circ\text{C}$ ja aika $\Delta t=24\,\text{h}$.
 2. **Periaate.** U-arvosta saadaan lämpöteho, ja energia on teho kertaa aika.
 3. **Kaava.** $P=UA\Delta T$ ja $E=P\Delta t$, joten $E=UA\Delta T\Delta t$
-4. **Muunnokset.** Lämpötilaero on $\Delta T=(19{,}0+1{,}00)\,\text{K}$
-5. **Sijoitus.** $E=1{,}00\cdot 1{,}80\cdot(19{,}0+1{,}00)\cdot 24\,\text{Wh}$
+4. **Muunnokset.** Koska $1\,\text{kWh}=1000\,\text{Wh}$, wattitunnit jaetaan tuhannella. Lämpötilaero on $\Delta T=(19{,}0+1{,}00)\,\text{K}$
+5. **Sijoitus.** $E=1{,}00\,\tfrac{\text{W}}{\text{m}^2\text{K}}\cdot 1{,}80\,\text{m}^2\cdot(19{,}0+1{,}00)\,\text{K}\cdot 24\,\text{h}$
 6. **Vastaus.** $E\approx 0{,}864\,\text{kWh}$ (kolme merkitsevää numeroa).
 7. **Järkevyys.** Mitä suurempi U-arvo, ala ja lämpötilaero, sitä enemmän energiaa kuluu.
 
@@ -265,11 +265,11 @@ The U-value of an outer door is $U=1.00\,\text{W/(m}^2\cdot\text{K)}$ and its ar
 - tilanne `ikkuna`: The U-value of a window is $U=0.919\,\text{W/(m}^2\cdot\text{K)}$ and its area is $A=3.25\,\text{m}^2$. It is $20.7\,{}^\circ\text{C}$ inside and $-15.8\,{}^\circ\text{C}$ outside for a whole day.
 - tilanne `katto`: The U-value of a roof structure is $U=0.119\,\text{W/(m}^2\cdot\text{K)}$ and its area is $A=53.2\,\text{m}^2$. It is $21.6\,{}^\circ\text{C}$ inside and $-2.73\,{}^\circ\text{C}$ outside for a whole day.
 
-1. **Given and asked.** Asked: the energy $E$. Given: $U$, $A=1.80\,\text{m}^2$, the temperatures and the time $\Delta t=24\,\text{h}$.
+1. **Given and asked.** Asked: the energy $E$. Given: $U=1.00\,\text{W/(m}^2\cdot\text{K)}$, $A=1.80\,\text{m}^2$, inside $19.0\,{}^\circ\text{C}$, outside $-1.00\,{}^\circ\text{C}$ and the time $\Delta t=24\,\text{h}$.
 2. **Principle.** The U-value gives the heat power, and energy is power times time.
 3. **Equation.** $P=UA\Delta T$ and $E=P\Delta t$, so $E=UA\Delta T\Delta t$
-4. **Conversions.** The temperature difference is $\Delta T=(19.0+1.00)\,\text{K}$
-5. **Substitution.** $E=1.00\cdot 1.80\cdot(19.0+1.00)\cdot 24\,\text{Wh}$
+4. **Conversions.** Since $1\,\text{kWh}=1000\,\text{Wh}$, the watt hours are divided by a thousand. The temperature difference is $\Delta T=(19.0+1.00)\,\text{K}$
+5. **Substitution.** $E=1.00\,\tfrac{\text{W}}{\text{m}^2\text{K}}\cdot 1.80\,\text{m}^2\cdot(19.0+1.00)\,\text{K}\cdot 24\,\text{h}$
 6. **Answer.** $E\approx 0.864\,\text{kWh}$ (three significant figures).
 7. **Check.** The larger the U-value, area and temperature difference, the more energy is lost.
 
@@ -284,11 +284,11 @@ Ulko-oven U-arvo on $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$. Pinta-ala on $A=1{,
 - tilanne `ikkuna`: Ikkunan U-arvo on $U=0{,}919\,\text{W/(m}^2\cdot\text{K)}$. Pinta-ala on $A=3{,}25\,\text{m}^2$. Sisällä on $20{,}7\,{}^\circ\text{C}$. Ulkona on koko vuorokauden $-15{,}8\,{}^\circ\text{C}$.
 - tilanne `katto`: Talon yläpohjan U-arvo on $U=0{,}119\,\text{W/(m}^2\cdot\text{K)}$. Pinta-ala on $A=53{,}2\,\text{m}^2$. Sisällä on $21{,}6\,{}^\circ\text{C}$. Ulkona on koko vuorokauden $-2{,}73\,{}^\circ\text{C}$.
 
-1. **Annettu ja kysytty.** Kysytään energia $E$. Annettu: $U$, $A=1{,}80\,\text{m}^2$, lämpötilat ja aika $\Delta t=24\,\text{h}$.
+1. **Annettu ja kysytty.** Kysytään energia $E$. Annettu: $U=1{,}00\,\text{W/(m}^2\cdot\text{K)}$, $A=1{,}80\,\text{m}^2$ ja aika $\Delta t=24\,\text{h}$. Sisällä on $19{,}0\,{}^\circ\text{C}$. Ulkona on $-1{,}00\,{}^\circ\text{C}$.
 2. **Periaate.** U-arvon avulla lasketaan teho. Energia on teho kertaa aika.
 3. **Kaava.** $P=UA\Delta T$ ja $E=P\Delta t$, siis $E=UA\Delta T\Delta t$
-4. **Muunnokset.** Lämpötilaero on $\Delta T=(19{,}0+1{,}00)\,\text{K}$
-5. **Sijoitus.** $E=1{,}00\cdot 1{,}80\cdot(19{,}0+1{,}00)\cdot 24\,\text{Wh}$
+4. **Muunnokset.** $1\,\text{kWh}=1000\,\text{Wh}$. Siksi jaa wattitunnit tuhannella. Lämpötilaero on $\Delta T=(19{,}0+1{,}00)\,\text{K}$
+5. **Sijoitus.** $E=1{,}00\,\tfrac{\text{W}}{\text{m}^2\text{K}}\cdot 1{,}80\,\text{m}^2\cdot(19{,}0+1{,}00)\,\text{K}\cdot 24\,\text{h}$
 6. **Vastaus.** $E\approx 0{,}864\,\text{kWh}$ (kolme merkitsevää numeroa).
 7. **Tarkistus.** Suurempi U-arvo, ala tai lämpötilaero kuluttaa enemmän energiaa.
 
