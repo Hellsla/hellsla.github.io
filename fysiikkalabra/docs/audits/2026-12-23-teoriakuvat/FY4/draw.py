@@ -47,7 +47,7 @@ def ohitus():
     s_rel = t_gap + Lk + Lh
     t = math.sqrt(2 * s_rel / a); sh = v0 * t + a * t * t / 2; sv = vv * t
     assert (round(t, 6), round(sh, 6), round(sv, 6), round(sh + sv)) == (6, 147, 120, 267)
-    f = Fig("tk4-ohitus", 500, "Kaksi mittakaavapiirrosta ohituksesta. Ylemmässä autoja katsotaan kuorma-auton suhteen, jolloin "
+    f = Fig("tk4-ohitus", 524, "Kaksi mittakaavapiirrosta ohituksesta. Ylemmässä autoja katsotaan kuorma-auton suhteen, jolloin "
             "kuorma-auto pysyy paikallaan. Alussa henkilöauton etupää on 10 m kuorma-auton takapään takana; lopussa henkilöauton "
             "takapää on kuorma-auton etupään kohdalla. Henkilöauton etupää on siirtynyt kuorma-auton suhteen 10 m + 12 m + 5,0 m "
             "eli 27 m. Alempi piirros näyttää tien: henkilöauto ajaa 147 m oikealle ja vastaantuleva auto 120 m vasemmalle, ja ne "
@@ -56,29 +56,29 @@ def ohitus():
     def truck(y): f.rect(X(0), y - 34, X(Lk) - X(0), 34, SAND, INK, 2.5, 3)
     def car(front, y, fill=COLD): f.rect(X(front - Lh), y - 22, Lh * 16.0, 22, fill, INK, 2.5, 7)
     f.tex(14, 20, r"\text{kuorma-auton suhteen}", "start", MUTED)
-    f.tex(14, 62, r"\text{alku}", "start"); f.tex(14, 140, r"\text{loppu}", "start")
-    for y in (100, 178): f.line(30, y, 590, y, INK, 2.5); truck(y)
-    car(-t_gap, 100); car(-t_gap + s_rel, 178)
-    f.line(X(-t_gap), 78, X(-t_gap), 228, MUTED, 1.5, "6 5")
-    f.line(X(-t_gap + s_rel), 156, X(-t_gap + s_rel), 228, MUTED, 1.5, "6 5")
-    for x in (0, Lk): f.line(X(x), 178, X(x), 228, MUTED, 1.5, "6 5")
+    f.tex(14, 52, r"\text{alku}", "start"); f.tex(14, 146, r"\text{loppu}", "start")
+    for y in (108, 202): f.line(30, y, 590, y, INK, 2.5); truck(y)
+    car(-t_gap, 108); car(-t_gap + s_rel, 202)
+    f.line(X(-t_gap), 86, X(-t_gap), 252, MUTED, 1.5, "6 5")
+    f.line(X(-t_gap + s_rel), 180, X(-t_gap + s_rel), 252, MUTED, 1.5, "6 5")
+    for x in (0, Lk): f.line(X(x), 202, X(x), 252, MUTED, 1.5, "6 5")
     def dim(x1, x2, y, lab, col=INK):
         f.line(x1, y, x2, y, col, 2)
         for x in (x1, x2): f.line(x, y - 8, x, y + 8, col, 2)
         f.tex((x1 + x2) / 2, y + 22, lab, "middle", col)
-    dim(X(-10), X(0), 214, r"10\,\text{m}"); dim(X(0), X(12), 214, r"12\,\text{m}"); dim(X(12), X(17), 214, r"5{,}0\,\text{m}")
-    dim(X(-10), X(17), 266, r"27\,\text{m}", COLD)
-    f.line(14, 312, 586, 312, RULE, 1.5, "6 6")
-    f.tex(14, 336, r"\text{tiellä}", "start", MUTED)
+    dim(X(-10), X(0), 238, r"10\,\text{m}"); dim(X(0), X(12), 238, r"12\,\text{m}"); dim(X(12), X(17), 238, r"5{,}0\,\text{m}")
+    dim(X(-10), X(17), 290, r"27\,\text{m}", COLD)
+    f.line(14, 336, 586, 336, RULE, 1.5, "6 6")
+    f.tex(14, 360, r"\text{tiellä}", "start", MUTED)
     M = lambda s: 50 + s * 500 / 267.0
-    y = 404
+    y = 428
     f.line(30, y, 580, y, INK, 2.5)
     f.arrow(M(0), y - 20, M(147), y - 20, COLD, 4, 16)
     f.arrow(M(267), y - 20, M(147), y - 20, INK, 4, 16)
     for s in (0, 147, 267): f.line(M(s), y - 32, M(s), y + 10, INK, 2.5)
     f.tex((M(0) + M(147)) / 2, y - 46, r"\text{henkilöauto}\ 147\,\text{m}", "middle", COLD)
     f.tex((M(147) + M(267)) / 2 + 10, y - 46, r"\text{vastaantuleva}\ 120\,\text{m}", "middle")
-    dim(M(0), M(267), 444, r"d_\text{min} = 267\,\text{m}")
+    dim(M(0), M(267), 468, r"d_\text{min} = 267\,\text{m}")
     return f.svg()
 
 
@@ -86,7 +86,7 @@ def heitto():
     """Ylös heitetty pallo, v0 = 10 m/s, ylöspäin positiivinen; kolme hetkeä t_huippu − 0,60 s, t_huippu, t_huippu + 0,60 s."""
     v0 = 10.0; tt = v0 / g; dt = 0.60
     ts = [tt - dt, tt, tt + dt]; vs = [v0 - g * t for t in ts]; hs = [v0 * t - g * t * t / 2 for t in ts]
-    f = Fig("tk4-heitto", 690, "Ylös heitetty pallo kolmella hetkellä ja sen kuvaajat. Ylhäällä pallo nousussa, lakipisteessä ja "
+    f = Fig("tk4-heitto", 714, "Ylös heitetty pallo kolmella hetkellä ja sen kuvaajat. Ylhäällä pallo nousussa, lakipisteessä ja "
             "laskussa. Nopeusnuoli osoittaa nousussa ylös, lakipisteessä nopeus on nolla ja laskussa nuoli osoittaa alas yhtä "
             "pitkänä kuin nousussa. Kiihtyvyysnuoli osoittaa kaikissa kolmessa alas ja on yhtä pitkä. Keskellä (t, v)-kuvaaja: "
             "laskeva suora arvosta 10 m/s arvoon −10 m/s, ja se leikkaa aika-akselin lakipisteen hetkellä 1,02 s. Alhaalla "
@@ -105,16 +105,16 @@ def heitto():
         f.tex(x + 56, y, r"\overline{a}", "middle", ACCEL)
         f.tex(x, base + 40, r"\text{" + name + "}", "middle")
     T = 2 * tt
-    ax = Axes(f, (96, 432), (500, 342), x=(0, 2.2), y=(-10, 10), xticks=[0, 0.5, 1.0, 1.5, 2.0], yticks=[-10, 0, 10],
+    ax = Axes(f, (96, 456), (500, 366), x=(0, 2.2), y=(-10, 10), xticks=[0, 0.5, 1.0, 1.5, 2.0], yticks=[-10, 0, 10],
               xlabel=r"t\ (\text{s})", ylabel=r"v\ (\text{m/s})", x_at=0, xfmt=lambda s: "", origin_label=False)
     ax.line([(0, v0), (T, -v0)], VELOCITY, 3.5)
     for t, v in zip(ts, vs): ax.point(t, v, VELOCITY)
-    Ya = lambda a: 544 - a * 9.0; Xa = ax.X
+    Ya = lambda a: 568 - a * 9.0; Xa = ax.X
     f.line(96, Ya(-10), 500, Ya(-10), RULE_LIGHT, 1.5)
-    f.arrow(95, Ya(0), 526, Ya(0), INK, 2.5, 13); f.arrow(96, 664, 96, 516, INK, 2.5, 13)
+    f.arrow(95, Ya(0), 526, Ya(0), INK, 2.5, 13); f.arrow(96, 688, 96, 540, INK, 2.5, 13)
     f.line(89, Ya(-10), 96, Ya(-10), INK, 2)
     f.tex(84, Ya(0), "0", "end"); f.tex(84, Ya(-10), "-10", "end")
-    f.tex(110, 492, r"a\ (\text{m/s}^2)", "start"); f.tex(532, Ya(0), r"t\ (\text{s})", "start")
+    f.tex(110, 516, r"a\ (\text{m/s}^2)", "start"); f.tex(532, Ya(0), r"t\ (\text{s})", "start")
     for t in (0.5, 1.0, 1.5, 2.0):
         f.line(Xa(t), Ya(0), Xa(t), Ya(0) + 7, INK, 2); f.tex(Xa(t), Ya(0) - 20, f"{t:.1f}".replace(".", "{,}"), "middle")
     f.line(Xa(0), Ya(-g), Xa(T), Ya(-g), ACCEL, 3.5)
@@ -124,16 +124,16 @@ def heitto():
 
 
 def rinne():
-    """Liukuva kappale 20°:n rinteessä, liukukitkakerroin 0,25 (kuten fy4-6-L3-02)."""
-    deg, mu, G = 20.0, 0.25, 150.0
+    """Liukuva kappale 20°:n rinteessä, liukukitkakerroin 0,15."""
+    deg, mu, G = 20.0, 0.15, 150.0
     c, s = math.cos(math.radians(deg)), math.sin(math.radians(deg))
     N, Fm = G * c, mu * G * c
     a_up, a_down = g * (s + mu * c), g * (s - mu * c)
     assert a_down > 0
-    f = Fig("tk4-rinne", 390, "Sama kappale 20 asteen rinteessä kahdessa tilanteessa, voimat mittakaavassa (liukukitkakerroin 0,25). "
+    f = Fig("tk4-rinne", 390, "Sama kappale 20 asteen rinteessä kahdessa tilanteessa, voimat mittakaavassa (liukukitkakerroin 0,15). "
             "Vasemmalla kappale liukuu ylös: kitka osoittaa alas rinnettä. Oikealla se liukuu alas: kitka osoittaa ylös rinnettä. "
             "Paino ja tukivoima ovat kummassakin samat, ja kitka on yhtä suuri. Sininen nopeusnuoli näyttää liikkeen suunnan ja "
-            "oranssi kiihtyvyysnuoli osoittaa kummassakin alas rinnettä; ylös liu'ussa se on noin viisinkertainen.")
+            "oranssi kiihtyvyysnuoli osoittaa kummassakin alas rinnettä; ylös liu'ussa se on noin 2,4-kertainen.")
     t = (c, s); nr = (-s, c)          # y ylös
     f.line(300, 34, 300, 376, RULE, 1.5, "6 6")
     for i, (ox, name, up) in enumerate(((0, "liukuu ylös", True), (300, "liukuu alas", False))):
@@ -155,7 +155,7 @@ def rinne():
         vx, vy = ox + 186, 62
         L = 70
         d.motion(r"\overline{v}", (vdir * c, vdir * s), (vx - vdir * c * L / 2, vy + vdir * s * L / 2), L)
-        La = (a_up if up else a_down) * 12.0
+        La = (a_up if up else a_down) * 18.0
         ax_, ay_ = ox + 256, 116
         d.motion(r"\overline{a}", (-c, -s), (ax_ + c * La / 2, ay_ - s * La / 2), La, lab=(2, 24))
     return f.svg()

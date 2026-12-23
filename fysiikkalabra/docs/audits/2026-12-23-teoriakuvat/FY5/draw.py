@@ -20,15 +20,15 @@ def tikkaat():
     N = Gt + Gh; fr = mu * N; Ns = fr
     s = (Ns * L * math.sin(al) - Gt * L / 2 * math.cos(al)) / (Gh * math.cos(al))
     assert abs(s - 4.575) < 0.001
-    k = 0.22                                 # kuvayksikköä / N
+    k = 0.30                                 # kuvayksikköä / N
     px = 84.0                                # kuvayksikköä / m
-    f = Fig("tk5-tikkaat", 640, "Seinää vasten nojaavien tikkaiden voimakuvio liukumisen rajalla, voimat mittakaavassa. Tikkaat "
+    f = Fig("tk5-tikkaat", 580, "Seinää vasten nojaavien tikkaiden voimakuvio liukumisen rajalla, voimat mittakaavassa. Tikkaat "
             "ovat 65 asteen kulmassa lattiaan. Alapäässä lattian tukivoima N osoittaa ylös ja lepokitka vaakasuoraan kohti seinää. "
             "Yläpäässä seinän tukivoima N_s osoittaa vaakasuoraan seinästä poispäin ja on yhtä pitkä kuin kitka. Tikkaiden paino "
             "G_t osoittaa alas tikkaiden keskeltä ja henkilön paino G_h alas kohdasta, joka on matkan s = 4,58 m päässä "
             "alapäästä. Alla momenttipisteen O eli alapään suhteen varret: s kertaa cos α henkilön painolle ja L kertaa sin α "
-            "seinän voimalle.")
-    foot = (170.0, 500.0)
+            "seinän voimalle.", width=430, size=20)
+    foot = (150.0, 440.0)
     u = (math.cos(al), math.sin(al))
     P = lambda d: (foot[0] + u[0] * d * px, foot[1] - u[1] * d * px)
     top = P(L); mid = P(L / 2); man = P(s)
@@ -40,11 +40,11 @@ def tikkaat():
     while y < foot[1] - 8: f.line(wx, y + 10, wx + 12, y, MUTED, 1.5); y += 16
     cx, cy = mid
     d = FBD(f, k, body=(cx, cy, L * px, 18, 65), m=mt + mh, a=(0, 0), draw_body=True)
-    d.force("G_t", (0, -Gt), mid, kind="gravity", tex=r"\overline{G}_\text{t}", lab=(28, 6))
-    d.force("G_h", (0, -Gh), man, kind="other", tex=r"\overline{G}_\text{h}", lab=(-30, -4))
+    d.force("G_t", (0, -Gt), mid, kind="gravity", tex=r"\overline{G}_\text{t}", lab=(24, 6))
+    d.force("G_h", (0, -Gh), man, kind="other", tex=r"\overline{G}_\text{h}", lab=(-28, -70))
     d.force("N", (0, N), foot, kind="normal", surface=0, tex=r"\overline{N}", lab=(-22, 8))
     d.force("F_mu", (fr, 0), foot, kind="friction", surface=0, tex=r"\overline{F}_{\mu}", lab=(24, -20))
-    d.force("N_s", (-Ns, 0), top, kind="normal", surface=90, outward=(-1, 0), tex=r"\overline{N}_\text{s}", lab=(-26, -4))
+    d.force("N_s", (-Ns, 0), top, kind="normal", surface=90, outward=(-1, 0), tex=r"\overline{N}_\text{s}", lab=(26, -22))
     d.draw()
     f.circle(foot[0], foot[1], 6, WHITE, INK, 2.5); f.tex(foot[0] - 24, foot[1] + 20, "O", "middle")
     arc(f, foot[0], foot[1], 40, 0, 65)
@@ -60,9 +60,9 @@ def tikkaat():
         f.line(x1, y, x2, y, INK, 2)
         for x in (x1, x2): f.line(x, y - 8, x, y + 8, INK, 2)
         f.tex((x1 + x2) / 2, y + 22, lab, "middle")
-    f.line(man[0], man[1], man[0], 560, MUTED, 1.5, "6 5"); f.line(foot[0], foot[1] + 8, foot[0], 560, MUTED, 1.5, "6 5")
-    dim(foot[0], man[0], 560, r"s\cos\alpha")
-    vx = 50
+    f.line(man[0], man[1], man[0], 500, MUTED, 1.5, "6 5"); f.line(foot[0], foot[1] + 8, foot[0], 500, MUTED, 1.5, "6 5")
+    dim(foot[0], man[0], 500, r"s\cos\alpha")
+    vx = 36
     f.line(vx, top[1], top[0] - Ns * k - 4, top[1], MUTED, 1.5, "6 5")
     f.line(vx, top[1], vx, foot[1], INK, 2)
     for yy in (top[1], foot[1]): f.line(vx - 8, yy, vx + 8, yy, INK, 2)
@@ -175,12 +175,12 @@ def tsunami_ranta():
     f.tex(x0, 20, r"\text{jaksonaika sama:}\ T \approx 17\,\text{min}", "start", MUTED)
     def depthline(x, i):
         f.arrow(x, sea + depth[i] / 2, x, sea, INK, 2, 10); f.arrow(x, sea + depth[i] / 2, x, sea + depth[i], INK, 2, 10)
-    depthline(56, 0); depthline(xs[1] + 10, 1); depthline(500, 2)
+    depthline(56, 0); depthline(xs[1] + 4, 1); depthline(500, 2)
     f.tex(66, 300, r"h = 4000\,\text{m}", "start")
-    f.tex(xs[1] + 15, 228, r"h = 1000\,\text{m}", "start")
+    f.tex(xs[1] + 8, 228, r"h = 1000\,\text{m}", "start")
     f.tex(535, 214, r"h = 40\,\text{m}", "middle")
     f.tex((xs[0] + xs[1]) / 2 + 20, 224, r"v = 198\,\text{m/s}", "middle", COLD)
-    f.tex(xs[1] + 15, 198, r"v = 99\,\text{m/s}", "start", COLD)
+    f.tex(xs[1] + 8, 198, r"v = 99\,\text{m/s}", "start", COLD)
     f.tex(532, 122, r"v = 20\,\text{m/s}", "middle", COLD)
     f.tex(150, 118, r"\text{aallon nopeus}\ v", "middle", COLD); f.arrow(250, 118, 320, 118, COLD, 3, 13)
     f.tex(300, 400, r"\text{syvyys ja korkeus eivät ole mittakaavassa}", "middle", MUTED)

@@ -13,7 +13,7 @@ INFO = {
    "v₀ = 10 m/s; hetket huippuhetki ∓ 0,60 s. Nousussa ja laskussa pallo on samalla korkeudella, ja vaakasuuntainen väli on vain selkeyden vuoksi."),
   ("rinne", "fy4-6/lesson.md, ### Kalteva taso: ”Mitä jyrkempi rinne …” -kappaleen ja sen pysähdy-kysymyksen jälkeen, ennen otsikkoa ### Kitka ei aina vastusta liikettä.",
    "NYT: (ei lausetta)\n\nUUSI: ”Kun kappale liukuu rinteessä, liukukitka on liikettä vastaan: ylös liukuessa alas rinnettä ja alas liukuessa ylös rinnettä. Paino ja tukivoima ovat kummassakin samat.”",
-   "α = 20°, μ = 0,25. a = g(sin α ± μ cos α) = 5,66 ja 1,05 m/s²; a-nuolten pituudet ovat samassa suhteessa."),
+   "α = 20°, μ = 0,15. a = g(sin α ± μ cos α) = 4,74 ja 1,97 m/s²; a-nuolten pituudet ovat samassa suhteessa."),
   ("pulkat", "fy4-13/lesson.md, ### Menetelmä kytketyille kappaleille: numeroidun listan jälkeen.",
    "NYT: (ei lausetta)\n\nUUSI: ”Sama menetelmä toimii, kun molemmat kappaleet ovat vaakapinnalla. Kuvassa kitka ja ilmanvastus jätetään huomiotta: vetävä voima kuuluu vain sen kappaleen voimakuvioon, jota vedetään.”",
    "Mallimassat 2,5 ja 1,5 kg, F = 16 N (a = 4,0 m/s², T = 6,0 N); luvut eivät näy kuvassa eivätkä ole minkään tehtävän lukuja."),

@@ -26,19 +26,19 @@
   <path d="M56,150 L60.5,160 L51.5,160 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="56" y1="245" x2="56" y2="331" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <path d="M56,340 L51.5,330 L60.5,330 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="315" y1="197.5" x2="315" y2="159" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M315,150 L319.5,160 L310.5,160 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="315" y1="197.5" x2="315" y2="236" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M315,245 L310.5,235 L319.5,235 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="309" y1="197.5" x2="309" y2="159" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M309,150 L313.5,160 L304.5,160 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="309" y1="197.5" x2="309" y2="236" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M309,245 L304.5,235 L313.5,235 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="500" y1="167" x2="500" y2="159" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <path d="M500,150 L504.5,160 L495.5,160 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="500" y1="167" x2="500" y2="175" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <path d="M500,184 L495.5,174 L504.5,174 Z" fill="#1f2933" stroke-linejoin="round"/>
   <foreignObject x="66" y="285.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h = 4000\,\text{m}$</div></foreignObject>
-  <foreignObject x="320" y="213.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h = 1000\,\text{m}$</div></foreignObject>
+  <foreignObject x="313" y="213.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h = 1000\,\text{m}$</div></foreignObject>
   <foreignObject x="493.5" y="199.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$h = 40\,\text{m}$</div></foreignObject>
   <foreignObject x="127.5" y="209.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$v = 198\,\text{m/s}$</div></foreignObject>
-  <foreignObject x="320" y="183.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$v = 99\,\text{m/s}$</div></foreignObject>
+  <foreignObject x="313" y="183.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$v = 99\,\text{m/s}$</div></foreignObject>
   <foreignObject x="478" y="107.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$v = 20\,\text{m/s}$</div></foreignObject>
   <foreignObject x="63" y="103.5" width="174" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{aallon nopeus}\ v$</div></foreignObject>
   <line x1="250" y1="118" x2="308" y2="118" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>

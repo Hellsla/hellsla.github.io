@@ -64,11 +64,11 @@ NYT: (ei lausetta)
 
 UUSI: ”Kun kappale liukuu rinteessä, liukukitka on liikettä vastaan: ylös liukuessa alas rinnettä ja alas liukuessa ylös rinnettä. Paino ja tukivoima ovat kummassakin samat.”
 
-**Vaihtoteksti:** Sama kappale 20 asteen rinteessä kahdessa tilanteessa, voimat mittakaavassa (liukukitkakerroin 0,25). Vasemmalla kappale liukuu ylös: kitka osoittaa alas rinnettä. Oikealla se liukuu alas: kitka osoittaa ylös rinnettä. Paino ja tukivoima ovat kummassakin samat, ja kitka on yhtä suuri. Sininen nopeusnuoli näyttää liikkeen suunnan ja oranssi kiihtyvyysnuoli osoittaa kummassakin alas rinnettä; ylös liu'ussa se on noin viisinkertainen.
+**Vaihtoteksti:** Sama kappale 20 asteen rinteessä kahdessa tilanteessa, voimat mittakaavassa (liukukitkakerroin 0,15). Vasemmalla kappale liukuu ylös: kitka osoittaa alas rinnettä. Oikealla se liukuu alas: kitka osoittaa ylös rinnettä. Paino ja tukivoima ovat kummassakin samat, ja kitka on yhtä suuri. Sininen nopeusnuoli näyttää liikkeen suunnan ja oranssi kiihtyvyysnuoli osoittaa kummassakin alas rinnettä; ylös liu'ussa se on noin 2,4-kertainen.
 
 **Nimiöt:** $\text{liukuu ylös}$ · $\overline{G}$ · $\overline{N}$ · $\overline{F}_{\mu}$ · $\overline{v}$ · $\overline{a}$ · $\text{liukuu alas}$
 
-**Huom:** α = 20°, μ = 0,25. a = g(sin α ± μ cos α) = 5,66 ja 1,05 m/s²; a-nuolten pituudet ovat samassa suhteessa.
+**Huom:** α = 20°, μ = 0,15. a = g(sin α ± μ cos α) = 4,74 ja 1,97 m/s²; a-nuolten pituudet ovat samassa suhteessa.
 
 Kaappaukset: `rinne-360.png`, `rinne-1280.png`.
 

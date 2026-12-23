@@ -2,6 +2,17 @@
 const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
 const here = __dirname, tpl = path.resolve(here, '../../../templates');
 const NAMES = { FY4: ['noste', 'ohitus', 'heitto', 'rinne', 'pulkat'], FY5: ['tikkaat', 'huojunta', 'matkaero', 'tsunami-ranta', 'pulssit'] };
+const PAIKKA = {
+  FY4: [['Luku ”Noste”', 'Teoriaan, kohtaan ”Neste työntää kappaletta ylöspäin”.'],
+    ['Luku ”Kahden kappaleen liikkeiden vertailu”', 'Ohitustehtävän (haastava) ratkaisuun.'],
+    ['Luku ”Kiihtyvyys ja tasaisesti kiihtyvä liike”', 'Teoriaan, suljettuun laatikkoon ”Yleinen virhekäsitys”.'],
+    ['Luku ”Paino, kitka ja kalteva taso”', 'Teoriaan, kohtaan ”Kalteva taso”.'],
+    ['Luku ”Liikeyhtälö kytketyille kappaleille”', 'Teoriaan, menetelmän vaiheiden jälkeen.']],
+  FY5: [['Luku ”Kappaleen tasapaino: voimat ja momentit”', 'Tikastehtävän (haastava) ratkaisuun.'],
+    ['Luku ”Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö”', 'Huojuntatehtävän (haastava) ratkaisuun.'],
+    ['Luku ”Aaltojen yhteisvaikutus: superpositio ja interferenssi”', 'Kaiutintehtävän (haastava) ratkaisuun.'],
+    ['Luku ”Soveltava luku: ultraäänikuvaus ja maanjäristysaallot”', 'Teoriaan, tsunamin nopeutta kuvaavan kuvaajan jälkeen.'],
+    ['Luku ”Soveltava luku: ultraäänikuvaus ja maanjäristysaallot”', 'Pulssitaajuutta koskevan tehtävän (soveltava) ratkaisuun.']] };
 const page = body => `<!doctype html><html lang="fi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="file://${tpl}/vendor/katex/katex.min.css"><link rel="stylesheet" href="file://${tpl}/site.css">
 <style>article{max-width:38rem;margin:auto}main{padding:0 16px}</style><main class="lesson reading"><article>${body}</article></main><script src="file://${tpl}/vendor/katex/katex.min.js"></script><script src="file://${tpl}/vendor/katex/contrib/auto-render.min.js"></script>
@@ -33,6 +44,14 @@ const check = () => [...document.querySelectorAll('article svg[viewBox]')].filte
     const p = await b.newPage({ viewport: { width: 1000, height: 800 }, deviceScaleFactor: 1.5 });
     await p.setContent(`<body style="font:16px sans-serif;margin:20px;background:#fff"><h1>${c}: teoriakuvien luonnokset (ei sivuilla)</h1><style>.r{display:flex;gap:20px;align-items:flex-start}figure{margin:0}img{border:1px solid #ccc}figcaption{color:#666}h2{margin:28px 0 8px}</style>${rows}`);
     await p.screenshot({ path: path.join(here, c, `kontaktiarkki-${c}.png`), fullPage: true }); await p.close();
+  }
+  // opettajalle: kaksi palstaa, vain 1280 px -kuvat, kuvan alla luku ja paikka selkokielellä
+  for (const [c, names] of Object.entries(NAMES)) {
+    const data = f => 'data:image/png;base64,' + fs.readFileSync(f).toString('base64');
+    const cells = names.map((nm, i) => `<figure><img src="${data(path.join(here, c, nm + '-1280.png'))}"><figcaption><b>${c}-${i + 1}. ${PAIKKA[c][i][0]}</b><br>${PAIKKA[c][i][1]}</figcaption></figure>`).join('');
+    const p = await b.newPage({ viewport: { width: 1320, height: 800 }, deviceScaleFactor: 1.5 });
+    await p.setContent(`<body style="font:19px/1.45 sans-serif;margin:24px;background:#fff"><style>.g{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px;align-items:start}figure{margin:0}img{width:100%;border:1px solid #ccc}figcaption{margin-top:6px}</style><h1>${c}: uudet teoriakuvat (luonnokset, eivät vielä sivuilla)</h1><div class="g">${cells}</div>`);
+    await p.screenshot({ path: path.join(here, c, `opettajalle-${c}.png`), fullPage: true }); await p.close();
   }
   await b.close();
 })();
