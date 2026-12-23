@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e3d8f55c5606cd4e
+CONTENT-HASH: 845aa99665244ae6
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-1280 / sim-t50 canvas — the "hf" label of the photon beam still sits close to the wavy arrows when many photons are in flight (carried from the previous report) — move it a few px outward.
-- [Minor] inquiry Tutki, experiment 1 — "Record the readouts at at least two intensities" (the lab-1280 capture shows "at least two intensities, for example": check the wording once more) — keep one "at" only.
+- [Minor] lesson.md, "Measuring the kinetic energy" — the example "if E_k,max = 0.78 eV, then U_s = 0.78 V" keeps the old value while the worked example now gives 0.70 eV — use 0.70 in both places (teacher-approved text, needs approval).
+- [Minor] same subsection — the photocell circuit has no figure — a simple set-up diagram would help; for the teacher.
+- [Minor] sim-390 — energy-bar tick numbers and the E_k,max label are small but legible — enlarge only with a later sim edit.
 
 ## Checked
-- Delta (sim.js: the canvas drawing restyled with gradients, shadows, glass highlights and white-edged photons; the energy bars get a sheen).
-- Opened: sim-390, sim-1280, sim-t50-390, sim-t50-1280, lab-1280.
-- The tube, plates, lamp, photon arrows, electrons and the energy panel stay clear at 390 and 1280 px. Colours keep their meaning: photon by wavelength, electrons blue, W grey, E_k,max blue. LaTeX labels ($\lambda$, $hf$, $E_\text{k,max}$, $W$, $e^-$, sodium) and the axis with eV are unchanged and legible. The white edge keeps the photon arrows readable over the lit beam. The glass highlights do not run behind the labels. Moving frames at t50 show the electrons clearly distinct from the background.
-- Page layout around the sim, the three closed boxes and the readout are unchanged; no clipping or overflow seen.
-- Figures 1–4, text and exercises were not changed by the diff and were not reopened.
+- Delta: energy picture, graph coordinates, work functions 2.36/4.34 eV, teacher-approved text, new stopping-voltage subsection.
+- Opened contact-1, contact-5, fig-3-390, fig-4-390, sim-390, theory-1280-3.
+- Fig 3 arrows and labels (650/525/405 nm) and fig 4 threshold points match; sim readout, worked example and exit answers show the new values with decimal points; no clipping or overlap seen.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

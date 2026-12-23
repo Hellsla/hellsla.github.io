@@ -252,9 +252,9 @@ $$
 
 **Substitution:** $m_\text{initial} - m_\text{final} = 3 \cdot 4.002603\,\text{u} - 12.000000\,\text{u} = 12.007809\,\text{u} - 12.000000\,\text{u} = 0.007809\,\text{u}$, so $Q = 0.007809 \cdot 931.5\,\tfrac{\text{MeV}}{c^2} \cdot c^2 = 7.2741\,\text{MeV}$
 
-**Answer:** $7.274\,\text{MeV}$, four significant figures, as in the mass difference $0.007809\,\text{u}$ and in the conversion factor $931.5\,\tfrac{\text{MeV}}{c^2}$.
+**Answer:** $7.27\,\text{MeV}$, three significant figures are enough.
 
-**Reasonableness:** $Q > 0$, so the reaction releases energy, as it must in fusion to the left of the peak of the binding energy curve. Per nucleon, the energy released is $7.274\,\text{MeV} : 12 \approx 0.6\,\text{MeV}$, which matches the rise of the curve from $7.07\,\text{MeV}$ for helium-4 to $7.68\,\text{MeV}$ for carbon-12.
+**Reasonableness:** $Q > 0$, so the reaction releases energy, as it must in fusion to the left of the peak of the binding energy curve. Per nucleon, the energy released is $7.27\,\text{MeV} : 12 \approx 0.6\,\text{MeV}$, which matches the rise of the curve from $7.07\,\text{MeV}$ for helium-4 to $7.68\,\text{MeV}$ for carbon-12.
 
 ## fy8-16-L3-03
 **Given:** lines of the galaxy $447.2\,\text{nm}$, $500.9\,\text{nm}$ and $676.2\,\text{nm}$; laboratory lines $434.0\,\text{nm}$, $486.1\,\text{nm}$ and $656.3\,\text{nm}$; $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2.998 \cdot 10^{5}\,\text{km/s}$

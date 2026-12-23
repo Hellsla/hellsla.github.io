@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e53fa767e2890434
+CONTENT-HASH: 80c9457434fabac2
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] koe fy8-k3 'Hyväksytään myös': ranges written as 0{,}21\\text{–}0{,}23\\,\\text{min}^{-1} and N = 26–35 render consistently with the other ranges; no fix needed (optional: none).
+- [Minor] for science: solutions.md 5 a Järkevyys gives visible light as $400\text{–}700\,\text{nm}$, while 5 b now uses $1{,}7\text{–}3{,}3\,\text{eV}$ (about $380\text{–}750\,\text{nm}$) — use one range.
+- [Minor] solutions.md 3 b Järkevyys — "88 on noin 1/9 alkuarvosta, mikä vastaa arvoa 1/8" reads as if 1/9 equals 1/8 — write "noin 1/9 eli lähellä arvoa $2^{-3} = \tfrac18$".
 
 ## Checked
-- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
-- Read the edited rows in context in the source: fy8-k3 c solution (Annettu to Järkevyys), 'Hyväksytään myös' tolerance bullet and the exponent chain: aligned, readable, order principle-formula-substitution-answer kept.
-- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
-- Delta (B 524) from 588cfd25965186aa; earlier checks stand. Changes are short inline text and formula edits (e^{μd} row, 31,4 mm, 32 mm, k5 b sentence); no layout, figure or table effect.
+- Captures current for this hash: contact-1 to contact-6, fig-1 to fig-4 at 390 px, top-1280; stage captures (contact-7 onward) not opened.
+- Changed texts shot at 390 px: 1 a "yksiväristä", 2 d model answer "energia-aukkoa", 5 b range, 6 c with μ. Natural Finnish, glossary term, no clipping; 0 katex-error, no horizontal overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
-- Delta (B 536) from 516da8de4528adf2; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.
-- Delta (B 538) from bc3681c226fddf8d; earlier checks stand. Part d accepted-result line now ties 30-33 mm to the student's own mu: clear, fair, inline text, no layout effect.

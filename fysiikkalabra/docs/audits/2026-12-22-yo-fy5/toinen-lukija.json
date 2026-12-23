@@ -1,0 +1,1554 @@
+[
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 4,
+  "osa": "4.1",
+  "pisteet": 8,
+  "luvut": [
+   "fy5-1",
+   "fy5-2"
+  ],
+  "paaluku": "fy5-2",
+  "aihe": "Momenttiehto pitkän kappaleen kallistamisessa tuen varassa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 4,
+  "osa": "4.2",
+  "pisteet": 7,
+  "luvut": [
+   "fy5-1",
+   "fy5-2"
+  ],
+  "paaluku": "fy5-2",
+  "aihe": "Momenttiehto, kun kiertoakseli siirtyy kappaleen toiseen päähän",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 5,
+  "osa": "5.1",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-11",
+   "fy5-12",
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Seisovan ääniaallon muodostuminen heijastumisen ja interferenssin avulla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Molemmista päistä avoimen ilmapatsaan resonanssi",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 5,
+  "osa": "5.3",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Toisesta päästä suljetun putken ominaisvärähtelyt",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 10,
+  "osa": "10.1",
+  "pisteet": 6,
+  "luvut": [
+   "fy5-3",
+   "fy5-4",
+   "fy5-5",
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Kiertoradan nopeus galaksissa gravitaation avulla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 10,
+  "osa": "10.2",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-3",
+   "fy5-4",
+   "fy5-5",
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Radan sisään jäävän massan riippuvuus säteestä kiertonopeudesta",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2018-09-28",
+  "tehtava": 10,
+  "osa": "10.3",
+  "pisteet": 10,
+  "luvut": [
+   "fy5-3",
+   "fy5-4",
+   "fy5-5",
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Pimeän aineen päättely ratanopeuksien ja gravitaatiomallin ristiriidasta",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "osa": "5.1",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-7",
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Elastisen köyden varassa liikkuvan hyppääjän alin asema",
+  "varmuus": "R",
+  "huom": "Mittauskuvaajan luku värähtelytilanteessa"
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Köyden jännitysvoiman häviäminen hypyn aikana",
+  "varmuus": "R",
+  "huom": "Pääosin FY4:n voimatarkastelua, köysi jousena"
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "osa": "5.3",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-8",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Kiihtyvyyden ääriarvo hyppääjän värähtelyssä",
+  "varmuus": "R",
+  "huom": "Voi ratkaista myös pelkällä FY4:llä"
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "osa": "5.4",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Painon ja köysivoiman tasapaino hyppääjän liikkeessä",
+  "varmuus": "R",
+  "huom": "Jousivoiman malli köyteen sovellettuna"
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "osa": "5.5",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-7",
+   "fy5-8",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Värähtelyn tasapainoaseman tunnistaminen hyppääjän liikkeestä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "osa": "5.6",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Köyden pysyminen jännittyneenä vaimenevassa hyppyliikkeessä",
+  "varmuus": "R",
+  "huom": "Lähellä FY4:ää, osa värähtelytilannetta"
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 5,
+  "osa": "5.7",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-8",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Liike-energian suurin arvo pystysuuntaisessa värähtelyssä",
+  "varmuus": "R",
+  "huom": "Energia ja tasapainoasema, köysi jousena"
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-7"
+  ],
+  "paaluku": "fy5-7",
+  "aihe": "Sykkeen määrittäminen jaksollisen signaalin taajuudesta",
+  "varmuus": "R",
+  "huom": "Vain taajuuden käsite, muu sähköoppia"
+ },
+ {
+  "kerta": "2019-03-15",
+  "tehtava": 11,
+  "osa": "11.4",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-10"
+  ],
+  "paaluku": "fy5-10",
+  "aihe": "Painepulssin ja sähköisen signaalin etenemisen aikaero",
+  "varmuus": "R",
+  "huom": "Mekaanisen pulssin etenemisnopeus, ei aaltoyhtälöä"
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 5,
+  "osa": "5.1",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-7",
+   "fy5-10",
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Aallon nopeus kielessä perustaajuuden spektristä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-10",
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Kielen kiristämisen vaikutus aallon nopeuteen",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 5,
+  "osa": "5.3",
+  "pisteet": 6,
+  "luvut": [
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Kielen ylävärähtelyt ja niiden taajuussuhteet",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 6,
+  "osa": "6.1",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Heilurin vaimenemista koskevan vertailukokeen kuvaaminen",
+  "varmuus": "R",
+  "huom": "Pääaihe induktio, FY5-osuus vain heilahtelun vaimeneminen"
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-7"
+  ],
+  "paaluku": "fy5-7",
+  "aihe": "Vaimenevan värähtelyn taajuus mittausdatasta",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 11,
+  "osa": "11.2",
+  "pisteet": 10,
+  "luvut": [
+   "fy5-7",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Värähtelevällä alustalla olevan kappaleen paikallaan pysyminen",
+  "varmuus": "V",
+  "huom": "Suurin kiihtyvyys kuvaajasta, lisäksi FY4:n lepokitka"
+ },
+ {
+  "kerta": "2019-09-26",
+  "tehtava": 11,
+  "osa": "11.3",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-7",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Amplitudin pieneneminen vaimenevan värähtelyn mallissa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2020-03-26",
+  "tehtava": 9,
+  "osa": "-",
+  "pisteet": 20,
+  "luvut": [
+   "fy5-4"
+  ],
+  "paaluku": "fy5-4",
+  "aihe": "Ionin ominaisvarauksen mittaaminen, mukana ympyräradan liikeyhtälö",
+  "varmuus": "R",
+  "huom": "Pääosin FY6, liikeyhtälö magneettikentässä vaaditaan"
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 5,
+  "osa": "5.1",
+  "pisteet": 6,
+  "luvut": [
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Heilurin vaimenemisen pienentäminen koejärjestelyssä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 9,
+  "luvut": [
+   "fy5-7",
+   "fy5-8",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Heilurin värähtelyn harmonisuuden tutkiminen kokeellisesti",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 8,
+  "osa": "8.1",
+  "pisteet": 10,
+  "luvut": [
+   "fy5-3",
+   "fy5-4",
+   "fy5-5",
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Kierrosten määrä Kuun kiertoradalla gravitaation avulla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 8,
+  "osa": "8.2",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Painottomuus Kuuta kiertävässä aluksessa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 7,
+  "luvut": [
+   "fy5-10",
+   "fy5-11",
+   "fy5-14"
+  ],
+  "paaluku": "fy5-14",
+  "aihe": "Ultraäänipulssiin perustuvan etäisyysmittauksen toiminta ja rajoitukset",
+  "varmuus": "V",
+  "huom": "Heijastuminen ja kaikuperiaate, vaimeneminen"
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 6,
+  "luvut": [
+   "fy5-7",
+   "fy5-10"
+  ],
+  "paaluku": "fy5-10",
+  "aihe": "Ultraäänipulssin kesto, aallonpituus ja taajuus",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2020-09-29",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 7,
+  "luvut": [
+   "fy5-10",
+   "fy5-14"
+  ],
+  "paaluku": "fy5-14",
+  "aihe": "Lämpötilan vaikutus äänen nopeuteen etäisyysmittauksessa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2021-03-26",
+  "tehtava": 6,
+  "osa": "6.1",
+  "pisteet": 8,
+  "luvut": [
+   "fy5-7",
+   "fy5-10"
+  ],
+  "paaluku": "fy5-10",
+  "aihe": "Maanjäristyksen etäisyys ja aallonpituudet aaltojen nopeuksista",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2021-03-26",
+  "tehtava": 6,
+  "osa": "6.2",
+  "pisteet": 7,
+  "luvut": [
+   "fy5-10",
+   "fy5-11",
+   "fy5-17"
+  ],
+  "paaluku": "fy5-17",
+  "aihe": "Pitkittäiset ja poikittaiset järistysaallot Maan rakenteen tutkimisessa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2021-03-26",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 14,
+  "luvut": [
+   "fy5-1",
+   "fy5-2"
+  ],
+  "paaluku": "fy5-2",
+  "aihe": "Seinää vasten tuetun sauvan tasapainon rajatapaus",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2021-03-26",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 6,
+  "luvut": [
+   "fy5-1",
+   "fy5-2"
+  ],
+  "paaluku": "fy5-2",
+  "aihe": "Tuetun sauvan voimat tasapainoehdoista annetussa asennossa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 5,
+  "osa": "-",
+  "pisteet": 15,
+  "luvut": [
+   "fy5-3",
+   "fy5-4"
+  ],
+  "paaluku": "fy5-4",
+  "aihe": "Keinun narujen suurin kuormitus ympyräliikkeessä",
+  "varmuus": "V",
+  "huom": "Lisäksi FY4:n energiaperiaate"
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 6,
+  "osa": "6.1",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-7",
+   "fy5-10",
+   "fy5-13",
+   "fy5-14"
+  ],
+  "paaluku": "fy5-14",
+  "aihe": "Soittimen perussävelen taajuus ja aallonpituus spektristä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 6,
+  "osa": "6.2",
+  "pisteet": 10,
+  "luvut": [
+   "fy5-13",
+   "fy5-14"
+  ],
+  "paaluku": "fy5-14",
+  "aihe": "Puhaltimen tunnistaminen spektristä putkimallien avulla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 7,
+  "osa": "7.2",
+  "pisteet": 8,
+  "luvut": [
+   "fy5-1"
+  ],
+  "paaluku": "fy5-1",
+  "aihe": "Virtasilmukkaan kohdistuva momentti kiertokulman funktiona",
+  "varmuus": "R",
+  "huom": "Pääosin FY6, momentin määritelmä FY5:stä"
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-5",
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Massajakauman vaikutus satelliittien liikkeeseen gravitaation kautta",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 11,
+  "osa": "11.3",
+  "pisteet": 8,
+  "luvut": [
+   "fy5-5"
+  ],
+  "paaluku": "fy5-5",
+  "aihe": "Putoamiskiihtyvyyden suhteellinen muutos lisämassan gravitaatiosta",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2021-09-15",
+  "tehtava": 11,
+  "osa": "11.4",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-5"
+  ],
+  "paaluku": "fy5-5",
+  "aihe": "Gravitaatiokentän mittauksista saatava tieto Maan massoista",
+  "varmuus": "R",
+  "huom": "Aineistopohjainen, gravitaation riippuvuus massasta"
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 7,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Jousivaa’an jousivakio kiihtyvässä hississä",
+  "varmuus": "V",
+  "huom": "Lisäksi FY4:n liikeyhtälö"
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 6,
+  "osa": "6.1",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-7"
+  ],
+  "paaluku": "fy5-7",
+  "aihe": "Meriaaltojen amplitudin lukeminen aineistosta",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 6,
+  "osa": "6.2",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-7"
+  ],
+  "paaluku": "fy5-7",
+  "aihe": "Meriaaltojen taajuus aineiston perusteella",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 6,
+  "osa": "6.3",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-10"
+  ],
+  "paaluku": "fy5-10",
+  "aihe": "Aaltojen etenemisnopeus syvässä vedessä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 6,
+  "osa": "6.4",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-10"
+  ],
+  "paaluku": "fy5-10",
+  "aihe": "Meren syvyyden yläraja aaltojen ominaisuuksista",
+  "varmuus": "R",
+  "huom": "Aineiston lukemista aaltokäsitteillä"
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 6,
+  "osa": "6.5",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-10"
+  ],
+  "paaluku": "fy5-10",
+  "aihe": "Meren syvyyden alaraja aaltojen ominaisuuksista",
+  "varmuus": "R",
+  "huom": "Aineiston lukemista aaltokäsitteillä"
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 6,
+  "osa": "6.6",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-10"
+  ],
+  "paaluku": "fy5-10",
+  "aihe": "Aallokon syntyyn liittyvä tuulen vaikutusmatka",
+  "varmuus": "R",
+  "huom": "Aineiston käsite, aaltojen synty"
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 6,
+  "osa": "6.7",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-10"
+  ],
+  "paaluku": "fy5-10",
+  "aihe": "Matalaan rantaan saapuvien aaltojen säilyvä ominaisuus",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 7,
+  "osa": "7.1",
+  "pisteet": 11,
+  "luvut": [
+   "fy5-4"
+  ],
+  "paaluku": "fy5-4",
+  "aihe": "Hiukkasen massa kaarevasta radasta sumukammiossa",
+  "varmuus": "R",
+  "huom": "Magneettikenttä FY6, ympyräradan liikeyhtälö tarvitaan"
+ },
+ {
+  "kerta": "2022-03-30",
+  "tehtava": 7,
+  "osa": "7.2",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-4"
+  ],
+  "paaluku": "fy5-4",
+  "aihe": "Hiukkasen kulkusuunnan päättely radan kaarevuudesta",
+  "varmuus": "R",
+  "huom": "Säteen ja nopeuden yhteys liikeyhtälöstä"
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 7,
+  "osa": "7.1",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-10",
+   "fy5-14"
+  ],
+  "paaluku": "fy5-14",
+  "aihe": "Äänen aaltoliikkeen laji kireässä langassa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 7,
+  "osa": "7.2",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-10",
+   "fy5-14"
+  ],
+  "paaluku": "fy5-14",
+  "aihe": "Äänen nopeus metallilangassa ja ilmassa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2022-09-22",
+  "tehtava": 7,
+  "osa": "7.3",
+  "pisteet": 9,
+  "luvut": [
+   "fy5-15"
+  ],
+  "paaluku": "fy5-15",
+  "aihe": "Äänen intensiteettitaso, kun ääni vaimenee langassa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 6,
+  "osa": "6.1",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-15"
+  ],
+  "paaluku": "fy5-15",
+  "aihe": "Usean yhtä voimakkaan äänilähteen yhteinen intensiteettitaso",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 6,
+  "osa": "6.2",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-15"
+  ],
+  "paaluku": "fy5-15",
+  "aihe": "Intensiteettitason laskun vastaavuus intensiteetin suhteellisena muutoksena",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 6,
+  "osa": "6.3",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-15"
+  ],
+  "paaluku": "fy5-15",
+  "aihe": "Äänen vaimeneminen etäisyyden kasvaessa pistelähteestä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 6,
+  "osa": "6.4",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-15",
+   "fy5-16"
+  ],
+  "paaluku": "fy5-16",
+  "aihe": "Pistelähdemallin rajoitukset todellisessa ympäristössä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 11,
+  "osa": "11.3",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-5"
+  ],
+  "paaluku": "fy5-5",
+  "aihe": "Avaruusteleskooppiin kohdistuvat gravitaatiovoimat voimakuviona",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-03-24",
+  "tehtava": 11,
+  "osa": "11.4",
+  "pisteet": 9,
+  "luvut": [
+   "fy5-3",
+   "fy5-4",
+   "fy5-5",
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Teleskoopin radan etäisyyden tarkistus liikeyhtälöllä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 6,
+  "osa": "6.1",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-10",
+   "fy5-14"
+  ],
+  "paaluku": "fy5-14",
+  "aihe": "Väliaineen merkitys äänen havaitsemiselle toisella planeetalla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 6,
+  "osa": "6.2",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-14"
+  ],
+  "paaluku": "fy5-14",
+  "aihe": "Äänen nopeuden taajuusriippuvuus eri kaasukehissä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 6,
+  "osa": "6.3",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-15"
+  ],
+  "paaluku": "fy5-15",
+  "aihe": "Intensiteettitason muutosta vastaava intensiteettien suhde",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 6,
+  "osa": "6.4",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-14",
+   "fy5-15"
+  ],
+  "paaluku": "fy5-15",
+  "aihe": "Kuulokokemus toisen planeetan kaasukehässä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 7,
+  "osa": "7.1",
+  "pisteet": 6,
+  "luvut": [
+   "fy5-3",
+   "fy5-4"
+  ],
+  "paaluku": "fy5-4",
+  "aihe": "Varattujen hiukkasten ympyräradat magneettikentässä ja niiden erot",
+  "varmuus": "R",
+  "huom": "Pääosin FY6, säde ja kiertoaika liikeyhtälöstä"
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 7,
+  "osa": "7.2",
+  "pisteet": 5,
+  "luvut": [
+   "fy5-4"
+  ],
+  "paaluku": "fy5-4",
+  "aihe": "Ruuviviivarata, kun sähkökenttä lisätään magneettikentän rinnalle",
+  "varmuus": "R",
+  "huom": "Ympyräliikkeen ja kiihtyvän liikkeen yhdistelmä"
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 9,
+  "osa": "9.1",
+  "pisteet": 12,
+  "luvut": [
+   "fy5-1",
+   "fy5-2"
+  ],
+  "paaluku": "fy5-2",
+  "aihe": "Juoksupyöränosturin momentit ja nostamiseen tarvittava asento",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-3"
+  ],
+  "paaluku": "fy5-3",
+  "aihe": "Kuorman nopeus ja teho juoksupyörän pyörimisestä",
+  "varmuus": "V",
+  "huom": "Lisäksi FY4:n teho"
+ },
+ {
+  "kerta": "2023-09-13",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-1",
+   "fy5-2"
+  ],
+  "paaluku": "fy5-2",
+  "aihe": "Nosturin nostokyvyn parantaminen momentteja muuttamalla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-3"
+  ],
+  "paaluku": "fy5-3",
+  "aihe": "Eksoplaneetan kiertoaika tähden valokäyrästä",
+  "varmuus": "R",
+  "huom": "Vain jaksonajan määrittäminen"
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 5,
+  "osa": "5.3",
+  "pisteet": 8,
+  "luvut": [
+   "fy5-3",
+   "fy5-4",
+   "fy5-5",
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Eksoplaneetan voimakuvio ja kiertoradan säde",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 10,
+  "osa": "10.1",
+  "pisteet": 6,
+  "luvut": [
+   "fy5-3",
+   "fy5-4"
+  ],
+  "paaluku": "fy5-4",
+  "aihe": "Pienin nopeus pystysilmukan huipulla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2024-03-27",
+  "tehtava": 10,
+  "osa": "10.3",
+  "pisteet": 7,
+  "luvut": [
+   "fy5-4"
+  ],
+  "paaluku": "fy5-4",
+  "aihe": "Auton selviytyminen silmukasta, kun vastusvoimat hidastavat",
+  "varmuus": "V",
+  "huom": "Lisäksi FY4:n energiaperiaate"
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 5,
+  "osa": "5.1",
+  "pisteet": 6,
+  "luvut": [
+   "fy5-5"
+  ],
+  "paaluku": "fy5-5",
+  "aihe": "Kuiden ja planeetan välisten gravitaatiovoimien vertailu",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 9,
+  "luvut": [
+   "fy5-3",
+   "fy5-4",
+   "fy5-5",
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Planeetan massa kuiden kiertoradoista",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 9,
+  "osa": "9.2",
+  "pisteet": 1,
+  "luvut": [
+   "fy5-7",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Liikkeen mallin tunnistaminen trampoliinin kosketusvaiheessa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 9,
+  "osa": "9.4",
+  "pisteet": 1,
+  "luvut": [
+   "fy5-7",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Liikkeen mallin vaihtumishetki trampoliinihypyssä",
+  "varmuus": "R",
+  "huom": "Harmonisen ja tasaisesti kiihtyvän vaiheen erottaminen"
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 9,
+  "osa": "9.6",
+  "pisteet": 7,
+  "luvut": [
+   "fy5-7",
+   "fy5-8",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Suurin amplitudi, jolla hyppääjä pysyy trampoliinissa kiinni",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Venytyskokeen pituusmittauksen puutteen korjaaminen",
+  "varmuus": "R",
+  "huom": "Yleinen mittaustaito jousivakiokokeessa"
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 11,
+  "osa": "11.2",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Kesken vaihdetun kuminauhan vaikutus mittaussarjaan",
+  "varmuus": "R",
+  "huom": "Yleinen mittaustaito jousivakiokokeessa"
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 11,
+  "osa": "11.3",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Venymäkuvaajan keksityn mittauspisteen virhe",
+  "varmuus": "R",
+  "huom": "Kuvaajan käsittely jousivoimakokeessa"
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 11,
+  "osa": "11.4",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Jousivakion määrittäminen koko mittausaineistosta",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2024-09-24",
+  "tehtava": 11,
+  "osa": "11.5",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Lineaarisen voimamallin pätevyysalueen rajaaminen",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 5,
+  "osa": "5.1",
+  "pisteet": 11,
+  "luvut": [
+   "fy5-1",
+   "fy5-2"
+  ],
+  "paaluku": "fy5-2",
+  "aihe": "Nosturiauton telaketjujen tukivoimat tasapainoehdoista",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-1",
+   "fy5-2"
+  ],
+  "paaluku": "fy5-2",
+  "aihe": "Nosturin kaatuminen momenttien avulla ja sen estäminen",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 10,
+  "osa": "10.1",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-4"
+  ],
+  "paaluku": "fy5-4",
+  "aihe": "Ilman liike pyöritettävässä putkessa",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 10,
+  "osa": "10.2",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-10",
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Avoimen putken ylävärähtelyjen kertaluvut spektristä",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 10,
+  "osa": "10.3",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-10",
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Putken venyminen ominaistaajuuksien muutoksen perusteella",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 10,
+  "osa": "10.4",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-4",
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Pyörimisnopeuden vaikutus putkessa soiviin taajuuksiin",
+  "varmuus": "R",
+  "huom": "Normaalikiihtyvyys ja ominaistaajuudet, virtausmekaniikka lisänä"
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 10,
+  "osa": "10.5",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-7",
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Soivan ylävärähtelyn kertaluku ilman virtausnopeudesta",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 11,
+  "osa": "11.1",
+  "pisteet": 8,
+  "luvut": [
+   "fy5-3",
+   "fy5-4",
+   "fy5-5",
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Asteroidin kuun ratanopeus kiertoajan avulla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-03-21",
+  "tehtava": 11,
+  "osa": "11.2",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-3",
+   "fy5-6"
+  ],
+  "paaluku": "fy5-6",
+  "aihe": "Ratanopeuden muutos kiertoajan muuttuessa törmäyksessä",
+  "varmuus": "V",
+  "huom": "Radan säde riippuu nopeudesta gravitaation kautta"
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 5,
+  "osa": "5.1",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-12",
+   "fy5-14"
+  ],
+  "paaluku": "fy5-14",
+  "aihe": "Kahden äänen yhdessä tuottaman painekuvaajan tulkinta",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-12"
+  ],
+  "paaluku": "fy5-12",
+  "aihe": "Kahden pistelähteen aaltojen interferenssi vedenpinnalla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 5,
+  "osa": "5.3",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-11",
+   "fy5-12"
+  ],
+  "paaluku": "fy5-12",
+  "aihe": "Aaltopulssien heijastuminen kiinteästä päästä ja yhteisvaikutus",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 5,
+  "osa": "5.4",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-14"
+  ],
+  "paaluku": "fy5-14",
+  "aihe": "Äänen painesignaalia vastaavan spektrin tunnistaminen",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 5,
+  "osa": "5.5",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-10"
+  ],
+  "paaluku": "fy5-10",
+  "aihe": "Jousessa etenevän aallon laji ja aallonpituus",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2025-09-17",
+  "tehtava": 9,
+  "osa": "9.3",
+  "pisteet": 6,
+  "luvut": [
+   "fy5-10",
+   "fy5-13"
+  ],
+  "paaluku": "fy5-13",
+  "aihe": "Kalan uimarakon resonanssi suljetun putken mallilla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 5,
+  "osa": "5.1",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-7",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Jousivärähtelijän suurimman nopeuden sijainti",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-8",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Jousivärähtelijän suurin nopeus suureiden avulla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 5,
+  "osa": "5.3",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-8",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Jousivärähtelijän suurimman kiihtyvyyden sijainti",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 5,
+  "osa": "5.4",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-8",
+   "fy5-9"
+  ],
+  "paaluku": "fy5-9",
+  "aihe": "Jousivärähtelijän suurin kiihtyvyys suureiden avulla",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 5,
+  "osa": "5.5",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-7"
+  ],
+  "paaluku": "fy5-7",
+  "aihe": "Värähtelijän yhdessä jaksossa kulkema matka",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 5,
+  "osa": "5.6",
+  "pisteet": 2,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Rinnan kytkettyjen jousien yhteinen jousivakio",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-03-25",
+  "tehtava": 5,
+  "osa": "5.7",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-8"
+  ],
+  "paaluku": "fy5-8",
+  "aihe": "Peräkkäin kytkettyjen jousien yhteinen jousivakio",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 4,
+  "osa": "4.1",
+  "pisteet": 4,
+  "luvut": [
+   "fy5-2"
+  ],
+  "paaluku": "fy5-2",
+  "aihe": "Ripustetun lankun voimakuvio vaikutuspisteineen",
+  "varmuus": "R",
+  "huom": "Jäykän kappaleen tasapaino, momenttia ei lasketa"
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 4,
+  "osa": "4.3",
+  "pisteet": 7,
+  "luvut": [
+   "fy5-2"
+  ],
+  "paaluku": "fy5-2",
+  "aihe": "Ripustetun lankun ja punnuksen tasapainon rajatapaus",
+  "varmuus": "R",
+  "huom": "Ratkeaa symmetrialla ja voimaehdoilla"
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 5,
+  "osa": "5.1",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-12"
+  ],
+  "paaluku": "fy5-12",
+  "aihe": "Mekaanisten aaltojen interferenssin käsite",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 5,
+  "osa": "5.2",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-11"
+  ],
+  "paaluku": "fy5-11",
+  "aihe": "Mekaanisten aaltojen diffraktion käsite",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 5,
+  "osa": "5.3",
+  "pisteet": 3,
+  "luvut": [
+   "fy5-11"
+  ],
+  "paaluku": "fy5-11",
+  "aihe": "Rannan muotoutuminen kapeasta aukosta leviävien aaltojen vaikutuksesta",
+  "varmuus": "V",
+  "huom": ""
+ },
+ {
+  "kerta": "2026-09-22",
+  "tehtava": 5,
+  "osa": "5.4",
+  "pisteet": 6,
+  "luvut": [
+   "fy5-11",
+   "fy5-12"
+  ],
+  "paaluku": "fy5-12",
+  "aihe": "Aaltokuvio aallonmurtajan takana diffraktion ja interferenssin avulla",
+  "varmuus": "V",
+  "huom": ""
+ }
+]

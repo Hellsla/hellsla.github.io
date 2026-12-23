@@ -36,7 +36,7 @@
     {
       "id": "fy8-14-L1-05",
       "level": 1,
-      "text": "A smoke detector contains americium-241 whose activity when new is $37\\,\\text{kBq}$. The half-life of americium-241 is $432\\,\\text{a}$. How large is the activity after $100\\,\\text{a}$? Give the answer in kilobecquerels.",
+      "text": "A smoke detector contains americium-241 whose activity when new is $37\\,\\text{kBq}$. The half-life of americium-241 is $433\\,\\text{a}$. How large is the activity after $100\\,\\text{a}$? Give the answer in kilobecquerels.",
       "answer": 32,
       "unit": "kBq",
       "tolerance": 0.02

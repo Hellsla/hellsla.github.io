@@ -13,9 +13,9 @@
  },
  {
   "expr": "window.simState.Ek",
-  "expected": 0.78172,
+  "expected": 0.70172,
   "tol": 0.01,
-  "note": "on load: E_k,max = 3,06 eV − 2,28 eV = 0,78 eV (sim-load-Ek)"
+  "note": "on load: E_k,max = 3,06 eV − 2,36 eV = 0,70 eV (sim-load-Ek)"
  },
  {
   "expr": "window.simState.n",
@@ -143,9 +143,9 @@
  },
  {
   "expr": "window.simState.Ek",
-  "expected": 0.78172,
+  "expected": 0.70172,
   "tol": 0.01,
-  "note": "koe 2: E_k,max stays 0,78 eV whatever the intensity"
+  "note": "koe 2: E_k,max stays 0,70 eV whatever the intensity"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],405); I(R[1],40);",
@@ -156,9 +156,9 @@
  },
  {
   "expr": "window.simState.Ek",
-  "expected": 0.78172,
+  "expected": 0.70172,
   "tol": 0.01,
-  "note": "koe 2: E_k,max stays 0,78 eV whatever the intensity"
+  "note": "koe 2: E_k,max stays 0,70 eV whatever the intensity"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],405); I(R[1],100);",
@@ -169,9 +169,9 @@
  },
  {
   "expr": "window.simState.Ek",
-  "expected": 0.78172,
+  "expected": 0.70172,
   "tol": 0.01,
-  "note": "koe 2: E_k,max stays 0,78 eV whatever the intensity"
+  "note": "koe 2: E_k,max stays 0,70 eV whatever the intensity"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],300); I(R[1],50);",
@@ -182,9 +182,9 @@
  },
  {
   "expr": "window.simState.Ek",
-  "expected": 1.853323,
+  "expected": 1.773323,
   "tol": 0.01,
-  "note": "koe 3: 300 nm gives E_k,max = 1.853 eV (koe3-300-Ek)"
+  "note": "koe 3: 300 nm gives E_k,max = 1.773 eV (koe3-300-Ek)"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],400); I(R[1],50);",
@@ -195,9 +195,9 @@
  },
  {
   "expr": "window.simState.Ek",
-  "expected": 0.819992,
+  "expected": 0.739992,
   "tol": 0.01,
-  "note": "koe 3: 400 nm gives E_k,max = 0.820 eV (koe3-400-Ek)"
+  "note": "koe 3: 400 nm gives E_k,max = 0.740 eV (koe3-400-Ek)"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],500); I(R[1],50);",
@@ -208,55 +208,55 @@
  },
  {
   "expr": "window.simState.Ek",
-  "expected": 0.199994,
+  "expected": 0.119994,
   "tol": 0.01,
-  "note": "koe 3: 500 nm gives E_k,max = 0.200 eV (koe3-500-Ek)"
+  "note": "koe 3: 500 nm gives E_k,max = 0.120 eV (koe3-500-Ek)"
  },
  {
-  "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],540); I(R[1],50);",
+  "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],520); I(R[1],50);",
   "expr": "window.simState.E",
-  "expected": 2.29629,
+  "expected": 2.384609,
   "tol": 0.01,
-  "note": "koe 3: 540 nm gives E = 2.30 eV (koe3-540-E)"
+  "note": "koe 3: 520 nm gives E = 2.38 eV (koe3-520-E)"
  },
  {
   "expr": "window.simState.Ek",
-  "expected": 0.01629,
+  "expected": 0.024609,
   "tol": 0.01,
-  "note": "koe 3: 540 nm gives E_k,max = 0.016 eV (koe3-540-Ek)"
+  "note": "koe 3: 520 nm gives E_k,max = 0.025 eV (koe3-520-Ek)"
  },
  {
-  "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],545); I(R[1],50);",
+  "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],530); I(R[1],50);",
   "expr": "window.simState.emits",
   "expected": 0,
   "tol": 0,
-  "note": "koe 3: 545 nm is beyond the threshold 544 nm: nothing is freed"
+  "note": "koe 3: 530 nm is beyond the threshold 525 nm: nothing is freed"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],600); I(R[1],50);",
   "expr": "window.simState.emits",
   "expected": 0,
   "tol": 0,
-  "note": "koe 3: 600 nm is beyond the threshold 544 nm: nothing is freed"
+  "note": "koe 3: 600 nm is beyond the threshold 525 nm: nothing is freed"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],200); I(R[1],100);",
   "expr": "window.simState.Ek",
-  "expected": 3.919984,
+  "expected": 3.839984,
   "tol": 0.01,
   "note": "200 nm on Na: E_k,max = 6,20 eV − W (sim-200-Na-Ek)"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Mg'); I(R[0],200); I(R[1],100);",
   "expr": "window.simState.Ek",
-  "expected": 2.519984,
+  "expected": 2.539984,
   "tol": 0.01,
   "note": "200 nm on Mg: E_k,max = 6,20 eV − W (sim-200-Mg-Ek)"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Zn'); I(R[0],200); I(R[1],100);",
   "expr": "window.simState.Ek",
-  "expected": 1.889984,
+  "expected": 1.859984,
   "tol": 0.01,
   "note": "200 nm on Zn: E_k,max = 6,20 eV − W (sim-200-Zn-Ek)"
  },
@@ -265,7 +265,7 @@
   "expr": "window.simState.emits",
   "expected": 0,
   "tol": 0,
-  "note": "zinc: 300 nm (4,13 eV) is below W = 4,31 eV, threshold 288 nm"
+  "note": "zinc: 300 nm (4,13 eV) is below W = 4,34 eV, threshold 286 nm"
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Zn'); I(R[0],285); I(R[1],50);",
@@ -290,7 +290,7 @@
  },
  {
   "setup": "document.getElementById('sim-root').scrollIntoView({block:'center'}); const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const S=[...document.querySelectorAll('#sim-root select')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(S[0],'Na'); I(R[0],405); I(R[1],50); I(S[1],'2');",
-  "expr": "(() => { const S=[...document.querySelectorAll('#sim-root select')]; return S[1].value==='2' && Math.abs(window.simState.Ek-0.78172)<0.01 ? 1 : 0 })()",
+  "expr": "(() => { const S=[...document.querySelectorAll('#sim-root select')]; return S[1].value==='2' && Math.abs(window.simState.Ek-0.70172)<0.01 ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
   "note": "the speed select changes only the pace; the readings stay"
