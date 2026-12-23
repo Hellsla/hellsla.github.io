@@ -56,7 +56,7 @@ def bounce():
 def types():
     """The page's seven icons, larger, in three rows."""
     page = _page()
-    f = Fig("kal21-types", 640, "Kaavakuva: seitsemän energialajia esimerkein: potentiaali-, liike-, lämpö-, kemiallinen, säteily-, sähkö- ja ydinenergia.", size=34)
+    f = Fig("kal21-types", 680, "Kaavakuva: seitsemän energialajia esimerkein: potentiaali-, liike-, lämpö-, kemiallinen, säteily-, sähkö- ja ydinenergia.", size=34)
 
     def place(cx, cy, k=1.7):
         f.add(f'<g transform="translate({cx},{cy}) scale({k})">')

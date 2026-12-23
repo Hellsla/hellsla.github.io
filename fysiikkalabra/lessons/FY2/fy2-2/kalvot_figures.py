@@ -108,14 +108,14 @@ def ladder():
 
 
 def battery():
-    f = Fig("kal22-battery", 600, "Kaavakuva: tyhjenevä akku, josta energia päätyy lämpöenergiana ympäristöön.", size=42)
+    f = Fig("kal22-battery", 600, "Kaavakuva: tyhjenevä akku, josta energia päätyy lämpöenergiana ympäristöön.", size=42, width=660)
     f.rect(100, 150, 200, 380, "#fffdf8", INK, 8, rx=20)
     f.rect(160, 110, 80, 40, INK, INK, 4, rx=8)
     f.rect(120, 430, 160, 80, HEAT_LIGHT, INK, 3, rx=8)
     f.block_arrow(330, 340, 470, 340, HOT, shaft=44, head=100, headlen=54)
     for x in (410, 470, 530): f.path(f"M{x},250 q-22,-30 0,-60 q22,-30 0,-60", "none", HOT, 7)
     f.tex(200, 570, r"\text{akku}", "middle", INK, 44, 200)
-    f.tex(440, 430, r"\text{lämpöenergia}", "middle", HOT, 40, 300)
+    f.tex(486, 430, r"\text{lämpöenergia}", "middle", HOT, 40, 320)
     return f.svg()
 
 
