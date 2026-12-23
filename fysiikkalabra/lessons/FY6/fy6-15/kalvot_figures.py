@@ -125,3 +125,16 @@ def _merkki(k):
 
 
 FIGURES.update({f"merkki-{k}": _merkki(k) for k in (1, 2, 3)})
+
+
+def _room(figure, left=0, right=0):
+    """The same figure with a wider view box, so that no label is cut at its edge on a slide."""
+    def draw():
+        svg = figure()
+        x, y, w, h = map(float, re.search(r'viewBox="([^"]*)"', svg).group(1).split())
+        return re.sub(r'viewBox="[^"]*"', f'viewBox="{x - left:g} {y:g} {w + left + right:g} {h:g}"', svg, count=1)
+    return draw
+
+FIGURES["maadoitus"] = _room(P.FIGURES["maadoitus"], left=8)
+FIGURES["vikavirtasuoja"] = _room(P.FIGURES["vikavirtasuoja"], left=42)
+FIGURES["vaikutukset"] = _room(P.FIGURES["vaikutukset"], right=26)

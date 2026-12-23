@@ -201,3 +201,15 @@ def branches():
 
 FIGURES = {"mixed-steps": mixed_steps, "both": both, "branches": branches, "title": title, "series-q": series_q, "par-q": par_q, "broken-series": broken_series, "broken-parallel": broken_parallel,
            "replace": replace, "low-high": low_high, "two-series": two_series, "example": example, "example-i": example_i}
+
+
+def _room(figure, left=0, right=0):
+    """The same figure with a wider view box, so that no label is cut at its edge on a slide."""
+    def draw():
+        svg = figure()
+        x, y, w, h = map(float, re.search(r'viewBox="([^"]*)"', svg).group(1).split())
+        return re.sub(r'viewBox="[^"]*"', f'viewBox="{x - left:g} {y:g} {w + left + right:g} {h:g}"', svg, count=1)
+    return draw
+
+for _k in ("series-q", "par-q", "broken-series", "broken-parallel", "low-high", "two-series", "example", "example-i"):
+    FIGURES[_k] = _room(FIGURES[_k], left=10)

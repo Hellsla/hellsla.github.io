@@ -251,3 +251,14 @@ def bands():
 FIGURES = {"title": title, "gaps": gaps, "readings": readings, "across": across, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d,
            "reversed": reversed_leads, "ammeter-across": ammeter_across, "volt-series": volt_series, "ranges": ranges,
            "two-displays": two_displays, "small": small_reading, "big": big_range, "multimeter": multimeter, "wrong": wrong, "bands": bands, "limit": limit}
+
+
+def _room(figure, left=0, right=0):
+    """The same figure with a wider view box, so that no label is cut at its edge on a slide."""
+    def draw():
+        svg = figure()
+        x, y, w, h = map(float, re.search(r'viewBox="([^"]*)"', svg).group(1).split())
+        return re.sub(r'viewBox="[^"]*"', f'viewBox="{x - left:g} {y:g} {w + left + right:g} {h:g}"', svg, count=1)
+    return draw
+
+FIGURES["bands"] = _room(FIGURES["bands"], right=10)
