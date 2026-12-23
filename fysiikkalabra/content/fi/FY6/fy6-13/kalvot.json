@@ -1,0 +1,477 @@
+{
+ "title": "Kondensaattori ja sen energia",
+ "calc": {},
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 13",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Kapasitanssi** $C$",
+    "Kondensaattorin **energia** $W$",
+    "**Läpilyöntilujuus** $E_\\text{max}$"
+   ],
+   "notes": "Paljasta ensin kenttä, sitten levyjen etäisyys $d$. Kertaa: homogeenisen kentän voimakkuus on $E = \\tfrac{U}{d}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "herata",
+   "title": "Miksi salama latautuu sekunteja?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/fy6-13-hero.webp",
+     "alt": "Kamera kolmijalalla, salamavalo välähtää; vieressä kaksi paristoa.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Kameran salama latautuu muutaman sekunnin.",
+     "f": false
+    },
+    {
+     "p": "Välähdys kestää noin **millisekunnin**.",
+     "f": false
+    },
+    {
+     "p": "**Mihin energia kerätään, ja miksi kerääminen on niin paljon hitaampaa?**"
+    }
+   ],
+   "notes": "Kerää arvaukset taululle. Niihin palataan esimerkissä: paristot jaksavat antaa vain pientä tehoa."
+  },
+  {
+   "type": "tilanne",
+   "id": "rakenne",
+   "title": "Kaksi johdelevyä ja niiden välissä eriste",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/structure",
+     "crop": "30 25 560 325",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Lähde siirtää elektroneja levystä toiseen johtimia pitkin."
+    },
+    {
+     "p": "Levyjen varaukset ovat $+Q$ ja $-Q$."
+    },
+    {
+     "p": "Varaukset **eivät kulje eristeen läpi**."
+    },
+    {
+     "p": "Välissä on homogeeninen kenttä, $E = \\dfrac{U}{d}$."
+    }
+   ],
+   "notes": "Plusnapaan kytketystä levystä elektroneja poistuu, miinusnapaan kytkettyyn levyyn tulee yhtä paljon lisää."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kapasitanssi",
+   "title": "Kondensaattori ja kapasitanssi",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Kondensaattori** on kaksi johdekappaletta, joiden välissä on **eriste**.",
+     "f": false
+    },
+    {
+     "p": "Varaus on suoraan verrannollinen jännitteeseen."
+    },
+    {
+     "math": "C = \\frac{Q}{U}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$C$",
+       "kapasitanssi ($\\text{F}$)"
+      ],
+      [
+       "$Q$",
+       "varaus ($\\text{C}$)"
+      ],
+      [
+       "$U$",
+       "jännite ($\\text{V}$)"
+      ]
+     ],
+     "f": "k"
+    },
+    {
+     "p": "$1\\,\\text{F} = 1\\,\\tfrac{\\text{C}}{\\text{V}}$. $C$ ei riipu jännitteestä eikä varauksesta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/double",
+     "f": false
+    }
+   ],
+   "notes": "$Q$ on toisen levyn varauksen suuruus. Kondensaattorin kokonaisvaraus on nolla. Tavalliset kapasitanssit ovat mikro-, nano- tai pikofaradeja: $470\\,\\mu\\text{F} = 470 \\cdot 10^{-6}\\,\\text{F}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "lataus",
+   "title": "Lataus ja purkautuminen vastuksen kautta",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-13/lataus",
+     "crop": "30 6 530 408",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Lataus:** aluksi virta on suurin, ja se pienenee nollaan."
+    },
+    {
+     "p": "Kondensaattorin jännite $U_C$ nousee kohti lähteen jännitettä $U_0$."
+    },
+    {
+     "p": "**Purkautuminen:** virta on suurin alussa ja **vastakkaissuuntainen**."
+    },
+    {
+     "p": "Suurempi resistanssi: hitaampi lataus ja purkautuminen."
+    }
+   ],
+   "notes": "Kysy ennen paljastusta: mikä on $U_C$ heti latauksen alussa? (Nolla, koko lähteen jännite on vastuksen yli.) Virta kulkee vain johtimissa, ei eristeen läpi."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "levy",
+   "title": "Levykondensaattori",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "C = \\frac{\\varepsilon_0 \\varepsilon_\\text{r} A}{d}",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$A$",
+       "levyn pinta-ala ($\\text{m}^2$)"
+      ],
+      [
+       "$d$",
+       "levyjen etäisyys ($\\text{m}$)"
+      ],
+      [
+       "$\\varepsilon_0$",
+       "sähkövakio $8{,}854 \\cdot 10^{-12}\\,\\text{F/m}$"
+      ],
+      [
+       "$\\varepsilon_\\text{r}$",
+       "eristeen suhteellinen permittiivisyys"
+      ]
+     ]
+    },
+    {
+     "p": "Suuret levyt, pieni etäisyys ja eriste **kasvattavat** kapasitanssia."
+    },
+    {
+     "p": "Pätee, kun $d$ on pieni levyjen kokoon verrattuna ja eriste täyttää välin."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plates",
+     "f": false
+    }
+   ],
+   "notes": "Perustele: suuremmille levyille mahtuu enemmän varausta samalla kentällä. Lähempänä sama jännite tekee voimakkaamman kentän, joka vaatii enemmän varausta."
+  },
+  {
+   "type": "tilanne",
+   "id": "eriste",
+   "title": "Eriste polarisoituu",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-13/eriste",
+     "crop": "30 5 545 345",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Molekyylien elektronit siirtyvät hieman kohti positiivista levyä."
+    },
+    {
+     "p": "Pintavaraukset heikentävät kenttää."
+    },
+    {
+     "p": "Samalla varauksella jännite on pienempi, joten $C$ on **suurempi**."
+    },
+    {
+     "p": "$\\varepsilon_\\text{r}$: ilma $1{,}0$, teflon $2{,}1$, paperi $3{,}7$, lasi $5{,}6$."
+    }
+   ],
+   "notes": "Taulukon arvot ovat likimääräisiä. $\\varepsilon_\\text{r}$ kertoo, kuinka moninkertaiseksi eriste kasvattaa kapasitanssia tyhjiöön verrattuna."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-u",
+   "title": "Lähde irrotetaan ja levyjen väli täytetään lasilla. Miten jännite muuttuu?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Ilmaeristeinen kondensaattori on ladattu $1{,}0\\,\\text{kV}$:n jännitteeseen.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/u-up"
+      },
+      {
+       "fig": "kalvo/u-down",
+       "right": true
+      },
+      {
+       "fig": "kalvo/u-same"
+      },
+      {
+       "fig": "kalvo/u-zero"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** varaus pysyy samana ja kapasitanssi kasvaa, joten $U = \\tfrac{Q}{C}$ pienenee noin ${n:koe3-lasi-U:2}\\,\\text{kV}$:iin."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkista seuraavaksi simulaatiolla."
+  },
+  {
+   "type": "kokeile",
+   "id": "simu",
+   "title": "Testaa: etäisyys, pinta-ala ja eriste",
+   "poster": "fy6-13/eriste",
+   "notes": "Ensin lähde kytkettynä: muuta vain etäisyyttä $d$, sitten pinta-alaa $A$. Sitten ennusteen testi: $U_0 = 1{,}0\\,\\text{kV}$, ilma, irrota lähde ja vaihda eristeeksi lasi: $Q$ pysyy, $U$ pienenee. Kytkettynä $U$ pysyy ja $Q$ kasvaa."
+  },
+  {
+   "type": "tilanne",
+   "id": "kytketty",
+   "title": "Kytketty vai irrotettu lähde?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/switch",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Eristelevy täyttää levyjen välin, ja $C$ kasvaa $\\varepsilon_\\text{r}$-kertaiseksi.",
+     "f": false
+    },
+    {
+     "p": "**Kytketty:** $U$ sama, $Q$ kasvaa, $W$ kasvaa."
+    },
+    {
+     "p": "**Irrotettu:** $Q$ sama, $U$ pienenee, $W$ pienenee."
+    }
+   ],
+   "notes": "Irrotetussa kondensaattorissa varaus ei voi muuttua. Kenttä vetää eristelevyä levyjen väliin ja tekee työtä."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-w",
+   "title": "Jännite kaksinkertaistetaan. Miten energia muuttuu?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Kytketyn kondensaattorin lähteen jännite nostetaan $0{,}50\\,\\text{kV}$:sta $1{,}0\\,\\text{kV}$:iin.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/e-two"
+      },
+      {
+       "fig": "kalvo/e-same"
+      },
+      {
+       "fig": "kalvo/e-four",
+       "right": true
+      },
+      {
+       "fig": "kalvo/e-half"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** sekä $Q$ että $U$ kaksinkertaistuvat: energia ${n:koe1-U0.5-W:2}\\,\\mu\\text{J} \\to {n:koe1-U1.0-W:2}\\,\\mu\\text{J}$."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee. Perustelu tulee näkyviin seuraavalla kalvolla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "energia",
+   "title": "Kondensaattorin energia",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "W = \\tfrac{1}{2} Q U = \\tfrac{1}{2} C U^2",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$W$ on energia ($\\text{J}$). Se on levyjen välisessä **sähkökentässä**."
+    },
+    {
+     "p": "Keskimääräinen jännite latauksessa on $\\tfrac{U}{2}$: kolmion pinta-ala."
+    },
+    {
+     "p": "Kun tyhjä kondensaattori ladataan vakiojännitelähteestä vastuksen kautta, lähde antaa energian $QU$, ja kondensaattoriin varastoituu **puolet**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "notes": "Toinen puoli muuttuu johtimien ja vastusten sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Puolet on tämän latausmallin tulos, ei yleinen laki. Sijoita $Q = CU$."
+  },
+  {
+   "type": "tilanne",
+   "id": "lapilyonti",
+   "title": "Läpilyöntilujuus",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/breakdown",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Liian voimakas kenttä: eriste alkaa johtaa ja syntyy kipinä."
+    },
+    {
+     "math": "U_\\text{max} = E_\\text{max} d",
+     "main": true
+    },
+    {
+     "p": "$E_\\text{max}$: ilma $3\\,\\text{MV/m}$, paperi $16\\,\\text{MV/m}$."
+    },
+    {
+     "p": "**Suuri kondensaattori voi olla vaarallinen myös irrotetussa laitteessa.**"
+    }
+   ],
+   "notes": "Esimerkki: $0{,}010\\,\\text{mm}$:n paperikerros kestää noin ${n:paper-Umax-V:3}\\,\\text{V}$. Avattua laitetta ei kosketa ennen kuin kondensaattorit on purettu."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Kameran salamalaite",
+   "box": "Esimerkki",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Salamalaitteen kondensaattorin kapasitanssi on $150\\,\\mu\\text{F}$, ja se ladataan jännitteeseen $300\\,\\text{V}$. Välähdys kestää $1{,}0\\,\\text{ms}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka paljon energiaa kondensaattoriin varastoituu?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suuri on keskimääräinen teho välähdyksen aikana?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy6/fy6-13-hero.webp",
+     "alt": "Kameran salamavalo välähtää.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "title": "Ratkaisu: kameran salamalaite",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$C = 150 \\cdot 10^{-6}\\,\\text{F}$, $U = 300\\,\\text{V}$, $t = 1{,}0 \\cdot 10^{-3}\\,\\text{s}$",
+     "f": false
+    },
+    {
+     "h": "a) Energia kapasitanssista ja jännitteestä"
+    },
+    {
+     "math": "W = \\tfrac{1}{2} C U^2",
+     "main": true
+    },
+    {
+     "math": "W = \\tfrac{1}{2} \\cdot 150 \\cdot 10^{-6}\\,\\text{F} \\cdot (300\\,\\text{V})^2 = {n:ex-W:3}\\,\\text{J}"
+    },
+    {
+     "h": "b) Sama energia vapautuu ajassa $t$"
+    },
+    {
+     "math": "P = \\frac{W}{t} = \\frac{{n:ex-W:3}\\,\\text{J}}{1{,}0 \\cdot 10^{-3}\\,\\text{s}} = {n:ex-P:3}\\,\\text{W}"
+    },
+    {
+     "answer": "$W \\approx {n:ex-W:3}\\,\\text{J}$ ja $P \\approx {n:ex-P-kW:2}\\,\\text{kW}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: $Q = CU = {n:ex-Q:2}\\,\\text{C}$ ja $\\tfrac{1}{2} Q U$ antaa saman. Jos teho latauksessa on noin $2\\,\\text{W}$, lataus kestää vähintään ${n:ex-charge-2W:2}\\,\\text{s}$: vastaus alun kysymykseen."
+  },
+  {
+   "type": "pohdi",
+   "id": "varattu",
+   "title": "Onko ladattu kondensaattori varautunut? Kuka on oikeassa?",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Aino:** on, se on täynnä varausta.",
+     "f": false
+    },
+    {
+     "p": "**Bea:** kokonaisvaraus on nolla, mutta siinä on energiaa.",
+     "f": false
+    },
+    {
+     "p": "**Cem:** virta kulkee sen läpi, joten varaus ei jää siihen.",
+     "f": false
+    },
+    {
+     "p": "**Bea.** Lähde vain siirtää varausta levyltä toiselle: $+Q$ ja $-Q$. Eristeen läpi varaus ei kulje.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/neutral",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kysy lisäksi: kasvaako $C$, kun jännite kasvaa? (Ei.)"
+  }
+ ]
+}
