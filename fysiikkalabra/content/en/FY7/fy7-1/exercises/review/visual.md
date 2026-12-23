@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: be9af7674a8290ed
+CONTENT-HASH: e1b914c12d09a5ee
 
 ## Blocking
 
@@ -7,9 +7,10 @@ CONTENT-HASH: be9af7674a8290ed
 - none
 
 ## Checked
-- Delta: translated sum-grid aria-label and the changed solution sentences.
-- Own 390 px renders of preview/en/fy7-1.html: sum-grid figure, the answer/reasonableness block with the doubled distance, the magnetometer solution, the pole-naming solution; aria-label read (natural English).
-- 1280 px not re-inspected; unchanged text and figures rely on the last PASS. No KaTeX errors, page width 390 px.
+- Delta: the new wrong-answer feedback texts in exercises.json.
+- Rendered preview/en/fy7-1.html myself at 390 and 1280 px and entered every listed mistake value (all 11 forms that have mistakes, the nine changed ones included): each feedback shows, no overflow, no page errors.
+- Opened the 390 px feedback cards of the nine changed tasks, and at 1280 px those for 51.19, 13 and 39.
+- Surrounding layout: fy7-1-stage-exercises-390-1.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish (English) 5 · accessibility 4
