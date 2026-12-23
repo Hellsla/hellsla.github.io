@@ -309,7 +309,7 @@
        "text": "Nimesin virhelähteen. Kirjoitin, siirtääkö se pisteitä mallin $\\tfrac{hf}{e}$ yläpuolelle vai alapuolelle.",
        "tag": "experiment",
        "points": 1,
-       "detail": "Esimerkiksi LEDin spektri on leveä. Energia-aukko on huipun fotonin energiaa pienempi."
+       "detail": "Esimerkiksi LEDin spektri on leveä. Energia-aukko on huipun fotonin energiaa pienempi. Energia-aukko on pienin energia, jolla LED alkaa tuottaa valoa."
       },
       {
        "text": "Kirjoitin, miten virhe vaikuttaa kulmakertoimeen ja $h$:n arvoon.",
