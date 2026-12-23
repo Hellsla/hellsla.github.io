@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Magnetic flux",
+ "variantit": {
+  "vuo": {
+   "tilanne": {
+    "*": "A loop of wire with area ${{A}}\\,\\text{cm}^2$ is in a uniform magnetic field of flux density ${{B}}\\,\\text{T}$. The field makes an angle of ${{al}}^\\circ$ with the normal of the loop's plane."
+   },
+   "kysymys": "How large is the magnetic flux through the loop? Answer in $\\text{mWb}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $B={{B}}\\,\\text{T}$, $A={{A}}\\,\\text{cm}^2$, $\\alpha={{al}}^\\circ$. Asked: the magnetic flux $\\Phi$.",
+    "**Principle.** The flux counts the field lines that pass through the loop. Only the component of the field perpendicular to the loop's plane goes through it.",
+    "**Formula.** $\\Phi=BA\\cos\\alpha$",
+    "**Conversions.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$ and $1\\,\\text{mWb}=10^{-3}\\,\\text{Wb}$.",
+    "**Substitution.** $\\Phi={{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot\\cos {{al}}^\\circ$",
+    "**Answer.** $\\Phi={{a}}\\,\\text{mWb}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The flux is smaller than $BA$ because the loop is tilted in the field."
+   ],
+   "kuva_alt": "Three pictures side by side: horizontal field lines point to the right, with a loop among them. In the first the loop stands upright across the field, in the second it is tilted and in the third it lies flat along the field."
+  },
+  "kentta": {
+   "tilanne": {
+    "*": "The magnetic flux through a loop of area ${{A}}\\,\\text{cm}^2$ is ${{P}}\\,\\text{mWb}$. The field makes an angle of ${{al}}^\\circ$ with the normal of the loop's plane."
+   },
+   "kysymys": "How large is the magnetic flux density?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Phi={{P}}\\,\\text{mWb}$, $A={{A}}\\,\\text{cm}^2$, $\\alpha={{al}}^\\circ$. Asked: the flux density $B$.",
+    "**Principle.** The flux counts the field lines that pass through the loop. Only the component of the field perpendicular to the loop's plane goes through it.",
+    "**Formula.** $\\Phi=BA\\cos\\alpha\\;\\Rightarrow\\; B=\\dfrac{\\Phi}{A\\cos\\alpha}$",
+    "**Conversions.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$ and $1\\,\\text{mWb}=10^{-3}\\,\\text{Wb}$.",
+    "**Substitution.** $B=\\dfrac{ {{P}}\\cdot10^{-3}\\,\\text{Wb}}{ {{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot\\cos {{al}}^\\circ}$",
+    "**Answer.** $B={{a}}\\,\\text{T}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The field is larger than $\\Phi:A$ because the loop is tilted and only part of the field goes through it."
+   ],
+   "kuva_alt": "Three pictures side by side: horizontal field lines point to the right, with a loop among them. In the first the loop stands upright across the field, in the second it is tilted and in the third it lies flat along the field."
+  },
+  "kulma": {
+   "tilanne": {
+    "*": "The magnetic flux through a loop of area ${{A}}\\,\\text{cm}^2$ is ${{P}}\\,\\text{mWb}$ in a uniform magnetic field of flux density ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "How large is the angle between the field and the normal of the loop? Answer in degrees.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\Phi={{P}}\\,\\text{mWb}$, $B={{B}}\\,\\text{T}$, $A={{A}}\\,\\text{cm}^2$. Asked: the angle $\\alpha$.",
+    "**Principle.** The flux counts the field lines that pass through the loop. Only the component of the field perpendicular to the loop's plane goes through it.",
+    "**Formula.** $\\Phi=BA\\cos\\alpha\\;\\Rightarrow\\;\\cos\\alpha=\\dfrac{\\Phi}{BA}$",
+    "**Conversions.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$ and $1\\,\\text{mWb}=10^{-3}\\,\\text{Wb}$.",
+    "**Substitution.** $\\cos\\alpha=\\dfrac{ {{P}}\\cdot10^{-3}\\,\\text{Wb}}{ {{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2}$",
+    "**Answer.** $\\alpha={{a}}^\\circ$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The flux is smaller than $BA$, so the angle is larger than $0^\\circ$."
+   ],
+   "kuva_alt": "Three pictures side by side: horizontal field lines point to the right, with a loop among them. In the first the loop stands upright across the field, in the second it is tilted and in the third it lies flat along the field."
+  }
+ },
+ "virheet": {
+  "vuo-ei-cos": "The loop is tilted: multiply by $\\cos\\alpha$, where the angle is measured from the normal.",
+  "vuo-sin": "The angle is between the field and the normal of the loop, so the formula has $\\cos\\alpha$.",
+  "vuo-cm2": "Convert the area to square metres before substituting.",
+  "kentta-ei-cos": "Only part of the field goes through the loop: divide by $\\cos\\alpha$ as well.",
+  "kentta-sin": "The angle is measured from the normal, so the formula has $\\cos\\alpha$.",
+  "kulma-sin": "The flux formula has the cosine of the angle between the normal and the field, not the sine."
+ }
+}

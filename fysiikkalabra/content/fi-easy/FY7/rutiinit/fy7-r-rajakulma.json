@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "nimi": "Rajakulma",
+ "variantit": {
+  "kulma": {
+   "tilanne": {
+    "ilma": "Valo kulkee läpinäkyvässä aineessa. Aineen taitekerroin on $n_1={{n1}}$. Valo tulee aineen ja ilman rajalle. Ilman taitekerroin on $n_2={{n2}}$.",
+    "kerros": "Valo kulkee nesteessä. Nesteen taitekerroin on $n_1={{n1}}$. Valo tulee toisen nesteen rajalle. Toisen nesteen taitekerroin on $n_2={{n2}}$."
+   },
+   "kysymys": "Kuinka suuri on rajakulma? Vastaa asteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $n_1={{n1}}$, $n_2={{n2}}$. Kysytty: rajakulma $\\alpha_\\text{r}$.",
+    "**Periaate.** Rajakulmassa taittunut säde kulkee pitkin rajapintaa (taitekulma on $90^\\circ$). Jos tulokulma on suurempi, koko valo heijastuu takaisin.",
+    "**Kaava.** $n_1\\sin\\alpha_\\text{r}=n_2\\sin90^\\circ\\;\\Rightarrow\\;\\sin\\alpha_\\text{r}=\\dfrac{n_2}{n_1}$",
+    "**Muunnokset.** Ei tarvita. Taitekertoimella ei ole yksikköä.",
+    "**Laskeminen.** $\\alpha_\\text{r}=\\arcsin\\dfrac{ {{n2}}}{ {{n1}}}$",
+    "**Vastaus.** $\\alpha_\\text{r}={{a}}^\\circ$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Rajakulma on olemassa, koska $n_1>n_2$. Jos taitekertoimien ero on suuri, rajakulma on pieni."
+   ],
+   "kuva_alt": "Sinisen aineen pohjalla on lamppu. Siitä lähtee kolme sädettä ylöspäin. Yksi säde taittuu ulos, yksi kulkee pitkin pintaa ja yksi heijastuu takaisin. Katkoviivat ovat pinnan normaaleja."
+  },
+  "kerroin": {
+   "tilanne": {
+    "*": "Valo tulee läpinäkyvästä aineesta ilmaan ($n_2=1{,}00$). Rajakulma on ${{al}}^\\circ$."
+   },
+   "kysymys": "Mikä on aineen taitekerroin?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\alpha_\\text{r}={{al}}^\\circ$, $n_2=1{,}00$. Kysytty: taitekerroin $n_1$.",
+    "**Periaate.** Rajakulmassa taittunut säde kulkee pitkin rajapintaa (taitekulma on $90^\\circ$). Jos tulokulma on suurempi, koko valo heijastuu takaisin.",
+    "**Kaava.** $n_1\\sin\\alpha_\\text{r}=n_2\\sin90^\\circ\\;\\Rightarrow\\; n_1=\\dfrac{n_2}{\\sin\\alpha_\\text{r}}$",
+    "**Muunnokset.** Ei tarvita. Taitekertoimella ei ole yksikköä.",
+    "**Laskeminen.** $n_1=\\dfrac{1{,}00}{\\sin {{al}}^\\circ}$",
+    "**Vastaus.** $n_1={{a}}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Aineen taitekerroin on suurempi kuin ilman. Siksi koko valo voi heijastua takaisin."
+   ],
+   "kuva_alt": "Sinisen aineen pohjalla on lamppu. Siitä lähtee kolme sädettä ylöspäin. Yksi säde taittuu ulos, yksi kulkee pitkin pintaa ja yksi heijastuu takaisin. Katkoviivat ovat pinnan normaaleja."
+  }
+ },
+ "virheet": {
+  "kulma-suhde": "Luku $n_2:n_1$ on rajakulman sini. Laske kulma funktiolla $\\arcsin$.",
+  "kulma-tan": "Käytä siniä: $\\sin\\alpha_\\text{r}=n_2:n_1$. Tangentti kuuluu Brewsterin lakiin.",
+  "kerroin-sin": "Tämä on $\\sin\\alpha_\\text{r}$. Taitekerroin on sen käänteisluku, koska $n_1>1$.",
+  "kerroin-tan": "Rajakulman kaavassa on sini, ei tangentti."
+ }
+}

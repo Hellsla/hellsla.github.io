@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "nimi": "Critical angle",
+ "variantit": {
+  "kulma": {
+   "tilanne": {
+    "ilma": "Light travels in a transparent material ($n_1={{n1}}$) towards its boundary with air ($n_2={{n2}}$).",
+    "kerros": "Light travels in a liquid ($n_1={{n1}}$) towards its boundary with another liquid ($n_2={{n2}}$)."
+   },
+   "kysymys": "How large is the critical angle? Answer in degrees.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $n_1={{n1}}$, $n_2={{n2}}$. Asked: the critical angle $\\alpha_\\text{r}$.",
+    "**Principle.** At the critical angle the angle of refraction is $90^\\circ$: the refracted ray runs along the boundary. At larger angles of incidence the light is totally reflected.",
+    "**Formula.** $n_1\\sin\\alpha_\\text{r}=n_2\\sin90^\\circ\\;\\Rightarrow\\;\\sin\\alpha_\\text{r}=\\dfrac{n_2}{n_1}$",
+    "**Conversions.** None needed: a refractive index has no unit.",
+    "**Substitution.** $\\alpha_\\text{r}=\\arcsin\\dfrac{ {{n2}}}{ {{n1}}}$",
+    "**Answer.** $\\alpha_\\text{r}={{a}}^\\circ$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The critical angle exists because $n_1>n_2$. The larger the difference of the indices, the smaller the critical angle."
+   ],
+   "kuva_alt": "A lamp at the bottom of a blue material sends three rays towards its surface. The steepest ray refracts upwards, the middle one runs along the surface and the flattest is totally reflected back down. The dashed lines are normals of the surface."
+  },
+  "kerroin": {
+   "tilanne": {
+    "*": "At the boundary between a transparent material and air ($n_2=1.00$) the critical angle is ${{al}}^\\circ$."
+   },
+   "kysymys": "What is the refractive index of the material?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\alpha_\\text{r}={{al}}^\\circ$, $n_2=1.00$. Asked: the refractive index $n_1$.",
+    "**Principle.** At the critical angle the angle of refraction is $90^\\circ$: the refracted ray runs along the boundary. At larger angles of incidence the light is totally reflected.",
+    "**Formula.** $n_1\\sin\\alpha_\\text{r}=n_2\\sin90^\\circ\\;\\Rightarrow\\; n_1=\\dfrac{n_2}{\\sin\\alpha_\\text{r}}$",
+    "**Conversions.** None needed: a refractive index has no unit.",
+    "**Substitution.** $n_1=\\dfrac{1.00}{\\sin {{al}}^\\circ}$",
+    "**Answer.** $n_1={{a}}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The index is larger than that of air, so total internal reflection is possible."
+   ],
+   "kuva_alt": "A lamp at the bottom of a blue material sends three rays towards its surface. The steepest ray refracts upwards, the middle one runs along the surface and the flattest is totally reflected back down. The dashed lines are normals of the surface."
+  }
+ },
+ "virheet": {
+  "kulma-suhde": "The ratio $n_2:n_1$ is the sine of the critical angle, not the angle. Take the inverse function $\\arcsin$ of it.",
+  "kulma-tan": "The critical angle needs the sine: $\\sin\\alpha_\\text{r}=n_2:n_1$. The tangent belongs to Brewster's law.",
+  "kerroin-sin": "This is $\\sin\\alpha_\\text{r}$. The refractive index is its reciprocal, because $n_1>1$.",
+  "kerroin-tan": "The formula for the critical angle has the sine, not the tangent."
+ }
+}

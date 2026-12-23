@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Malus's law",
+ "variantit": {
+  "analysaattori": {
+   "tilanne": {
+    "*": "Polarised light with an intensity of ${{i0}}\\,\\text{W/m}^2$ enters an ideal polariser. The transmission axis of the polariser is at ${{al}}^\\circ$ to the polarisation direction of the light."
+   },
+   "kysymys": "How large is the intensity of the transmitted light?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I_0={{i0}}\\,\\text{W/m}^2$, $\\theta={{al}}^\\circ$. Asked: the intensity $I$.",
+    "**Principle.** The polariser passes only the component $E_0\\cos\\theta$ of the electric field along its axis, and the intensity is proportional to the square of the amplitude (Malus's law).",
+    "**Formula.** $I=I_0\\cos^2\\theta$",
+    "**Conversions.** None needed: the intensity stays in $\\text{W/m}^2$.",
+    "**Substitution.** $I={{i0}}\\,\\text{W/m}^2\\cdot\\cos^2 {{al}}^\\circ$",
+    "**Answer.** $I={{a}}\\,\\text{W/m}^2$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The transmitted intensity is smaller than the incoming one."
+   ],
+   "kuva_alt": "Two pairs of overlapping round films with straight lines on them. In the left pair both sets of lines are vertical and the shared area is slightly darker. In the right pair one set is vertical and the other horizontal, and the shared area is almost black."
+  },
+  "kulma": {
+   "tilanne": {
+    "*": "Polarised light with an intensity of ${{i0}}\\,\\text{W/m}^2$ enters an ideal polariser. The intensity of the transmitted light is ${{I}}\\,\\text{W/m}^2$."
+   },
+   "kysymys": "At what angle is the transmission axis to the polarisation direction of the light? Answer in degrees.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I_0={{i0}}\\,\\text{W/m}^2$, $I={{I}}\\,\\text{W/m}^2$. Asked: the angle $\\theta$.",
+    "**Principle.** The polariser passes only the component $E_0\\cos\\theta$ of the electric field along its axis, and the intensity is proportional to the square of the amplitude (Malus's law).",
+    "**Formula.** $I=I_0\\cos^2\\theta\\;\\Rightarrow\\;\\cos\\theta=\\sqrt{\\dfrac{I}{I_0}}$",
+    "**Conversions.** None needed: the intensity stays in $\\text{W/m}^2$.",
+    "**Substitution.** $\\cos\\theta=\\sqrt{\\dfrac{ {{I}}\\,\\text{W/m}^2}{ {{i0}}\\,\\text{W/m}^2}}$",
+    "**Answer.** $\\theta={{a}}^\\circ$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The smaller the part of the light that gets through, the larger the angle."
+   ],
+   "kuva_alt": "Two pairs of overlapping round films with straight lines on them. In the left pair both sets of lines are vertical and the shared area is slightly darker. In the right pair one set is vertical and the other horizontal, and the shared area is almost black."
+  },
+  "kaksi": {
+   "tilanne": {
+    "*": "Unpolarised light with an intensity of ${{i0}}\\,\\text{W/m}^2$ passes through two ideal polarisers. The angle between their transmission axes is ${{al}}^\\circ$."
+   },
+   "kysymys": "How large is the intensity of the light after the second polariser?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I_0={{i0}}\\,\\text{W/m}^2$, $\\theta={{al}}^\\circ$. Asked: the intensity $I_2$.",
+    "**Principle.** The first polariser passes half of the intensity of unpolarised light. The second receives polarised light, so Malus's law applies to it.",
+    "**Formula.** $I_1=\\tfrac12 I_0$ and $I_2=I_1\\cos^2\\theta\\;\\Rightarrow\\; I_2=\\tfrac12 I_0\\cos^2\\theta$",
+    "**Conversions.** None needed: the intensity stays in $\\text{W/m}^2$.",
+    "**Substitution.** $I_2=\\tfrac12\\cdot{{i0}}\\,\\text{W/m}^2\\cdot\\cos^2 {{al}}^\\circ$",
+    "**Answer.** $I_2={{a}}\\,\\text{W/m}^2$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** After the second polariser the intensity is at most half of the original."
+   ],
+   "kuva_alt": "Two pairs of overlapping round films with straight lines on them. In the left pair both sets of lines are vertical and the shared area is slightly darker. In the right pair one set is vertical and the other horizontal, and the shared area is almost black."
+  }
+ },
+ "virheet": {
+  "analysaattori-ei-nelio": "Malus's law squares the cosine, because the intensity is proportional to the square of the amplitude.",
+  "analysaattori-sin": "The component along the axis gets through, so the formula has the cosine, not the sine.",
+  "kulma-ei-juuri": "The cosine is squared: take the square root of the ratio $I:I_0$ first.",
+  "kulma-sin": "Use the cosine: $\\cos^2\\theta=I:I_0$.",
+  "kaksi-ei-puolitus": "Unpolarised light is already halved in the first polariser.",
+  "kaksi-ei-kulmaa": "This is the intensity after the first polariser. Take the second polariser into account too."
+ }
+}

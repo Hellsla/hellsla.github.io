@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Magneettinen voima hiukkaseen",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "protoni": "Protoni liikkuu nopeudella ${{v}}\\,\\text{m/s}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Protonin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "Elektroni liikkuu nopeudella ${{v}}\\,\\text{m/s}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Elektronin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "Alfahiukkanen liikkuu nopeudella ${{v}}\\,\\text{m/s}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Alfahiukkasen varauksen suuruus on $3{,}204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Kuinka suuri magneettinen voima vaikuttaa hiukkaseen?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $B={{B}}\\,\\text{T}$, $\\alpha={{al}}^\\circ$, $|q|={{q}}\\,\\text{C}$. Kysytty: magneettinen voima $F$.",
+    "**Periaate.** Magneettinen voima vaikuttaa vain liikkuvaan varaukseen. Voimaan vaikuttaa vain nopeuden osa, joka on kohtisuorassa kenttää vastaan (90 asteen kulmassa).",
+    "**Kaava.** $F=|q|vB\\sin\\alpha$",
+    "**Muunnokset.** Ei tarvita. Arvot ovat SI-yksiköissä.",
+    "**Laskeminen.** $F={{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot\\sin {{al}}^\\circ$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Voima on hyvin pieni, koska varaus on pieni. Hiukkanen on silti hyvin kevyt, joten voima vaikuttaa siihen paljon."
+   ]
+  },
+  "nopeus": {
+   "tilanne": {
+    "protoni": "Protoni on magneettikentässä. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Hiukkaseen vaikuttaa magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Protonin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "Elektroni on magneettikentässä. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Hiukkaseen vaikuttaa magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Elektronin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "Alfahiukkanen on magneettikentässä. Magneettivuon tiheys on ${{B}}\\,\\text{T}$. Hiukkaseen vaikuttaa magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Alfahiukkasen varauksen suuruus on $3{,}204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on hiukkasen nopeus? Vastaa yksikössä $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $B={{B}}\\,\\text{T}$, $\\alpha={{al}}^\\circ$, $|q|={{q}}\\,\\text{C}$. Kysytty: hiukkasen nopeus $v$.",
+    "**Periaate.** Magneettinen voima vaikuttaa vain liikkuvaan varaukseen. Voimaan vaikuttaa vain nopeuden osa, joka on kohtisuorassa kenttää vastaan (90 asteen kulmassa).",
+    "**Kaava.** $F=|q|vB\\sin\\alpha\\;\\Rightarrow\\; v=\\dfrac{F}{|q|B\\sin\\alpha}$",
+    "**Muunnokset.** Ei tarvita. Arvot ovat SI-yksiköissä.",
+    "**Laskeminen.** $v=\\dfrac{ {{F}}\\,\\text{N}}{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}\\cdot\\sin {{al}}^\\circ}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Nopeus on selvästi pienempi kuin valon nopeus."
+   ]
+  },
+  "kentta": {
+   "tilanne": {
+    "protoni": "Protoni liikkuu nopeudella ${{v}}\\,\\text{m/s}$. Siihen vaikuttaa magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Protonin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "Elektroni liikkuu nopeudella ${{v}}\\,\\text{m/s}$. Siihen vaikuttaa magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Elektronin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "Alfahiukkanen liikkuu nopeudella ${{v}}\\,\\text{m/s}$. Siihen vaikuttaa magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Alfahiukkasen varauksen suuruus on $3{,}204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on magneettivuon tiheys?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $v={{v}}\\,\\text{m/s}$, $\\alpha={{al}}^\\circ$, $|q|={{q}}\\,\\text{C}$. Kysytty: magneettivuon tiheys $B$.",
+    "**Periaate.** Magneettinen voima vaikuttaa vain liikkuvaan varaukseen. Voimaan vaikuttaa vain nopeuden osa, joka on kohtisuorassa kenttää vastaan (90 asteen kulmassa).",
+    "**Kaava.** $F=|q|vB\\sin\\alpha\\;\\Rightarrow\\; B=\\dfrac{F}{|q|v\\sin\\alpha}$",
+    "**Muunnokset.** Ei tarvita. Arvot ovat SI-yksiköissä.",
+    "**Laskeminen.** $B=\\dfrac{ {{F}}\\,\\text{N}}{ {{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}\\cdot\\sin {{al}}^\\circ}$",
+    "**Vastaus.** $B={{a}}\\,\\text{T}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Sähkömagneetti tai vahva magneetti saa aikaan tällaisen kentän."
+   ]
+  }
+ },
+ "virheet": {
+  "voima-ei-sin": "Muista kulma. Vain kenttää vastaan kohtisuora nopeuden osa vaikuttaa. Siksi kaavassa on $\\sin\\alpha$.",
+  "voima-cos": "Käytä kulman $\\alpha$ siniä, älä kosinia. Voima on suurin, kun nopeus on kohtisuorassa kenttää vastaan.",
+  "nopeus-ei-sin": "Muista kulma. Vain kenttää vastaan kohtisuora nopeuden osa vaikuttaa. Siksi kaavassa on $\\sin\\alpha$.",
+  "nopeus-cos": "Käytä kulman $\\alpha$ siniä, älä kosinia. Voima on suurin, kun nopeus on kohtisuorassa kenttää vastaan.",
+  "kentta-ei-sin": "Muista kulma. Vain kenttää vastaan kohtisuora nopeuden osa vaikuttaa. Siksi kaavassa on $\\sin\\alpha$.",
+  "kentta-cos": "Käytä kulman $\\alpha$ siniä, älä kosinia. Voima on suurin, kun nopeus on kohtisuorassa kenttää vastaan."
+ }
+}

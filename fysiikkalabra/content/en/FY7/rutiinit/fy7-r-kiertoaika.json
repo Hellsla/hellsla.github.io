@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Period in a magnetic field",
+ "variantit": {
+  "aika": {
+   "tilanne": {
+    "protoni": "A proton circles in a magnetic field of flux density ${{B}}\\,\\text{T}$. Its velocity is perpendicular to the field. Its mass is $1.673\\cdot10^{-27}\\,\\text{kg}$ and the magnitude of its charge $1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "An electron circles in a magnetic field of flux density ${{B}}\\,\\text{T}$. Its velocity is perpendicular to the field. Its mass is $9.109\\cdot10^{-31}\\,\\text{kg}$ and the magnitude of its charge $1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "An alpha particle circles in a magnetic field of flux density ${{B}}\\,\\text{T}$. Its velocity is perpendicular to the field. Its mass is $6.645\\cdot10^{-27}\\,\\text{kg}$ and the magnitude of its charge $3.204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "How long does one revolution take? Answer in $\\text{ns}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $B={{B}}\\,\\text{T}$, $m={{m}}\\,\\text{kg}$, $|q|={{q}}\\,\\text{C}$. Asked: the period $T$.",
+    "**Principle.** The magnetic force keeps the particle on a circle: $|q|vB=m\\dfrac{v^2}{r}$. The period is the length $2\\pi r$ of the path divided by the speed, and the radius and the speed cancel.",
+    "**Formula.** $T=\\dfrac{2\\pi r}{v}$ and $r=\\dfrac{mv}{|q|B}\\;\\Rightarrow\\; T=\\dfrac{2\\pi m}{|q|B}$",
+    "**Conversions.** $1\\,\\text{ns}=10^{-9}\\,\\text{s}$. The result is converted to nanoseconds.",
+    "**Substitution.** $T=\\dfrac{2\\pi\\cdot{{m}}\\,\\text{kg}}{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}$",
+    "**Answer.** $T={{a}}\\,\\text{ns}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The period does not depend on the speed: a faster particle moves on a larger circle in the same time."
+   ]
+  },
+  "taajuus": {
+   "tilanne": {
+    "protoni": "A proton circles in a magnetic field of flux density ${{B}}\\,\\text{T}$. Its velocity is perpendicular to the field. Its mass is $1.673\\cdot10^{-27}\\,\\text{kg}$ and the magnitude of its charge $1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "An electron circles in a magnetic field of flux density ${{B}}\\,\\text{T}$. Its velocity is perpendicular to the field. Its mass is $9.109\\cdot10^{-31}\\,\\text{kg}$ and the magnitude of its charge $1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "An alpha particle circles in a magnetic field of flux density ${{B}}\\,\\text{T}$. Its velocity is perpendicular to the field. Its mass is $6.645\\cdot10^{-27}\\,\\text{kg}$ and the magnitude of its charge $3.204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the frequency of revolution? Answer in $\\text{MHz}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $B={{B}}\\,\\text{T}$, $m={{m}}\\,\\text{kg}$, $|q|={{q}}\\,\\text{C}$. Asked: the frequency $f$, the number of revolutions per second.",
+    "**Principle.** The magnetic force keeps the particle on a circle: $|q|vB=m\\dfrac{v^2}{r}$. The period is the length $2\\pi r$ of the path divided by the speed, and the radius and the speed cancel.",
+    "**Formula.** $f=\\dfrac1T$ and $T=\\dfrac{2\\pi m}{|q|B}\\;\\Rightarrow\\; f=\\dfrac{|q|B}{2\\pi m}$",
+    "**Conversions.** $1\\,\\text{MHz}=10^{6}\\,\\text{Hz}$. The result is converted to megahertz.",
+    "**Substitution.** $f=\\dfrac{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}{2\\pi\\cdot{{m}}\\,\\text{kg}}$",
+    "**Answer.** $f={{a}}\\,\\text{MHz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The frequency does not depend on the speed. The cyclotron uses this: its accelerating voltage changes direction at a constant frequency."
+   ]
+  }
+ },
+ "virheet": {
+  "aika-ei-2pi": "The length of one revolution is $2\\pi r$, so the formula needs $2\\pi$.",
+  "aika-pi": "The length of the path is $2\\pi r$, not $\\pi r$.",
+  "taajuus-ei-2pi": "The frequency is divided by $2\\pi m$: the $2\\pi$ comes from the length of one revolution.",
+  "taajuus-pi": "The length of the path is $2\\pi r$, not $\\pi r$."
+ }
+}

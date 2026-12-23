@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Magneettinen voima hiukkaseen",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "protoni": "Protoni liikkuu nopeudella ${{v}}\\,\\text{m/s}$ magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Protonin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "Elektroni liikkuu nopeudella ${{v}}\\,\\text{m/s}$ magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Elektronin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "Alfahiukkanen liikkuu nopeudella ${{v}}\\,\\text{m/s}$ magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Alfahiukkasen varauksen suuruus on $3{,}204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Kuinka suuri magneettinen voima hiukkaseen kohdistuu?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $B={{B}}\\,\\text{T}$, $\\alpha={{al}}^\\circ$, $|q|={{q}}\\,\\text{C}$. Kysytty: magneettinen voima $F$.",
+    "**Periaate.** Magneettinen voima vaikuttaa vain liikkuvaan varaukseen. Sen suuruuteen vaikuttaa vain se nopeuden osa, joka on kohtisuorassa kenttää vastaan.",
+    "**Kaava.** $F=|q|vB\\sin\\alpha$",
+    "**Muunnokset.** Ei tarvita: arvot ovat SI-yksiköissä.",
+    "**Sijoitus.** $F={{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot\\sin {{al}}^\\circ$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Voima on hyvin pieni, koska hiukkasen varaus on pieni. Hiukkaseen se vaikuttaa silti voimakkaasti, koska hiukkasen massa on vielä pienempi."
+   ]
+  },
+  "nopeus": {
+   "tilanne": {
+    "protoni": "Magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$, protoniin kohdistuu magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Protonin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "Magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$, elektroniin kohdistuu magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Elektronin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "Magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$, alfahiukkaseen kohdistuu magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Alfahiukkasen varauksen suuruus on $3{,}204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on hiukkasen nopeus? Vastaa yksikössä $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $B={{B}}\\,\\text{T}$, $\\alpha={{al}}^\\circ$, $|q|={{q}}\\,\\text{C}$. Kysytty: hiukkasen nopeus $v$.",
+    "**Periaate.** Magneettinen voima vaikuttaa vain liikkuvaan varaukseen. Sen suuruuteen vaikuttaa vain se nopeuden osa, joka on kohtisuorassa kenttää vastaan.",
+    "**Kaava.** $F=|q|vB\\sin\\alpha\\;\\Rightarrow\\; v=\\dfrac{F}{|q|B\\sin\\alpha}$",
+    "**Muunnokset.** Ei tarvita: arvot ovat SI-yksiköissä.",
+    "**Sijoitus.** $v=\\dfrac{ {{F}}\\,\\text{N}}{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}\\cdot\\sin {{al}}^\\circ}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Nopeus on selvästi valon nopeutta pienempi."
+   ]
+  },
+  "kentta": {
+   "tilanne": {
+    "protoni": "Protoni liikkuu nopeudella ${{v}}\\,\\text{m/s}$ magneettikentässä, ja siihen kohdistuu magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Protonin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "Elektroni liikkuu nopeudella ${{v}}\\,\\text{m/s}$ magneettikentässä, ja siihen kohdistuu magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Elektronin varauksen suuruus on $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "Alfahiukkanen liikkuu nopeudella ${{v}}\\,\\text{m/s}$ magneettikentässä, ja siihen kohdistuu magneettinen voima ${{F}}\\,\\text{N}$. Nopeuden ja kentän välinen kulma on ${{al}}^\\circ$. Alfahiukkasen varauksen suuruus on $3{,}204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on magneettivuon tiheys?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $v={{v}}\\,\\text{m/s}$, $\\alpha={{al}}^\\circ$, $|q|={{q}}\\,\\text{C}$. Kysytty: magneettivuon tiheys $B$.",
+    "**Periaate.** Magneettinen voima vaikuttaa vain liikkuvaan varaukseen. Sen suuruuteen vaikuttaa vain se nopeuden osa, joka on kohtisuorassa kenttää vastaan.",
+    "**Kaava.** $F=|q|vB\\sin\\alpha\\;\\Rightarrow\\; B=\\dfrac{F}{|q|v\\sin\\alpha}$",
+    "**Muunnokset.** Ei tarvita: arvot ovat SI-yksiköissä.",
+    "**Sijoitus.** $B=\\dfrac{ {{F}}\\,\\text{N}}{ {{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}\\cdot\\sin {{al}}^\\circ}$",
+    "**Vastaus.** $B={{a}}\\,\\text{T}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tällainen kenttä saadaan aikaan sähkömagneetilla tai voimakkaalla kestomagneetilla."
+   ]
+  }
+ },
+ "virheet": {
+  "voima-ei-sin": "Muista kulma: vain kenttää vastaan kohtisuora nopeuden osa vaikuttaa, joten kaavassa on $\\sin\\alpha$.",
+  "voima-cos": "Kulman $\\alpha$ kanssa käytetään siniä, ei kosinia: voima on suurin, kun nopeus on kohtisuorassa kenttää vastaan.",
+  "nopeus-ei-sin": "Muista kulma: vain kenttää vastaan kohtisuora nopeuden osa vaikuttaa, joten kaavassa on $\\sin\\alpha$.",
+  "nopeus-cos": "Kulman $\\alpha$ kanssa käytetään siniä, ei kosinia: voima on suurin, kun nopeus on kohtisuorassa kenttää vastaan.",
+  "kentta-ei-sin": "Muista kulma: vain kenttää vastaan kohtisuora nopeuden osa vaikuttaa, joten kaavassa on $\\sin\\alpha$.",
+  "kentta-cos": "Kulman $\\alpha$ kanssa käytetään siniä, ei kosinia: voima on suurin, kun nopeus on kohtisuorassa kenttää vastaan."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Magnetic force on a particle",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "protoni": "A proton moves at ${{v}}\\,\\text{m/s}$ in a magnetic field of flux density ${{B}}\\,\\text{T}$. The angle between the velocity and the field is ${{al}}^\\circ$. The magnitude of its charge is $1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "An electron moves at ${{v}}\\,\\text{m/s}$ in a magnetic field of flux density ${{B}}\\,\\text{T}$. The angle between the velocity and the field is ${{al}}^\\circ$. The magnitude of its charge is $1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "An alpha particle moves at ${{v}}\\,\\text{m/s}$ in a magnetic field of flux density ${{B}}\\,\\text{T}$. The angle between the velocity and the field is ${{al}}^\\circ$. The magnitude of its charge is $3.204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "How large is the magnetic force on the particle?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $B={{B}}\\,\\text{T}$, $\\alpha={{al}}^\\circ$, $|q|={{q}}\\,\\text{C}$. Asked: the magnetic force $F$.",
+    "**Principle.** The magnetic force acts only on a moving charge. Its size depends only on the part of the velocity that is perpendicular to the field.",
+    "**Formula.** $F=|q|vB\\sin\\alpha$",
+    "**Conversions.** None needed: the values are in SI units.",
+    "**Substitution.** $F={{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot\\sin {{al}}^\\circ$",
+    "**Answer.** $F={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The force is very small because the charge is small. It still affects the particle strongly, because the mass is even smaller."
+   ]
+  },
+  "nopeus": {
+   "tilanne": {
+    "protoni": "A proton is in a magnetic field of flux density ${{B}}\\,\\text{T}$, and a magnetic force of ${{F}}\\,\\text{N}$ acts on it. The angle between the velocity and the field is ${{al}}^\\circ$. The magnitude of its charge is $1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "An electron is in a magnetic field of flux density ${{B}}\\,\\text{T}$, and a magnetic force of ${{F}}\\,\\text{N}$ acts on it. The angle between the velocity and the field is ${{al}}^\\circ$. The magnitude of its charge is $1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "An alpha particle is in a magnetic field of flux density ${{B}}\\,\\text{T}$, and a magnetic force of ${{F}}\\,\\text{N}$ acts on it. The angle between the velocity and the field is ${{al}}^\\circ$. The magnitude of its charge is $3.204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the speed of the particle? Answer in $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F={{F}}\\,\\text{N}$, $B={{B}}\\,\\text{T}$, $\\alpha={{al}}^\\circ$, $|q|={{q}}\\,\\text{C}$. Asked: the speed $v$ of the particle.",
+    "**Principle.** The magnetic force acts only on a moving charge. Its size depends only on the part of the velocity that is perpendicular to the field.",
+    "**Formula.** $F=|q|vB\\sin\\alpha\\;\\Rightarrow\\; v=\\dfrac{F}{|q|B\\sin\\alpha}$",
+    "**Conversions.** None needed: the values are in SI units.",
+    "**Substitution.** $v=\\dfrac{ {{F}}\\,\\text{N}}{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}\\cdot\\sin {{al}}^\\circ}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The speed is well below the speed of light."
+   ]
+  },
+  "kentta": {
+   "tilanne": {
+    "protoni": "A proton moves at ${{v}}\\,\\text{m/s}$ in a magnetic field, and a force of ${{F}}\\,\\text{N}$ acts on it. The angle between the velocity and the field is ${{al}}^\\circ$. The magnitude of its charge is $1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "An electron moves at ${{v}}\\,\\text{m/s}$ in a magnetic field, and a force of ${{F}}\\,\\text{N}$ acts on it. The angle between the velocity and the field is ${{al}}^\\circ$. The magnitude of its charge is $1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "An alpha particle moves at ${{v}}\\,\\text{m/s}$ in a magnetic field, and a force of ${{F}}\\,\\text{N}$ acts on it. The angle between the velocity and the field is ${{al}}^\\circ$. The magnitude of its charge is $3.204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the magnetic flux density?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F={{F}}\\,\\text{N}$, $v={{v}}\\,\\text{m/s}$, $\\alpha={{al}}^\\circ$, $|q|={{q}}\\,\\text{C}$. Asked: the magnetic flux density $B$.",
+    "**Principle.** The magnetic force acts only on a moving charge. Its size depends only on the part of the velocity that is perpendicular to the field.",
+    "**Formula.** $F=|q|vB\\sin\\alpha\\;\\Rightarrow\\; B=\\dfrac{F}{|q|v\\sin\\alpha}$",
+    "**Conversions.** None needed: the values are in SI units.",
+    "**Substitution.** $B=\\dfrac{ {{F}}\\,\\text{N}}{ {{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}\\cdot\\sin {{al}}^\\circ}$",
+    "**Answer.** $B={{a}}\\,\\text{T}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Such a field can be produced with an electromagnet or a strong permanent magnet."
+   ]
+  }
+ },
+ "virheet": {
+  "voima-ei-sin": "Remember the angle: only the part of the velocity perpendicular to the field counts, so the formula has $\\sin\\alpha$.",
+  "voima-cos": "Use the sine of $\\alpha$, not the cosine: the force is largest when the velocity is perpendicular to the field.",
+  "nopeus-ei-sin": "Remember the angle: only the part of the velocity perpendicular to the field counts, so the formula has $\\sin\\alpha$.",
+  "nopeus-cos": "Use the sine of $\\alpha$, not the cosine: the force is largest when the velocity is perpendicular to the field.",
+  "kentta-ei-sin": "Remember the angle: only the part of the velocity perpendicular to the field counts, so the formula has $\\sin\\alpha$.",
+  "kentta-cos": "Use the sine of $\\alpha$, not the cosine: the force is largest when the velocity is perpendicular to the field."
+ }
+}

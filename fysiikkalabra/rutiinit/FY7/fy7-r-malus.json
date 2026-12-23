@@ -1,0 +1,266 @@
+{
+ "v": 1,
+ "id": "fy7-r-malus",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-15"
+ ],
+ "taito": "malusin-laki",
+ "siemen": 20261727,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "analysaattori",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i0": {
+     "yksikko": "W/m^2",
+     "sn": 3
+    },
+    "al": {
+     "yksikko": "°",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lahde",
+     "alue": {
+      "i0": [
+       "101",
+       "999"
+      ],
+      "al": [
+       "10.0",
+       "80.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "i0 * cos(al) * cos(al)",
+    "yksikko": "W/m^2",
+    "sn": [
+     "i0",
+     "al"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "analysaattori-ei-nelio",
+     "kaava": "i0 * cos(al)"
+    },
+    {
+     "id": "analysaattori-sin",
+     "kaava": "i0 * sin(al) * sin(al)"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-15-sheets.webp"
+  },
+  {
+   "id": "kulma",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i0": {
+     "yksikko": "W/m^2",
+     "sn": 3
+    },
+    "I": {
+     "yksikko": "W/m^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lahde",
+     "alue": {
+      "i0": [
+       "101",
+       "999"
+      ],
+      "I": [
+       "10.0",
+       "999"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "arccos(sqrt(I / i0))",
+    "yksikko": "°",
+    "sn": [
+     "i0",
+     "I"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "I < i0",
+    "vastaus > 10",
+    "vastaus < 80"
+   ],
+   "virheet": [
+    {
+     "id": "kulma-ei-juuri",
+     "kaava": "arccos(I / i0)"
+    },
+    {
+     "id": "kulma-sin",
+     "kaava": "arcsin(sqrt(I / i0))"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-15-sheets.webp"
+  },
+  {
+   "id": "kaksi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i0": {
+     "yksikko": "W/m^2",
+     "sn": 3
+    },
+    "al": {
+     "yksikko": "°",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "lahde",
+     "alue": {
+      "i0": [
+       "101",
+       "999"
+      ],
+      "al": [
+       "10.0",
+       "80.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "i0 * cos(al) * cos(al) / 2",
+    "yksikko": "W/m^2",
+    "sn": [
+     "i0",
+     "al"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kaksi-ei-puolitus",
+     "kaava": "i0 * cos(al) * cos(al)"
+    },
+    {
+     "id": "kaksi-ei-kulmaa",
+     "kaava": "i0 / 2"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-15-sheets.webp"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "analysaattori",
+   "syote": {
+    "i0": "522",
+    "al": "25.7"
+   },
+   "vastaus": "424"
+  },
+  {
+   "variantti": "analysaattori",
+   "syote": {
+    "i0": "102",
+    "al": "18.1"
+   },
+   "vastaus": "92.2"
+  },
+  {
+   "variantti": "analysaattori",
+   "syote": {
+    "i0": "997",
+    "al": "78.0"
+   },
+   "vastaus": "43.1"
+  },
+  {
+   "variantti": "analysaattori",
+   "syote": {
+    "i0": "602",
+    "al": "68.1"
+   },
+   "vastaus": "83.8"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "i0": "988",
+    "I": "904"
+   },
+   "vastaus": "17.0"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "i0": "126",
+    "I": "19.9"
+   },
+   "vastaus": "66.6"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "i0": "488",
+    "I": "18.9"
+   },
+   "vastaus": "78.7"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "i0": "976",
+    "I": "46.7"
+   },
+   "vastaus": "77.4"
+  },
+  {
+   "variantti": "kaksi",
+   "syote": {
+    "i0": "626",
+    "al": "20.8"
+   },
+   "vastaus": "274"
+  },
+  {
+   "variantti": "kaksi",
+   "syote": {
+    "i0": "133",
+    "al": "12.8"
+   },
+   "vastaus": "63.2"
+  },
+  {
+   "variantti": "kaksi",
+   "syote": {
+    "i0": "987",
+    "al": "78.4"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "kaksi",
+   "syote": {
+    "i0": "960",
+    "al": "14.6"
+   },
+   "vastaus": "450"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Kierrosaika magneettikentässä",
+ "variantit": {
+  "aika": {
+   "tilanne": {
+    "protoni": "Protoni kiertää ympyrärataa magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$. Sen nopeus on kohtisuorassa kenttää vastaan. Hiukkasen massa on $1{,}673\\cdot10^{-27}\\,\\text{kg}$ ja varauksen suuruus $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "Elektroni kiertää ympyrärataa magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$. Sen nopeus on kohtisuorassa kenttää vastaan. Hiukkasen massa on $9{,}109\\cdot10^{-31}\\,\\text{kg}$ ja varauksen suuruus $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "Alfahiukkanen kiertää ympyrärataa magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$. Sen nopeus on kohtisuorassa kenttää vastaan. Hiukkasen massa on $6{,}645\\cdot10^{-27}\\,\\text{kg}$ ja varauksen suuruus $3{,}204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Kuinka kauan yksi kierros kestää? Vastaa yksikössä $\\text{ns}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $B={{B}}\\,\\text{T}$, $m={{m}}\\,\\text{kg}$, $|q|={{q}}\\,\\text{C}$. Kysytty: kierrosaika $T$.",
+    "**Periaate.** Magneettinen voima pitää hiukkasen ympyräradalla: $|q|vB=m\\dfrac{v^2}{r}$. Kierrosaika on radan pituus $2\\pi r$ jaettuna vauhdilla, ja säde ja vauhti supistuvat pois.",
+    "**Kaava.** $T=\\dfrac{2\\pi r}{v}$ ja $r=\\dfrac{mv}{|q|B}\\;\\Rightarrow\\; T=\\dfrac{2\\pi m}{|q|B}$",
+    "**Muunnokset.** $1\\,\\text{ns}=10^{-9}\\,\\text{s}$. Tulos muunnetaan nanosekunneiksi.",
+    "**Sijoitus.** $T=\\dfrac{2\\pi\\cdot{{m}}\\,\\text{kg}}{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}$",
+    "**Vastaus.** $T={{a}}\\,\\text{ns}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kierrosaika ei riipu vauhdista: nopeampi hiukkanen kulkee isompaa ympyrää samassa ajassa."
+   ]
+  },
+  "taajuus": {
+   "tilanne": {
+    "protoni": "Protoni kiertää ympyrärataa magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$. Sen nopeus on kohtisuorassa kenttää vastaan. Hiukkasen massa on $1{,}673\\cdot10^{-27}\\,\\text{kg}$ ja varauksen suuruus $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "elektroni": "Elektroni kiertää ympyrärataa magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$. Sen nopeus on kohtisuorassa kenttää vastaan. Hiukkasen massa on $9{,}109\\cdot10^{-31}\\,\\text{kg}$ ja varauksen suuruus $1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "alfa": "Alfahiukkanen kiertää ympyrärataa magneettikentässä, jonka vuon tiheys on ${{B}}\\,\\text{T}$. Sen nopeus on kohtisuorassa kenttää vastaan. Hiukkasen massa on $6{,}645\\cdot10^{-27}\\,\\text{kg}$ ja varauksen suuruus $3{,}204\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on hiukkasen kiertotaajuus? Vastaa yksikössä $\\text{MHz}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $B={{B}}\\,\\text{T}$, $m={{m}}\\,\\text{kg}$, $|q|={{q}}\\,\\text{C}$. Kysytty: kiertotaajuus $f$ eli kierrosten määrä sekunnissa.",
+    "**Periaate.** Magneettinen voima pitää hiukkasen ympyräradalla: $|q|vB=m\\dfrac{v^2}{r}$. Kierrosaika on radan pituus $2\\pi r$ jaettuna vauhdilla, ja säde ja vauhti supistuvat pois.",
+    "**Kaava.** $f=\\dfrac1T$ ja $T=\\dfrac{2\\pi m}{|q|B}\\;\\Rightarrow\\; f=\\dfrac{|q|B}{2\\pi m}$",
+    "**Muunnokset.** $1\\,\\text{MHz}=10^{6}\\,\\text{Hz}$. Tulos muunnetaan megahertseiksi.",
+    "**Sijoitus.** $f=\\dfrac{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}{2\\pi\\cdot{{m}}\\,\\text{kg}}$",
+    "**Vastaus.** $f={{a}}\\,\\text{MHz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Taajuus ei riipu vauhdista. Tätä käytetään syklotronissa, jossa kiihdytysjännite vaihtaa suuntaa vakiotaajuudella."
+   ]
+  }
+ },
+ "virheet": {
+  "aika-ei-2pi": "Kierroksen pituus on $2\\pi r$, joten kaavassa tarvitaan $2\\pi$.",
+  "aika-pi": "Radan pituus on $2\\pi r$, ei $\\pi r$.",
+  "taajuus-ei-2pi": "Taajuudessa jaetaan luvulla $2\\pi m$: $2\\pi$ kuuluu kierroksen pituuteen.",
+  "taajuus-pi": "Radan pituus on $2\\pi r$, ei $\\pi r$."
+ }
+}

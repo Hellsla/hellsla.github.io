@@ -1,0 +1,183 @@
+{
+ "v": 1,
+ "id": "fy7-r-kalvo",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-14"
+ ],
+ "taito": "heijastuksenestopinnoite",
+ "siemen": 20261725,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "paksuus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "lam": {
+     "yksikko": "nm",
+     "sn": 3
+    },
+    "n": {
+     "yksikko": "1",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "linssi",
+     "alue": {
+      "lam": [
+       "401",
+       "699"
+      ],
+      "n": [
+       "1.20",
+       "1.45"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "lam / (4 * n)",
+    "yksikko": "nm",
+    "sn": [
+     "lam",
+     "n"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "paksuus-puoli",
+     "kaava": "lam / (2 * n)"
+    },
+    {
+     "id": "paksuus-ei-n",
+     "kaava": "lam / 4"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-14-reflections.webp"
+  },
+  {
+   "id": "aallonpituus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "d": {
+     "yksikko": "nm",
+     "sn": 3
+    },
+    "n": {
+     "yksikko": "1",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "linssi",
+     "alue": {
+      "d": [
+       "70.0",
+       "145"
+      ],
+      "n": [
+       "1.20",
+       "1.45"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "4 * n * d",
+    "yksikko": "nm",
+    "sn": [
+     "d",
+     "n"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus > 400",
+    "vastaus < 700"
+   ],
+   "virheet": [
+    {
+     "id": "aallonpituus-puoli",
+     "kaava": "2 * n * d"
+    },
+    {
+     "id": "aallonpituus-ei-n",
+     "kaava": "4 * d"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-14-reflections.webp"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "paksuus",
+   "syote": {
+    "lam": "504",
+    "n": "1.21"
+   },
+   "vastaus": "104"
+  },
+  {
+   "variantti": "paksuus",
+   "syote": {
+    "lam": "409",
+    "n": "1.21"
+   },
+   "vastaus": "84.5"
+  },
+  {
+   "variantti": "paksuus",
+   "syote": {
+    "lam": "697",
+    "n": "1.45"
+   },
+   "vastaus": "120"
+  },
+  {
+   "variantti": "paksuus",
+   "syote": {
+    "lam": "431",
+    "n": "1.43"
+   },
+   "vastaus": "75.3"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "d": "107",
+    "n": "1.45"
+   },
+   "vastaus": "621"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "d": "82.9",
+    "n": "1.21"
+   },
+   "vastaus": "401"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "d": "113",
+    "n": "1.45"
+   },
+   "vastaus": "655"
+  },
+  {
+   "variantti": "aallonpituus",
+   "syote": {
+    "d": "90.9",
+    "n": "1.36"
+   },
+   "vastaus": "494"
+  }
+ ]
+}
