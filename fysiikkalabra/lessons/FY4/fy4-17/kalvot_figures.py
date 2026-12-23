@@ -120,7 +120,7 @@ def depth():
             d = FBD(f, 1.0, body=(cx, 200, 70, 44), a_dir=(0, 0))
             d.force("G", (0, -110), (cx, 200), "gravity", lab=(34, -8))
             d.force("T", (0, 70), (cx + 18, 178), "tension", rope=(0, 1), lab=(28, 0))
-            d.force("F_noste", (0, 40), (cx - 20, 222), "buoyancy", tex=FN, lab=place((-48, 16), (-42, 34)), push=True)
+            d.force("F_noste", (0, 40), (cx - 20, 222), "buoyancy", tex=FN, lab=place((-48, 16), (-42, 60)), push=True)
             d.draw()
         step(f, "eq", arrows)
     return f.svg()
@@ -129,7 +129,7 @@ def depth():
 def states():
     """Sinking, floating and rising: the same forces as in the page's figure, with room for the large labels."""
     f = Fig("kal-states", 540, "Kolme tilannetta vedessä. Uppoava alumiinikappale: noste painoa pienempi. Kelluva puukappale: noste ja paino yhtä suuret. "
-            "Nouseva puukappale kokonaan veden alla: noste painoa suurempi.", size=32)
+            "Nouseva puukappale kokonaan veden alla: noste painoa suurempi.", size=place(32, 25))
     cols = ((0, r"\text{uppoaa}", 100, 37, 100, r"F_\text{noste} < G"), (200, r"\text{kelluu}", 60, 60, 40, r"F_\text{noste} = G"),
             (400, r"\text{nousee}", 60, 100, 106, r"F_\text{noste} > G"))
     for ox, title, Gn, Fn, by, rel in cols:

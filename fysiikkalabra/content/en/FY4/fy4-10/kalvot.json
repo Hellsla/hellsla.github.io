@@ -417,7 +417,7 @@
    ],
    "right": [
     {
-     "p": "The cue ball hits a ball of equal mass **at rest head-on**. The collision is **almost elastic** (treated as elastic). Spin is not taken into account.",
+     "p": "The cue ball hits a ball of equal mass, which is **at rest**, **head-on**. The collision is **almost elastic** (treated as elastic). Spin is not taken into account.",
      "f": false
     },
     {

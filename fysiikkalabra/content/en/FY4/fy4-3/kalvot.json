@@ -42,7 +42,7 @@
      "right": [{"fig": "kalvo/auto-fbd", "crop": "325 72 245 208", "f": false}, {"p": "A car moves at constant velocity. Rolling resistance is ignored.", "f": false}],
      "notes": "Ask: what happens if the air resistance is greater than the forward force?"},
 
-    {"type": "pohdi", "id": "pyora", "box": "Think about it", "title": "You pedal, stop and come to a halt. Did the force of motion run out?",
+    {"type": "pohdi", "id": "pyora", "box": "Think about it", "title": "You pedal, stop pedalling and come to a halt. Did the force of motion run out?",
      "left": [{"fig": "kalvo/bike", "f": false}, {"p": "**No.** The road and the air brake. Without them the speed would stay the same."}],
      "right": [{"fig": "kalvo/bike-fbd", "crop": "95 20 365 385"}],
      "notes": "Ask first: which bodies act on the bicycle when you do not pedal? In the diagram $\\overline{F}_\\text{r}$ is the rolling resistance."},

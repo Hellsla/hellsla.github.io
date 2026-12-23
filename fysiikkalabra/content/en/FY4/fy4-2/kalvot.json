@@ -70,7 +70,7 @@
      "left": [
        {"p": "When air resistance is small, **all objects fall with the same acceleration** regardless of mass.", "f": false},
        {"math": "\\qa{g} = 9.81\\,\\text{m/s}^2 \\ \\text{downwards}", "main": true},
-       {"p": "The value is at the Earth's surface. From rest the distances in successive seconds are $1 : 3 : 5$."}
+       {"p": "The value is at the Earth's surface. Starting from rest, the distances in successive seconds are in the ratio $1 : 3 : 5$."}
      ],
      "right": [{"fig": "kalvo/drop", "f": false}],
      "notes": "Which hits the ground first, the tennis ball or the steel ball? Ask before the slide."},

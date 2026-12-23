@@ -47,7 +47,7 @@
      "notes": "From the graph: static friction grows with the pull; after the maximum static friction the friction drops and stays roughly constant."},
 
     {"type": "pohdi", "id": "lava", "box": "Think about it", "title": "A truck accelerates. Which way does friction act on the box?", "cols": "c64",
-     "left": [{"fig": "kalvo/truck", "f": false}, {"p": "The box does not slide on the truck bed. Air drag is ignored.", "f": false}],
+     "left": [{"fig": "kalvo/truck", "f": false}, {"p": "The box does not slide on the truck bed. Air resistance is ignored.", "f": false}],
      "right": [{"fig": "kalvo/truck-fbd", "f": "k"}, {"p": "**Forward**, in the direction of motion. Friction does not always oppose motion.", "f": "k"}],
      "notes": "Follow-up: in walking, the foot pushes the ground backward, and the static friction of the ground pushes the foot forward."},
 
@@ -81,7 +81,7 @@
 
     {"type": "esimerkki", "id": "esim1", "title": "A box on a loading ramp", "box": "Worked example", "cols": "c46",
      "left": [
-       {"p": "A moving box of mass $18\\,\\text{kg}$ slides down a loading ramp. The ramp is at an angle of $25^\\circ$, and $\\mu = 0.30$. Air drag is ignored.", "f": false},
+       {"p": "A moving box of mass $18\\,\\text{kg}$ slides down a loading ramp. The ramp is at an angle of $25^\\circ$, and $\\mu = 0.30$. Air resistance is ignored.", "f": false},
        {"p": "**a)** Draw the free-body diagram of the box.", "f": false},
        {"p": "**b)** How large is the acceleration, and how large is the friction force?", "f": false}
      ],
@@ -105,11 +105,11 @@
     {"type": "pohdi", "id": "liukuri", "box": "Think about it", "title": "Which accelerates more, a light or a heavy rider?", "cols": "c55",
      "left": [{"img": "pics/fy4/snow-sledding.webp", "alt": "A child slides down a snowy slope on a yellow sled.", "f": false}],
      "right": [
-       {"p": "The same slope and the same sled. Air drag is ignored.", "f": false},
+       {"p": "The same slope and the same sled. Air resistance is ignored.", "f": false},
        {"p": "**Equally.** The mass cancels:"},
        {"math": "\\qa{a} = g(\\sin\\alpha - \\mu\\cos\\alpha)"}
      ],
-     "notes": "Assumptions of the model: the same $\\mu$, no air drag. In reality air drag can make a difference."},
+     "notes": "Assumptions of the model: the same $\\mu$, no air resistance. In reality air resistance can make a difference."},
 
     {"type": "pohdi", "id": "kertaus", "box": "Think about it", "title": "True or false?", "cols": "c64",
      "left": [{"img": "pics/fy4/fy4-6-hero.webp", "alt": "A moving box on a loading ramp behind a van.", "f": false}],

@@ -363,7 +363,7 @@
      "f": false
     }
    ],
-   "notes": "Reasonableness: with rounded numbers about 5 kJ + 17.5 kJ, that is about 23 kJ. All quantities are in SI units."
+   "notes": "Reasonableness: with rounded numbers about 5 kJ + 17.5 kJ, that is about 22.5 kJ, close to 22 kJ. All quantities are in SI units."
   },
   {
    "type": "pohdi",

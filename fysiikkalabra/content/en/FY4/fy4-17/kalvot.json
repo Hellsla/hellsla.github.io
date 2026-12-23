@@ -38,7 +38,7 @@
      "right": [{"fig": "kalvo/lump", "f": false}],
      "notes": "Justification: a lump of water stays in place because the surrounding water supports its weight. The same force acts on any body of the same shape."},
 
-    {"type": "pohdi", "id": "syvyys", "box": "Think about it", "title": "The same cube deeper: does the force change?",
+    {"type": "pohdi", "id": "syvyys", "box": "Think about it", "title": "The same cube deeper: does the buoyant force change?",
      "left": [
        {"p": "A rigid metal cube is completely under water at two depths. Its volume does not change.", "f": false},
        {"p": "The pressure grows **by the same amount** on both the top and the bottom surface.", "f": "eq"},

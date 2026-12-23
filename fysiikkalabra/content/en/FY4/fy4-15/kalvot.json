@@ -28,7 +28,7 @@
 
     {"type": "muistiinpano", "id": "hyotysuhde", "box": "Notes", "title": "Efficiency", "cols": "c46",
      "left": [
-       {"p": "**Efficiency** is the ratio of the output power to the input power:", "f": false},
+       {"p": "**Efficiency** is the ratio of the output power to the input power ($P_\\text{a}$: output power, $P_\\text{o}$: input power; $W$ likewise for work):", "f": false},
        {"math": "\\eta = \\frac{W_\\text{a}}{W_\\text{o}} = \\frac{P_\\text{a}}{P_\\text{o}}", "main": true},
        {"p": "$\\eta \\le 100\\,\\%$. For a large hydropower plant about $90\\,\\%$."},
        {"p": "The rest: into internal energy, which is transferred to the surroundings as heat, and into the kinetic energy of the tailwater."}
@@ -100,7 +100,7 @@
     {"type": "tilanne", "id": "tehokayra", "box": "Situation", "title": "A real turbine: the power curve", "cols": "c46",
      "left": [
        {"p": "Below about $3\\text{–}4\\,\\text{m/s}$: no electricity."},
-       {"p": "$5 \\to 10\\,\\text{m/s}$: the power grows ${n:v82-ratio-5-10:2}$ times (the efficiency improves slightly)."},
+       {"p": "$5 \\to 10\\,\\text{m/s}$: the power becomes ${n:v82-ratio-5-10:2}$ times as large (the efficiency improves slightly)."},
        {"p": "From about $13\\,\\text{m/s}$ on, the **rated power** $1650\\,\\text{kW}$: the blades are turned."},
        {"p": "In a storm the turbine is stopped: power $0$."},
        {"p": "Model: $\\eta = 0.45$, $\\rho = 1.25\\,\\text{kg/m}^3$. The comparison is approximate."}
