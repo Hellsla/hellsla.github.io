@@ -65,7 +65,7 @@ a vasen
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Massa supistuu pois.
 **Sijoitus:** $s = \dfrac{(6{,}0\,\text{m/s})^2}{2\cdot 0{,}080\cdot 9{,}81\,\text{m/s}^2} = \dfrac{36\,\text{m}^2/\text{s}^2}{1{,}5696\,\text{m/s}^2} = 22{,}94\,\text{m}$
 **Vastaus:** $23\,\text{m}$, kaksi merkitsevää numeroa kuten nopeudessa $6{,}0\,\text{m/s}$ ja kitkakertoimessa $0{,}080$.
-**Järkevyys:** Hidastuvuus on $\mu g \approx 0{,}8\,\text{m/s}^2$, joten pysähtyminen kestää noin $6\,\text{s} : 0{,}8 \approx 7{,}5\,\text{s}$, ja keskinopeudella $3\,\text{m/s}$ matka on noin $23\,\text{m}$. Pulkkamäen tasaisella tämä on tavallinen liukumismatka.
+**Järkevyys:** Hidastuvuus on $\mu g \approx 0{,}8\,\text{m/s}^2$, joten pysähtyminen kestää noin $6\,\text{m/s} : 0{,}8\,\text{m/s}^2 \approx 7{,}5\,\text{s}$, ja keskinopeudella $3\,\text{m/s}$ matka on noin $23\,\text{m}$. Pulkkamäen tasaisella tämä on tavallinen liukumismatka.
 
 ## fy4-16-L1-05
 **Annettu:** $\mu = 0{,}15$, nopeus on vakio, ilmanvastus jätetään huomiotta

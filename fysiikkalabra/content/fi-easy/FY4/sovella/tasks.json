@@ -284,7 +284,7 @@
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "Toinen ohjaaja väittää: ”Painava laskija ei tule yhtään nopeammin, koska kitkakin kasvaa massan mukana.” Arvioi kummankin ohjaajan mallia. Minkä ohjaajan arvion mukaan jarru kannattaa mitoittaa?",
+          "text": "Toinen ohjaaja väittää: ”Painava laskija ei tule yhtään nopeammin, koska kitkakin kasvaa massan mukana.” Arvioi kummankin ohjaajan mallia. Minkä ohjaajan arvion mukaan jarru kannattaa mitoittaa eli suunnitella riittävän vahvaksi?",
           "criteria": [
             {
               "text": "Näytin laskulla: jos koko vastusvoima olisi verrannollinen massaan, massa supistuisi. Nopeus olisi sama $11{,}2\\,\\text{m/s}$ kuin kevyellä laskijalla.",

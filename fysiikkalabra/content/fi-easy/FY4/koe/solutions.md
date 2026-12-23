@@ -306,7 +306,7 @@ Sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän, koska $\Delta v = \
 
 ### Yleisiä virheitä
 - Liike-energian oletetaan säilyvän, jolloin yhteiseksi nopeudeksi saadaan väärä arvo.
-- Vaunun B voimaksi lasketaan vaunun A alkuperäisen liikemäärän muutos koko liikemäärästä.
+- Vaunun B voimaa laskettaessa liikemäärän muutokseksi otetaan vaunun A koko alkuperäinen liikemäärä.
 - Nopeuden muutosten erosta päätellään, että raskaampi vaunu kohdisti suuremman voiman.
 - Tonneja ei muunneta kilogrammoiksi energian laskussa.
 

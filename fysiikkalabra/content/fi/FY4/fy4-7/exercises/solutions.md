@@ -93,7 +93,7 @@
 **Kysytty:** henkilöauton nopeus $v_1$ yksikössä $\text{km/h}$, kun liike-energiat ovat yhtä suuret
 **Periaate:** Liike-energia on verrannollinen massaan ja nopeuden neliöön. Kevyemmän auton on ajettava nopeammin, mutta koska nopeus on toisessa potenssissa, kymmenkertainen massa korvautuu vain $\sqrt{10}$-kertaisella nopeudella.
 **Kaava:** $\tfrac{1}{2}\,m_1 v_1^2 = \tfrac{1}{2}\,m_2 v_2^2$, joten $v_1^2 = \dfrac{m_2}{m_1}\,v_2^2$ ja $v_1 = v_2\sqrt{\dfrac{m_2}{m_1}}$
-**Muunnokset:** Kaavassa on vain massojen suhde ja nopeus kerrotaan sillä, joten tonneja ei tarvitse muuttaa kilogrammoiksi eikä nopeutta yksikköön $\text{m/s}$: yksiköt säilyvät.
+**Muunnokset:** Kaavassa on vain massojen suhde ja nopeus kerrotaan sen neliöjuurella, joten tonneja ei tarvitse muuttaa kilogrammoiksi eikä nopeutta yksikköön $\text{m/s}$: yksiköt säilyvät.
 **Sijoitus:** $v_1 = 40{,}0\,\text{km/h} \cdot \sqrt{\dfrac{12{,}0\,\text{t}}{1{,}20\,\text{t}}} = 40{,}0\,\text{km/h} \cdot \sqrt{10{,}0} \approx 126{,}5\,\text{km/h}$
 **Vastaus:** $126\,\text{km/h}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
 **Järkevyys:** Tarkistus jouleina: $40{,}0\,\text{km/h} = 11{,}11\,\text{m/s}$ ja $126{,}5\,\text{km/h} = 35{,}14\,\text{m/s}$, joten $\tfrac{1}{2} \cdot 12\,000\,\text{kg} \cdot (11{,}11\,\text{m/s})^2 \approx 741\,\text{kJ}$ ja $\tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (35{,}14\,\text{m/s})^2 \approx 741\,\text{kJ}$. Kaupunkivauhtinen kuorma-auto kantaa siis yhtä paljon liike-energiaa kuin moottoritienopeutta hieman ylittävä henkilöauto.
@@ -355,7 +355,7 @@ $$\begin{aligned} v_1 &= 80 \cdot 1000\,\text{m} : 3600\,\text{s} \\ &= 22{,}22\
 $$\begin{aligned} v_2 &= 92 \cdot 1000\,\text{m} : 3600\,\text{s} \\ &= 25{,}55\ldots\,\text{m/s} \end{aligned}$$
 **Sijoitus:** Kohta a): $80\,\text{km/h}$:n teillä enintään rajoituksen mukaista nopeutta ajaa $100\,\% - 62{,}0\,\% = 38{,}0\,\%$ ajoneuvoista. Enintään $10\,\text{km/h}$ ylinopeutta ajaa $62{,}0\,\% - 13{,}8\,\% = 48{,}2\,\%$ ja yli $10\,\text{km/h}$ ylinopeutta $13{,}8\,\%$ eli noin joka seitsemäs. Suurin ryhmä, lähes puolet ajoneuvoista, ajaa siis enintään $10\,\text{km/h}$ yli rajoituksen.
 
-Yli puolet ajoneuvoista ylittää rajoituksen, ja siksi keskinopeus $82{,}3\,\text{km/h}$ on rajoitusta suurempi.
+Yli puolet ajoneuvoista ylittää rajoituksen, ja myös keskinopeus $82{,}3\,\text{km/h}$ on rajoitusta suurempi.
 $100\,\text{km/h}$:n teillä vastaavat osuudet ovat $100\,\% - 39{,}8\,\% = 60{,}2\,\%$, $39{,}8\,\% - 8{,}1\,\% = 31{,}7\,\%$ ja $8{,}1\,\%$. Keskinopeus $96{,}3\,\text{km/h}$ on rajoitusta pienempi, joten jakauma on rajoitukseen verrattuna alempana. Taulukossa on vain keskiarvo ja kaksi osuutta, joten jakauman tarkkaa muotoa näiden rajojen välillä siitä ei voi lukea.
 Kohta b):
 $$\begin{aligned} E_\text{k,1} &= \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot (22{,}22\ldots\,\text{m/s})^2 \\ &\approx 370\,370\,\text{J} \\ &\approx 0{,}37\,\text{MJ} \end{aligned}$$

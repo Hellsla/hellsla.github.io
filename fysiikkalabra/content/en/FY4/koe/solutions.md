@@ -306,7 +306,7 @@ The same impulse changes the speed of the heavier wagon less, because $\Delta v 
 
 ### Yleisiä virheitä
 - Kinetic energy is assumed to be conserved, which gives a wrong value for the common speed.
-- The force on wagon B is calculated as the change in the original momentum of wagon A out of the total momentum.
+- When the force on wagon B is calculated, the whole original momentum of wagon A is taken as the change in momentum.
 - From the difference in the changes in speed it is concluded that the heavier wagon exerted a greater force.
 - Tonnes are not converted to kilograms in the calculation of energy.
 

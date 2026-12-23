@@ -303,7 +303,7 @@
      {
       "text": "Sekä liikemäärä että liike-energia säilyvät, ja massat ratkaisevat vaunujen nopeudet.",
       "correct": true,
-      "feedback": "Oikein. Mallin arvoissa $p_\\text{kok}' = 0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k}' = 0{,}072\\,\\text{J}$ joka rivillä. Kevyempi vaunu 2 lähtee nopeammin kuin vaunu 1 tuli ($0{,}80\\,\\text{m/s}$), samanmassainen vaihtaa nopeutta, ja raskaampi saa vaunun 1 kimpoamaan takaisin ($v_1' = -0{,}12\\,\\text{m/s}$)."
+      "feedback": "Oikein. Mallin arvoissa $p_\\text{kok}' = 0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k}' = 0{,}072\\,\\text{J}$ joka rivillä. Kevyempi vaunu 2 lähtee nopeammin kuin vaunu 1 tuli ($0{,}80\\,\\text{m/s}$), samanmassaiset vaunut vaihtavat nopeudet keskenään, ja raskaampi saa vaunun 1 kimpoamaan takaisin ($v_1' = -0{,}12\\,\\text{m/s}$)."
      },
      {
       "text": "Vaunu 1 pysähtyy aina, ja koko liikemäärä siirtyy vaunulle 2 massasta riippumatta.",

@@ -303,7 +303,7 @@
           {
             "text": "Both momentum and kinetic energy are conserved, and the masses determine the velocities of the carts.",
             "correct": true,
-            "feedback": "Correct. In the model's values $p_\\text{tot}' = 0.240\\,\\text{kg}\\cdot\\text{m/s}$ and $E_\\text{k}' = 0.072\\,\\text{J}$ on every row. The lighter cart 2 leaves faster than cart 1 came ($0.80\\,\\text{m/s}$), a cart of equal mass exchanges velocity, and a heavier one makes cart 1 bounce back ($v_1' = -0.12\\,\\text{m/s}$)."
+            "feedback": "Correct. In the model's values $p_\\text{tot}' = 0.240\\,\\text{kg}\\cdot\\text{m/s}$ and $E_\\text{k}' = 0.072\\,\\text{J}$ on every row. The lighter cart 2 leaves faster than cart 1 came ($0.80\\,\\text{m/s}$), carts of equal mass exchange velocities with each other, and a heavier cart 2 makes cart 1 bounce back ($v_1' = -0.12\\,\\text{m/s}$)."
           },
           {
             "text": "Cart 1 always stops, and all the momentum passes to cart 2 regardless of the mass.",

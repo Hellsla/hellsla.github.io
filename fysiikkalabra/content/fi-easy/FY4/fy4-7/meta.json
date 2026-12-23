@@ -22,7 +22,7 @@
     },
     {
       "term": "potentiaalienergia",
-      "explain": "Energiaa, joka kappaleella on korkeuden takia. Sen arvo riippuu siitä, mihin nollataso valitaan."
+      "explain": "Energiaa, joka kappaleella on korkeuden takia tai jousella venytyksen tai puristuksen takia. Korkeuteen liittyvän energian arvo riippuu siitä, mihin nollataso valitaan."
     },
     {
       "term": "mekaaninen energia",

@@ -209,7 +209,7 @@
     {
       "id": "fy4-17-L2-06",
       "level": 2,
-      "text": "Laiva siirtyy joesta mereen. Joessa vesi on makeaa ja meressä suolaista. Meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$, eli hieman suurempi kuin makean veden tiheys. Laivan massa lasteineen ei muutu. Mitä laivan syväykselle tapahtuu?",
+      "text": "Laiva siirtyy joesta mereen. Joessa vesi on makeaa ja meressä suolaista. Meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$, eli hieman suurempi kuin makean veden tiheys. Laivan massa lasteineen ei muutu. Mitä laivan syväykselle tapahtuu? Syväys tarkoittaa sitä, kuinka syvällä laivan pohja on veden pinnan alapuolella.",
       "kind": [
         "concept",
         "reasoning"

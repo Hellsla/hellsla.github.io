@@ -69,7 +69,7 @@ a vasen
 **Conversions:** The quantities are in SI units, so no conversions are needed. The mass cancels.
 **Substitution:** $s = \dfrac{(6.0\,\text{m/s})^2}{2\cdot 0.080\cdot 9.81\,\text{m/s}^2} = \dfrac{36\,\text{m}^2/\text{s}^2}{1.5696\,\text{m/s}^2} = 22.94\,\text{m}$
 **Answer:** $23\,\text{m}$, two significant figures like the speed $6.0\,\text{m/s}$ and the coefficient of friction $0.080$.
-**Reasonableness:** The deceleration is $\mu g \approx 0.8\,\text{m/s}^2$, so stopping takes about $6\,\text{s} : 0.8 \approx 7.5\,\text{s}$, and at the average speed $3\,\text{m/s}$ the distance is about $23\,\text{m}$. On the flat of a sledding hill this is a usual sliding distance.
+**Reasonableness:** The deceleration is $\mu g \approx 0.8\,\text{m/s}^2$, so stopping takes about $6\,\text{m/s} : 0.8\,\text{m/s}^2 \approx 7.5\,\text{s}$, and at the average speed $3\,\text{m/s}$ the distance is about $23\,\text{m}$. On the flat of a sledding hill this is a usual sliding distance.
 
 ## fy4-16-L1-05
 **Given:** $\mu = 0.15$, the speed is constant, air resistance is ignored

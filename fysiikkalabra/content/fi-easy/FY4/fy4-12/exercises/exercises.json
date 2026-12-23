@@ -348,7 +348,7 @@
     {
       "id": "fy4-12-L3-05",
       "level": 3,
-      "text": "Esimerkkitilanne: pyöräilijä ajaa tasaisella nopeudella. Hän ohittaa liikennevalojen pysäytysviivan hetkellä $t = 0$. Videoanalyysillä mitattiin hänen paikkansa $x$ pysäytysviivalta laskettuna (taulukko, esimerkkiaineisto).\n\nPysäytysviivalla seisova auto lähtee liikkeelle $1{,}5\\,\\text{s}$ pyöräilijän ohituksen jälkeen. Se kiihtyy tasaisesti kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$ samaan suuntaan. Alueella on nopeusrajoitus $40\\,\\text{km/h}$.\n\na) Määritä pyöräilijän nopeus taulukosta.\n\nb) Missä paikassa auto ohittaa pyöräilijän? Milloin se tapahtuu pyöräilijän ohituksesta laskien?\n\nc) Mikä on auton nopeus ohitushetkellä? Noudattaako malli nopeusrajoitusta? Miten rajoitus muuttaisi tulosta?\n\nVastauslaatikkoon tulee osan b) ohituspaikka.",
+      "text": "Esimerkkitilanne: pyöräilijä ajaa tasaisella nopeudella. Hän ohittaa liikennevalojen pysäytysviivan hetkellä $t = 0$. Videoanalyysillä mitattiin hänen paikkansa $x$ pysäytysviivalta laskettuna (taulukko, esimerkkiaineisto).\n\nPysäytysviivalla seisova auto lähtee liikkeelle $1{,}5\\,\\text{s}$ sen jälkeen, kun pyöräilijä on ohittanut pysäytysviivan. Se kiihtyy tasaisesti kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$ samaan suuntaan. Alueella on nopeusrajoitus $40\\,\\text{km/h}$.\n\na) Määritä pyöräilijän nopeus taulukosta.\n\nb) Missä paikassa auto ohittaa pyöräilijän? Milloin se tapahtuu hetkestä $t = 0$ laskien?\n\nc) Mikä on auton nopeus ohitushetkellä? Noudattaako malli nopeusrajoitusta? Miten rajoitus muuttaisi tulosta?\n\nVastauslaatikkoon tulee osan b) ohituspaikka.",
       "kind": [
         "data",
         "model"

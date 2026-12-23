@@ -32,7 +32,7 @@
     },
     {
       "term": "räjähdys",
-      "explain": "Levossa olevat kappaleet lähtevät liikkeelle eri suuntiin. Yhteinen liikemäärä pysyy nollana."
+      "explain": "Yhdessä oleva systeemi hajoaa osiin, ja osien liike-energia kasvaa. Yhteinen liikemäärä pysyy samana."
     }
   ],
   "sim": true,
