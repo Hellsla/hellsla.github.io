@@ -557,6 +557,37 @@ Rengas ei kumoa vuon muutosta kokonaan. Virta syntyy vain siksi, että kokonaisv
 
 Nopeuden kasvaessa ilmanvastus kasvaa, joten kokonaisvoima ja kiihtyvyys pienenevät. Lopulta ilmanvastus on yhtä suuri kuin paino. Silloin kokonaisvoima on nolla, kiihtyvyys on nolla ja pino jatkaa Newtonin I lain mukaisesti tasaisella nopeudella eli rajanopeudella.
 
+<svg data-fig="fy9-harjoituskoe-s8-fbd" viewBox="0 0 600 330" role="img" aria-label="Kaksi voimakuviota neljän suodatinpussin pinosta, joka putoaa alaspäin. Vasemmalla nopeus on vielä pieni: paino G osoittaa pinon keskipisteestä alas, ja ilmanvastus F v työntää pinoa alhaalta ylöspäin. Ilmanvastuksen nuoli on paljon lyhyempi kuin painon, joten kiihtyvyys a osoittaa alas. Oikealla nopeus on vakio: nopeusnuoli v on pidempi, ilmanvastuksen nuoli on yhtä pitkä kuin painon nuoli ja kiihtyvyys on nolla." style="max-width:100%;font-size:24px">
+  <foreignObject x="71" y="11.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{nopeus kasvaa}$</div></foreignObject>
+  <rect x="90" y="90" width="120" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="150" y1="118" x2="150" y2="223.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M150,240.5 L142,222.5 L158,222.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="159.5" y="218" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="116" y1="174" x2="116" y2="163" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M116,146 L124,164 L108,164 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="63.5" y="151.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{v}$</div></foreignObject>
+  <line x1="238" y1="90" x2="238" y2="124" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M231.5,113 L238,126 L244.5,113" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="241.5" y="101.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="62" y1="90" x2="62" y2="148" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M55.5,137 L62,150 L68.5,137" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="25.5" y="125.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="121" y="291.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$F_\text{v} < G$</div></foreignObject>
+  <foreignObject x="377.5" y="11.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{vakionopeus}$</div></foreignObject>
+  <rect x="390" y="90" width="120" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="450" y1="118" x2="450" y2="223.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M450,240.5 L442,222.5 L458,222.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="459.5" y="218" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="416" y1="268.5" x2="416" y2="163" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M416,146 L424,164 L408,164 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="363.5" y="204" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{v}$</div></foreignObject>
+  <line x1="538" y1="90" x2="538" y2="163" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M531.5,152 L538,165 L544.5,152" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="541.5" y="140.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="323.5" y="103.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$a = 0$</div></foreignObject>
+  <foreignObject x="421" y="291.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$F_\text{v} = G$</div></foreignObject>
+</svg>
+
 ### b)
 **Annettu:** $N = 4$ pussia, yhden pussin massa $m = 1{,}20\,\text{g}$, $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** ilmanvastus $F_\text{v}$ vakionopeudella
