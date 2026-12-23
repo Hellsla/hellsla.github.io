@@ -69,16 +69,18 @@ def motion():
     return f.svg()
 
 
-def graph():
+def graph(staged=False):
     f = Fig("kal-graph", 470, "(t, s)-kuvaaja: kaksi tasaista liikettä nopeudella 3 m/s. Toinen lähtee paikasta 0 ja toinen paikasta 5 m; suorat ovat yhdensuuntaiset.", size=32)
     a = _Ax(f, (0, 5), (0, 20), [1, 2, 3, 4], [5, 10, 15], r"t\ (\text{s})", r"s\ (\text{m})")
     a.line([(0, 0), (4.8, 14.4)], COLD, 5)
+    if staged: f.add('<g class="f" data-f="g1">')
     a.line([(0, 5), (4.8, 19.4)], HEAT, 5)
     a.line([(2, 6), (4, 6), (4, 12)], MUTED, 3, "8 6")
     f.tex(a.X(3), a.Y(6) + 28, r"\Delta t = 2\,\text{s}", "middle", INK, 32, 190, True)
     f.tex(a.X(4) + 3, a.Y(8.6), r"\Delta s = 6\,\text{m}", "start", INK, 30, 170, True)
     f.circle(a.X(0), a.Y(5), 10, HEAT, WHITE, 2)
     f.tex(a.X(0) + 14, a.Y(3.7), r"s_0", "start", HEAT, 34, 60)
+    if staged: f.add("</g>")
     return f.svg()
 
 
@@ -90,16 +92,19 @@ def walker():
     return f.svg()
 
 
-def proportion():
+def proportion(staged=False):
     f = Fig("kal-s0", 470, "Kärry alussa paikassa 6 m, nopeus 2 m/s: hetkellä 2 s paikka on 10 m ja hetkellä 4 s paikka 14 m.", size=32)
     a = _Ax(f, (0, 5), (0, 18), [1, 2, 3, 4], [6, 10, 14], r"t\ (\text{s})", r"s\ (\text{m})")
+    if staged:
+        a.points([(0, 6)]); f.add('<g class="f" data-f="g1">')
     a.line([(0, 6), (4.8, 15.6)], COLD, 5)
     a.line([(2, 10), (2, 0)], MUTED, 3, "8 6"); a.line([(4, 14), (4, 0)], MUTED, 3, "8 6")
     a.points([(0, 6), (2, 10), (4, 14)])
+    if staged: f.add("</g>")
     return f.svg()
 
 
-def voyager():
+def voyager(staged=False):
     f = Fig("kal-voy", 420, "Aurinko, Maan rata ja Voyager 2 kaukana Auringosta. Etäisyydet eivät ole mittakaavassa.", size=34)
     f.circle(80, 210, 34, HEAT, WHITE, 2)
     f.circle(80, 210, 66, "none", MUTED, 3)
@@ -111,7 +116,8 @@ def voyager():
     f.tex(80, 110, r"\text{Aurinko}", "middle", INK, 34, 180)
     f.tex(146, 320, r"\text{Maan rata}", "middle", INK, 34, 220)
     f.tex(505, 150, r"\text{Voyager 2}", "middle", INK, 34, 220)
-    f.tex(330, 258, r"s \approx 144{,}9\,\text{AU}", "middle", INK, 34, 260)
+    value = lambda: f.tex(330, 258, r"s \approx 144{,}9\,\text{AU}", "middle", INK, 34, 260)
+    _step(f, "v", value) if staged else value()
     f.tex(300, 388, r"\text{ei mittakaavassa}", "middle", MUTED, 30, 300)
     return f.svg()
 
@@ -230,6 +236,14 @@ def compare():
 
 
 FIGURES.update({"voyager-q": voyager_q, "three-six": three_six, "up-down": up_down, "speed": speed, "car90": car90, "compare": compare})
+
+
+def _step(f, key, draw):
+    """Draw inside a group that appears together with the blocks of the same step ("f": key)."""
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
+
+FIGURES.update({"graph-q": lambda: graph(True), "s0-q": lambda: proportion(True), "voyager-sol": lambda: voyager(True)})
 
 
 # the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour
