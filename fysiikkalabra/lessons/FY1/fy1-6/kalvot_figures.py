@@ -145,7 +145,7 @@ def moon_drop():
     f.path("M0,400 Q300,370 600,400 L600,460 L0,460 Z", ALUMINIUM, INK, 3)
     f.rect(130, 110, 90, 46, IRON, INK, 3, 6); f.line(175, 156, 175, 240, IRON, 14)
     f.path("M420,90 q60,40 10,150 q-60,-60 -10,-150 Z", WHITE, INK, 3); f.line(428, 120, 431, 238, INK, 2)
-    f.arrow(175, 270, 175, 340, HEAT, 6, 22); f.arrow(428, 270, 428, 340, HEAT, 6, 22)
+    f.arrow(268, 190, 268, 280, MUTED, 6, 22); _m(f, 292, 232, "g", MUTED, 40, 40, "start"); f.arrow(505, 190, 505, 280, MUTED, 6, 22); _m(f, 529, 232, "g", MUTED, 40, 40, "start")
     _t(f, 175, 70, "vasara", INK, 34, 180); _t(f, 428, 50, "höyhen", INK, 34, 180)
     return f.svg()
 
@@ -188,7 +188,7 @@ def bridge():
     f = Fig("kal-bridge", 480, "Kivi putoaa sillalta veteen; putoamisaika on 1,5 s.", size=34)
     f.rect(0, 90, 330, 46, ALUMINIUM, INK, 3, 0); f.rect(40, 136, 40, 270, ALUMINIUM, INK, 3, 0)
     f.path("M0,405 q75,-18 150,0 t150,0 t150,0 t150,0 V470 H0 Z", COLD_LIGHT, COLD, 3)
-    f.circle(380, 120, 24, IRON, INK, 3); f.arrow(380, 170, 380, 360, HEAT, 6, 24)
+    f.circle(380, 120, 24, IRON, INK, 3); f.line(380, 150, 380, 390, MUTED, 4, "10 8")
     _m(f, 410, 260, r"t = 1{,}5\,\text{s}", INK, 38, 190, "start")
     _m(f, 420, 120, r"\text{levosta}", INK, 36, 170, "start")
     return f.svg()

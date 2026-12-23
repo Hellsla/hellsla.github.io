@@ -148,13 +148,13 @@ def forces():
     # gravitation: the Sun pulls the Earth
     f.add(f'<ellipse cx="135" cy="160" rx="100" ry="58" fill="none" stroke="{MUTED}" stroke-width="2" stroke-dasharray="7 6"/>')
     f.circle(135, 160, 26, HEAT_LIGHT, HEAT, 3); f.circle(235, 160, 14, WATER, INK, 2.5)
-    f.arrow(218, 160, 170, 160, HOT, 6, 18)
+    f.arrow(235, 160, 172, 160, HOT, 6, 18); f.circle(235, 160, 6, HOT, WHITE, 1.5)
     f.tex(195, 190, r"\overline{F}", "middle", HOT, 34, 40)
     f.tex(150, 250, r"\text{Maa ja Aurinko}", "middle", MUTED, 28, 290)
     # electromagnetic
     f.circle(385, 150, 28, HOT, INK, 2.5); f.tex(385, 150, "+", "middle", WHITE, 34, 40)
     f.circle(520, 150, 17, COLD, INK, 2.5); f.tex(520, 148, "-", "middle", WHITE, 30, 30)
-    f.arrow(498, 150, 464, 150, HOT, 6, 18); f.arrow(418, 150, 452, 150, HOT, 6, 18)
+    f.arrow(504, 150, 466, 150, HOT, 6, 18); f.arrow(412, 150, 450, 150, HOT, 6, 18)
     f.tex(450, 250, r"\text{atomi}", "middle", MUTED, 28, 290)
     # strong: a nucleus and a proton with its quarks
     page._nucleus(f, 85, 425, 44)
@@ -274,7 +274,7 @@ def sunearth():
     f = Fig("kal-grav", 440, "Aurinko ja Maa: gravitaatio vetää kumpaakin toisiaan kohti yhtä suurella voimalla.", size=34)
     f.circle(140, 210, 110, HEAT_LIGHT, HEAT, 4)
     f.circle(490, 210, 42, COLD, INK, 3)
-    f.arrow(250, 210, 340, 210, INK, 7, 24); f.arrow(448, 210, 358, 210, INK, 7, 24)
+    f.arrow(140, 210, 300, 210, INK, 7, 24); f.arrow(490, 210, 330, 210, INK, 7, 24); f.circle(140, 210, 10, INK); f.circle(490, 210, 10, WHITE, INK, 3)
     _t(f, 140, 360, "Aurinko"); _t(f, 490, 290, "Maa", INK, 34, 140)
     _t(f, 350, 160, "gravitaatio", INK, 34, 220)
     _t(f, 300, 416, "ei mittakaavassa", MUTED, 30, 300)
