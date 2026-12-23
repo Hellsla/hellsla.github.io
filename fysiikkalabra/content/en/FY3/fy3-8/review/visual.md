@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d535df7513a07cfe
+CONTENT-HASH: dbae0fbab66f255d
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, 390 px — the micro-model particles are small and the new shading is subtle at this size; acceptable, optional larger radius.
+- [Minor] inquiry.json sim howto, model and feedback — "average distance" and "mean distance" name the same quantity; the canvas says "mean distance". Write "the red dashed line is the mean (average) distance" in the howto.
+- [Minor] sim canvas, 390 px — the potential energy labels and the axis title are small (about 11 px) but legible; optionally one step larger.
 
 ## Checked
-- delta (sim.js drawing only): opened sim-1280 and sim-390. Lit-sphere particles, shaded rod with fixed support, white plot card with soft shadow, line glow and point halo all render cleanly. Nothing clipped or overlapping, labels (KaTeX) legible, the graph's data line and point remain distinct, the dashed reference outlines survive. Readout and controls layout unchanged.
+- Delta (potential energy graph added to the sim; howto, model, feedback, experiment intro). Captures: sim-390, sim-1280, exp-exp-1-390-1/2, lab-1280, open-ennusta-1280-2.
+- Own extra captures at 390 px: canvas with aluminium at -40 and 120 °C, and the opened "How to use" text.
+- Labels are KaTeX; nothing is clipped or overlapping at either extreme; the graph stays clear of the lattice and the (T, Δl) graph; the layout around the sim survived.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
