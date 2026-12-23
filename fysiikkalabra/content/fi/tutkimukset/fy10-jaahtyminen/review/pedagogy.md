@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7b17e055f15907a0
+CONTENT-HASH: 6de64a02a1fcd9d6
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-None.
+- investigation.md line 155 (guided): the link between mixing to just over 60 °C and starting at about 55 °C is only implied by "odota hetki". NEW end of that sentence: "..., ennen kuin aloitat ajanoton noin $55\,{}^\circ\text{C}$:n lämpötilassa."
 
 ## Checked (delta, 2026-12-23)
 
-Delta diff: mixing to just over 60 °C agrees with the guided setup (about 60 °C), safety list and teacher page (no boiling water needed). No page captures opened.
+Guided start temperature and mixing step read together: pouring and waiting explain the drop, so a student is not stopped. Partly guided and independent modes choose their own. Added measuring-jug equipment agrees.

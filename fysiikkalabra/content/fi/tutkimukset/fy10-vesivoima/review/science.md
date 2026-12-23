@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e1518bcb8be6e24d
+CONTENT-HASH: d2c430483d44e739
 
 ## Blocking
 None.
@@ -8,7 +8,5 @@ None.
 None.
 
 ## Checked (delta, 2026-12-23)
-- "mieluiten suuttimen koolla" and the tap's loss: correct. A partly closed tap turns part of the water's energy into internal energy, but P_o = (dm/dt) g h still counts it, so the calculated efficiency falls for a reason outside the turbine. The sentence asks for exactly this to be considered.
-- Order of the sentences: "Pidä toinen niistä" now directly follows the choice between flow and height, so it is clear what is kept constant.
-- Agrees with the ban on the tap when the height is varied, the fallback, the equipment line (tap or nozzles) and the system boundary, which starts at the upper water surface.
-- teacher.md: a small load resistance increases the current. Correct, and the same as in the extension's hint.
+- teacher.md line 13: kinetic energy of outgoing and splashing water, friction to internal energy, generator and wire resistance to internal energy, a small part to sound. Correct; "lämmöksi" is gone, and splashing is no longer listed as a form of energy.
+- Agrees with investigation.md line 89 (outgoing water's kinetic energy is a loss) and the system boundary.
