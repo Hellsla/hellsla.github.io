@@ -47,28 +47,28 @@ When a gas is heated, its particles move faster and collide harder. At high enou
   <foreignObject x="250.5" y="217.5" width="99" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\geq 13.6\ \text{eV}$</div></foreignObject>
   <circle cx="450" cy="80" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
   <circle cx="439.5" cy="106" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
-  <line x1="439.5" y1="106" x2="446.5" y2="88.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M449.5,82 L449.5,90.5 L443,88 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="446" y1="108.5" x2="456.5" y2="112" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M463,114.5 L454.5,115 L457,108.5 Z" fill="#1971c2" stroke-linejoin="round"/>
   <circle cx="520" cy="95" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
   <circle cx="504" cy="72" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
-  <line x1="504" y1="72" x2="515" y2="87.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M519,93.5 L511.5,89 L517,84.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="498" y1="75.5" x2="488.5" y2="81.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M482.5,85 L487.5,77.5 L491,84 Z" fill="#1971c2" stroke-linejoin="round"/>
   <circle cx="560" cy="150" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
   <circle cx="587" cy="158" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
-  <line x1="587" y1="158" x2="568.5" y2="152.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M562,150.5 L570.5,149.5 L568.5,156.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="582.5" y1="163.5" x2="576" y2="172.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M572,178.5 L574,169.5 L579.5,174 Z" fill="#1971c2" stroke-linejoin="round"/>
   <circle cx="470" cy="160" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
   <circle cx="484.5" cy="184" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
-  <line x1="484.5" y1="184" x2="474.5" y2="167.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M471,161.5 L478,166.5 L472,170.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="478" y1="181" x2="468.5" y2="176" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M462,173 L471,173.5 L467.5,179.5 Z" fill="#1971c2" stroke-linejoin="round"/>
   <circle cx="520" cy="215" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
   <circle cx="540" cy="195" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
-  <line x1="540" y1="195" x2="526.5" y2="208.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M521.5,213.5 L524.5,205.5 L529.5,210.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="537.5" y1="202" x2="534" y2="212" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M531.5,219 L531,210 L537.5,212.5 Z" fill="#1971c2" stroke-linejoin="round"/>
   <circle cx="440" cy="230" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
   <circle cx="416" cy="244.5" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
-  <line x1="416" y1="244.5" x2="432.5" y2="234.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M438.5,231 L433.5,238 L429.5,232 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="416.5" y1="237.5" x2="417.5" y2="226.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M418,219.5 L421,227.5 L413.5,227 Z" fill="#1971c2" stroke-linejoin="round"/>
 </svg>
 
 A plasma is **quasi-neutral**: in any large volume there is almost the same amount of positive and negative charge. But its charges can move, so a plasma **conducts electricity** and reacts strongly to **magnetic fields**. This is why it behaves so differently from a gas. Some scientists call it the **fourth state of matter**, after solid, liquid and gas.

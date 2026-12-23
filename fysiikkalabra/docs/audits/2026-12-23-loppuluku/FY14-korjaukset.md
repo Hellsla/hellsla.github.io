@@ -1,9 +1,9 @@
 # FY14: loppuluvun korjaukset, NYT/UUSI-lista opettajalle (2026-12-23)
 
-Korjaukset ovat haarassa `claude/loppuluku-fy14-korjaukset` luonnoksena. **Mitään ei ole julkaistu; opettaja hyväksyy.**
+Korjaukset ovat haarassa `claude/loppuluku-fy14-korjaukset` luonnoksena. Osan A 68 kohtaa ja osan C kolme ensimmäistä kuvaa: opettaja hyväksyi 23.12.2026 (rivi B 859, kirjataan PR:ssä #2011). **Osa B ja uudet kuvaehdotukset odottavat opettajaa.**
 Perustelut ja laskut: `FY14.md` (PR #1977). Kurssi on vain englanniksi, joten muita kieliversioita ei ole.
 
-## A. Hyväksyttäväksi: tehdyt korjaukset
+## A. Tehdyt korjaukset
 
 
 ### Virhe
@@ -243,16 +243,26 @@ Katselmoijien pienet ehdotukset, joita ei toteutettu: `iron-curtain` "Sort each 
 
 **Tarkistin:** `scripts/units.py` ei tarkista `inquiry.json`-tiedostojen upotettua dataa (se etsii lainausmerkkejä raakatekstistä, jossa ne ovat muodossa `\"`). Siksi tyhjä tehtävä pääsi sivulle. Skripti on yhteinen, joten korjaus on oma työnsä.
 
-## C. Kuvaluonnokset (eivät sivuilla)
+## C. Kuvat
 
-Kansiossa `fy14-kuvaluonnokset/`: NYT ja LUONNOS oikean sivun päällä, puhelin 360 px ja kannettava 1280 px.
+### Hyväksytyt kuvat, viety sivuille
 
-1. `plasma-ionisation.png`: elektronien nuolet eivät enää osoita protoneihin, ja elektronit ovat ruudun sisällä.
-2. `confinement-pinch.png`: theta-pinchin virta kulkee renkaita pitkin (etupuolella alas, jolloin $\overline{B}$ osoittaa oikealle). Renkaiden takapuoli on vaalea.
-3. `confinement-icf.png`: säteet tulevat sylinterin päiden aukoista ja osuvat sen seinämään. Kuvat ovat otsikoidensa kohdalla.
-4. `big-machines-hero.png`: laite on rengas, ei suora sylinteri.
+Opettaja hyväksyi kolme luonnosta (`fy14-kuvaluonnokset/`, commit `5b10c8f0`). Sivulla on sama muutos sivun omassa piirrostyylissä:
 
-Aiemmissa luonnoksissa I-merkki oli nuolen päällä ja "≥ 13.6 eV" ruudun reunalla. Kumpikaan ei näy sivulla: ne johtuivat luonnosten piirtotavasta.
+1. `plasma-ionisation`: elektronien nuolet eivät enää osoita protoneihin.
+2. `confinement-pinch`: theta-pinchin virtanuoli kulkee renkaan suuntaan; irrallinen nuoli on poistettu.
+3. `confinement-icf`: säteet tulevat sylinterin päiden aukoista.
 
-**Hyväksynnän jälkeen:** kansion `sivulle/` kolme webp-tiedostoa kopioidaan samannimisten päälle kansioon `assets/pics/fy14/`, ja plasmakuvaan ajetaan `plasma-ionisation.patch` sekä `units.py figures fy14-plasma`. Kolmen yksikön katselmoinnit vanhenevat silloin ja tehdään uudelleen. `piirra.py` piirtää webp-tiedostot uudestaan.
+I-merkki nuolen päällä ja "≥ 13.6 eV" ruudun reunalla näkyivät vain luonnoksissa, eivät sivulla. Niille ei tehty mitään.
+
+### Uudet ehdotukset, ei hyväksytty eikä sivuilla
+
+Kansiossa `fy14-kuvaluonnokset/uudet-versiot/`: NYT ja LUONNOS oikean sivun päällä, 360 px ja 1280 px. NYT on sivu ennen tätä PR:ää.
+
+1. `big-machines-hero.png`: laite on rengas, ei suora sylinteri.
+2. `confinement-pinch.png`: lisäksi renkaiden takapuoli on vaalea ja virran suunta näkyy kolmessa renkaassa.
+3. `confinement-icf.png`: lisäksi sylinterin päät ovat auki myös ruudussa 2, säteet osuvat seinämään ja kuvat ovat otsikoidensa kohdalla.
+4. `plasma-ionisation.png`: lisäksi kaksi reunalla ollutta elektronia on ruudun sisällä.
+
+Kuvien 1–3 valmiit tiedostot ovat kansiossa `uudet-versiot/sivulle/`, ja `piirra.py` piirtää ne uudestaan.
 
