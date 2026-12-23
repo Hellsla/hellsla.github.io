@@ -1,0 +1,773 @@
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-1/inquiry.json b/fysiikkalabra/content/fi-easy/FY5/fy5-1/inquiry.json
+index 2597d6f4..d0549dfb 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-1/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-1/inquiry.json
+@@ -273,7 +273,7 @@
+         "Vastaus kertoo, että vinon voiman varsi $r = d\\sin\\alpha$ on lyhyempi kuin $d$, joten momentti pienenee.",
+         "Vastaus käyttää kokeen 2 tulosta, esimerkiksi momenttia kulmilla $90^\\circ$ ja $30^\\circ$."
+       ],
+-      "model": "Kokeessa 1 pienin avaava voima oli mallin arvoissa $300\\,\\text{N}$ otekohdasta $0{,}10\\,\\text{m}$, $150\\,\\text{N}$ otekohdasta $0{,}20\\,\\text{m}$ ja $100\\,\\text{N}$ otekohdasta $0{,}30\\,\\text{m}$. Voima ei siis ole sama, mutta voiman ja etäisyyden tulo on joka kerta $30\\,\\text{Nm}$. Mutterin aukeamisen ratkaisee voiman momentti $M = Fr$. Kokeessa 2 voima ja otekohta pysyivät samoina. Kulman pienentyessä vaikutussuora siirtyi lähemmäs akselia. Voiman varsi $r = d\\sin\\alpha$ lyheni $0{,}40\\,\\text{m}$:stä $0{,}20\\,\\text{m}$:iin kulmalla $30^\\circ$, ja momentti putosi $80\\,\\text{Nm}$:stä $40\\,\\text{Nm}$:iin. Kulmalla $150^\\circ$ momentti oli sama kuin kulmalla $30^\\circ$, koska varsi on yhtä pitkä. Kuvaajassa saman mutterin yritykset jakautuvat samalla rajalla, koska aukeaminen riippuu vain tulosta $Fr$."
++      "model": "Kokeessa 1 pienin avaava voima oli mallin arvoissa $300\\,\\text{N}$ otekohdasta $0{,}10\\,\\text{m}$, $150\\,\\text{N}$ otekohdasta $0{,}20\\,\\text{m}$ ja $100\\,\\text{N}$ otekohdasta $0{,}30\\,\\text{m}$. Voima ei siis ole sama, mutta voiman ja etäisyyden tulo on joka kerta $30\\,\\text{Nm}$. Mutterin aukeamisen ratkaisee voiman momentti $M = Fr$. Kokeessa 2 voima ja otekohta pysyivät samoina. Kulman pienentyessä vaikutussuora siirtyi lähemmäs akselia. Voiman varsi $r = d\\sin\\alpha$ lyheni $0{,}40\\,\\text{m}$:stä $0{,}20\\,\\text{m}$:iin kulmalla $30^\\circ$, ja momentti putosi $80\\,\\text{Nm}$:stä $40\\,\\text{Nm}$:iin. Kulmalla $150^\\circ$ momentti oli sama kuin kulmalla $30^\\circ$, koska varsi on yhtä pitkä. Kuvaajassa sama raja erottaa aina onnistuneet ja epäonnistuneet yritykset, kun mutteri on sama. Tämä johtuu siitä, että aukeaminen riippuu vain tulosta $Fr$."
+     },
+     {
+       "id": "theory",
+@@ -322,7 +322,7 @@
+         },
+         {
+           "text": "Voima pitää jakaa etäisyydellä, joten $M = \\tfrac{F}{d} = 125\\,\\text{Nm}$.",
+-          "feedback": "Pidempi etäisyys tekee voimasta tehokkaamman kiertäjän, joten etäisyys kertoo voiman. Virhe on se, että etäisyys $d$ ei ole tässä voiman varsi: $r = d\\sin 30^\\circ = 0{,}20\\,\\text{m}$ ja $M = 10\\,\\text{Nm}$."
++          "feedback": "Pidempi etäisyys tekee voimasta tehokkaamman kiertäjän, joten voima kerrotaan etäisyydellä. Virhe on se, että etäisyys $d$ ei ole tässä voiman varsi: $r = d\\sin 30^\\circ = 0{,}20\\,\\text{m}$ ja $M = 10\\,\\text{Nm}$."
+         },
+         {
+           "text": "Laskussa ei ole virhettä, koska $d$ on mitattu otekohtaan asti.",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-10/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-10/lesson.md
+index 6bb8cca8..29805a27 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-10/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-10/lesson.md
+@@ -39,7 +39,7 @@ Aallot jaetaan kahteen lajiin. Jako riippuu siitä, mihin suuntaan väliaineen h
+ ```pysahdy
+ Kierrejousen päätä työnnetään edestakaisin. Mihin suuntaan jousen kierrokset värähtelevät, kun katsotaan aallon etenemissuuntaa?
+ ---
+-Samaan suuntaan kuin aalto etenee. Aalto on siis pitkittäinen. Tihentymät etenevät, mutta jokainen kierros heilahtelee vain paikallaan.
++Edestakaisin samassa linjassa, jossa aalto etenee, eli etenemissuunnan suuntaisesti. Aalto on siis pitkittäinen. Tihentymät etenevät, mutta jokainen kierros heilahtelee vain paikallaan.
+ ```
+ 
+ ## Kaava: Aaltoliikkeen perusyhtälö
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-12/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-12/lesson.md
+index 17fba60d..bfc7abe0 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-12/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-12/lesson.md
+@@ -15,7 +15,7 @@ y = y_1 + y_2
+ ```
+ missä $y$ on väliaineen poikkeama tasapainoasemasta. Poikkeama on matka, jonka väliaine on siirtynyt tasapainoasemastaan. Symboli $y_1$ on ensimmäisen aallon poikkeama ja $y_2$ toisen aallon poikkeama samassa kohdassa samalla hetkellä. Poikkeamat lasketaan yhteen etumerkkeineen. Ylöspäin oleva poikkeama on positiivinen ja alaspäin oleva negatiivinen.
+ 
+-Superpositio näkyy selvimmin narussa. Narun molemmista päistä lähetetään kohti toisiaan kaksi pulssia. Pulssit ovat yhtä suuret ja samanmuotoiset. Jos pulssit ovat samalla puolella narua, ne ovat hetken päällekkäin. Silloin naru poikkeaa kaksi kertaa niin paljon kuin yhden pulssin takia. Jos pulssit ovat eri puolilla narua, ne kumoavat toisensa. Silloin naru on hetken suora. Kohtaamisen jälkeen pulssit jatkavat muuttumattomina omiin suuntiinsa. Ne kulkevat toistensa läpi eivätkä törmää.
++Superpositio näkyy selvimmin narussa. Narun molemmista päistä lähetetään kohti toisiaan kaksi pulssia. Pulssit ovat yhtä suuret ja samanmuotoiset. Kun samalla puolella narua olevat pulssit ovat päällekkäin, naru poikkeaa hetken kaksi kertaa niin paljon kuin yhden pulssin takia. Jos pulssit ovat eri puolilla narua, ne kumoavat toisensa. Silloin naru on hetken suora. Kohtaamisen jälkeen pulssit jatkavat muuttumattomina omiin suuntiinsa. Ne kulkevat toistensa läpi eivätkä törmää.
+ 
+ <svg data-fig="pulssit" viewBox="0 0 600 400" role="img" aria-label="Kaavakuva: narussa kohtaa kaksi pulssia. Kuvassa on kaksi tapausta vierekkäin ja kolme hetkeä allekkain. Vasemmalla pulssit ovat yhtä suuret ja samalla puolella narua. Kun ne kohtaavat, narun poikkeama on pulssien poikkeamien summa eli kaksinkertainen. Oikealla pulssit ovat yhtä suuret mutta eri puolilla narua. Kun ne kohtaavat, ne kumoavat toisensa ja naru on hetken suora. Kohtaamisen jälkeen pulssit jatkavat kummassakin tapauksessa alkuperäisen muotoisina omiin suuntiinsa. Yksittäiset pulssit on piirretty kohtaamishetkellä katkoviivoilla." style="max-width:100%;font-size:24px">
+   <image href="pics/fy5/fy5-12-pulssit.webp" x="9.9" y="1.2" width="594.1" height="405.9" preserveAspectRatio="none"/>
+@@ -114,7 +114,7 @@ Summa-aallon amplitudi on silloin amplitudien erotus. Yhtä suuret amplitudit ku
+   <foreignObject x="402.5" y="347.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{heikentävä}$</div></foreignObject>
+ </svg>
+ 
+-<figure class="unit-photo"><img src="pics/fy5/ripple-model-two-sources.webp" alt="Laskettu kuva vedestä ylhäältä katsottuna. Ylhäällä on kaksi valkoista pistettä, aaltolähteet. Niistä leviää renkaita, jotka muodostavat ruutumaisen kuvion. Kuviossa näkyy alaspäin viuhkana leviäviä tasaisen harmaita viivoja. Niiden välissä on voimakkaita vaaleita ja tummia juovia."><figcaption>Laskettu mallikuva kahdesta lähteestä aaltoaltaassa. Lähteet värähtelevät samassa vaiheessa, ja niiden välinen etäisyys on kolme aallonpituutta. Vaaleat kohdat ovat aallonharjoja ja tummat aallonpohjia. Joissakin suunnissa aallot vahvistavat toisiaan. Niiden välissä on tasaisen harmaita viivoja. Niillä aallot kumoavat toisensa.</figcaption></figure>
++<figure class="unit-photo"><img src="pics/fy5/ripple-model-two-sources.webp" alt="Laskettu kuva vedestä ylhäältä katsottuna. Ylhäällä on kaksi valkoista pistettä, aaltolähteet. Niistä leviää renkaita, jotka muodostavat ruutumaisen kuvion. Kuviossa näkyy alaspäin viuhkana leviäviä tasaisen harmaita viivoja. Niiden välissä on voimakkaita vaaleita ja tummia juovia."><figcaption>Laskettu mallikuva kahdesta lähteestä aaltoaltaassa. Lähteet värähtelevät samassa vaiheessa, ja niiden välinen etäisyys on kolme aallonpituutta. Vaaleat kohdat ovat aallonharjoja ja tummat aallonpohjia. Vahvistavan interferenssin suunnissa vaaleat harjat ja tummat pohjat näkyvät selvästi. Näiden suuntien välissä on tasaisen harmaita solmuviivoja. Niillä aallot kumoavat toisensa.</figcaption></figure>
+ 
+ ### Kuvion viivat
+ Jokaista lukua $n = 1, 2, \ldots$ vastaa kuviossa yksi viiva keskinormaalin kummallakin puolella. Keskinormaali on suora, jonka jokainen piste on yhtä kaukana molemmista lähteistä. Vahvistavassa tapauksessa luku $n = 0$ vastaa keskinormaalia itseään. Heikentävässä tapauksessa se vastaa kahta solmuviivaa, jotka ovat lähimpänä keskinormaalia. Keskinormaalilla matkaero on nolla. Siellä interferenssi on vahvistava kaikilla taajuuksilla. Matkaero ei voi olla suurempi kuin lähteiden välinen etäisyys $d$, koska kolmion yksi sivu on lyhyempi kuin kahden muun sivun summa. Siksi viivoja on vain rajallinen määrä. Kun aallonpituus pienenee eli taajuus kasvaa, ehdot täyttyvät pienemmillä matkaeroilla. Silloin viivat tihenevät.
+@@ -214,6 +214,6 @@ Toinen yleinen virhe on pitää matkaeroa $\Delta s = \lambda$ heikentävänä.
+ ## Tiivistelmä
+ - Superpositioperiaate: samassa kohdassa olevien aaltojen poikkeamat lasketaan yhteen etumerkkeineen, $y = y_1 + y_2$. Aallot kulkevat toistensa läpi ja jatkavat muuttumattomina.
+ - Interferenssi on aaltojen yhteisvaikutus. Vahvistavassa interferenssissä harja kohtaa harjan. Heikentävässä interferenssissä harja kohtaa pohjan.
+-- Kahden lähteen aalloilla matkaero $\Delta s = |s_1 - s_2|$ ratkaisee. Lähteet ovat samassa vaiheessa ja niillä on sama taajuus. Matkaero $\Delta s = n\lambda$ antaa vahvistavan interferenssin ja $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$ heikentävän interferenssin.
++- Oletetaan, että kaksi lähdettä on samassa vaiheessa ja niillä on sama taajuus. Silloin matkaero $\Delta s = |s_1 - s_2|$ ratkaisee, millainen interferenssi on. Matkaero $\Delta s = n\lambda$ antaa vahvistavan interferenssin ja $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$ heikentävän interferenssin.
+ - Solmuviivoilla väliaine pysyy lähes levossa. Lähteiden keskinormaalilla interferenssi on aina vahvistava. Pienempi aallonpituus tihentää viivoja.
+ - Valinnainen: Fourier-muunnos jakaa signaalin siniaaltoihin. Spektri näyttää, mitä taajuuksia signaalissa on.
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-13/inquiry.json b/fysiikkalabra/content/fi-easy/FY5/fy5-13/inquiry.json
+index ce7aa30c..57457eb1 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-13/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-13/inquiry.json
+@@ -118,7 +118,7 @@
+       "stage": "tutki",
+       "type": "sim",
+       "text": "Valitse kieli tai putki. Muuta herätteen taajuutta ja seuraa, millä taajuuksilla poikkeama kasvaa suureksi. Jokainen kokeilemasi taajuus jää pisteeksi kuvaajaan.",
+-      "howto": "Valitse *Tilanne*: kieli, jonka kumpikin pää on kiinni, molemmista päistä avoin putki tai toisesta päästä suljettu putki. Kielen vasemmassa päässä on täryttäjä. Putken vasemmassa, avoimessa päässä on kaiutin. Säädä herätteen taajuutta $f$ liukusäätimellä. Nuolinäppäimet muuttavat sitä $5\\,\\text{Hz}$:n askelin. Kuvassa sininen viiva on poikkeama tällä hetkellä. Katkoviivat ovat ääriasennot, joiden välissä naru tai ilma liikkuu. Putkessa siniset pisterivit ovat ilmaa, joka liikkuu putken suunnassa. Putken alle on piirretty sama siirtymä kuvaajana. Solmut on merkitty kirjaimella S ja kuvut kirjaimella K, kun niille on tilaa. Alla olevaan kuvaajaan jää piste jokaisesta kokeilemastasi taajuudesta. Pisteet nollautuvat, kun vaihdat tilannetta, pituutta tai nopeutta. Kielen aallon nopeus $v$ kasvaa, kun kieltä kiristetään. Kuvassa kiristävä punnus kasvaa. *Nopeus* muuttaa vain liikkeen tahtia.",
++      "howto": "Valitse *Tilanne*: kieli, jonka kumpikin pää on kiinni, molemmista päistä avoin putki tai toisesta päästä suljettu putki. Kielen vasemmassa päässä on täryttäjä. Putken vasemmassa, avoimessa päässä on kaiutin. Säädä herätteen taajuutta $f$ liukusäätimellä. Nuolinäppäimet muuttavat sitä $5\\,\\text{Hz}$:n askelin. Kuvassa sininen viiva on poikkeama tällä hetkellä. Katkoviivat ovat ääriasennot, joiden välissä naru tai ilma liikkuu. Putkessa siniset pisterivit ovat ilmaa, joka liikkuu putken suunnassa. Putken alle on piirretty sama siirtymä kuvaajana. Solmut on merkitty kirjaimella S ja kuvut kirjaimella K, kun niille on tilaa. Alla olevaan kuvaajaan jää piste jokaisesta kokeilemastasi taajuudesta. Pisteet nollautuvat, kun vaihdat tilannetta, pituutta tai nopeutta. Kielen aallon nopeus $v$ kasvaa, kun kieltä kiristetään. Kuvassa tämä näkyy niin, että kieltä kiristävä punnus on suurempi. *Nopeus* muuttaa vain liikkeen tahtia.",
+       "model": "Kuva näyttää pysyvän tilan, joka syntyy, kun heräte on jatkunut pitkään. Oikeaan päähän etenevä aalto ja sen heijastus ovat silloin summautuneet. Liike on piirretty voimakkaasti hidastettuna, koska todellinen taajuus on satoja hertsejä. Poikkeamat on suurennettu. Herätteen oma amplitudi on mallissa kielessä $1{,}0\\,\\text{mm}$. Pieni vaimennus rajoittaa suurimman poikkeaman noin $17\\,\\text{mm}$:iin. Todellisissa soittimissa suhde riippuu materiaaleista. Putkessa poikkeama tarkoittaa ilman siirtymää putken suunnassa. Solmut ja kuvut ovat siis siirtymän solmuja ja kupuja. Putken avoimessa päässä kupu on ominaistaajuuksilla mallissa täsmälleen putken suulla, koska pääkorjausta ei ole. Äänen nopeus ilmassa on $340\\,\\text{m/s}$. Kaikki luvut ovat mallin laskemia arvoja, eivät mittauksia.",
+       "calc": "Aallonpituus on $\\lambda = \\tfrac{v}{f}$. Olkoon $s = L - x$ etäisyys oikeasta päästä. Olkoon $k = \\tfrac{2\\pi f}{v} - i\\alpha$ aaltoluku pienellä vaimennuksella $\\alpha = \\tfrac{0{,}06}{L}$. Silloin poikkeaman amplitudi kohdassa $x$ on kielelle $U = a\\tfrac{\\sin ks}{\\sin kL}$, avoimelle putkelle $U = a\\tfrac{\\cos ks}{\\sin kL}$ ja suljetulle putkelle $U = a\\tfrac{\\sin ks}{\\cos kL}$. Tässä $a = 1{,}0\\,\\text{mm}$. Nämä täyttävät päiden ehdot: kiinteässä ja suljetussa päässä poikkeama on nolla, ja avoimessa päässä se on suurin ominaistaajuuksilla. Suurin poikkeama $A$ on suurin arvo $|U|$:sta kielen tai putken matkalla. Solmuja ovat kohdat, joissa $|U|$ on pienimmillään ja alle $15\\,\\%$ $A$:sta. Kuvuja ovat kohdat, joissa se on suurimmillaan ja yli $85\\,\\%$ $A$:sta. Ominaistaajuuksia ei ole syötetty malliin. Poikkeama kasvaa suureksi itsestään, kun nimittäjä $\\sin kL$ tai $\\cos kL$ on lähes nolla."
+     },
+@@ -177,7 +177,7 @@
+       "stage": "tutki",
+       "type": "experiment",
+       "title": "Koe 2: toisesta päästä suljettu putki",
+-      "intro": "Testaa ennuste 2. Putki on $0{,}85\\,\\text{m}$ pitkä ja suljettu oikeasta päästä. Nosta taajuutta $50\\,\\text{Hz}$:stä $550\\,\\text{Hz}$:iin. Kirjaa ainakin ne taajuudet, joilla poikkeama on huipussaan. Kirjaa myös taajuudet $200\\,\\text{Hz}$ ja $400\\,\\text{Hz}$. Missä putken päässä on solmu ja missä kupu huipuilla?",
++      "intro": "Testaa ennuste 2. Putki on $0{,}85\\,\\text{m}$ pitkä ja suljettu oikeasta päästä. Nosta taajuutta $50\\,\\text{Hz}$:stä $550\\,\\text{Hz}$:iin. Kirjaa ainakin ne taajuudet, joilla poikkeama on huipussaan. Kirjaa myös taajuudet $200\\,\\text{Hz}$ ja $400\\,\\text{Hz}$. Tarkastele huippuja: missä putken päässä on silloin solmu ja missä kupu?",
+       "initial": {
+         "tila": "suljettu",
+         "L": 0.85,
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-13/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-13/lesson.md
+index f849d32f..7298d995 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-13/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-13/lesson.md
+@@ -100,7 +100,7 @@ Heiluta narun päätä tasaisesti. Narua pitkin kulkee silloin aalto kohti narun
+ </svg>
+ 
+ ### Solmut ja kuvut
+-Seisovassa aallossa on kohtia, joissa poikkeama on koko ajan nolla. Niitä sanotaan **solmuiksi**. Solmussa tuleva ja heijastunut aalto ovat aina vastakkaisessa vaiheessa, joten ne kumoavat toisensa. Solmujen puolivälissä aallot ovat aina samassa vaiheessa, joten ne vahvistavat toisiaan. Näitä kohtia sanotaan **kuviksi**. Kuvussa värähtely on suurinta. Sen amplitudi on kaksi kertaa yhden aallon amplitudi. Kahden vierekkäisen solmun etäisyys on puoli aallonpituutta $\tfrac{\lambda}{2}$. Solmusta viereiseen kupuun on $\tfrac{\lambda}{4}$. Todellisuudessa heijastunut aalto on hieman heikompi kuin tuleva aalto. Siksi solmutkin värähtelevät hiukan.
++Seisovassa aallossa on kohtia, joissa poikkeama on koko ajan nolla. Niitä sanotaan **solmuiksi**. Solmussa tuleva ja heijastunut aalto ovat aina vastakkaisessa vaiheessa, joten ne kumoavat toisensa. Solmujen puolivälissä aallot ovat aina samassa vaiheessa, joten ne vahvistavat toisiaan. Näitä kohtia sanotaan **kuvuiksi**. Kuvussa värähtely on suurinta. Sen amplitudi on kaksi kertaa yhden aallon amplitudi. Kahden vierekkäisen solmun etäisyys on puoli aallonpituutta $\tfrac{\lambda}{2}$. Solmusta viereiseen kupuun on $\tfrac{\lambda}{4}$. Todellisuudessa heijastunut aalto on hieman heikompi kuin tuleva aalto. Siksi solmutkin värähtelevät hiukan.
+ 
+ Kahden solmun välinen osa narusta liikkuu kokonaisena samaan suuntaan. Viereinen osa liikkuu aina vastakkaiseen suuntaan. Aaltohuippu ei siis kulje mihinkään. Tuleva ja heijastunut aalto kuljettavat yhtä paljon energiaa kumpaankin suuntaan. Siksi seisova aalto ei siirrä energiaa pitkin narua.
+ 
+@@ -160,7 +160,7 @@ Tässä $f_n$ on $n$:s ominaistaajuus (Hz), $v$ on aallon nopeus kielessä (m/s)
+   <foreignObject x="252" y="359.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$L$</div></foreignObject>
+ </svg>
+ 
+-<figure class="unit-photo"><img src="pics/fy5/guitar-playing.webp" alt="Lähikuva kitarasta. Toinen käsi soittaa kieliä. Toisen käden sormet painavat kieliä."><figcaption>Kitaransoittoa. Kun soittaja painaa kieltä, kielen värähtelevä osa lyhenee. Silloin perustaajuus kasvaa ja ääni on korkeampi.</figcaption></figure>
++<figure class="unit-photo"><img src="pics/fy5/guitar-playing.webp" alt="Lähikuva kitarasta. Toinen käsi soittaa kieliä. Toisen käden sormet painavat kieliä."><figcaption>Kitaransoittoa. Kun soittaja painaa kielen otelautaa vasten, kielen värähtelevä osa lyhenee. Silloin perustaajuus kasvaa ja ääni on korkeampi.</figcaption></figure>
+ 
+ ### Soitin ja sävelkorkeus
+ Kaava kertoo, miten kielisoittimen sävelkorkeutta muutetaan. Kun soittaja painaa kielen otelautaa vasten, kielen värähtelevä osa $L$ lyhenee. Silloin perustaajuus kasvaa. Kun kieltä kiristetään virityskoneistolla, aallon nopeus $v$ kielessä kasvaa. Silloin perustaajuus nousee. Paksussa ja raskaassa kielessä aalto etenee hitaammin kuin ohuessa, kun kireys on sama. Siksi bassokielet soivat matalalta. Kielen värähtely saa kaikukopan ja ilman värähtelemään samalla taajuudella. Kuuluvan äänen taajuus on siis sama kuin kielen värähtelyn taajuus.
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json
+index c67ce24f..ca8e1a4c 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/exercises.json
+@@ -195,7 +195,7 @@
+         },
+         {
+           "text": "$10^{-2}\\,\\text{m}$",
+-          "feedback": "Virhe: kilo on luettu kymmenentuhatta kertaa, $2{,}0\\,\\text{kHz} = 2{,}0\\cdot10^{4}\\,\\text{Hz}$. Silloin $\\lambda \\approx 1{,}7\\cdot10^{-2}\\,\\text{m}$. Kilo tarkoittaa tuhatta: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
++          "feedback": "Virhe: etuliite kilo on tulkittu kymmeneksituhanneksi, $2{,}0\\,\\text{kHz} = 2{,}0\\cdot10^{4}\\,\\text{Hz}$. Silloin $\\lambda \\approx 1{,}7\\cdot10^{-2}\\,\\text{m}$. Kilo tarkoittaa tuhatta: $1\\,\\text{kHz} = 10^{3}\\,\\text{Hz}$."
+         },
+         {
+           "text": "$10^{-1}\\,\\text{m}$",
+@@ -400,7 +400,7 @@
+     {
+       "id": "fy5-14-L3-02",
+       "level": 3,
+-      "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa. Hän kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vastaus on yksikäsitteinen.",
++      "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa. Hän kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vain yksi vastaus on mahdollinen.",
+       "answer": 444,
+       "unit": "Hz",
+       "tolerance": 0.002
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md
+index deb80449..83cb39d9 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md
+@@ -228,7 +228,7 @@ Esimerkiksi kolmannen amplitudi on $0{,}30$ ja kuudennen $0{,}09$. Runsaat yläs
+ ## fy5-14-L2-08
+ **Annettu:** kahden yhtä aikaa soivan ääniraudan yhteinen ääni kuvassa. Toinen äänirauta on $523\,\text{Hz}$. Vaha laskee tuntemattoman ääniraudan taajuutta, ja huojunta nopeutuu.
+ **Kysytty:** tuntemattoman ääniraudan taajuus $f_x$ ennen vahaa
+-**Periaate:** Huojuntataajuus on taajuuksien erotus: $f_\text{H} = |f_x - 523\,\text{Hz}|$. Se on huojuntajakson käänteisluku. Erotus ei kerro, kumpi taajuus on suurempi. Puoli päätellään vahasta, koska vaha laskee taajuutta $f_x$. Jos erotus kasvaa, $f_x$ oli jo alle $523\,\text{Hz}$. Jos erotus pienenee, $f_x$ oli korkeampi.
++**Periaate:** Huojuntataajuus on taajuuksien erotus: $f_\text{H} = |f_x - 523\,\text{Hz}|$. Se on huojuntajakson käänteisluku. Erotus ei kerro, kumpi taajuus on suurempi. Vahan avulla päätellään, onko $f_x$ suurempi vai pienempi kuin $523\,\text{Hz}$, koska vaha laskee taajuutta $f_x$. Jos erotus kasvaa, $f_x$ oli jo alle $523\,\text{Hz}$. Jos erotus pienenee, $f_x$ oli korkeampi.
+ **Kuvaajan lukeminen:** Ääni on voimakkaimmillaan hetkillä $0$, $0{,}25\,\text{s}$, $0{,}50\,\text{s}$, $0{,}75\,\text{s}$ ja $1{,}00\,\text{s}$. Huojuntajakso on $T_\text{H} = 0{,}25\,\text{s}$.
+ **Mallivastaus:** Huojuntataajuus on $f_\text{H} = \dfrac{1}{0{,}25\,\text{s}} = 4\,\text{Hz}$. Siis $f_x = 523\,\text{Hz} \pm 4\,\text{Hz}$ eli $519\,\text{Hz}$ tai $527\,\text{Hz}$. Vaha laski taajuutta $f_x$, ja huojunta nopeutui. Erotus siis kasvoi. Se on mahdollista vain, jos $f_x$ oli alle $523\,\text{Hz}$. Vastaus on $519\,\text{Hz}$. Tarkistus: jos $f_x$ olisi ollut $527\,\text{Hz}$, vaha toisi sen lähemmäs $523\,\text{Hz}$:ää ja huojunta hidastuisi.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-14/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-14/lesson.md
+index 40d000dc..e9179fe4 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-14/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-14/lesson.md
+@@ -386,7 +386,7 @@ Mikrofoni mittaa ilmanpaineen vaihtelua ajan funktiona. Mittausohjelma laskee mi
+ ## Kaava: Huojunta ja Dopplerin ilmiö
+ 
+ ### Huojunta
+-Ajatellaan, että kaksi ääntä soi yhtä aikaa. Niiden taajuudet $f_1$ ja $f_2$ eroavat vain vähän. Äänten painevaihtelut summautuvat. Välillä aallot ovat samassa vaiheessa ja vahvistavat toisiaan. Välillä ne ovat vastakkaisissa vaiheissa ja heikentävät toisiaan. Kuulemme yhden äänen. Sen korkeus vastaa taajuuksien keskiarvoa, ja sen voimakkuus vuoroin kasvaa ja heikkenee. Tätä kutsutaan huojunnaksi. Sekunnissa toinen aalto ehtii tehdä $|f_1 - f_2|$ värähdystä enemmän kuin toinen. Joka kerta aallot palaavat samaan vaiheeseen. Voimakkaita hetkiä on siis sekunnissa
++Ajatellaan, että kaksi ääntä soi yhtä aikaa. Niiden taajuudet $f_1$ ja $f_2$ eroavat vain vähän. Äänten painevaihtelut summautuvat. Välillä aallot ovat samassa vaiheessa ja vahvistavat toisiaan. Välillä ne ovat vastakkaisissa vaiheissa ja heikentävät toisiaan. Kuulemme yhden äänen. Sen korkeus vastaa taajuuksien keskiarvoa, ja sen voimakkuus vuoroin kasvaa ja heikkenee. Tätä kutsutaan huojunnaksi. Sekunnissa toinen aalto ehtii tehdä $|f_1 - f_2|$ värähdystä enemmän kuin toinen. Aina kun toinen aalto on tehnyt yhden värähdyksen enemmän kuin toinen, aallot ovat taas samassa vaiheessa. Voimakkaita hetkiä on siis sekunnissa
+ ```kaavat
+ huojunta :: f_\text{H} = |f_1 - f_2|
+ ```
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/exercises.json
+index 4b1652da..3e0989fe 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/exercises.json
+@@ -73,7 +73,7 @@
+         },
+         {
+           "text": "Ääni on kipukynnyksellä, koska asteikon nollakohta on valittu kaikkein voimakkaimman äänen mukaan.",
+-          "feedback": "Kipukynnys on moninkertainen kuulokynnykseen verrattuna, joten se on asteikon yläpäässä. Asteikon nollakohta on valittu päinvastoin kuulokynnyksen mukaan. Kuulokynnys on heikoin ääni, jonka kuulee."
++          "feedback": "Kipukynnys on moninkertainen kuulokynnykseen verrattuna, joten se on asteikon yläpäässä. Asia on päinvastoin: asteikon nollakohta on valittu kuulokynnyksen mukaan. Kuulokynnys on heikoin ääni, jonka kuulee."
+         },
+         {
+           "text": "Intensiteetti on $I_0$, koska silloin $\\lg(I/I_0) = \\lg 1 = 0$.",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/solutions.md
+index 3ac90820..f3f1943c 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/solutions.md
+@@ -11,7 +11,7 @@
+ ## fy5-15-L1-02
+ **Annettu:** intensiteetti $I = 3{,}2 \cdot 10^{-5}\,\text{W/m}^2$, kuulokynnys $I_0 = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2$
+ **Kysytty:** intensiteettitaso $L$ desibeleinä
+-**Periaate:** Intensiteettitaso vertaa intensiteettiä kuulokynnykseen logaritmin avulla. Se kertoo, kuinka monta kymmenkertaistusta intensiteetti on kuulokynnyksen yläpuolella, kerrottuna kymmenellä.
++**Periaate:** Intensiteettitaso vertaa intensiteettiä kuulokynnykseen logaritmin avulla. Taso saadaan näin: ensin lasketaan, kuinka monta kertaa kuulokynnys $I_0$ pitää kertoa kymmenellä, jotta saadaan intensiteetti. Sitten tämä määrä kerrotaan kymmenellä.
+ **Kaava:** $L = 10\lg\left(\dfrac{I}{I_0}\right)\,\text{dB}$
+ **Muunnokset:** Niitä ei tarvita. Kumpikin intensiteetti on yksikössä $\text{W/m}^2$, ja yksiköt supistuvat osamäärässä.
+ **Sijoitus:** $L = 10\,\text{dB} \cdot \lg \dfrac{3{,}2 \cdot 10^{-5}\,\text{W/m}^2}{1{,}0 \cdot 10^{-12}\,\text{W/m}^2} = 10\,\text{dB} \cdot \lg (3{,}2 \cdot 10^{7}) = 10\,\text{dB} \cdot 7{,}505 = 75{,}05\,\text{dB}$
+@@ -26,7 +26,7 @@
+ **Muunnokset:** Niitä ei tarvita. Desibelit supistuvat: $\dfrac{L}{10\,\text{dB}} = \dfrac{95\,\text{dB}}{10\,\text{dB}} = 9{,}5$.
+ **Sijoitus:** $I = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2 \cdot 10^{9{,}5} = 3{,}16 \cdot 10^{-3}\,\text{W/m}^2 = 0{,}00316\,\text{W/m}^2$
+ **Vastaus:** $0{,}0032\,\text{W/m}^2$. Vastauksessa on kaksi merkitsevää numeroa, koska taso on annettu kokonaisina desibeleinä.
+-**Järkevyys:** $90\,\text{dB}$ vastaa intensiteettiä $10^{-3}\,\text{W/m}^2$ ja $100\,\text{dB}$ intensiteettiä $10^{-2}\,\text{W/m}^2$, joten $95\,\text{dB}$:n intensiteetin pitää olla näiden välissä. Puolen kymmenkertaistuksen kerroin on $\sqrt{10} \approx 3{,}16$. Tulos $3{,}16 \cdot 10^{-3}\,\text{W/m}^2$ on juuri tämä.
++**Järkevyys:** $90\,\text{dB}$ vastaa intensiteettiä $10^{-3}\,\text{W/m}^2$ ja $100\,\text{dB}$ intensiteettiä $10^{-2}\,\text{W/m}^2$, joten $95\,\text{dB}$:n intensiteetin pitää olla näiden välissä. Taso $95\,\text{dB}$ on näiden tasojen puolivälissä. Silloin intensiteetti on $\sqrt{10} \approx 3{,}16$ kertaa niin suuri kuin tasolla $90\,\text{dB}$. Tulos $3{,}16 \cdot 10^{-3}\,\text{W/m}^2$ on juuri tämä.
+ 
+ ## fy5-15-L1-04
+ **Annettu:** sireenin ääniteho $P = 2{,}0\,\text{W}$ ja etäisyys $r = 25\,\text{m}$. Ääni leviää tasaisesti joka suuntaan eikä heijastu.
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-15/inquiry.json b/fysiikkalabra/content/fi-easy/FY5/fy5-15/inquiry.json
+index cd10a9be..b95290ab 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-15/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-15/inquiry.json
+@@ -60,7 +60,7 @@
+       "choices": [
+         {
+           "text": "Noin $45\\,\\text{dB}$, koska kaksinkertaisella etäisyydellä ääni on puolet heikompi.",
+-          "feedback": "Mallin arvot näyttävät, että tämä on väärin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$. Intensiteetti kyllä pienenee, jopa neljäsosaan ($0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$). Desibeliasteikko on kuitenkin logaritminen. Kun intensiteetti muuttuu tietyllä kertoimella, taso muuttuu vain muutaman desibelin."
++          "feedback": "Mallin arvot näyttävät, että tämä on väärin: $4{,}0\\,\\text{m}$:ssä taso on $84{,}0\\,\\text{dB}$. Intensiteetti kyllä pienenee, jopa neljäsosaan ($0{,}995 \\to 0{,}249\\,\\text{mW/m}^2$). Desibeliasteikko on kuitenkin logaritminen. Siksi intensiteetin pieneneminen neljäsosaan näkyy tasossa vain muutaman desibelin muutoksena."
+         },
+         {
+           "text": "Noin $22\\,\\text{dB}$, koska sama teho jakautuu nelinkertaiselle alalle.",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-15/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-15/lesson.md
+index 95a300bb..bcad4795 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-15/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-15/lesson.md
+@@ -85,7 +85,7 @@ Intensiteetin vaihteluväli on siis hyvin laaja. Siksi äänen voimakkuutta kuva
+ ```pysahdy
+ Äänen intensiteetti tulee tuhatkertaiseksi. Kuinka monta desibeliä taso kasvaa?
+ ---
+-Tuhatkertainen on kolme kymmenkertaista peräkkäin. Taso kasvaa $3 \cdot 10\,\text{dB} = 30\,\text{dB}$.
++Tuhatkertainen saadaan, kun intensiteetti kerrotaan kolme kertaa peräkkäin kymmenellä. Taso kasvaa $3 \cdot 10\,\text{dB} = 30\,\text{dB}$.
+ ```
+ 
+ Korva ei ole yhtä herkkä kaikille taajuuksille. Matalat ja hyvin korkeat äänet kuulostavat samalla intensiteetillä hiljaisemmilta kuin äänet, joiden taajuus on noin $1000$–$4000\,\text{Hz}$. Siksi melumittarit painottavat taajuuksia korvan herkkyyden mukaan. Tällainen painotettu lukema merkitään $\text{dB(A)}$. Tavalliset melumittarit näyttävät usein A-painotettua äänenpainetasoa. Tässä luvussa lasketaan painottamattomia intensiteettitasoja.
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json
+index 9fa996c5..20cdc7ac 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-16/exercises/exercises.json
+@@ -371,7 +371,7 @@
+       "unit": "%",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 100, "feedback": "Desibeleistä ei voi ottaa keskiarvoa. Laske kummankin jakson annos erikseen."}
++        {"value": 100, "feedback": "Desibeleistä ei voi ottaa keskiarvoa. Laske ensin kummankin jakson annos erikseen. Yhdistä sitten annokset."}
+       ]
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-16/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-16/lesson.md
+index 7d77de07..657cbc68 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-16/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-16/lesson.md
+@@ -169,7 +169,7 @@ Huoneessa ääni tulee kuulijalle suoraan. Ääni tulee myös seinien, katon ja
+ 
+ ### Jälkikaiunta
+ 
+-Kun äänilähde vaikenee, heijastuksia kuuluu vielä hetken. Tätä hiipuvaa ääntä kutsutaan **jälkikaiunnaksi**. Jälkikaiunta-aika $T$ on aika, jossa äänitaso laskee $60\,\text{dB}$ lähteen vaiettua. Silloin intensiteetti on pienentynyt miljoonasosaan. Pitkä jälkikaiunta sotkee puheen tavut toisiinsa. Tila tuntuu meluisalta, koska ihmiset korottavat ääntään toistensa yli. Luokkahuoneessa tavoitellaan usein noin puolen sekunnin jälkikaiunta-aikaa. Konserttisalissa musiikki hyötyy noin kahden sekunnin ajasta. Vaimentavat levyt katossa ja seinillä lyhentävät jälkikaiunta-aikaa.
++Kun äänilähde vaikenee, heijastuksia kuuluu vielä hetken. Tätä hiipuvaa ääntä kutsutaan **jälkikaiunnaksi**. Jälkikaiunta-aika $T$ on aika, jossa äänitaso laskee $60\,\text{dB}$ sen jälkeen, kun äänilähde on vaiennut. Silloin intensiteetti on pienentynyt miljoonasosaan. Pitkä jälkikaiunta sotkee puheen tavut toisiinsa. Tila tuntuu meluisalta, koska ihmiset korottavat ääntään toistensa yli. Luokkahuoneessa tavoitellaan usein noin puolen sekunnin jälkikaiunta-aikaa. Konserttisalissa musiikki hyötyy noin kahden sekunnin ajasta. Vaimentavat levyt katossa ja seinillä lyhentävät jälkikaiunta-aikaa.
+ 
+ <svg data-fig="decay" viewBox="0 0 600 330" role="img" aria-label="Kuvaaja: äänitaso L desibeleinä ajan t funktiona, kun äänilähde vaikenee hetkellä nolla. Kummassakin huoneessa taso on aluksi 90 dB ja laskee tasaisesti. Paljaiden pintojen luokassa (sininen) taso on pudonnut 60 dB eli arvoon 30 dB ajassa 1,2 sekuntia. Akustiikkalevyillä vaimennetussa luokassa (vihreä) se on pudonnut jo ajassa 0,6 sekuntia. Nämä ajat ovat jälkikaiunta-aikoja." style="max-width:100%;font-size:24px">
+   <line x1="145" y1="290" x2="145" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-17/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-17/exercises/exercises.json
+index c923d8e9..76598bec 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-17/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-17/exercises/exercises.json
+@@ -312,7 +312,7 @@
+         "concept",
+         "reasoning"
+       ],
+-      "text": "Kaksi seismografiasemaa A ja B mittaa saman maanjäristyksen. Asemalla A S-aalto saapuu $8{,}0\\,\\text{s}$ P-aallon jälkeen. Asemalla B S-aalto saapuu $24{,}0\\,\\text{s}$ P-aallon jälkeen. Asemat eivät tiedä, milloin järistys tapahtui.\n\nOletetaan, että P-aallon nopeus on $6{,}0\\,\\text{km/s}$ ja S-aallon nopeus $3{,}5\\,\\text{km/s}$ koko matkalla kummallekin asemalle. Luvut ovat esimerkkiarvoja.\n\nMiten asemien etäisyydet järistyksen alkukohdasta suhtautuvat toisiinsa eli kumpi on kauempana ja kuinka paljon?",
++      "text": "Kaksi seismografiasemaa A ja B mittaa saman maanjäristyksen. Asemalla A S-aalto saapuu $8{,}0\\,\\text{s}$ P-aallon jälkeen. Asemalla B S-aalto saapuu $24{,}0\\,\\text{s}$ P-aallon jälkeen. Asemat eivät tiedä, milloin järistys tapahtui.\n\nOletetaan, että P-aallon nopeus on $6{,}0\\,\\text{km/s}$ ja S-aallon nopeus $3{,}5\\,\\text{km/s}$ koko matkalla kummallekin asemalle. Luvut ovat esimerkkiarvoja.\n\nMiten asemien etäisyydet järistyksen alkukohdasta suhtautuvat toisiinsa eli kumpi on kauempana ja kuinka monta kertaa kauempana?",
+       "answer": "Asema B on kolme kertaa niin kaukana järistyksestä kuin asema A.",
+       "unit": "",
+       "tolerance": 0.02,
+@@ -454,7 +454,7 @@
+         "model",
+         "reasoning"
+       ],
+-      "text": "Merenpohjan järistys synnyttää tsunamin. Tsunami etenee suoraan rannikolle kolmen osuuden kautta. Taulukossa on osuuksien pituudet ja veden syvyydet (esimerkkiaineisto). Oletetaan, että syvyys on jokaisella osuudella vakio. Oletetaan myös, että aallonpituus on valtamerellä noin $200\\,\\text{km}$ ja rannikollakin yli $10\\,\\text{km}$, eli se on kaikilla osuuksilla paljon suurempi kuin veden syvyys. Aallon nopeus noudattaa kaavaa $v = \\sqrt{g h}$.\n\na) Laske tsunamin kulkuaika jokaisella osuudella ja koko matkalla.\n\nb) Vertaa osuuksien 1 ja 3 kulkuaikoja. Selitä, miksi lyhyin osuus vie kuitenkin yli puolet osuuden 1 ajasta. Perustele myös, miksi kaava on käypä viimeisellä osuudella.\n\nVastauslaatikkoon kirjoitetaan a-kohdan koko matkan kulkuaika minuutteina.",
++      "text": "Merenpohjan järistys synnyttää tsunamin. Tsunami etenee suoraan rannikolle kolmen osuuden kautta. Taulukossa on osuuksien pituudet ja veden syvyydet (esimerkkiaineisto). Oletetaan, että syvyys on jokaisella osuudella vakio. Oletetaan myös, että aallonpituus on valtamerellä noin $200\\,\\text{km}$ ja rannikollakin yli $10\\,\\text{km}$, eli se on kaikilla osuuksilla paljon suurempi kuin veden syvyys. Aallon nopeus noudattaa kaavaa $v = \\sqrt{g h}$.\n\na) Laske tsunamin kulkuaika jokaisella osuudella ja koko matkalla.\n\nb) Vertaa osuuksien 1 ja 3 kulkuaikoja. Selitä, miksi lyhyin osuus vie kuitenkin yli puolet osuuden 1 ajasta. Perustele myös, miksi kaavaa voi käyttää viimeisellä osuudella.\n\nVastauslaatikkoon kirjoitetaan a-kohdan koko matkan kulkuaika minuutteina.",
+       "answer": 57,
+       "unit": "min",
+       "tolerance": 0.03,
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-17/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-17/exercises/solutions.md
+index 9509934b..18da8749 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-17/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-17/exercises/solutions.md
+@@ -72,7 +72,7 @@
+ ## fy5-17-L2-03
+ **Annettu:** suurin kuvaussyvyys $d = 20\,\text{cm}$, äänen nopeus $v = 1540\,\text{m/s}$
+ **Kysytty:** pulssien suurin lähetystaajuus $n$ kilohertseinä
+-**Periaate:** Uutta pulssia ei lähetetä, ennen kuin syvimmän kohdan kaiku on palannut. Ensin lasketaan, kuinka kauan pulssi kulkee $20\,\text{cm}$:n syvyyteen ja takaisin. Pulsseja voi lähettää sekunnissa enintään yksi sekunti jaettuna tällä ajalla.
++**Periaate:** Uutta pulssia ei lähetetä, ennen kuin syvimmän kohdan kaiku on palannut. Ensin lasketaan, kuinka kauan pulssi kulkee $20\,\text{cm}$:n syvyyteen ja takaisin. Suurin pulssien määrä sekunnissa saadaan, kun yksi sekunti jaetaan tällä ajalla.
+ **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= 2d \\ t &= \dfrac{s}{v} = \dfrac{2d}{v} \\ n &= \dfrac{1}{t} = \dfrac{v}{2d} \end{aligned}$$
+ **Muunnokset:** $d = 20\,\text{cm} = 0{,}20\,\text{m}$; lopuksi $1\,\text{kHz} = 1000\,\text{s}^{-1}$.
+ **Sijoitus:** $t = \dfrac{2 \cdot 0{,}20\,\text{m}}{1540\,\text{m/s}} = 2{,}597 \cdot 10^{-4}\,\text{s}$ ja $n = \dfrac{1}{2{,}597 \cdot 10^{-4}\,\text{s}} = 3850\,\text{s}^{-1} = 3{,}85\,\text{kHz}$
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-17/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-17/lesson.md
+index 35851541..5a58ae0d 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-17/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-17/lesson.md
+@@ -329,10 +329,10 @@ Kysytään etäisyyttä $d$ järistyksen alkukohtaan.
+ 
+ <!-- vaihe -->
+ 
+-**Järkevyys.** Tarkistetaan kulkuajat. P-aalto kulkee $210\,\text{km} : 6{,}0\,\text{km/s} = 35\,\text{s}$ ja S-aalto $210\,\text{km} : 3{,}5\,\text{km/s} = 60\,\text{s}$. Niiden ero on $25\,\text{s}$, kuten mitattiin. Järistys tapahtui siis $35\,\text{s}$ ennen P-aallon saapumista. Silloin aseman kello näytti $12\,\text{h}\ 03\,\text{min}\ 43\,\text{s}$.
++**Järkevyys.** Tarkistetaan kulkuajat. P-aalto kulkee $210\,\text{km} : 6{,}0\,\text{km/s} = 35\,\text{s}$ ja S-aalto $210\,\text{km} : 3{,}5\,\text{km/s} = 60\,\text{s}$. Niiden ero on $25\,\text{s}$, kuten mitattiin. Järistys tapahtui siis $35\,\text{s}$ ennen P-aallon saapumista. Järistyksen hetkellä aseman kello näytti $12\,\text{h}\ 03\,\text{min}\ 43\,\text{s}$.
+ 
+ ## Yleinen virhekäsitys
+-Yleisin laskuvirhe on unohtaa, että kaiku kulkee edestakaisin. Oletetaan, että ultraäänen kaiku palaa $65\,\mu\text{s}$:n kuluttua. Tulo $v t$ on silloin $10\,\text{cm}$, mutta rajapinta on vain $5{,}0\,\text{cm}$:n syvyydellä. Toinen virhe on ajatella, että suurin taajuus on aina paras, koska se antaa tarkimman kuvan. Suurtaajuinen ultraääni vaimenee nopeasti. Siksi syvälle kuvataan pienemmällä taajuudella, ja tarkkuudesta joudutaan tinkimään. Kolmas virhe on pitää ultraääntä säteilynä kuten röntgensäteilyä. Ultraääni on mekaanista aaltoliikettä, joka tarvitsee väliaineen. Se ei ionisoi kudosta. Ultraääni ei silti ole vaaratonta vain siksi. Voimakas ultraääni lämmittää kudosta ja voi synnyttää kaasukuplia. Siksi laitteiden tehoa ja tutkimuksen kestoa rajoitetaan. Tutkimus tehdään vain silloin, kun sitä tarvitaan.
++Yleisin laskuvirhe on unohtaa, että kaiku kulkee edestakaisin. Oletetaan, että ultraäänen kaiku palaa $65\,\mu\text{s}$:n kuluttua. Tulo $v t$ on silloin $10\,\text{cm}$, mutta rajapinta on vain $5{,}0\,\text{cm}$:n syvyydellä. Toinen virhe on ajatella, että suurin taajuus on aina paras, koska se antaa tarkimman kuvan. Suurtaajuinen ultraääni vaimenee nopeasti. Siksi syvälle kuvataan pienemmällä taajuudella, ja tarkkuudesta joudutaan tinkimään. Kolmas virhe on pitää ultraääntä säteilynä kuten röntgensäteilyä. Ultraääni on mekaanista aaltoliikettä, joka tarvitsee väliaineen. Se ei ionisoi kudosta. Se, että ultraääni ei ionisoi kudosta, ei kuitenkaan yksin tee siitä vaaratonta. Voimakas ultraääni lämmittää kudosta ja voi synnyttää kaasukuplia. Siksi laitteiden tehoa ja tutkimuksen kestoa rajoitetaan. Tutkimus tehdään vain silloin, kun sitä tarvitaan.
+ 
+ ## Tiivistelmä
+ - Ultraääni on ääntä, jonka taajuus on yli $20\,\text{kHz}$. Lääketieteellinen kuvaus käyttää taajuuksia noin $2\text{–}15\,\text{MHz}$.
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-2/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-2/exercises/exercises.json
+index e52cc127..a2355573 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-2/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-2/exercises/exercises.json
+@@ -43,7 +43,7 @@
+       "unit": "N",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 117.7, "feedback": "Lankkua kannattaa useampi tuki. Miten paino jakautuu tuille?"},
++        {"value": 117.7, "feedback": "Lankku on useamman kuin yhden tuen varassa. Miten paino jakautuu tuille?"},
+         {"value": 6, "feedback": "Kysytään voimaa. Massa ja paino ovat eri asioita."}
+       ]
+     },
+@@ -77,7 +77,7 @@
+         },
+         {
+           "text": "Tanko lähtee liikkumaan ylöspäin, koska ylöspäin vetävä voima on vasemmassa päässä.",
+-          "feedback": "Voimat ovat yhtä suuret ja vastakkaiset, joten voimien summa on nolla. Silloin tangon painopisteen liike ei muutu. Voiman vaikutuspiste ei ratkaise liikettä eteenpäin vaan kiertymistä."
++          "feedback": "Voimat ovat yhtä suuret ja vastakkaiset, joten voimien summa on nolla. Silloin tangon painopisteen liike ei muutu. Voiman vaikutuspiste ei vaikuta siihen, lähteekö tanko etenemään. Se vaikuttaa siihen, kiertyykö tanko."
+         },
+         {
+           "text": "Tanko alkaa kiertyä, koska voimien momentit kiertävät sitä samaan suuntaan.",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-2/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-2/exercises/solutions.md
+index 7826ada1..3a33306d 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-2/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-2/exercises/solutions.md
+@@ -57,7 +57,7 @@ Rauta on kevyt, joten sen painoa ei oteta huomioon. Käden voima kiertää rauta
+ Tässä voimat $10\,\text{N}$ ylös ja $10\,\text{N}$ alas kumoavat toisensa, joten voimien summa on nolla. Voimien suorat ovat kuitenkin eri kohdissa. Tangon keskipisteen suhteen kumpikin voima kiertää tankoa samaan suuntaan. Momenttien summa on siis $2 \cdot 10\,\text{N} \cdot r$, missä $r$ on puolet tangon pituudesta. Se ei ole nolla.
+ **Mallivastaus:** Tanko alkaa kiertyä, koska voimien momentit kiertävät sitä samaan suuntaan. Yhtä suuret ja vastakkaiset voimat eri suorilla kiertävät tankoa, vaikka painopiste ei lähde liikkeelle. Tangon painopiste pysyy paikallaan, koska voimien summa on nolla. Momenttiehto ei kuitenkaan täyty.
+ 
+-Väite, että tanko pysyisi levossa pelkän voimien summan takia, on väärä: tasapaino vaatii molemmat ehdot. Väite, että yhtä suuret voimat tuottaisivat toisensa kumoavat momentit, on myös väärä, koska molempien momentit kiertävät samaan suuntaan. Tanko ei myöskään lähde liikkumaan ylöspäin, koska voimien summa on nolla.
++Väite, että tanko pysyisi levossa vain siksi, että voimien summa on nolla, on väärä: tasapaino vaatii molemmat ehdot. Väite, että yhtä suuret voimat tuottaisivat toisensa kumoavat momentit, on myös väärä, koska molempien momentit kiertävät samaan suuntaan. Tanko ei myöskään lähde liikkumaan ylöspäin, koska voimien summa on nolla.
+ 
+ ## fy5-2-L1-07
+ **Annettu:** ensimmäisen lapsen massa $m_1 = 28\,\text{kg}$ ja varsi $r_1 = 1{,}4\,\text{m}$ tukipisteestä; toisen lapsen massa $m_2 = 40\,\text{kg}$; lauta on kevyt ja tuettu keskeltä
+@@ -126,8 +126,8 @@ Momenttipisteeksi valitaan nivel. Silloin tuntematon nivelen voima jää pois. L
+ ## fy5-2-L2-05
+ **Annettu:** taulukon mittauspisteet $(x;\ N_1)$: $(0{,}50\,\text{m};\ 558\,\text{N})$, $(1{,}00\,\text{m};\ 452\,\text{N})$, $(1{,}50\,\text{m};\ 355\,\text{N})$, $(2{,}00\,\text{m};\ 250\,\text{N})$ ja $(2{,}50\,\text{m};\ 153\,\text{N})$; lankku $L = 3{,}00\,\text{m}$, $m_\text{L} = 10{,}0\,\text{kg}$; anturit lankun päissä; $g = 9{,}81\,\text{m/s}^2$
+ **Kysytty:** a) henkilön massa $m$ kilogrammoina sovitetun suoran kulmakertoimesta; b) selitys, miksi pisteet ovat suoralla
+-**Periaate:** Lankku on levossa, joten momenttien summa oikean pään suhteen on nolla. Voimakuviossa lankulla on sen paino $G_\text{L}$ keskeltä alas ja henkilön voima $m g$ kohdasta $x$ alas. Lisäksi anturien voimat $N_1$ ja $N_2$ ovat päistä ylös. Oikean pään voima $N_2$ jää momenttiehdosta pois. Momenttiehto antaa $N_1$:n suoraan paikasta $x$, joten pisteisiin sopii suora. Sen kulmakertoimesta saadaan henkilön paino.
+-**Kuvaajan lukeminen:** Pisteet ovat laskevalla suoralla, ja suoran molemmille puolille jää pisteitä. Sovitettu suora kulkee likimain pisteiden $(0{,}50\,\text{m};\ 556\,\text{N})$ ja $(2{,}50\,\text{m};\ 151\,\text{N})$ kautta. Ne luetaan suoralta ja valitaan kaukana toisistaan.
++**Periaate:** Lankku on levossa, joten momenttien summa oikean pään suhteen on nolla. Voimakuviossa lankulla on sen paino $G_\text{L}$ keskeltä alas ja henkilön voima $m g$ kohdasta $x$ alas. Lisäksi anturien voimat $N_1$ ja $N_2$ ovat päistä ylös. Oikean pään voima $N_2$ jää momenttiehdosta pois. Momenttiehdon mukaan $N_1$ riippuu paikasta $x$ lineaarisesti, joten pisteisiin sopii suora. Sen kulmakertoimesta saadaan henkilön paino.
++**Kuvaajan lukeminen:** Pisteet ovat likimain laskevalla suoralla: osa pisteistä jää suoran yläpuolelle ja osa alapuolelle. Sovitettu suora kulkee likimain pisteiden $(0{,}50\,\text{m};\ 556\,\text{N})$ ja $(2{,}50\,\text{m};\ 151\,\text{N})$ kautta. Ne luetaan suoralta ja valitaan kaukana toisistaan.
+ **Kaava:** $$\begin{aligned} \Sigma M &= 0 \\ N_1 L &= m_\text{L} g\, \tfrac{L}{2} \\ &\quad + m g\,(L - x) \\ N_1 &= \tfrac{1}{2} m_\text{L} g + m g \\ &\quad - \dfrac{m g}{L}\, x \\ k &= -\dfrac{m g}{L} \\ m &= -\dfrac{k L}{g} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: voimat ovat newtoneina ja paikat metreinä, joten kulmakerroin on yksikössä $\text{N/m}$.
+ **Sijoitus:** Kulmakerroin on $k = \dfrac{151\,\text{N} - 556\,\text{N}}{2{,}50\,\text{m} - 0{,}50\,\text{m}} = -202{,}5\,\dfrac{\text{N}}{\text{m}}$. Siis $m = \dfrac{202{,}5\,\text{N/m} \cdot 3{,}00\,\text{m}}{9{,}81\,\text{m/s}^2} = \dfrac{607{,}5\,\text{N}}{9{,}81\,\text{m/s}^2} = 61{,}9\,\text{kg}$
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-2/exit-ticket.json b/fysiikkalabra/content/fi-easy/FY5/fy5-2/exit-ticket.json
+index 3d6c370e..b5db29a2 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-2/exit-ticket.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-2/exit-ticket.json
+@@ -1,7 +1,7 @@
+ [
+   {
+-    "q": "Kirjoita kappaleen kaksi tasapainoehtoa: liikkeen ja kiertymisen suhteen.",
+-    "a": "Liikkeen suhteen voimien summa on nolla, $\\Sigma\\overline{F} = \\overline{0}$. Kiertymisen suhteen voimien momenttien summa on nolla, $\\Sigma M = 0$. Tämä pätee minkä tahansa pisteen suhteen."
++    "q": "Kirjoita kappaleen kaksi tasapainoehtoa: etenemisen ja kiertymisen suhteen.",
++    "a": "Etenemisen suhteen voimien summa on nolla, $\\Sigma\\overline{F} = \\overline{0}$. Kiertymisen suhteen voimien momenttien summa on nolla, $\\Sigma M = 0$. Tämä pätee minkä tahansa pisteen suhteen."
+   },
+   {
+     "q": "Kappaleeseen vaikuttavien voimien summa on nolla, mutta momenttien summa ei ole nolla. Mitä kappaleelle tapahtuu?",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-2/inquiry.json b/fysiikkalabra/content/fi-easy/FY5/fy5-2/inquiry.json
+index 96cd7731..8b71419b 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-2/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-2/inquiry.json
+@@ -2,7 +2,7 @@
+   "version": 1,
+   "contribution": "Luku jatkaa voiman momentista tasapainoon. Kappale pysyy levossa vain, kun voimien summa on nolla ja momenttien summa on nolla. Momenttiehdosta lasketaan tukivoimat. Painopiste ratkaisee, milloin tuettu kappale kaatuu. Luvussa käytetään FY4:n voimakuvion taitoja jäykälle kappaleelle (virheen etsintä, oma piirros, yhtälöt).",
+   "learn": [
+-    "kirjoittamaan kappaleen tasapainoehdot liikkeen ja kiertymisen suhteen.",
++    "kirjoittamaan kappaleen tasapainoehdot etenemisen ja kiertymisen suhteen.",
+     "laskemaan tukivoimia voimakuvion ja momenttiehdon avulla.",
+     "selittämään, miten painopisteen paikka ratkaisee, pysyykö tuettu kappale paikallaan vai kaatuuko se."
+   ],
+@@ -346,7 +346,7 @@
+           "feedback": "Laudan painon momentilla on väärä etumerkki, tai olet laskenut vain painot yhteen. Laudan painopiste on tuen ja etupään välissä. Siksi sen paino kiertää lautaa samaan suuntaan kuin hyppääjän voima."
+         }
+       ],
+-      "solution": "**Annettu:** lauta $L = 4{,}00\\,\\text{m}$, $m_\\text{L} = 30{,}0\\,\\text{kg}$ (painopiste $2{,}00\\,\\text{m}$:n päässä takapäästä); tuki $1{,}50\\,\\text{m}$:n päässä takapäästä; hyppääjä $m_\\text{h} = 60{,}0\\,\\text{kg}$ etupäässä; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** pultin voima $F_\\text{p}$ newtoneina\n\n**Periaate:** Lauta on levossa, joten se on tasapainossa sekä liikkeen että kiertymisen suhteen. Momenttien summa on nolla minkä tahansa pisteen suhteen. Momenttipisteeksi valitaan tuki. Silloin tuntematon tukivoima $N$ ei esiinny momenttiehdossa, ja pultin voima saadaan yhdestä yhtälöstä.\n\n**Voimakuvio:** Kappale on lauta. Siihen vaikuttavat laudan paino $\\overline{G}$ keskeltä alas (Maa), hyppääjän voima $\\overline{F}_\\text{h}$ etupäästä alas (hyppääjä on levossa, joten $F_\\text{h} = m_\\text{h} g$), tuen voima $\\overline{N}$ ylös ja pultin voima $\\overline{F}_\\text{p}$ takapäästä alas. Vastapäivään kiertävä momentti on positiivinen. Pultin voima tuen vasemmalla puolella kiertää vastapäivään. Laudan paino ja hyppääjän voima tuen oikealla puolella kiertävät myötäpäivään.\n\n<svg data-fig=\"fy5-2/lauta-voimat\"></svg>\n\n**Kaava:** $F_\\text{p} r_\\text{p} - m_\\text{L} g\\, r_\\text{L} - m_\\text{h} g\\, r_\\text{h} = 0$, josta $F_\\text{p} = \\dfrac{(m_\\text{L} r_\\text{L} + m_\\text{h} r_\\text{h})\\, g}{r_\\text{p}}$\n\n**Muunnokset:** Ei tarvita, mutta voiman varret lasketaan tuesta: $r_\\text{p} = 1{,}50\\,\\text{m}$, $r_\\text{L} = 2{,}00\\,\\text{m} - 1{,}50\\,\\text{m} = 0{,}50\\,\\text{m}$ ja $r_\\text{h} = 4{,}00\\,\\text{m} - 1{,}50\\,\\text{m} = 2{,}50\\,\\text{m}$.\n\n**Sijoitus:** Momentit tuen suhteen ovat $$\\begin{aligned} m_\\text{L} g\\, r_\\text{L} &= 30{,}0\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &\\quad \\cdot 0{,}50\\,\\text{m} \\\\ &= 147{,}15\\,\\text{Nm} \\end{aligned}$$ ja $$\\begin{aligned} m_\\text{h} g\\, r_\\text{h} &= 60{,}0\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &\\quad \\cdot 2{,}50\\,\\text{m} \\\\ &= 1471{,}5\\,\\text{Nm} \\end{aligned}$$, yhteensä $1618{,}65\\,\\text{Nm}$. Siis $F_\\text{p} = \\dfrac{1618{,}65\\,\\text{Nm}}{1{,}50\\,\\text{m}} = 1079{,}1\\,\\text{N}$\n\n**Vastaus:** $1080\\,\\text{N}$ eli noin $1{,}08\\,\\text{kN}$, kolme merkitsevää numeroa kuten massoissa ja pituuksissa.\n\n**Järkevyys:** Tarkistetaan toisesta momenttipisteestä. Pultin suhteen laudan paino antaa momentin $$\\begin{aligned} &294{,}3\\,\\text{N} \\cdot 2{,}00\\,\\text{m} \\\\ &= 588{,}6\\,\\text{Nm} \\end{aligned}$$ ja hyppääjä momentin $$\\begin{aligned} &588{,}6\\,\\text{N} \\cdot 4{,}00\\,\\text{m} \\\\ &= 2354{,}4\\,\\text{Nm} \\end{aligned}$$. Yhteensä momentti on $2943\\,\\text{Nm}$, joten $N = \\dfrac{2943\\,\\text{Nm}}{1{,}50\\,\\text{m}} = 1962\\,\\text{N}$. Voimien summasta $$\\begin{aligned} F_\\text{p} &= N - G - F_\\text{h} \\\\ &= 1962\\,\\text{N} - 294{,}3\\,\\text{N} \\\\ &\\quad - 588{,}6\\,\\text{N} \\\\ &= 1079{,}1\\,\\text{N} \\end{aligned}$$. Se on sama pultin voima. Se on lähes kaksi kertaa hyppääjän paino, koska hyppääjän varsi $2{,}50\\,\\text{m}$ on yli puolitoista kertaa pultin varsi.",
++      "solution": "**Annettu:** lauta $L = 4{,}00\\,\\text{m}$, $m_\\text{L} = 30{,}0\\,\\text{kg}$ (painopiste $2{,}00\\,\\text{m}$:n päässä takapäästä); tuki $1{,}50\\,\\text{m}$:n päässä takapäästä; hyppääjä $m_\\text{h} = 60{,}0\\,\\text{kg}$ etupäässä; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** pultin voima $F_\\text{p}$ newtoneina\n\n**Periaate:** Lauta on levossa, joten se on tasapainossa sekä etenemisen että kiertymisen suhteen. Momenttien summa on nolla minkä tahansa pisteen suhteen. Momenttipisteeksi valitaan tuki. Silloin tuntematon tukivoima $N$ ei esiinny momenttiehdossa, ja pultin voima saadaan yhdestä yhtälöstä.\n\n**Voimakuvio:** Kappale on lauta. Siihen vaikuttavat laudan paino $\\overline{G}$ keskeltä alas (Maa), hyppääjän voima $\\overline{F}_\\text{h}$ etupäästä alas (hyppääjä on levossa, joten $F_\\text{h} = m_\\text{h} g$), tuen voima $\\overline{N}$ ylös ja pultin voima $\\overline{F}_\\text{p}$ takapäästä alas. Vastapäivään kiertävä momentti on positiivinen. Pultin voima tuen vasemmalla puolella kiertää vastapäivään. Laudan paino ja hyppääjän voima tuen oikealla puolella kiertävät myötäpäivään.\n\n<svg data-fig=\"fy5-2/lauta-voimat\"></svg>\n\n**Kaava:** $F_\\text{p} r_\\text{p} - m_\\text{L} g\\, r_\\text{L} - m_\\text{h} g\\, r_\\text{h} = 0$, josta $F_\\text{p} = \\dfrac{(m_\\text{L} r_\\text{L} + m_\\text{h} r_\\text{h})\\, g}{r_\\text{p}}$\n\n**Muunnokset:** Ei tarvita, mutta voiman varret lasketaan tuesta: $r_\\text{p} = 1{,}50\\,\\text{m}$, $r_\\text{L} = 2{,}00\\,\\text{m} - 1{,}50\\,\\text{m} = 0{,}50\\,\\text{m}$ ja $r_\\text{h} = 4{,}00\\,\\text{m} - 1{,}50\\,\\text{m} = 2{,}50\\,\\text{m}$.\n\n**Sijoitus:** Momentit tuen suhteen ovat $$\\begin{aligned} m_\\text{L} g\\, r_\\text{L} &= 30{,}0\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &\\quad \\cdot 0{,}50\\,\\text{m} \\\\ &= 147{,}15\\,\\text{Nm} \\end{aligned}$$ ja $$\\begin{aligned} m_\\text{h} g\\, r_\\text{h} &= 60{,}0\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &\\quad \\cdot 2{,}50\\,\\text{m} \\\\ &= 1471{,}5\\,\\text{Nm} \\end{aligned}$$, yhteensä $1618{,}65\\,\\text{Nm}$. Siis $F_\\text{p} = \\dfrac{1618{,}65\\,\\text{Nm}}{1{,}50\\,\\text{m}} = 1079{,}1\\,\\text{N}$\n\n**Vastaus:** $1080\\,\\text{N}$ eli noin $1{,}08\\,\\text{kN}$, kolme merkitsevää numeroa kuten massoissa ja pituuksissa.\n\n**Järkevyys:** Tarkistetaan toisesta momenttipisteestä. Pultin suhteen laudan paino antaa momentin $$\\begin{aligned} &294{,}3\\,\\text{N} \\cdot 2{,}00\\,\\text{m} \\\\ &= 588{,}6\\,\\text{Nm} \\end{aligned}$$ ja hyppääjä momentin $$\\begin{aligned} &588{,}6\\,\\text{N} \\cdot 4{,}00\\,\\text{m} \\\\ &= 2354{,}4\\,\\text{Nm} \\end{aligned}$$. Yhteensä momentti on $2943\\,\\text{Nm}$, joten $N = \\dfrac{2943\\,\\text{Nm}}{1{,}50\\,\\text{m}} = 1962\\,\\text{N}$. Voimien summasta $$\\begin{aligned} F_\\text{p} &= N - G - F_\\text{h} \\\\ &= 1962\\,\\text{N} - 294{,}3\\,\\text{N} \\\\ &\\quad - 588{,}6\\,\\text{N} \\\\ &= 1079{,}1\\,\\text{N} \\end{aligned}$$. Se on sama pultin voima. Se on lähes kaksi kertaa hyppääjän paino, koska hyppääjän varsi $2{,}50\\,\\text{m}$ on yli puolitoista kertaa pultin varsi.",
+       "optional": true
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-2/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-2/lesson.md
+index 453a9489..363f9207 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-2/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-2/lesson.md
+@@ -9,7 +9,7 @@
+ ## Ydinajatus
+ 
+ ### Kaksi tasapainoehtoa
+-Luvussa *Momentti: voiman kiertävä vaikutus* opittiin, että voima kiertää kappaletta sitä enemmän, mitä suurempi on voiman momentti $M = Fr$. Levossa olevalle kappaleelle ei riitä, että voimat kumoavat toisensa. Kappale on **tasapainossa**, kun se ei lähde liikkeelle eikä kiertymään. Liikkeen suhteen ehto on tuttu Newtonin laeista: voimien summa on nolla. Kiertymisen suhteen ehto on uusi: voimien momenttien summa on nolla. Kuvassa viivaimeen vaikuttaa kahdessa tapauksessa kaksi yhtä suurta ja vastakkaista voimaa. Siksi voimien summa on nolla. Vasemmalla voimat ovat samalla suoralla, eivätkä ne kierrä viivainta. Oikealla voimat ovat eri suorilla, ja niiden momentit kiertävät viivainta samaan suuntaan. Viivain alkaa kiertyä, vaikka sen keskipiste ei lähde liikkeelle.
++Luvussa *Momentti: voiman kiertävä vaikutus* opittiin, että voima kiertää kappaletta sitä enemmän, mitä suurempi on voiman momentti $M = Fr$. Levossa olevalle kappaleelle ei riitä, että voimat kumoavat toisensa. Kappale on **tasapainossa**, kun se ei lähde etenemään eikä kiertymään. Etenemisen suhteen ehto on tuttu Newtonin laeista: voimien summa on nolla. Kiertymisen suhteen ehto on uusi: voimien momenttien summa on nolla. Kuvassa viivaimeen vaikuttaa kahdessa tapauksessa kaksi yhtä suurta ja vastakkaista voimaa. Siksi voimien summa on nolla. Vasemmalla voimat ovat samalla suoralla, eivätkä ne kierrä viivainta. Oikealla voimat ovat eri suorilla, ja niiden momentit kiertävät viivainta samaan suuntaan. Viivain alkaa kiertyä, vaikka sen keskipiste ei lähde liikkeelle.
+ 
+ <svg data-fig="pari" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva, viivain pöydällä ylhäältä katsottuna, kaksi tapausta. Vasemmalla yhtä suuret ja vastakkaiset voimat F1 ja F2 vetävät viivaimen päistä viivaimen suuntaisesti samalla suoralla: voimien summa ja momenttien summa ovat nolla, eikä viivain kierry. Oikealla yhtä suuret ja vastakkaiset voimat vaikuttavat viivaimen päihin kohtisuoraan sitä vastaan eri suorilla: voimien summa on nolla, mutta momenttien summa ei, ja viivain alkaa kiertyä, mitä kuvaa kaareva nuoli." style="max-width:100%;font-size:24px">
+   <image href="pics/fy5/fy5-2-pari.webp" x="0" y="0" width="600" height="340" preserveAspectRatio="none"/>
+@@ -58,7 +58,7 @@ Kappale on tasapainossa, kun voimien summa on nolla ja voimien momenttien summa
+ &\Sigma M = 0
+ \end{aligned}
+ ```
+-Tässä $\Sigma\overline{F}$ on kappaleeseen vaikuttavien voimien vektorisumma ($\text{N}$). $\Sigma M$ on voimien momenttien summa jonkin pisteen suhteen ($\text{Nm}$). Ensimmäinen on **tasapainoehto liikkeen suhteen**. Toinen on **momenttiehto** eli tasapainoehto kiertymisen suhteen. Komponenteittain ensimmäinen ehto on $\Sigma F_x = 0$ ja $\Sigma F_y = 0$. Momentit lasketaan kuten luvussa *Momentti: voiman kiertävä vaikutus*: $M = Fr$, missä $r$ on voiman varsi. Etumerkki kertoo kiertosuunnan. Tässä luvussa vastapäivään kiertävä momentti on positiivinen.
++Tässä $\Sigma\overline{F}$ on kappaleeseen vaikuttavien voimien vektorisumma ($\text{N}$). $\Sigma M$ on voimien momenttien summa jonkin pisteen suhteen ($\text{Nm}$). Ensimmäinen on **tasapainoehto etenemisen suhteen**. Toinen on **momenttiehto** eli tasapainoehto kiertymisen suhteen. Komponenteittain ensimmäinen ehto on $\Sigma F_x = 0$ ja $\Sigma F_y = 0$. Momentit lasketaan kuten luvussa *Momentti: voiman kiertävä vaikutus*: $M = Fr$, missä $r$ on voiman varsi. Etumerkki kertoo kiertosuunnan. Tässä luvussa vastapäivään kiertävä momentti on positiivinen.
+ 
+ ### Momenttipisteen valinta
+ Levossa oleva kappale ei kierry minkään pisteen ympäri. Siksi momenttiehto pätee jokaisen pisteen suhteen. Momenttipisteeksi kannattaa valita tuntemattoman voiman vaikutuspiste. Silloin sen voiman varsi on nolla, eikä voima näy momenttiehdossa. Jos voima ei ole kohtisuorassa sauvamaista kappaletta (lankku, tanko) vastaan, se jaetaan komponentteihin. Kun momenttipiste on sauvan suoralla, momentin antaa sauvaa vastaan kohtisuora komponentti kerrottuna etäisyydellä momenttipisteestä. Kuvassa tangon päähän vaikuttava voima $\overline{F}$ muodostaa tangon kanssa kulman $\alpha$. Tangon suuntainen komponentti $F\cos\alpha$ kulkee saranan kautta eikä kierrä tankoa. Kohtisuora komponentti $F\sin\alpha$ antaa momentin $M = F\sin\alpha \cdot r$. Tässä $r$ on kohtisuoran komponentin varsi eli vaikutuskohdan etäisyys saranasta. Se on sama pituus, jota luvussa *Momentti: voiman kiertävä vaikutus* merkittiin $d$:llä. Tapa antaa saman tuloksen kuin koko voiman varsi. Koko voiman varsi on $r\sin\alpha$, ja $M = F \cdot r\sin\alpha$.
+@@ -78,7 +78,7 @@ Kuvan lankku on kahden tuen varassa. Lasketaan momentit painopisteen suhteen. Pa
+ ```latex
+ N_1 r_1 = N_2 r_2
+ ```
+-Tässä $N_1$ ja $N_2$ ovat tukivoimat ($\text{N}$) ja $r_1$ ja $r_2$ ovat tukien etäisyydet painopisteestä ($\text{m}$). Painopistettä lähempänä oleva tuki kantaa siis suuremman osan painosta. Liikkeen suhteen ehdosta saadaan, että tukivoimien summa on $N_1 + N_2 = G$.
++Tässä $N_1$ ja $N_2$ ovat tukivoimat ($\text{N}$) ja $r_1$ ja $r_2$ ovat tukien etäisyydet painopisteestä ($\text{m}$). Painopistettä lähempänä oleva tuki kantaa siis suuremman osan painosta. Etenemisen suhteen ehdosta saadaan, että tukivoimien summa on $N_1 + N_2 = G$.
+ 
+ <svg data-fig="lankku" viewBox="0 0 600 290" role="img" aria-label="Voimakuvio: tasa-aineinen lankku kahden tuen varassa, suorakulmiona. Paino G lähtee lankun keskeltä painopisteestä alas. Tukivoimat N1 ja N2 osoittavat ylös ja päättyvät lankun alapintaan tukien kohdalla. Tuki 1 on etäisyydellä r1 painopisteestä ja tuki 2 lyhyemmällä etäisyydellä r2. Nuolten pituudet ovat mittakaavassa: N2 on pidempi kuin N1, ja yhdessä ne ovat yhtä pitkät kuin G." style="max-width:100%;font-size:24px">
+   <image href="pics/fy5/fy5-2-lankku.webp" x="17.9" y="14.4" width="574.2" height="285.9" preserveAspectRatio="none"/>
+@@ -127,7 +127,7 @@ Kysytään kantajien voimia $N_\text{A}$ ja $N_\text{B}$.
+ 
+ <!-- vaihe -->
+ 
+-**Periaate.** Hirsi on levossa. Siksi se on tasapainossa sekä liikkeen että kiertymisen suhteen. Kappaleeksi valitaan hirsi. Voimakuviossa siihen vaikuttavat paino $\overline{G}$ painopisteestä alas sekä kantajien voimat $\overline{N}_\text{A}$ ja $\overline{N}_\text{B}$ ylös. Momenttipisteeksi valitaan A. Silloin $N_\text{A}$:n varsi on nolla. Vastapäivään kiertävä momentti on positiivinen. Tuntematon $N_\text{B}$ saadaan momenttiehdosta. Sen jälkeen $N_\text{A}$ saadaan voimien summasta.
++**Periaate.** Hirsi on levossa. Siksi se on tasapainossa sekä etenemisen että kiertymisen suhteen. Kappaleeksi valitaan hirsi. Voimakuviossa siihen vaikuttavat paino $\overline{G}$ painopisteestä alas sekä kantajien voimat $\overline{N}_\text{A}$ ja $\overline{N}_\text{B}$ ylös. Momenttipisteeksi valitaan A. Silloin $N_\text{A}$:n varsi on nolla. Vastapäivään kiertävä momentti on positiivinen. Tuntematon $N_\text{B}$ saadaan momenttiehdosta. Sen jälkeen $N_\text{A}$ saadaan voimien summasta.
+ 
+ <!-- vaihe -->
+ 
+@@ -178,7 +178,7 @@ Toinen virhe on luulla, että kuormitettu lankku kaatuu heti, kun kuorma on tuen
+ Kolmas virhe on uskoa, että momentit pitää laskea vain painopisteen tai tuen suhteen. Momenttiehto pätee minkä tahansa pisteen suhteen. Eri pisteistä laskettuna saadaan samat voimat. Hyvä valinta vain lyhentää laskua.
+ 
+ ## Tiivistelmä
+-- Kappale on tasapainossa, kun voimien summa on nolla, $\Sigma\overline{F} = \overline{0}$ (liikkeen suhteen), ja voimien momenttien summa on nolla, $\Sigma M = 0$ (kiertymisen suhteen).
++- Kappale on tasapainossa, kun voimien summa on nolla, $\Sigma\overline{F} = \overline{0}$ (etenemisen suhteen), ja voimien momenttien summa on nolla, $\Sigma M = 0$ (kiertymisen suhteen).
+ - Momenttiehto pätee minkä tahansa pisteen suhteen. Momenttipisteeksi kannattaa valita tuntemattoman voiman vaikutuspiste.
+ - Paino vaikuttaa painopisteessä. Tasa-aineisen symmetrisen kappaleen painopiste on keskellä. Kahden tuen varassa olevalle lankulle pätee $N_1 r_1 = N_2 r_2$: painopistettä lähempänä oleva tuki kantaa enemmän.
+ - Tuettu kappale pysyy pystyssä, kun painopisteen kautta kulkeva pystysuora osuu tukipinnan kohdalle. Muuten se kaatuu.
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/exercises.json
+index 374df72c..bb641006 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/exercises.json
+@@ -381,7 +381,7 @@
+    "unit": "km/h",
+    "tolerance": 0.02,
+    "mistakes": [
+-    {"value": 3.076, "feedback": "Ketju liikuttaa molempia rattaita samalla nopeudella. Kumpi ratas pyörii useammin?"},
++    {"value": 3.076, "feedback": "Ketju liikuttaa molempia rattaita samalla ratanopeudella. Kumpi ratas pyörii useammin?"},
+     {"value": 7.691, "feedback": "Takapyörä ei pyöri samalla taajuudella kuin eturatas. Ota huomioon rattaiden säteet."}
+    ]
+   },
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/solutions.md
+index c3d6e8d2..9528e778 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/solutions.md
+@@ -277,7 +277,7 @@ t &= \frac{5378\,\text{m}}{1{,}2\,\text{m/s}} \\
+ **Vastaus:** a) Pyörimistaajuus on uran alussa noin $460\,\tfrac{1}{\text{min}}$ ja lopussa noin $200\,\tfrac{1}{\text{min}}$. b) Uran kierroksia on noin $2{,}1 \cdot 10^{4}$, uran pituus on noin $5{,}4\,\text{km}$ ja soittoaika on noin $75\,\text{min}$.
+ 
+ Vastauksessa on kaksi merkitsevää numeroa, kuten kierrosten välissä $1{,}6\,\mu\text{m}$. c) Laser kulkee uraa vakioratanopeudella, ja ulompana ura kiertää suuremman ympyrän. Koska $v = 2\pi r f$, samalla ratanopeudella pyörimistaajuuden täytyy pienentyä säteen kasvaessa. Vastauslaatikkoon tulee soittoaika $75\,\text{min}$.
+-**Järkevyys:** Soittoaika $75\,\text{min}$ sopii tavalliselle CD-levylle. Sen soittoaika on noin $74$–$80\,\text{min}$. Pyörimistaajuus pienenee suhteessa $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, ja $458 \cdot \dfrac{25}{58} = 197$. Se on sama kuin laskettu loppu. Kierroksia on $20\,625$ ja soittoaika on $74{,}7\,\text{min}$. Keskimääräinen pyörimistaajuus on siis $\dfrac{20\,625}{74{,}7\,\text{min}} = 276\,\tfrac{1}{\text{min}}$. Se on alun $458\,\tfrac{1}{\text{min}}$ ja lopun $198\,\tfrac{1}{\text{min}}$ välissä.
++**Järkevyys:** Soittoaika $75\,\text{min}$ sopii tavalliselle CD-levylle. Sen soittoaika on noin $74$–$80\,\text{min}$. Pyörimistaajuus pienenee suhteessa $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, ja $458 \cdot \dfrac{25}{58} = 197$. Se vastaa pyörimistaajuutta, joka laskettiin uran lopulle. Kierroksia on $20\,625$ ja soittoaika on $74{,}7\,\text{min}$. Keskimääräinen pyörimistaajuus on siis $\dfrac{20\,625}{74{,}7\,\text{min}} = 276\,\tfrac{1}{\text{min}}$. Se on alun $458\,\tfrac{1}{\text{min}}$ ja lopun $198\,\tfrac{1}{\text{min}}$ välissä.
+ 
+ ## fy5-3-L1-10
+ **Annettu:** kierrosaika $T = 5{,}0\,\text{s}$; pisteen $B$ etäisyys keskipisteestä luetaan kuvasta
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-3/inquiry.json b/fysiikkalabra/content/fi-easy/FY5/fy5-3/inquiry.json
+index f50a3442..e1accfb1 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-3/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-3/inquiry.json
+@@ -235,7 +235,7 @@
+         "koe-2"
+       ],
+       "prompt": "Kirjoita taulukoidesi perusteella vastaukset. Mihin suuntaan kiekko lähti, kun naru katkesi? Muuttuiko sen vauhti? Miten ratanopeus riippui säteestä, kun kierrosaika pysyi samana? Miksi kiekon nopeus muuttuu ympyräradalla, vaikka vauhti on vakio?",
+-      "model": "Naru katkesi missä kohdassa tahansa, ja kiekon reitti oli narun suuntaan nähden kulmassa $90{,}0^\\circ$. Kiekko lähti radan tangentin suuntaan. Sen vauhti pysyi samana kuin ratanopeus ennen katkeamista, esimerkiksi säteellä $2{,}0\\,\\text{m}$ se oli $3{,}14\\,\\text{m/s}$. Kun kierrosaika oli $4{,}0\\,\\text{s}$, ratanopeus oli säteellä $1{,}0\\,\\text{m}$ $1{,}57\\,\\text{m/s}$ ja säteellä $2{,}0\\,\\text{m}$ $3{,}14\\,\\text{m/s}$. Kaksinkertainen säde antoi kaksinkertaisen ratanopeuden, koska kehän pituus $2\\pi r$ kaksinkertaistuu ja aika on sama. Ympyräradalla nopeuden suunta kääntyy koko ajan. Siksi nopeus muuttuu ($|\\Delta\\overline{v}|$ ei ole nolla), vaikka vauhti on vakio. Katkeamisen jälkeen $\\Delta\\overline{v}$ oli nolla. Luvut ovat mallin arvoja, ja mallissa jäällä ei ole kitkaa.",
++      "model": "Naru saattoi katketa missä kohdassa tahansa. Aina kiekon reitti oli narun suuntaan nähden kulmassa $90{,}0^\\circ$. Kiekko lähti radan tangentin suuntaan. Sen vauhti pysyi samana kuin ratanopeus ennen katkeamista, esimerkiksi säteellä $2{,}0\\,\\text{m}$ se oli $3{,}14\\,\\text{m/s}$. Kun kierrosaika oli $4{,}0\\,\\text{s}$, ratanopeus oli säteellä $1{,}0\\,\\text{m}$ $1{,}57\\,\\text{m/s}$ ja säteellä $2{,}0\\,\\text{m}$ $3{,}14\\,\\text{m/s}$. Kaksinkertainen säde antoi kaksinkertaisen ratanopeuden, koska kehän pituus $2\\pi r$ kaksinkertaistuu ja aika on sama. Ympyräradalla nopeuden suunta kääntyy koko ajan. Siksi nopeus muuttuu ($|\\Delta\\overline{v}|$ ei ole nolla), vaikka vauhti on vakio. Katkeamisen jälkeen $\\Delta\\overline{v}$ oli nolla. Luvut ovat mallin arvoja, ja mallissa jäällä ei ole kitkaa.",
+       "criteria": [
+         "Kerroin, että kiekko lähti radan tangentin suuntaan eli kohtisuoraan narua vastaan. Perustelin sen kulmalla $\\alpha$.",
+         "Totesin, että vauhti katkeamisen jälkeen oli sama kuin ratanopeus ennen sitä.",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-4/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-4/exercises/exercises.json
+index c744e260..6f5c03de 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-4/exercises/exercises.json
+@@ -282,7 +282,7 @@
+     {
+       "id": "fy5-4-L2-08",
+       "level": 2,
+-      "text": "Vuoristoradan vaunu kulkee pystysuoran, ympyrän muotoisen silmukan ylimmän kohdan läpi. Vaunu on silloin ylösalaisin radan alapuolella, ja rata painaa vaunua. Ylimmässä kohdassa vaunun normaalikiihtyvyys on $a_\\text{n} = 1{,}5\\,g$. Tässä $g$ on putoamiskiihtyvyys. Ilmanvastus ja kitka jätetään huomiotta.\n\nKuvioissa $\\overline{G}$ on vaunun paino ja $\\overline{N}$ on radan tukivoima. Nuoli $\\overline{F}_\\text{kp}$ on voima, jota kutsutaan keskipakoisvoimaksi. Nuoli $\\overline{v}$ on vaunun nopeus. Kaikki kuviot on piirretty samassa mittakaavassa.\n\nMikä voimakuvio esittää oikein vaunuun vaikuttavat voimat silmukan ylimmässä kohdassa?",
++      "text": "Vuoristoradan vaunu kulkee pystysuoran, ympyrän muotoisen silmukan ylimmän kohdan läpi. Vaunu on silloin ylösalaisin radan alapuolella, ja rata painaa vaunua. Ylimmässä kohdassa vaunun normaalikiihtyvyys on $a_\\text{n} = 1{,}5\\,g$. Tässä $g$ on putoamiskiihtyvyys. Ilmanvastus ja kitka jätetään huomiotta.\n\nKuvioissa $\\overline{G}$ on vaunun paino ja $\\overline{N}$ on radan tukivoima. Nuoli $\\overline{F}_\\text{kp}$ esittää voimaa, jolle on kuviossa annettu nimi keskipakoisvoima. Nuoli $\\overline{v}$ on vaunun nopeus. Kaikki kuviot on piirretty samassa mittakaavassa.\n\nMikä voimakuvio esittää oikein vaunuun vaikuttavat voimat silmukan ylimmässä kohdassa?",
+       "kind": [
+         "concept",
+         "reasoning"
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-4/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-4/exercises/solutions.md
+index d322d24a..b10dd0fe 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-4/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-4/exercises/solutions.md
+@@ -168,7 +168,7 @@ akselit 0
+ ## fy5-4-L1-06
+ **Kysytty:** mikä selittää, miksi matkustaja painautuu kaarteessa ovea vasten.
+ **Periaate:** Tasaisessa ympyräliikkeessä nopeuden suunta muuttuu. Siksi kiihtyvyys ja kokonaisvoima osoittavat kohti kaarteen keskipistettä. Voima tarvitaan, jotta matkustaja kääntyy auton mukana. Ulospäin osoittavaa voimaa ei tarvita, eikä sellaista ole.
+-**Mallivastaus:** Matkustajan keho pyrkii jatkamaan suoraan, kun auto kääntyy. Ovi painaa matkustajaa sisäänpäin ja pakottaa hänet kaarteeseen. Tämä voima tuntuu siltä, että matkustaja painuu ulospäin ovea vasten.
++**Mallivastaus:** Matkustajan keho pyrkii jatkamaan suoraan, kun auto kääntyy. Ovi painaa matkustajaa sisäänpäin ja pakottaa hänet kaarteeseen. Matkustajasta tämä voima tuntuu siltä kuin hän painautuisi ulospäin ovea vasten.
+ 
+ Väite keskipakoisvoimasta on väärä, koska mikään kappale ei vedä matkustajaa ulospäin. Väite, ettei sivuttaista voimaa ole, on väärä. Vauhti pysyy samana, mutta nopeuden suunta muuttuu. Kitka istuimen ja matkustajan välillä vastustaa liukumista ulospäin, joten se osoittaa sisäänpäin.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-4/inquiry.json b/fysiikkalabra/content/fi-easy/FY5/fy5-4/inquiry.json
+index 2013eb88..6c1b4750 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-4/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-4/inquiry.json
+@@ -61,7 +61,7 @@
+         },
+         {
+           "text": "Kaksi kertaa niin suuren kuin ennen.",
+-          "feedback": "Kitkan tarve kasvaa nopeammin kuin nopeus. Nopeammalla autolla nopeusnuoli on pidempi, joten saman suunnanmuutoksen nopeuden muutos on suurempi. Lisäksi nopeampi auto kääntyy saman kulman lyhyemmässä ajassa. Sen nopeuden suunta muuttuu siis nopeammin. Mallin arvoissa tarvittava kitka kasvaa $3{,}0\\,\\text{kN}$:sta $12\\,\\text{kN}$:iin eli nelinkertaiseksi, kun nopeus kasvaa $10\\,\\text{m/s}$:sta $20\\,\\text{m/s}$:iin."
++          "feedback": "Kitkan tarve kasvaa nopeammin kuin nopeus. Nopeammalla autolla nopeusnuoli on pidempi. Siksi nopeus muuttuu enemmän, vaikka suunta kääntyy saman verran. Lisäksi nopeampi auto kääntyy saman kulman lyhyemmässä ajassa. Sen nopeuden suunta muuttuu siis nopeammin. Mallin arvoissa tarvittava kitka kasvaa $3{,}0\\,\\text{kN}$:sta $12\\,\\text{kN}$:iin eli nelinkertaiseksi, kun nopeus kasvaa $10\\,\\text{m/s}$:sta $20\\,\\text{m/s}$:iin."
+         },
+         {
+           "text": "Yhtä suuren, koska rata on sama.",
+@@ -469,7 +469,7 @@
+       "criteria": [
+         {
+           "key": "fbd_object",
+-          "detail": "Kuviossa on vain kiekko. Siinä ei ole narua, tappia eikä jäätä voimineen."
++          "detail": "Kuviossa on vain kiekko. Narua, tappia ja jäätä ei piirretä, eikä niihin vaikuttavia voimia."
+         },
+         {
+           "key": "fbd_forces",
+@@ -485,7 +485,7 @@
+         },
+         {
+           "key": "fbd_magnitudes",
+-          "detail": "Tukivoima on yhtä pitkä kuin paino. Jännitysvoima on vajaa puolet painon pituudesta. Kiihtyvyys piirretään, jos se piirretään, erikseen kiekon viereen."
++          "detail": "Tukivoima on yhtä pitkä kuin paino. Jännitysvoima on vajaa puolet painon pituudesta. Jos piirrät kiihtyvyyden, piirrä se erikseen kiekon viereen."
+         },
+         {
+           "key": "fbd_equations",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-5/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-5/exercises/exercises.json
+index ec4e55f7..c365b464 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-5/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-5/exercises/exercises.json
+@@ -118,7 +118,7 @@
+         },
+         {
+           "text": "Voima on $2F$, koska voima on suoraan verrannollinen massaan eikä etäisyys vaikuta siihen.",
+-          "feedback": "Massa kaksinkertaistaa voiman. Etäisyyden kaksinkertaistuminen kuitenkin pienentää sitä, ja sitä ei otettu huomioon."
++          "feedback": "Massa kaksinkertaistaa voiman. Etäisyyden kaksinkertaistuminen kuitenkin pienentää voimaa, ja tätä etäisyyden muutosta ei otettu huomioon."
+         }
+       ]
+     },
+@@ -149,7 +149,7 @@
+         {
+           "text": "Hän mittaa etäisyyden pinnalta, vaikka sen pitää olla etäisyys Maan keskipisteestä.",
+           "correct": true,
+-          "feedback": "Oikein: pallon muotoinen Maa vetää kuin sen massa olisi keskipisteessä. Siksi $r = R + h \\approx 6800\\,\\text{km}$. Pienellä $r$:llä voima tulee aivan liian suureksi."
++          "feedback": "Oikein: pallosymmetrinen (joka suuntaan samanlainen) Maa vetää kuin sen massa olisi keskipisteessä. Siksi $r = R + h \\approx 6800\\,\\text{km}$. Pienellä $r$:llä voima tulee aivan liian suureksi."
+         }
+       ]
+     },
+@@ -394,7 +394,7 @@
+         "model",
+         "reasoning"
+       ],
+-      "text": "Kuun massa on $7{,}346\\cdot10^{22}\\,\\text{kg}$ ja säde $1737\\,\\text{km}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Kuu on pallon muotoinen, joten laske sen keskipisteestä. Arvioi ensin päässä, kuinka suuri putoamiskiihtyvyys on Kuun pinnalla. Valitse suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
++      "text": "Kuun massa on $7{,}346\\cdot10^{22}\\,\\text{kg}$ ja säde $1737\\,\\text{km}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Käsittele Kuuta pallosymmetrisenä kappaleena eli joka suuntaan samanlaisena pallona. Arvioi ensin päässä, kuinka suuri putoamiskiihtyvyys on Kuun pinnalla. Valitse suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
+       "answer": "$10^{0}\\,\\text{m/s}^2$",
+       "unit": "",
+       "tolerance": 0.02,
+@@ -425,7 +425,7 @@
+         },
+         {
+           "text": "Kuun pinnalla kappale on melkein kiinni Kuussa, joten etäisyys on pinnan ja kappaleen väli eli melkein nolla.",
+-          "feedback": "Etäisyys mitataan kappaleiden keskipisteiden välillä. Pallon muotoinen Kuu vetää niin kuin sen koko massa olisi keskipisteessä. Siksi $r = R = 1737\\,\\text{km}$."
++          "feedback": "Etäisyys mitataan kappaleiden keskipisteiden välillä. Pallosymmetrinen (joka suuntaan samanlainen) Kuu vetää niin kuin sen koko massa olisi keskipisteessä. Siksi $r = R = 1737\\,\\text{km}$."
+         },
+         {
+           "text": "Kuun pinnalla $g = \\gamma\\tfrac{M}{R^2}$, kun $R$ on Kuun säde metreinä. Pudotettavan kappaleen massa supistuu pois.",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-5/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-5/exercises/solutions.md
+index 0f2d1b69..5d9344ca 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-5/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-5/exercises/solutions.md
+@@ -189,7 +189,7 @@ $$\begin{aligned}
+ **Periaate:** Gravitaatio on kahden kappaleen välinen vuorovaikutus. Newtonin kolmannen lain mukaan vuorovaikutuksen osapuolet vaikuttavat toisiinsa yhtä suurilla ja vastakkaissuuntaisilla voimilla. Newtonin gravitaatiolain mukaan voiman suuruus on $F = \gamma \tfrac{m_1 m_2}{r^2}$. Siinä on mukana kummankin kappaleen massa.
+ **Mallivastaus:** Kuu vetää Maata täsmälleen yhtä suurella voimalla kuin Maa vetää Kuuta. Voimat ovat saman vuorovaikutuksen vastavoimia. Gravitaatiolaissa massat ovat tulossa $m_1 m_2$, ja tulo on sama kummallekin kappaleelle. Siksi myös voima on sama. Massojen ero ei näy voimassa vaan kiihtyvyydessä.
+ 
+-Kuun kiihtyvyys on noin $81$-kertainen Maan kiihtyvyyteen verrattuna. Sama voima vaikuttaa nimittäin kappaleeseen, joka on noin $81$ kertaa kevyempi (Maan massa on $81$ Kuun massaa). Liike ei vaikuta voimaan. Pienikin kappale vetää suurta.
++Kuun kiihtyvyys on noin $81$-kertainen Maan kiihtyvyyteen verrattuna. Sama voima vaikuttaa nimittäin Kuuhun, joka on noin $81$ kertaa Maata kevyempi (Maan massa on $81$ Kuun massaa). Liike ei vaikuta voimaan. Pienikin kappale vetää suurta.
+ 
+ ## fy5-5-L1-07
+ **Kysytty:** mikä on gravitaatiovoima, kun toisen kappaleen massa ja kappaleiden etäisyys kaksinkertaistuvat.
+@@ -198,7 +198,7 @@ Kuun kiihtyvyys on noin $81$-kertainen Maan kiihtyvyyteen verrattuna. Sama voima
+ 
+ ## fy5-5-L1-08
+ **Kysytty:** mikä virhe opiskelijan laskussa on, kun hän käyttää etäisyytenä $r = 400\,\text{km}$ ja saa liian suuren voiman.
+-**Periaate:** Newtonin gravitaatiolaissa $r$ on kappaleiden keskipisteiden välinen etäisyys. Pallon muotoinen Maa vetää ulkopuolista kappaletta kuin sen koko massa olisi keskipisteessä. Siksi $r$ mitataan Maan keskipisteestä, ei pinnalta.
++**Periaate:** Newtonin gravitaatiolaissa $r$ on kappaleiden keskipisteiden välinen etäisyys. Pallosymmetrinen (joka suuntaan samanlainen) Maa vetää ulkopuolista kappaletta kuin sen koko massa olisi keskipisteessä. Siksi $r$ mitataan Maan keskipisteestä, ei pinnalta.
+ **Mallivastaus:** Opiskelija käyttää korkeutta pinnasta. Etäisyys pitää kuitenkin mitata Maan keskipisteestä satelliittiin. Oikea etäisyys on Maan säde plus korkeus, noin $6378\,\text{km} + 400\,\text{km} \approx 6800\,\text{km}$. Opiskelijan etäisyys on noin $17$ kertaa liian pieni.
+ 
+ Siksi voima on noin $17^2 \approx 290$ kertaa liian suuri. Tämä sopii tehtävän tietoon, että tulos on moninkertainen. Gravitaatiolaki pätee avaruudessa, voimaa ei jaeta kahtia eikä etäisyyttä anneta Maan säteinä. Nämä eivät siis ole virheitä.
+@@ -234,7 +234,7 @@ Kohta b:
+ ## fy5-5-L2-06
+ **Annettu:** $M = 1{,}50\,\text{kg}$ ja $m = 20{,}0\,\text{g}$; mittaukset $(r, F)$: $(4{,}0\,\text{cm};\ 1{,}29\,\text{nN})$, $(5{,}0\,\text{cm};\ 0{,}80\,\text{nN})$, $(6{,}0\,\text{cm};\ 0{,}56\,\text{nN})$, $(8{,}0\,\text{cm};\ 0{,}31\,\text{nN})$
+ **Kysytty:** a) $\gamma$ jokaisesta mittauksesta ja niiden keskiarvo; b) vertailu tunnettuun arvoon ja kuvaajan $F$ suhteessa $\tfrac{1}{r^2}$ muoto
+-**Periaate:** Pallot ovat pallon muotoisia, joten $F = \gamma \tfrac{M m}{r^2}$, kun $r$ on keskipisteiden etäisyys. Kun $\gamma$ ratkaistaan, jokaisesta mittauksesta saadaan oma arvo. Satunnaista vaihtelua pienennetään ottamalla arvojen keskiarvo.
++**Periaate:** Pallot ovat pallosymmetrisiä eli joka suuntaan samanlaisia, joten $F = \gamma \tfrac{M m}{r^2}$, kun $r$ on keskipisteiden etäisyys. Kun $\gamma$ ratkaistaan, jokaisesta mittauksesta saadaan oma arvo. Satunnaista vaihtelua pienennetään ottamalla arvojen keskiarvo.
+ **Kuvaajan lukeminen:** Taulukosta luetaan jokaiselta riviltä etäisyys $r$ ja voima $F$. Sen jälkeen yksiköt muunnetaan SI-yksiköiksi.
+ **Kaava:** $$\begin{aligned} F &= \gamma\dfrac{Mm}{r^2} \\ \gamma &= \dfrac{F r^2}{M m} \\ \gamma_\text{ka} &= \dfrac{\gamma_1 + \gamma_2 + \gamma_3 + \gamma_4}{4} \end{aligned}$$
+ **Muunnokset:** $m = 20{,}0\,\text{g} = 0{,}0200\,\text{kg}$; $r = 4{,}0\,\text{cm} = 0{,}040\,\text{m}$ ja samoin muut; $F = 1{,}29\,\text{nN} = 1{,}29 \cdot 10^{-9}\,\text{N}$ ja samoin muut. Tulo on $M m = 1{,}50\,\text{kg} \cdot 0{,}0200\,\text{kg} = 0{,}0300\,\text{kg}^2$.
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-6/inquiry.json b/fysiikkalabra/content/fi-easy/FY5/fy5-6/inquiry.json
+index 2a665793..c65d9cfe 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-6/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-6/inquiry.json
+@@ -322,7 +322,7 @@
+         "koe-2"
+       ],
+       "prompt": "Kirjoita taulukoidesi perusteella vastaus. Mitä radalle tapahtui, kun lähtönopeus oli liian pieni tai liian suuri? Millä nopeudella rata oli ympyrä? Vaikuttiko satelliitin massa rataan, vaikka gravitaatiovoima muuttui? Mikä voima pitää satelliitin ympyräradalla?",
+-      "model": "Kun lähtönopeus oli $7{,}00\\,\\text{km/s}$, satelliitti törmäsi Maahan. Nopeudella $7{,}60\\,\\text{km/s}$ se laskeutui noin $155\\,\\text{km}$:n korkeudelle ja palasi lähtökorkeudelle. Nopeudella $8{,}00\\,\\text{km/s}$ se nousi noin $1700\\,\\text{km}$:n korkeudelle. Ympyrärata syntyi noin nopeudella $7{,}67\\,\\text{km/s}$, jolloin alin ja ylin korkeus olivat lähes samat. Kokeessa 2 kaikki massat kiersivät saman radan noin $92{,}4\\,\\text{min}$:ssa, vaikka gravitaatiovoima kasvoi massan mukana ($8{,}69\\,\\text{N}$, $8{,}69\\,\\text{kN}$, $3{,}65\\,\\text{MN}$). Satelliitin pitää radallaan Maan gravitaatiovoima. Se on ainoa voima ja siis kokonaisvoima. Ympyräradalla se on juuri ympyräliikkeen vaatima voima $\\tfrac{mv^2}{r}$. Molemmat ovat verrannollisia massaan, joten massa ei vaikuta ratanopeuteen. Arvot ovat mallin arvoja.",
++      "model": "Kun lähtönopeus oli $7{,}00\\,\\text{km/s}$, satelliitti törmäsi Maahan. Nopeudella $7{,}60\\,\\text{km/s}$ se laskeutui noin $155\\,\\text{km}$:n korkeudelle ja palasi lähtökorkeudelle. Nopeudella $8{,}00\\,\\text{km/s}$ se nousi noin $1700\\,\\text{km}$:n korkeudelle. Ympyrärata syntyi noin nopeudella $7{,}67\\,\\text{km/s}$, jolloin alin ja ylin korkeus olivat lähes samat. Kokeessa 2 kaikki massat kiersivät saman radan noin $92{,}4\\,\\text{min}$:ssa, vaikka gravitaatiovoima kasvoi massan mukana ($8{,}69\\,\\text{N}$, $8{,}69\\,\\text{kN}$, $3{,}65\\,\\text{MN}$). Maan gravitaatiovoima pitää satelliitin radallaan. Se on ainoa voima ja siis kokonaisvoima. Ympyräradalla se on juuri ympyräliikkeen vaatima voima $\\tfrac{mv^2}{r}$. Molemmat ovat verrannollisia massaan, joten massa ei vaikuta ratanopeuteen. Arvot ovat mallin arvoja.",
+       "criteria": [
+         "Vastaus kertoo, että liian pienellä nopeudella satelliitti laskeutui tai törmäsi Maahan. Liian suurella nopeudella se nousi kauemmas.",
+         "Vastauksessa on omista lukemista ympyräradan nopeus, noin $7{,}7\\,\\text{km/s}$ $400\\,\\text{km}$:n korkeudella.",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-6/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-6/lesson.md
+index f750cc99..d2f19ab8 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-6/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-6/lesson.md
+@@ -32,7 +32,7 @@ Mitä satelliitille tapahtuisi, jos Maan gravitaatio yhtäkkiä loppuisi?
+ Mikään voima ei enää taivuttaisi rataa. Satelliitti lentäisi suoraan eteenpäin radan tangentin suuntaan samalla vauhdilla. Se ei putoaisi Maahan eikä kiertäisi enää ympyrää.
+ ```
+ 
+-Jos nopeus on pienempi, gravitaatio kääntää rataa jyrkemmin kuin ympyrä vaatisi. Satelliitti laskeutuu alemmas ja palaa sitten lähtökorkeudelle. Jos nopeus on paljon liian pieni, se osuu Maahan. Jos nopeus on hieman suurempi, rata kaartuu loivemmin. Satelliitti nousee kauemmas ennen paluutaan. Näissä tapauksissa rata ei ole ympyrä vaan soikea, eikä tasaisen ympyräliikkeen malli kuvaa sitä.
++Jos nopeus on pienempi, gravitaatio kääntää rataa jyrkemmin kuin ympyrä vaatisi. Satelliitti laskeutuu alemmas ja palaa sitten lähtökorkeudelle. Jos nopeus on paljon liian pieni, satelliitti ei palaa vaan osuu Maahan. Jos nopeus on hieman suurempi, rata kaartuu loivemmin. Satelliitti nousee kauemmas ennen paluutaan. Näissä tapauksissa rata ei ole ympyrä vaan soikea, eikä tasaisen ympyräliikkeen malli kuvaa sitä.
+ 
+ <svg data-fig="cannon" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva, ei mittakaavassa: kappale lähtee vaakasuoraan samasta pisteestä Maan yläpuolelta kolmella nopeudella. Radat on laskettu gravitaatiolaista. Liian pienellä nopeudella rata kaartuu jyrkemmin kuin ympyrä ja osuu Maahan. Ympyräradan nopeudella kappale kiertää ympyrää, jonka etäisyys pysyy samana kuin lähtöpisteessä. Suuremmalla nopeudella rata kaartuu loivemmin. Kappale loittonee kauemmas ja palaa lähtöpisteeseen. Tämä rata on ellipsi. Ellipsin piste, joka on lähimpänä Maata, on lähtöpiste." style="max-width:100%;font-size:24px">
+   <image href="pics/fy5/fy5-6-cannon.webp" x="0" y="0" width="600" height="386.2" preserveAspectRatio="none"/>
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-7/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-7/lesson.md
+index 7943b698..9fac1794 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-7/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-7/lesson.md
+@@ -201,7 +201,7 @@ harmonisen värähtelijän paikka ajan funktiona :: x = A \sin\left(\frac{2\pi t
+ Tässä $x$ on poikkeama tasapainoasemasta, $A$ amplitudi (samassa yksikössä kuin $x$), $t$ aika ($\text{s}$), $T$ jaksonaika ($\text{s}$) ja $f$ taajuus ($\text{Hz}$). Sinin argumentti $\tfrac{2\pi t}{T}$ on kulma radiaaneina. Radiaani on kulman yksikkö. Täysi kierros on $2\pi \approx 6{,}28$ radiaania eli $360^\circ$, joten yksi radiaani on noin $57{,}3^\circ$. Aseta siksi laskin radiaanitilaan (RAD). Jos laskin on astetilassa (DEG), kirjoita sama kulma asteina: $360^\circ \cdot \tfrac{t}{T}$.
+ 
+ ### Miksi juuri $2\pi \tfrac{t}{T}$?
+-Lauseke tulee ympyräliikkeestä. Piste kiertää tasaisesti vastapäivään ympyrää, jonka säde on $A$. Yksi kierros kestää ajan $T$. Piste lähtee vaakasuoran säteen oikeasta päästä, josta kulma $2\pi \tfrac{t}{T}$ mitataan. Ajassa $t$ piste kiertää osan $\tfrac{t}{T}$ kierroksesta. Koko kierros on $2\pi$ radiaania, joten säde kääntyy kulman $2\pi \tfrac{t}{T}$. Pisteen korkeus keskipisteen tasosta on silloin $A \sin\left(2\pi \tfrac{t}{T}\right)$. Pisteen korkeus värähtelee siis täsmälleen kuten värähtelijän poikkeama. Hetkellä $t = \tfrac{T}{4}$ kulma on $\tfrac{\pi}{2}$ ja $x = A$. Hetkellä $\tfrac{T}{2}$ on taas $x = 0$. Hetkellä $\tfrac{3T}{4}$ on $x = -A$ ja hetkellä $T$ jälleen $x = 0$.
++Lauseke tulee ympyräliikkeestä. Piste kiertää tasaisesti vastapäivään ympyrää, jonka säde on $A$. Yksi kierros kestää ajan $T$. Piste lähtee vaakasuoran säteen oikeanpuoleisesta päästä, josta kulma $2\pi \tfrac{t}{T}$ mitataan. Ajassa $t$ piste kiertää osan $\tfrac{t}{T}$ kierroksesta. Koko kierros on $2\pi$ radiaania, joten säde kääntyy kulman $2\pi \tfrac{t}{T}$. Pisteen korkeus keskipisteen tasosta on silloin $A \sin\left(2\pi \tfrac{t}{T}\right)$. Pisteen korkeus värähtelee siis täsmälleen kuten värähtelijän poikkeama. Hetkellä $t = \tfrac{T}{4}$ kulma on $\tfrac{\pi}{2}$ ja $x = A$. Hetkellä $\tfrac{T}{2}$ on taas $x = 0$. Hetkellä $\tfrac{3T}{4}$ on $x = -A$ ja hetkellä $T$ jälleen $x = 0$.
+ 
+ <svg data-fig="ympyra" viewBox="0 0 600 350" role="img" aria-label="Kaavakuva: vasemmalla piste kiertää vastapäivään ympyrää, jonka säde on A. Piste on kiertynyt vaakasuorasta säteestä kulman 2 pii t per T. Pisteen korkeus ympyrän keskipisteen tasosta on x. Vaakasuora katkoviiva vie saman korkeuden oikealle kuvaajaan, jossa x on piirretty ajan t funktiona yhden kierrosajan T ajalta: sinikäyrä saa arvon A hetkellä neljäsosa T, arvon nolla hetkellä puoli T, arvon miinus A hetkellä kolme neljäsosaa T ja taas nollan hetkellä T." class="fig-anim" style="max-width:100%;font-size:24px">
+   <defs><style>@keyframes fa-fy57-ymp-0{0%{transform:translate(0px,0px);opacity:1}12.5%{transform:translate(0px,0px) rotate(-45deg);opacity:1}25%{transform:translate(0px,0px) rotate(-90deg);opacity:1}37.5%{transform:translate(0px,0px) rotate(-135deg);opacity:1}50%{transform:translate(0px,0px) rotate(-180deg);opacity:1}62.5%{transform:translate(0px,0px) rotate(-225deg);opacity:1}75%{transform:translate(0px,0px) rotate(-270deg);opacity:1}87.5%{transform:translate(0px,0px) rotate(-315deg);opacity:1}100%{transform:translate(0px,0px) rotate(-360deg);opacity:1}}@keyframes fa-fy57-ymp-1{0%{transform:translate(0px,0px);opacity:0}100%{transform:translate(0px,0px);opacity:0}}@keyframes fa-fy57-ymp-2{0%{transform:translate(0px,0px);opacity:1}12.5%{transform:translate(0px,0px) rotate(-45deg);opacity:1}25%{transform:translate(0px,0px) rotate(-90deg);opacity:1}37.5%{transform:translate(0px,0px) rotate(-135deg);opacity:1}50%{transform:translate(0px,0px) rotate(-180deg);opacity:1}62.5%{transform:translate(0px,0px) rotate(-225deg);opacity:1}75%{transform:translate(0px,0px) rotate(-270deg);opacity:1}87.5%{transform:translate(0px,0px) rotate(-315deg);opacity:1}100%{transform:translate(0px,0px) rotate(-360deg);opacity:1}}@keyframes fa-fy57-ymp-3{0%{transform:translate(0px,0px);opacity:0}100%{transform:translate(0px,0px);opacity:0}}@keyframes fa-fy57-ymp-4{0%{transform:translate(0px,0px);opacity:1}1.667%{transform:translate(3.83px,6.96px);opacity:1}3.333%{transform:translate(7.67px,14.81px);opacity:1}5%{transform:translate(11.5px,23.47px);opacity:1}6.667%{transform:translate(15.33px,32.84px);opacity:1}8.333%{transform:translate(19.17px,42.83px);opacity:1}10%{transform:translate(23px,53.31px);opacity:1}11.667%{transform:translate(26.83px,64.17px);opacity:1}13.333%{transform:translate(30.67px,75.31px);opacity:1}15%{transform:translate(34.5px,86.58px);opacity:1}16.667%{transform:translate(38.33px,97.88px);opacity:1}18.333%{transform:translate(42.17px,109.08px);opacity:1}20%{transform:translate(46px,120.04px);opacity:1}21.667%{transform:translate(49.83px,130.67px);opacity:1}23.333%{transform:translate(53.67px,140.83px);opacity:1}25%{transform:translate(57.5px,150.41px);opacity:1}26.667%{transform:translate(61.33px,159.32px);opacity:1}28.333%{transform:translate(65.17px,167.45px);opacity:1}30%{transform:translate(69px,174.72px);opacity:1}31.667%{transform:translate(72.83px,181.04px);opacity:1}33.333%{transform:translate(76.67px,186.35px);opacity:1}35%{transform:translate(80.5px,190.58px);opacity:1}36.667%{transform:translate(84.33px,193.7px);opacity:1}38.333%{transform:translate(88.17px,195.66px);opacity:1}40%{transform:translate(92px,196.45px);opacity:1}41.667%{transform:translate(95.83px,196.06px);opacity:1}43.333%{transform:translate(99.67px,194.48px);opacity:1}45%{transform:translate(103.5px,191.75px);opacity:1}46.667%{transform:translate(107.33px,187.88px);opacity:1}48.333%{transform:translate(111.17px,182.93px);opacity:1}50%{transform:translate(115px,176.94px);opacity:1}51.667%{transform:translate(118.83px,169.98px);opacity:1}53.333%{transform:translate(122.67px,162.12px);opacity:1}55%{transform:translate(126.5px,153.46px);opacity:1}56.667%{transform:translate(130.33px,144.09px);opacity:1}58.333%{transform:translate(134.17px,134.11px);opacity:1}60%{transform:translate(138px,123.63px);opacity:1}61.667%{transform:translate(141.83px,112.76px);opacity:1}63.333%{transform:translate(145.67px,101.63px);opacity:1}65%{transform:translate(149.5px,90.35px);opacity:0}66.667%{transform:translate(-76.67px,79.06px);opacity:0}68.333%{transform:translate(-72.83px,67.86px);opacity:1}70%{transform:translate(-69px,56.89px);opacity:1}71.667%{transform:translate(-65.17px,46.27px);opacity:1}73.333%{transform:translate(-61.33px,36.11px);opacity:1}75%{transform:translate(-57.5px,26.52px);opacity:1}76.667%{transform:translate(-53.67px,17.61px);opacity:1}78.333%{transform:translate(-49.83px,9.48px);opacity:1}80%{transform:translate(-46px,2.22px);opacity:1}81.667%{transform:translate(-42.17px,-4.11px);opacity:1}83.333%{transform:translate(-38.33px,-9.41px);opacity:1}85%{transform:translate(-34.5px,-13.65px);opacity:1}86.667%{transform:translate(-30.67px,-16.76px);opacity:1}88.333%{transform:translate(-26.83px,-18.73px);opacity:1}90%{transform:translate(-23px,-19.52px);opacity:1}91.667%{transform:translate(-19.17px,-19.12px);opacity:1}93.333%{transform:translate(-15.33px,-17.55px);opacity:1}95%{transform:translate(-11.5px,-14.81px);opacity:1}96.667%{transform:translate(-7.67px,-10.95px);opacity:1}98.333%{transform:translate(-3.83px,-5.99px);opacity:1}100%{transform:translate(0px,0px);opacity:1}}</style></defs>
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-8/inquiry.json b/fysiikkalabra/content/fi-easy/FY5/fy5-8/inquiry.json
+index 8ecb6bb3..6a01b329 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-8/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-8/inquiry.json
+@@ -394,7 +394,7 @@
+       "unit": "m/s",
+       "tolerance": 0.02,
+       "hints": [
+-        "Miksi energiaksi jousen potentiaalienergia muuttuu, kun jousi palaa lepopituuteensa?",
++        "Mihin energiaan jousen potentiaalienergia muuttuu, kun jousi palaa lepopituuteensa?",
+         "Jousen potentiaalienergia muuttuu kuulan liike-energiaksi: $\\tfrac{1}{2}kx^2 = \\tfrac{1}{2}mv^2$.",
+         "Ratkaise nopeus: $v = x\\sqrt{\\dfrac{k}{m}}$. Muuta senttimetrit ja grammat SI-yksiköiksi."
+       ],
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/exercises.json
+index 8b023313..869eaeeb 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-9/exercises/exercises.json
+@@ -10,7 +10,7 @@
+       "tolerance": 0.02,
+       "mistakes": [
+         {"value": 0.1265, "feedback": "Tarkista jaksonajan kaava. Kaikki osat eivät ole mukana."},
+-        {"value": 0.1005, "feedback": "Tarkista jaksonajan kaava. Mitä luvuille tehdään ennen kertolaskua?"}
++        {"value": 0.1005, "feedback": "Tarkista jaksonajan kaava. Massa jaetaan jousivakiolla. Mitä tälle tulokselle tehdään ennen kertolaskua?"}
+       ]
+     },
+     {
+@@ -22,7 +22,7 @@
+       "tolerance": 0.02,
+       "mistakes": [
+         {"value": 0.2473, "feedback": "Tarkista jaksonajan kaava. Kaikki osat eivät ole mukana."},
+-        {"value": 0.3843, "feedback": "Tarkista jaksonajan kaava. Mitä luvuille tehdään ennen kertolaskua?"}
++        {"value": 0.3843, "feedback": "Tarkista jaksonajan kaava. Pituus jaetaan putoamiskiihtyvyydellä. Mitä tälle tulokselle tehdään ennen kertolaskua?"}
+       ]
+     },
+     {
+@@ -46,7 +46,7 @@
+       "tolerance": 0.02,
+       "mistakes": [
+         {"value": 0.3, "feedback": "Vertaa laskuasi energian kaavaan. Ovatko kaikki kertoimet mukana?"},
+-        {"value": 3, "feedback": "Katso kaavasta, onko amplitudi potenssissa. Yksi neliö näyttää puuttuvan."}
++        {"value": 3, "feedback": "Katso kaavasta, mihin potenssiin amplitudi on korotettu. Yksi neliö näyttää puuttuvan."}
+       ]
+     },
+     {
+@@ -203,7 +203,7 @@
+       "tolerance": 0.02,
+       "mistakes": [
+         {"value": 1.2, "feedback": "Tämä on uusi massa yhteensä. Kysytään, paljonko massaa lisätään."},
+-        {"value": 0.3, "feedback": "Jaksonaika ei kasva suoraan massan mukana. Katso kaavasta, miten massa vaikuttaa."}
++        {"value": 0.3, "feedback": "Jaksonaika ei ole suoraan verrannollinen massaan. Katso kaavasta, miten massa vaikuttaa."}
+       ]
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-9/inquiry.json b/fysiikkalabra/content/fi-easy/FY5/fy5-9/inquiry.json
+index dcbaf690..f267f5d0 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-9/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-9/inquiry.json
+@@ -55,7 +55,7 @@
+       "choices": [
+         {
+           "text": "Jaksonaika kasvaa, koska kappaleen on kuljettava pidempi matka.",
+-          "feedback": "Mallin arvot kumoavat tämän. Jaksonaika on $0{,}993\\,\\text{s}$ sekä $5\\,\\text{cm}$:n että $10\\,\\text{cm}$:n amplitudilla. Matka kyllä kaksinkertaistuu. Myös suurin nopeus kaksinkertaistuu: se kasvaa arvosta $0{,}316\\,\\text{m/s}$ arvoon $0{,}632\\,\\text{m/s}$. Kauempana jousi vetää kaksinkertaisella voimalla."
++          "feedback": "Mallin arvot kumoavat tämän. Jaksonaika on $0{,}993\\,\\text{s}$ sekä $5\\,\\text{cm}$:n että $10\\,\\text{cm}$:n amplitudilla. Matka kyllä kaksinkertaistuu. Myös suurin nopeus kaksinkertaistuu: se kasvaa arvosta $0{,}316\\,\\text{m/s}$ arvoon $0{,}632\\,\\text{m/s}$. Syy on, että kauempana jousi vetää kaksinkertaisella voimalla."
+         },
+         {
+           "text": "Jaksonaika lyhenee, koska jousen voima on suurempi.",
+diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-9/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-9/lesson.md
+index 346dc8e2..46e3cac8 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/fy5-9/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY5/fy5-9/lesson.md
+@@ -67,7 +67,7 @@ Amplitudi $A$ on suurin poikkeama tasapainoasemasta. Jaksonaika $T$ on aika, jon
+ <figure class="unit-photo"><img src="pics/fy5/foucault-pendulum.webp" alt="Kiiltävä metallipallo roikkuu ohuen vaijerin varassa. Alla on värikäs pyöreä alusta."><figcaption>Foucault'n heiluri tiedemuseossa Japanissa. Kun heilahdus on pieni, heilurin jaksonaika ei riipu amplitudista. Se riippuu vain heilurin pituudesta ja putoamiskiihtyvyydestä.</figcaption></figure>
+ 
+ ### Miksi amplitudi ei muuta jaksonaikaa
+-Harmonisella värähtelijällä on erikoinen ominaisuus. Kaksinkertaista amplitudi. Silloin kappale kulkee yhden jakson aikana kaksinkertaisen matkan. Samalla voima jokaisessa vastaavassa kohdassa kaksinkertaistuu, koska $F$ on verrannollinen poikkeamaan.
++Harmonisella värähtelijällä on erikoinen ominaisuus. Oletetaan, että amplitudi kaksinkertaistetaan. Silloin kappale kulkee yhden jakson aikana kaksinkertaisen matkan. Samalla voima jokaisessa vastaavassa kohdassa kaksinkertaistuu, koska $F$ on verrannollinen poikkeamaan.
+ 
+ Kaksinkertainen voima antaa kaksinkertaisen kiihtyvyyden. Samassa ajassa kaksinkertainen kiihtyvyys kasvattaa nopeutta kaksinkertaisesti. Pidempi matka kuljetaan siis suuremmalla nopeudella, ja aikaa kuluu yhtä paljon. Harmonisen värähtelijän jaksonaika ei riipu amplitudista. Se riippuu vain siitä, kuinka suuri massa liikkuu ja kuinka jäykkä jousi palauttaa sitä.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY5/koe/solutions.md b/fysiikkalabra/content/fi-easy/FY5/koe/solutions.md
+index 0e7195b7..3372c325 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/koe/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/koe/solutions.md
+@@ -367,7 +367,7 @@ Vaaka-akselilla on langan pituus $l\ (\text{m})$ ja pystyakselilla $T^2\ (\text{
+   <foreignObject x="285.5" y="324" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 4{,}02\,\text{s}^2/\text{m}$</span></div></foreignObject>
+ </svg>
+ 
+-**Mallivastaus:** Pisteet ovat lähes suoralla. Siksi jaksonajan neliö riippuu lineaarisesti mitatusta langan pituudesta $l$. Heilurin mallin mukaan $T^2$ on suoraan verrannollinen heilurin pituuteen $L$. Mitattu $l$ eroaa heilurin pituudesta lisäyksellä. Suora piirretään pisteiden joukon keskeltä. Pisteitä ei yhdistetä murtoviivaksi, koska mittauspisteet eivät yleensä ole täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Kun suoraa jatketaan pystyakselille, se leikkaa akselin hieman origon yläpuolella, noin kohdassa $0{,}09\,\text{s}^2$.
++**Mallivastaus:** Pisteet ovat lähes suoralla. Siksi jaksonajan neliö riippuu lineaarisesti mitatusta langan pituudesta $l$. Heilurin mallin mukaan $T^2$ on suoraan verrannollinen heilurin pituuteen $L$. Mitattu $l$ ei ole sama kuin heilurin pituus, vaan niiden erona on lisäys. Suora piirretään pisteiden joukon keskeltä. Pisteitä ei yhdistetä murtoviivaksi, koska mittauspisteet eivät yleensä ole täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Kun suoraa jatketaan pystyakselille, se leikkaa akselin hieman origon yläpuolella, noin kohdassa $0{,}09\,\text{s}^2$.
+ 
+ ### c)
+ **Annettu:** b-kohdan suora
+diff --git a/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json b/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
+index 4ffbdad7..0fdc108a 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
++++ b/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
+@@ -1099,7 +1099,7 @@
+        "detail": "$$\\begin{aligned} t &= 8\\,\\text{h} : 2^6 \\\\ &= 0{,}125\\,\\text{h} \\\\ &= 7{,}5\\,\\text{min} \\end{aligned}$$."
+       },
+       {
+-       "text": "Laskin tulppien todellisella vaimennuksella korvan tason $91\\,\\text{dB}$. Laskin sitä vastaavan vertailuajan $2{,}0\\,\\text{h}$.",
++       "text": "Laskin tulppien todellisella vaimennuksella, että korvalle tulee $91\\,\\text{dB}$. Laskin sitä vastaavan vertailuajan $2{,}0\\,\\text{h}$.",
+        "tag": "math",
+        "points": 1
+       },
+diff --git a/fysiikkalabra/content/fi-easy/FY5/sovella/solutions.md b/fysiikkalabra/content/fi-easy/FY5/sovella/solutions.md
+index 5d666069..32a9c13d 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/sovella/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY5/sovella/solutions.md
+@@ -5,7 +5,7 @@
+ **Kysytty:** vaunun etäisyys $r$ tornin akselista, kun painojen kokonaismomentti on nolla
+ **Periaate:** Puomiin vaikuttaa kolme painoa. Ne ovat kuorman paino vaunun kohdalla (vaijerin kautta), puomin oma paino sen painopisteessä ja vastapainon paino. Puomi kääntyy tornin pystysuoran akselin ympäri. Pystysuorat painot ovat kuitenkin tämän akselin suuntaisia, eivätkä ne kierrä puomia sen ympäri.
+ 
+-Painot pyrkivät kallistamaan puomia sen pystytasossa. Siksi momentit lasketaan vaakasuoran momenttiakselin A suhteen. Akseli A kulkee tornin kohdalla, ja se on kohtisuorassa tätä tasoa vastaan. Voiman varsi on matka akselilta A voiman vaikutussuoralle.
++Painot pyrkivät kallistamaan puomia sen pystytasossa. Siksi momentit lasketaan vaakasuoran momenttiakselin A suhteen. Akseli A kulkee tornin kohdalla, ja se on kohtisuorassa tätä tasoa vastaan. Voiman varsi on voiman vaikutussuoran kohtisuora etäisyys akselista A.
+ 
+ Painot ovat pystysuoria ja akseli on vaakasuora. Siksi varsi on painon vaakasuora etäisyys tornin akselista. Kuorma ja puomin paino kiertävät puomia kuorman puolelle. Vastapaino kiertää puomia vastakkaiseen suuntaan. Tasapainossa momenttien summa on nolla.
+ **Kaava:** $$\begin{aligned} M &= Fr,\quad F = mg \\ \Sigma M &= m_\text{p} g r_\text{p} + m g r - m_\text{v} g r_\text{v} = 0 \\ m g r &= m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p} \\ r &= \dfrac{m_\text{v} r_\text{v} - m_\text{p} r_\text{p}}{m} \end{aligned}$$
+diff --git a/fysiikkalabra/content/fi-easy/FY5/sovella/tasks.json b/fysiikkalabra/content/fi-easy/FY5/sovella/tasks.json
+index f344dafc..484ad0e8 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/sovella/tasks.json
++++ b/fysiikkalabra/content/fi-easy/FY5/sovella/tasks.json
+@@ -7,7 +7,7 @@
+       "rasti": true,
+       "source": "example",
+       "source_note": "Nosturin mitat ja massat on keksitty. Ne ovat kuitenkin samaa kokoluokkaa kuin pienessä rakennustyömaan torninosturissa.",
+-      "text": "Rakennustyömaan torninosturin vaakasuora puomi on tornin huipulla. Puomi voi kääntyä tornin pystysuoran akselin ympäri. Kuorma roikkuu vaijerissa vaunusta, jota voi ajaa puomia pitkin. Tornin toisella puolella puomi jatkuu vastapuomina. Vastapuomin päässä on betoninen vastapaino.\n\nNosturin tiedot:\n\n- puomin massa vastapuomeineen on $4{,}0\\,\\text{t}$, ja sen painopiste on $12\\,\\text{m}$ tornin akselista kuorman puolella\n- vastapainon massa on $9{,}0\\,\\text{t}$, ja sen painopiste on $10\\,\\text{m}$ tornin akselista toisella puolella\n- vaunun suurin etäisyys tornin akselista on $40\\,\\text{m}$\n- tehtävän nosturimallissa painojen kokonaismomentti momenttiakselin A suhteen saa olla kumpaan suuntaan tahansa enintään $600\\,\\text{kNm}$.\n\nPuomi kääntyy tornin pystysuoran akselin ympäri. Painojen momentit lasketaan kuitenkin vaakasuoran momenttiakselin A suhteen. Akseli A kulkee tornin kohdalla puomin korkeudella. Se on kohtisuorassa puomin pystytasoa vastaan, joten kuvassa se näkyy pisteenä. Vaunun ja vaijerin massoja ei tarvitse ottaa huomioon.\n\nMomenttiraja on tätä tehtävää varten keksitty ideaalinen malli. Ideaalinen malli on yksinkertaistettu kuvaus todellisuudesta. Oikean torninosturin turvallinen kuormitus luetaan valmistajan kuormakaaviosta. Sen mitoituksessa otetaan huomioon myös esimerkiksi tuuli, kuorman heilunta, rakenteiden lujuus ja tornin perustus.",
++      "text": "Rakennustyömaan torninosturin vaakasuora puomi on tornin huipulla. Puomi voi kääntyä tornin pystysuoran akselin ympäri. Kuorma roikkuu vaijerissa vaunusta, jota voi ajaa puomia pitkin. Tornin toisella puolella puomi jatkuu vastapuomina. Vastapuomin päässä on betoninen vastapaino.\n\nNosturin tiedot:\n\n- puomin massa vastapuomeineen on $4{,}0\\,\\text{t}$, ja sen painopiste on $12\\,\\text{m}$ tornin akselista kuorman puolella\n- vastapainon massa on $9{,}0\\,\\text{t}$, ja sen painopiste on $10\\,\\text{m}$ tornin akselista toisella puolella\n- vaunun suurin etäisyys tornin akselista on $40\\,\\text{m}$\n- tehtävän nosturimallissa painojen kokonaismomentti momenttiakselin A suhteen saa olla kumpaan suuntaan tahansa enintään $600\\,\\text{kNm}$.\n\nPuomi kääntyy tornin pystysuoran akselin ympäri. Painojen momentit lasketaan kuitenkin vaakasuoran momenttiakselin A suhteen. Akseli A kulkee tornin kohdalla puomin korkeudella. Se on kohtisuorassa puomin pystytasoa vastaan, joten kuvassa se näkyy pisteenä. Vaunun ja vaijerin massoja ei tarvitse ottaa huomioon.\n\nMomenttiraja on tätä tehtävää varten keksitty ideaalinen malli. Ideaalinen malli on yksinkertaistettu kuvaus todellisuudesta. Oikean torninosturin turvallinen kuormitus luetaan valmistajan kuormakaaviosta. Kun nosturia suunnitellaan, otetaan huomioon myös esimerkiksi tuuli, kuorman heilunta, rakenteiden lujuus ja tornin perustus.",
+       "figure": "fy5-sovella/fy5-s1-crane",
+       "parts": [
+         {
+@@ -530,7 +530,7 @@
+           "id": "d",
+           "kind": "calc",
+           "points": 4,
+-          "text": "Pillien edessä $4{,}0\\,\\text{m}$:n etäisyydellä mitattiin urkujen soidessa täysillä melumittarilla äänitasoksi $88\\,\\text{dB}$. Urkuri istuu $2{,}0\\,\\text{m}$:n päässä pilleistä ja harjoittelee kolme tuntia päivässä.\n\nOleta, että urut säteilevät äänen tasaisesti joka suuntaan yhdestä pisteestä. Oleta myös, että ääni etenee vapaasti ilman heijastuksia. Silloin äänitasoa voi käsitellä intensiteettitasona. Urut soivat koko harjoituksen ajan yhtä voimakkaasti.\n\nArvioi, kuinka pitkässä ajassa urkurille kertyy sama energia-annos kuin kahdeksassa tunnissa työmelun ylemmän toiminta-arvon $85\\,\\text{dB}$ tasolla. Jääkö kolmen tunnin harjoituksen annos tätä vertailuannosta pienemmäksi?",
++          "text": "Pillien edessä $4{,}0\\,\\text{m}$:n etäisyydellä mitattiin urkujen soidessa täysillä melumittarilla äänitasoksi $88\\,\\text{dB}$. Urkuri istuu $2{,}0\\,\\text{m}$:n päässä pilleistä ja harjoittelee kolme tuntia päivässä.\n\nOleta, että urut säteilevät äänen tasaisesti joka suuntaan yhdestä pisteestä. Oleta myös, että ääni etenee vapaasti ilman heijastuksia. Silloin äänitasoa voi käsitellä intensiteettitasona. Oleta lisäksi, että urut soivat koko harjoituksen ajan yhtä voimakkaasti.\n\nArvioi, kuinka pitkässä ajassa urkurille kertyy sama energia-annos kuin kahdeksassa tunnissa työmelun ylemmän toiminta-arvon $85\\,\\text{dB}$ tasolla. Jääkö kolmen tunnin harjoituksen annos tätä vertailuannosta pienemmäksi?",
+           "answer": {
+             "value": 1.0,
+             "unit": "h",

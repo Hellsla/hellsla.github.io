@@ -1,0 +1,840 @@
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-1/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-1/exercises/exercises.json
+index 4d2f8ad7..bcee6ec4 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-1/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-1/exercises/exercises.json
+@@ -342,8 +342,8 @@
+       "tolerance": 0.02,
+       "mistakes": [
+         {"value": 200, "feedback": "Katso väliä, jossa virta pienenee. Onko alue suorakulmio?"},
+-        {"value": 80, "feedback": "Osa alueesta puuttuu. Mitä tapahtuu, kun virta pienenee?"},
+-        {"value": 35, "feedback": "Laskit varauksen. Mitä jännite kertoo energiasta?"}
++        {"value": 80, "feedback": "Osa kuvaajan alla olevasta alueesta puuttuu. Mitä tapahtuu sillä välillä, jossa virta pienenee?"},
++        {"value": 35, "feedback": "Laskit varauksen. Mitä jännite kertoo energiasta jokaista coulombia kohti?"}
+       ],
+       "figure": "fy6-1/lataus-kuvaaja"
+     }
+@@ -429,7 +429,7 @@
+     {
+       "id": "fy6-1-L3-05",
+       "level": 3,
+-      "text": "Kuparijohdossa on paljon vapaita elektroneja. Esimerkkitiedot: tietyssä kuparijohdossa on $1{,}3 \\cdot 10^{23}$ vapaata elektronia jokaista johdon metriä kohti. Johtimen läpi kulkee tasainen virta $0{,}40\\,\\text{A}$ lamppuun. Oleta, että kaikki johdon vapaat elektronit liikkuvat samalla nopeudella $v$.\n\na) Laske elektronien nopeus $v$ millimetreinä sekunnissa. Yhdessä sekunnissa poikkileikkauksen läpi kulkevat ne elektronit, jotka ovat sekunnin alussa enintään matkan $v \\cdot 1\\,\\text{s}$ päässä poikkileikkauksesta.\n\nb) Kuinka monta tuntia kestää, että elektroni kulkee johdossa matkan $1{,}0\\,\\text{m}$?\n\nc) Elektronit etenevät hitaasti, mutta lamppu syttyy heti, kun kytkintä painetaan. Selitä, miksi lamppu syttyy heti. Selitä myös, miksi se ei odota, että pariston elektronit tulevat lamppuun.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
++      "text": "Kuparijohdossa on paljon vapaita elektroneja. Esimerkkitiedot: tietyssä kuparijohdossa on $1{,}3 \\cdot 10^{23}$ vapaata elektronia jokaista johdon metriä kohti. Johtimen läpi kulkee tasainen virta $0{,}40\\,\\text{A}$ lamppuun. Oleta, että kaikki johdon vapaat elektronit liikkuvat samalla nopeudella $v$.\n\na) Laske elektronien nopeus $v$ millimetreinä sekunnissa. Yhdessä sekunnissa poikkileikkauksen läpi kulkevat ne elektronit, jotka ovat sekunnin alussa ennen poikkileikkausta ja enintään matkan $v \\cdot 1\\,\\text{s}$ päässä siitä.\n\nb) Kuinka monta tuntia kestää, että elektroni kulkee johdossa matkan $1{,}0\\,\\text{m}$?\n\nc) Elektronit etenevät hitaasti, mutta lamppu syttyy heti, kun kytkintä painetaan. Selitä, miksi lamppu syttyy heti. Selitä myös, miksi se ei odota, että pariston elektronit tulevat lamppuun.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
+       "kind": [
+         "model",
+         "reasoning"
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-1/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-1/inquiry.json
+index 9cbcce9f..ccf52c25 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-1/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-1/inquiry.json
+@@ -107,7 +107,7 @@
+       "stage": "tutki",
+       "type": "sim",
+       "text": "Simulaation johto on täynnä vapaita elektroneja. Sulje ja avaa kytkin ja vaihda paristojen ja lamppujen määrää. Mittaa, kuinka paljon varausta kulkee kohtien $A$ ja $B$ läpi.",
+-      "howto": "Valitse paristojen määrä (jokainen $1{,}5\\,\\text{V}$) ja lamppujen määrä. Valitse myös, onko kytkin suljettu vai auki. Paina *Mittaa*. Simulaatio laskee ajan $10{,}0\\,\\text{s}$ ne siniset pisteet, jotka kulkevat poikkileikkausten $A$ ja $B$ läpi. Se näyttää varaukset $Q_A$ ja $Q_B$ kuvan alla. Poikkileikkaus $A$ on yläjohdossa ennen lamppuja. Poikkileikkaus $B$ on oikean reunan paluujohdossa lamppujen jälkeen. Kun muutat asetusta tai painat *Nollaa*, mittaus tyhjenee. *Nopeus* muuttaa vain kuvan vauhtia. Mittaus kestää aina simulaation aikaa $10{,}0\\,\\text{s}$.",
++      "howto": "Valitse paristojen määrä (jokainen $1{,}5\\,\\text{V}$) ja lamppujen määrä. Valitse myös, onko kytkin suljettu vai auki. Paina *Mittaa*. Mittaus kestää $10{,}0\\,\\text{s}$. Sen aikana simulaatio laskee ne siniset pisteet, jotka kulkevat poikkileikkausten $A$ ja $B$ läpi. Se näyttää varaukset $Q_A$ ja $Q_B$ kuvan alla. Poikkileikkaus $A$ on yläjohdossa ennen lamppuja. Poikkileikkaus $B$ on oikean reunan paluujohdossa lamppujen jälkeen. Kun muutat asetusta tai painat *Nollaa*, mittaus tyhjenee. *Nopeus* muuttaa vain kuvan vauhtia. Mittaus kestää aina simulaation aikaa $10{,}0\\,\\text{s}$.",
+       "model": "Arvot ovat simulaation laskemia mallin arvoja. Yksi sininen piste esittää elektronijoukkoa, jonka varaus on yhteensä $0{,}05\\,\\text{C}$. Se on noin $3 \\cdot 10^{17}$ elektronia. Kuvassa elektronien liike on suurennettu hyvin paljon. Oikeasti ne etenevät johdossa alle millimetrin sekunnissa. Mallissa jokainen lamppu vastustaa virtaa samalla tavalla riippumatta jännitteestä. Todellisen hehkulampun virta kasvaa jännitteen mukana selvästi hitaammin. Johtojen ja paristojen oma vastus jätetään huomiotta. Mallissa varaus ei synny eikä katoa missään piirin kohdassa. Siksi $Q_A = Q_B$ on mallin ominaisuus eikä erillinen mittaus. Todellisilla virtamittareilla mitattuna tulos on sama.",
+       "calc": "Mittari laskee pisteet, jotka kulkevat poikkileikkauksen läpi, ja kertoo niiden lukumäärän pisteen varauksella $0{,}05\\,\\text{C}$. Virran saat itse laskemalla $I = Q/t$, kun $t = 10{,}0\\,\\text{s}$. Lampun kirkkaus kasvaa lampun tehon mukana."
+     },
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/exercises.json
+index e0814813..b10fac76 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/exercises.json
+@@ -57,7 +57,7 @@
+       "kind": [
+         "concept"
+       ],
+-      "answer": "Villa on positiivinen ja sen varaus on yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
++      "answer": "Villa on positiivinen ja sen varaus on suuruudeltaan sama kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
+       "unit": "",
+       "tolerance": 0.02,
+       "choices": [
+@@ -72,14 +72,14 @@
+           "figure": "fy6-10/pick-wool-negative"
+         },
+         {
+-          "text": "Villa on positiivinen ja sen varaus on yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
++          "text": "Villa on positiivinen ja sen varaus on suuruudeltaan sama kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
+           "correct": true,
+           "feedback": "Oikein: hierottaessa elektroneja siirtyy kappaleesta toiseen. Sauva sai elektroneja, ja villa menetti yhtä monta. Kappaleiden varaukset ovat siis yhtä suuret mutta vastakkaismerkkiset. Kokonaisvaraus säilyy.",
+           "figure": "fy6-10/pick-wool-equal-positive"
+         },
+         {
+           "text": "Villa on positiivinen mutta vähemmän varautunut, koska osa varauksesta muuttui lämmöksi.",
+-          "feedback": "Varaus ei muutu miksikään muuksi eikä katoa. Varaus säilyy: eristetyn systeemin kokonaisvaraus pysyy samana. Villan varaus on siis yhtä suuri kuin sauvan varaus.",
++          "feedback": "Varaus ei muutu miksikään muuksi eikä katoa. Varaus säilyy: eristetyn systeemin kokonaisvaraus pysyy samana. Villan varaus on siis suuruudeltaan sama kuin sauvan varaus.",
+           "figure": "fy6-10/pick-wool-less-positive"
+         }
+       ]
+@@ -343,7 +343,7 @@
+     {
+       "id": "fy6-10-L2-10",
+       "level": 2,
+-      "text": "Kuvaajassa on sähköinen voima $F$ kahdella varausparilla, A ja B. Voima on piirretty sen mukaan, kuinka kaukana keskipisteet ovat toisistaan ($r$). Parissa A kummankin pallon varaus on $20\\,\\text{nC}$. Parissa B toisen pallon varaus on $20\\,\\text{nC}$. Toisen pallon varaus $q_\\text{B}$ ei ole tiedossa. Kaikilla varauksilla on sama merkki.\n\na) Lue kuvaajasta parin A voima etäisyydellä $3{,}0\\,\\text{cm}$. Lue myös, millä etäisyydellä parin B voima on yhtä suuri.\n\nb) Päättele a)-kohdan lukemista Coulombin lailla $q_\\text{B}$. Vastaa nanocoulombeina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
++      "text": "Kuvaajassa on sähköinen voima $F$ kahdella varausparilla, A ja B. Voima on piirretty sen mukaan, kuinka kaukana keskipisteet ovat toisistaan ($r$). Parissa A kummankin pallon varaus on $20\\,\\text{nC}$. Parissa B toisen pallon varaus on $20\\,\\text{nC}$. Toisen pallon varaus $q_\\text{B}$ ei ole tiedossa. Kaikilla varauksilla on sama merkki.\n\na) Lue kuvaajasta parin A voima etäisyydellä $3{,}0\\,\\text{cm}$. Lue myös, millä etäisyydellä parin B voima on yhtä suuri kuin tämä parin A voima.\n\nb) Päättele a)-kohdan lukemista Coulombin lailla $q_\\text{B}$. Vastaa nanocoulombeina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+       "figure": "fy6-10/ex-pari",
+       "kind": [
+         "graph",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/solutions.md
+index 86603d5a..ba64df87 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/solutions.md
+@@ -121,7 +121,7 @@
+ ## fy6-10-L1-06
+ **Kysytty:** mikä väite sauvan ja villan varauksista hieromisen jälkeen on oikein
+ **Periaate:** Varaus säilyy. Hierottaessa elektroneja siirtyy kappaleesta toiseen, mutta niitä ei synny eikä katoa. Neutraalien kappaleiden yhteinen varaus on alussa nolla. Sen on oltava nolla myös hieromisen jälkeen. Sauva on saanut ylimääräisiä elektroneja ja on negatiivinen. Villa on menettänyt yhtä monta elektronia ja on positiivinen.
+-**Mallivastaus:** Oikea väite on se, jonka mukaan villan varaus on positiivinen ja yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi villasta sauvaan. Väite, jonka mukaan villa jäisi neutraaliksi, on väärä. Sauvan saamat elektronit eivät synny tyhjästä. Väite lämpönä katoavasta varauksesta on väärä.
++**Mallivastaus:** Oikea väite on se, jonka mukaan villan varaus on positiivinen ja suuruudeltaan sama kuin sauvan varaus, koska elektroneja siirtyi villasta sauvaan. Väite, jonka mukaan villa jäisi neutraaliksi, on väärä. Sauvan saamat elektronit eivät synny tyhjästä. Väite lämpönä katoavasta varauksesta on väärä.
+ 
+ Varaus säilyy. Väite, jonka mukaan myös villa olisi negatiivinen, on väärä. Molemmat kappaleet eivät voi saada elektroneja, ellei niitä tule jostain.
+ 
+@@ -144,9 +144,9 @@ Varaus säilyy. Väite, jonka mukaan myös villa olisi negatiivinen, on väärä
+ **Annettu:** taulukon mittaukset $F$ etäisyyksillä $r = 2{,}0$; $3{,}0$; $4{,}0$; $5{,}0$; $6{,}0$ ja $8{,}0\,\text{cm}$. Pallojen varaukset ovat yhtä suuret. $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
+ **Kysytty:** a) kuvaajan avulla osoitus, että $F \propto r^{-2}$; b) kummankin pallon varaus $q$ nanocoulombeina
+ **Periaate:** Jos Coulombin laki pätee, $F = k\,\dfrac{q^2}{r^2} = k q^2 \cdot \dfrac{1}{r^2}$. Voima on siis suoraan verrannollinen suureeseen $1 : r^2$. Silloin pisteet $(1 : r^2,\, F)$ ovat suoralla, joka kulkee origon kautta. Suoran kulmakerroin on $k q^2$.
+-**Kuvaajan lukeminen:** Suureet $1 : r^2$ ovat $2500$; $1111$; $625$; $400$; $278$ ja $156\,\text{m}^{-2}$. Pisteet $(1 : r^2,\, F)$ ovat hajonnan puitteissa origon kautta kulkevalla suoralla. Siksi $F$ on kääntäen verrannollinen etäisyyden neliöön. Suora pakotetaan kulkemaan origon kautta.
++**Kuvaajan lukeminen:** Suureet $1 : r^2$ ovat $2500$; $1111$; $625$; $400$; $278$ ja $156\,\text{m}^{-2}$. Pisteet $(1 : r^2,\, F)$ ovat lähes samalla suoralla, joka kulkee origon kautta. Pienet poikkeamat johtuvat mittaushajonnasta. Siksi $F$ on kääntäen verrannollinen etäisyyden neliöön. Suora pakotetaan kulkemaan origon kautta.
+ 
+-Kun $r \to \infty$, niin $1 : r^2 \to 0$, ja Coulombin lain mukaan myös $F \to 0$. Kulmakerroin luetaan sovitetulta suoralta kaukana origosta olevasta pisteestä, esimerkiksi $(2000\,\text{m}^{-2};\ 11{,}0\,\text{mN})$: $s = 11{,}0 \cdot 10^{-3}\,\text{N} : 2000\,\text{m}^{-2} = 5{,}5 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$. Laskimen tai taulukkolaskennan origon kautta kulkeva sovitus antaa saman, $5{,}50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$.
++Näin tehdään, koska kun $r \to \infty$, niin $1 : r^2 \to 0$, ja Coulombin lain mukaan myös $F \to 0$. Kulmakerroin luetaan sovitetulta suoralta kaukana origosta olevasta pisteestä, esimerkiksi $(2000\,\text{m}^{-2};\ 11{,}0\,\text{mN})$: $s = 11{,}0 \cdot 10^{-3}\,\text{N} : 2000\,\text{m}^{-2} = 5{,}5 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$. Laskimen tai taulukkolaskennan origon kautta kulkeva sovitus antaa saman, $5{,}50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$.
+ **Kaava:** $$\begin{aligned} F &= k q^2 \cdot \dfrac{1}{r^2} \\ s &= k q^2 \\ q &= \sqrt{\dfrac{s}{k}} \end{aligned}$$
+ **Muunnokset:** Voimat newtoneina: $F = 13{,}6\,\text{mN} = 13{,}6 \cdot 10^{-3}\,\text{N}$ jne. Etäisyydet metreinä: $r = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$ jne. Lopuksi $1\,\text{C} = 10^{9}\,\text{nC}$.
+ **Sijoitus:** $q = \sqrt{\dfrac{5{,}50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2}{8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}}} = \sqrt{6{,}12 \cdot 10^{-16}\,\text{C}^2} = 2{,}47 \cdot 10^{-8}\,\text{C} = 24{,}7\,\text{nC}$
+@@ -172,7 +172,7 @@ Kun $r \to \infty$, niin $1 : r^2 \to 0$, ja Coulombin lain mukaan myös $F \to
+ **Muunnokset:** $q_1 = 8{,}0\,\text{nC} = 8{,}0 \cdot 10^{-9}\,\text{C}$; $q_2 = 12\,\text{nC} = 12 \cdot 10^{-9}\,\text{C}$; $r = 3{,}0\,\text{cm} = 3{,}0 \cdot 0{,}01\,\text{m} = 0{,}030\,\text{m}$. Lopuksi $1\,\text{N} = 1000\,\text{mN}$.
+ **Sijoitus:** $$\begin{aligned} F &= 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2} \\ &\cdot \dfrac{8{,}0 \cdot 10^{-9}\,\text{C} \cdot 12 \cdot 10^{-9}\,\text{C}}{(0{,}030\,\text{m})^2} \\ &= 9{,}587 \cdot 10^{-4}\,\text{N} \\ &= 0{,}9587\,\text{mN} \end{aligned}$$
+ **Vastaus:** $0{,}96\,\text{mN}$, kaksi merkitsevää numeroa kuten varauksissa ja etäisyydessä. Opiskelijan virhe oli, että hän jakoi etäisyydellä $r$ eikä sen neliöllä $r^2$.
+-**Järkevyys:** Opiskelijan väärä jakaja oli $0{,}030$ ja oikea $9{,}0 \cdot 10^{-4}$. Oikea tulos on siis väärästä tuloksesta $0{,}030 : 9{,}0 \cdot 10^{-4} = 33$-kertainen: $0{,}029\,\text{mN} \cdot 33 = 0{,}96\,\text{mN}$. Arvio: $$10^{10} \cdot 10^{-16} : 10^{-3} \approx 10^{-3}\,\text{N}$$ on lähellä tulosta.
++**Järkevyys:** Opiskelijan väärä jakaja oli $0{,}030$ ja oikea $9{,}0 \cdot 10^{-4}$. Oikea tulos on siis $0{,}030 : 9{,}0 \cdot 10^{-4} = 33$ kertaa niin suuri kuin väärä tulos: $0{,}029\,\text{mN} \cdot 33 = 0{,}96\,\text{mN}$. Arvio: $$10^{10} \cdot 10^{-16} : 10^{-3} \approx 10^{-3}\,\text{N}$$ on lähellä tulosta.
+ 
+ ## fy6-10-L2-08
+ **Kysytty:** miten palloon B kohdistuvan sähköisen voiman suuruus muuttuu, kun pallon A varaus kaksinkertaistuu ja etäisyys kolminkertaistuu
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-11/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-11/exercises/exercises.json
+index 77e87bd0..611d4956 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-11/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-11/exercises/exercises.json
+@@ -198,8 +198,8 @@
+       "unit": "mN",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 0.05, "feedback": "Levyt ovat lähempänä. Mitä kentälle tapahtuu?"},
+-        {"value": 1.35, "feedback": "Kenttä on tasainen. Miten E riippuu levyjen etäisyydestä?"}
++        {"value": 0.05, "feedback": "Levyt ovat nyt lähempänä toisiaan, ja jännite pysyy samana. Mitä kentälle tapahtuu?"},
++        {"value": 1.35, "feedback": "Kenttä on homogeeninen, eikä kyse ole pistevarauksesta. Miten E riippuu levyjen etäisyydestä?"}
+       ]
+     },
+     {
+@@ -354,7 +354,7 @@
+       "unit": "V",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 600, "feedback": "Varaus kasvaa. Tarvitaanko suurempi vai pienempi jännite?"}
++        {"value": 600, "feedback": "Varaus kasvaa, mutta massa pysyy samana. Tarvitaanko leijumiseen suurempi vai pienempi jännite?"}
+       ]
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-11/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY6/fy6-11/exercises/solutions.md
+index 4f6428bd..d3e01509 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-11/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-11/exercises/solutions.md
+@@ -175,7 +175,7 @@ Myös väite, että viivat esittäisivät varauksia, on väärä: viivat lähtev
+ **Kaava:** $E = \dfrac{F}{q}$ ja $U = E \cdot d$
+ **Muunnokset:** $q = 5{,}0 \cdot 10^{-9}\,\text{C}$, $F = 102\,\mu\text{N} = 102 \cdot 10^{-6}\,\text{N}$ ja niin edelleen; $d = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$ ja niin edelleen.
+ **Sijoitus:** a) $E = F : q$ antaa etäisyyksillä $2{,}0$; $3{,}0$; $4{,}0$; $5{,}0$; $6{,}0$ ja $8{,}0\,\text{cm}$ kentät $2{,}04 \cdot 10^{4}$; $1{,}31 \cdot 10^{4}$; $1{,}02 \cdot 10^{4}$; $7{,}8 \cdot 10^{3}$; $6{,}8 \cdot 10^{3}$ ja $4{,}92 \cdot 10^{3}\,\text{N/C}$. b) Tulot $E \cdot d$ ovat samassa järjestyksessä $408\,\text{V}$, $393\,\text{V}$, $408\,\text{V}$, $390\,\text{V}$, $408\,\text{V}$ ja $394\,\text{V}$. Tulojen summa on $2401\,\text{V}$. Keskiarvo on siis $2401\,\text{V} : 6 = 400\,\text{V}$.
+-**Vastaus:** $4{,}0 \cdot 10^{2}\,\text{V}$, kaksi merkitsevää numeroa kuten testivarauksessa. c) Kenttä pienenee, kun etäisyys kasvaa. Tulo $E \cdot d$ pysyy lähes vakiona (välillä $390\,\text{V}$ – $408\,\text{V}$), eikä sillä ole selvää suuntaa. Siksi $E$ on kääntäen verrannollinen etäisyyteen, $E = U : d$. Tulo on levyjen välinen jännite.
++**Vastaus:** $4{,}0 \cdot 10^{2}\,\text{V}$, kaksi merkitsevää numeroa kuten testivarauksessa. c) Kenttä pienenee, kun etäisyys kasvaa. Tulo $E \cdot d$ pysyy lähes vakiona (välillä $390\,\text{V}$ – $408\,\text{V}$). Se ei kasva eikä pienene järjestelmällisesti, kun etäisyys kasvaa. Siksi $E$ on kääntäen verrannollinen etäisyyteen, $E = U : d$. Tulo on levyjen välinen jännite.
+ **Järkevyys:** Etäisyys kasvaa nelinkertaiseksi ($2{,}0\,\text{cm} \to 8{,}0\,\text{cm}$). Kenttä pienenee noin neljäsosaan: $$\begin{aligned} &2{,}04 \cdot 10^{4}\,\text{N/C} \\ &: 4{,}92 \cdot 10^{3}\,\text{N/C} \\ &= 4{,}1 \end{aligned}$$. Tulojen suurin poikkeama keskiarvosta on $400\,\text{V} - 390\,\text{V} = 10\,\text{V}$ eli noin $2{,}5\,\%$. Se sopii mittaustarkkuuteen.
+ 
+ ## fy6-11-L2-06
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-11/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-11/inquiry.json
+index c3234fc6..de2e06d8 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-11/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-11/inquiry.json
+@@ -516,7 +516,7 @@
+       "type": "choice",
+       "title": "2. Lue kenttäviivakuvaa",
+       "figure": "fy6-11/abc",
+-      "prompt": "Kuvan kohtiin $A$, $B$ ja $C$ tuodaan vuorotellen sama pieni positiivinen varaus. Miten varaukseen kohdistuvat sähköiset voimat ovat keskenään suuria?",
++      "prompt": "Kuvan kohtiin $A$, $B$ ja $C$ tuodaan vuorotellen sama pieni positiivinen varaus. Kuinka suuria varaukseen kohdistuvat sähköiset voimat ovat toisiinsa verrattuna?",
+       "choices": [
+         {
+           "text": "Kohdissa $A$ ja $B$ voima on yhtä suuri, ja kohdassa $C$ se on pienempi.",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-12/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-12/exercises/exercises.json
+index f0df95b4..10008aab 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-12/exercises/exercises.json
+@@ -50,7 +50,7 @@
+       "id": "fy6-12-L1-06",
+       "level": 1,
+       "core": true,
+-      "text": "Tasaisessa sähkökentässä on kaksi pientä kappaletta. Toisen varaus on $+q$ ja toisen $-q$. Kumpikin siirtyy saman matkan kentän suuntaan. Mitä niiden sähköiselle potentiaalienergialle tapahtuu?",
++      "text": "Homogeenisessa sähkökentässä on kaksi pientä kappaletta. Toisen varaus on $+q$ ja toisen $-q$. Kumpikin siirtyy saman matkan kentän suuntaan. Mitä niiden sähköiselle potentiaalienergialle tapahtuu?",
+       "kind": [
+         "concept"
+       ],
+@@ -72,8 +72,8 @@
+           "feedback": "Oikein: kenttä osoittaa suuremmasta potentiaalista pienempään, joten kentän suuntaan potentiaali $V$ pienenee. Potentiaalienergia $qV$ pienenee positiiviselle varaukselle ja kasvaa negatiiviselle, koska $q$:n etumerkki kääntää muutoksen."
+         },
+         {
+-          "text": "Kummankin varauksen potentiaalienergia pysyy samana, koska varaukset siirtyvät saman matkan samassa tasaisessa kentässä.",
+-          "feedback": "Kenttä on tasainen, mutta potentiaali ei ole sama kaikkialla. Se muuttuu tasaisesti matkan mukana, $V = Ex$. Tässä potentiaali on nolla negatiivisella levyllä, ja $x$ on etäisyys siitä. Kun varaus siirtyy kentän suuntaan, potentiaali sen kohdalla muuttuu. Silloin myös potentiaalienergia $qV$ muuttuu."
++          "text": "Kummankin varauksen potentiaalienergia pysyy samana, koska varaukset siirtyvät saman matkan samassa homogeenisessa kentässä.",
++          "feedback": "Kenttä on homogeeninen, mutta potentiaali ei ole sama kaikkialla. Se muuttuu tasaisesti matkan mukana, $V = Ex$. Tässä potentiaali on nolla negatiivisella levyllä, ja $x$ on etäisyys siitä. Kun varaus siirtyy kentän suuntaan, potentiaali sen kohdalla muuttuu. Silloin myös potentiaalienergia $qV$ muuttuu."
+         }
+       ]
+     },
+@@ -225,7 +225,7 @@
+         },
+         {
+           "text": "Varaukseen ei vaikuta voimaa lainkaan, ennen kuin se on saavuttanut nollapotentiaalin. Siksi varaus ei lähde itsestään liikkeelle.",
+-          "feedback": "Voima riippuu kentänvoimakkuudesta. Se ei riipu siitä, missä nollakohta on. Tasaisessa kentässä varaukseen vaikuttaa joka kohdassa sama voima $qE$. Nollakohdan valinta on vain sopimus, joka ei muuta kenttää."
++          "feedback": "Voima riippuu kentänvoimakkuudesta. Se ei riipu siitä, missä nollakohta on. Homogeenisessa kentässä varaukseen vaikuttaa joka kohdassa sama voima $qE$. Nollakohdan valinta on vain sopimus, joka ei muuta kenttää."
+         },
+         {
+           "text": "Varaus liikkuu kohti suurempaa potentiaalia, jos potentiaali on positiivinen, ja kohti pienempää potentiaalia, jos potentiaali on negatiivinen.",
+@@ -361,7 +361,7 @@
+     {
+       "id": "fy6-12-L3-04",
+       "level": 3,
+-      "text": "Katodisädeputkessa elektronit lähtevät käytännössä levosta, ja niitä kiihdytetään $1{,}8\\,\\text{kV}$:n jännitteellä. Sen jälkeen ne tulevat kahden vaakasuoran poikkeutuslevyn väliin. Ne tulevat levyjen väliin keskeltä ja levyjen suuntaisesti. Levyt ovat $5{,}0\\,\\text{cm}$ pitkät, niiden väli on $1{,}5\\,\\text{cm}$ ja niiden välinen jännite on $120\\,\\text{V}$.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Poikkeutuslevyjen välillä kenttä on tasainen. Levyjen ulkopuolella kenttä jätetään huomiotta.\n\na) Laske elektronin nopeus ennen poikkeutuslevyjä.\n\nb) Laske, kuinka paljon elektroni on poikkeutunut levyjen suuntaisesta suorasta, kun se poistuu levyjen väliltä. Tarkista, osuuko se levyyn.\n\nc) Perustele laskemalla, että painovoiman voi jättää huomiotta.\n\nVastauslaatikkoon tulee kohdan b) poikkeama millimetreinä.",
++      "text": "Katodisädeputkessa elektronit lähtevät käytännössä levosta, ja niitä kiihdytetään $1{,}8\\,\\text{kV}$:n jännitteellä. Sen jälkeen ne tulevat kahden vaakasuoran poikkeutuslevyn väliin. Ne tulevat levyjen väliin keskeltä ja levyjen suuntaisesti. Levyt ovat $5{,}0\\,\\text{cm}$ pitkät, niiden väli on $1{,}5\\,\\text{cm}$ ja niiden välinen jännite on $120\\,\\text{V}$.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Poikkeutuslevyjen välillä kenttä on homogeeninen. Levyjen ulkopuolella kenttä jätetään huomiotta.\n\na) Laske elektronin nopeus ennen poikkeutuslevyjä.\n\nb) Laske, kuinka paljon elektroni on siirtynyt sivuun alkuperäiseltä suoralta radaltaan, kun se poistuu levyjen väliltä. Alkuperäinen rata on levyjen suuntainen. Tarkista, osuuko se levyyn.\n\nc) Perustele laskemalla, että painovoiman voi jättää huomiotta.\n\nVastauslaatikkoon tulee kohdan b) poikkeama millimetreinä.",
+       "kind": [
+         "model",
+         "reasoning"
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-12/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-12/inquiry.json
+index 4dcecc1e..450b84ac 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-12/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-12/inquiry.json
+@@ -105,9 +105,9 @@
+       "stage": "tutki",
+       "type": "sim",
+       "text": "Valitse hiukkanen, jännite ja levyjen väli. Päästä sitten hiukkanen irti. Seuraa voimaa, nopeutta ja energiapylväitä, kun hiukkanen kulkee levystä toiseen.",
+-      "howto": "*Päästä irti* vapauttaa hiukkasen levosta. Protoni ja alfahiukkanen lähtevät positiiviselta levyltä, elektroni negatiiviselta. *Alusta* palauttaa hiukkasen lähtölevylle. Sama tapahtuu, kun vaihdat liukusäätimen tai hiukkasen. Harmaat katkoviivat ovat tasapotentiaalipintoja, ja niiden vieressä on potentiaali. Vihreät nuolet ovat sähkökentän $\\overline{E}$ kenttäviivoja. Negatiivinen levy on nollakohta. Punainen nuoli on hiukkaseen vaikuttava voima ja sininen nuoli on hiukkasen nopeus. Harmaat pisteet näyttävät hiukkasen paikan yhtä pitkin aikavälein. Jos väli kasvaa, liike kiihtyy. Pylväät näyttävät potentiaalienergian $E_\\text{p}$ ja liike-energian $E_\\text{k}$ elektronivoltteina. Elektronin liike näytetään $40$ kertaa hitaampana kuin protonin ja alfahiukkasen liike. Vertaa todellisia aikoja lukemista. *Nopeus* muuttaa vain esityksen vauhtia.",
++      "howto": "*Päästä irti* vapauttaa hiukkasen levosta. Protoni ja alfahiukkanen lähtevät positiiviselta levyltä, elektroni negatiiviselta. *Alusta* palauttaa hiukkasen lähtölevylle. Sama tapahtuu, kun muutat liukusäätimen arvoa tai vaihdat hiukkasen. Harmaat katkoviivat ovat tasapotentiaalipintoja, ja niiden vieressä on potentiaali. Vihreät nuolet ovat sähkökentän $\\overline{E}$ kenttäviivoja. Negatiivinen levy on nollakohta. Punainen nuoli on hiukkaseen vaikuttava voima ja sininen nuoli on hiukkasen nopeus. Harmaat pisteet näyttävät hiukkasen paikan yhtä pitkin aikavälein. Jos väli kasvaa, liike kiihtyy. Pylväät näyttävät potentiaalienergian $E_\\text{p}$ ja liike-energian $E_\\text{k}$ elektronivoltteina. Elektronin liike näytetään $40$ kertaa hitaampana kuin protonin ja alfahiukkasen liike. Vertaa todellisia aikoja lukemista. *Nopeus* muuttaa vain esityksen vauhtia.",
+       "model": "Levyjen välissä kenttä on homogeeninen, ja levyjen ulkopuolella kenttä on nolla. Hiukkanen lähtee levosta, ja siihen vaikuttaa vain sähköinen voima. Painovoima jätetään pois, koska se on mallin kentissä vähintään miljardeja kertoja pienempi. Levyt ovat tyhjiössä, eikä hiukkanen säteile energiaa. Nopeudet jäävät alle $7\\,\\%$ valon nopeudesta, joten liike-energia on $\\tfrac{1}{2}mv^2$. Luvut ovat mallin laskemia arvoja, eivät mittauksia.",
+-      "calc": "Kentänvoimakkuus on $E = U : d$ ja voima $F = |q|E$, joten kiihtyvyys on vakio $a = F : m$. Ohjelma laskee liikkeen lyhyin aika-askelin vakiokiihtyvyyden kaavoilla, kunnes hiukkanen osuu toiseen levyyn. Liike-energian ohjelma laskee nopeudesta:\n\n$$E_\\text{k} = \\frac{1}{2}mv^2$$\n\nPotentiaali on $V = Ex$, kun $x$ on etäisyys negatiivisesta levystä. Potentiaalienergia on $E_\\text{p} = qV$, missä elektronille $q = -e$. Energiat muunnetaan elektronivolteiksi jakamalla luvulla $1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Ohjelma ei käytä kaavaa $E_\\text{k} = |q|U$. Kaava seuraa voimasta ja matkasta."
++      "calc": "Kentänvoimakkuus on $E = U : d$ ja voima $F = |q|E$, joten kiihtyvyys on vakio $a = F : m$. Ohjelma laskee liikkeen lyhyin aika-askelin vakiokiihtyvyyden kaavoilla, kunnes hiukkanen osuu toiseen levyyn. Liike-energian ohjelma laskee nopeudesta:\n\n$$E_\\text{k} = \\frac{1}{2}mv^2$$\n\nPotentiaali on $V = Ex$, kun $x$ on etäisyys negatiivisesta levystä. Potentiaalienergia on $E_\\text{p} = qV$, missä elektronille $q = -e$. Energiat muunnetaan elektronivolteiksi jakamalla luvulla $1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Ohjelma ei käytä kaavaa $E_\\text{k} = |q|U$. Sama tulos saadaan silti, kun liike lasketaan voiman ja matkan avulla."
+     },
+     {
+       "id": "koe-1",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-12/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-12/lesson.md
+index 96694ea4..f073ccee 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-12/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-12/lesson.md
+@@ -52,13 +52,13 @@ Levyjen välissä potentiaali kasvaa tasaisesti negatiivisesta levystä positiiv
+   <foreignObject x="512" y="73" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$50\,\text{V}$</div></foreignObject>
+ </svg>
+ 
+-<figure class="unit-photo"><img src="pics/fy6/lightning-strikes.webp" alt="Sininen iltataivas tasaisen maan yllä. Kaukana on monta salamaa."><figcaption>Salamoita illalla. Pilven alaosassa on yleensä negatiivinen varaus. Sen potentiaali on pienempi kuin maan. Salamassa elektronit liikkuvat kohti suurempaa potentiaalia. Silloin niiden potentiaalienergia pienenee.</figcaption></figure>
++<figure class="unit-photo"><img src="pics/fy6/lightning-strikes.webp" alt="Sininen iltataivas tasaisen maan yllä. Kaukana on monta salamaa."><figcaption>Salamoita illalla. Pilven alaosassa on yleensä negatiivinen varaus. Siksi pilven alaosan potentiaali on pienempi kuin maan potentiaali. Salamassa elektronit liikkuvat kohti suurempaa potentiaalia. Silloin niiden potentiaalienergia pienenee.</figcaption></figure>
+ 
+ ### Positiivinen ja negatiivinen varaus
+ Positiivinen varaus lähtee levosta liikkeelle kentän suuntaan eli kohti pienempää potentiaalia. Sen potentiaalienergia pienenee. Elektronin varaus on negatiivinen, $q = -e$, joten siihen vaikuttava voima osoittaa kenttää vastaan. Elektroni lähtee siis kohti suurempaa potentiaalia. Silloinkin sen potentiaalienergia pienenee, koska negatiivisen varauksen potentiaalienergia on sitä pienempi, mitä suurempi potentiaali on. Samassa $150\,\text{V}$:n kohdassa protonin potentiaalienergia on positiivinen ja elektronin negatiivinen. **Kumpikin varaus lähtee levosta liikkeelle suuntaan, jossa sen potentiaalienergia pienenee**, kuten pallo putoaa alaspäin.
+ 
+ ### Elektronivoltti
+-Hiukkasen varauksen suuruus on alkeisvaraus $e$. Kun hiukkanen kulkee potentiaalieron $U$ läpi, kenttä tekee työn $eU$. Jos vain sähköinen voima tekee työtä, hiukkasen liike-energia kasvaa saman verran. Hiukkasten energiat ilmoitetaan siksi usein **elektronivoltteina** ($\text{eV}$). Yksi elektronivoltti on energia, jonka alkeisvarauksen suuruinen varaus saa, kun se kulkee $1\,\text{V}$:n potentiaalieron läpi. Protoni ja elektroni kulkevat levosta $200\,\text{V}$:n potentiaalieron läpi. Kumpikin saa liike-energiaa $200\,\text{eV}$, vaikka ne liikkuvat vastakkaisiin suuntiin. Kummallakin liike-energian ja potentiaalienergian summa pysyy samana koko matkan.
++Oletetaan, että hiukkasen varauksen suuruus on alkeisvaraus $e$. Kun tällainen hiukkanen kulkee potentiaalieron $U$ läpi, kenttä tekee työn $eU$. Jos vain sähköinen voima tekee työtä, hiukkasen liike-energia kasvaa saman verran. Hiukkasten energiat ilmoitetaan siksi usein **elektronivoltteina** ($\text{eV}$). Yksi elektronivoltti on energia, jonka alkeisvarauksen suuruinen varaus saa, kun se kulkee $1\,\text{V}$:n potentiaalieron läpi. Protoni ja elektroni kulkevat levosta $200\,\text{V}$:n potentiaalieron läpi. Kumpikin saa liike-energiaa $200\,\text{eV}$, vaikka ne liikkuvat vastakkaisiin suuntiin. Kummallakin liike-energian ja potentiaalienergian summa pysyy samana koko matkan.
+ 
+ ```pysahdy
+ Alkeisvarauksen suuruinen varaus lähtee levosta ja kulkee $45\,\text{V}$:n potentiaalieron läpi. Kuinka suuri liike-energia sillä on elektronivoltteina?
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-12/meta.json b/fysiikkalabra/content/fi-easy/FY6/fy6-12/meta.json
+index cbdb1b26..e4ef9d66 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-12/meta.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-12/meta.json
+@@ -22,7 +22,7 @@
+   "key_concepts": [
+     {
+       "term": "potentiaali",
+-      "explain": "Kentän kohdan ominaisuus: potentiaalienergia jaettuna varauksella. Se kertoo, kuinka paljon energiaa kohta antaa jokaista varausyksikköä kohti."
++      "explain": "Kentän kohdan ominaisuus: potentiaalienergia jaettuna varauksella. Se kertoo, kuinka paljon potentiaalienergiaa varauksella on tässä kohdassa jokaista varausyksikköä kohti."
+     },
+     {
+       "term": "potentiaaliero",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-13/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-13/inquiry.json
+index ec638e04..eda4eb77 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-13/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-13/inquiry.json
+@@ -100,7 +100,7 @@
+         },
+         {
+           "text": "Jännite häviää kokonaan, koska lasi on eriste ja katkaisee kentän.",
+-          "feedback": "Eriste heikentää kenttää mutta ei poista sitä. Mallissa jännite laskee noin $0{,}18\\,\\text{kV}$:iin. Se on $5{,}6$-kertaisesti pienempi, kuten lasin suhteellinen permittiivisyys."
++          "feedback": "Eriste heikentää kenttää mutta ei poista sitä. Mallissa jännite laskee noin $0{,}18\\,\\text{kV}$:iin. Jännite on siis $5{,}6$ kertaa pienempi kuin alussa. Luku $5{,}6$ on sama kuin lasin suhteellinen permittiivisyys."
+         }
+       ]
+     },
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md
+index 88210c2e..dce4e34d 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md
+@@ -60,7 +60,7 @@ Ladattu kondensaattori voi toimia jännitelähteenä. Jos se kytketään esimerk
+ <figure class="unit-photo"><img src="pics/fy6/film-capacitor.webp" alt="Harmaa laatikon muotoinen osa piirilevyllä. Kyljessä lukee esimerkiksi 0,1 µF ja 275 VAC."><figcaption>Kondensaattori, jonka kapasitanssi on $0{,}1\,\mu\text{F}$. Eristeenä on ohut muovikalvo. Kondensaattoria saa käyttää enintään $275\,\text{V}$:n vaihtojännitteellä.</figcaption></figure>
+ 
+ ### Kapasitanssi kertoo, kuinka paljon varausta jännite tuo
+-Kun kondensaattorin jännite kaksinkertaistuu, kenttä levyjen välissä kaksinkertaistuu. Siihen tarvitaan kaksinkertainen varaus. Varaus on siis suoraan verrannollinen jännitteeseen. Verrannollinen tarkoittaa, että kun toinen suure kaksinkertaistuu, myös toinen kaksinkertaistuu. Varauksen ja jännitteen suhde on kondensaattorin **kapasitanssi**. Se kertoo, kuinka paljon varausta kondensaattoriin tulee jännitettä kohti. Kapasitanssi riippuu vain kondensaattorin rakenteesta. Rakenne tarkoittaa levyjen pinta-alaa $A$, levyjen etäisyyttä $d$ ja eristettä. Suuremmille levyille mahtuu enemmän varausta samalla kentällä. Kun levyt ovat lähempänä toisiaan, sama jännite tuottaa voimakkaamman kentän $E = \tfrac{U}{d}$. Voimakkaampi kenttä vaatii levyille enemmän varausta. Kapasitanssi ei riipu jännitteestä eikä varauksesta.
++Kun kondensaattorin jännite kaksinkertaistuu, kenttä levyjen välissä kaksinkertaistuu. Siihen tarvitaan kaksinkertainen varaus. Varaus on siis suoraan verrannollinen jännitteeseen. Suoraan verrannollinen tarkoittaa, että kun toinen suure kaksinkertaistuu, myös toinen kaksinkertaistuu. Varauksen ja jännitteen suhde on kondensaattorin **kapasitanssi**. Se kertoo, kuinka paljon varausta kondensaattoriin tulee jännitettä kohti. Kapasitanssi riippuu vain kondensaattorin rakenteesta. Rakenne tarkoittaa levyjen pinta-alaa $A$, levyjen etäisyyttä $d$ ja eristettä. Suuremmille levyille mahtuu enemmän varausta samalla kentällä. Kun levyt ovat lähempänä toisiaan, sama jännite tuottaa voimakkaamman kentän $E = \tfrac{U}{d}$. Voimakkaampi kenttä vaatii levyille enemmän varausta. Kapasitanssi ei riipu jännitteestä eikä varauksesta.
+ 
+ ### Eriste kasvattaa kapasitanssia
+ Eristeessä varaukset eivät pääse liikkumaan vapaasti. Sähkökenttä kuitenkin siirtää molekyylien elektroneja hieman kohti positiivista levyä. Eriste **polarisoituu** eli sen pinnoille syntyy varaukset. Positiivista levyä vasten olevalle pinnalle tulee negatiivista varausta. Vastakkaiselle pinnalle tulee positiivista varausta. Nämä varaukset heikentävät levyjen kenttää. Kun levyillä on sama varaus, kenttä on eristeen sisällä heikompi kuin ilmassa. Siksi myös jännite on pienempi. Kapasitanssi on silloin suurempi.
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-14/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-14/exercises/exercises.json
+index 83c9f8bd..205e9bf8 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-14/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-14/exercises/exercises.json
+@@ -105,7 +105,7 @@
+         {
+           "text": "LEDin virta kasvaa jyrkästi jännitteen kasvaessa, joten vastus ottaa ylimääräisen jännitteen.",
+           "correct": true,
+-          "feedback": "Oikein: LEDin jännite pysyy lähes samana, vaikka virta muuttuu paljon. Siksi ylimääräinen jännite jää vastukselle. Vastus pitää virran sopivana, ja LED ei pala loppuun."
++          "feedback": "Oikein: LEDin jännite pysyy lähes samana, vaikka virta muuttuu paljon. Siksi ylimääräinen jännite jää vastukselle. Vastus pitää virran sopivana, ja LED ei rikkoudu."
+         }
+       ]
+     },
+@@ -274,7 +274,7 @@
+     {
+       "id": "fy6-14-L2-08",
+       "level": 2,
+-      "text": "Pariston jännite on $4{,}5\\,\\text{V}$. Pariston napoihin on kytketty rinnan kolme haaraa.\n\nHaara 1: punainen LED A ja etuvastus ovat sarjassa. LEDin anodi eli pluspuoli on pariston plusnavan puolella.\n\nHaara 2: punainen LED B ja etuvastus ovat sarjassa. LEDin katodi eli miinuspuoli on pariston plusnavan puolella.\n\nHaara 3: hehkulamppu C ja piidiodi ovat sarjassa. Diodin katodi eli miinuspuoli on pariston plusnavan puolella.\n\nPalavan punaisen LEDin jännite on $2{,}0\\,\\text{V}$. Lamppu C palaa, kun se kytketään yksin paristoon. Mitkä valot palavat?",
++      "text": "Pariston jännite on $4{,}5\\,\\text{V}$. Pariston napoihin on kytketty rinnan kolme haaraa.\n\nHaara 1: punainen LED A ja etuvastus ovat sarjassa. LEDin anodi on pariston plusnavan puolella.\n\nHaara 2: punainen LED B ja etuvastus ovat sarjassa. LEDin katodi on pariston plusnavan puolella.\n\nHaara 3: hehkulamppu C ja piidiodi ovat sarjassa. Diodin katodi on pariston plusnavan puolella.\n\nPalavan punaisen LEDin jännite on $2{,}0\\,\\text{V}$. Lamppu C palaa, kun se kytketään yksin paristoon. Mitkä valot palavat?",
+       "kind": [
+         "concept",
+         "reasoning"
+@@ -342,7 +342,7 @@
+       "tolerance": 0.02,
+       "mistakes": [
+         {"value": 20, "feedback": "Vastus ei saa koko jännitettä. Kuinka paljon jännitettä on lampussa, LEDissä tai diodissa?"},
+-        {"value": 56.25, "feedback": "Prosentit lasketaan alkuarvosta vai loppuarvosta?"}
++        {"value": 56.25, "feedback": "Kun jokin pienenee, mistä arvosta prosentit lasketaan: alkuarvosta vai loppuarvosta?"}
+       ]
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-14/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY6/fy6-14/exercises/solutions.md
+index 1fa93723..db5ec9c1 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-14/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-14/exercises/solutions.md
+@@ -126,7 +126,7 @@
+ 
+ ## fy6-14-L1-07
+ **Kysytty:** miksi LEDin kanssa sarjaan tarvitaan etuvastus
+-**Periaate:** LEDin jännite pysyy päästösuunnassa lähes samana, vaikka virta muuttuu paljon: ominaiskäyrä nousee jyrkästi. Jos LED kytketään suoraan pariston napoihin, ylimääräiselle jännitteelle ei ole paikkaa muualla. Silloin virta kasvaa niin suureksi, että LED palaa loppuun. Sarjaan kytketty vastus ottaa Kirchhoffin jännitelain mukaan osan jännitteestä ($U = U_R + U_\text{D}$). Ohmin lain mukaan sen jännite määrää virran: $I = U_R : R$.
++**Periaate:** LEDin jännite pysyy päästösuunnassa lähes samana, vaikka virta muuttuu paljon: ominaiskäyrä nousee jyrkästi. Jos LED kytketään suoraan pariston napoihin, ylimääräiselle jännitteelle ei ole paikkaa muualla. Silloin virta kasvaa niin suureksi, että LED rikkoutuu. Sarjaan kytketty vastus ottaa Kirchhoffin jännitelain mukaan osan jännitteestä ($U = U_R + U_\text{D}$). Ohmin lain mukaan sen jännite määrää virran: $I = U_R : R$.
+ **Mallivastaus:** Etuvastus tarvitaan, koska LEDin virta kasvaa jyrkästi, kun LEDin jännite kasvaa vähänkin. Vastus ottaa pariston ylimääräisen jännitteen itselleen ja pitää virran sopivana. Muut vaihtoehdot ovat vääriä: vastus ei lisää virtaa, ei muuta jännitteen lajia eikä estä virtaa väärään suuntaan.
+ 
+ ## fy6-14-L1-08
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
+index 561c730f..864d196d 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
+@@ -275,7 +275,7 @@
+     {
+       "id": "fy6-15-L2-08",
+       "level": 2,
+-      "text": "Kuvaajassa näkyy, kuinka suuri on keittiön pistorasiaryhmän laitteiden yhteisteho $30\\,\\text{min}$:n aikana (esimerkkiaineisto). Ryhmän sulake on $16\\,\\text{A}$ ja verkkojännite on $230\\,\\text{V}$.\n\nLue kuvaajasta ryhmän suurin yhteisteho. Kuinka suuri virta ryhmäjohdossa silloin kulkee? Vastaa virta ampeereina.",
++      "text": "Kuvaajassa näkyy, kuinka suuri on keittiön pistorasiaryhmän laitteiden yhteisteho $30\\,\\text{min}$:n aikana (esimerkkiaineisto). Ryhmän sulake on $16\\,\\text{A}$ ja verkkojännite on $230\\,\\text{V}$.\n\nLue kuvaajasta ryhmän suurin yhteisteho. Kuinka suuri virta ryhmäjohdossa silloin kulkee, ja ylittyykö sulakkeen nimellisvirta? Vastaa virta ampeereina.",
+       "figure": "fy6-15/ex-kuorma",
+       "answer": 17.3913,
+       "unit": "A",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/exercises.json
+index 3cb0bb2e..95540302 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/exercises.json
+@@ -147,7 +147,7 @@
+       "unit": "V",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 3.264, "feedback": "Virta menee ja palaa. Kuinka pitkä matka on kaapelissa?"}
++        {"value": 3.264, "feedback": "Virta menee asemalle ja palaa takaisin. Kuinka pitkän matkan virta kulkee kaapelissa yhteensä?"}
+       ]
+     },
+     {
+@@ -320,7 +320,7 @@
+       "unit": "%",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 60, "feedback": "Lämpöteho riippuu virran neliöstä. Kasvaako se yhtä paljon kuin virta?"},
++        {"value": 60, "feedback": "Lämpenemisteho riippuu virran neliöstä. Kasvaako se samassa suhteessa kuin virta?"},
+         {"value": 256, "feedback": "Tämä on uusi teho verrattuna vanhaan. Kysytään kasvua."}
+       ]
+     },
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/solutions.md
+index bb46b444..4734188f 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/solutions.md
+@@ -226,7 +226,7 @@ eli $t \approx 11\,\text{h}$. Häviöt pidentävät latausta, joten kumpikin on
+ **Kaava:** $$\begin{aligned} n &= \dfrac{s}{100\,\text{km}} \\ W_\text{akku} &= n w \\ W_\text{verkko} &= \dfrac{W_\text{akku}}{\eta} = \dfrac{n w}{\eta} \\ K_\text{s} &= a W_\text{verkko} \\ K_\text{b} &= n v b \\ \Delta K &= K_\text{b} - K_\text{s} \end{aligned}$$, missä $w = 16{,}0\,\text{kWh}$ ja $v = 6{,}50\,\textsf{l}$
+ **Muunnokset:** $a_\text{koti} = 15\,\text{snt/kWh} = 0{,}15\,\text{€/kWh}$ ja $\eta = 0{,}900$
+ **Sijoitus:** Kuukausimatkojen summa on $s = 14\,640\,\text{km}$, joten $s : 100\,\text{km} = 146{,}4$. Sähköauto: $W_\text{verkko} = 146{,}4 \cdot 16{,}0\,\text{kWh} : 0{,}900 = 2602{,}7\,\text{kWh}$ ja $$\begin{aligned} K_\text{s} &= 0{,}15\,\text{€/kWh} \cdot 2602{,}7\,\text{kWh} \\ &= 390{,}4\,\text{€} \end{aligned}$$. Bensiiniauto: $K_\text{b} = 146{,}4 \cdot 6{,}50\,\textsf{l} \cdot 1{,}85\,\text{€/}\textsf{l} = 1760{,}5\,\text{€}$. Erotus on $\Delta K = 1760{,}5\,\text{€} - 390{,}4\,\text{€} = 1370{,}1\,\text{€}$.
+-**Vastaus:** Vastauslaatikkoon $1{,}37 \cdot 10^{3}\,\text{€}$ eli pyöristettynä kymmeneen euroon. Sähkön kustannus $390\,\text{€}$ on annettu kahdella merkitsevällä numerolla. a) Vuosittainen ajomatka on $14\,640\,\text{km}$.
++**Vastaus:** Vastauslaatikkoon $1{,}37 \cdot 10^{3}\,\text{€}$ eli pyöristettynä kymmeneen euroon. Syy on se, että sähkön kustannus $390\,\text{€}$ on kahden merkitsevän numeron tarkkuudella. a) Vuosittainen ajomatka on $14\,640\,\text{km}$.
+ 
+ b) Bensiiniauto maksaa vuodessa noin $1{,}37 \cdot 10^{3}\,\text{€}$ enemmän.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-16/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-16/lesson.md
+index 8dbe77b5..52edbd1d 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-16/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-16/lesson.md
+@@ -33,7 +33,7 @@ Kaavasta $P = 3UI$ saadaan $I = \tfrac{P}{3U}$, joten $I = \tfrac{6900\,\text{W}
+ ```
+ 
+ ### Kodin sähköjärjestelmä
+-Sähköverkosta tuleva kaapeli kulkee mittarin kautta **sähkökeskukseen**. Keskuksessa ovat ensin **pääsulakkeet**. Jokaisessa vaihejohtimessa on yksi pääsulake, esimerkiksi $3 \cdot 25\,\text{A}$. Pääsulakkeiden jälkeen virta jakautuu **ryhmiin**. Jokaisella ryhmällä on oma johto ja oma sulake tai johdonsuojakatkaisija, esimerkiksi $10\,\text{A}$ tai $16\,\text{A}$. Sulake suojaa johtoa. Se katkaisee virran, ennen kuin virta lämmittää johtoa vaarallisesti (luku *Sähköturvallisuus kotona ja työssä*). Siksi sulakkeen koko valitaan johdon poikkipinta-alan mukaan. Sulakkeen tilalle ei saa vaihtaa suurempaa.
++Sähköverkosta tuleva kaapeli kulkee mittarin kautta **sähkökeskukseen**. Keskuksessa ovat ensin **pääsulakkeet**, esimerkiksi $3 \cdot 25\,\text{A}$. Jokaisessa vaihejohtimessa on yksi pääsulake. Pääsulakkeiden jälkeen virta jakautuu **ryhmiin**. Jokaisella ryhmällä on oma johto ja oma sulake tai johdonsuojakatkaisija, esimerkiksi $10\,\text{A}$ tai $16\,\text{A}$. Sulake suojaa johtoa. Se katkaisee virran, ennen kuin virta lämmittää johtoa vaarallisesti (luku *Sähköturvallisuus kotona ja työssä*). Siksi sulakkeen koko valitaan johdon poikkipinta-alan mukaan. Sulakkeen tilalle ei saa vaihtaa suurempaa.
+ 
+ <svg data-fig="koti" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva, ei mittakaavassa: kodin sähköjärjestelmä. Vasemmalla ylhäältä tulee sähköverkosta kolmen vaihejohtimen kaapeli sähkökeskukseen. Keskuksessa ovat ensin pääsulakkeet, kolme kappaletta, 25 ampeeria kukin, ja niiden alla kiskot, joista lähtee kolme ryhmää. Ylin ryhmä on kolmivaiheinen, sen johdonsuojakatkaisija on 16 ampeeria ja se syöttää sähkökiuasta. Keskimmäinen ryhmä on yksivaiheinen, 16 ampeeria, ja se syöttää keittiön pistorasioita, joihin on kytketty vedenkeitin. Alin ryhmä on latausaseman oma kolmivaiheinen ryhmä: siinä on 16 ampeerin johdonsuojakatkaisija ja vikavirtasuoja, jonka laukaisuvirta on 30 milliampeeria. Kolmivaiheiset johdot on piirretty kolmena viivana, yksivaiheinen yhtenä." style="max-width:100%;font-size:24px">
+   <image href="pics/fy6/fy6-16-koti.webp" x="0" y="0" width="600" height="388.8" preserveAspectRatio="none"/>
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-2/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-2/exercises/exercises.json
+index a731b8d7..48176130 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-2/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-2/exercises/exercises.json
+@@ -246,7 +246,7 @@
+         "data",
+         "experiment"
+       ],
+-      "text": "Auton akun napajännite mitataan viisi kertaa peräkkäin yleismittarin alueella $20\\,\\text{V}$. Taulukon mittaukset ovat esimerkkiaineistoa. Alueen resoluutio on $0{,}01\\,\\text{V}$ ja virheraja $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Täyteen ladatun akun lepojännite on $12{,}60\\,\\text{V}$. Lepojännite on akun jännite silloin, kun akusta ei oteta virtaa.\n\na) Laske lukemien keskiarvo.\n\nb) Laske lukemien hajonnan arvio puoleksi vaihteluvälistä.\n\nc) Laske mittarin virheraja keskiarvolle.\n\nd) Onko mittaustulos sopusoinnussa täyteen ladatun akun lepojännitteen kanssa? Perustele. Kerro myös, auttaisiko lukemien toistaminen.\n\nKirjoita vastauslaatikkoon c)-kohdan virheraja voltteina.",
++      "text": "Auton akun napajännite mitataan viisi kertaa peräkkäin yleismittarin alueella $20\\,\\text{V}$. Taulukon mittaukset ovat esimerkkiaineistoa. Alueen resoluutio on $0{,}01\\,\\text{V}$ ja virheraja $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Täyteen ladatun akun lepojännite on $12{,}60\\,\\text{V}$. Lepojännite on akun jännite silloin, kun akusta ei oteta virtaa.\n\na) Laske lukemien keskiarvo.\n\nb) Laske lukemien hajonnan arvio puoleksi vaihteluvälistä.\n\nc) Laske mittarin virheraja keskiarvolle.\n\nd) Sopiiko mittaustulos yhteen täyteen ladatun akun lepojännitteen kanssa? Perustele. Kerro myös, auttaisiko lukemien toistaminen.\n\nKirjoita vastauslaatikkoon c)-kohdan virheraja voltteina.",
+       "answer": 0.08245,
+       "unit": "V",
+       "tolerance": 0.03,
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-2/figures.json b/fysiikkalabra/content/fi-easy/FY6/fy6-2/figures.json
+index 2ac6b92b..c50fbee2 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-2/figures.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-2/figures.json
+@@ -18,6 +18,6 @@
+  "Piirros digitaalisesta yleismittarista. Ylhäällä näyttö, jossa on lukema 1,37 V. Keskellä valitsin, jonka ympärillä ovat mittausalueet 2 V, 20 V, 200 mA ja 10 A; osoitin on alueella 20 V. Alhaalla kolme liitintä: COM, V mA ja 10 A. Mustan johdon paikka on COM ja punaisen V mA tai 10 A. Oikealla selitteet näyttö, valitsin ja liittimet.": "Piirros digitaalisesta yleismittarista. Ylhäällä näyttö, jossa on lukema 1,37 V. Keskellä valitsin, jonka ympärillä ovat mittausalueet 2 V, 20 V, 200 mA ja 10 A; osoitin on alueella 20 V. Alhaalla kolme liitintä: COM, V mA ja 10 A. Musta johto kuuluu liittimeen COM ja punainen liittimeen V mA tai 10 A. Oikealla selitteet näyttö, valitsin ja liittimet.",
+  "Kytkentäkaavio: paristo ja lamppu ovat samassa silmukassa, ja virtamittari A on piirretty kaavioon. Virtamittari on kytketty kahdella johdolla lampun molempien napojen väliin lampun rinnalle.": "Kytkentäkaavio. Paristo ja lamppu ovat samassa silmukassa. Kaaviossa on myös virtamittari A. Virtamittari on kytketty johdoilla lampun molempiin napoihin. Mittari on lampun rinnalla.",
+  "Kytkentäkaavio: paristo ja lamppu ovat samassa silmukassa, ja virtamittari A on piirretty kaavioon. Virtamittari on kytketty kahdella johdolla pariston molempien napojen väliin pariston rinnalle.": "Kytkentäkaavio. Paristo ja lamppu ovat samassa silmukassa. Kaaviossa on myös virtamittari A. Virtamittari on kytketty johdoilla pariston molempiin napoihin. Mittari on pariston rinnalla.",
+- "Kytkentäkaavio: paristo ja lamppu ovat samassa silmukassa, ja virtamittari A on piirretty kaavioon. Silmukan yläjohto on katkaistu ja virtamittari on johtojen välissä peräkkäin lampun kanssa.": "Kytkentäkaavio. Paristo ja lamppu ovat samassa silmukassa. Kaaviossa on myös virtamittari A. Silmukan yläjohto on katkaistu. Virtamittari on johtojen välissä lampun vieressä samassa johdossa.",
++ "Kytkentäkaavio: paristo ja lamppu ovat samassa silmukassa, ja virtamittari A on piirretty kaavioon. Silmukan yläjohto on katkaistu ja virtamittari on johtojen välissä peräkkäin lampun kanssa.": "Kytkentäkaavio. Paristo ja lamppu ovat samassa silmukassa. Kaaviossa on myös virtamittari A. Silmukan yläjohto on katkaistu. Virtamittari on johtojen välissä peräkkäin lampun kanssa.",
+  "Kytkentäkaavio: paristo ja lamppu ovat samassa silmukassa, ja virtamittari A on piirretty kaavioon. Paristo ja lamppu muodostavat suljetun silmukan, ja virtamittari on silmukan yläpuolella ilman yhtään johtoa.": "Kytkentäkaavio. Paristo ja lamppu ovat samassa silmukassa. Kaaviossa on myös virtamittari A. Paristo ja lamppu ovat suljetussa silmukassa. Virtamittari on silmukan yläpuolella. Siihen ei kulje yhtään johtoa."
+ }
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-2/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-2/inquiry.json
+index 6ab41e3e..4bed583d 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-2/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-2/inquiry.json
+@@ -113,7 +113,7 @@
+       "stage": "tutki",
+       "type": "sim",
+       "text": "Kytke mittari. Valitse valitsimen asento. Seuraa näytön lukemaa ja lamppua.",
+-      "howto": "Vedä punainen ja musta mittapää piiriin. Voit valita paikan myös kohdasta *Mittarin kytkentä*. Ne voivat olla sarjassa jommassakummassa yläjohdon aukossa. Ne voivat olla myös lampun, vastuksen tai pariston rinnalla. *Valitsin* valitsee suureen ja mittausalueen, kuten oikean yleismittarin kiertokytkin. Virta-alueella $10\\,\\text{A}$ punainen johto siirtyy omaan liittimeensä. *Paristoja* muuttaa paristojen määrää. Näyttö näyttää lukeman alueen resoluutiolla. Jos arvo on yli alueen, näytössä on OL. Violetit nuolet näyttävät virran suunnan pariston plusnavasta miinusnapaan, kun piirissä kulkee virtaa. Jos mittapäät ovat väärin päin, lukemassa on miinusmerkki.",
++      "howto": "Vedä punainen ja musta mittapää piiriin. Voit valita paikan myös kohdasta *Mittarin kytkentä*. Voit valita kytkennän sarjaan jompaankumpaan yläjohdon aukkoon. Voit valita myös kytkennän lampun, vastuksen tai pariston rinnalle. *Valitsin* valitsee suureen ja mittausalueen, kuten oikean yleismittarin kiertokytkin. Virta-alueella $10\\,\\text{A}$ punainen johto siirtyy omaan liittimeensä. *Paristoja* muuttaa paristojen määrää. Näyttö näyttää lukeman alueen resoluutiolla. Jos arvo on yli alueen, näytössä on OL. Violetit nuolet näyttävät virran suunnan pariston plusnavasta miinusnapaan, kun piirissä kulkee virtaa. Jos mittapäät ovat väärin päin, lukemassa on miinusmerkki.",
+       "model": "Paristot ovat ihanteellisia: kunkin jännite on $1{,}5\\,\\text{V}$ virrasta riippumatta. Lampun resistanssi on mallissa vakio $15\\,\\Omega$. Oikean hehkulampun resistanssi kasvaa, kun se lämpenee. Vastuksen resistanssi on $30\\,\\Omega$. Mittarin oma resistanssi on jännitealueilla $10\\,\\text{M}\\Omega$, alueella $200\\,\\text{mA}$ se on $1{,}0\\,\\Omega$ ja alueella $10\\,\\text{A}$ se on $0{,}010\\,\\Omega$. Jos mittarin läpi kulkee suurempi virta kuin alue näyttää, sulake palaa ja mittari irtoaa piiristä. Mallissa uusi sulake on paikallaan heti, kun kytkentää tai valitsinta muutetaan. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
+       "calc": "Malli ratkaisee piirin virran ja jännitteet resistanssien avulla, kuten luvussa *Resistanssi ja Ohmin laki*. Mittari on piirissä yhtenä osana oman resistanssinsa kanssa. Siksi alueella $200\\,\\text{mA}$ virta on $97{,}8\\,\\text{mA}$ eikä $100\\,\\text{mA}$. Mittarin oma resistanssi pienentää virtaa hieman. Alueella $10\\,\\text{A}$ eroa ei näy. Näytön lukema pyöristetään alueen resoluutioon: $0{,}001\\,\\text{V}$, $0{,}01\\,\\text{V}$, $0{,}1\\,\\text{mA}$ tai $0{,}01\\,\\text{A}$. Mallissa lamppu palaa, kun sen teho on vähintään $4\\,\\text{mW}$."
+     },
+@@ -491,7 +491,7 @@
+         "Selitin, että virtamittari on sarjassa, joten koko virta kulkee sen läpi. Pieni resistanssi pitää mittarin yli jäävän jännitteen ja virran muutoksen pienenä.",
+         "Totesin, että oikea mittari muuttaa piiriä aina vähän. Se on yksi mittausepävarmuuden lähde."
+       ],
+-      "model": "Jännitemittari kytketään osan rinnalle. Sen kautta syntyy osan ohi kulkeva rinnakkainen tie. Jos mittarin resistanssi olisi pieni, osa virrasta kulkisi mittarin kautta. Osan virta ja jännite muuttuisivat. Mittari näyttäisi eri arvon kuin ilman mittaria. Suuri resistanssi, esimerkiksi $10\\,\\text{M}\\Omega$, pitää mittarin virran niin pienenä, ettei piiri käytännössä muutu. Virtamittari kytketään sarjaan, joten koko mitattava virta kulkee sen läpi. Jos sen resistanssi olisi suuri, se pienentäisi juuri sitä virtaa, jota mitataan. Lisäksi osa pariston jännitteestä jäisi mittarin yli. Pieni resistanssi pitää tämän vaikutuksen pienenä. Simulaatiossa alueen $200\\,\\text{mA}$ mittari pienensi virtaa vain noin $2\\,\\%$. Ihanteellinen mittari ei muuttaisi piiriä lainkaan. Oikea mittari muuttaa sitä aina vähän, ja se on yksi mittausepävarmuuden lähde."
++      "model": "Jännitemittari kytketään osan rinnalle. Sen kautta syntyy osan ohi kulkeva rinnakkainen tie. Jos mittarin resistanssi olisi pieni, osa virrasta kulkisi mittarin kautta. Silloin komponentin virta ja jännite muuttuisivat. Mittari näyttäisi eri arvon kuin ilman mittaria. Suuri resistanssi, esimerkiksi $10\\,\\text{M}\\Omega$, pitää mittarin virran niin pienenä, ettei piiri käytännössä muutu. Virtamittari kytketään sarjaan, joten koko mitattava virta kulkee sen läpi. Jos sen resistanssi olisi suuri, se pienentäisi juuri sitä virtaa, jota mitataan. Lisäksi osa pariston jännitteestä jäisi mittarin yli. Pieni resistanssi pitää tämän vaikutuksen pienenä. Simulaatiossa alueen $200\\,\\text{mA}$ mittari pienensi virtaa vain noin $2\\,\\%$. Ihanteellinen mittari ei muuttaisi piiriä lainkaan. Oikea mittari muuttaa sitä aina vähän, ja se on yksi mittausepävarmuuden lähde."
+     },
+     {
+       "id": "lahtolippu",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-2/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-2/lesson.md
+index f4c73ff5..d89458cb 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-2/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-2/lesson.md
+@@ -9,7 +9,7 @@
+ ## Ydinajatus
+ 
+ ### Virtamittari kytketään sarjaan
+-**Virtamittari** mittaa, kuinka suuri sähkövirta kulkee sen läpi. Siksi mitattavan virran täytyy kulkea mittarin kautta. Piiri avataan siitä kohdasta, jonka virta halutaan tietää. Mittari asetetaan aukkoon. Silloin mittari on **sarjassa** muiden osien kanssa. Sarjassa tarkoittaa, että osat ovat peräkkäin samalla johdolla. Haarattomassa piirissä virta on joka kohdassa sama. Haaraton piiri on piiri, jossa virralla on vain yksi reitti. Virta on joka kohdassa sama, koska varausta ei katoa eikä kerry minnekään. Lamppu muuttaa sähköenergiaa valoksi ja hehkulangan sisäenergiaksi. Lamppu ei kuitenkaan kuluta virtaa. Virtamittarin voi siis kytkeä mihin tahansa kohtaan haaratonta piiriä. Se näyttää aina saman lukeman.
++**Virtamittari** mittaa, kuinka suuri sähkövirta kulkee sen läpi. Siksi mitattavan virran täytyy kulkea mittarin kautta. Piiri avataan siitä kohdasta, jonka virta halutaan tietää. Mittari asetetaan aukkoon. Silloin mittari on **sarjassa** muiden osien eli komponenttien kanssa. Sarjassa tarkoittaa, että osat ovat peräkkäin samalla johdolla. Haarattomassa piirissä virta on joka kohdassa sama. Haaraton piiri on piiri, jossa virralla on vain yksi reitti. Virta on joka kohdassa sama, koska varausta ei katoa eikä kerry minnekään. Lamppu muuttaa sähköenergiaa valoksi ja hehkulangan sisäenergiaksi. Lamppu ei kuitenkaan kuluta virtaa. Virtamittarin voi siis kytkeä mihin tahansa kohtaan haaratonta piiriä. Se näyttää aina saman lukeman.
+ 
+ ### Jännitemittari kytketään rinnalle
+ Jännite on kahden pisteen välinen suure (luku *Virtapiiri, sähkövirta ja jännite*). **Jännitemittari** mittaa jännitteen niiden kahden pisteen välillä, joihin sen johdot kosketetaan. Lampun jännite mitataan koskettamalla lampun kumpaakin napaa. Piiriä ei avata. Mittari tulee lampun **rinnalle**. Rinnalla tarkoittaa, että mittari on lampun vieressä omalla reitillään. Mittarin punainen johto kosketetaan siihen napaan, joka on lähempänä pariston plusnapaa. Silloin lukema on positiivinen.
+@@ -79,7 +79,7 @@ Väärin kytketty mittari muuttaa piiriä paljon. Oletetaan, että virtamittari
+   <foreignObject x="402.5" y="313.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sarjaan}$</div></foreignObject>
+ </svg>
+ 
+-<figure class="unit-photo"><img src="pics/fy6/multimeter-breadboard.webp" alt="Punainen ja musta mittapää kytkentälevyllä. Levyllä on vastus ja punainen LED."><figcaption>Yleismittarin mittapäät kytkentälevyllä. Valitsin on jännitealueella. Kun mittapäät ovat piirin kahdessa kohdassa, mittari on kytketty rinnan. Silloin se mittaa näiden kohtien välistä jännitettä.</figcaption></figure>
++<figure class="unit-photo"><img src="pics/fy6/multimeter-breadboard.webp" alt="Punainen ja musta mittapää kytkentälevyllä. Levyllä on vastus ja punainen LED."><figcaption>Yleismittarin mittapäät kytkentälevyllä. Valitsin on jännitealueella. Kun mittapäät ovat piirin kahdessa kohdassa, mittari on kytketty näiden kohtien välisen osan rinnalle. Silloin se mittaa näiden kohtien välistä jännitettä.</figcaption></figure>
+ 
+ ```pysahdy
+ Virtamittari kytketään vahingossa lampun rinnalle. Mitä lampulle tapahtuu? Miksi?
+@@ -208,7 +208,7 @@ Kysytään virherajoja $\Delta U_{20}$ ja $\Delta U_2$.
+ **Järkevyys.** Prosenttiosa on molemmilla alueilla sama, $0{,}0075\,\text{V}$. Ero tulee kokonaan numeroiden osuudesta. Alueella $20\,\text{V}$ se on kymmenkertainen: $0{,}02\,\text{V}$ eikä $0{,}002\,\text{V}$. Pienempi alue ei voi olla epätarkempi, kun lukema mahtuu sille ja alueiden prosenttiosa on sama.
+ 
+ ## Yleinen virhekäsitys
+-Moni ajattelee, että suurin mittausalue on aina paras. Silloin mittari ei mene yli alueen eikä sulake pala. Suurimmalta alueelta kannattaa kyllä aloittaa, kun suuruusluokkaa ei tiedetä. Lopullinen lukema luetaan kuitenkin pienimmältä alueelta, jolle arvo mahtuu. Suurella alueella viimeinen numero on karkea. Pienen arvon virheraja voi olla yhtä suuri kuin itse lukema. Toinen yleinen virhe on kytkeä virtamittari osan rinnalle samalla tavalla kuin jännitemittari. Virtamittari kytketään aina sarjaan.
++Moni ajattelee, että suurin mittausalue on aina paras. Perusteluna on, että silloin mittari ei mene yli alueen eikä sulake pala. Suurimmalta alueelta kannattaa kyllä aloittaa, kun suuruusluokkaa ei tiedetä. Lopullinen lukema luetaan kuitenkin pienimmältä alueelta, jolle arvo mahtuu. Suurella alueella viimeinen numero on karkea. Pienen arvon virheraja voi olla yhtä suuri kuin itse lukema. Toinen yleinen virhe on kytkeä virtamittari osan rinnalle samalla tavalla kuin jännitemittari. Virtamittari kytketään aina sarjaan.
+ 
+ ## Tiivistelmä
+ - Virtamittari kytketään sarjaan. Piiri avataan ja mittari asetetaan aukkoon. Haarattomassa piirissä virta on joka kohdassa sama.
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-3/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-3/exercises/exercises.json
+index e1f830f0..a9639341 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-3/exercises/exercises.json
+@@ -311,7 +311,7 @@
+     {
+       "id": "fy6-3-L2-07",
+       "level": 2,
+-      "text": "Opiskelija mittasi vastuksen jännitteen ja virran (esimerkkiaineisto). Hän päätteli näin: ”Kun jännite on $0{,}0\\,\\text{V}$, virta on $0{,}00\\,\\text{A}$. Silloin resistanssi $R = U : I$ on $0\\,\\Omega$. Jännitteellä $1{,}0\\,\\text{V}$ resistanssi on jo $5{,}0\\,\\Omega$. Siksi resistanssi kasvaa jännitteen mukana.”\n\na) Selitä, mikä opiskelijan päättelyssä on virheellistä.\n\nb) Laske vastuksen resistanssi keskiarvona $R_{\\text{ka}}$. Käytä vain nollasta poikkeavia jännitteitä.\n\nVastauskenttään kirjoitetaan b-kohdan keskiarvo $R_{\\text{ka}}$ ohmeina.",
++      "text": "Opiskelija mittasi vastuksen jännitteen ja virran (esimerkkiaineisto). Hän päätteli näin: ”Kun jännite on $0{,}0\\,\\text{V}$, virta on $0{,}00\\,\\text{A}$. Silloin resistanssi $R = U : I$ on $0\\,\\Omega$. Jännitteellä $1{,}0\\,\\text{V}$ resistanssi on jo $5{,}0\\,\\Omega$. Siksi resistanssi kasvaa jännitteen mukana.”\n\na) Selitä, mikä opiskelijan päättelyssä on virheellistä.\n\nb) Laske vastuksen resistanssi keskiarvona $R_{\\text{ka}}$. Käytä vain niiden mittausten resistansseja, joissa jännite ei ole nolla.\n\nVastauskenttään kirjoitetaan b-kohdan keskiarvo $R_{\\text{ka}}$ ohmeina.",
+       "kind": [
+         "error",
+         "data"
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-3/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-3/inquiry.json
+index e9fae574..c9eb4bd8 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-3/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-3/inquiry.json
+@@ -76,7 +76,7 @@
+         },
+         {
+           "text": "Virta pysyy samana, koska lamppu kuluttaa virran joka tapauksessa.",
+-          "feedback": "Virta ei kulu lampussa. Lampun jälkeen virta on yhtä suuri kuin ennen lamppua. Suurempi jännite saa aikaan suuremman virran. Mallissa virta on $0{,}250\\,\\text{A}$ eikä $0{,}182\\,\\text{A}$. Lampussa sähköenergiaa muuttuu valoksi ja hehkulangan sisäenergiaksi. Virta ei muutu miksikään.",
++          "feedback": "Virta ei kulu lampussa. Lampun jälkeen virta on yhtä suuri kuin ennen lamppua. Suurempi jännite saa aikaan suuremman virran. Mallissa virta on $0{,}250\\,\\text{A}$ eikä $0{,}182\\,\\text{A}$. Lampussa sähköenergiaa muuttuu valoksi ja hehkulangan sisäenergiaksi. Virtaa ei muutu valoksi eikä sisäenergiaksi.",
+           "figure": "fy6-3/opt-same"
+         }
+       ]
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-3/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-3/lesson.md
+index 5f2b3146..952808dc 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-3/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-3/lesson.md
+@@ -84,7 +84,7 @@ Jännite kolminkertaistuu, joten Ohmin lain mukaan virtakin kolminkertaistuu. Re
+ ```
+ 
+ ### Ominaiskäyrä
+-Komponentin **ominaiskäyrä** on kuvaaja, joka näyttää, miten komponentin jännite ja virta riippuvat toisistaan. Virta $I$ on vaaka-akselilla ja jännite $U$ pystyakselilla. Silloin vastuksen ominaiskäyrä on suora, joka kulkee origon kautta. Vastuksen pitää noudattaa Ohmin lakia. Suoran kulmakerroin on resistanssi $R$. Hehkulampun ominaiskäyrä on kaareva. Lampun volframilanka kuumenee sitä enemmän, mitä suurempi virta sen läpi kulkee. Kuuman langan resistanssi on suurempi. Käyrän jokaisessa pisteessä resistanssi on silti suhde $U : I$. Se on origosta pisteeseen piirretyn suoran kulmakerroin. Se ei ole käyrän jyrkkyys siinä kohdassa.
++Komponentin **ominaiskäyrä** on kuvaaja, joka näyttää, miten komponentin jännite ja virta riippuvat toisistaan. Virta $I$ on vaaka-akselilla ja jännite $U$ pystyakselilla. Jos vastus noudattaa Ohmin lakia, sen ominaiskäyrä on suora, joka kulkee origon kautta. Suoran kulmakerroin on resistanssi $R$. Hehkulampun ominaiskäyrä on kaareva. Lampun volframilanka kuumenee sitä enemmän, mitä suurempi virta sen läpi kulkee. Kuuman langan resistanssi on suurempi. Käyrän jokaisessa pisteessä resistanssi on silti suhde $U : I$. Se on origosta pisteeseen piirretyn suoran kulmakerroin. Se ei ole käyrän jyrkkyys siinä kohdassa.
+ 
+ <svg data-fig="curves" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: jännite U voltteina virran I funktiona ampeereina. Vastuksen ominaiskäyrä on suora, joka kulkee origon ja pisteen (0,30 A; 3,0 V) kautta. Sen resistanssi on siis 10 ohmia joka kohdassa. Hehkulampun ominaiskäyrä on kaareva. Pienillä jännitteillä se nousee loivasti ja suurilla jyrkästi. Jännitteellä 3,0 V lampun virta on 0,25 A. Katkoviiva origosta lampun pisteeseen kuvaa lampun resistanssia U : I = 12 ohmia tällä jännitteellä. Ruudukon väli on 0,05 A ja 0,5 V." style="max-width:100%;font-size:24px">
+   <line x1="148.5" y1="306" x2="148.5" y2="56" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+@@ -201,7 +201,7 @@ Resistiivisyys on aineen ominaisuus. Se kertoo, kuinka huonosti aine johtaa säh
+ | konstantaani | $5{,}0 \cdot 10^{-7}$ |
+ | kromnikkeli | $1{,}1 \cdot 10^{-6}$ |
+ 
+-Kuparin resistiivisyys on pieni. Siksi paksut kuparijohtimet päästävät virran läpi lähes ilman jännitehäviötä. Jännitehäviö tarkoittaa, että jännitettä jää johtoon eikä se ehdi laitteelle. Leivänpaahtimen lanka on kromnikkeliä, ja sen resistiivisyys on yli 60-kertainen kupariin verrattuna. Lisäksi lanka on ohut. Siksi sen resistanssi on suuri, ja juuri lanka lämpenee.
++Kuparin resistiivisyys on pieni. Siksi paksut kuparijohtimet päästävät virran läpi lähes ilman jännitehäviötä. Jännitehäviö tarkoittaa, että osa jännitteestä jää johtoon, joten laitteelle jää vähemmän jännitettä. Leivänpaahtimen lanka on kromnikkeliä, ja sen resistiivisyys on yli 60-kertainen kupariin verrattuna. Lisäksi lanka on ohut. Siksi sen resistanssi on suuri, ja juuri lanka lämpenee.
+ 
+ ```pysahdy
+ Lanka korvataan samaa ainetta olevalla langalla. Uuden langan pituus ja poikkipinta-ala ovat kumpikin kaksinkertaiset. Miten resistanssi muuttuu?
+@@ -258,7 +258,7 @@ l &= \frac{R A}{\rho} \\
+ ## Yleinen virhekäsitys
+ Moni päättelee kaavasta $R = U : I$, että resistanssi kasvaa, kun jännite kasvaa. Ohmin lakia noudattavan vastuksen resistanssi pysyy kuitenkin melkein samana, kun lämpötila ja muut olosuhteet pysyvät samoina. Silloin virta on suoraan verrannollinen jännitteeseen. Kun jännite kaksinkertaistuu, myös virta kaksinkertaistuu. Suhde pysyy samana. Resistanssi riippuu johtimen aineesta, pituudesta, paksuudesta ja lämpötilasta. Hehkulampun resistanssi kasvaa jännitteen mukana vain siksi, että suurempi virta kuumentaa lankaa.
+ 
+-Toinen virhekäsitys on, että virta kuluu vastuksessa. Vastuksen jälkeen virta on yhtä suuri kuin ennen vastusta, koska varaus ei katoa matkalla. Vastuksessa sähköenergiaa muuttuu sisäenergiaksi. Virta ei muutu miksikään.
++Toinen virhekäsitys on, että virta kuluu vastuksessa. Vastuksen jälkeen virta on yhtä suuri kuin ennen vastusta, koska varaus ei katoa matkalla. Vastuksessa sähköenergiaa muuttuu sisäenergiaksi. Virtaa ei muutu sisäenergiaksi.
+ 
+ ## Tiivistelmä
+ - Resistanssi $R = U : I$ kertoo, kuinka paljon komponentti vastustaa sähkövirtaa. Yksikkö on ohmi, $1\,\Omega = 1\,\text{V/A}$.
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
+index 34a58a43..825b9e89 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-4/exercises/exercises.json
+@@ -17,7 +17,7 @@
+       "unit": "Ω",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 100, "feedback": "Laskit kuin vastukset olisivat sarjassa. Ovatko ne sarjassa vai rinnan?"},
++        {"value": 100, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
+         {"value": 0.04167, "feedback": "Sait luvun 1/R. Mitä sille pitää vielä tehdä?"}
+       ]
+     },
+@@ -45,7 +45,7 @@
+       "unit": "Ω",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 990, "feedback": "Laskit kuin vastukset olisivat sarjassa. Ovatko ne sarjassa vai rinnan?"},
++        {"value": 990, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
+         {"value": 0.009091, "feedback": "Sait luvun 1/R. Mitä sille pitää vielä tehdä?"}
+       ]
+     },
+@@ -118,7 +118,7 @@
+       "unit": "Ω",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 54, "feedback": "Laskit kuin vastukset olisivat sarjassa. Ovatko ne sarjassa vai rinnan?"},
++        {"value": 54, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
+         {"value": 0.01667, "feedback": "Sait luvun 1/R. Mitä sille pitää vielä tehdä?"}
+       ]
+     }
+@@ -134,8 +134,8 @@
+       "tolerance": 0.02,
+       "mistakes": [
+         {"value": 20.74, "feedback": "Laskit kuin vastukset olisivat rinnan. Jakautuuko virta haaroihin?"},
+-        {"value": 7.5, "feedback": "Laskit vain yhden vastuksen avulla. Mitä muuta piirissä on?"},
+-        {"value": 13.24, "feedback": "Laskit vain yhden vastuksen avulla. Mitä muuta piirissä on?"}
++        {"value": 7.5, "feedback": "Laskit vain yhden vastuksen virran. Mikä muu piirissä vaikuttaa paristosta lähtevään virtaan?"},
++        {"value": 13.24, "feedback": "Laskit vain yhden vastuksen virran. Mikä muu piirissä vaikuttaa paristosta lähtevään virtaan?"}
+       ]
+     },
+     {
+@@ -169,7 +169,7 @@
+       "unit": "kΩ",
+       "tolerance": 0.03,
+       "mistakes": [
+-        {"value": 5.5, "feedback": "Laskit kuin vastukset olisivat sarjassa. Ovatko ne sarjassa vai rinnan?"},
++        {"value": 5.5, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
+         {"value": 0.7576, "feedback": "Sait luvun 1/R. Mitä sille pitää vielä tehdä?"}
+       ]
+     },
+@@ -322,15 +322,15 @@
+     {
+       "id": "fy6-4-L2-09",
+       "level": 2,
+-      "text": "Kuvassa on virtapiiri. Paristo on ihanteellinen, eli sen sisäistä vastusta ei oteta huomioon. Johtimien resistanssi jätetään myös huomiotta. Kuinka suuri kokonaisvirta kulkee paristosta? Anna vastaus milliampeereina.",
++      "text": "Kuvassa on virtapiiri. Paristo on ihanteellinen, eli sen napojen välinen jännite ei riipu virrasta. Johtimien resistanssi jätetään huomiotta. Kuinka suuri kokonaisvirta kulkee paristosta? Anna vastaus milliampeereina.",
+       "figure": "fy6-4/task-parallel",
+       "answer": 500,
+       "unit": "mA",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 120, "feedback": "Laskit kuin vastukset olisivat sarjassa. Ovatko ne sarjassa vai rinnan?"},
+-        {"value": 300, "feedback": "Laskit vain yhden vastuksen avulla. Mitä muuta piirissä on?"},
+-        {"value": 200, "feedback": "Laskit vain yhden vastuksen avulla. Mitä muuta piirissä on?"}
++        {"value": 120, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
++        {"value": 300, "feedback": "Laskit vain yhden vastuksen virran. Mikä muu piirissä vaikuttaa paristosta lähtevään virtaan?"},
++        {"value": 200, "feedback": "Laskit vain yhden vastuksen virran. Mikä muu piirissä vaikuttaa paristosta lähtevään virtaan?"}
+       ]
+     }
+   ],
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-5/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-5/exercises/exercises.json
+index f7e934be..0d827a6f 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-5/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-5/exercises/exercises.json
+@@ -112,7 +112,7 @@
+       "unit": "V",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 6.6, "feedback": "Tämä on potentiaali ensimmäisen vastuksen jälkeen. Mitä tapahtuu ennen pistettä C?"},
++        {"value": 6.6, "feedback": "Tämä on potentiaali vasta ensimmäisen vastuksen jälkeen, ei vielä pisteessä C. Mitä tapahtuu ennen pistettä C?"},
+         {"value": 15, "feedback": "Kasvaako vai pieneneekö potentiaali vastuksessa virran suuntaan?"},
+         {"value": 6, "feedback": "Tämä on potentiaalin muutos. Mikä oli potentiaali alussa?"}
+       ]
+@@ -139,7 +139,7 @@
+       "unit": "V",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 4, "feedback": "Tämä on toisen vastuksen jännite. Kumman vastuksen yli potentiaali lasketaan nollakohdasta?"}
++        {"value": 4, "feedback": "Tämä on toisen vastuksen jännite. Kumpi vastus on nollakohdan ja tämän johtimen välissä?"}
+       ]
+     },
+     {
+@@ -315,8 +315,8 @@
+       "unit": "V",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": -12, "feedback": "Kulje nollakohdasta miinusnavalle. Minkä vastusten läpi kuljet?"},
+-        {"value": -4, "feedback": "Tämä on vain yhden vastuksen jännite. Mitkä vastukset ovat välissä?"}
++        {"value": -12, "feedback": "Nollakohdan ja miinusnavan välissä ei ole koko lähteen jännite. Kulje nollakohdasta miinusnavalle. Minkä vastusten läpi kuljet?"},
++        {"value": -4, "feedback": "Tämä on vain yhden vastuksen jännite. Mitkä vastukset ovat nollakohdan ja miinusnavan välissä?"}
+       ]
+     },
+     {
+@@ -331,7 +331,7 @@
+     {
+       "id": "fy6-5-L3-03", "figure": "fy6-5/task-lamps",
+       "level": 3,
+-      "text": "Kaksi samanlaista lamppua on kytketty rinnan jännitelähteeseen, jonka jännite on $12\\,\\text{V}$. Vastus $20\\,\\Omega$ on kytketty lähteen plusnavan ja lamppujen väliin.\n\nKummankin lampun resistanssi on $60\\,\\Omega$, ja sen oletetaan pysyvän vakiona. Lähteen ja johtimien resistanssit jätetään huomiotta. Lähteen miinusnapa on nollakohta.\n\nToinen lampuista kierretään irti kannastaan.\n\nKuinka paljon muuttuu vastuksen ja lamppujen välisen haarautumispisteen potentiaali? Anna vastaus etumerkkeineen. Vastaus on positiivinen, jos potentiaali kasvaa.",
++      "text": "Kaksi samanlaista lamppua on kytketty rinnan jännitelähteeseen, jonka jännite on $12\\,\\text{V}$. Vastus $20\\,\\Omega$ on kytketty lähteen plusnavan ja lamppujen väliin.\n\nKummankin lampun resistanssi on $60\\,\\Omega$, ja sen oletetaan pysyvän vakiona. Lähteen ja johtimien resistanssit jätetään huomiotta. Lähteen miinusnapa on nollakohta.\n\nToinen lampuista kierretään irti pidikkeestään eli otetaan pois.\n\nKuinka paljon muuttuu vastuksen ja lamppujen välisen haarautumispisteen potentiaali? Anna vastaus etumerkkeineen. Vastaus on positiivinen, jos potentiaali kasvaa.",
+       "answer": 1.8,
+       "unit": "V",
+       "tolerance": 0.02,
+@@ -354,7 +354,7 @@
+     {
+       "id": "fy6-5-L3-05",
+       "level": 3,
+-      "text": "Jännitejakajalla saadaan lähteen jännitettä pienempi jännite. Esimerkkipiirissä lähteen jännite on $12\\,\\text{V}$. Lähteen plusnapa on kytketty vastukseen $R_1 = 100\\,\\Omega$. Sen jälkeen virta kulkee pisteen $P$ kautta vastukseen $R_2 = 100\\,\\Omega$ ja lähteen miinusnapaan, joka on nollakohta.\n\nPisteen $P$ ja miinusnavan väliin kytketään kuorma, jonka resistanssi on $R_\\text{k}$ (rinnan vastuksen $R_2$ kanssa). Kuorma on laite, joka ottaa virtaa. Taulukossa ovat pisteen $P$ mitatut potentiaalit eri kuormilla (esimerkkiaineisto).\n\na) Perustele Kirchhoffin laeilla, miksi pisteen $P$ potentiaali on ilman kuormaa $6{,}00\\,\\text{V}$ ja miksi se pienenee kuormitettaessa.\n\nb) Laske pisteen $P$ potentiaali, kun $R_\\text{k} = 100\\,\\Omega$, ja vertaa taulukkoon.\n\nc) Mikä kuorman resistanssi $R_\\text{k}$ pitää pisteen $P$ potentiaalin arvossa $5{,}0\\,\\text{V}$?\n\nVastauslaatikkoon tulee kohdan c) tulos.",
++      "text": "Jännitejakajalla saadaan lähteen jännitettä pienempi jännite. Esimerkkipiirissä lähteen jännite on $12\\,\\text{V}$. Lähteen plusnapa on kytketty vastukseen $R_1 = 100\\,\\Omega$. Sen jälkeen virta kulkee pisteen $P$ kautta vastukseen $R_2 = 100\\,\\Omega$ ja lähteen miinusnapaan, joka on nollakohta.\n\nPisteen $P$ ja miinusnavan väliin kytketään kuorma, jonka resistanssi on $R_\\text{k}$ (rinnan vastuksen $R_2$ kanssa). Kuorma on laite, joka ottaa virtaa. Taulukossa ovat pisteen $P$ mitatut potentiaalit eri kuormilla (esimerkkiaineisto).\n\na) Perustele Kirchhoffin laeilla, miksi pisteen $P$ potentiaali on ilman kuormaa $6{,}00\\,\\text{V}$ ja miksi se pienenee, kun kuorma kytketään.\n\nb) Laske pisteen $P$ potentiaali, kun $R_\\text{k} = 100\\,\\Omega$, ja vertaa taulukkoon.\n\nc) Mikä kuorman resistanssi $R_\\text{k}$ pitää pisteen $P$ potentiaalin arvossa $5{,}0\\,\\text{V}$?\n\nVastauslaatikkoon tulee kohdan c) tulos.",
+       "kind": [
+         "data",
+         "model"
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md
+index 945070d5..cca53a47 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md
+@@ -91,7 +91,7 @@ Kirchhoffin jännitelaki silmukalle:
+ ```kaavat
+ Kirchhoffin 2. laki :: \sum \Delta V = 0
+ ```
+-missä $\Delta V$ (V) on potentiaalin muutos silmukan kussakin osassa, kun silmukka kierretään kerran. Lähteessä miinusnavalta plusnavalle $\Delta V = +U$. Vastuksessa virran suuntaan $\Delta V = -RI$ ja virtaa vastaan $\Delta V = +RI$. Johtimessa $\Delta V = 0$. Yhden silmukan piirissä on kaksi vastusta. Laki antaa silloin $U - R_1 I - R_2 I = 0$ eli $U = R_1 I + R_2 I$.
++missä $\Delta V$ (V) on potentiaalin muutos silmukan kussakin osassa, kun silmukka kierretään kerran. Lähteessä miinusnavalta plusnavalle $\Delta V = +U$. Vastuksessa virran suuntaan $\Delta V = -RI$ ja virtaa vastaan $\Delta V = +RI$. Johtimessa $\Delta V = 0$. Jos yhden silmukan piirissä on kaksi vastusta, laki antaa $U - R_1 I - R_2 I = 0$ eli $U = R_1 I + R_2 I$.
+ 
+ ```pysahdy
+ Yhden silmukan piirissä vastukset ovat $R_1 = 20\,\Omega$ ja $R_2 = 10\,\Omega$. Kuinka monta kertaa suurempi on vastuksen $R_1$ jännite kuin vastuksen $R_2$ jännite ja miksi?
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-6/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-6/exercises/exercises.json
+index 03c4a5d4..d4c64d29 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-6/exercises/exercises.json
+@@ -48,7 +48,7 @@
+       "unit": "Ω",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 10, "feedback": "Teho riippuu virran neliöstä. Laske kahdesta pisteestä. Saatko saman tuloksen?"}
++        {"value": 10, "feedback": "Teho riippuu virran neliöstä. Kokeile kahta kuvaajan pistettä. Saatko samalla laskulla saman resistanssin?"}
+       ]
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-7/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-7/exercises/exercises.json
+index 6874bfff..7d7ca883 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-7/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-7/exercises/exercises.json
+@@ -179,7 +179,7 @@
+       "unit": "kWh",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 87.6, "feedback": "Säästö on kahden lampun ero. Laskit vain yhden lampun."}
++        {"value": 87.6, "feedback": "Säästö on kahden lampun energioiden ero. Laskit vain yhden lampun energian."}
+       ]
+     },
+     {
+@@ -388,7 +388,7 @@
+         },
+         {
+           "text": "$10^{6}\\,\\text{J}$",
+-          "feedback": "Tämä tulee, kun kaksi tuntia muutetaan väärin: $2\\,\\text{h} = 120\\,\\text{min}$ ja luku sijoitetaan sekunteina. Silloin $8000\\,\\text{W} \\cdot 120\\,\\text{s} = 9{,}6\\cdot10^{5}\\,\\text{J}$. Tunnissa on $3600$ sekuntia, ei $60$."
++          "feedback": "Tämä tulee, kun kaksi tuntia muutetaan väärin minuuteiksi, $2\\,\\text{h} = 120\\,\\text{min}$, ja luku 120 sijoitetaan sekunteina. Silloin $8000\\,\\text{W} \\cdot 120\\,\\text{s} = 9{,}6\\cdot10^{5}\\,\\text{J}$. Tunnissa on $3600$ sekuntia, ei $60$."
+         },
+         {
+           "text": "$10^{8}\\,\\text{J}$",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-7/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-7/lesson.md
+index 34e1dcc1..e4dd6a1a 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-7/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-7/lesson.md
+@@ -173,7 +173,7 @@ Moni ajattelee, että suuritehoinen laite on aina sähkölaskun suurin erä. Teh
+ Toinen yleinen virhe on lukea kilowattitunti "kilowattia tunnissa". Kilowattitunti on energian yksikkö, kilowatti kertaa tunti. Se ei kerro, kuinka nopeasti mikään muuttuu. Kolmas virhe on sekoittaa yksiköitä. Tulos $2000\,\text{W} \cdot 15\,\text{min}$ ei ole $30\,000\,\text{kWh}$. Oikea tulos on $2{,}0\,\text{kW} \cdot 0{,}25\,\text{h} = 0{,}50\,\text{kWh}$.
+ 
+ ## Tiivistelmä
+-- Laite toimii samalla teholla. Sen käyttämä sähköenergia on $E = Pt = UIt$. Teho kertoo, kuinka nopeasti energiaa käytetään. Energia kertoo, kuinka paljon sitä käytetään.
++- Kun laite toimii koko ajan samalla teholla, sen käyttämä sähköenergia on $E = Pt = UIt$. Teho kertoo, kuinka nopeasti energiaa käytetään. Energia kertoo, kuinka paljon sitä käytetään.
+ - Kilowattitunti on energian yksikkö: $$\begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3{,}6\,\text{MJ} \end{aligned}$$. Kilowateilla ja tunneilla laskettu energia tulee suoraan kilowattitunteina.
+ - Lämmittävän laitteen virta $230\,\text{V}$:n verkossa on $I = P : U$. Suuritehoinen laite ottaa suuren virran.
+ - Sähkölasku on energian ja siirron hinta kertaa kulutettu energia. Siihen lisätään perusmaksut. Energia on mittarin lukemien erotus.
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-8/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-8/inquiry.json
+index d18e37cd..19afb318 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-8/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-8/inquiry.json
+@@ -1,6 +1,6 @@
+ {
+   "version": 1,
+-  "contribution": "Ideaalisella lähteellä on nyt sisäinen resistanssi. Napajännite riippuu virrasta. Lähdejännite ja sisäinen resistanssi selviävät mittauspisteiden (I, U)-suorasta. Oikosulkuvirtaa rajoittaa vain sisäinen resistanssi. Samalla mallilla selitetään myös paristojen sarjaan- ja rinnankytkentä.",
++  "contribution": "Nyt ideaalisen lähteen kanssa on sarjassa sisäinen resistanssi. Napajännite riippuu virrasta. Lähdejännite ja sisäinen resistanssi selviävät mittauspisteiden (I, U)-suorasta. Oikosulkuvirtaa rajoittaa vain sisäinen resistanssi. Samalla mallilla selitetään myös paristojen sarjaan- ja rinnankytkentä.",
+   "learn": [
+     "laskemaan pariston napajännitteen ja virran, kun lähdejännite, sisäinen resistanssi ja kuorma tunnetaan.",
+     "selvittämään lähdejännitteen ja sisäisen resistanssin mittauspisteiden $(I, U)$-kuvaajasta.",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-8/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-8/lesson.md
+index 159cd04d..0c21be4c 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-8/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-8/lesson.md
+@@ -271,7 +271,7 @@ I_\text{k} &= \frac{E}{R_\text{s}} \\
+ 
+ <!-- vaihe -->
+ 
+-**Tulos.** Sisäinen resistanssi on noin $0{,}36\,\Omega$ ja oikosulkuvirta noin $4{,}4\,\text{A}$. Tulokset annetaan kahdella merkitsevällä numerolla. Jännitteiden erotus $0{,}13\,\text{V}$ ja vastus $4{,}0\,\Omega$ ovat kahden numeron tarkkuudella.
++**Tulos.** Sisäinen resistanssi on noin $0{,}36\,\Omega$ ja oikosulkuvirta noin $4{,}4\,\text{A}$. Tulokset annetaan kahdella merkitsevällä numerolla. Syy on, että jännitteiden erotus $0{,}13\,\text{V}$ ja vastus $4{,}0\,\Omega$ ovat kahden numeron tarkkuudella.
+ 
+ <!-- vaihe -->
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-8/meta.json b/fysiikkalabra/content/fi-easy/FY6/fy6-8/meta.json
+index 38bdba02..8003ca9e 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-8/meta.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-8/meta.json
+@@ -22,7 +22,7 @@
+   "key_concepts": [
+     {
+       "term": "lähdejännite",
+-      "explain": "Pariston napojen välinen jännite silloin, kun paristosta ei oteta virtaa. Se kertoo, paljonko energiaa paristo antaa jokaiselle varaukselle."
++      "explain": "Pariston napojen välinen jännite silloin, kun paristosta ei oteta virtaa. Se kertoo, paljonko energiaa paristo antaa jokaista varausyksikköä (coulombia) kohti."
+     },
+     {
+       "term": "napajännite",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-9/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-9/exercises/exercises.json
+index 8fc73a6c..9b9b9e01 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-9/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-9/exercises/exercises.json
+@@ -16,8 +16,8 @@
+       "unit": "C",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 3000, "feedback": "Akun luku on varaus. Kuinka monta coulombia on yksi ampeeritunti?"},
+-        {"value": 3, "feedback": "Akun luku on varaus. Kuinka monta coulombia on yksi ampeeritunti?"}
++        {"value": 3000, "feedback": "Akkuun merkitty luku on varaus, mutta sen yksikkö ei ole coulombi. Kuinka monta coulombia on yksi ampeeritunti?"},
++        {"value": 3, "feedback": "Akkuun merkitty luku on varaus, mutta sen yksikkö ei ole coulombi. Kuinka monta coulombia on yksi ampeeritunti?"}
+       ]
+     },
+     {
+@@ -370,7 +370,7 @@
+         "data",
+         "reasoning"
+       ],
+-      "text": "Litiumkennoa purettiin kahdella vakiovirralla, kunnes napajännite laski rajaan $3{,}00\\,\\text{V}$. Ennen kumpaakin purkausta kenno ladattiin täyteen samasta tyhjästä tilasta. Lataaminen vei kummallakin kerralla laturilta energiaa $11{,}0\\,\\text{Wh}$.\n\nTaulukossa ovat purkausvirta, purkauksen kesto ja napajännitteen keskiarvo purkauksen aikana (esimerkkiaineisto).\n\na) Laske kummallakin virralla kennosta saatu varaus ja energia. Energia on keskijännite kertaa varaus.\n\nb) Laske lataus–purku-hyötysuhde, kun purkausvirta on $2{,}0\\,\\text{A}$.\n\nc) Arvioi kennon sisäinen resistanssi. Napajännite on $U = E - R_\\text{s} I$, ja lähdejännite $E$ on molemmilla virroilla sama. Selitä sen avulla, miksi suuremmalla virralla saatu kapasiteetti on pienempi ja miksi pieni sisäinen resistanssi on tärkeä pikalatauksessa.\n\nVastauskenttään tulee b-kohdan tulos.",
++      "text": "Litiumkennoa purettiin kahdella vakiovirralla, kunnes napajännite laski rajaan $3{,}00\\,\\text{V}$. Ennen kumpaakin purkausta kenno ladattiin täyteen samasta tyhjästä tilasta. Lataaminen vei kummallakin kerralla laturilta energiaa $11{,}0\\,\\text{Wh}$.\n\nTaulukossa ovat purkausvirta, purkauksen kesto ja napajännitteen keskiarvo purkauksen aikana (esimerkkiaineisto).\n\na) Laske kummallakin virralla kennosta saatu varaus ja energia. Energia on keskijännite kertaa varaus.\n\nb) Laske lataus–purku-hyötysuhde, kun purkausvirta on $2{,}0\\,\\text{A}$.\n\nc) Arvioi kennon sisäinen resistanssi. Napajännite on $U = E - R_\\text{s} I$, ja lähdejännite $E$ on molemmilla virroilla sama. Selitä sisäisen resistanssin avulla, miksi suuremmalla virralla saatu kapasiteetti on pienempi ja miksi pieni sisäinen resistanssi on tärkeä pikalatauksessa.\n\nVastauskenttään tulee b-kohdan tulos.",
+       "answer": 77.45,
+       "unit": "%",
+       "tolerance": 0.02,
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-9/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-9/inquiry.json
+index 198b6987..5a31addc 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-9/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-9/inquiry.json
+@@ -1,6 +1,6 @@
+ {
+   "version": 1,
+-  "contribution": "Akku latauspiirissä. Kapasiteetti kertoo varauksen (Ah) ja energian (Wh). Latausvirran saa jännitelaista, kun tietää akun lähdejännitteen ja sisäisen resistanssin. Akussa virta kääntyy toisin päin, ja latauksessa osa energiasta hukkuu. Malli selittää, miksi lataus hidastuu loppua kohti, kun laturin jännite pysyy samana.",
++  "contribution": "Akku latauspiirissä. Akun kapasiteetin voi ilmoittaa varauksena (Ah) tai energiana (Wh). Latausvirran saa jännitelaista, kun tietää akun lähdejännitteen ja sisäisen resistanssin. Akussa virta kääntyy toisin päin, ja latauksessa osa energiasta hukkuu. Malli selittää, miksi lataus hidastuu loppua kohti, kun laturin jännite pysyy samana.",
+   "learn": [
+     "laskemaan akun varauksen ja energian akun kapasiteetista sekä vertailemaan akkuja wattitunneilla.",
+     "laskemaan latausvirran ja akun napajännitteen latauspiirin jännitelain avulla.",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/koe/tasks.json b/fysiikkalabra/content/fi-easy/FY6/koe/tasks.json
+index fb07993e..f5c195f2 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/koe/tasks.json
++++ b/fysiikkalabra/content/fi-easy/FY6/koe/tasks.json
+@@ -124,7 +124,7 @@
+           "id": "g",
+           "kind": "choice",
+           "points": 2,
+-          "text": "Pienen pallon A varaus on $+3q$ ja pienen pallon B varaus on $+q$. Pallot ovat etäisyydellä $r$ toisistaan. Pallon B pallon A:han kohdistaman sähköisen voiman suuruus on $F_\\text{A}$. Pallon A pallon B:hen kohdistaman voiman suuruus on $F_\\text{B}$. Pallojen etäisyys kaksinkertaistetaan. Mikä väite on oikein?",
++          "text": "Pienen pallon A varaus on $+3q$ ja pienen pallon B varaus on $+q$. Pallot ovat etäisyydellä $r$ toisistaan. Pallo B kohdistaa palloon A sähköisen voiman, jonka suuruus on $F_\\text{A}$. Pallo A kohdistaa palloon B voiman, jonka suuruus on $F_\\text{B}$. Pallojen etäisyys kaksinkertaistetaan. Mikä väite on oikein?",
+           "options": [
+             "$F_\\text{A} = 3F_\\text{B}$, ja kumpikin voima pienenee neljäsosaan.",
+             "$F_\\text{A} = F_\\text{B}$, ja kumpikin voima puolittuu.",
+@@ -413,7 +413,7 @@
+           "id": "b",
+           "kind": "calc",
+           "points": 4,
+-          "text": "Opiskelija tarkistaa virran mittaamalla $220\\,\\Omega$:n etuvastuksen jännitteen yleismittarilla. Lukema on $2{,}98\\,\\text{V}$ alueella $20\\,\\text{V}$.\n\nMittarin resoluutio eli pienin lukema, jonka mittari erottaa, on $0{,}01\\,\\text{V}$. Mittarin virheraja eli suurin virhe, jonka valmistaja lupaa, on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Vastuksen resistanssin toleranssi eli sallittu poikkeama nimellisarvosta on $\\pm 5\\,\\%$.\n\nKäytä epävarmuuksina mittarin virherajaa ja vastuksen toleranssia. Määritä LEDin virta ja sen epävarmuus. Kumpi epävarmuus vaikuttaa tulokseen enemmän?",
++          "text": "Opiskelija tarkistaa virran mittaamalla $220\\,\\Omega$:n etuvastuksen jännitteen yleismittarilla. Lukema on $2{,}98\\,\\text{V}$ alueella $20\\,\\text{V}$.\n\nMittarin resoluutio eli pienin näyttöaskel on $0{,}01\\,\\text{V}$. Mittarin virheraja eli suurin virhe, jonka valmistaja lupaa, on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Vastuksen resistanssin toleranssi eli sallittu poikkeama nimellisarvosta on $\\pm 5\\,\\%$.\n\nKäytä epävarmuuksina mittarin virherajaa ja vastuksen toleranssia. Määritä LEDin virta ja sen epävarmuus. Kumpi epävarmuus vaikuttaa tulokseen enemmän?",
+           "answer": [
+             {
+               "name": "I",
+@@ -892,7 +892,7 @@
+       "source": "example",
+       "source_note": "Mittaustulokset on keksitty esimerkiksi tällaisesta mittauksesta. Ne eivät ole oikean mittauksen tuloksia.",
+       "figure": "fy6-koe/fy6-k6-setup",
+-      "text": "Opiskelija tutki kahden varatun pallon välistä sähköistä voimaa. Kaksi samanlaista metallipinnoitettua palloa, joiden säde on $1{,}0\\,\\text{cm}$, varattiin samanmerkkisiksi. Pallot kosketettiin ensin samaan varattuun kappaleeseen ja sitten toisiinsa. Siksi niiden varaukset olivat yhtä suuret.\n\nAlempi pallo oli pitkän eristetangon päässä digitaalivaa'an päällä. Vaaka nollattiin eli lukema asetettiin nollaksi. Ylempi pallo oli kiinni eristetangossa. Se tuotiin suoraan alemman pallon yläpuolelle (kuva).\n\nOpiskelija mittasi pallojen keskipisteiden etäisyyden $r$ viivoittimella $\\pm 1\\,\\text{mm}$:n tarkkuudella. Hän luki vaa'an lukeman $m$. Vaa'an resoluutio eli pienin lukema, jonka vaaka erottaa, on $0{,}001\\,\\text{g}$.\n\n| $r\\ (\\text{cm})$ | $m\\ (\\text{g})$ |\n|---|---|\n| $3{,}0$ | $0{,}558$ |\n| $4{,}0$ | $0{,}339$ |\n| $5{,}0$ | $0{,}228$ |\n| $6{,}0$ | $0{,}160$ |\n| $8{,}0$ | $0{,}090$ |\n| $10{,}0$ | $0{,}057$ |\n| $12{,}0$ | $0{,}041$ |",
++      "text": "Opiskelija tutki kahden varatun pallon välistä sähköistä voimaa. Kaksi samanlaista metallipinnoitettua palloa, joiden säde on $1{,}0\\,\\text{cm}$, varattiin samanmerkkisiksi. Pallot kosketettiin ensin samaan varattuun kappaleeseen ja sitten toisiinsa. Siksi niiden varaukset olivat yhtä suuret.\n\nAlempi pallo oli pitkän eristetangon päässä digitaalivaa'an päällä. Vaaka nollattiin eli lukema asetettiin nollaksi. Ylempi pallo oli kiinni eristetangossa. Se tuotiin suoraan alemman pallon yläpuolelle (kuva).\n\nOpiskelija mittasi pallojen keskipisteiden etäisyyden $r$ viivoittimella $\\pm 1\\,\\text{mm}$:n tarkkuudella. Hän luki vaa'an lukeman $m$. Vaa'an resoluutio eli pienin näyttöaskel on $0{,}001\\,\\text{g}$.\n\n| $r\\ (\\text{cm})$ | $m\\ (\\text{g})$ |\n|---|---|\n| $3{,}0$ | $0{,}558$ |\n| $4{,}0$ | $0{,}339$ |\n| $5{,}0$ | $0{,}228$ |\n| $6{,}0$ | $0{,}160$ |\n| $8{,}0$ | $0{,}090$ |\n| $10{,}0$ | $0{,}057$ |\n| $12{,}0$ | $0{,}041$ |",
+       "parts": [
+         {
+           "id": "a",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/sovella/solutions.md b/fysiikkalabra/content/fi-easy/FY6/sovella/solutions.md
+index 3cc0d461..e606fea3 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/sovella/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/sovella/solutions.md
+@@ -116,7 +116,7 @@ Pystyakselin asteikko alkaa arvosta $3{,}6\,\text{V}$. Silloin pisteiden pieni l
+ 
+ Suora laskee liian jyrkästi, ja $R_\text{s}$ tulee liian suureksi. Lämpeneminen muuttaa myös $R_\text{s}$:ää mittauksen aikana (yleensä pienentää sitä). Sen vaikutuksen suunta on siksi epävarma. Lähdejännitteeseen vaikutus on pieni, koska pienin virta mitattiin ensin tuoreella paristolla.
+ 
+-*Ryöminnän suuruus.* Ryömintä tarkoittaa jännitteen hidasta muutosta ajan kuluessa, vaikka virta pysyy samana. Jännitteen muutosnopeus kertoo, kuinka paljon jännite muuttuu aikayksikössä. Se ei ole sama asia kuin varauksenkuljettajien ajautumisnopeus johtimessa. Ajautumisnopeus on alle millimetri sekunnissa (noin $0{,}07\,\text{mm/s}$ kuparijohtimessa, jonka poikkipinta-ala on $0{,}5\,\text{mm}^2$ ja virta $0{,}5\,\text{A}$). Ryömintä osoittaa, että malli on idealisoitu: se käsittelee $E$:tä ja $R_\text{s}$:ää vakioina, vaikka todellinen paristo purkautuu ja lämpenee mittauksen aikana. Uusi mittaus virralla $0{,}10\,\text{A}$ antoi $4{,}45\,\text{V}$ eli $0{,}03\,\text{V}$ vähemmän kuin sarjan alussa. Sarjassa oli kuusi lukemaa, kukin noin minuutin ajan. Siksi jännitteen muutosnopeus on noin $\dfrac{0{,}03\,\text{V}}{6\,\text{min}} \approx 0{,}005\,\text{V/min}$. Pahimmillaan viimeinen piste on siis noin $0{,}03\,\text{V}$ liian alhaalla. Silloin kulmakerroin on liian suuri enintään $\dfrac{0{,}03\,\text{V}}{0{,}50\,\text{A}} = 0{,}06\,\Omega$.
++*Ryöminnän suuruus.* Ryömintä tarkoittaa jännitteen hidasta muutosta ajan kuluessa, vaikka virta pysyy samana. Ryöminnän suuruutta kuvaa jännitteen muutosnopeus. Se kertoo, kuinka paljon jännite muuttuu aikayksikössä. Ryömintä ei ole sama asia kuin varauksenkuljettajien ajautumisnopeus johtimessa. Ajautumisnopeus on alle millimetri sekunnissa (noin $0{,}07\,\text{mm/s}$ kuparijohtimessa, jonka poikkipinta-ala on $0{,}5\,\text{mm}^2$ ja virta $0{,}5\,\text{A}$). Ryömintä osoittaa, että malli on idealisoitu: se käsittelee $E$:tä ja $R_\text{s}$:ää vakioina, vaikka todellinen paristo purkautuu ja lämpenee mittauksen aikana. Uusi mittaus virralla $0{,}10\,\text{A}$ antoi $4{,}45\,\text{V}$ eli $0{,}03\,\text{V}$ vähemmän kuin sarjan alussa. Sarjassa oli kuusi lukemaa, kukin noin minuutin ajan. Siksi jännitteen muutosnopeus on noin $\dfrac{0{,}03\,\text{V}}{6\,\text{min}} \approx 0{,}005\,\text{V/min}$. Pahimmillaan viimeinen piste on siis noin $0{,}03\,\text{V}$ liian alhaalla. Silloin kulmakerroin on liian suuri enintään $\dfrac{0{,}03\,\text{V}}{0{,}50\,\text{A}} = 0{,}06\,\Omega$.
+ 
+ *Epävarmuus.* Pisteet poikkeavat sovitetusta suorasta enintään $0{,}02\,\text{V}$. Oletetaan, että suoran toinen pää nousee ja toinen laskee tämän verran. Silloin kulmakerroin muuttuu $\dfrac{2 \cdot 0{,}02\,\text{V}}{0{,}50\,\text{A}} = 0{,}08\,\Omega$ eli $R_\text{s} = (1{,}20 \pm 0{,}08)\,\Omega$. Epävarmuus on pyöristetty yhteen merkitsevään numeroon.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY6/sovella/tasks.json b/fysiikkalabra/content/fi-easy/FY6/sovella/tasks.json
+index 6d9536be..31c342ee 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/sovella/tasks.json
++++ b/fysiikkalabra/content/fi-easy/FY6/sovella/tasks.json
+@@ -182,7 +182,7 @@
+             {
+               "key": "equation",
+               "points": 1,
+-              "detail": "$\\tfrac{1}{R_\\text{r}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{r}$ ja $I = \\tfrac{E}{R}$. Ratkaisee kaavat ennen lukuarvoja."
++              "detail": "$\\tfrac{1}{R_\\text{r}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{r}$ ja $I = \\tfrac{E}{R}$. Kaavat ratkaistaan ennen kuin niihin sijoitetaan lukuarvot."
+             },
+             {
+               "key": "calculation",
+@@ -236,7 +236,7 @@
+               "points": 1
+             },
+             {
+-              "text": "Kirjoitin, että pienempi virta pienentää kaapelin jännitehäviötä. Lamppu A saa suuremman jännitteen ja palaa kirkkaammin. Kaapeli lämpenee vähemmän.",
++              "text": "Kirjoitin, että pienempi virta pienentää kaapelin jännitehäviötä. Siksi lamppu A saa suuremman jännitteen ja palaa kirkkaammin. Kirjoitin myös, että kaapeli lämpenee vähemmän.",
+               "tag": "concept",
+               "points": 1
+             },

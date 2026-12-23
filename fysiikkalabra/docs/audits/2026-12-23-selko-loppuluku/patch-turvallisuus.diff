@@ -1,0 +1,189 @@
+diff --git a/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json b/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
+index 4ffbdad7..4d9cc3dd 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
++++ b/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
+@@ -1180,7 +1180,7 @@
+      "id": "e",
+      "kind": "calc",
+      "points": 5,
+-     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat peittävät kuulokkeet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua laskujesi perusteella. Arvioi, mitkä mallin oletukset rajoittavat arvion luotettavuutta.",
++     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat kokonaan peittävät kuulonsuojaimet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua laskujesi perusteella. Arvioi, mitkä mallin oletukset rajoittavat arvion luotettavuutta.",
+      "answer": {
+       "value": 9.9,
+       "unit": "%",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md
+index 88210c2e..31cc502e 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md
+@@ -84,7 +84,7 @@ Eristeen pinnoille syntyy polarisaation vuoksi varauksia. Levyä vasten on levyn
+ ### Energia on sähkökentässä
+ Varauksen siirtäminen levystä toiseen vaatii työtä. Positiivinen levy vetää elektroneja puoleensa, ja negatiivinen levy hylkii niitä. Tämä työ varastoituu levyjen väliseen sähkökenttään energiaksi. Kun kondensaattori purkautuu, se luovuttaa energian takaisin. Salamalaitteen paristot jaksavat antaa vain pientä tehoa, joten kondensaattorin lataaminen kestää sekunteja. Salamaputken läpi kondensaattori purkautuu millisekunnissa. Silloin sama energia vapautuu tuhansia kertoja suuremmalla teholla.
+ 
+-<figure class="unit-photo"><img src="pics/fy6/capacitor-bank.webp" alt="Sähköasema ylhäältä. Aidatulla alueella on telineissä kondensaattoreita ja eristimiä."><figcaption>Sähköaseman kondensaattoreita. Niissä on suuri jännite, joten eristeen pitää kestää voimakas sähkökenttä. Alue on aidattu. Ladattu kondensaattori voi olla vaarallinen, vaikka se on irrotettu verkosta.</figcaption></figure>
++<figure class="unit-photo"><img src="pics/fy6/capacitor-bank.webp" alt="Sähköasema ylhäältä. Aidatulla alueella on telineissä kondensaattoreita ja eristimiä."><figcaption>Sähköaseman kondensaattoreita. Niissä on suuri jännite, joten eristeen pitää kestää voimakas sähkökenttä. Alue on aidattu, koska ladattu kondensaattori voi olla vaarallinen, vaikka se on irrotettu verkosta.</figcaption></figure>
+ 
+ ### Läpilyöntilujuus
+ Jokainen eriste kestää vain tietyn suuruisen sähkökentän. Eristeen **läpilyöntilujuus** $E_\text{max}$ (MAFY-taulukossa läpilyöntikestävyys) on suurin kenttä, jonka eriste kestää. Kun kenttä ylittää sen, eristeen molekyyleistä irtoaa elektroneja. Eriste alkaa johtaa, ja levyjen välillä purkautuu kipinä. Kondensaattori voi silloin vaurioitua pysyvästi. Siksi jokaiseen kondensaattoriin on merkitty suurin sallittu jännite. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Salama on ilman läpilyönti suuressa mittakaavassa.
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
+index 561c730f..6eaf386b 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
+@@ -288,7 +288,7 @@
+         "data",
+         "reasoning"
+       ],
+-      "text": "Aineisto: <a href=\"https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia\" target=\"_blank\" rel=\"noopener\">Tukes – tiedote pistorasiaan kytkettävistä aurinkopaneeleista</a>\n\nOletetaan, että eräs verkkokauppa myy aurinkopaneeleja, joiden mukana on vaihtosuuntaaja. Vaihtosuuntaaja on laite, joka muuttaa paneelin tasajännitteen $230\\,\\text{V}$:n vaihtojännitteeksi. Paneeli kytketään pistotulpalla tavalliseen pistorasiaan. Paneeli syöttää sähköä pistorasian kautta kodin sähköverkkoon. Tukes eli Turvallisuus- ja kemikaalivirasto on julkaissut näistä paneeleista tiedotteen. Lue tiedote.\n\na) Millaisesta aurinkopaneelijärjestelmästä tiedote varoittaa? Mitä vaaroja tiedote nimeää? Vertaa lisäksi, mihin suuntaan energia siirtyy pistorasiassa, kun siihen on kytketty tällainen paneeli ja kun siihen on kytketty tavallinen sähkölaite.\n\nb) Erään paneelin vaihtosuuntaajan suurin teho on $800\\,\\text{W}$. Laske, kuinka suuri sähkövirta vastaa $800\\,\\text{W}$:n tehoa $230\\,\\text{V}$:n vaihtojännitteellä. Teho lasketaan kuten tasajännitteellä, $P = UI$.\n\nc) Paneeli kytketään pistorasiaryhmään, jonka sulake on $16\\,\\text{A}$. Selitä luvun fysiikan avulla, miten kaksi vaaraa, sähköisku jännitteisistä pistotulpan nastoista ja ryhmäjohdon ylikuumeneminen, voivat syntyä, kun sähköä syötetään rakennuksen sähköjärjestelmään tavallisen pistorasian kautta. Laske perustelusi tueksi, kuinka suuri virta ryhmäjohdon osassa voi kulkea ilman, että sulakkeen nimellisvirta ylittyy.\n\nd) Arvioi tehtävän tilanteen ja tiedotteen otsikon avulla väitettä: ”Jos sähkölaite on myynnissä suomalaisessa verkkokaupassa, sen käyttäminen on varmasti turvallista ja sallittua.”\n\nKirjoita vastauslaatikkoon kohdan b) virta ampeereina.",
++      "text": "Aineisto: <a href=\"https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia\" target=\"_blank\" rel=\"noopener\">Tukes – tiedote pistorasiaan kytkettävistä aurinkopaneeleista</a>\n\nOletetaan, että eräs verkkokauppa myy aurinkopaneeleja, joiden mukana on vaihtosuuntaaja. Vaihtosuuntaaja on laite, joka muuttaa paneelin tasajännitteen $230\\,\\text{V}$:n vaihtojännitteeksi. Paneeli kytketään pistotulpalla tavalliseen pistorasiaan. Paneeli syöttää sähköä pistorasian kautta kodin sähköverkkoon. Tukes eli Turvallisuus- ja kemikaalivirasto on julkaissut näistä paneeleista tiedotteen. Lue tiedote.\n\na) Millaisesta aurinkopaneelijärjestelmästä tiedote varoittaa? Mitä vaaroja tiedote nimeää? Vertaa lisäksi, mihin suuntaan energia siirtyy pistorasiassa, kun siihen on kytketty tällainen paneeli ja kun siihen on kytketty tavallinen sähkölaite.\n\nb) Erään paneelin vaihtosuuntaajan suurin teho on $800\\,\\text{W}$. Laske, kuinka suuri sähkövirta vastaa $800\\,\\text{W}$:n tehoa $230\\,\\text{V}$:n vaihtojännitteellä. Teho lasketaan kuten tasajännitteellä, $P = UI$.\n\nc) Paneeli kytketään pistorasiaryhmään, jonka sulake on $16\\,\\text{A}$. Sähköä syötetään rakennuksen sähköjärjestelmään tavallisen pistorasian kautta. Silloin voi syntyä kaksi vaaraa. Ensimmäinen on sähköisku pistotulpan metallipiikeistä eli nastoista, joissa on jännite. Toinen on ryhmäjohdon ylikuumeneminen. Selitä luvun fysiikan avulla, miten nämä vaarat voivat syntyä. Laske perustelusi tueksi, kuinka suuri virta ryhmäjohdon osassa voi kulkea ilman, että sulakkeen nimellisvirta ylittyy.\n\nd) Arvioi tehtävän tilanteen ja tiedotteen otsikon avulla väitettä: ”Jos sähkölaite on myynnissä suomalaisessa verkkokaupassa, sen käyttäminen on varmasti turvallista ja sallittua.”\n\nKirjoita vastauslaatikkoon kohdan b) virta ampeereina.",
+       "answer": 3.478261,
+       "unit": "A",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md
+index 27050ae5..64fed5c2 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/solutions.md
+@@ -176,7 +176,7 @@ Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$. Til
+ **Annettu:** aineistosta ([Tukesin tiedote](https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia)): tiedotteen otsikko ”Älä käytä pistorasiaan kytkettävää aurinkopaneelia”; tehtävästä teho $P = 800\,\text{W}$, jännite $U = 230\,\text{V}$, teho lasketaan kuten tasajännitteellä, sulakkeen nimellisvirta $I_\text{s} = 16\,\text{A}$ ja se, että verkkokauppa myy tällaisia paneeleja
+ **Kysytty:** a) millaisesta järjestelmästä tiedote varoittaa, mitkä vaarat se nimeää ja mihin suuntaan energia siirtyy; b) tehoa vastaava virta $I$ ampeereina; c) miten sähköisku ja ylikuumeneminen voivat syntyä ja kuinka suuri virta ryhmäjohdon osassa voi kulkea; d) arvio väitteestä
+ **Periaate:** Verkkojännite $230\,\text{V}$ on vaihtojännitettä. Teho lasketaan kaavalla $P = UI$ kuten tasajännitteellä. Ryhmän laitteet ovat rinnan, joten niiden virrat summautuvat ryhmäjohdossa. Sulake huomaa vain sen virran, joka kulkee sulakkeen itsensä läpi.
+-**Kohta a):** Tiedote koskee aurinkopaneeleja, jotka kytketään pistotulpalla tavalliseen pistorasiaan. Tiedotteen otsikko kehottaa olemaan käyttämättä tällaista paneelia. Aineisto nimeää vaarat. Fysiikan perusteella vaaroja on ainakin kaksi: sähköisku ja ylikuumeneminen eli palovaara. Tavallinen sähkölaite ottaa energiaa verkosta. Energia siirtyy sähkökeskukselta ryhmäjohtoa pitkin pistorasiaan ja siitä laitteeseen.
++**Kohta a):** Tiedote koskee aurinkopaneeleja, jotka kytketään pistotulpalla tavalliseen pistorasiaan. Tiedotteen otsikko sanoo: älä käytä tällaista paneelia. Aineisto nimeää vaarat. Fysiikan perusteella vaaroja on ainakin kaksi: sähköisku ja ylikuumeneminen eli palovaara. Tavallinen sähkölaite ottaa energiaa verkosta. Energia siirtyy sähkökeskukselta ryhmäjohtoa pitkin pistorasiaan ja siitä laitteeseen.
+ 
+ Sähkökeskus on kaappi, jossa talon sulakkeet ovat. Paneelin vaihtosuuntaaja syöttää energiaa päinvastaiseen suuntaan eli pistorasian kautta ryhmäjohtoon. Ryhmällä on silloin kaksi syöttöä: sähkökeskus ja paneeli.
+ **Kaava:** Kohta b): $P = UI$, josta $I = \dfrac{P}{U}$
+@@ -189,7 +189,7 @@ Paneelin jälkeen se kulkee kuitenkin samassa johdossa kuin keskukselta tuleva v
+ Johdin lämpenee teholla $P = RI^2$. Lämpöteho on siis $\left(\dfrac{19{,}478\,\text{A}}{16\,\text{A}}\right)^2 \approx 1{,}48$-kertainen verrattuna virtaan $16\,\text{A}$, jolle sulake on valittu. Johto voi ylikuumentua eli kuumentua liikaa, vaikka sulake ei laukea. Sähköiskun vaara: pistotulpassa on paljaat metalliset nastat.
+ 
+ Jos vaihtosuuntaaja ei lopeta syöttöä heti, kun pistotulppa irrotetaan, nastoissa voi olla jännite. Samasta syystä ryhmä voi jäädä jännitteiseksi, vaikka sen sulake on kytketty pois sähkötyön ajaksi. Ryhmän suojaus on suunniteltu tilanteeseen, jossa sähkö tulee ryhmään vain sähkökeskukselta.
+-**Kohta d):** Väite ei pidä paikkaansa. Tehtävän mukaan verkkokauppa myy tällaisia paneeleja. Tiedotteen otsikko on viranomaisen kehotus olla käyttämättä tällaista tuotetta. Se, että tuote on myynnissä, ei siis osoita, että joku ulkopuolinen on tarkastanut sen. Se ei myöskään osoita, että tuotteen käyttö on sallittua.
++**Kohta d):** Väite ei pidä paikkaansa. Tehtävän mukaan verkkokauppa myy tällaisia paneeleja. Tiedotteen otsikossa viranomainen sanoo: älä käytä tällaista tuotetta. Se, että tuote on myynnissä, ei siis osoita, että joku ulkopuolinen on tarkastanut sen. Se ei myöskään osoita, että tuotteen käyttö on sallittua.
+ 
+ Väitteessä on kaksi eri asiaa: turvallinen ja sallittu. Kumpikaan ei seuraa siitä, että tuotetta myydään. Kuluttaja voi tarkistaa, kuka tuotteesta vastaa ja onko viranomainen varoittanut siitä. CE-merkintä on valmistajan oma vakuutus siitä, että tuote täyttää vaatimukset. Se ei ole viranomaisen antama hyväksyntä.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json
+index f74f8612..3ea32b31 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json
+@@ -144,7 +144,7 @@
+       "title": "Kuiva vai märkä iho?",
+       "source": "example",
+       "source_note": "Keksitty esimerkkiaineisto: virtatien resistanssit ovat suuntaa antavia suuruusluokkia. Vaikutusrajat ovat likimääräisiä arvoja standardin IEC 60479-1 kuvaamista virran vaikutuksista.",
+-      "text": "Ihminen koskettaa rikkinäisen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Virta kulkee kädestä kehon kautta jalkoihin ja maahan. Taulukossa on koko virtatien resistanssi kolmessa tilanteessa. Ensimmäinen rivi pätee vain, jos kengät ja lattia ovat kuivat ja ehjät. Lisäksi ihminen ei saa koskea samalla mihinkään maadoitettuun, kuten hanaan.\n\n| tilanne | $R$ |\n| --- | --- |\n| kuivat kädet, kumipohjaiset kengät, kuiva lattia | $200\\,\\text{k}\\Omega$ |\n| kuivat kädet, paljaat jalat kuivalla lattialla | $20\\,\\text{k}\\Omega$ |\n| märät kädet, paljaat jalat märällä lattialla | $1{,}0\\,\\text{k}\\Omega$ |\n\nLaske jokaisessa tilanteessa kehon läpi kulkeva virta milliampeereina. Vertaa sitten virtoja suuntaa antaviin vaikutusrajoihin. Noin $0{,}5\\,\\text{mA}$:n virta tuntuu. Noin $10\\,\\text{mA}$:n virrasta ei välttämättä pääse irti. Noin $50\\,\\text{mA}$:sta alkaen sydämen kammiovärinän vaara kasvaa. Kammiovärinä tarkoittaa sitä, että sydän ei pumppaa verta kunnolla.",
++      "text": "Ihminen koskettaa rikkinäisen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Virta kulkee kädestä kehon kautta jalkoihin ja maahan. Taulukossa on koko virtatien resistanssi kolmessa tilanteessa. Ensimmäinen rivi pätee vain, jos kengät ja lattia ovat kuivat ja ehjät. Lisäksi ihminen ei saa koskea samalla mihinkään maadoitettuun, kuten hanaan.\n\n| tilanne | $R$ |\n| --- | --- |\n| kuivat kädet, kumipohjaiset kengät, kuiva lattia | $200\\,\\text{k}\\Omega$ |\n| kuivat kädet, paljaat jalat kuivalla lattialla | $20\\,\\text{k}\\Omega$ |\n| märät kädet, paljaat jalat märällä lattialla | $1{,}0\\,\\text{k}\\Omega$ |\n\nLaske jokaisessa tilanteessa kehon läpi kulkeva virta milliampeereina. Vertaa sitten virtoja suuntaa antaviin vaikutusrajoihin. Noin $0{,}5\\,\\text{mA}$:n virta tuntuu. Noin $10\\,\\text{mA}$:n virrasta ei välttämättä pääse irti. Noin $50\\,\\text{mA}$:sta alkaen sydämen kammiovärinän vaara kasvaa. Kammiovärinä tarkoittaa sitä, että sydän vain värisee eikä pumppaa verta. Se on hengenvaarallista.",
+       "question": {
+         "type": "numeric",
+         "prompt": "Kuinka suuri virta kulkee kehon läpi märissä oloissa? Vastaa milliampeereina.",
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md
+index e296a83f..87d528ca 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md
+@@ -134,7 +134,7 @@ Jos johdin putoaa maahan, virta leviää maaperään. Maan potentiaali on suurin
+ <figure class="unit-photo"><img src="pics/fy6/high-voltage-sign.webp" alt="Keltainen kolmio, jossa on musta salamanuoli."><figcaption>Tämä merkki varoittaa vaarallisesta jännitteestä. Merkki on esimerkiksi sähkökeskuksen kannessa. Kannen takana on osia, joissa on jännite. Niihin ei saa koskea.</figcaption></figure>
+ 
+ ### Turvallinen toiminta kotona ja työssä
+-Suomessa varsinaisia sähköasennustöitä saavat tehdä vain sähköalan ammattilaiset. Sähköasennus on esimerkiksi seinään asennettu pistorasia tai johto. Töitä tekevän yrityksen on oltava Turvallisuus- ja kemikaalivirasto Tukesin rekisterissä sähköurakoitsijana. Maallikko saa tehdä vain erikseen sallittuja vähäisiä sähkötöitä. Maallikko on ihminen, jolla ei ole sähköalan koulutusta. Niitäkin hän saa tehdä vain silloin, kun hän varmasti osaa tehdä työn turvallisesti ja tuntee työn ohjeet. Tällaisia töitä ovat esimerkiksi sulakkeen ja lampun vaihtaminen, lauenneen johdonsuojakatkaisijan tai vikavirtasuojan palauttaminen, yksivaiheisen jatkojohdon korjaaminen, laitteen rikkinäisen yksivaiheisen johdon ja pistotulpan vaihtaminen sekä sisustusvalaisimen liittäminen valaisinliittimellä eli sokeripalalla. Työ tehdään aina niin, että sähkö on katkaistu. Ajantasainen luettelo sallituista töistä on Tukesin verkkosivuilla. Jos et ole varma, jätä työ sähköalan ammattilaiselle.
++Suomessa varsinaisia sähköasennustöitä saavat tehdä vain sähköalan ammattilaiset. Sähköasennus on esimerkiksi seinään asennettu pistorasia tai johto. Töitä tekevän yrityksen on oltava Turvallisuus- ja kemikaalivirasto Tukesin rekisterissä sähköurakoitsijana. Maallikko saa tehdä vain erikseen sallittuja vähäisiä sähkötöitä. Maallikko on ihminen, jolla ei ole sähköalan koulutusta. Niitäkin hän saa tehdä vain silloin, kun hän varmasti osaa tehdä työn turvallisesti ja tuntee työn ohjeet. Tällaisia töitä ovat esimerkiksi sulakkeen ja lampun vaihtaminen, lauenneen johdonsuojakatkaisijan tai vikavirtasuojan palauttaminen, yksivaiheisen jatkojohdon korjaaminen, laitteen rikkinäisen yksivaiheisen liitäntäjohdon (johdon, jolla laite liitetään pistorasiaan) ja pistotulpan vaihtaminen sekä sisustusvalaisimen liittäminen valaisinliittimellä eli sokeripalalla. Työ tehdään aina niin, että sähkö on katkaistu. Ajantasainen luettelo sallituista töistä on Tukesin verkkosivuilla. Jos et ole varma, jätä työ sähköalan ammattilaiselle.
+ 
+ Työpaikoilla, kuten rakennustyömailla, jatkojohdot ja laitteet tarkastetaan. Kosteissa paikoissa käytetään vikavirtasuojaa tai suojajännitettä, ja rikkinäinen laite poistetaan käytöstä. Jos laite haisee palaneelta, kuumenee tavallista enemmän tai antaa pieniä sähköiskuja, sen pistotulppa irrotetaan ja laite viedään korjattavaksi. Jos joku jää kiinni jännitteiseen osaan, virta katkaistaan ensin, ennen kuin häneen kosketaan. Sitten soitetaan hätänumeroon $112$.
+ 
+@@ -169,7 +169,7 @@ Kengät pienentävät virtaa vain, jos ne ovat ehjät ja kuivat, lattia on kuiva
+ | $30\,\text{mA}$ | hengitys vaikeutuu |
+ | yli $50\,\text{mA}$ | kammiovärinän vaara |
+ 
+-Noin $0{,}5\,\text{mA}$ on tuntokynnys. Noin $10\,\text{mA}$:n virta kouristaa lihakset niin, ettei otteesta välttämättä pääse irti. Tämä raja on irrottamiskynnys. Yli $50\,\text{mA}$:n virta voi aiheuttaa sydämen kammiovärinän, jos se kestää noin sekunnin. Kammiovärinässä sydän ei pumppaa verta kunnolla. Lyhyempi isku vaatii suuremman virran.
++Noin $0{,}5\,\text{mA}$ on tuntokynnys. Noin $10\,\text{mA}$:n virta kouristaa lihakset niin, ettei otteesta välttämättä pääse irti. Tämä raja on irrottamiskynnys. Yli $50\,\text{mA}$:n virta voi aiheuttaa sydämen kammiovärinän, jos se kestää noin sekunnin. Kammiovärinässä sydän vain värisee eikä pumppaa verta, ja se on hengenvaarallista. Jos isku kestää lyhyemmän ajan, kammiovärinään tarvitaan suurempi virta.
+ 
+ Taulukko koskee kodin $50\,\text{Hz}$:n vaihtovirtaa. Vikavirtasuojan tavallinen laukaisuvirta $30\,\text{mA}$ on valittu niin, että suoja yleensä katkaisee virran ennen kuin se ehtii aiheuttaa kammiovärinää. Arvot ovat suuntaa antavia, ja ne perustuvat kansainvälisen standardin IEC 60479-1 kuvaamiin virran vaikutuksiin aikuiseen. Vaikutus riippuu myös virran kestosta ja reitistä sekä ihmisestä. Mitään virtaa ei voi pitää varmasti turvallisena.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-16/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-16/inquiry.json
+index cb1c42c3..2e101cb2 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-16/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-16/inquiry.json
+@@ -4,12 +4,12 @@
+   "learn": [
+     "laskemaan latausajan, verkosta otetun energian ja hinnan akun energian, latausvirran ja hyötysuhteen avulla.",
+     "vertailemaan yksivaiheista ja kolmivaiheista latausta sekä selittämään, milloin pääsulakkeiden virta ylittyy, kun laitteita on yhtä aikaa päällä.",
+-    "selittämään Joulen lain avulla, miksi latausasemalla on oma ryhmä ja vikavirtasuoja ja miksi jatkojohto ja liitos kuumenevat."
++    "selittämään Joulen lain avulla, miksi latausasemalla on oma ryhmä ja vikavirtasuoja ja miksi jatkojohto ja löystynyt liitos kuumenevat."
+   ],
+   "prior": [
+     "Akun energia on nimellisjännite kertaa kapasiteetti, $W = UQ$. Latauksen hyötysuhde on alle $100\\,\\%$ (luku *Akut ja latauspiiri*)",
+     "Laitteen virta lasketaan kaavalla $I = P : U$. Energia on teho kertaa aika, ja sen yksikkö on kilowattitunti (luku *Sähköenergia kotona*)",
+-    "Sulake suojaa johtoa ylikuumenemiselta. Vikavirtasuoja suojaa ihmistä siltä, että virta vuotaa hänen kauttaan maahan (luku *Sähköturvallisuus kotona ja työssä*)"
++    "Sulake suojaa johtoa ylikuumenemiselta. Vikavirtasuoja suojaa ihmistä: se katkaisee virran, jos virtaa vuotaa esimerkiksi ihmisen kautta maahan (luku *Sähköturvallisuus kotona ja työssä*)"
+   ],
+   "activities": [
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md
+index 945070d5..4722c213 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md
+@@ -70,7 +70,7 @@ Jännite on likimain nolla. Johtimen resistanssi on hyvin pieni, joten potentiaa
+ Kuvan piirissä on kaksi silmukkaa, jotka kulkevat lähteen kautta. Toinen kulkee vastuksen $R_2$ kautta ja toinen vastuksen $R_3$ kautta. Kummassakin lähteen $9{,}0\,\text{V}$ jakautuu kahteen osaan. Vastuksen $R_1$ jännite on $3{,}0\,\text{V}$ ja haaran jännite on $6{,}0\,\text{V}$. Molemmat haarat kytkeytyvät samojen kahden pisteen välille, joten rinnakkaisten haarojen yli on sama jännite.
+ 
+ ### Lintu johdolla
+-Linnun jalat ovat saman johtimen kahdessa kohdassa. Kohdat ovat vain muutaman senttimetrin päässä toisistaan. Lintu on rinnakkainen haara jalkojen välissä olevalle johtimen pätkälle. Pätkän resistanssi on häviävän pieni. Siksi jalkojen välinen jännite on vain millivoltteja. Ohmin lain mukaan linnun läpi kulkee silloin häviävän pieni virta. Virtalain mukaan lähes koko virta jatkaa johdinta pitkin. Linnun potentiaali maahan nähden on suuri. Vaara syntyisi vasta, jos lintu koskettaisi samalla toista johdinta tai pylvästä, joiden potentiaali on eri. Ihmiselle tilanne ei ole vertailukelpoinen. Suurjännitejohtoa ei saa lähestyä, koska valokaari voi syntyä jo ilman kosketusta.
++Linnun jalat ovat saman johtimen kahdessa kohdassa. Kohdat ovat vain muutaman senttimetrin päässä toisistaan. Lintu on rinnakkainen haara jalkojen välissä olevalle johtimen pätkälle. Pätkän resistanssi on häviävän pieni. Siksi jalkojen välinen jännite on vain millivoltteja. Ohmin lain mukaan linnun läpi kulkee silloin häviävän pieni virta. Virtalain mukaan lähes koko virta jatkaa johdinta pitkin. Linnun potentiaali maahan nähden on suuri. Vaara syntyisi vasta, jos lintu koskettaisi samalla toista johdinta tai pylvästä, joiden potentiaali on eri. Ihmisen tilannetta ei voi verrata lintuun. Suurjännitejohtoa ei saa lähestyä, koska valokaari voi syntyä jo ilman kosketusta. Valokaari tarkoittaa, että sähkö hyppää ilman läpi.
+ 
+ <figure class="unit-photo"><img src="pics/fy6/swallows-power-line.webp" alt="Kaksi pääskyä istuu johdolla. Taivas on sininen."><figcaption>Haarapääskyt johdolla. Kuvan johto on eristetty kaapeli. Linnut istuvat samalla tavalla myös paljailla johdoilla: molemmat jalat ovat saman johtimen kahdessa lähekkäisessä kohdassa.</figcaption></figure>
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-6/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY6/fy6-6/exercises/solutions.md
+index 3da8c07d..4512bf9e 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/fy6-6/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/fy6-6/exercises/solutions.md
+@@ -198,7 +198,7 @@ Vastuksen $R_1$ teho $1331\,\text{W}$ jää alle rajan $1400\,\text{W}$. Vastuks
+ **Sijoitus:** $R_\text{L} = \dfrac{(230\,\text{V})^2}{2000\,\text{W}} = 26{,}45\,\Omega$. Ohut johto: $I = \dfrac{230\,\text{V}}{26{,}45\,\Omega + 2{,}4\,\Omega} = 7{,}97\,\text{A}$ ja $P_\text{o} = 2{,}4\,\Omega \cdot (7{,}97\,\text{A})^2 = 152{,}5\,\text{W}$. Paksu johto: $I = \dfrac{230\,\text{V}}{26{,}45\,\Omega + 0{,}71\,\Omega} = 8{,}47\,\text{A}$ ja $P_\text{p} = 0{,}71\,\Omega \cdot (8{,}47\,\text{A})^2 = 50{,}9\,\text{W}$
+ **Vastaus:** $152{,}5\,\text{W}$, pyöristettynä $1{,}5 \cdot 10^{2}\,\text{W}$ eli noin $150\,\text{W}$ ohuessa johdossa ja $51\,\text{W}$ paksussa. Vastaus on annettu kahdella merkitsevällä numerolla kuten resistanssissa $2{,}4\,\Omega$. Virta on molemmilla johdoilla lähes sama, $7{,}97\,\text{A}$ ja $8{,}47\,\text{A}$. Siksi johdon teho $RI^2$ riippuu lähinnä johdon resistanssista.
+ 
+-Ohuen johdon resistanssi on noin $3{,}4$-kertainen ja teho noin kolminkertainen. Rullalla oleva ohut johto jäähtyy huonosti, joten se lämpenee. Kuormitettu johtokela kannattaa kelata auki. Johdon sallittua virtaa ei saa ylittää. Paksussa johdossa muuttuu vähemmän energiaa, joten se pysyy viileämpänä.
++Ohuen johdon resistanssi on noin $3{,}4$-kertainen ja teho noin kolminkertainen. Rullalla oleva ohut johto jäähtyy huonosti, joten se lämpenee. Kun rullalla olevaa johtoa käytetään, se kannattaa kelata kokonaan pois rullalta. Johdon sallittua virtaa ei saa ylittää. Paksussa johdossa muuttuu vähemmän energiaa, joten se pysyy viileämpänä.
+ **Järkevyys:** Ohuen johdon kanssa lämmittimen teho on $$\begin{aligned} &26{,}45\,\Omega \cdot (7{,}97\,\text{A})^2 \\ &= 1681\,\text{W} \end{aligned}$$. Yhdessä johdon kanssa teho on $$\begin{aligned} &1681\,\text{W} + 152{,}5\,\text{W} \\ &= 1834\,\text{W} \end{aligned}$$. Tämä on sama kuin lähteen teho $230\,\text{V} \cdot 7{,}97\,\text{A} = 1834\,\text{W}$. Lämmitin saa siis ohuen johdon takia noin $1681\,\text{W}$ nimellistehon $2000\,\text{W}$ sijaan.
+ 
+ ## fy6-6-L2-08
+diff --git a/fysiikkalabra/content/fi-easy/FY6/koe/tasks.json b/fysiikkalabra/content/fi-easy/FY6/koe/tasks.json
+index fb07993e..95dbe5c1 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/koe/tasks.json
++++ b/fysiikkalabra/content/fi-easy/FY6/koe/tasks.json
+@@ -1204,7 +1204,7 @@
+               "points": 1
+             },
+             {
+-              "text": "Kirjoitin, että suojajänniteraja ei tee paljaiden napojen koskettamisesta turvallista. Sähköiskun riski riippuu myös kosketusolosuhteista ja virran reitistä.",
++              "text": "Kirjoitin, että suojajänniteraja ei tee paljaiden napojen koskettamisesta turvallista, koska sähköiskun riski riippuu myös kosketusolosuhteista ja virran reitistä.",
+               "tag": "transfer",
+               "points": 1
+             }
+diff --git a/fysiikkalabra/content/fi-easy/FY6/sovella/solutions.md b/fysiikkalabra/content/fi-easy/FY6/sovella/solutions.md
+index 3cc0d461..8b8db07a 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/sovella/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY6/sovella/solutions.md
+@@ -285,7 +285,7 @@ Lamppujen jännite on $R_\text{r} I = 2{,}0\,\Omega \cdot 4{,}3\,\text{A} \appro
+ 
+ *Virta.* Lasketaan idealisoitu arvio kuvitellussa tilanteessa, jossa ihminen koskettaa kondensaattoria. Idealisoitu tarkoittaa, että malli on yksinkertaistettu. Jos kehon resistanssi on $1{,}0\,\text{k}\Omega$, virta olisi aluksi $I = \dfrac{U}{R} = \dfrac{300\,\text{V}}{1{,}0 \cdot 10^{3}\,\Omega} = 0{,}30\,\text{A}$. Se on moninkertainen verrattuna muutamaan kymmeneen milliampeeriin, jotka voivat jo olla vaarallisia. Virta pienenee, kun kondensaattori purkautuu. Alun virta riittää kuitenkin vaaralliseen sähköiskuun.
+ 
+-*Huolto kuuluu ammattilaiselle.* Turvallinen huolto vaatii, että kondensaattorin varattu energia poistetaan hallitusti. Lisäksi jännitteettömyys eli se, ettei jännitettä ole, varmistetaan luotettavasti, ennen kuin laitteen sisäosiin kosketaan. Tämä vaatii perehtymistä laitteeseen. Se vaatii myös oikeat välineet ja menettelyt eli oikeat työtavat. Siksi huoltoa ei saa yrittää ilman asianmukaista pätevyyttä.
++*Huolto kuuluu ammattilaiselle.* Turvallinen huolto vaatii, että kondensaattorin varattu energia poistetaan hallitusti. Lisäksi jännitteettömyys eli se, ettei jännitettä ole, varmistetaan luotettavasti, ennen kuin laitteen sisäosiin kosketaan. Tämä vaatii perehtymistä laitteeseen. Se vaatii myös oikeat välineet ja menettelyt eli oikeat työtavat. Siksi huoltoa ei saa yrittää, jos ei ole tarvittavaa pätevyyttä eli koulutusta ja osaamista.
+ 
+ *Johtopäätös.* Laitetta ei saa avata heti. Vaara johtuu kondensaattorin varastoimasta energiasta ja jännitteestä, ei pariston koosta. Laskettu virta on idealisoitu suuruusluokka-arvio. Se ei kuvaa todellista sähköiskua. Kehon resistanssi vaihtelee esimerkiksi ihon kosteuden mukaan, ja virta pienenee, kun kondensaattori purkautuu.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY6/sovella/tasks.json b/fysiikkalabra/content/fi-easy/FY6/sovella/tasks.json
+index 6d9536be..e62af451 100644
+--- a/fysiikkalabra/content/fi-easy/FY6/sovella/tasks.json
++++ b/fysiikkalabra/content/fi-easy/FY6/sovella/tasks.json
+@@ -551,7 +551,7 @@
+           "id": "d",
+           "kind": "word",
+           "points": 4,
+-          "text": "Salamalaitteen kondensaattori on ladattu jännitteeseen $300\\,\\text{V}$. Salamaa ei ole vielä käytetty. Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen. Perustele. Kuvitellaan tilanne, jossa ihminen koskettaa kondensaattoria. Ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Arvioi laskemalla, kuinka suuri virta kulkisi kehon läpi. Miksi laitteen turvallinen huolto kuuluu ammattilaiselle, joka on perehtynyt tehtävään? Miksi myös kondensaattorin jännitteettömyyden varmistaminen kuuluu ammattilaiselle?",
++          "text": "Salamalaitteen kondensaattori on ladattu jännitteeseen $300\\,\\text{V}$. Salamaa ei ole vielä käytetty. Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen. Perustele. Kuvitellaan tilanne, jossa ihminen koskettaa kondensaattoria. Ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Arvioi laskemalla, kuinka suuri virta kulkisi kehon läpi. Miksi laitteen turvallinen huolto kuuluu ammattilaiselle, joka tuntee tämän työn hyvin? Miksi ammattilaisen pitää myös varmistaa, että kondensaattorissa ei ole enää jännitettä?",
+           "criteria": [
+             {
+               "text": "Kirjoitin, että kondensaattori säilyttää varauksensa ja energiansa, vaikka paristo irrotetaan. Siinä on noin $15\\,\\text{J}$ energiaa, ja sen jännite on $300\\,\\text{V}$.",
+@@ -564,7 +564,7 @@
+               "points": 1
+             },
+             {
+-              "text": "Kirjoitin, että huollossa kondensaattorin energia poistetaan hallitusti. Jännitteettömyys varmistetaan. Tähän tarvitaan pätevyys ja välineet.",
++              "text": "Kirjoitin, että huollossa kondensaattorin energia poistetaan hallitusti ja että varmistetaan, ettei jännitettä ole. Kirjoitin myös, että tähän tarvitaan pätevyys eli riittävä osaaminen ja oikeat välineet.",
+               "tag": "concept",
+               "points": 1
+             },
