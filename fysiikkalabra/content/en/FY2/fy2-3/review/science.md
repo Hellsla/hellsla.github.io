@@ -5,21 +5,19 @@ CONTENT-HASH: 3c1856ae39f859db
 None.
 
 ## Polish
-None.
+- inquiry.json:473 — the criterion wants standby or a small long-running device, which the prompt does not ask for (optional self-assessment) — "I explain with an example why both power and usage time matter."
+- inquiry.json:457 — 1200 : 90 = 13.33, not 13.2; the 2 % tolerance still catches 13.3 — `13.3`.
+- inquiry.json:290 — "the numbers $E = P\\,t$": an equation is not a set of numbers — "the numbers you get from $E = P\\,t$".
 
 ## Checked
-- Checked now (B 915, B 918): the simulation again as a whole, and the git diff since the previous PASS (sim.js slider, three sim tests, English caption, "howto" in inquiry.json:80). Nothing else in the lesson changed.
-- Model unchanged and right: E = P · t · 60 s, kWh = J : 3.6 · 10⁶, slope = power; "The slope is the power" is correct. Readouts on the page: 540 kJ at 5 min (1800 W), 540 kJ at 900 min (10 W), 1 kWh at 30 min (2000 W).
-- Built Finnish page, emulated touch (Chromium) at 360 and 390 px and mouse at 1280 px: every quarter of an hour and the ends 1 and 1440 min can be reached on both sliders, so 900 and 30 min are too.
-- All three pages: arrow keys step 1 min, also after a drag released outside the slider; "Set up" still gives 5, 10 and 60 min (5 and 10 cannot be dragged to, and need not be). The new howto states both step sizes correctly.
-- Carried over from the earlier full review, not redone (the lines below); the test runs of the new version are as the coordinator reported them.
-- Full lesson part read in this language; its numbers match the Finnish file item by item (inquiry.json, exit ticket).
-- Value 13.2: 1200 Wh : 90 min = 13.33. The match runs in templates/inquiry.js:491 (2 % of the value, so 12.94–13.46), not in virhe.js, which only gives the general hint.
-- On the built page 13, 13.2, 13.3 and 13.33 get this feedback; 12.9, 13.5, 0.8, 0.013, 1200, 13000, 48000 and 72000 do not; 790, 800 and 816 are accepted.
-- Every number of the text, example, options, solutions and exit ticket recomputed in one script: all agree.
-- Exactly one correct option in each choice item; distractors are wrong and their physics is right.
-- Experiments isolate the varied time; E_A = 540 kJ = E_B at 900 min, 1 kWh at 30 min.
-- Sim: E = Pt, slope = power, steady-power limit stated. test_sims.py passes for fi, en and fi-easy; test_inquiry.py (Finnish page) 114 passed.
-- Figures: bar lengths, line slopes and rectangle areas are to scale (from coordinates; no captures existed).
-- Scope: no work, force or efficiency.
-- Hash at the end: 3c1856ae39f859db. The howto (B 918) was committed during this review and was judged too.
+- Read in full in English: lesson.md, inquiry.json, exit-ticket.json, meta.json, figures.json, and the simulation's texts in lang/en.json. The SVG text labels were read; the bare line, path, polyline and circle tags were not, but a script found them identical to the Finnish ones, which I read.
+- Read once for all languages: sim.js, sim-spec.md, lesson-answers.py, tests/sims/fy2-3.json. The packet (delta, empty diff) was read whole; it quotes the previous report, which I therefore saw but did not rely on.
+- Numbers of the text, worked example, options, solutions and exit ticket recomputed with my own formulas in one script: they agree, apart from 13.2 above.
+- Each choice item has one correct option; the distractors are wrong and their feedback is right.
+- Experiments: only the usage time varies; my run in the built page gave E_A = E_B = 540 kJ at 900 min. 1 kWh at 30 min was calculated and is a sim test, not set by hand.
+- Simulation: E = Pt, slope = power, disc rate proportional to power; the steady-power limit is stated.
+- Figures seen in the built page at 1000 px: bars, slopes and areas to scale (also from coordinates). Hero and photo seen as image files.
+- Average power and steady running are stated where the formula is used; no work, force or efficiency.
+- Rerun now: test_sims.py passes (page of this language included; its value assertions run on the Finnish page); test_inquiry.py 114 passed, run without a language choice.
+- The simulation shows decimal commas on this page (0,15 kWh); teacher decision B 607 keeps them, so not a finding.
+- Not checked: the sources for 18 snt/kWh (stat.fi not reachable) and 1600 MW, phone widths by eye, dragging by hand, exercises.

@@ -2,22 +2,18 @@ VERDICT: PASS
 CONTENT-HASH: 3c1856ae39f859db
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json `mittari` — the correct option already states energy increase divided by time before Teoria; reword so the student chooses the calculation.
-- inquiry.json `tarkistus-3` — "lower power" saves energy only for the same job in the same time; add "for the same job".
-- exit-ticket.json — 5.0 W standby is high for one appliance against the lesson's "less than a watt to a few watts"; say a few devices together.
-- inquiry.json `koe-1` intro — phones have no arrow keys; harmless, as 900 min is now a drag position. Drop or qualify the arrow-key sentence.
+- exit-ticket.json:4: dangling "substituting …, so". Use "First convert the power to kilowatts by substituting $1\,\text{W} = 10^{-3}\,\text{kW}$: $5.0\,\text{W} = …$".
+- inquiry.json:473: the standby criterion is not asked. End the prompt "…give two ways to reduce consumption, one of them for a small device that is on for a long time."
+- inquiry.json:457: mistake value 13.2 should be 13.3 (1200 : 90); it matches now only through the 2 % tolerance.
 
 ## Checked
-- B 888 change: wrong value 13.2 now gives 13 and 13.3 the same watt-hour/minute feedback, which is correct English.
-- Path, prediction, refutable koe-1, conclusion, staged example, checks and exit ticket hold; slot scope kept.
-- Lesson text changes since the last pass (hero image, one sentence on rectangle area as energy) fit their figures' purpose.
-- Workload one lesson; optional items marked.
-- test_sims passes for this language.
-- No page captures exist (packet: none yet); judged from source. Figures' legibility and the simulation at 390/1280 px were not re-viewed.
-- Re-check B 905 (git show only): the model note no longer cites the lesson table and still lists every power.
-- Re-check B 915 at 390 px with touch: drag and tap snap to quarters (1 min minimum), arrow keys step 1 min; 900 and 30 min reachable, koe-1 and koe-2 work; test_sims and the Finnish test_inquiry pass. Rest carried over.
-- The new caption "The slope is the power." is correct.
-- Re-check B 918 (git show only): the howto now states 15-minute drag steps and 1-minute arrow-key steps; earlier blocking finding resolved.
+- Read in full (en): lesson.md (prose in the audit packet, verified byte-identical to disk outside SVGs; SVG texts from disk), inquiry.json and exit-ticket.json (packet copy verified byte-identical), meta.json (disk), packet-pedagogy.md (--audit, full).
+- Whole built en page at 390 and 1280 px (screenshots, closed state); figures, staged example step 1. Outside the lesson: phone self-rating chips show no names before a choice (shared CSS).
+- Touch at 390 px: drags landed on 300, 1440, 900 min; arrow key 901; three measurements recorded.
+- Reran test_inquiry.py (114 passed) and test_sims.py (pass).
+- Prediction precedes evidence; Experiment 1 can refute it; one variable; lesson numbers spot-checked.
+- Simulation decimal commas on the English page are allowed (EDITORIAL_QUALITY_STANDARD.md, teacher 2026-10-31).
+- Not checked: exercise set, figures.py, sim physics code, opened solutions/feedback visually, other widths, answers scripts.

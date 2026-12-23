@@ -2,21 +2,20 @@ VERDICT: PASS
 CONTENT-HASH: 253ef073495985be
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- lesson.md "Kaava: Teho" — "osamäärä" without a gloss; write "osamäärä eli jakolaskun tulos".
-- inquiry.json `mittari` source_note — "nimellisteho": add "eli laitteeseen merkitty teho".
-- inquiry.json `tarkistus-2` hint 1 — "jotta tulos on wateissa" — "jotta tulos on watteina".
-- inquiry.json `koe-1` intro — phones have no arrow keys; harmless, as 900 min is now a drag position. Drop or qualify the arrow-key sentence.
+- lesson.md:196: "valmiustila" is only explained implicitly. Add first: "Silloin laite on valmiustilassa: se näyttää sammutetulta, mutta käyttää vähän sähköä."
+- lesson.md:184: hard sentence "Ne on pyöristetty … tyyppiarvoista." Use "Valmistajat ilmoittavat, mikä teho laitteilla yleensä on. Luvut on pyöristetty." Explain "arvokilpi (laitteessa oleva merkintä, jossa teho lukee)".
+- lesson.md:255: "Yhdellä kilowattitunnilla $80\,\text{W}$:n televisio on päällä noin $12\,\text{h}$."
+- inquiry.json:473: the standby criterion is not asked. Add to the prompt (468): "Toinen keino koskee pientä laitetta, joka on päällä kauan."
+- inquiry.json:457: mistake value 13.2 should be 13.3 (1200 : 90).
 
 ## Checked
-- B 888 change: 13 now gets the same feedback as 13.3; it says wattitunteina, in short plain sentences.
-- Path, prediction, refutable koe-1, conclusion, staged example, checks and exit ticket hold; slot scope kept.
-- New sentences since the last pass (rectangle area, fridge compressor) are plain and correct.
-- Level suits a second-language reader; workload one lesson.
-- test_sims passes for this language.
-- No page captures exist (packet: none yet); judged from source. Figures' legibility and the simulation at 390/1280 px were not re-viewed.
-- Re-check B 905 (git show only): the model note no longer cites the lesson table and still lists every power.
-- Re-check B 915 at 390 px with touch: drag and tap snap to quarters (1 min minimum), arrow keys step 1 min; 900 and 30 min reachable, koe-1 and koe-2 work; test_sims and the Finnish test_inquiry pass. Rest carried over.
-- Re-check B 918 (git show only): the howto now states 15-minute drag steps and 1-minute arrow-key steps; earlier blocking finding resolved.
+- Read in full (fi-easy): lesson.md (prose in the audit packet, verified byte-identical to disk outside SVGs; SVG texts from disk), inquiry.json and exit-ticket.json (packet copy verified byte-identical), meta.json (disk), packet-pedagogy.md (--audit, full).
+- Whole built fi-easy page at 390 and 1280 px (screenshots, closed state); figures, staged example step 1. Outside the lesson: phone self-rating chips show no names before a choice (shared CSS).
+- Touch at 390 px: drags landed on 300, 1440, 900 min; arrow key 901; three measurements recorded.
+- Reran test_inquiry.py (114 passed) and test_sims.py (pass).
+- Prediction precedes evidence; Experiment 1 can refute it; one variable; lesson numbers spot-checked.
+- Three key_concepts present.
+- Not checked: exercise set, figures.py, sim physics code, opened solutions/feedback visually, other widths, answers scripts.
