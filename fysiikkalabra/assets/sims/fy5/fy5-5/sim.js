@@ -114,8 +114,8 @@ new p5((p) => {
     const LF1 = M.F1 / uF * BAR, LF2 = M.F2 / uF * BAR;
     arrow(x1, cy - 5 * U, x1 + LF1, cy - 5 * U, RED, 3.2 * U, 12 * U);                   // a force starts in the body (teacher B 815)
     arrow(x2, cy + 5 * U, x2 - LF2, cy + 5 * U, RED, 3.2 * U, 12 * U);
-    lab('$\\overline{F}_1$', x1 + LF1, cy - 14 * U, 'c', fh, [255, 168, 168]);
-    lab('$\\overline{F}_2$', x2 - LF2, cy + 14 * U + fh * 0.7, 'c', fh, [255, 168, 168]);
+    lab('$\\overline{F}_1$', x1 - 2 * U, cy - Math.max(R1, R2, 1.1 * fh) - 6 * U, 'r', fh, [255, 168, 168]);
+    lab('$\\overline{F}_2$', x2 + 4 * U, cy + Math.max(R1, R2, 1.1 * fh) + fh * 0.9, 'l', fh, [255, 168, 168]);
     // accelerations: from below each centre, towards the other body, the same scale
     const LA1 = M.a1 / uA * BAR, LA2 = M.a2 / uA * BAR;
     guide(x1, cy + R1, L.yA1); guide(x2, cy + R2, L.yA2);
