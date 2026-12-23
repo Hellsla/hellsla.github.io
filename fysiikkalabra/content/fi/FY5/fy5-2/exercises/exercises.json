@@ -2,6 +2,7 @@
  "level1": [
   {
    "id": "fy5-2-L1-01",
+   "figure": "fy5-2/ex-sorkkarauta",
    "level": 1,
    "text": "Sorkkarautaa käytetään vipuna naulan vetämiseen. Raudan tukipiste on vaakasuunnassa $0{,}050\\,\\text{m}$:n päässä naulasta, ja käsi painaa rautaa pystysuoraan alas $80\\,\\text{N}$:n voimalla vaakasuunnassa $0{,}60\\,\\text{m}$:n päässä tukipisteestä. Rauta on kevyt, joten sen paino voidaan jättää huomiotta. Kuinka suurella voimalla rauta vetää naulaa ylös, kun rauta on levossa?",
    "answer": 960,
@@ -115,6 +116,7 @@
  "level2": [
   {
    "id": "fy5-2-L2-01",
+   "figure": "fy5-2/ex-lankku",
    "level": 2,
    "core": true,
    "text": "Tasa-aineinen lankku, jonka pituus on $4{,}00\\,\\text{m}$ ja massa $25{,}0\\,\\text{kg}$, on vaakasuorassa kahden tuen varassa. Tuet ovat $0{,}50\\,\\text{m}$:n ja $3{,}00\\,\\text{m}$:n päässä lankun vasemmasta päästä. Kuinka suuri on vasemman tuen tukivoima?",
@@ -259,6 +261,7 @@
   },
   {
    "id": "fy5-2-L2-08",
+   "figure": "fy5-2/ex-purkki",
    "level": 2,
    "text": "Tasa-aineinen lankku, jonka pituus on $3{,}0\\,\\text{m}$ ja paino $160\\,\\text{N}$, on vaakasuorassa kahden tuen varassa. Tuki A on lankun vasemmassa päässä ja tuki B $2{,}0\\,\\text{m}$:n päässä vasemmasta päästä. Lankun oikeassa päässä on maalipurkki, jonka paino on $40\\,\\text{N}$. Tuet tukevat lankkua pystysuoraan ylöspäin. Oppilas laskee tukivoimat $N_\\text{A}$ ja $N_\\text{B}$, kun vastapäivään kiertävä momentti on positiivinen.\n\nRivi 1: momenttipisteeksi valitaan tuki A, joten tuntematon $N_\\text{A}$ ei esiinny momenttiehdossa.\n\nRivi 2: varret A:n suhteen ovat $r_\\text{B} = 2{,}0\\,\\text{m}$, lankun painolle $r_G = 1{,}5\\,\\text{m}$ ja purkin painolle $r_\\text{p} = 1{,}0\\,\\text{m}$.\n\nRivi 3: momenttiehdosta $N_\\text{B} r_\\text{B} = G r_G + G_\\text{p} r_\\text{p}$ saadaan $N_\\text{B} \\cdot 2{,}0\\,\\text{m} = 280\\,\\text{Nm}$, eli $N_\\text{B} = 140\\,\\text{N}$.\n\nRivi 4: voimien summasta $N_\\text{A} = G + G_\\text{p} - N_\\text{B}$, eli $N_\\text{A} = 60\\,\\text{N}$.\n\nTarkista lasku rivi riviltä. Valitse väärä rivi tai viimeinen vaihtoehto, jos laskussa ei ole virhettä.",
    "kind": [

@@ -112,6 +112,7 @@
     },
     {
       "id": "fy5-1-L1-09",
+      "figure": "fy5-1/ex-mutteri",
       "level": 1,
       "text": "Juuttunut mutteri alkaa kiertyä, kun käden voiman momentti mutterin akselin suhteen on $M$. Käsi vetää avaimen vartta kohdasta, jonka etäisyys mutterin keskeltä on $d$. Voima on kulmassa $\\alpha$ varren jatkeeseen nähden.\n\nMomentin yksikkö on $\\text{Nm}$ ja etäisyyden yksikkö on $\\text{m}$. Kulman sini $\\sin\\alpha$ on pelkkä luku. Sillä ei ole yksikköä.\n\nMillä lausekkeella on yksikkönä newton ($\\text{N}$)? Se lauseke voi antaa pienimmän voiman $F$, jolla mutteri alkaa kiertyä.",
       "kind": [

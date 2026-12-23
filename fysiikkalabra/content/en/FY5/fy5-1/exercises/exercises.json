@@ -112,6 +112,7 @@
     },
     {
       "id": "fy5-1-L1-09",
+      "figure": "fy5-1/ex-mutteri",
       "level": 1,
       "text": "A stuck nut starts to turn when the moment of the hand's force about the axis of the nut is $M$. The hand pulls the handle of the spanner at a point whose distance from the centre of the nut is $d$. The force is at an angle $\\alpha$ to the extension of the handle.\n\nThe unit of the moment is $\\text{Nm}$ and that of the distance $\\text{m}$. The sine of the angle $\\sin\\alpha$ is just a number with no unit.\n\nWhich expression has the unit newton ($\\text{N}$), that is, which expression can give the smallest force $F$ with which the nut starts to turn?",
       "kind": [

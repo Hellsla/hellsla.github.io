@@ -370,6 +370,7 @@
     },
     {
       "id": "fy5-4-L3-04",
+      "figure": "fy5-4/ex-silmukka",
       "level": 3,
       "text": "A roller-coaster car goes through a vertical circular loop. The speedometer of the car measured the tangential speed $v$ at the lowest and the highest point of the loop, and the centripetal acceleration $a_\\text{n}$ was calculated from the speed and the shape of the track (table, sample data). The mass of the passenger is $60.0\\,\\text{kg}$. Air resistance and rolling resistance are neglected.\n\na) Calculate the radius of the loop from each row and their mean.\n\nb) Draw the force diagram of the passenger at the lowest and the highest point. Calculate the support force of the car on the passenger at both points. How many times as large as the weight of the passenger is the support force at the bottom?\n\nc) What is the smallest speed at the top at which the passenger still stays in contact with the car, when the radius is the mean from part a)? Is the speed in the table enough?\n\nThe answer box takes the support force at the top from part b).",
       "kind": [

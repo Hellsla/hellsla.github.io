@@ -326,9 +326,39 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "ovi": door_hinge_view, "varsi": varsi, "suunta": suunta, "kulma": kulma, "ruutu": ruutu}
+def ex_mutteri():
+    """Exercise L1-09: the wrench on the nut, the distance d to the grip and the angle alpha between the hand's force and the
+    extension of the handle (the data of the task, symbols only). No arm, no line of action."""
+    f = Fig("fy51-ex-mutteri", 340, "Mutteriavain on mutterin ympärillä, ja sen varsi osoittaa vaakasuoraan oikealle. Käsi vetää vartta "
+            "otekohdasta, jonka etäisyys mutterin keskeltä on d. Voiman F nuoli lähtee otekohdasta vinosti ylös oikealle. Varren "
+            "jatke on piirretty katkoviivalla, ja voiman ja jatkeen välinen kulma on alfa.")
+    o, L, al = (110, 214), 290, 55
+    wrench(f, o, L, 0, 24, "fy51-ex-wr")
+    e = (o[0] + L, o[1])
+    dashed(f, (e[0] + 14, e[1]), (e[0] + 170, e[1]))
+    tip = P(e, al, 150)
+    force(f, e, tip)
+    f.circle(e[0], e[1], 6, INK)
+    f.path(f"M{n(e[0] + 68)},{n(e[1])} A68,68 0 0 0 {n(P(e, al, 68)[0])},{n(P(e, al, 68)[1])}", "none", INK, 2)
+    lp = P(e, al / 2, 92); f.tex(lp[0], lp[1], r"\alpha", "middle")
+    f.tex(tip[0] + 22, tip[1] + 4, r"\overline{F}", "start", FORCE)
+    y = 290
+    for x in (o[0], e[0]):
+        f.line(x, o[1] + 36, x, y + 10, MUTED, 1.5, "5 5")
+    f.line(o[0], y, e[0], y, INK, 2)
+    for x, s in ((o[0], 1), (e[0], -1)):
+        f.path(f"M{n(x)},{y} L{n(x + s * 14)},{y - 6} L{n(x + s * 14)},{y + 6} Z", INK)
+    f.tex((o[0] + e[0]) / 2, y + 26, r"d", "middle")
+    f.tex(o[0], o[1] - 62, r"\text{mutteri}", "middle")
+    f.tex(e[0] - 14, o[1] - 44, r"\text{otekohta}", "end")
+    f.line(e[0] - 40, o[1] - 30, e[0] - 6, o[1] - 7, MUTED, 1.5)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "ovi": door_hinge_view, "varsi": varsi, "suunta": suunta, "kulma": kulma, "ruutu": ruutu, "ex-mutteri": ex_mutteri}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-mutteri": "safe: situation picture of task fy5-1-L1-09 with d, alpha and F as symbols; no arm drawn",
     "hero": "decorative",
     "ovi": "safe: three equal forces on a door seen from above (at the handle, near the hinge, along the door), no moments given",
     "varsi": "reveals: the arm r of a force at 60° to a wrench's handle (a theory figure)",

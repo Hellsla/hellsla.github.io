@@ -370,6 +370,7 @@
     },
     {
       "id": "fy5-4-L3-04",
+      "figure": "fy5-4/ex-silmukka",
       "level": 3,
       "text": "Vuoristoradan vaunu kulkee pystysuoran ympyrän muotoisen silmukan läpi. Vaunun nopeusmittari mittasi ratanopeuden $v$ silmukan alimmassa ja ylimmässä kohdassa. Normaalikiihtyvyys $a_\\text{n}$ laskettiin nopeudesta ja radan muodosta (taulukko, esimerkkiaineisto). Matkustajan massa on $60{,}0\\,\\text{kg}$. Ilmanvastus ja vierimisvastus jätetään huomiotta.\n\na) Laske silmukan säde kummastakin rivistä ja niiden keskiarvo.\n\nb) Piirrä matkustajan voimakuvio alimmassa ja ylimmässä kohdassa. Laske vaunun tukivoima matkustajaan kummassakin kohdassa. Kuinka moninkertainen tukivoima on alhaalla matkustajan painoon verrattuna?\n\nc) Mikä on pienin nopeus ylhäällä, jolla matkustaja pysyy vielä kosketuksessa vaunuun, kun säde on osan a) keskiarvo? Riittääkö taulukon nopeus?\n\nVastauslaatikkoon tulee osan b) tukivoima ylimmässä kohdassa.",
       "kind": [

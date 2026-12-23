@@ -481,12 +481,115 @@ def opt_support_both():
                         "N1 ja N2. Tukivoimat ovat yhtä pitkät ja kumpikin pidempi kuin puolet painon nuolen pituudesta.", 78, 78)
 
 
+def _support(f, x, ytop, yg, name=None):
+    """A wedge support whose tip is at (x, ytop) on the plank's underside."""
+    f.path(f"M{n(x)},{n(ytop)} L{n(x + 24)},{n(yg)} L{n(x - 24)},{n(yg)} Z", ALUMINIUM, INK, 2.5)
+    if name: f.tex(x, yg + 26, r"\text{%s}" % name, "middle")
+
+
+def ex_sorkkarauta():
+    """Exercise L1-01: the crowbar pulling a nail, to scale (660 units per metre): the pivot 0,050 m and the hand a further
+    0,60 m horizontally from it. The hand's 80 N is given; the force on the nail is not drawn."""
+    f = Fig("fy52-ex-sorkkarauta", 360, "Kuva mittakaavassa. Sorkkaraudan koukku on lankusta törröttävän naulan kannan alla, ja raudan "
+            "mutka nojaa lankkuun: se on tukipiste. Pitkä varsi nousee viistosti oikealle. Käsi painaa varren päätä pystysuoraan "
+            "alas 80 newtonin voimalla. Tukipiste on vaakasuunnassa 0,050 metrin päässä naulasta ja 0,60 metrin päässä käden "
+            "painamiskohdasta. Raudan voimaa naulaan ei ole piirretty.")
+    k = 660
+    xn = 118
+    xf, yb = xn + 0.050 * k, 244
+    xh = xf + 0.60 * k
+    f.rect(40, yb, 340, 40, SAND_LIGHT, GRAIN, 2.5, 3)
+    for dy in (14, 28): f.line(52, yb + dy, 368, yb + dy, SAND, 2)
+    yn = 204
+    f.rect(xn - 4, yn, 8, yb - yn, IRON, INK, 1.5)
+    yh = 142
+    path = (f"M{n(xn - 13)},{n(yn + 9)} L{n(xn + 6)},{n(yn + 11)} C{n(xf - 10)},{n(yn + 20)} {n(xf - 14)},{n(yb - 7)} {n(xf)},{n(yb - 7)} "
+            f"C{n(xf + 14)},{n(yb - 7)} {n(xf + 30)},{n(yb - 17)} {n(xf + 62)},{n(yb - 28)} L{n(xh + 24)},{n(yh - 5)}")
+    f.path(path, stroke=INK, w=13, extra='stroke-linecap="round"')
+    f.path(path, stroke=METAL_EDGE, w=8, extra='stroke-linecap="round"')
+    f.rect(xn - 12, yn - 6, 24, 8, IRON, INK, 2, 2)                       # the nail's head on the claw
+    f.circle(xf, yb, 5, INK)
+    slope = (yb - 28 - (yh - 5)) / (xh + 24 - (xf + 62))
+    ytop = yh - 5 + slope * 24 - 8
+    f.arrow(xh, 40, xh, ytop, HOT, 4, 18)
+    f.tex(xh - 14, 66, r"80\,\text{N}", "end", HOT)
+    f.tex(xn, 160, r"\text{naula}", "middle")
+    f.line(xn, 174, xn, yn - 10, MUTED, 1.5)
+    f.tex(xf + 66, 170, r"\text{tukipiste}", "middle")
+    f.line(xf + 44, 184, xf + 4, yb - 14, MUTED, 1.5)
+    y = 320
+    f.line(xn, yb + 2, xn, y + 9, MUTED, 1.5, "5 4"); f.line(xf, yb + 4, xf, y + 9, MUTED, 1.5, "5 4")
+    f.line(xh, ytop + 26, xh, y + 9, MUTED, 1.5, "5 4")
+    for a, b in ((xn, xf), (xf, xh)):
+        f.line(a, y, b, y, INK, 1.8)
+    for x in (xn, xf, xh): f.line(x, y - 8, x, y + 8, INK, 1.8)
+    f.tex(xn - 8, y, r"0{,}050\,\text{m}", "end")
+    f.tex((xf + xh) / 2, y + 22, r"0{,}60\,\text{m}", "middle")
+    return f.svg()
+
+
+def ex_lankku():
+    """Exercise L2-01: the plank on two supports, to scale (130 units per metre): 4,00 m, supports at 0,50 m and 3,00 m
+    from the left end. No weight and no support forces drawn."""
+    f = Fig("fy52-ex-lankku", 350, "Kuva mittakaavassa: tasa-aineinen lankku, pituus 4,00 metriä ja massa 25,0 kilogrammaa, on vaakasuorassa "
+            "kahden tuen varassa. Vasen tuki on 0,50 metrin ja oikea tuki 3,00 metrin päässä lankun vasemmasta päästä.")
+    k, x0, yt = 130, 40, 100
+    X = lambda m: x0 + m * k
+    f.rect(x0, yt, 4 * k, 20, SAND_DARK, GRAIN, 2.5, 2)
+    for m in (0.5, 3.0): _support(f, X(m), yt + 20, yt + 74)
+    ground(f, 20, 580, yt + 74)
+    f.tex(X(2), 72, r"m = 25{,}0\,\text{kg}", "middle")
+    for m, y in ((0.5, 214), (3.0, 262), (4.0, 310)):
+        f.line(X(m), (yt + 92) if m < 4 else (yt + 22), X(m), y + 9, MUTED, 1.5, "5 4")
+        f.line(x0, y, X(m), y, INK, 1.8)
+        for x in (x0, X(m)): f.line(x, y - 8, x, y + 8, INK, 1.8)
+    f.line(x0, yt + 22, x0, 319, MUTED, 1.5, "5 4")
+    f.tex(X(0.5) + 10, 214, r"0{,}50\,\text{m}", "start")
+    f.tex((x0 + X(3)) / 2, 244, r"3{,}00\,\text{m}", "middle")
+    f.tex((x0 + X(4)) / 2, 330, r"4{,}00\,\text{m}", "middle")
+    return f.svg()
+
+
+def ex_purkki():
+    """Exercise L2-08: the plank on supports A (left end) and B (2,0 m), the paint can at the right end, to scale (160 units
+    per metre). The weights are labels, no arrows; no forces drawn."""
+    f = Fig("fy52-ex-purkki", 340, "Kuva mittakaavassa: tasa-aineinen lankku, pituus 3,0 metriä ja paino 160 newtonia, on vaakasuorassa "
+            "kahden tuen varassa. Tuki A on lankun vasemmassa päässä ja tuki B 2,0 metrin päässä vasemmasta päästä. Lankun "
+            "oikeaan päähän on ripustettu maalipurkki, jonka paino on 40 newtonia.")
+    k, x0, yt = 160, 40, 90
+    X = lambda m: x0 + m * k
+    xe = X(3.0)
+    f.rect(x0, yt, 3 * k, 20, SAND_DARK, GRAIN, 2.5, 2)
+    for m, nm in ((0.0, "A"), (2.0, "B")): _support(f, X(m), yt + 20, yt + 90)
+    ground(f, 12, 400, yt + 90)
+    f.tex(X(0) + 34, yt + 62, r"\text{A}", "start"); f.tex(X(2) + 30, yt + 62, r"\text{B}", "start")
+    f.path(f"M{n(xe - 4)},{n(yt + 2)} V{n(yt - 4)} Q{n(xe)},{n(yt - 8)} {n(xe + 4)},{n(yt - 2)} V{n(yt + 30)}", stroke=INK, w=2.5)
+    cy = yt + 46
+    f.path(f"M{n(xe - 24)},{n(cy + 4)} Q{n(xe)},{n(cy - 36)} {n(xe + 24)},{n(cy + 4)}", stroke=INK, w=2.5)
+    f.rect(xe - 26, cy + 4, 52, 54, ALUMINIUM, INK, 2.5, 4)
+    f.rect(xe - 26, cy + 18, 52, 26, HOT_LIGHT, INK, 1.5)
+    f.tex(xe, cy + 82, r"40\,\text{N}", "middle")
+    f.tex(X(1.5), 56, r"\text{lankku }160\,\text{N}", "middle")
+    for m, y, x_up in ((2.0, 242, yt + 92), (3.0, 290, yt + 22)):
+        f.line(x0, y, X(m), y, INK, 1.8)
+        for x in (x0, X(m)): f.line(x, y - 8, x, y + 8, INK, 1.8)
+    f.line(X(2), yt + 92, X(2), 251, MUTED, 1.5, "5 4")
+    f.line(xe, cy + 100, xe, 299, MUTED, 1.5, "5 4")
+    f.line(x0, yt + 92, x0, 299, MUTED, 1.5, "5 4")
+    f.tex((x0 + X(2)) / 2, 222, r"2{,}0\,\text{m}", "middle")
+    f.tex((x0 + xe) / 2, 312, r"3{,}0\,\text{m}", "middle")
+    return f.svg()
+
+
 FIGURES = {"opt-equal": opt_support_equal, "opt-moved": opt_support_moved, "opt-far": opt_support_far, "opt-both": opt_support_both,
            "hero": hero, "pari": couple, "kaatuu": tipping, "lankku": kaava_plank, "komponentit": components, "hirsi": log_fbd,
            "virhe": error_plank, "lauta": board_scene, "lauta-voimat": board_fbd, "keinu-voimat": seesaw_fbd,
-           "hylly": shelf, "kyltti": sign}
+           "hylly": shelf, "kyltti": sign, "ex-sorkkarauta": ex_sorkkarauta, "ex-lankku": ex_lankku, "ex-purkki": ex_purkki}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-sorkkarauta": "safe: situation picture of task fy5-2-L1-01 (distances and the hand's 80 N); no force on the nail or at the pivot",
+    "ex-lankku": "safe: situation picture of task fy5-2-L2-01 (lengths, support positions, mass); no forces",
+    "ex-purkki": "safe: situation picture of task fy5-2-L2-08 (lengths, weights as labels); no forces",
     "opt-equal": "safe: one option of Ennuste 1 (equal support forces), no verdict",
     "opt-moved": "safe: one option of Ennuste 1 (the nearer support carries more), no verdict",
     "opt-far": "safe: one option of Ennuste 1 (the farther support carries more), no verdict",
