@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1c50025f40d9d43f
+CONTENT-HASH: 34f53dc05e8cc85a
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 1c50025f40d9d43f
 - none
 
 ## Checked
-- Delta: mistake values recomputed (n omitted, single pass, wrong number of phase flips, thinnest vs second, dark vs bright fringe, wedge factor 2); messages fit.
-- Phase-flip messages ask the student to examine each surface, repairing the misconception without the answer.
-- L1-08 answer line now 1,50 with three figures, matching the thickness.
-- No message discloses the answer.
+- L3-02 (now uncoated, 4,3 %): 0.957^8 = 70.36 %, matches answers.py and the solution; adding the losses (65.6 %) falls outside tolerance.
+- L3-02 solution is followable: transmission per surface, product, then comparison with coated surfaces (90 %, about 20 points).
+- Level 3 still justified; the set still practises coatings elsewhere.
+- Hash unchanged at start and end.
 - Language checked: fi-easy.

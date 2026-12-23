@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1fa0fb8f85348550
+CONTENT-HASH: a223395c3b028495
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi/FY7/fy7-14/exercises/exercises.json:11,34,48 (and the other copies) — 'Aallon aallonpituus' is clumsy — 'Aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa.'
+- none
 
 ## Checked
-- Delta: mistake values match the named errors (n omitted, one pass through the film, wrong interference condition, thinnest instead of second thinnest, wrong band).
-- Condition feedback asks the student to check each surface and does not give the condition.
-- 1,50 with three figures agrees with 300 nm.
-- No mistake value within tolerance of an answer.
-- Language checked: fi. Hash unchanged at start and end.
+- L3-02 (now uncoated, 4,3 %): 0.957^8 = 70.36 %, matches answers.py and the solution; adding the losses (65.6 %) falls outside tolerance.
+- L3-02 solution is followable: transmission per surface, product, then comparison with coated surfaces (90 %, about 20 points).
+- Level 3 still justified; the set still practises coatings elsewhere.
+- Hash unchanged at start and end.
+- Language checked: fi.

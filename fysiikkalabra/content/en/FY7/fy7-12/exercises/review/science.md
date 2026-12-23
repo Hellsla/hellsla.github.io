@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 92aab0c24391aacd
+CONTENT-HASH: ac0afdaad3adebb2
 
 ## Blocking
 None.
 
 ## Polish
-- L2-03: the Formula step ends in v = c sin α_r : n₂, but the Substitution goes through n (carried over).
-- L3-04: n₀ = 1.00 is dropped from the last formula without a word (carried over).
-- L2-10, option 10⁻⁶ s, feedback: "putting the length in as metres" can be read as the right method. Better: "using the number 100 as if it were metres".
+- exercises.json (L3-04) — 17.4 is now refused ("close" message), but the task never says that a maximum is rounded down — "Give the result of part a) in the answer field." → "Give the result of part a) in the answer field. Round the maximum value down."
+- solutions.md (L2-03) — the formula step ends in v = c sin α_r : n₂, but the substitution goes through n (carried over).
+- solutions.md (L3-05, answer) — 16.1 mm has three figures, though n₁ − n₂ = 0.09 limits the accuracy (carried over).
 
 ## Checked
-- Scope: delta.
-- Acceptance angle: "only light that meets the end face at an angle of at most θ_max stays in the core" is right. The old text said that light cannot meet the end face at a larger angle, which is false. Recomputed: B 17.37°, A 14.03°, C 9.82°.
-- L3-04 Principle: a ray that meets the wall at the critical angle travels at φ = 90° − α_r to the axis: right (B: α_r = 78.52°, φ = 11.48°). The old text had the ray travelling along the boundary.
-- L2-05: the laser now shines from inside the plastic onto the boundary with air, which the critical angle requires; n = 1.493 unchanged.
-- L3-05: "a ray parallel to the axis" is right: the critical ray runs next to the inner edge, not on the axis. R_min = 16.06 mm recomputed.
-- L1-09, L2-09 and L2-10 (new since this file's own last report) recomputed: 34.40°; n = 1.743, v = 1.72·10⁵ km/s; t = 4.9·10⁻⁴ s → 10⁻³ s. The L2-10 distractors 4.9·10⁻⁷, 2.3·10⁻⁴ and 0.49 s give 10⁻⁶, 10⁻⁴ and 10⁰. One correct option and one correct reason.
-- The Formula steps start from the law of refraction; read in the file as aligned rows, the algebra is right.
-- Every number, answer, unit, tolerance, correct option and true/false key was compared with the Finnish set by script: no difference.
-- Hash 92aab0c24391aacd at the start and the end.
+- L2-01 recomputed: 1.47 sin 75.0° = 1.4199 → 1.42; mistake 0.3805 = 1.47 cos 75.0°. The core's own 1.47 and the inverted 1.52 are outside the tolerance.
+- L3-02: (1.480 · 1000 m : c)(1.480/1.420 − 1) = 208.45 ns → 2.1 · 10² ns; the path is 4.2 % longer; mistake 5142 ns is the whole zigzag time. The shortcut L(n₁ − n₂)/c = 200 ns is outside the tolerance.
+- L3-04: θ_max = 17.367° (A 14.03°, C 9.82°). Rounding a maximum down to 17.3° follows the guardrails, and the stated reason is right. The key 17.04 with 2 % accepts 16.70–17.38°: 17.3 and 17.37 pass, 17.4 does not.
+- L3-05: R_min = 0.50 · 2.89/0.09 = 16.06 mm; mistake 32.11 mm uses the diameter as a.
+- New figure kuitu drawn and looked at: OT = R − a perpendicular to the ray, OP = R + a, α between the ray and PO, reflected ray by the law of reflection and inside the core. It agrees with sin α = (R − a) : (R + a), says that it is not to scale, and stands only in the solution.
+- Added mistakes recomputed: 41.25°, 65.59°, 41.14°, 28.96°, 441 000 km/s, 42.16°, 150 km, 0.7071, 448 300 km/s, 0.8333 ms, 13.18°, 46.67°, 1.353 m, 4.106 m, 50.16°; each feedback names the right error.
+- L2-02: a minimum value 1.414 rounded up to 1.42 is right. L2-10: the feedback on 10⁻⁶ s now names the missing conversion; right.
+- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
+- Delta review of the diff and the solutions it touches. Hash ac0afdaad3adebb2 at the start and the end.

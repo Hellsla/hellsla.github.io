@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d9209dd56f142594
+CONTENT-HASH: 4bfea9b39b6b7dc6
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- solutions.md:197 (fy7-10 glass and water) — "travelled the whole thickness of 26.0 mm in the direction of the air" is hard to parse — "If the ray kept its direction in air, 55.0°, through the whole thickness of 26.0 mm, ..."
 
 ## Checked
-- Delta only: common-mistake feedback added; each value follows from the slip its text names and lies outside the tolerance.
-- Feedback points to the idea (normal, sines, speed in matter) without giving the answer.
-- L1-06 option feedback (air into glass) is correct and specific.
-- L2-07 wider tolerance and L2 graph-reading accuracy 0.5 degrees do not affect the learning path.
-- Language checked: en. Hash d9209dd56f142594 at start and end.
+- Delta: tolerances and two wording changes only; learning path unaffected.
+- Language checked: en. Hash unchanged at start and end.
