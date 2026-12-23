@@ -9,7 +9,7 @@ address outside the folder; no page of the site's sources and not the presentati
 Browser: at 1920x1080 (full screen: no bar, no padding) no console error, nothing outside its slide or scrolled, running
 text at least 36 px and figure labels at least as large as the running text; the simulation's frame is loaded only on its slide, and Page Down
 from inside it moves the deck; at 390 px no sideways scroll of the page; printed, every step is shown."""
-import argparse, functools, http.server, pathlib, re, socketserver, sys, tempfile, threading
+import argparse, functools, http.server, json, pathlib, re, shutil, socketserver, sys, tempfile, threading
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -65,11 +65,13 @@ def main():
         for name, text in files.items():
             check(f"{name}: noindex", '<meta name="robots" content="noindex">' in text)
             check(f"{name}: nothing from outside", not re.search(r'(?:src|href)="(?:https?:)?//', text))
+        ids = re.findall(r'<[^<>]*\sid="([^"]+)"', page)
+        check(f"{folder.name}: every id on the page is one of a kind (a figure used twice keeps its parts)", len(ids) == len(set(ids)), sorted({i for i in ids if ids.count(i) > 1})[:4])
         check(f"{folder.name}: no unfilled number and no raw maths delimiter left open", "{n:" not in page)
+        pencils(folder.name, deck)
         nums = ok.computed(folder, deck.get("calc"))
         for key in ("ex-v", "ex-T", "sim-v-r1", "sim-v-r2"):
             if key in nums: check(f"{folder.name}: {key} is computed", nums[key] > 0)
-        import json
         exs = json.loads((folder / "exercises/exercises.json").read_text())
         source = p.read_text()
         given = [e for v in exs.values() if isinstance(v, list) for e in v]
@@ -92,6 +94,14 @@ def main():
     sys.exit(1 if failed else 0)
 
 
+def pencils(lid, deck):
+    """The pencil means "write this down", so it is rare (teacher 2026-12-23: not every slide; one worked example)."""
+    pen = [s.get("pen", ok.KINDS[s["type"]][2]) for s in deck["slides"]]
+    check(f"{lid}: at most 5 pencils and at most a third of the slides", sum(pen) <= min(5, len(pen) // 3), sum(pen))
+    check(f"{lid}: never a pencil on three slides in a row", not any(all(pen[i:i + 3]) for i in range(len(pen) - 2)))
+    check(f"{lid}: at most one solution has a pencil", sum(p for p, s in zip(pen, deck["slides"]) if s["type"] == "ratkaisu") <= 1)
+
+
 def unlisted():
     """The teacher's list: every deck, noindex; neither it nor a deck in the sitemap."""
     import deploy_site
@@ -107,6 +117,32 @@ def unlisted():
         sitemap = (out / "sitemap.xml").read_text()
         check("neither the list nor a deck is in the sitemap", "<loc>" in sitemap and "kalvot" not in sitemap, made[:2])
 
+
+# how much of the sheet has nothing on it, in a grid of cells (a warning, not a failure)
+EMPTY = r"""() => {
+  const k = document.querySelector('.slide.cur .kbox'); if (!k) return 0;
+  const r = k.getBoundingClientRect(), W = 48, H = 27, used = new Set();
+  const boxes = [...k.querySelectorAll('.sfig, img, .opts li, .katex, .ik')].map(e => e.getBoundingClientRect());
+  const walk = document.createTreeWalker(k, NodeFilter.SHOW_TEXT);
+  for (let n; (n = walk.nextNode());) if (n.textContent.trim()) { const g = document.createRange(); g.selectNodeContents(n); boxes.push(...g.getClientRects()); }
+  for (const b of boxes) for (let x = 0; x < W; x++) for (let y = 0; y < H; y++) {
+    const cx = r.left + (x + .5) * r.width / W, cy = r.top + (y + .5) * r.height / H;
+    if (cx >= b.left && cx <= b.right && cy >= b.top - r.height / H / 2 && cy <= b.bottom + r.height / H / 2) used.add(x * 100 + y); }
+  return Math.round(100 - 100 * used.size / W / H);
+}"""
+
+# in the simulation's frame: every control wholly in sight
+CONTROLS = r"""() => {
+  const out = [], els = document.querySelectorAll('#sim-root .controls :is(button, select, input)');
+  for (const e of els) { const r = e.getBoundingClientRect(); if (!r.width || !r.height) continue;
+    if (r.left < -1 || r.top < -1 || r.right > innerWidth + 1 || r.bottom > innerHeight + 1 || (e.tagName === 'BUTTON' && e.scrollWidth > e.clientWidth + 2))
+      out.push(e.tagName + ' ' + (e.closest('label') || e).textContent.trim().slice(0, 20)); }
+  const cv = document.createElement('canvas').getContext('2d');
+  for (const e of document.querySelectorAll('#sim-root .controls select')) { const cs = getComputedStyle(e);
+    cv.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+    if (e.clientWidth && cv.measureText(e.options[e.selectedIndex].text).width > e.clientWidth - 1.2 * parseFloat(cs.fontSize)) out.push('cut SELECT ' + e.options[e.selectedIndex].text.slice(0, 25)); }
+  return out.slice(0, 4);
+}"""
 
 # blocks of one column, and the header, never on top of each other
 OVERLAP = r"""() => {
@@ -125,6 +161,65 @@ OVERLAP = r"""() => {
 }"""
 
 
+def sim_ready(pg):
+    """The frame has drawn its picture (and simu.js has had time to fit the controls)."""
+    try: pg.frame_locator(".slide.cur iframe").locator("#sim-root :is(canvas, svg)").first.wait_for(timeout=20000)
+    except Exception: return False
+    pg.wait_for_timeout(700)
+    return True
+
+
+def keys(pg, lid, k):
+    """Whatever the simulation has (a button, a select, a slider, or only its picture), it does not keep the next key."""
+    pg.evaluate(f"kalvot.show({k})")
+    if not sim_ready(pg): return
+    fr = pg.frame_locator(".slide.cur iframe")
+    ctl = fr.locator("#sim-root .controls :is(button, input[type=checkbox], input[type=range], select)")
+    before = pg.evaluate("location.hash")
+    (ctl.first if ctl.count() else fr.locator("#sim-root :is(canvas, svg)").first).click(); pg.wait_for_timeout(200)
+    pg.keyboard.press("PageDown"); pg.wait_for_timeout(300)
+    check(f"{lid}: after a click in the simulation Page Down moves the deck", pg.evaluate("location.hash") != before, before)
+    field = fr.locator("#sim-root .controls :is(input[type=range], select)")
+    if field.count():
+        pg.evaluate(f"kalvot.show({k})"); pg.wait_for_timeout(200)
+        field.first.focus(); before = pg.evaluate("location.hash")
+        pg.keyboard.press("PageDown"); pg.wait_for_timeout(300)
+        check(f"{lid}: Page Down from a focused control moves the deck", pg.evaluate("location.hash") != before, before)
+
+
+def extras(b, tmp, url, shots):
+    """What the pilot deck does not have: a text-only sheet, text options, a title's wide picture and an FY3 simulation."""
+    folder = ROOT / "content/fi/FY3/fy3-5"
+    deck = {"id": "koe", "title": "Koe", "slides": [
+        {"type": "teoria", "id": "a", "title": "Pelkkää tekstiä", "left": [{"p": "Lämpö siirtyy kuumemmasta kylmempään."}, {"math": "Q = cm\\Delta T", "main": True}]},
+        {"type": "ennusta", "id": "b", "title": "Kumpi?", "left": [{"options": [{"text": "Vesi lämpenee nopeammin"}, {"text": "Öljy lämpenee nopeammin", "right": True}]}, {"p": "**B**: pienempi $c$."}]}]}
+    dest = pathlib.Path(tmp) / "kalvot"
+    (dest / "koe.html").write_text(ok.deck_html(deck, None, "fi"))
+    (dest / "fy3-5-sim.html").write_text(ok.sim_page({"title": "FY3"}, folder, ok.courses.meta_of(folder), "fi"))
+    shutil.copy(ok.courses.lesson_file(folder, "sim.js"), pathlib.Path(tmp) / "fy3-5-sim.js")
+    pg = b.new_page(viewport={"width": 1920, "height": 1080}, reduced_motion="reduce")
+    errors = []; pg.on("pageerror", lambda e: errors.append(str(e)))
+    pg.goto(url + "koe.html"); pg.wait_for_function("window.kalvot")
+    pg.evaluate("kalvot.show(0, true)"); pg.wait_for_timeout(300)
+    size = pg.evaluate("parseFloat(getComputedStyle(document.querySelector('.slide.cur .kbox p')).fontSize)")
+    check("a sheet with no picture: the text grows", size >= 48, size)
+    m = pg.evaluate(MEASURE); check("a sheet with no picture: nothing clipped", not m["out"], m["out"])
+    check("a note without the pencil has none", pg.evaluate("!document.querySelector('#a .pen')"))
+    if shots: pg.screenshot(path=str(pathlib.Path(shots) / "extra-teoria.png"))
+    pg.evaluate("kalvot.show(1, true)"); pg.wait_for_timeout(600)
+    m = pg.evaluate(MEASURE); check("text options: nothing clipped, readable", not m["out"] and not m["small"], m)
+    check("text options: the right card is marked on the answer's step", pg.evaluate("getComputedStyle(document.querySelector('#b li[data-right]')).boxShadow") != "none")
+    if shots: pg.screenshot(path=str(pathlib.Path(shots) / "extra-ennusta.png"))
+    pg.set_viewport_size({"width": 1880, "height": 975})
+    pg.goto(url + "fy3-5-sim.html")
+    try: pg.locator("#sim-root canvas").first.wait_for(timeout=20000); pg.wait_for_timeout(800); loaded = True
+    except Exception: loaded = False
+    check("an FY3 simulation (the lesson's own sim.js) loads in the slide's page", loaded and not errors, errors[:3])
+    if loaded:
+        out = pg.evaluate(CONTROLS); check("an FY3 simulation: every control is in sight", not out, out)
+    pg.close()
+
+
 def browser(paths, shots):
     from playwright.sync_api import sync_playwright
     with tempfile.TemporaryDirectory() as tmp:
@@ -141,17 +236,20 @@ def browser(paths, shots):
                 check(f"{lid}: no simulation loads before its slide", pg.evaluate("document.querySelectorAll('iframe[src]').length") == 0)
                 pg.add_style_tag(content=".bar{display:none!important}.wrap{padding:0!important;gap:0!important}")
                 pg.evaluate("window.dispatchEvent(new Event('resize'))")
-                sim_slide = None
+                sim_slides = []
                 for k in range(pg.evaluate("kalvot.count")):
                     pg.evaluate(f"kalvot.show({k}, true)"); pg.wait_for_timeout(120)
                     if pg.evaluate("!!document.querySelector('.slide.cur iframe')"):
-                        sim_slide = k
-                        pg.frame_locator(".slide.cur iframe").locator("canvas").wait_for(timeout=20000); pg.wait_for_timeout(700)
+                        sim_slides.append(k)
+                        ready = sim_ready(pg)
+                        check(f"{lid} slide {k + 1}: the simulation loads", ready)
                     else:
                         m = pg.evaluate(MEASURE)
                         check(f"{lid} slide {k + 1}: nothing outside or clipped", not m["out"], m["out"])
                         check(f"{lid} slide {k + 1}: running text at least 36 px", not m["small"], m["small"])
                         check(f"{lid} slide {k + 1}: figure labels at least as large as the running text", not m["labels"], m["labels"])
+                        empty = pg.evaluate(EMPTY)
+                        if empty > 45: print(f"WARN {lid} slide {k + 1}: {empty} % of the sheet is empty")
                     if shots:
                         d = pathlib.Path(shots); d.mkdir(parents=True, exist_ok=True)
                         pg.screenshot(path=str(d / f"{lid}-{k + 1:02d}.png"))
@@ -162,19 +260,15 @@ def browser(paths, shots):
                         m = pg.evaluate(OVERLAP)
                         check(f"{lid} slide {k + 1} at {w}x{h}: nothing on top of anything or past the edge", not m["bad"], m["bad"])
                         check(f"{lid} slide {k + 1} at {w}x{h}: no tiny text", not m["tiny"], m["tiny"])
-                pg.set_viewport_size({"width": 1920, "height": 1080})
-                if sim_slide is not None:
-                    pg.evaluate(f"kalvot.show({sim_slide})")
-                    fr = pg.frame_locator(".slide.cur iframe")
-                    fr.locator("canvas").wait_for(timeout=20000)
-                    before = pg.evaluate("location.hash")
-                    fr.locator("#sim-root .controls button").first.click(); pg.wait_for_timeout(200)
-                    pg.keyboard.press("PageDown"); pg.wait_for_timeout(300)
-                    check(f"{lid}: after a click in the simulation Page Down moves the deck", pg.evaluate("location.hash") != before, before)
-                    pg.evaluate(f"kalvot.show({sim_slide})"); pg.wait_for_timeout(200)
-                    fr.locator("input[type=range]").first.focus(); before = pg.evaluate("location.hash")
-                    pg.keyboard.press("PageDown"); pg.wait_for_timeout(300)
-                    check(f"{lid}: Page Down from a focused slider moves the deck", pg.evaluate("location.hash") != before, before)
+                for w, h in ((1280, 720), (1920, 1080)):
+                    pg.set_viewport_size({"width": w, "height": h}); pg.wait_for_timeout(200)
+                    for k in sim_slides:
+                        pg.evaluate(f"kalvot.show({k})")
+                        if not sim_ready(pg): continue
+                        out = pg.frame_locator(".slide.cur iframe").locator("body").evaluate(CONTROLS)
+                        check(f"{lid} slide {k + 1} at {w}x{h}: every control of the simulation is inside its frame", not out, out)
+                if sim_slides:
+                    keys(pg, lid, sim_slides[-1])
                 check(f"{lid}: no console error", not errors, errors[:3])
                 pg.emulate_media(media="print")
                 hidden = pg.evaluate("[...document.querySelectorAll('.slide .f')].filter(e => getComputedStyle(e).visibility === 'hidden' || getComputedStyle(e).opacity === '0').length")
@@ -187,6 +281,7 @@ def browser(paths, shots):
                     if ph.evaluate("document.scrollingElement.scrollWidth > innerWidth + 1"): wide.append(k + 1)
                 check(f"{lid}: no sideways scroll on a phone", not wide, wide)
                 ph.close()
+            extras(b, tmp, f"http://127.0.0.1:{srv.server_address[1]}/kalvot/", shots)
             b.close()
         srv.shutdown()
 

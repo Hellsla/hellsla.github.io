@@ -18,19 +18,48 @@
   document.addEventListener('pointerup', back, true);
   document.addEventListener('change', back, true);
 })();
-/* More controls than the frame is tall: their type shrinks (not below 60 %) until everything is in sight. */
+/* More controls than the frame is tall: their type shrinks, and if that is not enough they stand in two columns, until everything is in sight. */
 (function () {
   'use strict';
   var sim = document.getElementById('sim'), timer;
   if (!sim) return;
-  function fit() {
-    var k = 1;
-    sim.style.setProperty('--fit', k);
-    while (innerWidth > 900 && k > 0.6 && sim.scrollHeight > sim.clientHeight + 2) sim.style.setProperty('--fit', k = Math.round(k * 100 - 5) / 100);
+  function over() { return sim.scrollHeight > sim.clientHeight + 2; }
+  var k = 1, cv = document.createElement('canvas').getContext('2d');
+  /* a closed select cannot wrap: its type shrinks until the chosen words are whole */
+  function selects() {
+    [].forEach.call(sim.querySelectorAll('select'), function (s) {
+      s.style.fontSize = '';
+      if (!s.clientWidth || !s.options.length) return;
+      var cs = getComputedStyle(s), size = parseFloat(cs.fontSize);
+      cv.font = cs.fontWeight + ' ' + size + 'px ' + cs.fontFamily;
+      var longest = Math.max.apply(null, [].map.call(s.options, function (o) { return cv.measureText(o.text).width; }));
+      var room = s.clientWidth - 2.2 * size;
+      if (longest > room) s.style.fontSize = Math.max(size * room / longest, size * 0.6) + 'px';
+    });
   }
-  function later() { clearTimeout(timer); timer = setTimeout(fit, 120); }
-  addEventListener('resize', later);
-  addEventListener('load', later);
+  function shrink(floor) {
+    while (over() && k > floor) sim.style.setProperty('--fit', k = Math.round(k * 100 - 5) / 100);
+  }
+  function tighten() {
+    if (innerWidth <= 900) return;
+    shrink(0.65);
+    if (over()) {
+      if (!sim.classList.contains('wide')) { sim.classList.add('wide'); sim.style.setProperty('--fit', k = 1); }
+      shrink(0.45);
+    }
+  }
+  function fit() {
+    sim.classList.remove('wide');
+    sim.style.setProperty('--fit', k = 1);
+    tighten();
+    selects();
+  }
+  /* a running simulation changes its readout all the time: then the type only gets smaller, never jumps back, and the
+     wait is not started again by every change */
+  function later() { if (!timer) timer = setTimeout(function () { timer = 0; tighten(); selects(); }, 120); }
+  addEventListener('resize', fit);
+  addEventListener('load', fit);
+  if (document.fonts) document.fonts.ready.then(fit);
   new MutationObserver(later).observe(sim, { childList: true, subtree: true });
-  later();
+  setTimeout(fit, 300);
 })();
