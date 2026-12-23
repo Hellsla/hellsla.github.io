@@ -310,7 +310,7 @@ $$\begin{aligned}
 
 Solidification begins at about $3.2\,\text{min}$: the plateau is reached along the cooling line of the liquid, about $0.8\,\text{K} : 3.27\,\tfrac{\text{K}}{\text{min}} = 0.24\,\text{min}$ after the row $3\,\text{min}$.
 
-Solidification ends at about $30.9\,\text{min}$: the rows of the solid, $32\,\text{min}$ and $34\,\text{min}$, give a cooling rate of $$\begin{aligned} &(65.0\,\text{K} - 57.4\,\text{K}) : 2\,\text{min} \\ &= 3.8\,\tfrac{\text{K}}{\text{min}} \end{aligned}$$, so from the plateau temperature $69.2\,{}^\circ\text{C}$ to the temperature $65.0\,{}^\circ\text{C}$ of the row $32\,\text{min}$ takes $4.2\,\text{K} : 3.8\,\tfrac{\text{K}}{\text{min}} = 1.1\,\text{min}$.
+Solidification ends at about $30.9\,\text{min}$: the rows of the solid, $32\,\text{min}$ and $34\,\text{min}$, give a cooling rate of $$\begin{aligned} &(65.0\,{}^\circ\text{C} - 57.4\,{}^\circ\text{C}) : 2\,\text{min} \\ &= 3.8\,\tfrac{\text{K}}{\text{min}} \end{aligned}$$, so from the plateau temperature $69.2\,{}^\circ\text{C}$ to the temperature $65.0\,{}^\circ\text{C}$ of the row $32\,\text{min}$ takes $4.2\,\text{K} : 3.8\,\tfrac{\text{K}}{\text{min}} = 1.1\,\text{min}$.
 
 The duration of solidification is about $$\begin{aligned} &30.9\,\text{min} - 3.2\,\text{min} \\ &= 27.7\,\text{min} \end{aligned}$$.
 **Formula:** $$\begin{aligned} Q_\text{liquid} &= cm\Delta T \\
@@ -418,7 +418,7 @@ Steam that hits the skin condenses on the surface of the skin and gives this lar
 **Given:** mass of the ice $m = 0.60\,\text{kg}$; the initial temperature of the ice $-16\,{}^\circ\text{C}$; the $(Q,T)$ graph
 **Find:** the specific heat capacity of ice, $c$
 **Principle:** When ice warms without melting, the quantity of heat transferred is $Q = cm\Delta T$, so $c = \dfrac{Q}{m\Delta T}$. In the first part of the graph the ice warms; the horizontal part is melting.
-**Reading the graph:** The first part ends at the grid intersection $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$, which gives $Q = 20\,\text{kJ}$ (the start is at the origin, $0\,\text{kJ}$). The initial temperature $-16\,{}^\circ\text{C}$ is given in the task, so $\Delta T = 0\,{}^\circ\text{C} - (-16\,{}^\circ\text{C}) = 16\,\text{K}$.
+**Reading the graph:** The first part ends at the grid intersection $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$, which gives $Q = 20\,\text{kJ}$ (the start is on the vertical axis, at $0\,\text{kJ}$). The initial temperature $-16\,{}^\circ\text{C}$ is given in the task, so $\Delta T = 0\,{}^\circ\text{C} - (-16\,{}^\circ\text{C}) = 16\,\text{K}$.
 **Formula:** $$\begin{aligned} Q &= cm\Delta T \\
 c &= \dfrac{Q}{m\Delta T}
 \end{aligned}

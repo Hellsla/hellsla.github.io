@@ -307,7 +307,7 @@ $$\begin{aligned}
 
 Jähmettyminen alkaa noin $3{,}2\,\text{min}$:ssa. Tasanteelle päästään nesteen jäähtymislinjaa pitkin, noin $0{,}8\,\text{K} : 3{,}27\,\tfrac{\text{K}}{\text{min}} = 0{,}24\,\text{min}$ rivin $3\,\text{min}$ jälkeen.
 
-Jähmettyminen päättyy noin $30{,}9\,\text{min}$:ssa. Kiinteän aineen rivit $32\,\text{min}$ ja $34\,\text{min}$ antavat jäähtymisnopeuden $$\begin{aligned} &(65{,}0\,\text{K} - 57{,}4\,\text{K}) : 2\,\text{min} \\ &= 3{,}8\,\tfrac{\text{K}}{\text{min}} \end{aligned}$$. Tasanteen lämpötilasta $69{,}2\,{}^\circ\text{C}$ rivin $32\,\text{min}$ lämpötilaan $65{,}0\,{}^\circ\text{C}$ kuluu siis aikaa $4{,}2\,\text{K} : 3{,}8\,\tfrac{\text{K}}{\text{min}} = 1{,}1\,\text{min}$.
+Jähmettyminen päättyy noin $30{,}9\,\text{min}$:ssa. Kiinteän aineen rivit $32\,\text{min}$ ja $34\,\text{min}$ antavat jäähtymisnopeuden $$\begin{aligned} &(65{,}0\,{}^\circ\text{C} - 57{,}4\,{}^\circ\text{C}) : 2\,\text{min} \\ &= 3{,}8\,\tfrac{\text{K}}{\text{min}} \end{aligned}$$. Tasanteen lämpötilasta $69{,}2\,{}^\circ\text{C}$ rivin $32\,\text{min}$ lämpötilaan $65{,}0\,{}^\circ\text{C}$ kuluu siis aikaa $4{,}2\,\text{K} : 3{,}8\,\tfrac{\text{K}}{\text{min}} = 1{,}1\,\text{min}$.
 
 Jähmettymisen kesto on noin $$\begin{aligned} &30{,}9\,\text{min} - 3{,}2\,\text{min} \\ &= 27{,}7\,\text{min} \end{aligned}$$.
 **Kaava:** $$\begin{aligned} Q_\text{neste} &= cm\Delta T \\
@@ -409,7 +409,7 @@ $$m_\text{v} = \dfrac{0{,}300 \cdot 45{,}0}{35{,}0}\,\text{kg} = 0{,}386\,\text{
 **Annettu:** jään massa $m = 0{,}60\,\text{kg}$; jään alkulämpötila $-16\,{}^\circ\text{C}$; $(Q,T)$-kuvaaja
 **Kysytty:** jään ominaislämpökapasiteetti $c$
 **Periaate:** Kun jää lämpenee sulamatta, siirtyvä lämpömäärä on $Q = cm\Delta T$. Siksi $c = \dfrac{Q}{m\Delta T}$. Kuvaajan alkuosassa jää lämpenee. Vaakasuora osa on sulamista.
-**Kuvaajan lukeminen:** Alkuosa päättyy ruudukon risteykseen $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$. Siitä luetaan $Q = 20\,\text{kJ}$ (alkupiste on origossa, $0\,\text{kJ}$). Alkulämpötila $-16\,{}^\circ\text{C}$ on annettu tehtävässä. Siis $\Delta T = 0\,{}^\circ\text{C} - (-16\,{}^\circ\text{C}) = 16\,\text{K}$.
+**Kuvaajan lukeminen:** Alkuosa päättyy ruudukon risteykseen $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$. Siitä luetaan $Q = 20\,\text{kJ}$ (alkupiste on pystyakselilla kohdassa $0\,\text{kJ}$). Alkulämpötila $-16\,{}^\circ\text{C}$ on annettu tehtävässä. Siis $\Delta T = 0\,{}^\circ\text{C} - (-16\,{}^\circ\text{C}) = 16\,\text{K}$.
 **Kaava:** $$\begin{aligned} Q &= cm\Delta T \\
 c &= \dfrac{Q}{m\Delta T}
 \end{aligned}

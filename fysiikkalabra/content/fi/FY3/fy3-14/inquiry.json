@@ -165,6 +165,16 @@
           "Katso jäljelle jäävän jään massaa: pienennä sitä lämpötilaa nostamalla ja etsi kohta, jossa se katoaa.",
           "Tässä lämpötilassa veden luovuttama lämpömäärä on yhtä suuri kuin kaiken jään sulattamiseen tarvittava: $c_\\text{v} m_\\text{v} \\Delta T_\\text{v} = s m_\\text{j}$."
         ],
+        "mistakes": [
+          {
+            "value": 239,
+            "feedback": "Massat vaihtoivat paikkaa. Sulava massa on jään $m_\\text{j} = 0{,}10\\,\\text{kg}$ ja jäähtyvä massa veden $m_\\text{v} = 0{,}30\\,\\text{kg}$: $\\Delta T_\\text{v} = \\dfrac{s m_\\text{j}}{c_\\text{v} m_\\text{v}}$."
+          },
+          {
+            "value": 53,
+            "feedback": "Käytit jään ominaislämpökapasiteettia $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Lämpöä luovuttaa vesi, joten käytä veden arvoa $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$."
+          }
+        ],
         "solution": "**Annettu:** vesi $m_\\text{v} = 0{,}30\\,\\text{kg}$, jää $m_\\text{j} = 0{,}10\\,\\text{kg}$, $T_\\text{j} = 0\\,{}^\\circ\\text{C}$; taulukosta $c_\\text{v} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ ja $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Liukusäätimellä löydetty raja on $26{,}5\\,{}^\\circ\\text{C}$ ja $27{,}0\\,{}^\\circ\\text{C}$ välissä.\n\n**Kysytty:** veden alkulämpötila $T_\\text{v}$, jolla kaikki jää juuri sulaa ja lopputila on $0\\,{}^\\circ\\text{C}$, celsiusasteina.\n\n**Periaate:** Eristetyssä astiassa energia säilyy, joten veden luovuttama lämpö on yhtä suuri kuin jään vastaanottama. Raja-tapauksessa jäätä ei jää jäljelle mutta sulamisvesikään ei vielä lämpene, joten lopputila on tasan $0\\,{}^\\circ\\text{C}$ ja kaikki veden luovuttama lämpö kuluu sulattamiseen. Jää on jo $0\\,{}^\\circ\\text{C}$:ssa, joten sitä ei tarvitse lämmittää.\n\n**Kaava:** $c_\\text{v} m_\\text{v} \\Delta T_\\text{v} = s m_\\text{j}$, missä $\\Delta T_\\text{v} = T_\\text{v} - 0\\,{}^\\circ\\text{C}$, josta $\\Delta T_\\text{v} = \\dfrac{s m_\\text{j}}{c_\\text{v} m_\\text{v}}$\n\n**Muunnokset:** Veden lasku $T_\\text{v} - 0\\,{}^\\circ\\text{C}$ on sama kelvineinä ja celsiusasteina. Sulamislämpö $334\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$.\n\n**Sijoitus:** $\\Delta T_\\text{v} = \\dfrac{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\cdot 0{,}10\\,\\text{kg}}{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}30\\,\\text{kg}} = \\dfrac{33\\,400\\,\\text{J}}{1257\\,\\tfrac{\\text{J}}{\\text{K}}} = 26{,}57\\,\\text{K}$, joten $T_\\text{v} = 0\\,{}^\\circ\\text{C} + 26{,}57\\,\\text{K} = 26{,}57\\,{}^\\circ\\text{C}$\n\n**Vastaus:** $27\\,{}^\\circ\\text{C}$ (tarkasti $26{,}57\\,{}^\\circ\\text{C}$), kaksi merkitsevää numeroa, koska massat $0{,}30\\,\\text{kg}$ ja $0{,}10\\,\\text{kg}$ ovat kahdella numerolla.\n\n**Järkevyys:** Tulos on säätimellä löydetyn välin $26{,}5\\ldots 27{,}0\\,{}^\\circ\\text{C}$ sisällä. Arvio: sulattaminen vaatii $33{,}4\\,\\text{kJ}$ ja kolmen desin vesi luovuttaa noin $1{,}26\\,\\text{kJ}$ kelvinillä, joten $33{,}4 / 1{,}26 \\approx 27\\,\\text{K}$. Jos vettä olisi lämpimämpää, jäätä ei jäisi ja lopputila olisi yli $0\\,{}^\\circ\\text{C}$."
       }
     },
@@ -235,6 +245,16 @@
         "hints": [
           "Vertaa taulukon kahta jäljelle jäävän jään massaa: toinen on mitattu $0\\,{}^\\circ\\text{C}$:ssa ja toinen $-20\\,{}^\\circ\\text{C}$:ssa.",
           "Erotus on se jää, jonka sulattamiseen tarvittava lämpö kului jään lämmittämiseen: $\\dfrac{c_\\text{j} m_\\text{j} \\Delta T_\\text{j}}{s}$."
+        ],
+        "mistakes": [
+          {
+            "value": 18.5,
+            "feedback": "Tämä on jäljellä olevan jään massa, kun jää on alussa $-20\\,{}^\\circ\\text{C}$:ssa. Kysyttiin eroa: vähennä siitä jään massa, joka jää jäljelle, kun jää on alussa $0\\,{}^\\circ\\text{C}$:ssa."
+          },
+          {
+            "value": 4.2,
+            "feedback": "Tämä on lämpömäärä kilojouleina, joka kuluu jään lämmittämiseen. Kysyttiin jään massaa: jaa lämpömäärä jään ominaissulamislämmöllä $334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$ ja muuta grammoiksi."
+          }
         ],
         "solution": "**Annettu:** jää $m_\\text{j} = 0{,}10\\,\\text{kg}$, alkulämpötilat $T_1 = 0\\,{}^\\circ\\text{C}$ ja $T_2 = -20\\,{}^\\circ\\text{C}$; vesi $0{,}30\\,\\text{kg}$, $25\\,{}^\\circ\\text{C}$ pysyy samana; taulukosta $c_\\text{j} = 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ ja $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Kysytty:** jäljelle jäävän jään massan lisäys $\\Delta m$ grammoina, kun jää on $-20\\,{}^\\circ\\text{C}$:ssa eikä $0\\,{}^\\circ\\text{C}$:ssa.\n\n**Periaate:** Vesi luovuttaa kummassakin kokeessa saman lämmön. Kylmä jää käyttää osan siitä lämmetäkseen $0\\,{}^\\circ\\text{C}$:seen, ja lopputila on $0\\,{}^\\circ\\text{C}$, koska jäätä jää. Se lämpö ei ole sulattamassa, joten sulamatta jäävän jään massa kasvaa juuri tämän lämpömäärän verran.\n\n**Kaava:** Lisälämpö $Q = c_\\text{j} m_\\text{j} \\Delta T_\\text{j}$ ei sulata jäätä, joten $s\\,\\Delta m = c_\\text{j} m_\\text{j} \\Delta T_\\text{j}$, josta $\\Delta m = \\dfrac{c_\\text{j} m_\\text{j} \\Delta T_\\text{j}}{s}$\n\n**Muunnokset:** Lämpötilan muutos $\\Delta T_\\text{j} = 0\\,{}^\\circ\\text{C} - (-20\\,{}^\\circ\\text{C}) = 20\\,\\text{K}$ on sama kelvineinä. Sulamislämpö $334\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$ ja lopuksi $1\\,\\text{kg} = 1000\\,\\text{g}$.\n\n**Sijoitus:** $$\\begin{aligned} &\\Delta m \\\\ &= \\dfrac{2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}10\\,\\text{kg} \\cdot 20\\,\\text{K}}{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} \\\\ &= \\dfrac{4200\\,\\text{J}}{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} \\\\ &= 0{,}012575\\,\\text{kg} \\\\ &= 12{,}6\\,\\text{g} \\end{aligned}$$\n\n**Vastaus:** $13\\,\\text{g}$ (tarkasti $12{,}6\\,\\text{g}$), kaksi merkitsevää numeroa, koska jään massa $0{,}10\\,\\text{kg}$ ja lämpötilan muutos $20\\,\\text{K}$ ovat kahdella numerolla; simulaation kymmenesosagramman lukemat eivät lisää laskennan numeroita.\n\n**Järkevyys:** Jään lämmittäminen vie vain $4{,}2\\,\\text{kJ}$, kun $0{,}10\\,\\text{kg}$ jäätä sulattaminen vaatii $33{,}4\\,\\text{kJ}$, joten vaikutus on pieni: $4{,}2 / 334 \\approx 0{,}013\\,\\text{kg}$. Lisäys on positiivinen, koska kylmä jää sulaa vähemmän."
       },

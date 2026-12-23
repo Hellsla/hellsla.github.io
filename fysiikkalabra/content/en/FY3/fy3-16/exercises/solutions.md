@@ -402,7 +402,7 @@ $$
 **Conversions:** A change in temperature is equal in degrees Celsius and in kelvins, $\Delta T = 40\,\text{K}$. Power in $\text{W}$ times time in $\text{s}$ is in joules, so no other conversions are needed.
 **Substitution:** $c = \dfrac{400\,\text{W} \cdot 180\,\text{s}}{2.0\,\text{kg} \cdot 40\,\text{K}} = \dfrac{72\,000\,\text{J}}{80\,\text{kg}\cdot\text{K}} = 900\,\dfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Answer:** $c \approx 900\,\text{J/(kg}\cdot\text{K)}$, two significant figures as in the mass $2.0\,\text{kg}$.
-**Reasonableness:** The value is typical of a metal and equals the specific heat capacity of aluminium, $900\,\text{J/(kg}\cdot\text{K)}$. It is much smaller than that of water, $4190\,\text{J/(kg}\cdot\text{K)}$, as it is for metals. The assumption of no losses makes the true value slightly smaller.
+**Reasonableness:** The value is typical of a metal and equals the specific heat capacity of aluminium, $900\,\text{J/(kg}\cdot\text{K)}$. It is much smaller than that of water, $4190\,\text{J/(kg}\cdot\text{K)}$, as it is for metals. Because losses are neglected, the true value is slightly smaller than the calculated one.
 
 ## fy3-16-L2-10
 **Given:** mass of the ice $m = 0.60\,\text{kg}$, initial temperature $-16\,{}^\circ\text{C}$, transferred power $P = 25\,\text{W}$; reading from the graph, melting all the ice needs an energy $Q$

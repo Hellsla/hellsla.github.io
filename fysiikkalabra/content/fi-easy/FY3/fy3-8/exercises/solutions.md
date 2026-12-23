@@ -305,7 +305,7 @@ Mallivastaus b): ilman pallon laajenemista nousu olisi $\dfrac{22{,}0\,\text{mm}
 Mallivastaus c): vedellä $\gamma = 0{,}21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ tilavuuden kasvu olisi $4{,}2\,\text{mm}^3$. Pallon osuus $0{,}54\,\text{mm}^3$ jättää siitä $3{,}66\,\text{mm}^3$, eli nousuksi tulisi vain $12{,}9\,\text{mm}$. Se on alle viidesosa etanolin noususta.
 
 Asteikko olisi tiheä ja lukemisen epätarkkuus suuri. Lisäksi vesi kutistuu välillä $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ ja jäätyy, joten pylväs ei toimisi kylmässä oikein.
-**Järkevyys:** Asteikon tiheys on $\dfrac{75{,}9\,\text{mm}}{20\,\text{K}} = 3{,}8\,\tfrac{\text{mm}}{\text{K}}$, joten yhden asteen lukeminen onnistuu. Pylvään pituus $76\,\text{mm}$ mahtuu tavalliseen lämpömittariin. Etanolin suhteellinen tilavuuden kasvu on $1{,}1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 2{,}2\,\%$ ja pallon vain $0{,}054\,\%$. Pallon vaikutus on siis pieni, kuten tulos osoittaa.
+**Järkevyys:** Asteikossa yhden kelvinin väli on $\dfrac{75{,}9\,\text{mm}}{20\,\text{K}} = 3{,}8\,\tfrac{\text{mm}}{\text{K}}$, joten yhden asteen lukeminen onnistuu. Pylvään pituus $76\,\text{mm}$ mahtuu tavalliseen lämpömittariin. Etanolin suhteellinen tilavuuden kasvu on $1{,}1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 2{,}2\,\%$ ja pallon vain $0{,}054\,\%$. Pallon vaikutus on siis pieni, kuten tulos osoittaa.
 
 ## fy3-8-L1-09
 **Annettu:** pituus $l_0 = 25\,\text{m}$, lämpötilan muutos $\Delta T = 50\,\text{K}$; taulukosta (MAFY-taulukko, pituuden lämpölaajenemiskertoimia, teräs) $\alpha = 12 \cdot 10^{-6}\,\dfrac{1}{\text{K}}$

@@ -169,6 +169,16 @@
           "Watch the mass of the ice that is left: make it smaller by raising the temperature, and find the point where it disappears.",
           "At this temperature the quantity of heat given out by the water is equal to the quantity needed to melt all the ice: $c_\\text{w} m_\\text{w} \\Delta T_\\text{w} = s m_\\text{i}$."
         ],
+        "mistakes": [
+          {
+            "value": 239,
+            "feedback": "The masses have changed places. The mass that melts is the ice $m_\\text{i} = 0.10\\,\\text{kg}$, and the mass that cools is the water $m_\\text{w} = 0.30\\,\\text{kg}$: $\\Delta T_\\text{w} = \\dfrac{s m_\\text{i}}{c_\\text{w} m_\\text{w}}$."
+          },
+          {
+            "value": 53,
+            "feedback": "You used the specific heat capacity of ice, $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. The water gives off the heat, so use the value for water, $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$."
+          }
+        ],
         "solution": "**Given:** water $m_\\text{w} = 0.30\\,\\text{kg}$, ice $m_\\text{i} = 0.10\\,\\text{kg}$, $T_\\text{i} = 0\\,{}^\\circ\\text{C}$; from the table $c_\\text{w} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. The limit found with the slider lies between $26.5\\,{}^\\circ\\text{C}$ and $27.0\\,{}^\\circ\\text{C}$.\n\n**Find:** the initial temperature $T_\\text{w}$ of the water at which all the ice just melts and the final state is $0\\,{}^\\circ\\text{C}$, in degrees Celsius.\n\n**Principle:** In an insulated container energy is conserved, so the heat given out by the water is equal to the heat taken in by the ice. In the limiting case no ice is left but the meltwater has not yet warmed either, so the final state is exactly $0\\,{}^\\circ\\text{C}$ and all the heat given out by the water is used for melting. The ice is already at $0\\,{}^\\circ\\text{C}$, so it does not need to be warmed.\n\n**Formula:** $c_\\text{w} m_\\text{w} \\Delta T_\\text{w} = s m_\\text{i}$, where $\\Delta T_\\text{w} = T_\\text{w} - 0\\,{}^\\circ\\text{C}$, so $\\Delta T_\\text{w} = \\dfrac{s m_\\text{i}}{c_\\text{w} m_\\text{w}}$\n\n**Conversions:** The temperature fall of the water $T_\\text{w} - 0\\,{}^\\circ\\text{C}$ is the same in kelvins and in degrees Celsius. The latent heat of fusion is $334\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$.\n\n**Substitution:** $\\Delta T_\\text{w} = \\dfrac{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\cdot 0.10\\,\\text{kg}}{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.30\\,\\text{kg}} = \\dfrac{33\\,400\\,\\text{J}}{1257\\,\\tfrac{\\text{J}}{\\text{K}}} = 26.57\\,\\text{K}$, so $T_\\text{w} = 0\\,{}^\\circ\\text{C} + 26.57\\,\\text{K} = 26.57\\,{}^\\circ\\text{C}$\n\n**Answer:** $27\\,{}^\\circ\\text{C}$ (exactly $26.57\\,{}^\\circ\\text{C}$), two significant figures, because the masses $0.30\\,\\text{kg}$ and $0.10\\,\\text{kg}$ have two figures.\n\n**Reasonableness:** The result is inside the interval $26.5\\ldots 27.0\\,{}^\\circ\\text{C}$ found with the slider. Estimate: melting needs $33.4\\,\\text{kJ}$ and three decilitres of water give out about $1.26\\,\\text{kJ}$ per kelvin, so $33.4 / 1.26 \\approx 27\\,\\text{K}$. If the water were warmer, no ice would be left and the final state would be above $0\\,{}^\\circ\\text{C}$."
       }
     },
@@ -239,6 +249,16 @@
         "hints": [
           "Compare the two masses of ice left in the table: one was measured at $0\\,{}^\\circ\\text{C}$ and the other at $-20\\,{}^\\circ\\text{C}$.",
           "The difference is the ice whose melting heat was used to warm the ice: $\\dfrac{c_\\text{i} m_\\text{i} \\Delta T_\\text{i}}{s}$."
+        ],
+        "mistakes": [
+          {
+            "value": 18.5,
+            "feedback": "This is the mass of ice left when the ice starts at $-20\\,{}^\\circ\\text{C}$. The question asked for the difference: subtract the mass of ice left when the ice starts at $0\\,{}^\\circ\\text{C}$."
+          },
+          {
+            "value": 4.2,
+            "feedback": "This is the quantity of heat in kilojoules that is used to warm the ice. The question asked for a mass of ice: divide the heat by the specific latent heat of fusion of ice, $334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$, and convert to grams."
+          }
         ],
         "solution": "**Given:** ice $m_\\text{i} = 0.10\\,\\text{kg}$, initial temperatures $T_1 = 0\\,{}^\\circ\\text{C}$ and $T_2 = -20\\,{}^\\circ\\text{C}$; water $0.30\\,\\text{kg}$, $25\\,{}^\\circ\\text{C}$ stays the same; from the table $c_\\text{i} = 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Find:** the increase $\\Delta m$ in the mass of ice left, in grams, when the ice is at $-20\\,{}^\\circ\\text{C}$ and not at $0\\,{}^\\circ\\text{C}$.\n\n**Principle:** In both experiments the water gives out the same heat. The cold ice uses part of it to warm to $0\\,{}^\\circ\\text{C}$, and the final state is $0\\,{}^\\circ\\text{C}$ because ice is left. That heat does not melt anything, so the mass of ice left unmelted grows by exactly the amount that corresponds to this quantity of heat.\n\n**Formula:** The extra heat $Q = c_\\text{i} m_\\text{i} \\Delta T_\\text{i}$ does not melt ice, so $s\\,\\Delta m = c_\\text{i} m_\\text{i} \\Delta T_\\text{i}$, so $\\Delta m = \\dfrac{c_\\text{i} m_\\text{i} \\Delta T_\\text{i}}{s}$\n\n**Conversions:** The change in temperature $\\Delta T_\\text{i} = 0\\,{}^\\circ\\text{C} - (-20\\,{}^\\circ\\text{C}) = 20\\,\\text{K}$ is the same in kelvins. The latent heat of fusion is $334\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$ and finally $1\\,\\text{kg} = 1000\\,\\text{g}$.\n\n**Substitution:** $$\\begin{aligned} &\\Delta m \\\\ &= \\dfrac{2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.10\\,\\text{kg} \\cdot 20\\,\\text{K}}{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} \\\\ &= \\dfrac{4200\\,\\text{J}}{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} \\\\ &= 0.012575\\,\\text{kg} \\\\ &= 12.6\\,\\text{g} \\end{aligned}$$\n\n**Answer:** $13\\,\\text{g}$ (exactly $12.6\\,\\text{g}$), two significant figures, because the mass of the ice $0.10\\,\\text{kg}$ and the change in temperature $20\\,\\text{K}$ have two figures; the simulation readings to a tenth of a gram do not add figures to the calculation.\n\n**Reasonableness:** Warming the ice takes only $4.2\\,\\text{kJ}$, while melting $0.10\\,\\text{kg}$ of ice needs $33.4\\,\\text{kJ}$, so the effect is small: $4.2 / 334 \\approx 0.013\\,\\text{kg}$. The increase is positive, because cold ice melts less."
       },

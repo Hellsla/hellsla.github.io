@@ -116,7 +116,7 @@
         "mistakes": [
           {
             "value": 92.5,
-            "feedback": "This is power times hours, $25 \\cdot 3.7$. Energy comes out in watts and seconds, so the hours have to be converted into seconds by multiplying by 3600, and the joules are converted into kilojoules."
+            "feedback": "This is power times hours, $25 \\cdot 3.7$. The energy is in joules when watts are multiplied by seconds, so the hours have to be converted into seconds by multiplying by 3600, and the joules are converted into kilojoules."
           },
           {
             "value": 5.55,
@@ -350,26 +350,26 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Two destinations of energy",
-      "prompt": "A $0.60\\,\\text{kg}$ ice pack taken from the freezer is at $-10\\,{}^\\circ\\text{C}$. How much energy is needed for the ice to warm to $0\\,{}^\\circ\\text{C}$ and melt completely into water at $0\\,{}^\\circ\\text{C}$? The specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Give your answer in kilojoules.",
-      "answer": 213,
+      "prompt": "A $0.60\\,\\text{kg}$ ice pack taken from the freezer is at $-18\\,{}^\\circ\\text{C}$. How much energy is needed for the ice to warm to $0\\,{}^\\circ\\text{C}$ and melt completely into water at $0\\,{}^\\circ\\text{C}$? The specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Give your answer in kilojoules.",
+      "answer": 223,
       "unit": "kJ",
       "tolerance": 0.02,
       "hints": [
         "The energy has two destinations that come one after the other: warming and melting.",
         "Warming is $Q_1 = cm\\Delta T$ and melting is $Q_2 = sm$ ($s = 334\\,\\text{kJ/kg}$). The total energy is $Q_1 + Q_2$.",
-        "$Q_1 = 2100 \\cdot 0.60 \\cdot 10\\,\\text{J} = 12.6\\,\\text{kJ}$ and $Q_2 = 334 \\cdot 0.60\\,\\text{kJ} \\approx 200\\,\\text{kJ}$."
+        "$Q_1 = 2100 \\cdot 0.60 \\cdot 18\\,\\text{J} = 22.7\\,\\text{kJ}$ and $Q_2 = 334 \\cdot 0.60\\,\\text{kJ} \\approx 200\\,\\text{kJ}$."
       ],
       "mistakes": [
         {
           "value": 200,
-          "feedback": "You calculated only the melting. The ice is at $-10\\,{}^\\circ\\text{C}$ at the start, and it first has to warm to $0\\,{}^\\circ\\text{C}$, which takes energy $cm\\Delta T$."
+          "feedback": "You calculated only the melting. The ice is at $-18\\,{}^\\circ\\text{C}$ at the start, and it first has to warm to $0\\,{}^\\circ\\text{C}$, which takes energy $cm\\Delta T$."
         },
         {
-          "value": 12.6,
+          "value": 22.7,
           "feedback": "You calculated only the warming of the ice. After that the ice still melts, and melting takes much more energy: $sm$."
         }
       ],
-      "solution": "**Given:** ice $m = 0.60\\,\\text{kg}$, $T_\\text{initial} = -10\\,{}^\\circ\\text{C}$, end result water at $0\\,{}^\\circ\\text{C}$; $c_\\text{ice} = 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$; from the table $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Find:** energy $Q$ needed to warm and melt the ice, in kilojoules\n\n**Principle:** The energy has two destinations, one after the other. First the ice warms from $-10\\,{}^\\circ\\text{C}$ to the melting point $0\\,{}^\\circ\\text{C}$ ($c\\,m\\,\\Delta T$), and only then does it melt at $0\\,{}^\\circ\\text{C}$, when the temperature does not change ($s\\,m$). The total energy is the sum of these.\n\n**Formula:** $Q = Q_1 + Q_2 = c_\\text{ice}\\,m\\,\\Delta T + s\\,m$\n\n**Conversions:** $\\Delta T = 0\\,{}^\\circ\\text{C} - (-10\\,{}^\\circ\\text{C}) = 10\\,\\text{K}$, the same in kelvins. $s = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$ and finally $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Substitution:** $$\\begin{aligned} Q &= 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.60\\,\\text{kg} \\cdot 10\\,\\text{K} \\\\ &+ 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\cdot 0.60\\,\\text{kg} \\\\ &= 12\\,600\\,\\text{J} + 200\\,400\\,\\text{J} \\\\ &= 213\\,000\\,\\text{J} \\\\ &= 213\\,\\text{kJ} \\end{aligned}$$\n\n**Answer:** $210\\,\\text{kJ}$, two significant figures like the mass $0.60\\,\\text{kg}$.\n\n**Reasonableness:** Melting takes $\\tfrac{200.4}{213} \\approx 94\\,\\%$ of the energy, because $s$ is much larger than $c\\,\\Delta T = 21\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Estimate: $0.6 \\cdot 350\\,\\text{kJ} \\approx 210\\,\\text{kJ}$. Melting alone would give $200\\,\\text{kJ}$ and warming alone $12.6\\,\\text{kJ}$, so either one on its own is too small."
+      "solution": "**Given:** ice $m = 0.60\\,\\text{kg}$, $T_\\text{initial} = -18\\,{}^\\circ\\text{C}$, end result water at $0\\,{}^\\circ\\text{C}$; $c_\\text{ice} = 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$; from the table $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Find:** energy $Q$ needed to warm and melt the ice, in kilojoules\n\n**Principle:** The energy has two destinations, one after the other. First the ice warms from $-18\\,{}^\\circ\\text{C}$ to the melting point $0\\,{}^\\circ\\text{C}$ ($c\\,m\\,\\Delta T$), and only then does it melt at $0\\,{}^\\circ\\text{C}$, when the temperature does not change ($s\\,m$). The total energy is the sum of these.\n\n**Formula:** $Q = Q_1 + Q_2 = c_\\text{ice}\\,m\\,\\Delta T + s\\,m$\n\n**Conversions:** $\\Delta T = 0\\,{}^\\circ\\text{C} - (-18\\,{}^\\circ\\text{C}) = 18\\,\\text{K}$, the same in kelvins. $s = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$ and finally $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Substitution:** $$\\begin{aligned} Q &= 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.60\\,\\text{kg} \\cdot 18\\,\\text{K} \\\\ &+ 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\cdot 0.60\\,\\text{kg} \\\\ &= 22\\,680\\,\\text{J} + 200\\,400\\,\\text{J} \\\\ &= 223\\,080\\,\\text{J} \\\\ &\\approx 223\\,\\text{kJ} \\end{aligned}$$\n\n**Answer:** $220\\,\\text{kJ}$, two significant figures like the mass $0.60\\,\\text{kg}$.\n\n**Reasonableness:** Melting takes $\\tfrac{200.4}{223} \\approx 90\\,\\%$ of the energy, because $s$ is much larger than $c\\,\\Delta T \\approx 38\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Estimate: $0.6 \\cdot 370\\,\\text{kJ} \\approx 220\\,\\text{kJ}$. Melting alone would give $200\\,\\text{kJ}$ and warming alone $22.7\\,\\text{kJ}$, so either one on its own is too small."
     },
     {
       "id": "check-3",
