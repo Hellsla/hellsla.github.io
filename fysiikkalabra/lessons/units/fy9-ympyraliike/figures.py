@@ -347,7 +347,7 @@ def geo():
     f.arrow(sx + 14 * tx, sy + 14 * ty, sx + 92 * tx, sy + 92 * ty, COLD, 3, 14)
     f.tex(sx + 92 * tx - 4, sy + 92 * ty - 22, r"\overline{v}", "middle", COLD)
     ux, uy = (cx - sx) / Rg, (cy - sy) / Rg
-    f.arrow(sx + 14 * ux, sy + 14 * uy, sx + 84 * ux, sy + 84 * uy, HOT, 4, 18)
+    f.arrow(sx + 10 * ux, sy + 10 * uy, sx + 84 * ux, sy + 84 * uy, HOT, 4, 18)
     f.tex(sx + 84 * ux + 28, sy + 84 * uy, r"\overline{F}", "middle", HOT)
     # labels
     f.tex(ax + 14, ay - 26, r"\text{antenni}", "start", INK)
