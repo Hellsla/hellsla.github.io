@@ -19,7 +19,7 @@ def title():
     """A balance: four loose nucleons on the lower pan, the same four as a nucleus on the higher pan. No photons."""
     f = Fig("kal-title", 540, "Vaaka: erillään olevat kaksi protonia ja kaksi neutronia painavat enemmän kuin niistä koottu "
             "helium-4-ydin. Kallistus on liioiteltu.", size=30)
-    f.rect(0, 0, 600, 540, "#fffdf8", None, 0, 16)
+    f.rect(0, 0, 600, 540, "none", None, 0, 16)
     cx, cy, half, tilt = 300, 120, 165, math.radians(10)
     f.path("M215,500 L385,500 L360,468 L240,468 Z", METAL_EDGE, INK, 3)
     f.rect(290, cy, 20, 350, ALUMINIUM, INK, 3, 4)
@@ -254,3 +254,7 @@ def n14():
 
 FIGURES = {"n14": n14, "title": title, "defect": defect, "electrons": electrons, "arki": arki, "split": split, "nuclei": nuclei,
            "massat": massat, "reaktio": reaktio, "energia": energia, "curve-rule": curve_rule, "curve-arrows": curve_arrows}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

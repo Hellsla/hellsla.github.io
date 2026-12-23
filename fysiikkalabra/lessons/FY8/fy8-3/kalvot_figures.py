@@ -205,3 +205,7 @@ def bohr():
 
 FIGURES = {"title": title, "lines": lines, "levels": levels, "emit": emit, "mistake": mistake, "series": series,
            "absorb": absorb, "bohr": bohr, "red": red, "red-done": red_done, "photon-in": photon_in}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

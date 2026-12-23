@@ -226,3 +226,18 @@ def two_colours():
 
 FIGURES = {"ilmio": ilmio, "energia": energia, "kuvaaja": kuvaaja, "title": title, "lamps": lamps, "delay": delay, "photons": photons, "split": split, "bright": bright, "mg": mg,
            "cell": cell, "two-colours": two_colours}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}
+
+
+def _scene():
+    """The page's hero without its pale tiled wall."""
+    svg = page.hero()
+    new = re.sub(r'<(rect|path|line)\b[^>]*(#f6f1e6|#e3dccb)[^>]*/>', "", svg)
+    assert new != svg
+    return new
+
+
+FIGURES["scene"] = _scene

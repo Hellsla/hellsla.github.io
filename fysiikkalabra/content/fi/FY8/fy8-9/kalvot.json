@@ -46,7 +46,7 @@
        {"p": "Ajalla $t$ ja puoliintumisajalla on oltava **sama yksikkö**."},
        {"p": "Laki kuvaa **suurta** ydinjoukkoa."}
      ],
-     "right": [{"fig": "fy8-9/kuvaaja", "f": false}],
+     "right": [{"fig": "kalvo/graph-plain", "f": false}],
      "notes": "Eksponentti $t/T_{1/2}$ on kuluneiden puoliintumisaikojen määrä. Sen ei tarvitse olla kokonaisluku."},
 
     {"type": "pohdi", "id": "muisti", "title": "Onko vanha ydin jo vuorossa?", "cols": "c46",

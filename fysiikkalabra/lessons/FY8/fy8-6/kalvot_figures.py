@@ -153,3 +153,7 @@ def ex_sol():
 
 
 FIGURES = {"title": title, "six": six, "circuit": circuit, "energy": energy, "offset": offset, "sovitus": sovitus, "ex-line": ex_line, "ex-sol": ex_sol}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

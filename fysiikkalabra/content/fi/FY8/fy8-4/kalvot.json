@@ -6,7 +6,7 @@
 
     {"type": "pohdi", "id": "kysymys", "title": "Yksi kvantti kerrallaan. Mistä raidat tulevat?", "left": [{"fig": "kalvo/setup", "f": false}, {"p": "Laitteessa on kerrallaan yleensä enintään yksi fotoni tai elektroni. Kulkeeko se vain toisen raon kautta?", "f": false}], "notes": "Kerää veikkaukset taululle. Niihin palataan viimeisellä kalvolla."},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Yksi kvantti kerrallaan: mitä varjostimelle kertyy?", "poster": "fy8-4/buildup", "notes": "Paina ensin Käynnistä ja seuraa yksittäisiä kvantteja, sitten +1000 osumaa. Kokeile fotoneja ja elektroneja."},
+    {"type": "kokeile", "id": "simulaatio", "title": "Yksi kvantti kerrallaan: mitä varjostimelle kertyy?", "poster": "kalvo/screens", "notes": "Paina ensin Käynnistä ja seuraa yksittäisiä kvantteja, sitten +1000 osumaa. Kokeile fotoneja ja elektroneja."},
 
     {"type": "tilanne", "id": "kertyminen", "title": "Osumat kertyvät raidoiksi", "left": [{"fig": "kalvo/buildup", "f": false}, {"p": "Yksittäisen pisteen paikkaa **ei voi ennustaa**, mutta monista pisteistä syntyy raitakuvio."}], "notes": "Sama toistuu elektroneilla. Pisteet on arvottu mallin jakaumasta."},
 
@@ -20,7 +20,7 @@
 
     {"type": "pohdi", "id": "kumpi", "title": "Kumman fotonin liikemäärä on suurempi?", "cols": "c46", "left": [{"p": "Fotonin A aallonpituus on puolet fotonin B aallonpituudesta.", "f": false}, {"p": "**A:** liikemäärä on kaksinkertainen."}, {"p": "Liikemäärä $p = \\dfrac{h}{\\lambda}$ on kääntäen verrannollinen aallonpituuteen."}], "right": [{"fig": "kalvo/two-photons", "f": false}]},
 
-    {"type": "muistiinpano", "id": "compton", "title": "Comptonin ilmiö", "cols": "c46", "left": [{"p": "Röntgenfotoni törmää lähes vapaaseen elektroniin ja luovuttaa sille energiaa ja liikemäärää.", "f": false}, {"p": "Sironneen fotonin aallonpituus on **pidempi**: $\\lambda' > \\lambda$."}, {"math": "hf = hf' + E_\\text{k}", "main": true}, {"math": "\\overline{p} = \\overline{p}' + \\overline{p}_e", "main": true}], "right": [{"fig": "kalvo/compton", "f": false}], "notes": "Aaltomalli ennustaisi saman aallonpituuden kuin tulevalla säteilyllä. Ero kasvaa sirontakulman mukana."},
+    {"type": "muistiinpano", "id": "compton", "title": "Comptonin ilmiö", "cols": "c46", "left": [{"p": "Röntgenfotoni törmää lähes vapaaseen elektroniin ja luovuttaa sille energiaa ja liikemäärää.", "f": false}, {"p": "Sironneen fotonin aallonpituus on **pidempi**: $\\lambda' > \\lambda$."}, {"math": "hf = hf' + E_\\text{k}", "main": true}, {"math": "\\overline{p} = \\overline{p}' + \\overline{p}_e", "main": true}], "right": [{"fig": "kalvo/compton", "crop": "0 0 609 500", "f": false}], "notes": "Aaltomalli ennustaisi saman aallonpituuden kuin tulevalla säteilyllä. Ero kasvaa sirontakulman mukana."},
 
     {"type": "pohdi", "id": "mallit", "title": "Fotonin neljä mallia: mikä selittää mitäkin?", "cols": "c46", "left": [{"p": "Minkä mallin valitset?", "f": false}, {"p": "**Interferenssi ja diffraktio?**", "f": "a"}, {"p": "Kentän tila: aalto.", "f": "a1"}, {"p": "**Valosähköinen ilmiö ja spektriviivat?**", "f": "b"}, {"p": "Kentän kvantti: $hf$.", "f": "b1"}, {"p": "**Yksittäiset osumat ja Compton?**", "f": "c"}, {"p": "Kvanttihiukkanen.", "f": "c1"}, {"p": "**Varausten vuorovaikutus?**", "f": "d"}, {"p": "Fotoni välittäjänä.", "f": "d1"}], "right": [{"fig": "kalvo/models", "f": false}], "notes": "Mikään malli ei yksin ole koko kuva. Fotonilla ei ole lepomassaa eikä se voi olla levossa."},
 

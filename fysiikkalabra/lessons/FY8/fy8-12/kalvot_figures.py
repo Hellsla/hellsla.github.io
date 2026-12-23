@@ -215,7 +215,7 @@ def steril():
     source(f, 20, 110, 100, 180)
     for y in (140, 200, 260):
         photon(f, 140, y, 300, y, GAMMA, 5, 9, 24)
-    f.rect(315, 90, 260, 240, PAPER, INK, 3, 12)
+    f.rect(315, 90, 260, 240, "none", INK, 3, 12)
     for k in range(3):
         y = 125 + 70 * k
         f.rect(360, y, 150, 30, ICE, INK, 2.5, 6)
@@ -230,3 +230,21 @@ def steril():
 
 FIGURES = {"title": title, "lamp": lamp, "opt-all": opt_all, "opt-g": opt_g, "opt-bg": opt_bg, "opt-none": opt_none,
            "skin": skin, "decay": decay, "tube": tube, "layers": layers, "bars": bars, "walls": walls, "steril": steril}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}
+
+
+def _tracks():
+    """The page's track figure without the pale panels and label tags."""
+    svg = PAGE.jaljet()
+    new = svg.replace('fill="#f6f1e6"', 'fill="none"').replace("background:#ffffff;", "")
+    assert new != svg
+    return new
+
+
+FIGURES["tracks"] = _tracks
+
+# the page's figure without white label tags
+FIGURES["energy"] = lambda: PAGE.FIGURES["energia"]().replace("background:#ffffff;", "")

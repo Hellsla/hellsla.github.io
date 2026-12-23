@@ -29,13 +29,14 @@ def title():
     paper = re.search(r'<rect x="0" y="0" width="1200" height="600" fill="([^"]+)"', svg)
     floor = re.search(r'<rect x="0" y="560" width="1200" height="40" fill="([^"]+)"', svg)
     if paper and floor:
-        more = more.replace("#f5f1e8", paper[1]).replace("#cbc3b3", floor[1])
+        more = more.replace("#f5f1e8", "none").replace("#cbc3b3", floor[1])          # no pale wall behind the scene
+        svg = svg.replace(paper[0], paper[0].replace(f'fill="{paper[1]}"', 'fill="none"'))
     end = svg.index(">", svg.index("<svg")) + 1
     return svg[:end] + more + svg[end:]
 
 
 def _nucleon(f, cx, cy, R, kinds, edge):
-    f.circle(cx, cy, R, WHITE, edge, 5)
+    f.circle(cx, cy, R, "none", edge, 5)
     k = R / 98
     pos = [(cx - 40 * k, cy - 22 * k), (cx + 40 * k, cy - 22 * k), (cx, cy + 44 * k)]
     for i in range(3):
@@ -119,7 +120,7 @@ def scales():
         f.circle(100 + 62 * math.cos(a), y + 62 * math.sin(a), 9, COLD, INK, 1.5)
     f.circle(100, y, 7, HOT, INK, 1.5)
     f.line(104, y - 6, 300, y - 88, MUTED, 1.5, "6 5"); f.line(104, y + 6, 300, y + 88, MUTED, 1.5, "6 5")
-    f.circle(300, y, 88, WHITE, MUTED, 1.5)
+    f.circle(300, y, 88, "none", MUTED, 1.5)
     nuc = [(-34, -14, True), (-6, -30, False), (24, -22, True), (-26, 18, False), (4, 4, True), (34, 10, True),
            (-4, 34, True), (26, 38, False)]
     for dx, dy, pr in nuc:
@@ -227,3 +228,7 @@ def proton_share():
 
 FIGURES = {"title": title, "np": np_pair, "charges": charges, "hadrons": hadrons, "annihilation": annihilation, "scales": scales, "qbl": qbl, "mass-bars": mass_bars,
            "proton-mass": proton_mass, "decay": decay, "proton-share": proton_share}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

@@ -32,7 +32,7 @@
 
     {"type": "tilanne", "id": "uraani", "title": "Uraani-235:n fissio",
      "left": [
-       {"fig": "kalvo/fissio", "crop": "5 25 590 265", "f": false},
+       {"fig": "kalvo/fissio", "crop": "5 25 590 308", "f": false},
        {"math": "{}^{1}_{0}\\text{n} + {}^{235}_{92}\\text{U} \\rightarrow {}^{141}_{56}\\text{Ba} + {}^{92}_{36}\\text{Kr} + 3\\,{}^{1}_{0}\\text{n}"},
        {"p": "Kuva on kaavakuva. Massaluku ja varaus säilyvät: $236 = 141 + 92 + 3$ ja $92 = 56 + 36$."}
      ],
