@@ -1,0 +1,400 @@
+{
+ "title": "Spektrit paljastavat atomin energiatasot",
+ "calc": {
+  "dE": "-0.85 - (-1.51)",
+  "lam_um": "6.626e-34*2.998e8/(dE*1.602e-19)*1e6"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY8 · luku 2",
+   "fig": "kalvo/title",
+   "keys": [
+    "Jatkuva spektri, **emissio-** ja **absorptiospektri**",
+    "Atomin **energiatilat**",
+    "Jokaisella alkuaineella **omat viivansa**"
+   ],
+   "notes": "Kerro tunnin kysymys: mitä Auringon valon tummat viivat kertovat?"
+  },
+  {
+   "type": "pohdi",
+   "id": "aurinko",
+   "title": "Miksi Auringon valosta puuttuu värejä?",
+   "left": [
+    {
+     "p": "Auringon valon värikaistan poikki kulkee kapeita tummia viivoja. Kuvassa on vain vedyn viivoja.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/sun-lines",
+     "f": false
+    },
+    {
+     "p": "Osa viivoista on täsmälleen siellä, missä kuuma vetykaasu lähettää kirkasta valoa.",
+     "f": "gas"
+    }
+   ],
+   "notes": "Kerää selityksiä vihkoon tai suullisesti. Älä vastaa vielä: palataan tunnin lopussa."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "Miten aallonpituudet muuttuvat?",
+   "left": [
+    {
+     "p": "Kuumassa vetykaasussa atomit siirtyvät tasolle $n = 2$ tasoilta $n = 3, 4, 5$ ja $6$. Tilan energia on $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy8-2/opt-tasaisesti"
+      },
+      {
+       "fig": "fy8-2/opt-loivenee",
+       "right": true
+      },
+      {
+       "fig": "fy8-2/opt-nousee"
+      },
+      {
+       "fig": "fy8-2/opt-vaakasuora"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** aallonpituus lyhenee, ja peräkkäisten viivojen välit pienenevät."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testataan simulaatiolla."
+  },
+  {
+   "type": "kokeile",
+   "id": "simu",
+   "title": "Siirtymät tasolle 2: mihin viivat tulevat?",
+   "poster": "fy8-2/levels",
+   "notes": "Tila emissio, alempi taso 2; vaihda ylempää tasoa 3 → 6 ja kirjaa aallonpituudet. Sitten absorptio, alempi taso 1."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "spektrit",
+   "title": "Kolme spektriä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Jatkuva spektri:** kuuma kiinteä kappale, esim. hehkulanka. Kaikki värit yhtenäisenä kaistana."
+    },
+    {
+     "p": "**Emissiospektri:** kuuma ohut kaasu. Erillisiä kirkkaita viivoja."
+    },
+    {
+     "p": "**Absorptiospektri:** jatkuva valo kulkee kaasun läpi, joka on lähdettä viileämpää (se voi silti olla kuumaa). Tummia viivoja."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy8-2/spectra",
+     "f": false,
+     "crop": "8 0 584 388"
+    }
+   ],
+   "notes": "Jos näytät kaasupurkausputkea: kaasupurkausputki toimii korkealla jännitteellä ja kuumenee, joten sitä käytetään opettajan ohjeiden mukaan eikä siihen kosketa sen ollessa päällä."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Energiatilat ja fotonin energia",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Atomin elektroniverho voi olla vain tietyissä **energiatiloissa**: perustila ja viritystilat.",
+     "f": false
+    },
+    {
+     "p": "Siirtymässä ylemmästä tilasta alempaan atomi lähettää **yhden fotonin**:"
+    },
+    {
+     "math": "hf = E_\\text{y} - E_\\text{a}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "math": "\\lambda = \\frac{hc}{E_\\text{y} - E_\\text{a}}",
+     "f": "k2"
+    },
+    {
+     "p": "$E_\\text{y}$ ja $E_\\text{a}$: ylemmän ja alemman tilan energia.",
+     "f": "k2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/photon",
+     "f": false
+    }
+   ],
+   "notes": "Energiat ovat negatiivisia, koska nolla on tilanne, jossa elektroni on irronnut atomista. Ennen sijoitusta eV muutetaan jouleiksi."
+  },
+  {
+   "type": "ennusta",
+   "id": "kylma",
+   "title": "Missä kylmän vetykaasun tummat viivat ovat?",
+   "left": [
+    {
+     "fig": "kalvo/cold-gas",
+     "f": false
+    },
+    {
+     "p": "Lampun valossa on myös ultraviolettia. Lähes kaikki atomit ovat tasolla $n = 1$. Ero $n = 1 \\to 2$ on $10{,}2\\,\\text{eV}$; näkyvän valon fotonin energia on $1{,}7$–$3{,}3\\,\\text{eV}$.",
+     "f": false
+    },
+    {
+     "p": "**A** näkyvässä valossa **B** vain ultraviolettialueella **C** kaikkialla",
+     "f": false
+    },
+    {
+     "p": "**B:** perustilasta lähtevät siirtymät vaativat ultraviolettia (tasoille $2$–$6$: $94$–$122\\,\\text{nm}$)."
+    }
+   ],
+   "notes": "Vertaa simulaatioon: absorptio, alempi taso 1."
+  },
+  {
+   "type": "pohdi",
+   "id": "tasmalleen",
+   "title": "Absorboiko atomi fotonin?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Atomilla on vain kaksi energiatilaa. Se on alemmalla tilalla, ja siihen osuu fotoni, jonka energia on $2{,}4\\,\\text{eV}$.",
+     "f": false
+    },
+    {
+     "p": "**Ei.** Tilojen erotus on $1{,}9\\,\\text{eV}$, ei $2{,}4\\,\\text{eV}$."
+    },
+    {
+     "p": "Elektroni ei myöskään irtoa: $-5{,}0\\,\\text{eV} + 2{,}4\\,\\text{eV} < 0$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-levels",
+     "f": false
+    }
+   ],
+   "notes": "Moni ajattelee, että riittävä energia riittää, kuten valosähköisessä ilmiössä. Anna parin perustella ensin."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "absorptio",
+   "title": "Sääntö: energian on täsmättävä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kun elektroni jää atomiin, atomi absorboi fotonin vain, jos sen energia on **täsmälleen** kahden tilan erotus.",
+     "f": false
+    },
+    {
+     "p": "Poikkeus: **ionisoiva** fotoni irrottaa elektronin, ja ylimääräinen energia jää elektronin liike-energiaksi."
+    },
+    {
+     "p": "Virittynyt atomi lähettää fotonin **satunnaiseen suuntaan**. Siksi spektriin jää tumma viiva."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scatter",
+     "f": false
+    }
+   ],
+   "notes": "Tumma viiva ei ole täysin pimeä eikä energia katoa: atomit lähettävät sen uudelleen kaikkiin suuntiin."
+  },
+  {
+   "type": "tilanne",
+   "id": "tunnista",
+   "title": "Mitä ainetta lampussa on?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy8-2/lamp-spectrum",
+     "f": false,
+     "crop": "20 15 560 170"
+    },
+    {
+     "p": "**vety:** $410$, $434$, $486$, $656\\,\\text{nm}$",
+     "f": "t"
+    },
+    {
+     "p": "**helium:** $447$, $471$, $502$, $588$, $668\\,\\text{nm}$",
+     "f": "t"
+    },
+    {
+     "p": "**natrium:** $589\\,\\text{nm}$",
+     "f": "t"
+    },
+    {
+     "p": "**elohopea:** $405$, $436$, $546$, $577$, $579\\,\\text{nm}$",
+     "f": "t"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy8/flame-colours.webp",
+     "alt": "Liekkejä rivissä eri väreissä.",
+     "f": false
+    },
+    {
+     "p": "Kuvassa metallisuoloja sisältäviä liekkejä: jokaisella alkuaineella on omat viivansa, kuin sormenjälki.",
+     "f": false
+    },
+    {
+     "p": "**Elohopeaa:** kaikki viivat löytyvät sen listasta."
+    }
+   ],
+   "notes": "Kaikkien viivojen on täsmättävä: lähellä ei riitä. Viivat 577 ja 579 nm ovat niin lähellä toisiaan, että ne näkyvät kuvassa yhtenä viivana."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Vetyatomin siirtymä 4 → 3",
+   "box": "Esimerkki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vetyatomi siirtyy tasolta $n = 4$ $(-0{,}85\\,\\text{eV})$ tasolle $n = 3$ $(-1{,}51\\,\\text{eV})$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Mikä on lähetetyn fotonin aallonpituus?",
+     "f": false
+    },
+    {
+     "p": "**b)** Voiko viivan nähdä silmällä? Näkyvä valo on $380$–$750\\,\\text{nm}$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex-levels",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "title": "Ratkaisu: siirtymä 4 → 3",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Fotonin energia on tilojen erotus"
+    },
+    {
+     "math": "\\Delta E = -0{,}85\\,\\text{eV} - (-1{,}51\\,\\text{eV}) = {n:dE:2}\\,\\text{eV}"
+    },
+    {
+     "math": "\\lambda = \\frac{hc}{\\Delta E}",
+     "main": true
+    },
+    {
+     "math": "\\lambda = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2{,}998 \\cdot 10^{8}\\,\\text{m/s}}{{n:dE:2} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J}} \\approx {n:lam_um:2}\\,\\mu\\text{m}"
+    },
+    {
+     "h": "b) Verrataan näkyvään alueeseen"
+    },
+    {
+     "p": "${n:lam_um:2}\\,\\mu\\text{m} > 750\\,\\text{nm}$: viiva on infrapunaa."
+    },
+    {
+     "answer": "$\\lambda \\approx {n:lam_um:2}\\,\\mu\\text{m}$; viivaa ei näe."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex-axis",
+     "f": false
+    }
+   ],
+   "notes": "Elektronivoltit jouleiksi ennen sijoitusta. Järkevyys: pieni energiaero antaa pitkän aallonpituuden."
+  },
+  {
+   "type": "tilanne",
+   "id": "fluoresenssi",
+   "title": "Miksi korostuskynä hehkuu UV-valossa?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Fluoresenssi:** aine absorboi lyhytaaltoista valoa ja lähettää heti pidempiaaltoista näkyvää valoa.",
+     "f": false
+    },
+    {
+     "p": "Osa energiasta muuttuu molekyylin sisäenergiaksi."
+    },
+    {
+     "p": "Lähetetyn fotonin energia on pienempi, joten aallonpituus on **pidempi**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fluo",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ensin: voisiko aine lähettää suurienergisempää valoa kuin se saa yhdestä fotonista?"
+  },
+  {
+   "type": "tilanne",
+   "id": "kasvihuone",
+   "title": "Kasvihuonekaasut ja infrapuna",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Myös molekyyleillä on kvantittuneita energiatiloja.",
+     "f": false
+    },
+    {
+     "p": "Näkyvä auringonvalo läpäisee ilmakehän suurelta osin."
+    },
+    {
+     "p": "Maanpinta säteilee infrapunaa. $\\text{CO}_2$ ja vesihöyry absorboivat osan siitä."
+    },
+    {
+     "p": "Kaasut säteilevät infrapunaa kaikkiin suuntiin, **myös takaisin alas**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy8-2/greenhouse",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Palataan Aurinkoon: miksi vedyn viiva on tumma?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kylmä vety ei absorboi näkyvää valoa. Miksi Auringon spektrissä vedyn viiva $656\\,\\text{nm}$ näkyy silti tummana?",
+     "f": false
+    },
+    {
+     "p": "Kaasukehä on pintaa viileämpi, mutta niin kuuma, että pieni osa vetyatomeista on tasolla $n = 2$."
+    },
+    {
+     "p": "Ne absorboivat näkyvää valoa, esimerkiksi siirtymässä $2 \\to 3$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/star",
+     "f": false
+    }
+   ],
+   "notes": "Vertaa tunnin alun selityksiin."
+  }
+ ]
+}
