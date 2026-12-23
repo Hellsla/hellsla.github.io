@@ -80,7 +80,7 @@
 
     {"type": "ennusta", "id": "ennuste", "title": "Air or cladding: when does light stay in the core?", "box": "Predict",
      "left": [
-       {"p": "Light enters the core ($n_1 = 1.48$) at $30^\\circ$ to the axis. Around it is air ($1.00$) or cladding glass ($1.46$).", "f": false},
+       {"p": "Light arrives at the end of the core ($n_1 = 1.48$) at $30^\\circ$ to the axis. Around it is air ($1.00$) or cladding glass ($1.46$).", "f": false},
        {"options": [{"fig": "kalvo/opt-clad"}, {"fig": "kalvo/opt-both"}, {"fig": "kalvo/opt-air", "right": true}, {"fig": "kalvo/opt-none"}], "f": false},
        {"p": "**C:** against air $\\alpha_\\text{r} = {n:sim-ar-1.00:3}^\\circ$, against cladding ${n:sim-ar-1.46:3}^\\circ$. The ray meets the wall at ${n:sim-alpha-30:3}^\\circ$."}
      ],
