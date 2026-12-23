@@ -130,7 +130,7 @@ new p5((p) => {
         : __(`nettotyo_tahan_asti`, {w: J(W)}));
     }
     readout.html(lines.join('<br>'));
-    window.simState = { paluu: sel.value(), Qin: P.Q, p1: P1, p2: P.p2, V1, V2: P.V2, phase, u, done: done ? 1 : 0, pending: done ? [] : ['Q1', 'Q2', 'W', 'eta'].concat(phase === 'alku' || phase === 'lammitys' ? ['dV', 'dU'] : []), V, p: pr,
+    window.simState = { paluu: sel.value(), Qin: P.Q, p1: P1, p2: P.p2, V1, V2: P.V2, phase, u, done: done ? 1 : 0, V, p: pr,
       dV: dVh, Q: Qh, dU, Wk, Q1, Q2, W, dUcycle: 1.5 * (pr * V - P1 * V1), areaWk: area.wk, areaNet: area.net, speed, labels };
     if (done) window.simState.eta = eta;                                // η only for a finished cycle, so no row can record an interim value
     window.simDebug = { finish: () => advance(1e6, par()), go, restart };

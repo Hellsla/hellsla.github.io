@@ -113,7 +113,7 @@ new p5((p) => {
     const T = T0 * E / E0, W = Wm * FJ, Q = Qm * FJ, dU = (E - E0) * FJ;
     window.simState = Object.assign(window.simState && window.simState.labels ? { labels: window.simState.labels } : {}, {
       W, Q, dU, sum: Q + W, T, dT: T - T0, V: 100 * X / L0, p: (E / E0) / (X / L0), push: selPush.value(), wall: selWall.value(),
-      u: U[selPush.value()], moving: move, done: move === 0 && X === XEND, pending: move === 0 && X === XEND ? [] : ['W', 'Q', 'dU', 'dT', 'T', 'p'], t: tSim, qRate, speed, N });
+      u: U[selPush.value()], moving: move, done: move === 0 && X === XEND, t: tSim, qRate, speed, N });
     return window.simState;
   };
 

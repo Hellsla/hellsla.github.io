@@ -101,7 +101,7 @@ new p5((p) => {
     const pPredicted = (N / 100) * (T / 300) / Vrel, vrms = Math.sqrt(parts.reduce((a, q) => a + q.vx * q.vx + q.vy * q.vy, 0) / N);
     const sp = parts.map((q) => Math.hypot(q.vx, q.vy)).sort((a, b) => a - b), vmed = (sp[(N - 1) >> 1] + sp[N >> 1]) / 2;
     const hitRate = tAvg > 0 ? (hbins.reduce((a, b) => a + b, 0) + hcur) / tAvg : 0;   // wall hits per second = flashes
-    window.simState = { N, T, Vrel, pMeasured, pPredicted, ratio: pMeasured / pPredicted, tAvg, settling: tAvg < SETTLE, pending: tAvg < SETTLE ? ['pMeasured', 'hitRate'] : [], vrms, vmed, hitRate, speed };
+    window.simState = { N, T, Vrel, pMeasured, pPredicted, ratio: pMeasured / pPredicted, tAvg, settling: tAvg < SETTLE, vrms, vmed, hitRate, speed };
     return window.simState;
   };
 

@@ -84,7 +84,7 @@ new p5((p) => {
                                  Ek: tx(EkeV, 0), EkJ: sci(Ek, 3), Ep: tx(EpeV, 0), sum: tx(EkeV + EpeV, 0) }));
     window.simState = { U: M.U, dcm: M.dcm, d: M.dcm, dm: M.d, particle: M.key, hiukkanen: M.key, q: M.q, m: M.P.m, E: M.E, F: M.F, a: M.a, tc: M.tc,
                         t: st.t, tns: st.t * 1e9, y: st.y, x: xneg, V, v: st.v, vkms: st.v / 1000, Ek, EkeV, Ep, EpeV,
-                        sumeV: EkeV + EpeV, running: st.running, arrived: st.arrived, pending: st.arrived ? [] : ['tns', 'EkeV', 'EpeV', 'vkms'], labels: null };
+                        sumeV: EkeV + EpeV, running: st.running, arrived: st.arrived, labels: null };
     const cw = (p.canvas && p.canvas.parentElement && p.canvas.parentElement.clientWidth) || document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500; const k = Math.min(2.4, Math.max(1, 600 / cw));
     sk = narrow ? k : 1; fh = narrow ? Math.round(14 * k) : 13; G = narrow ? NARROW : WIDE;

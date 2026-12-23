@@ -487,9 +487,11 @@
         if (!predicted()) { say(msg('predict_first')); return; }
         const S = A.get() || {};
         if (!(vary in S) || measure.some((k) => !(k in S))) { say(msg('exp_no_value')); return; }
-        // a measurement not made yet: the sim names the readings that wait for a run (simState.pending); a run's end result is
-        // null until the run has ended. In a sim without a run null is itself a result (fy7-11), and 0 always is.
-        if (measure.some((k) => (S.pending || []).includes(k) || (S[k] == null && 'running' in S && !S.done))) { say(msg('exp_no_value')); return; }
+        // a measurement not made yet, by what the sims already say: a moving average still filling (settling), a run that has
+        // not reached its end (arrived, done: false), a run's end result that is null. A sim can also name the readings
+        // that wait (pending). In a sim without a run null is itself a result (fy7-11), and 0 always is.
+        const waits = S.settling === true || S.arrived === false || (S.done === false && !('running' in S));
+        if (waits || measure.some((k) => (S.pending || []).includes(k) || (S[k] == null && 'running' in S && !S.done))) { say(msg('exp_no_value')); return; }
         if (P && !(typeof S[P.key] === 'number' && Number.isFinite(S[P.key]))) { say(msg('exp_no_value')); return; }   // the predicted reading does not exist yet (the run has not ended)
         const row = { vary: S[vary] };
         measure.forEach((k) => { row[k] = S[k]; });

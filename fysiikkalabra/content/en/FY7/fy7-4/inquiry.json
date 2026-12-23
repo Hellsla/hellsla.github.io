@@ -147,8 +147,7 @@
       "measure": [
         {
           "key": "lukema",
-          "label": "m (g)",
-          "decimals": 2
+          "label": "m (g)"
         }
       ],
       "min": 4
@@ -196,8 +195,7 @@
       "measure": [
         {
           "key": "lukema",
-          "label": "m (g)",
-          "decimals": 2
+          "label": "m (g)"
         }
       ],
       "min": 2

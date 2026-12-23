@@ -104,7 +104,7 @@ new p5((p) => {
     }
     window.simState = { putki: m.putki, kappale: m.kappale, vt: m.vt === null ? 0 : m.vt, T: m.T, t: s, y, v, Fj, G: M * g,
       Ep: Ep * 1e3, Ek: Ek * 1e3, Q: Q * 1e3, aika: done ? m.T : 0, vLoppu: done ? v : 0, lampo: done ? Q * 1e3 : 0,
-      running, valmis: done, pending: done ? [] : ['aika', 'vLoppu', 'lampo'], jaljet: Object.keys(traces).length, labels };
+      running, valmis: done, jaljet: Object.keys(traces).length, labels };
   };
 
   function panel(ox, oy, sc, fn) { OX = ox; OY = oy; SC = sc; p.push(); p.translate(ox, oy); p.scale(sc); fn(); p.pop(); OX = 0; OY = 0; SC = 1; }

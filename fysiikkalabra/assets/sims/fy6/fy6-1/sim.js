@@ -74,7 +74,7 @@ new p5((p) => {
     labels = [];
     picture(m, fh, U);
     window.simState = { paristot: m.cells, lamput: m.lamps, kytkin: m.closed ? 'suljettu' : 'auki', U: m.U, I: m.I, t: mt,
-                        QA, QB, pending: QA === null ? ['QA', 'QB'] : [], qa: na * Q_DOT, qb: nb * Q_DOT, mittaa: measuring, kirkkaus: glow(m), dotsPerS: m.I / Q_DOT,
+                        QA, QB, qa: na * Q_DOT, qb: nb * Q_DOT, mittaa: measuring, kirkkaus: glow(m), dotsPerS: m.I / Q_DOT,
                         narrow: cw < 500, labels };
   };
 

@@ -142,6 +142,7 @@ letter or place (the validator rejects it).
 - `simState.pending`: a list of the keys that have no measurement yet (`['aika', 'vLoppu']` before the fall ends). Use it when the
   key holds a number before the run (0) or the sim has no `running`.
 - A key that is `null` in a sim with `running`, until `done`.
+- Any key while `settling` is true, `arrived` is false, or `done` is false in a sim without `running`.
 - `0`, and `null` in a sim without a run (fy7-11: the ray does not leave the prism), are results and are recorded.
 
 `measure: [{key, label, decimals: n}]` fixes the decimals of a column when three significant digits lose the result (fy7-4,

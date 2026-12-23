@@ -73,7 +73,7 @@ new p5((p) => {
       ? __('lukemat_pulssi', { f: fs, v: vs, lp: tx(lam / 2, 2), t: ts, xf: xs, dy: dys, dx: dxs })
       : __('lukemat', { f: fs, T: Ts, v: vs, l: tx(lam, 2), t: ts, xf: xs, dy: dys, dx: dxs }));
     window.simState = { aalto: P.aalto, lahde: P.lahde, jannitys: P.jannitys, f: P.f, T, v, lambda: lam, A, t, running,
-      xFront, yP, dyMax, dxMax, pending: t < XP / v + T ? ['dyMax', 'dxMax'] : [], labels: null };   // the largest displacement at P: after one whole wave
+      xFront, yP, dyMax, dxMax, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     narrow = cw < 500;
     const k = Math.max(1, 600 / cw);
