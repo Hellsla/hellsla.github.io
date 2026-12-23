@@ -431,12 +431,12 @@
     {
       "id": "fy5-9-L3-02",
       "level": 3,
-      "text": "Auton massa on $1200\\,\\text{kg}$. Kun $80\\,\\text{kg}$:n matkustaja istuu autoon, auton kori painuu jousituksen varassa $3{,}0\\,\\text{cm}$ alemmas. Mallinnetaan koko auto matkustajineen yhtenä kappaleena yhden jousen varassa. Iskunvaimentimet jätetään huomiotta. Kuinka suuri on korin pystysuoran värähtelyn jaksonaika, kun auto ajaa kuoppaan matkustaja kyydissään?",
-      "answer": 1.389844,
+      "text": "Pienen auton massa on $800\\,\\text{kg}$. Kun kolme matkustajaa istuu autoon, auton kori painuu jousituksen varassa $9{,}5\\,\\text{cm}$ alemmas. Matkustajien massa on yhteensä $240\\,\\text{kg}$. Mallinnetaan koko auto matkustajineen yhtenä kappaleena yhden jousen varassa. Iskunvaimentimet jätetään huomiotta. Kuinka suuri on korin pystysuoran värähtelyn jaksonaika, kun auto ajaa kuoppaan matkustajat kyydissään?",
+      "answer": 1.287143,
       "unit": "s",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 0.3475, "feedback": "Koko auto ja matkustaja värähtelevät. Mikä massa kuuluu kaavaan?"}
+        {"value": 0.6183, "feedback": "Koko auto ja matkustajat värähtelevät. Mikä massa kuuluu kaavaan?"}
       ]
     },
     {

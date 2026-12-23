@@ -34,12 +34,12 @@
     {
       "id": "fy5-14-L1-04",
       "level": 1,
-      "text": "Extension task. An ice-cream van drives straight away from a listener at $15.0\\,\\text{m/s}$ and plays a melody, one note of which is $415\\,\\text{Hz}$. What frequency of this note does a listener at rest hear? The air is calm, and the speed of sound is $340\\,\\text{m/s}$.",
-      "answer": 397,
+      "text": "Extension task. A train travels straight away from a listener at $60.0\\,\\text{m/s}$ and sounds a horn with a frequency of $415\\,\\text{Hz}$. What frequency does a listener at rest hear? The air is calm, and the speed of sound is $340\\,\\text{m/s}$.",
+      "answer": 353,
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 434.2, "feedback": "The source is moving away. Does the heard frequency go up or down?"}
+        {"value": 503.9, "feedback": "The source is moving away. Does the heard frequency go up or down?"}
       ]
     },
     {
@@ -233,12 +233,12 @@
     {
       "id": "fy5-14-L2-03",
       "level": 2,
-      "text": "Extension task. A driver drives at $90.0\\,\\text{km/h}$ straight towards a junction where a stationary warning siren sounds at $650\\,\\text{Hz}$. What frequency does the driver hear? The air is calm, and the speed of sound is $340\\,\\text{m/s}$.",
-      "answer": 698,
+      "text": "Extension task. A train driver drives at $180\\,\\text{km/h}$ straight towards a station where a stationary warning siren sounds at $650\\,\\text{Hz}$. What frequency does the driver hear? The air is calm, and the speed of sound is $340\\,\\text{m/s}$.",
+      "answer": 746,
       "unit": "Hz",
       "tolerance": 0.003,
       "mistakes": [
-        {"value": 602.2, "feedback": "The driver is approaching the siren. Does the listener hear a higher or a lower sound?"}
+        {"value": 554.4, "feedback": "The driver is approaching the siren. Does the listener hear a higher or a lower sound?"}
       ]
     },
     {
@@ -336,11 +336,11 @@
     {
       "id": "fy5-14-L2-07",
       "level": 2,
-      "text": "Extension task. A student solves a problem: a car drives at $30.0\\,\\text{m/s}$ straight towards a listener at rest and sounds a horn with a frequency of $500\\,\\text{Hz}$. The speed of sound is $340\\,\\text{m/s}$.\n\nThe student uses the formula $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ and gets the frequency heard $544\\,\\text{Hz}$.\n\nWhat is the error in the student's solution? Calculate the correct frequency heard.",
+      "text": "Extension task. A student solves a problem: a train travels at $60.0\\,\\text{m/s}$ towards a listener standing at rest beside the track and sounds a horn with a frequency of $500\\,\\text{Hz}$. The speed of sound is $340\\,\\text{m/s}$.\n\nThe student uses the formula $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ and gets the frequency heard $588\\,\\text{Hz}$.\n\nWhat is the error in the student's solution? Calculate the correct frequency heard.",
       "kind": [
         "error"
       ],
-      "answer": 548,
+      "answer": 607,
       "unit": "Hz",
       "tolerance": 0.002
     },

@@ -143,7 +143,7 @@ The larger force $40\,\text{N}$ does not decide the direction of rotation, becau
 **Formula:** $$\begin{aligned} M &= Fr \\ r &= d\sin\alpha \\ M &= Fd\sin\alpha \\ F &= \dfrac{M}{d\sin\alpha} \end{aligned}$$
 **Conversions:** The moment is in newton metres and the distance in metres, so no conversions are needed.
 **Substitution:** $F = \dfrac{50\,\text{Nm}}{0.25\,\text{m}\cdot\sin 60^\circ} = \dfrac{50\,\text{Nm}}{0.2165\,\text{m}} = 230.9\,\text{N}$
-**Answer:** $231\,\text{N} \approx 2.3 \cdot 10^{2}\,\text{N}$, two significant figures like the moment $50\,\text{Nm}$ and the length $0.25\,\text{m}$.
+**Answer:** at least $2.4 \cdot 10^{2}\,\text{N}$, two significant figures like the moment $50\,\text{Nm}$ and the length $0.25\,\text{m}$. The limit $231\,\text{N}$ is rounded up, because a smaller force does not turn the valve.
 **Reasonableness:** With a perpendicular pull, $50\,\text{Nm} : 0.25\,\text{m} = 200\,\text{N}$ would be enough. An oblique pull needs more, because the lever arm is only $\sin 60^\circ \approx 0.87$ times the length of the lever: $200\,\text{N} : 0.87 \approx 230\,\text{N}$, the same as $231\,\text{N}$ to the accuracy of the roundings.
 
 ## fy5-1-L2-05
@@ -187,18 +187,18 @@ The force is perpendicular to the handle, so the correct lever arm is the distan
 **Reasonableness:** The correct lever arm is shorter than the measured one, so the correct moment is smaller than the student's result: $21.6\,\text{Nm} < 24.3\,\text{Nm}$. Check: $90\,\text{N}\cdot 0.240\,\text{m}$ is about $90\cdot 0.24 \approx 22$, and the size of the error is $90\,\text{N}\cdot 0.030\,\text{m} = 2.7\,\text{Nm}$, the same as the difference $24.3\,\text{Nm} - 21.6\,\text{Nm}$.
 
 ## fy5-1-L3-01
-**Given:** force of the foot $F = 500\,\text{N}$ straight down, distance of the pedal from the axis $d = 0.175\,\text{m}$, crank $45^\circ$ below the horizontal
+**Given:** force of the foot $F = 500\,\text{N}$ straight down, distance of the pedal from the axis $d = 0.175\,\text{m}$, crank $30^\circ$ below the horizontal
 **Find:** moment $M$ of the force about the axis of the crank in the unit $\text{Nm}$, and the positions in which the moment is greatest and zero
 **Principle:** The crank rotates about its axis, so the turning effect of the foot's force is given by its moment $M = Fr$. The force is vertical, so its line of action is the vertical line through the pedal, and the lever arm is the horizontal distance of the pedal from the axis.
 
-It is greatest when the crank is horizontal ($r = d$) and zero when the crank is vertical, because then the line of action passes through the axis. In the position $45^\circ$ the horizontal distance is the side adjacent to the angle.
-**Formula:** $$\begin{aligned} M &= Fr \\ r &= d\cos 45^\circ \\ M &= Fd\cos 45^\circ \end{aligned}$$
+It is greatest when the crank is horizontal ($r = d$) and zero when the crank is vertical, because then the line of action passes through the axis. In the position $30^\circ$ the horizontal distance is the side adjacent to the angle.
+**Formula:** $$\begin{aligned} M &= Fr \\ r &= d\cos 30^\circ \\ M &= Fd\cos 30^\circ \end{aligned}$$
 **Conversions:** The force is in newtons and the distance in metres, so no conversions are needed.
-**Substitution:** $M = 500\,\text{N}\cdot 0.175\,\text{m}\cdot\cos 45^\circ = 87.5\,\text{Nm}\cdot 0.7071 = 61.87\,\text{Nm}$
-**Answer:** $61.9\,\text{Nm}$, three significant figures like the distance $0.175\,\text{m}$. The moment is greatest, $87.5\,\text{Nm}$, when the crank is horizontal pointing forwards, and zero when the crank points straight down or up.
+**Substitution:** $M = 500\,\text{N}\cdot 0.175\,\text{m}\cdot\cos 30^\circ = 87.5\,\text{Nm}\cdot 0.8660 = 75.78\,\text{Nm}$
+**Answer:** $75.8\,\text{Nm}$, three significant figures like the distance $0.175\,\text{m}$. The moment is greatest, $87.5\,\text{Nm}$, when the crank is horizontal pointing forwards, and zero when the crank points straight down or up.
 **Reasonableness:** The result lies between the moment of a horizontal crank, $87.5\,\text{Nm}$, and zero, as it should.
 
-The formula $r = d\sin\alpha$ gives the same: the angle between the force and the extension of the crank is $45^\circ$, and $\sin 45^\circ = \cos 45^\circ$. This is why the same vertical force gives the greatest moment when the crank is horizontal at the front, that is, pointing in the direction of travel.
+The formula $r = d\sin\alpha$ gives the same: the angle between the force and the extension of the crank is $60^\circ$, and $\sin 60^\circ = \cos 30^\circ$. This is why the same vertical force gives the greatest moment when the crank is horizontal at the front, that is, pointing in the direction of travel.
 
 ## fy5-1-L3-02
 **Given:** adult's force $F_1 = 50\,\text{N}$ and lever arm $r_1 = 0.40\,\text{m}$, child's force $F_2 = 20\,\text{N}$; both push perpendicular to the gate

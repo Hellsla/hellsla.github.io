@@ -10,20 +10,20 @@ a = {}
 a["fy5-14-L1-01"] = 2 * 86.0 / 0.505                      # echo: v = 2d/t = 172,0 m / 0,505 s = 340,6 m/s -> 341 m/s
 a["fy5-14-L1-02"] = V / 45.0e3 * 1000                     # bat 45,0 kHz: λ = v/f = 7,556 mm -> 7,56 mm
 a["fy5-14-L1-03"] = 4 * 147                               # f4 = 4 f1 = 588 Hz
-a["fy5-14-L1-04"] = 415 * V / (V + 15.0)                  # ice-cream van receding: 415 · 340/355 = 397,5 Hz -> 397 Hz
+a["fy5-14-L1-04"] = 415 * V / (V + 60.0)                  # train receding: 415 · 340/400 = 352,75 Hz -> 353 Hz (listener formula would give 342 Hz)
 # L1-05 classification (answer in words): 12 Hz infra, 440 Hz audible, 35 kHz ultra, 2,5 MHz ultra
 a["fy5-14-L1-08"] = 1 / abs(392 - 398)                    # beats: f_h = 6 Hz, T_h = 1/6 s = 0,167 s
 # L1-06, L1-07 multiple choice (answers in words): pitch = frequency; approaching source: constant f > f0
 # Level 2: two steps, a conversion or a rearrangement
 a["fy5-14-L2-01"] = 262 - 15 / 5.0                        # piano: 15 beats in 5,0 s: f_h = 3,0 Hz; the string is lower: 259 Hz
 a["fy5-14-L2-02"] = 1480 / (V / 0.850)                    # f = 340/0,850 = 400 Hz is kept; in water λ = 1480/400 = 3,70 m
-a["fy5-14-L2-03"] = 650 * (V + 90.0 / 3.6) / V            # driver 90,0 km/h = 25,0 m/s towards a siren: 697,8 Hz -> 698 Hz
+a["fy5-14-L2-03"] = 650 * (V + 180 / 3.6) / V            # train driver 180 km/h = 50,0 m/s towards a siren: 745,6 Hz -> 746 Hz (source formula would give 762 Hz)
 a["fy5-14-L2-04"] = V * (425 / 398 - 1)                   # receding source, f0 = 425 Hz, heard 398 Hz: v_s = 23,07 m/s -> 23 m/s
 _fka = (431 + 429 + 432 + 430) / 4                        # horn approaching: mean 430,5 Hz
 a["fy5-14-L2-05"] = V * (1 - 392 / _fka)                  # v_s = V (1 - f0/f_ka) = 30,41 m/s -> 30,4 m/s
 # L2-06 spectrum peaks 262, 524, 785, 1047, 1309 Hz: f1 = 1309/5 = 261,8 Hz -> 262 Hz
 a["fy5-14-L2-06"] = round(1309 / 5)
-a["fy5-14-L2-07"] = 500 * V / (V - 30.0)                  # source approaching (not the listener formula): 548,4 Hz -> 548 Hz
+a["fy5-14-L2-07"] = 500 * V / (V - 60.0)                  # source approaching (not the listener formula, 588 Hz): 607,1 Hz -> 607 Hz
 # Level 3: reasoning or an unfamiliar context
 # L3-01 siren 476 Hz approaching and 404 Hz receding: f1/f2 = (v + v_s)/(v − v_s) -> v_s = v (f1 − f2)/(f1 + f2)
 a["fy5-14-L3-01"] = V * (476 - 404) / (476 + 404)         # 27,82 m/s -> 28 m/s

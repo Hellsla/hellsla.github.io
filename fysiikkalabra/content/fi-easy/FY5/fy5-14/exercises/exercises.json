@@ -34,12 +34,12 @@
     {
       "id": "fy5-14-L1-04",
       "level": 1,
-      "text": "Syventävä tehtävä. Jäätelöauto ajaa suoraan poispäin kuulijasta nopeudella $15{,}0\\,\\text{m/s}$ ja soittaa melodiaa. Yksi melodian sävel on $415\\,\\text{Hz}$. Minkä taajuuden paikallaan oleva kuulija kuulee tästä sävelestä? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
-      "answer": 397,
+      "text": "Syventävä tehtävä. Juna ajaa suoraan poispäin kuulijasta nopeudella $60{,}0\\,\\text{m/s}$ ja antaa äänimerkin. Äänimerkin taajuus on $415\\,\\text{Hz}$. Minkä taajuuden paikallaan oleva kuulija kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+      "answer": 353,
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 434.2, "feedback": "Lähde menee pois päin. Kasvaako vai pieneneekö kuultu taajuus?"}
+        {"value": 503.9, "feedback": "Lähde menee pois päin. Kasvaako vai pieneneekö kuultu taajuus?"}
       ]
     },
     {
@@ -233,12 +233,12 @@
     {
       "id": "fy5-14-L2-03",
       "level": 2,
-      "text": "Syventävä tehtävä. Autoilija ajaa nopeudella $90{,}0\\,\\text{km/h}$ suoraan kohti risteystä, jossa paikallaan oleva hälytyssireeni soi taajuudella $650\\,\\text{Hz}$. Minkä taajuuden autoilija kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
-      "answer": 698,
+      "text": "Syventävä tehtävä. Junan kuljettaja ajaa nopeudella $180\\,\\text{km/h}$ suoraan kohti asemaa, jossa paikallaan oleva hälytyssireeni soi taajuudella $650\\,\\text{Hz}$. Minkä taajuuden kuljettaja kuulee? Ilma on tyyntä, ja äänen nopeus on $340\\,\\text{m/s}$.",
+      "answer": 746,
       "unit": "Hz",
       "tolerance": 0.003,
       "mistakes": [
-        {"value": 602.2, "feedback": "Autoilija lähestyy sireeniä. Kuuleeko hän korkeamman vai matalamman äänen?"}
+        {"value": 554.4, "feedback": "Kuljettaja lähestyy sireeniä. Kuuleeko hän korkeamman vai matalamman äänen?"}
       ]
     },
     {
@@ -336,11 +336,11 @@
     {
       "id": "fy5-14-L2-07",
       "level": 2,
-      "text": "Syventävä tehtävä. Opiskelija ratkaisee tehtävän: auto ajaa nopeudella $30{,}0\\,\\text{m/s}$ suoraan kohti paikallaan olevaa kuulijaa ja soittaa torvea, jonka taajuus on $500\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nOpiskelija käyttää kaavaa $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ ja saa kuulluksi taajuudeksi $544\\,\\text{Hz}$.\n\nMikä virhe opiskelijan ratkaisussa on? Laske oikea kuultu taajuus.",
+      "text": "Syventävä tehtävä. Opiskelija ratkaisee tehtävän: juna ajaa nopeudella $60{,}0\\,\\text{m/s}$ kohti kuulijaa, joka seisoo paikallaan radan vieressä, ja soittaa torvea, jonka taajuus on $500\\,\\text{Hz}$. Äänen nopeus on $340\\,\\text{m/s}$.\n\nOpiskelija käyttää kaavaa $f = f_0 \\cdot \\tfrac{v + v_\\text{H}}{v}$ ja saa kuulluksi taajuudeksi $588\\,\\text{Hz}$.\n\nMikä virhe opiskelijan ratkaisussa on? Laske oikea kuultu taajuus.",
       "kind": [
         "error"
       ],
-      "answer": 548,
+      "answer": 607,
       "unit": "Hz",
       "tolerance": 0.002
     },

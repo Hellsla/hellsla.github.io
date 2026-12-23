@@ -29,14 +29,14 @@
 **Järkevyys:** Sarjan jäsenet ovat $147\,\text{Hz}$, $294\,\text{Hz}$, $441\,\text{Hz}$ ja $588\,\text{Hz}$, joten neljäs jäsen on kahden oktaavin päässä perustaajuudesta: kaksi kaksinkertaistusta antaa nelinkertaisen taajuuden.
 
 ## fy5-14-L1-04
-**Annettu:** sävelen taajuus $f_0 = 415\,\text{Hz}$, auton nopeus $v_\text{L} = 15{,}0\,\text{m/s}$ poispäin kuulijasta, äänen nopeus $v = 340\,\text{m/s}$
+**Annettu:** äänimerkin taajuus $f_0 = 415\,\text{Hz}$, junan nopeus $v_\text{L} = 60{,}0\,\text{m/s}$ poispäin kuulijasta, äänen nopeus $v = 340\,\text{m/s}$
 **Kysytty:** kuultu taajuus $f$
 **Periaate:** Äänilähde liikkuu ja kuulija on paikallaan, joten käytetään liikkuvan lähteen Dopplerin kaavaa. Lähde loittonee, joten aaltorintamat harvenevat sen takana ja kuultu taajuus on pienempi kuin $f_0$: nimittäjään tulee plusmerkki.
 **Kaava:** $$\begin{aligned} f &= \dfrac{v}{\lambda} \\ \lambda &= (v + v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f &= f_0 \cdot \dfrac{v}{v + v_\text{L}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: nopeudet ovat yksikössä $\text{m/s}$ ja taajuus hertseinä.
-**Sijoitus:** $f = 415\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{340\,\text{m/s} + 15{,}0\,\text{m/s}} = 415\,\text{Hz} \cdot \dfrac{340}{355} = 397{,}46\,\text{Hz}$
-**Vastaus:** $397\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Taajuus laskee, koska lähde loittonee. Auton nopeus on noin $4{,}4\,\%$ äänen nopeudesta, ja taajuus laskee noin $\tfrac{415 - 397}{415} \approx 4{,}3\,\%$, eli muutos on samaa kokoluokkaa kuin nopeuksien suhde.
+**Sijoitus:** $f = 415\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{340\,\text{m/s} + 60{,}0\,\text{m/s}} = 415\,\text{Hz} \cdot \dfrac{340}{400} = 352{,}75\,\text{Hz}$
+**Vastaus:** $353\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
+**Järkevyys:** Taajuus laskee, koska lähde loittonee. Junan nopeus on noin $18\,\%$ äänen nopeudesta, ja taajuus laskee noin $\tfrac{415 - 353}{415} \approx 15\,\%$, eli muutos on samaa kokoluokkaa kuin nopeuksien suhde.
 
 ## fy5-14-L1-05
 **Kysytty:** kunkin äänen luokka: infraääni, kuultava ääni tai ultraääni
@@ -79,14 +79,14 @@ Väite 5 on tosi. Ohitushetkellä taajuus laskee. Loittonevan auton takana aallo
 **Järkevyys:** Ääni kulkee vedessä $\tfrac{1480}{340} \approx 4{,}4$ kertaa nopeammin kuin ilmassa, ja samalla taajuudella aallonpituus kasvaa samassa suhteessa: $0{,}850\,\text{m} \cdot 4{,}35 \approx 3{,}7\,\text{m}$.
 
 ## fy5-14-L2-03
-**Annettu:** sireenin taajuus $f_0 = 650\,\text{Hz}$, autoilijan nopeus $v_\text{H} = 90{,}0\,\text{km/h}$ kohti sireeniä, äänen nopeus $v = 340\,\text{m/s}$
-**Kysytty:** autoilijan kuulema taajuus $f$
-**Periaate:** Lähde on paikallaan ja kuulija liikkuu, joten aallonpituus ei muutu, mutta autoilija kohtaa aaltorintamat useammin, koska ne lähestyvät häntä nopeudella $v + v_\text{H}$. Käytetään liikkuvan kuulijan Dopplerin kaavaa lähestymisen plusmerkillä.
+**Annettu:** sireenin taajuus $f_0 = 650\,\text{Hz}$, kuljettajan nopeus $v_\text{H} = 180\,\text{km/h}$ kohti sireeniä, äänen nopeus $v = 340\,\text{m/s}$
+**Kysytty:** kuljettajan kuulema taajuus $f$
+**Periaate:** Lähde on paikallaan ja kuulija liikkuu, joten aallonpituus ei muutu, mutta kuljettaja kohtaa aaltorintamat useammin, koska ne lähestyvät häntä nopeudella $v + v_\text{H}$. Käytetään liikkuvan kuulijan Dopplerin kaavaa lähestymisen plusmerkillä.
 **Kaava:** $$\begin{aligned} v_\text{rel} &= v + v_\text{H} \\ \lambda &= v T_0 = \dfrac{v}{f_0} \\ f &= \dfrac{v_\text{rel}}{\lambda} \\ f &= f_0 \cdot \dfrac{v + v_\text{H}}{v} \end{aligned}$$
-**Muunnokset:** $v_\text{H} = 90{,}0\,\tfrac{\text{km}}{\text{h}} = 90{,}0 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 25{,}0\,\tfrac{\text{m}}{\text{s}}$
-**Sijoitus:** $f = 650\,\text{Hz} \cdot \dfrac{340\,\text{m/s} + 25{,}0\,\text{m/s}}{340\,\text{m/s}} = 650\,\text{Hz} \cdot \dfrac{365}{340} = 697{,}79\,\text{Hz}$
-**Vastaus:** $698\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Taajuus nousee, koska autoilija lähestyy. Nousu on $f_0 \cdot \tfrac{v_\text{H}}{v} = 650\,\text{Hz} \cdot \tfrac{25{,}0}{340} \approx 48\,\text{Hz}$, mikä on noin $7\,\%$ kuten nopeuksien suhde $\tfrac{25}{340}$.
+**Muunnokset:** $v_\text{H} = 180\,\tfrac{\text{km}}{\text{h}} = 180 \cdot \tfrac{1000\,\text{m}}{3600\,\text{s}} = 50{,}0\,\tfrac{\text{m}}{\text{s}}$
+**Sijoitus:** $f = 650\,\text{Hz} \cdot \dfrac{340\,\text{m/s} + 50{,}0\,\text{m/s}}{340\,\text{m/s}} = 650\,\text{Hz} \cdot \dfrac{390}{340} = 745{,}59\,\text{Hz}$
+**Vastaus:** $746\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
+**Järkevyys:** Taajuus nousee, koska kuljettaja lähestyy. Nousu on $f_0 \cdot \tfrac{v_\text{H}}{v} = 650\,\text{Hz} \cdot \tfrac{50{,}0}{340} \approx 96\,\text{Hz}$, mikä on noin $15\,\%$ kuten nopeuksien suhde $\tfrac{50}{340}$.
 
 ## fy5-14-L2-04
 **Annettu:** moottorin taajuus paikallaan $f_0 = 425\,\text{Hz}$, kuultu taajuus auton loitotessa $f = 398\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$
@@ -170,15 +170,15 @@ Vain parittomat monikerrat ovat toisesta päästä suljetun putken ominaistaajuu
 **Järkevyys:** Monikerrat $2 \cdot 262\,\text{Hz} = 524\,\text{Hz}$ ja $5 \cdot 262\,\text{Hz} = 1310\,\text{Hz}$ vastaavat taulukon piikkejä. Pienet erot johtuvat siitä, että FFT lukee taajuudet noin hertsin tarkkuudella. Taajuus $262\,\text{Hz}$ on keski-C:n kohdalla, joka sopii molemmille soittimille.
 
 ## fy5-14-L2-07
-**Annettu:** auton nopeus $v_\text{L} = 30{,}0\,\text{m/s}$, torven taajuus $f_0 = 500\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$, opiskelijan tulos $544\,\text{Hz}$
+**Annettu:** junan nopeus $v_\text{L} = 60{,}0\,\text{m/s}$, torven taajuus $f_0 = 500\,\text{Hz}$, äänen nopeus $v = 340\,\text{m/s}$, opiskelijan tulos $588\,\text{Hz}$
 **Kysytty:** opiskelijan virhe ja oikea kuultu taajuus $f$
-**Periaate:** Opiskelija käytti kaavaa, joka koskee liikkuvaa kuulijaa. Tässä kuulija on paikallaan ja äänilähde eli auto liikkuu, joten pätee liikkuvan lähteen kaava. Lähteen liike lyhentää aallonpituutta lähteen edessä ($\lambda = (v - v_\text{L}) T_0$), kun taas kuulijan liike ei muuta aallonpituutta. Auto lähestyy, joten merkki valitaan niin, että $f > f_0$.
+**Periaate:** Opiskelija käytti kaavaa, joka koskee liikkuvaa kuulijaa. Tässä kuulija on paikallaan ja äänilähde eli juna liikkuu, joten pätee liikkuvan lähteen kaava. Lähteen liike lyhentää aallonpituutta lähteen edessä ($\lambda = (v - v_\text{L}) T_0$), kun taas kuulijan liike ei muuta aallonpituutta. Juna lähestyy, joten merkki valitaan niin, että $f > f_0$.
 **Kaava:** $$\begin{aligned} f &= \dfrac{v}{\lambda} \\ \lambda &= (v - v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f &= f_0 \cdot \dfrac{v}{v - v_\text{L}} \end{aligned}$$
 **Muunnokset:** Ei tarvita: nopeudet ovat jo yksikössä m/s.
 **Sijoitus:**
-$\begin{aligned} f &= 500\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{(340 - 30{,}0)\,\text{m/s}} \\ &= 500\,\text{Hz} \cdot \dfrac{340}{310{,}0} \\ &= 548{,}4\,\text{Hz} \end{aligned}$
-**Vastaus:** $548\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Opiskelijan arvo $544\,\text{Hz}$ on noin $4\,\text{Hz}$ liian pieni.
-**Järkevyys:** Taajuus nousee, koska auto lähestyy: $548\,\text{Hz} > 500\,\text{Hz}$. Pienen nopeuden arvio $f_0 \cdot \tfrac{v_\text{L}}{v} = 500\,\text{Hz} \cdot \tfrac{30{,}0}{340} \approx 44\,\text{Hz}$ on lähellä todellista nousua $48\,\text{Hz}$, ja todellinen nousu on hieman suurempi, koska nimittäjässä on $v - v_\text{L}$.
+$\begin{aligned} f &= 500\,\text{Hz} \cdot \dfrac{340\,\text{m/s}}{(340 - 60{,}0)\,\text{m/s}} \\ &= 500\,\text{Hz} \cdot \dfrac{340}{280{,}0} \\ &= 607{,}1\,\text{Hz} \end{aligned}$
+**Vastaus:** $607\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Opiskelijan arvo $588\,\text{Hz}$ on noin $19\,\text{Hz}$ liian pieni.
+**Järkevyys:** Taajuus nousee, koska juna lähestyy: $607\,\text{Hz} > 500\,\text{Hz}$. Pienen nopeuden arvio $f_0 \cdot \tfrac{v_\text{L}}{v} = 500\,\text{Hz} \cdot \tfrac{60{,}0}{340} \approx 88\,\text{Hz}$ on samaa suuruusluokkaa kuin todellinen nousu $107\,\text{Hz}$, ja todellinen nousu on suurempi, koska nimittäjässä on $v - v_\text{L}$.
 
 ## fy5-14-L3-04
 **Annettu:** anturin taajuus $f_0 = 4{,}00\,\text{MHz} = 4{,}00 \cdot 10^6\,\text{Hz}$, äänen nopeus kudoksessa $v = 1540\,\text{m/s}$, taajuuden muutokset $\Delta f$ taulukossa, veri virtaa suoraan kohti anturia
