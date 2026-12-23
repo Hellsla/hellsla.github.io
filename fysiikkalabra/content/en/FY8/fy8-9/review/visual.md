@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c6571058d8294089
+CONTENT-HASH: 9e6c4cfbd81f237a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim canvas, 390 px — decayed nuclei are rings about 6 px across, so the grey ring against the orange disc is slim but readable. No change needed.
+- [Minor] worked solution of the fit task, reasonableness — "half of it, 188, falls, when …, between" reads awkwardly — "Subtracting the background from the table values too, half of it, 188, falls between $60\,\text{s}$ … and $80\,\text{s}$ …".
 
 ## Checked
-- Delta round 2: the changed sentence in the calculation box (inquiry.json simulaatio.calc), plus the drawing-code changes since round 1 (before/after images not opened; I judged the current captures).
-- The new sentence reads correctly: "every nucleus that has not yet decayed decays in the next short interval $\Delta t$ with the probability $\lambda \Delta t$, however long it has survived". The maths is unchanged and in LaTeX. The box is collapsed in the captures, so I judged it from the source diff.
-- fy8-9-sim-t100-390 (tray, rings, glow, graph with halo point, controls, readout, the three collapsed boxes; no clipping).
-- fy8-9-sim-t50-1280 (grid and graph side by side, curve over the dashed law, T_1/2 guide lines, readout, controls).
-- fy8-9-stage-tutki-390-3 (layout around the experiments survived).
+- Batch delta review: changed passages captured at 390 px from the built en page (details and choices opened; scratchpad snip-les9-en); no KaTeX errors, page width 390.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

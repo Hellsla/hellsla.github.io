@@ -268,7 +268,7 @@
             "feedback": "This model predicts that the wavelength of the scattered radiation is $0.0711\\,\\text{nm}$ in all directions. In the table it grows with the scattering angle up to $0.0760\\,\\text{nm}$, so the wave model alone is not enough."
           },
           {
-            "text": "Photon model: the photon collides with the electron and gives it part of its energy, the more the sharper it rebounds.",
+            "text": "Photon model: the photon collides with the electron and gives it part of its energy, the more, the more sharply it rebounds.",
             "correct": true,
             "feedback": "Correct. The energy $hf' = \\tfrac{hc}{\\lambda'}$ of the scattered photon is smaller than that of the incident one, so the wavelength is longer. A photon rebounding straight backwards gives up the most energy and momentum, so its $\\lambda'$ is the greatest. This is the Compton effect."
           },

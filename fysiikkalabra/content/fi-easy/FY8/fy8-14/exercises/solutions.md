@@ -81,7 +81,7 @@
 
 **Vastaus:** $32\,\text{kBq}$. Vastauksessa on kaksi merkitsevää numeroa, kuten aktiivisuudessa $37\,\text{kBq}$.
 
-**Järkevyys:** Sata vuotta on alle neljäsosa puoliintumisajasta. Aktiivisuus ei ehdi puolittua, vaan se pienenee selvästi alle $50\,\%$: se pieneni noin $15\,\%$. Siksi savuilmaisimen lähde toimii koko laitteen käyttöiän.
+**Järkevyys:** Sata vuotta on alle neljäsosa puoliintumisajasta. Aktiivisuus ei ehdi puolittua, vaan se pienenee selvästi vähemmän kuin $50\,\%$: se pieneni noin $15\,\%$. Siksi savuilmaisimen lähde toimii koko laitteen käyttöiän.
 
 ## fy8-14-L2-01
 **Annettu:** elävän puun hiilen aktiivisuus $A_0 = 0{,}23\,\text{Bq}$ grammaa kohti, löydön aktiivisuus $A = 0{,}029\,\text{Bq}$ grammaa kohti, hiili-14:n puoliintumisaika $T_{1/2} = 5700\,\text{a}$
@@ -219,7 +219,7 @@ $$
 
 **Vastaus:** noin $8{,}9$. Vastauksessa on kaksi merkitsevää numeroa, kuten puoliintumispaksuuksissa $1{,}8\,\text{cm}$ ja $0{,}27\,\text{cm}$.
 
-**Järkevyys:** Kalkkeumassa on noin $3{,}7$ puoliintumispaksuutta. Pehmytkudoksessa olisi ollut noin $0{,}56$. Säde B puolittuu siis noin kolme kertaa useammin, ja $2^3 = 8$. Pienellä energialla kontrasti on suuri. Siksi pienetkin kalkkeumat näkyvät mammografiassa.
+**Järkevyys:** Kalkkeumassa on noin $3{,}7$ puoliintumispaksuutta. Pehmytkudoksessa olisi ollut noin $0{,}56$. Säde B puolittuu siis noin kolme kertaa enemmän kuin säde A, ja $2^3 = 8$. Pienellä energialla kontrasti on suuri. Siksi pienetkin kalkkeumat näkyvät mammografiassa.
 
 ## fy8-14-L3-03
 **Annettu:** lyijyn puoliintumispaksuus fotoneille, joiden energia on $511\,\text{keV}$, $d_{1/2} = 3{,}9\,\text{mm}$, läpi pääsevä osuus ${I : I_0} = 5{,}0\,\% = 0{,}050$
@@ -252,7 +252,7 @@ $$
 
 **Periaate:** Positroni on varattu hiukkanen. Se pysähtyy kudoksessa jo muutaman millimetrin matkalla ja annihiloituu elektronin kanssa. Annihilaatiossa hiukkaset häviävät ja niistä syntyy säteilyä. Alussa liikemäärä on lähes nolla. Siksi syntyy kaksi fotonia, jotka lähtevät vastakkaisiin suuntiin. Niillä on sama energia $E_\gamma = m_e c^2 = 511\,\text{keV}$.
 
-**Mallivastaus:** Positroni annihiloituu elektronin kanssa kahdeksi vastakkaiseksi fotoniksi. Fotonien yhdistävä jana kulkee lähteen kautta. Ilmaisin havaitsee fotonit yhtä aikaa, ja lähde on tällä janalla. Kun piirretään monta janaa, niiden leikkauskohta näyttää merkkiaineen paikan. Ilmaisin ei havaitse positronia itseään. Positroni pysähtyy kudokseen, koska se on sähkövarauksellinen eikä kulje suoraan ulos. Fotonien energia on aina $511\,\text{keV}$.
+**Mallivastaus:** Positroni annihiloituu elektronin kanssa kahdeksi vastakkaiseksi fotoniksi. Fotonien yhdistävä jana kulkee lähteen kautta. Ilmaisin havaitsee fotonit yhtä aikaa, ja lähde on tällä janalla. Kun piirretään monta janaa, niiden leikkauskohta näyttää merkkiaineen paikan. Ilmaisin ei havaitse positronia itseään, koska positroni pysähtyy kudokseen. Positronilla on sähkövaraus, eikä se kulje suoraan ulos. Fotonien energia on aina $511\,\text{keV}$.
 
 Energia ei kerro syvyyttä vaan sen, että kyseessä on annihilaatio.
 
@@ -374,7 +374,7 @@ H &= 0{,}019\,\tfrac{\text{mSv}}{\text{MBq}} \cdot 218{,}9\,\text{MBq} \\
 \end{aligned}
 $$
 
-**Vastaus:** a) $10\,\text{mSv}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $75\,\text{kg}$ ja aktiivisuudessa $2{,}0\,\tfrac{\text{MBq}}{\text{kg}}$. b) Kokonaisannos on noin kaksi luonnon säteilyn vuosiannosta ($10{,}16 : 5{,}1 = 2{,}0$). Se on siis selvästi suurempi kuin vuosiannos. Tutkimus on oikeutettu, kun lääkäri arvioi kaksi asiaa. Tulos ratkaisee hoitoa koskevan kysymyksen, eikä pienemmän annoksen menetelmällä saada samaa tietoa.
+**Vastaus:** a) $10\,\text{mSv}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $75\,\text{kg}$ ja aktiivisuudessa $2{,}0\,\tfrac{\text{MBq}}{\text{kg}}$. b) Kokonaisannos on noin kaksi luonnon säteilyn vuosiannosta ($10{,}16 : 5{,}1 = 2{,}0$). Se on siis selvästi suurempi kuin vuosiannos. Tutkimus on oikeutettu, kun lääkäri arvioi, että kaksi asiaa toteutuu. Ensiksi tulos ratkaisee hoitoa koskevan kysymyksen. Toiseksi pienemmän annoksen menetelmällä ei saada samaa tietoa.
 
 Silloin hyöty potilaalle on suurempi kuin säteilyn aiheuttama pieni lisäriski. Annos optimoidaan käyttämällä pienintä aktiivisuutta, jolla kuva onnistuu.
 
@@ -387,7 +387,7 @@ Silloin hyöty potilaalle on suurempi kuin säteilyn aiheuttama pieni lisäriski
 
 **Periaate:** Oletetaan, että säteily vaimenee puoliintumispaksuuden mukaan. Silloin jokainen yhtä paksu lisäkerros pienentää laskentataajuutta samalla kertoimella. Laskentataajuus on verrannollinen ilmaisimeen osuvan säteilyn intensiteettiin. Siksi $R = R_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$. Tuntematon paksuus ratkaistaan logaritmilla.
 
-**Kuvaajan lukeminen:** Taulukosta luetaan kaikkien levyjen laskentataajuudet. Kohdassa a) lasketaan suhteet $689 : 1006 = 0{,}685$, $468 : 689 = 0{,}679$, $327 : 468 = 0{,}699$ ja $221 : 327 = 0{,}676$. Ne ovat lähes samat, noin $0{,}68$, vaikka mittauksessa on pientä satunnaisvaihtelua. Jokainen $5{,}0\,\text{mm}$ levyä pienentää siis laskentataajuuden samaan murto-osaan. Se sopii eksponentiaaliseen vaimenemiseen. Kohdassa b) lasketaan puoliintumispaksuus taulukon ensimmäisestä ja viimeisestä rivistä.
+**Taulukon lukeminen:** Taulukosta luetaan kaikkien levyjen laskentataajuudet. Kohdassa a) lasketaan suhteet $689 : 1006 = 0{,}685$, $468 : 689 = 0{,}679$, $327 : 468 = 0{,}699$ ja $221 : 327 = 0{,}676$. Ne ovat lähes samat, noin $0{,}68$, vaikka mittauksessa on pientä satunnaisvaihtelua. Jokainen $5{,}0\,\text{mm}$ levyä pienentää siis laskentataajuuden samaan murto-osaan. Se sopii eksponentiaaliseen vaimenemiseen. Kohdassa b) lasketaan puoliintumispaksuus taulukon ensimmäisestä ja viimeisestä rivistä.
 
 Tarkistuksena voi sovittaa suoran $\ln R$:n ja $d$:n välille kaikkiin viiteen pisteeseen. Se antaa $d_{1/2} = 9{,}18\,\text{mm}$ ja $d_x = 12{,}1\,\text{mm}$ eli saman vastauksen.
 

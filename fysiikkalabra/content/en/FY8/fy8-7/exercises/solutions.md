@@ -173,7 +173,7 @@ $$
 ## fy8-7-L3-01
 **Given:** number of chromium ions $N = 1.0 \cdot 10^{19}$, wavelength of the pump light $\lambda = 550\,\text{nm}$, one pump photon lifts one ion to the upper laser level, the laser transition ends in the ground state, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$
 **Find:** the smallest absorbed pump energy $E$ in joules
-**Principle:** In a population inversion the upper laser level has more ions than the lower. Because the lower laser level is the ground state, more than half of the ions have to be lifted to the upper level, that is at least $\tfrac{N}{2}$, and each needs one pump photon.
+**Principle:** In a population inversion the upper laser level has more ions than the lower. Because the lower laser level is the ground state, more than half of the ions have to be lifted to the upper level, so the limit value is $\tfrac{N}{2}$, and each needs one pump photon.
 
 By assumption the ions do not decay in the middle of the pumping.
 
@@ -415,7 +415,7 @@ P_\text{unav} &= 8.080 \cdot 10^{19}\,\tfrac{1}{\text{s}} \\
 \end{aligned}
 $$, that is, about $29\,\%$ of the thermal power.
 
-d) The energy efficiency is $\tfrac{15.0\,\text{W}}{20.0\,\text{W}} = 0.750 = 75.0\,\%$, so it is smaller than $\eta_\text{q} = 82.2\,\%$. The reason is that the energy of each laser photon is smaller than that of a pump photon: the ratio of the energies is $\eta_\text{q}$ multiplied by the ratio of the energies of the photons $\tfrac{976}{1070} = 0.912$, and $0.8222 \cdot 0.912 = 0.750$.
+d) The energy efficiency is $\tfrac{15.0\,\text{W}}{20.0\,\text{W}} = 0.750 = 75.0\,\%$, so it is smaller than $\eta_\text{q} = 82.2\,\%$. The reason is that the energy of each laser photon is smaller than that of a pump photon: the energy efficiency is $\eta_\text{q}$ multiplied by the ratio of the energies of the photons $\tfrac{976}{1070} = 0.912$, and $0.8222 \cdot 0.912 = 0.750$.
 
 The difference between the energies of a pump photon and a laser photon remains in the medium as internal energy, even if every pump photon produced a laser photon.
 

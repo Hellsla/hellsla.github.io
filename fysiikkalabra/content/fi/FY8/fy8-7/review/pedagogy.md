@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e76d428f8a6283ae
+CONTENT-HASH: d1e8a3d13dda2114
 
 ## Blocking
+None.
 
 ## Polish
-- The row is shown under "Emissio" but also speaks of absorption. old: "Atomi lähettää tai absorboi fotonin, jonka energia on kahden tason erotus." -> new: "Alemmalle tasolle siirtyvä atomi lähettää fotonin, jonka energia on tasojen erotus."
+None.
 
 ## Checked
-batch delta review: new Pohjatiedot rows against their target cards, this chapter's predictions, conditions and Finnish.
+batch delta review: diff only (house permission for stale reviews as deltas); transfer task now asks the minimum heat power to cooling; prompt, hint, mistake feedback and solution agree (97 W) and the constant temperature is justified; wording fix in the other solution reads well.

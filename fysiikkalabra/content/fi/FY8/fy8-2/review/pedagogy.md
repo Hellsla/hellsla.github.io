@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: be636ad858b87600
+CONTENT-HASH: ea97346e02a73faa
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: Pohjatiedot rows against their target cards, conditions and Finnish; the fy7-9 row checked against fy7-9 lesson.md (continuous spectrum) and both predictions; the eV row is added.
+narrow delta although the scope says full (teacher permits stale reviews as deltas): judged only the changed text (inquiry feedback and solution, fluorescence paragraph, two figure descriptions). The 91 nm qualification removes an overgeneralisation; 'lämpönä' removed consistently.

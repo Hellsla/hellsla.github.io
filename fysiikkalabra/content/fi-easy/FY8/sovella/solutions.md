@@ -418,7 +418,7 @@ Hajoava osuus on pieni. Siksi pieni muutos alkusuhteessa muuttaa hajoavaa osuutt
 **Muunnokset:** Ei tarvita, koska kaikki ajat ovat vuosina.
 **Sijoitus:** $\dfrac{t}{T_{235}} = \dfrac{2{,}0 \cdot 10^{9}\,\text{a}}{7{,}04 \cdot 10^{8}\,\text{a}} = 2{,}841$ ja $\dfrac{t}{T_{238}} = \dfrac{2{,}0 \cdot 10^{9}\,\text{a}}{4{,}47 \cdot 10^{9}\,\text{a}} = 0{,}447$. $N_{0,235} = 0{,}720 \cdot 2^{2{,}841} = 0{,}720 \cdot 7{,}17 = 5{,}16$ ja $N_{0,238} = 99{,}274 \cdot 2^{0{,}447} = 99{,}274 \cdot 1{,}364 = 135{,}4$. Osuus on $\dfrac{5{,}16}{5{,}16 + 135{,}4} = 0{,}0367$.
 **Vastaus:** Uraanista oli $2{,}0$ miljardia vuotta sitten noin $3{,}7\,\%$ uraani-235:tä. Osuus oli sama kuin nykyisten kevytvesireaktorien rikastetussa polttoaineessa. Tavallinen vesi riitti siis hidastimeksi, ja ketjureaktio oli mahdollinen. Nyt luonnonuraanissa on vain $0{,}72\,\%$ uraani-235:tä, eikä ketjureaktio onnistu kevyen veden kanssa.
-**Järkevyys:** Uraani-235:n puoliintumisaikoja on kulunut lähes kolme, joten sitä oli noin seitsemän kertaa nykyistä enemmän. Uraani-238:n puoliintumisajasta on kulunut vain alle puolet. Osuuden kasvu noin viisinkertaiseksi on siis järkevä. Vastauksessa on kaksi merkitsevää numeroa, koska iässä $2{,}0 \cdot 10^{9}\,\text{a}$ on kaksi.
+**Järkevyys:** Uraani-235:n puoliintumisaikoja on kulunut lähes kolme, joten sitä oli noin seitsemän kertaa nykyistä enemmän. Uraani-238:aa oli vain noin kolmanneksen nykyistä enemmän, koska sen puoliintumisajasta on kulunut alle puolet. Osuuden kasvu noin viisinkertaiseksi on siis järkevä. Vastauksessa on kaksi merkitsevää numeroa, koska iässä $2{,}0 \cdot 10^{9}\,\text{a}$ on kaksi.
 
 ### b)
 **Kysytty:** mistä pieni uraani-235:n osuus kertoo ja miten pohjavesi käynnisti ja sammutti reaktorin
@@ -439,7 +439,7 @@ Kun malmi jäähtyi, vettä virtasi takaisin ja reaktio käynnistyi uudelleen. T
 **Muunnokset:** $P_\text{O} = 100\,\text{kW} = 0{,}100\,\text{MW}$. Aikaa ei tarvitse muuttaa sekunneiksi, koska tulos saadaan suoraan vuosina.
 **Sijoitus:** $t_\text{OL3} = \dfrac{0{,}100\,\text{MW}}{4300\,\text{MW}} \cdot 150\,000\,\text{a} = 3{,}49\,\text{a}$
 **Vastaus:** Olkiluoto 3 tuottaa saman energian noin $3{,}5$ vuodessa. Teho ja aika ovat vain suuruusluokka-arvioita. Tuloksessa on siksi korkeintaan kaksi merkitsevää numeroa.
-**Järkevyys:** Luonnonreaktorin teho oli noin $43\,000$ kertaa pienempi kuin Olkiluoto 3:n, mutta se toimi noin $43\,000$ kertaa kauemmin kuin $3{,}5$ vuotta. Energia on $E = 100 \cdot 10^{3}\,\text{W} \cdot 4{,}73 \cdot 10^{12}\,\text{s} \approx 4{,}7 \cdot 10^{17}\,\text{J}$. Yksi fissio vapauttaa noin $200\,\text{MeV}$. Sen avulla energia vastaa noin $1{,}5 \cdot 10^{28}$ fissiota eli noin $6\,\text{t}$ uraani-235:tä, Tämä on samaa suuruusluokkaa kuin kirjallisuuden arviot.
+**Järkevyys:** Luonnonreaktorin teho oli noin $43\,000$ kertaa pienempi kuin Olkiluoto 3:n, mutta se toimi noin $43\,000$ kertaa kauemmin kuin $3{,}5$ vuotta. Energia on $E = 100 \cdot 10^{3}\,\text{W} \cdot 4{,}73 \cdot 10^{12}\,\text{s} \approx 4{,}7 \cdot 10^{17}\,\text{J}$. Yksi fissio vapauttaa noin $200\,\text{MeV}$. Sen avulla energia vastaa noin $1{,}5 \cdot 10^{28}$ fissiota eli noin $6\,\text{t}$ uraani-235:tä. Tämä on samaa suuruusluokkaa kuin kirjallisuuden arviot.
 
 ### d)
 **Kysytty:** miten plutoniumin pysyminen paikallaan voidaan päätellä, ja arvio väitteestä, että Oklon perusteella Onkalon loppusijoitus on varmasti turvallinen

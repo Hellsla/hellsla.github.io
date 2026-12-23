@@ -132,7 +132,7 @@
         "data"
       ],
       "lookup": "MAFY",
-      "text": "Röntgenfotonin aallonpituus on $0{,}0711\\,\\text{nm}$. Elektronin massaa vastaa energia $m_\\text{e}c^2$. Se on elektronin lepoenergia. Siitä kerrotaan lisää luvussa *Massavaje ja ytimen sidosenergia*. Hae lepoenergian arvo megaelektronivoltteina MAFY-taulukosta (mafytaulukot.fi). Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka monta prosenttia elektronin lepoenergiasta fotonin energia on? Anna vastaus prosentteina.",
+      "text": "Röntgenfotonin aallonpituus on $0{,}0711\\,\\text{nm}$. Elektronin massaa vastaa energia $m_\\text{e}c^2$. Se on elektronin lepoenergia. Siitä kerrotaan lisää luvussa ”Massavaje ja ytimen sidosenergia”. Hae lepoenergian arvo megaelektronivoltteina MAFY-taulukosta (mafytaulukot.fi). Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka monta prosenttia elektronin lepoenergiasta fotonin energia on? Anna vastaus prosentteina.",
       "answer": 3.41,
       "unit": "%",
       "tolerance": 0.03,
@@ -323,7 +323,7 @@
     {
       "id": "fy8-4-L2-07",
       "level": 2,
-      "text": "Oppilas laskee punaisen laserin fotonien määrän sekunnissa näin: ”Aallonpituus on $633\\,\\text{nm}$ ja teho $2{,}0\\,\\text{mW}$. Yhden fotonin energia on $hf = \\dfrac{hc}{\\lambda}$. Sijoitan aallonpituudeksi $633$ ja saan $hf = 3{,}14 \\cdot 10^{-28}\\,\\text{J}$. Fotoneja tulee sekunnissa $\\dfrac{N}{t} = \\dfrac{P}{hf} = 6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$.”\n\na) Missä oppilaan laskussa on virhe? Mistä voi päätellä jo ennen laskua, että tulos $6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$ ei voi olla oikea? Vertaa lukuun, jossa mainitaan $1\\,\\text{mW}$:n laserosoitin. Se lähettää noin $3 \\cdot 10^{15}$ fotonia sekunnissa.\n\nb) Laske fotonien määrä sekunnissa oikein.\n\nKirjoita b)-kohdan tulos vastauslaatikkoon yksikössä $10^{15}\\,\\tfrac{1}{\\text{s}}$.",
+      "text": "Oppilas laskee punaisen laserin fotonien määrän sekunnissa näin: ”Aallonpituus on $633\\,\\text{nm}$ ja teho $2{,}0\\,\\text{mW}$. Yhden fotonin energia on $hf = \\dfrac{hc}{\\lambda}$. Sijoitan aallonpituudeksi $633$ ja saan $hf = 3{,}14 \\cdot 10^{-28}\\,\\text{J}$. Fotoneja tulee sekunnissa $\\dfrac{N}{t} = \\dfrac{P}{hf} = 6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$.”\n\na) Missä oppilaan laskussa on virhe? Mistä voi päätellä jo ennen laskua, että tulos $6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$ ei voi olla oikea? Vertaa $1\\,\\text{mW}$:n laserosoittimeen, joka mainitaan luvussa. Se lähettää noin $3 \\cdot 10^{15}$ fotonia sekunnissa.\n\nb) Laske fotonien määrä sekunnissa oikein.\n\nKirjoita b)-kohdan tulos vastauslaatikkoon yksikössä $10^{15}\\,\\tfrac{1}{\\text{s}}$.",
       "kind": [
         "error"
       ],

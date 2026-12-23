@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 981e0559e723dc36
+CONTENT-HASH: 3244cc02a3ef54f9
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] experiment koe-1 panel — the "Initial state" row reads "galaxy: galaxy 1" and the sim's "Assumptions of the model and explanation" link sits above "Assumptions of the model", which looks like a duplicate. This is not part of the delta, so it can wait.
+- [Minor] ennusta feedback note — literal asterisks around "The universe is expanding" (older text, outside this diff) — remove the asterisks.
 
 ## Checked
-- Delta round 3: names.galaksi "galaksi" → "galaxy". I opened fy8-16-exp-koe-1-390-1 and -390-2 (Initial state, Varied, the readings table header and the galaxy selector label) and fy8-16-lab-1280 (the same panel on a laptop).
-- "galaxy" now shows in the Initial state line, the Varied line and the table header ("galaxy d (Mpc) Δλ (nm) z v (km/s)") in English. No Finnish word is left and nothing is clipped or overflowing.
-- The layout of the rest of the panel and the simulation survived the change.
+- Batch delta review: changed passages captured at 390 px from the built en page (details and choices opened; scratchpad snip-les16-en); no KaTeX errors, page width 390.
+- fig-6, fig-9, fig-10, fig-11 captures at 390 px; aria-label of the binding-energy graph read.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

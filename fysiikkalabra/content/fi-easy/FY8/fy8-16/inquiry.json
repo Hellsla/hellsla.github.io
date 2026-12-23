@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Kosmologia kvanttifysiikan ja ydinfysiikan sovelluksena. Galaksin punasiirtymä $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ saadaan vedyn tutuista spektriviivoista. Pienellä punasiirtymällä nopeus on $v = cz$. Hubblen ja Lemaîtren laki on $v = H_0\\,d$, ja opiskelija sovittaa sen itse simulaation galakseihin. Maailmankaikkeuden iän arvio on $\\tfrac{1}{H_0}$. Kosminen taustasäteily syntyi, kun atomit syntyivät. Alkuräjähdyksen fuusio tuotti ytimiä ja heliumin osuuden, ja tähtien alkuaineet selitetään sidosenergiakäyrällä. Pimeä aine ja pimeä energia ovat avoimia kysymyksiä.",
+  "contribution": "Kosmologia kvanttifysiikan ja ydinfysiikan sovelluksena. Galaksin punasiirtymä $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ saadaan vedyn tutuista spektriviivoista. Pienellä punasiirtymällä nopeus on $v = cz$. Hubblen ja Lemaîtren laki on $v = H_0\\,d$, ja opiskelija sovittaa sen itse simulaation galakseihin. Syventävänä asiana arvioidaan maailmankaikkeuden ikä: $\\tfrac{1}{H_0}$. Kosminen taustasäteily syntyi, kun atomit syntyivät. Alkuräjähdyksen fuusio tuotti ytimiä ja heliumin osuuden, ja tähtien alkuaineet selitetään sidosenergiakäyrällä. Pimeä aine ja pimeä energia ovat avoimia kysymyksiä.",
   "learn": [
     "laskemaan galaksin punasiirtymän, etääntymisnopeuden ja etäisyyden Hubblen ja Lemaîtren lailla.",
     "selittämään, mitä galaksien punasiirtymä ja kosminen taustasäteily kertovat varhaisesta maailmankaikkeudesta.",

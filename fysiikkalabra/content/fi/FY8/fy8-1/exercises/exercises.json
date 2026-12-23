@@ -474,7 +474,7 @@
       "unit": "%",
       "tolerance": 0.03,
       "data": {
-        "caption": "Valokennon virta kahdella valotehoilla",
+        "caption": "Valokennon virta kahdella valoteholla",
         "columns": [
           "$U\\,(\\text{V})$",
           "$I_1\\,(\\mu\\text{A})$",

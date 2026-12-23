@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3024f111d56b6577
-SCOPE: delta added-exercise from 196d7db3114314b7 base 80871a5bf658
+CONTENT-HASH: 497bb1f2bf6911f7
 
 ## Blocking
 (none)
@@ -9,8 +8,8 @@ SCOPE: delta added-exercise from 196d7db3114314b7 base 80871a5bf658
 (none)
 
 ## Checked
-- Delta only: fy8-4-L1-11 (photon momentum order of magnitude). Opened fy8-4-open-exercises-1280-9 and -10 at 1280 px (task, choices with feedback, answer, full solution). Did not open a 360 px capture; the layout checks at 360 px are green in the packet.
-- Typography: units upright with thin space, decimal comma, aligned rows, fractions and exponents render cleanly, answer boxed, Järkevyys block separate. Finnish reads naturally and matches the set's other exercises. No figure in this exercise.
+- Delta: the X-ray photon task text (chapter title in quotation marks, no literal asterisks) and the changed lines of the solutions, captured at 390 px from the rebuilt Finnish page with every level and solution open (snip-ex4-fi).
+- Layout and typography of the surrounding solution blocks intact; no KaTeX errors, page width 390.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

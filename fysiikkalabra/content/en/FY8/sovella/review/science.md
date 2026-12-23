@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d69ff75f5ef2f1f3
+CONTENT-HASH: 96eac75a0ed5d84b
 
 ## Blocking
 
 ## Polish
-- s3 b tick 4 detail still describes only the fitted line. Add the ratio of two distant points, which the tick now accepts.
-- Sentences that name a less fitting tick: s1 $hc = 1240\,\text{eV}\cdot\text{nm}$ (the unit tick fits, since its detail otherwise expects joules); s4 c $135$–$140\,\text{s}$ (add the unit and rounding tick); s5 a $3.7\,\%$ (add the rounding tick).
-- s5 a answer: "uranium-235 $2.0$ billion years ago" puts two numbers side by side; a comma after "uranium-235" separates them.
+- s3 b (carried): the `graph_read` detail (two points on the fitted line) and Hyväksytään myös (two distant measuring points) should say the same. Add the data-point route to the criterion.
+- s2 c (carried): "Hundreds of millions of kilograms" of uranium; the calculated figure is 1.8 · 10^8 kg, so "nearly two hundred million kilograms" is closer.
 
 ## Checked
-- Round 5 judged only commit dd6763ee. The reworded s5 a answer says the same as before, and $3.7\,\%$ is right (recomputed 3.67 %).
-- Round 4 judged only s3 b tick 4 (commit acad6c87). **The net-rate finding is fixed:** the tick now says net count rates, and the ratio at 2.0 and 20 cm gives $d \approx 1.27\,\text{cm}$, inside the accepted range.
-- Round 3 judged only commit 7c942cdc. s1 a tick 1 is right: the level gaps 2.22 and 1.97 eV give 559 and 629 nm. s3 b tick 4 now covers both accepted methods. The naming sentences match the new ticks.
-- Round 2 judged only the fixes. **The s3 d finding is fixed:** the dose-rate sentence now names only the calculation tick, which $0.27\,\mu\text{Sv/h}$ satisfies.
-- **The s5 a finding is fixed:** the detail now gives $0.720$ and $99.274$ as present-day nuclei to start from, as the solution does.
-- Delta review of the rubric change (criteria to ticks, and the tick sentences in Hyväksytään myös). The rest passed earlier and was not redone. The hash above is that of the fixed content.
-- One script recomputed the numbers of the ticks and details for s1–s5 from the task data; all agree (e.g. 296 nm, 3.52 kg, 0.566 mSv, d = 1.31 cm, 135 s, 3.67 %, 3.49 a).
-- Each tick was compared with its old criterion and the task text: none asks for more than before, and the points are unchanged. The physics of the ticks is right.
-- Compared with fi: the ticks and details have the same content.
+- Delta review: only wording changed since the version passed (216bb159e1ef640d, recomputed from the commit before 3bba3ef06ed). answers.py and the figures are unchanged. The unchanged text was not reviewed again in full.
+- s1 c, solution and criterion: "A collision de-excites the atom", with the energy going to another particle and no photon, is right and clearer than "releases the excited state".
+- s2 c: the half-life ratio 4.47 · 10^9 : 87.7 = 5.1 · 10^7, as stated.
+- s2, common mistakes: "reduced linearly, for example by 14/87.7 of a half" is now the real mistake: it gives the factor 0.920 instead of the correct 0.895.
+- s3 d: 3.0 µSv/h · (10/36)² = 0.23 µSv/h; r = 36.2 cm.
+- s4 c and d: 135 s and 271 s after the changed sentences, that is 2.3 min and 4.5 min; both are of the order of the "about three minutes given by more accurate models", which solution and criterion now say alike.
+- One script recomputed the main results of s1–s5 from the task data with my own formulas (296 nm, 1200, 1107 nm; 5.594 MeV, 3.52 kg, 83 %, 1791 W, 0.57 mSv; the line, d = 1.3 cm; 7.16; 3.7 %, 3.5 a, 83 000 half-lives). They agree with answers.py.
+- The numbers of tasks.json and solutions.md are the same as in the Finnish set (476 and 923). The rubric totals 84 points (practice.py check OK).

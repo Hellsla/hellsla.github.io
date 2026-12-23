@@ -116,7 +116,7 @@ Punainen poikkeaa enemmän. Maksimin ehto on $d\sin\theta = k\lambda$, joten sam
 CD-levyn tietoraita kiertää levyn pinnalla tiheänä spiraalina, ja raidan vierekkäisten kierrosten etäisyys on $1{,}6\,\mu\text{m}$ (standardi IEC 60908, 1999). DVD-levyllä etäisyys on $0{,}74\,\mu\text{m}$ (standardi ECMA-267, 2001). Levyn pinnasta heijastuva valo käyttäytyy samoin kuin hilan läpi kulkeva valo: tasavälisistä raidoista heijastuneet aallot interferoivat, ja kukin aallonpituus vahvistuu omassa suunnassaan. Siksi levyn pinnalla näkyy sateenkaaren värejä, jotka vaihtuvat katselukulman mukaan. Tällaista hilaa sanotaan heijastushilaksi.
 
 ## Kaava: Hilayhtälö
-Kun valo tulee kohtisuoraan hilaan, vierekkäisistä raoista kulmassa $\theta$ lähtevien säteiden matkaero saadaan kuvan suorakulmaisesta kolmiosta: $\Delta s = d\sin\theta$. Kulma $\theta$ mitataan tulevan valon suunnasta eli keskimaksimin suunnasta. Maksimi syntyy, kun matkaero on kokonainen määrä aallonpituuksia:
+Luvussa *Aaltojen yhteisvaikutus: superpositio ja interferenssi* kahden samassa vaiheessa olevan lähteen aallot vahvistivat toisiaan, kun matkaero oli $\Delta s = n\lambda$, ja heikensivät, kun se oli $\left(n + \tfrac{1}{2}\right)\lambda$. Hilan raot ovat tällaisia lähteitä, joten ehto on sama. Kokonaislukua merkitään nyt $k$:lla, koska $n$ on optiikassa taitekerroin. Kun valo tulee kohtisuoraan hilaan, vierekkäisistä raoista kulmassa $\theta$ lähtevien säteiden matkaero saadaan kuvan suorakulmaisesta kolmiosta: $\Delta s = d\sin\theta$. Kulma $\theta$ mitataan tulevan valon suunnasta eli keskimaksimin suunnasta. Maksimi syntyy, kun matkaero on kokonainen määrä aallonpituuksia:
 ```kaavat
 hilayhtälö :: d \sin\theta = k\lambda
 ```

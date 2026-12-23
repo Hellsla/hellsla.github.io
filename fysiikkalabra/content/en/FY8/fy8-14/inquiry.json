@@ -4,7 +4,7 @@
   "learn": [
     "explain how the contrast of an X-ray image arises and calculate the share of radiation that gets through layers of tissue.",
     "explain how a PET scanner locates a tracer using photons that leave in opposite directions.",
-    "justify the choices in radiotherapy and other uses of radiation in terms of safety."
+    "justify the choices in radiotherapy and other uses of radiation in terms of the safety of patients and staff."
   ],
   "prior": [
     "The intensity of gamma radiation halves in every layer of one half-value thickness $d_{1/2}$ (chapter *Ionising radiation and the body*)",

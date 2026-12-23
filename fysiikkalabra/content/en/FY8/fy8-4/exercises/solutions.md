@@ -413,7 +413,7 @@ $$
 ## fy8-4-L1-10
 **Given:** wavelength of the X-ray photon $\lambda = 0.0711\,\text{nm}$; from the table (MAFY, *Properties of particles*, electron) the rest mass $m_\text{e} = 0.511\,\tfrac{\text{MeV}}{\text{c}^2}$; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
 **Asked:** the energy $E$ of the photon as a percentage of the rest energy $m_\text{e}c^2$ of the electron
-**Principle:** The energy of a photon is $E = \dfrac{hc}{\lambda}$. By the equivalence of mass and energy the rest energy of the electron is $m_\text{e}c^2$, and the mass unit $\tfrac{\text{MeV}}{\text{c}^2}$ means that the rest energy is the number of the table in megaelectronvolts: $m_\text{e}c^2 = 0.511\,\text{MeV}$.
+**Principle:** The energy of a photon is $E = \dfrac{hc}{\lambda}$. By the equivalence of mass and energy the rest energy of the electron is $m_\text{e}c^2$, and the mass unit $\tfrac{\text{MeV}}{\text{c}^2}$ means that the rest energy is the number in the table, expressed in megaelectronvolts: $m_\text{e}c^2 = 0.511\,\text{MeV}$.
 
 Comparing the energy of the photon with the rest energy shows whether the photon's energy is small or large next to the electron's energy, which decides how much of its energy a photon loses in the Compton effect.
 **Formula:** $E = hf$ and $$

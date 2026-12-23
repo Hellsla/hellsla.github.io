@@ -1,9 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 094781d63c072642
+CONTENT-HASH: 4661e83b631baba0
 
 ## Blocking
 
 ## Polish
+- content/en/FY7/fy7-1/inquiry.json:272 — "Close to the magnet its field is much greater": at the nearest point, 10 cm, it is 30 µT against 14 µT — "about twice as great".
+- lessons/FY7/fy7-1/lesson-answers.py:41 — comment: θ(16 cm) 22,9° and θ(24 cm) 6,2° should be 22,8° and 6,6°. No student text uses them.
 
 ## Checked
-- batch delta review: doubling r gives 1/2 for 1/r, 1/4 for 1/r² and 1/8 for 1/r³; the model gives 30.0/2.9 = 10.3, and a two-pole axial model gives a ratio above 8, so "faster than 1/r or 1/r²" and the pole explanation hold. pred-1 has exactly one correct option, and the feedback of the 15 µT option now names the law that option follows. The solution's check values 2 and 4 match the named laws, and the exercise set uses the same wording (inverse proportion).
+- Round 2: the diff since round 1 is inquiry.json lines 57, 62 and 187 only. All three now say inverse proportionality (ratio 2), which is right, next to the inverse square (4) and the model (10.4); no direct-proportion wording is left. The items below are from round 1, on unchanged content.
+- All numbers recomputed with my own two-pole model. exp-1: B_m 30.0 / 15.5 / 9.15 / 2.87 µT, θ 65.0 / 47.9 / 33.2 / 11.6°. Ratio 10.449, so the answer 10.4 is right, and 10.3 from the readouts is accepted.
+- exp-2: θ = 90, 13.3, −90, 166.7, 90° at φ = 0, 45, 90, 135, 180°.
+- Worked example 17.9 → 18 µT, total 22.7 µT; B_h 14.3 and B_v 50.0 µT; error task 22.8 µT, 52.1°; transfer 37.6° with mistakes 55.0, 59.0, 52.4°; exit ticket 5000 µT, 96.
+- Simulation code: pole model, field-line tracing and mirroring, needle dynamics and simState implement the stated model; its limits are in the model box.
+- Changed drag code, run at 390 and 1280 px: the compass follows the pointer, and with φ disabled a drag changes only r.
+- Experiments isolate r and φ; each choice task has exactly one correct option. No para- or diamagnetism is taught.
+- Figures: vector-sum and inclination are to scale; compasses, field arrows, domains and Earth's S pole are right; two-magnets shows like poles without arrows.
+- English text: numbers, signs, directions and terms (magnetic domain, flux density, inclination, magnetic north pole) match the Finnish source.

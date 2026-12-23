@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ecb79695644f2261
+CONTENT-HASH: bee3e3d0dcc4192e
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] open-solution captures exist only at 1280 px; check_layout covers 360 px.
+(none)
 
 ## Checked
-- Hash run at start and end: ecb79695644f2261, unchanged.
-- Delta: L1-04 (open-exercises-1280-4: "näkyvän valon punaisen reunan fotonin energia" sentence, aligned rows, units clean).
-- L2-06 changed task text read from the diff (b and c sentences, LaTeX numbers/units intact, fluent Finnish); context captures L2-1280-11 and L3-1280-5 opened, layout intact.
-- L2-10 (L2-1280-16 context): Vastaus "$\lambda \approx 520\,\text{nm}$ (laskettu $516{,}9\,\text{nm}$)" is in LaTeX, reads clearly; blue-LED solution sentence in L2-01 reads fluently.
-- figures.json changes are only alt-text sentence splits.
+- Delta: changed task texts, options and solutions captured at 390 px from the built fi-easy page with every level and solution open (scratchpad snip-ex6-fi-easy); no KaTeX errors, page width 390.
+- Lines inside display equations read in the captured solution blocks where shown; no full-page recapture of unchanged exercises.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

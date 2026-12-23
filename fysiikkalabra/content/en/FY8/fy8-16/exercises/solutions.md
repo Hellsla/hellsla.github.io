@@ -317,7 +317,7 @@ The motion of galaxies through space (the Doppler effect) does not explain the s
 **Reasonableness:** Check by multiplying: $69.2\,\tfrac{\text{km/s}}{\text{Mpc}} \cdot 185\,\text{Mpc} = 12\,800\,\text{km/s}$. The value is close to the known value of the Hubble constant, $70\,\tfrac{\text{km/s}}{\text{Mpc}}$, and in the measurement of a single galaxy the small difference is due to measurement uncertainty and the galaxy's own motion.
 
 ## fy8-16-L1-08
-**Asked:** where the almost uniform radiation of the cosmic background radiation, arriving from every direction, comes from.
+**Asked:** where the cosmic background radiation, which arrives almost uniformly from every direction, comes from.
 
 **Principle:** About $380\,000$ years after the Big Bang, protons and electrons formed atoms. The photons no longer scattered continuously from free electrons, so the universe became transparent and the radiation could travel freely. It arrives from every direction because the hot, dense universe was the same everywhere.
 

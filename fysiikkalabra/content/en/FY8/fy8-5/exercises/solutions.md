@@ -413,7 +413,7 @@ The ionisation limit $241\,\text{nm}$ is ultraviolet, as it should be.
 **Principle:** An orbital is the probability distribution given by the electron's wave function. At a node the wave is zero, so the probability of finding the electron there is zero. The greatest number of electrons in a subshell is the number of orbitals times two, because an orbital holds at most two electrons (Pauli exclusion principle).
 **Reading the graph:** In the figure $1\text{s}$ is a sphere with no node. The orbital $2\text{s}$ has a nodal sphere inside the sphere. The orbital $2\text{p}$ has two lobes and a nodal plane through the nucleus between them.
 
-The figure shows only one of the three orbitals of the $2\text{p}$ subshell, but the task says there are $3$ of them. So there are $1$ ($1\text{s}$), $1$ ($2\text{s}$) and $3$ ($2\text{p}$) orbitals.
+The figure shows only one of the three orbitals of the $2\text{p}$ subshell, but the task says there are $3$ $2\text{p}$ orbitals. So there are $1$ ($1\text{s}$), $1$ ($2\text{s}$) and $3$ ($2\text{p}$) orbitals.
 
 **Formula:** $N_\text{max} = 2 N_\text{orb}$, where $N_\text{orb}$ is the number of orbitals, for the subshells $1\text{s}$, $2\text{s}$ and $2\text{p}$ together
 

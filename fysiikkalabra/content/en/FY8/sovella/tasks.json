@@ -467,7 +467,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "The dose rate at this distance is about $3.0\\,\\mu\\text{Sv/h} \\cdot \\left(\\tfrac{10\\,\\text{cm}}{36\\,\\text{cm}}\\right)^2$ that is about $0.2\\,\\mu\\text{Sv/h}$."
+              "detail": "The dose rate at this distance is about $3.0\\,\\mu\\text{Sv/h} \\cdot \\left(\\tfrac{10\\,\\text{cm}}{36\\,\\text{cm}}\\right)^2$, that is, about $0.2\\,\\mu\\text{Sv/h}$."
             },
             {
               "key": "conclusion",

@@ -57,7 +57,7 @@
       "id": "fy8-3-L1-06",
       "level": 1,
       "core": true,
-      "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Tarkastellaan neljää siirtymää: $5 \\to 4$, $3 \\to 2$, $2 \\to 1$ ja $4 \\to 1$. Lukupari kertoo lähtötason ja päätason. Mikä siirtymä lähettää fotonin, jonka aallonpituus on lyhin?",
+      "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Tarkastellaan neljää siirtymää: $5 \\to 4$, $3 \\to 2$, $2 \\to 1$ ja $4 \\to 1$. Lukupari kertoo lähtötason ja päätetason. Mikä siirtymä lähettää fotonin, jonka aallonpituus on lyhin?",
       "kind": [
         "concept"
       ],
@@ -269,7 +269,7 @@
         },
         {
           "text": "Aallonpituus ei muutu, sillä päätetaso on sama.",
-          "feedback": "Sama päätetaso tekee viivoista saman sarjan jäseniä. Fotonin energia on kuitenkin lähtötason ja päätason erotus. Ylempi lähtötaso antaa suuremman erotuksen ja siksi eri aallonpituuden."
+          "feedback": "Sama päätetaso tekee viivoista saman sarjan jäseniä. Fotonin energia on kuitenkin lähtötason ja päätetason erotus. Ylempi lähtötaso antaa suuremman erotuksen ja siksi eri aallonpituuden."
         },
         {
           "text": "Aallonpituus pienenee noin $0{,}44$-kertaiseksi.",
@@ -411,7 +411,7 @@
     {
       "id": "fy8-3-L3-05",
       "level": 3,
-      "text": "Perustilassa olevaa vetykaasua valaistaan yksivärisellä ultraviolettivalolla. Jokainen atomi absorboi yhden fotonin ja virittyy samalle ylemmälle tasolle. Sieltä se palaa perustilaan ja lähettää fotoneja joko suoraan tai välitasojen kautta. Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Taulukossa on kaasun lähettämän valon viivat. Lähteen oma valo on suodatettu pois ennen mittausta. Aallonpituuksien epävarmuus on enintään $1\\,\\text{nm}$ ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).\n\na) Laske viivojen fotonien energiat. Tunnista kunkin viivan lähtö- ja päätaso.\n\nb) Päättele, mille tasolle atomit virittyivät. Perustele, miksi viritystaso ei voi olla ylempi.\n\nc) Laske ultraviolettilähteen aallonpituus nanometreinä.\n\nVastaa laatikkoon kohdan c) tulos.",
+      "text": "Perustilassa olevaa vetykaasua valaistaan yksivärisellä ultraviolettivalolla. Jokainen atomi absorboi yhden fotonin ja virittyy samalle ylemmälle tasolle. Sieltä se palaa perustilaan ja lähettää fotoneja joko suoraan tai välitasojen kautta. Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Taulukossa on kaasun lähettämän valon viivat. Lähteen oma valo on suodatettu pois ennen mittausta. Aallonpituuksien epävarmuus on enintään $1\\,\\text{nm}$ ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).\n\na) Laske viivojen fotonien energiat. Tunnista kunkin viivan lähtö- ja päätetaso.\n\nb) Päättele, mille tasolle atomit virittyivät. Perustele, miksi viritystaso ei voi olla ylempi.\n\nc) Laske ultraviolettilähteen aallonpituus nanometreinä.\n\nVastaa laatikkoon kohdan c) tulos.",
       "kind": [
         "data",
         "reasoning",

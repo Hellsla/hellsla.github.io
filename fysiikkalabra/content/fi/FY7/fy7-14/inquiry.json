@@ -371,24 +371,29 @@
       "id": "check-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Käsite: kääntävät heijastukset",
       "prompt": "Lasilevyn ($n = 1{,}52$) pinnalla on ohut vesikalvo ($n = 1{,}33$), ja valo tulee ilmasta kohtisuoraan kalvoon. Missä heijastuksissa heijastunut aalto kääntyy?",
       "choices": [
         {
           "text": "Kummassakin: ilmasta veteen ja vedestä lasiin.",
+          "figure": "fy7-14/opt-both",
           "correct": true,
           "feedback": "Oikein. Kummassakin heijastuksessa takana on suuremman taitekertoimen aine ($1{,}00 \\to 1{,}33 \\to 1{,}52$). Käännökset kumoavat toisensa, joten ehdot ovat samat kuin heijastuksenestopinnoitteessa."
         },
         {
           "text": "Vain yläpinnassa, kun valo heijastuu ilmasta veteen.",
+          "figure": "fy7-14/opt-top",
           "feedback": "Yläpinnassa aalto kääntyy, koska veden taitekerroin on suurempi kuin ilman. Myös alapinnassa valo heijastuu suuremman taitekertoimen ainetta vasten, sillä lasin $1{,}52$ on suurempi kuin veden $1{,}33$, joten sielläkin aalto kääntyy."
         },
         {
           "text": "Vain alapinnassa, kun valo heijastuu vedestä lasiin.",
+          "figure": "fy7-14/opt-bottom",
           "feedback": "Alapinnassa aalto kääntyy, koska lasin taitekerroin on suurempi kuin veden. Myös yläpinnassa takana on suuremman taitekertoimen aine, vesi $1{,}33$ ilman $1{,}00$ jälkeen, joten sielläkin aalto kääntyy."
         },
         {
           "text": "Ei kummassakaan, koska vesikalvo on läpinäkyvä.",
+          "figure": "fy7-14/opt-none",
           "feedback": "Läpinäkyvyys ei estä heijastusta. Aalto kääntyy, kun takana on suuremman taitekertoimen aine, ja niin on tässä kummassakin pinnassa ($1{,}00 \\to 1{,}33 \\to 1{,}52$)."
         }
       ]

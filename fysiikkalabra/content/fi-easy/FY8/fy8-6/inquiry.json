@@ -298,7 +298,7 @@
       "type": "choice",
       "title": "Etsi virhe",
       "optional": true,
-      "prompt": "Opiskelija kirjoittaa työselostukseensa: ”Sovitin suoran pisteisiin $(f, U_\\text{k})$. Suora leikkaa pystyakselin kohdassa $-0{,}05\\,\\text{V}$ eikä kulje origon kautta. Yhtälön $eU_\\text{k} = hf$ mukaan suoran pitäisi kulkea origon kautta. Mittaus epäonnistui, enkä voi määrittää Planckin vakiota kulmakertoimesta.” Missä on virhe?",
+      "prompt": "Opiskelija kirjoittaa työselostukseensa: ”Sovitin suoran pisteisiin $(f, U_\\text{k})$. Suora leikkaa pystyakselin kohdassa $-0{,}05\\,\\text{V}$ eikä kulje origon kautta. Yhtälön $eU_\\text{k} = hf$ mukaan suoran pitäisi kulkea origon kautta. Siksi mittaus epäonnistui, enkä voi määrittää Planckin vakiota kulmakertoimesta.” Missä on virhe?",
       "choices": [
         {
           "text": "Jos poikkeama on lähes sama kaikilla LEDeillä, se siirtää lähinnä suoraa. Kulmakerroin, josta $h$ saadaan, ei silloin juuri muutu.",

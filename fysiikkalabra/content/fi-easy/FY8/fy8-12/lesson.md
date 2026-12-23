@@ -88,7 +88,7 @@ Neutraalit **neutronit** ionisoivat samaan tapaan epäsuorasti. Ne törmäävät
   <foreignObject x="224" y="347.5" width="374" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{ionipari: positiivinen ioni ja}\ e^-$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy8/hfir-refueling.webp" alt="Syvä vesiallas ylhäältä. Pohjalla on reaktori, josta loistaa sinistä valoa."><figcaption>Tutkimusreaktori vesialtaan pohjalla. Sininen valo syntyy, kun varatut hiukkaset, enimmäkseen elektronit, kulkevat vedessä nopeammin kuin valo vedessä. Paksu vesi vaimentaa säteilyä eli heikentää sitä, niin että vähemmän pääsee läpi. Siksi altaan reunalla voi olla turvallisesti.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/hfir-refueling.webp" alt="Syvä vesiallas ylhäältä. Pohjalla on reaktori, josta loistaa sinistä valoa."><figcaption>Tutkimusreaktorin sydän vesialtaan pohjalla. Kuva on otettu polttoaineen vaihdon aikana. Sininen valo syntyy, kun varatut hiukkaset, enimmäkseen elektronit, kulkevat vedessä nopeammin kuin valo vedessä. Paksu vesi vaimentaa säteilyä eli heikentää sitä, niin että vähemmän pääsee läpi. Siksi altaan reunalla voi olla turvallisesti.</figcaption></figure>
 
 ```pysahdy
 Alfa- ja beetahiukkasen liike-energia on kummallakin $4{,}0\,\text{MeV}$, ja ne pysähtyvät ilmaan. Oleta, että kummallekin $W \approx 34\,\text{eV}$. Vertaa niiden tuottamia ionipareja ensin yhteensä ja sitten yhden sentin matkalla.
@@ -108,7 +108,7 @@ Taulukon sarake "Ilmassa" kertoo kantaman eli matkan, jonka jälkeen hiukkanen p
 | gamma $\gamma$ | fotoni | $0$ | ei kantamaa | lyijy, betoni |
 | neutroni $n$ | neutroni | $0$ | ei kantamaa | vesi, betoni |
 
-Gammasäteilyllä ei ole kantamaa. Kantama tarkoittaa matkaa, jonka jälkeen hiukkanen pysähtyy varmasti. Gammasäteilyä vaimentaa jokainen kerros saman osuuden, joten paksukaan este ei pysäytä sitä kokonaan. Neutroneja hidastavat tehokkaimmin vetypitoiset aineet. Neutroni menettää eniten energiaa törmätessään protoniin, koska protonin massa on lähes sama kuin neutronin massa.
+Gammasäteilyllä ei ole kantamaa. Kantama tarkoittaa matkaa, jonka jälkeen hiukkanen pysähtyy varmasti. Gammasäteilystä jokainen kerros vaimentaa saman osuuden, joten paksukaan este ei pysäytä sitä kokonaan. Neutroneja hidastavat tehokkaimmin vetypitoiset aineet. Neutroni menettää eniten energiaa törmätessään protoniin, koska protonin massa on lähes sama kuin neutronin massa.
 
 <svg data-fig="lapaisy" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva, ei mittakaavassa: vasemmalla on säteilylähde, josta lähtee kolme sädettä oikealle. Violetti alfasäteily pysähtyy ensimmäiseen esteeseen, paperiarkkiin. Paperin paksuus on 0,1 millimetriä. Sininen beetasäteily menee paperin läpi, mutta pysähtyy toiseen esteeseen, 5 millimetrin paksuiseen alumiinilevyyn. Oranssi aaltoileva gammasäteily menee paperin ja alumiinin läpi. Se heikkenee 5 senttimetrin lyijykerroksessa. Lyijyn jälkeen gammasäteily on piirretty ohuempana, koska siitä pääsee läpi vain pieni osa." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-12-lapaisy.webp" x="1.2" y="0" width="597" height="365.7" preserveAspectRatio="none"/>
@@ -141,7 +141,7 @@ Kun ionisoiva hiukkanen kulkee kaasun läpi, se irrottaa elektronin. Sähkökent
   <foreignObject x="300" y="301.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U \approx 500\,\text{V}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy8/dosimeter-chernobyl.webp" alt="Käsi pitää keltaista säteilymittaria."><figcaption>Säteilymittari Tšernobylin alueella. Mittarin sisällä on yleensä Geiger-putki. Putki laskee säteilyn aiheuttamia tapahtumia.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/dosimeter-chernobyl.webp" alt="Käsi pitää keltaista säteilymittaria."><figcaption>Säteilymittari Tšernobylin alueella. Mittarin sisällä on yleensä Geiger-putki. Putki laskee säteilyn aiheuttamia tapahtumia. Kalibroinnin avulla mittari muuttaa niiden määrän annosnopeudeksi.</figcaption></figure>
 
 Jokainen ionisoiva tapahtuma laukaisee samanlaisen vyöryn. Pulssi on siis yhtä suuri riippumatta säteilyn lajista ja energiasta. GM-mittari laskee tapahtumia mutta ei kerro, mitä säteilyä se havaitsee.
 

@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 291a74902cc94cd6
-SCOPE: delta added-exercise from 4d32277ff3d6470a base 267855b7335a
+CONTENT-HASH: 1ce908ec623872fe
 
 ## Blocking
+(none)
 
 ## Polish
+- [Minor] L3 LED task, answer — for science: "two significant figures" is stated beside a stopping voltage of 1,11 V (three figures) — check the wording.
 
 ## Checked
-- fy8-1-open-exercises-L2-1280-15 and -16: the new exercise fy8-1-L2-11 at 1280 px with its feedback and solution open (stages Oletukset, Kaava, Arvio päässä, Tarkempi lasku, Vastaus, Järkevyys), plus the preceding exercise to see the set still reads as one. No figure in the exercise. Not opened: 390 px open-solution capture (does not exist; check_layout covers it).
+- Delta: changed task texts, options and solutions captured at 390 px from the built fi-easy page with every level and solution open (scratchpad snip-ex1-fi-easy); no KaTeX errors, page width 390.
+- Lines inside display equations read in the captured solution blocks where shown; no full-page recapture of unchanged exercises.
+- translated aria-label of the changed exercise graph read.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

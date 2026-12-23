@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6e2bb22260bd5517
+CONTENT-HASH: 15e0937e99c4fcb5
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
-
-## Vanhan sisällön löydökset
-(none)
 
 ## Checked
-batch delta review: in the quark-combination box (line 233) the charges were recomputed: $u\bar{d} = +e$, $uud = +e$, $ud = +\tfrac{1}{3}e$. The previous Blocking item is fixed: the answer no longer says a detector "cannot see" the charge. It now says $ud$ is neither a meson nor a baryon, so it does not appear as a free particle. That matches the lesson's confinement text (lines 202–204) and its summary (line 501). It is a fair level-C use of the "only qq̄ and qqq" rule. In the decay box (line 384), $Q = (135 - 140)\,\text{MeV} = -5\,\text{MeV}$. The conclusion is correct: a free particle at rest cannot decay into products with a larger total mass. The $Q$ formula and its sign convention match the rest of the lesson.
+- Delta review: four wording changes in lesson.md and pictures of figures the teacher approved. The rest stands as passed and was not reviewed again.
+- CMS caption: "Ilmaisimen kerrokset mittaavat törmäyksissä syntyvien hiukkasten ratoja ja energioita" is right (tracking layers and calorimeters) and agrees with the LHC paragraph.
+- ATLAS caption: the detector is in an underground cavern at CERN; 46 m and 25 m are unchanged and right.
+- Proton mass: about 1 % is the quarks' mass, "loppu" is the energy of the strong interaction. Only the number of the noun changed.
+- Conservation of baryon number and total lepton number: only the verb form changed. The condition (a model in this chapter, not an absolute law) is still stated.

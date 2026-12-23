@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6e2bb22260bd5517
+CONTENT-HASH: 15e0937e99c4fcb5
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- The answer says "vapaina" for hadrons; the surrounding text could remind the student that a free particle is one seen alone (confinement). It is understandable as is.
-## Vanhan sisällön löydökset
-(none)
+None.
+
 ## Checked
-batch delta review: reworded pysahdy box on quark combinations. The question now asks which can exist as free particles; the answer calculates the charges and links them to meson, baryon and the non-hadron ud. This fixes the earlier mismatch between charge and detectability.
+batch delta review: diff only (house permission for stale reviews as deltas); CMS and ATLAS captions say more about what the detectors do; language fixes correct; figure pictures are teacher-approved.

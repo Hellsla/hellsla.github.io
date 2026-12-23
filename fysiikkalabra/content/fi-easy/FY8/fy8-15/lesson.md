@@ -169,7 +169,7 @@ Sähkömagneettisen vuorovaikutuksen ja gravitaation kantama on rajaton. Kantama
   <foreignObject x="268.5" y="203.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{fotoni}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy8/cms-detector.webp" alt="Iso ilmaisin, jossa on paljon johtoja ja metallia. Edessä on ihmisiä oranssit kypärät päässä."><figcaption>CMS-ilmaisin CERNissä. Ilmaisin mittaa hiukkasia, joita syntyy törmäyksissä. Ihmiset näyttävät, kuinka iso laite on.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/cms-detector.webp" alt="Iso ilmaisin, jossa on paljon johtoja ja metallia. Edessä on ihmisiä oranssit kypärät päässä."><figcaption>CMS-ilmaisin CERNissä. Ilmaisimen kerrokset mittaavat törmäyksissä syntyvien hiukkasten ratoja ja energioita. Ihmiset näyttävät, kuinka iso laite on.</figcaption></figure>
 
 ```pysahdy
 Kahden protonin välinen sähköinen voima on noin $10^{36}$ kertaa suurempi kuin gravitaatiovoima. Miksi planeettojen ja tähtien liikettä silti hallitsee gravitaatio?
@@ -178,11 +178,11 @@ Suuret kappaleet ovat melkein sähköisesti neutraaleja. Positiiviset ja negatii
 ```
 
 ### Higgsin bosoni ja CERN
-Standardimallin mukaan avaruuden täyttää **Higgsin kenttä**. Kun hiukkanen vuorovaikuttaa tämän kentän kanssa, se saa massan. Näin massan saavat $W$- ja $Z$-bosonit, kvarkit ja varatut leptonit. Fotoni ja gluoni jäävät massattomiksi. Kentän kvantti on **Higgsin bosoni**. Se löydettiin vuonna 2012 Euroopan hiukkasfysiikan tutkimuskeskuksessa CERNissä, LHC-kiihdyttimellä. Sen massa on noin $125\,\tfrac{\text{GeV}}{c^2}$. Protonin massasta vain noin $1\,\%$ on sen kvarkkien massaa. Loput on kvarkkeja sitovan vahvan vuorovaikutuksen energiaa.
+Standardimallin mukaan avaruuden täyttää **Higgsin kenttä**. Kun hiukkanen vuorovaikuttaa tämän kentän kanssa, se saa massan. Näin massan saavat $W$- ja $Z$-bosonit, kvarkit ja varatut leptonit. Fotoni ja gluoni jäävät massattomiksi. Kentän kvantti on **Higgsin bosoni**. Se löydettiin vuonna 2012 Euroopan hiukkasfysiikan tutkimuskeskuksessa CERNissä, LHC-kiihdyttimellä. Sen massa on noin $125\,\tfrac{\text{GeV}}{c^2}$. Protonin massasta vain noin $1\,\%$ on sen kvarkkien massaa. Loppu on kvarkkeja sitovan vahvan vuorovaikutuksen energiaa.
 
 LHC on $27\,\text{km}$ pitkä maanalainen rengas Sveitsin ja Ranskan rajalla. Siinä kaksi protonisuihkua kiihdytetään vastakkaisiin suuntiin energiaan $6{,}8\,\text{TeV}$. Suihkut törmäytetään ilmaisimien keskellä. Törmäyksen energiasta syntyy uusia, raskaita hiukkasia yhtälön $E = mc^2$ mukaisesti. Ilmaisimet mittaavat niiden hajoamistuotteiden radat ja energiat. Suomi on ollut CERNin jäsen vuodesta 1991.
 
-<figure class="unit-photo"><img src="pics/fy8/atlas-detector.webp" alt="Korkea halli maan alla. Sivuilla on valtavia metallirakenteita."><figcaption>ATLAS-ilmaisin rakenteilla vuonna 2007. Valmis ilmaisin on noin $46\,\text{m}$ pitkä ja $25\,\text{m}$ korkea.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy8/atlas-detector.webp" alt="Korkea halli maan alla. Sivuilla on valtavia metallirakenteita."><figcaption>ATLAS-ilmaisin rakenteilla vuonna 2007. Se on maanalaisessa luolassa CERNissä. Valmis ilmaisin on noin $46\,\text{m}$ pitkä ja $25\,\text{m}$ korkea.</figcaption></figure>
 
 ## Kaava: Säilymislait hiukkasreaktioissa
 
@@ -203,7 +203,7 @@ B_\text{alku} = B_\text{loppu}
 ```latex
 L_\text{alku} = L_\text{loppu}
 ```
-Tämän luvun tavallisissa hiukkasreaktioissa käytetään kokonaisleptoniluvun säilymistä. Elektroni-, myoni- ja tauleptoniluku eivät kuitenkaan säily kaikissa ilmiöissä erikseen. Neutriino-oskillaatioissa neutriinon laji voi muuttua, esimerkiksi myonineutriinosta tauneutriinoksi. Baryoniluvun ja kokonaisleptoniluvun säilyminen toteutuvat kokeissa erittäin hyvin. Tämän luvun tehtävissä niitä käytetään mallina. Niitä ei kuitenkaan pidetä ehdottomina luonnonlakeina samalla tavalla kuin varauksen säilymistä. Joissakin standardimallia laajentavissa teorioissa ne voisivat rikkoutua.
+Tämän luvun tavallisissa hiukkasreaktioissa käytetään kokonaisleptoniluvun säilymistä. Elektroni-, myoni- ja tauleptoniluku eivät kuitenkaan säily kaikissa ilmiöissä erikseen. Neutriino-oskillaatioissa neutriinon laji voi muuttua, esimerkiksi myonineutriinosta tauneutriinoksi. Baryoniluvun ja kokonaisleptoniluvun säilyminen toteutuu kokeissa erittäin hyvin. Tämän luvun tehtävissä niitä käytetään mallina. Niitä ei kuitenkaan pidetä ehdottomina luonnonlakeina samalla tavalla kuin varauksen säilymistä. Joissakin standardimallia laajentavissa teorioissa ne voisivat rikkoutua.
 
 Taulukossa ovat tämän luvun hiukkasten luvut: protoni $p$, neutroni $n$, antiprotoni $\bar{p}$, elektroni $e^-$, myoni $\mu^-$, positroni $e^+$, neutriino $\nu$, antineutriino $\bar{\nu}$, pionit ja fotoni $\gamma$.
 

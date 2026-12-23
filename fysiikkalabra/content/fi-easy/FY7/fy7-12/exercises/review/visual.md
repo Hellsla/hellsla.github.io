@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d5ffdf5c14287930
-SCOPE: delta added-exercise from 7caca7a4fa53abde base 267855b7335a
+CONTENT-HASH: 34847b75996c30de
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] fy7-12 task 12-17 at 1280 px — empty area beside an opened feedback in the two-column option grid (shared component).
 
 ## Checked
-- Delta: new order-of-magnitude exercise L2-10 (options, reasons, solution), captures fy7-12-open-exercises-L2-1280-12/13 opened at full size (KaTeX renders, units upright, powers of ten, aligned blocks, nothing clipped, feedback and solution inside the card). Only 1280 px captures exist for exercises.
-- Language: natural Selkeä suomi, glossary terms consistent, S2 phrasing clear.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+Opened the four pick-vesi figures at 1280 px (L2-1280-8, 9): equal surface, normal and incident ray; only the continuing ray changes; labels ilma and vesi legible. No 360 or 768 px captures exist.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 82b8bc39f3d5254e
+CONTENT-HASH: e8f048f84dc8adc1
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions, graph-reading task — the stacked unit fractions in running text raise the line height (untouched text, as before).
+(none)
 
 ## Checked
-- Delta: the solution's "65–71 km/s/Mpc" (LaTeX, en dash, unit intact) and the figure description added in figures.json.
-- Opened fig-11-390 (the graph the solution reads), open-exercises-L2-1280-1 and L3-1280-1: solution blocks, aligned rows and fractions inside their cards, nothing clipped.
-- Hash re-run at end: unchanged.
+- Delta: changed task texts, options and solutions captured at 390 px from the built en page with every level and solution open (scratchpad snip-ex16-en); no KaTeX errors, page width 390.
+- Lines inside display equations read in the captured solution blocks where shown; no full-page recapture of unchanged exercises.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

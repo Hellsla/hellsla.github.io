@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 900c665a343c7408
+CONTENT-HASH: ac8c48689b7c1611
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- batch delta review: review/shots/pohjatiedot-390.png and pohjatiedot-1280.png opened; only the Pohjatiedot block judged.
+- Batch delta review: changed passages captured at 390 px from the built fi page (details and choices opened; scratchpad snip-les9-fi); no KaTeX errors, page width 390.
+- fi stage-sovella captures (1–4) at 390 px for the layout of the restructured stage.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
