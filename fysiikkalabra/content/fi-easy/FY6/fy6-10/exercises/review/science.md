@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: fee91bb59df2fe7f
+CONTENT-HASH: c8f88dc542a7a393
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Hash the same at the start and the end.
-- All 17 hint values and their 13 answers recomputed with k = 8,988 · 10⁹ and match, among them 33,85 cm / 7,293 cm (L3-04) and 40,88 nC / 20,44 nC (L3-05); no hint value is inside a tolerance.
-- Each hint names the error that gives its value.
-- L2-08 lost only the repeated sentence on force B; nothing needed is missing. L2-01's gloss of the square root is right.
-- Numbers and formulas of the whole set compared with the fi set by script: the same, apart from added explanations that were read.
+- Delta only: the two reworded hints of commit ca2e056400.
+- L1-02: 4,0 put in as centimetres gives 2,107 · 10⁻⁴ mN; the hint names that error, and the metre is rightly said to be in the unit of k.
+- L2-01: r² = 4,045 · 10⁻³ m², so 0,4045 is r² multiplied by 100 without the square root; the hint now names r² correctly (the old one said "squared"). The answer is 6,36 cm.
+- Hash the same at the start and at the end.

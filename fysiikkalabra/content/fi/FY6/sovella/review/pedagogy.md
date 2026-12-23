@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 41f98b1f6aaa43ad
+CONTENT-HASH: 3297d033d041c91f
 
 ## Blocking
 (none)
@@ -12,7 +12,5 @@ CONTENT-HASH: 41f98b1f6aaa43ad
 - sovella/tasks.json:391 (s3 c) — ”siirtyy ilmaan ja lämpönä ympäristöön” — ”muuttuu ilman sisäenergiaksi, joka siirtyy lämpönä ympäristöön”.
 
 ## Checked
-- Four unfamiliar, authentic situations (battery data, cabin lights, spray painting, camera flash) with connected parts of rising demand.
-- Variety: data and graph, circuit reasoning, fields and energy, capacitor and safety; workload fits a module-end set.
-- Rubrics are observable, sum to the points and match the prompts; solutions start symbolically; common mistakes are real.
-- Coverage report: no missing competency; graph building from data is thin (s1 a only), acceptable.
+- "Jyrkimmän mahdollisen suoran" (s1 d) and the accepted steepest/shallowest method in solutions replace "ääriviiva"; clear, and consistent with the 0,08 Ω estimate and its rubric tick.
+- Delta only (commit ca2e056400): the s4 substitution line break leaves the values and result unchanged.

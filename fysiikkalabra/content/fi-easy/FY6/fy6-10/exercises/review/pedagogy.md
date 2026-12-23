@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fee91bb59df2fe7f
+CONTENT-HASH: c8f88dc542a7a393
 
 ## Blocking
 (none)
@@ -8,6 +8,6 @@ CONTENT-HASH: fee91bb59df2fe7f
 (none)
 
 ## Checked
-- Delta only (packet diff).
-- New wrong-answer hints match the errors their values come from and do not give the answer.
-- L2-08 removal of the extra sentence loses nothing needed.
+- Delta only (commit ca2e056400).
+- L1-02 hint now says why metres are needed; it does not give the answer.
+- L2-01 hint names $r^2$ and asks for the remaining step without giving it; matches the wrong value 0,4045.
