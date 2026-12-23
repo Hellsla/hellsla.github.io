@@ -193,7 +193,7 @@
       "mistakes": [
         {"value": 0.03, "feedback": "The time went in as hours. An ampere is a coulomb per second: which unit must the time be in?"},
         {"value": 108000, "feedback": "Look at the unit of the current. Is it amperes or milliamperes?"},
-        {"value": 1.8, "feedback": "The time seems to be in minutes. Which unit must it be in when the current is in amperes or the power in watts?"}
+        {"value": 1.8, "feedback": "The time seems to be in minutes. Which unit must it be in when the current is in amperes?"}
       ]
     },
     {

@@ -193,7 +193,7 @@
    "mistakes": [
      {"value": 0.03, "feedback": "Aika on sijoitettu tunteina. Ampeeri on coulombia sekunnissa: missä yksikössä ajan pitää olla?"},
      {"value": 108000, "feedback": "Katso virran yksikköä. Onko se ampeeri vai milliampeeri?"},
-     {"value": 1.8, "feedback": "Aika näyttää olevan minuutteina. Missä yksikössä sen pitää olla, kun virta on ampeereina tai teho watteina?"}
+     {"value": 1.8, "feedback": "Aika näyttää olevan minuutteina. Missä yksikössä sen pitää olla, kun virta on ampeereina?"}
    ]
   },
   {
