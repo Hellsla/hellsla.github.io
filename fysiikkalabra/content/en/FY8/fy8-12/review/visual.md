@@ -1,18 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 2d9180d3e7f7f383
+VERDICT: FAIL
+CONTENT-HASH: d05bcfc6ad49cc84
 
 ## Blocking
+- [Major] GM figure (`assets/pics/fy8/fy8-12-gm.webp`) — no thin window is drawn: the left end is the same thick metal wall as the others, "window" floats above the corner and β passes through solid wall — the text and the aria-label say there is a thin window, so the figure contradicts them — draw a distinct thin membrane where β enters (as `figures.py` `gm` does) and point the label at it (needs new figure approval). This predates the latest wire and battery fix.
+- [Major] `lesson.md`, "Ionisation transfers the energy of radiation to matter" — the new $W$ sentence separates "This is more than the ionisation energy…" from the $34\,\text{eV}$ it refers to; "This" now reads as the symbol or the work function — changes the meaning — write "This $34\,\text{eV}$ is more than the ionisation energy of the molecules, …" or move the $W$ sentence after that explanation.
 
 ## Polish
-- [Minor] sim canvas — the colour key still lives only in the closed How to use box (carried over).
-- [Minor] sim canvas, 390 px — the gradient trails behind alpha and beta particles are only a few pixels wide and fade; they add little at phone size. Optional.
+- [Minor] GM figure — the red dot (positive ion) is unlabelled and not in the aria-label — name or describe it.
+- [Minor] GM figure — some avalanche dots are grey and others blue with no explanation — draw all electrons blue.
+- [Minor] $W$ paragraph — now about 130 words — break it before "When the whole kinetic energy".
 
 ## Checked
-- Diff read in full: only the sim's drawing code changed (gradients, soft shadows, shaded particles, trails, glow). Labels, colours' roles and physics are untouched.
-- Opened fy8-12-sim-t25-1280 and fy8-12-sim-t100-390: the bench, source holder, GM tube, counter and gamma photons render cleanly. The white halo keeps the photons legible on the tube and holder. Labels and N, t readouts are unclipped, and the layout and controls survived.
-- Opened docs/audits/2026-12-19-sim-grafiikka-fy8/fy8-12-ennen-jalkeen.png (Finnish page, 360, 390 and 1280 px, before and after): the alpha (purple), beta (blue) and gamma (orange) particles with their trails, the plates, the paper and the avalanche glow are clearer than before. Colours stay distinct, the particles are not mistaken for labels, and nothing overlaps.
-- Not opened: the other contact sheets and the exercise captures. The diff does not touch them.
-- Captures match hash 2d9180d3e7f7f383.
+- Delta: GM figure and the $W$ paragraph, captured from the built preview at 390 and 1280 px (figure alone, in context, paragraph). The drawing is shared with the Finnish page, inspected also at 4×.
+- Battery polarity (+ to wire), unbroken wire lead and the free "wire (+)" label are fine; English labels fit.
+- Not opened: other captures. `meta.json` prior texts were not judged visually.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 3 · typography 4 · Finnish 3 · accessibility 4
