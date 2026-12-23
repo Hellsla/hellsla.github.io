@@ -410,7 +410,7 @@
       },
       "answer": 54.35,
       "unit": "kW",
-      "tolerance": 0.05
+      "tolerance": 0.1
     }
   ]
 }

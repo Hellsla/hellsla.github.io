@@ -324,7 +324,8 @@
       "text": "The submarine cable C-Lion1 is $1172\\,\\text{km}$ long (Cinia, 2016).\n\nAssume that the attenuation coefficient of its fibres is $0.18\\,\\text{dB/km}$ and that the attenuation of one section of fibre may be at most $20\\,\\text{dB}$ before an optical amplifier restores the power of the light. The sections are of equal length, and the amplifiers are between the sections; the transmitter and the receiver are at the ends of the cable.\n\nWhat is the smallest number of amplifiers the cable must have?",
       "answer": 10,
       "unit": "amplifiers",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy7-16-L3-02",

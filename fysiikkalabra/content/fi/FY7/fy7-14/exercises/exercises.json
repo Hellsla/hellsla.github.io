@@ -214,7 +214,7 @@
       ],
       "answer": 1.315,
       "unit": "",
-      "tolerance": 0.04,
+      "tolerance": 0.045,
       "data": {
         "caption": "Voimakkaimmin heijastuva aallonpituus saippuakalvon paksuuden mukaan",
         "columns": [
@@ -439,7 +439,7 @@
       ],
       "answer": 12.423,
       "unit": "µm",
-      "tolerance": 0.04,
+      "tolerance": 0.045,
       "data": {
         "caption": "Tummien raitojen paikat ilmakiilassa",
         "columns": [
