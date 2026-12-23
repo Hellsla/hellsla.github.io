@@ -1,0 +1,134 @@
+{
+  "title": "Electro\u00admagnetic radiation and the spectrum",
+  "calc": {"wl_cm": "3.00e8/5.2e9*100", "t_ns": "12/3.00e8*1e9", "star_T": "2.898e-3/850e-9", "star_k": "2.898e-3/850e-9/1000"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 9", "fig": "kalvo/title",
+     "keys": ["Electromagnetic **wave**: $c = f\\lambda$", "Sources of radiation and the **spectrum**", "**Wien's displacement law**"],
+     "notes": "Opening question: why does iron heated in a forge glow first red and then yellow?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "The temperature doubles. Where is the peak?", "box": "Predict",
+     "left": [
+       {"p": "Peak = wavelength of the strongest radiation. Dashed line: $3000\\,\\text{K}$, black: $6000\\,\\text{K}$. Not\u00a0to scale.", "f": false},
+       {"options": [{"fig": "kalvo/opt-double"}, {"fig": "kalvo/opt-half", "right": true}, {"fig": "kalvo/opt-taller"}, {"fig": "kalvo/opt-quarter"}], "f": false},
+       {"p": "**B:** the peak wavelength is halved. The peak of a hotter body is at a shorter wavelength."}
+     ],
+     "notes": "Everyone chooses and justifies before the reveal. Compare with the simulation on the next slide."},
+
+    {"type": "kokeile", "id": "kuumenna", "title": "$T = 3000\\,\\text{K}$ and $6000\\,\\text{K}$: how do the colour and the spectrum peak change?", "poster": "fy7-9/curves",
+     "notes": "Set the surface temperature $T$ with the slider. Try $3000\\,\\text{K}$ and $6000\\,\\text{K}$, range short wavelengths."},
+
+    {"type": "muistiinpano", "id": "aalto", "title": "Electromagnetic wave", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "A changing magnetic field creates an electric field, and a changing electric field a magnetic field.", "f": false},
+       {"p": "$\\overline{E}$ and $\\overline{B}$ are perpendicular to each other and to the direction of travel."},
+       {"p": "The wave needs no medium. In a vacuum its speed is"},
+       {"math": "c = 3.00 \\cdot 10^{8}\\,\\text{m/s}", "main": true}
+     ],
+     "right": [{"fig": "kalvo/wave", "f": false}]},
+
+    {"type": "muistiinpano", "id": "cfl", "title": "Wavelength and frequency", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "In one period the wave travels one wavelength.", "f": false},
+       {"math": "c = f\\lambda", "main": true},
+       {"p": "$c$ is the speed, $f$ the frequency ($\\text{Hz}$) and $\\lambda$ the wavelength."},
+       {"p": "Same $c$: a higher frequency means a **shorter** wavelength."}
+     ],
+     "right": [{"fig": "kalvo/waves", "f": false}]},
+
+    {"type": "tilanne", "id": "antenni", "title": "Antenna: an accelerating charge radiates", "cols": "c64",
+     "left": [{"fig": "fy7-9/antenna", "crop": "10 0 575 310", "f": false}],
+     "right": [
+       {"p": "An alternating voltage makes the electrons of the antenna oscillate."},
+       {"p": "A charge in **accelerated motion** emits radiation."},
+       {"p": "Frequency of the wave = frequency of the alternating current."}
+     ],
+     "notes": "Ask: does a charge moving in a straight line at constant velocity radiate? No: its fields travel along with it."},
+
+    {"type": "teoria", "id": "spektri", "title": "The electromagnetic spectrum", "pen": false,
+     "left": [
+       {"fig": "kalvo/spektri", "f": false},
+       {"p": "The kinds differ only in **wavelength** and frequency. The boundaries are not sharp. The picture is not to scale."}
+     ],
+     "notes": "Ask for one source or use for each region: antenna, microwave oven, thermal camera, the Sun, X-ray tube, atomic nuclei."},
+
+    {"type": "tilanne", "id": "vaikutukset", "title": "What does radiation do to matter?", "cols": "c46",
+     "left": [
+       {"p": "Radio waves, microwaves and infrared **increase the internal energy of matter**."},
+       {"p": "The shortest-wavelength UV, X-rays and gamma rays are **ionising radiation**: they can remove electrons from atoms and damage cells."},
+       {"p": "Non-ionising UV can also burn the skin."}
+     ],
+     "right": [{"fig": "kalvo/effects", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Wireless network", "box": "Example 1", "cols": "", "pen": false,
+     "left": [
+       {"p": "A router transmits microwaves at a frequency of $5.2\\,\\text{GHz}$. The speed of the waves is $c = 3.00 \\cdot 10^{8}\\,\\text{m/s}$.", "f": false},
+       {"p": "**a)** What is the wavelength?", "f": false},
+       {"p": "**b)** How long does the signal take to travel $12\\,\\text{m}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/wlan", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Solution: wireless network", "box": "Solution 1", "cols": "", "pen": false,
+     "left": [
+       {"h": "a) Wave equation"},
+       {"math": "c = f\\lambda \\;\\Rightarrow\\; \\lambda = \\frac{c}{f}"},
+       {"math": "\\lambda = \\frac{3.00 \\cdot 10^{8}\\,\\text{m/s}}{5.2 \\cdot 10^{9}\\,\\tfrac{1}{\\text{s}}} \\approx {n:wl_cm:2}\\,\\text{cm}"},
+       {"h": "b) Uniform motion"},
+       {"math": "s = ct \\;\\Rightarrow\\; t = \\frac{s}{c}"},
+       {"math": "t = \\frac{12\\,\\text{m}}{3.00 \\cdot 10^{8}\\,\\text{m/s}} = {n:t_ns:2}\\,\\text{ns}"},
+       {"answer": "$\\lambda \\approx {n:wl_cm:2}\\,\\text{cm}$ and $t = {n:t_ns:2}\\,\\text{ns}$"}
+     ],
+     "right": [{"fig": "kalvo/wlan", "f": false}]},
+
+    {"type": "muistiinpano", "id": "musta", "title": "Thermal radiation and the black body", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "**Every** body radiates, because its particles are in thermal motion.", "f": false},
+       {"p": "A **black body** absorbs all radiation that falls on it. Its spectrum depends only on the **surface temperature**."},
+       {"p": "A hotter black body radiates more at every wavelength."},
+       {"p": "Double $T$: the power per unit area is $16$ times as large."}
+     ],
+     "right": [{"fig": "kalvo/curves", "f": false}],
+     "notes": "The Sun, an ember and a human (in the infrared) radiate roughly like a black body. Total power: the Stefan–Boltzmann law."},
+
+    {"type": "kokeile", "id": "huone", "title": "$T = 300\\,\\text{K}$, long wavelengths: does a stone radiate?", "poster": "fy7-9/curves",
+     "notes": "Set Wavelength range to long wavelengths and $T = 300\\,\\text{K}$. Then raise it to $800\\,\\text{K}$. Read the peak, the share of visible light and the colour of the glow."},
+
+    {"type": "muistiinpano", "id": "wien", "title": "Wien's displacement law", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "The hotter a **black body**, the **shorter** the wavelength of the spectrum peak.", "f": false},
+       {"math": "\\lambda_\\text{max} T = b", "main": true},
+       {"symbols": [["$\\lambda_\\text{max}$", "peak ($\\text{m}$)"], ["$T$", "temperature ($\\text{K}$)"]]},
+       {"math": "b = 2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}"},
+       {"p": "Temperature always in **kelvins**!"}
+     ],
+     "right": [{"fig": "kalvo/wien", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim2", "title": "A reddish star", "box": "Example 2", "cols": "", "pen": false,
+     "left": [
+       {"p": "The peak of the spectrum of a star's radiation is at a wavelength of $850\\,\\text{nm}$. Assume that the star radiates like a black body.", "f": false},
+       {"p": "**a)** What is the surface temperature of the star?", "f": false},
+       {"p": "**b)** In which region of the spectrum is the peak?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/star-sky", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Solution: a reddish star", "box": "Solution 2", "cols": "c64", "pen": true,
+     "left": [
+       {"h": "a) Wien's displacement law"},
+       {"math": "\\lambda_\\text{max} T = b \\;\\Rightarrow\\; T = \\frac{b}{\\lambda_\\text{max}}"},
+       {"math": "T = \\frac{2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{850 \\cdot 10^{-9}\\,\\text{m}} \\approx {n:star_k:3} \\cdot 10^{3}\\,\\text{K}"},
+       {"h": "b) Compare with visible light"},
+       {"p": "$850\\,\\text{nm} > 750\\,\\text{nm}$: the peak is in the **infrared region**."},
+       {"answer": "$T \\approx {n:star_k:3} \\cdot 10^{3}\\,\\text{K}$, peak in the infrared"}
+     ],
+     "right": [{"fig": "kalvo/star-peak", "f": false}],
+     "notes": "Reasonableness: the peak is at a longer wavelength than the Sun's, so the star is cooler than the Sun."},
+
+    {"type": "pohdi", "id": "kamera", "title": "Why does a thermal camera see a person in pitch darkness?", "cols": "c46",
+     "left": [
+       {"p": "The temperature of the skin is about $34\\,{}^\\circ\\text{C}$.", "f": false},
+       {"p": "A person **radiates by themselves**: the peak is at about $9.4\\,\\mu\\text{m}$ in the infrared."},
+       {"p": "The camera measures wavelengths of about $8\\text{–}14\\,\\mu\\text{m}$ and turns the radiation into an image. No light is needed."}
+     ],
+     "right": [{"fig": "kalvo/camera", "f": false}],
+     "notes": "Finally return to the opening question: why does the colour of heated iron's glow change?"}
+  ]
+}

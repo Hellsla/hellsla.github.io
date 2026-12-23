@@ -1,0 +1,142 @@
+{
+  "title": "Applied chapter: wireless charging, the induction hob and the fibre link",
+  "calc": {"c1_e": "14*2*pi*120000*0.55e-6", "c1_e2": "14*2*pi*120000*0.20e-6", "c2_A": "0.22*65", "c2_P": "3.0*10**(-0.22*65/10)", "c2_share": "100*10**(-0.22*65/10)"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 16", "fig": "kalvo/title",
+     "keys": ["**Induction** charges a phone", "**Eddy currents** heat the pan", "**Total internal reflection** keeps light in the fibre"],
+     "notes": "For each device first ask: which phenomenon is behind it and what could limit how it works?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "A phone is lifted off the charger. How much of the voltage is left?", "box": "Predict",
+     "left": [
+       {"p": "The distance grows: $3\\,\\text{mm} \\to 20\\,\\text{mm}$. The transmitter coil current stays the same. The coil radius is $20\\,\\text{mm}$.", "f": false},
+       {"options": [{"fig": "kalvo/share-all"}, {"fig": "kalvo/share-half"}, {"fig": "kalvo/share-fifth", "right": true}, {"fig": "kalvo/share-none"}], "f": false},
+       {"p": "**C:** according to the model ${n:sim-e0-20-3:3}\\,\\text{V} \\to {n:sim-e0-20-20:3}\\,\\text{V}$."}
+     ],
+     "notes": "Everyone chooses and justifies before the reveal. In the model both coils have a radius of $20\\,\\text{mm}$. Then check with the simulation."},
+
+    {"type": "kokeile", "id": "lataus-sim", "title": "$z = 3 \\to 20\\,\\text{mm}$. What happens to the field lines?", "poster": "fy7-16/charger",
+     "notes": "Adjust the distance $z$ between the coils: $3 \\to 20\\,\\text{mm}$. Then adjust the radius $R_1$ of the transmitter coil with $z = 20\\,\\text{mm}$."},
+
+    {"type": "muistiinpano", "id": "ilmiot", "title": "Three devices, two phenomena", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "**Electromagnetic induction:** a changing magnetic flux produces a voltage.", "f": false},
+       {"p": "In a loop or coil: **wireless charger**."},
+       {"p": "Eddy currents in metal: **induction hob**."},
+       {"p": "**Total internal reflection:** light stays in the core when the angle of incidence exceeds the critical angle: **fibre link**."}
+     ],
+     "right": [{"img": "pics/fy7/induction-hob.webp", "alt": "An induction hob with a steel pan on the cooking zone.", "f": false}]},
+
+    {"type": "teoria", "id": "muuntaja", "title": "Wireless charger: a transformer without an iron core", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "A **transmitter coil** in the pad, a **receiver coil** in the phone.", "f": false},
+       {"p": "Alternating current, about $100$–$200\\,\\text{kHz}$, creates a changing field."},
+       {"p": "Without a core the field lines turn back close to the coil."},
+       {"p": "As the distance grows, **flux and voltage fall steeply**."}
+     ],
+     "right": [{"fig": "kalvo/charger", "crop": "20 5 560 370", "f": false}],
+     "notes": "A ferrite sheet behind the coils gathers the field and keeps it from heating the metal parts of the phone."},
+
+    {"type": "muistiinpano", "id": "jannite", "title": "Voltage of a wireless charger", "pen": true,
+     "left": [
+       {"p": "Law of induction: the voltage depends on the **rate of change** of the flux.", "f": false},
+       {"math": "e = -N \\frac{\\Delta\\Phi}{\\Delta t}"},
+       {"p": "The peak value of a sinusoidal flux is $\\Phi_0$. As in a generator:"},
+       {"math": "e_0 = N \\cdot 2\\pi f \\cdot \\Phi_0", "main": true, "f": "k"},
+       {"symbols": [["$e_0$", "peak voltage ($\\text{V}$)"], ["$N$", "turns"], ["$f$", "frequency ($\\text{Hz}$)"], ["$\\Phi_0$", "through one turn ($\\text{Wb}$)"]], "f": "k"}
+     ],
+     "right": [{"fig": "kalvo/sine", "f": false}],
+     "notes": "A high frequency makes the change fast, so even a small flux is enough. In the figure $|e|$ is largest when $\\Phi$ passes through zero."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Phone on the charger and slightly off it", "box": "Example 1", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "The receiver coil has $14$ turns, and the charger frequency is $120\\,\\text{kHz}$. The flux varies sinusoidally.", "f": false},
+       {"p": "**a)** The peak flux through one turn is $0.55\\,\\mu\\text{Wb}$. What is the peak voltage?", "f": false},
+       {"p": "**b)** The phone moves sideways, and the peak flux is only $0.20\\,\\mu\\text{Wb}$. What is the peak voltage now?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/rx", "crop": "60 5 480 490", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Solution: phone on the charger", "box": "Solution 1", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "$N = 14$, $\\ f = 1.20 \\cdot 10^{5}\\,\\text{Hz}$, $\\ 1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$", "f": false},
+       {"h": "a) Sinusoidal flux: peak voltage"},
+       {"math": "e_0 = N \\cdot 2\\pi f \\cdot \\Phi_0", "main": true},
+       {"math": "e_0 = 14 \\cdot 2\\pi \\cdot 1.20 \\cdot 10^{5}\\,\\tfrac{1}{\\text{s}} \\cdot 0.55 \\cdot 10^{-6}\\,\\text{Wb} = {n:c1_e:3}\\,\\text{V}"},
+       {"h": "b) Only the flux changes"},
+       {"math": "e_0 = 14 \\cdot 2\\pi \\cdot 1.20 \\cdot 10^{5}\\,\\tfrac{1}{\\text{s}} \\cdot 0.20 \\cdot 10^{-6}\\,\\text{Wb} = {n:c1_e2:3}\\,\\text{V}"},
+       {"answer": "a) ${n:c1_e:2}\\,\\text{V}$, b) ${n:c1_e2:2}\\,\\text{V}$"}
+     ],
+     "right": [{"fig": "kalvo/rx-side", "f": false}],
+     "notes": "Reasonableness: the voltage is directly proportional to the flux, so a smaller flux gives a proportionally smaller voltage."},
+
+    {"type": "tilanne", "id": "liesi", "title": "Induction hob: the base of the pan heats up", "cols": "c64",
+     "left": [{"fig": "kalvo/hob", "f": false}],
+     "right": [
+       {"p": "The changing field passes through the glass and creates **eddy currents** in the base."},
+       {"p": "In the resistance of the base, electrical energy changes into internal energy of the base."},
+       {"p": "**Glass does not conduct electricity:** it warms only from the hot pan."},
+       {"p": "At the moment shown the coil current is increasing.", "f": false}
+     ],
+     "notes": "At the moment shown the coil current is increasing, so the eddy current circulates in the opposite direction (Lenz's law). With alternating current the directions keep changing. Dot: current out of the paper, cross: into it."},
+
+    {"type": "pohdi", "id": "alumiini", "title": "Why does an aluminium pan not heat up?", "cols": "c46",
+     "left": [
+       {"p": "Same hob, same coil. Water boils in a steel pan; with an aluminium pan the hob usually does not even start.", "f": false},
+       {"p": "**Steel:** the ferromagnetic base strengthens and gathers the field.", "f": "fe"},
+       {"p": "The current flows in a thin surface layer: $R$ is large, and the base heats quickly.", "f": "fe"},
+       {"p": "**Aluminium:** conducts well, $R$ stays small and there is little heating.", "f": "al"}
+     ],
+     "right": [{"fig": "kalvo/pans", "f": false}],
+     "notes": "The principle does not require ferromagnetism: other conductors also heat up if the device is designed for them."},
+
+    {"type": "pohdi", "id": "hukka", "title": "Where does the extra energy go?", "cols": "c46",
+     "left": [
+       {"p": "A phone was charged from empty to full: with a cable, with a charging pad and with a pad where the coils were offset.", "f": false},
+       {"p": "Only part of the flux reaches the receiver, so the transmitter needs a larger current."},
+       {"p": "In the resistance of the coils $P = RI^2$: the charger and phone warm up."}
+     ],
+     "right": [{"fig": "kalvo/energy", "f": false}],
+     "notes": "One device comparison from 2020 (OneZero). The difference depends on charger, phone, charging method and alignment. A coin or key in between heats up from eddy currents, so the charger stops charging."},
+
+    {"type": "teoria", "id": "kuitu", "title": "Fibre link: light travels in glass", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Information travels as **pulses** of infrared light in the core of the fibre.", "f": false},
+       {"p": "The refractive index of the core is slightly larger than that of the cladding."},
+       {"math": "v = \\frac{c}{n}"},
+       {"p": "With $n = 1.47$ the delay is about ${n:delay-per-km:2}\\,\\mu\\text{s}$ per kilometre."},
+       {"p": "Glass attenuates light: some is **absorbed**, some **scattered**."}
+     ],
+     "right": [{"fig": "kalvo/fibre", "f": false}]},
+
+    {"type": "muistiinpano", "id": "vaimennus", "title": "Attenuation in decibels", "pen": true,
+     "left": [
+       {"p": "Power $P_0$ at the start of the fibre, $P$ at the end:", "f": false},
+       {"math": "A = 10\\,\\text{dB} \\cdot \\lg \\frac{P_0}{P}", "main": true},
+       {"math": "A = aL", "main": true, "f": "al"},
+       {"symbols": [["$A$", "attenuation ($\\text{dB}$)"], ["$a$", "coefficient ($\\text{dB/km}$)"], ["$L$", "length ($\\text{km}$)"], ["$P$", "power ($\\text{W}$)"]], "f": "al"},
+       {"p": "Every $10\\,\\text{dB}$: power to **a tenth**. About $3\\,\\text{dB}$ halves it."}
+     ],
+     "right": [{"fig": "kalvo/loss", "f": false}],
+     "notes": "$A = aL$ holds when the fibre is uniform along its whole length. Decibels of successive sections, splices and bends are added. In the graph $a = 0.18\\,\\text{dB/km}$."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "How much light gets through?", "box": "Example 2", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "A fibre link is $65\\,\\text{km}$ long, and the attenuation coefficient is $0.22\\,\\text{dB/km}$. The transmitter feeds $3.0\\,\\text{mW}$ into the fibre. Ignore the attenuation of the splices.", "f": false},
+       {"p": "**a)** What is the attenuation of the link?", "f": false},
+       {"p": "**b)** How much power reaches the receiver?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/link", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Solution: light that gets through", "box": "Solution 2", "pen": true, "cols": "c64",
+     "left": [
+       {"p": "$L = 65\\,\\text{km}$, $\\ a = 0.22\\,\\text{dB/km}$, $\\ P_0 = 3.0\\,\\text{mW}$", "f": false},
+       {"h": "a) Uniform fibre along the whole length"},
+       {"math": "A = aL = 0.22\\,\\tfrac{\\text{dB}}{\\text{km}} \\cdot 65\\,\\text{km} = {n:c2_A:3}\\,\\text{dB}"},
+       {"h": "b) Solve $P$ from the definition"},
+       {"math": "\\lg \\frac{P_0}{P} = \\frac{A}{10\\,\\text{dB}} \\;\\Rightarrow\\; P = P_0 \\cdot 10^{-\\frac{A}{10\\,\\text{dB}}}", "main": true},
+       {"math": "P = 3.0\\,\\text{mW} \\cdot 10^{-\\frac{{n:c2_A:3}\\,\\text{dB}}{10\\,\\text{dB}}} = {n:c2_P:3}\\,\\text{mW}"},
+       {"answer": "a) $A \\approx {n:c2_A:2}\\,\\text{dB}$, b) $P \\approx {n:c2_P:2}\\,\\text{mW}$"}
+     ],
+     "right": [{"fig": "kalvo/link", "f": false}],
+     "notes": "Reasonableness: $10\\,\\text{dB}$ leaves a tenth and $20\\,\\text{dB}$ a hundredth, so after $14\\,\\text{dB}$ a few per cent are left (${n:c2_share:2}\\,\\%$)."}
+  ]
+}

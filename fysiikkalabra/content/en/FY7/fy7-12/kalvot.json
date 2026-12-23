@@ -1,0 +1,139 @@
+{
+  "title": "Total internal reflection and optical fibre",
+  "calc": {"v2": "3.00/1.48", "t2": "1.48*18000/3.00e8*1e6"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 12", "fig": "kalvo/title",
+     "keys": ["**Critical angle** $\\alpha_\\text{r}$", "**Total internal reflection**", "**Optical fibre** and light pulses"],
+     "notes": "Hook: a submarine cable runs along the bed of the Baltic Sea from Helsinki to Rostock. What keeps light inside a transparent glass fibre?"},
+
+    {"type": "kokeile", "id": "laser", "title": "$n_2 = 1.46$: increase the angle $\\theta$. When does light leak?", "poster": "fy7-12/fibre",
+     "notes": "Keep $n_2 = 1.46$ (cladding glass). Ask for a prediction before moving the $\\theta$ slider. The limit is between $14^\\circ$ and $15^\\circ$."},
+
+    {"type": "tilanne", "id": "vedesta", "title": "From water into air", "cols": "c46",
+     "left": [
+       {"p": "A lamp is under water. A ray hits the surface at an angle of incidence of $30^\\circ$.", "f": false},
+       {"math": "n_1 \\sin\\alpha_1 = n_2 \\sin\\alpha_2"},
+       {"p": "The ray refracts **away from the normal**: ${n:fig-water-30:3}^\\circ$."},
+       {"p": "Part of the light is reflected back into the water."}
+     ],
+     "right": [{"fig": "kalvo/water30", "f": false}],
+     "notes": "Ask: what happens to the angle of refraction when the angle of incidence is increased?"},
+
+    {"type": "muistiinpano", "id": "rajakulma", "title": "Critical angle and total internal reflection", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "$\\alpha < \\alpha_\\text{r}$: the ray refracts, and part is reflected.", "f": "r1"},
+       {"p": "**Critical angle** $\\alpha_\\text{r}$: the angle of incidence at which the angle of refraction is $90^\\circ$.", "f": "r2"},
+       {"p": "$\\alpha > \\alpha_\\text{r}$: **total internal reflection**.", "f": "r3"},
+       {"p": "Light is reflected back by the law of reflection. There is no refracted ray.", "f": "r3"}
+     ],
+     "right": [{"fig": "kalvo/water3", "f": false}],
+     "notes": "The critical angle for water and air is $48.8^\\circ$. That is why a diver sees the surface at a slant from below as a mirror."},
+
+    {"type": "muistiinpano", "id": "kaava", "title": "Formula for the critical angle", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Law of refraction at the critical angle, $\\sin 90^\\circ = 1$:", "f": false},
+       {"math": "n_1 \\sin\\alpha_\\text{r} = n_2 \\sin 90^\\circ"},
+       {"math": "\\sin\\alpha_\\text{r} = \\frac{n_2}{n_1}", "main": true},
+       {"p": "Only when $n_1 > n_2$: light comes from the substance with the **larger** refractive index."},
+       {"p": "$n_1$: where light comes from. $n_2$: where it is going."}
+     ],
+     "right": [{"fig": "kalvo/critical", "f": false}]},
+
+    {"type": "pohdi", "id": "ilmasta", "title": "Can light be totally reflected going from air into water?", "cols": "c46",
+     "left": [
+       {"p": "The critical angle for water and air is $48.8^\\circ$. Light goes **from air into water** at an angle of incidence of $60^\\circ$.", "f": false},
+       {"p": "**No.** The ray refracts towards the normal, ${n:virhe-beta:3}^\\circ$.", "f": "v"},
+       {"p": "A refracted ray exists at every angle of incidence.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/air-water", "f": false}],
+     "notes": "Common mistake: the critical angle is used in the wrong direction."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Does the ray stay in the core?", "box": "Example 1", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "The core of an optical fibre has a refractive index of $1.48$ and the cladding $1.46$.", "f": false},
+       {"p": "**a)** What is the critical angle at the boundary between the core and the cladding?", "f": false},
+       {"p": "**b)** A ray meets the boundary at an angle of incidence of $83^\\circ$. Does it stay in the core?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex-q", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Solution: a ray in the core", "box": "Solution 1", "cols": "", "pen": true,
+     "left": [
+       {"h": "a) Light goes from a larger refractive index to a smaller"},
+       {"math": "n_1 \\sin\\alpha_\\text{r} = n_2 \\sin 90^\\circ \\;\\Rightarrow\\; \\sin\\alpha_\\text{r} = \\frac{n_2}{n_1}"},
+       {"math": "\\sin\\alpha_\\text{r} = \\frac{1.46}{1.48} = {n:ex-sin:4}, \\quad \\alpha_\\text{r} \\approx {n:ex-ar:3}^\\circ", "f": "s1"},
+       {"h": "b) Compare the angle of incidence with the critical angle", "f": "s2"},
+       {"math": "\\alpha = 83^\\circ > \\alpha_\\text{r}", "f": "s2"},
+       {"answer": "$\\alpha_\\text{r} \\approx {n:ex-ar:3}^\\circ$. The ray is totally reflected and stays in the core."}
+     ],
+     "right": [{"fig": "kalvo/ex-s", "f": "s2"}],
+     "notes": "Reasonableness: the refractive indices are almost equal, so the ray would refract only a little and the critical angle is close to $90^\\circ$."},
+
+    {"type": "muistiinpano", "id": "valokuitu", "title": "Optical fibre", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "A glass fibre as thin as a hair: **core** and **cladding**.", "f": false},
+       {"math": "n_\\text{core} > n_\\text{cladding}"},
+       {"p": "A ray meeting the wall at a shallow angle is **totally reflected** every time."},
+       {"p": "Light entering too steeply, or a sharp bend: light **leaks** into the cladding."},
+       {"p": "A fibre has **no mirror surface**."}
+     ],
+     "right": [{"fig": "kalvo/fibre", "f": false}]},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Air or cladding: when does light stay in the core?", "box": "Predict",
+     "left": [
+       {"p": "Light enters the core ($n_1 = 1.48$) at $30^\\circ$ to the axis. Around it is air ($1.00$) or cladding glass ($1.46$).", "f": false},
+       {"options": [{"fig": "kalvo/opt-clad"}, {"fig": "kalvo/opt-both"}, {"fig": "kalvo/opt-air", "right": true}, {"fig": "kalvo/opt-none"}], "f": false},
+       {"p": "**C:** against air $\\alpha_\\text{r} = {n:sim-ar-1.00:3}^\\circ$, against cladding ${n:sim-ar-1.46:3}^\\circ$. The ray meets the wall at ${n:sim-alpha-30:3}^\\circ$."}
+     ],
+     "notes": "Everyone chooses and justifies before the reveal. Test next with the simulation."},
+
+    {"type": "kokeile", "id": "aine", "title": "$\\theta = 30^\\circ$: $n_2 = 1.00$, $1.33$ and $1.46$. When does light leak?", "poster": "fy7-12/fibre",
+     "notes": "Set $\\theta = 30^\\circ$. Change $n_2$: $1.00$ (air), $1.33$ (water), $1.46$ (cladding glass). When does light start to leak?"},
+
+    {"type": "teoria", "id": "kulkuaika", "title": "Travel time of a light pulse", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "In a substance light travels at the speed $v = c : n$.", "f": false},
+       {"math": "t = \\frac{s}{v} = \\frac{ns}{c}", "main": true},
+       {"symbols": [["$s$", "length of the fibre"], ["$n$", "refractive index"], ["$c$", "$3.00 \\cdot 10^8\\,\\text{m/s}$"]]},
+       {"p": "The formula is for a ray along the axis. A zigzagging ray arrives slightly later."}
+     ],
+     "right": [{"fig": "kalvo/pulse", "f": false}],
+     "notes": "The light used is usually infrared (about $1550\\,\\text{nm}$), which the glass of the fibre attenuates least."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "A fibre between buildings", "box": "Example 2", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "An optical fibre between two buildings is $18.0\\,\\text{km}$ long. The refractive index of the core is $1.48$.", "f": false},
+       {"p": "**a)** What is the speed of light in the fibre?", "f": false},
+       {"p": "**b)** How long does a pulse travelling along the axis take?", "f": false}
+     ],
+     "right": [{"img": "pics/fy7/optical-fibres.webp", "alt": "A coiled optical cable with red light shining out of both ends.", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Solution: a fibre between buildings", "box": "Solution 2", "cols": "c64", "pen": false,
+     "left": [
+       {"h": "a) Speed in a substance"},
+       {"math": "v = \\frac{c}{n} = \\frac{3.00 \\cdot 10^8\\,\\text{m/s}}{1.48} \\approx {n:v2:3} \\cdot 10^8\\,\\text{m/s}"},
+       {"h": "b) At constant speed $t = s : v$", "f": "s2"},
+       {"math": "t = \\frac{ns}{c} = \\frac{1.48 \\cdot 18\\,000\\,\\text{m}}{3.00 \\cdot 10^8\\,\\text{m/s}}", "f": "s2"},
+       {"math": "t = {n:t2:3} \\cdot 10^{-6}\\,\\text{s} = {n:t2:3}\\,\\mu\\text{s}", "f": "s3"},
+       {"answer": "$v \\approx {n:v2:3} \\cdot 10^8\\,\\text{m/s}$ and $t \\approx {n:t2:3}\\,\\mu\\text{s}$"}
+     ],
+     "right": [{"fig": "kalvo/link", "f": false}],
+     "notes": "Reasonableness: light travels about $200\\,\\text{km}$ in glass in a millisecond, so $18.0\\,\\text{km}$ takes less than $0.1$ milliseconds."},
+
+    {"type": "tilanne", "id": "timantti", "title": "Why does a diamond sparkle?", "cols": "c46",
+     "left": [
+       {"p": "Same cut, same ray, different substance.", "f": false},
+       {"p": "**Diamond** ($n = 2.42$): small critical angle. Light is totally reflected and returns upwards."},
+       {"p": "**Glass** ($n = 1.50$): angle of incidence $38^\\circ < \\alpha_\\text{r}$. Most of the light refracts out below."}
+     ],
+     "right": [{"fig": "kalvo/diamond", "f": false}]},
+
+    {"type": "pohdi", "id": "kuori", "title": "Why does a fibre have a cladding?", "cols": "c46",
+     "left": [
+       {"p": "Bare glass keeps light inside in air even at a steeper angle. Why is the core still coated?", "f": false},
+       {"p": "Water, grease or another fibre on the surface changes the boundary, and **light leaks out** at the point of contact."},
+       {"p": "The cladding keeps the reflecting boundary **clean** inside the fibre."}
+     ],
+     "right": [{"img": "pics/fy7/tir-wine-glass.webp", "alt": "A green laser beam travels in the stem and base of a wine glass.", "f": false}],
+     "notes": "In the picture the beam is totally reflected from the surface of the glass back into the glass. Return to the opening question about the submarine cable."}
+  ]
+}
