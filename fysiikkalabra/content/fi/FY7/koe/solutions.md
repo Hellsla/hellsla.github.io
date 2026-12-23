@@ -429,7 +429,7 @@ Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,
 
 ### c)
 **Annettu:** $b = 2{,}76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, kirjallisuuden arvo $2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, $\Delta T = 50\,\text{K}$, $\Delta\lambda = 15\,\text{nm}$
-**Kysytty:** poikkeama, onko se satunnaista vai systemaattista, ja virhelähde
+**Kysytty:** poikkeama, onko se satunnainen vai systemaattinen, ja virhelähde
 **Periaate:** Verrataan poikkeamaa mittauksen satunnaiseen epävarmuuteen: jos poikkeama on suurempi, syy on todennäköisesti systemaattinen.
 **Kaava:** suhteellinen poikkeama $\dfrac{b_\text{kirj} - b}{b_\text{kirj}}$ ja suhteellisten epävarmuuksien summa $\tfrac{\Delta T}{T} + \tfrac{\Delta\lambda}{\lambda}$
 **Muunnokset:** Poikkeama prosentteina: kerrotaan $100\,\%$:lla.
