@@ -1,22 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: a258882e3044b1ab
+CONTENT-HASH: 1f4beb723ae7fe57
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim canvas, fy3-3-extra-450K-15dm3-1280 — a few particles touch or overlap the dark frame and piston, and their velocity tails are cut at the wall. The effect is slight and only seen in motion. Fix: inset the particle clip by a few pixels.
-- [Minor] sim canvas, fy3-3-extra-100K-05dm3-1280/-390 — the "V = 0,5 dm³" label sits tight under the lower rail and is nearly touching it. It stays legible. Fix: lower the label by about 4 px.
-- [Minor] sim canvas, fy3-3-sim-390 — the thermometer's "300 K" caption is small at 390 px but readable. It is the same size as in the previous version, so no change is needed.
+- [Minor] content/en/FY3/fy3-3/inquiry.json, "Assumptions of the model" — "it is two-dimensional, the particles do not collide with each other." is now a comma splice. Fix: "it is two-dimensional, and the particles do not collide with each other."
+- [Minor] same file, feedback to the wrong answer in prediction 2 — "the particles moving at the same speed" can now read as all particles sharing one speed. Fix: "In a smaller container the particles, moving as fast as before, simply hit the wall more often."
+- [Minor] sim canvas at 360 and 390 px — the thermometer's value ("300 K") drops into the histogram panel, far from the bulb, and reads as a histogram caption. Fix: keep it above the panel, directly under the bulb.
+- [Minor] sim histogram — the y-axis title "number" is terse. Fix: "number of particles".
+- [Minor] sim canvas — the histogram has no text equivalent (the readout gives only the mean speed). Fix: one sentence in the model box or a canvas description saying that the distribution widens and shifts right as T rises.
 
 ## Checked
-- Delta: only the drawing code of `scene()` changed, with no controls, text or label positions moved. I judged the picture in its states and the layout around it.
-- Opened sim-390 and sim-t50-1280 (initial and running states, with controls, readout and the closed boxes under them). The layout survived: no clipping, and the V label, thermometer and K labels are in place.
-- Opened extra-600K-2dm3 at 390 and 360. The piston is far right, the thermometer is full, particles are hot and spread across the container, and the 600 K/100 K ticks and labels read.
-- Opened extra-100K-05dm3 at 390 and 1280. The gas is compressed in the left quarter, the bulb has no column, and the particles are slow with short tails.
-- Opened extra-450K-15dm3-1280. The piston is at 1,5 of 2,0, and the mercury level matches 450 K on the 100–600 K scale.
-- The piston position scales correctly with V in every state. Gas tint and mercury level follow T. The colours are consistent with the palette and the picture is clear. All labels are still KaTeX with decimal commas, which the simulation canvas may keep.
-- I did not open the t25, t100 or 360 px captures of the other states, or the rest of the page (text, theory, exercises). They are untouched by the diff.
+- Delta: histogram, mean-speed mark, different particle speeds, model text.
+- Own captures of #sim at 360, 390 and 1280 px in five states (300 K/1,0; 100 K/0,5; 600 K/2,0; 600 K/0,5; 100 K/2,0 dm³): bars stay under 30, axes, ticks and labels read, nothing clipped or overlapping, no page errors or horizontal overflow.
+- The mean mark agrees with the readout and moves with T; the shape does not change with V.
+- Opened "Assumptions of the model" and stage-tutki-390-1.
+- Not opened: theory, figures, example, exercises (untouched by the diff).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
