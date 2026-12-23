@@ -39,7 +39,7 @@
        {"p": "If $q < 0$, the force points in the **opposite** direction."},
        {"math": "\\qf{\\overline{F}_\\text{m}} \\perp \\qv{\\overline{v}} \\quad \\text{and} \\quad \\qf{\\overline{F}_\\text{m}} \\perp \\overline{B}"}
      ],
-     "right": [{"fig": "fy7-2/force-dir", "f": false, "crop": "20 0 560 340"}]},
+     "right": [{"fig": "fy7-2/force-dir", "f": false, "crop": "0 0 600 340"}]},
 
     {"type": "tilanne", "id": "elektronisuihku", "title": "Electron beam in a glass bulb", "cols": "c46",
      "left": [{"img": "pics/fy7/electron-beam-circle.webp", "alt": "A glowing blue-green circular electron beam in a dark glass bulb.", "f": false}],
