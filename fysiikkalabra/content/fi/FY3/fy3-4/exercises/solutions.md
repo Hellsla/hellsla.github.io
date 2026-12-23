@@ -207,7 +207,7 @@ c) Osille 2 ja 3 saadaan samalla tavalla $367{,}9\,\text{kN}$ ja $613{,}1\,\text
 ## fy3-4-L1-09
 **Annettu:** syvyys $h = 1{,}0\,\text{km}$, veden tiheys $\rho = 1000\,\text{kg/m}^3$ (vakio), $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** hydrostaattisen paineen $\rho g h$ suuruusluokka yksikössä $\text{Pa}$
-**Periaate:** Hydrostaattinen paine riippuu syvyydestä ja tiheydestä, $\Delta p = \rho g h$. Suuruusluokka on lähin kymmenpotenssi, joten riittää laskea paine karkeasti ja katsoa, mihin kymmenpotenssiin se on lähinnä.
+**Periaate:** Hydrostaattinen paine riippuu syvyydestä ja tiheydestä, $\Delta p = \rho g h$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Riittää siis laskea paine karkeasti.
 **Mallivastaus:** Muunnetaan syvyys metreiksi:
 
 $h = 1{,}0\,\text{km} = 1000\,\text{m}$

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 92ce78f9ea543246
+CONTENT-HASH: 0b65978f3da66036
 
 ## Blocking
 - none
@@ -8,7 +8,4 @@ CONTENT-HASH: 92ce78f9ea543246
 - none
 
 ## Checked
-- Feedback of the correct option now says about 1500 MJ (38 kg x 40 MJ/kg), consistent with the rounded inputs in the same sentence.
-- The 10^4 distractor feedback is now accurate: 500 l is about three barrels of 159 l, and it still names the slip (volume ten times too large).
-- Solution: the closer calculation gives about 1.6e3 MJ, the extremes are kept, and the added Reasonableness step (1.6 GJ, about 800 km at 6 l/100 km) is correct and understandable.
-- Level and role of the exercise are unchanged; nothing else in the diff.
+- Only the changed sentence in the task text of fy2-5-L1-10 was reviewed: the factor-3 rule is clear, the student can apply it, it does not give the answer away, and it agrees with the stated answer and its solution.

@@ -320,7 +320,7 @@
     {
       "id": "fy5-15-L2-10",
       "level": 2,
-      "text": "Pistemäinen kaiutin lähettää ääntä tasaisesti joka suuntaan. Ääni ei heijastu eikä vaimene. Kaiuttimen ääniteho on $1{,}0\\,\\text{mW}$. Kuuntelija on noin $10\\,\\text{m}$:n päässä kaiuttimesta. Arvioi ensin päässä, mikä on intensiteetin suuruusluokka kuuntelijan kohdalla. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Pistemäinen kaiutin lähettää ääntä tasaisesti joka suuntaan. Ääni ei heijastu eikä vaimene. Kaiuttimen ääniteho on $1{,}0\\,\\text{mW}$. Kuuntelija on noin $10\\,\\text{m}$:n päässä kaiuttimesta. Arvioi ensin päässä, mikä on intensiteetin suuruusluokka kuuntelijan kohdalla. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

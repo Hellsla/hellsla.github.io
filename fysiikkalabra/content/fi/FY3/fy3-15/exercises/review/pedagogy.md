@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dc18938471607f39
-SCOPE: delta added-exercise from b8da362cb104dafe base 7c23a78e2fbb
+CONTENT-HASH: d376d8d0ab4eaeda
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- exercises.json fy3-15-L2-10 — nearly the same chain as L2-03 (wood chips, 150 MW, η, heating value, mass of fuel per time) — the only new part is the order of magnitude and the multiple choice — change the context to something the set lacks (a nuclear plant's uranium is out of scope; use a gas-fired plant or a biomass boiler with another unknown) or accept it as an estimation variant.
-- exercises.json fy3-15-L2-10 — "suuruusluokaltaan" and the rounding rule (nearest power of ten) is not defined in the text — add "Suuruusluokka tarkoittaa lähintä kymmenpotenssia." as in the other estimation tasks.
+- fy3-15-L2-10: the same solution's Principle (and the feedback of the "always round up" reason in exercises.json, line 322) still says to round to the nearest power of ten (closer to 1 than to 10), while the closing sentence now uses the factor-3 rule. Same result for 1.7, but the student meets two rules; align both with the factor-3 rule.
+- solutions.md fy3-15-L2-10: "the factor 1.7" reads more easily if the mass is written as 1.7·10^3 t rather than 1700 t.
+
 ## Checked
-- Added fy3-15-L2-10 (coal per day, order of magnitude): two steps (η gives P_o, then E = P_o t and m = E/H) with a day-to-seconds conversion; level 2 fits.
-- Distractors: one hour used (72 t), H read as one tenth (17 000 t), H read as a thousandth (10^6 t). All numbers check (1728 t, 276 t, 691 t).
-- Reasons separate misuse of η (omitted, or multiplied) from the rounding rule; the correct reason uses a realistic range (1400...2200 t).
-- Solution has the seven steps and a sound check (20 kg/s, about 35 wagons).
-- Captures not opened.
+Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
+- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
+- L2-10: 1.728·10^3 t has factor 1.7 < 3, so 10^3 t; the rationale is shorter and clearer than before.
+- Hash the same at start and end.

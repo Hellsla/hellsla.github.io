@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8b4adce2afe51ab5
-SCOPE: delta added-exercise from a14dcf70d249d4ff base 59cea5741c08
+CONTENT-HASH: 6b3bf19a1ccfff6f
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- fy3-15-L2-10 — near copy of L2-03 (wood chips, 150 MW, same chain η = P_s/P_o, m = E/H); only the order-of-magnitude form is new. Consider different numbers or a different question (e.g. wagons per day).
+- fy3-15-L2-10: the same solution's Principle (and the feedback of the "always round up" reason in exercises.json, line 322) still says to round to the nearest power of ten (closer to 1 than to 10), while the closing sentence now uses the factor-3 rule. Same result for 1.7, but the student meets two rules; align both with the factor-3 rule.
+- solutions.md fy3-15-L2-10: "the factor 1.7" reads more easily if the mass is written as 1.7·10^3 t rather than 1700 t.
+
 ## Checked
-- L2-10: question last, data given, choice plus reasoning; distractors are real errors (hour instead of day, H misread by 10 and 1000, hyötysuhde misplaced) and the numbers check (72 t, 17 000 t, 276 t, 691 t, 1728 t).
-- Solution: principle, P_o = P_s/η, E = P_o t, m = E/H, ranges, rail-wagon sanity check; the wording 'selvästi alle puolen välin' is loose but correct for 1,7.
-- Level 2 fits (three-step chain with day to seconds conversion).
-- Judged from the packet (added exercise, its solution, the set list); captures not opened. Hash unchanged at start and end.
+Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
+- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
+- L2-10: 1.728·10^3 t has factor 1.7 < 3, so 10^3 t; the rationale is shorter and clearer than before.
+- Hash the same at start and end.
