@@ -49,8 +49,8 @@ def hero():
     """The opening illustration: a lab bench with a syringe on a pressure sensor, a flask in a water bath with a
     temperature probe, an ice bath, a kettle and a laptop."""
     f = H.hero("fy10k-hero", "Kuvitus: laboratorion työpöydällä on vasemmalla mäntäruisku, joka on liitetty lyhyellä "
-               "letkulla paineanturiin. Keskellä lasikolvi on upotettu vesihauteeseen, ja sen tulpasta lähtee letku "
-               "toiseen paineanturiin hauteen ulkopuolella. Hauteessa on myös lämpötila-anturi. Oikealla on astia "
+               "letkulla paineanturiin. Keskellä lasikolvi on upotettu vesihauteeseen, ja statiivin koura pitää sitä "
+               "kaulasta kiinni. Kolvin tulpasta lähtee letku toiseen paineanturiin hauteen ulkopuolella. Hauteessa on myös lämpötila-anturi. Oikealla on astia "
                "jäävettä ja vedenkeitin. Taaempana on kannettava tietokone, johon anturit on kytketty johdoilla.")
     f.rect(0, 0, 1200, 600, grad(f, "fy10kh-wall", GLASS, "#dfe9ef"))
     f.rect(0, 470, 1200, 130, grad(f, "fy10kh-desk", SAND_DARK, SAND, horizontal=True))
@@ -69,15 +69,20 @@ def hero():
     sensor(f, 400, 418)
     f.path("M496,440 C530,440 520,380 560,340 L560,330", stroke=INK, w=3)    # cable to the laptop
     # water bath with the flask (centre)
-    beaker(f, 600, 300, 230, 470, 330, water)
+    beaker(f, 600, 322, 230, 470, 332, water)
     flask(f, 690, 410, 48, 300)
     f.path("M690,284 V252 Q690,232 710,232 H830 Q846,232 846,252 V447 H852", stroke=INK, w=7)
     sensor(f, 852, 424)
     f.path("M900,424 C900,360 800,340 765,318", stroke=INK, w=3)              # cable to the laptop
+    f.rect(758, 312, 10, 8, INK, rx=2)                                        # its plug on the laptop's base
     # temperature probe in the bath
     f.rect(781, 290, 10, 160, ALUMINIUM, INK, 2.5, rx=4)
     f.rect(776, 270, 20, 26, IRON, INK, 2.5, rx=4)
     f.path("M786,270 C786,230 760,250 740,300", stroke=INK, w=3)
+    # the stand beside the bath: its clamp holds the flask by the neck, above the rim
+    f.rect(572, 276, 7, 186, ALUMINIUM, INK, 2, rx=2); f.rect(558, 461, 36, 9, IRON, INK, 2, rx=2)
+    f.rect(579, 308, 92, 6, ALUMINIUM, INK, 2); f.rect(567, 303, 17, 16, IRON, INK, 2, rx=2)
+    f.rect(669, 305, 42, 12, IRON, INK, 2, rx=3)
     # ice water and a kettle on the right
     beaker(f, 970, 340, 120, 470, 370, water)
     for k, (dx, dy) in enumerate(((10, 372), (46, 366), (82, 374), (28, 404), (66, 410))):
@@ -126,7 +131,7 @@ def setup():
     f.line(306, 380, 366, 380, MUTED, 1.5)
     f.tex(372, 362, r"\theta", "start")
     f.tex(372, 396, r"\text{lämpötila-anturi}", "start", MUTED)
-    f.tex(210, 432, r"\text{vesihaude}", "middle", WHITE)
+    f.tex(272, 431, r"\text{vesihaude}", "middle", WHITE)
     # the stand beside the bath: its clamp holds the flask by the neck, above the rim, so the flask cannot float up
     f.rect(44, 222, 7, 218, ALUMINIUM, INK, 2, rx=2); f.rect(25, 440, 45, 9, IRON, INK, 2, rx=2)
     f.rect(51, 256, 112, 6, ALUMINIUM, INK, 2); f.rect(40, 252, 16, 14, IRON, INK, 2, rx=2)

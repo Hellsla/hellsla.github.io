@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2ec9a6f895f3a0af
+CONTENT-HASH: f1b4dd7f6f2f6e1e
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] hero webp, x about 745, y about 368: a 1-2 px step in the dark outline at the laptop base seam; visible only enlarged.
 
 ## Checked (delta, 2026-12-23)
-- Draft figure `setup`: before/after sheet, fig-4-390, page-390-9, webp enlarged. Stand and clamp hold the neck, style matches, no retouching traces; "statiivi" legible like the other labels; aria-label describes the clamp. The earlier clamp polish is resolved.
+- Drafts: before/after sheet, fig-1-390, fig-4-390, top-390, hero webp enlarged (seam, stand, plug). Stand, clamp and lower rim match the style and read at 390 px; "vesihaude" clear of the flask; aria-label describes the clamp.

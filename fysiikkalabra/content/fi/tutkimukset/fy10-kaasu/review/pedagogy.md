@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2ec9a6f895f3a0af
+CONTENT-HASH: f1b4dd7f6f2f6e1e
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-- Figure `setup` (also in the old picture): the `vesihaude` label overlaps the bottom of the flask outline; move it clear (teacher decides with the draft).
+None.
 
 ## Checked (delta, 2026-12-23)
 
-Redrawn `setup` (asset and before/after picture viewed): stand and clamp hold the flask by the neck above the water; aria-label, text and equipment list agree. This resolves the earlier stand item. Draft picture awaits the teacher.
+Diff, both picture assets and the before/after picture: `hero` shows the stand and clamp on the flask neck and all three sensor cables reaching the laptop; its aria-label agrees. In `setup` the `vesihaude` label is clear of the flask (earlier polish item resolved). Drafts await the teacher.

@@ -21,7 +21,7 @@ Kuvat 1 ja 2 rinnakkain: `FY10-kuvat-nyt-uusi.png`.
 6. **Kaksi kuvaluonnosta omassa commitissaan** (voi jättää pois): `FY10-kuvaluonnokset-nyt-uusi.png`.
    - `fy10-vesivoima`, aloituskuva (raportin kohta 41): virtamittari on sarjassa ja jännitemittari kuorman rinnalla.
    - `fy10-kaasu`, laitteistokuva: statiivin koura pitää kolvia kaulasta, kuten teksti vaatii.
-7. **`fy10-kaasu`, aloituskuva, ei muutettu:** siinäkin kolvi on veden alla ilman statiivia, ja toisen paineanturin johto päättyy tyhjään.
+7. **`fy10-kaasu`, aloituskuva, luonnos omassa commitissaan:** `FY10-kaasu-aloituskuva-nyt-uusi.png`. Statiivi pitää kolvia ja toisen paineanturin johto ulottuu tietokoneeseen. Samalla laitteistokuvan nimiö "vesihaude" siirtyi irti kolvista.
 
 ## Ei tehty muista syistä
 
