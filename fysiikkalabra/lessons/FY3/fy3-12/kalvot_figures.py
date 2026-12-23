@@ -43,7 +43,7 @@ def night():
                 f.circle(x + cx, cy, r, "#cfd6de")
         else:
             f.circle(x + 220, 80, 34, "#f4ecd0"); f.circle(x + 206, 72, 30, "#14263f")
-        f.path(f"M{x},350 q150,-22 295,0 V424 q0,16 -16,16 H{x + 16} q-16,0 -16,-16 Z", WHITE)
+        f.path(f"M{x},350 q150,-22 295,0 V424 q0,16 -16,16 H{x + 16} q-16,0 -16,-16 Z", "#dbe9f7")
         f.rect(x + 95, 280, 105, 72, RULE_LIGHT, INK, 3)
         f.path(f"M{x + 82},282 L{x + 147},228 L{x + 213},282 Z", IRON, INK, 3)
         f.rect(x + 112, 298, 32, 28, HEAT_LIGHT, INK, 2.5)
@@ -168,7 +168,7 @@ def frost():
     f = Fig("kal12-frost", 420, "Sama talo, jossa on sisällä 21 astetta: ulkona on ensin −15 ja sitten −25 astetta.", size=34)
     for x, t, lvl in ((0, -15, 70), (305, -25, 40)):
         f.rect(x, 0, 295, 420, "#14263f", None, 0, 16)
-        f.path(f"M{x},340 q150,-20 295,0 V404 q0,16 -16,16 H{x + 16} q-16,0 -16,-16 Z", WHITE)
+        f.path(f"M{x},340 q150,-20 295,0 V404 q0,16 -16,16 H{x + 16} q-16,0 -16,-16 Z", "#dbe9f7")
         f.rect(x + 40, 220, 150, 120, RULE_LIGHT, INK, 3)
         f.path(f"M{x + 26},222 L{x + 115},150 L{x + 204},222 Z", IRON, INK, 3)
         f.rect(x + 66, 250, 44, 40, HEAT_LIGHT, INK, 2.5)

@@ -307,17 +307,17 @@
     {
      "options": [
       {
-       "fig": "fy3-8/opt-hole-smaller"
+       "fig": "kalvo/hole-smaller"
       },
       {
-       "fig": "fy3-8/opt-hole-same"
+       "fig": "kalvo/hole-same"
       },
       {
-       "fig": "fy3-8/opt-hole-larger",
+       "fig": "kalvo/hole-larger",
        "right": true
       },
       {
-       "fig": "fy3-8/opt-hole-oval"
+       "fig": "kalvo/hole-oval"
       }
      ],
      "f": false

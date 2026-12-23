@@ -195,7 +195,7 @@ def lever():
 def _vessel(f, cx, top, bot, w):
     x0, x1 = cx - w / 2, cx + w / 2
     f.rect(x0 - 16, top, w + 32, bot - top + 16, SAND_LIGHT, INK, 3, 14)
-    f.rect(x0, top, w, bot - top, WHITE, INK, 3)
+    f.rect(x0, top, w, bot - top, "none", INK, 3)
     f.rect(x0 + 2, top + 40, w - 4, bot - top - 42, WATER_LIGHT)
 
 

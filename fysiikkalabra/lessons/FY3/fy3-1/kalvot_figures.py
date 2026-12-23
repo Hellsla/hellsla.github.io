@@ -45,7 +45,6 @@ def scene_again():
 
 def apple():
     f = Fig("kal31-apple", 460, "Maa vetää omenaa puoleensa: omenan paino G on noin 1 newton ja osoittaa alaspäin.", size=38)
-    f.rect(0, 0, 600, 460, "#e6f2fb", None, 0, 16)
     f.path("M0,400 Q300,330 600,400 V460 H0 Z", "#8fbf6a", GOOD, 3)
     cx, cy = 230, 130
     f.path(f"M{cx},{cy - 52} C{cx - 90},{cy - 90} {cx - 100},{cy + 50} {cx - 30},{cy + 68} Q{cx},{cy + 56} {cx + 30},{cy + 68} "
@@ -87,7 +86,6 @@ def two_springs():
 
 def bathroom():
     f = Fig("kal31-bath", 500, "Henkilö seisoo kylpyhuonevaa'alla, jonka näytössä lukee 70 kg.", size=40)
-    f.rect(0, 0, 600, 500, "#eef5f9", None, 0, 16)
     f.line(30, 440, 570, 440, INK, 4)
     cx = 220
     f.circle(cx, 90, 44, "#f1c9a5", INK, 3)
