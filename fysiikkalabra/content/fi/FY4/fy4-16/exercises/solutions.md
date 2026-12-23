@@ -318,19 +318,7 @@ komponentit G
 **Kysytty:** b) rinteen suurin pituus $L$ yksikössä $\text{m}$; c) nopeus $v$ rinteen juurella
 **Periaate:** Pulkka on alussa ja lopussa levossa, joten käytetään energiaperiaatetta koko matkalle. Potentiaalienergian väheneminen kuluu kitkan tekemään negatiiviseen työhön, ensin rinteessä ja sitten tasaisella. Tukivoima ei tee työtä. Rinteessä kitkavoima saadaan voimakuviosta, ja sen työ on $-\mu_1 mg\cos\alpha\cdot L$. Pidempi rinne antaisi enemmän vauhtia, joten suurimmalla sallitulla pituudella pulkka pysähtyy juuri $5{,}0\,\text{m}$ ennen aitaa.
 **Voimakuvio:** Rinteessä pulkka suorakulmiona rinteen suuntaisesti: paino $\overline{G}$ keskipisteestä suoraan alas, tukivoima $\overline{N}$ kohtisuoraan rinteestä ulos, $N = mg\cos\alpha$, ja liukukitka $\overline{F}_\mu$ rinnettä ylös. Tasaisella paino alas, tukivoima ylös yhtä pitkänä ja kitka taaksepäin, ja kitka on siellä suurempi, koska $\mu_2 > \mu_1$. Nopeutta ei piirretä voimaksi.
-```voimakuvio
-pinta -14
-G 100
-N 97,03
-F_mu 5,82 ylös
-a alas
----
-pinta 0
-G 100
-N 100
-F_mu 15 vasen
-a vasen
-```
+<svg data-fig="fy4-16/kitka-tosi"></svg>
 **Kaava:** Energiaperiaate koko matkalle, nollataso tasaiselle: alussa $E_\text{alku} = mgh$, kun $h = L\sin\alpha$, ja lopussa levossa $E_\text{loppu} = 0$. Kitkan työ on $W_\mu = -F_\mu s$ ja $F_\mu = \mu N$: rinteessä $N = mg\cos\alpha$, tasaisella $N = mg$. Siis $E_\text{alku} + W_{\mu 1} + W_{\mu 2} = E_\text{loppu}$, eli $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &- \mu_2 mgd \\ &= 0 \end{aligned}$$, joten $L = \dfrac{\mu_2 d}{\sin\alpha - \mu_1\cos\alpha}$. Rinteen juurella $E_\text{alku} + W_{\mu 1} = E_\text{k}$, eli $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &= \tfrac12 mv^2 \end{aligned}$$, joten $v = \sqrt{2gL\left(\sin\alpha - \mu_1\cos\alpha\right)}$
 **Muunnokset:** Suureet ovat SI-yksiköissä, ja kitkakertoimet ovat yksikköttömiä. Massa supistuu pois molemmista yhtälöistä.
 **Sijoitus:** Sulkulauseke on $\sin 14{,}0\,{}^\circ - 0{,}060\cdot\cos 14{,}0\,{}^\circ = 0{,}2419 - 0{,}0582 = 0{,}1837$, joten $L = \dfrac{0{,}150\cdot 20{,}0\,\text{m}}{0{,}1837} = 16{,}33\,\text{m}$. Juurella $v = \sqrt{2\cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}\cdot 16{,}33\,\text{m}\cdot 0{,}1837} = 7{,}67\,\text{m/s}$

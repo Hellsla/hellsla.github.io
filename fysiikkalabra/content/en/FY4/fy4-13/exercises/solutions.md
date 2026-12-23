@@ -364,29 +364,7 @@ Car 3 as a rectangle, positive direction in the direction of motion of the train
 In each car the weight and the normal force cancel (in the figure the vertical arrows are drawn shortened).
 
 The arrows $\overline{K}_{12}$ are equally long in cars 1 and 2, and the arrows $\overline{K}_{23}$ are equally long in cars 2 and 3 (third law), and $\overline{K}_{12}$ is longer than $\overline{K}_{23}$.
-```voimakuvio
-pinta 0
-G_1 30
-N 30
-F 27 oikea
-K_12 15 vasen
-a oikea
-```
-```voimakuvio
-pinta 0
-G_2 22
-N 22
-K_12 15 oikea
-K_23 6 vasen
-a oikea
-```
-```voimakuvio
-pinta 0
-G_3 15
-N 15
-K_23 6 oikea
-a oikea
-```
+<svg data-fig="fy4-13/vaunut"></svg>
 **Formula:** Newton's second law for each body separately, $\Sigma F = ma$, with the positive direction along the motion. Car 3: $K_{23} = m_3 a$. Car 2: $K_{12} - K_{23} = m_2 a$. Adding gives $K_{12} = (m_2 + m_3)\,a$
 **Conversions:** $m_2 + m_3 = 18\,\text{t} + 12\,\text{t} = 30\,\text{t} = 30\,000\,\text{kg}$ and $1\,\text{kN} = 1000\,\text{N}$.
 **Substitution:** b) $K_{12} = 30\,000\,\text{kg} \cdot 0.50\,\text{m/s}^2 = 15\,000\,\text{N} = 15\,\text{kN}$

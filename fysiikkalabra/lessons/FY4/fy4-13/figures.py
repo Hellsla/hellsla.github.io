@@ -319,3 +319,36 @@ REUSE = {
     "karry-vt-points": "safe: (t, v) points of a cart accelerating from rest, no line drawn and no mass or acceleration given; the tasks read the acceleration off the points",
     "malli-ketju": "reveals: the model diagrams of two crates hanging one under the other and lifted with acceleration (shown in the solution)",
 }
+
+
+def vaunut():
+    """Exercise L3-04: the three wagons' force diagrams on one scale (5 units per kN); G and N shortened."""
+    f = Fig("fy413-vaunut", 620, "Kolmen vaunun voimakuviot allekkain samassa mittakaavassa, vaunu suorakulmiona, liike oikealle. "
+            "Vaunu 1: veturin voima F = 27 kN oikealle ja kytkimen voima K12 = 15 kN vasemmalle. Vaunu 2: K12 = 15 kN oikealle, "
+            "yhtä pitkänä kuin vaunussa 1, ja K23 = 6 kN vasemmalle. Vaunu 3: K23 = 6 kN oikealle, yhtä pitkänä kuin vaunussa 2. "
+            "Jokaisessa vaunussa paino alas ja tukivoima ylös kumoavat toisensa; pystysuorat nuolet on piirretty lyhennettyinä. "
+            "Kiihtyvyys 0,50 metriä sekunnissa toiseen oikealle.", width=510, size=26)
+    S, w, h, cx = 5.0, 112, 58, 226
+    kn = {"F": 27.0, "K12": 15.0, "K23": 6.0}
+    for i, (m, gl) in enumerate(((24, 90), (18, 78), (12, 68))):
+        cy = 82 + i * 206
+        f.tex(8, cy - 66, r"\text{vaunu %d}" % (i + 1), "start", MUTED)
+        ground(f, cx - 90, cx + 90, cy + h / 2)
+        d = FBD(f, S, body=(cx, cy, w, h), m=m, a=(0.5, 0))
+        g = gl / S                                                        # drawn length of G and N (shortened)
+        d.force("G", (0, -g), (cx, cy), "gravity", tex=r"\overline{G}_%d" % (i + 1), lab=(-26, 6))
+        d.force("N", (0, g), (cx + 26, cy + h / 2), "normal", surface=0, tex=r"\overline{N}", lab=(24, -6))
+        if i == 0:
+            d.force("F", (kn["F"], 0), (cx + w / 2, cy), "applied", tex=r"\overline{F}", lab=(22, -2))
+            d.force("K12", (-kn["K12"], 0), (cx - w / 2, cy), "applied", tex=r"\overline{K}_{12}", lab=(-28, -2))
+        elif i == 1:
+            d.force("K12", (kn["K12"], 0), (cx + w / 2, cy), "applied", tex=r"\overline{K}_{12}", lab=(28, -2))
+            d.force("K23", (-kn["K23"], 0), (cx - w / 2, cy), "applied", tex=r"\overline{K}_{23}", lab=(-28, -2))
+        else:
+            d.force("K23", (kn["K23"], 0), (cx + w / 2, cy), "applied", tex=r"\overline{K}_{23}", lab=(28, -2))
+        d.draw()
+        d.motion(r"\overline{a}", (1, 0), (424, cy - 66), 50)
+    return f.svg()
+
+
+FIGURES["vaunut"] = vaunut

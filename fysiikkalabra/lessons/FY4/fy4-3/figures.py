@@ -235,8 +235,8 @@ def kone():
     """Esimerkki: an airliner in level flight at constant velocity; on its diagram the two thrusts equal the drag, lift equals weight."""
     f = Fig("fy43-kone", 330, "Kaksi kuvaa matkustajakoneesta, joka lentää vaakasuoraan tasaisella nopeudella. Vasemmalla tilannekuva: kone "
             "ja sen yllä ohut sininen nuoli v oikealle. Oikealla koneen voimakuvio, kone suorakulmiona. Paino G keskipisteestä alas ja "
-            "siipien nostovoima F nosto ylös, yhtä pitkinä. Kahden moottorin työntövoimat F 1 ja F 2 lähtevät rungon etureunasta "
-            "eteenpäin ja ovat yhtä pitkät. Ilmanvastus F v on työntö taaksepäin: nuoli tulee edestä, sen kärki on etureunassa, "
+            "siipien nostovoima F nosto ylös, yhtä pitkinä. Kahden moottorin työntövoimat F 1 ja F 2 tulevat takaa, ja niiden kärjet "
+            "ovat rungon takareunassa; ne ovat yhtä pitkät. Ilmanvastus F v on työntö taaksepäin: nuoli tulee edestä, sen kärki on etureunassa, "
             "johon ilma painaa, ja se on yhtä pitkä kuin työntövoimat yhteensä. Vaakasuorat voimat kumoavat toisensa, ja pystysuorat voimat kumoavat toisensa.")
     f.tex(150, 24, r"\text{tilannekuva}", "middle", MUTED)
     f.path("M44,214 Q40,196 62,192 L226,190 Q262,188 276,176 L262,214 Q150,230 44,214 Z", grad(f, "fy43k-body", WHITE, COLD_LIGHT), INK, 2.5)
@@ -247,12 +247,12 @@ def kone():
     FBD(f, 1).motion(r"\overline{v}", (1, 0), (124, 128), 76)
     f.line(300, 20, 300, 320, RULE, 1.5, "6 6")
     f.tex(450, 24, r"\text{voimakuvio}", "middle", MUTED)
-    cx, cy, w, h = 410, 176, 110, 80
+    cx, cy, w, h = 440, 176, 110, 80
     d = FBD(f, 0.8, body=(cx, cy, w, h), a_dir=(0, 0))
     d.force("G", (0, -100), (cx, cy), "gravity", lab=(-22, -6))
     d.force("F_nosto", (0, 100), (cx - 20, cy), "other", tex=r"\overline{F}_\text{nosto}", lab=(-40, 2))
-    d.force("F_1", (48, 0), (cx + w / 2, cy + 2), "applied", tex=r"\overline{F}_1", lab=(22, -2))
-    d.force("F_2", (48, 0), (cx + w / 2, cy + 30), "applied", tex=r"\overline{F}_2", lab=(22, 4))
+    d.force("F_1", (48, 0), (cx - w / 2, cy + 2), "applied", tex=r"\overline{F}_1", lab=(-22, -12), push=True)
+    d.force("F_2", (48, 0), (cx - w / 2, cy + 30), "applied", tex=r"\overline{F}_2", lab=(-22, 10), push=True)
     d.force("F_v", (-96, 0), (cx + w / 2, cy - 28), "drag", v_rel=(1, 0), tex=r"\overline{F}_\text{v}", lab=(-4, -24), push=True)  # a push from the air ahead, its tip on the front face (fy4-14)
     d.draw()
     return f.svg()
@@ -276,15 +276,15 @@ def systeemit():
     f.add(f'<rect x="60" y="44" width="86" height="120" rx="14" fill="none" stroke="{INK}" stroke-width="2.5" stroke-dasharray="8 6"/>')
     f.add(f'<rect x="352" y="44" width="200" height="120" rx="14" fill="none" stroke="{INK}" stroke-width="2.5" stroke-dasharray="8 6"/>')
     f.line(8, 192, 592, 192, RULE, 1.5, "6 6")
-    s = 1.2
+    s = 0.76
     ax, ay, aw, ah = 150, 330, 70, 60
     a = FBD(f, s, body=(ax, ay, aw, ah), a_dir=(-1, 0))
     a.force("G_A", (0, -SK["GA"]), (ax, ay), "gravity", tex=r"\overline{G}_A", lab=(-28, -6))
-    a.force("N_A", (0, SK["GA"]), (ax + 16, ay + ah / 2), "normal", surface=0, tex=r"\overline{N}_A", lab=(26, 4))
+    a.force("N_A", (0, SK["GA"]), (ax + 16, ay + ah / 2), "normal", surface=0, tex=r"\overline{N}_A", lab=(-26, -9))
     a.force("F_BA", (-SK["F"], 0), (ax + aw / 2, ay - 14), "applied", push=True, tex=r"\overline{F}_{BA}", lab=(6, -22))
     a.draw()
     bx, by, bw, bh = 450, 310, 110, 70
-    b = FBD(f, 0.76, body=(bx, by, bw, bh), a_dir=(0, 0))      # the sum of the two weights is long: a smaller scale
+    b = FBD(f, s, body=(bx, by, bw, bh), a_dir=(0, 0))         # one scale for both diagrams
     G = SK["GA"] + SK["GB"]
     b.force("G", (0, -G), (bx, by), "gravity", tex=r"\overline{G}_A+\overline{G}_B", lab=(-62, -2))
     b.force("N", (0, G), (bx + 20, by + bh / 2), "normal", surface=0, tex=r"\overline{N}_A+\overline{N}_B", lab=(78, 22))
@@ -473,3 +473,50 @@ REUSE = {
     "opt-crate-both": "safe: one option of a check (crate on a belt: weight, normal force and equal friction forces forward and backward), no verdict",
     "opt-crate-back": "safe: one option of a check (crate on a belt: weight, normal force and friction backward), no verdict",
 }
+
+
+class _ShortHeads(FBD):
+    "Arrows shorter than 30 units: the head is 55 % of the true length, so that 40 N and 30 N stay different and have a shaft."
+    def _arrow(self, x, solid, size):
+        (x1, y1), (x2, y2) = self._ends(x)
+        L = math.hypot(x2 - x1, y2 - y1)
+        if L >= 30: return super()._arrow(x, solid, size)
+        from fbd import FORCE
+        ux, uy = (x2 - x1) / L, (y2 - y1) / L
+        head, hw = 0.55 * L, 5.5
+        bx, by = x2 - ux * head, y2 - uy * head
+        self.f.line(x1, y1, bx + ux, by + uy, FORCE, 3)
+        self.f.path(f"M{x2:.1f},{y2:.1f} L{bx - uy * hw:.1f},{by + ux * hw:.1f} L{bx + uy * hw:.1f},{by - ux * hw:.1f} Z", fill=FORCE)
+        d = x["lab"]
+        self.f.tex(x1 + d[0], y1 + d[1], x["tex"], "middle", FORCE, size=size)
+
+
+def karry_hevonen():
+    "Exercise L3-04: the cart and the horse, horizontal forces on one scale (0,45 units per newton); G and N shortened."
+    f = Fig("fy43-karry-hevonen", 470, "Kaksi voimakuviota allekkain, vaakasuorat voimat samassa mittakaavassa, liike oikealle. "
+            "Kärry: köyden voima T = 450 N oikealle, vierimisvastus Fr = 410 N vasemmalle tien pinnassa ja ilmanvastus Fk = 40 N, "
+            "jonka kärki on kärryn etupinnassa. Hevonen: tien voima Ft = 480 N oikealle tien pinnassa, köyden voima T = 450 N "
+            "vasemmalle, yhtä pitkänä kuin kärryn kuviossa, ja ilmanvastus Fh = 30 N, jonka kärki on etupinnassa. Kummassakin paino "
+            "alas ja tukivoima ylös kumoavat toisensa; pystysuorat nuolet on piirretty lyhennettyinä.")
+    S, w, h = 0.45, 96, 60
+    for i, (name, cx, cy, gl) in enumerate(((r"\text{kärry}", 290, 100, 84), (r"\text{hevonen}", 282, 330, 84))):
+        f.tex(14, cy - 70, name, "start", MUTED)
+        ground(f, cx - 110, cx + 110, cy + h / 2)
+        d = _ShortHeads(f, S, body=(cx, cy, w, h), a_dir=(0, 0))
+        g = gl / S                                                 # drawn length of G and N (shortened)
+        d.force("G", (0, -g), (cx, cy), "gravity", lab=(-24, -2))
+        d.force("N", (0, g), (cx + 24, cy + h / 2), "normal", surface=0, tex=r"\overline{N}", lab=(22, -4))
+        if i == 0:
+            d.force("T", (450, 0), (cx + w / 2, cy - 8), "applied", tex=r"\overline{T}", lab=(16, -18))
+            d.force("F_r", (-410, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, tex=r"\overline{F}_\text{r}", lab=(-4, -24))
+            d.force("F_k", (-40, 0), (cx + w / 2, cy + 14), "drag", v_rel=(1, 0), tex=r"\overline{F}_\text{k}", lab=(28, -8), push=True)
+        else:
+            d.force("F_t", (480, 0), (cx + w / 2, cy + h / 2), "friction", surface=0, tex=r"\overline{F}_\text{t}", lab=(-4, 24))
+            d.force("T", (-450, 0), (cx - w / 2, cy - 8), "applied", tex=r"\overline{T}", lab=(-6, -24))
+            d.force("F_h", (-30, 0), (cx + w / 2, cy + 4), "drag", v_rel=(1, 0), tex=r"\overline{F}_\text{h}", lab=(24, -10), push=True)
+        d.draw()
+    f.line(14, 205, 586, 205, RULE, 1.5, "6 6")
+    return f.svg()
+
+
+FIGURES["karry-hevonen"] = karry_hevonen
