@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 63b9dd9de59138e7
+CONTENT-HASH: 20fe2694cfebe50c
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennuste 1 option figures — motion arrows are orange, the project's acceleration colour (pre-existing) — use a neutral ink or velocity blue.
-- [Minor] sim-390 — velocity arrow label is $v$, figures use $\overline{v}$ (pre-existing).
+- [Minor] Ennuste 1 option figures — motion arrows are orange, the acceleration colour (carried, pre-existing) — use ink or velocity blue.
+- [Minor] sim-390 — velocity label $v$, figures use $\overline{v}$ (carried).
 
 ## Checked
-- Delta: contact-1, stage-ennusta-390-1, open-ennusta-1280-1 (four options: rope ends at rest at the pole), fig-6-390, fig-row-1280 (wave types picture).
+- Delta (simulation state flag only); current captures. sim-390: canvas, graph, controls and readout intact, nothing clipped.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

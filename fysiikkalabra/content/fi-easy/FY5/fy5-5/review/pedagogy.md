@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: bc830b2810cc392f
+CONTENT-HASH: bb7882de545f2f8e
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/fi-easy/FY5/fy5-5/inquiry.json (koe-2) — puhelimella Koe 2 ja johtopäätös jäävät suljetun "Lisää tutkittavaa" -laatikon sisään (kaappaus stage-tutki-390-2), vaikka neliölaki on luvun ydin — lisää Kokeelle 2 `"core": true`.
-- assets/sims/fy5/fy5-5/sim.js (voimanuolet) — Kokeen 1 alkutilassa (83,4 µN) voimanuolet ovat puhelimella vain muutaman pikselin kärkiä kivien päällä, vaikka nuolia pyydetään vertaamaan — kasvata lyhimmän nuolen vähimmäispituutta tai voima-asteikkoa. Lukuarvot kantavat vertailun.
-- assets/sims/fy5/fy5-5/sim.js (scaleBar) ja lesson.md (kuva planeetat) — koko näytön painike peittää voima-asteikon yksikköä 1280 px:n leveydellä ja Jupiterin arvon "24,8 m/s²" yksikköä 390 px:n leveydellä (stage-selita-390-5) — siirrä janoja ja oikeanpuoleisinta lukua vasemmalle tai alemmas.
-- content/fi-easy/FY5/fy5-5/inquiry.json (ennuste-1) — vain oikeassa vaihtoehdossa ei ole perustelua, mikä voi vihjata vastauksen — "Kumpaankin vaikuttaa yhtä suuri voima, koska voima syntyy niiden yhteisestä vuorovaikutuksesta."
-- content/fi-easy/FY5/fy5-5/lesson.md ("Syventävä osio") — kentän voimakkuus merkitään syventäväksi, vaikka luvun tavoitteet mainitsevat sen ja itsearvioinnissa kysytään sen laskemista — yhtenäistä merkintä tai itsearviointi (opettajan päätös).
+- assets/sims/fy5/fy5-5 — at the starting state of koe-1 ($83{,}4\,\mu\text{N}$) the force arrows are barely visible arrowheads inside the spheres (sim-390), although the text asks to compare them. — Enlarge the force scale or draw the arrows from the sphere surface.
+- content/fi-easy/FY5/fy5-5/inquiry.json (hook `question`, `pohdi`) — "miksi Maa ei liiku omenaa kohti?" presupposes that it does not. — "Miksi Maan liikettä omenaa kohti ei huomaa?"
+- inquiry.json (koe-2 `mistakes`, `solution`) — "Voima on lähempänä neljä kertaa niin suuri" reads as "closer to four times". — "Kun kappaleet ovat lähempänä toisiaan, voima on neljä kertaa niin suuri."
+- inquiry.json (johtopaatos) — the core conclusion and koe-2 sit inside the closed "Lisää tutkittavaa" box. — Keep the conclusion on the core path.
 
 ## Checked
-- Alun kysymys saa vastauksen; ennusteet tehdään ennen kokeita.
-- Koe 1 ja Koe 2 pystyvät kumoamaan väärät ennusteet; vakioidut suureet ovat oikein. Simulaatio arvioitu kaappauksista ja koodista (selainajoa ei tehty: Playwright puuttuu).
-- Johtopäätöksen ja selitystehtävän kriteerit ovat havaittavia; työmäärä sopii yhteen tuntiin.
-- Teorian kuvat ovat kappaleidensa yhteydessä ja luettavia; esimerkki etenee vaiheittain.
-- Exit ticket ja Testaa ja arvioi testaavat ydinajatusta; väärät vaihtoehdot saavat korjaavan palautteen.
-- Suomi on selkeää ja sanasto yhtenäistä.
-- Tehtäväsarjaa ei arvioitu (oma tarkastuksensa).
+- Read the fi-easy packet from lesson.md to sim-spec (lesson, inquiry, exit ticket); captures: top, sim, figures 1–7, stages Pohdinta, Tutki, Teoria (parts), worked example at 390 px. Exercises not judged.
+- Plain language keeps the physics and defines pistemäinen kappale and syventävä.
+- Predictions precede evidence; both experiments change one variable and can refute them.
+- The opening question is answered with the second and third laws.
+- Figures are legible at phone width and sit by their text.
+- Worked example is staged in seven steps with an order-of-magnitude check.
+- Check tasks and siirto have followable solutions.

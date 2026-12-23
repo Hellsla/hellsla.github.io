@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 28736f5134816233
+CONTENT-HASH: 9fe49e427280f81d
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- The intro now asks students to assess reasonableness in calculation tasks, but no rubric criterion in any task credits it.
-- fy5-k3 b: the orbital period has no criterion of its own; it sits in the detail of `units_precision`.
-- fy5-k4 b: `graph_fit` and "line through the middle of the points" reward nearly the same thing twice.
-- fy5-k7 e: in d the plugs come out to speak into the radio, but the recommendation argues only from listening through ear defenders, so speaking stays unsolved.
-- Choosing fy5-k2 + fy5-k3 gives no data graph, uncertainty or waves task (guideline: any two meet the core).
+- tasks.json fy5-k4 d) and fy5-k6 d) — text on the page answers earlier work: k4 d) opens by defining the pendulum length to the ball's centre (most of its own explanation point), and k6 d) says the echo travels $2d$ (k6 a)'s concept point). — Drop the k4 sentence and write "kaiun kulkeman matkan" in k6 d).
+- tasks.json fy5-k4 b) — `graph_fit` and "Piirsin suoran ... pisteiden joukon keskeltä" reward the same act twice. — Replace the second point with choosing or assessing the linear form.
+- tasks.json fy5-k6 d) — only summed relative uncertainties earn points; the dominant term alone (2,2 % and 0,52 %) scores nothing. — Add it to "Hyväksytään myös".
+- tasks.json fy5-k1 c) — in plain language the correct option is clearly the longest and the only one with a full causal account. — Shorten it to "Ovi työntää matkustajaa kohti kaarteen keskipistettä."
+- tasks.json fy5-k7 — the statement is a very long block for a plain-language reader, and e) offers muffs with no drawback, so the recommendation is obvious. — Move the dose definitions beside b) and d); give the muffs a trade-off.
 
 ## Checked
-- Delta: one label offset in lessons/FY5/koe/figures.py (graph B of fy5-k1 e).
-- Rendered the figure from source at 360 px: T and 2T legible on graphs A-D, B's labels clear of the curve, no answer disclosed.
-- Tasks, rubrics and solutions unchanged since the last PASS; previous polish carried over.
+- Read the fi-easy tasks, rubrics and solutions; answers.py and figures.py are identical to the fi packet, read there. No captures opened.
+- Same structure, points, data and demand as the Finnish exam.
+- Plain language explains momentti, suuruusluokka, samassa vaiheessa, ominaistaajuus and epävarmuus without giving an answer away.
+- Osa 1 distractors are real misconceptions; correct positions are spread.
+- Osa 2 and 3 meet the guidelines' graph, uncertainty, explanation and evaluation requirements.
+- Force diagrams (k2 a, k3 c) are drawn by the student; solutions show them before equations.
+- Workload fits 120 minutes, though reading load is higher.

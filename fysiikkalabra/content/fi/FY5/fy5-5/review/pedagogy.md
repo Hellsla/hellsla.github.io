@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: cd84700621d71f1d
+CONTENT-HASH: edf052a60632996c
 
 ## Blocking
+(none)
 
 ## Polish
-- content/fi/FY5/fy5-5/lesson.md:143 — Ungrammatical Cavendish sentence. "Henry Cavendish määritti vuonna 1798 Maan keskitiheyden mittaamalla lyijypallojen välistä heikkoa gravitaatiovuorovaikutusta."
-- content/fi/FY5/fy5-5/inquiry.json:342 (`siirto`, mistake 6378) — Argues with g, which the lesson marks syventävä. Write "koska $F \\propto \\tfrac{1}{r^2}$".
-- assets/sims/fy5/fy5-5/sim.js:75 (`record`) — Koe 2's "Alkutila" leaves a graph point at r = 4,0 m that the student never chose (masses are set before r), although Käyttöohje says points come from visited distances. Record only after all preset values are set, or clear the graph then.
-- assets/sims/fy5/fy5-5/sim.js (force arrows) — At 390 px, Koe 1's start-state forces (83,4 µN) are small red triangles inside the rocks, hard to compare by length. The readout and labels carry the evidence. A longer fixed narrow-layout force scale would help, if it still fits at r = 2 m.
+- assets/sims/fy5/fy5-5 — at the starting state of koe-1 ($83\,\mu\text{N}$) the force arrows are only small arrowheads inside the spheres (sim-390, lab-1280), although the text asks the student to compare them; only the numbers carry the evidence. — Enlarge the force scale or draw the arrows from the sphere surface.
+- content/fi/FY5/fy5-5/inquiry.json (hook `question`, `pohdi`) — "miksi Maa ei liiku omenaa kohti?" presupposes that the Earth does not move, but the theory says it does. — "Miksi Maan liikettä omenaa kohti ei huomaa?"
+- inquiry.json (koe-2, johtopaatos) — the second experiment and the core conclusion sit inside the closed "Lisää tutkittavaa" box, where they look optional. — Keep the conclusion on the core path.
+- lesson.md:173 — field strength is declared syventävä ("ei kuulu tämän kurssin keskeisiin sisältöihin"), yet the slot lists it and self-assessment item 2 asks "Osaan laskea gravitaatiovoiman ja gravitaatiokentän voimakkuuden". — Make the self-assessment item match the chosen status.
 
 ## Checked
-- Slot goals covered: gravitation law, weight, field (marked syventävä), cosmic structures. The opening question is answered.
-- Both predictions precede the evidence; each experiment varies one quantity and its readings discriminate between the options.
-- Pohjatiedot (closed) names prerequisites without answering the predictions.
-- Conclusion asks for reasoning from the recorded tables; option feedback names the misconception.
-- Sim moved at 390 px (m1 = 1 and 10 t, r = 2, 6, 10 m): readings, arrows and graph behave sensibly.
-- Worked example is staged in seven steps and can be followed.
-- Theory figures sit beside their paragraphs at 1280 px; no wall of text.
-- Tarkista and exit ticket test core ideas with followable solutions; workload fits one lesson.
+- Read the fi packet from the slot to the exit ticket (lesson, inquiry); captures: contact sheets 1–3 and lab-1280. Exercises not judged.
+- Predictions precede evidence; koe-1 and koe-2 change one variable and can refute them; each wrong option has its own repair.
+- The opening question is answered in theory, using the second and third laws.
+- Figures are legible at phone width and sit by their text; the graph supports the inverse-square step.
+- The Newton Moon test is a good optional data task with its source.
+- Worked example is staged in seven steps with an order-of-magnitude check.
+- Check tasks and siirto have misconception-based distractors and followable solutions; Finnish is correct.

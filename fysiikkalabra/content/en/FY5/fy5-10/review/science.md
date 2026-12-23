@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 49857de32fa37632
+CONTENT-HASH: 42909cbac74a3610
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy5/fy5-10/sim.js:159 — the propagation arrow is labelled plain v, the lesson's figures label it with an overline — use the overline on the arrow (carried over).
+- sim.js: the propagation arrow is labelled plain v, the lesson's figures use an overline (carried over).
 
 ## Checked
-- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
-- Worked example 2.4 m/s and 0.80 m; siirto 4.0 s (mistakes 25 and 9); tarkistus-2 2.7 m/s (1.35, 0.833, 5.4).
-- Speed set by the medium, frequency by the source, with the conditions (ideal rope, small amplitude, dispersion) stated; energy but not matter only in the ideal model.
-- Figures: front λ/4 per T/4 with the right source phase; graph pair λ = 1.0 m, T = 0.50 s; snapshot crests 0.5, 2.0 and 3.5 m; only the up-and-down option figure is right.
-- Simulation code: delay x/v, rest ahead of the front, v = 2.0 or 1.0 m/s, λ = v/f; the measured keys exist and each experiment varies one quantity.
+- Recomputed: example 0,80 m, siirto 4,0 s (mistakes 25 and 9), tarkistus-2 2,7 m/s.
+- Simulation change: dyMax and dxMax are listed as pending until one whole wave has passed P (t = 1,00 m/v + T); the model is untouched.
+- Simulation run at 900 and 390 px: pending clears at 1,5 s (1 Hz), 1,0 s (2 Hz) and 3,0 s (0,5 Hz, low tension) with 5,0 cm recorded across (rope) or along (spring) and 0 in the other direction; no page errors.
+- λ = v/f and v = 2,0 or 1,0 m/s; tension alone changes v; each experiment varies one quantity.
+- Figures rendered: front at λ/4 … λ at T/4 … T; λ and T marked between crests on the right axes.
+- Energy but not matter only in the ideal model, dispersion and surface-wave exceptions stated.
+- One correct option in each choice item; feedback right.
+- This version was judged from its diff since the last PASS and from a script comparison with the Finnish text judged in full: no number differs in lesson.md, inquiry.json and exit-ticket.json, and answers, tolerances, mistake values and correct options are the same.
 - Hash the same at the start and the end.

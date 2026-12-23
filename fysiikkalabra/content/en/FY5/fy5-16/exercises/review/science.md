@@ -1,16 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 432233ebb680b789
+VERDICT: FAIL
+CONTENT-HASH: 1f090a5576e8c52e
 
 ## Blocking
+- B — exercises.json:359 (L2-10, task text): "At the upper action value the employer must draw up a noise-control programme, hearing protectors must be used and the areas marked". The programme and the marking are required only when the value is exceeded, and the corrected solution c now says so; an English reader has only this summary of the Finnish source, so the task and its solution disagree. Fix: "When the upper action value is reached or exceeded, hearing protectors must be used; when it is exceeded, the employer must also draw up a noise-control programme and mark the areas."
 
 ## Polish
-- content/en/FY5/fy5-16/exercises/solutions.md (L1-09, L2-09 and the other dose chains) — $I = 2^{\,n} I_\text{ref}$ with 3 dB steps is approximate (exactly 3.01 dB) — optionally write ≈; no answer changes (carried over).
+- solutions.md, dose chains: $I = 2^n I_\text{ref}$ with 3 dB steps is approximate; ≈ is optional (carried over).
 
 ## Checked
-- Delta, round 2: only the packet's diff was judged, in the context of its tasks and solutions.
-- L2-04 hint: the reverberation time is a 60 dB drop and the measured drop is 30 dB, so "larger or smaller than the measured drop" points at the inverted ratio 0.45 · 30/60 = 0.225 s. The right value is 0.45 · 60/30 = 0.90 s. The hint agrees with the task and the solution and does not state the answer.
-- All 13 new mistake values recomputed from the task texts: L1-01 4 and 7.473 h; L1-02 140; L1-03 44; L1-04 129; L2-01 8 h; L2-02 18.75 %; L2-03 126.2 m (1/r) and 2.6 m; L2-07 60 min (the student's result); L3-01 100 %; L3-05 0.25 h (100 dB without earplugs). Each hint names the error that gives its value.
-- L3-04 b, teacher-approved step (lg of both sides, lg 2^x = x · lg 2) is correct: ΔL ≥ 3 dB · lg 3.375/lg 2 = 5.26 dB.
-- L1-09 and L2-09: t_v and I_v renamed to t_ref and I_ref in every row; numbers unchanged (2.52 h; 75.6 min; 4.7 min without earplugs); no old symbol is left.
-- Script comparison: numeric answers, units, tolerances, mistake values and the positions of the correct options equal the Finnish set.
+- Delta: L3-01 answer wording, part c of the L2-10 solution, two added figure descriptions.
+- The change was compared with Decree 85/2006 (finlex.fi): protectors must be used when the exposure equals or exceeds 85 dB; a noise-control programme and marked areas are required when it exceeds 85 dB. The new wording is right.
+- "1.3 times the reference dose" is right: 4.0/4.0 + 4.0/16 = 1.25.
+- L2-10 numbers in context recomputed: 8 h : 10^0.9 = 1.007 h → 1.0 h; 94 − 87 = 7 dB.
+- The added bar-chart description: 8, 4, 2, 1, 0.5 and 0.25 h, halved every 3 dB.
 - Hash the same at the start and the end.

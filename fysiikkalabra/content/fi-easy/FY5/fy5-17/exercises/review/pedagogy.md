@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 405dc16ea66539ec
+CONTENT-HASH: 8b2b2e62dcf9ff3b
 
 ## Blocking
 (none)
@@ -8,5 +8,6 @@ CONTENT-HASH: 405dc16ea66539ec
 (none)
 
 ## Checked
-- Read the diff of exercises.json, solutions.md and figure descriptions since the version last passed (base 015eaf3), not the whole set again.
-- The echo answer now has two figures with the reason (reading precision of the graph); wording changes are plainer.
+- Delta only: L2-09 now asks the depth gap between boundaries A and C (5.39 cm); echoes at 20 and 90 us are readable from the A-scan description and no depth is given in it.
+- Two readings, a difference and the there-and-back halving keep it at level 2; the hint targets the missing halving.
+- Solution is followable and its reasonableness check agrees with the figure values.

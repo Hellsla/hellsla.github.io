@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8960cb5680b68c75
+CONTENT-HASH: 9d43132530e70f9f
 
 ## Blocking
 
 ## Polish
-- [Minor] Pisteytysotsikot "… enintään 15 p" / "20 p" — 390 px:llä "p" jää yksin riville — sitomaton välilyönti (jaettu malli).
-- [Minor] Osien ohjerivi ("vastaa 2 tehtävään 4:stä …") alkaa omalla rivillään pienellä kirjaimella — iso alkukirjain (jaettu malli).
-- [Minor] solutions.md fy5-k1 a — M₂:n laskuketju nousee erilliseen laatikkoon keskelle virkettä "… = 30 Nm ja [laatikko]." — kirjoita M₂ omaksi virkkeekseen.
+- [Minor] lang/*.json (shared) — the checklist and instruction show "yksiköineen", while solutions.md quotes the same item as "yksikköineen" — align in a shared-file change.
+- [Minor] Score headings — "p" wraps alone at 390 px (carried, shared template).
+- [Minor] solutions.md fy5-k1 a — M2's chain jumps into a separate box mid-sentence (carried) — make it its own sentence.
 
 ## Checked
-- Delta by the caller's scope (packet says full): since the last full PASS only the panel B label in figure fy5-k oscillation moved; text unchanged, so its Polish items are carried.
-- Own captures of the current preview page: that figure at 360, 390, 1280 px (label clear); all 8 figures at 390 px; first screen at 390 px.
-- No page overflow or KaTeX errors at 360, 390, 1280 px.
+- Packet says full; since the last full PASS only "yksiköineen → yksikköineen" in solutions.md (checked by git diff).
+- Own captures of the current preview, all boxes open: fig-1…8 at 390 px, page slices 1 and 6.
+- 360/390/1280 px: no page overflow, no KaTeX errors. The remaining page slices were not re-read.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b8f67ec0c9067f28
+CONTENT-HASH: dc4d8bf1bd93ddf9
 
 ## Blocking
 
 ## Polish
+- exercises.json L2-09: a likely error is now the depth of C alone, 6,93 cm; a mistake entry for it would help.
+- answers.py:43: the comment lists echoes B and C, the task now uses A and C.
 
 ## Checked
-- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
-- Side by side with answers.py: all 19 numbers agree; the differences are only the stated rounding (19.6 s given as 20 s).
-- L2-01: P at 12 s and S at 30 s in the figure give 18 s and 168 km.
-- L2-03 is an upper limit, so 3.8 kHz (rounded down) is right.
-- L3-01: the bat's own motion is included with the right sign, 7.06 m. L3-02: two layers give 5.96 cm.
-- L3-04: circles give (72.9; ±41.8) km and station C chooses the northern point. L3-05: 1514 + 1010 + 903 s = 57.1 min, and the long-wavelength condition is stated.
-- L2-10 part c is 11.9 s; the quoted facts of the source pages were not checked against the pages.
-- One correct option in each choice and one correct reason in L2-08; every feedback is right.
+- Delta: the rewritten L2-09 (text, answer, mistake value, solution) and its line in answers.py.
+- Recomputed: 1540 m/s · 70 µs / 2 = 5,39 cm; mistake without the division by two 10,78 cm.
+- The method is right: the time between the echoes covers the gap twice, and the common path to A cancels.
+- The figure code has A at 20 µs and C at 90 µs on 5 µs grid lines; its description gives the same times and no depth.
+- Depths in the reasonableness check: A 1,54 cm, C 6,93 cm, difference 5,39 cm.
+- Two figures are justified by the reading accuracy; the 2 % tolerance accepts 5,4.
 - Hash the same at the start and the end.

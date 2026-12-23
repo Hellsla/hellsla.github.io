@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b1095deb6cf3ea21
+CONTENT-HASH: a4032555aca77556
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review of the fi-easy lesson since the previous visual report (source diff read).
-- all fig-*-390 captures (one montage); changed pictures (pari) with their labels.
-- Pohjatiedot opened at 390; changed question "Mihin energiaan…" re-rendered at 390.
+- Delta (one word, "yksikköineen"); current captures. example-390-1: figure, equations and text intact.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

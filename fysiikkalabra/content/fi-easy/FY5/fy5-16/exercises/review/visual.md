@@ -1,15 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 7bdee8b5525f9576
+VERDICT: FAIL
+CONTENT-HASH: 53cb7f8ac72edf94
 
 ## Blocking
+- [Major] exercises/solutions.md, fy5-16-L2-10 (open-exercises-L2-1280-12) — the page sets the value apart, so the reason under Vastaus renders as the broken sentence "On c-kohdan aika kahdella merkitsevällä numerolla." (pre-existing line, not in this diff) — it reads as garbled or as a question — write: **Vastaus:** $t_2 \approx 1{,}0\,\text{h}$. C-kohdan aika annetaan kahden merkitsevän numeron tarkkuudella. Tämä riittää, koska tasot on annettu kokonaisina desibeleinä.
 
 ## Polish
-- [Minor] exercises.json fy5-16-L2-03 (value 126,2) — "Intensiteetti pienenee etäisyyden neliössä" is loose and hard for S2 readers — "Kun etäisyys kaksinkertaistuu, intensiteetti pienenee neljäsosaan."
 
 ## Checked
-- Delta: 16-23 part b (new lead sentence, split aligned blocks): open-exercises-L3-1280-5, -6; renders cleanly, no clipping.
-- fig-8-390: two-row labels, no overlap.
-- Previous Major (L2-04 feedback) is fixed; all feedback strings read from the diff (no capture shows them).
+- Delta; current captures. open-exercises-L2-1280-12, -13: revised part c) reads clearly, no clipping.
+- open-exercises-L3-1280-1, -2: dose chain and answer sentence render.
+- fig-3-390: chart legible.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

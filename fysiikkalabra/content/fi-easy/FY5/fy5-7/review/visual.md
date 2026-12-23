@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: eab4ec0da70d1f23
+CONTENT-HASH: 9c540f7dc4cc6b55
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md "Sinin argumentti …" (theory-1280-2) — "argumentti" is no longer explained — write "Sinin argumentti eli luku, josta sini lasketaan, $\tfrac{2\pi t}{T}$, on kulma radiaaneina."
 
 ## Checked
-- Delta review of the fi-easy lesson since the previous visual report (source diff read).
-- all fig-*-390 captures (one montage); changed pictures (none) with their labels.
-- theory-1280-2 and -3, Tiivistelmä opened at 390 (display formula fits), Pohjatiedot opened at 390.
+- Delta (one word in the criterion of optional task 4); word read from the diff (the card is collapsed in captures).
+- stage-tarkista-390-2, open-tarkista-1280-3 and -4: cards, graph, solution and layout intact.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

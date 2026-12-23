@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 53e2f91528aea2e8
+CONTENT-HASH: 427ed7a0afb16874
 
 ## Blocking
 
 ## Polish
-- None.
 
 ## Checked
-- batch delta review: fig-1 to fig-5 and sim at 390 px, fig-row-1280; the changed spanner-handle feedback (hidden in the capture) read in the diff: natural and clearer.
+- Delta; current captures. sim-390 renders unchanged (the pending flag has no visual effect).
+- en source changes (teacher-approved text) not separately visible in the diff; layout of the sim seen.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

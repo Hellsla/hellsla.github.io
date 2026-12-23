@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 01858094911ec4b7
+CONTENT-HASH: 8b81f69bad6c793d
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta only: the reworded L2-04 hint (value 0.225) points at the inverted ratio by asking which level drop the reverberation time refers to and how it compares with the measured one; gives no number; language clear. solutions.md change is teacher-approved.
+- Delta only: solution L-c now separates hearing protectors (value reached or exceeded) from the noise-control programme and marking (value exceeded); the task question is still answered and the steps are followable.
+- The other changes are figure-text translations and a wording fix; no task, level, hint or figure value changes and no answer is disclosed.

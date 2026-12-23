@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 63b9dd9de59138e7
+CONTENT-HASH: 20fe2694cfebe50c
 
 ## Blocking
 
 ## Polish
+- sim.js: the propagation arrow is labelled plain v, the lesson's figures use an overline (carried over).
 
 ## Checked
-- Full review. v = fλ answers recomputed: example 0,80 m, siirto 4,0 s, tarkistus-2 2,7 m/s; mistake values follow from the named errors.
-- Speed set by the medium, frequency by the source: the same in theory, experiments, feedback and exit ticket.
-- Sim code: a delayed source signal, front at vt, λ = v/f; the experiments vary one quantity each.
-- Birth figure: the source starts upwards, the front has moved λ at t = T, the crest leads the trough.
-- Types figure: points of the medium move across or along v; λ and the compressions agree.
-- Graphs: λ = 1,0 m, T = 0,50 s, v = 2,0 m/s; the task graph has λ = 1,5 m.
-- Option figures: only the up–down motion is right; the other three show the errors the options name.
-- Every choice has exactly one correct option.
+- Recomputed: example 0,80 m, siirto 4,0 s (mistakes 25 and 9), tarkistus-2 2,7 m/s.
+- Simulation change: dyMax and dxMax are listed as pending until one whole wave has passed P (t = 1,00 m/v + T); the model is untouched.
+- Simulation run at 900 and 390 px: pending clears at 1,5 s (1 Hz), 1,0 s (2 Hz) and 3,0 s (0,5 Hz, low tension) with 5,0 cm recorded across (rope) or along (spring) and 0 in the other direction; no page errors.
+- λ = v/f and v = 2,0 or 1,0 m/s; tension alone changes v; each experiment varies one quantity.
+- Figures rendered: front at λ/4 … λ at T/4 … T; λ and T marked between crests on the right axes.
+- Energy but not matter only in the ideal model, dispersion and surface-wave exceptions stated.
+- One correct option in each choice item; feedback right.
 - Hash the same at the start and the end.

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6041ed5216cd464b
+CONTENT-HASH: 76b9d0ab80103d4a
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-3 (exposure chart) aria-label: 't_ref' is read aloud literally by screen readers; write 'the reference time t'.
+- [Minor] fig-3 aria-label — 't_ref' is read aloud literally (carried) — write 'the reference time'.
 
 ## Checked
-- Delta review from the current en captures: fig-1 to -8 (t_ref chart, room, control and transducer pictures) at 390 px (viewed as composites).
-- theory-1280-1 and -2.
+- Delta; current captures. theory-1280-1: the revised action-value sentences read clearly and lay out well.
+- fig-3-390, fig-8-390: labels legible.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

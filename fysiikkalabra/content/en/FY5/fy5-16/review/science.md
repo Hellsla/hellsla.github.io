@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6041ed5216cd464b
+CONTENT-HASH: 76b9d0ab80103d4a
 
 ## Blocking
 
 ## Polish
+- lesson.md:66: the decree's duty to inform and train starts when the lower action value is reached, not only when it is exceeded; only the availability of protectors needs "exceeded".
 
 ## Checked
-- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
-- 103 dB 7.5 min, transfer 4.0 h, earplugs 2.0 h, worked example 9 dB, 115 dB 28 s, exit ticket 48 min; mistake values are the errors named.
-- The bar chart now labels the reference time t_ref like the formula and the summary; its bars 8, 4, 2, 1, 0.5 and 0.25 h are to scale.
-- Reference time is said to be neither permitted nor safe; action values and the limit value are kept apart.
-- Invented field data follow the inverse square; the classroom's smaller drop is explained by reflected sound.
-- Other figures viewed: decay lines 60 dB in 1.2 and 0.6 s, reflection angles, opposite-phase sum zero, coil around the magnet's pole.
-- Not checked: the decree's wording against its source.
+- Delta: one sentence of the section on noise at work in law.
+- The change was compared with Decree 85/2006 (finlex.fi): protectors must be used when the exposure equals or exceeds 85 dB; a noise-control programme and marked areas are required when it exceeds 85 dB. The new wording is right.
+- 80, 85 and 87 dB(A) and the comparison with and without protectors are unchanged and right.
 - Hash the same at the start and the end.

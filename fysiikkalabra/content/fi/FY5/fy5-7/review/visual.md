@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c4712c6533c4a5d3
+CONTENT-HASH: ed97d9fb8cc31490
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta review. Captures were current (stamp matches the hash); figure captures opened as per-lesson montages at native 390 px; Pohjatiedot (prior) opened and read at 390 px.
-- fig-1..11, 16, stage-ennusta-390-1..2.
-- The new sentence on grey dashed and blue curves renders and matches the option graphs; descriptions agree with the curves.
+- Delta (one word in the criterion of optional task 4); word read from the diff (the card is collapsed in captures).
+- stage-tarkista-390-2, open-tarkista-1280-3 and -4: cards, graph, solution and layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

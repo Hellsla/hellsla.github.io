@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8960cb5680b68c75
+CONTENT-HASH: 9d43132530e70f9f
 
 ## Blocking
 
 ## Polish
-- tasks.json, fy5-k1 h: the task does not say that the loudspeakers are identical; the faint sound depends on nearly equal amplitudes. Add "samanlaista". (Carried over.)
-- solutions.md, fy5-k6, also accepted: the graph with t against 2d has the slope 1/v, but part b asks for a graph whose slope is the speed of sound. Keep the acceptance, or say in the task that the speed is obtained from the slope. (Carried over.)
+- solutions.md quotes the tick "Sijoitin lukuarvot yksikköineen ja laskin…", but the criterion shown on the page (lang calculation) still reads "yksiköineen"; correct the lang text too.
+- tasks.json k1 h: say that the loudspeakers are identical; the faint sound needs nearly equal amplitudes (carried over).
 
 ## Checked
-- Delta review: the version before commit c8e480ef46 has exactly the hash that passed last time; since then one line of figures.py changed.
-- That line moves the label T under the time axis of option B in fy5-k1-osc 7 units down; curves, axes, ticks and the other labels are the same.
-- Figure rendered from the current code: T and 2T still belong to their ticks at one and two periods; x is a cosine, so C (minus sine) is the only right v(t).
-- tasks.json, solutions.md and answers.py are unchanged, so the numbers were not recomputed; the previous full review covers them.
+- The version passed last time was restored from git (its hash matches): tasks.json, solutions.md, answers.py and figures.py are the same except yksiköineen → yksikköineen in six lines.
+- All numeric answers recomputed again from the task data with my own script; all agree within tolerance.
+- k2: 1635 N, 2616 N, 0,667 m, 6540 N/m, 0,602 s. k3: 33,6 N, 85,5 %, 7604 m/s, 94,9 min, 7671 m/s. k4: 9,83 m/s², 2,2 cm.
+- k5: 215,6 m/s, 1,75 m, 43,9 dB. k6: 333 and 336 m/s; 2,9 and 0,67 %; 12,7 dB. k7: 0,020 W/m², 63, 7,5 min, 2,0 h, 95,0 dB, 150 %, 9,9 %.
+- The ten multiple-choice keys were answered from the task texts; those without a figure agree with mine (e and i: figures unchanged since the pass).
+- practice.py check OK: 7 tasks, 120 points.
 - Hash the same at the start and the end.

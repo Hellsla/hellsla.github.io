@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 49857de32fa37632
+CONTENT-HASH: 42909cbac74a3610
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review from the current en captures: fig-1 to -8, -10, -12 (types picture, rope options = fig-2 to -5) at 390 px (viewed as composites).
+- Delta (simulation state flag only); current captures. sim-390: canvas, graph, controls and readout intact, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

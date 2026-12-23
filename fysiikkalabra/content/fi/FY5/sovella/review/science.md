@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c849890e3a4ea8ef
+CONTENT-HASH: ae4544a9470e23cf
 
 ## Blocking
-None.
 
 ## Polish
-- solutions.md, fy5-s3 c: 0.02 s in T is 0.02–0.03 s² in T², about the size of the intercept 0.028 s². The conclusion rests rightly on the observed scatter (at most 0.005 s²); one clause could say the scatter turned out smaller than the estimate.
+- solutions.md quotes the tick "Sijoitin lukuarvot yksikköineen ja laskin…", but the criterion shown on the page (lang calculation) still reads "yksiköineen"; correct the lang text too.
 
 ## Checked
-- Full review; the packet gave no SCOPE line.
-- All 11 answers recomputed from the task data with my own script (root finding for the crane, γM from each moon, own line fit, energy dose directly from intensities); every one agrees with tasks.json and solutions.md within tolerance.
-- s1: 21 m; 2579 kg, rounded down to 2.5 t; at most 1.92 t added, then 3058 kg, so 3.0 t; 608 kNm with two tonnes; 0.598° (0.602° with the load's own radius, still 0.60°).
-- s2: γM per moon 1.266–1.272 · 10¹⁷ m³/s²; 1.90 · 10²⁷ kg; 160 100 km, the same from Io by Kepler's ratio.
-- s3: slope 1.982 s²/kg, intercept 0.0278 s², k = 19.9 N/m, added mass 14 g, largest residual 0.0047 s²; through the origin 18.9 N/m; 0.433 m/s. The data are marked as simulated.
-- s4: 250 Hz, 0.686 m, 5.2 Hz, 94 dB, 1.0 h, dose 3.0 times the reference, 0.13 W.
-- Rubric points add up in every part (18, 15, 14, 17); criteria match the tasks; other correct methods are accepted.
-- s1 d force diagram against the checklist: only weight and tension, the resultant points towards the axis, acceleration drawn apart, exaggerated angle stated.
-- All five figures seen in the 390 px captures: axes, points, read points and the 4 ms period are right.
-- Scope is FY5. practice.py check OK; the hash was the same at the start and the end.
+- The version passed last time was restored from git (its hash matches): tasks.json, solutions.md, answers.py and figures.py are the same except yksiköineen → yksikköineen in two lines.
+- All answers recomputed again from the task data with my own script; all agree within tolerance.
+- s1: 21 m; 2579 kg → 2,5 t; 1,92 t added, then 3058 kg; 0,598°. s2: 1,90·10²⁷ kg; 160 200 km.
+- s3: 19,9 N/m, intercept 0,028 s², 14 g, 0,434 m/s; through the origin 18,9 N/m. s4: 0,686 m; 5,2 Hz; 1,0 h.
+- practice.py check OK: 4 tasks, 64 points.
+- Hash the same at the start and the end.
