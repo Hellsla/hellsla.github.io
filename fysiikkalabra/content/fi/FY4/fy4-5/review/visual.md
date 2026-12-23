@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 602d7bd4791ee2ec
+CONTENT-HASH: e0c25316069c569c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim 1280 px, build mode — the six palette checkboxes and *Tarkista* appear above the *Voimakuvio* select that opens them, mixed with *Nopeus* and the components checkbox, and *Tarkista* seems to belong to *liikevoima* (also at 390 px) — put select, palette and *Tarkista* together, in that order, each on full-width rows.
-- [Minor] sim canvas, build mode, arrows at maximum length (390 px) — a downward $\overline{F}$ label is clamped onto its own arrow and grip and reads as struck through; $\overline{F}_\mu$ and $\overline{N}$ crowd their grips — place a clamped label beside the arrow.
-- [Minor] inquiry.json howto — "raahaamalla nuolen kärkeä tai nuolinäppäimillä": in pushing, the rope/handle force is dragged from its tail, and the keys are not specified — "raahaamalla nuolen vapaata päätä tai nuolinäppäimillä (vasen ja oikea kääntävät, ylös ja alas muuttavat pituutta)".
-- [Minor] sim, build mode — the components checkbox stays visible but draws nothing in the reader's diagram — hide or disable it there.
+- [Minor] assets/pics/fy4/fy4-5-hero.webp, left sled — only when enlarged about 8×: the left snow ridge has a small step in its blue line, with a faint rectangular patch below it and a slightly jagged outline where the sled meets it; invisible at 358 px and hardly visible at full size — smooth the line and patch if the picture is edited again.
+- [Minor] sim readout during an experiment (exp-exp-1-390-2) — "$|F_y| = ?\,\text{N}$" reads like a missing value or a fault, and nothing says it is withheld on purpose — write e.g. "$|F_y|$: lasket itse".
 
 ## Checked
-- Packet captures: fy4-5-sim-390.png, fy4-5-lab-1280.png. These predate the current inquiry text, so I took my own captures from preview/ (temporary, outside the project).
-- Build mode, all five forces: 390, 1280 and 360 px; maximum lengths (390, 1280); push (1280, 390 at 2x); crossed criteria (390); correct diagram with all ticks (390 canvas).
-- New intro text, stacked and side-by-side layouts: no clipping or horizontal overflow, no page errors; five grips, 40 px targets.
+- Hero: current webp at full size, downscaled to 358 px, enlarged crops of the left sled, compared with the round-1 image. Both sleds sit equally deep, only the right one has the rope, no seam visible at reading size. The new aria-label matches the picture.
+- The hero was changed after the page captures, so it was judged from the image itself (the figure is only that image).
+- Captures opened (same sim.js as preview/): sim-390, lab-1280, exp-exp-1-390-1 and -2. The readout shows 50 N with free controls and "?" in the experiment; no clipping or layout break.
+- Not captured: the readout after a checked numeric answer, and the speed above its former cap.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4
