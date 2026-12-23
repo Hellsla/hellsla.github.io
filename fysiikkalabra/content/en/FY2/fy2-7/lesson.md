@@ -31,6 +31,43 @@ The **electricity grid** carries electrical energy from the power plant to the h
 
 Electric current tells how much electric charge flows through a wire in a second; its unit is the ampere ($\text{A}$). Voltage tells how much energy each amount of charge carries with it; its unit is the volt ($\text{V}$). The power transferred depends on both: the more energy each charge carries, the less charge needs to flow. The same power can be transferred in two ways: with a low voltage and a large electric current, or with a high voltage and a small electric current. A wire gets hotter the larger the current in it is, and the energy used for heating is a loss. So long distances are covered with a high voltage, which keeps the current and the loss small. The exact connection between voltage, current and loss belongs to later courses on electricity.
 
+The figure is a schematic and not to scale: the conductor is the same in both.
+
+<svg data-fig="lines" viewBox="0 0 600 620" role="img" aria-label="Schematic diagram, not to scale: two power lines with identical conductors transmit the same power P. In the upper one the voltage is low and the current large (wide arrow), and the conductor heats up a lot (many heat arrows). In the lower one the voltage is high and the current small (narrow arrow), and the conductor heats up little (one heat arrow)." style="max-width:100%;font-size:24px">
+  <foreignObject x="143" y="7" width="314" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{same transmitted power } P$</div></foreignObject>
+  <foreignObject x="152.5" y="55.5" width="295" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{low voltage, large current}$</div></foreignObject>
+  <rect x="20" y="145" width="100" height="90" rx="8" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="28.5" y="175.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{source}$</div></foreignObject>
+  <rect x="480" y="145" width="100" height="90" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="501" y="175.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{user}$</div></foreignObject>
+  <line x1="120" y1="190" x2="480" y2="190" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M150,243.5 L420,243.5 L420,256 L450,230 L420,204 L420,216.5 L150,216.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="246" y="264.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{current } I$</div></foreignObject>
+  <path d="M170,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M170,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M235,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M235,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M300,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M300,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M365,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M365,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M430,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M430,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="171" y="298.5" width="258" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{conductor heats up a lot}$</div></foreignObject>
+  <foreignObject x="146" y="355.5" width="308" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{high voltage, small current}$</div></foreignObject>
+  <rect x="20" y="445" width="100" height="90" rx="8" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="28.5" y="475.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{source}$</div></foreignObject>
+  <rect x="480" y="445" width="100" height="90" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="501" y="475.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{user}$</div></foreignObject>
+  <line x1="120" y1="490" x2="480" y2="490" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M150,535 L420,535 L420,539 L450,530 L420,521 L420,525 L150,525 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="246" y="547.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{current } I$</div></foreignObject>
+  <path d="M300,478 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M300,416 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="158.5" y="581.5" width="283" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{conductor heats up little}$</div></foreignObject>
+  <line x1="20" y1="340" x2="580" y2="340" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+</svg>
+
 A transformer raises the voltage at the power plant and lowers it again close to the user. In a good transformer the loss is very small.
 
 ```pysahdy
