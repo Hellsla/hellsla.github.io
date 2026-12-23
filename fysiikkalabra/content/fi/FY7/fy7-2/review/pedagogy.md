@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a696e984e19def02
+CONTENT-HASH: 932fdd3da7656d12
 
 ## Blocking
 - none
@@ -12,9 +12,8 @@ CONTENT-HASH: a696e984e19def02
 - inquiry.json:332 — a display block splits the sentence in the Etsi virhe feedback — NYT "volteissa, $$…$$, ja opiskelija" -> UUSI "volteissa ($2{,}0\,\text{kV} = 2000\,\text{V}$), ja opiskelija".
 
 ## Checked
-- Full lesson and inquiry: path from FY6 work and circular motion to the radius, selector and spectrometer; opening question answered.
-- Three predictions before evidence; koe 1 and koe 2 can refute them; controlled parameters locked.
-- Figures at 390 px legible and beside their text; four option figures distinguishable.
-- Cyclotron figure: clockwise spiral, growing radius, "q > 0" readable.
-- Simulation run at 390 px (both experiments): readout matches feedback (10,4 cm; 24 fN).
-- Worked example staged; exit ticket and checks sound.
+- Delta only: the diff read in context; screenshots not needed (wording only).
+- The new wording says the magnetic force leaves the speed unchanged and turns the direction; it no longer suggests there is no acceleration.
+- Feedback still names the misconception and repairs it; nothing new is disclosed early.
+- No remaining "does not accelerate" wording about the magnetic force in the fy7-2 files (grep).
+- Hash identical at start and end.

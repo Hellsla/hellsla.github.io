@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 81208fb24c6d05ff
+CONTENT-HASH: d2067fc042460896
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:328 (virhe, correct option's feedback) — with the factor 1.41 the product is 6.44, not 6.46. NYT: "$4.57\,\text{cm} \cdot 1.41 = 6.46\,\text{cm}$" -> UUSI: "$4.57\,\text{cm} \cdot \sqrt{2} = 6.46\,\text{cm}$".
-- lesson.md:56 — read literally, this drops the field from the electric force (F = |q|E). NYT: "The magnitude of the force depends only on the magnitude of the charge $|q|$, not on its sign." -> UUSI: "The magnitude of the force, $|q|E$, does not depend on the sign of the charge."
+- content/en/FY7/fy7-2/lesson.md:328 (outside the diff) — lists "the field accelerates the particle" as a misconception, although the field does give the particle a normal acceleration. The next sentences speak of the speed, so the meaning is recoverable, but this is the wording the change set out to remove — NYT: "and that the field accelerates the particle" -> UUSI: "and that the field increases the speed of the particle"
+- inquiry.json:328 (outside the diff, still open from the previous report) — 4.57 · 1.41 = 6.44, not 6.46: write $\sqrt{2}$ instead of 1.41.
 
 ## Checked
-- Read in full: lesson.md, inquiry.json (every option, feedback, hint, mistake, solution, model answer, criterion), lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, meta.json. No earlier report was used.
-- Computed with own code, lesson: proton F, r and weight; both r-graph lines; worked example v, m, u, Ne-22 distance; m_p/m_e; LHC energy per proton; exit ticket. All agree.
-- Computed with own code, inquiry: kertaus (all four options), ennuste-2, koe-1, koe-2, virhe (both versions), siirto and its two mistakes, tarkistus-3 and its mistake. All agree.
-- Own RK4 path: d = 10.44 and 20.89 cm, speed unchanged; selector deflection 0 for all four particles.
-- Simulation run in the browser at 12 settings: d, y, end speed, forces and curve directions are right, including H⁻, field into the page, and E ≠ v·B. Both experiments isolate their varied parameter.
-- Force and path directions (v × B, sign of q) in force-dir, circle-path, spectrometer, cyclotron, track-sign, the four radius options and the hero, from the built page; the three photos against their captions.
-- Exactly one correct option in each choice task; feedback physics right.
-- Conditions stated: perpendicular uniform field, v much less than c, gravity neglected. Within FY7 scope.
-- Not judged: exercises/. Not verified against sources: LHC data, photo details.
+- Delta review: only the diff (first goal in `learn`; feedback of the option "the speed decreases") and the passages of the lesson that make the same claim were judged; the rest stands as approved earlier.
+- The new feedback is right: a force perpendicular to the motion neither increases nor decreases the speed; it turns the direction. The option stays wrong.
+- Own RK4 path for a proton (1.0e6 m/s, 0.10 T): the end speed is 1.00e6 m/s while the acceleration is 9.6e12 m/s², so "does not change the speed" is right and "does not accelerate" would be wrong.
+- The new goal claims nothing false and agrees with the summary.
+- Searched the lesson files for every accelerate/brake wording: the electric field's uses are right.
+- No screenshots needed: only wording changed.
+- Hash identical at the start and the end.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 97f3c343893e5739
+CONTENT-HASH: 42d471c9d1f9fba3
 
 ## Blocking
 - none
@@ -12,8 +12,8 @@ CONTENT-HASH: 97f3c343893e5739
 - inquiry.json:332 — NYT "voltteina: $$…$$. Opiskelija" -> UUSI "voltteina ($2{,}0\,\text{kV} = 2000\,\text{V}$). Opiskelija".
 
 ## Checked
-- Full easy text: short sentences, terms explained at first use, same physics and numbers as fi.
-- Predictions, experiments, locked parameters and feedback match fi.
-- Easy-page figures, including the cyclotron, legible at 390 px.
-- Worked example staged; exit ticket sound.
-- The packet says check_lesson.py was not run for this language; layout not rechecked here.
+- Delta only: the diff read in context; screenshots not needed (wording only).
+- The new wording says the magnetic force leaves the speed unchanged and turns the direction; it no longer suggests there is no acceleration.
+- Feedback still names the misconception and repairs it; nothing new is disclosed early.
+- No remaining "does not accelerate" wording about the magnetic force in the fy7-2 files (grep).
+- Hash identical at start and end.

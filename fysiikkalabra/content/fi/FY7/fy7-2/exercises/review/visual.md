@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c63b778b6743729c
+CONTENT-HASH: e1e92ffeb710a2c8
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md L2-20, Arvio päässä — $9\cdot10^{-24}$ ja $1{,}6\cdot10^{-22}$ ilman yksiköitä ("SI-yksiköin") — lisää yksiköt kaavaan.
 
 ## Checked
-- Kierros 2: korjatut virhevihjeet (2π kahdesti, 1/2) ladottu KaTeXilla 390 px:ssä omaan kuvaan; ei virheitä.
-- Muu näkyvä sisältö ennallaan: kierroksen 1 kuvat open-exercises-L2-1280-5 ja -6 sekä contact-6, -7, -8 (otettu ennen käärintää, joka muutti vain piilossa olevia vihjeitä).
+- Delta: the fy7-2-L2-01-type choice feedback (answered, 390 px) and the changed solution paragraphs (L1-06, L2 solutions) opened at 390 px; wording clear, maths renders, nothing clipped.
+- Ion-beam sentence in the solutions (ja/siis edit) also read in the capture.
+- Targeted captures of preview/ pages (no full screenshot set, per the coordinator's delta brief).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
