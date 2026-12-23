@@ -124,8 +124,8 @@ Kalvo ei imeä valoa. Valo kulkee sen läpi, ja kumoutuminen tapahtuu vain heija
   <line x1="100" y1="284.5" x2="218.5" y2="284.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="455" y1="112" x2="455" y2="370" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="100" y1="112" x2="455" y2="112" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <foreignObject x="228.5" y="246" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(80;\ 1{,}4)$</span></div></foreignObject>
-  <foreignObject x="321" y="125.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(240;\ 4{,}3)$</span></div></foreignObject>
+  <foreignObject x="230.5" y="298" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(80;\ 1{,}4)$</span></div></foreignObject>
+  <foreignObject x="319" y="71.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(240;\ 4{,}3)$</span></div></foreignObject>
 </svg>
 
 **Mallivastaus:** Pisteet ovat nousevalla suoralla. Siksi $r^2$ on likimain suoraan verrannollinen jännitteeseen $U$. Suora kulkee kaikkien virhepalkkien lähellä. Pisteitä ei yhdistetä murtoviivaksi. Virhepalkki $\pm 2r\Delta r$ saadaan, koska neliöinti kaksinkertaistaa suhteellisen virheen: $\Delta(r^2) = 2r\Delta r$.
