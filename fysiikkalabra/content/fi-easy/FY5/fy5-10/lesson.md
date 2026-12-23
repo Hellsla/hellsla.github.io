@@ -160,7 +160,7 @@ Aaltoa voi kuvata kahdella kuvaajalla. Ne näyttävät samanlaisilta siniaalloil
 </svg>
 
 ## Esimerkki
-Pitkä naru on vedetty kireälle pihan poikki. Narun päätä heilautetaan kerran. Syntyvä pulssi kulkee $6{,}0\,\text{m}$:n matkan $2{,}5\,\text{s}$:ssa. Sitten samaa narua heilutetaan tasaisesti taajuudella $3{,}0\,\text{Hz}$. Narun jännitys ei muutu. Kuinka pitkä on syntyvän aallon aallonpituus?
+Pitkä, paksu köysi on viritetty löysästi pihan poikki. Köyden päätä heilautetaan kerran. Syntyvä pulssi kulkee $6{,}0\,\text{m}$:n matkan $2{,}5\,\text{s}$:ssa. Sitten samaa köyttä heilutetaan tasaisesti taajuudella $3{,}0\,\text{Hz}$. Köyden jännitys ei muutu. Kuinka pitkä on syntyvän aallon aallonpituus?
 
 <!-- vaihe -->
 
@@ -170,7 +170,7 @@ Kysytään aallonpituutta $\lambda$.
 
 <!-- vaihe -->
 
-**Periaate.** Aallon nopeus riippuu väliaineen ominaisuuksista. Narussa niitä ovat narun jännitys ja narun massa pituusyksikköä kohti. Nopeus ei riipu siitä, tehdäänkö narussa pulssi vai jaksollinen aalto. Siksi jaksollinen aalto etenee samalla nopeudella $v$ kuin pulssi. Pulssi etenee tasaisesti, joten $v = \tfrac{s}{t}$. Aallonpituus saadaan sitten perusyhtälöstä $v = f\lambda$.
+**Periaate.** Aallon nopeus riippuu väliaineen ominaisuuksista. Köydessä niitä ovat köyden jännitys ja köyden massa pituusyksikköä kohti. Nopeus ei riipu siitä, tehdäänkö köydessä pulssi vai jaksollinen aalto. Siksi jaksollinen aalto etenee samalla nopeudella $v$ kuin pulssi. Pulssi etenee tasaisesti, joten $v = \tfrac{s}{t}$. Aallonpituus saadaan sitten perusyhtälöstä $v = f\lambda$.
 
 <!-- vaihe -->
 
