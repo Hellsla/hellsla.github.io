@@ -184,7 +184,7 @@ Kun kappale liukuu rinteessä, liukukitka on liikettä vastaan. Ylös liukuessa 
   <foreignObject x="499" y="181" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
   <line x1="519" y1="50" x2="455" y2="73.5" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M463,63.5 L453,74 L467.5,75.5" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
-  <foreignObject x="416" y="63" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <foreignObject x="426.5" y="62.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
   <line x1="572.5" y1="110" x2="541" y2="121.5" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M549.5,111.5 L539.5,122 L554,123.5" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
   <foreignObject x="525" y="131.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>

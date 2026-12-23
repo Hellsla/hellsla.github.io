@@ -404,7 +404,7 @@ def rinne():
         vdir = 1 if up else -1
         vx, vy = ox + 186, 62
         L = 70
-        d.motion(r"\overline{v}", (vdir * c, vdir * s), (vx - vdir * c * L / 2, vy + vdir * s * L / 2), L)
+        d.motion(r"\overline{v}", (vdir * c, vdir * s), (vx - vdir * c * L / 2, vy + vdir * s * L / 2), L, lab=None if up else (-10, 3))   # clear of the N label
         La = (a_up if up else a_down) * 18.0
         ax_, ay_ = ox + 256, 116
         d.motion(r"\overline{a}", (-c, -s), (ax_ + c * La / 2, ay_ - s * La / 2), La, lab=(2, 24))

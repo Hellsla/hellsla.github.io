@@ -286,7 +286,7 @@ def pulkat():
     f.arrow(230, 40, 300, 40, ACCEL, 2.5, 13); f.tex(318, 40, r"\overline{a}", "middle", ACCEL)
     f.line(14, 134, 586, 134, RULE, 1.5, "6 6")
     f.tex(14, 158, r"\text{voimakuvio: takapulkka}", "start", MUTED)
-    f.tex(586, 158, r"\text{voimakuvio: etupulkka}", "end", MUTED)
+    f.tex(586, 184, r"\text{voimakuvio: etupulkka}", "end", MUTED)
     f.line(300, 178, 300, 500, RULE, 1.5, "6 6")
     for cx, m, front in ((135, m2, False), (425, m1, True)):
         cy, w, h = 340, 90, 56

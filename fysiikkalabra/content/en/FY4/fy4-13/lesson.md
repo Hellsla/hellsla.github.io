@@ -157,7 +157,7 @@ The same method works when both bodies are on a horizontal surface. In the figur
   <foreignObject x="301.5" y="25.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
   <line x1="14" y1="134" x2="586" y2="134" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <foreignObject x="14" y="143.5" width="345" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{free-body diagram: rear sledge}$</div></foreignObject>
-  <foreignObject x="229" y="143.5" width="357" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{free-body diagram: front sledge}$</div></foreignObject>
+  <foreignObject x="229" y="169.5" width="357" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{free-body diagram: front sledge}$</div></foreignObject>
   <line x1="300" y1="178" x2="300" y2="500" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
   <rect x="90" y="312" width="90" height="56" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
   <line x1="135" y1="340" x2="135" y2="396.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
