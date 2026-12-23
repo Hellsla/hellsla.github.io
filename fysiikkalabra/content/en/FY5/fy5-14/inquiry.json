@@ -271,7 +271,7 @@
       "title": "Read beats from a graph",
       "source": "example",
       "figure": "fy5-14/huojunta-tehtava",
-      "text": "Two tuning forks sound at the same time, and a microphone records their combined sound for one second. The beat frequency is how many times per second the sound grows louder. The vibration is so dense that in the graph it appears as a filled area; the width of the area tells how strong the sound is at each moment.",
+      "text": "Two tuning forks sound at the same time, and a microphone records their combined sound for one second. The beat frequency is how many times per second the sound grows louder. The vibration is so dense that in the graph it appears as a filled area; the height of the area tells how strong the sound is at each moment.",
       "question": {
         "type": "numeric",
         "prompt": "How large is the beat frequency $f_\\text{H}$? Read the time you need from the graph and give the answer in hertz.",

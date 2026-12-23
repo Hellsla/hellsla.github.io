@@ -271,7 +271,7 @@
       "title": "Lue huojunta kuvaajasta",
       "source": "example",
       "figure": "fy5-14/huojunta-tehtava",
-      "text": "Kaksi äänirautaa soi yhtä aikaa, ja mikrofoni tallentaa niiden yhteisen äänen sekunnin ajan. Huojuntataajuus kertoo, kuinka monta kertaa sekunnissa ääni voimistuu. Värähtely on niin tiheää, että kuvaajassa se näkyy täytettynä alueena. Alueen leveys kertoo, kuinka voimakas ääni on kullakin hetkellä.",
+      "text": "Kaksi äänirautaa soi yhtä aikaa, ja mikrofoni tallentaa niiden yhteisen äänen sekunnin ajan. Huojuntataajuus kertoo, kuinka monta kertaa sekunnissa ääni voimistuu. Värähtely on niin tiheää, että kuvaajassa se näkyy täytettynä alueena. Alueen korkeus kertoo, kuinka voimakas ääni on kullakin hetkellä.",
       "question": {
         "type": "numeric",
         "prompt": "Kuinka suuri on huojuntataajuus $f_\\text{H}$? Lue tarvittava aika kuvaajasta ja anna vastaus hertseinä.",
