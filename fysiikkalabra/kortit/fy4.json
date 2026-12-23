@@ -769,7 +769,7 @@
    "luku": "fy4-15",
    "aihe": "fy4-tyo-ja-mekaaninen-energia",
    "kasite": "Vesivoimalan teho",
-   "maaritelma": "Voimalan sähköteho riippuu hyötysuhteesta $\\eta$, veden tiheydestä $\\rho$, virtaamasta $Q$ ja putouskorkeudesta $h$. Kaavassa $g$ on putoamiskiihtyvyys.",
+   "maaritelma": "Voimalan sähköteho riippuu hyötysuhteesta $\\eta$, veden tiheydestä $\\rho$, virtaamasta $Q$ ja putouskorkeudesta $h$.",
    "kaava": "P = \\eta \\rho Q g h",
    "kaava_puhe": "P on eeta kertaa roo kertaa Q kertaa g kertaa h"
   },
