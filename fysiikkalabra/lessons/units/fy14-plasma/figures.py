@@ -150,7 +150,7 @@ def ionisation():
     for k, (px, py, dx, dy) in enumerate(pts):
         f.circle(px, py, 9, HOT, WHITE, 2)
         L = math.hypot(dx, dy)
-        ex, ey = px + 28 * (-dy / L), py + 28 * (dx / L)
+        ex, ey = min(577, max(424, px + 28 * (-dy / L))), py + 28 * (dx / L)      # inside the box
         f.circle(ex, ey, 5, COLD, WHITE, 1.5)
         a = (0.35, 2.6, 2.2, 3.6, 1.9, -1.5)[k]            # no electron heads for a proton (teacher 2026-12-23)
         f.arrow(ex + 7 * math.cos(a), ey + 7 * math.sin(a), ex + 25 * math.cos(a), ey + 25 * math.sin(a), COLD, 2, 8)

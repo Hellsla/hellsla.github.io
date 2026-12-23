@@ -54,9 +54,9 @@ When a gas is heated, its particles move faster and collide harder. At high enou
   <line x1="498" y1="75.5" x2="488.5" y2="81.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
   <path d="M482.5,85 L487.5,77.5 L491,84 Z" fill="#1971c2" stroke-linejoin="round"/>
   <circle cx="560" cy="150" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="587" cy="158" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
-  <line x1="582.5" y1="163.5" x2="576" y2="172.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M572,178.5 L574,169.5 L579.5,174 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="577" cy="158" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="573" y1="163.5" x2="566.5" y2="172.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M562.5,178.5 L564,169.5 L570,174 Z" fill="#1971c2" stroke-linejoin="round"/>
   <circle cx="470" cy="160" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
   <circle cx="484.5" cy="184" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
   <line x1="478" y1="181" x2="468.5" y2="176" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
@@ -66,9 +66,9 @@ When a gas is heated, its particles move faster and collide harder. At high enou
   <line x1="537.5" y1="202" x2="534" y2="212" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
   <path d="M531.5,219 L531,210 L537.5,212.5 Z" fill="#1971c2" stroke-linejoin="round"/>
   <circle cx="440" cy="230" r="9" fill="#c92a2a" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="416" cy="244.5" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
-  <line x1="416.5" y1="237.5" x2="417.5" y2="226.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M418,219.5 L421,227.5 L413.5,227 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <circle cx="424" cy="244.5" r="5" fill="#1971c2" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="424.5" y1="237.5" x2="425.5" y2="226.5" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M426,219.5 L429,227.5 L421.5,227 Z" fill="#1971c2" stroke-linejoin="round"/>
 </svg>
 
 A plasma is **quasi-neutral**: in any large volume there is almost the same amount of positive and negative charge. But its charges can move, so a plasma **conducts electricity** and reacts strongly to **magnetic fields**. This is why it behaves so differently from a gas. Some scientists call it the **fourth state of matter**, after solid, liquid and gas.

@@ -1,4 +1,4 @@
-"""Piirtää luonnoskuvat kansioon sivulle/ (pinch, icf, big-machines hero). Vaatii Playwrightin ja Pillow:n."""
+"""Piirsi FY14:n kuvatiedostot (pinch, icf, big-machines hero) kansioon sivulle/. Vaatii Playwrightin ja Pillow:n."""
 import sys, math, pathlib, io
 HERE=pathlib.Path(__file__).resolve().parent
 from playwright.sync_api import sync_playwright
