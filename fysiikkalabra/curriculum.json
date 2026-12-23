@@ -177,7 +177,8 @@
         ],
         "prerequisites": [
           "fy1-3",
-          "fy1-4"
+          "fy1-4",
+          "fy1-5"
         ],
         "sim": false,
         "glossary": [
@@ -313,7 +314,8 @@
           "Täsmennys: energiantuotantoprosesseissa vapautunut energia lasketaan polttoaineiden lämpöarvojen H perusteella käyttäen lakia E = Hm"
         ],
         "prerequisites": [
-          "fy2-2"
+          "fy2-2",
+          "fy2-4"
         ],
         "sim": false,
         "glossary": [
@@ -352,7 +354,8 @@
           "Täsmennys: energian siirtämisen tarkastelu voidaan rajata sähköenergian ja lämpöenergian siirtoon"
         ],
         "prerequisites": [
-          "fy2-3"
+          "fy2-3",
+          "fy2-4"
         ],
         "sim": false,
         "glossary": [
@@ -690,7 +693,8 @@
           "Täsmennys: voimalaitostyyppien energiaketjut ja hyötysuhteet, lauhde- ja yhteistuotanto"
         ],
         "prerequisites": [
-          "fy3-11"
+          "fy3-11",
+          "fy3-6"
         ],
         "sim": false,
         "glossary": [
@@ -1974,7 +1978,8 @@
           "Täsmennys: tehon jakautuminen virtapiirin komponenteille"
         ],
         "prerequisites": [
-          "fy6-3"
+          "fy6-3",
+          "fy6-4"
         ],
         "sim": true,
         "glossary": [
@@ -2009,7 +2014,8 @@
           "Täsmennys: napajännite, oikosulkuvirta, paristojen sarja- ja rinnankytkentä"
         ],
         "prerequisites": [
-          "fy6-5"
+          "fy6-5",
+          "fy6-6"
         ],
         "sim": true,
         "glossary": [
@@ -2084,7 +2090,8 @@
           "LOPS FY6: osaa käyttää kentän ja potentiaalin käsitteitä sähkökentän kuvaamisessa"
         ],
         "prerequisites": [
-          "fy6-11"
+          "fy6-11",
+          "fy6-5"
         ],
         "sim": true,
         "glossary": [
@@ -2124,7 +2131,9 @@
           "Temaattinen tarkastelu: aurinkokenno tasajännitelähteenä"
         ],
         "prerequisites": [
-          "fy6-3"
+          "fy6-3",
+          "fy6-5",
+          "fy6-6"
         ],
         "sim": true,
         "glossary": [
@@ -2145,7 +2154,9 @@
           "Laaja-alainen: hyvinvointiosaaminen"
         ],
         "prerequisites": [
-          "fy6-6"
+          "fy6-6",
+          "fy6-4",
+          "fy6-13"
         ],
         "sim": false,
         "glossary": [
@@ -2306,7 +2317,8 @@
           "Täsmennys: voima F = IlB sin α virtajohtimeen magneettikentässä, kahden virtajohtimen välinen voima; sovelluksina tasavirtamoottori ja kaiutin"
         ],
         "prerequisites": [
-          "fy7-3"
+          "fy7-3",
+          "fy7-2"
         ],
         "sim": true,
         "glossary": [
@@ -2325,7 +2337,8 @@
           "Täsmennys: magneettivuo, induktiolaki ja liikkuvan johtimen jännite e = vBl"
         ],
         "prerequisites": [
-          "fy7-3"
+          "fy7-3",
+          "fy7-2"
         ],
         "sim": true,
         "glossary": [

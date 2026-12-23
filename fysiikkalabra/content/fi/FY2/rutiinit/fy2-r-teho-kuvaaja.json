@@ -1,0 +1,80 @@
+{
+ "v": 1,
+ "nimi": "Teho kuvaajasta",
+ "variantit": {
+  "energia-a": {
+   "tilanne": {
+    "laite": "Kuvaajassa on kahden laitteen, A ja B, muuntama energia ajan funktiona. Kumpikin laite muuntaa energiaa tasaisella teholla."
+   },
+   "kysymys": "Kuinka paljon energiaa laite A muuntaa ajassa ${{t}}\\,\\text{s}$? Anna vastaus kilojouleina.",
+   "kuva_alt": "Kuvaaja: energia E (kJ) ajan t (s) funktiona. Laitteiden A ja B suorat alkavat origosta, ja A nousee jyrkemmin. Suora A kulkee pisteen (40 s; 60 kJ) ja suora B pisteen (40 s; 20 kJ) kautta. Aika-akseli on 0–80 s ja energia-akseli 0–120 kJ.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{s}$ ja suora A kuvaajasta. Kysytty: energia $E$ kilojouleina.",
+    "**Periaate.** Teho on muuntunut energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho, ja se luetaan yhdestä selvästä ruudukon pisteestä.",
+    "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=Pt$",
+    "**Muunnokset.** Muunnoksia ei tarvita: $\\text{kW}$ kertaa $\\text{s}$ on $\\text{kJ}$. Suora A kulkee ruudukon pisteen $(40\\,\\text{s};\\ 60\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}}=1{,}50\\,\\text{kW}$",
+    "**Sijoitus.** $E=Pt={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}$",
+    "**Vastaus.** $E={{a}}\\,\\text{kJ}$. Aika on annettu kolmella numerolla ja teho luettu ruudukon pisteestä, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Kuvaajan suora A on $80\\,\\text{s}$:n kohdalla arvossa $120\\,\\text{kJ}$. Aika on lyhyempi kuin $80\\,\\text{s}$, joten energiaa ei voi olla enempää kuin $120\\,\\text{kJ}$."
+   ]
+  },
+  "energia-b": {
+   "tilanne": {
+    "laite": "Kuvaajassa on kahden laitteen, A ja B, muuntama energia ajan funktiona. Kumpikin laite muuntaa energiaa tasaisella teholla."
+   },
+   "kysymys": "Kuinka paljon energiaa laite B muuntaa ajassa ${{t}}\\,\\text{s}$? Anna vastaus kilojouleina.",
+   "kuva_alt": "Kuvaaja: energia E (kJ) ajan t (s) funktiona. Laitteiden A ja B suorat alkavat origosta, ja A nousee jyrkemmin. Suora A kulkee pisteen (40 s; 60 kJ) ja suora B pisteen (40 s; 20 kJ) kautta. Aika-akseli on 0–80 s ja energia-akseli 0–120 kJ.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{s}$ ja suora B kuvaajasta. Kysytty: energia $E$ kilojouleina.",
+    "**Periaate.** Teho on muuntunut energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho, ja se luetaan yhdestä selvästä ruudukon pisteestä.",
+    "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=Pt$",
+    "**Muunnokset.** Muunnoksia ei tarvita: $\\text{kW}$ kertaa $\\text{s}$ on $\\text{kJ}$. Suora B kulkee ruudukon pisteen $(40\\,\\text{s};\\ 20\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{20\\,\\text{kJ}}{40\\,\\text{s}}=0{,}500\\,\\text{kW}$",
+    "**Sijoitus.** $E=Pt={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}$",
+    "**Vastaus.** $E={{a}}\\,\\text{kJ}$. Aika on annettu kolmella numerolla ja teho luettu ruudukon pisteestä, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Kuvaajan suora B on $80\\,\\text{s}$:n kohdalla arvossa $40\\,\\text{kJ}$. Aika on lyhyempi kuin $80\\,\\text{s}$, joten energiaa ei voi olla enempää kuin $40\\,\\text{kJ}$."
+   ]
+  },
+  "aika-a": {
+   "tilanne": {
+    "laite": "Kuvaajassa on kahden laitteen, A ja B, muuntama energia ajan funktiona. Kumpikin laite muuntaa energiaa tasaisella teholla."
+   },
+   "kysymys": "Kuinka kauan laitteelta A kestää muuntaa ${{e}}\\,\\text{kJ}$ energiaa? Anna vastaus sekunteina.",
+   "kuva_alt": "Kuvaaja: energia E (kJ) ajan t (s) funktiona. Laitteiden A ja B suorat alkavat origosta, ja A nousee jyrkemmin. Suora A kulkee pisteen (40 s; 60 kJ) ja suora B pisteen (40 s; 20 kJ) kautta. Aika-akseli on 0–80 s ja energia-akseli 0–120 kJ.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{e}}\\,\\text{kJ}$ ja suora A kuvaajasta. Kysytty: aika $t$ sekunteina.",
+    "**Periaate.** Teho on muuntunut energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho, ja se luetaan yhdestä selvästä ruudukon pisteestä.",
+    "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ t=\\dfrac{E}{P}$",
+    "**Muunnokset.** Muunnoksia ei tarvita: $\\text{kJ}$ jaettuna $\\text{kW}$:lla on $\\text{s}$. Suora A kulkee ruudukon pisteen $(40\\,\\text{s};\\ 60\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}}=1{,}50\\,\\text{kW}$",
+    "**Sijoitus.** $t=\\dfrac{E}{P}=\\dfrac{ {{e}}\\,\\text{kJ} }{ {{P}}\\,\\text{kW} }$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Energia on annettu kolmella numerolla ja teho luettu ruudukon pisteestä, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Aika on alle $80\\,\\text{s}$, mikä sopii kuvaajaan. Lisäksi tulo $Pt$ on likimain annettu energia ${{e}}\\,\\text{kJ}$."
+   ]
+  },
+  "aika-b": {
+   "tilanne": {
+    "laite": "Kuvaajassa on kahden laitteen, A ja B, muuntama energia ajan funktiona. Kumpikin laite muuntaa energiaa tasaisella teholla."
+   },
+   "kysymys": "Kuinka kauan laitteelta B kestää muuntaa ${{e}}\\,\\text{kJ}$ energiaa? Anna vastaus sekunteina.",
+   "kuva_alt": "Kuvaaja: energia E (kJ) ajan t (s) funktiona. Laitteiden A ja B suorat alkavat origosta, ja A nousee jyrkemmin. Suora A kulkee pisteen (40 s; 60 kJ) ja suora B pisteen (40 s; 20 kJ) kautta. Aika-akseli on 0–80 s ja energia-akseli 0–120 kJ.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{e}}\\,\\text{kJ}$ ja suora B kuvaajasta. Kysytty: aika $t$ sekunteina.",
+    "**Periaate.** Teho on muuntunut energia jaettuna ajalla. Energia–aika-kuvaajassa suoran jyrkkyys on teho, ja se luetaan yhdestä selvästä ruudukon pisteestä.",
+    "**Kaava.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ t=\\dfrac{E}{P}$",
+    "**Muunnokset.** Muunnoksia ei tarvita: $\\text{kJ}$ jaettuna $\\text{kW}$:lla on $\\text{s}$. Suora B kulkee ruudukon pisteen $(40\\,\\text{s};\\ 20\\,\\text{kJ})$ kautta. Kuvaajasta: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{20\\,\\text{kJ}}{40\\,\\text{s}}=0{,}500\\,\\text{kW}$",
+    "**Sijoitus.** $t=\\dfrac{E}{P}=\\dfrac{ {{e}}\\,\\text{kJ} }{ {{P}}\\,\\text{kW} }$",
+    "**Vastaus.** $t={{a}}\\,\\text{s}$. Energia on annettu kolmella numerolla ja teho luettu ruudukon pisteestä, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Aika on alle $80\\,\\text{s}$, mikä sopii kuvaajaan. Lisäksi tulo $Pt$ on likimain annettu energia ${{e}}\\,\\text{kJ}$."
+   ]
+  }
+ },
+ "virheet": {
+  "energia-a-toinen-suora": "Luit väärää suoraa. Kysytään laitetta A, ei laitetta B.",
+  "energia-b-toinen-suora": "Luit väärää suoraa. Kysytään laitetta B, ei laitetta A.",
+  "energia-a-jaettu": "Jaoit ajan teholla. Energia on teho kertaa aika: $E=Pt$.",
+  "energia-b-jaettu": "Jaoit ajan teholla. Energia on teho kertaa aika: $E=Pt$.",
+  "aika-a-kerrottu": "Kerroit energian teholla. Aika on energia jaettuna teholla: $t=E/P$.",
+  "aika-b-kerrottu": "Kerroit energian teholla. Aika on energia jaettuna teholla: $t=E/P$.",
+  "aika-a-toinen-suora": "Käytit laitteen B tehoa. Lue teho suorasta A.",
+  "aika-b-toinen-suora": "Käytit laitteen A tehoa. Lue teho suorasta B."
+ }
+}

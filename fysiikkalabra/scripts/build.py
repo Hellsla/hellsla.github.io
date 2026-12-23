@@ -28,7 +28,7 @@ stay in their lesson folders and keep their <id>-sim.js URLs.
 """
 import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
-import esitykset, rutiini_sivu, koetila, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
+import esitykset, virhe_saannot, rutiini_sivu, koetila, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
 from i18n import t as T
 
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or pathlib.Path(__file__).resolve().parents[1])   # tests build a copy
@@ -47,7 +47,7 @@ if SITE.name == "site.tmp":
 else:
     SITE.mkdir(exist_ok=True)                         # preview/ is shared by agents building at the same time, so it is never wiped
 TPL = ROOT / "templates"
-for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js"): shutil.copy(TPL / f, SITE / f)
+for f in ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "mediafilter.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js", "haku.js"): shutil.copy(TPL / f, SITE / f)
 card_files = concept_cards.publish(SITE)   # site/kortit/<module>.json, read by Käsitetakomo (scripts/concept_cards.py)
 # p5 + KaTeX, no CDN needed. The read-aloud model and onnxruntime-web are not part of the site (teacher 2026-11-04,
 # UI fix 3): they are in the repository Hellsla/ruukkilabra-models, copied into the published site's models/ folder
@@ -675,6 +675,27 @@ def start_tile(href, num, title):
             f'<a class="button" href="{href}" aria-describedby="jatka-title">{esc(T("site.home_start"))}</a></div>')
 
 
+def search_box(lang, autofocus=False):
+    """The site search's field and empty result grid (work queue 86.2, templates/haku.js); hidden until the script runs."""
+    t = {k: T("haku." + k) for k in ("none", "one", "other", "fail")}
+    t["index"] = f"{haku.DIR}/{lang}.json"
+    t["types"] = {"m": T("haku.modules"), "l": T("haku.chapters"), "k": T("haku.concepts"), "f": T("kaavat.title"), "s": T("simulaatiot.title"), "p": T("haku.pages")}
+    n = "haku-q"
+    return (f'<div class="haku" data-haku="{esc(json.dumps(t, ensure_ascii=False))}"{" data-focus" if autofocus else ""} hidden>'
+            f'<label class="visually-hidden" for="{n}">{esc(T("haku.title"))}</label>'
+            f'<input id="{n}" type="search" role="combobox" aria-haspopup="grid" aria-expanded="false" aria-controls="haku-r" aria-autocomplete="list" '
+            f'autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="{esc(T("haku.placeholder"))}">'
+            f'<p class="visually-hidden" role="status"></p>'
+            f'<div id="haku-r" class="haku-results" role="grid" aria-label="{esc(T("haku.results"))}" hidden></div></div>')
+
+
+def shortcuts(out):
+    """Pikalinkit (work queue 86.3): the four resource pages the language really has, in the brief's order."""
+    links = [(SIM_PAGE, T("simulaatiot.title")), (FORMULA_PAGE, T("haku.formulas")), (concept_cards.APP, T("haku.cards")), ("FY9.html", T("haku.yo"))]
+    items = "".join(f'<li><a href="{h}">{esc(n)}</a></li>' for h, n in links if h and (out / h).is_file())
+    return f'<nav aria-label="{esc(T("haku.shortcuts"))}"><ul class="shortcuts">{items}</ul></nav>' if items else ""
+
+
 ABOUT = "tietoa.html"
 TEACHER_PAGE = "tyokalut.html"   # Työkalut (teacher 2026-11-08): the newest local grading page and the classroom screen, in every language
 TOOLS = ROOT / "tyokalut"        # the classroom screen and its libraries (luokkanaytto.html, lib/), copied to site/tyokalut/
@@ -932,7 +953,8 @@ def exercise_html(e, solution_html, read=None, core=False, num=None, level=None)
         unit = esc(e.get("unit", ""))
         st = answers_shown.step(ans.strip("$"), e["answer"]) if ans.startswith("$") else None   # one unit in the shown answer's last digit; the check allows half of it
         check = (f'<form class="check" data-answer="{e["answer"]}" data-tol="{e.get("tolerance", 0.02)}" data-unit="{unit}"' + (f' data-step="{st:g}"' if st else "") + (' data-exact="1"' if e.get("exact") else "") + subpart.attrs(e["text"])
-                 + (f" data-mistakes='{esc(json.dumps(e['mistakes'], ensure_ascii=False))}'" if e.get("mistakes") else "") + ' novalidate>'
+                 + (f" data-mistakes='{esc(json.dumps(e['mistakes'], ensure_ascii=False))}'" if e.get("mistakes") else "")
+                 + (f" data-wrong='{esc(wrong)}'" if (wrong := virhe_saannot.page_data(e["id"], e.get("unit", ""))) else "") + ' novalidate>'
                  f'<input type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-label="{esc(inquiry.answer_label(e.get("unit", "")))}" aria-describedby="{esc(e["id"])}-q" placeholder="?">'
                  + (f'<span class="unit">{unit}</span>' if unit else "")
                  + f'<button type="submit">{T("lesson.check")}</button><output aria-live="polite"></output></form>')
@@ -1357,7 +1379,7 @@ def build_pankki(lang, out, unit_pub):
         name = f"{uid}-pankki.html"; code = d["course"]
         body = (f'<header class="practice-head"><span class="eyebrow ch-no">{esc(code)} · {T("site.chapter_n", n=units.number(uid))}</span><h1>{esc(d["title"])}</h1>'
                 f'<p class="kt-abitti"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
-                f'<section class="stage bank-stage" id="pankki">{"".join(cards)}</section>')
+                f'<section class="stage bank-stage" id="pankki"><div class="visually-hidden"><h2>{T("lesson.exercises")}</h2></div>{"".join(cards)}</section>')
         html = (texts(tpl).replace("{{title}}", esc(f'{d["title"]} · {T("coach.heat_h")}')).replace("{{course}}", code).replace("{{notice}}", "")
                 .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
                 .replace("{{toc}}", "").replace("{{main}}", f'<article id="teoria" class="inquiry practice bank-page" data-course="{code.lower()}">{body}</article>')
@@ -1821,14 +1843,13 @@ def build_language(lang):
     home = (local_notes +
         f'<section class="home-intro" aria-labelledby="h-intro"><h1 id="h-intro">{T("site.home_h1")}</h1>'
         f'<p class="lead">{T("site.home_sub")}</p></section>'
+        + "<!--haku-->" +
         f'<section class="catalogue" id="moduulit" aria-labelledby="h-modules"><h2 id="h-modules" class="visually-hidden">{T("site.modules")}</h2>'
         f'{big_tile}<ul class="tiles">{catalogue}</ul>'
         # the school's own courses under the school's logo (teacher 2026-11-04: its emblem and name; B 287 K5: the logo is the heading, no new text)
         + (f'<h3 class="mod-school"><img src="brand/kiviruukin-lukio-rivi-musta.svg" alt="{esc(school)}" width="293" height="32"></h3>'
            f'<ul class="tiles local-tiles">{local_rows}</ul>' if local_rows else "")
         + '</section><script src="jatka.js"></script>')
-    (out / "index.html").write_text(front_chrome(page(T("site.home_title"), home, "", "index.html", T("site.home_description"), main_class="home",
-                                         full_title=f'{T("site.name")} — {T("site.subtitle")}')))
     # Kaavahakemisto (work queue 17f PR 1, scripts/kaavahakemisto.py): the MAFY-named formulas of docs/*/kaavanimet.tsv, linked to
     # the chapters and units this language publishes; linked from Käsitteet and Näin opiskelet (K9), not from the menu
     kaava_pub = {}
@@ -1858,6 +1879,20 @@ def build_language(lang):
         names = {c: course_text(c, curriculum[c])["title"] for c in concept_cards.modules(concept_cards.data_lang(lang))}
         (out / concept_cards.APP).write_text(page(T("cards.app_title"), concept_cards.app_page_body(T, lang, names, {k: v for c in names for k, v in chapter_titles(c).items()}, FORMULA_PAGE, SIM_PAGE),
                                              f'<a href="index.html">{T("site.name")}</a> › {T("cards.app_title")}', concept_cards.APP, T("cards.app_description"), main_class="reading kc-app-page"))
+    home = home.replace("<!--haku-->", f'<div class="home-search">{search_box(lang)}{shortcuts(out)}</div>')
+    (out / "index.html").write_text(front_chrome(page(T("site.home_title"), home, "", "index.html", T("site.home_description"), main_class="home",
+                                         full_title=f'{T("site.name")} — {T("site.subtitle")}')))
+    (out / "haku.html").write_text(page(T("haku.title"), f'<h1>{esc(T("haku.title"))}</h1>{search_box(lang, autofocus=True)}{shortcuts(out)}',
+                                        f'<a href="index.html">{T("site.name")}</a> › {esc(T("haku.title"))}', "haku.html", T("haku.placeholder"), main_class="reading haku-page"))
+    expected.append((out.relative_to(SITE) / "haku.html").as_posix())
+    # Hakuindeksi (work queue 86.1, scripts/haku.py): haku/<lang>.json, generated from the pages and sources above; haku.html and the front page read it (templates/haku.js)
+    hk_units = [(u, v[0], v[1]) for u, v in kaava_pub.items() if u in unit_pub]
+    hk_pages = [(title, f) for title, f in ((T("simulaatiot.title"), SIM_PAGE), (T("kaavat.title"), FORMULA_PAGE), (T("cards.app_title"), concept_cards.APP),
+                                            (T("mixer.title"), mixer.PAGE), (T("coach.title"), valmentaja.PAGE)) if f and (out / f).is_file()]
+    expected.append((out.relative_to(SITE) / haku.write(
+        lang, out, modules=modules, built=built_ids, kaava_mods=kaava_mods, sim_mods=sim_mods, local={c: v["title"] for c, v in local.items()}, units=hk_units, pages=hk_pages,
+        labels={**dict(inquiry.stages()), "exercises": inquiry.exercises_title()},
+        type_words={"s": T("simulaatiot.title"), "f": T("kaavat.title"), "k": T("cards.app_title")})).as_posix())
     # Lukuvinkit (teacher 2026-11-03, scripts/reading_tips.py): a reading list of physics books, linked from every header (not the footer, teacher 2026-11-04)
     rt = reading_tips.load(lang) if reading_tips.SOURCE.is_file() else None
     if rt: (out / reading_tips.PAGE).write_text(page(rt["title"], reading_tips.body(T, lang), f'<a href="index.html">{T("site.name")}</a> › {esc(rt["title"])}',
@@ -2002,7 +2037,7 @@ link_languages()
 i18n.set_lang(i18n.SOURCE)
 # Cache busting (teacher 2026-11-03: a page fetched just after a deploy showed new HTML with yesterday's cached site.css):
 # every link to a shared stylesheet or script carries ?v=<first 8 hex of its SHA-256>, so a changed file is a new URL.
-SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js")
+SHARED = ("site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js", "haku.js")
 _ver = {f: hashlib.sha256((SITE / f).read_bytes()).hexdigest()[:8] for f in SHARED if (SITE / f).is_file()}
 # Service worker (work queue 17a PR 1): site/sw.js at the root covers the language folders too. Its text carries the hash of the shared
 # files, so a new release is a new worker. FL_SW_KILL=1 publishes the self-removing worker instead (docs/audits/2026-11-15-kehitys-ilman-kirjautumista.md).
@@ -2049,7 +2084,7 @@ for _page in SITE.rglob("*.html"):
         sys.exit(f"{_page.relative_to(SITE)}: English-only unit content has soft hyphens (Finnish hyphenation of English words, scripts/tablefit.py finnish_page)")
     if _new != _old: _page.write_text(_new)
 if SITE.name == "site.tmp":                      # check the render, then swap it in; the old site comes back if the swap fails
-    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets
+    expected += ["site.css", "lesson.js", "sim-embed.js", "inquiry.js", "selfassess.js", "investigation.js", "invfilter.js", "padstore.js", "palautus.js", "readaloud.js", "kortit.js", "tehty.js", "omaarvio.js", "valmentaja.js", "koetila.js", "rutiini.js", "jatka.js", "jakso-vaiheet.js", "projektit.js", "ahjo.js", "lumatutor.js", "offline.js", "kaikki.js", "siirto.js", "edistyminen.js", "virhe.js", "haku.js", "sw.js"] + [("" if l == i18n.SOURCE else l + "/") + f for l in LANGS for f in ("manifest.webmanifest", "needs.json")] + card_files + assets
     broken = [n for n in expected if not (SITE / n).is_file() or (SITE / n).stat().st_size == 0]
     if broken or not (SITE / "vendor").is_dir(): sys.exit(f"build check failed, site/ left unchanged: missing or empty {broken or ['vendor/']}")
     old = ROOT / "site.old"
