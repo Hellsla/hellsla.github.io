@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9ecde54ba858fb32
+CONTENT-HASH: 6734a7fdd7292a97
 
 ## Blocking
 
 ## Polish
-- lesson.md:226 (summary) — T = (Q − Q)/(c(m + m)) still lacks the '0 °C +' of the theory formula — add it. The numbers are right.
-- inquiry.json (sim box calc) — 'Muuten jäätä jää, lämpötila on 0 °C.' on menettänyt ja-sanan — 'jäätä jää ja lämpötila on'.
 
 ## Checked
-- The condition Q_water ≥ c_ice·m_ice·ΔT_ice for m_s is right and now the same in the summary, the calc text, the theory paragraph before the formula and sim.js (case 2).
-- Below the condition the formula gives a negative mass (0.2 kg at 5 °C, 0.3 kg ice at −10 °C: 4190 J < 6300 J, −6.3 g): some water freezes, as the text says.
-- Exception recomputed: 0.1 kg at 10 °C with 0.5 kg ice at −40 °C: all the water freezes and T < 0 °C; it does not contradict the new sentence.
-- Equality gives zero melted mass and T = 0 °C: '≥' is right.
-- Delta review; hash the same at the start and the end.
+- Full review, recomputed with my own enthalpy balance: limit temperature 26,57 °C; ice left 5,9 and 18,5 g, difference 12,6 g; siirto 39,9 g (43,9, 438); check-2 40,06 °C (56, 35); exit 66,8 kJ and 12,5 g.
+- Worked example 6,05 °C, and about 19 °C without the melting, as its Järkevyys says.
+- The comparison Q_v ≥ Q_j and the limit case (exactly 0 °C) are the same in the theory, the summary, the feedback and sim.js; the summary formula now has the '0 °C +'.
+- Simulation in a browser: 0,30 kg at 20 °C with 0,10 kg of ice leaves 24,7 g at 0 °C, equal to the balance. Experiment 1 varies only the water's temperature, experiment 2 only the ice's.
+- The 'Sekoita' button works with Enter and Space.
+- Figures viewed: 25,1 and 35,5 kJ bars, 0,025 kg of ice left, corner at 26,6 °C and 40 °C at 80 °C all right.
+- test_sims passes.
+- Hash the same at the start and the end.

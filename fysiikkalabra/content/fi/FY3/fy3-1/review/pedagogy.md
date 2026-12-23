@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: db7d784a8208138f
+CONTENT-HASH: e6b4f91d6a0485d5
 
 ## Blocking
-
-## Polish
 None.
 
+## Polish
+- content/fi/FY3/fy3-1/inquiry.json:80 — the Ennusta stage shows "Ennuste 2" first and folds the optional "Ennuste 1" below it, while Koe 1 then asks to test prediction 1 — make the core prediction the first in number (swap the titles and the two "Testaa ennuste …" references), or make both predictions core.
+
 ## Checked
-- Delta: model text now says the force meter does not measure mass; matches the G/m observation.
-- Significant-figures reason in the graph solution is followable.
-- Experiment 2 `core: true`: the evidence for prediction 2 is in the core path, on a phone too; summary after exp-1/exp-2 stays consistent.
-- Mass criterion no longer uses ”ainemäärä”; wording is observable and clear.
+- Opening question (spring, place) is committed on before the investigation; theory and the Moon explanation answer it.
+- Experiments isolate mass and place in turn; the G/m conclusion follows both.
+- Calibration table with an unknown load gives a data task with misconception-based distractors.
+- Simulation moved at 10, 30, 100 kg: spring stretch, pointer and arrow change visibly; bar labels and axis follow mass.
+- Theory figures sit with their text and are legible at 390 px; worked example staged, seven steps.
+- Force figure and weight graph disclose nothing the student is later asked to derive.
+- Exit ticket tests proportionality and mass versus weight.
+- The prior-knowledge line without the parentheses reads well.

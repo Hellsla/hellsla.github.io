@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9ecde54ba858fb32
+CONTENT-HASH: 6734a7fdd7292a97
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi/FY3/fy3-14/review/shots/fy3-14-exp-koe-1-390-1.png — the readout "Lopputila: T = 0,0 °C, jäätä jäljellä 24,7 g" and the energy bars answer prediction 1 before Sekoita is pressed — show the final state only after mixing.
 
 ## Checked
-- Delta: the melted-ice mass formula in the summary and in the simulation calc text now states its condition (Q_w at least the ice warming heat), otherwise some water freezes.
-- Condition agrees with the four cases taught in the lesson; the all-water-freezes exception is kept.
-- No new disclosure before prediction or experiments; captures not opened (text-only change, layout checks ok).
+- Drink question comes first; prediction 1 is committed before the investigation and Koe 1 varies only water temperature.
+- Johtopäätös asks for the threshold and its energy argument.
+- Before-after, energy-bar and threshold graph figures are legible at 390 px and sit with their text; colour carries labels.
+- Simulation shows melting, remaining ice and Q bars clearly at 390 and 1280 px.
+- Four end states are listed before calculating; worked example is staged with a sense check.
+- Core checks test concepts with misconception distractors; exercise levels 7, 7, 5.

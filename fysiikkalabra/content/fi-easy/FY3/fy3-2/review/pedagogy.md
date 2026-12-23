@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3c9ec2c226ba01f6
+CONTENT-HASH: acc92e335497580a
 
 ## Blocking
 None.
@@ -8,9 +8,10 @@ None.
 None.
 
 ## Checked
-- Opening question asks why the shoulders tire and whether carrying is work, without giving the answer; theory answers both.
-- pred-1 is no longer optional: all three predictions are in the main path (first open, two in the "more predictions" box, the standard Ennusta layout).
-- pred-1 is refutable by core exp-1; exp-2, now core, isolates time for pred-2; the conclusion explain follows both.
-- pred-3 states that the simulation cannot test it and points to theory.
-- check-2 and check-3 are optional; two core checks remain, check-1 covering graph area.
-- Workload fits one lesson.
+- Predictions commit first; exp-1 varies only distance, exp-2 only time, so both can refute their prediction.
+- Prediction 3 says openly that the simulation cannot test it and points to the theory.
+- Simulation values are stated to be computed from the model; Joule data labelled as example data.
+- Simulation and controls usable at 390 px; long text behind the named boxes.
+- Figures follow their paragraphs and are legible at 390 px.
+- Worked example (area of triangle) staged with a sanity check against the common doubled answer.
+- Exercise levels rise from one-step work to graph and measurement data.

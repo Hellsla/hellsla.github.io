@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: dd848c8ba6327930
+CONTENT-HASH: ad4d2c0641b050a1
 
 ## Blocking
 None.
@@ -8,9 +8,10 @@ None.
 None.
 
 ## Checked
-- Opening question asks why the shoulders tire and whether carrying is work, without giving the answer; theory answers both.
-- pred-1 is no longer optional: all three predictions are in the main path (first open, two in the "more predictions" box, the standard Ennusta layout).
-- pred-1 is refutable by core exp-1; exp-2, now core, isolates time for pred-2; the conclusion explain follows both.
-- pred-3 states that the simulation cannot test it and points to theory.
-- check-2 and check-3 are optional; two core checks remain, check-1 covering graph area.
-- Workload fits one lesson.
+- The opening question (backpack) is raised without its answer; pred-3 takes a position on it and theory with the carry-lift figure answers it.
+- pred-1 and pred-2 are each testable by an experiment that changes one variable; pred-3 says openly that the simulation cannot test it.
+- Joule table gives a data-reading task with misconception-based distractors and is labelled example data.
+- Simulation (390 px captures, animation frames): box, force arrow and (s,F) area fill together; W and P readable; experiments record distance and time rows.
+- Figures sit with their text and are legible at 390 px; work carries colour plus labels.
+- Worked example is staged and handles the varying force, with the 8,0 J error explained.
+- Core checks test graph area and the carrying case; exit ticket tests graph area.

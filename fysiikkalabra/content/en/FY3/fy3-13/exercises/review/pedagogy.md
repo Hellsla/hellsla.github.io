@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0bb3b01ca20f6cc5
+CONTENT-HASH: cec2603fb3cc4f3e
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/en/FY3/fy3-13/exercises/solutions.md (fy3-13-L3-03): an 11 °C thermometer zero error is implausibly large; say a school thermometer this far off would be faulty, or name an air leak first.
+- content/en/FY3/fy3-13/exercises/solutions.md:210 — comparing two increases involves four readings (uncertainty up to 2.0 kPa, not 1.0), and the sentence has two colons — "The first and last increases differ by 2.6 kPa, more than the 2.0 kPa that the reading uncertainties could cause. So this is not scatter: the points do not lie on a line."
 
 ## Checked
-- Delta: the unit of L3-03 is now "times", matching the question and the Answer line.
-- Captures not opened.
+- Delta: the leak argument is now quantitative and its conclusion holds (2.6 kPa exceeds even 2.0 kPa).
+- The freezer extrapolation: "only a fraction of a degree" fits the short extension.
+- The colon fix in the absolute-zero Reasonableness is correct.

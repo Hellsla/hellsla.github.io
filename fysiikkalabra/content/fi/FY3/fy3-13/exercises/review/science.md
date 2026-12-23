@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d2c7feba8c482539
+CONTENT-HASH: 96513eab08924a97
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy3-13-L3-03, Mallivastaus) — a reading of 0 °C in ice water rules out the zero error only; a scale error that shows in boiling water would remain. Optional: name it among the other causes.
 
 ## Checked
-- L2-01 Järkevyys: 80,0/0,310 = 258 → 260 °C per bar and 271 °C for 1,05 bar; θ₀ = −255,97 °C. Now consistent.
-- L3-03: 11,15/6,00 = 1,858; answer unchanged, and the ratio is not said to give the cause.
-- Model answer: a thermometer that reads 11 °C too high shifts the whole line and gives −273 + 11 = −262 °C. Direction and size right; the ice-water test really tells the cases apart.
-- The task asks for one cause and a test, and the solution gives both.
+- Delta review. fy3-13-L2-07 b): the pressure increments 6,6, 5,4 and 4,0 kPa fall by 2,6 kPa in all; with ±1,0 kPa for each difference the first and last intervals (5,6–7,6 and 3,0–5,0 kPa) do not overlap, so calling the decrease real is justified.
+- The claim that the slope's uncertainty moves the result by only fractions of a degree is right: about 1,4–2,8 % of 17,5 °C is 0,25–0,5 °C.
 - Hash the same at the start and the end.

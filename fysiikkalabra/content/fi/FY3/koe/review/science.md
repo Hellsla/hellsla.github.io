@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 2ae8b55f2867f4ca
-
-Delta review of the four changed lines only (rounding in fy3-k4 a and fy3-k6 d), after the version that passed (75ce231c53960aec). The rest of the exam was not reviewed again.
+CONTENT-HASH: 7ceb0da34ff1d769
 
 ## Blocking
-None.
 
 ## Polish
-1. fy3-k6 d: "Annettu" still gives $\Delta t = 7{,}6\,\text{min}$, while "Muunnokset" now uses $7{,}61$. Using $7{,}61\,\text{min}$ in both would show where the third digit comes from (the intersection of the lines: $7{,}612\,\text{min}$). The physics and the result are unaffected.
-2. fy3-k4 a: the rounded terms $20 + 400 + 503$ add up to $923$, not $922$. The result is right, because it comes from unrounded values ($922{,}5\,\text{kJ}$); one decimal in the terms would remove the apparent mismatch.
-
-Not re-examined: the other polish items of the previous report.
+- solutions.md (fy3-k6, Hyväksytään myös): a melting time of 7 min is accepted and gives about 290 kJ/kg, but the answer field's tolerance (6 % of 316) starts at 297 kJ/kg, so the automatic check would reject it; widen the tolerance to 0,09 or accept 7,2–8 min.
+- solutions.md (fy3-k7 d): ΔU stands for the change of the U-value, while the same exam uses ΔU for the change of internal energy; write the difference out.
 
 ## Checked
-- The diff against the reviewed version has exactly four changed lines: solutions.md k4 a (answer) and k6 d (conversion), and the matching rubric details in tasks.json. answers.py and figures.py are unchanged.
-- fy3-k4 a, recomputed from the task data: 20.06 + 399.6 + 502.8 = 922.46 kJ, so 922 kJ. Three significant figures now agree with the answer and with the mass 1.20 kg. The answer field (922 kJ, 2 %) still accepts 920 kJ. Parts b and c already use 922 kJ: 47.7 %, range 45.6–50.1 %.
-- fy3-k6 d, recomputed: slope 7.925 °C/min, lines meet at 7.612 min = 456.7 s; 7.61 · 60 = 456.6, so 457 s is right (7.6 · 60 gave 456 s). P = 276.7 W, Q = 126.4 kJ, s = 316 kJ/kg, reported as 320 kJ/kg with two figures. The reading 7.6 min gives the same 316 kJ/kg, so a student loses nothing.
-- The graph reading in k6 b and the figure keep 7.6 min, which suits the reading precision. The rubric, solution and answer fields agree.
-- Numbers and units are the same in fi, en and fi-easy.
-- `practice.py check FY3/koe`: OK (7 tasks, 120 points). The hash was the same at the start and the end.
+- All seven tasks, solutions, rubrics and answers.py read; every number recomputed in one script with my own formulas, and all agree.
+- k1: each item has exactly one correct option (4,05 N, 160 J, 10 m, 7 %, 6,8 times longer boiling); the distractors are wrong for the reasons given.
+- k2: least-squares line gives −273,4 °C, the read points −273 °C, with the 2,0 mm offset −282 °C.
+- k3: 130,4 kPa, 0,0535 mol, 5,12 cm, 26,7 J, 66 J; the given 93 J agrees with a diatomic ideal gas.
+- k4: 20,06 + 399,6 + 502,8 = 922 kJ, 47,7 %, range 45,6–50,1 %, snow 252 kJ; the terms now add up.
+- k5: 15,1 cm; ρgh = 325,2 kPa for 35,0 m, so p = 324,8 ≈ 325 kPa; limit 51,8 m, rounded down for safety. Three figures now follow from the given data.
+- k6: lines meet at 7,61 min, 277 W, 456 s, 316 kJ/kg, −5 %; every error source named does lower the result.
+- k7: 2420 W, 20,3 and 6,78 MWh, 748 kWh, 112 €, 80 years, 284 and 296 kg of CO₂.
+- Points: 20 + 4 · 15 + 2 · 20 = 120, and 70 for the chosen set; rubrics ask only what the tasks ask; scope is FY3; invented data are labelled as such.
+- practice.py check passes; hash the same at the start and the end.

@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 07a093f695fa2c21
-
-Delta review of the four changed lines only (rounding in fy3-k4 a and fy3-k6 d), after the version that passed (55b5a0bfd2d16188). The rest of the exam was not reviewed again.
+CONTENT-HASH: cf54e55f14f9f3cd
 
 ## Blocking
 None.
 
 ## Polish
-1. fy3-k6 d: "Given" still gives $\Delta t = 7.6\,\text{min}$, while "Conversions" now uses $7.61$. Using $7.61\,\text{min}$ in both would show where the third digit comes from (the intersection of the lines: $7.612\,\text{min}$). The physics and the result are unaffected.
-2. fy3-k4 a: the rounded terms $20 + 400 + 503$ add up to $923$, not $922$. The result is right, because it comes from unrounded values ($922.5\,\text{kJ}$); one decimal in the terms would remove the apparent mismatch.
-
-Not re-examined: the other polish items of the previous report. Its fy3-k4 a remark about "920 kJ" and three significant figures is resolved.
+1. solutions.md:253 (k4 d): general cooling of the body is hypothermia; frostbite is local. "Exposes it to hypothermia and frostbite" would be more exact.
 
 ## Checked
-- The diff against the reviewed version has exactly four changed lines: solutions.md k4 a (answer) and k6 d (conversion), and the matching rubric details in tasks.json. answers.py and figures.py are unchanged.
-- fy3-k4 a, recomputed from the task data: 20.06 + 399.6 + 502.8 = 922.46 kJ, so 922 kJ. Three significant figures now agree with the answer and with the mass 1.20 kg. The answer field (922 kJ, 2 %) still accepts 920 kJ. Parts b and c already use 922 kJ: 47.7 %, range 45.6–50.1 %.
-- fy3-k6 d, recomputed: slope 7.925 °C/min, lines meet at 7.612 min = 456.7 s; 7.61 · 60 = 456.6, so 457 s is right (7.6 · 60 gave 456 s). P = 276.7 W, Q = 126.4 kJ, s = 316 kJ/kg, reported as 320 kJ/kg with two figures. The reading 7.6 min gives the same 316 kJ/kg, so a student loses nothing.
-- The graph reading in k6 b and the figure keep 7.6 min, which suits the reading precision. The rubric, solution and answer fields agree.
-- Numbers and units are the same in fi, en and fi-easy.
-- `practice.py check FY3/koe`: OK (7 tasks, 120 points). The hash was the same at the start and the end.
+- k1: all ten keys right; one correct option each; both figures are to scale by their source (area 160 J; plateau times 3.3 and 22.6 min).
+- k2: fit 0.2124 mm/°C, zero at −273.4 °C; read points −272.9 °C; shifted ruler −282.4 °C, a systematic error.
+- k3: 130.4 kPa, 0.0535 mol, 5.12 cm, 26.7 J, 66.3 J; the given 93 J agrees with a diatomic gas (93.4 J).
+- k4: 922.5 kJ; 47.7 %, range 45.6 to 50.1 %; 252 kJ.
+- k5: 15.1 cm; ρgh = 325.2 kPa and p = 324.8 kPa, so 325 kPa at 35.0 m in the task, solution, rubric and answer field; greatest height 51.8 m, stated safely as at most 51 m. The bend text and rubric agree on the mechanism.
+- k6: lines meet at 7.6 min; 277 W; 316 kJ/kg, 5 % low; every listed error acts downwards, as claimed.
+- k7: 2420 W; 20.3 and 6.78 MWh; 748 kWh, 112 €, 80 years; 284 and 296 kg.
+- Rubric points add up (120 offered, maximum 70); invented data are declared; no FY4 physics.
+- Rounded answers (−270 °C, 27 J, 15 cm, 51 m, 280 W, 320 kJ/kg) fall within the answer tolerances.

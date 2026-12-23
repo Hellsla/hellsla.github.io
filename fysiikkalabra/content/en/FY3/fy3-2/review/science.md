@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 46572fe5c85e8d88
+CONTENT-HASH: 3814541b4a010ebd
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:210 — johtopaatos asks only whether the results supported "prediction 2"; pred-1 is now core and its test, exp-1, is in the same table work — ask about predictions 1 and 2.
-- inquiry.json:265 — reflect restates the opening question as "why is carrying not work", but the opening now asks whether it is work — align the wording; the physics is right.
+1. inquiry.json, conclusion prompt: it asks only about prediction 2, although prediction 1 is tested too.
+2. inquiry.json, prediction 1 feedback: doubling both force and distance is only one way to get four times the work.
 
 ## Checked
-- Opening question: asks without giving the answer and presupposes nothing false; Key idea answers both parts (muscles use energy; supporting force perpendicular to the displacement, W = 0), as do pred-3, check-c2 and the summary.
-- pred-1 (now core): 60 N · 10 m = 600 J, 60 N · 20 m = 1200 J; one correct option (as in every choice item); its reveal waits for exp-1, which is not optional.
-- exp-1 locks F and t and varies s; exp-2 (core) locks F and s and varies t. By the sim code W = 600 J at every t, P = 120 W at 5 s and 30 W at 20 s, as pred-2 and the model answer say.
-- Recomputed: weight 98.1 N; spring 4.0 J; check-1 ratio 3; check-c2 98.1, 589 and 490.5 J; check-2 180 J (mistakes 240, 120; mean 22.5 N); scooter 240 W; exit ticket 20 J; pause box 30 W.
-- Joule table: losses 0.8–1.0 %, labelled as invented values; Joule 1850 value 4.16 J/(g·°C) confirmed.
-- W = Fs, P = Fv and W = mgh carry their conditions; heat and internal energy follow the guardrails; scope is FY3.
-- Figures (Finnish captures viewed, texts and labels read in this version): F = G equal arrows, h measured bottom to bottom, spring graph to scale, motion arrows not drawn as forces.
-- Simulation: implements the constant-force model, its limits are stated, speed changes only the pace.
-- Hash the same at the start and the end.
+- Work and power recomputed: 4.0 J; 600 and 1200 J; 120, 30 and 240 W; ratio 3; 98, 590 and 490 J; 180 J (mistakes 240 and 120); exit ticket 20 J.
+- W = Fs is stated for a constant force in the direction of motion; the area rule is consistent with it.
+- Joule's experiment table: losses about 1 %, in the right direction.
+- Scope: no kinetic or potential energy and no cos α.
+- Experiments isolate the varied parameter.
+- Simulation run: at F = 60 N, s = 10 m, t = 5 s it gives W = 600 J and P = 120 W; the button starts the run from the keyboard; work done rises linearly with distance; no page errors.
+- Limits: the preview page used was the Finnish one (same sim.js; the English build had not finished); captures were not viewed, figures were judged from their source and coordinates.

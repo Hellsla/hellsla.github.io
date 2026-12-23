@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 07a093f695fa2c21
+CONTENT-HASH: cf54e55f14f9f3cd
 
 ## Blocking
 None.
 
 ## Polish
-- fy3-k3 text: "a lightly moving piston" reads oddly; "a freely moving, light piston" or "a frictionless piston" is clearer (friction is negligible is stated anyway).
-- fy3-k5a: "when water at $115$ degrees starts to flow" would read better as "$115\,{}^\circ\text{C}$ water".
-- fy3-k1 (a): "A measuring device" could be "An instrument" (minor).
-- Answer names "pumppu" and "oljy" (k7e) stay Finnish; they are internal keys identical to the Finnish original, so harmless. The solution headings "Yleisiä virheitä" and "Hyväksytään myös" are also kept on purpose because practice.py requires them.
-- k4 a solution: the displayed rounded terms 20 + 400 + 503 sum to 923 kJ, while the answer is 922 kJ (unrounded sum). Show one more digit or say that unrounded values are summed.
-- k6 d solution: Given says 7.6 min, Conversions uses 7.61 min. State 7.61 min in Given too, or say it is the unrounded value.
+- content/en/FY3/koe/solutions.md:107 — "They are points of the line, not measurement points", but (80 °C; 75.0 mm) is also a measurement — "They are read from the fitted line; (80 °C; 75.0 mm) happens to coincide with a measurement point."
+- content/en/FY3/koe/tasks.json:333 — "a lightly moving piston" — "a light, freely moving piston".
+- content/en/FY3/koe/tasks.json:629 — "water at $115$ degrees" — "water at $115\,{}^\circ\text{C}$".
+- content/en/FY3/koe/tasks.json:41 — "A measuring device" — "An instrument".
 
 ## Checked
-- Delta review of the changed lines only, since the version passed at 55b5a0bfd2d16188; the rest of the exam was not re-read and rests on that pass.
-- k4 a: the answer and the units_precision detail now say 922 kJ instead of about 920 kJ. This matches the Substitution line, the stated three significant figures, the answer value 922 in tasks.json and the use of 922 kJ in the following parts.
-- k6 d: Conversions and the calculation detail now use 7.61 min, which gives the stated 457 s (7.6 min would give 456 s). The result 316 kJ/kg and the answer of about 320 kJ/kg are unaffected; a student who reads 7.6 min from the graph reaches the same rounded answer.
-- Solutions and rubric details agree with each other. No answer is newly disclosed.
-- practice.py check FY3/koe is OK. Hash 07a093f695fa2c21 matches the packet.
+- Whole exam read: tasks, rubrics, solutions, common mistakes.
+- Structure, points and about 120 min workload fit FY3; Part 3 tasks differ in kind (experiment and data; house energy and climate judgement).
+- MC distractors are real student errors; justifications repair them.
+- Parts 2 and 3 need interpreting data and choosing models, with rising demand and evaluation at the end.
+- Rubric points sum per part and award reasoning, method, result and interpretation; no irrelevant points seen.
+- Model solutions can be followed step by step; common mistakes are realistic and headings are translated on the page.
+- Scope stays within FY3 (no Newton's laws, E_k or cos).

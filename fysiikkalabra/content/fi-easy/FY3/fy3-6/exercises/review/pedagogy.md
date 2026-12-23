@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 4e24d7fa02c2763f
-
+CONTENT-HASH: 071bec06fdaa1bd5
 ## Blocking
-None.
-
+(none)
 ## Polish
-- content/fi-easy/FY3/fy3-6/exercises/exercises.json:277 — (fy3-6-L2-08, pre-existing) 243 kJ has three figures although m = 3,0 kg has two; a student may read it as the error — write ”noin 0,24 MJ (240 kJ)”.
-
+(none)
 ## Checked
-- Delta: only the row markup of the reason (Q = cmΔT) in fy3-6-L3-03 changed to &{}; symbols, values, derivation and answer unchanged and followable.
-- Captures predate the edit and were not opened; the rendering of the new row was not checked visually.
+- Delta, solutions.md: the cooling-data conclusion now attributes the small spread of k to measurement uncertainty; this is correct and clear, and consistent with the stated spread (under 3 % of the mean).
+- The exercises.json change is marked as teacher-approved text; the packet shows no number or unit change in it.
+- Hash taken before writing; the packet hash matches.

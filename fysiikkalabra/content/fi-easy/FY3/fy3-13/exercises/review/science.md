@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5665413fbcf4b9b9
+CONTENT-HASH: b129b4e6baa23d0a
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md (fy3-13-L3-03), Mallivastaus: "Jos se näyttää $0\,{}^\circ\text{C}$, syy on muualla" rules out only the zero error. A scale error could still show in boiling water. Write "Jos se näyttää jäävedessä $0\,{}^\circ\text{C}$ ja kiehuvassa vedessä $100\,{}^\circ\text{C}$, syy on muualla".
+None.
 
 ## Checked
-- L2-01: 80/0,310 = 258 °C per bar and 1,05 bar gives 271 °C, so the corrected sense check is right; θ0 = −256 °C.
-- L3-03: 11,15/6,00 = 1,858. A thermometer reading 11 °C too high at every temperature shifts the zero to −273 + 11 = −262 °C, and ice water would read 11 °C: the test fits the hypothesis. The ratio is no longer said to reveal the cause. The solution answers all three questions of the task. Hash the same at the start and the end.
+- Delta only: two sentences, in L2-07 and L3-05.
+- L2-07: the increases are 6.6, 5.4 and 4.0 kPa, so growth falls by 2.6 kPa. Each difference has at most 1.0 kPa of uncertainty; even both together (2.0 kPa) are smaller, so the conclusion holds.
+- L2-07 answer recomputed: −370 °C.
+- L3-05: −17.5 °C recomputed. A 1.0 kPa error in the 36.6 kPa rise changes the slope by 2.7 %, which over 17.5 °C is about 0.5 °C. "Vain asteen osia" is right; the old "muutama aste" was not.
+- The hash was the same at the start and the end.

@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ddbb49a49b8af9ad
+CONTENT-HASH: 248b885cecfb55d6
 
 ## Blocking
-
-## Polish
 None.
 
+## Polish
+- content/en/FY3/fy3-1/inquiry.json (exp-1 intro, "Also watch how the extension of the spring changes") — on the 0–2500 N scale 10–30 kg moves the spring and weight arrow only a few pixels — "Record the weight for at least two masses, for example 10 kg, 50 kg and 100 kg."
+
 ## Checked
-- Delta: model text now says the force meter does not measure mass; matches the G/m observation.
-- Significant-figures reason in the graph solution is followable.
-- Experiment 2 `core: true`: the evidence for prediction 2 is in the core path, on a phone too; summary after exp-1/exp-2 stays consistent.
+- Path: force, force meter, G = mg; the opening question is answered; slot goals only.
+- Both predictions precede the simulation and are refutable by experiments 1 and 2.
+- Prior-knowledge line (the one change since the last packet) reads well.
+- Sim at 390 and 1280 px: controls and readout clear, no overflow, no page errors; the removed mass note no longer pre-answers.
+- Figures legible at 390 px; worked example staged; exit ticket tests proportionality and mass/weight.
+- Captures taken by me from preview/en (review/shots not generated).

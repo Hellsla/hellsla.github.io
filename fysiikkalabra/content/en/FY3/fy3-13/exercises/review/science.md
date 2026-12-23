@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0bb3b01ca20f6cc5
+CONTENT-HASH: cec2603fb3cc4f3e
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md (fy3-13-L3-03, Model answer) — the example "an air leak" has no direction: gas leaking out while the flask is heated moves θ₀ below −273 °C, away from −262 °C. Fix: keep "an error of the pressure gauge" alone, or say when the leak happens.
+None.
 
 ## Checked
-- L3-03: n = 11.15/6.00 = 1.858, so 1.86; the unit "times" agrees with the answer line "1.86 times".
-- Ran flJudge with the new unit: 1.86, "1.86 times" and "1,86 kertaa" are accepted; 2 and the inverse 0.54 are rejected.
-- The task asks for a count, so a dimensionless unit is right; answer, tolerance and answers.py are unchanged.
-- The hash was the same at the start and the end.
+- L2-07: increases 6.6, 5.4 and 4.0 kPa; total fall 2.6 kPa, which exceeds the uncertainty even in the worst case for the difference of two increases (2.0 kPa); θ₀ = −370 °C.
+- L3-05: slope 0.366 kPa/°C, −17.5 °C, uncertainty 2.7 °C. The scatter of the calibration points is about 0.1 to 0.2 kPa, so the slope's effect over 17.5 °C is indeed a fraction of a degree.
+- Every stored numeric answer was compared with the answers.py output: all are within tolerance; every choice item has exactly one correct option.

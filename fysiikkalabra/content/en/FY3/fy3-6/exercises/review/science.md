@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5002d11bc77bff9d
+CONTENT-HASH: 9b0bfa55087c27b4
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- L3-03: only the row marker of the note (Q = c m ΔT) changed (`& ` to `&{}`); the note, the equations and their order are the same. The note justifies the row above it.
-- L3-03 recomputed from the task: 5237.5 kg and 3.27 m³, answer 3.3 m³.
-- Delta review; hash the same at the start and the end.
+- L3-05 recomputed for all six intervals: k = 0.599, 0.587, 0.612, 0.582, 0.614 and 0.590 W/K, within about 3 % of their mean.
+- The scatter shows no trend, so attributing it to measurement uncertainty and calling the model supported is sound.
+- The heat capacity of the mug and evaporation are stated as ignored.
+- Every stored numeric answer was compared with the answers.py output: all are within tolerance; every choice item has exactly one correct option.

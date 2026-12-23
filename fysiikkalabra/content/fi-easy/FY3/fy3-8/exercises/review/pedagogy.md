@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 20cdd746575dd971
-SCOPE: delta added-exercise from ccb612016d41f41b base 59cea5741c08
+CONTENT-HASH: 9f598862aff5df6f
 ## Blocking
 (none)
 ## Polish
-- fy3-8-L2-11 — close to L1-09 (steel rail, same α) and L2-03; the novelty is the order-of-magnitude form and the 1 km length. Acceptable.
+- content/fi-easy/FY3/fy3-8/exercises/solutions.md:254 — the sanity check still uses 10,4 m while the calculation now shows 10,42 m — write 10,42 m.
 ## Checked
-- L2-11: authentic (rail expansion), data given, question last; the mental estimate deliberately lands one power low and the solution says so, a good lesson in rounding error.
-- Distractors: ΔT dropped, 4 K, α power 10^-5, plus reasons (ΔT = 313 K, Δl = αΔT); numbers verified (0,012; 0,048; 4,8; 3,8 m).
-- Solution: principle, assumptions with ranges, conversion, symbolic formula, estimate, calculation 0,48 m, sanity check (1 cm per K).
-- Level 2 fits: unit conversion and a judgement on rounding.
-- Judged from the packet (added exercise, its solution, the set list); captures not opened. Hash unchanged at start and end.
+- Delta, steel-tube task c): 10,42 m is a lower limit, rounded up to 10,5 m; the solution says why, and tolerance 0.03 accepts 10,42 m but not 10 m.
+- Rail task: "yhden desimaalin tarkkuudella" matches answer 13,2 mm.
+- Ethanol/sphere solution: "kahden numeron arvoja" is correct for both coefficients.
+- Finnish of the changed lines is correct.
+- Hash unchanged; figure approvals by the teacher not re-judged.
