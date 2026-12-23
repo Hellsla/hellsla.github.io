@@ -1,16 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: 41911b17219536c8
+VERDICT: PASS
+CONTENT-HASH: 263e73fb194dd88f
 
 ## Blocking
-- [Major] inquiry.json, Johtopäätös prompt (fy6-15-stage-tutki-390-2) — the prompt says "vastaukset kahteen kysymykseen", but the rewording now shows three separate question sentences (käyttää samaan aikaan? sulake ei suojaa ihmistä? märkä iho?) — an S2 reader cannot tell which two to answer or whether one is extra — write "vastaukset kolmeen kysymykseen" (the wording is teacher-approved, B 570/573, so confirm with the teacher).
-
-## Polish
 (none)
 
-## Checked
-- Delta: opened figure captures fig-1…8 and fig-11…13 at 390 px (hero, circuit, socket, earthing, class signs, RCD, step voltage, current scale, three sign options): labels legible, nothing clipped or overlapping.
-- Opened fy6-15-example-390-2 (changed Tulos text): clear, maths renders.
-- Opened fy6-15-theory-1280-1 (fuse section, layout intact) and fy6-15-stage-tutki-390-2 (changed conclusion prompt); model answer judged from source.
+## Polish
+- [Minor] lesson.md, the changed mains paragraph: "Tässä kurssissa" is unidiomatic; write "Tällä kurssilla".
 
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+## Checked
+- batch delta review: fig-1..8 and 11..13-390, fig-row-1280, theory-1280-1..3, example-390-1/2, stage-selita-390-1; the new rated-current definition, earthing, RCD and Tulos sentences read plainly and render cleanly.

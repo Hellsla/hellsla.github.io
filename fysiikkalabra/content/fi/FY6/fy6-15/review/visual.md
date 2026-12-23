@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c17063c566eea9b7
+CONTENT-HASH: 76b9c5d5677e19c6
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md, the changed mains paragraph: "Tässä kurssissa" is unidiomatic; write "Tällä kurssilla".
 
 ## Checked
-- Delta: opened figure captures fig-1…8 and fig-11…13 at 390 px (hero, circuit, socket, earthing, class signs, RCD, step voltage, current scale, three sign options): labels legible, nothing clipped or overlapping.
-- Opened fy6-15-example-390-2 (changed Tulos text): clear, maths renders.
-- The changed Tutki prompt and model answer were judged from source (git diff): natural and consistent.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: fig-1..8 and 11..13-390, fig-row-1280, theory-1280-1..3; the changed earthing, RCD and mains paragraphs render cleanly.

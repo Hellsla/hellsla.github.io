@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2031bf1e3959359e
+CONTENT-HASH: f1bcaa7e4d770e9d
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] lesson.md, after E = U/d: "(V/m)" is given twice in two consecutive sentences; drop it from the new one: "Tunnus $E$ on tästä luvusta alkaen sähkökentän voimakkuus, ei lähdejännite."
 
 ## Checked
-- Delta: opened fy6-11-stage-tarkista-390-1 (changed concept-task prompt: electron released from rest) and fy6-11-theory-1280-3 (paragraph beside the field-profile graph); also theory-1280-2 for the surrounding layout.
-- Text reads correctly, maths renders, graph sits beside its paragraph, nothing clipped or overlapping.
-- Simulation, exercises and other figures not re-reviewed (unchanged).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: fig-1..11 and 17..21-390, sim-390, fig-row-1280, theory-1280-2/3; the added sentence renders cleanly.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ca23d70fd70f8105
+CONTENT-HASH: d90ba8503841cfd0
 
 ## Blocking
 (none)
@@ -8,9 +8,4 @@ CONTENT-HASH: ca23d70fd70f8105
 (none)
 
 ## Checked
-- Delta: opened figure captures fig-1…8 and fig-11…13 at 390 px (hero, circuit, socket, earthing, class signs, RCD, step voltage, current scale, three sign options): labels legible, nothing clipped or overlapping.
-- Opened fy6-15-example-390-2 (changed Tulos text): clear, maths renders.
-- The changed Tutki prompt and model answer were judged from source (git diff): clear and consistent.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: fig-1..8 and 11..13-390, fig-row-1280, theory-1280-1..3; the changed earthing and RCD paragraphs render cleanly. The changed mains paragraph was read in the diff.

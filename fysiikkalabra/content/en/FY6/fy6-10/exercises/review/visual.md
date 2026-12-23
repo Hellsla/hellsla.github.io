@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8535a27ffa2649eb
-SCOPE: delta added-exercise from 297ca9a235b33434 base 7c23a78e2fbb
+CONTENT-HASH: c7a18c5aebecfdf1
 
 ## Blocking
 (none)
@@ -9,9 +8,7 @@ SCOPE: delta added-exercise from 297ca9a235b33434 base 7c23a78e2fbb
 (none)
 
 ## Checked
-- fy6-10-open-exercises-L2-1280-14/15/16: question, choices, reasons, solution with fractions, Vastaus/Perustelu, a = F : m block.
-- Added exercise L2-11 and its solution judged in full (English); the set still reads as one; Vastaus is followed by ". Perustelu:" / "Reasoning:" without a stray semicolon.
-- No clipping or overflow; layout checks green in the packet.
+- Delta: fig-11..14 and 17-390, open-exercises-L2-1280 (the 10-19 graph pages), my own 390 px shots of the preview page: L2-11 with the 10^-7 N feedback opened (not in the packet captures) and the L2-05 graph-reading solution. New sentences and chain render cleanly, no clipping.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
