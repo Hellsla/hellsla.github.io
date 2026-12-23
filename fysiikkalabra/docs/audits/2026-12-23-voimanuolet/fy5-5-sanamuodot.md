@@ -17,3 +17,15 @@ Perustelu on väärä: 384 400 km ja 27,32 vrk on annettu vähintään neljäll�
 | Kieli | NYT | UUSI |
 |---|---|---|
 | fi | saman väriset | samanväriset |
+
+## Simulaation asteikko (seuraava juna): käyttöohjeen lause
+
+Kuva: `fy5-5-ennen-jalkeen.png`. Uudessa versiossa voimanuoli on lyhimmillään hyvin pieni (10 m: noin 3 px), koska pituus on suhteessa voimaan.
+
+| Kieli | NYT | UUSI |
+|---|---|---|
+| fi | Mittakaava vaihtuu, kun voimat tai kiihtyvyydet muuttuvat paljon. Saman väriset nuolet ovat kuitenkin aina samassa mittakaavassa. | Mittakaava pysyy samana, kun muutat etäisyyttä, ja vaihtuu, kun muutat massaa. Samanväriset nuolet ovat aina samassa mittakaavassa. |
+| en | The scale changes when the forces or accelerations change a lot, but arrows of the same colour are always on the same scale. | The scale stays the same while you change the distance and changes when you change a mass. Arrows of the same colour are always on the same scale. |
+| fi-easy | Mittakaava vaihtuu, kun voimat tai kiihtyvyydet muuttuvat paljon, mutta saman väriset nuolet ovat aina samassa mittakaavassa. | Mittakaava pysyy samana, kun muutat etäisyyttä. Se vaihtuu, kun muutat massaa. Samanväriset nuolet ovat aina samassa mittakaavassa. |
+
+fi-tekstin NYT-muoto yllä on pääversion muoto; tämän haaran `fy5-5-sanamuodot.md`:n aiempi osa koskee pyöristyslausetta (hyväksytty, B 849).
