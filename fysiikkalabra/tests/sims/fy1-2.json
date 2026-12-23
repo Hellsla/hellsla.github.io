@@ -404,5 +404,34 @@
   "tol": 0.01,
   "note": "speed back to normaali"
  },
- {"expr": "(() => { const c=document.querySelector('#sim-root canvas'); c.blur(); const x=window.simState.x, e=new WheelEvent('wheel',{deltaY:100,cancelable:true,bubbles:true}); c.dispatchEvent(e); return window.simState.x===x && !e.defaultPrevented ? 1 : 0 })()", "expected": 1, "tol": 0, "note": "without focus the wheel is left to the page: the strip does not move and the page can scroll"}
+ {
+  "expr": "(() => { const c=document.querySelector('#sim-root canvas'); c.blur(); const x=window.simState.x, e=new WheelEvent('wheel',{deltaY:100,cancelable:true,bubbles:true}); c.dispatchEvent(e); return window.simState.x===x && !e.defaultPrevented ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "without focus the wheel is left to the page: the strip does not move and the page can scroll"
+ },
+ {
+  "expr": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[0], go=(t)=>r.dispatchEvent(new Event(t,{bubbles:true})); go('pointerdown'); r.value=8.04; go('input'); const v=Number(r.value); go('pointerup'); return v })()",
+  "expected": 8,
+  "tol": 1e-09,
+  "note": "a dragged n lands on tenths (n = 8,00 is within a finger's reach at 390 px)"
+ },
+ {
+  "expr": "(() => { const r=document.querySelectorAll('#sim-root input[type=range]')[0], go=(t)=>r.dispatchEvent(new Event(t,{bubbles:true})); r.value=8.04; go('input'); const v=Number(r.value); go('pointerup'); return v })()",
+  "expected": 8.04,
+  "tol": 1e-09,
+  "note": "without a pointer (arrow keys) n keeps its 0,01 step"
+ },
+ {
+  "expr": "'n' in window.simAdapter.get() ? 1 : 0",
+  "expected": 1,
+  "tol": 0,
+  "note": "n can be measured on the slider's range"
+ },
+ {
+  "expr": "(() => { window.simAdapter.reset(); const s=window.simAdapter.get(); return s.dKm===0 && !('n' in s) ? 1 : 0 })()",
+  "expected": 1,
+  "tol": 0,
+  "note": "at the Sun there is no n to record (10^n km > 0), so no row 6,00 | 0,00"
+ }
 ]

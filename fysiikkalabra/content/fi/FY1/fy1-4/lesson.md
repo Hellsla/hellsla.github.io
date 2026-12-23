@@ -238,7 +238,7 @@ Mittaukset tukevat mallia vain mitatulla alueella, joten arvon arvioiminen mitat
 Jos pisteet kaareutuvat systemaattisesti suoran ympärillä, esimerkiksi päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella, lineaarinen malli ei sovi.
 
 ```pysahdy
-Jännite $U$ mitattiin kuormituksen $x$ arvoilla $x = 2\ldots 10$. Kummassa arvossa jännitteen $U$ tulos on luotettavampi, kun $x = 6$ vai kun $x = 30$?
+Jännite $U$ mitattiin kuormituksen $x$ arvoilla $x = 2\ldots 10$, ja pisteisiin sovitettiin suora. Kummassa arvossa jännitteen $U$ tulos on luotettavampi, kun $x = 6$ vai kun $x = 30$?
 ---
 Kun $x = 6$. Se on mitatulla alueella (interpolointi). Kohdassa $x = 30$ suoraa jatketaan alueen ulkopuolelle (ekstrapolointi), ja tulos on vain arvio.
 ```

@@ -1,15 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 23c2983a3073bdec
-Mode: delta (round 1; change under review: commit 89e3d13be1, k5 c density interval "todennäköisesti" in solutions.md and the rubric detail, k7 d nominal area mass "oletetaan tarkaksi"; previous PASS 26b1711cf5753b06)
+CONTENT-HASH: 7fc2701040caaff2
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- Carried over, unchanged: k5 c has a number in the symbolic row ($2 \cdot 0{,}5\,\text{ml}$); k6 b says "noin $1\,\%$" for $1{,}4\,\%$ (C).
+- fy1-k5 b (solution): the rubric now also accepts copper, but the model answer only says that telling copper apart "riippuu mittauksen tarkkuudesta (c-kohta)". Could add: copper, 8,96, is clearly above the upper limit 8,35 g/cm^3 of part c.
+- fy1-k4 d (solution): the Kysytty line omits the new third question (how the error could be noticed). The model answer does answer it.
+- fy1-k5 d (rubric): the "other justified way" clause stands only in the third criterion, though it is meant for any of the three.
+- Carried over: k5 c has a number in the symbolic row.
 
 ## Checked
-- Diff (`git show 89e3d13be1 -- content/fi/FY1/koe lessons/FY1/koe`): two lines in solutions.md and one rubric `detail` in tasks.json. It is the only commit on the exam since the PASS at 26b1711cf5753b06. answers.py, figures.py and every number are unchanged.
-- k5 c: the interval comes from the extreme values $96\,\text{g}/13{,}5\,\text{cm}^3 = 7{,}11$ and $96\,\text{g}/11{,}5\,\text{cm}^3 = 8{,}35\,\text{g/cm}^3$ (answers.py `fy1-k5-c-min/max` agree). "Todennäköisesti" is a fair qualifier for a range taken from the reading uncertainties: it is not a guaranteed bound, and it says nothing false. Brass at $8{,}5\,\text{g/cm}^3$ is still outside even the unrounded upper bound $8{,}35$, so "epätodennäköinen, mutta vain niukasti" holds. The rubric detail and the solution now use the same wording (consistency).
-- k7 d: the task gives $80\,\text{g/m}^2$ as a label value. Saying that it is assumed exact, without the manufacturer's tolerance, states the condition (this resolves my earlier Polish item, B-type wording). Recomputed: $\rho = 0{,}080\,\text{kg}/(1{,}02\cdot10^{-4}\,\text{m}^3) = 784\,\text{kg/m}^3$. The thickness uncertainty is $2/102 \approx 2\,\%$, which gives $\Delta\rho \approx 15\,\text{kg/m}^3$; "noin $20$" and rounding to tens are justified. The rubric (5 criteria, 5 p) is unaffected.
-- practice.py check: OK. The hash was 23c2983a3073bdec both at the start and at the end.
+- Delta review: the changes since the PASS at 23c2983a3073bdec, recomputed from the task data by script.
+- k3 a: the added request (mark the intersection, say what it means) now matches the rubric point and the solution; 642.9 s = 10.7 min, 2057 m.
+- k4 b (new wording, 82341cc00b): students 1–5 are the five results of the Given line; mean 14.22 s, half of the range 0.3 s, T = 1.42 ± 0.03 s. It no longer gives away part a. k4 d: the third rubric point is now asked for.
+- k5 b: aluminium 2.70 is far below the lower limit 7.11 g/cm^3. Accepting copper with an uncertainty argument is right: 8.96 is above 8.35.
+- k5 c: 96/13.5 = 7.111 and 96/11.5 = 8.348 g/cm^3, so 8.3 is the correct rounding. Accepting 8.4 (from 8.35) is fair and changes no conclusion: brass, 8.5, stays just outside.
+- k6 b: the least-squares line through the origin gives 9.709, so 9.71 m/s^2 is right and is now named correctly; the reading 9.675 is 1.4 % below 9.81. k6 d: 42 km/h.
+- k7 a: noticing an outlier is now asked for, as the rubric and the solution (several N, graph) expect. k7 c, d: 102 ± 2 µm, 784 kg/m^3.
+- Other numbers and the rest of the exam rest on the earlier PASS; unchanged in the diff.
+- practice.py check: OK. Hash 7fc2701040caaff2 at the start and the end.

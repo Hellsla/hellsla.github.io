@@ -524,7 +524,7 @@
       "mistakes": [
         {
           "value": 11.0,
-          "feedback": "You divided directly by the number $108$ and did not convert the speed to $\\text{m/s}$. The acceleration of free fall $g$ is in $\\text{m/s}^2$, so the speed must be in $\\text{m/s}$."
+          "feedback": "You divided the number $108$ directly by $g$ and did not convert the speed to $\\text{m/s}$. The acceleration of free fall $g$ is in $\\text{m/s}^2$, so the speed must be in $\\text{m/s}$."
         },
         {
           "value": 30,

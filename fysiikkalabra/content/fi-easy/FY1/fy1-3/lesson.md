@@ -273,7 +273,7 @@ Kysytään keskiarvoa $\bar{t}$, virhearviota $\Delta t$ ja suhteellista epävar
 
 <!-- vaihe -->
 
-**Sijoitus.** Tulosten summa on $$\begin{aligned} &3{,}12\,\text{s} + 3{,}25\,\text{s} + 3{,}07\,\text{s} + 3{,}31\,\text{s} + 3{,}19\,\text{s} \\ &+ 3{,}15\,\text{s} \\ &= 19{,}09\,\text{s} \end{aligned}$$. Sijoitetaan summa ja muut lukuarvot yksiköineen:
+**Sijoitus.** Tulosten summa on $$\begin{aligned} &3{,}12\,\text{s} + 3{,}25\,\text{s} + 3{,}07\,\text{s} + 3{,}31\,\text{s} + 3{,}19\,\text{s} \\ &+ 3{,}15\,\text{s} \\ &= 19{,}09\,\text{s} \end{aligned}$$. Sijoitetaan summa ja muut lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 \bar{t} &= \frac{t_1 + t_2 + \dots + t_n}{n} \\
@@ -334,5 +334,5 @@ Moni ajattelee, että tarkka laite tai paljon toistoja takaavat oikean tuloksen.
 - Satunnaisvirhe vaihtelee mittauksesta toiseen ja näkyy hajontana. Keskiarvossa $\bar{x}$ satunnaisvirheen vaikutus vaimenee. Yksittäisten tulosten hajonta ei kuitenkaan pienene. Tällä kurssilla hajontaa arvioidaan likimäärin vaihteluvälin puolikkaalla $\Delta x$. Se on keskiarvolle varovainen epävarmuusarvio.
 - Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan. Toistaminen ei poista sitä. Se huomataan vertailuarvolla ja korjataan: $x = x_\text{lukema} - \Delta x_\text{sys}$.
 - Toistettavuus kertoo satunnaisvirheestä ja oikeellisuus systemaattisesta virheestä. Luotettava mittaus on sekä toistettava että oikea.
-- Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$ yksiköineen. Virhearvio pyöristetään yhteen merkitsevään numeroon (kahteen, jos ensimmäinen numero on 1). Tulos pyöristetään samaan desimaaliin.
+- Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$ yksikköineen. Virhearvio pyöristetään yhteen merkitsevään numeroon (kahteen, jos ensimmäinen numero on 1). Tulos pyöristetään samaan desimaaliin.
 - Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Jos välit menevät päällekkäin, mittaukset eivät osoita eroa.

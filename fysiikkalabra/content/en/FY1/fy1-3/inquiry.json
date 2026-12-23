@@ -284,8 +284,8 @@
         ],
         "mistakes": [
           {
-            "value": 6,
-            "feedback": "This is the ratio of the random errors $\\dfrac{0.30}{0.05}$. The question asked for the ratio of the halves of the range in the table, and it is almost the same but not exactly, because the results have been rounded to hundredths."
+            "value": 0.162,
+            "feedback": "You divided the wrong way round. The question asked how many times larger the half-range is with a random error of $0.30\\,\\text{s}$. So divide that half-range by the one obtained with a random error of $0.05\\,\\text{s}$."
           }
         ],
         "solution": "**Given:** from the table, halves of the range $\\Delta t_1 = 0.085\\,\\text{s}$ (random error $0.05\\,\\text{s}$) and $\\Delta t_2 = 0.525\\,\\text{s}$ (random error $0.30\\,\\text{s}$), model values\n\n**Find:** the ratio $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Principle:** The larger the random error, the more the results scatter and the larger half of the range is. The scatter is directly proportional to the size of the random error, so the ratio should be close to the ratio of the random errors.\n\n**Formula:** $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Conversions:** Both are in seconds and in the ratio the units cancel, so no conversions are needed.\n\n**Substitution:** $k = \\dfrac{0.525\\,\\text{s}}{0.085\\,\\text{s}} = 6.2$\n\n**Answer:** $6.2$ times. Two significant figures are enough: the readings are rounded to hundredths of a second, so the smaller half of the range $0.085\\,\\text{s}$ is uncertain already in its second figure, although the table shows three.\n\n**Reasonableness:** The ratio of the random errors is $\\dfrac{0.30}{0.05} = 6$, and the obtained $6.2$ is close to it. The small difference is due to the readings of the model being rounded to hundredths of a second."
@@ -427,26 +427,26 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Apply to a new situation",
-      "prompt": "A kitchen scale shows $0.8\\,\\text{g}$ when empty. A student weighs five similar coins together five times and gets the readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$. What is the mass of one coin? Answer in grams.",
-      "answer": 5.44,
+      "prompt": "A kitchen scale shows $1.8\\,\\text{g}$ when empty. A student weighs five similar coins together five times and gets the readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$. What is the mass of one coin? Answer in grams.",
+      "answer": 5.24,
       "unit": "g",
       "tolerance": 0.02,
       "hints": [
         "Which kind of error is the zero reading of the scale and which kind is the variation of the readings? Each is handled differently.",
         "First calculate the mean of the readings, then correct the zero by subtracting the zero reading, and finally divide by the number of coins.",
-        "The sum of the readings is $$\\begin{aligned} &27.9 + 28.1 + 28.0 \\\\ &+ 27.8 + 28.2 \\end{aligned}$$ grams. The mean $\\bar{m}$ is the sum divided by five, and the mass of one coin is $\\dfrac{\\bar{m} - 0.8\\,\\text{g}}{5}$."
+        "The sum of the readings is $$\\begin{aligned} &27.9 + 28.1 + 28.0 \\\\ &+ 27.8 + 28.2 \\end{aligned}$$ grams. The mean $\\bar{m}$ is the sum divided by five, and the mass of one coin is $\\dfrac{\\bar{m} - 1.8\\,\\text{g}}{5}$."
       ],
       "mistakes": [
         {
           "value": 5.6,
-          "feedback": "You forgot to correct the zero. The scale shows $0.8\\,\\text{g}$ when empty, and it is in every reading. Subtract it from the mean before dividing."
+          "feedback": "You forgot to correct the zero. The scale shows $1.8\\,\\text{g}$ when empty, and it is in every reading. Subtract it from the mean before dividing."
         },
         {
-          "value": 27.2,
+          "value": 26.2,
           "feedback": "This is the corrected total mass of five coins. The question asked for one coin, so you still need to divide by five."
         },
         {
-          "value": 4.8,
+          "value": 3.8,
           "feedback": "You subtracted the zero reading from one coin. The zero reading is included once in the whole weighing, not for each coin: subtract it from the total mass before dividing by five."
         },
         {
@@ -454,7 +454,7 @@
           "feedback": "This is the mean of the readings. For the mass of a coin you still need the zero correction and division by the number of coins."
         }
       ],
-      "solution": "**Given:** zero reading of the scale $m_0 = 0.8\\,\\text{g}$; readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$; number of coins $N = 5$\n\n**Find:** the mass of one coin $m_\\text{coin}$ in the unit $\\text{g}$\n\n**Principle:** The variation of the readings is random error, which the mean damps. The zero reading $0.8\\,\\text{g}$ is a systematic error, which is in every reading and so in the mean, so it has to be subtracted. The total mass of five coins is finally divided by five.\n\n**Formula:** $$\\bar{m} = \\dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5}$$ and $m_\\text{coin} = \\dfrac{\\bar{m} - m_0}{N}$\n\n**Conversions:** All masses are in grams, so no conversions are needed.\n\n**Substitution:** The sum is $$\\begin{aligned} &27.9\\,\\text{g} + 28.1\\,\\text{g} + 28.0\\,\\text{g} \\\\ &+ 27.8\\,\\text{g} + 28.2\\,\\text{g} \\\\ &= 140.0\\,\\text{g} \\end{aligned}$$, so $\\bar{m} = \\dfrac{140.0\\,\\text{g}}{5} = 28.0\\,\\text{g}$ and $m_\\text{coin} = \\dfrac{28.0\\,\\text{g} - 0.8\\,\\text{g}}{5} = \\dfrac{27.2\\,\\text{g}}{5} = 5.44\\,\\text{g}$\n\n**Answer:** $5.44\\,\\text{g}$, three significant figures: the difference $27.2\\,\\text{g}$ is known to three figures, and division by $5$ is exact.\n\n**Reasonableness:** Estimate: $28\\,\\text{g} : 5 \\approx 5.6\\,\\text{g}$, and the correction reduces the mass by $0.8\\,\\text{g} : 5 = 0.16\\,\\text{g}$, so $5.6\\,\\text{g} - 0.16\\,\\text{g} \\approx 5.44\\,\\text{g}$. The mass of a coin is of the order of a few grams, as with small coins, and the corrected mass is smaller than the reading, because the scale showed too much."
+      "solution": "**Given:** zero reading of the scale $m_0 = 1.8\\,\\text{g}$; readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$; number of coins $N = 5$\n\n**Find:** the mass of one coin $m_\\text{coin}$ in the unit $\\text{g}$\n\n**Principle:** The variation of the readings is random error, which the mean damps. The zero reading $1.8\\,\\text{g}$ is a systematic error, which is in every reading and so in the mean, so it has to be subtracted. The total mass of five coins is finally divided by five.\n\n**Formula:** $$\\bar{m} = \\dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5}$$ and $m_\\text{coin} = \\dfrac{\\bar{m} - m_0}{N}$\n\n**Conversions:** All masses are in grams, so no conversions are needed.\n\n**Substitution:** The sum is $$\\begin{aligned} &27.9\\,\\text{g} + 28.1\\,\\text{g} + 28.0\\,\\text{g} \\\\ &+ 27.8\\,\\text{g} + 28.2\\,\\text{g} \\\\ &= 140.0\\,\\text{g} \\end{aligned}$$, so $\\bar{m} = \\dfrac{140.0\\,\\text{g}}{5} = 28.0\\,\\text{g}$ and $m_\\text{coin} = \\dfrac{28.0\\,\\text{g} - 1.8\\,\\text{g}}{5} = \\dfrac{26.2\\,\\text{g}}{5} = 5.24\\,\\text{g}$\n\n**Answer:** $5.24\\,\\text{g}$, three significant figures: the difference $26.2\\,\\text{g}$ is known to three figures, and division by $5$ is exact.\n\n**Reasonableness:** Estimate: $28\\,\\text{g} : 5 \\approx 5.6\\,\\text{g}$, and the correction reduces the mass by $1.8\\,\\text{g} : 5 = 0.36\\,\\text{g}$, so $5.6\\,\\text{g} - 0.36\\,\\text{g} \\approx 5.24\\,\\text{g}$. The mass of a coin is of the order of a few grams, as with small coins, and the corrected mass is smaller than the reading, because the scale showed too much."
     },
     {
       "id": "tehtavat",
@@ -519,22 +519,22 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Calculation",
-      "prompt": "The rolling time of a ball is measured five times and the results are $2.36\\,\\text{s}$, $2.41\\,\\text{s}$, $2.38\\,\\text{s}$, $2.46\\,\\text{s}$ and $2.39\\,\\text{s}$. The error estimate is half of the range. What percentage of the mean is it?",
+      "prompt": "The rolling time of a ball is measured five times and the results are $4.72\\,\\text{s}$, $4.82\\,\\text{s}$, $4.76\\,\\text{s}$, $4.92\\,\\text{s}$ and $4.78\\,\\text{s}$. The error estimate is half of the range. What percentage of the mean is it?",
       "answer": 2.08,
       "unit": "%",
-      "tolerance": 0.1,
+      "tolerance": 0.02,
       "hints": [
         "First calculate the mean and half of the range.",
         "The relative uncertainty is $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$.",
-        "The mean is $2.40\\,\\text{s}$ and half of the range is $\\dfrac{2.46\\,\\text{s} - 2.36\\,\\text{s}}{2}$."
+        "The mean is $4.80\\,\\text{s}$ and half of the range is $\\dfrac{4.92\\,\\text{s} - 4.72\\,\\text{s}}{2}$."
       ],
       "mistakes": [
         {
           "value": 4.2,
-          "feedback": "You forgot to halve the range. The whole range $0.10\\,\\text{s}$ divided by the mean gives $4.2\\,\\%$, but the error estimate is half of the range, $0.05\\,\\text{s}$."
+          "feedback": "You forgot to halve the range. The whole range $0.20\\,\\text{s}$ divided by the mean gives $4.2\\,\\%$, but the error estimate is half of the range, $0.10\\,\\text{s}$."
         },
         {
-          "value": 0.05,
+          "value": 0.1,
           "feedback": "This is the error estimate in seconds. The relative uncertainty is obtained by dividing it by the mean and multiplying by a hundred to get percent."
         },
         {
@@ -542,7 +542,7 @@
           "feedback": "The ratio is correct but it is not yet in percent. Multiply it by a hundred."
         }
       ],
-      "solution": "**Given:** $t = 2.36\\,\\text{s}$, $2.41\\,\\text{s}$, $2.38\\,\\text{s}$, $2.46\\,\\text{s}$ and $2.39\\,\\text{s}$; $n = 5$, $t_\\text{min} = 2.36\\,\\text{s}$, $t_\\text{max} = 2.46\\,\\text{s}$\n\n**Find:** the relative uncertainty $\\varepsilon$ as a percentage\n\n**Principle:** The estimate of random error is half of the range, and the relative uncertainty compares it with the result, which is the mean. The ratio has no unit, and you get percent by multiplying by a hundred.\n\n**Formula:** $\\bar{t} = \\dfrac{t_1 + \\dots + t_5}{n}$, $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$ and $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$\n\n**Conversions:** All times are in seconds, so no conversions are needed. The ratio is multiplied by a hundred to get percent.\n\n**Substitution:** $\\bar{t} = \\dfrac{12.00\\,\\text{s}}{5} = 2.40\\,\\text{s}$, $\\Delta t = \\dfrac{2.46\\,\\text{s} - 2.36\\,\\text{s}}{2} = 0.05\\,\\text{s}$ and $\\varepsilon = \\dfrac{0.05\\,\\text{s}}{2.40\\,\\text{s}} \\cdot 100\\,\\% \\approx 2.08\\,\\%$\n\n**Answer:** $2\\,\\%$, one significant figure like the error estimate $0.05\\,\\text{s}$ (calculator value $2.08\\,\\%$).\n\n**Reasonableness:** Estimate: $0.05\\,\\text{s}$ is about $\\tfrac{1}{50}$ of the time $2.4\\,\\text{s}$, that is, about $2\\,\\%$. For a hand-timed measurement a random error of a few percent is usual."
+      "solution": "**Given:** $t = 4.72\\,\\text{s}$, $4.82\\,\\text{s}$, $4.76\\,\\text{s}$, $4.92\\,\\text{s}$ and $4.78\\,\\text{s}$; $n = 5$, $t_\\text{min} = 4.72\\,\\text{s}$, $t_\\text{max} = 4.92\\,\\text{s}$\n\n**Find:** the relative uncertainty $\\varepsilon$ as a percentage\n\n**Principle:** The estimate of random error is half of the range, and the relative uncertainty compares it with the result, which is the mean. The ratio has no unit, and you get percent by multiplying by a hundred.\n\n**Formula:** $\\bar{t} = \\dfrac{t_1 + \\dots + t_5}{n}$, $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$ and $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$\n\n**Conversions:** All times are in seconds, so no conversions are needed. The ratio is multiplied by a hundred to get percent.\n\n**Substitution:** $\\bar{t} = \\dfrac{24.00\\,\\text{s}}{5} = 4.80\\,\\text{s}$, $\\Delta t = \\dfrac{4.92\\,\\text{s} - 4.72\\,\\text{s}}{2} = 0.10\\,\\text{s}$ and $\\varepsilon = \\dfrac{0.10\\,\\text{s}}{4.80\\,\\text{s}} \\cdot 100\\,\\% \\approx 2.08\\,\\%$\n\n**Answer:** $2.1\\,\\%$, two significant figures like the error estimate $0.10\\,\\text{s}$ (calculator value $2.08\\,\\%$).\n\n**Reasonableness:** Estimate: $0.10\\,\\text{s}$ is about $\\tfrac{1}{50}$ of the time $4.8\\,\\text{s}$, that is, about $2\\,\\%$. For a hand-timed measurement a random error of a few percent is usual."
     },
     {
       "id": "check-3",

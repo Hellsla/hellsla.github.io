@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5cfa787f65b07668
+CONTENT-HASH: bb1aa79337078d13
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] sim (same code as fi; contact-1 captures 3–4) — during playback and after pausing, the time slider knob moves in half-second steps and can sit up to 0.5 s behind its label and the readout (seen in the fi capture: knob at 1,0 s, label 1,3 s) — keep the displayed knob and t on the same value when paused, or let the knob follow t.
+- [Minor] exp-exp-2/3-390 (narrow card, pre-existing) — the graph's v (m/s) title crosses the edge of the graph panel next to the drop tube; legible — move it a few px right.
 
 ## Checked
-- batch delta review: figures and sim at 390 px, fig-row-1280, Investigate and Test stages at 390 px, the optional data graph (moved "fitted line" label) and error-analysis feedback rendered at 390 px.
+- contact-1, sim-390, lab-1280, exp-exp-1/2/3-390-1.
+- Delta: simulation code only; layout of the locked experiment states intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5

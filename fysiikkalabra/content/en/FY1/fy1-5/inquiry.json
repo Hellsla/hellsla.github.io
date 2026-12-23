@@ -263,7 +263,7 @@
           },
           {
             "text": "The quotient $s : t$ is roughly the same in every row, so position is proportional to time and the speed is about $0.6\\,\\text{m/s}$.",
-            "feedback": "The quotient is not the same: it decreases steadily from $0.90\\,\\text{m/s}$ to $0.56\\,\\text{m/s}$. This is not random scatter but follows from the initial position $s_0 \\approx 0.4\\,\\text{m}$."
+            "feedback": "The quotient is not the same: it decreases from $0.90\\,\\text{m/s}$ to $0.56\\,\\text{m/s}$. This is not random scatter but follows from the initial position $s_0 \\approx 0.4\\,\\text{m}$."
           }
         ]
       }

@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 4ff3f721fe80c18c
+CONTENT-HASH: c38c383eb8e2bf9b
 
 ## Blocking
 
 ## Polish
-- content/fi/FY1/sovella/solutions.md fy1-s2 a) point 4: this is carried over from round 0 and not yet changed. "Ero 0,33 s voi olla kokonaan mittausvirhettä" is unlikely with hand timing of about 0,1 s. Most of the difference more likely comes from the push and the lowered ramp, which point 1 already covers. Suggested wording: "ilman epävarmuusarviota ei tiedetä, onko ero mittausepävarmuutta suurempi".
+- content/fi/FY1/sovella/solutions.md fy1-s2 a) item 4 (carried over, not part of this delta): "Ero 0,33 s voi olla kokonaan mittausvirhettä". With a hand-timing uncertainty of about 0.1–0.2 s, much of the difference more likely comes from the push and the lowered ramp (item 1). Suggest "ilman epävarmuusarviota ei tiedetä, onko ero mittausepävarmuutta suurempi".
 
 ## Checked
-- Delta review. Since the version I passed (792cce79689fef67, commit faf35f81d3), the only change is one sentence in solutions.md, fy1-s2 a) point 3. "ihmisen reaktioaika vaihtelee noin 0,1–0,2 s" became "käsin otetun ajan epävarmuus on noin 0,1–0,2 s". tasks.json, answers.py and figures.py are unchanged.
-- The new wording is physically better. A hand-timed interval has two reaction errors, one at the start and one at the stop. Their typical size (about 0,1–0,2 s) is the uncertainty of the measured time; the reaction time itself is not what varies. The wording also agrees with:
-  - the half-ranges of the repeats in b): 0,08 s and 0,07 s;
-  - b)'s Järkevyys line, "toistojen vaihtelu, noin 0,1 s, on käsin otetun ajan reaktioajan luokkaa".
-- The point's fix ("sadasosasekunnin tarkkuudella ja arvioidaan epävarmuus toistojen vaihtelusta") agrees with b)'s answer format (2,37 ± 0,08) s. My round-0 polish point on this sentence is resolved.
-- I recomputed every number in one script and compared it with answers.py. They match:
-  - s1: 0,80 m/s read from the line; least-squares fit 0,7993 m/s; intercept −0,160 m; 7,83 m at 10 s.
-  - s2: means 2,37 s and 2,40 s; half-ranges 0,08 s and 0,07 s; difference 0,03 s; standard errors of the means 0,031 s and 0,025 s.
-- Rubric points, scope, "Hyväksytään myös" and the data-honesty notes are unaffected by the change.
-- The content hash was 4ff3f721fe80c18c at the start and at the end.
+- Delta since the version I passed (4ff3f721fe80c18c), from git diff of the content folder and lessons/FY1/sovella: one sentence in tasks.json (intro), one in solutions.md (fy1-s1 c), and one added fit in answers.py. figures.py is unchanged.
+- fy1-s1 c), new sentence with two fits. My own least-squares fit gives:
+  - points t ≥ 0.4 s: 0.7998 m/s, which rounds to 0.800 m/s; standard error 0.0010 m/s;
+  - points t ≥ 0.6 s: 0.7993 m/s, which rounds to 0.799 m/s; standard error 0.0012 m/s.
+  - Both agree with the text and with answers.py. The fits differ by 0.0006 m/s and the standard errors are about 0.001 m/s, so "the third significant figure can be justified, the fourth cannot" holds.
+- The two fits now match the b) criterion and the accepted-answers line, which both allow t ≥ 0.4 s or t ≥ 0.6 s.
+- Intro, new sentence on reasonableness: it agrees with the reasonableness lines of s1 b) and s2 b). No rubric point depends on it.
+- Other numbers recomputed, all agree:
+  - s1: 0.80 m/s from the line; constant term −0.16 m; 7.8 m at 10 s with either fit; largest deviation from the line 1.9 mm;
+  - s2: means 2.37 s and 2.40 s; half-ranges 0.08 s and 0.07 s; standard errors 0.031 s and 0.025 s; difference 0.03 s; original difference 0.328 s.
+- Rubric points add up in every part (12, 15 and 14). Scope stays within FY1; the data is labelled as made up.
+- The hash was c38c383eb8e2bf9b at the start and at the end.

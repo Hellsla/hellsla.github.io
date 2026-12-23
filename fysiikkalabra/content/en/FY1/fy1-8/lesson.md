@@ -64,7 +64,7 @@ Choose the measuring range so that the quantity being measured is clearly larger
 ### Lab record
 A **lab record** is a log made during the experiment, not from memory afterwards. It contains the research question, the date, the equipment and its accuracy, the controlled variables, the measurements as a table with units, and observations, for example "the car veered sideways".
 
-Record the readings as they are, so that the record stays objective and is not shaped by your own expectations. Do not quietly delete or correct a measurement that looks odd: mark it and write down what happened. A short example:
+Record the readings as they are, so that the record stays objective and is not shaped by your own expectations. Do not delete or correct an odd measurement without saying so: mark it and write down what happened. A short example:
 
 | $s\ (\text{m})$ | $t_1\ (\text{s})$ | $t_2\ (\text{s})$ | $t_3\ (\text{s})$ | note |
 |---|---|---|---|---|

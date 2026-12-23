@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dccbd87dc1a4a46f
+CONTENT-HASH: 4389af6c23f66a03
 
 ## Blocking
 
 ## Polish
-- fy1-3-L1-10: `kind` lists "reasoning" although level 1 has no reasons; "model" suffices.
-- fy1-3-L1-10: the 10^0 and 10^1 wrong options are anchoring errors (one litre or one bucket taken as the whole tub); the feedback names them and computes 150 kg, which is good. The topic (estimating) sits slightly beside the chapter's error analysis; acceptable as practice of magnitude estimates.
-- The assumption "150 l" is in the solution only; the task text does not hint at the tub's size, which suits the estimate.
+- exercises.json:452 (L3-06) — the new summary states the answers to a) (20 cm, 10 ns) and most of c) (loose connector, no excess speed) — keep the background but leave the accuracies and the finding for the student to read from the source, or reword a) and c) to ask what these mean for the result.
 
 ## Checked
-- New L1-10 (level 1, V times 1 kg/l, order of magnitude): simple, everyday, distinct from the other tasks.
-- Each wrong option has a nameable error with computed consequence: 10^0 (1 l bottle), 10^1 (one 10 l bucket, 15 buckets give 150 kg), 10^4 (10 m³ = 10 000 l, a small pool). Arithmetic verified.
-- R1: reference 1,5·10^2 kg, mantissa outside 2,5…3,5. R2: 100…250 l gives 100…250 kg, always 10^2. Assumption 150 l is defensible.
-- Solution has all seven parts and checks the density 998,2 kg/m³ from MAFY.
-- Whole set: 10/8/6 exercises meet the minimums, kinds mixed (data, error, experiment, concept, source material); judged from the list, care spent on the new task.
-- Short options fit 360 px (layout checks green).
+- Delta only: L2-05 answer-field instruction, exact flag on the oscillation count, L3-06 source summary, two solution sentences.
+- L2-05: the new sentence says which number goes in the field; the full ± result is still asked.
+- Exact matching suits a whole-number count of oscillations.
+- L3-06: the 60 ns sentence makes part b) self-contained; the graded value is not given in the task.
+- pendulum-dots capture: dots legible, both extremes readable, no mean or range marked.

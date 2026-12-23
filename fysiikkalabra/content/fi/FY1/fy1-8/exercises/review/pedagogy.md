@@ -1,8 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0c08a8eec855e722
+CONTENT-HASH: 1822e52d5ca3bff0
+
 ## Blocking
+
 ## Polish
+- none
+
 ## Checked
-- delta L1-07: "vaikuttaa heilahdusaikaan" is correct, tighter Finnish than "heilahdusajan pituuteen"; the question and the concept tested are unchanged, and the feedback still fits.
-- delta L1-07: answer, correct choice and the solution's quotation use identical text.
-- delta L1-07: the shorter correct option is now close in length to two distractors, so length does not single it out.
+- Delta only: L2-03 positions 110 cm and 362 cm, exact flag on the repeat count.
+- L2-03: slope still 0,42 m/s; the solution is followable, and the clear intercept 0,26 m now shows why s2 : t2 gives the wrong speed.
+- Exact matching suits the whole number of repeats (4).

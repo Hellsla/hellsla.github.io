@@ -354,7 +354,7 @@
         "Sanon, että tyhjiössä nopeus kasvaa joka sekunti saman verran, noin $9{,}81\\,\\text{m/s}$, ja nimeän tämän putoamiskiihtyvyydeksi $g$.",
         "Sanon taulukon luvuilla, että tyhjiössä eri massaisten pallojen nopeudet ovat samat.",
         "Sanon, että ilmassa nopeus jää pienemmäksi kuin $g\\,t$ ja että ero on suurempi kevyellä pallolla.",
-        "Sanon, että luvut ovat simulaation mallin arvoja, en mittauksia."
+        "Sanon, että luvut ovat simulaation mallin arvoja, eivät mittauksia."
       ],
       "model": "Simulaation mallin arvojen mukaan nopeus kasvaa tyhjiössä joka sekunti saman verran. Hetkillä $1{,}0\\,\\text{s}$, $2{,}0\\,\\text{s}$ ja $3{,}0\\,\\text{s}$ nopeus oli noin $9{,}8\\,\\text{m/s}$, $19{,}6\\,\\text{m/s}$ ja $29{,}4\\,\\text{m/s}$. Nopeuden kasvu sekunnissa on siis vakio, $g = 9{,}81\\,\\text{m/s}^2$, ja nopeus on $v = g\\,t$. Mallissa pallon massa ei vaikuttanut. Kun pallon B massa vaihtui, sen nopeus oli joka rivillä sama kuin pallon A nopeus. Ilmassa nopeus jäi pienemmäksi kuin $g\\,t$. Hetkellä $4{,}0\\,\\text{s}$ kevyen pallon ($0{,}1\\,\\text{kg}$) nopeus oli vain noin $10{,}5\\,\\text{m/s}$. Raskaan pallon ($10\\,\\text{kg}$) nopeus oli noin $37{,}5\\,\\text{m/s}$, ja kaavan arvo on $39{,}2\\,\\text{m/s}$. Pallot olivat samankokoiset. Siksi ero tulee ilmanvastuksesta: se hidastaa sitä enemmän, mitä pienempi massa on. Massa vaikuttaa vain siksi, että ilma on mukana. Kokeiden 1 ja 2 luvut ovat simulaation mallin arvoja. Ne toistavat kaavan $v = g\\,t$ eivätkä todista sitä. Ilman vaikutus näkyy vasta kokeessa 3."
     },
@@ -524,7 +524,7 @@
       "mistakes": [
         {
           "value": 11.0,
-          "feedback": "Jaoit suoraan luvulla $108$ etkä muuntanut nopeutta yksikköön $\\text{m/s}$. Putoamiskiihtyvyys $g$ on yksikössä $\\text{m/s}^2$. Nopeuden pitää siis olla yksikössä $\\text{m/s}$."
+          "feedback": "Jaoit luvun $108$ suoraan luvulla $g$ etkä muuntanut nopeutta yksikköön $\\text{m/s}$. Putoamiskiihtyvyys $g$ on yksikössä $\\text{m/s}^2$. Nopeuden pitää siis olla yksikössä $\\text{m/s}$."
         },
         {
           "value": 30,

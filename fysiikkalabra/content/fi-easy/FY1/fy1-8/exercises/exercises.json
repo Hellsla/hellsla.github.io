@@ -206,7 +206,7 @@
     {
       "id": "fy1-8-L2-03",
       "level": 2,
-      "text": "Mittauspöytäkirjassa auton paikka on $90\\,\\text{cm}$, kun aikaa on kulunut $2{,}0\\,\\text{s}$. Kun aikaa on kulunut $8{,}0\\,\\text{s}$, paikka on $342\\,\\text{cm}$. Oleta liike tasaiseksi. Mikä on auton nopeus? Vastaa yksikössä m/s.",
+      "text": "Mittauspöytäkirjassa auton paikka on $110\\,\\text{cm}$, kun aikaa on kulunut $2{,}0\\,\\text{s}$. Kun aikaa on kulunut $8{,}0\\,\\text{s}$, paikka on $362\\,\\text{cm}$. Oleta liike tasaiseksi. Mikä on auton nopeus? Vastaa yksikössä m/s.",
       "answer": 0.42,
       "unit": "m/s",
       "tolerance": 0.02
@@ -363,9 +363,10 @@
       "id": "fy1-8-L3-03",
       "level": 3,
       "text": "Tutkimukseen on varattu $60\\,\\text{min}$. Laitteiden kasaamiseen ja testaamiseen menee $12\\,\\text{min}$. Mittaus tehdään kuudella eri matkalla. Jokainen mittauskerta kestää $2{,}0\\,\\text{min}$. Tähän aikaan kuuluu myös palautus alkuun ja kirjaaminen. Jokaisella matkalla on yhtä monta toistoa. Kuinka monta toistoa jokaiselle matkalle ehtii?",
-      "answer": 4.0,
+      "answer": 4,
       "unit": "toistoa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy1-8-L3-04",

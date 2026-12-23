@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b189d2c1de2f8d16
+CONTENT-HASH: efc26bf050d5fc7e
 
 ## Blocking
 
 ## Polish
+- none
 
 ## Checked
-- Delta only: two L1-07 distractors and the matching solution text agree word for word with exercises.json; the correct option matches the answer.
-- The longer distractors stay clearly non-testable questions; level unchanged.
+- Delta only: L2-03 positions 110 cm and 362 cm, exact flag on the repeat count.
+- L2-03: slope still 0,42 m/s; the solution is followable, and the clear intercept 0,26 m now shows why s2 : t2 gives the wrong speed.
+- Exact matching suits the whole number of repeats (4).
+- The reworded "several times as large as" sentences in the solutions are clear.

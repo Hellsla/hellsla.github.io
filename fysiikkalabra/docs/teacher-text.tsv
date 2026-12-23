@@ -2006,3 +2006,78 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy2-6	content/fi/FY2/fy2-6/inquiry.json	ef4f77553a9d6005	8c350bf54b5c707f	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 868 ASIAVIRHEET-FY1-4.md kohta 1, B 871 patch-fy2-inquiry.diff ja B 886)
 2026-12-23	en	fy2-6	content/en/FY2/fy2-6/inquiry.json	4fe19d9936930516	c0957bd33174264c	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 868 ASIAVIRHEET-FY1-4.md kohta 1, B 871 patch-fy2-inquiry.diff ja B 886); en samoissa listoissa tai A1
 2026-12-23	fi-easy	fy2-6	content/fi-easy/FY2/fy2-6/inquiry.json	7d39126fc0eacdf0	8ed9ea0dc656eb19	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 868 ASIAVIRHEET-FY1-4.md kohta 1, B 871 patch-fy2-inquiry.diff ja B 886); fi-easy samoissa listoissa tai A1
+2026-12-23	fi	fy1-3	content/fi/FY1/fy1-3/inquiry.json	f1a804e0dec170c6	bff20c2b30ab1a86	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-4	content/fi/FY1/fy1-4/inquiry.json	af9d47eaec1f30e2	5cac8fa9d76eb23c	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-4	content/fi/FY1/fy1-4/lesson.md	b540940529fc4ec9	b1afbb913784c2b0	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-1	content/fi/FY1/fy1-1/exercises/exercises.json	a8ebd7e037a397c4	c889ec12a8f0f427	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-1	content/fi/FY1/fy1-1/exercises/solutions.md	5a633a86b91fd875	8e84c2e425a07d24	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-3	content/fi/FY1/fy1-3/exercises/exercises.json	233df461ae7fa046	9136f257ec4fae21	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-3	content/fi/FY1/fy1-3/exercises/solutions.md	305cb5bedbb09cc4	5b1c55bcd9c5aabc	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/inquiry.json	fb7407700588cc53	4f5e41e673d13e1a	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/inquiry.json	3ab2aab32f4aaaf2	e3806c3ed1103d1f	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/lesson.md	b973fd66a05d4c02	f647d267bbb83dd1	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	6256788722fc7cab	3f83f54d3ae83b6e	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/solutions.md	dd92f9f1a56749a0	7ec30ce9ad81ab24	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/exercises.json	522070686adff0a9	f35da25ae4db43ab	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/solutions.md	a4c71ba7663e03ea	a1d8dca4369f06ed	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/exit-ticket.json	839d766a7e79985d	396310344180c218	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	en	fy1-3	content/en/FY1/fy1-3/inquiry.json	d2542cf9b6c360c7	bba06e62244bf827	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	en	fy1-3	content/en/FY1/fy1-3/lesson.md	177cb26dc5ddff1d	becdebd260b9f9ed	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/inquiry.json	fd7effe03103ab46	6856344087b29e1b	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/lesson.md	06f11ccbe752b7f4	e3f646d01432c223	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/exercises/exercises.json	1883c51d943ed698	0b648ded169b39ab	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/exercises/solutions.md	69a228e24f9b6ea7	8f4b68edb098bcf9	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	en	fy1-3	content/en/FY1/fy1-3/exercises/exercises.json	1a262fd9ec9b4335	3708d98ff1ec621d	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	en	fy1-3	content/en/FY1/fy1-3/exercises/solutions.md	72fc3a991157fc34	25f17bbf4f34fdc9	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	en	fy1-3	content/en/FY1/fy1-3/figures.json	4604d7def662239f	01684c4e31dd322e	Koottu hyväksyntä B 2026-12-23 867, 868, 871, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-1	content/fi/FY1/fy1-1/inquiry.json	3dd342feaa28755b	5c5b5c790a073c98	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-3	content/fi/FY1/fy1-3/lesson.md	e28d3e39d9089279	af2c24b0e6a4e361	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-8	content/fi/FY1/fy1-8/exit-ticket.json	d3e86b99ccd8459c	c4589c6e6d6f27c4	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-8	content/fi/FY1/fy1-8/inquiry.json	4d9ead857ea17661	0537d296c7492363	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-8	content/fi/FY1/fy1-8/lesson.md	d2718e9f46bba4b2	5816df7e28af049c	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/inquiry.json	226fc75bffa67f80	a1808bbd2833bd96	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/lesson.md	948bb705f4500fe2	581717a151d944d7	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exit-ticket.json	26367288637f4bfd	531ff123cf193af7	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/inquiry.json	1dab4d60c7028624	498eac2a76f854ad	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/lesson.md	3e68d0e3d6cab682	d64f3bf5f7db32d9	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/meta.json	6649fdc93d25b961	01cdf63224446fcd	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/inquiry.json	04f91c39aef1c50e	694553414ac547d1	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	en	fy1-8	content/en/FY1/fy1-8/lesson.md	64de7e063cfde252	9381e21cc6360730	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-5	content/fi/FY1/fy1-5/inquiry.json	4fc14cef412b195c	a51b0c6daf18ba45	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-6	content/fi/FY1/fy1-6/inquiry.json	b6e0fe49c7d48726	ba441a554e3aa8bd	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-2	content/fi/FY1/fy1-2/exercises/solutions.md	13e902551d97d10c	0da9c10ebfc52178	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-8	content/fi/FY1/fy1-8/exercises/exercises.json	48302958637794b7	8f41c56733348e11	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-8	content/fi/FY1/fy1-8/exercises/solutions.md	3ad38532e870bcef	169764ab92befe96	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/inquiry.json	3f7aff83e4c3c0c9	57e761e7f59fe2a8	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/inquiry.json	ee065ff453e7cc4a	5f01bd901b76d222	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/solutions.md	dbd46281a04abfac	099ea752486cd479	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/exercises.json	baaf480254a1797b	bbd9e56e2e240bb9	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/solutions.md	2622b4cb5f5d3dea	23cd7bda44e63aee	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	en	fy1-2	content/en/FY1/fy1-2/inquiry.json	4845112e44d764b4	9ed79dfc49e9d689	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	en	fy1-5	content/en/FY1/fy1-5/inquiry.json	3cb01f8d185be6ae	af39cc0837562125	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	en	fy1-2	content/en/FY1/fy1-2/exercises/solutions.md	05cd013e1bce723b	864ed749d0e18343	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	en	fy1-8	content/en/FY1/fy1-8/exercises/exercises.json	039daed48065f923	7bde84a890e903ae	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	en	fy1-8	content/en/FY1/fy1-8/exercises/solutions.md	32c5db11b42974aa	1aac169da22ec170	Koottu hyväksyntä B 2026-12-23 867, 868, 869, 871, 888, 896, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/inquiry.json	f8c486c73415cff0	a1808bbd2833bd96	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	33a8c15a42fea121	3f83f54d3ae83b6e	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/solutions.md	6f1b608dc6b6610c	7ec30ce9ad81ab24	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/solutions.md	46679cb6745ba314	099ea752486cd479	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/solutions.md	e047bbda6cb65b30	a1d8dca4369f06ed	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/inquiry.json	ea4c9af6d2414179	e3806c3ed1103d1f	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/inquiry.json	e712bcff99f7e8be	57e761e7f59fe2a8	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/lesson.md	3d54ba17106d42ab	d64f3bf5f7db32d9	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/meta.json	26feacec359d556d	01cdf63224446fcd	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/exercises.json	c48c448005537033	bbd9e56e2e240bb9	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/exercises.json	40d6c10cb8751311	bbd9e56e2e240bb9	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/solutions.md	b1b845c4f7393dec	23cd7bda44e63aee	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/exercises/solutions.md	3763b205b0379a33	8f4b68edb098bcf9	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-3	content/en/FY1/fy1-3/exercises/exercises.json	505f2f8a27eb7884	3708d98ff1ec621d	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-3	content/en/FY1/fy1-3/figures.json	9dfe4f4b0043568c	01684c4e31dd322e	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/inquiry.json	f0d29f0d4618b791	6856344087b29e1b	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/lesson.md	cac98bef33f2056f	e3f646d01432c223	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/inquiry.json	2a29da8a1775ef35	6856344087b29e1b	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/exercises/solutions.md	3621a66aca3acbcc	e12c1b4f677f59c3	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/exercises/solutions.md	7227c0ce1a3ecd31	e12c1b4f677f59c3	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-5	content/en/FY1/fy1-5/exercises/exercises.json	c738ff512ec4b6e2	443a6957f58ba9e5	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-5	content/en/FY1/fy1-5/figures.json	f3dfce953c5149fa	f5f9237c69760a60	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-6	content/en/FY1/fy1-6/exercises/exercises.json	a031bfebf31eaba5	39d8dab8b7cbaadb	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)

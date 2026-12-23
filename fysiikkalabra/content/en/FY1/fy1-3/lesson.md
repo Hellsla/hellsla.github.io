@@ -2,7 +2,7 @@
 
 > **Why** do ten students get ten different results for the rolling time of the same ball, even though they all use the same stopwatch?
 
-<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a sloping aluminium channel on a classroom table, with a steel ball rolling down it. In the foreground ten hands hold stopwatches; their hands have stopped at slightly different places, although they timed the same roll." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" data-style="house" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a sloping aluminium channel on a classroom table, with a steel ball rolling down it. In the foreground ten hands hold stopwatches; the stopwatch needles have stopped at slightly different places, although they timed the same roll." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy1/fy1-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

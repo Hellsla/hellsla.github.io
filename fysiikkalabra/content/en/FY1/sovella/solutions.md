@@ -86,7 +86,7 @@ The $0.1\,\text{mm}$ digit shown by the app comes from calculation, when pixels 
 
 The same can be seen in the scatter of the points: on the floor the points deviate from the fitted line by at most about $2\,\text{mm}$, that is, less than one pixel.
 
-The speed was determined from a distance of $1.12\,\text{m}$, whose uncertainty is a few millimetres, that is, less than one per cent, so the speed is given as $v = 0.80\,\text{m/s}$. A least-squares fit gives $0.799\,\text{m/s}$: the third significant figure can still be justified, but the fourth cannot.
+The speed was determined from a distance of $1.12\,\text{m}$, whose uncertainty is a few millimetres, that is, less than one per cent, so the speed is given as $v = 0.80\,\text{m/s}$. A least-squares fit to the points $t \geq 0.4\,\text{s}$ gives $0.800\,\text{m/s}$ and to the points $t \geq 0.6\,\text{s}$ $0.799\,\text{m/s}$: the third significant figure can still be justified, but the fourth cannot.
 
 ### d)
 **Find:** an evaluation of the extrapolation and an explanation for the constant term of the line
