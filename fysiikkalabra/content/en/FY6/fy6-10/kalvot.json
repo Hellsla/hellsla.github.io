@@ -144,7 +144,7 @@
    "cols": "c64",
    "left": [
     {
-     "fig": "fy6-10/influenssi",
+     "fig": "kalvo/influenssi",
      "crop": "0 0 600 348",
      "f": false
     }
@@ -224,7 +224,7 @@
    "cols": "c64",
    "left": [
     {
-     "fig": "fy6-10/kentta",
+     "fig": "kalvo/kentta",
      "crop": "0 0 600 325",
      "f": false
     }
@@ -280,7 +280,7 @@
    "type": "kokeile",
    "id": "etaisyys",
    "title": "Measure: force and distance",
-   "poster": "fy6-10/coulomb",
+   "poster": "kalvo/coulomb",
    "notes": "Charges $+20\\,\\text{nC}$. Read the force at the distances $3.0$, $6.0$ and $12\\,\\text{cm}$ ($4.0$; $1.0$; $0.25\\,\\text{mN}$). Mark the points and switch the horizontal axis to the inverse of the square of the distance. Finally show the field lines."
   },
   {
@@ -311,7 +311,7 @@
    ],
    "right": [
     {
-     "fig": "fy6-10/coulomb",
+     "fig": "kalvo/coulomb",
      "crop": "0 0 600 364",
      "f": false
     }

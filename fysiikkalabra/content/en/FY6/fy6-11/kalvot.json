@@ -92,7 +92,7 @@
    "type": "kokeile",
    "id": "simu",
    "title": "Measure the force at different places",
-   "poster": "fy6-11/plates",
+   "poster": "kalvo/plates",
    "notes": "Change only the height $h$ ($U = 2.0\\,\\text{kV}$, $d = 4.0\\,\\text{cm}$, $q = +2.0\\,\\text{nC}$, $x = 0$). Then change the charge $q$, also to negative."
   },
   {
@@ -133,7 +133,7 @@
    ],
    "right": [
     {
-     "fig": "fy6-11/test",
+     "fig": "kalvo/testivaraus",
      "crop": "10 0 580 310",
      "f": false
     }
@@ -216,7 +216,7 @@
    ],
    "right": [
     {
-     "fig": "fy6-11/plates",
+     "fig": "kalvo/plates",
      "crop": "55 30 530 290",
      "f": false
     }
@@ -283,7 +283,7 @@
    ],
    "right": [
     {
-     "fig": "fy6-11/work",
+     "fig": "kalvo/work",
      "crop": "12 60 590 270",
      "f": false
     }
@@ -364,7 +364,7 @@
    ],
    "right": [
     {
-     "fig": "fy6-11/electron",
+     "fig": "kalvo/electron",
      "crop": "20 70 580 220",
      "f": "r"
     },
