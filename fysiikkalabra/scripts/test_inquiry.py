@@ -315,12 +315,15 @@ UNMEASURED = {"fy3-5": ["koe-1", "koe-2"], "fy4-3": ["exp-1"], "fy4-4": ["exp-1"
               "fy3-11": ["exp-1", "exp-2"], "fy5-1": ["exp-1", "exp-2"], "fy5-10": ["koe-1"], "fy6-1": ["exp-1", "exp-2"],
               "fy7-6": ["koe-1", "koe-2"], "fy8-4": ["koe-1", "koe-2"], "fy8-14": ["koe-1"]}
 SETTLING = {"fy3-3", "fy3-10"}   # a moving average that fills by itself in a couple of seconds: either answer is right just after Alkutila
+# Sims that get simState.pending (docs/inquiry.md) in their course's own pull request: the check starts when the sim has it
+PENDING_LATER = {"fy3-11", "fy5-1", "fy5-10", "fy6-1", "fy7-6", "fy8-4", "fy8-14"}
 
 
 def start_state_checks(pg, lid, ex, loc):
     """Kirjaa just after Alkutila: refused while the reading is not measured, accepted when the state itself is the reading."""
     rows, rec, status = loc.locator(".exp-table tbody tr"), loc.locator(".exp-record"), loc.locator(".exp-status")
     if lid in SETTLING or rec.is_disabled(): return
+    if lid in PENDING_LATER and not pg.evaluate("'pending' in window.simAdapter.get()"): return
     refuse = json.loads((LROOT / "lang" / "fi.json").read_text(encoding="utf-8"))["js"]["exp_no_value"]
     rec.click(); pg.wait_for_timeout(100)
     if ex["id"] in UNMEASURED.get(lid, []):
