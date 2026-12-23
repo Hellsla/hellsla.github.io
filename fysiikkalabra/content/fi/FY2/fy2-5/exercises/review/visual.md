@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 079452e9cc70dc8a
+CONTENT-HASH: 4969eabe7e823409
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: 079452e9cc70dc8a
 - none
 
 ## Checked
-- Delta: only the changed sentence in the task text of fy2-5-L1-10: "Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli 3, valitse seuraava suurempi kymmenpotenssi."
-- Opened fi-fy2-5-L1-10-390.png and -1280.png: wrapping, maths typography and language are fine; no clipping.
+- 390 px: the lämpöarvo choice with the shortened correct option and its feedback; the model answer with the E = Hm chain (aligned, fits).
+- 390 px: the reworded car task text ("ajamiseen hyötyenergiaa").
+- contact-1 (page layout).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -107,7 +107,7 @@ Different ways of producing energy are compared with the same questions:
 - **Environment:** emissions, land use, nature and waste.
 
 ### Electricity production in Finland
-In 2024 Finland produced about $80\,\text{TWh}$ of electricity in total (Statistics Finland). Nuclear power produced the most, wind power about a quarter, and the share of fossil fuels was only a few per cent. The bars are drawn to scale.
+In 2024 Finland produced about $80\,\text{TWh}$ of electricity in total (Statistics Finland). Nuclear power produced the most, wind power about a quarter, and the share of fossil fuels was only a few per cent. Other sources gave $0.8\,\text{TWh}$. The bars are drawn to scale.
 
 <svg data-fig="fi-bars" viewBox="0 0 600 330" role="img" aria-label="Horizontal bar chart of electricity production in Finland in 2024 by energy source in terawatt-hours (Statistics Finland), to scale: nuclear power 31, wind power 20.2, hydropower 14.1, biofuels 9.5, fossil fuels and peat 3.4 and solar power 0.9. The bar for nuclear power is about two fifths of the total production of 79.9." style="max-width:100%;font-size:24px">
   <foreignObject x="168" y="5.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E\ (\text{TWh})$</div></foreignObject>

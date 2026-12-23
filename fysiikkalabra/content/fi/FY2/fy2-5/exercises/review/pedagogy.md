@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 079452e9cc70dc8a
+CONTENT-HASH: 4969eabe7e823409
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md L1-10 Järkevyys — "oppitunnin energiatikapuut" refers to a lesson figure the exercise page does not show; fix: name the chapter or drop the reference, e.g. "Bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$".
+- none
 
 ## Checked
-- Only the changed sentence in the task text of fy2-5-L1-10 was reviewed: the factor-3 rule is clear, the student can apply it, it does not give the answer away, and it agrees with the stated answer and its solution.
+- L1-06: 'Kilogrammasta' keeps meaning; correct option unchanged in content and matches the model answer.
+- L2-04: removing 'liikkumiseen' leaves hyötyenergia 48 MJ per 100 km, which is sufficient and clearer.
