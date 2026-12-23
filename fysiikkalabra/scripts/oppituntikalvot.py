@@ -123,6 +123,11 @@ def f_attr(b, default=True):
     return ' class="f"' if f is True else f' class="f" data-f="{html.escape(str(f))}"'
 
 
+def cropped(svg, b):
+    """"crop": "x y width height" cuts the empty paper away, so the drawing stands larger."""
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="' + b["crop"] + '"', svg, count=1) if "crop" in b else svg
+
+
 def block(b, figs, in_list=False):
     at = f_attr(b)
     add = lambda cls: (at.replace('class="f', f'class="{cls} f') if at else f' class="{cls}"')
@@ -132,13 +137,13 @@ def block(b, figs, in_list=False):
     if "answer" in b: return f'<div{add("ans")}><span class="ans-l">Vastaus</span> <span class="ul2">{md(b["answer"])}</span></div>'
     if "symbols" in b: return f'<dl{add("sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(v)}</dd></div>" for k, v in b["symbols"]) + "</dl>"
     if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('f', True)})}>{md(x)}</li>" for x in b["list"]) + "</ul>"
-    if "fig" in b: return f'<figure{add("fig")}>{re.sub(r'viewBox="[^"]*"', 'viewBox="' + b["crop"] + '"', figs(b["fig"]), count=1) if "crop" in b else figs(b["fig"])}</figure>'
+    if "fig" in b: return f'<figure{add("fig")}>{cropped(figs(b["fig"]), b)}</figure>'
     if "img" in b: return f'<figure{add("fig photo")}><img src="../{html.escape(b["img"])}" alt="{html.escape(b["alt"])}"></figure>'
     if "options" in b:
         out = []
         for i, o in enumerate(b["options"]):
             right = ' data-right="1"' if o.get("right") else ""
-            out.append(f'<li{right}><span class="opt-k">{"ABCD"[i]}</span>{figs(o["fig"])}</li>')
+            out.append(f'<li{right}><span class="opt-k">{"ABCD"[i]}</span>{cropped(figs(o["fig"]), b)}</li>')
         return '<ol class="opts">' + "".join(out) + "</ol>"
     raise ValueError(f"unknown block {sorted(b)}")
 

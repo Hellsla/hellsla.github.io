@@ -12,7 +12,7 @@
     {"type": "ennusta", "id": "ennuste", "title": "Naru katkeaa. Mitä reittiä kiekko kulkee?", "box": "Ennusta",
      "left": [
        {"p": "Kiekko kiertää vastapäivään, ja naru katkeaa merkityssä kohdassa.", "f": false},
-       {"options": [{"fig": "fy5-3/opt-radial"}, {"fig": "fy5-3/opt-curve"}, {"fig": "fy5-3/opt-tangent", "right": true}, {"fig": "fy5-3/opt-between"}], "f": false},
+       {"options": [{"fig": "fy5-3/opt-radial"}, {"fig": "fy5-3/opt-curve"}, {"fig": "fy5-3/opt-tangent", "right": true}, {"fig": "fy5-3/opt-between"}], "crop": "60 35 440 390", "f": false},
        {"p": "**C:** suoraan radan tangentin suuntaan. Mikään voima ei työnnä kiekkoa ulospäin."}
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa sitten simulaatioon."},
@@ -39,17 +39,17 @@
 
     {"type": "tilanne", "id": "naru", "title": "Kiekko narussa",
      "left": [{"fig": "kalvo/puck", "f": false}],
-     "right": [{"fig": "kalvo/puck-fbd"}, {"p": "Naru vetää kiekkoa **kohti tappia**."}],
+     "right": [{"fig": "kalvo/puck-fbd", "crop": "95 10 382 292"}, {"p": "Naru vetää kiekkoa **kohti tappia**."}],
      "notes": "Kuva katsotaan ylhäältä. Pystysuorat voimat, paino ja jään tukivoima, kumoavat toisensa."},
 
     {"type": "tilanne", "id": "auto", "title": "Auto liikenneympyrässä",
-     "left": [{"fig": "kalvo/car", "f": false}],
-     "right": [{"fig": "kalvo/car-fbd"}, {"p": "Renkaisiin vaikuttava **lepokitka** osoittaa kohti keskustaa."}],
+     "left": [{"fig": "kalvo/car", "crop": "92 22 444 406", "f": false}],
+     "right": [{"fig": "kalvo/car-fbd", "crop": "88 8 388 296"}, {"p": "Renkaisiin vaikuttava **lepokitka** osoittaa kohti keskustaa."}],
      "notes": "Kysy: mitä tapahtuisi, jos tie olisi täysin liukas?"},
 
     {"type": "tilanne", "id": "satelliitti", "title": "Satelliitti radallaan",
      "left": [{"fig": "kalvo/sat", "f": false}],
-     "right": [{"fig": "kalvo/sat-fbd"}, {"p": "Maan **vetovoima** kääntää satelliitin nopeutta koko ajan."}],
+     "right": [{"fig": "kalvo/sat-fbd", "crop": "95 10 382 292"}, {"p": "Maan **vetovoima** kääntää satelliitin nopeutta koko ajan."}],
      "notes": "Ilman voimaa satelliitti jatkaisi suoraan tangentin suuntaan."},
 
     {"type": "muistiinpano", "id": "ratanopeus", "title": "Kierrosaika ja ratanopeus",
