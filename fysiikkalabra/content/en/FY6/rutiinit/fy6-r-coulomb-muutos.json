@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "How the Coulomb force changes",
+ "variantit": {
+  "etaisyys": {
+   "tilanne": "The electric force between two small charged balls is ${{F}}\\,\\text{mN}$ when they are ${{r1}}\\,\\text{cm}$ apart. The distance is changed to ${{r2}}\\,\\text{cm}$ and the charges stay the same.",
+   "kysymys": "What is the force now?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F_1={{F}}\\,\\text{mN}$, $r_1={{r1}}\\,\\text{cm}$ and $r_2={{r2}}\\,\\text{cm}$. Asked: $F_2$.",
+    "**Principle.** By Coulomb's law the force is inversely proportional to the square of the distance.",
+    "**Formula.** $F=k\\dfrac{\\lvert q_1q_2\\rvert}{r^2}$, so $\\dfrac{F_2}{F_1}=\\left(\\dfrac{r_1}{r_2}\\right)^2$.",
+    "**Conversion.** The units cancel in the ratio of the distances.",
+    "**Substitution.** $F_2={{F}}\\,\\text{mN}\\cdot\\left(\\dfrac{ {{r1}}\\,\\text{cm} }{ {{r2}}\\,\\text{cm} }\\right)^2$",
+    "**Answer.** $F_2={{a}}\\,\\text{mN}$. The distances have two significant figures.",
+    "**Check.** When the distance grows the force falls, and the other way round."
+   ]
+  },
+  "varaukset": {
+   "tilanne": "The electric force between two small charged balls is ${{F}}\\,\\text{mN}$. The charge of one ball is multiplied by ${{k1}}$ and that of the other by ${{k2}}$. The distance does not change.",
+   "kysymys": "What is the force now?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F_1={{F}}\\,\\text{mN}$ and the factors of the charges ${{k1}}$ and ${{k2}}$. Asked: $F_2$.",
+    "**Principle.** By Coulomb's law the force is directly proportional to the product of the charges.",
+    "**Formula.** $F=k\\dfrac{\\lvert q_1q_2\\rvert}{r^2}$, so $F_2=a_1a_2F_1$, where $a_1$ and $a_2$ are the factors of the charges.",
+    "**Conversion.** No unit conversions are needed.",
+    "**Substitution.** $F_2={{k1}}\\cdot {{k2}}\\cdot {{F}}\\,\\text{mN}$",
+    "**Answer.** $F_2={{a}}\\,\\text{mN}$. The factors have two significant figures.",
+    "**Check.** Both factors are above one, so the force grows."
+   ]
+  }
+ },
+ "virheet": {
+  "etaisyys-lineaarinen": "The force is not inversely proportional to the distance but to its square.",
+  "etaisyys-vaarin": "The ratio is the wrong way round: when the distance grows, the force falls.",
+  "varaukset-summa": "The factors were added. The force is proportional to the product of the charges, so the factors are multiplied.",
+  "varaukset-yksi": "Only one charge was taken into account. Both charges change."
+ }
+}
