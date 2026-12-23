@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 28e2e5b939c46613
+CONTENT-HASH: 8288a2673b7fead6
 
 ## Blocking
 
@@ -7,8 +7,9 @@ None.
 
 ## Polish
 
-None.
+- investigation.md line 263: "Pidä kiinni akselin kahvasta, kunnes naru kannattaa renkaan" comes after "havainnoi"; it would read in order before "Ripusta".
+- Safety proposal, teacher decides: the string check and hold are in the partly guided box only, though the independent mode also does the extension; they could go into the Turvallisuus paragraph (line 256).
 
 ## Checked (delta, 2026-12-23)
 
-Delta diff and teacher page. No FY5 lesson mentions angular velocity, so the new "missing" text is true; fy5-1 supports the torque link. Recomputed the H and L systematic term in 2g/a; consistent with the rest of the uncertainty steps. No page captures opened.
+String check, hanging demonstration and hold instruction are followable and contradict nothing; equipment (handles, string) agrees.
