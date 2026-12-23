@@ -10,9 +10,9 @@ Ei liitetty sivuille. Opettajan hyväksyntä puuttuu. Kontaktiarkki: `kontaktiar
 
 NYT: ”Kun neste on levossa, noste osoittaa pystysuoraan ylös.”
 
-UUSI: ”Kun neste on levossa, noste osoittaa pystysuoraan ylös. Kuvassa näkyvät veden aiheuttamat painevoimat upotettuun kuutioon.”
+UUSI: ”Kun neste on levossa, noste osoittaa pystysuoraan ylös. Kuvassa näkyvät hydrostaattisen paineen aiheuttamat voimat upotettuun kuutioon.”
 
-**Vaihtoteksti:** Vesiastiaan kokonaan upotettu kuutio ja veden siihen kohdistamat painevoimat punaisina nuolina; nuolen pituus on verrannollinen syvyyteen. Yläpintaan kohdistuu lyhyt voima alas ja alapintaan pidempi voima ylös. Kummallakin sivulla on kaksi nuolta kuutiota kohti, alemmat pidempiä, ja vastakkaiset nuolet ovat yhtä pitkät. Oikealla yhteenlaskun tulos: noste ylös, pituudeltaan alapinnan ja yläpinnan nuolten erotus.
+**Vaihtoteksti:** Vesiastiaan kokonaan upotettu kuutio ja veden siihen kohdistamat painevoimat punaisina nuolina; nuolen pituus on verrannollinen syvyyteen. Yläpintaan kohdistuu lyhyt voima alas ja alapintaan pidempi voima ylös. Kummallakin sivulla on kaksi nuolta kuutiota kohti, alemmat pidempiä, ja vastakkaiset nuolet ovat yhtä pitkät. Ylä- ja alapinnalle on piirretty kolme nuolta. Oikealla noste ylös: sen pituus on yhden alapinnan nuolen ja yhden yläpinnan nuolen erotus.
 
 **Nimiöt:** $\overline{F}_\text{ylä}$ · $\overline{F}_\text{ala}$ · $\text{veden pinta}$ · $\text{yhteensä:}$ · $\overline{F}_\text{noste}$ · $\text{sivuvoimat}$ · $\text{kumoutuvat}$
 
@@ -44,9 +44,9 @@ Kaappaukset: `ohitus-360.png`, `ohitus-1280.png`.
 
 NYT: ”Kun ilmanvastus on pieni, kiihtyvyys on koko lennon ajan g = 9,81 m/s² alaspäin. Toinen virhe on …” (yksi kappale)
 
-UUSI: ”Kun ilmanvastus on pieni, kiihtyvyys on koko lennon ajan g = 9,81 m/s² alaspäin, myös lakipisteessä.” → kuva → ”Toinen virhe on …” omaksi kappaleekseen.
+UUSI: ”Kun ilmanvastus on pieni, kiihtyvyys on koko lennon ajan g = 9,81 m/s² alaspäin, myös lakipisteessä. Kuvaajissa suunta ylös on positiivinen.” → kuva → ”Toinen virhe on …” omaksi kappaleekseen.
 
-**Vaihtoteksti:** Ylös heitetty pallo kolmella hetkellä ja sen kuvaajat. Ylhäällä pallo nousussa, lakipisteessä ja laskussa. Nopeusnuoli osoittaa nousussa ylös, lakipisteessä nopeus on nolla ja laskussa nuoli osoittaa alas yhtä pitkänä kuin nousussa. Kiihtyvyysnuoli osoittaa kaikissa kolmessa alas ja on yhtä pitkä. Keskellä (t, v)-kuvaaja: laskeva suora arvosta 10 m/s arvoon −10 m/s, ja se leikkaa aika-akselin lakipisteen hetkellä 1,02 s. Alhaalla (t, a)-kuvaaja: vaakasuora suora arvossa −9,81 m/s² koko lennon ajan, myös lakipisteessä.
+**Vaihtoteksti:** Ylös heitetty pallo kolmella hetkellä ja sen kuvaajat. Ylhäällä pallo nousussa, lakipisteessä ja laskussa. Nopeusnuoli osoittaa nousussa ylös, lakipisteessä nopeus on nolla ja laskussa nuoli osoittaa alas yhtä pitkänä kuin nousussa. Kiihtyvyysnuoli osoittaa kaikissa kolmessa alas ja on yhtä pitkä. Keskellä (t, v)-kuvaaja: laskeva suora arvosta 10 m/s arvoon −10 m/s, ja se leikkaa aika-akselin lakipisteen hetkellä 1,02 s. Alhaalla (t, a)-kuvaaja: vaakasuora suora arvossa −9,81 m/s² koko lennon ajan, myös lakipisteessä. Kuvaajissa suunta ylös on positiivinen.
 
 **Nimiöt:** $\overline{v}$ · $\overline{a}$ · $\text{nousu}$ · $\overline{v} = \overline{0}$ · $\text{lakipiste}$ · $\text{lasku}$ · $-10$ · $0$ · $10$ · $t\ (\text{s})$ · $v\ (\text{m/s})$ · $a\ (\text{m/s}^2)$ · $0{,}5$ · $1{,}0$ · $1{,}5$ · $2{,}0$ · $a = -9{,}81\,\text{m/s}^2$
 
@@ -80,9 +80,9 @@ Kaappaukset: `rinne-360.png`, `rinne-1280.png`.
 
 NYT: (ei lausetta)
 
-UUSI: ”Sama menetelmä toimii, kun molemmat kappaleet ovat vaakapinnalla: vetävä voima kuuluu vain sen kappaleen voimakuvioon, jota vedetään.”
+UUSI: ”Sama menetelmä toimii, kun molemmat kappaleet ovat vaakapinnalla. Kuvassa kitka ja ilmanvastus jätetään huomiotta: vetävä voima kuuluu vain sen kappaleen voimakuvioon, jota vedetään.”
 
-**Vaihtoteksti:** Kaksi narulla yhdistettyä pulkkaa jäällä. Ylhäällä tilannekuva: oikeanpuoleista etupulkkaa, massa m1, vedetään oikealle voimalla F, ja sen perässä kulkee takapulkka, massa m2. Alhaalla kummankin oma voimakuvio mittakaavassa. Takapulkkaan vaikuttavat paino G2, tukivoima N2 ja eteenpäin narun jännitysvoima T2. Etupulkkaan vaikuttavat paino G1, tukivoima N1, eteenpäin vetävä voima F ja taaksepäin narun jännitysvoima T1, yhtä suuri kuin T2 ja selvästi lyhyempi kuin F. Vetävä voima F on vain etupulkan kuviossa.
+**Vaihtoteksti:** Kaksi narulla yhdistettyä pulkkaa jäällä; kitka ja ilmanvastus jätetään huomiotta. Ylhäällä tilannekuva: oikeanpuoleista etupulkkaa, massa m1, vedetään oikealle voimalla F, ja sen perässä kulkee takapulkka, massa m2. Alhaalla kummankin oma voimakuvio mittakaavassa. Takapulkkaan vaikuttavat paino G2, tukivoima N2 ja eteenpäin narun jännitysvoima T2. Etupulkkaan vaikuttavat paino G1, tukivoima N1, eteenpäin vetävä voima F ja taaksepäin narun jännitysvoima T1, yhtä suuri kuin T2 ja selvästi lyhyempi kuin F. Vetävä voima F on vain etupulkan kuviossa.
 
 **Nimiöt:** $\text{tilannekuva}$ · $m_2$ · $m_1$ · $\overline{F}$ · $\overline{a}$ · $\text{voimakuvio: takapulkka}$ · $\text{voimakuvio: etupulkka}$ · $\overline{G}_{2}$ · $\overline{N}_{2}$ · $\overline{T}_{2}$ · $\overline{G}_{1}$ · $\overline{N}_{1}$ · $\overline{T}_{1}$
 

@@ -12,7 +12,7 @@ def noste():
     f = Fig("tk4-noste", 420, "Vesiastiaan kokonaan upotettu kuutio ja veden siihen kohdistamat painevoimat punaisina nuolina; "
             "nuolen pituus on verrannollinen syvyyteen. Yläpintaan kohdistuu lyhyt voima alas ja alapintaan pidempi voima ylös. "
             "Kummallakin sivulla on kaksi nuolta kuutiota kohti, alemmat pidempiä, ja vastakkaiset nuolet ovat yhtä pitkät. "
-            "Oikealla yhteenlaskun tulos: noste ylös, pituudeltaan alapinnan ja yläpinnan nuolten erotus.")
+            "Ylä- ja alapinnalle on piirretty kolme nuolta. Oikealla noste ylös: sen pituus on yhden alapinnan nuolen ja yhden yläpinnan nuolen erotus.")
     ys, x0, a = 56, 130, 150            # pinta, kuution vasen reuna, särmä
     top = 150; bot = top + a
     k = 0.36                            # nuolen pituus / syvyys (kuvayksikköinä)
@@ -90,7 +90,7 @@ def heitto():
             "laskussa. Nopeusnuoli osoittaa nousussa ylös, lakipisteessä nopeus on nolla ja laskussa nuoli osoittaa alas yhtä "
             "pitkänä kuin nousussa. Kiihtyvyysnuoli osoittaa kaikissa kolmessa alas ja on yhtä pitkä. Keskellä (t, v)-kuvaaja: "
             "laskeva suora arvosta 10 m/s arvoon −10 m/s, ja se leikkaa aika-akselin lakipisteen hetkellä 1,02 s. Alhaalla "
-            "(t, a)-kuvaaja: vaakasuora suora arvossa −9,81 m/s² koko lennon ajan, myös lakipisteessä.")
+            "(t, a)-kuvaaja: vaakasuora suora arvossa −9,81 m/s² koko lennon ajan, myös lakipisteessä. Kuvaajissa suunta ylös on positiivinen.")
     xs = [110, 300, 490]; base = 232; Y = lambda h: base - h * 30
     f.line(30, base + 16, 570, base + 16, INK, 2.5)
     for x, v, h, name in zip(xs, vs, hs, ("nousu", "lakipiste", "lasku")):
@@ -167,7 +167,7 @@ def pulkat():
     a = F / (m1 + m2); T = m2 * a
     assert (a, T) == (4.0, 6.0)
     k = 5.0                          # kuvayksikköä / N
-    f = Fig("tk4-pulkat", 520, "Kaksi narulla yhdistettyä pulkkaa jäällä. Ylhäällä tilannekuva: oikeanpuoleista etupulkkaa, massa "
+    f = Fig("tk4-pulkat", 520, "Kaksi narulla yhdistettyä pulkkaa jäällä; kitka ja ilmanvastus jätetään huomiotta. Ylhäällä tilannekuva: oikeanpuoleista etupulkkaa, massa "
             "m1, vedetään oikealle voimalla F, ja sen perässä kulkee takapulkka, massa m2. Alhaalla kummankin oma voimakuvio "
             "mittakaavassa. Takapulkkaan vaikuttavat paino G2, tukivoima N2 ja eteenpäin narun jännitysvoima T2. Etupulkkaan "
             "vaikuttavat paino G1, tukivoima N1, eteenpäin vetävä voima F ja taaksepäin narun jännitysvoima T1, yhtä suuri kuin T2 "

@@ -8,7 +8,7 @@ Ei liitetty sivuille. Opettajan hyväksyntä puuttuu. Kontaktiarkki: `kontaktiar
 
 **Johdantolause:**
 
-Johdantolausetta ei tarvita.
+UUSI: ”Kuvassa on b-kohdan tilanne: tikkaat ovat liukumisen rajalla. a-kohdassa henkilön paino alkaa tikkaiden keskeltä, ja kitka ja seinän tukivoima ovat lyhyemmät.”
 
 **Vaihtoteksti:** Seinää vasten nojaavien tikkaiden voimakuvio liukumisen rajalla, voimat mittakaavassa. Tikkaat ovat 65 asteen kulmassa lattiaan. Alapäässä lattian tukivoima N osoittaa ylös ja lepokitka vaakasuoraan kohti seinää. Yläpäässä seinän tukivoima N_s osoittaa vaakasuoraan seinästä poispäin ja on yhtä pitkä kuin kitka. Tikkaiden paino G_t osoittaa alas tikkaiden keskeltä ja henkilön paino G_h alas kohdasta, joka on matkan s = 4,58 m päässä alapäästä. Alla momenttipisteen O eli alapään suhteen varret: s kertaa cos α henkilön painolle ja L kertaa sin α seinän voimalle.
 
@@ -40,13 +40,13 @@ Kaappaukset: `huojunta-360.png`, `huojunta-1280.png`.
 
 **Johdantolause:**
 
-Johdantolausetta ei tarvita.
+UUSI: ”Kuvassa polku on 4,0 m kaiuttimien edessä; hiljaisten kohtien lukumäärä ei riipu etäisyydestä.”
 
 **Vaihtoteksti:** Kuvaaja mittakaavassa: matkaero Δs metreinä kuulijan paikan x funktiona, kun x on mitattu keskinormaalilta polkua pitkin ja polku on 4,0 m kaiuttimien edessä. Käyrä on V-muotoinen: nolla kohdassa x = 0 ja nousee kummallakin puolella loiveten kohti kaiuttimien väliä 3,0 m, jota se ei saavuta. Vaakaviivat ovat matkaeroilla 0,5 m, 1,5 m ja 2,5 m. Käyrä leikkaa kunkin kahdesti, yhteensä kuusi hiljaista kohtaa.
 
 **Nimiöt:** $-5$ · $0$ · $5$ · $10$ · $1$ · $2$ · $3$ · $x\ (\text{m})$ · $\Delta s\ (\text{m})$ · $d = 3{,}0\,\text{m}$ · $\tfrac{1}{2}\lambda$ · $\tfrac{3}{2}\lambda$ · $\tfrac{5}{2}\lambda$ · $\text{punaiset pisteet: hiljaiset kohdat}$
 
-**Huom:** Polun etäisyys 4,0 m on kuvan oma oletus (tehtävä ei anna sitä; lukumäärä 6 ei riipu siitä). Se on vain vaihtotekstissä. Liitettäessä ratkaisuun kannattaa lisätä: ”Kuvassa polku on 4,0 m kaiuttimien edessä.”
+**Huom:** Polun etäisyys 4,0 m on kuvan oma oletus (tehtävä ei anna sitä; lukumäärä 6 ei riipu siitä). 
 
 Kaappaukset: `matkaero-360.png`, `matkaero-1280.png`.
 
@@ -60,11 +60,11 @@ NYT: (ei lausetta)
 
 UUSI: ”Kun tsunami tulee matalaan veteen, sen jaksonaika säilyy. Koska λ = vT, aallonpituus lyhenee samassa suhteessa kuin nopeus pienenee.”
 
-**Vaihtoteksti:** Poikkileikkaus: tsunami tulee syvältä mereltä rantaan. Merenpohja nousee portaittain: syvyys on 4000 m, sitten 1000 m ja lopuksi 50 m. Kullakin osuudella on piirretty yksi aallonpituus samassa vaakamittakaavassa: 200 km, 100 km ja 22 km. Nopeus pienenee 198 metristä sekunnissa 99 ja 22 metriin sekunnissa, aallonpituus lyhenee samassa suhteessa ja aallonkorkeus kasvaa. Jaksonaika on kaikilla osuuksilla sama, noin 17 minuuttia. Syvyydet ja aallonkorkeudet eivät ole mittakaavassa.
+**Vaihtoteksti:** Poikkileikkaus: tsunami tulee syvältä mereltä rantaan. Merenpohja nousee portaittain: syvyys on 4000 m, sitten 1000 m ja lopuksi 40 m. Kullakin osuudella on piirretty yksi aallonpituus samassa vaakamittakaavassa: 200 km, 100 km ja 20 km. Aalto etenee kohti rantaa, ja sen nopeus pienenee 198 metristä sekunnissa 99 ja 20 metriin sekunnissa, aallonpituus lyhenee samassa suhteessa ja aallonkorkeus kasvaa. Jaksonaika on kaikilla osuuksilla sama, noin 17 minuuttia. Syvyydet ja aallonkorkeudet eivät ole mittakaavassa.
 
-**Nimiöt:** $\lambda = 200\,\text{km}$ · $\lambda = 100\,\text{km}$ · $\lambda = 22\,\text{km}$ · $\text{jaksonaika sama:}\ T \approx 17\,\text{min}$ · $198\,\text{m/s}$ · $99\,\text{m/s}$ · $22\,\text{m/s}$ · $h = 4000\,\text{m}$ · $1000\,\text{m}$ · $50\,\text{m}$ · $\text{syvyys ja korkeus eivät ole mittakaavassa}$
+**Nimiöt:** $\lambda = 200\,\text{km}$ · $\lambda = 100\,\text{km}$ · $\lambda = 20\,\text{km}$ · $\text{jaksonaika sama:}\ T \approx 17\,\text{min}$ · $h = 4000\,\text{m}$ · $h = 1000\,\text{m}$ · $h = 40\,\text{m}$ · $v = 198\,\text{m/s}$ · $v = 99\,\text{m/s}$ · $v = 20\,\text{m/s}$ · $\text{aallon nopeus}\ v$ · $\text{syvyys ja korkeus eivät ole mittakaavassa}$
 
-**Huom:** Aallonpituudet ovat mittakaavassa, syvyydet ja korkeudet eivät. Aallonkorkeuden kasvu on kaaviomainen (Greenin lain suunta, h^(-1/4)).
+**Huom:** Aallonpituudet ovat mittakaavassa, syvyydet ja korkeudet eivät. Aallonkorkeuden kasvu on kaaviomainen (Greenin lain suunta, h^(-1/4)). Matalin syvyys on 40 m, ei 50 m, jotta kuva ei anna erään fy5-17:n tehtävän vastausta.
 
 Kaappaukset: `tsunami-ranta-360.png`, `tsunami-ranta-1280.png`.
 
@@ -76,9 +76,9 @@ Kaappaukset: `tsunami-ranta-360.png`, `tsunami-ranta-1280.png`.
 
 Johdantolausetta ei tarvita.
 
-**Vaihtoteksti:** Ylhäällä ultraäänianturi iholla ja syvin kuvattava kohta 20 cm:n syvyydessä; pulssi kulkee 20 cm alas ja kaiku 20 cm takaisin, yhteensä 40 cm. Alhaalla aikajana mittakaavassa: ensimmäinen pulssi lähtee hetkellä 0, sen kaiku syvimmästä kohdasta palaa 260 µs:n kuluttua, ja vasta silloin saa lähteä seuraava pulssi. Seuraava kaiku palaa hetkellä 519 µs. Pulssi 2 ja kaiku 1 ovat samalla hetkellä; ne on piirretty vierekkäin.
+**Vaihtoteksti:** Ylhäällä ultraäänianturi iholla ja syvin kuvattava kohta 20 cm:n syvyydessä; pulssi kulkee 20 cm alas ja kaiku 20 cm takaisin, yhteensä 40 cm. Alhaalla aikajana mittakaavassa: ensimmäinen pulssi lähtee hetkellä 0, sen kaiku syvimmästä kohdasta palaa 260 µs:n kuluttua, ja vasta silloin saa lähteä seuraava pulssi. Seuraava kaiku palaa hetkellä 520 µs. Kaiku 1 saapuu juuri ennen kuin pulssi 2 lähtee.
 
-**Nimiöt:** $\text{anturi}$ · $\text{syvin kohta}$ · $\text{pulssi}$ · $\text{kaiku}$ · $d = 20\,\text{cm}$ · $t\ (\mu\text{s})$ · $0$ · $260$ · $519$ · $\text{pulssi 1}$ · $\text{pulssi 2}$ · $\text{kaiku 1}$ · $\text{kaiku 2}$ · $t = \tfrac{2d}{v} \approx 260\,\mu\text{s}$
+**Nimiöt:** $\text{anturi}$ · $\text{syvin kohta}$ · $\text{pulssi}$ · $\text{kaiku}$ · $d = 20\,\text{cm}$ · $t\ (\mu\text{s})$ · $0$ · $260$ · $520$ · $\text{pulssi 1}$ · $\text{pulssi 2}$ · $\text{kaiku 1}$ · $\text{kaiku 2}$ · $t = \tfrac{2d}{v} \approx 260\,\mu\text{s}$
 
 **Huom:** Kuva näyttää 260 µs eikä pyöristettyä pulssitaajuutta, joten loppulukuraportin löydös 2 (3,9 vs. 3,8 kHz) ei vaikuta siihen.
 

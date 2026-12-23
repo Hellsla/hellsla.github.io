@@ -131,14 +131,14 @@ def matkaero():
 
 def tsunami_ranta():
     """Jaksonaika säilyy: λ = vT, v = √(gh). λ mittakaavassa, syvyydet ja aallonkorkeus eivät."""
-    hs = [4000, 1000, 50]
+    hs = [4000, 1000, 40]
     vs = [math.sqrt(g * h) for h in hs]
     T = 200e3 / vs[0]
     lams = [v * T / 1000 for v in vs]
-    assert [round(l) for l in lams] == [200, 100, 22] and round(T / 60) == 17
+    assert [round(l) for l in lams] == [200, 100, 20] and round(T / 60) == 17
     f = Fig("tk5-tsunami", 420, "Poikkileikkaus: tsunami tulee syvältä mereltä rantaan. Merenpohja nousee portaittain: syvyys on "
-            "4000 m, sitten 1000 m ja lopuksi 50 m. Kullakin osuudella on piirretty yksi aallonpituus samassa vaakamittakaavassa: "
-            "200 km, 100 km ja 22 km. Nopeus pienenee 198 metristä sekunnissa 99 ja 22 metriin sekunnissa, aallonpituus lyhenee "
+            "4000 m, sitten 1000 m ja lopuksi 40 m. Kullakin osuudella on piirretty yksi aallonpituus samassa vaakamittakaavassa: "
+            "200 km, 100 km ja 20 km. Aalto etenee kohti rantaa, ja sen nopeus pienenee 198 metristä sekunnissa 99 ja 20 metriin sekunnissa, aallonpituus lyhenee "
             "samassa suhteessa ja aallonkorkeus kasvaa. Jaksonaika on kaikilla osuuksilla sama, noin 17 minuuttia. Syvyydet ja "
             "aallonkorkeudet eivät ole mittakaavassa.")
     k = 440 / sum(lams)                     # kuvayksikköä / km
@@ -171,14 +171,18 @@ def tsunami_ranta():
     f.line(xs[2], 84, xs[3], 84, INK, 2)
     for x in (xs[2], xs[3]): f.line(x, 76, x, 92, INK, 2)
     f.line(xs[3], 92, xs[3], sea, MUTED, 1.5, "4 5")
-    f.tex(590, 40, r"\lambda = 22\,\text{km}", "end"); f.line(530, 56, (xs[2] + xs[3]) / 2, 80, INK, 1.5)
+    f.tex(590, 40, r"\lambda = 20\,\text{km}", "end"); f.line(530, 56, (xs[2] + xs[3]) / 2, 80, INK, 1.5)
     f.tex(x0, 20, r"\text{jaksonaika sama:}\ T \approx 17\,\text{min}", "start", MUTED)
-    f.tex((xs[0] + xs[1]) / 2, 228, r"198\,\text{m/s}", "middle", COLD)
-    f.tex((xs[1] + xs[2]) / 2, 204, r"99\,\text{m/s}", "middle", COLD)
-    f.tex(535, 122, r"22\,\text{m/s}", "middle", COLD)
-    f.tex((xs[0] + xs[1]) / 2, 356, r"h = 4000\,\text{m}", "middle")
-    f.tex((xs[1] + xs[2]) / 2, 290, r"1000\,\text{m}", "middle")
-    f.tex(535, 214, r"50\,\text{m}", "middle")
+    def depthline(x, i):
+        f.arrow(x, sea + depth[i] / 2, x, sea, INK, 2, 10); f.arrow(x, sea + depth[i] / 2, x, sea + depth[i], INK, 2, 10)
+    depthline(56, 0); depthline(xs[1] + 10, 1); depthline(500, 2)
+    f.tex(66, 300, r"h = 4000\,\text{m}", "start")
+    f.tex(xs[1] + 15, 228, r"h = 1000\,\text{m}", "start")
+    f.tex(535, 214, r"h = 40\,\text{m}", "middle")
+    f.tex((xs[0] + xs[1]) / 2 + 20, 224, r"v = 198\,\text{m/s}", "middle", COLD)
+    f.tex(xs[1] + 15, 198, r"v = 99\,\text{m/s}", "start", COLD)
+    f.tex(532, 122, r"v = 20\,\text{m/s}", "middle", COLD)
+    f.tex(150, 118, r"\text{aallon nopeus}\ v", "middle", COLD); f.arrow(250, 118, 320, 118, COLD, 3, 13)
     f.tex(300, 400, r"\text{syvyys ja korkeus eivät ole mittakaavassa}", "middle", MUTED)
     return f.svg()
 
@@ -191,7 +195,7 @@ def pulssit():
     f = Fig("tk5-pulssit", 440, "Ylhäällä ultraäänianturi iholla ja syvin kuvattava kohta 20 cm:n syvyydessä; pulssi kulkee "
             "20 cm alas ja kaiku 20 cm takaisin, yhteensä 40 cm. Alhaalla aikajana mittakaavassa: ensimmäinen pulssi lähtee "
             "hetkellä 0, sen kaiku syvimmästä kohdasta palaa 260 µs:n kuluttua, ja vasta silloin saa lähteä seuraava pulssi. "
-            "Seuraava kaiku palaa hetkellä 519 µs. Pulssi 2 ja kaiku 1 ovat samalla hetkellä; ne on piirretty vierekkäin.")
+            "Seuraava kaiku palaa hetkellä 520 µs. Kaiku 1 saapuu juuri ennen kuin pulssi 2 lähtee.")
     f.rect(30, 30, 540, 150, "#f2d8c9", None)
     f.line(30, 30, 570, 30, INK, 3)
     f.rect(120, 8, 70, 22, IRON, INK, 2.5, 4)
@@ -207,15 +211,15 @@ def pulssit():
     ax_y = 330
     f.arrow(40, ax_y, 586, ax_y, INK, 2.5, 13)
     f.tex(590, ax_y - 22, r"t\ (\mu\text{s})", "end")
-    for us, lab in ((0, "0"), (t, "260"), (2 * t, "519")):
+    for us, lab in ((0, "0"), (t, "260"), (2 * t, "520")):
         f.line(X(us), ax_y - 6, X(us), ax_y + 8, INK, 2); f.tex(X(us), ax_y + 28, lab, "middle")
     for us in (0, t):
         f.rect(X(us) - 5, ax_y - 82, 10, 82, COLD, INK, 1.5)
     for us in (t, 2 * t):
-        f.rect(X(us) + (8 if us < 2 * t else -4), ax_y - 40, 8, 40, HOT, INK, 1.5)
+        f.rect(X(us) - (14 if us < 2 * t else 4), ax_y - 40, 8, 40, HOT, INK, 1.5)
     f.tex(X(0) - 6, ax_y - 102, r"\text{pulssi 1}", "start", COLD)
     f.tex(X(t), ax_y - 102, r"\text{pulssi 2}", "middle", COLD)
-    f.tex(X(t) + 24, ax_y - 30, r"\text{kaiku 1}", "start", HOT)
+    f.tex(X(t) - 22, ax_y - 30, r"\text{kaiku 1}", "end", HOT)
     f.tex(X(2 * t) - 14, ax_y - 62, r"\text{kaiku 2}", "end", HOT)
     f.line(X(0), 384, X(t), 384, INK, 2)
     for us in (0, t): f.line(X(us), 376, X(us), 392, INK, 2)
