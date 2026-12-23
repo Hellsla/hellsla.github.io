@@ -349,7 +349,7 @@
       "figure": "fy3-3/extrapolation-points",
       "answer": 90.9,
       "unit": "°C",
-      "tolerance": 0.08
+      "tolerance": 0.05
     }
   ],
   "level3": [

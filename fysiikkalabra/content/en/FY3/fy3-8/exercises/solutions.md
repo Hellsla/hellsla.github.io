@@ -249,7 +249,7 @@ $$
 **Conversions:** $\Delta T = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, the same in kelvins. The change in length $10\,\text{mm} = 0.010\,\text{m}$, so that $l_0$ comes out in metres.
 **Substitution:** a) $\Delta l = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1.00\,\text{m} \cdot 80\,\text{K} = 0.00096\,\text{m} = 0.96\,\text{mm}$. c) The required change is $\Delta l = \dfrac{0.5\,\text{mm}}{0.050} = 10\,\text{mm} = 0.010\,\text{m}$, so
 $l_0 = \dfrac{0.010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10.42\,\text{m}$
-**Answer:** c) $l_0 \approx 10.42\,\text{m}$. The length is a lower limit, so it is rounded up: the tube must be at least $10.5\,\text{m}$ long.
+**Answer:** c) The tube must be at least $10.5\,\text{m}$ long. The calculated lower limit $10.42\,\text{m}$ is rounded up.
 
 Model answer b): the change in part a), $0.96\,\text{mm}$, is only about twice the reading accuracy of the tape measure, $0.5\,\text{mm}$, so the measurement uncertainty could be over half of the result ($52\,\%$) and the coefficient $\alpha$ could not be obtained reliably.
 
@@ -274,7 +274,7 @@ Here $g_\text{limit}$ is the greatest gap allowed in winter.
 **Substitution:** a)
 $g_\text{min} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25.0\,\text{m} \cdot 44\,\text{K} = 0.0132\,\text{m} = 13.2\,\text{mm}$
 b) The change in winter is $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25.0\,\text{m} \cdot 40\,\text{K} = 0.0120\,\text{m} = 12.0\,\text{mm}$, so $g_\text{max} = 30\,\text{mm} - 12.0\,\text{mm} = 18\,\text{mm}$.
-**Answer:** a) $g_\text{min} = 13.2\,\text{mm}$ (the lower limit is rounded up: at least $14\,\text{mm}$), and b) $g_\text{max} = 18\,\text{mm}$. The coefficient $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is a two-figure value, so the results are good to two figures; a lower limit is still always rounded up.
+**Answer:** a) $g_\text{min} = 13.2\,\text{mm}$. In whole millimetres the gap must be at least $14\,\text{mm}$. b) $g_\text{max} = 18\,\text{mm}$. The coefficient $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is a two-figure value, so the results are good to two figures; a lower limit is still always rounded up.
 
 Model answer c): the gap $15\,\text{mm}$ is in the range $13.2\,\text{mm} \ldots 18\,\text{mm}$, so it is acceptable when installing at $8\,{}^\circ\text{C}$: in summer a gap of $15\,\text{mm} - 13.2\,\text{mm} = 1.8\,\text{mm}$ is left, and in winter it is $$\begin{aligned} &15\,\text{mm} + 12.0\,\text{mm} \\ &= 27\,\text{mm} \\ &< 30\,\text{mm} \end{aligned}$$.
 

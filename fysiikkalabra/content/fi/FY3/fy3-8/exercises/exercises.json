@@ -263,7 +263,7 @@
         "experiment",
         "reasoning"
       ],
-      "text": "Ryhmä suunnittelee koetta, jossa teräksen pituuden lämpötilakerroin ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) mitataan teräsputkesta. Putki on $20\\,{}^\\circ\\text{C}$:ssa $1{,}00\\,\\text{m}$ pitkä, ja sitä lämmitetään höyryllä $100\\,{}^\\circ\\text{C}$:seen. Ryhmä aikoo mitata pituuden mittanauhalla, jonka lukematarkkuus on $0{,}5\\,\\text{mm}$.\n\na) Laske, kuinka paljon putki pitenee.\n\nb) Selitä, miksi mittanauha ei sovi tähän mittaukseen, ja ehdota välinettä, jolla pieni pituuden muutos voidaan mitata luotettavasti.\n\nc) Kuinka pitkä teräsputken pitäisi olla, jotta mittanauhan lukematarkkuus olisi enintään $5{,}0\\,\\%$ pituuden muutoksesta, kun lämpötilan muutos on sama? Anna vastaus metreinä.\n\nVastauskenttään tulee kohdan c) tulos.",
+      "text": "Ryhmä suunnittelee koetta, jossa teräksen pituuden lämpötilakerroin ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) mitataan teräsputkesta. Putki on $20\\,{}^\\circ\\text{C}$:ssa $1{,}00\\,\\text{m}$ pitkä, ja sitä lämmitetään höyryllä $100\\,{}^\\circ\\text{C}$:seen. Ryhmä aikoo mitata pituuden mittanauhalla, jonka lukematarkkuus on $0{,}5\\,\\text{mm}$.\n\na) Laske, kuinka paljon putki pitenee.\n\nb) Selitä, miksi mittanauha ei sovi tähän mittaukseen, ja ehdota välinettä, jolla pieni pituuden muutos voidaan mitata luotettavasti.\n\nc) Kuinka pitkä teräsputken pitäisi olla, jotta mittanauhan lukematarkkuus olisi enintään $5{,}0\\,\\%$ pituuden muutoksesta, kun lämpötilan muutos on sama? Anna vastaus metreinä kymmenesosametrin tarkkuudella ylöspäin pyöristettynä.\n\nVastauskenttään tulee kohdan c) tulos.",
       "answer": 10.5,
       "unit": "m",
       "tolerance": 0.03
@@ -394,7 +394,7 @@
       "id": "fy3-8-L3-03",
       "level": 3,
       "text": "Mökkiveneen $20{,}0\\,\\textsf{l}$:n teräskanisteri täytetään huoltoasemalla piripintaan $10\\,{}^\\circ\\text{C}$:n bensiinillä ja suljetaan.\n\nLaiturilla aurinko lämmittää kanisterin ja bensiinin $35\\,{}^\\circ\\text{C}$:seen. Bensiinin $\\gamma = 0{,}95 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ ja teräksen $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. Kanisterin sisätilavuus kasvaa samoin kuin yhtä suuren teräskappaleen tilavuus.\n\nKuinka monta kuutiosenttimetriä bensiiniä pyrkisi valumaan yli, jos korkki avataan? Perustele, miksi kanisteria ei täytetä piripintaan, vaikka myös kanisteri laajenee.",
-      "answer": 460,
+      "answer": 457,
       "unit": "cm³",
       "tolerance": 0.02
     },
@@ -442,7 +442,7 @@
       "text": "Nestelämpömittarin lasipallossa on etanolia, jonka tilavuus on $10\\,{}^\\circ\\text{C}$:ssa $1{,}00\\,\\text{cm}^3$ ja joka täyttää pallon täsmälleen. Etanoli nousee pallosta lasiseen kapillaariputkeen, jonka sisäsäde on $0{,}30\\,\\text{mm}$. Käytä etanolille $\\gamma = 1{,}1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ ja lasille $\\alpha = 9{,}0 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$ ja oleta kertoimet vakioiksi lämpötilavälillä $10\\,{}^\\circ\\text{C} \\ldots 30\\,{}^\\circ\\text{C}$. Pallon sisätilavuus kasvaa kuin yhtä suuri lasikappale, ja kapillaarin poikkipinta-ala oletetaan vakioksi.\n\na) Laske, kuinka monta millimetriä etanolipylväs nousee kapillaarissa, kun lämpötila nousee $10\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen.\n\nb) Kuinka monta prosenttia suurempi nousu saataisiin, jos pallon laajeneminen jätettäisiin huomiotta?\n\nc) Laske, kuinka paljon vesi nousisi samassa laitteessa, ja perustele sen avulla, miksi vesi ei sovi nestelämpömittarin nesteeksi.\n\nVastauskenttään tulee kohdan a) tulos millimetreinä.",
       "answer": 75.9,
       "unit": "mm",
-      "tolerance": 0.03
+      "tolerance": 0.02
     }
   ]
 }

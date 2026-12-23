@@ -263,7 +263,7 @@
         "experiment",
         "reasoning"
       ],
-      "text": "A group is planning an experiment in which the temperature coefficient of the length of steel ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) is measured from a steel tube. At $20\\,{}^\\circ\\text{C}$ the tube is $1.00\\,\\text{m}$ long, and it is heated with steam to $100\\,{}^\\circ\\text{C}$. The group intends to measure the length with a tape measure whose reading accuracy is $0.5\\,\\text{mm}$.\n\na) Calculate how much the tube gets longer.\n\nb) Explain why the tape measure is not suitable for this measurement, and suggest an instrument with which a small change in length can be measured reliably.\n\nc) How long should the steel tube be so that the reading accuracy of the tape measure is at most $5.0\\,\\%$ of the change in length, when the change in temperature is the same? Give the answer in metres.\n\nThe answer field takes the result of part c).",
+      "text": "A group is planning an experiment in which the temperature coefficient of the length of steel ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) is measured from a steel tube. At $20\\,{}^\\circ\\text{C}$ the tube is $1.00\\,\\text{m}$ long, and it is heated with steam to $100\\,{}^\\circ\\text{C}$. The group intends to measure the length with a tape measure whose reading accuracy is $0.5\\,\\text{mm}$.\n\na) Calculate how much the tube gets longer.\n\nb) Explain why the tape measure is not suitable for this measurement, and suggest an instrument with which a small change in length can be measured reliably.\n\nc) How long should the steel tube be so that the reading accuracy of the tape measure is at most $5.0\\,\\%$ of the change in length, when the change in temperature is the same? Give the answer in metres, rounded up to a tenth of a metre.\n\nThe answer field takes the result of part c).",
       "answer": 10.5,
       "unit": "m",
       "tolerance": 0.03
@@ -394,7 +394,7 @@
       "id": "fy3-8-L3-03",
       "level": 3,
       "text": "A $20.0\\,\\textsf{l}$ steel can for a motorboat is filled to the brim at a filling station with petrol at $10\\,{}^\\circ\\text{C}$ and closed.\n\nOn the jetty the sun heats the can and the petrol to $35\\,{}^\\circ\\text{C}$. For petrol $\\gamma = 0.95 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ and for steel $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. The inner volume of the can grows in the same way as the volume of a steel object of the same size.\n\nHow many cubic centimetres of petrol would try to overflow if the cap is opened? Justify why a can is not filled to the brim even though the can also expands.",
-      "answer": 460,
+      "answer": 457,
       "unit": "cm³",
       "tolerance": 0.02
     },
@@ -442,7 +442,7 @@
       "text": "The glass bulb of a liquid thermometer contains ethanol, whose volume at $10\\,{}^\\circ\\text{C}$ is $1.00\\,\\text{cm}^3$ and which fills the bulb exactly. The ethanol rises from the bulb into a glass capillary tube with an inner radius of $0.30\\,\\text{mm}$. Use $\\gamma = 1.1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ for ethanol and $\\alpha = 9.0 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$ for glass, and assume that the coefficients are constant over the temperature range $10\\,{}^\\circ\\text{C} \\ldots 30\\,{}^\\circ\\text{C}$. The inner volume of the bulb grows in the same way as an equal piece of glass, and the cross-sectional area of the capillary is assumed to be constant.\n\na) Calculate how many millimetres the column of ethanol rises in the capillary when the temperature rises from $10\\,{}^\\circ\\text{C}$ to $30\\,{}^\\circ\\text{C}$.\n\nb) By what percentage would the rise be greater if the expansion of the bulb were ignored?\n\nc) Calculate how much water would rise in the same device, and use it to justify why water is not suitable as the liquid of a liquid thermometer.\n\nThe answer field takes the result of part a) in millimetres.",
       "answer": 75.9,
       "unit": "mm",
-      "tolerance": 0.03
+      "tolerance": 0.02
     }
   ]
 }

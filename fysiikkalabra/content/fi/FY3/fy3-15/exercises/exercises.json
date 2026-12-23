@@ -114,7 +114,7 @@
       "level": 2,
       "core": true,
       "text": "Turvetta polttavan lauhdevoimalaitoksen polttoaineteho on $300\\,\\text{MW}$. Kattilan hyötysuhde on 0,880, höyrykierron (turbiini ja lauhdutin) 0,420 ja generaattorin 0,980. Kuinka suuri on laitoksen sähköteho? Anna vastaus megawatteina.",
-      "answer": 109,
+      "answer": 108.6624,
       "unit": "MW",
       "tolerance": 0.02
     },
@@ -170,7 +170,7 @@
           ],
           [
             "2022",
-            "2500",
+            "2550",
             "800",
             "1410"
           ],

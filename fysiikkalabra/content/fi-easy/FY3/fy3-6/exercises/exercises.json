@@ -365,7 +365,7 @@
       ],
       "answer": 81,
       "unit": "W",
-      "tolerance": 0.04,
+      "tolerance": 0.02,
       "data": {
         "caption": "Veden lämpötila lämmityksen aikana",
         "columns": [

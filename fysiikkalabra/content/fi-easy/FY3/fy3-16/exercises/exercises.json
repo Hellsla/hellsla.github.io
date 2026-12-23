@@ -374,7 +374,7 @@
       ],
       "answer": 590,
       "unit": "kW",
-      "tolerance": 0.03
+      "tolerance": 0.02
     }
   ]
 }

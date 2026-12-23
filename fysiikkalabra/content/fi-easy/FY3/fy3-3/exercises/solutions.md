@@ -293,5 +293,5 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
 \end{aligned}$$
 **Muunnokset:** Muunnoksia ei tarvita. Paine on kilopascaleina ja lämpötila celsiusasteina.
 **Sijoitus:** $\theta = \dfrac{(100 - 75)\,\text{kPa}}{0{,}275\,\text{kPa}/{}^\circ\text{C}} = 90{,}9\,{}^\circ\text{C}$
-**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $8\,\%$ sisällä oleva arvo $84$–$98\,{}^\circ\text{C}$ hyväksytään.
+**Vastaus:** $\theta \approx 91\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajasta voi lukea paineen noin yhden kilopascalin tarkkuudella. Luentavirheen takia $5\,\%$ sisällä oleva arvo $87$–$95\,{}^\circ\text{C}$ hyväksytään.
 **Järkevyys:** Paine $100\,\text{kPa}$ on pisteiden $(75\,{}^\circ\text{C};\ 96\,\text{kPa})$ ja $(100\,{}^\circ\text{C};\ 102{,}5\,\text{kPa})$ välissä, lähempänä jälkimmäistä. Lämpötilan pitää siis olla välillä $75$–$100\,{}^\circ\text{C}$, lähempänä sataa. Tarkistus: $$\begin{aligned} &75\,\text{kPa} + 0{,}275\,\text{kPa}/{}^\circ\text{C} \cdot 90{,}9\,{}^\circ\text{C} \\ &= 100\,\text{kPa} \end{aligned}$$.

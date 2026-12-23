@@ -66,7 +66,7 @@
 **Kaava:** $$\begin{aligned} \Delta U &= Q + W \\ W &= 0 \\ Q_\text{sis} &= Pt \\ Q &= Q_\text{sis} - Q_\text{ulos} \\ \Delta U &= Pt - Q_\text{ulos} \end{aligned}$$
 **Muunnokset:** $P = 2{,}0\,\text{kW} = 2000\,\text{W}$, jolloin $Pt$ tulee jouleina. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $Pt = 2000\,\text{W} \cdot 90\,\text{s} = 180\,000\,\text{J} = 180\,\text{kJ}$. Siis $\Delta U = 180\,\text{kJ} - 20\,\text{kJ} + 0 = 160\,\text{kJ}$
-**Vastaus:** $160\,\text{kJ}$, kaksi merkitsevää numeroa. Erotus $180\,\text{kJ} - 20\,\text{kJ}$ tunnetaan kymmenen kilojoulen tarkkuudella, koska lämpö $20\,\text{kJ}$ on annettu vain niin tarkasti.
+**Vastaus:** $160\,\text{kJ}$, kaksi merkitsevää numeroa. Erotus $180\,\text{kJ} - 20\,\text{kJ}$ tunnetaan kymmenen kilojoulen tarkkuudella, koska energia $2{,}0\,\text{kW} \cdot 90\,\text{s} = 180\,\text{kJ}$ tunnetaan kahdella merkitsevällä numerolla.
 **Järkevyys:** Veteen jää $\tfrac{160}{180} \approx 89\,\%$ vastuksen energiasta. Vain pieni osa karkaa kuoren läpi, mikä sopii hyvin eristettyyn keittimeen. Karkea arvio: $2\,\text{kW}$ kahden minuutin ajan olisi $240\,\text{kJ}$. Ajassa $90\,\text{s}$ tulee noin kolme neljäsosaa siitä, eli $180\,\text{kJ}$.
 
 ## fy3-5-L2-03
@@ -177,7 +177,7 @@
 **Kaava:** $$\begin{aligned} \Delta U_\text{nopea} &= Q + W = W \\ W &= \sum_i h\,\dfrac{F_i + F_{i+1}}{2} \\ \Delta U_\text{hidas} &= Q_\text{hidas} + W_\text{hidas} = 0 \\ Q_\text{hidas} &= -W_\text{hidas} \end{aligned}$$
 **Muunnokset:** Ei tarvita: voima on newtoneina ja matka metreinä, joten $1\,\text{N}\cdot\text{m} = 1\,\text{J}$.
 **Sijoitus:** Jokaisen voiman vieressä on kaksi väliä, paitsi päissä. Siksi päiden voimista otetaan puolet. Summa on $$\begin{aligned} &25\,\text{N} + 62\,\text{N} + 78\,\text{N} \\ &+ 98\,\text{N} + 125\,\text{N} + 80\,\text{N} \\ &= 468\,\text{N} \end{aligned}$$. Siis $W = 0{,}04\,\text{m} \cdot 468\,\text{N} = 18{,}72\,\text{J}$, joten $\Delta U = 0 + 18{,}72\,\text{J} = 18{,}72\,\text{J}$. Kohdassa c) $Q = -14{,}0\,\text{J}$.
-**Vastaus:** a) $W \approx 18{,}7\,\text{J}$. b) $\Delta U \approx 18{,}7\,\text{J}$, kolme merkitsevää numeroa. c) $Q = -14{,}0\,\text{J}$. Nopeassa puristuksessa lämpöä ei ehdi siirtyä pois, joten kaikki työ jää ilman sisäenergiaksi ja lämpötila nousee. Hitaassa puristuksessa sama energia siirtyy lämpönä sylinterin seinien kautta ympäristöön, joten sisäenergia ja lämpötila pysyvät ennallaan.
+**Vastaus:** a) $W \approx 19\,\text{J}$. b) $\Delta U \approx 19\,\text{J}$ (laskettu $18{,}72\,\text{J}$), kaksi merkitsevää numeroa kuten matkassa $0{,}20\,\text{m}$. c) $Q = -14{,}0\,\text{J}$. Nopeassa puristuksessa lämpöä ei ehdi siirtyä pois, joten kaikki työ jää ilman sisäenergiaksi ja lämpötila nousee. Hitaassa puristuksessa sama energia siirtyy lämpönä sylinterin seinien kautta ympäristöön, joten sisäenergia ja lämpötila pysyvät ennallaan.
 **Järkevyys:** Keskimääräinen voima on $\dfrac{18{,}72\,\text{J}}{0{,}20\,\text{m}} \approx 94\,\text{N}$. Se on alkuvoiman $50\,\text{N}$ ja loppuvoiman $160\,\text{N}$ välissä. Nopeassa puristuksessa sisäenergia kasvaa enemmän kuin hitaassa tarvittu työ: $18{,}7\,\text{J} > 14{,}0\,\text{J}$. Se sopii siihen, että nopeasti painettaessa pumppu kuumenee ja ilman paine nousee korkeammaksi. Silloin puristus vaatii suuremman voiman.
 
 ## fy3-5-L3-05

@@ -114,7 +114,7 @@
       "level": 2,
       "core": true,
       "text": "The fuel power of a peat-burning condensing power plant is $300\\,\\text{MW}$. The efficiency of the boiler is 0.880, of the steam cycle (turbine and condenser) 0.420 and of the generator 0.980. How large is the electric power of the plant? Give your answer in megawatts.",
-      "answer": 109,
+      "answer": 108.6624,
       "unit": "MW",
       "tolerance": 0.02
     },
@@ -170,7 +170,7 @@
           ],
           [
             "2022",
-            "2500",
+            "2550",
             "800",
             "1410"
           ],
