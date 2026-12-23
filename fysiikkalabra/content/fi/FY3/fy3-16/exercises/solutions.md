@@ -104,7 +104,7 @@ $$
 ## fy3-16-L2-04
 **Annettu:** limonadi $m_\text{j} = 0{,}33\,\text{kg}$, $T_\text{alku} = 22\,{}^\circ\text{C}$, $T_\text{loppu} = 0\,{}^\circ\text{C}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ (veden arvo); taulukosta $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** sulaneen jään massa $m_\text{jää}$ grammoina
-**Periaate:** Energia säilyy: kun ympäristöstä ei tule lämpöä, limonadin jäähtyessä luovuttama energia kuluu kokonaan jään sulattamiseen. Jäätä on riittävästi, joten lämpötila asettuu $0\,{}^\circ\text{C}$:seen eikä sulanut jää lämpene.
+**Periaate:** Ympäristöstä ei tule lämpöä, joten energian säilymislain mukaan limonadin jäähtyessä luovuttama energia kuluu kokonaan jään sulattamiseen. Jäätä on riittävästi, joten lämpötila asettuu $0\,{}^\circ\text{C}$:seen eikä sulanut jää lämpene.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= c\,m_\text{j}\,\Delta T \\
 Q_\text{vastaanotettu} &= s\,m_\text{jää} \\
@@ -120,7 +120,7 @@ $$
 ## fy3-16-L3-01
 **Annettu:** kivet $m_\text{k} = 25\,\text{kg}$, $c_\text{k} = 800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; vesi $m_\text{v} = 0{,}20\,\text{kg}$, $T_\text{alku} = 20\,{}^\circ\text{C}$, lämpenee $100\,{}^\circ\text{C}$:seen ja höyrystyy; taulukosta $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** kivien lämpötilan lasku $\Delta T_\text{k}$ kelvineinä
-**Periaate:** Energia säilyy: kun kaikki energia otetaan kivistä, kivien luovuttama energia on yhtä suuri kuin veden vastaanottama. Vesi vastaanottaa energiaa kahdessa vaiheessa (lämpeneminen ja höyrystyminen), kivet vain jäähtyvät eikä niiden olomuoto muutu. Höyryn lämpenemistä ja kiukaan lämmitystä ei oteta huomioon.
+**Periaate:** Kaikki energia otetaan kivistä, joten energian säilymislain mukaan kivien luovuttama energia on yhtä suuri kuin veden vastaanottama. Vesi vastaanottaa energiaa kahdessa vaiheessa (lämpeneminen ja höyrystyminen), kivet vain jäähtyvät eikä niiden olomuoto muutu. Höyryn lämpenemistä ja kiukaan lämmitystä ei oteta huomioon.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= c_\text{k}\,m_\text{k}\,\Delta T_\text{k} \\
 Q_\text{vastaanotettu} &= Q_\text{v} \\
@@ -138,7 +138,7 @@ $$
 ## fy3-16-L3-02
 **Annettu:** jää $m_\text{jää} = 0{,}500\,\text{kg}$, $0\,{}^\circ\text{C}$; vesi $m_\text{v} = 2{,}00\,\text{kg}$, $T_\text{v} = 30{,}0\,{}^\circ\text{C}$; astia on eristetty; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** seoksen loppulämpötila $T$ celsiusasteina
-**Periaate:** Energia säilyy, koska astia on eristetty: veden luovuttama energia sulattaa jään ja lämmittää sulaneen veden loppulämpötilaan. Se onnistuu vain, jos kaikki jää sulaa. Tarkistetaan ensin: vesi voi luovuttaa jäähtyessään $0\,{}^\circ\text{C}$:seen enintään $c\,m_\text{v}\,T_\text{v} = 251\,400\,\text{J}$, ja jään sulattamiseen riittää $s\,m_\text{jää} = 167\,000\,\text{J}$. Koska $251\,400\,\text{J} > 167\,000\,\text{J}$, kaikki jää sulaa ja loppulämpötila on yli $0\,{}^\circ\text{C}$.
+**Periaate:** Astia on eristetty, joten energian säilymislain mukaan veden luovuttama energia sulattaa jään ja lämmittää sulaneen veden loppulämpötilaan. Se onnistuu vain, jos kaikki jää sulaa. Tarkistetaan ensin: vesi voi luovuttaa jäähtyessään $0\,{}^\circ\text{C}$:seen enintään $c\,m_\text{v}\,T_\text{v} = 251\,400\,\text{J}$, ja jään sulattamiseen riittää $s\,m_\text{jää} = 167\,000\,\text{J}$. Koska $251\,400\,\text{J} > 167\,000\,\text{J}$, kaikki jää sulaa ja loppulämpötila on yli $0\,{}^\circ\text{C}$.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= c\,m_\text{v}(T_\text{v} - T) \\
 Q_\text{vastaanotettu} &= s\,m_\text{jää} + c\,m_\text{jää}\,T \\
@@ -337,7 +337,7 @@ Todellinen tarvittava jäähdytysteho on laskettua suurempi, koska hallin ilmast
 ## fy3-16-L2-09
 **Annettu:** kuvaajasta luettuna lämpötila nousee pisteestä $(0\,\text{s};\ 20\,{}^\circ\text{C})$ pisteeseen $(180\,\text{s};\ 60\,{}^\circ\text{C})$; $m = 2{,}0\,\text{kg}$ ja $P = 400\,\text{W}$
 **Kysytty:** ominaislämpökapasiteetti $c$ yksikössä $\text{J/(kg}\cdot\text{K)}$
-**Periaate:** Energia säilyy, ja koko vastuksen teho siirtyy kappaleeseen, joten ajassa $t$ siirtyvä energia $Pt$ lämmittää kappaletta: $Pt = Q = cm\Delta T$.
+**Periaate:** Koko vastuksen teho siirtyy kappaleeseen, joten energian säilymislain mukaan ajassa $t$ siirtyvä energia $Pt$ lämmittää kappaletta: $Pt = Q = cm\Delta T$.
 **Kuvaajan lukeminen:** Teho on vakio, joten kuvaaja on suora. Alkupiste on ruudukon risteyksessä $(0\,\text{s};\ 20\,{}^\circ\text{C})$ ja loppupiste risteyksessä $(180\,\text{s};\ 60\,{}^\circ\text{C})$. Ruudukon väli on $20\,\text{s}$ ja $10\,{}^\circ\text{C}$. Aika on siis $t = 180\,\text{s}$ ja lämpötilan muutos $\Delta T = 60 - 20 = 40\,{}^\circ\text{C} = 40\,\text{K}$.
 **Kaava:** $$\begin{aligned} E &= P\,t \\
 Q &= c\,m\,\Delta T \\

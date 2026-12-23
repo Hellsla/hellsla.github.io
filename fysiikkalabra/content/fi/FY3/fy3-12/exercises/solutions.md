@@ -92,7 +92,7 @@
 ## fy3-12-L3-01
 **Annettu:** $m = 0{,}60\,\text{kg}$, $P = 1{,}4\,\text{W}$, $t = 10{,}0\,\text{h}$; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ (kahvi kuten vesi)
 **Kysytty:** kahvin jäähtyminen $\Delta T$ kelvineinä sekä selitys, mitä siirtymistapoja tyhjiö ja kiiltävät pinnat estävät ja minkä kautta lämpö silti karkaa
-**Periaate:** Kahvi luovuttaa lämpöä vain sen verran kuin pullosta karkaa, joten energia säilyy: kahvin sisäenergian pieneneminen on yhtä suuri kuin karkaava energia $Pt$. Kahvi vain jäähtyy eikä sen olomuoto muutu, joten käytetään $Q = cm\Delta T$.
+**Periaate:** Kahvi luovuttaa lämpöä vain sen verran kuin pullosta karkaa, joten energian säilymislain mukaan kahvin sisäenergian pieneneminen on yhtä suuri kuin karkaava energia $Pt$. Kahvi vain jäähtyy eikä sen olomuoto muutu, joten käytetään $Q = cm\Delta T$.
 **Kaava:** $$\begin{aligned} Q &= cm\Delta T \\ Q &= Pt \\ cm\Delta T &= Pt \\ \Delta T &= \dfrac{Pt}{cm} \end{aligned}$$
 **Muunnokset:** Aika muutetaan sekunneiksi, koska teho on watteina eli joulea sekunnissa: $t = 10{,}0 \cdot 3600\,\text{s} = 36\,000\,\text{s}$. Massa on jo kilogrammoina.
 **Sijoitus:** $\Delta T = \dfrac{1{,}4\,\text{W} \cdot 36\,000\,\text{s}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}60\,\text{kg}} = \dfrac{50\,400\,\text{J}}{2514\,\tfrac{\text{J}}{\text{K}}} \approx 20{,}05\,\text{K}$
