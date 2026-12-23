@@ -256,7 +256,7 @@ def pumppu(name):
     f.rect(360, 123, 22, 84, IRON, INK, 2)
     f.rect(382, 155, 130, 20, ALUMINIUM, INK, 2.5)
     f.rect(512, 118, 16, 94, IRON, INK, 2.5, 6)
-    f.arrow(590, 165, 532, 165, HOT, 5)
+    f.arrow(590, 165, 529, 165, HOT, 5)
     f.tex(566, 134, r"F", "middle", HOT)
     f.tex(235, 165, T("ilma"), "middle")
     f.line(360, 210, 360, 262, MUTED, 1.25, "5 4"); f.line(270, 123, 270, 262, MUTED, 1.25, "5 4")
