@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 878937acb40d400a
-SCOPE: delta added-exercise from 4e625853c2c4f21a base 80871a5bf658
+CONTENT-HASH: 7a388ffce526bd0f
 
 ## Blocking
-(none)
 
 ## Polish
-- fy8-3-L2-10 — the task is a kinetic-energy-to-speed step with only a thin link to the slot (energy levels, photon of a transition). Consider one closing sentence in the solution tying 13,6 eV to the level E1 = -13,6 eV (kinetic energy = binding energy in the Bohr model), so the student does not read it as a second, unrelated number.
+- content/fi/FY8/fy8-3/exercises/exercises.json (fy8-3-L3-04) — the key 372,6 with 2 % tolerance also accepts values up to about 380 THz, although the shown answer is 366 THz — a one-sided check would be tighter if the shared check ever supports it.
 
 ## Checked
-- Level 2 fits (unit conversion eV to J, square root, order-of-magnitude judgement); not the worked example (spectral line).
-- Numbers: Ek = 2,18e-18 J, v = 2,19e6 m/s (0,7 % c); distractors (kg/g 6,9e4, no root 4,8e12, eV unconverted 5,5e15) reproduce their values.
-- Reasons catch real misconceptions (light-speed for light particles, Ek proportional to v, eV straight into formula); feedback repairs, not just restates.
-- Solution is stepwise, with estimate, exact calculation and classical-validity check.
-- Finnish correct; question last.
-- Method: delta; packet only.
+- Delta: fy8-3-L3-04 key, its Vastaus step and answers.py.
+- b) asks "vähintään"; the solution now says why 365,3 THz is rounded up to 366 THz, a step the student can follow.
+- 366 and 365,3 THz are accepted, 365 THz is not (computed from key and tolerance).
+- Finnish of the new sentences.
+- No capture opened: the preview predates the key change and the layout is unchanged in form.

@@ -70,7 +70,7 @@ def rontgen():
     f.line(536, 206, 470, 210, INK, 1.5); f.tex(542, 206, r"\text{luu}", "start")
     f.tex(238, yd + 11, r"\text{ilmaisin}", "end")
     f.tex(400, 352, r"\text{luiden varjo}", "middle")
-    f.line(400, 336, 400, 330, INK, 1.5)
+    f.line(344, 340, 328, 330, INK, 1.5); f.line(456, 340, 474, 330, INK, 1.5)
     return f.svg()
 
 

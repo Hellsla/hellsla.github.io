@@ -6,7 +6,10 @@
       "text": "The threshold voltage of an orange LED is $1.95\\,\\text{V}$. The elementary charge is $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. How much energy does an electron receive from the voltage source when it passes across this voltage? Give the answer in joules.",
       "answer": 3.12e-19,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.95, "feedback": "This is the energy in electronvolts. Which unit does the task ask for?"}
+      ]
     },
     {
       "id": "fy8-6-L1-02",
@@ -30,7 +33,10 @@
       "text": "The energy gap of gallium arsenide is $1.42\\,\\text{eV}$. An LED made of it emits photons whose energy is approximately equal to the energy gap. Use the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. What is the wavelength of the light of the LED? Give the answer in nanometres.",
       "answer": 873,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.399e-16, "feedback": "The result is absurdly small. Which unit must the band gap have when you use $h$ and $c$?"}
+      ]
     },
     {
       "id": "fy8-6-L1-05",
@@ -39,7 +45,10 @@
       "text": "A student fitted to the threshold voltages of LEDs as a function of frequency a line whose slope is $k = 4.10 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$. The elementary charge is $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. What value did the student get for the Planck constant? Give the answer in the unit $\\text{J}\\,\\text{s}$.",
       "answer": 6.57e-34,
       "unit": "J s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 25590, "feedback": "Check in the formula whether you multiply or divide by the elementary charge. The units show the mistake."}
+      ]
     },
     {
       "id": "fy8-6-L1-06",
@@ -121,7 +130,10 @@
       "text": "A white LED contains a blue LED whose photons have the wavelength $450\\,\\text{nm}$. It is covered by a phosphor that absorbs a blue photon and emits by fluorescence a yellow photon whose wavelength is $560\\,\\text{nm}$.\n\nUse the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$.\n\nHow much energy per photon is left in the phosphor as internal energy? Give the answer in electronvolts.",
       "answer": 0.541,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 11.27, "feedback": "You turned the wavelength difference into an energy. Compare the energies of the two photons."}
+      ]
     },
     {
       "id": "fy8-6-L2-05",
@@ -229,7 +241,7 @@
       ],
       "answer": 0.0625,
       "unit": "eV",
-      "tolerance": 0.03,
+      "tolerance": 0.05,
       "data": {
         "caption": "Spectrum of a red LED (sample data)",
         "columns": [
@@ -402,7 +414,10 @@
       "text": "An ultraviolet LED with the wavelength $365\\,\\text{nm}$ is used to check fluorescent markings. A current of $20\\,\\text{mA}$ flows through the LED, and it emits ultraviolet radiation with the power $15\\,\\text{mW}$.\n\nUse the values $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^8\\,\\text{m/s}$ and $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$.\n\nWhat percentage of the electrons passing through the LED create a photon that gets out of the LED?",
       "answer": 22.1,
       "unit": "%",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 75, "feedback": "You compared power with current. How many photons and how many electrons pass each second?"}
+      ]
     },
     {
       "id": "fy8-6-L3-04",
@@ -431,12 +446,12 @@
             "1.93"
           ],
           [
-            "orange",
+            "yellow",
             "590",
             "2.08"
           ],
           [
-            "yellow",
+            "yellow-green",
             "570",
             "2.15"
           ],

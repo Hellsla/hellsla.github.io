@@ -13,5 +13,6 @@
  "kulmakerroin": "slope",
  "nm": "nm",
  "eV": "eV",
- "k,max": "k,max"
+ "k,max": "k,max",
+ "Kuvaaja mittakaavassa: irtoavien elektronien suurin liike-energia elektronivoltteina valon taajuuden funktiona kahdelle metallille A ja B. Taajuusakseli on nollasta 16 kertaa 10 potenssiin 14 hertsiin, energia-akseli nollasta viiteen elektronivolttiin, ja ruudukko auttaa lukemaan arvoja. Molemmat suorat alkavat vaaka-akselilta omalta rajataajuudeltaan ja nousevat yhdensuuntaisina oikealle. Metallin A suora alkaa vasemmalta ja metallin B suora sen oikealta puolelta. Rajataajuuden alapuolella elektroneja ei irtoa.": "Graph to scale: the maximum kinetic energy of the emitted electrons in electronvolts as a function of the frequency of the light for two metals, A and B. The frequency axis runs from zero to 16 times 10 to the power 14 hertz and the energy axis from zero to five electronvolts, and the grid helps in reading values. Both lines start on the horizontal axis at their own threshold frequency and rise parallel to each other to the right. The line of metal A starts on the left and the line of metal B to the right of it. Below the threshold frequency no electrons are emitted."
 }

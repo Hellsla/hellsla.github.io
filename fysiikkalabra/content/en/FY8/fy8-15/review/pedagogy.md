@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 525436d49c3063f1
+CONTENT-HASH: 6e1705ccdedb2a6b
 
 ## Blocking
 
 ## Polish
-- The question now asks which combinations "can exist as free particles", and the solution answers with meson/baryon. This follows the definitions earlier in the chapter (hadron, baryon, meson), but the lesson never says outright that only hadrons are found free (colour confinement). One sentence in the theory would let the student reason to the answer instead of recalling it.
-- Add "(meson or baryon)" or a hint that free particles are hadrons if the box is meant as a quick check.
-
-## Vanhan sisällön löydökset
-None.
 
 ## Checked
-batch delta review: "Pysähdy ja mieti" wording; charges unchanged and correct, the answer no longer wrongly implies a detector cannot see $ud$, the new reasoning fits the chapter's hadron text.
+- Scope reads as full because inquiry.json changed; as instructed, only the last commit's changes were judged, the rest rests on the earlier PASS.
+- Transfer task is now pi- -> mu- + antineutrino: solvable from the lesson's particle table and mass-energy relation, new to the student, not given away by the lesson; hints, both mistake messages and the solution follow the new data.
+- Scales figure and its description now show five electrons, consistent with each other.

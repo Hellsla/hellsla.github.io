@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c56eb155b4b6ae6a
-SCOPE: delta wording from 175ddc1c40cd3bf8 base 29052af
+CONTENT-HASH: 5ca9206ab9d12208
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY8/fy8-5/exercises/exercises.json:186 (fy8-5-L2-04) — key 357,8 with 2 % tolerance also accepts about 351–357 nm, below the shown 364 nm — a one-sided check would be tighter if the shared check ever supports it.
 
 ## Checked
-- Delta only: `"exact": true` added to answers that are whole counts (orders, dots, electrons, orbitals, levels, transitions); no text, number, unit, tolerance or solution changed.
-- Each flagged answer is a count or an index that cannot sensibly be rounded, so the exact check fits the task and does not make it harder to read.
-- No effect on the learning path, levels, figures, Finnish wording or phone layout; the earlier PASS stands.
-- Language checked: fi-easy. Hash c56eb155b4b6ae6a at start and end.
+- Delta: L2-04 key, its Vastaus step and answers.py; mistakes added to L1-05 and L2-04; Periaate and Kuvaajan lukeminen of the orbital task.
+- Rounding down to 364 nm is explained in short clear sentences.
+- 364,7 nm is accepted, 365 nm is not (computed).
+- Mistake feedback names what to check without giving the answer.
+- The new Periaate sentence (todennäköisyys havaita) is correct and as readable as the old.
+- No capture opened: text change only.
