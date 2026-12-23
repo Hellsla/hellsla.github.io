@@ -356,7 +356,7 @@
     {
       "id": "fy5-15-L2-10",
       "level": 2,
-      "text": "A point-like speaker radiates sound evenly in all directions, and the sound is neither reflected nor absorbed. The speaker's sound power is $1.0\\,\\text{mW}$, and a listener is about $10\\,\\text{m}$ away from it. First estimate in your head the order of magnitude of the intensity at the listener.",
+      "text": "A point-like loudspeaker radiates sound evenly in all directions, and the sound is neither reflected nor absorbed. The loudspeaker's sound power is $1.0\\,\\text{mW}$, and a listener is about $10\\,\\text{m}$ away from it. First estimate in your head the order of magnitude of the intensity at the listener.",
       "kind": [
         "model",
         "reasoning"
@@ -367,7 +367,7 @@
       "choices": [
         {
           "text": "$10^{-10}\\,\\text{W/m}^2$",
-          "feedback": "This comes from substituting the distance in centimetres ($r = 1000$) while giving the result in $\\text{W/m}^2$: $I \\approx 8\\cdot10^{-11}\\,\\text{W/m}^2$. The area of an intensity is in square metres, so the distance is substituted in metres."
+          "feedback": "This comes from substituting the distance in centimetres ($r = 1000$) while giving the result in $\\text{W/m}^2$: $I \\approx 8\\cdot10^{-11}\\,\\text{W/m}^2$. The area in the formula for intensity is in square metres, so the distance is substituted in metres."
         },
         {
           "text": "$10^{-6}\\,\\text{W/m}^2$",

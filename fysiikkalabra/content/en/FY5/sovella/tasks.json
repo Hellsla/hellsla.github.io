@@ -29,7 +29,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$m_\\text{p} g r_\\text{p} + m g r - m_\\text{v} g r_\\text{v} = 0$, so $r = \\dfrac{m_\\text{v} r_\\text{v} - m_\\text{p} r_\\text{p}}{m}$; $g$ cancels."
+              "detail": "$m_\\text{j} g r_\\text{j} + m g r - m_\\text{c} g r_\\text{c} = 0$, so $r = \\dfrac{m_\\text{c} r_\\text{c} - m_\\text{j} r_\\text{j}}{m}$; $g$ cancels."
             },
             {
               "key": "units_precision",
@@ -52,7 +52,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "The total moment in the direction of the load is at most the limit: $$\\begin{aligned} &m g r_\\text{max} + m_\\text{p} g r_\\text{p} - m_\\text{v} g r_\\text{v} \\\\ &= 600\\,\\text{kNm} \\end{aligned}$$, solved for $m$."
+              "detail": "The total moment in the direction of the load is at most the limit: $$\\begin{aligned} &m g r_\\text{max} + m_\\text{j} g r_\\text{j} - m_\\text{c} g r_\\text{c} \\\\ &= 600\\,\\text{kNm} \\end{aligned}$$, solved for $m$."
             },
             {
               "key": "calculation",

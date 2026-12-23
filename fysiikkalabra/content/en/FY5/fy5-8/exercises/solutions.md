@@ -145,7 +145,7 @@ akselit 0
 **Principle:** The harmonic force is a model that holds when the spring is not stretched too much. Then the $(x, F_\text{v})$ graph is a line through the origin, and its slope is the spring constant.
 
 At too large an extension the material of the spring begins to stretch in a different way or stays permanently deformed, and the graph bends away from the line.
-**Model answer:** The expression describes a spring well only when the spring is not stretched too far, because otherwise the force no longer grows steadily with the extension. The position of the spring does not matter: the spring constant of a vertical spring is measured exactly by using the weight of a mass.
+**Model answer:** The expression describes a spring well only when the spring is not stretched too far, because otherwise the force no longer grows steadily with the extension. The orientation of the spring does not matter: the spring constant of a vertical spring is measured exactly by using the weight of a mass.
 
 The expression holds equally well for a stretched and a compressed spring, and the spring constant is constant only in the working range of the spring.
 
@@ -285,7 +285,7 @@ E_\text{k} &= \tfrac{1}{2}\cdot 0.025\,\text{kg}\cdot(47.0\,\text{m/s})^2 \\
 ```
 **Answer:** $73\,\%$ of the stored energy changed into the kinetic energy of the arrow, two significant figures like the mass of the arrow $25\,\text{g}$.
 
-The rest, about $27\,\%$ or about $10\,\text{J}$, probably went into the kinetic energy of the spring and the string, vibration and sound, and finally the internal energy of the spring, the string and the air (which is transferred to the surroundings as heat): the spring and the string move themselves and finally stop.
+The rest, about $27\,\%$ or about $10\,\text{J}$, probably went into the kinetic energy of the bow and the string, vibration and sound, and finally the internal energy of the bow, the string and the air (which is transferred to the surroundings as heat): the bow and the string are moving too, and they eventually stop.
 
 The answer is based on the assumption that the graph is a line over the whole draw distance.
 **Reasonableness:** The efficiency is below $100\,\%$, as it must be, and an efficiency above $70\,\%$ is usual for real crossbows. The speed is checked the other way round: if all of the $37.75\,\text{J}$ went to the arrow, its speed would be

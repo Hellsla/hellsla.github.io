@@ -358,7 +358,7 @@
     {
       "id": "fy5-4-L3-03",
       "level": 3,
-      "text": "A road designer dimensions a horizontal bend for a speed of $80\\,\\text{km/h}$. For safety, the friction of the road should not have to give the car a sideways force greater than $0.25$ times the weight of the car, so that the grip is enough also on a wet road. Air resistance and rolling resistance are neglected. How large must the radius of the bend be at least?",
+      "text": "A road engineer is designing a horizontal bend for a speed of $80\\,\\text{km/h}$. For safety, the friction of the road should not have to give the car a sideways force greater than $0.25$ times the weight of the car, so that the grip is enough also on a wet road. Air resistance and rolling resistance are neglected. How large must the radius of the bend be at least?",
       "answer": 210,
       "unit": "m",
       "tolerance": 0.045,

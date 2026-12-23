@@ -209,7 +209,7 @@ The changes do not cancel, because the effect of the distance is stronger. The c
 **Principle:** In Newton's law of gravitation $r$ is the distance between the centres of the bodies. A spherically symmetric Earth attracts an outside body as if all its mass were at its centre, so $r$ is measured from the centre of the Earth, not from the surface.
 **Model answer:** The student uses the height above the surface, although the distance must be measured from the centre of the Earth to the satellite. The correct distance is the radius of the Earth plus the height, about $6378\,\text{km} + 400\,\text{km} \approx 6800\,\text{km}$.
 
-The student's distance is about $17$ times too small, so the force is about $17^2 \approx 290$ times too large, which fits the information in the task that the result is a multiple of the correct one.
+The student's distance is about $17$ times too small, so the force is about $17^2 \approx 290$ times too large, which fits the information in the task that the result is many times the correct one.
 
 The law of gravitation holds in space, the force is not divided by two, and the distance is not given in Earth radii, so these are not errors.
 

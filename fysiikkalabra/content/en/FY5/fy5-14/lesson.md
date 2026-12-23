@@ -424,7 +424,7 @@ Beats are used for tuning instruments. When a string is tightened towards the fr
 <figure class="unit-photo"><img src="pics/fy5/ambulance-panning.webp" alt="A white ambulance drives along a street. The ambulance is sharp, but the background and the high-rise buildings are blurred horizontally."><figcaption>An ambulance on the move in Toronto. The camera turned with the vehicle, so the background is blurred. As the ambulance approaches, the siren sounds higher, and as it moves away, lower.</figcaption></figure>
 
 ### The Doppler effect when the source moves
-When a sound source moves, each wavefront starts from the point where the source is at that moment and spreads through the air at speed $v$ in every direction. The period of the source is $T_0 = \tfrac{1}{f_0}$. During that time the previous wavefront travels a distance $v T_0$, but the source travels after it a distance $v_\text{L} T_0$. In front of the source the spacing of the wavefronts, that is, the wavelength, is therefore $(v - v_\text{L}) T_0$, and behind the source it is $(v + v_\text{L}) T_0$. A listener at rest hears the frequency $f = \tfrac{v}{\lambda}$, so an approaching source sounds higher and a receding source lower.
+When a sound source moves, each wavefront starts from the point where the source is at that moment and spreads through the air at speed $v$ in every direction. The period of the source is $T_0 = \tfrac{1}{f_0}$. During that time the previous wavefront travels a distance $v T_0$, but the source follows it and travels a distance $v_\text{L} T_0$. In front of the source the spacing of the wavefronts, that is, the wavelength, is therefore $(v - v_\text{L}) T_0$, and behind the source it is $(v + v_\text{L}) T_0$. A listener at rest hears the frequency $f = \tfrac{v}{\lambda}$, so an approaching source sounds higher and a receding source lower.
 
 <svg data-fig="doppler" viewBox="0 0 600 424" role="img" aria-label="Schematic figure seen from above, two situations one below the other. At the top the source moves to the right at 0.4 times the speed of sound, shown by a blue velocity arrow. The wavefronts are circles that have started from earlier positions of the source, so they are close together in front of the source and far apart behind it. In the direction of listener A on the right the wavelength lambda A is short, and in the direction of listener B on the left the wavelength lambda B is long. At the bottom the source is at rest and the wavefronts are concentric circles at equal intervals. The listener moves to the left towards the source, shown by a blue velocity arrow; the wavelength lambda is the same in all directions." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-14-doppler.webp" x="0" y="0" width="600" height="432.5" preserveAspectRatio="none"/>
@@ -442,7 +442,7 @@ When a sound source moves, each wavefront starts from the point where the source
 ```pysahdy
 Why is the wavelength shorter in front of a moving sound source than behind it?
 ---
-The source keeps moving forward after the previous wavefront. In front, the wavefronts are therefore closer together, and behind the source they are farther apart.
+The source keeps moving forward behind the previous wavefront. In front, the wavefronts are therefore closer together, and behind the source they are farther apart.
 ```
 
 ### The Doppler effect when the listener moves

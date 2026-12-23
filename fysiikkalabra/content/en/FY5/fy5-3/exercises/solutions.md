@@ -156,8 +156,8 @@ Nor does it point away from the centre, because the distance of the body from th
 **Reasonableness:** In an hour the tip travels the circumference, about $754\,\text{mm}$. At the constant speed $0.21\,\text{mm/s}$ the distance travelled in an hour is $$\begin{aligned} &0.2094\,\text{mm/s} \cdot 3600\,\text{s} \\ &= 754\,\text{mm} \end{aligned}$$, the same as the circumference. The hand moves so slowly that the motion cannot be seen by eye.
 
 ## fy5-3-L1-09
-**Find:** how the tangential speed $v$ of the child changes when the radius increases from $1.2\,\text{m}$ to $2.4\,\text{m}$ and the frequency of rotation decreases from $16\,\tfrac{1}{\text{min}}$ to $8.0\,\tfrac{1}{\text{min}}$.
-**Principle:** In both situations the child is in uniform circular motion, and the tangential speed is $v = 2\pi r f$. The tangential speed is therefore directly proportional to both the radius and the frequency of rotation, and the changes of both must be taken into account.
+**Find:** how the speed $v$ of the child changes when the radius increases from $1.2\,\text{m}$ to $2.4\,\text{m}$ and the frequency of rotation decreases from $16\,\tfrac{1}{\text{min}}$ to $8.0\,\tfrac{1}{\text{min}}$.
+**Principle:** In both situations the child is in uniform circular motion, and the speed is $v = 2\pi r f$. The speed is therefore directly proportional to both the radius and the frequency of rotation, and the changes of both must be taken into account.
 
 When the ratio is calculated, the frequency of rotation does not need to be converted to the unit $\tfrac{1}{\text{s}}$, because the conversion factor cancels.
 **Model answer:** The radius doubles:
@@ -168,13 +168,13 @@ The frequency of rotation is halved:
 
 $\dfrac{f_2}{f_1} = \dfrac{8.0\,\tfrac{1}{\text{min}}}{16\,\tfrac{1}{\text{min}}} = 0.50$
 
-The ratio of the tangential speeds:
+The ratio of the speeds:
 
 $\dfrac{v_2}{v_1} = \dfrac{2\pi r_2 f_2}{2\pi r_1 f_1}$
 
 $\dfrac{v_2}{v_1} = 2.0 \cdot 0.50$, that is, $\dfrac{v_2}{v_1} = 1.0$
 
-The tangential speed stays the same. Check: at the start $f_1 = \tfrac{16}{60\,\text{s}} \approx 0.267\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_1 &= 2\pi \cdot 1.2\,\text{m} \cdot 0.267\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. At the end $f_2 = \tfrac{8.0}{60\,\text{s}} \approx 0.133\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_2 &= 2\pi \cdot 2.4\,\text{m} \cdot 0.133\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. The increase of the radius alone would double the tangential speed, and the slowing down alone would halve it. The period doubles, but the tangential speed is proportional to the frequency of rotation and not to the period.
+The speed stays the same. Check: at the start $f_1 = \tfrac{16}{60\,\text{s}} \approx 0.267\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_1 &= 2\pi \cdot 1.2\,\text{m} \cdot 0.267\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. At the end $f_2 = \tfrac{8.0}{60\,\text{s}} \approx 0.133\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_2 &= 2\pi \cdot 2.4\,\text{m} \cdot 0.133\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. The increase of the radius alone would double the speed, and the slowing down alone would halve it. The period doubles, but the speed is proportional to the frequency of rotation and not to the period.
 
 ## fy5-3-L2-05
 **Given:** times for ten revolutions $t_{10}$: $41.2\,\text{s}$, $40.6\,\text{s}$, $41.8\,\text{s}$, $40.9\,\text{s}$ and $41.5\,\text{s}$; distance of the seat from the axis $r = 2.1\,\text{m}$
@@ -218,7 +218,7 @@ v_{\text{geo}} &= \frac{2\pi \cdot 42.16 \cdot 10^{6}\,\text{m}}{86\,160\,\text{
 
 The circumference is $$\begin{aligned} &2\pi \cdot 42.16 \cdot 10^{6}\,\text{m} \\ &= 2.649 \cdot 10^{8}\,\text{m} \end{aligned}$$, and $$\begin{aligned} &3075\,\text{m/s} \cdot 86\,160\,\text{s} \\ &= 2.649 \cdot 10^{8}\,\text{m} \end{aligned}$$.
 
-In the data the circumference grows farther away, but the period grows even more: a revolution in the low orbit is about $15$ times shorter than in the geostationary one, whereas the circumference is only about $6$ times shorter.
+In the data the circumference is longer for the orbits farther out, but the period grows even more: a revolution in the low orbit is about $15$ times shorter than in the geostationary one, whereas the circumference is only about $6$ times shorter.
 
 ## fy5-3-L2-07
 **Given:** diameter of the tyre $d = 64\,\text{cm}$, rotation frequency $f = 8.0\,\tfrac{1}{\text{s}}$; the result of the student $32\,\text{m/s}$
@@ -241,7 +241,7 @@ v &= 2\pi \cdot 0.32\,\text{m} \cdot 8.0\,\tfrac{1}{\text{s}} \\
 **Find:** the speeds of the launch sites, the difference $\Delta v$ between the speeds from Kourou and Plesetsk in $\text{m/s}$, and the speed from Kourou as a percentage of the speed in low orbit
 **Principle:** The Earth rotates as a rigid body, so every place goes round the axis of the Earth in uniform circular motion with the period $T$.
 
-The path of a place is a circle of latitude whose radius is $r = R\cos\varphi$: the radius $R$ drawn from the centre of the Earth to the place makes the angle $\varphi$ with the plane of the equator, and the distance of the place from the axis is the part of this radius in the direction of the equator, $R\cos\varphi$.
+The path of a place is a circle of latitude whose radius is $r = R\cos\varphi$: the radius $R$ drawn from the centre of the Earth to the place makes the angle $\varphi$ with the plane of the equator, and the distance of the place from the axis is the component of this radius parallel to the equatorial plane, $R\cos\varphi$.
 
 A rocket launched eastwards gets the speed of the place as its initial speed.
 **Formula:** $$\begin{aligned} r &= R\cos\varphi \\ v &= \dfrac{2\pi r}{T} \\ v &= \dfrac{2\pi R\cos\varphi}{T} \end{aligned}$$

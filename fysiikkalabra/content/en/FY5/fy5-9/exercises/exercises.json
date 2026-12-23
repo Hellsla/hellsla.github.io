@@ -436,7 +436,7 @@
       "unit": "s",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 0.6183, "feedback": "The whole body and the passengers oscillate. Which mass belongs in the formula?"}
+        {"value": 0.6183, "feedback": "The whole car body and the passengers oscillate. Which mass belongs in the formula?"}
       ]
     },
     {

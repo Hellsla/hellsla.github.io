@@ -242,7 +242,7 @@ k &= 10^{\,4.0\,\text{dB}/(10\,\text{dB})} \\
 &= 2.51
 \end{aligned}
 ```
-**Answer:** $2.5$, two significant figures like the mean error $4.0\,\text{dB}$. The phone exceeds the level by $4.0\,\text{dB}$ on average, that is, it estimates the intensity to be about $2.5$ times too great.
+**Answer:** $2.5$, two significant figures like the mean error $4.0\,\text{dB}$. The phone reads $4.0\,\text{dB}$ too high on average, that is, it estimates the intensity to be about $2.5$ times too great.
 
 Result of part c): at $90.0\,\text{dB}$ the error would be expected to be $+4\,\text{dB}$, but the phone shows $1.4\,\text{dB}$ too little, so the reading does not follow the others; the microphone probably saturates (overloads) at a loud sound.
 **Reasonableness:** Three decibels would correspond to double the intensity and five decibels to an intensity $10^{0.5} = 3.2$ times as great, so $4.0\,\text{dB}$ gives a number between $2$ and $3.2$, and $2.5$ is one. A systematic error is corrected by subtracting about $4\,\text{dB}$ from the readings, but the correction is valid only in the measured range $50\,\text{dB}$–$80\,\text{dB}$.
@@ -261,7 +261,7 @@ r &= \sqrt{\dfrac{0.3945\,\text{W}}{4\pi \cdot 3.162 \cdot 10^{-7}\,\text{W/m}^2
 &= 315\,\text{m} \approx 3.2 \cdot 10^{2}\,\text{m}
 \end{aligned}
 ```
-**Answer:** The result of part b) is $3.2 \cdot 10^{2}\,\text{m}$, two significant figures, because the limit $55\,\text{dB}$ is given in whole decibels and $\pm 0.5\,\text{dB}$ changes the distance between $297\,\text{m}$ and $334\,\text{m}$. The result $315\,\text{m}$ is rounded up, to the safe side, because $55\,\text{dB}$ is a limit value. The sound power of part a) is about $0.39\,\text{W}$.
+**Answer:** The result of part b) is $3.2 \cdot 10^{2}\,\text{m}$, two significant figures, because the limit $55\,\text{dB}$ is given in whole decibels and $\pm 0.5\,\text{dB}$ lets the distance vary between $297\,\text{m}$ and $334\,\text{m}$. The result $315\,\text{m}$ is rounded up, to the safe side, because $55\,\text{dB}$ is a limit value. The sound power of part a) is about $0.39\,\text{W}$.
 **Reasonableness:** The level drops by $6.0\,\text{dB}$ with every doubling of the distance. From the level $72.6\,\text{dB}$ at $40\,\text{m}$ to the level $55\,\text{dB}$ is about $17.6\,\text{dB}$, that is, about $2.9$ doublings, so the distance is about $40\,\text{m} \cdot 2^{2.9} \approx 300\,\text{m}$, which fits the result $3.2 \cdot 10^{2}\,\text{m}$.
 
 **Justification (part c):** A single reading contains measurement error: the power estimates vary between $0.366\,\text{W}$ and $0.428\,\text{W}$, so the mean evens out the error.
@@ -360,4 +360,4 @@ The factor $7.96$ is greater than $3$, so the value is closer to $10^{-6}$ than 
 
 $$\begin{aligned} L &= 10\,\text{dB} \cdot \lg\dfrac{I}{I_0} \\ &= 10\,\text{dB} \cdot \lg\dfrac{7.96\cdot10^{-7}\,\text{W/m}^2}{1.0\cdot10^{-12}\,\text{W/m}^2} \\ &\approx 59\,\text{dB} \end{aligned}$$
 
-This is about that of ordinary speech and fits a speaker of about a milliwatt.
+This is about that of ordinary speech and fits a loudspeaker of about a milliwatt.

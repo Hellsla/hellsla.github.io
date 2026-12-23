@@ -55,7 +55,7 @@
         "after": "koe-1",
         "min": 3
       },
-      "prompt": "Now the situation is different from the roadside at the start: you stand on the line of the road yourself, like listener A in the simulation, not at the side of the road. An ambulance drives at a steady speed straight towards you with its siren sounding. How does the frequency you hear change during the approach, before the car reaches you?",
+      "prompt": "Now the situation is different from the roadside at the start: you yourself stand in line with the road, like listener A in the simulation, not at the side of the road. An ambulance drives at a steady speed straight towards you with its siren sounding. How does the frequency you hear change during the approach, before the car reaches you?",
       "choices": [
         {
           "text": "The frequency stays the same throughout the approach and is higher than the siren's own frequency.",
@@ -321,7 +321,7 @@
       "type": "reflect",
       "title": "Return to your predictions",
       "optional": true,
-      "prompt": "Compare your predictions with the values of the model in the experiments and with the Doppler formulas. How does the situation of prediction 1 (you stand on the line of the car) differ from the roadside at the start, where the frequency slides? Then return to the question at the start: why does the siren sound as if it drops in pitch just at the moment of passing? Why does the siren sound the same to the driver all the time?",
+      "prompt": "Compare your predictions with the values of the model in the experiments and with the Doppler formulas. How does the situation of prediction 1 (you stand directly in the car's path) differ from the roadside at the start, where the frequency slides? Then return to the question at the start: why does the siren sound as if it drops in pitch just at the moment of passing? Why does the siren sound the same to the driver all the time?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"

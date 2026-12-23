@@ -365,7 +365,7 @@
     {
       "id": "fy5-6-L3-02",
       "level": 3,
-      "text": "Thin air brakes a space station, and its nearly circular orbit descends over weeks from an altitude of $400\\,\\text{km}$ to an altitude of $398\\,\\text{km}$. The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$ and its radius $6371\\,\\text{km}$. Does the orbital speed of the station increase or decrease, and by how much? Give the change in the orbital speed in metres per second (an increase as positive). Do not round intermediate results before the subtraction.",
+      "text": "Drag from thin air acts on a space station, and its nearly circular orbit descends over weeks from an altitude of $400\\,\\text{km}$ to an altitude of $398\\,\\text{km}$. The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$ and its radius $6371\\,\\text{km}$. Does the orbital speed of the station increase or decrease, and by how much? Give the change in the orbital speed in metres per second (an increase as positive). Do not round intermediate results before the subtraction.",
       "answer": 1.13,
       "unit": "m/s",
       "tolerance": 0.02

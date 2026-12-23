@@ -200,7 +200,7 @@ The distance of Halley's comet from the Sun is $88\,\text{million km}$ at its sm
 No. The greatest distance is about $60$ times the smallest, but on a circular orbit the distance from the central body would stay constant.
 ```
 
-Small deviations from the model show up in precise measurements. The orbital speed of the Moon calculated from measured values, $1.023\,\text{km/s}$, is about $0.5\,\%$ greater than the $1.018\,\text{km/s}$ given by the model, because the mass of the Moon is about $\tfrac{1}{81}$ of the mass of the Earth: the Earth and the Moon go round their common centre of mass, and the Earth does not stay in place. At the altitude of the ISS thin air brakes the station and its orbit slowly descends, so the station is raised with engines regularly.
+Small deviations from the model show up in precise measurements. The orbital speed of the Moon calculated from measured values, $1.023\,\text{km/s}$, is about $0.5\,\%$ greater than the $1.018\,\text{km/s}$ given by the model, because the mass of the Moon is about $\tfrac{1}{81}$ of the mass of the Earth: the Earth and the Moon go round their common centre of mass, and the Earth does not stay in place. At the altitude of the ISS the thin air slows the station down and its orbit slowly descends, so the station is raised with engines regularly.
 
 ## Worked example
 The International Space Station ISS orbits the Earth in a nearly circular orbit at an altitude of about $420\,\text{km}$. Calculate the orbital speed and the orbital period of the station. The mass of the Earth is $M = 5.97 \cdot 10^{24}\,\text{kg}$ and its radius $R = 6371\,\text{km}$. Air resistance is ignored.

@@ -144,7 +144,7 @@ The missing overtones give the clarinet its dark timbre.
 
 ## fy5-14-L1-07
 **Find:** what pitch of the siren the listener hears as the car approaches
-**Principle:** In front of an approaching source the wavefronts are bunched up, because the source moves after its own wavefronts. The wavelength is then shorter and the frequency heard $f = \tfrac{v}{\lambda}$ is greater than the frequency of the source. The frequency heard depends on the speed of the source, not on the distance.
+**Principle:** In front of an approaching source the wavefronts are bunched up, because the source follows its own wavefronts. The wavelength is then shorter and the frequency heard $f = \tfrac{v}{\lambda}$ is greater than the frequency of the source. The frequency heard depends on the speed of the source, not on the distance.
 **Model answer:** The listener hears the sound of the siren at a constant frequency and higher than the siren's own frequency throughout the approach, because the speed of the car is constant and the wavefronts are bunched up in front of it.
 
 As the distance decreases, only the loudness of the sound grows. At the moment of passing, the frequency heard drops suddenly to below the siren's own frequency. The motion of the source does not slow down the sound: the speed of sound in air is the same.

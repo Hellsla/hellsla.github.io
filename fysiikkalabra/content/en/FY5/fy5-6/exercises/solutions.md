@@ -110,7 +110,7 @@ The rotation period of Mars is almost the same as that of the Earth, but its mas
 **Answer:** The orbital speed increases by about $1.13\,\text{m/s}$. Three significant figures as in the mass of the Earth $5.97 \cdot 10^{24}\,\text{kg}$: the altitudes are here treated as exact values of the model, because the task gives no measurement uncertainty for them.
 
 The difference of $2\,\text{km}$ between altitudes measured to the nearest kilometre would have only one significant figure, and the result would be about $1\,\text{m/s}$.
-**Reasonableness:** The radius decreases by only $2\,\text{km}$, about $0.03\,\%$, so the change in speed is small: $1.13\,\text{m/s}$ is about $0.015\,\%$ of the speed $7671\,\text{m/s}$, which fits such a small change in radius. The sign is positive, although the air brakes the station: the orbit descends, and lower down gravity requires a greater speed.
+**Reasonableness:** The radius decreases by only $2\,\text{km}$, about $0.03\,\%$, so the change in speed is small: $1.13\,\text{m/s}$ is about $0.015\,\%$ of the speed $7671\,\text{m/s}$, which fits such a small change in radius. The sign is positive, although the air resists the motion of the station: the orbit descends, and lower down gravity requires a greater speed.
 
 ## fy5-6-L3-03
 **Given:** mass of the Earth $M = 5.97 \cdot 10^{24}\,\text{kg}$ and radius $R = 6371\,\text{km}$, $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; the Earth is assumed to be a sphere
@@ -217,7 +217,7 @@ The correct orbital period is about $15.7\,\text{d}$, and the listed $7.82\,\tex
 Explanation: for each revolution two dimmings of brightness have been interpreted as transits (for example also the moment when the planet passes behind the star), or the transits of two different planets have been mixed up, so that the observed interval is half of the real orbital period.
 **Reasonableness:** The mass of the star is $$\begin{aligned} &1.588 \cdot 10^{30}\,\text{kg} : 1.99 \cdot 10^{30}\,\text{kg} \\ &\approx 0.80 \end{aligned}$$ solar masses, which is of the order of magnitude of an ordinary star.
 
-The corrected orbital period of planet d fits its position in the orbit: it lies between those of planets c ($7.57\,\text{d}$) and e ($31.4\,\text{d}$), just as the orbital radius $17.0 \cdot 10^{9}\,\text{m}$ lies between the radii $10.5 \cdot 10^{9}\,\text{m}$ and $27.0 \cdot 10^{9}\,\text{m}$.
+The corrected orbital period of planet d fits the position of its orbit: it lies between those of planets c ($7.57\,\text{d}$) and e ($31.4\,\text{d}$), just as the orbital radius $17.0 \cdot 10^{9}\,\text{m}$ lies between the radii $10.5 \cdot 10^{9}\,\text{m}$ and $27.0 \cdot 10^{9}\,\text{m}$.
 
 ## fy5-6-L3-05
 **Given:** altitudes $h_\text{A} = 400\,\text{km}$ and $h_\text{B} = 1000\,\text{km}$, mass of the Earth $M = 5.97 \cdot 10^{24}\,\text{kg}$ and radius $R = 6371\,\text{km}$, $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; air resistance and the effect of the masses of the satellites are assumed to be negligible

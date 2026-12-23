@@ -136,7 +136,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 327, "feedback": "Check the pivot: which end is the person closer to? Which end carries more?"},
+        {"value": 327, "feedback": "Check the reference point: which end is the person closer to? Which end carries more?"},
         {"value": 457.8, "feedback": "The plank has a weight too. Add its moment."}
       ]
     },
@@ -211,7 +211,7 @@
     {
       "id": "fy5-2-L2-06",
       "level": 2,
-      "text": "A bench has length $2.40\\,\\text{m}$ and mass $14.0\\,\\text{kg}$, and its centre of mass is in the middle. The legs of the bench are $0.20\\,\\text{m}$ and $2.20\\,\\text{m}$ from the left end of the bench, and they support the bench vertically upwards. A person of mass $72.0\\,\\text{kg}$ sits on the bench $0.60\\,\\text{m}$ from the left end.\n\nA student calculates the support force $N_2$ of the right leg like this: “I choose the left leg as the point of moments, so its support force drops out. The force of the person is $F_\\text{h} = 706.3\\,\\text{N}$ and its lever arm is $r_\\text{h} = 0.40\\,\\text{m}$. The lever arm of the right leg is $r_2 = 2.00\\,\\text{m}$. The moment condition is $N_2 r_2 = F_\\text{h} r_\\text{h}$, from which $N_2 = 141.3\\,\\text{N}$.”\n\na) Which force did the student forget? Justify why its moment is not zero about the chosen point of moments.\n\nb) Calculate the support force of the right leg correctly.\n\nThe answer box takes the result of part b).",
+      "text": "A bench has length $2.40\\,\\text{m}$ and mass $14.0\\,\\text{kg}$, and its centre of mass is in the middle. The legs of the bench are $0.20\\,\\text{m}$ and $2.20\\,\\text{m}$ from the left end of the bench, and they support the bench vertically upwards. A person of mass $72.0\\,\\text{kg}$ sits on the bench $0.60\\,\\text{m}$ from the left end.\n\nA student calculates the support force $N_2$ of the right leg like this: “I choose the left leg as the point of moments, so its support force drops out. The force of the person is $F_\\text{pers} = 706.3\\,\\text{N}$ and its lever arm is $r_\\text{pers} = 0.40\\,\\text{m}$. The lever arm of the right leg is $r_2 = 2.00\\,\\text{m}$. The moment condition is $N_2 r_2 = F_\\text{pers} r_\\text{pers}$, from which $N_2 = 141.3\\,\\text{N}$.”\n\na) Which force did the student forget? Justify why its moment is not zero about the chosen point of moments.\n\nb) Calculate the support force of the right leg correctly.\n\nThe answer box takes the result of part b).",
       "kind": [
         "error"
       ],
@@ -330,7 +330,7 @@
     {
       "id": "fy5-2-L3-04",
       "level": 3,
-      "text": "A uniform ladder ($5.00\\,\\text{m}$, $12.0\\,\\text{kg}$) leans with its upper end against a smooth vertical wall and with its lower end against a horizontal floor. The ladder makes an angle of $65.0\\,{}^\\circ$ with the floor. The wall is smooth, so the force of the wall is horizontal. The coefficient of static friction between the floor and the ladder is $\\mu_0 = 0.40$.\n\nA person of mass $75.0\\,\\text{kg}$ climbs the ladder. The weight of the person acts along the ladder at the point where the person is.\n\na) Draw the free-body diagram of the ladder when the person is at the middle of the ladder. Name the forces.\n\nb) How far $s$ along the ladder from its lower end can the person climb before the ladder starts to slip?\n\nc) Justify in words why the danger of slipping grows as the person climbs higher.\n\nThe answer box takes the result of part b).",
+      "text": "A uniform ladder ($5.00\\,\\text{m}$, $12.0\\,\\text{kg}$) leans with its upper end against a smooth vertical wall and with its lower end against a horizontal floor. The ladder makes an angle of $65.0\\,{}^\\circ$ with the floor. The wall is smooth, so the force of the wall is horizontal. The coefficient of static friction between the floor and the ladder is $\\mu_0 = 0.40$.\n\nA person of mass $75.0\\,\\text{kg}$ climbs the ladder. The weight of the person acts at the point on the line of the ladder where the person is.\n\na) Draw the free-body diagram of the ladder when the person is at the middle of the ladder. Name the forces.\n\nb) How far $s$ along the ladder from its lower end can the person climb before the ladder starts to slip?\n\nc) Justify in words why the danger of slipping grows as the person climbs higher.\n\nThe answer box takes the result of part b).",
       "kind": [
         "model",
         "reasoning"
@@ -342,7 +342,7 @@
     {
       "id": "fy5-2-L3-05",
       "level": 3,
-      "text": "The distance between the front and rear legs of a chair is $0.40\\,\\text{m}$ and the mass of the chair is $8.00\\,\\text{kg}$. The centre of mass of the chair is halfway between the legs. A person of mass $72.0\\,\\text{kg}$ sits on the chair and reaches forward by leaning the upper body. The table gives the horizontal distance $x_\\text{h}$ of the centre of mass of the person from the rear legs as a function of the lean angle $\\theta$ of the upper body. The feet of the person do not reach the floor, so the whole weight of the person rests on the chair. The data is example data. The legs do not slip, and the chair can topple only onto its front legs.\n\na) Calculate how far from the rear legs the centre of mass of the person can be at most so that the chair does not topple.\n\nb) Determine by linear interpolation from the table the lean angle at which the chair starts to topple.\n\nc) Explain in words why reaching forward topples the chair, and think of one change that would allow a longer reach.\n\nThe answer box takes the angle from part b) in degrees.",
+      "text": "The distance between the front and rear legs of a chair is $0.40\\,\\text{m}$ and the mass of the chair is $8.00\\,\\text{kg}$. The centre of mass of the chair is halfway between the legs. A person of mass $72.0\\,\\text{kg}$ sits on the chair and reaches forward by leaning the upper body. The table gives the horizontal distance $x_\\text{pers}$ of the centre of mass of the person from the rear legs as a function of the lean angle $\\theta$ of the upper body. The feet of the person do not reach the floor, so the whole weight of the person rests on the chair. The data is example data. The legs do not slip, and the chair can topple only onto its front legs.\n\na) Calculate how far from the rear legs the centre of mass of the person can be at most so that the chair does not topple.\n\nb) Determine by linear interpolation from the table the lean angle at which the chair starts to topple.\n\nc) Explain in words why reaching forward topples the chair, and think of one change that would allow a longer reach.\n\nThe answer box takes the angle from part b) in degrees.",
       "kind": [
         "data",
         "model",
@@ -355,7 +355,7 @@
         "caption": "Position of the centre of mass of the person as a function of the lean",
         "columns": [
           "$\\theta\\,({}^\\circ)$",
-          "$x_\\text{h}\\,(\\text{cm})$"
+          "$x_\\text{pers}\\,(\\text{cm})$"
         ],
         "rows": [
           [

@@ -102,7 +102,7 @@ Often the distance $d$ of the point of application from the axis of rotation is 
 ```latex
 r = d\sin\alpha
 ```
-where $r$ is the lever arm of the force ($\text{m}$), $d$ the distance of the point of application from the axis of rotation ($\text{m}$) and $\alpha$ the angle between the force and the extension of the arm. When $\alpha = 90^\circ$, $r = d$ and the moment is greatest. When $\alpha = 0^\circ$ or $\alpha = 180^\circ$, $r = 0$.
+where $r$ is the lever arm of the force ($\text{m}$), $d$ the distance of the point of application from the axis of rotation ($\text{m}$) and $\alpha$ the angle between the force and the extension of the handle. When $\alpha = 90^\circ$, $r = d$ and the moment is greatest. When $\alpha = 0^\circ$ or $\alpha = 180^\circ$, $r = 0$.
 
 <svg data-fig="kulma" viewBox="0 0 600 340" role="img" aria-label="A right-angled triangle whose vertices are the axis of rotation O, the point of application of the force and the foot of the perpendicular drawn from the axis to the line of action. The hypotenuse is the distance d between the axis and the point of application. The side from the axis to the foot is the lever arm r of the force. The angle at the point of application is alpha, the same as the angle between the force and the extension of the arm. Therefore r is d times sine alpha." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-1-kulma.webp" x="0" y="0" width="600" height="347.5" preserveAspectRatio="none"/>

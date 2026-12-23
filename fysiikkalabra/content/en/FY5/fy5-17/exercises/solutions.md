@@ -6,7 +6,7 @@
 **Conversions:** $91.0\,\mu\text{s} = 91.0 \cdot 10^{-6}\,\text{s}$; finally $1\,\text{m} = 100\,\text{cm}$.
 **Substitution:** $d = \dfrac{1540\,\text{m/s} \cdot 91.0 \cdot 10^{-6}\,\text{s}}{2} = 0.070\,07\,\text{m} = 7.007\,\text{cm}$
 **Answer:** $7.01\,\text{cm}$, three significant figures like the travel time $91.0\,\mu\text{s}$.
-**Reasonableness:** In round numbers sound travels in tissue about $1.5\,\text{mm}$ in a microsecond, so in $90\,\mu\text{s}$ about $14\,\text{cm}$ there and back and $7\,\text{cm}$ in one direction. A fetus a few centimetres under the abdominal wall is plausibly at this depth.
+**Reasonableness:** In round numbers sound travels in tissue about $1.5\,\text{mm}$ in a microsecond, so in $90\,\mu\text{s}$ about $14\,\text{cm}$ there and back and $7\,\text{cm}$ in one direction. A fetus lying beneath an abdominal wall a few centimetres thick is plausibly at this depth.
 
 ## fy5-17-L1-02
 **Given:** frequency $f = 7.50\,\text{MHz}$, speed of sound in tissue $v = 1540\,\text{m/s}$
@@ -69,7 +69,7 @@ The wavelength shortens as the frequency grows, so the lowest acceptable frequen
 **Conversions:** $\lambda = 0.150\,\text{mm} = 0.150 \cdot 10^{-3}\,\text{m}$; finally $1\,\text{MHz} = 10^{6}\,\text{Hz}$.
 **Substitution:** $f = \dfrac{1540\,\text{m/s}}{0.150 \cdot 10^{-3}\,\text{m}} = 1.027 \cdot 10^{7}\,\text{Hz} = 10.27\,\text{MHz}$
 **Answer:** $10.3\,\text{MHz}$, three significant figures like the distance $0.300\,\text{mm}$.
-**Reasonableness:** According to the table of this chapter the wavelength at $10\,\text{MHz}$ is $0.15\,\text{mm}$, and it is used to image precisely the thyroid gland, which is only a few centimetres deep. A higher frequency would distinguish the structures even better, but it would be attenuated more quickly.
+**Reasonableness:** According to the table of this chapter the wavelength at $10\,\text{MHz}$ is $0.15\,\text{mm}$, and this is exactly the frequency used to image the thyroid gland, which is only a few centimetres deep. A higher frequency would distinguish the structures even better, but it would be attenuated more quickly.
 
 ## fy5-17-L2-03
 **Given:** greatest imaging depth $d = 20\,\text{cm}$, speed of sound $v = 1540\,\text{m/s}$

@@ -54,7 +54,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 12, "feedback": "Check in the formula which power the distance has. A square seems to be missing."},
-        {"value": 324, "feedback": "Think about whether the force grows or shrinks as the ships move apart."}
+        {"value": 324, "feedback": "Think about whether the force grows or shrinks as the spacecraft move apart."}
       ]
     },
     {
@@ -88,7 +88,7 @@
         {
           "text": "Not at all, because only a body larger than the Earth can pull another body.",
           "figure": "fy5-5/pick-none",
-          "feedback": "All bodies attract each other, the lighter one the heavier one too. Even the Earth accelerates because of the pull of the Moon, although the acceleration is very small."
+          "feedback": "All bodies attract each other; the lighter one attracts the heavier one too. Even the Earth accelerates because of the pull of the Moon, although the acceleration is very small."
         }
       ]
     },
@@ -125,7 +125,7 @@
     {
       "id": "fy5-5-L1-08",
       "level": 1,
-      "text": "A student calculates the gravitational force on a satellite. The satellite is at a height of $400\\,\\text{km}$ above the Earth's surface.\n\nThe student substitutes the distance $r = 400\\,\\text{km}$ into Newton's law of gravitation and gets a force that is a multiple of the correct value. What is the student's error?",
+      "text": "A student calculates the gravitational force on a satellite. The satellite is at a height of $400\\,\\text{km}$ above the Earth's surface.\n\nThe student substitutes the distance $r = 400\\,\\text{km}$ into Newton's law of gravitation and gets a force that is many times the correct value. What is the student's error?",
       "kind": [
         "error",
         "concept"

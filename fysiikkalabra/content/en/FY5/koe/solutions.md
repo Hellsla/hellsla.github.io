@@ -132,17 +132,17 @@ The board is at rest, so the sum of the forces is zero and the sum of the moment
 
 The direction of the force from the bolt is obtained from the moment condition about the support B.
 
-<svg data-fig="fy5-k2-fbd" viewBox="0 0 600 440" role="img" aria-label="Model figure: free-body diagram of the diving board. The board is a long horizontal rectangle. From the left end A the force from the bolt F A points down. From the support B, 1.2 metres from the end A, the support force N points up; it is the longest arrow in the figure. From the middle of the board the weight of the board G points down, a short arrow. To the right end of the board the force of the diver&#x27;s feet F h points down from above. The lengths of the arrows are to scale." style="max-width:100%;font-size:24px">
+<svg data-fig="fy5-k2-fbd" viewBox="0 0 600 440" role="img" aria-label="Model figure: free-body diagram of the diving board. The board is a long horizontal rectangle. From the left end A the force from the bolt F A points down. From the support B, 1.2 metres from the end A, the support force N points up; it is the longest arrow in the figure. From the middle of the board the weight of the board G points down, a short arrow. To the right end of the board the force of the diver&#x27;s feet F d points down from above. The lengths of the arrows are to scale." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-koe-fy5-k2-fbd.webp" x="1.2" y="1.2" width="597" height="441.5" preserveAspectRatio="none"/>
   <foreignObject x="317.5" y="287" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
   <foreignObject x="223.5" y="42" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
   <foreignObject x="81.5" y="391.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{A}$</div></foreignObject>
-  <foreignObject x="483.5" y="192.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{h}$</div></foreignObject>
+  <foreignObject x="483.5" y="192.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{d}$</div></foreignObject>
   <foreignObject x="74" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{A}$</div></foreignObject>
   <foreignObject x="178" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{B}$</div></foreignObject>
 </svg>
 
-**Model answer:** The forces on the board are the weight $\overline{G}$ from the middle of the board downwards, the force of the diver's feet $\overline{F}_\text{h}$ from the tip downwards, the support force $\overline{N}$ of the support from B upwards and the force from the bolt $\overline{F}_\text{A}$ from the rear end A.
+**Model answer:** The forces on the board are the weight $\overline{G}$ from the middle of the board downwards, the force of the diver's feet $\overline{F}_\text{d}$ from the tip downwards, the support force $\overline{N}$ of the support from B upwards and the force from the bolt $\overline{F}_\text{A}$ from the rear end A.
 
 Choose the support B as the point of rotation, so that the support force has no moment.
 
@@ -153,26 +153,26 @@ For the board to stay at rest, the force from the bolt must turn the board in th
 So the bolt pulls the rear end of the board down, and the support force is the sum of all three downward forces, the longest arrow in the figure.
 
 ### b)
-**Given:** $m_\text{l} = 40\,\text{kg}$, $m_\text{h} = 60\,\text{kg}$, length of the board $4.0\,\text{m}$, support B $1.2\,\text{m}$ from the rear end, $g = 9.81\,\text{m/s}^2$
+**Given:** $m_\text{b} = 40\,\text{kg}$, $m_\text{d} = 60\,\text{kg}$, length of the board $4.0\,\text{m}$, support B $1.2\,\text{m}$ from the rear end, $g = 9.81\,\text{m/s}^2$
 **Find:** the force from the bolt $F_\text{A}$ and the support force $N$
-**Principle:** The moment condition about the support B, because the unknown support force does not appear in it. The weight of the board acts at its middle, $2.0\,\text{m}$ from the rear end, that is $r_G = 0.8\,\text{m}$ from the support. The lever arm of the diver's force is $r_\text{h} = 2.8\,\text{m}$ and that of the force from the bolt $r_\text{A} = 1.2\,\text{m}$. The support force is then obtained from the balance of the vertical forces, with up as the positive direction: $N - F_\text{A} - G - F_\text{h} = 0$.
-**Formula:** $$\begin{aligned} \Sigma M_\text{B} &= 0 \\ F_\text{A} r_\text{A} &= G r_G + F_\text{h} r_\text{h} \\ F_\text{A} &= \dfrac{G r_G + F_\text{h} r_\text{h}}{r_\text{A}} \\ \Sigma F_y &= 0 \\ N &= F_\text{A} + G + F_\text{h} \end{aligned}$$
+**Principle:** The moment condition about the support B, because the unknown support force does not appear in it. The weight of the board acts at its middle, $2.0\,\text{m}$ from the rear end, that is $r_G = 0.8\,\text{m}$ from the support. The lever arm of the diver's force is $r_\text{d} = 2.8\,\text{m}$ and that of the force from the bolt $r_\text{A} = 1.2\,\text{m}$. The support force is then obtained from the balance of the vertical forces, with up as the positive direction: $N - F_\text{A} - G - F_\text{d} = 0$.
+**Formula:** $$\begin{aligned} \Sigma M_\text{B} &= 0 \\ F_\text{A} r_\text{A} &= G r_G + F_\text{d} r_\text{d} \\ F_\text{A} &= \dfrac{G r_G + F_\text{d} r_\text{d}}{r_\text{A}} \\ \Sigma F_y &= 0 \\ N &= F_\text{A} + G + F_\text{d} \end{aligned}$$
 **Conversions:** Not needed.
-**Substitution:** $G = 40\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 392.4\,\text{N}$ and $F_\text{h} = 60\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 588.6\,\text{N}$. With the forces in newtons and the lever arms in metres, $F_\text{A} = \dfrac{392.4 \cdot 0.8 + 588.6 \cdot 2.8}{1.2}\,\text{N} \approx 1635\,\text{N}$ and $N = 1635\,\text{N} + 392.4\,\text{N} + 588.6\,\text{N} \approx 2616\,\text{N}$.
+**Substitution:** $G = 40\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 392.4\,\text{N}$ and $F_\text{d} = 60\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 588.6\,\text{N}$. With the forces in newtons and the lever arms in metres, $F_\text{A} = \dfrac{392.4 \cdot 0.8 + 588.6 \cdot 2.8}{1.2}\,\text{N} \approx 1635\,\text{N}$ and $N = 1635\,\text{N} + 392.4\,\text{N} + 588.6\,\text{N} \approx 2616\,\text{N}$.
 **Answer:** The bolt pulls the board down with a force of about $1.6\,\text{kN}$, and the support pushes it up with a force of about $2.6\,\text{kN}$. Two significant figures, as in the masses and lengths.
 **Reasonableness:** The moment condition about the rear end A gives the same support force: $N = \dfrac{392.4 \cdot 2.0 + 588.6 \cdot 4.0}{1.2}\,\text{N} \approx 2616\,\text{N}$. The support force is more than two and a half times the combined weight of the board and the diver, $981\,\text{N}$, because the short rear part of the board acts as a lever that the bolt holds down.
 
 ### c)
-**Given:** $G = 392.4\,\text{N}$, $F_\text{h} = 588.6\,\text{N}$, the centre of mass of the board $r_G = 0.8\,\text{m}$ from the support B on the side of the tip, the support $1.2\,\text{m}$ from the rear end
+**Given:** $G = 392.4\,\text{N}$, $F_\text{d} = 588.6\,\text{N}$, the centre of mass of the board $r_G = 0.8\,\text{m}$ from the support B on the side of the tip, the support $1.2\,\text{m}$ from the rear end
 **Find:** how the force from the bolt changes, and the position of the diver at which $F_\text{A} = 0$
-**Principle:** The moment condition about the support B: $$F_\text{A} \cdot 1.2\,\text{m} = G \cdot 0.8\,\text{m} + F_\text{h} r_\text{h}$$, where $r_\text{h}$ is the distance of the diver from the support on the side of the tip.
+**Principle:** The moment condition about the support B: $$F_\text{A} \cdot 1.2\,\text{m} = G \cdot 0.8\,\text{m} + F_\text{d} r_\text{d}$$, where $r_\text{d}$ is the distance of the diver from the support on the side of the tip.
 
-When the diver walks towards the support, $r_\text{h}$ and therefore also the force from the bolt decrease.
+When the diver walks towards the support, $r_\text{d}$ and therefore also the force from the bolt decrease.
 
-Above the support $r_\text{h} = 0$, but the weight of the board still requires a force from the bolt $392.4 \cdot 0.8 : 1.2\,\text{N} \approx 262\,\text{N}$.
+Above the support $r_\text{d} = 0$, but the weight of the board still requires a force from the bolt $392.4 \cdot 0.8 : 1.2\,\text{N} \approx 262\,\text{N}$.
 
 The force from the bolt is zero only when the diver is behind the support at a distance $x$ such that the diver's moment cancels the moment of the weight of the board.
-**Formula:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{h} x &= G r_G \\ x &= \dfrac{G r_G}{F_\text{h}} \end{aligned}$$ The distance from the rear end is $1.2\,\text{m} - x$.
+**Formula:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{d} x &= G r_G \\ x &= \dfrac{G r_G}{F_\text{d}} \end{aligned}$$ The distance from the rear end is $1.2\,\text{m} - x$.
 **Conversions:** Not needed.
 **Substitution:** $x = \dfrac{392.4\,\text{N} \cdot 0.8\,\text{m}}{588.6\,\text{N}} \approx 0.533\,\text{m}$, so the distance from the rear end is $1.2\,\text{m} - 0.533\,\text{m} \approx 0.67\,\text{m}$.
 **Answer:** The force from the bolt decreases as the diver walks towards the support. It is zero when the diver stands between the support and the rear end about $0.67\,\text{m}$ from the rear end, that is about $0.53\,\text{m}$ behind the support.
@@ -439,7 +439,7 @@ Because the speed of the wave on the string is constant, only the frequencies $f
 **Conversions:** Not needed.
 **Substitution:** $\lambda_1 = 2 \cdot 0.550\,\text{m} = 1.10\,\text{m}$ and $v = 196\,\text{Hz} \cdot 1.10\,\text{m} \approx 216\,\tfrac{\text{m}}{\text{s}}$. The natural frequencies are $f_2 = 2 \cdot 196\,\text{Hz} = 392\,\text{Hz}$ and $f_3 = 3 \cdot 196\,\text{Hz} = 588\,\text{Hz}$.
 **Answer:** The wave travels along the string at about $216\,\text{m/s}$, and the next two natural frequencies of the string are $392\,\text{Hz}$ and $588\,\text{Hz}$.
-**Reasonableness:** In the strings of instruments the wave speed is typically about $100$–$400\,\text{m/s}$. The frequency $392\,\text{Hz}$ is an octave higher than the fundamental frequency, which is the second note of the harmonic series.
+**Reasonableness:** In the strings of instruments the wave speed is typically about $100$–$400\,\text{m/s}$. The frequency $392\,\text{Hz}$ is an octave higher than the fundamental frequency; it is the second note of the harmonic series.
 
 ### c)
 **Given:** $f_1 = 196\,\text{Hz}$, speed of sound in air $343\,\text{m/s}$, wavelength on the string $1.10\,\text{m}$ (part b)

@@ -54,7 +54,7 @@ The size of the path difference alone does not decide: the larger path differenc
 **Formula:** $$\begin{aligned} s_\text{A} &= \sqrt{d^2 + s_\text{B}^2} \\ \Delta s &= s_\text{A} - s_\text{B} \\ \Delta s &= \tfrac{1}{2}\lambda \\ \lambda &= 2\Delta s \\ \lambda &= 2\left(\sqrt{d^2 + s_\text{B}^2} - s_\text{B}\right) \end{aligned}$$
 **Conversions:** None needed: all distances are in metres.
 **Substitution:** $s_\text{A} = \sqrt{(1.20\,\text{m})^2 + (1.60\,\text{m})^2} = \sqrt{4.00\,\text{m}^2} = 2.00\,\text{m}$, $\lambda = 2 \cdot (2.00\,\text{m} - 1.60\,\text{m}) = 2 \cdot 0.40\,\text{m} = 0.80\,\text{m}$
-**Answer:** $0.80\,\text{m}$, two significant figures, because the path difference $0.40\,\text{m}$ is the difference of the distances to a centimetre.
+**Answer:** $0.80\,\text{m}$, two significant figures, because the path difference $0.40\,\text{m}$ is a difference of distances known to the nearest centimetre.
 **Reasonableness:** Check: at the wavelength $0.80\,\text{m}$ the path difference $0.40\,\text{m}$ is exactly half a wavelength, so a crest meets a trough. With a greater wavelength the path difference would be less than a half, and there would be no destructive interference. The wavelength corresponds to a sound of about $\tfrac{340\,\text{m/s}}{0.80\,\text{m}} \approx 430\,\text{Hz}$, an ordinary sound in the audible range.
 
 ## fy5-12-L2-02

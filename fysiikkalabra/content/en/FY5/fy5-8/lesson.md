@@ -123,7 +123,7 @@ Compressed. By $F = -kx$, $F > 0$ only when $x < 0$, and then the spring is shor
 ```
 
 ### The spring constant from a measurement
-The spring constant is determined by measuring. Weights are hung from the spring, and for each weight the extension $x$ of the spring is measured. A weight hanging at rest pulls the spring with a force equal to the weight $mg$ of the weight. This is the force stretching the spring, whose magnitude is
+The spring constant is determined by measuring. Weights are hung from the spring, and for each weight the extension $x$ of the spring is measured. A mass hanging at rest pulls the spring with a force equal to the weight $mg$ of the mass. This is the force stretching the spring, whose magnitude is
 ```latex
 F_\text{v} = kx
 ```

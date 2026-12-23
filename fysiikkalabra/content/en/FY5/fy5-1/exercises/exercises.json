@@ -162,8 +162,8 @@
       "unit": "Nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 30, "feedback": "The force is not perpendicular to the arm. Think about which part of the force causes the rotation."},
-        {"value": 24.57, "feedback": "Check which direction the angle is measured from. Draw the arm and the perpendicular component of the force."}
+        {"value": 30, "feedback": "The force is not perpendicular to the door. Think about which part of the force causes the rotation."},
+        {"value": 24.57, "feedback": "Check which direction the angle is measured from. Draw the door and the perpendicular component of the force."}
       ]
     },
     {
@@ -194,7 +194,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 200, "feedback": "The force is not perpendicular to the arm. Think about which part of the force causes the rotation."},
+        {"value": 200, "feedback": "The force is not perpendicular to the lever. Think about which part of the force causes the rotation."},
         {"value": 400, "feedback": "Check which component of the force is perpendicular to the lever. Draw a picture and mark the angle."}
       ]
     },
@@ -298,7 +298,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 27, "feedback": "The measurement starts at the end of the spanner, but the axis is elsewhere. Draw it: is the hand's distance from the axis longer or shorter than the measured one?"},
-        {"value": 24.3, "feedback": "This is the student's result, which contains the error. From which point must the arm be measured?"}
+        {"value": 24.3, "feedback": "This is the student's result, which contains the error. From which point must the lever arm be measured?"}
       ]
     }
   ],

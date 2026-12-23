@@ -256,7 +256,7 @@
        "text": "I wrote the moment condition about support B or about the back end A so that it includes all the forces that cause a moment.",
        "tag": "math",
        "points": 1,
-       "detail": "$F_\\text{A} \\cdot 1.2\\,\\text{m} = G \\cdot 0.8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2.8\\,\\text{m}$, where the weight of the board acts at its middle. Or about A: $N \\cdot 1.2\\,\\text{m} = G \\cdot 2.0\\,\\text{m}$ $+ F_\\text{h} \\cdot 4.0\\,\\text{m}$."
+       "detail": "$F_\\text{A} \\cdot 1.2\\,\\text{m} = G \\cdot 0.8\\,\\text{m}$ $+ F_\\text{d} \\cdot 2.8\\,\\text{m}$, where the weight of the board acts at its middle. Or about A: $N \\cdot 1.2\\,\\text{m} = G \\cdot 2.0\\,\\text{m}$ $+ F_\\text{d} \\cdot 4.0\\,\\text{m}$."
       },
       {
        "text": "I solved the unknown force (the force of the bolt or the support force) from the moment condition in symbols before inserting numbers.",
@@ -266,7 +266,7 @@
       {
        "key": "fbd_equations",
        "points": 1,
-       "detail": "In the vertical direction $N - F_\\text{A} - G - F_\\text{h} = 0$."
+       "detail": "In the vertical direction $N - F_\\text{A} - G - F_\\text{d} = 0$."
       },
       {
        "key": "calculation",
@@ -299,7 +299,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "When $F_\\text{A} = 0$, the moment condition about the support B is $F_\\text{h} \\cdot x = G \\cdot 0.8\\,\\text{m}$, where $x$ is the distance of the diver from the support B on the side of the rear end."
+       "detail": "When $F_\\text{A} = 0$, the moment condition about the support B is $F_\\text{d} \\cdot x = G \\cdot 0.8\\,\\text{m}$, where $x$ is the distance of the diver from the support B on the side of the rear end."
       },
       {
        "key": "units_precision",

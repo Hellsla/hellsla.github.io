@@ -1,15 +1,15 @@
 ## fy5-s1
 
 ### a)
-**Given:** load $m = 2.0\,\text{t} = 2000\,\text{kg}$, jib $m_\text{p} = 4.0\,\text{t}$ and $r_\text{p} = 12\,\text{m}$, counterweight $m_\text{v} = 9.0\,\text{t}$ and $r_\text{v} = 10\,\text{m}$
+**Given:** load $m = 2.0\,\text{t} = 2000\,\text{kg}$, jib $m_\text{j} = 4.0\,\text{t}$ and $r_\text{j} = 12\,\text{m}$, counterweight $m_\text{c} = 9.0\,\text{t}$ and $r_\text{c} = 10\,\text{m}$
 **Find:** the distance $r$ of the trolley from the axis of the tower when the total moment of the weights is zero
 **Principle:** Three weights act on the jib: the weight of the load at the trolley (through the cable), the weight of the jib itself at its centre of mass, and the weight of the counterweight. The jib turns about the vertical axis of the tower, but the vertical weights are parallel to this axis and do not turn the jib about it.
 
 The weights tend to tip the jib in its vertical plane, so the moments are calculated about the horizontal moment axis A, which passes through the tower perpendicular to this plane. The lever arm of each weight is the perpendicular distance of its line of action from the axis A.
 
 The weights are vertical and the axis horizontal, so the lever arm is the horizontal distance of the weight from the axis of the tower. The load and the weight of the jib turn the jib towards the side of the load, the counterweight in the opposite direction. In equilibrium with respect to rotation the sum of the moments is zero.
-**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ \Sigma M &= m_\text{p} g r_\text{p} + m g r - m_\text{v} g r_\text{v} = 0 \\ m g r &= m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p} \\ r &= \dfrac{m_\text{v} r_\text{v} - m_\text{p} r_\text{p}}{m} \end{aligned}$$
-**Conversions:** $1\,\text{t} = 1000\,\text{kg}$, so $m_\text{p} = 4000\,\text{kg}$ and $m_\text{v} = 9000\,\text{kg}$.
+**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ \Sigma M &= m_\text{j} g r_\text{j} + m g r - m_\text{c} g r_\text{c} = 0 \\ m g r &= m_\text{c} g r_\text{c} - m_\text{j} g r_\text{j} \\ r &= \dfrac{m_\text{c} r_\text{c} - m_\text{j} r_\text{j}}{m} \end{aligned}$$
+**Conversions:** $1\,\text{t} = 1000\,\text{kg}$, so $m_\text{j} = 4000\,\text{kg}$ and $m_\text{c} = 9000\,\text{kg}$.
 **Substitution:** $r = \dfrac{9000\,\text{kg} \cdot 10\,\text{m} - 4000\,\text{kg} \cdot 12\,\text{m}}{2000\,\text{kg}} = \dfrac{42\,000\,\text{kg}\cdot\text{m}}{2000\,\text{kg}} = 21\,\text{m}$
 **Answer:** $r \approx 21\,\text{m}$, two significant figures like the distances and masses.
 **Reasonableness:** The moment of the counterweight is about twice the moment of the jib, so the load has to make up the difference. A light load has to be far out, and the point is within the $40\,\text{m}$ length of the jib.
@@ -18,9 +18,9 @@ The weights are vertical and the axis horizontal, so the lever arm is the horizo
 **Given:** the data of part a, trolley at the tip of the jib $r_\text{max} = 40\,\text{m}$, permitted total moment $M_\text{max} = 600\,\text{kNm}$ and $g = 9.81\,\text{m/s}^2$
 **Find:** the greatest load $m$ at the tip of the jib
 **Principle:** When the load is at the tip, the total moment points towards the side of the load, and with the greatest permitted load it is equal to the limit. The moments are calculated about the moment axis A as in part a, with the positive direction of rotation towards the side of the load.
-**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ M_\text{max} &= m g r_\text{max} + m_\text{p} g r_\text{p} - m_\text{v} g r_\text{v} \\ m g r_\text{max} &= M_\text{max} + m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p} \\ m &= \dfrac{M_\text{max} + m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p}}{g r_\text{max}} \end{aligned}$$
+**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ M_\text{max} &= m g r_\text{max} + m_\text{j} g r_\text{j} - m_\text{c} g r_\text{c} \\ m g r_\text{max} &= M_\text{max} + m_\text{c} g r_\text{c} - m_\text{j} g r_\text{j} \\ m &= \dfrac{M_\text{max} + m_\text{c} g r_\text{c} - m_\text{j} g r_\text{j}}{g r_\text{max}} \end{aligned}$$
 **Conversions:** $M_\text{max} = 600\,\text{kNm} = 600\,000\,\text{Nm}$
-**Substitution:** $m_\text{p} g r_\text{p} = 4000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 12\,\text{m} = 470\,880\,\text{Nm}$ and $m_\text{v} g r_\text{v} = 9000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 10\,\text{m} = 882\,900\,\text{Nm}$. The moment of the load may therefore be $600\,000\,\text{Nm} + 882\,900\,\text{Nm}$ $- 470\,880\,\text{Nm}$ $= 1\,012\,020\,\text{Nm}$, so $m = \dfrac{1\,012\,020\,\text{Nm}}{9.81\,\text{m/s}^2 \cdot 40\,\text{m}} = 2579\,\text{kg}$
+**Substitution:** $m_\text{j} g r_\text{j} = 4000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 12\,\text{m} = 470\,880\,\text{Nm}$ and $m_\text{c} g r_\text{c} = 9000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 10\,\text{m} = 882\,900\,\text{Nm}$. The moment of the load may therefore be $600\,000\,\text{Nm} + 882\,900\,\text{Nm}$ $- 470\,880\,\text{Nm}$ $= 1\,012\,020\,\text{Nm}$, so $m = \dfrac{1\,012\,020\,\text{Nm}}{9.81\,\text{m/s}^2 \cdot 40\,\text{m}} = 2579\,\text{kg}$
 **Answer:** $m \approx 2.5\,\text{t}$. The load may be at most $2579\,\text{kg}$, so the value is rounded down to two significant figures: $2.6\,\text{t}$ would exceed the limit (total moment $608\,\text{kNm}$).
 **Reasonableness:** Without a load the total moment is $$\begin{aligned} &882.9\,\text{kNm} - 470.9\,\text{kNm} \\ &= 412\,\text{kNm} \end{aligned}$$ towards the counterweight, so the limit is not exceeded even by the empty crane. The load at the tip is smaller than the load the crane carries closer to the tower, as in the load charts of cranes.
 

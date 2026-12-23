@@ -39,7 +39,7 @@ The rod itself is slanted in the figure, four squares to the right and three up,
 **Conversions:** The squares are converted to metres: $r = 3\cdot 0.10\,\text{m} = 0.30\,\text{m}$.
 **Substitution:** $M = 40\,\text{N}\cdot 0.30\,\text{m} = 12\,\text{Nm}$
 **Answer:** $12\,\text{Nm}$, two significant figures like the force $40\,\text{N}$; the lever arm is read from the grid exactly, in whole squares.
-**Reasonableness:** If the length of the rod, $0.50\,\text{m}$, were taken as the lever arm, the moment would be $20\,\text{Nm}$, but that would hold only for a perpendicular force. The horizontal force pulls the rod partly along its own direction, so the moment is smaller. The same result is obtained with the formula $r = d\sin\alpha$: $0.50\,\text{m}\cdot\tfrac{3}{5} = 0.30\,\text{m}$.
+**Reasonableness:** If the length of the rod, $0.50\,\text{m}$, were taken as the lever arm, the moment would be $20\,\text{Nm}$, but that would hold only for a perpendicular force. The horizontal force pulls the rod partly along the direction of the rod, so the moment is smaller. The same result is obtained with the formula $r = d\sin\alpha$: $0.50\,\text{m}\cdot\tfrac{3}{5} = 0.30\,\text{m}$.
 
 ## fy5-1-L1-05
 **Given:** force $F = 60\,\text{N}$, moment $M = 18\,\text{Nm}$
@@ -105,7 +105,7 @@ The expression $M d\sin\alpha$ would give a larger force with a longer spanner, 
 **Find:** moment $M$ of the string's force about the hinges in the unit $\text{Nm}$
 **Principle:** The door rotates about the hinges, so the turning effect of the string is given by its moment $M = Fr$. The string is oblique to the door, so the lever arm is shorter than $d$.
 
-The plane of the door runs from the hinges to the handle, so the angle $35^\circ$ is the angle between the force and the extension of the arm, and $r = d\sin\alpha$.
+The plane of the door runs from the hinges to the handle, so the angle $35^\circ$ is the angle between the force and the extension of this line, and $r = d\sin\alpha$.
 **Formula:** $$\begin{aligned} M &= Fr \\ r &= d\sin\alpha \\ M &= Fd\sin\alpha \end{aligned}$$
 **Conversions:** The force is in newtons and the distance in metres, so no conversions are needed.
 **Substitution:** $M = 40\,\text{N}\cdot 0.75\,\text{m}\cdot\sin 35^\circ = 30\,\text{Nm}\cdot 0.5736 = 17.21\,\text{Nm}$

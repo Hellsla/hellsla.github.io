@@ -132,7 +132,7 @@
         },
         {
           "text": "Gravity is so weak there that the astronaut does not feel it at all.",
-          "feedback": "Gravity is not weak: on an astronaut of $70\\,\\text{kg}$ a weight of about $605\\,\\text{N}$ acts on the ISS, compared with $687\\,\\text{N}$ at the surface of the Earth. The floating is due to the astronaut and the station falling together."
+          "feedback": "Gravity is not weak: an astronaut of $70\\,\\text{kg}$ on the ISS has a weight of about $605\\,\\text{N}$, compared with $687\\,\\text{N}$ at the surface of the Earth. The floating is due to the astronaut and the station falling together."
         },
         {
           "text": "The astronaut and the station fall freely with the same acceleration, so the floor does not press on them.",
