@@ -186,7 +186,7 @@ G_\text{Mars} &= m g_\text{Mars}
 
 <!-- vaihe -->
 
-**Sijoitus.** Arvot sijoitetaan yksiköineen kumpaankin kaavaan:
+**Sijoitus.** Arvot sijoitetaan yksikköineen kumpaankin kaavaan:
 ```latex
 \begin{aligned}
 &G_\text{Maa} = m g_\text{Maa} \\

@@ -274,7 +274,7 @@ V_2 &= \frac{p_1 V_1}{p_2}
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan arvot yksiköineen:
+**Sijoitus.** Sijoitetaan arvot yksikköineen:
 ```latex
 \begin{aligned}
 V_2 &= \frac{p_1 V_1}{p_2} \\

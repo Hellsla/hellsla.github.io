@@ -271,7 +271,7 @@ Oletetaan, että kuumentimen energia siirtyy kokonaan veteen.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan arvot yksiköineen:
+**Sijoitus.** Sijoitetaan arvot yksikköineen:
 ```latex
 \begin{aligned}
 &r = \frac{Pt}{\Delta m} \\
