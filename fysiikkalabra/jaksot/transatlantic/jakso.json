@@ -409,7 +409,7 @@
             "file": "pale-blue-dot-zoom.webp",
             "width": 480,
             "height": 480,
-            "alt": "Enlarged crop of the same picture: Earth is a small bluish-white blob of a few pixels on a pale streak of light.",
+            "alt": "Enlarged crop of the same picture: Earth is a small bluish-white blob of a few pixels on a plain grey-blue background.",
             "label": "Zoomed in"
           },
           "question": "What would you build to make life on that tiny planet better?"
@@ -601,7 +601,7 @@
           "cards": [
             {
               "title": "A1 · Keep the habitat warm",
-              "text": "How do material and thickness change how fast a warm container cools? Test it, then pitch the best insulation.",
+              "text": "How does the material of the wall layer change how much a warm container cools? Test it, then pitch the best insulation.",
               "image": {
                 "file": "proj-a1.svg",
                 "alt": "A dome-shaped habitat made of three layers, with a door at the bottom, and a thermometer standing beside it. Arrows point up and outward from the dome, showing heat escaping through the layers."
@@ -796,7 +796,7 @@
           "text": [
             "An AI tool is an aid, never the project. Every Mission D project can be done without one, and you use one only if your teacher allows it and only as your teacher instructs. Use it to suggest, never to decide: you test what it says on your own data.",
             "Everything runs on paper, in a spreadsheet or in a short program on your own computer, with data or scenarios from your teacher or made up by you. No paid service, account or login is needed, and you never type or upload names, photos, other personal data or a classmate's answer.",
-            "Compare a simple method with an AI-assisted or learned one on the same data and the same measures, where you can. Judge them on five things: how accurate it is (the share of faults caught), which wrong results it gives (misses and false alarms), how good the data are (made up or real, how the faults were marked, how many), what the method cannot do, and what a person who checks its answers would still catch.",
+            "Compare a simple method with an AI-assisted or learned one on the same data and the same measures, where you can. Judge them on five things: how many faults it catches (the share of faults caught), which wrong results it gives (misses and false alarms), how good the data are (made up or real, how the faults were marked, how many), what the method cannot do, and what a person who checks its answers would still catch.",
             "AI use statement. If an AI tool helped with any part of what you hand in, add three lines: “Tool: …  Used for: …  Checked by: …”. Write “No AI tool used” if you did not use one."
           ]
         },
@@ -918,7 +918,7 @@
           "title": "SpaceX: landing and reusing a rocket stage",
           "text": [
             "On 21 December 2015 (US time) a Falcon 9 first stage made the first soft landing of a rocket stage from an orbital launch, at Landing Zone 1 at Cape Canaveral. The mission also put 11 satellites in orbit. On 30 March 2017 SpaceX launched the SES‑10 satellite using a first stage that had flown before.",
-            "(a) Physics question: without gravity and air drag, a rocket's change of speed is $\\Delta v = v_e \\ln(m_0/m_f)$, where $v_e$ is the speed of the exhaust, $m_0$ is the mass at the start and $m_f$ is the mass when the burn ends. If the first stage must keep some propellant to slow down and land, is $m_f$ larger or smaller than for a stage that is thrown away, and what does that do to $\\Delta v$ or to the payload? Why is reuse a trade-off and not free?",
+            "(a) Physics question: without gravity and air drag, a rocket's change of speed is $\\Delta v = v_e \\ln(m_0/m_f)$, where $v_e$ is the speed of the exhaust, $m_0$ is the mass at the start and $m_f$ is the mass when the burn ends. If the first stage must keep some propellant (fuel and oxygen) to slow down and land, is $m_f$ larger or smaller than for a stage that is thrown away, and what does that do to $\\Delta v$ or to the payload? Why is reuse a trade-off and not free?",
             "(b) In your project: if your prototype were used again after the test, what would wear out first, and what would you measure after each use to know it is still safe?",
             "Source: Space.com, 'Wow! SpaceX Lands Orbital Rocket Successfully in Historic First', published 22 December 2015; Space.com, 'In Photos: SpaceX Launches, Lands 1st Reused Falcon 9 Rocket', published 1 April 2017. Status checked 2026-12-12."
           ]
@@ -936,7 +936,7 @@
           "id": "case-rocketlab",
           "title": "Rocket Lab: a small rocket with electric pumps",
           "text": [
-            "Rocket Lab's Electron is a small launch rocket that flies mainly from the Māhia peninsula in New Zealand. On its second flight, on 21 January 2018, it reached orbit and deployed three CubeSats (very small satellites). Its first commercial launch was on 11 November 2018. Its main body is made of lightweight carbon composite. Its Rutherford engine is described as the first electric-pump-fed engine to power an orbital rocket: electric motors, powered by lithium-polymer batteries, drive the fuel and oxygen pumps. Each engine has two small motors that together generate $37\\,\\text{kW}$ (the source does not say whether this is per motor or for both). The second stage drops its empty batteries to save mass. Electron is designed to launch $200$ to $300\\,\\text{kg}$ to a sun-synchronous orbit (an orbit that passes over the same places at the same local time) at $500\\,\\text{km}$.",
+            "Rocket Lab's Electron is a small launch rocket that flies mainly from the Māhia peninsula in New Zealand. On its second flight, on 21 January 2018, it reached orbit and deployed three CubeSats (very small satellites). Its first commercial launch was on 11 November 2018. Its main body is made of lightweight carbon composite. Its Rutherford engine is described as the first electric-pump-fed engine to power an orbital rocket: electric motors, powered by lithium-polymer batteries, drive the fuel and oxygen pumps. Each engine has two small motors, and the source gives their power as $37\\,\\text{kW}$ (it does not say whether this is for each motor or for both together). The second stage drops its empty batteries to save mass. Electron is designed to launch $200$ to $300\\,\\text{kg}$ to a sun-synchronous orbit (an orbit that passes over the same places at the same local time) at $500\\,\\text{km}$.",
             "(a) Physics question, part 1: assume each of the two motors delivers $37\\,\\text{kW}$ and there are no losses. How much energy do the two motors of one engine use in a burn of $180\\,\\text{s}$ (made-up burn time)? Give it in $\\text{MJ}$ and in $\\text{kWh}$ ($1\\,\\text{Wh} = 3600\\,\\text{J}$).",
             "Part 2: a battery stores $200\\,\\text{Wh/kg}$ (made-up value). How heavy is the battery for that energy? Part 3: every kilogram of battery is a kilogram that the rocket cannot use for payload. Why might an electric pump still be worth it?",
             "(b) In your project: your prototype also has a power source. How would you measure how much energy it uses during one test, and what would you do if the battery were heavier than the part it powers?",
@@ -1005,7 +1005,7 @@
           "id": "case-astroscale-fig",
           "file": "case-astroscale.svg",
           "alt": "Diagram of distances in a straight line. A debris object, a rocket stage, stands at the right. A faded spacecraft at the left is at a distance of 50 metres from it. A solid spacecraft nearer the debris is at a distance of 15 metres. Two measuring lines with end ticks show the distances and carry the labels 50 m and 15 m.",
-          "caption": "The two confirmed distances of the ADRAS-J approach (schematic): about $50\\,\\text{m}$ on 23 May 2024 and later $15\\,\\text{m}$. The distances are drawn to scale with each other.",
+          "caption": "Two distances reported for the ADRAS-J approach (schematic): about $50\\,\\text{m}$ on 23 May 2024 (JAXA) and later $15\\,\\text{m}$ (Wikipedia, not checked independently here). The distances are drawn to scale with each other.",
           "size": "small"
         },
         {
@@ -1627,7 +1627,7 @@
           "type": "lista",
           "id": "need",
           "title": "What you need",
-          "lead": "Your teacher tells you what your group has. Build C of Lesson 5 shows how to do the project with no electronics.",
+          "lead": "Your teacher tells you what your group has. With no electronics, log the temperature by hand (see the Beginner version below). Build C of Lesson 5 shows how to apply a rule by hand to a list of readings.",
           "items": [
             "A transparent box or container with a lid, as the greenhouse. A small plant or a pot of seeds is optional.",
             "A temperature sensor and a light sensor with a board that logs the readings, as in Lesson 5. With no board, one thermometer and a paper log sheet.",
@@ -1947,7 +1947,7 @@
           "id": "fig-build",
           "file": "a3-panel-angle.svg",
           "size": "small",
-          "alt": "A lamp at the top with three straight arrows pointing down onto a solar panel that is tilted on a stand. A dashed horizontal line runs from the stand, and a small arc between it and the panel marks the angle of the tilt. Wires from the panel run to a resistor box and a round voltmeter dial at the right.",
+          "alt": "A lamp at the top with three straight arrows pointing down onto a solar panel that is tilted on a stand. A dashed horizontal line runs from the stand, and a small arc between it and the panel marks the angle of the tilt. Two wires from the panel, one from each end, run to a resistor box and a round voltmeter dial, which are connected side by side (in parallel) at the right.",
           "caption": "The set-up (schematic): a lamp straight above lights a tilted cell. The arc marks the angle of the tilt from flat, and the voltage across the resistor gives the power."
         },
         {
@@ -2066,6 +2066,20 @@
             ],
             [
               "90",
+              "2",
+              "",
+              "",
+              ""
+            ],
+            [
+              "0 (end)",
+              "1",
+              "",
+              "",
+              ""
+            ],
+            [
+              "0 (end)",
               "2",
               "",
               "",
@@ -2277,7 +2291,7 @@
           "id": "fig-build",
           "file": "b1-hill-sensor.svg",
           "size": "small",
-          "alt": "A hillside rising to the right. A small sensor box on a post stands near the bottom and another near the top. A vertical double arrow beside the hill marks the height between them. Below the hill a small table with two rows shows a reading at each height and a dotted line leads out from each sensor toward it.",
+          "alt": "A hillside rising to the right. A small sensor box on a post stands near the bottom and another near the top. A vertical double arrow beside the hill marks the height between them. A thin dashed horizontal line runs from the foot of each sensor to the arrow. Below the hill is an empty box divided into two cells, one for each reading.",
           "caption": "The test (schematic): the same sensor is read at a low and at a high point. The double arrow marks the height between them, which you measure."
         },
         {
@@ -2594,7 +2608,7 @@
           "ordered": true,
           "items": [
             "Choose one quantity for each place and write down why. Check that your source has it for the period you want.",
-            "Choose a period, for example one month, and the same period for both places.",
+            "Choose a period, for example one month, and the same period for both places. In a winter month there is snow in Finland, and the sea temperature near Florida can be measured in any month; a hurricane month (June to November) is mostly without snow in Finland.",
             "Make a table with one row for each day or each image: date, place, usable (yes or no), value and source.",
             "Fill the table by reading the values, or by using the data your teacher gives you.",
             "Make a graph of value against date for each place, with gaps shown as gaps, not as zeros."
@@ -2922,7 +2936,7 @@
           "items": [
             "Place the first frame in the tray with the plate on top. Check that the plate sits level.",
             "Add the load in small equal steps. After each step wait a few seconds and measure how far the top has moved down. Write the load and the movement in a separate table for each frame.",
-            "Stop when the frame has given way by your rule. Write down the load $M$ in $\\text{kg}$, with the plate, and where it failed: a bar, a joint or a buckled bar. If a frame carries the largest load your teacher allows without giving way, stop and record $M$ as more than that load.",
+            "Stop when the frame has given way by your rule. Write down $M$, the last load in $\\text{kg}$ that the frame carried before it gave way, with the plate, and where it failed: a bar, a joint or a buckled bar. If a frame carries the largest load your teacher allows without giving way, stop and record $M$ as more than that load.",
             "Do the same for every frame. Do not reuse a frame that has been bent."
           ]
         },
@@ -3188,7 +3202,7 @@
           "id": "fig-build",
           "file": "c1-rover-test.svg",
           "size": "small",
-          "alt": "A small rover with three wheels at the left. Dashed beams spread from a sensor on its front towards a tall block at the right. A measuring line with end ticks under the floor line marks the distance from the rover to the block, and a short pink marker on the line shows the threshold where the rover should react.",
+          "alt": "A small rover seen from the side, with two wheels showing, at the left. Dashed beams spread from a sensor on its front towards a tall block at the right. A measuring line with end ticks under the floor line marks the distance from the rover to the block, and a short pink marker on the line shows the threshold where the rover should react.",
           "caption": "The test (schematic): the rover's distance sensor looks at an obstacle. The measuring line shows the distance, and the pink marker shows the threshold at which the program reacts."
         },
         {
@@ -3219,7 +3233,7 @@
             {
               "type": "teksti",
               "text": [
-                "A threshold below $6.0\\,\\text{cm}$ would then give a crash even if the sensor were perfect. This is an upper estimate, because it assumes full speed until the rover stops. In practice, add a margin for the error of the sensor, which you found when you checked it."
+                "With a threshold below $6.0\\,\\text{cm}$ the rover could then crash even if the sensor were perfect. This is an upper estimate, because it assumes full speed until the rover stops: a rover that slows down evenly covers less. In practice, add a margin for the error of the sensor, which you found when you checked it."
               ]
             }
           ]
@@ -3295,7 +3309,7 @@
           "lead": "Your data should change what you do next.",
           "ordered": true,
           "items": [
-            "Work out the share avoided at each threshold and draw a bar chart. Remember that with $10$ runs one run changes the share by $10\\,\\%$.",
+            "Work out the share avoided at each threshold and draw a bar chart. Remember that with $10$ runs one run changes the share by $10$ percentage points (for example from $70\\,\\%$ to $80\\,\\%$).",
             "Compare with your prediction and with the distance you measured in the first test step. Was the threshold you expected too small or too large?",
             "Group the failures: too late, not seen or wrong turn. Which kind is the most common?",
             "Improve one thing: change the threshold, slow the rover down or add a turn to the program. Predict the effect and test again with at least $10$ runs.",
@@ -3465,7 +3479,7 @@
           "items": [
             "Draw the grid and mark the start cell and the obstacle cells. Write down their places so that another team can repeat it.",
             "Write each route as a rule. For example row by row: go along the row, step down at the end, go back along the next row.",
-            "Write what the robot does when the next cell is an obstacle, and use the same rule for every route. For the random route, roll a die: 1 is up, 2 is down, 3 is left and 4 is right; on 5 or 6 roll again. A move into an obstacle or off the map counts as a step with no move, and it still takes the time of one step.",
+            "Write what the robot does when the next cell is an obstacle. For the fixed routes (row by row and spiral) use one rule, for example: go round the obstacle through free neighbouring cells, count every step and then continue the route. For the random route, roll a die: 1 is up, 2 is down, 3 is left and 4 is right; on 5 or 6 roll again. A move into an obstacle or off the map counts as a step with no move, and it still takes the time of one step.",
             "A route stops when every free cell has been visited or at a step limit, for example $70$ steps on paper and $2000$ on a computer, whichever comes first. Use the same limit for every route in one version.",
             "Make a table for the steps and the missed cells of each run."
           ]
@@ -3773,7 +3787,7 @@
           "id": "fig-build",
           "file": "c3-cart-line.svg",
           "size": "small",
-          "alt": "A small cart with two wheels and a box on top seen from above, on a thick dark line that curves from the lower left to the upper right. Two small pink squares at the front of the cart mark light sensors that look down at the line, and a dotted arrow shows the direction of travel.",
+          "alt": "A small cart with four wheels and a box on top seen from above, on a thick dark line that curves from the lower left to the upper right. Two small pink squares at the front of the cart mark light sensors that look down at the line, and a dotted arrow shows the direction of travel.",
           "caption": "The cart (schematic): two light sensors at the front look at the line, and the program turns the cart to keep it between them. The box on top is the load."
         },
         {
@@ -3903,7 +3917,7 @@
           "lead": "Your data should change what you do next.",
           "ordered": true,
           "items": [
-            "Work out the share delivered and the mean time of the delivered runs for each load. Draw a bar chart. Remember that with $10$ runs one run changes the share by $10\\,\\%$.",
+            "Work out the share delivered and the mean time of the delivered runs for each load. Draw a bar chart. Remember that with $10$ runs one run changes the share by $10$ percentage points (for example from $70\\,\\%$ to $80\\,\\%$).",
             "Compare with your prediction. Which load first caused a failure?",
             "Group the failures: left the line, stopped, tipped or something else. Which is the most common?",
             "Improve one thing: lower the speed, move the load lower or closer to the wheels, change the steering or the threshold. Predict the effect and test again with at least $10$ runs.",
@@ -4084,7 +4098,7 @@
           "id": "fig-build",
           "file": "d1-fault-threshold.svg",
           "size": "small",
-          "alt": "A wavy line of readings across the picture with small dots on it. A dashed horizontal line marks the alarm threshold. Two peaks rise above the dashed line and are marked with pink dots, and a sharp spike on the right rises far above it and is marked with a pink ring.",
+          "alt": "A zigzag line of readings across the picture. A dashed horizontal line marks the alarm threshold. Two peaks rise above the dashed line and are marked with pink dots, and a sharp spike on the right rises far above it and is marked with a pink ring.",
           "caption": "The rule (schematic): a reading above the dashed threshold raises an alarm. A small bump of normal noise may cross the line, so the rule can raise an alarm on a normal reading."
         },
         {
@@ -4195,7 +4209,7 @@
             "Compare with your prediction. What did you assume?",
             "Look at the faults that were missed. Were they small, or a kind of fault that a limit cannot see, such as a stuck value?",
             "Improve one thing: change the rule so that it also looks at the change between two readings, or choose a new threshold. Predict the effect and count again.",
-            "Judge the rule: how accurate it is (the share caught), which wrong results it gives (the misses and the false alarms), how good your data are (made up, how the faults were marked, how many faults), what the rule cannot do, and what a person who looks at every alarm would still catch. If you did the advanced extension, do this for each method.",
+            "Judge the rule: how many faults it catches (the share caught), which wrong results it gives (the misses and the false alarms), how good your data are (made up, how the faults were marked, how many faults), what the rule cannot do, and what a person who looks at every alarm would still catch. If you did the advanced extension, do this for each method.",
             "Write one sentence: “We chose … because … This means … but it costs …”."
           ]
         },
@@ -4604,7 +4618,7 @@
               "type": "teksti",
               "text": [
                 "A rule is a fixed instruction, such as “give everyone the same amount”. It is simple, and you can see why it gave its answer. A search method tries many allocations, scores each by a measure and keeps the best. It can find a good answer that a simple rule misses, but it only looks for what you tell it to, it may not find the best one, and it can look good on one measure and poor on another. A search that scores options is one idea used in AI; here it is a method you write yourself, not an AI tool.",
-                "No method is best on every measure. Giving each user its demand in order, or what is left if that is less, wastes nothing, but the last users may get nothing. Equal shares are fair but can leave some of the resource unused, because a user cannot use more than it needs."
+                "These two simple rules are good at different things. Giving each user its demand in order, or what is left if that is less, wastes nothing, but the last users may get nothing. Equal shares are fair but can leave some of the resource unused, because a user cannot use more than it needs."
               ]
             }
           ]
@@ -4649,7 +4663,7 @@
             "Write the scenarios as a table: the supply and the demand of each user.",
             "Write each rule so that another team could follow it: equal shares, and the largest demand first (each user gets its demand, or what is left if that is less).",
             "Write the measures: unused supply, unmet demand and the smallest share of demand.",
-            "For the search method, write the steps: make a random allocation (whole units that add up to the supply), score it by the one measure you chose first and keep the best of your tries ($10$ by hand, $100$ in a spreadsheet or program).",
+            "For the search method, write the steps: make a random allocation: give out the supply one unit at a time, and for each unit roll a die to choose the user (with four users, 1 to 4 is the user and on 5 or 6 you roll again); score it by the one measure you chose first and keep the best of your tries ($10$ by hand, $100$ in a spreadsheet or program).",
             "Make a table for the results."
           ]
         },
@@ -4996,7 +5010,7 @@
             },
             {
               "title": "IV · From Literature to Future Innovation (lesson 13)",
-              "text": "A: Verne's predictions compared with later technology. B: lessons learned for future missions. C: the book's technology compared with real proposals."
+              "text": "Read the last section of your book, or, if you have finished it, the pages your teacher names again. Then think about: A: Verne's predictions compared with later technology. B: lessons learned for future missions. C: the book's technology compared with real proposals."
             }
           ]
         },
@@ -5008,7 +5022,7 @@
           "cards": [
             {
               "title": "I · Visions (lesson 4)",
-              "text": "Which problem in your section is like the real-world problem of your project? What do the two have in common? (A: customers and needs; B: seeing a place from far away; C: people in danger; D: a decision made from data.)"
+              "text": "Which problem in your section is like the real-world problem of your project? What do the two have in common? (Mission A: customers and needs; Mission B: seeing a place from far away; Mission C: people in danger; Mission D: a decision made from data.)"
             },
             {
               "title": "II · Constraints (lesson 7)",
@@ -5078,7 +5092,7 @@
           "id": "compare",
           "title": "Comparing books across groups",
           "text": [
-            "At milestones III and IV (lessons 10 and 13), each reading group sends one speaker to a mixed group with readers of the other two books; the mixed group has about 8 minutes. The mixed group compares how each book treats the same questions: what fails, and who decides?",
+            "At milestones III and IV (lessons 10 and 13), each reading group sends one speaker to a mixed group with readers of the other two books; the mixed group has about 8 minutes. The others listen to a mixed group and write down one difference between the books. The mixed group compares how each book treats the same questions: what fails, and who decides?",
             "The three books also make a timeline: 1865 imagine, 1970 solve, 2011 innovate, and 2040 create, where you write your own science-based vision of the future.",
             "Use the same three questions in every mixed group: What fails? Who decides? What does the book get right, and what does it simplify? When you compare, say which statements are story, which are history and which are science (see “Fiction, history or science?”). Each speaker brings one example from their book; the group does not retell the plot."
           ]

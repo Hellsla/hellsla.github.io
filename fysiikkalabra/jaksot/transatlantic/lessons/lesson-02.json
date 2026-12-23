@@ -63,7 +63,7 @@
         "Air pressure is a force on each square metre; a habitat has to hold its air in.",
         "Radiation can harm cells; air, water and soil shield you.",
         "Life support supplies air, water, food and a safe temperature.",
-        "Heat moves from hot to cold by conduction, convection or radiation."
+        "Heat moves from hot to cold by conduction, convection or thermal radiation (light and infrared, not the fast particles that harm cells)."
       ],
       "open": false
     },
@@ -379,7 +379,7 @@
       "lead": "Wrap a cup of $45\\,{}^\\circ\\text{C}$ water in a layer and compare materials and thicknesses. Compare shapes and ratios, not times: the bare cup is not shown.",
       "sim": "thermal-insulation",
       "howto": [
-        "Choose a material and set the thickness $d$ of the layer with the slider. A new run starts each time you change a setting. A run that lasted at least $10\\,\\text{min}$ of simulated time stays (shorter ones are dropped) on the graph as a thin dashed line, so you can compare up to three earlier runs.",
+        "Choose a material and set the thickness $d$ of the layer with the slider. A new run starts each time you change a setting. A run that lasted at least $10\\,\\text{min}$ of simulated time stays (shorter ones are dropped) on the graph as a thin dashed line, so you can compare up to three earlier runs. In the lunar night a thin layer of sand reaches $0\\,{}^\\circ\\text{C}$ before that, so its line is not kept.",
         "Choose the surroundings: a room, a freezer or the lunar night. Press Pause to stop the clock and Restart to run the same set-up again. The speed sets how quickly time passes.",
         "The colour of the water follows its temperature (the scale is under the cup) and the number shows it too. The width of the red arrows follows the heat power $P$. Try the same thickness with every material (the slider goes up to $15\\,\\text{mm}$), then double $d$ and compare the curves. The readout also shows $\\tau$, the time constant: the larger it is, the more slowly the water cools."
       ],
@@ -395,7 +395,7 @@
         "In a short time $\\Delta t$ the water loses $P\\,\\Delta t$, so $C\\,\\Delta T = -P\\,\\Delta t$. The rate of cooling is proportional to $T - T_\\text{out}$ (Newton's law of cooling), and its solution is:",
         "$T - T_\\text{out} = (T_0 - T_\\text{out})\\,e^{-t/\\tau}$",
         "The time constant is $\\tau = Cd/(kA)$.",
-        "Example: foam, $k = 0.033\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, $d = 10\\,\\text{mm}$, in a room at $21\\,{}^\\circ\\text{C}$. Then $kA = 6.60\\cdot10^{-4}\\,\\text{W/K}$ and $Cd = 8.38\\,\\text{J}\\,\\text{m/K}$.",
+        "Example: foam, $k = 0.033\\,\\text{W}/(\\text{m}\\cdot\\text{K})$, $d = 10\\,\\text{mm}$, in a room at $21\\,{}^\\circ\\text{C}$. Then $kA = 6.60\\cdot10^{-4}\\,\\text{W}\\,\\text{m/K}$ and $Cd = 8.38\\,\\text{J}\\,\\text{m/K}$.",
         "$\\tau = Cd/(kA) = 1.27\\cdot10^{4}\\,\\text{s}$",
         "$\\tau = 212\\,\\text{min}$",
         "At the start $\\Delta T = 45\\,{}^\\circ\\text{C} - 21\\,{}^\\circ\\text{C} = 24\\,\\text{K}$, so $P = kA\\Delta T/d = 1.58\\,\\text{W}$.",
@@ -453,7 +453,7 @@
         "Essential · Predict which material keeps water warm best, and write down why. Time: $3\\,\\text{min}$.",
         "Essential · Read the safety rules, set up four cups and take the first reading. Time: $7\\,\\text{min}$.",
         "Essential · Take a reading every $2\\,\\text{min}$ for $20\\,\\text{min}$. Between readings, start your habitat sketch. Time: $20\\,\\text{min}$.",
-        "Essential · Draw the graph, answer the two reading questions and write your claim. Time: $10\\,\\text{min}$."
+        "Essential · Draw the graph, answer the two reading questions, write your claim and add one sentence to your sketch that justifies a decision with your result. Time: $10\\,\\text{min}$."
       ],
       "class": "jk-phases",
       "list_class": "jk-strip"
@@ -744,7 +744,7 @@
       "lead": "The challenge is written for the Moon. On Mars the nights are much shorter, about half of a Mars day, so the insulation matters in a different way.",
       "ordered": true,
       "items": [
-        "Choose the Moon or Mars. Write the value of gravity, air pressure and temperature that your base must handle (table at the start of the page).",
+        "Use the Moon, or choose Mars if your teacher agrees (then plan for a Mars night of about $12\\,\\text{h}$). Write the value of gravity, air pressure and temperature that your base must handle (table at the start of the page).",
         "Sketch the base from the side. Label the walls, the insulation, the entrance, the place where the crew sleeps and one more part of your choice.",
         "Write one sentence that justifies your biggest design decision: “We chose [choice] because [reason]. This means [result].”"
       ]
@@ -782,7 +782,7 @@
           "type": "teksti",
           "text": [
             "1. The heat power is $P=\\dfrac{kA\\Delta T}{d}$. With the new thickness $d'=2d$ and the same $k$, $A$ and $\\Delta T$, $P'=\\dfrac{kA\\Delta T}{2d}=\\dfrac{P}{2}$. The heat power becomes half as large. This is reasonable: heat has twice as long a way to go through the material.",
-            "2. Thermal radiation. Between the Moon and space there is no matter to touch and no gas to move, so conduction and convection cannot work. At night a habitat loses heat by radiation, and it can reduce this with a shiny, low-emissivity or multilayer outer skin that reflects infrared. (Shade helps only by day, against heat from the Sun.)",
+            "2. Thermal radiation. Between the Moon and space there is no matter to touch and no gas to move, so conduction and convection cannot work. At night a habitat loses heat by radiation, and it can reduce this with a shiny outer skin, or several shiny layers, that sends out little infrared itself. (Shade helps only by day, against heat from the Sun.)",
             "3. The bare cup shows how fast the water cools with no wrapping. Only by comparing each wrapped cup with it can you say how much the material changed the cooling, because the room and the cup would cool the water anyway."
           ]
         }
@@ -975,7 +975,7 @@
             "Principle: a fair test changes one thing only. The cups differ in the material, the lid and the starting temperature, so the cause of the result cannot be told apart.",
             "Reason 1: the starting temperatures differ, $41\\,{}^\\circ\\text{C}$ against $48\\,{}^\\circ\\text{C}$. Mia’s cup started $7\\,\\text{K}$ cooler, so it ends cooler even if it cooled at the same rate. Fix: start both cups at the same temperature (a cup that starts cooler also falls less, so comparing falls is fair only for close starting temperatures).",
             "Reason 2: Mia’s cup had no lid, and an open cup loses heat by evaporation and by air moving across the water. The foil may not be the cause. Fix: lids on both cups. Also, one test of each material is not enough to prove anything, so repeat it and compare the results.",
-            "Check: after the fixes the claim would be about the material alone, and Mia can say which cup was warmer after $20\\,\\text{min}$ in a number and a unit."
+            "Check: after the fixes the claim would be about the wrapping alone (material and thickness together), and Mia can say how much warmer one cup was after $20\\,\\text{min}$, with a number and a unit."
           ]
         }
       ]
@@ -1021,7 +1021,7 @@
         {
           "type": "teksti",
           "text": [
-            "Answer: $P=9.6\\cdot10^{2}\\,\\text{W}$, $E=1.2\\,\\text{GJ}$ or $3.2\\cdot10^{2}\\,\\text{kWh}$ (two significant figures, as the data have two; $14\\,\\text{days}$ is exact). Check: $1\\,\\text{kWh}=3.6\\,\\text{MJ}$, and $\\dfrac{1.16\\cdot10^{9}}{3.6\\cdot10^{6}}=3.2\\cdot10^{2}$, so both agree. $960\\,\\text{W}$ is about the power of a small electric heater, which is reasonable for a small base. The energy is a large share of what a small flat without electric heating uses in a month, and it must come from batteries or a power plant in the night.",
+            "Answer: $P=9.6\\cdot10^{2}\\,\\text{W}$, $E=1.2\\,\\text{GJ}$ or $3.2\\cdot10^{2}\\,\\text{kWh}$ (two significant figures, as the data have two; $14\\,\\text{days}$ is exact). Check: $1\\,\\text{kWh}=3.6\\,\\text{MJ}$, and $\\dfrac{1.16\\cdot10^{9}}{3.6\\cdot10^{6}}=3.2\\cdot10^{2}$, so both agree. $960\\,\\text{W}$ is about the power of a small electric heater, which is reasonable for a small base. The energy is more than a one-person flat with district heating uses in a month (about $260\\,\\text{kWh}$ in an example by Motiva), and it must come from batteries or a power plant in the night.",
             "This model treats the wall as one flat layer with fixed surface temperatures. A real base also loses heat through doors, windows and pipes, so the true power is larger."
           ]
         }
@@ -1049,6 +1049,10 @@
       "title": "Sources",
       "lead": "Facts and values in this part come from these pages. The Moon dose is from the Chang'e-4 lander (Zhang and others, Science Advances, 2020). The conductivities in the insulation simulation are indicative values and were not checked against their source.",
       "links": [
+        {
+          "title": "Motiva: electricity use at home (in Finnish; example flat of 50 square metres, 3100 kWh a year)",
+          "url": "https://www.motiva.fi/kodin-sahkonkaytto-sahkosopimukset-ja-kulutuksen-ohjaus/"
+        },
         {
           "title": "NASA Moon fact sheet",
           "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"

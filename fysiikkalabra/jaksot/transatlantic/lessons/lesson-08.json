@@ -19,7 +19,7 @@
    "file": "l08-repeat-readings.svg",
    "size": "small",
    "alt": "A number line of temperature from 20.5 to 23 degrees Celsius with five pink dots at 21.0, 21.5, 21.5, 22.0 and 22.5. A bracket over the dots is labelled range 1.5 kelvin, and a dashed line at 21.7 is labelled mean 21.7 degrees Celsius.",
-   "caption": "Figure 1. Five repeated readings of the same thing. The mean is the middle of the dots and the range is how far they spread. The graph is drawn for this course; the readings are example values."
+   "caption": "Figure 1. Five repeated readings of the same thing. The mean is the average of the dots and the range is how far they spread. The graph is drawn for this course; the readings are example values."
   },
   {
    "type": "lista",
@@ -159,7 +159,7 @@
    "id": "repeat",
    "title": "Why repeat, and what to report",
    "text": [
-    "One reading can be wrong: a hand shakes, a wire moves, the timer starts late. So repeat the test at least five times in the same way. Figure 1 shows five readings of one temperature. The mean tells you the middle, and the range tells you how far the readings spread. A small range means the test is repeatable."
+    "One reading can be wrong: a hand shakes, a wire moves, the timer starts late. So repeat the test at least five times in the same way. Figure 1 shows five readings of one temperature. The mean tells you the average, and the range tells you how far the readings spread. A small range means the test is repeatable."
    ]
   },
   {
@@ -373,7 +373,7 @@
    "id": "run",
    "title": "Step 2 · Run the test",
    "text": [
-    "Run the test in the same way every time. Write each reading as soon as you have it, before you do the next try. If something goes wrong in a try, do not delete it: write what happened in the last column. Then work out the mean and the range from your readings and write them in the plan."
+    "If one try takes longer than about $4\\,\\text{min}$ (for example a cooling test), test several identical cups side by side at the same time, or do as many tries as you can and write how many you did. Run the test in the same way every time. Write each reading as soon as you have it, before you do the next try. If something goes wrong in a try, do not delete it: write what happened in the last column. Then work out the mean and the range from your readings and write them in the plan."
    ]
   },
   {
@@ -432,7 +432,7 @@
    "id": "update",
    "title": "Step 4 · Project update for your partner team",
    "text": [
-    "Write four to six sentences and add one picture of your prototype. Say what you built, what you tested, what you found and what failed. End with one question for your partner team, for example how they measured or what they kept the same. A frame: “We built [prototype]. We tested [question] by changing [variable]. The mean was [value] and the range was [value]. One problem was [failure]. What we cannot conclude: [claim], because [reason]. How do you [question]?” Also ask: “What did you notice about our test?” The answer goes into the Feedback part of your Prototype 1 card.",
+    "Write six to eight short sentences and add one picture of your prototype. Say what you built, what you tested, what you found and what failed. End with one question for your partner team, for example how they measured or what they kept the same. A frame: “We built [prototype]. We tested [question] by changing [variable]. The mean was [value] and the range was [value]. One problem was [failure]. What we cannot conclude: [claim], because [reason]. How do you [question]?” Also ask: “What did you notice about our test?” The answer goes into the Feedback part of your Prototype 1 card.",
     "If your teacher has a call with the partner team in this lesson, give the update there. If not, your teacher sends it through the school's channel. This page does not send or save anything; the update stays in your notebook until your teacher shares it."
    ]
   },
@@ -492,7 +492,7 @@
      "Felt minus bare (K)",
      "5.5",
      "3.5",
-     "Smaller in T7. Method (room) or phenomenon (felt)? The ranking is the same, so the felt works in both; the size of the gap changed with the room."
+     "Smaller in T7. Method (room) or phenomenon (felt)? The ranking is the same, so the felt works in both. A warmer room makes the gap smaller, but these numbers do not show that the room is the only reason: check the thickness, the lid and the thermometer too."
     ]
    ]
   },
@@ -573,7 +573,7 @@
     ],
     [
      "Update",
-     "Three to five sentences, one picture and one question"
+     "Six to eight short sentences, one picture and one question"
     ]
    ],
    "open": false
@@ -752,7 +752,7 @@
     {
      "type": "teksti",
      "text": [
-      "Answer: both means are $8.30\\,\\text{s}$, so the test does not show that one design is faster. Design 1 has the smaller range ($0.6\\,\\text{s}$ against $0.9\\,\\text{s}$), so it is more repeatable. Check: the sums are equal, so the means must be equal."
+      "Answer: both means are $8.30\\,\\text{s}$ (one extra decimal is kept to compare the means; as a final result write $8.3\\,\\text{s}$), so the test does not show that one design is faster. Design 1 has the smaller range ($0.6\\,\\text{s}$ against $0.9\\,\\text{s}$), so it is more repeatable. Check: the sums are equal, so the means must be equal."
      ]
     }
    ]
@@ -762,7 +762,7 @@
    "id": "ex6",
    "title": "Exercise 6 · Level 3",
    "text": [
-    "A team tests a small solar cell under a lamp. Five readings of the voltage are $1.8\\,\\text{V}$, $2.1\\,\\text{V}$, $1.9\\,\\text{V}$, $2.0\\,\\text{V}$ and $2.0\\,\\text{V}$. The pass criterion written before the test was “at least $1.9\\,\\text{V}$ on average”. Decide whether the cell passed, and write a project update of three to five sentences with one question for the partner team."
+    "A team tests a small solar cell under a lamp. Five readings of the voltage are $1.8\\,\\text{V}$, $2.1\\,\\text{V}$, $1.9\\,\\text{V}$, $2.0\\,\\text{V}$ and $2.0\\,\\text{V}$. The pass criterion written before the test was “at least $1.9\\,\\text{V}$ on average”. Decide whether the cell passed, and write a project update of six to eight short sentences with one question for the partner team."
    ]
   },
   {
@@ -789,7 +789,7 @@
      "type": "teksti",
      "text": [
       "Answer: the mean is $2.0\\,\\text{V}$, two significant figures as the readings have, so the cell passed. One reading ($1.8\\,\\text{V}$) was below the criterion, but the criterion is about the mean. Check: $2.0\\,\\text{V}\\ge1.9\\,\\text{V}$.",
-      "Example update: “We built a small solar cell. We tested whether it gives at least $1.9\\,\\text{V}$ under a lamp, five times in the same place. The mean was $2.0\\,\\text{V}$ and the range was $0.3\\,\\text{V}$, so it passed. One reading was low, and we think the lamp moved. How do you keep your light the same each time?”"
+      "Example update: “We built a small solar cell. We tested whether it gives at least $1.9\\,\\text{V}$ under a lamp, five times in the same place. The mean was $2.0\\,\\text{V}$ and the range was $0.3\\,\\text{V}$, so it passed. One reading was low, and we think the lamp moved. What we cannot conclude: that the cell gives $1.9\\,\\text{V}$ in sunlight, because we tested it only under one lamp. How do you keep your light the same each time?”"
      ]
     }
    ]

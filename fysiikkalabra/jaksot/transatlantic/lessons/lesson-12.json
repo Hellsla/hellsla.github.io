@@ -183,7 +183,7 @@
    "id": "rule",
    "title": "How to decide",
    "text": [
-    "If the change in the mean is larger than both ranges, as in panel A, the change probably helped. If it is smaller than either range, as in panel B, the readings of the two versions usually overlap and you cannot say. Then make the change bigger or find out why the readings spread. This is a rule of thumb for this course. Think about the spread of your readings and the sources of error.",
+    "If the change in the mean is larger than both ranges, as in panel A, and in the direction you want, the change probably helped. If it is smaller than one or both of the ranges, you cannot say: in panel B it is smaller than both, and the readings of the two versions overlap. Then make the change bigger or find out why the readings spread. This is a rule of thumb for this course. Think about the spread of your readings and the sources of error.",
     "Your team is not judged on which prototype is the fastest, strongest or best looking. Your teacher looks at whether it does its job in a stated check, and at how you worked: a clear test, evidence in your tables and graphs, and a change that you can explain."
    ]
   },
@@ -394,7 +394,7 @@
     ],
     [
      "Readings with units",
-     "From your Lesson 8 record",
+     "From your Lesson 8 record, or from today's repeat of version 1 if you did one in Step 3",
      "Your new test record, at least five tries"
     ],
     [
@@ -433,7 +433,7 @@
      "Plot the readings of version 2 as dots in a second column, with the same axes and the same unit, the mean marked and a bracket for the range"
     ]
    ],
-   "caption": "One table for the whole comparison. Fill the first column of numbers from Lesson 8 before you test.",
+   "caption": "One table for the whole comparison. Fill the first column of numbers from Lesson 8, or from today's repeat, before you test.",
    "lead": "Copy this table into your notebook. It is the only template you need today."
   },
   {
@@ -562,7 +562,7 @@
    "title": "Challenge steps",
    "items": [
     "Swap tables with another team and read theirs without asking questions.",
-    "Mark one claim the data supports and one it does not. Write your feedback in three sentences: “We noticed … . Could you tell us … ?”",
+    "Mark one claim the data supports and one it does not. Write your feedback in three sentences: “The data supports … . The data does not support … . Could you tell us … ?”",
     "Read the feedback that you got and correct your conclusion."
    ],
    "lead": "Do this only if your table is finished early; otherwise do it at the start of the next lesson.",

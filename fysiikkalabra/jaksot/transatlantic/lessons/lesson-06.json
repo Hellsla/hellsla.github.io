@@ -142,7 +142,7 @@
         [
           "feasible",
           "possible with the time, equipment and skills you have",
-          "A test that fits in $55\\,\\text{min}$ is feasible."
+          "A test that fits in $40\\,\\text{min}$ is feasible."
         ]
       ],
       "open": false
@@ -175,7 +175,7 @@
         [
           "Does AI make mission control better?",
           "“Better” has no number.",
-          "How many of $10$ injected faults in a given data set does a fixed threshold find?"
+          "How many of $10$ injected faults in a given data set does a fixed threshold find, for each of three thresholds?"
         ],
         [
           "Build a rover that saves people.",
@@ -282,7 +282,7 @@
       "id": "scope-2",
       "title": "Counting the example",
       "text": [
-        "The test of lesson 8 has about $55\\,\\text{min}$. Example: three materials and three repeats are $9$ runs. With three cups at once that is $3$ rounds. A round is $10\\,\\text{min}$ of cooling and $3\\,\\text{min}$ to refill, so $t_\\text{round}=13\\,\\text{min}$ and the time is $3\\cdot 13\\,\\text{min}=39\\,\\text{min}$. That fits.",
+        "The work part of lesson 8 is $55\\,\\text{min}$, and it also holds the test plan, one change with a new test and the update. The plan gives about $25\\,\\text{min}$ to running the test. A longer test, up to about $40\\,\\text{min}$, works only if you write the update while the cups cool and leave the second test for lesson 12. Example: three materials and three repeats are $9$ runs. With three cups at once that is $3$ rounds. A round is $10\\,\\text{min}$ of cooling and $3\\,\\text{min}$ to refill, so $t_\\text{round}=13\\,\\text{min}$ and the time is $3\\cdot 13\\,\\text{min}=39\\,\\text{min}$. That fits, but only just: the team writes the update while the cups cool.",
         "Six materials, four thicknesses and five repeats are $120$ runs. That is $40$ rounds and $40\\cdot 13\\,\\text{min}=520\\,\\text{min}$. That does not fit. Your teacher tells you how many cups and thermometers or sensors your group has."
       ]
     },
@@ -322,11 +322,11 @@
         ],
         [
           "7 · Testing plan",
-          "Independent variable: the material ($3$ settings). Dependent variable: the temperature drop in $10\\,\\text{min}$, in $\\text{K}$. Controlled: start temperature, volume, lid and thickness. Three repeats make $9$ runs, and three cups at once make $3$ rounds of $13\\,\\text{min}$, which is $39\\,\\text{min}$. It passes if the three repeats of one material differ by less than $1\\,\\text{K}$."
+          "Independent variable: the material ($3$ settings). Dependent variable: the temperature drop in $10\\,\\text{min}$, in $\\text{K}$. Controlled: start temperature, volume, lid and thickness. Three repeats make $9$ runs, and three cups at once make $3$ rounds of $13\\,\\text{min}$, which is $39\\,\\text{min}$. It passes if the three repeats of one material differ by less than $1\\,\\text{K}$. Safety: the water is warm, never above $50\\,{}^\\circ\\text{C}$, and the cups stand on a tray."
         ],
         [
           "8 · Team responsibilities",
-          "One person prepares the cups, one keeps the time and one records the readings. Everybody draws the graph of one material. The roles change in the second round."
+          "In lesson 7 one person cuts the layers, one wraps the cups and one checks the thickness and takes photos. In lesson 8 one person prepares the cups, one keeps the time and one records the readings. Everybody draws the graph of one material. The roles change in the second round."
         ]
       ],
       "lead": "This example is written for the course, it is not student work, and its numbers are example data. Notice that every part answers a question that the next lesson needs.",
@@ -369,7 +369,7 @@
         "Keep one user and one need.",
         "Change one thing and measure one thing.",
         "Use a model or a simulation where you cannot make the real conditions.",
-        "Count the runs and the minutes, and cut until they fit in about $55\\,\\text{min}$."
+        "Count the runs and the minutes, and cut until they fit in about $40\\,\\text{min}$."
       ],
       "ordered": true,
       "lead": "When your idea is too big, do these four moves in this order."
@@ -505,7 +505,7 @@
       "items": [
         "Water for a test is warm, never above $50\\,{}^\\circ\\text{C}$ and never boiling. No kettle comes to the table.",
         "Electric parts run on batteries or on a USB supply of at most $5\\,\\text{V}$. No mains and no soldering.",
-        "Keep every test on the table or the floor. Nothing is thrown or dropped from a height.",
+        "Keep every test on the table or the floor. Only project B1 uses stairs or a hill path, with a teacher or an adult, and you walk, never run. Nothing is thrown or dropped from a height.",
         "Follow the safety rules of your school. If you are not sure that your test is safe, change the plan or ask your teacher before you write it down as final."
       ],
       "lead": "Your testing plan must say how the test stays safe. Read this before you write it."
@@ -553,8 +553,8 @@
         ],
         [
           "7 · Testing plan",
-          "The three kinds of variable, settings, repeats, what you record and in which unit, the time and what counts as a pass.",
-          "Do the runs and minutes fit in about $55\\,\\text{min}$?"
+          "The three kinds of variable, settings, repeats, what you record and in which unit, the time, what counts as a pass and how the test stays safe.",
+          "Do the runs and minutes fit in about $40\\,\\text{min}$?"
         ],
         [
           "8 · Team responsibilities",
@@ -583,7 +583,7 @@
           "Use a model or a simulation."
         ],
         [
-          "Do the runs and minutes fit in about $55\\,\\text{min}$?",
+          "Do the runs and minutes fit in about $40\\,\\text{min}$?",
           "Count again with fewer settings or repeats."
         ],
         [
@@ -645,7 +645,7 @@
         ],
         [
           "Scope",
-          "The runs and the minutes are counted and fit in about $55\\,\\text{min}$."
+          "The runs and the minutes are counted and fit in about $40\\,\\text{min}$."
         ],
         [
           "Safety",
@@ -725,7 +725,7 @@
         {
           "type": "teksti",
           "text": [
-            "Answer: (ii) and (iv) are research questions. In (ii) the mass changes and the load is measured. In (iv) the angle changes and the power is measured. (i) is not: “better” has no measure. A better version: “Which of two frames holds the greater load for its mass?” (iii) is not: it is an order, and “saves” cannot be measured. A better version: “How many obstacles does a slow rover avoid in $10$ runs?” Check: each better version has one change and one measurement."
+            "Answer: (ii) and (iv) are research questions. In (ii) the mass changes and the load is measured. In (iv) the angle changes and the power is measured. (i) is not: “better” has no measure. A better version: “Which of two frames holds the greater load for its mass?” (iii) is not: it is an order, and “saves” cannot be measured. A better version: “How many collisions does a slow rover have in $10$ runs for each of three distance thresholds?” Check: each better version has one change and one measurement."
           ]
         }
       ]
@@ -766,7 +766,7 @@
       "id": "ex4",
       "title": "Exercise 4 · Level 2",
       "text": [
-        "A team plans to test $4$ materials in $3$ thicknesses with $3$ repeats. A round is $8\\,\\text{min}$ of cooling and $2\\,\\text{min}$ to reset, and they have four cups. (a) How many runs is that? (b) How many rounds? (c) How long does the test take? (d) Does it fit in $55\\,\\text{min}$? (e) Suggest one cut that makes it fit."
+        "A team plans to test $4$ materials in $3$ thicknesses with $3$ repeats. A round is $8\\,\\text{min}$ of cooling and $2\\,\\text{min}$ to reset, and they have four cups. (a) How many runs is that? (b) How many rounds? (c) How long does the test take? (d) Does it fit in $40\\,\\text{min}$? (e) Suggest one cut that makes it fit."
       ]
     },
     {
@@ -787,7 +787,7 @@
         {
           "type": "teksti",
           "text": [
-            "Answer: (a) $36$ runs. (b) $9$ rounds. (c) $90\\,\\text{min}$. (d) No, $90\\,\\text{min}$ is more than $55\\,\\text{min}$. (e) Keep one thickness: $4\\cdot 1\\cdot 3=12$ runs, which is $3$ rounds and $30\\,\\text{min}$, so it fits. Another cut works too if the time is $55\\,\\text{min}$ or less. Check: two fewer thickness settings cut the time to a third, as expected. Do not cut the repeats to one: then you cannot say how far the result can be trusted."
+            "Answer: (a) $36$ runs. (b) $9$ rounds. (c) $90\\,\\text{min}$. (d) No, $90\\,\\text{min}$ is more than $40\\,\\text{min}$. (e) Keep one thickness: $4\\cdot 1\\cdot 3=12$ runs, which is $3$ rounds and $30\\,\\text{min}$, so it fits. Another cut works too if the time is $40\\,\\text{min}$ or less. Check: two fewer thickness settings cut the time to a third, as expected. Do not cut the repeats to one: then you cannot say how far the result can be trusted."
           ]
         }
       ]
@@ -814,7 +814,7 @@
         {
           "type": "teksti",
           "text": [
-            "Answer: (a) “Keeps the whole base safe” has no measurement, and “runs mission control” is many systems at once. (b) “How many of $10$ injected faults in a given data set does a fixed threshold find, for each of three thresholds?” (c) Independent: the threshold ($3$ settings). Dependent: the number of faults found, one measure. Controlled: the data set and the injected faults. (d) For example: “With the best threshold at least $8$ of the $10$ faults are found.” The number is a choice of the team, and it must be set before the test. A fuller study would also count false alarms, but one measure keeps the first version small. Check: with three settings and one data set the test takes minutes, so it fits in $55\\,\\text{min}$. Other good answers exist if they pass the scope check."
+            "Answer: (a) “Keeps the whole base safe” has no measurement, and “runs mission control” is many systems at once. (b) “How many of $10$ injected faults in a given data set does a fixed threshold find, for each of three thresholds?” (c) Independent: the threshold ($3$ settings). Dependent: the number of faults found, one measure. Controlled: the data set and the injected faults. (d) For example: “With the best threshold at least $8$ of the $10$ faults are found.” The number is a choice of the team, and it must be set before the test. A fuller study would also count false alarms, but one measure keeps the first version small. Check: with three settings and one data set the test takes minutes, so it fits in $40\\,\\text{min}$. Other good answers exist if they pass the scope check."
           ]
         }
       ]
@@ -895,7 +895,7 @@
         {
           "type": "teksti",
           "text": [
-            "This fits in $55\\,\\text{min}$."
+            "This fits in $40\\,\\text{min}$."
           ]
         }
       ]

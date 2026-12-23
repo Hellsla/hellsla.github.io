@@ -379,7 +379,7 @@
     "Project link: who decides when your own test fails, and what do you check first? Compare with your section.",
     "Write one sentence in your Mission Log: what did the book show you about science and human decisions?"
    ],
-   "lead": "You have $4\\,\\text{min}$ in your reading group, so choose two of the questions and choose a speaker (the one who has the clearest answer). In the mixed group the speakers have $8\\,\\text{min}$: each gives one answer and the group compares them. Use your role from the list of your group. Take the next role, so that nobody has the same role twice in a row.",
+   "lead": "You have $4\\,\\text{min}$ in your reading group, so choose two of the questions and choose a speaker (the one who has the clearest answer). In the mixed group the speakers have $8\\,\\text{min}$: each gives one answer and the group compares them. If you are not a speaker, listen to a mixed group and write down one difference between the books. Use your role from the list of your group. Take the next role, so that nobody has the same role twice in a row.",
    "ordered": true
   },
   {
@@ -437,7 +437,7 @@
    "type": "teksti",
    "id": "predict",
    "text": [
-    "Before you open the table, write two sentences in your notebook: which system will you cut first, and which one will you never cut? Add one number, for example how many watts you think will be left after the minimums."
+    "Read the names of the systems in the table below, but do not calculate yet. Write two sentences in your notebook: which system will you cut first, and which one will you never cut? Add one number: how many of the eight systems do you think must stay on?"
    ],
    "title": "Predict first"
   },
@@ -672,7 +672,7 @@
    "title": "Go further (optional)",
    "items": [
     "Event card: at the start of the trip a fault removes $12\\,\\text{kWh}$ of the battery's $36\\,\\text{kWh}$. Calculate the new greatest average power and the new budget with a reserve. Does even the minimum fit? If not, name two things you could change, and what each costs. The model budget answers this too. NASA's account says that on Apollo 13 all systems that were not critical were switched off and the use of energy was cut to one fifth.",
-    "Find a plan that keeps the cabin warmer and the radio faster. Which system do you cut to pay for it?",
+    "Find a plan that gives both the cabin heater and the radio more power than in your first plan. Which system gets less power to pay for it?",
     "Write down one thing in your own project that has a limited battery or time, and one system you could never switch off."
    ],
    "lead": "If you finish early, choose one.",
@@ -948,7 +948,7 @@
    "type": "teksti",
    "id": "ex6",
    "text": [
-    "Use the five questions to analyse this made-up failure. A team's data logger was planned to record for $8\\,\\text{h}$ on $4$ batteries. It stopped after $3\\,\\text{h}$. The team had used the batteries in an earlier test and did not measure them before this one. Write the five answers."
+    "Use the five questions to analyse this made-up failure. A team's data logger was planned to record for $8\\,\\text{h}$ on $4$ batteries. It stopped after $3\\,\\text{h}$. The team had used the batteries in an earlier test and did not measure them before this one. It kept the three hours of data and wrote down when the logger stopped. Write the five answers."
    ],
    "title": "Exercise 6 · Level 2"
   },
@@ -966,7 +966,7 @@
       "3. What did it change? The record of the last $5\\,\\text{h}$ is missing, so the data does not cover the whole $8\\,\\text{h}$.",
       "4. What was done with what was there? The team has the three hours of data and a note of the time when it stopped; it can use that part.",
       "5. Next time: measure the battery voltage before the run and use new batteries for a long run.",
-      "Check: each answer is one sentence, names a cause and not a person, and the last answer would stop the same chain."
+      "Check: each answer is short, no answer blames a person, and the last answer would stop the same chain."
      ]
     }
    ]
