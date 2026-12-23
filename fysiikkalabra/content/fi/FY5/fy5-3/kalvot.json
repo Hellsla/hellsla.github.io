@@ -12,7 +12,7 @@
     {"type": "ennusta", "id": "ennuste", "title": "Naru katkeaa. Mitä reittiä kiekko kulkee?", "box": "Ennusta",
      "left": [
        {"p": "Kiekko kiertää vastapäivään, ja naru katkeaa merkityssä kohdassa.", "f": false},
-       {"options": [{"fig": "fy5-3/opt-radial"}, {"fig": "fy5-3/opt-curve"}, {"fig": "fy5-3/opt-tangent", "right": true}, {"fig": "fy5-3/opt-between"}], "crop": "60 35 440 390", "f": false},
+       {"options": [{"fig": "fy5-3/opt-radial"}, {"fig": "fy5-3/opt-curve"}, {"fig": "fy5-3/opt-tangent", "right": true}, {"fig": "fy5-3/opt-between"}], "crop": "60 35 440 390", "thick": true, "f": false},
        {"p": "**C:** suoraan radan tangentin suuntaan. Mikään voima ei työnnä kiekkoa ulospäin."}
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa sitten simulaatioon."},
@@ -80,7 +80,7 @@
      ],
      "right": [{"fig": "kalvo/drum", "f": false}]},
 
-    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: linkoava pesukone", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "id": "ratk1", "pen": true, "title": "Ratkaisu: linkoava pesukone", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
        {"p": "$d = 46\\,\\text{cm} = 0{,}46\\,\\text{m}$", "f": false}, {"p": "$f = 1200\\,\\tfrac{1}{\\text{min}} = \\dfrac{1200}{60\\,\\text{s}} = 20\\,\\tfrac{1}{\\text{s}}$", "f": false},
        {"h": "a) Kierrosaika on taajuuden käänteisluku"},
