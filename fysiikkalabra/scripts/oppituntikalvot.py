@@ -95,6 +95,8 @@ def walk(o, f):
 class Figures:
     """The chapter's own figures (figures.py) and the deck's (kalvot_figures.py), by "<id>/<name>" or "kalvo/<name>"."""
     def __init__(self, folder, lang):
+        self.T = i18n.T(lang)
+        self.text = (folder / "lesson.md").read_text(encoding="utf-8") if (folder / "lesson.md").is_file() else ""
         code = courses.code_dir(folder)
         self.sets = {folder.name: module_of(code / "figures.py").FIGURES if (code / "figures.py").is_file() else {},
                      "kalvo": module_of(code / "kalvot_figures.py").FIGURES if (code / "kalvot_figures.py").is_file() else {}}
@@ -109,7 +111,12 @@ class Figures:
         ids = set(re.findall(r'\sid="([^"]+)"', svg))
         if ids:
             svg = re.sub(r'(\sid="|url\(#|href="#)([^")]+)', lambda m: m[1] + (f"{m[2]}-k{self.n}" if m[2] in ids else m[2]), svg)
-        return re.sub(r"<svg ", '<svg class="sfig" ', svg, count=1)
+        # a picture drawn on a photograph: the slide is a folder down from it, and the photograph's credit goes under it
+        refs = re.findall(r'href="((?:pics|shared/pics)/[^"]+)"', svg)
+        svg = re.sub(r'href="((?:pics|shared/pics)/)', r'href="../\1', svg)
+        by = [c for c in (credit(r, self.T) for r in refs) if c]
+        svg = re.sub(r"<svg ", '<svg class="sfig" ', svg, count=1)
+        return svg + "".join(f'<p class="credit">{c}</p>' for c in by)
 
 
 INLINE = re.compile(r"\*\*(.+?)\*\*")
@@ -136,6 +143,25 @@ def cropped(svg, b):
     return re.sub(r'viewBox="[^"]*"', 'viewBox="' + b["crop"] + '"', svg, count=1) if "crop" in b else svg
 
 
+def credit(ref, T):
+    """The creator and licence of a photograph, from the folder's photos.json (the record the pages use); None for a
+    picture that is not listed there."""
+    f = courses.pic_source(ref).parent / "photos.json"
+    c = (json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {}).get(ref.rsplit("/", 1)[1])
+    if not c: return None
+    if c.get("computed"): return f'{T("lesson.computed_by")}: {html.escape(c["creator"])}'
+    return f'{T("lesson.photo_by")}: {html.escape(c["creator"])}, {html.escape(c["licence"])}'
+
+
+def photo(b, at, figs):
+    """A photograph with its credit. The drawn illustration a chapter's figure stands on (its lesson.md has it as
+    <image href>) is the site's own picture and has none; any other picture without a record is refused."""
+    by = credit(b["img"], figs.T)
+    if not by and f'href="{b["img"]}"' not in figs.text: raise ValueError(f'{b["img"]}: a photograph needs its credit in photos.json')
+    if by: at = at.replace("fig photo", "fig photo credited")
+    return f'<figure{at}><img src="../{html.escape(b["img"])}" alt="{html.escape(b["alt"])}">' + (f"<figcaption>{by}</figcaption>" if by else "") + "</figure>"
+
+
 def sized(svg):
     """The picture's own proportion as --ar, so that the title's box can be exactly as large as the picture."""
     box = re.search(r'viewBox="\s*[\d.-]+[ ,]+[\d.-]+[ ,]+([\d.]+)[ ,]+([\d.]+)', svg)
@@ -149,10 +175,10 @@ def block(b, figs, in_list=False):
     if "h" in b: return f'<p{add("h")}>{md(b["h"])}</p>'
     if "math" in b: return f'<div{add("math key" if b.get("main") else "math")}>$${html.escape(b["math"], quote=False)}$$</div>'
     if "answer" in b: return f'<div{add("ans")}><span class="ans-l">Vastaus</span> <span class="ul2">{md(b["answer"])}</span></div>'
-    if "symbols" in b: return f'<dl{add("sym long" if any(len(v) > 26 for _, v in b["symbols"]) else "sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(v)}</dd></div>" for k, v in b["symbols"]) + "</dl>"
+    if "symbols" in b: return f'<dl{add("sym long" if any(len(v) > 26 for _, v in b["symbols"]) else "sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(v.replace(" (", chr(160) + "("))}</dd></div>" for k, v in b["symbols"]) + "</dl>"
     if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('f', True)})}>{md(x)}</li>" for x in b["list"]) + "</ul>"
     if "fig" in b: return f'<figure{add("fig")}>{cropped(figs(b["fig"]), b)}</figure>'
-    if "img" in b: return f'<figure{add("fig photo")}><img src="../{html.escape(b["img"])}" alt="{html.escape(b["alt"])}"></figure>'
+    if "img" in b: return photo(b, add("fig photo"), figs)
     if "options" in b:
         out = []
         for i, o in enumerate(b["options"]):
@@ -187,6 +213,8 @@ def slide(n, s, figs, deck):
     sid = s.get("id") or f"k{n}"
     pen = s.get("pen", pen)
     name = s.get("box", name)
+    if kind in ("esimerkki", "ratkaisu") and sum(x["type"] == "esimerkki" for x in deck["slides"]) == 1:
+        name = re.sub(r"\s*\d+$", "", name)
     notes = f'<aside class="notes"><p>{md(s["notes"])}</p></aside>' if s.get("notes") else ""
     pen_svg = f'<span class="pen">{icon("pen", PEN_NAME)}</span>' if pen else ""
     if kind == "title":
@@ -308,7 +336,7 @@ def index_html(decks, lang):
 
 
 def pics_of(text):
-    return sorted(set(re.findall(r'src="\.\./(pics/[^"]+)"', text)))
+    return sorted(set(re.findall(r'(?:src|href)="\.\./((?:pics|shared/pics)/[^"]+)"', text)))
 
 
 def write(out, lesson=None, lang=i18n.SOURCE):
