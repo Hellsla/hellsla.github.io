@@ -1,11 +1,13 @@
 # FY6:n rutiinipohjat, erä 2: opettajan hyväksyttävät (työjono 103.6)
 
-Yksi esimerkkitehtävä jokaisesta 8 pohjasta (ensimmäisen variantin ensimmäinen arvorivi, siksi luvut ovat alueen pienimpiä). Kaikki tekstit kolmella kielellä: [TEKSTIT.md](TEKSTIT.md).
-Haara `claude/103-6b-rutiinit-fy6` (#1781:n päällä). Fysiikan, pedagogiikan ja ulkoasun katselmointi: 8/8 PASS. Tekstejä, kuvia ja uusia aiheita ei ole vielä hyväksytty.
+Yksi esimerkkitehtävä jokaisesta 7 pohjasta (ensimmäisen variantin ensimmäinen arvorivi, siksi luvut ovat alueen pienimpiä). Kaikki tekstit kolmella kielellä: [TEKSTIT.md](TEKSTIT.md).
+Haara `claude/103-6b-rutiinit-fy6` (#1781:n päällä). Fysiikan, pedagogiikan ja ulkoasun katselmointi: 7/7 PASS. Tekstejä, kuvia ja uusia aiheita ei ole vielä hyväksytty.
+
+Coulombin voiman muutos jätettiin pois: se toisti luvun fy6-10 ennustetehtävät (etäisyys ja varaus kaksinkertaiseksi).
 
 ## Päätettävät
 
-1. **Seitsemän uutta aihetta:** yleismittarin virheraja, latausaika, Coulombin voiman muutos, potentiaali ja jännite sarjapiirissä, kuormitettu paristo, aurinkopaneelin teho, varattu kappale tasapainossa kentässä. Lisäksi sähkön hinta (tyypin 7 loppuosa). Suositus: hyväksy.
+1. **Kuusi uutta aihetta:** yleismittarin virheraja, latausaika, potentiaali ja jännite sarjapiirissä, kuormitettu paristo, aurinkopaneelin teho, varattu kappale tasapainossa kentässä. Lisäksi sähkön hinta (tyypin 7 loppuosa). Suositus: hyväksy.
 2. **Tekstit ja neljä kuvaa** (potentiaali, paristo, paneeli, leijunta). Suositus: hyväksy.
 3. **Leijuva kappale:** massa 20–100 mg, varaus 2–5 nC ja levyväli 4–9 cm, jotta kentänvoimakkuus pysyy ilman läpilyöntirajan alla. Jännite kysytään kilovoltteina. Suositus: hyväksy.
 4. **Katselmoijien viimeistelyehdotukset** (ei estäviä) ovat raporteissa `content/fi/FY6/rutiinit/<pohja>/review/`. Suositus: tehdään myöhemmin yhtenä kierroksena.
@@ -36,15 +38,7 @@ Sähköauton akkuun ladataan kotipistorasiasta energiaa $10{,}0\,\text{kWh}$. Ve
 
 Ratkaisu sivulla: [kaappaus 390 px](kaappaukset/fy6-r-latausaika-fi-390.png)
 
-## 4. Coulombin voiman muuttuminen
-
-Kahden pienen varatun pallon välinen sähköinen voima on $1{,}00\,\text{mN}$, kun etäisyys on $2{,}1\,\text{cm}$. Etäisyys muutetaan arvoon $4{,}0\,\text{cm}$, eivätkä varaukset muutu. Kuinka suuri voima on nyt?
-
-**Vastaus:** $0{,}28\,\text{mN}$
-
-Ratkaisu sivulla: [kaappaus 390 px](kaappaukset/fy6-r-coulomb-muutos-fi-390.png)
-
-## 5. Potentiaali ja jännite sarjapiirissä
+## 4. Potentiaali ja jännite sarjapiirissä
 
 ![Potentiaali ja jännite sarjapiirissä](../../../assets/pics/fy6/rutiini-potentiaali.png)
 
@@ -54,7 +48,7 @@ Lähteen jännite on $5{,}00\,\text{V}$, $R_1=12{,}4\,\Omega$ ja $R_2=93{,}3\,\O
 
 Ratkaisu sivulla: [kaappaus 390 px](kaappaukset/fy6-r-potentiaali-fi-390.png)
 
-## 6. Kuormitettu paristo
+## 5. Kuormitettu paristo
 
 ![Kuormitettu paristo](../../../assets/pics/fy6/rutiini-paristo.png)
 
@@ -64,7 +58,7 @@ AA-pariston lähdejännite on $1{,}40\,\text{V}$ ja sisäinen resistanssi $0{,}2
 
 Ratkaisu sivulla: [kaappaus 390 px](kaappaukset/fy6-r-kuormitettu-paristo-fi-390.png)
 
-## 7. Aurinkopaneelin teho
+## 6. Aurinkopaneelin teho
 
 ![Aurinkopaneelin teho](../../../assets/pics/fy6/rutiini-paneeli.png)
 
@@ -74,7 +68,7 @@ Aurinkopaneelin jännite on $4{,}00\,\text{V}$ ja virta $101\,\text{mA}$, kun se
 
 Ratkaisu sivulla: [kaappaus 390 px](kaappaukset/fy6-r-aurinkopaneeli-fi-390.png)
 
-## 8. Varattu kappale tasapainossa sähkökentässä
+## 7. Varattu kappale tasapainossa sähkökentässä
 
 ![Varattu kappale tasapainossa sähkökentässä](../../../assets/pics/fy6/rutiini-leijunta.png)
 

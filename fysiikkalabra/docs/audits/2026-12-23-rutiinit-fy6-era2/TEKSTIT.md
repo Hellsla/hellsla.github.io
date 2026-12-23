@@ -5,9 +5,11 @@ Jokaisesta variantista on yksi esimerkki luvuin. Vastaus on laskettu pohjien tes
 
 Esimerkkitehtävät kuvina: [OPETTAJALLE.md](OPETTAJALLE.md).
 
+Coulombin voiman muutos jätettiin pois: se toisti luvun fy6-10 ennustetehtävät (etäisyys ja varaus kaksinkertaiseksi).
+
 ## Aiheet
 
-Hyväksytyn luettelon 12 tyyppiä tehtiin erässä 1. Tässä erässä on tyypin 7 pois jäänyt hintalasku (pohja 1) ja seitsemän uutta aihetta (pohjat 2–8), joita ei ole vielä hyväksytty.
+Hyväksytyn luettelon 12 tyyppiä tehtiin erässä 1. Tässä erässä on tyypin 7 pois jäänyt hintalasku (pohja 1) ja kuusi uutta aihetta (pohjat 2–7), joita ei ole vielä hyväksytty.
 
 ## 1. Sähkön hinta (fy6-7)
 
@@ -321,111 +323,7 @@ Suomi: Latausaika · English: Charging time · Selkosuomi: Latausaika
   - `energia-ei-hyotysuhdetta`: Tämä on verkosta otettu energia. Kerro vielä hyötysuhteella.
   - `energia-jako`: Kerro hyötysuhteella, älä jaa.
 
-## 4. Coulombin voiman muuttuminen (fy6-10)
-
-Suomi: Coulombin voiman muuttuminen · English: How the Coulomb force changes · Selkosuomi: Coulombin voiman muuttuminen
-
-### Variantti `etaisyys`
-
-**Suomi: esimerkki.** Kahden pienen varatun pallon välinen sähköinen voima on $4{,}50\,\text{mN}$, kun etäisyys on $3{,}0\,\text{cm}$. Etäisyys muutetaan arvoon $6{,}0\,\text{cm}$, eivätkä varaukset muutu. Kuinka suuri voima on nyt? → **1{,}1 mN**
-
-- Tilanne: Kahden pienen varatun pallon välinen sähköinen voima on ${{F}}\,\text{mN}$, kun etäisyys on ${{r1}}\,\text{cm}$. Etäisyys muutetaan arvoon ${{r2}}\,\text{cm}$, eivätkä varaukset muutu.
-- Kysymys: Kuinka suuri voima on nyt?
-- Ratkaisu:
-  1. **Annettu ja kysytty.** Annettu: $F_1={{F}}\,\text{mN}$, $r_1={{r1}}\,\text{cm}$ ja $r_2={{r2}}\,\text{cm}$. Kysytty: $F_2$.
-  2. **Periaate.** Coulombin lain mukaan voima on kääntäen verrannollinen etäisyyden neliöön.
-  3. **Kaava.** $F=k\dfrac{\lvert q_1q_2\rvert}{r^2}$, joten $\dfrac{F_2}{F_1}=\left(\dfrac{r_1}{r_2}\right)^2$.
-  4. **Muunnos.** Etäisyyksien suhteessa yksiköt supistuvat.
-  5. **Sijoitus.** $F_2={{F}}\,\text{mN}\cdot\left(\dfrac{ {{r1}}\,\text{cm} }{ {{r2}}\,\text{cm} }\right)^2$
-  6. **Vastaus.** $F_2={{a}}\,\text{mN}$. Etäisyyksissä on kaksi merkitsevää numeroa.
-  7. **Järkevyys.** Kun etäisyys kasvaa, voima pienenee, ja päinvastoin.
-- Virhepalautteet:
-  - `etaisyys-lineaarinen`: Voima ei ole kääntäen verrannollinen etäisyyteen vaan sen neliöön.
-  - `etaisyys-vaarin`: Suhde on väärin päin: kun etäisyys kasvaa, voima pienenee.
-
-**English: esimerkki.** The electric force between two small charged balls is $4.50\,\text{mN}$ when they are $3.0\,\text{cm}$ apart. The distance is changed to $6.0\,\text{cm}$ and the charges stay the same. What is the force now? → **1.1 mN**
-
-- Tilanne: The electric force between two small charged balls is ${{F}}\,\text{mN}$ when they are ${{r1}}\,\text{cm}$ apart. The distance is changed to ${{r2}}\,\text{cm}$ and the charges stay the same.
-- Kysymys: What is the force now?
-- Ratkaisu:
-  1. **Given and asked.** Given: $F_1={{F}}\,\text{mN}$, $r_1={{r1}}\,\text{cm}$ and $r_2={{r2}}\,\text{cm}$. Asked: $F_2$.
-  2. **Principle.** By Coulomb's law the force is inversely proportional to the square of the distance.
-  3. **Formula.** $F=k\dfrac{\lvert q_1q_2\rvert}{r^2}$, so $\dfrac{F_2}{F_1}=\left(\dfrac{r_1}{r_2}\right)^2$.
-  4. **Conversion.** The units cancel in the ratio of the distances.
-  5. **Substitution.** $F_2={{F}}\,\text{mN}\cdot\left(\dfrac{ {{r1}}\,\text{cm} }{ {{r2}}\,\text{cm} }\right)^2$
-  6. **Answer.** $F_2={{a}}\,\text{mN}$. The distances have two significant figures.
-  7. **Check.** When the distance grows the force falls, and the other way round.
-- Virhepalautteet:
-  - `etaisyys-lineaarinen`: The force is not inversely proportional to the distance but to its square.
-  - `etaisyys-vaarin`: The ratio is the wrong way round: when the distance grows, the force falls.
-
-**Selkosuomi: esimerkki.** Kaksi pientä varattua palloa on $3{,}0\,\text{cm}$ päässä toisistaan. Niiden välinen voima on $4{,}50\,\text{mN}$. Sitten etäisyys on $6{,}0\,\text{cm}$. Varaukset eivät muutu. Kuinka suuri voima on nyt? → **1{,}1 mN**
-
-- Tilanne: Kaksi pientä varattua palloa on ${{r1}}\,\text{cm}$ päässä toisistaan. Niiden välinen voima on ${{F}}\,\text{mN}$. Sitten etäisyys on ${{r2}}\,\text{cm}$. Varaukset eivät muutu.
-- Kysymys: Kuinka suuri voima on nyt?
-- Ratkaisu:
-  1. **Mitä tiedät ja mitä kysytään.** Tiedät: $F_1={{F}}\,\text{mN}$, $r_1={{r1}}\,\text{cm}$ ja $r_2={{r2}}\,\text{cm}$. Kysytään: $F_2$.
-  2. **Idea.** Voima pienenee nopeasti, kun etäisyys kasvaa: kaksinkertainen etäisyys antaa neljäsosan voimasta.
-  3. **Kaava.** $F=k\dfrac{\lvert q_1q_2\rvert}{r^2}$, joten $\dfrac{F_2}{F_1}=\left(\dfrac{r_1}{r_2}\right)^2$.
-  4. **Yksiköt.** Etäisyyksien yksiköt supistuvat pois.
-  5. **Sijoita.** $F_2={{F}}\,\text{mN}\cdot\left(\dfrac{ {{r1}}\,\text{cm} }{ {{r2}}\,\text{cm} }\right)^2$
-  6. **Vastaus.** $F_2={{a}}\,\text{mN}$. Vastauksessa on kaksi merkitsevää numeroa.
-  7. **Tarkista.** Pidempi etäisyys antaa pienemmän voiman.
-- Virhepalautteet:
-  - `etaisyys-lineaarinen`: Korota etäisyyksien suhde toiseen potenssiin.
-  - `etaisyys-vaarin`: Suhde on väärin päin: $r_1:r_2$.
-
-### Variantti `varaukset`
-
-**Suomi: esimerkki.** Kahden pienen varatun pallon välinen sähköinen voima on $4{,}50\,\text{mN}$. Toisen pallon varaus kerrotaan luvulla $2{,}0$ ja toisen luvulla $3{,}0$. Etäisyys ei muutu. Kuinka suuri voima on nyt? → **27 mN**
-
-- Tilanne: Kahden pienen varatun pallon välinen sähköinen voima on ${{F}}\,\text{mN}$. Toisen pallon varaus kerrotaan luvulla ${{k1}}$ ja toisen luvulla ${{k2}}$. Etäisyys ei muutu.
-- Kysymys: Kuinka suuri voima on nyt?
-- Ratkaisu:
-  1. **Annettu ja kysytty.** Annettu: $F_1={{F}}\,\text{mN}$ ja varausten kertoimet ${{k1}}$ ja ${{k2}}$. Kysytty: $F_2$.
-  2. **Periaate.** Coulombin lain mukaan voima on suoraan verrannollinen varausten tuloon.
-  3. **Kaava.** $F=k\dfrac{\lvert q_1q_2\rvert}{r^2}$, joten $F_2=a_1a_2F_1$, missä $a_1$ ja $a_2$ ovat varausten kertoimet.
-  4. **Muunnos.** Yksikkömuunnoksia ei tarvita.
-  5. **Sijoitus.** $F_2={{k1}}\cdot {{k2}}\cdot {{F}}\,\text{mN}$
-  6. **Vastaus.** $F_2={{a}}\,\text{mN}$. Kertoimissa on kaksi merkitsevää numeroa.
-  7. **Järkevyys.** Molemmat kertoimet ovat yli yksi, joten voima kasvaa.
-- Virhepalautteet:
-  - `varaukset-summa`: Kertoimet on laskettu yhteen. Voima on verrannollinen varausten tuloon, joten kertoimet kerrotaan.
-  - `varaukset-yksi`: Vain yksi varaus on huomioitu. Molemmat varaukset muuttuvat.
-
-**English: esimerkki.** The electric force between two small charged balls is $4.50\,\text{mN}$. The charge of one ball is multiplied by $2.0$ and that of the other by $3.0$. The distance does not change. What is the force now? → **27 mN**
-
-- Tilanne: The electric force between two small charged balls is ${{F}}\,\text{mN}$. The charge of one ball is multiplied by ${{k1}}$ and that of the other by ${{k2}}$. The distance does not change.
-- Kysymys: What is the force now?
-- Ratkaisu:
-  1. **Given and asked.** Given: $F_1={{F}}\,\text{mN}$ and the factors of the charges ${{k1}}$ and ${{k2}}$. Asked: $F_2$.
-  2. **Principle.** By Coulomb's law the force is directly proportional to the product of the charges.
-  3. **Formula.** $F=k\dfrac{\lvert q_1q_2\rvert}{r^2}$, so $F_2=a_1a_2F_1$, where $a_1$ and $a_2$ are the factors of the charges.
-  4. **Conversion.** No unit conversions are needed.
-  5. **Substitution.** $F_2={{k1}}\cdot {{k2}}\cdot {{F}}\,\text{mN}$
-  6. **Answer.** $F_2={{a}}\,\text{mN}$. The factors have two significant figures.
-  7. **Check.** Both factors are above one, so the force grows.
-- Virhepalautteet:
-  - `varaukset-summa`: The factors were added. The force is proportional to the product of the charges, so the factors are multiplied.
-  - `varaukset-yksi`: Only one charge was taken into account. Both charges change.
-
-**Selkosuomi: esimerkki.** Kahden pienen varatun pallon välinen voima on $4{,}50\,\text{mN}$. Ensimmäisen pallon varaus kerrotaan luvulla $2{,}0$. Toisen pallon varaus kerrotaan luvulla $3{,}0$. Etäisyys ei muutu. Kuinka suuri voima on nyt? → **27 mN**
-
-- Tilanne: Kahden pienen varatun pallon välinen voima on ${{F}}\,\text{mN}$. Ensimmäisen pallon varaus kerrotaan luvulla ${{k1}}$. Toisen pallon varaus kerrotaan luvulla ${{k2}}$. Etäisyys ei muutu.
-- Kysymys: Kuinka suuri voima on nyt?
-- Ratkaisu:
-  1. **Mitä tiedät ja mitä kysytään.** Tiedät: $F_1={{F}}\,\text{mN}$ ja kertoimet ${{k1}}$ ja ${{k2}}$. Kysytään: $F_2$.
-  2. **Idea.** Kun varaus kasvaa, voima kasvaa samassa suhteessa.
-  3. **Kaava.** $F=k\dfrac{\lvert q_1q_2\rvert}{r^2}$, joten $F_2=a_1a_2F_1$, missä $a_1$ ja $a_2$ ovat varausten kertoimet.
-  4. **Yksiköt.** Muunnoksia ei tarvita.
-  5. **Sijoita.** $F_2={{k1}}\cdot {{k2}}\cdot {{F}}\,\text{mN}$
-  6. **Vastaus.** $F_2={{a}}\,\text{mN}$. Vastauksessa on kaksi merkitsevää numeroa.
-  7. **Tarkista.** Voima on suurempi kuin ennen.
-- Virhepalautteet:
-  - `varaukset-summa`: Kerro kertoimet, älä laske niitä yhteen.
-  - `varaukset-yksi`: Molemmat varaukset muuttuvat.
-
-## 5. Potentiaali ja jännite sarjapiirissä (fy6-5)
+## 4. Potentiaali ja jännite sarjapiirissä (fy6-5)
 
 Suomi: Potentiaali ja jännite sarjapiirissä · English: Potential and voltage in a series circuit · Selkosuomi: Potentiaali sarjapiirissä
 
@@ -531,7 +429,7 @@ Suomi: Potentiaali ja jännite sarjapiirissä · English: Potential and voltage 
 - Virhepalautteet:
   - `jannite-toinen`: Tämä on $R_2$:n jännite. Kysytään $R_1$:tä.
 
-## 6. Kuormitettu paristo (fy6-8)
+## 5. Kuormitettu paristo (fy6-8)
 
 Suomi: Kuormitettu paristo · English: A battery with a load · Selkosuomi: Kuormitettu paristo
 
@@ -643,7 +541,7 @@ Suomi: Kuormitettu paristo · English: A battery with a load · Selkosuomi: Kuor
   - `napajannite-lahde`: Tämä on lähdejännite. Pariston oma vastus vie osan.
   - `napajannite-havio`: Tämä on pariston sisällä häviävä jännite.
 
-## 7. Aurinkopaneelin teho (fy6-14)
+## 6. Aurinkopaneelin teho (fy6-14)
 
 Suomi: Aurinkopaneelin teho · English: The power of a solar panel · Selkosuomi: Aurinkopaneelin teho
 
@@ -752,7 +650,7 @@ Suomi: Aurinkopaneelin teho · English: The power of a solar panel · Selkosuomi
 - Virhepalautteet:
   - `kuorma-mA`: Muuta milliampeerit ampeereiksi.
 
-## 8. Varattu kappale tasapainossa sähkökentässä (fy6-11)
+## 7. Varattu kappale tasapainossa sähkökentässä (fy6-11)
 
 Suomi: Varattu kappale tasapainossa sähkökentässä · English: A charged object balanced in an electric field · Selkosuomi: Varattu kappale leijuu sähkökentässä
 
