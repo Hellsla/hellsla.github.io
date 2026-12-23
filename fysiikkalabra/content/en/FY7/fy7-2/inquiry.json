@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "A charged particle in electric and magnetic fields: the magnetic force $F = |q|vB$ turns the motion without changing the speed, the path is a circle $r = mv : (|q|B)$, and the velocity selector, the mass spectrometer and the particle accelerator combine acceleration by an electric field with bending by a magnetic field.",
   "learn": [
-    "explain why the magnetic force turns the path of a charged particle but does not change its speed.",
+    "explain how a magnetic field affects the motion of a charged particle and why.",
     "determine the direction of the magnetic force and calculate its magnitude and the radius of the circular path.",
     "calculate the speed of a particle in a velocity selector and its mass in a mass spectrometer."
   ],

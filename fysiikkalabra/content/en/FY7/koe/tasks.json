@@ -338,7 +338,7 @@
    "title": "A sliding rod on rails",
    "source": "example",
    "source_note": "The situation and the values have been made up as an example.",
-   "text": "Two horizontal conducting rails are $0.30\\,\\text{m}$ apart, and a resistor with resistance $0.60\\,\\Omega$ is connected to their left end. On the rails there is a conducting rod that slides to the right without friction at a constant speed of $2.5\\,\\text{m/s}$ and stays perpendicular to the rails all the time. A uniform magnetic field with magnetic flux density $0.40\\,\\text{T}$ points perpendicularly into the plane of the paper. The resistances of the rails and the rod are negligibly small compared with the resistor.",
+   "text": "Two parallel conducting rails lie in the plane of the paper $0.30\\,\\text{m}$ apart, one above the other. The rails run sideways, and a resistor with resistance $0.60\\,\\Omega$ is connected to their left end. On the rails there is a conducting rod that slides to the right without friction at a constant speed of $2.5\\,\\text{m/s}$ and stays perpendicular to the rails all the time. A uniform magnetic field with magnetic flux density $0.40\\,\\text{T}$ points perpendicularly into the plane of the paper. The resistances of the rails and the rod are negligibly small compared with the resistor.",
    "parts": [
     {
      "id": "a",

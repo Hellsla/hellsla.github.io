@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Varattu hiukkanen sähkö- ja magneettikentässä. Magneettinen voima $F = |q|vB$ kääntää liikkeen suuntaa, mutta ei muuta vauhtia. Rata on ympyrä, jonka säde on $r = mv : (|q|B)$. Nopeusvalitsin, massaspektrometri ja hiukkaskiihdytin käyttävät kahta asiaa yhdessä: sähkökenttä kiihdyttää hiukkasia ja magneettikenttä taivuttaa niiden rataa.",
   "learn": [
-    "selittämään, miksi magneettinen voima kääntää varatun hiukkasen rataa mutta ei muuta sen vauhtia.",
+    "selittämään, miten magneettikenttä vaikuttaa varatun hiukkasen liikkeeseen. Selität myös, miksi.",
     "määrittämään magneettisen voiman suunnan sekä laskemaan sen suuruuden ja ympyräradan säteen.",
     "laskemaan hiukkasen vauhdin nopeusvalitsimessa ja massan massaspektrometrissä."
   ],

@@ -20,6 +20,7 @@ The magnetic force is perpendicular to both the velocity and the field, and its 
 </svg>
 
 **Model answer:** The ion moves to the right and the magnetic field points into the page. By the right-hand rule, the magnetic force $\overline{F}_\text{m}$ on a positive ion points upwards.
+
 - For the ion to travel straight, the electric force $\overline{F}_\text{s}$ must point downwards and be equal in magnitude to the magnetic force. The force arrows are drawn equally long.
 - The velocity $\overline{v}$ is drawn separately in its own colour, because it is not a force.
 
@@ -54,7 +55,7 @@ After the selector all the ions have the same velocity, so the radius of the pat
 **Formula:** $$\begin{aligned} F_\text{m} &= m a_\text{r} \\ evB &= \dfrac{m_{11} v^2}{r} \\ B &= \dfrac{m_{11} v}{e r} \\ r_{10} &= \dfrac{m_{10} v}{eB} = \dfrac{m_{10}}{m_{11}}\,r \\ \Delta x &= 2r - 2r_{10} = 2(r - r_{10}) \end{aligned}$$
 **Conversions:** $r = 40.0\,\text{cm} = 0.400\,\text{m}$
 **Substitution:** $mv = 1.8281 \cdot 10^{-26}\,\text{kg} \cdot 7.251 \cdot 10^{5}\,\text{m/s} = 1.3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}$, so $B = \dfrac{1.3256 \cdot 10^{-20}\,\text{kg} \cdot \text{m/s}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 0.400\,\text{m}} = 0.2069\,\text{T}$. The radius of the boron-10 ions is $r_{10} = \dfrac{1.6627}{1.8281} \cdot 0.400\,\text{m} = 0.3638\,\text{m}$, so $\Delta x = 2 \cdot (0.400\,\text{m} - 0.3638\,\text{m}) = 0.0724\,\text{m}$
-**Answer:** $B \approx 0.207\,\text{T}$ and $\Delta x \approx 7.2\,\text{cm}$: the boron-10 ions would hit the wall about $7\,\text{cm}$ closer to the point of entry of the ions than the slit. The field has three significant figures like the data; the distance is the difference of two almost equal numbers, so it is left with two.
+**Answer:** The field must be $B \approx 0.207\,\text{T}$ and $\Delta x \approx 7.2\,\text{cm}$: the boron-10 ions would hit the wall about $7\,\text{cm}$ closer to the point of entry of the ions than the slit. The field has three significant figures like the data; the distance is the difference of two almost equal numbers, so it is left with two.
 **Reasonableness:** The field is of the same order of magnitude as that of an ordinary electromagnet. The masses differ by about $9\,\%$, so the radii also differ by about $9\,\%$, that is, about $3.6\,\text{cm}$, and the diameters by twice that. The difference is much larger than the size of the slit, so the magnet certainly separates the isotopes.
 
 ### e)
@@ -93,7 +94,7 @@ Its kinetic energy is then $\tfrac{1}{2} m_{10} v^2$, while that of a boron-11 i
 **Formula:** $f = \dfrac{1}{T}$ and $U = \dfrac{e_0}{\sqrt{2}}$
 **Conversions:** $T = 30\,\text{ms} = 0.030\,\text{s}$
 **Substitution:** $f = \dfrac{1}{0.030\,\text{s}} = 33.3\,\text{Hz}$ and $U = \dfrac{14\,\text{V}}{\sqrt{2}} = 9.90\,\text{V}$
-**Answer:** $f \approx 33\,\text{Hz}$ and $U \approx 9.9\,\text{V}$, two significant figures like the values read from the graph.
+**Answer:** The frequency is $f \approx 33\,\text{Hz}$ and the effective voltage $U \approx 9.9\,\text{V}$, two significant figures like the values read from the graph.
 **Reasonableness:** The frequency is lower than the $50\,\text{Hz}$ of the mains, which suits a wheel that turns only a few revolutions per second. The effective value is about $70\,\%$ of the peak value, as it should be for a sinusoidal voltage.
 
 ### b)
@@ -117,7 +118,8 @@ The frequency in turn is directly proportional to the rotation frequency of the 
 **Formula:** $$\begin{aligned} U &= \dfrac{e_0}{\sqrt{2}} = \dfrac{NBA \cdot 2\pi f}{\sqrt{2}} \\ f &= 14 f_\text{w} = \dfrac{14 v}{\pi D} \\ U &= \kappa v, \quad \kappa = \dfrac{28\,NBA}{\sqrt{2}\,D} \\ \dfrac{U_\text{lamp}}{U} &= \dfrac{\kappa v_\text{min}}{\kappa v} = \dfrac{v_\text{min}}{v} \\ v_\text{min} &= v \cdot \dfrac{U_\text{lamp}}{U} \end{aligned}$$
 **Conversions:** The answer is converted at the end to kilometres per hour: $1\,\text{m/s} = 3.6\,\text{km/h}$.
 **Substitution:** $v_\text{min} = 5.236\,\text{m/s} \cdot \dfrac{6.0\,\text{V}}{9.90\,\text{V}} = 3.17\,\text{m/s} = 3.17 \cdot 3.6\,\text{km/h} = 11.4\,\text{km/h}$
-**Answer:** $v_\text{min} \approx 3.2\,\text{m/s} \approx 11\,\text{km/h}$, two significant figures like the data.
+The exact limit is $11.4\,\text{km/h}$; $11\,\text{km/h}$ is not enough, so the value is rounded up.
+**Answer:** $v_\text{min} \approx 3.2\,\text{m/s} \approx 12\,\text{km/h}$, two significant figures like the data.
 **Reasonableness:** The result is slow cycling but brisker than walking, so at walking speed the light stays dim.
 
 The assumption is rough, however: when the light is on, a current flows in the coil and part of the voltage is left in the coil itself, so the light gets less than the no-load voltage. The real lowest speed is therefore somewhat greater.
@@ -151,7 +153,7 @@ The difference can be felt, but it is small; for example, a $1\,\%$ uphill gradi
 
 ### Hyväksytään myös
 - In part a the period can also be read from a single cycle, for example between two successive peaks: $37.5\,\text{ms} - 7.5\,\text{ms} = 30\,\text{ms}$. Earns the tick *I read the period …*.
-- The answers to parts b and c can be given in metres per second; in part c, $11$–$12\,\text{km/h}$ is accepted. Earns the tick *I wrote the unit in the …* in both parts.
+- The answers to parts b and c can be given in metres per second; in part c, $11.4$–$12\,\text{km/h}$ is accepted. Earns the tick *I wrote the unit in the …* in both parts.
 - In part c the peak values can be compared: the light needs a peak value of $6.0\,\text{V} \cdot \sqrt{2} = 8.5\,\text{V}$, and $v_\text{min} = v \cdot 8.5\,\text{V} : 14\,\text{V}$. Earns the tick *I wrote the starting equation and …*.
 
 ### Yleisiä virheitä
@@ -169,7 +171,7 @@ The difference can be felt, but it is small; for example, a $1\,\%$ uphill gradi
 **Find:** the power loss $P_\text{h}$ of the line and its share of the power fed into the line
 **Principle:** The current flows to the mine along one conductor and returns along the other, so in the simplified two-wire model the length of the conductors in the circuit is $2 \cdot 25\,\text{km}$. The resistance is obtained from the resistivity, the length and the cross-sectional area.
 
-The transmitted power is the product of the voltage and the current, so the current is the power divided by the voltage. The power converted into heat in the resistance of the line is the product of the resistance and the square of the current.
+The transmitted power is the product of the voltage and the current, so the current is the power divided by the voltage. The power changed into internal energy in the resistance of the line is the product of the resistance and the square of the current.
 **Formula:** $$\begin{aligned} R &= \rho \dfrac{l}{A} \\ P &= UI \\ I &= \dfrac{P}{U} \\ P_\text{h} &= R I^2 = \rho \dfrac{l}{A} \left(\dfrac{P}{U}\right)^2 \end{aligned}$$
 **Conversions:** $l = 2 \cdot 25\,\text{km} = 5.0 \cdot 10^{4}\,\text{m}$, $A = 150\,\text{mm}^2 = 150 \cdot 10^{-6}\,\text{m}^2$, $P = 6.0 \cdot 10^{6}\,\text{W}$ and $U = 20 \cdot 10^{3}\,\text{V}$
 **Substitution:** $$
@@ -179,7 +181,7 @@ R &= 2.82 \cdot 10^{-8}\,\Omega\,\text{m} \\
 &= 9.40\,\Omega
 \end{aligned}
 $$, $I = \dfrac{6.0 \cdot 10^{6}\,\text{W}}{20 \cdot 10^{3}\,\text{V}} = 300\,\text{A}$ and $P_\text{h} = 9.40\,\Omega \cdot (300\,\text{A})^2 = 846\,000\,\text{W}$. The share is $846\,\text{kW} : 6000\,\text{kW} = 0.141 = 14.1\,\%$.
-**Answer:** $P_\text{h} \approx 850\,\text{kW}$, that is, about $14\,\%$ of the power fed into the line, two significant figures like the power and the voltage.
+**Answer:** The power loss is $P_\text{h} \approx 850\,\text{kW}$, that is, about $14\,\%$ of the power fed into the line, two significant figures like the power and the voltage.
 **Reasonableness:** The losses of the whole electricity grid in Finland are only a few per cent in total, so a loss of $14\,\%$ in a single line is far too large. At a low voltage a large current is needed, and the loss grows as the square of the current. Only about $6.0\,\text{MW} - 0.85\,\text{MW}$
 $\approx 5.2\,\text{MW}$ is left for the mine.
 
@@ -190,7 +192,7 @@ $\approx 5.2\,\text{MW}$ is left for the mine.
 **Formula:** $$\begin{aligned} P &= UI \\ I &= \dfrac{P}{U} \\ P_\text{h} &= R I^2 = R\left(\dfrac{P}{U}\right)^2 \end{aligned}$$
 **Conversions:** $U = 110\,\text{kV} = 110 \cdot 10^{3}\,\text{V}$
 **Substitution:** $I = \dfrac{6.0 \cdot 10^{6}\,\text{W}}{110 \cdot 10^{3}\,\text{V}} = 54.5\,\text{A}$ and $P_\text{h} = 9.40\,\Omega \cdot (54.5\,\text{A})^2 = 27\,970\,\text{W}$. The share is $28.0\,\text{kW} : 6000\,\text{kW} \approx 0.47\,\%$.
-**Answer:** $P_\text{h} \approx 28\,\text{kW}$, that is, about $0.5\,\%$, two significant figures like the power.
+**Answer:** The power loss is $P_\text{h} \approx 28\,\text{kW}$, that is, about $0.5\,\%$, two significant figures like the power.
 **Reasonableness:** $846\,\text{kW} : 28.0\,\text{kW} \approx 30$, as the square of the ratio of the voltages predicted. The loss is now a fraction of a per cent, which is usual in electricity transmission.
 
 ### c)
@@ -200,7 +202,7 @@ $\approx 5.2\,\text{MW}$ is left for the mine.
 **Formula:** $$\begin{aligned} U &= U_\text{R} + U_\text{mine} \\ U_\text{R} &= RI \\ U_\text{mine} &= U - U_\text{R} = U - RI \end{aligned}$$
 **Conversions:** $U = 20\,\text{kV} = 20\,000\,\text{V}$
 **Substitution:** $RI = 9.40\,\Omega \cdot 300\,\text{A} = 2820\,\text{V}$ and $U_\text{mine} = 20\,000\,\text{V} - 2820\,\text{V} = 17\,180\,\text{V}$. The deviation is $2820\,\text{V} : 20\,000\,\text{V} \approx 14\,\%$.
-**Answer:** $U_\text{mine} \approx 17.2\,\text{kV}$, which is about $14\,\%$ below the rated value. It is not acceptable, because the deviation is more than $10\,\%$. Three significant figures, so that the deviation can be compared with the limit.
+**Answer:** The mine is left with the voltage $U_\text{mine} \approx 17.2\,\text{kV}$, which is about $14\,\%$ below the rated value. It is not acceptable, because the deviation is more than $10\,\%$. Three significant figures, so that the deviation can be compared with the limit.
 **Reasonableness:** The product of the voltage drop and the current, $2820\,\text{V} \cdot 300\,\text{A} = 846\,\text{kW}$, is equal to the power loss of part a, as it should be. In the $110\,\text{kV}$ line the voltage drop would be only $9.40\,\Omega \cdot 54.5\,\text{A} \approx 0.51\,\text{kV}$, that is, less than $0.5\,\%$.
 
 ### d)
@@ -270,7 +272,7 @@ For a black body, the product of the wavelength of the peak of the spectrum and 
 **Formula:** $\lambda_\text{max} T = b$, so $T = \dfrac{b}{\lambda_\text{max}}$. In degrees Celsius the numerical value of the temperature is $273$ smaller than in kelvins.
 **Conversions:** $\lambda_\text{max} = 2.0\,\mu\text{m} = 2.0 \cdot 10^{-6}\,\text{m}$
 **Substitution:** $T = \dfrac{2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}}{2.0 \cdot 10^{-6}\,\text{m}} = 1449\,\text{K}$, so $t = (1449 - 273)\,{}^\circ\text{C} \approx 1176\,{}^\circ\text{C}$
-**Answer:** $T \approx 1450\,\text{K}$, that is, $t \approx 1180\,{}^\circ\text{C}$, three significant figures because the peak is on a grid line; the effect of the reading accuracy is estimated in part d.
+**Answer:** The temperature of the slab is $T \approx 1450\,\text{K}$, that is, $t \approx 1180\,{}^\circ\text{C}$, three significant figures because the peak is on a grid line; the effect of the reading accuracy is estimated in part d.
 **Reasonableness:** Steel to be hot rolled is typically at a temperature of about $1100$–$1250\,{}^\circ\text{C}$, and it glows orange-red, as the result implies. The temperature is clearly lower than the melting point of steel, about $1500\,{}^\circ\text{C}$, as it should be because the slab is solid.
 
 ### b)
@@ -305,7 +307,7 @@ The end face is perpendicular to the side surface, so the normal of the end face
 **Formula:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \dfrac{n_2}{n_1} \\ 1.00 \cdot \sin\theta &= n_1 \sin\beta \\ \beta &= 90^\circ - \alpha_\text{r} \\ \sin\theta &= n_1 \sin(90^\circ - \alpha_\text{r}) \\ \theta &= \arcsin\bigl(n_1 \sin(90^\circ - \alpha_\text{r})\bigr) \end{aligned}$$
 **Conversions:** Not needed: refractive indices have no units, and the angles are in degrees.
 **Substitution:** $\sin\alpha_\text{r} = \dfrac{1.42}{1.44} = 0.9861$, so $\alpha_\text{r} = 80.44^\circ$. Then $\beta = 90^\circ - 80.44^\circ = 9.56^\circ$ and $\sin\theta = 1.44 \cdot \sin 9.56^\circ = 1.44 \cdot 0.1661 = 0.2392$, so $\theta = 13.84^\circ$.
-**Answer:** $\alpha_\text{r} \approx 80.4^\circ$ and $\theta \approx 13.8^\circ$, three significant figures like the refractive indices.
+**Answer:** The critical angle is $\alpha_\text{r} \approx 80.4^\circ$ and the largest angle of incidence $\theta \approx 13.8^\circ$, three significant figures like the refractive indices.
 **Reasonableness:** The refractive indices of the core and the cladding are almost equal, so the critical angle is close to $90^\circ$ and only light that arrives almost parallel to the fibre gets into it.
 
 The pyrometer therefore has to look at the slab along the direction of the fibre, and a lens is needed in front of the fibre to gather the light into a narrow cone. The angle is of the same order of magnitude as in telecommunications fibres.
@@ -326,7 +328,7 @@ However, the emissivity of real steel and of the scale layer on its surface depe
 *Conclusion.* The results do not conflict: the difference is within the reading accuracy and is also explained by the cooling of the surface. The pyrometer cannot be said to read wrongly. For a more accurate comparison the pyrometer should be calibrated with an object at a known temperature.
 
 ### e)
-**Given:** refractive index of the film $n = 1.38$, of the glass $1.50$, of air $1.00$ and wavelength $\lambda = 2.0\,\mu\text{m}$; the light arrives perpendicularly
+**Given:** refractive index of the film $n = 1.38$, of the glass $1.50$, of air $1.00$ and wavelength $\lambda = 2.0\,\mu\text{m}$ from part a; the light arrives perpendicularly
 **Find:** the thickness $d$ of the thinnest anti-reflection film and whether the greenish reflection is a sign of a wrong film
 **Principle:** The waves reflected from the upper and lower surfaces of the film interfere.
 
@@ -464,7 +466,7 @@ The gradient is read from the line using two points far from each other; one of 
 **Formula:** $$\begin{aligned} a &= \dfrac{\Delta \sin\theta}{\Delta (k\lambda)} = \dfrac{1}{d} \\ d &= \dfrac{1}{a} \\ N &= \dfrac{1\,\text{mm}}{d} \end{aligned}$$
 **Conversions:** $1\,\text{mm} = 10^{6}\,\text{nm}$
 **Substitution:** $d = \dfrac{1}{6.00 \cdot 10^{-4}\,\tfrac{1}{\text{nm}}} = 1667\,\text{nm}$ and $N = \dfrac{10^{6}\,\text{nm}}{1667\,\text{nm}} = 600$
-**Answer:** $d \approx 1.67\,\mu\text{m}$, so the grating has about $600$ lines per millimetre, three significant figures like the point read from the graph.
+**Answer:** The grating constant is $d \approx 1.67\,\mu\text{m}$, so the grating has about $600$ lines per millimetre, three significant figures like the point read from the graph.
 **Reasonableness:** Gratings for teaching use typically have $100$–$600$ lines per millimetre, so the result is a common one. The grating spacing is about three times the wavelength of visible light, so the first-order maxima are at angles of about $15$–$25^\circ$, as measured.
 
 ### c)

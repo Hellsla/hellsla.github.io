@@ -16,7 +16,7 @@
     "**Vastaus.** $e={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Jännite on pieni, mutta se kasvaa suoraan verrannollisesti nopeuteen."
    ],
-   "kuva_alt": "Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty mittari, ja oikealla oleva jana merkitsee kiskojen väliä."
+   "kuva_alt": "Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty jännitemittari, ja oikealla oleva jana l merkitsee kiskojen väliä. Sauvan elektroniin magneettinen voima osoittaa alaspäin ja sähköinen voima ylöspäin. Sähkökenttä osoittaa sauvassa ylhäältä alas; yläpää on positiivinen ja alapää negatiivinen."
   },
   "nopeus": {
    "tilanne": {
@@ -32,7 +32,7 @@
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Mitä suurempi jännite samassa kentässä ja samalla sauvalla, sitä suurempi nopeus."
    ],
-   "kuva_alt": "Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty mittari, ja oikealla oleva jana merkitsee kiskojen väliä."
+   "kuva_alt": "Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty jännitemittari, ja oikealla oleva jana l merkitsee kiskojen väliä. Sauvan elektroniin magneettinen voima osoittaa alaspäin ja sähköinen voima ylöspäin. Sähkökenttä osoittaa sauvassa ylhäältä alas; yläpää on positiivinen ja alapää negatiivinen."
   }
  },
  "virheet": {

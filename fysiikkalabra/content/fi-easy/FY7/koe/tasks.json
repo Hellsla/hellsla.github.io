@@ -338,7 +338,7 @@
    "title": "Liukuva sauva kiskoilla",
    "source": "example",
    "source_note": "Tilanne ja arvot on keksitty esimerkiksi.",
-   "text": "Kaksi vaakasuoraa johdekiskoa on $0{,}30\\,\\text{m}$:n päässä toisistaan. Kiskojen vasempaan päähän on kytketty vastus, jonka resistanssi on $0{,}60\\,\\Omega$. Kiskojen päällä on johdesauva. Se liukuu kitkatta oikealle vakionopeudella $2{,}5\\,\\text{m/s}$. Sauva pysyy koko ajan kohtisuorassa kiskoja vastaan. Tasainen magneettikenttä osoittaa kohtisuoraan paperin tasoon sisään. Kentän magneettivuon tiheys on $0{,}40\\,\\text{T}$. Kiskojen ja sauvan resistanssit ovat niin pieniä vastukseen verrattuna, ettei niillä ole merkitystä.",
+   "text": "Kaksi yhdensuuntaista johdekiskoa on paperin tasossa $0{,}30\\,\\text{m}$:n päässä toisistaan, toinen ylempänä ja toinen alempana. Kiskot kulkevat sivusuunnassa. Kiskojen vasempaan päähän on kytketty vastus, jonka resistanssi on $0{,}60\\,\\Omega$. Kiskojen päällä on johdesauva. Se liukuu kitkatta oikealle vakionopeudella $2{,}5\\,\\text{m/s}$. Sauva pysyy koko ajan kohtisuorassa kiskoja vastaan. Tasainen magneettikenttä osoittaa kohtisuoraan paperin tasoon sisään. Kentän magneettivuon tiheys on $0{,}40\\,\\text{T}$. Kiskojen ja sauvan resistanssit ovat niin pieniä vastukseen verrattuna, ettei niillä ole merkitystä.",
    "parts": [
     {
      "id": "a",

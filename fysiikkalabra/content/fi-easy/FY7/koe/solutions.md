@@ -11,7 +11,7 @@ Väite, että kappaleet ovat pelkkiä napoja, tulee ajatuksesta, että navat ova
 Väite, että kierroksen kesto kaksinkertaistuu, unohtaa, että nopeus kasvaa yhtä paljon kuin rata. Väite, että säde nelinkertaistuu, tulee siitä, että liike-energian kaavassa nopeus on toiseen potenssiin. Säde riippuu kuitenkin nopeudesta suoraan.
 
 ### c)
-**Perustelu:** Johdin aiheuttaa toisen johtimen kohdalle kentän $B = \tfrac{\mu_0 I_1}{2\pi r}$. Voima johtimen pituusyksikköä kohti on $\tfrac{F}{l} = I_2 B = \tfrac{\mu_0 I_1 I_2}{2\pi r}$. Voima on suoraan verrannollinen virtaan $I_1$ ja kääntäen verrannollinen etäisyyteen $r$. Etäisyyden neliöstä se ei riipu. Kaksinkertainen virta ja kaksinkertainen etäisyys kumoavat siis toisensa. Voima pysyy arvossa $F$.
+**Perustelu:** Johdin, jossa kulkee virta $I_1$, aiheuttaa etäisyydellä $r$ olevan toisen johtimen (virta $I_2$) kohdalle kentän $B = \tfrac{\mu_0 I_1}{2\pi r}$. Voima johtimen pituusyksikköä kohti on $\tfrac{F}{l} = I_2 B = \tfrac{\mu_0 I_1 I_2}{2\pi r}$. Voima on suoraan verrannollinen virtaan $I_1$ ja kääntäen verrannollinen etäisyyteen $r$. Etäisyyden neliöstä se ei riipu. Kaksinkertainen virta ja kaksinkertainen etäisyys kumoavat siis toisensa. Voima pysyy arvossa $F$.
 
 Vaihtoehto $F/2$ syntyy, jos luulee voiman riippuvan etäisyyden neliöstä, kuten pistevarausten välillä. Vaihtoehto $2F$ syntyy, jos etäisyyden vaikutus unohtuu.
 
@@ -21,7 +21,7 @@ Vaihtoehto $F/2$ syntyy, jos luulee voiman riippuvan etäisyyden neliöstä, kut
 ### e)
 **Perustelu:** Putoava magneetti muuttaa putken seinän läpi kulkevaa magneettivuota. Sähkömagneettisessa induktiossa kuparissa syntyy sähkökenttä, joka ajaa pyörrevirtoja. Lenzin lain mukaan virtojen magneettikenttä vastustaa vuon muutosta eli magneetin liikettä. Magneetin mekaanista energiaa muuttuu putken sisäenergiaksi. Mekaaninen energia pienenee, koska potentiaalienergia pienenee putoamisen aikana ja nopeus pysyy vakiona.
 
-Muovi on eriste, joten siinä ei synny pyörrevirtoja. Magneetti putoaa siinä lähes vapaasti. Kupari ei ole ferromagneettista, joten magneetti ei vedä sitä puoleensa. Ilmanvastus on kummassakin putkessa sama. Magneetti ei myöskään varaudu.
+Muovi on eriste, joten siinä ei synny pyörrevirtoja. Magneetti putoaa siinä lähes vapaasti. Kupari ei ole ferromagneettista, joten magneetti ei vedä sitä puoleensa. Hitaasti putoavaan magneettiin vaikuttava ilmanvastus on pieni, joten se ei selitä eroa. Magneetti ei myöskään varaudu.
 
 ### f)
 **Perustelu:** Ensimmäinen suodin päästää läpi vain yhteen suuntaan polarisoituneen valon. Toinen suodin on kohtisuorassa ensimmäiseen nähden, ja se pysäyttää tämän valon. Kun väliin asetetaan suodin $45^\circ$:n kulmaan, se päästää läpi ensimmäisen suotimen valon komponentin, joka on sen läpäisysuunnassa. Läpäissyt valo on polarisoitunut tämän suotimen suuntaan. Sillä on komponentti myös viimeisen suotimen läpäisysuunnassa. Osa valosta pääsee siis läpi, vaikka valo on heikompaa kuin alussa. Suodin ei siis vain vaimenna valoa. Se muuttaa myös polarisaation suuntaa.
@@ -139,7 +139,7 @@ Kalvo ei imeä valoa. Valo kulkee sen läpi, ja kumoutuminen tapahtuu vain heija
 **Muunnokset:** $B = 0{,}80\,\text{mT} = 0{,}80 \cdot 10^{-3}\,\text{T}$. Kuvaajasta luetut $r^2$:n arvot ovat jo neliömetreinä. Kerroin $10^{-3}$ pidetään laskussa mukana.
 **Sijoitus:** $k = \dfrac{(4{,}3 - 1{,}4) \cdot 10^{-3}\,\text{m}^2}{(240 - 80)\,\text{V}} = 1{,}81 \cdot 10^{-5}\,\text{m}^2/\text{V}$. Lisäksi $B^2 = (0{,}80 \cdot 10^{-3}\,\text{T})^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$. Siis $$\begin{aligned} B^2 k &= 6{,}4 \cdot 10^{-7}\,\text{T}^2 \\ &\cdot 1{,}81 \cdot 10^{-5}\,\text{m}^2/\text{V} \\ &= 1{,}16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V} \end{aligned}$$ ja $\dfrac{e}{m_\text{e}} = \dfrac{2}{1{,}16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $\approx 1{,}7 \cdot 10^{11}\,\text{C/kg}$
 **Vastaus:** Elektronin ominaisvaraus on noin $1{,}7 \cdot 10^{11}\,\text{C/kg}$. Pienimmän neliösumman sovitus antaa $1{,}74 \cdot 10^{11}\,\text{C/kg}$, jota käytetään c-kohdassa.
-**Järkevyys:** Arvo on lähellä tunnettua arvoa $1{,}76 \cdot 10^{11}\,\text{C/kg}$. Yksikkö $\tfrac{1}{\text{T}^2 \cdot \text{m}^2/\text{V}} = \tfrac{\text{V}}{\text{T}^2\text{m}^2}$ on sama kuin $\text{C/kg}$. Ratasäde on $\approx 6\,\text{cm}$, kun jännite on $240\,\text{V}$. Se on tavallinen koko laboratoriossa.
+**Järkevyys:** Arvo on lähellä tunnettua arvoa $1{,}76 \cdot 10^{11}\,\text{C/kg}$. Yksikkö $\tfrac{1}{\text{T}^2 \cdot \text{m}^2/\text{V}} = \tfrac{\text{V}}{\text{T}^2\text{m}^2}$ on sama kuin $\text{C/kg}$. Ratasäde on noin $6{,}6\,\text{cm}$, kun jännite on $240\,\text{V}$. Se on tavallinen koko laboratoriossa.
 
 ### c)
 **Annettu:** viisi pistettä virhepalkkeineen, $B = 0{,}80\,\text{mT}$, $e / m_\text{e} \approx 1{,}74 \cdot 10^{11}\,\text{C/kg}$
@@ -292,7 +292,7 @@ Samalla teholla $P = UI$ suuremman jännitteen virta on pienempi. Johdon häviö
 
 ### d)
 **Kysytty:** kuvio valkoisella valolla ja sen selitys
-**Periaate:** Maksimi syntyy, kun matkaero $d\sin\theta = k\lambda$ on kokonaisluku aallonpituuksia. Suuntakulma riippuu aallonpituudesta.
+**Periaate:** Maksimi syntyy, kun matkaero $d\sin\theta$ on kokonaisluku aallonpituuksia, $d\sin\theta = k\lambda$. Suuntakulma riippuu aallonpituudesta.
 **Mallivastaus:** Keskimaksimissa $k = 0$ matkaero on nolla kaikilla aallonpituuksilla. Kaikki värit vahvistavat toisiaan samassa kohdassa, joten keskimaksimi on valkoinen. Ensimmäisen kertaluvun maksimi syntyy, kun vierekkäisistä raoista tulevien aaltojen matkaero on tasan yksi aallonpituus, $d\sin\theta = \lambda$. Pidemmällä aallonpituudella sama matkaero saavutetaan suuremmalla kulmalla. Valo hajoaa siis spektriksi: violetti on lähimpänä keskimaksimia ja punainen kauimpana. Keskimaksimin kummallakin puolella on oma spektrinsä.
 
 Korkeammilla kertaluvuilla valo leviää leveämmälle ja spektrit menevät päällekkäin. Esimerkiksi kertaluvun $3$ violetti ($3 \cdot 400\,\text{nm} = 1200\,\text{nm}$) on lähempänä keskimaksimia kuin kertaluvun $2$ punainen ($2 \cdot 700\,\text{nm} = 1400\,\text{nm}$).
@@ -338,7 +338,7 @@ Korkeammilla kertaluvuilla valo leviää leveämmälle ja spektrit menevät pä�
 ### d)
 **Kysytty:** oletusten arviointi ja vaihtoehdon valinta
 **Periaate:** Mallin tulokset ovat yhtä luotettavia kuin sen oletukset. Valinta perustellaan luvuilla, ja mallin rajat otetaan huomioon.
-**Mallivastaus:** Malli oletti, että siirto on tasavirtamainen ja että teho, jännite ja kaapelin resistanssi ovat vakioita. Oikeasti tuotanto vaihtelee tuulen mukaan. Häviö riippuu virran neliöstä, joten pieni teho vähentää häviöitä enemmän kuin tasaisesti. Kaapelin resistanssi kasvaa lämpötilan mukana. Kolmivaiheisessa vaihtovirrassa tehokerroin ja kapasitiivisuus vaikuttavat tulokseen. Muuntajillakin on omat häviönsä (noin $0{,}5\,\%$), joita ei otettu huomioon. Sähkön hinta voi muuttua. Nämä eivät kuitenkaan muuta suuruusluokkaa: vaihtoehdossa A häviö on $14\,\%$ ja vaihtoehdossa B alle prosentin.
+**Mallivastaus:** Malli oletti, että siirto on tasavirtamainen ja että teho, jännite ja kaapelin resistanssi ovat vakioita. Oikeasti tuotanto vaihtelee tuulen mukaan. Häviö riippuu virran neliöstä. Kun teho pienenee samalla jännitteellä, häviö pienenee suhteessa vielä enemmän: puolella teholla häviö on vain neljäsosa. Kaapelin resistanssi kasvaa lämpötilan mukana. Kolmivaiheisessa vaihtovirrassa tehokerroin ja kapasitiivisuus vaikuttavat tulokseen. Muuntajillakin on omat häviönsä (noin $0{,}5\,\%$), joita ei otettu huomioon. Sähkön hinta voi muuttua. Nämä eivät kuitenkaan muuta suuruusluokkaa: vaihtoehdossa A häviö on $14\,\%$ ja vaihtoehdossa B alle prosentin.
 
 B säästää noin $0{,}33\,\text{M€}$ vuodessa. Se maksaa $3{,}0\,\text{M€}$:n lisäkustannuksen takaisin noin $9$–$10$ vuodessa. B kannattaa siis, jos laitteiden käyttöikä on selvästi tätä pidempi. Muuntajat kestävät usein vuosikymmeniä. B:n eristys ja turvallisuus voivat tuoda lisäkustannuksia. Vaihtoehdossa A jännite laskee kuitenkin $14\,\%$ kaapelin päässä, mikä on jo sinänsä ongelma.
 
@@ -405,7 +405,7 @@ Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,
   <line x1="100" y1="252" x2="220" y2="252" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="340" y1="133.5" x2="340" y2="370" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="100" y1="133.5" x2="340" y2="133.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <foreignObject x="230" y="215.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(2{,}0;\ 550)$</span></div></foreignObject>
+  <foreignObject x="230" y="251.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(2{,}0;\ 550)$</span></div></foreignObject>
   <foreignObject x="352" y="149" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(4{,}0;\ 1100)$</span></div></foreignObject>
   <circle cx="372.5" cy="99.5" r="7.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="350" cy="126" r="7.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
