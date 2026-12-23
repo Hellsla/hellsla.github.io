@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bc498b9b67e813c2
+CONTENT-HASH: 1093b260c6e00fbb
 
 ## Blocking
+None.
 
 ## Polish
-- exit-ticket.json — the question now says "even if there were very many wind turbines", but the answer does not take that up. — Add that in calm weather over a wide area the output of all of them is small (C).
+None.
 
 ## Checked
-- batch delta review: the question asks only for what the answer gives, and weather-dependent and controllable are used as in the lesson's table. Teacher-approved text also read: the nuclear/wind model answer (neither suited to increasing production quickly) is right.
+- Two prediction feedbacks now point to the numbers in the table: the Investigate step has a table, no bars, and it shows nuclear 31, wind 20.2 and hydro 14.1 TWh, as the feedback says.
+- Symbols P_other and P_wind are used consistently in the hint, given, find, formula and substitution; no old P_m or P_t is left in this task (P_t in another task is one turbine and is defined there).
+- Recomputed: 13.1 - 4.3 - 0.4 = 8.4 GW on Thursday; 11.3 - 4.3 - 6.4 = 0.6 GW on Monday.
+- Hash the same at the start and the end.

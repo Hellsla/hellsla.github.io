@@ -1,15 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: bb281240237b2f03
+VERDICT: PASS
+CONTENT-HASH: ce4c90cf5ab84824
 
 ## Blocking
-- [Major] Predict/opening, "Prior knowledge" second item (inquiry.json prior) — renders as "The unit of energy is the joule" followed by "chapter Energy transformations and the joule), and 1 kWh = 3.6 MJ (chapter Power", all italic: unbalanced parentheses, the kWh fact swallowed into the chapter name — the student cannot tell which chapter gives what, and it looks broken — split into two prior items: "The unit of energy is the joule (chapter *Energy transformations and the joule*)" and "$1\,\text{kWh} = 3.6\,\text{MJ}$ (chapter *Power*)"; the renderer (scripts/inquiry.py prior_html) reads only one trailing chapter reference per item.
 
 ## Polish
-- none
+- [Minor] Pohjatiedot, `1 kWh = 3,6 MJ` item (390/1280 px) — the formula-only link gets no visible underline under KaTeX, unlike the other links, so only its colour shows it is a link — add a few words, e.g. "One kilowatt-hour is $1\,\text{kWh} = 3.6\,\text{MJ}$".
+- [Minor] Prior knowledge, fifth item (unchanged line) — "chapter Power P = ΔE/Δt" is small italic text with no link, unlike the other items (fi and fi-easy link it) — make the reference match the chapter title, e.g. "(chapter *Power*)".
 
 ## Checked
-- Own 390 px captures of the built preview/en page (packet captures stale), every details and feedback opened: Prior-knowledge second item; calculation check 5 with all hints and solution open (changed hint).
-- The changed hint renders cleanly; no overflow, no KaTeX errors.
+- Own captures of the freshly built preview/en/fy2-5.html (packet captures stale): Prior knowledge box at 390 and 1280 px (two separate items, no stray parentheses, targets fy2-2 and fy2-3); no horizontal overflow or KaTeX errors.
+- 390 px: changed kWh hint, pellet model answer opened (formulas fit).
+- 390 px: reworded "Food and fuel" concept task; meta.json term change needs no layout check beyond the built page.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 65b058e41624781e
+CONTENT-HASH: 6a539ceb756cfc2e
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- content/fi-easy/FY2/fy2-5/inquiry.json:12 — sama luku on tässä "Teho" ja viimeisessä kohdassa "Teho: P = ΔE/Δt" — käytä molemmissa samaa muotoa.
 
 ## Checked
-- kWh-muunnos viittaa nyt Teho-lukuun sekä ennakkotiedoissa että vihjeessä, kuten suomenkielisessä alkuperäisessä.
-- Mallivastaus on selkeä, ja fysiikka on sama.
+- Jaetut kohdat (joule; 1 kWh = 3,6 MJ) ovat lyhyempiä ja selkeämpiä, molemmissa on lukuviittaus, eikä sisältöä puutu.
+- Myöhempi kWh-vihje vastaa uutta kohtaa.

@@ -1,15 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 65b058e41624781e
+VERDICT: PASS
+CONTENT-HASH: 6a539ceb756cfc2e
 
 ## Blocking
-- [Major] Pohjatiedot, second item (inquiry.json prior) — renders as "Energian yksikkö on joule" followed by "luku Energian muuntuminen ja yksikkö joule), ja 1 kWh = 3,6 MJ (luku Teho", all italic: unbalanced parentheses, the kWh fact swallowed into the chapter name — the student cannot tell which chapter gives what, and it looks broken — split into two prior items: "Energian yksikkö on joule (luku *Energian muuntuminen ja yksikkö joule*)" and "$1\,\text{kWh} = 3{,}6\,\text{MJ}$ (luku *Teho*)" (content/fi has the same line); the renderer (scripts/inquiry.py prior_html) reads only one trailing chapter reference per item.
 
 ## Polish
-- none
+- [Minor] Pohjatiedot, `1 kWh = 3,6 MJ` item (390/1280 px) — the formula-only link gets no visible underline under KaTeX, unlike the other links, so only its colour shows it is a link — add a few words, e.g. "Yksi kilowattitunti on $1\,\text{kWh} = 3{,}6\,\text{MJ}$".
 
 ## Checked
-- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: Prior-knowledge second item; calculation check 5 with all hints and solution open (changed hint).
-- The changed hint renders cleanly; no overflow, no KaTeX errors.
+- Own captures of the freshly built preview/fi-easy/fy2-5.html (packet captures stale): Prior knowledge box at 390 and 1280 px (two separate items, no stray parentheses, targets fy2-2 and fy2-3); no horizontal overflow or KaTeX errors.
+- 390 px: changed kWh hint, pellet model answer opened (formulas fit).
+- lesson.md change is a figure's aria-label only (read in the diff): nothing visual.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

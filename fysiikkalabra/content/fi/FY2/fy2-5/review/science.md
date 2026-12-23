@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fbfe6912deeca2e3
+CONTENT-HASH: ec13be23da301546
 
 ## Blocking
 None.
@@ -8,7 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta: two chapter references for 1 kWh = 3,6 MJ and one phrase of the optional explain model answer in inquiry.json.
-- The relation is derived in the chapter Teho, and the chapter on the joule teaches no kilowatt-hour, so the new references are right.
-- Model answer: 170 MJ and 430 MJ, ratio 2,5; losses "savukaasujen mukana ja ympäristöön" name both loss paths rightly.
-- Hash fbfe6912deeca2e3 at the start and at the end.
+- Delta: The "prior" item is split in two with nothing lost: the joule is credited to its own chapter and 1 kWh = 3.6 MJ to the chapter on power, where it is derived (1000 W · 3600 s).
+- Hash the same at the start and the end.

@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9733a0a1bb4032cf
+CONTENT-HASH: 6a539ceb756cfc2e
 
 ## Blocking
 None.
 
 ## Polish
-- exit-ticket.json, question 2 — 'Loppu siirtyy savukaasujen mukana ympäristöön': a boiler also loses some heat through its casing — 'Loppu siirtyy pääosin savukaasujen mukana ympäristöön'.
+None.
 
 ## Checked
-- batch delta review: exit ticket 2 recomputed, 17 · 10 = 170 MJ, · 0,85 = 144,5 MJ, 1,4 · 10^2 MJ with two significant figures; same as lesson-answers.py. Text changes the packet marks as teacher-approved were not judged.
+- Delta: The "prior" item is split in two with nothing lost: the joule is credited to its own chapter and 1 kWh = 3.6 MJ to the chapter on power, where it is derived (1000 W · 3600 s).
+- Hint of the unit task: same chapter reference; 43 MJ : 3,6 = 11,9 kWh.
+- Explain model answer recomputed: 17 · 10 = 170 MJ, 43 · 10 = 430 MJ, ratio 2.5; the corrected loss sentence (with the flue gases and to the surroundings) names both paths rightly.
 - Hash the same at the start and the end.

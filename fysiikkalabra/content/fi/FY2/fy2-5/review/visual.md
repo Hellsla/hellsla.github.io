@@ -1,15 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: fbfe6912deeca2e3
+VERDICT: PASS
+CONTENT-HASH: ec13be23da301546
 
 ## Blocking
-- [Major] inquiry.json prior[1] / Pohjatiedot at 390 px (and in the built HTML) — the new two-reference item breaks the "(luku …)" template: it renders as "Energian yksikkö on joule" followed by the small italic line "luku Energian muuntuminen ja yksikkö joule), ja 1 kWh = 3,6 MJ (luku Teho", with unbalanced parentheses, the kWh fact demoted to a source note and both chapter links lost — the first thing a student reads is garbled — split into two prior items, each ending in one "(luku …)": "Energian yksikkö on joule (luku *Energian muuntuminen ja yksikkö joule*)" and "$1\,\text{kWh} = 3{,}6\,\text{MJ}$ (luku *Teho*)" (check fi-easy and en for the same pattern).
 
 ## Polish
-- none
+- [Minor] Pohjatiedot, `1 kWh = 3,6 MJ` item (390/1280 px) — the formula-only link gets no visible underline under KaTeX, unlike the other links, so only its colour shows it is a link — add a few words, e.g. "Yksi kilowattitunti on $1\,\text{kWh} = 3{,}6\,\text{MJ}$".
 
 ## Checked
-- 390 px: the Pohjatiedot box opened; the pellet model answer (reworded sentence, formulas fit).
-- contact-1 (opening, figures, stages); built HTML of the Pohjatiedot item checked to diagnose the capture.
+- Own captures of the freshly built preview/fy2-5.html (packet captures stale): Prior knowledge box at 390 and 1280 px (two separate items, no stray parentheses, targets fy2-2 and fy2-3); no horizontal overflow or KaTeX errors.
+- 390 px: changed kWh hint, pellet model answer opened (formulas fit).
 
 ## Scores
-illustrations 5 · typography 3 · Finnish 4 · accessibility 3
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4
