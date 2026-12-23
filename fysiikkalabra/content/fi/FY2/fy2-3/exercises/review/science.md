@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e723e9012b223a75
+CONTENT-HASH: 0fbda99ec5a99dc2
 
 ## Blocking
 None.
@@ -8,10 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta: the four reasons of fy2-3-L2-09 and two Järkevyys rows in solutions.md.
-- L2-09: 10^7 J / 86 400 s = 116 W → 10^2 W. Exactly one reason is correct (energy divided by the seconds of a day).
-- L2-09 distractors: energy taken as power, 1800 s (5,6 · 10^3 W) and the product (8,6 · 10^11 J s) are false, and each feedback answers its shortened option.
-- 30 kW motor: 3,6 · 10^6 J / 120 s = 30 kW, which is 15 times a 2 kW kettle; the earlier "tens of times" was wrong.
-- Horsepower task: 3677,5 W is 1,84 times 2 kW, so "lähes kaksi kertaa" is right; 6,6 MJ and 1,8 kWh agree.
-- The kettle's 2 kW is the lesson's table value.
-- Hash e723e9012b223a75 at the start and at the end.
+- Delta judged: fy2-3-L1-09 (hp → hv) in the task text and the Given line, and the order-of-magnitude rule in the L2-09 task text.
+- hv is the symbol of the metric horsepower, 735,5 W; hp can also mean the imperial 745,7 W, so the change removes an ambiguity. No hp is left in the set.
+- Recomputed: 5,0 · 735,5 W · 1800 s = 6,6195 MJ, the same as the key and the solution (6,6 MJ).
+- The task still names the unit as metric horsepower and gives everything the solution uses.
+- L2-09: 10^7 J / 86 400 s = 116 W; the factor 1,2 is below 3, so 10^2 W is still the only correct option under the stated rule.
+- Hash 0fbda99ec5a99dc2 at the start and at the end.

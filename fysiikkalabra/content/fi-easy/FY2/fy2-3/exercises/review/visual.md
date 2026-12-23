@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ce16553fa173ed49
+CONTENT-HASH: 40fb1cde2f1161d2
 
 ## Blocking
 - none
@@ -8,8 +8,7 @@ CONTENT-HASH: ce16553fa173ed49
 - none
 
 ## Checked
-- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L2-09 card (reworded options, all feedback); Järkevyys paragraph ("noin 15-kertainen").
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- Delta: hp to hv with "Hv tarkoittaa metristä hevosvoimaa"; order-of-magnitude instruction in short clear sentences (no capture: a short in-line text change that cannot affect layout; judged from the diff).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
