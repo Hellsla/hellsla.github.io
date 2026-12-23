@@ -1,0 +1,435 @@
+{
+ "title": "Energian siirtäminen: sähkö ja lämpö",
+ "calc": {
+  "pe": "0.91*245",
+  "ha": "0.09*245",
+  "lh": "410/0.88",
+  "hv": "410/0.88-410",
+  "pw": "(410/0.88-410)/168"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · luku 7",
+   "fig": "fy2-7/hero",
+   "keys": [
+    "**Sähköverkko** ja **kaukolämpö**",
+    "**Siirtohäviö** $E_\\text{häviö} = E_\\text{lähtö} - E_\\text{perille}$",
+    "Varastointi siirtää energiaa ajassa"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Miksi voimalinjoissa on satoja kilovoltteja?",
+   "left": [
+    {
+     "p": "Pistorasiasta saa $230\\,\\text{V}$, mutta pellon yli kulkevissa johdoissa jännite on paljon suurempi.",
+     "f": false
+    },
+    {
+     "p": "Ja miksi kaukolämpöputket kääritään paksuun eristeeseen?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-7/hero",
+     "f": false,
+     "crop": "640 180 560 420"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "verkko",
+   "title": "Sähköverkko",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kantaverkon voimalinjat: $110\\text{–}400\\,\\text{kV}$.",
+     "f": false
+    },
+    {
+     "p": "Jakeluverkko: ensin $20\\,\\text{kV}$, lopuksi $0{,}4\\,\\text{kV}$."
+    },
+    {
+     "p": "Kodin pistorasiassa $230\\,\\text{V}$."
+    },
+    {
+     "p": "**Muuntajat** nostavat ja laskevat jännitettä."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-7/grid",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "Kuinka suuri osa sähköstä häviää matkalla Suomessa?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "**A:** noin $0{,}1\\,\\%$",
+     "f": false
+    },
+    {
+     "p": "**B:** noin $4\\,\\%$",
+     "f": false
+    },
+    {
+     "p": "**C:** noin $25\\,\\%$",
+     "f": false
+    },
+    {
+     "p": "**D:** noin puolet",
+     "f": false
+    },
+    {
+     "p": "**Oikea on B:** noin $4\\,\\%$ sähkön kulutuksesta vuonna 2024."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pylons",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "jannite",
+   "title": "Miksi korkea jännite?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Saman tehon voi siirtää pienellä jännitteellä ja suurella virralla tai suurella jännitteellä ja pienellä virralla.",
+     "f": false
+    },
+    {
+     "p": "Mitä suurempi virta, sitä enemmän johdin lämpenee."
+    },
+    {
+     "p": "Siksi pitkä matka siirretään **suurella jännitteellä**: virta ja häviö pysyvät pieninä."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/muurame-transformer.webp",
+     "alt": "Muuntaja sähköasemalla.",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "tilanne",
+   "id": "taulukko",
+   "title": "Sama teho eri jännitteillä",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/voltages",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "$10\\,\\text{MW}$ siirretään $10\\,\\text{km}$ samanlaisilla johtimilla."
+    },
+    {
+     "p": "Arvot ovat mallin laskemia esimerkkejä, eivät todellisen linjan mittauksia."
+    },
+    {
+     "p": "Jännitteen, virran ja häviön tarkka yhteys opitaan sähkökursseilla."
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "kaukolampo",
+   "title": "Kaukolämpö",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lämpölaitoksen kuuma vesi virtaa **menoputkessa** rakennuksiin.",
+     "f": false
+    },
+    {
+     "p": "Rakennuksessa vesi luovuttaa lämpöä lämmitysjärjestelmälle."
+    },
+    {
+     "p": "Jäähtynyt vesi palaa **paluuputkessa**."
+    },
+    {
+     "p": "Paksu eriste pienentää lämmön karkaamista maahan."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-7/district",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "havio",
+   "title": "Siirtohäviö",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Häviö on verkkoon lähtevän ja perille tulevan energian erotus.",
+     "f": false
+    },
+    {
+     "math": "E_\\text{häviö} = E_\\text{lähtö} - E_\\text{perille}",
+     "main": true
+    },
+    {
+     "math": "\\eta = \\frac{E_\\text{perille}}{E_\\text{lähtö}}",
+     "main": true
+    },
+    {
+     "p": "Häviöprosentti lasketaan **lähtevästä** energiasta."
+    },
+    {
+     "p": "Kuvan luvut ovat Suomesta vuodelta 2024."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-7/sankey",
+     "f": false
+    }
+   ],
+   "notes": "Sähkön häviöosuudessa lähtevänä energiana käytetään sähkön kulutusta.",
+   "pen": true
+  },
+  {
+   "type": "tilanne",
+   "id": "vertailu",
+   "title": "Suomi 2024: kaksi verkkoa",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Sähkö:** kulutus noin $83\\,\\text{TWh}$, häviöt noin $4\\,\\%$.",
+     "f": false
+    },
+    {
+     "p": "**Kaukolämpö:** verkkoon hankittiin $36{,}0\\,\\text{TWh}$, asiakkaat käyttivät $32{,}7\\,\\text{TWh}$."
+    },
+    {
+     "p": "Erotus $3{,}3\\,\\text{TWh}$ eli noin $9\\,\\%$ (arvio)."
+    },
+    {
+     "p": "Kuuma vesi on ympäristöä selvästi lämpimämpää."
+    },
+    {
+     "p": "Mitä suurempi lämpötilaero, sitä enemmän lämpöä karkaa."
+    },
+    {
+     "p": "Lähteet: Energiateollisuus, 2024."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heatnet",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "katosiko",
+   "title": "Katoaako häviöön mennyt energia?",
+   "left": [
+    {
+     "p": "Ei katoa.",
+     "f": false
+    },
+    {
+     "p": "Johtimissa sähköenergiaa muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
+    },
+    {
+     "p": "Kuumasta vedestä siirtyy energiaa lämpönä putkien läpi."
+    },
+    {
+     "p": "Häviö on käyttäjälle hyödytöntä, mutta energia säilyy."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/leaks",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "varastointi",
+   "title": "Energian siirtäminen ajassa",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Aurinko ja tuuli tuottavat sähköä silloin, kun paistaa tai tuulee.",
+     "f": false
+    },
+    {
+     "p": "**Akku:** kemiallinen energia."
+    },
+    {
+     "p": "**Pumppuvoimala:** ylemmän altaan veden potentiaalienergia."
+    },
+    {
+     "p": "**Lämpövarasto:** kuuma vesi eristetyssä säiliössä."
+    },
+    {
+     "p": "Jokaisessa muunnoksessa osa energiasta muuttuu lämpöenergiaksi."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-7/storage",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Kaukolämmön häviö",
+   "box": "Esimerkki 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Kaukolämpöverkko siirtää lämpölaitokselta kaupunginosaan viikossa $245\\,\\text{MWh}$ (lähtevä energia).",
+     "f": false
+    },
+    {
+     "p": "Häviö on $9{,}0\\,\\%$ lähtevästä energiasta."
+    },
+    {
+     "p": "Kuinka paljon energiaa tulee perille, ja kuinka paljon sitä häviää?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heat",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Ratkaisu: kaukolämmön häviö",
+   "box": "Ratkaisu 1",
+   "cols": "c64",
+   "notes": "Järkevyys: $10\\,\\%$ olisi $24{,}5\\,\\text{MWh}$, joten häviö on oikean suuruinen.",
+   "left": [
+    {
+     "p": "$E_\\text{lähtö} = 245\\,\\text{MWh}$, häviö $9{,}0\\,\\%$",
+     "f": false
+    },
+    {
+     "p": "**Periaate:** lähtevä = perille tuleva + häviö, joten $\\eta = 0{,}910$."
+    },
+    {
+     "math": "E_\\text{perille} = \\eta E_\\text{lähtö}",
+     "main": true
+    },
+    {
+     "math": "E_\\text{perille} = 0{,}910 \\cdot 245\\,\\text{MWh} \\approx {n:pe:3}\\,\\text{MWh}"
+    },
+    {
+     "math": "E_\\text{häviö} = E_\\text{lähtö} - E_\\text{perille} \\approx {n:ha:2}\\,\\text{MWh}"
+    },
+    {
+     "answer": "perille ${n:pe:3}\\,\\text{MWh}$, häviö ${n:ha:2}\\,\\text{MWh}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heat-end",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Kuinka paljon pitää syöttää?",
+   "box": "Esimerkki 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Kaupunginosan asiakkaat tarvitsevat viikossa $410\\,\\text{MWh}$ lämpöä. Verkon häviö on $12{,}0\\,\\%$ lähtevästä energiasta.",
+     "f": false
+    },
+    {
+     "h": "a) Kuinka paljon energiaa verkkoon pitää syöttää?"
+    },
+    {
+     "h": "b) Kuinka suuri on häviöteho keskimäärin?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/block",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Ratkaisu: tarvittava energia",
+   "box": "Ratkaisu 2",
+   "cols": "c64",
+   "notes": "Yleinen virhe: lisätä $12{,}0\\,\\%$ perille tulevaan energiaan. Prosentti lasketaan lähtevästä energiasta.",
+   "left": [
+    {
+     "p": "$E_\\text{perille} = 410\\,\\text{MWh}$, häviö $12{,}0\\,\\%$",
+     "f": false
+    },
+    {
+     "p": "$\\eta = 0{,}880$, $\\ t = 168\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "h": "a) Lähtevä energia"
+    },
+    {
+     "math": "E_\\text{lähtö} = \\frac{E_\\text{perille}}{\\eta} = \\frac{410\\,\\text{MWh}}{0{,}880} \\approx {n:lh:3}\\,\\text{MWh}",
+     "main": true
+    },
+    {
+     "h": "b) Häviöteho"
+    },
+    {
+     "math": "P_\\text{häviö} = \\frac{E_\\text{lähtö} - E_\\text{perille}}{t} = \\frac{{n:hv:3}\\,\\text{MWh}}{168\\,\\text{h}} \\approx {n:pw:3}\\,\\text{MW}"
+    },
+    {
+     "answer": "a) ${n:lh:3}\\,\\text{MWh}$, b) ${n:pw:3}\\,\\text{MW}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/block-end",
+     "f": false
+    }
+   ],
+   "pen": false
+  }
+ ]
+}
