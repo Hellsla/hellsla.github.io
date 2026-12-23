@@ -1,7 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9d25ecdbde51deed
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: b684964b89ef5ee7
 
-1. Blocking: none
-   Polish: none. The NIF gain box checks a real misconception and is answerable from the paragraph; the Z-pinch box is plain recall but fine.
-2. Checked: each added box for answerability from the preceding paragraph, one idea, short, question last, answer teaches the reason, position (not inside derivation, worked example or list; not pre-empting the next paragraph), duplication with inquiry.json, reading level.
+## Blocking
+None.
+
+## Polish
+1. icf aria-label: the visible caption is not read out. Add at the end 'Caption: a few billionths of a second.'
+2. icf picture: the beams and X-ray lines have no arrowheads, so the direction comes only from the titles and the text.
+3. pinch: the upper B label sits far to the right of the last dot circle (x about 465 instead of 548).
+
+## Checked
+Delta review of commit bf0cff288 only (one aria-label). The whole icf label was read against the picture: the four panels, open ends, beams, straight orange lines, inward red arrows and bright centre match, and the language is clear. The picture file is unchanged since it was viewed as PNG for the previous review. Not rendered in a browser or heard with a screen reader.

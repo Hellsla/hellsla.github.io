@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f7d155c20a86dec1
+CONTENT-HASH: 591f9a65f25c12c9
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json (error-spotting prompt) — the two formulas opening with \cdot get unary spacing ("m⁻³ ·1.381", "J/K ·1.5") — put an empty group before the operator that opens the second formula: `$ {}\cdot 1.381 …$`, `$ {}\cdot 1.5 …$`.
+- none
 
 ## Checked
-- Delta (work queue 5d): captures current for the hash; contact-1 of the unit; own renders of the changed boxes from the built preview at 390 and 1280 px.
-- The error-spotting prompt and its feedbacks (1280 whole; 390, prompt's last row hidden by the sticky bar in my render).
+- Delta review of the figure change in commit 81d865dcc only, not a full review. Fresh English build of the current tree (session scratchpad), served locally; the figures captured with their labels at 360 and 1280 px and compared with the approved drafts in `uudet-versiot/`. No KaTeX error, horizontal overflow or missing picture file.
+- Figure `ionisation` matches the draft: no electron arrow heads for a proton, the two edge electrons sit inside the box, labels unchanged and readable.
 
-## Scores (not re-judged)
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

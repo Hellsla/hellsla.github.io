@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8a40c16d69a40b5e
+CONTENT-HASH: 591f9a65f25c12c9
 
 ## Blocking
 None.
 
 ## Polish
-- unit.md, *Common misconception*: the paragraph calls "more power than the Sun's core" wrong but then gives only power per cubic metre, where ITER is about 2000 times higher. One clause with the total power (500 MW against $3.8 \cdot 10^{26}$ W) would close the argument. Not changed by this delta.
-- Outside the delta: `check-explain` still concludes "little energy per cubic metre" from a pressure four times that of air (audit B15, open).
+1. `lessons/units/fy14-plasma/figures.py` (`ionisation`, right box): the electron at (577, 158) is now 19 units from its proton, the same distance as the bound electrons in the gas box (19). Its arrow shows that it moves away, so the picture is not wrong, but a clearer one moves the third proton left, for example from x = 560 to x = 545, and keeps the electron at x = 577.
 
 ## Checked
-- Delta since f811d9ee: feedback of `pred-aurora` and `check-3`, one sentence in unit.md.
-- Reflected sunlight keeps the Sun's continuous spectrum (its absorption lines are a fair omission), whereas the aurora has emission lines (557.7 nm and red, oxygen). The wrong "day side" reason is gone; this agrees with unit.md, the other feedback and teacher.md.
-- `check-3`: "they do not make it happen" is right, and the unsupported claim about observing sites is gone. The correct option is unchanged and still the only one.
-- "It shines so brightly because it is enormous": right with about 280 W per cubic metre. ITER: 500 MW / 830 m^3 = 0.60 MW per cubic metre.
-- Merge delta (3f43e997) against the version passed above (f0c5453b8e943236): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.
+Delta review of the changed figures only (commit 81d865dcc against b3e991052) and the aria-label and text beside them; the rest of the unit was not judged again. The picture was looked at as a file, not on the built page, so the placement of the labels on it was not checked.
+
+Figure `ionisation` (inline SVG rendered and looked at; coordinates read). Six protons and six electrons, so the box is neutral as the label says. All six electron arrows lie inside the box and none points at a proton; the closest (from (540, 195)) passes beside its proton. The arrows point in six different directions, which fits "move separately in all directions". The protons have no arrows: a fair simplification, since they are much slower. The gas and ionisation boxes did not change. The aria-label and the text beside the figure still match.

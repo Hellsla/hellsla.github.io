@@ -4,7 +4,7 @@
 
 <!-- The Isotope Builder in inquiry.json reads data-src="units/fy14/data/nuclides.json" (named here so that build.py embeds it and the content hash covers it). -->
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a dark background. On the left, a large, faint blue cloud stands for the electrons of an atom; at its centre is a tiny bright dot, the nucleus. Two thin lines lead from the dot to a large magnifying circle on the right. Inside the circle the nucleus is shown enlarged: a tight cluster of red protons, each marked with a plus sign, and grey neutrons, all touching each other." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a dark background. On the left, a large, faint blue cloud stands for the electrons of an atom; at its centre is a tiny bright dot, the nucleus. Two thin lines lead from the dot to a large magnifying circle on the right. Inside the circle the nucleus is shown enlarged: a tight cluster of red protons and grey neutrons, all touching each other." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy14/fy14-nucleus-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -59,7 +59,7 @@ Isotopes have practically the same chemistry but different masses. Some are **st
   <line x1="400" y1="30" x2="400" y2="280" stroke="#e3dccb" stroke-width="2" stroke-linecap="butt"/>
 </svg>
 
-About one hydrogen atom in $6400$ on Earth is deuterium, so every litre of water contains some. Tritium is radioactive, with a **half-life** of $12.3$ years, so there is almost none in nature.
+About one hydrogen atom in $6400$ on Earth is deuterium, so every litre of water contains some. Tritium is radioactive, with a **half-life** of $12.3$ years: in that time half of the nuclei decay. So there is almost none in nature.
 
 ```pysahdy
 Why is there almost no tritium in nature?

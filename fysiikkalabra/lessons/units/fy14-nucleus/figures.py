@@ -40,8 +40,8 @@ def hero():
     shows the nucleus packed with protons and neutrons. No words, and nothing that says why they stay together."""
     f = H.hero("fy14nu-hero", "Illustration: a dark background. On the left, a large, faint blue cloud stands for the electrons "
                "of an atom; at its centre is a tiny bright dot, the nucleus. Two thin lines lead from the dot to a large "
-               "magnifying circle on the right. Inside the circle the nucleus is shown enlarged: a tight cluster of red protons, "
-               "each marked with a plus sign, and grey neutrons, all touching each other.")
+               "magnifying circle on the right. Inside the circle the nucleus is shown enlarged: a tight cluster of red protons "
+               "and grey neutrons, all touching each other.")
     f.defs_add('<radialGradient id="fy14nu-h-bg" cx="30%" cy="50%" r="80%"><stop offset="0" stop-color="#2d3a46"/><stop offset="1" stop-color="#141b22"/></radialGradient>')
     f.defs_add(f'<radialGradient id="fy14nu-h-cloud" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="{COLD_LIGHT}" stop-opacity="0.55"/>'
                f'<stop offset="0.6" stop-color="{COLD}" stop-opacity="0.28"/><stop offset="1" stop-color="{COLD}" stop-opacity="0"/></radialGradient>')

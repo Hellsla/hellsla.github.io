@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c24920f9dffd4e1c
+CONTENT-HASH: 1b5f9e90c1f458b9
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: c24920f9dffd4e1c
 - none
 
 ## Checked
-- Delta (work queue 5d): captures current for the hash; contact-1 of the unit; own renders of the changed boxes from the built preview at 390 and 1280 px.
-- Three changed feedbacks (390; first two also 1280): breaks fall before ":" and "="; no KaTeX error or overflow.
+- Delta review of `git diff origin/main HEAD` for this unit, not a full review. Fresh preview built from the current tree (English only, into the session scratchpad), served locally; changed places shown with details and feedback opened, at 390 and 1280 px. No KaTeX error, raw LaTeX, horizontal overflow or clipping. 
+- Viewed: intensity how-to, the vocabulary feedback for a wrong 'intensity' answer, the slope calculation (6.596), the model answer on red light and zinc, and the numeric unit label (correct dot spacing).
 
-## Scores (not re-judged)
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4
