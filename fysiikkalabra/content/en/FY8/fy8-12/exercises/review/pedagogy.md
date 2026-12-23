@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 103b36fcd28e9112
+CONTENT-HASH: 50961eac67454da8
 
 ## Blocking
 None.
@@ -8,7 +8,9 @@ None.
 None.
 
 ## Checked
-- The background count is $N_\text{b}$ (background) in the task text, matching solutions.md; no $N_\text{t}$ remains in the set.
-- Mistake feedback now says "pulses" and "counter", the words the tasks use, instead of "counts" and "meter"; each still names its error without giving the value.
-- L2-08: "issued a notice about" is what the authority did, and "what must be determined from the measured pulse rate" asks an answerable question; the four parts are unchanged.
-- Teacher-approved solutions.md and figure text not re-judged.
+- Delta: tolerances of L3-04 (12.0 mm) and L3-05 (3.0 kBq) tightened to 0.02 (relative).
+- L3-04: the five half-value thicknesses from the table (12.32, 11.87, 11.89, 11.93, 11.93 mm) average 12.0 mm; ±0.24 mm is enough for a correct calculation and still rejects other table materials.
+- L3-05: unrounded work gives 3.00 kBq, and rounding the transmission to 0.36 or 0.37 stays inside ±0.06 kBq.
+- L3-05 without the background subtraction gives about 3.08 kBq, which is now not accepted; this tests the intended step.
+- The added strings in figures.json are teacher-approved figure translations, not re-judged.
+- Hash identical at start and end.

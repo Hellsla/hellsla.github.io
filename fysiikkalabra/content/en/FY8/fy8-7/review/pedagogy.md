@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 303fd35cbfd190a5
+CONTENT-HASH: 0f1f11f0956db0a5
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/en/FY8/fy8-7/inquiry.json:320 — the four prediction-1 graphs label the beam power P_L, while the simulation, the experiment tables and the conclusion call it P_out — use one symbol (source-wide).
 
 ## Checked
-- Transfer task: the question now asks for the thermal power carried to the cooling of a fibre at constant temperature, a clearer and physically exact quantity than "heat produced per second".
-- Hints, both mistake feedbacks and the model solution use the same quantity; the 87.9 W and 1096 W mistakes still repair the right errors.
-- The prompt does not disclose the method; the solution explains why the difference goes to the cooling. Teacher-approved figure text not re-judged. No new captures.
+- Full packet read (lesson, inquiry, exit ticket, sim spec): threshold and two-level predictions, experiments, conclusion, quantum-dot data, theory and staged example follow the slot's goals.
+- Simulation operated at 390 px: no beam at 1.0 W; 12.5, 35, 80 mW at 1.5, 2, 3 W; two levels 33.3, 40.0, 45.5 %; no mirrors gives inversion without a beam. All agree with the feedback, so both predictions can be refuted.
+- Sim bars, P_out graph, readouts and controls understandable at 390 px.
+- Figures captured at 390 px: three processes, inversion, cavity, quantum dots, rate graph, tunnelling and option graphs legible.
+- No page errors or horizontal overflow at 390 and 1280 px.
+- Exercises not judged. Hash unchanged.

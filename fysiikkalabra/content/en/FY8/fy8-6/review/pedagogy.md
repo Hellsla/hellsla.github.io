@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8607a19c4ea3f167
+CONTENT-HASH: 5cb5d6eb96831c03
 
 ## Blocking
 
 ## Polish
+- content/en/FY8/fy8-6/lesson.md:117 (figure vyot) — the energy axis line crosses the first letter of the label "conduction band" (seen at 390 px) — move the axis left or the label right.
 
 ## Checked
-- Read: the en delta packet, lesson.md (whole), inquiry.json, exit-ticket.json. No page captures (packet lists none); figures read only as source.
-- Worked example: 1.602·10^-19 C · 1.22 V : 3.00·10^14 Hz = 6.5148·10^-34 J s; Answer 6.51·10^-34 J s now follows from the Substitution row.
-- Deviation (6.5148 − 6.626) : 6.626 = −1.7 %, consistent in Reasonableness, and reproducible from the unrounded value.
-- The stages and the three-figure justification read clearly in English.
-- No 6.52 or 6.515 left in the lesson, inquiry or exit ticket.
+- Full packet read (lesson, inquiry, exit ticket, sim spec): two predictions before the two experiments, then the student fits the six-LED data; theory and staged example follow.
+- The slope-to-h path is followable: data step, transfer task and graph reading use different data or a new situation.
+- Option feedback names each misconception; numeric solutions are stepwise.
+- Built preview captured at 390 px: band scheme, spectra, I–U curves, fitted line, four option graphs and the check graph are labelled in English and legible.
+- The four option graphs are clearly different from each other.
+- No horizontal overflow or page errors at 390 and 1280 px.
+- Simulation not re-operated (change is in figures).
+- Exercises: separate report. Hash unchanged.
