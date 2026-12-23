@@ -74,7 +74,8 @@ def static(p):
     nums = ok.computed(folder, deck.get("calc"))
     for key in ("ex-v", "ex-T", "sim-v-r1", "sim-v-r2"):
         if key in nums: check(f"{folder.name}: {key} is computed", nums[key] > 0)
-    exs = json.loads((folder / "exercises/exercises.json").read_text())
+    ex_file = folder / "exercises/exercises.json"                # a FY9 unit has no exercises of its own
+    exs = json.loads(ex_file.read_text()) if ex_file.is_file() else {}
     source = p.read_text()
     given = [e for v in exs.values() if isinstance(v, list) for e in v]
     check(f"{folder.name}: no exercise is used on a slide (its solution would be shown in class)", not [e["id"] for e in given if e["id"] in source])
