@@ -282,7 +282,7 @@
      "math": "E = Pt = {n:PkW:4}\\,\\text{kW} \\cdot 24\\,\\text{h} \\approx {n:E:2}\\,\\text{kWh}"
     },
     {
-     "answer": "$P \\approx {n:PkW:2}\\,\\text{kW}$ ja $E \\approx {n:E:2}\\,\\text{kWh}$"
+     "answer": "$P \\approx {n:PkW:2}\\,\\text{kW}$ and $E \\approx {n:E:2}\\,\\text{kWh}$"
     }
    ],
    "right": [
