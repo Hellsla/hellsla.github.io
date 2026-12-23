@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 463f00136054da57
+CONTENT-HASH: 794429b20955f5b7
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY6/fy6-4/exercises/solutions.md L2-05, L2-06, L2-07, L3-04, L3-05 — "**Reading the graph:** No graph; the values are read from ..." — drop the line.
+None.
 
 ## Checked
-- Full set read from the packet: levels rise from single rules to data, fault-finding and design tasks; distractor feedback names the misconception.
-- L1-03 estimate now 0.9 A and 1.6 A, consistent with 1.50 A.
-- Figure tasks give topology and values without currents; page captures not opened.
+- Delta section of the packet read (previous report, diff, figure list); exercise brief not re-read.
+- exact on the ratio task: its answer is a whole number.
+- L3 E12 task now says the box takes the deviation without a sign, so the answer 1,32 % cannot be lost to a minus sign; solution path unchanged.
+- No captures opened.

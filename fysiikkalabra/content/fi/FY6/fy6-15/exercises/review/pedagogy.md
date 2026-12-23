@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b2aba1db5a8d4b7f
+CONTENT-HASH: 9240f101ac27c16a
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- fy6-15/exercises/solutions.md L3-02 - 'Raja on suuntaa antava' follows two limits, so it is unclear which is meant - 'Rajat ovat suuntaa antavia, ja joillakin ihmisillä ne ovat pienempiä.'
 
 ## Checked
-- Delta: L3-02 with 30 kΩ gives 7,3 mA; answer, solution and reasonableness check agree (below 10 mA, above 0,5 mA).
-- The mistake value 153,3 mA (body alone) still fits; 'kengät eivät ole suoja' remains the conclusion.
+- Delta section of the packet read (previous report, diff, figure list); the whole packet for this language.
+- The added caveat in L3-02 keeps the conclusion that shoes are not protection and does not alter the answer.
+- No captures opened.

@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: d3ef548ffd568159
+CONTENT-HASH: e4870d9399e9f68c
 
 ## Blocking
 - None.
 
 ## Polish
-- [Minor] tasks.json k7 marking e) — "battery bank" twice, while this task says "battery pack" — "battery pack".
-- [Minor] tasks.json k7 — "about 390 A (more precisely 470 A)" reads as a contradiction — "(about 470 A when the voltage drop is taken into account)"; likewise 610 W / 870 W.
-- [Minor] k7 d) principle — "are not in the short-circuit circuit" — "are not part of the short circuit".
-- [Minor] k6 balance figure — the label "balance" starts on the balance outline — move it about 8 units right.
-- [Minor] "about 1.6-fold" breaks as "1.6 / -fold" at 390 px — "about 1.6 times".
+- [Minor] tasks.json fy6-k7 e criteria — "battery bank" (twice); the task says "battery pack" — use "battery pack".
+- [Minor] solutions.md fy6-k7 d — "the short-circuit circuit" — "the short-circuit path".
+- [Minor] solutions.md fy6-k5 d (390 px) — breaks as "1.6 / -fold" — "makes the burning time about $1.6$ times as long".
+- [Minor] solutions.md fy6-k3 Also accepted (390 px) — stacked inline fractions collide — "$2.945\,\text{V} : 231\,\Omega$" and "$3.015\,\text{V} : 209\,\Omega$".
+- [Minor] koe fy6-k6 figure — "balance" touches the balance outline — move the label a few px right.
 
 ## Checked
-- Own captures of preview/en/FY6-koe.html: the whole page at 390 px with all details open (13 tiles) and all 7 figures at 2x; part of the page at 1280 px; no overflow or KaTeX errors at 360 and 390 px; label sizes measured.
+- Full review. Read line by line: koe tasks.json strings, solutions.md, figure texts (en).
+- Own captures of preview/en/FY6-koe.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 18), and at 1280 px as a scaled-down overview (layout only).
+- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 4) · accessibility 4

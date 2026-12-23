@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b2aba1db5a8d4b7f
+CONTENT-HASH: 9240f101ac27c16a
 
 ## Blocking
+None.
 
 ## Polish
-- L3-05: 6.167 kohm with 2 % tolerance also accepts 6.2 kohm, which is over the limit; the solution explains the rounding (as in the previous report).
+- solutions.md, L3-02 (Järkevyys): "Raja on suuntaa antava" comes right after the threshold of perception, so it is not clear which limit is meant: "Irrottamiskynnys on suuntaa antava, ja joillakin ihmisillä se on pienempi."
 
 ## Checked
-- Delta, L3-02: 230 V : 31.5 kohm = 7.3016 mA, text answer 7.3 mA; exercises.json, solution and answers.py agree. No trace of the old 100 kohm.
-- The new value is below the let-go threshold 10 mA and above the perception threshold 0.5 mA, as the solution says. Without shoes 153 mA, which is the listed wrong value.
-- The warning that shoes are not protection is kept.
+- Delta review: read only the diff and the whole solution of L3-02.
+- 230 V : 31.5 kohm = 7.30 mA; without shoes 153 mA: agree.
+- New sentence: thresholds vary between people and can be lower than 10 mA. True, and it matters because 7.3 mA is close to the limit. The warning that shoes are not protection is kept.
+- Content hash the same at the start and at the end.

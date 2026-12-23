@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a6ea328902cc1af2
+CONTENT-HASH: 6ea1543f28f0644e
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- tasks.json:1186 (k7 d) — the rubric accepts about 6 kA, but the tolerance 0,05 ends at 6,08 kA — tolerance 0,07
+- Minor, k7 d: "suuri energia, jonka oikosulku vapauttaa hetkessä": at about 330 kW, 10 kWh takes about 2 min. Better: "jota oikosulku vapauttaa hyvin suurella teholla".
+- Minor, k7 d Järkevyys: "Arvio on yläraja" holds for the nominal 51.2 V; at full charge (58 V) the current would be larger. Add "nimellisjännitteellä laskettuna".
+- Minor, k3 d Hyväksytään myös: "virran vaihtelulla ja tehon kulutuksella", but the criterion accepts either: "tai".
+- Minor, k5 a: the criteria calculation and units_precision have the same detail.
 
 ## Checked
-- Every number recomputed with my own formulas; all agree.
-- k2 d: interpolated current 188,6 mA and 2,61 V; the graph's 190 mA, 3,4 V + 2,6 V = 6,0 V; tolerances cover 0,18–0,20 A.
-- k1: exactly one right option in each item; b now names the internal resistance, so the lamp does go out.
-- k7 d: 51,2 V : 8,0 mΩ = 6,4 kA, about 50 times the fuse; arc, molten metal and fire are named, and being under 120 V is not called safe.
-- k7 e: 391 A is over the 125 A fuse, as the task now asks to compare; the exact 470 A is accepted.
-- k6: 25 nC, 12 % shortfall at 3,0 cm; the redistribution of charge is the right cause.
-- Figures seen rendered; rubric points fit the parts.
-- Content hash the same at the start and at the end.
+- FULL review of this language: read every task, rubric and solution and the figure labels (figures.json). The wording carries the same physics as the Finnish text; numbers, points, correct options and criterion keys were also compared by script.
+- answers.py and figures.py are the same files as for Finnish and were read there.
+- Not seen: this language's figures as rendered (no captures); only the Finnish captures were looked at, all correct.
+- Recomputed from the task data with my own script; every value agrees. k2: 18.0 ohm, 8.9 and 20 ohm, 0.19 A, 2.6 V. k3: 200 ohm, 13.6 mA, 13.55 +/- 0.84 mA, 136 and 73.5 mW, 40 and 80 %, 11.8-17.6 and 13.2-14.1 mA. k4: 1.375e6 V/m, 2.20e-13 N, 40.2 km/s, 1.10e19 1/s, 0.207 kg, 1936 W. k5: 2.115 C, 4.76 J, 3.82 J, 255 s, 3.33 and 7.5 mA, 411 and 542 s. k6: 2.24 mN, slope 5.62e-6, 25.0 nC, deviation 12 % (plausible for conducting spheres). k7: 10.24 kWh, 7.58 kWh, 97.7 A, 114 W, 6400 A, 391 A, 610 W, 76 W; exact 467 A, 874 W, 109 W.
+- k1 a-j: exactly one correct option each; the justifications are right. Rubrics: k2-k5 15 p, k6-k7 20 p.
+- practice.py check: OK. Content hash the same at the start and at the end.

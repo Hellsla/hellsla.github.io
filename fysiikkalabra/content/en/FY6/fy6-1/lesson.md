@@ -39,7 +39,7 @@ All matter consists of atoms that contain positively charged protons and negativ
 A substance in which charges are able to move is a **conductor**. In metals some of the electrons are not bound to a single atom but move freely between the metal ions. These are called free electrons. This is why copper, aluminium and other metals conduct electricity well. A substance in which charges are not able to move is an **insulator**: plastic, rubber, glass and dry wood. An electric wire has a copper conductor surrounded by a plastic insulating sheath. The insulator prevents the current from flowing where it should not flow.
 
 ```pysahdy
-An electrician wears rubber gloves. Why does rubber protect against an electric current?
+An electrician wears intact insulating gloves made for live working. Why does their rubber protect against an electric current?
 ---
 Rubber is an insulator: its charges are not able to move, so a current cannot pass through the glove.
 ```

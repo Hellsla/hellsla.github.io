@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 456987fa809ed599
+CONTENT-HASH: 4a8aafda5034fd42
 
 ## Blocking
 - None.
 
 ## Polish
-- [Minor] tasks.json — "creep of the reading" is unidiomatic — "drift of the reading".
-- [Minor] internal-resistance symbol — R_int here and R_s elsewhere in the course — use one, or keep with its definition.
-- [Minor] s1 model-answer graph and s2 circuit — smallest labels about 10-11 px at 360 px — enlarge slightly.
+- [Minor] sovella — internal resistance is $R_\text{int}$ here, but $R_\text{s}$ in chapters fy6-8, fy6-9 and the example exam — use one symbol, or say they are the same.
+- [Minor] solutions.md fy6-s1 d — the "The size of the creep" paragraph is about 160 words — break it after the definition of creep and drift velocity.
+- [Minor] solutions.md fy6-s1 b Answer (390 px) — first value boxed, then "And $R_\text{int} \approx 1.2\,\Omega$" — begin with words, e.g. "The source voltage is …".
+- [Minor] tasks.json fy6-s4 b — full stop missing before "Or: share" — add it.
+- [Minor] sovella — "rated voltage of the battery" — "nominal voltage of the battery".
 
 ## Checked
-- Re-review of the change only: the re-wrapped fy6-s4 b rubric detail and the fy6-s2 d solutions formula; the rest of the page rests on the previous full review.
-- Opened: own 390 px captures of both formulas from preview/en/FY6-sovella.html with all details open (the packet has no English captures).
-- Both formulas fit at 390 and 360 px: nothing past the clipping edge, no page overflow, no KaTeX error. Rows align at '=', continuation rows read as one sum, units complete.
+- Full review. Read line by line: sovella tasks.json strings, solutions.md, figure texts (en).
+- Own captures of preview/en/FY6-sovella.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 11), and at 1280 px as a scaled-down overview (layout only).
+- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 4) · accessibility 4

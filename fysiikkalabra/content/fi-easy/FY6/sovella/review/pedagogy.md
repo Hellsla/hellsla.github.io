@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7c556f542d3f3549
+CONTENT-HASH: 49afe4218c1d6d44
 
 ## Blocking
 None.
 
 ## Polish
-None for this change.
+- s1-b asks what the values say about the battery, but no criterion covers it.
+- "idealisoitu", "suuruusluokka" and "parametri" are not explained at first use.
+- s1 stem: the ryömiminen / ajautumisnopeus aside adds load without being needed.
+- s2-d solution repeats the fuse point.
 
 ## Checked
-- This review covered only the change since the last PASS (git diff 1f413c550f..HEAD of solutions.md and tasks.json): only two re-wrapped formulas: fy6-s2 d in solutions.md and the last formula of the fy6-s4 b rubric detail in tasks.json. The rest of the page was not re-reviewed.
-- Values, units and the order of the solution steps are unchanged; the continuation line starts with "+" (s2 d) or "=" (s4 b), so the wrapped formula stays readable.
-- Not built or captured; the phone-width fit is for the visual review.
+Read in selkeä suomi every task, rubric, solution, instruction and figures.json. Header framework as in the Finnish packet; answers.py and figures.py code identical to the Finnish one. No captures (none in this folder). Same physics and demand as the Finnish set, shorter sentences, key difficult words explained, clear instructions; independent application is kept.

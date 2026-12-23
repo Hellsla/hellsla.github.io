@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 79276cf59391c33c
+CONTENT-HASH: 0a7eccd46fa1fb7f
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-- none
+- None.
 
 ## Checked
-Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L2-08, L2-09, L3-02, L1-09), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
+- Delta review of the diff.
+- Own 390 px captures from preview/fi-easy (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the whole changed "Järkevyys" block of the solution; wraps cleanly.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

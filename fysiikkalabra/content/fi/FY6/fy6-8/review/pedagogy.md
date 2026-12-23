@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5f1fcba6ec89ed99
+CONTENT-HASH: 099cfae485e31029
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
-- Predictions before the model measurements; koe-1 and koe-2 can refute them; the quoted model values are consistent.
-- Seven-stage example; transfer, graph-reading check (figure needed) and exit ticket fit the goals.
-- Delta since the last passing report: option graphs line-down and cliff stay distinct.
-- Seen as renders (390 px): the four option graphs. Other figures judged from their descriptions only.
-- Not opened: the packet's page captures, the simulation.
+- Delta packet read: previous report and diff; koe-1 to koe-3 and predictions compared in the Finnish inquiry.json.
+- Three decimals in the tables for I and U match the values quoted in hints, feedback and the model answer; the slope calculation stays followable.
+- No captures or simulation opened.

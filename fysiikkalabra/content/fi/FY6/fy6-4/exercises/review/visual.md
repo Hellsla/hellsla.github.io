@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c49bc92dd233de63
+CONTENT-HASH: 729b950d9289c39e
 
 ## Blocking
--
+- None.
 
 ## Polish
-- [Minor] fy6-4-L1-07 — 'Ihanteelliseen paristoon', 'Ihanteellisen pariston' while fy6-8 teaches 'ideaalinen jännitelähde' — use one word across the module.
+- None.
 
 ## Checked
-- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-4.html: L1-03, L1-07, L3-01 (changed figure task-mixed). Contact sheets not reopened.
+- Delta review of the diff.
+- Own 390 px captures from preview (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed answer-box sentence of the task card.
+- The added "exact" flag changes no visible text; wrong-number feedback not triggered.
 
 ## Scores
-illustrations · typography · Finnish · accessibility: 4 · 5 · 4 · 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7c556f542d3f3549
+CONTENT-HASH: 49afe4218c1d6d44
 
 ## Blocking
 - None.
 
 ## Polish
-- [Minor] task 1 b model answer: after the boxed value the text starts "Ja $R_\text{s} \approx 1{,}2\,\Omega$." — "Lähdejännite on $E \approx 4{,}6\,\text{V}$ ja sisäinen resistanssi $R_\text{s} \approx 1{,}2\,\Omega$."
-- [Minor] task 3 text: "jonka ilma kestää ilman kipinää" — "jonka ilma kestää niin, ettei synny kipinää".
-- [Minor] task 1 b graph at 390 px: small tick and value labels — enlarge when the figure is next edited.
+- [Minor] solutions.md fy6-s4 d — "kondensaattorin varattu energia" — "kondensaattoriin varastoitunut energia".
+- [Minor] solutions.md fy6-s1 b Vastaus (390 px) — first value boxed, then "Ja $R_\text{s} \approx 1{,}2\,\Omega$" — begin with words, e.g. "Lähdejännite on …".
+- [Minor] tasks.json fy6-s4 b — full stop missing before "Tai: osuus" — add it.
+- [Minor] sovella task 3 — "jonka ilma kestää ilman kipinää" — "jonka ilma kestää niin, ettei synny kipinää".
 
 ## Checked
-- Re-review of the change only: the re-wrapped fy6-s4 b rubric detail and the fy6-s2 d solutions formula; the rest of the page rests on the previous full review.
-- Opened: own 390 px captures of both formulas from preview/fi-easy/FY6-sovella.html with all details open (the packet has no Selkeä suomi captures).
-- Both formulas fit at 390 and 360 px: nothing past the clipping edge, no page overflow, no KaTeX error. Rows align at '=', continuation rows read as one sum, units complete.
+- Full review. Read line by line: sovella tasks.json strings, solutions.md, figure texts (fi-easy).
+- Own captures of preview/fi-easy/FY6-sovella.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 11), and at 1280 px as a scaled-down overview (layout only).
+- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

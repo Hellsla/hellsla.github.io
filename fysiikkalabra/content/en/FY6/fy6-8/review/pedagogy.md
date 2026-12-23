@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 01d27bc508826e70
+CONTENT-HASH: 4b94ad3070631f0e
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Predictions, experiments and graph work form one investigation; feedback names the misconception.
-- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).
+- Delta packet read: previous report and diff; koe-1 to koe-3 and predictions compared in the Finnish inquiry.json.
+- Three decimals in the tables for I and U match the values quoted in hints, feedback and the model answer; the slope calculation stays followable.
+- No captures or simulation opened.

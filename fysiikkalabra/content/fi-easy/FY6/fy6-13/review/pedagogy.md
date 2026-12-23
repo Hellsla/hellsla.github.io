@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bcdf37ba13248495
+CONTENT-HASH: 511566562e50fa23
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md, worked example: "Energiassa on kolme ja tehossa kaksi merkitsevää numeroa." gives no reason for the difference; add "Tehossa on kaksi, koska aika $1{,}0\,\text{ms}$ on annettu kahdella numerolla."
+None.
 
 ## Checked
-- Packet text read: lesson, inquiry sequence (predictions before evidence, controlled experiments, option feedback, transfer), checks, exit ticket.
-- Changed figure descriptions judged from the diff: shapes only, no values disclosed.
+- Delta packet read: previous report and diff.
+- The added sentence (a professional discharges the capacitor and verifies by measuring) sits in the paragraph it qualifies and teaches safe conduct; no activity or answer changes.
+- No captures or simulation opened.

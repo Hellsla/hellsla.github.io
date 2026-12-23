@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fd834d4053494578
+CONTENT-HASH: fa92a6644da72bf0
 
 ## Blocking
 None.
 
 ## Polish
-- L3-05: the answer 6.167 kΩ with 2 % tolerance also accepts 6.2 kΩ (open since the previous report; the solution explains the rounding).
+- solutions.md, L3-02 (Reasonableness): "The limit is only indicative" comes right after the threshold of perception, so it is not clear which limit is meant: "The let-go threshold is only indicative, and for some people it is lower."
 
 ## Checked
-- Delta: L3-02 with 30 kΩ for the shoes and the floor.
-- Recomputed: 230 V : 31.5 kΩ = 7.302 mA, the same in exercises.json, answers.py and the solution. Without the resistance of the body 7.67 mA, outside the 2 % tolerance.
-- The solution still holds: below the let-go threshold 10 mA, above the threshold of perception 0.5 mA, 150 mA without shoes.
-- The warning that shoes are not protection stays, and it now has more weight because the margin is small.
-- Hash the same at the start and at the end.
+- Delta review: read only the diff and the whole solution of L3-02.
+- 230 V : 31.5 kohm = 7.30 mA; without shoes 153 mA: agree.
+- New sentence: thresholds vary between people and can be lower than 10 mA. True, and it matters because 7.3 mA is close to the limit. The warning that shoes are not protection is kept.
+- Content hash the same at the start and at the end.

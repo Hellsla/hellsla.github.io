@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c8cd574216e8a441
+CONTENT-HASH: 69bb735f4d768b35
 
 ## Blocking
 None.
 
 ## Polish
-None for this change.
+- s1-b asks what E and R_s say about the battery, but no rubric criterion covers that interpretation.
+- s2-d solution says twice that a small overload need not blow the fuse soon; the fuse paragraph also repeats.
+- s1 stem: the aside separating ryömiminen from ajautumisnopeus is not needed in the task (solution d covers it).
+- s4-c: "kaksi merkitsevää numeroa kuten keston 1,0 ms tarkkuus" is clumsy.
+- s1-b on a phone boxes only E as the answer; R_s stays outside.
 
 ## Checked
-- This review covered only the change since the last PASS (git diff 1f413c550f..HEAD of solutions.md and tasks.json): only two re-wrapped formulas: fy6-s2 d in solutions.md and the last formula of the fy6-s4 b rubric detail in tasks.json. The rest of the page was not re-reviewed.
-- Values, units and the order of the solution steps are unchanged; the continuation line starts with "+" (s2 d) or "=" (s4 b), so the wrapped formula stays readable.
-- Not built or captured; the phone-width fit is for the visual review.
+Read the whole Finnish packet: every task, rubric, solution, instruction, answers.py and figures.py; also docs/coverage/FY6.md. Captures: shots contact-1 and contact-3 only. Tasks need independent application in authentic situations with rising demand; no heading or prompt names the model; rubrics fair; solutions teach; mistakes real; workload and variety fit. The one coverage note (thin graph drawing) is met by s1-a.

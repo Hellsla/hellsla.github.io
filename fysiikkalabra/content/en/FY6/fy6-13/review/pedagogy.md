@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6b6bacd4fcbdd4ec
+CONTENT-HASH: 216c4dca7a768154
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Option-graph descriptions no longer claim axis numbers and still distinguish the four shapes without naming the answer.
-- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).
+- Delta packet read: previous report and diff.
+- The added sentence (a professional discharges the capacitor and verifies by measuring) sits in the paragraph it qualifies and teaches safe conduct; no activity or answer changes.
+- No captures or simulation opened.

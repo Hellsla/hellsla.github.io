@@ -355,6 +355,7 @@
       "answer": 4,
       "unit": "kertaa",
       "tolerance": 0.02,
+      "exact": true,
       "mistakes": [
         {"value": 0.25, "feedback": "Suhde on väärin päin. Kummassa kytkennässä virta on suurempi?"}
       ]
@@ -411,7 +412,7 @@
         "reasoning",
         "model"
       ],
-      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa, jolla kokonaisresistanssi on mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuin, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeama prosentteina.",
+      "text": "Laitteen korjauksessa tarvitaan täsmälleen $470\\,\\Omega$:n resistanssi, mutta sopivaa vastusta ei ole. Varastossa on E12-sarjan vastuksia, yksi kutakin: $100\\,\\Omega$, $390\\,\\Omega$, $560\\,\\Omega$, $1{,}2\\,\\text{k}\\Omega$, $1{,}5\\,\\text{k}\\Omega$, $2{,}7\\,\\text{k}\\Omega$ ja $5{,}6\\,\\text{k}\\Omega$ (esimerkkiaineisto). Kahdesta eri vastuksesta kootaan joko sarjaan- tai rinnankytkentä.\n\na) Valitse kaksi vastusta ja kytkentätapa, jolla kokonaisresistanssi on mahdollisimman lähellä arvoa $470\\,\\Omega$. Perustele laskuin, miksi muut kytkennät ovat huonompia.\n\nb) Laske valitun kytkennän kokonaisresistanssi ja sen poikkeama arvosta $470\\,\\Omega$ prosentteina arvosta $470\\,\\Omega$.\n\nVastauslaatikkoon tulee b-kohdan poikkeaman itseisarvo prosentteina.",
       "answer": 1.32,
       "unit": "%",
       "tolerance": 0.05

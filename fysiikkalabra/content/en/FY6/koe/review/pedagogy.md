@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d3ef548ffd568159
+CONTENT-HASH: e4870d9399e9f68c
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- k7-e criteria say "battery bank" (three places) where the task says "battery pack".
+- k1-j "The circuit cable of a home is protected by a 10 A fuse": "A branch circuit in a home is protected by a 10 A fuse".
+- Finnish-style subscripts I_k, P_k, R_k (k1-f, k7-d/e).
+- k5-a: two criteria score the same result.
+- Intro asks for a reasonableness check that no rubric row awards.
+- k2-d prompt partly gives the method the rubric scores.
+- k6-e: stray "part b)" parenthesis style.
 
 ## Checked
-- Judged the change since the last pass in its task context.
-- k1 b now states that internal resistance counts, resolving the clash with the intro.
-- k7 e asks for the fuse comparison that its rubric scores; k7 d no longer scores an unasked insulated-tools remark.
-- 6.4 kA (about 6 kA accepted) and the 190 mA label are consistent; exam parts have no auto-checked fields.
+Read in English every task, rubric, solution and instruction, and figures.json. The exam brief is byte-identical to the Finnish one, read there; answers.py code not read; no captures for this language. Terms otherwise consistent, levels and workload fit, solutions complete.
