@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 463f00136054da57
+CONTENT-HASH: 794429b20955f5b7
 
 ## Blocking
 None.
@@ -8,10 +8,7 @@ None.
 None.
 
 ## Checked
-- Full review: tasks, answers, hints, solutions and answers.py.
-- All 19 numeric answers recomputed with my own formulas (17 in one script, L2-09 500 mA and L3-01 50 mA by hand); all agree. L2-04 gives 1.32 kΩ against the stated 1.3 kΩ, inside the 3 % tolerance.
-- L3-05: all 42 series and parallel pairs were compared by the script; 560 Ω with 2.7 kΩ in parallel is the closest (463.8 Ω, 1.32 %).
-- L1-03: the reasonableness estimate 0.2 + 0.5 + 0.9 = 1.6 A is right and close to 1.50 A.
-- L2-07: mean of U : I is 24.13 Ω, so Rx = 40.4 Ω.
-- Task figures: task-parallel 9.0 V, 30 Ω, 45 Ω; task-mixed 12 V, 40 Ω, 60 Ω, 120 Ω; no answer is shown.
-- Hash the same at the start and at the end.
+- Delta review: read only the diff and the tasks and solutions of L3-02 and L3-05.
+- L3-02 exact: 2R : (R/2) = 4 whatever R and U are; 10 A : 2.5 A = 4. The solution says that the ratio is exact, so accepting only 4 is right; 0.25 keeps its feedback.
+- L3-05: a script compared all 42 pairs: 560 and 2700 ohm in parallel is closest, 463.8 ohm. The deviation is -1.32 %, so asking for it without the sign fits the answer 1.32 and the absolute value in the solution.
+- Content hash the same at the start and at the end.

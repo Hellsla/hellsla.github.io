@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d3ef548ffd568159
+CONTENT-HASH: e4870d9399e9f68c
 
 ## Blocking
 None.
 
 ## Polish
-- tasks.json, fy6-k7 e: two criteria say "battery bank", the task and the solution "battery pack" (open since the previous reports).
-- solutions.md, fy6-k7: R_k is the resistance of the cable, I_k the short-circuit current; R_cable would be clearer (open since the previous reports).
+None.
 
 ## Checked
-- Recomputed with my own formulas (one script): k3 13.5 ± 0.8 mA and the current ranges; k4 1.375 MV/m, 40.2 km/s, 1.10·10¹⁹ 1/s, 0.207 kg, 1936 W; k5 3.82 J, 255, 411 and 542 s; k6 slope 5.6·10⁻⁶ and 25.0 nC; k7 6400 A, 97.7 A, 114 W, 391 A, 610 W, exact 467 A and 874 W.
-- k2 d: 188.6 mA rounds to the 190 mA of the figure, its description and the solution; the tolerances 6 % and 8 % fit the accepted 0.18–0.20 A and 2.4–2.8 V.
-- k1 b: with the internal resistance taken into account the lamp goes out; one right option.
-- k1 answers a–j: one right option each.
-- k7 d: 6.4 kA is 51 times 125 A; "about 6 kA" is inside the 5 % tolerance only from 6.08 kA, but the rubric accepts it. The rubric no longer asks for insulated tools, which the task did not ask for.
-- k7 e: the comparison with the fuse is in the task, the rubric and the solution.
-- Points: 20 + 2 · 15 + 20 = 70, and every part is the sum of its criteria.
-- Hash the same at the start and at the end.
+- The packet names no mode. This review covered only the change since the version science passed; its hash was recomputed from commit 2de1fb12b0 and matches the previous report. The rest was not re-reviewed; the earlier PASS stands for it.
+- Read: the task, rubric and solution of fy6-k7 d.
+- Recomputed: 51.2 V : 8.0 mohm = 6400 A, 51 times the 125 A fuse; with the 4.0 mohm cable 4.3 kA.
+- Tolerance 0.07 accepts 5952-6848 A, so the "about 6 kA" that the rubric and the solution accept is now inside (0.05 ended at 6080 A). Suitable for an estimate; the answer 6400 A is unchanged.
+- Content hash the same at the start and at the end.

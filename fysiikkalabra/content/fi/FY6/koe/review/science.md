@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8fc1cb1bd25624f7
+CONTENT-HASH: 933216c0fc5b0ac4
 
 ## Blocking
+None.
 
 ## Polish
-- tasks.json fy6-k7 d: the rubric accepts "noin 6 kA", but tolerance 0.05 gives 6080 A as the lower limit. The exam page has no answer field, so nobody is marked wrong; 0.07 would match.
-- review/shots/FY6-koe-fig-4-390.png is an older capture (189 mA); the present figure and text say 190 mA.
+None.
 
 ## Checked
-- One script recomputed every number: all agree. Each part equals the sum of its criteria; 20 + 2 x 15 + 20 = 70 points.
-- k1: each item has exactly one correct option. b: with internal resistance stated, "lamp goes out, large current" is the only right one.
-- k2 d: the curves give 188.6 mA; at 190 mA 3.4 V + 2.6 V = 6.0 V. Text, figure source and description agree; tolerance 6 % matches the accepted 0.18-0.20 A.
-- k6: slope from r >= 5 cm gives 25.0 nC; the 3.0 cm point is 12 % below the line, a credible size for conducting spheres.
-- k7: 51.2 V : 8.0 mohm = 6.4 kA, about 50 times the fuse; the dangers (heat, arc, fire) are asked for. e: 391 A, 610 W, 76 W; exact 467 A, 874 W, 109 W; comparison with the 125 A fuse is asked and rewarded.
-- Scope: capacitor charging only by the shape of the graph.
+- The packet names no mode. This review covered only the change since the version science passed; its hash was recomputed from commit 2de1fb12b0 and matches the previous report. The rest was not re-reviewed; the earlier PASS stands for it.
+- Read: the task, rubric and solution of fy6-k7 d.
+- Recomputed: 51.2 V : 8.0 mohm = 6400 A, 51 times the 125 A fuse; with the 4.0 mohm cable 4.3 kA.
+- Tolerance 0.07 accepts 5952-6848 A, so the "about 6 kA" that the rubric and the solution accept is now inside (0.05 ended at 6080 A). Suitable for an estimate; the answer 6400 A is unchanged.
+- Content hash the same at the start and at the end.

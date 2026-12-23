@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 79276cf59391c33c
+CONTENT-HASH: 0a7eccd46fa1fb7f
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- solutions.md:218 — 7,3 mA is close to the limit, and the limit is lower for some people, so "alle irrottamiskynnyksen 10 mA" can sound safe — add "Raja on suuntaa antava, ja joillakin ihmisillä se on pienempi. Virta voi siis olla vaarallinen."
+- solutions.md, L3-02 (Järkevyys): "Raja on suuntaa antava" comes right after the threshold of perception, so it is not clear which limit is meant: "Irrottamiskynnys on suuntaa antava, ja joillakin ihmisillä se on pienempi."
 
 ## Checked
-- Delta only, L3-02: 230 V : 31,5 kΩ = 7,30 mA; text, answer, solution and answers.py agree; no old value left.
-- The wrong value 153,3 mA (no shoes) still fits and is outside the 2 % tolerance.
-- 7,3 mA is over the perception limit 0,5 mA and under the lesson's approximate 10 mA; the solution still says the shoes are not protection.
-- The other cases (wet floor, damaged shoe, another earthed part) are right.
+- Delta review: read only the diff and the whole solution of L3-02.
+- 230 V : 31.5 kohm = 7.30 mA; without shoes 153 mA: agree.
+- New sentence: thresholds vary between people and can be lower than 10 mA. True, and it matters because 7.3 mA is close to the limit. The warning that shoes are not protection is kept.
 - Content hash the same at the start and at the end.

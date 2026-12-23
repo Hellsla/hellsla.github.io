@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d3ef548ffd568159
+CONTENT-HASH: e4870d9399e9f68c
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-- Judged the change since the last pass in its task context.
-- k1 b now states that internal resistance counts, resolving the clash with the intro.
-- k7 e asks for the fuse comparison that its rubric scores; k7 d no longer scores an unasked insulated-tools remark.
-- 6.4 kA (about 6 kA accepted) and the 190 mA label are consistent; exam parts have no auto-checked fields.
+- Partial re-read: git diff since the last PASS report shows one changed value in tasks.json; read in that context, not the whole packet again.
+- fy6-k7 d: tolerance 0,07 now accepts about 6 kA, which the rubric detail and the model answer already call acceptable (6,4 kA).
+- Other tasks stand as passed; no captures opened.

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b2aba1db5a8d4b7f
+CONTENT-HASH: 9240f101ac27c16a
 
 ## Blocking
--
+- None.
 
 ## Polish
--
+- None.
 
 ## Checked
-- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-15.html: L3-02, L1-09. Contact sheets not reopened.
+- Delta review of the diff.
+- Own 390 px captures from preview (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the whole changed "Järkevyys" block of the solution; wraps cleanly.
 
 ## Scores
-illustrations · typography · Finnish · accessibility: 4 · 5 · 5 · 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

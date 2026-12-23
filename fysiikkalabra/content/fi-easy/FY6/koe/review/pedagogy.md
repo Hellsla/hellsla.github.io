@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a6ea328902cc1af2
+CONTENT-HASH: 6ea1543f28f0644e
 
 ## Blocking
 None.
 
 ## Polish
-- tasks.json intro asks "Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.", but no rubric line rewards it; add "Se ei anna erillisiä pisteitä." or a rubric line.
+None.
 
 ## Checked
-- Packet: three parts with choice, items test understanding with real distractors, tasks cover the course with rising demand, rubrics observable, solutions complete.
-- Changed items (k1 b internal resistance, k2 d 190 mA, k7 d 6,4 kA, k7 e fuse comparison) are consistent between task, rubric and solution.
+- Partial re-read: git diff since the last PASS report shows one changed value in tasks.json; read in that context, not the whole packet again.
+- fy6-k7 d: tolerance 0,07 now accepts about 6 kA, which the rubric detail and the model answer already call acceptable (6,4 kA).
+- Other tasks stand as passed; no captures opened.

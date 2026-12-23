@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6b6bacd4fcbdd4ec
+CONTENT-HASH: 216c4dca7a768154
 
 ## Blocking
 - None.
@@ -8,7 +8,8 @@ CONTENT-HASH: 6b6bacd4fcbdd4ec
 - None.
 
 ## Checked
-- batch delta review (en): montage of the packet's listed figure captures at 390 px, fig-row-1280; diff as given in the batch packet.
+- Delta review of the diff.
+- Own 390 px captures from preview/en (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed safety paragraph was located and rendered; its text is one added plain sentence with no layout effect.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

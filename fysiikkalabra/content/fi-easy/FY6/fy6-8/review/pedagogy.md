@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f19c7703b0813128
+CONTENT-HASH: 0abb4cfb9b2e24e6
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Packet text read: lesson, inquiry sequence (predictions before evidence, controlled experiments, option feedback, transfer), checks, exit ticket.
-- Changed option graph shapes (start at 1.6) judged from figures.py source; not rendered.
+- Delta packet read: previous report and diff; koe-1 to koe-3 and predictions compared in the Finnish inquiry.json.
+- Three decimals in the tables for I and U match the values quoted in hints, feedback and the model answer; the slope calculation stays followable.
+- No captures or simulation opened.

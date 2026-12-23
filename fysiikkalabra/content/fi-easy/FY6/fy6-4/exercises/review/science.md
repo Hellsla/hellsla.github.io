@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 77a7c43f807341c6
+CONTENT-HASH: 06a973f53b8a2f18
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- All 19 numeric answers agree with answers.py; no mismatch over the tolerance.
-- L1-03 check: 0,2 A + 0,5 A + 0,9 A = 1,6 A is near 1,50 A.
-- Redrawn mixed circuit figure: the 40 Ω resistor in series with 60 Ω and 120 Ω in parallel, as the task says.
-- Choice tasks have one right option each; ranking 110, 132, 150, 265, 550 Ω is right.
+- Delta review: read only the diff and the tasks and solutions of L3-02 and L3-05.
+- L3-02 exact: 2R : (R/2) = 4 whatever R and U are; 10 A : 2.5 A = 4. The solution says that the ratio is exact, so accepting only 4 is right; 0.25 keeps its feedback.
+- L3-05: a script compared all 42 pairs: 560 and 2700 ohm in parallel is closest, 463.8 ohm. The deviation is -1.32 %, so asking for it without the sign fits the answer 1.32 and the absolute value in the solution.
 - Content hash the same at the start and at the end.

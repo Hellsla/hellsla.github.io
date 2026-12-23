@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 456987fa809ed599
+CONTENT-HASH: 4a8aafda5034fd42
 
 ## Blocking
 None.
 
 ## Polish
-None for this change.
+None.
 
 ## Checked
-- This review covered only the change since the last PASS (git diff 1f413c550f..HEAD of solutions.md and tasks.json): only the fy6-s4 b rubric detail in tasks.json (its last formula re-wrapped as a two-line display formula). The rest of the page was not re-reviewed.
-- Values, units and the order of the solution steps are unchanged; the continuation line starts with "=" (s4 b), so the wrapped formula stays readable.
-- Not built or captured; the phone-width fit is for the visual review.
+- Partial re-read: git diff since the last PASS report shows one changed rubric line in tasks.json; read in that context, not the whole packet again.
+- fy6-s3 c: the criterion now asks for the 14 % share, which the prompt asks and the worked solution computes; it is observable.
+- Other tasks and docs/coverage stand as passed; no captures opened.

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0ca0b6b7f6f8c03e
+CONTENT-HASH: 99415e4faacf118e
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json, simulaatio howto: "Mittaus kestää $10{,}0\,\text{s}$." repeats the later "Mittaus kestää aina simulaation aikaa $10{,}0\,\text{s}$"; drop the first sentence.
+- templates/inquiry.js:466 (shared, not this lesson; read from code, not run) - 'Record' does not refuse a value that is still null, so rows of dashes may count toward min 2 and open the prediction feedback - refuse keys listed in simState.pending.
 
 ## Checked
-- Packet text read: lesson, inquiry sequence (predictions before evidence, controlled experiments, option feedback, transfer), checks, exit ticket.
-- Changed figure(s) (jannite): geometry rendered from figures.py with raw LaTeX labels; label layout not judged. Packet captures predate the last figure fix and were not opened.
-- Wording change "suljetussa silmukassa" to "silmukassa" keeps the meaning.
+- Full packet read: lesson, inquiry sequence, exit ticket, sim-spec, capture list.
+- Predictions precede evidence; each experiment varies one quantity and can refute its prediction; option feedback repairs the misconception.
+- Changed: insulating-glove question (still asks the insulator idea, answer unchanged); sim.js reports a pending list, no visible change to the activity.
+- No captures opened for this language.

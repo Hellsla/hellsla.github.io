@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 82c5859b59056983
+CONTENT-HASH: d04f151bb4ad62f9
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Whole text and inquiry. 88.5 pF; 11 and 44 uJ; 0.18 kV and 7.9 uJ with a dielectric at constant Q; 6.75 J; 190 uJ: agree.
-- Option graphs: the falling current is the only correct one; the new alt text (no numbers on the axes) agrees with the drawing. Dielectric dipoles point the right way.
-- Simulation code is unchanged since the last pass; its model and limits were judged from the packet, it was not run again.
+- Delta review: read only the diff and the paragraph on dielectric strength around it.
+- New sentence: a professional discharges the capacitors and checks by measuring that no voltage is left. Right, and it closes the gap where a student could think of discharging one.
+- It agrees with the sentence before it (dangerous voltage after unplugging). No number, formula or condition changed.
+- Content hash the same at the start and at the end.

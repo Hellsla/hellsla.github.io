@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 79276cf59391c33c
+CONTENT-HASH: 0a7eccd46fa1fb7f
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- fy6-15/exercises/solutions.md L3-02 - 'Raja on suuntaa antava' follows two limits, so it is unclear which is meant - 'Nämä rajat ovat vain suuntaa antavia. Joillakin ihmisillä ne ovat pienempiä.'
 
 ## Checked
-- Delta since the last passed report; unchanged exercises not re-read.
-- L3-02 with 30 kΩ: 230 V / 31,5 kΩ = 7,30 mA; solution and reasonableness comparison with the thresholds agree; level unchanged.
+- Delta section of the packet read (previous report, diff, figure list); exercise brief not re-read.
+- The added caveat in L3-02 keeps the conclusion that shoes are not protection and does not alter the answer.
+- No captures opened.

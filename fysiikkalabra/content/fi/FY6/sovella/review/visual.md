@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: c8cd574216e8a441
+CONTENT-HASH: 69bb735f4d768b35
 
 ## Blocking
 - None.
 
 ## Polish
-- [Minor] solutions.md fy6-s2 b Periaate — 'akun jännite jakautuu' while the task says akusto — 'akuston jännite jakautuu'.
+- [Minor] sovella/tasks.json fy6-s3 rubric — "ja sen, että se on noin $14\,\%$" has two unclear pronouns — "Laskin todellisen liike-energian $5{,}0 \cdot 10^{-9}\,\text{J}$ ja totesin, että se on noin $14\,\%$ kentän tekemästä työstä $3{,}6 \cdot 10^{-8}\,\text{J}$."
+- [Minor] sovella/solutions.md — "akun jännite jakautuu" while the task says akusto — "akuston jännite jakautuu".
 
 ## Checked
-- Re-review of the change only: the re-wrapped fy6-s4 b rubric detail and the fy6-s2 d solutions formula; the rest of the page rests on the previous full review.
-- Opened: shots/FY6-sovella-page-390-36 (new capture, current hash) and own 390 px crops of both formulas from preview/FY6-sovella.html with all details open.
-- Both formulas fit at 390 and 360 px: nothing past the clipping edge, no page overflow, no KaTeX error. Rows align at '=', continuation rows read as one sum, units complete.
+- Full review; text judged from the rendered captures, not re-read in the packet.
+- packet captures: figs 1–4, all 43 page-390 tiles as overview sheets (layout), page-1280 tiles 1–9.
+- Changed rubric line located and rendered at 390 px; no KaTeX errors, page width 390 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
