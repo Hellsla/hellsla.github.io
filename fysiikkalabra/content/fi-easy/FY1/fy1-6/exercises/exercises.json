@@ -133,7 +133,7 @@
     {
       "id": "fy1-6-L1-10",
       "level": 1,
-      "text": "Kukkaruukku putoaa korkean talon parvekkeelta. Ruukku on aluksi levossa. Se osuu pihalaattoihin $2{,}0\\,\\text{s}$ myöhemmin. Ilmanvastusta ei oteta huomioon. Arvioi ensin päässä, mikä on ruukun nopeuden suuruusluokka laattoihin osuessa. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "text": "Kukkaruukku putoaa korkean talon parvekkeelta. Ruukku on aluksi levossa. Se osuu pihalaattoihin $2{,}0\\,\\text{s}$ myöhemmin. Ilmanvastusta ei oteta huomioon. Arvioi ensin päässä, mikä on ruukun nopeuden suuruusluokka laattoihin osuessa. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

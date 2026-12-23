@@ -80,7 +80,7 @@
      "id": "d",
      "kind": "choice",
      "points": 2,
-     "text": "Kaksi opiskelijaa seisoo niin, että heidän painopisteidensä välimatka on $1{,}0\\,\\text{m}$. Kummankin massa on $60\\,\\text{kg}$. Suuruusluokka kertoo luvun koon suunnilleen. Se on lähin kymmenpotenssi. Mikä on heidän välisensä gravitaatiovoiman suuruusluokka? Käsittele opiskelijoita pistemäisinä kappaleina eli kokonaan pieninä pisteinä.",
+     "text": "Kaksi opiskelijaa seisoo niin, että heidän painopisteidensä välimatka on $1{,}0\\,\\text{m}$. Kummankin massa on $60\\,\\text{kg}$. Suuruusluokka kertoo luvun koon suunnilleen. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Mikä on heidän välisensä gravitaatiovoiman suuruusluokka? Käsittele opiskelijoita pistemäisinä kappaleina eli kokonaan pieninä pisteinä.",
      "options": [
       "$10^{-11}\\,\\text{N}$",
       "$10^{-7}\\,\\text{N}$",

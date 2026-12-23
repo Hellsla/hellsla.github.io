@@ -110,7 +110,7 @@
     {
       "id": "fy1-3-L1-10",
       "level": 1,
-      "text": "Kylpyamme on täynnä vettä, eikä kukaan ole siinä. Yksi litra vettä painaa noin $1\\,\\text{kg}$. Arvioi ensin päässä, kuinka suuri on ammeessa olevan veden massa. Valitse suuruusluokka eli lähin kymmenpotenssi.",
+      "text": "Kylpyamme on täynnä vettä, eikä kukaan ole siinä. Yksi litra vettä painaa noin $1\\,\\text{kg}$. Arvioi ensin päässä, kuinka suuri on ammeessa olevan veden massa. Valitse suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

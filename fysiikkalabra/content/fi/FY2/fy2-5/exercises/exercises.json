@@ -110,7 +110,7 @@
     {
       "id": "fy2-5-L1-10",
       "level": 1,
-      "text": "Henkilöauton bensiinitankkiin mahtuu noin $50\\,\\textsf{l}$. Bensiinin tiheys on noin $0{,}75\\,\\text{kg/l}$ ja lämpöarvo $H = 43{,}4\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (MAFY). Palamisessa vapautuva energia on $E = Hm$. Arvioi ensin päässä, minkä suuruusluokan energia täyden tankin bensiinin palaessa vapautuu. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Henkilöauton bensiinitankkiin mahtuu noin $50\\,\\textsf{l}$. Bensiinin tiheys on noin $0{,}75\\,\\text{kg/l}$ ja lämpöarvo $H = 43{,}4\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (MAFY). Palamisessa vapautuva energia on $E = Hm$. Arvioi ensin päässä, minkä suuruusluokan energia täyden tankin bensiinin palaessa vapautuu. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
