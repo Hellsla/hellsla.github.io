@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1d19a967fbee86af
+CONTENT-HASH: 55e57840b8c1b812
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Pohjatiedot, "Sähköenergia": a formula keeps its fraction; write $I = \tfrac{P}{U}$ instead of $I = P : U$.
+(none)
 
 ## Checked
-batch delta review: Pohjatiedot opened at 390 and 1280 px in my own render of a scratch build (the listed captures do not show the open rows): rows, KaTeX, wrapping, links, no overflow; teacher-approved figures: fy6-16-fig-1…4-390.
+- batch delta review: fig-1..4-390, fig-row-1280, theory-1280-3/4; the changed sentence before P = 3UI reads and renders cleanly.

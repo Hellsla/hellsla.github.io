@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 220b65ff0c40877b
+CONTENT-HASH: 380dee2c73ed6a79
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Pohjatiedot, "Sähkövirta": a formula keeps its fraction (house rule); write $I = \tfrac{Q}{t}$ instead of $I = Q : t$.
+(none)
 
 ## Checked
-batch delta review: Pohjatiedot opened at 390 and 1280 px in my own render of a scratch build (the listed captures do not show the open rows): rows, KaTeX, wrapping, links, no overflow.
+- Delta: opened fy6-10-top-390 and fy6-10-stage-herata-390. The new hook wording ("joka ei ole varautunut") reads naturally, matches between heading question and Pohdinta, and wraps cleanly; opening illustration intact.
+- The changed model-answer sentence (equal negative charge) is hidden until an answer is given: judged from the diff/source only; its maths is unchanged.
+- Unchanged figures, simulation and exercises not re-reviewed.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
