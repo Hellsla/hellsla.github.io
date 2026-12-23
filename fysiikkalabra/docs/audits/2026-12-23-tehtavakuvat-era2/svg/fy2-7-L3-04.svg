@@ -6,19 +6,20 @@
   <rect x="34" y="150" width="26" height="50" fill="#6c757d" stroke="#43494e" stroke-width="1.75"/>
   <foreignObject x="47.5" y="215.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lämpö-}$</div></foreignObject>
   <foreignObject x="47.5" y="243.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{laitos}$</div></foreignObject>
-  <path d="M100,290 V318 H352 V290" fill="none" stroke="#c92a2a" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M100,290 V318 H352 V256" fill="none" stroke="#c92a2a" stroke-width="10" stroke-linejoin="round"/>
   <line x1="160" y1="318" x2="238" y2="318" stroke="#f2a69c" stroke-width="3.25" stroke-linecap="butt"/>
   <path d="M250,318 L233.5,325.5 L238,318 L233.5,310.5 Z" fill="#f2a69c" stroke-linejoin="round"/>
-  <path d="M216,322 L216,342 L211,342 L220,354 L229,342 L224,342 L224,322 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <path d="M216,322 L216,334 L211,334 L220,346 L229,334 L224,334 L224,322 Z" fill="#ffc078" stroke-linejoin="round"/>
   <path d="M300,290 V150 L410,70 L520,150 V290 Z" fill="#ffffff" stroke="#3a4350" stroke-width="1.75" stroke-linejoin="round"/>
   <path d="M300,150 H520" fill="none" stroke="#1f2933" stroke-width="1.75" stroke-linejoin="round"/>
   <rect x="428" y="184" width="60" height="50" fill="#eef5f9" stroke="#3a4350" stroke-width="1.75"/>
   <line x1="458" y1="184" x2="458" y2="234" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
-  <rect x="330" y="228" width="44" height="62" fill="#e9c98a" stroke="#806f4c" stroke-width="1.75"/>
-  <path d="M415,96 L415,42 L422,42 L410,24 L398,42 L405,42 L405,96 Z" fill="#ffc078" stroke-linejoin="round"/>
-  <path d="M316,185 L266,185 L266,178 L248,190 L266,202 L266,195 L316,195 Z" fill="#ffc078" stroke-linejoin="round"/>
-  <path d="M488,214 L548,214 L548,221 L566,209 L548,197 L548,204 L488,204 Z" fill="#ffc078" stroke-linejoin="round"/>
-  <foreignObject x="438" y="17.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{yläpohja}$</div></foreignObject>
+  <rect x="456" y="248" width="40" height="42" fill="#e9c98a" stroke="#806f4c" stroke-width="1.75"/>
+  <rect x="336" y="236" width="32" height="36" rx="4" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
+  <path d="M415,184 L415,130 L422,130 L410,112 L398,130 L405,130 L405,184 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <path d="M324,185 L270,185 L270,178 L252,190 L270,202 L270,195 L324,195 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <path d="M488,214 L542,214 L542,221 L560,209 L542,197 L542,204 L488,204 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <foreignObject x="430" y="154.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{yläpohja}$</div></foreignObject>
   <foreignObject x="158" y="149.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{ulkoseinä}$</div></foreignObject>
   <foreignObject x="530" y="169.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ikkuna}$</div></foreignObject>
   <foreignObject x="372" y="319.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{kaukolämpöputki}$</div></foreignObject>

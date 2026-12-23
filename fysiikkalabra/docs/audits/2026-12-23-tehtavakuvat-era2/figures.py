@@ -57,12 +57,12 @@ def jousi(name):
         pts.append((cx + (24 if i % 2 == 0 else -24), top + 20 + i * (bot - top - 40) / (N - 1)))
     pts += [(cx, bot - 14), (cx, bot)]
     f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts), stroke=METAL_EDGE, w=4)
-    f.rect(cx - 34, bot + 4, 68, 56, ALUMINIUM, INK, 2.5, 6)
-    f.tex(cx, bot + 32, "m", "middle")
+    f.rect(cx - 34, bot, 68, 56, ALUMINIUM, INK, 2.5, 6)
+    f.tex(cx, bot + 28, "m", "middle")
     f.line(cx + 34, top, 420, top, MUTED, 1.25, "5 4"); f.line(cx + 6, bot, 420, bot, MUTED, 1.25, "5 4")
     f.dim_v(405, top, bot, "l", side="right")
     f.tex(262, 130, T("jousi"), "end")
-    f.tex(254, bot + 32, T("punnus"), "end")
+    f.tex(254, bot + 28, T("punnus"), "end")
     return f.svg()
 
 
@@ -118,11 +118,11 @@ def vesilaite(name):
             "sähköjohto pumppuun ja lamppuun. Pumppu nostaa vettä putkea pitkin ala-altaasta takaisin yläaltaaseen.")
     water(f, 90, 50, 420, 40); tank(f, 90, 34, 420, 56)
     water(f, 90, 320, 420, 32); tank(f, 90, 300, 420, 52)
-    f.tex(300, 70, T("yläallas"), "middle"); f.tex(300, 336, T("ala-allas"), "middle")
-    f.path("M170,90 V300", stroke=COLD_LIGHT, w=20)
+    f.tex(300, 70, T("yläallas"), "middle"); f.tex(280, 336, T("ala-allas"), "middle")
+    f.path("M170,68 V300", stroke=MUTED, w=24); f.path("M170,66 V302", stroke=COLD_LIGHT, w=20)
     f.arrow(170, 100, 170, 140, COLD, 4)
     f.arrow(170, 250, 170, 292, COLD, 4)
-    f.path("M430,310 V60", stroke=COLD_LIGHT, w=20)
+    f.path("M430,342 V60", stroke=MUTED, w=24); f.path("M430,344 V58", stroke=COLD_LIGHT, w=20)
     f.arrow(430, 140, 430, 104, COLD, 4)
     box(f, 72, 162, 196, 60, "generaattori")
     box(f, 364, 162, 132, 60, "pumppu")
@@ -137,7 +137,7 @@ def vesilaite(name):
 
 def voimala(name):
     f = Fig(name, 360, "Ydinvoimalayksikkö kaaviona: reaktori, turbiini ja generaattori vierekkäin. Generaattorista lähtee sähköjohto. "
-            "Alla merivesi virtaa jäähdyttimen läpi ja takaisin mereen.")
+            "Höyry kulkee reaktorista turbiiniin ja sieltä lauhduttimeen, ja vesi palaa reaktoriin. Merivesi virtaa lauhduttimen läpi ja takaisin mereen.")
     box(f, 24, 60, 140, 100, "reaktori")
     box(f, 232, 74, 120, 72, "turbiini")
     box(f, 388, 74, 190, 72, "generaattori")
@@ -147,6 +147,9 @@ def voimala(name):
     f.arrow(483, 74, 483, 26, INK, 3)
     f.tex(496, 36, T("sähkö"), "start")
     box(f, 222, 204, 140, 56, "lauhdutin")
+    f.path("M222,232 H94 V176", stroke=COLD, w=5)
+    f.arrow(94, 196, 94, 162, COLD, 5)
+    f.tex(108, 208, T("vesi"), "start")
     f.arrow(292, 146, 292, 202, HEAT, 6)
     water(f, 12, 308, 576, 40)
     f.arrow(250, 320, 250, 262, COLD, 5)
@@ -184,18 +187,19 @@ def talo(name):
     box(f, 14, 200, 150, 90, "", ALUMINIUM)
     f.rect(34, 150, 26, 50, IRON, INK, 2)
     f.tex(89, 230, T("lämpö-"), "middle"); f.tex(89, 258, T("laitos"), "middle")
-    f.path("M100,290 V318 H352 V290", stroke=HOT, w=10)
+    f.path("M100,290 V318 H352 V256", stroke=HOT, w=10)
     f.arrow(160, 318, 250, 318, HOT_LIGHT, 4)
-    f.block_arrow(220, 322, 220, 354, HEAT_LIGHT, 8, 18, 12)
+    f.block_arrow(220, 322, 220, 346, HEAT_LIGHT, 8, 18, 12)
     f.path("M300,290 V150 L410,70 L520,150 V290 Z", WHITE, INK, 3)
     f.path("M300,150 H520", stroke=INK, w=2)
     f.rect(428, 184, 60, 50, GLASS, INK, 2.5)
     f.line(458, 184, 458, 234, INK, 2)
-    f.rect(330, 228, 44, 62, SAND_DARK, INK, 2.5)
-    f.block_arrow(410, 96, 410, 24, HEAT_LIGHT, 10, 24, 18)
-    f.block_arrow(316, 190, 248, 190, HEAT_LIGHT, 10, 24, 18)
-    f.block_arrow(488, 209, 566, 209, HEAT_LIGHT, 10, 24, 18)
-    f.tex(438, 32, T("yläpohja"), "start")
+    f.rect(456, 248, 40, 42, SAND_DARK, INK, 2.5)
+    f.rect(336, 236, 32, 36, ALUMINIUM, INK, 2.5, 4)
+    f.block_arrow(410, 184, 410, 112, HEAT_LIGHT, 10, 24, 18)
+    f.block_arrow(324, 190, 252, 190, HEAT_LIGHT, 10, 24, 18)
+    f.block_arrow(488, 209, 560, 209, HEAT_LIGHT, 10, 24, 18)
+    f.tex(430, 169, T("yläpohja"), "start")
     f.tex(278, 164, T("ulkoseinä"), "end")
     f.tex(530, 184, T("ikkuna"), "start")
     f.tex(372, 334, T("kaukolämpöputki"), "start")
@@ -242,10 +246,11 @@ def sylinteri(name):
 
 
 def pumppu(name):
-    f = Fig(name, 320, "Pyöräpumppu vaakatasossa. Sormi tukkii suuaukon vasemmassa päässä. Sylinterissä on ilmaa, ja käsi painaa "
-            "mäntää kohti suuaukkoa voimalla F. Männän siirtymä on merkitty merkinnällä s.")
+    f = Fig(name, 320, "Pyöräpumppu vaakatasossa. Sormi tukkii suuaukon vasemmassa päässä. Sylinterissä on ilmaa, ja mäntää "
+            "painetaan kohti suuaukkoa voimalla F. Männän siirtymä on merkitty merkinnällä s.")
     f.rect(110, 120, 250, 90, COLD_LIGHT)
-    f.path("M460,120 H110 V150 H72 V180 H110 V210 H460", stroke=INK, w=4)
+    f.rect(72, 150, 40, 30, COLD_LIGHT)
+    f.path("M412,120 H110 V150 H72 V180 H110 V210 H412", stroke=INK, w=4)
     f.rect(46, 140, 26, 50, SAND, INK, 2.5, 12)
     f.tex(60, 100, T("sormi"), "middle")
     f.rect(360, 123, 22, 84, IRON, INK, 2)
@@ -263,13 +268,13 @@ def pumppu(name):
 
 
 def joule(name):
-    f = Fig(name, 380, "Joulen kokeen kaltainen laitteisto. Eristetyssä vesiastiassa on siipipyörä. Sen akselilta kulkee naru väkipyörän "
-            "kautta punnukseen, joka riippuu astian vieressä. Punnuksen massa on 5,0 kilogrammaa. Laskeutumiskorkeus h on merkitty kysytyksi.")
+    f = Fig(name, 394, "Joulen kokeen kaltainen laitteisto. Eristetyssä vesiastiassa on siipipyörä. Sen akselilta kulkee naru väkipyörän "
+            "kautta punnukseen, joka riippuu astian vieressä. Punnuksen massa on 5,0 kilogrammaa. Laskeutumiskorkeus on merkitty kirjaimella h.")
     f.rect(60, 180, 230, 170, SAND_LIGHT, INK, 2.5, 6)
     water(f, 76, 210, 198, 124)
     f.path("M76,188 V334 H274 V188", stroke=INK, w=2)
     f.line(175, 130, 175, 290, IRON, 8)
-    for dx in (-56, 16):
+    for dx in (-44, 4):
         f.rect(175 + dx, 244, 40, 46, ALUMINIUM, INK, 2)
     f.rect(153, 112, 44, 26, ALUMINIUM, INK, 2.5, 4)
     f.path("M197,118 L420,62", stroke=INK, w=2)
@@ -293,11 +298,11 @@ def atomit(name):
     f.path("M70,166 q7,-18 14,0 q7,18 14,0", stroke=INK, w=2)
     f.rect(70, 192, 28, 24, IRON, INK, 2)
     for dy in (-24, 0, 24):
-        f.arrow(130, 160 + dy, 208, 160 + dy, HEAT, 4)
+        f.arrow(130, 160 + dy, 208, 160 + dy, MUTED, 4)
+        f.arrow(372, 160 + dy, 438, 160 + dy, MUTED, 4)
     f.rect(214, 100, 150, 120, GLASS, INK, 2.5, 18)
     for a, b in ((245, 130), (290, 180), (330, 126), (255, 195), (320, 170), (290, 135)):
         f.circle(a, b, 6, MUTED)
-    f.arrow(372, 160, 438, 160, HEAT, 4)
     f.rect(446, 120, 130, 80, ALUMINIUM, INK, 2.5, 8)
     f.line(446, 150, 446, 170, WHITE, 5)
     f.tex(84, 252, T("hehkulamppu"), "middle")
@@ -349,7 +354,7 @@ def tasot(name):
 
 def spektrometri(name):
     f = Fig(name, 320, "Gammaspektrometri kaaviona: lähde lähettää gammasäteilyä ilmaisimeen. Ilmaisimen pulssit menevät "
-            "monikanava-analysaattoriin, ja näytöllä näkyy kanavien pulssimäärät pylväinä, joissa on yksi piikki.")
+            "kanaviin, ja näytöllä näkyy kanavien pulssimäärät pylväinä, joissa on yksi piikki.")
     f.circle(56, 150, 22, "#fff3bf", INK, 2.5); f.circle(56, 150, 5, INK)
     f.path("M84,150 q10,-16 20,0 t20,0 t20,0 t20,0", stroke=HEAT, w=3.5)
     f.arrow(164, 150, 188, 150, HEAT, 3.5)

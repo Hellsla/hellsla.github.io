@@ -6,13 +6,15 @@
   <line x1="90" y1="320" x2="510" y2="320" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M90,300 V352 H510 V300" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   <foreignObject x="246" y="55.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{yläallas}$</div></foreignObject>
-  <foreignObject x="240" y="321.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ala-allas}$</div></foreignObject>
-  <path d="M170,90 V300" fill="none" stroke="#d0e6fb" stroke-width="20" stroke-linejoin="round"/>
+  <foreignObject x="220" y="321.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ala-allas}$</div></foreignObject>
+  <path d="M170,68 V300" fill="none" stroke="#6b7480" stroke-width="24" stroke-linejoin="round"/>
+  <path d="M170,66 V302" fill="none" stroke="#d0e6fb" stroke-width="20" stroke-linejoin="round"/>
   <line x1="170" y1="100" x2="170" y2="128" stroke="#1971c2" stroke-width="3.25" stroke-linecap="butt"/>
   <path d="M170,140 L162.5,123.5 L170,128 L177.5,123.5 Z" fill="#1971c2" stroke-linejoin="round"/>
   <line x1="170" y1="250" x2="170" y2="280" stroke="#1971c2" stroke-width="3.25" stroke-linecap="butt"/>
   <path d="M170,292 L162.5,275.5 L170,280 L177.5,275.5 Z" fill="#1971c2" stroke-linejoin="round"/>
-  <path d="M430,310 V60" fill="none" stroke="#d0e6fb" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M430,342 V60" fill="none" stroke="#6b7480" stroke-width="24" stroke-linejoin="round"/>
+  <path d="M430,344 V58" fill="none" stroke="#d0e6fb" stroke-width="20" stroke-linejoin="round"/>
   <line x1="430" y1="140" x2="430" y2="116" stroke="#1971c2" stroke-width="3.25" stroke-linecap="butt"/>
   <path d="M430,104 L437.5,120.5 L430,116 L422.5,120.5 Z" fill="#1971c2" stroke-linejoin="round"/>
   <rect x="72" y="162" width="196" height="60" rx="6" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>

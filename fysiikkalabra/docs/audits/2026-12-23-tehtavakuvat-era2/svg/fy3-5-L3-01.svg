@@ -1,6 +1,7 @@
-<svg data-style="house" viewBox="0 0 600 320" role="img" aria-label="Pyöräpumppu vaakatasossa. Sormi tukkii suuaukon vasemmassa päässä. Sylinterissä on ilmaa, ja käsi painaa mäntää kohti suuaukkoa voimalla F. Männän siirtymä on merkitty merkinnällä s." style="max-width:100%;font-size:24px">
+<svg data-style="house" viewBox="0 0 600 320" role="img" aria-label="Pyöräpumppu vaakatasossa. Sormi tukkii suuaukon vasemmassa päässä. Sylinterissä on ilmaa, ja mäntää painetaan kohti suuaukkoa voimalla F. Männän siirtymä on merkitty merkinnällä s." style="max-width:100%;font-size:24px">
   <rect x="110" y="120" width="250" height="90" fill="#d0e6fb"/>
-  <path d="M460,120 H110 V150 H72 V180 H110 V210 H460" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="72" y="150" width="40" height="30" fill="#d0e6fb"/>
+  <path d="M412,120 H110 V150 H72 V180 H110 V210 H412" fill="none" stroke="#1f2933" stroke-width="4" stroke-linejoin="round"/>
   <rect x="46" y="140" width="26" height="50" rx="12" fill="#d9b26a" stroke="#876e42" stroke-width="1.75"/>
   <foreignObject x="25" y="85.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sormi}$</div></foreignObject>
   <rect x="360" y="123" width="22" height="84" fill="#6c757d" stroke="#43494e" stroke-width="1.75"/>

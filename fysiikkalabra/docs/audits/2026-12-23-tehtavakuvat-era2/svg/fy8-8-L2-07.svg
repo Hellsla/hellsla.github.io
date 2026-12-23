@@ -1,4 +1,4 @@
-<svg data-style="house" viewBox="0 0 600 320" role="img" aria-label="Gammaspektrometri kaaviona: lähde lähettää gammasäteilyä ilmaisimeen. Ilmaisimen pulssit menevät monikanava-analysaattoriin, ja näytöllä näkyy kanavien pulssimäärät pylväinä, joissa on yksi piikki." style="max-width:100%;font-size:24px">
+<svg data-style="house" viewBox="0 0 600 320" role="img" aria-label="Gammaspektrometri kaaviona: lähde lähettää gammasäteilyä ilmaisimeen. Ilmaisimen pulssit menevät kanaviin, ja näytöllä näkyy kanavien pulssimäärät pylväinä, joissa on yksi piikki." style="max-width:100%;font-size:24px">
   <circle cx="56" cy="150" r="22" fill="#fff3bf" stroke="#8c8669" stroke-width="1.75"/>
   <circle cx="56" cy="150" r="5" fill="#1f2933"/>
   <path d="M84,150 q10,-16 20,0 t20,0 t20,0 t20,0" fill="none" stroke="#e8590c" stroke-width="3.5" stroke-linejoin="round"/>

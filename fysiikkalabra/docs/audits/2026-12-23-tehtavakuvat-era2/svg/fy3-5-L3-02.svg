@@ -1,11 +1,11 @@
-<svg data-style="house" viewBox="0 0 600 380" role="img" aria-label="Joulen kokeen kaltainen laitteisto. Eristetyssä vesiastiassa on siipipyörä. Sen akselilta kulkee naru väkipyörän kautta punnukseen, joka riippuu astian vieressä. Punnuksen massa on 5,0 kilogrammaa. Laskeutumiskorkeus h on merkitty kysytyksi." style="max-width:100%;font-size:24px">
+<svg data-style="house" viewBox="0 0 600 394" role="img" aria-label="Joulen kokeen kaltainen laitteisto. Eristetyssä vesiastiassa on siipipyörä. Sen akselilta kulkee naru väkipyörän kautta punnukseen, joka riippuu astian vieressä. Punnuksen massa on 5,0 kilogrammaa. Laskeutumiskorkeus on merkitty kirjaimella h." style="max-width:100%;font-size:24px">
   <rect x="60" y="180" width="230" height="170" rx="6" fill="#f1dfb5" stroke="#857b64" stroke-width="1.75"/>
   <rect x="76" y="210" width="198" height="124" fill="#d0e6fb"/>
   <line x1="76" y1="210" x2="274" y2="210" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M76,188 V334 H274 V188" fill="none" stroke="#1f2933" stroke-width="1.75" stroke-linejoin="round"/>
   <line x1="175" y1="130" x2="175" y2="290" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
-  <rect x="119" y="244" width="40" height="46" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
-  <rect x="191" y="244" width="40" height="46" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
+  <rect x="131" y="244" width="40" height="46" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
+  <rect x="179" y="244" width="40" height="46" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
   <rect x="153" y="112" width="44" height="26" rx="4" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
   <path d="M197,118 L420,62" fill="none" stroke="#1f2933" stroke-width="1.75" stroke-linejoin="round"/>
   <circle cx="420" cy="82" r="22" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
