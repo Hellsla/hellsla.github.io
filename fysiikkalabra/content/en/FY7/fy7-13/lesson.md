@@ -2,7 +2,7 @@
 
 > **Why** does the beam of a laser pointer draw a whole row of dots of light on the wall when it passes through a thin transparent film?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a dark classroom. On the table on the left there is a laser pointer on a small stand, and in front of it a thin transparent film mounted in a slide frame. The laser beam passes through the film, and faint rays fan out from the film to a white board on the right. On the board there is a horizontal row of evenly spaced red dots of light; the middle one is the brightest, and the dots become dimmer towards the edges." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a dark classroom. On the table on the left there is a laser pointer on a small stand, and in front of it a thin transparent film mounted in a slide frame. The laser beam goes to the film, and from the film rays fan out to a white screen. The middle ray continues straight on, and the others are bent symmetrically to both sides of it. On the screen there is a horizontal row of red dots of light; the middle one is the brightest, and the dots become dimmer towards the edges." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-13-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
