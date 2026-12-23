@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7e8a14b874716819
+CONTENT-HASH: 5fa78781c8174aed
 
 ## Blocking
 None.
@@ -7,6 +7,6 @@ None.
 ## Polish
 None.
 
-## Checked (delta 2026-11-16)
-- Earlier passes (2026-10-31) stand; only the diff against origin/main was judged, each changed line in context.
-- Removed the duplicate "Kirjaa ennusteesi ennen kuin luet tätä osaa": the Ennusta section just above already asks the student to record the prediction first; theory unchanged.
+## Checked (delta, 2026-12-23)
+- Newest edit: reworded guided-mode sentence; the method is one of the two given above it.
+- Rest of the delta (fy7-10 and fy7-12 links, teacher page) was checked in round 1 and is unchanged.

@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "nimi": "Pressure",
+ "variantit": {
+  "paine-kpa": {
+   "tilanne": {
+    "jalka": "A hiker stands on one foot. They press on the ground with a force of $ {{F}}\\,\\text{N}$, and the sole of the boot has an area of $ {{A}}\\,\\text{cm}^{2}$.",
+    "manta": "The piston of a pump is pushed with a force of $ {{F}}\\,\\text{N}$. The area of the piston is $ {{A}}\\,\\text{cm}^{2}$.",
+    "rengas": "A bicycle tyre presses on the road with a force of $ {{F}}\\,\\text{N}$. The contact area between the tyre and the road is $ {{A}}\\,\\text{cm}^{2}$."
+   },
+   "kysymys": "Calculate the pressure in $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F={{F}}\\,\\text{N}$, $A={{A}}\\,\\text{cm}^{2}$. Asked: the pressure $p$ in $\\text{kPa}$.",
+    "**Principle.** Pressure is the magnitude of the force acting perpendicular to a surface divided by the area of the surface.",
+    "**Formula.** $p=\\dfrac{F}{A}$",
+    "**Conversions.** The area is in square centimetres: $1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$, so $A={{A}}\\cdot0.0001\\,\\text{m}^{2}$. The pressure comes out in pascals, and $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Substitution.** $p=\\dfrac{ {{F}}\\,\\text{N} }{ {{A}}\\cdot0.0001\\,\\text{m}^{2} }$ in pascals; in kilopascals the result is a thousandth of this.",
+    "**Answer.** $p={{a}}\\,\\text{kPa}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $pA={{a}}\\cdot1000\\,\\text{Pa}\\cdot{{A}}\\cdot0.0001\\,\\text{m}^{2}\\approx{{F}}\\,\\text{N}$. For comparison, atmospheric pressure is about $101\\,\\text{kPa}$."
+   ]
+  },
+  "paine-pa": {
+   "tilanne": {
+    "kirja": "A book rests on a table. The table supports the book with a force of $ {{F}}\\,\\text{N}$, and the bottom of the book has an area of $ {{A}}\\,\\text{m}^{2}$.",
+    "patja": "A person lies on an air mattress that is on the floor. The floor supports the mattress with a force of $ {{F}}\\,\\text{N}$, and the area of the bottom of the mattress is $ {{A}}\\,\\text{m}^{2}$.",
+    "laatikko": "A box is on the floor. The box presses on the floor with a force of $ {{F}}\\,\\text{N}$, and the area of its base is $ {{A}}\\,\\text{m}^{2}$."
+   },
+   "kysymys": "Calculate the pressure in $\\text{Pa}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F={{F}}\\,\\text{N}$, $A={{A}}\\,\\text{m}^{2}$. Asked: the pressure $p$ in $\\text{Pa}$.",
+    "**Principle.** Pressure is the magnitude of the force acting perpendicular to a surface divided by the area of the surface.",
+    "**Formula.** $p=\\dfrac{F}{A}$",
+    "**Conversions.** Not needed: the force is in newtons and the area in square metres, so the pressure comes out directly in pascals: $1\\,\\text{Pa}=1\\,\\text{N/m}^{2}$.",
+    "**Substitution.** $p=\\dfrac{ {{F}}\\,\\text{N} }{ {{A}}\\,\\text{m}^{2} }$",
+    "**Answer.** $p={{a}}\\,\\text{Pa}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $pA={{a}}\\,\\text{Pa}\\cdot{{A}}\\,\\text{m}^{2}\\approx{{F}}\\,\\text{N}$. For comparison, atmospheric pressure is about $101\\,000\\,\\text{Pa}$, and here the pressure is much smaller."
+   ]
+  },
+  "paine-voima": {
+   "tilanne": {
+    "rengas": "The pressure inside a car tyre is $ {{p}}\\,\\text{kPa}$. It acts on a part of the inner surface of the tyre with an area of $ {{A}}\\,\\text{cm}^{2}$.",
+    "manta": "The pressure of a gas is $ {{p}}\\,\\text{kPa}$ and it acts on the piston of a pump. The area of the piston is $ {{A}}\\,\\text{cm}^{2}$.",
+    "imukuppi": "There is a partial vacuum between a suction cup and a wall, so the outside air presses on the cup by a pressure difference of $ {{p}}\\,\\text{kPa}$. The area of the cup is $ {{A}}\\,\\text{cm}^{2}$."
+   },
+   "kysymys": "Calculate the magnitude of the force on the area in $\\text{N}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $p={{p}}\\,\\text{kPa}$, $A={{A}}\\,\\text{cm}^{2}$. Asked: the magnitude of the force $F$ in $\\text{N}$.",
+    "**Principle.** Pressure is the magnitude of the force acting perpendicular to a surface divided by the area, so the force is the pressure multiplied by the area.",
+    "**Formula.** $p=\\dfrac{F}{A}$, so $F=pA$.",
+    "**Conversions.** The pressure is in kilopascals and the area in square centimetres: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ and $1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$, so $p={{p}}\\cdot1000\\,\\text{Pa}$ and $A={{A}}\\cdot0.0001\\,\\text{m}^{2}$.",
+    "**Substitution.** $F={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{A}}\\cdot0.0001\\,\\text{m}^{2}$",
+    "**Answer.** $F={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $F/A={{a}}\\,\\text{N}/({{A}}\\cdot0.0001\\,\\text{m}^{2})\\approx{{p}}\\cdot1000\\,\\text{Pa}$. The force is some tens or hundreds of newtons for an area of tens of square centimetres."
+   ]
+  }
+ },
+ "virheet": {
+  "paine-kpa-ei-muunnoksia": "The result is in $\\text{N/cm}^{2}$, not in kilopascals. Convert the area to square metres ($1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$) and the pressure to kilopascals ($1\\,\\text{kPa}=1000\\,\\text{Pa}$).",
+  "paine-kpa-tulo": "The product of force and area is not pressure. Pressure is force divided by area: $p=F/A$.",
+  "paine-kpa-neliokerroin": "A square centimetre is not $0.01\\,\\text{m}^{2}$. The area conversion factor is squared: $1\\,\\text{cm}^{2}=(0.01\\,\\text{m})^{2}=0.0001\\,\\text{m}^{2}$.",
+  "paine-pa-kaanteinen": "The result is the inverse of the pressure. Pressure is force divided by area, not area divided by force: $p=F/A$.",
+  "paine-voima-ei-muunnoksia": "The result is in $\\text{kPa}\\cdot\\text{cm}^{2}$, not in newtons. Convert the pressure to pascals ($1\\,\\text{kPa}=1000\\,\\text{Pa}$) and the area to square metres ($1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$).",
+  "paine-voima-neliokerroin": "A square centimetre is not $0.01\\,\\text{m}^{2}$. The area conversion factor is squared: $1\\,\\text{cm}^{2}=(0.01\\,\\text{m})^{2}=0.0001\\,\\text{m}^{2}$.",
+  "paine-voima-jako": "The force is found by multiplying the pressure by the area, not dividing: $F=pA$."
+ }
+}

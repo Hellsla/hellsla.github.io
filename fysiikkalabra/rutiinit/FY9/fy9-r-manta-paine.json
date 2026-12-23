@@ -1,0 +1,367 @@
+{
+ "v": 1,
+ "id": "fy9-r-manta-paine",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-kaasut"
+ ],
+ "taito": "manta-paine",
+ "siemen": 20261807,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "mp-kok",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-manta-paine.webp",
+   "muuttujat": {
+    "p0": {
+     "yksikko": "kPa",
+     "sn": 4
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sylinteri",
+     "alue": {
+      "p0": [
+       "101.3",
+       "101.3"
+      ],
+      "m": [
+       "2.00",
+       "20.0"
+      ],
+      "A": [
+       "20.0",
+       "100"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "ruisku",
+     "alue": {
+      "p0": [
+       "101.3",
+       "101.3"
+      ],
+      "m": [
+       "0.500",
+       "3.00"
+      ],
+      "A": [
+       "2.00",
+       "10.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "p0 + m * g / A",
+    "yksikko": "kPa",
+    "sn": [
+     "m",
+     "A"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [],
+   "virheet": [
+    {
+     "id": "mp-kok-ei-ilmanpainetta",
+     "kaava": "m * g / A * 10"
+    },
+    {
+     "id": "mp-kok-ei-muunnosta",
+     "kaava": "p0 + m * g / A"
+    }
+   ]
+  },
+  {
+   "id": "mp-lisa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-manta-paine.webp",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sylinteri",
+     "alue": {
+      "m": [
+       "2.00",
+       "20.0"
+      ],
+      "A": [
+       "20.0",
+       "100"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "ruisku",
+     "alue": {
+      "m": [
+       "0.500",
+       "3.00"
+      ],
+      "A": [
+       "2.00",
+       "10.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * g / A",
+    "yksikko": "kPa",
+    "sn": [
+     "m",
+     "A"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [],
+   "virheet": [
+    {
+     "id": "mp-lisa-ei-muunnosta",
+     "kaava": "m * g / A"
+    },
+    {
+     "id": "mp-lisa-kerroin-vaarin",
+     "kaava": "m * g / A * 1000"
+    }
+   ]
+  },
+  {
+   "id": "mp-m",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-manta-paine.webp",
+   "muuttujat": {
+    "dp": {
+     "yksikko": "kPa",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sylinteri",
+     "alue": {
+      "dp": [
+       "2.00",
+       "50.0"
+      ],
+      "A": [
+       "20.0",
+       "100"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "ruisku",
+     "alue": {
+      "dp": [
+       "5.00",
+       "50.0"
+      ],
+      "A": [
+       "2.00",
+       "10.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "dp * A / g",
+    "yksikko": "kg",
+    "sn": [
+     "dp",
+     "A"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [],
+   "virheet": [
+    {
+     "id": "mp-m-ei-muunnosta",
+     "kaava": "dp * A / g"
+    },
+    {
+     "id": "mp-m-ei-g",
+     "kaava": "dp * A / 10"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "mp-kok",
+   "syote": {
+    "p0": "101.3",
+    "m": "5.00",
+    "A": "50.0",
+    "g": "9.81"
+   },
+   "vastaus": "111"
+  },
+  {
+   "variantti": "mp-kok",
+   "syote": {
+    "p0": "101.3",
+    "m": "10.0",
+    "A": "100",
+    "g": "9.81"
+   },
+   "vastaus": "111"
+  },
+  {
+   "variantti": "mp-kok",
+   "syote": {
+    "p0": "101.3",
+    "m": "20.0",
+    "A": "20.0",
+    "g": "9.81"
+   },
+   "vastaus": "199"
+  },
+  {
+   "variantti": "mp-kok",
+   "syote": {
+    "p0": "101.3",
+    "m": "10.0",
+    "A": "40.0",
+    "g": "9.81"
+   },
+   "vastaus": "126"
+  },
+  {
+   "variantti": "mp-lisa",
+   "syote": {
+    "m": "4.00",
+    "A": "50.0",
+    "g": "9.81"
+   },
+   "vastaus": "7.85"
+  },
+  {
+   "variantti": "mp-lisa",
+   "syote": {
+    "m": "2.00",
+    "A": "100",
+    "g": "9.81"
+   },
+   "vastaus": "1.96"
+  },
+  {
+   "variantti": "mp-lisa",
+   "syote": {
+    "m": "20.0",
+    "A": "20.0",
+    "g": "9.81"
+   },
+   "vastaus": "98.1"
+  },
+  {
+   "variantti": "mp-lisa",
+   "syote": {
+    "m": "7.50",
+    "A": "60.0",
+    "g": "9.81"
+   },
+   "vastaus": "12.3"
+  },
+  {
+   "variantti": "mp-m",
+   "syote": {
+    "dp": "9.81",
+    "A": "50.0",
+    "g": "9.81"
+   },
+   "vastaus": "5.00"
+  },
+  {
+   "variantti": "mp-m",
+   "syote": {
+    "dp": "2.00",
+    "A": "20.0",
+    "g": "9.81"
+   },
+   "vastaus": "0.408"
+  },
+  {
+   "variantti": "mp-m",
+   "syote": {
+    "dp": "50.0",
+    "A": "100",
+    "g": "9.81"
+   },
+   "vastaus": "51.0"
+  },
+  {
+   "variantti": "mp-m",
+   "syote": {
+    "dp": "20.0",
+    "A": "35.0",
+    "g": "9.81"
+   },
+   "vastaus": "7.14"
+  }
+ ]
+}

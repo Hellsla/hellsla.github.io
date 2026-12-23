@@ -162,14 +162,14 @@ The problem is the strengthening of the phenomenon when carbon dioxide and metha
 **Principle:** Weather is the state of the atmosphere in a given place at a given moment or over a short period. Climate is the long-term average and variation of weather in an area, typically over at least thirty years.
 **Model answer:** Climate is described by the statement according to which the mean temperature in January over the period 1991–2020 is about $-10\,{}^\circ\text{C}$. The other statements tell about a single day, night or week, so they are weather. One cold day or warm week proves nothing about climate, because weather varies a lot around the average of the climate.
 ## fy2-8-L1-08
-**Given:** energy $E = 40\,000\,\text{kWh}$; emission factor of nuclear power $e = 12\,\text{g/kWh}$
-**Find:** emission $m$ in kilograms
-**Principle:** The emission is directly proportional to the energy produced, and the emission factor gives the emission per kilowatt-hour. So the emission is obtained by multiplying the energy by the emission factor.
-**Formula:** $m = e \cdot E$
-**Conversions:** The kilowatt-hours cancel, so the result comes out in grams. Grams are converted into kilograms: $1\,\text{g} = 0.001\,\text{kg}$.
-**Substitution:** $m = 12\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 480\,000\,\text{g} = 480\,000 \cdot 0.001\,\text{kg} = 480\,\text{kg}$
-**Answer:** $480\,\text{kg}$, two significant figures like the emission factor $12\,\text{g/kWh}$.
-**Reasonableness:** With rounded numbers $10\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 400\,000\,\text{g} = 400\,\text{kg}$, close to the result. The same electricity from coal would give $820\,\text{g/kWh} \cdot 40\,000\,\text{kWh} = 32\,800\,000\,\text{g} = 32\,800\,\text{kg}$, about $68$ times as much ($820 : 12 \approx 68$).
+**Given:** emission factor of wind power $e_\text{w} = 12\,\text{g/kWh}$; emission factor of coal power $e_\text{c} = 820\,\text{g/kWh}$; coal electricity $E_\text{c} = 1\,\text{kWh}$
+**Find:** the wind electricity $E_\text{w}$ with the same emission
+**Principle:** The emission is the product of the emission factor and the energy, and the two emissions are set equal.
+**Formula:** $m = eE$, so $e_\text{w} E_\text{w} = e_\text{c} E_\text{c}$ and $E_\text{w} = \dfrac{e_\text{c} E_\text{c}}{e_\text{w}}$
+**Conversions:** Not needed: both factors are in grams per kilowatt-hour.
+**Substitution:** $E_\text{w} = \dfrac{820\,\text{g/kWh} \cdot 1\,\text{kWh}}{12\,\text{g/kWh}} = 68.3\,\text{kWh}$
+**Answer:** $68\,\text{kWh}$, two significant figures like the emission factor $12\,\text{g/kWh}$.
+**Reasonableness:** The emission factor of coal electricity is nearly $70$ times that of wind electricity. Check: $12\,\text{g/kWh} \cdot 68\,\text{kWh} = 816\,\text{g}$, close to the $820\,\text{g}$ of one coal kilowatt-hour.
 
 ## fy2-8-L2-05
 **Given:** the concentration in $2005$ is $c_1 = 380\,\text{ppm}$ and in $2020$ $c_2 = 414\,\text{ppm}$; the model is a straight line over the period $2005$–$2020$ (source: NOAA, Mauna Loa yearly averages, rounded)
@@ -372,7 +372,7 @@ b) At 08:00: $m = 13.7\,\text{g/kWh} \cdot 10\,\text{kWh} = 137\,\text{g}$
 b) At 10:00: $m = 15.0\,\text{g/kWh} \cdot 10\,\text{kWh} = 150\,\text{g}$
 
 **Answer:** b) At 10:00 the emission is $m = 150\,\text{g}$, three significant figures as in the estimate $15.0\,\text{g/kWh}$ ($10\,\text{kWh}$ is an exact value set by the task). At 01:00 the emission is $98\,\text{g}$ and at 08:00 $137\,\text{g}$. a) The share of wind power is $59.7\,\%$, $53.4\,\%$ and $50.7\,\%$.
-**Reasonableness:** With round numbers $15 \cdot 10 = 150\,\text{g}$. For comparison, coal electricity ($820\,\text{g/kWh}$, the lesson's table) would give $8200\,\text{g}$, about $55$ times more, so Finnish electricity is very low in emissions at these moments. The direction is right: when the share of wind power decreases, $e$ grows.
+**Reasonableness:** With round numbers $15 \cdot 10 = 150\,\text{g}$. For comparison, coal electricity ($820\,\text{g/kWh}$, the lesson's table) would give $8200\,\text{g}$. The value $820$ is a life-cycle value and Fingrid's estimate is not, so an exact factor cannot be calculated, but Finnish electricity is very low in emissions at these moments. The direction is right: when the share of wind power decreases, $e$ grows.
 **Conclusion:** a) When the share of wind power is largest ($59.7\,\%$), the emission estimate of consumed electricity is smallest ($9.8\,\text{g/kWh}$), and when the share is smallest ($50.7\,\%$), the estimate is largest ($15.0\,\text{g/kWh}$).
 
 c) A wind turbine burns no fuel, so its emission during operation is practically zero (even its life-cycle factor is only $11\text{–}12\,\text{g/kWh}$). Fingrid's estimate is not a life-cycle estimate, so the larger the part of the electricity that is wind, the smaller the average emission estimate $e$. From three moments we see a connection but not all the causes, because the estimate is an average of the whole production and import.

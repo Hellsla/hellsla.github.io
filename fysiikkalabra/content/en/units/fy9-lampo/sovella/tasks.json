@@ -1126,7 +1126,7 @@
         "fy3-10",
         "fy3-9"
       ],
-      "text": "The air temperature in a living room is $20\\,{}^\\circ\\text{C}$ and the relative humidity $70\\,\\%$. The volume of the room is $40\\,\\text{m}^3$. A drinking glass whose surface is at $10\\,{}^\\circ\\text{C}$ is brought into the room. Values of saturated water vapour (MAFY tables): the pressure is $1.227\\,\\text{kPa}$ at $10\\,{}^\\circ\\text{C}$ and $2.339\\,\\text{kPa}$ at $20\\,{}^\\circ\\text{C}$, and the density is $9.41\\,\\text{g/m}^3$ at $10\\,{}^\\circ\\text{C}$. The molar mass of water vapour is $18.0\\,\\text{g/mol}$, the gas constant $R = 8.31\\,\\text{J/(mol K)}$, and water vapour behaves like an ideal gas.",
+      "text": "The air temperature in a living room is $20.0\\,{}^\\circ\\text{C}$ and the relative humidity $70.0\\,\\%$. The volume of the room is $40.0\\,\\text{m}^3$. A drinking glass whose surface is at $10.0\\,{}^\\circ\\text{C}$ is brought into the room. Values of saturated water vapour (MAFY tables): the pressure is $1.227\\,\\text{kPa}$ at $10\\,{}^\\circ\\text{C}$ and $2.339\\,\\text{kPa}$ at $20\\,{}^\\circ\\text{C}$, and the density is $9.41\\,\\text{g/m}^3$ at $10\\,{}^\\circ\\text{C}$. The molar mass of water vapour is $18.0\\,\\text{g/mol}$, the gas constant $R = 8.31\\,\\text{J/(mol K)}$, and water vapour behaves like an ideal gas.",
       "parts": [
         {
           "id": "a",

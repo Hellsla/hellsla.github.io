@@ -91,6 +91,8 @@ def write_extras(out):
     urls = []
     for p in pages(out):
         rel = p.relative_to(out).as_posix()
+        if rel.startswith("kalvot/"):
+            continue                            # the teacher's lesson slides are not listed anywhere (noindex, no link; work queue 87.20)
         if rel.split("/")[-1] == "index.html":
             rel = rel[: -len("index.html")]
         elif (p.with_suffix("")).is_dir():
@@ -165,7 +167,7 @@ def check_worker(out):
         bad.append("sw.js still has its build placeholder")
     if not (out / "offline.js").is_file():
         bad.append("offline.js is missing at the root")
-    langs = [out] + [d for d in out.iterdir() if d.is_dir() and (d / "index.html").is_file() and d.name not in KEPT + ("vendor", "sims", "pics", "brand", "laskuri", "prosessi", "esitykset", "tyokalut")]
+    langs = [out] + [d for d in out.iterdir() if d.is_dir() and (d / "index.html").is_file() and d.name not in KEPT + ("vendor", "sims", "pics", "brand", "laskuri", "prosessi", "esitykset", "tyokalut", "kalvot")]   # kalvot/: the teacher's slides, not a language of the site
     for d in langs:                      # the manifest of each language (17a PR 2): start page and icons exist
         m = d / "manifest.webmanifest"
         try:

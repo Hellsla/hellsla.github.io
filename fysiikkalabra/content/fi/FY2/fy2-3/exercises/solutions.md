@@ -155,7 +155,7 @@ Jyrkkyys ei ole kokonaisenergia, koska kokonaisenergia luetaan suoran korkeudest
 **Muunnokset:** $3{,}6\,\text{MJ} = 3{,}6 \cdot 10^{6}\,\text{J}$ ja $2{,}0\,\text{min} = 2{,}0 \cdot 60\,\text{s} = 120\,\text{s}$. Lopuksi $1\,\text{W} = 10^{-3}\,\text{kW}$.
 **Sijoitus:** $P = \dfrac{3{,}6 \cdot 10^{6}\,\text{J}}{120\,\text{s}} = 30\,000\,\text{J/s} = 30\,000\,\text{W} = 30\,000 \cdot 10^{-3}\,\text{kW} = 30\,\text{kW}$
 **Vastaus:** $30\,\text{kW}$, kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Pyöristetyillä luvuilla $4\,\text{MJ} : 100\,\text{s} = 40\,\text{kW}$, joten tulos on oikeaa suuruusluokkaa. Teho on kymmeniä kertoja vedenkeittimen teho, mikä sopii sähköauton tai pienen työkoneen moottorille.
+**Järkevyys:** Pyöristetyillä luvuilla $4\,\text{MJ} : 100\,\text{s} = 40\,\text{kW}$, joten tulos on oikeaa suuruusluokkaa. Teho on noin 15-kertainen vedenkeittimen tehoon ($2\,\text{kW}$) verrattuna, mikä sopii sähköauton tai pienen työkoneen moottorille.
 
 ## fy2-3-L2-05
 **Annettu:** taulukon laitteet: jääkaappi $100\,\text{W}$ ja $8{,}0\,\text{h}$, televisio $80\,\text{W}$ ja $3{,}5\,\text{h}$, kannettava tietokone $50\,\text{W}$ ja $6{,}0\,\text{h}$, vedenkeitin $2000\,\text{W}$ ja $0{,}20\,\text{h}$, hiustenkuivain $1800\,\text{W}$ ja $0{,}10\,\text{h}$
@@ -291,14 +291,14 @@ $$.
 Kun aika puolittuu ja energia pysyy samana, teho kasvaa kaksinkertaiseksi. Teho ei puolitu, koska aika on nimittäjässä eikä kertoimena. Se ei pysy samana, koska teho kuvaa muuntumisen vauhtia eikä pelkkää energiaa. Se ei nelinkertaistu, koska aika puolittui vain kerran.
 
 ## fy2-3-L1-09
-**Annettu:** teho $P = 5{,}0\,\text{hp}$ ja aika $\Delta t = 30\,\text{min}$; taulukosta (MAFY-taulukko, yksikkömuunnoksia, teho, hevosvoima) $1\,\text{hp} = 735{,}5\,\text{W}$ (metrinen hevosvoima)
+**Annettu:** teho $P = 5{,}0\,\text{hv}$ ja aika $\Delta t = 30\,\text{min}$; taulukosta (MAFY-taulukko, yksikkömuunnoksia, teho, hevosvoima) $1\,\text{hv} = 735{,}5\,\text{W}$ (metrinen hevosvoima)
 **Kysytty:** moottorin tuottama mekaaninen energia $\Delta E$ megajouleina
 **Periaate:** Teho kertoo, kuinka paljon energiaa muuntuu sekunnissa. Kun teho on tasainen, muuntunut energia on teho kerrottuna ajalla. Teho ja aika on ensin muutettava SI-yksiköihin, watteihin ja sekunteihin.
 **Kaava:** $P = \dfrac{\Delta E}{\Delta t}$, josta $\Delta E = P\,\Delta t$
 **Muunnokset:** $P = 5{,}0 \cdot 735{,}5\,\text{W} = 3677{,}5\,\text{W}$ ja $\Delta t = 30 \cdot 60\,\text{s} = 1800\,\text{s}$. Lopuksi $1\,\text{MJ} = 10^{6}\,\text{J}$.
 **Sijoitus:** $\Delta E = 3677{,}5\,\text{W} \cdot 1800\,\text{s} = 6\,619\,500\,\text{J} \approx 6{,}6\,\text{MJ}$
 **Vastaus:** Moottori tuottaa mekaanista energiaa noin $6{,}6\,\text{MJ}$. Hevosvoiman arvo $735{,}5\,\text{W}$ on MAFY-taulukosta (yksikkömuunnoksia); eri taulukoiden arvot poikkeavat hieman toisistaan, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Karkea arvio: $3{,}7\,\text{kW} \cdot 1800\,\text{s} \approx 6{,}7\,\text{MJ}$. Teho on noin $3{,}7\,\text{kW}$, vähän vedenkeittimen tehoa suurempi, ja puolessa tunnissa energiaa muuntuu noin $1{,}8\,\text{kWh}$, mikä on järkevä määrä.
+**Järkevyys:** Karkea arvio: $3{,}7\,\text{kW} \cdot 1800\,\text{s} \approx 6{,}7\,\text{MJ}$. Teho on noin $3{,}7\,\text{kW}$, lähes kaksi kertaa vedenkeittimen tehon suuruinen, ja puolessa tunnissa energiaa muuntuu noin $1{,}8\,\text{kWh}$, mikä on järkevä määrä.
 
 ## fy2-3-L1-10
 **Annettu:** kuvaajasta luetut pisteet: suora A kulkee pisteiden $(40\,\text{s};\ 60\,\text{kJ})$ ja $(80\,\text{s};\ 120\,\text{kJ})$ kautta, suora B pisteiden $(0\,\text{s};\ 0\,\text{kJ})$ ja $(80\,\text{s};\ 40\,\text{kJ})$ kautta

@@ -36,7 +36,7 @@ $$, three significant figures like the half-life.
 **Conversions:** Finally $1\,\text{Sv} = 1000\,\text{mSv}$.
 **Substitution:** $1047.6\,\tfrac{\text{Bq}}{\text{kg}} \cdot 5.0\,\text{kg} = 5238\,\text{Bq}$ is eaten, so $H = 5238\,\text{Bq} \cdot 1.3 \cdot 10^{-8}\,\tfrac{\text{Sv}}{\text{Bq}} = 6.81 \cdot 10^{-5}\,\text{Sv} = 6.81 \cdot 10^{-5} \cdot 1000\,\text{mSv} = 0.0681\,\text{mSv}$. The share is $0.0681\,\text{mSv} : 5.9\,\text{mSv} = 0.0115 = 1.15\,\%$.
 **Answer:** The mushroom picker gets a dose of about $0.068\,\text{mSv}$ from the mushrooms, two significant figures like the mass $5.0\,\text{kg}$ and the dose coefficient. It is about $1\,\%$ of the average annual dose of a person in Finland.
-**Reasonableness:** The dose equals about seven dental X-ray images, each with a dose of about $0.01\,\text{mSv}$. It is small compared with the average share of radon, about $3\,\text{mSv}$, which fits the fact that mushrooms are only a small source of dose in Finland.
+**Reasonableness:** The dose equals about seven dental X-ray images, each with a dose of about $0.01\,\text{mSv}$. It is small compared with the average share of radon, about $4\,\text{mSv}$, which fits the fact that mushrooms are only a small source of dose in Finland.
 
 ### d)
 **Given:** concentration $A = 1047.6\,\text{Bq}$ in one kilogram (part b), $T_{1/2} = 30.1\,\text{a}$, $1\,\text{a} = 3.156 \cdot 10^{7}\,\text{s}$, mass of an atom $m_\text{a} = 137\,\text{u}$, $1\,\text{u} = 1.66 \cdot 10^{-27}\,\text{kg}$

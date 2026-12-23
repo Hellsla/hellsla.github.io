@@ -188,7 +188,7 @@ new p5((p) => {
     const ticks = narrow ? [0, 8, 16] : [0, 4, 8, 12, 16];
     for (const e of ticks) { p.stroke(...INKC); p.strokeWeight(1.5 * U); p.line(X(e), L.ax, X(e), L.ax + 5); lab(`$${e}$`, X(e), L.ax + fh * 1.05, 'c', fh, MUTEDC); }
     lab('$E\\ (\\text{J})$', 12, L.ax + fh * 1.05, 'l', fh, INKC);
-    const vals = [[Ek, EK_C, '$E_\\text{k}$'], [Ep, EP_C, '$E_\\text{p}$'], [Em, EM_C, '$E_\\text{mek}$']];
+    const vals = [[Ek, EK_C, '$E_\\text{k}$'], [Ep, EP_C, '$E_\\text{p}$'], [Em, EM_C, __('emek')]];
     vals.forEach(([e, col, name], i) => {
       const y = L.rows[i];
       if (X(e) - L.bx0 > 0.5) {                                            // the bar: its colour lit from above, a thin darker edge

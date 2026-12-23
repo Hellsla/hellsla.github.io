@@ -1,0 +1,83 @@
+{
+ "v": 1,
+ "nimi": "Net force along a line",
+ "variantit": {
+  "res-n": {
+   "tilanne": {
+    "laatikko": "A crate is pushed horizontally across a floor with a force of ${{f1}}\\,\\text{N}$ to the right. Sliding friction opposes the motion with a force of ${{f2}}\\,\\text{N}$ to the left. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "lapset": "Two children pull the same rope in opposite directions. One pulls with a force of ${{f1}}\\,\\text{N}$ to the right and the other with a force of ${{f2}}\\,\\text{N}$ to the left. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "kelkka": "A sledge is pulled over snow with a force of ${{f1}}\\,\\text{N}$ forwards. Friction and air resistance oppose the motion with a total force of ${{f2}}\\,\\text{N}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive."
+   },
+   "kysymys": "Calculate the magnitude of the net force in $\\text{N}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F_1={{f1}}\\,\\text{N}$, $F_2={{f2}}\\,\\text{N}$. Asked: the magnitude of the net force $\\Sigma F$ in $\\text{N}$.",
+    "**Principle.** When two forces act along the same line in opposite directions, the magnitude of the net force is the larger force minus the smaller force. The net force points in the direction of the larger force.",
+    "**Formula.** $\\Sigma F=F_1-F_2$",
+    "**Conversions.** Not needed: all the forces are in newtons.",
+    "**Substitution.** $\\Sigma F={{f1}}\\,\\text{N}-{{f2}}\\,\\text{N}$",
+    "**Answer.** $\\Sigma F={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the net force ${{a}}\\,\\text{N}$ is smaller than the larger force ${{f1}}\\,\\text{N}$, because the opposing force reduces it, and $ {{a}}\\,\\text{N}+{{f2}}\\,\\text{N}={{f1}}\\,\\text{N}$."
+   ]
+  },
+  "res-kn": {
+   "tilanne": {
+    "kuorma": "The road pushes a lorry forwards through its driving wheels with a force of ${{f1}}\\,\\text{kN}$. Rolling resistance and air resistance oppose the motion with a total force of ${{f2}}\\,\\text{kN}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "hinaaja": "A tug pulls a barge forwards with a force of ${{f1}}\\,\\text{kN}$. Water resistance opposes the motion with a force of ${{f2}}\\,\\text{kN}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "traktori": "A tractor pulls a trailer forwards with a force of ${{f1}}\\,\\text{kN}$. Resistive forces oppose the motion with a total force of ${{f2}}\\,\\text{kN}$ backwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive."
+   },
+   "kysymys": "Calculate the magnitude of the net force in $\\text{kN}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F_1={{f1}}\\,\\text{kN}$, $F_2={{f2}}\\,\\text{kN}$. Asked: the magnitude of the net force $\\Sigma F$ in $\\text{kN}$.",
+    "**Principle.** When two forces act along the same line in opposite directions, the magnitude of the net force is the larger force minus the smaller force. The net force points in the direction of the larger force.",
+    "**Formula.** $\\Sigma F=F_1-F_2$",
+    "**Conversions.** Not needed: both forces are in kilonewtons and the answer is wanted in kilonewtons.",
+    "**Substitution.** $\\Sigma F={{f1}}\\,\\text{kN}-{{f2}}\\,\\text{kN}$",
+    "**Answer.** $\\Sigma F={{a}}\\,\\text{kN}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the net force ${{a}}\\,\\text{kN}$ is smaller than the larger force ${{f1}}\\,\\text{kN}$, because the opposing force reduces it, and $ {{a}}\\,\\text{kN}+{{f2}}\\,\\text{kN}={{f1}}\\,\\text{kN}$."
+   ]
+  },
+  "res-sama": {
+   "tilanne": {
+    "lapset": "Two children push the same crate in the same direction. One pushes with a force of ${{f1}}\\,\\text{N}$ and the other with a force of ${{f2}}\\,\\text{N}$. The other forces cancel each other.",
+    "kaverit": "Two friends pull the same sledge in the same direction. One pulls with a force of ${{f1}}\\,\\text{N}$ and the other with a force of ${{f2}}\\,\\text{N}$. The other forces cancel each other.",
+    "kelkka": "A sledge is pulled forwards with a force of ${{f1}}\\,\\text{N}$ and at the same time pushed from behind with a force of ${{f2}}\\,\\text{N}$. The other forces cancel each other."
+   },
+   "kysymys": "Calculate the magnitude of the net force of these two forces in $\\text{N}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F_1={{f1}}\\,\\text{N}$, $F_2={{f2}}\\,\\text{N}$. Asked: the magnitude of the net force $\\Sigma F$ in $\\text{N}$.",
+    "**Principle.** When two forces act along the same line in the same direction, they add up and the net force is the sum of the forces. It points in the direction of the forces.",
+    "**Formula.** $\\Sigma F=F_1+F_2$",
+    "**Conversions.** Not needed: all the forces are in newtons.",
+    "**Substitution.** $\\Sigma F={{f1}}\\,\\text{N}+{{f2}}\\,\\text{N}$",
+    "**Answer.** $\\Sigma F={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the net force ${{a}}\\,\\text{N}$ is greater than either force alone, which fits forces acting in the same direction."
+   ]
+  },
+  "res-tuntematon": {
+   "tilanne": {
+    "laatikko": "A crate is pushed across a floor with a force of ${{f1}}\\,\\text{N}$ to the right. Sliding friction acts to the left. The net force on the crate is ${{fk}}\\,\\text{N}$ to the right. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "karry": "A shopping trolley is pushed across a floor with a force of ${{f1}}\\,\\text{N}$ forwards. Resistive forces act backwards. The net force on the trolley is ${{fk}}\\,\\text{N}$ forwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive.",
+    "kelkka": "A sledge is pulled over snow with a force of ${{f1}}\\,\\text{N}$ forwards. Friction and air resistance act backwards. The net force on the sledge is ${{fk}}\\,\\text{N}$ forwards. Call the first force $F_1$ and the opposing force $F_2$. The direction of $F_1$ is taken as positive."
+   },
+   "kysymys": "Calculate the magnitude of the opposing force $F_2$ in $\\text{N}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F_1={{f1}}\\,\\text{N}$, $\\Sigma F={{fk}}\\,\\text{N}$. Asked: the magnitude of the opposing force $F_2$ in $\\text{N}$.",
+    "**Principle.** When two forces act along the same line in opposite directions, the net force is the larger force minus the smaller force. When the net force and the larger force are known, the smaller force is found by subtracting the net force from the larger force.",
+    "**Formula.** $\\Sigma F=F_1-F_2\\ \\Rightarrow\\ F_2=F_1-\\Sigma F$",
+    "**Conversions.** Not needed: all the forces are in newtons.",
+    "**Substitution.** $F_2={{f1}}\\,\\text{N}-{{fk}}\\,\\text{N}$",
+    "**Answer.** $F_2={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $F_1-F_2={{f1}}\\,\\text{N}-{{a}}\\,\\text{N}={{fk}}\\,\\text{N}$, which is the given net force. The opposing force is smaller than $F_1$, because the net force points in the direction of $F_1$."
+   ]
+  }
+ },
+ "virheet": {
+  "res-n-summa": "The magnitudes of opposite forces are not added. When the forces act in opposite directions, subtract the smaller from the larger: $\\Sigma F=F_1-F_2$.",
+  "res-n-vain-f1": "The opposing force $F_2$ is missing. The net force is the effect of both forces together: $\\Sigma F=F_1-F_2$.",
+  "res-kn-summa": "The magnitudes of opposite forces are not added. When the forces act in opposite directions, subtract the smaller from the larger: $\\Sigma F=F_1-F_2$.",
+  "res-kn-vain-f1": "The opposing force $F_2$ is missing. The net force is the effect of both forces together: $\\Sigma F=F_1-F_2$.",
+  "res-sama-vain-f1": "One of the forces is missing. When the forces act in the same direction, both are counted: $\\Sigma F=F_1+F_2$.",
+  "res-tuntematon-summa": "The net force is smaller than $F_1$, so $F_2$ cannot be a sum. Solve from $\\Sigma F=F_1-F_2$: $F_2=F_1-\\Sigma F$.",
+  "res-tuntematon-vain-f1": "The net force is missing from the calculation. The opposing force is the part of $F_1$ that does not become the net force: $F_2=F_1-\\Sigma F$."
+ }
+}

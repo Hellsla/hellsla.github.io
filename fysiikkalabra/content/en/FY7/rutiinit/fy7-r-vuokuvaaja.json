@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Induced voltage from a flux graph",
+ "variantit": {
+  "nouseva": {
+   "tilanne": {
+    "kela": "The graph shows the magnetic flux through one turn. The coil has ${{N}}$ turns."
+   },
+   "kysymys": "How large is the voltage induced in the coil between $0$ and $400\\,\\text{ms}$? Answer in $\\text{V}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $N={{N}}$, the graph $\\Phi(t)$. Asked: the magnitude of the induced voltage $e$.",
+    "**Principle.** By the law of induction the voltage is the number of turns times the change of flux divided by the time. The change of flux and the time are read from the graph.",
+    "**Formula.** $e=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}$",
+    "**Conversions.** From the graph: $|\\Delta\\Phi|=12\\,\\text{mWb}=0.012\\,\\text{Wb}$ and $\\Delta t=0.40\\,\\text{s}$.",
+    "**Substitution.** $e={{N}}\\cdot\\dfrac{0.012\\,\\text{Wb}}{0.40\\,\\text{s}}$",
+    "**Answer.** $e={{a}}\\,\\text{V}$. The values read from the graph have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The steeper the graph, the larger the voltage. On the horizontal part the voltage is zero."
+   ],
+   "kuva_alt": "Graph of magnetic flux against time. The flux rises uniformly from zero to 12 mWb between 0 and 400 ms, stays at 12 mWb between 400 and 600 ms and falls uniformly to zero between 600 and 800 ms."
+  },
+  "laskeva": {
+   "tilanne": {
+    "kela": "The graph shows the magnetic flux through one turn. The coil has ${{N}}$ turns."
+   },
+   "kysymys": "How large is the voltage induced in the coil between $600$ and $800\\,\\text{ms}$? Answer in $\\text{V}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $N={{N}}$, the graph $\\Phi(t)$. Asked: the magnitude of the induced voltage $e$.",
+    "**Principle.** By the law of induction the voltage is the number of turns times the change of flux divided by the time. The change of flux and the time are read from the graph.",
+    "**Formula.** $e=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}$",
+    "**Conversions.** From the graph: $|\\Delta\\Phi|=12\\,\\text{mWb}=0.012\\,\\text{Wb}$ and $\\Delta t=0.20\\,\\text{s}$.",
+    "**Substitution.** $e={{N}}\\cdot\\dfrac{0.012\\,\\text{Wb}}{0.20\\,\\text{s}}$",
+    "**Answer.** $e={{a}}\\,\\text{V}$. The values read from the graph have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The steeper the graph, the larger the voltage. On the horizontal part the voltage is zero."
+   ],
+   "kuva_alt": "Graph of magnetic flux against time. The flux rises uniformly from zero to 12 mWb between 0 and 400 ms, stays at 12 mWb between 400 and 600 ms and falls uniformly to zero between 600 and 800 ms."
+  },
+  "tasainen": {
+   "tilanne": {
+    "kela": "The graph shows the magnetic flux through one turn. The coil has many turns."
+   },
+   "kysymys": "How large is the voltage induced in the coil between $400$ and $600\\,\\text{ms}$?",
+   "vaihtoehdot": {
+    "nolla": "$0\\,\\text{V}$, because the flux does not change.",
+    "suuri": "At its greatest, because the flux is at its greatest.",
+    "sama": "The same as between $0$ and $400\\,\\text{ms}$."
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the graph $\\Phi(t)$. Asked: the voltage between $400$ and $600\\,\\text{ms}$.",
+    "**Principle.** A voltage is induced only when the magnetic flux changes.",
+    "**Formula.** $e=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}$",
+    "**Conversions.** Not needed.",
+    "**Substitution.** The flux stays at $12\\,\\text{mWb}$, so $\\Delta\\Phi=0$.",
+    "**Answer.** $e=0\\,\\text{V}$.",
+    "**Reasonableness.** The voltage depends on the rate of change of the flux, not on its size."
+   ],
+   "kuva_alt": "Graph of magnetic flux against time. The flux rises uniformly from zero to 12 mWb between 0 and 400 ms, stays at 12 mWb between 400 and 600 ms and falls uniformly to zero between 600 and 800 ms."
+  }
+ },
+ "virheet": {
+  "nouseva-N-puuttuu": "There are many turns: multiply the voltage of one turn by the number of turns.",
+  "nouseva-koko-aika": "Use only the length of the asked time interval, not the time of the whole graph.",
+  "laskeva-N-puuttuu": "There are many turns: multiply the voltage of one turn by the number of turns.",
+  "laskeva-koko-aika": "Use only the length of the asked time interval, not the time of the whole graph."
+ }
+}

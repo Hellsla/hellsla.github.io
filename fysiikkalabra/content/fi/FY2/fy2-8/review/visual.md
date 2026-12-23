@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 5218d1d40f22f48b
+CONTENT-HASH: d68e9dd76371bcd5
 
 ## Blocking
 
 ## Polish
-- [Minor] simulation canvas — moving waves can pass over the words "Aurinko" and "ilmakehä" for a moment (as before, the redraw adds a soft glow around waves); no change needed.
+- [Minor] fy2-8-sim-390 — the "+15 °C" tick labels cross the thermometer panel's left edge and "ilmakehä" has low contrast on the blue — widen the panel; lighten the label's backing.
 
 ## Checked
-- Delta (sim.js drawing only): extra-fy2-8-c-0-390, c-560-390, c-280-1280, c-420-1280, c-560-1280, koko-360. Shaded atoms, Sun glow, stars, hills, ground and thermometer are all legible. Labels, legend and thermometer ticks read clearly, and the stars avoid the words. The 360 px whole simulation and the controls below it are intact.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+batch delta review: fig-1..7-390, sim-390, fig-row-1280, theory-1280 (1-4), open-exit-1280

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fbfcc5c6075f9d9d
+CONTENT-HASH: d0976b1c11125357
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json fy1-6-L1-10 option $10^{3}\,\text{m/s}$ — feedback mixes cm/s into an m/s option; fine, but say "luku 1962 jäi, vaikka yksikkö oli cm/s" more plainly.
+- [Minor] exercises.json fy1-6-L1-09 — "Kuinka monen sekunnin kuluttua" does not say from when — add "pudotuksen alkamisesta".
 
 ## Checked
-- fy1-6-open-exercises-1280-9 (task solution: assumptions, chain, answer, check). Units LaTeX, rows aligned, no clipping; short options fit 360 px. Option-feedback capture of 1280-8 not opened; options are short $10^{n}\,\text{m/s}$.
+- Delta: fi-easy-fy1-6-L1-10-390.png and -1280.png: the new order-of-magnitude rule reads correctly, $3$ in LaTeX, clean wrapping, no clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

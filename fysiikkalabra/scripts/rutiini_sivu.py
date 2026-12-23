@@ -18,14 +18,14 @@ a number is written in the language's own way, so the author puts the dollar sig
 
   python scripts/rutiini_sivu.py check     the text files against their templates (every variant, context and error has its text)
 """
-import json, pathlib, re, sys
+import concurrent.futures, hashlib, json, multiprocessing, os, pathlib, re, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import rutiini, mathlayout
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEXT_KEYS = ("title", "new", "counter", "sn_note", "clear")      # lang/<lang>.json "rutiini" (T1-T3, T6, T7; the others are existing texts)
 JS_KEYS = ("correct", "check_number", "check_near", "check_magnitude", "check_mistake_sign", "check_mistake_magnitude", "check_mistake_time",
-           "check_mistake_kelvin", "check_retry", "check_give_up")   # the existing texts of the answer check (lang/<lang>.json "js"), used as they are
+           "check_mistake_kelvin", "check_mistake_unit", "check_mistake_dim", "check_unit_unknown", "check_retry", "check_give_up")   # the existing texts of the answer check (lang/<lang>.json "js"), used as they are
 LANGS = ("fi", "en", "fi-easy")
 KEEP = 20                         # the counter looks at the last twenty tasks (decision 6)
 
@@ -133,10 +133,13 @@ def problems(tpl, txt):
         steps = t.get("ratkaisu")
         if not (isinstance(steps, list) and len(steps) == 7 and all(isinstance(s, str) and s.strip() for s in steps)):
             out.append(f"{tpl['id']}/{v['id']}: ratkaisu must have the seven steps of rule 7")
+        taken = sorted(set(v["muuttujat"]) & {"a", "sn"})
+        if taken: out.append(f"{tpl['id']}/{v['id']}: a variable may not be named {taken}: {{{{a}}}} and {{{{sn}}}} are the answer's")
         known = set(v["muuttujat"]) | {"a", "sn"}
         blob = json.dumps(t, ensure_ascii=False)
         import re
         bad = sorted(set(re.findall(r"\{\{(\w+)\}\}", blob)) - known)
+        if re.search(r"\\\\text\{[^}]*[\u00b7\u22c5]", blob): out.append(f"{tpl['id']}/{v['id']}: a middle dot inside \\text{{...}} is drawn as a red macro; write \\text{{J}}\\cdot\\text{{K}}")
         if bad: out.append(f"{tpl['id']}/{v['id']}: placeholders that name nothing: {bad}")
         for e in v.get("virheet", []):
             if e["id"] not in txt.get("virheet", {}): out.append(f"{tpl['id']}/{v['id']}: no feedback for the error {e['id']}")
@@ -148,10 +151,47 @@ _TABLES = {}   # template content -> its table: generating one takes seconds (ru
 
 def table_json(tpl):
     """The instance table of a template in the compact form the script reads: per variant its answer unit, check and rows
-    [context, {variable: value}, answer, sn, [[error id, value], ...]]. Memoised by the template's content."""
-    key = json.dumps(tpl, sort_keys=True, ensure_ascii=False, default=str)
-    if key not in _TABLES: _TABLES[key] = _table_json(tpl)
+    [context, {variable: value}, answer, sn, [[error id, value], ...]]. Memoised by the template's content, and on disk (_cache_file)."""
+    key = _key(tpl)
+    if key not in _TABLES: _TABLES[key] = _cached(tpl)
     return _TABLES[key]
+
+
+def _key(tpl):
+    return json.dumps(tpl, sort_keys=True, ensure_ascii=False, default=str)
+
+
+def _cache_file(tpl):
+    """Where this template's table is kept between builds: a site build made each table again, and with 150 templates that took tens of minutes
+    in every build, also in the temporary roots the tests build. The name is a hash of everything the table is made from (the template, the unit
+    table, the generator and this module, the picture sizes), so a change to any of them gives a new file."""
+    h = hashlib.sha256(_key(tpl).encode())
+    for f in (rutiini.UNITS_FILE, rutiini.__file__, __file__): h.update(pathlib.Path(f).read_bytes())
+    h.update(json.dumps([rutiini.picture(v, tpl["kurssi"]) for v in tpl["varianttia"]], sort_keys=True, default=str).encode())
+    return pathlib.Path(tempfile.gettempdir()) / "ruukkilabra-rutiini" / f"{h.hexdigest()}.json"
+
+
+def _cached(tpl):
+    f = _cache_file(tpl)
+    try: return json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError): pass
+    table = _table_json(tpl)
+    f.parent.mkdir(parents=True, exist_ok=True)
+    part = f.with_name(f"{f.stem}.{os.getpid()}.part")
+    part.write_text(json.dumps(table, ensure_ascii=False), encoding="utf-8"); os.replace(part, f)   # whole or not at all
+    return json.loads(f.read_text(encoding="utf-8"))   # the same shape whether it was made now or read back
+
+
+def prewarm(codes, root=None):
+    """Makes the tables of the courses' publishable templates one per process, before the pages are written one after another."""
+    todo = []
+    for code in codes:
+        ok = set(published(code, root)[0])
+        todo += [tpl for tpl, _ in templates(code, root) if tpl["id"] in ok and _key(tpl) not in _TABLES]
+    workers = min(len(todo), os.cpu_count() or 1)
+    if workers > 1 and "fork" in multiprocessing.get_all_start_methods():
+        with concurrent.futures.ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("fork")) as pool:
+            for tpl, table in zip(todo, pool.map(_cached, todo)): _TABLES[_key(tpl)] = table
 
 
 def _table_json(tpl):
@@ -167,9 +207,25 @@ def _table_json(tpl):
     return out
 
 
+def english_ref(ref):
+    stem, ext = ref.rsplit(".", 1)
+    return f"{stem}.en.{ext}"
+
+
+def lang_picture(pic, lang):
+    """The picture a language's page shows: a picture with words has an English version <name>.en.<ext> beside it (101.1a)."""
+    if lang != "en": return pic
+    ref = english_ref(pic["src"])
+    f = rutiini.PICS / ref[len("pics/"):]
+    if not f.is_file(): return pic
+    w, h = rutiini.image_info(f)
+    return {"src": ref, "w": w, "h": h}
+
+
 def pictures(code, root=None):
-    """The picture files (pics/<course>/<file>) the course's templates use, for build.py to copy."""
-    return sorted({v["kuva"] for tpl, _ in templates(code, root) for v in tpl["varianttia"] if v.get("kuva")})
+    """The picture files (pics/<course>/<file>) the course's templates use, with their English versions, for build.py to copy."""
+    refs = {v["kuva"] for tpl, _ in templates(code, root) for v in tpl["varianttia"] if v.get("kuva")}
+    return sorted(refs | {english_ref(r) for r in refs if (rutiini.PICS / english_ref(r)[len("pics/"):]).is_file()})
 
 
 SHORT_MAX = 34   # a formula of fewer characters (with each {{value}} as five) stays in the sentence: the formula of a step, `E_\\text{p}=\\tfrac12kx^2`
@@ -200,16 +256,38 @@ def _stack_sums(tex):
         i = k
 
 
+_LEADING_PUNCT = re.compile(r"[.,;:]+(?=\s|$)")
+
+
+LINE_MAX = 20   # visible characters (mathlayout.vis_len): a formula this narrow fits a line of the solution box at 360 px and stays in its sentence (101.1a)
+_IMPLIES = re.compile(r"(?:\\ )?\s*\\Rightarrow(?![A-Za-z])\s*(?:\\ )?")
+
+
+def _rows(tex):
+    """The rows of a calculation; what follows \\Rightarrow is a row of its own, "P = E/t" / "⇒ t = E/P", never "⇒ t" / "= E/P", which lines
+    the result up under P as if it continued P's equality (101.1a)."""
+    head, *rest = _IMPLIES.split(tex)
+    rows = mathlayout.chain_rows(head.strip())
+    return rows and rows + [("", "\\Rightarrow " + r.strip()) for r in rest]
+
+
 def step_parts(step):
     """A model-solution step as the parts the page draws: a text, or {"h": html} for a long calculation as the rows of scripts/mathlayout.py
     (the same `eq-chain` the lesson pages use, so a long chain wraps on a phone instead of overflowing; 46.9, FY9's chains at 390 px). The formula
     is judged with its {{placeholders}} as five characters, since the values are drawn in the browser. A step with no long formula stays a string."""
     out, long_ = [], False
-    for part in _FORMULA.split(step):
+    parts = _FORMULA.split(step)
+    sole = not re.sub(r"\*\*[^*]*\*\*|\$[^$]+\$|[\s.,;:]", "", step) and len(_FORMULA.findall(step)) == 1   # the step is its label and one formula
+    for i, part in enumerate(parts):
         if part.startswith("$") and part.endswith("$") and len(part) > 2:
             tex = part[1:-1]
-            rows = mathlayout.chain_rows(tex) if len(re.sub(r"\{\{\w+\}\}", "00000", tex)) >= SHORT_MAX else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
+            drawn = re.sub(r"\{\{\w+\}\}", "00000", tex)
+            rows = _rows(tex) if len(drawn) >= SHORT_MAX and (sole or mathlayout.vis_len(drawn) > LINE_MAX) else None   # any calculation with a left side, not only mathlayout.is_long's: the values drawn later are longer than the placeholders
             if rows and rows[0][0]:
+                mark = _LEADING_PUNCT.match(parts[i + 1]) if i + 1 < len(parts) else None
+                if mark:                                             # the sentence mark goes inside the last row, never alone under the box (101.1a)
+                    rows[-1] = (rows[-1][0], rows[-1][1] + "\\text{" + mark.group() + "}")
+                    parts[i + 1] = parts[i + 1][mark.end():]
                 wide = mathlayout.chain_html(rows)
                 stacked = [(a, _stack_sums(b)) for a, b in rows]
                 html = wide if stacked == rows else (wide.replace('class="eq-chain', 'class="eq-chain mj-wide', 1)
@@ -230,7 +308,10 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up="")
         if ok is not None and tpl["id"] not in ok: continue
         txt = load_texts(code, lang, tpl["id"], text_root)
         if txt is None: continue
-        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table_json(tpl), "tekstit": {k: dict(v, ratkaisu=[step_parts(x) for x in v["ratkaisu"]]) if "ratkaisu" in v else v for k, v in txt["variantit"].items()}, "virheet": txt.get("virheet", {})})
+        table = table_json(tpl)
+        if lang == "en":
+            table = [dict(v, kuva=list(lang_picture(dict(zip(("src", "w", "h"), v["kuva"])), lang).values())) if v.get("kuva") else v for v in table]
+        cards.append({"id": tpl["id"], "nimi": txt["nimi"], "varianttia": table, "tekstit": {k: dict(v, ratkaisu=[step_parts(x) for x in v["ratkaisu"]]) if "ratkaisu" in v else v for k, v in txt["variantit"].items()}, "virheet": txt.get("virheet", {})})
     if not cards: return None
     js = {k: T("js." + k) for k in JS_KEYS}
     ui = {k: T("rutiini." + k) for k in TEXT_KEYS}
@@ -239,8 +320,9 @@ def data(code, lang, T, tpls=None, root=None, text_root=None, gate=False, up="")
 
 
 # Chapters that link to the course's routine page (work queue 46.6, teacher's decision 10 of the plan, T4): FY1 chapters fy1-2 and fy1-5...fy1-7 only,
-# although a template's `luvut` names more (fy1-1, fy1-3); a chapter outside the list gets no link until the teacher says so.
-LINK_LUVUT = {"FY1": ("fy1-2", "fy1-5", "fy1-6", "fy1-7")}
+# although a template's `luvut` names more (fy1-1, fy1-3); a chapter outside the list gets no link until the teacher says so. FY2: B 531 (101.1a).
+LINK_LUVUT = {"FY1": ("fy1-2", "fy1-5", "fy1-6", "fy1-7"), "FY2": ("fy2-3", "fy2-4", "fy2-5", "fy2-7", "fy2-8"),
+              **{f"FY{m}": tuple(f"fy{m}-{n}" for n in range(1, 18)) for m in range(3, 9)}}   # 103.1: every chapter; a link only where a template on the page names it
 
 
 def lesson_links(code, d, tpls=None, root=None):

@@ -108,7 +108,7 @@
    "type": "sim",
    "text": "One charged particle in a magnetic field. Choose the view, the particle, its speed and the field, and watch the orbit. The blue arrow is the velocity, the red one the force.",
    "howto": "*View: Uniform field* shows $\\overline{B}$ perpendicular to the page (⊗ into, ⊙ out of it): the particle circles. The checkbox *Electric field* adds a field $\\overline{E}$ in the page: the centre of the circle then drifts sideways, the same way for ions and electrons. Such drifts push the plasma outward in a ring (see the theory). *View: Field along the particle* shows the field from the side: the pitch angle $\\theta$ sets how much of the velocity is along the field; tick *Magnetic mirror* to make the field stronger at both ends. The canvas says how long one grid square is and how much time is slowed down. *Playback* changes only the animation speed.",
-   "model": "One particle only, with no collisions and no other particles; a real plasma has billions of interacting particles in every cubic millimetre. The particle is non-relativistic (the fastest speed in the simulation, $10^{7}\\ \\text{m/s}$, is $3.3\\ \\%$ of the speed of light). The uniform field is exact. In the mirror the field grows from $B_0$ in the middle to $B_{\\max} = 4B_0$ at the ends, and the motion is computed with the guiding-centre model, which conserves the magnetic moment $m v_{\\perp}^2 / (2B)$. All readings are model values, not measurements.",
+   "model": "One particle only, with no collisions and no other particles; a real plasma has hundreds of billions of interacting particles in every cubic millimetre. The particle is non-relativistic (the fastest speed in the simulation, $10^{7}\\ \\text{m/s}$, is $3.3\\ \\%$ of the speed of light). The uniform field is exact. In the mirror the field grows from $B_0$ in the middle to $B_{\\max} = 4B_0$ at the ends, and the motion is computed with the guiding-centre model, which conserves the magnetic moment $m v_{\\perp}^2 / (2B)$. All readings are model values, not measurements.",
    "calc": "$r = mv_{\\perp}/(|q|B)$ and $T = 2\\pi m/(|q|B)$ with CODATA masses (proton $1.673 \\cdot 10^{-27}\\ \\text{kg}$, deuteron $3.344 \\cdot 10^{-27}\\ \\text{kg}$, alpha particle $6.645 \\cdot 10^{-27}\\ \\text{kg}$ with $q = 2e$, electron $9.109 \\cdot 10^{-31}\\ \\text{kg}$) and $e = 1.602 \\cdot 10^{-19}\\ \\text{C}$. In the side view $v_{\\parallel} = v\\cos\\theta$ and $v_{\\perp} = v\\sin\\theta$. The mirror ratio is $B_{\\max} : B_0 = 4$."
   },
   {
@@ -392,7 +392,7 @@
    "prompt": "A student writes: “An electron and a proton move at the same speed perpendicular to the same field. The electron has the same charge, so it moves on a circle of the same size, only the other way round.” What is wrong?",
    "choices": [
     {
-     "text": "The electron's circle is 1836 times smaller, not larger.",
+     "text": "The electron's circle is 1836 times smaller, not the same size.",
      "correct": true,
      "feedback": "Right. The size of the charge is the same, but $r = mv/(|q|B)$ depends on the mass too. In the simulation at $2.0 \\cdot 10^{6}\\ \\text{m/s}$ and $1.0\\ \\text{T}$ the proton circles at $20.9\\ \\text{mm}$, the electron at about $0.011\\ \\text{mm}$."
     },

@@ -85,7 +85,7 @@ expect("check 11: a translation of a chapter without a map is silent", needs.lan
 del needs.modules, needs.cards, needs.math_topics
 import importlib; importlib.reload(needs)
 topics = needs.math_topics()
-expect("the registry holds the four approved pilot topics with every language", sorted(topics) == ["potenssit", "toisen-asteen-yhtalo", "trigonometria-suorakulmainen", "vektorit"]
+expect("the registry holds the six approved topics with every language", sorted(topics) == ["logaritmi", "potenssit", "sinifunktio", "toisen-asteen-yhtalo", "trigonometria-suorakulmainen", "vektorit"]
        and all(all(t.get(k) for k in ("fi", "en", "fi-easy")) for t in topics.values()))
 cm = needs.cards()
 expect("cards: 600+ with a chapter that exists", len(cm) > 600 and all(l in needs.lesson_slots() for l in cm.values() if l), len(cm))
@@ -162,6 +162,14 @@ expect("migrate: the field lands after prerequisites and the file stays valid JS
 r3 = needs._insert_after_prerequisites(CUR, "a1-3", [row("a1-1")])
 expect("migrate: an empty prerequisites list on one line works", r3 and json.loads(r3)["A1"]["lessons"][1]["prior"] == [row("a1-1")], r3)
 expect("migrate: a chapter that has the field, or none, is left alone", needs._insert_after_prerequisites(r2, "a1-2", [row("a1-1")]) is None and needs._insert_after_prerequisites(CUR, "a1-9", []) is None)
+
+# 82.3b: a Pohjatiedot line finds its chapter when the chapter's title ends in a formula
+import inquiry
+for ref, title in (("Polttoaineet ja lämpöarvo", "Polttoaineet ja lämpöarvo $E = Hm$"), ("Teho", "Teho: $P = \\Delta E/\\Delta t$"),
+                   ("Polttoaineet ja  lämpöarvo", "Polttoaineet ja lämpöarvo $E = Hm$"), ("Paine", "Paine")):
+    expect(f"title: '{ref}' names '{title}'", inquiry.same_title(ref, title), inquiry.title_keys(title))
+expect("title: a part of a title does not name it", not inquiry.same_title("Polttoaineet", "Polttoaineet ja lämpöarvo $E = Hm$"))
+expect("title: a formula alone leaves no empty name", "" not in inquiry.title_keys("$E = Hm$"))
 
 print(f"\n{len(failures)} failures" if failures else "\nall passed")
 sys.exit(1 if failures else 0)

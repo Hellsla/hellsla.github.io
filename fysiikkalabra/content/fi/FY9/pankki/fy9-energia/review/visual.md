@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 41986d3b04e94744
+CONTENT-HASH: 981fb379da41f8aa
 
-Kierros 2 (delta). Muutetut kohdat p-12, p-18 ja p-28 tarkistettu fi, en ja fi-easy: LaTeX (`\,\%`, `1 \cdot 10 \cdot 10`, `1{,}5\,\text{kW}`), desimaalipilkku/piste ja pyöristyslause ovat kunnossa ja kolme kieltä vastaavat toisiaan. JSON jäsentyy. Kuvaosuus 11/28 (39 %), yli 25 %.
+Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
 ## Blocking
-(ei mitään)
+None.
 
 ## Polish
-(ei mitään)
+None.
+
+## Checked
+- Changed bank lines in fi, en, fi-easy; for p-5 the new figure capture (shots/p5-new.png, fi, 390 px) and the en label translation in the figure source.

@@ -26,7 +26,7 @@ progressive hints, the model answer, the reflection shows the stored prediction,
 360 px viewport without horizontal overflow. The physics itself (W = F s, P = W / t) is asserted by
 tests/sims/fy3-2.json through test_sims.py, not here. What these tests prove is that the mechanics behave;
 whether the sequence teaches is for the classroom evaluation (docs/inquiry.md)."""
-import copy, html as _h, json, os, pathlib, re, subprocess, sys, tempfile, shutil
+import ast, copy, html as _h, json, os, pathlib, re, subprocess, sys, tempfile, shutil
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import inquiry
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -552,13 +552,13 @@ check("sim activity: a long text from before 2026-10-26 goes behind one box", le
 # a lesson without inquiry.json renders in the classic layout: build a copy of fy3-2 without the file in a temporary root
 with tempfile.TemporaryDirectory() as tmp:
     troot = pathlib.Path(tmp)
-    for n in ("templates", "lang", "curriculum.json", "competencies.json", "glossary.json"):
+    for n in ("templates", "lang", "yo", "curriculum.json", "competencies.json", "glossary.json"):
         src = ROOT / n
         if src.is_dir(): shutil.copytree(src, troot / n)
         elif src.exists(): shutil.copy(src, troot / n)
     shutil.copytree(folder, troot / "content/fi/FY3/fy3-2", ignore=shutil.ignore_patterns("review", "packet-*"))
     shutil.copytree(ROOT / "lessons/FY3/fy3-2", troot / "lessons/FY3/fy3-2", ignore=shutil.ignore_patterns("__pycache__"))
-    shutil.copytree(ROOT / "assets/pics/fy3", troot / "assets/pics/fy3")   # the lesson's photograph and its credit (photos.json)
+    shutil.copytree(ROOT / "assets/pics", troot / "assets/pics")   # the lesson's photograph and its credit; every build draws all courses' routine pages and their pictures
     (troot / "content/fi/FY3/fy3-2/inquiry.json").unlink(); (troot / "content/fi/FY3/fy3-2/lesson.md").write_text(named)
     env = {**os.environ, "FYSIIKKALABRA_ROOT": tmp}
     r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-2"], capture_output=True, text=True, cwd=ROOT, env=env)
@@ -587,6 +587,17 @@ check("option order is deterministic and keeps every option", o1 == o2 and sorte
 check("'ei ole virhettä' stays last", o1[-1]["text"].startswith("Laskussa ei ole"))
 places = {[c.get("correct", False) for c in inquiry.choice_order(opts, "fy3-2", f"q{k}")].index(True) for k in range(20)}
 check("the correct option moves from question to question", len(places) >= 3, str(places))
+
+# the two staged examples of a lesson (fy5-14, teacher B 719): the second one is revealed step by step too.
+# build.py builds the site when imported, so only the names this check needs are read from its source.
+_need = {"STEP", "DEEPER", "example_heading", "staged_example"}
+_ns = {"re": re, "T": inquiry.T}
+_tree = ast.parse((ROOT / "scripts/build.py").read_text())
+exec(compile(ast.Module([n for n in _tree.body if getattr(n, "name", None) in _need
+                         or isinstance(n, ast.Assign) and getattr(n.targets[0], "id", None) in _need], []), "build.py", "exec"), _ns)
+for _name, _h2 in (("Finnish", "<h2>Syventävä esimerkki</h2>"), ("another language", '<h2 data-section="Syventävä esimerkki">Extension example</h2>')):
+    _html = _ns["staged_example"]("".join(f"{h}<p>T.</p>\n<!-- vaihe -->\n<p>Tulos.</p>" for h in ("<h2>Esimerkki</h2>", _h2)))
+    check(f"`## Esimerkki` and a second example headed in {_name} are both staged", _html.count('<div class="worked" data-steps="1">') == 2 and _h2 in _html, _html)
 
 r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-2"], capture_output=True, text=True, cwd=ROOT)
 check("pilot builds", r.returncode == 0, (r.stdout + r.stderr)[-300:])
@@ -821,13 +832,13 @@ check("predict: an experiment without the field renders as before", "exp-predict
 # the page: a copy of fy3-2 whose exp-1 asks for W at s = 20 m (hidden until locked) and whose exp-2 asks for P near zero
 with tempfile.TemporaryDirectory() as tmp:
     troot = pathlib.Path(tmp)
-    for n in ("templates", "lang", "curriculum.json", "competencies.json", "glossary.json"):
+    for n in ("templates", "lang", "yo", "curriculum.json", "competencies.json", "glossary.json"):
         src = ROOT / n
         if src.is_dir(): shutil.copytree(src, troot / n)
         elif src.exists(): shutil.copy(src, troot / n)
     shutil.copytree(folder, troot / "content/fi/FY3/fy3-2", ignore=shutil.ignore_patterns("review", "packet-*"))
     shutil.copytree(ROOT / "lessons/FY3/fy3-2", troot / "lessons/FY3/fy3-2", ignore=shutil.ignore_patterns("__pycache__"))
-    shutil.copytree(ROOT / "assets/pics/fy3", troot / "assets/pics/fy3")
+    shutil.copytree(ROOT / "assets/pics", troot / "assets/pics")   # the lesson's photograph and its credit; every build draws all courses' routine pages and their pictures
     d = copy.deepcopy(good)
     act(d, "exp-1")["predict"] = dict(_pr)
     act(d, "exp-2")["predict"] = {"key": "P", "unit": "W", "tolerance": 0.05, "abs": 0.2, "prompt": "Arvioi teho $P$."}

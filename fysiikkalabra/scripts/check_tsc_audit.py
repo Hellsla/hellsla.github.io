@@ -13,8 +13,12 @@ For every page of the unit (Mission Control, Flight Plan, Mission Projects, Book
   speed      at 390 and 1280 px: largest contentful paint and layout shift (a local, unthrottled measure with a loose limit)
 
 Usage: python scripts/check_tsc_audit.py [--dir site|preview] [--pages TSC.html,...] [--widths 360,1280] [--quick]
-Exit status 1 on any finding. --quick tests the five unit pages and lessons 1 and 16 only."""
-import pathlib, sys, json
+       [--step-timeout 90]
+Exit status 1 on any finding. --quick tests the five unit pages and lessons 1 and 16 only.
+A step (one page at one width, or one speed measure) that takes longer than --step-timeout seconds ends the run with exit
+status 1 and names the step: page.evaluate, keyboard.press and close have no timeout of their own, so a stuck page or
+browser would otherwise wait until the CI job's time limit. Nothing is retried."""
+import pathlib, sys, json, os, threading
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import jaksot
 from _browser import launch
@@ -31,6 +35,7 @@ files = list(dict.fromkeys([p["file"] for p in d["pages"]] + [v["file"] for v in
 if opt("--pages"): files = opt("--pages").split(",")
 elif "--quick" in args: files = files[:5] + ["transatlantic-lesson-1.html", "transatlantic-lesson-16.html"]
 LCP_LIMIT_MS, CLS_LIMIT = 2500, 0.1
+STEP_TIMEOUT_S = float(opt("--step-timeout", "90"))
 
 # one script gathers every static measure of the open page; Python only judges the numbers
 GATHER = r"""() => {
@@ -87,11 +92,27 @@ PERF = r"""() => new Promise(res => { let lcp = 0, cls = 0;
 bad, notes = [], []
 def add(f, w, msg): bad.append(f"{f} @{w}: {msg}")
 
+_timer = None
+def step(name):
+    """Prints the step that starts and gives it STEP_TIMEOUT_S; step(None) disarms. os._exit, because the stuck Playwright call
+    cannot be interrupted from Python; findings so far are printed first so a hang hides none of them."""
+    global _timer
+    if _timer: _timer.cancel()
+    if name is None: return
+    print(f"step: {name}", flush=True)
+    def stuck():
+        print("\n".join(sorted(set(bad))))
+        print(f"TSC audit FAILED: stuck for {STEP_TIMEOUT_S:g} s at {name} (page or browser not responding)", flush=True)
+        os._exit(1)
+    _timer = threading.Timer(STEP_TIMEOUT_S, stuck); _timer.daemon = True; _timer.start()
+
 with sync_playwright() as pw:
+    step("start the browser")
     b = launch(pw)
     for w in WIDTHS:
         ctx = b.new_context(viewport={"width": w, "height": 900}); page = ctx.new_page()
         for f in files:
+            step(f"{f} @{w}")
             if not (OUT / f).is_file(): add(f, w, f"not built in {arg}/"); continue
             page.goto((OUT / f).as_uri(), wait_until="load")
             # scroll once so lazy pictures load before they are judged
@@ -130,17 +151,21 @@ with sync_playwright() as pw:
                     if not fz: continue
                     if fz["hidden"]: add(f, w, f"Tab stop {n + 1} {fz['d']} is invisible")
                     elif not fz["ring"]: add(f, w, f"Tab stop {n + 1} {fz['d']} shows no focus indicator")
+        step(f"close the browser context @{w}")
         ctx.close()
     # speed: a fresh context per page so nothing is cached; loose limits because the machine is not a phone
     for w in (390, 1280):
         for f in files[: len(files) if "--perf-all" in args else 5]:
+            step(f"speed of {f} @{w}")
             ctx = b.new_context(viewport={"width": w, "height": 800}); page = ctx.new_page()
             page.goto((OUT / f).as_uri(), wait_until="load"); p = page.evaluate(PERF)
             notes.append(f"{f} @{w}: LCP {p['lcp']:.0f} ms, CLS {p['cls']:.3f}, {p['scripts']} script tags")
             if p["lcp"] > LCP_LIMIT_MS: add(f, w, f"LCP {p['lcp']:.0f} ms (limit {LCP_LIMIT_MS})")
             if p["cls"] > CLS_LIMIT: add(f, w, f"CLS {p['cls']:.3f} (limit {CLS_LIMIT})")
             ctx.close()
+    step("close the browser")
     b.close()
+step(None)
 if "-v" in args: print("\n".join(notes))
 print("\n".join(sorted(set(bad))) or f"TSC audit OK: {len(files)} pages x {len(WIDTHS)} widths in {arg}/")
 sys.exit(1 if bad else 0)

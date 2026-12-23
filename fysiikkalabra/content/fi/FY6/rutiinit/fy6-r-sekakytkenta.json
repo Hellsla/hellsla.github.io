@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "nimi": "Sekakytkentä",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": "Piirissä $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $R_3={{r3}}\\,\\Omega$.",
+   "kysymys": "Mikä on kytkennän kokonaisresistanssi?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $R_3={{r3}}\\,\\Omega$. Kysytty: kokonaisresistanssi $R$.",
+    "**Periaate.** Ensin yhdistetään rinnankytkentä yhdeksi vastukseksi, sitten lisätään sarjassa oleva vastus.",
+    "**Kaava.** $R=R_1+R_{23}$, jossa $R_{23}=\\dfrac{R_2R_3}{R_2+R_3}$",
+    "**Muunnos.** Muunnoksia ei tarvita, kaikki ovat ohmeina.",
+    "**Sijoitus.** $R_{23}=\\dfrac{ {{r2}}\\cdot {{r3}} }{ {{r2}}+{{r3}} }\\,\\Omega$, ja $R={{r1}}\\,\\Omega+R_{23}$",
+    "**Vastaus.** $R={{a}}\\,\\Omega$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Kokonaisresistanssi on suurempi kuin $R_1$. Rinnankytkentä on pienempi kuin kumpikaan haara."
+   ],
+   "kuva_alt": "Kytkentäkaavio: jännitelähde, vastus R1 ja sen jälkeen rinnan vastukset R2 ja R3."
+  },
+  "virta": {
+   "tilanne": "Lähteen jännite on ${{U}}\\,\\text{V}$, ja $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $R_3={{r3}}\\,\\Omega$.",
+   "kysymys": "Kuinka suuri virta kulkee lähteen läpi?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $R_3={{r3}}\\,\\Omega$. Kysytty: päävirta $I$.",
+    "**Periaate.** Koko piiri korvataan yhdellä resistanssilla, ja siihen sovelletaan Ohmin lakia.",
+    "**Kaava.** $R=R_1+\\dfrac{R_2R_3}{R_2+R_3}$ ja $I=\\dfrac{U}{R}$",
+    "**Muunnos.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $R={{r1}}\\,\\Omega+\\dfrac{ {{r2}}\\cdot {{r3}} }{ {{r2}}+{{r3}} }\\,\\Omega$, ja $I={{U}}\\,\\text{V}:R$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Virta on pienempi kuin $U:R_1$, koska rinnankytkentäkin vastustaa virtaa."
+   ],
+   "kuva_alt": "Kytkentäkaavio: jännitelähde, vastus R1 ja sen jälkeen rinnan vastukset R2 ja R3."
+  }
+ },
+ "virheet": {
+  "resistanssi-sarjassa": "Kaikki laskettiin sarjaan. $R_2$ ja $R_3$ ovat rinnan.",
+  "resistanssi-kaanteis": "Laskit käänteisluvut yhteen mutta et kääntänyt tulosta. $R_{23}$ on summan $1:R_2+1:R_3$ käänteisluku.",
+  "virta-sarjassa": "Kaikki vastukset laskettiin sarjaan. $R_2$ ja $R_3$ ovat rinnan.",
+  "virta-vain-r1": "Päävirta kulkee koko kytkennän läpi. Käytä kokonaisresistanssia."
+ }
+}

@@ -362,7 +362,7 @@
    "mistakes": [
     {
      "value": 3.9756e-19,
-     "feedback": "Ilmoitit energian joulina. Muuta se elektronivoltteiksi jakamalla elektronin varauksella: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$."
+     "feedback": "Ilmoitit energian jouleina. Muuta se elektronivoltteiksi jakamalla elektronin varauksella: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$."
     },
     {
      "value": 0.00248165,
@@ -397,7 +397,7 @@
    "mistakes": [
     {
      "value": 3.6846e-19,
-     "feedback": "Ilmoitit irrotustyön joulina. Kun $h$ annetaan yksikössä $\\text{eV s}$, tulos on suoraan elektronivoltteina."
+     "feedback": "Ilmoitit irrotustyön jouleina. Kun $h$ annetaan yksikössä $\\text{eV s}$, tulos on suoraan elektronivoltteina."
     },
     {
      "value": 6.61773,
@@ -701,7 +701,7 @@
    ],
    "figure": "fy8-6/ryhma",
    "nimi": "Planckin vakio LEDeistä",
-   "kysymys": "Ryhmä mittasi eri värisillä LEDeillä kynnysjännitteen $U_\\text{k}$ valon taajuuden $f$ funktiona. Kuvassa ovat mittauspisteet ja sovitettu suora. Suora kulkee pisteiden $(4{,}6 \\cdot 10^{14}\\,\\text{Hz};\\ 1{,}80\\,\\text{V})$ ja $(7{,}0 \\cdot 10^{14}\\,\\text{Hz};\\ 2{,}80\\,\\text{V})$ kautta. Laske Planckin vakio suoran kulmakertoimesta. Tiedät, että $eU_\\text{k} = hf - W$ ja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Anna vastaus yksikössä $10^{-34}\\,\\text{J s}$.",
+   "kysymys": "Ryhmä mittasi eri värisillä LEDeillä kynnysjännitteen $U_\\text{k}$ valon taajuuden $f$ funktiona. Kuvassa ovat mittauspisteet ja sovitettu suora. Suora kulkee pisteiden $(4{,}6 \\cdot 10^{14}\\,\\text{Hz};\\ 1{,}80\\,\\text{V})$ ja $(7{,}0 \\cdot 10^{14}\\,\\text{Hz};\\ 2{,}80\\,\\text{V})$ kautta. Laske Planckin vakio suoran kulmakertoimesta. Mallin $eU_\\text{k} \\approx hf$ mukaan suoran kulmakerroin on $\\dfrac{h}{e}$. Lisäksi $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$.",
    "answer": 6.675,
    "unit": "10⁻³⁴ J s",
    "tolerance": 0.03,
@@ -712,12 +712,12 @@
     },
     {
      "value": 6.408,
-     "feedback": "Käytit vain toista pistettä. Suora ei kulje origon kautta, koska $eU_\\text{k} = hf - W$. Vain kulmakerroin antaa $\\dfrac{h}{e}$. Kulmakerroin saadaan kahden pisteen erotuksesta."
+     "feedback": "Käytit vain toista pistettä. Suora ei kulje aivan origon kautta, koska $eU_\\text{k} \\approx hf$ on likimääräinen malli. Vain kulmakerroin antaa $\\dfrac{h}{e}$. Kulmakerroin saadaan kahden pisteen erotuksesta."
     }
    ],
    "ratkaisu": [
     "**Kuvasta:** Suoran kulmakerroin on $k = \\dfrac{\\Delta U_\\text{k}}{\\Delta f} = \\dfrac{2{,}80\\,\\text{V} - 1{,}80\\,\\text{V}}{7{,}0 \\cdot 10^{14}\\,\\text{Hz} - 4{,}6 \\cdot 10^{14}\\,\\text{Hz}} = 4{,}17 \\cdot 10^{-15}\\,\\text{V s}$.",
-    "**Periaate:** Ehdosta $eU_\\text{k} = hf - W$ saadaan $U_\\text{k} = \\dfrac{h}{e}f - \\dfrac{W}{e}$. Siis kulmakerroin on $k = \\dfrac{h}{e}$ ja $h = ek$.",
+    "**Periaate:** Mallin $eU_\\text{k} \\approx hf$ mukaan kulmakerroin on $k = \\dfrac{h}{e}$. Siis $h = ek$. Sovitteen pieni vakiotermi ei muuta kulmakerrointa.",
     "**Sijoitus:** $h = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4{,}17 \\cdot 10^{-15}\\,\\text{V s} = 6{,}67 \\cdot 10^{-34}\\,\\text{J s}$.",
     "**Järkevyys:** Tulos poikkeaa taulukkoarvosta $6{,}626 \\cdot 10^{-34}\\,\\text{J s}$ alle prosentin. Mittaus onnistui hyvin."
    ]

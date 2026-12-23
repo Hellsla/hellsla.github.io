@@ -1,0 +1,88 @@
+{
+ "v": 1,
+ "nimi": "Puoliintumispaksuus",
+ "variantit": {
+  "neljasosa": {
+   "tilanne": {
+    "lyijy": "Lyijyssä gammasäteilyn puoliintumispaksuus on ${{dp}}\\,\\text{cm}$. Säteilyä vaimentaa lyijylevy.",
+    "betoni": "Betonissa gammasäteilyn puoliintumispaksuus on ${{dp}}\\,\\text{cm}$. Säteilyä vaimentaa betoniseinä.",
+    "vesi": "Vedessä gammasäteilyn puoliintumispaksuus on ${{dp}}\\,\\text{cm}$. Säteilyä vaimentaa vesikerros."
+   },
+   "kysymys": "Kuinka paksu kerroksen on oltava, jotta säteilyn intensiteetti pienenee neljäsosaan? Anna vastaus yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $d_{1/2}={{dp}}\\,\\text{cm}$. Kysytty: kerroksen paksuus $d$.",
+    "**Periaate.** Puoliintumispaksuuden vahvuinen kerros puolittaa gammasäteilyn intensiteetin. Siksi $n$ tällaisen kerroksen jälkeen jäljellä on $\\left(\\tfrac12\\right)^n$.",
+    "**Kaava.** $\\left(\\tfrac12\\right)^n=\\tfrac1{4}$, joten $n=2$. Paksuus on $d=nd_{1/2}$.",
+    "**Muunnokset.** Ei tarvita: paksuudet ovat senttimetreinä.",
+    "**Sijoitus.** $d=2\\cdot{{dp}}\\,\\text{cm}$",
+    "**Vastaus.** $d={{a}}\\,\\text{cm}$. Puoliintumispaksuudessa on 2 merkitsevää numeroa, joten vastauksessa on 2.",
+    "**Järkevyys.** Intensiteetti puolittuu vaiheittain: $\\tfrac1{2}, \\tfrac1{4}$. Kerros on paksumpi kuin yksi puoliintumispaksuus ${{dp}}\\,\\text{cm}$."
+   ]
+  },
+  "kahdeksasosa": {
+   "tilanne": {
+    "lyijy": "Lyijyssä gammasäteilyn puoliintumispaksuus on ${{dp}}\\,\\text{cm}$. Säteilyä vaimentaa lyijylevy.",
+    "betoni": "Betonissa gammasäteilyn puoliintumispaksuus on ${{dp}}\\,\\text{cm}$. Säteilyä vaimentaa betoniseinä.",
+    "vesi": "Vedessä gammasäteilyn puoliintumispaksuus on ${{dp}}\\,\\text{cm}$. Säteilyä vaimentaa vesikerros."
+   },
+   "kysymys": "Kuinka paksu kerroksen on oltava, jotta säteilyn intensiteetti pienenee kahdeksasosaan? Anna vastaus yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $d_{1/2}={{dp}}\\,\\text{cm}$. Kysytty: kerroksen paksuus $d$.",
+    "**Periaate.** Puoliintumispaksuuden vahvuinen kerros puolittaa gammasäteilyn intensiteetin. Siksi $n$ tällaisen kerroksen jälkeen jäljellä on $\\left(\\tfrac12\\right)^n$.",
+    "**Kaava.** $\\left(\\tfrac12\\right)^n=\\tfrac1{8}$, joten $n=3$. Paksuus on $d=nd_{1/2}$.",
+    "**Muunnokset.** Ei tarvita: paksuudet ovat senttimetreinä.",
+    "**Sijoitus.** $d=3\\cdot{{dp}}\\,\\text{cm}$",
+    "**Vastaus.** $d={{a}}\\,\\text{cm}$. Puoliintumispaksuudessa on 2 merkitsevää numeroa, joten vastauksessa on 2.",
+    "**Järkevyys.** Intensiteetti puolittuu vaiheittain: $\\tfrac1{2}, \\tfrac1{4}, \\tfrac1{8}$. Kerros on paksumpi kuin yksi puoliintumispaksuus ${{dp}}\\,\\text{cm}$."
+   ]
+  },
+  "kuudestoistaosa": {
+   "tilanne": {
+    "lyijy": "Lyijyssä gammasäteilyn puoliintumispaksuus on ${{dp}}\\,\\text{cm}$. Säteilyä vaimentaa lyijylevy.",
+    "betoni": "Betonissa gammasäteilyn puoliintumispaksuus on ${{dp}}\\,\\text{cm}$. Säteilyä vaimentaa betoniseinä.",
+    "vesi": "Vedessä gammasäteilyn puoliintumispaksuus on ${{dp}}\\,\\text{cm}$. Säteilyä vaimentaa vesikerros."
+   },
+   "kysymys": "Kuinka paksu kerroksen on oltava, jotta säteilyn intensiteetti pienenee kuudestoistaosaan? Anna vastaus yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $d_{1/2}={{dp}}\\,\\text{cm}$. Kysytty: kerroksen paksuus $d$.",
+    "**Periaate.** Puoliintumispaksuuden vahvuinen kerros puolittaa gammasäteilyn intensiteetin. Siksi $n$ tällaisen kerroksen jälkeen jäljellä on $\\left(\\tfrac12\\right)^n$.",
+    "**Kaava.** $\\left(\\tfrac12\\right)^n=\\tfrac1{16}$, joten $n=4$. Paksuus on $d=nd_{1/2}$.",
+    "**Muunnokset.** Ei tarvita: paksuudet ovat senttimetreinä.",
+    "**Sijoitus.** $d=4\\cdot{{dp}}\\,\\text{cm}$",
+    "**Vastaus.** $d={{a}}\\,\\text{cm}$. Puoliintumispaksuudessa on 2 merkitsevää numeroa, joten vastauksessa on 2.",
+    "**Järkevyys.** Intensiteetti puolittuu vaiheittain: $\\tfrac1{2}, \\tfrac1{4}, \\tfrac1{8}, \\tfrac1{16}$. Kerros on paksumpi kuin yksi puoliintumispaksuus ${{dp}}\\,\\text{cm}$."
+   ]
+  },
+  "puoliintumispaksuus": {
+   "tilanne": {
+    "lyijy": "Gammasäteilyn intensiteetti pienenee kahdeksasosaan, kun säteilyä vaimentaa lyijylevy, jonka paksuus on ${{d}}\\,\\text{cm}$.",
+    "betoni": "Gammasäteilyn intensiteetti pienenee kahdeksasosaan, kun säteilyä vaimentaa betoniseinä, jonka paksuus on ${{d}}\\,\\text{cm}$.",
+    "vesi": "Gammasäteilyn intensiteetti pienenee kahdeksasosaan, kun säteilyä vaimentaa vesikerros, jonka paksuus on ${{d}}\\,\\text{cm}$."
+   },
+   "kysymys": "Kuinka suuri gammasäteilyn puoliintumispaksuus on tässä aineessa? Anna vastaus yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\text{cm}$. Kysytty: puoliintumispaksuus $d_{1/2}$.",
+    "**Periaate.** Puoliintumispaksuuden vahvuinen kerros puolittaa gammasäteilyn intensiteetin. Siksi $n$ tällaisen kerroksen jälkeen jäljellä on $\\left(\\tfrac12\\right)^n$.",
+    "**Kaava.** $\\left(\\tfrac12\\right)^n=\\tfrac18$, joten $n=3$. Yhtälöstä $d=nd_{1/2}$ saadaan $d_{1/2}=\\dfrac{d}{n}$.",
+    "**Muunnokset.** Ei tarvita: paksuudet ovat senttimetreinä.",
+    "**Sijoitus.** $d_{1/2}=\\dfrac{ {{d}}\\,\\text{cm} }{3}$",
+    "**Vastaus.** $d_{1/2}={{a}}\\,\\text{cm}$. Annetussa paksuudessa on 3 merkitsevää numeroa, joten vastauksessa on 3.",
+    "**Järkevyys.** Kolme puoliintumispaksuutta on yhteensä $3\\cdot{{a}}\\,\\text{cm}\\approx{{d}}\\,\\text{cm}$."
+   ]
+  }
+ },
+ "virheet": {
+  "neljasosa-nimittaja": "Kerroit puoliintumispaksuuden murtoluvun nimittäjällä. Kerrosten määrä on eksponentti $n$ yhtälössä $\\left(\\tfrac12\\right)^n=\\tfrac1{4}$.",
+  "neljasosa-jaettu": "Jaoit puoliintumispaksuuden. Jokainen puolitus tarvitsee yhden puoliintumispaksuuden lisää: $d=nd_{1/2}$.",
+  "neljasosa-yksi-liikaa": "Laskit yhden kerroksen liikaa. Säteily ennen ainetta ei ole puolitus: laske vain puolitukset, $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "kahdeksasosa-nimittaja": "Kerroit puoliintumispaksuuden murtoluvun nimittäjällä. Kerrosten määrä on eksponentti $n$ yhtälössä $\\left(\\tfrac12\\right)^n=\\tfrac1{8}$.",
+  "kahdeksasosa-jaettu": "Jaoit puoliintumispaksuuden. Jokainen puolitus tarvitsee yhden puoliintumispaksuuden lisää: $d=nd_{1/2}$.",
+  "kahdeksasosa-yksi-liikaa": "Laskit yhden kerroksen liikaa. Säteily ennen ainetta ei ole puolitus: laske vain puolitukset, $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "kuudestoistaosa-nimittaja": "Kerroit puoliintumispaksuuden murtoluvun nimittäjällä. Kerrosten määrä on eksponentti $n$ yhtälössä $\\left(\\tfrac12\\right)^n=\\tfrac1{16}$.",
+  "kuudestoistaosa-jaettu": "Jaoit puoliintumispaksuuden. Jokainen puolitus tarvitsee yhden puoliintumispaksuuden lisää: $d=nd_{1/2}$.",
+  "kuudestoistaosa-yksi-liikaa": "Laskit yhden kerroksen liikaa. Säteily ennen ainetta ei ole puolitus: laske vain puolitukset, $1\\to\\tfrac12\\to\\tfrac14\\to\\dots$",
+  "d-kerrottu": "Kerroit paksuuden. Annetussa kerroksessa on monta puoliintumispaksuutta, joten yksi on ohuempi kuin koko kerros: $d_{1/2}=d/n$.",
+  "d-nimittaja": "Jaoit paksuuden murtoluvun nimittäjällä. Jakaja on puolitusten määrä $n$, joka saadaan yhtälöstä $\\left(\\tfrac12\\right)^n=\\tfrac18$.",
+  "d-yksi-liikaa": "Laskit yhden puolituksen liikaa. Säteily ennen ainetta ei ole puolitus: laske vain puolitukset, $1\\to\\tfrac12\\to\\dots$"
+ }
+}

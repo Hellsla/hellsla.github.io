@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Tukivoima mäen huipulla ja notkossa",
+ "variantit": {
+  "notko": {
+   "tilanne": {
+    "*": "Auton massa on ${{m}}\\,\\text{t}$. Auto ajaa nopeudella ${{v}}\\,\\text{m/s}$ notkon pohjan (tien matalin kohta) kautta. Tien kaarevuuden säde siinä on ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Kuinka suurella voimalla tie tukee autoa (tukivoima)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{t}$, $v={{v}}\\,\\text{m/s}$, $r={{r}}\\,\\text{m}$. Kysytty: tukivoima $N$",
+    "**Periaate.** Notkossa ympyrän keskipiste on auton yläpuolella. Kiihtyvyys osoittaa ylös, joten $N-mg=m\\dfrac{v^2}{r}$",
+    "**Kaava.** $N=m\\left(g+\\dfrac{v^2}{r}\\right)$",
+    "**Muunnokset.** $1\\,\\text{t}=1000\\,\\text{kg}$. Siksi voima tulee suoraan kilonewtoneina.",
+    "**Laskeminen.** $\\begin{aligned}&N={{m}}\\cdot10^3\\,\\text{kg}\\cdot\\bigg(9{,}81\\,\\text{m/s}^2\\\\&\\qquad+\\dfrac{({{v}}\\,\\text{m/s})^2}{ {{r}}\\,\\text{m} }\\bigg)\\end{aligned}$",
+    "**Vastaus.** $N={{a}}\\,\\text{kN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Notkossa tukivoima on suurempi kuin paino $mg$"
+   ],
+   "kuva_alt": "Kuvassa auto on notkon pohjalla."
+  },
+  "huippu": {
+   "tilanne": {
+    "*": "Auton massa on ${{m}}\\,\\text{t}$. Auto ajaa nopeudella ${{v}}\\,\\text{m/s}$ nyppylän huipun (mäen korkein kohta) kautta. Tien kaarevuuden säde siinä on ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Kuinka suurella voimalla tie tukee autoa (tukivoima)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{t}$, $v={{v}}\\,\\text{m/s}$, $r={{r}}\\,\\text{m}$. Kysytty: tukivoima $N$",
+    "**Periaate.** Huipulla ympyrän keskipiste on auton alapuolella. Kiihtyvyys osoittaa alas, joten $mg-N=m\\dfrac{v^2}{r}$",
+    "**Kaava.** $N=m\\left(g-\\dfrac{v^2}{r}\\right)$",
+    "**Muunnokset.** $1\\,\\text{t}=1000\\,\\text{kg}$. Siksi voima tulee suoraan kilonewtoneina.",
+    "**Laskeminen.** $\\begin{aligned}&N={{m}}\\cdot10^3\\,\\text{kg}\\cdot\\bigg(9{,}81\\,\\text{m/s}^2\\\\&\\qquad-\\dfrac{({{v}}\\,\\text{m/s})^2}{ {{r}}\\,\\text{m} }\\bigg)\\end{aligned}$",
+    "**Vastaus.** $N={{a}}\\,\\text{kN}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Huipulla tukivoima on pienempi kuin paino $mg$"
+   ],
+   "kuva_alt": "Kuvassa auto on nyppylän huipulla."
+  }
+ },
+ "virheet": {
+  "etumerkki": "Tarkista kiihtyvyyden suunta. Se osoittaa ympyrän keskipisteeseen: notkossa ylös, huipulla alas.",
+  "vain-paino": "Kaarevalla tiellä tukivoima ei ole sama kuin paino. Ota kiihtyvyys mukaan."
+ }
+}

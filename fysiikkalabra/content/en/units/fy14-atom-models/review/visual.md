@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 07defef9cd1d0a2a
+CONTENT-HASH: 1cb6f9e91ca98631
 
 ## Blocking
+- none
 
 ## Polish
+- [Minor] inquiry.json (red-line solution; an hc feedback) — a formula that now opens with \cdot gets unary spacing ("J·s ·2.998", the dot hugs the number) — put an empty group before the operator that opens the second formula: `$ {}\cdot 2.998 …$`.
 
 ## Checked
-- Delta round 5: the `absorb` correct-option feedback, rendered from preview/en/fy14-atom-models.html with the correct answer submitted at 360, 390 and 1280 px (viewed all three).
-- Inline formulas fit with no clipping or horizontal overflow (scrollWidth equals viewport at every width). Both paragraphs read cleanly, and the units are upright with a thin space.
-- `check_layout.py --width 360` was too slow to finish in this session, so the manual 360 px render stands in for it.
+- Delta (work queue 5d): captures current for the hash; contact-1 of the unit; own renders of the changed boxes from the built preview at 390 and 1280 px.
+- Five feedback/solution boxes (390 and 1280) and the teacher's Fast pairs line (390); no KaTeX error or horizontal overflow.
 
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+## Scores (not re-judged)
+illustrations 5 · typography 5 · Finnish (English wording) 4 · accessibility 5

@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 36ff3a926783f09d
+CONTENT-HASH: c24920f9dffd4e1c
 
 ## Blocking
 - none
 
 ## Polish
-- none. Reworded prior lines and retrieval prompts read naturally in English; $...$ formulas and units are LaTeX ($E = hf$, $E = \Delta m \cdot c^2$, $Q = 17.6\ \text{MeV}$ style) and nothing can break the layout.
+- none
 
 ## Checked
-- No captures could be made (scripts/screenshot.py needs playwright, not installed). Judged from git diff origin/main and the source files only. Only the inquiry.json text changes of this unit were read.
+- Delta (work queue 5d): captures current for the hash; contact-1 of the unit; own renders of the changed boxes from the built preview at 390 and 1280 px.
+- Three changed feedbacks (390; first two also 1280): breaks fall before ":" and "="; no KaTeX error or overflow.
+
+## Scores (not re-judged)
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4

@@ -1,6 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a0f3206874d2d73a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 6d921ab4799b160e
 
-1. Blocking: none. No stray asterisks, raw $ or \n in the built HTML (the only \n are LaTeX \nu and \neq); no horizontal overflow at 390 or 1280 px; answers open cleanly and math renders.
-2. Checked: box after the barrier figure (390 and 1280) and the de Broglie box after its formula paragraph, 390/1280.
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta, round 2; capture stamp matches the hash.
+- stage-sovella-390-2 and -1280-2: both values sit in the answer box on two aligned rows; the explanation below starts as a full sentence; no overflow.
+- stage-sovella-390-1 and -1280-1: the opened solution and layout around it intact.
+
+## Scores (not re-judged)
+illustrations 5 · typography 5 · Finnish (English wording) 5 · accessibility 5

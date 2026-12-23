@@ -1,0 +1,310 @@
+{
+ "v": 1,
+ "id": "fy6-r-kondensaattori",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-13"
+ ],
+ "taito": "kondensaattorin-varaus",
+ "siemen": 20262311,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "varaus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "C": {
+     "yksikko": "µF",
+     "sn": 3
+    },
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "elko",
+     "alue": {
+      "C": [
+       "101",
+       "999"
+      ],
+      "U": [
+       "1.50",
+       "9.99"
+      ]
+     }
+    },
+    {
+     "id": "pieni",
+     "alue": {
+      "C": [
+       "10.0",
+       "99.0"
+      ],
+      "U": [
+       "10.0",
+       "50.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "C*U",
+    "yksikko": "mC",
+    "sn": [
+     "C",
+     "U"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "varaus-mikro",
+     "kaava": "C*U*1000"
+    },
+    {
+     "id": "varaus-jako",
+     "kaava": "C/U/1000"
+    }
+   ]
+  },
+  {
+   "id": "kapasitanssi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "Q": {
+     "yksikko": "mC",
+     "sn": 3
+    },
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "elko",
+     "alue": {
+      "Q": [
+       "1.01",
+       "9.99"
+      ],
+      "U": [
+       "3.00",
+       "50.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "Q/U",
+    "yksikko": "µF",
+    "sn": [
+     "Q",
+     "U"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kapasitanssi-kerto",
+     "kaava": "Q*U"
+    },
+    {
+     "id": "kapasitanssi-milli",
+     "kaava": "Q/U"
+    }
+   ]
+  },
+  {
+   "id": "suurin-jannite",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "MV/m",
+     "sn": 2
+    },
+    "d": {
+     "yksikko": "mm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "paperi",
+     "alue": {
+      "E": [
+       "16",
+       "16"
+      ],
+      "d": [
+       "0.011",
+       "0.099"
+      ]
+     }
+    },
+    {
+     "id": "lasi",
+     "alue": {
+      "E": [
+       "14",
+       "14"
+      ],
+      "d": [
+       "0.011",
+       "0.099"
+      ]
+     }
+    },
+    {
+     "id": "teflon",
+     "alue": {
+      "E": [
+       "60",
+       "60"
+      ],
+      "d": [
+       "0.011",
+       "0.099"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E*d",
+    "yksikko": "kV",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "suurin-jannite-jako",
+     "kaava": "E/d"
+    },
+    {
+     "id": "suurin-jannite-mm",
+     "kaava": "E*d*1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "varaus",
+   "syote": {
+    "C": "470",
+    "U": "7.60"
+   },
+   "vastaus": "3.57"
+  },
+  {
+   "variantti": "varaus",
+   "syote": {
+    "C": "999",
+    "U": "9.99"
+   },
+   "vastaus": "9.98"
+  },
+  {
+   "variantti": "varaus",
+   "syote": {
+    "C": "22.0",
+    "U": "16.0"
+   },
+   "vastaus": "0.352"
+  },
+  {
+   "variantti": "varaus",
+   "syote": {
+    "C": "387",
+    "U": "1.71"
+   },
+   "vastaus": "0.662"
+  },
+  {
+   "variantti": "kapasitanssi",
+   "syote": {
+    "Q": "7.52",
+    "U": "16.0"
+   },
+   "vastaus": "470"
+  },
+  {
+   "variantti": "kapasitanssi",
+   "syote": {
+    "Q": "1.01",
+    "U": "50.0"
+   },
+   "vastaus": "20.2"
+  },
+  {
+   "variantti": "kapasitanssi",
+   "syote": {
+    "Q": "3.30",
+    "U": "12.0"
+   },
+   "vastaus": "275"
+  },
+  {
+   "variantti": "kapasitanssi",
+   "syote": {
+    "Q": "9.99",
+    "U": "50.0"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "suurin-jannite",
+   "syote": {
+    "E": "16",
+    "d": "0.050"
+   },
+   "vastaus": "0.80"
+  },
+  {
+   "variantti": "suurin-jannite",
+   "syote": {
+    "E": "14",
+    "d": "0.011"
+   },
+   "vastaus": "0.15"
+  },
+  {
+   "variantti": "suurin-jannite",
+   "syote": {
+    "E": "60",
+    "d": "0.099"
+   },
+   "vastaus": "5.9"
+  },
+  {
+   "variantti": "suurin-jannite",
+   "syote": {
+    "E": "16",
+    "d": "0.023"
+   },
+   "vastaus": "0.37"
+  },
+  {
+   "variantti": "suurin-jannite",
+   "syote": {
+    "E": "16",
+    "d": "0.011"
+   },
+   "vastaus": "0.18"
+  },
+  {
+   "variantti": "suurin-jannite",
+   "syote": {
+    "E": "16",
+    "d": "0.099"
+   },
+   "vastaus": "1.6"
+  }
+ ]
+}

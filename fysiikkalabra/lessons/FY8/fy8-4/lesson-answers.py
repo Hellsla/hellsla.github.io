@@ -36,6 +36,9 @@ a["compton-Ek90-eV"] = (E0 - E90) * 1e3             # electron gets about 580 eV
 a["virhe-wrong"] = h / 520                          # 1,27e-36 (the student's number)
 a["virhe-right"] = h / 520e-9                       # 1,27e-27 kg m/s
 
+# --- light pushes on a surface: 1,0 W absorbed, F = P/c
+a["force-1W"] = 1.0 / c                              # 3,34e-9 N
+
 # --- tarkistus-2: X-ray 0,0600 nm scattered to 0,0624 nm, electron's kinetic energy in eV
 a["tarkistus-2"] = (h * c / 0.0600e-9 - h * c / 0.0624e-9) / e          # 795 eV
 a["tarkistus-2-wrong-no-conv"] = h * c / 0.0600e-9 - h * c / 0.0624e-9  # left in joules: 1,27e-16

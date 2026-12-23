@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f58cfb84f6a1e680
-SCOPE: delta added-exercise from 369ef5d3748a18e2 base 16be6589b711
+CONTENT-HASH: 0fbda99ec5a99dc2
 
 ## Blocking
+None.
 
 ## Polish
-- Earlier item outside this delta (L3-04 Järkevyys "Suomessa") is unchanged.
+None.
 
 ## Checked
-- Hash f58cfb84f6a1e680 at the start and at the end.
-- Delta only: fy2-3-L2-09 added.
-- The model is the lesson's own, $P = \Delta E/\Delta t$ with the same symbols. The task states its condition (the energy is converted evenly over the day), so the result is the mean power.
-- One script, my own numbers: 1,0·10^7 J / 86 400 s = 116 W → 10^2 W. At 8…12 MJ: 93…139 W, still 10^2.
-- Options: mega read as kilo → 0,116 W → 10^-1; a day of 10^6 s → 10 W → 10^1; minutes as seconds → 6,9·10^3 → 10^4. Exactly one option is correct, and each feedback is right.
-- Reasons: 10 MJ ≠ 10^7 W (J vs W; 10^7 W = 10^5 lamps of 100 W); 1800 s → 5,6·10^3 W; the product is 8,6·10^11 J·s. Exactly one reason is correct.
-- The Järkevyys (a person ≈ a 100 W lamp) is a real check.
-- answers.py block matches (116 W, decade 2).
+- Delta judged: fy2-3-L1-09 (hp → hv) in the task text and the Given line, and the order-of-magnitude rule in the L2-09 task text.
+- hv is the symbol of the metric horsepower, 735,5 W; hp can also mean the imperial 745,7 W, so the change removes an ambiguity. No hp is left in the set.
+- Recomputed: 5,0 · 735,5 W · 1800 s = 6,6195 MJ, the same as the key and the solution (6,6 MJ).
+- The task still names the unit as metric horsepower and gives everything the solution uses.
+- L2-09: 10^7 J / 86 400 s = 116 W; the factor 1,2 is below 3, so 10^2 W is still the only correct option under the stated rule.
+- Hash 0fbda99ec5a99dc2 at the start and at the end.

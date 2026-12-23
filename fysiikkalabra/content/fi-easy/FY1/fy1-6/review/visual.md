@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 41c3567558316fb3
+CONTENT-HASH: db3c60f275488c07
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Simulation readout (sim-390, sim-1280), not changed in this diff — "v : t ei ole vielä määritelty" at t = 0 reads clumsily and takes two lines at 390 px. A shorter text such as "ei määritelty" would do.
-- [Minor] Simulation at 390 px (sim-390) — the canvas and graph are small (tick labels about 8 px). They are legible, and the fullscreen button helps.
-- [Minor] Air scene (extra-390-run) — the white speed streaks above the balls are faint against the light sky. They are decorative only, so this does not matter.
+- [Minor] fig "vt-graph" (fig-5-390, theory-1280-2): the continuation row "≈ 9,8 m/s²" starts to the right of the first "=" instead of under it. Align the two signs.
+- [Minor] Simulation readout (sim-390, sim-1280), not changed in this delta: "v : t ei ole vielä määritelty" takes two lines per ball at 390 px. "ei määritelty" would do.
+- [Minor] Simulation at t = 4 s (sim-t100-390, sim-t100-1280), drawing unchanged: the velocity arrows cross the tube floor and the ground. A shorter arrow scale would keep them clearer.
 
 ## Checked
-- Delta: only sim.js changed, and it is drawing only (sky, sun, clouds, hills, glass tube with metal end caps, ground, ball shadows, glossy balls, trail-dot glow, speed streaks). I opened sim-1280, sim-390, extra-390-air3, extra-390-run, extra-360-run and extra-1280-vac2.
-- The ball positions, the 0–80 m scale and the graph are unchanged and still agree. The ball depth at t = 3 s matches the graph.
-- The ball colours stay orange for A and blue for B. The velocity arrows are blue and consistent, and the arrow length grows with v.
-- The vacuum tube and end caps do not hide the balls or the scale at t = 0 or t = 2,5 s. The labels A, B, m and the axes are LaTeX and legible.
-- The 360, 390 and 1280 px layouts survived: no clipping or overflow. The controls and readout sit below the picture as before.
-- I did not re-open the figures, theory or exercises, because the diff does not touch them.
+- fig-4-390 and theory-1280-1 (same-fall): in both times the two velocity arrows are equally long, their tips meet the dashed line, and they double from 1 s to 2 s. Compared the old and new webp.
+- fig-5-390 and theory-1280-2 (vt-graph): "≈ 9,8 m/s²" is legible, clear of the line, and agrees with the text.
+- sim-390, sim-1280, sim-t50-390, sim-t100-390, sim-t100-1280: decimal comma in readout and labels, nothing clipped.
+- stage-selita-390-1 and -2: layout around the changed figures holds. The new figure description reads clearly.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

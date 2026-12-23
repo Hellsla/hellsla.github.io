@@ -87,6 +87,8 @@ The table gives the heats of combustion of common fuels. They are net heats of c
 | firewood (air-dried) | 15 |
 | peat (milled peat) | 10 |
 
+Values in different tables differ slightly.
+
 Sources: firewood ($13\text{–}15\,\text{GJ/t}$, moisture $20\text{–}25\,\%$) and milled peat ($9\text{–}11\,\text{GJ/t}$, moisture $40\text{–}50\,\%$): Statistics Finland, *Polttoaineluokitus, määritelmät* (2017). Natural gas $48.0\,\text{MJ/kg}$: IPCC, *2006 Guidelines for National Greenhouse Gas Inventories*, volume 2, table of default heating values (2006). Typical values: coal (IPCC 2006: $25.8\,\text{MJ/kg}$), diesel (IPCC 2006: $43.0\,\text{MJ/kg}$), petrol ($43\,\text{MJ/kg}$; the IPCC 2006 value for pure petrol is $44.3\,\text{MJ/kg}$, but Finnish petrol contains ethanol, which has a lower heat of combustion) and wood pellets (published typical value). The values are rounded.
 
 <svg data-fig="lampoarvot" viewBox="0 0 600 372" role="img" aria-label="Horizontal bar chart of the heats of combustion of fuels in MJ/kg, rounded values: natural gas 48, petrol 43, diesel 43, coal 26, wood pellets 17, firewood (air-dried) 15 and peat 10. The bar lengths are to scale: the natural gas bar is about five times as long as the peat bar." style="max-width:100%;font-size:24px">
@@ -140,7 +142,7 @@ The mass in kilograms is $0.250\,\text{kg}$, because the heat of combustion is e
 ```
 
 ### Moisture and fuel quality
-Wet wood gives less energy per kilogram than dry wood, because part of its mass is water, which does not burn, and in addition part of the released energy is used to vaporise this water. This is why the firewood in the table is air-dried (moisture $20\text{–}25\,\%$) and the peat is milled peat with a moisture of $40\text{–}50\,\%$. Drier wood gives more: in the MAFY tables the heating value of dry wood is $16.2\,\text{MJ/kg}$.
+Wet wood gives less energy per kilogram than dry wood, because part of its mass is water, which does not burn, and in addition part of the released energy is used to vaporise this water. This is why the firewood in the table is air-dried (moisture $20\text{–}25\,\%$) and the peat is milled peat with a moisture of $40\text{–}50\,\%$. Drier wood gives more: in the MAFY tables the heating value of dry wood is $16.2\,\text{MJ/kg}$. Completely dry wood gives even more, about $19\,\text{MJ/kg}$.
 
 ```pysahdy
 Two kilograms of firewood have the same mass, but one is dry and the other wet. Which one releases more energy, and why?

@@ -58,7 +58,7 @@
     },
     {
      "text": "A few million years",
-     "feedback": "The calculation gives only about $5000$ years: $M \\cdot 32.5\\ \\text{MJ/kg} : L \\approx 1.7 \\cdot 10^{11}\\ \\text{s}$. The Sun is so powerful that even its huge mass of coal would burn quickly."
+     "feedback": "The calculation gives only about $5000$ years: $M \\cdot 32.5\\ \\text{MJ/kg} : L$ $\\approx 1.7 \\cdot 10^{11}\\ \\text{s}$. The Sun is so powerful that even its huge mass of coal would burn quickly."
     },
     {
      "text": "A few billion years",
@@ -126,7 +126,7 @@
       "feedback": "Check the megajoules: $32.5\\ \\text{MJ/kg} = 32.5 \\cdot 10^{6}\\ \\text{J/kg}$."
      }
     ],
-    "solution": "**Given:** $M = 1.99 \\cdot 10^{30}\\ \\text{kg}$, $L = 3.83 \\cdot 10^{26}\\ \\text{W}$, $q = 32.5\\ \\text{MJ/kg}$\n\n**Find:** the time $t$ in years\n\n**Principle:** Burning releases the heat of combustion for every kilogram of fuel. At a constant power, the time is the energy divided by the power.\n\n**Formula:**\n\n$$t = \\frac{E}{L} = \\frac{qM}{L}$$\n\n**Unit conversions:** $q = 32.5\\ \\text{MJ/kg} = 3.25 \\cdot 10^{7}\\ \\text{J/kg}$; $1\\ \\text{W} = 1\\ \\text{J/s}$; $1\\ \\text{a} = 3.156 \\cdot 10^{7}\\ \\text{s}$\n\n**Substitution:**\n\n$$\\begin{aligned} t &= \\frac{3.25 \\cdot 10^{7}\\ \\text{J/kg} \\cdot 1.99 \\cdot 10^{30}\\ \\text{kg}}{3.83 \\cdot 10^{26}\\ \\text{J/s}} \\\\ &= 1.69 \\cdot 10^{11}\\ \\text{s} \\\\ &= \\frac{1.69 \\cdot 10^{11}\\ \\text{s}}{3.156 \\cdot 10^{7}\\ \\text{s/a}} = 5350\\ \\text{a} \\end{aligned}$$\n\n**Answer:** about $5000$ years ($5350$ years with these values). One significant figure is enough for an argument about orders of magnitude.\n\n**Reasonableness:** Human history is longer than this, and fossils are millions of times older. Even a perfect chemical fuel cannot explain the Sun."
+    "solution": "**Given:** $M = 1.99 \\cdot 10^{30}\\ \\text{kg}$, $L = 3.83 \\cdot 10^{26}\\ \\text{W}$, $q = 32.5\\ \\text{MJ/kg}$\n\n**Find:** the time $t$ in years\n\n**Principle:** Burning releases the heat of combustion for every kilogram of fuel. At a constant power, the time is the energy divided by the power.\n\n**Formula:**\n\n$$t = \\frac{E}{L} = \\frac{qM}{L}$$\n\n**Unit conversions:** $q = 32.5\\ \\text{MJ/kg} = 3.25 \\cdot 10^{7}\\ \\text{J/kg}$; $1\\ \\text{W} = 1\\ \\text{J/s}$; $1\\ \\text{a} = 3.156 \\cdot 10^{7}\\ \\text{s}$\n\n**Substitution:**\n\n$$\\begin{aligned} t &= \\frac{3.25 \\cdot 10^{7}\\ \\text{J/kg} \\cdot 1.99 \\cdot 10^{30}\\ \\text{kg}}{3.83 \\cdot 10^{26}\\ \\text{J/s}} \\\\ &= 1.69 \\cdot 10^{11}\\ \\text{s} \\\\ &= \\frac{1.69 \\cdot 10^{11}\\ \\text{s}}{3.156 \\cdot 10^{7}\\ \\text{s/a}} = 5350\\ \\text{a} \\end{aligned}$$\n\n**Answer:** about $5000$ years ($5350$ years with these values). One significant figure is enough for an argument about orders of magnitude.\n\n**Reasonableness:** Human history is longer than this, and fossils are about a hundred thousand times older. Even a perfect chemical fuel cannot explain the Sun."
    }
   },
   {
@@ -272,7 +272,7 @@
      "feedback": "This is the time in seconds; divide by $3.156 \\cdot 10^{7}\\ \\text{s}$ per year."
     }
    ],
-   "solution": "**Given:** $G = 6.674 \\cdot 10^{-11}\\ \\text{N} \\cdot \\text{m}^2/\\text{kg}^2$, $M = 1.99 \\cdot 10^{30}\\ \\text{kg}$, $R = 6.96 \\cdot 10^{8}\\ \\text{m}$, $L = 3.83 \\cdot 10^{26}\\ \\text{W}$\n\n**Find:** the time $t$ in years\n\n**Principle:** When a cloud contracts into a star, its gravitational potential energy decreases by about $GM^2/R$, and this energy is radiated. At a constant power, $t = E/L$.\n\n**Formula:**\n\n$$t = \\frac{GM^2}{RL}$$\n\n**Unit conversions:** $1\\ \\text{N} \\cdot \\text{m} = 1\\ \\text{J}$ and $1\\ \\text{W} = 1\\ \\text{J/s}$; $1\\ \\text{a} = 3.156 \\cdot 10^{7}\\ \\text{s}$.\n\n**Substitution:**\n\n$$\\begin{aligned} t &= \\frac{6.674 \\cdot 10^{-11} \\cdot (1.99 \\cdot 10^{30})^2}{6.96 \\cdot 10^{8} \\cdot 3.83 \\cdot 10^{26}}\\ \\text{s} \\\\ &= 9.91 \\cdot 10^{14}\\ \\text{s} = 3.14 \\cdot 10^{7}\\ \\text{a} \\end{aligned}$$\n\n**Answer:** about $3 \\cdot 10^{7}$ years, $30$ million years; one significant figure, because $GM^2/R$ is only an order-of-magnitude estimate.\n\n**Reasonableness:** This agrees in order of magnitude with Kelvin's limit of about $20$ million years, and it is $150$ times shorter than the real age of the Sun."
+   "solution": "**Given:** $G = 6.674 \\cdot 10^{-11}\\ \\text{N} \\cdot \\text{m}^2/\\text{kg}^2$, $M = 1.99 \\cdot 10^{30}\\ \\text{kg}$, $R = 6.96 \\cdot 10^{8}\\ \\text{m}$, $L = 3.83 \\cdot 10^{26}\\ \\text{W}$\n\n**Find:** the time $t$ in years\n\n**Principle:** When a cloud contracts into a star, its gravitational potential energy decreases by about $GM^2/R$. About half of this is radiated and the rest heats the star; for an order of magnitude we use $GM^2/R$. At a constant power, $t = E/L$.\n\n**Formula:**\n\n$$t = \\frac{GM^2}{RL}$$\n\n**Unit conversions:** $1\\ \\text{N} \\cdot \\text{m} = 1\\ \\text{J}$ and $1\\ \\text{W} = 1\\ \\text{J/s}$; $1\\ \\text{a} = 3.156 \\cdot 10^{7}\\ \\text{s}$.\n\n**Substitution:**\n\n$$\\begin{aligned} t &= \\frac{6.674 \\cdot 10^{-11} \\cdot (1.99 \\cdot 10^{30})^2}{6.96 \\cdot 10^{8} \\cdot 3.83 \\cdot 10^{26}}\\ \\text{s} \\\\ &= 9.91 \\cdot 10^{14}\\ \\text{s} = 3.14 \\cdot 10^{7}\\ \\text{a} \\end{aligned}$$\n\n**Answer:** about $3 \\cdot 10^{7}$ years, $30$ million years; one significant figure, because $GM^2/R$ is only an order-of-magnitude estimate.\n\n**Reasonableness:** This agrees in order of magnitude with Kelvin's limit of about $20$ million years, and it is $150$ times shorter than the real age of the Sun."
   },
   {
    "id": "find-error",
@@ -293,7 +293,7 @@
     },
     {
      "text": "The Sun's power was much higher in the distant past.",
-     "feedback": "The young Sun was in fact a little *less* bright. The real error is that $Mc^2$ treats the whole mass as fuel."
+     "feedback": "The young Sun was in fact about a third *less* bright. The real error is that $Mc^2$ treats the whole mass as fuel."
     }
    ]
   },
@@ -347,7 +347,7 @@
     {
      "text": "about $0.03\\ \\%$",
      "correct": true,
-     "feedback": "Right: $4.3 \\cdot 10^{9}\\ \\text{kg/s} \\cdot 1.45 \\cdot 10^{17}\\ \\text{s} = 6.2 \\cdot 10^{26}\\ \\text{kg}$, and $6.2 \\cdot 10^{26} : 2.0 \\cdot 10^{30} = 0.0003 = 0.03\\ \\%$."
+     "feedback": "Right: $4.3 \\cdot 10^{9}\\ \\text{kg/s} \\cdot 1.45 \\cdot 10^{17}\\ \\text{s}$ $= 6.2 \\cdot 10^{26}\\ \\text{kg}$, and $6.2 \\cdot 10^{26} : 2.0 \\cdot 10^{30}$ $= 0.0003$ $= 0.03\\ \\%$."
     },
     {
      "text": "about $3\\ \\%$",

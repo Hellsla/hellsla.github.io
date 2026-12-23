@@ -1,24 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 1d82b49cd028e3dd
+CONTENT-HASH: 50a288e6ff425022
 
-1. Blocking: none
+## Blocking
+None.
 
-2. Polish
-- waste-data, the 50 % distractor's feedback: "Momentum is shared, not energy" is loose. Better: "The two products get momenta of equal size. The lighter neutron therefore moves faster and takes most of the energy" (C, not a finding).
-- The tritium solution's reasonableness check says "about 94 kg of fuel". $3.156 \cdot 10^{16}\ \text{J} : 3.4 \cdot 10^{14}\ \text{J/kg} = 93\ \text{kg}$, or $94\ \text{kg}$ with $3.37 \cdot 10^{14}$. That is harmless.
-- The Summary still names only the 2050 net-zero milestone. Since the opening section now names two milestones, adding the 2030 cut would keep them consistent. It is not wrong as it stands.
+## Polish
+- Outside the delta, still open: "fades within about 100 years" does not name low-activation materials as its condition (audit D7), and spent fuel's long-lived part is named only as fission products, not actinides (audit D8).
 
-3. Checked
-- I recomputed every number in one script of my own, comparing the text's values with mine.
-  - Worked example: $E_1 = 2.820 \cdot 10^{-12}\ \text{J}$, $m_1 = 8.355 \cdot 10^{-27}\ \text{kg}$, $e = 3.375 \cdot 10^{14}\ \text{J/kg}$, ratio $7.27 \cdot 10^{6}$.
-  - Electron share: $0.022\ \%$ for D+T and $0.018\ \%$ for T. The new "atomic mass" wording is correct, and the electron remark holds at three significant figures.
-  - fuel-data: $3.298 \cdot 10^{14}\ \text{J/kg}$ and ratio $7.11 \cdot 10^{6}$. The answer is $7.1 \cdot 10^{6}$ (tolerance 3 %, rounded inputs stay inside). Mistake value: $7108$ ✓. Petrol equivalent $1.49\ \text{kg}$. Two significant figures from $0.21\ \text{mg}$ is the right reason.
-  - waste-data: $14.1 : 17.6 = 0.801$. Kinematic check: $E_\text{n} = Q\, m_\text{He}/(m_\text{He}+m_\text{n}) = 14.05\ \text{MeV}$. There is exactly one correct option. Each distractor is really wrong (20 % share; neutron held in the plasma, but it is uncharged; equal split), and its feedback is right. Alpha heating is attributed correctly.
-  - Tritium task: $N = 1.119 \cdot 10^{28}$, $m = 56.07\ \text{kg}$. Mistakes: $93.5$ ✓ and $1.78 \cdot 10^{-6}\ \text{kg}$ ✓. The 25 kg stock is $2.24$ times smaller and lasts about $5.4$ months (teacher.md says "five").
-  - check-2: $(1/2)^{10/12.3} = 0.569$, so $14.2\ \text{kg}$ is left; the decay is $5.48\ \%$ a year. The "5.5 %" correction is right.
-  - grid-data: wind + solar $17.2\ \%$; coal + gas $54.8\ \%$; the table sums to $100.0\ \%$. Low-carbon $43\ \%$ against the $40.1\ \%$ listed is explained by the bioenergy in "other".
-  - Deuterium: $1$ in $6420$ and $0.035\ \text{g/L}$. NIF: gain $1.54$; $300 : 3.15 \approx 95$, i.e. "about a hundred times".
-- IPCC SR1.5 milestone (about 45 % below 2010 by 2030, net zero around 2050): it agrees with the source in unit.json and is used consistently in the opening section, the Key idea timing paragraph and the grid-discuss model answer. STEP 2040 likewise agrees with its source.
-- Sorting task: all nine items are classified as the revised definitions say. The two invented items are labelled "typical example", so no data is presented as measured that is not. The model answer, criteria, word bank and teacher.md assessment agree with unit.md.
-- Fuel and breeding equations, the fission/fusion table, waste and activation statements (about 100 years), the no-runaway argument and the find-error distractors and feedback are correct. teacher.md timing adds up to 75 min (Investigate 32 min).
-- The deterministic check line reports a missing `sovella/tasks.json`; this unit has no Sovella task set, so it was not judged. Unit hash is the same at start and end.
+## Checked
+- Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: one feedback on the meaning of $Q$, and a source.
+- CEA release of 11 December 2026: 2,322 s on 10 December 2026, nearly 75 % longer than WEST's February 2025 record; 4.6 GJ injected at 2 MW, "a new world record for the total energy injected into a tokamak plasma". It does not call the duration a world record.
+- "In December 2026 the tokamak WEST held a plasma for more than 38 minutes": 2322 s = 38.7 min, right, and it claims no record. The option is still wrong for the reason given (a ratio of powers, not of times).
+- The sorting item with 1337 s (12 February 2025) is dated, and its feedback already says that a record stays a result "even if a later machine beats it". Its answer holds.
+- Fix review (working tree after commit 2206b2a3): `unit.json` source title now ties the world record to the 4.6 GJ, not to the duration, as CEA's release does (page opened again). The earlier Polish item on it is resolved.
+- Merge delta (3f43e997) against the version passed above (f902faab27f2435f): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.
+- Delta 42feddc1..HEAD (C3). 2.820e-12 / 8.355e-27 = 3.3752e14, shown as 3.375e14: right. Ratio 3.375e14 / 4.64e7 = 7.27e6: right.
+- From the given data without rounding, 17.6 x 1.602e-13 / (5.030 x 1.661e-27) = 3.3747e14, so the final 3.37e14 is right.
+- Delta cd2200dd (3.375 → 3.3747 in two places). 17.6 x 1.602e-13 = 2.81952e-12 J; 5.030 x 1.661e-27 = 8.35483e-27 kg; quotient 3.37472e14 J/kg: right, and it now rounds to the answer 3.37e14. Ratio / 4.64e7 = 7.27e6: right.
+- Delta 622ebf2e (worked example, "from unrounded values"). Unrounded: 3.3747e14 J/kg and 7.27e6, as shown; the rounded numbers in the fraction give 3.3752e14, which the note now explains. That Polish item is resolved.

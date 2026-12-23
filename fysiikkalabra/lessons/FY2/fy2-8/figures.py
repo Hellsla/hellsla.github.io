@@ -144,8 +144,31 @@ def pick_pass():
     return _gh_option("fy28-pp", _GH + "Auringon säteily kulkee ilmakehän läpi maanpinnalle. Maanpinnalta nousee paksu punainen nuoli ilmakehään; sieltä osa palaa paksuna nuolena alas ja osa jatkaa ohuena nuolena avaruuteen.",
                       [(110, 82, 216, 284, HEAT, 20), (330, 286, 330, 212, HOT, 22), (470, 210, 470, 286, HOT, 16), (470, 146, 470, 56, HOT, 8)])
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import HOT, INK
 
-FIGURES = {"hero": hero, "greenhouse": greenhouse, "emissions": emissions,
+
+CO2 = [(1960, 317), (1965, 320), (1970, 326), (1975, 331), (1980, 339), (1985, 346), (1990, 354), (1995, 361),
+       (2000, 370), (2005, 380), (2010, 390), (2015, 401), (2020, 414)]
+def co2():
+    f = _fl.Fig("d2-co2", 440, "Kuvaaja: ilmakehän hiilidioksidipitoisuus Mauna Loan mittausasemalla vuosina 1960–2020 "
+            "viiden vuoden välein. Pitoisuus kasvaa 317 ppm:stä 414 ppm:ään. Katkoviiva näyttää "
+            "esiteollisen tason 280 ppm. Pystyakseli alkaa arvosta 260 ppm eikä nollasta.")
+    ax = _fl.Axes(f, (96, 340), (500, 50), x=(1955, 2025), y=(260, 440), xticks=[1960, 1980, 2000, 2020],
+              yticks=[280, 320, 360, 400, 440], xlabel="", ylabel=r"c\ (\text{ppm})", origin_label=False)
+    f.line(ax.x0, ax.Y(280), ax.x1, ax.Y(280), HOT, 3, "10 7")
+    f.tex(ax.X(2023), ax.Y(280) - 20, r"\text{esiteollinen taso } 280\,\text{ppm}", "end", HOT)
+    ax.line(CO2, INK, 3.5)
+    for y, c in CO2: ax.point(y, c, INK, 5)
+    f.tex(ax.X(1960), ax.Y(317) - 24, r"317", "middle")
+    f.tex(ax.X(2020) - 14, ax.Y(414) - 16, r"414", "end")
+    f.tex(300, 396, r"\text{vuosi}", "middle")
+    return f.svg()
+
+
+FIGURES = {"co2": co2, "hero": hero, "greenhouse": greenhouse, "emissions": emissions,
            "pick-reflect": pick_reflect, "pick-absorb": pick_absorb, "pick-source": pick_source, "pick-pass": pick_pass}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {

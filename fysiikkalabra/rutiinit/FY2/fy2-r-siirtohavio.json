@@ -1,0 +1,293 @@
+{
+ "v": 1,
+ "id": "fy2-r-siirtohavio",
+ "kurssi": "FY2",
+ "luvut": [
+  "fy2-7"
+ ],
+ "taito": "siirtohavio",
+ "siemen": 20261230,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "perille",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "p": {
+     "yksikko": "%",
+     "sn": 2
+    },
+    "e": {
+     "yksikko": "MWh",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sahko",
+     "alue": {
+      "p": [
+       "96",
+       "96"
+      ],
+      "e": [
+       "10",
+       "99"
+      ]
+     }
+    },
+    {
+     "id": "kaukolampo",
+     "alue": {
+      "p": [
+       "91",
+       "91"
+      ],
+      "e": [
+       "10",
+       "99"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "p*e",
+    "yksikko": "MWh",
+    "sn": [
+     "p",
+     "e"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "perille-haviot",
+     "kaava": "e*(100-p)/100"
+    },
+    {
+     "id": "perille-jaettu",
+     "kaava": "e*100/p"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-siirtohavio.png"
+  },
+  {
+   "id": "havio",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "h": {
+     "yksikko": "%",
+     "sn": 1
+    },
+    "e": {
+     "yksikko": "MWh",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sahko",
+     "alue": {
+      "h": [
+       "4",
+       "4"
+      ],
+      "e": [
+       "10",
+       "99"
+      ]
+     }
+    },
+    {
+     "id": "kaukolampo",
+     "alue": {
+      "h": [
+       "9",
+       "9"
+      ],
+      "e": [
+       "10",
+       "99"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "h*e",
+    "yksikko": "MWh",
+    "sn": "e",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "havio-perille",
+     "kaava": "e*(100-h)/100"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-siirtohavio.png"
+  },
+  {
+   "id": "lahetys",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "p": {
+     "yksikko": "%",
+     "sn": 2
+    },
+    "d": {
+     "yksikko": "MWh",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sahko",
+     "alue": {
+      "p": [
+       "96",
+       "96"
+      ],
+      "d": [
+       "10",
+       "89"
+      ]
+     }
+    },
+    {
+     "id": "kaukolampo",
+     "alue": {
+      "p": [
+       "91",
+       "91"
+      ],
+      "d": [
+       "10",
+       "89"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "d/p",
+    "yksikko": "MWh",
+    "sn": [
+     "p",
+     "d"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "lahetys-kerrottu",
+     "kaava": "d*p/100"
+    },
+    {
+     "id": "lahetys-havio-osuus",
+     "kaava": "d*100/(100-p)"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-siirtohavio.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "perille",
+   "syote": {
+    "p": "96",
+    "e": "50"
+   },
+   "vastaus": "48"
+  },
+  {
+   "variantti": "perille",
+   "syote": {
+    "p": "96",
+    "e": "15"
+   },
+   "vastaus": "14"
+  },
+  {
+   "variantti": "perille",
+   "syote": {
+    "p": "91",
+    "e": "99"
+   },
+   "vastaus": "90"
+  },
+  {
+   "variantti": "perille",
+   "syote": {
+    "p": "91",
+    "e": "20"
+   },
+   "vastaus": "18"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "h": "4",
+    "e": "50"
+   },
+   "vastaus": "2.0"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "h": "4",
+    "e": "10"
+   },
+   "vastaus": "0.40"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "h": "9",
+    "e": "99"
+   },
+   "vastaus": "8.9"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "h": "9",
+    "e": "26"
+   },
+   "vastaus": "2.3"
+  },
+  {
+   "variantti": "lahetys",
+   "syote": {
+    "p": "96",
+    "d": "48"
+   },
+   "vastaus": "50"
+  },
+  {
+   "variantti": "lahetys",
+   "syote": {
+    "p": "96",
+    "d": "89"
+   },
+   "vastaus": "93"
+  },
+  {
+   "variantti": "lahetys",
+   "syote": {
+    "p": "91",
+    "d": "89"
+   },
+   "vastaus": "98"
+  },
+  {
+   "variantti": "lahetys",
+   "syote": {
+    "p": "91",
+    "d": "20"
+   },
+   "vastaus": "22"
+  }
+ ]
+}

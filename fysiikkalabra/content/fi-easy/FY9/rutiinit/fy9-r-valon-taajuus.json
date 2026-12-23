@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "nimi": "Valon taajuus ja aallonpituus",
+ "variantit": {
+  "taajuus": {
+   "tilanne": {
+    "laser": "Punainen laserosoitin lähettää valoa. Valon aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "vihrea": "Vihreä ledi lähettää valoa. Valon aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "sininen": "Sininen ledi lähettää valoa. Valon aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "infrapuna": "Kaukosäätimen infrapunaledi lähettää valoa. Valon aallonpituus tyhjiössä on ${{lam}}\\,\\text{nm}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske valon taajuus yksikössä $\\text{THz}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{nm}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$. Kysytty: taajuus $f$ yksikössä $\\text{THz}$.",
+    "**Periaate.** Valo on sähkömagneettinen aalto. Sen nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $c=f\\lambda$.",
+    "**Kaava.** $c=f\\lambda\\ \\Rightarrow\\ f=\\dfrac{c}{\\lambda}$",
+    "**Muunnokset.** $1\\,\\text{nm}=10^{-9}\\,\\text{m}$ ja $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$.",
+    "**Laskeminen.** $f=\\dfrac{2{,}998\\cdot10^{8}\\,\\text{m/s}}{ {{lam}}\\cdot10^{-9}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{THz}$. Annetuissa luvuissa on vähintään {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Näkyvän ja lähi-infrapunavalon taajuus on muutama sata terahertsiä. Lyhyempi aallonpituus antaa suuremman taajuuden."
+   ]
+  },
+  "aallonpituus": {
+   "tilanne": {
+    "laser": "Punainen laserosoitin lähettää valoa. Valon taajuus on ${{f}}\\,\\text{THz}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "vihrea": "Vihreä ledi lähettää valoa. Valon taajuus on ${{f}}\\,\\text{THz}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "sininen": "Sininen ledi lähettää valoa. Valon taajuus on ${{f}}\\,\\text{THz}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "infrapuna": "Kaukosäätimen infrapunaledi lähettää valoa. Valon taajuus on ${{f}}\\,\\text{THz}$. Valon nopeus tyhjiössä on $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske valon aallonpituus yksikössä $\\text{nm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $f={{f}}\\,\\text{THz}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$. Kysytty: aallonpituus $\\lambda$ yksikössä $\\text{nm}$.",
+    "**Periaate.** Valo on sähkömagneettinen aalto. Sen nopeus, taajuus ja aallonpituus liittyvät toisiinsa: $c=f\\lambda$.",
+    "**Kaava.** $c=f\\lambda\\ \\Rightarrow\\ \\lambda=\\dfrac{c}{f}$",
+    "**Muunnokset.** $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$ ja $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Laskeminen.** $\\lambda=\\dfrac{2{,}998\\cdot10^{8}\\,\\text{m/s}}{ {{f}}\\cdot10^{12}\\,\\text{Hz} }$",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa luvuissa on vähintään {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Aallonpituus on muutama sata nanometriä, kuten näkyvällä ja lähi-infrapunavalolla pitää olla."
+   ]
+  }
+ },
+ "virheet": {
+  "f-ei-thz": "Tulos on hertseinä. Muunna se terahertseiksi: $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$.",
+  "f-ei-nm": "Aallonpituus on nanometreinä. Muunna se metreiksi: $1\\,\\text{nm}=10^{-9}\\,\\text{m}$.",
+  "f-tulo": "Nopeus ja aallonpituus on kerrottu keskenään. Ratkaise yhtälöstä $c=f\\lambda$ taajuus: $f=c/\\lambda$.",
+  "l-ei-thz": "Taajuus on vielä terahertseinä. Muunna se hertseiksi: $1\\,\\text{THz}=10^{12}\\,\\text{Hz}$.",
+  "l-ei-nm": "Tulos on metreinä. Muunna se nanometreiksi: $1\\,\\text{m}=10^{9}\\,\\text{nm}$."
+ }
+}
