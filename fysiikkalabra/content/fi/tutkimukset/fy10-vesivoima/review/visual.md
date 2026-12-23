@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 51cbc644090175ea
+CONTENT-HASH: e1518bcb8be6e24d
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] hero: a red lead enters the ammeter's black socket (draft for the teacher).
 
 ## Checked (delta, 2026-12-23)
-- Phone tile strip; full size page-390-7 and 390-8 (box now two paragraphs, new nozzle wording). Reads well, inline fraction renders, no clipping.
+- Phone and 1280 px page strips from shots5; page-390-7 and 390-8 (the box with the moved sentence) full size. Hana advice and the height case read in order, no clipping.
