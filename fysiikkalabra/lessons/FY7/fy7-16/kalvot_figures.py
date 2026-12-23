@@ -69,7 +69,7 @@ def title():
 def _share(fid, frac, word):
     f = Fig(fid, 320, "Pylväs: jännitteestä jää jäljelle " + word + ".", width=300, size=40)
     top, h = 45, 190
-    f.rect(90, top, 120, h, WHITE, INK, 4, 8)
+    f.rect(90, top, 120, h, "none", INK, 4, 8)
     if frac > 0:
         f.rect(94, top + h * (1 - frac), 112, h * frac - 3, FIELD)
     f.line(60, top + h, 240, top + h, INK, 4)
