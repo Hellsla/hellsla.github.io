@@ -1,0 +1,488 @@
+{
+ "title": "Homogeeninen sähkökenttä",
+ "calc": {
+  "tF": "100e-6",
+  "E4": "100e-6/2.0e-9/1e4",
+  "Egap": "600/0.030/1e4",
+  "Ep": "5.0e3/0.010/1e5",
+  "exE": "600/6.0e-3/1e5",
+  "G14": "4.9e-15*9.81/1e-14",
+  "q19": "4.9e-15*9.81*6.0e-3/600*1e19",
+  "nq": "q19/1.602",
+  "eF": "1.602e-19*5.0e4/1e-15",
+  "eG": "9.109e-31*9.81/1e-30"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 11",
+   "fig": "kalvo/title",
+   "keys": [
+    "Sähkökentän voimakkuus $E$",
+    "**Kenttäviivat**",
+    "**Homogeeninen** kenttä, $E = \\dfrac{U}{d}$"
+   ],
+   "notes": "Kertaa lyhyesti Coulombin laki: varaukset vaikuttavat toisiinsa koskettamatta."
+  },
+  {
+   "type": "pohdi",
+   "id": "herata",
+   "title": "Miksi pöly päätyy levyjen pintaan?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Ilmanpuhdistimessa pöly saa ensin sähkövarauksen. Sitten ilma virtaa kahden levyn välistä.",
+     "f": false
+    },
+    {
+     "p": "Levyjen välillä on usean kilovoltin jännite. Pöly jää levyjen pintaan, vaikka ilma virtaa ohi.",
+     "f": false
+    },
+    {
+     "p": "Riippuuko voima siitä, missä kohtaa levyjen väliä hiukkanen on?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy6/fy6-11-hero.webp",
+     "alt": "Ilmanpuhdistin aurinkoisessa olohuoneessa.",
+     "f": false
+    }
+   ],
+   "notes": "Kerää arvaukset, älä vastaa vielä. Vastaus palaa kalvolla Ilmanpuhdistin."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Positiivinen pallo siirretään alalevyltä ylälevylle. Miten sähköinen voima muuttuu?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Laajat levyt ovat vaakasuorassa, ylempi on positiivinen. Pallo pysyy kaukana levyjen päistä.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy6-11/opt-ushape"
+      },
+      {
+       "fig": "fy6-11/opt-const",
+       "right": true
+      },
+      {
+       "fig": "fy6-11/opt-arch"
+      },
+      {
+       "fig": "fy6-11/opt-toward-plus"
+      }
+     ],
+     "crop": "10 8 290 246",
+     "f": false
+    },
+    {
+     "p": "**B:** voima on sama kaikilla korkeuksilla."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testataan seuraavaksi simulaatiolla. Perustelu: laajan levyn lähellä useimpien varausten sivuttaiset osat kumoavat toisensa."
+  },
+  {
+   "type": "kokeile",
+   "id": "simu",
+   "title": "Mittaa voima eri kohdissa",
+   "poster": "fy6-11/plates",
+   "notes": "Muuta vain korkeutta $h$ ($U = 2{,}0\\,\\text{kV}$, $d = 4{,}0\\,\\text{cm}$, $q = +2{,}0\\,\\text{nC}$, $x = 0$). Muuta sitten varausta $q$, myös negatiiviseksi."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "voimakkuus",
+   "title": "Sähkökentän voimakkuus",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Testivaraus** $q$ on pieni positiivinen varaus. Kentän voimakkuus on siihen kohdistuva voima varausta kohti.",
+     "f": false
+    },
+    {
+     "math": "\\overline{E} = \\frac{\\overline{F}}{q}",
+     "main": true,
+     "f": "e"
+    },
+    {
+     "symbols": [
+      [
+       "$\\overline{E}$",
+       "sähkökentän voimakkuus ($\\text{N/C}$)"
+      ],
+      [
+       "$\\overline{F}$",
+       "sähköinen voima ($\\text{N}$)"
+      ],
+      [
+       "$q$",
+       "testivaraus ($\\text{C}$)"
+      ]
+     ],
+     "f": "e"
+    },
+    {
+     "p": "Voima varaukseen: $\\overline{F} = q\\overline{E}$. Jos $q < 0$, voima osoittaa kenttää vastaan."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-11/test",
+     "crop": "10 0 580 310",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "testivaraus",
+   "title": "Testivaraus kaksinkertaistetaan. Muuttuuko kentän voimakkuus?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Varaukseen $2{,}0\\,\\text{nC}$ kohdistuu voima $100\\,\\mu\\text{N}$. Samaan kohtaan tuodaan varaus $4{,}0\\,\\text{nC}$.",
+     "f": false
+    },
+    {
+     "p": "**Ei muutu.** Voima kaksinkertaistuu, mutta osamäärä pysyy samana."
+    },
+    {
+     "math": "E = \\frac{100\\,\\mu\\text{N}}{2{,}0\\,\\text{nC}} = \\frac{200\\,\\mu\\text{N}}{4{,}0\\,\\text{nC}}"
+    },
+    {
+     "answer": "$E = {n:E4:2} \\cdot 10^{4}\\,\\text{N/C}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/double",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ensin voima uudella varauksella. Suure $E$ kuvaa kohtaa, ei testivarausta."
+  },
+  {
+   "type": "tilanne",
+   "id": "viivat",
+   "title": "Kenttäviivat",
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "Suunta on positiiviseen varaukseen kohdistuvan voiman suunta.",
+      "Viivat lähtevät **positiivisista** varauksista ja päättyvät **negatiivisiin**.",
+      "Tiheässä kohdassa kenttä on voimakas.",
+      "Viivat eivät leikkaa toisiaan."
+     ]
+    },
+    {
+     "p": "Kenttäviiva **ei** ole varauksen rata."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-11/lines",
+     "crop": "10 0 590 345",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: miksi kaksi viivaa ei voi leikata? Leikkauskohdassa kentällä olisi kaksi suuntaa. Kenttää on myös viivojen välissä."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "homogeeninen",
+   "title": "Homogeeninen kenttä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Levyt ovat laajat, yhdensuuntaiset ja kytketty jännitelähteeseen.",
+     "f": false
+    },
+    {
+     "p": "Levyjen välissä kentän **voimakkuus ja suunta ovat samat kaikkialla**: kenttä on **homogeeninen**."
+    },
+    {
+     "p": "Varaukseen kohdistuva voima ei riipu siitä, kuinka lähellä levyä se on."
+    },
+    {
+     "p": "Levyjen päissä kenttäviivat kaartuvat ja harvenevat."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-11/plates",
+     "crop": "55 30 530 290",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "profiili",
+   "title": "Kuinka kauas levyjen keskeltä kenttä on homogeeninen?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kuvaaja on levyjen puolivälin korkeudelta: $U = 2{,}0\\,\\text{kV}$, $d = 4{,}0\\,\\text{cm}$ ja levyn pää kohdassa $x = 10\\,\\text{cm}$.",
+     "f": false
+    },
+    {
+     "p": "Keskeltä noin $7\\,\\text{cm}$:iin kenttä on vakio, $50\\,\\text{kV/m}$."
+    },
+    {
+     "p": "Lähellä päätä ja levyjen ulkopuolella se heikkenee."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-11/profile",
+     "f": false
+    }
+   ],
+   "notes": "Kuvaaja on laskettu simulaation levymallilla. Voit näyttää saman kokeessa siirtämällä palloa kohdasta $x = 0$ kohtaan $x = 12\\,\\text{cm}$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "jannite",
+   "title": "Kenttä levyjen jännitteestä",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Positiivinen varaus $q$ siirtyy positiiviselta levyltä negatiiviselle. Kenttä tekee työn:",
+     "f": false
+    },
+    {
+     "math": "W = Fd = qEd \\qquad W = qU",
+     "f": "w"
+    },
+    {
+     "p": "Kun työt merkitään yhtä suuriksi, $q$ supistuu:"
+    },
+    {
+     "math": "E = \\frac{U}{d}",
+     "main": true,
+     "f": "ud"
+    },
+    {
+     "p": "$U$: levyjen välinen jännite ($\\text{V}$)",
+     "f": "ud"
+    },
+    {
+     "p": "$d$: levyjen etäisyys ($\\text{m}$)",
+     "f": "ud"
+    },
+    {
+     "p": "Yksikkö: $1\\,\\text{V/m} = 1\\,\\text{N/C}$. Pätee vain homogeenisessa kentässä."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-11/work",
+     "crop": "12 60 590 270",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "laske",
+   "title": "Kuinka voimakas kenttä on levyjen välissä?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Jännite on $600\\,\\text{V}$ ja levyjen etäisyys $3{,}0\\,\\text{cm}$. Laske itse.",
+     "f": false
+    },
+    {
+     "math": "E = \\frac{U}{d} = \\frac{600\\,\\text{V}}{0{,}030\\,\\text{m}}"
+    },
+    {
+     "answer": "$E = {n:Egap:2} \\cdot 10^{4}\\,\\text{V/m}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/gap",
+     "f": false
+    }
+   ],
+   "notes": "Tyypillinen virhe: etäisyyttä ei muunneta metreiksi."
+  },
+  {
+   "type": "ennusta",
+   "id": "etaisyys",
+   "title": "Sama jännite, kaksinkertainen etäisyys. Miten voima muuttuu?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Pallon varaus pysyy samana. Pallo on levyjen välissä, kaukana levyjen päistä.",
+     "f": false
+    },
+    {
+     "list": [
+      "A: voima puolittuu",
+      "B: voima pysyy samana",
+      "C: voima kaksinkertaistuu"
+     ],
+     "f": false
+    },
+    {
+     "p": "**A.** $E = U : d$ puolittuu, joten myös $F = qE$ puolittuu."
+    },
+    {
+     "p": "Simulaatiossa $2{,}0\\,\\text{cm}$: ${n:koe3-d2:3}\\,\\mu\\text{N}$ ja $4{,}0\\,\\text{cm}$: ${n:koe3-d4:3}\\,\\mu\\text{N}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-gaps",
+     "f": false
+    }
+   ],
+   "notes": "Simulaatiossa $U = 2{,}0\\,\\text{kV}$, $q = +2{,}0\\,\\text{nC}$, $h = 1{,}0\\,\\text{cm}$. Levyt eivät ole pistevarauksia, joten neliötä ei tule."
+  },
+  {
+   "type": "ennusta",
+   "id": "elektroni",
+   "title": "Elektroni tulee tyhjiössä levyjen väliin. Kumpaan suuntaan rata kaartuu?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "fig": "kalvo/electron-start",
+     "f": false
+    },
+    {
+     "p": "Vertaa: $F = {n:eF:2} \\cdot 10^{-15}\\,\\text{N}$, paino vain ${n:eG:2} \\cdot 10^{-30}\\,\\text{N}$, kun $E = 5{,}0 \\cdot 10^{4}\\,\\text{V/m}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-11/electron",
+     "crop": "20 70 580 220",
+     "f": "r"
+    },
+    {
+     "p": "**Ylöspäin**, kenttää vastaan. Kun muut voimat ovat pieniä, kiihtyvyys $a = qE : m$ on tyhjiössä vakio.",
+     "f": "r"
+    }
+   ],
+   "notes": "Vertaa vaakasuoraan heitettyyn palloon. Elektronin painovoima voidaan jättää huomiotta."
+  },
+  {
+   "type": "tilanne",
+   "id": "puhdistin",
+   "title": "Ilmanpuhdistin",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Homogeeninen kenttä työntää varattua hiukkasta kohti levyä **samalla voimalla koko matkan**.",
+     "f": false
+    },
+    {
+     "p": "Hiukkanen ajautuu levyn pintaan, vaikka ilma jatkaa matkaansa."
+    },
+    {
+     "math": "E = \\frac{U}{d} = \\frac{5000\\,\\text{V}}{0{,}010\\,\\text{m}} = {n:Ep:2} \\cdot 10^{5}\\,\\text{V/m}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/purifier",
+     "f": false
+    },
+    {
+     "p": "Kuvassa hiukkanen on positiivinen.",
+     "f": false
+    }
+   ],
+   "notes": "Palaa alun kysymykseen. Sama periaate on voimalaitosten sähkösuodattimissa."
+  },
+  {
+   "type": "tilanne",
+   "id": "esim",
+   "title": "Leijuva öljypisara",
+   "box": "Esimerkki",
+   "left": [
+    {
+     "p": "Öljypisara, jonka massa on $4{,}9 \\cdot 10^{-15}\\,\\text{kg}$, leijuu paikallaan kahden vaakasuoran levyn välissä.",
+     "f": false
+    },
+    {
+     "p": "Levyjen etäisyys on $6{,}0\\,\\text{mm}$ ja jännite $600\\,\\text{V}$. Positiivinen levy on ylempänä.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri on pisaran varaus?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka monta alkeisvarausta se on?",
+     "f": false
+    },
+    {
+     "math": "e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/drop",
+     "f": false
+    }
+   ],
+   "notes": "Anna ensin aikaa: mitkä voimat vaikuttavat, ja mihin suuntaan?"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "title": "Ratkaisu: leijuva öljypisara",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Pisara on levossa: paino ja sähköinen voima kumoutuvat. Kenttä on homogeeninen.",
+     "f": false
+    },
+    {
+     "h": "a) Voimien tasapaino"
+    },
+    {
+     "math": "qE = mg,\\ \\ E = \\frac{U}{d} \\;\\Rightarrow\\; q = \\frac{mgd}{U}",
+     "main": true
+    },
+    {
+     "math": "q = \\frac{4{,}9 \\cdot 10^{-15}\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}0060\\,\\text{m}}{600\\,\\text{V}}"
+    },
+    {
+     "math": "q = {n:q19:2} \\cdot 10^{-19}\\,\\text{C}"
+    },
+    {
+     "h": "b) Alkeisvarausten lukumäärä"
+    },
+    {
+     "math": "n = \\frac{q}{e} = {n:nq:2}"
+    },
+    {
+     "answer": "Varaus on $-{n:q19:2} \\cdot 10^{-19}\\,\\text{C}$: kolme ylimääräistä elektronia."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/drop-fbd",
+     "f": false
+    },
+    {
+     "p": "Voima ylöspäin, kenttä alaspäin: pisara on **negatiivinen**."
+    }
+   ],
+   "notes": "Järkevyys: $3e$ kentässä $1{,}0 \\cdot 10^{5}\\,\\text{V/m}$ antaa voiman $4{,}8 \\cdot 10^{-14}\\,\\text{N}$, joka on pisaran paino. Lukumäärä on kokonaisluku."
+  }
+ ]
+}
