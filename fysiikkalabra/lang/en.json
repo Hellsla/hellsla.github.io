@@ -2032,6 +2032,9 @@
       "lbl_osumia": "$\\text{hits}$"
     },
     "fy8-1": {
+      "jannite": "Retarding voltage $U = {{u}}\\,\\text{V}$",
+      "virta": "Current $I = {{I}}\\,\\text{nA}$",
+      "pysaytys": "Stopping voltage $U_\\text{s} = {{us}}\\,\\text{V}$",
       "aallonpituus": "Wavelength $\\lambda = {{l}}\\,\\text{nm}$",
       "intensiteetti": "Intensity ${{I}}\\,\\%$",
       "metalli": "Metal",
