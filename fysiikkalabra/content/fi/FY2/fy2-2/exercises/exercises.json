@@ -310,7 +310,8 @@
       "text": "Suomessa kulutetaan sähköenergiaa keskimäärin noin $790\\,\\text{TJ}$ vuorokaudessa (Tilastokeskuksen vuoden 2023 tiedoista laskettu). Olkiluoto 3 -ydinvoimalayksikkö tuottaa vuorokaudessa sähköenergiaa $140\\,\\text{TJ}$. Kuinka monta samanlaista yksikköä tarvittaisiin vähintään, jotta niiden tuotanto kattaisi koko kulutuksen? Anna vastaus kokonaislukuna.",
       "answer": 6,
       "unit": "kpl",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy2-2-L3-02",

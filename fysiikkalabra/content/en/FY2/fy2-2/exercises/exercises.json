@@ -310,7 +310,8 @@
       "text": "In Finland, on average about $790\\,\\text{TJ}$ of electrical energy is consumed per day (calculated from Statistics Finland data for 2023). An Olkiluoto 3 nuclear power plant unit produces electrical energy of $140\\,\\text{TJ}$ per day. What is the smallest number of such units whose output would cover the whole consumption? Give the answer as a whole number.",
       "answer": 6,
       "unit": "units",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy2-2-L3-02",

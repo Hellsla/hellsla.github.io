@@ -61,25 +61,25 @@ $$, close to the result. The emission is only under a quarter of a kilogram per 
 **Reasonableness:** With rounded numbers $200\,\text{g/kWh} \cdot 2 \cdot 10^{6}\,\text{kWh} = 4 \cdot 10^{8}\,\text{g} = 4 \cdot 10^{8} \cdot 10^{-6}\,\text{t} = 400\,\text{t}$, close to the result. With biomass, one kilowatt-hour causes $0.23\,\text{kg}$, and two million kilowatt-hours give $0.23\,\text{kg} \cdot 2 \cdot 10^{6} = 460\,000\,\text{kg} = 460\,000 \cdot 0.001\,\text{t} = 460\,\text{t}$.
 
 ## fy2-8-L2-02
-**Given:** energy $E = 3600\,\text{kWh}$; for coal $e_1 = 820\,\text{g/kWh}$ and for wind power $e_2 = 12\,\text{g/kWh}$
+**Given:** energy $E = 3600\,\text{kWh}$; for coal $e_1 = 820\,\text{g/kWh}$ and for rooftop solar panels $e_2 = 41\,\text{g/kWh}$
 **Find:** decrease in the emission $m_1 - m_2$ in tonnes
 **Principle:** The amount of energy stays the same, only the way of producing it changes. The decrease in the emission is the difference between the old and the new emission, and each emission is the factor times the energy.
 **Formula:** $m_1 = e_1 \cdot E$ and $m_2 = e_2 \cdot E$, so $m_1 - m_2 = e_1 \cdot E - e_2 \cdot E = (e_1 - e_2) \cdot E$
 **Conversions:** The kilowatt-hours cancel, so the result comes out in grams. Finally $1\,\text{g} = 10^{-6}\,\text{t}$.
 **Substitution:** $$
 \begin{aligned}
-m_1 - m_2 &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
+m_1 - m_2 &= (820\,\text{g/kWh} - 41\,\text{g/kWh}) \\
 &\cdot 3600\,\text{kWh} \\
-&= 808\,\text{g/kWh} \\
+&= 779\,\text{g/kWh} \\
 &\cdot 3600\,\text{kWh} \\
-&= 2\,908\,800\,\text{g} \\
-&= 2\,908\,800 \\
+&= 2\,804\,400\,\text{g} \\
+&= 2\,804\,400 \\
 &\cdot 10^{-6}\,\text{t} \\
-&= 2.9088\,\text{t}
+&= 2.8044\,\text{t}
 \end{aligned}
 $$
-**Answer:** $2.9\,\text{t}$, two significant figures like the factors $820\,\text{g/kWh}$ and $12\,\text{g/kWh}$ (rounded medians; the zeros of the energy $3600\,\text{kWh}$ do not show precision).
-**Reasonableness:** With coal the emission is $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2.95\,\text{t}$ and with wind $12 \cdot 3600\,\text{g} = 43\,200\,\text{g} = 43\,200 \cdot 10^{-6}\,\text{t} \approx 0.043\,\text{t}$. With wind the emission is almost zero compared with coal, so the saving is almost the whole emission of coal.
+**Answer:** $2.8\,\text{t}$, two significant figures like the factors $820\,\text{g/kWh}$ and $41\,\text{g/kWh}$ (rounded medians; the zeros of the energy $3600\,\text{kWh}$ do not show precision).
+**Reasonableness:** With coal the emission is $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2.95\,\text{t}$ and with rooftop solar panels $41 \cdot 3600\,\text{g} = 147\,600\,\text{g} = 147\,600 \cdot 10^{-6}\,\text{t} \approx 0.15\,\text{t}$. The emission of the solar panels is only $5\,\%$ of the emission of coal, so the saving is slightly smaller than the emission of coal.
 
 ## fy2-8-L2-03
 **Given:** emission $m = 12\,\text{t}$; emission factor of natural gas $e = 490\,\text{g/kWh}$
@@ -235,7 +235,7 @@ c(2040) &= 414\,\text{ppm} \\
 \end{aligned}
 $$
 c) The rate of growth of the whole data is $k = (414 - 317)\,\text{ppm} : 60\,\text{a} = 97\,\text{ppm} : 60\,\text{a} \approx 1.6\,\text{ppm/a}$, and the prediction is $414\,\text{ppm} + 1.6\,\text{ppm/a} \cdot 20\,\text{a} \approx 414\,\text{ppm} + 32\,\text{ppm} = 446\,\text{ppm}$.
-**Answer:** b) The prediction for $2040$ is about $458\,\text{ppm}$, three significant figures. c) The line of the whole data would give about $446\,\text{ppm}$, that is, $12\,\text{ppm}$ less.
+**Answer:** b) The concentration increases by $44\,\text{ppm}$, so the prediction for $2040$ is about $458\,\text{ppm}$. c) The line of the whole data would give about $446\,\text{ppm}$, that is, $12\,\text{ppm}$ less.
 **Reasonableness:** The change of the last period $44\,\text{ppm}$ is twice the change of the first period $22\,\text{ppm}$. The prediction $458\,\text{ppm}$ is larger than the present $414\,\text{ppm}$, as it should be for a growing concentration.
 **Conclusion:** The points of the table are not on the same line; the rate of growth has increased in every period ($1.1$, $1.6$ and $2.2\,\text{ppm/a}$), so the growth is accelerating.
 

@@ -61,25 +61,25 @@ $$. Tämä on lähellä tulosta. Päästö on vain vajaa neljännes kilogrammaa 
 **Järkevyys:** Pyöristetyillä luvuilla $200\,\text{g/kWh} \cdot 2 \cdot 10^{6}\,\text{kWh} = 4 \cdot 10^{8}\,\text{g} = 4 \cdot 10^{8} \cdot 10^{-6}\,\text{t} = 400\,\text{t}$. Tämä on lähellä tulosta. Biomassalla kilowattitunnista syntyy $0{,}23\,\text{kg}$. Kaksi miljoonaa kilowattituntia antaa $0{,}23\,\text{kg} \cdot 2 \cdot 10^{6} = 460\,000\,\text{kg} = 460\,000 \cdot 0{,}001\,\text{t} = 460\,\text{t}$.
 
 ## fy2-8-L2-02
-**Annettu:** energia $E = 3600\,\text{kWh}$; kivihiilen $e_1 = 820\,\text{g/kWh}$ ja tuulivoiman $e_2 = 12\,\text{g/kWh}$
+**Annettu:** energia $E = 3600\,\text{kWh}$; kivihiilen $e_1 = 820\,\text{g/kWh}$ ja kattopaneelien $e_2 = 41\,\text{g/kWh}$
 **Kysytty:** päästöjen pieneneminen $m_1 - m_2$ tonneina
 **Periaate:** Energian määrä pysyy samana. Vain tuotantotapa vaihtuu. Päästöjen pieneneminen on vanhan ja uuden päästön erotus. Kummankin päästö on kerroin kertaa energia.
 **Kaava:** $m_1 = e_1 \cdot E$ ja $m_2 = e_2 \cdot E$, joten $m_1 - m_2 = e_1 \cdot E - e_2 \cdot E = (e_1 - e_2) \cdot E$
 **Muunnokset:** Kilowattitunnit supistuvat, joten tulos tulee grammoina. Lopuksi $1\,\text{g} = 10^{-6}\,\text{t}$.
 **Sijoitus:** $$
 \begin{aligned}
-m_1 - m_2 &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
+m_1 - m_2 &= (820\,\text{g/kWh} - 41\,\text{g/kWh}) \\
 &\cdot 3600\,\text{kWh} \\
-&= 808\,\text{g/kWh} \\
+&= 779\,\text{g/kWh} \\
 &\cdot 3600\,\text{kWh} \\
-&= 2\,908\,800\,\text{g} \\
-&= 2\,908\,800 \\
+&= 2\,804\,400\,\text{g} \\
+&= 2\,804\,400 \\
 &\cdot 10^{-6}\,\text{t} \\
-&= 2{,}9088\,\text{t}
+&= 2{,}8044\,\text{t}
 \end{aligned}
 $$
-**Vastaus:** $2{,}9\,\text{t}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimissa $820\,\text{g/kWh}$ ja $12\,\text{g/kWh}$ (pyöristettyjä mediaaneja; energian $3600\,\text{kWh}$ nollat eivät kerro tarkkuutta).
-**Järkevyys:** Kivihiilellä päästö on $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2{,}95\,\text{t}$ ja tuulella $12 \cdot 3600\,\text{g} = 43\,200\,\text{g} = 43\,200 \cdot 10^{-6}\,\text{t} \approx 0{,}043\,\text{t}$. Tuulella päästö on lähes nolla kivihiileen verrattuna. Säästö on siis lähes koko kivihiilen päästö.
+**Vastaus:** $2{,}8\,\text{t}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kertoimissa $820\,\text{g/kWh}$ ja $41\,\text{g/kWh}$ (pyöristettyjä mediaaneja; energian $3600\,\text{kWh}$ nollat eivät kerro tarkkuutta).
+**Järkevyys:** Kivihiilellä päästö on $820 \cdot 3600\,\text{g} = 2\,952\,000\,\text{g} = 2\,952\,000 \cdot 10^{-6}\,\text{t} \approx 2{,}95\,\text{t}$ ja kattopaneeleilla $41 \cdot 3600\,\text{g} = 147\,600\,\text{g} = 147\,600 \cdot 10^{-6}\,\text{t} \approx 0{,}15\,\text{t}$. Kattopaneelien päästö on vain $5\,\%$ kivihiilen päästöstä. Säästö on siis hieman pienempi kuin kivihiilen päästö.
 
 ## fy2-8-L2-03
 **Annettu:** päästö $m = 12\,\text{t}$; maakaasun päästökerroin $e = 490\,\text{g/kWh}$
@@ -210,7 +210,7 @@ c(2040) &= 414\,\text{ppm} \\
 \end{aligned}
 $$
 c) Koko aineiston kasvunopeus on $k = (414 - 317)\,\text{ppm} : 60\,\text{a} = 97\,\text{ppm} : 60\,\text{a} \approx 1{,}6\,\text{ppm/a}$, ja ennuste on $414\,\text{ppm} + 1{,}6\,\text{ppm/a} \cdot 20\,\text{a} \approx 414\,\text{ppm} + 32\,\text{ppm} = 446\,\text{ppm}$.
-**Vastaus:** b) Ennuste vuodelle $2040$ on noin $458\,\text{ppm}$. Tuloksessa on kolme merkitsevää numeroa. c) Koko aineiston suora antaisi noin $446\,\text{ppm}$ eli $12\,\text{ppm}$ vähemmän.
+**Vastaus:** b) Pitoisuus kasvaa $44\,\text{ppm}$. Ennuste vuodelle $2040$ on siis noin $458\,\text{ppm}$. c) Koko aineiston suora antaisi noin $446\,\text{ppm}$ eli $12\,\text{ppm}$ vähemmän.
 **Järkevyys:** Viimeisen jakson muutos $44\,\text{ppm}$ on kaksi kertaa ensimmäisen jakson muutos $22\,\text{ppm}$. Ennuste $458\,\text{ppm}$ on suurempi kuin nykyinen $414\,\text{ppm}$. Näin pitää olla, kun pitoisuus kasvaa.
 **Johtopäätös:** Taulukon pisteet eivät ole samalla suoralla. Kasvunopeus on kasvanut joka jaksolla ($1{,}1$, $1{,}6$ ja $2{,}2\,\text{ppm/a}$), eli kasvu kiihtyy. Siksi koko aineiston keskimääräinen kasvunopeus aliarvioi nykyistä kasvua. Viimeisen jakson suora on uskottavampi ennuste. Sekin voi silti aliarvioida, jos kasvu jatkaa kiihtymistä.
 
