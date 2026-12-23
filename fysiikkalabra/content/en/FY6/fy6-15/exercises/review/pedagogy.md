@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 373a33281eb720d3
+CONTENT-HASH: 2d8f3731cffa46ec
 
 ## Blocking
+(none)
 
 ## Polish
-
+- exercises/solutions.md, order by voltage: "and D last: the voltage of situation" gives two colons in one sentence; "and D last. The voltage of situation".
 
 ## Checked
-- Effective value and power factor replaced by "calculated as for a direct voltage" consistently in task and solutions; symbols I_f and I_c consistent.
-- L3-04 (20 A) and L3-05 (6.1 kOhm): limit values rounded to the safe side with the reason; both inside the answer tolerance.
+- Delta: the order by voltage is now readable and matches the data.

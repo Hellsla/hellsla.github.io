@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 76b9c5d5677e19c6
+CONTENT-HASH: 947e1c91b26c0427
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:138 — "Tässä kurssissa niidenkin teho ja virta arvioidaan" (teho annetaan, virta arvioidaan) — "Tällä kurssilla niidenkin virta arvioidaan yhtälöstä $P = UI$."
+- inquiry.json, ennuste-1 and ennuste-2 `pending`: ”Teoriatiivistelmä” is no longer the name of the section; ”Teoria”.
 
 ## Checked
-- Delta: vain moottoreita ja elektroniikkaa koskeva virke muuttui.
-- Aiempi huomio korjattu: opiskelija tietää, että mikroaaltouunin ja jääkaapin virrat saa laskea samalla kaavalla.
-- Yksinkertaistus sanotaan käyttökohdassa, ja sen suunta (todellinen virta voi olla suurempi) kerrotaan.
-- Ryhmäjohdon kuormituslaskelma seuraa edelleen loogisesti; ei uutta esitietoa.
-- Ennusteiden vastauksia ei paljastu; suomi on muuten kunnossa.
+- Full review of lesson text, inquiry sequence and exit ticket: learning path fits the slot, predictions are committed before the evidence, experiments vary one thing, feedback repairs the misconception.
+- Changed figure "vikavirtasuoja" (earthed neutral shows the return path of the fault current): viewed in the fresh preview at 390 px; legible, colour not alone.
+- Page captures predate the change; unchanged figures and the simulation were not re-opened.

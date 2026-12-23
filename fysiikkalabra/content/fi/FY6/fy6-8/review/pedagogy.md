@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8f91916bf4fbb77a
+CONTENT-HASH: 4d564811745a6aec
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:135 — ”E joulea”, ”U joulea” attach joules to symbols that are voltages — ”lähde antaa jokaiselle coulombille energian E · 1 C. Siitä R_s I · 1 C muuttuu pariston sisäenergiaksi ja U · 1 C siirtyy ulkoiseen piiriin.”
+(none)
 
 ## Checked
-- The energy account is now split into short sentences and can be followed per coulomb.
-- Agrees with the lähdejännite definition and the potential graph beside it.
-- No prediction disclosed.
+- Full review of lesson text, inquiry sequence and exit ticket: learning path fits the slot, predictions are committed before the evidence, experiments vary one thing, feedback repairs the misconception.
+- Changed figure "model" (source and internal resistance reordered to match the potential graph; the sentence on order is consistent): viewed in the fresh preview at 390 px; legible, colour not alone.
+- Page captures predate the change; unchanged figures and the simulation were not re-opened.

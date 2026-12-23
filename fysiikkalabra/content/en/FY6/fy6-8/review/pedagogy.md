@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f4452f24826febe6
+CONTENT-HASH: fdc900b4787891b7
 
 ## Blocking
+(none)
 
 ## Polish
-- lesson.md "The terminal voltage decreases...": "the source gives each coulomb $E$ joules" uses E as a bare number right after E is said to be in volts. Alternative: "the source gives each coulomb an energy whose value in joules equals $E$ in volts", or restore "of each coulomb to which the source gives an energy ...".
+- lesson.md, first paragraph of "A battery is a source and a resistor together" is about 190 words; start a new paragraph before "However, the current also passes inside the battery".
 
 ## Checked
-- batch delta review: the new E-versus-energy note is clear and prevents a real symbol mix-up; figures viewed at 390 px, legible, colour never alone.
+- Full review of lesson text, inquiry sequence and exit ticket (solutions not re-read): learning path fits the slot, predictions are committed before the evidence, experiments vary one thing, feedback repairs the misconception.
+- Changed figure "model" (source and internal resistance reordered to match the potential graph; the sentence on order is consistent): viewed as the Finnish render (same geometry) and as raw English label layout; the English preview was stale; legible, colour not alone.
+- Page captures predate the change; unchanged figures and the simulation were not re-opened.

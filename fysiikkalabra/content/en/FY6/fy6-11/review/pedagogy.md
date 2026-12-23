@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5a0e5222750f2835
+CONTENT-HASH: c1180b71010121c4
 
 ## Blocking
+(none)
 
 ## Polish
-- content/en/FY6/fy6-11/inquiry.json tarkistus-1 option figures — a stray grey "−" box stands beside the electron and reads like a second charge; remove it if it is not meant.
-- glossary.json — electric field, uniform field, field strength, field line and test charge are still listed as missing.
+(none)
 
 ## Checked
-- The sim computes the field from plate charges, so koe-1 and koe-3 can really refute both predictions.
-- Sim, prediction graphs, theory figures and field-line check figure viewed at 390 px: legible.
-- E symbol clash with source voltage is stated; opening question answered; checks test concepts.
+- Full review of lesson text, inquiry sequence and exit ticket (solutions not re-read): learning path fits the slot, predictions are committed before the evidence, experiments vary one thing, feedback repairs the misconception.
+- Changed figure "lines" (cut lines return to the negative charge): viewed as the Finnish render (same geometry) and as raw English label layout; the English preview was stale; legible, colour not alone. The later force-arrow redraw (B 815/820: arrows start at the body) was checked from the new pictures; it changes nothing the reader must work out.
+- Page captures predate the change; unchanged figures and the simulation were not re-opened.

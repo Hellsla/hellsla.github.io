@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7f89ea86e84d9663
+CONTENT-HASH: 227b429ba75589e5
 
 ## Blocking
+(none)
 
 ## Polish
-
+(none)
 
 ## Checked
-- batch delta review: the grammar fix ("to the jack") reads well; teacher-approved figures viewed at 390 px (illustration, circuits, multimeter, error limit), legible, colour paired with labels.
+batch delta review: the reworded self-assessment criterion names cause and effect clearly and matches the lesson.

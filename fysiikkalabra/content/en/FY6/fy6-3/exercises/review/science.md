@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 087496f346c1f57b
+CONTENT-HASH: 3b0b7b2a326db955
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md, L1-06: the sentence "Then the ratio $R = U : I$ is the same at every point, and the slope of the line is the resistance." stands after "**Reading the graph:**"; it belongs at the end of the Principle, as in Finnish.
+None.
 
 ## Checked
-- Delta: the slope of a straight U(I) graph through the origin is U : I, the resistance; the condition "through the origin" is stated.
+- Delta, L1-06: the Principle is now whole (proportionality, constant ratio U : I, slope = resistance) and the step Reading the graph follows it, as in Finnish; the physics is right and no number changed.
