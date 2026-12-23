@@ -2,19 +2,19 @@ VERDICT: PASS
 CONTENT-HASH: bb7882de545f2f8e
 
 ## Blocking
-(none)
 
 ## Polish
-- assets/sims/fy5/fy5-5 — at the starting state of koe-1 ($83{,}4\,\mu\text{N}$) the force arrows are barely visible arrowheads inside the spheres (sim-390), although the text asks to compare them. — Enlarge the force scale or draw the arrows from the sphere surface.
-- content/fi-easy/FY5/fy5-5/inquiry.json (hook `question`, `pohdi`) — "miksi Maa ei liiku omenaa kohti?" presupposes that it does not. — "Miksi Maan liikettä omenaa kohti ei huomaa?"
-- inquiry.json (koe-2 `mistakes`, `solution`) — "Voima on lähempänä neljä kertaa niin suuri" reads as "closer to four times". — "Kun kappaleet ovat lähempänä toisiaan, voima on neljä kertaa niin suuri."
-- inquiry.json (johtopaatos) — the core conclusion and koe-2 sit inside the closed "Lisää tutkittavaa" box. — Keep the conclusion on the core path.
+- assets/sims/fy5/fy5-5/sim.js — Ennuste 1:n arvoilla (83,4 µN, asteikko 200 µN) voimanuolet ovat lohkareiden sisään jääviä kärkiä, joten palautteen "voimanuolet ovat yhtä pitkät" (inquiry.json:66) ei juuri näy kuvasta, etenkään 390 px:llä. — Suurenna voima-asteikkoa niin, että 83 µN:n nuoli erottuu selvästi.
+- content/fi-easy/FY5/fy5-5/lesson.md:10 — "Maan veto saman ihmisen kohdalla" on epäselvä, koska ihmisiä on kaksi. — "Maa taas vetää 70 kg:n ihmistä lähes 700 N:n voimalla."
+- content/fi-easy/FY5/fy5-5/lesson.md:3 — "pudonnut omena syöksyy ... liikahtavankaan" on selkokieleen raskas. — "Miksi putoava omena liikkuu Maata kohti, mutta Maa ei näytä liikkuvan omenaa kohti?"
+- content/fi-easy/FY5/fy5-5/inquiry.json:350 — Ratkaisu pyöristää kolmeen numeroon ja mainitsee sitten neljän numeron säteen, vaikka säde 6378 km on annettu neljällä. Tämä hämmentää. — "Vastaus: noin 2640 km (tarkemmin 2642 km)."
+- content/fi-easy/FY5/fy5-5/inquiry.json (koe-2, johtopaatos) — Sivu taittaa nämä "Lisää tutkittavaa" -laatikkoon ja ennuste 2:n "Lisää ennusteita" -laatikkoon, vaikka neliölaki on ydinasia. — Pidä näkyvissä, jos renderöijä sallii.
 
 ## Checked
-- Read the fi-easy packet from lesson.md to sim-spec (lesson, inquiry, exit ticket); captures: top, sim, figures 1–7, stages Pohdinta, Tutki, Teoria (parts), worked example at 390 px. Exercises not judged.
-- Plain language keeps the physics and defines pistemäinen kappale and syventävä.
-- Predictions precede evidence; both experiments change one variable and can refute them.
-- The opening question is answered with the second and third laws.
-- Figures are legible at phone width and sit by their text.
-- Worked example is staged in seven steps with an order-of-magnitude check.
-- Check tasks and siirto have followable solutions.
+- Read the whole packet (fi-easy, full review, all lines); captures: contact sheets 1–3, figures 2, 4 and 6, Tutki part 2, koe 1 at 390, Tutki at 1280, theory part 5 at 390 and part 1 at 1280. Exercise set not judged; no Playwright run.
+- The packet says check_lesson.py has not been run for this lesson, so inquiry and layout tests are not confirmed.
+- Learning path follows from fy5-4; opening question answered; field strength is marked as enrichment.
+- Predictions precede evidence; koe 1 and 2 vary one quantity and can refute both.
+- Worked example staged (7 steps); arithmetic checks out.
+- Checks, transfer and exit ticket test the core ideas; mistake values (18, 144, 6378, 9020) match their feedback.
+- Figures legible at 390 px; glossary terms used consistently.

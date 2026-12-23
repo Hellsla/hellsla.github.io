@@ -2,20 +2,20 @@ VERDICT: PASS
 CONTENT-HASH: 20fe2694cfebe50c
 
 ## Blocking
-(none)
 
 ## Polish
-- content/fi/FY5/fy5-10/lesson.md:166 — "Nopeus riippuu väliaineesta, taajuus lähteestä" is one long block on a phone, with dispersion and tsunami asides inside the core rule. — Keep the rule and the narun example; move the asides to a separate short paragraph or a collapsed note.
-- inquiry.json (koe-2 `intro`) — the parenthesis about $0{,}5\,\text{Hz}$ makes the instruction hard to follow. — Shorten: "Halutessasi mittaa myös $0{,}5\,\text{Hz}$:llä; silloin riittää aallonpituuden lukema."
-- inquiry.json (koe-3, johtopaatos) — the tension experiment and the core conclusion sit inside the closed "Lisää tutkittavaa" box, where they look optional. — Keep the conclusion on the core path.
-- lesson.md:234 — the stadium-wave illustration ends the summary with no sentence that says what it shows. — Add one: "Katsomoaalto etenee, vaikka kukaan ei vaihda paikkaa."
+- content/fi/FY5/fy5-10/lesson.md:71 — Pitkä kappale harhautuu kurssin ulkopuolelle (dispersio, tsunami) juuri kun nopeus ja taajuus pitäisi erottaa. — Poista virkkeet "Tämä ei ole kaikkien aaltojen yleinen laki" ... "mitä syvempää meri on."
+- content/fi/FY5/fy5-10/lesson.md:12 — Ydinajatuksen ensimmäinen kappale on pitkä, ja nettokuljetusta koskeva varaus katkaisee päätelmän. — Jaa kappale kahtia ja lyhennä viimeinen virke: "Todellisissa aalloissa voi olla myös pientä aineen kulkeutumista."
+- content/fi/FY5/fy5-10/inquiry.json:64 — Ennuste 1:n vaihtoehtokuvissa kohdan P liike on piirretty oranssilla, joka on kurssilla kiihtyvyyden väri. — Käytä neutraalia tummaa väriä.
+- content/fi/FY5/fy5-10/inquiry.json (koe-2, koe-3, johtopaatos) — Sivu taittaa nämä "Lisää tutkittavaa" -laatikkoon (ja ennuste 2:n "Lisää ennusteita" -laatikkoon), vaikka v = fλ on tunnin ydintavoite. — Pidä koe-2 ja johtopäätös näkyvissä, jos renderöijä sallii.
+- assets/sims/fy5/fy5-10/sim.js — Simulaation nopeusnuolen tunnus on v, teoriakuvissa vektorimerkintä v̄. — Yhtenäistä.
 
 ## Checked
-- Read the fi packet from start to sim-spec; captures: contact sheets 1–3 and lab-1280. Exercises not judged.
-- The slot goals are met; reflection is pointed to the next chapter as the course plan says.
-- The opening question is answered in theory, reflect and the conclusion model.
-- Predictions precede evidence; koe-1 to koe-3 each change one variable and can refute them; option figures are legible and feedback repairs each misconception.
-- Figures (types, birth, graphs) are legible at 390 px and sit by their text.
-- Worked example is staged in seven steps with a reasonableness check.
-- Check tasks use misconception-based distractors; the photo figure is needed, legible and not given away by the theory figure.
-- Finnish and glossary terms are correct.
+- Read the whole packet (fi, full review, all lines); captures: contact sheets 1–3, figures 7, 8 and 12, Tutki part 3, Tutki at 1280, theory at 1280 (parts 1 and 3). Exercise set not judged; no Playwright run.
+- Learning path follows from fy5-7; opening question answered; slot goals covered.
+- Predictions precede evidence; koe 1–3 vary one quantity each; model values are labelled as such.
+- Worked example staged (7 steps), new situation, checks out.
+- Numeric mistakes values (25, 9, 1,35, 0,833, 5,4) match their feedback.
+- Valokuva task figure is needed, legible, and the theory graph uses other numbers.
+- Retrieval, error-spotting, transfer, three checks and exit ticket test the core ideas with misconception-based distractors.
+- Figures and simulation legible at 390 px; Finnish and glossary terms sound.
