@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 38a186d8dd39d504
+CONTENT-HASH: b944a3a8d6af1ada
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] lesson.md worked example, Järkevyys — "tuotteiden $1174$ MeV + $783$ MeV miinus uraanin $1784$ MeV" is spoken-style — "kun tuotteiden sidosenergioiden summasta ($1174\,\text{MeV} + 783\,\text{MeV}$) vähennetään uraanin $1784\,\text{MeV}$, saadaan noin $173\,\text{MeV}$".
 
 ## Checked
-- Delta: sim.js only (gradient water, rods and neutrons, glow round a fission flash, halo at the current generation on the graph). Opened fy8-11-sim-390 and fy8-11-sim-1280.
-- The reactor core reads clearly, neutrons stay distinct from the rods, and the orange fission and graph halo do not hide the marker. Graph axes, ticks and labels are LaTeX and unclipped. Readout, controls and the opened-state summary are intact at both widths, with no overflow.
-- Colours keep their meaning (control rods grey, fuel rods orange). The rest of the page is unchanged, so I did not re-judge it.
+- Delta only, own captures from preview/fy8-11.html at 360 and 1280 px.
+- The new Järkevyys sentence in the worked example (step 7/7).
+- Both redrawn approved pictures, the fission figure and the mass balance: nothing clipped, labels readable, values match the text.
+- Pohjatiedot block. No katex-error, no horizontal overflow, no page errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

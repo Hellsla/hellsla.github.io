@@ -59,9 +59,11 @@ a["superk-free"] = 50e6 / 0.018015 * N_A * 2          # free protons of hydrogen
 a["lhc-ratio"] = 6.8e6 / m_p                 # a 6,8 TeV proton has about 7200 times its rest energy
 a["lhc-sum"] = 2 * 6.8                       # collision energy 13,6 TeV
 
-# ---------------------------------------------------------------- transfer task: muon decay mu- -> e- + anti-nu_e + nu_mu
-a["siirto"] = m_mu - m_e                     # 105,147 MeV, to 0,001 MeV as the masses (neutrino masses below 1 eV)
-a["siirto-wrong-sum"] = m_mu + m_e           # 106,169: masses added
+# ---------------------------------------------------------------- transfer task: pion decay pi- -> mu- + anti-nu_mu
+m_pi = 139.570
+a["siirto"] = m_pi - m_mu                    # 33,912 MeV, to 0,001 MeV as the masses (neutrino mass below 1 eV)
+a["siirto-wrong-sum"] = m_pi + m_mu          # 245,228: masses added
+a["siirto-wrong-rest"] = m_pi                # 139,6: the whole rest energy of the pion
 # check 2: D+ = c anti-d: +2/3 + 1/3 = +1
 a["tarkistus-2"] = float(charge("c", "d"))   # 1
 a["tarkistus-2-wrong"] = float(QQ["c"] + QQ["d"])   # 0,333: antiquark's sign not flipped

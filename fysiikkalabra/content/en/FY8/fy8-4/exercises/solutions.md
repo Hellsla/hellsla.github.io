@@ -125,7 +125,7 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$, so $hf = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 3.6118 \cdot 10^{-19}\,\text{J}$ and $P = 2.40 \cdot 10^4\,\tfrac{1}{\text{s}} \cdot 3.6118 \cdot 10^{-19}\,\text{J} = 8.668 \cdot 10^{-15}\,\text{W}$
 **Answer:** $8.67 \cdot 10^{-15}\,\text{W}$, three significant figures as in the number of photons $2.40 \cdot 10^4$ and the wavelength $550\,\text{nm}$.
-**Reasonableness:** The power is a millionth of a billionth of a watt, so such light is too weak to be seen by the eye. A check the other way round: $\tfrac{8.668 \cdot 10^{-15}\,\text{W}}{3.6118 \cdot 10^{-19}\,\text{J}} = 2.40 \cdot 10^4\,\tfrac{1}{\text{s}}$.
+**Reasonableness:** The power is only about $10^{-14}\,\text{W}$, so the light is very weak. A check the other way round: $\tfrac{8.668 \cdot 10^{-15}\,\text{W}}{3.6118 \cdot 10^{-19}\,\text{J}} = 2.40 \cdot 10^4\,\tfrac{1}{\text{s}}$.
 
 ## fy8-4-L3-01
 **Given:** wavelength $\lambda = 589\,\text{nm}$, mass of the atom $m = 3.82 \cdot 10^{-26}\,\text{kg}$, initial speed $v_0 = 3.00 \cdot 10^2\,\text{m/s}$; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -186,11 +186,11 @@ The kinetic energy received by the atom is so small that the energy of the photo
 It is very small compared with the speeds of the thermal motion of atoms, which at room temperature are kilometres per second, so the recoil does not show in everyday observations. The photon is red light, $656\,\text{nm}$.
 
 ## fy8-4-L1-06
-**Asked:** which explanation fits the fact that photons arriving one at a time build up a stripe pattern.
-**Principle:** In the double-slit experiment the wave gives the probability of detection, and when detected, the photon is registered as a whole in one place. The stripe pattern is therefore a distribution of hits and not the trace of a single photon.
-**Model answer:** The place where a single photon hits is random, but the wave determines the probability with which it is registered at each place. The most hits accumulate in the bright stripes and the fewest in the dark ones, so thousands of hits build up a stripe pattern.
+**Asked:** which explanation fits the fact that photons arriving one at a time build up a fringe pattern.
+**Principle:** In the double-slit experiment the wave gives the probability of detection, and when detected, the photon is registered as a whole in one place. The fringe pattern is therefore a distribution of hits and not the trace of a single photon.
+**Model answer:** The place where a single photon hits is random, but the wave determines the probability with which it is registered at each place. The most hits accumulate in the bright fringes and the fewest in the dark ones, so thousands of hits build up a fringe pattern.
 
-Collisions between photons are not a valid explanation, because the photons arrive one at a time and the pattern still forms. A photon does not split into parts either, nor does it travel like a bullet through only one of the slits, because the bullet model would not produce dark stripes.
+Collisions between photons are not a valid explanation, because the photons arrive one at a time and the pattern still forms. A photon does not split into parts either, nor does it travel like a bullet through only one of the slits, because the bullet model would not produce dark fringes.
 
 ## fy8-4-L1-07
 **Given:** wavelength $\lambda = 405\,\text{nm}$; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
@@ -224,7 +224,7 @@ The push is explained neither by heat nor by a mass of the photon, and momentum 
 ## fy8-4-L2-05
 **Given:** the numbers of hits in seven bands when $N = 50$, $N = 500$ and $N = 5000$; band 4 in the middle (table). The bright bands are 2, 4 and 6 and the dark bands 1, 3, 5 and 7.
 **Asked:** a) the share of the hits in band 4 for each value of $N$ as a percentage, b) the ratio of the number of hits in band 4 to that in band 3 when $N = 5000$, c) the smallest $N$ at which the bands are clearly distinguishable
-**Principle:** The stripe pattern is a distribution of hits. The share is the number of hits in the band divided by the total number of hits $N$, and the hits of two bands are compared by dividing one by the other.
+**Principle:** The fringe pattern is a distribution of hits. The share is the number of hits in the band divided by the total number of hits $N$, and the hits of two bands are compared by dividing one by the other.
 
 With a small number of hits the random variation is large in proportion, so the pattern becomes sharper only when there are many hits.
 **Formula:** Share $= \dfrac{n_4}{N} \cdot 100\,\%$ and ratio $= \dfrac{n_4}{n_3}$, where $n_4$ and $n_3$ are the numbers of hits in bands 4 and 3.
@@ -234,14 +234,14 @@ With a small number of hits the random variation is large in proportion, so the 
 c) When $N = 500$, the bright bands have $88$, $248$ and $87$ hits and the dark ones $22$, $18$, $23$ and $14$. When $N = 50$, the bright side bands have $6$ and $7$ hits and the dark ones $3$, $3$, $5$ and $4$.
 **Answer:** b) about $11$ times (calculated $11.43$). The number of hits is random: with $n$ hits the variation is of the order of $\sqrt{n}$, so $208 \pm 14$ is about $\pm 7\,\%$ and the ratio is known only to two significant figures.
 
-c) The stripes are clearly distinguishable when $N = 500$: the numbers of hits in the bright bands ($88$, $248$, $87$; variation about $\pm 9$ and $\pm 16$) are many times those in the dark ones ($14$–$23$; variation about $\pm 4$).
+c) The fringes are clearly distinguishable when $N = 500$: the numbers of hits in the bright bands ($88$, $248$, $87$; variation about $\pm 9$ and $\pm 16$) are many times those in the dark ones ($14$–$23$; variation about $\pm 4$).
 
-When $N = 50$, the difference between the side bands $6$ and $7$ ($\pm 2.5$) and the dark ones ($3$–$5$; $\pm 2$) is smaller than the variation, so the stripes are not distinguishable.
+When $N = 50$, the difference between the side-band counts $6$ and $7$ ($\pm 2.5$) and the dark ones ($3$–$5$; $\pm 2$) is smaller than the variation, so the fringes are not distinguishable.
 **Reasonableness:** The numbers of hits in each column add up to $N$, for example $$
 \begin{aligned}
 3 + 6 + 3 + 22 + 5 + 7 + 4 &= 50
 \end{aligned}
-$$. The share of the middle band stays at about half of all hits ($44\,\%$, $49.6\,\%$, $47.5\,\%$), but it fluctuates the most with a small $N$. If photons travelled like bullets, about as many hits would land on the dark bands as on the bright side bands, and no dark stripes would form. Now only about $4\,\%$ of the hits land on each dark band (for example $\tfrac{208}{5000} = 4.2\,\%$), about $16\,\%$ on the four together.
+$$. The share of the middle band stays at about half of all hits ($44\,\%$, $49.6\,\%$, $47.5\,\%$), but it fluctuates the most with a small $N$. If photons travelled like bullets, about as many hits would land on the dark bands as on the bright side bands, and no dark fringes would form. Now only about $4\,\%$ of the hits land on each dark band (for example $\tfrac{208}{5000} = 4.2\,\%$), about $16\,\%$ on the four together.
 
 ## fy8-4-L2-06
 **Given:** wavelength of the incident radiation $\lambda = 71.10\,\text{pm}$ and wavelengths $\lambda'$ of the scattered radiation at the angles $\theta = 30\,{}^\circ$, $60\,{}^\circ$, $90\,{}^\circ$, $120\,{}^\circ$ and $150\,{}^\circ$ (table)
@@ -310,7 +310,7 @@ According to the wave model, the electron would radiate at the same frequency as
 
 ## fy8-4-L3-04
 **Given:** wavelength $\lambda = 532\,\text{nm}$, power of the light arriving at the slits $P = 1.5 \cdot 10^{-15}\,\text{W}$. Of the photons arriving at the slits, $20\,\%$ pass through the slits and hit the area of the detector, and the detector registers $40\,\%$ of the photons that hit it; target $5000$ hits, length of the apparatus $1.5\,\text{m}$; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$
-**Asked:** the time $t$ needed to collect the hits in seconds, the average spacing $d$ of the photons, and a justification of why knowing the path would destroy the stripe pattern
+**Asked:** the time $t$ needed to collect the hits in seconds, the average spacing $d$ of the photons, and a justification of why knowing the path would destroy the fringe pattern
 **Principle:** Power is the energy of the photons per second, so $\tfrac{P}{hf}$ photons arrive at the slits per second.
 
 Only some of the photons arriving at the slits end up as registered hits: first $20\,\%$ pass through the slits and hit the detector, and of those $40\,\%$ are registered, so the hits are $0.20 \cdot 0.40 = 0.080$ times the number of photons arriving at the slits.
@@ -338,13 +338,13 @@ $$ and $\dfrac{N}{t} = \dfrac{1.5 \cdot 10^{-15}\,\text{J/s}}{3.734 \cdot 10^{-1
 
 d) The spacing of consecutive photons is about $75\,\text{km}$, which is about $50\,000$ times the length of the apparatus. There is almost always at most one photon in the apparatus at a time, so the photons cannot collide with each other.
 
-The stripe pattern forms anyway, so it is not caused by an interaction between the photons but by the wave determining the probability of a single photon hitting a given place.
+The fringe pattern forms anyway, so it is not caused by an interaction between the photons but by the wave determining the probability of a single photon hitting a given place.
 
-e) The stripe pattern forms when the wave passes through both slits and the combined effect of the waves determines the probability of a hit.
+e) The fringe pattern forms when the wave passes through both slits and the combined effect of the waves determines the probability of a hit.
 
-If a meter reveals the path, the photon has travelled through only one of the slits, there is no combined effect of the waves, and the hits are distributed as the sum of two single-slit patterns without dark stripes.
+If a meter reveals the path, the photon has travelled through only one of the slits, there is no combined effect of the waves, and the hits are distributed as the sum of two single-slit patterns without dark fringes.
 
-The pattern therefore requires that the path is not known, and it cannot arise from each photon travelling, in a way that can be known, through only one of the slits.
+The pattern therefore requires that the path is not known, and it cannot arise from each photon going through just one particular slit that could be identified.
 **Reasonableness:** Checking the other way round: $321.4\,\tfrac{1}{\text{s}} \cdot 15.56\,\text{s} = 5000$. The registered hits are $0.080 \cdot 4017 \approx 321$, about $8\,\%$ of the photons that arrived at the slits. When about $4000$ photons arrive per second, they arrive on average $0.25\,\text{ms}$ apart, and it takes light only $5\,\text{ns}$ to travel through the $1.5\,\text{m}$ apparatus, so the apparatus is almost always empty.
 
 ## fy8-4-L3-05
@@ -388,7 +388,7 @@ $$.
 &= 3.66\,\text{pm}
 \end{aligned}
 $$ is known to three digits. The two values of the kinetic energy, $850\,\text{eV}$ and $854\,\text{eV}$, differ from each other by only about $0.5\,\%$, so they agree: conservation of momentum and conservation of energy give the same result. The small difference is due to the change in wavelength $3.66\,\text{pm}$ being known to only three digits.
-**Reasonableness:** The side $p_\text{e}$ of the triangle must be larger than the difference of the photon momenta and smaller than their sum: $0.456 \cdot 10^{-23} < 1.575 \cdot 10^{-23} < 1.818 \cdot 10^{-23}$ (unit $\text{kg}\cdot\text{m/s}$). The angle $120\,{}^\circ$ is close to backscattering, so the result is closer to the sum, as it should be.
+**Reasonableness:** The side $p_\text{e}$ of the triangle must be larger than the difference of the photon momenta and smaller than their sum: $0.046 \cdot 10^{-23} < 1.575 \cdot 10^{-23} < 1.818 \cdot 10^{-23}$ (unit $\text{kg}\cdot\text{m/s}$). The angle $120\,{}^\circ$ is close to backscattering, so the result is closer to the sum, as it should be.
 
 The electron received about $850\,\text{eV}$, that is, about $5\,\%$ of the energy $17.4\,\text{keV}$ of the incident photon ($E = \dfrac{hc}{\lambda} = 2.794 \cdot 10^{-15}\,\text{J}$), and the wavelength grew by about $5\,\%$, which is of the same order of magnitude.
 
@@ -413,7 +413,7 @@ $$
 ## fy8-4-L1-10
 **Given:** wavelength of the X-ray photon $\lambda = 0.0711\,\text{nm}$; from the table (MAFY, *Properties of particles*, electron) the rest mass $m_\text{e} = 0.511\,\tfrac{\text{MeV}}{\text{c}^2}$; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
 **Asked:** the energy $E$ of the photon as a percentage of the rest energy $m_\text{e}c^2$ of the electron
-**Principle:** The energy of a photon is $E = \dfrac{hc}{\lambda}$. By the equivalence of mass and energy the rest energy of the electron is $m_\text{e}c^2$, and the mass unit $\tfrac{\text{MeV}}{\text{c}^2}$ means that the rest energy is the number of the table in megaelectronvolts: $m_\text{e}c^2 = 0.511\,\text{MeV}$.
+**Principle:** The energy of a photon is $E = \dfrac{hc}{\lambda}$. By the equivalence of mass and energy the rest energy of the electron is $m_\text{e}c^2$, and the mass unit $\tfrac{\text{MeV}}{\text{c}^2}$ means that the rest energy is the number in the table, expressed in megaelectronvolts: $m_\text{e}c^2 = 0.511\,\text{MeV}$.
 
 Comparing the energy of the photon with the rest energy shows whether the photon's energy is small or large next to the electron's energy, which decides how much of its energy a photon loses in the Compton effect.
 **Formula:** $E = hf$ and $$

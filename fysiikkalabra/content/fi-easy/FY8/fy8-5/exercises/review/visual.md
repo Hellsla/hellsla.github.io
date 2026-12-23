@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c56eb155b4b6ae6a
+CONTENT-HASH: 5ca9206ab9d12208
 
 ## Blocking
 (none)
@@ -8,8 +8,10 @@ CONTENT-HASH: c56eb155b4b6ae6a
 (none)
 
 ## Checked
-- Delta: the diff only adds `exact: true` to integer-answer tasks; no wording, figure or formula changed.
-- Opened fy8-5-open-exercises-1280-1 (task 5-1, L1-01) (a changed task with its answer box, opened Vastaus and Näytä ratkaisu): layout, KaTeX, units and decimal commas intact, nothing clipped.
+- Delta only, own captures from preview/fi-easy at 360 and 1280 px: the two new mistake feedbacks (tasks 5-5, 5-13), each typed in and checked.
+- Opened solutions of 5-13 (answer 364 nm and rounding sentences) and 5-17 (new Periaate sentence, "2p-orbitaaleja"), with the orbital figure.
+- 5-13 field: 364 and 364,7 accepted, 365 gives "Melkein oikein".
+- No katex-error, no horizontal overflow, no page errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

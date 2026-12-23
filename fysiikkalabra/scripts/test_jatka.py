@@ -51,27 +51,40 @@ with sync_playwright() as pw:
         shown = pg.evaluate("[...document.querySelectorAll('header.top nav > a:not(.nav-search)')].filter(a => a.offsetParent).length")
         expect(f"{name} at 390 px: no loose header links, one menu button", shown == 0 and pg.is_visible(".nav-menu > summary") and pg.evaluate("(() => { const r = document.querySelector('.nav-menu > summary').getBoundingClientRect(); return r.width >= 44 && r.height >= 44 && document.querySelector('.nav-menu-t').textContent.trim().length > 2; })()"), shown)
         pg.click(".nav-menu > summary")
-        links = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list a')].filter(a => a.offsetParent && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href'))")
-        want = ["haku.html", "index.html#moduulit", "nain-opiskelet.html", "lukuvinkit.html", "podcastit.html", "vihkot.html", "tyokalut.html", "tietoa.html"]   # Opettajalle joined the menu 2026-11-11 (audit finding 15)
-        expect(f"{name} at 390 px: the menu opens Haku, Moduulit, Näin opiskelet, Kirjavinkit, Kuuntele ja katso, Vihkot, Opettajalle, Sivustosta (44 px rows)", [l.split("/")[-1] for l in links] == want, links)
+        links = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list a')].filter(a => a.offsetParent && !a.closest('.nav-sub:not([open]) > ul') && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href'))")
+        want = ["index.html#moduulit", "nain-opiskelet.html"]   # menu plan 2026-12-23: Moduulit, Näin opiskelet and Materiaalit; Haku is the header's magnifier, Opettajalle and Sivustosta are in the footer
+        rows = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list > li')].map(li => li.firstElementChild.tagName)")
+        expect(f"{name} at 390 px: the menu opens Moduulit, Näin opiskelet and Materiaalit (44 px rows), no Haku", [l.split("/")[-1] for l in links] == want and rows == ["A", "A", "DETAILS"]
+               and pg.evaluate("document.querySelector('.nav-sub > summary').getBoundingClientRect().height >= 44") and pg.is_visible("header.top a.nav-search"), [links, rows])
+        pg.click(".nav-sub > summary")
+        links = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list a')].filter(a => a.offsetParent && !a.closest('.nav-sub:not([open]) > ul') && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href'))")
+        expect(f"{name} at 390 px: Materiaalit opens Kirjavinkit, Kuuntele ja katso, Vihkot, Kaavat and Käsitetakomo under it", [l.split("/")[-1] for l in links] == want + ["lukuvinkit.html", "podcastit.html", "vihkot.html", "kaavat.html", "kasitteet.html"], links)
+        foot = pg.evaluate("[...document.querySelectorAll('footer.bottom a')].filter(a => a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href').split('/').pop())")
+        expect(f"{name}: the footer links Opettajalle and Sivustosta (44 px)", "tietoa.html" in foot and "tyokalut.html" in foot and foot.index("tyokalut.html") < foot.index("tietoa.html"), foot)
         over = pg.evaluate("document.documentElement.scrollWidth > innerWidth")
         expect(f"{name} at 390 px: the open menu causes no sideways scroll", not over)
         pg.reload(); pg.wait_for_timeout(100)
-        expect(f"{name} at 390 px: after a reload the menu is closed and opens again", not pg.is_visible(".nav-list") and (pg.click(".nav-menu > summary") or pg.is_visible(".nav-list")))
+        expect(f"{name} at 390 px: after a reload the menu is closed and opens again", not pg.is_visible(".nav-menu .nav-list") and (pg.click(".nav-menu > summary") or pg.is_visible(".nav-menu .nav-list")))
         missing = [l for l in links if not (SITE / name).parent.joinpath(l.split("#")[0]).resolve().exists()]
         expect(f"{name}: every menu link leads to a page", not missing, missing)
         pg.close()
         pg = b.new_page(viewport={"width": 1440, "height": 900}); pg.goto((SITE / name).as_uri())
-        expect(f"{name} at 1440 px: the links show, the menu button does not", not pg.is_visible(".nav-menu > summary") and pg.is_visible("header.top nav > a.nav-study") and pg.is_visible("header.top nav > a.nav-teacher"))
+        expect(f"{name} at 1440 px: the links show, the menu button does not", not pg.is_visible(".nav-menu > summary") and pg.is_visible("header.top nav > a.nav-study") and pg.is_visible(".nav-more > summary")
+               and not pg.query_selector("header.top a.nav-teacher, header.top a.nav-about"))
+        pg.click(".nav-more > summary")
+        more = pg.evaluate("[...document.querySelectorAll('.nav-more[open] .nav-list a')].filter(a => a.offsetParent && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href').split('/').pop())")
+        expect(f"{name} at 1440 px: Materiaalit opens Kirjavinkit, Kuuntele ja katso, Vihkot, Kaavat and Käsitetakomo, inside the window", more == ["lukuvinkit.html", "podcastit.html", "vihkot.html", "kaavat.html", "kasitteet.html"]
+               and pg.evaluate("(() => { const r = document.querySelector('.nav-more .nav-list').getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth && document.documentElement.scrollWidth <= innerWidth; })()"), more)
+        pg.click(".nav-more > summary")
         for w in (1151, 1152):   # the limit where the links give way to the button (site.css, 72rem): on both sides the header is one row
             pg.set_viewport_size({"width": w, "height": 900}); pg.wait_for_timeout(150)
-            row = pg.evaluate("(() => { const h = document.querySelector('header.top'), n = h.querySelector('nav'), v = [...n.children].filter(c => c.getBoundingClientRect().width > 0); return [new Set(v.map(c => Math.round(c.getBoundingClientRect().top))).size, Math.abs(n.getBoundingClientRect().top - h.querySelector('.brand').getBoundingClientRect().top) < 30, document.documentElement.scrollWidth <= innerWidth, !!n.querySelector('a.nav-teacher') && n.querySelector('a.nav-teacher').getBoundingClientRect().width > 0]; })()")
+            row = pg.evaluate("(() => { const h = document.querySelector('header.top'), n = h.querySelector('nav'), v = [...n.children].filter(c => c.getBoundingClientRect().width > 0); return [new Set(v.map(c => Math.round(c.getBoundingClientRect().top))).size, Math.abs(n.getBoundingClientRect().top - h.querySelector('.brand').getBoundingClientRect().top) < 30, document.documentElement.scrollWidth <= innerWidth, n.querySelector('.nav-more').getBoundingClientRect().width > 0]; })()")
             expect(f"{name} at {w} px: the header is one row, {'links' if w == 1152 else 'the menu button'}", row[0] == 1 and row[1] and row[2] and row[3] == (w == 1152), row)
         for w, px in ((1599, 16), (1760, 17.41), (1920, 18.82), (2560, 18.82)):   # a wide screen reads from the back of the classroom (site.css, 2026-11-11): the root size grows from 1600 px, 17 px text is 20 px at 1920 px and no larger beyond
             pg.set_viewport_size({"width": w, "height": 1000}); pg.wait_for_timeout(150)
             got = pg.evaluate("[parseFloat(getComputedStyle(document.documentElement).fontSize), document.documentElement.scrollWidth <= innerWidth, Math.round(document.querySelector('.page').getBoundingClientRect().width)]")
             expect(f"{name} at {w} px: root size {px} px, the page 80rem wide, no sideways scroll", abs(got[0] - px) < 0.06 and got[1] and abs(got[2] - min(80 * got[0], w - 32)) < 2, got)
-        pg.set_viewport_size({"width": 1440, "height": 900})
+        pg.set_viewport_size({"width": 1440, "height": 900}); pg.reload()   # a fresh page: the Materiaalit button was clicked above and would be where Tab starts from
         pg.keyboard.press("Tab")
         first = pg.evaluate("(() => { const a = document.activeElement; const r = a.getBoundingClientRect(); return [a.className, a.getAttribute('href'), r.top >= 0 && r.height > 20, !!document.querySelector('main#sisalto')]; })()")
         expect(f"{name}: the first Tab stop is the skip link, in view, to the main content", first == ["skip", "#sisalto", True, True], first)
@@ -289,5 +302,26 @@ with sync_playwright() as pw:
     pg.goto((SITE / f"{OPEN}.html").as_uri() + "#" + stages[5]); pg.wait_for_timeout(1200)
     expect("82.1: a link with its own anchor (the teacher's) opens that stage whatever the record says",
            pg.evaluate("(id) => { const t = document.getElementById(id).getBoundingClientRect().top; return t > 0 && t < 200; }", stages[5]))
+    # the large tile on a phone (teacher 2026-12-23): two columns from 360 px, the rows it had under that; in fi, en and fi-easy
+    TILE = ("(() => { const b = document.getElementById('jatka'), R = (e) => e.getBoundingClientRect(), t = R(b), x = R(b.querySelector('.tile-start-text')), c = [...b.querySelectorAll('a.button, button')].map(R);"
+            " return { fits: document.documentElement.scrollWidth <= innerWidth && [x, ...c].every(r => r.left >= t.left && r.right <= t.right + .5 && r.top >= t.top && r.bottom <= t.bottom + .5),"
+            " big: c.every(r => r.width >= 44 && r.height >= 44), beside: c.every(r => r.left >= x.right - .5), stacked: c.length < 2 || c[0].bottom <= c[1].top, n: c.length, h: Math.round(t.height) }; })()")
+    for pre in ("", "en/", "fi-easy/"):
+        if not (SITE / pre / "index.html").is_file(): continue
+        for w in (320, 360, 390):
+            for started in (False, True):
+                pg = b.new_page(viewport={"width": w, "height": 740}); pg.goto((SITE / pre / "index.html").as_uri())
+                if started:
+                    pg.evaluate("([pre, f]) => { localStorage.setItem('ruukkilabra:' + pre + f, JSON.stringify({ done: ['a'], of: 7 })); localStorage.setItem('ruukkilabra:viimeisin', JSON.stringify({ pre, file: f + '.html', num: 'FY1 · 8', title: 'Oma kokeellinen tutkimus: suunnittelu, toteutus ja raportointi', n: 4, of: 7 })); }", [pre, "fy1-8"])
+                    pg.reload(); pg.wait_for_timeout(150)
+                t = pg.evaluate(TILE)
+                expect(f"{pre}index.html at {w} px, {'started' if started else 'new'}: the large tile holds its text and its 44 px buttons, {'beside the text, Jatka over Tyhjennä' if w >= 360 else 'in rows'}, no sideways scroll",
+                       t["fits"] and t["big"] and t["n"] == (2 if started else 1) and (t["beside"] and t["stacked"]) == (w >= 360), t)
+                if started and w == 360:   # the narrowest two-column tile: every word of every chapter name fits the text column, so none is cut inside a syllable
+                    wide = pg.evaluate("(() => { const t = document.querySelector('.tile-start-title'), col = t.getBoundingClientRect().width, s = document.createElement('span'); s.style.cssText = 'white-space:nowrap;position:absolute;visibility:hidden'; t.append(s);"
+                                       " const ws = new Set(); document.querySelectorAll('a.tile[data-chapters]').forEach(a => JSON.parse(a.dataset.chapters).forEach(c => String(c[2]).replace(/\\$[^$]*\\$/g, 'x').split(/\\s+/).forEach(x => x.split(/(?<=-)/).forEach(y => ws.add(y)))));"
+                                       " const out = [...ws].filter(x => { s.textContent = x; return s.getBoundingClientRect().width > col; }); s.remove(); return out; })()")
+                    expect(f"{pre}index.html at 360 px: no word of a chapter name is wider than the large tile's text column", not wide, wide)
+                pg.close()
     b.close()
 print("\n" + ("all passed" if not fails else f"{fails} failed")); sys.exit(1 if fails else 0)

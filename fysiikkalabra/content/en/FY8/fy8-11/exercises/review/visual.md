@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 364279c08bcfaf40
-SCOPE: delta numbers,reflow from 4fe5ac3090f211e3 base 4b05399
+CONTENT-HASH: f295ca0facf15d25
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] task 11-11 text (untouched by this diff): the reaction display block is followed by a line that starts with a lone ". The atomic masses are", and the display wraps the neutron above the arrow. Put the full sentence before the display and keep the reaction on one row.
+- [Minor] Task 11-16 solution, binding-energy calculation — the seven rows are set one by one, so the equals signs do not line up — use one aligned chain for each quantity.
+- [Minor] Task 11-17 graph at 360 px — tick labels are very small for a graph that is read — use a larger type size.
 
 ## Checked
-Delta (Kaava step of solutions.md re-set as aligned rows). Opened open-exercises captures at 1280 px (column ~664 px): the aligned Formula blocks, one equation per row, = signs in one column, fractions and subscripts legible, no clipping, no overlap with Substitution/Conversions blocks. Only the 1280 px captures exist for open solutions; the rows are short (widest ~270 px), so a 360 px phone should hold them. Opened fy8-11 L2-3 and L3-4 (plutonium decay time: Formula block then inline follow-up reads well).
+- Changed cards at 360 and 1280 px: 11-3, 11-9, 11-20 with a mistake value entered (feedback wraps, maths renders).
+- 11-16 with a wrong option answered and the solution open (reworded "argument" sentences); 11-17 solution open (reworded Reasonableness).
+- No clipping; scrollWidth equals viewport.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

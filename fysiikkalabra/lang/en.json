@@ -41,6 +41,7 @@
     "reading_tips": "Book tips",
     "media_nav": "Listen & Watch",
     "booklets": "Booklets",
+    "materials": "Materials",
     "teacher_nav": "For teachers",
     "reading_loan": "Borrow from Lauri",
     "reading_language": "Language",
@@ -2105,6 +2106,9 @@
       "lbl_osumia": "$\\text{hits}$"
     },
     "fy8-1": {
+      "jannite": "Retarding voltage $U = {{u}}\\,\\text{V}$",
+      "virta": "Current $I = {{I}}\\,\\text{nA}$",
+      "pysaytys": "Stopping voltage $U_\\text{s} = {{us}}\\,\\text{V}$",
       "aallonpituus": "Wavelength $\\lambda = {{l}}\\,\\text{nm}$",
       "intensiteetti": "Intensity ${{I}}\\,\\%$",
       "metalli": "Metal",
@@ -2797,7 +2801,7 @@
     "eyebrow": "{{code}} · at the end of the module",
     "page_title": "{{code}} · Challenge tasks",
     "description": "{{code}} {{title}}: exercises to solve independently, model answers and marking guides for self-assessment.",
-    "lead": "In these tasks nobody tells you which formula to use. Decide yourself which phenomena and models belong to the situation, solve the task on paper and justify your solution, as in the matriculation examination.",
+    "lead": "In these tasks nobody tells you which formula to use. Decide yourself which phenomena and models belong to the situation, solve the task on paper and justify your solution, as in the matriculation examination. In calculation tasks, also briefly assess whether the result is reasonable.",
     "howto": "Solve the task yourself first, on paper or on a computer. You may use a calculator, a data booklet and graphing software. Write out your reasoning, formulas, substitutions and answers with units.",
     "points": "{{n}} p",
     "task_n": "task {{n}}",
@@ -3535,7 +3539,7 @@
     "title": "Example exam",
     "eyebrow": "{{code}} · end of module",
     "description": "{{code}} {{title}}: an example exam in three parts like a course exam, with selection rules, model answers and marking guides.",
-    "lead": "This is a practice exam like a course exam. Do it as a real exam: calmly, without looking at the model answers until you are done.",
+    "lead": "This is a practice exam like a course exam. Do it as a real exam: calmly, without looking at the model answers until you are done. In calculation tasks, also briefly assess whether the result is reasonable.",
     "rules": "Structure of the exam",
     "rule_all": "answer every item, at most {{max}} p.",
     "rule_choose": "answer {{choose}} of {{n}} tasks. Each task is {{points}} p, the part gives at most {{max}} p.",
@@ -3579,7 +3583,7 @@
   },
   "kaavat": {
     "title": "Formula index",
-    "lead": "The formulas named in the chapters, by module, with the names of the MAFY tables. A link opens the chapter that presents the formula.",
+    "lead": "The formulas named in the chapters, by module, with the names used in the formula table book. A link opens the chapter that presents the formula.",
     "in": "In chapters:",
     "link": "Formula index: the formulas named in the chapters"
   },

@@ -561,7 +561,7 @@ The threshold $hf \geq W$ and the dependence of the kinetic energy on the freque
 **Answer:** $hf_0 \approx 2.3\,\text{eV}$, two significant figures, because the wavelength is read from the slider to about $\pm 10\,\text{nm}$. Readings of $530\,\text{nm}$–$550\,\text{nm}$ give $2.25\,\text{eV}$–$2.34\,\text{eV}$.
 **Reasonableness:** A quick calculation gives $$\begin{aligned}
 1240\,\text{eV}\,\text{nm} : 539\,\text{nm} &\approx 2.3\,\text{eV}
-\end{aligned}$$. The result equals the work function of sodium, $2.3\,\text{eV}$, in the model of the simulation, as it should, because the threshold is the frequency at which $hf = W$. The threshold is in the green region of light, as the threshold wavelength of sodium, $525\,\text{nm}$, in the theory.
+\end{aligned}$$. The result equals the work function of sodium, $2.3\,\text{eV}$, in the model of the simulation, as it should, because the threshold is the frequency at which $hf = W$. The threshold is in the green region of light, as is the theoretical threshold wavelength of sodium, $525\,\text{nm}$.
 
 ## fy8-1-L2-11
 **Asked:** the order of magnitude of the photon flow $N$ (photons per second) on one square metre.

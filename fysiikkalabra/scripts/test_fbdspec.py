@@ -1,6 +1,6 @@
 """Tests of scripts/fbdspec.py: specs draw with their physics checked, wrong specs are refused, a text-only
 "Voimakuvio" step is found, and the build's markdown keeps the drawn diagram inside its step."""
-import pathlib, sys
+import pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import fbdspec, i18n
 import markdown
@@ -73,6 +73,17 @@ svg = fbdspec.draw("pinta 0\nG 147,15\nN 117,15\nT 60 30\nF_mu 51,96 vasen\na 0\
 ok(not fbdspec.overlaps(svg), "a short component beside N gets its label clear of N's (fy4-5 L2-01)")
 fbdspec.draw("pinta -4\nG 706,32\nN 704,60\nF_mu 21,19 ylös\na alas\nakselit -4\nkomponentit G\n", "t")
 ok(L["G_x"] > L["F_mu"] + 0.09 * L["G"], "two small forces both lifted to the floor keep their order: G_x down a 4° slope stays longer than friction (FY4 Sovella)")
+SLEDS = ("pinta 0\n{0}G 1177,2\nN 1177,2\nT_1 296,2 oikea\nT_2 118,48 vasen\nF_mu 117,72 vasen\na oikea\n---\n"
+         "pinta 0\n{0}G 784,8\nN 784,8\nT_2 118,48 oikea\nF_mu 78,48 vasen\na oikea\n")                       # FY9 fy9-voimat Sovella 2 a: two sledges pulled in a row
+svg = fbdspec.draw(SLEDS.format("erikseen\n"), "t")
+tips = [float(m) for m in re.findall(r'<path d="M([\d.]+),[\d.]+ L[^"]*" fill="#c92a2a"', svg)]
+bodies = [L[k] for k in ("G", "N")]                    # LENGTHS keeps the last body's G and N: sledge B
+ok(abs(L["T_1"] / L["G"] - fbdspec.TWO_SPLIT[1] / fbdspec.TWO_SPLIT[0] * 1177.2 / 784.8) < 1e-6 and bodies[0] == bodies[1], "`erikseen` on two bodies: the largest force of each axis gets its own length (TWO_SPLIT)")
+ok(abs(L["T_2"] / L["T_1"] - 118.48 / 296.2) < 1e-6 and L["F_mu"] < L["T_2"], "`erikseen` on two bodies: no horizontal force is lengthened, so the net force points the way of a")
+ok("eri mittakaavassa" in svg and "pitemmiksi" not in svg and not fbdspec.overlaps(svg), "`erikseen` on two bodies: said in the text alternative, and no labels overlap")
+ok([x for x in tips if x < 300] and not [x for x in tips if 300 <= x < 380], "`erikseen` on two bodies: the first body's rope force ends before the second body's drawing begins")
+fbdspec.draw(SLEDS.format(""), "t")
+ok(abs(L["T_1"] / L["G"] - 296.2 / 784.8) < 1e-6, "two bodies without `erikseen` keep their one scale")
 refused("pinta 20\nerikseen\nG 10\nN 9,4\nF_mu 3,4 ylös\na 0\n", "`erikseen` on a slope")
 ok(fbdspec.missing("**Voimakuvio:** Paino alas ja tukivoima ylös.\n**Kaava:** $N = mg$") != [], "a text-only Voimakuvio step is found")
 ok(fbdspec.missing("**Voimakuvio:** Kappale suorakulmiona.\n```voimakuvio\nG 1\nT 1 ylös\na 0\n```\n**Kaava:** $T = mg$") == [], "a step with its diagram passes")

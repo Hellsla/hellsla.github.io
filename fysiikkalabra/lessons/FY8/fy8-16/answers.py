@@ -10,7 +10,7 @@ C_KMS, MPC_KM, YEAR_S = 2.998e5, 3.086e19, 3.156e7
 H, C, EV = 6.626e-34, 2.998e8, 1.602e-19
 a = {}
 # Level 1: one formula, values given
-a["fy8-16-L1-01"] = (492.4 - 486.1) / 486.1            # Hβ 486,1 -> 492,4 nm: Δλ = 6,3 nm, z = 0,01296 -> 0,013
+a["fy8-16-L1-01"] = (511.0 - 486.1) / 486.1            # Hβ 486,1 -> 511,0 nm: Δλ = 24,9 nm, z = 0,05122 -> 0,0512
 a["fy8-16-L1-02"] = C_KMS * 0.0250                     # z = 0,0250: v = 7495 km/s -> 7,50 · 10³ km/s
 a["fy8-16-L1-03"] = 70 * 120                           # d = 120 Mpc: v = 8400 km/s -> 8,4 · 10³ km/s
 a["fy8-16-L1-04"] = 5250 / 70                          # v = 5250 km/s: d = 75 Mpc
@@ -27,7 +27,7 @@ n_, p_ = 1, 7                                          # neutrons : protons = 1 
 a["fy8-16-L3-01"] = 100 * (2 * n_) / (n_ + p_)         # helium mass fraction 2/8 = 25 % (n and p masses taken equal)
 a["fy8-16-L3-02"] = (3 * 4.002603 - 12.000000) * 931.5   # 3 He-4 -> C-12: 0,007809 u, Q = 7,274 MeV
 z3 = (676.2 - 656.3) / 656.3                           # the longest line is Hα: Δλ = 19,9 nm, z = 0,030322 (Hβ 500,9 and Hγ 447,2 agree)
-a["fy8-16-L3-03"] = C_KMS * z3 / 70                    # v = 9091 km/s, d = 129,9 Mpc -> 1,3 · 10² Mpc
+a["fy8-16-L3-03"] = C_KMS * z3 / 70.0                    # v = 9091 km/s, d = 129,9 Mpc -> 1,30 · 10² Mpc
 # Exercise-bank additions (L1-06, L1-08, L2-07 and L2-08 are multiple choice without a number; the others below)
 # L2-08: z_A = 6,6 / 656,3 = 0,010056, z_B = 14,6 / 486,1 = 0,030035; d_B / d_A = z_B / z_A = 2,99 -> about 3,0
 a["fy8-16-L1-07"] = 12800 / 185                         # d = 185 Mpc, v = 12 800 km/s: H0 = 69,19 -> 69,2 km/s/Mpc

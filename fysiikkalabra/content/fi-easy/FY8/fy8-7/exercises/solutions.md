@@ -173,7 +173,7 @@ $$
 ## fy8-7-L3-01
 **Annettu:** kromi-ionien määrä $N = 1{,}0 \cdot 10^{19}$, pumppausvalon aallonpituus $\lambda = 550\,\text{nm}$. Yksi pumppausfotoni nostaa yhden ionin ylemmälle lasertasolle. Lasersiirtymä päättyy perustilaan. $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
 **Kysytty:** pienin absorboituva pumppausenergia $E$ jouleina
-**Periaate:** Populaatioinversiossa ylemmällä lasertasolla on enemmän ioneja kuin alemmalla. Alempi lasertaso on perustila. Siksi ylemmälle tasolle on nostettava yli puolet ioneista eli vähintään $\tfrac{N}{2}$. Jokainen niistä tarvitsee yhden pumppausfotonin. Oletuksen mukaan ionit eivät purkaudu kesken pumppauksen.
+**Periaate:** Populaatioinversiossa ylemmällä lasertasolla on enemmän ioneja kuin alemmalla. Alempi lasertaso on perustila. Siksi ylemmälle tasolle on nostettava yli puolet ioneista. Raja-arvo on siis $\tfrac{N}{2}$. Jokainen nostettava ioni tarvitsee yhden pumppausfotonin. Oletuksen mukaan ionit eivät purkaudu kesken pumppauksen.
 **Kaava:** $$\begin{aligned} E &= \dfrac{N}{2} \cdot hf \\
 f &= \dfrac{c}{\lambda} \\
 E &= \dfrac{N}{2} \cdot \dfrac{hc}{\lambda}
@@ -181,7 +181,7 @@ E &= \dfrac{N}{2} \cdot \dfrac{hc}{\lambda}
 $$
 **Muunnokset:** $\lambda = 550\,\text{nm} = 550 \cdot 10^{-9}\,\text{m}$.
 **Sijoitus:** $E = \dfrac{1{,}0 \cdot 10^{19}}{2} \cdot \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 5{,}0 \cdot 10^{18} \cdot 3{,}6118 \cdot 10^{-19}\,\text{J} = 1{,}8059\,\text{J}$
-**Vastaus:** $1{,}8\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa, kuten ionien määrässä $1{,}0 \cdot 10^{19}$. Inversio vaatii hieman tätä enemmän.
+**Vastaus:** vähintään $1{,}9\,\text{J}$. Vastauksessa on kaksi merkitsevää numeroa, kuten ionien määrässä $1{,}0 \cdot 10^{19}$. Raja $1{,}81\,\text{J}$ pyöristetään ylöspäin, koska pienempi energia ei riitä inversioon.
 **Järkevyys:** Tulos on alaraja. Todellisuudessa ionit purkautuvat jo pumppauksen aikana, ja salamalampun valosta absorboituu vain pieni osa. Lampun on siis tuotettava paljon enemmän energiaa. Siksi kolmitasoinen rubiinilaser tarvitsee voimakkaan salamalampun. Yksi pumppausfotoni, $3{,}6 \cdot 10^{-19}\,\text{J}$ eli $2{,}25\,\text{eV}$, on vihreää valoa, kuten pitääkin.
 
 ## fy8-7-L3-02

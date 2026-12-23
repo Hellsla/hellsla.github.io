@@ -18,7 +18,7 @@ dE = (E(3) - E(1)) * e                                    # 3p -> 1s: 12,089 eV 
 a["fy8-5-L2-01"] = h * c / dE * 1e9                       # lambda = hc / dE = 1,0257e-7 m = 102,6 nm
 a["fy8-5-L2-02"] = 18 - 2 - 8                             # argon 18 e: shells 1 and 2 full (2 + 8), outermost n = 3 holds 8
 a["fy8-5-L2-03"] = (0.90 - 0.50) * 2400                   # between the 50 % and 90 % boundaries: 0,40 * 2400 = 960
-a["fy8-5-L2-04"] = h * c / (-E(2) * e) * 1e9              # ionising from n = 2 needs 3,40 eV = 5,4468e-19 J: lambda_max = 364,7 nm
+a["fy8-5-L2-04"] = round(h * c / (-E(2) * e) * 1e9 / 1.0193, 1)   # ionising from n = 2 needs 3,40 eV = 5,4468e-19 J: lambda_max = 364,7 nm at most, rounded down to 364 nm; key 357,8 so that 364,7 nm is accepted and 365 nm is not
 # Level 3: reasoning or an unfamiliar context
 Eph = h * c / 97.3e-9 / e                                 # photon 97,3 nm: 2,0416e-18 J = 12,744 eV
 n_up = math.sqrt(13.6 / (13.6 - Eph))                     # E_n = -13,6 + 12,744 = -0,856 eV -> n = 3,99 -> shell 4

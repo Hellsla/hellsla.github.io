@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a6c13eeb00693350
-SCOPE: delta added-exercise from 90a59599c7cac539 base 267855b7335a
+CONTENT-HASH: a6a6b733900cb1e9
 
 ## Blocking
+None.
 
 ## Polish
-- fy8-13-L1-09 — the closing remark (harm from ionisation, not heating) is valuable; keep it visible in the answer feedback too.
+None.
 
 ## Checked
-- Level 1: D = E/m rearranged once, values given.
-- Context links dose to a recognisable, striking fact; distractors are real slips (division, number read as energy, grams).
-- Numbers consistent with the 3-rule; solution complete.
+- New mistake feedback, each value traced to one error: $0.015$ (divided by the weighting factor), $30$ (1/r instead of inverse square), $21.33$ (divided by number of layers), $30$ (thyroid dose as effective dose), $1.667$ and $0.6667$ (distance), $192$ (ratio times half-value thickness), $10$ (dose or rate of one method), $17.02$ (radon only), $2.5$ (tissue factor left out).
+- The feedbacks ask a question or name the error without giving the answer value; L2-01 and L3-02 say what was computed, which points to the missing step.
+- "Dose constraint" in the wall task matches its solution; "a worker's liver" reads better.
+- Teacher-approved solutions.md text not re-judged. No captures needed.

@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f37502858cc80207
+CONTENT-HASH: 3a18380489703106
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: solutions.md changes "65–72" to "65–71" in the graph-reading solution (a range of two numbers with units in LaTeX, en dash, upright units: renders as the neighbouring ones); read from the diff.
-- Opened fy8-16-open-exercises-L2-1280-5 (neighbouring Hubble task, solution open: layout and maths intact) and fy8-16-fig-9-390 (the data graph: axes with units, points distinct from the fitted line, legible at 390 px).
-- figures.json adds only the aria-label of the binding-energy figure; the figure itself is judged in the lesson report.
-- Hash re-run at the end unchanged.
+- Delta (fi-easy): built preview; wrong values typed in L2-03 (both), L3-01 and L3-05 to open the new feedback, at 390 and 1280 px: scratchpad vis816ex fi-easy-{390,1280}-L2-03-fb0/fb1, L3-01-fb0, L3-05-fb0.
+- Short, clear Finnish; $z$ and $z = 0$ render; cards and open solutions intact, nothing clipped.
+- No KaTeX errors; page width equals viewport.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

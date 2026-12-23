@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: be3eba8288924158
-SCOPE: delta added-exercise from c0d54568b62232f7 base 267855b7335a
+CONTENT-HASH: 7b818bba76b573be
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- fy8-9-open-exercises-L2-1280-14 and -15: the new exercise fy8-9-L2-11 at 1280 px with its feedback and solution open (stages Oletukset, Kaava, Arvio päässä, Tarkempi lasku, Vastaus, Järkevyys), plus the preceding exercise to see the set still reads as one. No figure in the exercise. Not opened: 390 px open-solution capture (does not exist; check_layout covers it).
+- Delta: changed task texts, options and solutions captured at 390 px from the built fi-easy page with every level and solution open (scratchpad snip-ex9-fi-easy); no KaTeX errors, page width 390.
+- Lines inside display equations read in the captured solution blocks where shown; no full-page recapture of unchanged exercises.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
