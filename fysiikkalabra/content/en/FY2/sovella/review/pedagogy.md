@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dc44dd2074528251
+CONTENT-HASH: 98e5dc058e4da2c9
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy2-s1 a) Given — the annual consumption $E = 380\,\text{GWh}$ is listed twice; delete the second.
-- tasks.json fy2-s1-a — one part asks for the turbine count, three emissions and two percentages; dense, though each has its own criterion.
+- solutions.md:4 (fy2-s1 a, Given) — two 'and's in the list — '..., length of a year $t$, the city's annual consumption $E = 380\,\text{GWh}$, and life-cycle emission factors: ...'
 
 ## Checked
-- Both tasks demand independent application: authentic or labelled-invented data, no model named, rising demand from calculation to a justified recommendation and source criticism.
-- Rubrics reward reasoning, not the chosen method; accepted alternatives are genuinely different.
-- Worked solutions can be followed; common mistakes are real (rounding 27.1 down, rated power, energy against power).
-- fy2-s1 c) rewording now states plainly that 4 % of the parks' output is produced in winter.
-- Workload (32 p, a source search) fits a module-end task; no FY3 content; practice.py check OK.
-- docs/coverage/FY2.md is not in the packet and was not judged.
+- Change since the passed version: only the duplicated annual consumption in fy2-s1 a) Given is removed.
+- The earlier judgement of the tasks, rubrics and solutions stands.
+- practice.py check FY2 OK for en.
+- docs/coverage/FY2.md does not exist and is not in the packet, so coverage was not judged.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f727f415cfbce5e0
-SCOPE: delta added-exercise from 7d6056c4e601e793 base 16be6589b711
+CONTENT-HASH: 06c16e6472f6e00c
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy2-2-L1-12 — the 10^9 feedback says "kilo luettiin megaksi" but then shows 2000 MJ, which merges two slips; keep one slip: "kilo luettiin megaksi, jolloin 2000 kcal muuttui lukemaksi 2000 Mcal = 2,0·10^9 cal".
+- solutions.md:190 — 'eivät ole samassa yksikössä, vaikka niiden lukuarvot laskee yhteen' on kankea — 'eivät ole samassa yksikössä, joten niiden lukuarvoja ei voi laskea suoraan yhteen.'
+- exercises.json:176 — 10^9-palaute yhdistää kaksi virhettä (kilo luettiin megaksi ja kerroin unohtui) — nimeä mieluiten yksi virhe.
 
 ## Checked
-- Level 1 fits: unit conversion plus order of magnitude, with 1 cal and 1 kcal given; kcal appears in L1-10 as an exact conversion, so this adds the estimating step, not a repeat.
-- Recomputed: 2·10^6 cal · 4,19 J = 8,4·10^6 J, so 10^7 J (factor over 3); range 1800...2500 kcal gives 7,5·10^6...1,05·10^7 J.
-- Distractors 10^4, 10^6 and 10^9 each match one misreading (kcal as cal, kcal as kJ, kilo as mega).
-- Sanity check ties to the lesson's 10 MJ per day. Finnish fine; hash same at start and end.
+- Delta: 'samassa yksikössä' is the right concept (the old 'samaa kokoluokkaa' was wrong).
+- The tolerance sentence '±4 %:n tarkkuudella' is correct and easier to read.
+- Adding 'huoneenlämmöstä' makes the 90 kJ check followable (about 0.25 kg heated by 80 degrees).
+- Levels and counts unchanged.
