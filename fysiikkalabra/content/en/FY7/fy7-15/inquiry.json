@@ -193,7 +193,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: the angle of the analyser",
-      "intro": "Test predictions 1 and 2. There are two polarisers, and the transmission axis of the first is vertical, $\\theta_1 = 0^\\circ$; change only the angle $\\theta_3$ of the analyser. Record at least the angles $0^\\circ$, $30^\\circ$, $60^\\circ$ and $90^\\circ$, and if you like also $15^\\circ$, $45^\\circ$ and $75^\\circ$. On every row compare the reading $I_3$ with the reading $I_1$.",
+      "intro": "Test prediction 2. There are two polarisers, and the transmission axis of the first is vertical, $\\theta_1 = 0^\\circ$; change only the angle $\\theta_3$ of the analyser. Record at least the angles $0^\\circ$, $30^\\circ$, $60^\\circ$ and $90^\\circ$, and if you like also $15^\\circ$, $45^\\circ$ and $75^\\circ$. On every row compare the reading $I_3$ with the reading $I_1$.",
       "initial": {
         "n": 2,
         "theta1": 0,
