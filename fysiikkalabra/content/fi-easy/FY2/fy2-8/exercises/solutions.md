@@ -381,5 +381,5 @@ Niiden rakentamisessa ja materiaaleissa syntyy kuitenkin päästöjä. Oppitunni
 
 e) Väite ei pidä. Taulukossa on vain kaksi vuotta, $2000$ ja $2025$. Se näyttää kokonaismuutoksen mutta ei sitä, mitä välivuosina tapahtui. Kehitys on voinut olla tasaista. Se on voinut olla myös äkillistä, esimerkiksi uuden voimalan tai sään (tuuli, vesi) takia.
 
-Päästökerroin on voinut kasvaa joinakin vuosina. Tasaisuuden osoittamiseen tarvittaisiin jokainen vuosi, jotka sivu näyttää. Luku koskee myös vain sähköä, ei kaikkea energiankäyttöä, esimerkiksi liikennettä ja lämmitystä.
+Päästökerroin on voinut kasvaa joinakin vuosina. Tasaisuuden osoittamiseen tarvittaisiin kaikki vuodet, jotka sivu näyttää. Luku koskee myös vain sähköä, ei kaikkea energiankäyttöä, esimerkiksi liikennettä ja lämmitystä.
 
