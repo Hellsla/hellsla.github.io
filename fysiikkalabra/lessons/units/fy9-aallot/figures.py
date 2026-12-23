@@ -11,6 +11,7 @@ pilli       the hook to scale: the same 3,0 kHz whistle as a pressure wave in th
 ominais     the standing-wave conditions: a string fixed at both ends, a pipe open at both ends and a pipe closed at
             one end, each at its fundamental, with L = lambda/2, L = lambda/2 and L = lambda/4
 """
+import re
 import math
 import figlib
 from figlib import (Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, SAND_LIGHT, SAND, HEAT, HOT, COLD, COLD_LIGHT,
@@ -107,192 +108,118 @@ def hero():
     return f.svg()
 
 
-# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
-# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
-# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
-# a quantity is always named by its label, never by its colour alone.
-import math
-from fbd import FORCE, VELOCITY, ACCEL
-PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
-PHF = round(PH * S) + 8
+# ---- the icons of the recognition chart (work queue 67.3; teacher 2026-12-06, B 300 and B 301): scripts/tunnistuskaavio.py ----
+# An icon is drawn straight into 64 x 64 units with the kit of tunnistuskaavio.py: four colours (G outlines and letters,
+# O the acting quantity, L the matter, Q the secondary), symbols only, and every coloured mark has its symbol beside it.
+import tunnistuskaavio as K
+from tunnistuskaavio import G, O, L, Q, it, iarr, iline, idots, idim, iaxes
 
 
-def _pic(f, x, y, draw):
-    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
-    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
-    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
-
-
-def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
-    return f.tex(x, y, tex, anchor, col, size=11, w=w)
-
-
-def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
-    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
-    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
-    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
-    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
-    for s in (1, -1):
-        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
-
-
-def _floor(f, y, rough=False, x0=8, x1=136):
-    f.line(x0, y, x1, y, INK, 2.5, cap="round")
-    if rough:
-        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
-
-
-def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
-    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
-
-
-def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
-    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
-    f.line(x1, y, x2, y, col, 1.5)
-    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
-    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
-
-
-def _axes(f, x0, y0, x1, y1, xl, yl):
-    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
-    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
-    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
-
-
-def _layout(rows, top=98, gap=14):
-    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
-    hs = []
-    for r in rows:
-        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
-        hs.append(46 + body + 6 + PHF + 8)
-    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
-    return ys, hs, ys[-1] + hs[-1] + 8
-
-
-def _cards(f, rows, ys, hs, x0=30, x1=372):
-    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
-    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
-        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
-        body = max(1, len(choice)) * 22 + (30 if wide else 0)
-        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
-        px = x0 + 14 if wide else x1 - 10 - pw
-        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
-        _pic(f, x0 + 10, y + 46 + body + 6, pic)
-
-
-def _sine(f, x0, x1, y, amp, period, ph=0.0, col=COLD, w=2.5, env=None):
+def _sine(f, x0, x1, y, amp, period, ph=0.0, col=G, w=1.5, env=None, dash=None):
     pts = []
-    for i in range(0, 101):
-        x = x0 + (x1 - x0) * i / 100
+    for i in range(0, 97):
+        x = x0 + (x1 - x0) * i / 96
         a = amp * math.sin(2 * math.pi * (x - x0) / period + ph)
         if env: a *= env(x)
-        pts.append(f"{n(x)},{n(y - a)}")
-    f.path("M" + " L".join(pts), "none", col, w)
+        pts.append(f"{x:.1f},{y - a:.1f}")
+    iline(f, "M" + " L".join(pts), col, w, dash)
 
 
 def _aa_jousi(f):
-    f.line(8, 14, 8, 52, INK, 3)
-    for y in range(18, 52, 8): f.line(8, y + 5, 2, y + 11, MUTED, 1.5, cap="round")
-    f.line(8, 52, 136, 52, INK, 2.5, cap="round")
-    pts = [(10, 38)] + [(14 + k * 4.5, 38 + (8 if k % 2 else -8)) for k in range(12)] + [(70, 38)]
-    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts), "none", INK, 2)
-    f.rect(70, 26, 28, 26, SAND_LIGHT, "#a97a35", 2, 2); _t(f, 84, 39, r"m")
-    _t(f, 40, 22, r"k")
-    f.line(112, 22, 112, 52, MUTED, 1.5, "4 3"); _arr(f, 98, 18, 124, 18, VELOCITY, "motion"); _t(f, 128, 18, r"\overline{v}", VELOCITY, "start")
+    iline(f, "M4,18 V46 H62")
+    for y in (20, 28, 36): iline(f, f"M4,{y + 4} L1,{y + 8}", Q, 1.2)
+    iline(f, "M5,36 h3 l3,-6 l4,12 l4,-12 l4,12 l4,-12 l4,12 l3,-6 h3", G, 1.5)
+    f.rect(37, 27, 18, 18, L, G, 1.5, 2); it(f, 46, 36, r"m", "middle", 12, 12)
+    it(f, 20, 19, r"k", "middle", 12, 10)
+    iarr(f, 40, 20, 56, 20, Q); it(f, 49, 8, r"\overline{v}", "middle", 12, 14)
 
 
 def _aa_heiluri(f):
-    f.line(40, 6, 104, 6, INK, 3)
-    f.line(72, 6, 72, 58, MUTED, 1.5, "4 3")
-    bx, by = 72 + 46 * math.sin(math.radians(25)), 6 + 46 * math.cos(math.radians(25))
-    f.line(72, 6, bx, by, INK, 1.8); f.circle(bx, by, 7, SAND, "#a97a35", 2)
-    f.path("M72,22 A16,16 0 0 0 " + f"{n(72 + 16 * math.sin(math.radians(25)))},{n(6 + 16 * math.cos(math.radians(25)))}", "none", INK, 1.5)
-    _t(f, 80, 32, r"\theta", INK, "start", 14); _t(f, 52, 30, r"l", INK, "end", 8)
+    iline(f, "M14,6 H50")
+    iline(f, "M32,6 V56", Q, 1.2, "3 2.5")
+    a = math.radians(30); bx, by = 32 + 44 * math.sin(a), 6 + 44 * math.cos(a)
+    iline(f, f"M32,6 L{bx:.1f},{by:.1f}"); f.circle(bx, by, 6.5, L, G, 1.5)
+    iline(f, f"M32,27 A21,21 0 0 0 {32 + 21 * math.sin(a):.1f},{6 + 21 * math.cos(a):.1f}", O, 2)
+    it(f, 39, 34, r"\theta", "middle", 12, 10); it(f, 50, 24, r"l", "middle", 12, 8)
 
 
 def _aa_aalto(f):
-    f.line(8, 37, 136, 37, RULE, 1.5)
-    _sine(f, 12, 124, 37, 14, 56)
-    _dim(f, 12, 68, 62, r"\lambda", INK, 0)
-    _arr(f, 96, 14, 128, 14, VELOCITY, "motion"); _t(f, 132, 14, r"\overline{v}", VELOCITY, "start")
+    iline(f, "M2,32 H62", Q, 1)
+    _sine(f, 3, 57, 32, 12, 30, col=O, w=2)
+    iline(f, "M10.5,20 V58 M40.5,20 V58", Q, 1.2, "3 2.5")
+    iline(f, "M10.5,53 H40.5 M10.5,49 v8 M40.5,49 v8", G, 1.2); it(f, 25, 61, r"\lambda", "middle", 12, 10)
+    iarr(f, 40, 10, 58, 10, Q); it(f, 30, 9, r"\overline{v}", "middle", 12, 14)
 
 
-def _aa_interferenssi(f, loud=True):
-    for y, lab in ((18, r"s_1"), (54, r"s_2")):
-        f.circle(14, y, 4, INK); f.line(14, y, 100, 36, MUTED, 1.5)
-    _t(f, 50, 20, r"s_1", INK, "middle", 14); _t(f, 50, 56, r"s_2", INK, "middle", 14)
-    f.circle(100, 36, 4, INK)
-    if loud: _sine(f, 108, 140, 36, 13, 32)
-    else: f.line(108, 36, 140, 36, COLD, 2.5)
+def _aa_interf(f, loud):
+    f.circle(6, 14, 3, G, None); f.circle(6, 50, 3, G, None)
+    iline(f, "M6,14 L38,32 L6,50", Q, 1.2)
+    it(f, 24, 13, r"s_1", "middle", 12, 14); it(f, 24, 52, r"s_2", "middle", 12, 14)
+    f.circle(38, 32, 3, G, None)
+    if loud: _sine(f, 41, 63, 32, 14, 22, col=O, w=2)
+    else: iline(f, "M41,32 H63", O, 2)
 
 
-def _aa_voimistuu(f): _aa_interferenssi(f, True)
-def _aa_vaimenee(f): _aa_interferenssi(f, False)
+def _aa_voimistuu(f): _aa_interf(f, True)
+def _aa_vaimenee(f): _aa_interf(f, False)
 
 
 def _aa_seisova(f):
-    f.circle(14, 38, 3.5, INK); f.circle(130, 38, 3.5, INK)
-    for sgn in (1, -1): _sine(f, 14, 130, 38, 20 * sgn, 116, 0, COLD, 2.2, lambda x: 1)
-    _sine(f, 14, 130, 38, 20, 116, math.pi, "#9ec3ea", 1.5, lambda x: 1)
-    for x in (14, 72, 130): f.circle(x, 38, 3.5, INK)
-    _dim(f, 14, 130, 66, r"L", INK, 0)
+    _sine(f, 5, 59, 26, 16, 54, col=O, w=2); _sine(f, 5, 59, 26, -16, 54, col=Q, w=1.5, dash="3 2.5")
+    for x in (5, 32, 59): f.circle(x, 26, 2.8, G, None)
+    iline(f, "M5,50 H59 M5,46 v8 M59,46 v8", G, 1.2); it(f, 32, 58, r"L", "middle", 12, 10)
 
 
 def _aa_huojunta(f):
-    _sine(f, 8, 136, 36, 17, 8, 0, COLD, 1.5, lambda x: abs(math.cos(math.pi * (x - 8) / 64)))
-    env = [(x, 36 - 17 * abs(math.cos(math.pi * (x - 8) / 64))) for x in range(8, 137, 4)]
-    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in env), "none", HEAT, 1.5, 'stroke-dasharray="4 3"')
-    f.path("M" + " L".join(f"{n(a)},{n(72 - b)}" for a, b in env), "none", HEAT, 1.5, 'stroke-dasharray="4 3"')
+    env = lambda x: abs(math.cos(math.pi * (x - 2) / 30))
+    _sine(f, 2, 62, 32, 18, 5, col=G, w=1.2, env=env)
+    for s in (1, -1):
+        iline(f, "M" + " L".join(f"{x},{32 - s * 20 * env(x):.1f}" for x in range(2, 63, 3)), O, 1.5, "3 2.5")
 
 
 def _aa_doppler(f):
-    for k, (cx, r) in enumerate(((90, 5), (84, 14), (78, 23), (72, 32))):
-        f.circle(cx, 37, r, "none", COLD if k else INK, 1.8)
-    f.circle(90, 37, 4, INK)
-    _arr(f, 96, 62, 128, 62, VELOCITY, "motion"); _t(f, 132, 62, r"\overline{v}", VELOCITY, "start")
+    for k, (cx, r) in enumerate(((41, 4), (37, 11), (33, 18), (29, 25))):
+        f.circle(cx, 28, r, "none", Q if k else G, 1.5)
+    f.circle(41, 28, 3, G, None)
+    iarr(f, 34, 59, 56, 59); it(f, 26, 58, r"\overline{v}", "middle", 12, 14)
 
 
 def _aa_desibeli(f):
-    f.path("M14,28 L26,28 L40,16 L40,58 L26,46 L14,46 Z", WHITE, INK, 2)
-    for k, r in enumerate((12, 22, 32)):
-        f.path(f"M{n(44 + r * 0.2)},{n(37 - r)} A{r},{r} 0 0 1 {n(44 + r * 0.2)},{n(37 + r)}", "none", COLD, 2)
-    _t(f, 118, 37, r"I", INK)
+    f.path("M4,25 H12 L24,13 V51 L12,39 H4 Z", L, G, 1.5)
+    for r in (8, 17, 26):
+        iline(f, f"M{28 + r * 0.25:.1f},{32 - r * 0.85:.1f} A{r},{r} 0 0 1 {28 + r * 0.25:.1f},{32 + r * 0.85:.1f}", O, 2)
+    it(f, 56, 32, r"I", "middle", 12, 10)
 
 
-def kartta():
+def _low_root(svg):
+    """figlib boxes a label with a root 2.4 lines high; in a row's pill the formula is lower than that, and the empty
+    box reached over the line above it. The box is centred on the formula, so a lower one draws the same picture."""
+    def cut(m):
+        return f'y="{K.n(float(m[1]) + 7.5)}" width="{m[2]}" height="26"' if r"\sqrt" in m[3] else m[0]
+    return re.sub(r'y="([\d.]+)" width="([\d.]+)" height="41"(?=([^$]*\$[^$]*)\$)', cut, svg)
+
+
+def kartta(cols=1):
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
-    card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
-    pill in the site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign
-    (work queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
-    Stacked for a phone: a spine down the left from the start box."""
+    row per sign in the task's own words (YO language): its icon, the sign, the choice it leads to and, as the result in
+    a pill, the law or method (no list of formulas). A row is (sign, choice, law, pill width, icon). The compact layout
+    (work queue 67.3, B 300 and B 301): rows without frames in three layouts from the same rows, one column for a phone
+    and print (`kartta`), two for a tablet (`kartta-2`) and three from 1024 px (`kartta-3`); site.css shows one of them."""
     rows = [
-        (r"\text{massa jousen päässä}", [r"\to\ \text{jaksonaika}"], r"T = 2\pi\sqrt{m/k}", 150, _aa_jousi, False),
-        (r"\text{heiluri, pieni kulma}", [r"\to\ \text{jaksonaika}"], r"T = 2\pi\sqrt{l/g}", 150, _aa_heiluri, False),
-        (r"\text{aallon nopeus, taajuus, pituus}", [r"\to\ \text{aaltoyhtälö}"], r"v = f\lambda", 124, _aa_aalto, False),
-        (r"\text{kaksi lähdettä, voimistuu}", [r"\to\ \text{matkaero}"], r"\Delta s = n\lambda", 124, _aa_voimistuu, False),
-        (r"\text{kaksi lähdettä, vaimenee}", [r"\to\ \text{matkaero}"], r"\Delta s = (n + 1/2)\lambda", 170, _aa_vaimenee, True),
-        (r"\text{kieli tai avoin putki}", [r"\to\ \text{seisova aalto}"], r"f_n = n\,v/(2L)", 140, _aa_seisova, False),
-        (r"\text{kaksi lähes samaa taajuutta}", [r"\to\ \text{huojunta}"], r"f_\text{H} = |f_1 - f_2|", 150, _aa_huojunta, False),
-        (r"\text{lähde tai havaitsija liikkuu}", [r"\to\ \text{taajuus muuttuu}"], r"\text{Doppler}", 124, _aa_doppler, False),
-        (r"\text{äänen voimakkuus desibeleinä}", [r"\to\ \text{intensiteettitaso}"], r"L = 10\lg(I/I_0)\,\text{dB}", 190, _aa_desibeli, True),
+        (r"\text{massa jousen päässä}", r"\to\ \text{jaksonaika}", r"T = 2\pi\sqrt{m/k}", 150, _aa_jousi),
+        (r"\text{heiluri, pieni kulma}", r"\to\ \text{jaksonaika}", r"T = 2\pi\sqrt{l/g}", 150, _aa_heiluri),
+        (r"\text{aallon nopeus, taajuus, pituus}", r"\to\ \text{aaltoyhtälö}", r"v = f\lambda", 124, _aa_aalto),
+        (r"\text{kaksi lähdettä, voimistuu}", r"\to\ \text{matkaero}", r"\Delta s = n\lambda", 124, _aa_voimistuu),
+        (r"\text{kaksi lähdettä, vaimenee}", r"\to\ \text{matkaero}", r"\Delta s = (n + 1/2)\lambda", 170, _aa_vaimenee),
+        (r"\text{kieli tai avoin putki}", r"\to\ \text{seisova aalto}", r"f_n = n\,v/(2L)", 140, _aa_seisova),
+        (r"\text{kaksi lähes samaa taajuutta}", r"\to\ \text{huojunta}", r"f_\text{H} = |f_1 - f_2|", 150, _aa_huojunta),
+        (r"\text{lähde tai havaitsija liikkuu}", r"\to\ \text{taajuus muuttuu}", r"\text{Doppler}", 124, _aa_doppler),
+        (r"\text{äänen voimakkuus desibeleinä}", r"\to\ \text{intensiteettitaso}", r"L = 10\lg(I/I_0)\,\text{dB}", 190, _aa_desibeli),
     ]
-    hub_h, x0, x1 = 72, 30, 372
-    ys, hs, height = _layout(rows)
-    f = Fig("fy9aa-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
-    f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
-    f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
-    f.tex(190, 8 + 54, r"\text{liike vai aalto? katso tunnusmerkki}", "middle", INK, size=17, w=340)
-    _cards(f, rows, ys, hs)
-    return f.svg()
+    return _low_root(K.rivit("fy9aa-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{liike vai aalto? katso tunnusmerkki}", rows, cols))
 
 
-ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita kysymällä, onko tehtävässä liike vai aalto, ja katso, mikä tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. '
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Aloita kysymällä, onko tehtävässä liike vai aalto, ja katso, mikä tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on tilannekuva. '
                'Massa jousen päässä: värähtelijän jaksonaika on kaksi pii kertaa neliöjuuri massasta jaettuna jousivakiolla. Kuvassa massa m on seinään kiinnitetyn jousen, jousivakio k, päässä tasaisella pinnalla. '
                'Heiluri, pieni kulma: jaksonaika on kaksi pii kertaa neliöjuuri pituudesta jaettuna putoamiskiihtyvyydellä. Kuvassa heilurin lanka, pituus l, on kulmassa theta pystysuorasta. '
                'Aallon nopeus, taajuus, pituus: aaltoyhtälö, nopeus on taajuus kertaa aallonpituus. Kuvassa on siniaalto, jonka aallonpituus lambda on merkitty, ja etenemisnopeus osoittaa oikealle. '
@@ -388,7 +315,8 @@ def ominais():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kartta": kartta, "pilli": pilli, "ominais": ominais}
+FIGURES = {"hero": hero, "kartta": kartta, "kartta-2": lambda: kartta(2), "kartta-3": lambda: kartta(3), "pilli": pilli, "ominais": ominais}
+LAYOUTS = {"kartta-2": "kartta", "kartta-3": "kartta"}        # the two- and three-column layouts of `kartta` (scripts/tunnistuskaavio.py): one figure in the catalog
 REUSE = {"kartta": "reveals: the key laws of FY5 oscillations, waves and sound",
          "pilli": "reveals: the frequency stays and the wavelength grows about 4,3-fold from air to water",
          "ominais": "reveals: L = lambda/2 for a string and an open pipe, L = lambda/4 for a closed pipe"}
