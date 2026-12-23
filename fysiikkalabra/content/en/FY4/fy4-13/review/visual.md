@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e9dcb6c39678ba2f
+CONTENT-HASH: f4666cc5c25f90f3
 
 ## Blocking
 (none)
@@ -8,8 +8,10 @@ CONTENT-HASH: e9dcb6c39678ba2f
 (none)
 
 ## Checked
-- Delta (wording only), own Playwright captures of the built preview page at 390 px: the opened experiment 2 solution ($\Sigma F$, free-body diagram, new significant-figure sentence) and the opened exit ticket.
-- Both sentences read naturally; layout, rows and labels intact, nothing clipped.
+- Delta: pulley figure (figure 6), divider moved from x=300 to 288, horizontal rule now from x=296. The earlier Polish item is fixed: no line crosses "free-body diagram: lighter / heavier".
+- Re-captured with screenshot.py --no-build. Opened element captures of the figure at 390 and 1280 px.
+- Element boxes measured at both widths: nothing crosses the vertical divider or the horizontal rule; the left situation picture ends at about x=240, clear of the divider.
+- No other figure or page part re-inspected.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

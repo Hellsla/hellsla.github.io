@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b0b60accd56e82b4
+CONTENT-HASH: 9bca44f7d293205f
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json exp-2 question, Vastaus — "koska tulos on lukemien erotus" does not say why that gives two figures — "koska lukemat on annettu sadasosan tarkkuudella ja erotukseen jää kaksi merkitsevää numeroa" (the previous text said this).
-(Polish lines carried from the previous report; not re-checked.)
+(none)
 
 ## Checked
-- Delta: own 390 px element captures from the built preview of the changed spots, details opened: exp feedback ("Mikään ei kohdista...") and lesson step 2 ("todellista suuntaa").
-- The changed text reads naturally, maths renders, nothing clipped or overflowing. 1280 px not captured.
+- Delta: pulley figure (figure 6), divider moved from x=300 to 288, horizontal rule now from x=296. The earlier Polish item is fixed: no line crosses "voimakuvio: kevyempi / raskaampi".
+- Re-captured with screenshot.py --no-build. Opened element captures of the figure at 390 and 1280 px.
+- Element boxes measured at both widths: nothing crosses the vertical divider or the horizontal rule; the left situation picture ends at about x=240, clear of the divider.
+- No other figure or page part re-inspected.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

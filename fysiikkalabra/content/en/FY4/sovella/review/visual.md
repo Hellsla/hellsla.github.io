@@ -17,3 +17,6 @@ Carried over from the previous PASS (9ac250c89bdec6f3), not re-inspected:
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+
+## Note
+1280 px checked 2026-12-23: git diff 74fb528ca8^ HEAD shows no changed sovella content file in en, so there was no changed spot to inspect; the page loads without script errors. No finding.

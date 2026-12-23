@@ -164,8 +164,8 @@ def _atwood(fid, label, m1, m2, S):
     FBD(f, 1).motion(r"\overline{a}", (0, 1), (60, 236), 44, lab=(-22, -4))
     FBD(f, 1).motion(r"\overline{a}", (0, -1), (212, 252), 44, lab=(22, 4))
     f.tex(108, 270, r"m_1", "middle"); f.tex(152, 316, r"m_2", "middle")
-    f.line(300, 12, 300, 398, RULE, 1.5, "6 6")
-    f.line(310, 190, 590, 190, RULE, 1.5, "6 6")
+    f.line(288, 12, 288, 398, RULE, 1.5, "6 6")
+    f.line(296, 190, 590, 190, RULE, 1.5, "6 6")
     f.tex(298, 22, r"\text{voimakuvio: kevyempi}", "start", MUTED)
     f.tex(298, 206, r"\text{voimakuvio: raskaampi}", "start", MUTED)
     cx, cy = 440, 128
