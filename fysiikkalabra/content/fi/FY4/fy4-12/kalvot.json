@@ -8,7 +8,7 @@
 
     {"type": "ennusta", "id": "ennuste-kohtaaminen", "title": "Missä kappaleet kohtaavat?",
      "left": [
-       {"p": "A lähtee paikasta $10\\,\\text{m}$ nopeudella $4{,}0\\,\\text{m/s}$, B samalla hetkellä paikasta $70\\,\\text{m}$ vastakkaiseen suuntaan nopeudella $2{,}0\\,\\text{m/s}$. Nopeudet ovat vakioita.", "f": false},
+       {"p": "A lähtee paikasta $10\\,\\text{m}$ positiiviseen suuntaan nopeudella $4{,}0\\,\\text{m/s}$, B samalla hetkellä paikasta $70\\,\\text{m}$ vastakkaiseen suuntaan nopeudella $2{,}0\\,\\text{m/s}$. Nopeudet ovat vakioita.", "f": false},
        {"list": ["**A:** puolivälissä, paikassa $40\\,\\text{m}$", "**B:** lähempänä B:n lähtöpaikkaa", "**C:** ne eivät kohtaa"], "f": false},
        {"p": "**B:** paikassa ${n:inq-case1-x:2}\\,\\text{m}$. Samassa ajassa nopeampi A ehtii pidemmälle."}
      ],
@@ -46,11 +46,11 @@
        {"p": "Liike on **suoraviivaista**. Kohtaamishetki saadaan yhtälöstä $x_\\text{A}(t) = x_\\text{B}(t)$, paikka sijoittamalla $t$ paikkafunktioon."}
      ],
      "right": [{"fig": "kalvo/types", "f": false}],
-     "notes": "Jos toinen kappale kiihtyy, yhtälö on toisen asteen yhtälö. Vain positiiviset juuret kuuluvat tilanteeseen."},
+     "notes": "Jos toinen kappale kiihtyy, yhtälö on toisen asteen yhtälö. Negatiivinen juuri on ennen lähtöä eikä kuulu tilanteeseen."},
 
     {"type": "ennusta", "id": "ennuste-ohitus", "title": "Kumpi on ohitushetkellä nopeampi?",
      "left": [
-       {"p": "Auto lähtee levosta samasta paikasta, jonka ohi pyöräilijä juuri ajaa. Suora tie, auton kiihtyvyys ja pyöräilijän nopeus ovat vakioita.", "f": false},
+       {"p": "Auto lähtee levosta samaan suuntaan samasta paikasta, jonka ohi pyöräilijä juuri ajaa. Suora tie, auton kiihtyvyys ja pyöräilijän nopeus ovat vakioita.", "f": false},
        {"list": ["**A:** yhtä nopeita", "**B:** auto on nopeampi", "**C:** pyöräilijä on nopeampi"], "f": false},
        {"p": "**B:** auton nopeus on silloin kaksi kertaa pyöräilijän nopeus."}
      ],
@@ -59,7 +59,7 @@
 
     {"type": "tilanne", "id": "ohitus", "title": "Ohitus samasta paikasta", "cols": "c46",
      "left": [
-       {"p": "Auto lähtee levosta samasta paikasta; $\\qa{a}$ ja pyöräilijän $\\qv{v}$ vakioita.", "f": false},
+       {"p": "Auto lähtee levosta samaan suuntaan samasta paikasta; $\\qa{a}$ ja pyöräilijän $\\qv{v}$ vakioita.", "f": false},
        {"math": "\\tfrac12\\, \\qa{a}\\, t^2 = \\qv{v}\\, t", "f": false},
        {"math": "t = 0 \\quad\\text{tai}\\quad t = \\frac{2\\qv{v}}{\\qa{a}}"},
        {"p": "$t = 0$ on lähtöhetki. Ohitushetkellä auton nopeus on $\\qa{a} t = 2\\qv{v}$."},
