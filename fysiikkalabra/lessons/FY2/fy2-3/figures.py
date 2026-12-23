@@ -105,8 +105,27 @@ def graph_ab():
     f.tex(ax.X(80) + 14, ax.Y(40), r"\text{B}", "start", COLD, w=30)
     return f.svg()
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import HEAT, HEAT_LIGHT, MUTED
 
-FIGURES = {"hero": hero, "bars": bars, "graph": graph, "graph-ab": graph_ab}
+
+def kwh():
+    f = _fl.Fig("d2-kwh", 620, "Kaksi (t, P)-kuvaajaa samassa mittakaavassa. Ylemmässä 2 kW:n teho vaikuttaa puoli tuntia: "
+            "kapea ja korkea suorakulmio. Alemmassa 0,1 kW:n teho vaikuttaa kymmenen tuntia: leveä ja matala "
+            "suorakulmio. Kummankin pinta-ala on 1 kWh.")
+    for k, (top, P, t, lab) in enumerate(((40, 2.0, 0.5, r"2\,\text{kW} \cdot 0{,}5\,\text{h} = 1\,\text{kWh}"),
+                                          (350, 0.1, 10, r"0{,}1\,\text{kW} \cdot 10\,\text{h} = 1\,\text{kWh}"))):
+        ax = _fl.Axes(f, (80, top + 220), (500, top + 20), x=(0, 10), y=(0, 2), xticks=[2, 4, 6, 8, 10], yticks=[1, 2],
+                  xlabel=r"t\ (\text{h})", ylabel=r"P\ (\text{kW})")
+        f.rect(ax.X(0), ax.Y(P), ax.X(t) - ax.X(0), ax.Y(0) - ax.Y(P), HEAT_LIGHT, HEAT, 2)
+        f.tex(ax.X(5.5), ax.Y(1.4), lab, "middle", bg=True)
+        f.line(ax.X(3.0), ax.Y(1.2), ax.X(t) + 4 if k == 0 else ax.X(3.0), ax.Y(1.0) if k == 0 else ax.Y(P) - 4, MUTED, 1.5)
+    return f.svg()
+
+
+FIGURES = {"kwh": kwh, "hero": hero, "bars": bars, "graph": graph, "graph-ab": graph_ab}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "graph": "reveals: the power of each line printed beside it and the slope triangle 40 kJ in 20 s",

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b9a6a6363929f450
+CONTENT-HASH: 98878d9e6ffebdbe
 
 ## Blocking
 - none
@@ -8,5 +8,4 @@ CONTENT-HASH: b9a6a6363929f450
 - none
 
 ## Checked
-- L2-12 reasons are now parallel verbal-plus-formula statements; the correct one is no longer cued.
-- Each distractor (multiplying by H, multiplying by efficiency, light gas) has one error and its feedback still fits.
+- L2-11 Periaate: the doubled 'sama' is gone; it now says the energy is the same at all three moments, so only e changes the emission. Correct reasoning, nothing disclosed beyond the solution.

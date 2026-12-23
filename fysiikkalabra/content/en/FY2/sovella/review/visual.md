@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 98e5dc058e4da2c9
+CONTENT-HASH: c7620d76badb1811
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 98e5dc058e4da2c9
 - none
 
 ## Checked
-- Own 390 px captures of preview/en/FY2-sovella.html (packet captures stale), all boxes open: the whole page in tiles on a contact image; the turbine-number paragraph at full size.
-- No figures; no clipping, overflow or KaTeX errors.
+- Packet says full; by the caller's instruction only the change since the last PASS (the Peak paragraph of fy2-s1) was judged; the rest was not re-viewed.
+- 390 px: that paragraph (new text substituted into the preview page); the $15$–$20$ MW range stays together, no overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4
