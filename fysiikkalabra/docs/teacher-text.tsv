@@ -197,6 +197,9 @@ date	lang	id	file	before	after	source
 2026-12-22	fi-easy	fy8-9	content/fi-easy/FY8/fy8-9/lesson.md	65acbfbdfc10de5f	a0624f03fc92bafd	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
 2026-12-22	fi-easy	fy8-9	content/fi-easy/FY8/fy8-9/exercises/exercises.json	fe92a2dbd6f0fe0e	3bf271a78105e98f	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
 2026-12-22	fi-easy	fy8-9	content/fi-easy/FY8/fy8-9/exercises/solutions.md	00936876c74b0a3a	068883ed254f30ee	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-23	fi	fy7-5	content/fi/FY7/fy7-5/inquiry.json	0c36cac7da01bb2a	95b16f0fbab23e14	koordinaattorin yövaltuus B 635: B 637, B 684 (docs/hyvaksynnat.md mainissa, 2026-12-23)
+2026-12-23	en	fy7-5	content/en/FY7/fy7-5/inquiry.json	de3e58450b527956	5693fea2c15bb1e9	koordinaattorin yövaltuus B 635: B 637, B 684 (docs/hyvaksynnat.md mainissa, 2026-12-23)
+2026-12-23	fi-easy	fy7-5	content/fi-easy/FY7/fy7-5/inquiry.json	fe8b1496df9b783d	dd29366a4c381594	koordinaattorin yövaltuus B 635: B 637, B 684 (docs/hyvaksynnat.md mainissa, 2026-12-23)
 2026-12-22	fi	fy7-1	content/fi/FY7/fy7-1/inquiry.json	8c353c03ab104d51	250e0fa00c27a772	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
 2026-12-22	fi	fy7-8	content/fi/FY7/fy7-8/inquiry.json	010d645d6107515f	0e9f1d515e643ddd	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
 2026-12-22	fi	fy7-15	content/fi/FY7/fy7-15/lesson.md	4d4ab7251e03af5c	e4d17cc99abd5b7e	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632

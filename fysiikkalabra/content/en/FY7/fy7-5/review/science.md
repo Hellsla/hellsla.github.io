@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 6729417f118698d9
+CONTENT-HASH: 2c1c3a7f0bf1bd42
 
 ## Blocking
 
 ## Polish
-- content/en/FY7/fy7-5/lesson.md:170 (rod figure, pics/fy7/fy7-5-rod.webp) — the aria-label calls the crosses evenly spaced, but the picture has unequal columns and none around the rod, although the field is uniform there too; the text and forces are right. — Space the crosses evenly across the whole region when the picture is next redrawn.
-- content/en/FY7/fy7-5/inquiry.json:197 — the criterion says e·Δt is the same at every speed. At the optional 0.15 m/s the readout is −30.0 mV and a rounded 0.67 s, so the student gets −20.1 mV·s. — Add "to rounding accuracy" in the page's language.
-- content/en/FY7/fy7-5/inquiry.json:192 — "the result $e \cdot \Delta t$": the quantity is a product, as the intro and model answer call it. — Write "the product".
+- inquiry.json:197 — at the optional speed 0.15 m/s the sim records Δt = 0.67 s (rounded), so the table gives e·Δt = −20.1 mV·s, not exactly the "same at every speed" −20. — add e.g. "(apart from rounding)".
+- inquiry.json:103 — "if you change the controls during the motion, the coil returns to the start" is true of the steady run; in the move-it-yourself mode the speed slider v leaves the coil where it is (it sets only the arrow keys' speed). — Limit the sentence to the steady run.
+- lesson.md:170 — the alt text says the crosses are evenly spaced, but in the picture the columns are unevenly spaced and there is a gap around the rod. The label and the text carry the uniform field. — Drop "evenly spaced" from the alt text.
 
 ## Checked
-- Recomputed the pause boxes, worked example, retrieval, error-spotting, transfer, rod check, exit ticket and every listed mistake value with my own formulas: all agree with the text.
-- Ran the simulation on this language's preview page at 1280 px: v = 0.05, 0.10, 0.15, 0.20 m/s (N = 10) and N = 1, 5, 20 give e = −NBlv, Δt = l/v and 0 inside.
-- sim.js: overlap, flux, sign and phase times implement the stated model; the field tint is now one even colour. Assumptions (sharp edge, no current, no braking) are stated.
-- koe-1 isolates v and koe-2 isolates N; both record keys the simulation gives after a run.
-- Flux graph to scale: breakpoints 0.5/1.5/2.5/3.5 s, 2.0 mWb, ∓20 mV; e is minus N times the slope.
-- Rod figure: B into the page, v right, magnetic force on the electron down, electric force up, E down, lower end negative.
-- Flux figure: 5, 3 and 0 lines through the loop. Faraday figure: opposite deflections in and out, zero at rest.
-- Every choice task has exactly one correct option; each distractor is wrong and its feedback is right.
-- Conditions stated where used: Φ = BA, e = vBl, average versus instantaneous voltage. The exit ticket now uses the tangent slope. No self-induction; scope fits FY7.
-- Compared with the Finnish text: same numbers, answers, tolerances, correct options and figure geometry; no physics meaning changed in the translation.
+- All numbers of the lesson, inquiry.json and exit ticket recomputed with my own script; they match lesson-answers.py (0.20 V, 0.80 mV, 8.0 V, 0.30 V, 1.6e-13 N, 0.72 V, 4.8 V, 0.50 V, 20 mWb).
+- Sim run in the en preview at seven (v, B, N) settings: e_tulo, t_tulo and e_sisalla equal −NBlv, l/v and 0.
+- Move-it-yourself: at x = 0.03, 0.09, 0.15, 0.061 (moving back) and 0.35 m, Φ = Bl·overlap and e = −N·dΦ/dt with the coil's real speed, the sign reversing with the direction; no result is recorded from a hand run.
+- The new model sentences (voltage from your speed, at most 0.5 m/s) match the code; the coil's motion is smoothed, not the voltage. The field tint is now uniform.
+- koe-1 isolates v and koe-2 N; both lock the rest and force the steady run.
+- Graph figure to scale: breaks at 0.5, 1.5, 2.5, 3.5 s; 2.0 mWb; ∓20 mV.
+- Rod figure: v right, B into the page, so the electron's F_m points down, F_s up, E down, top end positive. Flux figure: 5, 3 and 0 lines.
+- Average and instantaneous voltage are kept apart, also in the exit ticket (tangent slope zero at the peak).
+- Each choice item has exactly one correct option; every distractor's feedback is right.
+- The English text and sim labels carry the same claims, conditions and numbers as the Finnish; none added or lost.
