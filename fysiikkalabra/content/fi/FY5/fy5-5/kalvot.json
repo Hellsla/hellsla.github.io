@@ -166,6 +166,13 @@
    "notes": "Yleinen virhe: $r$:ksi sijoitetaan korkeus pinnasta."
   },
   {
+   "type": "kokeile",
+   "id": "kaksinkertaista",
+   "title": "Kaksinkertaista etäisyys. Mitä voimalle tapahtuu?",
+   "poster": "fy5-5/kaava",
+   "notes": "Aseta $m_1 = m_2 = 10\\,\\text{t}$. Ennuste ensin: $r = 4{,}0\\,\\text{m}$ antaa ${n:koe2-F-4:3}\\,\\mu\\text{N}$, entä $8{,}0\\,\\text{m}$? (${n:koe2-F-8:3}\\,\\mu\\text{N}$)"
+  },
+  {
    "type": "muistiinpano",
    "id": "neliolaki",
    "title": "Etäisyys on toisessa potenssissa",
@@ -201,13 +208,6 @@
    ]
   },
   {
-   "type": "kokeile",
-   "id": "kaksinkertaista",
-   "title": "Kaksinkertaista etäisyys. Mitä voimalle tapahtuu?",
-   "poster": "fy5-5/kuvaaja",
-   "notes": "Aseta $m_1 = m_2 = 10\\,\\text{t}$. Ennuste ensin: $r = 4{,}0\\,\\text{m}$ antaa ${n:koe2-F-4:3}\\,\\mu\\text{N}$, entä $8{,}0\\,\\text{m}$? (${n:koe2-F-8:3}\\,\\mu\\text{N}$)"
-  },
-  {
    "type": "tilanne",
    "id": "paino",
    "title": "Paino on gravitaatiovoima",
@@ -226,7 +226,7 @@
      "math": "mg = \\gamma \\frac{M m}{R^2} \\;\\Rightarrow\\; g = \\gamma \\frac{M}{R^2}"
     },
     {
-     "p": "Massa $m$ supistuu: kaikki putoavat samalla kiihtyvyydellä, kun ilmanvastus jätetään huomiotta."
+     "p": "Maan pinnalla massa $m$ supistuu: kaikki putoavat samalla kiihtyvyydellä, kun ilmanvastus jätetään huomiotta."
     }
    ],
    "notes": "$R$ on Maan säde. Tehtävissä $g = 9{,}81\\,\\text{m/s}^2$."
@@ -375,7 +375,7 @@
      "f": false
     },
     {
-     "p": "Sama voima, noin ${n:omena-F:3}\\,\\text{N}$, vaikuttaa kumpaankin."
+     "p": "Sama voima, noin ${n:omena-F:3}\\,\\text{N}$, vaikuttaa $0{,}20\\,\\text{kg}$:n omenaan ja Maahan."
     },
     {
      "p": "Omenan kiihtyvyys on noin $9{,}8\\,\\text{m/s}^2$, Maan vain noin $3 \\cdot 10^{-25}\\,\\text{m/s}^2$."

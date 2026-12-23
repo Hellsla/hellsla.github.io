@@ -122,6 +122,7 @@ def radius():
     f.line(cx, cy, sx, sy, INK, 3, "10 8")
     f.tex(440, 230, r"r = R + h", "start", INK, 36, 220)
     f.add("</g>")
+    f.tex(500, 425, r"\text{ei mittakaavassa}", "middle", MUTED, 30, 280)
     return crop(f.svg(), 60, 50, 590, 400)
 
 
@@ -161,9 +162,10 @@ def _sat_scene(f, uid):
 
 
 def sat(uid="kal-sat-a"):
-    f = Fig("kal-sath", 540, "Satelliitti, massa 450 kilogrammaa, 800 kilometriä Maan pinnan yläpuolella; Maan säde R ja korkeus h, ei mittakaavassa.", size=34)
+    f = Fig("kal-sath", 570, "Satelliitti, massa 450 kilogrammaa, 800 kilometriä Maan pinnan yläpuolella; Maan säde R ja korkeus h, ei mittakaavassa.", size=34)
     _sat_scene(f, uid)
-    return crop(f.svg(), 85, 36, 330, 494)
+    f.tex(250, 541, r"\text{ei mittakaavassa}", "middle", MUTED, 32, 300)
+    return crop(f.svg(), 85, 36, 330, 531)
 
 
 def sat_again():
