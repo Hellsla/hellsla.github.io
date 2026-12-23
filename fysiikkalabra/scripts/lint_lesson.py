@@ -328,7 +328,12 @@ def exercise_choice_errors(e):
     out += option_errors(e.get("choices"), "choices")
     right = [c for c in e.get("choices") or [] if isinstance(c, dict) and c.get("correct") is True]
     if len(right) == 1 and e.get("answer") != right[0].get("text"): out.append("answer: the correct option's text, word for word")
-    if "reasons" in e: out += option_errors(e["reasons"], "reasons")   # two-stage: the answer, then its reason (teacher 2026-11-05)
+    return out + reason_errors(e)
+
+
+def reason_errors(e):
+    """The second stage of a two-stage task, after a multiple choice or a number: the reason for the answer."""
+    out = option_errors(e["reasons"], "reasons") if "reasons" in e else []   # teacher 2026-11-05
     if "reason_prompt" in e and "reasons" not in e: out.append("reason_prompt: only with reasons")
     return out
 
@@ -434,6 +439,8 @@ def check_exercises(L, folder):
                 if k not in courses.EXERCISE_KINDS: L.err("exercises.json", line, f"{eid}: kind is a list of {', '.join(courses.EXERCISE_KINDS)}")
             if "choices" in e or "statements" in e or "order" in e:
                 for msg in exercise_choice_errors(e): L.err("exercises.json", line, f"{eid}: {msg}")
+            elif "reasons" in e or "reason_prompt" in e:
+                for msg in reason_errors(e): L.err("exercises.json", line, f"{eid}: {msg}")
             if "data" in e:
                 for msg in data_errors(e["data"]): L.err("exercises.json", line, f"{eid}: data: {msg}")
             tol = e.get("tolerance")
