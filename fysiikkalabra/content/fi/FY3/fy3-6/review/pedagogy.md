@@ -1,23 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 9ac688c5a7e533d8
+CONTENT-HASH: de7737752f0c06d6
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:214 — saunan kiuas -kuva (scene) on Tiivistelmän jälkeen eikä selitä mitään edellä olevaa; vain lähtölipun rautatehtävä viittaa saunaan — siirrä kuva lähtölipun kohdalle tai poista.
-- inquiry.json koe-1/koe-2 (sim, captures #33, #42) — simulaation lukemat ja katkoviiva "Tasapainolämpötila T = 24,6 °C" näkyvät jo ennen Upota-painallusta, joten kokeessa tuloksen voi lukea ajamatta koetta; piilota T ja C ennen ensimmäistä Upotusta, jotta ennuste todella koetellaan.
-- inquiry.json johtopäätös, malliratkaisu — "sen lämpötila muuttuu vähemmän, jolla on suurempi lämpökapasiteetti" on kömpelö; kirjoita: "Sen kappaleen lämpötila muuttuu vähemmän, jonka lämpökapasiteetti on suurempi."
-- lesson.md:276 ja 283 — jakolasku merkitty kaksoispisteellä (": 4,0 kg"); käytä murtolukua, kuten muualla.
-- lesson.md:172–186 — tasapainolämpötilan johto on pitkä ennen esimerkkiä; harkitse sen siirtämistä omaksi alaotsikokseen (`###`).
+- content/fi/FY3/fy3-6/lesson.md:14 — "Tärkeä syy on" has no antecedent after the c paragraph and photo, and this is where the Miksi question is answered — "Tärkeä syy rantahiekan kuumuuteen on, että veden ominaislämpökapasiteetti on poikkeuksellisen suuri: ..."
+- lessons/FY3/fy3-6/sim.js (readout, dashed T line) — T, Q and both ΔT show before Upota, so a row can be recorded without running the experiment — show them only after Upota.
+- content/fi/FY3/fy3-6/inquiry.json, tarkistus-1 feedback — "Raudan pieni c ei riitä, kun massaa on 50-kertaisesti" is hard to follow — "Vaikka raudan c on pieni, padassa on 50-kertainen massa, joten sen C on suurempi."
+- content/fi/FY3/fy3-6/inquiry.json, virhe — only the correct option carries a formula and result, which gives it away — keep them in the feedback.
+- content/fi/FY3/fy3-6/lesson.md, scene figure — the sauna picture explains nothing in Tiivistelmä — move it to the exit ticket or remove it.
 
 ## Checked
-- Polku Pohdinta → Ennusta → Tutki → Teoria → Esimerkit → Testaa ja arvioi toimii; alun kysymys (hiekka/vesi) vastataan reflect-tehtävässä ja Ydinajatuksessa vasta sitoutumisen jälkeen.
-- Ennusteet 1 ja 2 ovat perusteltavissa ja kokeet voivat kumota ne (keskiarvo-virhekäsitys, "sama massa, sama energia"); vaihtoehtojen palautteen luvut tarkistettu (26,8; 44,0; 40,0; 63,1 °C).
-- Muuttujien hallinta: koe 1 vaihtaa vain ainetta, koe 2 vain kuuman veden massaa; lukitukset oikein.
-- Esimerkki porrastettu seitsemään vaiheeseen, symbolinen ratkaisu ennen lukuja, järkevyystarkistus mukana.
-- Etsi virhe, siirto (29,1 kg), laskutehtävä (891) ja niiden virhepalautteet laskettu oikein; virheet ovat todellisia.
-- Selitystehtävän kriteerit ovat havaittavia ja vastaavat kysymystä; työmäärä sopii yhteen oppituntiin (retrieval, reflect, virhe, siirto, kolmas tarkistus valinnaisia).
-- Lähtölippu testaa ydinideaa (Q = cm\ΔT, c-vertailu).
-- Puhelin (sim 390 px) ja leveä asettelu (1280 px) luettavat, ei leikkautumista; mallin oletukset suljetun laatikon takana.
-- Suomen kieli: termit sanaston mukaiset, ei estäviä virheitä.
+- Path from prerequisites to Q = cmΔT, equilibrium and calorimetry is followable; the opening question is answered after the predictions and experiments.
+- Both predictions are arguable and the model values refute the misconceptions; each experiment varies one quantity and labels results as model values.
+- Feedback and hint numbers (26,8; 44,0; 40,0; 374,6; 29,1; 891; wrong-answer values) recomputed and correct.
+- Worked example is staged, symbolic before numbers, with a sanity check.
+- Figures (water/sand, calorimeter, c bars) sit beside their text and are legible at 390 and 1280 px; simulation usable.
+- Core workload fits one lesson; checks and exit ticket test c, C = cm and energy conservation.
+- Outside this review (exercise set): check_layout fails at 360 px on fy3-6-L3-03 solution, step "Kaava" (fi and fi-easy 5 px, en 6 px).

@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9ac688c5a7e533d8
+CONTENT-HASH: de7737752f0c06d6
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, end state (extra-fy3-6-loppu-390) — the end-point halo of the T-chart touches the "24,6 °C" equilibrium label at t = 10 s — nudge the label right a few px or draw the halo beneath the text.
-- [Minor] sim canvas, 390 px — the white chart card reaches the canvas edge and the fullscreen button overlaps its top-right corner (only the corner is hidden, nothing essential) — optional: inset the card 4 px.
-- [Minor] lesson.md Pysähdy (tasapainolämpötila) — from the previous report: slash division $(20\,{}^\circ\text{C} + 60\,{}^\circ\text{C})/2$; the house notation is a colon.
+- [Minor] fy3-6-exp-koe-2-390 (Alkutila box, also koe 1) — untouched text shows "20 °C", "90 °C" and "4190 J/(kg·K)" as plain text beside LaTeX masses — set them as inline maths when the file is next edited.
+- [Minor] sim chart, koe 2 (start 90 °C) — the top gridline and tick are 80, and the start point and axis rise above them — extend the ticks to 100.
+- [Minor] checks.txt — "FAIL layout 360 px" (session browser, not the CI image) gives no detail and I could not rerun it; the changed click listener draws nothing, so it is unlikely to be the cause — rerun in the CI image before the gate.
 
 ## Checked
-- Delta: sim.js drawing only (backdrop, gradient vessel and water, shaded body, new heat-flow arrows, chart card, glow curves, pulsing markers); lesson.md and pictures are teacher-approved figures, unchanged by me.
-- Opened: extra-fy3-6-alku-390, ajo-1s-390, loppu-390, kylma-kappale-1s-390 and -360, fy3-6-sim-1280.
-- Hot body (red, arrows out) and cold body (arrows in, water turns yellow) both read clearly; arrow length shrinks with the temperature difference. Blue water curve vs orange body curve are distinct and have a legend. Axis labels use LaTeX with units. The chart layout survived at 360, 390 and 1280 px; the controls below are intact. Decimal comma kept.
+- Delta: only the Upota button's event binding in sim.js (and the sim test file); no drawn change.
+- Opened: fy3-6-sim-390, sim-t25-390, sim-t50-390, sim-t100-390, sim-1280, sim-t50-1280, lab-1280-1, exp-koe-2-390-1.
+- The button starts the run at 390 and 1280 px: curves, thermometer values and heat arrows progress to the equilibrium line; layout, controls and readout are intact, also beside the experiments.
+- Not checked: 360 px (no capture).
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 4
