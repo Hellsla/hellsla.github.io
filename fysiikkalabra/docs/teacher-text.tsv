@@ -693,17 +693,13 @@ date	lang	id	file	before	after	source
 2026-12-23	fi-easy	fy6-15	content/fi-easy/FY6/fy6-15/lesson.md	97182062bdec260b	598d7283d2d9a668	B 845 (docs/hyvaksynnat.md, opettaja 2026-12-23 "Hyväksyn kaikki")
 2026-12-23	fi-easy	fy6-16	content/fi-easy/FY6/fy6-16/inquiry.json	b92e27d678cc8041	02decd252f11a2e5	B 845 (docs/hyvaksynnat.md, opettaja 2026-12-23 "Hyväksyn kaikki")
 2026-12-23	fi	fy6-4	content/fi/FY6/fy6-4/lesson.md	dafd8c18f85dcb86	6aa6ae0f95b9e361	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
-2026-12-23	en	fy6-4	content/en/FY6/fy6-4/figures.json	74fce9fbdf93a0fc	5292ee2e8117be7a	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	en	fy6-4	content/en/FY6/fy6-4/lesson.md	c280225f03929e0f	0a3bffe8a3e5d26a	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
-2026-12-23	fi-easy	fy6-4	content/fi-easy/FY6/fy6-4/figures.json	2acd7e5babd6474b	23889b5795eb1dbc	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy6-4	content/fi-easy/FY6/fy6-4/lesson.md	5a5b7d8e5cf5c5de	1d219cca84e9f60e	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	fi	fy6-9	content/fi/FY6/fy6-9/lesson.md	d09102921c08ebb3	4dbe19de48983623	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	en	fy6-9	content/en/FY6/fy6-9/lesson.md	c1dfdad777010635	3d15dc9e5473515c	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy6-9	content/fi-easy/FY6/fy6-9/lesson.md	fc1ea64fd5e99421	fde621b56eacc92b	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	fi	fy6-10	content/fi/FY6/fy6-10/lesson.md	b1e8da342c3bdedc	77ee44bc2d33493e	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
-2026-12-23	en	fy6-10	content/en/FY6/fy6-10/figures.json	822409c3f18766ab	d7b2ce8bf9e640d7	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	en	fy6-10	content/en/FY6/fy6-10/lesson.md	0261f17604701ce7	d403fbc1bb1f8dac	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
-2026-12-23	fi-easy	fy6-10	content/fi-easy/FY6/fy6-10/figures.json	de654d469e4ff922	3bab07d57b6f2dd2	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy6-10	content/fi-easy/FY6/fy6-10/lesson.md	97d6c889b9564e25	0193d613bc766292	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	fi	fy6-16	content/fi/FY6/fy6-16/lesson.md	f1c787d5bfbcc118	af45cd34dd74b6ec	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	en	fy6-16	content/en/FY6/fy6-16/lesson.md	c79ad4be647c6589	a8f54d16099762b5	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
@@ -711,7 +707,6 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy6-4	content/fi/FY6/fy6-4/lesson.md	dafd8c18f85dcb86	c7ec0be8a4a2634a	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md; kuvan nimiön siirto tai lyhennys asettelulöydökseen: Pysyvä hyväksyntä A2
 2026-12-23	en	fy6-4	content/en/FY6/fy6-4/lesson.md	c280225f03929e0f	63a2c6364fb656cf	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md; kuvan nimiön siirto tai lyhennys asettelulöydökseen: Pysyvä hyväksyntä A2
 2026-12-23	fi-easy	fy6-4	content/fi-easy/FY6/fy6-4/lesson.md	5a5b7d8e5cf5c5de	bb990f131199bb99	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md; kuvan nimiön siirto tai lyhennys asettelulöydökseen: Pysyvä hyväksyntä A2
-2026-12-23	en	fy6-9	content/en/FY6/fy6-9/lesson.md	c1dfdad777010635	d54fd55e6c261be8	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md; kuvan nimiön siirto tai lyhennys asettelulöydökseen: Pysyvä hyväksyntä A2
 2026-12-23	fi	fy6-10	content/fi/FY6/fy6-10/lesson.md	37ae56658de596e8	dbbb7ab67d80cb7f	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	en	fy6-10	content/en/FY6/fy6-10/lesson.md	818032f861b2c14b	2242ee9058565865	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy6-10	content/fi-easy/FY6/fy6-10/lesson.md	6a5f76f7c5e1c4d4	57810864a061a1c5	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
