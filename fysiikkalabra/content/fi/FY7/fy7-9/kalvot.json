@@ -44,7 +44,7 @@
      ],
      "notes": "Kysy: säteileekö tasaisella nopeudella suoraan liikkuva varaus? Ei: sen kentät kulkevat mukana."},
 
-    {"type": "muistiinpano", "id": "spektri", "title": "Sähkömagneettinen spektri", "pen": false,
+    {"type": "teoria", "id": "spektri", "title": "Sähkömagneettinen spektri", "pen": false,
      "left": [
        {"fig": "kalvo/spektri", "f": false},
        {"p": "Lajit eroavat vain **aallonpituudeltaan** ja taajuudeltaan. Rajat eivät ole jyrkkiä. Kuva ei ole mittakaavassa."}

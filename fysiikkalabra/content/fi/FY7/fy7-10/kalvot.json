@@ -26,7 +26,7 @@
      ],
      "right": [{"fig": "kalvo/interface", "f": false}]},
 
-    {"type": "muistiinpano", "id": "heijastus", "title": "Heijastuslaki", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "heijastus", "title": "Heijastuslaki", "cols": "c46", "pen": false,
      "left": [
        {"math": "\\beta = \\alpha_1", "main": true, "f": false},
        {"p": "Tuleva säde, heijastunut säde ja normaali ovat samassa tasossa."},
@@ -46,7 +46,7 @@
      ],
      "right": [{"fig": "kalvo/speeds", "f": false}]},
 
-    {"type": "muistiinpano", "id": "miksi", "title": "Miksi valo taittuu?", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "miksi", "title": "Miksi valo taittuu?", "cols": "c46", "pen": false,
      "left": [
        {"p": "Aaltorintamat ovat kohtisuorassa sädettä vastaan.", "f": false},
        {"p": "Rintaman toinen pää saapuu veteen ensin ja **hidastuu**, kun toinen kulkee vielä ilmassa."},

@@ -89,7 +89,7 @@
     {"type": "kokeile", "id": "aine", "title": "Kulma θ = 30°. Vaihda ympäröivää ainetta.", "poster": "fy7-12/fibre",
      "notes": "Aseta $\\theta = 30^\\circ$. Muuta $n_2$: $1{,}00$ (ilma), $1{,}33$ (vesi), $1{,}46$ (kuorilasi). Milloin valoa alkaa vuotaa?"},
 
-    {"type": "muistiinpano", "id": "kulkuaika", "title": "Valopulssin kulkuaika", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "kulkuaika", "title": "Valopulssin kulkuaika", "cols": "c46", "pen": false,
      "left": [
        {"p": "Aineessa valo etenee nopeudella $v = c : n$.", "f": false},
        {"math": "t = \\frac{s}{v} = \\frac{ns}{c}", "main": true},

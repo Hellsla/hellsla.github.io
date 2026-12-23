@@ -27,7 +27,7 @@
      "right": [{"fig": "fy7-1/cut-magnet", "crop": "30 8 480 286"}],
      "notes": "Kysy ennen neljättä kohtaa: mitä saadaan, kun magneetti katkaistaan? Vertaa sähkövarauksiin: ne voi erottaa, napoja ei."},
 
-    {"type": "muistiinpano", "id": "alkeisalueet", "title": "Ferromagnetismi ja alkeisalueet", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "alkeisalueet", "title": "Ferromagnetismi ja alkeisalueet", "cols": "c46", "pen": false,
      "left": [
        {"p": "Rauta, nikkeli ja koboltti ovat **ferromagneettisia**.", "f": false},
        {"p": "Niissä atomidipolit muodostavat **alkeisalueita**."},
@@ -51,7 +51,7 @@
      "right": [{"fig": "kalvo/nail"}, {"p": "Naulan magneetin puoleisesta päästä tulee $\\text{S}$, joten magneetti **vetää** naulaa."}],
      "notes": "Kysy ensin kuvasta: miksi viilaa on eniten navoilla? Jokainen hippu magnetoituu ja asettuu kentän suuntaiseksi."},
 
-    {"type": "muistiinpano", "id": "maa", "title": "Maan magneettikenttä", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "maa", "title": "Maan magneettikenttä", "cols": "c46", "pen": false,
      "left": [
        {"p": "Kenttä muistuttaa sauvamagneetin kenttää.", "f": false},
        {"p": "Maantieteellisen pohjoisnavan lähellä on mallin **etelänapa** $\\text{S}$."},

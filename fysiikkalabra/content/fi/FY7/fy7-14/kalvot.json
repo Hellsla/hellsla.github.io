@@ -23,7 +23,7 @@
      "right": [{"fig": "kalvo/film", "f": false}],
      "notes": "Valo tulee kohtisuoraan kalvoon. Säteet on piirretty vinoon vain, jotta ne erottuvat."},
 
-    {"type": "muistiinpano", "id": "matkaero", "title": "Optinen matkaero", "pen": false, "cols": "c46",
+    {"type": "teoria", "id": "matkaero", "title": "Optinen matkaero", "pen": false, "cols": "c46",
      "left": [
        {"p": "Aalto 2 kulkee kalvon läpi edestakaisin: lisämatka $2d$.", "f": false},
        {"p": "Kalvossa valo etenee nopeudella $c : n$, mutta taajuus ei muutu. Siksi aallonpituus on $\\lambda : n$."},
@@ -106,7 +106,7 @@
     {"type": "kokeile", "id": "sim", "title": "Milloin kalvo on musta? Muuta paksuutta $d$.", "poster": "fy7-14/bands",
      "notes": "Säätimet: Tilanne, paksuus $d$ ja aallonpituus $\\lambda$. Aseta $d = 0$, sitten $103\\,\\text{nm}$ ja $207\\,\\text{nm}$, kun $\\lambda = 550\\,\\text{nm}$. Vaihda lopuksi tilanteeksi pinnoite."},
 
-    {"type": "muistiinpano", "id": "pinnoite", "title": "Heijastuksenestopinnoite", "pen": false, "cols": "c46",
+    {"type": "teoria", "id": "pinnoite", "title": "Heijastuksenestopinnoite", "pen": false, "cols": "c46",
      "left": [
        {"p": "Ohut kalvo lasin pinnalla. **Molemmat** heijastukset kääntävät aallon.", "f": false},
        {"p": "Heikentävä ehto on siksi $2nd = (k + \\tfrac{1}{2})\\lambda$. Ohuin, $k = 0$:"},

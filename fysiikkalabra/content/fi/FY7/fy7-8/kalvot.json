@@ -32,7 +32,7 @@
      ],
      "right": [{"fig": "kalvo/trafo", "f": false}]},
 
-    {"type": "muistiinpano", "id": "vuo", "title": "Miksi vaihtovirta?", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "vuo", "title": "Miksi vaihtovirta?", "cols": "c46", "pen": false,
      "left": [
        {"p": "Jännite indusoituu vain, kun vuo **muuttuu**.", "f": false},
        {"p": "Akun tasavirta antaa vakiovuon, joten $U_2 = 0$."},
@@ -51,7 +51,7 @@
      ],
      "right": [{"fig": "kalvo/turns", "f": false}]},
 
-    {"type": "muistiinpano", "id": "teho", "title": "Teho säilyy, virta muuttuu", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "teho", "title": "Teho säilyy, virta muuttuu", "cols": "c46", "pen": false,
      "left": [
        {"p": "Ideaalinen muuntaja ei kuluta energiaa (resistiivinen kuorma):", "f": false},
        {"math": "U_1 I_1 = U_2 I_2"},

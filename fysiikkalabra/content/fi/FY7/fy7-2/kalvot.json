@@ -95,7 +95,7 @@
     {"type": "kokeile", "id": "kokeile-valitsin", "title": "Nopeusvalitsin: miten nopeampi hiukkanen kulkee?", "poster": "fy7-2/spectrometer",
      "notes": "Aseta protoni, $B = 0{,}15\\,\\text{T}$ paperista ulos, $E = 150\\,\\text{kV/m}$ ja $v = 1{,}0 \\cdot 10^{6}\\,\\text{m/s}$: rata on suora. Ennustakaa ja kokeilkaa sitten vauhdit $1{,}5$ ja $0{,}7$ ($\\cdot 10^{6}\\,\\text{m/s}$). Palauta vauhti $1{,}0 \\cdot 10^{6}\\,\\text{m/s}$ ennen alfahiukkasta ja vaihda sitten hiukkaseksi alfahiukkanen."},
 
-    {"type": "muistiinpano", "id": "massaspektrometri", "title": "Massaspektrometri", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "massaspektrometri", "title": "Massaspektrometri", "cols": "c46", "pen": false,
      "left": [
        {"p": "Valitsimesta tulevien ionien **vauhti tunnetaan**.", "f": false},
        {"p": "Toisessa kentässä $B_2$ ne kulkevat puoliympyrän."},

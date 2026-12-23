@@ -81,7 +81,7 @@
      "right": [{"fig": "kalvo/wire-p-v", "f": false}],
      "notes": "Järkevyys: $10\\,\\text{A}$:n johtimen kenttä on $1\\,\\text{cm}$:n päässä $200\\,\\mu\\text{T}$. Lähes kaksinkertainen virta ja nelinkertainen etäisyys antavat noin puolet siitä."},
 
-    {"type": "muistiinpano", "id": "kaami", "title": "Käämin kenttä", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "kaami", "title": "Käämin kenttä", "cols": "c46", "pen": false,
      "left": [
        {"p": "**Käämi** on kierukaksi kierretty johdin. Kierrosten kentät vahvistavat toisiaan sisällä.", "f": false},
        {"p": "Pitkän käämin sisällä kenttä on **lähes homogeeninen** ja akselin suuntainen."},

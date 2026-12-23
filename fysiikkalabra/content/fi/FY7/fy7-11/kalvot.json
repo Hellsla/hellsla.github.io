@@ -70,7 +70,7 @@
      "right": [{"fig": "kalvo/surface-sol", "f": false}],
      "notes": "Järkevyys: molemmat kulmat ovat alle tulokulman, ja violetin kulma on pienempi. Ero on alle puoli astetta. Kuvassa värien ero on liioiteltu."},
 
-    {"type": "muistiinpano", "id": "poikkeama", "title": "Prisma: kaksi taittumista", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "poikkeama", "title": "Prisma: kaksi taittumista", "cols": "c46", "pen": false,
      "left": [
        {"math": "\\alpha_2 + \\alpha_3 = A", "f": false},
        {"math": "\\delta = \\alpha_1 + \\alpha_4 - A", "main": true},
@@ -107,7 +107,7 @@
      "right": [{"fig": "kalvo/wave-sol", "f": false}],
      "notes": "Väri säilyy, koska taajuus säilyy, vaikka aallonpituus lyhenee."},
 
-    {"type": "muistiinpano", "id": "pisara", "title": "Sateenkaari syntyy pisaroissa", "cols": "c46", "pen": false,
+    {"type": "teoria", "id": "pisara", "title": "Sateenkaari syntyy pisaroissa", "cols": "c46", "pen": false,
      "left": [
        {"p": "1. Valo **taittuu** pisaraan.", "f": false},
        {"p": "2. Se **heijastuu** pisaran takapinnasta."},

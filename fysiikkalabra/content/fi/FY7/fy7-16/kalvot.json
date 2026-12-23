@@ -26,7 +26,7 @@
      ],
      "right": [{"img": "pics/fy7/induction-hob.webp", "alt": "Induktioliesi ja teräskattila keittoalueella.", "f": false}]},
 
-    {"type": "muistiinpano", "id": "muuntaja", "title": "Langaton laturi: muuntaja ilman rautasydäntä", "pen": false, "cols": "c46",
+    {"type": "teoria", "id": "muuntaja", "title": "Langaton laturi: muuntaja ilman rautasydäntä", "pen": false, "cols": "c46",
      "left": [
        {"p": "Alustassa **lähetinkäämi**, puhelimessa **vastaanotinkäämi**.", "f": false},
        {"p": "Vaihtovirta, noin $100$–$200\\,\\text{kHz}$, synnyttää vaihtuvan kentän."},
@@ -97,7 +97,7 @@
      "right": [{"fig": "kalvo/energy", "f": false}],
      "notes": "Yksi laitevertailu vuodelta 2020 (OneZero). Ero riippuu laturista, puhelimesta, lataustavasta ja kohdistuksesta. Kolikko tai avain välissä kuumenee pyörrevirtojen takia, joten laturi keskeyttää latauksen."},
 
-    {"type": "muistiinpano", "id": "kuitu", "title": "Kuituyhteys: valo kulkee lasissa", "pen": false, "cols": "c46",
+    {"type": "teoria", "id": "kuitu", "title": "Kuituyhteys: valo kulkee lasissa", "pen": false, "cols": "c46",
      "left": [
        {"p": "Tieto kulkee infrapunavalon **pulsseina** kuidun ytimessä.", "f": false},
        {"p": "Ytimen taitekerroin on hieman suurempi kuin kuoren."},

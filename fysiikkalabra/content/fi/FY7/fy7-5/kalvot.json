@@ -65,7 +65,7 @@
      "right": [{"fig": "kalvo/law", "f": false}],
      "notes": "Jos vuo muuttuu tasaisesti, jännite on vakio ja merkitään $e$. Suuntaa käsitellään luvussa Lenzin laki ja pyörrevirrat."},
 
-    {"type": "muistiinpano", "id": "kuvaaja", "pen": false, "title": "Jännite on vuon kuvaajan kulmakerroin", "cols": "c46",
+    {"type": "teoria", "id": "kuvaaja", "pen": false, "title": "Jännite on vuon kuvaajan kulmakerroin", "cols": "c46",
      "left": [
        {"p": "Käämi ($N = 10$) kulkee kenttäalueen läpi.", "f": false},
        {"p": "$\\Delta\\Phi : \\Delta t$ on kuvaajan $(t, \\Phi)$ **kulmakerroin**.", "f": "e"},
