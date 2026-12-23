@@ -100,7 +100,7 @@ R = \frac{R_1 R_2}{R_1 + R_2}
 ```
 Kun kaksi yhtä suurta vastusta kytketään rinnan, kokonaisresistanssi on puolet yhden vastuksen resistanssista.
 
-Kuvaajassa vastus $R_1 = 100\,\Omega$ pysyy samana ja $R_2$ muuttuu. Sarjaankytkennän kokonaisresistanssi kasvaa yhtä paljon kuin $R_2$ ja on aina vähintään $100\,\Omega$. Rinnankytkennän kokonaisresistanssi jää aina pienemmäksi kuin kumpikaan vastuksista; kun $R_2 = 100\,\Omega$, se on $50\,\Omega$.
+Kuvaajassa vastus $R_1 = 100\,\Omega$ pysyy samana ja $R_2$ muuttuu. Sarjaankytkennän kokonaisresistanssi kasvaa yhtä paljon kuin $R_2$ ja on aina vähintään $100\,\Omega$. Kun $R_2$ on suurempi kuin nolla, rinnankytkennän kokonaisresistanssi on pienempi kuin kumpikaan vastuksista; kun $R_2 = 100\,\Omega$, se on $50\,\Omega$.
 
 <svg data-fig="graph" viewBox="0 0 600 352" role="img" aria-label="Kuvaaja mittakaavassa: kokonaisresistanssi R ohmeina vastuksen R2 funktiona, kun toinen vastus R1 on 100 ohmia. Sarjaankytkennän suora nousee 100 ohmista 300 ohmiin, kun R2 kasvaa nollasta 200 ohmiin. Rinnankytkennän käyrä nousee nollasta noin 67 ohmiin ja pysyy aina 100 ohmin katkoviivan alapuolella; kohdassa R2 = 100 ohmia se on 50 ohmia." style="max-width:100%;font-size:24px">
   <line x1="192" y1="300" x2="192" y2="64" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

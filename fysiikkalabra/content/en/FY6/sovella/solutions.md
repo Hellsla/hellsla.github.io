@@ -202,12 +202,12 @@ The sum $$\begin{aligned} &16.7\,\text{W} + 8.3\,\text{W} + 5.0\,\text{W} \\ &= 
 **Substitution:** $R_\text{C} = \dfrac{(12\,\text{V})^2}{36\,\text{W}} = 4.0\,\Omega$ and $\dfrac{1}{R_\text{par}} = \dfrac{1}{6.0\,\Omega} + \dfrac{1}{12\,\Omega} + \dfrac{1}{4.0\,\Omega} = \dfrac{2 + 1 + 3}{12\,\Omega} = \dfrac{1}{2.0\,\Omega}$, so $R_\text{par} = 2.0\,\Omega$. The current is $I = \dfrac{12.0\,\text{V}}{0.80\,\Omega + 2.0\,\Omega} = \dfrac{12.0\,\text{V}}{2.8\,\Omega} = 4.3\,\text{A}$.
 **Answer:** $I \approx 4.3\,\text{A}$.
 
-The current exceeds both the rated current of the fuse, $3.15\,\text{A}$, and the permitted current of the cable, $4.0\,\text{A}$, so the third lamp should not be connected. Such a small excess does not necessarily blow the fuse for a long time (the operating time depends on the type of the fuse).
+The current exceeds both the rated current of the fuse, $3.15\,\text{A}$, and the permitted current of the cable, $4.0\,\text{A}$, so the third lamp should not be connected. Such a small excess does not necessarily blow the fuse for a long time (the operating time depends on the type of the fuse). The current is only about $1.4$ times the rated current of the fuse, so the fuse does not necessarily protect the cable at once.
 
 The voltage of the lamps is $R_\text{par} I = 2.0\,\Omega \cdot 4.3\,\text{A} \approx 8.6\,\text{V}$, so they shine dimmer than before.
 
 The fuse is chosen to protect the weakest part of the circuit, the cable: its rated current is lower than the permitted current of the cable, so that the cable does not warm up dangerously before the circuit is broken.
-**Reasonableness:** The third lamp reduces the resistance of the parallel connection from $4.0\,\Omega$ to $2.0\,\Omega$, so the current must increase from $2.5\,\text{A}$. Without a fuse, $0.80\,\Omega \cdot (4.3\,\text{A})^2 \approx 15\,\text{W}$ would be transferred to the cable as heat, almost three times the earlier $5.0\,\text{W}$.
+**Reasonableness:** The third lamp reduces the resistance of the parallel connection from $4.0\,\Omega$ to $2.0\,\Omega$, so the current must increase from $2.5\,\text{A}$. As long as the fuse has not blown, $0.80\,\Omega \cdot (4.3\,\text{A})^2 \approx 15\,\text{W}$ is transferred to the cable as heat, almost three times the earlier $5.0\,\text{W}$.
 
 The resistances of the lamps were calculated from the rated values, so the result is an estimate.
 
