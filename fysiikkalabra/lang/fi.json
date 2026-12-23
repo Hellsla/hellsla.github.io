@@ -3583,7 +3583,7 @@
     "review_meta": "{{pages}} sivua · A4 · {{size}}",
     "review_download": "Lataa FY9-teoriatiivistelmä (PDF)",
     "print_h": "Näin tulostat",
-    "print_2": "Tulosta A5-sivut vihkotulostuksena tai kaksi sivua arkille, taita ja nido käsin. Kuvat ovat värillisiä: nopeus, kiihtyvyys ja voima erottuvat väreistä."
+    "print_2": "Tulosta vihkotulostuksena (A4 vaaka, kaksipuolinen, käännä lyhyeltä reunalta), taita ja nido."
   },
   "korjaukset": {
     "title": "Korjausluettelo",
