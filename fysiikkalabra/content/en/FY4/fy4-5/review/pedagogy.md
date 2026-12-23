@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: deae64720f3f90de
+CONTENT-HASH: d63514d2cc0ed4a9
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json exp-1 intro — "Record at least at 0°, 30° and 60°" while the unreset sim shows 30° by default (fy4-5-lab-1280.png); the student must press Set up first. A short "Press Set up first" would save confusion. Low priority.
-- sim drawing (fy4-5-sim-t50-390.png) — at 390 px the free-body diagram is small: the symbols N, G, F are tiny and the sled rectangle occupies only a fifth of the panel. Enlarge the rectangle and labels in the narrow layout. The situation panel gets more room than the force diagram, which is the thing being taught.
-- sim drawing — the new scenery (hills, trees, clouds, ice shine) is decorative and quiet, and it never carries meaning; keep it that way (no colour for meaning other than red force and blue velocity). No change needed.
+- content/en/FY4/fy4-5/lesson.md:10 — "you learn that the net force determines the acceleration" refers to the prerequisite chapter — "you learned that".
+- content/en/FY4/fy4-5/inquiry.json:26 — the retrieval item says "sledge" throughout (lines 26-50), the rest of the lesson says "sled" — use "sled".
+- content/en/FY4/fy4-5/inquiry.json:442 — "Practise still further on three levels." is unidiomatic — "Practise more on three levels."
 
 ## Checked
-- Read the whole packet: the course goals, the slot, the lesson text, all of inquiry.json (hook, retrieval, two predictions, sim, both experiments, conclusion, interpret, find-the-error, select, transfer, three checks including the draw task), the exit ticket (3 questions), the sim-spec, the force-diagram standard and the capture list.
-- Opened: the before/after picture fy4-5-pari-390.png, the sim at 390 px with the run paused (fy4-5-sim-t50-390.png) and Tutki at 1280 px (fy4-5-lab-1280.png). I did not open the other captures, the English picture or the exercises (not mine).
-- Learning path: hook, predictions, experiment with a locked force and mass and a varied angle, a numeric question from the table, a conclusion, the theory, a staged example, tasks, checks. It fits one lesson and meets the slot goals, with a draw task (check-3) and all five fbd skills tagged.
-- The experiment can refute the predictions: N and a are measured at several angles, and the options' feedback names the vertical component.
-- The sim's drawing change does not change the pedagogy: the arrows are red, the velocity is blue and in the situation picture only, the components are dashed, and the force diagram is a rectangle with each force from its own point. Colour is not the only carrier (symbols and line style). Texts, controls and tasks are as before.
-- The sim's text sits behind the named boxes (How to use / Assumptions / How the calculation works); the wide layout puts the sim beside the experiment.
+- Read the whole packet: slot goals, lesson text, inquiry sequence, exit ticket, sim-spec, force-diagram standard. Exercises not judged (reviewed apart).
+- Learning path complete in English: hook, retrieval, two predictions, sim, experiments, conclusion, theory with the eight steps, staged example, error, select and transfer tasks, three checks with a draw task.
+- Predictions can be refuted by exp-1 (N and a at several angles); option feedback names the misconception.
+- fbd plan: identify, select, error, draw, equations all present; diagram before equations in the packet's solutions; no description or title gives away a task's answer.
+- Terms consistent: free-body diagram / situation diagram, normal force, tension, net force, components.
+- Captures taken from the existing preview at 390 and 1280 px: theory figures, option figures, elevator and error figures carry English labels and are legible; the buoyancy subscript is F_b.
+- Sim at 390 px: English controls, readout and legend; nothing clipped; build mode's Check gives English feedback. Text sits behind the named boxes.
+- Readout values match the feedback (N = 146 N, a = 4.33 m/s², decimal point).
 - Hash at start and end equal.

@@ -1,17 +1,21 @@
-VERDICT: PASS
-CONTENT-HASH: a102e18532ecd6fe
+VERDICT: FAIL
+CONTENT-HASH: 2789fa00b18b1e46
 
 ## Blocking
+- lesson.md:39 — **B** (ehto puuttuu): "Jokainen pinta, jota kappale koskettaa, aiheuttaa tukivoiman ja kitkan." Väite on yleinen, mutta kitka syntyy vain, kun kappale liukuu tai pyrkii liukumaan pinnan suhteen. Lause on ristiriidassa luvun oman kuvan "suunnat" (lattialla lepäävä laatikko ja kattoa vasten painuva pallo: ei kitkaa), check-1:n kirjan ja simulaation kitkattoman jään kanssa. Ohjetta seuraava opiskelija piirtää lepäävään kirjaan keksityn voiman. Suomenkielisessä luvussa kohta on luettelo etsittävistä voimista, ei väite. — Korjaus: "Jokainen pinta, jota kappale koskettaa, voi aiheuttaa tukivoiman ja kitkan. Kitka syntyy vain, kun kappale liukuu tai yrittää liukua pinnan suhteen."
 
 ## Polish
-- assets/sims/fy4/fy4-5/sim.js:163–164 (`arrow`): the head's white edge, stroked 3 px wide with round joins, reaches about 1,5 px past the tip at L, so a force looks about 1,5 px (≈ 4 N at S = 0,34) longer than it is. If exact length matters, draw the white edge on the shaft only, or pull the head back by 1,5 px.
+- lesson.md:39 — "Ilma tai vesi aiheuttaa vastuksen ja nosteen": samassa korjauksessa "voi aiheuttaa", koska paikallaan olevaan kappaleeseen ei vaikuta vastusta ja vaihe 3 rajaa ilmanvastuksen piirtämistä.
+- inquiry.json:123 — "vetämällä sen kärkeä": työnnössä tartuntakohta on nuolen alkupäässä, koska nuoli päättyy kahvan kulmaan; "nuolen vapaata päätä" sopii molempiin.
 
 ## Checked
-- Read the whole packet: course, slot, glossary, lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, the guardrails and docs/force-diagrams.md with its reviewer checklist.
-- `git diff origin/main...HEAD -- assets/sims/fy4/fy4-5/sim.js`: only the drawing changed (scenery, sled and rope styling, white edges, the arrow head). `forces()`, `simState`, the adapter, the controls and the texts did not change.
-- Arrow lengths after the change: the tip still sits at L = |vec|·S, the shaft ends at L − 0,8·hl, and the head shrinks for short forces. The scale and the points of application are unchanged.
-- In the situation picture, the velocity is still a thin blue arrow beside the sled. The scenery adds no force-like mark. The force diagram still shows only the rectangle and red forces, with no point particle anywhere.
-- Recomputed in one script: the worked example (a = 2,96 m/s², N = 71,8 N, T_y = 45,9 N, 5,5 m/s² without friction); exp-1 at 0°, 30° and 60° (N = 196, 146, 110 N; a = 5,0, 4,33, 2,5 m/s²; F_y = 50 N; the mistakes 146 and 87); exp-2 (N = 246 N at 30°); pred-1 and pred-2 feedback (98 N, 50 N); interpret (4,886 N; the mistakes 5,9 and 6,9; F_μ = 1,7 N); siirto (22,62 N; 19,62, 16,62, 3,0); check-2 (51,22 N; 39,24, 61,05, 102,4); check-3 (F_μ = 52 N, N = 148 N). All agree with the lesson.
-- The lift-off limit: at most 150 N · sin 80° = 148 N, which is less than G = 196 N, so N > 0 holds for every setting, as the model text says.
-- The 1280 px simulation screenshot: the readout G = 196 N, N = 146 N, a = 4,33 m/s² at 30° matches the model, and the arrows are in proportion.
-- Correct options, distractor feedback, the exit ticket and the force-diagram checklist all hold (no third-law pair on one diagram, components dashed, equations from the diagram).
+- Omilla kaavoilla laskettu esimerkki: 2,961 m/s², 71,83 N, T_y 45,9 N, ilman kitkaa 5,46 m/s².
+- Laskettu koe 1 (F_y 50 N, N 146,2 N), ennusteiden palautteet, jousivaaka 4,886 N, kala 22,62 N, kyltti 51,22 N, check-3 52,0 N ja 147,7 N sekä virhearvot. Kaikki täsmäävät.
+- Simulaatio ajettu fi-easy-esikatselussa kulmilla 0°, 30° ja 60°: vedossa N = 196,2, 146,2 ja 109,6 N, työnnössä 196,2, 246,2 ja 282,8 N; a = 5,0, 4,33 ja 2,5 m/s².
+- Pulkka ei nouse jäästä: N on vähintään 48 N.
+- Rakenna itse -tila vertaa voimia, suuntia ja pituusjärjestystä malliin oikein; kitka ja "liikevoima" hylätään.
+- Uudet testit eivät löysennä fysiikan tarkistuksia; |F_y|:n piilotus ei muuta `simState`-arvoja.
+- Kokeissa muuttuu vain kulma.
+- Jokaisessa valinnassa on yksi oikea vaihtoehto, ja palautteet ovat oikein.
+- Voimakuviot katsottu: suunnat, pituussuhteet ja vaikutuskohdat ovat oikein.
+- Hero-kuva vastaa uutta kuvausta.

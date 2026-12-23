@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a102e18532ecd6fe
+CONTENT-HASH: 2789fa00b18b1e46
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json simulaatio "model" — "Voima on niin pieni, ettei pulkka nouse jäästä" is true only for the sim's range and is not a model assumption the student can check; consider "Pulkka pysyy aina jäällä." (minor wording).
-- Sim at 360 px (fy4-5-koko-360.png) — the situation picture is a narrow column (about 120 px wide), so the new trees, cloud and snow shadow are tiny. They do not hide the sled or the rope, but they add little there. No action needed.
-- Voimakuvio in the sim — N and G cross the rectangle from its bottom edge and its centre, side by side. The forces are legible and unchanged by this edit. A later pass could start N at the contact surface only, as the theory figures do.
+- content/fi-easy/FY4/fy4-5/inquiry.json:357 — oikea vaihtoehto "Voimaa $\overline{F}$ ei ole" kuulostaa siltä, ettei nuolta ole kuviossa — "Voima $\overline{F}$ ei kuulu kuvioon: mikään kappale ei enää työnnä laatikkoa."
+- content/fi-easy/FY4/fy4-5/inquiry.json:473 — "Kauppaa varten tehty kyltti" on raskas ilmaus — "Kaupan kyltti roikkuu kahden yhtä pitkän vaijerin varassa."
+- content/fi-easy/FY4/fy4-5/lesson.md:43 — "Kitkan nuoli alkaa kosketuspinnan kulmasta kappaleen ulkopuolelle tai päättyy siihen." on vaikea — "Kitkan nuoli alkaa tai päättyy kosketuspinnan kulmassa. Nuoli on kappaleen ulkopuolella."
 
 ## Checked
-- Read the whole packet: course goals, lesson.md, inquiry.json (hook, kertaus, both predictions, sim texts, exp-1, exp-2, conclusion, interpret, reflect, example, error, select, transfer, tehtävät, the three checks, exit), exit-ticket.json, sim-spec.md and the fbd standard. The exercise set is outside this review.
-- Context: only sim.js drawing changed. The before/after pictures (360/390/1280 px, five states) and the captures fy4-5-sim-t25-390 and fy4-5-koko-360 were opened.
-- The scenery (sky, trees, ice gloss, sled shadow) sits only in the situation picture. The force diagram is unchanged: white background, rectangle, red force arrows with overlined symbols, dashed components, same layout and scale.
-- Velocity stays a thin blue arrow in the situation picture and is not a force. The readout and the legend agree with the picture.
-- The new scenery does not hide the rope, the velocity arrow or the readout. The sled and the rope have more contrast than before. Colour is never alone: the symbols and the dashes carry the meaning.
-- Texts, controls, readout and task logic are unchanged. The experiments still refute the predictions (N < G and a falling with alpha), and the sim model values are the ones the feedback quotes: N=146, Fx=87, a=4,33.
-- Phone: 390 and 360 px captures show nothing clipped. The controls and the readout are understandable.
-- Learning path, force-diagram plan (identify, select, error, draw, equations), staged example and exit ticket were not touched by the change and still fit the slot.
+- Read the whole packet: slot goals, lesson text, inquiry sequence, exit ticket, sim-spec, force-diagram standard. Exercises not judged (reviewed apart).
+- Easy Finnish: short sentences, terms explained at first use (voima, kokonaisvoima, vektorisumma, kohtisuora, tukivoima, komponentti); glossary terms kept; no meaning lost in the parts compared with the goals.
+- Learning path complete: predictions before evidence, experiment with locked force and mass, conclusion, theory with eight steps, staged example, error, select, transfer and draw tasks.
+- exp-1 can refute both predictions; option feedback names the misconception.
+- fbd plan: all five skills present; no description or title gives away a task's answer.
+- Captures taken from the existing preview at 390 and 1280 px: theory, option, elevator and error figures legible, labels in Finnish.
+- Sim at 390 and 1280 px: nothing clipped, decimal comma, controls and readout understandable, build mode's Check gives easy-Finnish feedback; text sits behind the named boxes.
+- Readout values match the feedback (N = 146 N, a = 4,33 m/s²).
+- Hash at start and end equal.
