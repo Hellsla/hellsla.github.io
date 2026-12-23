@@ -855,7 +855,7 @@
     "**Kuvasta:** Etäisyydellä $2{,}0\\,\\text{m}$ potentiaali on $V_1 = 600\\,\\text{V}$ ja etäisyydellä $3{,}0\\,\\text{m}$ se on $V_2 = 400\\,\\text{V}$.",
     "**Periaate ja ratkaisu symbolisesti:** Kehon yli vaikuttaa askeljännite $U = V_1 - V_2$. Ohmin lain mukaan virta on $I = \\dfrac{U}{R} = \\dfrac{V_1 - V_2}{R}$.",
     "**Sijoitus:** $U = 600\\,\\text{V} - 400\\,\\text{V} = 200\\,\\text{V}$ ja $I = \\dfrac{200\\,\\text{V}}{4000\\,\\Omega} = 0{,}050\\,\\text{A} = 50\\,\\text{mA}$.",
-    "**Järkevyys:** $50\\,\\text{mA}$ on vaarallisen suuri virta. Siksi pudonnutta johtoa lähestytään pienin askelin tai hypyin jalat yhdessä."
+    "**Järkevyys:** $50\\,\\text{mA}$ on vaarallisen suuri virta. Siksi pudonneen johdon luota poistutaan pienin askelin tai tasajalkaa hyppien, jalat yhdessä."
    ]
   },
   {
