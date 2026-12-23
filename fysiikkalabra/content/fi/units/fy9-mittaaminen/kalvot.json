@@ -2,7 +2,7 @@
  "title": "Mittaaminen, epävarmuus ja kuvaajat",
  "calc": {"tb": "(8.1+8.7+8.4+8.2+8.6)/5", "dt": "(8.7-8.1)/2", "Q": "1.50/8.4", "Qmax": "1.50/8.1", "Qmin": "1.50/8.7", "dQ": "(1.50/8.1-1.50/8.7)/2"},
  "slides": [
-  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-mittaaminen/hero", "keys": ["Tulos epävarmuuksineen", "Suora ja kulmakerroin", "Linearisointi, tangentti ja pinta-ala"],
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "kalvo/hero", "keys": ["Tulos epävarmuuksineen", "Suora ja kulmakerroin", "Linearisointi, tangentti ja pinta-ala"],
    "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
 
   {"type": "ennusta", "id": "ennuste", "title": "Kumpi tapa antaa tarkemman jaksonajan?", "cols": "c46",

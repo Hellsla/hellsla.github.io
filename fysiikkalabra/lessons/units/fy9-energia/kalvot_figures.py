@@ -162,7 +162,7 @@ def hydro_flow():
 def fridge():
     f = Fig("kal-en-jaakaappi", 480, "Keittiössä jääkaappi, jonka ovi on auki. Jääkaappi ottaa sähköä, imee lämpöä edestä ja "
             "luovuttaa lämpöä takaa keittiöön.", size=34)
-    f.rect(20, 20, 560, 440, "#fbfaf6", RULE, 3, 14)
+    f.rect(20, 20, 560, 440, "none", RULE, 3, 14)
     f.rect(230, 80, 150, 300, WHITE, INK, 4, 12)
     f.path("M230,90 L120,130 L120,380 L230,370 Z", ALUMINIUM, INK, 4)
     for y in (160, 240, 320): f.line(240, y, 370, y, MUTED, 3)

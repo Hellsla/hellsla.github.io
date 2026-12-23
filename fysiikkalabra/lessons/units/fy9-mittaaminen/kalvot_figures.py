@@ -2,6 +2,7 @@
 are; the new ones keep the page's colours: data blue, fitted line ink, highlights orange."""
 import importlib.util
 import pathlib
+import re
 from figlib import (Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, COLD, COLD_LIGHT, GOOD, GOOD_LIGHT,
                     SAND, SAND_LIGHT, ALUMINIUM, IRON, WATER, WATER_LIGHT)
 from figlib import Axes
@@ -178,7 +179,16 @@ def growth():
     return f.svg()
 
 
-FIGURES = {"tunnista": tunnista, "pendulum": pendulum, "slope-points": slope_points, "bad-graph": bad_graph, "ruler": ruler,
+def hero():
+    """The unit's opening picture without its wall: a slide picture has no background of its own (teacher, B 825)."""
+    spec = importlib.util.spec_from_file_location("kal_hero_mittaaminen", pathlib.Path(__file__).with_name("figures.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    svg, n_walls = re.subn(r'(<rect x="0" y="0" width="1200" height="600" fill=")#\w+(")', r"\1none\2", mod.FIGURES["hero"]())
+    assert n_walls == 1
+    return svg
+
+
+FIGURES = {"hero": hero, "tunnista": tunnista, "pendulum": pendulum, "slope-points": slope_points, "bad-graph": bad_graph, "ruler": ruler,
            "tap": tap, "times": times, "growth": growth, "range": _fy("fy1-3", "range-half"),
            "errors": _fy("fy1-3", "error-types"), "slope": _fy("fy1-4", "slope"), "tangent": tangent,
            "linearise": _own("linearisointi"), "anatomy": _own("anatomia")}

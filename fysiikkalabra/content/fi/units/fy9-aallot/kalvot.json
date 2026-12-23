@@ -2,7 +2,7 @@
  "title": "Värähtely, aallot ja ääni",
  "calc": {"T": "2*pi*sqrt(0.40/25)", "vm": "0.060*sqrt(25/0.40)", "w2": "25/0.40"},
  "slides": [
-  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-aallot/hero", "keys": ["Värähtelijät", "Aallot ja interferenssi", "Ääni"],
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "kalvo/hero", "keys": ["Värähtelijät", "Aallot ja interferenssi", "Ääni"],
    "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
 
   {"type": "ennusta", "id": "ennuste", "title": "Taajuus kaksinkertaistetaan. Mitä aallolle käy?",

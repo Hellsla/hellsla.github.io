@@ -1,6 +1,9 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in the page's figures:
 velocity blue, wave blue-green, force red; axes ink or muted."""
 import importlib.util, math, pathlib
+import pathlib
+import importlib.util
+import re
 from figlib import Fig, Axes, INK, MUTED, WHITE, RULE, COLD, COLD_LIGHT, GOOD, GOOD_LIGHT, IRON, SAND, SAND_LIGHT, WATER, WATER_LIGHT, n
 from fbd import VELOCITY
 
@@ -199,7 +202,7 @@ def interference():
 def media():
     f = Fig("kal-aa-aineet", 520, "Sama 3,0 kHz vihellys ilmassa ja vedessä yhden metrin matkalla. Ilmassa aallonpituus on lyhyt, "
             "vedessä pitkä.", size=40)
-    for y, cycles, lab, back in ((150, 8.82, r"\text{ilma } 340\,\text{m/s}: \lambda \approx 0{,}11\,\text{m}", "#f8f6f0"),
+    for y, cycles, lab, back in ((150, 8.82, r"\text{ilma } 340\,\text{m/s}: \lambda \approx 0{,}11\,\text{m}", "none"),
                                  (390, 2, r"\text{vesi } 1500\,\text{m/s}: \lambda \approx 0{,}50\,\text{m}", WATER_LIGHT)):
         f.rect(20, y - 70, 560, 140, back, RULE, 3, 10)
         if cycles > 3: _sine(f, 40, 560, y, 45, cycles, INK, 6)
@@ -213,6 +216,15 @@ def media():
     return f.svg()
 
 
-FIGURES = {"seisova": standing, "interf": interference, "aineet": media, "tunnista": tunnista, "opt-same": opt_same, "opt-half": opt_half, "opt-double": opt_double, "kuvaajat": graphs,
+def hero():
+    """The unit's opening picture without its wall: a slide picture has no background of its own (teacher, B 825)."""
+    spec = importlib.util.spec_from_file_location("kal_hero_aallot", pathlib.Path(__file__).with_name("figures.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    svg, n_walls = re.subn(r'(<rect x="0" y="0" width="1200" height="330" fill=")#\w+(")', r"\1none\2", mod.FIGURES["hero"]())
+    assert n_walls == 1
+    return svg
+
+
+FIGURES = {"hero": hero, "seisova": standing, "interf": interference, "aineet": media, "tunnista": tunnista, "opt-same": opt_same, "opt-half": opt_half, "opt-double": opt_double, "kuvaajat": graphs,
            "kaiku": echo, "kaiku-q": lambda: echo(True), "doppler": doppler, "jousi": spring, "putket": tubes,
            "xt": xt}

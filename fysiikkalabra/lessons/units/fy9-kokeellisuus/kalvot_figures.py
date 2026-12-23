@@ -1,6 +1,9 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"): measurement data ink and blue,
 fitted lines orange, reference values green. A part that answers a slide's question is its own step ("x")."""
 import math
+import pathlib
+import importlib.util
+import re
 from figlib import (Fig, Axes, INK, MUTED, WHITE, GOOD, GOOD_LIGHT, COLD, COLD_LIGHT, HOT, HEAT, HEAT_LIGHT,
                     ALUMINIUM, METAL_EDGE, COPPER)
 
@@ -145,5 +148,14 @@ def intercept():
     return f.svg()
 
 
-FIGURES = {"tunnista": tunnista, "target": target, "clock": clock, "slope": slope, "interval": interval,
+def hero():
+    """The unit's opening picture without its wall: a slide picture has no background of its own (teacher, B 825)."""
+    spec = importlib.util.spec_from_file_location("kal_hero_kokeellisuus", pathlib.Path(__file__).with_name("figures.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    svg, n_walls = re.subn(r'(<rect x="0" y="0" width="1200" height="600" fill=")#\w+(")', r"\1none\2", mod.FIGURES["hero"]())
+    assert n_walls == 1
+    return svg
+
+
+FIGURES = {"hero": hero, "tunnista": tunnista, "target": target, "clock": clock, "slope": slope, "interval": interval,
            "pendulum": pendulum, "times": times, "spring": spring, "intercept": intercept}

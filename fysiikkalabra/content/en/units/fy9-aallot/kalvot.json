@@ -2,7 +2,7 @@
  "title": "Oscillation, waves and sound",
  "calc": {"T": "2*pi*sqrt(0.40/25)", "vm": "0.060*sqrt(25/0.40)", "w2": "25/0.40"},
  "slides": [
-  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · review", "fig": "fy9-aallot/hero", "keys": ["Oscillators", "Waves and interference", "Sound"],
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · review", "fig": "kalvo/hero", "keys": ["Oscillators", "Waves and interference", "Sound"],
    "notes": "Review lesson: prediction, summary, recognising the model, common mistakes, one worked example and discussion."},
 
   {"type": "ennusta", "id": "ennuste", "title": "The frequency is doubled. What happens to the wave?",

@@ -2,7 +2,7 @@
  "title": "Kokeellinen työ ja sen arviointi",
  "calc": {"tm": "(14.21+14.35+14.28+14.19+14.32)/5", "dt": "(14.35-14.19)/2", "T": "tm/10", "dT": "dt/10", "eps": "dt/tm*100", "g": "4*pi**2*0.505/T**2"},
  "slides": [
-  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "fy9-kokeellisuus/hero", "keys": ["Koesuunnitelma", "Tulos ja epävarmuus", "Virhelähteet ja johtopäätös"],
+  {"type": "title", "id": "otsikko", "eyebrow": "FY9 · kertaus", "fig": "kalvo/hero", "keys": ["Koesuunnitelma", "Tulos ja epävarmuus", "Virhelähteet ja johtopäätös"],
    "notes": "Kertaustunti: ennuste, tiivistys, tunnistaminen, yleiset virheet, yksi laskettu esimerkki ja pohdinta."},
 
   {"type": "ennusta", "id": "ennuste", "title": "Mitä virheitä toistaminen pienentää?", "cols": "c46",
