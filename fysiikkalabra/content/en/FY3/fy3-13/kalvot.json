@@ -1,0 +1,447 @@
+{
+ "title": "Determining absolute zero",
+ "calc": {
+  "k": "(138.0-101.3)/100"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 13",
+   "fig": "kalvo/title",
+   "keys": [
+    "Linear dependence $p(\\theta)$",
+    "**Extrapolation**",
+    "**Measurement uncertainty**"
+   ],
+   "notes": "Ask about the picture: what is on the axes, and what would happen to the pressure in colder conditions, at the question mark?"
+  },
+  {
+   "type": "pohdi",
+   "id": "herata",
+   "title": "How cold can it get?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "As air cools, its pressure in a tyre decreases.",
+     "f": false
+    },
+    {
+     "p": "Could the pressure keep decreasing if the cooling continued?",
+     "f": false
+    },
+    {
+     "p": "A school laboratory rarely gets below $-20\\,{}^\\circ\\text{C}$."
+    },
+    {
+     "p": "Still, the **lowest possible temperature** can be determined from measurements made at ordinary temperatures."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lab",
+     "f": false
+    }
+   ],
+   "notes": "Let pairs suggest a way before the reveal."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "How does the pressure behave when a gas is cooled?",
+   "left": [
+    {
+     "p": "A dilute gas in a sealed rigid container. Solid line: measured range. Dashed line: prediction.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the pressure decreases steadily along a straight line and would be zero well below $0\\,{}^\\circ\\text{C}$."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. A: the pressure is not proportional to the Celsius temperature. C and D: the pressure of a dilute gas decreases by the same amount for every degree, so the graph does not become shallower or level off. Learned earlier: pressure is proportional to the kelvin temperature."
+  },
+  {
+   "type": "tilanne",
+   "id": "koe",
+   "title": "Gas thermometer",
+   "box": "Experimental set-up",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A sealed rigid flask: the **volume** and the **amount of gas** do not change.",
+     "f": false
+    },
+    {
+     "p": "The temperature $\\theta$ is read from a thermometer in the water bath."
+    },
+    {
+     "p": "The pressure $p$ is read from a pressure gauge as the bath warms up."
+    },
+    {
+     "p": "Now the pressure depends only on temperature."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/thermometer",
+     "f": false
+    }
+   ],
+   "notes": "Ask: why must the flask be sealed and rigid?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "nollapiste",
+   "title": "Absolute zero",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Absolute zero** $0\\,\\text{K} = -273.15\\,{}^\\circ\\text{C}$ is the lowest possible temperature.",
+     "f": false
+    },
+    {
+     "p": "In the ideal gas model, the pressure would be zero there: the average kinetic energy of the particles is at its lowest."
+    },
+    {
+     "p": "**Extrapolation:** the line is extended beyond the measurement range, into a region where nothing has been measured."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/extrapolation",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "pisteet",
+   "title": "Which line describes the measurement better?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The uncertainty of the pressure reading is $\\pm 1\\,\\text{kPa}$ (vertical bars).",
+     "f": false
+    },
+    {
+     "p": "**B.** The variation of the points up and down is caused by **measurement uncertainty**."
+    },
+    {
+     "p": "The line is drawn through the middle of the group of points and through the uncertainty bars, not necessarily through every point."
+    },
+    {
+     "p": "Measurement uncertainty is not usually an absolute maximum possible deviation."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-lines",
+     "f": false
+    },
+    {
+     "p": "Schematic picture: the scatter is exaggerated.",
+     "f": false
+    }
+   ],
+   "notes": "Ask for a justification before the reveal."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Temperature at zero pressure",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A dilute gas, a **sealed rigid container**, within the measurement range:",
+     "f": false
+    },
+    {
+     "math": "p = p_0 + k\\theta",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "k = \\frac{p_2 - p_1}{\\theta_2 - \\theta_1}"
+    },
+    {
+     "p": "When the line is extended to $p = 0$:"
+    },
+    {
+     "math": "\\theta_0 = -\\frac{p_0}{k}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$p_0$",
+       "pressure at $0\\,{}^\\circ\\text{C}$ (kPa)"
+      ],
+      [
+       "$k$",
+       "slope (kPa/°C)"
+      ]
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/formula",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "epavarmuus",
+   "title": "Uncertainty from the limit lines",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Draw the **steepest** and the **shallowest** line that still pass through all the uncertainty bars.",
+     "f": false
+    },
+    {
+     "p": "Calculate the temperature at zero pressure for each."
+    },
+    {
+     "math": "\\Delta\\theta_0 = \\frac{\\theta_{0,\\text{max}} - \\theta_{0,\\text{min}}}{2}",
+     "main": true
+    },
+    {
+     "p": "Result: $\\theta_0 \\pm \\Delta\\theta_0$, where $\\theta_0$ is the value from the best-fit line."
+    },
+    {
+     "p": "The interval is an estimate, not a guaranteed limit."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fan",
+     "f": false
+    },
+    {
+     "p": "Schematic picture, not to scale.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "tarkkuus",
+   "title": "How precisely can absolute zero be found?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The uncertainty of the pressure is about $1\\,\\%$ of the reading.",
+     "f": false
+    },
+    {
+     "p": "**A** to within less than a degree",
+     "f": false
+    },
+    {
+     "p": "**B** to within a few degrees",
+     "f": false
+    },
+    {
+     "p": "**C** to within tens of degrees",
+     "f": false
+    },
+    {
+     "p": "**C.** The **effect of a small error** in the slope of the line **grows along the extension**, the farther you extend it."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/far",
+     "f": false
+    }
+   ],
+   "notes": "Vote A, B or C. We return to the value in the example."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim",
+   "title": "Where is absolute zero?",
+   "box": "Example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Example data (calculated from the model, scatter added): the pressure of the air in a sealed flask in the range $10\\ldots 100\\,{}^\\circ\\text{C}$. Points on the best-fit line: $(0\\,{}^\\circ\\text{C};\\ 101.3\\,\\text{kPa})$ and $(100\\,{}^\\circ\\text{C};\\ 138.0\\,\\text{kPa})$.",
+     "f": false
+    },
+    {
+     "p": "Steepest line: $p_0 = 100.1\\,\\text{kPa}$, $k = 0.387\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}$. Shallowest: $p_0 = 102.3\\,\\text{kPa}$, $k = 0.347\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Determine the temperature at zero pressure $\\theta_0$.",
+     "f": false
+    },
+    {
+     "p": "**b)** Estimate the uncertainty of the result.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/read",
+     "crop": "14 -4 642 524",
+     "f": false
+    }
+   ],
+   "notes": "The data have been calculated from the model and scatter has been added; they are not a real measurement. Let students calculate on their own first."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: absolute zero",
+   "box": "Solution",
+   "cols": "",
+   "left": [
+    {
+     "h": "a) Best-fit line, $p = p_0 + k\\theta$"
+    },
+    {
+     "math": "k = \\frac{(138.0 - 101.3)\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = {n:k:3}\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}"
+    },
+    {
+     "math": "\\theta_0 = -\\frac{p_0}{k} = -\\frac{101.3\\,\\text{kPa}}{{n:k:3}\\,\\text{kPa}/{}^\\circ\\text{C}} = {n:esimerkki-theta0:3}\\,{}^\\circ\\text{C}"
+    },
+    {
+     "h": "b) Steepest and shallowest line"
+    },
+    {
+     "math": "\\theta_{0,\\text{max}} = -\\frac{100.1}{0.387}\\,{}^\\circ\\text{C} = {n:esimerkki-theta0-max:3}\\,{}^\\circ\\text{C}",
+     "f": "m"
+    },
+    {
+     "math": "\\theta_{0,\\text{min}} = -\\frac{102.3}{0.347}\\,{}^\\circ\\text{C} = {n:esimerkki-theta0-min:3}\\,{}^\\circ\\text{C}",
+     "f": "m"
+    },
+    {
+     "math": "\\Delta\\theta_0 = \\frac{\\theta_{0,\\text{max}} - \\theta_{0,\\text{min}}}{2} = {n:epavarmuus:2}\\,{}^\\circ\\text{C}"
+    },
+    {
+     "answer": "$\\theta_0 = ({n:esimerkki-theta0:3} \\pm {n:epavarmuus:2})\\,{}^\\circ\\text{C}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lines",
+     "f": false
+    }
+   ],
+   "notes": "Mental check: the pressure rises by about $0.37\\,\\text{kPa}$ per degree, so $101\\,\\text{kPa}$ runs out after about $270$ degrees."
+  },
+  {
+   "type": "pohdi",
+   "id": "epaonnistui",
+   "title": "The result is not −273.15 °C. Did the measurement fail?",
+   "box": "Discuss",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Result: $({n:esimerkki-theta0:3} \\pm {n:epavarmuus:2})\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**No.** The accepted value $-273.15\\,{}^\\circ\\text{C}$ lies in the interval $-294\\,{}^\\circ\\text{C} \\ldots {-}258\\,{}^\\circ\\text{C}$."
+    },
+    {
+     "p": "The deviation is about $3\\,{}^\\circ\\text{C}$ and the uncertainty $18\\,{}^\\circ\\text{C}$: the result **agrees** with the value."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/interval",
+     "f": false
+    }
+   ],
+   "notes": "Ask what you would need to see for the result not to agree with the accepted value. The interval −294…−258 is the result −276 ± 18. The zero points of the limit lines, −295 and −259, differ from it by one degree, because the best-fit line does not fall exactly halfway between them."
+  },
+  {
+   "type": "pohdi",
+   "id": "mitattu",
+   "title": "Has absolute zero been measured because it shows on the graph?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The line on the graph meets the axis.",
+     "f": false
+    },
+    {
+     "p": "**No.** Only seven points in the range $10\\ldots 100\\,{}^\\circ\\text{C}$ have been measured."
+    },
+    {
+     "p": "The extension is a **model**: an assumption that the pressure behaves in the same way at colder temperatures."
+    },
+    {
+     "p": "A real gas liquefies before reaching absolute zero, so the result is an **estimate**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/measured",
+     "f": false
+    }
+   ],
+   "notes": "A common misconception. Ask a student to point out in the picture which part is measured."
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteenveto",
+   "title": "How absolute zero is determined",
+   "box": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**1.** Measure $p$ at different temperatures $\\theta$.",
+     "f": false
+    },
+    {
+     "p": "**2.** Draw a line through the middle of the group of points."
+    },
+    {
+     "p": "**3.** Extend the line to $p = 0$: $\\theta_0 = -p_0/k$."
+    },
+    {
+     "p": "**4.** Estimate $\\Delta\\theta_0$ from the steepest and shallowest lines."
+    },
+    {
+     "p": "A more precise pressure gauge, more measurement points and a wider measurement range reduce the uncertainty."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

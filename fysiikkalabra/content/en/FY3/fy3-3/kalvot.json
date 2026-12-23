@@ -1,0 +1,458 @@
+{
+ "title": "Thermodynamic system, state variables and temperature",
+ "calc": {
+  "t250": "250-273.15",
+  "d2030": "30-20",
+  "ratio": "(20+273.15)/(10+273.15)",
+  "k": "(137-100)/(100-0)",
+  "theta0": "-100/((137-100)/100)",
+  "p2": "101*(80+273.15)/(20+273.15)",
+  "pwrong": "101*80/20"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 3",
+   "fig": "kalvo/title",
+   "keys": [
+    "**System** and surroundings",
+    "The state variables $p$, $V$, $T$",
+    "The **Kelvin scale**"
+   ],
+   "notes": "Ask about the picture: what is in the container, and which quantities could describe its state?"
+  },
+  {
+   "type": "pohdi",
+   "id": "rengas",
+   "title": "Why is a tyre harder on a hot day than in frosty weather?",
+   "box": "Consider",
+   "cols": "",
+   "left": [
+    {
+     "fig": "kalvo/scene",
+     "f": false
+    },
+    {
+     "p": "In frosty weather the tyre gives way under your thumb."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-3/hero",
+     "f": false
+    },
+    {
+     "p": "On a hot day the same tyre is hard. No air has been added."
+    }
+   ],
+   "notes": "Everyone makes a guess in their head: what happens to the air in the tyre? We return to this at the end of the lesson."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "systeemi",
+   "title": "Thermodynamic system",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A **thermodynamic system** is a part of the world separated off for study. Everything else is the **surroundings**.",
+     "f": false
+    },
+    {
+     "p": "No matter can get out of or into a **closed** system."
+    },
+    {
+     "p": "The state is described by **state variables**: temperature $T$, pressure $p$, volume $V$ and amount of substance."
+    },
+    {
+     "p": "Pressure is force per unit area; its unit is the pascal ($\\text{Pa}$)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/system",
+     "crop": "70 45 500 280",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "rengas-systeemi",
+   "title": "The air in the tyre is the system. What are the surroundings?",
+   "box": "Think",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Take the air inside the tyre as the system.",
+     "f": false
+    },
+    {
+     "p": "**Surroundings:** the rubber, the rim and the outside air, that is, everything outside the system."
+    },
+    {
+     "p": "When the valve is closed and the tyre does not leak, the system is **closed**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tyre",
+     "f": false
+    }
+   ],
+   "notes": "Ask for an answer first and only then reveal it. Also ask: which state variables can change when the bicycle is moved into the sun?"
+  },
+  {
+   "type": "tilanne",
+   "id": "mikromalli",
+   "title": "The micro model of a gas",
+   "box": "Model",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The particles move all the time in all directions.",
+     "f": false
+    },
+    {
+     "p": "**Temperature** tells you the average **kinetic energy** of the particles."
+    },
+    {
+     "p": "**Pressure** arises when the particles hit the wall."
+    },
+    {
+     "p": "The model is made for a dilute gas. In a liquid and in a solid the energy also includes the energy of the interactions between the particles."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-3/micro-model",
+     "crop": "25 15 550 275",
+     "f": false
+    },
+    {
+     "p": "The length of an arrow shows the speed of a particle.",
+     "f": false
+    }
+   ],
+   "notes": "Ask about the picture: why is the pressure of the hot gas greater?"
+  },
+  {
+   "type": "pohdi",
+   "id": "tilavuus",
+   "title": "The volume is halved, the temperature stays the same. Why does the pressure increase?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The same amount of gas, the same temperature $T$.",
+     "f": false
+    },
+    {
+     "p": "In a tighter space the particles hit the wall **more often**."
+    },
+    {
+     "p": "A single collision does **not** become harder, because the speed depends on the temperature."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/volume",
+     "f": false
+    }
+   ],
+   "notes": "A typical wrong answer: the particles move faster in a tighter space."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Temperature 27 °C → 327 °C. What happens to the pressure?",
+   "left": [
+    {
+     "p": "A closed rigid container holds a dilute gas: the volume and the amount of gas stay the same.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the pressure doubles, because the kelvin temperature doubles: $300\\,\\text{K} \\to 600\\,\\text{K}$."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. A: the ratio of the Celsius numbers. D: the average speed alone increases about 1.4-fold, but the collisions are both harder and more frequent. C: a closed container only keeps the amount of gas the same, not the pressure."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kelvin",
+   "title": "The Kelvin scale",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\frac{T}{\\text{K}} = \\frac{\\theta}{{}^\\circ\\text{C}} + 273.15",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$T$",
+       "kelvin temperature"
+      ],
+      [
+       "$\\theta$",
+       "Celsius temperature"
+      ]
+     ]
+    },
+    {
+     "p": "**Absolute zero** $0\\,\\text{K} = -273.15\\,{}^\\circ\\text{C}$ is the lowest possible temperature."
+    },
+    {
+     "p": "A temperature difference is the same in kelvins and in degrees Celsius."
+    },
+    {
+     "p": "You say “300 kelvins”, not “degrees kelvin”."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scales",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "muunnos",
+   "title": "Try it in your head",
+   "box": "Practise",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**1.** The temperature is $250\\,\\text{K}$. What is it in degrees Celsius?",
+     "f": false
+    },
+    {
+     "math": "\\theta = (250 - 273.15)\\,{}^\\circ\\text{C} = {n:t250:4}\\,{}^\\circ\\text{C}"
+    },
+    {
+     "p": "**2.** The temperature rises from $20\\,{}^\\circ\\text{C}$ to $30\\,{}^\\circ\\text{C}$. By how many kelvins?"
+    },
+    {
+     "math": "\\Delta T = {n:d2030:2}\\,\\text{K}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/check",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Pressure and kelvin temperature",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "When the **volume** and the **amount of gas** stay the same, the pressure of a dilute gas is directly proportional to the **temperature in kelvins**:",
+     "f": false
+    },
+    {
+     "math": "p \\sim T, \\qquad \\frac{p_2}{p_1} = \\frac{T_2}{T_1}",
+     "main": true
+    },
+    {
+     "p": "Ratios of temperatures are always calculated in kelvins."
+    },
+    {
+     "p": "Near liquefaction the proportionality no longer holds."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rule",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "Keep $V$ the same and raise $T$ $300\\,\\text{K}$ → $600\\,\\text{K}$. Wait for the pressure to settle."
+  },
+  {
+   "type": "pohdi",
+   "id": "tuplaus",
+   "title": "10 °C → 20 °C. Does the temperature double?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "What about the average kinetic energy of the particles?",
+     "f": false
+    },
+    {
+     "math": "\\frac{T_2}{T_1} = \\frac{293.15\\,\\text{K}}{283.15\\,\\text{K}} = {n:ratio:4}"
+    },
+    {
+     "p": "**No.** The increase is only about $3.5\\,\\%$, and in a dilute gas the kinetic energy increases by the same proportion."
+    },
+    {
+     "p": "The zero of the Celsius scale is only the freezing point of water."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/thermo",
+     "f": false
+    }
+   ],
+   "notes": "Ask: are the particles at rest at $0\\,{}^\\circ\\text{C}$? No: $0\\,{}^\\circ\\text{C} = 273.15\\,\\text{K}$, the particles move fast."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim",
+   "title": "At what temperature would the pressure be zero?",
+   "box": "Example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The pressure of the gas in a closed rigid container was measured at different temperatures.",
+     "f": false
+    },
+    {
+     "math": "\\begin{array}{c|cccccc} \\theta\\,({}^\\circ\\text{C}) & 0 & 20 & 40 & 60 & 80 & 100 \\\\ \\hline p\\,(\\text{kPa}) & 100 & 107 & 115 & 122 & 129 & 137 \\end{array}",
+     "f": false
+    },
+    {
+     "p": "**a)** How much does the pressure change per degree of temperature?",
+     "f": false
+    },
+    {
+     "p": "**b)** Use extrapolation to find the temperature at which the pressure would be zero.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vessel",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: the temperature of zero pressure",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Volume and amount constant: the points lie on the line $p = p_0 + k\\theta$, $p_0 = 100\\,\\text{kPa}$.",
+     "f": false
+    },
+    {
+     "h": "a) The slope"
+    },
+    {
+     "math": "k = \\frac{\\Delta p}{\\Delta\\theta} = \\frac{37\\,\\text{kPa}}{100\\,{}^\\circ\\text{C}} = {n:k:2}\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}"
+    },
+    {
+     "h": "b) The line reaches zero pressure"
+    },
+    {
+     "math": "0 = p_0 + k\\theta_0 \\;\\Rightarrow\\; \\theta_0 = -\\frac{p_0}{k}",
+     "main": true
+    },
+    {
+     "math": "\\theta_0 = -\\frac{100\\,\\text{kPa}}{0.37\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}} = {n:theta0:5}\\,{}^\\circ\\text{C}"
+    },
+    {
+     "answer": "$\\theta_0 \\approx {n:theta0:2}\\,{}^\\circ\\text{C}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/extrap",
+     "f": false
+    }
+   ],
+   "notes": "Two significant figures, as in the slope. Reasonableness: close to $-273.15\\,{}^\\circ\\text{C}$. Real gases liquefy before this, so the continuation of the line is a model."
+  },
+  {
+   "type": "tilanne",
+   "id": "purkki",
+   "title": "A closed jar in a water bath",
+   "box": "Application",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A jar is sealed tightly: the air is at $20\\,{}^\\circ\\text{C}$ and $101\\,\\text{kPa}$. The jar is heated to $80\\,{}^\\circ\\text{C}$. The volume of the jar and the amount of air stay the same. What is the pressure?",
+     "f": false
+    },
+    {
+     "math": "p_2 = p_1\\,\\frac{T_2}{T_1}"
+    },
+    {
+     "math": "p_2 = 101\\,\\text{kPa} \\cdot \\frac{353.15\\,\\text{K}}{293.15\\,\\text{K}} = {n:p2:3}\\,\\text{kPa}"
+    },
+    {
+     "p": "With Celsius numbers you would get the wrong result $4 \\cdot 101\\,\\text{kPa} = {n:pwrong:3}\\,\\text{kPa}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/jar",
+     "f": false
+    }
+   ],
+   "notes": "Let students calculate it themselves first. The volume of the jar and the amount of air stay the same."
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Now explain: why does the tyre get harder in the sun?",
+   "box": "To finish",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Use the words **temperature**, **speed** and **collisions**.",
+     "f": false
+    },
+    {
+     "p": "The temperature of the air rises, and the particles move faster on average."
+    },
+    {
+     "p": "They hit the wall of the tyre **more often and harder**."
+    },
+    {
+     "p": "The volume stays almost the same, so **the pressure increases**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-3/hero",
+     "f": false
+    }
+   ],
+   "notes": "One partner explains to the other before the reveal."
+  }
+ ]
+}

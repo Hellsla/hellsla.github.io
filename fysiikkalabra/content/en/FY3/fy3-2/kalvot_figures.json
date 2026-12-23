@@ -1,0 +1,21 @@
+{
+ "Laatikko nostetaan tasaisella nopeudella korkeudelle h. Nostovoima F osoittaa ylös ja paino G alas, ja nuolet ovat yhtä pitkät.": "A box is lifted at constant speed to a height h. The lifting force F points up and the weight G down, and the arrows are equally long.",
+ "(s,F)-kuvaaja: voima kasvaa suoraviivaisesti nollasta 40 newtoniin matkalla 0–0,20 metriä; kolmion pinta-ala on työ.": "(s,F) graph: the force increases linearly from zero to 40 newtons over the distance 0–0.20 metres; the area of the triangle is the work.",
+ "Laatikkoa vedetään lattialla: voima F on liikkeen suuntainen ja matka on s.": "A box is pulled along the floor: the force F is in the direction of motion and the distance is s.",
+ "Henkilö pitää kirjaa paikallaan ojennetulla kädellä.": "A person holds a book still with an outstretched arm.",
+ "kirja paikallaan": "book held still",
+ "Henkilö kantaa reppua vaakasuoraan.": "A person carries a backpack horizontally.",
+ "reppu käytävällä": "backpack in corridor",
+ "Henkilö nostaa laatikkoa ylöspäin.": "A person lifts a box upwards.",
+ "laatikko ylös": "box lifted up",
+ "Henkilö työntää seinää, joka ei liiku.": "A person pushes a wall that does not move.",
+ "seinä ei liiku": "wall does not move",
+ "Voima vetää laatikkoa vinosti ylöspäin; voimalla on siirtymän suuntainen komponentti.": "A force pulls a box diagonally upwards; the force has a component along the displacement.",
+ "komponentti": "component",
+ "siirtymä": "displacement",
+ "Sama 60 newtonin voima vetää laatikkoa ensin 10 metriä ja sitten 20 metriä.": "The same force of 60 newtons pulls a box first 10 metres and then 20 metres.",
+ "Jousta venytetään 20 senttimetriä: venyttävä voima F osoittaa venytyksen suuntaan.": "A spring is stretched 20 centimetres: the stretching force F points in the direction of the stretch.",
+ "Sama veto, 60 newtonia ja 10 metriä, tehdään 5 sekunnissa tai 20 sekunnissa.": "The same pull, 60 newtons over 10 metres, is done in 5 seconds or in 20 seconds.",
+ "Samat portaat kävellen ja juosten: sama nousukorkeus h, eri aika.": "The same stairs walking and running: the same height h, a different time.",
+ "Voimakuvio: tasaisella vauhdilla vedettävään laatikkoon vaikuttavat paino G alas, lattian tukivoima N ylös, vetävä voima F liikkeen suuntaan ja kitka liikettä vastaan.": "Force diagram: a box pulled at constant speed is acted on by the weight G downwards, the normal force N of the floor upwards, the pulling force F in the direction of motion and friction against the motion."
+}

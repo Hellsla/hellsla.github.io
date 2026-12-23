@@ -1,0 +1,441 @@
+{
+ "title": "Heat transfer, energy balance and climate change",
+ "calc": {
+  "dT": "21-(-15)",
+  "Gs": "0.17*120",
+  "Gi": "1.0*20.0",
+  "P": "(0.17*120+1.0*20.0)*36",
+  "PkW": "(0.17*120+1.0*20.0)*36/1000",
+  "E": "(0.17*120+1.0*20.0)*36/1000*24",
+  "Uratio": "1.0/0.17",
+  "dT2": "21-(-25)",
+  "frost": "46/36"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 12",
+   "fig": "kalvo/title",
+   "keys": [
+    "Conduction, convection and **radiation**",
+    "Thermal power $P = UA\\Delta T$",
+    "Energy balance and the **greenhouse effect**"
+   ],
+   "notes": "Opening question: the Earth radiates as much energy into space as it absorbs from the Sun. Why is its mean temperature still about $+15\\,{}^\\circ\\text{C}$ and not below freezing? We return to this at the end of the lesson."
+  },
+  {
+   "type": "ennusta",
+   "id": "yo",
+   "title": "On which winter night does the temperature fall faster?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "Otherwise the nights are alike and calm.",
+     "f": false
+    },
+    {
+     "p": "**A** On a clear night: the cold of space pours down to the ground.",
+     "f": false
+    },
+    {
+     "p": "**B** On a clear night: less of the radiation emitted by the ground comes back.",
+     "f": false
+    },
+    {
+     "p": "**C** On a cloudy night: the clouds shade the ground.",
+     "f": false
+    },
+    {
+     "p": "**D** Equally fast on both.",
+     "f": false
+    },
+    {
+     "p": "**B.** Clouds absorb the thermal radiation of the ground and radiate part of it back down."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/night",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies to a partner before the reveal. Cold is not something that is transferred. The same idea returns with the greenhouse effect."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lampo",
+   "title": "Heat transfers in three ways",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Heat** is energy that, because of a temperature difference, transfers as a net amount from warmer to colder.",
+     "f": false
+    },
+    {
+     "p": "**Conduction:** through matter from one particle to the next."
+    },
+    {
+     "p": "**Convection:** a flowing liquid or gas carries energy."
+    },
+    {
+     "p": "**Thermal radiation:** electromagnetic radiation, needs no medium."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/modes",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "johtuminen",
+   "title": "Why does metal conduct heat well?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Faster vibrating particles nudge their slower neighbours.",
+     "f": false
+    },
+    {
+     "p": "In metals, **free electrons** carry energy as well, and they carry most of it."
+    },
+    {
+     "p": "Air and wool conduct heat poorly."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/conduction",
+     "f": false
+    }
+   ],
+   "notes": "Ask first: why do a wooden ladle and a metal ladle feel different in a hot pot?"
+  },
+  {
+   "type": "tilanne",
+   "id": "konvektio",
+   "title": "The radiator and the Sun",
+   "box": "Application",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Warm air has expanded and is lighter than the surrounding air: it **rises** above the radiator.",
+     "f": false
+    },
+    {
+     "p": "The Sun's energy comes through empty space as **radiation**."
+    },
+    {
+     "p": "All objects radiate, the colder one towards the warmer one too. The warmer one radiates more, however."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/conv-rad",
+     "f": false
+    }
+   ],
+   "notes": "Ask: why can't the Sun's energy reach the Earth by conduction or convection?"
+  },
+  {
+   "type": "pohdi",
+   "id": "villa",
+   "title": "Does a woollen sweater produce heat?",
+   "box": "Think",
+   "left": [
+    {
+     "p": "Explain to your partner what a woollen sweater does in freezing weather.",
+     "f": false
+    },
+    {
+     "p": "**It does not.** It only slows down the conduction and convection of heat away from the body."
+    },
+    {
+     "p": "In the same way, the insulation of a wall slows down the escape of heat from a house."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sweater",
+     "f": false
+    }
+   ],
+   "notes": "Follow-up question: what does the air inside the sweater do?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "teho",
+   "title": "Thermal power through a structure",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **U-value** tells how many watts pass through $1\\,\\text{m}^2$ when the temperature difference is $1\\,\\text{K}$. A small U insulates well.",
+     "f": false
+    },
+    {
+     "math": "P = U A \\Delta T",
+     "main": true
+    },
+    {
+     "p": "$P$ thermal power (W), $U$ U-value $\\left(\\tfrac{\\text{W}}{\\text{m}^2\\text{K}}\\right)$, $A$ area ($\\text{m}^2$), $\\Delta T$ temperature difference (K)"
+    },
+    {
+     "p": "Holds when the temperatures on both sides of the structure stay constant."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wall",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "uarvo",
+   "title": "Wall or window: which insulates better?",
+   "box": "Think",
+   "left": [
+    {
+     "p": "The U-value of a modern wall is about $0.17\\,\\text{W/(m}^2\\text{K)}$ and that of even a good window about $1.0\\,\\text{W/(m}^2\\text{K)}$.",
+     "f": false
+    },
+    {
+     "p": "How many times as much power escapes through a square metre of window?",
+     "f": false
+    },
+    {
+     "p": "The **wall** insulates better: its U-value is smaller.",
+     "f": "v"
+    },
+    {
+     "math": "\\frac{P_\\text{window}}{P_\\text{wall}} = \\frac{U_\\text{window}}{U_\\text{wall}} = \\frac{1.0}{0.17} \\approx {n:Uratio:2}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/compare",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "pen": false,
+   "title": "Heat loss of a house",
+   "box": "Example",
+   "left": [
+    {
+     "p": "Walls: $120\\,\\text{m}^2$, $U = 0.17\\,\\text{W/(m}^2\\text{K)}$. Windows: $20.0\\,\\text{m}^2$, $U = 1.0\\,\\text{W/(m}^2\\text{K)}$. Indoors $21\\,{}^\\circ\\text{C}$, outdoors $-15\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How large is the thermal power conducted through the walls and windows?",
+     "f": false
+    },
+    {
+     "p": "**b)** How much energy does it transfer in one day?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/house",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Solution: heat loss of a house",
+   "box": "Solution",
+   "left": [
+    {
+     "p": "The walls (s) and windows (i) conduct in parallel: the powers are added.",
+     "f": false
+    },
+    {
+     "h": "a) Thermal power"
+    },
+    {
+     "math": "\\Delta T = 21\\,{}^\\circ\\text{C} - (-15\\,{}^\\circ\\text{C}) = {n:dT:2}\\,\\text{K}"
+    },
+    {
+     "math": "P = (U_\\text{s}A_\\text{s} + U_\\text{i}A_\\text{i})\\,\\Delta T",
+     "main": true
+    },
+    {
+     "math": "\\begin{aligned} P &= (0.17 \\cdot 120 + 1.0 \\cdot 20.0)\\,\\tfrac{\\text{W}}{\\text{K}} \\cdot {n:dT:2}\\,\\text{K} \\\\ &= {n:P:4}\\,\\text{W} \\approx {n:PkW:2}\\,\\text{kW} \\end{aligned}"
+    },
+    {
+     "h": "b) The power stays constant: energy in one day"
+    },
+    {
+     "math": "E = Pt = {n:PkW:4}\\,\\text{kW} \\cdot 24\\,\\text{h} \\approx {n:E:2}\\,\\text{kWh}"
+    },
+    {
+     "answer": "$P \\approx {n:PkW:2}\\,\\text{kW}$ and $E \\approx {n:E:2}\\,\\text{kWh}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/house",
+     "f": false
+    }
+   ],
+   "notes": "Two significant figures (U-values and $\\Delta T$). Reasonableness: the area of the windows is only a sixth of the area of the walls, but the same amount of heat goes through them ($20.0$ and $20.4\\,\\text{W/K}$)."
+  },
+  {
+   "type": "ennusta",
+   "id": "pakkanen",
+   "title": "It gets colder outside. What happens to the thermal power?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "It is still $21\\,{}^\\circ\\text{C}$ indoors, and the outdoor temperature falls from $-15\\,{}^\\circ\\text{C}$ to $-25\\,{}^\\circ\\text{C}$. The power becomes about …",
+     "f": false
+    },
+    {
+     "p": "**A** $0.8$ times **B** $1.3$ times",
+     "f": false
+    },
+    {
+     "p": "**C** $1.7$ times **D** $2.0$ times",
+     "f": false
+    },
+    {
+     "p": "**B.** $P$ is proportional to the temperature difference $\\Delta T$, not to the outdoor temperature:",
+     "f": "v"
+    },
+    {
+     "math": "\\frac{P_2}{P_1} = \\frac{\\Delta T_2}{\\Delta T_1} = \\frac{{n:dT2:2}\\,\\text{K}}{{n:dT:2}\\,\\text{K}} \\approx {n:frost:2}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/frost",
+     "f": false
+    }
+   ],
+   "notes": "Same house, same $U$ and $A$. The tempting wrong answer C comes from the ratio $25/15$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tasapaino",
+   "title": "Energy balance",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**The temperature of an object stays constant when the power coming into it equals the power leaving it.**",
+     "f": false
+    },
+    {
+     "p": "Earth: about $30\\,\\%$ of the Sun's radiation is reflected back. The rest is absorbed, and the Earth radiates the same power away."
+    },
+    {
+     "p": "Without the greenhouse effect the balance would be at about $-18\\,{}^\\circ\\text{C}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/balance",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "kasvihuone",
+   "title": "Greenhouse effect",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Water vapour, $\\text{CO}_2$ and methane let sunlight **mostly** through.",
+     "f": false
+    },
+    {
+     "p": "They absorb the **thermal radiation** of the ground and radiate part of it back down."
+    },
+    {
+     "p": "The ground receives more energy than from the Sun alone, and the balance is at about $+15\\,{}^\\circ\\text{C}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/greenhouse",
+     "f": false
+    }
+   ],
+   "notes": "Return to the opening question. About a fifth of sunlight is absorbed in the atmosphere. The atmosphere itself does not produce energy."
+  },
+  {
+   "type": "pohdi",
+   "id": "muutos",
+   "title": "Carbon dioxide is added. What happens to the balance?",
+   "box": "Think",
+   "left": [
+    {
+     "p": "The concentration has risen mainly because of the use of fossil fuels.",
+     "f": false
+    },
+    {
+     "p": "For a while **less** energy escapes into space than arrives from the Sun: today the difference is about $1\\,\\text{W/m}^2$."
+    },
+    {
+     "p": "The Earth warms until a new balance settles at a **higher temperature**: climate change."
+    },
+    {
+     "p": "Most of the excess is stored in the oceans, which slows down the warming."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/co2",
+     "f": false
+    }
+   ],
+   "notes": "Discussion: why are insulation, heat pumps and zero-emission power plants also ethical choices?"
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "What did we learn?",
+   "box": "Summary",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Heat transfers by **conduction, convection and radiation**."
+    },
+    {
+     "p": "Through a structure $P = UA\\Delta T$."
+    },
+    {
+     "p": "In balance, power in = power out."
+    },
+    {
+     "p": "The greenhouse effect is natural. The problem is its **strengthening**."
+    },
+    {
+     "p": "It is not the same thing as ozone depletion."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scene",
+     "f": false
+    }
+   ],
+   "notes": "Oral exit question: in which three places could the energy escaping from a house be reduced?"
+  }
+ ]
+}

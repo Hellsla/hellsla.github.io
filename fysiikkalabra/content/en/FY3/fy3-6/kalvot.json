@@ -1,0 +1,498 @@
+{
+ "id": "fy3-6",
+ "title": "Heating and cooling of matter",
+ "calc": {
+  "prop_a": "4190*1.0*10/1000",
+  "prop_b": "4190*2.0*10/1000",
+  "C_pot": "450*10",
+  "C_glass": "4190*0.20",
+  "Tmix": "(1.0*80+3.0*20)/(1.0+3.0)",
+  "Qv": "4190*0.300*(24.5-20.0)",
+  "dTm": "100.0-24.5",
+  "dTv": "24.5-20.0",
+  "cm": "4190*0.300*(24.5-20.0)/(0.200*(100.0-24.5))"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · chapter 6",
+   "fig": "kalvo/title",
+   "keys": [
+    "Specific heat capacity $c$",
+    "Quantity of heat $Q = cm\\Delta T$",
+    "Why does the sand burn when the water is cool?"
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Which substance's temperature rises the most?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "Each one is $1\\,\\text{kg}$ of a substance, and an **equal quantity of heat** $Q$ is transferred into each. No state of matter changes.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/b-water"
+      },
+      {
+       "fig": "kalvo/b-alu"
+      },
+      {
+       "fig": "kalvo/b-sand"
+      },
+      {
+       "fig": "kalvo/b-copper",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**D: copper.** It needs the least energy per kelvin."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason. Ask for the reason before the reveal; the table is on the next slide."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ominais",
+   "title": "Specific heat capacity c",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **specific heat capacity** $c$ tells how much energy is needed to warm $1\\,\\text{kg}$ of a substance by $1\\,\\text{K}$.",
+     "f": false
+    },
+    {
+     "p": "The same energy is released when the substance cools by $1\\,\\text{K}$."
+    },
+    {
+     "math": "[c] = \\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}"
+    },
+    {
+     "p": "E.g. water $4190\\,\\text{J/(kg}\\cdot\\text{K)}$ and copper $385\\,\\text{J/(kg}\\cdot\\text{K)}$. $c$ depends on the **substance**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/c-bars",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "ranta",
+   "title": "Why does the sand burn your feet, but the water is cool?",
+   "left": [
+    {
+     "fig": "kalvo/beach",
+     "f": false
+    },
+    {
+     "p": "The Sun has shone on both for the same time.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/water-sand"
+    },
+    {
+     "p": "The $c$ of sand is about one fifth of that of water."
+    },
+    {
+     "p": "In addition, the Sun heats only a thin **surface layer** of the sand, whereas in water the warming reaches deeper."
+    }
+   ],
+   "notes": "Pair discussion first. The picture has the same quantity of heat and the same mass; on the beach the masses are not the same, hence also the surface layer."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Quantity of heat",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "When the **state of matter does not change**:",
+     "f": false
+    },
+    {
+     "math": "Q = c m \\Delta T",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$Q$",
+       "quantity of heat ($\\text{J}$)"
+      ],
+      [
+       "$c$",
+       "specific heat capacity ($\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$)"
+      ],
+      [
+       "$m$",
+       "mass ($\\text{kg}$)"
+      ],
+      [
+       "$\\Delta T$",
+       "change in temperature ($\\text{K}$)"
+      ]
+     ]
+    },
+    {
+     "math": "\\Delta T = T_\\text{final} - T_\\text{initial}"
+    },
+    {
+     "p": "Warming: $Q > 0$. Cooling: $Q < 0$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heating",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "verrannollisuus",
+   "title": "How much energy does the water need?",
+   "box": "Consider",
+   "left": [
+    {
+     "p": "Compare pots B and C with pot A. How many times more energy must be transferred into the water?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/three-pots",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "math": "Q_\\text{A} = c m \\Delta T = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 1.0\\,\\text{kg} \\cdot 10\\,\\text{K} \\approx {n:prop_a:2}\\,\\text{kJ}"
+    },
+    {
+     "math": "Q_\\text{B} = Q_\\text{C} \\approx {n:prop_b:2}\\,\\text{kJ}"
+    },
+    {
+     "p": "Twice the mass **or** twice the $\\Delta T$: twice the quantity of heat."
+    }
+   ],
+   "notes": "First the ratios without a calculator, then the reveal."
+  },
+  {
+   "type": "pohdi",
+   "id": "lampokapasiteetti",
+   "title": "Iron pot or glass of water?",
+   "left": [
+    {
+     "p": "Which needs more energy to raise its temperature by $1\\,\\text{K}$?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/pot-glass",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Heat capacity** applies to the whole object:"
+    },
+    {
+     "math": "C = c m",
+     "main": true,
+     "f": "C"
+    },
+    {
+     "p": "$[C] = \\text{J/K}$",
+     "f": "C"
+    },
+    {
+     "math": "C_\\text{pot} = 450\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 10\\,\\text{kg} = {n:C_pot:2}\\,\\tfrac{\\text{J}}{\\text{K}}"
+    },
+    {
+     "math": "C_\\text{water} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.20\\,\\text{kg} \\approx {n:C_glass:2}\\,\\tfrac{\\text{J}}{\\text{K}}"
+    },
+    {
+     "p": "**The pot**, even though the $c$ of iron is small."
+    }
+   ],
+   "notes": "Distinguish $c$ (a property of a substance) and $C$ (a property of a particular object). The heat capacity of the glass itself is ignored."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Find the mistake",
+   "left": [
+    {
+     "p": "Water warms from $20\\,{}^\\circ\\text{C}$ to $30\\,{}^\\circ\\text{C}$. A student writes:",
+     "f": false
+    },
+    {
+     "math": "\\Delta T = (30 - 20 + 273)\\,\\text{K} = 283\\,\\text{K}",
+     "f": false
+    },
+    {
+     "p": "What went wrong?",
+     "f": false
+    },
+    {
+     "p": "A **change** in temperature is the same in degrees Celsius and in kelvins: the number $273$ is not added."
+    },
+    {
+     "math": "\\Delta T = 30\\,{}^\\circ\\text{C} - 20\\,{}^\\circ\\text{C} = 10\\,\\text{K}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/thermo",
+     "f": false
+    }
+   ],
+   "notes": "Compare: an absolute temperature is converted to kelvins by adding $273.15$, a change is not."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tasapaino",
+   "title": "Thermal equilibrium",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "In an **insulated** container, heat is transferred from hotter to colder until the temperature is the same.",
+     "f": false
+    },
+    {
+     "math": "Q_\\text{given out} = Q_\\text{received}",
+     "main": true
+    },
+    {
+     "p": "When the state of matter does not change:"
+    },
+    {
+     "math": "c_1 m_1 (T_1 - T) = c_2 m_2 (T - T_2)"
+    },
+    {
+     "p": "$T_1$, $T_2$ initial temperatures, $T$ final temperature. The heat capacity of the container is ignored."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/exchange",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "sekoitus",
+   "title": "What temperature does it settle at?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The waters are poured into an insulated container. The container takes up no heat.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "$35\\,{}^\\circ\\text{C}$",
+       "right": true
+      },
+      {
+       "text": "$50\\,{}^\\circ\\text{C}$"
+      },
+      {
+       "text": "$65\\,{}^\\circ\\text{C}$"
+      },
+      {
+       "text": "$80\\,{}^\\circ\\text{C}$"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**A.** There is three times as much cold water, so its temperature changes less."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mix",
+     "f": false
+    }
+   ],
+   "notes": "Vote before the reveal. The most common mistake is the mean $50\\,{}^\\circ\\text{C}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "painotettu",
+   "title": "Weighted mean",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "From the thermal equilibrium equation:",
+     "f": false
+    },
+    {
+     "math": "T = \\frac{c_1 m_1 T_1 + c_2 m_2 T_2}{c_1 m_1 + c_2 m_2}"
+    },
+    {
+     "p": "The same substance, so $c$ cancels:"
+    },
+    {
+     "math": "T = \\frac{m_1 T_1 + m_2 T_2}{m_1 + m_2} = {n:Tmix:2}\\,{}^\\circ\\text{C}"
+    },
+    {
+     "p": "The ordinary mean only when the heat capacities $cm$ are equal."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lever",
+     "f": false
+    }
+   ],
+   "notes": "Seesaw: the larger heat capacity pulls the final temperature towards itself."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
+   "id": "esim",
+   "title": "Which metal is the object?",
+   "box": "Example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A calorimeter contains $0.300\\,\\text{kg}$ of water at a temperature of $20.0\\,{}^\\circ\\text{C}$. A metal object of mass $0.200\\,\\text{kg}$ at a temperature of $100.0\\,{}^\\circ\\text{C}$ is lowered into it. The temperature settles at $24.5\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How large a quantity of heat does the water receive?",
+     "f": false
+    },
+    {
+     "p": "**b)** What is the specific heat capacity of the metal?",
+     "f": false
+    },
+    {
+     "p": "Heat losses and the heat capacity of the calorimeter are ignored.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cal",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: the metal object",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) The water warms by ${n:dTv:2}\\,\\text{K}$"
+    },
+    {
+     "math": "Q_\\text{w} = c_\\text{w} m_\\text{w} \\Delta T_\\text{w} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.300\\,\\text{kg} \\cdot {n:dTv:2}\\,\\text{K} \\approx {n:Qv:2}\\,\\text{J}"
+    },
+    {
+     "h": "b) Energy is conserved, the metal cools by ${n:dTm:3}\\,\\text{K}$"
+    },
+    {
+     "math": "Q_\\text{given out} = Q_\\text{received}"
+    },
+    {
+     "math": "c_\\text{m} m_\\text{m} \\Delta T_\\text{m} = Q_\\text{w} \\;\\Rightarrow\\; c_\\text{m} = \\frac{Q_\\text{w}}{m_\\text{m} \\Delta T_\\text{m}}",
+     "main": true
+    },
+    {
+     "math": "c_\\text{m} = \\frac{{n:Qv:5}\\,\\text{J}}{0.200\\,\\text{kg} \\cdot {n:dTm:3}\\,\\text{K}} \\approx {n:cm:2}\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}"
+    },
+    {
+     "answer": "$Q_\\text{w} \\approx 5.7\\,\\text{kJ}$ and $c_\\text{m} \\approx {n:cm:2}\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, close to copper ($385\\,\\text{J/(kg}\\cdot\\text{K)}$)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cal-after",
+     "f": false
+    }
+   ],
+   "notes": "Two significant figures, because the temperature change of the water, $4.5\\,\\text{K}$, is known to two figures. Here $\\Delta T_\\text{m}$ and $\\Delta T_\\text{w}$ are the magnitudes of the changes."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Try the simulation",
+   "poster": "kalvo/title",
+   "notes": "Change the substance: which one gives a final temperature closest to the measured $24.5\\,{}^\\circ\\text{C}$?"
+  },
+  {
+   "type": "pohdi",
+   "id": "jarvi",
+   "title": "Why are autumn nights mild by a lake?",
+   "left": [
+    {
+     "fig": "kalvo/lake",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Explain using $c$, $m$ and $Q$.",
+     "f": false
+    },
+    {
+     "p": "The $c$ of water is large and a lake holds a lot of water, so $C = cm$ is very large."
+    },
+    {
+     "p": "A lake cools slowly. At night it is warmer than the air, so a lot of heat is transferred from it to the air on the shore."
+    },
+    {
+     "p": "In spring the same lake warms slowly, is colder than the air and cools the shore."
+    }
+   ],
+   "notes": "The same property makes water a good heat-transfer medium in heating pipes."
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteen",
+   "title": "Tell your partner",
+   "box": "Pull it together",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Water is thrown onto the sauna stove. Before that, the stones have been heated.",
+     "f": false
+    },
+    {
+     "list": [
+      "What is the difference between the quantities $c$ and $C$?",
+      "What do you need to calculate the energy required to heat the stones?",
+      "Why is the equilibrium temperature usually not the ordinary mean of the initial temperatures?"
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-6/scene",
+     "f": false
+    }
+   ],
+   "notes": "Answers: $c$ is for a substance per kilogram, $C = cm$ for the whole object; $c$, $m$ and $\\Delta T$; the weights are the heat capacities."
+  }
+ ]
+}
