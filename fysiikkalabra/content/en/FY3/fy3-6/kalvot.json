@@ -27,7 +27,7 @@
   {
    "type": "ennusta",
    "id": "ennuste",
-   "title": "Which temperature rises the most?",
+   "title": "Which substance's temperature rises the most?",
    "box": "Predict",
    "left": [
     {

@@ -231,7 +231,7 @@ def share_bars():
         elec = parts[0][0] * k
         step(f, key, lambda: f.tex(x + 85, base - elec / 2, eta, "middle", INK, 44, 150))
     for i, (col, name) in enumerate((("#f2c94c", "sähkö"), (HOT_LIGHT, "kaukolämpö"), (RULE, "hukka"))):
-        x = (30, 190, 440)[i]
+        x = (0, 205, 455)[i]
         f.rect(x, 14, 30, 30, col, INK, 2.5)
         f.tex(x + 40, 30, r"\text{%s}" % name, "start", INK, 34, 210)
     return f.svg()

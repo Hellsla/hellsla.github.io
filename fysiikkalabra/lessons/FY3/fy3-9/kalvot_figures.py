@@ -241,7 +241,7 @@ def zero():
         a.point(t, .4 * t, WATER, 11)
     def ext():
         a.line([(0, 0), (250, 100)], MUTED, 4, "12 9")
-        f.tex(a.X(80), 240, r"\text{jatke}", "middle", MUTED, 42, 160)
+        f.tex(a.X(190), 335, r"\text{jatke}", "middle", MUTED, 42, 160)
         f.tex(a.X(0), 450, r"0\,\text{K} \approx -273\,{}^\circ\text{C}", "start", HOT, 44, 420)
     step(f, "r", ext)
     return f.svg()
