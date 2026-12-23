@@ -30,7 +30,7 @@
         {
           "text": "$300\\,\\text{N}$",
           "correct": true,
-          "feedback": "Correct. The impulse is equal to the change in momentum, so $F = 3.0\\,\\text{kg}\\cdot\\text{m/s} : 0.010\\,\\text{s} = 300\\,\\text{N}$."
+          "feedback": "Correct. The impulse is equal to the change in momentum, so $F = 3.0\\,\\text{kg}\\cdot\\text{m/s} : 0.010\\,\\text{s}$ $= 300\\,\\text{N}$."
         },
         {
           "text": "$0.030\\,\\text{N}$",

@@ -3574,7 +3574,7 @@
     "rules": "Kokeen osat",
     "rule_all": "vastaa kaikkiin kohtiin. Saat enintään {{max}} p.",
     "rule_choose": "valitse {{n}} tehtävästä {{choose}}. Yksi tehtävä on {{points}} p. Tästä osasta saat enintään {{max}} p.",
-    "max": "Kokeesta saat enintään {{max}} p. Tehtävien pisteet ovat yhteensä {{offered}} p, mutta kaikki tehtävät eivät lasketa.",
+    "max": "Kokeesta saat enintään {{max}} p. Tehtävien pisteet ovat yhteensä {{offered}} p, mutta kaikkia tehtäviä ei lasketa.",
     "minutes": "Varaa aikaa noin {{minutes}} minuuttia.",
     "howto": "Kirjoita ratkaisut paperille tai tietokoneelle. Saat käyttää laskinta, taulukkokirjaa ja kuvaajaohjelmaa. Avaa mallivastaus vasta, kun koko koe on valmis.",
     "correct": "Oikea vastaus: {{option}}",

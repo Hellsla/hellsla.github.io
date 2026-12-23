@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b9122cfc5cd1551d
+CONTENT-HASH: 30e3e1804c520451
 
 ## Blocking
 (none)
 
 ## Polish
-- templates/sim panel (fy4-11 at 390 px) — two near-identical closed boxes, "Assumptions of the model and explanation" and "Assumptions of the model" — merge the sim's own note into the page's boxes.
 - content/en/FY4/fy4-11/inquiry.json:541 — "solve the asked quantity in symbols" — "solve for the unknown quantity in symbols".
 
 ## Checked
-- Full packet read: reaction and braking distance, friction, impulse, belt and airbag; opening question answered in both parts.
-- Predictions 1 and 2 are refutable by experiments 1 and 2; prediction 3 is revealed after the theory.
-- Statistics and example data carry sources; the statistics item warns about confounding.
-- Staged example has one step per stage; exit ticket tests the core ideas.
-- Capture opened: simulation at 390 px after a run (readable, nothing clipped). Other captures not opened.
+- Delta only: new retrieval item (impulse, ball stopped by a wall); 300 N is correct and both distractors are recognisable errors with feedback naming them.
+- The retrieval no longer gives pred-3's answer (belt lengthens the stopping time), so pred-3 stays a real prediction.
+- Read: the packet and the changed item, pred-3 and the two changed lines on disk. No captures opened; rest of the lesson as approved earlier.
+- The reworded braking-distance feedback (line 366) is clear and correct.
