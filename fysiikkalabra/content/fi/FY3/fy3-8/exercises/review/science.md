@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f68701b76c72b34e
-SCOPE: delta added-exercise from d5da62db5dfdd014 base 7c23a78e2fbb
+CONTENT-HASH: d4a3843f23181385
 
 ## Blocking
 
 ## Polish
-- exercises.json:351 (fy3-8-L2-11, option $10^{1}\,\text{m}$) — the feedback says "Taulukon potenssi on $10^{-6}$", but the task gives $\alpha$ itself — say "Annetun kertoimen potenssi".
-- solutions.md (fy3-8-L2-11, Periaate) — the formula $\Delta l = \alpha l_0 \Delta T$ assumes the rail is free to expand, as the lesson's bridge example says, and that the 1 km total is made of jointed lengths. Add "kun kiskot saavat laajentua vapaasti" to the Periaate.
+- exercises.json (fy3-8-L2-11, option $10^{1}\,\text{m}$) — the feedback says "Taulukon potenssi", but the task gives $\alpha$ itself — say "Annetun kertoimen potenssi".
+- solutions.md (fy3-8-L2-11, Periaate) — the formula gives the free expansion; a real line is jointed or restrained (a C simplification) — optionally add "kun kiskot saavat laajentua vapaasti".
 
 ## Checked
-- fy3-8-L2-11: the right law. The Periaate gives the range in which it holds ($40\,\text{K}$, below about $100\,\text{K}$), as the lesson and the guardrail ask.
-- Recomputed: $12\cdot10^{-6}\cdot1000\cdot40 = 0{,}48\,\text{m}$, so the order of magnitude is $10^{0}\,\text{m}$. With $\Delta T = 30\ldots50\,\text{K}$ the change is $0{,}36\ldots0{,}60\,\text{m}$, the same decade.
-- Distractors recomputed, each really wrong and its feedback right:
-  - without $\Delta T$: $0{,}012\,\text{m}$
-  - with $4\,\text{K}$: $0{,}048\,\text{m}$
-  - with $10^{-5}$: $4{,}8\,\text{m}$
-  - The 313 K reason gives $3{,}76\,\text{m}$, about $3{,}8\,\text{m}$.
-  - Exactly one option and one reason are correct.
-- The head estimate honestly notes that rounding each factor gives a tenfold error, and it is followed by the exact calculation.
-- km → m conversion right. "About 1 cm per kelvin per km" is right ($1{,}2\,\text{cm}$).
-- answers.py: the asserts match my own decade computation.
+- Delta: fy3-8-L2-11 only, the task's order-of-magnitude rule and the solution's mental estimate.
+- The rule in the task (factor over 3, next larger power) is the one the solution and the correct option's feedback use.
+- Mental estimate: $\alpha = 1{,}2\cdot10^{-5}$ goes to $10^{-5}$, $l_0$ is $10^{3}$, and $4\cdot10^{1}$ goes to $10^{2}$ since $4 > 3$. The product is $10^{0}\,\text{m}$. The old tenfold rounding error is gone, and "the more exact calculation confirms" is true.
+- Exact calculation recomputed: $12\cdot10^{-6}\cdot1000\cdot40 = 0{,}48\,\text{m} = 4{,}8\cdot10^{-1}\,\text{m}$, factor over 3, so $10^{0}\,\text{m}$, the keyed answer.
+- Reasonableness: $30$ and $50\,\text{K}$ give $0{,}36$ and $0{,}60\,\text{m}$; the factors $3{,}6$ and $6{,}0$ are both over 3, so $10^{0}\,\text{m}$ throughout. $1{,}2\,\text{cm}$ per kelvin is "about 1 cm".
+- Distractors under the same rule: $0{,}012\,\text{m}$ gives $10^{-2}$, $0{,}048\,\text{m}$ gives $10^{-1}$, $4{,}8\,\text{m}$ gives $10^{1}$. Each slip lands on its own option; one option and one reason are correct.
+- The 313 K reason gives $3{,}76\,\text{m}$, about $3{,}8\,\text{m}$, as its feedback says.
+- The law's condition holds: $40\,\text{K}$ is under about $100\,\text{K}$.
+- answers.py: its decade check agrees with my own computation.
 - The hash was the same at the start and the end.
