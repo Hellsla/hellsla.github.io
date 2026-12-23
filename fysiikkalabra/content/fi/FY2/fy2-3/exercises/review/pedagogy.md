@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e723e9012b223a75
+CONTENT-HASH: 0fbda99ec5a99dc2
 
 ## Blocking
 - none
@@ -8,5 +8,5 @@ CONTENT-HASH: e723e9012b223a75
 - none
 
 ## Checked
-- L2-09 reasons: four parallel short statements, one error each; correct option no longer cued by length; feedback still matches.
-- Solutions: 30 kW : 2 kW = 15 and 3,7 kW is nearly twice a 2 kW kettle; the comparisons are now checkable.
+- L1-09: hv is used consistently in task and solution and is explained as metric horsepower; the student still looks up the conversion, answer unchanged.
+- L2-09: the added factor-3 rounding rule is clear, does not disclose the answer and agrees with the solution (about 10^2 W).

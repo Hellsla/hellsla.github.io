@@ -1507,7 +1507,6 @@
       "lukemat2": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br>$\\Sigma F_1 = {{s1}}\\,\\text{N}$, $\\Sigma F_2 = {{s2}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-7": {
-      "E_mek": "$E_\\text{mech}$",
       "kaynnista": "Start",
       "tauko": "Pause",
       "alusta": "Reset",
@@ -1524,6 +1523,7 @@
       "normaali": "normal",
       "nopea": "fast",
       "selite": "The blue arrow is the speed; the orange bar is kinetic energy, the green one potential energy, the grey one mechanical energy.",
+      "emek": "$E_\\text{mech}$",
       "lukemat": "$v = {{v}}\\,\\text{m/s}$, $h = {{h}}\\,\\text{m}$<br>$E_\\text{k} = {{Ek}}\\,\\text{J}$, $E_\\text{p} = {{Ep}}\\,\\text{J}$, <strong>$E_\\text{mech} = {{Em}}\\,\\text{J}$</strong><br>$h_\\text{max} = {{hm}}\\,\\text{m}$, $v_\\text{return} = {{vb}}\\,\\text{m/s}$"
     },
     "fy4-8": {
