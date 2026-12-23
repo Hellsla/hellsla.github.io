@@ -352,7 +352,7 @@ Jos virtaama kasvaisi kolmanneksella, teho kasvaisi täsmälleen yhtä paljon. V
 **Kaava:** $p = m_\text{A} v_\text{A}$, $p' = (m_\text{A} + m_\text{B})\,v'$ ja muutos $\dfrac{\Delta p}{p} = \dfrac{p' - p}{p} = \dfrac{(m_\text{A} + m_\text{B})\,v' - m_\text{A} v_\text{A}}{m_\text{A} v_\text{A}}$
 **Muunnokset:** Suureet ovat perusyksiköissä. Suhdeluku muutetaan prosenteiksi kertomalla se luvulla $100\,\%$.
 **Sijoitus:** $p = 0{,}520\,\text{kg} \cdot 0{,}622\,\tfrac{\text{m}}{\text{s}} = 0{,}3234\,\text{kg} \cdot \text{m/s}$ ja $p' = 1{,}000\,\text{kg} \cdot 0{,}303\,\tfrac{\text{m}}{\text{s}} = 0{,}3030\,\text{kg} \cdot \text{m/s}$, joten $\dfrac{0{,}3030 - 0{,}3234}{0{,}3234} = -0{,}0632 = -6{,}3\,\%$
-**Vastaus:** Kokonaisliikemäärä pieneni noin $6{,}3\,\%$. Vastauksessa on kaksi merkitsevää numeroa, koska kahden lähes yhtä suuren luvun erotus on epätarkempi kuin luvut itse.
+**Vastaus:** Kokonaisliikemäärän muutos on noin $-6{,}3\,\%$. Se siis pieneni noin $6{,}3\,\%$. Vastauksessa on kaksi merkitsevää numeroa, koska kahden lähes yhtä suuren luvun erotus on epätarkempi kuin luvut itse.
 **Järkevyys:** Jos liikemäärä säilyisi tarkasti, yhteinen nopeus olisi $0{,}3234\,\text{kg} \cdot \text{m/s} : 1{,}000\,\text{kg} \approx 0{,}323\,\text{m/s}$. Mitattu $0{,}303\,\text{m/s}$ on vain $0{,}02\,\text{m/s}$ pienempi. Muissa kokeissa muutos on $-11{,}9\,\%$, $-3{,}7\,\%$ ja $-2{,}9\,\%$.
 
 ### b)

@@ -18,7 +18,7 @@ Ennusta-kysymykset ovat diagnostinen testi, eivät arvosana. Jokainen kysymys va
 - Kysymys 5: kahden yhtä voimakkaan lähteen äänitaso (luku *Intensiteetti ja desibeliasteikko*).
 - Kysymys 6: Doppler-ilmiö ohittavasta lähteestä (luku *Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö*).
 
-Jos yli kolmannes ryhmästä vastaa väärin kysymykseen 5 (tyypillinen vastaus $160\,\text{dB}$), näytä taululla, että intensiteetit lasketaan yhteen ja kaksinkertainen intensiteetti lisää tasoa vain $10\,\text{dB} \cdot \lg 2 \approx 3\,\text{dB}$. Sovella-monivalinta *Perusteltu väite: kaksi konetta* palaa samaan virheeseen. Kysymyksen 3 virheisiin (”taajuus muuttuu vedessä”) palataan Tutki-tehtävässä ja Pohdinnan vastauksessa.
+Jos yli kolmannes ryhmästä vastaa väärin kysymykseen 5 (tyypillinen vastaus $160\,\text{dB}$), näytä taululla, että intensiteetit lasketaan yhteen ja kaksinkertainen intensiteetti lisää tasoa vain $10\,\text{dB} \cdot \lg 2 \approx 3\,\text{dB}$. Sovella-monivalinta *Perusteltu väite: kaksi konetta* palaa samaan virheeseen. Kysymyksen 3 virheisiin (”taajuus muuttuu vedessä”) palataan Pohdinnan vastauksessa.
 
 ## Parityö
 - Tutki: toinen tutkii putken A taajuussarjaa, toinen putken B; verrataan suhteita ja lasketaan äänen nopeus kummastakin.
