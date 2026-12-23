@@ -194,6 +194,9 @@ Kuidulla B taitekertoimien ero on suurin, ja siksi sekä vastaanottokulma että 
 **Periaate:** Mutkaan tuleva akselin suuntainen säde jatkaa suoraan ja osuu ulkoreunan rajapintaan. Mutkan keskipisteestä $\text{O}$ mitattuna ulkoreunan säde on $R + a$ ja sisäreunan vierestä kulkevan säteen etäisyys keskipisteestä on $R - a$. Säde on kohtisuorassa mutkan alkukohdan sädettä vastaan, joten keskipisteestä säteen reitille piirretty kohtisuora on pituudeltaan $R - a$.
 
 Suorakulmaisessa kolmiossa, jonka hypotenuusa on ulkoreunan säde $R + a$, tulokulman $\alpha$ sini on $\sin\alpha = (R - a) : (R + a)$. Tämä on pienin kaikista tulokulmista, koska muiden säteiden reitit ovat kauempana keskipisteestä, joten sisäreunan vierestä kulkeva säde vuotaa ulos ensimmäisenä. Kokonaisheijastukseen vaaditaan $\alpha \ge \alpha_\text{r}$, jolle $\sin\alpha_\text{r} = n_2 : n_1$.
+
+<svg data-fig="fy7-12/kuitu"></svg>
+
 **Kaava:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \sin\alpha &= \frac{R - a}{R + a} \\ \alpha &= \alpha_\text{r} \\ \frac{R - a}{R + a} &= \frac{n_2}{n_1} \\ n_1 (R - a) &= n_2 (R + a) \\ R_\text{min} &= a\,\frac{n_1 + n_2}{n_1 - n_2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: $R_\text{min}$ saadaan samassa yksikössä kuin $a$, millimetreinä.
 **Sijoitus:** $R_\text{min} = 0{,}50\,\text{mm} \cdot \dfrac{1{,}49 + 1{,}40}{1{,}49 - 1{,}40} = 0{,}50\,\text{mm} \cdot \dfrac{2{,}89}{0{,}09} = 0{,}50\,\text{mm} \cdot 32{,}11 = 16{,}06\,\text{mm}$

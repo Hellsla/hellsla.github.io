@@ -150,6 +150,108 @@ When a second polariser is placed in the path of polarised light, it is called a
   <foreignObject x="414" y="265.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\theta = 90^\circ$</div></foreignObject>
 </svg>
 
+In the figure the middle film is tilted, and after each film the electric field oscillates along the transmission axis of the film.
+
+<svg data-fig="polarisaattorit" viewBox="0 0 600 756" role="img" aria-label="Light seen along the direction of travel, ideal films; the electric field vectors of polarised light are to scale. The intensity of the unpolarised light is I0, and its electric field oscillates in all perpendicular directions. After the first film (0 degrees, vertical) the field oscillates vertically and the intensity is half of I0. After the second, tilted film the field is parallel to the film and shorter. After the third film (horizontal) the field is horizontal and shorter still, but light still gets through. Without the middle film nothing would get through." style="max-width:100%;font-size:24px">
+  <foreignObject x="121" y="3.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{film}$</div></foreignObject>
+  <foreignObject x="320" y="3.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{light after the film}$</div></foreignObject>
+  <circle cx="430" cy="108" r="68" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
+  <line x1="430" y1="108" x2="430" y2="64" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M430,52 L436,65 L424,65 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="430" y1="108" x2="430" y2="152" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M430,164 L424,151 L436,151 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="430" y1="108" x2="461" y2="77" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M469.5,68.5 L464.5,81.5 L456.5,73.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="430" y1="108" x2="399" y2="139" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M390.5,147.5 L395.5,134.5 L403.5,142.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="430" y1="108" x2="474" y2="108" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M486,108 L473,114 L473,102 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="430" y1="108" x2="386" y2="108" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M374,108 L387,102 L387,114 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="430" y1="108" x2="461" y2="139" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M469.5,147.5 L456.5,142.5 L464.5,134.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="430" y1="108" x2="399" y2="77" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M390.5,68.5 L403.5,73.5 L395.5,81.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="77.5" y="75.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{unpolarised}$</div></foreignObject>
+  <foreignObject x="115" y="111.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{light}$</div></foreignObject>
+  <foreignObject x="533.5" y="93.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I_0$</div></foreignObject>
+  <line x1="430" y1="170" x2="430" y2="183" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M430,198 L423,182 L437,182 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <circle cx="150" cy="270" r="58" fill="#d0e6fb" stroke="#6c757d" stroke-width="3"/>
+  <line x1="105" y1="302.5" x2="105" y2="237.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="120" y1="315.5" x2="120" y2="224.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="135" y1="322" x2="135" y2="218" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="150" y1="324" x2="150" y2="216" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="165" y1="322" x2="165" y2="218" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="180" y1="315.5" x2="180" y2="224.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="195" y1="302.5" x2="195" y2="237.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="150" y1="270" x2="150" y2="236" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M150,224 L156,237 L144,237 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="150" y1="270" x2="150" y2="304" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M150,316 L144,303 L156,303 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="19.5" y="255.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$0^\circ$</div></foreignObject>
+  <line x1="232" y1="270" x2="325" y2="270" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,270 L324,277 L324,263 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <circle cx="430" cy="270" r="68" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
+  <line x1="430" y1="270" x2="430" y2="226" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M430,214 L436,227 L424,227 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="430" y1="270" x2="430" y2="314" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M430,326 L424,313 L436,313 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="527.5" y="255.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\tfrac{1}{2} I_0$</div></foreignObject>
+  <line x1="430" y1="340" x2="430" y2="353" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M430,368 L423,352 L437,352 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <circle cx="150" cy="440" r="58" fill="#d0e6fb" stroke="#6c757d" stroke-width="3"/>
+  <line x1="94.5" y1="445.5" x2="127.5" y2="389.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="101" y1="464.5" x2="147" y2="385.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="111" y1="477.5" x2="163" y2="387.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="123" y1="487" x2="177" y2="393" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="137" y1="492.5" x2="189" y2="402.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="153" y1="494.5" x2="199" y2="415.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="172.5" y1="490.5" x2="205.5" y2="434.5" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="150" y1="440" x2="167" y2="410.5" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M173,400 L171.5,414.5 L161.5,408.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="150" y1="440" x2="133" y2="469.5" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M127,480 L128.5,465.5 L138.5,471.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="-5.5" y="425.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{tilted}$</div></foreignObject>
+  <line x1="232" y1="440" x2="325" y2="440" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,440 L324,447 L324,433 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <circle cx="430" cy="440" r="68" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
+  <line x1="430" y1="440" x2="430" y2="384" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="6 4"/>
+  <line x1="430" y1="384" x2="454" y2="398" stroke="#7048e8" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 4"/>
+  <line x1="430" y1="440" x2="448" y2="408.5" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M454,398 L453,412 L442.5,406.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="430" y1="440" x2="412" y2="471.5" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M406,482 L407,468 L417.5,473.5 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="533.5" y="425.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I_2$</div></foreignObject>
+  <line x1="430" y1="510" x2="430" y2="523" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M430,538 L423,522 L437,522 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <circle cx="150" cy="610" r="58" fill="#d0e6fb" stroke="#6c757d" stroke-width="3"/>
+  <line x1="117.5" y1="565" x2="182.5" y2="565" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="104.5" y1="580" x2="195.5" y2="580" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="98" y1="595" x2="202" y2="595" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="96" y1="610" x2="204" y2="610" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="98" y1="625" x2="202" y2="625" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="104.5" y1="640" x2="195.5" y2="640" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="117.5" y1="655" x2="182.5" y2="655" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
+  <line x1="150" y1="610" x2="184" y2="610" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M196,610 L183,616 L183,604 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="150" y1="610" x2="116" y2="610" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M104,610 L117,604 L117,616 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="13.5" y="595.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$90^\circ$</div></foreignObject>
+  <line x1="232" y1="610" x2="325" y2="610" stroke="#6b7480" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M340,610 L324,617 L324,603 Z" fill="#6b7480" stroke-linejoin="round"/>
+  <circle cx="430" cy="610" r="68" fill="#ffffff" stroke="#c9c2b2" stroke-width="2"/>
+  <line x1="430" y1="610" x2="454" y2="568" stroke="#6b7480" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="6 4"/>
+  <line x1="454" y1="568" x2="454" y2="610" stroke="#7048e8" stroke-width="2" stroke-linecap="butt" stroke-dasharray="3 4"/>
+  <line x1="430" y1="610" x2="442" y2="610" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M454,610 L441,616 L441,604 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="430" y1="610" x2="418" y2="610" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M406,610 L419,604 L419,616 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <foreignObject x="533.5" y="595.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I_3$</div></foreignObject>
+  <foreignObject x="59" y="685.5" width="482" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{dashed line: field direction before the film}$</div></foreignObject>
+  <foreignObject x="240" y="721.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$I_3 < I_2 < \tfrac{1}{2} I_0$</div></foreignObject>
+</svg>
+
 <figure class="unit-photo"><img src="pics/fy7/polarized-protractor.webp" alt="A close-up of a transparent plastic protractor against a black background; the scale numbers 160, 170 and 180 can be read, and there are rainbow-coloured bands in the plastic."><figcaption>A plastic protractor between two polarisers. Stresses in the plastic rotate the polarisation of different colours by different amounts, so different colours get through the second polariser at different points.</figcaption></figure>
 
 ### Reflected light is partially polarised

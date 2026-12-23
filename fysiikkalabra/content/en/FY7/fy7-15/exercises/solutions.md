@@ -237,6 +237,9 @@ It would be Brewster's angle only for light arriving from inside the ethanol int
 **Conversions:** Not needed: the angles are in degrees, and the share is converted to a percentage by multiplying by $100$.
 **Substitution:** $$\begin{aligned} &I_3 \\ &= \tfrac{1}{2} \cdot 960\,\text{W/m}^2 \cdot \cos^2 45^\circ \cdot \sin^2 45^\circ \\ &= 480\,\text{W/m}^2 \cdot 0.500 \cdot 0.500 \\ &= 120\,\text{W/m}^2 \end{aligned}$$ and $\dfrac{I_3}{I_0} = \dfrac{120\,\text{W/m}^2}{960\,\text{W/m}^2} = 0.125 = 12.5\,\%$
 **Answer:** $12.5\,\%$, that is $120\,\text{W/m}^2$. The result is exact, because the ideal model gives exactly $\tfrac{1}{8} = 0.125$. The intensity is greatest at the angle $45^\circ$. At the angles $15^\circ$ and $75^\circ$ the expression gives the same value, $30\,\text{W/m}^2$, because $\sin 2\theta$ is the same at the angles $\theta$ and $90^\circ - \theta$.
+
+<svg data-fig="fy7-15/polarisaattorit-ratkaisu"></svg>
+
 **Reasonableness:** The greatest reading of the table, $114\,\text{W/m}^2$, is close to the calculated $120\,\text{W/m}^2$, and the calculated $30\,\text{W/m}^2$ at $15^\circ$ agrees with the reading $32\,\text{W/m}^2$ of the table. The readings differ from the calculated ones by a few $\text{W/m}^2$ in both directions (at $60^\circ$ the reading $93\,\text{W/m}^2$ is above the calculated $90\,\text{W/m}^2$), which is measurement uncertainty.
 
 The share $12.5\,\%$ is below the $50\,\%$ that the first polariser lets through, as it should be.

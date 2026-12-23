@@ -48,6 +48,125 @@ When there is no magnet nearby whose poles could be compared, the direction of t
 
 The result agrees with the force: in a field pointing into the page, a current flowing upwards experiences a force to the left (chapter *Force on a current-carrying wire: the electric motor and the loudspeaker*), that is, against the motion. If the flux decreased, the field of the induced current would point in the same direction as the original field, and the current would go round the other way.
 
+<svg data-fig="induktio" viewBox="0 0 600 816" role="img" aria-label="Three pictures one above the other. In each, horizontal rails whose left ends are joined by a resistor, and a rod sliding to the right on the rails; the magnetic field B points into the page. In the first the area of the loop grows, so the flux into the page grows. In the second the field of the induced current points out of the page inside the loop and opposes the growth of the flux. In the third the current goes anticlockwise round the loop, that is upwards in the rod, and a force to the left, against the motion, acts on the rod." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="3.5" width="286" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$1.\ \text{Flux into the page grows}$</div></foreignObject>
+  <rect x="90" y="76" width="300" height="130" fill="#e7f0fb"/>
+  <line x1="142" y1="102" x2="158" y2="118" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="118" x2="158" y2="102" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="164" x2="158" y2="180" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="180" x2="158" y2="164" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="102" x2="248" y2="118" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="118" x2="248" y2="102" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="164" x2="248" y2="180" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="180" x2="248" y2="164" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="102" x2="338" y2="118" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="118" x2="338" y2="102" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="164" x2="338" y2="180" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="180" x2="338" y2="164" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="102" x2="498" y2="118" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="118" x2="498" y2="102" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="164" x2="498" y2="180" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="180" x2="498" y2="164" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="102" x2="558" y2="118" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="118" x2="558" y2="102" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="164" x2="558" y2="180" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="180" x2="558" y2="164" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="90" y1="76" x2="580" y2="76" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="206" x2="580" y2="206" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="76" x2="90" y2="206" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <rect x="77" y="111" width="26" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="48" y="126.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$R$</div></foreignObject>
+  <rect x="383" y="62" width="14" height="158" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="398" y1="141" x2="431" y2="141" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M448,141 L430,149 L430,133 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="452" y="126.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <line x1="16" y1="48" x2="32" y2="64" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="16" y1="64" x2="32" y2="48" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <foreignObject x="40" y="41.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\overline{B}\ \text{in}$</div></foreignObject>
+  <foreignObject x="196.5" y="126.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Phi\ \text{grows}$</div></foreignObject>
+  <line x1="12" y1="234" x2="588" y2="234" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="253.5" width="424" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$2.\ \text{Field of the induced current opposes}$</div></foreignObject>
+  <rect x="90" y="326" width="300" height="130" fill="#f0ecfd"/>
+  <line x1="142" y1="352" x2="158" y2="368" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="368" x2="158" y2="352" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="414" x2="158" y2="430" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="430" x2="158" y2="414" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="352" x2="248" y2="368" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="368" x2="248" y2="352" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="414" x2="248" y2="430" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="232" y1="430" x2="248" y2="414" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="352" x2="338" y2="368" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="368" x2="338" y2="352" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="414" x2="338" y2="430" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="322" y1="430" x2="338" y2="414" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="352" x2="498" y2="368" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="368" x2="498" y2="352" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="414" x2="498" y2="430" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="430" x2="498" y2="414" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="352" x2="558" y2="368" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="368" x2="558" y2="352" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="414" x2="558" y2="430" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="430" x2="558" y2="414" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="188" cy="360" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="188" cy="360" r="4" fill="#7048e8"/>
+  <circle cx="188" cy="422" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="188" cy="422" r="4" fill="#7048e8"/>
+  <circle cx="278" cy="360" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="278" cy="360" r="4" fill="#7048e8"/>
+  <circle cx="278" cy="422" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="278" cy="422" r="4" fill="#7048e8"/>
+  <circle cx="368" cy="360" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="368" cy="360" r="4" fill="#7048e8"/>
+  <circle cx="368" cy="422" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="368" cy="422" r="4" fill="#7048e8"/>
+  <line x1="90" y1="326" x2="580" y2="326" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="456" x2="580" y2="456" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="326" x2="90" y2="456" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <rect x="77" y="361" width="26" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="48" y="376.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$R$</div></foreignObject>
+  <rect x="383" y="312" width="14" height="158" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="398" y1="391" x2="431" y2="391" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M448,391 L430,399 L430,383 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="452" y="376.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <circle cx="24" cy="306" r="12" fill="#ffffff" stroke="#7048e8" stroke-width="2.5"/>
+  <circle cx="24" cy="306" r="4" fill="#7048e8"/>
+  <foreignObject x="44" y="291.5" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$\overline{B}_\text{ind}\ \text{out}$</div></foreignObject>
+  <line x1="12" y1="484" x2="588" y2="484" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="503.5" width="474" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$3.\ \text{Current anticlockwise, force to the left}$</div></foreignObject>
+  <rect x="90" y="576" width="300" height="130" fill="#e7f0fb"/>
+  <line x1="142" y1="602" x2="158" y2="618" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="618" x2="158" y2="602" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="664" x2="158" y2="680" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="142" y1="680" x2="158" y2="664" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="602" x2="498" y2="618" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="618" x2="498" y2="602" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="664" x2="498" y2="680" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="482" y1="680" x2="498" y2="664" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="602" x2="558" y2="618" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="618" x2="558" y2="602" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="664" x2="558" y2="680" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="542" y1="680" x2="558" y2="664" stroke="#6b7480" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="90" y1="576" x2="580" y2="576" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="706" x2="580" y2="706" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="90" y1="576" x2="90" y2="706" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <rect x="77" y="611" width="26" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="48" y="626.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$R$</div></foreignObject>
+  <rect x="383" y="562" width="14" height="158" rx="3" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <path d="M226,576 L254,565 L254,587 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M254,706 L226,717 L226,695 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M90,704 L79,676 L101,676 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M390,586 L401,614 L379,614 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="230" y="585.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <line x1="398" y1="622" x2="431" y2="622" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M448,622 L430,630 L430,614 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="452" y="607.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{v}$</span></div></foreignObject>
+  <line x1="382" y1="660" x2="301" y2="660" stroke="#2b8a3e" stroke-width="6" stroke-linecap="butt"/>
+  <path d="M282,660 L302,651 L302,669 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="243" y="645.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\overline{F}$</span></div></foreignObject>
+  <foreignObject x="102.5" y="735.5" width="395" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{Current: right hand, curled fingers}$</div></foreignObject>
+  <foreignObject x="152.5" y="775.5" width="295" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{Force: right hand held flat}$</div></foreignObject>
+</svg>
+
 ### Lenz's law is conservation of energy
 Why could the induced current not help the change? If an approaching magnet pulled the ring towards itself, the magnet would accelerate towards the ring, the flux would change ever faster, the induced current would grow and the pull would strengthen. The kinetic energy of the magnet and the electrical energy of the ring would both increase without anyone doing work: a perpetual motion machine would produce energy from nothing. Conservation of energy rules this out. So the magnet has to be moved by a force that does work against the opposing force of the ring, and this work is what is converted into the electrical energy of the induced current. The current heats the conductor, so the energy ends up as internal energy of the conductor.
 

@@ -6,7 +6,7 @@ Shirley 2013) and turned into sRGB; the brightness is scaled so that the stronge
 import cmath
 import math
 from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, WATER_LIGHT, WATER, SAND_LIGHT, SAND,
-                    GRAIN, HEAT_LIGHT, HEAT, COLD_LIGHT, ICE, IRON, ALUMINIUM, METAL_EDGE, GOOD, GOOD_LIGHT, PAPER, n)
+                    GRAIN, HEAT_LIGHT, HEAT, COLD_LIGHT, ICE, IRON, ALUMINIUM, METAL_EDGE, GOOD, GOOD_LIGHT, PAPER, HOT, COLD, n)
 import herolib as H
 
 RAY = "#e64980"          # light rays in FY7 (chapters 10–15)
@@ -346,8 +346,47 @@ def _shift(prefix, tag, key, layers, fill3):
     return _opt_shift(f"fy714-{prefix}-{tag}", _SHIFT + _MARK[key], layers, _MARKS[key], fill3)
 
 
+# --- teoriakuvat (docs/audits/2026-12-23-teoriakuvat/FY7) ---
+def ilmakiila():
+    """fy7-14-L3-05: asetelma. Korkeus liioiteltu; aallon kääntymistä ei merkitä (se on tehtävän a-kohta)."""
+    f = Fig("fy714-ilmakiila", 450, "Sivukuva, korkeus liioiteltu. Kaksi lasilevyä: alempi vaakasuora ja ylempi hieman vino. Vasemmassa "
+            "reunassa levyt koskettavat toisiaan koskettumisviivalla, ja oikeassa reunassa niiden välissä on folio, jonka paksuus "
+            "on D, etäisyydellä L koskettumisviivasta. Väliin jää ilmakiila. Valo tulee ylhäältä; yksi osa heijastuu ilmakerroksen "
+            "yläpinnasta (säde 1) ja toinen alapinnasta (säde 2). Ilmakerroksen paksuus säteiden kohdalla on d.")
+    x0, xf = 60.0, 520.0
+    yb, h = 320.0, 84.0
+    top = lambda x: yb - h * (x - x0) / (xf - x0)        # ylemmän levyn alapinta
+    f.rect(30, yb, 540, 52, GLASS, COLD, 2.5)
+    f.path(f"M{n(x0)},{n(yb)} L{n(xf + 30)},{n(top(xf + 30))} L{n(xf + 30)},{n(top(xf + 30) - 52)} L{n(x0)},{n(yb - 52)} Z", GLASS, COLD, 2.5)
+    f.rect(xf, top(xf), 14, yb - top(xf), ALUMINIUM, INK, 2.5)
+    xs = 300.0
+    f.arrow(xs, 30, xs, top(xs) - 66, INK, 3.5, 14)
+    f.line(xs, top(xs) - 66, xs, yb, INK, 3.5)
+    f.arrow(xs + 22, top(xs + 22), xs + 22, 52, COLD, 3.5, 14)
+    f.arrow(xs + 46, yb, xs + 46, 52, HOT, 3.5, 14)
+    for x, y in ((xs, top(xs)), (xs, yb), (xs + 22, top(xs + 22)), (xs + 46, yb)): f.circle(x, y, 4.5, INK)
+    f.tex(xs - 12, 40, r"\text{valo}", "end")
+    f.tex(xs + 22, 30, "1", "middle", COLD); f.tex(xs + 46, 30, "2", "middle", HOT)
+    xd = 280.0
+    f.arrow(xd, (top(xd) + yb) / 2, xd, top(xd), INK, 2, 9); f.arrow(xd, (top(xd) + yb) / 2, xd, yb, INK, 2, 9)
+    f.tex(xd - 10, (top(xd) + yb) / 2, "d", "end")
+    f.tex(400, (top(400) + yb) / 2 + 4, r"\text{ilma}", "middle")
+    f.tex(150, top(150) - 26, r"\text{lasi}", "middle", COLD)
+    f.tex(150, yb + 26, r"\text{lasi}", "middle", COLD)
+    f.tex(xf + 22, (top(xf) + yb) / 2 - 8, "D", "start")
+    f.tex(590, yb + 82, r"\text{folio}", "end")
+    f.line(568, yb + 66, xf + 12, yb - 12, INK, 1.5)
+    f.line(x0, yb - 2, x0, yb + 108, MUTED, 2, "6 5"); f.line(xf, yb + 52, xf, yb + 108, MUTED, 2, "6 5")
+    f.arrow((x0 + xf) / 2, yb + 98, x0, yb + 98, INK, 2, 10); f.arrow((x0 + xf) / 2, yb + 98, xf, yb + 98, INK, 2, 10)
+    f.tex((x0 + xf) / 2, yb + 76, "L", "middle", bg=True)
+    f.tex(20, 180, r"\text{koskettumisviiva}", "start")
+    f.line(70, 198, x0, yb - 56, INK, 1.5)
+    return f.svg()
+
+
 FIGURES = {"opt-both": lambda: _shift("opt", "both", "both", _AWG, GLASS), "opt-top": lambda: _shift("opt", "top", "top", _AWG, GLASS), "opt-bottom": lambda: _shift("opt", "bottom", "bottom", _AWG, GLASS), "opt-none": lambda: _shift("opt", "none", "none", _AWG, GLASS), "pick-both": lambda: _shift("pick", "both", "both", _AFA, WHITE), "pick-low": lambda: _shift("pick", "low", "bottom", _AFA, WHITE), "pick-up": lambda: _shift("pick", "up", "top", _AFA, WHITE), "pick-none": lambda: _shift("pick", "none", "none", _AFA, WHITE), "hero": hero, "reflections": reflections, "phase": phase, "bands": bands, "graph": graph, "scene": scene,
-           "coating-curve": coating_curve, "soap-curve": soap_curve}
+           "coating-curve": coating_curve, "soap-curve": soap_curve,
+           "ilmakiila": ilmakiila}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "opt-both": "safe: one option of check-1 (a shift at both reflections), no verdict",
@@ -366,4 +405,5 @@ REUSE = {
                      "REUSE: reading the minimum and the bare-glass level (fy7-14-L2-08)",
     "soap-curve": "safe: R(λ) of a soap film in air, 400–700 nm, thickness not given; REUSE: reading a maximum and a "
                   "minimum to find the order and the thickness (fy7-14-L3-06)",
+    "ilmakiila": "safe: the set-up of task fy7-14-L3-05 (two plates, foil, air wedge, the two reflected rays), no inversion marked and no value",
 }
