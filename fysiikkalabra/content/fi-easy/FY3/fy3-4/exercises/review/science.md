@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 94a3473fbdb31621
-SCOPE: delta added-exercise from d78f2368cbfbb8e4 base 59cea5741c08
+CONTENT-HASH: bd63b127ff1f9571
 
 ## Blocking
+- none
 
 ## Polish
+- solutions.md:210 (fy3-4-L1-09, Periaate) — still defines the order of magnitude as "lähin kymmenpotenssi", while the task now states the over-3 rule. The result is the same here, but the two definitions could be given in the same words (C).
 
 ## Checked
-- Added fy3-4-L2-09 only (delta). Law $p = F/A \Rightarrow F = pA$ fits a horizontal palm; the pressure acts perpendicular to the surface, as the Periaate says.
-- I recomputed it in one script: $F = 101\,325\,\text{Pa}\cdot0{,}010\,\text{m}^2 = 1013\,\text{N}$, so $10^3\,\text{N}$. The extremes give $665\ldots1365\,\text{N}$, which stays in the same order of magnitude. This agrees with answers.py and the solution.
-- Distractors are each really wrong, with the stated slip: $A = 10^{-4}\,\text{m}^2$ gives $10\,\text{N}$, $A = 1\,\text{m}^2$ gives $1{,}01\cdot10^5\,\text{N}$, and $p/A$ gives $1{,}0\cdot10^7$. Each lands on its option's power of ten. Exactly one correct option and one correct reason.
-- The reason feedback "Pa/m², ei voima" is right. "Noin sadan kilon massan paino" is right ($1013/9{,}81 = 103\,\text{kg}$).
-- Järkevyys: the forces above and below cancel, so the palm feels no net force. This is the right mechanism, not a strength claim.
-- MAFY normal pressure is used. In scope (FY3: paine). Notation matches the lesson.
-- The hash was the same at the start and the end.
+- Scope: only the changed definition of the order of magnitude in fy3-4-L1-09, fy3-4-L2-09 was reviewed (a power of ten; a factor over 3 takes the next larger one). The rest of the set was not reviewed again; older Polish items are carried over.
+- L1-09: Δp = 1000·9.81·1000 = 9.81·10^6 Pa, factor 9.8 > 3 → 10^7 Pa, as keyed. Depths named in the wrong options: 10 m → 9.8·10^4 → 10^5, 100 m → 10^6, 10 km → 10^8.
+- L2-09: F = 101 325·0.010 = 1013 N, factor 1.0 < 3 → 10^3 N, as keyed. Wrong options: 10, 1.0·10^5 and 1.0·10^7 N → 10^1, 10^5, 10^7. Extremes 665…1370 N stay 10^3.
+- The task's choices, feedback and its solution were read against the rule: no contradiction in any value or in the keyed answer.

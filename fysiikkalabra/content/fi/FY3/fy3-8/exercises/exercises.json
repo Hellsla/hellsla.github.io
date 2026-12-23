@@ -328,7 +328,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Teräksinen rautatiekisko on yhteensä $1\\,\\text{km}$ pitkä. Talven pakkasen ja kesän helteen lämpötilaero on noin $40\\,\\text{K}$. Pituuden muutos on $\\Delta l = \\alpha l_0 \\Delta T$, ja teräksen $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. Arvioi ensin päässä, minkä suuruusluokan verran kisko pitenee talvesta kesään. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
+      "text": "Teräksinen rautatiekisko on yhteensä $1\\,\\text{km}$ pitkä. Talven pakkasen ja kesän helteen lämpötilaero on noin $40\\,\\text{K}$. Pituuden muutos on $\\Delta l = \\alpha l_0 \\Delta T$, ja teräksen $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. Arvioi ensin päässä, minkä suuruusluokan verran kisko pitenee talvesta kesään. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
       "answer": "$10^{0}\\,\\text{m}$",
       "unit": "",
       "tolerance": 0.02,

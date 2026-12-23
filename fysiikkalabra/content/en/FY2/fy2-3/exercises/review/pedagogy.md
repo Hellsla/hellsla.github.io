@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5cae09e01233f393
-SCOPE: delta added-exercise from 280dc3278a9b06cd base 16be6589b711
+CONTENT-HASH: a9fdfe94ac2190fa
 
 ## Blocking
 - none
@@ -9,7 +8,4 @@ SCOPE: delta added-exercise from 280dc3278a9b06cd base 16be6589b711
 - none
 
 ## Checked
-- L2-09: P = dE/dt with the day in seconds; Level 2 fits (prefix, time conversion, order-of-magnitude rule).
-- Option feedback is arithmetically right (0.12 W, 10 W, 6.9e3 W) and each distractor names one slip; the reasoning question separates the correct method from E = P, 30 min and E*t.
-- Solution is staged and ends with a sanity check (a lamp's power; a full room warms up).
-- No repeat of another set exercise found in the list.
+- Only the changed sentence in the task text of fy2-3-L2-09 was reviewed: the factor-3 rule is clear, the student can apply it, it does not give the answer away, and it agrees with the stated answer and its solution.

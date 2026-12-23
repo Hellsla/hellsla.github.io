@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 94a3473fbdb31621
-SCOPE: delta added-exercise from d78f2368cbfbb8e4 base 59cea5741c08
+CONTENT-HASH: bd63b127ff1f9571
+
 ## Blocking
-(none)
+None.
+
 ## Polish
 - exercises.json fy3-4-L2-09 — one multiplication with a cm²→m² conversion and the formula given in the text is closer to level 1 than 2; acceptable as the set's estimation task, but could move to level 1 or drop the formula from the text.
+- exercises.json fy3-4-L1-09 — the question and correct feedback say "lähinnä" next to the new rounding rule; "Mikä on hydrostaattisen paineen suuruusluokka tässä syvyydessä?" would be plainer for S2 readers.
+
 ## Checked
-- L2-09: situation first, question last; everyday context (palm); needs only p0 = 101 kPa from the lesson summary.
-- Four distractors each name one real error (unit conversion, area 1 m², F = p/A, wrong rounding); reasons likewise.
-- Solution: principle, assumptions with ranges, conversion, symbolic formula, mental estimate, exact calculation, sanity check; numbers verified (1013 N; 665...1370 N).
-- Set fit: no repeat of the worked example; adds the estimation kind the set lacked.
-- Finnish and units correct.
-- Judged from the packet (added exercise, its solution, the set list); captures not opened. Hash unchanged at start and end.
+Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
+L1-09: 9,8·10^6 Pa gives 10^7 Pa. L2-09: 1,0·10^3 N gives 10^3 N; the examples 10, 100, 1000 help an S2 reader and do not single out the answer. Followable.

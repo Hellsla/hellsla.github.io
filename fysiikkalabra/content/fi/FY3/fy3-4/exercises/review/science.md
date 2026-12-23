@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: dc838db515bf75da
-SCOPE: delta added-exercise from 193be784ebdb32a8 base 7c23a78e2fbb
+CONTENT-HASH: c420f376b593256f
 
 ## Blocking
 
 ## Polish
 - solutions.md:257 (fy3-4-L2-09) — the row substitutes $1{,}01\cdot10^{5}\,\text{Pa}$ but writes $F = 1013\,\text{N}$, which needs $101\,325\,\text{Pa}$; with the shown value it is $1010\,\text{N}$ — write $1{,}013\cdot10^{5}\,\text{Pa}$ or $F \approx 1010\,\text{N}$. The order of magnitude does not change.
+- solutions.md (fy3-4-L1-09, unchanged) — the Principle still defines the order of magnitude as the nearest power of ten, while fy3-4-L2-09 now uses the factor-3 rule. Both give $10^{7}\,\text{Pa}$ (factor 9.81), so nothing is wrong. — Use the same rule in both: "the factor 9.81 is over 3, so $10^{7}$".
 
 ## Checked
-- fy3-4-L2-09: the right law ($p = F/A$, so $F = pA$). A horizontal palm with pressure perpendicular to the surface fits the slot's scalar-force note. Inside FY3 "lämpötila, paine".
-- Recomputed: $101\,325\,\text{Pa}\cdot0{,}010\,\text{m}^2 = 1013\,\text{N}$, so $10^{3}\,\text{N}$. The extremes $665\ldots1365\,\text{N}$ stay in the same decade, as the Järkevyys says.
-- Distractors recomputed, each really wrong and its feedback right: $10^{-4}\,\text{m}^2$ gives $10\,\text{N}$, $1\,\text{m}^2$ gives $1{,}01\cdot10^{5}\,\text{N}$, $p/A$ gives $1{,}0\cdot10^{7}$ in Pa/m². Exactly one option and one reason are correct.
-- cm² → m² conversion right. The solution derives symbolically ($F = pA$) before substituting.
-- The cause stated in the Järkevyys is right: the air presses on the underside of the palm too, so the forces cancel.
-- MAFY's standard pressure is used. The "≈100 kg mass" comparison is right ($1013\,\text{N}/9{,}81\,\text{m/s}^2 \approx 103\,\text{kg}$).
-- answers.py: the asserts match my own decade function, with 3 as the boundary.
-- The hash was the same at the start and the end.
+- Hash c420f376b593256f, the same at the start and the end.
+- Delta: only the definition of the order of magnitude in the task text was changed and reviewed; the rest was not reviewed again.
+- fy3-4-L2-09: 101 325 Pa · 0.010 m² = 1013 N, factor 1.0, not over 3 → 10^3 N = key. The extremes 665 N (factor 6.65) and 1365 N (factor 1.4) → 10^3 N.
+- Distractors under the rule: 10 N → 10^1; 1.01·10^5 → 10^5; 1.01·10^7 → 10^7. Each matches its option; exactly one is correct.
+- fy3-4-L1-09 (text unchanged): 1000 · 9.81 · 1000 = 9.81·10^6 Pa, factor 9.81, over 3 → 10^7 Pa = key.
+- The rule is now the same as the one the solution applies ("factor under/over 3"), and no option, feedback or solution step contradicts it. Finnish and English say the same.

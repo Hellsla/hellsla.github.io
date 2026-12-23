@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 665c64711341df5f
-SCOPE: delta added-exercise from 6df7b6af9a2bf282 base 7c23a78e2fbb
+CONTENT-HASH: a8fd172f1711a888
 
 ## Blocking
 
 ## Polish
+- solutions.md (fy3-4-L1-09, unchanged) — the Principle still defines the order of magnitude as the nearest power of ten, while fy3-4-L2-09 now uses the factor-3 rule. Both give $10^{7}\,\text{Pa}$ (factor 9.81), so nothing is wrong. — Use the same rule in both: "the factor 9.81 is over 3, so $10^{7}$".
 
 ## Checked
-- Only `fy3-4-L2-09` was added. It uses $p = F/A$ with $F = pA$ and the force perpendicular to the horizontal palm. This is in scope (FY3 pressure).
-- Recomputed: $F = 101\,325\,\text{Pa} \cdot 0.010\,\text{m}^2 = 1013\,\text{N}$, which gives $10^{3}\,\text{N}$. The extremes come to $665\,\text{N}$ and $1365\,\text{N}$, both $10^{3}$. The weight of $100\,\text{kg}$ is $981\,\text{N}$, so "about a hundred kilograms" is right.
-- Distractors: an area of $10^{-4}\,\text{m}^2$ gives $10\,\text{N}$ ($10^{1}$), $1\,\text{m}^2$ gives $1.0\cdot10^{5}\,\text{N}$ and $p/A$ gives $1.0\cdot10^{7}$. Each feedback names its real error, and exactly one option is correct.
-- Reasons: only $F = pA$ with $A = 0.01\,\text{m}^2$ is correct. The feedbacks for the other three are right.
-- The explanation of why the palm is not crushed (equal pressure from below) is a fair simplification at this level (C).
-- answers.py: the asserts match the solution's reference and extremes.
-- The hash was the same at the start and the end.
+- Hash a8fd172f1711a888, the same at the start and the end.
+- Delta: only the definition of the order of magnitude in the task text was changed and reviewed; the rest was not reviewed again.
+- fy3-4-L2-09: 101 325 Pa · 0.010 m² = 1013 N, factor 1.0, not over 3 → 10^3 N = key. The extremes 665 N (factor 6.65) and 1365 N (factor 1.4) → 10^3 N.
+- Distractors under the rule: 10 N → 10^1; 1.01·10^5 → 10^5; 1.01·10^7 → 10^7. Each matches its option; exactly one is correct.
+- fy3-4-L1-09 (text unchanged): 1000 · 9.81 · 1000 = 9.81·10^6 Pa, factor 9.81, over 3 → 10^7 Pa = key.
+- The rule is now the same as the one the solution applies ("factor under/over 3"), and no option, feedback or solution step contradicts it. Finnish and English say the same.

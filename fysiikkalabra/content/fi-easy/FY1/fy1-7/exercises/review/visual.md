@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f2076c060623a752
+CONTENT-HASH: 7474438f4b729b0f
 
 ## Blocking
 - none
@@ -11,8 +11,8 @@ CONTENT-HASH: f2076c060623a752
 - [Minor] wrong-option feedback "Luokkahuone ei ole jalkalistan korkuinen" is a little jocular for S2 readers; "Luokkahuone on selvästi korkeampi kuin 0,3 m" is plainer.
 
 ## Checked
-- fy1-7-open-exercises-1280-7 and -8 (task 7-10, opened): the density sentence now stands before the question, the task ends with the instruction sentences. The 10^1 feedback names the 0,3 m height slip and computes V = 18 m^3, m ≈ 2,3·10^1 kg; this renders correctly. The solution's "annettu; normaalipaine ja 0 °C" renders correctly. Options are short (one power of ten each) and fit 360 px; no 360 px capture of this task exists, only 1280 px.
-- All units and numbers are LaTeX, nothing clipped, no level-2 reasons in this task (level 1).
+- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy1-7-L1-10 (teacher-approved wording B 588).
+- Looked at: fi-easy-fy1-7-L1-10-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
