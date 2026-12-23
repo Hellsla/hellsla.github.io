@@ -119,7 +119,7 @@
        {"math": "mg - \\qf{F_\\text{v}} = m\\qa{a} \\;\\Rightarrow\\; \\qa{a} = \\frac{mg - \\qf{F_\\text{v}}}{m}"},
        {"math": "\\qa{a} = \\frac{85{,}0\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 - 2400\\,\\text{N}}{85{,}0\\,\\text{kg}} \\approx {n:ex-a:3}\\,\\text{m/s}^2"},
        {"h": "b) Etumerkki kertoo suunnan"},
-       {"p": "$\\qa{a} < 0$: kiihtyvyys osoittaa **ylös**, hyppääjä hidastuu."},
+       {"p": "$\\qa{a} < 0$: kiihtyvyys osoittaa **ylös**, hyppääjä hidastuu.", "f": "a"},
        {"answer": "${n:ex-a-abs:3}\\,\\text{m/s}^2$ ylöspäin"}
      ],
      "right": [{"fig": "kalvo/ex-fbd", "f": false}],

@@ -73,7 +73,9 @@ def stops():
     for x in (SX - D, SX, SX + D):
         f.line(x, y - 12, x, y + 12, INK, 2.5); f.line(x, YB + 24, x, y - 12, MUTED, 1.5, "4 5")
     f.line(SX - D, y, SX + D, y, INK, 2.5)
+    f.add('<g class="f" data-f="r">')                    # the result: only with its formula
     for x in (SX - D / 2, SX + D / 2): f.tex(x, y + 34, r"h/\mu", "middle", INK, 32, 140)
+    f.add("</g>")
     return page_crop(f.svg(), 0, 4, 600, 346)
 
 

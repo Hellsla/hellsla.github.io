@@ -107,7 +107,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Jalkapallon ja keilapallon liikemäärä on $9{,}0\\,\\text{kg}\\cdot\\text{m/s}$.",
+     "p": "Kummankin pallon liikemäärä on $9{,}0\\,\\text{kg}\\cdot\\text{m/s}$.",
      "f": false
     },
     {
@@ -390,7 +390,7 @@
      "p": "**Ei.** Liikemäärä on vektori; positiivinen suunta on kohti seinää."
     },
     {
-     "math": "\\Delta p = m(-5{,}0\\,\\tfrac{\\text{m}}{\\text{s}}) - m(5{,}0\\,\\tfrac{\\text{m}}{\\text{s}}) = {n:virhe-oikea:2}\\,\\text{kg}\\cdot\\tfrac{\\text{m}}{\\text{s}}"
+     "math": "\\Delta p = 0{,}40\\,\\text{kg}\\cdot(-5{,}0 - 5{,}0)\\,\\tfrac{\\text{m}}{\\text{s}} = {n:virhe-oikea:2}\\,\\text{kg}\\cdot\\tfrac{\\text{m}}{\\text{s}}"
     }
    ],
    "right": [

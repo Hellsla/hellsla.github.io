@@ -46,6 +46,10 @@ def superpos():
     svg = _row_labels(P.superposition(), "t")
     svg, k = re.subn(r'(<foreignObject x="[\d.]+" y=")([\d.]+)("(?=[^>]*><div[^>]*>\$\\text\{%s\}\$</div>))' % figlib.TEXTS.get("S", "S"), lambda m: f"{m[1]}{float(m[2]) + 8:g}{m[3]}", svg)
     assert k == 5, k
+    # still picture: the sum at t = T/4 is zero, and a path scaled to exactly 0 is not painted at all
+    old = 'style="transform:scaleY(0.0000);--fa-n:fa-fy513-sup-315'
+    assert old in svg
+    svg = svg.replace(old, old.replace("0.0000", "0.0010"))
     return re.sub(r'viewBox="-28 0 ([\d.]+) ([\d.]+)"', lambda m: f'viewBox="-28 0 {m[1]} {float(m[2]) + 8:g}"', svg, count=1)
 
 

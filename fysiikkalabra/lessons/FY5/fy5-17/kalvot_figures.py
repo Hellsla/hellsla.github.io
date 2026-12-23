@@ -102,11 +102,11 @@ def opt10():
 
 
 def opt5():
-    return _opt("kal-o5", r"5{,}0\,\text{cm}", 160)
+    return _opt("kal-o5", r"5{,}0\,\text{cm}", 140)
 
 
 def opt25():
-    return _opt("kal-o25", r"2{,}5\,\text{cm}", 80)
+    return _opt("kal-o25", r"2{,}5\,\text{cm}", 70)
 
 
 def optf():
@@ -185,7 +185,7 @@ def quake():
     f.arrow(472, 153.4, 500, 142, HEAT, 5, 22)          # the head lies on the same straight line
     f.tex(260, 176, r"\text{P}", "middle", INK, 46)
     f.tex(340, 262, r"\text{S}", "middle", HEAT, 46)
-    f.tex(90, 345, r"\text{järistys}", "middle", INK, 40, 200)
+    f.tex(108, 345, r"\text{järistys}", "middle", INK, 40, 200)
     f.tex(430, 345, r"d = \,?", "middle", INK, 46, 200)
     return f.svg()
 

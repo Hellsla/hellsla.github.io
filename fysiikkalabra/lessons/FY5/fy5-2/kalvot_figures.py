@@ -134,7 +134,7 @@ def _log_scene(xb, fid, label):
     for x, shirt in ((X(0) + 26, COLD), (X(xb), HOT)):
         H.person(f, x, yfeet, shirt=shirt, trousers=INK, sc=0.62, arms="up")
     f.rect(X(0), top - 14, 440, 40, SAND_DARK, INK, 3, 18)
-    for x in (X(0) + 24, X(xb) - 24, X(xb) + 24):
+    for x in (X(0) + 2, X(0) + 50, X(xb) - 24, X(xb) + 24):
         f.circle(x, yfeet - 207, 9, SAND_LIGHT, INK, 1.5)
     f.tex(X(0) - 20, 340, r"\text{A}", "end")
     f.tex(X(xb) + 52, 340, r"\text{B}", "start")
@@ -144,7 +144,7 @@ def _log_scene(xb, fid, label):
 def log():
     f, X = _log_scene(3.0, "kal2-log", "Kaksi kantajaa kantaa 4,00 m pitkää hirttä. A on etupäässä ja B 1,00 m:n päässä takapäästä.")
     dim(f, X(0), X(4), 70, r"4{,}00\,\text{m}", 36, 200)
-    dim(f, X(3), X(4), 140, r"1{,}00\,\text{m}", 36, 200)
+    dim(f, X(3), X(4), 140, r"1{,}00\,\text{m}", 30, 200)
     return f.svg()
 
 

@@ -97,8 +97,8 @@ def _radius(fid, label, hlab, rlab):
     f.circle(cx, cy, 6, INK)
     f.line(cx, cy, cx, cy - E, INK, 4)
     f.line(cx, cy - E, cx, cy - R, COLD, 5)
-    f.tex(cx + 16, cy - 46, rlab, "start", INK, 32, 240, bg=True)
-    f.tex(cx + 16, cy - E - 44, hlab, "start", COLD, 32, 240, bg=True)
+    f.tex(cx + 16, cy - 46, rlab, "start", INK, 32, 240)
+    f.tex(cx + 16, cy - E - 44, hlab, "start", COLD, 32, 240)
     x = cx - 40
     f.line(x, cy, x, cy - R, INK, 2.5)
     for y in (cy, cy - R): f.line(x - 12, y, x + 12, y, INK, 2.5)

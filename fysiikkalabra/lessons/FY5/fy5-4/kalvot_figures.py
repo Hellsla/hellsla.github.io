@@ -160,7 +160,7 @@ def car_fbd():
     f.tex(96, 40, r"\text{kohti keskipistettä}", "start", MUTED, 30, 320)
     ax, ay, L = 530, 362, 46
     f.arrow(ax, ay, ax - L, ay, MUTED, 2, 10); f.arrow(ax, ay, ax, ay - L, MUTED, 2, 10)
-    f.tex(ax - L - 16, ay, "x", "middle", MUTED); f.tex(ax, ay - L - 14, "y", "middle", MUTED)
+    f.tex(ax - L - 16, ay, "x", "middle", MUTED); f.tex(ax, ay - L - 28, "y", "middle", MUTED)
     extra = f.svg()
     inner = extra[extra.index(">", extra.index("<svg")) + 1:extra.rindex("</svg>")]
     inner = re.sub(r"<title>.*?</title>|<desc>.*?</desc>", "", inner, flags=re.S)
@@ -208,7 +208,7 @@ def bump_fbd():
     ground(f, 90, 450, by + h / 2)
     d = FBD(f, 160 / G, body=(bx, by, w, h), m=m, a=(0, -an))
     d.force("G", (0, -G), (bx, by), "gravity", lab=(-34, -6))
-    d.force("N", (0, m * (g - an)), (bx + 45, by + h / 2), "normal", surface=0, lab=(34, 30))
+    d.force("N", (0, m * (g - an)), (bx + 30, by + h / 2), "normal", surface=0, lab=(34, 30))
     d.draw()
     d.motion(r"\overline{a}_\text{n}", (0, -1), (bx + 150, by - 100), 90, lab=(30, 0))
     return crop(f.svg(), 80, 70, 410, 320)
@@ -220,7 +220,7 @@ def _label(svg, tex, **attrs):
         if tex not in m[0]: continue
         new = m[0]
         x, y, w = float(m[1]), float(m[2]), float(m[3])
-        new = new.replace(f'x="{m[1]}" y="{m[2]}" width="{m[3]}"', f'x="{x:g}" y="{y + attrs.get("dy", 0):g}" width="{w + attrs.get("dw", 0):g}"', 1)
+        new = new.replace(f'x="{m[1]}" y="{m[2]}" width="{m[3]}"', f'x="{x + attrs.get("dx", 0):g}" y="{y + attrs.get("dy", 0):g}" width="{w + attrs.get("dw", 0):g}"', 1)
         return svg[:m.start()] + new + svg[m.end():]
     raise AssertionError(tex)
 
@@ -228,6 +228,7 @@ def _label(svg, tex, **attrs):
 def kaarre():
     """The page's figure with its two headings higher, clear of the road."""
     svg = _label(_label(PAGE.kaarre(), figlib.TEXTS.get("tilannekuva ylhäältä", "tilannekuva"), dy=-20), figlib.TEXTS.get("voimakuvio takaa", "voimakuvio"), dy=-20)
+    svg = _label(svg, r"\overline{a}_\text{n}", dx=-20)       # the road's edge ran through the subscript
     return crop(svg, 0, -24, 600, 404)
 
 

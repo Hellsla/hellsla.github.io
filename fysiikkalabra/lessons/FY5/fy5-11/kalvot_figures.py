@@ -256,7 +256,12 @@ def clear(svg):
     return re.sub(r'(<rect\b[^>]*?)fill="#eef5f9"', r'\1fill="none"', svg)
 
 
-def rintamat(): return clear(_page("rintamat"))
+def rintamat():
+    """The page's figure with "säde" pointing at a ray's tip and a pointer from "aaltorintama" to a straight front."""
+    svg, k = re.subn(r'<line x1="540(?:\.0+)?" y1="304(?:\.0+)?" x2="536(?:\.0+)?" y2="252(?:\.0+)?"', '<line x1="540" y1="304" x2="497" y2="272"', _page("rintamat"))
+    assert k == 1, k
+    front_line = f'<line x1="250" y1="300" x2="250" y2="267" stroke="{MUTED}" stroke-width="1.5"/>'
+    return clear(svg.replace("</svg>", front_line + "</svg>"))
 
 
 FIGURES = {"title": title, "opt-up": opt_up, "opt-down": opt_down, "opt-none": opt_none, "opt-small": opt_small, "rope-start": rope_start,

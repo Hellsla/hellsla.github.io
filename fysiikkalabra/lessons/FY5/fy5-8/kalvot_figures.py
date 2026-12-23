@@ -68,7 +68,11 @@ def pari():
 
 
 def slope(): return nowrap(page.kulmakerroin())
-def area(): return nowrap(page.pinta_ala())
+def area():
+    """The page's figure with 4E_p a little further from the orange bracket."""
+    svg, k = re.subn(r'(<foreignObject x=")([\d.]+)("(?:(?!</foreignObject>).)*?4E_)', lambda m: f"{m[1]}{float(m[2]) + 8:g}{m[3]}", page.pinta_ala(), flags=re.S)
+    assert k == 1, k
+    return nowrap(svg)
 
 
 def title():

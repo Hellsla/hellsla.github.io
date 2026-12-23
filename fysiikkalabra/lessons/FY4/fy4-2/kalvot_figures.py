@@ -36,7 +36,7 @@ def title():
 def _opt(kind, what):
     f = Fig("kal-opt-" + kind, 240, "Vaihtoehto: pallo lakipisteessään, " + what + ".", size=30)
     cx = 250
-    f.line(cx - 80, 40, cx + 80, 40, MUTED, 2, "7 6")
+    f.line(cx - 80, 90, cx + 40, 90, MUTED, 2, "7 6")
     f.circle(cx, 120, 30, "#c0563a", INK, 3)
     if kind == "up":
         f.arrow(cx + 60, 150, cx + 60, 50, A, 8, 26); f.tex(cx + 76, 100, r"\overline{a}", "start", A, 42, 70)
@@ -140,7 +140,7 @@ def bike():
     p, q = along(0, -45), along(math.hypot(x1 - x0, y1 - y0), -45)
     f.line(*p, *q, INK, 2.5)
     for pt in (p, q): f.line(pt[0] + uy * 12, pt[1] - ux * 12, pt[0] - uy * 12, pt[1] + ux * 12, INK, 2.5)
-    f.tex((p[0] + q[0]) / 2 - 30, (p[1] + q[1]) / 2 + 38, r"60\,\text{m}", "middle", INK, 34, 150)
+    f.tex((p[0] + q[0]) / 2 - 60, (p[1] + q[1]) / 2 + 72, r"60\,\text{m}", "middle", INK, 34, 150)
     return crop(f.svg(), 8, 30, 582, 420)
 
 

@@ -51,7 +51,7 @@ def _scene(f, motion="", weights=1):
     right = _cart(f, 70, top, weights=weights)
     _rig(f, right, top, 346, 232)
     f.tex(125, 134, r"m_1", "middle", INK, 26)
-    f.tex(314, 256, r"m_2", "middle", INK, 28)
+    f.tex(323, 256, r"m_2", "middle", INK, 28)
 
 
 def scene():
@@ -260,7 +260,7 @@ def sleds_fbd():
         cy = 220
         d = FBD(f, S, body=(cx, cy, 80, 48), m=m, a=(a, 0))
         d.force(f"G_{sym}", (0, -m * g), (cx, cy), "gravity", lab=(32, -4))
-        d.force(f"N_{sym}", (0, m * g), (cx - 22, cy + 24), "normal", surface=0, lab=(-28, 8), tex=rf"\overline{{N}}_{sym}")
+        d.force(f"N_{sym}", (0, m * g), (cx - 22, cy + 24), "normal", surface=0, lab=(-34, 8), tex=rf"\overline{{N}}_{sym}")
         for name, v in pulls:
             tex = r"\overline{F}" if name == "F" else None
             d.force(name, (v, 0), (cx + (40 if v > 0 else -40), cy), "applied" if name == "F" else "tension",

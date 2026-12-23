@@ -47,7 +47,7 @@ def title():
     _car(f, 130, 138, 0.62, pre="kt")
     _rider(f, 390, 138, 74, 24)
     f.tex(130, 34, r"\text{A}", "middle", A_COL, 36)
-    f.tex(390, 22, r"\text{B}", "middle", B_COL, 36)
+    f.tex(438, 42, r"\text{B}", "middle", B_COL, 36)
     ax = Axes(f, (90, 456), (480, 212), x=(0, 8), y=(0, 56), xticks=[], yticks=[], xlabel=r"t", ylabel=r"x", origin_label=False)
     f.add('<g class="f" data-f="g">')
     ax.curve(lambda t: t * t, 0, 7.4, A_COL, 5)

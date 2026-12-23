@@ -179,7 +179,9 @@ def ex_fbd():
     d.force("F_v", (0, Fv), (cx - 26, cy - h / 2), "drag", v_rel=(0, -1), tex=FV_TEX, lab=(-42, 14))
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(30, -4))
     d.draw()
+    f.add('<g class="f" data-f="a">')                    # part b's answer
     d.motion(r"\overline{a}", (0, 1), (370, 340), 120, lab=(34, 10))
+    f.add("</g>")
     f.arrow(500, 260, 500, 390, MUTED, 3, 14)
     f.tex(500, 420, r"y", "middle", MUTED, 38, 60)
     return f.svg().replace('viewBox="0 0 600 500"', 'viewBox="60 0 480 440"')

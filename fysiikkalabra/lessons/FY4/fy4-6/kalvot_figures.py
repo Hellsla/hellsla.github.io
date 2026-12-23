@@ -97,7 +97,7 @@ def paino():
         f.tex(cx, 34, rf"\text{{{place}}}", "middle", INK, 44, 120)
         cy = 150
         d = FBD(f, 0.5, body=(cx, cy, 150, 100))
-        d.force("G", (0, -G), (cx, cy), "gravity", lab=(34, -6))
+        d.force("G", (0, -G), (cx, cy), "gravity", lab=(34, -6 if place == "Maa" else -24))
         d.draw()
         f.circle(cx, cy, 5, INK)
         f.tex(cx, 525, rf"G \approx {float(f'{G:.2g}'):.0f}\,\text{{N}}", "middle", FORCE, 42, 260)
@@ -209,7 +209,11 @@ def ex_fbd():
     d.draw()
     d.motion(r"\overline{a}", (-t[0], -t[1]), (130, 130), 90)
     P.angle_arc(f, cx, cy, 130, -90, -90 + deg, r"25^\circ", lab_r=170)
-    P.axes_slope(f, 540, 480, deg, L=56)
+    ox, oy, L = 540, 480, 56               # own axes: the y label stands clear of its arrow's head
+    ax, ay = (math.cos(th), -math.sin(th)), (math.sin(th), math.cos(th))
+    f.arrow(ox, oy, ox - L * ax[0], oy - L * ax[1], MUTED, 2, 10); f.arrow(ox, oy, ox - L * ay[0], oy - L * ay[1], MUTED, 2, 10)
+    f.tex(ox - (L + 14) * ax[0], oy - (L + 14) * ax[1], "x", "middle", MUTED)
+    f.tex(ox - (L + 14) * ay[0] - 14, oy - (L + 14) * ay[1] - 8, "y", "middle", MUTED)
     return f.svg()
 
 

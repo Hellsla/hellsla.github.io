@@ -66,7 +66,7 @@ def _dim_h(f, x, y1, y2, label, size=36):
     f.line(x, y1, x, y2, INK, 2.5)
     f.path(f"M{n(x)},{n(y1)} l-7,14 h14 Z", INK); f.path(f"M{n(x)},{n(y2)} l-7,-14 h14 Z", INK)
     if label:
-        f.tex(x - 14, (y1 + y2) / 2, label, "end", INK, size, 170)
+        f.tex(x - 14, (y1 + y2) / 2, label, "end", INK, size, 260)
 
 
 def valley_bars():
@@ -134,13 +134,13 @@ def resist():
     v.draw(f, 325)
     x, y = _car(f, v, -1, 150)
     f.line(x, y, 550, y, MUTED, 2, "8 7")
-    _dim_h(f, 0, y, 300, r"10\,\text{m}", 32)
+    _dim_h(f, 0, y, 300, r"h_1 = 10\,\text{m}", 32)
     f.line(-12, y, x, y, MUTED, 2, "8 7")
     f.line(-12, 300, 250, 300, MUTED, 2, "8 7")
     f.tex(300, 70, r"F_\text{vast} = 200\,\text{N}", "middle", INK, 36, 380)
-    f.tex(505, y - 40, r"h_2 = \,?", "middle", INK, 36, 170)
+    f.tex(440, y + 48, r"h_2 = \,?", "middle", INK, 36, 170)
     f.tex(300, 385, r"m = 400\,\text{kg}", "middle", INK, 34, 320)
-    return re.sub(r'viewBox="[^"]*"', 'viewBox="-120 0 720 420"', f.svg(), count=1)
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="-215 0 815 420"', f.svg(), count=1)
 
 
 def hills():
@@ -257,11 +257,13 @@ def work():
         if k == 0:
             f.arrow(cx + 45, fy - 35, cx + 130, fy - 35, FORCE, 6, 20); f.tex(cx + 116, fy - 70, r"\overline{F}", "middle", FORCE, 40, 70)
         elif k == 1:
-            f.arrow(cx + 45, fy, cx - 90, fy, FORCE, 6, 20); f.tex(cx - 84, fy - 36, r"\overline{F}_\mu", "middle", FORCE, 40, 80)
+            f.arrow(cx + 45, fy, cx - 90, fy, FORCE, 6, 20); f.tex(cx - 84, fy - 48, r"\overline{F}_\mu", "middle", FORCE, 40, 80)
         else:
             f.arrow(cx + 20, fy, cx + 20, fy - 88, FORCE, 6, 20); f.tex(cx + 56, fy - 58, r"\overline{N}", "start", FORCE, 40, 60)
         f.tex(440, fy - 78, word, "middle", INK, 36, 320)
+        f.add(f'<g class="f" data-f="w{k + 1}">')      # each sign comes with its paragraph
         f.tex(440, fy - 22, sign, "middle", INK, 44, 220)
+        f.add("</g>")
         if k < 2:
             f.line(20, fy + 45, 580, fy + 45, MUTED, 2, "6 6")
     return f.svg()
