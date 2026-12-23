@@ -1,6 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in the page's figures:
 gas particles and cold blue, hot red, measured data ink, extrapolation muted."""
-import re
+import importlib.util, pathlib, re
 from figlib import Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, GLASS, WATER, WATER_LIGHT, COLD, HOT, ALUMINIUM, METAL_EDGE, IRON, COLD_LIGHT
 
 
@@ -41,7 +41,6 @@ def title():
     _thermometer(f, 500, 150, 420, 250)
     f.tex(548, 270, "T", "middle", INK, 52)
     f.tex(270, 262, "p", "middle", INK, 52)
-    f.arrow(270, 232, 270, 160, INK, 6, 20)
     f.tex(46, 302, "V", "middle", INK, 52)
     f.arrow(62, 260, 62, 154, INK, 4, 18); f.arrow(62, 344, 62, 452, INK, 4, 18)
     return crop(f.svg(), 14, 6, 566, 488)
@@ -218,5 +217,14 @@ def jar():
     return crop(f.svg(), 55, 20, 490, 485)
 
 
-FIGURES = {"title": title, "tyre": tyre, "volume": volume, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d,
+def system():
+    """The page's system figure without the two arrows by p: they stood in the gas, not on the piston they push."""
+    spec = importlib.util.spec_from_file_location("fy33_page_figures", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    svg, n = re.subn(r'<line x1="(262|302)" y1="176"[^>]*/>\s*<path d="M\1,158[^>]*/>', "", page.system())
+    assert n == 2
+    return svg
+
+
+FIGURES = {"system": system, "title": title, "tyre": tyre, "volume": volume, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d,
            "scales": scales, "rule": rule, "thermo": thermo, "check": check, "vessel": vessel, "extrap": extrap, "jar": jar}

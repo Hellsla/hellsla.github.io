@@ -90,7 +90,7 @@ def opt_hold():
     f = _opt("k32-oa", "Henkilö pitää kirjaa paikallaan ojennetulla kädellä.", "kirja paikallaan")
     person(f, 150, 290, (252, 160))
     f.rect(232, 130, 90, 30, "#c0563a", INK, 3, 4)
-    f.arrow(277, 126, 277, 45, FORCE, 8, 26)
+    f.arrow(277, 145, 277, 45, FORCE, 8, 26)
     return f.svg()
 
 
@@ -98,7 +98,7 @@ def opt_carry():
     f = _opt("k32-ob", "Henkilö kantaa reppua vaakasuoraan.", "reppu käytävällä")
     person(f, 190, 290, (224, 205))
     f.rect(112, 140, 64, 88, SAND, INK, 3, 16)
-    f.arrow(144, 134, 144, 50, FORCE, 8, 26)
+    f.arrow(144, 160, 144, 50, FORCE, 8, 26)
     f.arrow(250, 250, 385, 250, MUTED, 5, 22)
     return f.svg()
 
@@ -107,7 +107,7 @@ def opt_lift():
     f = _opt("k32-oc", "Henkilö nostaa laatikkoa ylöspäin.", "laatikko ylös")
     person(f, 130, 290, (222, 180))
     crate(f, 200, 145, 100, 80)
-    f.arrow(250, 140, 250, 45, FORCE, 8, 26)
+    f.arrow(250, 160, 250, 45, FORCE, 8, 26)
     f.arrow(345, 250, 345, 110, MUTED, 5, 22)
     return f.svg()
 
@@ -118,7 +118,7 @@ def opt_wall():
     for y in range(80, 280, 40):
         f.line(300, y, 370, y, METAL_EDGE, 2)
     person(f, 160, 290, (298, 162))
-    f.arrow(205, 162, 299, 162, FORCE, 8, 26)
+    f.arrow(300, 162, 366, 162, FORCE, 8, 26)
     return f.svg()
 
 

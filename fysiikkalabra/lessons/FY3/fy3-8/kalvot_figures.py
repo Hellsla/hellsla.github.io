@@ -30,7 +30,7 @@ def title():
     _comb(f, 60, 190, 360)
     f.tex(300, 300, r"\text{helteellä}", "middle", HOT, 44, 320)
     _comb(f, 330, 236, 360)
-    f.arrow(70, 420, 190, 420, HOT, 9, 30)
+    f.arrow(70, 420, 190, 420, INK, 9, 30)
     return f.svg()
 
 
@@ -157,8 +157,8 @@ def bridge():
     _bridge(f, 210)
     dim(f, 40, 540, 160)
     f.tex(290, 120, r"l_0 = 120\,\text{m}", "middle", INK, 42, 300)
-    f.arrow(542, 402, 542, 256, HOT, 7, 22)
-    f.tex(590, 430, r"\text{sauma}", "end", HOT, 40, 180)
+    f.arrow(542, 402, 542, 256, INK, 5, 18)
+    f.tex(590, 430, r"\text{sauma}", "end", INK, 40, 180)
     return f.svg()
 
 
@@ -167,7 +167,7 @@ def joint():
     f.tex(20, 40, r"\text{kansi}", "start", INK, 40, 200)
     f.tex(580, 40, r"\text{maatuki}", "end", INK, 40, 200)
     _comb(f, 90, 200, 370)
-    f.arrow(60, 180, 180, 180, HOT, 9, 30)
+    f.arrow(60, 180, 180, 180, INK, 9, 30)
     f.line(200, 270, 200, 350, MUTED, 2.5, "8 6")
     f.line(246, 270, 246, 350, HOT, 2.5, "8 6")
     dim(f, 200, 246, 340)
