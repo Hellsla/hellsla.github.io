@@ -173,7 +173,8 @@ def energy():
     for k, (name, e, col, val) in enumerate(rows):
         y = 54 + k * 56
         f.tex(x0 - 10, y, name, "end")
-        f.rect(x0, y - 16, max(6, X(e) - x0), 32, col, rx=2)
+        if e > 100: f.rect(x0, y - 16, X(e) - x0, 32, col, rx=2)
+        else: f.add(f'<rect x="{x0}" y="{y - 16}" width="{X(e) - x0:.2f}" height="32" fill="{col}"/>')   # exact: f.rect rounds to 0.5, and the ratio is 1.54
         if e > 100: f.tex(X(e) - 10, y, val, "end", color=WHITE)
         else: f.tex(X(e) + 10, y, val, "start", bg=True)
     return f.svg()

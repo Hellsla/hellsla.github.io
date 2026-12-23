@@ -64,10 +64,10 @@ On **5 December 2022** NIF's lasers delivered $2.05\ \text{MJ}$ to a target, and
   <rect x="220" y="38" width="340" height="32" rx="2" fill="#6c757d"/>
   <foreignObject x="463" y="39.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#ffffff">$\approx 300\ \text{MJ}$</div></foreignObject>
   <foreignObject x="40" y="95.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{laser on target}$</div></foreignObject>
-  <rect x="220" y="94" width="6" height="32" rx="2" fill="#2f9e44"/>
+  <rect x="220" y="94" width="2.32" height="32" fill="#2f9e44"/>
   <foreignObject x="232.5" y="95.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2.05\ \text{MJ}$</span></div></foreignObject>
   <foreignObject x="52" y="151.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{fusion energy}$</div></foreignObject>
-  <rect x="220" y="150" width="6" height="32" rx="2" fill="#e8590c"/>
+  <rect x="220" y="150" width="3.57" height="32" fill="#e8590c"/>
   <foreignObject x="233.5" y="151.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$3.15\ \text{MJ}$</span></div></foreignObject>
 </svg>
 
