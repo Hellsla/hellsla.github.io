@@ -1,0 +1,80 @@
+{
+ "v": 1,
+ "nimi": "Power from a graph",
+ "variantit": {
+  "energia-a": {
+   "tilanne": {
+    "laite": "The graph shows the energy converted by two devices, A and B, as a function of time. Each device converts energy at a steady power."
+   },
+   "kysymys": "How much energy does device A convert in ${{t}}\\,\\text{s}$? Give the answer in kilojoules.",
+   "kuva_alt": "Graph of energy E (kJ) against time t (s). The straight lines of devices A and B start at the origin, and A is steeper. Line A passes through (40 s; 60 kJ) and line B through (40 s; 20 kJ). The time axis runs from 0 to 80 s and the energy axis from 0 to 120 kJ.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t={{t}}\\,\\text{s}$ and line A in the graph. Asked: the energy $E$ in kilojoules.",
+    "**Principle.** Power is the energy converted divided by the time. In an energy–time graph the steepness of the line is the power, and it is read from a clear grid point.",
+    "**Formula.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=Pt$",
+    "**Conversions.** No conversions are needed: $\\text{kW}$ times $\\text{s}$ is $\\text{kJ}$. Line A passes through the grid point $(40\\,\\text{s};\\ 60\\,\\text{kJ})$. From the graph: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}}=1.50\\,\\text{kW}$",
+    "**Substitution.** $E=Pt={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}$",
+    "**Answer.** $E={{a}}\\,\\text{kJ}$. The time is given with three figures and the power is read at a grid point, so the answer has {{sn}} significant figures.",
+    "**Reasonableness.** At $80\\,\\text{s}$ line A is at $120\\,\\text{kJ}$. The time is shorter than $80\\,\\text{s}$, so the energy cannot be more than $120\\,\\text{kJ}$."
+   ]
+  },
+  "energia-b": {
+   "tilanne": {
+    "laite": "The graph shows the energy converted by two devices, A and B, as a function of time. Each device converts energy at a steady power."
+   },
+   "kysymys": "How much energy does device B convert in ${{t}}\\,\\text{s}$? Give the answer in kilojoules.",
+   "kuva_alt": "Graph of energy E (kJ) against time t (s). The straight lines of devices A and B start at the origin, and A is steeper. Line A passes through (40 s; 60 kJ) and line B through (40 s; 20 kJ). The time axis runs from 0 to 80 s and the energy axis from 0 to 120 kJ.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t={{t}}\\,\\text{s}$ and line B in the graph. Asked: the energy $E$ in kilojoules.",
+    "**Principle.** Power is the energy converted divided by the time. In an energy–time graph the steepness of the line is the power, and it is read from a clear grid point.",
+    "**Formula.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=Pt$",
+    "**Conversions.** No conversions are needed: $\\text{kW}$ times $\\text{s}$ is $\\text{kJ}$. Line B passes through the grid point $(40\\,\\text{s};\\ 20\\,\\text{kJ})$. From the graph: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{20\\,\\text{kJ}}{40\\,\\text{s}}=0.500\\,\\text{kW}$",
+    "**Substitution.** $E=Pt={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{s}$",
+    "**Answer.** $E={{a}}\\,\\text{kJ}$. The time is given with three figures and the power is read at a grid point, so the answer has {{sn}} significant figures.",
+    "**Reasonableness.** At $80\\,\\text{s}$ line B is at $40\\,\\text{kJ}$. The time is shorter than $80\\,\\text{s}$, so the energy cannot be more than $40\\,\\text{kJ}$."
+   ]
+  },
+  "aika-a": {
+   "tilanne": {
+    "laite": "The graph shows the energy converted by two devices, A and B, as a function of time. Each device converts energy at a steady power."
+   },
+   "kysymys": "How long does it take device A to convert ${{e}}\\,\\text{kJ}$ of energy? Give the answer in seconds.",
+   "kuva_alt": "Graph of energy E (kJ) against time t (s). The straight lines of devices A and B start at the origin, and A is steeper. Line A passes through (40 s; 60 kJ) and line B through (40 s; 20 kJ). The time axis runs from 0 to 80 s and the energy axis from 0 to 120 kJ.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{e}}\\,\\text{kJ}$ and line A in the graph. Asked: the time $t$ in seconds.",
+    "**Principle.** Power is the energy converted divided by the time. In an energy–time graph the steepness of the line is the power, and it is read from a clear grid point.",
+    "**Formula.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ t=\\dfrac{E}{P}$",
+    "**Conversions.** No conversions are needed: $\\text{kJ}$ divided by $\\text{kW}$ is $\\text{s}$. Line A passes through the grid point $(40\\,\\text{s};\\ 60\\,\\text{kJ})$. From the graph: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{60\\,\\text{kJ}}{40\\,\\text{s}}=1.50\\,\\text{kW}$",
+    "**Substitution.** $t=\\dfrac{E}{P}=\\dfrac{ {{e}}\\,\\text{kJ} }{ {{P}}\\,\\text{kW} }$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. The energy is given with three figures and the power is read at a grid point, so the answer has {{sn}} significant figures.",
+    "**Reasonableness.** The time is under $80\\,\\text{s}$, which fits the graph. Also, the product $Pt$ is about the given energy ${{e}}\\,\\text{kJ}$."
+   ]
+  },
+  "aika-b": {
+   "tilanne": {
+    "laite": "The graph shows the energy converted by two devices, A and B, as a function of time. Each device converts energy at a steady power."
+   },
+   "kysymys": "How long does it take device B to convert ${{e}}\\,\\text{kJ}$ of energy? Give the answer in seconds.",
+   "kuva_alt": "Graph of energy E (kJ) against time t (s). The straight lines of devices A and B start at the origin, and A is steeper. Line A passes through (40 s; 60 kJ) and line B through (40 s; 20 kJ). The time axis runs from 0 to 80 s and the energy axis from 0 to 120 kJ.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{e}}\\,\\text{kJ}$ and line B in the graph. Asked: the time $t$ in seconds.",
+    "**Principle.** Power is the energy converted divided by the time. In an energy–time graph the steepness of the line is the power, and it is read from a clear grid point.",
+    "**Formula.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ t=\\dfrac{E}{P}$",
+    "**Conversions.** No conversions are needed: $\\text{kJ}$ divided by $\\text{kW}$ is $\\text{s}$. Line B passes through the grid point $(40\\,\\text{s};\\ 20\\,\\text{kJ})$. From the graph: $P=\\dfrac{\\Delta E}{\\Delta t}=\\dfrac{20\\,\\text{kJ}}{40\\,\\text{s}}=0.500\\,\\text{kW}$",
+    "**Substitution.** $t=\\dfrac{E}{P}=\\dfrac{ {{e}}\\,\\text{kJ} }{ {{P}}\\,\\text{kW} }$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. The energy is given with three figures and the power is read at a grid point, so the answer has {{sn}} significant figures.",
+    "**Reasonableness.** The time is under $80\\,\\text{s}$, which fits the graph. Also, the product $Pt$ is about the given energy ${{e}}\\,\\text{kJ}$."
+   ]
+  }
+ },
+ "virheet": {
+  "energia-a-toinen-suora": "You read the wrong line. The question is about device A, not device B.",
+  "energia-b-toinen-suora": "You read the wrong line. The question is about device B, not device A.",
+  "energia-a-jaettu": "You divided the time by the power. Energy is power times time: $E=Pt$.",
+  "energia-b-jaettu": "You divided the time by the power. Energy is power times time: $E=Pt$.",
+  "aika-a-kerrottu": "You multiplied the energy by the power. Time is energy divided by power: $t=E/P$.",
+  "aika-b-kerrottu": "You multiplied the energy by the power. Time is energy divided by power: $t=E/P$.",
+  "aika-a-toinen-suora": "You used the power of device B. Read the power from line A.",
+  "aika-b-toinen-suora": "You used the power of device A. Read the power from line B."
+ }
+}
