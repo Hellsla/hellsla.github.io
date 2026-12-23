@@ -17,7 +17,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa sitten simulaatioon."},
 
-    {"type": "kokeile", "id": "katkaise", "poster": "fy5-3/release",
+    {"type": "kokeile", "id": "katkaise", "title": "Kokeile simulaatiota", "poster": "fy5-3/release",
      "notes": "Katkaise naru eri kohdissa. Näytä kulma $\\alpha$ ja vauhti irrotuksen jälkeen."},
 
     {"type": "muistiinpano", "id": "ympyraliike", "title": "Tasainen ympyräliike", "cols": "c46",
