@@ -6,7 +6,7 @@
 
     {"type": "pohdi", "id": "kysymys", "title": "Yksi kvantti kerrallaan. Mistä raidat tulevat?", "left": [{"fig": "kalvo/setup", "f": false}, {"p": "Laitteessa on kerrallaan yleensä enintään yksi fotoni tai elektroni. Kulkeeko se vain toisen raon kautta?", "f": false}], "notes": "Kerää veikkaukset taululle. Niihin palataan viimeisellä kalvolla."},
 
-    {"type": "kokeile", "id": "simulaatio", "poster": "fy8-4/buildup", "notes": "Paina ensin Käynnistä ja seuraa yksittäisiä kvantteja, sitten +1000 osumaa. Kokeile fotoneja ja elektroneja."},
+    {"type": "kokeile", "id": "simulaatio", "title": "Yksi kvantti kerrallaan: mitä varjostimelle kertyy?", "poster": "fy8-4/buildup", "notes": "Paina ensin Käynnistä ja seuraa yksittäisiä kvantteja, sitten +1000 osumaa. Kokeile fotoneja ja elektroneja."},
 
     {"type": "tilanne", "id": "kertyminen", "title": "Osumat kertyvät raidoiksi", "left": [{"fig": "kalvo/buildup", "f": false}, {"p": "Yksittäisen pisteen paikkaa **ei voi ennustaa**, mutta monista pisteistä syntyy raitakuvio."}], "notes": "Sama toistuu elektroneilla. Pisteet on arvottu mallin jakaumasta."},
 
