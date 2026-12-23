@@ -590,7 +590,7 @@
    "title": "What does the result show?",
    "text": [
     "Write two or three sentences. Start with what worked, then the evidence from your log, then what you would improve. A frame: “My [build] [worked / did not work] because [evidence from the log]. The hardest fault was [fault], and I fixed it by [one change]. Next I would [improvement].”",
-    "Your build may fail at first and that is normal: a fault that you found and fixed is evidence of engineering, so report it."
+    "Your build may fail at first and that is normal: a fault that you found and fixed is evidence of engineering, so report it. Tell another team about your hardest fault with “I expected … but I got …”; they ask how you checked it."
    ]
   },
   {

@@ -105,10 +105,10 @@ def lorentz():
 
 def mirror():
     """Side view of a magnetic mirror: field lines converge at both ends (B up to 4 B0); a particle with a large pitch
-    angle spirals and turns back; the velocity split into v_par and v_perp at one point."""
+    angle spirals back and forth between two turning points; the velocity split into v_par and v_perp at one point."""
     f = Fig("fy14mc-mirror", 440, "Side view of a magnetic mirror. Green field lines run from left to right; they are spread "
             "out in the middle and squeezed together at both ends, where two coils make the field four times stronger. A particle "
-            "path spirals around the axis, moving to the right, and turns back before the right-hand coil. In the middle, the "
+            "path spirals around the axis between two turning points, one before each coil. In the middle, the "
             "particle's velocity arrow, blue, is split into a part along the field, v parallel, and a part across it, v perpendicular; "
             "the angle between the velocity and the field is the pitch angle theta.")
     # Light correction (teacher 2026-11-11, illustration audit): the names of the velocity parts and of θ were crammed on
@@ -130,18 +130,21 @@ def mirror():
     f.tex(xm, 40, r"B_0", "middle")
     # the helical path: its radius shrinks as 1/sqrt(B) and it turns back where B = B0 / sin^2(55°)
     xr = xm + L * math.sqrt((1 / math.sin(math.radians(55)) ** 2 - 1) / 3)
-    x_start, N, turns = xm - 190, 400, 9
+    N, turns = 400, 6                      # from the left turning point to the right one
     pts = []
     for i in range(N + 1):
         t_ = i / N
-        xc = x_start + (xr - x_start) * math.sin(t_ * math.pi / 2)      # slows down towards the turning point
+        xc = xm - (xr - xm) * math.cos(t_ * math.pi)                   # fastest in the middle, slow at both ends
         a = t_ * 2 * math.pi * turns
         pts.append((xc + 13 * math.sin(a), y0 + 46 * w(xc) * math.cos(a)))
     f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts), stroke=INK, w=2, extra='stroke-opacity="0.75"')
     f.arrow(xr + 6, y0 - 70, xr - 34, y0 - 70, INK, 2.5, 12)
     f.tex(xr - 14, y0 - 92, r"\text{turns back}", "middle", bg=True)
+    xl = 2 * xm - xr
+    f.arrow(xl - 6, y0 - 70, xl + 34, y0 - 70, INK, 2.5, 12)
+    f.tex(xl + 14, y0 - 92, r"\text{turns back}", "middle", bg=True)
     # velocity components at the middle
-    px, py = pts[round(3 / turns * N)]                               # the third turn: under it the band is widest
+    px, py = pts[N // 2]                                              # the middle of the machine, where B = B0
     th = math.radians(55); vl = 80
     tx, ty = px + vl * math.cos(th), py + vl * math.sin(th)
     # the parts drawn from the particle: v_perp straight down, then v_par along the field to the tip of v

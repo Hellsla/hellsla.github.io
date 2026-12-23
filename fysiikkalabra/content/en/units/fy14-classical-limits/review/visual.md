@@ -1,6 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 89245a96de8c6c60
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 5c714c94406eed96
 
-1. Blocking: none
-2. Checked: every stop-think box at 390 and 1280 px (DOM checks: no horizontal overflow, no raw $ or \n, answer details open cleanly; captures of each box with surrounding text/figures); boxes sit after a complete paragraph or figure, none between a sentence and its formula/figure. Consistent look across units. Note: the unit was first built with literal *...* asterisks in boxes of fy14-fr-bonjour/fy14-fr-lire (fixed by the hash change; rebuilt output shows em tags, no asterisks).
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta review only: git diff f811d9ee HEAD (correction pass); unchanged content not re-judged.
+- Captures (retaken for this hash): stage-selita-390-2 (catastrophe graph and reworded text), 390-3; stage-sovella-390-1 (renamed task "infrared light from skin", new prompt).
+- Paragraph crops at 390: black body, iron-bar colours, spectrometer prompt.
+- Source only: graph alt text, teacher note, choice feedback, hidden worked-example step.
+- Preview page at 390 px: no KaTeX errors, no horizontal overflow.
+
+## Scores
+illustrations 4 · typography 5 · English 4 · accessibility 4

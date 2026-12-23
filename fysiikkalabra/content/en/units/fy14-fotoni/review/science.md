@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8d898876e414eb71
-SCOPE: delta
+CONTENT-HASH: aaca09d118128686
 
 ## Blocking
-None.
+None. The previous blocking item is resolved:
+- teacher.md (Assessment, "Modern physics") now asks "what the measurement shows and whether classical physics can explain it", the same as the prompt of `modern`. It no longer implies that the electron beam contradicts classical physics.
+- The `modern` model answer now says "Classical physics explains this circle: the magnetic force is the centripetal force." This is right: $evB = mv^2/r$ gives $r = mv/(eB)$, the formula in the sentence before it.
 
 ## Polish
-- "in about an hour a group does two" (Choose your stations) is stated as fact about Fotoni, but neither cited source note gives a number of works per group (they give about 60 min of lab work and the station list). The `modern` task assumes at least two stations. Suggest "a group usually does about two, as agreed" or source the number.
-- Photoelectric row, After the visit: "The fit and the worked example" could also name the own-data task, which is the one that uses the group's own table.
+- Criterion 1 of `modern` could follow the prompt too: "says whether classical physics can explain the result, or names the new idea". The present wording accepts the model answer, so it is not an error.
+- `modern-help` offers only "Classical physics predicted …, but we saw …", which does not suit the electron beam. Suggest adding "Classical physics explains this result: …".
 
 ## Checked
-- **Diff scope.** New section {Visit} with its theory activity `theory-visit` (stage herata, before `review`); worksheet heading renamed to "At the laboratory: lab worksheet" (anchor {Worksheet} unchanged, teacher.md reference updated); one added worksheet intro clause; source dates 2026-12-18 and the extended material-bank note. No formula, number, answer, feedback or safety line changed; the safety list is untouched.
-- **Station rows against the predictions.** Prediction order in inquiry.json: 1 `pred-current` (photoelectric), 2 `pred-radius` (electron beam, e/m), 3 `pred-photons` (double slit), 4 `pred-peak` (hot filament). Each row names the right prediction and the right Stations subsection (Photoelectric effect; Charge-to-mass ratio; Double slit, also with single photons; Hot filament and spectra; Millikan's oil drops), the right worksheet station heading, and the right after-visit item (`theory-fit` worked example; `em-task`; `slit-task` band spacing Δy; Evidence section for hot filament, spectra and oil drops, which the Evidence paragraphs do cover). Spectra and oil drops correctly have no prediction.
-- **Three-step map.** Predict/Investigate up to *Safety at the stations*, then the worksheet in Investigate, then theory/Apply/Check matches the stage order of the activities.
-- **Facts.** Double-slit video "about 7 min" agrees with teacher.md (7:25, required before the visit). The re-read note (double slit is demonstration plus analysis of ready-collected data; Millikan in full only for the especially interested) is consistent with the page's "qualitative" oil-drop station. The new text makes no physics claim beyond the station names.
-- **Hash.** 8d898876e414eb71 at the start and the end.
+- Delta since 085a4cf69765456e: one line in teacher.md and one sentence in the `modern` model answer. No formula, number, option, feedback or safety line changed.
+- Consistency: the key idea in unit.md (the electron-beam station shows classical motion and gives $e/m$), the `modern` prompt, model answer and criteria, and teacher.md now agree. No other line of the unit calls the electron beam non-classical.
+- The photoelectric half of the model answer is unchanged and right: the classical expectation (brighter light, faster electrons) is contradicted by a stopping voltage that depends only on the colour.
+- Carried over from the previous report, not recomputed: the `own-data` values (h = 6.57·10^-34 J·s before rounding; final result (6.6 ± 0.2)·10^-34 J·s).
+- Hash aaca09d118128686 at the start and the end.

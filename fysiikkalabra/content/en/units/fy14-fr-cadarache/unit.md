@@ -23,7 +23,7 @@ France has two large public research organisations:
 **Cadarache** is one of the CEA's centres. Research there began in 1959, and over 5,000 people work on energy:
 fission reactors and their fuel, nuclear waste, solar energy and fusion. Its tokamak **Tore Supra** (1988–2010)
 was rebuilt as **WEST**. On 12 February 2025, WEST held a plasma for 1,337 seconds (over 22 minutes), which the CEA called a world record for
-plasma duration: 25 % longer than China's EAST tokamak had managed a few weeks before.
+plasma duration in a tokamak: 25 % longer than China's EAST tokamak had managed a few weeks before. On 10 December 2026 WEST broke its own record: 2,322 seconds.
 
 **ITER** is not part of the CEA: it is a separate international organisation, built next to the Cadarache centre.
 On 28 June 2005, in Moscow, the ITER partners chose Cadarache instead of Rokkasho in Japan, and the ITER Agreement

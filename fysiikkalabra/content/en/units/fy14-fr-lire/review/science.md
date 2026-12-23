@@ -1,6 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e1c14049ce6a5690
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 42e7da3d69870421
 
-1. Blocking: none
-2. Checked: Box (after the five strategies list): réacteur via the word-ending strategy, -eur = -or, so reactor. Correct, and réacteur is the text's own example for strategy 3. Markup (span lang, em, non-breaking hyphen) well formed. Polish: strategy 2 (look-alike words) also gives the meaning, so 'which strategy' has a second defensible answer; the model answer is still right, not blocking.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: only the teacher's note on changing facts, "surpassed by 2,322 seconds on 10 December 2026". Right.
+- CEA release of 11 December 2026: 2,322 s on 10 December 2026, nearly 75 % longer than WEST's February 2025 record; 4.6 GJ injected at 2 MW, "a new world record for the total energy injected into a tokamak plasma". It does not call the duration a world record.
+- The French news text, its questions and the model summary date the record to 12 February 2025 and attribute it to the CEA, so they stay true and every answer holds. No text calls it the current record.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ccf03965165f3bca
+CONTENT-HASH: 2c66fea509fa52c0
 
 ## Blocking
 None.
@@ -9,7 +9,6 @@ None.
 - ep-g-cm, Järkevyys: "joulen kokoluokkaa" ei pidä 9 rivillä 300:sta ($10$–$17{,}6\,\text{J}$), eikä lause tarkista ilmentymää. ep-kj:n rivi toistaa annetut tiedot.
 
 ## Checked
-- Kierros 2 (delta). `rutiini-hash` alussa ja lopussa sama: ccf03965165f3bca.
-- Muutos kierroksesta 1: vain fi-easy-otsikko "Onko järkevä?". Pohja, testit ja muut tekstit ennallaan.
-- Laskin uudelleen kaikki 16 testiä ja, tuoreena otoksena, kaikki 900 riviä omilla kaavoillani ($mgh$, $mgh/1000$, $(m/1000)g(h/100)$; $g=9{,}81\,\text{m/s}^2$): poikkeamia 0, testit kontekstiensa alueilla.
-- `physics_phrases.py` kolmelle kielelle: ei osumia.
+- Delta: ainoa muutos hyväksytystä versiosta on "joulina" → "jouleina" (fi, fi-easy); en, luvut, kaavat, pohja ja vastaukset ennallaan. Laskin perusversion sormenjäljen: se on sama kuin edellisen PASS-raportin.
+- Palaute ep-kj-ei-kj: mgh SI-yksiköissä on jouleina, ja 1 kJ = 1000 J; jako tuhannella on oikein.
+- Hash 2c66fea509fa52c0 at the start and the end.

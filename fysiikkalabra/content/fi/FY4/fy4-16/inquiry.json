@@ -263,7 +263,7 @@
       "hints": [
         "Mitkä kaksi mekaanisen energian osaa muuttuvat, kun hyppääjä laskeutuu ja hidastuu? Ilmanvastuksen voimaa ei anneta, joten kumpi työkalu sopii?",
         "Energiaperiaatteen mukaan ilmanvastuksen työ on yhtä suuri kuin mekaanisen energian muutos $\\Delta E_\\text{mek}$ (loppu miinus alku). Potentiaalienergia pienenee $mgh$ ja liike-energia pienenee $\\tfrac12 m(v_1^2 - v_2^2)$.",
-        "Laske $mgh$ ja liike-energian pieneneminen $\\tfrac12 m(v_1^2 - v_2^2)$ erikseen ja laske ne yhteen. Muuta lopuksi jouleet kilojouleiksi."
+        "Laske $mgh$ ja liike-energian pieneneminen $\\tfrac12 m(v_1^2 - v_2^2)$ erikseen ja laske ne yhteen. Muuta lopuksi joulet kilojouleiksi."
       ],
       "mistakes": [
         {
