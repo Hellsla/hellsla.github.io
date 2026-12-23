@@ -279,6 +279,10 @@ for n in ("checks-1", "checks-4", "checks-8", "checks-9", "checks-11", "checks-1
     check(f"{n} downloads no build artifact", "name: built-" not in "\n".join(J[n]))
 check("checks-15 is gone: the determinism check is build-site-b and qa's manifest comparison (the former check is not lost)", "checks-15" not in J)
 every = set(J) - {"qa"}
+# one build date per run: every job that builds the site takes the commit's time (luvut.py today()), so two renders of a commit cannot differ by the day
+for n in ("plan", "build-preview", "build-site-b"):
+    L = "\n".join(J[n])
+    check(f"{n} sets SOURCE_DATE_EPOCH from the commit before it builds", 'SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)' in L and L.index("SOURCE_DATE_EPOCH=") < L.index("scripts/build.py"))
 check("qa waits for every other job", set(qa) == every, f"missing: {sorted(every - set(qa))}; extra: {sorted(set(qa) - every)}")
 check("inquiry waits for mode and plan only (its workers build their pages)", (needs_of(J["inquiry"]) or []) == ["mode", "plan"], str(needs_of(J["inquiry"])))
 check("layout waits for mode and plan only (plan uploads the site it opens)", (needs_of(J["layout"]) or []) == ["mode", "plan"], str(needs_of(J["layout"])))
