@@ -45,10 +45,10 @@ def title():
     f.line(xs, y0, 575, y0, RULE, 2, "8 7")
     wave(f, xs, 575, y0, A, lam, xs, w=9)
     hand(f, xs, y0)
-    xp = xs + 0.75 * lam      # a trough
-    both_ways(f, xp, y0 - A - 4, y0 + A + 62)
-    f.circle(xp, y0 + A, 13, INK, WHITE, 3)
-    f.tex(xp + 36, y0 + A - 6, r"\text{P}", "middle", INK, 34, 60)
+    xp = xs + lam             # a point at the equilibrium position
+    both_ways(f, xp, y0 - A, y0 + A)
+    f.circle(xp, y0, 13, INK, WHITE, 3)
+    f.tex(xp + 36, y0 + 30, r"\text{P}", "middle", INK, 34, 60)
     dim(f, xs + lam / 4, xs + 5 * lam / 4, 135, r"\lambda", 42, below=False)
     return f.svg()
 
@@ -186,7 +186,7 @@ def front():
            + f" L580,{y0}", "none", ROPE, 7, 'stroke-linecap="round"')
     hand(f, x0, y0)
     f.line(xf, y0 - 80, xf, y0 + 90, MUTED, 2.5, "7 6")
-    dim(f, x0 + 0.75 * L, x0 + 1.75 * L, 110, rf"\lambda = {L_m:.1f}".replace(".", "{,}") + r"\,\text{m}", 38, below=False, width=280)
+    dim(f, x0 + 1.25 * L, x0 + 2.25 * L, 110, rf"\lambda = {L_m:.1f}".replace(".", "{,}") + r"\,\text{m}", 38, below=False, width=280)
     dim(f, x0, xf, 325, rf"s = {s:.1f}".replace(".", "{,}") + r"\,\text{m}", 38)
     return f.svg()
 
