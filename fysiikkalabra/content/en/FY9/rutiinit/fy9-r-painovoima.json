@@ -1,0 +1,86 @@
+{
+ "v": 1,
+ "nimi": "Gravitational force",
+ "variantit": {
+  "g-kg": {
+   "tilanne": {
+    "kirja": "A thick book has a mass of ${{m}}\\,\\text{kg}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "reppu": "A school bag is full of books and its mass is ${{m}}\\,\\text{kg}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "pyora": "A bicycle has a mass of ${{m}}\\,\\text{kg}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the gravitational force in $\\text{N}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the gravitational force $G$ in $\\text{N}$.",
+    "**Principle.** The gravitational force, or weight $G$, is the force the Earth exerts on an object. It is directly proportional to the mass: for every kilogram it is $g$ newtons.",
+    "**Formula.** $G=mg$",
+    "**Conversions.** Not needed: the mass is in kilograms.",
+    "**Substitution.** $G={{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
+    "**Answer.** $G={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$, which is the value of the acceleration of free fall."
+   ]
+  },
+  "g-g": {
+   "tilanne": {
+    "omena": "An apple has a mass of ${{m}}\\,\\text{g}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "puhelin": "A smartphone has a mass of ${{m}}\\,\\text{g}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kirja": "A notebook and a textbook have a total mass of ${{m}}\\,\\text{g}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the gravitational force in $\\text{N}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{g}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the gravitational force $G$ in $\\text{N}$.",
+    "**Principle.** The gravitational force, or weight $G$, is the force the Earth exerts on an object. It is directly proportional to the mass: for every kilogram it is $g$ newtons.",
+    "**Formula.** $G=mg$",
+    "**Conversions.** The mass is in grams, but the formula needs kilograms: $1\\,\\text{g}=0.001\\,\\text{kg}$, so $m={{m}}\\cdot0.001\\,\\text{kg}$.",
+    "**Substitution.** $G={{m}}\\cdot0.001\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
+    "**Answer.** $G={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{G}{m}=\\dfrac{ {{a}}\\,\\text{N} }{ {{m}}\\cdot0.001\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. A small object weighs at most about $10\\,\\text{N}$."
+   ]
+  },
+  "g-kn": {
+   "tilanne": {
+    "henkiloauto": "A car has a mass of ${{m}}\\,\\text{t}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "linja": "A bus has a mass of ${{m}}\\,\\text{t}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kuorma": "A loaded lorry has a mass of ${{m}}\\,\\text{t}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the gravitational force in $\\text{kN}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{t}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the gravitational force $G$ in $\\text{kN}$.",
+    "**Principle.** The gravitational force, or weight $G$, is the force the Earth exerts on an object. It is directly proportional to the mass: for every kilogram it is $g$ newtons.",
+    "**Formula.** $G=mg$",
+    "**Conversions.** The mass is in tonnes and the result is wanted in kilonewtons: $1\\,\\text{t}=1000\\,\\text{kg}$ and $1\\,\\text{kN}=1000\\,\\text{N}$.",
+    "**Substitution.** $G={{m}}\\cdot1000\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot\\dfrac{1\\,\\text{kN}}{1000\\,\\text{N}}$",
+    "**Answer.** $G={{a}}\\,\\text{kN}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{ {{a}}\\cdot1000\\,\\text{N} }{ {{m}}\\cdot1000\\,\\text{kg} }\\approx{{g}}\\,\\text{m/s}^{2}$. The weight of an object with a mass of one tonne is about $10\\,\\text{kN}$."
+   ]
+  },
+  "g-massa": {
+   "tilanne": {
+    "kassi": "The gravitational force on a shopping bag is ${{G}}\\,\\text{N}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "ihminen": "The gravitational force on a person is ${{G}}\\,\\text{N}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kirja": "The gravitational force on a book is ${{G}}\\,\\text{N}$. The acceleration of free fall is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the mass in $\\text{kg}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $G={{G}}\\,\\text{N}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the mass $m$ in $\\text{kg}$.",
+    "**Principle.** The gravitational force, or weight $G$, is directly proportional to the mass: $G=mg$. When the weight is known, the mass is found by dividing the weight by the acceleration of free fall.",
+    "**Formula.** $G=mg\\ \\Rightarrow\\ m=\\dfrac{G}{g}$",
+    "**Conversions.** Not needed: the gravitational force is in newtons.",
+    "**Substitution.** $m=\\dfrac{ {{G}}\\,\\text{N} }{ {{g}}\\,\\text{m/s}^{2} }$",
+    "**Answer.** $m={{a}}\\,\\text{kg}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $mg={{a}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}\\approx{{G}}\\,\\text{N}$, which is the given gravitational force."
+   ]
+  }
+ },
+ "virheet": {
+  "g-kg-ilman-g": "The acceleration of free fall $g$ is missing. The gravitational force is $G=mg$, not just the number of the mass.",
+  "g-kg-jaettu": "The mass is not divided by the acceleration of free fall. The gravitational force is the product of the mass and $g$: $G=mg$.",
+  "g-g-ei-muunnosta": "The mass is still in grams. Convert it to kilograms: $1\\,\\text{g}=0.001\\,\\text{kg}$.",
+  "g-g-ilman-g": "The acceleration of free fall $g$ is missing. The gravitational force is $G=mg$, not just the mass in kilograms.",
+  "g-g-jaettu": "The mass is not divided by the acceleration of free fall. The gravitational force is the product of the mass and $g$: $G=mg$.",
+  "g-kn-ei-kn": "The result is in newtons. To get kilonewtons, divide by a thousand: $1\\,\\text{kN}=1000\\,\\text{N}$.",
+  "g-kn-t-kg": "A tonne is $1000\\,\\text{kg}$, not $1\\,\\text{kg}$. Convert the mass to kilograms before calculating: $1\\,\\text{t}=1000\\,\\text{kg}$.",
+  "g-kn-ilman-g": "The acceleration of free fall $g$ is missing. The gravitational force is $G=mg$, not just the mass in tonnes.",
+  "g-massa-kerrottu": "The mass is found by dividing the gravitational force by $g$, not by multiplying: $G=mg$, so $m=G/g$.",
+  "g-massa-ilman-g": "The gravitational force and the mass are not the same number. Divide the gravitational force by the acceleration of free fall: $m=G/g$."
+ }
+}

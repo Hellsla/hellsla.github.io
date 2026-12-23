@@ -1,6 +1,6 @@
 # FY9, osa 3: kuvaluonnokset ja pienet korjaukset, NYT/UUSI (2026-12-23)
 
-Tunnukset ovat samat kuin raportissa `FY9-3.md`. **Tila:** ei hyväksytty.
+Tunnukset ovat samat kuin raportissa `FY9-3.md`. **Tila:** opettaja hyväksyi 2026-12-23 (B 857, `docs/hyvaksynnat.md`).
 
 Ei mukana: M6 (kuvaajan vaihtotekstin linja, opettaja päättää) sekä T6, M12 ja M13 (merkintätapa ja pyöristystarkkuus).
 

@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "nimi": "Äänen intensiteetti",
+ "variantit": {
+  "teho": {
+   "tilanne": {
+    "*": "Äänilähde on pieni kuin piste. Sen teho on ${{P}}\\,\\text{W}$. Ääni leviää yhtä paljon joka suuntaan."
+   },
+   "kysymys": "Mikä on äänen intensiteetti (teho neliömetriä kohti) ${{r}}\\,\\text{m}$ päässä?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{W}$, $r={{r}}\\,\\text{m}$. Kysytty: intensiteetti $I$",
+    "**Periaate.** Teho jakautuu pallon pinnalle. Pallon säde on $r$ ja pinta-ala $4\\pi r^2$",
+    "**Kaava.** $I=\\dfrac{P}{4\\pi r^2}$",
+    "**Muunnokset.** Vastaus annetaan milliwatteina. $1\\,\\text{W}=1000\\,\\text{mW}$",
+    "**Laskeminen.** $I=\\dfrac{ {{P}}\\,\\text{W} }{4\\pi\\cdot({{r}}\\,\\text{m})^2}$",
+    "**Vastaus.** $I={{a}}\\,\\text{mW/m}^2$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Jos etäisyys on kaksinkertainen, intensiteetti on neljäsosa."
+   ]
+  }
+ },
+ "virheet": {
+  "ympyra": "Käytä pallon pinta-alaa $4\\pi r^2$, ei ympyrän alaa $\\pi r^2$.",
+  "ei-neliota": "Pallon pinta-alassa säde pitää korottaa toiseen."
+ }
+}

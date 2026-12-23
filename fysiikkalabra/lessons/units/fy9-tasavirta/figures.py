@@ -136,221 +136,116 @@ def hero():
     return f.svg()
 
 
-# --- the recognition chart ------------------------------------------------------------------------------------------
-# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
-# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
-# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
-# a quantity is always named by its label, never by its colour alone.
-import math
-from fbd import FORCE, VELOCITY, ACCEL
-PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
-PHF = round(PH * S) + 8
+# ---- the icons of the recognition chart (work queue 67.3; teacher 2026-12-06, B 300 and B 301): scripts/tunnistuskaavio.py ----
+# An icon is drawn straight into 64 x 64 units with the kit of tunnistuskaavio.py: four colours (G outlines and letters,
+# O the acting quantity, L the matter, Q the secondary), symbols only, and every coloured mark has its symbol beside it.
+import tunnistuskaavio as K
+from tunnistuskaavio import G, O, L, Q, it, iarr, iline, idots, idim, iaxes
 
 
-def _pic(f, x, y, draw):
-    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
-    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
-    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
+def _paristo(f, x, y):
+    """A cell on a vertical wire centred at (x, y): the long plate (the positive pole) up."""
+    iline(f, f"M{n(x - 6)},{n(y - 3)} h12", G, 2); iline(f, f"M{n(x - 3)},{n(y + 3)} h6", G, 3.5)
 
 
-def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
-    return f.tex(x, y, tex, anchor, col, size=11, w=w)
+def _vastus(f, x, y, vertical=False):
+    f.rect(x - 4, y - 8, 8, 16, L, G, 1.5, 1) if vertical else f.rect(x - 8, y - 4, 16, 8, L, G, 1.5, 1)
 
 
-def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
-    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
-    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
-    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
-    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
-    for s in (1, -1):
-        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
-
-
-def _floor(f, y, rough=False, x0=8, x1=136):
-    f.line(x0, y, x1, y, INK, 2.5, cap="round")
-    if rough:
-        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
-
-
-def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
-    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
-
-
-def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
-    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
-    f.line(x1, y, x2, y, col, 1.5)
-    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
-    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
-
-
-def _axes(f, x0, y0, x1, y1, xl, yl):
-    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
-    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
-    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
-
-
-def _layout(rows, top=98, gap=14):
-    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
-    hs = []
-    for r in rows:
-        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
-        hs.append(46 + body + 6 + PHF + 8)
-    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
-    return ys, hs, ys[-1] + hs[-1] + 8
-
-
-def _cards(f, rows, ys, hs, x0=30, x1=372):
-    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
-    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
-        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
-        body = max(1, len(choice)) * 22 + (30 if wide else 0)
-        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
-        px = x0 + 14 if wide else x1 - 10 - pw
-        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
-        _pic(f, x0 + 10, y + 46 + body + 6, pic)
-
-
-def _w(f, *pts):
-    """A wire through the points."""
-    for (x1, y1), (x2, y2) in zip(pts, pts[1:]): f.line(x1, y1, x2, y2, INK, 2, cap="round")
-
-
-def _cell(f, x, y):
-    """A cell on a vertical wire at (x, y): the long plate (the positive pole) up, the short one down."""
-    f.line(x - 9, y - 3, x + 9, y - 3, INK, 3); f.line(x - 5, y + 3, x + 5, y + 3, INK, 3)
-
-
-def _res(f, x, y, vertical=False):
-    f.rect(x - 4.5, y - 11, 9, 22, WHITE, INK, 2, 1) if vertical else f.rect(x - 11, y - 4.5, 22, 9, WHITE, INK, 2, 1)
-
-
-def _dot(f, x, y): f.circle(x, y, 2.6, INK)
-
-
-def _lamp(f, x, y):
-    f.circle(x, y, 9, WHITE, INK, 2)
-    for d in (-6.4, 6.4): f.line(x - 6.4, y + d, x + 6.4, y - d, INK, 1.5)
+def _virtanuoli(f, x=56, y0=25, y1=45):
+    iarr(f, x, y0, x, y1, O); it(f, x + 6, (y0 + y1) / 2, r"I", "middle", 12, 8)
 
 
 def _tv_virta(f):
-    for x in range(14, 134, 20): pass
-    f.rect(8, 18, 128, 32, "#e9ecef", METAL_EDGE, 2, 2)
-    f.line(72, 12, 72, 56, MUTED, 1.5, "4 3")
-    for x, y in ((24, 30), (44, 40), (58, 28), (88, 36), (108, 28), (122, 42)):
-        f.circle(x, y, 5, HEAT_LIGHT, FORCE, 1.5); _t(f, x, y, r"+", FORCE, "middle", 10)
-    _arr(f, 84, 61, 118, 61, INK, "motion"); _t(f, 124, 61, r"I", INK, "start")
-    _t(f, 72, 8, r"\Delta Q", INK, "middle", 30)
-
-
-def _loop(f, top=16, bot=58, l=20, r=124):
-    _w(f, (l, top), (r, top), (r, bot), (l, bot), (l, top))
+    f.rect(1, 18, 62, 22, L, G, 1.5, 2)
+    iline(f, "M32,14 V44", Q, 1.2, "3 2.5")
+    for x, y in ((11, 24), (22, 33), (43, 26), (54, 33)):
+        f.circle(x, y, 4.5, "#ffffff", G, 1.2); iline(f, f"M{x - 2.5},{y} h5 M{x},{y - 2.5} v5", G, 1.2)
+    it(f, 32, 7, r"\Delta Q", "middle", 12, 22)
+    iarr(f, 20, 52, 44, 52); it(f, 52, 52, r"I", "middle", 12, 8)
 
 
 def _tv_resistanssi(f):
-    _w(f, (20, 14), (61, 14)); _w(f, (83, 14), (124, 14), (124, 58), (20, 58), (20, 42)); _w(f, (20, 32), (20, 14))
-    _cell(f, 20, 37) if False else None
-    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
-    _res(f, 72, 14); _t(f, 72, 2, r"R", INK, "middle", 12)
-    _dim(f, 61, 83, 28, r"U", INK, 9)
-    _arr(f, 124, 28, 124, 46, INK, "motion"); _t(f, 130, 37, r"I", INK, "start")
+    iline(f, "M8,29 V16 H22 M38,16 H56 V54 H8 V35"); _paristo(f, 8, 32)
+    _vastus(f, 30, 16); it(f, 30, 6, r"R", "middle", 12, 10)
+    iline(f, "M22,28 H38 M22,24.5 v7 M38,24.5 v7", G, 1.2); it(f, 30, 39, r"U", "middle", 12, 10)
+    _virtanuoli(f)
 
 
 def _tv_johdin(f):
-    f.rect(14, 24, 96, 26, "#e9ecef", METAL_EDGE, 2, 2)
-    f.path("M110,24 A7,13 0 0 1 110,50 A7,13 0 0 1 110,24 Z", "#cfd4da", METAL_EDGE, 2)
-    _t(f, 62, 37, r"\rho", INK)
-    _dim(f, 14, 110, 60, r"\ell", INK, 0)
-    _t(f, 130, 37, r"A", INK, "start")
-    _arr(f, 128, 29, 116, 34, INK, "motion")
+    f.rect(3, 20, 42, 20, L, G, 1.5, 0)
+    f.path("M45,20 a6,10 0 0 1 0,20 a6,10 0 0 1 0,-20 Z", Q, G, 1.5)
+    it(f, 23, 30, r"\rho", "middle", 12, 10)
+    iline(f, "M3,49 H45 M3,45 v8 M45,45 v8", G, 1.2); it(f, 24, 59, r"\ell", "middle", 12, 9)
+    it(f, 58, 13, r"A", "middle", 12, 10); iarr(f, 57, 20, 49, 27, G, 1.2, 4)
 
 
 def _tv_sarja(f):
-    _w(f, (20, 14), (41, 14)); _w(f, (63, 14), (81, 14)); _w(f, (103, 14), (124, 14), (124, 58), (20, 58), (20, 42)); _w(f, (20, 32), (20, 14))
-    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
-    _res(f, 52, 14); _res(f, 92, 14)
-    _t(f, 52, 2, r"R_1", INK, "middle", 18); _t(f, 92, 2, r"R_2", INK, "middle", 18)
-    _arr(f, 124, 28, 124, 46, INK, "motion"); _t(f, 130, 37, r"I", INK, "start")
+    iline(f, "M8,29 V18 H13 M29,18 H35 M51,18 H56 V54 H8 V35"); _paristo(f, 8, 32)
+    _vastus(f, 21, 18); _vastus(f, 43, 18)
+    it(f, 21, 7, r"R_1", "middle", 12, 18); it(f, 43, 7, r"R_2", "middle", 12, 18)
+    _virtanuoli(f)
 
 
 def _tv_rinnan(f):
-    _w(f, (20, 14), (110, 14)); _w(f, (20, 58), (110, 58)); _w(f, (20, 14), (20, 32)); _w(f, (20, 42), (20, 58))
-    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
-    for x in (70, 110):
-        _w(f, (x, 14), (x, 26)); _w(f, (x, 48), (x, 58)); _res(f, x, 37, True); _dot(f, x, 14); _dot(f, x, 58)
-    _t(f, 78, 37, r"R_1", INK, "start", 18); _t(f, 118, 37, r"R_2", INK, "start", 18)
-    _dim(f, 28, 28, 14, r"", INK, 0) if False else None
+    iline(f, "M7,29 V10 H42 M7,35 V54 H42 M19,10 V24 M19,40 V54 M42,10 V24 M42,40 V54"); _paristo(f, 7, 32)
+    for x in (19, 42): _vastus(f, x, 32, True); f.circle(x, 10, 2.2, G, None); f.circle(x, 54, 2.2, G, None)
+    it(f, 31, 32, r"R_1", "middle", 12, 14); it(f, 55, 32, r"R_2", "middle", 12, 14)
 
 
 def _tv_haara(f):
-    _w(f, (8, 37), (60, 37)); _w(f, (60, 37), (104, 14)); _w(f, (60, 37), (104, 60)); _dot(f, 60, 37)
-    _arr(f, 14, 26, 42, 26, INK, "motion"); _t(f, 28, 14, r"I_1", INK)
-    _arr(f, 78, 20, 98, 10, INK, "motion"); _t(f, 114, 12, r"I_2", INK)
-    _arr(f, 78, 54, 98, 64, INK, "motion"); _t(f, 114, 62, r"I_3", INK)
+    iline(f, "M2,32 H28 L58,10 M28,32 L58,54"); f.circle(28, 32, 3, G, None)
+    iarr(f, 4, 24, 21, 24); it(f, 12, 12, r"I_1", "middle", 12, 14)
+    iarr(f, 30, 21, 44, 11); it(f, 56, 22, r"I_2", "middle", 12, 14)
+    iarr(f, 30, 43, 44, 53); it(f, 56, 41, r"I_3", "middle", 12, 14)
 
 
 def _tv_silmukka(f):
-    _w(f, (20, 14), (41, 14)); _w(f, (63, 14), (81, 14)); _w(f, (103, 14), (124, 14), (124, 58), (20, 58), (20, 42)); _w(f, (20, 32), (20, 14))
-    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
-    _res(f, 52, 14); _res(f, 92, 14)
-    f.path("M72,24 A14,14 0 1 1 58,38", "none", MUTED, 2); f.path("M58,32 L54,40 L62,40 Z", MUTED)
-    _t(f, -2, 37, r"E", INK, "start", 9); _t(f, 52, 2, r"\Delta V_1", INK, "middle", 26); _t(f, 92, 2, r"\Delta V_2", INK, "middle", 26)
+    iline(f, "M10,29 V18 H16 M30,18 H38 M52,18 H60 V58 H10 V35"); _paristo(f, 10, 32)
+    _vastus(f, 23, 18); _vastus(f, 45, 18)
+    it(f, 19, 6, r"\Delta V_1", "middle", 12, 26); it(f, 48, 6, r"\Delta V_2", "middle", 12, 26)
+    iline(f, "M42,31 a9.5,9.5 0 1 1 -9.5,9.5", O, 2); iline(f, "M28.5,44 L32.5,40 L36.5,44", O, 2)
+    it(f, 23, 32, r"E", "middle", 12, 9)
 
 
 def _tv_teho(f):
-    _w(f, (20, 14), (62, 14)); _w(f, (82, 14), (124, 14), (124, 58), (20, 58), (20, 42)); _w(f, (20, 32), (20, 14))
-    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
-    _lamp(f, 72, 14)
-    for a in (-50, 0, 50):
-        sa, ca = math.sin(math.radians(a)), math.cos(math.radians(a))
-        f.line(72 + 13 * sa, 14 - 13 * ca, 72 + 18 * sa, 14 - 18 * ca, HEAT, 2, cap="round")
-    _dim(f, 58, 86, 30, r"U", INK, 9)
-    _arr(f, 124, 28, 124, 46, INK, "motion"); _t(f, 130, 37, r"I", INK, "start")
+    iline(f, "M8,29 V20 H22 M38,20 H56 V56 H8 V35"); _paristo(f, 8, 32)
+    f.circle(30, 20, 8, L, G, 1.5); iline(f, "M24.5,14.5 L35.5,25.5 M35.5,14.5 L24.5,25.5", G, 1.2)
+    iline(f, "M30,8 V2 M20,11 L16,6 M40,11 L44,6", O, 2)
+    iline(f, "M22,36 H38 M22,32.5 v7 M38,32.5 v7", G, 1.2); it(f, 30, 46, r"U", "middle", 12, 10)
+    _virtanuoli(f, 56, 28, 48)
 
 
 def _tv_sisainen(f):
-    f.rect(10, 6, 46, 62, "none", MUTED, 1.5, 6, 'stroke-dasharray="4 3"')
-    _w(f, (30, 14), (61, 14)); _w(f, (83, 14), (124, 14), (124, 58), (30, 58), (30, 54)); _w(f, (30, 14), (30, 16)); _w(f, (30, 37), (30, 42))
-    _res(f, 30, 26, True)
-    f.line(21, 45, 39, 45, INK, 3); f.line(25, 51, 35, 51, INK, 3)
-    _res(f, 72, 14); _t(f, 72, 2, r"R", INK, "middle", 12)
-    _t(f, 42, 48, r"E", INK, "start", 12); _t(f, 38, 26, r"R_\text{s}", INK, "start", 17)
-    _arr(f, 124, 28, 124, 46, INK, "motion"); _t(f, 130, 37, r"I", INK, "start")
+    f.rect(2, 5, 30, 55, "none", Q, 1.5, 4, 'stroke-dasharray="3 2.5"')
+    iline(f, "M10,16 V11 H35 M51,11 H56 V54 H10 V46 M10,32 V40")
+    _vastus(f, 10, 24, True); _paristo(f, 10, 43)
+    it(f, 23.5, 24, r"R_\text{s}", "middle", 12, 13); it(f, 23, 44, r"E", "middle", 12, 9)
+    _vastus(f, 43, 11); it(f, 43, 22, r"R", "middle", 12, 10)
+    _virtanuoli(f, 56, 25, 45)
 
 
-def kartta():
+def kartta(cols=1):
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
-    card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
-    pill in the site's dark green, the law or method (no list of formulas), and under them a circuit picture of the sign
-    (work queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
-    Stacked for a phone: a spine down the left from the start box."""
+    row per sign in the task's own words (YO language): its icon, the sign, the choice it leads to and, as the result in
+    a pill, the law or method (no list of formulas). A row is (sign, choice, law, pill width, icon). The compact layout
+    (work queue 67.3, B 300 and B 301): rows without frames in three layouts from the same rows, one column for a phone
+    and print (`kartta`), two for a tablet (`kartta-2`) and three from 1024 px (`kartta-3`); site.css shows one of them."""
     rows = [
-        (r"\text{varausta kulkee ajassa}", [r"\to\ \text{virta}"], r"I = \Delta Q/\Delta t", 130, _tv_virta, False),
-        (r"\text{jännite ja virta tunnetaan}", [r"\to\ \text{resistanssi}"], r"U = RI", 100, _tv_resistanssi, False),
-        (r"\text{johtimen mitat ja aine}", [r"\to\ \text{resistanssi}"], r"R = \rho\ell/A", 120, _tv_johdin, False),
-        (r"\text{sarjaan kytketyt}", [r"\to\ \text{sama virta}"], r"R_\text{kok} = \Sigma R", 140, _tv_sarja, False),
-        (r"\text{rinnan kytketyt}", [r"\to\ \text{sama jännite}"], r"1/R_\text{kok} = \Sigma 1/R", 150, _tv_rinnan, False),
-        (r"\text{virta haarautuu}", [r"\to\ \text{haarapiste}"], r"\Sigma I_\text{t} = \Sigma I_\text{l}", 150, _tv_haara, False),
-        (r"\text{suljettu silmukka}", [r"\to\ \text{jännitteet}"], r"\Sigma\Delta V = 0", 130, _tv_silmukka, False),
-        (r"\text{laitteen teho tai energia}", [r"\to\ \text{teho}"], r"P = UI", 100, _tv_teho, False),
-        (r"\text{paristolla on sisäinen vastus}", [r"\to\ \text{johda silmukalla}"], r"\Sigma\Delta V = 0", 130, _tv_sisainen, False),
+        (r"\text{varausta kulkee ajassa}", r"\to\ \text{virta}", r"I = \Delta Q/\Delta t", 130, _tv_virta),
+        (r"\text{jännite ja virta tunnetaan}", r"\to\ \text{resistanssi}", r"U = RI", 100, _tv_resistanssi),
+        (r"\text{johtimen mitat ja aine}", r"\to\ \text{resistanssi}", r"R = \rho\ell/A", 120, _tv_johdin),
+        (r"\text{sarjaan kytketyt}", r"\to\ \text{sama virta}", r"R_\text{kok} = \Sigma R", 140, _tv_sarja),
+        (r"\text{rinnan kytketyt}", r"\to\ \text{sama jännite}", r"1/R_\text{kok} = \Sigma 1/R", 150, _tv_rinnan),
+        (r"\text{virta haarautuu}", r"\to\ \text{haarapiste}", r"\Sigma I_\text{t} = \Sigma I_\text{l}", 150, _tv_haara),
+        (r"\text{suljettu silmukka}", r"\to\ \text{jännitteet}", r"\Sigma\Delta V = 0", 130, _tv_silmukka),
+        (r"\text{laitteen teho tai energia}", r"\to\ \text{teho}", r"P = UI", 100, _tv_teho),
+        (r"\text{paristolla on sisäinen vastus}", r"\to\ \text{johda silmukalla}", r"\Sigma\Delta V = 0", 130, _tv_sisainen),
     ]
-    hub_h, x0, x1 = 72, 30, 372
-    ys, hs, height = _layout(rows)
-    f = Fig("fy9tv-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
-    f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
-    f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
-    f.tex(190, 8 + 54, r"\text{piirrä kytkentä ensin, sitten tunnusmerkki}", "middle", INK, size=17, w=340)
-    _cards(f, rows, ys, hs)
-    return f.svg()
+    return K.rivit("fy9tv-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{piirrä kytkentä ensin, sitten tunnusmerkki}", rows, cols, mid=True)
 
 
-ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä kytkentäkaavio ensin ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on piirikuva. '
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä kytkentäkaavio ensin ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on piirikuva. '
                'Varausta kulkee ajassa: virta on varaus jaettuna ajalla. Kuvassa johtimen poikkileikkauksen läpi kulkee positiivisia varauksia, varaus delta Q, ja virta I osoittaa oikealle. '
                'Jännite ja virta tunnetaan: resistanssi saadaan Ohmin laista, jännite on resistanssi kertaa virta. Kuvassa on paristo ja vastus R, jonka yli on jännite U ja jonka läpi kulkee virta I. '
                'Johtimen mitat ja aine: resistanssi on resistiivisyys kertaa pituus jaettuna poikkipinta-alalla. Kuvassa on johdin, jonka pituus on ell, poikkipinta-ala A ja aineen resistiivisyys rho. '
@@ -453,7 +348,8 @@ def napa():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kartta": kartta, "mokki": mokki, "piiri": piiri, "napa": napa}
+FIGURES = {"hero": hero, "kartta": kartta, "kartta-2": lambda: kartta(2), "kartta-3": lambda: kartta(3), "mokki": mokki, "piiri": piiri, "napa": napa}
+LAYOUTS = {"kartta-2": "kartta", "kartta-3": "kartta"}        # the two- and three-column layouts of `kartta` (scripts/tunnistuskaavio.py): one figure in the catalog
 REUSE = {"kartta": "reveals: the key laws of FY6 direct-current circuits, power and sources",
          "mokki": "reveals: 0,50 A + 4,0 A = 4,5 A from a 12 V battery to 6,0 W and 48 W in parallel",
          "piiri": "safe: the source model E and R_s in series with an external R, no numbers",

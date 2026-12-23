@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Kaasun tila muuttuu",
+ "variantit": {
+  "paine": {
+   "tilanne": {
+    "sylinteri": "Männällä suljetussa sylinterissä on kaasua. Sen paine on $p_1={{p}}\\,\\text{kPa}$. Tilavuus on $V_1={{va}}\\,\\text{l}$ ja lämpötila ${{ta}}\\,{}^\\circ\\text{C}$. Kaasu puristetaan tilavuuteen $V_2={{vb}}\\,\\text{l}$. Lämpötila nousee arvoon ${{tb}}\\,{}^\\circ\\text{C}$.",
+    "ruisku": "Kompressorin suljetussa sylinterissä on kaasua. Sen paine on $p_1={{p}}\\,\\text{kPa}$. Tilavuus on $V_1={{va}}\\,\\text{l}$ ja lämpötila ${{ta}}\\,{}^\\circ\\text{C}$. Kaasu puristetaan tilavuuteen $V_2={{vb}}\\,\\text{l}$. Lämpötila nousee arvoon ${{tb}}\\,{}^\\circ\\text{C}$.",
+    "kokeilu": "Koelaitteen mäntäsylinterissä on kaasua. Sen paine on $p_1={{p}}\\,\\text{kPa}$. Tilavuus on $V_1={{va}}\\,\\text{l}$ ja lämpötila ${{ta}}\\,{}^\\circ\\text{C}$. Kaasu puristetaan tilavuuteen $V_2={{vb}}\\,\\text{l}$. Lämpötila nousee arvoon ${{tb}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "Mikä on kaasun uusi paine? Anna vastaus kilopascaleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $p_1={{p}}\\,\\text{kPa}$, $V_1={{va}}\\,\\text{l}$, $V_2={{vb}}\\,\\text{l}$. Lämpötilat ovat ${{ta}}\\,{}^\\circ\\text{C}$ ja ${{tb}}\\,{}^\\circ\\text{C}$. Kysytään $p_2$.",
+    "**Periaate.** Oletetaan, että kaasu on ideaalikaasu. Sen ainemäärä ei muutu. Siksi $\\dfrac{pV}{T}$ pysyy samana.",
+    "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ Ratkaise: $p_2=\\dfrac{p_1V_1T_2}{V_2T_1}$",
+    "**Muunnokset.** Muuta lämpötilat kelvineiksi: $T=t+273{,}15$. Litroja ja kilopascaleja ei tarvitse muuttaa.",
+    "**Sijoitus.** Laske ensin lämpötilojen suhde: $k=\\dfrac{({{tb}}+273{,}15)\\,\\text{K}}{({{ta}}+273{,}15)\\,\\text{K}}$ Sitten paine: $p_2={{p}}\\,\\text{kPa}\\cdot\\dfrac{{{va}}\\,\\text{l}}{{{vb}}\\,\\text{l}}\\cdot k$",
+    "**Vastaus.** $p_2\\approx {{a}}\\,\\text{kPa}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Puristus ja lämmitys nostavat painetta. Siksi $p_2>p_1$."
+   ]
+  }
+ },
+ "virheet": {
+  "celsius": "Kaavaan tarvitaan kelvinit. Muuta celsiusasteet kelvineiksi.",
+  "tilavuus": "Tilavuudet ovat väärin päin. Kun tilavuus pienenee, paine kasvaa.",
+  "lampo": "Lämpötilan muutos puuttuu yhtälöstä."
+ }
+}

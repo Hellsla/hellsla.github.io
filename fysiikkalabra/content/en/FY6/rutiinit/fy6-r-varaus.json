@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "nimi": "Current, charge and time",
+ "variantit": {
+  "varaus": {
+   "tilanne": {
+    "lamppu": "A current of ${{I}}\\,\\text{A}$ flows through a lamp for ${{t}}\\,\\text{min}$.",
+    "laturi": "A charger gives a battery a current of ${{I}}\\,\\text{A}$ for ${{t}}\\,\\text{min}$."
+   },
+   "kysymys": "How much charge is transferred in this time?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I={{I}}\\,\\text{A}$ and $t={{t}}\\,\\text{min}$. Asked: the charge $Q$.",
+    "**Principle.** Electric current tells how much charge passes each second.",
+    "**Formula.** $I=\\dfrac{Q}{t}$, so $Q=It$.",
+    "**Conversion.** Convert the time to seconds: $1\\,\\text{min}=60\\,\\text{s}$.",
+    "**Substitution.** $Q={{I}}\\,\\text{A}\\cdot {{t}}\\cdot 60\\,\\text{s}$",
+    "**Answer.** $Q={{a}}\\,\\text{C}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** An ampere is a coulomb per second, so the unit of the product is $\\text{C}$."
+   ]
+  },
+  "aika": {
+   "tilanne": "A current of ${{I}}\\,\\text{A}$ flows through a lamp until a charge of ${{Q}}\\,\\text{C}$ has passed.",
+   "kysymys": "How many minutes does this take?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $Q={{Q}}\\,\\text{C}$ and $I={{I}}\\,\\text{A}$. Asked: the time $t$.",
+    "**Principle.** Current is charge divided by time.",
+    "**Formula.** $I=\\dfrac{Q}{t}$, so $t=\\dfrac{Q}{I}$.",
+    "**Conversion.** The result is in seconds; divide by $60$ at the end.",
+    "**Substitution.** $t=\\dfrac{ {{Q}}\\,\\text{C} }{ {{I}}\\,\\text{A} }$, then divide by $60$ for minutes.",
+    "**Answer.** $t={{a}}\\,\\text{min}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** $\\text{C}:\\text{A}=\\text{s}$, so the unit is a time."
+   ]
+  }
+ },
+ "virheet": {
+  "varaus-min": "The time is still in minutes. Convert it to seconds before multiplying.",
+  "varaus-jako": "The time was divided by the current. Solve $I=Q:t$ for the charge by multiplying by $t$.",
+  "aika-s": "The result is in seconds. The question asks for minutes.",
+  "aika-kerto": "The charge was multiplied by the current. For the time, divide the charge by the current."
+ }
+}

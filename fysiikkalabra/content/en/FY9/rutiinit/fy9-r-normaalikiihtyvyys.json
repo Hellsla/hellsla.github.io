@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Centripetal acceleration",
+ "variantit": {
+  "an-ms": {
+   "tilanne": {
+    "karuselli": "A child sits on a merry-go-round. Its speed is ${{v}}\\,\\text{m/s}$ and the radius of the path ${{r}}\\,\\text{m}$.",
+    "auto": "A car drives round a bend. Its speed is ${{v}}\\,\\text{m/s}$ and the radius of the path ${{r}}\\,\\text{m}$.",
+    "luistelija": "A speed skater goes round a bend. Its speed is ${{v}}\\,\\text{m/s}$ and the radius of the path ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Calculate the normal (centripetal) acceleration.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $r={{r}}\\,\\text{m}$. Asked: the centripetal acceleration $a_\\text{n}$.",
+    "**Principle.** On a circular path the direction of the velocity changes all the time, so the body has a normal acceleration towards the centre of the path.",
+    "**Formula.** $a_\\text{n}=\\dfrac{v^2}{r}$",
+    "**Conversions.** Not needed: the speed is in $\\text{m/s}$ and the radius in metres.",
+    "**Substitution.** $a_\\text{n}=\\dfrac{({{v}}\\,\\text{m/s})^2}{{{r}}\\,\\text{m}}$",
+    "**Answer.** $a_\\text{n}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\sqrt{ {{a}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  },
+  "an-kmh": {
+   "tilanne": {
+    "auto": "A car drives round a bend. Its speed is ${{v}}\\,\\text{km/h}$ and the radius of the path ${{r}}\\,\\text{m}$.",
+    "pyora": "A cyclist rides round a roundabout. Its speed is ${{v}}\\,\\text{km/h}$ and the radius of the path ${{r}}\\,\\text{m}$.",
+    "juna": "A train goes round a curve. Its speed is ${{v}}\\,\\text{km/h}$ and the radius of the path ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Calculate the normal (centripetal) acceleration.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{km/h}$, $r={{r}}\\,\\text{m}$. Asked: the centripetal acceleration $a_\\text{n}$.",
+    "**Principle.** On a circular path the direction of the velocity changes all the time, so the body has a normal acceleration towards the centre of the path.",
+    "**Formula.** $a_\\text{n}=\\dfrac{v^2}{r}$",
+    "**Conversions.** Convert the speed to $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3.6}\\,\\text{m/s}$.",
+    "**Substitution.** $a_\\text{n}=\\dfrac{(\\frac{ {{v}} }{3.6}\\,\\text{m/s})^2}{{{r}}\\,\\text{m}}$",
+    "**Answer.** $a_\\text{n}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $3.6\\cdot\\sqrt{a_\\text{n}r}\\approx{{v}}\\,\\text{km/h}$, when $a_\\text{n}r$ is taken in $\\text{m}^2/\\text{s}^2$."
+   ]
+  },
+  "an-cm": {
+   "tilanne": {
+    "juna": "A model railway engine goes round a curve. Its speed is ${{v}}\\,\\text{m/s}$ and the radius of the path ${{r}}\\,\\text{cm}$.",
+    "kiekko": "There is a mark on the rim of a rotating disc. Its speed is ${{v}}\\,\\text{m/s}$ and the radius of the path ${{r}}\\,\\text{cm}$.",
+    "pallo": "A ball is swung round on a string. Its speed is ${{v}}\\,\\text{m/s}$ and the radius of the path ${{r}}\\,\\text{cm}$."
+   },
+   "kysymys": "Calculate the normal (centripetal) acceleration.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $r={{r}}\\,\\text{cm}$. Asked: the centripetal acceleration $a_\\text{n}$.",
+    "**Principle.** On a circular path the direction of the velocity changes all the time, so the body has a normal acceleration towards the centre of the path.",
+    "**Formula.** $a_\\text{n}=\\dfrac{v^2}{r}$",
+    "**Conversions.** Convert the radius to metres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+    "**Substitution.** $a_\\text{n}=\\dfrac{({{v}}\\,\\text{m/s})^2}{ {{r}}\\cdot0.01\\,\\text{m} }$",
+    "**Answer.** $a_\\text{n}={{a}}\\,\\text{m/s}^{2}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the radius is $ {{r}}\\cdot0.01\\,\\text{m}$, and the product $a_\\text{n}r$ is nearly $v^2=({{v}}\\,\\text{m/s})^2$."
+   ]
+  }
+ },
+ "virheet": {
+  "an-ms-ei-neliota": "The speed has to be squared. The centripetal acceleration is proportional to the square of the speed.",
+  "an-ms-tulo": "The radius is in the denominator: the larger the radius, the smaller the acceleration at the same speed.",
+  "an-kmh-ei-ms": "The speed is still in $\\text{km/h}$. Convert it to $\\text{m/s}$ by dividing by $3.6$.",
+  "an-kmh-ei-neliota": "The speed has to be squared. The centripetal acceleration is proportional to the square of the speed.",
+  "an-cm-ei-m": "The radius is still in centimetres. Convert it to metres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+  "an-cm-ei-neliota": "The speed has to be squared. The centripetal acceleration is proportional to the square of the speed."
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "v": 1,
+ "nimi": "Aalto kuvaajasta",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
+   },
+   "kysymys": "Mikä on aallon nopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $f={{f}}\\,\\text{Hz}$. Kysytty: nopeus $v$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.",
+    "**Kaava.** $v=f\\lambda$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
+   ],
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m, 2,0 m ja 3,5 m."
+  },
+  "nopeus-b": {
+   "tilanne": {
+    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
+   },
+   "kysymys": "Mikä on aallon nopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $f={{f}}\\,\\text{Hz}$. Kysytty: nopeus $v$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.",
+    "**Kaava.** $v=f\\lambda$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
+   ],
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 2,5 m."
+  },
+  "nopeus-c": {
+   "tilanne": {
+    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\\,\\text{Hz}$."
+   },
+   "kysymys": "Mikä on aallon nopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $f={{f}}\\,\\text{Hz}$. Kysytty: nopeus $v$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.",
+    "**Kaava.** $v=f\\lambda$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Yksiköt sopivat: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
+   ],
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 3,0 m."
+  },
+  "taajuus": {
+   "tilanne": {
+    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Mikä on aallon taajuus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: taajuus $f$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.",
+    "**Kaava.** $v=f\\lambda$, $f=\\dfrac{v}{\\lambda}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
+   ],
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m, 2,0 m ja 3,5 m."
+  },
+  "taajuus-b": {
+   "tilanne": {
+    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Mikä on aallon taajuus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: taajuus $f$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.",
+    "**Kaava.** $v=f\\lambda$, $f=\\dfrac{v}{\\lambda}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
+   ],
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 2,5 m."
+  },
+  "taajuus-c": {
+   "tilanne": {
+    "*": "Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Mikä on aallon taajuus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: taajuus $f$",
+    "**Periaate.** Aallonpituus $\\lambda$ on kahden peräkkäisen huipun väli. Se luetaan kuvasta ja liitetään taajuuteen aaltoliikkeen perusyhtälöllä.",
+    "**Kaava.** $v=f\\lambda$, $f=\\dfrac{v}{\\lambda}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Kuvasta luettu arvo on kahden merkitsevän numeron tarkkuinen, joten vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Yksiköt sopivat: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
+   ],
+   "kuva_alt": "Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 3,0 m."
+  }
+ },
+ "virheet": {
+  "puolikas": "Aallonpituus on huipusta seuraavaan huippuun. Huipun ja pohjan väli on vain puolet siitä.",
+  "jaettu": "Perusyhtälö on $v=f\\lambda$: taajuus ja aallonpituus kerrotaan.",
+  "kerrottu": "Ratkaise ensin $f=v/\\lambda$: nopeus jaetaan aallonpituudella."
+ }
+}

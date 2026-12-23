@@ -7,6 +7,7 @@ docs/audits/2026-12-05-sticky-palkki-selvitys.md). Opens fy3-9 in a browser and 
      when the page scrolls;
   3. a click on Tehtävät (the chip, or the list of the compact bar) leaves the mark on Tehtävät after the pin has ended
      (900 ms) and the panel open, and the left stage is marked again after a scroll of the lesson;
+  3b. opening the panel from the start of a stage does not move the lesson on the left (82.3b);
   4. a stage with no required answer is done only when its end has passed the 35 % line, not when its end enters the window.
 Usage: python scripts/test_stagebar.py   (needs site/ or preview/ built: build.py fy3-9)"""
 import pathlib, sys
@@ -111,6 +112,18 @@ with sync_playwright() as p:
         pg.mouse.move(300, 500); pg.mouse.wheel(0, 700); pg.wait_for_timeout(700)
         r = pg.evaluate(EXPECT, "exercises")
         check(f"{w} px: after a scroll of the lesson the left stage is marked", r["want"] == r["got"] != "exercises", r)
+        pg.close()
+    # the reading place stays when the panel opens from the start of a stage (82.3b): there the point under the bar is
+    # empty, and holding the whole lesson in place moved the reader about 2000 px back
+    for w in (1280, 1100):
+        pg = fresh(b, w, 800)
+        pg.click("nav.toc a[href='#sovella']") if w > 1100 else pg.evaluate("() => document.querySelector('nav.toc a[href=\"#sovella\"]').click()")
+        pg.wait_for_timeout(1500)
+        top = "() => document.getElementById('sovella').getBoundingClientRect().top"
+        before = pg.evaluate(top)
+        pg.evaluate("() => document.querySelector('nav.toc a[href=\"#exercises\"]').click()"); pg.wait_for_timeout(1500)
+        after = pg.evaluate(top)
+        check(f"{w} px: Tehtävät from the start of Esimerkit keeps the lesson in place", pg.evaluate(STYLE)["split"] and abs(after - before) <= 40, (before, after))
         pg.close()
     pg = fresh(b, 1100, 900)       # the compact bar's list (a click on the pill, then on Tehtävät)
     open_panel(pg)

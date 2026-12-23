@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Wavelength from a grating experiment",
+ "variantit": {
+  "ensimmainen": {
+   "tilanne": {
+    "labra": "Laser light passes through a grating perpendicularly. The grating constant is ${{d}}\\,\\mu\\text{m}$ and the screen is ${{L}}\\,\\text{m}$ from the grating."
+   },
+   "kysymys": "The first-order maximum appears ${{x}}\\,\\text{m}$ from the central maximum. What is the wavelength of the light? Answer in $\\text{nm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $d={{d}}\\,\\mu\\text{m}$, $x={{x}}\\,\\text{m}$, $L={{L}}\\,\\text{m}$, $k=1$. Asked: the wavelength $\\lambda$.",
+    "**Principle.** Light from a grating is strengthened in directions where the path difference of adjacent slits is a whole number of wavelengths. The angle follows from the distances on the screen.",
+    "**Formula.** $\\sin\\theta=\\dfrac{x}{\\sqrt{x^2+L^2}}$ and $d\\sin\\theta=\\lambda\\;\\Rightarrow\\;\\lambda=d\\sin\\theta$",
+    "**Conversions.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. The result is converted to nanometres.",
+    "**Substitution.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
+    "**Answer.** $\\lambda={{a}}\\,\\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The result lies in the range of visible light (about $380$–$750\\,\\text{nm}$)."
+   ],
+   "kuva_alt": "Laser light passes through a grating onto a screen. The screen shows the central maximum and a maximum on each side. The lower arrow marks the distance from grating to screen, the vertical arrow the separation of the maxima."
+  },
+  "toinen": {
+   "tilanne": {
+    "labra": "Laser light passes through a grating perpendicularly. The grating constant is ${{d}}\\,\\mu\\text{m}$ and the screen is ${{L}}\\,\\text{m}$ from the grating."
+   },
+   "kysymys": "The second-order maximum appears ${{x}}\\,\\text{m}$ from the central maximum. What is the wavelength of the light? Answer in $\\text{nm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $d={{d}}\\,\\mu\\text{m}$, $x={{x}}\\,\\text{m}$, $L={{L}}\\,\\text{m}$, $k=2$. Asked: the wavelength $\\lambda$.",
+    "**Principle.** Light from a grating is strengthened in directions where the path difference of adjacent slits is a whole number of wavelengths. The angle follows from the distances on the screen.",
+    "**Formula.** $\\sin\\theta=\\dfrac{x}{\\sqrt{x^2+L^2}}$ and $d\\sin\\theta=2\\lambda\\;\\Rightarrow\\;\\lambda=\\dfrac{d\\sin\\theta}{2}$",
+    "**Conversions.** $1\\,\\mu\\text{m}=10^{-6}\\,\\text{m}$. The result is converted to nanometres.",
+    "**Substitution.** $\\lambda=\\dfrac{ {{d}}\\cdot10^{-6}\\,\\text{m}\\cdot{{x}}\\,\\text{m}}{2\\sqrt{({{x}}\\,\\text{m})^2+({{L}}\\,\\text{m})^2}}$",
+    "**Answer.** $\\lambda={{a}}\\,\\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The result lies in the range of visible light (about $380$–$750\\,\\text{nm}$)."
+   ]
+  }
+ },
+ "virheet": {
+  "ensimmainen-tan": "The quotient $x:L$ is the tangent of the angle. The grating equation needs the sine.",
+  "toinen-tan": "The quotient $x:L$ is the tangent of the angle. The grating equation needs the sine.",
+  "toinen-kertaluku": "In the second order the path difference is two wavelengths."
+ }
+}

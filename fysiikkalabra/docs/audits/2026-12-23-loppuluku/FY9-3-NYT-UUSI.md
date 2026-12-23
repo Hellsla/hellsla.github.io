@@ -6,7 +6,7 @@ Turvallisuuskorjaus S1 (pankki p-24) ja F1 (pankki p-26) ovat omassa luonnoksess
 
 **Opettajan päätettäväksi jäävät:** S3, T1 ja M5 (vaativat muutoksen kuvaan) ja M6 (kuvaajan vaihtotekstin linja). Raportin 25 pientä huomiota eivät ole mukana.
 
-**Tila:** ei hyväksytty.
+**Tila:** opettaja hyväksyi 2026-12-23 (B 846, `docs/hyvaksynnat.md`).
 
 ## S2. Pankki fy9-sahkokentta, p-6: origosuoran perustelu
 

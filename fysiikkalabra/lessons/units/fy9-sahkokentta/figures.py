@@ -153,192 +153,102 @@ def hero():
     return f.svg()
 
 
-# ---- the situation pictures of the recognition chart (work queue 44.7): the same kit and card in every FY9 unit ----------------
-# A picture is drawn in its own frame of PW x PH figure units, local coordinates; symbols only (no words), vectors with an
-# overline, force red and solid, velocity blue and acceleration orange with an open head (scripts/fbd.py conventions), and
-# a quantity is always named by its label, never by its colour alone.
-import math
-from fbd import FORCE, VELOCITY, ACCEL
-PW, PH, S, FLOOR = 322, 74, 1.6, "#fbfaf6"      # the frame, the local height of a picture and its scale (144 x 74 local units)
-PHF = round(PH * S) + 8
+# ---- the icons of the recognition chart (work queue 67.3; teacher 2026-12-06, B 300 and B 301): scripts/tunnistuskaavio.py ----
+# An icon is drawn straight into 64 x 64 units with the kit of tunnistuskaavio.py: four colours (G outlines and letters,
+# O the acting quantity, L the matter, Q the secondary), symbols only, and every coloured mark has its symbol beside it.
+import tunnistuskaavio as K
+from tunnistuskaavio import G, O, L, Q, it, iarr, iline, idots, idim, iaxes
 
 
-def _pic(f, x, y, draw):
-    """The picture's frame, the whole width of the card; the picture is drawn 144 x 74 local units, scaled by S and centred."""
-    f.rect(x, y, PW, PHF, FLOOR, RULE, 1.5, 8)
-    f.add(f'<g transform="translate({n(x + (PW - 144 * S) / 2)},{n(y + 4)}) scale({S})">'); draw(f); f.add("</g>")
+def _charge(f, x, y, r=7):
+    """A positive charge."""
+    f.circle(x, y, r, L, G, 1.5); iline(f, f"M{n(x - 3.5)},{n(y)} h7 M{n(x)},{n(y - 3.5)} v7", G, 1.5)
 
 
-def _t(f, x, y, tex, col=INK, anchor="middle", w=None):
-    return f.tex(x, y, tex, anchor, col, size=11, w=w)
-
-
-def _arr(f, x1, y1, x2, y2, col=FORCE, kind="force"):
-    """A force (solid head) or a velocity or acceleration (open head) from (x1, y1) to the tip (x2, y2)."""
-    if kind == "force": return f.arrow(x1, y1, x2, y2, col, 2.5, 8)
-    L = math.hypot(x2 - x1, y2 - y1); ux, uy = (x2 - x1) / L, (y2 - y1) / L
-    f.line(x1, y1, x2 - ux, y2 - uy, col, 2)
-    for s in (1, -1):
-        f.line(x2, y2, x2 - 8 * ux - s * 4.5 * uy, y2 - 8 * uy + s * 4.5 * ux, col, 2, cap="round")
-
-
-def _floor(f, y, rough=False, x0=8, x1=136):
-    f.line(x0, y, x1, y, INK, 2.5, cap="round")
-    if rough:
-        for x in range(x0 + 4, x1 - 4, 9): f.line(x, y + 1, x - 5, y + 7, MUTED, 1.5, cap="round")
-
-
-def _box(f, cx, yb, w=28, h=20, fill=SAND_LIGHT):
-    f.rect(cx - w / 2, yb - h, w, h, fill, "#a97a35", 2, 2)
-
-
-def _dim(f, x1, x2, y, tex, col=INK, label_dy=9):
-    """A dimension line with ticks between x1 and x2 at height y, its label under it."""
-    f.line(x1, y, x2, y, col, 1.5)
-    for x in (x1, x2): f.line(x, y - 4, x, y + 4, col, 1.5)
-    _t(f, (x1 + x2) / 2, y + label_dy, tex, col)
-
-
-def _axes(f, x0, y0, x1, y1, xl, yl):
-    """Two axes from the origin (x0, y0) to their ends (x1 right, y1 up), each named at its tip."""
-    _arr(f, x0, y0, x1, y0, INK, "motion"); _arr(f, x0, y0, x0, y1, INK, "motion")
-    _t(f, x1 - 1, y0 + 9, xl, INK, "end"); _t(f, x0 + 5, y1 - 2, yl, INK, "start")
-
-
-def _layout(rows, top=98, gap=14):
-    """The top and height of each card; a row is (sign, choice lines, law, pill width, picture, wide); `wide` puts the law's pill on a row of its own under the choice."""
-    hs = []
-    for r in rows:
-        body = max(1, len(r[1])) * 22 + (30 if r[5] else 0)
-        hs.append(46 + body + 6 + PHF + 8)
-    ys = [top + sum(hs[:k]) + gap * k for k in range(len(rows))]
-    return ys, hs, ys[-1] + hs[-1] + 8
-
-
-def _cards(f, rows, ys, hs, x0=30, x1=372):
-    """One card per sign: the sign on top, then the choice and the law's pill, and under them the situation picture the width of the card."""
-    for (sign, choice, law, pw, pic, wide), y, h in zip(rows, ys, hs):
-        f.line(14, y + h / 2, x0, y + h / 2, RULE, 3)
-        f.rect(x0, y, x1 - x0, h, WHITE, MUTED, 2, 10)
-        f.tex(x0 + 14, y + 22, sign, "start", INK, size=19, w=x1 - x0 - 28)
-        f.line(x0 + 10, y + 40, x1 - 10, y + 40, RULE_LIGHT, 1.5)
-        for k, c in enumerate(choice): f.tex(x0 + 14, y + 56 + 22 * k, c, "start", MUTED, size=17, w=168)
-        body = max(1, len(choice)) * 22 + (30 if wide else 0)
-        py = y + 56 + 22 * len(choice) + 6 if wide else y + 56
-        px = x0 + 14 if wide else x1 - 10 - pw
-        f.rect(px, py - 12, pw, 24, ACCENT, ACCENT, 2, 8)
-        f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
-        _pic(f, x0 + 10, y + 46 + body + 6, pic)
-
-
-def _w(f, *pts):
-    for (x1, y1), (x2, y2) in zip(pts, pts[1:]): f.line(x1, y1, x2, y2, INK, 2, cap="round")
-
-
-def _res(f, x, y): f.rect(x - 11, y - 4.5, 22, 9, WHITE, INK, 2, 1)
-
-
-def _charge(f, x, y, sign, r=8):
-    f.circle(x, y, r, HEAT_LIGHT if sign > 0 else COLD_LIGHT, FORCE if sign > 0 else VELOCITY, 2)
-    f.line(x - 4, y, x + 4, y, INK, 2)
-    if sign > 0: f.line(x, y - 4, x, y + 4, INK, 2)
-
-
-def _plates(f, y1=14, y2=58, x0=24, x1=120):
-    """Two horizontal plates, + above and - below, the field between them pointing down (from + to -)."""
-    f.line(x0, y1, x1, y1, INK, 4, cap="round"); f.line(x0, y2, x1, y2, INK, 4, cap="round")
-    for x in range(x0 + 8, x1, 18): _t(f, x, y1 - 7, r"+", FORCE, "middle", 8); _t(f, x, y2 + 8, r"-", VELOCITY, "middle", 8)
+def _signs(f, xs, ys, plus):
+    for x, y in zip(xs, ys): iline(f, f"M{n(x - 3)},{n(y)} h6" + (f" M{n(x)},{n(y - 3)} v6" if plus else ""), G, 1.5)
 
 
 def _sk_coulomb(f):
-    _charge(f, 34, 37, 1, 10); _charge(f, 110, 37, 1, 10)
-    _arr(f, 34, 37, 12, 37); _t(f, 22, 22, r"\overline{F}_E", FORCE, "middle", 22)
-    _arr(f, 110, 37, 132, 37); _t(f, 122, 22, r"\overline{F}_E", FORCE, "middle", 22)
-    _t(f, 34, 56, r"Q_1", INK); _t(f, 110, 56, r"Q_2", INK)
-    f.line(44, 37, 100, 37, MUTED, 1.5, "4 3"); _t(f, 72, 28, r"r", INK)
+    _charge(f, 19, 30); _charge(f, 45, 30)
+    iline(f, "M27,30 H37", Q, 1.2, "3 2.5"); it(f, 32, 20, r"r", "middle", 12, 8)
+    iarr(f, 11, 30, 1, 30); iarr(f, 53, 30, 63, 30)
+    it(f, 9, 13, r"\overline{F}_E", "middle", 12, 18); it(f, 55, 13, r"\overline{F}_E", "middle", 12, 18)
+    it(f, 19, 48, r"Q_1", "middle", 12, 18); it(f, 45, 48, r"Q_2", "middle", 12, 18)
 
 
 def _sk_kentta(f):
-    for y in (16, 37, 58): _arr(f, 8, y, 76, y, MUTED, "motion")
-    _t(f, 40, 8, r"\overline{E}", INK, "middle", 14)
-    _charge(f, 96, 37, 1, 9); _arr(f, 105, 37, 134, 37); _t(f, 122, 24, r"\overline{F}_E", FORCE, "middle", 22); _t(f, 96, 56, r"Q", INK)
+    for y in (22, 42, 60): iarr(f, 1, y, 63, y, Q, 1.2, 4.5)
+    it(f, 11, 9, r"\overline{E}", "middle", 12, 14)
+    f.rect(12, 33, 18, 18, "#ffffff", None, 0, 9)
+    _charge(f, 21, 42, 7.5); iarr(f, 29, 42, 49, 42, O, 2.5)
+    it(f, 45, 31, r"\overline{F}_E", "middle", 12, 18); it(f, 21, 27, r"Q", "middle", 12, 10)
 
 
 def _sk_levyt(f):
-    _plates(f)
-    for x in (46, 72, 98): _arr(f, x, 20, x, 52, MUTED, "motion")
-    _t(f, 108, 37, r"\overline{E}", INK, "start", 14)
-    f.line(14, 14, 14, 58, INK, 1.5); f.line(10, 14, 18, 14, INK, 1.5); f.line(10, 58, 18, 58, INK, 1.5); _t(f, 6, 37, r"d", INK, "end", 8)
+    iline(f, "M4,14 H42 M4,50 H42", G, 3.5)
+    _signs(f, (10, 23, 36), (6, 6, 6), True); _signs(f, (10, 23, 36), (58, 58, 58), False)
+    for x in (10, 20): iarr(f, x, 19, x, 45, Q, 1.5)
+    it(f, 31, 32, r"\overline{E}", "middle", 12, 14)
+    idim(f, 49, 14, 50); it(f, 59, 32, r"d", "middle", 12, 9)
 
 
 def _sk_kiihtyy(f):
-    f.line(30, 8, 30, 66, INK, 4, cap="round"); f.line(114, 8, 114, 66, INK, 4, cap="round")
-    for y in (18, 37, 56): _t(f, 22, y, r"+", FORCE, "middle", 8); _t(f, 122, y, r"-", VELOCITY, "middle", 8)
-    _charge(f, 46, 37, 1, 8); _arr(f, 56, 37, 88, 37, VELOCITY, "motion"); _t(f, 92, 37, r"\overline{v}", VELOCITY, "start")
-    _t(f, 72, 60, r"U", INK)
+    iline(f, "M13,6 V46 M51,6 V46", G, 3.5)
+    _signs(f, (5, 5, 5), (12, 26, 40), True); _signs(f, (59, 59, 59), (12, 26, 40), False)
+    _charge(f, 22, 30, 6); iarr(f, 30, 30, 46, 30, Q); it(f, 34, 16, r"\overline{v}", "middle", 12, 14)
+    iline(f, "M13,49 V56 H25 M39,56 H51 V49", Q, 1.2); it(f, 32, 56, r"U", "middle", 12, 12)
 
 
 def _sk_kond_varaus(f):
-    # the capacitor symbol: two plates, the upper one positive
-    f.line(46, 26, 98, 26, INK, 4, cap="round"); f.line(46, 46, 98, 46, INK, 4, cap="round")
-    f.line(72, 8, 72, 26, INK, 2); f.line(72, 46, 72, 64, INK, 2)
-    _t(f, 112, 26, r"+Q", FORCE, "start", 16); _t(f, 112, 46, r"-Q", VELOCITY, "start", 16)
-    f.line(28, 26, 28, 46, INK, 1.5); f.line(24, 26, 32, 26, INK, 1.5); f.line(24, 46, 32, 46, INK, 1.5); _t(f, 20, 36, r"U", INK, "end", 8)
+    iline(f, "M20,24 H44 M20,40 H44", G, 3.5); iline(f, "M32,8 V24 M32,40 V56", G, 1.5)
+    it(f, 55, 20, r"+Q", "middle", 12, 18); it(f, 55, 45, r"-Q", "middle", 12, 20)
+    idim(f, 13, 24, 40); it(f, 5, 32, r"U", "middle", 12, 10)
 
 
 def _sk_kond_mitat(f):
-    f.rect(26, 14, 92, 6, "#9aa5b1", INK, 1.5, 1); f.rect(26, 52, 92, 6, "#9aa5b1", INK, 1.5, 1)
-    f.rect(26, 20, 92, 32, "#e7f0f9", None, 0)
-    _t(f, 72, 36, r"\varepsilon_\text{r}", INK, "middle", 26)
-    f.line(130, 20, 130, 52, INK, 1.5); f.line(126, 20, 134, 20, INK, 1.5); f.line(126, 52, 134, 52, INK, 1.5); _t(f, 134, 36, r"d", INK, "start", 8)
-    _t(f, 72, 5, r"A", INK)
+    f.rect(6, 23, 38, 22, L)
+    f.rect(6, 17, 38, 6, Q, G, 1.5, 1); f.rect(6, 45, 38, 6, Q, G, 1.5, 1)
+    it(f, 25, 34, r"\varepsilon_\text{r}", "middle", 12, 16)
+    it(f, 25, 8, r"A", "middle", 12, 10)
+    idim(f, 50, 23, 45); it(f, 58, 34, r"d", "middle", 12, 9)
 
 
 def _sk_kond_energia(f):
-    f.line(30, 26, 72, 26, INK, 4, cap="round"); f.line(30, 46, 72, 46, INK, 4, cap="round")
-    f.line(51, 8, 51, 26, INK, 2); f.line(51, 46, 51, 64, INK, 2)
-    _t(f, 18, 36, r"C", INK, "end", 8); _t(f, 80, 36, r"U", INK, "start", 8)
-    f.block_arrow(100, 36, 138, 36, HEAT_LIGHT, 14, 24, 14); _t(f, 118, 20, r"W", INK)
+    iline(f, "M10,24 H34 M10,40 H34", G, 3.5); iline(f, "M22,8 V24 M22,40 V56", G, 1.5)
+    it(f, 4, 32, r"C", "middle", 12, 10); it(f, 40, 32, r"U", "middle", 12, 10)
+    iarr(f, 49, 32, 63, 32, O, 3, 7); it(f, 54, 19, r"W", "middle", 12, 12)
 
 
 def _sk_led(f):
-    _w(f, (20, 14), (35, 14)); _w(f, (57, 14), (84, 14))
-    _w(f, (110, 14), (124, 14), (124, 58), (20, 58), (20, 42)); _w(f, (20, 32), (20, 14))
-    f.line(11, 34, 29, 34, INK, 3); f.line(15, 40, 25, 40, INK, 3)
-    _res(f, 46, 14); _t(f, 46, 2, r"R", INK, "middle", 12)
-    f.path("M84,6 L84,22 L100,14 Z", WHITE, INK, 2); f.line(100, 6, 100, 22, INK, 2); _w(f, (100, 14), (110, 14))
-    _arr(f, 102, 26, 114, 36, HEAT, "motion"); _arr(f, 94, 28, 106, 38, HEAT, "motion")
-    _arr(f, 124, 28, 124, 46, INK, "motion"); _t(f, 130, 37, r"I", INK, "start")
+    iline(f, "M8,24 V16 H14 M30,16 H38 M50,16 H56 V54 H8 V32")
+    iline(f, "M2,24 H14", G, 2); iline(f, "M4.5,32 H11.5", G, 3.5)
+    f.rect(14, 12, 16, 8, L, G, 1.5, 1); it(f, 22, 5, r"R", "middle", 12, 10)
+    f.path("M38,9 V23 L49,16 Z", L, G, 1.5); iline(f, "M50,9 V23", G, 2)
+    iarr(f, 40, 27, 34, 37, O, 1.8, 4.5); iarr(f, 49, 28, 43, 38, O, 1.8, 4.5)
+    iarr(f, 56, 27, 56, 46, O); it(f, 62, 37, r"I", "middle", 12, 8)
 
 
-def kartta():
+def kartta(cols=1):
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
-    card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
-    pill in the site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign
-    (work queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
-    Stacked for a phone: a spine down the left from the start box."""
+    row per sign in the task's own words (YO language): its icon, the sign, the choice it leads to and, as the result in
+    a pill, the law or method (no list of formulas). A row is (sign, choice, law, pill width, icon). The compact layout
+    (work queue 67.3, B 300 and B 301): rows without frames in three layouts from the same rows, one column for a phone
+    and print (`kartta`), two for a tablet (`kartta-2`) and three from 1024 px (`kartta-3`); site.css shows one of them."""
     rows = [
-        (r"\text{kaksi varattua kappaletta}", [r"\to\ \text{voima}"], r"F_E = kQ_1Q_2/r^2", 150, _sk_coulomb, False),
-        (r"\text{varaus sähkökentässä}", [r"\to\ \text{kentän voimakkuus}"], r"E = F_E/Q", 110, _sk_kentta, False),
-        (r"\text{levyjen välillä tasainen kenttä}", [r"\to\ \text{jännite ja matka}"], r"U = Ed", 100, _sk_levyt, False),
-        (r"\text{varaus kiihtyy jännitteessä}", [r"\to\ \text{työ ja energia}"], r"QU = \tfrac12 mv^2", 150, _sk_kiihtyy, False),
-        (r"\text{kondensaattorin varaus}", [r"\to\ \text{kapasitanssi}"], r"Q = CU", 100, _sk_kond_varaus, False),
-        (r"\text{levykondensaattorin mitat}", [r"\to\ \text{kapasitanssi}"], r"C = \varepsilon_0\varepsilon_\text{r}A/d", 190, _sk_kond_mitat, True),
-        (r"\text{kondensaattorin energia}", [r"\to\ \text{varastoitu energia}"], r"W = \tfrac12 CU^2", 120, _sk_kond_energia, False),
-        (r"\text{LED tarvitsee etuvastuksen}", [r"\to\ \text{silmukka}"], r"\Sigma\Delta V = 0", 130, _sk_led, False),
+        (r"\text{kaksi varattua kappaletta}", r"\to\ \text{voima}", r"F_E = kQ_1Q_2/r^2", 150, _sk_coulomb),
+        (r"\text{varaus sähkökentässä}", r"\to\ \text{kentän voimakkuus}", r"E = F_E/Q", 110, _sk_kentta),
+        (r"\text{levyjen välillä tasainen kenttä}", r"\to\ \text{jännite ja matka}", r"U = Ed", 100, _sk_levyt),
+        (r"\text{varaus kiihtyy jännitteessä}", r"\to\ \text{työ ja energia}", r"QU = \tfrac12 mv^2", 150, _sk_kiihtyy),
+        (r"\text{kondensaattorin varaus}", r"\to\ \text{kapasitanssi}", r"Q = CU", 100, _sk_kond_varaus),
+        (r"\text{levykondensaattorin mitat}", r"\to\ \text{kapasitanssi}", r"C = \varepsilon_0\varepsilon_\text{r}A/d", 190, _sk_kond_mitat),
+        (r"\text{kondensaattorin energia}", r"\to\ \text{varastoitu energia}", r"W = \tfrac12 CU^2", 120, _sk_kond_energia),
+        (r"\text{LED tarvitsee etuvastuksen}", r"\to\ \text{silmukka}", r"\Sigma\Delta V = 0", 130, _sk_led),
     ]
-    hub_h, x0, x1 = 72, 30, 372
-    ys, hs, height = _layout(rows)
-    f = Fig("fy9sk-kartta", height, ARIA_KARTTA, width=380, size=21)
-    f.line(14, hub_h + 8, 14, ys[-1] + hs[-1] / 2, RULE, 3)
-    f.rect(8, 8, 364, hub_h, SAND_LIGHT, SAND, 2.5, 12)
-    f.tex(190, 8 + 26, r"\textbf{mistä tunnistan lain?}", "middle", INK, w=330)
-    f.tex(190, 8 + 54, r"\text{piirrä tilanne ensin, sitten tunnusmerkki}", "middle", INK, size=17, w=340)
-    _cards(f, rows, ys, hs)
-    return f.svg()
+    return K.rivit("fy9sk-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{piirrä tilanne ensin, sitten tunnusmerkki}", rows, cols, qsize=16, mid=True)
 
 
-ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä tilanne ensin ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. '
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä tilanne ensin ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on tilannekuva. '
                'Kaksi varattua kappaletta: Coulombin voima on Coulombin vakio kertaa varausten tulo jaettuna etäisyyden neliöllä. Kuvassa kaksi samanmerkkistä varausta Q yksi ja Q kaksi on etäisyydellä r toisistaan ja Coulombin voimat työntävät ne erilleen. '
                'Varaus sähkökentässä: kentän voimakkuus on voima jaettuna varauksella. Kuvassa positiivinen varaus Q on sähkökentässä E ja kentän voima F osoittaa kentän suuntaan. '
                'Levyjen välillä tasainen kenttä: jännite on kentän voimakkuus kertaa etäisyys. Kuvassa on kaksi levyä, ylempi positiivinen, tasainen kenttä E osoittaa alas ja levyjen väli on d. '
@@ -478,7 +388,8 @@ def etuvastus():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kartta": kartta, "kipina": kipina, "levyt": levyt, "etuvastus": etuvastus}
+FIGURES = {"hero": hero, "kartta": kartta, "kartta-2": lambda: kartta(2), "kartta-3": lambda: kartta(3), "kipina": kipina, "levyt": levyt, "etuvastus": etuvastus}
+LAYOUTS = {"kartta-2": "kartta", "kartta-3": "kartta"}        # the two- and three-column layouts of `kartta` (scripts/tunnistuskaavio.py): one figure in the catalog
 REUSE = {"kartta": "reveals: the key laws of FY6 charge, field, potential, capacitor, components and safety",
          "kipina": "reveals: a door-handle spark of about 3 mm means about 9 kV, 0,9 µC and 4 mJ (C about 100 pF)",
          "levyt": "reveals: a uniform field between plates at 200 V and 0 V, equipotentials, F = qE along E for a proton and against E for an electron",

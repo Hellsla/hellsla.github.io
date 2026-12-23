@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Two bodies meeting",
+ "variantit": {
+  "kohti": {
+   "tilanne": {
+    "juoksijat": "On a straight running track two runners are ${{d}}\\,\\text{m}$ apart. They start at the same time and run towards each other with speeds ${{v1}}\\,\\text{m/s}$ and ${{v2}}\\,\\text{m/s}$.",
+    "pyorailijat": "On a straight cycle path two cyclists are ${{d}}\\,\\text{m}$ apart. They start at the same time and ride towards each other with speeds ${{v1}}\\,\\text{m/s}$ and ${{v2}}\\,\\text{m/s}$.",
+    "veneet": "On a calm lake two racing rowing boats are ${{d}}\\,\\text{m}$ apart. They start at the same time and row towards each other with speeds ${{v1}}\\,\\text{m/s}$ and ${{v2}}\\,\\text{m/s}$."
+   },
+   "kysymys": "How long does it take until they meet?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the separation $d={{d}}\\,\\text{m}$ and the speeds $v_1={{v1}}\\,\\text{m/s}$ and $v_2={{v2}}\\,\\text{m/s}$. Asked: the time $t$.",
+    "**Principle.** The bodies meet when they are at the same position at the same time. Put the origin at the start of the first one and take the positive direction towards the other.",
+    "**Formula.** $x_1=v_1t$ and $x_2=d-v_2t$. At the meeting $x_1=x_2$, so $v_1t=d-v_2t$, which gives $t=\\dfrac{d}{v_1+v_2}$.",
+    "**Conversions.** None needed: the units are $\\text{m}$ and $\\text{m/s}$.",
+    "**Substitution.** $t=\\dfrac{{{d}}\\,\\text{m}}{{{v1}}\\,\\text{m/s}+{{v2}}\\,\\text{m/s}}$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** When the bodies move towards each other, the separation shrinks by the sum of the speeds every second, so the time is shorter than if only one of them moved."
+   ]
+  },
+  "saavutus": {
+   "tilanne": {
+    "juoksijat": "On a straight running track the faster runner is ${{d}}\\,\\text{m}$ behind the slower one. Both run in the same direction: the faster one with speed ${{v1}}\\,\\text{m/s}$ and the slower one with speed ${{v2}}\\,\\text{m/s}$.",
+    "pyorailijat": "On a straight road the faster cyclist is ${{d}}\\,\\text{m}$ behind the slower one. Both ride in the same direction: the faster one with speed ${{v1}}\\,\\text{m/s}$ and the slower one with speed ${{v2}}\\,\\text{m/s}$.",
+    "veneet": "On a calm lake the faster boat is ${{d}}\\,\\text{m}$ behind the slower one. Both move in the same direction: the faster one with speed ${{v1}}\\,\\text{m/s}$ and the slower one with speed ${{v2}}\\,\\text{m/s}$."
+   },
+   "kysymys": "How long does it take the faster one to catch up with the slower one?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the separation $d={{d}}\\,\\text{m}$ and the speeds $v_1={{v1}}\\,\\text{m/s}$ and $v_2={{v2}}\\,\\text{m/s}$. Asked: the time $t$.",
+    "**Principle.** The one behind catches up with the one ahead when they are at the same position at the same time. Put the origin at the start of the one behind and take the positive direction along the motion.",
+    "**Formula.** $x_1=v_1t$ and $x_2=d+v_2t$. At the moment of catching up $x_1=x_2$, so $v_1t=d+v_2t$, which gives $t=\\dfrac{d}{v_1-v_2}$.",
+    "**Conversions.** None needed: the units are $\\text{m}$ and $\\text{m/s}$.",
+    "**Substitution.** $t=\\dfrac{{{d}}\\,\\text{m}}{{{v1}}\\,\\text{m/s}-{{v2}}\\,\\text{m/s}}$",
+    "**Answer.** $t={{a}}\\,\\text{s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The separation shrinks only by the difference of the speeds every second, so catching up takes longer than covering the distance $d$ at the faster speed."
+   ]
+  }
+ },
+ "virheet": {
+  "ko-vahennys": "You subtracted the speeds. When the bodies move towards each other, both motions shorten the separation, so the speeds are added.",
+  "ko-yksinopeus": "You used only one speed. The other body moves too, so its speed has to be included.",
+  "sa-summa": "You added the speeds. When both move in the same direction, the one ahead runs away, so the separation shrinks only by the difference of the speeds.",
+  "sa-yksinopeus": "You used only the faster speed. The one ahead keeps moving forward all the time, so its speed has to be included."
+ }
+}
