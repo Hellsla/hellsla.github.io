@@ -476,6 +476,7 @@ Siksi tarvitaan lisäksi tiheämpi hila, jossa kulmat ovat suurempia, tai tarkem
 - b-kohdan kulmakertoimen voi lukea kahdesta muustakin kaukana toisistaan olevasta suoran pisteestä. Vastaukseksi hyväksytään $590$–$610$ viivaa millimetrillä. Täyttää rastin *Luin kulmakertoimen origon kautta kulkevalta suoralta …*.
 - c-kohdan aallonpituuden voi lukea myös kuvaajalta, kun pystyakselilta on ensin laskettu $\sin 20{,}7^\circ$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 - d-kohdan epävarmuuden voi arvioida myös kulmien erosta: heliumin ja natriumin maksimien ero on vain noin $0{,}05^\circ$, mikä on alle lukematarkkuuden. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden …*.
+- d-kohdassa: etsitään spektristä heliumin muita viivoja tai verrataan natrium- ja heliumlampun spektriin. Täyttää rastin *Ehdotin parannuksen, joka erottaa maksimit …*.
 
 ### Yleisiä virheitä
 - Kuvaajan vaaka-akselille valitaan pelkkä aallonpituus, jolloin toisen kertaluvun pisteet ovat eri suoralla.

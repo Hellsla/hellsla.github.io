@@ -1,5 +1,5 @@
 {
-  "intro": "Viisi tehtävää kokoaa moduulin: varatun hiukkasen liikkeen sähkö- ja magneettikentässä, generaattorin ja induktion, sähköenergian siirron ja virtajohtimien välisen voiman, lämpösäteilyn, valon kulun valokuidussa, ohuen kalvon interferenssin sekä valon interferenssin hilassa. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi.",
+  "intro": "Viisi tehtävää kokoaa moduulin: varatun hiukkasen liikkeen sähkö- ja magneettikentässä, generaattorin ja induktion, sähköenergian siirron ja virtajohtimien välisen voiman, lämpösäteilyn, valon kulun valokuidussa, ohuen kalvon interferenssin sekä valon interferenssin hilassa. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy7-s1",
@@ -135,7 +135,7 @@
           "id": "e",
           "kind": "word",
           "points": 3,
-          "text": "Todellisuudessa ionien liike-energia kiihdytyksen jälkeen vaihtelee jopa $10\\,\\%$, koska ionilähteen olot ja kiihdytysjännite vaihtelevat. Insinööri ehdottaa: ”Analysointimagneetti on turha. Kaikki ionit kiihdytetään samalla jännitteellä, joten boori-10-ionit ovat nopeampia eivätkä pääse valitsimen läpi.” Arvioi ehdotusta.",
+          "text": "Todellisuudessa ionien liike-energia voi kiihdytyksen jälkeen olla jopa $10\\,\\%$ suunniteltua pienempi tai suurempi, koska ionilähteen olot ja kiihdytysjännite vaihtelevat. Insinööri ehdottaa: ”Analysointimagneetti on turha. Kaikki ionit kiihdytetään samalla jännitteellä, joten boori-10-ionit ovat nopeampia eivätkä pääse valitsimen läpi.” Arvioi ehdotusta.",
           "criteria": [
             {
               "text": "Kirjoitin, että valitsin päästää suoraan läpi jokaisen ionin, jonka nopeus on $E : B_\\text{s}$, massasta ja varauksesta riippumatta.",
@@ -295,7 +295,7 @@
           "id": "e",
           "kind": "calc",
           "points": 4,
-          "text": "Kun valo on päällä, dynamon hyötysuhde on $60\\,\\%$. Kuinka suuren lisävoiman pyöräilijän on voitettava b-kohdan vauhdilla? Onko sillä merkitystä, kun ilmanvastus ja vierimisvastus ovat tällä vauhdilla yhteensä noin $10\\,\\text{N}$?",
+          "text": "Kun valo on päällä, se ottaa b-kohdan vauhdilla $3{,}0\\,\\text{W}$:n tehon ja dynamon hyötysuhde on $60\\,\\%$. Kuinka suuren lisävoiman pyöräilijän on voitettava b-kohdan vauhdilla? Onko sillä merkitystä, kun ilmanvastus ja vierimisvastus ovat tällä vauhdilla yhteensä noin $10\\,\\text{N}$?",
           "answer": {
             "value": 0.95,
             "unit": "N",
@@ -783,7 +783,7 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "Taulukkokirjan mukaan heliumin keltainen viiva on aallonpituudella $587{,}56\\,\\text{nm}$ ja natriumin keltaiset viivat aallonpituuksilla $588{,}99\\,\\text{nm}$ ja $589{,}59\\,\\text{nm}$. Ryhmä päättelee, että lampussa on natriumia epäpuhtautena. Arvioi päätelmää. Miten mittausta voisi parantaa, jotta heliumin ja natriumin voisi erottaa?",
+          "text": "Taulukkokirjan mukaan heliumin keltainen viiva on aallonpituudella $587{,}56\\,\\text{nm}$ ja natriumin keltaiset viivat aallonpituuksilla $588{,}99\\,\\text{nm}$ ja $589{,}59\\,\\text{nm}$. Ryhmä päättelee, että lampussa on natriumia epäpuhtautena. Arvioi päätelmää. Miten mittausta voisi parantaa, jotta heliumin ja natriumin voisi erottaa? Perustele parannus laskemalla viivojen kulmaero.",
           "criteria": [
             {
               "key": "uncertainty",

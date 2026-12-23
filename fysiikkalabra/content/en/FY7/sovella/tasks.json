@@ -1,5 +1,5 @@
 {
-  "intro": "Five tasks bring the module together: the motion of a charged particle in electric and magnetic fields, a generator and induction, the transmission of electrical energy and the force between current-carrying conductors, thermal radiation, the path of light in an optical fibre, interference in a thin film, and the interference of light at a grating. In each one you decide which models fit the situation and justify your choice.",
+  "intro": "Five tasks bring the module together: the motion of a charged particle in electric and magnetic fields, a generator and induction, the transmission of electrical energy and the force between current-carrying conductors, thermal radiation, the path of light in an optical fibre, interference in a thin film, and the interference of light at a grating. In each one you decide which models fit the situation and justify your choice. In calculation tasks, also briefly assess whether the result is reasonable.",
   "tasks": [
     {
       "id": "fy7-s1",
@@ -135,7 +135,7 @@
           "id": "e",
           "kind": "word",
           "points": 3,
-          "text": "In reality the kinetic energy of the ions after the acceleration varies by as much as $10\\,\\%$ because the conditions in the ion source and the accelerating voltage vary. An engineer suggests: “The analysing magnet is unnecessary. All the ions are accelerated by the same voltage, so the boron-10 ions are faster and do not get through the selector.” Evaluate the suggestion.",
+          "text": "In reality the kinetic energy of the ions after the acceleration can be as much as $10\\,\\%$ smaller or greater than planned, because the conditions in the ion source and the accelerating voltage vary. An engineer suggests: “The analysing magnet is unnecessary. All the ions are accelerated by the same voltage, so the boron-10 ions are faster and do not get through the selector.” Evaluate the suggestion.",
           "criteria": [
             {
               "text": "I wrote that the selector lets straight through every ion whose speed is $E : B_\\text{s}$, whatever its mass and charge.",
@@ -295,7 +295,7 @@
           "id": "e",
           "kind": "calc",
           "points": 4,
-          "text": "When the light is on, the efficiency of the dynamo is $60\\,\\%$. How large an extra force must the cyclist overcome at the speed of part b? Does it matter, when air resistance and rolling resistance at this speed total about $10\\,\\text{N}$?",
+          "text": "When the light is on, it takes a power of $3.0\\,\\text{W}$ at the speed of part b and the efficiency of the dynamo is $60\\,\\%$. How large an extra force must the cyclist overcome at the speed of part b? Does it matter, when air resistance and rolling resistance at this speed total about $10\\,\\text{N}$?",
           "answer": {
             "value": 0.95,
             "unit": "N",
@@ -783,7 +783,7 @@
           "id": "d",
           "kind": "word",
           "points": 3,
-          "text": "According to the data book, the yellow line of helium has a wavelength of $587.56\\,\\text{nm}$ and the yellow lines of sodium have wavelengths of $588.99\\,\\text{nm}$ and $589.59\\,\\text{nm}$. The group concludes that the lamp contains sodium as an impurity. Evaluate the conclusion. How could the measurement be improved so that helium and sodium could be told apart?",
+          "text": "According to the data book, the yellow line of helium has a wavelength of $587.56\\,\\text{nm}$ and the yellow lines of sodium have wavelengths of $588.99\\,\\text{nm}$ and $589.59\\,\\text{nm}$. The group concludes that the lamp contains sodium as an impurity. Evaluate the conclusion. How could the measurement be improved so that helium and sodium could be told apart? Justify the improvement by calculating the difference between the angles of the lines.",
           "criteria": [
             {
               "key": "uncertainty",

@@ -138,7 +138,7 @@ Kalvo ei absorboi valoa; sen läpi valo kulkee ja kumoutuu vain heijastuksessa. 
 **Kaava:** $$\begin{aligned} eU &= \tfrac{1}{2} m_\text{e} v^2 \\ F_\text{m} &= |q| v B \sin 90^\circ = evB \\ evB &= \dfrac{m_\text{e} v^2}{r} \\ v &= \sqrt{\dfrac{2eU}{m_\text{e}}} \\ r &= \dfrac{m_\text{e} v}{eB} \\ r^2 &= \dfrac{m_\text{e}^2 v^2}{e^2 B^2} = \dfrac{2m_\text{e}}{eB^2}\,U \\ k &= \dfrac{2m_\text{e}}{eB^2} \\ \dfrac{e}{m_\text{e}} &= \dfrac{2}{B^2 k} \end{aligned}$$
 **Muunnokset:** $B = 0{,}80\,\text{mT} = 0{,}80 \cdot 10^{-3}\,\text{T}$. Kuvaajasta luetut $r^2$:n arvot ovat jo neliömetreinä, ja kerroin $10^{-3}$ pidetään laskussa mukana.
 **Sijoitus:** $k = \dfrac{(4{,}3 - 1{,}4) \cdot 10^{-3}\,\text{m}^2}{(240 - 80)\,\text{V}} = 1{,}81 \cdot 10^{-5}\,\text{m}^2/\text{V}$, ja $B^2 = (0{,}80 \cdot 10^{-3}\,\text{T})^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, joten $$\begin{aligned} B^2 k &= 6{,}4 \cdot 10^{-7}\,\text{T}^2 \\ &\cdot 1{,}81 \cdot 10^{-5}\,\text{m}^2/\text{V} \\ &= 1{,}16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V} \end{aligned}$$ ja $\dfrac{e}{m_\text{e}} = \dfrac{2}{1{,}16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $\approx 1{,}7 \cdot 10^{11}\,\text{C/kg}$
-**Vastaus:** Elektronin ominaisvaraus on noin $1{,}7 \cdot 10^{11}\,\text{C/kg}$ (pienimmän neliösumman sovitus antaa $1{,}74 \cdot 10^{11}\,\text{C/kg}$).
+**Vastaus:** Elektronin ominaisvaraus on noin $1{,}7 \cdot 10^{11}\,\text{C/kg}$ (pienimmän neliösumman sovitus antaa $1{,}74 \cdot 10^{11}\,\text{C/kg}$, jota käytetään c-kohdassa).
 **Järkevyys:** Arvo on lähellä tunnettua $1{,}76 \cdot 10^{11}\,\text{C/kg}$. Yksikkö $\tfrac{1}{\text{T}^2 \cdot \text{m}^2/\text{V}} = \tfrac{\text{V}}{\text{T}^2\text{m}^2}$ on sama kuin $\text{C/kg}$. Ratasäde $\approx 6\,\text{cm}$ jännitteellä $240\,\text{V}$ on tavallinen laboratoriokokoluokka.
 
 ### c)
@@ -149,7 +149,7 @@ Kalvo ei absorboi valoa; sen läpi valo kulkee ja kumoutuu vain heijastuksessa. 
 **Muunnokset:** Kulmakertoimet lasketaan yksikössä $\text{m}^2/\text{V}$.
 **Sijoitus:** Jyrkin suora kulkee pisteiden $(80\,\text{V};\ 1{,}368 \cdot 10^{-3}\,\text{m}^2)$ ja $(200\,\text{V};\ 3{,}599 \cdot 10^{-3}\,\text{m}^2)$ kautta (kulmakerroin $1{,}859 \cdot 10^{-5}\,\text{m}^2/\text{V}$), loivin pisteiden $(80\,\text{V};\ 1{,}520 \cdot 10^{-3}\,\text{m}^2)$ ja $(240\,\text{V};\ 4{,}224 \cdot 10^{-3}\,\text{m}^2)$ kautta ($1{,}690 \cdot 10^{-5}\,\text{m}^2/\text{V}$).
 
-Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ ja $(e/m_\text{e})_\text{min} = \dfrac{2}{1{,}190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1{,}68 \cdot 10^{11}\,\text{C/kg}$. Loivimmalle suoralle $B^2 k = 1{,}082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ ja $(e/m_\text{e})_\text{max} = 1{,}85 \cdot 10^{11}\,\text{C/kg}$, joten $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1{,}85 - 1{,}68) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0{,}08 \cdot 10^{11}\,\text{C/kg}$
+Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ ja $(e/m_\text{e})_\text{min} = \dfrac{2}{1{,}190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1{,}68 \cdot 10^{11}\,\text{C/kg}$. Loivimmalle suoralle $B^2 k = 1{,}082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ ja $(e/m_\text{e})_\text{max} = 1{,}85 \cdot 10^{11}\,\text{C/kg}$, joten $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1{,}849 - 1{,}681) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0{,}084 \cdot 10^{11}\,\text{C/kg} \approx 0{,}08 \cdot 10^{11}\,\text{C/kg}$
 **Vastaus:** $(1{,}74 \pm 0{,}08) \cdot 10^{11}\,\text{C/kg}$. Ominaisvarauksen $e / m_\text{e}$ tunnettu arvo $1{,}759 \cdot 10^{11}\,\text{C/kg}$ kuuluu väliin, joten mittaus on sopusoinnussa.
 **Järkevyys:** Suhteellinen epävarmuus on noin $5\,\%$, mikä sopii säteen lukemaan $\pm 1\,\text{mm}$ eli $2$–$3\,\%$ ja sen neliöintiin.
 
@@ -199,7 +199,7 @@ Sama saadaan voimasta sauvan varauksiin: $\overline{v}$ oikealle ja $\overline{B
 ### d)
 **Kysytty:** miksi virran suunta ei voi olla päinvastainen ja mihin vetoteho päätyy
 **Periaate:** Energian säilyminen: sähköenergiaa ei voi syntyä tyhjästä.
-**Mallivastaus:** Jos virta kulkisi päinvastaiseen suuntaan, magneettinen voima työntäisi sauvaa eteenpäin. Sauva kiihtyisi, vuon muutos ja jännite kasvaisivat ja virta kasvaisi lisää: sauva saisi liike-energiaa ja vastus lämpöä ilman ulkoista työtä, mikä rikkoo energian säilymisen. Todellisessa tilanteessa magneettinen voima vastustaa liikettä, joten vetävä voima tekee työn ja se muuttuu sähköenergiaksi.
+**Mallivastaus:** Jos virta kulkisi päinvastaiseen suuntaan, magneettinen voima työntäisi sauvaa eteenpäin. Sauva kiihtyisi, vuon muutos ja jännite kasvaisivat ja virta kasvaisi lisää: sauva saisi liike-energiaa ja vastus sisäenergiaa ilman ulkoista työtä, mikä rikkoo energian säilymisen. Todellisessa tilanteessa magneettinen voima vastustaa liikettä, joten vetävä voima tekee työn ja se muuttuu sähköenergiaksi.
 
 Sähköteho $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$ muuttuu vastuksessa sisäenergiaksi, joka siirtyy lämpönä ympäristöön, joten se on sama kuin vetoteho.
 
@@ -278,7 +278,7 @@ Samalla teholla $P = UI$ suuremman jännitteen virta on pienempi, ja johdon häv
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $k = 1$: $d = 3{,}327\,\mu\text{m}$, $k = 2$: $\theta = 18{,}54^\circ$, $d = \dfrac{2 \cdot 0{,}532\,\mu\text{m}}{\sin 18{,}54^\circ} = 3{,}347\,\mu\text{m}$ ja $k = 3$: $\theta = 28{,}72^\circ$, $d = \dfrac{3 \cdot 0{,}532\,\mu\text{m}}{\sin 28{,}72^\circ} = 3{,}321\,\mu\text{m}$. Keskiarvo $\dfrac{3{,}327 + 3{,}347 + 3{,}321}{3}\,\mu\text{m} = 3{,}33\,\mu\text{m}$. Epävarmuudet ovat $\pm 27\,\text{nm}$, $\pm 12\,\text{nm}$ ja $\pm 6\,\text{nm}$ eli $0{,}8\,\%$, $0{,}4\,\%$ ja $0{,}2\,\%$.
 **Vastaus:** Hilavakio on parhaana arviona $3{,}33\,\mu\text{m}$ (noin $300$ viivaa/mm). Kertaluku $k = 3$ antaa luotettavimman tuloksen.
-**Järkevyys:** Kaikki kolme tulosta ovat $0{,}8\,\%$:n sisällä toisistaan, joten ne sopivat yhteen. Suurimmalla kertaluvulla $x$ on suurin, joten sama lukemavirhe $2\,\text{mm}$ on pienin osa siitä. Kertalukujen $2$ ja $3$ tulokset poikkeavat toisistaan $0{,}026\,\mu\text{m}$, mikä on enemmän kuin niiden lukemaepävarmuuksien summa $0{,}018\,\mu\text{m}$, joten mukana on myös muita virheitä (esimerkiksi etäisyys $L$ ja säteen kohtisuoruus).
+**Järkevyys:** Kaikki kolme tulosta ovat $0{,}8\,\%$:n sisällä toisistaan. Suurimmalla kertaluvulla $x$ on suurin, joten sama lukemavirhe $2\,\text{mm}$ on pienin osa siitä. Kertalukujen $2$ ja $3$ tulokset poikkeavat toisistaan $0{,}026\,\mu\text{m}$, mikä on enemmän kuin niiden lukemaepävarmuuksien summa $0{,}018\,\mu\text{m}$, joten mukana on myös muita virheitä (esimerkiksi etäisyys $L$ ja säteen kohtisuoruus).
 
 ### c)
 **Annettu:** $d = 3{,}33\,\mu\text{m}$, $\lambda = 532\,\text{nm}$
@@ -468,4 +468,5 @@ Mitatulla lämpötila-alueella $2200$–$3000\,\text{K}$ huippu on aallonpituuks
 ### Hyväksytään myös
 - Kohdassa a kuvaaja $(1/\lambda_\text{max}, T)$, jossa $T$ on pystyakselilla: suora kulkee origon kautta ja sen kulmakerroin on $b$. Täyttää rastit *Valitsin akseleille muuttujat, joilla riippuvuus on …* ja *Piirsin suoran kulkemaan origon kautta, koska …*.
 - Kohdassa b kulmakerroin laskentaohjelman sovituksesta origon kautta ($2{,}76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$) kahden luetun pisteen sijaan. Täyttää rastin *Määritin kulmakertoimen kahdesta kaukana toisistaan olevasta …*.
+- Kohdassa c poikkeama omasta b:n arvosta laskettuna. Jos poikkeama on satunnaisen epävarmuuden ($3$–$3{,}5\,\%$) suuruinen, hyväksytään myös päätelmä, ettei systemaattista virhettä voi osoittaa.
 

@@ -138,7 +138,7 @@ The film does not absorb light; the light passes through it and cancels only in 
 **Formula:** $$\begin{aligned} eU &= \tfrac{1}{2} m_\text{e} v^2 \\ F_\text{m} &= |q| v B \sin 90^\circ = evB \\ evB &= \dfrac{m_\text{e} v^2}{r} \\ v &= \sqrt{\dfrac{2eU}{m_\text{e}}} \\ r &= \dfrac{m_\text{e} v}{eB} \\ r^2 &= \dfrac{m_\text{e}^2 v^2}{e^2 B^2} = \dfrac{2m_\text{e}}{eB^2}\,U \\ k &= \dfrac{2m_\text{e}}{eB^2} \\ \dfrac{e}{m_\text{e}} &= \dfrac{2}{B^2 k} \end{aligned}$$
 **Conversions:** $B = 0.80\,\text{mT} = 0.80 \cdot 10^{-3}\,\text{T}$. The values of $r^2$ read from the graph are already in square metres, and the factor $10^{-3}$ is kept in the calculation.
 **Substitution:** $k = \dfrac{(4.3 - 1.4) \cdot 10^{-3}\,\text{m}^2}{(240 - 80)\,\text{V}} = 1.81 \cdot 10^{-5}\,\text{m}^2/\text{V}$, and $B^2 = (0.80 \cdot 10^{-3}\,\text{T})^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, so $$\begin{aligned} B^2 k &= 6.4 \cdot 10^{-7}\,\text{T}^2 \\ &\cdot 1.81 \cdot 10^{-5}\,\text{m}^2/\text{V} \\ &= 1.16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V} \end{aligned}$$ and $\dfrac{e}{m_\text{e}} = \dfrac{2}{1.16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $\approx 1.7 \cdot 10^{11}\,\text{C/kg}$
-**Answer:** The specific charge of the electron is about $1.7 \cdot 10^{11}\,\text{C/kg}$ (a least-squares fit gives $1.74 \cdot 10^{11}\,\text{C/kg}$).
+**Answer:** The specific charge of the electron is about $1.7 \cdot 10^{11}\,\text{C/kg}$ (a least-squares fit gives $1.74 \cdot 10^{11}\,\text{C/kg}$, which is used in part c).
 **Reasonableness:** The value is close to the known $1.76 \cdot 10^{11}\,\text{C/kg}$. The unit $\tfrac{1}{\text{T}^2 \cdot \text{m}^2/\text{V}} = \tfrac{\text{V}}{\text{T}^2\text{m}^2}$ is the same as $\text{C/kg}$. A path radius of $\approx 6\,\text{cm}$ at the voltage $240\,\text{V}$ is a usual laboratory size.
 
 ### c)
@@ -149,7 +149,7 @@ The film does not absorb light; the light passes through it and cancels only in 
 **Conversions:** The slopes are calculated in $\text{m}^2/\text{V}$.
 **Substitution:** The steepest line passes through the points $(80\,\text{V};\ 1.368 \cdot 10^{-3}\,\text{m}^2)$ and $(200\,\text{V};\ 3.599 \cdot 10^{-3}\,\text{m}^2)$ (slope $1.859 \cdot 10^{-5}\,\text{m}^2/\text{V}$), the shallowest through the points $(80\,\text{V};\ 1.520 \cdot 10^{-3}\,\text{m}^2)$ and $(240\,\text{V};\ 4.224 \cdot 10^{-3}\,\text{m}^2)$ ($1.690 \cdot 10^{-5}\,\text{m}^2/\text{V}$).
 
-With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{min} = \dfrac{2}{1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1.68 \cdot 10^{11}\,\text{C/kg}$. For the shallowest line $B^2 k = 1.082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{max} = 1.85 \cdot 10^{11}\,\text{C/kg}$, so $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1.85 - 1.68) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0.08 \cdot 10^{11}\,\text{C/kg}$
+With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{min} = \dfrac{2}{1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1.68 \cdot 10^{11}\,\text{C/kg}$. For the shallowest line $B^2 k = 1.082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{max} = 1.85 \cdot 10^{11}\,\text{C/kg}$, so $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1.849 - 1.681) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0.084 \cdot 10^{11}\,\text{C/kg} \approx 0.08 \cdot 10^{11}\,\text{C/kg}$
 **Answer:** $(1.74 \pm 0.08) \cdot 10^{11}\,\text{C/kg}$. The known value of the specific charge $e / m_\text{e}$, $1.759 \cdot 10^{11}\,\text{C/kg}$, lies in the interval, so the measurement is consistent.
 **Reasonableness:** The relative uncertainty is about $5\,\%$, which fits the reading of the radius, $\pm 1\,\text{mm}$ or $2$–$3\,\%$, and its squaring.
 
@@ -199,7 +199,7 @@ The same is obtained from the force on the charges of the rod: $\overline{v}$ to
 ### d)
 **Find:** why the direction of the current cannot be the opposite and where the pulling power ends up
 **Principle:** Conservation of energy: electrical energy cannot be created from nothing.
-**Model answer:** If the current flowed in the opposite direction, the magnetic force would push the rod forward. The rod would accelerate, the change of flux and the voltage would increase and the current would grow still more: the rod would gain kinetic energy and the resistor heat without external work, which breaks the conservation of energy. In the real situation the magnetic force opposes the motion, so the pulling force does the work and it is changed into electrical energy.
+**Model answer:** If the current flowed in the opposite direction, the magnetic force would push the rod forward. The rod would accelerate, the change of flux and the voltage would increase and the current would grow still more: the rod would gain kinetic energy and the resistor internal energy without external work, which breaks the conservation of energy. In the real situation the magnetic force opposes the motion, so the pulling force does the work and it is changed into electrical energy.
 
 The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$ is changed in the resistor into internal energy, which is transferred to the surroundings as heat, so it equals the pulling power.
 
@@ -278,7 +278,7 @@ At the same power $P = UI$ a higher voltage means a smaller current, and the pow
 **Conversions:** Not needed.
 **Substitution:** $k = 1$: $d = 3.327\,\mu\text{m}$, $k = 2$: $\theta = 18.54^\circ$, $d = \dfrac{2 \cdot 0.532\,\mu\text{m}}{\sin 18.54^\circ} = 3.347\,\mu\text{m}$ and $k = 3$: $\theta = 28.72^\circ$, $d = \dfrac{3 \cdot 0.532\,\mu\text{m}}{\sin 28.72^\circ} = 3.321\,\mu\text{m}$. The mean is $\dfrac{3.327 + 3.347 + 3.321}{3}\,\mu\text{m} = 3.33\,\mu\text{m}$. The uncertainties are $\pm 27\,\text{nm}$, $\pm 12\,\text{nm}$ and $\pm 6\,\text{nm}$, that is, $0.8\,\%$, $0.4\,\%$ and $0.2\,\%$.
 **Answer:** The best estimate of the grating spacing is $3.33\,\mu\text{m}$ (about $300$ lines/mm). The order $k = 3$ gives the most reliable result.
-**Reasonableness:** All three results are within $0.8\,\%$ of each other, so they agree. At the highest order $x$ is greatest, so the same reading error of $2\,\text{mm}$ is the smallest part of it. The results of orders $2$ and $3$ differ by $0.026\,\mu\text{m}$, which is more than the sum of their reading uncertainties, $0.018\,\mu\text{m}$, so there are other errors too (for example in the distance $L$ and in the perpendicularity of the beam).
+**Reasonableness:** All three results are within $0.8\,\%$ of each other. At the highest order $x$ is greatest, so the same reading error of $2\,\text{mm}$ is the smallest part of it. The results of orders $2$ and $3$ differ by $0.026\,\mu\text{m}$, which is more than the sum of their reading uncertainties, $0.018\,\mu\text{m}$, so there are other errors too (for example in the distance $L$ and in the perpendicularity of the beam).
 
 ### c)
 **Given:** $d = 3.33\,\mu\text{m}$, $\lambda = 532\,\text{nm}$
@@ -469,3 +469,4 @@ In the measured temperature range $2200$–$3000\,\text{K}$ the peak is at wavel
 - In part a a graph $(1/\lambda_\text{max}, T)$ with $T$ on the vertical axis: the line passes through the origin and its slope is $b$. Earns the ticks *I chose variables that give a …* and *I drew the line through the …*.
 - In part b the slope from the fit of a computing program through the origin ($2.76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$) instead of two read points.
  Earns the tick *I determined the slope from two …*.
+- In part c the deviation calculated from your own value of part b. If the deviation is of the size of the random uncertainty ($3$–$3.5\,\%$), the conclusion that a systematic error cannot be shown is also accepted.

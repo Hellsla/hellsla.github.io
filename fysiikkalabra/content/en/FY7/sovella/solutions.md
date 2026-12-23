@@ -518,6 +518,7 @@ A longer wavelength requires a larger path difference and therefore a larger ang
 - The gradient in part b can also be read from two other points of the line far from each other. The answer $590$–$610$ lines per millimetre is accepted. Earns the tick *I read the slope from a …*.
 - The wavelength in part c can also be read from the graph, once $\sin 20.7^\circ$ has first been calculated for the vertical axis. Earns the tick *I substituted the values with their …*.
 - The uncertainty in part d can also be estimated from the difference of the angles: the difference between the maxima of helium and sodium is only about $0.05^\circ$, which is below the reading accuracy. Earns the tick *I wrote a size for the …*.
+- In part d: looking for the other lines of helium in the spectrum or comparing with the spectra of a sodium and a helium lamp. Earns the tick *I proposed an improvement that separates the maxima …*.
 
 ### Yleisiä virheitä
 - Only the wavelength is chosen for the horizontal axis of the graph, so the second-order points lie on a different line.
