@@ -169,16 +169,18 @@ def jumper(f):
         for (a, b), w, c in zip(zip(pts, pts[1:]), widths, fills):
             f.path(f"M{a[0]},{a[1]} L{b[0]},{b[1]}", stroke=c, w=w, extra='stroke-linecap="round"')
     def shoe(d): f.path(d, "#ffffff", INK, 4)
-    # far leg and far arm, a shade darker, behind the body; the knees bent, the shins hanging on the take-off side
-    limb([(800, 232), (712, 214), (696, 304)], [42, 28], [skin_far, skin_far])
-    limb([(800, 232), (752, 222)], [46], [short])
-    shoe("M682,298 q22,-8 30,8 l-6,30 q-6,20 -28,22 q-16,-2 -12,-16 l12,-12 Z")
-    limb([(930, 262), (910, 296), (872, 300)], [28, 20], [shirt_far, skin_far])
-    f.circle(869, 301, 13, skin_far, INK, 4)
-    limb([(806, 248), (704, 246), (668, 344)], [50, 32], [skin, skin])
-    limb([(806, 247), (750, 247)], [58], [short])
-    shoe("M652,338 q24,-10 34,8 l-8,34 q-8,20 -30,20 q-16,-2 -10,-16 l12,-12 Z")
-    f.path("M654,360 l26,10", stroke="#e8590c", w=6)
+    # the legs, the far one a shade darker and a little higher: thigh to the knee, the knee bent sharply, the shin hanging
+    # on the take-off side with the calf on the inside of the bend
+    def leg(fill):
+        f.path("M812,220 C780,216 746,208 722,208 C698,207 688,222 691,238 C688,262 674,300 663,332 L686,342 "
+               "C700,322 722,300 724,278 C725,266 719,258 718,254 C740,258 778,272 812,272 Z", fill, INK, 4)
+        f.path("M661,328 L689,339 C687,356 676,376 662,388 C651,396 640,389 645,378 C654,362 659,346 661,328 Z", "#ffffff", INK, 4)
+    def shorts():
+        f.path("M812,220 C792,216 766,210 748,209 C756,225 756,245 747,261 C768,265 790,272 812,272 Z", short, INK, 4)
+    f.add('<g transform="translate(34 -20)">'); leg(skin_far); shorts(); f.add('</g>')
+    leg(skin)
+    f.path("M654,366 l20,12", stroke="#e8590c", w=6)
+    shorts()
     # shorts and the arched trunk (belly up)
     f.path("M766,230 C790,196 828,188 862,192 L870,256 C840,252 818,262 800,280 C780,276 764,252 766,230 Z", short, INK, 4)
     f.path("M856,192 C905,194 950,224 978,272 C984,292 960,312 938,312 C920,278 896,260 862,256 Z", shirt, INK, 4)
@@ -189,9 +191,10 @@ def jumper(f):
     f.path("M1038,310 C1052,340 1032,368 1002,364 C982,362 972,350 971,338 C990,344 1006,338 1014,324 C1022,312 1030,308 1038,310 Z", hair, INK, 3.5)
     f.path("M1012,292 q10,-12 16,0", "#f6cfa3", INK, 3.5)                  # the nose, pointing up
     f.circle(1003, 326, 7, skin_far, INK, 2.5)                             # the ear
-    # near arm along the side, hand by the thigh
-    limb([(942, 270), (898, 288), (840, 284)], [32, 22], [shirt, skin])
-    f.circle(834, 284, 14, skin, INK, 4)
+    # the near arm along the side, wholly in front of the body
+    limb([(944, 270), (898, 232), (842, 228)], [28, 21], [skin, skin])
+    limb([(944, 270), (921, 251)], [32], [shirt])
+    f.circle(836, 228, 13, skin, INK, 4)
 
 
 def hero():
@@ -240,6 +243,14 @@ def hero():
         f.path(f"M{x},{y} c{-6*s},{-34*s} {36*s},{-46*s} {54*s},{-26*s} c{10*s},{-40*s} {72*s},{-36*s} {74*s},{2*s} "
                f"c{30*s},{-16*s} {60*s},{6*s} {46*s},{24*s} Z", "#3f9e50")
     bush(-10, 812, 1.3); bush(1420, 810, 1.2); bush(1300, 640, 0.6)
+    # the far post stands behind the left edge of the landing mat, so it is drawn first and the mat hides its foot
+    def standard(x, base):
+        top = base - 418
+        f.add(f'<ellipse cx="{x + 8}" cy="{base + 6}" rx="42" ry="10" fill="#1f2933" fill-opacity="0.2"/>')
+        f.rect(x - 9, top, 18, base - top, "#cdd5dd", INK, 3.5)
+        f.line(x - 3, top + 6, x - 3, base - 8, "#ffffff", 3)
+        f.rect(x - 28, base - 10, 56, 16, "#5b6775", INK, 3.5, 3)
+    standard(938, 618)
     # the landing mat beyond the bar (oblique: the bar's direction runs up and to the right)
     f.path("M800,736 L1340,736 L1545,632 L1385,612 Z", "#000000", extra='fill-opacity="0.12"')
     f.path("M768,596 L1306,596 L1526,484 L988,484 Z", H.grad(f, "fy49h-mattop", "#dcefff", "#a9d3f7"), INK, 4)
@@ -248,24 +259,19 @@ def hero():
     for x in (902, 1037, 1171): f.line(x, 600, x, 728, "#9cc9ee", 3)
     f.line(772, 664, 1302, 664, "#9cc9ee", 3)
     f.add('<ellipse cx="1076" cy="546" rx="126" ry="23" fill="#1f2933" fill-opacity="0.16"/>')
-    # the standards and the bar: the far one first
-    def standard(x, base):
-        top = base - 410
-        f.add(f'<ellipse cx="{x + 8}" cy="{base + 6}" rx="42" ry="10" fill="#1f2933" fill-opacity="0.2"/>')
-        f.rect(x - 9, top, 18, base - top, "#cdd5dd", INK, 3.5)
-        f.line(x - 3, top + 6, x - 3, base - 8, "#ffffff", 3)
-        f.rect(x - 28, base - 10, 56, 16, "#5b6775", INK, 3.5, 3)
-    standard(938, 618)
-    a, b = (724, 334), (930, 229)
+    # the bar from support to support (parallel to the line between the two feet), then the near post in front of its end
+    a, b = (720, 338), (938, 220)
+    f.line(920, 241, 942, 229, INK, 9, cap="round")                         # the far support
     f.line(a[0], a[1], b[0], b[1], INK, 19, cap="round")
     f.line(a[0], a[1], b[0], b[1], "#ffffff", 12, cap="round")
     for k in (1, 3, 5, 7):
         p = [(a[0] + (b[0] - a[0]) * t / 8, a[1] + (b[1] - a[1]) * t / 8) for t in (k - 0.5, k + 0.5)]
         f.line(p[0][0], p[0][1], p[1][0], p[1][1], "#d92f2f", 12)
     # the path of the jump (a parabola: apex over the bar), dashed
-    f.path("M580,480 Q832,-10 1084,518", stroke="#3d5166", w=5, extra='stroke-dasharray="17 15" stroke-linecap="round" stroke-opacity="0.8"')
+    f.path("M580,480 Q832,-70 1084,518", stroke="#3d5166", w=5, extra='stroke-dasharray="17 15" stroke-linecap="round" stroke-opacity="0.8"')
     standard(720, 736)
-    f.add('<g transform="translate(0 -54)">'); jumper(f); f.add('</g>')
+    f.line(720, 350, 742, 338, INK, 9, cap="round")                         # the near support
+    f.add('<g transform="translate(0 -92)">'); jumper(f); f.add('</g>')
     f.add('</g>')
     return f.svg()
 

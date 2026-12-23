@@ -1,7 +1,7 @@
 # Avauskuvat fy4-9 ja fy7-13 (2026-12-23)
 
 Käsin kirjoitettu piirtokoodi (`hero()` luvun `figures.py`:ssä), renderöity Chromiumilla (`renderoi.py`); ei kuvageneraattoria
-eikä ladattua kuvitusta. Vertailu: `ennen-jalkeen.png`. fy4-9 1600 × 806, 67 kB; fy7-13 1600 × 805, 37 kB; ei tekstiä.
+eikä ladattua kuvitusta. Vertailu: `ennen-jalkeen.png`, fy4-9 isona `fy4-9.png`. fy4-9 1600 × 806, 69 kB; fy7-13 1600 × 805, 37 kB; ei tekstiä.
 
 ## Alt-tekstit
 Ne ovat `figures.py`:ssä (fi), `content/{en,fi-easy}/…/figures.json`:ssa ja `lesson.md`:ssä.
@@ -17,9 +17,11 @@ Ne ovat `figures.py`:ssä (fi), `content/{en,fi-easy}/…/figures.json`:ssa ja `
 - fi-easy: Kuvitus: pimeä luokkahuone. Pöydällä vasemmalla on laserosoitin pienellä telineellä. Sen edessä on diakehykseen kiinnitetty ohut läpinäkyvä kalvo. Laserin säde kulkee kalvoon. Kalvosta lähtee viuhkana säteitä valkoiselle varjostimelle. Keskimmäinen säde jatkaa suoraan. Muut säteet taipuvat symmetrisesti sen molemmille puolille. Varjostimella on vaakasuora rivi punaisia valopisteitä. Keskimmäinen piste on kirkkain, ja reunoja kohti pisteet himmenevät.
 
 ## Valinnat
-- fy4-9: luvun teksti ei kerro, missä massakeskipiste on, eikä kuva väitä sitä merkinnällä. Vartalo on piirretty niin, että
-  massakeskipiste on suunnilleen riman korkeudella lantion alapuolella, ja katkoviiva (paraabeli, laki riman kohdalla)
-  kulkee sitä pitkin. Rima on viistossa, koska se suuntautuu kuvan syvyyteen; hyppääjä liikkuu vasemmalta oikealle.
+- fy4-9: luvun teksti ei kerro, missä massakeskipiste on, eikä kuva väitä sitä merkinnällä. Katkoviiva on paraabeli,
+  jonka laki on riman yläpuolella ja joka kulkee suunnilleen massakeskipisteen kautta. Rima on viistossa, koska se
+  suuntautuu kuvan syvyyteen; hyppääjä liikkuu vasemmalta oikealle. Rima lepää tuella kummassakin päässä; taempi teline
+  jää patjan vasemman reunan taakse, joten patja peittää sen juuren. Jaloissa on polvi ja pohje, lähempi käsi on
+  kokonaan vartalon edessä, ja taempi käsi jää selän taakse piiloon.
 - fy7-13: oikea perspektiiviprojektio, joten suorat säteet pysyvät suorina. Varjostin on kohtisuorassa sädettä vastaan,
   kertaluvut 0, ±1, ±2, ±3 symmetriset (sin θ = 0,13 k, paikka L tan θ). Vierekkäisten pisteiden välit kasvavat
   hieman reunoille, joten alt ei enää sano ”tasavälisiä”. Laser on kurssin laserväriä (#e64980), yksivärinen.
@@ -27,10 +29,10 @@ Ne ovat `figures.py`:ssä (fi), `content/{en,fi-easy}/…/figures.json`:ssa ja `
 ## Laatuarvio
 - fy7-13: samaa tasoa kuin muut avauskuvat ja selvästi parempi kuin entinen. 360 px:n leveydellä uloimmat pisteet ja
   säteet ovat heikkoja mutta erottuvat.
-- fy4-9: flop-asento tunnistuu heti, myös 360 px:n leveydellä. Hyppääjä on silti kuvan heikoin osa: raajat ovat
-  yksinkertaisia tasapaksuja muotoja, käsivarret menevät osin päällekkäin vartalon kanssa ja polvet jäävät lähes
-  näkymättömiin. Tausta on hieman muita avauskuvia pelkistetympi. Arvioni: kelpaa, mutta ei aivan yllä parhaiden
-  (fy4-8, fy4-12) viimeistelyyn; opettajan kannattaa katsoa se ennen yhdistämistä.
+- fy4-9: flop-asento tunnistuu heti, myös 360 px:n leveydellä, ja syvyysjärjestys on oikea. Hyppääjä on silti kuvan
+  heikoin osa: muodot ovat yksinkertaisia, ja taempi jalka näkyy vain kapeana varjona lähemmän takana. Tausta on hieman
+  muita avauskuvia pelkistetympi. Arvioni: kelpaa, mutta ei aivan yllä parhaiden (fy4-8, fy4-12) viimeistelyyn;
+  opettajan kannattaa katsoa se ennen yhdistämistä.
 
 ## Tila
 Katselmukset (`reviews.py status`): sekä fy4-9 että fy7-13 ovat nyt `draft` (science, pedagogy, visual = stale), koska
