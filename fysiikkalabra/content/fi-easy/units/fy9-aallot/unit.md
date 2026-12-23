@@ -465,7 +465,7 @@ aaltoliikkeen perusyhtälö :: v = f\lambda
 missä $v$ on aallon nopeus ($\text{m/s}$), $\lambda$ aallonpituus ($\text{m}$) ja $\Delta s$ matkaero ($\text{m}$), $n = 0, 1, 2, \ldots$ Matkaero on se, kuinka paljon pidemmän matkan toinen aalto kulkee. Tässä aallot tulevat kahdesta lähteestä, jotka värähtelevät samassa vaiheessa eli samaan tahtiin. Ensimmäinen ehto antaa vahvistavan interferenssin, ja toinen ehto antaa heikentävän interferenssin. Diffraktio eli aallon taipuminen on voimakasta, kun raon tai esteen leveys on aallonpituuden suuruinen tai pienempi. Heijastuksessa tulokulma on yhtä suuri kuin heijastuskulma. Kulmat mitataan pinnan normaalista eli suorasta, joka on kohtisuorassa pintaa vastaan.
 
 ```pysahdy
-Kaksi samassa vaiheessa värähtelevää lähdettä on havaintopisteestä matkaeron $\Delta s = \tfrac12\lambda$ päässä. Vahvistuuko vai heikkeneekö aalto?
+Kaksi lähdettä värähtelee samassa vaiheessa. Aallot kulkevat lähteistä havaintopisteeseen. Matkojen ero on $\Delta s = \tfrac12\lambda$. Vahvistuuko vai heikkeneekö aalto?
 ---
 Aalto heikkenee. Matkaero $\left(n + \tfrac12\right)\lambda$ ($n = 0$) on heikentävän interferenssin ehto.
 ```

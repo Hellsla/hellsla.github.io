@@ -117,6 +117,7 @@
             "Huojuntataajuus on taajuuksien erotuksen itseisarvo: $f_\\text{h} = |f_\\text{kieli} - 110{,}0\\,\\text{Hz}|$. Huojuntataajuus on huojahdusten määrä jaettuna ajalla.",
             "Laske ensin $f_\\text{h}$. Itseisarvosta saat kaksi mahdollista kielen taajuutta. Mitä kiristäminen tekee kielen taajuudelle? Kumpi kahdesta vaihtoehdosta sopii siihen, että huojunta hidastui?"
           ],
+          "check": false,
           "answer": {
             "value": 108.5,
             "unit": "Hz",
@@ -263,6 +264,7 @@
             "Kirjoita kumpikin vaihe Dopplerin ilmiön kaavalla, kun etäisyys lähteen ja kuulijan välillä pienenee. Seinä vastaanottaa taajuuden $f_\\text{s}$. Seuraavassa vaiheessa se toimii lähteenä:\n$$\n\\begin{aligned}\nf_\\text{s} &= f_0 \\cdot \\dfrac{v}{v - v_\\text{L}} \\\\\nf &= f_\\text{s} \\cdot \\dfrac{v + v_\\text{H}}{v}\n\\end{aligned}\n$$",
             "Laske ensin seinän vastaanottama taajuus $f_\\text{s}$. Käytä sitä seuraavan vaiheen lähtötaajuutena. Lepakon nopeus on molemmissa vaiheissa $6{,}0\\,\\text{m/s}$. Äänen nopeus on $340\\,\\text{m/s}$."
           ],
+          "check": false,
           "answer": {
             "value": 31.08,
             "unit": "kHz",

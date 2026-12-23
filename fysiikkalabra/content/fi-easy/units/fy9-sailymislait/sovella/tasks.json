@@ -616,7 +616,7 @@
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka monta prosenttia kokonaisliikemäärä muuttui kokeessa 2?",
+          "text": "Kuinka monta prosenttia kokonaisliikemäärä muuttui kokeessa 2? Anna vastaus etumerkin kanssa.",
           "hints": [
             "Mitä suuretta verrataan ennen törmäystä ja sen jälkeen? Mitkä kärryt liikkuvat kummassakin tilanteessa?",
             "Ennen törmäystä liikkuu vain kärry A: $p = m_\\text{A} v_\\text{A}$. Jälkeen kärryt liikkuvat yhdessä: $p' = (m_\\text{A} + m_\\text{B})\\,v'$. Suhteellinen muutos on $\\dfrac{p' - p}{p}$.",
