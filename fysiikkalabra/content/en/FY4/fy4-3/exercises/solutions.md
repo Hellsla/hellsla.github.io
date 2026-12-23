@@ -320,9 +320,8 @@ By the third law the cart pulls the rope with a force as large as the rope pulls
 **Force diagram:** The cart as a rectangle, positive direction along the motion, during the motion at constant velocity. The force of the rope $\overline{F}_\text{av}$ forwards and the friction $\overline{F}_\text{f}$ backwards, equally long. The weight $\overline{G}$ down from the centre and the normal force $\overline{N}$ of the table up from the bottom surface cancel each other.
 ```voimakuvio
 pinta 0
-erikseen
-G 10
-N 10
+G 8
+N 8
 F_ka 3,4 oikea
 F_k 3,4 vasen kitka
 a 0

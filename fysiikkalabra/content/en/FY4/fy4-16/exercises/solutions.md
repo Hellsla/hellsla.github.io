@@ -468,7 +468,7 @@ The result is reasonable: the ratio $h : x \approx 0.10$ is almost the same in e
 ```voimakuvio
 pinta 0
 G 588,6
-N 550 työntö
+N 550
 a alas
 ```
 **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$

@@ -288,9 +288,8 @@ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
 **Voimakuvio:** Kärry suorakulmiona, positiivinen suunta liikkeen suuntaan, tilanne tasaisen nopeuden aikana. Köyden voima $\overline{F}_\text{ka}$ eteenpäin ja kitka $\overline{F}_\text{k}$ taaksepäin, yhtä pitkinä. Paino $\overline{G}$ keskipisteestä alas ja pöydän tukivoima $\overline{N}$ alapinnasta ylös kumoavat toisensa.
 ```voimakuvio
 pinta 0
-erikseen
-G 10
-N 10
+G 8
+N 8
 F_ka 3,4 oikea
 F_k 3,4 vasen kitka
 a 0

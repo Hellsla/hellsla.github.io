@@ -374,7 +374,7 @@ Matka $80\,\text{m}$ korkeudelta $8{,}00\,\text{m}$ olisi mittausalueen ulkopuol
 ```voimakuvio
 pinta 0
 G 588,6
-N 550 työntö
+N 550
 a alas
 ```
 **Kaava:** Newtonin toinen laki $\Sigma F = ma$. Positiivinen suunta ylös: $N - mg = ma$, joten $a = \dfrac{N - mg}{m}$
