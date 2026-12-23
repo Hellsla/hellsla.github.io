@@ -31,7 +31,7 @@ new p5((p) => {
     [sS, lS] = slider(controls, 1, 20, 10, 0.5);     // matka s (m)
     [sT, lT] = slider(controls, 1, 20, 5, 0.5);      // aika t (s)
     btn = p.createButton(__('veda')).parent(controls);
-    btn.mousePressed(() => { u = 0; running = true; });
+    btn.elt.addEventListener('click', () => { u = 0; running = true; });
     const lv = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(lv); sSp = p.createSelect().parent(lv);
     for (const [txt, v] of [[__('hidas'), 0.5], [__('normaali'), 1], [__('nopea'), 2]]) sSp.option(txt, v);
     sSp.selected('1');                                         // pace only: the box covers s in the simulated time t

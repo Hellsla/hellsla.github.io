@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b64b19c74c737ff7
+CONTENT-HASH: b129b4e6baa23d0a
 ## Blocking
 (none)
 ## Polish
-(none)
+- content/fi-easy/FY3/fy3-13/exercises/solutions.md:190 — the 2,6 kPa drop is compared with the uncertainty of one increase (1,0 kPa); the difference of two increases can be uncertain by 2,0 kPa (the conclusion still holds) — "Kahden kasvun erotuksen epävarmuus on enintään 2,0 kPa."
 ## Checked
-- Delta: Kaava rows derive theta_0 = -p0/k and the line through two points in steps; one added sentence names p_a and p_b.
-- No numbers, answers or levels changed.
-- Finnish unchanged in the diff apart from sentence splits; short sentences, fits a phone.
+- Delta (b): 6,6 - 4,0 = 2,6 kPa; the argument is now numerical and followable, and the conclusion is right.
+- Delta (c): "asteen osia" suits an extrapolation of only 17,5 °C.
+- Finnish and units correct.
+- Hash unchanged; packet hash matches.

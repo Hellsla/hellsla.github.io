@@ -1511,6 +1511,11 @@ date	figure	hash
 2026-12-22	fy8-1/energia	a310e7803eeb163e
 2026-12-22	fy8-1/kuvaaja	e159be8db2d5bc3f
 2026-12-22	fy6-15/merkki-3	74676f7a8733a053
+2026-12-23	fy3-4/manometer	2fd71da328ad2098
+2026-12-23	fy3-7/saturation	7a8ef21b56c7ab38
+2026-12-23	fy3-11/cycle	85400685a62e9a45
+2026-12-23	fy3-12/balance	2152b888491eb4a1
+2026-12-23	fy3-14/states	162a8f8831c5595b
 2026-12-22	fy1-6/vt-graph	7b56fb30ff250b39
 2026-12-22	fy1-6/same-fall	c53b7aea2f22fbd6
 2026-12-13	fy7-3/opt-axis-half	7732e518fc3e191a
@@ -1593,6 +1598,12 @@ date	figure	hash
 2026-12-23	fy9-liike/kartta-3	17b045fc0c8b2b06
 2026-12-23	fy2-7/opt-loss-4	1f6870670aa8e8fa
 2026-12-23	fy4-9/hero	9c8fd943be1f2d93
+2026-12-23	fy3-1/scene	26035b75a6c73d4c
+2026-12-23	fy3-3/system	42cb3a90730c4720
+2026-12-23	fy3-4/pressure-area	a4cd18a197f36c4f
+2026-12-23	fy3-5/two-ways	23bcc3c76cafc877
+2026-12-23	fy3-5/work-sign	bf3e1b733623f4d9
+2026-12-23	fy3-8/particles	c3d9fb2aa3751ca5
 2026-12-23	fy8-12/gm	5ae11253ca729950
 2026-12-23	fy8-11/fissio	3eb91c78b476c017
 2026-12-23	fy7-3/coil-field	098dc999ce93ebb3

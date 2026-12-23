@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7d416a5888fda94e
+CONTENT-HASH: d732a9a532a8ee44
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/fi/FY3/fy3-7/exercises/exercises.json:7 — (also L1-02…L1-04, L1-08, L2-01…L2-04, L3-01, L3-02) the material constant now comes after the question and "Anna vastaus …" — move the sentence into the situation, before the question, e.g. "… vedeksi. Jään ominaissulamislämpö on s = 334 kJ/kg. Kuinka suuren lämpömäärän …?"
+
 ## Checked
-- Delta: only the Järkevyys paragraph of fy3-7-L1-10 in solutions.md changed.
-- The check now states c and m separately before c m = 8,4 kJ/K, so the step from ΔT = Q/(cm) to about 80 K can be followed; 6,7·10^5 J / 8,4 kJ/K is about 80 K.
-- The closing sentence (melting needs as much energy as warming the same amount of water by about 80 K) ties the order of magnitude to the lesson's own misconception text; it is correct.
-- Unit form c = 4,19 kJ/(kg·K) matches the table; the Finnish reads correctly ("Jään sulattaminen vaatii siis yhtä paljon energiaa kuin ...").
-- Level 1 placement and the distractors are unchanged from the earlier PASS. Captures not opened.
+- Delta: constants c, s and r are now given in each task that needs them; values agree with those substituted in the solutions.
+- Each added constant is the one the task uses; none gives away an answer or changes a level.
+- fy3-7-L1-06 options: four (t, T) sketches, each a different recognisable behaviour with its own feedback; no verdict in the drawings.
+- Captures at 390 px (first exercise part, one option figure): text and graphs legible, nothing clipped.

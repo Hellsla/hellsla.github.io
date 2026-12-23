@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 87c075867f6db72b
+CONTENT-HASH: 084b999868939624
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] Mallivastaus Kaava rows (s1 b): the four-row derivation (Q = PΔt, Q = cmΔT, ...) is aligned at "=" but the first rows sit indented relative to the last; acceptable, could share one left edge.
-- [Minor] fig fy3-s1-graph at 390 px: labels render at about 12 px (figure shown at half scale); readable, but a larger tick/label size would help on phones.
-- [Minor] Wide screens: the Mallivastaus column leaves the right half empty at 1280 px (one-column rule, not a defect).
+- [Minor] solutions.md fy3-s1-graph at 390 px — the labels are small and the blue dashed line through the 40 and 60 min points lies almost wholly under the orange curve — enlarge the labels and extend the blue line a little past the data.
 
 ## Checked
-- Captures opened (Finnish folder): top-390, fig-1-390, stage-fy3-s1-390-1/-2/-7, stage-fy3-s2-390-1/-5, stage-fy3-s3-390-1/-6, page-1280-3 and -12.
-- Task statements, data tables, parts a-e, open model answers, formulas (aligned chains, thin-space units, fractions), the graph (axes with units, data markers distinct from the curve, dashed tangent and line labelled) all readable, nothing clipped or overflowing.
-- The graph's labels and prose were judged for the English version from the packet text (same LaTeX labels, same structure); no captures exist for it.
+- Own Playwright captures of preview/en/FY3-sovella.html with solutions opened (no rebuild), 390 and 1280 px: opening with the new lead sentence, the pressure cooker task and table, the rewritten Reasonableness paragraph.
+- Graph fig-sov-390-0.
+- Whole page: no horizontal overflow, KaTeX errors, raw dollar signs or script errors at either width.
+- Focused on the changes since the previous PASS; the other tiles were not re-read.
 
 ## Scores
-illustrations 4 · typography 5 · English 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish (English prose) 5 · accessibility 4

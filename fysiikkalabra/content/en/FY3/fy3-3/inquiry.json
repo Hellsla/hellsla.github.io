@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "A bicycle is left outside in a frosty night, and in the morning the tyre gives way under your thumb. In the afternoon the same bicycle has stood in the sun, and the tyre is hard. The valve has been closed all the time, so the tyre holds the same air, and the rubber stretches so little that the volume of the tyre stays almost the same. The only thing that has changed is the temperature of the air.",
+      "text": "A bicycle is left outside on a frosty night, and in the morning the tyre gives way under your thumb. In the afternoon the same bicycle has stood in the sun, and the tyre is hard. The valve has been closed all the time, so the tyre holds the same air, and the rubber stretches so little that the volume of the tyre stays almost the same. The only thing that has changed is the temperature of the air.",
       "question": "What happens to the air inside the tyre when it warms up, and why does the pressure of the air in the tyre then increase?"
     },
     {
@@ -122,12 +122,12 @@
           "feedback": "In the experiment the size of the particles does not change with temperature, but the pressure still increases. The size of the particles of a real gas does not grow when it warms up either; what changes is their motion."
         },
         {
-          "text": "Bea: The particles move faster, so they hit the wall more often and harder.",
+          "text": "Cem: The particles move faster, so they hit the wall more often and harder.",
           "correct": true,
           "feedback": "The results of the experiment support this: there are still 80 particles and their size is the same, but the mean speed increases with the temperature, and the pressure increases along with it."
         },
         {
-          "text": "Cem: Heat is a substance that flows into the gas and increases the amount of matter in the container.",
+          "text": "Bea: Heat is a substance that flows into the gas and increases the amount of matter in the container.",
           "feedback": "In the experiment the number of particles stays at 80 all the time. Heating does not add matter but increases the average kinetic energy of the particles that are already there."
         }
       ]
@@ -137,7 +137,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "The simulation is a micro model of a gas: 80 particles move in the container and bounce off the walls. Explore freely what temperature and volume do to the particles and the pressure.",
-      "model": "The model is simplified: it is two-dimensional, the particles do not collide with each other, and all the particles have the same speed, determined by the temperature. When the particles move faster, they hit the wall more often and harder. When the container is smaller, they hit the wall more often. In both cases the pressure increases. The measured pressure varies a little around the theoretical value.",
+      "model": "The model is simplified: it is two-dimensional, the particles do not collide with each other. They have different speeds, and the temperature determines the mean speed. When the particles move faster, they hit the wall more often and harder. When the container is smaller, they hit the wall more often. In both cases the pressure increases. The measured pressure varies a little around the theoretical value.",
       "calc": "The pressure is a relative number (100 = $300\\,\\text{K}$ and 1.0 dm³). The *measured* pressure is calculated from the collisions of the particles with the wall during the last 1.5 seconds, so it varies a little; the *theory* is the value calculated by the model. *Speed* changes only the pace of the animation: the pressure is calculated in simulated time, so it does not change the measured value."
     },
     {
@@ -272,17 +272,13 @@
           "feedback": "Even at constant volume the pressure increases when the particles move faster. The student was right that the pressure increases; the error is in how much."
         },
         {
-          "text": "The ratio of the temperatures must be calculated in kelvins: $313\\,\\text{K} / 293\\,\\text{K} \\approx 1.07$, so the pressure is about $128\\,\\text{kPa}$.",
+          "text": "The ratio of the temperatures must be calculated in kelvins.",
           "correct": true,
           "feedback": "Correct. The pressure is directly proportional to the temperature in kelvins, not to the Celsius temperature: $$\\begin{aligned} p_2 &= 120\\,\\text{kPa} \\cdot \\dfrac{313.15\\,\\text{K}}{293.15\\,\\text{K}} \\\\ &\\approx 128\\,\\text{kPa} \\end{aligned}$$. The zero of the Celsius scale is only the freezing point of water."
         },
         {
           "text": "The rise in temperature is added to the pressure: $$\\begin{aligned} &120\\,\\text{kPa} + 20\\,\\text{kPa} \\\\ &= 140\\,\\text{kPa} \\end{aligned}$$.",
           "feedback": "You cannot add kelvins or degrees Celsius to kilopascals, because they are different quantities. The pressure changes in the same proportion as the temperature in kelvins: by about $7\\,\\%$, to about $128\\,\\text{kPa}$."
-        },
-        {
-          "text": "There is no error in the reasoning.",
-          "feedback": "Physically the temperature does not double: in kelvins it rises from $293\\,\\text{K}$ to $313\\,\\text{K}$, only about $7\\,\\%$. The pressure increases in the same proportion, to about $128\\,\\text{kPa}$."
         }
       ],
       "optional": true

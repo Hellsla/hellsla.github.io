@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8e530d7b9d9513a6
+CONTENT-HASH: 20a0dd8590a2f61b
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta (L2-01 text): opened fy3-9-open-exercises-L2-1280-1; (1 bar = 100 kPa) is one formula, sign in maths font, no break inside it, layout intact.
+- open-exercises-1280-4…8 (11-5 lid sentence, 11-6 option figures, 11-9 bag text).
+- L2-1280-2, -3, -5…10, -12…14 and L3-1280-3, -4, -8 (precision sentences, tyre, 76 °C).
+- Option figures and changed text are legible; no clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
