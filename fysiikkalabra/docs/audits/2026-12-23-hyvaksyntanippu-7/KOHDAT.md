@@ -91,3 +91,6 @@ Sama kuva. Beeta tulee sisään ohuesta ikkunasta, ja vyöry levenee kohti lanka
 
 ## 8. FY8 luku 12, alkukuva (8.6)
 Sama kuva. Säteet loppuvat ennen levyjä. Vaihtotekstistä poistuu tieto, mikä levy pysäyttää minkäkin säteilyn.
+
+## 6 b. FY8 luku 7, lasersimulaation käyttöohjeen lisälause
+Kohdan 6 lauseen perään: "Käyrä alkaa alusta, kun vaihdat ainetta tai peilejä."
