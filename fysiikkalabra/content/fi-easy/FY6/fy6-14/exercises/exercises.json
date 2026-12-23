@@ -105,7 +105,7 @@
         {
           "text": "LEDin virta kasvaa jyrkästi jännitteen kasvaessa, joten vastus ottaa ylimääräisen jännitteen.",
           "correct": true,
-          "feedback": "Oikein: LEDin jännite pysyy lähes samana, vaikka virta muuttuu paljon. Siksi ylimääräinen jännite jää vastukselle. Vastus pitää virran sopivana, ja LED ei pala loppuun."
+          "feedback": "Oikein: LEDin jännite pysyy lähes samana, vaikka virta muuttuu paljon. Siksi ylimääräinen jännite jää vastukselle. Vastus pitää virran sopivana, ja LED ei rikkoudu."
         }
       ]
     },
@@ -274,7 +274,7 @@
     {
       "id": "fy6-14-L2-08",
       "level": 2,
-      "text": "Pariston jännite on $4{,}5\\,\\text{V}$. Pariston napoihin on kytketty rinnan kolme haaraa.\n\nHaara 1: punainen LED A ja etuvastus ovat sarjassa. LEDin anodi eli pluspuoli on pariston plusnavan puolella.\n\nHaara 2: punainen LED B ja etuvastus ovat sarjassa. LEDin katodi eli miinuspuoli on pariston plusnavan puolella.\n\nHaara 3: hehkulamppu C ja piidiodi ovat sarjassa. Diodin katodi eli miinuspuoli on pariston plusnavan puolella.\n\nPalavan punaisen LEDin jännite on $2{,}0\\,\\text{V}$. Lamppu C palaa, kun se kytketään yksin paristoon. Mitkä valot palavat?",
+      "text": "Pariston jännite on $4{,}5\\,\\text{V}$. Pariston napoihin on kytketty rinnan kolme haaraa.\n\nHaara 1: punainen LED A ja etuvastus ovat sarjassa. LEDin anodi on pariston plusnavan puolella.\n\nHaara 2: punainen LED B ja etuvastus ovat sarjassa. LEDin katodi on pariston plusnavan puolella.\n\nHaara 3: hehkulamppu C ja piidiodi ovat sarjassa. Diodin katodi on pariston plusnavan puolella.\n\nPalavan punaisen LEDin jännite on $2{,}0\\,\\text{V}$. Lamppu C palaa, kun se kytketään yksin paristoon. Mitkä valot palavat?",
       "kind": [
         "concept",
         "reasoning"
@@ -342,7 +342,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 20, "feedback": "Vastus ei saa koko jännitettä. Kuinka paljon jännitettä on lampussa, LEDissä tai diodissa?"},
-        {"value": 56.25, "feedback": "Prosentit lasketaan alkuarvosta vai loppuarvosta?"}
+        {"value": 56.25, "feedback": "Kun jokin pienenee, mistä arvosta prosentit lasketaan: alkuarvosta vai loppuarvosta?"}
       ]
     },
     {

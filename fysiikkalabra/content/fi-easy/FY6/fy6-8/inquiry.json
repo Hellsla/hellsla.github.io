@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Ideaalisella lähteellä on nyt sisäinen resistanssi. Napajännite riippuu virrasta. Lähdejännite ja sisäinen resistanssi selviävät mittauspisteiden (I, U)-suorasta. Oikosulkuvirtaa rajoittaa vain sisäinen resistanssi. Samalla mallilla selitetään myös paristojen sarjaan- ja rinnankytkentä.",
+  "contribution": "Nyt ideaalisen lähteen kanssa on sarjassa sisäinen resistanssi. Napajännite riippuu virrasta. Lähdejännite ja sisäinen resistanssi selviävät mittauspisteiden (I, U)-suorasta. Oikosulkuvirtaa rajoittaa vain sisäinen resistanssi. Samalla mallilla selitetään myös paristojen sarjaan- ja rinnankytkentä.",
   "learn": [
     "laskemaan pariston napajännitteen ja virran, kun lähdejännite, sisäinen resistanssi ja kuorma tunnetaan.",
     "selvittämään lähdejännitteen ja sisäisen resistanssin mittauspisteiden $(I, U)$-kuvaajasta.",

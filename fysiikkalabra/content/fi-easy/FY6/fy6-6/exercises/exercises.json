@@ -48,7 +48,7 @@
       "unit": "Ω",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 10, "feedback": "Teho riippuu virran neliöstä. Laske kahdesta pisteestä. Saatko saman tuloksen?"}
+        {"value": 10, "feedback": "Teho riippuu virran neliöstä. Kokeile kahta kuvaajan pistettä. Saatko samalla laskulla saman resistanssin?"}
       ]
     },
     {

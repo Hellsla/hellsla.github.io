@@ -22,7 +22,7 @@
   "key_concepts": [
     {
       "term": "lähdejännite",
-      "explain": "Pariston napojen välinen jännite silloin, kun paristosta ei oteta virtaa. Se kertoo, paljonko energiaa paristo antaa jokaiselle varaukselle."
+      "explain": "Pariston napojen välinen jännite silloin, kun paristosta ei oteta virtaa. Se kertoo, paljonko energiaa paristo antaa jokaista varausyksikköä (coulombia) kohti."
     },
     {
       "term": "napajännite",

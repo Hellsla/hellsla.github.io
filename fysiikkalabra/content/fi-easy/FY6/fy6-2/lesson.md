@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Virtamittari kytketään sarjaan
-**Virtamittari** mittaa, kuinka suuri sähkövirta kulkee sen läpi. Siksi mitattavan virran täytyy kulkea mittarin kautta. Piiri avataan siitä kohdasta, jonka virta halutaan tietää. Mittari asetetaan aukkoon. Silloin mittari on **sarjassa** muiden osien kanssa. Sarjassa tarkoittaa, että osat ovat peräkkäin samalla johdolla. Haarattomassa piirissä virta on joka kohdassa sama. Haaraton piiri on piiri, jossa virralla on vain yksi reitti. Virta on joka kohdassa sama, koska varausta ei katoa eikä kerry minnekään. Lamppu muuttaa sähköenergiaa valoksi ja hehkulangan sisäenergiaksi. Lamppu ei kuitenkaan kuluta virtaa. Virtamittarin voi siis kytkeä mihin tahansa kohtaan haaratonta piiriä. Se näyttää aina saman lukeman.
+**Virtamittari** mittaa, kuinka suuri sähkövirta kulkee sen läpi. Siksi mitattavan virran täytyy kulkea mittarin kautta. Piiri avataan siitä kohdasta, jonka virta halutaan tietää. Mittari asetetaan aukkoon. Silloin mittari on **sarjassa** muiden osien eli komponenttien kanssa. Sarjassa tarkoittaa, että osat ovat peräkkäin samalla johdolla. Haarattomassa piirissä virta on joka kohdassa sama. Haaraton piiri on piiri, jossa virralla on vain yksi reitti. Virta on joka kohdassa sama, koska varausta ei katoa eikä kerry minnekään. Lamppu muuttaa sähköenergiaa valoksi ja hehkulangan sisäenergiaksi. Lamppu ei kuitenkaan kuluta virtaa. Virtamittarin voi siis kytkeä mihin tahansa kohtaan haaratonta piiriä. Se näyttää aina saman lukeman.
 
 ### Jännitemittari kytketään rinnalle
 Jännite on kahden pisteen välinen suure (luku *Virtapiiri, sähkövirta ja jännite*). **Jännitemittari** mittaa jännitteen niiden kahden pisteen välillä, joihin sen johdot kosketetaan. Lampun jännite mitataan koskettamalla lampun kumpaakin napaa. Piiriä ei avata. Mittari tulee lampun **rinnalle**. Rinnalla tarkoittaa, että mittari on lampun vieressä omalla reitillään. Mittarin punainen johto kosketetaan siihen napaan, joka on lähempänä pariston plusnapaa. Silloin lukema on positiivinen.
@@ -79,7 +79,7 @@ Väärin kytketty mittari muuttaa piiriä paljon. Oletetaan, että virtamittari 
   <foreignObject x="402.5" y="313.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sarjaan}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy6/multimeter-breadboard.webp" alt="Punainen ja musta mittapää kytkentälevyllä. Levyllä on vastus ja punainen LED."><figcaption>Yleismittarin mittapäät kytkentälevyllä. Valitsin on jännitealueella. Kun mittapäät ovat piirin kahdessa kohdassa, mittari on kytketty rinnan. Silloin se mittaa näiden kohtien välistä jännitettä.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy6/multimeter-breadboard.webp" alt="Punainen ja musta mittapää kytkentälevyllä. Levyllä on vastus ja punainen LED."><figcaption>Yleismittarin mittapäät kytkentälevyllä. Valitsin on jännitealueella. Kun mittapäät ovat piirin kahdessa kohdassa, mittari on kytketty näiden kohtien välisen osan rinnalle. Silloin se mittaa näiden kohtien välistä jännitettä.</figcaption></figure>
 
 ```pysahdy
 Virtamittari kytketään vahingossa lampun rinnalle. Mitä lampulle tapahtuu? Miksi?
@@ -208,7 +208,7 @@ Kysytään virherajoja $\Delta U_{20}$ ja $\Delta U_2$.
 **Järkevyys.** Prosenttiosa on molemmilla alueilla sama, $0{,}0075\,\text{V}$. Ero tulee kokonaan numeroiden osuudesta. Alueella $20\,\text{V}$ se on kymmenkertainen: $0{,}02\,\text{V}$ eikä $0{,}002\,\text{V}$. Pienempi alue ei voi olla epätarkempi, kun lukema mahtuu sille ja alueiden prosenttiosa on sama.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että suurin mittausalue on aina paras. Silloin mittari ei mene yli alueen eikä sulake pala. Suurimmalta alueelta kannattaa kyllä aloittaa, kun suuruusluokkaa ei tiedetä. Lopullinen lukema luetaan kuitenkin pienimmältä alueelta, jolle arvo mahtuu. Suurella alueella viimeinen numero on karkea. Pienen arvon virheraja voi olla yhtä suuri kuin itse lukema. Toinen yleinen virhe on kytkeä virtamittari osan rinnalle samalla tavalla kuin jännitemittari. Virtamittari kytketään aina sarjaan.
+Moni ajattelee, että suurin mittausalue on aina paras. Perusteluna on, että silloin mittari ei mene yli alueen eikä sulake pala. Suurimmalta alueelta kannattaa kyllä aloittaa, kun suuruusluokkaa ei tiedetä. Lopullinen lukema luetaan kuitenkin pienimmältä alueelta, jolle arvo mahtuu. Suurella alueella viimeinen numero on karkea. Pienen arvon virheraja voi olla yhtä suuri kuin itse lukema. Toinen yleinen virhe on kytkeä virtamittari osan rinnalle samalla tavalla kuin jännitemittari. Virtamittari kytketään aina sarjaan.
 
 ## Tiivistelmä
 - Virtamittari kytketään sarjaan. Piiri avataan ja mittari asetetaan aukkoon. Haarattomassa piirissä virta on joka kohdassa sama.

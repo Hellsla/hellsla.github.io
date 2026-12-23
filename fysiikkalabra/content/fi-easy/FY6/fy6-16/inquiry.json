@@ -9,7 +9,7 @@
   "prior": [
     "Akun energia on nimellisjännite kertaa kapasiteetti, $W = UQ$. Latauksen hyötysuhde on alle $100\\,\\%$ (luku *Akut ja latauspiiri*)",
     "Laitteen virta lasketaan kaavalla $I = P : U$. Energia on teho kertaa aika, ja sen yksikkö on kilowattitunti (luku *Sähköenergia kotona*)",
-    "Sulake suojaa johtoa ylikuumenemiselta. Vikavirtasuoja suojaa ihmistä siltä, että virta vuotaa hänen kauttaan maahan (luku *Sähköturvallisuus kotona ja työssä*)"
+    "Sulake suojaa johtoa ylikuumenemiselta. Vikavirtasuoja suojaa ihmistä: se katkaisee virran, jos virtaa vuotaa esimerkiksi ihmisen kautta maahan (luku *Sähköturvallisuus kotona ja työssä*)"
   ],
   "activities": [
     {

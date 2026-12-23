@@ -100,7 +100,7 @@
         },
         {
           "text": "Jännite häviää kokonaan, koska lasi on eriste ja katkaisee kentän.",
-          "feedback": "Eriste heikentää kenttää mutta ei poista sitä. Mallissa jännite laskee noin $0{,}18\\,\\text{kV}$:iin. Se on $5{,}6$-kertaisesti pienempi, kuten lasin suhteellinen permittiivisyys."
+          "feedback": "Eriste heikentää kenttää mutta ei poista sitä. Mallissa jännite laskee noin $0{,}18\\,\\text{kV}$:iin. Jännite on siis $5{,}6$ kertaa pienempi kuin alussa. Luku $5{,}6$ on sama kuin lasin suhteellinen permittiivisyys."
         }
       ]
     },

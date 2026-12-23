@@ -124,7 +124,7 @@
           "id": "g",
           "kind": "choice",
           "points": 2,
-          "text": "Pienen pallon A varaus on $+3q$ ja pienen pallon B varaus on $+q$. Pallot ovat etäisyydellä $r$ toisistaan. Pallon B pallon A:han kohdistaman sähköisen voiman suuruus on $F_\\text{A}$. Pallon A pallon B:hen kohdistaman voiman suuruus on $F_\\text{B}$. Pallojen etäisyys kaksinkertaistetaan. Mikä väite on oikein?",
+          "text": "Pienen pallon A varaus on $+3q$ ja pienen pallon B varaus on $+q$. Pallot ovat etäisyydellä $r$ toisistaan. Pallo B kohdistaa palloon A sähköisen voiman, jonka suuruus on $F_\\text{A}$. Pallo A kohdistaa palloon B voiman, jonka suuruus on $F_\\text{B}$. Pallojen etäisyys kaksinkertaistetaan. Mikä väite on oikein?",
           "options": [
             "$F_\\text{A} = 3F_\\text{B}$, ja kumpikin voima pienenee neljäsosaan.",
             "$F_\\text{A} = F_\\text{B}$, ja kumpikin voima puolittuu.",
@@ -413,7 +413,7 @@
           "id": "b",
           "kind": "calc",
           "points": 4,
-          "text": "Opiskelija tarkistaa virran mittaamalla $220\\,\\Omega$:n etuvastuksen jännitteen yleismittarilla. Lukema on $2{,}98\\,\\text{V}$ alueella $20\\,\\text{V}$.\n\nMittarin resoluutio eli pienin lukema, jonka mittari erottaa, on $0{,}01\\,\\text{V}$. Mittarin virheraja eli suurin virhe, jonka valmistaja lupaa, on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Vastuksen resistanssin toleranssi eli sallittu poikkeama nimellisarvosta on $\\pm 5\\,\\%$.\n\nKäytä epävarmuuksina mittarin virherajaa ja vastuksen toleranssia. Määritä LEDin virta ja sen epävarmuus. Kumpi epävarmuus vaikuttaa tulokseen enemmän?",
+          "text": "Opiskelija tarkistaa virran mittaamalla $220\\,\\Omega$:n etuvastuksen jännitteen yleismittarilla. Lukema on $2{,}98\\,\\text{V}$ alueella $20\\,\\text{V}$.\n\nMittarin resoluutio eli pienin näyttöaskel on $0{,}01\\,\\text{V}$. Mittarin virheraja eli suurin virhe, jonka valmistaja lupaa, on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Vastuksen resistanssin toleranssi eli sallittu poikkeama nimellisarvosta on $\\pm 5\\,\\%$.\n\nKäytä epävarmuuksina mittarin virherajaa ja vastuksen toleranssia. Määritä LEDin virta ja sen epävarmuus. Kumpi epävarmuus vaikuttaa tulokseen enemmän?",
           "answer": [
             {
               "name": "I",
@@ -892,7 +892,7 @@
       "source": "example",
       "source_note": "Mittaustulokset on keksitty esimerkiksi tällaisesta mittauksesta. Ne eivät ole oikean mittauksen tuloksia.",
       "figure": "fy6-koe/fy6-k6-setup",
-      "text": "Opiskelija tutki kahden varatun pallon välistä sähköistä voimaa. Kaksi samanlaista metallipinnoitettua palloa, joiden säde on $1{,}0\\,\\text{cm}$, varattiin samanmerkkisiksi. Pallot kosketettiin ensin samaan varattuun kappaleeseen ja sitten toisiinsa. Siksi niiden varaukset olivat yhtä suuret.\n\nAlempi pallo oli pitkän eristetangon päässä digitaalivaa'an päällä. Vaaka nollattiin eli lukema asetettiin nollaksi. Ylempi pallo oli kiinni eristetangossa. Se tuotiin suoraan alemman pallon yläpuolelle (kuva).\n\nOpiskelija mittasi pallojen keskipisteiden etäisyyden $r$ viivoittimella $\\pm 1\\,\\text{mm}$:n tarkkuudella. Hän luki vaa'an lukeman $m$. Vaa'an resoluutio eli pienin lukema, jonka vaaka erottaa, on $0{,}001\\,\\text{g}$.\n\n| $r\\ (\\text{cm})$ | $m\\ (\\text{g})$ |\n|---|---|\n| $3{,}0$ | $0{,}558$ |\n| $4{,}0$ | $0{,}339$ |\n| $5{,}0$ | $0{,}228$ |\n| $6{,}0$ | $0{,}160$ |\n| $8{,}0$ | $0{,}090$ |\n| $10{,}0$ | $0{,}057$ |\n| $12{,}0$ | $0{,}041$ |",
+      "text": "Opiskelija tutki kahden varatun pallon välistä sähköistä voimaa. Kaksi samanlaista metallipinnoitettua palloa, joiden säde on $1{,}0\\,\\text{cm}$, varattiin samanmerkkisiksi. Pallot kosketettiin ensin samaan varattuun kappaleeseen ja sitten toisiinsa. Siksi niiden varaukset olivat yhtä suuret.\n\nAlempi pallo oli pitkän eristetangon päässä digitaalivaa'an päällä. Vaaka nollattiin eli lukema asetettiin nollaksi. Ylempi pallo oli kiinni eristetangossa. Se tuotiin suoraan alemman pallon yläpuolelle (kuva).\n\nOpiskelija mittasi pallojen keskipisteiden etäisyyden $r$ viivoittimella $\\pm 1\\,\\text{mm}$:n tarkkuudella. Hän luki vaa'an lukeman $m$. Vaa'an resoluutio eli pienin näyttöaskel on $0{,}001\\,\\text{g}$.\n\n| $r\\ (\\text{cm})$ | $m\\ (\\text{g})$ |\n|---|---|\n| $3{,}0$ | $0{,}558$ |\n| $4{,}0$ | $0{,}339$ |\n| $5{,}0$ | $0{,}228$ |\n| $6{,}0$ | $0{,}160$ |\n| $8{,}0$ | $0{,}090$ |\n| $10{,}0$ | $0{,}057$ |\n| $12{,}0$ | $0{,}041$ |",
       "parts": [
         {
           "id": "a",

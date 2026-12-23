@@ -16,8 +16,8 @@
       "unit": "C",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3000, "feedback": "Akun luku on varaus. Kuinka monta coulombia on yksi ampeeritunti?"},
-        {"value": 3, "feedback": "Akun luku on varaus. Kuinka monta coulombia on yksi ampeeritunti?"}
+        {"value": 3000, "feedback": "Akkuun merkitty luku on varaus, mutta sen yksikkö ei ole coulombi. Kuinka monta coulombia on yksi ampeeritunti?"},
+        {"value": 3, "feedback": "Akkuun merkitty luku on varaus, mutta sen yksikkö ei ole coulombi. Kuinka monta coulombia on yksi ampeeritunti?"}
       ]
     },
     {
@@ -370,7 +370,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Litiumkennoa purettiin kahdella vakiovirralla, kunnes napajännite laski rajaan $3{,}00\\,\\text{V}$. Ennen kumpaakin purkausta kenno ladattiin täyteen samasta tyhjästä tilasta. Lataaminen vei kummallakin kerralla laturilta energiaa $11{,}0\\,\\text{Wh}$.\n\nTaulukossa ovat purkausvirta, purkauksen kesto ja napajännitteen keskiarvo purkauksen aikana (esimerkkiaineisto).\n\na) Laske kummallakin virralla kennosta saatu varaus ja energia. Energia on keskijännite kertaa varaus.\n\nb) Laske lataus–purku-hyötysuhde, kun purkausvirta on $2{,}0\\,\\text{A}$.\n\nc) Arvioi kennon sisäinen resistanssi. Napajännite on $U = E - R_\\text{s} I$, ja lähdejännite $E$ on molemmilla virroilla sama. Selitä sen avulla, miksi suuremmalla virralla saatu kapasiteetti on pienempi ja miksi pieni sisäinen resistanssi on tärkeä pikalatauksessa.\n\nVastauskenttään tulee b-kohdan tulos.",
+      "text": "Litiumkennoa purettiin kahdella vakiovirralla, kunnes napajännite laski rajaan $3{,}00\\,\\text{V}$. Ennen kumpaakin purkausta kenno ladattiin täyteen samasta tyhjästä tilasta. Lataaminen vei kummallakin kerralla laturilta energiaa $11{,}0\\,\\text{Wh}$.\n\nTaulukossa ovat purkausvirta, purkauksen kesto ja napajännitteen keskiarvo purkauksen aikana (esimerkkiaineisto).\n\na) Laske kummallakin virralla kennosta saatu varaus ja energia. Energia on keskijännite kertaa varaus.\n\nb) Laske lataus–purku-hyötysuhde, kun purkausvirta on $2{,}0\\,\\text{A}$.\n\nc) Arvioi kennon sisäinen resistanssi. Napajännite on $U = E - R_\\text{s} I$, ja lähdejännite $E$ on molemmilla virroilla sama. Selitä sisäisen resistanssin avulla, miksi suuremmalla virralla saatu kapasiteetti on pienempi ja miksi pieni sisäinen resistanssi on tärkeä pikalatauksessa.\n\nVastauskenttään tulee b-kohdan tulos.",
       "answer": 77.45,
       "unit": "%",
       "tolerance": 0.02,

@@ -173,7 +173,7 @@ Moni ajattelee, että suuritehoinen laite on aina sähkölaskun suurin erä. Teh
 Toinen yleinen virhe on lukea kilowattitunti "kilowattia tunnissa". Kilowattitunti on energian yksikkö, kilowatti kertaa tunti. Se ei kerro, kuinka nopeasti mikään muuttuu. Kolmas virhe on sekoittaa yksiköitä. Tulos $2000\,\text{W} \cdot 15\,\text{min}$ ei ole $30\,000\,\text{kWh}$. Oikea tulos on $2{,}0\,\text{kW} \cdot 0{,}25\,\text{h} = 0{,}50\,\text{kWh}$.
 
 ## Tiivistelmä
-- Laite toimii samalla teholla. Sen käyttämä sähköenergia on $E = Pt = UIt$. Teho kertoo, kuinka nopeasti energiaa käytetään. Energia kertoo, kuinka paljon sitä käytetään.
+- Kun laite toimii koko ajan samalla teholla, sen käyttämä sähköenergia on $E = Pt = UIt$. Teho kertoo, kuinka nopeasti energiaa käytetään. Energia kertoo, kuinka paljon sitä käytetään.
 - Kilowattitunti on energian yksikkö: $$\begin{aligned} 1\,\text{kWh} &= 1000\,\text{W} \cdot 3600\,\text{s} \\ &= 3{,}6\,\text{MJ} \end{aligned}$$. Kilowateilla ja tunneilla laskettu energia tulee suoraan kilowattitunteina.
 - Lämmittävän laitteen virta $230\,\text{V}$:n verkossa on $I = P : U$. Suuritehoinen laite ottaa suuren virran.
 - Sähkölasku on energian ja siirron hinta kertaa kulutettu energia. Siihen lisätään perusmaksut. Energia on mittarin lukemien erotus.
