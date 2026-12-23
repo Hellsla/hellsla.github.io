@@ -1,0 +1,384 @@
+{
+ "title": "Fuels and heat of combustion",
+ "calc": {
+  "e1": "15*6.0",
+  "e1k": "15*6.0/3.6",
+  "e2": "22*0.150",
+  "m2": "22*0.150/15"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · chapter 5",
+   "fig": "fy2-5/hero",
+   "keys": [
+    "The **chemical energy** of a fuel",
+    "**Heat of combustion** $H$: energy per kilogram",
+    "$E = Hm$"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Why do a kilogram of petrol and a kilogram of wood give different amounts of energy?",
+   "left": [
+    {
+     "p": "Petrol is filled up at a service station, wood burns in a fireplace, and a chocolate bar states its energy.",
+     "f": false
+    },
+    {
+     "p": "What do they have in common?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-5/hero",
+     "f": false,
+     "crop": "60 130 560 420"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "kemia",
+   "title": "The energy of a fuel",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Chemical energy** is stored in the structure between atoms and molecules.",
+     "f": false
+    },
+    {
+     "p": "In burning, the structure changes and energy is released as heat and light."
+    },
+    {
+     "p": "Energy is not created: it is **transformed**."
+    },
+    {
+     "p": "Nuclear fuel does not burn: its energy is nuclear energy."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/fireplace-wood-burning.webp",
+     "alt": "Logs burning in a fireplace.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "A kilogram of petrol or a kilogram of air-dry wood: which releases more?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "**A:** the same, because the mass is the same",
+     "f": false
+    },
+    {
+     "p": "**B:** wood, because it burns longer",
+     "f": false
+    },
+    {
+     "p": "**C:** petrol, about three times as much",
+     "f": false
+    },
+    {
+     "p": "**D:** petrol, about a hundred times as much",
+     "f": false
+    },
+    {
+     "p": "**C is right:** petrol about $43\\,\\text{MJ/kg}$, air-dry wood about $15\\,\\text{MJ/kg}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fuels"
+    }
+   ],
+   "cols": "c64"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lampoarvo",
+   "title": "Heat of combustion",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The **heat of combustion** $H$ is the energy released in burning per kilogram.",
+     "f": false
+    },
+    {
+     "math": "E = Hm",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$E$",
+       "energy"
+      ],
+      [
+       "$H$",
+       "heat of combustion"
+      ],
+      [
+       "$m$",
+       "mass"
+      ]
+     ]
+    },
+    {
+     "p": "Units $\\text{MJ}$, $\\text{MJ/kg}$ and $\\text{kg}$."
+    },
+    {
+     "p": "The values in the chart are net values, rounded; the firewood is air-dry."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-5/lampoarvot",
+     "f": false
+    }
+   ],
+   "notes": "The values in the table are rounded net heats of combustion.",
+   "pen": true
+  },
+  {
+   "type": "pohdi",
+   "id": "kosteus",
+   "title": "Why does wet wood heat less well?",
+   "left": [
+    {
+     "p": "Two kilograms of wood: one dry, one wet.",
+     "f": false
+    },
+    {
+     "p": "Part of the mass of the wet one is water, which does not burn."
+    },
+    {
+     "p": "Also, part of the released energy goes into vaporising the water."
+    },
+    {
+     "p": "The picture shows lignite being mined; it is moist and has a low heat of combustion."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/garzweiler-excavator.webp",
+     "alt": "A bucket-wheel excavator in an open-pit mine.",
+     "f": false
+    }
+   ],
+   "notes": "The picture shows lignite being mined; it is moist and has a low heat of combustion.",
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "ruoka",
+   "title": "The energy content of food",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$2200\\,\\text{kJ}$ per $100\\,\\text{g}$ is the same as $e = 22\\,\\text{MJ/kg}$.",
+     "f": false
+    },
+    {
+     "p": "The calculation is the same: $E = em$."
+    },
+    {
+     "p": "The label gives the energy **available to the body**; the heat of combustion gives the energy **released in burning**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/label",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "hyoty",
+   "title": "Released energy is not the same as useful energy",
+   "left": [
+    {
+     "p": "In a boiler, a fireplace and an engine part of the energy is wasted.",
+     "f": false
+    },
+    {
+     "p": "The useful share is calculated with the **efficiency**."
+    },
+    {
+     "p": "The heat of combustion is not a temperature."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boiler",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Wood for the fireplace",
+   "box": "Example 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$6.0\\,\\text{kg}$ of air-dry firewood with a heat of combustion of $15\\,\\text{MJ/kg}$ is burned in a fireplace.",
+     "f": false
+    },
+    {
+     "p": "How much energy is released? Give the answer in megajoules and in kilowatt-hours.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mass",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Solution: wood for the fireplace",
+   "box": "Solution 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$m = 6.0\\,\\text{kg}$, $\\ H = 15\\,\\text{MJ/kg}$",
+     "f": false
+    },
+    {
+     "p": "**Principle:** the heat of combustion is energy per kilogram."
+    },
+    {
+     "math": "E = Hm",
+     "main": true
+    },
+    {
+     "math": "E = 15\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 6.0\\,\\text{kg} = {n:e1:2}\\,\\text{MJ}"
+    },
+    {
+     "math": "E = {n:e1:2}\\,\\text{MJ} \\cdot \\frac{1\\,\\text{kWh}}{3.6\\,\\text{MJ}} = {n:e1k:2}\\,\\text{kWh}"
+    },
+    {
+     "answer": "${n:e1:2}\\,\\text{MJ} = {n:e1k:2}\\,\\text{kWh}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mass-end",
+     "f": false
+    }
+   ],
+   "notes": "Check: one kilogram of wood gives about $4\\,\\text{kWh}$.",
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Chocolate or wood?",
+   "box": "Example 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "On a hike you eat $150\\,\\text{g}$ of milk chocolate with an energy content of $22\\,\\text{MJ/kg}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How much energy does the chocolate contain?",
+     "f": false
+    },
+    {
+     "p": "**b)** What amount of air-dry wood releases the same energy when $H = 15\\,\\text{MJ/kg}$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chocolate",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Solution: chocolate or wood",
+   "box": "Solution 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$m_1 = 150\\,\\text{g} = 0.150\\,\\text{kg}$",
+     "f": false
+    },
+    {
+     "p": "$e = 22\\,\\text{MJ/kg}$, $\\ H = 15\\,\\text{MJ/kg}$",
+     "f": false
+    },
+    {
+     "h": "a) Energy from mass"
+    },
+    {
+     "math": "E = em_1 = 22\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 0.150\\,\\text{kg} = {n:e2:2}\\,\\text{MJ}",
+     "main": true
+    },
+    {
+     "h": "b) Mass from energy"
+    },
+    {
+     "math": "E = Hm_2"
+    },
+    {
+     "math": "m_2 = \\frac{E}{H} = \\frac{{n:e2:2}\\,\\text{MJ}}{15\\,\\text{MJ/kg}} = {n:m2:2}\\,\\text{kg}"
+    },
+    {
+     "answer": "a) ${n:e2:2}\\,\\text{MJ}$, b) ${n:m2:2}\\,\\text{kg}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chocolate",
+     "f": false
+    }
+   ],
+   "notes": "The body does not get all the energy that burning would release; the comparison is only of orders of magnitude.",
+   "pen": false
+  },
+  {
+   "type": "pohdi",
+   "id": "loppu",
+   "title": "Where does the energy of the burned wood go from the fireplace?",
+   "left": [
+    {
+     "p": "The wood releases $E = Hm$.",
+     "f": false
+    },
+    {
+     "p": "Part warms the room, part leaves with the flue gases."
+    },
+    {
+     "p": "Next: what society produces its energy with."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-5/energia",
+     "f": false
+    }
+   ]
+  }
+ ]
+}
