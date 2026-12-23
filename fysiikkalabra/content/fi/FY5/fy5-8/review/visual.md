@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5f7b4c6f84528406
+CONTENT-HASH: ff4542da7e469290
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-batch delta review: Pohjatiedot opened at 390 and 1280 px in my own render of a scratch build (the listed captures do not show the open rows): rows, KaTeX, wrapping, links, no overflow.
+- Delta ("kolmion pinta-ala" in Jousen potentiaalienergia), rendered at 390 px from the current preview with the formula box and the $(x, F_\text{v})$ figure: the two new sentences are correct Finnish and clearer; figure legible, nothing clipped.
+- Contact sheet contact-1 (downscaled): layout of the lesson intact.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -160,7 +160,7 @@ A wave can be described by two graphs that look like similar sine waves. A **sna
 </svg>
 
 ## Worked example
-A long rope is stretched taut across a yard. When the end of the rope is flicked once, the pulse travels a distance of $6.0\,\text{m}$ in $2.5\,\text{s}$. Then the same rope is shaken steadily at a frequency of $3.0\,\text{Hz}$, and the tension of the rope does not change. What is the wavelength of the wave that forms?
+A long, thick rope is strung loosely across a yard. When the end of the rope is flicked once, the pulse travels a distance of $6.0\,\text{m}$ in $2.5\,\text{s}$. Then the same rope is shaken steadily at a frequency of $3.0\,\text{Hz}$, and the tension of the rope does not change. What is the wavelength of the wave that forms?
 
 <!-- vaihe -->
 

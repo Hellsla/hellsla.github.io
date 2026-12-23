@@ -109,7 +109,7 @@ Tasaisella kääntämisellä ei ole nostotyössä juuri merkitystä. Äkillinen 
 - e-kohdassa kulman saa myös piirtämällä voimat mittakaavaan, kun normaalikiihtyvyys on laskettu oikein. Vastaukseksi hyväksytään $0{,}6^\circ$. Tämä täyttää rastit *Kirjoitin liikeyhtälöt voimakuviosta valituille…* (e), *Johdin kulmalle lausekkeen kirjaimilla…* (e) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (e).
 
 ### Yleisiä virheitä
-- Momentit lasketaan tornin pystysuoran kääntöakselin suhteen. Pystysuorat painot eivät kuitenkaan kierrä puomia sen ympäri. Painojen momentit lasketaan vaakasuoran momenttiakselin A suhteen.
+- Ajatellaan, että momentit lasketaan tornin pystysuoran kääntöakselin suhteen. Pystysuorat painot eivät kuitenkaan kierrä puomia sen ympäri. Painojen momentit lasketaan vaakasuoran momenttiakselin A suhteen.
 - Puomin oma paino unohdetaan, tai sen momentti lasketaan puomin päästä eikä painopisteestä.
 - Momenttien kiertosuunnat sekoitetaan, jolloin vastapaino ja puomin paino lasketaan samaan suuntaan.
 - b-kohdassa raja tulkitaan niin, että kokonaismomentin pitää olla nolla. Silloin kärjen kuormaksi saadaan vain $42\,000\,\text{kg}\cdot\text{m} : 40\,\text{m} \approx 1{,}1\,\text{t}$.
@@ -372,7 +372,7 @@ Pystysuorassa jousessa paino vain siirtää tasapainoasemaa. Siksi poikkeama mit
 - c-kohdassa poikkeaman voi selittää myös massan systemaattisella virheellä (esimerkiksi punnuksen koukun massa puuttuu). Selityksen pitää olla perusteltu, ja siinä pitää todeta, että massan vakiosuuruinen lisäys ei muuta kulmakerrointa. Tämä täyttää rastin *Nimesin tärkeimmät virhelähteet. Kirjoitin…* (c).
 - d-kohdassa massattoman jousen mallilla laskettu $v_\text{max} \approx 0{,}45\,\text{m/s}$ saa kaksi pistettä: energiaperiaatteen pisteen (ensimmäinen kriteeri ilman tehollista massaa) ja yhtälön pisteen (massana $m$). Tuloksen piste edellyttää tehtävän mukaista mallia. Tämä täyttää rastit *Käytin energian säilymistä: $\tfrac{1}{2}kA^2$ on yhtä…* (d ilman tehollista massaa) ja *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn…* (d).
 
-Opiskelijan pitää kertoa, että hän jättää jousen massan huomiotta, ja perustella oletus. Myös c-kohdan leikkauskohdasta saatu lisämassa $14\,\text{g}$ hyväksytään. Sillä tulos on sama $0{,}43\,\text{m/s}$.
+Myös c-kohdan leikkauskohdasta saatu lisämassa $14\,\text{g}$ hyväksytään. Sillä tulos on sama $0{,}43\,\text{m/s}$.
 
 ### Yleisiä virheitä
 - Kuvaajaksi piirretään $(m, T)$-kuvaaja, ja sen kaarevaan pisteistöön sovitetaan suora.

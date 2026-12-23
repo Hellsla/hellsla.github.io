@@ -230,7 +230,7 @@ k &= 10^{\,4{,}0\,\text{dB}/(10\,\text{dB})} \\
 \end{aligned}
 ```
 **Vastaus:** $2{,}5$, kaksi merkitsevää numeroa kuten keskimääräisessä virheessä $4{,}0\,\text{dB}$. Puhelin ylittää tason keskimäärin $4{,}0\,\text{dB}$ eli arvioi intensiteetin noin $2{,}5$-kertaiseksi. Kohdan c) tulos: tasolla $90{,}0\,\text{dB}$ virhe olisi odotettu $+4\,\text{dB}$, mutta puhelin näyttää $1{,}4\,\text{dB}$ liian vähän, joten lukema ei seuraa muita; mikrofoni todennäköisesti kyllästyy (ylikuormittuu) kovalla äänellä.
-**Järkevyys:** Kolme desibeliä vastaisi kaksinkertaista intensiteettiä ja viisi desibeliä intensiteettiä $10^{0{,}5} = 3{,}2$-kertaiseksi, joten $4{,}0\,\text{dB}$ antaa luvun $2$ ja $3{,}2$ väliltä, ja $2{,}5$ on. Systemaattinen virhe korjataan vähentämällä lukemista noin $4\,\text{dB}$, mutta korjaus on pätevä vain mitatulla alueella $50\,\text{dB}$–$80\,\text{dB}$.
+**Järkevyys:** Kolme desibeliä vastaisi kaksinkertaista intensiteettiä ja viisi desibeliä $10^{0{,}5} = 3{,}2$-kertaista intensiteettiä, joten $4{,}0\,\text{dB}$ antaa luvun $2$ ja $3{,}2$ väliltä, ja $2{,}5$ on. Systemaattinen virhe korjataan vähentämällä lukemista noin $4\,\text{dB}$, mutta korjaus on pätevä vain mitatulla alueella $50\,\text{dB}$–$80\,\text{dB}$.
 
 ## fy5-15-L3-04
 **Annettu:** taulukosta etäisyydet $5{,}0\,\text{m}$, $10{,}0\,\text{m}$, $20{,}0\,\text{m}$ ja $40{,}0\,\text{m}$ sekä tasot $91{,}1\,\text{dB}$, $84{,}8\,\text{dB}$, $79{,}3\,\text{dB}$ ja $72{,}6\,\text{dB}$; raja-arvo $L_\text{raja} = 55\,\text{dB}$ ja kuulokynnys $I_0 = 1{,}0 \cdot 10^{-12}\,\text{W/m}^2$; pistemäinen lähde, tasainen leviäminen, ei heijastuksia eikä vaimenemista

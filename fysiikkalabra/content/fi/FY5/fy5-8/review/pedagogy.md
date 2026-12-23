@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5f7b4c6f84528406
+CONTENT-HASH: ff4542da7e469290
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-batch delta review: Pohjatiedot rows (names, links, wording) against the replaced list, predictions and lesson use; rows do not answer Ennuste 1–3 (direction, doubled deflection, energy).
+- Nyt työ on kolmion pinta-ala, ei ”kolmio”; korjaa fysikaalisen sanonnan ja tukee johtoa $E_\text{p} = \tfrac12 kx^2$.
+- Jako kahteen virkkeeseen helpottaa lukemista; kanta ja korkeus säilyvät, mitään askelta ei puutu.
+- Delta only; the rest of the lesson stands as approved earlier. No captures opened (text-only change).

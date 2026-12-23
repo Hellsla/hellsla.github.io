@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8d93ac1f23ce0ecd
+CONTENT-HASH: 086121d25942c7f6
 
 ## Blocking
 - none
@@ -8,9 +8,8 @@ CONTENT-HASH: 8d93ac1f23ce0ecd
 - none
 
 ## Checked
-- Delta (two sentences in inquiry.json), rendered at 390 px from the current preview: the opened box "Mallin oletukset" and the opened feedback of the wrong "kosinilla" choice.
-- LaTeX renders, "$0^\circ$:n ja $180^\circ$:n välillä" and "$F\cos\alpha$" read correctly, nothing clipped, Finnish is fluent.
-- Contact sheet contact-1 (downscaled): layout of simulation and figures intact.
+- Delta (one word, "avaimen varren", in a choice feedback): the feedback opened and captured at 390 px from the current preview. Fluent, unambiguous, LaTeX renders, nothing clipped.
+- fy5-1-open-tarkista-1280-1 and -2: cards, feedback, hints and solution layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

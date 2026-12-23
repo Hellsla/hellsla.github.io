@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bf2256d0a2a89aca
+CONTENT-HASH: 69e2a65a1b79c7cf
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- Perustaajuus row: write "ominaistaajuudet" instead of "taajuudet", the term the seisova aalto chapter uses for these frequencies.
+(none)
 
 ## Checked
-batch delta review: Pohjatiedot row Perustaajuus now says the pipe is open at both ends, which settles the earlier polish; clear, consistent with the lesson and gives away no Doppler prediction.
+- ”Lauletun sävelen” now matches the source text (a student sang a vowel).
+- ”Korkeimmillaan” in the hint and solution names the right direction for reading beats from the graph; no other ”leveimmillään” remains in the diffed texts.
+- The hint ladder and the disclosure order are unchanged.

@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bf2256d0a2a89aca
+CONTENT-HASH: 69e2a65a1b79c7cf
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] for science: Pohjatiedot, "Perustaajuus": "taajuudet ovat perustaajuuden monikertoja" probably means "ominaistaajuudet".
+- none
 
 ## Checked
-batch delta review: Pohjatiedot opened at 390 and 1280 px in my own render of a scratch build (the listed captures do not show the open rows): rows, KaTeX, wrapping, links, no overflow.
+- Delta: "lauletun sävelen" prompt, the "korkeimmillaan" hint and solution line, opened and captured at 390 px from the current preview. Wording matches, LaTeX renders.
+- fy5-14-example-390: the tuning example, seven stages, nothing clipped.
+- fy5-14-theory-1280-2: harmonic-series paragraph and the figures beside the text, layout intact.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
