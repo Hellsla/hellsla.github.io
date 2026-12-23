@@ -1,0 +1,58 @@
+/* Tutkintakansio (Kiviruukki CSI, B3). Omat värimuuttujat: ei csi-teemaa ennen kuin se on mainissa. */
+:root{--csi-ink:#1f2933;--csi-bg:#f7f3ec;--csi-card:#fff;--csi-main:#1f3a5f;--csi-accent:#1b5f68;--csi-soft:#e6eef0;--csi-line:#b9c0c7;--csi-warn:#8a2a1c;--csi-ok:#1d5a34}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;background:var(--csi-bg);color:var(--csi-ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+header.top{background:var(--csi-main);color:#fff;padding:16px}
+header.top h1{margin:0 0 4px;font-size:1.5rem}
+header.top p{margin:0;max-width:60ch}
+nav.anchors{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px;background:var(--csi-soft);border-bottom:1px solid var(--csi-line)}
+nav.anchors a[hidden]{display:none}
+nav.anchors a{min-height:44px;display:inline-flex;align-items:center;padding:0 12px;border:1px solid var(--csi-accent);border-radius:8px;color:var(--csi-accent);text-decoration:none;background:#fff;font-weight:600}
+main{max-width:980px;margin:0 auto;padding:8px 16px 48px}
+section{margin:28px 0}
+h2{font-size:1.3rem;margin:0 0 8px;color:var(--csi-main)}
+h3{font-size:1.05rem;margin:0}
+.note{background:var(--csi-soft);border-left:4px solid var(--csi-accent);padding:8px 12px;border-radius:4px;max-width:70ch}
+.status{margin:8px 0;min-height:1.5em;font-weight:600}.status.err{color:var(--csi-warn)}.status.ok{color:var(--csi-ok)}
+#tila{position:absolute;width:1px;height:1px;margin:0;min-height:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.near{background:var(--csi-soft);border-radius:6px;padding:8px 12px}
+button,.btn{min-height:44px;min-width:44px;padding:6px 14px;font:inherit;font-weight:600;border-radius:8px;border:2px solid var(--csi-main);background:var(--csi-main);color:#fff;cursor:pointer}
+button.alt{background:#fff;color:var(--csi-main)}
+button.danger{background:#fff;color:var(--csi-warn);border-color:var(--csi-warn)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.mk:focus-visible{outline:3px solid #b45309;outline-offset:2px}
+.mapwrap{overflow-x:auto;border:1px solid var(--csi-line);border-radius:8px;background:#fff}
+.mapwrap svg{display:block;width:100%;min-width:760px;max-width:1090px;height:auto}
+.mk{cursor:pointer}.mk circle{fill:var(--csi-main);stroke:#fff;stroke-width:3}.mk text{fill:#fff;font-size:22px;font-weight:700;text-anchor:middle;pointer-events:none}
+.mk.sel circle,.mk:hover circle{fill:#b45309}
+.lead{stroke:#52606d;stroke-width:1.5;stroke-dasharray:5 4;fill:none}.lead.sel{stroke:#b45309;stroke-width:3;stroke-dasharray:none}
+.cards{display:grid;gap:12px;grid-template-columns:1fr}
+.card{background:var(--csi-card);border:1px solid var(--csi-line);border-radius:8px;padding:12px}
+.card.sel{border:3px solid #b45309}
+.card dl{margin:8px 0}.card dt{font-weight:700;font-size:.9rem;color:var(--csi-accent)}.card dd{margin:0 0 6px}
+.badge{display:inline-block;min-width:3.4em;text-align:center;background:var(--csi-main);color:#fff;border-radius:999px;padding:0 10px;font-weight:700;margin-right:8px}
+.row{background:var(--csi-card);border:1px solid var(--csi-line);border-radius:8px;padding:12px;margin:12px 0}
+.row label,.fld label{display:block;font-weight:700;font-size:.92rem;margin:10px 0 2px}
+.row input[type=text],.row textarea,.row select,.fld textarea,.fld select,.fld input[type=text]{width:100%;font:inherit;padding:8px;border:1px solid var(--csi-line);border-radius:6px;min-height:44px;background:#fff;color:var(--csi-ink)}
+.row textarea,.fld textarea{min-height:5.5em}
+.hyp{display:flex;flex-wrap:wrap;gap:8px}.hyp label{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:0;padding:0 10px;border:1px solid var(--csi-line);border-radius:8px;font-weight:600}
+.hyp input{width:22px;height:22px}
+.rowhead{display:flex;gap:8px;align-items:end;flex-wrap:wrap}.rowhead .id{flex:1 1 140px}
+.entry{border-left:4px solid var(--csi-accent);background:#fff;padding:8px 12px;margin:8px 0;border-radius:4px}.entry time{font-size:.85rem;color:#52606d}.entry p{margin:4px 0;white-space:pre-wrap}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.hypdef{margin:8px 0;padding-left:1.2em}
+.zoomer,.yleis{display:none}
+.card summary{display:flex;gap:4px;align-items:center;min-height:44px;cursor:pointer;list-style:none}.card summary::-webkit-details-marker{display:none}
+.card summary h3{flex:none}
+.card summary .otsikko{flex:1;font-weight:600;line-height:1.35}
+.card summary::after{content:"+";flex:none;font-weight:700;color:var(--csi-main);padding-left:4px}.card details[open] summary::after{content:"\2212"}
+.card details:not([open]) .otsikko{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.card summary:focus-visible{outline:3px solid #b45309;outline-offset:2px}
+@media(min-width:760px){.cards{grid-template-columns:1fr 1fr;align-items:start}}
+/* Kapea näyttö: kartta on leveyteen sovitettu yleiskuva (lyhyet tunnukset, merkinnät väljissä riveissä); Suurenna näyttää koko kartan. */
+@media screen and (max-width:759px){.zoomer{display:flex}
+.mapwrap:not(.zoom) svg{min-width:0}.mapwrap:not(.zoom) .det{display:none}.mapwrap:not(.zoom) .yleis{display:inline}
+.mapwrap:not(.zoom) svg text{font-size:36px}.mapwrap:not(.zoom) .mk text{font-size:48px}.mapwrap:not(.zoom) .ikk{transform:translateY(16px)}}
+@media print{nav.anchors,.actions,button{display:none}body{background:#fff}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

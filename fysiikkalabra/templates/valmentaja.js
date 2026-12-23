@@ -150,6 +150,7 @@
   const str = (n) => new Date(n * DAY).toISOString().slice(0, 10);
   const dayOf = (iso) => { const d = new Date(iso); return isNaN(d) ? null : ymd(d); };
   const today = () => ymd(new Date());
+  const nowAt = () => new Date().toISOString().slice(0, 16) + 'Z';   // minutes, UTC, as the log's own rows
   const COMPS = ['concept', 'math', 'graph', 'experiment', 'communication', 'transfer'];
   const compsOf = (t) => (Array.isArray(t.comp) ? t.comp : Object.keys(t.comp || {})).filter((c) => COMPS.includes(c));
 
@@ -213,7 +214,7 @@
       const M = R ? S / R : 0, days = new Set(last.map((e) => e.day)).size, auto = last.some((e) => e.auto);
       const sch = schedule(perDay(mine[k] || []), old.length ? sum : null);   // a summary already holds its own days' steps
       const due = !!(sch.next && num(sch.next) <= num(todayStr));
-      let state = W === 0 ? 'none' : W < 2 ? 'few' : M < 0.5 ? 'practise' : M < 0.8 ? 'growing' : (W >= 3 && days >= 2 && auto) ? (due ? 'strongdue' : 'strong') : 'growing';
+      let state = W === 0 ? 'none' : W < 2 ? (M < 0.5 ? 'practise' : 'few') : M < 0.5 ? 'practise' : M < 0.8 ? 'growing' : (W >= 3 && days >= 2 && auto) ? (due ? 'strongdue' : 'strong') : 'growing';
       out[k] = { state, M, W, n: new Set(last.map((e) => e.task || e.day)).size, days, own: all.length > 0 && !auto, next: sch.next, step: sch.step, due, last: all.length ? all[all.length - 1] : null };
     }
     return out;
@@ -388,20 +389,23 @@
   // on the date, never on hours), so a leap day and the change of the clock to summer or winter time cannot move a day.
   const PATH_KEY = 'ruukkilabra:fy9-polku', PER = [3, 4, 5, 6, 7], MINS = [20, 40, 60], LENGTHS = [14, 28], DIAG = 'fy9-koe', DIAG_MIN = 30, NOT_LESSON = ['fy9-koe', 'fy9-harjoituskoe'], EXAM_MIN = 7, EXAM_MAX = 120;
   const isDay = (x) => typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x) && str(num(x)) === x;
-  const validPath = (o) => !!o && o.v === 1 && isDay(o.start) && PER.includes(o.per) && MINS.includes(o.min)
+  const isAt = (x) => typeof x === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}Z$/.test(x);   // when the plan was made (minutes, UTC; optional): what was done before it counts for the plan of the same day (76.5-A)
+  const validPath = (o) => !!o && o.v === 1 && isDay(o.start) && (o.at == null || isAt(o.at)) && PER.includes(o.per) && MINS.includes(o.min)
     && (o.exam ? (o.days == null && isDay(o.exam) && num(o.exam) - num(o.start) >= EXAM_MIN && num(o.exam) - num(o.start) <= EXAM_MAX) : LENGTHS.includes(o.days));
   const readPath = () => {
-    try { const o = JSON.parse(localStorage.getItem(PATH_KEY)); if (validPath(o)) return { v: 1, start: o.start, days: o.exam ? null : o.days, exam: o.exam || null, per: o.per, min: o.min }; } catch (e) { /* none or damaged: no path */ }
+    try { const o = JSON.parse(localStorage.getItem(PATH_KEY)); if (validPath(o)) return Object.assign({ v: 1, start: o.start, days: o.exam ? null : o.days, exam: o.exam || null, per: o.per, min: o.min }, o.at ? { at: o.at } : {}); } catch (e) { /* none or damaged: no path */ }
     return null;
   };
   const writePath = (o) => {
     try { if (!o) localStorage.removeItem(PATH_KEY); else if (validPath(o)) localStorage.setItem(PATH_KEY, JSON.stringify(o)); else return false; return true; } catch (e) { return false; }
   };
   const pathEnd = (p) => (p.exam ? num(p.exam) - 1 : num(p.start) + p.days - 1);   // the last day of the path (an exam path ends the day before the exam)
-  // the practice days as day numbers: in each week of seven days from the start, `per` days spread evenly (3: day 1, 3, 5; 5: 1, 2, 3, 5, 6; 7: all)
+  // the practice days as day numbers: weekdays (76.5-A, B 375): 3 a week Mon, Wed, Fri; 4 Mon, Tue, Thu, Fri; 5 Mon-Fri; 6 Mon-Sat; 7 every day. A path that starts on another
+  // day has its first practice day on the next of those weekdays.
+  const WEEKDAYS = { 3: [1, 3, 5], 4: [1, 2, 4, 5], 5: [1, 2, 3, 4, 5], 6: [1, 2, 3, 4, 5, 6], 7: [0, 1, 2, 3, 4, 5, 6] };
   const trainDays = (p) => {
-    const s = num(p.start), e = pathEnd(p), off = Array.from({ length: p.per }, (_, i) => Math.floor(i * 7 / p.per)), out = [];
-    for (let n = s; n <= e; n++) if (off.includes((n - s) % 7)) out.push(n);
+    const s = num(p.start), e = pathEnd(p), out = [];
+    for (let n = s; n <= e; n++) if (WEEKDAYS[p.per].includes(new Date(n * DAY).getUTCDay())) out.push(n);
     return out;
   };
   // the minikokeet that suit the day (not longer than the minutes, and of a course taken when courses are ticked), in the order the goal suggests
@@ -416,9 +420,12 @@
   const path = (index, d, p, todayStr, opts) => {
     opts = opts || {};
     const goal = GOALS.includes(opts.goal) ? opts.goal : null, t0 = num(todayStr), B = p.min, e = pathEnd(p), lastWeek = e - 6;
-    const idx = within(index, opts.courses), none = { days: [], ended: t0 > e, end: str(e), start: p.start };
-    // what the path knows is the log up to the end of yesterday: today's own list stays as it was when the day began
-    const past = (d.log || []).filter((r) => { const x = dayOf(r[0]); return x && num(x) < t0; });
+    const idx0 = within(index, opts.courses), none = { days: [], ended: t0 > e, end: str(e), start: p.start };
+    const idx = Object.assign({}, idx0, { tasks: idx0.tasks.filter((t) => t.unit !== 'fy9-harjoituskoe') });   // the practice exam is in the minikokeet box only, never a row of the path (76.5-A)
+    // what the path knows is the log up to the end of yesterday: today's own list stays as it was when the day began. A plan made today also knows what was done today before it was made
+    // (the diagnostic done in the morning is not given again); what is done after that never changes today's list
+    const made = p.at && p.start === todayStr && dayOf(p.at) === todayStr ? p.at : null;
+    const past = (d.log || []).filter((r) => { const x = dayOf(r[0]); return x && (num(x) < t0 || (made && x === todayStr && r[0] <= made)); });
     const touched = new Set(past.map((r) => r[1])), synth = past.slice();
     const planned = new Map();
     const mark = (n, t) => { planned.set(t.id, n); synth.push([str(n) + 'T10:00Z', t.id, 'a', 'ok', 0, 0, null, 'p']); };   // a planned task counts as touched for the days after it, never as evidence
@@ -885,7 +892,8 @@
         e.preventDefault();
         const v = (n) => (f.querySelector('input[name="' + n + '"]:checked') || {}).value, mode = v('path-len');
         const next = { v: 1, start: t0, days: mode === 'exam' ? null : Number(mode), exam: mode === 'exam' ? date.value || null : null, per: Number(v('path-per')), min: Number(v('path-min')) };
-        if (p && p.days === next.days && p.exam === next.exam) next.start = p.start;   // a change of the days or the minutes keeps the start; a new length starts today
+        if (p && p.days === next.days && p.exam === next.exam) { next.start = p.start; if (p.at) next.at = p.at; }   // a change of the days or the minutes keeps the start (and the moment the plan was made); a new length starts today
+        if (!next.at && next.start === t0) next.at = nowAt();
         if (!validPath(next)) { date.setCustomValidity(' '); date.reportValidity(); date.setCustomValidity(''); return; }
         if (!writePath(next)) { warn.hidden = false; return; }
         formOpen = false; showPath();
@@ -937,7 +945,7 @@
         parts.push(el('p', 'coach-pathsum', fmt(T.path_sum, { days: DEFAULT.days, per: DEFAULT.per, min: DEFAULT.min })));
         const acts = el('div', 'coach-pathacts'), go = el('button', 'coach-go coach-create', T.path_create); go.type = 'button';
         const warn = el('p', 'notice', T.nostore); warn.hidden = true;
-        go.addEventListener('click', () => { if (!writePath({ v: 1, start: t0, days: DEFAULT.days, exam: null, per: DEFAULT.per, min: DEFAULT.min })) { warn.hidden = false; return; } formOpen = false; showPath(); render(); });
+        go.addEventListener('click', () => { if (!writePath({ v: 1, start: t0, days: DEFAULT.days, exam: null, per: DEFAULT.per, min: DEFAULT.min, at: nowAt() })) { warn.hidden = false; return; } formOpen = false; showPath(); render(); });
         acts.append(go, toggle(T.path_change, 'coach-pathform'));
         parts.push(acts, warn);
         if (formOpen) { const f = form(null); f.id = 'coach-pathform'; parts.push(f); }
@@ -1102,7 +1110,7 @@
   const refresh = () => {
     for (const m of mods) {
       const mine = [...m.querySelectorAll(SEL)], done = mine.filter(state);
-      m.querySelector('.lt-count').textContent = done.length + '/' + mine.length;
+      m.querySelector('.lt-count').textContent = (sec.dataset.right || '{n}/{m}').replace('{n}', mine.filter((c) => state(c) === 'ok').length).replace('{m}', mine.length);   // how many were right (the existing text n/m oikein), not how many were answered (76.5-B)
       const sum = m.querySelector('.lt-sum'), last = mine[mine.length - 1];
       for (const c of mine) {
         const st = state(c); let act = c.querySelector(':scope > .lt-actions');
@@ -1128,7 +1136,8 @@
       const nextMod = mods[mods.indexOf(m) + 1], tgt = nextMod && unanswered(nextMod);
       const row = mk('p', 'lt-actions');
       if (tgt) { const b = mk('button', 'lt-next', sec.dataset.next); b.type = 'button'; b.addEventListener('click', () => go(tgt)); row.append(b); }
-      else { const a = mk('a', 'lt-revise', sec.dataset.coachT); a.href = sec.dataset.coach; row.append(a); }
+      else if (cards.every(state)) { const a = mk('a', 'lt-revise', sec.dataset.coachT); a.href = sec.dataset.coach; row.append(a); }   // the whole test answered: on to the coach
+      else { const left = cards.find((c) => !state(c)), b = mk('button', 'lt-next', sec.dataset.next); b.type = 'button'; b.addEventListener('click', () => go(left)); row.append(b); }
       sum.append(row);
     }
   };
