@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 014c0a014622b09b
+CONTENT-HASH: 11fe80ac7180697c
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas at 390 px — the labels (slow/fast legend, "hit on the wall", axis ticks) are small, as before; the new shading does not reduce their contrast. No change asked.
+- [Minor] sim canvas at 390 px — legend, "hit on the wall" and axis ticks are small (unchanged by this delta). No change asked.
 
 ## Checked
-- Delta: only sim.js drawing changed (pale backdrop, cylinder shadow and bolts, lit-sphere particles, gauge bevel, bar card). Text, formulas and figures unchanged.
-- Opened fy3-10-sim-1280, sim-t100-1280, lab-1280 (sim beside the experiments) and sim-t50-390 (phone). Particles read as spheres in the speed colours, the wall flashes and the dashed 1,0 line stay clear, the gauge, bar and labels are not clipped or overlapped, the layout around the canvas is intact.
+- Delta: sim.js now withholds pMeasured from simState and the table data while settling; no drawing, text, formula or figure change.
+- Opened sim-390, sim-1280 (settling state), sim-t50-390, sim-t100-1280 (settled), exp-exp-1-390 parts 1–2, lab-1280.
+- The settling readout shows "measurement settling…" and no "null"; settled readouts and bar values show the number; layout, labels and controls intact, nothing clipped.
+- The refused-record message is not in the captures; it was not judged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

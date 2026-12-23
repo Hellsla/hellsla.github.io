@@ -1,24 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 014c0a014622b09b
+CONTENT-HASH: 11fe80ac7180697c
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json `pred-n` — the prediction is the most obvious proportionality in the lesson and two of its distractors (particles "get in each other's way", four times) are weak; a prediction that mixes two changes (for example N and T at once) would give the experiments more to refute — consider.
-- inquiry.json `exp-2` — the numeric answer 50 follows directly from "p doubles with T and with N", so it is a check of the proportionality rather than a discovery; a short line asking the student to say why halving N works would add reasoning.
-- inquiry.json `kokeile`/`exp-1` text — the intro asks the student to wait "about 2 s", but the readout shows "mean over 0.2 s" and "measurement settling…" at 0.5× speed (capture #2); align the numbers so the student knows when to record.
-- inquiry.json `tutki` stage has about eleven items (weighing, comparison, deduction, sim, two experiments, table, R, conclusion); workload is near the upper end of one lesson, so keep `laske-r` and the table as the first candidates to make optional.
-- lesson.md "Common misconception" — the "0 °C would give zero pressure" example is useful; add that in the weighing example the same unit slip gives the 8302 / 0.0083 errors, tying it to `laske-r`.
+- content/en/FY3/fy3-10/inquiry.json:173 — Experiment 1, the test of the opening prediction and the key investigation, sits in the closed box "More to investigate" (captures lab-1280 and #16), so it reads as extra — add `"core": true` to `exp-1` so it stays in view.
+- content/en/FY3/fy3-10/lesson.md:108 — In the Theory stage, "In the simulation you can investigate this" comes after the student has already done the experiments in Investigate — "In the simulation above you could investigate this at the particle level: …".
+- lessons/FY3/fy3-10/sim.js (captures #3–#5, exp-2) — the English page's simulation shows decimal commas ("1,03", "2,1 s", axis "1,5"), while the text and tasks use decimal points — format the sim's numbers by page language.
+- content/en/FY3/fy3-10/lesson.md:12 — In the helium balloon the long speed arrows end at other particles and read as a chain linking them, not as velocities — place the particles so that no arrow ends at or crosses another.
+- content/en/FY3/fy3-10/lesson.md:10 — The first Key idea paragraph holds about 150 words and several ideas (limit about 120) — start a new paragraph at "But when you divide each mass …".
 
 ## Checked
-- Path: Boyle recap (optional), hook, prediction, weighing data, then deduction of equal n; opening question is committed to before the figure helium-ilma (theory stage) answers it.
-- Weighing table yields m/M ≈ 0.207 mol for all gases; each distractor's feedback repairs a real misconception (heavier means more, light fits tighter).
-- Sim (capture #2, 390 px) is legible: controls, readout, reset button and named boxes; pressure emerges from counted hits, not a displayed formula.
-- Experiments lock T and V, vary N, can refute pred-n; exp-2 forces use of the T-dependence.
-- Figures (helium-ilma, mole-masses) legible at 366 px and carry full data in their descriptions; they do not pre-empt the weighing since they sit in the theory stage.
-- Worked example: six stages, one step each, unit conversion and reasonableness included.
-- Transfer (hot-air balloon) with three hints and real mistake values; solutions explain the principle.
-- Check 3 is a calculation using the lesson's own relation; check-c2 distractors target Celsius misuse; explain criteria are observable.
-- Exit ticket tests the core calculation (kelvin conversion, SI units).
-- Exercises not judged (separate review).
+- Learning path: Boyle recap, weighing, mole and molar mass, particle experiments, then R and pV = nRT; the opening balloon question is answered.
+- Prediction on particle number comes before evidence, and Experiment 1 can refute each wrong option (pressure from counted hits).
+- Experiment 2 locks T and V, varies N, and the answer (N = 50) is not disclosed beforehand.
+- Option feedback repairs the misconceptions; distractors are plausible; explain criteria are observable.
+- Worked example is staged in seven steps with a reasonableness check; no exercise judged.
+- Figures sit beside their paragraphs and are legible at 390 px and 1280 px.
+- Sim controls, locked states and readouts are usable at 390 px in the captures.
+- Exit ticket and the three core checks cover the slot's goals; workload is full but fits one lesson because several items are optional.

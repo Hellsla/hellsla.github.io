@@ -1,27 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 014c0a014622b09b
+CONTENT-HASH: 11fe80ac7180697c
 
 ## Blocking
 
 ## Polish
-- inquiry.json siirto solution, Reasonableness — "this difference carries the balloon, the basket and the passengers" is a buoyancy argument, and buoyancy is FY4 (fy4-17) by the scope note. Cut it or mark it as a preview.
-- inquiry.json punnitus — the text says "±0.02 g", but N₂ 5.78 g is 0.022 g from the exact 5.802 g. 5.79 g would fit the stated scatter (its m/M rounds the same).
-- inquiry.json kokeile `model` — "volume change does not change the speeds, so the temperature stays the same" is a stated assumption (C). A short "(as if the gas kept its temperature through heat exchange)" would avoid suggesting that compression never warms a gas.
+- inquiry.json:426 (siirto, Reasonableness) — "this difference carries the balloon, the basket and the passengers" is a buoyancy argument, and buoyancy is FY4 (fy4-17) by the scope note — cut it or mark it as a preview.
+- inquiry.json (punnitus, `text`) — the stated scatter is about ±0.02 g, but N₂ 5.78 g is 0.022 g below the exact 5.802 g — 5.79 g would fit.
+- inquiry.json (kokeile, `model`) — "A change in volume does not change the speeds of the particles, so the temperature stays the same" is a fair simplification (C) — mention heat exchange, so compression does not seem never to warm a gas.
 
 ## Checked
-- I recomputed every number in one script with my own formulas, and all agree:
-  - weighing: R from the mean 8.32; m/M for the four gases 0.2064–0.2076 mol
-  - worked example: 0.2073 mol, 0.83 g, 24 l/mol, air balloon 6.0 g
-  - inquiry tasks: recap 150 kPa; laske-r 8.302 and its mistakes 121.7, 8302 and 0.008302; virhe 0.083 mol; siirto 2645 kg and its mistakes 9870 and 2.64
-  - checks and exit ticket: check-c2 1.068; check-2 3.0, 2.25 and 1.69; exit ticket 0.601 mol
-- The taulukko pV/(NT) column agrees with the model predictions 1, 2, 4, 1 and 5.14.
-- Sim: the impulse per unit perimeter with ⟨vx²⟩ = ⟨vy²⟩ = kT/m gives exactly NkT/A. In a Python port (5 seeds) the measured/predicted ratio has a mean of 1.000 in every table state. At N = 20, 2 s windows scatter about ±10 %, as the calc box says. The hit rate (92/s computed) matches the 90/s in the screenshot.
-- exp-1 and exp-2 lock T and V and vary N. The measured keys are in simState. The exp-2 answer 50 and its mistakes (71, 4.00, 0.50) are right.
-- Exactly one correct option in every choice item. The distractors' feedback names the mechanism (hit rate × momentum per hit, the kelvin zero).
-- Figures:
-  - helium-ilma: 12 particles in each balloon; arrow ratio about 2.8 (√(29/4) = 2.69)
-  - mole-masses: 8 particles in each container; bar widths in the ratio 4:29:44
-  - paine-ja-tekijat: N, 2N, about √2-longer arrows at 2T, half height at V/2
-- The model's conditions are stated: point particles, failure at high p and low T, kelvins, absolute pressure, combined law only for a fixed amount of gas. Within FY3 central contents.
-- The formula section's name is correct. The significant-figure reasoning in the solutions names the datum that really limits the result.
-- The content hash is the same at the start and the end.
+- Recomputed: m/M 0.2064–0.2076 mol; R 8.32 (mean) and 8.302 (helium); example 0.2073 mol, 0.83 g, air 6.0 g, 24 l/mol.
+- Inquiry numbers: recap 150 kPa; error task 1.2 and 0.083 mol; siirto 2645 kg; check-c2 1.068; check-2 3.0; exit ticket 0.601 mol. `mistakes` values match their feedback.
+- sim.js run in Node with a stubbed p5: 20 s runs give 1.046, 1.997, 3.913, 0.983 and 5.111, as in the taulukko table.
+- Sim model: impulse per time and wall length gives p = NkT/A. Means over 300 windows of 2 s at N = 20, 100 and 200 are 0.2000, 1.0000 and 2.0000. At N = 20 the standard deviation is 5 %, so "about ±10 %" is about two standard deviations.
+- New settling code: under 0.5 s of averaging `pMeasured` is null in simState and absent from the adapter, so no such row can be recorded. A changed N, T or V empties the average.
+- exp-1 and exp-2 lock T and V and vary N. The run gave 0.48, 1.02 and 2.03 for N = 50, 100 and 200 at 300 K, and 2.02 and 0.98 for N = 100 and 50 at 600 K, so the answer 50 can be found by measuring.
+- Every choice item has exactly one correct option, and the feedback names the mechanism (hit rate and push per hit).
+- Figures: 12 particles in each balloon; 6, 12, 6 and 6 in the cylinders; longer arrows at 2T; half height at V/2; mass bars about 4 : 29 : 44.
+- The model's conditions are stated (point particles, ordinary pressure and temperature, kelvins, absolute pressure, fixed amount for the combined law), within FY3 scope.

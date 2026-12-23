@@ -1,22 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: fd97737f09616895
+CONTENT-HASH: 6dfc8d8b7392a345
 
 ## Blocking
 
 ## Polish
-- inquiry.json (tutki, "tilavuus ei muuta nopeuksia") — no experiment varies V alone; the 1/V dependence is met only in the `taulukko` row data, `check-1` and the theory figure. Consider a short optional Koe 3 (V only), or say plainly that the V dependence is checked later in `check-2`.
-- inquiry.json `siirto` solution, last sentence ("ero kantaa pallon, korin ja matkustajat") — buoyancy is FY4 (fy4-17) per FY3 scope. Drop the sentence or keep it to "sisäilma on kevyempää kuin ulkoilma".
-- lesson.md Ydinajatus ("kelvinlämpötila on suoraan verrannollinen hiukkasten keskimääräiseen liike-energiaan") — E_k is an FY4 concept. Soften to "hiukkaset liikkuvat nopeammin, kun lämpötila on korkeampi".
-- Workload: Tutki has nine tasks (punnitus, vertailu, pred-1, sim, two experiments, taulukko, laske-r, johtopäätös) plus example and checks. It is full for one lesson; consider marking `taulukko` or `pred-1` optional.
-- inquiry.json `exp-2` tolerance 0.1 for the answer 50 — a student reading N = 55 passes; fine for noisy data, but say in the intro that "noin" is accepted.
+- content/fi/FY3/fy3-10/inquiry.json:169 — Koe 1, which tests and reveals the Ennusta prediction, is folded into the closed "Lisää tutkittavaa" box, so it reads as extra. — Add `"core": true` to exp-1.
+- content/fi/FY3/fy3-10/inquiry.json:169 — p/p_ref and "vertailutila" are explained before Koe 1 only in the closed "Laskennan selitys". — Add to the exp-1 intro: "$p/p_\text{ref}$ on paine verrattuna vertailutilaan ($N = 100$, $T = 300\,\text{K}$, $V = 100\,\%$), jossa sen arvo on 1."
+- content/fi/FY3/fy3-10/inquiry.json:117 — the "Vertaa kaasuja" feedback already states that every gas has equally many moles, so "Päättele: kaksi palloa" becomes recall. — End it at "Osamäärä $m/M$ on ainemäärä mooleina." and leave the conclusion to the student.
+- content/fi/FY3/fy3-10/inquiry.json:58 — the pred-n feedbacks call simulation values "Mittauksissa/Mittaukset". — "Simulaatiossa paine kasvoi ..." and "Simulaation malliarvot tukevat tätä".
+- content/fi/FY3/fy3-10/inquiry.json:268 — eight non-optional Tutki tasks make the hour tight. — Mark "taulukko" optional.
 
 ## Checked
-- Path: hook (kaksi palloa) -> Boyle retrieval (optional) -> pred-n -> weighing data -> sim -> experiments -> theory; the opening question is answered only in Ydinajatus, after the student commits.
-- Weighing table consistent (m/M = 0,2064–0,2076 mol, scatter ±0,02 g stated, labelled as invented values); pred-1 and the comparison separate the "same n, different m" misconception.
-- pred-n is refuted or supported by exp-1 (T, V locked, N varied, min 2); exp-2 builds the T dependence, and `taulukko` and `laske-r` lead to R from the data. Not a computed-formula-only simulation: the pressure emerges from counted hits.
-- Distractor feedback names the misconception (kelvin vs celsius, N vs mass, particle collisions, rise in degrees vs percent) and does not just restate the answer.
-- Worked example: seven stages, one step each, with a sanity check and significant figures; it differs from the exercises (helium balloon, then the hot-air balloon transfer).
-- Check set (concept, kelvin, calculation, explain with a model answer and four observable criteria) and the exit ticket test n = pV/RT with the unit and kelvin conversion.
-- Phone: 390 px sim capture legible, controls and readout clear, nothing clipped; 1280 px lab layout puts the sim beside the experiment as expected.
-- Finnish: no errors found; glossary terms used correctly (mooli, moolimassa, ainemäärä, moolinen kaasuvakio).
+- Path from fy3-9 to comparing gas amounts, $n = m/M$, $R$ and $pV = nRT$ is followable; the opening Miksi question is answered.
+- pred-n precedes the evidence; counted wall hits can refute it; T and V are locked; Koe 2 is a real challenge.
+- Weighing data gives the student something to compute and compare before the theory states the result.
+- Worked example is staged, one step each, with principle and sanity check.
+- Theory figures sit by their paragraphs, legible at 390 px; colour is paired with labels.
+- Simulation controls, readout and locked sliders are clear in the 390 and 1280 px captures.
+- Concept checks use misconception distractors with repairing feedback; explain criteria are observable.
+- Exit ticket is solvable from the lesson.
+- Not run: own Playwright probe of the changed simulation (module unavailable); relied on captures and passing sim/inquiry tests.
 - Exercises not judged (reviewed apart).

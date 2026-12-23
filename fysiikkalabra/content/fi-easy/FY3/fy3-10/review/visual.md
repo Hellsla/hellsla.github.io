@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fc286bcd89553e5d
+CONTENT-HASH: e551d4b230f0c407
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas at 390 px — the new glow and bolt heads are fine detail that shrinks with the canvas; nothing essential is lost (bar, gauge, readout stay legible). No change needed.
+- [Minor] Kirjaa while the measurement settles (templates/inquiry.js, lang/fi-easy.json `exp_no_value`; judged from source, no capture of the message) — the refusal says "Simulaatio ei anna mitattavaa arvoa.", which does not tell the student to wait. The readout ("mittaus tasaantuu…") and the experiment instruction do say it, so nothing is blocked. In a later shared change, something like "Mittaus vielä tasaantuu. Odota hetki ja paina Kirjaa uudelleen." would be clearer.
 
 ## Checked
-- Delta: only sim.js drawing code changed (backdrop, cylinder shading, bolts, gauge bevel, sphere sprites, flash halo, bar card and shadow). Judged from captures.
-- Opened fy3-10-sim-1280 (initial state), fy3-10-sim-t100-1280 (running, wall flashes) and fy3-10-sim-t50-390 (phone).
-- Particles keep the speed colour scale (blue slow to orange fast), match the legend and stay distinct against the dark gas region. Wall flashes stay visible. The bar and its dashed reference line, the axis ticks, the labels "mitattu" and "V = 100 %" and the gauge are unclipped and readable. The readout and controls below are unchanged.
-- Text, formulas and figures were not touched by the diff.
+- Delta: sim.js withholds pMeasured from simState and from table rows while settling; the test assertions changed.
+- Opened fy3-10-sim-390 and sim-1280 (settling: readout "mittaus tasaantuu…", bar without a number), sim-t25-390, sim-t50-1280 and sim-t100-1280 (values shown).
+- Opened fy3-10-exp-exp-1-390-1 and -2 (instruction, locked controls, record button, empty table), lab-1280 and contact-1.
+- Canvas labels, gauge, bar, readout and controls are unclipped and readable at both widths; no layout change. No lesson text or figures changed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4
