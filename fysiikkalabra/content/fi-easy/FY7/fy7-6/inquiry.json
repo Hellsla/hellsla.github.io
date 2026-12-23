@@ -266,7 +266,7 @@
         },
         {
           "text": "Päättely on oikein, mutta rengas heilahtaa poispäin magneetista vain silloin, kun magneetti liikkuu S-napa edellä eikä N-napa edellä.",
-          "feedback": "Renkaan liikkeen suunta ei riipu siitä, kumpi napa on renkaan puolella. Se riippuu siitä, lähestyykö vai loittooko magneetti. Rengas hylkii lähestyvää magneettia ja vetää loittonevaa. Tässä magneetti loittonee, joten rengas heilahtaa sen perään."
+          "feedback": "Renkaan liikkeen suunta ei riipu siitä, kumpi napa on renkaan puolella. Se riippuu siitä, lähestyykö vai loittoneeko magneetti. Rengas hylkii lähestyvää magneettia ja vetää loittonevaa. Tässä magneetti loittonee, joten rengas heilahtaa sen perään."
         }
       ],
       "optional": true

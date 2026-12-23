@@ -981,7 +981,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Arvioi satunnaisen epävarmuuden. Lämpötilan $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) ja aallonpituuden $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) summa on noin $3$–$3{,}5\\,\\%$."
+       "detail": "Arvioi satunnaisen epävarmuuden. Lämpötilan $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) ja aallonpituuden $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) summa on noin $3$–$3{,}5\\,\\%$. Myös neliöllisesti yhdistetty arvo hyväksytään. Se on noin $2{,}3$–$2{,}6\\,\\%$."
       },
       {
        "key": "error_sources",
