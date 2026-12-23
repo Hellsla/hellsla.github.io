@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a8fd172f1711a888
+CONTENT-HASH: df3c5326e240cc62
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- fy3-4-L2-09: the question sentence comes first and the definition of order of magnitude last; put the definition before and end with the question as its own sentence.
-- fy3-4-L2-09 is a single step p = F/A like L1-01 and the L2 level is mostly data and graphs; acceptable as the estimation task, but it sits at the easy end of Level 2.
-- fy3-4-L1-09 solutions.md: still defines the order of magnitude as "the nearest power of ten", unlike the factor-3 rule in L2-09 (same result here, 9.81e6); align the wording.
+- solutions.md fy3-4-L1-09: the closing sentence still argues by distance (9.81·10^6 is closer to 10^7 than to 10^6), not by the factor-3 rule now stated in Principle; write that 9.81 is greater than 3, so the order of magnitude is 10^7 Pa (same result).
 
 ## Checked
-- Only the changed sentence in the task text of fy3-4-L2-09 was reviewed: the factor-3 rule is clear, the student can apply it, it does not give the answer away, and it agrees with the stated answer and its solution.
-- fy3-4-L1-09: listed, but its task text does not differ from origin/main.
+Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
+- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
+- L1-09 (9.81·10^6 Pa gives 10^7 Pa) agrees with the rule.
+- Hash the same at start and end.

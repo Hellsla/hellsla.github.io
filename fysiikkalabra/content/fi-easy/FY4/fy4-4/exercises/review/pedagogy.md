@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e8877622bacfef5d
+CONTENT-HASH: aca89470ffe02a4c
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md fy4-4-L2-10, Järkevyys — "kiihtyy verkkaisesti" is unusual; use "kiihtyy hitaasti".
-- Text: "Arvioi ensin päässä" asks for an estimate but the unit conversion makes it a two-step task; fine at level 2, but the solution could name 80 km/h ≈ 22 m/s as the first mental step.
+None.
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L2-10: 1,5·10^5 N gives 10^5 N; distractors consistent. Followable; no disclosure.
+Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
+- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
+- L2-10: 1.5·10^5 N has factor 1.5 < 3, so 10^5 N.
+- Hash the same at start and end.

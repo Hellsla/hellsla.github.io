@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3fe688a05b6aacad
+CONTENT-HASH: 2cad8cb1b3343abd
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy1-1-L1-11 Mallivastaus — repeats the last sentence of Periaate — drop it or give the mental estimate there.
-- [Minor] exercises.json fy1-1-L1-11 option $10^{8}$ — for science: check wording of the atom-size comparison in the feedback.
-- [Minor] solutions.md (line 164, Periaate) — still says "suuruusluokka on lähin kymmenpotenssi", unlike the new task wording — align the phrase.
+- [Minor] solutions.md fy1-1-L2-06, answer block — the Milky Way is still justified by "closer to 10 than to 1", while Principle now uses the threshold 3 — justify with "the factor is greater than 3" (for science: the glossary's definition still says "nearest power of ten").
 
 ## Checked
-- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy1-1-L1-11, fy1-1-L1-08 (teacher-approved wording B 588).
-- Looked at: fi-easy-fy1-1-L1-11-390.png, fi-easy-fy1-1-L1-08-390.png (fi-easy-fy1-1-L1-08 captures show only the question, so I also captured the whole L1-08 item from preview/fi-easy/fy1-1.html at 390 px), fi-easy-fy1-1-L1-08-1280.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
+- Delta: the changed sentence(s) in the worked solution fy1-1-L2-06. Easy-Finnish sentences are short and clear.
+- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
+- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

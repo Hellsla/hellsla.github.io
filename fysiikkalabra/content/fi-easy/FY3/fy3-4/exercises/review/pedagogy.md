@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bd63b127ff1f9571
+CONTENT-HASH: 39ed6e1f5e0af79b
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json fy3-4-L2-09 — one multiplication with a cm²→m² conversion and the formula given in the text is closer to level 1 than 2; acceptable as the set's estimation task, but could move to level 1 or drop the formula from the text.
-- exercises.json fy3-4-L1-09 — the question and correct feedback say "lähinnä" next to the new rounding rule; "Mikä on hydrostaattisen paineen suuruusluokka tässä syvyydessä?" would be plainer for S2 readers.
+- solutions.md fy3-4-L1-09: the closing sentence still argues by distance (9.81·10^6 is closer to 10^7 than to 10^6), not by the factor-3 rule now stated in Principle; write that 9.81 is greater than 3, so the order of magnitude is 10^7 Pa (same result).
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L1-09: 9,8·10^6 Pa gives 10^7 Pa. L2-09: 1,0·10^3 N gives 10^3 N; the examples 10, 100, 1000 help an S2 reader and do not single out the answer. Followable.
+Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
+- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
+- L1-09 (9.81·10^6 Pa gives 10^7 Pa) agrees with the rule.
+- Hash the same at start and end.

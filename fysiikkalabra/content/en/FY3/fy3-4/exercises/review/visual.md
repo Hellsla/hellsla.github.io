@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a8fd172f1711a888
+CONTENT-HASH: df3c5326e240cc62
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md fy3-4-L1-09, model answer — still argues "9.81·10^6 is closer to 10^7 than to 10^6", not with the rule just stated in Principle — write "the factor 9.81 is greater than 3".
 
 ## Checked
-- Delta: only the changed sentence in the task text of fy3-4-L2-09: "The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than 3, choose the next larger power of ten."
-- Opened en-fy3-4-L2-09-390.png and -1280.png: wrapping, maths typography and language are fine; no clipping.
+- Delta: the changed sentence(s) in the worked solution fy3-4-L1-09. English changed sentences read naturally.
+- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
+- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
