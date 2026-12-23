@@ -442,3 +442,13 @@ B 970 (hyväksytty, EI tehty: peruttu junasta 7, koordinaattori 2026-12-23; Sove
 ## Raportit ilman Polish-huomioita
 
 en/FY7/fy7-2/review/visual.md, fi-easy/FY7/fy7-2/review/visual.md, fi/FY7/fy7-2/review/visual.md, fi/tutkimukset/fy10-heiluri/review/pedagogy.md, fi/tutkimukset/fy10-heiluri/review/science.md, fi/tutkimukset/fy10-hissi/review/pedagogy.md, fi/tutkimukset/fy10-hissi/review/science.md, fi/tutkimukset/fy10-hitausmomentti/review/science.md, fi/tutkimukset/fy10-hyppy/review/pedagogy.md, fi/tutkimukset/fy10-hyppy/review/science.md, fi/tutkimukset/fy10-jaahtyminen/review/science.md, fi/tutkimukset/fy10-jousivakio/review/pedagogy.md, fi/tutkimukset/fy10-jousivakio/review/science.md, fi/tutkimukset/fy10-kaasu/review/pedagogy.md, fi/tutkimukset/fy10-kaasu/review/science.md, fi/tutkimukset/fy10-kondensaattori/review/pedagogy.md, fi/tutkimukset/fy10-kondensaattori/review/science.md, fi/tutkimukset/fy10-mikroaaltouuni/review/pedagogy.md, fi/tutkimukset/fy10-mikroaaltouuni/review/science.md, fi/tutkimukset/fy10-muuntaja/review/pedagogy.md, fi/tutkimukset/fy10-muuntaja/review/science.md, fi/tutkimukset/fy10-planck/review/pedagogy.md, fi/tutkimukset/fy10-planck/review/science.md, fi/tutkimukset/fy10-taitekerroin/review/science.md, fi/tutkimukset/fy10-uppokuumennin/review/science.md, fi/tutkimukset/fy10-vesivoima/review/science.md, fi/tvt/tvt-kuvaaja/review/pedagogy.md, fi/tvt/tvt-taulukkolaskenta/review/pedagogy.md, fi/tvt/tvt-taulukkolaskenta/review/science.md
+
+## TÄRKEÄ, vanha fysiikkavirhe (tiedekatselmoija, delta 2026-12-23; katselmoijan mukaan täydessä katselmoinnissa luokka A): fy7-2-harjoitukset, "magneettinen voima ei kiihdytä"
+
+Magneettinen voima antaa normaalikiihtyvyyden; vain vauhti pysyy vakiona. Korjattava fi, en ja fi-easy yhtä aikaa (suomessa exercises.json:247, solutions.md:54 ja :152). Englannin ehdotukset:
+
+- exercises.json:247 (L2-07): NYT "so it does no work and does not accelerate the particle" -> UUSI "so it does no work and does not change the speed of the particle; it only turns the direction of the velocity"
+- solutions.md:158: NYT "Nor does the magnetic force accelerate the particle, because it is perpendicular to the velocity" -> UUSI "Nor does the magnetic force increase the speed of the particle, because it is perpendicular to the velocity"
+- solutions.md:56: NYT "The field neither accelerates nor brakes the proton" -> UUSI "The field neither speeds up nor slows down the proton"
+
+Lisäksi L2-05: suomen solutions.md:134 perustelee "joten"-sanalla, että 210 eV:n energian vuoksi suihku kulkee törmäyksittä; englannista perustelu on jo poistettu.
