@@ -1435,7 +1435,7 @@
      "answer": {
       "value": 43.8,
       "unit": "t",
-      "tolerance": 0.03
+      "tolerance": 0.02
      },
      "criteria": [
       {

@@ -407,7 +407,7 @@
       "kysymys": "Astiassa on $0{,}50\\,\\text{mol}$ ideaalikaasua. Lämpötila on $300\\,\\text{K}$ ja astian tilavuus $10{,}0\\,\\text{l}$. Laske kaasun paine kilopascaleina.",
       "answer": 124.65,
       "unit": "kPa",
-      "tolerance": 0.02,
+      "tolerance": 0.045,
       "mistakes": [
         {
           "value": 124650,

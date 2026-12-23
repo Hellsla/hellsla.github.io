@@ -1233,9 +1233,9 @@
             "Solve $R$ in symbols and substitute $I_\\text{max} = 30\\,\\text{mA} = 0.030\\,\\text{A}$ and the voltage of the LED from the curve. In which direction is the result rounded so that the current does not exceed the limit?"
           ],
           "answer": {
-            "value": 126.7,
+            "value": 128.3,
             "unit": "Ω",
-            "tolerance": 0.04
+            "tolerance": 0.02
           },
           "criteria": [
             {

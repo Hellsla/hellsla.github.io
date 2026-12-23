@@ -100,9 +100,9 @@
             "Calculate the static friction needed along the ramp, $mg\\sin 14^\\circ$, and compare it with the upper limit $\\mu_0\\,mg\\cos 14^\\circ$. At the limiting angle they are equal and the mass cancels."
           ],
           "answer": {
-            "value": 19.29,
+            "value": 19.65,
             "unit": "°",
-            "tolerance": 0.03
+            "tolerance": 0.02
           },
           "criteria": [
             {
@@ -128,7 +128,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Limiting angle $\\alpha_0 = \\arctan 0.35 \\approx 19^\\circ$"
+              "detail": "Limiting angle $\\alpha_0 = \\arctan 0.35 \\approx 19.3^\\circ$, so the angle must be at least about $20^\\circ$ (rounded up)."
             },
             {
               "key": "assumptions",
@@ -992,7 +992,7 @@
           "answer": {
             "value": 48.35,
             "unit": "m/s",
-            "tolerance": 0.03
+            "tolerance": 0.02
           },
           "criteria": [
             {

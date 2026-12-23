@@ -257,16 +257,16 @@
      "id": "c",
      "kind": "calc",
      "points": 5,
-     "text": "Lepakko lentää nopeudella $6{,}0\\,\\text{m/s}$ suoraan kohti aitan seinää. Minkä taajuisena se kuulee seinästä heijastuneen kaiun?",
+     "text": "Lepakko lentää nopeudella $6{,}0\\,\\text{m/s}$ suoraan kohti aitan seinää. Kuinka paljon suurempi seinästä heijastuneen kaiun taajuus on lepakon kuulemana kuin lepakon lähettämän pulssin taajuus?",
      "hints": [
        "Mikä on lähde ja mikä kuulija, kun ääni osuu seinään? Entä kun kaiku palaa lepakolle? Kumpi liikkuu kummassakin vaiheessa?",
        "Kirjoita kumpikin vaihe Dopplerin ilmiön kaavalla, kun etäisyys lähteen ja kuulijan välillä pienenee. Seinä vastaanottaa taajuuden $f_\\text{s}$ ja toimii seuraavassa vaiheessa lähteenä:\n$$\n\\begin{aligned}\nf_\\text{s} &= f_0 \\cdot \\dfrac{v}{v - v_\\text{L}} \\\\\nf &= f_\\text{s} \\cdot \\dfrac{v + v_\\text{H}}{v}\n\\end{aligned}\n$$",
-       "Laske ensin seinän vastaanottama taajuus $f_\\text{s}$ ja käytä sitä seuraavan vaiheen lähtötaajuutena. Lepakon nopeus on molemmissa vaiheissa $6{,}0\\,\\text{m/s}$ ja äänen nopeus $340\\,\\text{m/s}$."
+       "Laske ensin seinän vastaanottama taajuus $f_\\text{s}$ ja käytä sitä seuraavan vaiheen lähtötaajuutena. Lepakon nopeus on molemmissa vaiheissa $6{,}0\\,\\text{m/s}$ ja äänen nopeus $340\\,\\text{m/s}$. Vähennä lopuksi pulssin taajuus $f_0$."
      ],
      "answer": {
-      "value": 31.08,
+      "value": 1.08,
       "unit": "kHz",
-      "tolerance": 0.01
+      "tolerance": 0.03
      },
      "criteria": [
       {
@@ -287,7 +287,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$f \\approx 31{,}1\\,\\text{kHz}$ eli noin $1{,}1\\,\\text{kHz}$ pulssia korkeampi"
+       "detail": "$\\Delta f = f - f_0 \\approx 1{,}1\\,\\text{kHz}$, eli kaiun taajuus on noin $31{,}1\\,\\text{kHz}$"
       }
      ]
     },

@@ -79,7 +79,7 @@ rel = [100 * ((mA5 + mB5) * vp - mA5 * va) / (mA5 * va) for va, vp in zip(VA, VP
 pb, pa = mA5 * VA[1], (mA5 + mB5) * VP[1]
 Ekb, Eka = 0.5 * mA5 * VA[1] ** 2, 0.5 * (mA5 + mB5) * VP[1] ** 2
 v_theory = mA5 * VA[1] / (mA5 + mB5)
-out.update({f"{S}-s5-a": round(100 * (pa - pb) / pb, 2), f"{S}-s5-pb": round(pb, 4), f"{S}-s5-pa": round(pa, 4),
+out.update({f"{S}-s5-a": round(100 * (pb - pa) / pb, 2), f"{S}-s5-pb": round(pb, 4), f"{S}-s5-pa": round(pa, 4),
             f"{S}-s5-rel": [round(r, 1) for r in rel], f"{S}-s5-Ek-lost": round(100 * (1 - Eka / Ekb), 1),
             f"{S}-s5-vtheory": round(v_theory, 4), f"{S}-s5-afric": round((v_theory ** 2 - VP[1] ** 2) / (2 * 0.60), 4)})
 

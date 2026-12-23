@@ -424,10 +424,10 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "A phone on a roundabout",
-      "prompt": "A phone lies on a non-slip mat on the dashboard of a car. The coefficient of static friction between the phone and the mat is $0.40$. The car drives round a level roundabout at a constant speed, and the phone moves in a circle of radius $15\\,\\text{m}$. What is the greatest speed at which the car can drive without the phone starting to slide? Answer in kilometres per hour.",
-      "answer": 27.62,
+      "prompt": "A phone lies on a non-slip mat on the dashboard of a car. The coefficient of static friction between the phone and the mat is $0.40$. The car drives round a level roundabout at a constant speed, and the phone moves in a circle of radius $18\\,\\text{m}$. What is the greatest speed at which the car can drive without the phone starting to slide? Answer in kilometres per hour.",
+      "answer": 30.26,
       "unit": "km/h",
-      "tolerance": 0.03,
+      "tolerance": 0.02,
       "hints": [
         "Which force keeps the phone moving in a circle with the car? In which direction does it point?",
         "Static friction is the only horizontal force on the phone: $F_{\\mu 0} = m\\tfrac{v^2}{r}$, and it can be at most $\\mu_0 N = \\mu_0 mg$.",
@@ -435,19 +435,19 @@
       ],
       "mistakes": [
         {
-          "value": 7.67,
+          "value": 8.4,
           "feedback": "This is the speed in metres per second. Convert: $1\\,\\text{m/s} = 3.6\\,\\text{km/h}$."
         },
         {
-          "value": 58.86,
+          "value": 70.63,
           "feedback": "You calculated the square of the speed, $\\mu_0 g r$, in the unit $\\text{m}^2/\\text{s}^2$. Take the square root and convert to kilometres per hour."
         },
         {
-          "value": 39.06,
-          "feedback": "You used the diameter of the circle. In the equation of motion $m\\tfrac{v^2}{r}$ is the radius of the path, $15\\,\\text{m}$."
+          "value": 42.79,
+          "feedback": "You used the diameter of the circle. In the equation of motion $m\\tfrac{v^2}{r}$ is the radius of the path, $18\\,\\text{m}$."
         }
       ],
-      "solution": "**Given:** coefficient of static friction $\\mu_0 = 0.40$, radius of the path $r = 15\\,\\text{m}$, level path and constant speed, $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest speed $v$ at which the phone does not slide, in kilometres per hour\n\n**Principle:** The phone moves with the car in uniform circular motion, so the sum of the forces on it points to the centre of the path. Vertically the weight and the normal force cancel each other, $N = mg$. Horizontally the only force is the static friction of the mat, so it is the centripetal force. Static friction can be at most $\\mu_0 N$, and at the greatest speed it is exactly this large (chapter *Centripetal acceleration and the equation of motion in a circle*).\n\n**Formula:** Newton's second law $\\Sigma F = ma$ with $a = a_\\text{n} = \\dfrac{v^2}{r}$ in uniform circular motion: $\\mu_0 mg = m\\dfrac{v^2}{r}$, so the mass cancels and $v = \\sqrt{\\mu_0 g r}$\n\n**Conversions:** The speed comes out in $\\text{m/s}$ and is converted by substituting $1\\,\\text{m} = 0.001\\,\\text{km}$ and $1\\,\\text{s} = \\tfrac{1}{3600}\\,\\text{h}$, that is, $1\\,\\text{m/s} = 3.6\\,\\text{km/h}$.\n\n**Substitution:** $v = \\sqrt{0.40 \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 15\\,\\text{m}} = \\sqrt{58.86\\,\\tfrac{\\text{m}^2}{\\text{s}^2}} = 7.672\\,\\text{m/s} = 7.672 \\cdot 3.6\\,\\text{km/h} = 27.6\\,\\text{km/h}$\n\n**Answer:** $v \\approx 27\\,\\text{km/h}$, two significant figures like the coefficient of friction $0.40$ and the radius $15\\,\\text{m}$. The greatest allowed speed is rounded down so that the limit is not exceeded.\n\n**Reasonableness:** Roundabouts are usually driven at $20\\text{–}30\\,\\text{km/h}$, so the result is within ordinary driving speeds: in brisk driving a phone can slide on the dashboard well before the car loses its grip. At $28\\,\\text{km/h}$ the coefficient needed would be $\\tfrac{v^2}{gr} \\approx 0.41 > 0.40$, so the phone would slide. At the limit the centripetal acceleration is $\\mu_0 g \\approx 3.9\\,\\text{m/s}^2$. The mass cancelled, so a heavy and a light phone start to slide at the same speed."
+      "solution": "**Given:** coefficient of static friction $\\mu_0 = 0.40$, radius of the path $r = 18\\,\\text{m}$, level path and constant speed, $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest speed $v$ at which the phone does not slide, in kilometres per hour\n\n**Principle:** The phone moves with the car in uniform circular motion, so the sum of the forces on it points to the centre of the path. Vertically the weight and the normal force cancel each other, $N = mg$. Horizontally the only force is the static friction of the mat, so it is the centripetal force. Static friction can be at most $\\mu_0 N$, and at the greatest speed it is exactly this large (chapter *Centripetal acceleration and the equation of motion in a circle*).\n\n**Formula:** Newton's second law $\\Sigma F = ma$ with $a = a_\\text{n} = \\dfrac{v^2}{r}$ in uniform circular motion: $\\mu_0 mg = m\\dfrac{v^2}{r}$, so the mass cancels and $v = \\sqrt{\\mu_0 g r}$\n\n**Conversions:** The speed comes out in $\\text{m/s}$ and is converted by substituting $1\\,\\text{m} = 0.001\\,\\text{km}$ and $1\\,\\text{s} = \\tfrac{1}{3600}\\,\\text{h}$, that is, $1\\,\\text{m/s} = 3.6\\,\\text{km/h}$.\n\n**Substitution:** $v = \\sqrt{0.40 \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 18\\,\\text{m}} = \\sqrt{70.63\\,\\tfrac{\\text{m}^2}{\\text{s}^2}} = 8.404\\,\\text{m/s} = 8.404 \\cdot 3.6\\,\\text{km/h} = 30.3\\,\\text{km/h}$\n\n**Answer:** $v \\approx 30\\,\\text{km/h}$, two significant figures like the coefficient of friction $0.40$ and the radius $18\\,\\text{m}$. The greatest allowed speed is rounded down so that the limit is not exceeded.\n\n**Reasonableness:** Roundabouts are usually driven at $20\\text{–}30\\,\\text{km/h}$, so the result is at the upper end of ordinary driving speeds: in brisk driving a phone can slide on the dashboard well before the car loses its grip. At $31\\,\\text{km/h}$ the coefficient needed would be $\\tfrac{v^2}{gr} \\approx 0.42 > 0.40$, so the phone would slide. At the limit the centripetal acceleration is $\\mu_0 g \\approx 3.9\\,\\text{m/s}^2$. The mass cancelled, so a heavy and a light phone start to slide at the same speed."
     },
     {
       "id": "tiedesatelliitti",

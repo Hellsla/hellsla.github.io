@@ -702,7 +702,7 @@
       "kysymys": "There is $0.25\\,\\text{kg}$ of ice at $0\\,{}^\\circ\\text{C}$. It is melted and the resulting water is heated to $20\\,{}^\\circ\\text{C}$. Calculate the total heat needed in kilojoules. $s = 333\\,\\text{kJ/kg}$, $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$.",
       "answer": 104.16,
       "unit": "kJ",
-      "tolerance": 0.02,
+      "tolerance": 0.045,
       "mistakes": [
         {
           "value": 83.25,

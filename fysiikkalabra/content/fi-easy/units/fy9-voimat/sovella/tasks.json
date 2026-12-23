@@ -100,9 +100,9 @@
             "Laske tarvittava lepokitka luiskan suunnassa, $mg\\sin 14^\\circ$. Vertaa sitä ylärajaan $\\mu_0\\,mg\\cos 14^\\circ$. Rajakulmalla (pienimmällä kulmalla, jolla vene lähtee liukumaan) ne ovat yhtä suuret, ja massa supistuu pois."
           ],
           "answer": {
-            "value": 19.29,
+            "value": 19.65,
             "unit": "°",
-            "tolerance": 0.03
+            "tolerance": 0.02
           },
           "criteria": [
             {
@@ -128,7 +128,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Rajakulma $\\alpha_0 = \\arctan 0{,}35 \\approx 19^\\circ$"
+              "detail": "Rajakulma $\\alpha_0 = \\arctan 0{,}35 \\approx 19{,}3^\\circ$. Kulman pitää siis olla vähintään noin $20^\\circ$ (pyöristetään ylöspäin)."
             },
             {
               "key": "assumptions",
@@ -992,7 +992,7 @@
           "answer": {
             "value": 48.35,
             "unit": "m/s",
-            "tolerance": 0.03
+            "tolerance": 0.02
           },
           "criteria": [
             {

@@ -85,14 +85,14 @@ $$, koska nopeus on sama.
 
 ### c)
 **Annettu:** pulssin taajuus $f_0 = 30{,}0\,\text{kHz}$, lepakon nopeus $v_\text{L} = 6{,}0\,\text{m/s}$ kohti seinää, äänen nopeus $v = 340\,\text{m/s}$, seinä paikallaan
-**Kysytty:** lepakon kuuleman kaiun taajuus $f$
+**Kysytty:** kuinka paljon lepakon kuuleman kaiun taajuus $f$ on pulssin taajuutta suurempi, $\Delta f = f - f_0$
 **Periaate:** Dopplerin ilmiö tapahtuu kahdesti (luku *Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö*). Lepakko on ensin lähde ja sitten kuulija, ja sen nopeus on lähteenä $v_\text{L}$ ja kuulijana $v_\text{H} = v_\text{L}$.
 
 Ensin lepakko on liikkuva lähde ja seinä paikallaan oleva vastaanottaja: lähestyvän lähteen edessä aallonpituus lyhenee. Seinä heijastaa vastaanottamansa taajuuden paikallaan olevana lähteenä, ja lepakko on nyt kuulija, joka lähestyy sitä ja kohtaa rintamat useammin. Kummassakin vaiheessa lähestyminen nostaa taajuutta.
 **Kaava:** $f_\text{s} = f_0 \cdot \dfrac{v}{v - v_\text{L}}$ ja $f = f_\text{s} \cdot \dfrac{v + v_\text{H}}{v}$, ja koska $v_\text{H} = v_\text{L}$, $f = f_0 \cdot \dfrac{v + v_\text{L}}{v - v_\text{L}}$
 **Muunnokset:** Taajuus pysyy yksikössä $\text{kHz}$, koska nopeuksien suhde on yksikötön.
-**Sijoitus:** $f_\text{s} = 30{,}0\,\text{kHz} \cdot \dfrac{340\,\text{m/s}}{334\,\text{m/s}} = 30{,}54\,\text{kHz}$ ja $f = 30{,}54\,\text{kHz} \cdot \dfrac{346\,\text{m/s}}{340\,\text{m/s}} = 31{,}08\,\text{kHz}$
-**Vastaus:** $f \approx 31{,}1\,\text{kHz}$ eli noin $1{,}1\,\text{kHz}$ lähetettyä pulssia korkeampi, kolme merkitsevää numeroa kuten taajuus $30{,}0\,\text{kHz}$.
+**Sijoitus:** $f_\text{s} = 30{,}0\,\text{kHz} \cdot \dfrac{340\,\text{m/s}}{334\,\text{m/s}} = 30{,}54\,\text{kHz}$ ja $f = 30{,}54\,\text{kHz} \cdot \dfrac{346\,\text{m/s}}{340\,\text{m/s}} = 31{,}08\,\text{kHz}$, joten $\Delta f = 31{,}08\,\text{kHz} - 30{,}0\,\text{kHz} = 1{,}08\,\text{kHz}$
+**Vastaus:** Kaiun taajuus on noin $1{,}1\,\text{kHz}$ suurempi kuin lähetetyn pulssin, kaksi merkitsevää numeroa kuten nopeudessa $6{,}0\,\text{m/s}$. Lepakko kuulee kaiun taajuudella $f \approx 31{,}1\,\text{kHz}$.
 **Järkevyys:** Pienillä nopeuksilla kumpikin vaihe nostaa taajuutta noin osuudella $\tfrac{v_\text{L}}{v} = \tfrac{6{,}0}{340} \approx 1{,}8\,\%$, yhteensä noin $3{,}5\,\%$, ja $$
 30{,}0\,\text{kHz} \cdot 1{,}035 \approx 31{,}1\,\text{kHz}
 $$. Kuultu taajuus on suurempi kuin $f_0$, kuten lähestyttäessä kuuluu.

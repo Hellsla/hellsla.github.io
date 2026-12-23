@@ -347,11 +347,11 @@ Kolmanneksella suurempi virtaama kasvattaisi tehoa täsmälleen yhtä paljon. V�
 
 ### a)
 **Annettu:** $m_\text{A} = 0{,}520\,\text{kg}$, $m_\text{B} = 0{,}480\,\text{kg}$; kokeessa 2 $v_\text{A} = 0{,}622\,\text{m/s}$ ja yhteinen nopeus $v' = 0{,}303\,\text{m/s}$
-**Kysytty:** kokonaisliikemäärän suhteellinen muutos prosentteina
+**Kysytty:** kuinka monta prosenttia kokonaisliikemäärä pieneni
 **Periaate:** Ennen törmäystä vain kärry A liikkuu, joten kokonaisliikemäärä on sen liikemäärä. Jälkeen kärryt liikkuvat yhdessä, joten liikemäärä on yhteismassa kertaa yhteinen nopeus (luku *Liikemäärän säilyminen ja yksiulotteiset törmäykset*). Suhteellinen muutos on muutos jaettuna alkuperäisellä arvolla.
 **Kaava:** $p = m_\text{A} v_\text{A}$, $p' = (m_\text{A} + m_\text{B})\,v'$ ja muutos $\dfrac{\Delta p}{p} = \dfrac{p' - p}{p} = \dfrac{(m_\text{A} + m_\text{B})\,v' - m_\text{A} v_\text{A}}{m_\text{A} v_\text{A}}$
 **Muunnokset:** Suureet ovat perusyksiköissä. Suhdeluku muutetaan prosenteiksi kertomalla luvulla $100\,\%$.
-**Sijoitus:** $p = 0{,}520\,\text{kg} \cdot 0{,}622\,\tfrac{\text{m}}{\text{s}} = 0{,}3234\,\text{kg} \cdot \text{m/s}$ ja $p' = 1{,}000\,\text{kg} \cdot 0{,}303\,\tfrac{\text{m}}{\text{s}} = 0{,}3030\,\text{kg} \cdot \text{m/s}$, joten $\dfrac{0{,}3030 - 0{,}3234}{0{,}3234} = -0{,}0632 = -6{,}3\,\%$
+**Sijoitus:** $p = 0{,}520\,\text{kg} \cdot 0{,}622\,\tfrac{\text{m}}{\text{s}} = 0{,}3234\,\text{kg} \cdot \text{m/s}$ ja $p' = 1{,}000\,\text{kg} \cdot 0{,}303\,\tfrac{\text{m}}{\text{s}} = 0{,}3030\,\text{kg} \cdot \text{m/s}$, joten $\dfrac{0{,}3030 - 0{,}3234}{0{,}3234} = -0{,}0632 = -6{,}3\,\%$. Muutos on negatiivinen, joten liikemäärä pieneni.
 **Vastaus:** Kokonaisliikemäärä pieneni noin $6{,}3\,\%$, kaksi merkitsevää numeroa, koska erotus kahdesta lähes yhtä suuresta luvusta on epätarkempi kuin luvut itse.
 **Järkevyys:** Jos liikemäärä säilyisi tarkasti, yhteinen nopeus olisi $0{,}3234\,\text{kg} \cdot \text{m/s} : 1{,}000\,\text{kg} \approx 0{,}323\,\text{m/s}$; mitattu $0{,}303\,\text{m/s}$ on vain $0{,}02\,\text{m/s}$ pienempi. Muissa kokeissa muutos on $-11{,}9\,\%$, $-3{,}7\,\%$ ja $-2{,}9\,\%$.
 

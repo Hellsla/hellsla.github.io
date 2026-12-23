@@ -423,15 +423,15 @@
           "id": "c",
           "kind": "calc",
           "points": 5,
-          "text": "Determine the slope of the line. Use it to determine the mass of the cart and compare the result with the weighed mass.",
+          "text": "Determine the slope of the line and enter it in the answer box. Use it to determine the mass of the cart and compare the result with the weighed mass.",
           "hints": [
             "What does the slope of the line tell you when you know what is on the axes?",
             "According to the model $F = k\\cdot\\dfrac{1}{T^2}$ and $k = 4\\pi^2 mr$. The slope is $k = \\dfrac{\\Delta F}{\\Delta(1/T^2)}$.",
             "Read two points far apart from the fitted line (not measured points). Calculate $k$ with its unit and solve for $m$ in symbols before substituting. Compare with the weighed mass, $0.200\\,\\text{kg}$."
           ],
           "answer": {
-            "value": 0.1976,
-            "unit": "kg",
+            "value": 1.95,
+            "unit": "N·s²",
             "tolerance": 0.04
           },
           "criteria": [

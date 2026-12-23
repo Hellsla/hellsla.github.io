@@ -294,8 +294,8 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "A cyclist going downhill",
-      "prompt": "A cyclist starts from the top of a hill at $3.0\\,\\text{m/s}$ and freewheels $22\\,\\text{m}$ lower down without pedalling. The cyclist and the bicycle have a total mass of $85\\,\\text{kg}$. Air resistance and rolling resistance together do $-11\\,\\text{kJ}$ of work during the descent. What is the speed at the bottom of the hill?",
-      "answer": 13.48,
+      "prompt": "A cyclist starts from the top of a hill at $5.0\\,\\text{m/s}$ and freewheels $22\\,\\text{m}$ lower down without pedalling. The cyclist and the bicycle have a total mass of $85\\,\\text{kg}$. Air resistance and rolling resistance together do $-11\\,\\text{kJ}$ of work during the descent. What is the speed at the bottom of the hill?",
+      "answer": 14.06,
       "unit": "m/s",
       "tolerance": 0.02,
       "hints": [
@@ -305,19 +305,23 @@
       ],
       "mistakes": [
         {
-          "value": 20.99,
+          "value": 21.37,
           "feedback": "You left out the work done by the resistive forces. It is negative and reduces the mechanical energy: $W_\\text{other} = -11\\,000\\,\\text{J}$."
         },
         {
-          "value": 26.45,
+          "value": 26.75,
           "feedback": "You added the work done by the resistive forces. The resistive forces point against the motion, so their work is negative and reduces the speed."
         },
         {
-          "value": 181.8,
+          "value": 197.8,
           "feedback": "This is $v_2^2$ in the unit $\\text{m}^2\\text{/s}^2$. Take the square root as well."
+        },
+        {
+          "value": 13.15,
+          "feedback": "You left out the initial speed. The cyclist already has kinetic energy $\\tfrac12 mv_1^2$ at the top of the hill, and it belongs in the work–energy principle."
         }
       ],
-      "solution": "**Given:** $v_1 = 3.0\\,\\text{m/s}$, difference in height $h = 22\\,\\text{m}$, $m = 85\\,\\text{kg}$, work done by the resistive forces $W_\\text{other} = -11\\,\\text{kJ}$, $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the speed $v_2$ at the bottom of the hill\n\n**Principle:** The weight does work, which is taken into account as the change in potential energy. The normal force is perpendicular to the motion and does no work. Air resistance and rolling resistance are other forces whose work is known, so the work–energy principle is used (chapter *Conservation of mechanical energy and the work–energy principle*). The zero level is chosen at the bottom of the hill.\n\n**Formula:** $$\n\\begin{aligned}\n&\\tfrac12 mv_1^2 + mgh + W_\\text{other} \\\\\n&= \\tfrac12 mv_2^2\n\\end{aligned}\n$$, so $v_2 = \\sqrt{v_1^2 + 2gh + \\dfrac{2W_\\text{other}}{m}}$\n\n**Conversions:** $-11\\,\\text{kJ} = -11 \\cdot 1000\\,\\text{J} = -11\\,000\\,\\text{J}$\n\n**Substitution:** $$\n\\begin{aligned}\nv_2^2 &= \\left(3.0\\,\\tfrac{\\text{m}}{\\text{s}}\\right)^2 \\\\\n&+ 2 \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 22\\,\\text{m} \\\\\n&+ \\dfrac{2 \\cdot (-11\\,000\\,\\text{J})}{85\\,\\text{kg}} \\\\\n&= 9.0\\,\\tfrac{\\text{m}^2}{\\text{s}^2} + 431.6\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&- 258.8\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&= 181.8\\,\\tfrac{\\text{m}^2}{\\text{s}^2}\n\\end{aligned}\n$$, so $v_2 = \\sqrt{181.8}\\,\\text{m/s} = 13.48\\,\\text{m/s}$\n\n**Answer:** $v_2 \\approx 13\\,\\text{m/s}$, or about $49\\,\\text{km/h}$, two significant figures like the height $22\\,\\text{m}$ and the work $11\\,\\text{kJ}$.\n\n**Reasonableness:** Without the resistive forces the speed would be $\\sqrt{440.6}\\,\\text{m/s} \\approx 21\\,\\text{m/s}$. Here the resistive forces take more than half of the potential energy $mgh \\approx 18.3\\,\\text{kJ}$ released in the descent, which fits a high speed, since air resistance grows quickly."
+      "solution": "**Given:** $v_1 = 5.0\\,\\text{m/s}$, difference in height $h = 22\\,\\text{m}$, $m = 85\\,\\text{kg}$, work done by the resistive forces $W_\\text{other} = -11\\,\\text{kJ}$, $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the speed $v_2$ at the bottom of the hill\n\n**Principle:** The weight does work, which is taken into account as the change in potential energy. The normal force is perpendicular to the motion and does no work. Air resistance and rolling resistance are other forces whose work is known, so the work–energy principle is used (chapter *Conservation of mechanical energy and the work–energy principle*). The zero level is chosen at the bottom of the hill.\n\n**Formula:** $$\n\\begin{aligned}\n&\\tfrac12 mv_1^2 + mgh + W_\\text{other} \\\\\n&= \\tfrac12 mv_2^2\n\\end{aligned}\n$$, so $v_2 = \\sqrt{v_1^2 + 2gh + \\dfrac{2W_\\text{other}}{m}}$\n\n**Conversions:** $-11\\,\\text{kJ} = -11 \\cdot 1000\\,\\text{J} = -11\\,000\\,\\text{J}$\n\n**Substitution:** $$\n\\begin{aligned}\nv_2^2 &= \\left(5.0\\,\\tfrac{\\text{m}}{\\text{s}}\\right)^2 \\\\\n&+ 2 \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 22\\,\\text{m} \\\\\n&+ \\dfrac{2 \\cdot (-11\\,000\\,\\text{J})}{85\\,\\text{kg}} \\\\\n&= 25.0\\,\\tfrac{\\text{m}^2}{\\text{s}^2} + 431.6\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&- 258.8\\,\\tfrac{\\text{m}^2}{\\text{s}^2} \\\\\n&= 197.8\\,\\tfrac{\\text{m}^2}{\\text{s}^2}\n\\end{aligned}\n$$, so $v_2 = \\sqrt{197.8}\\,\\text{m/s} = 14.06\\,\\text{m/s}$\n\n**Answer:** $v_2 \\approx 14\\,\\text{m/s}$, or about $51\\,\\text{km/h}$, two significant figures like the height $22\\,\\text{m}$ and the work $11\\,\\text{kJ}$.\n\n**Reasonableness:** Without the resistive forces the speed would be $\\sqrt{456.6}\\,\\text{m/s} \\approx 21\\,\\text{m/s}$. Here the resistive forces take more than half of the potential energy $mgh \\approx 18.3\\,\\text{kJ}$ released in the descent, which fits a high speed, since air resistance grows quickly."
     },
     {
       "id": "pienvesivoimala",

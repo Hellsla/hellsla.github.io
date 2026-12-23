@@ -347,11 +347,11 @@ A flow rate a third larger would increase the power by exactly the same amount. 
 
 ### a)
 **Given:** $m_\text{A} = 0.520\,\text{kg}$, $m_\text{B} = 0.480\,\text{kg}$; in test 2 $v_\text{A} = 0.622\,\text{m/s}$ and the common velocity $v' = 0.303\,\text{m/s}$
-**Find:** the relative change in the total momentum in per cent
+**Find:** the percentage by which the total momentum decreased
 **Principle:** Before the collision only trolley A moves, so the total momentum is its momentum. Afterwards the trolleys move together, so the momentum is the total mass times the common velocity (chapter *Conservation of momentum and one-dimensional collisions*). The relative change is the change divided by the original value.
 **Formula:** $p = m_\text{A} v_\text{A}$, $p' = (m_\text{A} + m_\text{B})\,v'$ and the change $\dfrac{\Delta p}{p} = \dfrac{p' - p}{p} = \dfrac{(m_\text{A} + m_\text{B})\,v' - m_\text{A} v_\text{A}}{m_\text{A} v_\text{A}}$
 **Conversions:** The quantities are in base units. The ratio is turned into per cent by multiplying by $100\,\%$.
-**Substitution:** $p = 0.520\,\text{kg} \cdot 0.622\,\tfrac{\text{m}}{\text{s}} = 0.3234\,\text{kg} \cdot \text{m/s}$ and $p' = 1.000\,\text{kg} \cdot 0.303\,\tfrac{\text{m}}{\text{s}} = 0.3030\,\text{kg} \cdot \text{m/s}$, so $\dfrac{0.3030 - 0.3234}{0.3234} = -0.0632 = -6.3\,\%$
+**Substitution:** $p = 0.520\,\text{kg} \cdot 0.622\,\tfrac{\text{m}}{\text{s}} = 0.3234\,\text{kg} \cdot \text{m/s}$ and $p' = 1.000\,\text{kg} \cdot 0.303\,\tfrac{\text{m}}{\text{s}} = 0.3030\,\text{kg} \cdot \text{m/s}$, so $\dfrac{0.3030 - 0.3234}{0.3234} = -0.0632 = -6.3\,\%$. The change is negative, so the momentum decreased.
 **Answer:** The total momentum decreased by about $6.3\,\%$, two significant figures, because the difference of two nearly equal numbers is less precise than the numbers themselves.
 **Reasonableness:** If momentum were conserved exactly, the common velocity would be $0.3234\,\text{kg} \cdot \text{m/s} : 1.000\,\text{kg} \approx 0.323\,\text{m/s}$; the measured $0.303\,\text{m/s}$ is only $0.02\,\text{m/s}$ smaller. In the other tests the change is $-11.9\,\%$, $-3.7\,\%$ and $-2.9\,\%$.
 

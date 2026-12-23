@@ -60,7 +60,7 @@ m_read = k_read / (4 * math.pi ** 2 * r3)
 T_min = math.sqrt(k_read / 8.0)                                   # the solution leaves out the small intercept b_read
 out.update({f"{S}-s3-T": T3, f"{S}-s3-x": [round(v, 3) for v in X3], f"{S}-s3-k-fit": round(k3, 4), f"{S}-s3-b-fit": round(b3, 4),
             f"{S}-s3-k": round(k_read, 3), f"{S}-s3-b0": round(b_read, 3), f"{S}-s3-k-model": round(4 * math.pi ** 2 * m3 * r3, 4),
-            f"{S}-s3-c": round(m_read, 4), f"{S}-s3-c-diff": round(100 * (m_read - m3) / m3, 2),
+            f"{S}-s3-c": round(k_read, 3), f"{S}-s3-c-m": round(m_read, 4), f"{S}-s3-c-diff": round(100 * (m_read - m3) / m3, 2),
             f"{S}-s3-d": round(T_min, 4), f"{S}-s3-d-rpm": round(60 / T_min, 1)})
 
 # s4: a rotating ring station (word task; the numbers its model answer quotes)

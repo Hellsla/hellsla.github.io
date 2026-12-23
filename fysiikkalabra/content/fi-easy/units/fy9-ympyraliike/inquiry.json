@@ -424,10 +424,10 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Puhelin liikenneympyrässä",
-      "prompt": "Puhelin on auton kojelaudalla liukuestematon päällä. Liukuestematto on matto, joka estää liukumista. Puhelimen ja maton välinen lepokitkakerroin on $0{,}40$. Auto ajaa vaakasuorassa liikenneympyrässä tasaisella vauhdilla. Puhelin kulkee ympyrää, jonka säde on $15\\,\\text{m}$. Millä suurimmalla nopeudella auto voi ajaa niin, että puhelin ei lähde liukumaan? Vastaa kilometreinä tunnissa.",
-      "answer": 27.62,
+      "prompt": "Puhelin on auton kojelaudalla liukuestematon päällä. Liukuestematto on matto, joka estää liukumista. Puhelimen ja maton välinen lepokitkakerroin on $0{,}40$. Auto ajaa vaakasuorassa liikenneympyrässä tasaisella vauhdilla. Puhelin kulkee ympyrää, jonka säde on $18\\,\\text{m}$. Millä suurimmalla nopeudella auto voi ajaa niin, että puhelin ei lähde liukumaan? Vastaa kilometreinä tunnissa.",
+      "answer": 30.26,
       "unit": "km/h",
-      "tolerance": 0.03,
+      "tolerance": 0.02,
       "hints": [
         "Mikä voima pitää puhelimen ympyräradalla auton mukana? Mihin suuntaan voima osoittaa?",
         "Lepokitka on ainoa vaakasuora voima, joka vaikuttaa puhelimeen: $F_{\\mu 0} = m\\tfrac{v^2}{r}$. Lepokitka voi olla enintään $\\mu_0 N = \\mu_0 mg$.",
@@ -435,19 +435,19 @@
       ],
       "mistakes": [
         {
-          "value": 7.67,
+          "value": 8.4,
           "feedback": "Tämä on nopeus metreinä sekunnissa. Muunna: $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$."
         },
         {
-          "value": 58.86,
+          "value": 70.63,
           "feedback": "Laskit nopeuden neliön $\\mu_0 g r$ yksikössä $\\text{m}^2/\\text{s}^2$. Ota neliöjuuri. Muunna sitten kilometreiksi tunnissa."
         },
         {
-          "value": 39.06,
-          "feedback": "Käytit ympyrän halkaisijaa. Liikeyhtälössä $m\\tfrac{v^2}{r}$ on radan säde $15\\,\\text{m}$."
+          "value": 42.79,
+          "feedback": "Käytit ympyrän halkaisijaa. Liikeyhtälössä $m\\tfrac{v^2}{r}$ on radan säde $18\\,\\text{m}$."
         }
       ],
-      "solution": "**Annettu:** lepokitkakerroin $\\mu_0 = 0{,}40$, radan säde $r = 15\\,\\text{m}$, rata on vaakasuora ja vauhti tasainen, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin nopeus $v$, jolla puhelin ei liu'u, kilometreinä tunnissa\n\n**Periaate:** Puhelin kulkee auton mukana tasaisessa ympyräliikkeessä. Siksi puhelimeen vaikuttavien voimien summa osoittaa radan keskipisteeseen. Pystysuunnassa paino ja tukivoima kumoavat toisensa: $N = mg$. Vaakasuunnassa ainoa voima on maton lepokitka. Siksi lepokitka on keskeisvoima. Lepokitka voi olla enintään $\\mu_0 N$. Suurimmalla nopeudella se on juuri näin suuri (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*).\n\n**Kaava:** Käytä Newtonin 2. lakia $\\Sigma F = ma$. Tasaisessa ympyräliikkeessä $a = a_\\text{n} = \\dfrac{v^2}{r}$. Siksi $\\mu_0 mg = m\\dfrac{v^2}{r}$. Massa supistuu eli häviää yhtälöstä, ja $v = \\sqrt{\\mu_0 g r}$\n\n**Muunnokset:** Nopeus saadaan yksikössä $\\text{m/s}$. Se muunnetaan sijoittamalla $1\\,\\text{m} = 0{,}001\\,\\text{km}$ ja $1\\,\\text{s} = \\tfrac{1}{3600}\\,\\text{h}$. Silloin $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$.\n\n**Sijoitus:** $v = \\sqrt{0{,}40 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 15\\,\\text{m}} = \\sqrt{58{,}86\\,\\tfrac{\\text{m}^2}{\\text{s}^2}} = 7{,}672\\,\\text{m/s} = 7{,}672 \\cdot 3{,}6\\,\\text{km/h} = 27{,}6\\,\\text{km/h}$\n\n**Vastaus:** $v \\approx 27\\,\\text{km/h}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kitkakertoimessa $0{,}40$ ja säteessä $15\\,\\text{m}$. Suurin sallittu nopeus pyöristetään alaspäin, jotta raja ei ylity.\n\n**Järkevyys:** Liikenneympyrässä ajetaan yleensä $20\\text{–}30\\,\\text{km/h}$. Tulos on siis tavallisen ajonopeuden sisällä. Reippaassa ajossa puhelin voi liukua kojelaudalla jo ennen kuin auto menettää pitonsa. Nopeudella $28\\,\\text{km/h}$ tarvittaisiin kerroin $\\tfrac{v^2}{gr} \\approx 0{,}41 > 0{,}40$, joten puhelin liukuisi. Rajalla normaalikiihtyvyys on $\\mu_0 g \\approx 3{,}9\\,\\text{m/s}^2$. Massa supistui. Siksi raskas ja kevyt puhelin lähtevät liukumaan samalla nopeudella."
+      "solution": "**Annettu:** lepokitkakerroin $\\mu_0 = 0{,}40$, radan säde $r = 18\\,\\text{m}$, rata on vaakasuora ja vauhti tasainen, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin nopeus $v$, jolla puhelin ei liu'u, kilometreinä tunnissa\n\n**Periaate:** Puhelin kulkee auton mukana tasaisessa ympyräliikkeessä. Siksi puhelimeen vaikuttavien voimien summa osoittaa radan keskipisteeseen. Pystysuunnassa paino ja tukivoima kumoavat toisensa: $N = mg$. Vaakasuunnassa ainoa voima on maton lepokitka. Siksi lepokitka on keskeisvoima. Lepokitka voi olla enintään $\\mu_0 N$. Suurimmalla nopeudella se on juuri näin suuri (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*).\n\n**Kaava:** Käytä Newtonin 2. lakia $\\Sigma F = ma$. Tasaisessa ympyräliikkeessä $a = a_\\text{n} = \\dfrac{v^2}{r}$. Siksi $\\mu_0 mg = m\\dfrac{v^2}{r}$. Massa supistuu eli häviää yhtälöstä, ja $v = \\sqrt{\\mu_0 g r}$\n\n**Muunnokset:** Nopeus saadaan yksikössä $\\text{m/s}$. Se muunnetaan sijoittamalla $1\\,\\text{m} = 0{,}001\\,\\text{km}$ ja $1\\,\\text{s} = \\tfrac{1}{3600}\\,\\text{h}$. Silloin $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$.\n\n**Sijoitus:** $v = \\sqrt{0{,}40 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 18\\,\\text{m}} = \\sqrt{70{,}63\\,\\tfrac{\\text{m}^2}{\\text{s}^2}} = 8{,}404\\,\\text{m/s} = 8{,}404 \\cdot 3{,}6\\,\\text{km/h} = 30{,}3\\,\\text{km/h}$\n\n**Vastaus:** $v \\approx 30\\,\\text{km/h}$. Tuloksessa on kaksi merkitsevää numeroa, kuten kitkakertoimessa $0{,}40$ ja säteessä $18\\,\\text{m}$. Suurin sallittu nopeus pyöristetään alaspäin, jotta raja ei ylity.\n\n**Järkevyys:** Liikenneympyrässä ajetaan yleensä $20\\text{–}30\\,\\text{km/h}$. Tulos on siis tavallisen ajonopeuden ylärajalla. Reippaassa ajossa puhelin voi liukua kojelaudalla jo ennen kuin auto menettää pitonsa. Nopeudella $31\\,\\text{km/h}$ tarvittaisiin kerroin $\\tfrac{v^2}{gr} \\approx 0{,}42 > 0{,}40$, joten puhelin liukuisi. Rajalla normaalikiihtyvyys on $\\mu_0 g \\approx 3{,}9\\,\\text{m/s}^2$. Massa supistui. Siksi raskas ja kevyt puhelin lähtevät liukumaan samalla nopeudella."
     },
     {
       "id": "tiedesatelliitti",

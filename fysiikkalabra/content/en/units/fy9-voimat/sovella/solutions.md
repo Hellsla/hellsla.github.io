@@ -70,7 +70,7 @@ a 0
 &= 932.8\,\text{N}
 \end{aligned}
 $$; the limiting angle $\alpha_0 = \arctan 0.35 = 19.29^\circ$
-**Answer:** The boat stays in place, because $664.5\,\text{N} < 932.8\,\text{N}$ (equally, $\tan 14^\circ \approx 0.25 < 0.35$). It would start to slide by itself if the ramp were at an angle of at least about $19^\circ$; two significant figures like the coefficient of friction $0.35$.
+**Answer:** The boat stays in place, because $664.5\,\text{N} < 932.8\,\text{N}$ (equally, $\tan 14^\circ \approx 0.25 < 0.35$). It would start to slide by itself if the ramp were at an angle of at least about $20^\circ$. The limiting angle is $19.3^\circ$, and it is rounded up to two significant figures, because at $19^\circ$ the boat would still stay in place.
 **Reasonableness:** The limiting angle does not depend on the mass, because both the component pulling down the ramp and the upper limit of friction are proportional to the mass. A wet, slippery or icy strip can lower the coefficient of static friction, and then the boat can start moving on a gentler ramp too: the boat should not be left held by friction alone.
 
 ### Yleisiä virheitä

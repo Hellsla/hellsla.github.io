@@ -702,7 +702,7 @@
       "kysymys": "Jäätä on $0{,}25\\,\\text{kg}$ lämpötilassa $0\\,{}^\\circ\\text{C}$. Se sulatetaan ja syntynyt vesi lämmitetään lämpötilaan $20\\,{}^\\circ\\text{C}$. Laske tarvittava kokonaislämpö kilojouleina. $s = 333\\,\\text{kJ/kg}$, $c = 4182\\,\\text{J/(kg}\\cdot\\text{K)}$.",
       "answer": 104.16,
       "unit": "kJ",
-      "tolerance": 0.02,
+      "tolerance": 0.045,
       "mistakes": [
         {
           "value": 83.25,

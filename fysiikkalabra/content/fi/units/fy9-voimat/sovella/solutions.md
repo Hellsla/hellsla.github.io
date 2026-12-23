@@ -70,7 +70,7 @@ a 0
 &= 932{,}8\,\text{N}
 \end{aligned}
 $$; rajakulma $\alpha_0 = \arctan 0{,}35 = 19{,}29^\circ$
-**Vastaus:** Vene pysyy paikallaan, koska $664{,}5\,\text{N} < 932{,}8\,\text{N}$ (yhtä hyvin $\tan 14^\circ \approx 0{,}25 < 0{,}35$). Itsestään se lähtisi liukumaan, jos luiska olisi vähintään noin $19^\circ$:n kulmassa; kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}35$.
+**Vastaus:** Vene pysyy paikallaan, koska $664{,}5\,\text{N} < 932{,}8\,\text{N}$ (yhtä hyvin $\tan 14^\circ \approx 0{,}25 < 0{,}35$). Itsestään se lähtisi liukumaan, jos luiska olisi vähintään noin $20^\circ$:n kulmassa. Rajakulma on $19{,}3^\circ$, ja se pyöristetään kahteen merkitsevään numeroon ylöspäin, koska $19^\circ$:n kulmassa vene vielä pysyisi paikallaan.
 **Järkevyys:** Rajakulma ei riipu massasta, koska sekä alas vievä komponentti että kitkan yläraja ovat verrannollisia massaan. Märkä, liukas tai jäinen lista voi pienentää lepokitkakerrointa, jolloin vene voi lähteä liikkeelle loivemmallakin luiskalla: venettä ei kannata jättää pelkän kitkan varaan.
 
 ### Yleisiä virheitä

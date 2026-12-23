@@ -1233,9 +1233,9 @@
       "Ratkaise $R$ symbolein ja sijoita $I_\\text{max} = 30\\,\\text{mA} = 0{,}030\\,\\text{A}$ sekä LEDin jännite käyrältä. Kumpaan suuntaan tulos pyöristetään, jotta virta ei ylitä rajaa?"
      ],
      "answer": {
-      "value": 126.7,
+      "value": 128.3,
       "unit": "Ω",
-      "tolerance": 0.04
+      "tolerance": 0.02
      },
      "criteria": [
       {

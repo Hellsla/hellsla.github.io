@@ -85,14 +85,14 @@ $$, because the speed is the same.
 
 ### c)
 **Given:** frequency of the pulse $f_0 = 30.0\,\text{kHz}$, speed of the bat $v_\text{L} = 6.0\,\text{m/s}$ towards the wall, speed of sound $v = 340\,\text{m/s}$, the wall at rest
-**Find:** the frequency $f$ of the echo the bat hears
+**Find:** how much higher the frequency $f$ of the echo the bat hears is than the frequency of the pulse, $\Delta f = f - f_0$
 **Principle:** The Doppler effect happens twice (chapter *Sound as a wave: pitch, timbre and the Doppler effect*). The bat is first the source and then the listener, and its speed is $v_\text{L}$ as the source and $v_\text{H} = v_\text{L}$ as the listener.
 
 First the bat is a moving source and the wall a receiver at rest: in front of an approaching source the wavelength becomes shorter. The wall reflects the frequency it receives as a source at rest, and the bat is now a listener that approaches it and meets the wavefronts more often. In both stages approaching raises the frequency.
 **Formula:** $f_\text{s} = f_0 \cdot \dfrac{v}{v - v_\text{L}}$ and $f = f_\text{s} \cdot \dfrac{v + v_\text{H}}{v}$, and since $v_\text{H} = v_\text{L}$, $f = f_0 \cdot \dfrac{v + v_\text{L}}{v - v_\text{L}}$
 **Conversions:** The frequency stays in the unit $\text{kHz}$, because the ratio of the speeds has no unit.
-**Substitution:** $f_\text{s} = 30.0\,\text{kHz} \cdot \dfrac{340\,\text{m/s}}{334\,\text{m/s}} = 30.54\,\text{kHz}$ and $f = 30.54\,\text{kHz} \cdot \dfrac{346\,\text{m/s}}{340\,\text{m/s}} = 31.08\,\text{kHz}$
-**Answer:** $f \approx 31.1\,\text{kHz}$, that is about $1.1\,\text{kHz}$ higher than the pulse sent, three significant figures like the frequency $30.0\,\text{kHz}$.
+**Substitution:** $f_\text{s} = 30.0\,\text{kHz} \cdot \dfrac{340\,\text{m/s}}{334\,\text{m/s}} = 30.54\,\text{kHz}$ and $f = 30.54\,\text{kHz} \cdot \dfrac{346\,\text{m/s}}{340\,\text{m/s}} = 31.08\,\text{kHz}$, so $\Delta f = 31.08\,\text{kHz} - 30.0\,\text{kHz} = 1.08\,\text{kHz}$
+**Answer:** The frequency of the echo is about $1.1\,\text{kHz}$ higher than that of the pulse sent, two significant figures like the speed $6.0\,\text{m/s}$. The bat hears the echo at the frequency $f \approx 31.1\,\text{kHz}$.
 **Reasonableness:** At small speeds each stage raises the frequency by about the fraction $\tfrac{v_\text{L}}{v} = \tfrac{6.0}{340} \approx 1.8\,\%$, about $3.5\,\%$ in all, and $$
 30.0\,\text{kHz} \cdot 1.035 \approx 31.1\,\text{kHz}
 $$. The heard frequency is greater than $f_0$, as it should be when approaching.

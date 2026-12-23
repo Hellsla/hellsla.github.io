@@ -727,7 +727,7 @@
    "kysymys": "Kuvassa kirjahylly on kallistettu eteenpäin niin, että se nojaa vain etureunaansa $P$ ja on kaatumisen rajalla: painopisteen kautta kulkeva pystysuora menee reunan $P$ kautta. Hyllyn syvyys on $d = 0{,}400\\,\\text{m}$ ja korkeus $h = 1{,}80\\,\\text{m}$. Laske kulma $\\alpha$.",
    "answer": 12.5288,
    "unit": "°",
-   "tolerance": 0.02,
+   "tolerance": 0.04,
    "mistakes": [
     {
      "value": 77.47,

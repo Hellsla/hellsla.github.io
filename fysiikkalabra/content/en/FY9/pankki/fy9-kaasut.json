@@ -407,7 +407,7 @@
       "kysymys": "A vessel holds $0.50\\,\\text{mol}$ of an ideal gas at a temperature of $300\\,\\text{K}$. The volume of the vessel is $10.0\\,\\text{l}$. Calculate the pressure of the gas in kilopascals.",
       "answer": 124.65,
       "unit": "kPa",
-      "tolerance": 0.02,
+      "tolerance": 0.045,
       "mistakes": [
         {
           "value": 124650,
