@@ -359,13 +359,7 @@
      "fig": "kalvo/lever",
      "f": false
     }
-   ]
-  },
-  {
-   "type": "kokeile",
-   "id": "simulaatio",
-   "title": "Kokeile simulaatiota",
-   "poster": "kalvo/title",
+   ],
    "notes": "Keinulauta: suurempi lämpökapasiteetti vetää loppulämpötilaa puoleensa."
   },
   {
@@ -438,6 +432,13 @@
     }
    ],
    "notes": "Kaksi merkitsevää numeroa, koska veden lämpötilan muutos $4{,}5\\,\\text{K}$ tunnetaan kahden numeron tarkkuudella. Tässä $\\Delta T_\\text{m}$ ja $\\Delta T_\\text{v}$ ovat muutosten suuruudet."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Vaihda aine: mikä antaa loppulämpötilan lähimpänä mitattua $24{,}5\\,{}^\\circ\\text{C}$:ta?"
   },
   {
    "type": "pohdi",

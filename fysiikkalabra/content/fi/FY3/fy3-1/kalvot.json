@@ -165,13 +165,6 @@
    "notes": "Anna parille minuutti."
   },
   {
-   "type": "kokeile",
-   "id": "simulaatio",
-   "title": "Kokeile simulaatiota",
-   "poster": "kalvo/title",
-   "notes": "Kysy ennuste ennen kuin säädät."
-  },
-  {
    "type": "tilanne",
    "id": "kuvaaja",
    "title": "Venymä voiman funktiona",
@@ -299,6 +292,13 @@
     }
    ],
    "notes": "Taulukon arvot koskevat taivaankappaleen pintaa (Jupiterissa pilvien yläpinnan tasoa). Yksikköyhteys perustellaan FY4:ssä."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
   },
   {
    "type": "pohdi",

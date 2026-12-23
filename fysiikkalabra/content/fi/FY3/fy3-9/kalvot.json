@@ -195,14 +195,15 @@
      "p": "Suora origon kautta mittausepävarmuuden rajoissa, kulmakerroin $pV$.",
      "f": "r"
     }
-   ]
+   ],
+   "notes": "Miksi hitaasti? Ilman lämpötila ehtii palata huoneenlämpöön."
   },
   {
    "type": "kokeile",
    "id": "simulaatio",
    "title": "Kokeile simulaatiota",
    "poster": "kalvo/title",
-   "notes": "Miksi hitaasti? Ilman lämpötila ehtii palata huoneenlämpöön."
+   "notes": "Pidä tilanmuutos isotermisenä. Isokoorinen tila sopii vasta kalvon 13 jälkeen."
   },
   {
    "type": "esimerkki",

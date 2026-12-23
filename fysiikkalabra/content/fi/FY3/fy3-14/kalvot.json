@@ -3,11 +3,11 @@
  "calc": {
   "qv_J": "4190*0.250*24.0",
   "qv": "qv_J/1000",
-  "qjl": "2100*0.050*8.0/1000",
-  "qjs": "334000*0.050/1000",
+  "qjl": "2100*0.040*8.0/1000",
+  "qjs": "334000*0.040/1000",
   "qj": "qjl+qjs",
   "qj_J": "qj*1000",
-  "T": "(qv_J-qj_J)/(4190*(0.250+0.050))",
+  "T": "(qv_J-qj_J)/(4190*(0.250+0.040))",
   "qv2": "4190*0.30*20/1000",
   "qj2": "334000*0.10/1000",
   "ms": "qv2/334*1000",
@@ -221,13 +221,6 @@
    "notes": "Jos koko vesimäärä jäätyy, lopussa on pelkkää jäätä, jonka lämpötila on alle nollan."
   },
   {
-   "type": "kokeile",
-   "id": "simulaatio",
-   "title": "Kokeile simulaatiota",
-   "poster": "kalvo/title",
-   "notes": "Kysy ennuste ennen kuin säädät."
-  },
-  {
    "type": "pohdi",
    "id": "keskiarvo",
    "title": "Miksi vastaus $15\\,{}^\\circ\\text{C}$ on väärin?",
@@ -267,7 +260,7 @@
    "pen": false,
    "left": [
     {
-     "p": "Kalorimetrissä on $0{,}250\\,\\text{kg}$ vettä ($24{,}0\\,{}^\\circ\\text{C}$). Veteen pudotetaan $0{,}050\\,\\text{kg}$ jäätä ($-8{,}0\\,{}^\\circ\\text{C}$). Kalorimetri ja ympäristö eivät ota lämpöä.",
+     "p": "Kalorimetrissä on $0{,}250\\,\\text{kg}$ vettä ($24{,}0\\,{}^\\circ\\text{C}$). Veteen pudotetaan $0{,}040\\,\\text{kg}$ jäätä ($-8{,}0\\,{}^\\circ\\text{C}$). Kalorimetri ja ympäristö eivät ota lämpöä.",
      "f": false
     },
     {
@@ -302,7 +295,7 @@
      "f": "a1"
     },
     {
-     "math": "Q_\\text{j} = c_\\text{j} m_\\text{j} \\Delta T_\\text{j} + s m_\\text{j} \\approx {n:qjl:2}\\,\\text{kJ} + {n:qjs:3}\\,\\text{kJ} = {n:qj:3}\\,\\text{kJ}",
+     "math": "Q_\\text{j} = c_\\text{j} m_\\text{j} \\Delta T_\\text{j} + s m_\\text{j} \\approx {n:qjl:2}\\,\\text{kJ} + {n:qjs:4}\\,\\text{kJ} = {n:qj:4}\\,\\text{kJ}",
      "f": "a2"
     },
     {
@@ -322,7 +315,7 @@
      "f": "b2"
     },
     {
-     "math": "T = \\frac{ {n:qv:4}\\,\\text{kJ} - {n:qj:4}\\,\\text{kJ}}{4{,}19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}300\\,\\text{kg}} \\approx {n:T:2}\\,{}^\\circ\\text{C}",
+     "math": "T = \\frac{ {n:qv:4}\\,\\text{kJ} - {n:qj:4}\\,\\text{kJ}}{4{,}19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}290\\,\\text{kg}} \\approx {n:T:2}\\,{}^\\circ\\text{C}",
      "f": "b3"
     },
     {
@@ -336,7 +329,7 @@
      "f": false
     }
    ],
-   "notes": "Sijoitus: $Q_\\text{j} = 2{,}10 \\cdot 0{,}050 \\cdot 8{,}0\\,\\text{kJ} + 334 \\cdot 0{,}050\\,\\text{kJ}$. Järkevyys: tulos on alkulämpötilojen välissä ja alle puolivälin, vaikka vettä on viisinkertainen määrä. Kaksi merkitsevää numeroa jään massan mukaan."
+   "notes": "Sijoitus: $Q_\\text{j} = 2{,}10 \\cdot 0{,}040 \\cdot 8{,}0\\,\\text{kJ} + 334 \\cdot 0{,}040\\,\\text{kJ}$. Järkevyys: tulos on alkulämpötilojen välissä ja selvästi veden alkulämpötilan alapuolella, koska osa lämmöstä kuluu sulattamiseen. Kaksi merkitsevää numeroa jään massan mukaan."
   },
   {
    "type": "tilanne",
@@ -369,6 +362,13 @@
     }
    ],
    "notes": "Jään lämpötila on jo $0$ astetta, joten lämmitystä ei tarvita. Jos jää olisi kylmempää, siitä kuluisi ensin $Q_\\text{j,läm}$."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
   },
   {
    "type": "pohdi",

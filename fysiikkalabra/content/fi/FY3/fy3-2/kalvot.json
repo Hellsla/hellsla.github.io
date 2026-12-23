@@ -179,13 +179,6 @@
    ]
   },
   {
-   "type": "kokeile",
-   "id": "simulaatio",
-   "title": "Kokeile simulaatiota",
-   "poster": "kalvo/title",
-   "notes": "Kysy myös: mitä tapahtuu, jos sekä voima että matka kaksinkertaistuvat?"
-  },
-  {
    "type": "tilanne",
    "id": "joule",
    "title": "Joulen koe: mihin työ menee?",
@@ -329,6 +322,13 @@
      "f": false
     }
    ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy myös: mitä tapahtuu, jos sekä voima että matka kaksinkertaistuvat? Aloita esim. arvoista $30\\,\\text{N}$ ja $10\\,\\text{m}$."
   },
   {
    "type": "tilanne",

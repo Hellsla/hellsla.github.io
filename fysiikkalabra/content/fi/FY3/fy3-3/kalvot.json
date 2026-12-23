@@ -133,13 +133,7 @@
      "p": "Nuolen pituus kuvaa hiukkasen nopeutta.",
      "f": false
     }
-   ]
-  },
-  {
-   "type": "kokeile",
-   "id": "simulaatio",
-   "title": "Kokeile simulaatiota",
-   "poster": "kalvo/title",
+   ],
    "notes": "Kysy kuvasta: miksi kuuman kaasun paine on suurempi?"
   },
   {
@@ -295,6 +289,13 @@
      "f": false
     }
    ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Pidä $V$ samana ja nosta $T$ $300\\,\\text{K}$ → $600\\,\\text{K}$. Odota, että paine tasaantuu."
   },
   {
    "type": "pohdi",

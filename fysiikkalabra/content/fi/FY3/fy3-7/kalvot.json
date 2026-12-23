@@ -114,13 +114,7 @@
     {
      "p": "Hiukkasten keskimääräinen liike-energia ei kasva."
     }
-   ]
-  },
-  {
-   "type": "kokeile",
-   "id": "simulaatio",
-   "title": "Kokeile simulaatiota",
-   "poster": "kalvo/title",
+   ],
    "notes": "Kaavakuva: vaakasuorien osien pituudet eivät ole mittakaavassa."
   },
   {
@@ -251,6 +245,13 @@
     }
    ],
    "notes": "Kertaa: $c$ on ominaislämpökapasiteetti. Kysy: miksi jään ja höyryn osat ovat jyrkempiä kuin veden? (Niiden $c$ on noin puolet pienempi.) Kaavakuva: vaakasuorien osien pituudet eivät ole mittakaavassa."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Tässä vaakasuorat osat ovat mittakaavassa: kiehuminen kestää noin $6{,}8$ kertaa niin kauan kuin sulaminen."
   },
   {
    "type": "esimerkki",

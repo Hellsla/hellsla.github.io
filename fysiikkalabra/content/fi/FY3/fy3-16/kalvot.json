@@ -409,7 +409,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Sama teho $P$ ja sama $\\Delta T$. Vesi $c = 4{,}19$, seos $c = 3{,}50\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+     "p": "Sama teho $P$ ja sama $\\Delta T$. Vesi $c = 4{,}19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$, seos $c = 3{,}50\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
      "f": false
     },
     {

@@ -170,13 +170,6 @@
    ]
   },
   {
-   "type": "kokeile",
-   "id": "simulaatio",
-   "title": "Kokeile simulaatiota",
-   "poster": "kalvo/title",
-   "notes": "Kysy ennuste ennen kuin säädät."
-  },
-  {
    "type": "pohdi",
    "id": "teekuppi",
    "title": "”Kuumassa teessä on paljon lämpöä”",
@@ -309,6 +302,13 @@
     }
    ],
    "notes": "Yleinen virhe: etumerkki. Kuka tekee työtä kehen?"
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
   },
   {
    "type": "tilanne",

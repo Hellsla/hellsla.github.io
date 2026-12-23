@@ -243,13 +243,6 @@
    ]
   },
   {
-   "type": "kokeile",
-   "id": "simulaatio",
-   "title": "Kokeile simulaatiota",
-   "poster": "kalvo/title",
-   "notes": "Muuta hiukkasten määrää, lämpötilaa ja tilavuutta."
-  },
-  {
    "type": "ennusta",
    "id": "ennuste-paine",
    "title": "Mikä muutos ei kaksinkertaista painetta?",
@@ -344,6 +337,13 @@
     }
    ],
    "notes": "Ensin oma vastaus, sitten paljastus vaihe kerrallaan."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Muuta hiukkasten määrää, lämpötilaa ja tilavuutta."
   },
   {
    "type": "esimerkki",

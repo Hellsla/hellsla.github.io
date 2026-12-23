@@ -151,14 +151,14 @@ def compare():
 
 
 def _calorimeter(fid):
-    f = Fig(fid, 500, "Kalorimetri: 0,250 kg vettä lämpötilassa 24,0 °C, ja siihen pudotetaan 0,050 kg jäätä lämpötilassa −8,0 °C.", size=38)
+    f = Fig(fid, 500, "Kalorimetri: 0,250 kg vettä lämpötilassa 24,0 °C, ja siihen pudotetaan 0,040 kg jäätä lämpötilassa −8,0 °C.", size=38)
     f.rect(70, 190, 300, 290, ALUMINIUM, INK, 5, 26)
     f.rect(98, 190, 244, 262, GLASS, INK, 3, 12)
     f.rect(101, 270, 238, 179, HEAT_LIGHT, None, 0, 10)
     f.line(101, 270, 339, 270, HEAT, 5)
     cube(f, 180, 60, 80)
     f.arrow(220, 155, 220, 245, INK, 5, 20)
-    f.tex(285, 70, r"0{,}050\,\text{kg}", "start", INK, 38, 230)
+    f.tex(285, 70, r"0{,}040\,\text{kg}", "start", INK, 38, 230)
     f.tex(285, 125, r"-8{,}0\,{}^\circ\text{C}", "start", INK, 38, 230)
     f.tex(390, 320, r"0{,}250\,\text{kg}", "start", INK, 38, 210)
     f.tex(390, 375, r"24{,}0\,{}^\circ\text{C}", "start", INK, 38, 210)
