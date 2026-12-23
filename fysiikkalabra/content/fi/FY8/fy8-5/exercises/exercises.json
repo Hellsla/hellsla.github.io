@@ -183,7 +183,7 @@
       "id": "fy8-5-L2-04",
       "level": 2,
       "text": "Vetyatomin elektroni on kuorella $n = 2$. Mikä on suurin aallonpituus, jolla fotoni voi vielä irrottaa elektronin atomista? Anna vastaus nanometreinä.",
-      "answer": 364,
+      "answer": 357.8,
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
