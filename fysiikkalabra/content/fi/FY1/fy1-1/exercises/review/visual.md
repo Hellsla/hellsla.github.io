@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d710a15a749f51d1
+CONTENT-HASH: 055a88a263d3fa51
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: d710a15a749f51d1
 - none
 
 ## Checked
-- Delta: fy1-1-L2-06 solution (Vastaus: "koska kerroin 9,46 on yli 3"), own element render of the current preview build at 390 and 1280 px, 390 px image inspected: reads naturally, matches Periaate and Sijoitus, rows inside the card, nothing clipped.
+- Delta, own element renders of the current preview build, 390 px images inspected: fy1-1-L2-06 solution ("koska kerroin 9,46 on yli 3"), L1-10 and L2-03 solutions (new Järkevyys texts): natural Finnish, maths reads well, nothing clipped.
+- L2-06 Periaate, "lähin" removed after the render: judged from the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
