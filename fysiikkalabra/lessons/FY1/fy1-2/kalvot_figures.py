@@ -13,8 +13,12 @@ def _page():
 
 
 def title():
-    """The page's opening illustration with less empty paper around it."""
-    return re.sub(r'viewBox="[^"]*"', 'viewBox="0 60 1200 480"', _page().hero(), count=1)
+    """The page's opening illustration, its sky and ground continued so that it fills the title slide's box."""
+    art = _page().hero()
+    label = re.search(r'aria-label="[^"]*"', art).group(0)
+    body = art[art.index(">") + 1:art.rindex("</svg>")]
+    return (f'<svg data-style="house" viewBox="0 0 1200 1134" role="img" {label}><rect width="1200" height="600" fill="#1f2933"/>'
+            f'<rect y="600" width="1200" height="534" fill="#1f2933"/><svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
 
 
 def quantity():
@@ -94,3 +98,134 @@ def light():
 
 
 FIGURES = {"title": title, "quantity": quantity, "si": si, "prefixes": prefixes, "scales": scales, "light": light}
+
+
+# --- figures for slides that had only text (teacher 2026-12-23: at most two slides without a picture per chapter)
+from figlib import Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, HOT, GOOD, GOOD_LIGHT, RULE, IRON, ALUMINIUM, SAND_LIGHT
+
+
+def _t(f, x, y, s, col=INK, size=34, w=300, anchor="middle"):
+    """Plain words as a label."""
+    f.tex(x, y, r"\text{%s}" % s, anchor, col, size, w)
+
+
+def _m(f, x, y, tex, col=INK, size=34, w=300, anchor="middle"):
+    f.tex(x, y, tex, anchor, col, size, w)
+
+
+def _watch(f, x, y, r=50, deg=120):
+    import math
+    f.circle(x, y, r, WHITE, INK, 4); f.rect(x - 9, y - r - 16, 18, 14, INK, None, 0, 3)
+    f.line(x, y, x, y - r + 12, INK, 4)
+    f.line(x, y, x + (r - 16) * math.sin(math.radians(deg)), y - (r - 16) * math.cos(math.radians(deg)), HEAT, 4)
+    f.circle(x, y, 5, INK)
+
+
+def _dots(f, y, lo, hi, values, col=COLD, step=None, fmt=None, x0=40, x1=560, r=11):
+    """A value axis from lo to hi with one dot per value; X is returned for more marks."""
+    X = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+    f.arrow(x0 - 20, y, x1 + 30, y, INK, 4, 16)
+    if step:
+        v = lo
+        while v <= hi + 1e-9:
+            f.line(X(v), y - 8, X(v), y + 8, INK, 3)
+            _m(f, X(v), y + 40, (fmt or "{:g}").format(v).replace(".", "{,}"), INK, 30, 100)
+            v += step
+    seen = {}
+    for v in values:
+        k = seen.get(round(v, 3), 0); seen[round(v, 3)] = k + 1
+        f.circle(X(v), y - 2 * r * k - r, r, col, WHITE, 2)
+    return X
+
+
+def _ruler(f, x, y, w, n, h=46, labels=()):
+    f.rect(x, y, w, h, SAND_LIGHT, INK, 3, 4)
+    for i in range(n + 1):
+        xi = x + i * w / n
+        f.line(xi, y, xi, y + (h * 0.55 if i % 5 == 0 else h * 0.32), INK, 2)
+    for frac, s in labels:
+        _m(f, x + frac * w, y + h + 30, s, INK, 30, 200)
+
+
+def voyager_rulers():
+    f = Fig("kal-voyr", 440, "Aurinko, Voyager 2 ja sama matka kolmella viivaimella, joiden jakoväli on eri tiheä.", size=34)
+    f.circle(50, 70, 34, HEAT); f.path("M520,55 h34 v30 h-34 Z", SAND_LIGHT, INK, 3); f.path("M520,58 q-22,12 0,24 Z", WHITE, INK, 3)
+    f.line(96, 70, 490, 70, INK, 4, "12 9")
+    _t(f, 90, 140, "Aurinko", INK, 30, 160); _t(f, 505, 140, "Voyager 2", INK, 30, 190)
+    for k, n in enumerate((4, 10, 40)):
+        _ruler(f, 50, 190 + k * 80, 500, n)
+    return f.svg()
+
+
+def metre():
+    f = Fig("kal-metre", 330, "Viivain: 2,5 m on 2500 mm.", size=34)
+    _ruler(f, 30, 110, 540, 25, 60, ((0, "0"), (0.4, "1\\,\\text{m}"), (0.8, "2\\,\\text{m}"), (1, "2{,}5\\,\\text{m}")))
+    f.line(30, 70, 570, 70, HEAT, 5); f.line(30, 56, 30, 84, HEAT, 5); f.line(570, 56, 570, 84, HEAT, 5)
+    _m(f, 300, 30, r"2{,}5\,\text{m} = 2500\,\text{mm}", HEAT, 38, 480)
+    _t(f, 300, 270, "millimetri on metrin tuhannesosa", MUTED, 30, 560)
+    return f.svg()
+
+
+def ladder():
+    f = Fig("kal-ladder", 420, "Yksiköiden portaat: kilometri, metri, senttimetri ja millimetri; portaiden välissä kertoimet 1000, 100 ja 10.", size=34)
+    for k, (u, s) in enumerate((("km", None), ("m", "1000"), ("cm", "100"), ("mm", "10"))):
+        x, y = 20 + k * 145, 40 + k * 95
+        f.rect(x, y, 110, 70, COLD_LIGHT, COLD, 3, 10); _m(f, x + 55, y + 36, rf"\text{{{u}}}", INK, 36, 100)
+        if s:
+            f.arrow(x - 40, y - 40, x + 20, y - 4, INK, 4, 14); _m(f, x - 10, y - 70, rf"\cdot {s}", HEAT, 32, 130)
+    return f.svg()
+
+
+def square():
+    f = Fig("kal-sq", 520, "Neliömetri jaettuna sataan neliödesimetriin: sivulla 10 dm, pinta-alassa 100 dm².", size=34)
+    for i in range(10):
+        for j in range(10):
+            f.rect(80 + i * 40, 20 + j * 40, 40, 40, HEAT_LIGHT if i == 0 and j == 0 else WHITE, INK, 2, 0)
+    _m(f, 280, 456, r"1\,\text{m} = 10\,\text{dm}", INK, 36, 400)
+    _m(f, 280, 502, r"1\,\text{m}^2 = 100\,\text{dm}^2", HEAT, 36, 400)
+    return f.svg()
+
+
+def neptune():
+    f = Fig("kal-nep", 360, "Aurinko ja Neptunus: etäisyys 30,1 AU. Ei mittakaavassa.", size=34)
+    f.circle(70, 160, 52, HEAT_LIGHT, HEAT, 4); f.circle(520, 160, 30, COLD, INK, 3)
+    f.line(130, 160, 482, 160, INK, 4, "12 9")
+    _m(f, 300, 110, r"30{,}1\,\text{AU}", INK, 38, 260)
+    _t(f, 80, 260, "Aurinko", INK, 34, 160); _t(f, 505, 260, "Neptunus", INK, 34, 190)
+    _t(f, 300, 330, "ei mittakaavassa", MUTED, 30, 300)
+    return f.svg()
+
+
+def digits():
+    f = Fig("kal-dig", 420, "Merkitsevät numerot: luvussa 0,00340 merkitseviä ovat 3, 4 ja viimeinen 0.", size=34)
+    for i, ch in enumerate(("0", "{,}", "0", "0", "3", "4", "0")):
+        x = 60 + i * 80
+        sig = i >= 4
+        f.rect(x - 34, 100, 68, 100, GOOD_LIGHT if sig else WHITE, GOOD if sig else MUTED, 3, 10)
+        _m(f, x, 152, ch, INK, 56, 70)
+    f.line(346, 240, 574, 240, GOOD, 5)
+    _t(f, 460, 290, "merkitsevät", GOOD, 34, 240)
+    _t(f, 170, 290, "alkunollat eivät", MUTED, 32, 300)
+    _m(f, 300, 376, r"0{,}00340: \ 3\ \text{merkitsevää}", INK, 36, 520)
+    return f.svg()
+
+
+def moon():
+    f = Fig("kal-moon", 340, "Maa ja Kuu: etäisyys noin 384 400 km. Ei mittakaavassa.", size=34)
+    f.circle(90, 150, 66, COLD, INK, 3); f.circle(510, 150, 30, ALUMINIUM, INK, 3)
+    f.line(165, 150, 470, 150, INK, 4, "12 9")
+    _m(f, 320, 100, r"384\,400\,\text{km}", INK, 38, 300)
+    _t(f, 90, 260, "Maa", INK, 34, 140); _t(f, 510, 260, "Kuu", INK, 34, 140)
+    _t(f, 300, 318, "ei mittakaavassa", MUTED, 30, 300)
+    return f.svg()
+
+
+def cancel():
+    f = Fig("kal-cancel", 300, "Yksiköt supistuvat: metriä sekunnissa kertaa sekunti on metri.", size=34)
+    f.rect(30, 70, 540, 150, COLD_LIGHT, COLD, 3, 14)
+    _m(f, 300, 145, r"\dfrac{\text{m}}{\cancel{\text{s}}} \cdot \cancel{\text{s}} = \text{m}", INK, 56, 500)
+    _t(f, 300, 270, "tarkista, että yksikkö on oikea", MUTED, 30, 520)
+    return f.svg()
+
+
+FIGURES.update({"voyager-rulers": voyager_rulers, "metre": metre, "ladder": ladder, "square": square, "neptune": neptune, "digits": digits, "moon": moon, "cancel": cancel})

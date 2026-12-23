@@ -1,5 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"): the chapter's diagrams redrawn with
 large labels for the classroom screen. Values are the page's."""
+import re
 import pathlib
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, COLD, HEAT, GOOD, RULE
@@ -47,8 +48,12 @@ def _cart(f, h=470):
 
 
 def title():
-    """The page's opening illustration."""
-    return _page().hero()
+    """The page's opening illustration, its sky and ground continued so that it fills the title slide's box."""
+    art = _page().hero()
+    label = re.search(r'aria-label="[^"]*"', art).group(0)
+    body = art[art.index(">") + 1:art.rindex("</svg>")]
+    return (f'<svg data-style="house" viewBox="0 0 1200 1134" role="img" {label}><rect width="1200" height="600" fill="#e9c98a"/>'
+            f'<rect y="600" width="1200" height="534" fill="#e8c889"/><svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
 
 
 def points():
@@ -166,3 +171,70 @@ def curve():
 
 FIGURES = {"title": title, "points": points, "parts": parts, "fit": fit, "proportion": proportion, "interp": range_,
            "slope": slope, "signs": signs, "kettle": kettle, "kettle-fit": kettle_fit, "curve": curve}
+
+
+# --- figures for slides that had only text (teacher 2026-12-23: at most two slides without a picture per chapter)
+from figlib import Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, HOT, GOOD, GOOD_LIGHT, RULE, IRON, ALUMINIUM, SAND_LIGHT
+
+
+def _t(f, x, y, s, col=INK, size=34, w=300, anchor="middle"):
+    """Plain words as a label."""
+    f.tex(x, y, r"\text{%s}" % s, anchor, col, size, w)
+
+
+def _m(f, x, y, tex, col=INK, size=34, w=300, anchor="middle"):
+    f.tex(x, y, tex, anchor, col, size, w)
+
+
+def _watch(f, x, y, r=50, deg=120):
+    import math
+    f.circle(x, y, r, WHITE, INK, 4); f.rect(x - 9, y - r - 16, 18, 14, INK, None, 0, 3)
+    f.line(x, y, x, y - r + 12, INK, 4)
+    f.line(x, y, x + (r - 16) * math.sin(math.radians(deg)), y - (r - 16) * math.cos(math.radians(deg)), HEAT, 4)
+    f.circle(x, y, 5, INK)
+
+
+def _dots(f, y, lo, hi, values, col=COLD, step=None, fmt=None, x0=40, x1=560, r=11):
+    """A value axis from lo to hi with one dot per value; X is returned for more marks."""
+    X = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+    f.arrow(x0 - 20, y, x1 + 30, y, INK, 4, 16)
+    if step:
+        v = lo
+        while v <= hi + 1e-9:
+            f.line(X(v), y - 8, X(v), y + 8, INK, 3)
+            _m(f, X(v), y + 40, (fmt or "{:g}").format(v).replace(".", "{,}"), INK, 30, 100)
+            v += step
+    seen = {}
+    for v in values:
+        k = seen.get(round(v, 3), 0); seen[round(v, 3)] = k + 1
+        f.circle(X(v), y - 2 * r * k - r, r, col, WHITE, 2)
+    return X
+
+
+def _ruler(f, x, y, w, n, h=46, labels=()):
+    f.rect(x, y, w, h, SAND_LIGHT, INK, 3, 4)
+    for i in range(n + 1):
+        xi = x + i * w / n
+        f.line(xi, y, xi, y + (h * 0.55 if i % 5 == 0 else h * 0.32), INK, 2)
+    for frac, s in labels:
+        _m(f, x + frac * w, y + h + 30, s, INK, 30, 200)
+
+
+def one_far():
+    f = Fig("kal-far", 420, "Kuusi pistettä, joista viisi on suoralla ja yksi selvästi sivussa.", size=34)
+    a = _Ax(f, (0, 7), (0, 3.5), [2, 4, 6], [1, 2, 3], r"x", r"y", h=420)
+    a.line([(0, 0), (6.6, 3.3)], INK, 4)
+    a.points([(1, 0.5), (2, 1.0), (3, 1.5), (5, 2.5), (6, 3.0)])
+    f.circle(a.X(4), a.Y(0.6), 12, HOT, WHITE, 2); f.circle(a.X(4), a.Y(0.6), 26, "none", HOT, 4)
+    return f.svg()
+
+
+def two_points():
+    f = Fig("kal-two", 470, "Matka-aikakuvaaja: suora kulkee pisteiden (2,0 s; 3,0 m) ja (6,0 s; 11,0 m) kautta.", size=34)
+    a = _Ax(f, (0, 7), (0, 14), [2, 4, 6], [3, 7, 11], r"t\ (\text{s})", r"s\ (\text{m})")
+    a.line([(1.2, 1.4), (6.6, 12.2)], INK, 4)
+    a.points([(2, 3), (6, 11)])
+    return f.svg()
+
+
+FIGURES.update({"one-far": one_far, "two-points": two_points})

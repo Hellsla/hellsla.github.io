@@ -1,5 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"): the chapter's diagrams redrawn with
 large labels for the classroom screen. Values are the page's."""
+import re
 import pathlib
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, GOOD, RULE, ALUMINIUM, IRON, SAND_LIGHT
@@ -43,8 +44,12 @@ def _num(v): return f"{v:g}".replace(".", "{,}")
 
 
 def title():
-    """The page's opening illustration."""
-    return _page().hero()
+    """The page's opening illustration, its sky and ground continued so that it fills the title slide's box."""
+    art = _page().hero()
+    label = re.search(r'aria-label="[^"]*"', art).group(0)
+    body = art[art.index(">") + 1:art.rindex("</svg>")]
+    return (f'<svg data-style="house" viewBox="0 0 1200 1134" role="img" {label}><rect width="1200" height="600" fill="#ffffff"/>'
+            f'<rect y="600" width="1200" height="534" fill="#e3dccb"/><svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
 
 
 def _cubes(fid, label, masses, names=True):
@@ -121,3 +126,91 @@ def bar():
 
 FIGURES = {"title": title, "cubes": cubes, "cubes-mass": cubes_mass, "graph": graph, "container": container,
            "displacement": displacement, "bar": bar}
+
+
+# --- figures for slides that had only text (teacher 2026-12-23: at most two slides without a picture per chapter)
+from figlib import Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, HOT, GOOD, GOOD_LIGHT, RULE, IRON, ALUMINIUM, SAND_LIGHT
+
+
+def _t(f, x, y, s, col=INK, size=34, w=300, anchor="middle"):
+    """Plain words as a label."""
+    f.tex(x, y, r"\text{%s}" % s, anchor, col, size, w)
+
+
+def _m(f, x, y, tex, col=INK, size=34, w=300, anchor="middle"):
+    f.tex(x, y, tex, anchor, col, size, w)
+
+
+def _watch(f, x, y, r=50, deg=120):
+    import math
+    f.circle(x, y, r, WHITE, INK, 4); f.rect(x - 9, y - r - 16, 18, 14, INK, None, 0, 3)
+    f.line(x, y, x, y - r + 12, INK, 4)
+    f.line(x, y, x + (r - 16) * math.sin(math.radians(deg)), y - (r - 16) * math.cos(math.radians(deg)), HEAT, 4)
+    f.circle(x, y, 5, INK)
+
+
+def _dots(f, y, lo, hi, values, col=COLD, step=None, fmt=None, x0=40, x1=560, r=11):
+    """A value axis from lo to hi with one dot per value; X is returned for more marks."""
+    X = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+    f.arrow(x0 - 20, y, x1 + 30, y, INK, 4, 16)
+    if step:
+        v = lo
+        while v <= hi + 1e-9:
+            f.line(X(v), y - 8, X(v), y + 8, INK, 3)
+            _m(f, X(v), y + 40, (fmt or "{:g}").format(v).replace(".", "{,}"), INK, 30, 100)
+            v += step
+    seen = {}
+    for v in values:
+        k = seen.get(round(v, 3), 0); seen[round(v, 3)] = k + 1
+        f.circle(X(v), y - 2 * r * k - r, r, col, WHITE, 2)
+    return X
+
+
+def _ruler(f, x, y, w, n, h=46, labels=()):
+    f.rect(x, y, w, h, SAND_LIGHT, INK, 3, 4)
+    for i in range(n + 1):
+        xi = x + i * w / n
+        f.line(xi, y, xi, y + (h * 0.55 if i % 5 == 0 else h * 0.32), INK, 2)
+    for frac, s in labels:
+        _m(f, x + frac * w, y + h + 30, s, INK, 30, 200)
+
+
+def m_rho_v():
+    f = Fig("kal-mrv", 420, "Kuutio, jonka massa on m ja tilavuus V; tiheys on massa jaettuna tilavuudella.", size=34)
+    f.path("M160,140 l60,-60 h160 l-60,60 Z", ALUMINIUM, INK, 4); f.path("M320,140 l60,-60 v160 l-60,60 Z", ALUMINIUM, INK, 4)
+    f.rect(160, 140, 160, 160, ALUMINIUM, INK, 4, 0)
+    _m(f, 90, 220, r"m", INK, 56, 80); _m(f, 440, 220, r"V", INK, 56, 80)
+    _m(f, 290, 380, r"\rho = m : V", INK, 42, 360)
+    return f.svg()
+
+
+def units():
+    f = Fig("kal-units", 440, "Pieni 1 cm³ kuutio ja suuri 1 dm³ kuutio: 1 dm³ on 1000 cm³.", size=34)
+    f.path("M250,130 l50,-50 h200 l-50,50 Z", COLD_LIGHT, COLD, 4); f.path("M450,130 l50,-50 v200 l-50,50 Z", COLD_LIGHT, COLD, 4)
+    f.rect(250, 130, 200, 200, COLD_LIGHT, COLD, 4, 0)
+    f.rect(70, 310, 20, 20, HEAT, INK, 2, 0)
+    _m(f, 80, 380, r"1\,\text{cm}^3", INK, 34, 180); _m(f, 350, 380, r"1\,\text{dm}^3 = 1\,\text{l}", INK, 34, 320)
+    _m(f, 130, 60, r"1000 \cdot", HEAT, 40, 200)
+    return f.svg()
+
+
+def densities():
+    f = Fig("kal-dens", 520, "Tiheyksien pylväät yksikössä kg/m³: mänty 500, vesi 1000, alumiini 2700, rauta 7870, kulta 19 300.", size=34)
+    for i, (name, v, col) in enumerate((("mänty", 500, SAND_LIGHT), ("vesi", 1000, COLD_LIGHT), ("alumiini", 2700, ALUMINIUM), ("rauta", 7870, IRON), ("kulta", 19300, HEAT_LIGHT))):
+        y = 30 + i * 96
+        _t(f, 150, y + 34, name, INK, 32, 150, "end")
+        f.rect(165, y + 8, max(8, v * 300 / 19300), 52, col, INK, 3, 4)
+        _m(f, 175 + v * 300 / 19300, y + 34, f"{v:,}".replace(",", r"\,"), INK, 30, 130, "start")
+    return f.svg()
+
+
+def two_sizes():
+    f = Fig("kal-two-sizes", 400, "Pieni ja suuri rautapala: massa on erisuuri, tiheys sama.", size=34)
+    for x, s in ((60, 90), (320, 180)):
+        f.path(f"M{x},{300 - s} l30,-30 h{s} l-30,30 Z", IRON, INK, 3); f.path(f"M{x + s},{300 - s} l30,-30 v{s} l-30,30 Z", IRON, INK, 3)
+        f.rect(x, 300 - s, s, s, IRON, INK, 3, 0)
+    _t(f, 120, 370, "pieni", INK, 36, 180); _t(f, 430, 370, "suuri", INK, 36, 180)
+    return f.svg()
+
+
+FIGURES.update({"m-rho-v": m_rho_v, "units": units, "densities": densities, "two-sizes": two_sizes})

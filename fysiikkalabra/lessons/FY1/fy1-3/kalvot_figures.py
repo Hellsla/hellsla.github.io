@@ -13,8 +13,12 @@ def _page():
 
 
 def title():
-    """The page's opening illustration."""
-    return _page().hero()
+    """The page's opening illustration, its sky and ground continued so that it fills the title slide's box."""
+    art = _page().hero()
+    label = re.search(r'aria-label="[^"]*"', art).group(0)
+    body = art[art.index(">") + 1:art.rindex("</svg>")]
+    return (f'<svg data-style="house" viewBox="0 0 1200 1134" role="img" {label}><rect width="1200" height="600" fill="#f6f1e6"/>'
+            f'<rect y="600" width="1200" height="534" fill="#f6f1e6"/><svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
 
 
 def errors():
@@ -74,3 +78,126 @@ def scale():
 
 
 FIGURES = {"title": title, "errors": errors, "range": range_, "ball": ball, "scale": scale}
+
+
+# --- figures for slides that had only text (teacher 2026-12-23: at most two slides without a picture per chapter)
+from figlib import Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, HOT, GOOD, GOOD_LIGHT, RULE, IRON, ALUMINIUM, SAND_LIGHT
+
+
+def _t(f, x, y, s, col=INK, size=34, w=300, anchor="middle"):
+    """Plain words as a label."""
+    f.tex(x, y, r"\text{%s}" % s, anchor, col, size, w)
+
+
+def _m(f, x, y, tex, col=INK, size=34, w=300, anchor="middle"):
+    f.tex(x, y, tex, anchor, col, size, w)
+
+
+def _watch(f, x, y, r=50, deg=120):
+    import math
+    f.circle(x, y, r, WHITE, INK, 4); f.rect(x - 9, y - r - 16, 18, 14, INK, None, 0, 3)
+    f.line(x, y, x, y - r + 12, INK, 4)
+    f.line(x, y, x + (r - 16) * math.sin(math.radians(deg)), y - (r - 16) * math.cos(math.radians(deg)), HEAT, 4)
+    f.circle(x, y, 5, INK)
+
+
+def _dots(f, y, lo, hi, values, col=COLD, step=None, fmt=None, x0=40, x1=560, r=11):
+    """A value axis from lo to hi with one dot per value; X is returned for more marks."""
+    X = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+    f.arrow(x0 - 20, y, x1 + 30, y, INK, 4, 16)
+    if step:
+        v = lo
+        while v <= hi + 1e-9:
+            f.line(X(v), y - 8, X(v), y + 8, INK, 3)
+            _m(f, X(v), y + 40, (fmt or "{:g}").format(v).replace(".", "{,}"), INK, 30, 100)
+            v += step
+    seen = {}
+    for v in values:
+        k = seen.get(round(v, 3), 0); seen[round(v, 3)] = k + 1
+        f.circle(X(v), y - 2 * r * k - r, r, col, WHITE, 2)
+    return X
+
+
+def _ruler(f, x, y, w, n, h=46, labels=()):
+    f.rect(x, y, w, h, SAND_LIGHT, INK, 3, 4)
+    for i in range(n + 1):
+        xi = x + i * w / n
+        f.line(xi, y, xi, y + (h * 0.55 if i % 5 == 0 else h * 0.32), INK, 2)
+    for frac, s in labels:
+        _m(f, x + frac * w, y + h + 30, s, INK, 30, 200)
+
+
+def watches():
+    f = Fig("kal-watches", 420, "Kymmenen sekuntikelloa näyttää hieman eri aikoja.", size=34)
+    for k, deg in enumerate((112, 125, 130, 118, 122, 135, 116, 128, 121, 133)):
+        _watch(f, 70 + (k % 5) * 115, 110 + (k // 5) * 170, 46, deg)
+    _t(f, 300, 396, "sama kuula, kymmenen ajanottoa", MUTED, 30, 560)
+    return f.svg()
+
+
+def truth():
+    f = Fig("kal-truth", 340, "Aika-akselilla oikea arvo ja mitattu arvo; niiden väli on mittausvirhe.", size=34)
+    X = _dots(f, 200, 0, 10, ())
+    f.circle(X(4), 200, 14, GOOD, WHITE, 3); f.circle(X(7), 200, 14, HEAT, WHITE, 3)
+    _t(f, X(4), 150, "oikea arvo", GOOD, 34, 240); _t(f, X(7), 250, "mitattu", HEAT, 34, 200)
+    f.line(X(4), 96, X(7), 96, INK, 4); f.line(X(4), 82, X(4), 110, INK, 4); f.line(X(7), 82, X(7), 110, INK, 4)
+    _t(f, (X(4) + X(7)) / 2, 56, "mittausvirhe", INK, 34, 260)
+    return f.svg()
+
+
+def outlier():
+    f = Fig("kal-out", 320, "Mittaustulosten pisteet ovat ryhmässä, yksi on selvästi kauempana: karkea virhe.", size=34)
+    X = _dots(f, 190, 0, 10, (2.6, 3, 3, 3.4, 3.8))
+    f.circle(X(8.8), 179, 13, HOT, WHITE, 2); f.circle(X(8.8), 179, 26, "none", HOT, 4)
+    _t(f, X(3.2), 270, "muut", INK, 34, 160); _t(f, X(8.8), 270, "karkea virhe?", HOT, 32, 260)
+    return f.svg()
+
+
+def shifted():
+    f = Fig("kal-shift", 320, "Koko pisteryhmä on siirtynyt oikean arvon vasemmalle puolelle: systemaattinen virhe.", size=34)
+    X = _dots(f, 200, 0, 10, (2.6, 3, 3, 3.4, 3.8))
+    f.line(X(6.5), 80, X(6.5), 220, GOOD, 5, "10 8")
+    _t(f, X(6.5), 50, "oikea arvo", GOOD, 34, 240); _t(f, X(3.2), 270, "kaikki tulokset", INK, 34, 320)
+    return f.svg()
+
+
+def targets():
+    f = Fig("kal-targets", 640, "Neljä maalitaulua: osumat tiiviisti keskellä, tiiviisti sivussa, hajallaan keskikohdan ympärillä ja hajallaan sivussa.", size=34)
+    tight, wide = ((0, 0), (8, 6), (-7, 4), (4, -8), (-5, -6)), ((0, 0), (44, 30), (-40, 22), (24, -46), (-30, -34))
+    for k, (name, pts, dx) in enumerate((("tarkka ja oikea", tight, 0), ("tarkka, sivussa", tight, 48), ("hajanainen, oikea", wide, 0), ("hajanainen, sivussa", wide, 34))):
+        cx, cy = 150 + (k % 2) * 300, 130 + (k // 2) * 320
+        for r, col in ((110, WHITE), (74, COLD_LIGHT), (38, WHITE)):
+            f.circle(cx, cy, r, col, INK, 3)
+        for x, y in pts:
+            f.circle(cx + dx + x * 0.9, cy - dx * 0.6 + y * 0.9, 9, HEAT, WHITE, 2)
+        _t(f, cx, cy + 150, name, INK, 30, 300)
+    return f.svg()
+
+
+def relative():
+    f = Fig("kal-rel", 380, "Sama 0,5 mm:n epävarmuus on pieni metrin mittauksessa ja suuri millimetrin paksuisessa langassa.", size=34)
+    _ruler(f, 30, 60, 540, 20, 50)
+    _m(f, 300, 160, r"1\,\text{m} \pm 0{,}5\,\text{mm}: \ \text{pieni}", GOOD, 34, 520)
+    f.line(30, 250, 570, 250, IRON, 26)
+    _m(f, 300, 320, r"\text{lanka } 1\,\text{mm} \pm 0{,}5\,\text{mm}: \ \text{suuri}", HEAT, 34, 560)
+    return f.svg()
+
+
+def sixtimes():
+    f = Fig("kal-six", 340, "Kuusi ajanottoa 3,07–3,31 s akselilla; keskiarvo 3,18 s ja vaihteluvälin puolikas 0,12 s.", size=34)
+    X = _dots(f, 210, 3.0, 3.4, (3.12, 3.25, 3.07, 3.31, 3.19, 3.15), step=0.1, fmt="{:.1f}")
+    f.line(X(19.09 / 6), 120, X(19.09 / 6), 222, GOOD, 5)
+    _m(f, X(19.09 / 6), 92, r"\bar{t}", GOOD, 40, 60)
+    f.line(X(3.07), 280, X(3.31), 280, HEAT, 4); f.line(X(3.07), 268, X(3.07), 292, HEAT, 4); f.line(X(3.31), 268, X(3.31), 292, HEAT, 4)
+    _m(f, X(3.19), 320, r"2\,\Delta t", HEAT, 34, 120)
+    return f.svg()
+
+
+def threetimes():
+    f = Fig("kal-three", 320, "Kolme ajanottoa 4,2 s, 4,4 s ja 4,6 s akselilla.", size=34)
+    _dots(f, 190, 4.0, 4.8, (4.2, 4.4, 4.6), step=0.2, fmt="{:.1f}")
+    _m(f, 300, 300, r"t\ (\text{s})", INK, 34, 160)
+    return f.svg()
+
+
+FIGURES.update({"watches": watches, "truth": truth, "outlier": outlier, "shifted": shifted, "targets": targets, "relative": relative, "sixtimes": sixtimes, "threetimes": threetimes})

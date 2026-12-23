@@ -1,5 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"): the chapter's diagrams redrawn with
 large labels for the classroom screen. Values are the page's."""
+import re
 import pathlib
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, COLD, HEAT, GOOD, RULE, SAND_LIGHT
@@ -43,8 +44,12 @@ def _num(v): return f"{v:g}".replace(".", "{,}")
 
 
 def title():
-    """The page's opening illustration."""
-    return _page().hero()
+    """The page's opening illustration, its sky and ground continued so that it fills the title slide's box."""
+    art = _page().hero()
+    label = re.search(r'aria-label="[^"]*"', art).group(0)
+    body = art[art.index(">") + 1:art.rindex("</svg>")]
+    return (f'<svg data-style="house" viewBox="0 0 1200 1134" role="img" {label}><rect width="1200" height="600" fill="#1f2933"/>'
+            f'<rect y="600" width="1200" height="534" fill="#1f2933"/><svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
 
 
 def motion():
@@ -112,3 +117,116 @@ def voyager():
 
 
 FIGURES = {"title": title, "motion": motion, "graph": graph, "walker": walker, "s0": proportion, "voyager": voyager}
+
+
+# --- figures for slides that had only text (teacher 2026-12-23: at most two slides without a picture per chapter)
+from figlib import Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, HOT, GOOD, GOOD_LIGHT, RULE, IRON, ALUMINIUM, SAND_LIGHT
+
+
+def _t(f, x, y, s, col=INK, size=34, w=300, anchor="middle"):
+    """Plain words as a label."""
+    f.tex(x, y, r"\text{%s}" % s, anchor, col, size, w)
+
+
+def _m(f, x, y, tex, col=INK, size=34, w=300, anchor="middle"):
+    f.tex(x, y, tex, anchor, col, size, w)
+
+
+def _watch(f, x, y, r=50, deg=120):
+    import math
+    f.circle(x, y, r, WHITE, INK, 4); f.rect(x - 9, y - r - 16, 18, 14, INK, None, 0, 3)
+    f.line(x, y, x, y - r + 12, INK, 4)
+    f.line(x, y, x + (r - 16) * math.sin(math.radians(deg)), y - (r - 16) * math.cos(math.radians(deg)), HEAT, 4)
+    f.circle(x, y, 5, INK)
+
+
+def _dots(f, y, lo, hi, values, col=COLD, step=None, fmt=None, x0=40, x1=560, r=11):
+    """A value axis from lo to hi with one dot per value; X is returned for more marks."""
+    X = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+    f.arrow(x0 - 20, y, x1 + 30, y, INK, 4, 16)
+    if step:
+        v = lo
+        while v <= hi + 1e-9:
+            f.line(X(v), y - 8, X(v), y + 8, INK, 3)
+            _m(f, X(v), y + 40, (fmt or "{:g}").format(v).replace(".", "{,}"), INK, 30, 100)
+            v += step
+    seen = {}
+    for v in values:
+        k = seen.get(round(v, 3), 0); seen[round(v, 3)] = k + 1
+        f.circle(X(v), y - 2 * r * k - r, r, col, WHITE, 2)
+    return X
+
+
+def _ruler(f, x, y, w, n, h=46, labels=()):
+    f.rect(x, y, w, h, SAND_LIGHT, INK, 3, 4)
+    for i in range(n + 1):
+        xi = x + i * w / n
+        f.line(xi, y, xi, y + (h * 0.55 if i % 5 == 0 else h * 0.32), INK, 2)
+    for frac, s in labels:
+        _m(f, x + frac * w, y + h + 30, s, INK, 30, 200)
+
+
+def voyager_q():
+    f = Fig("kal-voyq", 320, "Aurinko ja Voyager 2 kaukana siitä. Ei mittakaavassa.", size=34)
+    f.circle(70, 150, 46, HEAT_LIGHT, HEAT, 4)
+    f.path("M500,130 h40 v40 h-40 Z", SAND_LIGHT, INK, 3); f.path("M500,136 q-26,14 0,28 Z", WHITE, INK, 3)
+    f.line(124, 150, 470, 150, INK, 4, "12 9")
+    _m(f, 290, 110, r"s = \ ?", INK, 40, 200)
+    _t(f, 70, 250, "Aurinko", INK, 34, 180); _t(f, 500, 250, "Voyager 2", INK, 34, 220)
+    _t(f, 290, 305, "ei mittakaavassa", MUTED, 30, 300)
+    return f.svg()
+
+
+def three_six():
+    f = Fig("kal-36", 330, "Kärry kulkee 6 m kolmessa sekunnissa; 9 sekunnin matka on kysymys.", size=34)
+    X = lambda m: 40 + m * 28
+    f.line(20, 190, 580, 190, INK, 4)
+    for m in (0, 6, 18):
+        f.line(X(m), 180, X(m), 200, INK, 4)
+    for m, lab in ((0, r"0\,\text{m}"), (6, r"6\,\text{m}"), (18, r"?")):
+        _m(f, X(m), 236, lab, INK, 34, 110)
+    for m, t in ((0, r"0\,\text{s}"), (6, r"3\,\text{s}"), (18, r"9\,\text{s}")):
+        _m(f, X(m), 130, t, COLD, 34, 110)
+        f.rect(X(m) - 24, 152, 48, 24, COLD_LIGHT, COLD, 3, 5); f.circle(X(m) - 14, 182, 8, INK); f.circle(X(m) + 14, 182, 8, INK)
+    return f.svg()
+
+
+def up_down():
+    f = Fig("kal-ud", 470, "Paikka ajan funktiona: positiiviseen suuntaan suora nousee, vastakkaiseen suuntaan se laskee.", size=34)
+    a = _Ax(f, (0, 6), (0, 6), [2, 4], [2, 4], r"t", r"s")
+    a.line([(0, 1), (5.5, 5)], COLD, 5); a.line([(0, 5.5), (5.5, 1.5)], HEAT, 5)
+    _m(f, a.X(4.6), a.Y(5.7), r"v > 0", COLD, 36, 130); _m(f, a.X(4.6), a.Y(0.7), r"v < 0", HEAT, 36, 130)
+    return f.svg()
+
+
+def speed():
+    f = Fig("kal-speed", 300, "Muunnos: kilometriä tunnissa metreiksi sekunnissa jakamalla 3,6:lla.", size=34)
+    f.rect(30, 80, 200, 90, COLD_LIGHT, COLD, 3, 12); f.rect(370, 80, 200, 90, HEAT_LIGHT, HEAT, 3, 12)
+    _m(f, 130, 126, r"\text{km/h}", INK, 46, 190); _m(f, 470, 126, r"\text{m/s}", INK, 46, 190)
+    f.arrow(240, 100, 360, 100, INK, 5, 20); f.arrow(360, 160, 240, 160, INK, 5, 20)
+    _m(f, 300, 62, r":3{,}6", INK, 36, 150); _m(f, 300, 210, r"\cdot 3{,}6", INK, 36, 150)
+    return f.svg()
+
+
+def car90():
+    f = Fig("kal-car90", 320, "Auto ajaa nopeudella 90 km/h: kuinka pitkän matkan se kulkee sekunnissa?", size=34)
+    f.line(20, 220, 580, 220, INK, 5)
+    f.path("M80,190 v-40 l40,-40 h90 l40,40 h30 v40 Z", COLD_LIGHT, INK, 4); f.circle(130, 196, 24, INK); f.circle(240, 196, 24, INK)
+    f.arrow(300, 150, 460, 150, HEAT, 6, 24)
+    _m(f, 390, 110, r"90\,\text{km/h}", HEAT, 38, 260)
+    _m(f, 300, 280, r"1\,\text{s}: \ s = \ ?", INK, 38, 300)
+    return f.svg()
+
+
+def compare():
+    f = Fig("kal-cmp", 420, "Voyager 2:n etäisyys Auringosta ja Maasta: Maa kiertää Aurinkoa, joten etäisyys Maasta vaihtelee.", size=34)
+    f.circle(90, 210, 34, HEAT); f.circle(90, 210, 90, "none", MUTED, 3); f.circle(180, 210, 13, COLD, WHITE, 2)
+    f.circle(0 + 90, 120, 13, COLD_LIGHT, COLD, 3)
+    f.path("M510,190 h40 v40 h-40 Z", SAND_LIGHT, INK, 3)
+    f.line(124, 210, 500, 210, INK, 4, "12 9"); f.line(195, 212, 500, 220, COLD, 3, "6 6")
+    _t(f, 90, 345, "Maan rata", INK, 34, 220); _t(f, 525, 280, "luotain", INK, 34, 160)
+    _m(f, 330, 176, r"\text{Auringosta}", INK, 32, 240); _m(f, 330, 262, r"\text{Maasta}", COLD, 32, 200)
+    return f.svg()
+
+
+FIGURES.update({"voyager-q": voyager_q, "three-six": three_six, "up-down": up_down, "speed": speed, "car90": car90, "compare": compare})

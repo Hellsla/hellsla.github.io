@@ -13,8 +13,13 @@ def _page():
 
 
 def title():
-    """The page's opening illustration without the empty paper above and below, so it fills the title slide."""
-    return re.sub(r'viewBox="[^"]*"', 'viewBox="0 150 1200 300"', _page().hero(), count=1)
+    """The page's opening illustration in two rows (the galaxy below), so it fills the title slide's box."""
+    art = _page().hero()
+    label = re.search(r'aria-label="[^"]*"', art).group(0)
+    body = art[art.index(">") + 1:art.rindex("</svg>")]
+    return (f'<svg data-style="house" viewBox="0 0 600 615" role="img" {label}><rect width="600" height="615" fill="#f6f1e6"/>'
+            f'<svg x="0" y="10" width="600" height="232" viewBox="0 150 764 300">{body}</svg>'
+            f'<svg x="120" y="245" width="360" height="360" viewBox="796 108 384 384">{body}</svg></svg>')
 
 
 def cycle():
@@ -81,8 +86,8 @@ def stadium():
     f.line(cx, cy - 85, cx, cy + 85, WHITE, 3)
     f.add(f'<circle cx="{cx}" cy="{cy}" r="34" fill="none" stroke="{WHITE}" stroke-width="3"/>')
     f.circle(cx, cy, 8, HOT, WHITE, 2)
-    f.line(cx + 6, cy - 6, cx + 76, cy - 46, INK, 2.5)
-    f.tex(cx + 84, cy - 56, r"\text{ydin} \approx \text{herne}", "start", INK, 32, 210, True)
+    f.line(cx, cy - 10, cx, cy - 38, INK, 2.5)
+    f.tex(cx, cy - 58, r"\text{ydin} \approx \text{herne}", "middle", INK, 32, 230, True)
     f.tex(cx, cy + 60, r"\text{atomi} \approx \text{stadion}", "middle", INK, 32, 270, True)
     f.line(cx - 290, 380, cx + 290, 380, INK, 2.5)
     for x in (cx - 290, cx + 290): f.line(x, 368, x, 392, INK, 2.5)
@@ -165,3 +170,109 @@ def forces():
 
 
 FIGURES = {"title": title, "cycle": cycle, "axis": axis, "matter": matter, "stadium": stadium, "address": address, "objects": objects, "forces": forces}
+
+
+# --- figures for slides that had only text (teacher 2026-12-23: at most two slides without a picture per chapter)
+from figlib import Fig, INK, MUTED, WHITE, COLD, COLD_LIGHT, HEAT, HEAT_LIGHT, HOT, GOOD, GOOD_LIGHT, RULE, IRON, ALUMINIUM, SAND_LIGHT
+
+
+def _t(f, x, y, s, col=INK, size=34, w=300, anchor="middle"):
+    """Plain words as a label."""
+    f.tex(x, y, r"\text{%s}" % s, anchor, col, size, w)
+
+
+def _m(f, x, y, tex, col=INK, size=34, w=300, anchor="middle"):
+    f.tex(x, y, tex, anchor, col, size, w)
+
+
+def _watch(f, x, y, r=50, deg=120):
+    import math
+    f.circle(x, y, r, WHITE, INK, 4); f.rect(x - 9, y - r - 16, 18, 14, INK, None, 0, 3)
+    f.line(x, y, x, y - r + 12, INK, 4)
+    f.line(x, y, x + (r - 16) * math.sin(math.radians(deg)), y - (r - 16) * math.cos(math.radians(deg)), HEAT, 4)
+    f.circle(x, y, 5, INK)
+
+
+def _dots(f, y, lo, hi, values, col=COLD, step=None, fmt=None, x0=40, x1=560, r=11):
+    """A value axis from lo to hi with one dot per value; X is returned for more marks."""
+    X = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+    f.arrow(x0 - 20, y, x1 + 30, y, INK, 4, 16)
+    if step:
+        v = lo
+        while v <= hi + 1e-9:
+            f.line(X(v), y - 8, X(v), y + 8, INK, 3)
+            _m(f, X(v), y + 40, (fmt or "{:g}").format(v).replace(".", "{,}"), INK, 30, 100)
+            v += step
+    seen = {}
+    for v in values:
+        k = seen.get(round(v, 3), 0); seen[round(v, 3)] = k + 1
+        f.circle(X(v), y - 2 * r * k - r, r, col, WHITE, 2)
+    return X
+
+
+def _ruler(f, x, y, w, n, h=46, labels=()):
+    f.rect(x, y, w, h, SAND_LIGHT, INK, 3, 4)
+    for i in range(n + 1):
+        xi = x + i * w / n
+        f.line(xi, y, xi, y + (h * 0.55 if i % 5 == 0 else h * 0.32), INK, 2)
+    for frac, s in labels:
+        _m(f, x + frac * w, y + h + 30, s, INK, 30, 200)
+
+
+def powers():
+    f = Fig("kal-pow", 440, "Kaksi pientä pituutta kymmenpotenssimuodossa: protonin halkaisija 1,7·10⁻¹⁵ m ja Planckin pituus 1,6·10⁻³⁵ m.", size=34)
+    f.circle(300, 90, 62, HEAT_LIGHT, HEAT, 4)
+    _t(f, 300, 190, "protoni")
+    _m(f, 300, 240, r"1{,}7\cdot10^{-15}\,\text{m}", INK, 40, 420)
+    f.circle(300, 310, 7, INK)
+    _t(f, 300, 356, "Planckin pituus (laskettu)", INK, 34, 560)
+    _m(f, 300, 408, r"1{,}6\cdot10^{-35}\,\text{m}", INK, 40, 420)
+    return f.svg()
+
+
+def bigaxis():
+    f = Fig("kal-big", 280, "Kymmenpotenssien akseli kohdasta 10⁴ m kohtaan 10⁷ m, ja piste 4,2·10⁵ m.", size=34)
+    X = lambda e: 60 + (e - 4) * 160
+    f.arrow(30, 170, 585, 170, INK, 5, 18)
+    for e in (4, 5, 6, 7):
+        f.line(X(e), 156, X(e), 184, INK, 4); _m(f, X(e), 226, rf"10^{{{e}}}\,\text{{m}}", INK, 34, 150)
+    x = X(5.623)
+    f.circle(x, 170, 14, HEAT, WHITE, 3)
+    _m(f, x, 100, r"4{,}2\cdot10^{5}\,\text{m}", HEAT, 36, 320)
+    return f.svg()
+
+
+def atom():
+    f = Fig("kal-atom", 460, "Vetyatomi ja protoni kaaviona: atomin halkaisija noin 1,1·10⁻¹⁰ m, protonin noin 1,7·10⁻¹⁵ m. Ei mittakaavassa.", size=34)
+    f.circle(200, 210, 170, COLD_LIGHT, COLD, 4)
+    f.circle(200, 210, 9, HEAT)
+    f.circle(470, 210, 80, HEAT_LIGHT, HEAT, 4)
+    f.line(207, 204, 420, 148, MUTED, 3, "8 6"); f.line(207, 216, 420, 272, MUTED, 3, "8 6")
+    _t(f, 200, 416, "vetyatomi"); _t(f, 470, 330, "protoni", INK, 34, 200)
+    _t(f, 470, 436, "ei mittakaavassa", MUTED, 30, 260)
+    return f.svg()
+
+
+def lightyear():
+    f = Fig("kal-ly", 420, "Tähti neljän valovuoden päässä Maasta; valo kulkee matkan neljässä vuodessa.", size=34)
+    f.circle(80, 200, 36, COLD, WHITE, 3)
+    f.path("M520,150 l14,36 h38 l-30,23 l12,37 l-34,-22 l-34,22 l12,-37 l-30,-23 h38 Z", HEAT, INK, 3)
+    f.arrow(500, 200, 130, 200, HEAT, 5, 22)
+    _t(f, 80, 280, "Maa", INK, 34, 140); _t(f, 520, 290, "tähti", INK, 34, 140)
+    f.line(80, 340, 520, 340, INK, 4); f.line(80, 326, 80, 354, INK, 4); f.line(520, 326, 520, 354, INK, 4)
+    _m(f, 300, 386, r"4\ \text{valovuotta}", INK, 36, 340)
+    return f.svg()
+
+
+def sunearth():
+    f = Fig("kal-grav", 440, "Aurinko ja Maa: gravitaatio vetää kumpaakin toisiaan kohti yhtä suurella voimalla.", size=34)
+    f.circle(140, 210, 110, HEAT_LIGHT, HEAT, 4)
+    f.circle(490, 210, 42, COLD, INK, 3)
+    f.arrow(250, 210, 340, 210, INK, 7, 24); f.arrow(448, 210, 358, 210, INK, 7, 24)
+    _t(f, 140, 360, "Aurinko"); _t(f, 490, 290, "Maa", INK, 34, 140)
+    _t(f, 350, 160, "gravitaatio", INK, 34, 220)
+    _t(f, 300, 416, "ei mittakaavassa", MUTED, 30, 300)
+    return f.svg()
+
+
+FIGURES.update({"powers": powers, "bigaxis": bigaxis, "atom": atom, "lightyear": lightyear, "sunearth": sunearth})
