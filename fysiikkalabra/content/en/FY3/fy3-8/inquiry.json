@@ -124,7 +124,7 @@
         {
           "text": "Aino: The particles vibrate more strongly, and because it is easier for them to move apart than to be squeezed closer, their average distance grows.",
           "correct": true,
-          "feedback": "This fits the model. In the micro model the vibration gets stronger as the temperature rises, and the gaps between the particles grow in the same proportion as the whole rod, $\\Delta l/l_0 = \\alpha \\Delta T$. The vibration increases the average distance only because a swing away is longer than a swing closer. The simulation does not show this asymmetry, because it draws the vibration as symmetric; the Theory summary explains it."
+          "feedback": "This fits the model. In the micro model the vibration gets stronger as the temperature rises, and the gaps between the particles grow in the same proportion as the whole rod, $\\Delta l/l_0 = \\alpha \\Delta T$. The vibration increases the average distance only because a swing away is longer than a swing closer. The particle lattice of the simulation draws the vibration as symmetric, but the potential energy graph shows the asymmetry: the particle swings farther away than it comes closer, and the mean distance grows as the temperature rises."
         },
         {
           "text": "Cem: The particles vibrate more strongly by the same amount in both directions, and a larger swing takes up more space.",
@@ -141,15 +141,15 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Choose the substance, the initial length $l_0$ of the rod (measured at $20\\,{}^\\circ\\text{C}$) and the temperature $T$.",
-      "howto": "On the left is the micro model, on the right the rod and the $(T, \\Delta l)$ graph. The changes are drawn exaggerated a hundred times; the real changes are less than $0.3\\,\\%$. The particles do not get bigger, but their average distance grows. The thin straight lines in the graph are the lines of the other substances: the steepest is aluminium, the gentlest is borosilicate glass. The dashed line is the situation at $20\\,{}^\\circ\\text{C}$. *Speed* changes only the pace of the vibration, not the lengths.",
-      "model": "The readings are values from the model, in which the coefficient $\\alpha$ is assumed to be constant, not measurements of a real rod. In the micro model the particles vibrate equally far in both directions in the drawing, and their average distance is set directly from the formula $\\Delta l/l_0 = \\alpha \\Delta T$. So the model shows *that* the distance grows, but not *why*; the reason is in the Theory summary."
+      "howto": "On the left is the micro model, on the right the rod and the $(T, \\Delta l)$ graph, and below them the potential energy of a bond between two particles. The changes are drawn exaggerated a hundred times; the real changes are less than $0.3\\,\\%$. The particles do not get bigger, but their average distance grows. The thin straight lines in the graph are the lines of the other substances: the steepest is aluminium, the gentlest is borosilicate glass. The dashed line of the lattice and the rod is the situation at $20\\,{}^\\circ\\text{C}$. In the potential energy graph the horizontal line shows how close to and how far from each other the particles get, the moving ball is a particle and the red dashed line is the mean distance. *Speed* changes only the pace of the vibration, not the lengths.",
+      "model": "The readings are values from the model, in which the coefficient $\\alpha$ is assumed to be constant, not measurements of a real rod. In the micro model the particles vibrate equally far in both directions in the drawing, and their average distance is set directly from the formula $\\Delta l/l_0 = \\alpha \\Delta T$. The potential energy curve is asymmetric, so when the particles vibrate more, their mean distance grows. The graph is qualitative and the same for every substance."
     },
     {
       "id": "exp-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: only the temperature changes",
-      "intro": "Test prediction 1. The substance and the initial length are constant, and only the temperature is changed. Record the change in length at at least two temperatures, for example $70\\,{}^\\circ\\text{C}$ and $120\\,{}^\\circ\\text{C}$, and also try a freezing temperature, for example $-30\\,{}^\\circ\\text{C}$. Also watch what happens to the particles of the micro model and the gaps between them.",
+      "intro": "Test prediction 1. The substance and the initial length are constant, and only the temperature is changed. Record the change in length at at least two temperatures, for example $70\\,{}^\\circ\\text{C}$ and $120\\,{}^\\circ\\text{C}$, and also try a freezing temperature, for example $-30\\,{}^\\circ\\text{C}$. Also watch what happens to the particles of the micro model and the gaps between them, and which way the red dashed line of the potential energy graph moves as the temperature rises.",
       "initial": {
         "material": "teräs",
         "L0": 10,

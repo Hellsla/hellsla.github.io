@@ -137,7 +137,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "The simulation is a micro model of a gas: 80 particles move in the container and bounce off the walls. Explore freely what temperature and volume do to the particles and the pressure.",
-      "model": "The model is simplified: it is two-dimensional, the particles do not collide with each other, and all the particles have the same speed, determined by the temperature. When the particles move faster, they hit the wall more often and harder. When the container is smaller, they hit the wall more often. In both cases the pressure increases. The measured pressure varies a little around the theoretical value.",
+      "model": "The model is simplified: it is two-dimensional, the particles do not collide with each other. They have different speeds, and the temperature determines the mean speed. When the particles move faster, they hit the wall more often and harder. When the container is smaller, they hit the wall more often. In both cases the pressure increases. The measured pressure varies a little around the theoretical value.",
       "calc": "The pressure is a relative number (100 = $300\\,\\text{K}$ and 1.0 dm³). The *measured* pressure is calculated from the collisions of the particles with the wall during the last 1.5 seconds, so it varies a little; the *theory* is the value calculated by the model. *Speed* changes only the pace of the animation: the pressure is calculated in simulated time, so it does not change the measured value."
     },
     {
