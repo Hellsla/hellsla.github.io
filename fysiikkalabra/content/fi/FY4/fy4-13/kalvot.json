@@ -43,7 +43,7 @@
      ],
      "right": [{"fig": "kalvo/pair", "f": false}]},
 
-    {"type": "pohdi", "id": "pari", "title": "Ovatko T₁ ja T₂ voima ja vastavoima?",
+    {"type": "pohdi", "id": "pari", "title": "Ovatko $T_1$ ja $T_2$ voima ja vastavoima?",
      "left": [
        {"p": "Lanka vetää kärryä voimalla $\\qf{\\overline{T}_1}$ ja punnusta voimalla $\\qf{\\overline{T}_2}$, ja $\\qf{T_1} = \\qf{T_2}$ (kevyt lanka, kevyt ja kitkaton väkipyörä).", "f": false},
        {"p": "**Eivät ole.** Ne kuuluvat eri vuorovaikutuksiin: lanka ja kärry, lanka ja punnus."},
@@ -95,7 +95,7 @@
      "right": [{"fig": "kalvo/air-fbd", "f": false}],
      "notes": "Järkevyys: $\\qa{a} < g$, koska punnus kiihdyttää myös liukua. $\\qf{T}$ on pienempi kuin $m_2 g \\approx {n:air_G2:2}\\,\\text{N}$, ja erotus ${n:air_sum:2}\\,\\text{N}$ on $m_2 a$."},
 
-    {"type": "pohdi", "id": "raskas", "title": "Kärry on raskaampi. Miten a ja T muuttuvat?",
+    {"type": "pohdi", "id": "raskas", "title": "Kärry on raskaampi. Miten $a$ ja $T$ muuttuvat?",
      "left": [
        {"p": "Sama punnus $m_2 = 0{,}50\\,\\text{kg}$, ei kitkaa eikä ilmanvastusta, kevyt venymätön lanka, kevyt kitkaton väkipyörä.", "f": false},
        {"math": "m_1 = 0{,}50\\,\\text{kg}{:}\\; \\qa{a} \\approx {n:exp1-a-0.5:2}\\,\\text{m/s}^2,\\; \\qf{T} \\approx {n:exp1-T-0.5:2}\\,\\text{N}"},

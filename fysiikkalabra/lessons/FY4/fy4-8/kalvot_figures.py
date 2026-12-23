@@ -77,7 +77,7 @@ def valley_bars():
 
 
 def title():
-    f = Fig("kal48-title", 560, "Vuoristoradan vaunu laaksossa: huipulla potentiaalienergiaa, pohjalla liike-energiaa. "
+    f = Fig("kal48-title", 590, "Vuoristoradan vaunu laaksossa: huipulla potentiaalienergiaa, pohjalla liike-energiaa. "
             "Vastusvoimien työ pienentää mekaanista energiaa.", size=38)
     v = Valley(240, 360, 290, 210)
     v.draw(f, 320)
