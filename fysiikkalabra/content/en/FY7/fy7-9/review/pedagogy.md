@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ad7ac269f57b13c7
+CONTENT-HASH: 4d9ce72fa888f575
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+1. content/en/FY7/fy7-9/inquiry.json:60 (lessons/FY7/fy7-9/figures.py `_opt_peak`) — the 6000 K claim is a lone solid stem with a dot, so a sighted student may read it as a single spectral line; only the description says the new curve's shape is not drawn — draw a short peak arc around the dot, or mark it as the peak (huippu / peak).
+2. lessons/FY7/fy7-9/figures.py `_opt_peak` — the y axis is $I$, while the simulation and the theory graph use $M_\lambda$ — use $M_\lambda$.
 
 ## Checked
-- Read the whole packet (en) line by line: lesson text, every inquiry.json title, prompt, option, feedback, hint, model answer and criterion, exit ticket, sim-spec; no mistranslation, term slip or answer disclosed before commitment.
-- Learning path: hook (forge iron, thermal camera) is answered by Wien's law, the room-temperature infrared experiment and the Sun/skin comparison; goals of the slot (source, spectrum, black body) covered, nothing extra.
-- Predictions can be refuted: koe-1 (3 rows, lambda_max T) and koe-2 (300 K plus 600-900 K, visible share) test them; each wrong option's feedback repairs its misconception.
-- Simulation drawing change (sim.js graphics only): after captures at 300, 1000, 3000, 5800, 10000 K (390 and 1280 px) show readable axes, units, peak marker, visible band and glow colour with a text label, so colour is not the only carrier; no change to controls, text or values.
-- English sim capture at 390 px: readout, slider and select fit, labels translated.
-- Worked example staged one step per stage; Find-the-error and transfer task have progressive hints and mistake feedback; workload fits one lesson (two optional items marked).
-- Exit ticket tests the two core ideas (ordering by wavelength, 1/T scaling).
-- Language: reading level, case after number+unit, glossary terms consistent.
+- Option figures (390 px; fi also 1280 px): same grey 3000 K curve and same stem height in all four, only the peak position differs; no option is marked or favoured; legible, colour not alone (solid/dashed).
+- Each figure matches its option text, and koe-1 (966 and 483 nm) can refute the three wrong ones; feedback names the evidence or repairs the misconception.
+- Exit-ticket answer now says "speed $c = f\lambda$": correct.
+- English: since the previous PASS only the option figures and the exit-ticket phrase changed (git diff; lesson.md unchanged); option texts and feedback match the Finnish; learning path judged on the Finnish packet.
 - Exercise set not judged here (reviewed apart).

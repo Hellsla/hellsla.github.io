@@ -143,7 +143,7 @@ By the formula $B = \mu_0 \tfrac{N I}{l} = 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}
 ```
 
 ### Determining the magnetic flux density inside a coil
-The field is measured with a magnetic field sensor whose tip is placed at the centre of the coil, parallel to the axis. The current is varied with a power supply, and at each current the current and the reading $B$ of the sensor are recorded. When the measurements are plotted in an $(I, B)$ graph, for example with the Vernier Graphical Analysis program, a straight line $B = A I + B_0$ is fitted to them. According to the formula the slope is $A = \mu_0 \tfrac{N}{l}$, so the measurement gives an estimate for the permeability of free space, $\mu_0 = A l : N$. When the uncertainty of the slope is $\Delta A$ and that of the length $\Delta l$, the relative uncertainty of the result is estimated by adding the relative uncertainties of the factors: $\Delta \mu_0 : \mu_0 = \Delta A : A + \Delta l : l$. The constant term $B_0$ is usually small: it is affected by the zero point of the sensor and by the Earth's magnetic field.
+The field is measured with a magnetic field sensor whose tip is placed at the centre of the coil, parallel to the axis. The current is varied with a power supply, and at each current the current and the reading $B$ of the sensor are recorded. When the measurements are plotted in an $(I, B)$ graph, for example with the Vernier Graphical Analysis program, a straight line $B = k I + B_0$ is fitted to them. According to the formula the slope is $k = \mu_0 \tfrac{N}{l}$, so the measurement gives an estimate for the permeability of free space, $\mu_0 = k l : N$. When the uncertainty of the slope is $\Delta k$ and that of the length $\Delta l$, the relative uncertainty of the result is estimated by adding the relative uncertainties of the factors: $\Delta \mu_0 : \mu_0 = \Delta k : k + \Delta l : l$. The constant term $B_0$ is usually small: it is affected by the zero point of the sensor and by the Earth's magnetic field.
 
 ## Worked example
 A school coil has $600$ turns and its length is $15.0\,\text{cm}$. A current of $2.50\,\text{A}$ flows in the coil. How great is the magnetic flux density at the centre of the coil? How many times greater is it than the Earth's magnetic field of $50\,\mu\text{T}$? The coil is long compared with its width, and it has air inside it.
@@ -164,7 +164,7 @@ We are asked for the magnetic flux density $B$ at the centre of the coil and its
 ```latex
 \begin{aligned}
 &B = \mu_0 \frac{N I}{l} \\
-&k = \frac{B}{B_\text{Earth}}
+&\frac{B}{B_\text{Earth}}
 \end{aligned}
 ```
 
@@ -181,7 +181,7 @@ We are asked for the magnetic flux density $B$ at the centre of the coil and its
 &= 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} \\
 &\quad \cdot \frac{600 \cdot 2.50\,\text{A}}{0.150\,\text{m}} \\
 &= 0.012566\,\text{T} \\[6pt]
-&k = \frac{0.012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}} \\
+&\frac{B}{B_\text{Earth}} = \frac{0.012566\,\text{T}}{50 \cdot 10^{-6}\,\text{T}} \\
 &= 251.3
 \end{aligned}
 ```
@@ -206,4 +206,4 @@ Another mistake is to think that the field of a coil depends on the total number
 - The field of a long straight wire is $B = \tfrac{\mu_0 I}{2\pi r}$: it grows with the current and weakens as the distance grows.
 - Inside a long coil the field is almost uniform, $B = \mu_0 \tfrac{N I}{l}$. It depends on the turn density $N : l$ and the current. Outside, the field of the coil is like that of a bar magnet.
 - An iron core turns a coil into an electromagnet, whose field is many times stronger and which can be switched on and off.
-- By measuring $B$ as a function of the current and fitting a straight line, we get $\mu_0 = A l : N$ from the slope.
+- By measuring $B$ as a function of the current and fitting a straight line, we get $\mu_0 = k l : N$ from the slope.

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3671cd233f266635
+CONTENT-HASH: d193dd1452a7a774
+
 ## Blocking
 (none)
+
 ## Polish
-1. assets/sims/fy7/fy7-11/sim.js (all languages) — at A=70°, α₁=25° (flint, 390 px) the new beam glow lies under the α₁ label and the dashed normal, so the label reads a little worse than before — nudge the label away from the beam or keep the glow narrower near the entry point.
+- templates/inquiry.js:44 (seen in fy7-11 koe-2) — if the student records an incidence angle below the suggested range (α1 = 30°, A = 60°), the violet cell prints the literal word "null" (the sim now returns null when a colour cannot leave; verified in the fi preview). The listed angles 40°–80° are unaffected and the readout explains the case. Show a dash for null (shared template).
 
 ## Checked
-- Learning path: hook, retrieval, two predictions, sim, two experiments, theory, example, tasks, checks and exit ticket follow the slot's goals (dispersion, prism, rainbow); the opening question is answered only after the commitment.
-- Predictions can be refuted: experiment 1 (min 3, prediction reveal min 2, a1 and material locked) shows violet above red at every A; the feedback names the misconception (long wavelength = strong refraction; the prism colours the light).
-- Experiment 2 has a real result (a minimum of deviation) with a question; model values are called model values.
-- The staged example has one step per stage; the sine-vs-angle error item and the pool transfer task have hints and feedback for real mistakes.
-- Every inquiry.json title, option, feedback, hint and exit-ticket line read in this language: no mistranslation, no option gives the answer away before the student acts.
-- Sim change (drawing only): all eight after captures (390 and 1280 px) read clearly: prism, rays, screen, normals, A label and the 400-700 nm strip are legible; the total-reflection state (A=70°) still shows the ray turned back; colour is paired with the nm scale and the readout.
-- Workload fits one lesson (optional items marked).
+- Change since the previous PASS (git diff of lesson sources): sim.js now returns null instead of 0 for a colour that cannot leave the prism; nothing else in the en lesson changed.
+- The sim readout then states that some colours are reflected back and shows no false 0° deviation (code and preview).
+- On-load sim capture: prism, rays, labels, readout legible at 390 px; suggested experiment settings give numbers in both columns.
+- Learning path, predictions, experiments, staged example, checks and exit ticket are unchanged; opening question answered only after commitment.

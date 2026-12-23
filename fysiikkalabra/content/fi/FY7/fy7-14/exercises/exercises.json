@@ -55,19 +55,23 @@
       "choices": [
         {
           "text": "Kummassakin pinnassa, koska kalvon molemmin puolin on täsmälleen samaa ainetta eli ilmaa.",
+          "figure": "fy7-14/pick-both",
           "feedback": "Aine kalvon molemmin puolin on sama, mutta kääntyminen riippuu rajapinnan taitekertoimista. Vain pinta, jossa taitekerroin kasvaa, kääntää aallon, ja pintoja on kaksi eri laatua."
         },
         {
           "text": "Vain alapinnassa, koska valo heijastuu siinä pienemmän taitekertoimen ainetta vasten.",
+          "figure": "fy7-14/pick-low",
           "feedback": "Päinvastoin: kalvosta ilmaan (1,33 → 1,00) valo heijastuu pienemmän taitekertoimen ainetta vasten, ja silloin aalto ei käänny. Alapinnan heijastus säilyttää vaiheensa."
         },
         {
           "text": "Vain yläpinnassa, koska valo heijastuu siinä suuremman taitekertoimen ainetta vasten.",
+          "figure": "fy7-14/pick-up",
           "correct": true,
           "feedback": "Oikein: ilmasta kalvoon (1,00 → 1,33) valo heijastuu suuremman taitekertoimen ainetta vasten, ja silloin aalto kääntyy. Siksi yläpinnan heijastus saa puolen aallonpituuden siirtymän."
         },
         {
           "text": "Kummassakaan pinnassa, koska kohtisuoraan tuleva valo heijastuu suoraan takaisin.",
+          "figure": "fy7-14/pick-none",
           "feedback": "Kohtisuora tulo ei estä kääntymistä. Heijastus kääntää aallon aina, kun valo tulee suuremman taitekertoimen aineen rajapintaan, tulosuunnasta riippumatta."
         }
       ]
