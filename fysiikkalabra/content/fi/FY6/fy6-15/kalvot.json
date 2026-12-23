@@ -202,7 +202,7 @@
    "cols": "c64",
    "left": [
     {
-     "fig": "fy6-15/maadoitus",
+     "fig": "kalvo/maadoitus",
      "f": false
     }
    ],
@@ -276,7 +276,7 @@
    "cols": "c64",
    "left": [
     {
-     "fig": "fy6-15/vikavirtasuoja",
+     "fig": "kalvo/vikavirtasuoja",
      "f": false
     }
    ],
@@ -330,7 +330,7 @@
    ],
    "right": [
     {
-     "fig": "fy6-15/vaikutukset",
+     "fig": "kalvo/vaikutukset",
      "f": false
     }
    ],
