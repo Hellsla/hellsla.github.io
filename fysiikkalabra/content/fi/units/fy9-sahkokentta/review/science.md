@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 1777276cc9286287
+CONTENT-HASH: 0ddfbadf54edb39d
 
-Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); kolmas delta 0b27a439 → 10354317; muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 - Ei estäviä.
@@ -10,8 +10,6 @@ Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); kolmas delta 0b
 - Ei huomautettavaa.
 
 ## Checked
-- Tunnistuskaavio (S3): W = ½CU², nuolen nimiö W ja vaihtotekstin ”energiaa W” sopivat yhteen ja teorian kaavaan; E jää kentän voimakkuudelle.
-- Massasuhde: m_p/m_e = 1836 ≈ 1840 ja √1840 = 42,9 ≈ 43. Vanhaa arvoa 1800 ei jäänyt jaksoon.
-- Defibrillaattori: √(2 · 200 J / 140 µF) = 1690,3 V ≈ 1690 V, kolme numeroa kuten lähtöarvoissa. Q = 0,237 C ja ½QU = 200 J täsmäävät.
-- s5 a: 5,67 V · 0,142 A = 0,805 W ≈ 0,81 W. Muut tehot (0,44; 0,87; 0,99; 0,96; 0,57; 0,36 W) oikein, suurin yhä 0,989 W.
-- Kolmas delta, tiivis tunnistuskaavio: kondensaattorin energiassa nuoli on W ja kaava W = ½CU², E on vain kentän voimakkuus. Muutkin kuvat oikein: samanmerkkiset varaukset hylkivät, positiivisen varauksen voima on kentän suuntaan, kenttä osoittaa plussasta miinukseen, LED on päästösuunnassa. Kaikissa kolmessa asettelussa on samat tunnukset, kaavat ja vaihtoteksti (”vieressä” / ”Beside”), ja muu teoriasivu on ennallaan.
+- s3 c: pienimmän neliösumman suora tehtävän taulukosta (oma lasku): k = 353,73 pF·mm, b = 22,2 pF ja ε₀ = 8,84 · 10⁻¹² F/m. Uusi 353,7 on oikein. Kahdesta pisteestä luettu 353,8 ≈ 354 pF·mm kuvassa, ratkaisussa ja pisteytyksessä on eri menetelmä, eikä ristiriitaa ole.
+- s3 b, kuva katsottu (360 ja 1280 px): laput eivät enää peitä mittauspisteitä, suoraa eikä katkoviivajatketta. 22 pF on leikkauspisteen vieressä, pisteet (0,20; 93) ja (1,00; 376) ovat ympyröidyt.
+- s4 b: uusi sanamuoto kysyy samaa kuin ratkaisu: d = U/E_max = 12 kV / 3 MV/m ≈ 4 mm. Opettajan sivulla E ja F ovat edelleen eri nuolia ja elektronin voima kenttää vastaan.

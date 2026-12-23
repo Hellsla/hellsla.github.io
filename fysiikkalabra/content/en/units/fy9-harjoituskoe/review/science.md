@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 105ade46f1a8d9f9
+CONTENT-HASH: b3c5aea74ae8cce1
 
-Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 - Ei estäviä.
@@ -10,5 +10,6 @@ Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); muuta sisältö
 - Ei huomautettavaa.
 
 ## Checked
-- s3 d: f₁ = 343,2 / (4 · 1,31) = 65,496 Hz, 3f₁ = 196,49 Hz ≈ 196 Hz ja 5f₁ = 327,48 Hz ≈ 327 Hz. Parittomat kerrannaiset ja 65,5 Hz ennallaan ja oikein.
-- Muuttuneiden rivien luvut ja väitteet vastaavat suomenkielistä lähdettä.
+- s11 b, kuva katsottu: katkoviivat on katkaistu lukujen 10 ja 30 kohdalta, ja ne yhdistävät yhä samat hetket. B:n huipuissa e = 0, ja B:n laskevissa nollakohdissa (10 ja 30 ms) e on suurin, kuten e = −ΔΦ/Δt vaatii.
+- Pisteet: 4 · 2 + 3 · 2 + 3 · 2 = 20 ja 20 + 4 · 15 + 2 · 20 = 120. Vain merkintä muuttui.
+- Muuttuneet kohdat vastaavat suomenkielistä lähdettä: samat luvut, tunnukset ja väitteet.

@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3a61d7c78129107a
+CONTENT-HASH: 2ba5ca55fab78616
+
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 none
 
 ## Polish
-none
+- content/fi-easy/units/fy9-harjoituskoe/inquiry.json rivi 29 ja teacher.md (rivit 3, 19, 20, 31): pisteyksikkö on yhä vanhassa muodossa `$2$ p`, `$20$ p` jne., kun unit.md:ssä se on nyt `$2\,\text{p}$`.
 
 ## Checked
-Delta 2026-12-23 (7ab19d66..f4a2cd24). s3:n yläsävelet 196 ja 327 Hz, ei vanhoja arvoja jaksossa. Taivutus "renkaassa/renkaan".
+s11 b:n kuvaaja renderöity (suomenkielinen lähde; sama viivamuutos kaikissa kielissä): katkoviivat eivät enää kulje lukujen 10 ja 30 läpi ja yhdistävät kuvaajat luettavasti. Pistemerkinnät unit.md:n muutetuilla riveillä yhtenäiset.

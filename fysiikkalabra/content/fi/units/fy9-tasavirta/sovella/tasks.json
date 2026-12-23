@@ -919,7 +919,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$$\n\\begin{aligned}\nE &= 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 80\\,\\text{kg} \\cdot 25\\,\\text{K} \\\\\n&= 8{,}38\\,\\text{MJ} \\\\\n&= 2{,}33\\,\\text{kWh}\n\\end{aligned}\n$$"
+       "detail": "$$\n\\begin{aligned}\nW &= 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 80\\,\\text{kg} \\cdot 25\\,\\text{K} \\\\\n&= 8{,}38\\,\\text{MJ} \\\\\n&= 2{,}33\\,\\text{kWh}\n\\end{aligned}\n$$"
       },
       {
        "key": "reasonableness",

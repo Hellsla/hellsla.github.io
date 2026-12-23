@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 105ade46f1a8d9f9
+CONTENT-HASH: b3c5aea74ae8cce1
+
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] inquiry.json, Osa I:n johdanto ja kohtien otsikot — pisteet pelkkänä tekstinä ($2$ p, (2 p)), kun unit.md:ssä on nyt $2\,\text{p}$ — yhtenäistä, missä otsikko sallii LaTeXin.
 
 ## Checked
-- Delta 7ab19d66..f4a2cd24. Kieli en; vertailtu muuttuneet rivit fi-lähteeseen.
-- Tekstit: kerrannaiset 196 Hz ja 327 Hz.
-- Muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
+- Diffi fi-lähdettä vasten; s11-kuvaajat ja rakennetaulukko renderöity 390 ja 1280 px: ei yliviivattuja lukuja, p pysyy luvussa.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

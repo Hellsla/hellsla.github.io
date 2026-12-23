@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 2e3f70c904b3eb93
+CONTENT-HASH: e607297cfe22749a
+
+Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 none
@@ -8,4 +10,4 @@ none
 none
 
 ## Checked
-Delta 2026-12-23 (7ab19d66..f4a2cd24). Tunnistuskaavion kondensaattorin energia W (kuva S3, vaihtoteksti ja sen käännös): yhtenäinen teorian kanssa. Massasuhde 1840 valinnan ja virhearvon palautteessa. Defibrillaattorin vastaus 1690 V on ymmärrettävä eikä tehtävän muuhun ratkaisuun jää vanhaa 1,7 kV:tä. s5:n pisteytyksen 0,81 W. Kolmas delta (10354317, tiivis tunnistuskaavio): W. Kaikki kolme asettelua (350, 702 ja 1060 px): renderöidyt kaavanimiöt eivät mene päällekkäin. Tunnukset vastaavat jakson teoriaa, ja vaihtotekstit ovat ymmärrettäviä ("vieressä on kuva" sopii uuteen asetteluun). Teorian muu teksti ei muuttunut.
+s3:n kuvaaja (360 px ennen/jälkeen): 22 pF:n ja k:n laput eivät enää peitä mittauspisteitä tai katkoviivajatketta ja kuuluvat selvästi kohteeseensa. Sovitus laskettu tehtävän taulukosta: k = 353,73 pF·mm, vastaa kohtaa Hyväksytään myös. Kalastajatehtävän uusi kysymys on selkeä ja teacher.md:n kuvaviittaukset luettavia.
