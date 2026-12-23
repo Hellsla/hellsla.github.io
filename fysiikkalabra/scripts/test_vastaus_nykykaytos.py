@@ -65,6 +65,9 @@ def run_node(rows):
 
 def split_unit(typed):
     """number and the unit written after it, by the same reading as flParse; None when no unit follows (python mirror, only for the flag)."""
+    inv = re.match(r"^.*\d[.,]?\s+(1\s*/\s*\(?\s*(?:[^\W\d_]|°).*)$", typed)
+    if inv:
+        return inv.group(1).strip().rstrip(".").strip()
     m = re.match(r"^\s*(?:[^\d+\-−–.,=≈]*[=≈]\s*)?[+\-−–]?\s*[\d.,]+(?:\s*(?:[eE]\s*[+\-−]?\d+|(?:[·⋅×xX*]|\\cdot|\\times)\s*10\s*\^\s*\{?\s*[+\-−]?\d+\s*\}?))?\s*(.*)$", re.sub(r"(\d)[ \u00a0\u2009\u202f]+(?=\d)", r"\1", typed.replace("\u00a0", " ").replace("\u2009", " ").replace("\u202f", " ")))
     return (m.group(1).strip().rstrip(".").strip() or None) if m else None
 
@@ -72,7 +75,7 @@ def split_unit(typed):
 def flag_of(x):
     """the unit case of a row, from the proposed unit table of yksikot.py and not from virhe.js (see the docstring)."""
     tu = split_unit(x["typed"])
-    if not tu or not x["unit"] or re.match(r"[\d.,/:*·⋅×^+\-=⁺⁻⁰¹²³⁴⁵⁶⁷⁸⁹]", tu):   # no unit, or what follows is not a unit (2/3, 2,5,3): not one number
+    if not tu or not x["unit"] or (not re.match(r"1\s*/\s*\(?\s*(?:[^\W\d_]|°)", tu) and re.match(r"[\d.,/:*·⋅×^+\-=⁺⁻⁰¹²³⁴⁵⁶⁷⁸⁹]", tu)):   # no unit, or what follows is not a unit (2/3, 2,5,3): not one number
         return ""
     k2, d2, f2 = yksikot.parse_unit(x["unit"])
     if k2 not in ("si", "offset"):
@@ -161,6 +164,21 @@ def table_of_units():
             expect(f"flUnit and yksikot agree: {u!r}", ok, f"js {js}, python {(k, d, f)}")
 
 
+# a unit that starts with a digit (or "· 10ⁿ"), written after the number: (typed, answer, unit, state). "2 1/2" and the like stay not-a-number.
+DIGIT_UNITS = [("0,023 1/a", 0.023, "1/a", "ok"), ("5 1/s", 5, "1/s", "ok"), ("3 1/m", 3, "1/m", "ok"), ("10 000 1/s", 10000, "1/s", "ok"),
+               ("5 1 / s", 5, "1/s", "ok"), ("4 1/s", 5, "1/s", "no"), ("51", 5, "1/s", "no"), ("5 1/m", 5, "1/s", "no"), ("5 1/banaani", 5, "1/s", "hint"),
+               ("2 1/2", 2, "1/s", None), ("2 1/2", 21, "", None), ("2 1/2", 10.5, "", None), ("2 1/(2)", 2, "", None), ("2 1/,5", 2, "", None), ("5/s", 5, "1/s", None),
+               ("3,18 10¹⁵ 1/s", 3.18, "10¹⁵ 1/s", "ok"), ("3,18 10^15 1/s", 3.18, "10¹⁵ 1/s", "ok"), ("4 10⁻⁸ kg/C", 4, "10⁻⁸ kg/C", "ok"),
+               ("1,24 · 10⁸ m/s", 1.24, "· 10⁸ m/s", "ok"), ("1,24·10⁸ m/s", 1.24, "· 10⁸ m/s", "ok"), ("1,6 · 10⁵", 1.6, "· 10⁵", "ok"),
+               ("3 10¹⁵ 1/s", 3.18, "10¹⁵ 1/s", "no"), ("10¹⁵ 1/s", 1, "10¹⁵ 1/s", None), ("2 1/2 10¹⁵ 1/s", 2, "10¹⁵ 1/s", None)]
+
+
+def digit_units():
+    got = run_node([{"typed": t, "answer": a, "tol": 0.02, "unit": u, "step": 0, "exact": 0} for t, a, u, _ in DIGIT_UNITS])
+    for (t, a, u, want), (_, state, mistake) in zip(DIGIT_UNITS, got):
+        expect(f"digit unit {t!r} for {a:g} {u!r} is {want}", state == want, f"got {(state, mistake)}")
+
+
 def write():
     old = load()
     rows = []
@@ -241,6 +259,7 @@ def main():
         return write()
     rows = table_layer()
     table_of_units()
+    digit_units()
     browser_layer(rows)
     if "--no-built" not in sys.argv:
         built_page_layer()

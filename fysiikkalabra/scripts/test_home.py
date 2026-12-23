@@ -24,8 +24,8 @@ For every language, from the pages that are actually in site/ (so nothing here h
     school-specific and says what is still planned,
     and links only chapters published in that language; a language without the course has the note
     #unavailable-<CODE> on its front page
-  - Käsitetakomo (teacher 2026-11-03, scripts/concept_cards.py): the card data is valid; the front page has no card
-    link (compact front page); a module page with cards has "Kertauspakkasi"; exactly the chapters with cards have "Kertaa luvun
+  - Käsitetakomo (teacher 2026-11-03, scripts/concept_cards.py): the card data is valid; the front page's only card
+    link is its shortcut (compact front page; B 409); a module page with cards has "Kertauspakkasi"; exactly the chapters with cards have "Kertaa luvun
     käsitteet" after the exit ticket (a definition list without JavaScript) and its "Käsitteet" stage; card terms are
     marked only in Teoriatiivistelmä; in a browser the card turns by keyboard, the marks go to localStorage
     ruukkilabra:kortit (three "Osasin" in a row leave the deck), the popover closes with Esc, the deck shows on the
@@ -363,7 +363,7 @@ for lang in i18n.languages():
     out = SITE if lang == i18n.SOURCE else SITE / lang
     has = bool(concept_cards.modules(concept_cards.data_lang(lang)))
     home = (out / "index.html").read_text()
-    expect(f"{lang}: kasitteet.html exists exactly when the language has cards, and the front page has no card link (teacher 2026-11-03, compact front page)", 'kasitteet.html' not in home and (out / "kasitteet.html").is_file() == has)
+    expect(f"{lang}: kasitteet.html exists exactly when the language has cards, and the front page's only card link is the shortcut (teacher 2026-11-03, compact front page; the search's shortcuts B 409)", 'kasitteet.html' not in re.sub(r'<ul class="shortcuts">.*?</ul>', '', home, flags=re.S) and (out / "kasitteet.html").is_file() == has)
     for code in curriculum:
         f = out / f"{code}.html"
         if not f.is_file(): continue

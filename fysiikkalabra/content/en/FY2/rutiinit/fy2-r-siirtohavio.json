@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "nimi": "Transmission loss",
+ "variantit": {
+  "perille": {
+   "tilanne": {
+    "sahko": "The electricity grid receives ${{e}}\\,\\text{MWh}$ of electrical energy from a power plant.",
+    "kaukolampo": "The district heating network receives ${{e}}\\,\\text{MWh}$ of thermal energy from a power plant."
+   },
+   "kysymys": "How much energy is delivered? Give the answer in megawatt hours.",
+   "kuva_alt": "Energy-flow diagram. In the electricity grid 96 % of the energy sent arrives and 4 % is lost. In the district heating network 91 % arrives and 9 % is lost.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E_\\text{sent}={{e}}\\,\\text{MWh}$ and the picture. Asked: the energy delivered $E_\\text{delivered}$.",
+    "**Principle.** Energy is conserved: the energy sent splits into the energy delivered and the transmission loss. The picture gives their shares of the energy sent.",
+    "**Formula.** The share that arrives is $\\eta$: $E_\\text{delivered}=\\eta E_\\text{sent}$",
+    "**Conversions.** From the picture $\\eta={{p}}\\,\\%$.",
+    "**Substitution.** $E_\\text{delivered}={{p}}\\,\\%\\cdot{{e}}\\,\\text{MWh}$",
+    "**Answer.** The given values have two figures, so the answer has {{sn}} significant figures: $E_\\text{delivered}\\approx{{a}}\\,\\text{MWh}$",
+    "**Reasonableness.** Most of the energy arrives, so the answer must be slightly smaller than ${{e}}\\,\\text{MWh}$: ${{a}}\\,\\text{MWh}$ is."
+   ]
+  },
+  "havio": {
+   "tilanne": {
+    "sahko": "The electricity grid receives ${{e}}\\,\\text{MWh}$ of electrical energy from a power plant.",
+    "kaukolampo": "The district heating network receives ${{e}}\\,\\text{MWh}$ of thermal energy from a power plant."
+   },
+   "kysymys": "How much energy is lost on the way? Give the answer in megawatt hours.",
+   "kuva_alt": "Energy-flow diagram. In the electricity grid 96 % of the energy sent arrives and 4 % is lost. In the district heating network 91 % arrives and 9 % is lost.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E_\\text{sent}={{e}}\\,\\text{MWh}$ and the picture. Asked: the transmission loss $E_\\text{loss}$.",
+    "**Principle.** Energy is conserved: the energy sent splits into the energy delivered and the transmission loss. The picture gives their shares of the energy sent.",
+    "**Formula.** $E_\\text{loss}=hE_\\text{sent}$, where $h$ is the share that is lost.",
+    "**Conversions.** From the picture $h={{h}}\\,\\%$. The shares in the picture are treated as exact.",
+    "**Substitution.** $E_\\text{loss}={{h}}\\,\\%\\cdot{{e}}\\,\\text{MWh}$",
+    "**Answer.** The energy sent has two figures, so the answer has {{sn}} significant figures: $E_\\text{loss}\\approx{{a}}\\,\\text{MWh}$",
+    "**Reasonableness.** The share lost is small, so the loss must be much smaller than the energy sent, ${{e}}\\,\\text{MWh}$: ${{a}}\\,\\text{MWh}$ is."
+   ]
+  },
+  "lahetys": {
+   "tilanne": {
+    "sahko": "The electricity grid delivers ${{d}}\\,\\text{MWh}$ of electrical energy to the users.",
+    "kaukolampo": "The district heating network delivers ${{d}}\\,\\text{MWh}$ of thermal energy to the users."
+   },
+   "kysymys": "How much energy must be fed into the network? Give the answer in megawatt hours.",
+   "kuva_alt": "Energy-flow diagram. In the electricity grid 96 % of the energy sent arrives and 4 % is lost. In the district heating network 91 % arrives and 9 % is lost.",
+   "ratkaisu": [
+    "**Given and asked.** Given: the energy delivered ${{d}}\\,\\text{MWh}$ and the picture. Asked: the energy fed into the network $E_\\text{sent}$.",
+    "**Principle.** Energy is conserved: the energy sent splits into the energy delivered and the transmission loss. The picture gives their shares of the energy sent.",
+    "**Formula.** The share that arrives is $\\eta$. Then $E_\\text{delivered}=\\eta E_\\text{sent}\\ \\Rightarrow\\ E_\\text{sent}=\\dfrac{E_\\text{delivered}}{\\eta}$",
+    "**Conversions.** From the picture $\\eta={{p}}\\,\\%$.",
+    "**Substitution.** $E_\\text{sent}=\\dfrac{ {{d}}\\,\\text{MWh} }{ {{p}}\\,\\% }$",
+    "**Answer.** The given values have two figures, so the answer has {{sn}} significant figures: $E_\\text{sent}\\approx{{a}}\\,\\text{MWh}$",
+    "**Reasonableness.** Part of the energy is lost on the way, so more must be fed in than the users receive (${{d}}\\,\\text{MWh}$): ${{a}}\\,\\text{MWh}$ is more."
+   ]
+  }
+ },
+ "virheet": {
+  "perille-haviot": "You calculated the loss. Use the share that arrives.",
+  "perille-jaettu": "You divided by the share. Only part of the energy sent arrives, so multiply the energy sent by the share.",
+  "havio-perille": "You calculated the energy delivered. The question is the loss, so use the share that is lost.",
+  "lahetys-kerrottu": "You multiplied the energy delivered by the share. More must be fed in than arrives, so divide by the share.",
+  "lahetys-havio-osuus": "You divided by the share that is lost. The energy delivered is the share that arrives, so divide by that share."
+ }
+}

@@ -34,7 +34,7 @@ a["fy8-10-L3-01"] = (3.016029 + M_N - 4.002603) * U_MEV   # He-4 -> He-3 + n: 0,
 a["fy8-10-L3-02"] = 4 * 7.074 - 2 * 2 * 1.112          # H-2 + H-2 -> He-4 from E_B/A: 28,296 - 4,448 = 23,848 MeV -> 23,85 MeV
 a["fy8-10-L3-03"] = 4190 * 1.00 * (80.0 - 20.0) / C ** 2 / 1e-12   # 1,00 kg of water cools by 60,0 K: Δm = 2,797e-12 kg -> 2,80 · 10⁻¹² kg
 # Level 3 additions: fission Q from masses (and from E_B/A), energy of 1,00 g; star with L = 1e28 W
-q_u = (235.043930 + M_N - 140.914411 - 91.926156 - 3 * M_N) * U_MEV   # n + U-235 -> Ba-141 + Kr-92 + 3n: 0,186033 u, 173,29 MeV
+q_u = (235.043930 + M_N - 140.914403 - 91.926173 - 3 * M_N) * U_MEV   # n + U-235 -> Ba-141 + Kr-92 + 3n: 0,186024 u, 173,28 MeV
 q_eb = 141 * 8.326 + 92 * 8.513 - 235 * 7.591          # same Q from the table's E_B/A: 173,28 MeV (rounded table values)
 n_u = 1.00e-3 / (235.043930 * U_KG)                    # nuclei in 1,00 g of U-235: 2,562e21
 a["fy8-10-L3-04"] = n_u * q_u * 1.602177e-13 / 1e10    # E = N Q = 7,113e10 J -> 7,11 · 10¹⁰ J
