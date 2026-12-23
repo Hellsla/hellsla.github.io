@@ -31,7 +31,7 @@ was signed in Paris on 21 November 2006. Today seven members (China, the Europea
 and the United States) work together there. As of November 2026, the start of research operation is planned for 2034.
 
 ```pysahdy
-WEST held a plasma for $1\,337\,\text{s}$. How many minutes is that, and is ITER part of the CEA?
+In February 2025 WEST held a plasma for $1\,337\,\text{s}$. How many minutes is that, and is ITER part of the CEA?
 ---
 $1\,337\,\text{s} / 60 \approx 22.3\,\text{min}$, which is over 22 minutes. ITER is not part of the CEA: it is a separate international organisation built next to the Cadarache centre.
 ```

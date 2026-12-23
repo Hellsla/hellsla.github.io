@@ -14,7 +14,7 @@ import hashlib, html as _h, json, pathlib, random, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from i18n import t as T
 import answers_shown, mathlayout
-import courses, objectives, lahtotaso, oikotiet
+import courses, objectives, lahtotaso, oikotiet, yo_index
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 VERSION = 1
@@ -1046,6 +1046,7 @@ def render(folder, inquiry, parts, md):
         else: inner = flow(items) + more
         if sid == "tarkista" and parts.get("selfassess"):   # Testaa ja arvioi (teacher 2026-11-10): the tasks first, then the goals' self-assessment, so the student assesses with the tasks' feedback in hand (the goals first until then, 2026-11-06)
             inner = inner + sa_goals_html(lid, inquiry, md, courses.lang_of(folder))   # no separate key: the chosen level's text shows under the scale (teacher 2026-11-06)
+        if sid == "tarkista": inner += yo_index.lesson_block(lid, T, esc)   # the YO task index closes Testaa ja arvioi (work queue 47.4, B 232-233 decision 3a); empty without verified rows
         if sid == cards_at: inner += parts["cards"]       # the chapter's concept cards close Esimerkit (teacher 2026-11-05)
         if sid == "ennusta":                           # the first prediction is always in view; the others wait in a closed box (teacher 2026-11-13, work queue 8h); the answers stay when it is closed
             fi = next((i for i, a in enumerate(items) if a["type"] == "choice" and not a.get("optional")), None)   # the first required prediction

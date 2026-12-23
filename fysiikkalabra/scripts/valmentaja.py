@@ -264,7 +264,7 @@ def page_body(T, index, course_page, lang=None, mini=None, topics=None):
     once by templates/valmentaja.js, so a change of tab resets nothing. The ids of the former page stay (coach-one, coach-mini, coach-heat,
     coach-areas, coach-steps, coach-mistakes, coach-path, coach-set, coach-data) and the old anchors #coach-path and #coach-mini open their view.
     Without the script it says so (plan 7.3)."""
-    tab = lambda k, sel: f'<button type="button" role="tab" id="coach-tab-{k}" aria-controls="coach-p-{k}" aria-selected="{"true" if sel else "false"}" data-tab="{k}"{"" if sel else " tabindex=-1"}>{T("coach.tab_" + {"train": "train", "know": "know", "plan": "plan"}[k])}</button>'
+    tab = lambda k, sel: f'<button type="button" role="tab" id="coach-tab-{k}" aria-controls="{"coach-path" if k == "plan" else "coach-p-" + k}" aria-selected="{"true" if sel else "false"}" data-tab="{k}"{"" if sel else " tabindex=-1"}>{T("coach.tab_" + {"train": "train", "know": "know", "plan": "plan"}[k])}</button>'
     mini_box = (f'<details class="coach-mini-box" id="coach-mini" data-mini="{_esc(json.dumps(mini, ensure_ascii=False))}"><summary>{T("coach.mini_h")}</summary><div class="coach-mini-body"></div></details>' if mini else '')
     return (f'<div class="coach-head"><h1>{T("coach.title")}</h1><a class="coach-setlink" id="coach-setlink" href="#asetukset">{T("coach.set_h")}</a></div>'
             f'<div class="coach" id="fy9-coach" data-t="{ui_json(T)}" data-diag="fy9-koe.html#testi-ohje">'

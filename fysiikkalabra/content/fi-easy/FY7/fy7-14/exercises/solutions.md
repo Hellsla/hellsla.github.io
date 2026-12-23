@@ -245,7 +245,7 @@ b) Vihreän aallonpituuden $529{,}2\,\text{nm}$ matkaero oli $1323\,\text{nm} = 
 
 c) Kun kalvon paksuus on paljon pienempi kuin aallonpituus, matkaero $2nd$ on lähes nolla kaikilla näkyvän valon aallonpituuksilla. Yläpinnan heijastus on kääntynyt, mutta alapinnan ei. Siksi heijastuneet aallot ovat vastakkaisessa vaiheessa kaikilla aallonpituuksilla ja heikentävät toisiaan.
 
-Kaikkia näkyvän valon aallonpituuksia heijastuu yhtä paljon, joten kalvo näyttää värittömältä. Heijastus on vähäinen: noin $2{,}0\,\%$, yhtä paljon kuin pelkästä vedestä. Paksummassa kohdassa voimakkaimmin heijastuva väri heijastuu noin $5{,}8\,\%$. Kalvo on siis tummempi kuin paksumpi, värikäs kohta, jossa vihreä heijastuu lähes kolminkertaisesti.
+Kaikkia näkyvän valon aallonpituuksia heijastuu yhtä paljon, joten kalvo näyttää värittömältä. Heijastus on vähäinen: noin $2{,}0\,\%$, yhtä paljon kuin pelkästä vedestä. Paksummassa kohdassa voimakkaimmin heijastuva väri heijastuu noin $5{,}7\,\%$. Kalvo on siis tummempi kuin paksumpi, värikäs kohta, jossa vihreä heijastuu lähes kolminkertaisesti.
 
 Täydellistä heikentymistä ei tule, koska ilma–öljy-rajapinnan heijastus (amplitudi noin $0{,}19$) on paljon voimakkaampi kuin öljy–vesi-rajapinnan (noin $0{,}05$).
 **Järkevyys:** Tarkistus: $2 \cdot 1{,}47 \cdot 360\,\text{nm} = 1058{,}4\,\text{nm} = 2 \cdot 529{,}2\,\text{nm}$. Paksuus on pienentynyt $450\,\text{nm} - 360\,\text{nm} = 90\,\text{nm}$. Tämä on neljäsosa aallonpituudesta öljyssä, $\dfrac{529{,}2\,\text{nm}}{4 \cdot 1{,}47} = 90{,}0\,\text{nm}$, koska matkaero pieneni puoli aallonpituutta ($2{,}5\lambda \to 2\lambda$). Kun kalvo ohenee vielä lisää, seuraava tumma kohta on arvolla $k = 1$ paksuudella $180\,\text{nm}$.

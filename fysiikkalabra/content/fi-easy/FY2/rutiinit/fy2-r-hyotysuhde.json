@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "nimi": "Hyötysuhde",
+ "variantit": {
+  "eta-energia": {
+   "tilanne": {
+    "moottori": "Sähkömoottori ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa. Se antaa hyötyenergiaa (energiaa, jonka haluamme saada) ${{ea}}\\,\\text{kJ}$.",
+    "laturi": "Laturi ottaa verkosta ${{eo}}\\,\\text{kJ}$ energiaa. Akkuun menee hyötyenergiaa (energiaa, jonka haluamme saada) ${{ea}}\\,\\text{kJ}$.",
+    "keitin": "Vedenkeitin ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa. Veteen menee lämpöenergiaa ${{ea}}\\,\\text{kJ}$. Tämä on hyötyenergiaa (energiaa, jonka haluamme saada)."
+   },
+   "kysymys": "Mikä on laitteen hyötysuhde prosentteina?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E_\\text{a}={{ea}}\\,\\text{kJ}$, $E_\\text{o}={{eo}}\\,\\text{kJ}$. Kysytty: hyötysuhde $\\eta$.",
+    "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa laitteeseen otetusta energiasta on hyötyä.",
+    "**Kaava.** $\\eta=\\dfrac{E_\\text{a}}{E_\\text{o}}$",
+    "**Muunnokset.** Ei tarvita, koska molemmat energiat ovat samassa yksikössä. Suhdeluku muutetaan prosenteiksi kertomalla se luvulla $100\\,\\%$.",
+    "**Laskeminen.** $\\eta=\\dfrac{ {{ea}}\\,\\text{kJ} }{ {{eo}}\\,\\text{kJ} }\\cdot100\\,\\%$",
+    "**Vastaus.** $\\eta={{a}}\\,\\%$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Hyötyenergia on pienempi kuin otettu energia. Siksi hyötysuhde on alle $100\\,\\%$."
+   ]
+  },
+  "eta-teho": {
+   "tilanne": {
+    "moottori": "Sähkömoottori ottaa tehon ${{po}}\\,\\text{W}$. Sen hyötyteho on ${{pa}}\\,\\text{W}$.",
+    "virtalahde": "Tietokoneen virtalähde ottaa tehon ${{po}}\\,\\text{W}$. Sen hyötyteho on ${{pa}}\\,\\text{W}$. Virtalähde antaa tietokoneelle sähköä.",
+    "laturi": "Laturi ottaa tehon ${{po}}\\,\\text{W}$. Sen hyötyteho on ${{pa}}\\,\\text{W}$."
+   },
+   "kysymys": "Mikä on laitteen hyötysuhde prosentteina?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P_\\text{a}={{pa}}\\,\\text{W}$, $P_\\text{o}={{po}}\\,\\text{W}$. Kysytty: hyötysuhde $\\eta$.",
+    "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa laitteeseen otetusta tehosta on hyötyä. Tätä osaa sanotaan hyötytehoksi.",
+    "**Kaava.** $\\eta=\\dfrac{P_\\text{a}}{P_\\text{o}}$",
+    "**Muunnokset.** Ei tarvita, koska molemmat tehot ovat samassa yksikössä. Suhdeluku muutetaan prosenteiksi kertomalla se luvulla $100\\,\\%$.",
+    "**Laskeminen.** $\\eta=\\dfrac{ {{pa}}\\,\\text{W} }{ {{po}}\\,\\text{W} }\\cdot100\\,\\%$",
+    "**Vastaus.** $\\eta={{a}}\\,\\%$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Hyötyteho on pienempi kuin laitteen ottama teho. Siksi hyötysuhde on alle $100\\,\\%$."
+   ]
+  },
+  "hyoty": {
+   "tilanne": {
+    "moottori": "Sähkömoottorin hyötysuhde on ${{eta}}\\,\\%$. Se ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa.",
+    "keitin": "Vedenkeittimen hyötysuhde on ${{eta}}\\,\\%$. Se ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa.",
+    "ledi": "LED-lampun hyötysuhde on ${{eta}}\\,\\%$. Se ottaa ${{eo}}\\,\\text{kJ}$ sähköenergiaa."
+   },
+   "kysymys": "Kuinka paljon hyötyenergiaa (energiaa, jonka haluamme saada) laite antaa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\eta={{eta}}\\,\\%$, $E_\\text{o}={{eo}}\\,\\text{kJ}$. Kysytty: hyötyenergia $E_\\text{a}$.",
+    "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa laitteeseen otetusta energiasta on hyötyä.",
+    "**Kaava.** $\\eta=\\dfrac{E_\\text{a}}{E_\\text{o}}\\ \\Rightarrow\\ E_\\text{a}=\\eta\\,E_\\text{o}$",
+    "**Muunnokset.** Muuta prosentti luvuksi. $1\\,\\%=0{,}01$, joten $\\eta={{eta}}\\cdot0{,}01$.",
+    "**Laskeminen.** $E_\\text{a}={{eta}}\\cdot0{,}01\\cdot{{eo}}\\,\\text{kJ}$",
+    "**Vastaus.** $E_\\text{a}={{a}}\\,\\text{kJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Hyötyenergian pitää olla pienempi kuin otettu energia ${{eo}}\\,\\text{kJ}$. Näin on."
+   ]
+  },
+  "otettu": {
+   "tilanne": {
+    "moottori": "Sähkömoottorin hyötysuhde on ${{eta}}\\,\\%$. Se antaa hyötyenergiaa (energiaa, jonka haluamme saada) ${{ea}}\\,\\text{kJ}$.",
+    "keitin": "Vedenkeittimen hyötysuhde on ${{eta}}\\,\\%$. Veteen menee lämpöenergiaa ${{ea}}\\,\\text{kJ}$. Tämä on hyötyenergiaa (energiaa, jonka haluamme saada).",
+    "ledi": "LED-lampun hyötysuhde on ${{eta}}\\,\\%$. Se antaa valoenergiaa ${{ea}}\\,\\text{kJ}$. Tämä on hyötyenergiaa (energiaa, jonka haluamme saada)."
+   },
+   "kysymys": "Kuinka paljon sähköenergiaa laite ottaa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\eta={{eta}}\\,\\%$, $E_\\text{a}={{ea}}\\,\\text{kJ}$. Kysytty: otettu energia $E_\\text{o}$.",
+    "**Periaate.** Hyötysuhde kertoo, kuinka suuri osa laitteeseen otetusta energiasta on hyötyä.",
+    "**Kaava.** $\\eta=\\dfrac{E_\\text{a}}{E_\\text{o}}\\ \\Rightarrow\\ E_\\text{o}=\\dfrac{E_\\text{a}}{\\eta}$",
+    "**Muunnokset.** Muuta prosentti luvuksi. $1\\,\\%=0{,}01$, joten $\\eta={{eta}}\\cdot0{,}01$.",
+    "**Laskeminen.** $E_\\text{o}=\\dfrac{ {{ea}}\\,\\text{kJ} }{ {{eta}}\\cdot0{,}01 }$",
+    "**Vastaus.** $E_\\text{o}={{a}}\\,\\text{kJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Otetun energian pitää olla suurempi kuin hyötyenergia ${{ea}}\\,\\text{kJ}$. Näin on."
+   ]
+  }
+ },
+ "virheet": {
+  "eta-kaanteinen": "Jako meni väärin päin. Hyötysuhde on hyötyenergia jaettuna otetulla energialla.",
+  "eta-haviot": "Laskit häviöiden osuuden. Häviöt ovat energia, josta ei ole hyötyä. Hyötysuhde on hyötyenergian osuus.",
+  "eta-suhdeluku": "Tulos on vielä suhdeluku. Muuta se prosenteiksi: kerro se luvulla $100\\,\\%$.",
+  "teho-kaanteinen": "Jako meni väärin päin. Hyötysuhde on hyötyteho jaettuna otetulla teholla.",
+  "teho-haviot": "Laskit häviöiden osuuden. Häviöteho on teho, josta ei ole hyötyä. Hyötysuhde on hyötytehon osuus.",
+  "teho-suhdeluku": "Tulos on vielä suhdeluku. Muuta se prosenteiksi: kerro se luvulla $100\\,\\%$.",
+  "hyoty-ei-prosentti": "Käytit prosenttilukua sellaisenaan. Muuta se ensin luvuksi: $1\\,\\%=0{,}01$.",
+  "hyoty-jaettu": "Jaoit otetun energian hyötysuhteella. Hyötyenergia on osa otetusta energiasta: $E_\\text{a}=\\eta\\,E_\\text{o}$.",
+  "hyoty-haviot": "Laskit häviöt. Kysymys on hyötyenergiasta. Se lasketaan näin: $E_\\text{a}=\\eta\\,E_\\text{o}$.",
+  "otettu-kerrottu": "Kerroit hyötyenergian hyötysuhteella. Otettu energia on suurempi kuin hyötyenergia: $E_\\text{o}=E_\\text{a}/\\eta$.",
+  "otettu-ei-prosentti": "Jaoit prosenttiluvulla. Muuta se ensin luvuksi: $1\\,\\%=0{,}01$."
+ }
+}

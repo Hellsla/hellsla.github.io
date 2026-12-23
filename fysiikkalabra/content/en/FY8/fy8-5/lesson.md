@@ -1232,7 +1232,7 @@ $$ and divide it by the energy difference:
 
 <!-- vaihe -->
 
-**Reasonableness.** The wavelength is in the range of visible light, and $656\,\text{nm}$ is the red line of the spectrum of hydrogen (chapter *Spectra reveal the energy levels of atoms*). The photon energy $1.9\,\text{eV}$ lies between the energies of photons of visible light, $1.6$–$3.3\,\text{eV}$. The transition $3\text{s} \to 2\text{p}$ would give the same line, because the energy of the initial state is the same.
+**Reasonableness.** The wavelength is in the range of visible light, and $656\,\text{nm}$ is the red line of the spectrum of hydrogen (chapter *Spectra reveal the energy levels of atoms*). The photon energy $1.9\,\text{eV}$ lies between the energies of photons of visible light, $1.7$–$3.3\,\text{eV}$. The transition $3\text{s} \to 2\text{p}$ would give the same line, because the energy of the initial state is the same.
 
 ## Common misconception
 Many think that an orbital is an orbit along which the electron goes round, or a shell inside which the electron stays. In the wave model the electron has no orbit, and the boundary of an orbital is an agreed probability boundary: outside the $90\,\%$ boundary the electron is detected on average in every tenth measurement. Another mistake is to think that the cloud arises because the electron whizzes so fast that its orbit blurs like the blades of a rotating fan. The cloud describes the distribution of the measurement results: a single measurement always gives one point, and the position of the electron between measurements cannot be described as a path.

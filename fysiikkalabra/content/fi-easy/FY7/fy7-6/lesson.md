@@ -45,6 +45,15 @@ Magneetin S-napaa työnnetään kohti kuparirengasta. Millainen on renkaan magne
 Se on S-napa. Renkaan läpi menevä vuo kasvaa. Induktiovirran kenttä vastustaa kasvua. Siksi rengas työntää magneettia pois.
 ```
 
+### Induktiovirran suunta kolmessa vaiheessa
+Joskus lähellä ei ole magneettia, jonka napoihin voisi verrata. Silloin virran suunta päätellään vuosta. Esimerkkinä on luvun *Sähkömagneettinen induktio* tanko, joka liukuu kiskoilla oikealle. Kiskojen vasemmat päät on yhdistetty vastuksella. Magneettikenttä osoittaa paperiin sisään.
+
+1. **Vuo ja sen muutos.** Kiskot, vastus ja tanko rajaavat silmukan. Sen läpi kulkee vuo paperiin sisään. Silmukan pinta-ala kasvaa, joten vuo kasvaa.
+2. **Induktiovirran kentän suunta.** Lenzin lain mukaan induktiovirran kenttä vastustaa kasvua. Siksi se osoittaa silmukan sisällä paperista ulos.
+3. **Virran suunta.** Käytä luvun *Virtajohtimen ja käämin magneettikenttä* oikean käden sääntöä. Osoita peukalo silmukan sisällä kentän suuntaan eli paperista ulos. Silloin koukistetut sormet kiertävät virran suuntaan. Virta kiertää silmukassa vastapäivään, eli tangossa se kulkee ylöspäin.
+
+Tulos sopii voimaan. Kenttä osoittaa paperiin sisään. Ylöspäin kulkevaan virtaan kohdistuu silloin voima vasemmalle (luku *Voima virtajohtimeen: sähkömoottori ja kaiutin*). Voima on siis liikettä vastaan. Jos vuo pienenisi, induktiovirran kenttä osoittaisi samaan suuntaan kuin alkuperäinen kenttä. Virta kiertäisi silloin toiseen suuntaan.
+
 ### Lenzin laki on energian säilymistä
 Miksi induktiovirta ei voisi auttaa muutosta? Kuvitellaan, että se auttaisi. Silloin lähestyvä magneetti vetäisi rengasta puoleensa. Magneetti kiihtyisi kohti rengasta, ja vuo muuttuisi yhä nopeammin. Induktiovirta kasvaisi, ja veto voimistuisi.
 
@@ -55,7 +64,7 @@ Siksi magneettia täytyy liikuttaa voimalla, joka tekee työtä renkaan vastusta
 ### Pyörrevirrat
 Induktiovirta ei tarvitse erillistä johdinsilmukkaa. Metallikappaleessa, esimerkiksi levyssä tai putken seinässä, virta voi kiertää suljettuna silmukkana. Kun magneettivuo muuttuu tällaisessa kappaleessa, metalliin syntyy suljettuja virtasilmukoita. Niitä sanotaan **pyörrevirroiksi**.
 
-Magneetti putoaa kupariputkessa. Magneetin alapuolella putken seinän läpi kulkeva vuo kasvaa, ja yläpuolella vuo pienenee. Lenzin lain mukaan alapuolinen pyörrevirta hylkii magneettia ja yläpuolinen vetää sitä. Molemmat jarruttavat putoamista.
+Magneetti putoaa kupariputkessa. Magneetin alapuolella putken poikkileikkauksen läpi kulkeva vuo kasvaa, ja yläpuolella vuo pienenee. Lenzin lain mukaan alapuolinen pyörrevirta hylkii magneettia ja yläpuolinen vetää sitä. Molemmat jarruttavat putoamista.
 
 Pyörrevirrat ovat sitä suurempia, mitä nopeammin magneetti liikkuu. Siksi myös jarruttava voima kasvaa vauhdin mukana. Lopulta jarruttava voima on yhtä suuri kuin magneetin paino. Silloin voimien summa on nolla, ja magneetti putoaa tasaisella vauhdilla.
 
@@ -116,7 +125,7 @@ käämiin indusoituva jännite :: e_\text{ka} = -N \frac{\Delta \Phi}{\Delta t}
 ```
 Kaavassa $e_\text{ka}$ on keskimääräinen induktiojännite (V) aikavälillä $\Delta t$, $N$ on silmukan kierrosten lukumäärä, $\Delta\Phi$ on magneettivuon muutos (Wb) ja $\Delta t$ on muutokseen kulunut aika (s). Kun vuo muuttuu tasaisesti, jännite on vakio. Silloin merkitään lyhyesti $e$. Miinusmerkki kertoo, että induktiovirran kenttä vastustaa vuon muutosta. Suuruus lasketaan ilman merkkiä. Suunta päätellään Lenzin laista.
 
-Energian säilyminen kertoo, mihin putoavan magneetin energia menee. Kun magneetti putoaa korkeuden $h$, sen potentiaalienergia pienenee määrän $mgh$. Osa tästä energiasta muuttuu liike-energiaksi. Loput muuttuu pyörrevirtojen kautta putken sisäenergiaksi $Q$:
+Energian säilyminen kertoo, mihin putoavan magneetin energia menee. Kun magneetti putoaa korkeuden $h$, sen potentiaalienergia pienenee määrän $mgh$. Osa tästä energiasta muuttuu liike-energiaksi. Loput muuttuu pyörrevirtojen kautta putken sisäenergiaksi $Q$. Ilmanvastus jätetään huomiotta:
 ```latex
 \begin{aligned}
 &mgh = \tfrac{1}{2} m v^2 + Q \\

@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 34d525bb41d97b98
+CONTENT-HASH: c73239ed5cba5398
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim-390 — the slider label "Koinsidensseja N" floats right of the Tauko button, not aligned with the other labels — align it left under the button row.
-- [Minor] sim 360–390 px — the image panel's y tick "−15" is close to the detector ring edge — nudge the panel or ticks a few px.
-- [Minor] inquiry Ennusta feedback — "kun $N$ oli $200$, $32\,\%$" could say "kasvaimen kautta kulki $32\,\%$ janoista" for fluency.
+- [Minor] sim-390 canvas — the y-axis tick "−15" sits on the detector ring, so its minus sign is faint (not from this delta) — shift the image panel and its ticks a few px right.
+- [Minor] lang sims.fy8-14.lukemat, two tumours — the share now counts lines through either tumour; "kasvaimen kautta kulkevia viivoja" could say "jonkin kasvaimen kautta".
 
 ## Checked
-- Before/after contact sheet of the simulation graphics (360, 390, 1280 px, five states): the new picture is clean and consistent, with the same data, labels, ticks and scale.
-- sim-t100-390 (running state, readout, controls, units in LaTeX); stage-ennusta-390-2 (the edited prediction cards, layout intact).
-- Delta text (inquiry.json feedback and model answer: "enää" to "yhä", the 32 % figure): units in LaTeX, decimal commas, Finnish natural and consistent with the model data shown in the sim readout.
-- Not opened: other captures, which the diff does not touch.
+- Delta: share of lines counted for both tumours, americium half-life 433 a, PET ratio 150 000–300 000.
+- fy8-14-sim-390, sim-t100-390, sim-t100-1280: controls and readout intact, units LaTeX, nothing overflows. The captures show one tumour only; the two-tumour change alters a number, not the layout.
+- theory-1280: the smoke-detector paragraph and the PET ratio sentence render cleanly with the range dash and thin-space thousands.
+- Captures match the current content hash (shots/stamp.txt). Other captures not opened; the diff does not touch them.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish (Selkeä suomi) 4 · accessibility 4

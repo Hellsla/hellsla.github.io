@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 07b337aa5130495a
+CONTENT-HASH: 55941dbd4c8fd1d8
 
 ## Blocking
+(none)
 
 ## Polish
-- assets/sims/fy7/fy7-2/sim.js (nopeusvalitsin-kuva, 390 px) — voimanimi $\overline{F}_\text{m}$ jää kenttäviivan nuolenkärjen päälle, ja valkoinen reunus tekee siitä vähän sotkuisen — siirrä nimi hieman sivuun tai pienennä nuolenkärkeä sen kohdalla (ei estä lukemista).
+- lessons/FY7/fy7-2/figures.py `_opt_radius` (Ennuste 2, 390 and 1280 px): the bottoms of the labels "rako" and "ilmaisin" are cut off; still readable. Raise the labels a few units or make the viewBox taller.
+- Same figures: the dashed original orbit is not labelled, and in the "radius stays the same" option it is completely hidden under the new one. A small "r" label would help.
+- Same figures: the field symbols are left out around every candidate orbit, so the "homogeneous" field looks patchy. A regular grid drawn under the orbits would be truer.
 
 ## Checked
-- Learning path: prerequisites (fy7-1, FY6 field and W = qU), hook answered by the spectrometer, slot goals only.
-- Predictions 1-3 are refutable by the sim (v end, d doubling, deflection 0); experiments lock the other parameters.
-- Sim after the drawing change at 390 and 1280 px: ennen/jalkeen captures (start, en route, hit, velocity selector, field into the page, H- ion with E); arrows, marks and labels legible, colour never alone (signs in the particle, arrows labelled).
-- Detector glow, wake and plate shading add no clutter and hide no reading; readout and controls unchanged.
-- Worked example staged one step per stage; exit ticket tests the core idea.
-- Phone captures: nothing clipped; 1280 px lab layout reads well.
-- Suomi: kieliasu ja sanasto (magneettinen voima, nopeusvalitsin, massaspektrometri) kunnossa.
+- Read the packet's lesson text, then every activity of inquiry.json and the exit ticket: learning path from the carbon-14 hook to r = mv/(|q|B), selector and spectrometer matches the slot; refutable predictions, one variable changed per experiment, staged example, misconception-based distractors.
+- New Ennuste 2 option figures (390 and 1280 px): same slit, field and dashed reference in all four, only the new radius (r/2, r, 2r, 4r, to scale) differs; bending direction correct for a proton, B out of the page. No verdict, and the gaps in the field symbols are identical in all four, so no answer is disclosed. Colour is not the only cue (dashed against solid).
+- Two-by-two at 1280 px, one column at 390 px; workload hardly changes.
+- Not reopened: captures of unchanged theory, example and simulation views.
