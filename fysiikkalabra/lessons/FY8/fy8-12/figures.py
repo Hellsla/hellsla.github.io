@@ -154,7 +154,7 @@ def gm():
     f.line(140, 170, 520, 170, GAMMA, 2.5)                   # the wire (anode)
     f.tex(120, 86, r"\text{ikkuna}", "middle")
     f.tex(300, 86, r"\text{metalliseinä}\ (-)", "middle")
-    f.tex(479, 196, r"\text{lanka}\ (+)", "start", GAMMA, bg=True)
+    f.tex(472, 196, r"\text{lanka}\ (+)", "start", GAMMA)
     # the beta particle, the first ion pair and the avalanche at the wire
     f.arrow(20, 140, 196, 152, BETA, 3, 14)
     f.tex(40, 116, r"\beta", "middle", BETA, size=28)
@@ -169,7 +169,7 @@ def gm():
     f.rect(500, 124, 80, 46, WHITE, INK, 2.5, 6)
     f.rect(510, 132, 60, 30, COLD_LIGHT, INK, 1.5, 3)
     f.tex(540, 98, r"\text{laskuri}", "middle")
-    f.line(300, 230, 300, 290, INK, 2.5); f.line(300, 290, 410, 290, INK, 2.5); f.line(420, 290, 592, 290, INK, 2.5); f.line(592, 290, 592, 147, INK, 2.5); f.line(592, 147, 580, 147, INK, 2.5)
+    f.line(300, 230, 300, 290, INK, 2.5); f.line(300, 290, 410, 290, INK, 2.5); f.line(420, 290, 582, 290, INK, 2.5); f.line(582, 290, 582, 147, INK, 2.5); f.line(582, 147, 573, 147, INK, 2.5)
     f.line(410, 282, 410, 298, INK, 3); f.line(420, 276, 420, 304, INK, 3)
     f.tex(300, 316, r"U \approx 500\,\text{V}", "start")
     return f.svg()

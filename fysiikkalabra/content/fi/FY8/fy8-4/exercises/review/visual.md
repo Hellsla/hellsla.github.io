@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 497bb1f2bf6911f7
+CONTENT-HASH: aac0725e1d1b7540
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] solutions.md fy8-4-L3-05 (task 4-25), Järkevyys — the calculation inside parentheses is set as its own block, leaving "(" at a line end and "), ja aallonpituus" starting a line (390 and 1280 px) — make it a sentence of its own: "Fotonin energia on $E = …$."
+- [Minor] solutions.md fy8-4-L3-05, same paragraph — "mikä on saman suuruusluokan" reads awkwardly — "eli muutokset ovat samaa suuruusluokkaa".
 
 ## Checked
-- Delta: the X-ray photon task text (chapter title in quotation marks, no literal asterisks) and the changed lines of the solutions, captured at 390 px from the rebuilt Finnish page with every level and solution open (snip-ex4-fi).
-- Layout and typography of the surrounding solution blocks intact; no KaTeX errors, page width 390.
+- Delta: the seven new mistake feedbacks (4-12, 4-14 and two level 3 tasks), each triggered with its wrong value and captured at 390 and 1280 px from the built Finnish page.
+- The changed Järkevyys blocks of L2-04 (power) and L3-05 (momentum triangle) at 390 and 1280 px.
+- contact-6 and contact-7 for the surrounding layout of levels 1–3.
+- No KaTeX errors; page width 390 and 1280.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5
