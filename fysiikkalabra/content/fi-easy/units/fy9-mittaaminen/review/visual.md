@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 57bc92c55ae4c114
+CONTENT-HASH: 62e6c44a37705d9a
 
 Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
@@ -7,7 +7,7 @@ Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 None.
 
 ## Polish
-- [Minor] fi sovella/solutions.md s1 a: "joten nopeus on epävarma noin $0{,}1\,\text{m/s}$" is stiff. Fix: "joten nopeuden epävarmuus on noin $0{,}1\,\text{m/s}$".
+None.
 
 ## Checked
-- Changed lines of the delta for this unit and language (diff only; no chapter page re-inspected).
+- Changed lines of both delta commits for this unit and language (diff only; no chapter page re-inspected).

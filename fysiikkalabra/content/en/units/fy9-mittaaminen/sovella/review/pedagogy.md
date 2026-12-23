@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 42db537a0c191049
+CONTENT-HASH: 94c9fbc48d547573
 
 Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
@@ -7,7 +7,8 @@ Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 None.
 
 ## Polish
-- s10 c model answer (solutions.md): say that the row t = 2 s is also the starting point of the braking line, as the criterion now does.
+None.
 
 ## Checked
 s1 a numbers and justification, s5 a five shortcomings (task, rubric, solution), s10 c rubric against table and part a.
+The follow-up wording changes (commit b092206e) re-reviewed.

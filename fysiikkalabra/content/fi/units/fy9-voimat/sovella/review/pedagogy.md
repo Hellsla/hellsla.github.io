@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 32ba6f596164b6c3
+CONTENT-HASH: 0d4d93d9e9f129a9
 
 Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
@@ -11,3 +11,4 @@ None.
 
 ## Checked
 s4 b model answer on glare ice agrees with s4 a, d and the rubric.
+The follow-up wording changes (commit b092206e) re-reviewed.

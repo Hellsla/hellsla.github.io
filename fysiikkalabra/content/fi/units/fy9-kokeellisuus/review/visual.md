@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f705600b8c2eabcd
+CONTENT-HASH: 38325c9368d025e8
 
 Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
@@ -7,7 +7,7 @@ Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 None.
 
 ## Polish
-- [Minor] en circuit aria-label (s9): "the junction of the voltmeter" is unidiomatic. Fix: "between the battery and the junction with the voltmeter".
+None.
 
 ## Checked
-- Changed lines of the delta for this unit and language (diff only; no chapter page re-inspected).
+- Changed lines of both delta commits for this unit and language (diff only; no chapter page re-inspected).
