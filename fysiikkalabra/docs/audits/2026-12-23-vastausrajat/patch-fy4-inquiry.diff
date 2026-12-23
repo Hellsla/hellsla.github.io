@@ -1,0 +1,656 @@
+--- a/fysiikkalabra/content/en/FY4/fy4-16/inquiry.json
++++ b/fysiikkalabra/content/en/FY4/fy4-16/inquiry.json
+@@ -256,8 +256,8 @@
+       "type": "numeric",
+       "title": "Apply to a new situation",
+       "fbd": "equations",
+-      "prompt": "A skydiver's mass with equipment is $78.0\\,\\text{kg}$. When the parachute opens, the speed decreases from $20.0\\,\\text{m/s}$ to $5.0\\,\\text{m/s}$ while the skydiver descends $60\\,\\text{m}$. How much mechanical energy is changed into other forms of energy? First draw the free-body diagram and decide whether to solve the task with the equation of motion or with the work–energy principle. Give the answer in kilojoules.",
+-      "answer": 60.5358,
++      "prompt": "A skydiver's mass with equipment is $78.0\\,\\text{kg}$. When the parachute opens, the speed decreases from $20.0\\,\\text{m/s}$ to $5.0\\,\\text{m/s}$ while the skydiver descends $40\\,\\text{m}$. How much mechanical energy is changed into other forms of energy? First draw the free-body diagram and decide whether to solve the task with the equation of motion or with the work–energy principle. Give the answer in kilojoules.",
++      "answer": 45.2322,
+       "unit": "kJ",
+       "tolerance": 0.02,
+       "hints": [
+@@ -267,23 +267,23 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 45.9108,
++          "value": 30.6072,
+           "feedback": "You calculated only the change in potential energy $mgh$. The skydiver also slows down, so the kinetic energy decreases too and is also changed into other forms of energy."
+         },
+         {
+           "value": 14.625,
+-          "feedback": "You calculated only the decrease in kinetic energy. The skydiver also descends $60\\,\\text{m}$, so the potential energy decreases too."
++          "feedback": "You calculated only the decrease in kinetic energy. The skydiver also descends $40\\,\\text{m}$, so the potential energy decreases too."
+         },
+         {
+-          "value": 31.2858,
++          "value": 15.9822,
+           "feedback": "You subtracted the change in kinetic energy from the change in potential energy. Both energies decrease and both are changed into other forms, so they are added."
+         },
+         {
+-          "value": 60535.8,
++          "value": 45232.2,
+           "feedback": "The result is in joules. Change it into kilojoules: $1\\,\\text{kJ} = 1000\\,\\text{J}$."
+         }
+       ],
+-      "solution": "**Given:** $m = 78.0\\,\\text{kg}$, $v_1 = 20.0\\,\\text{m/s}$, $v_2 = 5.0\\,\\text{m/s}$, the change in height $h = 60\\,\\text{m}$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the mechanical energy changed into other forms of energy $|\\Delta E_\\text{mech}|$ in $\\text{kJ}$\n\n**Principle:** The force of air resistance is not given and it does not stay constant, so the equation of motion is not enough: it would need a force or an acceleration. The work–energy principle gives the work done by air resistance directly as the difference of the mechanical energy at the end and at the start: $W_\\text{d} = \\Delta E_\\text{mech}$. That is why the work–energy principle is chosen here.\n\n**Free-body diagram:** The skydiver with the parachute as a rectangle. The weight $\\overline{G}$ from the centre down and the air resistance $\\overline{F}_\\text{d}$ from the top surface up. The skydiver slows down, so the acceleration points up and the air resistance is larger than the weight (on average $60\\,\\text{kJ} / 60\\,\\text{m} \\approx 1.0\\,\\text{kN}$). The velocity down is marked separately and not as a force.\n```voimakuvio\nG 765,2\nF_v 1008,9 ylös\na ylös\nv alas\n```\n\n**Formula:** $E_\\text{mech} = \\tfrac12 mv^2 + mgy$, so in the descent the mechanical energy decreases by $mgh + \\tfrac12 m(v_1^2 - v_2^2)$\n\n**Conversions:** We calculate in joules and finally change to kilojoules: $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Substitution:**\n```latex\n\\begin{aligned}\n\\Delta E_\\text{p} &= 78.0\\,\\text{kg} \\\\\n&\\quad \\cdot 9.81\\,\\text{m/s}^2 \\\\\n&\\quad \\cdot 60\\,\\text{m} \\\\\n&= 45\\,910.8\\,\\text{J} \\\\\n\\Delta E_\\text{k} &= \\tfrac12\\cdot 78.0\\,\\text{kg} \\\\\n&\\quad \\cdot (400 - 25)\\,\\text{m}^2/\\text{s}^2 \\\\\n&= 14\\,625\\,\\text{J} \\\\\n|\\Delta E_\\text{mech}| &= 45\\,910.8\\,\\text{J} + 14\\,625\\,\\text{J} \\\\\n&= 60\\,535.8\\,\\text{J} \\approx 61\\,\\text{kJ}\n\\end{aligned}\n```\n\n**Answer:** $61\\,\\text{kJ}$, two significant figures like the speed $5.0\\,\\text{m/s}$ and the height $60\\,\\text{m}$.\n\n**Reasonableness:** The potential energy decreases by about $46\\,\\text{kJ}$ and the kinetic energy by about $15\\,\\text{kJ}$, about $61\\,\\text{kJ}$ in total. The average air resistance is $61\\,\\text{kJ} / 60\\,\\text{m} \\approx 1.0\\,\\text{kN}$, about $1.3$ times the weight ($765\\,\\text{N}$), so the skydiver slows down, as in the task."
++      "solution": "**Given:** $m = 78.0\\,\\text{kg}$, $v_1 = 20.0\\,\\text{m/s}$, $v_2 = 5.0\\,\\text{m/s}$, the change in height $h = 40\\,\\text{m}$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the mechanical energy changed into other forms of energy $|\\Delta E_\\text{mech}|$ in $\\text{kJ}$\n\n**Principle:** The force of air resistance is not given and it does not stay constant, so the equation of motion is not enough: it would need a force or an acceleration. The work–energy principle gives the work done by air resistance directly as the difference of the mechanical energy at the end and at the start: $W_\\text{d} = \\Delta E_\\text{mech}$. That is why the work–energy principle is chosen here.\n\n**Free-body diagram:** The skydiver with the parachute as a rectangle. The weight $\\overline{G}$ from the centre down and the air resistance $\\overline{F}_\\text{d}$ from the top surface up. The skydiver slows down, so the acceleration points up and the air resistance is larger than the weight (on average $45\\,\\text{kJ} / 40\\,\\text{m} \\approx 1.1\\,\\text{kN}$). The velocity down is marked separately and not as a force.\n```voimakuvio\nG 765,2\nF_v 1130,8 ylös\na ylös\nv alas\n```\n\n**Formula:** $E_\\text{mech} = \\tfrac12 mv^2 + mgy$, so in the descent the mechanical energy decreases by $mgh + \\tfrac12 m(v_1^2 - v_2^2)$\n\n**Conversions:** We calculate in joules and finally change to kilojoules: $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Substitution:**\n```latex\n\\begin{aligned}\n\\Delta E_\\text{p} &= 78.0\\,\\text{kg} \\\\\n&\\quad \\cdot 9.81\\,\\text{m/s}^2 \\\\\n&\\quad \\cdot 40\\,\\text{m} \\\\\n&= 30\\,607.2\\,\\text{J} \\\\\n\\Delta E_\\text{k} &= \\tfrac12\\cdot 78.0\\,\\text{kg} \\\\\n&\\quad \\cdot (400 - 25)\\,\\text{m}^2/\\text{s}^2 \\\\\n&= 14\\,625\\,\\text{J} \\\\\n|\\Delta E_\\text{mech}| &= 30\\,607.2\\,\\text{J} + 14\\,625\\,\\text{J} \\\\\n&= 45\\,232.2\\,\\text{J} \\approx 45\\,\\text{kJ}\n\\end{aligned}\n```\n\n**Answer:** $45\\,\\text{kJ}$, two significant figures like the speed $5.0\\,\\text{m/s}$ and the height $40\\,\\text{m}$.\n\n**Reasonableness:** The potential energy decreases by about $30.6\\,\\text{kJ}$ and the kinetic energy by about $14.6\\,\\text{kJ}$, about $45\\,\\text{kJ}$ in total. The average air resistance is $45\\,\\text{kJ} / 40\\,\\text{m} \\approx 1.1\\,\\text{kN}$, about $1.5$ times the weight ($765\\,\\text{N}$), so the skydiver slows down, as in the task."
+     },
+     {
+       "id": "tehtavat",
+--- a/fysiikkalabra/content/en/FY4/fy4-17/inquiry.json
++++ b/fysiikkalabra/content/en/FY4/fy4-17/inquiry.json
+@@ -526,8 +526,8 @@
+       "title": "Apply to a new situation",
+       "fbd": "equations",
+       "optional": true,
+-      "prompt": "An inflatable rubber boat has a mass of $12.0\\,\\text{kg}$ and a whole volume of $0.300\\,\\text{m}^3$. The boat is in fresh water, and it can float at most so that the whole boat is under water. How large can the mass of the additional load be when the boat stays floating at rest? Answer in kilograms.",
+-      "answer": 288.0,
++      "prompt": "An inflatable rubber boat has a mass of $18.0\\,\\text{kg}$ and a whole volume of $0.300\\,\\text{m}^3$. The boat is in fresh water, and it can float at most so that the whole boat is under water. How large can the mass of the additional load be when the boat stays floating at rest? Answer in kilograms.",
++      "answer": 282.0,
+       "unit": "kg",
+       "tolerance": 0.02,
+       "hints": [
+@@ -538,14 +538,14 @@
+       "mistakes": [
+         {
+           "value": 300,
+-          "feedback": "This is the whole mass of the displaced water. It includes the mass of the boat itself, $12.0\\,\\text{kg}$, so less is left for the load: $m_\\text{load} = \\rho V - m_\\text{boat}$."
++          "feedback": "This is the whole mass of the displaced water. It includes the mass of the boat itself, $18.0\\,\\text{kg}$, so less is left for the load: $m_\\text{load} = \\rho V - m_\\text{boat}$."
+         },
+         {
+-          "value": 12,
++          "value": 18,
+           "feedback": "This is the mass of the boat itself. The question is about the additional load that the boat can carry in addition to its own mass: the buoyant force corresponds to the whole, $\\rho V$."
+         }
+       ],
+-      "solution": "**Given:** boat $m_\\text{boat} = 12.0\\,\\text{kg}$, volume $V = 0.300\\,\\text{m}^3$, from the table the density of water $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest mass of the additional load $m_\\text{load}$ in $\\text{kg}$\n\n**Principle:** We choose the boat with its load as the body. The Earth (weight) and the water (buoyant force) act on it. When the boat floats at rest, the net force is zero, so the buoyant force equals the weight. The buoyant force is greatest when the boat is completely under water, because it cannot displace more water than its whole volume.\n\n**Free-body diagram:** The boat with its load as a rectangle, positive direction up. The weight $\\overline{G}$ from the centre down and the buoyant force $\\overline{F}_\\text{buoyancy}$ from the bottom surface up, equally long.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Formula:** $F_\\text{buoyancy} - G = 0$ and $G = (m_\\text{boat} + m_\\text{load})g$. The greatest buoyant force is $F_\\text{buoyancy} = \\rho V g$, so $\\rho V g = (m_\\text{boat} + m_\\text{load})g$ and $m_\\text{load} = \\rho V - m_\\text{boat}$\n\n**Conversions:** All the quantities are in SI units, so no conversions are needed. The acceleration of free fall $g$ cancels.\n\n**Substitution:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0.300\\,\\text{m}^3 = 300\\,\\text{kg}$ and $m_\\text{load} = 300\\,\\text{kg} - 12.0\\,\\text{kg} = 288\\,\\text{kg}$\n\n**Answer:** $288\\,\\text{kg}$, three significant figures like the mass of the boat $12.0\\,\\text{kg}$ and the volume $0.300\\,\\text{m}^3$.\n\n**Reasonableness:** $0.300\\,\\text{m}^3$ of water has a mass of $300\\,\\text{kg}$, so the boat can carry a load of almost that much. The mass of the boat itself, $12.0\\,\\text{kg}$, is small compared with it, so the result is only a little below $300\\,\\text{kg}$."
++      "solution": "**Given:** boat $m_\\text{boat} = 18.0\\,\\text{kg}$, volume $V = 0.300\\,\\text{m}^3$, from the table the density of water $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the greatest mass of the additional load $m_\\text{load}$ in $\\text{kg}$\n\n**Principle:** We choose the boat with its load as the body. The Earth (weight) and the water (buoyant force) act on it. When the boat floats at rest, the net force is zero, so the buoyant force equals the weight. The buoyant force is greatest when the boat is completely under water, because it cannot displace more water than its whole volume.\n\n**Free-body diagram:** The boat with its load as a rectangle, positive direction up. The weight $\\overline{G}$ from the centre down and the buoyant force $\\overline{F}_\\text{buoyancy}$ from the bottom surface up, equally long.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Formula:** $F_\\text{buoyancy} - G = 0$ and $G = (m_\\text{boat} + m_\\text{load})g$. The greatest buoyant force is $F_\\text{buoyancy} = \\rho V g$, so $\\rho V g = (m_\\text{boat} + m_\\text{load})g$ and $m_\\text{load} = \\rho V - m_\\text{boat}$\n\n**Conversions:** All the quantities are in SI units, so no conversions are needed. The acceleration of free fall $g$ cancels.\n\n**Substitution:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0.300\\,\\text{m}^3 = 300\\,\\text{kg}$ and $m_\\text{load} = 300\\,\\text{kg} - 18.0\\,\\text{kg} = 282\\,\\text{kg}$\n\n**Answer:** $282\\,\\text{kg}$, three significant figures like the mass of the boat $18.0\\,\\text{kg}$ and the volume $0.300\\,\\text{m}^3$.\n\n**Reasonableness:** $0.300\\,\\text{m}^3$ of water has a mass of $300\\,\\text{kg}$, so the boat can carry a load of almost that much. The mass of the boat itself, $18.0\\,\\text{kg}$, is small compared with it, so the result is only a little below $300\\,\\text{kg}$."
+     },
+     {
+       "id": "tehtavat",
+@@ -591,9 +591,9 @@
+       "type": "numeric",
+       "title": "2. Calculation",
+       "fbd": "equations",
+-      "prompt": "The mass of a wooden cube is $0.320\\,\\text{kg}$ and its volume $0.500\\,\\text{dm}^3$. The cube floats at rest in water. How large a volume of the cube is under water? Answer in cubic decimetres.",
+-      "answer": 0.32,
+-      "unit": "dm³",
++      "prompt": "The mass of a wooden cube is $0.320\\,\\text{kg}$ and its volume $0.500\\,\\text{dm}^3$. The cube floats at rest in water. How large a volume of the cube is under water? Answer in cubic centimetres.",
++      "answer": 320.0,
++      "unit": "cm³",
+       "tolerance": 0.02,
+       "hints": [
+         "The cube is at rest. What is the net force then, and how do the buoyant force and the weight compare?",
+@@ -602,15 +602,19 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 0.5,
++          "value": 500,
+           "feedback": "This is the whole volume of the cube. The cube floats, so only a part of it is under water: the displaced volume is smaller than the volume of the cube."
+         },
+         {
+-          "value": 0.18,
++          "value": 180,
+           "feedback": "This is the part above the surface of the water, $V - V_\\text{disp}$. The question is about the part under water."
++        },
++        {
++          "value": 0.32,
++          "feedback": "The value $0.320$ is the volume in cubic decimetres. Convert it into cubic centimetres: $1\\,\\text{dm}^3 = 1000\\,\\text{cm}^3$."
+         }
+       ],
+-      "solution": "**Given:** $m = 0.320\\,\\text{kg}$, $V = 0.500\\,\\text{dm}^3$, from the table the density of water $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the displaced volume $V_\\text{disp}$ in $\\text{dm}^3$\n\n**Principle:** We choose the cube as the body. The Earth (weight) and the water (buoyant force) act on it. The cube floats at rest, so the net force is zero and the buoyant force equals the weight. By Archimedes' principle the buoyant force is the weight of the displaced water.\n\n**Free-body diagram:** The cube as a rectangle, positive direction up. The weight $\\overline{G}$ from the centre down and the buoyant force $\\overline{F}_\\text{buoyancy}$ from the bottom surface up, equally long.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Formula:** $F_\\text{buoyancy} - G = 0$, $\\rho V_\\text{disp} g = mg$ and $V_\\text{disp} = \\dfrac{m}{\\rho}$\n\n**Conversions:** $V_\\text{disp}$ is calculated in cubic metres and finally converted into cubic decimetres: $1\\,\\text{m}^3 = 1000\\,\\text{dm}^3$.\n\n**Substitution:** $V_\\text{disp} = \\dfrac{0.320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3.20 \\cdot 10^{-4}\\,\\text{m}^3 = 3.20 \\cdot 10^{-4} \\cdot 1000\\,\\text{dm}^3 = 0.320\\,\\text{dm}^3$\n\n**Answer:** $0.320\\,\\text{dm}^3$, three significant figures like the mass $0.320\\,\\text{kg}$.\n\n**Reasonableness:** The density of the cube is $\\dfrac{0.320\\,\\text{kg}}{0.500\\,\\text{dm}^3} = 0.640\\,\\text{kg/dm}^3$, so $64.0\\,\\%$ of the cube is under water, and $64.0\\,\\%$ of $0.500\\,\\text{dm}^3$ is $0.320\\,\\text{dm}^3$. The result is smaller than the whole volume, as it should be for a floating body."
++      "solution": "**Given:** $m = 0.320\\,\\text{kg}$, $V = 0.500\\,\\text{dm}^3$, from the table the density of water $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9.81\\,\\text{m/s}^2$\n\n**Find:** the displaced volume $V_\\text{disp}$ in $\\text{cm}^3$\n\n**Principle:** We choose the cube as the body. The Earth (weight) and the water (buoyant force) act on it. The cube floats at rest, so the net force is zero and the buoyant force equals the weight. By Archimedes' principle the buoyant force is the weight of the displaced water.\n\n**Free-body diagram:** The cube as a rectangle, positive direction up. The weight $\\overline{G}$ from the centre down and the buoyant force $\\overline{F}_\\text{buoyancy}$ from the bottom surface up, equally long.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Formula:** $F_\\text{buoyancy} - G = 0$, $\\rho V_\\text{disp} g = mg$ and $V_\\text{disp} = \\dfrac{m}{\\rho}$\n\n**Conversions:** $V_\\text{disp}$ is calculated in cubic metres and finally converted into cubic centimetres: $1\\,\\text{m}^3 = 10^{6}\\,\\text{cm}^3$.\n\n**Substitution:** $V_\\text{disp} = \\dfrac{0.320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3.20 \\cdot 10^{-4}\\,\\text{m}^3 = 3.20 \\cdot 10^{-4} \\cdot 10^{6}\\,\\text{cm}^3 = 320\\,\\text{cm}^3$\n\n**Answer:** $320\\,\\text{cm}^3$, three significant figures like the mass $0.320\\,\\text{kg}$.\n\n**Reasonableness:** The density of the cube is $\\dfrac{0.320\\,\\text{kg}}{0.500\\,\\text{dm}^3} = 0.640\\,\\text{kg/dm}^3$, so $64.0\\,\\%$ of the cube is under water, and $64.0\\,\\%$ of $0.500\\,\\text{dm}^3$ is $0.320\\,\\text{dm}^3 = 320\\,\\text{cm}^3$. The result is smaller than the whole volume, as it should be for a floating body."
+     },
+     {
+       "id": "check-3",
+--- a/fysiikkalabra/content/en/FY4/fy4-3/inquiry.json
++++ b/fysiikkalabra/content/en/FY4/fy4-3/inquiry.json
+@@ -307,7 +307,7 @@
+           "feedback": "Constant velocity means that the *sum* of the forces acting on the trailer is zero, not that some force would be zero. The hook pulls the trailer forwards with a force as large as the resistances."
+         }
+       ],
+-      "solution": "**Given:** air resistance of the trailer $F_\\text{d} = 420\\,\\text{N}$ and rolling resistance $F_\\text{r} = 260\\,\\text{N}$ backwards, the velocity is constant and the road is straight\n\n**Find:** the force of the trailer on the tow hook of the car $F_{\\text{TC}}$ in $\\text{N}$\n\n**Principle:** The trailer moves in a straight line at constant velocity, so by Newton's first law its net force is zero: the forward force $F_{\\text{CT}}$ of the tow hook is as large as the resistances together. By Newton's third law the trailer pulls the hook backwards with an equally large force.\n\n**Force diagram:** Choose the trailer as the object and draw it as a rectangle. Three forces act on it in the horizontal direction: the force of the tow hook $\\overline{F}_{\\text{CT}}$ forwards, and the air resistance $\\overline{F}_\\text{d}$ and rolling resistance $\\overline{F}_\\text{r}$ backwards. In the vertical direction there are also the weight and the normal force of the road, which cancel each other. The force of the trailer on the hook $\\overline{F}_{\\text{TC}}$ acts on the hook, that is, on the car, so it does not belong in the force diagram of the trailer. The positive direction is forwards.\n```voimakuvio\npinta 0\nG 1000\nN 1000\nF_AP 680 oikea\nF_i 420 vasen\nF_r 260 vasen\na 0\n```\n\n**Formula:** $\\Sigma F_x = F_{\\text{CT}} - F_\\text{d} - F_\\text{r} = 0$ and $F_{\\text{TC}} = F_{\\text{CT}}$, so $F_{\\text{TC}} = F_\\text{d} + F_\\text{r}$\n\n**Conversions:** The forces are in newtons, so no conversions are needed.\n\n**Substitution:** $F_{\\text{TC}} = 420\\,\\text{N} + 260\\,\\text{N} = 680\\,\\text{N}$\n\n**Answer:** $680\\,\\text{N}$ backwards, to the nearest ten newtons like the given forces.\n\n**Reasonableness:** If the hook pulled the trailer more weakly than $680\\,\\text{N}$, the resistances would slow it down, and if it pulled harder, the trailer would accelerate. The force of the road on the wheels of the car must cancel, in addition to the car's own air resistance and rolling resistance, this $680\\,\\text{N}$ as well, so the trailer increases fuel consumption."
++      "solution": "**Given:** air resistance of the trailer $F_\\text{d} = 420\\,\\text{N}$ and rolling resistance $F_\\text{r} = 260\\,\\text{N}$ backwards, the velocity is constant and the road is straight\n\n**Find:** the force of the trailer on the tow hook of the car $F_{\\text{TC}}$ in $\\text{N}$\n\n**Principle:** The trailer moves in a straight line at constant velocity, so by Newton's first law its net force is zero: the forward force $F_{\\text{CT}}$ of the tow hook is as large as the resistances together. By Newton's third law the trailer pulls the hook backwards with an equally large force.\n\n**Force diagram:** Choose the trailer as the object and draw it as a rectangle. Three forces act on it in the horizontal direction: the force of the tow hook $\\overline{F}_{\\text{CT}}$ forwards, and the air resistance $\\overline{F}_\\text{d}$ and rolling resistance $\\overline{F}_\\text{r}$ backwards. In the vertical direction there are also the weight and the normal force of the road, which cancel each other. The force of the trailer on the hook $\\overline{F}_{\\text{TC}}$ acts on the hook, that is, on the car, so it does not belong in the force diagram of the trailer. The positive direction is forwards.\n```voimakuvio\npinta 0\nG 1000\nN 1000\nF_AP 680 oikea\nF_i 420 vasen\nF_r 260 vasen\na 0\n```\n\n**Formula:** $\\Sigma F_x = F_{\\text{CT}} - F_\\text{d} - F_\\text{r} = 0$ and $F_{\\text{TC}} = F_{\\text{CT}}$, so $F_{\\text{TC}} = F_\\text{d} + F_\\text{r}$\n\n**Conversions:** The forces are in newtons, so no conversions are needed.\n\n**Substitution:** $F_{\\text{TC}} = 420\\,\\text{N} + 260\\,\\text{N} = 680\\,\\text{N}$\n\n**Answer:** $680\\,\\text{N}$ backwards, three significant figures like the given forces.\n\n**Reasonableness:** If the hook pulled the trailer more weakly than $680\\,\\text{N}$, the resistances would slow it down, and if it pulled harder, the trailer would accelerate. The force of the road on the wheels of the car must cancel, in addition to the car's own air resistance and rolling resistance, this $680\\,\\text{N}$ as well, so the trailer increases fuel consumption."
+     },
+     {
+       "id": "tehtavat",
+--- a/fysiikkalabra/content/en/FY4/fy4-6/inquiry.json
++++ b/fysiikkalabra/content/en/FY4/fy4-6/inquiry.json
+@@ -429,8 +429,8 @@
+       "type": "numeric",
+       "title": "2. Calculation",
+       "fbd": "equations",
+-      "prompt": "A book is given a push on a tilted desktop, and it slides down at a constant velocity when the angle of the desktop is $17^\\circ$. How large is the coefficient of sliding friction between the book and the desktop?",
+-      "answer": 0.3057,
++      "prompt": "A book is given a push on a tilted desktop, and it slides down at a constant velocity when the angle of the desktop is $22^\\circ$. How large is the coefficient of sliding friction between the book and the desktop?",
++      "answer": 0.404,
+       "unit": "",
+       "tolerance": 0.02,
+       "hints": [
+@@ -440,15 +440,15 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 0.2924,
+-          "feedback": "You calculated $\\sin 17^\\circ$. The coefficient of friction is the ratio of the friction force to the normal force: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
++          "value": 0.3746,
++          "feedback": "You calculated $\\sin 22^\\circ$. The coefficient of friction is the ratio of the friction force to the normal force: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
+         },
+         {
+-          "value": 0.9563,
+-          "feedback": "You calculated $\\cos 17^\\circ$. The friction must cancel the component along the slope $mg\\sin\\alpha$, and the normal force is $mg\\cos\\alpha$, so $\\mu = \\tan\\alpha$."
++          "value": 0.9272,
++          "feedback": "You calculated $\\cos 22^\\circ$. The friction must cancel the component along the slope $mg\\sin\\alpha$, and the normal force is $mg\\cos\\alpha$, so $\\mu = \\tan\\alpha$."
+         }
+       ],
+-      "solution": "**Given:** the angle of the desktop $\\alpha = 17^\\circ$, the book slides down at a constant velocity\n\n**Find:** the coefficient of sliding friction $\\mu$ (no unit)\n\n**Principle:** In uniform motion the acceleration is zero, so by Newton's second law the sum of the forces is zero in both directions. The book slides, so sliding friction $F_\\mu = \\mu N$ acts on it.\n\n**Free-body diagram:** The book as a rectangle along the desktop, $x$ down along the desktop and $y$ perpendicular to the desktop, outward. The weight $\\overline{G}$ straight down and its components $mg\\sin\\alpha$ and $mg\\cos\\alpha$ dashed, the normal force $\\overline{N}$ perpendicular to the desktop, outward, and the sliding friction $\\overline{F}_\\mu$ up along the desktop, because the book slides down.\n```voimakuvio\npinta -17\nG 9,81\nN 9,381\nF_mu 2,868 ylös\na 0\nakselit -17\nkomponentit G\n```\n\n**Formula:** $y$: $N - mg\\cos\\alpha = 0$ and $x$: $mg\\sin\\alpha - \\mu N = 0$, so $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Conversions:** The angle is in degrees; no other conversions are needed, and the mass cancels.\n\n**Substitution:** $\\mu = \\tan 17^\\circ = 0.3057$\n\n**Answer:** $0.31$, two significant figures like the angle $17^\\circ$.\n\n**Reasonableness:** The coefficient is positive and less than $1$, as is typical between a book and wood. A smaller angle would mean a smaller coefficient of friction: on ice a book would slide at a constant velocity already at a very gentle angle."
++      "solution": "**Given:** the angle of the desktop $\\alpha = 22^\\circ$, the book slides down at a constant velocity\n\n**Find:** the coefficient of sliding friction $\\mu$ (no unit)\n\n**Principle:** In uniform motion the acceleration is zero, so by Newton's second law the sum of the forces is zero in both directions. The book slides, so sliding friction $F_\\mu = \\mu N$ acts on it.\n\n**Free-body diagram:** The book as a rectangle along the desktop, $x$ down along the desktop and $y$ perpendicular to the desktop, outward. The weight $\\overline{G}$ straight down and its components $mg\\sin\\alpha$ and $mg\\cos\\alpha$ dashed, the normal force $\\overline{N}$ perpendicular to the desktop, outward, and the sliding friction $\\overline{F}_\\mu$ up along the desktop, because the book slides down.\n```voimakuvio\npinta -22\nG 9,81\nN 9,096\nF_mu 3,675 ylös\na 0\nakselit -22\nkomponentit G\n```\n\n**Formula:** $y$: $N - mg\\cos\\alpha = 0$ and $x$: $mg\\sin\\alpha - \\mu N = 0$, so $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Conversions:** The angle is in degrees; no other conversions are needed, and the mass cancels.\n\n**Substitution:** $\\mu = \\tan 22^\\circ = 0.4040$\n\n**Answer:** $0.40$, two significant figures like the angle $22^\\circ$.\n\n**Reasonableness:** The coefficient is positive and less than $1$, as is typical between a book and wood. A smaller angle would mean a smaller coefficient of friction: on ice a book would slide at a constant velocity already at a very gentle angle."
+     },
+     {
+       "id": "check-3",
+--- a/fysiikkalabra/content/en/FY4/fy4-7/inquiry.json
++++ b/fysiikkalabra/content/en/FY4/fy4-7/inquiry.json
+@@ -468,26 +468,26 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Apply to a new situation",
+-      "prompt": "A road safety campaign compares a collision with a fall. A car drives at a speed of $50\\,\\text{km/h}$. How high above the zero level would the potential energy of the car be equal to its kinetic energy at this speed? Answer in metres.",
+-      "answer": 9.83186720529568,
++      "prompt": "A road safety campaign compares a collision with a fall. A car drives at a speed of $60\\,\\text{km/h}$. How high above the zero level would the potential energy of the car be equal to its kinetic energy at this speed? Answer in metres.",
++      "answer": 14.16,
+       "unit": "m",
+       "tolerance": 0.02,
+       "hints": [
+         "Write an equation where the potential energy is equal to the kinetic energy. What happens to the mass?",
+         "$m g h = \\tfrac{1}{2}\\,m v^2$, so the mass cancels and $h = \\tfrac{v^2}{2g}$. First convert the speed to the unit $\\text{m/s}$.",
+-        "$50\\,\\text{km/h} = \\tfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13.9\\,\\text{m/s}$."
++        "$60\\,\\text{km/h} = \\tfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16.7\\,\\text{m/s}$."
+       ],
+       "mistakes": [
+         {
+-          "value": 127.4,
+-          "feedback": "You substituted the speed in the unit $\\text{km/h}$. Convert first: $50\\,\\text{km/h} = 50 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 13.9\\,\\text{m/s}$."
++          "value": 183.5,
++          "feedback": "You substituted the speed in the unit $\\text{km/h}$. Convert first: $60\\,\\text{km/h} = 60 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 16.7\\,\\text{m/s}$."
+         },
+         {
+-          "value": 19.66,
++          "value": 28.32,
+           "feedback": "The factor $\\tfrac{1}{2}$ is missing. Kinetic energy is $\\tfrac{1}{2}\\,m v^2$, so $h = \\tfrac{v^2}{2g}$."
+         }
+       ],
+-      "solution": "**Given:** speed $v = 50\\,\\text{km/h}$, acceleration of free fall $g = 9.81\\,\\text{m/s}^2$; the mass of the car is not given\n\n**Find:** the height $h$ above the zero level in metres at which $E_\\text{p} = E_\\text{k}$\n\n**Principle:** Kinetic energy is $\\tfrac{1}{2}\\,m v^2$ and potential energy $m g h$. Set them equal. The mass is a factor in both, so it cancels and is not needed. Near the surface of the Earth the height is small, so $g$ is constant.\n\n**Formula:** $m g h = \\tfrac{1}{2}\\,m v^2$, so $h = \\dfrac{v^2}{2g}$\n\n**Conversions:** $50\\,\\text{km/h} = \\dfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13.89\\,\\text{m/s}$\n\n**Substitution:** $h = \\dfrac{(13.89\\,\\text{m/s})^2}{2 \\cdot 9.81\\,\\text{m/s}^2} \\approx 9.83\\,\\text{m}$\n\n**Answer:** $9.8\\,\\text{m}$, two significant figures like the speed $50\\,\\text{km/h}$.\n\n**Reasonableness:** A storey of an apartment building is about $3\\,\\text{m}$, so a collision at $50\\,\\text{km/h}$ corresponds in energy to a fall from the height of about the third storey. With rounded numbers $\\tfrac{14^2}{20} \\approx 9.8$, so the result agrees. The height does not depend on the mass, so it applies equally well to a cyclist."
++      "solution": "**Given:** speed $v = 60\\,\\text{km/h}$, acceleration of free fall $g = 9.81\\,\\text{m/s}^2$; the mass of the car is not given\n\n**Find:** the height $h$ above the zero level in metres at which $E_\\text{p} = E_\\text{k}$\n\n**Principle:** Kinetic energy is $\\tfrac{1}{2}\\,m v^2$ and potential energy $m g h$. Set them equal. The mass is a factor in both, so it cancels and is not needed. Near the surface of the Earth the height is small, so $g$ is constant.\n\n**Formula:** $m g h = \\tfrac{1}{2}\\,m v^2$, so $h = \\dfrac{v^2}{2g}$\n\n**Conversions:** $60\\,\\text{km/h} = \\dfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16.67\\,\\text{m/s}$\n\n**Substitution:** $h = \\dfrac{(16.67\\,\\text{m/s})^2}{2 \\cdot 9.81\\,\\text{m/s}^2} \\approx 14.2\\,\\text{m}$\n\n**Answer:** $14\\,\\text{m}$, two significant figures like the speed $60\\,\\text{km/h}$.\n\n**Reasonableness:** A storey of an apartment building is about $3\\,\\text{m}$, so a collision at $60\\,\\text{km/h}$ corresponds in energy to a fall from the height of about the fifth storey. With rounded numbers $\\tfrac{17^2}{20} \\approx 14$, so the result agrees. The height does not depend on the mass, so it applies equally well to a cyclist."
+     },
+     {
+       "id": "tehtavat",
+--- a/fysiikkalabra/content/fi/FY4/fy4-16/inquiry.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-16/inquiry.json
+@@ -256,8 +256,8 @@
+       "type": "numeric",
+       "title": "Sovella uuteen tilanteeseen",
+       "fbd": "equations",
+-      "prompt": "Laskuvarjohyppääjän massa varusteineen on $78{,}0\\,\\text{kg}$. Kun varjo avautuu, hänen nopeutensa pienenee arvosta $20{,}0\\,\\text{m/s}$ arvoon $5{,}0\\,\\text{m/s}$ samalla, kun hän laskeutuu $60\\,\\text{m}$. Kuinka paljon mekaanista energiaa muuttuu muiksi energiamuodoiksi? Piirrä ensin voimakuvio ja päätä, ratkaiset tehtävän liikeyhtälöllä vai energiaperiaatteella. Vastaa kilojouleina.",
+-      "answer": 60.5358,
++      "prompt": "Laskuvarjohyppääjän massa varusteineen on $78{,}0\\,\\text{kg}$. Kun varjo avautuu, hänen nopeutensa pienenee arvosta $20{,}0\\,\\text{m/s}$ arvoon $5{,}0\\,\\text{m/s}$ samalla, kun hän laskeutuu $40\\,\\text{m}$. Kuinka paljon mekaanista energiaa muuttuu muiksi energiamuodoiksi? Piirrä ensin voimakuvio ja päätä, ratkaiset tehtävän liikeyhtälöllä vai energiaperiaatteella. Vastaa kilojouleina.",
++      "answer": 45.2322,
+       "unit": "kJ",
+       "tolerance": 0.02,
+       "hints": [
+@@ -267,23 +267,23 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 45.9108,
++          "value": 30.6072,
+           "feedback": "Laskit vain potentiaalienergian muutoksen $mgh$. Hyppääjä myös hidastuu, joten myös liike-energia pienenee ja muuttuu muiksi energiamuodoiksi."
+         },
+         {
+           "value": 14.625,
+-          "feedback": "Laskit vain liike-energian pienenemisen. Hyppääjä myös laskeutuu $60\\,\\text{m}$, joten myös potentiaalienergia pienenee."
++          "feedback": "Laskit vain liike-energian pienenemisen. Hyppääjä myös laskeutuu $40\\,\\text{m}$, joten myös potentiaalienergia pienenee."
+         },
+         {
+-          "value": 31.2858,
++          "value": 15.9822,
+           "feedback": "Vähensit liike-energian muutoksen potentiaalienergian muutoksesta. Molemmat energiat pienenevät ja molemmat muuttuvat muiksi energiamuodoiksi, joten ne lasketaan yhteen."
+         },
+         {
+-          "value": 60535.8,
++          "value": 45232.2,
+           "feedback": "Tulos on jouleina. Muuta se kilojouleiksi: $1\\,\\text{kJ} = 1000\\,\\text{J}$."
+         }
+       ],
+-      "solution": "**Annettu:** $m = 78{,}0\\,\\text{kg}$, $v_1 = 20{,}0\\,\\text{m/s}$, $v_2 = 5{,}0\\,\\text{m/s}$, korkeuden muutos $h = 60\\,\\text{m}$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** muiksi energiamuodoiksi muuttuva mekaaninen energia $|\\Delta E_\\text{mek}|$ yksikössä $\\text{kJ}$\n\n**Periaate:** Ilmanvastuksen voima ei ole annettu eikä se pysy vakiona, joten liikeyhtälö ei riitä: se tarvitsisi voiman tai kiihtyvyyden. Energiaperiaate antaa ilmanvastuksen työn suoraan alku- ja lopputilan mekaanisen energian erotuksena: $W_\\text{v} = \\Delta E_\\text{mek}$. Siksi tässä valitaan energiaperiaate.\n\n**Voimakuvio:** Hyppääjä varjoineen suorakulmiona. Paino $\\overline{G}$ keskipisteestä alas ja ilmanvastus $\\overline{F}_\\text{v}$ yläpinnasta ylös. Hyppääjä hidastuu, joten kiihtyvyys osoittaa ylös ja ilmanvastus on painoa suurempi (keskiarvona $60\\,\\text{kJ} / 60\\,\\text{m} \\approx 1{,}0\\,\\text{kN}$). Nopeus alas merkitään erikseen eikä voimaksi.\n```voimakuvio\nG 765,2\nF_v 1008,9 ylös\na ylös\nv alas\n```\n\n**Kaava:** $E_\\text{mek} = \\tfrac12 mv^2 + mgy$, joten laskeutumisessa mekaaninen energia pienenee määrällä $mgh + \\tfrac12 m(v_1^2 - v_2^2)$\n\n**Muunnokset:** Lasketaan jouleina ja muutetaan lopuksi kilojouleiksi: $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Sijoitus:**\n```latex\n\\begin{aligned}\n\\Delta E_\\text{p} &= 78{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot 9{,}81\\,\\text{m/s}^2 \\\\\n&\\quad \\cdot 60\\,\\text{m} \\\\\n&= 45\\,910{,}8\\,\\text{J} \\\\\n\\Delta E_\\text{k} &= \\tfrac12\\cdot 78{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot (400 - 25)\\,\\text{m}^2/\\text{s}^2 \\\\\n&= 14\\,625\\,\\text{J} \\\\\n|\\Delta E_\\text{mek}| &= 45\\,910{,}8\\,\\text{J} + 14\\,625\\,\\text{J} \\\\\n&= 60\\,535{,}8\\,\\text{J} \\approx 61\\,\\text{kJ}\n\\end{aligned}\n```\n\n**Vastaus:** $61\\,\\text{kJ}$, kaksi merkitsevää numeroa kuten nopeudessa $5{,}0\\,\\text{m/s}$ ja korkeudessa $60\\,\\text{m}$.\n\n**Järkevyys:** Potentiaalienergia pienenee noin $46\\,\\text{kJ}$ ja liike-energia noin $15\\,\\text{kJ}$, yhteensä noin $61\\,\\text{kJ}$. Keskimääräinen ilmanvastus on $61\\,\\text{kJ} / 60\\,\\text{m} \\approx 1{,}0\\,\\text{kN}$, noin $1{,}3$-kertainen paino ($765\\,\\text{N}$), joten hyppääjä hidastuu, kuten tehtävässä."
++      "solution": "**Annettu:** $m = 78{,}0\\,\\text{kg}$, $v_1 = 20{,}0\\,\\text{m/s}$, $v_2 = 5{,}0\\,\\text{m/s}$, korkeuden muutos $h = 40\\,\\text{m}$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** muiksi energiamuodoiksi muuttuva mekaaninen energia $|\\Delta E_\\text{mek}|$ yksikössä $\\text{kJ}$\n\n**Periaate:** Ilmanvastuksen voima ei ole annettu eikä se pysy vakiona, joten liikeyhtälö ei riitä: se tarvitsisi voiman tai kiihtyvyyden. Energiaperiaate antaa ilmanvastuksen työn suoraan alku- ja lopputilan mekaanisen energian erotuksena: $W_\\text{v} = \\Delta E_\\text{mek}$. Siksi tässä valitaan energiaperiaate.\n\n**Voimakuvio:** Hyppääjä varjoineen suorakulmiona. Paino $\\overline{G}$ keskipisteestä alas ja ilmanvastus $\\overline{F}_\\text{v}$ yläpinnasta ylös. Hyppääjä hidastuu, joten kiihtyvyys osoittaa ylös ja ilmanvastus on painoa suurempi (keskiarvona $45\\,\\text{kJ} / 40\\,\\text{m} \\approx 1{,}1\\,\\text{kN}$). Nopeus alas merkitään erikseen eikä voimaksi.\n```voimakuvio\nG 765,2\nF_v 1130,8 ylös\na ylös\nv alas\n```\n\n**Kaava:** $E_\\text{mek} = \\tfrac12 mv^2 + mgy$, joten laskeutumisessa mekaaninen energia pienenee määrällä $mgh + \\tfrac12 m(v_1^2 - v_2^2)$\n\n**Muunnokset:** Lasketaan jouleina ja muutetaan lopuksi kilojouleiksi: $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Sijoitus:**\n```latex\n\\begin{aligned}\n\\Delta E_\\text{p} &= 78{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot 9{,}81\\,\\text{m/s}^2 \\\\\n&\\quad \\cdot 40\\,\\text{m} \\\\\n&= 30\\,607{,}2\\,\\text{J} \\\\\n\\Delta E_\\text{k} &= \\tfrac12\\cdot 78{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot (400 - 25)\\,\\text{m}^2/\\text{s}^2 \\\\\n&= 14\\,625\\,\\text{J} \\\\\n|\\Delta E_\\text{mek}| &= 30\\,607{,}2\\,\\text{J} + 14\\,625\\,\\text{J} \\\\\n&= 45\\,232{,}2\\,\\text{J} \\approx 45\\,\\text{kJ}\n\\end{aligned}\n```\n\n**Vastaus:** $45\\,\\text{kJ}$, kaksi merkitsevää numeroa kuten nopeudessa $5{,}0\\,\\text{m/s}$ ja korkeudessa $40\\,\\text{m}$.\n\n**Järkevyys:** Potentiaalienergia pienenee noin $30{,}6\\,\\text{kJ}$ ja liike-energia noin $14{,}6\\,\\text{kJ}$, yhteensä noin $45\\,\\text{kJ}$. Keskimääräinen ilmanvastus on $45\\,\\text{kJ} / 40\\,\\text{m} \\approx 1{,}1\\,\\text{kN}$, noin $1{,}5$-kertainen paino ($765\\,\\text{N}$), joten hyppääjä hidastuu, kuten tehtävässä."
+     },
+     {
+       "id": "tehtavat",
+--- a/fysiikkalabra/content/fi/FY4/fy4-17/inquiry.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-17/inquiry.json
+@@ -526,8 +526,8 @@
+       "title": "Sovella uuteen tilanteeseen",
+       "fbd": "equations",
+       "optional": true,
+-      "prompt": "Täytettävän kumiveneen massa on $12{,}0\\,\\text{kg}$, ja sen koko tilavuus on $0{,}300\\,\\text{m}^3$. Vene on makeassa vedessä, ja se voi kellua korkeintaan niin, että koko vene on veden alla. Kuinka suuri lisäkuorman massa voi olla, kun vene pysyy kellumassa levossa? Vastaa kilogrammoina.",
+-      "answer": 288.0,
++      "prompt": "Täytettävän kumiveneen massa on $18{,}0\\,\\text{kg}$, ja sen koko tilavuus on $0{,}300\\,\\text{m}^3$. Vene on makeassa vedessä, ja se voi kellua korkeintaan niin, että koko vene on veden alla. Kuinka suuri lisäkuorman massa voi olla, kun vene pysyy kellumassa levossa? Vastaa kilogrammoina.",
++      "answer": 282.0,
+       "unit": "kg",
+       "tolerance": 0.02,
+       "hints": [
+@@ -538,14 +538,14 @@
+       "mistakes": [
+         {
+           "value": 300,
+-          "feedback": "Tämä on koko syrjäytetyn veden massa. Siihen kuuluu veneen oma massa $12{,}0\\,\\text{kg}$, joten kuormalle jää vähemmän: $m_\\text{kuorma} = \\rho V - m_\\text{vene}$."
++          "feedback": "Tämä on koko syrjäytetyn veden massa. Siihen kuuluu veneen oma massa $18{,}0\\,\\text{kg}$, joten kuormalle jää vähemmän: $m_\\text{kuorma} = \\rho V - m_\\text{vene}$."
+         },
+         {
+-          "value": 12,
++          "value": 18,
+           "feedback": "Tämä on veneen oma massa. Kysytään lisäkuormaa, jonka vene voi kantaa oman massansa lisäksi: noste vastaa kokonaisuutta $\\rho V$."
+         }
+       ],
+-      "solution": "**Annettu:** vene $m_\\text{vene} = 12{,}0\\,\\text{kg}$, tilavuus $V = 0{,}300\\,\\text{m}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin lisäkuorman massa $m_\\text{kuorma}$ yksikössä $\\text{kg}$\n\n**Periaate:** Valitaan kappaleeksi vene kuormineen. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kun vene kelluu levossa, kokonaisvoima on nolla, joten noste on yhtä suuri kuin paino. Noste on suurimmillaan, kun vene on kokonaan veden alla, koska se ei voi syrjäyttää enempää kuin koko tilavuutensa verran vettä.\n\n**Voimakuvio:** Vene kuormineen suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$ ja $G = (m_\\text{vene} + m_\\text{kuorma})g$. Enimmäisnoste on $F_\\text{noste} = \\rho V g$, joten $\\rho V g = (m_\\text{vene} + m_\\text{kuorma})g$ ja $m_\\text{kuorma} = \\rho V - m_\\text{vene}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Putoamiskiihtyvyys $g$ supistuu pois.\n\n**Sijoitus:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0{,}300\\,\\text{m}^3 = 300\\,\\text{kg}$ ja $m_\\text{kuorma} = 300\\,\\text{kg} - 12{,}0\\,\\text{kg} = 288\\,\\text{kg}$\n\n**Vastaus:** $288\\,\\text{kg}$, kolme merkitsevää numeroa kuten veneen massassa $12{,}0\\,\\text{kg}$ ja tilavuudessa $0{,}300\\,\\text{m}^3$.\n\n**Järkevyys:** Vesimäärän $0{,}300\\,\\text{m}^3$ massa on $300\\,\\text{kg}$, joten vene voi kantaa kuormaa lähes tuon verran. Veneen oma massa $12{,}0\\,\\text{kg}$ on pieni verrattuna siihen, joten tulos on vain vähän alle $300\\,\\text{kg}$."
++      "solution": "**Annettu:** vene $m_\\text{vene} = 18{,}0\\,\\text{kg}$, tilavuus $V = 0{,}300\\,\\text{m}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin lisäkuorman massa $m_\\text{kuorma}$ yksikössä $\\text{kg}$\n\n**Periaate:** Valitaan kappaleeksi vene kuormineen. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kun vene kelluu levossa, kokonaisvoima on nolla, joten noste on yhtä suuri kuin paino. Noste on suurimmillaan, kun vene on kokonaan veden alla, koska se ei voi syrjäyttää enempää kuin koko tilavuutensa verran vettä.\n\n**Voimakuvio:** Vene kuormineen suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$ ja $G = (m_\\text{vene} + m_\\text{kuorma})g$. Enimmäisnoste on $F_\\text{noste} = \\rho V g$, joten $\\rho V g = (m_\\text{vene} + m_\\text{kuorma})g$ ja $m_\\text{kuorma} = \\rho V - m_\\text{vene}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Putoamiskiihtyvyys $g$ supistuu pois.\n\n**Sijoitus:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0{,}300\\,\\text{m}^3 = 300\\,\\text{kg}$ ja $m_\\text{kuorma} = 300\\,\\text{kg} - 18{,}0\\,\\text{kg} = 282\\,\\text{kg}$\n\n**Vastaus:** $282\\,\\text{kg}$, kolme merkitsevää numeroa kuten veneen massassa $18{,}0\\,\\text{kg}$ ja tilavuudessa $0{,}300\\,\\text{m}^3$.\n\n**Järkevyys:** Vesimäärän $0{,}300\\,\\text{m}^3$ massa on $300\\,\\text{kg}$, joten vene voi kantaa kuormaa lähes tuon verran. Veneen oma massa $18{,}0\\,\\text{kg}$ on pieni verrattuna siihen, joten tulos on vain vähän alle $300\\,\\text{kg}$."
+     },
+     {
+       "id": "tehtavat",
+@@ -591,9 +591,9 @@
+       "type": "numeric",
+       "title": "2. Laskeminen",
+       "fbd": "equations",
+-      "prompt": "Puukuution massa on $0{,}320\\,\\text{kg}$ ja tilavuus $0{,}500\\,\\text{dm}^3$. Kuutio kelluu levossa vedessä. Kuinka suuri tilavuus kuutiosta on veden alla? Vastaa kuutiodesimetreinä.",
+-      "answer": 0.32,
+-      "unit": "dm³",
++      "prompt": "Puukuution massa on $0{,}320\\,\\text{kg}$ ja tilavuus $0{,}500\\,\\text{dm}^3$. Kuutio kelluu levossa vedessä. Kuinka suuri tilavuus kuutiosta on veden alla? Vastaa kuutiosenttimetreinä.",
++      "answer": 320.0,
++      "unit": "cm³",
+       "tolerance": 0.02,
+       "hints": [
+         "Kuutio on levossa. Mikä on silloin kokonaisvoima, ja miten noste ja paino suhtautuvat toisiinsa?",
+@@ -602,15 +602,19 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 0.5,
++          "value": 500,
+           "feedback": "Tämä on koko kuution tilavuus. Kuutio kelluu, joten vain osa siitä on veden alla: syrjäytetty tilavuus on pienempi kuin kuution tilavuus."
+         },
+         {
+-          "value": 0.18,
++          "value": 180,
+           "feedback": "Tämä on veden pinnan yläpuolella oleva osa, $V - V_\\text{syrj}$. Kysytään veden alla olevaa osaa."
++        },
++        {
++          "value": 0.32,
++          "feedback": "Lukuarvo $0{,}320$ on tilavuus kuutiodesimetreinä. Muuta se kuutiosenttimetreiksi: $1\\,\\text{dm}^3 = 1000\\,\\text{cm}^3$."
+         }
+       ],
+-      "solution": "**Annettu:** $m = 0{,}320\\,\\text{kg}$, $V = 0{,}500\\,\\text{dm}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** syrjäytetty tilavuus $V_\\text{syrj}$ yksikössä $\\text{dm}^3$\n\n**Periaate:** Valitaan kappaleeksi kuutio. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kuutio kelluu levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin paino. Noste on Arkhimedeen lain mukaan syrjäytetyn veden paino.\n\n**Voimakuvio:** Kuutio suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$, $\\rho V_\\text{syrj} g = mg$ ja $V_\\text{syrj} = \\dfrac{m}{\\rho}$\n\n**Muunnokset:** $V_\\text{syrj}$ lasketaan kuutiometreinä ja muutetaan lopuksi kuutiodesimetreiksi: $1\\,\\text{m}^3 = 1000\\,\\text{dm}^3$.\n\n**Sijoitus:** $V_\\text{syrj} = \\dfrac{0{,}320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3{,}20 \\cdot 10^{-4}\\,\\text{m}^3 = 3{,}20 \\cdot 10^{-4} \\cdot 1000\\,\\text{dm}^3 = 0{,}320\\,\\text{dm}^3$\n\n**Vastaus:** $0{,}320\\,\\text{dm}^3$, kolme merkitsevää numeroa kuten massassa $0{,}320\\,\\text{kg}$.\n\n**Järkevyys:** Kuution tiheys on $\\dfrac{0{,}320\\,\\text{kg}}{0{,}500\\,\\text{dm}^3} = 0{,}640\\,\\text{kg/dm}^3$, joten veden alla on $64{,}0\\,\\%$ kuutiosta, ja $64{,}0\\,\\%$ luvusta $0{,}500\\,\\text{dm}^3$ on $0{,}320\\,\\text{dm}^3$. Tulos on pienempi kuin koko tilavuus, kuten kelluvalla kappaleella pitää."
++      "solution": "**Annettu:** $m = 0{,}320\\,\\text{kg}$, $V = 0{,}500\\,\\text{dm}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** syrjäytetty tilavuus $V_\\text{syrj}$ yksikössä $\\text{cm}^3$\n\n**Periaate:** Valitaan kappaleeksi kuutio. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kuutio kelluu levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin paino. Noste on Arkhimedeen lain mukaan syrjäytetyn veden paino.\n\n**Voimakuvio:** Kuutio suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$, $\\rho V_\\text{syrj} g = mg$ ja $V_\\text{syrj} = \\dfrac{m}{\\rho}$\n\n**Muunnokset:** $V_\\text{syrj}$ lasketaan kuutiometreinä ja muutetaan lopuksi kuutiosenttimetreiksi: $1\\,\\text{m}^3 = 10^{6}\\,\\text{cm}^3$.\n\n**Sijoitus:** $V_\\text{syrj} = \\dfrac{0{,}320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3{,}20 \\cdot 10^{-4}\\,\\text{m}^3 = 3{,}20 \\cdot 10^{-4} \\cdot 10^{6}\\,\\text{cm}^3 = 320\\,\\text{cm}^3$\n\n**Vastaus:** $320\\,\\text{cm}^3$, kolme merkitsevää numeroa kuten massassa $0{,}320\\,\\text{kg}$.\n\n**Järkevyys:** Kuution tiheys on $\\dfrac{0{,}320\\,\\text{kg}}{0{,}500\\,\\text{dm}^3} = 0{,}640\\,\\text{kg/dm}^3$, joten veden alla on $64{,}0\\,\\%$ kuutiosta, ja $64{,}0\\,\\%$ luvusta $0{,}500\\,\\text{dm}^3$ on $0{,}320\\,\\text{dm}^3 = 320\\,\\text{cm}^3$. Tulos on pienempi kuin koko tilavuus, kuten kelluvalla kappaleella pitää."
+     },
+     {
+       "id": "check-3",
+--- a/fysiikkalabra/content/fi/FY4/fy4-3/inquiry.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-3/inquiry.json
+@@ -307,7 +307,7 @@
+           "feedback": "Tasainen nopeus tarkoittaa, että peräkärryyn vaikuttavien voimien *summa* on nolla, ei että jokin voima olisi nolla. Koukku vetää peräkärryä eteenpäin vastusten suuruisella voimalla."
+         }
+       ],
+-      "solution": "**Annettu:** peräkärryn ilmanvastus $F_\\text{i} = 420\\,\\text{N}$ ja vierimisvastus $F_\\text{r} = 260\\,\\text{N}$ taaksepäin, nopeus on vakio ja tie suora\n\n**Kysytty:** peräkärryn voima auton vetokoukkuun $F_{\\text{PA}}$ yksikössä $\\text{N}$\n\n**Periaate:** Peräkärry liikkuu suoraviivaisesti tasaisella nopeudella, joten Newtonin ensimmäisen lain mukaan sen kokonaisvoima on nolla: vetokoukun voima $F_{\\text{AP}}$ eteenpäin on yhtä suuri kuin vastukset yhteensä. Newtonin kolmannen lain mukaan peräkärry vetää koukkua yhtä suurella voimalla taaksepäin.\n\n**Voimakuvio:** Valitaan kappaleeksi peräkärry, ja se piirretään suorakulmiona. Siihen vaikuttavat vaakasuunnassa kolme voimaa: vetokoukun voima $\\overline{F}_{\\text{AP}}$ eteenpäin sekä ilmanvastus $\\overline{F}_\\text{i}$ ja vierimisvastus $\\overline{F}_\\text{r}$ taaksepäin. Pystysuunnassa ovat vielä paino ja tien tukivoima, jotka kumoavat toisensa. Peräkärryn voima koukkuun $\\overline{F}_{\\text{PA}}$ vaikuttaa koukkuun eli autoon, joten se ei kuulu peräkärryn kuvioon. Positiivinen suunta on eteenpäin.\n```voimakuvio\npinta 0\nG 1000\nN 1000\nF_AP 680 oikea\nF_i 420 vasen\nF_r 260 vasen\na 0\n```\n\n**Kaava:** $\\Sigma F_x = F_{\\text{AP}} - F_\\text{i} - F_\\text{r} = 0$ ja $F_{\\text{PA}} = F_{\\text{AP}}$, joten $F_{\\text{PA}} = F_\\text{i} + F_\\text{r}$\n\n**Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $F_{\\text{PA}} = 420\\,\\text{N} + 260\\,\\text{N} = 680\\,\\text{N}$\n\n**Vastaus:** $680\\,\\text{N}$ taaksepäin, kymmenen newtonin tarkkuudella kuten annetut voimat.\n\n**Järkevyys:** Jos koukku vetäisi peräkärryä heikommin kuin $680\\,\\text{N}$, vastukset hidastaisivat sitä, ja vahvemmin vedettynä se kiihtyisi. Tien voiman auton renkaisiin on kumottava auton oman ilmanvastuksen ja vierimisvastuksen lisäksi tämä $680\\,\\text{N}$, joten peräkärry lisää polttoaineen kulutusta."
++      "solution": "**Annettu:** peräkärryn ilmanvastus $F_\\text{i} = 420\\,\\text{N}$ ja vierimisvastus $F_\\text{r} = 260\\,\\text{N}$ taaksepäin, nopeus on vakio ja tie suora\n\n**Kysytty:** peräkärryn voima auton vetokoukkuun $F_{\\text{PA}}$ yksikössä $\\text{N}$\n\n**Periaate:** Peräkärry liikkuu suoraviivaisesti tasaisella nopeudella, joten Newtonin ensimmäisen lain mukaan sen kokonaisvoima on nolla: vetokoukun voima $F_{\\text{AP}}$ eteenpäin on yhtä suuri kuin vastukset yhteensä. Newtonin kolmannen lain mukaan peräkärry vetää koukkua yhtä suurella voimalla taaksepäin.\n\n**Voimakuvio:** Valitaan kappaleeksi peräkärry, ja se piirretään suorakulmiona. Siihen vaikuttavat vaakasuunnassa kolme voimaa: vetokoukun voima $\\overline{F}_{\\text{AP}}$ eteenpäin sekä ilmanvastus $\\overline{F}_\\text{i}$ ja vierimisvastus $\\overline{F}_\\text{r}$ taaksepäin. Pystysuunnassa ovat vielä paino ja tien tukivoima, jotka kumoavat toisensa. Peräkärryn voima koukkuun $\\overline{F}_{\\text{PA}}$ vaikuttaa koukkuun eli autoon, joten se ei kuulu peräkärryn kuvioon. Positiivinen suunta on eteenpäin.\n```voimakuvio\npinta 0\nG 1000\nN 1000\nF_AP 680 oikea\nF_i 420 vasen\nF_r 260 vasen\na 0\n```\n\n**Kaava:** $\\Sigma F_x = F_{\\text{AP}} - F_\\text{i} - F_\\text{r} = 0$ ja $F_{\\text{PA}} = F_{\\text{AP}}$, joten $F_{\\text{PA}} = F_\\text{i} + F_\\text{r}$\n\n**Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $F_{\\text{PA}} = 420\\,\\text{N} + 260\\,\\text{N} = 680\\,\\text{N}$\n\n**Vastaus:** $680\\,\\text{N}$ taaksepäin, kolme merkitsevää numeroa kuten annetuissa voimissa.\n\n**Järkevyys:** Jos koukku vetäisi peräkärryä heikommin kuin $680\\,\\text{N}$, vastukset hidastaisivat sitä, ja vahvemmin vedettynä se kiihtyisi. Tien voiman auton renkaisiin on kumottava auton oman ilmanvastuksen ja vierimisvastuksen lisäksi tämä $680\\,\\text{N}$, joten peräkärry lisää polttoaineen kulutusta."
+     },
+     {
+       "id": "tehtavat",
+--- a/fysiikkalabra/content/fi/FY4/fy4-6/inquiry.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-6/inquiry.json
+@@ -429,8 +429,8 @@
+       "type": "numeric",
+       "title": "2. Laskeminen",
+       "fbd": "equations",
+-      "prompt": "Kirjaa tönäistään kallistetulla pöydän kannella, ja kirja liukuu alas tasaisella nopeudella, kun kannen kaltevuuskulma on $17^\\circ$. Kuinka suuri on kirjan ja kannen välinen liukukitkakerroin?",
+-      "answer": 0.3057,
++      "prompt": "Kirjaa tönäistään kallistetulla pöydän kannella, ja kirja liukuu alas tasaisella nopeudella, kun kannen kaltevuuskulma on $22^\\circ$. Kuinka suuri on kirjan ja kannen välinen liukukitkakerroin?",
++      "answer": 0.404,
+       "unit": "",
+       "tolerance": 0.02,
+       "hints": [
+@@ -440,15 +440,15 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 0.2924,
+-          "feedback": "Laskit $\\sin 17^\\circ$. Kitkakerroin on kitkavoiman ja tukivoiman suhde: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
++          "value": 0.3746,
++          "feedback": "Laskit $\\sin 22^\\circ$. Kitkakerroin on kitkavoiman ja tukivoiman suhde: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
+         },
+         {
+-          "value": 0.9563,
+-          "feedback": "Laskit $\\cos 17^\\circ$. Kitkan on kumottava rinteen suuntainen komponentti $mg\\sin\\alpha$, ja tukivoima on $mg\\cos\\alpha$, joten $\\mu = \\tan\\alpha$."
++          "value": 0.9272,
++          "feedback": "Laskit $\\cos 22^\\circ$. Kitkan on kumottava rinteen suuntainen komponentti $mg\\sin\\alpha$, ja tukivoima on $mg\\cos\\alpha$, joten $\\mu = \\tan\\alpha$."
+         }
+       ],
+-      "solution": "**Annettu:** kannen kaltevuuskulma $\\alpha = 17^\\circ$, kirja liukuu alas tasaisella nopeudella\n\n**Kysytty:** liukukitkakerroin $\\mu$ (ei yksikköä)\n\n**Periaate:** Tasaisessa liikkeessä kiihtyvyys on nolla, joten Newtonin toisen lain mukaan voimien summa on nolla kummassakin suunnassa. Kirja liukuu, joten siihen vaikuttaa liukukitka $F_\\mu = \\mu N$.\n\n**Voimakuvio:** Kirja suorakulmiona kannen suuntaisesti, $x$ kantta pitkin alas ja $y$ kohtisuoraan kannesta ulos. Paino $\\overline{G}$ suoraan alas ja sen komponentit $mg\\sin\\alpha$ ja $mg\\cos\\alpha$ katkoviivoin, tukivoima $\\overline{N}$ kohtisuoraan kannesta ulos ja liukukitka $\\overline{F}_\\mu$ kantta pitkin ylös, koska kirja liukuu alas.\n```voimakuvio\npinta -17\nG 9,81\nN 9,381\nF_mu 2,868 ylös\na 0\nakselit -17\nkomponentit G\n```\n\n**Kaava:** $y$: $N - mg\\cos\\alpha = 0$ ja $x$: $mg\\sin\\alpha - \\mu N = 0$, joten $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Muunnokset:** Kulma on asteina; muita muunnoksia ei tarvita, ja massa supistuu.\n\n**Sijoitus:** $\\mu = \\tan 17^\\circ = 0{,}3057$\n\n**Vastaus:** $0{,}31$, kaksi merkitsevää numeroa kuten kulmassa $17^\\circ$.\n\n**Järkevyys:** Kerroin on positiivinen ja pienempi kuin $1$, kuten kirjan ja puun välillä on tyypillistä. Pienempi kulma tarkoittaisi pienempää kitkakerrointa: jäällä kirja liukuisi tasaisella nopeudella jo hyvin loivassa kulmassa."
++      "solution": "**Annettu:** kannen kaltevuuskulma $\\alpha = 22^\\circ$, kirja liukuu alas tasaisella nopeudella\n\n**Kysytty:** liukukitkakerroin $\\mu$ (ei yksikköä)\n\n**Periaate:** Tasaisessa liikkeessä kiihtyvyys on nolla, joten Newtonin toisen lain mukaan voimien summa on nolla kummassakin suunnassa. Kirja liukuu, joten siihen vaikuttaa liukukitka $F_\\mu = \\mu N$.\n\n**Voimakuvio:** Kirja suorakulmiona kannen suuntaisesti, $x$ kantta pitkin alas ja $y$ kohtisuoraan kannesta ulos. Paino $\\overline{G}$ suoraan alas ja sen komponentit $mg\\sin\\alpha$ ja $mg\\cos\\alpha$ katkoviivoin, tukivoima $\\overline{N}$ kohtisuoraan kannesta ulos ja liukukitka $\\overline{F}_\\mu$ kantta pitkin ylös, koska kirja liukuu alas.\n```voimakuvio\npinta -22\nG 9,81\nN 9,096\nF_mu 3,675 ylös\na 0\nakselit -22\nkomponentit G\n```\n\n**Kaava:** $y$: $N - mg\\cos\\alpha = 0$ ja $x$: $mg\\sin\\alpha - \\mu N = 0$, joten $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Muunnokset:** Kulma on asteina; muita muunnoksia ei tarvita, ja massa supistuu.\n\n**Sijoitus:** $\\mu = \\tan 22^\\circ = 0{,}4040$\n\n**Vastaus:** $0{,}40$, kaksi merkitsevää numeroa kuten kulmassa $22^\\circ$.\n\n**Järkevyys:** Kerroin on positiivinen ja pienempi kuin $1$, kuten kirjan ja puun välillä on tyypillistä. Pienempi kulma tarkoittaisi pienempää kitkakerrointa: jäällä kirja liukuisi tasaisella nopeudella jo hyvin loivassa kulmassa."
+     },
+     {
+       "id": "check-3",
+--- a/fysiikkalabra/content/fi/FY4/fy4-7/inquiry.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-7/inquiry.json
+@@ -468,26 +468,26 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Sovella uuteen tilanteeseen",
+-      "prompt": "Liikenneturvallisuuskampanjassa verrataan törmäystä putoamiseen. Auto ajaa nopeudella $50\\,\\text{km/h}$. Kuinka korkealla nollatason yläpuolella auton potentiaalienergia olisi yhtä suuri kuin sen liike-energia tällä nopeudella? Vastaa metreinä.",
+-      "answer": 9.83186720529568,
++      "prompt": "Liikenneturvallisuuskampanjassa verrataan törmäystä putoamiseen. Auto ajaa nopeudella $60\\,\\text{km/h}$. Kuinka korkealla nollatason yläpuolella auton potentiaalienergia olisi yhtä suuri kuin sen liike-energia tällä nopeudella? Vastaa metreinä.",
++      "answer": 14.16,
+       "unit": "m",
+       "tolerance": 0.02,
+       "hints": [
+         "Kirjoita yhtälö, jossa potentiaalienergia on yhtä suuri kuin liike-energia. Mitä tapahtuu massalle?",
+         "$m g h = \\tfrac{1}{2}\\,m v^2$, joten massa supistuu ja $h = \\tfrac{v^2}{2g}$. Muuta ensin nopeus yksikköön $\\text{m/s}$.",
+-        "$50\\,\\text{km/h} = \\tfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13{,}9\\,\\text{m/s}$."
++        "$60\\,\\text{km/h} = \\tfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16{,}7\\,\\text{m/s}$."
+       ],
+       "mistakes": [
+         {
+-          "value": 127.4,
+-          "feedback": "Sijoitit nopeuden yksikössä $\\text{km/h}$. Muuta ensin: $50\\,\\text{km/h} = 50 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 13{,}9\\,\\text{m/s}$."
++          "value": 183.5,
++          "feedback": "Sijoitit nopeuden yksikössä $\\text{km/h}$. Muuta ensin: $60\\,\\text{km/h} = 60 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 16{,}7\\,\\text{m/s}$."
+         },
+         {
+-          "value": 19.66,
++          "value": 28.32,
+           "feedback": "Kerroin $\\tfrac{1}{2}$ puuttuu. Liike-energia on $\\tfrac{1}{2}\\,m v^2$, joten $h = \\tfrac{v^2}{2g}$."
+         }
+       ],
+-      "solution": "**Annettu:** nopeus $v = 50\\,\\text{km/h}$, putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$; auton massaa ei anneta\n\n**Kysytty:** korkeus $h$ nollatason yläpuolella metreinä, jolla $E_\\text{p} = E_\\text{k}$\n\n**Periaate:** Liike-energia on $\\tfrac{1}{2}\\,m v^2$ ja potentiaalienergia $m g h$. Merkitään ne yhtä suuriksi. Massa on kummassakin tekijänä, joten se supistuu, eikä sitä tarvita. Korkeus on Maan pinnan lähellä pieni, joten $g$ on vakio.\n\n**Kaava:** $m g h = \\tfrac{1}{2}\\,m v^2$, joten $h = \\dfrac{v^2}{2g}$\n\n**Muunnokset:** $50\\,\\text{km/h} = \\dfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13{,}89\\,\\text{m/s}$\n\n**Sijoitus:** $h = \\dfrac{(13{,}89\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\approx 9{,}83\\,\\text{m}$\n\n**Vastaus:** $9{,}8\\,\\text{m}$, kaksi merkitsevää numeroa kuten nopeudessa $50\\,\\text{km/h}$.\n\n**Järkevyys:** Kerrostalon kerros on noin $3\\,\\text{m}$, joten $50\\,\\text{km/h}$:n törmäys vastaa energialtaan putoamista noin kolmannen kerroksen korkeudelta. Pyöristetyillä luvuilla $\\tfrac{14^2}{20} \\approx 9{,}8$, joten tulos täsmää. Korkeus ei riipu massasta, joten se pätee yhtä hyvin pyöräilijään."
++      "solution": "**Annettu:** nopeus $v = 60\\,\\text{km/h}$, putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$; auton massaa ei anneta\n\n**Kysytty:** korkeus $h$ nollatason yläpuolella metreinä, jolla $E_\\text{p} = E_\\text{k}$\n\n**Periaate:** Liike-energia on $\\tfrac{1}{2}\\,m v^2$ ja potentiaalienergia $m g h$. Merkitään ne yhtä suuriksi. Massa on kummassakin tekijänä, joten se supistuu, eikä sitä tarvita. Korkeus on Maan pinnan lähellä pieni, joten $g$ on vakio.\n\n**Kaava:** $m g h = \\tfrac{1}{2}\\,m v^2$, joten $h = \\dfrac{v^2}{2g}$\n\n**Muunnokset:** $60\\,\\text{km/h} = \\dfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16{,}67\\,\\text{m/s}$\n\n**Sijoitus:** $h = \\dfrac{(16{,}67\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\approx 14{,}2\\,\\text{m}$\n\n**Vastaus:** $14\\,\\text{m}$, kaksi merkitsevää numeroa kuten nopeudessa $60\\,\\text{km/h}$.\n\n**Järkevyys:** Kerrostalon kerros on noin $3\\,\\text{m}$, joten $60\\,\\text{km/h}$:n törmäys vastaa energialtaan putoamista noin viidennen kerroksen korkeudelta. Pyöristetyillä luvuilla $\\tfrac{17^2}{20} \\approx 14$, joten tulos täsmää. Korkeus ei riipu massasta, joten se pätee yhtä hyvin pyöräilijään."
+     },
+     {
+       "id": "tehtavat",
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-16/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-16/inquiry.json
+@@ -256,8 +256,8 @@
+       "type": "numeric",
+       "title": "Sovella uuteen tilanteeseen",
+       "fbd": "equations",
+-      "prompt": "Laskuvarjohyppääjän massa varusteineen on $78{,}0\\,\\text{kg}$. Kun varjo avautuu, hänen nopeutensa pienenee arvosta $20{,}0\\,\\text{m/s}$ arvoon $5{,}0\\,\\text{m/s}$. Samalla hän laskeutuu $60\\,\\text{m}$. Kuinka paljon mekaanista energiaa muuttuu muiksi energiamuodoiksi? Piirrä ensin voimakuvio. Päätä sitten, ratkaiset tehtävän liikeyhtälöllä vai energiaperiaatteella. Vastaa kilojouleina.",
+-      "answer": 60.5358,
++      "prompt": "Laskuvarjohyppääjän massa varusteineen on $78{,}0\\,\\text{kg}$. Kun varjo avautuu, hänen nopeutensa pienenee arvosta $20{,}0\\,\\text{m/s}$ arvoon $5{,}0\\,\\text{m/s}$. Samalla hän laskeutuu $40\\,\\text{m}$. Kuinka paljon mekaanista energiaa muuttuu muiksi energiamuodoiksi? Piirrä ensin voimakuvio. Päätä sitten, ratkaiset tehtävän liikeyhtälöllä vai energiaperiaatteella. Vastaa kilojouleina.",
++      "answer": 45.2322,
+       "unit": "kJ",
+       "tolerance": 0.02,
+       "hints": [
+@@ -267,23 +267,23 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 45.9108,
++          "value": 30.6072,
+           "feedback": "Laskit vain potentiaalienergian muutoksen $mgh$. Hyppääjä myös hidastuu, joten myös liike-energia pienenee ja muuttuu muiksi energiamuodoiksi."
+         },
+         {
+           "value": 14.625,
+-          "feedback": "Laskit vain liike-energian pienenemisen. Hyppääjä myös laskeutuu $60\\,\\text{m}$, joten myös potentiaalienergia pienenee."
++          "feedback": "Laskit vain liike-energian pienenemisen. Hyppääjä myös laskeutuu $40\\,\\text{m}$, joten myös potentiaalienergia pienenee."
+         },
+         {
+-          "value": 31.2858,
++          "value": 15.9822,
+           "feedback": "Vähensit liike-energian muutoksen potentiaalienergian muutoksesta. Molemmat energiat pienenevät ja molemmat muuttuvat muiksi energiamuodoiksi, joten ne lasketaan yhteen."
+         },
+         {
+-          "value": 60535.8,
++          "value": 45232.2,
+           "feedback": "Tulos on jouleina. Muuta se kilojouleiksi: $1\\,\\text{kJ} = 1000\\,\\text{J}$."
+         }
+       ],
+-      "solution": "**Annettu:** $m = 78{,}0\\,\\text{kg}$, $v_1 = 20{,}0\\,\\text{m/s}$, $v_2 = 5{,}0\\,\\text{m/s}$, korkeuden muutos $h = 60\\,\\text{m}$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** muiksi energiamuodoiksi muuttuva mekaaninen energia $|\\Delta E_\\text{mek}|$ yksikössä $\\text{kJ}$\n\n**Periaate:** Ilmanvastuksen voima ei ole annettu eikä se pysy vakiona, joten liikeyhtälö ei riitä. Se tarvitsisi voiman tai kiihtyvyyden. Energiaperiaate antaa ilmanvastuksen työn suoraan alku- ja lopputilan mekaanisen energian erotuksena: $W_\\text{v} = \\Delta E_\\text{mek}$. Siksi valitaan energiaperiaate.\n\n**Voimakuvio:** Hyppääjä varjoineen suorakulmiona. Paino $\\overline{G}$ keskipisteestä alas ja ilmanvastus $\\overline{F}_\\text{v}$ yläpinnasta ylös. Hyppääjä hidastuu, joten kiihtyvyys osoittaa ylös ja ilmanvastus on painoa suurempi (keskiarvona $60\\,\\text{kJ} / 60\\,\\text{m} \\approx 1{,}0\\,\\text{kN}$). Nopeus alas merkitään erikseen eikä voimaksi.\n```voimakuvio\nG 765,2\nF_v 1008,9 ylös\na ylös\nv alas\n```\n\n**Kaava:** $E_\\text{mek} = \\tfrac12 mv^2 + mgy$, joten laskeutumisessa mekaaninen energia pienenee määrällä $mgh + \\tfrac12 m(v_1^2 - v_2^2)$\n\n**Muunnokset:** Lasketaan jouleina ja muutetaan lopuksi kilojouleiksi: $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Sijoitus:**\n```latex\n\\begin{aligned}\n\\Delta E_\\text{p} &= 78{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot 9{,}81\\,\\text{m/s}^2 \\\\\n&\\quad \\cdot 60\\,\\text{m} \\\\\n&= 45\\,910{,}8\\,\\text{J} \\\\\n\\Delta E_\\text{k} &= \\tfrac12\\cdot 78{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot (400 - 25)\\,\\text{m}^2/\\text{s}^2 \\\\\n&= 14\\,625\\,\\text{J} \\\\\n|\\Delta E_\\text{mek}| &= 45\\,910{,}8\\,\\text{J} + 14\\,625\\,\\text{J} \\\\\n&= 60\\,535{,}8\\,\\text{J} \\approx 61\\,\\text{kJ}\n\\end{aligned}\n```\n\n**Vastaus:** $61\\,\\text{kJ}$, kaksi merkitsevää numeroa kuten nopeudessa $5{,}0\\,\\text{m/s}$ ja korkeudessa $60\\,\\text{m}$.\n\n**Järkevyys:** Potentiaalienergia pienenee noin $46\\,\\text{kJ}$ ja liike-energia noin $15\\,\\text{kJ}$, yhteensä noin $61\\,\\text{kJ}$. Keskimääräinen ilmanvastus on $61\\,\\text{kJ} / 60\\,\\text{m} \\approx 1{,}0\\,\\text{kN}$, noin $1{,}3$-kertainen paino ($765\\,\\text{N}$), joten hyppääjä hidastuu, kuten tehtävässä."
++      "solution": "**Annettu:** $m = 78{,}0\\,\\text{kg}$, $v_1 = 20{,}0\\,\\text{m/s}$, $v_2 = 5{,}0\\,\\text{m/s}$, korkeuden muutos $h = 40\\,\\text{m}$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** muiksi energiamuodoiksi muuttuva mekaaninen energia $|\\Delta E_\\text{mek}|$ yksikössä $\\text{kJ}$\n\n**Periaate:** Ilmanvastuksen voima ei ole annettu eikä se pysy vakiona, joten liikeyhtälö ei riitä. Se tarvitsisi voiman tai kiihtyvyyden. Energiaperiaate antaa ilmanvastuksen työn suoraan alku- ja lopputilan mekaanisen energian erotuksena: $W_\\text{v} = \\Delta E_\\text{mek}$. Siksi valitaan energiaperiaate.\n\n**Voimakuvio:** Hyppääjä varjoineen suorakulmiona. Paino $\\overline{G}$ keskipisteestä alas ja ilmanvastus $\\overline{F}_\\text{v}$ yläpinnasta ylös. Hyppääjä hidastuu, joten kiihtyvyys osoittaa ylös ja ilmanvastus on painoa suurempi (keskiarvona $45\\,\\text{kJ} / 40\\,\\text{m} \\approx 1{,}1\\,\\text{kN}$). Nopeus alas merkitään erikseen eikä voimaksi.\n```voimakuvio\nG 765,2\nF_v 1130,8 ylös\na ylös\nv alas\n```\n\n**Kaava:** $E_\\text{mek} = \\tfrac12 mv^2 + mgy$, joten laskeutumisessa mekaaninen energia pienenee määrällä $mgh + \\tfrac12 m(v_1^2 - v_2^2)$\n\n**Muunnokset:** Lasketaan jouleina ja muutetaan lopuksi kilojouleiksi: $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Sijoitus:**\n```latex\n\\begin{aligned}\n\\Delta E_\\text{p} &= 78{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot 9{,}81\\,\\text{m/s}^2 \\\\\n&\\quad \\cdot 40\\,\\text{m} \\\\\n&= 30\\,607{,}2\\,\\text{J} \\\\\n\\Delta E_\\text{k} &= \\tfrac12\\cdot 78{,}0\\,\\text{kg} \\\\\n&\\quad \\cdot (400 - 25)\\,\\text{m}^2/\\text{s}^2 \\\\\n&= 14\\,625\\,\\text{J} \\\\\n|\\Delta E_\\text{mek}| &= 30\\,607{,}2\\,\\text{J} + 14\\,625\\,\\text{J} \\\\\n&= 45\\,232{,}2\\,\\text{J} \\approx 45\\,\\text{kJ}\n\\end{aligned}\n```\n\n**Vastaus:** $45\\,\\text{kJ}$, kaksi merkitsevää numeroa kuten nopeudessa $5{,}0\\,\\text{m/s}$ ja korkeudessa $40\\,\\text{m}$.\n\n**Järkevyys:** Potentiaalienergia pienenee noin $30{,}6\\,\\text{kJ}$ ja liike-energia noin $14{,}6\\,\\text{kJ}$, yhteensä noin $45\\,\\text{kJ}$. Keskimääräinen ilmanvastus on $45\\,\\text{kJ} / 40\\,\\text{m} \\approx 1{,}1\\,\\text{kN}$, noin $1{,}5$-kertainen paino ($765\\,\\text{N}$), joten hyppääjä hidastuu, kuten tehtävässä."
+     },
+     {
+       "id": "tehtavat",
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-17/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-17/inquiry.json
+@@ -526,8 +526,8 @@
+       "title": "Sovella uuteen tilanteeseen",
+       "fbd": "equations",
+       "optional": true,
+-      "prompt": "Täytettävän kumiveneen massa on $12{,}0\\,\\text{kg}$, ja sen koko tilavuus on $0{,}300\\,\\text{m}^3$. Vene on makeassa vedessä. Vene voi kellua korkeintaan niin, että koko vene on veden alla. Kuinka suuri lisäkuorman massa voi olla, kun vene pysyy kellumassa levossa? Vastaa kilogrammoina.",
+-      "answer": 288.0,
++      "prompt": "Täytettävän kumiveneen massa on $18{,}0\\,\\text{kg}$, ja sen koko tilavuus on $0{,}300\\,\\text{m}^3$. Vene on makeassa vedessä. Vene voi kellua korkeintaan niin, että koko vene on veden alla. Kuinka suuri lisäkuorman massa voi olla, kun vene pysyy kellumassa levossa? Vastaa kilogrammoina.",
++      "answer": 282.0,
+       "unit": "kg",
+       "tolerance": 0.02,
+       "hints": [
+@@ -538,14 +538,14 @@
+       "mistakes": [
+         {
+           "value": 300,
+-          "feedback": "Tämä on koko syrjäytetyn veden massa. Siihen kuuluu veneen oma massa $12{,}0\\,\\text{kg}$, joten kuormalle jää vähemmän: $m_\\text{kuorma} = \\rho V - m_\\text{vene}$."
++          "feedback": "Tämä on koko syrjäytetyn veden massa. Siihen kuuluu veneen oma massa $18{,}0\\,\\text{kg}$, joten kuormalle jää vähemmän: $m_\\text{kuorma} = \\rho V - m_\\text{vene}$."
+         },
+         {
+-          "value": 12,
++          "value": 18,
+           "feedback": "Tämä on veneen oma massa. Kysytään lisäkuormaa, jonka vene voi kantaa oman massansa lisäksi. Noste vastaa koko massaa $\\rho V$."
+         }
+       ],
+-      "solution": "**Annettu:** vene $m_\\text{vene} = 12{,}0\\,\\text{kg}$, tilavuus $V = 0{,}300\\,\\text{m}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin lisäkuorman massa $m_\\text{kuorma}$ yksikössä $\\text{kg}$\n\n**Periaate:** Valitaan kappaleeksi vene kuormineen. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kun vene kelluu levossa, kokonaisvoima on nolla, joten noste on yhtä suuri kuin paino. Noste on suurimmillaan, kun vene on kokonaan veden alla. Vene ei voi syrjäyttää enempää vettä kuin koko tilavuutensa verran.\n\n**Voimakuvio:** Vene kuormineen suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$ ja $G = (m_\\text{vene} + m_\\text{kuorma})g$. Enimmäisnoste on $F_\\text{noste} = \\rho V g$, joten $\\rho V g = (m_\\text{vene} + m_\\text{kuorma})g$ ja $m_\\text{kuorma} = \\rho V - m_\\text{vene}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä eli perusyksiköissä, joten muunnoksia ei tarvita. Putoamiskiihtyvyys $g$ supistuu pois eli se voidaan jättää pois.\n\n**Sijoitus:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0{,}300\\,\\text{m}^3 = 300\\,\\text{kg}$ ja $m_\\text{kuorma} = 300\\,\\text{kg} - 12{,}0\\,\\text{kg} = 288\\,\\text{kg}$\n\n**Vastaus:** $288\\,\\text{kg}$. Vastauksessa on kolme merkitsevää numeroa, kuten veneen massassa $12{,}0\\,\\text{kg}$ ja tilavuudessa $0{,}300\\,\\text{m}^3$.\n\n**Järkevyys:** Vesimäärän $0{,}300\\,\\text{m}^3$ massa on $300\\,\\text{kg}$. Vene voi siis kantaa kuormaa lähes sen verran. Veneen oma massa $12{,}0\\,\\text{kg}$ on pieni siihen verrattuna, joten tulos on vain vähän alle $300\\,\\text{kg}$."
++      "solution": "**Annettu:** vene $m_\\text{vene} = 18{,}0\\,\\text{kg}$, tilavuus $V = 0{,}300\\,\\text{m}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin lisäkuorman massa $m_\\text{kuorma}$ yksikössä $\\text{kg}$\n\n**Periaate:** Valitaan kappaleeksi vene kuormineen. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kun vene kelluu levossa, kokonaisvoima on nolla, joten noste on yhtä suuri kuin paino. Noste on suurimmillaan, kun vene on kokonaan veden alla. Vene ei voi syrjäyttää enempää vettä kuin koko tilavuutensa verran.\n\n**Voimakuvio:** Vene kuormineen suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$ ja $G = (m_\\text{vene} + m_\\text{kuorma})g$. Enimmäisnoste on $F_\\text{noste} = \\rho V g$, joten $\\rho V g = (m_\\text{vene} + m_\\text{kuorma})g$ ja $m_\\text{kuorma} = \\rho V - m_\\text{vene}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä eli perusyksiköissä, joten muunnoksia ei tarvita. Putoamiskiihtyvyys $g$ supistuu pois eli se voidaan jättää pois.\n\n**Sijoitus:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0{,}300\\,\\text{m}^3 = 300\\,\\text{kg}$ ja $m_\\text{kuorma} = 300\\,\\text{kg} - 18{,}0\\,\\text{kg} = 282\\,\\text{kg}$\n\n**Vastaus:** $282\\,\\text{kg}$. Vastauksessa on kolme merkitsevää numeroa, kuten veneen massassa $18{,}0\\,\\text{kg}$ ja tilavuudessa $0{,}300\\,\\text{m}^3$.\n\n**Järkevyys:** Vesimäärän $0{,}300\\,\\text{m}^3$ massa on $300\\,\\text{kg}$. Vene voi siis kantaa kuormaa lähes sen verran. Veneen oma massa $18{,}0\\,\\text{kg}$ on pieni siihen verrattuna, joten tulos on vain vähän alle $300\\,\\text{kg}$."
+     },
+     {
+       "id": "tehtavat",
+@@ -591,9 +591,9 @@
+       "type": "numeric",
+       "title": "2. Laskeminen",
+       "fbd": "equations",
+-      "prompt": "Puukuution massa on $0{,}320\\,\\text{kg}$ ja tilavuus $0{,}500\\,\\text{dm}^3$. Kuutio kelluu levossa vedessä. Kuinka suuri tilavuus kuutiosta on veden alla? Vastaa kuutiodesimetreinä.",
+-      "answer": 0.32,
+-      "unit": "dm³",
++      "prompt": "Puukuution massa on $0{,}320\\,\\text{kg}$ ja tilavuus $0{,}500\\,\\text{dm}^3$. Kuutio kelluu levossa vedessä. Kuinka suuri tilavuus kuutiosta on veden alla? Vastaa kuutiosenttimetreinä.",
++      "answer": 320.0,
++      "unit": "cm³",
+       "tolerance": 0.02,
+       "hints": [
+         "Kuutio on levossa. Mikä on silloin kokonaisvoima? Miten noste ja paino ovat toistensa suhteen?",
+@@ -602,15 +602,19 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 0.5,
++          "value": 500,
+           "feedback": "Tämä on koko kuution tilavuus. Kuutio kelluu, joten vain osa kuutiosta on veden alla. Syrjäytetty tilavuus on pienempi kuin kuution tilavuus."
+         },
+         {
+-          "value": 0.18,
++          "value": 180,
+           "feedback": "Tämä on veden pinnan yläpuolella oleva osa, $V - V_\\text{syrj}$. Kysytään veden alla olevaa osaa."
++        },
++        {
++          "value": 0.32,
++          "feedback": "Lukuarvo $0{,}320$ on tilavuus kuutiodesimetreinä. Muuta se kuutiosenttimetreiksi: $1\\,\\text{dm}^3 = 1000\\,\\text{cm}^3$."
+         }
+       ],
+-      "solution": "**Annettu:** $m = 0{,}320\\,\\text{kg}$, $V = 0{,}500\\,\\text{dm}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** syrjäytetty tilavuus $V_\\text{syrj}$ yksikössä $\\text{dm}^3$\n\n**Periaate:** Valitaan kappaleeksi kuutio. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kuutio kelluu levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin paino. Noste on Arkhimedeen lain mukaan syrjäytetyn veden paino.\n\n**Voimakuvio:** Kuutio suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$, $\\rho V_\\text{syrj} g = mg$ ja $V_\\text{syrj} = \\dfrac{m}{\\rho}$\n\n**Muunnokset:** $V_\\text{syrj}$ lasketaan kuutiometreinä ja muutetaan lopuksi kuutiodesimetreiksi: $1\\,\\text{m}^3 = 1000\\,\\text{dm}^3$.\n\n**Sijoitus:** $V_\\text{syrj} = \\dfrac{0{,}320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3{,}20 \\cdot 10^{-4}\\,\\text{m}^3 = 3{,}20 \\cdot 10^{-4} \\cdot 1000\\,\\text{dm}^3 = 0{,}320\\,\\text{dm}^3$\n\n**Vastaus:** $0{,}320\\,\\text{dm}^3$. Vastauksessa on kolme merkitsevää numeroa, kuten massassa $0{,}320\\,\\text{kg}$.\n\n**Järkevyys:** Kuution tiheys on $\\dfrac{0{,}320\\,\\text{kg}}{0{,}500\\,\\text{dm}^3} = 0{,}640\\,\\text{kg/dm}^3$, joten veden alla on $64{,}0\\,\\%$ kuutiosta, ja $64{,}0\\,\\%$ luvusta $0{,}500\\,\\text{dm}^3$ on $0{,}320\\,\\text{dm}^3$. Tulos on pienempi kuin koko tilavuus, kuten kelluvalla kappaleella kuuluukin olla."
++      "solution": "**Annettu:** $m = 0{,}320\\,\\text{kg}$, $V = 0{,}500\\,\\text{dm}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** syrjäytetty tilavuus $V_\\text{syrj}$ yksikössä $\\text{cm}^3$\n\n**Periaate:** Valitaan kappaleeksi kuutio. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kuutio kelluu levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin paino. Noste on Arkhimedeen lain mukaan syrjäytetyn veden paino.\n\n**Voimakuvio:** Kuutio suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$, $\\rho V_\\text{syrj} g = mg$ ja $V_\\text{syrj} = \\dfrac{m}{\\rho}$\n\n**Muunnokset:** $V_\\text{syrj}$ lasketaan kuutiometreinä ja muutetaan lopuksi kuutiosenttimetreiksi: $1\\,\\text{m}^3 = 10^{6}\\,\\text{cm}^3$.\n\n**Sijoitus:** $V_\\text{syrj} = \\dfrac{0{,}320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3{,}20 \\cdot 10^{-4}\\,\\text{m}^3 = 3{,}20 \\cdot 10^{-4} \\cdot 10^{6}\\,\\text{cm}^3 = 320\\,\\text{cm}^3$\n\n**Vastaus:** $320\\,\\text{cm}^3$. Vastauksessa on kolme merkitsevää numeroa, kuten massassa $0{,}320\\,\\text{kg}$.\n\n**Järkevyys:** Kuution tiheys on $\\dfrac{0{,}320\\,\\text{kg}}{0{,}500\\,\\text{dm}^3} = 0{,}640\\,\\text{kg/dm}^3$, joten veden alla on $64{,}0\\,\\%$ kuutiosta, ja $64{,}0\\,\\%$ luvusta $0{,}500\\,\\text{dm}^3$ on $0{,}320\\,\\text{dm}^3 = 320\\,\\text{cm}^3$. Tulos on pienempi kuin koko tilavuus, kuten kelluvalla kappaleella kuuluukin olla."
+     },
+     {
+       "id": "check-3",
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-3/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-3/inquiry.json
+@@ -307,7 +307,7 @@
+           "feedback": "Tasainen nopeus tarkoittaa, että peräkärryyn vaikuttavien voimien *summa* on nolla. Se ei tarkoita, että jokin voima olisi nolla. Koukku vetää peräkärryä eteenpäin vastusten suuruisella voimalla."
+         }
+       ],
+-      "solution": "**Annettu:** peräkärryn ilmanvastus $F_\\text{i} = 420\\,\\text{N}$ ja vierimisvastus $F_\\text{r} = 260\\,\\text{N}$ taaksepäin, nopeus on vakio ja tie suora\n\n**Kysytty:** peräkärryn voima auton vetokoukkuun $F_{\\text{PA}}$ yksikössä $\\text{N}$\n\n**Periaate:** Peräkärry liikkuu suoraan tasaisella nopeudella, joten Newtonin ensimmäisen lain mukaan sen kokonaisvoima on nolla. Vetokoukun voima $F_{\\text{AP}}$ eteenpäin on siis yhtä suuri kuin vastukset yhteensä. Newtonin kolmannen lain mukaan peräkärry vetää koukkua taaksepäin yhtä suurella voimalla.\n\n**Voimakuvio:** Valitaan kappaleeksi peräkärry. Se piirretään suorakulmiona. Siihen vaikuttavat vaakasuunnassa kolme voimaa: vetokoukun voima $\\overline{F}_{\\text{AP}}$ eteenpäin sekä ilmanvastus $\\overline{F}_\\text{i}$ ja vierimisvastus $\\overline{F}_\\text{r}$ taaksepäin. Pystysuunnassa ovat vielä paino ja tien tukivoima, jotka kumoavat toisensa. Peräkärryn voima koukkuun $\\overline{F}_{\\text{PA}}$ vaikuttaa koukkuun eli autoon, joten se ei kuulu peräkärryn kuvioon. Positiivinen suunta on eteenpäin.\n```voimakuvio\npinta 0\nG 1000\nN 1000\nF_AP 680 oikea\nF_i 420 vasen\nF_r 260 vasen\na 0\n```\n\n**Kaava:** $\\Sigma F_x = F_{\\text{AP}} - F_\\text{i} - F_\\text{r} = 0$ ja $F_{\\text{PA}} = F_{\\text{AP}}$, joten $F_{\\text{PA}} = F_\\text{i} + F_\\text{r}$\n\n**Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $F_{\\text{PA}} = 420\\,\\text{N} + 260\\,\\text{N} = 680\\,\\text{N}$\n\n**Vastaus:** $680\\,\\text{N}$ taaksepäin, kymmenen newtonin tarkkuudella kuten annetut voimat.\n\n**Järkevyys:** Jos koukku vetäisi peräkärryä heikommin kuin $680\\,\\text{N}$, vastukset hidastaisivat sitä. Jos koukku vetäisi vahvemmin, peräkärry kiihtyisi. Tien voiman auton renkaisiin on kumottava auton oman ilmanvastuksen ja vierimisvastuksen lisäksi tämä $680\\,\\text{N}$, joten peräkärry lisää polttoaineen kulutusta."
++      "solution": "**Annettu:** peräkärryn ilmanvastus $F_\\text{i} = 420\\,\\text{N}$ ja vierimisvastus $F_\\text{r} = 260\\,\\text{N}$ taaksepäin, nopeus on vakio ja tie suora\n\n**Kysytty:** peräkärryn voima auton vetokoukkuun $F_{\\text{PA}}$ yksikössä $\\text{N}$\n\n**Periaate:** Peräkärry liikkuu suoraan tasaisella nopeudella, joten Newtonin ensimmäisen lain mukaan sen kokonaisvoima on nolla. Vetokoukun voima $F_{\\text{AP}}$ eteenpäin on siis yhtä suuri kuin vastukset yhteensä. Newtonin kolmannen lain mukaan peräkärry vetää koukkua taaksepäin yhtä suurella voimalla.\n\n**Voimakuvio:** Valitaan kappaleeksi peräkärry. Se piirretään suorakulmiona. Siihen vaikuttavat vaakasuunnassa kolme voimaa: vetokoukun voima $\\overline{F}_{\\text{AP}}$ eteenpäin sekä ilmanvastus $\\overline{F}_\\text{i}$ ja vierimisvastus $\\overline{F}_\\text{r}$ taaksepäin. Pystysuunnassa ovat vielä paino ja tien tukivoima, jotka kumoavat toisensa. Peräkärryn voima koukkuun $\\overline{F}_{\\text{PA}}$ vaikuttaa koukkuun eli autoon, joten se ei kuulu peräkärryn kuvioon. Positiivinen suunta on eteenpäin.\n```voimakuvio\npinta 0\nG 1000\nN 1000\nF_AP 680 oikea\nF_i 420 vasen\nF_r 260 vasen\na 0\n```\n\n**Kaava:** $\\Sigma F_x = F_{\\text{AP}} - F_\\text{i} - F_\\text{r} = 0$ ja $F_{\\text{PA}} = F_{\\text{AP}}$, joten $F_{\\text{PA}} = F_\\text{i} + F_\\text{r}$\n\n**Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $F_{\\text{PA}} = 420\\,\\text{N} + 260\\,\\text{N} = 680\\,\\text{N}$\n\n**Vastaus:** $680\\,\\text{N}$ taaksepäin, kolme merkitsevää numeroa kuten annetuissa voimissa.\n\n**Järkevyys:** Jos koukku vetäisi peräkärryä heikommin kuin $680\\,\\text{N}$, vastukset hidastaisivat sitä. Jos koukku vetäisi vahvemmin, peräkärry kiihtyisi. Tien voiman auton renkaisiin on kumottava auton oman ilmanvastuksen ja vierimisvastuksen lisäksi tämä $680\\,\\text{N}$, joten peräkärry lisää polttoaineen kulutusta."
+     },
+     {
+       "id": "tehtavat",
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-6/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-6/inquiry.json
+@@ -429,8 +429,8 @@
+       "type": "numeric",
+       "title": "2. Laskeminen",
+       "fbd": "equations",
+-      "prompt": "Kirjaa tönäistään kallistetulla pöydän kannella, ja kirja liukuu alas tasaisella nopeudella. Kannen kaltevuuskulma on $17^\\circ$. Kuinka suuri on kirjan ja kannen välinen liukukitkakerroin?",
+-      "answer": 0.3057,
++      "prompt": "Kirjaa tönäistään kallistetulla pöydän kannella, ja kirja liukuu alas tasaisella nopeudella. Kannen kaltevuuskulma on $22^\\circ$. Kuinka suuri on kirjan ja kannen välinen liukukitkakerroin?",
++      "answer": 0.404,
+       "unit": "",
+       "tolerance": 0.02,
+       "hints": [
+@@ -440,15 +440,15 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 0.2924,
+-          "feedback": "Laskit $\\sin 17^\\circ$. Kitkakerroin on kitkavoiman ja tukivoiman suhde: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
++          "value": 0.3746,
++          "feedback": "Laskit $\\sin 22^\\circ$. Kitkakerroin on kitkavoiman ja tukivoiman suhde: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
+         },
+         {
+-          "value": 0.9563,
+-          "feedback": "Laskit $\\cos 17^\\circ$. Kitkan on kumottava rinteen suuntainen komponentti $mg\\sin\\alpha$. Tukivoima on $mg\\cos\\alpha$, joten $\\mu = \\tan\\alpha$."
++          "value": 0.9272,
++          "feedback": "Laskit $\\cos 22^\\circ$. Kitkan on kumottava rinteen suuntainen komponentti $mg\\sin\\alpha$. Tukivoima on $mg\\cos\\alpha$, joten $\\mu = \\tan\\alpha$."
+         }
+       ],
+-      "solution": "**Annettu:** kannen kaltevuuskulma $\\alpha = 17^\\circ$, kirja liukuu alas tasaisella nopeudella\n\n**Kysytty:** liukukitkakerroin $\\mu$ (ei yksikköä)\n\n**Periaate:** Tasaisessa liikkeessä kiihtyvyys on nolla. Newtonin toisen lain mukaan voimien summa on silloin nolla kummassakin suunnassa. Kirja liukuu, joten siihen vaikuttaa liukukitka $F_\\mu = \\mu N$.\n\n**Voimakuvio:** Kirja on piirretty suorakulmiona kannen suuntaisesti. Akseli $x$ osoittaa kantta pitkin alas ja akseli $y$ kohtisuoraan kannesta ulos. Paino $\\overline{G}$ osoittaa suoraan alas, ja sen komponentit $mg\\sin\\alpha$ ja $mg\\cos\\alpha$ on piirretty katkoviivoin. Tukivoima $\\overline{N}$ osoittaa kohtisuoraan kannesta ulos. Liukukitka $\\overline{F}_\\mu$ osoittaa kantta pitkin ylös, koska kirja liukuu alas.\n```voimakuvio\npinta -17\nG 9,81\nN 9,381\nF_mu 2,868 ylös\na 0\nakselit -17\nkomponentit G\n```\n\n**Kaava:** $y$: $N - mg\\cos\\alpha = 0$ ja $x$: $mg\\sin\\alpha - \\mu N = 0$, joten $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Muunnokset:** Kulma on asteina. Muita muunnoksia ei tarvita, ja massa supistuu.\n\n**Sijoitus:** $\\mu = \\tan 17^\\circ = 0{,}3057$\n\n**Vastaus:** $0{,}31$. Vastauksessa on kaksi merkitsevää numeroa kuten kulmassa $17^\\circ$.\n\n**Järkevyys:** Kerroin on positiivinen ja pienempi kuin $1$, kuten kirjan ja puun välillä on tyypillistä. Pienempi kulma tarkoittaisi pienempää kitkakerrointa: jäällä kirja liukuisi tasaisella nopeudella jo hyvin loivassa kulmassa."
++      "solution": "**Annettu:** kannen kaltevuuskulma $\\alpha = 22^\\circ$, kirja liukuu alas tasaisella nopeudella\n\n**Kysytty:** liukukitkakerroin $\\mu$ (ei yksikköä)\n\n**Periaate:** Tasaisessa liikkeessä kiihtyvyys on nolla. Newtonin toisen lain mukaan voimien summa on silloin nolla kummassakin suunnassa. Kirja liukuu, joten siihen vaikuttaa liukukitka $F_\\mu = \\mu N$.\n\n**Voimakuvio:** Kirja on piirretty suorakulmiona kannen suuntaisesti. Akseli $x$ osoittaa kantta pitkin alas ja akseli $y$ kohtisuoraan kannesta ulos. Paino $\\overline{G}$ osoittaa suoraan alas, ja sen komponentit $mg\\sin\\alpha$ ja $mg\\cos\\alpha$ on piirretty katkoviivoin. Tukivoima $\\overline{N}$ osoittaa kohtisuoraan kannesta ulos. Liukukitka $\\overline{F}_\\mu$ osoittaa kantta pitkin ylös, koska kirja liukuu alas.\n```voimakuvio\npinta -22\nG 9,81\nN 9,096\nF_mu 3,675 ylös\na 0\nakselit -22\nkomponentit G\n```\n\n**Kaava:** $y$: $N - mg\\cos\\alpha = 0$ ja $x$: $mg\\sin\\alpha - \\mu N = 0$, joten $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Muunnokset:** Kulma on asteina. Muita muunnoksia ei tarvita, ja massa supistuu.\n\n**Sijoitus:** $\\mu = \\tan 22^\\circ = 0{,}4040$\n\n**Vastaus:** $0{,}40$. Vastauksessa on kaksi merkitsevää numeroa kuten kulmassa $22^\\circ$.\n\n**Järkevyys:** Kerroin on positiivinen ja pienempi kuin $1$, kuten kirjan ja puun välillä on tyypillistä. Pienempi kulma tarkoittaisi pienempää kitkakerrointa: jäällä kirja liukuisi tasaisella nopeudella jo hyvin loivassa kulmassa."
+     },
+     {
+       "id": "check-3",
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-7/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-7/inquiry.json
+@@ -468,26 +468,26 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Sovella uuteen tilanteeseen",
+-      "prompt": "Liikenneturvallisuuskampanjassa verrataan törmäystä putoamiseen. Auto ajaa nopeudella $50\\,\\text{km/h}$. Kuinka korkealla nollatason yläpuolella auton potentiaalienergia olisi yhtä suuri kuin sen liike-energia tällä nopeudella? Vastaa metreinä.",
+-      "answer": 9.83186720529568,
++      "prompt": "Liikenneturvallisuuskampanjassa verrataan törmäystä putoamiseen. Auto ajaa nopeudella $60\\,\\text{km/h}$. Kuinka korkealla nollatason yläpuolella auton potentiaalienergia olisi yhtä suuri kuin sen liike-energia tällä nopeudella? Vastaa metreinä.",
++      "answer": 14.16,
+       "unit": "m",
+       "tolerance": 0.02,
+       "hints": [
+         "Kirjoita yhtälö, jossa potentiaalienergia on yhtä suuri kuin liike-energia. Mitä tapahtuu massalle?",
+         "$m g h = \\tfrac{1}{2}\\,m v^2$, joten massa supistuu ja $h = \\tfrac{v^2}{2g}$. Muuta ensin nopeus yksikköön $\\text{m/s}$.",
+-        "$50\\,\\text{km/h} = \\tfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13{,}9\\,\\text{m/s}$."
++        "$60\\,\\text{km/h} = \\tfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16{,}7\\,\\text{m/s}$."
+       ],
+       "mistakes": [
+         {
+-          "value": 127.4,
+-          "feedback": "Sijoitit nopeuden yksikössä $\\text{km/h}$. Muuta se ensin: $50\\,\\text{km/h} = 50 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 13{,}9\\,\\text{m/s}$."
++          "value": 183.5,
++          "feedback": "Sijoitit nopeuden yksikössä $\\text{km/h}$. Muuta se ensin: $60\\,\\text{km/h} = 60 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 16{,}7\\,\\text{m/s}$."
+         },
+         {
+-          "value": 19.66,
++          "value": 28.32,
+           "feedback": "Kerroin $\\tfrac{1}{2}$ puuttuu. Liike-energia on $\\tfrac{1}{2}\\,m v^2$, joten $h = \\tfrac{v^2}{2g}$."
+         }
+       ],
+-      "solution": "**Annettu:** nopeus $v = 50\\,\\text{km/h}$, putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$; auton massaa ei anneta\n\n**Kysytty:** korkeus $h$ nollatason yläpuolella metreinä, kun $E_\\text{p} = E_\\text{k}$\n\n**Periaate:** Liike-energia on $\\tfrac{1}{2}\\,m v^2$ ja potentiaalienergia $m g h$. Merkitään ne yhtä suuriksi. Massa on kummassakin tekijänä, joten se supistuu. Massaa ei siis tarvita. Maan pinnan lähellä korkeus on pieni, joten $g$ on vakio.\n\n**Kaava:** $m g h = \\tfrac{1}{2}\\,m v^2$, joten $h = \\dfrac{v^2}{2g}$\n\n**Muunnokset:** $50\\,\\text{km/h} = \\dfrac{50 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 13{,}89\\,\\text{m/s}$\n\n**Sijoitus:** $h = \\dfrac{(13{,}89\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\approx 9{,}83\\,\\text{m}$\n\n**Vastaus:** $9{,}8\\,\\text{m}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa $50\\,\\text{km/h}$.\n\n**Järkevyys:** Kerrostalon yksi kerros on noin $3\\,\\text{m}$. Törmäys nopeudella $50\\,\\text{km/h}$ vastaa energialtaan putoamista noin kolmannen kerroksen korkeudelta. Pyöristetyillä luvuilla $\\tfrac{14^2}{20} \\approx 9{,}8$, joten tulos täsmää. Korkeus ei riipu massasta, joten tulos pätee yhtä hyvin pyöräilijään."
++      "solution": "**Annettu:** nopeus $v = 60\\,\\text{km/h}$, putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$; auton massaa ei anneta\n\n**Kysytty:** korkeus $h$ nollatason yläpuolella metreinä, kun $E_\\text{p} = E_\\text{k}$\n\n**Periaate:** Liike-energia on $\\tfrac{1}{2}\\,m v^2$ ja potentiaalienergia $m g h$. Merkitään ne yhtä suuriksi. Massa on kummassakin tekijänä, joten se supistuu. Massaa ei siis tarvita. Maan pinnan lähellä korkeus on pieni, joten $g$ on vakio.\n\n**Kaava:** $m g h = \\tfrac{1}{2}\\,m v^2$, joten $h = \\dfrac{v^2}{2g}$\n\n**Muunnokset:** $60\\,\\text{km/h} = \\dfrac{60 \\cdot 1000\\,\\text{m}}{3600\\,\\text{s}} \\approx 16{,}67\\,\\text{m/s}$\n\n**Sijoitus:** $h = \\dfrac{(16{,}67\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\approx 14{,}2\\,\\text{m}$\n\n**Vastaus:** $14\\,\\text{m}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa $60\\,\\text{km/h}$.\n\n**Järkevyys:** Kerrostalon yksi kerros on noin $3\\,\\text{m}$. Törmäys nopeudella $60\\,\\text{km/h}$ vastaa energialtaan putoamista noin viidennen kerroksen korkeudelta. Pyöristetyillä luvuilla $\\tfrac{17^2}{20} \\approx 14$, joten tulos täsmää. Korkeus ei riipu massasta, joten tulos pätee yhtä hyvin pyöräilijään."
+     },
+     {
+       "id": "tehtavat",
+--- a/fysiikkalabra/lessons/FY4/fy4-16/lesson-answers.py
++++ b/fysiikkalabra/lessons/FY4/fy4-16/lesson-answers.py
+@@ -41,13 +41,13 @@
+ a["esim-v-kitkaton"] = math.sqrt(2 * g * a["esim-h"]) # √(2gh) = 12,95 m/s without friction
+ a["esim-a"] = g * (math.sin(al) - mu * math.cos(al))  # a = g(sin α − μ cos α) = 1,512 m/s² down the slope; v² = 2aL gives the same v
+ a["esim-Ek"] = 0.5 * m * a["esim-v2"]                 # ½mv² = mgh + W_μ = 1209 J
+-# Siirto: a 78,0 kg jumper whose canopy opens: 20,0 → 5,0 m/s over 60 m: |ΔE_mek| = mgh + ½m(v1² − v2²) (work–energy principle)
+-a["siirto-Ep"] = 78.0 * g * 60 / 1000                 # 45,91 kJ: the potential energy's decrease
++# Siirto: a 78,0 kg jumper whose canopy opens: 20,0 → 5,0 m/s over 40 m: |ΔE_mek| = mgh + ½m(v1² − v2²) (work–energy principle)
++a["siirto-Ep"] = 78.0 * g * 40 / 1000                 # 30,61 kJ: the potential energy's decrease
+ a["siirto-Ek"] = 0.5 * 78.0 * (20.0 ** 2 - 5.0 ** 2) / 1000   # 14,625 kJ: the kinetic energy's decrease
+-a["siirto"] = a["siirto-Ep"] + a["siirto-Ek"]         # 60,54 kJ, about 61 kJ
+-a["siirto-mistake-diff"] = a["siirto-Ep"] - a["siirto-Ek"]   # 31,29 kJ: the two changes subtracted
+-a["siirto-Fv"] = a["siirto"] * 1000 / 60              # 1008,9 N: the mean air resistance (drawn in the solution's diagram)
+-a["siirto-a"] = (a["siirto-Fv"] - 78.0 * g) / 78.0    # 3,125 m/s² up = (v1² − v2²) / (2h)
++a["siirto"] = a["siirto-Ep"] + a["siirto-Ek"]         # 45,23 kJ, about 45 kJ
++a["siirto-mistake-diff"] = a["siirto-Ep"] - a["siirto-Ek"]   # 15,98 kJ: the two changes subtracted
++a["siirto-Fv"] = a["siirto"] * 1000 / 40              # 1130,8 N: the mean air resistance (drawn in the solution's diagram)
++a["siirto-a"] = (a["siirto-Fv"] - 78.0 * g) / 78.0    # 4,69 m/s² up = (v1² − v2²) / (2h)
+ # check-2: 55,0 kg on a scale in a lift that starts downward at 1,20 m/s² (positive up, a = −1,20): reading N/g
+ a["check-2"] = 55.0 * (g - 1.20) / g                  # 48,27 kg
+ a["check-2-mistake-plus"] = 55.0 * (g + 1.20) / g     # 61,7 kg: the acceleration's direction wrong
+--- a/fysiikkalabra/lessons/FY4/fy4-17/lesson-answers.py
++++ b/fysiikkalabra/lessons/FY4/fy4-17/lesson-answers.py
+@@ -36,19 +36,19 @@
+ a["ex-frac"] = m / 1000 / L ** 3                      # V_syrj/V = 0,640
+ a["ex-h"] = m / 1000 / L ** 2 * 100                   # submerged depth h = V_syrj/A = 0,0640 m = 6,40 cm
+ # check-2 (numeric): a floating cube, m = 0,320 kg, V = 0,500 dm³ in water
+-a["check2-Vs"] = 0.320 / 1000 * 1000                  # V_syrj = m/ρ = 3,20·10⁻⁴ m³ = 0,320 dm³
+-a["check2-mistake-V"] = 0.500                         # the whole volume
+-a["check2-mistake-above"] = 0.500 - 0.320             # the part above the surface 0,180 dm³
++a["check2-Vs"] = 0.320 / 1000 * 1e6                   # V_syrj = m/ρ = 3,20·10⁻⁴ m³ = 320 cm³
++a["check2-mistake-V"] = 500                         # the whole volume
++a["check2-mistake-above"] = 500 - 320                 # the part above the surface 180 cm³
+ # check-3 (draw): an aluminium body of 100 cm³ hangs from a thread under water
+ m3, V3 = 2700 * 100e-6, 100e-6
+ a["check3-m"] = m3                                    # 0,270 kg
+ a["check3-G"] = m3 * g                                # 2,649 N
+ a["check3-Fn"] = 1000 * V3 * g                        # 0,981 N
+ a["check3-T"] = m3 * g - 1000 * V3 * g                # 1,668 N
+-# siirto: a rubber boat of 12,0 kg, 0,300 m³ can be pushed fully under water: the largest extra load
+-a["siirto"] = 1000 * 0.300 - 12.0                     # 288 kg
++# siirto: a rubber boat of 18,0 kg, 0,300 m³ can be pushed fully under water: the largest extra load
++a["siirto"] = 1000 * 0.300 - 18.0                     # 282 kg
+ a["siirto-mistake-noboat"] = 1000 * 0.300             # 300 kg: the boat's own mass forgotten
+-a["siirto-mistake-boat"] = 12.0                       # the boat's mass alone
++a["siirto-mistake-boat"] = 18.0                       # the boat's mass alone
+ # check-3 model figure and check-1 options use arbitrary force units only
+ # Esimerkki Järkevyys: ice cube floating: the share below the surface is ρ_k/ρ_n for any size
+ a["ex-check-40"] = 0.64 * 10.0                        # 64 % of the 10,0 cm height is 6,40 cm
+--- a/fysiikkalabra/lessons/FY4/fy4-6/lesson-answers.py
++++ b/fysiikkalabra/lessons/FY4/fy4-6/lesson-answers.py
+@@ -49,10 +49,10 @@
+ a["inq-siirto"] = 8.0 * g * math.sin(r(15))             # x (up the belt): F_mu0 − mg sin α = 0 → 20,3 N
+ a["inq-siirto-cos"] = 8.0 * g * math.cos(r(15))         # mistake: 75,8 N
+ a["inq-siirto-mg"] = 8.0 * g                            # mistake: 78,5 N
+-# check-2: a book slides down at constant velocity at 17°
+-a["inq-check2"] = math.tan(r(17))                       # mu = tan α = 0,306
+-a["inq-check2-sin"] = math.sin(r(17))                   # mistake 0,292
+-a["inq-check2-cos"] = math.cos(r(17))                   # mistake 0,956
++# check-2: a book slides down at constant velocity at 22° (sin α is over 5 % off tan α)
++a["inq-check2"] = math.tan(r(22))                       # mu = tan α = 0,404
++a["inq-check2-sin"] = math.sin(r(22))                   # mistake 0,375
++a["inq-check2-cos"] = math.cos(r(22))                   # mistake 0,927
+ # check-3 (draw): box pulled up a 20° slope at constant velocity by a rope along the slope, m = 20 kg, mu = 0,25
+ m3, al3, mu3 = 20, r(20), 0.25
+ a["inq-check3-N"] = m3 * g * math.cos(al3)              # y: N − mg cos α = 0 → 184,4 N
+--- a/fysiikkalabra/lessons/FY4/fy4-7/lesson-answers.py
++++ b/fysiikkalabra/lessons/FY4/fy4-7/lesson-answers.py
+@@ -55,11 +55,11 @@
+ # Etsi virhe: car 1000 kg at 36 km/h
+ a["err-wrong"] = 0.5 * 1000 * 36 ** 2                 # 648 000 J with km/h
+ a["err-right"] = 0.5 * 1000 * (36 / 3.6) ** 2         # 36 km/h = 10 m/s: 50 000 J
+-# Transfer: the height whose E_p equals E_k at 50 km/h: m g h = ½ m v² -> h = v² / (2g)
+-v50 = 50 * 1000 / 3600
+-a["siirto"] = v50 ** 2 / (2 * g)                      # 9,83 m
+-a["siirto-kmh"] = 50 ** 2 / (2 * g)                   # mistake: no conversion, 127 m
+-a["siirto-noHalf"] = v50 ** 2 / g                     # mistake: no ½, 19,7 m
++# Transfer: the height whose E_p equals E_k at 60 km/h: m g h = ½ m v² -> h = v² / (2g)
++v60 = 60 * 1000 / 3600
++a["siirto"] = v60 ** 2 / (2 * g)                      # 14,16 m
++a["siirto-kmh"] = 60 ** 2 / (2 * g)                   # mistake: no conversion, 183 m
++a["siirto-noHalf"] = v60 ** 2 / g                     # mistake: no ½, 28,3 m
+ # Check 2: graph E_k(v) of a ball, point (4,0 m/s; 4,0 J): m = 2 E_k / v²
+ a["check2"] = 2 * 4.0 / 4.0 ** 2                      # 0,50 kg
+ a["check2-noTwo"] = 4.0 / 4.0 ** 2                    # 0,25 kg

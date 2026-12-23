@@ -1,0 +1,505 @@
+--- a/fysiikkalabra/content/en/FY1/fy1-3/inquiry.json
++++ b/fysiikkalabra/content/en/FY1/fy1-3/inquiry.json
+@@ -284,8 +284,8 @@
+         ],
+         "mistakes": [
+           {
+-            "value": 6,
+-            "feedback": "This is the ratio of the random errors $\\dfrac{0.30}{0.05}$. The question asked for the ratio of the halves of the range in the table, and it is almost the same but not exactly, because the results have been rounded to hundredths."
++            "value": 0.162,
++            "feedback": "You divided the wrong way round. The question asked how many times larger the half-range is with a random error of $0.30\\,\\text{s}$. So divide that half-range by the one obtained with a random error of $0.05\\,\\text{s}$."
+           }
+         ],
+         "solution": "**Given:** from the table, halves of the range $\\Delta t_1 = 0.085\\,\\text{s}$ (random error $0.05\\,\\text{s}$) and $\\Delta t_2 = 0.525\\,\\text{s}$ (random error $0.30\\,\\text{s}$), model values\n\n**Find:** the ratio $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Principle:** The larger the random error, the more the results scatter and the larger half of the range is. The scatter is directly proportional to the size of the random error, so the ratio should be close to the ratio of the random errors.\n\n**Formula:** $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Conversions:** Both are in seconds and in the ratio the units cancel, so no conversions are needed.\n\n**Substitution:** $k = \\dfrac{0.525\\,\\text{s}}{0.085\\,\\text{s}} = 6.2$\n\n**Answer:** $6.2$ times. Two significant figures are enough: the readings are rounded to hundredths of a second, so the smaller half of the range $0.085\\,\\text{s}$ is uncertain already in its second figure, although the table shows three.\n\n**Reasonableness:** The ratio of the random errors is $\\dfrac{0.30}{0.05} = 6$, and the obtained $6.2$ is close to it. The small difference is due to the readings of the model being rounded to hundredths of a second."
+@@ -427,26 +427,26 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Apply to a new situation",
+-      "prompt": "A kitchen scale shows $0.8\\,\\text{g}$ when empty. A student weighs five similar coins together five times and gets the readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$. What is the mass of one coin? Answer in grams.",
+-      "answer": 5.44,
++      "prompt": "A kitchen scale shows $1.8\\,\\text{g}$ when empty. A student weighs five similar coins together five times and gets the readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$. What is the mass of one coin? Answer in grams.",
++      "answer": 5.24,
+       "unit": "g",
+       "tolerance": 0.02,
+       "hints": [
+         "Which kind of error is the zero reading of the scale and which kind is the variation of the readings? Each is handled differently.",
+         "First calculate the mean of the readings, then correct the zero by subtracting the zero reading, and finally divide by the number of coins.",
+-        "The sum of the readings is $$\\begin{aligned} &27.9 + 28.1 + 28.0 \\\\ &+ 27.8 + 28.2 \\end{aligned}$$ grams. The mean $\\bar{m}$ is the sum divided by five, and the mass of one coin is $\\dfrac{\\bar{m} - 0.8\\,\\text{g}}{5}$."
++        "The sum of the readings is $$\\begin{aligned} &27.9 + 28.1 + 28.0 \\\\ &+ 27.8 + 28.2 \\end{aligned}$$ grams. The mean $\\bar{m}$ is the sum divided by five, and the mass of one coin is $\\dfrac{\\bar{m} - 1.8\\,\\text{g}}{5}$."
+       ],
+       "mistakes": [
+         {
+           "value": 5.6,
+-          "feedback": "You forgot to correct the zero. The scale shows $0.8\\,\\text{g}$ when empty, and it is in every reading. Subtract it from the mean before dividing."
++          "feedback": "You forgot to correct the zero. The scale shows $1.8\\,\\text{g}$ when empty, and it is in every reading. Subtract it from the mean before dividing."
+         },
+         {
+-          "value": 27.2,
++          "value": 26.2,
+           "feedback": "This is the corrected total mass of five coins. The question asked for one coin, so you still need to divide by five."
+         },
+         {
+-          "value": 4.8,
++          "value": 3.8,
+           "feedback": "You subtracted the zero reading from one coin. The zero reading is included once in the whole weighing, not for each coin: subtract it from the total mass before dividing by five."
+         },
+         {
+@@ -454,7 +454,7 @@
+           "feedback": "This is the mean of the readings. For the mass of a coin you still need the zero correction and division by the number of coins."
+         }
+       ],
+-      "solution": "**Given:** zero reading of the scale $m_0 = 0.8\\,\\text{g}$; readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$; number of coins $N = 5$\n\n**Find:** the mass of one coin $m_\\text{coin}$ in the unit $\\text{g}$\n\n**Principle:** The variation of the readings is random error, which the mean damps. The zero reading $0.8\\,\\text{g}$ is a systematic error, which is in every reading and so in the mean, so it has to be subtracted. The total mass of five coins is finally divided by five.\n\n**Formula:** $$\\bar{m} = \\dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5}$$ and $m_\\text{coin} = \\dfrac{\\bar{m} - m_0}{N}$\n\n**Conversions:** All masses are in grams, so no conversions are needed.\n\n**Substitution:** The sum is $$\\begin{aligned} &27.9\\,\\text{g} + 28.1\\,\\text{g} + 28.0\\,\\text{g} \\\\ &+ 27.8\\,\\text{g} + 28.2\\,\\text{g} \\\\ &= 140.0\\,\\text{g} \\end{aligned}$$, so $\\bar{m} = \\dfrac{140.0\\,\\text{g}}{5} = 28.0\\,\\text{g}$ and $m_\\text{coin} = \\dfrac{28.0\\,\\text{g} - 0.8\\,\\text{g}}{5} = \\dfrac{27.2\\,\\text{g}}{5} = 5.44\\,\\text{g}$\n\n**Answer:** $5.44\\,\\text{g}$, three significant figures: the difference $27.2\\,\\text{g}$ is known to three figures, and division by $5$ is exact.\n\n**Reasonableness:** Estimate: $28\\,\\text{g} : 5 \\approx 5.6\\,\\text{g}$, and the correction reduces the mass by $0.8\\,\\text{g} : 5 = 0.16\\,\\text{g}$, so $5.6\\,\\text{g} - 0.16\\,\\text{g} \\approx 5.44\\,\\text{g}$. The mass of a coin is of the order of a few grams, as with small coins, and the corrected mass is smaller than the reading, because the scale showed too much."
++      "solution": "**Given:** zero reading of the scale $m_0 = 1.8\\,\\text{g}$; readings $27.9\\,\\text{g}$, $28.1\\,\\text{g}$, $28.0\\,\\text{g}$, $27.8\\,\\text{g}$ and $28.2\\,\\text{g}$; number of coins $N = 5$\n\n**Find:** the mass of one coin $m_\\text{coin}$ in the unit $\\text{g}$\n\n**Principle:** The variation of the readings is random error, which the mean damps. The zero reading $1.8\\,\\text{g}$ is a systematic error, which is in every reading and so in the mean, so it has to be subtracted. The total mass of five coins is finally divided by five.\n\n**Formula:** $$\\bar{m} = \\dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5}$$ and $m_\\text{coin} = \\dfrac{\\bar{m} - m_0}{N}$\n\n**Conversions:** All masses are in grams, so no conversions are needed.\n\n**Substitution:** The sum is $$\\begin{aligned} &27.9\\,\\text{g} + 28.1\\,\\text{g} + 28.0\\,\\text{g} \\\\ &+ 27.8\\,\\text{g} + 28.2\\,\\text{g} \\\\ &= 140.0\\,\\text{g} \\end{aligned}$$, so $\\bar{m} = \\dfrac{140.0\\,\\text{g}}{5} = 28.0\\,\\text{g}$ and $m_\\text{coin} = \\dfrac{28.0\\,\\text{g} - 1.8\\,\\text{g}}{5} = \\dfrac{26.2\\,\\text{g}}{5} = 5.24\\,\\text{g}$\n\n**Answer:** $5.24\\,\\text{g}$, three significant figures: the difference $26.2\\,\\text{g}$ is known to three figures, and division by $5$ is exact.\n\n**Reasonableness:** Estimate: $28\\,\\text{g} : 5 \\approx 5.6\\,\\text{g}$, and the correction reduces the mass by $1.8\\,\\text{g} : 5 = 0.36\\,\\text{g}$, so $5.6\\,\\text{g} - 0.36\\,\\text{g} \\approx 5.24\\,\\text{g}$. The mass of a coin is of the order of a few grams, as with small coins, and the corrected mass is smaller than the reading, because the scale showed too much."
+     },
+     {
+       "id": "tehtavat",
+@@ -519,22 +519,22 @@
+       "stage": "tarkista",
+       "type": "numeric",
+       "title": "3. Calculation",
+-      "prompt": "The rolling time of a ball is measured five times and the results are $2.36\\,\\text{s}$, $2.41\\,\\text{s}$, $2.38\\,\\text{s}$, $2.46\\,\\text{s}$ and $2.39\\,\\text{s}$. The error estimate is half of the range. What percentage of the mean is it?",
++      "prompt": "The rolling time of a ball is measured five times and the results are $4.72\\,\\text{s}$, $4.82\\,\\text{s}$, $4.76\\,\\text{s}$, $4.92\\,\\text{s}$ and $4.78\\,\\text{s}$. The error estimate is half of the range. What percentage of the mean is it?",
+       "answer": 2.08,
+       "unit": "%",
+-      "tolerance": 0.1,
++      "tolerance": 0.02,
+       "hints": [
+         "First calculate the mean and half of the range.",
+         "The relative uncertainty is $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$.",
+-        "The mean is $2.40\\,\\text{s}$ and half of the range is $\\dfrac{2.46\\,\\text{s} - 2.36\\,\\text{s}}{2}$."
++        "The mean is $4.80\\,\\text{s}$ and half of the range is $\\dfrac{4.92\\,\\text{s} - 4.72\\,\\text{s}}{2}$."
+       ],
+       "mistakes": [
+         {
+           "value": 4.2,
+-          "feedback": "You forgot to halve the range. The whole range $0.10\\,\\text{s}$ divided by the mean gives $4.2\\,\\%$, but the error estimate is half of the range, $0.05\\,\\text{s}$."
++          "feedback": "You forgot to halve the range. The whole range $0.20\\,\\text{s}$ divided by the mean gives $4.2\\,\\%$, but the error estimate is half of the range, $0.10\\,\\text{s}$."
+         },
+         {
+-          "value": 0.05,
++          "value": 0.1,
+           "feedback": "This is the error estimate in seconds. The relative uncertainty is obtained by dividing it by the mean and multiplying by a hundred to get percent."
+         },
+         {
+@@ -542,7 +542,7 @@
+           "feedback": "The ratio is correct but it is not yet in percent. Multiply it by a hundred."
+         }
+       ],
+-      "solution": "**Given:** $t = 2.36\\,\\text{s}$, $2.41\\,\\text{s}$, $2.38\\,\\text{s}$, $2.46\\,\\text{s}$ and $2.39\\,\\text{s}$; $n = 5$, $t_\\text{min} = 2.36\\,\\text{s}$, $t_\\text{max} = 2.46\\,\\text{s}$\n\n**Find:** the relative uncertainty $\\varepsilon$ as a percentage\n\n**Principle:** The estimate of random error is half of the range, and the relative uncertainty compares it with the result, which is the mean. The ratio has no unit, and you get percent by multiplying by a hundred.\n\n**Formula:** $\\bar{t} = \\dfrac{t_1 + \\dots + t_5}{n}$, $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$ and $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$\n\n**Conversions:** All times are in seconds, so no conversions are needed. The ratio is multiplied by a hundred to get percent.\n\n**Substitution:** $\\bar{t} = \\dfrac{12.00\\,\\text{s}}{5} = 2.40\\,\\text{s}$, $\\Delta t = \\dfrac{2.46\\,\\text{s} - 2.36\\,\\text{s}}{2} = 0.05\\,\\text{s}$ and $\\varepsilon = \\dfrac{0.05\\,\\text{s}}{2.40\\,\\text{s}} \\cdot 100\\,\\% \\approx 2.08\\,\\%$\n\n**Answer:** $2\\,\\%$, one significant figure like the error estimate $0.05\\,\\text{s}$ (calculator value $2.08\\,\\%$).\n\n**Reasonableness:** Estimate: $0.05\\,\\text{s}$ is about $\\tfrac{1}{50}$ of the time $2.4\\,\\text{s}$, that is, about $2\\,\\%$. For a hand-timed measurement a random error of a few percent is usual."
++      "solution": "**Given:** $t = 4.72\\,\\text{s}$, $4.82\\,\\text{s}$, $4.76\\,\\text{s}$, $4.92\\,\\text{s}$ and $4.78\\,\\text{s}$; $n = 5$, $t_\\text{min} = 4.72\\,\\text{s}$, $t_\\text{max} = 4.92\\,\\text{s}$\n\n**Find:** the relative uncertainty $\\varepsilon$ as a percentage\n\n**Principle:** The estimate of random error is half of the range, and the relative uncertainty compares it with the result, which is the mean. The ratio has no unit, and you get percent by multiplying by a hundred.\n\n**Formula:** $\\bar{t} = \\dfrac{t_1 + \\dots + t_5}{n}$, $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$ and $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$\n\n**Conversions:** All times are in seconds, so no conversions are needed. The ratio is multiplied by a hundred to get percent.\n\n**Substitution:** $\\bar{t} = \\dfrac{24.00\\,\\text{s}}{5} = 4.80\\,\\text{s}$, $\\Delta t = \\dfrac{4.92\\,\\text{s} - 4.72\\,\\text{s}}{2} = 0.10\\,\\text{s}$ and $\\varepsilon = \\dfrac{0.10\\,\\text{s}}{4.80\\,\\text{s}} \\cdot 100\\,\\% \\approx 2.08\\,\\%$\n\n**Answer:** $2.1\\,\\%$, two significant figures like the error estimate $0.10\\,\\text{s}$ (calculator value $2.08\\,\\%$).\n\n**Reasonableness:** Estimate: $0.10\\,\\text{s}$ is about $\\tfrac{1}{50}$ of the time $4.8\\,\\text{s}$, that is, about $2\\,\\%$. For a hand-timed measurement a random error of a few percent is usual."
+     },
+     {
+       "id": "check-3",
+--- a/fysiikkalabra/content/en/FY1/fy1-4/inquiry.json
++++ b/fysiikkalabra/content/en/FY1/fy1-4/inquiry.json
+@@ -349,8 +349,8 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Apply to a new situation",
+-      "prompt": "The height $h$ of a plant was followed as a function of days $t$, and the line fitted to the data points passes through the points $(2.0\\,\\text{days};\\ 5.6\\,\\text{cm})$ and $(10.0\\,\\text{days};\\ 12.0\\,\\text{cm})$. How many days after the start of the measurements is the plant $20\\,\\text{cm}$ tall according to the line, when the line is extended beyond the measured range? Give the answer in days.",
+-      "answer": 20,
++      "prompt": "The height $h$ of a plant was followed as a function of days $t$, and the line fitted to the data points passes through the points $(2.0\\,\\text{days};\\ 5.6\\,\\text{cm})$ and $(10.0\\,\\text{days};\\ 12.0\\,\\text{cm})$. How many days after the start of the measurements is the plant $28\\,\\text{cm}$ tall according to the line, when the line is extended beyond the measured range? Give the answer in days.",
++      "answer": 30,
+       "unit": "days",
+       "tolerance": 0.02,
+       "hints": [
+@@ -360,15 +360,15 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 25,
+-          "feedback": "You calculated $t = h : k = 20 : 0.80$ as if the line passed through the origin. The line has a constant term $b = 4.0\\,\\text{cm}$: the plant was already $4.0\\,\\text{cm}$ tall at the start of the measurements, so you need $t = (h - b) : k$."
++          "value": 35,
++          "feedback": "You calculated $t = h : k = 28 : 0.80$ as if the line passed through the origin. The line has a constant term $b = 4.0\\,\\text{cm}$: the plant was already $4.0\\,\\text{cm}$ tall at the start of the measurements, so you need $t = (h - b) : k$."
+         },
+         {
+-          "value": 16,
+-          "feedback": "You subtracted the constant term ($20 - 4.0 = 16\\,\\text{cm}$) but did not divide the result by the slope. The change in height, $16\\,\\text{cm}$, is divided by the growth rate $0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$, which gives the time."
++          "value": 24,
++          "feedback": "You subtracted the constant term ($28 - 4.0 = 24\\,\\text{cm}$) but did not divide the result by the slope. The change in height, $24\\,\\text{cm}$, is divided by the growth rate $0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$, which gives the time."
+         }
+       ],
+-      "solution": "**Given:** points on the line $(t_1;\\ h_1) = (2.0\\,\\text{days};\\ 5.6\\,\\text{cm})$ and $(t_2;\\ h_2) = (10.0\\,\\text{days};\\ 12.0\\,\\text{cm})$; height $h = 20\\,\\text{cm}$\n\n**Find:** the time $t$ at which $h = 20\\,\\text{cm}$\n\n**Principle:** The growth is steady, so the height follows the line $h = kt + b$. The slope is calculated from two points on the line that are far apart and the constant term from one point. The time is solved from the equation when the height is known. The prediction extends outside the measured range and assumes that the growth continues in the same way.\n\n**Formula:** $k = \\dfrac{h_2 - h_1}{t_2 - t_1}$, $b = h_1 - k t_1$ and $h = kt + b$, from which\n\n$$t = \\frac{h - b}{k}$$\n\n**Conversions:** None needed: the heights are in centimetres and the times in days.\n\n**Substitution:** $k = \\dfrac{12.0\\,\\text{cm} - 5.6\\,\\text{cm}}{10.0\\,\\text{days} - 2.0\\,\\text{days}} = 0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$, $$\\begin{aligned} b &= 5.6\\,\\text{cm} - 0.80\\,\\tfrac{\\text{cm}}{\\text{day}} \\cdot 2.0\\,\\text{days} \\\\ &= 4.0\\,\\text{cm} \\end{aligned}$$ and $t = \\dfrac{20\\,\\text{cm} - 4.0\\,\\text{cm}}{0.80\\,\\tfrac{\\text{cm}}{\\text{day}}} = 20\\,\\text{days}$\n\n**Answer:** $20\\,\\text{days}$, two significant figures, because the slope $0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$ is known to two figures.\n\n**Reasonableness:** In 20 days the plant has grown $20\\,\\text{days} \\cdot 0.80\\,\\tfrac{\\text{cm}}{\\text{day}} = 16\\,\\text{cm}$ from the starting height of $4.0\\,\\text{cm}$, that is, $4.0\\,\\text{cm} + 16\\,\\text{cm} = 20\\,\\text{cm}$. In reality the growth may not continue in the same way, so the prediction is only an estimate.",
++      "solution": "**Given:** points on the line $(t_1;\\ h_1) = (2.0\\,\\text{days};\\ 5.6\\,\\text{cm})$ and $(t_2;\\ h_2) = (10.0\\,\\text{days};\\ 12.0\\,\\text{cm})$; height $h = 28\\,\\text{cm}$\n\n**Find:** the time $t$ at which $h = 28\\,\\text{cm}$\n\n**Principle:** The growth is steady, so the height follows the line $h = kt + b$. The slope is calculated from two points on the line that are far apart and the constant term from one point. The time is solved from the equation when the height is known. The prediction extends outside the measured range and assumes that the growth continues in the same way.\n\n**Formula:** $k = \\dfrac{h_2 - h_1}{t_2 - t_1}$, $b = h_1 - k t_1$ and $h = kt + b$, from which\n\n$$t = \\frac{h - b}{k}$$\n\n**Conversions:** None needed: the heights are in centimetres and the times in days.\n\n**Substitution:** $k = \\dfrac{12.0\\,\\text{cm} - 5.6\\,\\text{cm}}{10.0\\,\\text{days} - 2.0\\,\\text{days}} = 0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$, $$\\begin{aligned} b &= 5.6\\,\\text{cm} - 0.80\\,\\tfrac{\\text{cm}}{\\text{day}} \\cdot 2.0\\,\\text{days} \\\\ &= 4.0\\,\\text{cm} \\end{aligned}$$ and $t = \\dfrac{28\\,\\text{cm} - 4.0\\,\\text{cm}}{0.80\\,\\tfrac{\\text{cm}}{\\text{day}}} = 30\\,\\text{days}$\n\n**Answer:** $30\\,\\text{days}$, two significant figures, because the slope $0.80\\,\\tfrac{\\text{cm}}{\\text{day}}$ is known to two figures.\n\n**Reasonableness:** In 30 days the plant has grown $30\\,\\text{days} \\cdot 0.80\\,\\tfrac{\\text{cm}}{\\text{day}} = 24\\,\\text{cm}$ from the starting height of $4.0\\,\\text{cm}$, that is, $4.0\\,\\text{cm} + 24\\,\\text{cm} = 28\\,\\text{cm}$. In reality the growth may not continue in the same way, so the prediction is only an estimate.",
+       "optional": true
+     },
+     {
+@@ -430,8 +430,8 @@
+       "stage": "tarkista",
+       "type": "numeric",
+       "title": "3. Calculation",
+-      "prompt": "The distance $s$ of a hiking trip as a function of time $t$ follows the line fitted to the measurements, which passes through the points $(1.0\\,\\text{h};\\ 7.0\\,\\text{km})$ and $(5.0\\,\\text{h};\\ 19.0\\,\\text{km})$. So the hiker had already travelled some distance when the clock was started. Assume that the hiker keeps the same pace after the last measurement too. At what number of hours is the distance $25\\,\\text{km}$? Give the answer in hours.",
+-      "answer": 7.0,
++      "prompt": "The distance $s$ of a hiking trip as a function of time $t$ follows the line fitted to the measurements, which passes through the points $(1.0\\,\\text{h};\\ 7.0\\,\\text{km})$ and $(5.0\\,\\text{h};\\ 19.0\\,\\text{km})$. So the hiker had already travelled some distance when the clock was started. Assume that the hiker keeps the same pace after the last measurement too. At what number of hours is the distance $22\\,\\text{km}$? Give the answer in hours.",
++      "answer": 6.0,
+       "unit": "h",
+       "tolerance": 0.02,
+       "hints": [
+@@ -441,15 +441,15 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 8.3,
+-          "feedback": "You calculated $t = s : k = 25 : 3.0$ as if the line passed through the origin. The constant term $b = 4.0\\,\\text{km}$ is the distance at the moment the clock was started, so $t = (25 - 4.0) : 3.0$."
++          "value": 7.3,
++          "feedback": "You calculated $t = s : k = 22 : 3.0$ as if the line passed through the origin. The constant term $b = 4.0\\,\\text{km}$ is the distance at the moment the clock was started, so $t = (22 - 4.0) : 3.0$."
+         },
+         {
+-          "value": 5.5,
+-          "feedback": "You swapped the slope and the constant term: the line $s = 4.0\\,t + 3.0$ would give $t = (25 - 3.0) : 4.0 = 5.5\\,\\text{h}$. In the correct line the slope is $3.0\\,\\text{km/h}$ (speed) and the constant term is $4.0\\,\\text{km}$ (distance at the moment the clock was started)."
++          "value": 4.75,
++          "feedback": "You swapped the slope and the constant term: the line $s = 4.0\\,t + 3.0$ would give $t = (22 - 3.0) : 4.0 = 4.75\\,\\text{h}$. In the correct line the slope is $3.0\\,\\text{km/h}$ (speed) and the constant term is $4.0\\,\\text{km}$ (distance at the moment the clock was started)."
+         }
+       ],
+-      "solution": "**Given:** points on the line $(t_1;\\ s_1) = (1.0\\,\\text{h};\\ 7.0\\,\\text{km})$ and $(t_2;\\ s_2) = (5.0\\,\\text{h};\\ 19.0\\,\\text{km})$; distance $s = 25\\,\\text{km}$\n\n**Find:** the time $t$ at which $s = 25\\,\\text{km}$\n\n**Principle:** The distance increases steadily, so the distance follows the line $s = kt + b$. The slope is calculated from two points on the line and the constant term from one, and the time is solved from the equation of the line.\n\n**Formula:** $k = \\dfrac{s_2 - s_1}{t_2 - t_1}$, $b = s_1 - kt_1$ and $s = kt + b$, from which\n\n$$t = \\frac{s - b}{k}$$\n\n**Conversions:** None needed: the distances are in kilometres and the times in hours.\n\n**Substitution:** $k = \\dfrac{19.0\\,\\text{km} - 7.0\\,\\text{km}}{5.0\\,\\text{h} - 1.0\\,\\text{h}} = 3.0\\,\\tfrac{\\text{km}}{\\text{h}}$, $b = 7.0\\,\\text{km} - 3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1.0\\,\\text{h} = 4.0\\,\\text{km}$ and $t = \\dfrac{25\\,\\text{km} - 4.0\\,\\text{km}}{3.0\\,\\tfrac{\\text{km}}{\\text{h}}} = 7.0\\,\\text{h}$\n\n**Answer:** $7.0\\,\\text{h}$, two significant figures like the slope $3.0\\,\\tfrac{\\text{km}}{\\text{h}}$.\n\n**Reasonableness:** Check: $3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 7.0\\,\\text{h} + 4.0\\,\\text{km} = 25\\,\\text{km}$. The speed $3.0\\,\\text{km/h}$ is about walking pace. The time is shorter than $25\\,\\text{km} : 3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\approx 8.3\\,\\text{h}$, because the starting distance of $4.0\\,\\text{km}$ has already been covered. The time $7.0\\,\\text{h}$ is outside the measurements, so the result holds only if the pace really stays the same."
++      "solution": "**Given:** points on the line $(t_1;\\ s_1) = (1.0\\,\\text{h};\\ 7.0\\,\\text{km})$ and $(t_2;\\ s_2) = (5.0\\,\\text{h};\\ 19.0\\,\\text{km})$; distance $s = 22\\,\\text{km}$\n\n**Find:** the time $t$ at which $s = 22\\,\\text{km}$\n\n**Principle:** The distance increases steadily, so the distance follows the line $s = kt + b$. The slope is calculated from two points on the line and the constant term from one, and the time is solved from the equation of the line.\n\n**Formula:** $k = \\dfrac{s_2 - s_1}{t_2 - t_1}$, $b = s_1 - kt_1$ and $s = kt + b$, from which\n\n$$t = \\frac{s - b}{k}$$\n\n**Conversions:** None needed: the distances are in kilometres and the times in hours.\n\n**Substitution:** $k = \\dfrac{19.0\\,\\text{km} - 7.0\\,\\text{km}}{5.0\\,\\text{h} - 1.0\\,\\text{h}} = 3.0\\,\\tfrac{\\text{km}}{\\text{h}}$, $b = 7.0\\,\\text{km} - 3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1.0\\,\\text{h} = 4.0\\,\\text{km}$ and $t = \\dfrac{22\\,\\text{km} - 4.0\\,\\text{km}}{3.0\\,\\tfrac{\\text{km}}{\\text{h}}} = 6.0\\,\\text{h}$\n\n**Answer:** $6.0\\,\\text{h}$, two significant figures like the slope $3.0\\,\\tfrac{\\text{km}}{\\text{h}}$.\n\n**Reasonableness:** Check: $3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 6.0\\,\\text{h} + 4.0\\,\\text{km} = 22\\,\\text{km}$. The speed $3.0\\,\\text{km/h}$ is about walking pace. The time is shorter than $22\\,\\text{km} : 3.0\\,\\tfrac{\\text{km}}{\\text{h}} \\approx 7.3\\,\\text{h}$, because the starting distance of $4.0\\,\\text{km}$ has already been covered. The time $6.0\\,\\text{h}$ is outside the measurements, so the result holds only if the pace really stays the same."
+     },
+     {
+       "id": "tarkistus-3",
+--- a/fysiikkalabra/content/fi/FY1/fy1-3/inquiry.json
++++ b/fysiikkalabra/content/fi/FY1/fy1-3/inquiry.json
+@@ -284,8 +284,8 @@
+         ],
+         "mistakes": [
+           {
+-            "value": 6,
+-            "feedback": "Tämä on satunnaisvirheiden suhde $\\dfrac{0{,}30}{0{,}05}$. Kysyttiin taulukon vaihteluvälin puolikkaiden suhdetta, ja se on lähes sama mutta ei täsmälleen, koska tulokset on pyöristetty sadasosiin."
++            "value": 0.162,
++            "feedback": "Jaoit väärin päin. Kysyttiin, kuinka monta kertaa suurempi puolikas on satunnaisvirheellä $0{,}30\\,\\text{s}$. Jaa siis sen puolikas satunnaisvirheellä $0{,}05\\,\\text{s}$ saadulla puolikkaalla."
+           }
+         ],
+         "solution": "**Annettu:** taulukosta vaihteluvälin puolikkaat $\\Delta t_1 = 0{,}085\\,\\text{s}$ (satunnaisvirhe $0{,}05\\,\\text{s}$) ja $\\Delta t_2 = 0{,}525\\,\\text{s}$ (satunnaisvirhe $0{,}30\\,\\text{s}$), mallin arvoja\n\n**Kysytty:** suhde $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Periaate:** Mitä suurempi satunnaisvirhe on, sitä enemmän tulokset hajaantuvat ja sitä suurempi on vaihteluvälin puolikas. Hajonta on suoraan verrannollinen satunnaisvirheen suuruuteen, joten suhteen pitäisi olla lähellä satunnaisvirheiden suhdetta.\n\n**Kaava:** $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Muunnokset:** Molemmat ovat sekunteina ja suhteessa yksiköt supistuvat, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $k = \\dfrac{0{,}525\\,\\text{s}}{0{,}085\\,\\text{s}} = 6{,}2$\n\n**Vastaus:** $6{,}2$ kertaa. Kaksi merkitsevää numeroa riittää: lukemat on pyöristetty sadasosasekunteihin, joten pienempi puolikas $0{,}085\\,\\text{s}$ on epävarma jo toisessa numerossaan, vaikka taulukko näyttää kolme.\n\n**Järkevyys:** Satunnaisvirheiden suhde on $\\dfrac{0{,}30}{0{,}05} = 6$, ja saatu $6{,}2$ on lähellä sitä. Pieni ero johtuu siitä, että mallin lukemat pyöristetään sadasosasekuntiin."
+@@ -427,26 +427,26 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Sovella uuteen tilanteeseen",
+-      "prompt": "Keittiövaaka näyttää tyhjänä $0{,}8\\,\\text{g}$. Oppilas punnitsee viisi samanlaista kolikkoa yhdessä viisi kertaa ja saa lukemat $27{,}9\\,\\text{g}$, $28{,}1\\,\\text{g}$, $28{,}0\\,\\text{g}$, $27{,}8\\,\\text{g}$ ja $28{,}2\\,\\text{g}$. Mikä on yhden kolikon massa? Vastaa grammoina.",
+-      "answer": 5.44,
++      "prompt": "Keittiövaaka näyttää tyhjänä $1{,}8\\,\\text{g}$. Oppilas punnitsee viisi samanlaista kolikkoa yhdessä viisi kertaa ja saa lukemat $27{,}9\\,\\text{g}$, $28{,}1\\,\\text{g}$, $28{,}0\\,\\text{g}$, $27{,}8\\,\\text{g}$ ja $28{,}2\\,\\text{g}$. Mikä on yhden kolikon massa? Vastaa grammoina.",
++      "answer": 5.24,
+       "unit": "g",
+       "tolerance": 0.02,
+       "hints": [
+         "Mitä virhelajia vaa'an nollalukema edustaa ja mitä virhelajia lukemien vaihtelu? Kumpaakin käsitellään eri tavalla.",
+         "Laske ensin lukemien keskiarvo, korjaa sitten nollakohta vähentämällä nollalukema ja jaa lopuksi kolikoiden lukumäärällä.",
+-        "Lukemien summa on $$\\begin{aligned} &27{,}9 + 28{,}1 + 28{,}0 \\\\ &+ 27{,}8 + 28{,}2 \\end{aligned}$$ grammaa. Keskiarvo $\\bar{m}$ on summa jaettuna viidellä, ja yhden kolikon massa on $\\dfrac{\\bar{m} - 0{,}8\\,\\text{g}}{5}$."
++        "Lukemien summa on $$\\begin{aligned} &27{,}9 + 28{,}1 + 28{,}0 \\\\ &+ 27{,}8 + 28{,}2 \\end{aligned}$$ grammaa. Keskiarvo $\\bar{m}$ on summa jaettuna viidellä, ja yhden kolikon massa on $\\dfrac{\\bar{m} - 1{,}8\\,\\text{g}}{5}$."
+       ],
+       "mistakes": [
+         {
+           "value": 5.6,
+-          "feedback": "Unohdit nollakohdan korjauksen. Vaaka näyttää tyhjänä $0{,}8\\,\\text{g}$, ja se on mukana jokaisessa lukemassa. Vähennä se keskiarvosta ennen jakamista."
++          "feedback": "Unohdit nollakohdan korjauksen. Vaaka näyttää tyhjänä $1{,}8\\,\\text{g}$, ja se on mukana jokaisessa lukemassa. Vähennä se keskiarvosta ennen jakamista."
+         },
+         {
+-          "value": 27.2,
++          "value": 26.2,
+           "feedback": "Tämä on korjattu viiden kolikon yhteismassa. Kysyttiin yhtä kolikkoa, joten jaa vielä viidellä."
+         },
+         {
+-          "value": 4.8,
++          "value": 3.8,
+           "feedback": "Vähensit nollalukeman yhdestä kolikosta. Nollalukema on mukana kerran koko punnituksessa, ei jokaisen kolikon kohdalla: vähennä se yhteismassasta ennen jakamista viidellä."
+         },
+         {
+@@ -454,7 +454,7 @@
+           "feedback": "Tämä on lukemien keskiarvo. Kolikon massaan tarvitaan vielä nollakohdan korjaus ja jako kolikoiden lukumäärällä."
+         }
+       ],
+-      "solution": "**Annettu:** vaa'an nollalukema $m_0 = 0{,}8\\,\\text{g}$; lukemat $27{,}9\\,\\text{g}$, $28{,}1\\,\\text{g}$, $28{,}0\\,\\text{g}$, $27{,}8\\,\\text{g}$ ja $28{,}2\\,\\text{g}$; kolikoita $N = 5$\n\n**Kysytty:** yhden kolikon massa $m_\\text{kolikko}$ yksikössä $\\text{g}$\n\n**Periaate:** Lukemien vaihtelu on satunnaisvirhettä, jota keskiarvo vaimentaa. Nollalukema $0{,}8\\,\\text{g}$ on systemaattinen virhe, joka on mukana jokaisessa lukemassa ja siis keskiarvossa, joten se on vähennettävä. Viiden kolikon yhteismassa jaetaan lopuksi viidellä.\n\n**Kaava:** $$\\bar{m} = \\dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5}$$ ja $m_\\text{kolikko} = \\dfrac{\\bar{m} - m_0}{N}$\n\n**Muunnokset:** Kaikki massat ovat grammoina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** Summa on $$\\begin{aligned} &27{,}9\\,\\text{g} + 28{,}1\\,\\text{g} + 28{,}0\\,\\text{g} \\\\ &+ 27{,}8\\,\\text{g} + 28{,}2\\,\\text{g} \\\\ &= 140{,}0\\,\\text{g} \\end{aligned}$$, joten $\\bar{m} = \\dfrac{140{,}0\\,\\text{g}}{5} = 28{,}0\\,\\text{g}$ ja $m_\\text{kolikko} = \\dfrac{28{,}0\\,\\text{g} - 0{,}8\\,\\text{g}}{5} = \\dfrac{27{,}2\\,\\text{g}}{5} = 5{,}44\\,\\text{g}$\n\n**Vastaus:** $5{,}44\\,\\text{g}$, kolme merkitsevää numeroa: erotus $27{,}2\\,\\text{g}$ tunnetaan kolmella numerolla, ja jako luvulla $5$ on tarkka.\n\n**Järkevyys:** Arvio: $28\\,\\text{g} : 5 \\approx 5{,}6\\,\\text{g}$, ja korjaus pienentää massaa $0{,}8\\,\\text{g} : 5 = 0{,}16\\,\\text{g}$, joten $5{,}6\\,\\text{g} - 0{,}16\\,\\text{g} \\approx 5{,}44\\,\\text{g}$. Kolikon massa on muutaman gramman luokkaa, kuten pienillä kolikoilla, ja korjattu massa on lukemaa pienempi, koska vaaka näytti liikaa."
++      "solution": "**Annettu:** vaa'an nollalukema $m_0 = 1{,}8\\,\\text{g}$; lukemat $27{,}9\\,\\text{g}$, $28{,}1\\,\\text{g}$, $28{,}0\\,\\text{g}$, $27{,}8\\,\\text{g}$ ja $28{,}2\\,\\text{g}$; kolikoita $N = 5$\n\n**Kysytty:** yhden kolikon massa $m_\\text{kolikko}$ yksikössä $\\text{g}$\n\n**Periaate:** Lukemien vaihtelu on satunnaisvirhettä, jota keskiarvo vaimentaa. Nollalukema $1{,}8\\,\\text{g}$ on systemaattinen virhe, joka on mukana jokaisessa lukemassa ja siis keskiarvossa, joten se on vähennettävä. Viiden kolikon yhteismassa jaetaan lopuksi viidellä.\n\n**Kaava:** $$\\bar{m} = \\dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5}$$ ja $m_\\text{kolikko} = \\dfrac{\\bar{m} - m_0}{N}$\n\n**Muunnokset:** Kaikki massat ovat grammoina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** Summa on $$\\begin{aligned} &27{,}9\\,\\text{g} + 28{,}1\\,\\text{g} + 28{,}0\\,\\text{g} \\\\ &+ 27{,}8\\,\\text{g} + 28{,}2\\,\\text{g} \\\\ &= 140{,}0\\,\\text{g} \\end{aligned}$$, joten $\\bar{m} = \\dfrac{140{,}0\\,\\text{g}}{5} = 28{,}0\\,\\text{g}$ ja $m_\\text{kolikko} = \\dfrac{28{,}0\\,\\text{g} - 1{,}8\\,\\text{g}}{5} = \\dfrac{26{,}2\\,\\text{g}}{5} = 5{,}24\\,\\text{g}$\n\n**Vastaus:** $5{,}24\\,\\text{g}$, kolme merkitsevää numeroa: erotus $26{,}2\\,\\text{g}$ tunnetaan kolmella numerolla, ja jako luvulla $5$ on tarkka.\n\n**Järkevyys:** Arvio: $28\\,\\text{g} : 5 \\approx 5{,}6\\,\\text{g}$, ja korjaus pienentää massaa $1{,}8\\,\\text{g} : 5 = 0{,}36\\,\\text{g}$, joten $5{,}6\\,\\text{g} - 0{,}36\\,\\text{g} \\approx 5{,}24\\,\\text{g}$. Kolikon massa on muutaman gramman luokkaa, kuten pienillä kolikoilla, ja korjattu massa on lukemaa pienempi, koska vaaka näytti liikaa."
+     },
+     {
+       "id": "tehtavat",
+@@ -519,22 +519,22 @@
+       "stage": "tarkista",
+       "type": "numeric",
+       "title": "3. Laskeminen",
+-      "prompt": "Kuulan vierimisaika mitataan viisi kertaa ja tulokset ovat $2{,}36\\,\\text{s}$, $2{,}41\\,\\text{s}$, $2{,}38\\,\\text{s}$, $2{,}46\\,\\text{s}$ ja $2{,}39\\,\\text{s}$. Virhearvio on vaihteluvälin puolikas. Kuinka monta prosenttia se on keskiarvosta?",
++      "prompt": "Kuulan vierimisaika mitataan viisi kertaa ja tulokset ovat $4{,}72\\,\\text{s}$, $4{,}82\\,\\text{s}$, $4{,}76\\,\\text{s}$, $4{,}92\\,\\text{s}$ ja $4{,}78\\,\\text{s}$. Virhearvio on vaihteluvälin puolikas. Kuinka monta prosenttia se on keskiarvosta?",
+       "answer": 2.08,
+       "unit": "%",
+-      "tolerance": 0.1,
++      "tolerance": 0.02,
+       "hints": [
+         "Laske ensin keskiarvo ja vaihteluvälin puolikas.",
+         "Suhteellinen epävarmuus on $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$.",
+-        "Keskiarvo on $2{,}40\\,\\text{s}$ ja vaihteluvälin puolikas $\\dfrac{2{,}46\\,\\text{s} - 2{,}36\\,\\text{s}}{2}$."
++        "Keskiarvo on $4{,}80\\,\\text{s}$ ja vaihteluvälin puolikas $\\dfrac{4{,}92\\,\\text{s} - 4{,}72\\,\\text{s}}{2}$."
+       ],
+       "mistakes": [
+         {
+           "value": 4.2,
+-          "feedback": "Unohdit puolittaa vaihteluvälin. Koko vaihteluväli $0{,}10\\,\\text{s}$ jaettuna keskiarvolla antaa $4{,}2\\,\\%$, mutta virhearvio on vaihteluvälin puolikas $0{,}05\\,\\text{s}$."
++          "feedback": "Unohdit puolittaa vaihteluvälin. Koko vaihteluväli $0{,}20\\,\\text{s}$ jaettuna keskiarvolla antaa $4{,}2\\,\\%$, mutta virhearvio on vaihteluvälin puolikas $0{,}10\\,\\text{s}$."
+         },
+         {
+-          "value": 0.05,
++          "value": 0.1,
+           "feedback": "Tämä on virhearvio sekunteina. Suhteellinen epävarmuus saadaan jakamalla se keskiarvolla ja kertomalla sadalla prosenteiksi."
+         },
+         {
+@@ -542,7 +542,7 @@
+           "feedback": "Suhde on oikein mutta se ei ole vielä prosentteina. Kerro se sadalla."
+         }
+       ],
+-      "solution": "**Annettu:** $t = 2{,}36\\,\\text{s}$, $2{,}41\\,\\text{s}$, $2{,}38\\,\\text{s}$, $2{,}46\\,\\text{s}$ ja $2{,}39\\,\\text{s}$; $n = 5$, $t_\\text{min} = 2{,}36\\,\\text{s}$, $t_\\text{max} = 2{,}46\\,\\text{s}$\n\n**Kysytty:** suhteellinen epävarmuus $\\varepsilon$ prosentteina\n\n**Periaate:** Satunnaisvirheen arvio on vaihteluvälin puolikas, ja suhteellinen epävarmuus vertaa sitä tulokseen, joka on keskiarvo. Suhde on yksikötön, ja prosenttiin päästään kertomalla sadalla.\n\n**Kaava:** $\\bar{t} = \\dfrac{t_1 + \\dots + t_5}{n}$, $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$ ja $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$\n\n**Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita. Suhde kerrotaan sadalla prosenteiksi.\n\n**Sijoitus:** $\\bar{t} = \\dfrac{12{,}00\\,\\text{s}}{5} = 2{,}40\\,\\text{s}$, $\\Delta t = \\dfrac{2{,}46\\,\\text{s} - 2{,}36\\,\\text{s}}{2} = 0{,}05\\,\\text{s}$ ja $\\varepsilon = \\dfrac{0{,}05\\,\\text{s}}{2{,}40\\,\\text{s}} \\cdot 100\\,\\% \\approx 2{,}08\\,\\%$\n\n**Vastaus:** $2\\,\\%$, yksi merkitsevä numero kuten virhearviossa $0{,}05\\,\\text{s}$ (laskimen arvo $2{,}08\\,\\%$).\n\n**Järkevyys:** Arvio: $0{,}05\\,\\text{s}$ on noin $\\tfrac{1}{50}$ ajasta $2{,}4\\,\\text{s}$, eli noin $2\\,\\%$. Käsin otetulle ajalle muutaman prosentin satunnaisvirhe on tavallinen."
++      "solution": "**Annettu:** $t = 4{,}72\\,\\text{s}$, $4{,}82\\,\\text{s}$, $4{,}76\\,\\text{s}$, $4{,}92\\,\\text{s}$ ja $4{,}78\\,\\text{s}$; $n = 5$, $t_\\text{min} = 4{,}72\\,\\text{s}$, $t_\\text{max} = 4{,}92\\,\\text{s}$\n\n**Kysytty:** suhteellinen epävarmuus $\\varepsilon$ prosentteina\n\n**Periaate:** Satunnaisvirheen arvio on vaihteluvälin puolikas, ja suhteellinen epävarmuus vertaa sitä tulokseen, joka on keskiarvo. Suhde on yksikötön, ja prosenttiin päästään kertomalla sadalla.\n\n**Kaava:** $\\bar{t} = \\dfrac{t_1 + \\dots + t_5}{n}$, $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$ ja $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$\n\n**Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita. Suhde kerrotaan sadalla prosenteiksi.\n\n**Sijoitus:** $\\bar{t} = \\dfrac{24{,}00\\,\\text{s}}{5} = 4{,}80\\,\\text{s}$, $\\Delta t = \\dfrac{4{,}92\\,\\text{s} - 4{,}72\\,\\text{s}}{2} = 0{,}10\\,\\text{s}$ ja $\\varepsilon = \\dfrac{0{,}10\\,\\text{s}}{4{,}80\\,\\text{s}} \\cdot 100\\,\\% \\approx 2{,}08\\,\\%$\n\n**Vastaus:** $2{,}1\\,\\%$, kaksi merkitsevää numeroa kuten virhearviossa $0{,}10\\,\\text{s}$ (laskimen arvo $2{,}08\\,\\%$).\n\n**Järkevyys:** Arvio: $0{,}10\\,\\text{s}$ on noin $\\tfrac{1}{50}$ ajasta $4{,}8\\,\\text{s}$, eli noin $2\\,\\%$. Käsin otetulle ajalle muutaman prosentin satunnaisvirhe on tavallinen."
+     },
+     {
+       "id": "check-3",
+--- a/fysiikkalabra/content/fi/FY1/fy1-4/inquiry.json
++++ b/fysiikkalabra/content/fi/FY1/fy1-4/inquiry.json
+@@ -349,8 +349,8 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Sovella uuteen tilanteeseen",
+-      "prompt": "Kasvin pituutta $h$ seurattiin vuorokausien $t$ funktiona, ja mittauspisteisiin sovitettu suora kulkee pisteiden $(2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$ kautta. Kuinka monen vuorokauden kuluttua mittauksen alusta kasvi on suoran mukaan $20\\,\\text{cm}$ pitkä, kun suoraa jatketaan mittausalueen yli? Vastaa vuorokausina.",
+-      "answer": 20,
++      "prompt": "Kasvin pituutta $h$ seurattiin vuorokausien $t$ funktiona, ja mittauspisteisiin sovitettu suora kulkee pisteiden $(2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$ kautta. Kuinka monen vuorokauden kuluttua mittauksen alusta kasvi on suoran mukaan $28\\,\\text{cm}$ pitkä, kun suoraa jatketaan mittausalueen yli? Vastaa vuorokausina.",
++      "answer": 30,
+       "unit": "vrk",
+       "tolerance": 0.02,
+       "hints": [
+@@ -360,15 +360,15 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 25,
+-          "feedback": "Laskit $t = h : k = 20 : 0{,}80$ ikään kuin suora kulkisi origon kautta. Suoralla on vakiotermi $b = 4{,}0\\,\\text{cm}$: kasvi oli jo $4{,}0\\,\\text{cm}$ pitkä mittauksen alussa, joten tarvitaan $t = (h - b) : k$."
++          "value": 35,
++          "feedback": "Laskit $t = h : k = 28 : 0{,}80$ ikään kuin suora kulkisi origon kautta. Suoralla on vakiotermi $b = 4{,}0\\,\\text{cm}$: kasvi oli jo $4{,}0\\,\\text{cm}$ pitkä mittauksen alussa, joten tarvitaan $t = (h - b) : k$."
+         },
+         {
+-          "value": 16,
+-          "feedback": "Vähensit vakiotermin ($20 - 4{,}0 = 16\\,\\text{cm}$), mutta et jakanut tulosta kulmakertoimella. Pituuden muutos $16\\,\\text{cm}$ jaetaan kasvuvauhdilla $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$, jolloin saadaan aika."
++          "value": 24,
++          "feedback": "Vähensit vakiotermin ($28 - 4{,}0 = 24\\,\\text{cm}$), mutta et jakanut tulosta kulmakertoimella. Pituuden muutos $24\\,\\text{cm}$ jaetaan kasvuvauhdilla $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$, jolloin saadaan aika."
+         }
+       ],
+-      "solution": "**Annettu:** suoran pisteet $(t_1;\\ h_1) = (2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(t_2;\\ h_2) = (10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$; pituus $h = 20\\,\\text{cm}$\n\n**Kysytty:** aika $t$, jolla $h = 20\\,\\text{cm}$\n\n**Periaate:** Kasvu on tasaista, joten pituus noudattaa suoraa $h = kt + b$. Kulmakerroin lasketaan suoran kahdesta kaukana toisistaan olevasta pisteestä ja vakiotermi yhdestä pisteestä. Aika ratkaistaan yhtälöstä, kun pituus tunnetaan. Ennuste ulottuu mitatun alueen ulkopuolelle ja olettaa kasvun jatkuvan samanlaisena.\n\n**Kaava:** $k = \\dfrac{h_2 - h_1}{t_2 - t_1}$, $b = h_1 - k t_1$ ja $h = kt + b$, josta\n\n$$t = \\frac{h - b}{k}$$\n\n**Muunnokset:** Ei tarvita: pituudet ovat senttimetreinä ja ajat vuorokausina.\n\n**Sijoitus:** $k = \\dfrac{12{,}0\\,\\text{cm} - 5{,}6\\,\\text{cm}}{10{,}0\\,\\text{vrk} - 2{,}0\\,\\text{vrk}} = 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$, $$\\begin{aligned} b &= 5{,}6\\,\\text{cm} - 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} \\cdot 2{,}0\\,\\text{vrk} \\\\ &= 4{,}0\\,\\text{cm} \\end{aligned}$$ ja $t = \\dfrac{20\\,\\text{cm} - 4{,}0\\,\\text{cm}}{0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}} = 20\\,\\text{vrk}$\n\n**Vastaus:** $20\\,\\text{vrk}$, kaksi merkitsevää numeroa, koska kulmakerroin $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$ on kahden numeron tarkkuudella.\n\n**Järkevyys:** Kasvi on 20 vuorokaudessa kasvanut $20\\,\\text{vrk} \\cdot 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} = 16\\,\\text{cm}$ alkupituudesta $4{,}0\\,\\text{cm}$, eli $4{,}0\\,\\text{cm} + 16\\,\\text{cm} = 20\\,\\text{cm}$. Todellisuudessa kasvu ei välttämättä jatku samanlaisena, joten ennuste on vain arvio.",
++      "solution": "**Annettu:** suoran pisteet $(t_1;\\ h_1) = (2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(t_2;\\ h_2) = (10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$; pituus $h = 28\\,\\text{cm}$\n\n**Kysytty:** aika $t$, jolla $h = 28\\,\\text{cm}$\n\n**Periaate:** Kasvu on tasaista, joten pituus noudattaa suoraa $h = kt + b$. Kulmakerroin lasketaan suoran kahdesta kaukana toisistaan olevasta pisteestä ja vakiotermi yhdestä pisteestä. Aika ratkaistaan yhtälöstä, kun pituus tunnetaan. Ennuste ulottuu mitatun alueen ulkopuolelle ja olettaa kasvun jatkuvan samanlaisena.\n\n**Kaava:** $k = \\dfrac{h_2 - h_1}{t_2 - t_1}$, $b = h_1 - k t_1$ ja $h = kt + b$, josta\n\n$$t = \\frac{h - b}{k}$$\n\n**Muunnokset:** Ei tarvita: pituudet ovat senttimetreinä ja ajat vuorokausina.\n\n**Sijoitus:** $k = \\dfrac{12{,}0\\,\\text{cm} - 5{,}6\\,\\text{cm}}{10{,}0\\,\\text{vrk} - 2{,}0\\,\\text{vrk}} = 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$, $$\\begin{aligned} b &= 5{,}6\\,\\text{cm} - 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} \\cdot 2{,}0\\,\\text{vrk} \\\\ &= 4{,}0\\,\\text{cm} \\end{aligned}$$ ja $t = \\dfrac{28\\,\\text{cm} - 4{,}0\\,\\text{cm}}{0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}} = 30\\,\\text{vrk}$\n\n**Vastaus:** $30\\,\\text{vrk}$, kaksi merkitsevää numeroa, koska kulmakerroin $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$ on kahden numeron tarkkuudella.\n\n**Järkevyys:** Kasvi on 30 vuorokaudessa kasvanut $30\\,\\text{vrk} \\cdot 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} = 24\\,\\text{cm}$ alkupituudesta $4{,}0\\,\\text{cm}$, eli $4{,}0\\,\\text{cm} + 24\\,\\text{cm} = 28\\,\\text{cm}$. Todellisuudessa kasvu ei välttämättä jatku samanlaisena, joten ennuste on vain arvio.",
+       "optional": true
+     },
+     {
+@@ -430,8 +430,8 @@
+       "stage": "tarkista",
+       "type": "numeric",
+       "title": "3. Laskenta",
+-      "prompt": "Patikkaretken matka $s$ ajan $t$ funktiona noudattaa mittauksiin sovitettua suoraa, joka kulkee pisteiden $(1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$ kautta. Retkeläinen oli siis jo kulkenut matkaa, kun kello käynnistettiin. Oletetaan, että hän jatkaa samaa vauhtia myös viimeisen mittauksen jälkeen. Kuinka monen tunnin kohdalla matka on $25\\,\\text{km}$? Vastaa tunteina.",
+-      "answer": 7.0,
++      "prompt": "Patikkaretken matka $s$ ajan $t$ funktiona noudattaa mittauksiin sovitettua suoraa, joka kulkee pisteiden $(1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$ kautta. Retkeläinen oli siis jo kulkenut matkaa, kun kello käynnistettiin. Oletetaan, että hän jatkaa samaa vauhtia myös viimeisen mittauksen jälkeen. Kuinka monen tunnin kohdalla matka on $22\\,\\text{km}$? Vastaa tunteina.",
++      "answer": 6.0,
+       "unit": "h",
+       "tolerance": 0.02,
+       "hints": [
+@@ -441,15 +441,15 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 8.3,
+-          "feedback": "Laskit $t = s : k = 25 : 3{,}0$ ikään kuin suora kulkisi origon kautta. Vakiotermi $b = 4{,}0\\,\\text{km}$ on matka kellon käynnistyshetkellä, joten $t = (25 - 4{,}0) : 3{,}0$."
++          "value": 7.3,
++          "feedback": "Laskit $t = s : k = 22 : 3{,}0$ ikään kuin suora kulkisi origon kautta. Vakiotermi $b = 4{,}0\\,\\text{km}$ on matka kellon käynnistyshetkellä, joten $t = (22 - 4{,}0) : 3{,}0$."
+         },
+         {
+-          "value": 5.5,
+-          "feedback": "Vaihdoit kulmakertoimen ja vakiotermin: suora $s = 4{,}0\\,t + 3{,}0$ antaisi $t = (25 - 3{,}0) : 4{,}0 = 5{,}5\\,\\text{h}$. Oikeassa suorassa kulmakerroin on $3{,}0\\,\\text{km/h}$ (nopeus) ja vakiotermi $4{,}0\\,\\text{km}$ (matka kellon käynnistyshetkellä)."
++          "value": 4.75,
++          "feedback": "Vaihdoit kulmakertoimen ja vakiotermin: suora $s = 4{,}0\\,t + 3{,}0$ antaisi $t = (22 - 3{,}0) : 4{,}0 = 4{,}75\\,\\text{h}$. Oikeassa suorassa kulmakerroin on $3{,}0\\,\\text{km/h}$ (nopeus) ja vakiotermi $4{,}0\\,\\text{km}$ (matka kellon käynnistyshetkellä)."
+         }
+       ],
+-      "solution": "**Annettu:** suoran pisteet $(t_1;\\ s_1) = (1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(t_2;\\ s_2) = (5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$; matka $s = 25\\,\\text{km}$\n\n**Kysytty:** aika $t$, jolla $s = 25\\,\\text{km}$\n\n**Periaate:** Matka kasvaa tasaisesti, joten matka noudattaa suoraa $s = kt + b$. Kulmakerroin lasketaan suoran kahdesta pisteestä ja vakiotermi yhdestä, ja aika ratkaistaan suoran yhtälöstä.\n\n**Kaava:** $k = \\dfrac{s_2 - s_1}{t_2 - t_1}$, $b = s_1 - kt_1$ ja $s = kt + b$, josta\n\n$$t = \\frac{s - b}{k}$$\n\n**Muunnokset:** Ei tarvita: matkat ovat kilometreinä ja ajat tunteina.\n\n**Sijoitus:** $k = \\dfrac{19{,}0\\,\\text{km} - 7{,}0\\,\\text{km}}{5{,}0\\,\\text{h} - 1{,}0\\,\\text{h}} = 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$, $b = 7{,}0\\,\\text{km} - 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1{,}0\\,\\text{h} = 4{,}0\\,\\text{km}$ ja $t = \\dfrac{25\\,\\text{km} - 4{,}0\\,\\text{km}}{3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}} = 7{,}0\\,\\text{h}$\n\n**Vastaus:** $7{,}0\\,\\text{h}$, kaksi merkitsevää numeroa kuten kulmakertoimessa $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$.\n\n**Järkevyys:** Tarkistus: $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 7{,}0\\,\\text{h} + 4{,}0\\,\\text{km} = 25\\,\\text{km}$. Vauhti $3{,}0\\,\\text{km/h}$ on kävelyn luokkaa. Aika on lyhyempi kuin $25\\,\\text{km} : 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\approx 8{,}3\\,\\text{h}$, koska lähtömatka $4{,}0\\,\\text{km}$ on jo kuljettu. Aika $7{,}0\\,\\text{h}$ on mittausten ulkopuolella, joten tulos pätee vain, jos vauhti todella pysyy samana."
++      "solution": "**Annettu:** suoran pisteet $(t_1;\\ s_1) = (1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(t_2;\\ s_2) = (5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$; matka $s = 22\\,\\text{km}$\n\n**Kysytty:** aika $t$, jolla $s = 22\\,\\text{km}$\n\n**Periaate:** Matka kasvaa tasaisesti, joten matka noudattaa suoraa $s = kt + b$. Kulmakerroin lasketaan suoran kahdesta pisteestä ja vakiotermi yhdestä, ja aika ratkaistaan suoran yhtälöstä.\n\n**Kaava:** $k = \\dfrac{s_2 - s_1}{t_2 - t_1}$, $b = s_1 - kt_1$ ja $s = kt + b$, josta\n\n$$t = \\frac{s - b}{k}$$\n\n**Muunnokset:** Ei tarvita: matkat ovat kilometreinä ja ajat tunteina.\n\n**Sijoitus:** $k = \\dfrac{19{,}0\\,\\text{km} - 7{,}0\\,\\text{km}}{5{,}0\\,\\text{h} - 1{,}0\\,\\text{h}} = 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$, $b = 7{,}0\\,\\text{km} - 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1{,}0\\,\\text{h} = 4{,}0\\,\\text{km}$ ja $t = \\dfrac{22\\,\\text{km} - 4{,}0\\,\\text{km}}{3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}} = 6{,}0\\,\\text{h}$\n\n**Vastaus:** $6{,}0\\,\\text{h}$, kaksi merkitsevää numeroa kuten kulmakertoimessa $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$.\n\n**Järkevyys:** Tarkistus: $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 6{,}0\\,\\text{h} + 4{,}0\\,\\text{km} = 22\\,\\text{km}$. Vauhti $3{,}0\\,\\text{km/h}$ on kävelyn luokkaa. Aika on lyhyempi kuin $22\\,\\text{km} : 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\approx 7{,}3\\,\\text{h}$, koska lähtömatka $4{,}0\\,\\text{km}$ on jo kuljettu. Aika $6{,}0\\,\\text{h}$ on mittausten ulkopuolella, joten tulos pätee vain, jos vauhti todella pysyy samana."
+     },
+     {
+       "id": "tarkistus-3",
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-3/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-3/inquiry.json
+@@ -284,8 +284,8 @@
+         ],
+         "mistakes": [
+           {
+-            "value": 6,
+-            "feedback": "Tämä on satunnaisvirheiden suhde $\\dfrac{0{,}30}{0{,}05}$. Kysyttiin taulukon vaihteluvälin puolikkaiden suhdetta. Se on lähes sama mutta ei täsmälleen, koska tulokset on pyöristetty sadasosiin."
++            "value": 0.162,
++            "feedback": "Jaoit väärin päin. Kysyttiin, kuinka monta kertaa suurempi puolikas on satunnaisvirheellä $0{,}30\\,\\text{s}$. Jaa siis sen puolikas satunnaisvirheellä $0{,}05\\,\\text{s}$ saadulla puolikkaalla."
+           }
+         ],
+         "solution": "**Annettu:** taulukosta vaihteluvälin puolikkaat $\\Delta t_1 = 0{,}085\\,\\text{s}$ (satunnaisvirhe $0{,}05\\,\\text{s}$) ja $\\Delta t_2 = 0{,}525\\,\\text{s}$ (satunnaisvirhe $0{,}30\\,\\text{s}$), mallin arvoja\n\n**Kysytty:** suhde $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Periaate:** Mitä suurempi satunnaisvirhe on, sitä enemmän tulokset hajaantuvat. Silloin vaihteluvälin puolikas on suurempi. Hajonta on suoraan verrannollinen satunnaisvirheen suuruuteen. Siksi suhteen pitäisi olla lähellä satunnaisvirheiden suhdetta.\n\n**Kaava:** $k = \\dfrac{\\Delta t_2}{\\Delta t_1}$\n\n**Muunnokset:** Molemmat ovat sekunteina, ja suhteessa yksiköt supistuvat. Muunnoksia ei siis tarvita.\n\n**Sijoitus:** $k = \\dfrac{0{,}525\\,\\text{s}}{0{,}085\\,\\text{s}} = 6{,}2$\n\n**Vastaus:** $6{,}2$ kertaa. Kaksi merkitsevää numeroa riittää. Lukemat on pyöristetty sadasosasekunteihin. Siksi pienempi puolikas $0{,}085\\,\\text{s}$ on epävarma jo toisessa numerossaan, vaikka taulukko näyttää kolme numeroa.\n\n**Järkevyys:** Satunnaisvirheiden suhde on $\\dfrac{0{,}30}{0{,}05} = 6$, ja saatu $6{,}2$ on lähellä sitä. Pieni ero johtuu siitä, että mallin lukemat pyöristetään sadasosasekuntiin."
+@@ -427,26 +427,26 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Sovella uuteen tilanteeseen",
+-      "prompt": "Keittiövaaka näyttää tyhjänä $0{,}8\\,\\text{g}$. Oppilas punnitsee viisi samanlaista kolikkoa yhdessä viisi kertaa. Hän saa lukemat $27{,}9\\,\\text{g}$, $28{,}1\\,\\text{g}$, $28{,}0\\,\\text{g}$, $27{,}8\\,\\text{g}$ ja $28{,}2\\,\\text{g}$. Mikä on yhden kolikon massa? Vastaa grammoina.",
+-      "answer": 5.44,
++      "prompt": "Keittiövaaka näyttää tyhjänä $1{,}8\\,\\text{g}$. Oppilas punnitsee viisi samanlaista kolikkoa yhdessä viisi kertaa. Hän saa lukemat $27{,}9\\,\\text{g}$, $28{,}1\\,\\text{g}$, $28{,}0\\,\\text{g}$, $27{,}8\\,\\text{g}$ ja $28{,}2\\,\\text{g}$. Mikä on yhden kolikon massa? Vastaa grammoina.",
++      "answer": 5.24,
+       "unit": "g",
+       "tolerance": 0.02,
+       "hints": [
+         "Vaa'an nollalukema on yksi virhelaji. Lukemien vaihtelu on toinen virhelaji. Kumpaakin käsitellään eri tavalla. Mitkä virhelajit ne ovat?",
+         "Laske ensin lukemien keskiarvo. Korjaa sitten nollakohta vähentämällä nollalukema. Jaa lopuksi kolikoiden lukumäärällä.",
+-        "Lukemien summa on $$\\begin{aligned} &27{,}9 + 28{,}1 + 28{,}0 \\\\ &+ 27{,}8 + 28{,}2 \\end{aligned}$$ grammaa. Keskiarvo $\\bar{m}$ on summa jaettuna viidellä, ja yhden kolikon massa on $\\dfrac{\\bar{m} - 0{,}8\\,\\text{g}}{5}$."
++        "Lukemien summa on $$\\begin{aligned} &27{,}9 + 28{,}1 + 28{,}0 \\\\ &+ 27{,}8 + 28{,}2 \\end{aligned}$$ grammaa. Keskiarvo $\\bar{m}$ on summa jaettuna viidellä, ja yhden kolikon massa on $\\dfrac{\\bar{m} - 1{,}8\\,\\text{g}}{5}$."
+       ],
+       "mistakes": [
+         {
+           "value": 5.6,
+-          "feedback": "Unohdit nollakohdan korjauksen. Vaaka näyttää tyhjänä $0{,}8\\,\\text{g}$, ja se on mukana jokaisessa lukemassa. Vähennä se keskiarvosta ennen jakamista."
++          "feedback": "Unohdit nollakohdan korjauksen. Vaaka näyttää tyhjänä $1{,}8\\,\\text{g}$, ja se on mukana jokaisessa lukemassa. Vähennä se keskiarvosta ennen jakamista."
+         },
+         {
+-          "value": 27.2,
++          "value": 26.2,
+           "feedback": "Tämä on korjattu viiden kolikon yhteismassa. Kysyttiin yhtä kolikkoa, joten jaa vielä viidellä."
+         },
+         {
+-          "value": 4.8,
++          "value": 3.8,
+           "feedback": "Vähensit nollalukeman yhdestä kolikosta. Nollalukema on mukana kerran koko punnituksessa, ei jokaisen kolikon kohdalla. Vähennä se yhteismassasta ennen jakamista viidellä."
+         },
+         {
+@@ -454,7 +454,7 @@
+           "feedback": "Tämä on lukemien keskiarvo. Kolikon massaan tarvitaan vielä nollakohdan korjaus ja jako kolikoiden lukumäärällä."
+         }
+       ],
+-      "solution": "**Annettu:** vaa'an nollalukema $m_0 = 0{,}8\\,\\text{g}$; lukemat $27{,}9\\,\\text{g}$, $28{,}1\\,\\text{g}$, $28{,}0\\,\\text{g}$, $27{,}8\\,\\text{g}$ ja $28{,}2\\,\\text{g}$; kolikoita $N = 5$\n\n**Kysytty:** yhden kolikon massa $m_\\text{kolikko}$ yksikössä $\\text{g}$\n\n**Periaate:** Lukemien vaihtelu on satunnaisvirhettä, jota keskiarvo vaimentaa. Nollalukema $0{,}8\\,\\text{g}$ on systemaattinen virhe. Se on mukana jokaisessa lukemassa ja siis keskiarvossa, joten se on vähennettävä. Viiden kolikon yhteismassa jaetaan lopuksi viidellä.\n\n**Kaava:** $$\\bar{m} = \\dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5}$$ ja $m_\\text{kolikko} = \\dfrac{\\bar{m} - m_0}{N}$\n\n**Muunnokset:** Kaikki massat ovat grammoina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** Summa on $$\\begin{aligned} &27{,}9\\,\\text{g} + 28{,}1\\,\\text{g} + 28{,}0\\,\\text{g} \\\\ &+ 27{,}8\\,\\text{g} + 28{,}2\\,\\text{g} \\\\ &= 140{,}0\\,\\text{g} \\end{aligned}$$, joten $\\bar{m} = \\dfrac{140{,}0\\,\\text{g}}{5} = 28{,}0\\,\\text{g}$ ja $m_\\text{kolikko} = \\dfrac{28{,}0\\,\\text{g} - 0{,}8\\,\\text{g}}{5} = \\dfrac{27{,}2\\,\\text{g}}{5} = 5{,}44\\,\\text{g}$\n\n**Vastaus:** $5{,}44\\,\\text{g}$. Siinä on kolme merkitsevää numeroa: erotus $27{,}2\\,\\text{g}$ tunnetaan kolmella numerolla, ja jako luvulla $5$ on tarkka.\n\n**Järkevyys:** Arvio: $28\\,\\text{g} : 5 \\approx 5{,}6\\,\\text{g}$. Korjaus pienentää massaa $0{,}8\\,\\text{g} : 5 = 0{,}16\\,\\text{g}$, joten $5{,}6\\,\\text{g} - 0{,}16\\,\\text{g} \\approx 5{,}44\\,\\text{g}$. Kolikon massa on muutaman gramman luokkaa, kuten pienillä kolikoilla. Korjattu massa on lukemaa pienempi, koska vaaka näytti liikaa."
++      "solution": "**Annettu:** vaa'an nollalukema $m_0 = 1{,}8\\,\\text{g}$; lukemat $27{,}9\\,\\text{g}$, $28{,}1\\,\\text{g}$, $28{,}0\\,\\text{g}$, $27{,}8\\,\\text{g}$ ja $28{,}2\\,\\text{g}$; kolikoita $N = 5$\n\n**Kysytty:** yhden kolikon massa $m_\\text{kolikko}$ yksikössä $\\text{g}$\n\n**Periaate:** Lukemien vaihtelu on satunnaisvirhettä, jota keskiarvo vaimentaa. Nollalukema $1{,}8\\,\\text{g}$ on systemaattinen virhe. Se on mukana jokaisessa lukemassa ja siis keskiarvossa, joten se on vähennettävä. Viiden kolikon yhteismassa jaetaan lopuksi viidellä.\n\n**Kaava:** $$\\bar{m} = \\dfrac{m_1 + m_2 + m_3 + m_4 + m_5}{5}$$ ja $m_\\text{kolikko} = \\dfrac{\\bar{m} - m_0}{N}$\n\n**Muunnokset:** Kaikki massat ovat grammoina, joten muunnoksia ei tarvita.\n\n**Sijoitus:** Summa on $$\\begin{aligned} &27{,}9\\,\\text{g} + 28{,}1\\,\\text{g} + 28{,}0\\,\\text{g} \\\\ &+ 27{,}8\\,\\text{g} + 28{,}2\\,\\text{g} \\\\ &= 140{,}0\\,\\text{g} \\end{aligned}$$, joten $\\bar{m} = \\dfrac{140{,}0\\,\\text{g}}{5} = 28{,}0\\,\\text{g}$ ja $m_\\text{kolikko} = \\dfrac{28{,}0\\,\\text{g} - 1{,}8\\,\\text{g}}{5} = \\dfrac{26{,}2\\,\\text{g}}{5} = 5{,}24\\,\\text{g}$\n\n**Vastaus:** $5{,}24\\,\\text{g}$. Siinä on kolme merkitsevää numeroa: erotus $26{,}2\\,\\text{g}$ tunnetaan kolmella numerolla, ja jako luvulla $5$ on tarkka.\n\n**Järkevyys:** Arvio: $28\\,\\text{g} : 5 \\approx 5{,}6\\,\\text{g}$. Korjaus pienentää massaa $1{,}8\\,\\text{g} : 5 = 0{,}36\\,\\text{g}$, joten $5{,}6\\,\\text{g} - 0{,}36\\,\\text{g} \\approx 5{,}24\\,\\text{g}$. Kolikon massa on muutaman gramman luokkaa, kuten pienillä kolikoilla. Korjattu massa on lukemaa pienempi, koska vaaka näytti liikaa."
+     },
+     {
+       "id": "tehtavat",
+@@ -519,22 +519,22 @@
+       "stage": "tarkista",
+       "type": "numeric",
+       "title": "3. Laskeminen",
+-      "prompt": "Kuulan vierimisaika mitataan viisi kertaa. Tulokset ovat $2{,}36\\,\\text{s}$, $2{,}41\\,\\text{s}$, $2{,}38\\,\\text{s}$, $2{,}46\\,\\text{s}$ ja $2{,}39\\,\\text{s}$. Virhearvio on vaihteluvälin puolikas. Kuinka monta prosenttia se on keskiarvosta?",
++      "prompt": "Kuulan vierimisaika mitataan viisi kertaa. Tulokset ovat $4{,}72\\,\\text{s}$, $4{,}82\\,\\text{s}$, $4{,}76\\,\\text{s}$, $4{,}92\\,\\text{s}$ ja $4{,}78\\,\\text{s}$. Virhearvio on vaihteluvälin puolikas. Kuinka monta prosenttia se on keskiarvosta?",
+       "answer": 2.08,
+       "unit": "%",
+-      "tolerance": 0.1,
++      "tolerance": 0.02,
+       "hints": [
+         "Laske ensin keskiarvo ja vaihteluvälin puolikas.",
+         "Suhteellinen epävarmuus on $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$.",
+-        "Keskiarvo on $2{,}40\\,\\text{s}$ ja vaihteluvälin puolikas $\\dfrac{2{,}46\\,\\text{s} - 2{,}36\\,\\text{s}}{2}$."
++        "Keskiarvo on $4{,}80\\,\\text{s}$ ja vaihteluvälin puolikas $\\dfrac{4{,}92\\,\\text{s} - 4{,}72\\,\\text{s}}{2}$."
+       ],
+       "mistakes": [
+         {
+           "value": 4.2,
+-          "feedback": "Unohdit puolittaa vaihteluvälin. Koko vaihteluväli $0{,}10\\,\\text{s}$ jaettuna keskiarvolla antaa $4{,}2\\,\\%$. Virhearvio on kuitenkin vaihteluvälin puolikas $0{,}05\\,\\text{s}$."
++          "feedback": "Unohdit puolittaa vaihteluvälin. Koko vaihteluväli $0{,}20\\,\\text{s}$ jaettuna keskiarvolla antaa $4{,}2\\,\\%$. Virhearvio on kuitenkin vaihteluvälin puolikas $0{,}10\\,\\text{s}$."
+         },
+         {
+-          "value": 0.05,
++          "value": 0.1,
+           "feedback": "Tämä on virhearvio sekunteina. Suhteellinen epävarmuus saadaan jakamalla se keskiarvolla ja kertomalla sadalla prosenteiksi."
+         },
+         {
+@@ -542,7 +542,7 @@
+           "feedback": "Suhde on oikein, mutta se ei ole vielä prosentteina. Kerro se sadalla."
+         }
+       ],
+-      "solution": "**Annettu:** $t = 2{,}36\\,\\text{s}$, $2{,}41\\,\\text{s}$, $2{,}38\\,\\text{s}$, $2{,}46\\,\\text{s}$ ja $2{,}39\\,\\text{s}$; $n = 5$, $t_\\text{min} = 2{,}36\\,\\text{s}$, $t_\\text{max} = 2{,}46\\,\\text{s}$\n\n**Kysytty:** suhteellinen epävarmuus $\\varepsilon$ prosentteina\n\n**Periaate:** Satunnaisvirheen arvio on vaihteluvälin puolikas. Suhteellinen epävarmuus vertaa sitä tulokseen, joka on keskiarvo. Suhde on yksikötön, ja prosenttiin päästään kertomalla sadalla.\n\n**Kaava:** $\\bar{t} = \\dfrac{t_1 + \\dots + t_5}{n}$, $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$ ja $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$\n\n**Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita. Suhde kerrotaan sadalla prosenteiksi.\n\n**Sijoitus:** $\\bar{t} = \\dfrac{12{,}00\\,\\text{s}}{5} = 2{,}40\\,\\text{s}$, $\\Delta t = \\dfrac{2{,}46\\,\\text{s} - 2{,}36\\,\\text{s}}{2} = 0{,}05\\,\\text{s}$ ja $\\varepsilon = \\dfrac{0{,}05\\,\\text{s}}{2{,}40\\,\\text{s}} \\cdot 100\\,\\% \\approx 2{,}08\\,\\%$\n\n**Vastaus:** $2\\,\\%$. Siinä on yksi merkitsevä numero, kuten virhearviossa $0{,}05\\,\\text{s}$ (laskimen arvo $2{,}08\\,\\%$).\n\n**Järkevyys:** Arvio: $0{,}05\\,\\text{s}$ on noin $\\tfrac{1}{50}$ ajasta $2{,}4\\,\\text{s}$, eli noin $2\\,\\%$. Käsin otetulle ajalle muutaman prosentin satunnaisvirhe on tavallinen."
++      "solution": "**Annettu:** $t = 4{,}72\\,\\text{s}$, $4{,}82\\,\\text{s}$, $4{,}76\\,\\text{s}$, $4{,}92\\,\\text{s}$ ja $4{,}78\\,\\text{s}$; $n = 5$, $t_\\text{min} = 4{,}72\\,\\text{s}$, $t_\\text{max} = 4{,}92\\,\\text{s}$\n\n**Kysytty:** suhteellinen epävarmuus $\\varepsilon$ prosentteina\n\n**Periaate:** Satunnaisvirheen arvio on vaihteluvälin puolikas. Suhteellinen epävarmuus vertaa sitä tulokseen, joka on keskiarvo. Suhde on yksikötön, ja prosenttiin päästään kertomalla sadalla.\n\n**Kaava:** $\\bar{t} = \\dfrac{t_1 + \\dots + t_5}{n}$, $\\Delta t = \\dfrac{t_\\text{max} - t_\\text{min}}{2}$ ja $\\varepsilon = \\dfrac{\\Delta t}{\\bar{t}} \\cdot 100\\,\\%$\n\n**Muunnokset:** Kaikki ajat ovat sekunteina, joten muunnoksia ei tarvita. Suhde kerrotaan sadalla prosenteiksi.\n\n**Sijoitus:** $\\bar{t} = \\dfrac{24{,}00\\,\\text{s}}{5} = 4{,}80\\,\\text{s}$, $\\Delta t = \\dfrac{4{,}92\\,\\text{s} - 4{,}72\\,\\text{s}}{2} = 0{,}10\\,\\text{s}$ ja $\\varepsilon = \\dfrac{0{,}10\\,\\text{s}}{4{,}80\\,\\text{s}} \\cdot 100\\,\\% \\approx 2{,}08\\,\\%$\n\n**Vastaus:** $2{,}1\\,\\%$. Siinä on kaksi merkitsevää numeroa, kuten virhearviossa $0{,}10\\,\\text{s}$ (laskimen arvo $2{,}08\\,\\%$).\n\n**Järkevyys:** Arvio: $0{,}10\\,\\text{s}$ on noin $\\tfrac{1}{50}$ ajasta $4{,}8\\,\\text{s}$, eli noin $2\\,\\%$. Käsin otetulle ajalle muutaman prosentin satunnaisvirhe on tavallinen."
+     },
+     {
+       "id": "check-3",
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-4/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-4/inquiry.json
+@@ -349,8 +349,8 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Sovella uuteen tilanteeseen",
+-      "prompt": "Kasvin pituutta $h$ seurattiin vuorokausien $t$ funktiona. Mittauspisteisiin sovitettu suora kulkee pisteiden $(2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$ kautta. Suoraa jatketaan mittausalueen yli. Kuinka monen vuorokauden kuluttua mittauksen alusta kasvi on suoran mukaan $20\\,\\text{cm}$ pitkä? Vastaa vuorokausina.",
+-      "answer": 20,
++      "prompt": "Kasvin pituutta $h$ seurattiin vuorokausien $t$ funktiona. Mittauspisteisiin sovitettu suora kulkee pisteiden $(2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$ kautta. Suoraa jatketaan mittausalueen yli. Kuinka monen vuorokauden kuluttua mittauksen alusta kasvi on suoran mukaan $28\\,\\text{cm}$ pitkä? Vastaa vuorokausina.",
++      "answer": 30,
+       "unit": "vrk",
+       "tolerance": 0.02,
+       "hints": [
+@@ -360,15 +360,15 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 25,
+-          "feedback": "Laskit $t = h : k = 20 : 0{,}80$ ikään kuin suora kulkisi origon kautta. Suoralla on vakiotermi $b = 4{,}0\\,\\text{cm}$. Kasvi oli jo $4{,}0\\,\\text{cm}$ pitkä mittauksen alussa. Siksi tarvitaan $t = (h - b) : k$."
++          "value": 35,
++          "feedback": "Laskit $t = h : k = 28 : 0{,}80$ ikään kuin suora kulkisi origon kautta. Suoralla on vakiotermi $b = 4{,}0\\,\\text{cm}$. Kasvi oli jo $4{,}0\\,\\text{cm}$ pitkä mittauksen alussa. Siksi tarvitaan $t = (h - b) : k$."
+         },
+         {
+-          "value": 16,
+-          "feedback": "Vähensit vakiotermin ($20 - 4{,}0 = 16\\,\\text{cm}$), mutta et jakanut tulosta kulmakertoimella. Pituuden muutos $16\\,\\text{cm}$ pitää jakaa kasvuvauhdilla $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$. Silloin saadaan aika."
++          "value": 24,
++          "feedback": "Vähensit vakiotermin ($28 - 4{,}0 = 24\\,\\text{cm}$), mutta et jakanut tulosta kulmakertoimella. Pituuden muutos $24\\,\\text{cm}$ pitää jakaa kasvuvauhdilla $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$. Silloin saadaan aika."
+         }
+       ],
+-      "solution": "**Annettu:** suoran pisteet $(t_1;\\ h_1) = (2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(t_2;\\ h_2) = (10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$; pituus $h = 20\\,\\text{cm}$\n\n**Kysytty:** aika $t$, jolla $h = 20\\,\\text{cm}$\n\n**Periaate:** Kasvu on tasaista. Siksi pituus noudattaa suoraa $h = kt + b$. Kulmakerroin lasketaan suoran kahdesta pisteestä, jotka ovat kaukana toisistaan. Vakiotermi lasketaan yhdestä pisteestä. Pituus tunnetaan, joten aika ratkaistaan yhtälöstä. Ennuste ulottuu mitatun alueen ulkopuolelle. Se olettaa, että kasvu jatkuu samanlaisena.\n\n**Kaava:** $k = \\dfrac{h_2 - h_1}{t_2 - t_1}$, $b = h_1 - k t_1$ ja $h = kt + b$, josta\n\n$$t = \\frac{h - b}{k}$$\n\n**Muunnokset:** Ei tarvita. Pituudet ovat senttimetreinä ja ajat vuorokausina.\n\n**Sijoitus:** $k = \\dfrac{12{,}0\\,\\text{cm} - 5{,}6\\,\\text{cm}}{10{,}0\\,\\text{vrk} - 2{,}0\\,\\text{vrk}} = 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$, $$\\begin{aligned} b &= 5{,}6\\,\\text{cm} - 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} \\cdot 2{,}0\\,\\text{vrk} \\\\ &= 4{,}0\\,\\text{cm} \\end{aligned}$$ ja $t = \\dfrac{20\\,\\text{cm} - 4{,}0\\,\\text{cm}}{0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}} = 20\\,\\text{vrk}$\n\n**Vastaus:** $20\\,\\text{vrk}$, kaksi merkitsevää numeroa. Syy on se, että kulmakerroin $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$ on kahden numeron tarkkuudella.\n\n**Järkevyys:** Kasvi on 20 vuorokaudessa kasvanut $20\\,\\text{vrk} \\cdot 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} = 16\\,\\text{cm}$ alkupituudesta $4{,}0\\,\\text{cm}$, eli $4{,}0\\,\\text{cm} + 16\\,\\text{cm} = 20\\,\\text{cm}$. Todellisuudessa kasvu ei välttämättä jatku samanlaisena. Ennuste on siis vain arvio.",
++      "solution": "**Annettu:** suoran pisteet $(t_1;\\ h_1) = (2{,}0\\,\\text{vrk};\\ 5{,}6\\,\\text{cm})$ ja $(t_2;\\ h_2) = (10{,}0\\,\\text{vrk};\\ 12{,}0\\,\\text{cm})$; pituus $h = 28\\,\\text{cm}$\n\n**Kysytty:** aika $t$, jolla $h = 28\\,\\text{cm}$\n\n**Periaate:** Kasvu on tasaista. Siksi pituus noudattaa suoraa $h = kt + b$. Kulmakerroin lasketaan suoran kahdesta pisteestä, jotka ovat kaukana toisistaan. Vakiotermi lasketaan yhdestä pisteestä. Pituus tunnetaan, joten aika ratkaistaan yhtälöstä. Ennuste ulottuu mitatun alueen ulkopuolelle. Se olettaa, että kasvu jatkuu samanlaisena.\n\n**Kaava:** $k = \\dfrac{h_2 - h_1}{t_2 - t_1}$, $b = h_1 - k t_1$ ja $h = kt + b$, josta\n\n$$t = \\frac{h - b}{k}$$\n\n**Muunnokset:** Ei tarvita. Pituudet ovat senttimetreinä ja ajat vuorokausina.\n\n**Sijoitus:** $k = \\dfrac{12{,}0\\,\\text{cm} - 5{,}6\\,\\text{cm}}{10{,}0\\,\\text{vrk} - 2{,}0\\,\\text{vrk}} = 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$, $$\\begin{aligned} b &= 5{,}6\\,\\text{cm} - 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} \\cdot 2{,}0\\,\\text{vrk} \\\\ &= 4{,}0\\,\\text{cm} \\end{aligned}$$ ja $t = \\dfrac{28\\,\\text{cm} - 4{,}0\\,\\text{cm}}{0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}} = 30\\,\\text{vrk}$\n\n**Vastaus:** $30\\,\\text{vrk}$, kaksi merkitsevää numeroa. Syy on se, että kulmakerroin $0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}}$ on kahden numeron tarkkuudella.\n\n**Järkevyys:** Kasvi on 30 vuorokaudessa kasvanut $30\\,\\text{vrk} \\cdot 0{,}80\\,\\tfrac{\\text{cm}}{\\text{vrk}} = 24\\,\\text{cm}$ alkupituudesta $4{,}0\\,\\text{cm}$, eli $4{,}0\\,\\text{cm} + 24\\,\\text{cm} = 28\\,\\text{cm}$. Todellisuudessa kasvu ei välttämättä jatku samanlaisena. Ennuste on siis vain arvio.",
+       "optional": true
+     },
+     {
+@@ -430,8 +430,8 @@
+       "stage": "tarkista",
+       "type": "numeric",
+       "title": "3. Laskenta",
+-      "prompt": "Patikkaretken matka $s$ ajan $t$ funktiona noudattaa mittauksiin sovitettua suoraa. Suora kulkee pisteiden $(1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$ kautta. Retkeläinen oli siis jo kulkenut matkaa, kun kello käynnistettiin. Oletetaan, että hän jatkaa samaa vauhtia myös viimeisen mittauksen jälkeen. Kuinka monen tunnin kohdalla matka on $25\\,\\text{km}$? Vastaa tunteina.",
+-      "answer": 7.0,
++      "prompt": "Patikkaretken matka $s$ ajan $t$ funktiona noudattaa mittauksiin sovitettua suoraa. Suora kulkee pisteiden $(1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$ kautta. Retkeläinen oli siis jo kulkenut matkaa, kun kello käynnistettiin. Oletetaan, että hän jatkaa samaa vauhtia myös viimeisen mittauksen jälkeen. Kuinka monen tunnin kohdalla matka on $22\\,\\text{km}$? Vastaa tunteina.",
++      "answer": 6.0,
+       "unit": "h",
+       "tolerance": 0.02,
+       "hints": [
+@@ -441,15 +441,15 @@
+       ],
+       "mistakes": [
+         {
+-          "value": 8.3,
+-          "feedback": "Laskit $t = s : k = 25 : 3{,}0$ ikään kuin suora kulkisi origon kautta. Vakiotermi $b = 4{,}0\\,\\text{km}$ on matka kellon käynnistyshetkellä. Siksi $t = (25 - 4{,}0) : 3{,}0$."
++          "value": 7.3,
++          "feedback": "Laskit $t = s : k = 22 : 3{,}0$ ikään kuin suora kulkisi origon kautta. Vakiotermi $b = 4{,}0\\,\\text{km}$ on matka kellon käynnistyshetkellä. Siksi $t = (22 - 4{,}0) : 3{,}0$."
+         },
+         {
+-          "value": 5.5,
+-          "feedback": "Vaihdoit kulmakertoimen ja vakiotermin. Suora $s = 4{,}0\\,t + 3{,}0$ antaisi $t = (25 - 3{,}0) : 4{,}0 = 5{,}5\\,\\text{h}$. Oikeassa suorassa kulmakerroin on $3{,}0\\,\\text{km/h}$ (nopeus). Vakiotermi on $4{,}0\\,\\text{km}$ (matka kellon käynnistyshetkellä)."
++          "value": 4.75,
++          "feedback": "Vaihdoit kulmakertoimen ja vakiotermin. Suora $s = 4{,}0\\,t + 3{,}0$ antaisi $t = (22 - 3{,}0) : 4{,}0 = 4{,}75\\,\\text{h}$. Oikeassa suorassa kulmakerroin on $3{,}0\\,\\text{km/h}$ (nopeus). Vakiotermi on $4{,}0\\,\\text{km}$ (matka kellon käynnistyshetkellä)."
+         }
+       ],
+-      "solution": "**Annettu:** suoran pisteet $(t_1;\\ s_1) = (1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(t_2;\\ s_2) = (5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$; matka $s = 25\\,\\text{km}$\n\n**Kysytty:** aika $t$, jolla $s = 25\\,\\text{km}$\n\n**Periaate:** Matka kasvaa tasaisesti. Siksi matka noudattaa suoraa $s = kt + b$. Kulmakerroin lasketaan suoran kahdesta pisteestä ja vakiotermi yhdestä pisteestä. Aika ratkaistaan suoran yhtälöstä.\n\n**Kaava:** $k = \\dfrac{s_2 - s_1}{t_2 - t_1}$, $b = s_1 - kt_1$ ja $s = kt + b$, josta\n\n$$t = \\frac{s - b}{k}$$\n\n**Muunnokset:** Ei tarvita. Matkat ovat kilometreinä ja ajat tunteina.\n\n**Sijoitus:** $k = \\dfrac{19{,}0\\,\\text{km} - 7{,}0\\,\\text{km}}{5{,}0\\,\\text{h} - 1{,}0\\,\\text{h}} = 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$, $b = 7{,}0\\,\\text{km} - 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1{,}0\\,\\text{h} = 4{,}0\\,\\text{km}$ ja $t = \\dfrac{25\\,\\text{km} - 4{,}0\\,\\text{km}}{3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}} = 7{,}0\\,\\text{h}$\n\n**Vastaus:** $7{,}0\\,\\text{h}$, kaksi merkitsevää numeroa kuten kulmakertoimessa $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$.\n\n**Järkevyys:** Tarkistus: $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 7{,}0\\,\\text{h} + 4{,}0\\,\\text{km} = 25\\,\\text{km}$. Vauhti $3{,}0\\,\\text{km/h}$ on kävelyn luokkaa. Aika on lyhyempi kuin $25\\,\\text{km} : 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\approx 8{,}3\\,\\text{h}$. Syy on se, että lähtömatka $4{,}0\\,\\text{km}$ on jo kuljettu. Aika $7{,}0\\,\\text{h}$ on mittausten ulkopuolella. Siksi tulos pätee vain, jos vauhti todella pysyy samana."
++      "solution": "**Annettu:** suoran pisteet $(t_1;\\ s_1) = (1{,}0\\,\\text{h};\\ 7{,}0\\,\\text{km})$ ja $(t_2;\\ s_2) = (5{,}0\\,\\text{h};\\ 19{,}0\\,\\text{km})$; matka $s = 22\\,\\text{km}$\n\n**Kysytty:** aika $t$, jolla $s = 22\\,\\text{km}$\n\n**Periaate:** Matka kasvaa tasaisesti. Siksi matka noudattaa suoraa $s = kt + b$. Kulmakerroin lasketaan suoran kahdesta pisteestä ja vakiotermi yhdestä pisteestä. Aika ratkaistaan suoran yhtälöstä.\n\n**Kaava:** $k = \\dfrac{s_2 - s_1}{t_2 - t_1}$, $b = s_1 - kt_1$ ja $s = kt + b$, josta\n\n$$t = \\frac{s - b}{k}$$\n\n**Muunnokset:** Ei tarvita. Matkat ovat kilometreinä ja ajat tunteina.\n\n**Sijoitus:** $k = \\dfrac{19{,}0\\,\\text{km} - 7{,}0\\,\\text{km}}{5{,}0\\,\\text{h} - 1{,}0\\,\\text{h}} = 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$, $b = 7{,}0\\,\\text{km} - 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1{,}0\\,\\text{h} = 4{,}0\\,\\text{km}$ ja $t = \\dfrac{22\\,\\text{km} - 4{,}0\\,\\text{km}}{3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}} = 6{,}0\\,\\text{h}$\n\n**Vastaus:** $6{,}0\\,\\text{h}$, kaksi merkitsevää numeroa kuten kulmakertoimessa $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}}$.\n\n**Järkevyys:** Tarkistus: $3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 6{,}0\\,\\text{h} + 4{,}0\\,\\text{km} = 22\\,\\text{km}$. Vauhti $3{,}0\\,\\text{km/h}$ on kävelyn luokkaa. Aika on lyhyempi kuin $22\\,\\text{km} : 3{,}0\\,\\tfrac{\\text{km}}{\\text{h}} \\approx 7{,}3\\,\\text{h}$. Syy on se, että lähtömatka $4{,}0\\,\\text{km}$ on jo kuljettu. Aika $6{,}0\\,\\text{h}$ on mittausten ulkopuolella. Siksi tulos pätee vain, jos vauhti todella pysyy samana."
+     },
+     {
+       "id": "tarkistus-3",
+--- a/fysiikkalabra/lessons/FY1/fy1-3/lesson-answers.py
++++ b/fysiikkalabra/lessons/FY1/fy1-3/lesson-answers.py
+@@ -23,12 +23,12 @@
+ a["inq-exp2-vir"] = m - T                                          # experiment 2, n = 40: mean − T = 2,6995 s − 2,40 s = 0,2995 s (about 0,30 s)
+ a["inq-exp3-suhde"] = half(sim(40, 0.30, 0.0)[0]) / half(sim(40, 0.05, 0.0)[0])    # half-range at δ_sat 0,30 s over that at 0,05 s: 0,525 / 0,085 = 6,2
+ coins = [27.9, 28.1, 28.0, 27.8, 28.2]
+-a["inq-siirto"] = (mean(coins) - 0.8) / 5                          # one coin: (28,0 g − 0,8 g) / 5 = 5,44 g
++a["inq-siirto"] = (mean(coins) - 1.8) / 5                          # one coin: (28,0 g − 1,8 g) / 5 = 5,24 g
+ a["inq-siirto-ilman-korjausta"] = mean(coins) / 5                  # mistake: zero error forgotten = 5,6 g
+-a["inq-siirto-ei-jakoa"] = mean(coins) - 0.8                       # mistake: five coins, not one = 27,2 g
+-a["inq-siirto-korjaus-per-kolikko"] = mean(coins) / 5 - 0.8        # mistake: zero error subtracted from one coin = 4,8 g
+-t5 = [2.36, 2.41, 2.38, 2.46, 2.39]
+-a["inq-check2"] = half(t5) / mean(t5) * 100                        # relative error = 0,05 s / 2,40 s = 2,08 % (key: the exact value; shown answer 2 %)
++a["inq-siirto-ei-jakoa"] = mean(coins) - 1.8                       # mistake: five coins, not one = 26,2 g
++a["inq-siirto-korjaus-per-kolikko"] = mean(coins) / 5 - 1.8        # mistake: zero error subtracted from one coin = 3,8 g
++t5 = [4.72, 4.82, 4.76, 4.92, 4.78]
++a["inq-check2"] = half(t5) / mean(t5) * 100                        # relative error = 0,10 s / 4,80 s = 2,08 % (key: the exact value; shown answer 2,1 %)
+ ex = [3.12, 3.25, 3.07, 3.31, 3.19, 3.15]
+ a["inq-example-mean"] = mean(ex)                                   # worked example: mean = 19,09 s / 6 = 3,18 s
+ a["inq-example-half"] = half(ex)                                   # half-range = (3,31 s − 3,07 s) / 2 = 0,12 s
+--- a/fysiikkalabra/lessons/FY1/fy1-4/answers.py
++++ b/fysiikkalabra/lessons/FY1/fy1-4/answers.py
+@@ -46,7 +46,7 @@
+ a["fy1-4-L3-04"] = round(fit(sx[:5])[0], 3)               # linear part 100…500 g: 0,0802 mm/g (the points at 600 and 700 g lie 3,5 and 12,6 mm above the line)
+ k_hi, k_lo = (3.45 - 0.55) / (6.0 - 1.0), (3.05 - 0.95) / (6.0 - 1.0)   # L3-05: lines through the band, not through measurement points: steepest 0,58 m/s, shallowest 0,42 m/s
+ a["fy1-4-L3-05"] = ((k_hi - k_lo) / 2) / ((k_hi + k_lo) / 2) * 100   # k = 0,50 m/s, dk = 0,080 m/s -> 16 %; the reasonableness check cites the least-squares slope of the six points, 0,51 m/s (inside 0,42…0,58)
+-# Inquiry tasks (not in exercises.json): graph reading k = (50 − 20) km / (3,0 − 1,0) h = 15 km/h; walk tarkistus-2 k = 3,0 km/h, b = 4,0 km, t = 7,0 h (swapped k and b: (25 − 3,0)/4,0 = 5,5 h); kettle example k = (60,0 − 20,0)/5,0 = 8,0 °C/min, t(40 °C) = (40 − 20)/8,0 = 2,5 min
++# Inquiry tasks (not in exercises.json): graph reading k = (50 − 20) km / (3,0 − 1,0) h = 15 km/h; walk tarkistus-2 k = 3,0 km/h, b = 4,0 km, t(22 km) = 6,0 h (swapped k and b: (22 − 3,0)/4,0 = 4,75 h); kettle example k = (60,0 − 20,0)/5,0 = 8,0 °C/min, t(40 °C) = (40 − 20)/8,0 = 2,5 min
+ a["fy1-4-L1-09"] = 2.70 * 45                            # MAFY table (Tiheyksiä): aluminium 2,70·10³ kg/m³ = 2,70 g/cm³; m = kV = 2,70 g/cm³ · 45 cm³ = 121,5 g
+ # FY1-A2 (work queue 19): invented example table, 6 h 7,2 °C and 12 h 16,3 °C
+ k9, b9 = fit([(6, 7.2), (8, 10.4), (10, 13.5), (12, 16.3)])   # line fitted to the 6–12 h section: T = 1,52 t − 1,83
