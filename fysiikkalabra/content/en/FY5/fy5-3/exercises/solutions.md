@@ -133,7 +133,7 @@ When the tyre does not slip, the point of the tyre touching the ground is moment
 The body goes round the path, so the direction of the tangent keeps turning, and the velocity changes even though the speed stays the same.
 **Model answer:** The velocity is along the tangent of the path, because the body moves in the direction of the path at every moment. The velocity does not point towards the centre: the body stays at the same distance from the centre, so it does not move towards it.
 
-Nor does it point away from the centre, because no force pushes the body outwards; when the string breaks, the body continues along the tangent. The direction of the velocity does not stay fixed but turns through a whole revolution during one revolution, even though the speed is constant.
+Nor does it point away from the centre, because the distance of the body from the centre does not grow; when the string breaks, the body continues along the tangent. The direction of the velocity does not stay fixed but turns through a whole revolution during one revolution, even though the speed is constant.
 
 ## fy5-3-L1-07
 **Given:** rotation frequency $f = 3000\,\tfrac{1}{\text{min}}$
@@ -210,7 +210,7 @@ v_{\text{low}} &= \frac{2\pi \cdot 6.92 \cdot 10^{6}\,\text{m}}{5730\,\text{s}} 
 v_{\text{nav}} &= \frac{2\pi \cdot 26.56 \cdot 10^{6}\,\text{m}}{43\,074\,\text{s}} \\
 &= 3874\,\text{m/s} \\
 v_{\text{geo}} &= \frac{2\pi \cdot 42.16 \cdot 10^{6}\,\text{m}}{86\,160\,\text{s}} \\
-&= 3075\,\text{m/s}
+&= 3074.5\,\text{m/s}
 \end{aligned}
 ```
 **Answer:** a) The speeds are $7.59\,\text{km/s}$, $3.87\,\text{km/s}$ and, for the geostationary satellite, $3.07\,\text{km/s}$, three significant figures like the values in the table. b) The satellite farther away is slower: the radius of the orbit grows from top to bottom in the table, but the speed decreases. The answer box gets $3.07\,\text{km/s}$.

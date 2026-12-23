@@ -34,7 +34,7 @@
 **Principle:** The siren acts as a point source: when the sound is neither reflected nor absorbed, the whole power passes through a spherical surface of radius $25\,\text{m}$ around the siren and is spread evenly over it.
 **Formula:** $$\begin{aligned} I &= \dfrac{P}{A} \\ A &= 4\pi r^2 \\ I &= \dfrac{P}{4\pi r^2} \end{aligned}$$
 **Conversions:** Not needed: the power is in watts and the distance in metres.
-**Substitution:** $I = \dfrac{2.0\,\text{W}}{4\pi \cdot (25\,\text{m})^2} = \dfrac{2.0\,\text{W}}{7854\,\text{m}^2} = 2.55 \cdot 10^{-4}\,\text{W/m}^2 = 0.000255\,\text{W/m}^2$
+**Substitution:** $I = \dfrac{2.0\,\text{W}}{4\pi \cdot (25\,\text{m})^2} = \dfrac{2.0\,\text{W}}{7854\,\text{m}^2} = 2.546 \cdot 10^{-4}\,\text{W/m}^2 = 0.0002546\,\text{W/m}^2$
 **Answer:** $0.00025\,\text{W/m}^2$, two significant figures like the power $2.0\,\text{W}$ and the distance $25\,\text{m}$.
 **Reasonableness:** The area of the sphere is about $8000\,\text{m}^2$, and $$\begin{aligned} &2\,\text{W} : 8000\,\text{m}^2 \\ &= 0.00025\,\text{W/m}^2 \end{aligned}$$. As a level this is about $84\,\text{dB}$, which is believable for a siren at $25\,\text{m}$.
 

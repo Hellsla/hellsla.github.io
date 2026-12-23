@@ -76,7 +76,7 @@
 **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= 2d \\ t &= \dfrac{s}{v} = \dfrac{2d}{v} \\ n &= \dfrac{1}{t} = \dfrac{v}{2d} \end{aligned}$$
 **Muunnokset:** $d = 20\,\text{cm} = 0{,}20\,\text{m}$; lopuksi $1\,\text{kHz} = 1000\,\text{s}^{-1}$.
 **Sijoitus:** $t = \dfrac{2 \cdot 0{,}20\,\text{m}}{1540\,\text{m/s}} = 2{,}597 \cdot 10^{-4}\,\text{s}$ ja $n = \dfrac{1}{2{,}597 \cdot 10^{-4}\,\text{s}} = 3850\,\text{s}^{-1} = 3{,}85\,\text{kHz}$
-**Vastaus:** $3{,}9\,\text{kHz}$ eli noin $3900$ pulssia sekunnissa, kaksi merkitsevää numeroa kuten syvyydessä $20\,\text{cm}$.
+**Vastaus:** $3{,}8\,\text{kHz}$ eli noin $3800$ pulssia sekunnissa, pyöristetty alaspäin, koska kyseessä on yläraja (tarkempi arvo $3{,}85\,\text{kHz}$).
 **Järkevyys:** Pulssi kulkee $40\,\text{cm}$:n edestakaisen matkan noin neljänneksessä millisekuntia. Sekuntiin mahtuu siis muutama tuhat pulssia. Jos kuvattaisiin vain $5\,\text{cm}$:n syvyyteen, pulsseja mahtuisi nelinkertainen määrä.
 
 ## fy5-17-L2-04

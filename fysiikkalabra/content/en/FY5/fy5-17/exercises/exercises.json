@@ -168,7 +168,7 @@
       "id": "fy5-17-L2-03",
       "level": 2,
       "text": "An ultrasound machine sends a new pulse only when the echo of the previous pulse from the deepest point being imaged has returned. The abdomen is imaged to a depth of $20\\,\\text{cm}$, and sound travels in tissue at a speed of $1540\\,\\text{m/s}$. What is the highest rate at which pulses are sent? Give the answer in kilohertz.",
-      "answer": 3.9,
+      "answer": 3.85,
       "unit": "kHz",
       "tolerance": 0.02
     },
@@ -421,7 +421,7 @@
         "model",
         "reasoning"
       ],
-      "text": "An earthquake on the seabed produces a tsunami that travels straight to the coast over three sections. The table gives the lengths of the sections and the depths of the water (example data). Assume that the depth is constant in each section, that the wavelength is about $200\\,\\text{km}$ in the ocean in all sections and more than $10\\,\\text{km}$ at the coast too, and that the speed of the wave follows the formula $v = \\sqrt{g h}$.\n\na) Calculate the travel time of the tsunami in each section and over the whole distance.\n\nb) Compare the travel times of sections 1 and 3 and explain why the shortest section nevertheless takes more than half of the time of section 1. Also justify why the formula is applicable in the last section.\n\nThe answer box takes the travel time over the whole distance in part a), in minutes.",
+      "text": "An earthquake on the seabed produces a tsunami that travels straight to the coast over three sections. The table gives the lengths of the sections and the depths of the water (example data). Assume that the depth is constant in each section, that the wavelength is about $200\\,\\text{km}$ in the ocean and more than $10\\,\\text{km}$ even at the coast, so in every section it is much larger than the depth of the water, and that the speed of the wave follows the formula $v = \\sqrt{g h}$.\n\na) Calculate the travel time of the tsunami in each section and over the whole distance.\n\nb) Compare the travel times of sections 1 and 3 and explain why the shortest section nevertheless takes more than half of the time of section 1. Also justify why the formula is applicable in the last section.\n\nThe answer box takes the travel time over the whole distance in part a), in minutes.",
       "answer": 57,
       "unit": "min",
       "tolerance": 0.03,

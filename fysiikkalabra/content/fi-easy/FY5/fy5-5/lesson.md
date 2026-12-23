@@ -136,7 +136,7 @@ Tässä $M$ on kentän synnyttävän kappaleen massa (kg). Etäisyys $r$ on etä
 </svg>
 
 ### Kenttä eri taivaankappaleilla
-Taulukon kentän voimakkuudet on laskettu kaavasta $g = \gamma \tfrac{M}{R^2}$. Massat ja päiväntasaajan säteet ovat NASAn planeettataulukosta (Planetary Fact Sheet). Maan arvo $9{,}80\,\text{m/s}^2$ on laskettu ilman Maan pyörimisen vaikutusta. Mitattu arvo on hieman erilainen. Tämän kirjan tehtävissä käytetään arvoa $9{,}81\,\text{m/s}^2$. Kappaleen massa on sama kaikkialla, mutta sen paino riippuu siitä, minkä taivaankappaleen kentässä se on.
+Taulukon kentän voimakkuudet on laskettu kaavasta $g = \gamma \tfrac{M}{R^2}$. Massat ja päiväntasaajan säteet ovat NASAn planeettataulukosta (Planetary Fact Sheet). Laskussa on käytetty tarkempia massoja kuin taulukossa. Siksi viimeinen numero voi poiketa omasta laskustasi. Maan arvo $9{,}80\,\text{m/s}^2$ on laskettu ilman Maan pyörimisen vaikutusta. Mitattu arvo on hieman erilainen. Tämän kirjan tehtävissä käytetään arvoa $9{,}81\,\text{m/s}^2$. Kappaleen massa on sama kaikkialla, mutta sen paino riippuu siitä, minkä taivaankappaleen kentässä se on.
 
 | Kappale | massa $M$ (kg) | säde $R$ (km) | $g$ ($\text{m/s}^2$) |
 |---|---|---|---|

@@ -78,7 +78,7 @@ The wavelength shortens as the frequency grows, so the lowest acceptable frequen
 **Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= 2d \\ t &= \dfrac{s}{v} = \dfrac{2d}{v} \\ n &= \dfrac{1}{t} = \dfrac{v}{2d} \end{aligned}$$
 **Conversions:** $d = 20\,\text{cm} = 0.20\,\text{m}$; finally $1\,\text{kHz} = 1000\,\text{s}^{-1}$.
 **Substitution:** $t = \dfrac{2 \cdot 0.20\,\text{m}}{1540\,\text{m/s}} = 2.597 \cdot 10^{-4}\,\text{s}$ and $n = \dfrac{1}{2.597 \cdot 10^{-4}\,\text{s}} = 3850\,\text{s}^{-1} = 3.85\,\text{kHz}$
-**Answer:** $3.9\,\text{kHz}$, that is, about $3900$ pulses per second, two significant figures like the depth $20\,\text{cm}$.
+**Answer:** $3.8\,\text{kHz}$, that is, about $3800$ pulses per second, rounded down because this is an upper limit (more precisely $3.85\,\text{kHz}$).
 **Reasonableness:** The echo covers the round trip of $40\,\text{cm}$ in about a quarter of a millisecond, so a few thousand pulses fit in a second. If only a depth of $5\,\text{cm}$ were imaged, four times as many pulses would fit.
 
 ## fy5-17-L2-04

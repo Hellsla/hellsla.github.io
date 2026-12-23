@@ -168,7 +168,7 @@
       "id": "fy5-17-L2-03",
       "level": 2,
       "text": "Ultraäänilaite lähettää uuden pulssin vasta, kun edellisen pulssin kaiku syvimmästä kuvattavasta kohdasta on palannut. Vatsaa kuvataan $20\\,\\text{cm}$:n syvyyteen asti, ja ääni etenee kudoksessa nopeudella $1540\\,\\text{m/s}$. Kuinka monta pulssia sekunnissa laite voi enintään lähettää? Anna vastaus kilohertseinä (kilohertsi tarkoittaa tuhatta pulssia sekunnissa).",
-      "answer": 3.9,
+      "answer": 3.85,
       "unit": "kHz",
       "tolerance": 0.02
     },
@@ -421,7 +421,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Merenpohjan järistys synnyttää tsunamin. Tsunami etenee suoraan rannikolle kolmen osuuden kautta. Taulukossa on osuuksien pituudet ja veden syvyydet (esimerkkiaineisto). Oletetaan, että syvyys on jokaisella osuudella vakio. Oletetaan myös, että aallonpituus on kaikilla osuuksilla noin $200\\,\\text{km}$ valtamerellä ja yli $10\\,\\text{km}$ myös rannikolla. Aallon nopeus noudattaa kaavaa $v = \\sqrt{g h}$.\n\na) Laske tsunamin kulkuaika jokaisella osuudella ja koko matkalla.\n\nb) Vertaa osuuksien 1 ja 3 kulkuaikoja. Selitä, miksi lyhyin osuus vie kuitenkin yli puolet osuuden 1 ajasta. Perustele myös, miksi kaava on käypä viimeisellä osuudella.\n\nVastauslaatikkoon kirjoitetaan a-kohdan koko matkan kulkuaika minuutteina.",
+      "text": "Merenpohjan järistys synnyttää tsunamin. Tsunami etenee suoraan rannikolle kolmen osuuden kautta. Taulukossa on osuuksien pituudet ja veden syvyydet (esimerkkiaineisto). Oletetaan, että syvyys on jokaisella osuudella vakio. Oletetaan myös, että aallonpituus on valtamerellä noin $200\\,\\text{km}$ ja rannikollakin yli $10\\,\\text{km}$, eli se on kaikilla osuuksilla paljon suurempi kuin veden syvyys. Aallon nopeus noudattaa kaavaa $v = \\sqrt{g h}$.\n\na) Laske tsunamin kulkuaika jokaisella osuudella ja koko matkalla.\n\nb) Vertaa osuuksien 1 ja 3 kulkuaikoja. Selitä, miksi lyhyin osuus vie kuitenkin yli puolet osuuden 1 ajasta. Perustele myös, miksi kaava on käypä viimeisellä osuudella.\n\nVastauslaatikkoon kirjoitetaan a-kohdan koko matkan kulkuaika minuutteina.",
       "answer": 57,
       "unit": "min",
       "tolerance": 0.03,

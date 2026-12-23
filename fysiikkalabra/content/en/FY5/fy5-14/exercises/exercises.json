@@ -377,7 +377,7 @@
     {
       "id": "fy5-14-L3-02",
       "level": 3,
-      "text": "A guitarist plays the A string at the same time as a $440\\,\\text{Hz}$ reference note and hears a beat frequency of $4\\,\\text{Hz}$, that is, four loud moments every second. When she tightens the string slightly, the beat frequency grows to $6\\,\\text{Hz}$. What was the frequency of the string before tightening? Justify why the answer is unique.",
+      "text": "A violinist plays the A string at the same time as a $440\\,\\text{Hz}$ reference note and hears a beat frequency of $4\\,\\text{Hz}$, that is, four loud moments every second. When she tightens the string slightly, the beat frequency grows to $6\\,\\text{Hz}$. What was the frequency of the string before tightening? Justify why the answer is unique.",
       "answer": 444,
       "unit": "Hz",
       "tolerance": 0.002

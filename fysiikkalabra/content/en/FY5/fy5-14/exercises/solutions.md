@@ -167,7 +167,7 @@ As the distance decreases, only the loudness of the sound grows. At the moment o
 **Formula:** $$\begin{aligned} f_\text{mean} &= \dfrac{v}{\lambda} \\ \lambda &= (v - v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f_\text{mean} &= f_0 \cdot \dfrac{v}{v - v_\text{L}} \\ v - v_\text{L} &= \dfrac{f_0 v}{f_\text{mean}} \\ v_\text{L} &= v\left(1 - \dfrac{f_0}{f_\text{mean}}\right) \end{aligned}$$
 **Conversions:** None needed: the frequencies are in hertz, and the unit cancels in their ratio.
 **Substitution:** $v_\text{L} = 340\,\text{m/s} \cdot \left(1 - \dfrac{392\,\text{Hz}}{430.5\,\text{Hz}}\right) = 340\,\text{m/s} \cdot 0.08943 = 30.41\,\text{m/s}$
-**Answer:** $30.4\,\text{m/s}$, three significant figures like the frequencies.
+**Answer:** about $30\,\text{m/s}$, two significant figures because the difference between the frequencies is small.
 **Reasonableness:** $30.4\,\text{m/s}$ is about $109\,\text{km/h}$, which is roughly a highway speed. Calculating back: $\dfrac{392\,\text{Hz}}{1 - 30.41/340} = 430.5\,\text{Hz}$ is the measured mean. The individual measurements give speeds of $29.3$–$31.5\,\text{m/s}$, so the spread is about $1\,\text{m/s}$.
 
 ## fy5-14-L2-06

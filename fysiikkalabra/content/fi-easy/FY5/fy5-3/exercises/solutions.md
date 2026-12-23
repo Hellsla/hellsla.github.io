@@ -123,7 +123,7 @@
 **Periaate:** Nopeus osoittaa aina samaan suuntaan kuin kappale liikkuu. Ympyräradalla liikkeen suunta on joka hetki radan tangentin suunta. Se on kohtisuorassa sädettä vastaan. Kappale kiertää rataa, joten tangentin suunta kääntyy koko ajan. Siksi nopeus muuttuu, vaikka vauhti pysyy samana.
 **Mallivastaus:** Nopeus on radan tangentin suuntainen, koska kappale liikkuu joka hetki radan suuntaan. Nopeus ei osoita kohti keskipistettä. Kappale pysyy samalla etäisyydellä keskipisteestä, joten se ei liiku sitä kohti.
 
-Nopeus ei osoita myöskään poispäin keskipisteestä, koska mikään voima ei työnnä kappaletta ulospäin. Kun naru katkeaa, kappale jatkaa tangentin suuntaan. Nopeuden suunta ei pysy samana. Se kääntyy yhden kierroksen aikana kokonaisen kierroksen, vaikka vauhti on vakio.
+Nopeus ei osoita myöskään poispäin keskipisteestä, koska kappaleen etäisyys keskipisteestä ei kasva. Kun naru katkeaa, kappale jatkaa tangentin suuntaan. Nopeuden suunta ei pysy samana. Se kääntyy yhden kierroksen aikana kokonaisen kierroksen, vaikka vauhti on vakio.
 
 ## fy5-3-L1-07
 **Annettu:** pyörimistaajuus $f = 3000\,\tfrac{1}{\text{min}}$
@@ -196,7 +196,7 @@ v_{\text{matala}} &= \frac{2\pi \cdot 6{,}92 \cdot 10^{6}\,\text{m}}{5730\,\text
 v_{\text{paikannus}} &= \frac{2\pi \cdot 26{,}56 \cdot 10^{6}\,\text{m}}{43\,074\,\text{s}} \\
 &= 3874\,\text{m/s} \\
 v_{\text{geo}} &= \frac{2\pi \cdot 42{,}16 \cdot 10^{6}\,\text{m}}{86\,160\,\text{s}} \\
-&= 3075\,\text{m/s}
+&= 3074{,}5\,\text{m/s}
 \end{aligned}
 ```
 **Vastaus:** a) Ratanopeudet ovat $7{,}59\,\text{km/s}$, $3{,}87\,\text{km/s}$ ja geostationaariselle satelliitille $3{,}07\,\text{km/s}$. Vastauksissa on kolme merkitsevää numeroa, kuten taulukon arvoissa. b) Kauempana oleva satelliitti on hitaampi. Radan säde kasvaa taulukossa ylhäältä alas, mutta ratanopeus pienenee. Vastauslaatikkoon tulee $3{,}07\,\text{km/s}$.

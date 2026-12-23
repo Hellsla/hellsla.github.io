@@ -155,7 +155,7 @@ Vain parittomat monikerrat ovat toisesta päästä suljetun putken ominaistaajuu
 **Kaava:** $$\begin{aligned} f_\text{ka} &= \dfrac{v}{\lambda} \\ \lambda &= (v - v_\text{L})T_0 \\ T_0 &= \dfrac{1}{f_0} \\ f_\text{ka} &= f_0 \cdot \dfrac{v}{v - v_\text{L}} \\ v - v_\text{L} &= \dfrac{f_0 v}{f_\text{ka}} \\ v_\text{L} &= v\left(1 - \dfrac{f_0}{f_\text{ka}}\right) \end{aligned}$$
 **Muunnokset:** Ei tarvita: taajuudet ovat hertseinä, ja niiden suhteesta yksikkö supistuu.
 **Sijoitus:** $v_\text{L} = 340\,\text{m/s} \cdot \left(1 - \dfrac{392\,\text{Hz}}{430{,}5\,\text{Hz}}\right) = 340\,\text{m/s} \cdot 0{,}08943 = 30{,}41\,\text{m/s}$
-**Vastaus:** $30{,}4\,\text{m/s}$, kolme merkitsevää numeroa kuten taajuuksissa.
+**Vastaus:** noin $30\,\text{m/s}$, kaksi merkitsevää numeroa, koska taajuuksien erotus on pieni.
 **Järkevyys:** $30{,}4\,\text{m/s}$ on noin $109\,\text{km/h}$, mikä on suurin piirtein maantienopeus. Takaisinlaskenta: $\dfrac{392\,\text{Hz}}{1 - 30{,}41/340} = 430{,}5\,\text{Hz}$ on mitattu keskiarvo. Yksittäiset mittaukset antavat nopeuksiksi $29{,}3$–$31{,}5\,\text{m/s}$, joten hajonta on noin $1\,\text{m/s}$.
 
 ## fy5-14-L2-06

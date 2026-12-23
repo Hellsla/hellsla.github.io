@@ -76,7 +76,7 @@
     {
       "id": "fy5-1-L1-07",
       "level": 1,
-      "text": "A string pulls the handle of a door with a force of $30\\,\\text{N}$ so that the string runs in the plane of the door in the direction of the hinges, that is, it pulls the handle towards the hinges (the string is parallel to the edge of the door and fixed to the handle). The handle is $0.80\\,\\text{m}$ from the hinges. What is the moment of the string's force about the hinges?",
+      "text": "A string pulls the handle of a door with a force of $30\\,\\text{N}$ so that the string runs in the plane of the door in the direction of the hinges, that is, it pulls the handle towards the hinges (the string is horizontal and fixed to the handle). The handle is $0.80\\,\\text{m}$ from the hinges. What is the moment of the string's force about the hinges?",
       "kind": [
         "concept"
       ],

@@ -279,12 +279,12 @@
   {
    "id": "fy5-2-L3-04",
    "level": 3,
-   "text": "Tasa-aineiset tikkaat ($5{,}00\\,\\text{m}$, $12{,}0\\,\\text{kg}$) nojaavat yläpäästään sileää pystysuoraa seinää vasten ja alapäästään vaakasuoraa lattiaa vasten. Tikkaat muodostavat lattian kanssa kulman $65{,}0\\,{}^\\circ$. Seinä on sileä, joten seinän voima on vaakasuora. Lattian ja tikkaiden välinen lepokitkakerroin on $\\mu = 0{,}40$.\n\nTikkaita kiipeää $75{,}0\\,\\text{kg}$:n henkilö. Hänen painonsa vaikuttaa tikkaiden suoralla sillä kohdalla, jossa hän on.\n\na) Piirrä tikkaiden voimakuvio, kun henkilö on tikkaiden keskikohdalla. Nimeä voimat.\n\nb) Kuinka pitkän matkan $s$ alapäästä tikkaita pitkin henkilö voi kiivetä, ennen kuin tikkaat alkavat liukua?\n\nc) Perustele sanallisesti, miksi liukumisen vaara kasvaa henkilön noustessa ylemmäs.\n\nVastauslaatikkoon tulee b)-kohdan tulos.",
+   "text": "Tasa-aineiset tikkaat ($5{,}00\\,\\text{m}$, $12{,}0\\,\\text{kg}$) nojaavat yläpäästään sileää pystysuoraa seinää vasten ja alapäästään vaakasuoraa lattiaa vasten. Tikkaat muodostavat lattian kanssa kulman $65{,}0\\,{}^\\circ$. Seinä on sileä, joten seinän voima on vaakasuora. Lattian ja tikkaiden välinen lepokitkakerroin on $\\mu_0 = 0{,}40$.\n\nTikkaita kiipeää $75{,}0\\,\\text{kg}$:n henkilö. Hänen painonsa vaikuttaa tikkaiden suoralla sillä kohdalla, jossa hän on.\n\na) Piirrä tikkaiden voimakuvio, kun henkilö on tikkaiden keskikohdalla. Nimeä voimat.\n\nb) Kuinka pitkän matkan $s$ alapäästä tikkaita pitkin henkilö voi kiivetä, ennen kuin tikkaat alkavat liukua?\n\nc) Perustele sanallisesti, miksi liukumisen vaara kasvaa henkilön noustessa ylemmäs.\n\nVastauslaatikkoon tulee b)-kohdan tulos.",
    "kind": [
     "model",
     "reasoning"
    ],
-   "answer": 4.6,
+   "answer": 4.575,
    "unit": "m",
    "tolerance": 0.02
   },

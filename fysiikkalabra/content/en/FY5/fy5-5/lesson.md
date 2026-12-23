@@ -136,7 +136,7 @@ where $M$ is the mass of the body that creates the field (kg) and $r$ is the dis
 </svg>
 
 ### The field on different celestial bodies
-The field strengths in the table have been calculated from the formula $g = \gamma \tfrac{M}{R^2}$ using the masses and equatorial radii from NASA's Planetary Fact Sheet. The value $9.80\,\text{m/s}^2$ for the Earth is calculated without the effect of the Earth's rotation; the measured value is slightly different, and the tasks of this book use the value $9.81\,\text{m/s}^2$. The mass of a body is the same everywhere, but its weight depends on the field of which celestial body it is in.
+The field strengths in the table have been calculated from the formula $g = \gamma \tfrac{M}{R^2}$ using the masses and equatorial radii from NASA's Planetary Fact Sheet. The calculation uses more precise masses than the table, so the last digit may differ from your own calculation. The value $9.80\,\text{m/s}^2$ for the Earth is calculated without the effect of the Earth's rotation; the measured value is slightly different, and the tasks of this book use the value $9.81\,\text{m/s}^2$. The mass of a body is the same everywhere, but its weight depends on the field of which celestial body it is in.
 
 | Body | mass $M$ (kg) | radius $R$ (km) | $g$ ($\text{m/s}^2$) |
 |---|---|---|---|

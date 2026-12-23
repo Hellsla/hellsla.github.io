@@ -34,7 +34,7 @@
 **Periaate:** Sireeni toimii pistemäisenä lähteenä. Ääni ei heijastu eikä vaimene. Siksi koko teho kulkee sireeniä ympäröivän $25\,\text{m}$:n säteisen pallopinnan läpi ja jakautuu sille tasaisesti.
 **Kaava:** $$\begin{aligned} I &= \dfrac{P}{A} \\ A &= 4\pi r^2 \\ I &= \dfrac{P}{4\pi r^2} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita. Teho on watteina ja etäisyys metreinä.
-**Sijoitus:** $I = \dfrac{2{,}0\,\text{W}}{4\pi \cdot (25\,\text{m})^2} = \dfrac{2{,}0\,\text{W}}{7854\,\text{m}^2} = 2{,}55 \cdot 10^{-4}\,\text{W/m}^2 = 0{,}000255\,\text{W/m}^2$
+**Sijoitus:** $I = \dfrac{2{,}0\,\text{W}}{4\pi \cdot (25\,\text{m})^2} = \dfrac{2{,}0\,\text{W}}{7854\,\text{m}^2} = 2{,}546 \cdot 10^{-4}\,\text{W/m}^2 = 0{,}0002546\,\text{W/m}^2$
 **Vastaus:** $0{,}00025\,\text{W/m}^2$. Vastauksessa on kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{W}$ ja etäisyydessä $25\,\text{m}$.
 **Järkevyys:** Pallon pinta-ala on noin $8000\,\text{m}^2$, ja $$\begin{aligned} &2\,\text{W} : 8000\,\text{m}^2 \\ &= 0{,}00025\,\text{W/m}^2 \end{aligned}$$. Tasona tämä on noin $84\,\text{dB}$. Se on uskottava sireenille $25\,\text{m}$:n päässä.
 

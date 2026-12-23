@@ -90,7 +90,7 @@ Matkaeron suuruus ei yksin ratkaise: suurempi matkaero c) on vahvistava, vaikka 
 **Kysytty:** hiljaisten kohtien lukumäärä $N$ koko polulla
 **Periaate:** Hiljaista on heikentävässä interferenssissä, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$. Kolmion sivu on lyhyempi kuin kahden muun sivun summa, joten kuulijan ja kaiuttimien muodostamassa kolmiossa $s_1 < s_2 + d$ eli matkaero on aina pienempi kuin kaiuttimien väli $d$; se lähestyy arvoa $d$ vasta hyvin kaukana sivulla.
 
-Kun kuulija kävelee vasemmalta oikealle, matkaero kasvaa nollasta kohti arvoa $d$ kummallakin puolella keskinormaalia, joten jokainen heikentävä matkaero, joka on pienempi kuin $d$, esiintyy kerran kummallakin puolella.
+Kun kuulija etääntyy keskinormaalilta kummalle puolelle tahansa, matkaero kasvaa nollasta kohti arvoa $d$, joten jokainen heikentävä matkaero, joka on pienempi kuin $d$, esiintyy kerran kummallakin puolella.
 **Kaava:** $\lambda = \dfrac{v}{f}$ ja ehto $\left(n + \tfrac{1}{2}\right)\lambda < d$; kun ehdon täyttäviä lukuja $n$ on $k$ kappaletta, $N = 2k$
 **Muunnokset:** Ei tarvita: nopeus on yksikössä $\text{m/s}$ ja taajuus hertseinä, joten aallonpituus saadaan metreinä kuten $d$.
 **Sijoitus:** $\lambda = \dfrac{340\,\text{m/s}}{340\,\text{Hz}} = 1{,}0\,\text{m}$; heikentävät matkaerot ovat $0{,}5\,\text{m}$, $1{,}5\,\text{m}$, $2{,}5\,\text{m}$, $3{,}5\,\text{m}$, …, joista ehdon $\Delta s < 3{,}0\,\text{m}$ täyttävät $n = 0, 1, 2$ eli $k = 3$; $N = 2 \cdot 3 = 6$
