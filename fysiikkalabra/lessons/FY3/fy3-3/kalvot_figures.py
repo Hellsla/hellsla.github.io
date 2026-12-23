@@ -265,5 +265,5 @@ def _padded(draw, left, top, right, bottom):
     return wider
 
 
-for _name, _pad in (("system", (0, 0, 26, 0)),):
+for _name, _pad in (("system", (0, 0, 50, 0)),):
     FIGURES[_name] = _padded(FIGURES[_name], *_pad)
