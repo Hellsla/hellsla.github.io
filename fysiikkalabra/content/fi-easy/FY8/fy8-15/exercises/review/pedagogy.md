@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c72f01073d73c864
-SCOPE: delta wording from a2afeaaa3712cf73 base 29052af
+CONTENT-HASH: 819a520ea7e7c999
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: `"exact": true` added to answers that are whole counts (orders, dots, electrons, orbitals, levels, transitions); no text, number, unit, tolerance or solution changed.
-- Each flagged answer is a count or an index that cannot sensibly be rounded, so the exact check fits the task and does not make it harder to read.
-- No effect on the learning path, levels, figures, Finnish wording or phone layout; the earlier PASS stands.
-- Language checked: fi-easy. Hash c72f01073d73c864 at start and end.
+- Delta: "exact": true on whole-number answers, new short mistake messages, and two language fixes ("Loppu", "hadroneja").
+- Mistake messages in plain Finnish ask a question that points to the error without giving the answer.
+- The language fixes are correct.

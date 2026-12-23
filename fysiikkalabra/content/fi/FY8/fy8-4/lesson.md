@@ -2,7 +2,7 @@
 
 > **Miksi** hyvin heikko valo tai elektronisuihku piirtää varjostimelle ensin satunnaisia yksittäisiä pisteitä, joista vasta tuhansien osumien jälkeen syntyy raitakuvio?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: hämärä laboratorio. Pöydällä on laser, jonka valoa himmennetään suodattimilla, kaksoisrakolevy ja varjostin. Valonsäde on niin heikko, että se on piirretty katkoviivana. Varjostimella on punaisia pisteitä, jotka tihentyvät pystysuoriksi raidoiksi. Pöydän vieressä ilmaisimen näytöllä näkyy laskuri." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: hämärä laboratorio. Pöydällä on laser, jonka valoa himmennetään suodattimilla, kaksoisrakolevy ja varjostin. Valonsäde on niin heikko, että se on piirretty katkoviivana. Varjostimella on punaisia pisteitä, jotka tihentyvät vaakasuoriksi raidoiksi. Pöydän vieressä ilmaisimen näytöllä näkyy laskuri." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-4-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

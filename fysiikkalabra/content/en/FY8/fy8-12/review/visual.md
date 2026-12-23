@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4aa251f2ad8813b5
+CONTENT-HASH: c829b8e1097e62a5
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] GM figure `aria-label` — the positive ion now labelled "ion" is not mentioned — add that the gas atom is left as a positive ion.
-- [Minor] GM figure, for science: the wire crosses the right metal end wall with no insulator drawn, so (+) wire and (−) wall appear to touch — consider a small insulating bushing at the next figure change.
+- [Minor] figure vuorovaikutukset and the interaction table — the electron-mass subscript is upright in the figure and italic in the table (m_e) — use the upright form in both.
+- [Minor] figure gm (carried; for science) — the wire crosses the right end wall with no insulator drawn.
 
 ## Checked
-- Delta only; packet captures were stale, so own captures from the built preview.
-- Opened: GM figure in context at 390 and 1280 px; $W$ paragraphs at 390 and 1280 px; aria-label text. The drawing is shared with the Finnish page, whose window crop was also enlarged.
-- Thin window distinct with β passing through it, "window", "ion", "avalanche" and "wire (+)" labels fit; all electrons blue.
-- "This $34\,\text{eV}$ is more than…" is unambiguous; paragraph break and formula layout fine. No KaTeX errors, no page overflow.
-- Not opened: contact sheets and other captures; `meta.json` prior texts not judged visually.
+- Delta: new hero, redrawn Geiger–Müller figure with moved labels, new three-interactions figure with its lead-in sentence, added figure translations.
+- Opened hero-1280, gm-1280, gm-360, vv-1280, vv-360 and ctx-360 (preview page).
+- Pictures match their descriptions; labels legible at 360 px with no overlaps; electron arrows blue, positron red; no KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

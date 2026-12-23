@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 0e040235cb7f4a29
+CONTENT-HASH: c829b8e1097e62a5
 
 ## Blocking
 
 ## Polish
-- exit-ticket.json:7 (not part of this diff): $5.5\,\text{mm}$ is the half-value thickness of lead for caesium-137 gamma ($662\,\text{keV}$) only. Suggested: "for the gamma radiation of caesium-137", as in the worked example.
+- exit-ticket.json:7 — 5.5 mm is the half-value thickness of lead for caesium-137 gamma radiation only — "for the gamma radiation of caesium-137".
 
 ## Checked
-- Delta review from 143cadd6421749c9; the rest of the lesson was not reviewed again and the earlier checks stand.
-- lesson.md:61–63: "This $34\,\text{eV}$ is more than…" now names the energy meant, which settles the earlier polish item. The rest of the split paragraph is word for word as before and says the same as the Finnish.
-- The comparison is right: $34\,\text{eV}$ is over twice the ionisation energies of nitrogen (about $15.6\,\text{eV}$) and oxygen (about $12.1\,\text{eV}$).
-- $n_\text{i} = E/W$ recomputed: $5.49\,\text{MeV}$ gives $1.61 \cdot 10^{5}$ and $4.0\,\text{MeV}$ gives $1.18 \cdot 10^{5}$ ion pairs, as in the text.
-- GM picture with the English labels (390 px capture): the long (positive) plate leads through the counter to "wire (+)", the short (negative) plate to "metal wall (−)". This agrees with the text and the aria-label, and the circuit is closed.
-- meta.json `prior`, all five lines: $E = hf = hc/\lambda$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$, alpha/beta particles or gamma photons, $N = N_0(1/2)^{t/T_{1/2}}$ and $\ln a^b = b \ln a$ are correct and match the Finnish rows.
-- The hash was the same at the start and before this report was written.
+- Full review: lesson, inquiry and exit ticket read. The simulation is unchanged since the last PASS and was not run; its reference values were computed with lesson-answers.py.
+- New subsection "Three interactions of a photon in matter": photoelectric effect, Compton scattering and pair production described rightly; threshold 2mₑc² = 1.022 MeV; the energy ranges for water (0.03–25 MeV) and lead (0.5–5 MeV) are right.
+- Its figure rendered: the scattered Compton photon has the longer wavelength, pair production happens near a nucleus; the lead sentence matches the figure.
+- Geiger tube figure: wire positive, wall negative, thin window, avalanche towards the wire: right.
+- Hero picture: the rays end at the first plate, so the prediction is not given away; the alt text agrees.
+- Recomputed: 4.7·10³, ion pairs 1.61·10⁵ and 1.18·10⁵, 23.77 mm, apron 5.57 %, mistakes 84.7, 94.4 and 12.0; aluminium 0.60 at 25 mm; concrete to lead 7.1.
+- Expected counts 5/550/577, 9/4/535 and 590/332/175/89/57 agree with the texts.
+- Choice tasks: one correct option each.

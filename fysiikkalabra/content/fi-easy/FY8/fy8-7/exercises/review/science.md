@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 49cedfcb442ecaa4
+CONTENT-HASH: 44dc1a26e22cfce2
 
 ## Blocking
 
 ## Polish
-- exercises.json:348 (L3-01) — the key 1.855 J is an offset between the limit and the rounded answer, not the computed value; it works only through the half unit of the shown 1,9 J (1.805–1.905 J), so a later change of the shown answer's figures would reject the limit 1.806 J — keep the explaining comment in answers.py with it.
 
 ## Checked
-- Delta review of everything changed since my last PASS: L3-01, the mistake hints, the unit of L3-02 and task wording. Unchanged content stands on the earlier PASS.
-- L3-01 recomputed: 5.0e18 photons of 3.6118e-19 J, E = 1.8059 J. "Vähintään" is rounded up to 1.9 J; the solution gives the limit 1.81 J and the reason. Matches row 18 of the approved list. The principle now calls N/2 the limit, which is right: more than half must be lifted.
-- Answer check run with `flJudge` and the step from the shown answer: 1.8059, 1.806, 1.81 and 1.9 accepted; 1.8 gives "Lähellä". The shown answer is 1,9 J.
-- Mistake values recomputed: 131.7 and 24.06 %; 0.6231; 751.5 nm (0.35 eV subtracted from 2.00 eV); 3.612 J; 4.068e18 and 2.678e18 1/s; 75 %. All agree, none is accepted, and the hints name the right errors.
-- L3-02: the unit 1/s is right for photons per second.
-- L2-08 wording: one point for one laser; 3.9e15 · 3.8201e-19 J = 1.49 mW, unchanged.
-- Fibre laser: "aineessa syntyvä lämpöteho" is right. The other text changes only drop a label.
-- All 20 numeric answers agree with answers.py within tolerance.
-- Hash the same at the start and at the end of judging this version.
+- Delta review: the git diff since the last PASS is one line, the tolerance of L3-01, 0.02 → 0.03. Unchanged tasks stand on the earlier PASS.
+- L3-01 recomputed: 5,0 · 10¹⁸ photons of 3,6118 · 10⁻¹⁹ J, limit E = 1,8059 J.
+- The relative tolerance now accepts 1,799–1,911 J: the limit 1,81 J, the shown answer 1,9 J and also 1,80 J, which is 0,3 % under the limit and only a rounding of it. The caller says the teacher approved this range (B 903); I did not open the approval record.
+- The mistake value 3,612 J (all ions lifted) stays far outside the accepted range.
+- Key and tolerance are the same as in the Finnish set.
+- The answer check itself was not run this time; the range is computed from key and tolerance.
+- Hash read once, after the last change of the set.

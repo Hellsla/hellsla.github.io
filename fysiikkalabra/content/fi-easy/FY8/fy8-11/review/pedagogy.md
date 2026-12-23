@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 80fa71e4ede2e8f0
+CONTENT-HASH: dd9e242859e4ae6b
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-narrow delta although the scope says full (teacher permits stale reviews as deltas): judged only the changed text (figure descriptions with decimal commas, a figure-word entry, the worked example's check). The new binding-energy check is staged, clearer than before, and gives 173 MeV as in fi.
+- The lesson text, inquiry and exit ticket of this version show no change since the base of the last figure review (git diff), so their text was not reread.
+- The changed pictures (reactor water arrows, fusion velocity symbols) are shared with the Finnish version and were viewed there at 390 px: clearer flow directions, symbols legible.
+- Nothing in the pictures gives away a prediction or check answer.

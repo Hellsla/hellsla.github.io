@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4d19980fecd26a5b
+CONTENT-HASH: 3f49a6b0bbd26c03
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: fy8-6-L2-07 tolerance 0.03 to 0.05 (relative); the model answer 0.06 eV (4 % from 0.0625) is now accepted.
-- Read the English L2-07 solution: stepwise from peak and half-maximum points to the rounded answer, with the reason for one figure and a reasonableness check.
+- Full exercise set read (exercises.json, solutions.md, levels 1–3).
+- Levels rise from one formula to reading data, comparing reading methods, uncertainty and calibration.
+- None repeats the worked example's numbers or data.
+- Choice feedback (L1-06, L2-08) names the specific error.
+- Solutions explain the principle and can be followed step by step, including the non-numeric parts.
+- Graph used by L2-09 and L2-10 captured at 390 px: axes and grid legible; the readings 5.8·10^14 Hz and 2.80 V are available and not printed in it.
+- Exit ticket tests threshold voltage and spectral width. Hash unchanged.

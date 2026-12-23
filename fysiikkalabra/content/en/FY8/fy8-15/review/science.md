@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6e1705ccdedb2a6b
+CONTENT-HASH: 9487978ec8867bb3
 
 ## Blocking
 
 ## Polish
-- Figure skaalat — a faint outline of the removed electron remains at the lower left of the atom (about 157, 453 of the picture); no wrong physics — clean the picture.
 
 ## Checked
-- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
-- New transfer task π⁻ → μ⁻ + antineutrino: Q = 139.570 − 105.658 = 33.912 MeV; mistakes 245.2 and 139.6 right with right feedback. Charge −1 = −1 + 0 and lepton number 0 = 1 − 1 hold and agree with the chapter's table.
-- Reasonableness: m_μ/m_π = 0.757, so about a quarter is released; 33.912 / 0.782 = 43, over forty: right. Three decimals follow from the masses. Pions do decay quickly high in the atmosphere.
-- Figure skaalat viewed: five electrons and five red protons, so the atom is now neutral; the description says five.
-- Changed items compared with the Finnish text mechanically: the same numbers in the changed tasks, hints, feedback and solutions.
+- Full review: lesson, inquiry and exit ticket read; the chapter has no simulation. The change since the last PASS is the person in the hero picture.
+- Hero picture: the person is about a ninth of the detector's height, so the detector is about 15 m high, right for a large detector; agrees with the alt text.
+- All seven figures rendered: particle table charges, uud and udd sums, annihilation, pair production near a nucleus, beta decay d → u + W⁻; right. The atom picture is clean, with five electrons and five protons.
+- Neutron decay: q, B and L conserved, Q = 939.565 − 938.272 − 0.511 = 0.782 MeV.
+- Transfer: 139.570 − 105.658 = 33.912 MeV; mistakes 245.2 and 139.6 right; charge and lepton number conserved.
+- Reaction tables: q, B and L summed for all seven reactions; exactly the three unobserved ones break a law, as the model answer says.
+- Quark charges: Δ⁺⁺ gives +2/3 e; D⁺ gives +1 e, mistake 0.333 right.
+- Choice tasks: one correct option each; electron capture needs a neutrino.
+- Conservation laws are called necessary, not sufficient, and proton decay "not observed", with the limit for one named decay.

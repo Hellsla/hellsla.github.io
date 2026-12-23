@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 78376b279ce3fdca
+CONTENT-HASH: 06d9580f40051a04
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim 1280 px (lab-1280-1) — "Nopeus" still sits alone at the right above a full-width "Metalli" select. Put the two side by side, as at 390 px.
+- [Minor] figure "pysaytys" — the label "sama −U_s" is spaced like a subtraction ("sama − U_s"), unlike the tick "−U_s" — typeset the minus as part of the symbol, e.g. $\text{sama}\ {-U_\text{s}}$.
 
 ## Checked
-- Delta: experiment titles in stage-tutki-390-1, -2, -3 and lab-1280-1: core "Koe 1", "Koe 2", then "Koe 3" under Lisää tutkittavaa; the numbering gap I reported is fixed, layout intact.
-- Also opened exp-koe-2-390-2, exp-koe-3-390-2, open-tarkista-1280-1, -2, -3.
-- The changed solution sentence ("kuten punaisen valon kokeessa nähdään") was not seen rendered: that solution stays locked until measurements and is in no opened capture. Judged from the diff (words only, natural Finnish, no stale experiment number) and its presence in preview/fy8-1.html; no "kokeessa N" reference remains in inquiry.json or lesson.md.
+- Delta: the new theory figure "pysaytys" with its lead sentence, own captures at 360 and 1280 px (c-0-360, c-0-1280).
+- Labels, polarity marks, both curves with a common cut-off and the alt text agree; no overlap, clipping or horizontal overflow.
+- The photograph caption area was captured (p-0-1280); the photograph itself did not paint in my capture and is unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d1e8a3d13dda2114
+CONTENT-HASH: d9f4d0c209240542
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- content/fi/FY8/fy8-7/inquiry.json (tarkistus-2) — the answer 532 nm is one of the wavelengths labelled in the theory figure rate-graph. — Change the level energies so the answer is not on that figure.
 
 ## Checked
-batch delta review: diff only (house permission for stale reviews as deltas); transfer task now asks the minimum heat power to cooling; prompt, hint, mistake feedback and solution agree (97 W) and the constant temperature is justified; wording fix in the other solution reads well.
+- Full packet read: hook, predictions, experiments, conclusion, data task, theory, example, checks and exit ticket follow one path on the slot's goals.
+- The pale model curve now ends at the highest pump power used, so the simulation no longer shows the threshold before the student has pumped.
+- Both predictions can be refuted by the model readings; four distinct option sketches, each with its own feedback.
+- Theory figures and the simulation at 390 px: labels, levels, readout and controls understandable.
+- Transfer task asks the minimum heat power to cooling; prompt, hints, mistake texts and solution agree (97 W).
+- Worked example staged. Exercises judged separately.

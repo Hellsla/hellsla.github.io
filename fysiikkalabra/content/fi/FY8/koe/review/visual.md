@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 45ccd157a56a805f
+CONTENT-HASH: 16f856358324453b
 
 ## Blocking
 (none)
 
 ## Polish
+- [Minor] figure "fy8-k2-lines" at 360 px — the two-panel graph is only about 240 px wide, so its labels are tiny — enlarge its text.
 - [Minor] solutions.md 1 b — "Kynnystaajuus $5{,}6 \cdot 10^{14}$" lacks the unit (older line) — add $\text{Hz}$.
 - [Minor] solutions.md 2 d — "leikkaa pystyakselin alapuolelta"; "Hyväksytään myös": "ääriviivat" — "leikkaa pystyakselin origon alapuolella"; "äärisuorat".
-- [Minor] fluorine task intro — "ja siitä kuljetetaan sairaalaan" is elliptic (older line) — "ja se kuljetetaan sieltä sairaalaan".
+- [Minor] fluorine task intro — "ja siitä kuljetetaan sairaalaan" — "ja se kuljetetaan sieltä sairaalaan".
+- [Minor] for science: solutions.md 5 a and 5 b use different ranges for visible light — use one.
 
 ## Checked
-- Delta: the fy8-k4 rubric row with the inequality, now two inline formulas, in preview/FY8-koe.html (`?ratkaisut=1`, details open); own captures at 360, 390 and 1280 px.
-- No overflow (formulas inside the row, page width equals viewport), no katex-error, no page errors. At 360/390 px the line breaks cleanly before ">"; at 1280 px it breaks before ">" as well, legibly.
-- Everything else is unchanged and rests on the previous full review and its deltas; earlier Polish items kept where still true.
+- Own captures of preview/FY8-koe.html with details open: whole page as a contact overview at 1280 px; read at full size the opening, question 1 b, the task 2 graphs and solution, the decay graph and the ln R graph.
+- All five graphs as element captures at 360 px (four opened): axes, units, ticks, error bars and extrapolation agree with the text.
+- tasks.json and solutions.md read in the packet. No page overflow at 360 px, no KaTeX errors.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

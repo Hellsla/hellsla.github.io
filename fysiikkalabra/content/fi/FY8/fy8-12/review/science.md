@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e5a6b948fbecacb2
+CONTENT-HASH: 22fe0a249b83aca9
 
 ## Blocking
+(none)
 
 ## Polish
-- exit-ticket.json:7 (earlier item, still open, not part of this diff): $5{,}5\,\text{mm}$ is the value for caesium-137 gamma ($662\,\text{keV}$) only. Suggested: "cesium-137:n gammasäteilylle".
+- exit-ticket.json:7 — the half-value thickness 5,5 mm of lead is given for "gammasäteily" in general; it holds for caesium-137 — "cesium-137:n gammasäteilylle".
 
 ## Checked
-- Delta review from 6c6067c2df151106; the rest of the lesson was not reviewed again and the earlier checks stand.
-- lesson.md:61–63: "Tämä $34\,\text{eV}$ on enemmän kuin…" now names the energy meant, which settles the earlier polish item. The rest of the split paragraph is word for word as before.
-- The comparison is right: $34\,\text{eV}$ is over twice the ionisation energies of nitrogen (about $15.6\,\text{eV}$) and oxygen (about $12.1\,\text{eV}$), and the reasons given (excitation, kinetic energy of the electrons) are the actual ones.
-- $n_\text{i} = E/W$ recomputed: $5.49\,\text{MeV}$ gives $1.61 \cdot 10^{5}$ and $4.0\,\text{MeV}$ gives $1.18 \cdot 10^{5}$ ion pairs, as in the text.
-- GM picture (fy8-12-gm.webp, and its 390 px capture): the long (positive) plate of the source leads through the counter to the wire, the short (negative) plate to the metal wall. This agrees with the labels, the text and the aria-label.
-- The circuit is closed, with the counter in series with the wire, so it can register the current pulse. figures.py `gm()` draws the same polarity and route.
-- The label "lanka (+)" only moved and lost its background; it still stands under the wire.
-- Prerequisite rows (the prior entry, read in the chapter's slot): photon energy, electronvolt, types of decay, half-life law and logarithm rule are correct.
-- The hash was the same at the start and before this report was written.
+- Diff since the last PASS: new hero (radiation drawn only up to the first plate, alt text agrees), new theory figure `vuorovaikutukset` with its lead sentence, new Geiger tube picture. No number in the text changed.
+- `vuorovaikutukset` viewed: photoelectric absorption (electron out, no photon), Compton scattering (longer wavelength, electron out), pair production near a nucleus with E ≥ 1,022 MeV: right.
+- Geiger tube viewed: wire to (+), wall to (−), ion towards the wall, electrons towards the wire: right.
+- Recomputed: 60 keV/12,6 eV = 4762; 5,49 MeV/34 eV = 1,61·10⁵; 4,0 MeV/34 eV = 1,18·10⁵; example 5,5·log₂20 = 23,8 mm; siirto 5,57 % and its mistakes 84,7 and 12,0; check 2 12 mm.
+- Choices: one right option each, feedback physics read.
+- Simulation run in the browser: 5 s counts through paper 5/550/577 and 5 mm aluminium 9/4/535 (alpha/beta/gamma), lead 0–20 mm 590/332/175/89/57; the same as the text's values, and they follow the halving law within counting scatter plus background.
+- Conditions stated: narrow beam, one photon energy, background subtracted.
+- Hash the same at the start and the end.
+- Not run: the lesson's own tests; attenuation data not looked up in the NIST tables.

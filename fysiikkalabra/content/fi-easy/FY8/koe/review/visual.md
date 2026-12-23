@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: f2ade5bd18ee1ceb
+CONTENT-HASH: f56bf6e35ec278fb
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md "Hyväksytään myös" and 2 d — "ääriviivat"; "leikkaa pystyakselin alapuolelta" — "äärisuorat"; "leikkaa pystyakselin origon alapuolella".
-- [Minor] solutions.md 1 b and 1 e — "5,6·10^14" lacks Hz; "suoraan käänteinen" — add $\text{Hz}$; "Jännite on kääntäen verrannollinen aallonpituuteen".
-- [Minor] solutions.md 7 e — "Injektioon tarvitaan $280\,\text{MBq}$ $4{,}5\,\text{h}$:n kuluttua" — "Injektiohetkellä, $4{,}5\,\text{h}$ valmistuksen jälkeen, aktiivisuuden pitää olla $280\,\text{MBq}$."
+- [Minor] figure "fy8-k2-lines" at 360 px — the two-panel graph is only about 240 px wide, so its labels are tiny — enlarge its text.
+- [Minor] solutions.md 1 b — "5,6·10^14 on taajuus" lacks Hz (older line) — add $\text{Hz}$.
+- [Minor] solutions.md "Hyväksytään myös" — "ääriviivat" — "äärisuorat".
+- [Minor] for science: solutions.md 5 a and 5 b use different ranges for visible light — use one.
 
 ## Checked
-- Delta: the fy8-k4 rubric row with the inequality, now two inline formulas, in preview/fi-easy/FY8-koe.html (`?ratkaisut=1`, details open); own captures at 360, 390 and 1280 px.
-- No overflow (formulas inside the row, page width equals viewport), no katex-error, no page errors. At 360/390 px the line breaks cleanly before ">"; at 1280 px it stays on one line.
-- Everything else is unchanged and rests on the previous full review and its deltas; earlier Polish items kept where still true.
+- Own captures of preview/fi-easy/FY8-koe.html with details open: whole page as a contact overview at 1280 px; question 1 b read at full size.
+- Graphs "fy8-k2-lines" and ln R as element captures at 360 px (same drawings as fi, where all were opened).
+- Simplified text of tasks.json and solutions.md read as source (formulas stripped): short, natural sentences. No KaTeX errors.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

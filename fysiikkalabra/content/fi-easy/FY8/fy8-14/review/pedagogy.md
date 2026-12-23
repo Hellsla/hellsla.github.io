@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 05ca4711edaed81c
+CONTENT-HASH: c9b8b613e21a624c
 
 ## Blocking
-None.
 
 ## Polish
-- lang/fi-easy.json lukemat_ei: 'Kasvainta ei ole. Siksi merkkiaine on jakautunut tasaisesti.' turns the evidence round; 'Merkkiaine on jakautunut tasaisesti: kasvainta ei ole.' follows what the student observes, as fi does.
+- lang/fi-easy.json:2749 — "Kasvainta ei ole. Siksi merkkiaine on jakautunut tasaisesti" turns the evidence round. — "Merkkiaine on jakautunut tasaisesti: kasvainta ei ole."
 
 ## Checked
-narrow delta although the scope says full (teacher permits stale reviews as deltas): judged only the changed text (one simulation readout string in lang/, counted as a simulation code change, and one pause-question answer). The answer now explains the factor 80 better.
+- Judged as the change since the last figure review (git diff): two lines in figures.py and five new prior-knowledge lines in meta.json; lesson.md, inquiry.json and exit ticket not in the diff.
+- The prior-knowledge lines are short, plain and relevant; they give no answer to a prediction.
+- The changed X-ray figure is shared with the Finnish version and was viewed there at 390 px.

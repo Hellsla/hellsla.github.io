@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 95b930d6b7c79f05
+CONTENT-HASH: e7d5ffebf033b223
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY8/koe/solutions.md:189 (fy8-k2 d) — the accepted remark names no error source, yet it earns the tick "I named a source of error ..." although the task asks to name one — say how the remark satisfies the tick, or also ask for a named source.
+- content/en/FY8/koe/solutions.md:171 (fy8-k2 c figure) — the figure follows the "Reasonableness" line with no sentence telling what its lower panel shows (intercepts $-0.32\,\text{V}$ and $+0.11\,\text{V}$), which only the accepted remark of d later uses in words — add one sentence before the figure.
+- content/en/FY8/koe/solutions.md:287 (fy8-k2 d) — the accepted remark names no error source, yet it earns the tick "I named a source of error ..." although the task asks to name one — say how the remark satisfies the tick, or also ask for a named source.
 
 ## Checked
-- Delta since commit c7c9d1e001 (tasks.json, solutions.md, figures.json); earlier findings on unchanged text stand.
-- k3 d now asks to compare the deviations with $\sqrt{N}$, which its tick already required; k4 d's tick accepts the binding-energy argument.
-- k7 a says which nuclei the fraction refers to; k3's measuring times match the table.
-- The intro tells the student to assess reasonableness in calculation tasks.
-- "Concave up" replaces "downward convex" in figure description, tick, model answer and accepted method; clearer for a student.
-- "Coal" for the heat of combustion and "using either ... units" in the k4 detail read correctly.
-- k2 c: accepted range and tolerance 0.33 now agree closely; k5 a shows $6.56 \cdot 10^{-7}\,\text{m}$.
+- Delta since the last pedagogy pass (commit 217cd7d84b): only the new figure fy8-k2-lines in solutions.md, its translations and its source in figures.py; tasks.json unchanged.
+- Figure captured at 390 and 1280 px: both panels legible, lines labelled "steepest" and "shallowest" (not colour alone), no overflow or page errors.
+- Both lines pass inside all five error bars and go through the points named in c.
+- The lower panel shows the two intercepts on opposite sides of the origin, supporting the accepted answer of d.
+- The figure sits in the solution, so it gives nothing away before the student answers; its description gives the same data.
+- Earlier findings on unchanged text stand. Hash unchanged.

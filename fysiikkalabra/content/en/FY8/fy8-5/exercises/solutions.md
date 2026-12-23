@@ -211,7 +211,7 @@ A spherical surface is not acceptable, because the measurement results scatter o
 **Principle:** According to the probability interpretation, the wave does not tell the position of a particle but how probably the particle is detected at each place. A single measurement gives one random result, and the distribution becomes visible only from many measurements.
 **Model answer:** The cloud describes the distribution of the measurement results: there are the most points where the electron is most probably detected, so the cloud is densest near the nucleus. Each point is a separate measurement result independent of the others, so the points are not the route of the electron.
 
-The blurring explanation is not acceptable, because each measurement finds the electron precisely at one place, and the cloud arises only as the results accumulate. The electron does not break into pieces either, but in each measurement a whole electron is detected.
+Noise in the measuring device is not an acceptable explanation, because every dot is an equally valid measurement result, and the cloud arises only as the results accumulate. The electron does not break into pieces either, but in each measurement a whole electron is detected.
 
 ## fy8-5-L1-08
 **Given:** subshell $4\text{f}$; the f subshell has seven orbitals; at most two electrons in an orbital

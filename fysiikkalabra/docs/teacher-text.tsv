@@ -2081,3 +2081,7 @@ date	lang	id	file	before	after	source
 2026-12-23	en	fy1-5	content/en/FY1/fy1-5/exercises/exercises.json	c738ff512ec4b6e2	443a6957f58ba9e5	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	en	fy1-5	content/en/FY1/fy1-5/figures.json	f3dfce953c5149fa	f5f9237c69760a60	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	en	fy1-6	content/en/FY1/fy1-6/exercises/exercises.json	a031bfebf31eaba5	39d8dab8b7cbaadb	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy8-6	content/fi-easy/FY8/fy8-6/exercises/exercises.json	ac02f4f38ef7c88c	58b8c67e310c2d38	Vakiohyväksyntä A1 (selkokielen palautteeseen puuttunut merkintä $, $; check_i18n), docs/hyvaksynnat.md
+2026-12-23	fi	fy8-12	content/fi/FY8/fy8-12/lesson.md	fe5f146a321015fb	5c3ca8c198128f09	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	en	fy8-12	content/en/FY8/fy8-12/lesson.md	fd3764aa95fedaeb	898fdc8693b0695b	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy8-12	content/fi-easy/FY8/fy8-12/lesson.md	c0c17e8762375f68	cefd84a8789f48dc	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md

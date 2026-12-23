@@ -1,13 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 7b46b51bc3b2f4cc
+CONTENT-HASH: 51d12e41de1df952
 
 ## Blocking
+(none)
 
 ## Polish
-- Figure skaalat — a faint outline of the removed electron remains at the lower left of the atom (about 157, 453 of the picture); no wrong physics — clean the picture.
+- Figure skaalat (assets/pics/fy8/fy8-15-skaalat.webp) — a faint outline of the removed sixth electron remains at the lower left of the atom; no wrong physics — clean the picture (carried).
 
 ## Checked
-- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
-- New transfer task π⁻ → μ⁻ + antineutrino: Q = 139.570 − 105.658 = 33.912 MeV; mistakes 245.2 and 139.6 right with right feedback. Charge −1 = −1 + 0 and lepton number 0 = 1 − 1 hold and agree with the chapter's table.
-- Reasonableness: m_μ/m_π = 0.757, so about a quarter is released; 33.912 / 0.782 = 43, over forty: right. Three decimals follow from the masses. Pions do decay quickly high in the atmosphere.
-- Figure skaalat viewed: five electrons and five red protons, so the atom is now neutral; the description says five.
+- Whole lesson read; the changes since the last PASS are the pictures of the hero and `skaalat`.
+- Hero viewed: detector end view with curved tracks from the collision point and a person for size; agrees with its alt text.
+- `skaalat` viewed: five electrons and five protons, so the atom is neutral; proton uud; sizes 10⁻¹⁰, 10⁻¹⁴ and 10⁻¹⁵ m right.
+- `taulukko`, `hadronit`, `annihilaatio`, `valittaja`, `beeta` viewed: charges, 511 keV, 1,022 MeV, nucleus in pair production, W⁻ carries the charge away: right.
+- Recomputed: neutron decay 0,782 MeV and 1,293 MeV; pion decay 33,912 MeV (mistakes 245,2 and 139,6), 43 times the neutron's; muon/electron 207; electric/gravitational force 1,2·10³⁶; quark masses 1 % of the proton's; 1,7·10³⁴ protons in 50 000 t of water; 878 s = 14,6 min.
+- q, B and L summed for every reaction of the table, the electron capture and the exit ticket: as stated.
+- u charge 0,667 e from Δ⁺⁺, D⁺ charge +1 e; the wrong models of ennuste 1 give the charges in the feedback.
+- Conditions stated: conservation laws necessary, not sufficient; B and L as a model; proton decay not observed, not impossible.
+- One right option in each choice.
+- Hash the same at the start and the end. Not checked from sources: PDG values, the proton lifetime limit.

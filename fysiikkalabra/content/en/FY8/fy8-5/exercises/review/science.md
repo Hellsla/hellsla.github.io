@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c4c75127f5a736bc
+CONTENT-HASH: 38345b0bf2e8caa2
 
 ## Blocking
 
 ## Polish
-- exercises.json:186 (L2-04) — the stored key 357.8 with ±2 % accepts 350.6 to 365.0 nm, so a value 4 % below the limit also passes — acceptable, since the key is placed so that 365 nm fails.
 
 ## Checked
-- The key of L2-04 changed from 364 to 357.8 during the review (commit 4cde7836f5); this report is for the later version.
-- L2-04 recomputed: hc/(3.40 eV) = 364.70 nm, rounded down to 364 nm because the question is a maximum. The check accepts 364 and 364.7 and does not accept 365. Text, solution and answers.py agree.
-- The 365 nm in another task's Reasonableness step is the series limit rounded normally, not an "at most" answer; no contradiction.
-- New `mistakes`: 91.18 nm is the ground-state limit, -2.72 eV is 13.6/5; each feedback fits its value.
-- Changed wording: "the first two classes cover the distances below 0.10 nm" and "there are 3 2p orbitals" are right.
+- Delta review: `exact` added to L2-08 and one sentence changed in the solution of L1-07; earlier checks stand.
+- L2-08: the subshells 1s, 2s and 2p hold 2 + 2 + 6 = 10 electrons. A count, so `exact` is right. The task states that there are three 2p orbitals and two electrons in each.
+- L1-07: the solution now rejects measurement noise, which is the wrong option the task really offers; the reason (every dot is an equally valid result) is right and agrees with that option's feedback. The old sentence answered an option that is not in the task.
+- The Finnish solution says the same.
+- Numbers, tolerances and `exact` marks of the whole set compared with the Finnish by script: the same; only the words for the counting units differ.

@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 3cde01c80ecbbeb4
+CONTENT-HASH: 16f856358324453b
 
 ## Blocking
+(none)
 
 ## Polish
-- k2 c, tasks.json:277 — the tolerance 0.33 means 0.40–0.80 (exactly 4.02–7.98 · 10⁻³⁵), while "Hyväksytään myös" accepts 0.5–0.8. The upper ends agree, the lower ones do not. The exam page has no answer field for this part, so no student answer is judged by it.
-- k3 d, solutions.md:302 — Kysytty does not mention the comparison with √N that the task now asks for; the answer step does make it.
+- k2 c, tasks.json — the tolerance 0.33 means 0,40–0,80 · 10⁻³⁴ J s, while "Hyväksytään myös" accepts 0,5–0,8; the lower ends differ (carried).
+- k3 d, solutions.md — Kysytty does not mention the comparison with √N that the task asks for; the answer makes it (carried).
 
 ## Checked
-- Delta review: judged only the changes since the version I passed: the intro sentence and k2 c, k3 text, k3 d, k4 d, k5 a and k7 a.
-- k2 c from the data points: the steepest line gives 7.37 and the shallowest 6.18 · 10⁻³⁴ J s, half the difference 0.597 · 10⁻³⁴. The model answer 0.6 lies well inside both intervals.
-- k3: "taulukon hetkistä alkaen" fits the table, which lacks the minutes 5, 7 and 9.
-- k3 d: with N₀ = 800 and T½ = 3.2 min the deviations are 3–16 pulses and √N is 9–28; only the 6 min point comes close (13 against 14). The solution's "enintään noin 10–20 pulssia" holds, and √803/803 = 3.5 %. The task now asks what tick 2 requires.
-- k4 d: from the masses 28.30, 2.22 and 8.48 MeV; 28.3 − 2.2 − 8.5 = 17.6 MeV, the same as the mass difference. Both explanations in the tick are right and equivalent.
-- k5 a: 1.986 · 10⁻²⁵ / 3.026 · 10⁻¹⁹ = 6.563 · 10⁻⁷ m, so 6.56 is right and agrees with 656 nm.
-- k7 a: 0.5^(180/109.8) = 0.321 of the nuclei at the start of the transport; the wording now excludes the other 1.5 h.
-- Intro: the reasonableness ticks of k3 c, k5 a and k7 b are now asked for.
-- practice.py check: OK, 120 points offered.
+- Whole exam read. The change since the last PASS is the figure `fy8-k2-lines` in the solution of k2 c.
+- `fy8-k2-lines`: own search of all lines inside the five error bars gives 7,37 and 6,18 · 10⁻³⁴ J s with intercepts −0,32 V and +0,11 V, as drawn; the origin lies between them, as the accepted answer in d says.
+- k1: 3,71·10⁻¹⁹ J; ratio 5,4; 2,74 V; 20 h; 5·10⁷; 20 and 1,0 mSv. One right option in each item, distractor explanations right.
+- k2: fitted h 6,81·10⁻³⁴, from the read points 6,76·10⁻³⁴, Δh 0,60·10⁻³⁴ J s; points 0,02–0,07 V below hf/e.
+- k3: T½ 3,18 min, λ 0,218 1/min, N(15 min) 30,5 (31 from rounded values, inside the tolerance); 3,5 %; deviations at most 16.
+- k4: 28,30 and 7,07 MeV; 17,59 MeV; 3,37·10¹⁴ J/kg; D 1,11 and T 2,83 MeV.
+- k5: 656,5 nm; 121,6 nm; 2,80 eV; limit 365 nm.
+- k6: μ 0,1137 1/mm; 6,10 mm; 31,4 mm, rounded up to 32 mm for safety; 3,9 % (3,4 and 3,7 % the simpler way). k7: 0,321; 1540 MBq; 511 keV; 2,43 pm; 5,32 mSv, 90 %; C-11 0,0022 and 2,7 TBq.
+- The criteria match tasks and solutions; points 20 + 4 · 15 + 2 · 20 = 120; practice.py check OK. No de Broglie or Schrödinger calculation; made-up data are said to be made up.
+- Graphs k1, k2, k3 and k6 viewed: points and read values right. Hash the same at the start and the end.

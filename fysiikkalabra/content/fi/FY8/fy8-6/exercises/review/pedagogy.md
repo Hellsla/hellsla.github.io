@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: dc18568ac6652a0b
+CONTENT-HASH: 5dfeae0cb974ad6b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: fy8-6-L2-07 tolerance 0.03 to 0.05 (relative). A student who rounds to the solution's 0,06 eV is 4 % from 0.0625 and is now accepted; before, the page rejected the model answer's own value.
-- The solution of L2-07 (Finnish) is stepwise: peak, half-maximum points, symbolic difference, substitution, rounding with its reason and a reasonableness check.
-- The wider tolerance still separates real errors such as a wrong wavelength pair.
+- Full set read with solutions: levels rise from single substitutions to line fitting, reading-method critique, uncertainty and a calibration line; none repeats the example.
+- Data and graph tasks ask the student to act on the data; the graph figure is needed and readable at 390 px.
+- Choice and common-mistake feedback names the error without giving the answer.
+- The new mistake text in L1-04 names $h$ and $c$ and points to the energy unit.
+- Solutions show principle, reading, conversions, substitution and a check.

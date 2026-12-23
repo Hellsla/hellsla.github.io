@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: df8b2499e9e6e04f
+CONTENT-HASH: 22fe0a249b83aca9
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] GM figure `aria-label` — the positive ion now labelled "ioni" is not mentioned — add that the gas atom is left as a positive ion.
-- [Minor] GM figure, for science: the wire crosses the right metal end wall with no insulator drawn, so (+) wire and (−) wall appear to touch — consider a small insulating bushing at the next figure change.
+- [Minor] figure "vuorovaikutukset" at 1280 px — the lead sentence "Kuvassa näkyy …" is followed by a wide empty gap before the next paragraph — check the side-column placement.
+- [Minor] "gm" drawing, for science: the wire still crosses the right metal wall without an insulator — add a bushing at the next figure change.
 
 ## Checked
-- Delta only; packet captures were stale, so own captures from the built preview.
-- Opened: GM figure alone at 390 and 1280 px, in context at 390 and 1280 px; $W$ paragraphs at 390 (two captures) and 1280 px; enlarged crop of the window from the webp; aria-label text.
-- Thin window now distinct, "ikkuna" beside it, β passes through it; "ioni" labelled; all electrons blue; polarity and labels fine.
-- "Tämä $34\,\text{eV}$ on enemmän kuin…" is unambiguous; paragraph break and formula layout fine. No KaTeX errors, no page overflow.
-- Not opened: contact sheets and other captures.
+- Delta: new figure "vuorovaikutukset" at 360 and 1280 px (v-0): three processes distinct, charges and arrows right, matches the alt text, nothing clipped.
+- Redrawn hero and GM pictures (webp files; "gm" in context at 1280 px): the hero alt no longer claims stopping, matches the picture; window, wire and battery polarity consistent.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

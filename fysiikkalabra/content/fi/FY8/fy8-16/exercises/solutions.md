@@ -411,7 +411,7 @@ Järkevyys: galaksin B viiva on siirtynyt noin $3\,\%$ ja galaksin A viiva noin 
 
 **Kysytty:** a) nopeuksien suhteelliset muutokset välillä $10$–$30\,\text{kpc}$; b) suhde $\tfrac{v_\text{hav}}{v_\text{näk}}$ etäisyydellä $30\,\text{kpc}$; c) tulkinta massasta ja pimeästä aineesta
 
-**Periaate:** Jos kaikki galaksin aine näkyisi tähtinä, kaasuna ja pölynä, ratanopeuden pitäisi laskea reunoille mentäessä, koska ulommas tuleva massa ei enää kasva mutta etäisyys kasvaa. Tämä on sarake $v_\text{näk}$. Jos havaittu nopeus pysyy suurena, galaksissa on näkyvän aineen lisäksi muuta ainetta, joka vaikuttaa tähtiin painovoimallaan.
+**Periaate:** Jos kaikki galaksin aine näkyisi tähtinä, kaasuna ja pölynä, ratanopeuden pitäisi laskea reunoille mentäessä, koska ulompana radan sisään jäävä massa ei enää kasva mutta etäisyys kasvaa. Tämä on sarake $v_\text{näk}$. Jos havaittu nopeus pysyy suurena, galaksissa on näkyvän aineen lisäksi muuta ainetta, joka vaikuttaa tähtiin painovoimallaan.
 
 **Kaava:** Suhteellinen muutos on $\dfrac{v_{30} - v_{10}}{v_{10}} \cdot 100\,\%$, ja nopeuksien suhde on $q = \dfrac{v_\text{hav}}{v_\text{näk}}$
 

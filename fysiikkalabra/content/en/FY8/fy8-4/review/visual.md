@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fa9e216518d149dc
+CONTENT-HASH: 191c649afe36d780
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md "Light pushes on a surface", last sentence — the inline fraction 1.0 W over 2.998 · 10^8 m/s is set very small, the exponent hard to read at 360 px — put it on its own display line or write the division with a colon.
+- [Minor] figures.json, hero description — "Next to the table, a counter shows on the screen of a detector": the counter is drawn above the table, and the sentence is awkward — "Above the table, a detector's display shows a count."
 
 ## Checked
-- Delta, at 360 and 1280 px: new theory subsection "Light pushes on a surface" (heading, F = P/c display, symbol list; no clipping, reads fluently).
-- Reworded Compton option (ennusta/tarkista card, 360 and 1280) and the opened "Assumptions of the model" box (360); "How the calculation works" seen at 1280.
-- Prior knowledge box, three cards with formulas (360 and 1280): aligned, links readable, no overflow (scrollWidth equals viewport).
-- Figures and simulation canvas unchanged by the diff; not reopened.
+- Delta: corrected hero picture (slits, filters, laser, screen, counter) and its new description, simulation after the sim.js change.
+- Opened hero-1280 and sim-360 (preview page, idle state).
+- Slits lie one above the other and the fringes on the screen are horizontal, matching the description; no overlaps or clipping; no KaTeX errors or horizontal overflow at 360 and 1280 px.
+- The sim.js change only marks pending values; the visible simulation is unchanged.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 5 · accessibility 4
