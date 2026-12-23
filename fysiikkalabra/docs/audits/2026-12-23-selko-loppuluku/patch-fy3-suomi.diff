@@ -1,0 +1,302 @@
+diff --git a/fysiikkalabra/content/en/FY3/fy3-12/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-12/exercises/solutions.md
+index c24b05ea..55c47b3d 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-12/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-12/exercises/solutions.md
+@@ -220,7 +220,7 @@ Otherwise the panel would store or release energy, and the measured power would
+ **Conversions:** The area is converted to square metres: $1\,\text{km}^2 = 10^{6}\,\text{m}^2$, so $\Delta A = 3.6 \cdot 10^{6}\,\text{km}^2 = 3.6 \cdot 10^{6} \cdot 10^{6}\,\text{m}^2 = 3.6 \cdot 10^{12}\,\text{m}^2$.
+ **Substitution:** $\Delta A = 7.5 \cdot 10^{6}\,\text{km}^2 - 3.9 \cdot 10^{6}\,\text{km}^2 = 3.6 \cdot 10^{6}\,\text{km}^2$. $$\begin{aligned} \Delta P &= 90\,\tfrac{\text{W}}{\text{m}^2} \cdot 3.6 \cdot 10^{12}\,\text{m}^2 \\ &\cdot (0.60 - 0.06) \\ &= 1.7496 \cdot 10^{14}\,\text{W} \end{aligned}$$. $\Delta P_\text{Earth} = \dfrac{1.7496 \cdot 10^{14}\,\text{W}}{5.1 \cdot 10^{14}\,\text{m}^2} = 0.343\,\tfrac{\text{W}}{\text{m}^2}$
+ **Answer:** $0.34\,\tfrac{\text{W}}{\text{m}^2}$, two significant figures, because the radiation power $90\,\tfrac{\text{W}}{\text{m}^2}$ and the difference of the albedos $0.54$ are two-figure values. It is about a third of the energy imbalance $1.0\,\tfrac{\text{W}}{\text{m}^2}$, because $0.34 / 1.0 \approx 0.3$.
+-**Reasonableness:** The change in the area of ice is $$\begin{aligned} &3.6 \cdot 10^{12} / 5.1 \cdot 10^{14} \\ &\approx 0.7\,\% \end{aligned}$$ of the area of the Earth. Over it the absorbed power increases by the factor $0.54$ relative to $90\,\tfrac{\text{W}}{\text{m}^2}$, that is, $0.007 \cdot 90 \cdot 0.54 \approx 0.34\,\tfrac{\text{W}}{\text{m}^2}$, as calculated. If the albedos were the same, the increase would be zero, as it should be. The result is positive, because open sea absorbs more.
++**Reasonableness:** The change in the area of ice is $$\begin{aligned} &3.6 \cdot 10^{12} / 5.1 \cdot 10^{14} \\ &\approx 0.7\,\% \end{aligned}$$ of the area of the Earth. Over it the absorbed power increases by $0.54 \cdot 90\,\tfrac{\text{W}}{\text{m}^2}$, so per unit of the whole surface area of the Earth the increase is $0.007 \cdot 90 \cdot 0.54 \approx 0.34\,\tfrac{\text{W}}{\text{m}^2}$, as calculated. If the albedos were the same, the increase would be zero, as it should be. The result is positive, because open sea absorbs more.
+ **Model answer c):** The feedback is positive because it strengthens the original change: warming melts ice, so reflection decreases and the absorbed power increases, which warms things even more.
+ 
+ The model is rough because it uses all the time the same radiation power $90\,\tfrac{\text{W}}{\text{m}^2}$ and fixed albedos.
+diff --git a/fysiikkalabra/content/en/FY3/fy3-13/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-13/exercises/solutions.md
+index 41007723..df0b23ed 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-13/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-13/exercises/solutions.md
+@@ -93,7 +93,7 @@ Limiting case: the proportion would be $100\,\%$ if the temperature error were $
+ ## fy3-13-L3-01
+ **Given:** the end points $106.0 \pm 1.0\,\text{kPa}$ at the temperature $20.0\,{}^\circ\text{C}$ and $137.0 \pm 1.0\,\text{kPa}$ at the temperature $100.0\,{}^\circ\text{C}$. The steepest limit line passes through the points $(20.0\,{}^\circ\text{C};\ 105.0\,\text{kPa})$ and $(100.0\,{}^\circ\text{C};\ 138.0\,\text{kPa})$, the shallowest through the points $(20.0\,{}^\circ\text{C};\ 107.0\,\text{kPa})$ and $(100.0\,{}^\circ\text{C};\ 136.0\,\text{kPa})$
+ **Find:** the uncertainty $\Delta\theta_0$ in degrees Celsius and the reason why the result is larger than with the seven-point data
+-**Principle:** The steeper or shallower a line you allow, the wider the interval of zero points. The zero-pressure point of each limit line is calculated from two points of the line, and the uncertainty is half of the interval between these two values.
++**Principle:** The steeper or shallower a line you allow, the wider the interval of zero points. The temperature of the zero-pressure point of each limit line is calculated from two points of the line, and the uncertainty is half of the interval between these two values.
+ **Formula:** $$\begin{aligned} k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ 0 &= p_1 + k(\theta_0 - \theta_1) \\ k(\theta_0 - \theta_1) &= -p_1 \\ \theta_0 &= \theta_1 - \dfrac{p_1}{k} \\ \Delta\theta_0 &= \dfrac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2} \end{aligned}$$
+ **Conversions:** No conversions are needed: the pressures are in kilopascals and the temperatures in degrees Celsius, and the temperature difference $100.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 80.0\,{}^\circ\text{C}$ is the same in kelvins.
+ **Substitution:** Steepest: $k = \dfrac{(138.0 - 105.0)\,\text{kPa}}{80.0\,{}^\circ\text{C}} = 0.4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ and $\theta_0 = 20.0\,{}^\circ\text{C} - \dfrac{105.0\,\text{kPa}}{0.4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -234.55\,{}^\circ\text{C}$. Shallowest: $k = \dfrac{(136.0 - 107.0)\,\text{kPa}}{80.0\,{}^\circ\text{C}} = 0.3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ and $\theta_0 = 20.0\,{}^\circ\text{C} - \dfrac{107.0\,\text{kPa}}{0.3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -275.17\,{}^\circ\text{C}$. So $\Delta\theta_0 = \dfrac{-234.55 - (-275.17)}{2}\,{}^\circ\text{C} = 20.31\,{}^\circ\text{C}$
+@@ -207,7 +207,7 @@ $$\begin{aligned} k &= \dfrac{(120.0 - 104.0)\,\text{kPa}}{(80 - 20)\,{}^\circ\t
+ **Answer:** $-370\,{}^\circ\text{C}$, three significant figures, like the pressures; the result is clearly below $-273.15\,{}^\circ\text{C}$.
+ **Model answer (b):** The table supports the suspicion. The pressure rises less over each $20\,{}^\circ\text{C}$ interval: $6.6\,\text{kPa}$, $5.4\,\text{kPa}$ and $4.0\,\text{kPa}$, so the slope decreases from $0.33$ and $0.27$ to $0.20\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
+ 
+-The increase becomes smaller by $2.6\,\text{kPa}$ in total. The uncertainty of the difference of two pressures is at most $1.0\,\text{kPa}$, so the first and last increases differ by more than the uncertainty: this is not scatter but a breakdown of the model: the points do not lie on a line.
++The increase becomes smaller by $2.6\,\text{kPa}$ in total. The uncertainty of the difference of two pressures is at most $1.0\,\text{kPa}$, so the uncertainty of the difference of two increases is at most $2.0\,\text{kPa}$. The first and last increases differ by even more than this: this is not scatter but a breakdown of the model: the points do not lie on a line.
+ 
+ In a leak, gas escapes from the hot flask, so the amount of substance decreases and the pressure rises less than in a flask with no leak. The slope $0.267\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ of the end-point line is too small, and a small slope takes the zero-pressure point too far away, to $-370\,{}^\circ\text{C}$.
+ **Reasonableness:** The slope $0.33\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ of the first two points would give $20\,{}^\circ\text{C} - 104.0\,\text{kPa} : 0.33\,\tfrac{\text{kPa}}{{}^\circ\text{C}} = -295\,{}^\circ\text{C}$, which is closer to the correct value, because less of a leak has had time to occur. The result $-370\,{}^\circ\text{C}$ differs from the accepted value $-273.15\,{}^\circ\text{C}$ by almost a hundred degrees, which is too much to be mere measurement uncertainty.
+diff --git a/fysiikkalabra/content/en/FY3/fy3-3/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-3/exercises/solutions.md
+index 2c24fe0a..f5c55d2e 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-3/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-3/exercises/solutions.md
+@@ -151,7 +151,7 @@ $$\begin{aligned}
+ 
+ When the temperature difference to the room gets smaller, the drop slows down: in the first hour the drop is $10.1 : 60.0 \approx 0.17$ and in the last hour $5.8 : 34.4 \approx 0.17$ of the temperature difference at the start of the hour.
+ 
+-The water tends towards room temperature but does not go past it.
++The water tends towards room temperature but does not cool below it.
+ **Reasonableness:** The drop of cooling water slows down, so the ratio must be above $1$, and $1.7 > 1$. Check: the hourly drops are $10.1$, $8.6$, $6.9$ and $5.8\,\text{K}$, a decreasing sequence. The temperature of the water, $48.6\,{}^\circ\text{C}$, is still above the room temperature $20.0\,{}^\circ\text{C}$.
+ 
+ ## fy3-3-L2-07
+@@ -239,7 +239,7 @@ s_\text{ear} &= (37.2 - 36.8) : 2 = 0.2\,\text{K} \\
+ s_\text{forehead} &= (36.7 - 36.0) : 2 = 0.35\,\text{K} \\
+ s_\text{mouth} &= (37.1 - 36.9) : 2 = 0.1\,\text{K} 
+ \end{aligned}$$
+-$$\theta_\text{forehead,corr} = 37.6 - 0.6 = 37.0\,{}^\circ\text{C}$$
++$$\theta_\text{forehead} = 37.6 - 0.6 = 37.0\,{}^\circ\text{C}$$
+ **Answer:** $0.6\,\text{K}$, one significant figure, because the readings are given to the accuracy of $0.1\,\text{K}$. The difference is systematic, because every forehead reading ($36.0\ldots 36.7\,{}^\circ\text{C}$) is lower than every mouth reading ($36.9\ldots 37.1\,{}^\circ\text{C}$), and the difference $0.6\,\text{K}$ is larger than the spread of the forehead thermometer, $0.35\,\text{K}$.
+ 
+ When the mouth shows $37.6\,{}^\circ\text{C}$, the forehead thermometer would show $37.0\,{}^\circ\text{C}$ on average, which is below the fever limit, so the fever would go undetected although the person has a fever.
+@@ -313,7 +313,7 @@ Check: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, so $c\,T$ is
+ **Given:** points read from the graph: the first point $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ is at a grid crossing, and the last point, at $100\,{}^\circ\text{C}$, is a little above the grid line $100\,\text{kPa}$, about $102.5\,\text{kPa}$. The pressure is $p = 100\,\text{kPa}$.
+ **Find:** the temperature $\theta$ in degrees Celsius when the pressure is $100\,\text{kPa}$
+ **Principle:** When the volume and the amount of the gas stay the same, the pressure depends linearly on the temperature: $p = p_0 + k\theta$. The slope comes from two points far apart, and the temperature at which the pressure is $100\,\text{kPa}$ is solved from it.
+-**Reading the graph:** The points lie nearly on one line. The intercept $p_0 = 75\,\text{kPa}$ is read from a grid line. The pressure of the last point is read just above the $100\,\text{kPa}$ line: about $102.5\,\text{kPa}$. The slope is $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
++**Reading the graph:** The points lie nearly on one line. The pressure $p_0 = 75\,\text{kPa}$ at the temperature $0\,{}^\circ\text{C}$ is read from a grid line. The pressure of the last point is read just above the $100\,\text{kPa}$ line: about $102.5\,\text{kPa}$. The slope is $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
+ **Formula:** $$\begin{aligned} p &= p_0 + k\theta \\
+ \theta &= \dfrac{p - p_0}{k}
+ \end{aligned}$$
+diff --git a/fysiikkalabra/content/en/FY3/fy3-4/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-4/exercises/exercises.json
+index fe3f684c..0cbc9100 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-4/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-4/exercises/exercises.json
+@@ -343,7 +343,7 @@
+         },
+         {
+           "text": "$10^{5}\\,\\text{N}$",
+-          "feedback": "Error: the area was taken as $1\\,\\text{m}^2$, but $100\\,\\text{cm}^2 = 0.01\\,\\text{m}^2$. Then $F = 1.01\\cdot10^{5}\\,\\text{N}$, a hundred times too much."
++          "feedback": "Error: the area was taken as $1\\,\\text{m}^2$, although $100\\,\\text{cm}^2 = 0.01\\,\\text{m}^2$. The wrong area gives $F = 1.01\\cdot10^{5}\\,\\text{N}$, a hundred times too much."
+         },
+         {
+           "text": "$10^{7}\\,\\text{N}$",
+diff --git a/fysiikkalabra/content/en/FY3/fy3-5/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-5/exercises/exercises.json
+index c3162db1..91970dc3 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-5/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-5/exercises/exercises.json
+@@ -330,7 +330,7 @@
+     {
+       "id": "fy3-5-L3-04",
+       "level": 3,
+-      "text": "The piston in the cylinder of a bicycle pump is pushed quickly a distance of $0.20\\,\\text{m}$, and the air in the pump is compressed. The table gives, as sample data, the force $F$ of the piston on the air as a function of the distance $s$ moved by the piston; the force grows because the compressed air resists more and more. In a quick compression there is no time for heat to be transferred to the surroundings, so $Q = 0$.\n\na) Calculate the work $W$ done by the piston on the air with the trapezoid rule: the intervals are of equal length, and the work is the area under the graph of force against distance.\n\nb) By how much does the internal energy of the air increase in the quick compression?\n\nc) The same piston is now compressed slowly to the same final position so that the temperature of the air stays at room temperature; the air can be treated as an ideal gas. In the slow compression the piston does $14.0\\,\\text{J}$ of work on the air. How large a quantity of heat $Q$ is transferred to the air, and why does the temperature of the air rise only in the quick compression?\n\nThe answer box takes the result of part b).",
++      "text": "The piston in the cylinder of a bicycle pump is pushed quickly a distance of $0.20\\,\\text{m}$, and the air in the pump is compressed. The table gives, as sample data, the force $F$ of the piston on the air as a function of the distance $s$ moved by the piston; the force grows because the compressed air resists more and more. In a quick compression there is no time for heat to be transferred to the surroundings, so $Q = 0$.\n\na) Calculate the work $W$ done by the piston on the air with the trapezoid rule: the intervals are of equal length, and the work is the area under the graph of force against distance.\n\nb) By how much does the internal energy of the air increase in the quick compression?\n\nc) The same piston is now pushed slowly to the same final position so that the temperature of the air stays at room temperature; the air can be treated as an ideal gas. In the slow compression the piston does $14.0\\,\\text{J}$ of work on the air. How large a quantity of heat $Q$ is transferred to the air, and why does the temperature of the air rise only in the quick compression?\n\nThe answer box takes the result of part b).",
+       "kind": [
+         "data",
+         "model",
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/solutions.md
+index 079b582b..2ac98f81 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/solutions.md
+@@ -184,7 +184,7 @@ Lämpöä johtuu kupin seinän ja kannen läpi ympäröivään ilmaan, ja kuppi
+ **Muunnokset:** Ala muutetaan neliömetreiksi: $1\,\text{km}^2 = 10^{6}\,\text{m}^2$, joten $\Delta A = 3{,}6 \cdot 10^{6}\,\text{km}^2 = 3{,}6 \cdot 10^{6} \cdot 10^{6}\,\text{m}^2 = 3{,}6 \cdot 10^{12}\,\text{m}^2$.
+ **Sijoitus:** $\Delta A = 7{,}5 \cdot 10^{6}\,\text{km}^2 - 3{,}9 \cdot 10^{6}\,\text{km}^2 = 3{,}6 \cdot 10^{6}\,\text{km}^2$. $$\begin{aligned} \Delta P &= 90\,\tfrac{\text{W}}{\text{m}^2} \cdot 3{,}6 \cdot 10^{12}\,\text{m}^2 \\ &\cdot (0{,}60 - 0{,}06) \\ &= 1{,}7496 \cdot 10^{14}\,\text{W} \end{aligned}$$. $\Delta P_\text{maa} = \dfrac{1{,}7496 \cdot 10^{14}\,\text{W}}{5{,}1 \cdot 10^{14}\,\text{m}^2} = 0{,}343\,\tfrac{\text{W}}{\text{m}^2}$
+ **Vastaus:** $0{,}34\,\tfrac{\text{W}}{\text{m}^2}$, kaksi merkitsevää numeroa, koska säteilyteho $90\,\tfrac{\text{W}}{\text{m}^2}$ ja albedojen erotus $0{,}54$ ovat kahden numeron arvoja. Tulos on noin kolmannes energiaepätasapainosta $1{,}0\,\tfrac{\text{W}}{\text{m}^2}$, koska $0{,}34 / 1{,}0 \approx 0{,}3$.
+-**Järkevyys:** Jään alan muutos on $$\begin{aligned} &3{,}6 \cdot 10^{12} / 5{,}1 \cdot 10^{14} \\ &\approx 0{,}7\,\% \end{aligned}$$ maapallon alasta. Tällä alueella imetty teho kasvaa $0{,}54$-kertaisesti verrattuna tehoon $90\,\tfrac{\text{W}}{\text{m}^2}$. Saadaan $0{,}007 \cdot 90 \cdot 0{,}54 \approx 0{,}34\,\tfrac{\text{W}}{\text{m}^2}$, kuten laskettu. Jos albedot olisivat samat, lisäys olisi nolla, kuten pitääkin. Tulos on positiivinen, koska avoin meri imee enemmän.
++**Järkevyys:** Jään alan muutos on $$\begin{aligned} &3{,}6 \cdot 10^{12} / 5{,}1 \cdot 10^{14} \\ &\approx 0{,}7\,\% \end{aligned}$$ maapallon alasta. Tällä alueella imetty teho kasvaa määrällä $0{,}54 \cdot 90\,\tfrac{\text{W}}{\text{m}^2}$. Maapallon koko pinta-alaa kohti lisäys on siis $0{,}007 \cdot 90 \cdot 0{,}54 \approx 0{,}34\,\tfrac{\text{W}}{\text{m}^2}$, kuten laskettu. Jos albedot olisivat samat, lisäys olisi nolla, kuten pitääkin. Tulos on positiivinen, koska avoin meri imee enemmän.
+ **Mallivastaus c):** Palautekytkentä on positiivinen, koska se vahvistaa alkuperäistä muutosta. Lämpeneminen sulattaa jäätä. Silloin heijastuminen pienenee ja imetty teho kasvaa. Se lämmittää vielä lisää. Malli on karkea, koska se käyttää koko ajan samaa säteilytehoa $90\,\tfrac{\text{W}}{\text{m}^2}$ ja kiinteitä albedoja.
+ 
+ Todellisuudessa Auringon säteily vaihtelee paljon vuodenajan mukaan. Jään albedo muuttuu sulamislammikoiden takia, ja pilvet muuttavat imeytyvää tehoa. Jään väheneminen ei myöskään voi jatkua loputtomiin, koska jäätä on vain rajallinen määrä.
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-13/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-13/exercises/solutions.md
+index 7d55333e..c7c4580a 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-13/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-13/exercises/solutions.md
+@@ -91,7 +91,7 @@
+ ## fy3-13-L3-01
+ **Annettu:** päätepisteet $106{,}0 \pm 1{,}0\,\text{kPa}$ lämpötilassa $20{,}0\,{}^\circ\text{C}$ ja $137{,}0 \pm 1{,}0\,\text{kPa}$ lämpötilassa $100{,}0\,{}^\circ\text{C}$. Jyrkin ääriviiva kulkee pisteiden $(20{,}0\,{}^\circ\text{C};\ 105{,}0\,\text{kPa})$ ja $(100{,}0\,{}^\circ\text{C};\ 138{,}0\,\text{kPa})$ kautta. Loivin kulkee pisteiden $(20{,}0\,{}^\circ\text{C};\ 107{,}0\,\text{kPa})$ ja $(100{,}0\,{}^\circ\text{C};\ 136{,}0\,\text{kPa})$ kautta.
+ **Kysytty:** epävarmuus $\Delta\theta_0$ celsiusasteina ja syy siihen, miksi tulos on suurempi kuin seitsemän pisteen aineistolla
+-**Periaate:** Mitä jyrkemmän tai loivemman suoran sallitaan, sitä laajempi on nollapisteiden väli. Laske kummankin ääriviivan nollapaine suoran kahdesta pisteestä. Epävarmuus on näiden kahden arvon välin puolikas.
++**Periaate:** Mitä jyrkempi tai loivempi suora sallitaan, sitä laajempi on nollapisteiden väli. Laske kummankin ääriviivan nollapisteen lämpötila suoran kahdesta pisteestä. Epävarmuus on näiden kahden arvon välin puolikas.
+ **Kaava:** $$\begin{aligned} k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ 0 &= p_1 + k(\theta_0 - \theta_1) \\ k(\theta_0 - \theta_1) &= -p_1 \\ \theta_0 &= \theta_1 - \dfrac{p_1}{k} \\ \Delta\theta_0 &= \dfrac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2} \end{aligned}$$
+ **Muunnokset:** Muunnoksia ei tarvita. Paineet ovat kilopascaleina ja lämpötilat celsiusasteina. Lämpötilaero $100{,}0\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 80{,}0\,{}^\circ\text{C}$ on sama kelvineinä.
+ **Sijoitus:** Jyrkin: $k = \dfrac{(138{,}0 - 105{,}0)\,\text{kPa}}{80{,}0\,{}^\circ\text{C}} = 0{,}4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $\theta_0 = 20{,}0\,{}^\circ\text{C} - \dfrac{105{,}0\,\text{kPa}}{0{,}4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -234{,}55\,{}^\circ\text{C}$. Loivin: $k = \dfrac{(136{,}0 - 107{,}0)\,\text{kPa}}{80{,}0\,{}^\circ\text{C}} = 0{,}3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $\theta_0 = 20{,}0\,{}^\circ\text{C} - \dfrac{107{,}0\,\text{kPa}}{0{,}3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -275{,}17\,{}^\circ\text{C}$. Siis $\Delta\theta_0 = \dfrac{-234{,}55 - (-275{,}17)}{2}\,{}^\circ\text{C} = 20{,}31\,{}^\circ\text{C}$
+@@ -186,7 +186,7 @@ $$\begin{aligned} k &= \dfrac{(120{,}0 - 104{,}0)\,\text{kPa}}{(80 - 20)\,{}^\ci
+ **Vastaus:** $-370\,{}^\circ\text{C}$. Vastauksessa on kolme merkitsevää numeroa, kuten paineissa. Tulos on selvästi alle $-273{,}15\,{}^\circ\text{C}$.
+ **Mallivastaus (b):** Taulukko tukee epäilyä. Paine kasvaa jokaisella $20\,{}^\circ\text{C}$:n välillä vähemmän: $6{,}6\,\text{kPa}$, $5{,}4\,\text{kPa}$ ja $4{,}0\,\text{kPa}$. Kulmakerroin pienenee siis arvoista $0{,}33$ ja $0{,}27$ arvoon $0{,}20\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
+ 
+-Kasvu pienenee yhteensä $2{,}6\,\text{kPa}$. Kahden paineen erotuksen epävarmuus on enintään $1{,}0\,\text{kPa}$. Ensimmäinen ja viimeinen kasvu eroavat siis epävarmuutta enemmän. Kyse ei ole hajonnasta vaan siitä, että malli ei päde: pisteet eivät ole suoralla.
++Kasvu pienenee yhteensä $2{,}6\,\text{kPa}$. Kahden paineen erotuksen epävarmuus on enintään $1{,}0\,\text{kPa}$. Kahden kasvun eron epävarmuus on siis enintään $2{,}0\,\text{kPa}$. Ensimmäinen ja viimeinen kasvu eroavat tätäkin enemmän. Kyse ei ole hajonnasta vaan siitä, että malli ei päde: pisteet eivät ole suoralla.
+ 
+ Vuodossa kuumasta pullosta pääsee pois kaasua. Ainemäärä pienenee, ja paine kasvaa vähemmän kuin pullossa, joka ei vuoda.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md
+index e40247b9..77c08ae0 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md
+@@ -221,7 +221,7 @@ Lähin vaihtoehto on $500\,\text{MW}$. Järkevyys: tulos on noin $42\,\%$ poltto
+ ## fy3-15-L3-01
+ **Annettu:** $P_\text{o} = 600\,\text{MW}$. Pelkkä sähkö: $P_\text{s,0} = 240\,\text{MW}$. Täysi yhteistuotanto: $P_\text{s,täysi} = 180\,\text{MW}$ ja $P_\text{k,täysi} = 348\,\text{MW}$. Nyt kaukolämpöteho on $P_\text{k} = 200\,\text{MW}$.
+ **Kysytty:** sähköteho $P_\text{s}$ megawatteina ja kokonaishyötysuhde $\eta_\text{kok}$
+-**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti, kun kaukolämpöteho kasvaa. Kaksi ääritilaa määrittävät siis suoran. Kaukolämpöä otetaan välitilassa, joten sähköteho saadaan siltä suoralta. Kokonaishyötysuhde on sähkön ja kaukolämmön yhteisteho jaettuna polttoainetehosta.
++**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti, kun kaukolämpöteho kasvaa. Kaksi ääritilaa määrittävät siis suoran. Kaukolämpöä otetaan välitilassa, joten sähköteho saadaan siltä suoralta. Kokonaishyötysuhde on sähkön ja kaukolämmön yhteisteho jaettuna polttoaineteholla.
+ **Kaava:** $$\begin{aligned} k &= \dfrac{P_\text{s,0} - P_\text{s,täysi}}{P_\text{k,täysi}} \\
+ P_\text{s} &= P_\text{s,0} - k P_\text{k} \\
+ \eta_\text{kok} &= \dfrac{P_\text{s} + P_\text{k}}{P_\text{o}}
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md
+index cbfb9247..c36c34a6 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md
+@@ -141,7 +141,7 @@ $$\begin{aligned}
+ \Delta\theta_4 &= 54{,}4 - 48{,}6 = 5{,}8\,\text{K} \\
+ \frac{\Delta\theta_1}{\Delta\theta_4} &= \frac{10{,}1\,\text{K}}{5{,}8\,\text{K}} = 1{,}741
+ \end{aligned}$$
+-**Vastaus:** $1{,}7$ kertaa. Vastauksessa on kaksi merkitsevää numeroa, kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: alussa vesi on huonetta $60{,}0\,\text{K}$ lämpimämpi. Lopussa se on vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu. Ensimmäisenä tuntina lasku jaettuna tunnin alun lämpötilaerolla on $10{,}1 : 60{,}0 \approx 0{,}17$. Viimeisenä tuntina se on $5{,}8 : 34{,}4 \approx 0{,}17$. Vesi lähestyy huoneen lämpötilaa, mutta ei ylitä sitä.
++**Vastaus:** $1{,}7$ kertaa. Vastauksessa on kaksi merkitsevää numeroa, kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: alussa vesi on huonetta $60{,}0\,\text{K}$ lämpimämpi. Lopussa se on vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu. Ensimmäisenä tuntina lasku jaettuna tunnin alun lämpötilaerolla on $10{,}1 : 60{,}0 \approx 0{,}17$. Viimeisenä tuntina se on $5{,}8 : 34{,}4 \approx 0{,}17$. Vesi lähestyy huoneen lämpötilaa, mutta ei jäähdy sitä kylmemmäksi.
+ **Järkevyys:** Jäähtyvän veden lasku hidastuu. Siksi suhteen on oltava yli $1$, ja $1{,}7 > 1$. Tarkistus: tuntilaskut ovat $10{,}1$, $8{,}6$, $6{,}9$ ja $5{,}8\,\text{K}$ eli pienenevä jono. Veden lämpötila $48{,}6\,{}^\circ\text{C}$ on yhä yli huoneen lämpötilan $20{,}0\,{}^\circ\text{C}$.
+ 
+ ## fy3-3-L2-07
+@@ -225,7 +225,7 @@ s_\text{korva} &= (37{,}2 - 36{,}8) : 2 = 0{,}2\,\text{K} \\
+ s_\text{otsa} &= (36{,}7 - 36{,}0) : 2 = 0{,}35\,\text{K} \\
+ s_\text{suu} &= (37{,}1 - 36{,}9) : 2 = 0{,}1\,\text{K} 
+ \end{aligned}$$
+-$$\theta_\text{otsa,korj} = 37{,}6 - 0{,}6 = 37{,}0\,{}^\circ\text{C}$$
++$$\theta_\text{otsa} = 37{,}6 - 0{,}6 = 37{,}0\,{}^\circ\text{C}$$
+ **Vastaus:** $0{,}6\,\text{K}$. Vastauksessa on yksi merkitsevä numero, koska lukemat on annettu $0{,}1\,\text{K}$:n tarkkuudella. Ero on systemaattinen. Jokainen otsalukema ($36{,}0\ldots 36{,}7\,{}^\circ\text{C}$) on pienempi kuin jokainen suulukema ($36{,}9\ldots 37{,}1\,{}^\circ\text{C}$).
+ 
+ Lisäksi ero $0{,}6\,\text{K}$ on suurempi kuin otsamittarin hajonta $0{,}35\,\text{K}$. Kun suu näyttää $37{,}6\,{}^\circ\text{C}$, otsamittari näyttäisi keskimäärin $37{,}0\,{}^\circ\text{C}$. Se on alle kuumerajan, joten kuume jäisi havaitsematta, vaikka henkilöllä on kuume.
+@@ -287,7 +287,7 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
+ **Annettu:** kuvaajasta luetut pisteet: ensimmäinen piste $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ on ruudukon ristikohdassa ja viimeinen piste on lämpötilassa $100\,{}^\circ\text{C}$ vähän ruudukon $100\,\text{kPa}$-viivan yläpuolella, noin $102{,}5\,\text{kPa}$. Paine on $p = 100\,\text{kPa}$.
+ **Kysytty:** lämpötila $\theta$ celsiusasteina, kun paine on $100\,\text{kPa}$
+ **Periaate:** Kaasun tilavuus ja ainemäärä pysyvät samoina. Silloin paine riippuu lämpötilasta lineaarisesti: $p = p_0 + k\theta$. Suoran kulmakerroin saadaan kahdesta kaukana toisistaan olevasta pisteestä. Sen avulla ratkaistaan lämpötila, jossa paine on $100\,\text{kPa}$.
+-**Kuvaajan lukeminen:** Pisteet ovat lähes samalla suoralla. Pystyakselin leikkauspiste $p_0 = 75\,\text{kPa}$ luetaan ruudukon viivalta. Viimeisen pisteen paine luetaan viivan $100\,\text{kPa}$ yläpuolelta: se on noin $102{,}5\,\text{kPa}$. Kulmakerroin on $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
++**Kuvaajan lukeminen:** Pisteet ovat lähes samalla suoralla. Paine $p_0 = 75\,\text{kPa}$ lämpötilassa $0\,{}^\circ\text{C}$ luetaan ruudukon viivalta. Viimeisen pisteen paine luetaan viivan $100\,\text{kPa}$ yläpuolelta: se on noin $102{,}5\,\text{kPa}$. Kulmakerroin on $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
+ **Kaava:** $$\begin{aligned} p &= p_0 + k\theta \\
+ \theta &= \dfrac{p - p_0}{k}
+ \end{aligned}$$
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-4/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-4/exercises/exercises.json
+index e53d7777..27cf9d52 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-4/exercises/exercises.json
+@@ -343,7 +343,7 @@
+         },
+         {
+           "text": "$10^{5}\\,\\text{N}$",
+-          "feedback": "Virhe: pinta-alaksi on otettu $1\\,\\text{m}^2$, kun $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$. Silloin $F = 1{,}01\\cdot10^{5}\\,\\text{N}$, sata kertaa liikaa."
++          "feedback": "Virhe: pinta-alaksi on otettu $1\\,\\text{m}^2$, vaikka $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$. Väärällä pinta-alalla saadaan $F = 1{,}01\\cdot10^{5}\\,\\text{N}$, sata kertaa liikaa."
+         },
+         {
+           "text": "$10^{7}\\,\\text{N}$",
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-5/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-5/exercises/exercises.json
+index 503a4911..5e226760 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-5/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-5/exercises/exercises.json
+@@ -330,7 +330,7 @@
+     {
+       "id": "fy3-5-L3-04",
+       "level": 3,
+-      "text": "Pyöräpumpun sylinterin mäntää työnnetään nopeasti $0{,}20\\,\\text{m}$:n matka, ja pumpun ilma puristuu. Taulukossa on esimerkkiaineistona männän ilmaan kohdistama voima $F$ männän kulkeman matkan $s$ funktiona. Voima kasvaa, koska puristuva ilma vastustaa yhä enemmän. Nopeassa puristuksessa lämpöä ei ehdi siirtyä ympäristöön, joten $Q = 0$.\n\na) Laske männän ilmaan tekemä työ $W$ puolisuunnikassäännöllä. Jakovälit ovat yhtä pitkät. Työ on voiman ja matkan kuvaajan alle jäävä pinta-ala.\n\nb) Kuinka paljon ilman sisäenergia kasvaa nopeassa puristuksessa?\n\nc) Sama mäntä puristetaan nyt hitaasti samaan loppuasentoon. Ilman lämpötila pysyy huoneen lämpötilassa. Ilmaa voi pitää ideaalikaasuna. Hitaassa puristuksessa mäntä tekee ilmaan työn $14{,}0\\,\\text{J}$. Kuinka suuri lämpömäärä $Q$ ilmaan siirtyy? Miksi ilman lämpötila nousee vain nopeassa puristuksessa?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
++      "text": "Pyöräpumpun sylinterin mäntää työnnetään nopeasti $0{,}20\\,\\text{m}$:n matka, ja pumpun ilma puristuu. Taulukossa on esimerkkiaineistona männän ilmaan kohdistama voima $F$ männän kulkeman matkan $s$ funktiona. Voima kasvaa, koska puristuva ilma vastustaa yhä enemmän. Nopeassa puristuksessa lämpöä ei ehdi siirtyä ympäristöön, joten $Q = 0$.\n\na) Laske männän ilmaan tekemä työ $W$ puolisuunnikassäännöllä. Jakovälit ovat yhtä pitkät. Työ on voiman ja matkan kuvaajan alle jäävä pinta-ala.\n\nb) Kuinka paljon ilman sisäenergia kasvaa nopeassa puristuksessa?\n\nc) Sama mäntä työnnetään nyt hitaasti samaan loppuasentoon. Ilman lämpötila pysyy huoneen lämpötilassa. Ilmaa voi pitää ideaalikaasuna. Hitaassa puristuksessa mäntä tekee ilmaan työn $14{,}0\\,\\text{J}$. Kuinka suuri lämpömäärä $Q$ ilmaan siirtyy? Miksi ilman lämpötila nousee vain nopeassa puristuksessa?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+       "kind": [
+         "data",
+         "model",
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-12/exercises/solutions.md b/fysiikkalabra/content/fi/FY3/fy3-12/exercises/solutions.md
+index cd8cef6d..ff298deb 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-12/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY3/fy3-12/exercises/solutions.md
+@@ -184,7 +184,7 @@ Se jäähtyy silti, koska lämpöä johtuu kupin seinän ja kannen läpi ympär
+ **Muunnokset:** Ala muutetaan neliömetreiksi: $1\,\text{km}^2 = 10^{6}\,\text{m}^2$, joten $\Delta A = 3{,}6 \cdot 10^{6}\,\text{km}^2 = 3{,}6 \cdot 10^{6} \cdot 10^{6}\,\text{m}^2 = 3{,}6 \cdot 10^{12}\,\text{m}^2$.
+ **Sijoitus:** $\Delta A = 7{,}5 \cdot 10^{6}\,\text{km}^2 - 3{,}9 \cdot 10^{6}\,\text{km}^2 = 3{,}6 \cdot 10^{6}\,\text{km}^2$. $$\begin{aligned} \Delta P &= 90\,\tfrac{\text{W}}{\text{m}^2} \cdot 3{,}6 \cdot 10^{12}\,\text{m}^2 \\ &\cdot (0{,}60 - 0{,}06) \\ &= 1{,}7496 \cdot 10^{14}\,\text{W} \end{aligned}$$. $\Delta P_\text{maa} = \dfrac{1{,}7496 \cdot 10^{14}\,\text{W}}{5{,}1 \cdot 10^{14}\,\text{m}^2} = 0{,}343\,\tfrac{\text{W}}{\text{m}^2}$
+ **Vastaus:** $0{,}34\,\tfrac{\text{W}}{\text{m}^2}$, kaksi merkitsevää numeroa, koska säteilyteho $90\,\tfrac{\text{W}}{\text{m}^2}$ ja albedojen erotus $0{,}54$ ovat kahden numeron arvoja. Se on noin kolmannes energiaepätasapainosta $1{,}0\,\tfrac{\text{W}}{\text{m}^2}$, koska $0{,}34 / 1{,}0 \approx 0{,}3$.
+-**Järkevyys:** Jään alan muutos on $$\begin{aligned} &3{,}6 \cdot 10^{12} / 5{,}1 \cdot 10^{14} \\ &\approx 0{,}7\,\% \end{aligned}$$ maapallon alasta. Sen kohdalla imetty teho kasvaa $0{,}54$-kertaisesti $90\,\tfrac{\text{W}}{\text{m}^2}$:iin nähden, eli $0{,}007 \cdot 90 \cdot 0{,}54 \approx 0{,}34\,\tfrac{\text{W}}{\text{m}^2}$, kuten laskettu. Jos albedot olisivat samat, lisäys olisi nolla, kuten pitääkin. Tulos on positiivinen, koska avoin meri imee enemmän.
++**Järkevyys:** Jään alan muutos on $$\begin{aligned} &3{,}6 \cdot 10^{12} / 5{,}1 \cdot 10^{14} \\ &\approx 0{,}7\,\% \end{aligned}$$ maapallon alasta. Sen kohdalla imetty teho kasvaa määrällä $0{,}54 \cdot 90\,\tfrac{\text{W}}{\text{m}^2}$, joten maapallon koko pinta-alaa kohti lisäys on $0{,}007 \cdot 90 \cdot 0{,}54 \approx 0{,}34\,\tfrac{\text{W}}{\text{m}^2}$, kuten laskettu. Jos albedot olisivat samat, lisäys olisi nolla, kuten pitääkin. Tulos on positiivinen, koska avoin meri imee enemmän.
+ **Mallivastaus c):** Palautekytkentä on positiivinen, koska se vahvistaa alkuperäistä muutosta: lämpeneminen sulattaa jäätä, jolloin heijastuminen pienenee ja imetty teho kasvaa, mikä lämmittää vielä lisää. Malli on karkea, koska se käyttää koko ajan samaa säteilytehoa $90\,\tfrac{\text{W}}{\text{m}^2}$ ja kiinteitä albedoja.
+ 
+ Todellisuudessa Auringon säteily vaihtelee voimakkaasti vuodenajan mukaan, jään albedo muuttuu sulamislammikoiden vuoksi ja pilvet muuttavat imeytyvää tehoa. Jään väheneminen ei voi jatkua loputtomiin, koska jäätä on vain rajallinen määrä.
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-13/exercises/solutions.md b/fysiikkalabra/content/fi/FY3/fy3-13/exercises/solutions.md
+index 603c80c8..41f64ec0 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-13/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY3/fy3-13/exercises/solutions.md
+@@ -91,7 +91,7 @@
+ ## fy3-13-L3-01
+ **Annettu:** päätepisteet $106{,}0 \pm 1{,}0\,\text{kPa}$ lämpötilassa $20{,}0\,{}^\circ\text{C}$ ja $137{,}0 \pm 1{,}0\,\text{kPa}$ lämpötilassa $100{,}0\,{}^\circ\text{C}$. Jyrkin ääriviiva kulkee pisteiden $(20{,}0\,{}^\circ\text{C};\ 105{,}0\,\text{kPa})$ ja $(100{,}0\,{}^\circ\text{C};\ 138{,}0\,\text{kPa})$, loivin pisteiden $(20{,}0\,{}^\circ\text{C};\ 107{,}0\,\text{kPa})$ ja $(100{,}0\,{}^\circ\text{C};\ 136{,}0\,\text{kPa})$ kautta
+ **Kysytty:** epävarmuus $\Delta\theta_0$ celsiusasteina ja syy siihen, miksi tulos on suurempi kuin seitsemän pisteen aineistolla
+-**Periaate:** Mitä jyrkempi tai loivempi suora sallitaan, sitä laajempi on nollapisteiden väli. Kummankin ääriviivan nollapaine lasketaan suoran kahdesta pisteestä, ja epävarmuus on näiden kahden arvon välin puolikas.
++**Periaate:** Mitä jyrkempi tai loivempi suora sallitaan, sitä laajempi on nollapisteiden väli. Kummankin ääriviivan nollapisteen lämpötila lasketaan suoran kahdesta pisteestä, ja epävarmuus on näiden kahden arvon välin puolikas.
+ **Kaava:** $$\begin{aligned} k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ 0 &= p_1 + k(\theta_0 - \theta_1) \\ k(\theta_0 - \theta_1) &= -p_1 \\ \theta_0 &= \theta_1 - \dfrac{p_1}{k} \\ \Delta\theta_0 &= \dfrac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2} \end{aligned}$$
+ **Muunnokset:** Muunnoksia ei tarvita: paineet ovat kilopascaleina ja lämpötilat celsiusasteina, ja lämpötilaero $100{,}0\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} = 80{,}0\,{}^\circ\text{C}$ on sama kelvineinä.
+ **Sijoitus:** Jyrkin: $k = \dfrac{(138{,}0 - 105{,}0)\,\text{kPa}}{80{,}0\,{}^\circ\text{C}} = 0{,}4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $\theta_0 = 20{,}0\,{}^\circ\text{C} - \dfrac{105{,}0\,\text{kPa}}{0{,}4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -234{,}55\,{}^\circ\text{C}$. Loivin: $k = \dfrac{(136{,}0 - 107{,}0)\,\text{kPa}}{80{,}0\,{}^\circ\text{C}} = 0{,}3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ ja $\theta_0 = 20{,}0\,{}^\circ\text{C} - \dfrac{107{,}0\,\text{kPa}}{0{,}3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -275{,}17\,{}^\circ\text{C}$. Siis $\Delta\theta_0 = \dfrac{-234{,}55 - (-275{,}17)}{2}\,{}^\circ\text{C} = 20{,}31\,{}^\circ\text{C}$
+@@ -186,7 +186,7 @@ $$\begin{aligned} k &= \dfrac{(120{,}0 - 104{,}0)\,\text{kPa}}{(80 - 20)\,{}^\ci
+ **Vastaus:** $-370\,{}^\circ\text{C}$, kolme merkitsevää numeroa kuten paineissa; tulos on selvästi alle $-273{,}15\,{}^\circ\text{C}$.
+ **Mallivastaus (b):** Taulukko tukee epäilyä. Paine kasvaa jokaisella $20\,{}^\circ\text{C}$:n välillä vähemmän: $6{,}6\,\text{kPa}$, $5{,}4\,\text{kPa}$ ja $4{,}0\,\text{kPa}$, eli kulmakerroin pienenee arvoista $0{,}33$ ja $0{,}27$ arvoon $0{,}20\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$.
+ 
+-Kasvu pienenee yhteensä $2{,}6\,\text{kPa}$. Kahden paineen erotuksen epävarmuus on enintään $1{,}0\,\text{kPa}$, joten ensimmäinen ja viimeinen kasvu eroavat epävarmuutta enemmän: kyse ei ole hajonnasta vaan mallin rikkoutumisesta: pisteet eivät ole suoralla.
++Kasvu pienenee yhteensä $2{,}6\,\text{kPa}$. Kahden paineen erotuksen epävarmuus on enintään $1{,}0\,\text{kPa}$, joten kahden kasvun eron epävarmuus on enintään $2{,}0\,\text{kPa}$. Ensimmäinen ja viimeinen kasvu eroavat tätäkin enemmän: kyse ei ole hajonnasta vaan mallin rikkoutumisesta: pisteet eivät ole suoralla.
+ 
+ Vuodossa kuumasta pullosta poistuu kaasua, joten ainemäärä pienenee ja paine kasvaa vähemmän kuin vuodottomassa pullossa. Päätepisteiden suoran kulmakerroin $0{,}267\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ on liian pieni, ja pieni kulmakerroin vie nollapaineen liian kauas, kohtaan $-370\,{}^\circ\text{C}$.
+ **Järkevyys:** Kahden ensimmäisen pisteen kulmakerroin $0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ antaisi $20\,{}^\circ\text{C} - 104{,}0\,\text{kPa} : 0{,}33\,\tfrac{\text{kPa}}{{}^\circ\text{C}} = -295\,{}^\circ\text{C}$, joka on lähempänä oikeaa arvoa, koska vuotoa on ehtinyt tapahtua vähemmän. Tulos $-370\,{}^\circ\text{C}$ poikkeaa hyväksytystä arvosta $-273{,}15\,{}^\circ\text{C}$ lähes sadalla asteella, mikä on liikaa pelkäksi mittausepävarmuudeksi.
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-15/exercises/solutions.md b/fysiikkalabra/content/fi/FY3/fy3-15/exercises/solutions.md
+index 718f62c6..0d79b4fd 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY3/fy3-15/exercises/solutions.md
+@@ -221,7 +221,7 @@ Lähin vaihtoehto on $500\,\text{MW}$. Järkevyys: tulos on noin $42\,\%$ poltto
+ ## fy3-15-L3-01
+ **Annettu:** $P_\text{o} = 600\,\text{MW}$. Pelkkä sähkö: $P_\text{s,0} = 240\,\text{MW}$. Täysi yhteistuotanto: $P_\text{s,täysi} = 180\,\text{MW}$ ja $P_\text{k,täysi} = 348\,\text{MW}$. Nyt kaukolämpöteho on $P_\text{k} = 200\,\text{MW}$.
+ **Kysytty:** sähköteho $P_\text{s}$ megawatteina ja kokonaishyötysuhde $\eta_\text{kok}$
+-**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti, kun kaukolämpöteho kasvaa, joten kaksi ääritilaa määrittävät suoran. Kaukolämpöä otetaan välitilassa, joten sähköteho saadaan siltä suoralta. Kokonaishyötysuhde on sähkön ja kaukolämmön yhteisteho jaettuna polttoainetehosta.
++**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti, kun kaukolämpöteho kasvaa, joten kaksi ääritilaa määrittävät suoran. Kaukolämpöä otetaan välitilassa, joten sähköteho saadaan siltä suoralta. Kokonaishyötysuhde on sähkön ja kaukolämmön yhteisteho jaettuna polttoaineteholla.
+ **Kaava:** $$\begin{aligned} k &= \dfrac{P_\text{s,0} - P_\text{s,täysi}}{P_\text{k,täysi}} \\
+ P_\text{s} &= P_\text{s,0} - k P_\text{k} \\
+ \eta_\text{kok} &= \dfrac{P_\text{s} + P_\text{k}}{P_\text{o}}
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-3/exercises/solutions.md b/fysiikkalabra/content/fi/FY3/fy3-3/exercises/solutions.md
+index 04035743..2352ec72 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY3/fy3-3/exercises/solutions.md
+@@ -141,7 +141,7 @@ $$\begin{aligned}
+ \Delta\theta_4 &= 54{,}4 - 48{,}6 = 5{,}8\,\text{K} \\
+ \frac{\Delta\theta_1}{\Delta\theta_4} &= \frac{10{,}1\,\text{K}}{5{,}8\,\text{K}} = 1{,}741
+ \end{aligned}$$
+-**Vastaus:** $1{,}7$ kertaa, kaksi merkitsevää numeroa kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: vesi on alussa huonetta $60{,}0\,\text{K}$ lämpimämpi ja lopussa vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu: ensimmäisenä tuntina lasku on $10{,}1 : 60{,}0 \approx 0{,}17$ ja viimeisenä $5{,}8 : 34{,}4 \approx 0{,}17$ osaa tunnin alun lämpötilaerosta. Vesi hakeutuu kohti huoneen lämpötilaa, mutta ei ylitä sitä.
++**Vastaus:** $1{,}7$ kertaa, kaksi merkitsevää numeroa kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: vesi on alussa huonetta $60{,}0\,\text{K}$ lämpimämpi ja lopussa vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu: ensimmäisenä tuntina lasku on $10{,}1 : 60{,}0 \approx 0{,}17$ ja viimeisenä $5{,}8 : 34{,}4 \approx 0{,}17$ osaa tunnin alun lämpötilaerosta. Vesi hakeutuu kohti huoneen lämpötilaa, mutta ei jäähdy sitä kylmemmäksi.
+ **Järkevyys:** Jäähtyvän veden lasku hidastuu, joten suhteen on oltava yli $1$, ja $1{,}7 > 1$. Tarkistus: tuntilaskut ovat $10{,}1$, $8{,}6$, $6{,}9$ ja $5{,}8\,\text{K}$, eli pienenevä jono. Veden lämpötila $48{,}6\,{}^\circ\text{C}$ on yhä yli huoneen lämpötilan $20{,}0\,{}^\circ\text{C}$.
+ 
+ ## fy3-3-L2-07
+@@ -225,7 +225,7 @@ s_\text{korva} &= (37{,}2 - 36{,}8) : 2 = 0{,}2\,\text{K} \\
+ s_\text{otsa} &= (36{,}7 - 36{,}0) : 2 = 0{,}35\,\text{K} \\
+ s_\text{suu} &= (37{,}1 - 36{,}9) : 2 = 0{,}1\,\text{K} 
+ \end{aligned}$$
+-$$\theta_\text{otsa,korj} = 37{,}6 - 0{,}6 = 37{,}0\,{}^\circ\text{C}$$
++$$\theta_\text{otsa} = 37{,}6 - 0{,}6 = 37{,}0\,{}^\circ\text{C}$$
+ **Vastaus:** $0{,}6\,\text{K}$, yksi merkitsevä numero, koska lukemat on annettu $0{,}1\,\text{K}$:n tarkkuudella. Ero on systemaattinen, koska jokainen otsalukema ($36{,}0\ldots 36{,}7\,{}^\circ\text{C}$) on pienempi kuin jokainen suulukema ($36{,}9\ldots 37{,}1\,{}^\circ\text{C}$), ja ero $0{,}6\,\text{K}$ on suurempi kuin otsamittarin hajonta $0{,}35\,\text{K}$. Kun suu näyttää $37{,}6\,{}^\circ\text{C}$, otsamittari näyttäisi keskimäärin $37{,}0\,{}^\circ\text{C}$ eli alle kuumerajan, joten kuume jäisi havaitsematta, vaikka henkilöllä on kuume.
+ **Järkevyys:** Korvamittarin keskiarvo on sama kuin viitteen, ja sen hajonta $0{,}2\,\text{K}$ on pieni, joten korvamittari on tässä aineistossa luotettavin. Otsamittarin keskiarvo $36{,}4\,{}^\circ\text{C}$ on viitettä pienempi, ja kaikki viisi otsalukemaa ovat viitteen pienintä lukemaa $36{,}9\,{}^\circ\text{C}$ pienempiä. Toistaminen pienentää keskiarvon satunnaista virhettä mutta ei poista systemaattista virhettä, joten viidenkin mittauksen keskiarvo on kuumetta arvioitaessa liian pieni.
+ 
+@@ -285,7 +285,7 @@ Tarkistus: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, joten $c\
+ **Annettu:** kuvaajasta luetut pisteet: ensimmäinen piste $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ on ruudukon ristikohdassa ja viimeinen piste on lämpötilassa $100\,{}^\circ\text{C}$ vähän ruudukon $100\,\text{kPa}$-viivan yläpuolella, noin $102{,}5\,\text{kPa}$. Paine on $p = 100\,\text{kPa}$.
+ **Kysytty:** lämpötila $\theta$ celsiusasteina, kun paine on $100\,\text{kPa}$
+ **Periaate:** Kaasun tilavuus ja ainemäärä pysyvät samoina. Silloin paine riippuu lämpötilasta lineaarisesti: $p = p_0 + k\theta$. Suoran kulmakerroin saadaan kahdesta kaukana toisistaan olevasta pisteestä. Sen avulla ratkaistaan lämpötila, jossa paine on $100\,\text{kPa}$.
+-**Kuvaajan lukeminen:** Pisteet ovat lähes samalla suoralla. Pystyakselin leikkauspiste $p_0 = 75\,\text{kPa}$ luetaan ruudukon viivalta. Viimeisen pisteen paine luetaan viivan $100\,\text{kPa}$ yläpuolelta: se on noin $102{,}5\,\text{kPa}$. Kulmakerroin on $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
++**Kuvaajan lukeminen:** Pisteet ovat lähes samalla suoralla. Paine $p_0 = 75\,\text{kPa}$ lämpötilassa $0\,{}^\circ\text{C}$ luetaan ruudukon viivalta. Viimeisen pisteen paine luetaan viivan $100\,\text{kPa}$ yläpuolelta: se on noin $102{,}5\,\text{kPa}$. Kulmakerroin on $k = \dfrac{(102{,}5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0{,}275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
+ **Kaava:** $$\begin{aligned} p &= p_0 + k\theta \\
+ \theta &= \dfrac{p - p_0}{k}
+ \end{aligned}$$
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-4/exercises/exercises.json b/fysiikkalabra/content/fi/FY3/fy3-4/exercises/exercises.json
+index d2624f71..3181a316 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY3/fy3-4/exercises/exercises.json
+@@ -343,7 +343,7 @@
+         },
+         {
+           "text": "$10^{5}\\,\\text{N}$",
+-          "feedback": "Virhe: pinta-alaksi on otettu $1\\,\\text{m}^2$, kun $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$. Silloin $F = 1{,}01\\cdot10^{5}\\,\\text{N}$, sata kertaa liikaa."
++          "feedback": "Virhe: pinta-alaksi on otettu $1\\,\\text{m}^2$, vaikka $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$. Väärällä pinta-alalla saadaan $F = 1{,}01\\cdot10^{5}\\,\\text{N}$, sata kertaa liikaa."
+         },
+         {
+           "text": "$10^{7}\\,\\text{N}$",
+diff --git a/fysiikkalabra/content/fi/FY3/fy3-5/exercises/exercises.json b/fysiikkalabra/content/fi/FY3/fy3-5/exercises/exercises.json
+index fa125c66..9628d945 100644
+--- a/fysiikkalabra/content/fi/FY3/fy3-5/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY3/fy3-5/exercises/exercises.json
+@@ -330,7 +330,7 @@
+     {
+       "id": "fy3-5-L3-04",
+       "level": 3,
+-      "text": "Pyöräpumpun sylinterin mäntää työnnetään nopeasti $0{,}20\\,\\text{m}$:n matka, ja pumpun ilma puristuu. Taulukossa on esimerkkiaineistona männän ilmaan kohdistama voima $F$ männän kulkeman matkan $s$ funktiona; voima kasvaa, koska puristuva ilma vastustaa yhä enemmän. Nopeassa puristuksessa lämpöä ei ehdi siirtyä ympäristöön, joten $Q = 0$.\n\na) Laske männän ilmaan tekemä työ $W$ puolisuunnikassäännöllä: jakovälit ovat yhtä pitkät, ja työ on voiman ja matkan kuvaajan alle jäävä pinta-ala.\n\nb) Kuinka paljon ilman sisäenergia kasvaa nopeassa puristuksessa?\n\nc) Sama mäntä puristetaan nyt hitaasti samaan loppuasentoon niin, että ilman lämpötila pysyy huoneen lämpötilassa; ilmaa voi pitää ideaalikaasuna. Hitaassa puristuksessa mäntä tekee ilmaan työn $14{,}0\\,\\text{J}$. Kuinka suuri lämpömäärä $Q$ ilmaan siirtyy, ja miksi ilman lämpötila nousee vain nopeassa puristuksessa?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
++      "text": "Pyöräpumpun sylinterin mäntää työnnetään nopeasti $0{,}20\\,\\text{m}$:n matka, ja pumpun ilma puristuu. Taulukossa on esimerkkiaineistona männän ilmaan kohdistama voima $F$ männän kulkeman matkan $s$ funktiona; voima kasvaa, koska puristuva ilma vastustaa yhä enemmän. Nopeassa puristuksessa lämpöä ei ehdi siirtyä ympäristöön, joten $Q = 0$.\n\na) Laske männän ilmaan tekemä työ $W$ puolisuunnikassäännöllä: jakovälit ovat yhtä pitkät, ja työ on voiman ja matkan kuvaajan alle jäävä pinta-ala.\n\nb) Kuinka paljon ilman sisäenergia kasvaa nopeassa puristuksessa?\n\nc) Sama mäntä työnnetään nyt hitaasti samaan loppuasentoon niin, että ilman lämpötila pysyy huoneen lämpötilassa; ilmaa voi pitää ideaalikaasuna. Hitaassa puristuksessa mäntä tekee ilmaan työn $14{,}0\\,\\text{J}$. Kuinka suuri lämpömäärä $Q$ ilmaan siirtyy, ja miksi ilman lämpötila nousee vain nopeassa puristuksessa?\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+       "kind": [
+         "data",
+         "model",

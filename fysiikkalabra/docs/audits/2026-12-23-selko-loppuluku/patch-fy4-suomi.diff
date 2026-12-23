@@ -1,0 +1,507 @@
+diff --git a/fysiikkalabra/content/en/FY4/fy4-1/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-1/exercises/solutions.md
+index 1ca41f63..734ee8ec 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-1/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-1/exercises/solutions.md
+@@ -51,7 +51,7 @@
+ 
+ ## fy4-1-L2-01
+ **Given:** $v = 90\,\text{km/h}$, $\Delta t = 12\,\text{s}$; the motion is uniform and straight
+-**Find:** the displacement $\Delta x$ in metres; the car drives along a straight road in one direction, so the distance $s = v\,\Delta t$ is equal
++**Find:** the displacement $\Delta x$ in metres; the car drives along a straight road in one direction, so the distance $s = v\,\Delta t$ is equal to the displacement
+ **Principle:** The car drives at a uniform velocity along a straight road in one direction, so the displacement is the velocity times the time. The velocity and the time must first be put into the same system of units, so that the result comes in metres.
+ **Formula:** $v = \dfrac{\Delta x}{\Delta t}$, so $\Delta x = v\,\Delta t$
+ **Conversions:** One $\text{km/h}$ is $\dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3.6}\,\text{m/s}$, so $90\,\text{km/h} = \dfrac{90}{3.6}\,\text{m/s} = 25\,\text{m/s}$.
+diff --git a/fysiikkalabra/content/en/FY4/fy4-10/inquiry.json b/fysiikkalabra/content/en/FY4/fy4-10/inquiry.json
+index 46c39053..0bb73633 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-10/inquiry.json
++++ b/fysiikkalabra/content/en/FY4/fy4-10/inquiry.json
+@@ -303,7 +303,7 @@
+           {
+             "text": "Both momentum and kinetic energy are conserved, and the masses determine the velocities of the carts.",
+             "correct": true,
+-            "feedback": "Correct. In the model's values $p_\\text{tot}' = 0.240\\,\\text{kg}\\cdot\\text{m/s}$ and $E_\\text{k}' = 0.072\\,\\text{J}$ on every row. The lighter cart 2 leaves faster than cart 1 came ($0.80\\,\\text{m/s}$), a cart of equal mass exchanges velocity, and a heavier one makes cart 1 bounce back ($v_1' = -0.12\\,\\text{m/s}$)."
++            "feedback": "Correct. In the model's values $p_\\text{tot}' = 0.240\\,\\text{kg}\\cdot\\text{m/s}$ and $E_\\text{k}' = 0.072\\,\\text{J}$ on every row. The lighter cart 2 leaves faster than cart 1 came ($0.80\\,\\text{m/s}$), carts of equal mass exchange velocities with each other, and a heavier cart 2 makes cart 1 bounce back ($v_1' = -0.12\\,\\text{m/s}$)."
+           },
+           {
+             "text": "Cart 1 always stops, and all the momentum passes to cart 2 regardless of the mass.",
+diff --git a/fysiikkalabra/content/en/FY4/fy4-11/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-11/exercises/solutions.md
+index 8c45ec6d..9a2b87d8 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-11/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-11/exercises/solutions.md
+@@ -217,7 +217,7 @@ If the speed at the child is $v$, stopping would still need the distance $\tfrac
+ **Principle:** The car in front starts to brake at once and stops after its braking distance. The car behind first travels the reaction distance and then a longer braking distance, because its deceleration is smaller.
+ 
+ The car in front is all the time moving more slowly than the car behind, so the gap shrinks until the car behind stops. There is no collision if the gap is at least the difference between the distances the cars travel.
+-**Formula:** The cars do not collide if $d$ plus the front car's stopping point reaches the rear car's stopping point; in the limiting case $d + s_1 = s_2$. For each car $s_\text{b} = \tfrac{1}{2}\,v_0\,t_\text{b}$ and $t_\text{b} = \dfrac{v_0}{a}$, so the front car brakes over $s_1 = \dfrac{v_0^2}{2a_1}$ and the rear car travels $s_2 = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$. Thus $d + \dfrac{v_0^2}{2a_1} = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$, so $d = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2} - \dfrac{v_0^2}{2a_1}$
++**Formula:** The cars do not collide if the distance $d$ and the front car's braking distance $s_1$ are together at least as long as the rear car's stopping distance $s_2$; in the limiting case $d + s_1 = s_2$. For each car $s_\text{b} = \tfrac{1}{2}\,v_0\,t_\text{b}$ and $t_\text{b} = \dfrac{v_0}{a}$, so the front car brakes over $s_1 = \dfrac{v_0^2}{2a_1}$ and the rear car travels $s_2 = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$. Thus $d + \dfrac{v_0^2}{2a_1} = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$, so $d = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2} - \dfrac{v_0^2}{2a_1}$
+ **Conversions:** $80\,\text{km/h} = \dfrac{80 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 22.22\,\text{m/s}$
+ **Substitution:** $$\begin{aligned} &d = 22.22\,\text{m/s} \cdot 1.0\,\text{s} \\ &+ \dfrac{(22.22\,\text{m/s})^2}{2 \cdot 6.0\,\text{m/s}^2} \\ &- \dfrac{(22.22\,\text{m/s})^2}{2 \cdot 9.0\,\text{m/s}^2} \\ &= 22.22\,\text{m} + 41.15\,\text{m} \\ &- 27.43\,\text{m} \\ &= 35.94\,\text{m} \end{aligned}$$
+ **Answer:** $36\,\text{m}$, two significant figures like the reaction time $1.0\,\text{s}$ and the decelerations.
+diff --git a/fysiikkalabra/content/en/FY4/fy4-12/exercises/exercises.json b/fysiikkalabra/content/en/FY4/fy4-12/exercises/exercises.json
+index e4bd8dfa..36c19d5e 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-12/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY4/fy4-12/exercises/exercises.json
+@@ -348,7 +348,7 @@
+     {
+       "id": "fy4-12-L3-05",
+       "level": 3,
+-      "text": "Sample situation: a cyclist rides at a constant velocity and passes the stop line of a traffic light at the moment $t = 0$. The position $x$ of the cyclist, measured from the stop line, was measured by video analysis (table, sample data).\n\nA car standing at the stop line starts moving $1.5\\,\\text{s}$ after the cyclist has passed and accelerates uniformly with an acceleration of $2.0\\,\\text{m/s}^2$ in the same direction. The area has a speed limit of $40\\,\\text{km/h}$.\n\na) Determine the velocity of the cyclist from the table.\n\nb) At what place does the car pass the cyclist, and when, counted from the moment the cyclist passed?\n\nc) What is the velocity of the car at the moment of passing, and does the model obey the speed limit? How would the limit change the result?\n\nThe answer box takes the place of passing in part b).",
++      "text": "Sample situation: a cyclist rides at a constant velocity and passes the stop line of a traffic light at the moment $t = 0$. The position $x$ of the cyclist, measured from the stop line, was measured by video analysis (table, sample data).\n\nA car standing at the stop line starts moving $1.5\\,\\text{s}$ after the cyclist has passed the stop line and accelerates uniformly with an acceleration of $2.0\\,\\text{m/s}^2$ in the same direction. The area has a speed limit of $40\\,\\text{km/h}$.\n\na) Determine the velocity of the cyclist from the table.\n\nb) At what place does the car pass the cyclist, and when, counted from the moment $t = 0$?\n\nc) What is the velocity of the car at the moment of passing, and does the model obey the speed limit? How would the limit change the result?\n\nThe answer box takes the place of passing in part b).",
+       "kind": [
+         "data",
+         "model"
+diff --git a/fysiikkalabra/content/en/FY4/fy4-12/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-12/exercises/solutions.md
+index e31ecec3..76135b82 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-12/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-12/exercises/solutions.md
+@@ -260,7 +260,7 @@ $t = \tau + t_0 = 7.24\,\text{s} + 1.5\,\text{s} = 8.74\,\text{s}$.
+ Place of passing:
+ $x = v\,t = 6.0\,\text{m/s} \cdot 8.74\,\text{s} = 52.4\,\text{m}$.
+ Velocity of the car at the passing: $v_\text{car} = a\,\tau = 2.0\,\text{m/s}^2 \cdot 7.24\,\text{s} = 14.5\,\text{m/s}$.
+-**Answer:** The car passes the cyclist about $52\,\text{m}$ from the stop line, at the moment $8.7\,\text{s}$ counted from the moment the cyclist passed; two significant figures like the velocity and the acceleration. The velocity of the car is then $14.5\,\text{m/s} \approx 52\,\text{km/h}$, which exceeds the limit $40\,\text{km/h}$. So the model does not obey the limit.
++**Answer:** The car passes the cyclist about $52\,\text{m}$ from the stop line, at the moment $t = 8.7\,\text{s}$; two significant figures like the velocity and the acceleration. The velocity of the car is then $14.5\,\text{m/s} \approx 52\,\text{km/h}$, which exceeds the limit $40\,\text{km/h}$. So the model does not obey the limit.
+ **Model answer on the effect of the limit:** The model assumes that the car accelerates all the time with the same acceleration.
+ 
+ The limit $11.1\,\text{m/s}$ is reached already $5.6\,\text{s}$ after the start, before the calculated moment of passing, so the acceleration would end and the car would drive at a constant velocity.
+diff --git a/fysiikkalabra/content/en/FY4/fy4-16/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-16/exercises/solutions.md
+index 310e3b28..50f18adc 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-16/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-16/exercises/solutions.md
+@@ -69,7 +69,7 @@ a vasen
+ **Conversions:** The quantities are in SI units, so no conversions are needed. The mass cancels.
+ **Substitution:** $s = \dfrac{(6.0\,\text{m/s})^2}{2\cdot 0.080\cdot 9.81\,\text{m/s}^2} = \dfrac{36\,\text{m}^2/\text{s}^2}{1.5696\,\text{m/s}^2} = 22.94\,\text{m}$
+ **Answer:** $23\,\text{m}$, two significant figures like the speed $6.0\,\text{m/s}$ and the coefficient of friction $0.080$.
+-**Reasonableness:** The deceleration is $\mu g \approx 0.8\,\text{m/s}^2$, so stopping takes about $6\,\text{s} : 0.8 \approx 7.5\,\text{s}$, and at the average speed $3\,\text{m/s}$ the distance is about $23\,\text{m}$. On the flat of a sledding hill this is a usual sliding distance.
++**Reasonableness:** The deceleration is $\mu g \approx 0.8\,\text{m/s}^2$, so stopping takes about $6\,\text{m/s} : 0.8\,\text{m/s}^2 \approx 7.5\,\text{s}$, and at the average speed $3\,\text{m/s}$ the distance is about $23\,\text{m}$. On the flat of a sledding hill this is a usual sliding distance.
+ 
+ ## fy4-16-L1-05
+ **Given:** $\mu = 0.15$, the speed is constant, air resistance is ignored
+diff --git a/fysiikkalabra/content/en/FY4/fy4-7/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-7/exercises/solutions.md
+index 74cdbc4d..1a2b7bea 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-7/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-7/exercises/solutions.md
+@@ -93,7 +93,7 @@
+ **Find:** the speed $v_1$ of the passenger car in $\text{km/h}$ when the kinetic energies are equal
+ **Principle:** Kinetic energy is proportional to the mass and the square of the speed. The lighter car has to drive faster, but because the speed is squared, ten times the mass is made up for by only $\sqrt{10}$ times the speed.
+ **Formula:** $\tfrac{1}{2}\,m_1 v_1^2 = \tfrac{1}{2}\,m_2 v_2^2$, so $v_1^2 = \dfrac{m_2}{m_1}\,v_2^2$ and $v_1 = v_2\sqrt{\dfrac{m_2}{m_1}}$
+-**Conversions:** The formula has only the ratio of the masses and the speed is multiplied by it, so the tonnes need not be converted to kilograms nor the speed to $\text{m/s}$: the units are preserved.
++**Conversions:** The formula has only the ratio of the masses and the speed is multiplied by its square root, so the tonnes need not be converted to kilograms nor the speed to $\text{m/s}$: the units are preserved.
+ **Substitution:** $v_1 = 40.0\,\text{km/h} \cdot \sqrt{\dfrac{12.0\,\text{t}}{1.20\,\text{t}}} = 40.0\,\text{km/h} \cdot \sqrt{10.0} \approx 126.5\,\text{km/h}$
+ **Answer:** $126\,\text{km/h}$, three significant figures like the initial data.
+ **Reasonableness:** Check in joules: $40.0\,\text{km/h} = 11.11\,\text{m/s}$ and $126.5\,\text{km/h} = 35.14\,\text{m/s}$, so $\tfrac{1}{2} \cdot 12\,000\,\text{kg} \cdot (11.11\,\text{m/s})^2 \approx 741\,\text{kJ}$ and $\tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (35.14\,\text{m/s})^2 \approx 741\,\text{kJ}$. A lorry at city speed thus carries as much kinetic energy as a passenger car slightly over the motorway speed.
+@@ -375,7 +375,7 @@ $$\begin{aligned} v_2 &= 92 \cdot 1000\,\text{m} : 3600\,\text{s} \\ &= 25.55\ld
+ 
+ $62.0\,\% - 13.8\,\% = 48.2\,\%$ exceed the limit by at most $10\,\text{km/h}$, and $13.8\,\%$, about one vehicle in seven, exceed it by more than $10\,\text{km/h}$. So the largest group, almost half of the vehicles, drives at most $10\,\text{km/h}$ over the limit.
+ 
+-More than half of the vehicles exceed the limit, and that is why the mean speed $82.3\,\text{km/h}$ is above the limit.
++More than half of the vehicles exceed the limit, and the mean speed $82.3\,\text{km/h}$ is also above the limit.
+ On the $100\,\text{km/h}$ roads the corresponding shares are $100\,\% - 39.8\,\% = 60.2\,\%$, $39.8\,\% - 8.1\,\% = 31.7\,\%$ and $8.1\,\%$. The mean speed $96.3\,\text{km/h}$ is below the limit, so the distribution lies lower relative to the limit. The table gives only the mean and two shares, so the exact shape of the distribution between these boundaries cannot be read from it.
+ Part b):
+ $$\begin{aligned} E_\text{k,1} &= \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot (22.22\ldots\,\text{m/s})^2 \\ &\approx 370\,370\,\text{J} \\ &\approx 0.37\,\text{MJ} \end{aligned}$$
+diff --git a/fysiikkalabra/content/en/FY4/fy4-9/exercises/solutions.md b/fysiikkalabra/content/en/FY4/fy4-9/exercises/solutions.md
+index c3de0614..910fb28f 100644
+--- a/fysiikkalabra/content/en/FY4/fy4-9/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY4/fy4-9/exercises/solutions.md
+@@ -208,17 +208,17 @@ Justification for c: with a rigid obstacle the average force $39\,\text{kN}$ is
+ 
+ ## fy4-9-L3-05
+ **Given:** mass of the ball $m = 0.60\,\text{kg}$, $g = 9.81\,\text{m/s}^2$; times from the table (example data): release $0.000\,\text{s}$, hits the floor $0.500\,\text{s}$, leaves the floor $0.512\,\text{s}$, highest point $0.912\,\text{s}$; air resistance is neglected
+-**Find:** b) the average force of the floor on the ball $N_\text{avg}$ in $\text{N}$; a) the velocities before the hit and after the bounce; c) the comparison force for a clay ball and an explanation
++**Find:** b) the average force of the floor on the ball $N_\text{avg}$ in $\text{N}$; a) the velocities before the hit and after the bounce; c) the comparison force for a ball that stays on the floor and an explanation
+ **Principle:** In the air the acceleration of the ball is $g$ downwards, so the velocity before the hit follows from the falling time and the velocity after the bounce from the rising time, because the ball is at rest at the highest point. The positive direction is up.
+ 
+ During the contact the force of the floor $N$ upwards and the weight $G = mg$ downwards act on the ball, so the net force is $N - G$. By the impulse–momentum principle its impulse equals the change in the ball's momentum.
+ **Formula:** For uniformly accelerated motion $v = v_0 + at$ and $a = -g$, so in the fall $v_1 = -g\,t_\text{fall}$ and in the rise to the top $0 = v_2 - g\,t_\text{rise}$, that is $v_2 = g\,t_\text{rise}$. From the impulse principle $I = \Delta p$, $I = \Sigma F\,\Delta t$, $\Sigma F = N_\text{avg} - mg$ and $p = mv$ we get $(N_\text{avg} - mg)\,\Delta t = mv_2 - mv_1$, so $N_\text{avg} = mg + \dfrac{m(v_2 - v_1)}{\Delta t}$
+ **Conversions:** The falling time is $0.500\,\text{s}$, the contact time $\Delta t = 0.512\,\text{s} - 0.500\,\text{s} = 0.012\,\text{s}$ and the rising time $0.912\,\text{s} - 0.512\,\text{s} = 0.400\,\text{s}$.
+-**Substitution:** a) $v_1 = -9.81\,\text{m/s}^2 \cdot 0.500\,\text{s} = -4.905\,\text{m/s}$ and $v_2 = 9.81\,\text{m/s}^2 \cdot 0.400\,\text{s} = 3.924\,\text{m/s}$. b) The change in momentum is $$\begin{aligned} &m(v_2 - v_1) \\ &= 0.60\,\text{kg} \\ &\cdot (3.924 + 4.905)\,\text{m/s} \\ &= 5.297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, and the weight is $mg = 0.60\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 5.886\,\text{N}$. So $N_\text{avg} = 5.886\,\text{N} + \dfrac{5.297\,\text{N}\cdot\text{s}}{0.012\,\text{s}} = 5.886\,\text{N} + 441.5\,\text{N} = 447.3\,\text{N}$. c) For the clay ball $v_2 = 0$, so $$\begin{aligned} &N_\text{avg} = 5.886\,\text{N} \\ &+ \dfrac{0.60\,\text{kg} \cdot 4.905\,\text{m/s}}{0.012\,\text{s}} \\ &= 5.886\,\text{N} + 245.3\,\text{N} \\ &= 251.1\,\text{N} \end{aligned}$$.
+-**Answer:** b) $4.5 \cdot 10^2\,\text{N}$, two significant figures like the mass $0.60\,\text{kg}$ and the contact time $0.012\,\text{s}$. The velocities in part a are $-4.9\,\text{m/s}$ and $+3.9\,\text{m/s}$, and for the clay ball of part c the force is $2.5 \cdot 10^2\,\text{N}$.
++**Substitution:** a) $v_1 = -9.81\,\text{m/s}^2 \cdot 0.500\,\text{s} = -4.905\,\text{m/s}$ and $v_2 = 9.81\,\text{m/s}^2 \cdot 0.400\,\text{s} = 3.924\,\text{m/s}$. b) The change in momentum is $$\begin{aligned} &m(v_2 - v_1) \\ &= 0.60\,\text{kg} \\ &\cdot (3.924 + 4.905)\,\text{m/s} \\ &= 5.297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, and the weight is $mg = 0.60\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 5.886\,\text{N}$. So $N_\text{avg} = 5.886\,\text{N} + \dfrac{5.297\,\text{N}\cdot\text{s}}{0.012\,\text{s}} = 5.886\,\text{N} + 441.5\,\text{N} = 447.3\,\text{N}$. c) For the ball that stays on the floor $v_2 = 0$, so $$\begin{aligned} &N_\text{avg} = 5.886\,\text{N} \\ &+ \dfrac{0.60\,\text{kg} \cdot 4.905\,\text{m/s}}{0.012\,\text{s}} \\ &= 5.886\,\text{N} + 245.3\,\text{N} \\ &= 251.1\,\text{N} \end{aligned}$$.
++**Answer:** b) $4.5 \cdot 10^2\,\text{N}$, two significant figures like the mass $0.60\,\text{kg}$ and the contact time $0.012\,\text{s}$. The velocities in part a are $-4.9\,\text{m/s}$ and $+3.9\,\text{m/s}$, and for the ball of part c, which stays on the floor, the force is $2.5 \cdot 10^2\,\text{N}$.
+ **Reasonableness:** The weight $5.9\,\text{N}$ is only about $1.3\,\%$ of the force of the floor. The ball fell about $1.2\,\text{m}$ and rose about $0.78\,\text{m}$, which fits a basketball.
+ 
+-Explanation for c: the change in momentum of the clay ball is $2.9\,\text{kg}\cdot\text{m/s}$, but the momentum of the rebounding ball also changes upwards to $+2.4\,\text{kg}\cdot\text{m/s}$, so its change $5.3\,\text{kg}\cdot\text{m/s}$ is greater and a greater force is needed in the same time.
++Explanation for c: the change in momentum of the ball that stays on the floor is $2.9\,\text{kg}\cdot\text{m/s}$, but the momentum of the rebounding ball also changes upwards to $+2.4\,\text{kg}\cdot\text{m/s}$, so its change $5.3\,\text{kg}\cdot\text{m/s}$ is greater and a greater force is needed in the same time.
+ 
+ ## fy4-9-L1-09
+ **Find:** the order of magnitude of the average force $F_\text{avg}$ when the roof stops a $20\,\text{g}$ hailstone from a speed of $20\,\text{m/s}$ in a time of $1.0\,\text{ms}$
+diff --git a/fysiikkalabra/content/en/FY4/koe/solutions.md b/fysiikkalabra/content/en/FY4/koe/solutions.md
+index 1d1f9ddf..676e7291 100644
+--- a/fysiikkalabra/content/en/FY4/koe/solutions.md
++++ b/fysiikkalabra/content/en/FY4/koe/solutions.md
+@@ -305,7 +305,7 @@ The same impulse changes the speed of the heavier wagon less, because $\Delta v
+ 
+ ### Yleisiä virheitä
+ - Kinetic energy is assumed to be conserved, which gives a wrong value for the common speed.
+-- The force on wagon B is calculated as the change in the original momentum of wagon A out of the total momentum.
++- When the force on wagon B is calculated, the whole original momentum of wagon A is taken as the change in momentum.
+ - From the difference in the changes in speed it is concluded that the heavier wagon exerted a greater force.
+ - Tonnes are not converted to kilograms in the calculation of energy.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-1/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-1/exercises/solutions.md
+index a253a951..b960db53 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-1/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-1/exercises/solutions.md
+@@ -51,7 +51,7 @@
+ 
+ ## fy4-1-L2-01
+ **Annettu:** $v = 90\,\text{km/h}$, $\Delta t = 12\,\text{s}$; liike on tasaista ja suoraa
+-**Kysytty:** siirtymä $\Delta x$ metreinä. Auto ajaa suoraa tietä yhteen suuntaan. Siksi matka $s = v\,\Delta t$ on yhtä suuri
++**Kysytty:** siirtymä $\Delta x$ metreinä. Auto ajaa suoraa tietä yhteen suuntaan. Siksi matka $s = v\,\Delta t$ on yhtä suuri kuin siirtymä.
+ **Periaate:** Auto ajaa tasaisella nopeudella suoraa tietä yhteen suuntaan. Siksi siirtymä on nopeus kertaa aika. Nopeus ja aika on ensin saatava samaan yksikköjärjestelmään. Silloin tulos tulee metreinä.
+ **Kaava:** $v = \dfrac{\Delta x}{\Delta t}$, joten $\Delta x = v\,\Delta t$
+ **Muunnokset:** Yksi $\text{km/h}$ on $\dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3{,}6}\,\text{m/s}$, joten $90\,\text{km/h} = \dfrac{90}{3{,}6}\,\text{m/s} = 25\,\text{m/s}$.
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-10/inquiry.json b/fysiikkalabra/content/fi-easy/FY4/fy4-10/inquiry.json
+index d1965d09..a9bc3429 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-10/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-10/inquiry.json
+@@ -303,7 +303,7 @@
+           {
+             "text": "Sekä liikemäärä että liike-energia säilyvät. Massat ratkaisevat vaunujen nopeudet.",
+             "correct": true,
+-            "feedback": "Oikein. Mallin arvoissa $p_\\text{kok}' = 0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k}' = 0{,}072\\,\\text{J}$ joka rivillä. Kevyempi vaunu 2 lähtee nopeammin kuin vaunu 1 tuli ($0{,}80\\,\\text{m/s}$). Samanmassainen vaunu vaihtaa nopeutta. Raskaampi vaunu saa vaunun 1 kimpoamaan takaisin ($v_1' = -0{,}12\\,\\text{m/s}$)."
++            "feedback": "Oikein. Mallin arvoissa $p_\\text{kok}' = 0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k}' = 0{,}072\\,\\text{J}$ joka rivillä. Kevyempi vaunu 2 lähtee nopeammin kuin vaunu 1 tuli ($0{,}80\\,\\text{m/s}$). Samanmassaiset vaunut vaihtavat nopeudet keskenään. Raskaampi vaunu saa vaunun 1 kimpoamaan takaisin ($v_1' = -0{,}12\\,\\text{m/s}$)."
+           },
+           {
+             "text": "Vaunu 1 pysähtyy aina. Koko liikemäärä siirtyy vaunulle 2, olipa sen massa mikä tahansa.",
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-10/meta.json b/fysiikkalabra/content/fi-easy/FY4/fy4-10/meta.json
+index a018b339..de693a18 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-10/meta.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-10/meta.json
+@@ -32,7 +32,7 @@
+     },
+     {
+       "term": "räjähdys",
+-      "explain": "Levossa olevat kappaleet lähtevät liikkeelle eri suuntiin. Yhteinen liikemäärä pysyy nollana."
++      "explain": "Yhdessä oleva systeemi hajoaa osiin, ja osien liike-energia kasvaa. Yhteinen liikemäärä pysyy samana."
+     }
+   ],
+   "sim": true,
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-11/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-11/exercises/solutions.md
+index e6c05355..af8d9ac6 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-11/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-11/exercises/solutions.md
+@@ -203,7 +203,7 @@ Järkevyys: esimerkiksi $75\,\text{kg}$:n nukelle kokeessa A $\Delta v = 25 : 3{
+ **Annettu:** molempien nopeus $v_0 = 80\,\text{km/h}$, edellä ajavan hidastuvuus $a_1 = 9{,}0\,\text{m/s}^2$, takana ajavan hidastuvuus $a_2 = 6{,}0\,\text{m/s}^2$ ja reaktioaika $t_\text{r} = 1{,}0\,\text{s}$
+ **Kysytty:** pienin välimatka $d$ yksikössä $\text{m}$
+ **Periaate:** Edellä ajava auto alkaa jarruttaa heti ja pysähtyy jarrutusmatkansa päähän. Takana ajava kulkee ensin reaktiomatkan. Sen jälkeen hän kulkee pidemmän jarrutusmatkan, koska hänen autonsa hidastuvuus on pienempi. Edellä ajava liikkuu koko ajan hitaammin kuin takana ajava. Välimatka pienenee siksi, kunnes takana ajava pysähtyy. Törmäystä ei tapahdu, jos välimatka on vähintään yhtä suuri kuin autojen kulkemien matkojen erotus.
+-**Kaava:** Autot eivät törmää, jos $d$ ja edellä ajavan pysähtymiskohta yltävät takana ajavan pysähtymiskohtaan; rajatapauksessa $d + s_1 = s_2$. Kummallekin autolle $s_\text{j} = \tfrac{1}{2}\,v_0\,t_\text{j}$ ja $t_\text{j} = \dfrac{v_0}{a}$, joten edellä ajava jarruttaa matkan $s_1 = \dfrac{v_0^2}{2a_1}$ ja takana ajava kulkee matkan $s_2 = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$. Siis $d + \dfrac{v_0^2}{2a_1} = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$, joten $d = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2} - \dfrac{v_0^2}{2a_1}$
++**Kaava:** Autot eivät törmää, jos välimatka $d$ ja edellä ajavan jarrutusmatka $s_1$ ovat yhteensä vähintään yhtä pitkät kuin takana ajavan pysähtymismatka $s_2$; rajatapauksessa $d + s_1 = s_2$. Kummallekin autolle $s_\text{j} = \tfrac{1}{2}\,v_0\,t_\text{j}$ ja $t_\text{j} = \dfrac{v_0}{a}$, joten edellä ajava jarruttaa matkan $s_1 = \dfrac{v_0^2}{2a_1}$ ja takana ajava kulkee matkan $s_2 = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$. Siis $d + \dfrac{v_0^2}{2a_1} = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$, joten $d = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2} - \dfrac{v_0^2}{2a_1}$
+ **Muunnokset:** $80\,\text{km/h} = \dfrac{80 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 22{,}22\,\text{m/s}$
+ **Sijoitus:** $$\begin{aligned} &d = 22{,}22\,\text{m/s} \cdot 1{,}0\,\text{s} \\ &+ \dfrac{(22{,}22\,\text{m/s})^2}{2 \cdot 6{,}0\,\text{m/s}^2} \\ &- \dfrac{(22{,}22\,\text{m/s})^2}{2 \cdot 9{,}0\,\text{m/s}^2} \\ &= 22{,}22\,\text{m} + 41{,}15\,\text{m} \\ &- 27{,}43\,\text{m} \\ &= 35{,}94\,\text{m} \end{aligned}$$
+ **Vastaus:** $36\,\text{m}$. Vastauksessa on kaksi merkitsevää numeroa, kuten reaktioajassa $1{,}0\,\text{s}$ ja hidastuvuuksissa.
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-12/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY4/fy4-12/exercises/exercises.json
+index 1ebd2bb3..56eb4664 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-12/exercises/exercises.json
+@@ -348,7 +348,7 @@
+     {
+       "id": "fy4-12-L3-05",
+       "level": 3,
+-      "text": "Esimerkkitilanne: pyöräilijä ajaa tasaisella nopeudella. Hän ohittaa liikennevalojen pysäytysviivan hetkellä $t = 0$. Videoanalyysillä mitattiin hänen paikkansa $x$ pysäytysviivalta laskettuna (taulukko, esimerkkiaineisto).\n\nPysäytysviivalla seisova auto lähtee liikkeelle $1{,}5\\,\\text{s}$ pyöräilijän ohituksen jälkeen. Se kiihtyy tasaisesti kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$ samaan suuntaan. Alueella on nopeusrajoitus $40\\,\\text{km/h}$.\n\na) Määritä pyöräilijän nopeus taulukosta.\n\nb) Missä paikassa auto ohittaa pyöräilijän? Milloin se tapahtuu pyöräilijän ohituksesta laskien?\n\nc) Mikä on auton nopeus ohitushetkellä? Noudattaako malli nopeusrajoitusta? Miten rajoitus muuttaisi tulosta?\n\nVastauslaatikkoon tulee osan b) ohituspaikka.",
++      "text": "Esimerkkitilanne: pyöräilijä ajaa tasaisella nopeudella. Hän ohittaa liikennevalojen pysäytysviivan hetkellä $t = 0$. Videoanalyysillä mitattiin hänen paikkansa $x$ pysäytysviivalta laskettuna (taulukko, esimerkkiaineisto).\n\nPysäytysviivalla seisova auto lähtee liikkeelle $1{,}5\\,\\text{s}$ sen jälkeen, kun pyöräilijä on ohittanut pysäytysviivan. Se kiihtyy tasaisesti kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$ samaan suuntaan. Alueella on nopeusrajoitus $40\\,\\text{km/h}$.\n\na) Määritä pyöräilijän nopeus taulukosta.\n\nb) Missä paikassa auto ohittaa pyöräilijän? Milloin se tapahtuu hetkestä $t = 0$ laskien?\n\nc) Mikä on auton nopeus ohitushetkellä? Noudattaako malli nopeusrajoitusta? Miten rajoitus muuttaisi tulosta?\n\nVastauslaatikkoon tulee osan b) ohituspaikka.",
+       "kind": [
+         "data",
+         "model"
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-12/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-12/exercises/solutions.md
+index 887ed252..bf52679c 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-12/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-12/exercises/solutions.md
+@@ -238,6 +238,6 @@ $t = \tau + t_0 = 7{,}24\,\text{s} + 1{,}5\,\text{s} = 8{,}74\,\text{s}$.
+ Ohituspaikka:
+ $x = v\,t = 6{,}0\,\text{m/s} \cdot 8{,}74\,\text{s} = 52{,}4\,\text{m}$.
+ Auton nopeus ohituksessa: $v_\text{A} = a\,\tau = 2{,}0\,\text{m/s}^2 \cdot 7{,}24\,\text{s} = 14{,}5\,\text{m/s}$.
+-**Vastaus:** Auto ohittaa pyöräilijän noin $52\,\text{m}$ päässä pysäytysviivasta, hetkellä $8{,}7\,\text{s}$ pyöräilijän ohituksesta. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa ja kiihtyvyydessä. Auton nopeus on silloin $14{,}5\,\text{m/s} \approx 52\,\text{km/h}$. Se ylittää rajoituksen $40\,\text{km/h}$. Malli ei siis noudata rajoitusta.
++**Vastaus:** Auto ohittaa pyöräilijän noin $52\,\text{m}$ päässä pysäytysviivasta, hetkellä $t = 8{,}7\,\text{s}$. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa ja kiihtyvyydessä. Auton nopeus on silloin $14{,}5\,\text{m/s} \approx 52\,\text{km/h}$. Se ylittää rajoituksen $40\,\text{km/h}$. Malli ei siis noudata rajoitusta.
+ **Mallivastaus rajoituksen vaikutuksesta:** Malli olettaa, että auto kiihtyy koko ajan samalla kiihtyvyydellä. Rajoitus $11{,}1\,\text{m/s}$ saavutetaan jo $5{,}6\,\text{s}$ kuluttua lähdöstä, ennen laskettua ohitushetkeä. Silloin kiihdytys loppuisi ja auto ajaisi tasaisella nopeudella. Ohitus tapahtuisi myöhemmin ja kauempana kuin laskettu $52\,\text{m}$. Auto on silti pyöräilijää nopeampi ($11{,}1\,\text{m/s} > 6{,}0\,\text{m/s}$), joten se ohittaa lopulta.
+ **Järkevyys:** Auto on liikkunut $$\begin{aligned} &\tfrac12 \cdot 2{,}0\,\text{m/s}^2 \cdot (7{,}24\,\text{s})^2 \\ &= 52{,}4\,\text{m} \end{aligned}$$. Se on sama kuin pyöräilijän paikka, joten paikat täsmäävät. Auton nopeus $14{,}5\,\text{m/s}$ on suurempi kuin pyöräilijän $6{,}0\,\text{m/s}$, kuten ohituksessa pitää.
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/solutions.md
+index 4cc8ea51..585f7528 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-16/exercises/solutions.md
+@@ -65,7 +65,7 @@ a vasen
+ **Muunnokset:** Kaikki suureet ovat SI-yksiköissä. Muunnoksia ei tarvita. Massa supistuu pois.
+ **Sijoitus:** $s = \dfrac{(6{,}0\,\text{m/s})^2}{2\cdot 0{,}080\cdot 9{,}81\,\text{m/s}^2} = \dfrac{36\,\text{m}^2/\text{s}^2}{1{,}5696\,\text{m/s}^2} = 22{,}94\,\text{m}$
+ **Vastaus:** $23\,\text{m}$. Vastauksessa on kaksi merkitsevää numeroa, kuten lähtöarvoissa (nopeudessa $6{,}0\,\text{m/s}$ ja kitkakertoimessa $0{,}080$).
+-**Järkevyys:** Hidastuvuus on $\mu g \approx 0{,}8\,\text{m/s}^2$. Pysähtyminen kestää noin $6\,\text{s} : 0{,}8 \approx 7{,}5\,\text{s}$. Keskinopeus on $3\,\text{m/s}$, joten matka on noin $23\,\text{m}$. Pulkkamäen tasaisella tämä on tavallinen liukumismatka.
++**Järkevyys:** Hidastuvuus on $\mu g \approx 0{,}8\,\text{m/s}^2$. Pysähtyminen kestää noin $6\,\text{m/s} : 0{,}8\,\text{m/s}^2 \approx 7{,}5\,\text{s}$. Keskinopeus on $3\,\text{m/s}$, joten matka on noin $23\,\text{m}$. Pulkkamäen tasaisella tämä on tavallinen liukumismatka.
+ 
+ ## fy4-16-L1-05
+ **Annettu:** $\mu = 0{,}15$, nopeus on vakio, ilmanvastus jätetään huomiotta
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/exercises.json
+index 0ebb98ee..7f0eabc8 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-17/exercises/exercises.json
+@@ -209,7 +209,7 @@
+     {
+       "id": "fy4-17-L2-06",
+       "level": 2,
+-      "text": "Laiva siirtyy joesta mereen. Joessa vesi on makeaa ja meressä suolaista. Meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$, eli hieman suurempi kuin makean veden tiheys. Laivan massa lasteineen ei muutu. Mitä laivan syväykselle tapahtuu?",
++      "text": "Laiva siirtyy joesta mereen. Joessa vesi on makeaa ja meressä suolaista. Meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$, eli hieman suurempi kuin makean veden tiheys. Laivan massa lasteineen ei muutu. Mitä laivan syväykselle tapahtuu? Syväys tarkoittaa sitä, kuinka syvällä laivan pohja on veden pinnan alapuolella.",
+       "kind": [
+         "concept",
+         "reasoning"
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-3/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY4/fy4-3/exercises/exercises.json
+index 4f66548f..b8b9f259 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-3/exercises/exercises.json
+@@ -137,7 +137,7 @@
+     {
+       "id": "fy4-3-L2-02",
+       "level": 2,
+-      "text": "Uimari ui suoraan vaakasuunnassa tasaisella nopeudella. Hänen painonsa on $720\\,\\text{N}$, ja veden noste on yhtä suuri. Hän työntää käsillään ja jaloillaan vettä taaksepäin keskimäärin $65\\,\\text{N}$:n voimalla. Kuinka suuri on veden vastus uimariin keskimäärin?",
++      "text": "Uimari ui suoraan vaakasuunnassa tasaisella nopeudella. Hänen painonsa on $720\\,\\text{N}$. Vesi nostaa häntä ylöspäin yhtä suurella voimalla. Tämän voiman nimi on noste. Hän työntää käsillään ja jaloillaan vettä taaksepäin keskimäärin $65\\,\\text{N}$:n voimalla. Kuinka suuri on veden vastus uimariin keskimäärin?",
+       "answer": 65,
+       "unit": "N",
+       "tolerance": 0.02
+@@ -347,7 +347,7 @@
+     {
+       "id": "fy4-3-L3-01",
+       "level": 3,
+-      "text": "Kuumailmapallo laskeutuu suoraan alas tasaisella nopeudella. Pallon, sen sisällä olevan kuuman ilman, korin ja matkustajien yhteinen paino on $4{,}62\\,\\text{kN}$. Ympäröivän ilman noste on $4{,}35\\,\\text{kN}$.\n\nKuinka suuri on ilmanvastus palloon, ja mihin suuntaan se osoittaa? Vastaa suuruus kilonewtoneina ja kerro suunta sanoin. Vain suuruus tarkistetaan.",
++      "text": "Kuumailmapallo laskeutuu suoraan alas tasaisella nopeudella. Pallon, sen sisällä olevan kuuman ilman, korin ja matkustajien yhteinen paino on $4{,}62\\,\\text{kN}$. Ympäröivä ilma myös nostaa palloa ylöspäin. Tämän voiman nimi on noste, ja sen suuruus on $4{,}35\\,\\text{kN}$.\n\nKuinka suuri on ilmanvastus palloon, ja mihin suuntaan se osoittaa? Vastaa suuruus kilonewtoneina ja kerro suunta sanoin. Vain suuruus tarkistetaan.",
+       "answer": 0.27,
+       "unit": "kN",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-4/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY4/fy4-4/exercises/exercises.json
+index f7c258d2..43609378 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-4/exercises/exercises.json
+@@ -211,7 +211,7 @@
+         "graph",
+         "experiment"
+       ],
+-      "text": "Kärryä vedettiin vaakasuoralla radalla joka kerta samalla vaakasuoralla voimalla. Kärryn massaa $m$ muutettiin lisäämällä siihen punnuksia. Jokaisella massalla mitattiin kiihtyvyys $a$. Kitka oli pieni, ja se jätetään huomiotta. Taulukko on esimerkkiaineisto.\n\na) Laske jokaiselle massalle käänteisluku $1/m$ ja piirrä $(1/m, a)$-kuvaaja. Sovita pisteisiin suora origon kautta ja määritä sen kulmakerroin. Mitä kulmakerroin kertoo?\n\nb) Mitkä suureet piti pitää vakioina, jotta mittaus on oikeudenmukainen? Kirjoita vastauslaatikkoon vetävän voiman suuruus.",
++      "text": "Kärryä vedettiin vaakasuoralla radalla joka kerta samalla vaakasuoralla voimalla. Kärryn massaa $m$ muutettiin lisäämällä siihen punnuksia. Jokaisella massalla mitattiin kiihtyvyys $a$. Kitka oli pieni, ja se jätetään huomiotta. Taulukko on esimerkkiaineisto.\n\na) Laske jokaiselle massalle käänteisluku $1/m$ ja piirrä $(1/m, a)$-kuvaaja. Sovita pisteisiin suora origon kautta ja määritä sen kulmakerroin. Mitä kulmakerroin kertoo?\n\nb) Mitkä suureet piti pitää vakioina, jotta mittaus on reilu eli tulokseen vaikuttaa vain tutkittava suure? Kirjoita vastauslaatikkoon vetävän voiman suuruus.",
+       "answer": 1.2,
+       "unit": "N",
+       "tolerance": 0.04,
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-7/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-7/exercises/solutions.md
+index 0a26eb0f..7d8c8e44 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-7/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-7/exercises/solutions.md
+@@ -93,7 +93,7 @@
+ **Kysytty:** henkilöauton nopeus $v_1$ yksikössä $\text{km/h}$, kun liike-energiat ovat yhtä suuret
+ **Periaate:** Liike-energia on verrannollinen massaan ja nopeuden neliöön. Kevyemmän auton pitää ajaa nopeammin. Nopeus on kuitenkin kaavassa toisessa potenssissa, joten kymmenkertainen massa korvautuu vain $\sqrt{10}$-kertaisella nopeudella.
+ **Kaava:** $\tfrac{1}{2}\,m_1 v_1^2 = \tfrac{1}{2}\,m_2 v_2^2$, joten $v_1^2 = \dfrac{m_2}{m_1}\,v_2^2$ ja $v_1 = v_2\sqrt{\dfrac{m_2}{m_1}}$
+-**Muunnokset:** Kaavassa on vain massojen suhde, ja nopeus kerrotaan sillä. Tonneja ei siis tarvitse muuttaa kilogrammoiksi eikä nopeutta yksikköön $\text{m/s}$. Yksiköt säilyvät.
++**Muunnokset:** Kaavassa on vain massojen suhde, ja nopeus kerrotaan sen neliöjuurella. Tonneja ei siis tarvitse muuttaa kilogrammoiksi eikä nopeutta yksikköön $\text{m/s}$. Yksiköt säilyvät.
+ **Sijoitus:** $v_1 = 40{,}0\,\text{km/h} \cdot \sqrt{\dfrac{12{,}0\,\text{t}}{1{,}20\,\text{t}}} = 40{,}0\,\text{km/h} \cdot \sqrt{10{,}0} \approx 126{,}5\,\text{km/h}$
+ **Vastaus:** $126\,\text{km/h}$. Vastauksessa on kolme merkitsevää numeroa kuten lähtötiedoissa.
+ **Järkevyys:** Tarkistus jouleina: $40{,}0\,\text{km/h} = 11{,}11\,\text{m/s}$ ja $126{,}5\,\text{km/h} = 35{,}14\,\text{m/s}$, joten $\tfrac{1}{2} \cdot 12\,000\,\text{kg} \cdot (11{,}11\,\text{m/s})^2 \approx 741\,\text{kJ}$ ja $\tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (35{,}14\,\text{m/s})^2 \approx 741\,\text{kJ}$. Kaupunkivauhtinen kuorma-auto kantaa siis yhtä paljon liike-energiaa kuin moottoritienopeutta hieman ylittävä henkilöauto.
+@@ -355,7 +355,7 @@ $$\begin{aligned} v_1 &= 80 \cdot 1000\,\text{m} : 3600\,\text{s} \\ &= 22{,}22\
+ $$\begin{aligned} v_2 &= 92 \cdot 1000\,\text{m} : 3600\,\text{s} \\ &= 25{,}55\ldots\,\text{m/s} \end{aligned}$$
+ **Sijoitus:** Kohta a): $80\,\text{km/h}$:n teillä enintään rajoituksen mukaista nopeutta ajaa $100\,\% - 62{,}0\,\% = 38{,}0\,\%$ ajoneuvoista. Enintään $10\,\text{km/h}$ ylinopeutta ajaa $62{,}0\,\% - 13{,}8\,\% = 48{,}2\,\%$. Yli $10\,\text{km/h}$ ylinopeutta ajaa $13{,}8\,\%$ eli noin joka seitsemäs ajoneuvo.
+ 
+-Suurin ryhmä, lähes puolet ajoneuvoista, ajaa siis enintään $10\,\text{km/h}$ yli rajoituksen. Yli puolet ajoneuvoista ylittää rajoituksen. Siksi keskinopeus $82{,}3\,\text{km/h}$ on rajoitusta suurempi.
++Suurin ryhmä, lähes puolet ajoneuvoista, ajaa siis enintään $10\,\text{km/h}$ yli rajoituksen. Yli puolet ajoneuvoista ylittää rajoituksen. Myös keskinopeus $82{,}3\,\text{km/h}$ on rajoitusta suurempi.
+ $100\,\text{km/h}$:n teillä samat osuudet ovat $100\,\% - 39{,}8\,\% = 60{,}2\,\%$, $39{,}8\,\% - 8{,}1\,\% = 31{,}7\,\%$ ja $8{,}1\,\%$. Keskinopeus $96{,}3\,\text{km/h}$ on rajoitusta pienempi. Jakauma on siis rajoitukseen verrattuna alempana. Taulukossa on vain keskiarvo ja kaksi osuutta. Jakauman tarkkaa muotoa näiden rajojen välillä siitä ei voi lukea.
+ Kohta b):
+ $$\begin{aligned} E_\text{k,1} &= \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot (22{,}22\ldots\,\text{m/s})^2 \\ &\approx 370\,370\,\text{J} \\ &\approx 0{,}37\,\text{MJ} \end{aligned}$$
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-7/meta.json b/fysiikkalabra/content/fi-easy/FY4/fy4-7/meta.json
+index a22c45dc..b5885086 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-7/meta.json
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-7/meta.json
+@@ -22,7 +22,7 @@
+     },
+     {
+       "term": "potentiaalienergia",
+-      "explain": "Energiaa, joka kappaleella on korkeuden takia. Sen arvo riippuu siitä, mihin nollataso valitaan."
++      "explain": "Energiaa, joka kappaleella on korkeuden takia tai jousella venytyksen tai puristuksen takia. Korkeuteen liittyvän energian arvo riippuu siitä, mihin nollataso valitaan."
+     },
+     {
+       "term": "mekaaninen energia",
+diff --git a/fysiikkalabra/content/fi-easy/FY4/fy4-9/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY4/fy4-9/exercises/solutions.md
+index 15384350..49969483 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/fy4-9/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/fy4-9/exercises/solutions.md
+@@ -190,13 +190,13 @@ Väite, jonka mukaan liikemäärä osoittaa aina valittuun positiiviseen suuntaa
+ 
+ ## fy4-9-L3-05
+ **Annettu:** pallon massa $m = 0{,}60\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$. Ajat taulukosta (esimerkkiaineisto): irrotus $0{,}000\,\text{s}$, osuma lattiaan $0{,}500\,\text{s}$, lähtö lattiasta $0{,}512\,\text{s}$, ylin kohta $0{,}912\,\text{s}$. Ilmanvastus jätetään huomiotta
+-**Kysytty:** b) lattian palloon kohdistama keskimääräinen voima $N_\text{ka}$ yksikössä $\text{N}$; a) nopeudet ennen osumaa ja kimpoamisen jälkeen; c) savipallon vertailuvoima ja selitys
++**Kysytty:** b) lattian palloon kohdistama keskimääräinen voima $N_\text{ka}$ yksikössä $\text{N}$; a) nopeudet ennen osumaa ja kimpoamisen jälkeen; c) lattialle jäävän pallon vertailuvoima ja selitys
+ **Periaate:** Ilmassa pallon kiihtyvyys on $g$ alaspäin. Nopeus ennen osumaa saadaan putoamisajasta. Nopeus kimpoamisen jälkeen saadaan nousuajasta, koska pallo on ylimmässä kohdassa levossa. Positiivinen suunta on ylös. Kosketuksen aikana palloon vaikuttavat lattian voima $N$ ylöspäin ja paino $G = mg$ alaspäin, joten kokonaisvoima on $N - G$. Impulssiperiaatteen mukaan kokonaisvoiman impulssi on yhtä suuri kuin pallon liikemäärän muutos.
+ **Kaava:** Tasaisesti kiihtyvässä liikkeessä $v = v_0 + at$, ja tässä $a = -g$. Putoamisessa $v_1 = -g\,t_\text{putoaminen}$. Nousussa ylimpään kohtaan $0 = v_2 - g\,t_\text{nousu}$, joten $v_2 = g\,t_\text{nousu}$. Impulssiperiaatteesta $I = \Delta p$, $I = \Sigma F\,\Delta t$, $\Sigma F = N_\text{ka} - mg$ ja $p = mv$ saadaan $(N_\text{ka} - mg)\,\Delta t = mv_2 - mv_1$, joten $N_\text{ka} = mg + \dfrac{m(v_2 - v_1)}{\Delta t}$
+ **Muunnokset:** Putoamisaika on $0{,}500\,\text{s}$, kosketusaika $\Delta t = 0{,}512\,\text{s} - 0{,}500\,\text{s} = 0{,}012\,\text{s}$ ja nousuaika $0{,}912\,\text{s} - 0{,}512\,\text{s} = 0{,}400\,\text{s}$.
+-**Sijoitus:** a) $v_1 = -9{,}81\,\text{m/s}^2 \cdot 0{,}500\,\text{s} = -4{,}905\,\text{m/s}$ ja $v_2 = 9{,}81\,\text{m/s}^2 \cdot 0{,}400\,\text{s} = 3{,}924\,\text{m/s}$. b) Liikemäärän muutos on $$\begin{aligned} &m(v_2 - v_1) \\ &= 0{,}60\,\text{kg} \\ &\cdot (3{,}924 + 4{,}905)\,\text{m/s} \\ &= 5{,}297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, ja paino on $mg = 0{,}60\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 5{,}886\,\text{N}$. Siis $N_\text{ka} = 5{,}886\,\text{N} + \dfrac{5{,}297\,\text{N}\cdot\text{s}}{0{,}012\,\text{s}} = 5{,}886\,\text{N} + 441{,}5\,\text{N} = 447{,}3\,\text{N}$. c) Savipallolle $v_2 = 0$, joten $$\begin{aligned} &N_\text{ka} = 5{,}886\,\text{N} \\ &+ \dfrac{0{,}60\,\text{kg} \cdot 4{,}905\,\text{m/s}}{0{,}012\,\text{s}} \\ &= 5{,}886\,\text{N} + 245{,}3\,\text{N} \\ &= 251{,}1\,\text{N} \end{aligned}$$.
+-**Vastaus:** b) $4{,}5 \cdot 10^2\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $0{,}60\,\text{kg}$ ja kosketusajassa $0{,}012\,\text{s}$. Nopeudet ovat a-kohdassa $-4{,}9\,\text{m/s}$ ja $+3{,}9\,\text{m/s}$. C-kohdan savipallolle voima on $2{,}5 \cdot 10^2\,\text{N}$.
+-**Järkevyys:** Paino $5{,}9\,\text{N}$ on vain noin $1{,}3\,\%$ lattian voimasta. Pallo putosi noin $1{,}2\,\text{m}$ ja nousi noin $0{,}78\,\text{m}$, mikä sopii koripallolle. Selitys c): savipallon liikemäärän muutos on $2{,}9\,\text{kg}\cdot\text{m/s}$. Kimpoavan pallon liikemäärä muuttuu lisäksi ylöspäin arvoon $+2{,}4\,\text{kg}\cdot\text{m/s}$. Sen muutos $5{,}3\,\text{kg}\cdot\text{m/s}$ on siis suurempi, ja samassa ajassa tarvitaan suurempi voima.
++**Sijoitus:** a) $v_1 = -9{,}81\,\text{m/s}^2 \cdot 0{,}500\,\text{s} = -4{,}905\,\text{m/s}$ ja $v_2 = 9{,}81\,\text{m/s}^2 \cdot 0{,}400\,\text{s} = 3{,}924\,\text{m/s}$. b) Liikemäärän muutos on $$\begin{aligned} &m(v_2 - v_1) \\ &= 0{,}60\,\text{kg} \\ &\cdot (3{,}924 + 4{,}905)\,\text{m/s} \\ &= 5{,}297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, ja paino on $mg = 0{,}60\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 5{,}886\,\text{N}$. Siis $N_\text{ka} = 5{,}886\,\text{N} + \dfrac{5{,}297\,\text{N}\cdot\text{s}}{0{,}012\,\text{s}} = 5{,}886\,\text{N} + 441{,}5\,\text{N} = 447{,}3\,\text{N}$. c) Lattialle jäävälle pallolle $v_2 = 0$, joten $$\begin{aligned} &N_\text{ka} = 5{,}886\,\text{N} \\ &+ \dfrac{0{,}60\,\text{kg} \cdot 4{,}905\,\text{m/s}}{0{,}012\,\text{s}} \\ &= 5{,}886\,\text{N} + 245{,}3\,\text{N} \\ &= 251{,}1\,\text{N} \end{aligned}$$.
++**Vastaus:** b) $4{,}5 \cdot 10^2\,\text{N}$. Vastauksessa on kaksi merkitsevää numeroa, kuten massassa $0{,}60\,\text{kg}$ ja kosketusajassa $0{,}012\,\text{s}$. Nopeudet ovat a-kohdassa $-4{,}9\,\text{m/s}$ ja $+3{,}9\,\text{m/s}$. C-kohdan lattialle jäävälle pallolle voima on $2{,}5 \cdot 10^2\,\text{N}$.
++**Järkevyys:** Paino $5{,}9\,\text{N}$ on vain noin $1{,}3\,\%$ lattian voimasta. Pallo putosi noin $1{,}2\,\text{m}$ ja nousi noin $0{,}78\,\text{m}$, mikä sopii koripallolle. Selitys c): lattialle jäävän pallon liikemäärän muutos on $2{,}9\,\text{kg}\cdot\text{m/s}$. Kimpoavan pallon liikemäärä muuttuu lisäksi ylöspäin arvoon $+2{,}4\,\text{kg}\cdot\text{m/s}$. Sen muutos $5{,}3\,\text{kg}\cdot\text{m/s}$ on siis suurempi, ja samassa ajassa tarvitaan suurempi voima.
+ 
+ ## fy4-9-L1-09
+ **Kysytty:** keskimääräisen voiman $F_\text{ka}$ suuruusluokka, kun katto pysäyttää $20\,\text{g}$:n raekiven nopeudesta $20\,\text{m/s}$ ajassa $1{,}0\,\text{ms}$
+diff --git a/fysiikkalabra/content/fi-easy/FY4/koe/solutions.md b/fysiikkalabra/content/fi-easy/FY4/koe/solutions.md
+index 7dd77e1a..7166c4ca 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/koe/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY4/koe/solutions.md
+@@ -305,7 +305,7 @@ Sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän, koska $\Delta v = \
+ 
+ ### Yleisiä virheitä
+ - Liike-energian oletetaan säilyvän, jolloin yhteiseksi nopeudeksi saadaan väärä arvo.
+-- Vaunun B voimaksi lasketaan vaunun A alkuperäisen liikemäärän muutos koko liikemäärästä.
++- Vaunun B voimaa laskettaessa liikemäärän muutokseksi otetaan vaunun A koko alkuperäinen liikemäärä.
+ - Nopeuden muutosten erosta päätellään, että raskaampi vaunu kohdisti suuremman voiman.
+ - Tonneja ei muunneta kilogrammoiksi energian laskussa.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY4/sovella/tasks.json b/fysiikkalabra/content/fi-easy/FY4/sovella/tasks.json
+index 3a29aedf..12900942 100644
+--- a/fysiikkalabra/content/fi-easy/FY4/sovella/tasks.json
++++ b/fysiikkalabra/content/fi-easy/FY4/sovella/tasks.json
+@@ -284,7 +284,7 @@
+           "id": "d",
+           "kind": "word",
+           "points": 4,
+-          "text": "Toinen ohjaaja väittää: ”Painava laskija ei tule yhtään nopeammin, koska kitkakin kasvaa massan mukana.” Arvioi kummankin ohjaajan mallia. Minkä ohjaajan arvion mukaan jarru kannattaa mitoittaa?",
++          "text": "Toinen ohjaaja väittää: ”Painava laskija ei tule yhtään nopeammin, koska kitkakin kasvaa massan mukana.” Arvioi kummankin ohjaajan mallia. Minkä ohjaajan arvion mukaan jarru kannattaa mitoittaa eli suunnitella riittävän vahvaksi?",
+           "criteria": [
+             {
+               "text": "Näytin laskulla: jos koko vastusvoima olisi verrannollinen massaan, massa supistuisi. Nopeus olisi sama $11{,}2\\,\\text{m/s}$ kuin kevyellä laskijalla.",
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-1/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-1/exercises/solutions.md
+index 2d015910..afc0776d 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-1/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-1/exercises/solutions.md
+@@ -51,7 +51,7 @@
+ 
+ ## fy4-1-L2-01
+ **Annettu:** $v = 90\,\text{km/h}$, $\Delta t = 12\,\text{s}$; liike on tasaista ja suoraa
+-**Kysytty:** siirtymä $\Delta x$ metreinä; auto ajaa suoraa tietä yhteen suuntaan, joten matka $s = v\,\Delta t$ on yhtä suuri
++**Kysytty:** siirtymä $\Delta x$ metreinä; auto ajaa suoraa tietä yhteen suuntaan, joten matka $s = v\,\Delta t$ on yhtä suuri kuin siirtymä
+ **Periaate:** Auto ajaa tasaisella nopeudella suoraa tietä yhteen suuntaan, joten siirtymä on nopeus kertaa aika. Nopeus ja aika on ensin saatava samaan yksikköjärjestelmään, jotta tulos tulee metreinä.
+ **Kaava:** $v = \dfrac{\Delta x}{\Delta t}$, joten $\Delta x = v\,\Delta t$
+ **Muunnokset:** Yksi $\text{km/h}$ on $\dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3{,}6}\,\text{m/s}$, joten $90\,\text{km/h} = \dfrac{90}{3{,}6}\,\text{m/s} = 25\,\text{m/s}$.
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-10/inquiry.json b/fysiikkalabra/content/fi/FY4/fy4-10/inquiry.json
+index 40a962bd..1447fcb9 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-10/inquiry.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-10/inquiry.json
+@@ -303,7 +303,7 @@
+      {
+       "text": "Sekä liikemäärä että liike-energia säilyvät, ja massat ratkaisevat vaunujen nopeudet.",
+       "correct": true,
+-      "feedback": "Oikein. Mallin arvoissa $p_\\text{kok}' = 0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k}' = 0{,}072\\,\\text{J}$ joka rivillä. Kevyempi vaunu 2 lähtee nopeammin kuin vaunu 1 tuli ($0{,}80\\,\\text{m/s}$), samanmassainen vaihtaa nopeutta, ja raskaampi saa vaunun 1 kimpoamaan takaisin ($v_1' = -0{,}12\\,\\text{m/s}$)."
++      "feedback": "Oikein. Mallin arvoissa $p_\\text{kok}' = 0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k}' = 0{,}072\\,\\text{J}$ joka rivillä. Kevyempi vaunu 2 lähtee nopeammin kuin vaunu 1 tuli ($0{,}80\\,\\text{m/s}$), samanmassaiset vaunut vaihtavat nopeudet keskenään, ja raskaampi saa vaunun 1 kimpoamaan takaisin ($v_1' = -0{,}12\\,\\text{m/s}$)."
+      },
+      {
+       "text": "Vaunu 1 pysähtyy aina, ja koko liikemäärä siirtyy vaunulle 2 massasta riippumatta.",
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-11/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-11/exercises/solutions.md
+index 919a1556..70902ad8 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-11/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-11/exercises/solutions.md
+@@ -203,7 +203,7 @@ Järkevyys: esimerkiksi $75\,\text{kg}$:n nukelle kokeessa A $\Delta v = 25 : 3{
+ **Annettu:** molempien nopeus $v_0 = 80\,\text{km/h}$, edellä ajavan hidastuvuus $a_1 = 9{,}0\,\text{m/s}^2$, takana ajavan hidastuvuus $a_2 = 6{,}0\,\text{m/s}^2$ ja reaktioaika $t_\text{r} = 1{,}0\,\text{s}$
+ **Kysytty:** pienin välimatka $d$ yksikössä $\text{m}$
+ **Periaate:** Edellä ajava auto alkaa jarruttaa heti ja pysähtyy jarrutusmatkansa päähän. Takana ajava kulkee ensin reaktiomatkan ja sitten pidemmän jarrutusmatkan, koska sen hidastuvuus on pienempi. Edellä ajava liikkuu koko ajan hitaammin kuin takana ajava, joten välimatka pienenee, kunnes takana ajava pysähtyy. Törmäystä ei tapahdu, jos välimatka on vähintään yhtä suuri kuin autojen kulkemien matkojen erotus.
+-**Kaava:** Autot eivät törmää, jos $d$ ja edellä ajavan pysähtymiskohta yltävät takana ajavan pysähtymiskohtaan; rajatapauksessa $d + s_1 = s_2$. Kummallekin autolle $s_\text{j} = \tfrac{1}{2}\,v_0\,t_\text{j}$ ja $t_\text{j} = \dfrac{v_0}{a}$, joten edellä ajava jarruttaa matkan $s_1 = \dfrac{v_0^2}{2a_1}$ ja takana ajava kulkee matkan $s_2 = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$. Siis $d + \dfrac{v_0^2}{2a_1} = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$, joten $d = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2} - \dfrac{v_0^2}{2a_1}$
++**Kaava:** Autot eivät törmää, jos välimatka $d$ ja edellä ajavan jarrutusmatka $s_1$ ovat yhteensä vähintään yhtä pitkät kuin takana ajavan pysähtymismatka $s_2$; rajatapauksessa $d + s_1 = s_2$. Kummallekin autolle $s_\text{j} = \tfrac{1}{2}\,v_0\,t_\text{j}$ ja $t_\text{j} = \dfrac{v_0}{a}$, joten edellä ajava jarruttaa matkan $s_1 = \dfrac{v_0^2}{2a_1}$ ja takana ajava kulkee matkan $s_2 = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$. Siis $d + \dfrac{v_0^2}{2a_1} = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2}$, joten $d = v_0\,t_\text{r} + \dfrac{v_0^2}{2a_2} - \dfrac{v_0^2}{2a_1}$
+ **Muunnokset:** $80\,\text{km/h} = \dfrac{80 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 22{,}22\,\text{m/s}$
+ **Sijoitus:** $$\begin{aligned} &d = 22{,}22\,\text{m/s} \cdot 1{,}0\,\text{s} \\ &+ \dfrac{(22{,}22\,\text{m/s})^2}{2 \cdot 6{,}0\,\text{m/s}^2} \\ &- \dfrac{(22{,}22\,\text{m/s})^2}{2 \cdot 9{,}0\,\text{m/s}^2} \\ &= 22{,}22\,\text{m} + 41{,}15\,\text{m} \\ &- 27{,}43\,\text{m} \\ &= 35{,}94\,\text{m} \end{aligned}$$
+ **Vastaus:** $36\,\text{m}$, kaksi merkitsevää numeroa kuten reaktioajassa $1{,}0\,\text{s}$ ja hidastuvuuksissa.
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-12/exercises/exercises.json b/fysiikkalabra/content/fi/FY4/fy4-12/exercises/exercises.json
+index 82260e3f..11b38fc5 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-12/exercises/exercises.json
+@@ -348,7 +348,7 @@
+     {
+       "id": "fy4-12-L3-05",
+       "level": 3,
+-      "text": "Esimerkkitilanne: pyöräilijä ajaa tasaisella nopeudella ja ohittaa liikennevalojen pysäytysviivan hetkellä $t = 0$. Videoanalyysillä mitattiin hänen paikkansa $x$ pysäytysviivalta laskettuna (taulukko, esimerkkiaineisto).\n\nPysäytysviivalla seisova auto lähtee liikkeelle $1{,}5\\,\\text{s}$ pyöräilijän ohituksen jälkeen ja kiihtyy tasaisesti kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$ samaan suuntaan. Alueella on nopeusrajoitus $40\\,\\text{km/h}$.\n\na) Määritä pyöräilijän nopeus taulukosta.\n\nb) Missä paikassa auto ohittaa pyöräilijän ja milloin pyöräilijän ohituksesta laskien?\n\nc) Mikä on auton nopeus ohitushetkellä ja noudattaako malli nopeusrajoitusta? Miten rajoitus muuttaisi tulosta?\n\nVastauslaatikkoon tulee osan b) ohituspaikka.",
++      "text": "Esimerkkitilanne: pyöräilijä ajaa tasaisella nopeudella ja ohittaa liikennevalojen pysäytysviivan hetkellä $t = 0$. Videoanalyysillä mitattiin hänen paikkansa $x$ pysäytysviivalta laskettuna (taulukko, esimerkkiaineisto).\n\nPysäytysviivalla seisova auto lähtee liikkeelle $1{,}5\\,\\text{s}$ sen jälkeen, kun pyöräilijä on ohittanut pysäytysviivan, ja kiihtyy tasaisesti kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$ samaan suuntaan. Alueella on nopeusrajoitus $40\\,\\text{km/h}$.\n\na) Määritä pyöräilijän nopeus taulukosta.\n\nb) Missä paikassa auto ohittaa pyöräilijän ja milloin hetkestä $t = 0$ laskien?\n\nc) Mikä on auton nopeus ohitushetkellä ja noudattaako malli nopeusrajoitusta? Miten rajoitus muuttaisi tulosta?\n\nVastauslaatikkoon tulee osan b) ohituspaikka.",
+       "kind": [
+         "data",
+         "model"
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-12/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-12/exercises/solutions.md
+index 22c0b31e..8bb4b746 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-12/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-12/exercises/solutions.md
+@@ -238,6 +238,6 @@ $t = \tau + t_0 = 7{,}24\,\text{s} + 1{,}5\,\text{s} = 8{,}74\,\text{s}$.
+ Ohituspaikka:
+ $x = v\,t = 6{,}0\,\text{m/s} \cdot 8{,}74\,\text{s} = 52{,}4\,\text{m}$.
+ Auton nopeus ohituksessa: $v_\text{A} = a\,\tau = 2{,}0\,\text{m/s}^2 \cdot 7{,}24\,\text{s} = 14{,}5\,\text{m/s}$.
+-**Vastaus:** Auto ohittaa pyöräilijän noin $52\,\text{m}$ päässä pysäytysviivasta, hetkellä $8{,}7\,\text{s}$ pyöräilijän ohituksesta; kaksi merkitsevää numeroa kuten nopeus ja kiihtyvyys. Auton nopeus on silloin $14{,}5\,\text{m/s} \approx 52\,\text{km/h}$, mikä ylittää rajoituksen $40\,\text{km/h}$. Malli ei siis noudata rajoitusta.
++**Vastaus:** Auto ohittaa pyöräilijän noin $52\,\text{m}$ päässä pysäytysviivasta, hetkellä $t = 8{,}7\,\text{s}$; kaksi merkitsevää numeroa kuten nopeus ja kiihtyvyys. Auton nopeus on silloin $14{,}5\,\text{m/s} \approx 52\,\text{km/h}$, mikä ylittää rajoituksen $40\,\text{km/h}$. Malli ei siis noudata rajoitusta.
+ **Mallivastaus rajoituksen vaikutuksesta:** Malli olettaa, että auto kiihtyy koko ajan samalla kiihtyvyydellä. Rajoitus $11{,}1\,\text{m/s}$ saavutetaan jo $5{,}6\,\text{s}$ kuluttua lähdöstä, ennen laskettua ohitushetkeä, joten kiihdytys loppuisi ja auto ajaisi tasaisella nopeudella. Silloin ohitus tapahtuisi myöhemmin ja kauempana kuin laskettu $52\,\text{m}$, mutta auto on silti pyöräilijää nopeampi ($11{,}1\,\text{m/s} > 6{,}0\,\text{m/s}$), joten se ohittaa lopulta.
+ **Järkevyys:** Auto on liikkunut $$\begin{aligned} &\tfrac12 \cdot 2{,}0\,\text{m/s}^2 \cdot (7{,}24\,\text{s})^2 \\ &= 52{,}4\,\text{m} \end{aligned}$$, sama kuin pyöräilijän paikka, joten paikat täsmäävät. Auton nopeus $14{,}5\,\text{m/s}$ on suurempi kuin pyöräilijän $6{,}0\,\text{m/s}$, kuten ohituksessa pitää.
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-16/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-16/exercises/solutions.md
+index 93a7834a..77414db2 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-16/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-16/exercises/solutions.md
+@@ -65,7 +65,7 @@ a vasen
+ **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Massa supistuu pois.
+ **Sijoitus:** $s = \dfrac{(6{,}0\,\text{m/s})^2}{2\cdot 0{,}080\cdot 9{,}81\,\text{m/s}^2} = \dfrac{36\,\text{m}^2/\text{s}^2}{1{,}5696\,\text{m/s}^2} = 22{,}94\,\text{m}$
+ **Vastaus:** $23\,\text{m}$, kaksi merkitsevää numeroa kuten nopeudessa $6{,}0\,\text{m/s}$ ja kitkakertoimessa $0{,}080$.
+-**Järkevyys:** Hidastuvuus on $\mu g \approx 0{,}8\,\text{m/s}^2$, joten pysähtyminen kestää noin $6\,\text{s} : 0{,}8 \approx 7{,}5\,\text{s}$, ja keskinopeudella $3\,\text{m/s}$ matka on noin $23\,\text{m}$. Pulkkamäen tasaisella tämä on tavallinen liukumismatka.
++**Järkevyys:** Hidastuvuus on $\mu g \approx 0{,}8\,\text{m/s}^2$, joten pysähtyminen kestää noin $6\,\text{m/s} : 0{,}8\,\text{m/s}^2 \approx 7{,}5\,\text{s}$, ja keskinopeudella $3\,\text{m/s}$ matka on noin $23\,\text{m}$. Pulkkamäen tasaisella tämä on tavallinen liukumismatka.
+ 
+ ## fy4-16-L1-05
+ **Annettu:** $\mu = 0{,}15$, nopeus on vakio, ilmanvastus jätetään huomiotta
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-7/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-7/exercises/solutions.md
+index f80be06a..14e23260 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-7/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-7/exercises/solutions.md
+@@ -93,7 +93,7 @@
+ **Kysytty:** henkilöauton nopeus $v_1$ yksikössä $\text{km/h}$, kun liike-energiat ovat yhtä suuret
+ **Periaate:** Liike-energia on verrannollinen massaan ja nopeuden neliöön. Kevyemmän auton on ajettava nopeammin, mutta koska nopeus on toisessa potenssissa, kymmenkertainen massa korvautuu vain $\sqrt{10}$-kertaisella nopeudella.
+ **Kaava:** $\tfrac{1}{2}\,m_1 v_1^2 = \tfrac{1}{2}\,m_2 v_2^2$, joten $v_1^2 = \dfrac{m_2}{m_1}\,v_2^2$ ja $v_1 = v_2\sqrt{\dfrac{m_2}{m_1}}$
+-**Muunnokset:** Kaavassa on vain massojen suhde ja nopeus kerrotaan sillä, joten tonneja ei tarvitse muuttaa kilogrammoiksi eikä nopeutta yksikköön $\text{m/s}$: yksiköt säilyvät.
++**Muunnokset:** Kaavassa on vain massojen suhde ja nopeus kerrotaan sen neliöjuurella, joten tonneja ei tarvitse muuttaa kilogrammoiksi eikä nopeutta yksikköön $\text{m/s}$: yksiköt säilyvät.
+ **Sijoitus:** $v_1 = 40{,}0\,\text{km/h} \cdot \sqrt{\dfrac{12{,}0\,\text{t}}{1{,}20\,\text{t}}} = 40{,}0\,\text{km/h} \cdot \sqrt{10{,}0} \approx 126{,}5\,\text{km/h}$
+ **Vastaus:** $126\,\text{km/h}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
+ **Järkevyys:** Tarkistus jouleina: $40{,}0\,\text{km/h} = 11{,}11\,\text{m/s}$ ja $126{,}5\,\text{km/h} = 35{,}14\,\text{m/s}$, joten $\tfrac{1}{2} \cdot 12\,000\,\text{kg} \cdot (11{,}11\,\text{m/s})^2 \approx 741\,\text{kJ}$ ja $\tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (35{,}14\,\text{m/s})^2 \approx 741\,\text{kJ}$. Kaupunkivauhtinen kuorma-auto kantaa siis yhtä paljon liike-energiaa kuin moottoritienopeutta hieman ylittävä henkilöauto.
+@@ -355,7 +355,7 @@ $$\begin{aligned} v_1 &= 80 \cdot 1000\,\text{m} : 3600\,\text{s} \\ &= 22{,}22\
+ $$\begin{aligned} v_2 &= 92 \cdot 1000\,\text{m} : 3600\,\text{s} \\ &= 25{,}55\ldots\,\text{m/s} \end{aligned}$$
+ **Sijoitus:** Kohta a): $80\,\text{km/h}$:n teillä enintään rajoituksen mukaista nopeutta ajaa $100\,\% - 62{,}0\,\% = 38{,}0\,\%$ ajoneuvoista. Enintään $10\,\text{km/h}$ ylinopeutta ajaa $62{,}0\,\% - 13{,}8\,\% = 48{,}2\,\%$ ja yli $10\,\text{km/h}$ ylinopeutta $13{,}8\,\%$ eli noin joka seitsemäs. Suurin ryhmä, lähes puolet ajoneuvoista, ajaa siis enintään $10\,\text{km/h}$ yli rajoituksen.
+ 
+-Yli puolet ajoneuvoista ylittää rajoituksen, ja siksi keskinopeus $82{,}3\,\text{km/h}$ on rajoitusta suurempi.
++Yli puolet ajoneuvoista ylittää rajoituksen, ja myös keskinopeus $82{,}3\,\text{km/h}$ on rajoitusta suurempi.
+ $100\,\text{km/h}$:n teillä vastaavat osuudet ovat $100\,\% - 39{,}8\,\% = 60{,}2\,\%$, $39{,}8\,\% - 8{,}1\,\% = 31{,}7\,\%$ ja $8{,}1\,\%$. Keskinopeus $96{,}3\,\text{km/h}$ on rajoitusta pienempi, joten jakauma on rajoitukseen verrattuna alempana. Taulukossa on vain keskiarvo ja kaksi osuutta, joten jakauman tarkkaa muotoa näiden rajojen välillä siitä ei voi lukea.
+ Kohta b):
+ $$\begin{aligned} E_\text{k,1} &= \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot (22{,}22\ldots\,\text{m/s})^2 \\ &\approx 370\,370\,\text{J} \\ &\approx 0{,}37\,\text{MJ} \end{aligned}$$
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-9/exercises/exercises.json b/fysiikkalabra/content/fi/FY4/fy4-9/exercises/exercises.json
+index bd16e3e1..f372c86c 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-9/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY4/fy4-9/exercises/exercises.json
+@@ -482,7 +482,7 @@
+     "model",
+     "reasoning"
+    ],
+-   "text": "Opiskelija kuvasi videolle koripallon, jonka massa on $0{,}60\\,\\text{kg}$. Pallo irrotettiin levosta, se putosi lattiaan, kimposi ja nousi ylimpään kohtaansa. Videoanalyysin ajat ovat taulukossa, joka on esimerkkiaineisto. Ilmanvastus jätetään huomiotta, ja ilmassa pallon kiihtyvyys on putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Laske pallon nopeus juuri ennen lattiaan osumista ja heti kimpoamisen jälkeen. Valitse positiiviseksi suunnaksi ylös.\n\nb) Laske lattian palloon kohdistama keskimääräinen voima. Muista, että kosketuksen aikana palloon vaikuttaa lattian voiman lisäksi paino.\n\nc) Laske vertailuksi lattian keskimääräinen voima, jos pallo osuisi lattiaan samalla nopeudella mutta jäisi lattialle ja pysähtyisi samassa ajassa. Selitä lyhyesti, miksi kimpoavan pallon voima on suurempi.\n\nVastauslaatikkoon b-kohdan tulos.",
++   "text": "Opiskelija kuvasi videolle koripallon, jonka massa on $0{,}60\\,\\text{kg}$. Pallo irrotettiin levosta, se putosi lattiaan, kimposi ja nousi ylimpään kohtaansa. Videoanalyysin ajat ovat taulukossa, joka on esimerkkiaineisto. Ilmanvastus jätetään huomiotta, ja ilmassa pallon kiihtyvyys on putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Laske pallon nopeus juuri ennen lattiaan osumista ja heti kimpoamisen jälkeen. Valitse positiiviseksi suunnaksi ylös.\n\nb) Laske lattian palloon kohdistama keskimääräinen voima. Muista, että kosketuksen aikana palloon vaikuttaa lattian voiman lisäksi paino.\n\nc) Laske vertailuksi lattian keskimääräinen voima, jos pallo osuisi lattiaan samalla nopeudella mutta jäisi lattialle ja pysähtyisi samassa ajassa. Selitä lyhyesti, miksi kimpoavan pallon voima on suurempi.\n\nVastauslaatikkoon tulee b-kohdan tulos.",
+    "answer": 447.34,
+    "unit": "N",
+    "tolerance": 0.02,
+diff --git a/fysiikkalabra/content/fi/FY4/fy4-9/exercises/solutions.md b/fysiikkalabra/content/fi/FY4/fy4-9/exercises/solutions.md
+index 704a31d2..32fc8555 100644
+--- a/fysiikkalabra/content/fi/FY4/fy4-9/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/fy4-9/exercises/solutions.md
+@@ -192,13 +192,13 @@ Turvatyyny toimii samalla tavalla: se ei vähennä liikemäärän muutosta vaan
+ 
+ ## fy4-9-L3-05
+ **Annettu:** pallon massa $m = 0{,}60\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$; ajat taulukosta (esimerkkiaineisto): irrotus $0{,}000\,\text{s}$, osuma lattiaan $0{,}500\,\text{s}$, lähtö lattiasta $0{,}512\,\text{s}$, ylin kohta $0{,}912\,\text{s}$; ilmanvastus jätetään huomiotta
+-**Kysytty:** b) lattian palloon kohdistama keskimääräinen voima $N_\text{ka}$ yksikössä $\text{N}$; a) nopeudet ennen osumaa ja kimpoamisen jälkeen; c) savipallon vertailuvoima ja selitys
++**Kysytty:** b) lattian palloon kohdistama keskimääräinen voima $N_\text{ka}$ yksikössä $\text{N}$; a) nopeudet ennen osumaa ja kimpoamisen jälkeen; c) lattialle jäävän pallon vertailuvoima ja selitys
+ **Periaate:** Ilmassa pallon kiihtyvyys on $g$ alaspäin, joten nopeus ennen osumaa saadaan putoamisajasta ja nopeus kimpoamisen jälkeen nousuajasta, koska pallo on ylimmässä kohdassa levossa. Positiivinen suunta on ylös. Kosketuksen aikana palloon vaikuttavat lattian voima $N$ ylös ja paino $G = mg$ alas, joten kokonaisvoima on $N - G$. Impulssiperiaatteen mukaan sen impulssi on yhtä suuri kuin pallon liikemäärän muutos.
+ **Kaava:** Tasaisesti kiihtyvässä liikkeessä $v = v_0 + at$ ja $a = -g$, joten putoamisessa $v_1 = -g\,t_\text{putoaminen}$ ja nousussa ylimpään kohtaan $0 = v_2 - g\,t_\text{nousu}$, eli $v_2 = g\,t_\text{nousu}$. Impulssiperiaatteesta $I = \Delta p$, $I = \Sigma F\,\Delta t$, $\Sigma F = N_\text{ka} - mg$ ja $p = mv$ saadaan $(N_\text{ka} - mg)\,\Delta t = mv_2 - mv_1$, joten $N_\text{ka} = mg + \dfrac{m(v_2 - v_1)}{\Delta t}$
+ **Muunnokset:** Putoamisaika on $0{,}500\,\text{s}$, kosketusaika $\Delta t = 0{,}512\,\text{s} - 0{,}500\,\text{s} = 0{,}012\,\text{s}$ ja nousuaika $0{,}912\,\text{s} - 0{,}512\,\text{s} = 0{,}400\,\text{s}$.
+-**Sijoitus:** a) $v_1 = -9{,}81\,\text{m/s}^2 \cdot 0{,}500\,\text{s} = -4{,}905\,\text{m/s}$ ja $v_2 = 9{,}81\,\text{m/s}^2 \cdot 0{,}400\,\text{s} = 3{,}924\,\text{m/s}$. b) Liikemäärän muutos on $$\begin{aligned} &m(v_2 - v_1) \\ &= 0{,}60\,\text{kg} \\ &\cdot (3{,}924 + 4{,}905)\,\text{m/s} \\ &= 5{,}297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, ja paino on $mg = 0{,}60\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 5{,}886\,\text{N}$. Siis $N_\text{ka} = 5{,}886\,\text{N} + \dfrac{5{,}297\,\text{N}\cdot\text{s}}{0{,}012\,\text{s}} = 5{,}886\,\text{N} + 441{,}5\,\text{N} = 447{,}3\,\text{N}$. c) Savipallolle $v_2 = 0$, joten $$\begin{aligned} &N_\text{ka} = 5{,}886\,\text{N} \\ &+ \dfrac{0{,}60\,\text{kg} \cdot 4{,}905\,\text{m/s}}{0{,}012\,\text{s}} \\ &= 5{,}886\,\text{N} + 245{,}3\,\text{N} \\ &= 251{,}1\,\text{N} \end{aligned}$$.
+-**Vastaus:** b) $4{,}5 \cdot 10^2\,\text{N}$, kaksi merkitsevää numeroa kuten massassa $0{,}60\,\text{kg}$ ja kosketusajassa $0{,}012\,\text{s}$. Nopeudet ovat a-kohdassa $-4{,}9\,\text{m/s}$ ja $+3{,}9\,\text{m/s}$, ja c-kohdan savipallolle voima on $2{,}5 \cdot 10^2\,\text{N}$.
+-**Järkevyys:** Paino $5{,}9\,\text{N}$ on vain noin $1{,}3\,\%$ lattian voimasta. Pallo putosi noin $1{,}2\,\text{m}$ ja nousi noin $0{,}78\,\text{m}$, mikä sopii koripallolle. Selitys c): savipallon liikemäärän muutos on $2{,}9\,\text{kg}\cdot\text{m/s}$, mutta kimpoavan pallon liikemäärä muuttuu lisäksi ylöspäin arvoon $+2{,}4\,\text{kg}\cdot\text{m/s}$, joten sen muutos $5{,}3\,\text{kg}\cdot\text{m/s}$ on suurempi ja samassa ajassa tarvitaan suurempi voima.
++**Sijoitus:** a) $v_1 = -9{,}81\,\text{m/s}^2 \cdot 0{,}500\,\text{s} = -4{,}905\,\text{m/s}$ ja $v_2 = 9{,}81\,\text{m/s}^2 \cdot 0{,}400\,\text{s} = 3{,}924\,\text{m/s}$. b) Liikemäärän muutos on $$\begin{aligned} &m(v_2 - v_1) \\ &= 0{,}60\,\text{kg} \\ &\cdot (3{,}924 + 4{,}905)\,\text{m/s} \\ &= 5{,}297\,\text{kg}\cdot\text{m/s} \end{aligned}$$, ja paino on $mg = 0{,}60\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 5{,}886\,\text{N}$. Siis $N_\text{ka} = 5{,}886\,\text{N} + \dfrac{5{,}297\,\text{N}\cdot\text{s}}{0{,}012\,\text{s}} = 5{,}886\,\text{N} + 441{,}5\,\text{N} = 447{,}3\,\text{N}$. c) Lattialle jäävälle pallolle $v_2 = 0$, joten $$\begin{aligned} &N_\text{ka} = 5{,}886\,\text{N} \\ &+ \dfrac{0{,}60\,\text{kg} \cdot 4{,}905\,\text{m/s}}{0{,}012\,\text{s}} \\ &= 5{,}886\,\text{N} + 245{,}3\,\text{N} \\ &= 251{,}1\,\text{N} \end{aligned}$$.
++**Vastaus:** b) $4{,}5 \cdot 10^2\,\text{N}$, kaksi merkitsevää numeroa kuten massassa $0{,}60\,\text{kg}$ ja kosketusajassa $0{,}012\,\text{s}$. Nopeudet ovat a-kohdassa $-4{,}9\,\text{m/s}$ ja $+3{,}9\,\text{m/s}$, ja c-kohdan lattialle jäävälle pallolle voima on $2{,}5 \cdot 10^2\,\text{N}$.
++**Järkevyys:** Paino $5{,}9\,\text{N}$ on vain noin $1{,}3\,\%$ lattian voimasta. Pallo putosi noin $1{,}2\,\text{m}$ ja nousi noin $0{,}78\,\text{m}$, mikä sopii koripallolle. Selitys c): lattialle jäävän pallon liikemäärän muutos on $2{,}9\,\text{kg}\cdot\text{m/s}$, mutta kimpoavan pallon liikemäärä muuttuu lisäksi ylöspäin arvoon $+2{,}4\,\text{kg}\cdot\text{m/s}$, joten sen muutos $5{,}3\,\text{kg}\cdot\text{m/s}$ on suurempi ja samassa ajassa tarvitaan suurempi voima.
+ 
+ ## fy4-9-L1-09
+ **Kysytty:** keskimääräisen voiman $F_\text{ka}$ suuruusluokka, kun katto pysäyttää $20\,\text{g}$:n raekiven nopeudesta $20\,\text{m/s}$ ajassa $1{,}0\,\text{ms}$
+diff --git a/fysiikkalabra/content/fi/FY4/koe/solutions.md b/fysiikkalabra/content/fi/FY4/koe/solutions.md
+index d58a8db0..a34a7bd3 100644
+--- a/fysiikkalabra/content/fi/FY4/koe/solutions.md
++++ b/fysiikkalabra/content/fi/FY4/koe/solutions.md
+@@ -305,7 +305,7 @@ Sama impulssi muuttaa raskaamman vaunun nopeutta vähemmän, koska $\Delta v = \
+ 
+ ### Yleisiä virheitä
+ - Liike-energian oletetaan säilyvän, jolloin yhteiseksi nopeudeksi saadaan väärä arvo.
+-- Vaunun B voimaksi lasketaan vaunun A alkuperäisen liikemäärän muutos koko liikemäärästä.
++- Vaunun B voimaa laskettaessa liikemäärän muutokseksi otetaan vaunun A koko alkuperäinen liikemäärä.
+ - Nopeuden muutosten erosta päätellään, että raskaampi vaunu kohdisti suuremman voiman.
+ - Tonneja ei muunneta kilogrammoiksi energian laskussa.
+ 
