@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 90ac451af0e2c786
+CONTENT-HASH: d6d5c2999e7527b5
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-- Own code: 4 of 4 hand tests agree; all 300 rows and every error value agree.
-- `cm` is 100 times the answer, `ilman-juurta` is Ak/m and `nurin` is A√(m/k), both with A in metres; each matches its feedback and is far from the answer (closest 95 % off).
-- Energy conservation is justified: the surface is frictionless in all three languages. All spring energy at the extreme and all kinetic energy at equilibrium is right for a horizontal spring.
-- Derivation, conversion of A, units, three significant figures and magnitudes (0.0904–2.64 m/s) are right.
+- The formula line changed only in fraction size; $\tfrac12kA^2=\tfrac12mv^2$ and $v=A\sqrt{k/m}$ are right.
+- The fi-easy principle is right: spring energy when the object is farthest from the middle, kinetic energy at the middle.
+- The template and its numbers are unchanged; the round 1 recomputation of 4 hand tests and 300 rows stands.

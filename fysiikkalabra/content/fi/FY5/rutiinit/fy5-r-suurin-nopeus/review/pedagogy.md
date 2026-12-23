@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 90ac451af0e2c786
+CONTENT-HASH: d6d5c2999e7527b5
 
 ## Blocking
 None.
 
 ## Polish
-- At 360 px the fraction 1/2 on the "Kaava" line nearly touches the radical of the next line; add line spacing or break the line.
-- A small spring figure with A marked would help the student picture the extreme and equilibrium positions, which the principle uses.
+- A small spring figure with A marked would help the student picture the extreme and equilibrium positions.
 
 ## Checked
-Checked: packet rows, template JSON (formulas, mistake values), fi/en/fi-easy texts, 360 px captures (solution open, wrong-answer state), feedback order in rutiini.js. Correct-answer and specific-mistake feedback states were not in the captures.
+The crowding of 1/2 against the radical is fixed; fi-easy now says where "farthest" is measured from.
+Checked: round-1 report, diff since d476145852 (all three languages), new 360 px captures (fi and fi-easy, solution open, wrong-answer state). Correct-answer and specific-mistake feedback states were not in the captures.

@@ -1,18 +1,16 @@
-VERDICT: FAIL
-CONTENT-HASH: 6daac9a3015e494e
+VERDICT: PASS
+CONTENT-HASH: cc849cba0a410405
 
 ## Blocking
-- [Major] content/fi/FY5/rutiinit/fy5-r-intensiteettitaso.json, Muunnokset of "taso" and feedback "milli" — "watteiksi" is misspelled (consonant gradation), and the other variant has the correct "milliwateiksi" — a visible language error in student text — "Milliwatit wateiksi" and "Muunna milliwatit wateiksi ennen kuin jaat…" → "Muunna milliwatit wateiksi, ennen kuin jaat luvulla $I_0$."
+(none)
 
 ## Polish
-- [Minor] fi-easy "milli" — add the comma before "ennen kuin".
-- [Minor] Järkevyys, all languages — no final period in fi and en.
-- [Minor] fi-easy Vastaus — "(tarkkuutta kertovia numeroita)" → "(tarkkuutta kertovaa numeroa)".
-- [Minor] for science: the substitution writes $10^{L/10}$, while the formula has $10^{L/(10\,\text{dB})}$; substitute with the unit.
+- [Minor] Järkevyys, fi and en — no final period.
 
 ## Checked
-- Captures fi-1, fi-2, en-1, en-2, fi-easy-1, fi-easy-2 (both variants in every language, solution open); three sources.
-- Long L substitution wraps readably; nothing clipped. No picture.
+- Delta: captures fi-1, fi-2, en-2, fi-easy-2 (360 px, solution open).
+- The "milli" feedback correction ("wateiksi, ennen kuin") checked from source; it is a wrong-answer string the captures do not show.
+- The formula and substitution with dB units render and wrap without clipping.
 
 ## Scores
-illustrations — (none) · typography 4 · Finnish 3 · accessibility 4
+illustrations — (none) · typography 4 · Finnish 4 · accessibility 4

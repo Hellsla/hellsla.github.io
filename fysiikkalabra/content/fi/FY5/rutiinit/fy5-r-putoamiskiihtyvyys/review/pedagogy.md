@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 65ea0e1db0d4a063
+CONTENT-HASH: 80df3538cd631f87
 
 ## Blocking
 None.
 
 ## Polish
-- "Järkevyys" repeats the general dependence only. A concrete check would teach more, e.g. mass factor larger than radius factor squared means g_p is larger than 9,81 m/s².
-- The nurin feedback is brief; it could add that g is proportional to M/R².
+- "Annettu: M ja R ovat ...:" (and the English) has two colons in a row; move the definition of M and R into its own sentence.
+- "Järkevyys" repeats the general dependence only; compare the mass factor with the radius factor squared.
+- The nurin feedback could add that g is proportional to M/R².
 
 ## Checked
-Checked: packet rows, template JSON (formulas, mistake values), fi/en/fi-easy texts, 360 px captures (solution open, wrong-answer state), feedback order in rutiini.js. Correct-answer and specific-mistake feedback states were not in the captures.
+M and R are now defined.
+Checked: round-1 report, diff since d476145852 (all three languages), new 360 px captures (fi and fi-easy, solution open, wrong-answer state). Correct-answer and specific-mistake feedback states were not in the captures.

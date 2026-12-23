@@ -36,7 +36,7 @@
  "virheet": {
   "ei-kymmenta": "Desibeleissä logaritmi kerrotaan kymmenellä.",
   "ln": "Kaavassa on kymmenkantainen logaritmi $\\lg$, ei luonnollinen logaritmi.",
-  "milli": "Muunna milliwatit watteiksi ennen kuin jaat luvulla $I_0$.",
+  "milli": "Muunna milliwatit wateiksi, ennen kuin jaat luvulla $I_0$.",
   "ilman-milli": "Kaava antaa intensiteetin yksikössä $\\text{W/m}^2$. Muunna se milliwateiksi: $1\\,\\text{W}=1000\\,\\text{mW}$."
  }
 }

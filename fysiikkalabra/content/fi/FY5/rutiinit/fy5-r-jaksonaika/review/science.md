@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7248548b6b58e500
+CONTENT-HASH: 39480c7995f5c93a
 
 ## Blocking
 None.
 
 ## Polish
-- `heiluri`: the situation gives the "langan pituus", while the chapter defines l as the distance from the support to the bob's centre of mass. "Heilurin pituus" would match it. The difference is small for these lengths.
+None.
 
 ## Checked
-- Own code: 8 of 8 hand tests agree; all 600 rows and every error value agree.
-- `nurin`, `ilman-juurta` and `ilman-kaksipii` match their feedback in both variants. Near l = g the wrong forms approach the right one; the generator drops those rows, and the closest left (l = 8.86 m) is 5.0 % off, outside the 2 % tolerance.
-- The small-angle condition is stated; independence of amplitude (spring) and mass (pendulum) is right.
-- g is not in the pendulum's situation, as in the chapter's own tasks (standard value); accepted.
-- Units, three significant figures, the 1 m pendulum's 2 s, and both figures are right.
+- Round 1 polish item done: the situation gives the pendulum's length in fi, en and fi-easy, which matches the chapter's definition of l.
+- The en principle (period depends on length and acceleration of free fall, not on mass, for small angles) is right.
+- The other changes are wording of the significant-figures sentence. The template and its numbers are unchanged; the round 1 recomputation of 8 hand tests and 600 rows stands.

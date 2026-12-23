@@ -4,7 +4,7 @@ Tekstit on poimittu sanasta sanaan tiedostoista `content/fi/FY5/rutiinit/`. `{{m
 
 Kaikki yhdeksän pohjaa ovat läpäisseet kolme katselmointia; katso [OPETTAJALLE.md](OPETTAJALLE.md).
 
-Tyypit 5 (satelliitti), 7 (jaksonaika) ja 8 (suurin nopeus) sekä tyyppien 4 ja 11 lisävariantit puuttuvat: ne odottavat generaattorin muutoksia.
+Erä 2 on tiedostossa [TEKSTIT-ERA2.md](TEKSTIT-ERA2.md).
 
 ## Aalto kuvaajasta (`fy5-r-aaltokuvaaja`, luku fy5-10)
 
@@ -12,9 +12,9 @@ Tyypit 5 (satelliitti), 7 (jaksonaika) ja 8 (suurin nopeus) sekä tyyppien 4 ja 
 
 - Tilanne: Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\,\text{Hz}$.
 - Kysymys: Mikä on aallon nopeus?
-- Kuvan vaihtoehtoinen teksti: Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.
+- Kuvan vaihtoehtoinen teksti: Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m, 2,0 m ja 3,5 m.
 
-![Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.](../../../assets/pics/fy5/rutiini-valokuva.png)
+![Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m, 2,0 m ja 3,5 m.](../../../assets/pics/fy5/rutiini-valokuva.png)
 
 Ratkaisu:
 
@@ -32,9 +32,9 @@ Ratkaisu:
 
 - Tilanne: Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\,\text{Hz}$.
 - Kysymys: Mikä on aallon nopeus?
-- Kuvan vaihtoehtoinen teksti: Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.
+- Kuvan vaihtoehtoinen teksti: Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 2,5 m.
 
-![Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.](../../../assets/pics/fy5/rutiini-valokuva-b.png)
+![Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 2,5 m.](../../../assets/pics/fy5/rutiini-valokuva-b.png)
 
 Ratkaisu:
 
@@ -52,9 +52,9 @@ Ratkaisu:
 
 - Tilanne: Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon taajuus on ${{f}}\,\text{Hz}$.
 - Kysymys: Mikä on aallon nopeus?
-- Kuvan vaihtoehtoinen teksti: Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.
+- Kuvan vaihtoehtoinen teksti: Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 3,0 m.
 
-![Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.](../../../assets/pics/fy5/rutiini-valokuva-c.png)
+![Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 3,0 m.](../../../assets/pics/fy5/rutiini-valokuva-c.png)
 
 Ratkaisu:
 
@@ -72,9 +72,9 @@ Ratkaisu:
 
 - Tilanne: Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\,\text{m/s}$.
 - Kysymys: Mikä on aallon taajuus?
-- Kuvan vaihtoehtoinen teksti: Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.
+- Kuvan vaihtoehtoinen teksti: Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m, 2,0 m ja 3,5 m.
 
-![Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.](../../../assets/pics/fy5/rutiini-valokuva.png)
+![Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m, 2,0 m ja 3,5 m.](../../../assets/pics/fy5/rutiini-valokuva.png)
 
 Ratkaisu:
 
@@ -92,9 +92,9 @@ Ratkaisu:
 
 - Tilanne: Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\,\text{m/s}$.
 - Kysymys: Mikä on aallon taajuus?
-- Kuvan vaihtoehtoinen teksti: Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.
+- Kuvan vaihtoehtoinen teksti: Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 2,5 m.
 
-![Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.](../../../assets/pics/fy5/rutiini-valokuva-b.png)
+![Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 2,5 m.](../../../assets/pics/fy5/rutiini-valokuva-b.png)
 
 Ratkaisu:
 
@@ -112,9 +112,9 @@ Ratkaisu:
 
 - Tilanne: Kuvaaja on valokuva narusta, jossa etenee aalto. Aallon nopeus on ${{v}}\,\text{m/s}$.
 - Kysymys: Mikä on aallon taajuus?
-- Kuvan vaihtoehtoinen teksti: Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.
+- Kuvan vaihtoehtoinen teksti: Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 3,0 m.
 
-![Narun poikkeama y paikan x funktiona nollasta neljään metriin: sinikäyrä.](../../../assets/pics/fy5/rutiini-valokuva-c.png)
+![Narun poikkeama y (cm) paikan x (m) funktiona nollasta neljään metriin, siniaalto. Harjat, korkeudella 4 cm, ovat kohdissa 0,5 m ja 3,0 m.](../../../assets/pics/fy5/rutiini-valokuva-c.png)
 
 Ratkaisu:
 
@@ -452,9 +452,9 @@ Ratkaisu:
 
 - Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
 - Kysymys: Kuinka suuri on jousivoima suurimmillaan?
-- Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
+- Kuvan vaihtoehtoinen teksti: Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 4 cm hetkellä 200 ms, nolla hetkellä 400 ms, −4 cm hetkellä 600 ms ja nolla hetkellä 800 ms.
 
-![Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.](../../../assets/pics/fy5/rutiini-kuvaaja.png)
+![Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 4 cm hetkellä 200 ms, nolla hetkellä 400 ms, −4 cm hetkellä 600 ms ja nolla hetkellä 800 ms.](../../../assets/pics/fy5/rutiini-kuvaaja.png)
 
 Ratkaisu:
 
@@ -472,9 +472,9 @@ Ratkaisu:
 
 - Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
 - Kysymys: Kuinka suuri on jousivoima suurimmillaan?
-- Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
+- Kuvan vaihtoehtoinen teksti: Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 3 cm hetkellä 300 ms, nolla hetkellä 600 ms, −3 cm hetkellä 900 ms ja nolla hetkellä 1200 ms.
 
-![Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.](../../../assets/pics/fy5/rutiini-kuvaaja-b.png)
+![Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 3 cm hetkellä 300 ms, nolla hetkellä 600 ms, −3 cm hetkellä 900 ms ja nolla hetkellä 1200 ms.](../../../assets/pics/fy5/rutiini-kuvaaja-b.png)
 
 Ratkaisu:
 
@@ -492,9 +492,9 @@ Ratkaisu:
 
 - Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
 - Kysymys: Kuinka suuri on jousivoima suurimmillaan?
-- Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
+- Kuvan vaihtoehtoinen teksti: Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 5 cm hetkellä 400 ms, nolla hetkellä 800 ms, −5 cm hetkellä 1200 ms ja nolla hetkellä 1600 ms.
 
-![Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.](../../../assets/pics/fy5/rutiini-kuvaaja-c.png)
+![Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 5 cm hetkellä 400 ms, nolla hetkellä 800 ms, −5 cm hetkellä 1200 ms ja nolla hetkellä 1600 ms.](../../../assets/pics/fy5/rutiini-kuvaaja-c.png)
 
 Ratkaisu:
 
@@ -512,9 +512,9 @@ Ratkaisu:
 
 - Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
 - Kysymys: Mikä on punnuksen massa?
-- Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
+- Kuvan vaihtoehtoinen teksti: Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 4 cm hetkellä 200 ms, nolla hetkellä 400 ms, −4 cm hetkellä 600 ms ja nolla hetkellä 800 ms.
 
-![Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.](../../../assets/pics/fy5/rutiini-kuvaaja.png)
+![Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 4 cm hetkellä 200 ms, nolla hetkellä 400 ms, −4 cm hetkellä 600 ms ja nolla hetkellä 800 ms.](../../../assets/pics/fy5/rutiini-kuvaaja.png)
 
 Ratkaisu:
 
@@ -532,9 +532,9 @@ Ratkaisu:
 
 - Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
 - Kysymys: Mikä on punnuksen massa?
-- Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
+- Kuvan vaihtoehtoinen teksti: Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 3 cm hetkellä 300 ms, nolla hetkellä 600 ms, −3 cm hetkellä 900 ms ja nolla hetkellä 1200 ms.
 
-![Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.](../../../assets/pics/fy5/rutiini-kuvaaja-b.png)
+![Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 3 cm hetkellä 300 ms, nolla hetkellä 600 ms, −3 cm hetkellä 900 ms ja nolla hetkellä 1200 ms.](../../../assets/pics/fy5/rutiini-kuvaaja-b.png)
 
 Ratkaisu:
 
@@ -552,9 +552,9 @@ Ratkaisu:
 
 - Tilanne: Punnus värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Kuvaaja esittää punnuksen poikkeamaa. Jousivakio on ${{k}}\,\text{N/m}$.
 - Kysymys: Mikä on punnuksen massa?
-- Kuvan vaihtoehtoinen teksti: Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.
+- Kuvan vaihtoehtoinen teksti: Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 5 cm hetkellä 400 ms, nolla hetkellä 800 ms, −5 cm hetkellä 1200 ms ja nolla hetkellä 1600 ms.
 
-![Poikkeaman x kuvaaja ajan t funktiona: sinikäyrä nollasta kahteen sekuntiin.](../../../assets/pics/fy5/rutiini-kuvaaja-c.png)
+![Poikkeaman x (cm) kuvaaja ajan t (ms) funktiona, siniaalto. Käyrä on nolla hetkellä 0, 5 cm hetkellä 400 ms, nolla hetkellä 800 ms, −5 cm hetkellä 1200 ms ja nolla hetkellä 1600 ms.](../../../assets/pics/fy5/rutiini-kuvaaja-c.png)
 
 Ratkaisu:
 

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 832a2eca38c25fb4
+CONTENT-HASH: a845875670ed0815
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solution, fi/en/fi-easy — some sentences lack the final period (Principle "r=R+h", Asked, "8 km/s") — add periods.
-- [Minor] rutiini-satelliitti.png — h is drawn far larger than to scale; alt texts could end "ei mittakaavassa" / "not to scale".
-- [Minor] fi Järkevyys — "satelliitti kiertää noin $8\,\text{km/s}$ nopeudella" → "satelliitin nopeus on noin $8\,\text{km/s}$."
+- [Minor] solution — Given/Principle/Asked lines and "8 km/s" lack the final period — add periods.
 
 ## Checked
-- Captures fi-1 (nopeus), fi-2 (kiertoaika), en-1, fi-easy-1 (360 px, solution open); picture at full size; three sources.
-- No clipping; the long T substitution wraps readably. en and fi-easy kiertoaika checked from source only (same formulas as fi).
+- Delta: captures fi-1, en-1, fi-easy-1 (360 px, solution open).
+- The new γM sentence, the added T formula and the "km/s" sentence render and wrap cleanly; nothing clipped. "Not to scale" is in the alt texts (source diff).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

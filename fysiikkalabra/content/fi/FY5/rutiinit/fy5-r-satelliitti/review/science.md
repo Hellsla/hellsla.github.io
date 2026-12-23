@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 832a2eca38c25fb4
+VERDICT: PASS
+CONTENT-HASH: a845875670ed0815
 
 ## Blocking
-- **B, missing datum (`nopeus` and `kiertoaika`, fi, en, fi-easy).** Step 1 lists $\gamma M=398{,}6\cdot10^{12}\,\text{N}\cdot\text{m}^2/\text{kg}$ under "Annettu", but neither the situation, the question nor the figure gives $\gamma M$ or the Earth's mass. The task gives only h and R, so it reads as if they were enough. The chapter's own tasks (fy5-6) state the Earth's mass each time. Fix: give the value in the situation, e.g. "Gravitaatiovakion ja Maan massan tulo on $\gamma M=398{,}6\cdot10^{12}\,\text{N}\cdot\text{m}^2/\text{kg}$", in all three languages.
+None.
 
 ## Polish
 None.
 
 ## Checked
-- Own code in SI units: 8 of 8 hand tests agree; all 600 rows and every error value agree.
-- `ilman-r` uses h as the orbit radius and `ilman-kaksipii` gives r/v; both match their feedback. The closest error value is 84 % from the answer.
-- Principle, formulas, substitution, km/s and min conversions, significant figures (h is least precise) and the reasonableness lines (about 8 km/s, about 1.5 h; rows 7.36–7.72 km/s, 90.6–105 min) are right.
-- Figure: R from the Earth's centre, h from the surface to the orbit.
+- Round 1 blocking item fixed: both variants now state $\gamma M=398{,}6\cdot10^{12}\,\text{N}\cdot\text{m}^2/\text{kg}$ in the situation in fi, en and fi-easy; value and unit are right and match step 1 and the substitution.
+- The added $T=2\pi\sqrt{r^3/(\gamma M)}$ follows from $T=2\pi r/v$ and is the form substituted.
+- Own code in SI units: 8 of 8 hand tests and all 600 rows and error values agree; the closest error value is 84 % from the answer.
+- The figure is not to scale (h is far too large against R); the new alt text says so.
+- Reasonableness line (about 8 km/s) fits the rows, 7.36–7.72 km/s.

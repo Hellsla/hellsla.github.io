@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7248548b6b58e500
+CONTENT-HASH: 39480c7995f5c93a
 
 ## Blocking
 None.
 
 ## Polish
-- The pendulum figure is very tall at 360 px and pushes the question and input far down; reduce its height.
-- The labels k and m in the spring figure are very small at 360 px.
-- Heiluri: g is not in the task. That is a fair table value, but "Annettu" could say it comes from the tables.
+- The pendulum figure is still very tall at 360 px and pushes the question and input down.
+- The labels k and m in the spring figure are still small at 360 px.
+- Heiluri: "Annettu" could say that g comes from the tables.
 
 ## Checked
-Checked: packet rows, template JSON (formulas, mistake values), fi/en/fi-easy texts, 360 px captures (solution open, wrong-answer state), feedback order in rutiini.js. Correct-answer and specific-mistake feedback states were not in the captures.
+The "length of the string" wording is now "length of the pendulum", matching the figure symbol l.
+Checked: round-1 report, diff since d476145852 (all three languages), new 360 px captures (fi and fi-easy, solution open, wrong-answer state). Correct-answer and specific-mistake feedback states were not in the captures.
