@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5119e5e8210a619b
-SCOPE: delta added-exercise from e71142d3db2d7718 base 16be6589b711
+CONTENT-HASH: 606a310183904b78
 
 ## Blocking
 - none
@@ -9,9 +8,9 @@ SCOPE: delta added-exercise from e71142d3db2d7718 base 16be6589b711
 - none
 
 ## Checked
-- Delta: fy2-7-L2-11 at 1280 px with every solution open: fy2-7-open-exercises-L2-1280-13.png and -14.png. Choices, reasons, feedback and solution blocks survived.
-- Both Major findings of the previous round are fixed. The solution labels are English (Asked ... Reasonableness). The conversion is inside the Closer calculation row, and the answer is in the answer box like the rest of the set.
-- Maths renders cleanly; no clipping.
+- Own 390 px captures of the built preview/en page (packet captures stale), every details and feedback opened: L2-11 card (four reworded options, all feedback).
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- "snt" kept as a known limitation.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

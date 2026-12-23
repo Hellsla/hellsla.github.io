@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 87770d9985fee848
+CONTENT-HASH: 4565fb3fdfecf0fc
 
 ## Blocking
-- (none)
+None.
 
 ## Polish
-- [Minor] Earlier polish points (figure aria-labels, p-23/p-24 tolerances, wording) were not re-examined in this delta and remain optional.
+- [Minor] fi p-20 question — "kun mallin … mukaan suoran kulmakerroin on $\dfrac{h}{e}$ ja $e = …$" joins the model and a given value into one clause — "… kulmakerroin on $\dfrac{h}{e}$. Alkeisvaraus on $e = 1{,}602 \cdot 10^{-19}\,\text{C}$."
 
 ## Checked
-- Delta: the two feedback strings in fi and fi-easy, "joulina" corrected to "jouleina" (git diff against origin/main); en unchanged. The rest rests on the earlier PASS.
-- All four strings rendered at 360 px with the site CSS and KaTeX (scratch harness, not a site page): grammar correct, formulas render, no clipping.
-- No other "joulina" left in the fi or fi-easy content.
+- Word diff, p-20 question, feedback and solution (three languages).
+- Captures: moderni-p20 fi/en/fi-easy 390 and fi 1280; formulas render, order principle, substitution, reasonableness kept. The pale band over the plot is the sticky bar in the capture.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

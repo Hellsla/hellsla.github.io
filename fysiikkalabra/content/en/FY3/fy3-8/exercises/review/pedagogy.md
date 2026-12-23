@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b8de8808ed129f23
-SCOPE: delta added-exercise from 250da0413dc684b5 base 7c23a78e2fbb
+CONTENT-HASH: 710147c4ac6ac8d3
 ## Blocking
 (none)
 ## Polish
-- fy3-8-L2-11 Estimate step: rounding 12e-6 to 1e-5 and 40 to 1e1 gives 1e-1 m and the solution then says the estimate fails. Teach the better method: keep the leading digit (1e-5 · 1e3 · 4e1 = 0.4 m), so the head estimate works.
-- The set already has four rail tasks (L1-09, L2-03, L3-04, now L2-11); the context is repeated, consider a bridge or pipeline for variety.
+- exercises.json fy3-8-L2-11, choice $10^{-1}$ m: with the stated rule, the likeliest way to pick it is $0.48 = 4.8\cdot10^{-1}$ with the rule ignored, but the feedback only names reading $\Delta T$ as 4 K. Add: "If you got $0.48\,\text{m}$, the factor $4.8$ is over $3$, so the order of magnitude is $10^{0}\,\text{m}$."
+- solutions.md fy3-8-L2-11, head estimate: the step $4\cdot10^{1} \approx 10^{2}$ does not say why. Add: "Since $4 > 3$, $4\cdot10^{1}$ rounds to $10^{2}$."
 ## Checked
-- Choices: each distractor is a named error (ΔT left out, 4 K, α power) and numbers check (0.012, 0.048, 4.8 m).
-- Reasons: the dimension-check distractor (1/K · K is not metres) is good; the +273 for a change is a real misconception.
-- Solution: conversion km to m, formula, exact 0.48 m, extremes 0.36 to 0.60 m, sensible 1 cm per kelvin.
-- Fits the slot (linear expansion) and the Level 2 estimation skill.
-- Delta: only the added exercise judged; the rest is as passed. Captures not opened (judged from the packet's JSON and solution).
+- Delta only: task's order-of-magnitude rule (threshold 3) and the solution's head-estimate paragraph.
+- The rule is stated before the student answers and does not disclose the answer.
+- Head estimate $10^{-5+3+2} = 10^{0}$ m agrees with 0.48 m and the key.
+- All distractors stay consistent under the new rule (0.012, 0.048, 4.8 m).
+- Range check 0.36–0.60 m gives the same order of magnitude.
+- No captures listed; none opened.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 86f7d1dbadcfe8ae
+CONTENT-HASH: fb179a5af8d62bce
 
 ## Blocking
 - none
@@ -8,7 +8,8 @@ CONTENT-HASH: 86f7d1dbadcfe8ae
 - none
 
 ## Checked
-- Delta fy2-5-L1-10 (feedback and solution re-set): fy2-5-open-exercises-1280-9.png. "Tarkempi lasku" now one chain with ≈, "tuhansia megajoulea" and the 159 l barrel line read correctly, Järkevyys block set apart, stacked units legible, no clipping.
+- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L1-06 card (reworded option, feedback); Mallivastaus block with its aligned chain.
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

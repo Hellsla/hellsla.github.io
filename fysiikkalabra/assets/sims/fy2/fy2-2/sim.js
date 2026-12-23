@@ -111,8 +111,8 @@ new p5((p) => {
     p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     selK.selected(FI.bensiini); setL(lg(objOf('bensiini')));
-    btnUp.mousePressed(() => { setL(Math.round(L) + 1); p.redraw(); });
-    btnDown.mousePressed(() => { setL(Math.round(L) - 1); p.redraw(); });
+    btnUp.elt.addEventListener('click', () => { setL(Math.round(L) + 1); p.redraw(); });
+    btnDown.elt.addEventListener('click', () => { setL(Math.round(L) - 1); p.redraw(); });
     const jump = () => { setL(lg(byName(selK.value()))); p.redraw(); };
     selK.elt.addEventListener('change', jump);
     selK.elt.addEventListener('input', jump);

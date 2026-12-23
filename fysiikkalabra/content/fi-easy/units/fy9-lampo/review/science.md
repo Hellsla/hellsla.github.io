@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4ce9c3b42266236f
-
-Delta review of the changed tasks under B 312; the rest not re-judged.
+CONTENT-HASH: 5b2d7e99e752de22
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-- s8 d: the "reasonableness" criterion was dropped, but the model solution still has a Järkevyys/reasonableness paragraph (33 % vs 37 %). That is fine as an unscored model step.
+- `sovella/solutions.md` ja `tasks.json` s9: ratkaisu, kriteeri ja vihje käyttävät yhä arvoja 70 % = 0,70, 40 m³, 20 °C ja 10 °C, kun tehtävä antaa nyt 70,0 %, 40,0 m³, 20,0 °C ja 10,0 °C. Päivitä Annettu-, Muunnokset- ja Sijoitus-rivit (0,700; 40,0 m³), jotta kolmen numeron perustelu näkyy.
 
 ## Checked
-- Recomputed: 40/180 = 0.222 K/s; c = 900 J/(kg K) (0.4 % from 896); t = 360 s; Q = 3.78 + 50.1 = 53.9 kJ; Qv = 20.1 kJ; m_s = 0.0489 kg, left 0.101 kg. All match the criteria.
-- Part points sum to 15 in s7 (4+4+4+3) and s8 (4+3+4+4); the criteria of each part sum to the part points.
-- The significant figures stated (2 in s7, 3 in s8) are consistent with the data.
+Delta: s9 laskettu uudelleen: 1,637 kPa, 484 g, 108 g; kolme merkitsevää numeroa vastaa nyt lähtötietoja. Tehtäviä on 10, joten muita on yhdeksän.

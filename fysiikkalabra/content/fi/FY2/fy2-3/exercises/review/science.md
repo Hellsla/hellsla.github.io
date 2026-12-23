@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f58cfb84f6a1e680
-SCOPE: delta added-exercise from 369ef5d3748a18e2 base 16be6589b711
+CONTENT-HASH: e723e9012b223a75
 
 ## Blocking
+None.
 
 ## Polish
-- Earlier item outside this delta (L3-04 Järkevyys "Suomessa") is unchanged.
+None.
 
 ## Checked
-- Hash f58cfb84f6a1e680 at the start and at the end.
-- Delta only: fy2-3-L2-09 added.
-- The model is the lesson's own, $P = \Delta E/\Delta t$ with the same symbols. The task states its condition (the energy is converted evenly over the day), so the result is the mean power.
-- One script, my own numbers: 1,0·10^7 J / 86 400 s = 116 W → 10^2 W. At 8…12 MJ: 93…139 W, still 10^2.
-- Options: mega read as kilo → 0,116 W → 10^-1; a day of 10^6 s → 10 W → 10^1; minutes as seconds → 6,9·10^3 → 10^4. Exactly one option is correct, and each feedback is right.
-- Reasons: 10 MJ ≠ 10^7 W (J vs W; 10^7 W = 10^5 lamps of 100 W); 1800 s → 5,6·10^3 W; the product is 8,6·10^11 J·s. Exactly one reason is correct.
-- The Järkevyys (a person ≈ a 100 W lamp) is a real check.
-- answers.py block matches (116 W, decade 2).
+- Delta: the four reasons of fy2-3-L2-09 and two Järkevyys rows in solutions.md.
+- L2-09: 10^7 J / 86 400 s = 116 W → 10^2 W. Exactly one reason is correct (energy divided by the seconds of a day).
+- L2-09 distractors: energy taken as power, 1800 s (5,6 · 10^3 W) and the product (8,6 · 10^11 J s) are false, and each feedback answers its shortened option.
+- 30 kW motor: 3,6 · 10^6 J / 120 s = 30 kW, which is 15 times a 2 kW kettle; the earlier "tens of times" was wrong.
+- Horsepower task: 3677,5 W is 1,84 times 2 kW, so "lähes kaksi kertaa" is right; 6,6 MJ and 1,8 kWh agree.
+- The kettle's 2 kW is the lesson's table value.
+- Hash e723e9012b223a75 at the start and at the end.

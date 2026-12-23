@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 23de26c6457f1176
+CONTENT-HASH: 3e256f18a2810abd
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md L3-03 Vastaus — the rounding reason still names 240 J (three significant figures by the house rule); the limiting data are η = 90 % and the square readings (2 and 8); name those (carried from the previous report, outside this diff).
+- solutions.md L3-03 Vastaus — carried, if not yet changed: name the limiting data (90 % and the square readings) as the rounding reason, not 240 J.
 
 ## Checked
-- Delta: exercises.json L2-08, feedback of "Rivi 2", only "Joulut" → "Joulet"; no number, symbol or formula changed.
-- Recomputed: 2500 W · 240 s = 600 000 J = 600 kJ; 1 W · 1 s = 1 J, so the sentence about joules and watts is right.
-- Row 2 is still correctly described as right; the one wrong row is row 4 (360/600 = 0,60, not 1,67).
-- Hash 23de26c6457f1176 at the start and the end.
+- Delta: L1-06, option 3. 'Impossible because efficiency is always exactly 100 %' has the right verdict but a false reason, so it is wrong as a whole; option 1 is still the only correct one.
+- Its feedback is right: energy is conserved, part becomes losses, usually under 100 %, only over 100 % is impossible. It agrees with the lesson's 'enintään 100 %'.
+- Hash the same at the start and the end.

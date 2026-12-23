@@ -7,7 +7,7 @@
 **Perustelu:** Jokaisessa pompussa osa pallon mekaanisesta energiasta eli liike- ja potentiaalienergiasta muuttuu pallon ja lattian lämpöenergiaksi ja ääneksi. Energia ei häviä. Se muuttuu kuitenkin muotoon, josta pallo ei saa sitä takaisin liikkeeseen. Energian säilyminen ei vaadi, että pallo pomppaa yhtä korkealle. Se vaatii, että kaikkien energiamuotojen summa pysyy samana.
 
 ### c)
-**Perustelu:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. Siten $15\,\text{Wh} = 15 \cdot 3600\,\text{J}$, mikä on $54\,000\,\text{J}$ eli $54\,\text{kJ}$. Vastaus $15\,\text{kJ}$ syntyy, jos wattitunti luullaan kilojouleksi.
+**Perustelu:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. Siten $12\,\text{Wh} = 12 \cdot 3600\,\text{J}$, mikä on $43\,200\,\text{J} \approx 43\,\text{kJ}$. Vastaus $12\,\text{kJ}$ syntyy, jos wattitunti luullaan kilojouleksi.
 
 ### d)
 **Perustelu:** Energia on teho kertaa aika. LED-lamppu kuluttaa $5\,\text{W} \cdot 10\,\text{h} = 50\,\text{Wh}$ ja hehkulamppu $60\,\text{W} \cdot 1\,\text{h} = 60\,\text{Wh}$. Hehkulamppu kuluttaa enemmän, vaikka se palaa vain kymmenesosan ajasta. Pelkkä teho tai pelkkä aika ei ratkaise.
@@ -245,7 +245,7 @@ $$
 **Annettu:** kesäkuu $880\,\text{kWh}$, heinäkuu $860\,\text{kWh}$, syyskuu $440\,\text{kWh}$; jokaisen lukeman epävarmuus $\pm 20\,\text{kWh}$
 **Kysytty:** onko kuukausien ero todellinen
 **Periaate:** Ero on todellinen vain, jos se on suurempi kuin lukemien epävarmuus. Kahden lukeman erotuksen epävarmuus on enintään lukemien epävarmuuksien summa.
-**Mallivastaus:** Epävarmuusväli on väli, johon oikea arvo kuuluu. Kesäkuun epävarmuusväli on $860\ldots 900\,\text{kWh}$ ja heinäkuun $840\ldots 880\,\text{kWh}$, ja välit menevät päällekkäin. Ero on
+**Mallivastaus:** Epävarmuusväli on väli, jolla oikea arvo todennäköisesti on. Kesäkuun epävarmuusväli on $860\ldots 900\,\text{kWh}$ ja heinäkuun $840\ldots 880\,\text{kWh}$, ja välit menevät päällekkäin. Ero on
 
 $$
 \begin{aligned}

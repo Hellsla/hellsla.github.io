@@ -9,7 +9,7 @@
 ## Ydinajatus
 Tässä luvussa polttoaine tarkoittaa kemiallista polttoainetta. Se on aine, jonka kemiallinen energia vapautetaan polttamalla. Myös ydinvoimalan uraania sanotaan polttoaineeksi. Ydinpolttoaine ei kuitenkaan pala. Sen energia on ydinenergiaa (luku *Energialajit ja energian säilyminen*). Kemiallinen energia on energiaa, joka on varastoitunut aineen rakenteeseen eli siihen, miten atomit ovat liittyneet toisiinsa molekyyleiksi. Kun polttoaine palaa, rakenne muuttuu. Silloin energiaa vapautuu lämpönä ja valona. Energiaa ei synny tyhjästä. Kemiallinen energia muuntuu toiseen muotoon. Sama pätee ruokaan: elimistö "polttaa" ravinnon hitaasti ja vapauttaa siitä energiaa.
 
-<svg data-fig="energia" viewBox="0 0 600 330" role="img" aria-label="Vertailukuva. Energiat ovat mittakaavassa. Kuvassa on kilogramma polttopuuta ja kilogramma bensiiniä. Kummankin vieressä on palkki. Palkki näyttää, kuinka paljon energiaa vapautuu, kun aine palaa: polttopuusta 15 megajoulea ja bensiinistä 43 megajoulea. Massa on sama, mutta energia on eri. Ero johtuu polttoaineen lämpöarvosta. Vapautuva energia on massa kertaa lämpöarvo." style="max-width:100%;font-size:24px">
+<svg data-fig="energia" viewBox="0 0 600 330" role="img" aria-label="Vertailukuva. Energiat ovat mittakaavassa. Kuvassa on kilogramma ilmakuivaa polttopuuta ja kilogramma bensiiniä. Kummankin vieressä on palkki. Palkki näyttää, kuinka paljon energiaa vapautuu, kun aine palaa: polttopuusta 15 megajoulea ja bensiinistä 43 megajoulea. Massa on sama, mutta energia on eri. Ero johtuu polttoaineen lämpöarvosta. Vapautuva energia on massa kertaa lämpöarvo." style="max-width:100%;font-size:24px">
   <foreignObject x="20" y="11.5" width="180" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{sama massa}$</div></foreignObject>
   <foreignObject x="264" y="11.5" width="330" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{palaessa vapautuva energia}$</div></foreignObject>
   <line x1="286" y1="50" x2="286" y2="262" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -87,6 +87,8 @@ Taulukossa on yleisten polttoaineiden lämpöarvoja. Ne ovat tehollisia lämpöa
 | polttopuu (ilmakuiva) | 15 |
 | turve (jyrsinturve) | 10 |
 
+Eri taulukoiden arvot poikkeavat hieman.
+
 Lähteet: polttopuu ($13\text{–}15\,\text{GJ/t}$, kosteus $20\text{–}25\,\%$) ja jyrsinturve ($9\text{–}11\,\text{GJ/t}$, kosteus $40\text{–}50\,\%$): Tilastokeskus, *Polttoaineluokitus, määritelmät* (2017). Maakaasu $48{,}0\,\text{MJ/kg}$: IPCC, *2006 Guidelines for National Greenhouse Gas Inventories*, osa 2, oletuslämpöarvojen taulukko (2006). Tyypillisiä arvoja: kivihiili (IPCC 2006: $25{,}8\,\text{MJ/kg}$), diesel (IPCC 2006: $43{,}0\,\text{MJ/kg}$), bensiini ($43\,\text{MJ/kg}$) ja puupelletti (julkaistu tyypillinen arvo). Puhtaan bensiinin IPCC 2006 -arvo on $44{,}3\,\text{MJ/kg}$. Suomalaisessa bensiinissä on kuitenkin etanolia, jonka lämpöarvo on pienempi. Arvot on pyöristetty.
 
 <svg data-fig="lampoarvot" viewBox="0 0 600 372" role="img" aria-label="Vaakapylväskaavio polttoaineiden lämpöarvoista yksikössä MJ/kg, pyöristettyjä arvoja: maakaasu 48, bensiini 43, diesel 43, kivihiili 26, puupelletti 17, polttopuu (ilmakuiva) 15 ja turve 10. Pylväiden pituudet ovat mittakaavassa. Maakaasun pylväs on noin viisi kertaa turpeen pylvään pituinen." style="max-width:100%;font-size:24px">
@@ -140,7 +142,7 @@ Muuta ensin massa kilogrammoiksi: $0{,}250\,\text{kg}$. Lämpöarvo kertoo energ
 ```
 
 ### Kosteus ja polttoaineen laatu
-Märkä puu antaa kilogrammaa kohti vähemmän energiaa kuin kuiva puu. Syitä on kaksi. Osa puun massasta on vettä, joka ei pala. Lisäksi osa vapautuvasta energiasta kuluu tämän veden höyrystämiseen. Siksi taulukon polttopuu on ilmakuivaa (kosteus $20\text{–}25\,\%$). Turve on jyrsinturvetta, jonka kosteus on $40\text{–}50\,\%$. Kuivemmasta puusta saa enemmän energiaa: MAFY-taulukossa kuivan puun lämpöarvo on $16{,}2\,\text{MJ/kg}$.
+Märkä puu antaa kilogrammaa kohti vähemmän energiaa kuin kuiva puu. Syitä on kaksi. Osa puun massasta on vettä, joka ei pala. Lisäksi osa vapautuvasta energiasta kuluu tämän veden höyrystämiseen. Siksi taulukon polttopuu on ilmakuivaa (kosteus $20\text{–}25\,\%$). Turve on jyrsinturvetta, jonka kosteus on $40\text{–}50\,\%$. Kuivemmasta puusta saa enemmän energiaa: MAFY-taulukossa kuivan puun lämpöarvo on $16{,}2\,\text{MJ/kg}$. Täysin kuivan puun lämpöarvo on vielä suurempi, noin $19\,\text{MJ/kg}$.
 
 ```pysahdy
 Kaksi polttopuukiloa painaa yhtä paljon, mutta toinen on kuivaa ja toinen märkää. Kummasta vapautuu enemmän energiaa? Miksi?

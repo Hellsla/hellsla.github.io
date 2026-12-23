@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0320d1c1bce631af
+CONTENT-HASH: 30e50bac082394c6
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi/FY7/fy7-13/exercises/exercises.json:388 — 'Annettu väli on maksimista toiseen reiän yli' is hard to read — 'Tarkista etäisyys x. Annettu väli on yhdestä ensimmäisen kertaluvun maksimista toiseen, reiän yli.'
+- content/fi/FY7/fy7-13/exercises/exercises.json:388 — 'maksimista toiseen maksimiin reiän yli' does not say which maxima — 'Tarkista etäisyys $x$. Annettu väli on yhdestä ensimmäisen kertaluvun maksimista toiseen, reiän yli.'
 
 ## Checked
-- Delta: mistake values match the named errors (cos or tan for sin, missing k, rounding k up, full spacing as x, one spectrum edge instead of width).
-- The 10^-3 m option feedback now addresses the rounding of 6,3 to the next order; the correct option states the same rule.
-- No mistake value within tolerance of an answer.
-- Language checked: fi. Hash unchanged at start and end.
+- Delta: symbols k and x are now in LaTeX in four mistake feedbacks; meaning unchanged.
+- "k = −1 … k = 1" feedback matches the task text of its exercise (full spacing between the first-order maxima).
+- L3-02 feedback: the new wording is grammatical; value 0.9777 µm still matches the named error (89 mm used as x).
+- The changed feedbacks disclose no answer.
+- Language checked: fi. Hash 30e50bac082394c6 unchanged at start and end.
