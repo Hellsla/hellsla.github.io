@@ -8,7 +8,7 @@ In a browser:
   - parseLines: one entry per line, blank lines and spaces dropped, CRLF
   - numbers mode: default 1-30, a range, single numbers switched off, "remove the drawn one" never repeats until Nollaa
   - names mode: a list pasted in; the drawn name is removed from the list and Nollaa puts it back; an empty list cannot spin
-  - NO student data kept: after names were typed, drawn and the language switched, no localStorage / sessionStorage value
+  - NO student data kept by default (since work queue 100.2 only when the teacher ticks Muista lista tällä laitteella, see below): after names were typed, drawn and the language switched, no localStorage / sessionStorage value
     and no IndexedDB/cookie holds a name, and no network request was made
   - the page text is Finnish and English (the language button), no name in the examples ("Opiskelija 1", "Student 1")
   - keyboard: the Space key on the Spin button spins (the timer shortcut must not take it), Tab reaches every control
@@ -45,6 +45,9 @@ In a browser:
     a stroke in Liila / Ruskea / Musta is saved with that colour and undone like any other, old strokes keep their colour
   - drawing mode (work queue 76.12, B 428): the text bar is hidden and one pen bar stays: one Kynä, one Tyhjennä (Tyhjennä piirros), Peruuta and Tee uudelleen
     in the pen bar, Valmis takes everything back (Peruuta and Tee uudelleen back in the text bar, history kept); only visibility changed; at 390 and 360 px the drawing area is large
+  - Nimilista (work queue 100.2, teacher 2026-12-21): off by default (nothing stored); Muista lista tällä laitteella keeps the list in localStorage key kiviruukki.roster only, a reload
+    brings it back, a drawn name stays in the saved list, Unohda lista deletes it and clears the list, unticking deletes it; import of a .txt / .csv file (header row, quotes, ; and tab,
+    first non-number column) in the browser; an empty list says so and cannot spin; fi/en; no network
   - Tuntirunko (work queue 100.1): phases (title, goal, minutes) in a card; starting a phase sets and starts the Ajastin and shows title and goal large above the board text;
     next / previous / Lopeta, the plan is in localStorage only (no phase running after a reload), its own Peruuta muutos / Tee uudelleen (also Ctrl+Z / Ctrl+Y in the card),
     typed HTML shown as text, fi/en, 390 px, no network (this part runs over a local http server: the timer is an iframe)
@@ -701,13 +704,14 @@ with sync_playwright() as pw:
     check(not errs, "round: no page errors: " + "; ".join(errs))
     ctx.close()
 
+    # (the roster controls, .wheel-roster (100.2), have their words as text on purpose: remembering names must be plain to read; checked in the Nimilista block)
     # (the team settings, #wheelTeamsPane, have the labelled fields and the order words the teacher approved as text, B 405; their names are checked in the teams block)
     # ---- symbol buttons: aria-label = title, little visible text, fi and en ---------------------------------------------
     ctx, page, reqs, errs = open_page(br, reduced=True)
     open_wheel(page)
     page.click("#wheelTabB")                                     # shows both list panes
     for lang in ("fi", "en"):
-        bad = page.evaluate("""() => [...document.querySelectorAll('#wheel button:not(.card-close):not(#wheelNums button):not(#wheelTeamsPane button), #wheel .wheel-check, #wheel .wheel-row:not(#wheelTeamsPane .wheel-row)')].map(e => {
+        bad = page.evaluate("""() => [...document.querySelectorAll('#wheel button:not(.card-close):not(#wheelNums button):not(#wheelTeamsPane button):not(.wheel-roster button), #wheel .wheel-check:not(.wheel-roster .wheel-check), #wheel .wheel-row:not(#wheelTeamsPane .wheel-row)')].map(e => {
           const c = e.matches('label') ? e.querySelector('input') : e;
           const al = (c.getAttribute('aria-label') || '').trim(), ti = (e.getAttribute('title') || '').trim();
           const vis = [...e.querySelectorAll(':scope > span:not(.wheel-cnt), :scope > svg')].length;
@@ -1203,6 +1207,49 @@ with sync_playwright() as pw:
             os.makedirs(SHOTS, exist_ok=True); page.screenshot(path=os.path.join(SHOTS, f"ruukkitaulu-94-{w}.png"))
         ctx.close()
 
+    # ---- Nimilista (work queue 100.2): optional remembering of the class list on this device ---------------------------------
+    ctx, page, reqs, errs = open_page(br, reduced=True)
+    open_wheel(page); page.click("#wheelTabNames")
+    page.fill("#wheelNames", "Testinimi Alfa\nTestinimi Beeta\nTestinimi Gamma")
+    check(not page.is_checked("#wheelRemember") and page.evaluate("localStorage.getItem('kiviruukki.roster')") is None
+          and "Testinimi" not in page.evaluate("JSON.stringify({...localStorage})"), "100.2: by default nothing is stored (the box is off)")
+    page.check("#wheelRemember")
+    st = page.evaluate("localStorage.getItem('kiviruukki.roster')")
+    check(st and "Testinimi Beeta" in st, "100.2: ticking Muista lista tällä laitteella stores the list in kiviruukki.roster")
+    check("Testinimi" not in (page.evaluate("localStorage.getItem('kiviruukki.wheel')") or ""), "100.2: the wheel's own settings key holds no name")
+    page.reload(); page.wait_for_selector("#wheel", state="attached"); open_wheel(page); page.click("#wheelTabNames")
+    check(page.input_value("#wheelNames").split("\n") == ["Testinimi Alfa", "Testinimi Beeta", "Testinimi Gamma"] and page.is_checked("#wheelRemember"),
+          "100.2: a reload brings the list back and the box stays ticked")
+    page.check("#wheelRemove") if page.locator("#wheelRemove").count() and not page.is_checked("#wheelRemove") else None
+    page.click("#wheelSpin"); page.wait_for_timeout(1500)
+    left = len([x for x in page.input_value("#wheelNames").split("\n") if x.strip()])
+    st = page.evaluate("localStorage.getItem('kiviruukki.roster')")
+    check(st and st.count("Testinimi") == 3, f"100.2: a drawn name that is out for now stays in the saved list (names left on screen: {left})")
+    # import
+    page.click("#wheelForget")
+    check(page.input_value("#wheelNames") == "" and page.evaluate("localStorage.getItem('kiviruukki.roster')") is None and not page.is_checked("#wheelRemember"),
+          "100.2: Unohda lista deletes the saved list, unticks the box and clears the list")
+    check("Lista on tyhjä" in page.inner_text("#wheelNote") and page.is_disabled("#wheelSpin"), "100.2: an empty list says so and cannot spin")
+    csv = "Nimi;Luokka\n1;\"Testinimi Delta\";26-1X\n\nTestinimi Epsilon;26-1X\n".encode("utf-8")
+    page.set_input_files("#wheelImportFile", files=[{"name": "luokka.csv", "mimeType": "text/csv", "buffer": csv}]); page.wait_for_timeout(300)
+    check(page.input_value("#wheelNames").split("\n") == ["Testinimi Delta", "Testinimi Epsilon"] and "2 nimeä tuotu" in page.inner_text("#wheelRosterNote"),
+          "100.2: a CSV file is imported (header row dropped, row number skipped, quotes removed)")
+    check(page.evaluate("localStorage.getItem('kiviruukki.roster')") is None, "100.2: an import alone stores nothing")
+    page.set_input_files("#wheelImportFile", files=[{"name": "x.txt", "mimeType": "text/plain", "buffer": b"\n  \n"}]); page.wait_for_timeout(300)
+    check("ei löytynyt" in page.inner_text("#wheelRosterNote"), "100.2: a file with no names says so")
+    page.check("#wheelRemember"); page.uncheck("#wheelRemember")
+    check(page.evaluate("localStorage.getItem('kiviruukki.roster')") is None, "100.2: unticking the box deletes the saved list")
+    page.click("#langBtn"); page.wait_for_timeout(200)
+    check(page.inner_text(".wheel-roster .wheel-check") == "Remember the list on this device" and page.inner_text("#wheelForget") == "Forget the list" and page.inner_text("#wheelImport") == "Import from a file",
+          "100.2: the controls are in English")
+    check(not reqs and not errs, f"100.2: no network request and no page errors ({reqs} {errs})")
+    ctx.close()
+    ctx, page, reqs, errs = open_page(br, width=360, height=740, touch=True)
+    open_wheel(page); page.click("#wheelTabNames")
+    ok = page.evaluate("""(() => { const r = document.querySelector('.wheel-roster').getBoundingClientRect(), w = document.getElementById('wheel').getBoundingClientRect();
+      return r.left >= w.left - 1 && r.right <= w.right + 1 && document.documentElement.scrollWidth <= innerWidth + 1; })()""")
+    check(ok, "100.2 (360): the roster controls fit the card")
+    ctx.close()
     # ---- Tuntirunko (work queue 100.1): the lesson in phases; the Ajastin starts with a phase, the goal shows large --------------
     # the timer card is an iframe: scripts may press its buttons only on the same origin, so this part runs over http from a local server
     import functools, http.server, threading

@@ -1,0 +1,1101 @@
+{
+ "intro": "The exam covers the whole module: forms of energy, conservation and transformation of energy, power and efficiency, fuels and heating value, ways of producing energy, transmission of energy, and the effects of energy production on the environment and the climate. In marking, the same mistake costs points only once: if you continue correctly from a wrong intermediate result, you get the points for the later steps.",
+ "minutes": 120,
+ "max_points": 70,
+ "sections": [
+  {
+   "title": "Part 1: Basic skills",
+   "tasks": [
+    "fy2-k1"
+   ]
+  },
+  {
+   "title": "Part 2: Basic tasks",
+   "choose": 2,
+   "tasks": [
+    "fy2-k2",
+    "fy2-k3",
+    "fy2-k4",
+    "fy2-k5"
+   ]
+  },
+  {
+   "title": "Part 3: Applied tasks",
+   "choose": 1,
+   "tasks": [
+    "fy2-k6",
+    "fy2-k7"
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "fy2-k1",
+   "title": "Multiple choice",
+   "text": "Choose one option in each part. A correct answer is worth $2$ p; a wrong or missing answer $0$ p.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "choice",
+     "points": 2,
+     "text": "A cyclist's bicycle has a dynamo that lights a lamp. Which chain of energy transformations describes the situation best?",
+     "options": [
+      "electrical energy → kinetic energy → radiant energy",
+      "chemical energy of food → kinetic energy → electrical energy → radiant energy",
+      "kinetic energy → chemical energy → radiant energy",
+      "radiant energy → electrical energy → kinetic energy"
+     ],
+     "correct": 1,
+     "tag": "concept"
+    },
+    {
+     "id": "b",
+     "kind": "choice",
+     "points": 2,
+     "text": "A ball is dropped on the floor and it bounces lower each time until it comes to rest on the floor. Which statement is true?",
+     "options": [
+      "The energy gradually becomes thermal energy of the ball and the floor, and sound, and the total energy does not change.",
+      "The energy of the ball gradually disappears.",
+      "The energy becomes potential energy of the ball, which stays on the floor.",
+      "Energy is conserved only if the ball bounces back to the same height."
+     ],
+     "correct": 0,
+     "tag": "concept"
+    },
+    {
+     "id": "c",
+     "kind": "choice",
+     "points": 2,
+     "text": "A phone battery can store $15\\,\\text{Wh}$ of energy. How much is this in joules?",
+     "options": [
+      "$540\\,\\text{J}$",
+      "$15\\,\\text{kJ}$",
+      "$54\\,\\text{kJ}$",
+      "$54\\,\\text{MJ}$"
+     ],
+     "correct": 2,
+     "tag": "math"
+    },
+    {
+     "id": "d",
+     "kind": "choice",
+     "points": 2,
+     "text": "An LED lamp with a power of $5\\,\\text{W}$ is on for $10\\,\\text{h}$. An incandescent lamp with a power of $60\\,\\text{W}$ is on for $1\\,\\text{h}$. Which one uses more energy?",
+     "options": [
+      "the LED lamp",
+      "the incandescent lamp",
+      "both use the same amount",
+      "It cannot be deduced from the given information."
+     ],
+     "correct": 1,
+     "tag": "math"
+    },
+    {
+     "id": "e",
+     "kind": "choice",
+     "points": 2,
+     "text": "A device takes in an energy of $400\\,\\text{J}$, and $120\\,\\text{J}$ of it becomes waste heat. What is the efficiency of the device?",
+     "options": [
+      "$30\\,\\%$",
+      "$70\\,\\%$",
+      "$120\\,\\%$",
+      "$3.3$"
+     ],
+     "correct": 1,
+     "tag": "math"
+    },
+    {
+     "id": "f",
+     "kind": "choice",
+     "points": 2,
+     "text": "What is the order of magnitude of the electrical power of the largest nuclear power plant unit in Finland?",
+     "options": [
+      "$1.6\\,\\text{kW}$",
+      "$1.6\\,\\text{MW}$",
+      "$1.6\\,\\text{GW}$",
+      "$1.6\\,\\text{TW}$"
+     ],
+     "correct": 2,
+     "tag": "concept"
+    },
+    {
+     "id": "g",
+     "kind": "choice",
+     "points": 2,
+     "text": "A boiler burns a fuel whose heating value is half that of the fuel used earlier. The mass of fuel burned is twice the earlier mass. How does the energy released change?",
+     "options": [
+      "It doubles.",
+      "It halves.",
+      "It stays the same.",
+      "It becomes four times as large."
+     ],
+     "correct": 2,
+     "tag": "math"
+    },
+    {
+     "id": "h",
+     "kind": "choice",
+     "points": 2,
+     "text": "The production and consumption of electricity must be in balance at every moment. Which of the following ways of production is best suited to quickly evening out the variation of wind power?",
+     "options": [
+      "solar power",
+      "nuclear power",
+      "wind power in another town",
+      "hydropower"
+     ],
+     "correct": 3,
+     "tag": "concept"
+    },
+    {
+     "id": "i",
+     "kind": "choice",
+     "points": 2,
+     "text": "Electricity is transmitted from a power plant at a power of $500\\,\\text{MW}$. The transmission losses are $2.5\\,\\%$. How much power is lost in transmission?",
+     "options": [
+      "$1.25\\,\\text{MW}$",
+      "$12.5\\,\\text{MW}$",
+      "$125\\,\\text{MW}$",
+      "$487.5\\,\\text{MW}$"
+     ],
+     "correct": 1,
+     "tag": "math"
+    },
+    {
+     "id": "j",
+     "kind": "choice",
+     "points": 2,
+     "text": "Which statement about the greenhouse effect is true?",
+     "options": [
+      "Greenhouse gases let the Sun's radiation pass through almost freely, but slow down the escape of the thermal radiation emitted by the Earth into space.",
+      "Greenhouse gases prevent the Sun's radiation from reaching the ground.",
+      "Without the greenhouse effect the Earth's surface would be warmer than it is now.",
+      "The greenhouse effect is caused by the thinning of the ozone layer."
+     ],
+     "correct": 0,
+     "tag": "concept"
+    }
+   ],
+   "skills": [
+    "fy2-1",
+    "fy2-2",
+    "fy2-3",
+    "fy2-4",
+    "fy2-5",
+    "fy2-6",
+    "fy2-7",
+    "fy2-8"
+   ],
+   "links": {
+    "concept": "fy2-1",
+    "math": "fy2-3"
+   }
+  },
+  {
+   "id": "fy2-k2",
+   "title": "Charging an electric car",
+   "source": "example",
+   "text": "The battery of an electric car can store $64\\,\\text{kWh}$ of energy. The car is charged at home at a charging point that takes a power of $11\\,\\text{kW}$ from the electricity grid. The charge of the battery rises from $20\\,\\%$ to $80\\,\\%$. The efficiency of charging is $90\\,\\%$, that is, $90\\,\\%$ of the energy taken from the grid ends up in the battery. Electricity costs $12$ cents per kilowatt-hour.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 5,
+     "text": "How much energy is charged into the battery, and how much energy is taken from the electricity grid?",
+     "answer": [
+      {
+       "name": "bat",
+       "value": 38.4,
+       "unit": "kWh",
+       "tolerance": 0.02
+      },
+      {
+       "name": "grid",
+       "value": 42.7,
+       "unit": "kWh",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "text": "$60\\,\\%$ of the capacity is charged into the battery: $0.60 \\cdot 64\\,\\text{kWh}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "Efficiency $\\eta = \\tfrac{E_\\text{useful}}{E_\\text{input}}$, from which $E_\\text{input} = \\tfrac{E_\\text{useful}}{\\eta}$."
+      },
+      {
+       "key": "calculation",
+       "points": 2,
+       "detail": "$38.4\\,\\text{kWh}$ and $42.7\\,\\text{kWh}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "How long does the charging take?",
+     "answer": {
+      "value": 3.88,
+      "unit": "h",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$P = \\tfrac{E}{t}$, from which $t = \\tfrac{E}{P}$; the power is the power taken from the grid."
+      },
+      {
+       "text": "Uses the energy taken from the grid, not the energy charged into the battery.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "About $3.9\\,\\text{h}$, that is, about $3\\,\\text{h}\\ 50\\,\\text{min}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "How much does the charging cost?",
+     "answer": {
+      "value": 5.12,
+      "unit": "€",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "text": "The price is calculated from the energy taken from the grid.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "About $5.1\\,€$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "During charging the charging point and the battery warm up slightly. Where has the “lost” energy gone? Shouldn't energy be conserved?",
+     "criteria": [
+      {
+       "text": "About $4.3\\,\\text{kWh}$ becomes heat in the charger, the cables and the battery.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Energy is conserved: the waste does not disappear but becomes a less useful form and is transferred to the surroundings.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "Efficiency tells the useful share, not that energy would disappear."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy2-3",
+    "fy2-4",
+    "fy2-2"
+   ],
+   "links": {
+    "transfer": "fy2-4",
+    "math": "fy2-3",
+    "concept": "fy2-4",
+    "communication": "fy2-1"
+   }
+  },
+  {
+   "id": "fy2-k3",
+   "title": "Pellets or oil?",
+   "source": "example",
+   "source_note": "The heating values are typical table values; the heating need of the house is an example.",
+   "text": "Heating a detached house and its hot water takes $18\\,000\\,\\text{kWh}$ of heat per year. The owner of the house compares a pellet boiler with an efficiency of $85\\,\\%$ and an oil boiler with an efficiency of $90\\,\\%$. The heating value of wood pellets is $17\\,\\text{MJ/kg}$ and that of light fuel oil $42.7\\,\\text{MJ/kg}$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 5,
+     "text": "How many kilograms of pellets does the house need per year?",
+     "answer": {
+      "value": 4484,
+      "unit": "kg",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 2,
+       "detail": "The energy of the fuel is $E = \\tfrac{E_\\text{useful}}{\\eta}$ and $E = Hm$, from which $m = \\tfrac{E}{H}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$1\\,\\text{kWh} = 3.6\\,\\text{MJ}$; the result is about $4500\\,\\text{kg} = 4.5\\,\\text{t}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "A few tonnes per year is plausible for a detached house."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 3,
+     "text": "How much light fuel oil would the house need per year? Explain why the masses differ so much.",
+     "answer": {
+      "value": 1686,
+      "unit": "kg",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "About $1700\\,\\text{kg}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1
+      },
+      {
+       "text": "Explains the difference mainly by the heating values: the heating value of oil is about $2.5$ times as large; the difference in efficiencies is small.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "Burning wood releases about $112\\,\\text{g}$ of carbon dioxide and burning light fuel oil about $74\\,\\text{g}$ for every megajoule of the energy of the fuel (IPCC default emission factors). How much carbon dioxide is released per year by burning the fuel of each boiler?",
+     "answer": [
+      {
+       "name": "pellet",
+       "value": 8538,
+       "unit": "kg",
+       "tolerance": 0.02
+      },
+      {
+       "name": "oil",
+       "value": 5328,
+       "unit": "kg",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "The emission is $m = e E_\\text{fuel}$, where $E_\\text{fuel}$ is the energy of the fuel, not the heat received by the house."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "About $8500\\,\\text{kg}$ and $5300\\,\\text{kg}$; the energies of the fuels are $76\\,200\\,\\text{MJ}$ and $72\\,000\\,\\text{MJ}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\text{g} \\to \\text{kg}$; about $8.5\\,\\text{t}$ and $5.3\\,\\text{t}$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 4,
+     "text": "According to part c, burning pellets releases more carbon dioxide than burning oil. Under what conditions can pellet heating nevertheless be a better option for the climate than oil heating? Justify your answer.",
+     "criteria": [
+      {
+       "text": "Distinguishes the origin of the carbon: the carbon of pellets comes from wood that has grown from the atmosphere over recent decades, the carbon of oil from a fossil store that has been underground for millions of years.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "text": "States that the benefit requires the forest to grow: the carbon of wood can be bound back only if new trees grow in place of those felled and the carbon store of the forest does not decrease; releasing fossil carbon increases the carbon dioxide of the atmosphere permanently.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "assumptions",
+       "points": 1,
+       "detail": "Considers the time span: binding takes decades, so in the short term burning pellets adds more carbon dioxide to the atmosphere than burning oil; the benefit may arise only in the long term. The conclusion may be either one when it is justified, and the renewability of wood is not taken as an automatic climate benefit."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy2-5",
+    "fy2-4",
+    "fy2-8"
+   ],
+   "links": {
+    "math": "fy2-5",
+    "concept": "fy2-8",
+    "transfer": "fy2-8",
+    "communication": "fy2-8"
+   }
+  },
+  {
+   "id": "fy2-k4",
+   "title": "Solar panels on the roof",
+   "source": "example",
+   "source_note": "The production figures have been made up as an example of the solar power plant of a house in southern Finland.",
+   "text": "A detached house has a solar panel system on its roof with a peak power of $6.0\\,\\text{kW}$. The table shows the electrical energy produced by the system in each month. Every reading in the table has been measured with an uncertainty of $\\pm 20\\,\\text{kWh}$. The house uses about $15\\,000\\,\\text{kWh}$ of electricity per year.\n\n| month | $E\\ (\\text{kWh})$ |\n|---|---|\n| January | $40$ |\n| February | $150$ |\n| March | $420$ |\n| April | $680$ |\n| May | $870$ |\n| June | $880$ |\n| July | $860$ |\n| August | $700$ |\n| September | $440$ |\n| October | $210$ |\n| November | $60$ |\n| December | $15$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 3,
+     "text": "Present the monthly production as a suitable graph and justify your choice of graph type.",
+     "criteria": [
+      {
+       "key": "graph_axes",
+       "points": 1,
+       "detail": "Months on the horizontal axis, energy with its unit on the vertical axis."
+      },
+      {
+       "text": "A bar chart (or points) where each month has the right height.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "The choice of a bar chart is justified: the months are separate periods, so the points are not joined and a line fitted to them tells nothing.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 3,
+     "text": "What share of the annual electricity consumption of the house do the panels produce?",
+     "answer": [
+      {
+       "name": "E",
+       "value": 5325,
+       "unit": "kWh",
+       "tolerance": 0.01
+      },
+      {
+       "name": "share",
+       "value": 35.5,
+       "unit": "%",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "key": "calculation",
+       "points": 2,
+       "detail": "The annual production is $5325\\,\\text{kWh}$ and the share is $\\tfrac{5325}{15\\,000}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "The share is about $36\\,\\%$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "What is the average power of the panels over the year? What percentage of the peak power is it?",
+     "answer": [
+      {
+       "name": "P",
+       "value": 0.61,
+       "unit": "kW",
+       "tolerance": 0.02
+      },
+      {
+       "name": "f",
+       "value": 10.1,
+       "unit": "%",
+       "tolerance": 0.03
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "The average power is $P = \\tfrac{E}{t}$ over the whole year; a year has $365 \\cdot 24\\,\\text{h} = 8760\\,\\text{h}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$P \\approx 0.61\\,\\text{kW}$, about $10\\,\\%$ of the peak power."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "Explain why the average power is so much smaller than the peak power. Based on the seasonal variation of production, assess whether solar electricity alone could replace the electricity produced with fossil fuels in Finland in order to mitigate climate change.",
+     "criteria": [
+      {
+       "text": "The peak power is reached only on a clear day when the Sun is high; at night the production is zero, and in winter the days are short, just when the most electricity and heat are needed.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Solar electricity produces no emissions during use and reduces the need for fossil electricity in summer.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "It is not enough alone: in winter other production, regulating power or storage is needed."
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "kind": "word",
+     "points": 3,
+     "text": "The reading for June is $880\\,\\text{kWh}$ and for July $860\\,\\text{kWh}$. Can you conclude from this that the panels produced more in June than in July? What about more in June than in September?",
+     "criteria": [
+      {
+       "key": "uncertainty",
+       "points": 1,
+       "detail": "The uncertainty ranges of the readings are $860\\ldots 900\\,\\text{kWh}$ and $840\\ldots 880\\,\\text{kWh}$; the uncertainty of the difference is at most $40\\,\\text{kWh}$."
+      },
+      {
+       "text": "The difference of $20\\,\\text{kWh}$ between June and July is smaller than the uncertainty, so the difference cannot be considered real.",
+       "tag": "experiment",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The difference of $440\\,\\text{kWh}$ between June and September is many times the uncertainty, so the production in June was certainly larger."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy2-3",
+    "fy2-6",
+    "fy2-8",
+    "fy1-4"
+   ],
+   "links": {
+    "graph": "fy1-4",
+    "communication": "fy2-8",
+    "math": "fy2-3",
+    "concept": "fy2-6",
+    "experiment": "fy2-3"
+   }
+  },
+  {
+   "id": "fy2-k5",
+   "title": "Waste heat of a data centre",
+   "source": "example",
+   "text": "The servers of a data centre use electricity at an average power of $20\\,\\text{MW}$ all year round. The waste heat of the centre is recovered and transferred to the district heating network. Assume that the heat recovered is $70\\,\\%$ of the electrical energy used by the servers. A detached house needs about $15\\,000\\,\\text{kWh}$ of heat per year.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 4,
+     "text": "How much electrical energy do the servers use per year? Give the answer in gigawatt-hours.",
+     "answer": {
+      "value": 175.2,
+      "unit": "GWh",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$E = Pt$."
+      },
+      {
+       "key": "units_precision",
+       "points": 2,
+       "detail": "$t = 8760\\,\\text{h}$; $\\text{MWh} \\to \\text{GWh}$; about $180\\,\\text{GWh} = 1.8 \\cdot 10^{2}\\,\\text{GWh}$, two significant figures, because the power $20\\,\\text{MW}$ is given with two; the calculated $175.2\\,\\text{GWh}$ is also accepted."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 4,
+     "text": "Where does the electrical energy used by the servers finally end up? Justify your answer with conservation of energy.",
+     "criteria": [
+      {
+       "text": "Almost all of the electrical energy finally becomes heat; the computing does not store a significant amount of energy.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "text": "Justifies it with conservation of energy: the energy does not disappear but is transferred through the servers to the surroundings as heat.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "Part of the heat escapes to the surroundings, so not all of it can be recovered.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "The annual heat demand of how many detached houses could be covered with the recovered heat?",
+     "answer": {
+      "value": 8200,
+      "unit": "",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "The heat recovered is $0.70 \\cdot 175.2\\,\\text{GWh} \\approx 123\\,\\text{GWh}$ (or from the rounded $180\\,\\text{GWh}$ you get $126\\,\\text{GWh}$).",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\text{GWh} = 10^{6}\\,\\text{kWh}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "About $8200$ houses (two significant figures), the size of a small town."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "Assess the claim: “Because the waste heat is used, the data centre causes no emissions at all.”",
+     "criteria": [
+      {
+       "text": "The emissions depend on how the electricity used by the centre is produced.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Using the waste heat replaces other heat production and reduces its emissions, but it does not remove the emissions of electricity production.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "Concludes with justification that the claim is exaggerated. Either justification is enough: producing the electricity used causes emissions unless the electricity is emission-free, or using the waste heat can reduce the emissions of the heating system, but the emissions of the whole life cycle of the data centre are not necessarily zero even when the electricity used is very low in emissions."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy2-2",
+    "fy2-3",
+    "fy2-7",
+    "fy2-8"
+   ],
+   "links": {
+    "math": "fy2-3",
+    "concept": "fy2-1",
+    "communication": "fy2-8"
+   }
+  },
+  {
+   "id": "fy2-k6",
+   "title": "Electricity on a winter day",
+   "source": "example",
+   "source_note": "The hourly figures have been made up to illustrate the scale of the Finnish electricity system, and they are not statistics of a single day. The capacities and shares are rounded orders of magnitude from the situation in 2025.",
+   "text": "The table has fictional example data illustrating the Finnish electricity system. It shows the electricity consumption and the electrical powers of the different ways of production at three moments of a winter day. The figures are not real measurement results. The difference between consumption and production is imported from neighbouring countries or, if production is larger, exported to them. The powers are in megawatts $(\\text{MW})$.\n\n| | at $3$ | at $9$ | at $18$ |\n|---|---|---|---|\n| consumption | $10\\,200$ | $12\\,800$ | $13\\,500$ |\n| nuclear power | $4400$ | $4400$ | $4400$ |\n| wind power | $5600$ | $2100$ | $900$ |\n| hydropower | $1300$ | $2600$ | $2900$ |\n| other production | $2400$ | $3200$ | $3400$ |\n\nFinland has about $9000\\,\\text{MW}$ of wind power and about $4400\\,\\text{MW}$ of nuclear power. Over a year, wind turbines produce on average about $30\\,\\%$ of the energy they would produce if they ran at full power all the time, and nuclear power plants about $90\\,\\%$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 4,
+     "text": "What share of domestic production is wind power at $3$ o'clock and at $18$ o'clock? Was electricity imported or exported at $3$ o'clock?",
+     "answer": [
+      {
+       "name": "03",
+       "value": 40.9,
+       "unit": "%",
+       "tolerance": 0.02
+      },
+      {
+       "name": "18",
+       "value": 7.8,
+       "unit": "%",
+       "tolerance": 0.03
+      }
+     ],
+     "criteria": [
+      {
+       "text": "Calculates the sum of domestic production: $13\\,700\\,\\text{MW}$ and $11\\,600\\,\\text{MW}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "About $41\\,\\%$ and $8\\,\\%$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1
+      },
+      {
+       "text": "At $3$ o'clock production exceeded consumption by $3500\\,\\text{MW}$, so electricity was exported.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "The average power of wind power over the whole day was $2900\\,\\text{MW}$. How much energy did the wind turbines produce in a day? The annual heat demand ($15\\,000\\,\\text{kWh}$) of how many detached houses is this?",
+     "answer": [
+      {
+       "name": "E",
+       "value": 69.6,
+       "unit": "GWh",
+       "tolerance": 0.02
+      },
+      {
+       "name": "homes",
+       "value": 4640,
+       "unit": "",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$E = Pt$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$69\\,600\\,\\text{MWh} \\approx 70\\,\\text{GWh}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "About the annual demand of $4600$ houses."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 5,
+     "text": "Using the table, explain how the electricity system adjusted to the weakening of the wind during the day.",
+     "criteria": [
+      {
+       "text": "The power of wind power fell from $5600\\,\\text{MW}$ at $3$ o'clock to $900\\,\\text{MW}$ at $18$ o'clock while consumption grew.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "The production of hydropower more than doubled: hydropower can be regulated quickly because water can be stored in reservoirs.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "text": "The power of nuclear power stayed the same: it produces steady base load power and is not regulated according to the wind.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "The remaining shortfall was covered by other production and imports: exports turned into imports.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 7,
+     "text": "Assess the claim: “Finland already has more wind power than nuclear power, so wind power could replace nuclear power.” Justify your answer by calculating the necessary quantities from the information below the table.",
+     "answer": [
+      {
+       "name": "wind",
+       "value": 23.7,
+       "unit": "TWh",
+       "tolerance": 0.02
+      },
+      {
+       "name": "nuc",
+       "value": 34.7,
+       "unit": "TWh",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "text": "Distinguishes power from energy: the claim compares powers, but replacing requires the same energy and suitable timing.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$E = $ share $\\cdot P \\cdot 8760\\,\\text{h}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "About $24\\,\\text{TWh}$ and $35\\,\\text{TWh}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\text{MWh} \\to \\text{TWh}$."
+      },
+      {
+       "text": "States that wind does not produce steadily: in calm weather regulating power, storage or imports are needed.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The claim does not hold as it stands: wind power produces less energy and does so variably."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy2-3",
+    "fy2-6",
+    "fy2-7"
+   ],
+   "links": {
+    "math": "fy2-3",
+    "graph": "fy2-6",
+    "concept": "fy2-6",
+    "communication": "fy2-6",
+    "transfer": "fy2-6"
+   }
+  },
+  {
+   "id": "fy2-k7",
+   "title": "Muscle power or electricity?",
+   "source": "example",
+   "source_note": "The efficiencies are typical values.",
+   "text": "A cyclist pedals for an hour so that the power his muscles give to the pedals is $150\\,\\text{W}$. The efficiency of human muscles is about $25\\,\\%$: about a quarter of the energy of food becomes pedalling. The battery of an electric-assist bicycle can store $500\\,\\text{Wh}$ of energy, and the combined efficiency of the motor and the transmission is $80\\,\\%$. A banana gives about $0.45\\,\\text{MJ}$ of food energy.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 4,
+     "text": "Describe the energy transformations in ordinary cycling, starting from the food. In what forms does the energy finally end up?",
+     "criteria": [
+      {
+       "text": "The chemical energy of food becomes kinetic energy and heat in the muscles.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "The kinetic energy of the bicycle becomes heat because of air resistance and rolling resistance; uphill, part of it is stored as potential energy.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Most of the energy of the food already becomes heat in the muscles (which is why the cyclist gets hot).",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "Finally the energy ends up as heat in the surroundings; the total energy is conserved."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 5,
+     "text": "How much food energy does an hour of pedalling use? How many bananas is this equivalent to?",
+     "answer": [
+      {
+       "name": "E",
+       "value": 2.16,
+       "unit": "MJ",
+       "tolerance": 0.02
+      },
+      {
+       "name": "bananas",
+       "value": 4.8,
+       "unit": "",
+       "tolerance": 0.05
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 2,
+       "detail": "The useful energy is $E = Pt$ and the food energy is $\\tfrac{E}{\\eta}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$1\\,\\text{h} = 3600\\,\\text{s}$; $2.2\\,\\text{MJ}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "About five bananas."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 5,
+     "text": "Consider a simplified model of an electric bicycle that goes by the motor. In this model the cyclist produces no pedalling power at all, but the electric motor gives the same useful power of $150\\,\\text{W}$ for moving the bicycle. How long does a full battery last?",
+     "answer": {
+      "value": 2.67,
+      "unit": "h",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$t = \\tfrac{\\eta E}{P}$."
+      },
+      {
+       "text": "The useful energy obtained is $0.80 \\cdot 500\\,\\text{Wh} = 400\\,\\text{Wh}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "About $2.7\\,\\text{h}$, that is, $2\\,\\text{h}\\ 40\\,\\text{min}$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "In reality the assistance is often smaller and the distance longer."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 6,
+     "text": "Which is the more efficient way of moving in terms of energy, muscle power or an electric motor? Also assess what the comparison fails to notice when only the efficiencies of the muscles and the motor are looked at.",
+     "criteria": [
+      {
+       "text": "The efficiency of the motor, $80\\,\\%$, is more than three times that of the muscles, $25\\,\\%$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "The production of food and of electricity have their own efficiencies and emissions, so the whole chain must be taken into account.",
+       "tag": "transfer",
+       "points": 2
+      },
+      {
+       "text": "The way the electricity is produced decides the emissions of the electric bicycle; producing food also needs energy.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Notes that the cyclist eats anyway, so the result of the comparison depends on what is counted as energy consumption.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "A justified overall assessment, not just a comparison of one number."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy2-1",
+    "fy2-3",
+    "fy2-4",
+    "fy2-6"
+   ],
+   "links": {
+    "concept": "fy2-1",
+    "math": "fy2-4",
+    "transfer": "fy2-4",
+    "communication": "fy2-8"
+   }
+  }
+ ]
+}

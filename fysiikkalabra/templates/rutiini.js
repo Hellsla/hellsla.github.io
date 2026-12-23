@@ -154,6 +154,7 @@
         }
         const j = window.flJudge(input.value, A, tol, v.yksikko, step, exact);
         if (!j) { out.textContent = J.check_number; out.dataset.state = 'hint'; return; }
+        if (j.state === 'hint') { out.textContent = J.check_unit_unknown; out.dataset.state = 'hint'; return; }   // a unit virhe.js cannot read (88.1b): no attempt
         tries += 1;
         let text = '';
         if (j.state === 'ok') {

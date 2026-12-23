@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b565685129de9eed
+CONTENT-HASH: c8437a8e3387cbf1
 
 ## Blocking
 None.
@@ -20,3 +20,4 @@ None.
 - Model solutions follow the seven-step form: Annettu through Järkevyys, symbolic before numeric, with the diagram or principle first in k3 and k7. Yleisiä virheitä are real (milliseconds not converted, the missing weight impulse, a "liikevoima").
 - Workload: about 120 min for 20 p + 30 p + 20 p. No part needs long arithmetic apart from the k6 c integration (see Polish).
 - Not judged here: figure legibility (visual), and the numbers (science; answers.py output matches the solutions).
+- Delta check 88.4b: fy4-k6 b model answer now "noin hetkestä $0{,}34\,\text{s}$ alkaen" (decimal comma, LaTeX unit kept). Git diff shows only that one word; the line from 1100 N at 0.30 s to 600 N at 0.35 s crosses 687 N at 0.341 s. No other mention of 0,33 s in tasks, rubric or figure. `practice.py check FY4/koe` is OK in fi, en and fi-easy.

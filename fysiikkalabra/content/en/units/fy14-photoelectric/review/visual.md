@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 36ff3a926783f09d
+CONTENT-HASH: eb83f9c2dd5b88f6
 
 ## Blocking
 - none
 
 ## Polish
-- none. Reworded prior lines and retrieval prompts read naturally in English; $...$ formulas and units are LaTeX ($E = hf$, $E = \Delta m \cdot c^2$, $Q = 17.6\ \text{MeV}$ style) and nothing can break the layout.
+- none
 
 ## Checked
-- No captures could be made (scripts/screenshot.py needs playwright, not installed). Judged from git diff origin/main and the source files only. Only the inquiry.json text changes of this unit were read.
+- Delta since the previous PASS: one word in the last task's prompt, "your notes" to "your notebook" (git diff, confirmed as the only content change).
+- Capture opened: stage-tarkista-390-3 (taken before the word change, so it shows the position and layout, not the new word).
+- The new word renders from plain text with no layout effect; unchanged content not re-judged.
+
+## Scores
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4

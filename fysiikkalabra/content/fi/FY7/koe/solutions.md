@@ -466,6 +466,6 @@ Mitatulla lämpötila-alueella $2200$–$3000\,\text{K}$ huippu on aallonpituuks
 - Ekstrapolointia (e) pidetään yhtä luotettavana kuin mitattua aluetta.
 
 ### Hyväksytään myös
-- Kohdassa a kuvaaja $(1/\lambda_\text{max}, T)$, jossa $T$ on pystyakselilla: suora kulkee origon kautta ja sen kulmakerroin on $\tfrac{1}{b}$.
+- Kohdassa a kuvaaja $(1/\lambda_\text{max}, T)$, jossa $T$ on pystyakselilla: suora kulkee origon kautta ja sen kulmakerroin on $b$.
 - Kohdassa b kulmakerroin laskentaohjelman sovituksesta origon kautta ($2{,}76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$) kahden luetun pisteen sijaan.
 

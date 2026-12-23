@@ -192,6 +192,52 @@ def nakyvat(rows):
             and r["tarkistus"].get("tila") == "tarkistettu" and r.get("luvut")]
 
 
+def lesson_order(lid):
+    """Luvun paikka kurssijärjestyksessä: (kurssin numero, luvun numero); tuntematon tunnus viimeiseksi."""
+    m = re.fullmatch(r"fy(\d+)-(\d+)", lid)
+    return (int(m.group(1)), int(m.group(2))) if m else (99, 0)
+
+
+def rows_for_lesson(lid, rows, kerrat, limit=6):
+    """Luvun lopun lohkon rivit (47.4; suunnitelman kohta 9): vain `nakyvat()`; rivi näytetään siinä luvussa, jossa sen
+    viimeinen tarvittava asia on opittu eli `luvut`-listan viimeisimmässä luvussa; vanhan opetussuunnitelman rivi vain jos
+    `ops` ei ole lops2016-ero; uusin kerta ensin, enintään `limit`. Ei verkkoa."""
+    kausi = {k["id"]: k for k in kerrat}
+    out = [r for r in nakyvat(rows) if r["kerta"] in kausi and r.get("ops") != "lops2016-ero"
+           and max(r["luvut"], key=lesson_order) == lid]
+    out.sort(key=lambda r: (r["tehtava"], r["osa"]))
+    out.sort(key=lambda r: r["kerta"], reverse=True)
+    return out[:limit]
+
+
+def row_ref(row):
+    """Tehtävän numero rivin viitteeksi: osa `6.3` sellaisenaan, `b` tehtävän perässä (`4b`), ei osia = tehtävän numero."""
+    osa = row["osa"]
+    if osa == "-": return str(row["tehtava"])
+    return osa if re.match(r"^\d+\.\d+$", osa) else f"{row['tehtava']}{osa}"
+
+
+def lesson_block(lid, T, esc, root=None):
+    """Luvun lopun YO-lohko (47.4): suljettu <details>, jossa jokainen rivi on yksi linkki (kerta, tehtävän numero, oma aihe).
+    Tyhjä merkkijono, jos luvulla ei ole tarkistettuja rivejä. Ei YTL:n nimeä, ei pisteitä, ei tehtävätekstiä."""
+    kerrat, rows = load(root)
+    chosen = rows_for_lesson(lid, rows, kerrat)
+    if not chosen: return ""
+    by = {k["id"]: k for k in kerrat}
+    items = []
+    for r in chosen:
+        year, season = by[r["kerta"]]["kausi"].split()
+        ref = T("yo.kevat" if season == "kevät" else "yo.syksy", y=year) + " · " + T("yo.task", n=row_ref(r))
+        aihe = r["aihe"]
+        items.append(
+            f'<li><a class="yo-row" href="{esc(r["linkki"])}" target="_blank" rel="noopener noreferrer">'
+            f'<span class="yo-text"><span class="yo-ref">{esc(ref)}</span> <span class="yo-topic" lang="fi">{esc(aihe)}</span> '
+            f'<span class="visually-hidden">{esc(T("yo.open"))}</span></span>'   # no aria-label: it would hide the topic's lang="fi" from a screen reader
+            f'<span class="yo-ext" aria-hidden="true">\u2197</span></a></li>')
+    return (f'<details class="fold yo-fold" data-fold="yo-hakemisto"><summary><span class="fold-title">{esc(T("yo.title"))}</span></summary>'
+            f'<div class="fold-body"><p class="yo-hint">{esc(T("yo.hint"))}</p><ul class="yo-list">{"".join(items)}</ul></div></details>')
+
+
 # ---- verkkotarkistus ---------------------------------------------------------------------------------------------------
 def fetch(url, tries=3):
     """-> (HTTP-tila tai None, tavut). Uudelleenyritys kahdesti; ei lähetä mitään henkilötietoja."""

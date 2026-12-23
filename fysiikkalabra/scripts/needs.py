@@ -5,6 +5,8 @@
   python scripts/needs.py cross [--from-prior]   the references between modules (no FY1…FY8 order is assumed; only a cycle is an error)
   python scripts/needs.py reverse <target> [--from-prior]   which chapters need a lesson id, `card:<id>` or `math:<id>`
   python scripts/needs.py report [--from-prior]  counts, hub targets, unused registry topics
+  python scripts/needs.py propose <COURSE>       write docs/esitiedot/<COURSE>-ehdotus.md (evidence per chapter; generated, git-ignored)
+  python scripts/needs.py migrate <COURSE> [--write] [--drop]   report, or move the Pohjatiedot lines into the field (--drop: out of inquiry.json)
 
 The map is the optional field `prior` of a chapter's entry in curriculum.json (read by courses.curriculum(), beside
 `prerequisites`), at most five items in order of importance:
@@ -377,6 +379,159 @@ def base_cards(ref):
     return ids
 
 
+# ------------------------------------------------------------------ propose and migrate (PR 3a)
+
+PROPOSAL_DIR = ROOT / "docs" / "esitiedot"
+MATH_HITS = [("trigonometria", r"\\sin|\\cos|\\tan|sini|kosini|tangentti"), ("vektorit", r"\\overline|vektori|komponent"),
+             ("juuret ja potenssit", r"\\sqrt|10\^\{"), ("toisen asteen yhtälö", r"toisen asteen yhtälö|\\pm\s*\\sqrt"),
+             ("logaritmi", r"\\ln|\\log"), ("derivaatta ja tangentti", r"derivaatt|tangentti|kulmakerroin"), ("integraali", r"\\int")]
+
+
+def _stem(word):
+    w = word.lower()
+    return w[:-2] if len(w) > 6 else w
+
+
+def _lesson_text(lid):
+    """The Finnish lesson text of a chapter (lesson.md and its exercises' solutions), "" when there is none."""
+    folder = ROOT / "content" / courses.SOURCE_LANG / courses.course_of(lid) / lid
+    return "\n".join(f.read_text() for f in (folder / "lesson.md", folder / "exercises" / "solutions.md") if f.is_file())
+
+
+def card_hits(lid, text=None):
+    """[(card id, chapter, concept, count)] of concept cards of OTHER chapters whose concept (its stem, so a case ending still matches)
+    appears in this chapter's text, most often first. A candidate is only evidence: the chapter must come earlier (checked by the author
+    and by `check`)."""
+    text, cm = (text if text is not None else _lesson_text(lid)).lower(), cards()
+    names = {}
+    for f in sorted((ROOT / "kortit").glob("fy*.json")):
+        for c in json.loads(f.read_text()).get("kortit", []): names[c["id"]] = c.get("kasite", "")
+    out = []
+    for cid, ch in cm.items():
+        k = names.get(cid, "")
+        if not k or ch == lid or ch is None: continue
+        n = text.count(" ".join(_stem(w) if i == len(k.split()) - 1 else w.lower() for i, w in enumerate(k.split())))
+        if n: out.append((cid, ch, k, n))
+    return sorted(out, key=lambda x: (-x[3], x[0]))
+
+
+def math_hits(text):
+    return [(name, len(re.findall(rx, text, re.I))) for name, rx in MATH_HITS if re.search(rx, text, re.I)]
+
+
+def propose_md(code):
+    """The proposal of a course as Markdown (docs/esitiedot/<code>-ehdotus.md; generated, not committed): for every chapter its present
+    Pohjatiedot with the chapter each names, the concept cards of other chapters its text uses, the mathematics its text shows and
+    the goals and scope notes that name earlier knowledge. Evidence only: the author chooses at most five and writes the lines (plan 4.2)."""
+    m = modules().get(code)
+    if not m: sys.exit(f"{code}: no such module with lessons in curriculum.json")
+    rows, dropped = from_prior_rows()
+    gone = {}
+    for lid, line in dropped: gone.setdefault(lid, []).append(line)
+    notes = m.get("scope_notes") or []
+    out = [f"# {code}: esitiedot, ehdotus (generoitu `needs.py propose {code}`, ei sitoutettu)", "",
+           "Todisteet, ei päätöksiä: valitse luvulle enintään viisi kohdetta tärkeysjärjestykseen (suunnitelma 4.2), kirjoita `use`-rivi (≤90 merkkiä).", ""]
+    if notes: out += ["## Kurssin `scope_notes`", ""] + [f"- {n}" for n in (notes if isinstance(notes, list) else [notes])] + [""]
+    for l in m["lessons"]:
+        lid, text = l["id"], _lesson_text(l["id"])
+        out += [f"## {lid}: {l.get('title', '')}", ""]
+        out += [f"- `prerequisites`: {', '.join(l.get('prerequisites', [])) or 'ei mitään'}"]
+        out += [f"- Nykyinen Pohjatiedot → luku `{r['to']}`: {r['use']}" for r in rows.get(lid, [])]
+        out += [f"- Nykyinen Pohjatiedot ilman lukua (matematiikka tai arki): {x}" for x in gone.get(lid, [])]
+        out += [f"- Tavoite: {g}" for g in l.get("goals", []) if g.startswith("Taidot") or re.search(r"\bFY[1-8]\b", g)]
+        hits = card_hits(lid, text)[:8]
+        out += [f"- Kortti `card:{c}` (luku {ch}, *{k}*): {n} esiintymää" for c, ch, k, n in hits]
+        out += [f"- Matematiikka *{name}*: {n} osumaa" for name, n in math_hits(text)]
+        out += [""]
+    return "\n".join(out)
+
+
+def _insert_after_prerequisites(text, lid, rows):
+    """curriculum.json text with `"prior": [...]` added to the chapter lid, right after its `prerequisites` list, in the file's own layout
+    (the file is not what json.dumps writes, so it is edited as text). Returns None when the chapter has the field already or is not found."""
+    lines = text.split("\n")
+    try: i = next(n for n, x in enumerate(lines) if x.strip() == f'"id": "{lid}",')
+    except StopIteration: return None
+    ind = lines[i][: len(lines[i]) - len(lines[i].lstrip())]
+    j = i
+    while j < len(lines) and not lines[j].startswith(ind + "}"):
+        if lines[j].startswith(ind + '"prior"'): return None
+        j += 1
+    k = next((n for n in range(i, j) if lines[n].startswith(ind + '"prerequisites"')), None)
+    if k is None: return None
+    end = k if lines[k].rstrip().endswith(("],", "]")) else next(n for n in range(k, j) if lines[n].startswith(ind + "]"))
+    block = json.dumps(rows, ensure_ascii=False, indent=2).split("\n")
+    block = [ind + (x if n else f'"prior": {x}') for n, x in enumerate(block)]
+    block[-1] += ","
+    if not lines[end].rstrip().endswith(","): lines[end] = lines[end].rstrip() + ","
+    return "\n".join(lines[: end + 1] + block + lines[end + 1:])
+
+
+def migrate_plan(code):
+    """{lesson id: {"rows": [{to, use}] (the old line word for word), "long": [use over MAX_USE], "tr": {lang: {to: line}}, "dropped": [line]}}
+    for the chapters of a course that have Pohjatiedot lines naming a chapter. The translations are taken by position when the
+    translation has as many lines as the Finnish one (otherwise left out and reported)."""
+    rows, dropped = from_prior_rows()
+    plan = {}
+    for l in modules()[code]["lessons"]:
+        lid = l["id"]
+        old = prior_lines(lid)
+        if not old: continue
+        mine = rows.get(lid, [])
+        plan[lid] = {"rows": mine, "long": [r["to"] for r in mine if len(r["use"]) > MAX_USE],
+                     "dropped": [x for i, x in dropped if i == lid], "tr": {}, "tr_missing": []}
+        for lang in LANGS:
+            f = ROOT / "content" / lang / code / lid / "inquiry.json"
+            tl = json.loads(f.read_text()).get("prior", []) if f.is_file() else []
+            if len(tl) != len(old):
+                if tl: plan[lid]["tr_missing"].append(lang)
+                continue
+            by_line = dict(zip(old, tl))
+            plan[lid]["tr"][lang] = {r["to"]: by_line[next(x for x in old if x == r["use"] or r["use"] in x)] for r in mine if any(x == r["use"] for x in old)}
+    return plan
+
+
+def _write_json(f, d, rep):
+    """Write a JSON file in the repository's layout (indent 2, UTF-8, final newline); a file that does not already round-trip through that layout
+    is left alone and reported, so a migration never reformats a file."""
+    old = f.read_text()
+    if json.dumps(json.loads(old), ensure_ascii=False, indent=2) + "\n" != old and json.dumps(json.loads(old), ensure_ascii=False, indent=2) != old:
+        rep.append(f"  {f.relative_to(ROOT)}: not in the standard layout, left as it is (edit by hand)"); return
+    f.write_text(json.dumps(d, ensure_ascii=False, indent=2) + ("\n" if old.endswith("\n") else ""))
+
+
+def migrate(code, write=False, drop=False):
+    """Move a course's Pohjatiedot into the field (plan 12, PR 3): rows into curriculum.json `prior` (the old line word for word, the plan's
+    `prior-moved`), the translations into the chapters' meta.json `prior`; drop=True also removes `prior` from the three languages'
+    inquiry.json. A row longer than MAX_USE is written as it is and reported: the author shortens it (a changed line is a new text). Returns
+    the report lines."""
+    plan, rep = migrate_plan(code), []
+    path = ROOT / "curriculum.json"
+    text = path.read_text()
+    for lid, p in plan.items():
+        rep.append(f"{lid}: {len(p['rows'])} rows, {len(p['dropped'])} lines without a chapter (mathematics or everyday: the author writes `math:` rows or drops them)"
+                   + (f"; over {MAX_USE} characters: {', '.join(p['long'])}" if p["long"] else "")
+                   + (f"; no translation by position: {', '.join(p['tr_missing'])}" if p["tr_missing"] else ""))
+        if not write: continue
+        if p["rows"]:
+            t = _insert_after_prerequisites(text, lid, p["rows"])
+            if t is None: rep.append(f"  {lid}: curriculum.json already has `prior` or no place found; left as it is")
+            else: text = t
+            for lang, tr in p["tr"].items():
+                mf = ROOT / "content" / lang / code / lid / "meta.json"
+                if mf.is_file() and tr:
+                    meta = json.loads(mf.read_text()); meta["prior"] = tr
+                    _write_json(mf, meta, rep)
+        if drop:
+            for lang in (courses.SOURCE_LANG,) + LANGS:
+                f = ROOT / "content" / lang / code / lid / "inquiry.json"
+                if f.is_file():
+                    d = json.loads(f.read_text())
+                    if "prior" in d: d.pop("prior"); _write_json(f, d, rep)
+    if write: path.write_text(text)
+    return rep
+
+
 # ------------------------------------------------------------------ command line
 
 def rows_for(argv):
@@ -407,6 +562,11 @@ def main(a):
         print(f"{len(gone)} errors"); return 1 if gone else 0
     if cmd == "json":                # python scripts/needs.py json <lang>: print the published map
         print(json.dumps(needs_json(rest[0] if rest else courses.SOURCE_LANG), ensure_ascii=False, indent=1)); return 0
+    if cmd == "propose" and rest:     # python scripts/needs.py propose <COURSE>: write docs/esitiedot/<COURSE>-ehdotus.md
+        PROPOSAL_DIR.mkdir(parents=True, exist_ok=True)
+        f = PROPOSAL_DIR / f"{rest[0]}-ehdotus.md"; f.write_text(propose_md(rest[0]) + "\n"); print(f"wrote {f.relative_to(ROOT)}"); return 0
+    if cmd == "migrate" and rest:     # python scripts/needs.py migrate <COURSE> [--write] [--drop]: report, or move Pohjatiedot into the field
+        print("\n".join(migrate(rest[0], "--write" in rest, "--drop" in rest))); return 0
     if cmd == "graph":
         print(json.dumps({k: sorted(v) for k, v in sorted(edges(rows_for(rest)).items())}, ensure_ascii=False, indent=1)); return 0
     if cmd == "cross":

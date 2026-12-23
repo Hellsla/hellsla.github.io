@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: addb9d598021ee63
+CONTENT-HASH: 7082eb05c1a35e0f
 
 ## Blocking
 (none) Both round-1 Major findings are fixed.
@@ -16,6 +16,7 @@ CONTENT-HASH: addb9d598021ee63
 ## Checked
 - Opened page-1280-22 (k4 b Kaava, Sijoitus, Vastaus, Järkevyys; k4 c Kaava start) and page-1280-35 (k6 c Kaava, Muunnokset, Sijoitus, Vastaus, Järkevyys) at readable resolution; read the k4 and k6 solutions source.
 - Not re-opened in round 2: figures 1–4 and the other captures. The change is solutions text only, so the round-1 figure judgement stands (legible, units and ticks, data and model distinct, nothing clipped).
+- B 524 delta: one short inline formula ($b$ replacing \tfrac{1}{b}); no layout, figure or box effect, lighter than before.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: addb9d598021ee63
+CONTENT-HASH: 7082eb05c1a35e0f
 
 ## Blocking
 None.
@@ -10,6 +10,9 @@ None.
 - fy7-k3 d (carried over): "vastus [saisi] lämpöä" in the counterfactual could follow P1 ("vastuksen sisäenergia kasvaisi").
 
 ## Checked
+- Delta (B 524, one line) from addb9d598021ee63; the checks below were made on that version and stand.
+  - k7 "Hyväksytään myös", item 1: with $T$ against $1/\lambda_\text{max}$ the slope is $b$, not $1/b$, since $T = b \cdot 1/\lambda_\text{max}$. Correct, and consistent with parts a and b and the rubric.
+  - Recomputed: this fit through the origin gives 2,756·10⁻³ m·K; $\lambda_\text{max}$ against $1/T$ gives 2,758·10⁻³ m·K (answers.py the same).
 - Full review of tasks.json, solutions.md and answers.py, focused on the round-2 edits.
 - k4 b:
   - Periaate now says the peak voltage is $N$ times the peak rate of change of the flux (correct).

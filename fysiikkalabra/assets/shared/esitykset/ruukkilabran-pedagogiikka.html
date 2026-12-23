@@ -70,6 +70,7 @@ svg text{font-family:var(--sans);fill:var(--ink)}
 .wrap:fullscreen #simdia .pic .stk img{max-height:50vh}
 @media (max-width:820px){.wrap:fullscreen #simdia{overflow:auto}}
 .q{font-family:var(--serif);font-size:clamp(24px,3vw,40px);font-style:italic;color:var(--accent);margin:0 0 12px}
+#jatka-tasta h2{font-size:clamp(24px,2.8vw,36px)}#jatka-tasta .txt p{font-size:clamp(15px,1.35vw,18px);margin-bottom:8px;max-width:38em}
 .foot #num{white-space:nowrap}
 .foot{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--ink2);margin:0;padding:0 4px}
 .ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
@@ -201,6 +202,21 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
  </ul></div>
 </section>
 
+<section class="slide" id="jatka-tasta">
+ <div class="txt">
+ <p class="eyebrow"><l-t lang="fi">Jatka tästä</l-t><l-t lang="en">Where to go next</l-t></p>
+ <h2><l-t lang="fi">Ennuste ensin, mittaus sitten. Yksi tavoite kerrallaan.</l-t><l-t lang="en">Prediction first, then measurement. One goal at a time.</l-t></h2>
+   <p><l-t lang="fi"><b>Esimerkki.</b> </l-t><l-t lang="en"><b>Example.</b> </l-t><l-t lang="fi">Yhden nuoren itsearviot muodostavat sarakkeen. Ryhmän sarakkeista syntyy kartta siitä, kuka tarvitsee mitäkin.</l-t><l-t lang="en">One young person’s self-assessments make a column. The group’s columns make a map of who needs what.</l-t></p>
+   <p><l-t lang="fi"><b>Liittyvät esitykset.</b> </l-t><l-t lang="en"><b>Related presentations.</b> </l-t><l-t lang="fi"><a href="flare.html">FLARE</a></l-t><l-t lang="en"><a href="flare.html?lang=en">FLARE</a></l-t> · <l-t lang="fi"><a href="kielitietoinen-fysiikan-opetus.html">Kielitietoinen fysiikan opetus</a></l-t><l-t lang="en"><a href="kielitietoinen-fysiikan-opetus.html?lang=en">Language-aware physics teaching</a></l-t></p>
+   <p><l-t lang="fi"><b>Kokeile.</b> </l-t><l-t lang="en"><b>Try it.</b> </l-t><l-t lang="fi"><a href="../fy1-1.html">Avaa yksi Ruukkilabran oppitunti</a></l-t><l-t lang="en"><a href="../en/fy1-1.html">Open one Ruukkilabra lesson</a></l-t></p>
+   <p><l-t lang="fi"><b>Lue lisää.</b> </l-t><l-t lang="en"><b>Read more.</b> </l-t><l-t lang="fi"><a href="#11">Lähteet tämän esityksen lopussa</a></l-t><l-t lang="en"><a href="#11">Sources at the end of this presentation</a></l-t></p>
+</div>
+ <figure class="pic">
+   <l-t lang="fi"><img src="qr/ruukkilabran-pedagogiikka-fi.svg" width="132" height="132" style="width:200px;max-width:100%;height:auto;margin:0 auto" alt="QR-koodi, joka avaa tämän esityksen suomeksi: ruukkilab.fi/esitykset/ruukkilabran-pedagogiikka.html"></l-t><l-t lang="en"><img src="qr/ruukkilabran-pedagogiikka-en.svg" width="132" height="132" style="width:200px;max-width:100%;height:auto;margin:0 auto" alt="QR code that opens this presentation in English: ruukkilab.fi/esitykset/ruukkilabran-pedagogiikka.html"></l-t>
+   <figcaption style="text-align:center"><l-t lang="fi">Jaa tämä esitys:</l-t><l-t lang="en">Share this presentation:</l-t> <b>ruukkilab.fi/esitykset/ruukkilabran-pedagogiikka.html</b></figcaption>
+  </figure>
+</section>
+
 </div>
 <p class="foot"><span id="src"></span><span id="num"></span></p>
 <div class="ctl"><button id="prev" aria-label="Edellinen dia" data-fi-aria-label="Edellinen dia" data-en-aria-label="Previous slide"><l-t lang="fi">‹ Edellinen</l-t><l-t lang="en">‹ Previous</l-t></button><button id="next" class="pri" aria-label="Seuraava dia" data-fi-aria-label="Seuraava dia" data-en-aria-label="Next slide"><l-t lang="fi">Seuraava ›</l-t><l-t lang="en">Next ›</l-t></button><button id="fs" aria-label="Koko näyttö (F)" data-fi-aria-label="Koko näyttö (F)" data-en-aria-label="Full screen (F)"><l-t lang="fi">Koko näyttö</l-t><l-t lang="en">Full screen</l-t></button><p class="hint"><l-t lang="fi">Nuolet ← → · F koko näyttö · Esc poistuu</l-t><l-t lang="en">Arrows ← → · F full screen · Esc leaves</l-t></p></div>
@@ -249,6 +265,7 @@ document.getElementById('prev').onclick=function(){if(!stepMove(-1))show(i-1)};d
 document.addEventListener('keydown',function(e){if(e.target.tagName==='BUTTON'&&(e.key===' '||e.key==='Enter'))return;
  if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){if(!stepMove(1))show(i+1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){if(!stepMove(-1))show(i-1)}else if(e.key==='f'||e.key==='F')fs();else if(e.key==='Home')show(0);else if(e.key==='End')show(n-1)});
 var h=parseInt(location.hash.slice(1),10);show(h>0?h-1:0);
+window.addEventListener('hashchange',function(){var k=parseInt(location.hash.slice(1),10);if(k>0&&k-1!==i)show(k-1)});
 })();
 </script>
 </body></html>

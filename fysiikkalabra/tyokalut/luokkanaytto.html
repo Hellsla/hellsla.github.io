@@ -372,6 +372,8 @@ button:disabled{opacity:.5;cursor:default;filter:none}
 .wheel-hint{margin:8px 0 0;font-size:15px;line-height:1.35;color:#3f4b6b}
 .wheel-ok{font-weight:800;color:var(--navy)}
 .wheel-hint:empty{display:none}
+.wheel-roster{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:8px}
+.wheel-roster .wheel-check{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;cursor:pointer}
 .wheel-tabs button{font-size:16px;padding:10px 6px}
 .wheel-both .wheel-names{min-height:90px;height:min(130px,16cqh)}
 .wr-name{display:block;font-weight:900}
@@ -670,6 +672,14 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
             <textarea class="wheel-names" id="wheelNames" aria-label="Nimilista, yksi nimi per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
             <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearNames" title="Tyhjennä lista" aria-label="Tyhjennä lista"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-trash"/></svg></button></p>
             <p class="wheel-hint">Voit liittää luokkalistan: nimet näytetään muodossa Etunimi S.</p>
+            <div class="wheel-roster">
+              <button type="button" class="wheel-small" id="wheelImport" title="Tuo nimilista tekstitiedostosta tai CSV-tiedostosta: nimi ensimmäisessä sarakkeessa tai yksi nimi per rivi">Tuo tiedostosta</button>
+              <input type="file" id="wheelImportFile" accept=".txt,.csv,text/plain,text/csv" hidden aria-label="Tuo nimilista tiedostosta">
+              <label class="wheel-check"><input type="checkbox" id="wheelRemember"><span>Muista lista tällä laitteella</span></label>
+              <button type="button" class="wheel-small" id="wheelForget" title="Unohda tallennettu lista ja tyhjennä lista">Unohda lista</button>
+            </div>
+            <p class="wheel-hint" id="wheelRosterNote" role="status" aria-live="polite" data-noi18n></p>
+            <p class="wheel-hint">Lista tallentuu vain tämän laitteen selaimeen, ja vain jos valitset muistamisen. Mitään ei lähetetä verkkoon.</p>
             <p class="wheel-hint wheel-ok" id="wheelPasteNote" role="status" aria-live="polite"></p>
           </div>
           <div id="wheelQPane" class="wheel-hidden">
@@ -961,6 +971,22 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Äänet pois": "Sound off",
     "Aikaa kulunut": "Time elapsed",
     "Jäljellä oleva aika": "Time left",
+    "Tuo tiedostosta": "Import from a file",
+    "Tuo nimilista tekstitiedostosta tai CSV-tiedostosta: nimi ensimmäisessä sarakkeessa tai yksi nimi per rivi": "Import a name list from a text or CSV file: name in the first column or one name per line",
+    "Tuo nimilista tiedostosta": "Import a name list from a file",
+    "Muista lista tällä laitteella": "Remember the list on this device",
+    "Unohda lista": "Forget the list",
+    "Unohda tallennettu lista ja tyhjennä lista": "Forget the saved list and clear the list",
+    "Lista tallentuu vain tämän laitteen selaimeen, ja vain jos valitset muistamisen. Mitään ei lähetetä verkkoon.": "The list is saved only in this device's browser, and only if you choose to remember it. Nothing is sent over the network.",
+    "Lista muistetaan tällä laitteella": "The list is remembered on this device",
+    "Lista muistetaan, kun siihen tulee nimiä": "The list will be remembered once it has names",
+    "Tallennettu lista poistettu": "The saved list was deleted",
+    "Lista unohdettu": "List forgotten",
+    "Tiedosto on liian suuri": "The file is too large",
+    "Tiedostosta ei löytynyt nimiä": "No names found in the file",
+    "Tiedoston luku ei onnistunut": "The file could not be read",
+    "nimi tuotu": "name imported",
+    "nimeä tuotu": "names imported",
     "Tuntirunko": "Lesson plan",
     "Tuntirunko (T)": "Lesson plan (T)",
     "Piilota tuntirunko": "Hide the lesson plan",
@@ -2412,7 +2438,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       spin: $('#wheelSpin'), reset: $('#wheelReset'), tabN: $('#wheelTabNames'), tabM: $('#wheelTabNums'), tabQ: $('#wheelTabQ'), tabB: $('#wheelTabB'), tabT: $('#wheelTabT'), teamPane: $('#wheelTeamsPane'), teamBar: $('#wheelTeamBar'), board: $('#wheelBoard'), teamN: $('#wheelTeamN'), teamNames: $('#wheelTeamNames'), teamRounds: $('#wheelTeamRounds'), ordC: $('#wheelOrdCyc'), ordR: $('#wheelOrdRnd'),
       qPane: $('#wheelQPane'), questions: $('#wheelQuestions'), clearQ: $('#wheelClearQ'), big: $('#wheelBig'), snd: $('#wheelSound'), ok: $('#wheelOk'), no: $('#wheelNo'), okN: $('#wheelOkN'), noN: $('#wheelNoN'), roundBtn: $('#wheelRound'), scoreSr: $('#wheelScoreSr'), waves: $('#wheelWaves'), mute: $('#wheelMute'), bigClose: $('#wheelBigClose'), card: $('#wheel'),
       namesPane: $('#wheelNamesPane'), numsPane: $('#wheelNumsPane'), names: $('#wheelNames'), clearNames: $('#wheelClearNames'),
-      pasteNote: $('#wheelPasteNote'), max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
+      pasteNote: $('#wheelPasteNote'), imp: $('#wheelImport'), impFile: $('#wheelImportFile'), remember: $('#wheelRemember'), forget: $('#wheelForget'), rosterNote: $('#wheelRosterNote'), max: $('#wheelMax'), nums: $('#wheelNums'), allNums: $('#wheelAllNums'), remove: $('#wheelRemove'), hist: $('#wheelHist')
     };
     const COLORS = [['#012169', '#ffffff'], ['#fca5c7', '#012169'], ['#cfd9f3', '#012169']];
     const NS = 'http://www.w3.org/2000/svg';
@@ -2754,6 +2780,73 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     el.names.addEventListener('input', e => { W.roundUsed.clear(); W.roundMsg = false; if (e.inputType !== undefined || e.isTrusted) { pasted = 0; showPasteNote(); } flush(); W.result = null; W.winIdx = -1; W.rot = 0; refresh(); });
     el.clearNames.addEventListener('click', () => { flush(); pasted = 0; showPasteNote(); el.names.value = ''; W.removed = []; W.tally.clear(); W.roundUsed.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); });
     el.questions.addEventListener('input', () => { flush(); W.roundQ.clear(); W.roundMsg = false; W.usedQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); }); // plain text: never converted
+    // --- Nimilista (100.2): the class list can be kept on this device, only if the teacher ticks "Muista lista tällä laitteella" (off by default).
+    //     It lives in localStorage (key kiviruukki.roster) and nowhere else: never sent, never in the wheel's own settings key. Unohda lista
+    //     deletes it. Import reads a text / CSV file in the browser (FileReader), nothing is uploaded. ---
+    const ROSTER_KEY = 'kiviruukki.roster', ROSTER_MAX = 500;
+    const rosterNames = () => [...parseLines(el.names.value).map(x => x.label), ...W.removed].filter(x => x !== '');   // a drawn name that is out for now stays in the saved list
+    function rosterSave(){
+      if (!el.remember.checked) return;
+      try{ localStorage.setItem(ROSTER_KEY, JSON.stringify({v: 1, names: rosterNames().slice(0, ROSTER_MAX)})); }catch(_){}
+    }
+    function rosterNote(msg){ el.rosterNote.textContent = msg || ''; }
+    function parseCsvNames(text){
+      const out = [];
+      const lines = String(text).replace(/^\uFEFF/, '').split(/\r?\n/);
+      lines.forEach((line, i) => {
+        if (!line.trim()) return;
+        const cells = []; let cur = '', q = false;
+        const delim = line.includes('\t') ? '\t' : line.includes(';') ? ';' : ',';
+        for (const ch of line){
+          if (ch === '"') q = !q;
+          else if (ch === delim && !q){ cells.push(cur); cur = ''; }
+          else cur += ch;
+        }
+        cells.push(cur);
+        const name = cells.map(c => c.replace(/\s+/g, ' ').trim()).find(c => c !== '' && !/^\d+$/.test(c));
+        if (!name) return;
+        if (i === 0 && /^(nimi|nimet|name|names|etunimi|oppilas|opiskelija|student|oppilaat)$/i.test(name)) return;   // a header row
+        out.push(name.slice(0, 80));
+      });
+      return out.slice(0, ROSTER_MAX);
+    }
+    try{
+      const r = JSON.parse(localStorage.getItem(ROSTER_KEY) || 'null');
+      if (r && Array.isArray(r.names)){
+        el.names.value = r.names.slice(0, ROSTER_MAX).map(x => String(x).replace(/\s+/g, ' ').trim().slice(0, 80)).filter(Boolean).join('\n');
+        el.remember.checked = true;
+      }
+    }catch(_){}
+    el.remember.addEventListener('change', () => {
+      if (el.remember.checked){ rosterSave(); rosterNote(t(rosterNames().length ? 'Lista muistetaan tällä laitteella' : 'Lista muistetaan, kun siihen tulee nimiä')); }
+      else { try{ localStorage.removeItem(ROSTER_KEY); }catch(_){} rosterNote(t('Tallennettu lista poistettu')); }
+    });
+    el.forget.addEventListener('click', () => {
+      if (W.busy) return;
+      try{ localStorage.removeItem(ROSTER_KEY); }catch(_){}
+      el.remember.checked = false; el.clearNames.click(); rosterNote(t('Lista unohdettu'));
+    });
+    el.imp.addEventListener('click', () => { if (!W.busy) el.impFile.click(); });
+    el.impFile.addEventListener('change', () => {
+      const f = el.impFile.files && el.impFile.files[0]; el.impFile.value = '';
+      if (!f) return;
+      if (f.size > 1000000){ rosterNote(t('Tiedosto on liian suuri')); return; }
+      const fr = new FileReader();
+      fr.onload = () => {
+        const names = parseCsvNames(fr.result);
+        if (!names.length){ rosterNote(t('Tiedostosta ei löytynyt nimiä')); return; }
+        flush();
+        const v = el.names.value.replace(/\s+$/, '');
+        el.names.value = (v ? v + '\n' : '') + names.join('\n');
+        el.names.dispatchEvent(new Event('input'));
+        rosterNote(`${names.length} ${t(names.length === 1 ? 'nimi tuotu' : 'nimeä tuotu')}`);
+      };
+      fr.onerror = () => rosterNote(t('Tiedoston luku ei onnistunut'));
+      fr.readAsText(f);
+    });
+    el.names.addEventListener('input', rosterSave);
+    el.clearNames.addEventListener('click', rosterSave);
+    window.addEventListener('pagehide', rosterSave);
     el.clearQ.addEventListener('click', () => { flush(); el.questions.value = ''; W.usedQ.clear(); W.roundQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.questions.focus(); });
     // --- Formula input for the question list: Lisää kaava opens a MathQuill field; Lisää writes $latex$ at the caret of the list,
     //     Peruuta (or Esc) closes it and changes nothing. Old lists have no $…$ and work as before. Nothing is stored or sent. ---

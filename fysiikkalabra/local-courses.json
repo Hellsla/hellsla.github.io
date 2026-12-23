@@ -275,7 +275,7 @@
     },
     "chapters": [
       {
-        "title": "The Birth of Modern Physics",
+        "title": "The quantum revolution",
         "question": "Why did classical physics fail to explain everything?",
         "units": [
           {
@@ -300,7 +300,7 @@
         ]
       },
       {
-        "title": "Inside the Atom",
+        "title": "Inside the nucleus",
         "question": "How can such a small nucleus contain so much energy?",
         "units": [
           {
@@ -315,7 +315,7 @@
         ]
       },
       {
-        "title": "The Energy of the Stars",
+        "title": "The energy of the Sun",
         "question": "Why hasn't the Sun burned out?",
         "units": [
           {
@@ -329,7 +329,7 @@
         ]
       },
       {
-        "title": "Plasma: The Fourth State of Matter",
+        "title": "Plasma and magnetic fields",
         "question": "How can we control something hotter than the centre of the Sun?",
         "units": [
           {
@@ -344,7 +344,7 @@
         ]
       },
       {
-        "title": "The Cold War and the Race for Fusion",
+        "title": "The Cold War and the race for fusion",
         "question": "How did the Cold War influence scientific research?",
         "units": [
           {
@@ -368,7 +368,7 @@
         ]
       },
       {
-        "title": "From Early Machines to Modern Reactors",
+        "title": "Building a fusion reactor",
         "question": "Which reactor design has the best chance of making fusion work?",
         "units": [
           {
@@ -383,7 +383,7 @@
         ]
       },
       {
-        "title": "ITER: An International Megaproject",
+        "title": "Inside ITER",
         "question": "Can the world's largest fusion collaboration succeed?",
         "units": [
           {
@@ -407,7 +407,7 @@
         ]
       },
       {
-        "title": "Fusion, Energy and Society",
+        "title": "The future of fusion",
         "question": "Could fusion become part of our future energy system?",
         "units": [
           {

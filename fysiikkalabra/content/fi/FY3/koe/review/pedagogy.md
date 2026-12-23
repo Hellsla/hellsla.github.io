@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 09aa7395019efc50
+CONTENT-HASH: 75ce231c53960aec
 
 ## Blocking
 None.
@@ -11,10 +11,7 @@ None.
 - k6 c Kaava: $k$ is introduced as the slope after $P = cm\,\Delta T/\Delta t$; fine, but naming $k$ before its use in the Kuvaajan lukeminen step would read more smoothly.
 
 ## Checked
-- Changed part only: the Kaava step of every model answer in fy3-k2 to fy3-k7 (k1 has single Perustelu steps, unchanged in form).
-- Each Kaava now starts from the basic law and derives the working form before any number: k2 b (slope, line, zero condition, $\theta_0$), k3 a-c ($G=mg$, $p=p_0+G/A$, $pV=nRT$; $W=Fs$, $F=pA$), k4 a-c ($Q_1,Q_2,Q_3$ summed; $\eta = E_\text{hyöty}/E$, $E=m_\text{k}H$), k5 c-d (hydrostatic balance solved symbolically for $h_\text{max}$), k6 c-d ($P=Q/\Delta t$, $Q=cm\Delta T$; $Q=P\Delta t=sm$), k7 a, b, d, e ($P_i=U_iA_i\Delta T$, parallel sum; $\varepsilon=Q_1/W$, $\eta$ definitions). This matches the teacher's rule (basic principle, then derive, never open with the combined formula).
-- Symbolic simplification runs to the end before the Sijoitus step; one equation per row, equals signs aligned.
-- Kaava does not disclose the task's answer or model beyond what the solution should show; no step skips a stage a student could not follow.
-- Single-formula Kaava steps (k3 d, k5 a) are a basic law ($\Delta U = Q - W$, $\Delta l=\alpha l_0\Delta T$), so no derivation is missing.
-- Numbers in Sijoitus match answers.py output and the rubric details; practice.py check OK.
-- Unchanged parts (task levels, workload, variety, rubric fairness) not re-judged in this delta.
+- Earlier review: the Kaava step of every model answer in fy3-k2 to fy3-k7 starts from the basic law and derives the working form before any number; single-formula steps (k3 d, k5 a) are basic laws; no answer disclosed; practice.py check OK.
+- Delta (task 88.4b, fy3-k5 d): solutions.md Sijoitus "≈ 51,8 m" with LaTeX unit intact; Vastaus "enintään noin 51 m"; tasks.json units_precision "h ≈ 51,8 m, enintään noin 51 m." Diff against the base branch and HEAD shows only these three lines in fi.
+- 481 000/(947·9,81) = 51,78 m; rounding an "at most" limit down is correct (52 m gives 167 kPa < 169 kPa). No other mention of 52 m in the exam. Järkevyys (35 m + about 17 m = 52 m, 156 kPa) is still compatible as an estimate.
+- practice.py check FY3/koe: OK in fi, en and fi-easy.

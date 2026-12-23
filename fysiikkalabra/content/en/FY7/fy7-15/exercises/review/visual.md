@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ea06ace57da3fcd9
+CONTENT-HASH: 85e73a66af2581ee
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md 15-14 — the Formula shows $\tan\alpha_\text{B} = n_2/n_1$ in a box followed by an inline "so $n_2 = n_1 \tan\alpha_\text{B}$": this solution was not among the changed blocks, so it still has the old form beside the new blocks; unify when next edited.
+- [Minor] exercises/solutions.md fy7-15-L1-06 — the Principle now repeats "surface of (the) water" twice in one sentence — "... along the surface, so the glare from it is polarised in the horizontal direction."
 
 ## Checked
-- 1280 px captures, every solution open: fy7-15-open-exercises-L2-1280-3 (15-14, Formula with display box) and fy7-15-open-exercises-1280-9 (ordering task with intermediate display blocks). Sampled only; the aligned multi-row Formula blocks for Malus's-law tasks were not individually opened. No clipping or overflow seen; layout intact.
-- No 390 px exercise captures in the packet; relied on check_layout results.
+- Delta: one sentence in the Principle of fy7-15-L1-06 (no maths, no figure). Opened fy7-15-stage-exercises-390-1: the task card (15-6) is intact.
+- Its solution is closed in that capture and no other capture opened shows it; the new wording was judged from the diff. No exercise visual packet existed, so the diff was read with git.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

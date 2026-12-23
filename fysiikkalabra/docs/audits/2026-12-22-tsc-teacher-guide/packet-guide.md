@@ -1,0 +1,3 @@
+# Review packet: TSC 98.4 teacher guide (README.md in this folder)
+
+A draft guide for the teacher (not published on any page), British English. It must agree with the "For teachers" box (laatikon-teksti.md) and with the project pages transatlantic-project-a1..d3 (jaksot/transatlantic/jakso.json). Rules: no device counts, procurement status, prices or lists of what the school has; no robot model names; no own safety instructions (open questions for the teacher instead); drones are not flown; no promises; unverified claims are marked [check]. The last section is in Finnish (a note for the teacher). There are no page captures for the guide: it is a Markdown file.

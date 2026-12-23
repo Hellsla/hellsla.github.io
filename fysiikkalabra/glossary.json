@@ -4020,7 +4020,7 @@
   },
   {
     "term": "Brewsterin laki",
-    "definition": "Kun valo heijastuu eristeen, kuten veden tai lasin, pinnasta Brewsterin kulmassa α_B, jolle tan α_B = n₂ : n₁, heijastunut valo on täysin polarisoitunutta pinnan suuntaisesti. Silloin heijastunut ja taittunut säde ovat kohtisuorassa toisiaan vastaan.",
+    "definition": "Kun valo heijastuu lasin tai veden pinnasta Brewsterin kulmassa α_B, jolle tan α_B = n₂ : n₁, heijastunut valo on täysin polarisoitunutta pinnan suuntaisesti. Silloin heijastunut ja taittunut säde ovat kohtisuorassa toisiaan vastaan.",
     "lessons": [
       "fy7-15"
     ],
@@ -4842,7 +4842,7 @@
   },
   {
     "term": "irrotustyö",
-    "definition": "Pienin energia $W$, joka tarvitaan elektronin irrottamiseen metallin pinnasta. Se on metallille ominainen, esimerkiksi natriumilla noin $2{,}3\\,\\text{eV}$ ja sinkillä noin $4{,}3\\,\\text{eV}$.",
+    "definition": "Pienin energia $W$, joka tarvitaan elektronin irrottamiseen metallin pinnasta. Se on metallille ominainen, esimerkiksi natriumilla noin $2{,}4\\,\\text{eV}$ ja sinkillä noin $4{,}3\\,\\text{eV}$.",
     "lessons": [
       "fy8-1"
     ],

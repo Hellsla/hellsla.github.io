@@ -179,7 +179,7 @@ In a uniform field the forces do not cancel each other, but a constant force $F 
 **Reasonableness:** Check: $$\begin{aligned} &3000\,\text{V} : 0.0075\,\text{m} \\ &= 4.0 \cdot 10^{5}\,\text{V/m} \end{aligned}$$, which is the given field. So a strong field is obtained with a small voltage only when the plates are close to each other: the distance is less than a centimetre.
 
 ## fy6-11-L2-05
-**Given:** example data: test charge $q = 5.0\,\text{nC}$ and forces $F$ at distances $d = 2.0\,\text{cm}$, $3.0\,\text{cm}$, $4.0\,\text{cm}$, $5.0\,\text{cm}$, $6.0\,\text{cm}$ and $8.0\,\text{cm}$; the voltage is kept constant
+**Given:** Example data: test charge $q = 5.0\,\text{nC}$ and forces $F$ at distances $d = 2.0\,\text{cm}$, $3.0\,\text{cm}$, $4.0\,\text{cm}$, $5.0\,\text{cm}$, $6.0\,\text{cm}$ and $8.0\,\text{cm}$; the voltage is kept constant
 **Find:** a) $E$ at each distance, b) the product $E \cdot d$ and its mean, c) what the result shows; the mean in volts in the answer box
 **Principle:** The field measured with the test charge is $E = F : q$. If $E = U : d$ and $U$ is constant, the product $E \cdot d$ must be the same at all distances and equal to the voltage. In a measurement the products vary slightly because of random variation.
 **Formula:** $E = \dfrac{F}{q}$ and $U = E \cdot d$
@@ -201,7 +201,7 @@ b) The products $E \cdot d$ are in the same order $408\,\text{V}$, $393\,\text{V
 **Reasonableness:** The student's force $0.48\,\text{mN}$ is four times the correct one, because the student divided the voltage by a distance four times shorter ($6.0\,\text{cm} : 1.5\,\text{cm} = 4$). The correct force is the same everywhere between the plates, also when the ball is next to a plate.
 
 ## fy6-11-L2-07
-**Given:** example data: distance of the plates $d = 2.0\,\text{cm}$, voltage $U = 600\,\text{V}$, test charge $q = 2.0\,\text{nC}$, forces $F = 60.2$; $59.8$; $59.5$; $59.0$; $58.0$ and $33.0\,\mu\text{N}$ at the distances $x = 0$; $2.0$; $4.0$; $6.0$; $8.0$ and $10.0\,\text{cm}$ from the centre
+**Given:** Example data: distance of the plates $d = 2.0\,\text{cm}$, voltage $U = 600\,\text{V}$, test charge $q = 2.0\,\text{nC}$, forces $F = 60.2$; $59.8$; $59.5$; $59.0$; $58.0$ and $33.0\,\mu\text{N}$ at the distances $x = 0$; $2.0$; $4.0$; $6.0$; $8.0$ and $10.0\,\text{cm}$ from the centre
 **Find:** a) $E$ at each point, b) the uniform points (deviation less than $3\,\%$), c) the mean of their $E$ and a comparison with $U : d$
 **Principle:** The force on a test charge is $F = qE$, so $E = F : q$ gives the field at each point. The field is uniform in a region where $E$ is constant. At the edges of the plates and outside them the field weakens, so uniformity must be checked by measuring at different places.
 **Formula:** $E = \dfrac{F}{q}$, deviation $= \dfrac{E_0 - E}{E_0}$ and the reference value $E = \dfrac{U}{d}$
@@ -240,7 +240,7 @@ In diagram A the electric force is drawn in the direction of the field, which wo
 In diagram D the weight is missing, although it is about half of the electric force. The weight of an electron can be ignored, but the weight of a dust particle cannot.
 
 ## fy6-11-L3-04
-**Given:** example data: distance of the plates $d = 8.0\,\text{mm}$, positive plate on top, $g = 9.81\,\text{m/s}^2$; masses of the droplets $3.8$; $4.6$; $3.2$; $5.1$ and $4.2 \cdot 10^{-15}\,\text{kg}$ and hovering voltages $931\,\text{V}$, $746\,\text{V}$, $1580\,\text{V}$, $627\,\text{V}$ and $683\,\text{V}$
+**Given:** Example data: distance of the plates $d = 8.0\,\text{mm}$, positive plate on top, $g = 9.81\,\text{m/s}^2$; masses of the droplets $3.8$; $4.6$; $3.2$; $5.1$ and $4.2 \cdot 10^{-15}\,\text{kg}$ and hovering voltages $931\,\text{V}$, $746\,\text{V}$, $1580\,\text{V}$, $627\,\text{V}$ and $683\,\text{V}$
 **Find:** a) the charges of the droplets and the sign, b) the numbers of elementary charges and an estimate of the elementary charge, c) a comparison with the literature value, d) how the air purifier works; the estimate of the elementary charge in coulombs in the answer box
 **Principle:** A hovering droplet is at rest, so the electric force $qE$ and the weight $mg$ are equal. The field between the plates is uniform, $E = U : d$. So $qU : d = mg$. All the charges are whole-number multiples of the same step. The smallest charge is assumed to be one step if the ratios of the others to it are whole numbers.
 **Formula:** $$\begin{aligned} F &= G \\ qE &= mg \\ E &= \dfrac{U}{d} \\ q &= \dfrac{mgd}{U} \end{aligned}$$

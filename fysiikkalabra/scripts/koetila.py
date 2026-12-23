@@ -141,7 +141,7 @@ def page_body(T, m, by_id, pages, chapters):
             + (f'<ul class="kt-rules">{rule}</ul>' if rule else "") + "</header>")
     root = (f'<div class="koetila" id="koetila" data-t="{ui_json(T)}" data-spec=\'{_h.escape(json.dumps(spec, ensure_ascii=False, separators=(",", ":")), quote=True)}\' data-page="mini">'
             f'<noscript><p class="notice" role="note">{T("koetila.nojs")}</p></noscript></div>')
-    return head + root + f'<section class="stage kt-stage" id="kt-tasks">{"".join(cards)}</section>', ""
+    return head + root + f'<section class="stage kt-stage" id="kt-tasks"><div class="visually-hidden"><h2>{T("lesson.exercises")}</h2></div>{"".join(cards)}</section>', ""
 
 
 # ---- check ----------------------------------------------------------------------------------------------------------

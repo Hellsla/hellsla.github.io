@@ -173,7 +173,7 @@ Vaihtoehto $16\,\text{h}$ on neljä puoliintumisaikaa, jolloin aktiivisuus on vi
 **Periaate:** Jos malli $eU_\text{k} = hf$ pitäisi täsmälleen, suora kulkisi origon kautta. Systemaattinen virhe, joka vaikuttaa kaikkiin mittauksiin yhtä paljon, siirtää suoraa mutta ei muuta sen kulmakerrointa.
 **Mallivastaus:** Mitatut kynnysjännitteet ovat kaikilla väreillä $0{,}02$–$0{,}07\,\text{V}$ pienempiä kuin malli $\tfrac{hf}{e}$ ennustaa, joten suora leikkaa pystyakselin alapuolelta ($-0{,}1\,\text{V}$).
 
-Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa kaistaväliä vastaavalla energialla, joka on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa; koska se vaihtelee värin mukaan, kulmakerroin ja $h$ poikkeavat hieman mallista.
+Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa energia-aukkoa vastaavalla energialla, joka on pienempi kuin spektrin huipun fotonin energia $hf$. Jos poikkeama olisi vakio, se siirtäisi vain suoraa; koska se vaihtelee värin mukaan, kulmakerroin ja $h$ poikkeavat hieman mallista.
 
 ### Yleisiä virheitä
 - Kuvaajaan laitetaan aallonpituus taajuuden sijasta, jolloin pisteet eivät ole suoralla.
@@ -384,7 +384,7 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 **Kaava:** $$\begin{aligned} E &= E_2 - E_1 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E_2 - E_1} \end{aligned}$$
 **Muunnokset:** $E_2 - E_1 = -3{,}4\,\text{eV} + 13{,}6\,\text{eV} = 10{,}2\,\text{eV} = 1{,}634 \cdot 10^{-18}\,\text{J}$
 **Sijoitus:** Ensin $$\begin{aligned} hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\ &= 1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Sitten $\lambda = \dfrac{hc}{E_2 - E_1} = \dfrac{1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m}}{1{,}634 \cdot 10^{-18}\,\text{J}} \approx 1{,}216 \cdot 10^{-7}\,\text{m}$
-**Vastaus:** Perustilassa oleva vety absorboi fotoneja vain, kun fotonin energia on vähintään $10{,}2\,\text{eV}$. Näkyvän valon fotonien energiat ovat noin $1{,}8\text{–}3{,}1\,\text{eV}$, joten ne eivät riitä viemään atomia perustilalta yhdellekään ylemmälle tasolle, eikä kylmään vetykaasuun synny absorptioviivoja näkyvälle alueelle. Pisin absorboituva aallonpituus on noin $122\,\text{nm}$ eli ultravioletti.
+**Vastaus:** Perustilassa oleva vety absorboi vain fotoneja, joiden energia vastaa täsmälleen siirtymää ylemmälle tasolle. Pienin tällainen energia on $10{,}2\,\text{eV}$ (siirtymä $1 \to 2$). Näkyvän valon fotonien energiat ovat noin $1{,}7\text{–}3{,}3\,\text{eV}$, joten ne eivät riitä viemään atomia perustilalta yhdellekään ylemmälle tasolle, eikä kylmään vetykaasuun synny absorptioviivoja näkyvälle alueelle. Pisin absorboituva aallonpituus on noin $122\,\text{nm}$ eli ultravioletti.
 **Järkevyys:** Tulos on Lymanin sarjan ensimmäinen viiva, ultraviolettia. Näkyvät Balmerin viivat vaativat atomin olevan jo virittyneessä tilassa $n = 2$, mikä tapahtuu vasta kuumassa kaasussa.
 
 ### c)
@@ -509,10 +509,10 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt se
 **Annettu:** $\dot{H}_0 = 160\,\mu\text{Sv/h}$ etäisyydellä $1{,}0\,\text{m}$, etäisyys $3{,}0\,\text{m}$, oleskelu $2000\,\text{h/a}$, raja $1\,\text{mSv/a}$, $\mu = 0{,}114\,\text{mm}^{-1}$
 **Kysytty:** lyijylevyn paksuus $d$
 **Periaate:** Sallittu annosnopeus saadaan vuosirajasta ja oleskeluajasta. Ilman suojaa annosnopeus pienenee etäisyyden neliön käänteisluvun mukaan, ja lyijy vaimentaa sen sitten eksponentiaalisesti, kunnes annosnopeus on sallittu.
-**Kaava:** Etäisyys on kolminkertainen ($r = 3r_0$), joten $$\begin{aligned} \dot{H}_\text{ilman} &= \dot{H}_0 \cdot \dfrac{r_0^2}{r^2} = \dfrac{\dot{H}_0}{9} \\ \dot{H} &= \dot{H}_\text{ilman}\, e^{-\mu d} \\ \dot{H} &= \dfrac{\dot{H}_0}{9}\, e^{-\mu d} \\ e^{-\mu d} &= \dfrac{\dot{H}_0 / 9}{\dot{H}} \\ d &= \dfrac{1}{\mu} \ln \dfrac{\dot{H}_0 / 9}{\dot{H}} \end{aligned}$$ Tässä $\dot{H}$ on sallittu annosnopeus.
+**Kaava:** Etäisyys on kolminkertainen ($r = 3r_0$), joten $$\begin{aligned} \dot{H}_\text{ilman} &= \dot{H}_0 \cdot \dfrac{r_0^2}{r^2} = \dfrac{\dot{H}_0}{9} \\ \dot{H} &= \dot{H}_\text{ilman}\, e^{-\mu d} \\ \dot{H} &= \dfrac{\dot{H}_0}{9}\, e^{-\mu d} \\ e^{\mu d} &= \dfrac{\dot{H}_0 / 9}{\dot{H}} \\ d &= \dfrac{1}{\mu} \ln \dfrac{\dot{H}_0 / 9}{\dot{H}} \end{aligned}$$ Tässä $\dot{H}$ on sallittu annosnopeus.
 **Muunnokset:** $1\,\text{mSv} = 1000\,\mu\text{Sv}$
-**Sijoitus:** $\dot{H} = \dfrac{1000\,\mu\text{Sv}}{2000\,\text{h}} = 0{,}5\,\mu\text{Sv/h}$ ja ilman suojaa $\dot{H}_0 / 9 = \dfrac{160\,\mu\text{Sv/h}}{9} = 17{,}8\,\mu\text{Sv/h}$; $d = \dfrac{1}{0{,}1137\,\text{mm}^{-1}} \ln\dfrac{17{,}8}{0{,}5} = \dfrac{3{,}57}{0{,}1137\,\text{mm}^{-1}} \approx 31\,\text{mm}$
-**Vastaus:** Tarvitaan noin $31\,\text{mm}$ paksu lyijylevy.
+**Sijoitus:** $\dot{H} = \dfrac{1000\,\mu\text{Sv}}{2000\,\text{h}} = 0{,}5\,\mu\text{Sv/h}$ ja ilman suojaa $\dot{H}_0 / 9 = \dfrac{160\,\mu\text{Sv/h}}{9} = 17{,}8\,\mu\text{Sv/h}$; $d = \dfrac{1}{0{,}1137\,\text{mm}^{-1}} \ln\dfrac{17{,}8}{0{,}5} = \dfrac{3{,}57}{0{,}1137\,\text{mm}^{-1}} \approx 31{,}4\,\text{mm}$
+**Vastaus:** Tarvitaan vähintään noin $32\,\text{mm}$ paksu lyijylevy. Tulos pyöristetään ylöspäin, jotta annosraja ei ylity.
 **Järkevyys:** Tarvittava vaimennus on noin $36$-kertainen, eli vähän yli viisi puoliintumispaksuutta ($2^{5} = 32$): $5 \cdot 6{,}1\,\text{mm} \approx 31\,\text{mm}$.
 
 ### e)
@@ -522,7 +522,7 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto, ja vain tietyt se
 **Kaava:** $$\begin{aligned} N_\text{netto} &= N - N_\text{t} \\ \Delta N &= \sqrt{N} \\ \Delta N_\text{t} &= \sqrt{N_\text{t}} \\ \Delta N_\text{netto} &= \sqrt{(\Delta N)^2 + (\Delta N_\text{t})^2} \\ &= \sqrt{N + N_\text{t}} \\ \dfrac{\Delta N_\text{netto}}{N_\text{netto}} &= \dfrac{\sqrt{N + N_\text{t}}}{N - N_\text{t}} \end{aligned}$$
 **Muunnokset:** $N = 8{,}7\,\text{s}^{-1} \cdot 100\,\text{s} = 870$ ja $N_\text{t} = 0{,}8\,\text{s}^{-1} \cdot 100\,\text{s} = 80$
 **Sijoitus:** $\Delta N_\text{netto} = \sqrt{870 + 80} = 31$ ja $\dfrac{31}{870 - 80} = \dfrac{31}{790} \approx 0{,}039$
-**Vastaus:** Suhteellinen epävarmuus on noin $3{,}9\,\%$. Pisteet ovat hyvin suoralla, joten malli sopii mitatulle alueelle $0\text{–}24\,\text{mm}$, mutta tulos $31\,\text{mm}$ on ekstrapolointia mitatun alueen ulkopuolelle.
+**Vastaus:** Suhteellinen epävarmuus on noin $3{,}9\,\%$. Pisteet ovat hyvin suoralla, joten malli sopii mitatulle alueelle $0\text{–}24\,\text{mm}$, mutta tulos $32\,\text{mm}$ on ekstrapolointia mitatun alueen ulkopuolelle.
 
 Malli olettaa kapean, yhden energian säteilykimpun; todellisessa säteilyssä on myös hajaantunutta säteilyä, ja paksussa suojassa vaimennus voi poiketa tästä. Suojan paksuus kannattaa valita turvallisuuden vuoksi mallin antamaa arvoa paksummaksi, esimerkiksi $35\,\text{mm}$, tai mittaus kannattaa toistaa suuremmilla paksuuksilla.
 **Järkevyys:** Epävarmuus pienenee, kun lukumäärä kasvaa: nelinkertainen mittausaika nelinkertaistaisi pulssien määrän ja puolittaisi suhteellisen epävarmuuden.
@@ -535,7 +535,7 @@ Malli olettaa kapean, yhden energian säteilykimpun; todellisessa säteilyssä o
 
 ### Hyväksytään myös
 - Kohdassa b nettopulssinopeus paksuuden funktiona (suoraan, ei logaritmia) ja siihen sovitettu eksponenttikäyrä (esimerkiksi taulukkolaskennalla); tällöin $\mu$ saadaan sovitteen eksponentista.
-- Kohdassa d tulos $29\text{–}33\,\text{mm}$.
+- Kohdassa d laskettu tulos $30\text{–}33\,\text{mm}$, kun se seuraa omasta $\mu$:n arvosta.
 - Kohdassa e epävarmuus pelkällä $\sqrt{N}$:llä ($\sqrt{870} \approx 29{,}5$ eli $3{,}4\,\%$ tai $3{,}7\,\%$ nettoon verrattuna) ansaitsee täydet pisteet, kun se on perusteltu.
 
 ## fy8-k7

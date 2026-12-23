@@ -25,7 +25,7 @@ import rutiini, mathlayout
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TEXT_KEYS = ("title", "new", "counter", "sn_note", "clear")      # lang/<lang>.json "rutiini" (T1-T3, T6, T7; the others are existing texts)
 JS_KEYS = ("correct", "check_number", "check_near", "check_magnitude", "check_mistake_sign", "check_mistake_magnitude", "check_mistake_time",
-           "check_mistake_kelvin", "check_retry", "check_give_up")   # the existing texts of the answer check (lang/<lang>.json "js"), used as they are
+           "check_mistake_kelvin", "check_mistake_unit", "check_mistake_dim", "check_unit_unknown", "check_retry", "check_give_up")   # the existing texts of the answer check (lang/<lang>.json "js"), used as they are
 LANGS = ("fi", "en", "fi-easy")
 KEEP = 20                         # the counter looks at the last twenty tasks (decision 6)
 

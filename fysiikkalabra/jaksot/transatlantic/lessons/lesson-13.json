@@ -37,14 +37,14 @@
   {
    "type": "kappale",
    "id": "question-2",
-   "text": "Today your team turns its results into one science article for the course magazine. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $45\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. The article is shared: every student writes one labelled section, and nobody writes a whole report alone."
+   "text": "Today your team turns its results into one science article for Mission Reports, a section of the course magazine. The lesson takes $75\\,\\text{min}$: $20\\,\\text{min}$ of input (this part of the page), then $45\\,\\text{min}$ of work and $10\\,\\text{min}$ of wrap-up. The article is shared: every student writes one labelled section, and nobody writes a whole report alone."
   },
   {
    "type": "lista",
    "id": "activities",
    "title": "Today's activities",
    "items": [
-    "Essential · Read how a claim, evidence and a limit fit together, and look at the example article. Time: $5\\,\\text{min}$.",
+    "Essential · Read how a claim, evidence and a limit fit together, and look at the magazine's sections and the example article. Time: $5\\,\\text{min}$.",
     "Essential · Read how to show data honestly and how to give a source. Time: $3\\,\\text{min}$.",
     "Essential · Book Club IV: discuss how your book connects to future innovation, in your reading group and then in a mixed group. Time: $12\\,\\text{min}$."
    ],
@@ -166,6 +166,50 @@
    "text": [
     "The magazine publishes popular science articles. A research report and an article have the same structure and the same honesty. The report is for experts: it gives every detail of the method and the data. The article is for a general reader: it uses plain words, explains a term once, puts the main result first and keeps the method short. Your article keeps the numbers, the units and the limit."
    ]
+  },
+  {
+   "type": "taulukko",
+   "id": "magazine",
+   "title": "Sections of the magazine",
+   "caption": "The six sections of the course magazine and where their material comes from",
+   "head": [
+    "Section",
+    "What goes in it",
+    "Material to use"
+   ],
+   "rows": [
+    [
+     "From the Editors",
+     "A short welcome: the question of the magazine and how it was made",
+     "The team's plan and editorial roles"
+    ],
+    [
+     "Mission Reports",
+     "The team's science article: the question, the method, the results and the limit",
+     "The test record, graph and results paragraph (Lessons 8 and 9)"
+    ],
+    [
+     "Lessons from Failure",
+     "What did not work, why you think so and what you changed",
+     "The failure notes (Lessons 8 and 10)"
+    ],
+    [
+     "Technology and Society",
+     "One critical question about a technology: who gains, who decides, what could go wrong?",
+     "Your Book Club notes"
+    ],
+    [
+     "Across the Atlantic",
+     "What you learned by comparing your work with another team's work",
+     "Comments from the partner school (planned, to be confirmed) or from a team in your class"
+    ],
+    [
+     "Science Fiction 2040",
+     "A story set in 2040 that shows what is science and what is imagination",
+     "The story from Lesson 14"
+    ]
+   ],
+   "lead": "Today you write for Mission Reports: every student writes one labelled section of the team article. That text is your own English. The other sections of the magazine use work you already have. The stories of Lesson 14 go into Science Fiction 2040, and the short pieces for the other sections are optional: your teacher says who writes them and when. Nobody has to write every kind of text. Your teacher can change the sections."
   },
   {
    "type": "taulukko",
@@ -510,6 +554,11 @@
    ]
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Feedback for your entry: the peer review that you got and your section as you changed it after the review."
+  },
+  {
    "type": "teksti",
    "id": "join",
    "title": "Step 4 · Check the whole article",
@@ -835,7 +884,7 @@
    "id": "next",
    "title": "Next steps",
    "text": [
-    "In Lesson 14 you plan and write a short story set in 2040, alone or in a pair. Bring one idea from your project that could change the world by 2040, and the question: what is science here and what is imagination? In Lesson 15 your team fact-checks and edits the article with the two checklists."
+    "In Lesson 14 you plan and write a short story set in 2040, alone or in a pair. Bring one idea from your project that could change the world by 2040, and the question: what is science here and what is imagination? In Lesson 15 your team fact-checks and edits the article with the editorial checklist."
    ]
   },
   {
@@ -881,6 +930,7 @@
     "claims",
     "careful",
     "kinds",
+    "magazine",
     "scaffold",
     "example-intro",
     "example",
@@ -909,6 +959,7 @@
     "write",
     "checklist",
     "review",
+    "log-row",
     "join",
     "further"
    ]

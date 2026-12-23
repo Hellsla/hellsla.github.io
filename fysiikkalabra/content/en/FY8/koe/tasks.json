@@ -1,0 +1,1086 @@
+{
+ "intro": "The exam covers the whole module: the photoelectric effect and the photon, spectra and the energy levels of an atom, the hydrogen atom, the quantum mechanical model of the atom, the LED and the laser, the atomic nucleus and radioactive decay, the law of radioactive decay, binding energy, fission and fusion, ionising radiation and radiation doses, radiation in medicine, and the Standard Model. If needed, use these values: the Planck constant $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, the speed of light $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ (so $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$) and the atomic mass unit $1\\,\\text{u} = 931.5\\,\\text{MeV}/c^2$, that is, $1\\,\\text{u} = 1.6605 \\cdot 10^{-27}\\,\\text{kg}$. The energy levels of the hydrogen atom are $E_n = -13.6\\,\\text{eV} / n^2$. A calculator and a spreadsheet are allowed. In marking, the same error reduces the points only once: if you continue correctly with a wrong intermediate result, you get the points for the later steps.",
+ "minutes": 120,
+ "max_points": 70,
+ "sections": [
+  {
+   "title": "Part 1: Basic knowledge",
+   "tasks": [
+    "fy8-k1"
+   ]
+  },
+  {
+   "title": "Part 2: Standard tasks",
+   "choose": 2,
+   "tasks": [
+    "fy8-k2",
+    "fy8-k3",
+    "fy8-k4",
+    "fy8-k5"
+   ]
+  },
+  {
+   "title": "Part 3: Advanced tasks",
+   "choose": 1,
+   "tasks": [
+    "fy8-k6",
+    "fy8-k7"
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "fy8-k1",
+   "title": "Multiple-choice questions",
+   "text": "Choose one option in each part. A correct answer is worth $2$ p; a wrong or missing answer $0$ p.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "choice",
+     "points": 2,
+     "text": "Monochromatic ultraviolet light strikes a metal plate, and the photoelectric effect occurs. The frequency of the light stays the same, but its intensity is doubled. How do the maximum kinetic energy of the emitted electrons and the number of emitted electrons per unit time change?",
+     "options": [
+      "The maximum kinetic energy doubles, and the number of electrons stays the same.",
+      "The maximum kinetic energy stays the same, and the number of electrons doubles.",
+      "Both the maximum kinetic energy and the number of electrons double.",
+      "The maximum kinetic energy and the number of electrons both stay the same."
+     ],
+     "correct": 1,
+     "tag": "concept"
+    },
+    {
+     "id": "b",
+     "kind": "choice",
+     "points": 2,
+     "text": "The graph shows the stopping voltage $U_\\text{s}$ of a metal as a function of the frequency $f$ of the light. What is the work function of the metal?",
+     "options": [
+      "$2.3 \\cdot 10^{-19}\\,\\text{J}$",
+      "$3.7 \\cdot 10^{-19}\\,\\text{J}$",
+      "$3.7\\,\\text{eV}$",
+      "$5.6 \\cdot 10^{-19}\\,\\text{J}$"
+     ],
+     "correct": 1,
+     "tag": "graph",
+     "figure": "fy8-koe/fy8-k1-stop"
+    },
+    {
+     "id": "c",
+     "kind": "choice",
+     "points": 2,
+     "text": "White light passes through a cold, thin gas, and the spectrum shows dark lines on a continuous background. Which conclusion is correct?",
+     "options": [
+      "The gas itself has emitted the wavelengths of the lines, so they are emission lines of the gas.",
+      "The atoms of the gas absorb only photons whose energy corresponds to the difference of the energy levels; the lines reveal the element.",
+      "The wavelengths of the lines depend on the density of the gas but not on which element the gas is.",
+      "The light source emits no light at all at the dark lines, so the lines tell the composition of the source."
+     ],
+     "correct": 1,
+     "tag": "concept"
+    },
+    {
+     "id": "d",
+     "kind": "choice",
+     "points": 2,
+     "text": "The energy levels of the hydrogen atom are $E_n = -13.6\\,\\text{eV} / n^2$. In the first case the atom moves from the level $n = 2$ to the ground state $n = 1$, and in the second case from the level $n = 3$ to the level $n = 2$. How many times as large is the energy of the photon emitted in the first transition as that of the photon of the second transition?",
+     "options": [
+      "about $1.0$ times",
+      "about $3.0$ times",
+      "about $5.4$ times",
+      "about $0.6$ times"
+     ],
+     "correct": 2,
+     "tag": "math"
+    },
+    {
+     "id": "e",
+     "kind": "choice",
+     "points": 2,
+     "text": "The wavelength of the light of a red LED is $650\\,\\text{nm}$ and its threshold voltage is $1.9\\,\\text{V}$. The wavelength of the light of a blue LED is $450\\,\\text{nm}$. What is the threshold voltage of the blue LED approximately, when $eU_\\text{k} \\approx hf$?",
+     "options": [
+      "$2.7\\,\\text{V}$",
+      "$1.3\\,\\text{V}$",
+      "$4.0\\,\\text{V}$",
+      "$1.9\\,\\text{V}$"
+     ],
+     "correct": 0,
+     "tag": "math"
+    },
+    {
+     "id": "f",
+     "kind": "choice",
+     "points": 2,
+     "text": "The operation of a laser is based on stimulated emission. What happens in it?",
+     "options": [
+      "A passing photon makes an excited atom emit an identical photon: the same frequency, direction and phase.",
+      "An atom absorbs a photon and re-emits it a moment later in any direction, so the light is scattered.",
+      "An atom in the ground state emits a photon when it collides with another atom, and the frequency is random.",
+      "One photon splits into two photons, each of which has half of the original energy."
+     ],
+     "correct": 0,
+     "tag": "concept"
+    },
+    {
+     "id": "g",
+     "kind": "choice",
+     "points": 2,
+     "text": "The half-life of a radioactive sample is $4.0\\,\\text{h}$ and its activity is at first $3.2\\,\\text{MBq}$. How long does it take before the activity has decreased to $0.10\\,\\text{MBq}$?",
+     "options": [
+      "$7.8\\,\\text{h}$",
+      "$16\\,\\text{h}$",
+      "$20\\,\\text{h}$",
+      "$32\\,\\text{h}$"
+     ],
+     "correct": 2,
+     "tag": "math"
+    },
+    {
+     "id": "h",
+     "kind": "choice",
+     "points": 2,
+     "text": "In the fission of a uranium-235 nucleus about $200\\,\\text{MeV}$ of energy is released, and in the burning of a carbon atom to carbon dioxide about $4\\,\\text{eV}$. How many times as much energy is released per fission as per burning carbon atom?",
+     "options": [
+      "about $50$",
+      "about $5 \\cdot 10^{4}$",
+      "about $5 \\cdot 10^{7}$",
+      "about $5 \\cdot 10^{10}$"
+     ],
+     "correct": 2,
+     "tag": "math"
+    },
+    {
+     "id": "i",
+     "kind": "choice",
+     "points": 2,
+     "text": "The same energy is absorbed in tissue in two cases: as gamma radiation and as alpha radiation. The absorbed dose is $1.0\\,\\text{mGy}$ in both. The weighting factor of the radiation is $1$ for gamma radiation and $20$ for alpha radiation. Which statement is true?",
+     "options": [
+      "The absorbed dose is $20$ times as large for alpha radiation, because an alpha particle is heavy and slow.",
+      "The equivalent doses are equal, because the same energy was absorbed in the tissue and the dose is the same.",
+      "The equivalent dose is greater for gamma radiation, because gamma radiation penetrates deeper into the tissue.",
+      "The equivalent dose of alpha radiation is $20\\,\\text{mSv}$ and that of gamma radiation $1.0\\,\\text{mSv}$."
+     ],
+     "correct": 3,
+     "tag": "concept"
+    },
+    {
+     "id": "j",
+     "kind": "choice",
+     "points": 2,
+     "text": "In beta-minus decay a neutron decays into a proton, an electron and an electron antineutrino. Which describes the event at the level of quarks?",
+     "options": [
+      "The strong interaction changes a $\\text{d}$ quark of the neutron into a $\\text{u}$ quark, and a proton is formed.",
+      "The weak interaction changes a $\\text{u}$ quark of the neutron into a $\\text{d}$ quark.",
+      "The electromagnetic interaction changes a $\\text{d}$ quark of the neutron directly into an electron and a proton.",
+      "The weak interaction changes a $\\text{d}$ quark of the neutron into a $\\text{u}$ quark; at the same time an electron is produced."
+     ],
+     "correct": 3,
+     "tag": "concept"
+    }
+   ],
+   "skills": [
+    "fy8-1",
+    "fy8-2",
+    "fy8-3",
+    "fy8-6",
+    "fy8-7",
+    "fy8-9",
+    "fy8-11",
+    "fy8-13",
+    "fy8-15"
+   ],
+   "links": {
+    "concept": "fy8-1",
+    "graph": "fy8-1",
+    "math": "fy8-3",
+    "experiment": "fy8-6"
+   }
+  },
+  {
+   "id": "fy8-k2",
+   "title": "LEDs and the Planck constant",
+   "source": "example",
+   "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
+   "text": "A student studied how the threshold voltage $U_\\text{k}$ of an LED depends on the frequency of the light of the LED, and tried to determine the Planck constant. The student connected five LEDs of different colours in turn through a protective resistor to an adjustable voltage source, raised the voltage slowly and read from a voltmeter the voltage at which the LED just began to produce visible light. According to the manufacturer's data, the wavelength $\\lambda$ of the light is the position of the peak of the spectrum of the LED. The uncertainty of the voltage reading is $\\pm 0.05\\,\\text{V}$ in every measurement.\n\n| $\\lambda\\ (\\text{nm})$ | $U_\\text{k}\\ (\\text{V})$ |\n|---|---|\n| $625$ | $1.91$ |\n| $590$ | $2.07$ |\n| $525$ | $2.31$ |\n| $470$ | $2.62$ |\n| $430$ | $2.84$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 5,
+     "text": "Calculate the frequencies of the light and draw the $(f, U_\\text{k})$ graph with error bars. Fit a line to the points.",
+     "criteria": [
+      {
+       "text": "Calculates the frequencies $f = c / \\lambda$ correctly: about $4.80$, $5.08$, $5.71$, $6.38$ and $6.97 \\cdot 10^{14}\\,\\text{Hz}$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "key": "graph_axes",
+       "points": 1
+      },
+      {
+       "key": "graph_points",
+       "points": 1,
+       "detail": "An error bar $\\pm 0.05\\,\\text{V}$ has been drawn for every point."
+      },
+      {
+       "key": "graph_fit",
+       "points": 2,
+       "detail": "A line has been fitted to the points so that it passes close to all the error bars; the line is not a broken line."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "Use the graph to determine the value of the Planck constant.",
+     "answer": {
+      "value": 6.81e-34,
+      "unit": "J s",
+      "tolerance": 0.05
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "For the threshold voltage $eU_\\text{k} \\approx hf$, so the slope is $\\tfrac{h}{e}$ and $h = e \\cdot \\text{slope}$."
+      },
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "The slope is read from the line at two points far apart, for example $(5.0 \\cdot 10^{14}\\,\\text{Hz};\\ 2.02\\,\\text{V})$ and $(6.8 \\cdot 10^{14}\\,\\text{Hz};\\ 2.78\\,\\text{V})$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$h \\approx 6.8 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "Estimate the uncertainty of the Planck constant determined in part b by drawing the steepest and the shallowest line that still pass through all five error bars. Is the result consistent with the known value $6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$?",
+     "answer": {
+      "value": 6e-35,
+      "unit": "J s",
+      "tolerance": 0.2
+     },
+     "criteria": [
+      {
+       "key": "uncertainty",
+       "points": 2,
+       "detail": "The steepest and the shallowest line pass through all the error bars; from the slopes we get $h_\\text{max} \\approx 7.4 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ and $h_\\text{min} \\approx 6.2 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$; the uncertainty is half of their difference."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The result is $(6.8 \\pm 0.6) \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, and the known value lies in the interval: the measurement is consistent."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 2,
+     "text": "The line of the graph does not pass through the origin, although the model $eU_\\text{k} = hf$ predicts a line through the origin. Name one source of error and explain how it affects the result.",
+     "criteria": [
+      {
+       "key": "error_sources",
+       "points": 2,
+       "detail": "Names a source of error and deduces its direction correctly (a source with the wrong direction earns at most 1 p): the points are below the model $\\tfrac{hf}{e}$ (the line crosses the vertical axis at about $-0.1\\,\\text{V}$). For example, the spectrum of an LED is wide and the energy gap is smaller than the photon energy at the peak; the effect on the slope must be justified, since an error that changes with the colour can change the slope as well."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy8-6",
+    "fy8-1"
+   ],
+   "links": {
+    "math": "fy8-6",
+    "graph": "fy8-6",
+    "experiment": "fy8-6",
+    "communication": "fy8-6"
+   }
+  },
+  {
+   "id": "fy8-k3",
+   "title": "Decay of a short-lived sample",
+   "source": "example",
+   "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
+   "text": "A student followed the decay of a short-lived radioactive sample with a Geiger counter, which registers a large fraction of the particles emitted by the sample. At the beginning of every minute the student counted the number $N$ of pulses registered during $30\\,\\text{s}$. The contribution of background radiation is negligible.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 5,
+     "text": "Draw the $(t, N)$ graph and fit a suitable model to the points.",
+     "criteria": [
+      {
+       "key": "graph_axes",
+       "points": 1
+      },
+      {
+       "key": "graph_points",
+       "points": 1
+      },
+      {
+       "text": "Chooses a model in which the number decreases exponentially: $N = N_0 e^{-\\lambda t}$ or another justified choice.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "graph_fit",
+       "points": 2,
+       "detail": "A smooth, decreasing, downward-convex curve that starts at about $800$ has been fitted to the points; the points have not been joined into a broken line."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 3,
+     "text": "Determine the half-life of the sample from the graph.",
+     "answer": {
+      "value": 3.18,
+      "unit": "min",
+      "tolerance": 0.06
+     },
+     "criteria": [
+      {
+       "key": "graph_read",
+       "points": 2,
+       "detail": "Reads the time in which the curve has halved from the initial value $\\approx 800$ to $\\approx 400$; checks with a second halving ($400 \\to 200$)."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$T_{1/2} \\approx 3.2\\,\\text{min}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "Calculate the decay constant and predict how many pulses are registered during $30\\,\\text{s}$ starting from the moment $t = 15\\,\\text{min}$.",
+     "answer": [
+      {
+       "name": "lam",
+       "value": 0.218,
+       "unit": "1/min",
+       "tolerance": 0.06
+      },
+      {
+       "name": "N",
+       "value": 30.5,
+       "unit": "",
+       "tolerance": 0.19
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\lambda = \\tfrac{\\ln 2}{T_{1/2}}$ and $N = N_0 e^{-\\lambda t}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\lambda \\approx 0.22\\,\\text{min}^{-1}$ and $N \\approx 31$ pulses."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "The prediction is about $4\\,\\%$ of the initial value, because $15\\,\\text{min}$ is about $4.7$ half-lives ($15\\,\\text{min} : 3.2\\,\\text{min}$)."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 3,
+     "text": "The first measurement $N = 803$ is a random variable whose standard deviation is approximately $\\sqrt{N}$. Calculate its relative uncertainty as a percentage and explain why the points are not exactly on the curve even though the law of decay holds.",
+     "answer": {
+      "value": 3.5,
+      "unit": "%",
+      "tolerance": 0.05
+     },
+     "criteria": [
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$\\sqrt{803} \\approx 28$, relative uncertainty $28 : 803 \\approx 3.5\\,\\%$."
+      },
+      {
+       "key": "uncertainty",
+       "points": 1,
+       "detail": "The deviations of the points from the curve are at most about the size of $\\sqrt{N}$ ($10$–$20$ pulses)."
+      },
+      {
+       "text": "Explains that the decay of a single nucleus is random: the law describes the average behaviour of a large group, so the number varies at random around its expected value.",
+       "tag": "concept",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy8-9",
+    "fy8-8"
+   ],
+   "links": {
+    "graph": "fy8-9",
+    "math": "fy8-9",
+    "transfer": "fy8-9",
+    "experiment": "fy8-9",
+    "concept": "fy8-8"
+   }
+  },
+  {
+   "id": "fy8-k4",
+   "title": "Deuterium-tritium fusion",
+   "source": "example",
+   "source_note": "The atomic masses are table values (AME2020, rounded), and the heat of combustion of carbon is an approximation.",
+   "text": "It is planned that the fuel of a future fusion power plant will be the isotopes of hydrogen, deuterium and tritium. The reaction is $\\,{}^{2}_{1}\\text{D} + {}^{3}_{1}\\text{T} \\to {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n}$. Atomic masses: $m({}^{1}\\text{H}) = 1.007825\\,\\text{u}$, $m({}^{2}\\text{D}) = 2.014102\\,\\text{u}$, $m({}^{3}\\text{T}) = 3.016049\\,\\text{u}$, $m({}^{4}\\text{He}) = 4.002603\\,\\text{u}$ and the mass of the neutron $m_\\text{n} = 1.008665\\,\\text{u}$. The heat of combustion of coal is approximately $30\\,\\text{MJ/kg}$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 3,
+     "text": "Calculate the binding energy of the helium-4 nucleus and the binding energy per nucleon.",
+     "answer": [
+      {
+       "name": "E",
+       "value": 28.3,
+       "unit": "MeV",
+       "tolerance": 0.02
+      },
+      {
+       "name": "per",
+       "value": 7.07,
+       "unit": "MeV",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "Mass defect $\\Delta m = Zm_\\text{H} + Nm_\\text{n} - m_\\text{atom}$ and $E_\\text{B} = \\Delta m \\cdot c^2$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$E_\\text{B} \\approx 28.3\\,\\text{MeV}$ and $7.07\\,\\text{MeV}$ per nucleon; both the atomic mass unit and $931.5\\,\\text{MeV}$ and kilograms and $c^2$ are accepted."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "Calculate the energy released by one fusion reaction in megaelectronvolts.",
+     "answer": {
+      "value": 17.59,
+      "unit": "MeV",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$Q = (m_\\text{initial} - m_\\text{final})c^2$ with atomic masses; there are equally many electrons on both sides."
+      },
+      {
+       "key": "calculation",
+       "points": 2,
+       "detail": "The sums of the masses are $5.030151\\,\\text{u}$ and $5.011268\\,\\text{u}$, the decrease in mass $0.018883\\,\\text{u}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$Q \\approx 17.6\\,\\text{MeV}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "How much energy is released when one kilogram of a deuterium–tritium mixture with equal numbers of deuterium and tritium nuclei fuses? Compare with the heat of combustion of coal.",
+     "answer": {
+      "value": 337000000000000.0,
+      "unit": "J/kg",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "Deduces that one D and one T are used per reaction, so the mass of the fuel per reaction is $m_\\text{D} + m_\\text{T}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$Q = 17.59\\,\\text{MeV}$, that is, $2.818 \\cdot 10^{-12}\\,\\text{J}$, and the mass $8.35 \\cdot 10^{-27}\\,\\text{kg}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\approx 3.4 \\cdot 10^{14}\\,\\text{J/kg}$."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "About $10^{7}$ times as much energy is released as from coal."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 4,
+     "text": "The binding energy per nucleon is $1.11\\,\\text{MeV}$ for deuterium and $2.83\\,\\text{MeV}$ for tritium. Using these and the value of helium-4 you calculated in part a, explain why the reaction releases energy and why starting fusion requires a temperature of about a hundred million kelvins.",
+     "criteria": [
+      {
+       "text": "Compares the binding energies per nucleon ($7.07$ vs. $1.11$ and $2.83\\,\\text{MeV}$): the final state is more tightly bound, so its mass is smaller and the mass difference is released as energy.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "text": "Explains that positively charged nuclei repel each other electrically, so the reaction does not start by itself: the nuclei must get close to each other until the short-range strong interaction binds them, and this requires a large kinetic energy, that is, a high temperature.",
+       "tag": "concept",
+       "points": 2
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy8-10",
+    "fy8-11"
+   ],
+   "links": {
+    "math": "fy8-10",
+    "transfer": "fy8-11",
+    "concept": "fy8-11",
+    "communication": "fy8-11"
+   }
+  },
+  {
+   "id": "fy8-k5",
+   "title": "Energy states of the hydrogen atom",
+   "source": "example",
+   "source_note": "The situations and numbers of the task have been made up as an example; the energy levels are given in the task.",
+   "text": "The energy levels of the hydrogen atom are $E_n = -13.6\\,\\text{eV} / n^2$, where $n = 1, 2, 3, \\ldots$ and $n = 1$ is the ground state.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 4,
+     "text": "A hydrogen atom moves from the level $n = 3$ to the level $n = 2$. Calculate the wavelength of the emitted photon and deduce whether the light is visible.",
+     "answer": {
+      "value": 656.5,
+      "unit": "nm",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "The energy of the photon is the difference of the energy levels $E = E_3 - E_2$ and $E = \\tfrac{hc}{\\lambda}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$E \\approx 1.889\\,\\text{eV} = 3.026 \\cdot 10^{-19}\\,\\text{J}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\lambda \\approx 656\\,\\text{nm}$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "$656\\,\\text{nm}$ is red, visible light."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "Cold hydrogen gas is in the ground state, and white light passes through it. Explain why no absorption lines are formed in the region of visible light, and calculate the longest wavelength the gas can absorb.",
+     "answer": {
+      "value": 121.6,
+      "unit": "nm",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "text": "Explains that an atom absorbs only a photon whose energy is exactly the difference of two energy levels, and of the transitions from the ground state the smallest energy difference is $E_2 - E_1$.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\lambda = \\tfrac{hc}{E_2 - E_1}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$E_2 - E_1 = 10.2\\,\\text{eV}$, $\\lambda \\approx 122\\,\\text{nm}$, that is, ultraviolet."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "An atom is in the excited state $n = 2$, and a photon of wavelength $200\\,\\text{nm}$ strikes it. Does the photon ionise the atom? If it does, what is the kinetic energy of the released electron?",
+     "answer": {
+      "value": 2.8,
+      "unit": "eV",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "Compares the energy of the photon with the ionisation energy $3.4\\,\\text{eV}$ of the level $n = 2$ and deduces that ionisation occurs, because the energy of the photon is greater.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$E_\\text{k} = hf - E_\\text{ion}$ (conservation of energy)."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "The energy of the photon $\\tfrac{hc}{\\lambda} \\approx 6.20\\,\\text{eV}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$E_\\text{k} \\approx 2.8\\,\\text{eV} \\approx 4.5 \\cdot 10^{-19}\\,\\text{J}$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "In the wave-mechanical model of the atom the electron does not have a definite orbit as in the Bohr model. Explain what an orbital means and why the energies of an atom are quantised.",
+     "criteria": [
+      {
+       "text": "States that an orbital is a region where the electron is found with a high probability; it does not describe the path of the electron.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Explains that the wave function of an electron confined around the nucleus is a standing wave, for which only certain states fit, so the energies are discrete, that is, quantised.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "States that each allowed standing wave, that is, state, has an energy of its own, so there are no other energies between the states.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy8-2",
+    "fy8-3",
+    "fy8-5"
+   ],
+   "links": {
+    "math": "fy8-3",
+    "concept": "fy8-5",
+    "communication": "fy8-5"
+   }
+  },
+  {
+   "id": "fy8-k6",
+   "title": "A lead shield for a gamma source",
+   "source": "example",
+   "source_note": "The measurement results and the dose rate of the source have been made up as an example; the annual dose limit for the public is $1\\,\\text{mSv}$ (Government Decree 1034/2018, section 14).",
+   "text": "A research laboratory installs a gamma source in a basement room. In the next room, $3.0\\,\\text{m}$ from the source, employees stay $2000\\,\\text{h}$ a year; their annual dose from the source must not exceed the dose limit for the public, $1\\,\\text{mSv}$. The dose rate of the source without a shield is $160\\,\\mu\\text{Sv/h}$ at a distance of $1.0\\,\\text{m}$. A lead plate is to be placed in front of the source. To measure the effect of lead, lead plates of different thicknesses were placed between the source and a Geiger counter, and the counter measured the pulse rate $R$, each measurement lasting $100\\,\\text{s}$. The background pulse rate, $0.8\\,\\text{s}^{-1}$, was also measured without the source, likewise for $100\\,\\text{s}$. The measurements:\n\n| $d\\ (\\text{mm})$ | $0$ | $3$ | $6$ | $9$ | $12$ | $18$ | $24$ |\n|---|---|---|---|---|---|---|---|\n| $R\\ (\\text{s}^{-1})$ | $120.9$ | $85.7$ | $61.3$ | $43.2$ | $31.4$ | $16.0$ | $8.7$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 3,
+     "text": "Calculate the net pulse rate caused by the source at the thickness $24\\,\\text{mm}$ and justify why the background must be subtracted before the results are processed.",
+     "answer": {
+      "value": 7.9,
+      "unit": "1/s",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "Justifies that the background depends neither on the thickness of the lead nor on the source: only the contribution of the source is attenuated in lead, so the background must not be left in.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$8.7\\,\\text{s}^{-1} - 0.8\\,\\text{s}^{-1}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$7.9\\,\\text{s}^{-1}$."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "graph",
+     "points": 5,
+     "text": "Use a suitable graph to investigate how the net pulse rate depends on the thickness of the lead.",
+     "criteria": [
+      {
+       "text": "Chooses variables for which the dependence is a straight line: $\\ln R$ as a function of the thickness $d$. Another justified linearising or exponential fit is also accepted.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "graph_axes",
+       "points": 1
+      },
+      {
+       "key": "graph_points",
+       "points": 1
+      },
+      {
+       "key": "graph_fit",
+       "points": 1,
+       "detail": "A line has been fitted to the points; the points are close to the line."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The line shows that the pulse rate is attenuated exponentially as the thickness increases."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "Use the graph to determine the attenuation coefficient $\\mu$ and the half-value thickness of lead. The attenuation coefficient $\\mu$ is the constant of the attenuation law written for the net pulse rate (chapter *Ionising radiation and the body*).",
+     "answer": [
+      {
+       "name": "mu",
+       "value": 0.1137,
+       "unit": "1/mm",
+       "tolerance": 0.05
+      },
+      {
+       "name": "d",
+       "value": 6.1,
+       "unit": "mm",
+       "tolerance": 0.05
+      }
+     ],
+     "criteria": [
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "The slope is read from the line at two points far apart, for example $(0;\\ 4.78)$ and $(24\\,\\text{mm};\\ 2.05)$."
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\ln R = \\ln R_0 - \\mu d$, so $\\mu = -\\text{slope}$, and $d_{1/2} = \\tfrac{\\ln 2}{\\mu}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\mu \\approx 0.114\\,\\text{mm}^{-1}$ and $d_{1/2} \\approx 6.1\\,\\text{mm}$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 4,
+     "text": "How thick a lead plate is needed so that the annual dose of the employees in the next room stays within the dose limit for the public?",
+     "answer": {
+      "value": 31.4,
+      "unit": "mm",
+      "tolerance": 0.06
+     },
+     "criteria": [
+      {
+       "text": "Calculates the allowed dose rate $1000\\,\\mu\\text{Sv} : 2000\\,\\text{h} = 0.5\\,\\mu\\text{Sv/h}$ and the dose rate without a shield at $3.0\\,\\text{m}$ by the inverse square law, $160 : 9 \\approx 17.8\\,\\mu\\text{Sv/h}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\dot{H} = \\tfrac{\\dot{H}_0}{9} e^{-\\mu d}$, from which $d = \\tfrac{1}{\\mu}\\ln\\tfrac{\\dot{H}_0/9}{\\dot{H}}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$d \\approx 31.4\\,\\text{mm}$, so at least $32\\,\\text{mm}$ is needed; $31\\,\\text{mm}$ is also accepted as the calculated value."
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "kind": "calc",
+     "points": 4,
+     "text": "Estimate the relative uncertainty of the net pulse rate at the thickness $24\\,\\text{mm}$, when the standard deviation of the number of pulses is $\\sqrt{N}$, and assess whether the answer of part d is reliable. How should the thickness of the shield be chosen?",
+     "answer": {
+      "value": 3.9,
+      "unit": "%",
+      "tolerance": 0.15
+     },
+     "criteria": [
+      {
+       "key": "uncertainty",
+       "points": 2,
+       "detail": "Pulses $N = 870$ and background pulses $80$; net $790 \\pm \\sqrt{870 + 80} \\approx 790 \\pm 31$, relative uncertainty $\\approx 3.9\\,\\%$."
+      },
+      {
+       "key": "assumptions",
+       "points": 1,
+       "detail": "The model has been tested only in the range $0$–$24\\,\\text{mm}$ and assumes a narrow beam of radiation of one energy; the result $32\\,\\text{mm}$ is extrapolation."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "Recommends a safety margin, for example a thicker plate or additional measurements at greater thicknesses."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy8-9",
+    "fy8-12",
+    "fy8-13",
+    "fy8-14"
+   ],
+   "links": {
+    "concept": "fy8-13",
+    "transfer": "fy8-13",
+    "graph": "fy8-9",
+    "math": "fy8-9",
+    "experiment": "fy8-13",
+    "communication": "fy8-13"
+   }
+  },
+  {
+   "id": "fy8-k7",
+   "title": "A PET tracer from outside the hospital",
+   "source": "example",
+   "source_note": "The situation and the dose coefficient $0.019\\,\\text{mSv/MBq}$ have been made up as an example; the half-life of fluorine-18 is a table value and the average dose of a Finn is from STUK-A263 (2020).",
+   "text": "In PET scans at a hospital the tracer fluorine-18 is used, with a half-life of $109.8\\,\\text{min}$. The tracer is produced at a cyclotron facility and transported from there to the hospital; the time between production and injection is $4.5\\,\\text{h}$ in total, of which the transport is $3.0\\,\\text{h}$. For a patient's injection an activity of $280\\,\\text{MBq}$ is needed at the moment of injection; the injection takes place $4.5\\,\\text{h}$ after production. The tracer decays by beta-plus decay: the nucleus emits a positron, which annihilates with a nearby electron. It is estimated that the effective dose of the patient is $0.019\\,\\text{mSv}$ for every injected megabecquerel. The average effective dose of a Finn is about $5.9\\,\\text{mSv}$ a year (STUK-A263, 2020). The mass of the electron is $m_\\text{e} = 9.109 \\cdot 10^{-31}\\,\\text{kg}$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 3,
+     "text": "What fraction of the fluorine-18 nuclei remains when $3.0\\,\\text{h}$ of transport has passed?",
+     "answer": {
+      "value": 0.321,
+      "unit": "",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$N = N_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$t = 180\\,\\text{min}$, $\\tfrac{180}{109.8} \\approx 1.64$ half-lives."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\approx 0.32$, that is, $32\\,\\%$ of the original."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "How large an activity of the tracer must be produced so that at the moment of injection, $4.5\\,\\text{h}$ after production, the activity is $280\\,\\text{MBq}$?",
+     "answer": {
+      "value": 1540,
+      "unit": "MBq",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$A = A_0 \\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$ solved: $A_0 = A \\cdot 2^{t/T_{1/2}}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$t = 270\\,\\text{min}$, $2^{270/109.8} \\approx 5.5$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$A_0 \\approx 1.5 \\cdot 10^{3}\\,\\text{MBq}$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "The activity to be produced must be greater than that at the moment of injection, because the activity decreases."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 5,
+     "text": "Explain why the annihilation of a positron and an electron produces two photons in opposite directions, and calculate the energy of one photon in kiloelectronvolts and its wavelength in picometres. Assume that the positron and the electron are almost at rest.",
+     "answer": [
+      {
+       "name": "E",
+       "value": 511,
+       "unit": "keV",
+       "tolerance": 0.02
+      },
+      {
+       "name": "lam",
+       "value": 2.43,
+       "unit": "pm",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "text": "Explains that the momentum of the initial state is almost zero, so by conservation of momentum at least two photons are produced and they leave in opposite directions with equal momentum.",
+       "tag": "concept",
+       "points": 2
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "Conservation of energy: $2E = 2m_\\text{e}c^2$, so $E = m_\\text{e}c^2$; $\\lambda = \\tfrac{hc}{E}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$E \\approx 511\\,\\text{keV}$ and $\\lambda \\approx 2.4\\,\\text{pm}$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 4,
+     "text": "Calculate the effective dose of the patient and compare it with the average annual dose of a Finn. Is the examination justified?",
+     "answer": {
+      "value": 5.32,
+      "unit": "mSv",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$H_\\text{E} = k \\cdot A$, where $k = 0.019\\,\\text{mSv/MBq}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$H_\\text{E} \\approx 5.3\\,\\text{mSv}$, about $90\\,\\%$ of the annual dose."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The dose is large but of the same order of magnitude as the ordinary annual dose; the examination is justified when the diagnostic benefit is greater than the harm of the radiation."
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "kind": "word",
+     "points": 4,
+     "text": "Instead of fluorine-18 the hospital could use carbon-11, whose half-life is $20.4\\,\\text{min}$. Estimate which tracer is better suited when the cyclotron is three hours away. Justify with a calculation using the transport ($3.0\\,\\text{h}$) and the whole production–injection time ($4.5\\,\\text{h}$). Also state one assumption you make.",
+     "criteria": [
+      {
+       "text": "Compares the fraction remaining after $3.0\\,\\text{h}$: fluorine-18 about $0.32$, carbon-11 about $0.002$ ($0.5^{180/20.4}$).",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "assumptions",
+       "points": 1,
+       "detail": "Names an assumption, for example that the chemistry, production and price of the tracer are similar, or that production and imaging take the same time."
+      },
+      {
+       "key": "conclusion",
+       "points": 2,
+       "detail": "Deduces that fluorine-18 is suitable for transport and carbon-11 only next to the cyclotron; notes that about $2.7\\,\\text{TBq}$ of carbon-11 would have to be produced ($2^{270/20.4} \\approx 9.6 \\cdot 10^{3}$), which is impractical."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy8-8",
+    "fy8-9",
+    "fy8-13",
+    "fy8-14",
+    "fy8-15"
+   ],
+   "links": {
+    "math": "fy8-9",
+    "concept": "fy8-14",
+    "communication": "fy8-14",
+    "transfer": "fy8-14"
+   }
+  }
+ ]
+}

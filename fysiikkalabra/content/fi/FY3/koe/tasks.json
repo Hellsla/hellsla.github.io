@@ -734,7 +734,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$h \\approx 52\\,\\text{m}$."
+       "detail": "$h \\approx 51{,}8\\,\\text{m}$, enintään noin $51\\,\\text{m}$."
       },
       {
        "key": "assumptions",

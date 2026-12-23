@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b1a896e1400b409c
+CONTENT-HASH: 2b004e45c0abcf7b
 
 ## Blocking
 None.
@@ -11,3 +11,4 @@ The Polish items of the round-1 report that are still open stay as they were: k4
 - Round 2 is a delta review. The only change since the PASS is the k1 b solution. It now says why the option "näyttää nollaa, eikä lamppu muutu" describes a meter with very high resistance and not an ammeter. This repairs the misconception and does not just restate the answer. It names the wrong option and says why it fails.
 - The structure, rubrics, solutions and answers.py numbers were not re-judged. practice.py check is OK.
 - The hash was read at the start and matches the one above.
+- Delta (B 536) from b1a896e1400b409c; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.

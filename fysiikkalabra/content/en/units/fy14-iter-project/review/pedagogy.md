@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 53fe96268455fad8
+CONTENT-HASH: 11cc0c56f088af0f
 
 ## Blocking
 None.
 
 ## Polish
-- Source has two blank lines after the Essential background paragraph; harmless, tidy when convenient.
-- The paragraph is about 110 words and carries five ideas (ring field, particles follow field lines, field alone is not enough, plasma current as transformer secondary, twist; stellarator contrast). It is dense but one chain of reasoning; a small figure could help later, not required.
+None.
 
 ## Checked
-- Essential background: self-contained for a student with FY1-FY2 only (tokamak defined in bold, magnetic field guiding charges, transformer analogy, why current is needed, stellarator in one sentence). Short enough for the Why section; placed before the 1985 story, so it does not interrupt it. Plain CLIL English, no unexplained term.
-- Reworded prior line points to the Essential background, chapter only "go further": the unit no longer depends on the optional chapter.
+- Delta since f811d9ee: two card texts in the shared timeline.json (NIF ignition, WEST).
+- The unit's small timeline shows only its eight listed ITER events (ids in inquiry.json); the NIF and WEST cards are not shown, so no reading, task or feedback here changes.
+- Delta 42feddc1..HEAD: site distance now about 60 km north-east of Marseille; the Geiger card change is outside this unit's eight events. The added unit.json source note is teacher view only. No task changes.
+- Delta cd2200dd: '60 km' set as a math quantity in the site text; no change to wording or tasks.

@@ -250,9 +250,9 @@ $$
 
 **Sijoitus:** $m_\text{alku} - m_\text{loppu} = 3 \cdot 4{,}002603\,\text{u} - 12{,}000000\,\text{u} = 12{,}007809\,\text{u} - 12{,}000000\,\text{u} = 0{,}007809\,\text{u}$, joten $Q = 0{,}007809 \cdot 931{,}5\,\tfrac{\text{MeV}}{c^2} \cdot c^2 = 7{,}2741\,\text{MeV}$
 
-**Vastaus:** $7{,}274\,\text{MeV}$. Vastauksessa on neljä merkitsevää numeroa, koska massojen erotus $0{,}007809\,\text{u}$ ja muuntoluku $931{,}5\,\tfrac{\text{MeV}}{c^2}$ on annettu neljällä merkitsevällä numerolla.
+**Vastaus:** $7{,}27\,\text{MeV}$. Kolme merkitsevää numeroa riittää.
 
-**Järkevyys:** $Q > 0$, joten reaktio vapauttaa energiaa. Näin pitää olla fuusiossa sidosenergiakäyrän huipun vasemmalla puolella. Nukleonia kohti energiaa vapautuu $7{,}274\,\text{MeV} : 12 \approx 0{,}6\,\text{MeV}$. Se vastaa käyrän nousua helium-4:n arvosta $7{,}07\,\text{MeV}$ hiili-12:n arvoon $7{,}68\,\text{MeV}$.
+**Järkevyys:** $Q > 0$, joten reaktio vapauttaa energiaa. Näin pitää olla fuusiossa sidosenergiakäyrän huipun vasemmalla puolella. Nukleonia kohti energiaa vapautuu $7{,}27\,\text{MeV} : 12 \approx 0{,}6\,\text{MeV}$. Se vastaa käyrän nousua helium-4:n arvosta $7{,}07\,\text{MeV}$ hiili-12:n arvoon $7{,}68\,\text{MeV}$.
 
 ## fy8-16-L3-03
 **Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$, laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$, $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$

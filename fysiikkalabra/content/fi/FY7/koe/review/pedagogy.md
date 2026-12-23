@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: addb9d598021ee63
+CONTENT-HASH: 7082eb05c1a35e0f
 
 ## Blocking
 None.
@@ -21,3 +21,4 @@ None.
 - Numbers, points and rubrics unchanged and match answers.py (0,30 V; 0,060 N; 0,15 W; 12,37 V; 3,72 A; 600 A; 1,728 MW; 334 175 €; 8,98 a).
 - Tasks still demand independent application: unnamed models, source data, rising parts, evaluation endings (k6-d, k7-e); variety across the four basic tasks (graph, induction, generator, grating) and two applied tasks (societal numbers, experimental data) is good; Lenz direction in k3-b is correct.
 - Finnish, overline notation, units in LaTeX and decimal comma intact; workload fits 120 min.
+- B 524 delta: k7 'Hyväksytään myös' slope of (1/λ_max, T) is now $b$; correct since T = b·(1/λ_max), and consistent with Periaate (slope $b$ for λ_max against 1/T) and the part b value 2,76·10^-3 m·K. Only this line changed (git diff).

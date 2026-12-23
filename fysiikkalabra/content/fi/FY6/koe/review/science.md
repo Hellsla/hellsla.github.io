@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b1a896e1400b409c
+CONTENT-HASH: 2b004e45c0abcf7b
 
 ## Blocking
 None.
@@ -7,9 +7,9 @@ None.
 ## Polish
 - fy6-k3 b Kaava: name $p$ (the percentage error), $n$ (the number of digits) and $r$ (the resolution) in $\Delta U = p \cdot U_R + n \cdot r$.
 - fy6-k6 c: the slope is read at the measured point $(400\,\text{m}^{-2};\ 2{,}24\,\text{mN})$. That point lies on the fitted line ($5{,}62 \cdot 10^{-6} \cdot 400 \approx 2{,}25\,\text{mN}$), but a line point near $1000\,\text{m}^{-2}$ would fit graph_read ("kaukana origosta") better.
-- fy6-k7 d: "voi vapauttaa sen" (all $10\,\text{kWh}$) still overstates it. "suuren osan siitä nopeasti" would be accurate.
 
 ## Checked
+- **Delta (B 536) from b1a896e1400b409c; earlier checks stand.** Only fy6-k7 d changed: a short circuit "can release a large part of" the $10\,\text{kWh}$ as an arc and heat. This is right: a short need not empty the pack, and "can" is kept. It agrees with the $6.4\,\text{kA}$ of the same part. No number changed. Hash 2b004e45c0abcf7b at start and end.
 - Round 1 blocking item, fy6-k1 b: fixed. The distractor is now described as a meter of very large resistance (almost no current, reads about zero, lamp unchanged) and is ruled out because an ammeter has a small resistance. The internal-resistance sentence now begins "Todellisuudessa", so it no longer clashes with the intro's ideal-source assumption.
 - One script recomputed every number from the task data with my own formulas. All agree with answers.py and the solutions, rounding included:
   - k2: $18\,\Omega$; $8{,}9$ and $20\,\Omega$; series point $188{,}6\,\text{mA}$, $2{,}6\,\text{V}$

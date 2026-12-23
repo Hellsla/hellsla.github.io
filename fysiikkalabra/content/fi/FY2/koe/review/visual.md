@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 25c574449d0388fd
+CONTENT-HASH: e2e6029bdf0523d7
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: 25c574449d0388fd
 (none new; round-2 polish items stand)
 
 ## Checked
-- Round 3 delta: FY2-koe-page-390-26.png (k4 e) model answer at 390 px): both aligned display rows (ΔE = 880 kWh − 860 kWh / = 20 kWh, and the 880 − 440 row) render in KaTeX, equals signs aligned, inside the card with margin, no clipping. Surrounding text reads correctly and the layout survived. Also looked at parts 24 and 28 for context.
-- Captures stamp matches hash 25c574449d0388fd.
+- Task 88.4b delta (Finnish): diff against origin/main shows only the two approved edits: fy2-k6 d "vaihtelee voimakkaasti vuorokauden aikana, kuten taulukosta näkyy" and fy2-k5 b criterion "Osa lämmöstä karkaa ympäristöön, joten kaikkea ei saada talteen." Numbers, LaTeX units and formatting are unchanged; no other mention in the exam contradicts them. practice.py check FY2/koe is OK.
+- Earlier: FY2-koe-page-390-26.png (k4 e) aligned display rows render correctly; layout survived.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

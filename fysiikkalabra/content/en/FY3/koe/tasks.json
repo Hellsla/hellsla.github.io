@@ -1,0 +1,1113 @@
+{
+ "intro": "The exam covers the whole module: force as a measure of interaction and work, the thermodynamic system and temperature, pressure and hydrostatic pressure, internal energy and heat, the warming of matter and changes of state, thermal expansion, changes of state of gases and the equation of state of an ideal gas, heat engines and energy production, and heat transfer and climate change. The constants and material values that the tasks need are given in them. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "minutes": 120,
+ "max_points": 70,
+ "sections": [
+  {
+   "title": "Part 1: Basic skills",
+   "tasks": [
+    "fy3-k1"
+   ]
+  },
+  {
+   "title": "Part 2: Basic tasks",
+   "choose": 2,
+   "tasks": [
+    "fy3-k2",
+    "fy3-k3",
+    "fy3-k4",
+    "fy3-k5"
+   ]
+  },
+  {
+   "title": "Part 3: Applied tasks",
+   "choose": 1,
+   "tasks": [
+    "fy3-k6",
+    "fy3-k7"
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "id": "fy3-k1",
+   "title": "Multiple choice",
+   "text": "Choose one option in each part. A correct answer is worth $2$ p; a wrong or missing answer $0$ p.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "choice",
+     "points": 2,
+     "text": "A measuring device with a mass of $2.50\\,\\text{kg}$ is taken to the Moon. On the surface of the Moon the free-fall acceleration is $1.62\\,\\text{m/s}^2$. What is the weight of the device on the Moon?",
+     "options": [
+      "$2.50\\,\\text{kg}$",
+      "$4.05\\,\\text{N}$",
+      "$1.54\\,\\text{N}$",
+      "$24.5\\,\\text{N}$"
+     ],
+     "correct": 1,
+     "tag": "concept"
+    },
+    {
+     "id": "b",
+     "kind": "choice",
+     "points": 2,
+     "text": "A box is pushed along a floor. The graph shows the pushing force $F$ as a function of the distance $s$ travelled by the box. The force is in the direction of motion all the time. How much work does the pusher do over a distance of $5.0\\,\\text{m}$?",
+     "options": [
+      "$100\\,\\text{J}$",
+      "$120\\,\\text{J}$",
+      "$160\\,\\text{J}$",
+      "$200\\,\\text{J}$"
+     ],
+     "correct": 2,
+     "tag": "graph",
+     "figure": "fy3-koe/fy3-k1-work"
+    },
+    {
+     "id": "c",
+     "kind": "choice",
+     "points": 2,
+     "text": "A metal spoon and a wooden spoon have spent the night in the same box at room temperature. When they are picked up, the metal spoon feels colder. Which explanation is correct?",
+     "options": [
+      "The metal spoon has cooled down colder than the wooden spoon during the night.",
+      "Metal contains more cold, which passes from it to the hand on contact.",
+      "The specific heat capacity of metal is greater than that of wood, so it feels cold.",
+      "Metal conducts heat away from the hand faster than wood."
+     ],
+     "correct": 3,
+     "tag": "concept"
+    },
+    {
+     "id": "d",
+     "kind": "choice",
+     "points": 2,
+     "text": "At what depth below the surface of a lake is the hydrostatic pressure caused by the water equal to the normal atmospheric pressure of $101\\,\\text{kPa}$?",
+     "options": [
+      "at a depth of about $1\\,\\text{m}$",
+      "at a depth of about $10\\,\\text{m}$",
+      "at a depth of about $100\\,\\text{m}$",
+      "at a depth of about $1\\,\\text{km}$"
+     ],
+     "correct": 1,
+     "tag": "math"
+    },
+    {
+     "id": "e",
+     "kind": "choice",
+     "points": 2,
+     "text": "Air in a cylinder is compressed with a piston so quickly that heat has no time to transfer into or out of the air. Which statement is true?",
+     "options": [
+      "The internal energy of the air increases, because work is done on the air.",
+      "The internal energy of the air does not change, because no heat is transferred.",
+      "The temperature of the air does not change, because the air is not heated.",
+      "The internal energy of the air decreases, because its volume decreases."
+     ],
+     "correct": 0,
+     "tag": "concept"
+    },
+    {
+     "id": "f",
+     "kind": "choice",
+     "points": 2,
+     "text": "Pieces of aluminium, copper and lead have the same mass, and each receives the same amount of heat. The specific heat capacities of the substances are aluminium $900$, copper $385$ and lead $130$, all in $\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}}$. In what order are the changes in temperature of the pieces, from smallest to greatest?",
+     "options": [
+      "lead, copper, aluminium",
+      "All the temperatures change by the same amount.",
+      "The order cannot be deduced without knowing the volumes of the pieces.",
+      "aluminium, copper, lead"
+     ],
+     "correct": 3,
+     "tag": "math"
+    },
+    {
+     "id": "g",
+     "kind": "choice",
+     "points": 2,
+     "text": "A vessel contains ice at a temperature of $-20\\,{}^\\circ\\text{C}$. It is heated at a constant power and the temperature is measured. The graph shows the temperature $T$ as a function of time $t$. Why is the horizontal section at $100\\,{}^\\circ\\text{C}$ much longer than the horizontal section at $0\\,{}^\\circ\\text{C}$?",
+     "options": [
+      "Vaporisation requires much more energy per unit mass than melting.",
+      "The specific heat capacity of water is greater than that of ice.",
+      "There is a greater mass of water in the boiling stage than there was ice in the melting stage.",
+      "The temperature of boiling water cannot rise, because the power of the heater decreases during boiling."
+     ],
+     "correct": 0,
+     "tag": "graph",
+     "figure": "fy3-koe/fy3-k1-heating"
+    },
+    {
+     "id": "h",
+     "kind": "choice",
+     "points": 2,
+     "text": "A metal plate has a round hole. The plate is heated evenly. What happens to the hole?",
+     "options": [
+      "The hole becomes smaller, because the metal expands into the hole.",
+      "The hole becomes larger in the same proportion as the other dimensions of the plate.",
+      "The hole stays the same size, because there is no metal in the hole.",
+      "The hole stretches into an oval."
+     ],
+     "correct": 1,
+     "tag": "concept"
+    },
+    {
+     "id": "i",
+     "kind": "choice",
+     "points": 2,
+     "text": "A closed, rigid steel tank contains gas. The temperature of the gas rises from $20\\,{}^\\circ\\text{C}$ to $40\\,{}^\\circ\\text{C}$. How does the pressure of the gas change?",
+     "options": [
+      "The pressure doubles.",
+      "The pressure stays the same, because the volume of the tank does not change.",
+      "The pressure increases by about $7\\,\\%$.",
+      "The pressure increases by about $20\\,\\%$."
+     ],
+     "correct": 2,
+     "tag": "math"
+    },
+    {
+     "id": "j",
+     "kind": "choice",
+     "points": 2,
+     "text": "The carbon dioxide concentration of the atmosphere increases. Which best describes why the mean temperature of the Earth then rises?",
+     "options": [
+      "Carbon dioxide lets more of the radiation of the Sun through than before, so the Earth receives more energy from the Sun.",
+      "Carbon dioxide releases heat when it reacts with the other gases of the atmosphere, which warms the air.",
+      "Carbon dioxide thins the ozone layer, so more ultraviolet radiation of the Sun reaches the surface than before.",
+      "The atmosphere lets a smaller share of the thermal radiation of the Earth out into space, and the Earth warms until balance is restored."
+     ],
+     "correct": 3,
+     "tag": "concept"
+    }
+   ],
+   "skills": [
+    "fy3-1",
+    "fy3-2",
+    "fy3-3",
+    "fy3-4",
+    "fy3-5",
+    "fy3-6",
+    "fy3-7",
+    "fy3-8",
+    "fy3-10",
+    "fy3-12"
+   ],
+   "links": {
+    "concept": "fy3-5",
+    "graph": "fy3-2",
+    "math": "fy3-6"
+   }
+  },
+  {
+   "id": "fy3-k2",
+   "title": "Air column in a glass tube",
+   "source": "example",
+   "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
+   "text": "The lower end of a narrow glass tube is closed. The tube contains air, with a short plug of oil above it. The plug can move freely in the tube, and the upper end of the tube is open. The tube stands upright in a water bath. Students heated the bath and read from a ruler beside the tube the length $L$ of the air column from the closed end of the tube to the lower edge of the plug. The uncertainty of each length reading is $0.5\\,\\text{mm}$.\n\n| $\\theta\\ ({}^\\circ\\text{C})$ | $L\\ (\\text{mm})$ |\n|---|---|\n| $5$ | $59.0$ |\n| $20$ | $62.5$ |\n| $35$ | $65.5$ |\n| $50$ | $68.5$ |\n| $65$ | $72.0$ |\n| $80$ | $75.0$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "graph",
+     "points": 5,
+     "text": "Draw the $(\\theta, L)$ graph of the measurement results, with a horizontal axis that extends to the temperature $-300\\,{}^\\circ\\text{C}$. Fit a line to the points and extend it towards lower temperatures.",
+     "criteria": [
+      {
+       "key": "graph_axes",
+       "points": 1,
+       "detail": "The horizontal axis extends at least to the temperature $-300\\,{}^\\circ\\text{C}$, and the vertical axis starts from zero."
+      },
+      {
+       "key": "graph_points",
+       "points": 1
+      },
+      {
+       "key": "graph_fit",
+       "points": 2,
+       "detail": "The line passes through the middle of the set of points over the whole measuring range."
+      },
+      {
+       "text": "The line has been extended visibly outside the measuring range to zero length.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "Determine, on the basis of the measurements, the temperature of absolute zero in degrees Celsius.",
+     "answer": {
+      "value": -273,
+      "unit": "°C",
+      "tolerance": 0.05
+     },
+     "criteria": [
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "The slope is read from the line from two points far apart, or the intersection of the line and the horizontal axis is read from the extended line."
+      },
+      {
+       "text": "Uses the condition that at absolute zero the length of the air column would be zero: $\\theta_0 = -\\tfrac{L(0)}{k}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\theta_0 \\approx -270\\,{}^\\circ\\text{C}$, with two or three significant figures."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 3,
+     "text": "Why does the length of the air column increase steadily as the temperature increases? What is assumed when the line is extended to zero length?",
+     "criteria": [
+      {
+       "text": "States that the plug moves freely, so the pressure of the air stays constant (the pressure of the outside air and the small extra pressure of the plug).",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "The cross-sectional area of the tube is constant, so the volume $V = AL$ is proportional to the length, and at constant pressure the volume of an ideal gas is proportional to the absolute temperature.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "assumptions",
+       "points": 1,
+       "detail": "The extension assumes that the air behaves like an ideal gas even far outside the measuring range. In reality air liquefies before the volume would shrink to zero."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 3,
+     "text": "Another group made the same measurement, but the zero of their ruler was $2.0\\,\\text{mm}$ below the closed end of the tube. Every reading of theirs was therefore $2.0\\,\\text{mm}$ greater than the true length, but otherwise their measurements were the same. What result did they obtain for absolute zero? What kind of error was there in their measurement?",
+     "answer": {
+      "value": -282,
+      "unit": "°C",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "States that the slope of the line does not change but the length at $0\\,{}^\\circ\\text{C}$ increases by $2.0\\,\\text{mm}$.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$\\theta_0 = -\\tfrac{60.0\\,\\text{mm}}{0.2125\\,\\text{mm}/{}^\\circ\\text{C}} \\approx -282\\,{}^\\circ\\text{C}$."
+      },
+      {
+       "text": "Names the error as systematic and states that a shift of just $2\\,\\text{mm}$ changes the result by about $10\\,{}^\\circ\\text{C}$, because the line is extended far outside the measuring range.",
+       "tag": "experiment",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy3-13",
+    "fy3-9",
+    "fy3-3"
+   ],
+   "links": {
+    "graph": "fy3-13",
+    "transfer": "fy3-13",
+    "math": "fy3-13",
+    "concept": "fy3-9",
+    "experiment": "fy3-13"
+   }
+  },
+  {
+   "id": "fy3-k3",
+   "title": "Piston and mass",
+   "source": "example",
+   "text": "A vertical cylinder contains air below a lightly moving piston. A mass rests on the piston. The total mass of the piston and the mass is $12.0\\,\\text{kg}$, and the area of the piston is $40.0\\,\\text{cm}^2$. The pressure of the outside air is $101\\,\\text{kPa}$. At first the temperature of the air is $20.0\\,{}^\\circ\\text{C}$ and the height of the air column below the piston is $25.0\\,\\text{cm}$. The cylinder is lowered into a hot water bath, and the air slowly warms to $80.0\\,{}^\\circ\\text{C}$. Friction is negligible. Use the values $g = 9.81\\,\\text{m/s}^2$ and $R = 8.314\\,\\tfrac{\\text{J}}{\\text{mol} \\cdot \\text{K}}$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 5,
+     "text": "The pressure of the air is the sum of the pressure of the outside air and the pressure caused by the weight of the piston and the mass. Calculate the pressure of the air and the amount of substance.",
+     "answer": [
+      {
+       "name": "p",
+       "value": 130.4,
+       "unit": "kPa",
+       "tolerance": 0.01
+      },
+      {
+       "name": "n",
+       "value": 0.0535,
+       "unit": "mol",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "text": "Calculates the weight $G = mg$ and the pressure it causes, $\\tfrac{G}{A} \\approx 29.4\\,\\text{kPa}$, and adds the pressure of the outside air to it.",
+       "tag": "math",
+       "points": 2
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$pV = nRT$ solved for $n = \\tfrac{pV}{RT}$, with $V = Ah$."
+      },
+      {
+       "key": "units_precision",
+       "points": 2,
+       "detail": "$40.0\\,\\text{cm}^2 = 4.00 \\cdot 10^{-3}\\,\\text{m}^2$ and $T$ in kelvins; $p \\approx 130\\,\\text{kPa}$ and $n \\approx 0.0535\\,\\text{mol}$."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "By how much does the piston rise?",
+     "answer": {
+      "value": 5.12,
+      "unit": "cm",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "text": "States that the pressure stays constant, because the weight of the piston and the mass and the pressure of the outside air do not change.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\tfrac{V_1}{T_1} = \\tfrac{V_2}{T_2}$ and $V = Ah$, so $h_2 = h_1 \\cdot \\tfrac{T_2}{T_1}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "Temperatures in kelvins; $h_2 \\approx 30.1\\,\\text{cm}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "The piston rises by about $5.1\\,\\text{cm}$."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "How much work does the air do in lifting the piston?",
+     "answer": {
+      "value": 26.7,
+      "unit": "J",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$W = Fs$, with $F = pA$ and $s = \\Delta h$, that is, $W = p\\,\\Delta V$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$W \\approx 27\\,\\text{J}$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 3,
+     "text": "The air received $93\\,\\text{J}$ of heat from the water bath. By how much did the internal energy of the air increase? Explain why it increased by less than the heat the air received.",
+     "answer": {
+      "value": 66,
+      "unit": "J",
+      "tolerance": 0.04
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\Delta U = Q - W$, where $W$ is the work done by the air."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\Delta U \\approx 66\\,\\text{J}$."
+      },
+      {
+       "text": "Explains that part of the energy received was transferred to the surroundings as work: the air lifted the piston and the mass and pushed the outside air, and only the rest increased the internal energy and the temperature of the air.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy3-1",
+    "fy3-4",
+    "fy3-9",
+    "fy3-10",
+    "fy3-11",
+    "fy3-5"
+   ],
+   "links": {
+    "math": "fy3-10",
+    "concept": "fy3-9",
+    "communication": "fy3-11"
+   }
+  },
+  {
+   "id": "fy3-k4",
+   "title": "Drinking water from snow",
+   "source": "example",
+   "source_note": "The situation and the weighing results have been made up as an example; the material constants are ordinary data-book values.",
+   "text": "On a winter hike, drinking water is made from snow. A hiker puts $1.20\\,\\text{kg}$ of snow at a temperature of $-8.0\\,{}^\\circ\\text{C}$ in a pot and heats it on a camping stove until the water boils at $100\\,{}^\\circ\\text{C}$. The hiker weighs the gas canister of the stove before and after heating. The readings are $352\\,\\text{g}$ and $310\\,\\text{g}$. The specific heat capacity of ice is $2.09\\,\\tfrac{\\text{kJ}}{\\text{kg} \\cdot \\text{K}}$, the specific latent heat of fusion of ice $333\\,\\tfrac{\\text{kJ}}{\\text{kg}}$, the specific heat capacity of water $4.19\\,\\tfrac{\\text{kJ}}{\\text{kg} \\cdot \\text{K}}$ and the heating value of the gas $46\\,\\tfrac{\\text{MJ}}{\\text{kg}}$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 5,
+     "text": "How much energy do the snow and the water formed from it receive when the snow is heated to boiling water?",
+     "answer": {
+      "value": 922,
+      "unit": "kJ",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "text": "Identifies three stages: the snow warms to $0\\,{}^\\circ\\text{C}$, the snow melts and the water warms to $100\\,{}^\\circ\\text{C}$.",
+       "tag": "transfer",
+       "points": 2
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$Q = c_\\text{i}m\\,\\Delta T_1 + sm + c_\\text{w}m\\,\\Delta T_2$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$20\\,\\text{kJ} + 400\\,\\text{kJ} + 503\\,\\text{kJ}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$Q \\approx 920\\,\\text{kJ}$."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 4,
+     "text": "Calculate the efficiency of the stove.",
+     "answer": {
+      "value": 47.7,
+      "unit": "%",
+      "tolerance": 0.03
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\eta = \\tfrac{Q}{E}$, where $E = mH$ is the energy of the gas that burned."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$42\\,\\text{g}$ of gas burned, and its energy is $E \\approx 1.93\\,\\text{MJ}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\eta \\approx 48\\,\\%$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "The rest of the energy heated the pot and the surrounding air; in frost and wind the losses are large."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 3,
+     "text": "The uncertainty of the balance reading is $1\\,\\text{g}$. Estimate the uncertainty of the efficiency of part b.",
+     "answer": [
+      {
+       "name": "min",
+       "value": 45.6,
+       "unit": "%",
+       "tolerance": 0.02
+      },
+      {
+       "name": "max",
+       "value": 50.1,
+       "unit": "%",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "key": "uncertainty",
+       "points": 2,
+       "detail": "The uncertainty of the mass of the gas that burned is the sum of the uncertainties of the two readings, $2\\,\\text{g}$, so the mass is $40$–$44\\,\\text{g}$ and the efficiency about $46$–$50\\,\\%$."
+      },
+      {
+       "text": "Gives the result in the form $\\eta \\approx (48 \\pm 2)\\,\\%$.",
+       "tag": "math",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "word",
+     "points": 3,
+     "text": "Explain why eating snow when thirsty is a bad idea on a winter hike. Also estimate how much energy the body uses when it warms and melts $0.50\\,\\text{kg}$ of snow and warms the resulting water to body temperature $37\\,{}^\\circ\\text{C}$. The temperature of the snow is $-8.0\\,{}^\\circ\\text{C}$.",
+     "criteria": [
+      {
+       "text": "The body has to give the energy that warms the snow, melts it and warms the water to body temperature.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Melting requires the most energy of these, although the temperature of the snow does not change during it.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Estimates the energy: about $250\\,\\text{kJ}$, and states that the body cools and uses energy that it needs to stay warm in the frost.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy3-6",
+    "fy3-7",
+    "fy3-14",
+    "fy3-15"
+   ],
+   "links": {
+    "transfer": "fy3-7",
+    "math": "fy3-6",
+    "experiment": "fy3-13",
+    "concept": "fy3-7",
+    "communication": "fy3-7"
+   }
+  },
+  {
+   "id": "fy3-k5",
+   "title": "District heating pipe",
+   "source": "example",
+   "source_note": "The dimensions and pressures of the network have been made up as an example; the density of water and the boiling pressure are data-book values.",
+   "text": "In the supply pipe of a district heating network, water at a temperature of $115\\,{}^\\circ\\text{C}$ flows in winter. The steel pipe was installed when its temperature was $10\\,{}^\\circ\\text{C}$. The temperature coefficient of length of steel is $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. At the pumping station the total pressure (absolute pressure) of the water in the pipe is $650\\,\\text{kPa}$. At $115\\,{}^\\circ\\text{C}$ the density of water is $947\\,\\text{kg/m}^3$, and the water starts to boil if its total pressure falls below $169\\,\\text{kPa}$. Use the value $g = 9.81\\,\\text{m/s}^2$.",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 4,
+     "text": "The length of a straight section of the pipe is $120\\,\\text{m}$ when installed. By how much does the section lengthen when water at $115$ degrees starts to flow in it?",
+     "answer": {
+      "value": 15.1,
+      "unit": "cm",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$\\Delta l = \\alpha l_0 \\Delta T$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$\\Delta T = 105\\,\\text{K}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$\\Delta l \\approx 0.15\\,\\text{m} = 15\\,\\text{cm}$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "The relative change is about $0.1\\,\\%$, which is typical of a metal."
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "word",
+     "points": 3,
+     "text": "U-shaped bends are made in the pipeline at regular intervals. Explain why.",
+     "criteria": [
+      {
+       "text": "The pipe becomes longer when it warms and shorter when it cools, for example when the temperature of the water varies with the seasons.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "The bend is flexible, so the change in length is not transferred to the supports of the pipe.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "If the pipe were fixed rigidly straight, thermal expansion would create large forces that could bend the pipe or break its supports or joints.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "The network extends to a hill where the pipe is $35\\,\\text{m}$ higher than the pumping station. What is the pressure of the water there when the water is at rest?",
+     "answer": {
+      "value": 325,
+      "unit": "kPa",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "text": "States that the pressure decreases going upwards by the hydrostatic pressure: $p = p_1 - \\rho g h$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$\\rho g h \\approx 325\\,\\text{kPa}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$p \\approx 325\\,\\text{kPa}$."
+      },
+      {
+       "key": "reasonableness",
+       "points": 1,
+       "detail": "The pressure is still clearly greater than $169\\,\\text{kPa}$, so the water does not boil."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 4,
+     "text": "How much higher than the pumping station can the pipe run at most without the water starting to boil? Is the real limit higher or lower when the water is flowing? Justify your answer.",
+     "answer": {
+      "value": 51.8,
+      "unit": "m",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$p_1 - \\rho g h = 169\\,\\text{kPa}$, so $h = \\tfrac{p_1 - 169\\,\\text{kPa}}{\\rho g}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$h \\approx 51.8\\,\\text{m}$, at most about $51\\,\\text{m}$."
+      },
+      {
+       "key": "assumptions",
+       "points": 1,
+       "detail": "The flow loses pressure to friction in the pipe, so the pressure at the hill is even lower and the real limit is lower; that is why a safety margin is kept in the network."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy3-8",
+    "fy3-4",
+    "fy3-7"
+   ],
+   "links": {
+    "math": "fy3-8",
+    "concept": "fy3-8",
+    "communication": "fy3-8",
+    "transfer": "fy3-4"
+   }
+  },
+  {
+   "id": "fy3-k6",
+   "title": "Latent heat of fusion of ice",
+   "source": "example",
+   "source_note": "The measurement results have been made up as an example of such a measurement and are not the results of a real measurement.",
+   "text": "Students determined the specific latent heat of fusion of ice. A polystyrene container held $0.400\\,\\text{kg}$ of crushed ice and $0.100\\,\\text{kg}$ of water, and the temperature of the mixture was $0\\,{}^\\circ\\text{C}$. At the moment $t = 0$ an electric heating element immersed in the container was switched on. The mixture was stirred all the time, and its temperature $T$ was read at one-minute intervals. The temperature of the room was $21\\,{}^\\circ\\text{C}$. The specific heat capacity of water is $4.19\\,\\tfrac{\\text{kJ}}{\\text{kg} \\cdot \\text{K}}$.\n\n| $t\\ (\\text{min})$ | $T\\ ({}^\\circ\\text{C})$ |\n|---|---|\n| $0$ | $0.1$ |\n| $1$ | $0.1$ |\n| $2$ | $0.2$ |\n| $3$ | $0.2$ |\n| $4$ | $0.2$ |\n| $5$ | $0.3$ |\n| $6$ | $0.3$ |\n| $7$ | $0.6$ |\n| $8$ | $3.4$ |\n| $9$ | $11.2$ |\n| $10$ | $19.1$ |\n| $11$ | $27.3$ |\n| $12$ | $35.0$ |\n| $13$ | $42.9$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "word",
+     "points": 3,
+     "text": "Why does the temperature stay almost constant for the first seven minutes although the heating element is on? Why does the temperature start to rise after that?",
+     "criteria": [
+      {
+       "text": "At first the energy given by the heating element is used in melting the ice, and the mixture of ice and water stays at the melting point.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "In melting, the energy increases the interaction energy between the molecules by detaching molecules from the regular structure of the ice; the temperature, which describes the mean kinetic energy of the particles, does not change.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "When all the ice has melted, the energy warms the water, and the temperature starts to rise.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "graph",
+     "points": 5,
+     "text": "Draw the $(t, T)$ graph of the measurement results. Determine from the graph the moment when the ice has melted completely.",
+     "criteria": [
+      {
+       "key": "graph_axes",
+       "points": 1
+      },
+      {
+       "key": "graph_points",
+       "points": 1
+      },
+      {
+       "key": "graph_fit",
+       "points": 2,
+       "detail": "A horizontal line has been fitted to the first points ($0$–$6\\,\\text{min}$) and a rising line to the points of the warming of pure water ($8$–$13$ or $9$–$13\\,\\text{min}$); the transition point at $7\\,\\text{min}$ belongs to neither."
+      },
+      {
+       "text": "Reads from the intersection of the lines the moment $t \\approx 7.6\\,\\text{min}$.",
+       "tag": "graph",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "calc",
+     "points": 4,
+     "text": "Determine the power with which the heating element gives energy to the water.",
+     "answer": {
+      "value": 277,
+      "unit": "W",
+      "tolerance": 0.05
+     },
+     "criteria": [
+      {
+       "key": "graph_read",
+       "points": 1,
+       "detail": "The slope of the rising line is about $7.9\\,\\tfrac{{}^\\circ\\text{C}}{\\text{min}}$, from two points of the line far apart."
+      },
+      {
+       "text": "Uses the whole amount of water $0.500\\,\\text{kg}$ and the relation $P = \\tfrac{Q}{t} = cm\\,\\tfrac{\\Delta T}{\\Delta t}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "Minutes are converted to seconds."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$P \\approx 280\\,\\text{W}$."
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 4,
+     "text": "Determine the specific latent heat of fusion of ice.",
+     "answer": {
+      "value": 316,
+      "unit": "kJ/kg",
+      "tolerance": 0.06
+     },
+     "criteria": [
+      {
+       "text": "The energy used in melting the ice is $Q = P\\,\\Delta t$, where $\\Delta t$ is the melting time read in part b.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$Q = sm$, so $s = \\tfrac{P\\,\\Delta t}{m_\\text{ice}}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "$\\Delta t \\approx 7.6\\,\\text{min} \\approx 457\\,\\text{s}$ and $m_\\text{ice} = 0.400\\,\\text{kg}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$s \\approx 320\\,\\tfrac{\\text{kJ}}{\\text{kg}}$."
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "kind": "word",
+     "points": 4,
+     "text": "According to the data book, the specific latent heat of fusion of ice is $333\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Assess the reliability of the measurement. Which factors explain the difference, and in which direction does each act?",
+     "criteria": [
+      {
+       "text": "Calculates the difference: the result is about $5\\,\\%$ smaller than the data-book value.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "key": "error_sources",
+       "points": 2,
+       "detail": "For example: during melting the mixture at $0\\,{}^\\circ\\text{C}$ also received heat from the room air, so melting took more energy than $P\\,\\Delta t$, and the result is too small. In the warming phase part of the energy heated the container and the heating element, and water above $21\\,{}^\\circ\\text{C}$ gave heat to the room, so the power obtained from the slope is smaller than the true power, and the result is too small. If the ice contained meltwater, the amount of ice melted was smaller than the amount weighed, and the result is too small."
+      },
+      {
+       "key": "conclusion",
+       "points": 1,
+       "detail": "The sources of error make the result smaller in the same direction, which fits the observed difference. The measurement is a good determination to within a few per cent; it would be improved by, for example, a lid on the container, an initial temperature the same amount below and above room temperature, or drying the ice."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy3-7",
+    "fy3-14",
+    "fy3-6",
+    "fy3-13"
+   ],
+   "links": {
+    "concept": "fy3-7",
+    "communication": "fy3-7",
+    "graph": "fy3-14",
+    "transfer": "fy3-14",
+    "math": "fy3-6",
+    "experiment": "fy3-13"
+   }
+  },
+  {
+   "id": "fy3-k7",
+   "title": "Heating an old detached house",
+   "source": "example",
+   "source_note": "The data of the house have been made up as an example. The carbon dioxide emission factors are IPCC default values (IPCC 2006 Guidelines for National Greenhouse Gas Inventories).",
+   "text": "In an old detached house the indoor temperature is kept at $21\\,{}^\\circ\\text{C}$. The heating season lasts about $5100\\,\\text{h}$ a year, and the mean outdoor temperature is then $+1.0\\,{}^\\circ\\text{C}$. The table gives the areas $A$ and U-values $U$ of the building parts of the house. In addition, $8.0\\,\\text{MWh}$ of heat a year is used for heating the ventilation air and the hot water.\n\n| building part | $A\\ (\\text{m}^2)$ | $U\\ \\big(\\tfrac{\\text{W}}{\\text{m}^2 \\cdot \\text{K}}\\big)$ |\n|---|---|---|\n| external walls | $140$ | $0.40$ |\n| roof space | $100$ | $0.25$ |\n| windows | $20$ | $2.0$ |",
+   "parts": [
+    {
+     "id": "a",
+     "kind": "calc",
+     "points": 4,
+     "text": "How great is the heat power conducted out through the building parts in the mean conditions of the heating season? Through which building part is the most heat conducted?",
+     "answer": {
+      "value": 2420,
+      "unit": "W",
+      "tolerance": 0.02
+     },
+     "criteria": [
+      {
+       "key": "equation",
+       "points": 1,
+       "detail": "$$\\begin{aligned} &P \\\\ &= (U_1A_1 + U_2A_2 + U_3A_3)\\,\\Delta T \\end{aligned}$$, where $\\Delta T = 20\\,\\text{K}$."
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "The $UA$ values are $56$, $25$ and $40\\,\\tfrac{\\text{W}}{\\text{K}}$."
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "$P \\approx 2.4\\,\\text{kW}$."
+      },
+      {
+       "text": "The most heat is conducted through the external walls, but almost as much through the windows, although their area is only a seventh of the area of the walls: their U-value is five times as great.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "kind": "calc",
+     "points": 5,
+     "text": "How much heat does the house need in a year? How much electricity does the heating use if the heat is produced with a ground-source heat pump with a coefficient of performance of $3.0$? And if the house is heated directly with electric resistance heaters?",
+     "answer": [
+      {
+       "name": "Q",
+       "value": 20.3,
+       "unit": "MWh",
+       "tolerance": 0.02
+      },
+      {
+       "name": "E",
+       "value": 6.78,
+       "unit": "MWh",
+       "tolerance": 0.02
+      }
+     ],
+     "criteria": [
+      {
+       "text": "The energy conducted through the structures is $E = Pt \\approx 12.3\\,\\text{MWh}$, and the $8.0\\,\\text{MWh}$ for ventilation and hot water is added to it.",
+       "tag": "math",
+       "points": 2
+      },
+      {
+       "text": "The electricity of the heat pump is $W = \\tfrac{Q_1}{\\varepsilon} \\approx 6.8\\,\\text{MWh}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "text": "In direct electric heating the electricity used is as much as the heat needed, about $20\\,\\text{MWh}$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "key": "units_precision",
+       "points": 1,
+       "detail": "The units $\\text{W} \\cdot \\text{h}$ are converted to megawatt-hours."
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "kind": "word",
+     "points": 3,
+     "text": "A resident of the house wonders how a heat pump can give the house three times as much heat as the electricity it uses. Does this not break the conservation of energy? Explain.",
+     "criteria": [
+      {
+       "text": "A heat pump does not produce heat from electricity but transfers it from the cold ground to the warm house.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Energy is conserved: the heat given to the house is the sum of the heat taken from the ground and the electrical energy used by the pump, $Q_1 = Q_2 + W$.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "The coefficient of performance is therefore not an efficiency, so it can be greater than one.",
+       "tag": "communication",
+       "points": 1
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "kind": "calc",
+     "points": 4,
+     "text": "The owner of the house is considering replacing the windows with new ones with a U-value of $0.90\\,\\tfrac{\\text{W}}{\\text{m}^2 \\cdot \\text{K}}$. The replacement costs $9000$ euros. The house has a ground-source heat pump, and electricity costs $0.15$ euros per kilowatt-hour. How much electricity and money does the replacement save in a year? Is the replacement worthwhile for the sake of energy saving alone?",
+     "answer": [
+      {
+       "name": "E",
+       "value": 748,
+       "unit": "kWh",
+       "tolerance": 0.03
+      },
+      {
+       "name": "eur",
+       "value": 112,
+       "unit": "€",
+       "tolerance": 0.03
+      }
+     ],
+     "criteria": [
+      {
+       "text": "The conducted power decreases by $20\\,\\text{m}^2 \\cdot 1.1\\,\\tfrac{\\text{W}}{\\text{m}^2 \\cdot \\text{K}} \\cdot 20\\,\\text{K} = 440\\,\\text{W}$, which is about $2.2\\,\\text{MWh}$ of heat in a year.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Divides the heat saved by the coefficient of performance: about $750\\,\\text{kWh}$ of electricity, or about $110$ euros, is saved a year.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "conclusion",
+       "points": 2,
+       "detail": "The replacement would pay for itself in about $80$ years, which is longer than the service life of the windows. Energy saving alone is not enough of a reason in a house with a heat pump; with direct electric heating the saving would be three times as great, and the replacement may be worthwhile also because of draughts, moisture or condition."
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "kind": "calc",
+     "points": 4,
+     "text": "A neighbour claims: “If the electricity of the heat pump is produced from coal in a condensing power plant, an oil boiler would be better for the climate.” The efficiency of the condensing power plant is $40\\,\\%$ and that of the oil boiler $90\\,\\%$. Burning coal releases $94.6\\,\\text{g}$ of carbon dioxide and burning light fuel oil $74.1\\,\\text{g}$ for every megajoule of energy of the fuel. Compare the carbon dioxide emissions of the options per megawatt-hour of heat received by the house and assess the claim.",
+     "answer": [
+      {
+       "name": "pumppu",
+       "value": 284,
+       "unit": "kg",
+       "tolerance": 0.03
+      },
+      {
+       "name": "oljy",
+       "value": 296,
+       "unit": "kg",
+       "tolerance": 0.03
+      }
+     ],
+     "criteria": [
+      {
+       "text": "The heat pump needs $\\tfrac{1}{3.0}\\,\\text{MWh}$ of electricity, and producing it takes fuel $$\\begin{aligned} \\tfrac{0.333\\,\\text{MWh}}{0.40} &\\approx 0.83\\,\\text{MWh} \\\\ &= 3000\\,\\text{MJ} \\end{aligned}$$; the oil boiler needs $\\tfrac{1.0\\,\\text{MWh}}{0.90} \\approx 1.1\\,\\text{MWh} = 4000\\,\\text{MJ}$.",
+       "tag": "transfer",
+       "points": 1
+      },
+      {
+       "key": "calculation",
+       "points": 1,
+       "detail": "The emissions are about $284\\,\\text{kg}$ and $296\\,\\text{kg}$ of carbon dioxide."
+      },
+      {
+       "key": "conclusion",
+       "points": 2,
+       "detail": "The claim does not hold: even in the worst case the emissions of the heat pump are about the same as those of the oil boiler. In Finland most electricity is produced with nuclear, hydro and wind power, so in reality the emissions of the heat pump are much smaller."
+      }
+     ]
+    }
+   ],
+   "skills": [
+    "fy3-12",
+    "fy3-11",
+    "fy3-15"
+   ],
+   "links": {
+    "math": "fy3-12",
+    "communication": "fy3-12",
+    "transfer": "fy3-15",
+    "concept": "fy3-11"
+   }
+  }
+ ]
+}
