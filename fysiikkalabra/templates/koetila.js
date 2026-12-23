@@ -233,7 +233,7 @@
   cards.forEach((c) => { restore(c.el, (rec.ans || {})[c.id]); });
   cards.forEach((c) => {
     if (counted(c)) return;
-    c.el.classList.add('kt-off');
+    c.el.classList.add('kt-off', 'kt-past');
     c.el.querySelectorAll('.rubric input').forEach((i) => { i.disabled = true; });
     const h = c.el.querySelector('h3'); if (h) h.append(' ', el('span', 'kt-tag', T.unchosen));
   });

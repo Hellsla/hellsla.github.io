@@ -555,6 +555,7 @@ p.sol-answer{display:inline-block;margin:.1rem 0 .5rem;padding:.35rem .9rem;back
 @media (max-width:389px){.rutiini-kortti .steps .katex.kx-wide{font-size:.95em}}   /* a routine's wide aligned block (FY8 LED, 6 px cut at 360 px): the size of the other wide formulas on the narrowest phone */   /* a phone: as .sol-step above; a routine's long calculation row was cut by 5-10 px at 360 px (FY5, FY9) */
 @media (max-width:389px){.rutiini-kortti .steps .katex{font-size:1.1em}}   /* a routine's model solution on the narrowest phone: KaTeX's 1.21em is 1.1em (18.7 px, over the 17 px text) because this page has no lesson.js to give a too-wide inline formula its own scrolling line; the cm²→m² chain was 14 px too wide (fy1-rutiinit, main run 49294380967; the page draws its tasks at random, so only some runs met it) */
 @media (max-width:30rem){.kr-open>.kr-open-body{padding-left:.5rem}.kr-open-body .katex-display>.katex{font-size:.95em}}   /* a phone: an opened solution's text and display formulas use the width the indent took (transatlantic-lesson-8/9, 390 px) */
+p.bank-back>a{display:inline-flex;align-items:center;min-height:40px}
 p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is a line of text, not wider than a reading column (1024-1920 px) */
 .ml-entry{max-width:44rem}
 
@@ -2871,6 +2872,7 @@ details .fig-row.side>.fig svg{max-width:min(100%,32rem)}
 .kt-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.3rem 0 .8rem}
 .kt-current{outline:2px solid var(--accent-deep);outline-offset:3px}
 .kt-off{opacity:.7}
+.kt-off.kt-past{opacity:1;border:2px dashed var(--ink-2)}   /* ended: read as the other tasks (contrast, 76.5-G); the edge and the tag say it was not chosen */
 .kt-tag{margin-left:.4rem;padding:.1rem .5rem;border:1px solid var(--ink-2);border-radius:999px;font:600 var(--fs-small) var(--sans);color:var(--ink-2);white-space:nowrap}
 .kt-num{display:flex;align-items:center;gap:.5rem;margin:.6rem 0}
 .kt-num input{min-height:44px;max-width:12rem}

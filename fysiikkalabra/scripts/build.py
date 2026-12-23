@@ -1380,7 +1380,7 @@ def build_pankki(lang, out, unit_pub):
             if t.get("figure"): copy_pics(uid, [json.dumps({"figure": t["figure"]})])
         name = f"{uid}-pankki.html"; code = d["course"]
         body = (f'<header class="practice-head"><span class="eyebrow ch-no">{esc(code)} · {T("site.chapter_n", n=units.number(uid))}</span><h1>{esc(d["title"])}</h1>'
-                f'<p class="kt-abitti"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
+                f'<p class="kt-abitti bank-back"><a href="{uid}.html">{esc(d["title"])}</a></p></header>'
                 f'<section class="stage bank-stage" id="pankki"><div class="visually-hidden"><h2>{T("lesson.exercises")}</h2></div>{"".join(cards)}</section>')
         html = (texts(tpl).replace("{{title}}", esc(f'{d["title"]} · {T("coach.heat_h")}')).replace("{{course}}", code).replace("{{notice}}", "")
                 .replace("{{strings}}", strings_block(None)).replace("{{back_to_course}}", esc(T("site.back_to_course", course=code)))
