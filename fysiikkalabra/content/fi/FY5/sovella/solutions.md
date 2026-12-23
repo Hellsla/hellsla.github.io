@@ -87,7 +87,7 @@ Mallikuvassa vaijerin kulma on piirretty paljon suuremmaksi kuin tehtävässä, 
 
 *Kuljettajan selitys.* Todellista keskipakoisvoimaa ei ole: mikään kappale ei vedä kuormaa ulospäin, eikä voimakuviossa ole ulospäin osoittavaa voimaa. Kun puomi lähtee kääntymään, kuorma pyrkii hitautensa vuoksi jatkamaan suoraan eteenpäin. Siksi se jää ympyrän ulkoreunalle ja vaijeri kallistuu, kunnes jännitysvoiman vaakakomponentti riittää kääntämään kuorman liikkeen ympyräradalle.
 
-Kuorma ei siis heitty ulospäin vaan jää jälkeen suoraviivaisesta radastaan vain sen verran, että vaijeri voi vetää sitä kohti keskipistettä.
+Kuorma ei siis heity ulospäin. Se pyrkii jatkamaan suoraan ja poikkeaa vaunun ympyräradalta vain sen verran, että vaijeri voi kääntää sitä.
 
 ### e)
 **Annettu:** a-kohdan säde $r = 21\,\text{m}$, kierrosaika $T = 90\,\text{s}$, vaijerin pituus $15\,\text{m}$ ja $g = 9{,}81\,\text{m/s}^2$
@@ -369,7 +369,7 @@ Pystysuorassa jousessa paino vain siirtää tasapainoasemaa, joten poikkeama mit
 ### Hyväksytään myös
 - b-kohdassa kulmakertoimet $1{,}95\text{–}2{,}02\,\text{s}^2/\text{kg}$ ja niistä lasketut jousivakiot $19{,}5\text{–}20{,}2\,\text{N/m}$ hyväksytään, samoin laskimen tai taulukkolaskennan suoran sovitus ($19{,}9\,\text{N/m}$).
 - a-kohdan kuvaajan voi piirtää myös suureista $m$ ja $T^2$ niin, että massa on gramma-asteikolla; b-kohdassa yksikkö on silloin muutettava.
-- c-kohdassa poikkeaman voi selittää myös systemaattisella virheellä, kun selitys on perusteltu ja todetaan, että vakiosuuruinen lisäys ei muuta kulmakerrointa.
+- c-kohdassa poikkeaman voi selittää myös massan systemaattisella virheellä (esimerkiksi punnuksen koukun massa puuttuu), kun selitys on perusteltu ja todetaan, että massan vakiosuuruinen lisäys ei muuta kulmakerrointa.
 - d-kohdassa massattoman jousen mallilla laskettu $v_\text{max} \approx 0{,}45\,\text{m/s}$ saa kaksi pistettä, kun opiskelija kertoo jättävänsä jousen massan huomiotta ja perustelee oletuksen: energiaperiaatteen pisteen (ensimmäinen kriteeri ilman tehollista massaa) ja yhtälön pisteen (massana $m$).
 
 Tuloksen piste edellyttää tehtävän mukaista mallia. Samoin hyväksytään c-kohdan leikkauskohdasta saatu lisämassa $14\,\text{g}$, jolla tulos on sama $0{,}43\,\text{m/s}$.

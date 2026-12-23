@@ -35,7 +35,7 @@ Kappaleella on jo nopeus, kun se tulee tasapainoasemaan. Nopeus ei häviä, vaik
 ```
 
 ### Paikka ajan funktiona
-Piirretään harmonisen värähtelijän paikka ajan funktiona. Saadaan siniaallon muotoinen käyrä. Luvun *Värähtelyn suureet: jaksonaika, taajuus ja amplitudi* käsitteet näkyvät siinä suoraan.
+Piirretään harmonisen värähtelijän paikka ajan funktiona. Saadaan siniaallon muotoinen käyrä. Luvun *Värähtelyn suureet: jaksonaika, taajuus ja amplitudi* käsitteet näkyvät siinä suoraan. Kuvan käyrä alkaa ääriasennosta, koska kappale vedetään sivuun ja päästetään irti hetkellä $t = 0$. Luvun *Värähtelyn suureet: jaksonaika, taajuus ja amplitudi* yhtälö $x = A\sin\left(\tfrac{2\pi t}{T}\right)$ kuvaa samaa liikettä, kun ajanotto aloitetaan tasapainoaseman ohituksesta. Käyrä on sama, mutta se on siirtynyt neljännesjakson verran.
 
 Amplitudi $A$ on suurin poikkeama tasapainoasemasta. Jaksonaika $T$ on aika, jonka kappale tarvitsee yhteen kokonaiseen edestakaiseen värähdykseen. Sen jälkeen kappale on samassa kohdassa ja liikkuu samaan suuntaan. Jaksonajan näkee esimerkiksi kahden peräkkäisen huipun välistä. Taajuus $f = \tfrac{1}{T}$ kertoo, montako värähdystä tapahtuu sekunnissa.
 
@@ -79,7 +79,7 @@ harmonisen värähtelijän jaksonaika :: T = 2\pi\sqrt{\frac{m}{k}}
 ```
 missä $T$ on jaksonaika ($\text{s}$), $m$ värähtelevän kappaleen massa ($\text{kg}$) ja $k$ jousen jousivakio ($\text{N/m}$). Jousivakio kertoo, kuinka jäykkä jousi on.
 
-Suuri massa kiihtyy samasta voimasta hitaammin. Siksi jaksonaika kasvaa, kun massa kasvaa. Jäykempi jousi antaa suuremman voiman, joten jaksonaika lyhenee. Neliöjuuren takia massa täytyy nelinkertaistaa, jotta jaksonaika kaksinkertaistuu. Kaava pätee myös pystysuoraan riippuvaan jouseen. Paino siirtää vain tasapainoasemaa, ja poikkeama siitä noudattaa samaa lakia.
+Suuri massa kiihtyy samasta voimasta hitaammin. Siksi jaksonaika kasvaa, kun massa kasvaa. Jäykempi jousi antaa suuremman voiman, joten jaksonaika lyhenee. Neliöjuuren takia massa täytyy nelinkertaistaa, jotta jaksonaika kaksinkertaistuu. Kaava pätee myös pystysuoraan riippuvaan jouseen. Tasapainossa jousi on venynyt matkan $x_0$. Silloin jousivoima kumoaa painon: $kx_0 = mg$. Kun kappale on tästä matkan $x$ alempana, jousi vetää ylös voimalla $k(x_0 + x)$. Paino vetää alas voimalla $mg$. Kokonaisvoima on siis $kx$ ylöspäin. Paino siirtää vain tasapainoasemaa, ja poikkeama siitä noudattaa samaa lakia.
 
 ```pysahdy
 Jousen jousivakio on $150\,\text{N/m}$. Jouseen on kiinnitetty kappale, jonka massa on $0{,}90\,\text{kg}$. Mikä on jaksonaika?
@@ -87,7 +87,7 @@ Jousen jousivakio on $150\,\text{N/m}$. Jouseen on kiinnitetty kappale, jonka ma
 Jaksonaika on $T = 2\pi\sqrt{\tfrac{m}{k}}$. Sijoitetaan arvot: $T = 2\pi\sqrt{\tfrac{0{,}90\,\text{kg}}{150\,\text{N/m}}} \approx 0{,}49\,\text{s}$.
 ```
 
-Kaavan voi perustella ympyräliikkeen avulla. Kappale kiertää tasaisesti ympyrää, jonka säde on $A$. Sen varjo seinällä liikkuu edestakaisin halkaisijan suuntaan. Varjon kiihtyvyys on normaalikiihtyvyyden $a_\text{n} = \tfrac{4\pi^2 A}{T^2}$ komponentti. Se on $-\tfrac{4\pi^2}{T^2}x$ eli verrannollinen poikkeamaan. Jousen varassa Newtonin toisesta laista saadaan $a = -\tfrac{k}{m}x$. Merkitään kertoimet yhtä suuriksi: $\tfrac{4\pi^2}{T^2} = \tfrac{k}{m}$. Tästä ratkeaa jaksonaika.
+Kaavan voi perustella ympyräliikkeen avulla. Kappale kiertää tasaisesti ympyrää, jonka säde on $A$, ja yksi kierros kestää ajan $T$. Sen ratanopeus on $v = \tfrac{2\pi A}{T}$. Normaalikiihtyvyys on $a_\text{n} = \tfrac{v^2}{A} = \tfrac{4\pi^2 A}{T^2}$, ja se osoittaa kohti keskipistettä (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*). Kappaleen varjo halkaisijan suuntaisella seinällä liikkuu edestakaisin kuten värähtelijä. Olkoon varjon poikkeama keskikohdasta $x$. Silloin seinän suuntainen osa kiihtyvyydestä on osuus $\tfrac{x}{A}$ koko normaalikiihtyvyydestä, ja se osoittaa kohti keskikohtaa. Varjon kiihtyvyys on siis $a = -\tfrac{4\pi^2}{T^2}x$ eli verrannollinen poikkeamaan. Jousen varassa Newtonin toisesta laista saadaan $a = -\tfrac{k}{m}x$. Merkitään kertoimet yhtä suuriksi: $\tfrac{4\pi^2}{T^2} = \tfrac{k}{m}$. Tästä ratkeaa jaksonaika.
 
 ### Matemaattinen heiluri
 Matemaattisessa heilurissa pistemäinen kappale riippuu kevyen langan varassa. Se heilahtelee ilman ilmanvastusta. Ääriasennossa nopeus on nolla. Silloin langan jännitysvoima $\overline{S}$ kumoaa painon langan suuntaisen komponentin. Jännitysvoimasta käytetään tässä tunnusta $S$, koska $T$ on jaksonaika.
@@ -119,7 +119,7 @@ Liikettä ohjaa painon radan suuntainen komponentti $G_\text{t} = mg\sin\alpha$.
   <foreignObject x="408.5" y="377.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$G_\text{t} = G \sin\alpha$</div></foreignObject>
 </svg>
 
-Pienillä kulmilla $\sin\alpha$ on likimain kulma radiaaneina. Kaarenpituus tasapainoasemasta on $s = l\alpha$. Palauttava voima on silloin $\tfrac{mg}{l}s$. Se on verrannollinen poikkeamaan, joten heiluri on harmoninen värähtelijä. Sen "jousivakiona" on $\tfrac{mg}{l}$. Kun tämä sijoitetaan jousen kaavaan, massa supistuu pois. Pienillä heilahduksilla matemaattisen heilurin jaksonaika on
+Pienillä kulmilla $\sin\alpha$ on likimain kulma radiaaneina (esimerkiksi $10^\circ = 0{,}1745\,\text{rad}$ ja $\sin 10^\circ = 0{,}1736$). Kaarenpituus tasapainoasemasta on $s = l\alpha$. Palauttava voima on silloin $\tfrac{mg}{l}s$. Se on verrannollinen poikkeamaan, joten heiluri on harmoninen värähtelijä. Sen "jousivakiona" on $\tfrac{mg}{l}$. Kun tämä sijoitetaan jousen kaavaan, massa supistuu pois. Pienillä heilahduksilla matemaattisen heilurin jaksonaika on
 ```kaavat
 matemaattisen heilurin jaksonaika :: T = 2\pi\sqrt{\frac{l}{g}}
 ```

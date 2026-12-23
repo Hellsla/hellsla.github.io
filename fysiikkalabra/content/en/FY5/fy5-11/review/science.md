@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5eaaa7b1d9de5db9
+CONTENT-HASH: b926307377b4e8df
 
 ## Blocking
 
 ## Polish
-- lesson.md:66 — "the wavelength of speech is of the order of a metre": this holds for the fundamental (about 100–300 Hz). The kHz components of speech are about $0.1\,\text{m}$. — Suggest "for the low tones of speech".
-- lessons/FY5/fy5-11/lesson-answers.py:787 — the comment says the obstacle gives "30 %" at b = 8 cm, but the code computes 32.6 % (my Babinet value is 32 %). No student text quotes the number. — Correct the comment.
-- sim.js:901 — the note "Blue: incoming wave, green: reflected wave" also shows in the slit and obstacle situations, where no green is drawn. — Suggest showing it in the wall situation only.
+- lesson.md:64 — the caption says "the picture shows it with the same contrast", but the picture itself fades: measured crest contrast at 200 px from the slit is 84 on the axis, 39 at 40° and 15 at 60°. Only the overall gain is raised (ripple_model.py). The physics stated is right, but the picture is misdescribed; the alt text has the same fault — "For clarity the wave behind the slit is amplified in the picture to match the incoming wave straight ahead of the slit; it still fades towards the sides."
+- lesson.md:30 — "nothing pulls it down": the ring does come back down with the rope; what is meant is that the support exerts no downward pull — "the rod does not pull it down".
+- lesson.md:66 — a wavelength of about a metre fits the low tones of speech (about 300 Hz), not its kHz parts (C) — "the low tones of speech".
 
 ## Checked
-- Round-1 Blocking (B) is resolved: the koe-3 intro (inquiry.json:212) now says "within which the wave is strong far from the slit". This states the far-field condition at the point of use, and it matches the `calc` definition of θ. The near-field band in `fy5-11-exp-koe-3-390-1.png` no longer contradicts the text.
-- lesson.md:64, the new caption: "in reality the wave behind the slit is weaker and fades towards the sides" is correct. In the model the half-amplitude angle at b = λ is 37°, and the amplitude falls towards 90°. This settles my round-1 Polish item.
-- I recomputed every number in one script, using my own continuous-slit integral. θ = 8.7°/17.6°/37.2°/90° for b = 8/4/2/1 cm at λ = 2 cm. The sim's λ/8 sources give 37.4°, which is fine. koe-4 gives 11.7°/23.8°/37.2°, and tarkistus-2 gives θ = 23.8° with b/λ = 1.5. Rope ∓3.0 cm (free-end peak 6.0 cm), kertaus 20 m, siirto 55°, worked example 50°/50°/40°, exit ticket 65°, and every distractor value: all match lesson-answers.py and the text.
-- sim.js physics: image pulses (fixed end y = 0, free end slope 0), the normalised 2D Kirchhoff sum, the Babinet obstacle, and β from the wall wavelets. thetaHalf is the same as lesson-answers.py. The new graphics code changes no physics value.
-- The experiments isolate their varied parameter. At the initial values `simState` gives beta, pinta, yh, suhde and theta.
-- Predictions, virhe and tarkistus-1: exactly one correct option each, every distractor wrong, and the feedback numbers are the model's.
-- The figures (wavefronts, rope inversion, diffraction, law of reflection, Huygens congruence) are correct.
-- The model answers, summary and theory agree. The sim's limits are stated in `model`. The content is within the FY5 central contents.
+- Every number recomputed in one script with my own formulas (continuous-slit integral), equal to lesson-answers.py: kertaus 20 m, ennuste-1 60°, example 50°/50°/40°, siirto 55° (total turn 180°), tarkistus-2 1.5 (mistakes 150, 0.00135), exit ticket 65°. θ = 8.7/17.6/37.1/90° at b = 8/4/2/1 cm; 11.6/23.7/37.1° in koe-4. The sim's discrete sum is within 0.3°.
+- The simulation was run on this language's preview page (no errors): y_h −3.0 and +3.0 cm, β = 60° and surface angle 30° at α = 60°, θ 8.7/17.6/37.4/90.0°, amplitude at P 33 % at b = 8 cm.
+- sim.js: image pulses keep the fixed end at 0 and swing the free end to 2A; the wall wavelets touch the reflected crests; Kirchhoff sum and Babinet obstacle are right; limits are stated in the model box.
+- Experiments isolate the varied parameter; simState holds beta, pinta, yh, suhde, theta.
+- Figures viewed: law of reflection drawn at 40°; Huygens AB ⟂ BC, AD = BC, half-radius midpoint wavelet tangent to CD; diffraction gap 4λ; rope inversion.
+- The fixed-end cause and the congruent-triangle derivation are correct.
+- Each choice item has exactly one correct option; distractor feedback is right.
+- Model answers, summary, exit ticket and theory agree; the scope is inside FY5's contents.
+- The English text was read in full; the hash is the same at start and end.

@@ -295,8 +295,8 @@ Vastauksessa on kaksi merkitsevää numeroa, kuten kierrosten välissä $1{,}6\,
 **Kysytty:** Maan ratanopeus $v$ yksikössä $\text{km/s}$
 **Periaate:** Rata oletetaan ympyräksi, jonka säde on $r$. Maa kulkee sitä pitkin tasaisesti. Ratanopeus on siis ympyrän kehä jaettuna kierrosajalla.
 **Kaava:** $v = \dfrac{2\pi r}{T}$
-**Muunnokset:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3{,}15\cdot 10^{7}\,\text{s}$. Etäisyys voidaan jättää kilometreiksi, koska vastaus halutaan yksikössä $\text{km/s}$.
-**Sijoitus:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3{,}15\cdot 10^{7}\,\text{s}} = 29{,}89\,\text{km/s}$
+**Muunnokset:** $T = 365\cdot 24\cdot 3600\,\text{s} = 3{,}1536\cdot 10^{7}\,\text{s}$. Etäisyys voidaan jättää kilometreiksi, koska vastaus halutaan yksikössä $\text{km/s}$.
+**Sijoitus:** $v = \dfrac{2\pi\cdot 150\cdot 10^{6}\,\text{km}}{3{,}1536\cdot 10^{7}\,\text{s}} = 29{,}89\,\text{km/s}$
 **Vastaus:** $29{,}9\,\text{km/s}$, kolme merkitsevää numeroa kuten lähtötiedoissa. Eri taulukoiden arvot poikkeavat hieman, ja vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Maa kulkee vuodessa noin $940\cdot 10^{6}\,\text{km}$. Se on $30\,\text{km}$ joka sekunti, noin sata kertaa lentokoneen nopeus, ja juuri tämän suuruiseksi Maan ratanopeus tunnetaan.
 
@@ -328,4 +328,4 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0{,}3333\,\tfrac{1}{\text{s}} \\ &\quad \
 
 **Vastaus:** $10^{3}\,\text{m/s}$.
 
-**Järkevyys:** Eri oletuksilla ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) tulos on $462\ldots465\,\text{m/s}$ eli aina sama suuruusluokka. Nopeus on noin $1670\,\text{km/h}$, lentokonetta suurempi, mutta emme tunne sitä, koska nopeus on tasainen ja kaikki ympärillämme liikkuu mukana.
+**Järkevyys:** Eri oletuksilla ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) tulos on $462\ldots465\,\text{m/s}$ eli aina sama suuruusluokka. Nopeus on noin $1670\,\text{km/h}$, lentokonetta suurempi, mutta emme tunne sitä, koska vauhti on tasainen, nopeuden suunta kääntyy hyvin hitaasti ja kaikki ympärillämme liikkuu mukana.

@@ -87,7 +87,7 @@ In the model picture the angle of the cable has been drawn much larger than in t
 
 *The operator's explanation.* There is no real centrifugal force: no body pulls the load outwards, and there is no outward force in the free-body diagram. When the jib starts to turn, the load tends to continue straight ahead because of its inertia. That is why it stays on the outer edge of the circle and the cable tilts, until the horizontal component of the tension is enough to turn the motion of the load onto a circular path.
 
-So the load is not thrown outwards but lags behind its straight path only by as much as the cable needs to pull it towards the centre.
+So the load is not thrown outwards. It tends to continue straight on and departs from the circular path of the trolley only as much as the cable needs to be able to turn it.
 
 ### e)
 **Given:** the radius $r = 21\,\text{m}$ of part a, period $T = 90\,\text{s}$, cable length $15\,\text{m}$ and $g = 9.81\,\text{m/s}^2$
@@ -369,7 +369,7 @@ For a vertical spring the weight only shifts the equilibrium position, so the di
 ### Hyväksytään myös
 - In part b slopes of $1.95\text{–}2.02\,\text{s}^2/\text{kg}$ and the spring constants calculated from them, $19.5\text{–}20.2\,\text{N/m}$, are accepted, as is a line fitted by a calculator or spreadsheet ($19.9\,\text{N/m}$).
 - The graph of part a can also be drawn from the quantities $m$ and $T^2$ with the mass on a gram scale; in part b the unit must then be converted.
-- In part c the deviation can also be explained by a systematic error, when the explanation is justified and it is stated that an addition of constant size does not change the slope.
+- In part c the deviation can also be explained by a systematic error in the mass (for example the mass of the hook is missing), when the explanation is justified and it is stated that an addition of constant size to the mass does not change the slope.
 - In part d, $v_\text{max} \approx 0.45\,\text{m/s}$ calculated with a massless spring earns two points when the student says that the mass of the spring is ignored and justifies the assumption: the point for the energy principle (the first criterion without the effective mass) and the point for the equation (with the mass $m$).
 
 The point for the result requires the model the task asks for. The added mass of $14\,\text{g}$ from the intercept of part c, which gives the same $0.43\,\text{m/s}$, is also accepted.
