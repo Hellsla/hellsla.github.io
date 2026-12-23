@@ -246,7 +246,7 @@
         "data",
         "experiment"
       ],
-      "text": "Auton akun napajännite mitataan viisi kertaa peräkkäin yleismittarin alueella $20\\,\\text{V}$. Taulukon mittaukset ovat esimerkkiaineistoa. Alueen resoluutio on $0{,}01\\,\\text{V}$ ja virheraja $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Täyteen ladatun akun lepojännite on $12{,}60\\,\\text{V}$. Lepojännite on akun jännite silloin, kun akusta ei oteta virtaa.\n\na) Laske lukemien keskiarvo.\n\nb) Laske lukemien hajonnan arvio puoleksi vaihteluvälistä.\n\nc) Laske mittarin virheraja keskiarvolle.\n\nd) Onko mittaustulos sopusoinnussa täyteen ladatun akun lepojännitteen kanssa? Perustele. Kerro myös, auttaisiko lukemien toistaminen.\n\nKirjoita vastauslaatikkoon c)-kohdan virheraja voltteina.",
+      "text": "Auton akun napajännite mitataan viisi kertaa peräkkäin yleismittarin alueella $20\\,\\text{V}$. Taulukon mittaukset ovat esimerkkiaineistoa. Alueen resoluutio on $0{,}01\\,\\text{V}$ ja virheraja $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Täyteen ladatun akun lepojännite on $12{,}60\\,\\text{V}$. Lepojännite on akun jännite silloin, kun akusta ei oteta virtaa.\n\na) Laske lukemien keskiarvo.\n\nb) Laske lukemien hajonnan arvio puoleksi vaihteluvälistä.\n\nc) Laske mittarin virheraja keskiarvolle.\n\nd) Sopiiko mittaustulos yhteen täyteen ladatun akun lepojännitteen kanssa? Perustele. Kerro myös, auttaisiko lukemien toistaminen.\n\nKirjoita vastauslaatikkoon c)-kohdan virheraja voltteina.",
       "answer": 0.08245,
       "unit": "V",
       "tolerance": 0.03,

@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f27bda8af7023d1d
+CONTENT-HASH: 2c4182cd93ed83fd
 
 ## Blocking
 
 ## Polish
+- exercises.json:364, L3-04 b — "siirtynyt sivuun" with horizontal plates: the shift is vertical — "siirtynyt pystysuunnassa alkuperäiseltä suoralta radaltaan".
 
 ## Checked
-- Hash the same at the start and the end.
-- L1-01: 3,8448 · 10⁻¹⁷ J.
-- L2 line fit: slope through the origin 5,013 V/cm, read point 25,1 V : 5,0 cm = 5,02 V/cm, E = 501 V/m, U = 30,1 V.
-- "varaus on +e" for the fi "yksinkertaisesti varautunut" (L1-08, L2-07) says the same.
-- Numbers and formulas of the whole set compared with the fi set by script: the same, apart from added explanations that were read.
+- Delta only, in its context. Hash the same at the start and at the end.
+- "Homogeeninen" for "tasainen" in L1 and L2 options and feedback: same meaning; one correct option each.
+- L3-04: deflection 120 V · (0.050 m)² : (4 · 0.015 m · 1800 V) = 2.78 mm, under 7.5 mm, no hit.

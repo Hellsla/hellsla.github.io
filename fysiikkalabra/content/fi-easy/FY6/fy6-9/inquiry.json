@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Akku latauspiirissä. Kapasiteetti kertoo varauksen (Ah) ja energian (Wh). Latausvirran saa jännitelaista, kun tietää akun lähdejännitteen ja sisäisen resistanssin. Akussa virta kääntyy toisin päin, ja latauksessa osa energiasta hukkuu. Malli selittää, miksi lataus hidastuu loppua kohti, kun laturin jännite pysyy samana.",
+  "contribution": "Akku latauspiirissä. Akun kapasiteetin voi ilmoittaa varauksena (Ah) tai energiana (Wh). Latausvirran saa jännitelaista, kun tietää akun lähdejännitteen ja sisäisen resistanssin. Akussa virta kääntyy toisin päin, ja latauksessa osa energiasta hukkuu. Malli selittää, miksi lataus hidastuu loppua kohti, kun laturin jännite pysyy samana.",
   "learn": [
     "laskemaan akun varauksen ja energian akun kapasiteetista sekä vertailemaan akkuja wattitunneilla.",
     "laskemaan latausvirran ja akun napajännitteen latauspiirin jännitelain avulla.",

@@ -198,8 +198,8 @@
       "unit": "mN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.05, "feedback": "Levyt ovat lähempänä. Mitä kentälle tapahtuu?"},
-        {"value": 1.35, "feedback": "Kenttä on tasainen. Miten E riippuu levyjen etäisyydestä?"}
+        {"value": 0.05, "feedback": "Levyt ovat nyt lähempänä toisiaan, ja jännite pysyy samana. Mitä kentälle tapahtuu?"},
+        {"value": 1.35, "feedback": "Kenttä on homogeeninen, eikä kyse ole pistevarauksesta. Miten E riippuu levyjen etäisyydestä?"}
       ]
     },
     {
@@ -354,7 +354,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 600, "feedback": "Varaus kasvaa. Tarvitaanko suurempi vai pienempi jännite?"}
+        {"value": 600, "feedback": "Varaus kasvaa, mutta massa pysyy samana. Tarvitaanko leijumiseen suurempi vai pienempi jännite?"}
       ]
     },
     {

@@ -17,7 +17,7 @@
       "unit": "Ω",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 100, "feedback": "Laskit kuin vastukset olisivat sarjassa. Ovatko ne sarjassa vai rinnan?"},
+        {"value": 100, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
         {"value": 0.04167, "feedback": "Sait luvun 1/R. Mitä sille pitää vielä tehdä?"}
       ]
     },
@@ -45,7 +45,7 @@
       "unit": "Ω",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 990, "feedback": "Laskit kuin vastukset olisivat sarjassa. Ovatko ne sarjassa vai rinnan?"},
+        {"value": 990, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
         {"value": 0.009091, "feedback": "Sait luvun 1/R. Mitä sille pitää vielä tehdä?"}
       ]
     },
@@ -118,7 +118,7 @@
       "unit": "Ω",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 54, "feedback": "Laskit kuin vastukset olisivat sarjassa. Ovatko ne sarjassa vai rinnan?"},
+        {"value": 54, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
         {"value": 0.01667, "feedback": "Sait luvun 1/R. Mitä sille pitää vielä tehdä?"}
       ]
     }
@@ -134,8 +134,8 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 20.74, "feedback": "Laskit kuin vastukset olisivat rinnan. Jakautuuko virta haaroihin?"},
-        {"value": 7.5, "feedback": "Laskit vain yhden vastuksen avulla. Mitä muuta piirissä on?"},
-        {"value": 13.24, "feedback": "Laskit vain yhden vastuksen avulla. Mitä muuta piirissä on?"}
+        {"value": 7.5, "feedback": "Laskit vain yhden vastuksen virran. Mikä muu piirissä vaikuttaa paristosta lähtevään virtaan?"},
+        {"value": 13.24, "feedback": "Laskit vain yhden vastuksen virran. Mikä muu piirissä vaikuttaa paristosta lähtevään virtaan?"}
       ]
     },
     {
@@ -169,7 +169,7 @@
       "unit": "kΩ",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 5.5, "feedback": "Laskit kuin vastukset olisivat sarjassa. Ovatko ne sarjassa vai rinnan?"},
+        {"value": 5.5, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
         {"value": 0.7576, "feedback": "Sait luvun 1/R. Mitä sille pitää vielä tehdä?"}
       ]
     },
@@ -322,15 +322,15 @@
     {
       "id": "fy6-4-L2-09",
       "level": 2,
-      "text": "Kuvassa on virtapiiri. Paristo on ihanteellinen, eli sen sisäistä vastusta ei oteta huomioon. Johtimien resistanssi jätetään myös huomiotta. Kuinka suuri kokonaisvirta kulkee paristosta? Anna vastaus milliampeereina.",
+      "text": "Kuvassa on virtapiiri. Paristo on ihanteellinen, eli sen napojen välinen jännite ei riipu virrasta. Johtimien resistanssi jätetään huomiotta. Kuinka suuri kokonaisvirta kulkee paristosta? Anna vastaus milliampeereina.",
       "figure": "fy6-4/task-parallel",
       "answer": 500,
       "unit": "mA",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 120, "feedback": "Laskit kuin vastukset olisivat sarjassa. Ovatko ne sarjassa vai rinnan?"},
-        {"value": 300, "feedback": "Laskit vain yhden vastuksen avulla. Mitä muuta piirissä on?"},
-        {"value": 200, "feedback": "Laskit vain yhden vastuksen avulla. Mitä muuta piirissä on?"}
+        {"value": 120, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
+        {"value": 300, "feedback": "Laskit vain yhden vastuksen virran. Mikä muu piirissä vaikuttaa paristosta lähtevään virtaan?"},
+        {"value": 200, "feedback": "Laskit vain yhden vastuksen virran. Mikä muu piirissä vaikuttaa paristosta lähtevään virtaan?"}
       ]
     }
   ],

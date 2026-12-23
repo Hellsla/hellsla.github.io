@@ -112,7 +112,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 6.6, "feedback": "Tämä on potentiaali ensimmäisen vastuksen jälkeen. Mitä tapahtuu ennen pistettä C?"},
+        {"value": 6.6, "feedback": "Tämä on potentiaali vasta ensimmäisen vastuksen jälkeen, ei vielä pisteessä C. Mitä tapahtuu ennen pistettä C?"},
         {"value": 15, "feedback": "Kasvaako vai pieneneekö potentiaali vastuksessa virran suuntaan?"},
         {"value": 6, "feedback": "Tämä on potentiaalin muutos. Mikä oli potentiaali alussa?"}
       ]
@@ -139,7 +139,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4, "feedback": "Tämä on toisen vastuksen jännite. Kumman vastuksen yli potentiaali lasketaan nollakohdasta?"}
+        {"value": 4, "feedback": "Tämä on toisen vastuksen jännite. Kumpi vastus on nollakohdan ja tämän johtimen välissä?"}
       ]
     },
     {
@@ -315,8 +315,8 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": -12, "feedback": "Kulje nollakohdasta miinusnavalle. Minkä vastusten läpi kuljet?"},
-        {"value": -4, "feedback": "Tämä on vain yhden vastuksen jännite. Mitkä vastukset ovat välissä?"}
+        {"value": -12, "feedback": "Nollakohdan ja miinusnavan välissä ei ole koko lähteen jännite. Kulje nollakohdasta miinusnavalle. Minkä vastusten läpi kuljet?"},
+        {"value": -4, "feedback": "Tämä on vain yhden vastuksen jännite. Mitkä vastukset ovat nollakohdan ja miinusnavan välissä?"}
       ]
     },
     {
@@ -331,7 +331,7 @@
     {
       "id": "fy6-5-L3-03", "figure": "fy6-5/task-lamps",
       "level": 3,
-      "text": "Kaksi samanlaista lamppua on kytketty rinnan jännitelähteeseen, jonka jännite on $12\\,\\text{V}$. Vastus $20\\,\\Omega$ on kytketty lähteen plusnavan ja lamppujen väliin.\n\nKummankin lampun resistanssi on $60\\,\\Omega$, ja sen oletetaan pysyvän vakiona. Lähteen ja johtimien resistanssit jätetään huomiotta. Lähteen miinusnapa on nollakohta.\n\nToinen lampuista kierretään irti kannastaan.\n\nKuinka paljon muuttuu vastuksen ja lamppujen välisen haarautumispisteen potentiaali? Anna vastaus etumerkkeineen. Vastaus on positiivinen, jos potentiaali kasvaa.",
+      "text": "Kaksi samanlaista lamppua on kytketty rinnan jännitelähteeseen, jonka jännite on $12\\,\\text{V}$. Vastus $20\\,\\Omega$ on kytketty lähteen plusnavan ja lamppujen väliin.\n\nKummankin lampun resistanssi on $60\\,\\Omega$, ja sen oletetaan pysyvän vakiona. Lähteen ja johtimien resistanssit jätetään huomiotta. Lähteen miinusnapa on nollakohta.\n\nToinen lampuista kierretään irti pidikkeestään eli otetaan pois.\n\nKuinka paljon muuttuu vastuksen ja lamppujen välisen haarautumispisteen potentiaali? Anna vastaus etumerkkeineen. Vastaus on positiivinen, jos potentiaali kasvaa.",
       "answer": 1.8,
       "unit": "V",
       "tolerance": 0.02,
@@ -354,7 +354,7 @@
     {
       "id": "fy6-5-L3-05",
       "level": 3,
-      "text": "Jännitejakajalla saadaan lähteen jännitettä pienempi jännite. Esimerkkipiirissä lähteen jännite on $12\\,\\text{V}$. Lähteen plusnapa on kytketty vastukseen $R_1 = 100\\,\\Omega$. Sen jälkeen virta kulkee pisteen $P$ kautta vastukseen $R_2 = 100\\,\\Omega$ ja lähteen miinusnapaan, joka on nollakohta.\n\nPisteen $P$ ja miinusnavan väliin kytketään kuorma, jonka resistanssi on $R_\\text{k}$ (rinnan vastuksen $R_2$ kanssa). Kuorma on laite, joka ottaa virtaa. Taulukossa ovat pisteen $P$ mitatut potentiaalit eri kuormilla (esimerkkiaineisto).\n\na) Perustele Kirchhoffin laeilla, miksi pisteen $P$ potentiaali on ilman kuormaa $6{,}00\\,\\text{V}$ ja miksi se pienenee kuormitettaessa.\n\nb) Laske pisteen $P$ potentiaali, kun $R_\\text{k} = 100\\,\\Omega$, ja vertaa taulukkoon.\n\nc) Mikä kuorman resistanssi $R_\\text{k}$ pitää pisteen $P$ potentiaalin arvossa $5{,}0\\,\\text{V}$?\n\nVastauslaatikkoon tulee kohdan c) tulos.",
+      "text": "Jännitejakajalla saadaan lähteen jännitettä pienempi jännite. Esimerkkipiirissä lähteen jännite on $12\\,\\text{V}$. Lähteen plusnapa on kytketty vastukseen $R_1 = 100\\,\\Omega$. Sen jälkeen virta kulkee pisteen $P$ kautta vastukseen $R_2 = 100\\,\\Omega$ ja lähteen miinusnapaan, joka on nollakohta.\n\nPisteen $P$ ja miinusnavan väliin kytketään kuorma, jonka resistanssi on $R_\\text{k}$ (rinnan vastuksen $R_2$ kanssa). Kuorma on laite, joka ottaa virtaa. Taulukossa ovat pisteen $P$ mitatut potentiaalit eri kuormilla (esimerkkiaineisto).\n\na) Perustele Kirchhoffin laeilla, miksi pisteen $P$ potentiaali on ilman kuormaa $6{,}00\\,\\text{V}$ ja miksi se pienenee, kun kuorma kytketään.\n\nb) Laske pisteen $P$ potentiaali, kun $R_\\text{k} = 100\\,\\Omega$, ja vertaa taulukkoon.\n\nc) Mikä kuorman resistanssi $R_\\text{k}$ pitää pisteen $P$ potentiaalin arvossa $5{,}0\\,\\text{V}$?\n\nVastauslaatikkoon tulee kohdan c) tulos.",
       "kind": [
         "data",
         "model"

@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c8f88dc542a7a393
+CONTENT-HASH: 4880eba7c2053960
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the two reworded hints of commit ca2e056400.
-- L1-02: 4,0 put in as centimetres gives 2,107 · 10⁻⁴ mN; the hint names that error, and the metre is rightly said to be in the unit of k.
-- L2-01: r² = 4,045 · 10⁻³ m², so 0,4045 is r² multiplied by 100 without the square root; the hint now names r² correctly (the old one said "squared"). The answer is 6,36 cm.
-- Hash the same at the start and at the end.
+- Delta only, in its context. Hash the same at the start and at the end.
+- L1-06: the wool's charge is positive and equal in magnitude to the rod's: right in the option, answer, feedback and solution; one correct option.
+- L2-05: the points are near a line through the origin, deviations from scatter; the reason for forcing the line through the origin (1/r² → 0, F → 0) is physical. 5.5 · 10⁻⁶ N·m² gives q = 24.7 nC.
+- L2-07: 33 times the wrong result, 0.9587 mN recomputed.
+- L2-10: the comparison force is now named, the reading is unambiguous.

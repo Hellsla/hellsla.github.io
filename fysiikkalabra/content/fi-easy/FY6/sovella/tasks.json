@@ -182,7 +182,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\tfrac{1}{R_\\text{r}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{r}$ ja $I = \\tfrac{E}{R}$. Ratkaisee kaavat ennen lukuarvoja."
+              "detail": "$\\tfrac{1}{R_\\text{r}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{r}$ ja $I = \\tfrac{E}{R}$. Kaavat ratkaistaan ennen kuin niihin sijoitetaan lukuarvot."
             },
             {
               "key": "calculation",
@@ -236,7 +236,7 @@
               "points": 1
             },
             {
-              "text": "Kirjoitin, että pienempi virta pienentää kaapelin jännitehäviötä. Lamppu A saa suuremman jännitteen ja palaa kirkkaammin. Kaapeli lämpenee vähemmän.",
+              "text": "Kirjoitin, että pienempi virta pienentää kaapelin jännitehäviötä. Siksi lamppu A saa suuremman jännitteen ja palaa kirkkaammin. Kirjoitin myös, että kaapeli lämpenee vähemmän.",
               "tag": "concept",
               "points": 1
             },

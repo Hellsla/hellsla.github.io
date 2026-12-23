@@ -226,7 +226,7 @@ eli $t \approx 11\,\text{h}$. Häviöt pidentävät latausta, joten kumpikin on 
 **Kaava:** $$\begin{aligned} n &= \dfrac{s}{100\,\text{km}} \\ W_\text{akku} &= n w \\ W_\text{verkko} &= \dfrac{W_\text{akku}}{\eta} = \dfrac{n w}{\eta} \\ K_\text{s} &= a W_\text{verkko} \\ K_\text{b} &= n v b \\ \Delta K &= K_\text{b} - K_\text{s} \end{aligned}$$, missä $w = 16{,}0\,\text{kWh}$ ja $v = 6{,}50\,\textsf{l}$
 **Muunnokset:** $a_\text{koti} = 15\,\text{snt/kWh} = 0{,}15\,\text{€/kWh}$ ja $\eta = 0{,}900$
 **Sijoitus:** Kuukausimatkojen summa on $s = 14\,640\,\text{km}$, joten $s : 100\,\text{km} = 146{,}4$. Sähköauto: $W_\text{verkko} = 146{,}4 \cdot 16{,}0\,\text{kWh} : 0{,}900 = 2602{,}7\,\text{kWh}$ ja $$\begin{aligned} K_\text{s} &= 0{,}15\,\text{€/kWh} \cdot 2602{,}7\,\text{kWh} \\ &= 390{,}4\,\text{€} \end{aligned}$$. Bensiiniauto: $K_\text{b} = 146{,}4 \cdot 6{,}50\,\textsf{l} \cdot 1{,}85\,\text{€/}\textsf{l} = 1760{,}5\,\text{€}$. Erotus on $\Delta K = 1760{,}5\,\text{€} - 390{,}4\,\text{€} = 1370{,}1\,\text{€}$.
-**Vastaus:** Vastauslaatikkoon $1{,}37 \cdot 10^{3}\,\text{€}$ eli pyöristettynä kymmeneen euroon. Sähkön kustannus $390\,\text{€}$ on annettu kahdella merkitsevällä numerolla. a) Vuosittainen ajomatka on $14\,640\,\text{km}$.
+**Vastaus:** Vastauslaatikkoon $1{,}37 \cdot 10^{3}\,\text{€}$ eli pyöristettynä kymmeneen euroon. Syy on se, että sähkön kustannus $390\,\text{€}$ on kahden merkitsevän numeron tarkkuudella. a) Vuosittainen ajomatka on $14\,640\,\text{km}$.
 
 b) Bensiiniauto maksaa vuodessa noin $1{,}37 \cdot 10^{3}\,\text{€}$ enemmän.
 

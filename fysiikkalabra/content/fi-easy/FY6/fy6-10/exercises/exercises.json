@@ -79,7 +79,7 @@
         },
         {
           "text": "Villa on positiivinen mutta vähemmän varautunut, koska osa varauksesta muuttui lämmöksi.",
-          "feedback": "Varaus ei muutu miksikään muuksi eikä katoa. Varaus säilyy: eristetyn systeemin kokonaisvaraus pysyy samana. Villan varaus on siis yhtä suuri kuin sauvan varaus.",
+          "feedback": "Varaus ei muutu miksikään muuksi eikä katoa. Varaus säilyy: eristetyn systeemin kokonaisvaraus pysyy samana. Villan varaus on siis suuruudeltaan sama kuin sauvan varaus.",
           "figure": "fy6-10/pick-wool-less-positive"
         }
       ]
@@ -343,7 +343,7 @@
     {
       "id": "fy6-10-L2-10",
       "level": 2,
-      "text": "Kuvaajassa on sähköinen voima $F$ kahdella varausparilla, A ja B. Voima on piirretty sen mukaan, kuinka kaukana keskipisteet ovat toisistaan ($r$). Parissa A kummankin pallon varaus on $20\\,\\text{nC}$. Parissa B toisen pallon varaus on $20\\,\\text{nC}$. Toisen pallon varaus $q_\\text{B}$ ei ole tiedossa. Kaikilla varauksilla on sama merkki.\n\na) Lue kuvaajasta parin A voima etäisyydellä $3{,}0\\,\\text{cm}$. Lue myös, millä etäisyydellä parin B voima on yhtä suuri.\n\nb) Päättele a)-kohdan lukemista Coulombin lailla $q_\\text{B}$. Vastaa nanocoulombeina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Kuvaajassa on sähköinen voima $F$ kahdella varausparilla, A ja B. Voima on piirretty sen mukaan, kuinka kaukana keskipisteet ovat toisistaan ($r$). Parissa A kummankin pallon varaus on $20\\,\\text{nC}$. Parissa B toisen pallon varaus on $20\\,\\text{nC}$. Toisen pallon varaus $q_\\text{B}$ ei ole tiedossa. Kaikilla varauksilla on sama merkki.\n\na) Lue kuvaajasta parin A voima etäisyydellä $3{,}0\\,\\text{cm}$. Lue myös, millä etäisyydellä parin B voima on yhtä suuri kuin tämä parin A voima.\n\nb) Päättele a)-kohdan lukemista Coulombin lailla $q_\\text{B}$. Vastaa nanocoulombeina.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "figure": "fy6-10/ex-pari",
       "kind": [
         "graph",

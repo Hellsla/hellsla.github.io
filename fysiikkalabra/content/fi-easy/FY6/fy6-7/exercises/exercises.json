@@ -179,7 +179,7 @@
       "unit": "kWh",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 87.6, "feedback": "Säästö on kahden lampun ero. Laskit vain yhden lampun."}
+        {"value": 87.6, "feedback": "Säästö on kahden lampun energioiden ero. Laskit vain yhden lampun energian."}
       ]
     },
     {
@@ -388,7 +388,7 @@
         },
         {
           "text": "$10^{6}\\,\\text{J}$",
-          "feedback": "Tämä tulee, kun kaksi tuntia muutetaan väärin: $2\\,\\text{h} = 120\\,\\text{min}$ ja luku sijoitetaan sekunteina. Silloin $8000\\,\\text{W} \\cdot 120\\,\\text{s} = 9{,}6\\cdot10^{5}\\,\\text{J}$. Tunnissa on $3600$ sekuntia, ei $60$."
+          "feedback": "Tämä tulee, kun kaksi tuntia muutetaan väärin minuuteiksi, $2\\,\\text{h} = 120\\,\\text{min}$, ja luku 120 sijoitetaan sekunteina. Silloin $8000\\,\\text{W} \\cdot 120\\,\\text{s} = 9{,}6\\cdot10^{5}\\,\\text{J}$. Tunnissa on $3600$ sekuntia, ei $60$."
         },
         {
           "text": "$10^{8}\\,\\text{J}$",

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 92096057afcc1f32
+CONTENT-HASH: 9213317ac0783e6d
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- batch delta review: the changed sentences are clear, physically consistent and fit their context.
+- batch delta review: worked-example reason, key concept and contribution are clear and consistent.

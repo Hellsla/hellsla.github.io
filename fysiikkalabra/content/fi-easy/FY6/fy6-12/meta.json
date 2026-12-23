@@ -22,7 +22,7 @@
   "key_concepts": [
     {
       "term": "potentiaali",
-      "explain": "Kentän kohdan ominaisuus: potentiaalienergia jaettuna varauksella. Se kertoo, kuinka paljon energiaa kohta antaa jokaista varausyksikköä kohti."
+      "explain": "Kentän kohdan ominaisuus: potentiaalienergia jaettuna varauksella. Se kertoo, kuinka paljon potentiaalienergiaa varauksella on tässä kohdassa jokaista varausyksikköä kohti."
     },
     {
       "term": "potentiaaliero",

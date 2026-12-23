@@ -271,7 +271,7 @@ I_\text{k} &= \frac{E}{R_\text{s}} \\
 
 <!-- vaihe -->
 
-**Tulos.** Sisäinen resistanssi on noin $0{,}36\,\Omega$ ja oikosulkuvirta noin $4{,}4\,\text{A}$. Tulokset annetaan kahdella merkitsevällä numerolla. Jännitteiden erotus $0{,}13\,\text{V}$ ja vastus $4{,}0\,\Omega$ ovat kahden numeron tarkkuudella.
+**Tulos.** Sisäinen resistanssi on noin $0{,}36\,\Omega$ ja oikosulkuvirta noin $4{,}4\,\text{A}$. Tulokset annetaan kahdella merkitsevällä numerolla. Syy on, että jännitteiden erotus $0{,}13\,\text{V}$ ja vastus $4{,}0\,\Omega$ ovat kahden numeron tarkkuudella.
 
 <!-- vaihe -->
 

@@ -147,7 +147,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3.264, "feedback": "Virta menee ja palaa. Kuinka pitkä matka on kaapelissa?"}
+        {"value": 3.264, "feedback": "Virta menee asemalle ja palaa takaisin. Kuinka pitkän matkan virta kulkee kaapelissa yhteensä?"}
       ]
     },
     {
@@ -320,7 +320,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 60, "feedback": "Lämpöteho riippuu virran neliöstä. Kasvaako se yhtä paljon kuin virta?"},
+        {"value": 60, "feedback": "Lämpenemisteho riippuu virran neliöstä. Kasvaako se samassa suhteessa kuin virta?"},
         {"value": 256, "feedback": "Tämä on uusi teho verrattuna vanhaan. Kysytään kasvua."}
       ]
     },

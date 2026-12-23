@@ -50,7 +50,7 @@
       "id": "fy6-12-L1-06",
       "level": 1,
       "core": true,
-      "text": "Tasaisessa sähkökentässä on kaksi pientä kappaletta. Toisen varaus on $+q$ ja toisen $-q$. Kumpikin siirtyy saman matkan kentän suuntaan. Mitä niiden sähköiselle potentiaalienergialle tapahtuu?",
+      "text": "Homogeenisessa sähkökentässä on kaksi pientä kappaletta. Toisen varaus on $+q$ ja toisen $-q$. Kumpikin siirtyy saman matkan kentän suuntaan. Mitä niiden sähköiselle potentiaalienergialle tapahtuu?",
       "kind": [
         "concept"
       ],
@@ -72,8 +72,8 @@
           "feedback": "Oikein: kenttä osoittaa suuremmasta potentiaalista pienempään, joten kentän suuntaan potentiaali $V$ pienenee. Potentiaalienergia $qV$ pienenee positiiviselle varaukselle ja kasvaa negatiiviselle, koska $q$:n etumerkki kääntää muutoksen."
         },
         {
-          "text": "Kummankin varauksen potentiaalienergia pysyy samana, koska varaukset siirtyvät saman matkan samassa tasaisessa kentässä.",
-          "feedback": "Kenttä on tasainen, mutta potentiaali ei ole sama kaikkialla. Se muuttuu tasaisesti matkan mukana, $V = Ex$. Tässä potentiaali on nolla negatiivisella levyllä, ja $x$ on etäisyys siitä. Kun varaus siirtyy kentän suuntaan, potentiaali sen kohdalla muuttuu. Silloin myös potentiaalienergia $qV$ muuttuu."
+          "text": "Kummankin varauksen potentiaalienergia pysyy samana, koska varaukset siirtyvät saman matkan samassa homogeenisessa kentässä.",
+          "feedback": "Kenttä on homogeeninen, mutta potentiaali ei ole sama kaikkialla. Se muuttuu tasaisesti matkan mukana, $V = Ex$. Tässä potentiaali on nolla negatiivisella levyllä, ja $x$ on etäisyys siitä. Kun varaus siirtyy kentän suuntaan, potentiaali sen kohdalla muuttuu. Silloin myös potentiaalienergia $qV$ muuttuu."
         }
       ]
     },
@@ -225,7 +225,7 @@
         },
         {
           "text": "Varaukseen ei vaikuta voimaa lainkaan, ennen kuin se on saavuttanut nollapotentiaalin. Siksi varaus ei lähde itsestään liikkeelle.",
-          "feedback": "Voima riippuu kentänvoimakkuudesta. Se ei riipu siitä, missä nollakohta on. Tasaisessa kentässä varaukseen vaikuttaa joka kohdassa sama voima $qE$. Nollakohdan valinta on vain sopimus, joka ei muuta kenttää."
+          "feedback": "Voima riippuu kentänvoimakkuudesta. Se ei riipu siitä, missä nollakohta on. Homogeenisessa kentässä varaukseen vaikuttaa joka kohdassa sama voima $qE$. Nollakohdan valinta on vain sopimus, joka ei muuta kenttää."
         },
         {
           "text": "Varaus liikkuu kohti suurempaa potentiaalia, jos potentiaali on positiivinen, ja kohti pienempää potentiaalia, jos potentiaali on negatiivinen.",
@@ -361,7 +361,7 @@
     {
       "id": "fy6-12-L3-04",
       "level": 3,
-      "text": "Katodisädeputkessa elektronit lähtevät käytännössä levosta, ja niitä kiihdytetään $1{,}8\\,\\text{kV}$:n jännitteellä. Sen jälkeen ne tulevat kahden vaakasuoran poikkeutuslevyn väliin. Ne tulevat levyjen väliin keskeltä ja levyjen suuntaisesti. Levyt ovat $5{,}0\\,\\text{cm}$ pitkät, niiden väli on $1{,}5\\,\\text{cm}$ ja niiden välinen jännite on $120\\,\\text{V}$.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Poikkeutuslevyjen välillä kenttä on tasainen. Levyjen ulkopuolella kenttä jätetään huomiotta.\n\na) Laske elektronin nopeus ennen poikkeutuslevyjä.\n\nb) Laske, kuinka paljon elektroni on poikkeutunut levyjen suuntaisesta suorasta, kun se poistuu levyjen väliltä. Tarkista, osuuko se levyyn.\n\nc) Perustele laskemalla, että painovoiman voi jättää huomiotta.\n\nVastauslaatikkoon tulee kohdan b) poikkeama millimetreinä.",
+      "text": "Katodisädeputkessa elektronit lähtevät käytännössä levosta, ja niitä kiihdytetään $1{,}8\\,\\text{kV}$:n jännitteellä. Sen jälkeen ne tulevat kahden vaakasuoran poikkeutuslevyn väliin. Ne tulevat levyjen väliin keskeltä ja levyjen suuntaisesti. Levyt ovat $5{,}0\\,\\text{cm}$ pitkät, niiden väli on $1{,}5\\,\\text{cm}$ ja niiden välinen jännite on $120\\,\\text{V}$.\n\nKäytä arvoja $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, $m = 9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja $g = 9{,}81\\,\\text{m/s}^2$. Poikkeutuslevyjen välillä kenttä on homogeeninen. Levyjen ulkopuolella kenttä jätetään huomiotta.\n\na) Laske elektronin nopeus ennen poikkeutuslevyjä.\n\nb) Laske, kuinka paljon elektroni on siirtynyt sivuun alkuperäiseltä suoralta radaltaan, kun se poistuu levyjen väliltä. Alkuperäinen rata on levyjen suuntainen. Tarkista, osuuko se levyyn.\n\nc) Perustele laskemalla, että painovoiman voi jättää huomiotta.\n\nVastauslaatikkoon tulee kohdan b) poikkeama millimetreinä.",
       "kind": [
         "model",
         "reasoning"

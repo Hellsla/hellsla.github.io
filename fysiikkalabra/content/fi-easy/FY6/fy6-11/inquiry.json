@@ -516,7 +516,7 @@
       "type": "choice",
       "title": "2. Lue kenttäviivakuvaa",
       "figure": "fy6-11/abc",
-      "prompt": "Kuvan kohtiin $A$, $B$ ja $C$ tuodaan vuorotellen sama pieni positiivinen varaus. Miten varaukseen kohdistuvat sähköiset voimat ovat keskenään suuria?",
+      "prompt": "Kuvan kohtiin $A$, $B$ ja $C$ tuodaan vuorotellen sama pieni positiivinen varaus. Kuinka suuria varaukseen kohdistuvat sähköiset voimat ovat toisiinsa verrattuna?",
       "choices": [
         {
           "text": "Kohdissa $A$ ja $B$ voima on yhtä suuri, ja kohdassa $C$ se on pienempi.",

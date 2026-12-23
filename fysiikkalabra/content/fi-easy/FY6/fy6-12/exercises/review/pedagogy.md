@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f27bda8af7023d1d
+CONTENT-HASH: 2c4182cd93ed83fd
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
 - Delta only (packet diff).
-- Graph-line reading of the slope replaces the sum formula and is followable.
+- 'homogeeninen' matches the lesson term; L3-04 b) asks for the sideways shift in plain words.
