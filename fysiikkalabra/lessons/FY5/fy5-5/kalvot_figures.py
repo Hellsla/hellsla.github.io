@@ -111,8 +111,7 @@ def structures():
 
 def radius():
     """Which distance goes into the law: the lines and their labels appear as one step."""
-    f = Fig("kal-radius", 460, "Maa, sen pinnalla seisova ihminen ja korkealla Maan yläpuolella oleva satelliitti, ei mittakaavassa. "
-            "Etäisyys r mitataan Maan keskipisteestä: ihmisellä r on Maan säde R, satelliitilla R plus korkeus h.", size=34)
+    f = Fig("kal-radius", 460, "Maa, sen pinnalla seisova ihminen ja korkealla Maan yläpuolella oleva satelliitti, ei mittakaavassa. Kumpaankin on piirretty jana Maan keskipisteestä.", size=34)
     cx, cy, R = 250, 290, 145
     H.earth(f, "kal-radius", cx, cy, R)
     f.circle(cx, cy, 7, INK)

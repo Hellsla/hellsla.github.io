@@ -5,6 +5,8 @@ from fbd import FBD, FORCE
 import herolib as H
 import importlib.util
 import pathlib
+import figlib
+import re
 
 _spec = importlib.util.spec_from_file_location("fy52_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
@@ -227,6 +229,13 @@ def tip_b(): return _tip(3.5, "kal2-tipb")
 def tip_c(): return _tip(3.78, "kal2-tipc")
 
 
-FIGURES = {"title": title, "pair": pair, "centre": centre, "log": log, "log-solution": log_solution, "log-end": log_end, "log-end-fbd": log_end_fbd,
+def lankku_poster():
+    """The page's figure fy5-2/lankku as a poster: its label does not tell the answer of the slides' question."""
+    label = "Voimakuvio: lankku kahden tuen varassa; paino G alas ja tukivoimat N1 ja N2 ylös."
+    label = figlib.TEXTS.get(label, label)
+    return re.sub(r'aria-label="[^"]*"', lambda m: f'aria-label="{label}"', page.FIGURES["lankku"](), count=1)
+
+
+FIGURES = {"lankku-poster": lankku_poster, "title": title, "pair": pair, "centre": centre, "log": log, "log-solution": log_solution, "log-end": log_end, "log-end-fbd": log_end_fbd,
            "cradle": cradle, "cradle-fbd": cradle_fbd, "tip-a": tip_a, "tip-b": tip_b, "tip-c": tip_c,
            "opt-equal": opt_equal, "opt-moved": opt_moved, "opt-far": opt_far, "opt-both": opt_both}
