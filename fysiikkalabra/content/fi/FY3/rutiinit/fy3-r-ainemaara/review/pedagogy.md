@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a65d8b5ea5958546
+CONTENT-HASH: 707e4342726a2d0c
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy `n-a`, `n-b`: "Kuvassa on kaksi ... astiaa", mutta kuva on kuvaaja; parempi "Kuva näyttää kahden astian kaasun paineen eri lämpötiloissa. Astioissa on kaasu A ja kaasu B."
-- `kpa`-palaute neuvoo muuntamaan pascaleiksi, vaikka ratkaisu ei muunna; lisää "ja tilavuus kuutiometreiksi".
-- Kaksi kolmesta variantista lukee saman kuvan.
+- fi-easy `n-a`, `n-b`: kaksi peräkkäistä "Kuva näyttää ..." -lausetta toistavat saman; poista jälkimmäinen ja lisää "Astioissa on kaasu A ja kaasu B."
+- Järkevyys: 100 kPa:n kutsuminen "näin pieneksi paineeksi" on outoa.
 
 ## Checked
-- Luettu pohjan JSON ja tekstit fi, fi-easy, en; vaiheet, kysymys viimeisenä, palaute, vihjettä ei ennen yritystä.
-- 360 px fi (massa) avattu; kuvan pisteet ovat myös kuva_alt-tekstissä.
-- Hash alussa ja lopussa a65d8b5ea5958546.
+- Kierros 2 (delta): kierroksen 1 raportti ja korjausten diff; ylikirjoittaa kierroksen 1 raportin.
+- Delta: `kpa`-palaute nimeää nyt ehdon (tilavuus kuutiometreinä); järkevyysväite pätee koko alueella.
+- Hash alussa ja lopussa 707e4342726a2d0c.

@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6f2c0c55a2123028
+CONTENT-HASH: 143b048efeb851d2
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy: "ominaislämpökapasiteetti" ja "ominaissulamislämpö" voisi selittää ensimmäisellä kerralla (NOTES §12).
-- Sijoituksessa sulkujen sisältä puuttuvat yksiköt.
+- fi-easy: "ominaislämpökapasiteetti" ja "ominaissulamislämpö" voisi selittää ensimmäisellä kerralla.
 
 ## Checked
-- Luettu pohjan JSON ja tekstit fi, fi-easy, en; vaiheet, kysymys viimeisenä, palaute, vihjettä ei ennen yritystä.
-- 360 px fi-easy avattu; kolme vaihetta näkyvät periaatteessa ja kaavassa, järkevyysväite pätee koko arvoalueella.
-- Hash alussa ja lopussa 6f2c0c55a2123028.
+- Kierros 2 (delta): kierroksen 1 raportti ja korjausten diff; ylikirjoittaa kierroksen 1 raportin.
+- Delta: astian lämpenemisen ja häviöiden rajaus lisätty kaikkiin konteksteihin ja kieliin; selkeä.
+- Hash alussa ja lopussa 143b048efeb851d2.

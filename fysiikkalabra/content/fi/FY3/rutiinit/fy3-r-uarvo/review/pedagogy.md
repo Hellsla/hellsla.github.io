@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 84ddf2c22ef57eed
+CONTENT-HASH: b391c4b837802ade
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy Periaate "kuinka paljon lämpöä menee" hukkaa U-arvon merkityksen: lisää "yhtä neliömetriä ja yhden asteen lämpötilaeroa kohti".
-- Järkevyys ei tarkista lukua; vertailu, esim. $UA$ eli watit astetta kohti, opettaisi enemmän.
-- "Kysytty: lämpöteho $P$ Annettu:" vailla pistettä.
+- Annettu ja kysytty -vaiheen lopusta puuttuu piste.
+- Järkevyys ei tarkista lukua; vertailu $UA$ (watit astetta kohti) opettaisi enemmän.
 
 ## Checked
-- Luettu pohjan JSON ja tekstit fi, fi-easy, en; vaiheet, kysymys viimeisenä, palaute, vihjettä ei ennen yritystä.
-- 360 px fi-easy avattu; yksi taito, neljä kontekstia, rakenne pysyy samana.
-- Hash alussa ja lopussa 84ddf2c22ef57eed.
+- Kierros 2 (delta): kierroksen 1 raportti ja korjausten diff; ylikirjoittaa kierroksen 1 raportin.
+- Delta: fi-easy nimi ja U-arvon merkitys (per m² ja aste) korjattu; kunnossa.
+- Hash alussa ja lopussa b391c4b837802ade.

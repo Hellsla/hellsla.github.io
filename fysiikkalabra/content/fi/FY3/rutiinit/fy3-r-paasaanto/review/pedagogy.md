@@ -1,15 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: c7ea2f41a0a04b77
+VERDICT: FAIL
+CONTENT-HASH: 20fa442a3c0264b1
 
 ## Blocking
-None.
+- `kuva`, ratkaisun ensimmäinen vaihe on rikki fi-, fi-easy- ja en-teksteissä: "Kysytty: $\Delta V=4{,}0-1{,}0=3{,}0$ l. Annettu: kuvasta $Q$ ja $p=250$ kPa, lisäksi $\Delta U$." Kysytty ja annettu ovat vaihtaneet paikkaa: opiskelija lukee, että tehtävässä kysytään $\Delta V$ ja $\Delta U$ on annettu. Oikein: "Kysytty: $\Delta U$. Annettu: $Q={{q}}$ kJ sekä kuvasta $p=250$ kPa ja $\Delta V=4{,}0\,\text{l}-1{,}0\,\text{l}=3{,}0\,\text{l}$."
 
 ## Polish
-- fi `kuva`: "Kaasuun sylinterissä siirretään" on kankea: "Sylinterissä olevaan kaasuun siirretään".
-- `kuva`: $Q$:n alue 1–5 kJ on kiinteästä 250 kPa:n isobaarista riippumaton; ideaalikaasulla se ei voisi vaihdella näin (tiedoksi fysiikan tarkastajalle).
-- $\Delta U$ on aina positiivinen; yksi variantti, jossa sisäenergia pienenee, harjoittaisi etumerkkiä paremmin.
+- `hoyrykone`: tilanne puhuu höyrystä, kysymys ja ratkaisu kaasusta; "höyryyn (kaasuun)" sitoisi ne.
+- $\Delta U$ on aina positiivinen; pienenevä sisäenergia harjoittaisi etumerkkiä paremmin.
 
 ## Checked
-- Luettu pohjan JSON ja tekstit fi, fi-easy, en; vaiheet, kysymys viimeisenä, palaute, vihjettä ei ennen yritystä.
-- 360 px fi (kuva) avattu: kuvaaja luettava; etumerkkisääntö on periaatteessa ennen sijoitusta.
-- Hash alussa ja lopussa c7ea2f41a0a04b77.
+- Kierros 2 (delta): kierroksen 1 raportti ja korjausten diff; ylikirjoittaa kierroksen 1 raportin.
+- Delta: kontekstit, $Q$:n alue ja rajoitteet; kolmen kielen tekstit luettu.
+- Hash alussa ja lopussa 20fa442a3c0264b1.

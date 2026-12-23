@@ -1,17 +1,14 @@
 VERDICT: FAIL
-CONTENT-HASH: c7ea2f41a0a04b77
+CONTENT-HASH: 20fa442a3c0264b1
 
 ## Blocking
-1. **A, mahdoton prosessi** (`kuva`, q 1,00–5,00 kJ): kuvan prosessi on isobaarinen, pΔV = 750 J. Ideaalikaasulle ΔU ≥ (3/2)pΔV = 1,125 kJ, joten Q on vähintään 1,875 kJ. 62 rivillä 300:sta Q on pienempi (esim. Q = 1,00 kJ → ΔU = 0,250 kJ), mitä mikään ideaalikaasu ei toteuta. Korjaus: q:n alaraja 1,90 kJ (myös testi q = 1.00).
-2. **A, sama vika** (`laajenee`, `ilmapallo`): pallo laajenee lähes vakiopaineessa, joten W/Q on enintään 0,40. 50 rivillä 100:sta suhde on suurempi. Lisäksi 3,00 kJ:n työ vaatisi noin 30 litran laajenemisen. Korjaus: vaihda konteksti (esim. höyrykoneen sylinteri).
-3. **A, suuruusluokka** (`puristus`, `pumppu`): polkupyörän pumpussa kaasuun tehtäisiin yhdellä puristuksella työ 0,50–5,0 kJ. Todellinen työ on kymmeniä jouleja. Korjaus: vaihda konteksti.
-4. **A, merkitsevät numerot** (`laajenee`, `puristus`): 50 rivillä vastaus on alle 0,1 kJ, esim. 0,619 − 0,618 = "0,00100 kJ (kolme merkitsevää numeroa)". Lähtöarvot antavat siinä yhden numeron. Korjaus: rajoite, esim. `vastaus >= 0.200`, ja lause, joka pitää joka rivillä.
+1. **A, uusi virhe** (`kuva`, ratkaisun Annettu ja kysytty; fi, en, fi-easy): suureet ovat vaihtuneet keskenään. Nyt: "Kysytty: ΔV = 4,0 l − 1,0 l = 3,0 l. Annettu: kuvasta Q = … kJ ja p = 250 kPa, lisäksi ΔU." Kysytty on kuitenkin ΔU, Q annetaan tekstissä, ja kuvasta luetaan p ja ΔV. Korjaus: "Kysytty: ΔU. Annettu: Q = … kJ, kuvasta p = 250 kPa ja ΔV = 4,0 l − 1,0 l = 3,0 l."
+2. **A, suuruusluokka** (`puristus`, `diesel`; fi, en, fi-easy): suuren laivadieselin sylinterissä puristustyö on satoja kilojouleja tai megajouleja (tilavuus satoja litroja tai enemmän), ei 0,50–5,0 kJ. Korjaus: "Kuorma-auton dieselmoottorin sylinterissä" (noin 2 l, puristustyö noin 1–3 kJ).
 
 ## Polish
-- Erotuksen tarkkuus on muuallakin joskus lähtöarvojen desimaaleja hienompi (esim. 1,25 − 0,500).
+- Pienillä erotuksilla (esim. 1,25 − 1,05 = 0,200) kolmas numero on lähtöarvoja tarkempi.
 
 ## Checked
-- `rutiini-hash` alussa ja lopussa sama. Tuore `rutiini.py review` -paketti on sama kuin annettu.
-- Oma skripti, omat SI-kaavat ja omat kuvasta luetut arvot: 12/12 testiä ja 900 riviä (1800 virhearvoa) täsmäävät laskennallisesti.
-- Kuva: 250 kPa, 1,0 → 4,0 l; kaasun työ 750 J ja W = −0,750 kJ oikein.
-- Merkkisääntö ΔU = Q + W (W kaasuun tehty työ) on sama kolmessa variantissa ja kolmella kielellä. Merkkivirhe, pelkkä työ ja pelkkä lämpö vastaavat palautteita.
+- Kierros 2 (delta kierroksesta 1). `rutiini-hash` alussa ja lopussa sama; tuore paketti on sama kuin annettu.
+- Uudet rivit laskettu: 12 testiä (muutettu: Q = 1,90 → 1,15 kJ) ja 900 riviä (1800 virhearvoa) täsmäävät omiin kaavoihini.
+- Kierroksen 1 kohdat: `kuva` Q ≥ 1,90 kJ, 0 mahdotonta riviä 300:sta (raja 1,875 kJ), korjattu. Ilmapallo → höyrykone, korjattu: paine ei ole vakio, joten W/Q-raja ei koske sitä. ΔU ≥ 0,200 kJ joka rivillä, korjattu. Pumppu poistettu, mutta uusi konteksti on Blocking 2.

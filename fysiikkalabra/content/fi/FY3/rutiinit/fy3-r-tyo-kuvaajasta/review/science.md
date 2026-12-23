@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 49da1ceed9ac5384
+CONTENT-HASH: 2a81f64d6037db19
 
 ## Blocking
 None.
 
 ## Polish
-- fi-easy: "Kelkkaa vedetään eteenpäin. Kuva näyttää vetävän voiman." ei sano suoraan, että voima on liikkeen suuntainen, kuten fi ja en. Esim. "Voima on liikkeen suuntainen."
 - Voimat luetaan kuvasta kahdella numerolla (25 N, 10 N), mutta vastaus annetaan kolmella. Hyväksytyn tyypin mukainen.
 
 ## Checked
-- `rutiini-hash` alussa ja lopussa sama. Tuore `rutiini.py review` -paketti on sama kuin annettu.
-- Oma skripti, omat SI-kaavat ja omat kuvasta luetut arvot: 8/8 testiä ja 600 riviä (1200 virhearvoa) täsmäävät, 0 poikkeamaa.
-- Kuva: 25 N välillä 0–6 m, 10 N välillä 6–10 m; sama kuin kaavoissa, ratkaisuissa ja kuva_alt-teksteissä. Matka 6,50–9,90 m pysyy kuvaajassa, työ 155–189 J.
-- Virheet: F₁s, F₂s, W/F₁ ja W/F₂ vastaavat palautteita. Järkevyyslauseet pitävät joka rivillä.
+- Kierros 2 (delta kierroksesta 1). `rutiini-hash` alussa ja lopussa sama; tuore paketti on sama kuin annettu.
+- Taulukon rivit eivät muuttuneet. Kaikki 8 testiä ja 600 riviä (1200 virhearvoa) täsmäävät omiin kaavoihini.
+- fi-easy sanoo nyt "Voima on liikkeen suuntainen" kaikissa kuudessa tilanteessa; kolme kieltä sanovat saman.
+- Kuva (25 N, 0–6 m; 10 N, 6–10 m) vastaa kaavoja ja kuva_alt-tekstejä.

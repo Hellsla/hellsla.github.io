@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: cf92bc13ef42eca1
+CONTENT-HASH: 87ef7963638ed3d9
 
 ## Blocking
 None.
 
 ## Polish
-- Kaava-vaiheessa puuttuu piste ennen "Siitä ratkaistaan" (myös en, fi-easy).
-- "Kaasuruisku" ja 5 l on epäuskottava yhdistelmä.
-- Vain paine on tuntematon; tilavuutta tai lämpötilaa kysyvä variantti laajentaisi taitoa.
+- Kaava-vaiheessa puuttuu piste ennen "Siitä ratkaistaan".
+- Vain paine on tuntematon; toinen variantti laajentaisi taitoa.
 
 ## Checked
-- Luettu pohjan JSON ja tekstit fi, fi-easy, en; vaiheet, kysymys viimeisenä, palaute, vihjettä ei ennen yritystä.
-- 360 px fi avattu; yksi taito, kolme virhemallia (kelvinit, tilavuussuhde, lämpötila) nimeävät säännön.
-- Hash alussa ja lopussa cf92bc13ef42eca1.
+- Kierros 2 (delta): kierroksen 1 raportti ja korjausten diff; ylikirjoittaa kierroksen 1 raportin.
+- Delta: kompressorikonteksti ja ideaalikaasuoletus periaatteessa (fi, fi-easy, en); kunnossa.
+- Hash alussa ja lopussa 87ef7963638ed3d9.

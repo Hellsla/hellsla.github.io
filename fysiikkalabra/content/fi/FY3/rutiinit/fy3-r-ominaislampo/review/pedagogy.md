@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c8ebef502c1b7cf6
+CONTENT-HASH: 05beeb29f704eef5
 
 ## Blocking
 None.
 
 ## Polish
-- "Kysytty: $P$ Annettu:": väliltä puuttuu piste (fi, fi-easy, en; `teho`).
-- 360 px: `teho`-sijoitus leikkautuu oikeasta reunasta (vierittyvä kaava); ulkoasun katselmoijalle.
-- Kuvaaja on aina sama (20–60 °C, 180 s); vaihtelu on vain annetuissa luvuissa.
+- `teho`: Annettu ja kysytty -vaiheen lopusta puuttuu piste (fi, fi-easy, en).
+- Kuvaaja on aina sama; vaihtelu on vain annetuissa luvuissa.
 
 ## Checked
-- Luettu pohjan JSON ja tekstit fi, fi-easy, en; vaiheet, kysymys viimeisenä, palaute, vihjettä ei ennen yritystä.
-- 360 px fi avattu: kuvaaja luettava ja tarvitaan vastaukseen; virhemallit erottuvat (loppulämpötila, aika).
-- Hash alussa ja lopussa c8ebef502c1b7cf6.
+- Kierros 2 (delta): kierroksen 1 raportti ja korjausten diff; ylikirjoittaa kierroksen 1 raportin.
+- Delta: `teho`-vaiheen järjestys ja sijoituksen muoto luettu; etenee oikein.
+- Hash alussa ja lopussa 05beeb29f704eef5.
