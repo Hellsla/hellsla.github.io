@@ -233,14 +233,14 @@ The film thickens downwards, so the next dark bands are in order $k = 1$ and $k 
 **Reasonableness:** The first dark band is at a thickness of $$\begin{aligned} &589\,\text{nm} : (2 \cdot 1.33) \\ &= 221\,\text{nm} \end{aligned}$$, and the second is twice that, because between consecutive dark bands the thickness always grows by the same amount, $\lambda : (2n)$. The thickness is less than a micrometre, as is fitting for a thin film.
 
 ## fy7-14-L3-02
-**Given:** eight surfaces, each of which reflects $1.3\,\%$ of the light arriving at it; the glass does not absorb light, and reflected light does not return to the sensor
+**Given:** eight surfaces, each of which reflects $4.3\,\%$ of the light arriving at it; the glass does not absorb light, and reflected light does not return to the sensor
 **Find:** the percentage of light that gets through the objective
-**Principle:** Light does not disappear in the coating: what is not reflected goes through the surface. Through each surface therefore passes $98.7\,\%$ of the light arriving at it, since $100\,\% - 1.3\,\% = 98.7\,\%$. The next surface receives only the light that passed the previous one, so the fractions are multiplied together eight times.
+**Principle:** Light does not disappear at the surface: what is not reflected goes through the surface. Through each surface therefore passes $95.7\,\%$ of the light arriving at it, since $100\,\% - 4.3\,\% = 95.7\,\%$. The next surface receives only the light that passed the previous one, so the fractions are multiplied together eight times.
 **Formula:** $$\begin{aligned} I_1 &= (1 - R)I_0 \\ I_8 &= (1 - R)I_7 = \ldots \\ \frac{I_\text{out}}{I_0} &= (1 - R)^8 \end{aligned}$$
-**Conversions:** $R = 1.3\,\% = 0.013$. Finally the fraction is multiplied by one hundred to give a percentage.
-**Substitution:** $\dfrac{I_\text{out}}{I_0} = (1 - 0.013)^8 = 0.987^8 = 0.9006 = 90.06\,\%$
-**Answer:** $90\,\%$, two significant figures like the reflected fraction $1.3\,\%$.
-**Reasonableness:** Estimate: the eight surfaces reflect altogether about $8 \cdot 1.3\,\% \approx 10\,\%$, so about $90\,\%$ gets through. Without coatings each surface would reflect about $4.26\,\%$, and only $(1 - 0.0426)^8 \approx 70.6\,\%$ would get through. The coatings thus increase the light reaching the sensor by about $19$ percentage points, that is, by a good quarter ($90.06 : 70.6 \approx 1.28$), and reduce ghost images.
+**Conversions:** $R = 4.3\,\% = 0.043$. Finally the fraction is multiplied by one hundred to give a percentage.
+**Substitution:** $\dfrac{I_\text{out}}{I_0} = (1 - 0.043)^8 = 0.957^8 = 0.7036 = 70.36\,\%$
+**Answer:** $70\,\%$, two significant figures like the reflected fraction $4.3\,\%$.
+**Reasonableness:** If the losses at the eight surfaces were simply added together, $100\,\% - 8 \cdot 4.3\,\% \approx 66\,\%$ would get through. The correct result is slightly greater, because each surface receives less light than the previous one. If the surfaces were coated so that each reflected only $1.3\,\%$, $(1 - 0.013)^8 \approx 90\,\%$ would get through. The coatings would thus increase the light reaching the sensor by about $20$ percentage points, that is, by a good quarter ($90.06 : 70.36 \approx 1.28$), and reduce ghost images.
 
 ## fy7-14-L3-03
 **Given:** refractive index of the soap film $n = 1.33$, air on both sides, most strongly reflected wavelengths $\lambda_1 = 630\,\text{nm}$ and $\lambda_2 = 450\,\text{nm}$, none between them

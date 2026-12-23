@@ -49,14 +49,14 @@
 **Järkevyys:** Valo kulkee kuidussa $200\,\text{km}$ millisekunnissa. Siksi puoleen matkaan, $100\,\text{km}$:iin, kuluu puoli millisekuntia. Aika on lyhyt, kuten valon nopeudella pitääkin.
 
 ## fy7-12-L2-01
-**Annettu:** ytimen taitekerroin $n_1 = 1{,}47$, ytimen ja kuoren rajapinnan rajakulma $\alpha_\text{r} = 82{,}0^\circ$
+**Annettu:** ytimen taitekerroin $n_1 = 1{,}47$, ytimen ja kuoren rajapinnan rajakulma $\alpha_\text{r} = 75{,}0^\circ$
 **Kysytty:** kuoren taitekerroin $n_2$
 **Periaate:** Valo tulee ytimestä kuoreen, ja rajakulmassa taitekulma on $90^\circ$. Taittumislaista $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ saadaan yhteys rajakulman ja taitekertoimien välille. Siitä voidaan ratkaista kuoren taitekerroin.
 **Kaava:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ n_2 &= n_1 \sin\alpha_\text{r} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita. Taitekertoimet ovat yksiköttömiä, ja kulma on asteina.
-**Sijoitus:** $n_2 = 1{,}47 \cdot \sin 82{,}0^\circ = 1{,}47 \cdot 0{,}9903 = 1{,}456$
-**Vastaus:** $1{,}46$, kolme merkitsevää numeroa kuten ytimen taitekerroin $1{,}47$ ja kulma $82{,}0^\circ$.
-**Järkevyys:** Kuoren taitekertoimen pitää olla pienempi kuin ytimen, jotta kokonaisheijastuminen on mahdollinen. Rajakulma lähellä $90^\circ$:ta tarkoittaa, että taitekertoimet ovat lähes samat. Tulos $1{,}46$ on vähän pienempi kuin $1{,}47$, kuten pitääkin.
+**Sijoitus:** $n_2 = 1{,}47 \cdot \sin 75{,}0^\circ = 1{,}47 \cdot 0{,}9659 = 1{,}420$
+**Vastaus:** $1{,}42$, kolme merkitsevää numeroa kuten ytimen taitekerroin $1{,}47$ ja kulma $75{,}0^\circ$.
+**Järkevyys:** Kuoren taitekertoimen pitää olla pienempi kuin ytimen, jotta kokonaisheijastuminen on mahdollinen. Näin suuri rajakulma tarkoittaa, että taitekertoimet ovat lähellä toisiaan. Tulos $1{,}42$ on vähän pienempi kuin $1{,}47$, kuten pitääkin.
 
 ## fy7-12-L2-02
 **Annettu:** tulokulma prisman lyhyelle sivutahkolle (kateettitahkolle) $\alpha = 45^\circ$, prisman ulkopuolella ilmaa $n_2 = 1{,}00$
@@ -99,14 +99,14 @@
 **Järkevyys:** Rajakulma on vähän yli $45^\circ$. Kulmalla $45^\circ$ ympyrän säde olisi yhtä suuri kuin syvyys. Siksi säteen pitää olla vähän suurempi kuin $1{,}80\,\text{m}$, ja niin tuloksessa onkin.
 
 ## fy7-12-L3-02
-**Annettu:** ytimen taitekerroin $n_1 = 1{,}480$, kuoren taitekerroin $n_2 = 1{,}460$, kuidun pituus $L = 1{,}00\,\text{km}$, valon nopeus tyhjiössä $c = 3{,}00 \cdot 10^8\,\text{m/s}$
+**Annettu:** ytimen taitekerroin $n_1 = 1{,}480$, kuoren taitekerroin $n_2 = 1{,}420$, kuidun pituus $L = 1{,}00\,\text{km}$, valon nopeus tyhjiössä $c = 3{,}00 \cdot 10^8\,\text{m/s}$
 **Kysytty:** siksakkia ja akselin suuntaisesti kulkevan valon saapumisaikojen ero $\Delta t$ nanosekunteina
 **Periaate:** Molemmat valot etenevät ytimessä samalla nopeudella $v = c : n_1$. Siksakkia kulkevan valon matka on kuitenkin pidempi. Kun säde osuu seinään rajakulmassa, se kulkee akseliin nähden kulmassa $90^\circ - \alpha_\text{r}$. Kun säde etenee akselin suunnassa matkan $\Delta x$, sen oma matka on $\Delta x : \sin\alpha_\text{r}$. Koko matka on siis $L : \sin\alpha_\text{r}$.
 **Kaava:** $$\begin{aligned} t_1 &= \frac{L}{v} \\ &= \frac{n_1 L}{c} \\ t_2 &= \frac{L}{v \sin\alpha_\text{r}} \\ &= \frac{n_1 L}{c \sin\alpha_\text{r}} \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \Delta t &= t_2 - t_1 \\ &= \frac{n_1 L}{c}\left(\frac{n_1}{n_2} - 1\right) \end{aligned}$$
 **Muunnokset:** $L = 1{,}00\,\text{km} = 1{,}00 \cdot 1000\,\text{m}$. Lopuksi $1\,\text{s} = 10^9\,\text{ns}$.
-**Sijoitus:** $$\begin{aligned} &\Delta t \\ &= \dfrac{1{,}480 \cdot 1000\,\text{m}}{3{,}00 \cdot 10^8\,\text{m/s}} \cdot \left(\dfrac{1{,}480}{1{,}460} - 1\right) \\ &= 4{,}933 \cdot 10^{-6}\,\text{s} \cdot 0{,}01370 \\ &= 6{,}758 \cdot 10^{-8}\,\text{s} \\ &= 67{,}58\,\text{ns} \end{aligned}$$
-**Vastaus:** $68\,\text{ns}$, kaksi merkitsevää numeroa, koska taitekertoimien erotus $1{,}480 - 1{,}460 = 0{,}020$ on kahden merkitsevän numeron tarkkuudella.
-**Järkevyys:** Siksakkia kulkevan valon matka on vain noin $1{,}4\,\%$ pidempi. Koko kulkuaika on noin $4{,}9\,\mu\text{s}$, joten ero on noin $1{,}4\,\%$ siitä eli kymmeniä nanosekunteja. Ero kasvaa matkan mukana, joten pitkillä yhteyksillä lyhyet pulssit venyisivät. Siksi tietoliikennekuiduissa ytimen ja kuoren taitekertoimien ero tehdään hyvin pieneksi.
+**Sijoitus:** $$\begin{aligned} &\Delta t \\ &= \dfrac{1{,}480 \cdot 1000\,\text{m}}{3{,}00 \cdot 10^8\,\text{m/s}} \cdot \left(\dfrac{1{,}480}{1{,}420} - 1\right) \\ &= 4{,}933 \cdot 10^{-6}\,\text{s} \cdot 0{,}04225 \\ &= 2{,}085 \cdot 10^{-7}\,\text{s} \\ &= 208{,}5\,\text{ns} \end{aligned}$$
+**Vastaus:** $2{,}1 \cdot 10^{2}\,\text{ns}$, kaksi merkitsevää numeroa, koska taitekertoimien erotus $1{,}480 - 1{,}420 = 0{,}060$ on kahden merkitsevän numeron tarkkuudella.
+**Järkevyys:** Siksakkia kulkevan valon matka on vain noin $4{,}2\,\%$ pidempi. Koko kulkuaika on noin $4{,}9\,\mu\text{s}$, joten ero on noin $4{,}2\,\%$ siitä eli noin kaksisataa nanosekuntia. Ero kasvaa matkan mukana, joten pitkillä yhteyksillä lyhyet pulssit venyisivät. Siksi tietoliikennekuiduissa ytimen ja kuoren taitekertoimien ero tehdään hyvin pieneksi.
 
 ## fy7-12-L3-03
 **Annettu:** lasin taitekerroin $n_1 = 1{,}50$, veden taitekerroin $n_2 = 1{,}33$, tulokulma $\alpha_1 = 60^\circ$
@@ -183,7 +183,7 @@ b) Valo taittuu normaalia kohti, ja taitekulma saadaan taittumislaista.
 **Kaava:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \varphi_\text{max} &= 90^\circ - \alpha_\text{r} \\ n_0 \sin\theta_\text{max} &= n_1 \sin\varphi_\text{max} \\ &= n_1 \cos\alpha_\text{r} \\ \theta_\text{max} &= \sin^{-1}\left(n_1 \cos\alpha_\text{r}\right) \\ &= \sin^{-1}\sqrt{n_1^2 - n_2^2} \end{aligned}$$
 **Muunnokset:** Ei tarvita: taitekertoimet ovat yksiköttömiä, ja kulmat ovat asteina.
 **Sijoitus:** Kuidulle B $\alpha_\text{r} = \sin^{-1}\dfrac{1{,}47}{1{,}50} = 78{,}52^\circ$, $\varphi_\text{max} = 90^\circ - 78{,}52^\circ = 11{,}48^\circ$ ja $\sin\theta_\text{max} = 1{,}50 \cdot \sin 11{,}48^\circ = 0{,}2985$, joten $\theta_\text{max} = 17{,}37^\circ$. Kuiduille A ja C lyhyemmällä kaavalla: $\theta_\text{max} = \sin^{-1}\sqrt{1{,}48^2 - 1{,}46^2} = \sin^{-1} 0{,}2425 = 14{,}03^\circ$ ja $\theta_\text{max} = \sin^{-1}\sqrt{1{,}46^2 - 1{,}45^2} = \sin^{-1} 0{,}1706 = 9{,}82^\circ$. Viiveluvut ovat A: $\dfrac{1{,}48}{1{,}46} - 1 = 0{,}0137$, B: $\dfrac{1{,}50}{1{,}47} - 1 = 0{,}0204$ ja C: $\dfrac{1{,}46}{1{,}45} - 1 = 0{,}0069$.
-**Vastaus:** kuidun B vastaanottokulma on $17{,}4^\circ$, kolme merkitsevää numeroa kuten taitekertoimet. Taitekertoimien erotus $n_1 - n_2 = 0{,}03$ on yhden merkitsevän numeron luku, joten tulos on herkkä taitekertoimien pyöristykselle. Kuiduille A ja C vastaanottokulmat ovat $14{,}0^\circ$ ja $9{,}8^\circ$.
+**Vastaus:** kuidun B vastaanottokulma on $17{,}3^\circ$, kolme merkitsevää numeroa kuten taitekertoimet. Raja $17{,}37^\circ$ pyöristetään alaspäin, koska suuremmassa kulmassa tuleva valo ei pysy ytimessä. Taitekertoimien erotus $n_1 - n_2 = 0{,}03$ on yhden merkitsevän numeron luku, joten tulos on herkkä taitekertoimien pyöristykselle. Kuiduille A ja C vastaanottokulmat ovat $14{,}0^\circ$ ja $9{,}8^\circ$.
 
 Kuidulla B taitekertoimien ero on suurin. Siksi sekä vastaanottokulma että viiveluku ($2{,}0\,\%$) ovat suurimmat: kuitu ottaa vastaan eniten valoa, mutta pulssi leviää eniten. Kuidulla C molemmat ovat pienimmät.
 **Järkevyys:** Tarkistus kuidulle B: kun säde on ytimessä kulmassa $11{,}48^\circ$ akseliin nähden, se osuu rajapintaan kulmassa $78{,}52^\circ$ eli juuri rajakulmassa. Lisäksi $1{,}50 \cdot \sin 11{,}48^\circ = 0{,}2985 = 1{,}00 \cdot \sin 17{,}37^\circ$. Vastaanottokulmat ovat pieniä, koska taitekertoimet ovat lähes yhtä suuret. Kuidulla B viive on $2{,}0\,\%$ ja kuidulla C vain $0{,}69\,\%$, eli noin kolmasosa.

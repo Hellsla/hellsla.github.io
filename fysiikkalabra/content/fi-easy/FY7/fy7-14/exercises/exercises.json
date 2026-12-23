@@ -399,8 +399,8 @@
     {
       "id": "fy7-14-L3-02",
       "level": 3,
-      "text": "Kameran objektiivissa on neljä erillistä lasilinssiä eli kahdeksan pintaa, joissa valo tulee ilmasta lasiin tai lasista ilmaan. Jokainen pinta on pinnoitettu niin, että se heijastaa $1{,}3\\,\\%$ siihen kohtisuoraan tulevasta valosta.\n\nOletetaan, että lasi ei ime valoa ja että kerran heijastunut valo ei enää pääse kennolle.\n\nKuinka monta prosenttia objektiiviin tulevasta valosta pääsee sen läpi?",
-      "answer": 90.0611,
+      "text": "Vanhassa kameran objektiivissa on neljä erillistä lasilinssiä eli kahdeksan pintaa, joissa valo tulee ilmasta lasiin tai lasista ilmaan. Pintoja ei ole pinnoitettu, ja jokainen niistä heijastaa $4{,}3\\,\\%$ siihen kohtisuoraan tulevasta valosta.\n\nOletetaan, että lasi ei ime valoa ja että kerran heijastunut valo ei enää pääse kennolle.\n\nKuinka monta prosenttia objektiiviin tulevasta valosta pääsee sen läpi?",
+      "answer": 70.36,
       "unit": "%",
       "tolerance": 0.02
     },

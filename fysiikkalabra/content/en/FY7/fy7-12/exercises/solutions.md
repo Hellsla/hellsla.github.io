@@ -49,14 +49,14 @@
 **Reasonableness:** Light travels $200\,\text{km}$ in a fibre in a millisecond, so half of that distance, $100\,\text{km}$, takes half a millisecond. The time is short, as it should be at the speed of light.
 
 ## fy7-12-L2-01
-**Given:** refractive index of the core $n_1 = 1.47$, critical angle at the boundary between the core and the cladding $\alpha_\text{r} = 82.0^\circ$
+**Given:** refractive index of the core $n_1 = 1.47$, critical angle at the boundary between the core and the cladding $\alpha_\text{r} = 75.0^\circ$
 **Find:** the refractive index $n_2$ of the cladding
 **Principle:** Light goes from the core into the cladding, and at the critical angle the angle of refraction is $90^\circ$. The law of refraction $n_1 \sin\alpha_\text{r} = n_2 \sin 90^\circ$ gives a relation between the critical angle and the refractive indices, and the refractive index of the cladding can be solved from it.
 **Formula:** $$\begin{aligned} n_1 \sin\alpha_\text{r} &= n_2 \sin 90^\circ \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ n_2 &= n_1 \sin\alpha_\text{r} \end{aligned}$$
 **Conversions:** Not needed: the refractive indices have no units, and the angle is in degrees.
-**Substitution:** $n_2 = 1.47 \cdot \sin 82.0^\circ = 1.47 \cdot 0.9903 = 1.456$
-**Answer:** $1.46$, three significant figures like the refractive index of the core $1.47$ and the angle $82.0^\circ$.
-**Reasonableness:** The refractive index of the cladding must be smaller than that of the core for total internal reflection to be possible, and a critical angle close to $90^\circ$ means that the refractive indices are almost equal. The result $1.46$ is slightly smaller than $1.47$, as it should be.
+**Substitution:** $n_2 = 1.47 \cdot \sin 75.0^\circ = 1.47 \cdot 0.9659 = 1.420$
+**Answer:** $1.42$, three significant figures like the refractive index of the core $1.47$ and the angle $75.0^\circ$.
+**Reasonableness:** The refractive index of the cladding must be smaller than that of the core for total internal reflection to be possible, and a critical angle this large means that the refractive indices are close to each other. The result $1.42$ is slightly smaller than $1.47$, as it should be.
 
 ## fy7-12-L2-02
 **Given:** angle of incidence on the short side face (the leg face) of the prism $\alpha = 45^\circ$, air outside the prism $n_2 = 1.00$
@@ -99,14 +99,14 @@
 **Reasonableness:** The critical angle is a little more than $45^\circ$, and at an angle of $45^\circ$ the radius would equal the depth. So the radius must be a little larger than $1.80\,\text{m}$, as in the result.
 
 ## fy7-12-L3-02
-**Given:** refractive index of the core $n_1 = 1.480$, refractive index of the cladding $n_2 = 1.460$, length of the fibre $L = 1.00\,\text{km}$, speed of light in a vacuum $c = 3.00 \cdot 10^8\,\text{m/s}$
+**Given:** refractive index of the core $n_1 = 1.480$, refractive index of the cladding $n_2 = 1.420$, length of the fibre $L = 1.00\,\text{km}$, speed of light in a vacuum $c = 3.00 \cdot 10^8\,\text{m/s}$
 **Find:** the difference $\Delta t$ between the arrival times of the light that zigzags and the light that travels along the axis, in nanoseconds
 **Principle:** Both travel in the core at the same speed $v = c : n_1$, but the path of the zigzagging light is longer. When the ray meets the wall at the critical angle, it travels at an angle of $90^\circ - \alpha_\text{r}$ to the axis. For each part $\Delta x$ of the distance along the axis, the ray's own path is $\Delta x : \sin\alpha_\text{r}$, so the whole path is $L : \sin\alpha_\text{r}$.
 **Formula:** $$\begin{aligned} t_1 &= \frac{L}{v} \\ &= \frac{n_1 L}{c} \\ t_2 &= \frac{L}{v \sin\alpha_\text{r}} \\ &= \frac{n_1 L}{c \sin\alpha_\text{r}} \\ \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \Delta t &= t_2 - t_1 \\ &= \frac{n_1 L}{c}\left(\frac{n_1}{n_2} - 1\right) \end{aligned}$$
 **Conversions:** $L = 1.00\,\text{km} = 1.00 \cdot 1000\,\text{m}$. At the end $1\,\text{s} = 10^9\,\text{ns}$.
-**Substitution:** $$\begin{aligned} &\Delta t \\ &= \dfrac{1.480 \cdot 1000\,\text{m}}{3.00 \cdot 10^8\,\text{m/s}} \cdot \left(\dfrac{1.480}{1.460} - 1\right) \\ &= 4.933 \cdot 10^{-6}\,\text{s} \cdot 0.01370 \\ &= 6.758 \cdot 10^{-8}\,\text{s} \\ &= 67.58\,\text{ns} \end{aligned}$$
-**Answer:** $68\,\text{ns}$, two significant figures, because the difference of the refractive indices $1.480 - 1.460 = 0.020$ is known to two significant figures.
-**Reasonableness:** The path of the zigzagging light is only about $1.4\,\%$ longer, and the whole travel time is about $4.9\,\mu\text{s}$, so the difference is about $1.4\,\%$ of that, that is tens of nanoseconds. The difference grows with the distance, so on long links short pulses would spread out. That is why in telecommunications fibres the difference between the refractive indices of the core and the cladding is made very small.
+**Substitution:** $$\begin{aligned} &\Delta t \\ &= \dfrac{1.480 \cdot 1000\,\text{m}}{3.00 \cdot 10^8\,\text{m/s}} \cdot \left(\dfrac{1.480}{1.420} - 1\right) \\ &= 4.933 \cdot 10^{-6}\,\text{s} \cdot 0.04225 \\ &= 2.085 \cdot 10^{-7}\,\text{s} \\ &= 208.5\,\text{ns} \end{aligned}$$
+**Answer:** $2.1 \cdot 10^{2}\,\text{ns}$, two significant figures, because the difference of the refractive indices $1.480 - 1.420 = 0.060$ is known to two significant figures.
+**Reasonableness:** The path of the zigzagging light is only about $4.2\,\%$ longer, and the whole travel time is about $4.9\,\mu\text{s}$, so the difference is about $4.2\,\%$ of that, that is about two hundred nanoseconds. The difference grows with the distance, so on long links short pulses would spread out. That is why in telecommunications fibres the difference between the refractive indices of the core and the cladding is made very small.
 
 ## fy7-12-L3-03
 **Given:** refractive index of the glass $n_1 = 1.50$, refractive index of the water $n_2 = 1.33$, angle of incidence $\alpha_1 = 60^\circ$
@@ -181,7 +181,7 @@
 **Formula:** $$\begin{aligned} \sin\alpha_\text{r} &= \frac{n_2}{n_1} \\ \varphi_\text{max} &= 90^\circ - \alpha_\text{r} \\ n_0 \sin\theta_\text{max} &= n_1 \sin\varphi_\text{max} \\ &= n_1 \cos\alpha_\text{r} \\ \theta_\text{max} &= \sin^{-1}\left(n_1 \cos\alpha_\text{r}\right) \\ &= \sin^{-1}\sqrt{n_1^2 - n_2^2} \end{aligned}$$
 **Conversions:** Not needed: the refractive indices are numbers without units, and the angles are in degrees.
 **Substitution:** For fibre B $\alpha_\text{r} = \sin^{-1}\dfrac{1.47}{1.50} = 78.52^\circ$, $\varphi_\text{max} = 90^\circ - 78.52^\circ = 11.48^\circ$ and $\sin\theta_\text{max} = 1.50 \cdot \sin 11.48^\circ = 0.2985$, so $\theta_\text{max} = 17.37^\circ$. For fibres A and C with the shorter formula: $\theta_\text{max} = \sin^{-1}\sqrt{1.48^2 - 1.46^2} = \sin^{-1} 0.2425 = 14.03^\circ$ and $\theta_\text{max} = \sin^{-1}\sqrt{1.46^2 - 1.45^2} = \sin^{-1} 0.1706 = 9.82^\circ$. The delay ratios are A: $\dfrac{1.48}{1.46} - 1 = 0.0137$, B: $\dfrac{1.50}{1.47} - 1 = 0.0204$ and C: $\dfrac{1.46}{1.45} - 1 = 0.0069$.
-**Answer:** the acceptance angle of fibre B is $17.4^\circ$, three significant figures like the refractive indices. The difference of the refractive indices $n_1 - n_2 = 0.03$ is a number of one significant figure, so the result is sensitive to the rounding of the refractive indices. For fibres A and C the acceptance angles are $14.0^\circ$ and $9.8^\circ$. For fibre B the difference of the refractive indices is the largest, and therefore both the acceptance angle and the delay ratio ($2.0\,\%$) are the largest: the fibre accepts the most light, but the pulse spreads the most. For fibre C both are the smallest.
+**Answer:** the acceptance angle of fibre B is $17.3^\circ$, three significant figures like the refractive indices. The limit $17.37^\circ$ is rounded down, because light arriving at a larger angle does not stay in the core. The difference of the refractive indices $n_1 - n_2 = 0.03$ is a number of one significant figure, so the result is sensitive to the rounding of the refractive indices. For fibres A and C the acceptance angles are $14.0^\circ$ and $9.8^\circ$. For fibre B the difference of the refractive indices is the largest, and therefore both the acceptance angle and the delay ratio ($2.0\,\%$) are the largest: the fibre accepts the most light, but the pulse spreads the most. For fibre C both are the smallest.
 **Reasonableness:** Check for fibre B: when the ray in the core is at the angle $11.48^\circ$ to the axis, it meets the boundary at the angle $78.52^\circ$, that is exactly at the critical angle, and $1.50 \cdot \sin 11.48^\circ = 0.2985 = 1.00 \cdot \sin 17.37^\circ$. The acceptance angles are small because the refractive indices are almost equal. For fibre B the delay is $2.0\,\%$ and for fibre C only $0.69\,\%$, that is about a third.
 
 ## fy7-12-L3-05

@@ -205,14 +205,14 @@ Se on odotettua. $\text{MgF}_2$:n taitekerroin $1{,}38$ on suurempi kuin $\sqrt{
 **Järkevyys:** Ensimmäinen tumma raita on paksuudella $$\begin{aligned} &589\,\text{nm} : (2 \cdot 1{,}33) \\ &= 221\,\text{nm} \end{aligned}$$, ja toinen on sen kaksinkertainen, koska peräkkäisten tummien raitojen välillä paksuus kasvaa aina saman verran, $\lambda : (2n)$. Paksuus on alle mikrometrin, kuten ohuelle kalvolle sopii.
 
 ## fy7-14-L3-02
-**Annettu:** kahdeksan pintaa, joista kukin heijastaa $1{,}3\,\%$ siihen tulevasta valosta; lasi ei ime valoa, eikä heijastunut valo palaa kennolle
+**Annettu:** kahdeksan pintaa, joista kukin heijastaa $4{,}3\,\%$ siihen tulevasta valosta; lasi ei ime valoa, eikä heijastunut valo palaa kennolle
 **Kysytty:** objektiivin läpi pääsevän valon osuus prosentteina
-**Periaate:** Valo ei katoa pinnoitteessa: se, mikä ei heijastu, menee pinnan läpi. Jokaisen pinnan läpi pääsee siksi $98{,}7\,\%$ siihen tulevasta valosta, sillä $100\,\% - 1{,}3\,\% = 98{,}7\,\%$. Seuraavaan pintaan tulee vain edellisen läpäissyt valo, joten osuudet kerrotaan keskenään kahdeksan kertaa.
+**Periaate:** Valo ei katoa pinnassa: se, mikä ei heijastu, menee pinnan läpi. Jokaisen pinnan läpi pääsee siksi $95{,}7\,\%$ siihen tulevasta valosta, sillä $100\,\% - 4{,}3\,\% = 95{,}7\,\%$. Seuraavaan pintaan tulee vain edellisen läpäissyt valo, joten osuudet kerrotaan keskenään kahdeksan kertaa.
 **Kaava:** $$\begin{aligned} I_1 &= (1 - R)I_0 \\ I_8 &= (1 - R)I_7 = \ldots \\ \frac{I_\text{läpi}}{I_0} &= (1 - R)^8 \end{aligned}$$
-**Muunnokset:** $R = 1{,}3\,\% = 0{,}013$. Lopuksi osuus kerrotaan sadalla prosenteiksi.
-**Sijoitus:** $\dfrac{I_\text{läpi}}{I_0} = (1 - 0{,}013)^8 = 0{,}987^8 = 0{,}9006 = 90{,}06\,\%$
-**Vastaus:** $90\,\%$, kaksi merkitsevää numeroa kuten heijastuva osuus $1{,}3\,\%$.
-**Järkevyys:** Arvio: kahdeksan pintaa heijastaa yhteensä noin $8 \cdot 1{,}3\,\% \approx 10\,\%$, joten läpi pääsee noin $90\,\%$. Ilman pinnoitteita jokainen pinta heijastaisi noin $4{,}26\,\%$, ja läpi pääsisi vain $(1 - 0{,}0426)^8 \approx 70{,}6\,\%$. Pinnoitteet lisäävät siis kennolle pääsevää valoa noin $19$ prosenttiyksikköä eli runsaan neljänneksen ($90{,}06 : 70{,}6 \approx 1{,}28$) ja vähentävät haamukuvia.
+**Muunnokset:** $R = 4{,}3\,\% = 0{,}043$. Lopuksi osuus kerrotaan sadalla prosenteiksi.
+**Sijoitus:** $\dfrac{I_\text{läpi}}{I_0} = (1 - 0{,}043)^8 = 0{,}957^8 = 0{,}7036 = 70{,}36\,\%$
+**Vastaus:** $70\,\%$, kaksi merkitsevää numeroa kuten heijastuva osuus $4{,}3\,\%$.
+**Järkevyys:** Jos kahdeksan pinnan häviöt vain laskettaisiin yhteen, läpi pääsisi $100\,\% - 8 \cdot 4{,}3\,\% \approx 66\,\%$. Oikea tulos on hieman suurempi, koska jokaiseen pintaan tulee vähemmän valoa kuin edelliseen. Jos pinnat olisi pinnoitettu niin, että jokainen heijastaisi vain $1{,}3\,\%$, läpi pääsisi $(1 - 0{,}013)^8 \approx 90\,\%$. Pinnoitteet lisäisivät siis kennolle pääsevää valoa noin $20$ prosenttiyksikköä eli runsaan neljänneksen ($90{,}06 : 70{,}36 \approx 1{,}28$) ja vähentäisivät haamukuvia.
 
 ## fy7-14-L3-03
 **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, voimakkaimmin heijastuvat aallonpituudet $\lambda_1 = 630\,\text{nm}$ ja $\lambda_2 = 450\,\text{nm}$, ei muita niiden välissä

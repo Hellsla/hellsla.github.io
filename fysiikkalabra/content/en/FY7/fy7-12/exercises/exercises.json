@@ -122,12 +122,12 @@
       "id": "fy7-12-L2-01",
       "level": 2,
       "core": true,
-      "text": "The refractive index of the core of an optical fibre is $1.47$, and the critical angle at the boundary between the core and the cladding is $82.0^\\circ$. What is the refractive index of the cladding?",
-      "answer": 1.4557,
+      "text": "The refractive index of the core of an optical fibre is $1.47$, and the critical angle at the boundary between the core and the cladding is $75.0^\\circ$. What is the refractive index of the cladding?",
+      "answer": 1.4199,
       "unit": "",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.2046, "feedback": "You used the cosine. Write the law of refraction at the critical angle: which angles appear in it?"}
+        {"value": 0.3805, "feedback": "You used the cosine. Write the law of refraction at the critical angle: which angles appear in it?"}
       ]
     },
     {
@@ -414,12 +414,12 @@
     {
       "id": "fy7-12-L3-02",
       "level": 3,
-      "text": "The refractive index of the core of an optical fibre is $1.480$ and that of the cladding $1.460$.\n\nA short light pulse is sent into the fibre. Some of the light travels along the axis of the fibre, and some travels in a zigzag so that it meets the boundary between the core and the cladding exactly at the critical angle.\n\nHow much later does the zigzagging light arrive at the end of a straight fibre $1.00\\,\\text{km}$ long than the light along the axis? The speed of light in a vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give the answer in nanoseconds.",
-      "answer": 67.5799,
+      "text": "The refractive index of the core of an optical fibre is $1.480$ and that of the cladding $1.420$.\n\nA short light pulse is sent into the fibre. Some of the light travels along the axis of the fibre, and some travels in a zigzag so that it meets the boundary between the core and the cladding exactly at the critical angle.\n\nHow much later does the zigzagging light arrive at the end of a straight fibre $1.00\\,\\text{km}$ long than the light along the axis? The speed of light in a vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give the answer in nanoseconds.",
+      "answer": 208.4507,
       "unit": "ns",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 5001, "feedback": "This is the whole travel time of the zigzag light. The question asks for the difference from the light along the axis."}
+        {"value": 5142, "feedback": "This is the whole travel time of the zigzag light. The question asks for the difference from the light along the axis."}
       ]
     },
     {
@@ -442,7 +442,7 @@
         "reasoning"
       ],
       "text": "The core of an optical fibre is glass, and it is surrounded by a cladding whose refractive index is slightly smaller. The fibre ends in a flat end face in air, whose refractive index is $1.00$.\n\nLight stays in the core only if it is totally internally reflected at the boundary between the core and the cladding. Therefore only light that meets the end face at an angle of incidence of at most $\\theta_\\text{max}$ stays in the core, when the angle of incidence is measured from the axis of the fibre. This is the acceptance angle of the fibre.\n\nThe table gives the refractive indices of three types of fibre (example data).\n\na) Calculate the acceptance angle $\\theta_\\text{max}$ of fibre B. First find the largest angle at which a ray travelling in the core can meet the boundary between the core and the cladding, and deduce from it what angle the ray makes with the axis. Then refract the ray at the end face.\n\nb) Calculate the acceptance angle also for fibres A and C.\n\nc) The larger the difference between the refractive indices of the core and the cladding, the more light the fibre accepts, but the more the pulse spreads over a long distance. Justify this by calculating for the three fibres the number $\\dfrac{n_1}{n_2} - 1$, which tells the relative delay of the zigzagging light compared with the light along the axis.\n\nGive the result of part a) in the answer field.",
-      "answer": 17.3673,
+      "answer": 17.04,
       "unit": "°",
       "tolerance": 0.02,
       "data": {
