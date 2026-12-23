@@ -72,7 +72,7 @@
         {
           "text": "Kasvihuonekaasut päästävät Auringon säteilyn läpi mutta hidastavat maanpinnan lämpösäteilyn poistumista.",
           "figure": "fy2-8/pick-pass",
-          "feedback": "Oikein: maanpinta lämpenee Auringon säteilystä ja lähettää lämpösäteilyä, jonka kasvihuonekaasut hidastavat. Jos lasketaan lämpötila, jossa Maa säteilisi avaruuteen yhtä paljon energiaa kuin se saa Auringosta eikä ilmakehä pidättäisi lämpösäteilyä, saadaan noin $-18\\,{}^\\circ\\text{C}$. Maanpinnan keskilämpötila on noin $+15\\,{}^\\circ\\text{C}$.",
+          "feedback": "Oikein: maanpinta lämpenee Auringon säteilystä ja lähettää lämpösäteilyä, jonka poistumista kasvihuonekaasut hidastavat. Jos lasketaan lämpötila, jossa Maa säteilisi avaruuteen yhtä paljon energiaa kuin se saa Auringosta eikä ilmakehä pidättäisi lämpösäteilyä, saadaan noin $-18\\,{}^\\circ\\text{C}$. Maanpinnan keskilämpötila on noin $+15\\,{}^\\circ\\text{C}$.",
           "correct": true
         }
       ]

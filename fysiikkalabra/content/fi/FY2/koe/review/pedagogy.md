@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c06b3089855f1094
+CONTENT-HASH: 4357f7192cb6de92
 
 ## Blocking
 - none
@@ -14,3 +14,4 @@ CONTENT-HASH: c06b3089855f1094
 - k7 d: the comparison now says what is compared with what (25/80 is about a third); all 6 points still earned.
 - Delta B 868: the question added to k5 b ('Miksi kaikkea ei saada talteen?') asks exactly what the 1 p criterion scores; the model answer answers it. Full exam not re-read.
 - B 886: the k3 d criterion now reads 'viime vuosikymmeninä', matching the model answer. Only this diff re-checked.
+- Delta B 897: k5 b's Find/Kysytty line now adds 'ja miksi kaikkea ei saada talteen', matching the task's second question, the model answer and the 1 p criterion. Only this line re-checked.

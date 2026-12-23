@@ -284,7 +284,7 @@ which is over $10$ times the uncertainty $40\,\text{kWh}$, and the ranges are fa
 **Reasonableness:** This is the same amount as the annual electricity consumption of about $12\,000$ detached houses, which is of the order of a large data centre.
 
 ### b)
-**Find:** where the electrical energy used by the servers ends up
+**Find:** where the electrical energy used by the servers ends up and why it is not possible to recover all of it
 **Principle:** Energy is conserved. A device that neither stores energy nor does work on its surroundings finally gives out the energy it takes in as heat.
 **Model answer:** The servers do not store energy and do not move anything significantly; processing information does not bind energy. So almost all of the electrical energy becomes heat in the circuits, and the heat has to be removed by cooling. Energy does not disappear but is transferred through the servers to the surroundings as heat. Part of the heat escapes into the air and the buildings, so not all of it can be recovered.
 

@@ -184,7 +184,7 @@
           "text": "Kirjoita kysymyksesi. Kirjoita kummankin lähteen lähdemerkintä ja kummankin lähteen luku. Kirjoita luvun suure ja yksikkö. Kerro kummastakin lähteestä, kuka sen on tehnyt ja julkaissut. Kerro myös, mihin tarkoitukseen lähde on tehty. Arvioi, miten tarkoitus voi näkyä julkaisussa. Vaikuttaako se siihen, mitä lukuja julkaisu esittää ja miten se ne esittää?",
           "criteria": [
             {
-              "text": "Molemmista lähteistä on lähdemerkintä. Sen avulla julkaisun voi löytää. Siinä ovat tekijä tai julkaisija, otsikko, julkaisuvuosi, verkko-osoite ja lukupäivä. Kummankin lähteen luku on kirjoitettu suureineen ja yksiköineen.",
+              "text": "Molemmista lähteistä on lähdemerkintä. Sen avulla julkaisun voi löytää. Siinä ovat tekijä tai julkaisija, otsikko, julkaisuvuosi, verkko-osoite ja lukupäivä. Kummankin lähteen luku on kirjoitettu suureineen ja yksikköineen.",
               "tag": "communication",
               "points": 1
             },
@@ -288,7 +288,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "Tulos on laskettu kummallakin luvulla yksiköineen. Tulosten erotus on esitetty."
+              "detail": "Tulos on laskettu kummallakin luvulla yksikköineen. Tulosten erotus on esitetty."
             },
             {
               "text": "Arvioi, kuinka suuri erotus on tulokseen, vertailuarvoon tai lähteen omaan vaihteluväliin verrattuna. Tai toteaa, ettei lähde kerro epävarmuutta. Päättelee, muuttaako ero johtopäätöstä.",

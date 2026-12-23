@@ -2085,3 +2085,21 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy8-12	content/fi/FY8/fy8-12/lesson.md	fe5f146a321015fb	5c3ca8c198128f09	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	en	fy8-12	content/en/FY8/fy8-12/lesson.md	fd3764aa95fedaeb	898fdc8693b0695b	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy8-12	content/fi-easy/FY8/fy8-12/lesson.md	c0c17e8762375f68	cefd84a8789f48dc	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi	fy2-1	content/fi/FY2/fy2-1/inquiry.json	d93f2c3d8553301f	f5b15cd79863ae0a	teacher B 888
+2026-12-23	fi	fy2-2	content/fi/FY2/fy2-2/inquiry.json	b52b1099d153ac50	9537363d0223aca1	teacher B 888, B 897
+2026-12-23	fi	fy2-3	content/fi/FY2/fy2-3/inquiry.json	0a8d7e8c2c98f27d	d18e63b7c091d626	teacher B 888, B 905; coordinator B 918, B 936 (B 910)
+2026-12-23	fi	fy2-8	content/fi/FY2/fy2-8/inquiry.json	8a0a08df8e0101d4	884854d0b2bc208e	teacher B 888; coordinator B 936 (B 910)
+2026-12-23	fi	fy2-8	content/fi/FY2/fy2-8/lesson.md	706309ba76d09e93	af0f91f0753ba310	teacher B 888; coordinator B 936 (B 910)
+2026-12-23	en	fy2-1	content/en/FY2/fy2-1/inquiry.json	0866b2e70cf2d17a	22ce8d165a6482f9	teacher B 888
+2026-12-23	en	fy2-2	content/en/FY2/fy2-2/inquiry.json	5400a4420d66e134	5e9a64f063655c1b	teacher B 888, B 897
+2026-12-23	en	fy2-3	content/en/FY2/fy2-3/inquiry.json	39b24eea03950948	181e5655c2671f3e	teacher B 888, B 905; coordinator B 918, B 936 (B 910)
+2026-12-23	en	fy2-8	content/en/FY2/fy2-8/inquiry.json	570940828b87ff71	aedb088ccbc7de60	teacher B 888; coordinator B 936 (B 910)
+2026-12-23	en	fy2-8	content/en/FY2/fy2-8/lesson.md	76e05016fc60bcf0	9f9d5260d2fff817	teacher B 888; coordinator B 936 (B 910)
+2026-12-23	fi-easy	fy2-1	content/fi-easy/FY2/fy2-1/inquiry.json	eba8e266febf931c	7022613e4bf66688	teacher B 888
+2026-12-23	fi-easy	fy2-2	content/fi-easy/FY2/fy2-2/inquiry.json	b7f29a9845b0b838	e47afa63f0eb35e0	teacher B 888, B 897
+2026-12-23	fi-easy	fy2-2	content/fi-easy/FY2/fy2-2/lesson.md	7db84aae0ccb48bf	76a848da6dd08ac1	teacher B 888, B 897
+2026-12-23	fi-easy	fy2-3	content/fi-easy/FY2/fy2-3/inquiry.json	d7182ab26e238f15	7481f5915c3e5d50	teacher B 888, B 905; coordinator B 918, B 936 (B 910)
+2026-12-23	fi-easy	fy2-8	content/fi-easy/FY2/fy2-8/inquiry.json	67f2a6970a10e9c7	261cb3c1c2793eb0	teacher B 888; coordinator B 936 (B 910)
+2026-12-23	fi-easy	fy2-8	content/fi-easy/FY2/fy2-8/lesson.md	33886b560a121b15	0400aacf546f75a9	teacher B 888; coordinator B 936 (B 910)
+2026-12-23	fi-easy	fy2-2	content/fi-easy/FY2/fy2-2/figures.json	bfbacadf0d3a9300	f78c30dcae0d196c	teacher B 897
+2026-12-23	fi	fy2-8	content/fi/FY2/fy2-8/exercises/exercises.json	e78cf6f2575abca0	0b9b3b4ad2deaecf	coordinator B 936 (B 910)

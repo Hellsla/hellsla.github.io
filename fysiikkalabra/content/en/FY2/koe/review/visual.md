@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 05189ac7de058b96
+CONTENT-HASH: 75bca501a4df2c0c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions fy2-k5 b — the Kysytty/Find line still names only where the energy ends up, not the added "why not all of it" (the model answer does answer it) — add it to the line.
+- none
 
 ## Checked
-- Delta: k5 b question and k7 d sentence; both wrap cleanly, no clipping or overflow seen.
-- Opened: koe-en-fy2-k5-390-1; k7-390-1, -2. Other captures (k3 unchanged, 1280) not opened.
+- Delta: fy2-k5 b Kysytty/Find line at 390 px (own captures, ?ratkaisut=1) wraps cleanly, no clipping or overflow. The earlier polish on this line is resolved.
+- Not re-opened: the rest of the exam; earlier findings carried over.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -77,8 +77,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Vertaa kahden laitteen energiamittareita ja kuvaajan suoria. Kumpi laite muuntaa energiaa nopeammin? Kumpi muuntaa enemmän?",
-      "howto": "Valitse laitteet A ja B valikoista. Säädä kummankin käyttöaikaa liukusäätimellä minuutin välein. Enimmäisaika on vuorokausi eli $1440\\,\\text{min}$. Energiamittarin kiekko pyörii sitä nopeammin, mitä suurempi laitteen teho on. Kuvaajassa on kummankin laitteen energia ajan funktiona. Yhtenäinen viiva päättyy laitteen käyttöaikaan, ja katkoviiva jatkaa samaa suoraa. Lukemissa energia on jouleina ja kilowattitunteina. Nopeus muuttaa vain kiekkojen pyörimistä.",
-      "model": "Laitteiden tehot ovat luvun taulukon tyypillisiä pyöristettyjä arvoja. Ne eivät ole minkään tietyn laitteen mittauksia. Tehot ovat: lamppu $10\\,\\text{W}$, televisio $80\\,\\text{W}$, jääkaappi $100\\,\\text{W}$, tosteri $1000\\,\\text{W}$, hiustenkuivain $1800\\,\\text{W}$, vedenkeitin $2000\\,\\text{W}$ ja sähkökiuas $8000\\,\\text{W}$. Malli olettaa, että laite käy koko käyttöajan tasaisella teholla. Todellinen jääkaappi käy vain osan ajasta. Kiukaan tai keittimen termostaatti katkaisee virran välillä. Energiamittarin kiekko pyörii samalla tavalla kuin vanhoissa sähkömittareissa: sama määrä kierroksia jokaista kilowattituntia kohti. Simulaation lukemat ovat mallin arvoja, eivät mittauksia.",
+      "howto": "Valitse laitteet A ja B valikoista. Säädä kummankin käyttöaikaa liukusäätimellä. Kun vedät säädintä, aika muuttuu 15 minuutin välein. Nuolinäppäimillä se muuttuu minuutin välein. Enimmäisaika on vuorokausi eli $1440\\,\\text{min}$. Energiamittarin kiekko pyörii sitä nopeammin, mitä suurempi laitteen teho on. Kuvaajassa on kummankin laitteen energia ajan funktiona. Yhtenäinen viiva päättyy laitteen käyttöaikaan, ja katkoviiva jatkaa samaa suoraa. Lukemissa energia on jouleina ja kilowattitunteina. Nopeus muuttaa vain kiekkojen pyörimistä.",
+      "model": "Laitteiden tehot ovat tyypillisiä pyöristettyjä arvoja. Ne eivät ole minkään tietyn laitteen mittauksia. Tehot ovat: lamppu $10\\,\\text{W}$, televisio $80\\,\\text{W}$, jääkaappi $100\\,\\text{W}$, tosteri $1000\\,\\text{W}$, hiustenkuivain $1800\\,\\text{W}$, vedenkeitin $2000\\,\\text{W}$ ja sähkökiuas $8000\\,\\text{W}$. Malli olettaa, että laite käy koko käyttöajan tasaisella teholla. Todellinen jääkaappi käy vain osan ajasta. Kiukaan tai keittimen termostaatti katkaisee virran välillä. Energiamittarin kiekko pyörii samalla tavalla kuin vanhoissa sähkömittareissa: sama määrä kierroksia jokaista kilowattituntia kohti. Simulaation lukemat ovat mallin arvoja, eivät mittauksia.",
       "calc": "Kun laite käy tasaisella teholla $P$ ajan $t$, se muuntaa energian $E = P\\,t$. Simulaatio muuntaa ensin minuutit sekunneiksi, $1\\,\\text{min} = 60\\,\\text{s}$. Kilowattitunnit saadaan sijoittamalla $1\\,\\text{kWh} = 3\\,600\\,000\\,\\text{J}$. Kuvaajan suoran kulmakerroin on teho. Energia kasvaa joka tunnissa määrän $P \\cdot 1\\,\\text{h}$."
     },
     {
@@ -454,7 +454,7 @@
           "feedback": "Laskit energian kilowattitunteina ja ajan tunteina. Silloin tulos on kilowatteina: $1{,}2\\,\\text{kWh} : 1{,}5\\,\\text{h} = 0{,}8\\,\\text{kW}$. Kysyttiin watteja, joten kerro 1000:lla."
         },
         {
-          "value": 13.3,
+          "value": 13.2,
           "feedback": "Jaoit wattitunteina annetun energian minuuteilla ($1200\\,\\text{Wh} : 90\\,\\text{min}$). Muuta aika tunneiksi, $90\\,\\text{min} = 1{,}5\\,\\text{h}$. Toinen tapa on muuttaa energia jouleiksi ja aika sekunneiksi."
         }
       ],
@@ -465,7 +465,7 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "5. Selitä ja siirrä",
-      "prompt": "Perhe haluaa pienentää sähkölaskuaan. Selitä, miksi pitää ottaa huomioon sekä laitteen teho että käyttöaika. Anna myös kaksi keinoa vähentää kulutusta.",
+      "prompt": "Perhe haluaa pienentää sähkölaskuaan. Selitä, miksi pitää ottaa huomioon sekä laitteen teho että käyttöaika. Anna myös kaksi keinoa vähentää kulutusta. Toisen keinon pitää koskea pientä laitetta, joka on päällä pitkään.",
       "criteria": [
         "Sanon, että energia on teho kertaa aika, $E = P\\,t$.",
         "Mainitsen, että laskun suuruus riippuu kWh-määrästä ja hinnasta.",
