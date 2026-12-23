@@ -65,7 +65,7 @@
         {
           "text": "Jäätä jää jäljelle, ja lämpötila on $0\\,{}^\\circ\\text{C}$.",
           "correct": true,
-          "feedback": "Mallin arvot tukevat tätä: vesi luovuttaa jäähtyessään $0\\,{}^\\circ\\text{C}$:seen $25{,}1\\,\\text{kJ}$, mikä riittää sulattamaan $75{,}3\\,\\text{g}$ jäätä. Jäätä jää jäljelle $24{,}7\\,\\text{g}$, ja koska jäätä ja vettä on yhtä aikaa, lämpötila on $0\\,{}^\\circ\\text{C}$. Kun veden lämpötila on vähintään $26{,}6\\,{}^\\circ\\text{C}$, kaikki jää sulaa; tasan $26{,}6\\,{}^\\circ\\text{C}$:ssa lopputila on $0\\,{}^\\circ\\text{C}$."
+          "feedback": "Mallin arvot tukevat tätä: vesi luovuttaa jäähtyessään $0\\,{}^\\circ\\text{C}$:seen $25{,}1\\,\\text{kJ}$, mikä riittää sulattamaan $75{,}3\\,\\text{g}$ jäätä. Jäätä jää jäljelle $24{,}7\\,\\text{g}$, ja koska jäätä ja vettä on yhtä aikaa, lämpötila on $0\\,{}^\\circ\\text{C}$."
         },
         {
           "text": "Jäätä jää jäljelle, ja lämpötila on hieman alle $0\\,{}^\\circ\\text{C}$, koska jää viilentää vettä.",

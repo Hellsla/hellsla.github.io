@@ -327,7 +327,7 @@ Yhteensä $Q = 21{,}32 \cdot 10^{9}\,\text{J}$, ja teho $P = \dfrac{21{,}32 \cdo
 ## fy3-16-L1-09
 **Annettu:** veden massa $m = 0{,}30\,\text{kg}$, lämpötila $100\,{}^\circ\text{C}$. Taulukosta (MAFY-taulukko, aineiden olomuodon muutokset, vesi) $r = 2260\,\text{kJ/kg}$.
 **Kysytty:** höyrystymiseen sitoutuva lämpö $Q$ kilojouleina
-**Periaate:** Vesi on jo kiehumispisteessä. Siksi sen lämpötila ei muutu. Kaikki lämpö kuluu olomuodon muutokseen. Ominaishöyrystymislämpö $r$ kertoo, kuinka paljon lämpöä tarvitaan yhden kilogramman höyrystämiseen. Lämpö otetaan keittolevyltä. Energia säilyy.
+**Periaate:** Vesi on jo kiehumispisteessä. Siksi sen lämpötila ei muutu. Kaikki lämpö kuluu olomuodon muutokseen. Ominaishöyrystymislämpö $r$ kertoo, kuinka paljon lämpöä tarvitaan yhden kilogramman höyrystämiseen. Lämpö otetaan keittolevyltä.
 **Kaava:** $Q = rm$
 **Muunnokset:** Ei tarvita. Luku $r$ on yksikössä $\text{kJ/kg}$ ja massa on kilogrammoina. Tulos tulee suoraan kilojouleina.
 **Sijoitus:** $Q = 2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0{,}30\,\text{kg} = 678\,\text{kJ}$

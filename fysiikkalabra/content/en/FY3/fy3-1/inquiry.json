@@ -113,7 +113,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Choose a celestial body and adjust the mass.",
-      "howto": "Follow the extension of the spring and the bar chart, in which the same mass has been weighed on all four celestial bodies. The red arrow shows the direction of the weight; for weights below $70\\,\\text{N}$ its length is not to scale.",
+      "howto": "Follow the extension of the spring and the bar chart, in which the same mass has been weighed on all four celestial bodies. The red arrow shows the direction of the weight; for weights below $20\\,\\text{N}$ its length is not to scale.",
       "model": "The readings are values of the model, which the simulation calculates from the formula: it assumes that the acceleration of free fall is constant at the surface of the celestial body."
     },
     {

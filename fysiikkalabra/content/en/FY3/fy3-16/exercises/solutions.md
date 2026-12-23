@@ -380,7 +380,7 @@ The real cooling power needed is greater than the calculated one, because additi
 ## fy3-16-L1-09
 **Given:** mass of the water $m = 0.30\,\text{kg}$, temperature $100\,{}^\circ\text{C}$; from the table (MAFY table, changes of state, water) $r = 2260\,\text{kJ/kg}$
 **Find:** the heat $Q$ taken by the vaporisation, in kilojoules
-**Principle:** The water is already at the boiling point, so its temperature does not change and all the heat goes into the change of state. The specific latent heat of vaporisation $r$ tells how much heat is needed to vaporise one kilogram. The heat is taken from the hob, so energy is conserved.
+**Principle:** The water is already at the boiling point, so its temperature does not change and all the heat goes into the change of state. The specific latent heat of vaporisation $r$ tells how much heat is needed to vaporise one kilogram. The heat is taken from the hob.
 **Formula:** $Q = rm$
 **Conversions:** Not needed: $r$ is in $\text{kJ/kg}$ and the mass in kilograms, so the result comes out directly in kilojoules.
 **Substitution:** $Q = 2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0.30\,\text{kg} = 678\,\text{kJ}$

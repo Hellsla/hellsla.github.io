@@ -55,7 +55,7 @@ $$
 ## fy3-7-L2-01
 **Annettu:** $P = 2{,}0\,\text{kW}$, kiehuvasta vedestä höyrystyvä massa $m = 0{,}50\,\text{kg}$, kaikki levyn energia siirtyy veteen; taulukosta $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** aika $t$ minuutteina
-**Periaate:** Vesi kiehuu jo, joten sen lämpötila ei nouse. Kaikki levyn energia $Pt$ kuluu höyrystämiseen, $Q = rm$. Häviöitä ei ole, joten energia säilyy ja $Pt = rm$.
+**Periaate:** Vesi kiehuu jo, joten sen lämpötila ei nouse. Kaikki levyn energia $Pt$ kuluu höyrystämiseen, $Q = rm$. Häviöitä ei ole, joten $Pt = rm$.
 **Kaava:** $$\begin{aligned} E &= Pt \\
 Q &= rm \\
 E &= Q \\
@@ -139,7 +139,7 @@ Arvio: höyrystämiseen tarvitaan pienelläkin massalla paljon energiaa, koska $
 ## fy3-7-L3-01
 **Annettu:** mehu (veden $c$) $m_1 = 0{,}35\,\text{kg}$, $T_1 = 25\,{}^\circ\text{C}$; jää $m_2 = 60\,\text{g}$, $T_0 = 0\,{}^\circ\text{C}$; ei lämpöhäviöitä; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** loppulämpötila $T$, kun kaikki jää on sulanut
-**Periaate:** Lämpöä ei siirry lasiin eikä ilmaan, joten energia säilyy. Mehun luovuttama lämpömäärä on yhtä suuri kuin jään sulamiseen ja sulamisveden lämmittämiseen kuluva lämpömäärä. Jää sulaa kokonaan, jos mehussa on tarpeeksi energiaa. Mehu luovuttaisi jäähtyessään $0\,{}^\circ\text{C}$:seen $36\,662{,}5\,\text{J}$, mutta sulaminen vaatii vain $20\,040\,\text{J}$.
+**Periaate:** Lämpöä ei siirry lasiin eikä ilmaan. Siksi mehun luovuttama lämpömäärä on yhtä suuri kuin jään sulamiseen ja sulamisveden lämmittämiseen kuluva lämpömäärä. Jää sulaa kokonaan, jos mehussa on tarpeeksi energiaa. Mehu luovuttaisi jäähtyessään $0\,{}^\circ\text{C}$:seen $36\,662{,}5\,\text{J}$, mutta sulaminen vaatii vain $20\,040\,\text{J}$.
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= cm_1(T_1 - T) \\
 Q_\text{vastaanotettu} &= sm_2 + cm_2(T - T_0) \\
@@ -344,7 +344,7 @@ s &= \dfrac{19\,910\,\text{J}}{0{,}100\,\text{kg}} \\
 ## fy3-7-L3-05
 **Annettu:** maito $M = 0{,}300\,\text{kg}$, $T_0 = 20{,}0\,{}^\circ\text{C}$, loppulämpötila $T = 65{,}0\,{}^\circ\text{C}$; höyry $100\,{}^\circ\text{C}$:ssa; ei lämpöhäviöitä; taulukosta $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ ja $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Kysytty:** a) tiivistyvän höyryn massa $m_\text{h}$ grammoina; b) vertailu: tarvittava $100\,{}^\circ\text{C}$:n veden massa
-**Periaate:** Kun häviöitä ei ole, energia säilyy. Maidon vastaanottama energia on yhtä suuri kuin höyryn luovuttama. Höyry luovuttaa energiaa kahdessa vaiheessa. Ensin se tiivistyy $100\,{}^\circ\text{C}$:n vedeksi ($Q = rm_\text{h}$). Sitten tiivistynyt vesi jäähtyy $100\,{}^\circ\text{C}$:sta loppulämpötilaan ($Q = cm_\text{h}\Delta T$).
+**Periaate:** Häviöitä ei ole. Siksi maidon vastaanottama energia on yhtä suuri kuin höyryn luovuttama. Höyry luovuttaa energiaa kahdessa vaiheessa. Ensin se tiivistyy $100\,{}^\circ\text{C}$:n vedeksi ($Q = rm_\text{h}$). Sitten tiivistynyt vesi jäähtyy $100\,{}^\circ\text{C}$:sta loppulämpötilaan ($Q = cm_\text{h}\Delta T$).
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{vastaanotettu} &= cM(T - T_0) \\
 Q_\text{luovutettu} &= rm_\text{h} \\

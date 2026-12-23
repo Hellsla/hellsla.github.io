@@ -897,7 +897,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Virhelähteet pienentävät tulosta samaan suuntaan, mikä sopii havaittuun eroon. Mittaus on hyvä määritys muutaman prosentin tarkkuudella. Sitä parantaisi esimerkiksi astian kansi, alkulämpötila, joka on yhtä paljon huoneen lämpötilan yläpuolella kuin loppulämpötila on sen alapuolella, tai jään kuivaaminen."
+       "detail": "Virhelähteet pienentävät tulosta samaan suuntaan, mikä sopii havaittuun eroon. Mittaus on hyvä määritys muutaman prosentin tarkkuudella. Sitä parantaisi esimerkiksi astian kansi, astian parempi eristäminen tai jään kuivaaminen."
       }
      ]
     }

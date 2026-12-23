@@ -897,7 +897,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "The sources of error make the result smaller in the same direction, which fits the observed difference. The measurement is a good determination to within a few per cent; it would be improved by, for example, a lid on the container, an initial temperature as far above room temperature as the final temperature is below it, or drying the ice."
+       "detail": "The sources of error make the result smaller in the same direction, which fits the observed difference. The measurement is a good determination to within a few per cent; it would be improved by, for example, a lid on the container, better insulation of the container or drying the ice."
       }
      ]
     }

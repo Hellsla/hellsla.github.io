@@ -69,7 +69,7 @@
         {
           "text": "Some ice is left, and the temperature is $0\\,{}^\\circ\\text{C}$.",
           "correct": true,
-          "feedback": "The values of the model support this: as the water cools to $0\\,{}^\\circ\\text{C}$ it gives out $25.1\\,\\text{kJ}$, which is enough to melt $75.3\\,\\text{g}$ of ice. $24.7\\,\\text{g}$ of ice is left, and because ice and water are present together, the temperature is $0\\,{}^\\circ\\text{C}$. When the temperature of the water is at least $26.6\\,{}^\\circ\\text{C}$, all the ice melts; at exactly $26.6\\,{}^\\circ\\text{C}$ the final state is $0\\,{}^\\circ\\text{C}$."
+          "feedback": "The values of the model support this: as the water cools to $0\\,{}^\\circ\\text{C}$ it gives out $25.1\\,\\text{kJ}$, which is enough to melt $75.3\\,\\text{g}$ of ice. $24.7\\,\\text{g}$ of ice is left, and because ice and water are present together, the temperature is $0\\,{}^\\circ\\text{C}$."
         },
         {
           "text": "Some ice is left, and the temperature is slightly below $0\\,{}^\\circ\\text{C}$, because the ice cools the water.",

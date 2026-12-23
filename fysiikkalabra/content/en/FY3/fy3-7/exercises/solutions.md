@@ -55,7 +55,7 @@ $$
 ## fy3-7-L2-01
 **Given:** $P = 2.0\,\text{kW}$, mass vaporised from boiling water $m = 0.50\,\text{kg}$, all the energy from the hotplate goes into the water; from the table $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** the time $t$ in minutes
-**Principle:** The water is already boiling, so its temperature does not rise and all the energy $Pt$ from the hotplate is used for vaporisation, $Q = rm$. Energy is conserved when there are no losses, so $Pt = rm$.
+**Principle:** The water is already boiling, so its temperature does not rise and all the energy $Pt$ from the hotplate is used for vaporisation, $Q = rm$. There are no losses, so $Pt = rm$.
 **Formula:** $$\begin{aligned} E &= Pt \\
 Q &= rm \\
 E &= Q \\
@@ -137,7 +137,7 @@ Estimate: vaporisation needs a lot even for a small mass because $r$ is large, a
 ## fy3-7-L3-01
 **Given:** juice (the $c$ of water) $m_1 = 0.35\,\text{kg}$, $T_1 = 25\,{}^\circ\text{C}$; ice $m_2 = 60\,\text{g}$, $T_0 = 0\,{}^\circ\text{C}$; no heat losses; from the table $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** the final temperature $T$ when all the ice has melted
-**Principle:** Energy is conserved when no heat passes to the glass or the air: the quantity of heat the juice gives out equals the quantity used to melt the ice and warm the meltwater. The ice melts completely if the juice has enough energy: cooling to $0\,{}^\circ\text{C}$ it would give out $36\,662.5\,\text{J}$, but melting needs only $20\,040\,\text{J}$.
+**Principle:** No heat passes to the glass or the air, so the quantity of heat the juice gives out equals the quantity used to melt the ice and warm the meltwater. The ice melts completely if the juice has enough energy: cooling to $0\,{}^\circ\text{C}$ it would give out $36\,662.5\,\text{J}$, but melting needs only $20\,040\,\text{J}$.
 **Formula:** $$\begin{aligned} Q_\text{out} &= Q_\text{received} \\
 Q_\text{out} &= cm_1(T_1 - T) \\
 Q_\text{received} &= sm_2 + cm_2(T - T_0) \\
@@ -349,7 +349,7 @@ Comparison: if the same energy $19.9\,\text{kJ}$ cooled the liquid, the temperat
 ## fy3-7-L3-05
 **Given:** milk $M = 0.300\,\text{kg}$, $T_0 = 20.0\,{}^\circ\text{C}$, final temperature $T = 65.0\,{}^\circ\text{C}$; steam at $100\,{}^\circ\text{C}$; no heat losses; from the table $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** a) the mass $m_\text{s}$ of steam that condenses, in grams; b) for comparison: the mass of water at $100\,{}^\circ\text{C}$ needed
-**Principle:** Energy is conserved when there are no losses: the energy absorbed by the milk equals the energy given out by the steam. The steam gives out energy in two stages: as it condenses into water at $100\,{}^\circ\text{C}$ ($Q = rm_\text{s}$) and then as the condensed water cools from $100\,{}^\circ\text{C}$ to the final temperature ($Q = cm_\text{s}\Delta T$).
+**Principle:** There are no losses, so the energy absorbed by the milk equals the energy given out by the steam. The steam gives out energy in two stages: as it condenses into water at $100\,{}^\circ\text{C}$ ($Q = rm_\text{s}$) and then as the condensed water cools from $100\,{}^\circ\text{C}$ to the final temperature ($Q = cm_\text{s}\Delta T$).
 **Formula:** $$\begin{aligned} Q_\text{out} &= Q_\text{received} \\
 Q_\text{received} &= cM(T - T_0) \\
 Q_\text{out} &= rm_\text{s} \\
