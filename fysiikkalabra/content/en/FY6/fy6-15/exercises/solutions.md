@@ -271,7 +271,7 @@ The cable therefore heats up much more than it was designed to withstand, and th
 **Conversions:** $R_\text{body} = 1.5 \cdot 1000\,\Omega = 1500\,\Omega$ and $R_\text{sh} = 30 \cdot 1000\,\Omega = 30\,000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
 **Substitution:** $I = \dfrac{230\,\text{V}}{1500\,\Omega + 30\,000\,\Omega} = \dfrac{230\,\text{V}}{31\,500\,\Omega} = 0.007302\,\text{A} = 7.3\,\text{mA}$
 **Answer:** $7.3\,\text{mA}$, two significant figures like the resistance of the body $1.5\,\text{k}\Omega$.
-**Reasonableness:** Without shoes the current would be $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, over the limit for the danger of ventricular fibrillation. Shoes and a dry floor reduce the current below the let-go threshold $10\,\text{mA}$, but the current is felt, because it is over the threshold of perception $0.5\,\text{mA}$.
+**Reasonableness:** Without shoes the current would be $230\,\text{V} : 1500\,\Omega \approx 150\,\text{mA}$, over the limit for the danger of ventricular fibrillation. Shoes and a dry floor reduce the current below the let-go threshold $10\,\text{mA}$, but the current is felt, because it is over the threshold of perception $0.5\,\text{mA}$. The limit is only indicative, and for some people it is lower.
 
 A wet floor, a damaged shoe or touching a tap or an earthed device at the same time would bypass the shoes completely, so shoes are not protection.
 
