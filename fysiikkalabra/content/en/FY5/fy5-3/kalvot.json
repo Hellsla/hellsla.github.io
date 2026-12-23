@@ -5,7 +5,9 @@
   "wheel_r": "30/2",
   "wheel_T": "2*pi*30/2/0.45",
   "wheel_C": "2*pi*30/2",
-  "wheel_min": "2*pi*30/2/0.45/60"
+  "wheel_min": "2*pi*30/2/0.45/60",
+  "half_v4": "2*pi*2/4",
+  "half_v2": "2*pi*2/2"
  },
  "slides": [
   {
@@ -25,7 +27,7 @@
    "id": "kiekko",
    "title": "A puck on a string on ice",
    "poster": "fy5-3/release",
-   "notes": "Start. Before cutting ask: which way does the velocity point right now? Change the radius and the period."
+   "notes": "Start. Do not cut the string yet: the prediction is on the next slide. Ask what happens to the velocity arrow as the puck goes round: its length stays the same, its direction changes. Change the radius and the period."
   },
   {
    "type": "ennusta",
@@ -227,19 +229,12 @@
      ],
      "f": "f2"
     }
-   ],
-   "right": [
-    {
-     "fig": "kalvo/two-radii",
-     "crop": "74 30 494 336",
-     "f": "f2"
-    }
    ]
   },
   {
    "type": "pohdi",
    "id": "reunalla",
-   "title": "Eetu in the middle, Aino at the edge: whose speed is greater?",
+   "title": "Eetu (A) near the centre, Aino (B) at the edge: whose speed is greater?",
    "left": [
     {
      "p": "A roundabout turns once in $4.0\\,\\text{s}$. Eetu stands $1.0\\,\\text{m}$ from the centre, Aino $2.0\\,\\text{m}$ from it.",
@@ -259,6 +254,18 @@
     {
      "img": "pics/fy5/playground-carousel.webp",
      "alt": "A red playground roundabout.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "kaksisade",
+   "title": "Same period, twice the radius",
+   "left": [
+    {
+     "fig": "kalvo/two-radii",
+     "crop": "74 30 494 336",
      "f": false
     }
    ]
@@ -337,9 +344,9 @@
   {
    "type": "kokeile",
    "id": "sade",
-   "title": "Double the radius. What happens to the speed?",
-   "poster": "fy5-3/two-radii",
-   "notes": "Keep $T$ the same and change $r$: $1.0\\,\\text{m}$ → $2.0\\,\\text{m}$. Ask for a prediction before changing it."
+   "title": "Halve the period. What happens to the speed?",
+   "poster": "fy5-3/release",
+   "notes": "Keep $r = 2.0\\,\\text{m}$ the same and change $T$: $4\\,\\text{s}$ → $2\\,\\text{s}$. Ask for a prediction before changing it. The speed goes from ${n:half_v4:3}\\,\\text{m/s}$ to ${n:half_v2:3}\\,\\text{m/s}$, so it doubles."
   },
   {
    "type": "esimerkki",
