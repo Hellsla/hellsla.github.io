@@ -1,15 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: a3b763dc9fd95116
+VERDICT: FAIL
+CONTENT-HASH: 67f1391882d20ac0
 
 ## Blocking
+- [Major] inquiry.json, stage "siirto" (Apply to a new situation), mistake feedback for 183.5 m, 390 px — the unbroken chain `$60\,\text{km/h} = 60 \cdot 1000\,\text{m} : 3600\,\text{s} \approx 16.7\,\text{m/s}$.` is wider than the card: the "s" of the final unit is cut in half and the period is lost — the student reads a truncated unit in the line that corrects a unit error — break the maths into two formulas, e.g. "Convert first: $60\,\text{km/h} = 60 \cdot 1000\,\text{m} : 3600\,\text{s}$, which is about $16.7\,\text{m/s}$."
 
 ## Polish
-- [Minor] lesson.md, kinetic-energy derivation paragraph — a very long block at 390 px (seen again) — split it before the ramp sentences.
-- [Minor] sim running, h_max label — carried over, not re-checked: crosses the ramp edge near the cart — move it clear.
+(none)
 
 ## Checked
-- Delta: commit bf6e2e4f03 text changes for this lesson and language.
-- Own element capture at 390 px of the changed theory paragraph: $9.81 m/s$ with the decimal mark of the language renders, sentence reads well, no overflow.
+- Delta: opening-question feedback, spring-gun question, 60 km/h transfer task (hints, solution, mistake feedback), hero alt text.
+- fig-1-390, theory-1280-1, open-ennusta-1280-1, open-tarkista-1280-2 and -3.
+- Own 390 px captures: correct-answer feedback, spring-gun card, whole transfer card, mistake feedback at 3x. The rest renders cleanly; no KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 3 · Finnish 4 · accessibility 4
