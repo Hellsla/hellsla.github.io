@@ -16,6 +16,6 @@
  "kuorma": "load",
  "Voimalaitos siirtää tehon 80 MW jännitteellä 110 kV voimajohtoa pitkin kaupunkiin; johtimien yhteinen resistanssi on 5,0 ohmia.": "A power station transmits a power of 80 MW at a voltage of 110 kV along a power line to a town; the total resistance of the wires is 5.0 ohms.",
  "voimalaitos": "power station",
- "kaupunki": "town",
+ "kaupunki": "city",
  "Siirtojännite U on johtimien välinen jännite, mutta kummankin johtimen resistanssin yli on vain RI/2, pieni osa siirtojännitteestä.": "The transmission voltage U is the voltage between the wires, but across the resistance of each wire there is only RI/2, a small part of the transmission voltage."
 }

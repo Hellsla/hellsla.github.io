@@ -85,7 +85,7 @@
 
     {"type": "esimerkki", "id": "esim1", "title": "A magnet's field with a compass", "box": "Example 1", "cols": "c46", "pen": false,
      "left": [
-       {"p": "The horizontal component of the Earth's field is $14\\,\\mu\\text{T}$. A magnet is brought east of the compass, south pole $\\text{S}$ towards the compass. The needle turns $30^\\circ$ towards the east.", "f": false},
+       {"p": "The horizontal component of the Earth's field is $14\\,\\mu\\text{T}$. A magnet is brought east of the compass, south pole $\\text{S}$ towards the compass. The needle turns $30^\\circ$ towards the east. In the figure $\\text{P}$ is north.", "f": false},
        {"p": "**a)** How large is the magnet's field at the compass?", "f": false},
        {"p": "**b)** How large is the total horizontal field?", "f": false}
      ],

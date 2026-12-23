@@ -65,7 +65,7 @@
      "right": [{"fig": "kalvo/law", "f": false}],
      "notes": "If the flux changes steadily, the voltage is constant and written $e$. The direction is discussed in the chapter Lenz's law and eddy currents."},
 
-    {"type": "teoria", "id": "kuvaaja", "pen": false, "title": "The voltage is the slope of the flux graph", "cols": "c46",
+    {"type": "teoria", "id": "kuvaaja", "pen": false, "title": "The voltage depends on the slope of the flux graph", "cols": "c46",
      "left": [
        {"p": "A coil ($N = 10$) passes through a region of field.", "f": false},
        {"p": "$\\Delta\\Phi : \\Delta t$ is the **slope** of the graph $(t, \\Phi)$.", "f": "e"},
