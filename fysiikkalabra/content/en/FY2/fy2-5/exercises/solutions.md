@@ -30,14 +30,14 @@
 **Reasonableness:** Roughly $10\,000\,\text{kg} \cdot 30\,\tfrac{\text{MJ}}{\text{kg}} = 300\,000\,\text{MJ}$. The energy for one hour at a power plant is large, because about ten tonnes of fuel are used.
 
 ## fy2-5-L1-04
-**Given:** milled peat, mass $m = 400\,\text{kg}$ and heat of combustion $H = 10\,\tfrac{\text{MJ}}{\text{kg}}$
-**Find:** the energy $E$ released, in megajoules
-**Principle:** When peat burns, its chemical energy is released, and the energy is the product of the heat of combustion and the mass.
-**Formula:** $E = Hm$
-**Conversions:** Not needed: the mass is already in kilograms.
-**Substitution:** $E = 10\,\tfrac{\text{MJ}}{\text{kg}} \cdot 400\,\text{kg} = 4000\,\text{MJ}$
-**Answer:** $4000\,\text{MJ}$, or $4.0 \cdot 10^3\,\text{MJ}$, two significant figures like the heat of combustion $10\,\tfrac{\text{MJ}}{\text{kg}}$.
-**Reasonableness:** The heat of combustion of peat is small, so a hundred kilograms gives only $1000\,\text{MJ}$. Four times the mass gives four times the energy, $4000\,\text{MJ}$.
+**Given:** petrol, mass $m_\text{p} = 1.0\,\text{kg}$ and heat of combustion $H_\text{p} = 43\,\tfrac{\text{MJ}}{\text{kg}}$; heat of combustion of milled peat $H_\text{m} = 10\,\tfrac{\text{MJ}}{\text{kg}}$
+**Find:** the mass of milled peat $m_\text{m}$ in kilograms
+**Principle:** The same energy has to be released from both fuels, and the energy released in burning is the product of the heat of combustion and the mass.
+**Formula:** $E = Hm$, so $H_\text{m} m_\text{m} = H_\text{p} m_\text{p}$ and $m_\text{m} = \dfrac{H_\text{p} m_\text{p}}{H_\text{m}}$
+**Conversions:** Not needed: the mass is already in kilograms, and the heats of combustion have the same unit.
+**Substitution:** $m_\text{m} = \dfrac{43\,\tfrac{\text{MJ}}{\text{kg}} \cdot 1.0\,\text{kg}}{10\,\tfrac{\text{MJ}}{\text{kg}}} = 4.3\,\text{kg}$
+**Answer:** $4.3\,\text{kg}$, two significant figures like the data.
+**Reasonableness:** The heat of combustion of peat is only about a quarter of that of petrol, so about four times as much peat is needed. Check: $10\,\tfrac{\text{MJ}}{\text{kg}} \cdot 4.3\,\text{kg} = 43\,\text{MJ}$.
 
 ## fy2-5-L1-05
 **Given:** nuts, energy content $e = 24\,\tfrac{\text{MJ}}{\text{kg}}$ and mass $m = 0.040\,\text{kg}$
@@ -135,7 +135,7 @@ $$. With an efficiency of $35\,\%$ we get $35\,\%$ of that, $35\,\text{MW}$, whi
 ## fy2-5-L1-06
 **Find:** what the heat of combustion of petrol $H = 43\,\tfrac{\text{MJ}}{\text{kg}}$ tells
 **Principle:** The heat of combustion is the energy released per unit of mass when a fuel burns, so its unit $\text{MJ/kg}$ is energy divided by mass. It is not a temperature, and energy is not created from nothing: chemical energy is transformed into heat and light.
-**Model answer:** When one kilogram of petrol burns, an energy of $43\,\text{MJ}$ is released. Two kilograms release twice as much, $$
+**Model answer:** Burning one kilogram of petrol releases $43\,\text{MJ}$ of energy. Two kilograms release twice as much, $$
 \begin{aligned}
 E &= Hm \\
 &= 43\,\tfrac{\text{MJ}}{\text{kg}} \cdot 2.0\,\text{kg} \\
@@ -235,21 +235,19 @@ A drop in efficiency increases the consumption, because the same useful energy h
 
 ## fy2-5-L3-05
 **Given:** the useful energy of the year $E_\text{useful} = 36\,000\,\text{MJ}$; from the table wood $H = 15\,\tfrac{\text{MJ}}{\text{kg}}$, $\eta = 0.70$; pellets $H = 17\,\tfrac{\text{MJ}}{\text{kg}}$, $\eta = 0.85$; oil $H = 40.6\,\tfrac{\text{MJ}}{\text{kg}}$, $\eta = 0.90$
-**Find:** the difference of the masses of wood and pellets $\Delta m = m_\text{wood} - m_\text{pellet}$ in kilograms; also the mass of each fuel and the consumption of pellets at efficiency $0.75$
+**Find:** the difference of the masses of wood and pellets $\Delta m = m_\text{wood} - m_\text{pellet}$ in kilograms; also the mass of each fuel
 **Principle:** A model: the energy released from the fuel is $E_\text{in} = Hm$, and only the share $\eta$ of it becomes useful energy, $E_\text{useful} = \eta H m$. The smaller the heat of combustion and the efficiency, the larger the mass. The model is simple: the efficiency of the boiler is assumed to stay constant.
 **Formula:** $E_\text{in} = Hm$ and $\eta = \dfrac{E_\text{useful}}{E_\text{in}}$, so $E_\text{useful} = \eta H m$ and $m = \dfrac{E_\text{useful}}{\eta H}$; $\Delta m = m_\text{wood} - m_\text{pellet} = \dfrac{E_\text{useful}}{\eta_\text{wood} H_\text{wood}} - \dfrac{E_\text{useful}}{\eta_\text{pellet} H_\text{pellet}}$
-**Conversions:** Not needed: the energy is in megajoules and the heats of combustion in megajoules per kilogram. The percentages as ratios are $70\,\% = 0.70$, $85\,\% = 0.85$, $90\,\% = 0.90$ and $75\,\% = 0.75$.
-**Substitution:** $m_\text{wood} = \dfrac{36\,000\,\text{MJ}}{0.70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pellet} = \dfrac{36\,000\,\text{MJ}}{0.85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ and $m_\text{oil} = \dfrac{36\,000\,\text{MJ}}{0.90 \cdot 40.6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. The difference is $\Delta m = \dfrac{36\,000\,\text{MJ}}{0.70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0.85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg} - 2491\,\text{kg} = 938\,\text{kg}$. At efficiency $0.75$ the pellets used are $m_\text{pellet}' = \dfrac{36\,000\,\text{MJ}}{0.75 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2824\,\text{kg}$.
+**Conversions:** Not needed: the energy is in megajoules and the heats of combustion in megajoules per kilogram. The percentages as ratios are $70\,\% = 0.70$, $85\,\% = 0.85$ and $90\,\% = 0.90$.
+**Substitution:** $m_\text{wood} = \dfrac{36\,000\,\text{MJ}}{0.70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg}$, $m_\text{pellet} = \dfrac{36\,000\,\text{MJ}}{0.85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 2491\,\text{kg}$ and $m_\text{oil} = \dfrac{36\,000\,\text{MJ}}{0.90 \cdot 40.6\,\tfrac{\text{MJ}}{\text{kg}}} = 985\,\text{kg}$. The difference is $\Delta m = \dfrac{36\,000\,\text{MJ}}{0.70 \cdot 15\,\tfrac{\text{MJ}}{\text{kg}}} - \dfrac{36\,000\,\text{MJ}}{0.85 \cdot 17\,\tfrac{\text{MJ}}{\text{kg}}} = 3429\,\text{kg} - 2491\,\text{kg} = 938\,\text{kg}$.
 **Answer:** in the answer box, the result of part b), $940\,\text{kg}$.
 
 a) The wood used is $3400\,\text{kg}$, the pellets $2500\,\text{kg}$ and the oil $990\,\text{kg}$.
 
 b) About $940\,\text{kg}$ more wood than pellets is used, two significant figures like the data $36\,000\,\text{MJ}$.
 
-c) The consumption of pellets rises at efficiency $0.75$ to $2800\,\text{kg}$, that is $330\,\text{kg}$ more: when the efficiency drops, part of the energy released goes to losses and more fuel is needed for the same useful energy.
-
-d) The least oil is used, because its heat of combustion is more than twice that of wood and pellets ($40.6 : 15 = 2.7$), while the efficiencies are of the same order of magnitude ($0.90$ and $0.70$); the heat of combustion determines the order of magnitude of the mass.
-**Reasonableness:** An estimate without losses: wood $36\,000 : 15 = 2400\,\text{kg}$ and pellets $36\,000 : 17 = 2120\,\text{kg}$. The efficiencies increase these to $2400 : 0.70 = 3430\,\text{kg}$ and $2120 : 0.85 = 2490\,\text{kg}$, which agrees with the result. The mass for the pellet boiler grows by a factor of $2824\,\text{kg} : 2491\,\text{kg} = 1.13$, and $0.85 : 0.75 = 1.13$, as it should.
+c) The least oil is used, because its heat of combustion is more than twice that of wood and pellets ($40.6 : 15 = 2.7$), while the efficiencies are of the same order of magnitude ($0.90$ and $0.70$); the heat of combustion determines the order of magnitude of the mass.
+**Reasonableness:** An estimate without losses: wood $36\,000 : 15 = 2400\,\text{kg}$ and pellets $36\,000 : 17 = 2120\,\text{kg}$. The efficiencies increase these to $2400 : 0.70 = 3430\,\text{kg}$ and $2120 : 0.85 = 2490\,\text{kg}$, which agrees with the result.
 
 ## fy2-5-L2-08
 **Find:** the order of the fuels by the energy $E$ released, from smallest to greatest

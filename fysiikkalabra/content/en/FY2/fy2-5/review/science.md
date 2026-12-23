@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 644cf015613dcfed
+CONTENT-HASH: ce4c90cf5ab84824
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY2/fy2-5/inquiry.json:83 — the prompt says "heating value" while the correct feedback and the lesson say "heat of combustion"; one term throughout would be cleaner (glossary term).
+None.
 
 ## Checked
-- Delta: Prediction 2 now asks only which number is larger per kilogram: 2200 kJ / 0.100 kg = 22 MJ/kg > 15 MJ/kg, recomputed; exactly one correct option ("The chocolate's number is larger"), both distractors really wrong, their feedback gives the right conversion.
-- The correct option's feedback keeps the guardrail distinction (label = energy the body can use; heat of combustion = energy released in burning) and that fuels are compared by heat of combustion.
-- Removed sentence in the chocolate investigation text: the distinction is still taught in lesson.md:242, the investigation solution (inquiry.json:194), the explain criterion (:208) and the concept check (:355-368).
-- Same physics and numbers as the Finnish version.
+- Delta: The "prior" item is split in two with nothing lost: the joule is credited to its own chapter and 1 kWh = 3.6 MJ to the chapter on power, where it is derived (1000 W · 3600 s).
+- Hint of the unit task: same chapter reference; 43 MJ : 3.6 = 11.9 kWh.
+- Explain model answer recomputed: 17 · 10 = 170 MJ, 43 · 10 = 430 MJ, ratio 2.5; the corrected loss sentence (with the flue gases and to the surroundings) names both paths rightly.
+- Food and fuel prompt: 22 MJ/kg "works out" from the label is right, since labels give energy per 100 g; it agrees with the third option's feedback, and one option is correct.
+- Hash the same at the start and the end.

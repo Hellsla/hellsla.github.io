@@ -40,7 +40,13 @@ for f in (SRC / "docs/lops2019").glob("*.txt"): shutil.copy(f, T / "docs/lops201
 shutil.copytree(SRC / "content/fi/FY3/fy3-2", T / "content/fi/FY3/fy3-2", ignore=shutil.ignore_patterns("carry.tsv"))
 (T / "docs").mkdir(exist_ok=True); shutil.copy(SRC / "docs/visual-baseline.tsv", T / "docs")   # fy3-2 is published under the visual baseline (2026-10-31)   # its carries name commits of the real history
 shutil.copytree(SRC / "lessons/FY3/fy3-2", T / "lessons/FY3/fy3-2", ignore=shutil.ignore_patterns("__pycache__"))
-(T / "tests/sims").mkdir(parents=True); shutil.copy(SRC / "tests/sims/fy3-2.json", T / "tests/sims")
+# the real fy3-2 page links to two other pages of the site: chapter fy3-1 (Pohjatiedot) and the course's routine page; the copy needs their sources
+shutil.copytree(SRC / "content/fi/FY3/fy3-1", T / "content/fi/FY3/fy3-1", ignore=shutil.ignore_patterns("carry.tsv"))
+shutil.copytree(SRC / "lessons/FY3/fy3-1", T / "lessons/FY3/fy3-1", ignore=shutil.ignore_patterns("__pycache__"))
+for lang in ("fi", "en", "fi-easy"):   # a template's reviews cover its three language files
+    shutil.copytree(SRC / f"content/{lang}/FY3/rutiinit", T / f"content/{lang}/FY3/rutiinit", dirs_exist_ok=True)
+shutil.copytree(SRC / "rutiinit/FY3", T / "rutiinit/FY3"); shutil.copy(SRC / "rutiinit/yksikot.json", T / "rutiinit")
+(T / "tests/sims").mkdir(parents=True); shutil.copy(SRC / "tests/sims/fy3-2.json", T / "tests/sims"); shutil.copy(SRC / "tests/sims/fy3-1.json", T / "tests/sims")
 ENV = {**os.environ, "FYSIIKKALABRA_ROOT": str(T), "CLAUDE_CONFIG_DIR": str(T / ".claude-config")}
 
 
@@ -163,6 +169,12 @@ for n in ("science", "pedagogy", "visual"): (L / f"review/{n}.md").write_text(f"
 for n in ("science", "pedagogy", "visual"): (src / f"review/{n}.md").write_text(f"VERDICT: PASS\nCONTENT-HASH: {fy3_hash}\n\n## Blocking\n")   # visual too since 2026-11-12: its real PASS carries over teacher-approved figures (review/carry.tsv), which the copy has no history to re-derive
 fy3_ex_hash = run("reviews.py", "hash", "fy3-2", "--exercises")[1].strip()   # its real PASS carries over a split and core marks (visual too) the copy has no history for
 for n in ("science", "pedagogy", "visual"): (src / f"exercises/review/{n}.md").write_text(f"VERDICT: PASS\nCONTENT-HASH: {fy3_ex_hash}\n\n## Blocking\n")
+other = T / "content/fi/FY3/fy3-1"   # fy3-1 is published by stand-in reports too: only its page's existence matters (the link)
+for folder, flag in ((other, []), (other / "exercises", ["--exercises"])):
+    if flag and not folder.is_dir(): continue
+    h1 = run("reviews.py", "hash", "fy3-1", *flag)[1].strip()
+    (folder / "review").mkdir(parents=True, exist_ok=True)
+    for n in ("science", "pedagogy", "visual"): (folder / f"review/{n}.md").write_text(f"VERDICT: PASS\nCONTENT-HASH: {h1}\n\n## Blocking\n")
 code, out = run("build.py")
 site = T / "site"
 expect("site build publishes fy4-1 with its assets", code == 0 and (site / "fy4-1.html").is_file() and all((site / p).is_file() for p in ("sims/fy4/fy4-1/sim.js", "sims/fy4/fy4-1/sim.css", "pics/fy4/kalteva-taso.svg")), out)

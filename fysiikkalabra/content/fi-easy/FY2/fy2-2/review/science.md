@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 03ad264fc835e129
+CONTENT-HASH: 2121973ce5b5e19d
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:314 (the "Akun energia on kasvanut" distractor's feedback) — "(lopulta kaikki lämpöenergiaa)" says all of it, but the right option's feedback and the first distractor's feedback both say "lähes kaikki". Some light leaves through the window, for example, so "lähes kaikki" is the accurate wording. Fix: "(lopulta lähes kaikki lämpöenergiaa)".
-- inquiry.json:ketju-lampo (solution, Järkevyys) — "Se sopii voimalaitosketjuun" is still a statement, not a check. The real checks are that $60 + 2 + 4 = 66\,\text{MJ}$ equals $100 - 34\,\text{MJ}$, and that the largest loss is at the power plant. Suggest: "Summa on sama kuin $100\,\text{MJ} - 34\,\text{MJ}$, ja suurin hukka syntyy voimalaitoksessa, kuten sähköntuotannossa yleensä."
+- lang/fi-easy.json:663 (s_salama; shared with the other languages if they say the same) — the average flash is 1,0 GJ, but the stated range "noin 1–5 GJ" puts the average at its lowest value — give a range on both sides of the average, or say only that the energy varies a lot.
+- exit-ticket.json:3 — "Kotitalous käyttää 50 MJ" gives no time; the day appears only in the question that follows — write "Kotitalous käyttää vuorokaudessa 50 MJ".
 
 ## Checked
-- Diff 1 (ketju-lampo Järkevyys): only the last sentence changed. The numbers $60 + 2 + 4 = 66\,\text{MJ}$ and $100 - 34 = 66\,\text{MJ}$ agree, so the answer stays correct.
-- Diff 2 (the battery distractor's feedback): the physics is correct. The decrease in the battery's chemical energy equals the total increase of the forms it converts into: light, sound and lämpöenergia. This states energy conservation properly and replaces the earlier wording, which named only lämpöenergia. The distractor is still wrong, and exactly one option is still correct.
-- Diff 3 (lesson.md Joule): one sentence about the lesson's aims was removed. The physics is unchanged: 1 J is about lifting a $0{,}1\,\text{kg}$ apple by 1 m ($0{,}98\,\text{J}$), and the tikapuut figure still says the same.
-- The figures in the diff context were approved by the teacher, and their numbers are unchanged since my earlier pass.
-- The content hash was the same at the start and at the end (`03ad264fc835e129`, `--lang fi-easy`).
+- Delta only: lesson.md:72, the paragraph before the scale figure; the rest stands as passed in the previous report.
+- The new text is right: a ratio of two energies takes one division, and the condition (same unit) is now stated where it is used. The removed condition (very different magnitudes) was not needed and did not fit the example, whose ratio is about 3.
+- Recomputed: 32 MJ : 10 MJ = 3,2 ≈ 3; the self-check after the figure 1600 MJ : 10 MJ = 160.
+- Consistent with the self-check, the summary, the conclusion's model answer, the 2,2 MJ : 300 kJ check and the transfer task, which all convert to one unit before dividing.
+- Same claim as the Finnish lesson's paragraph.
+- Hash the same at the start and the end.

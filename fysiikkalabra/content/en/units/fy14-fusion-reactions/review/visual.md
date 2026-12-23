@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e3bdb9f52ca06fbd
+CONTENT-HASH: 076f5a9db3695f3e
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] unit.md, inquiry.json (model answer, check feedback) — at 390 px "250 000" breaks into "250 / 000" in the model answer and the feedback — use a non-breaking space in the number.
+- none
 
 ## Checked
-- Delta `HEAD~1..HEAD` (622ebf2e); hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), outside requests blocked.
-- Viewed: model answer, misconception paragraph, check feedback; the reworded nuclei/molecules sentences read clearly. No KaTeX error or horizontal overflow.
+- Delta, round 2; capture stamp matches the hash.
+- fx-3-390-1, fx-3-390-2, fx-3-1280: the energy-scales chart, buttons and sources load again; "Where the numbers come from" wraps between operators, nothing clipped.
+- src-360.png: the same list at 360 px, nothing clipped.
 
-## Scores
+## Scores (not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

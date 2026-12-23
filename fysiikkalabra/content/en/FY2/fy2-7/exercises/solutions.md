@@ -286,7 +286,7 @@ The loss is not the disappearance of energy: electrical energy is converted into
 About $4\,\%$ of the sent energy is lost in the electricity grid, and that is why a high voltage, which reduces the current, reduces the loss.
 
 ## fy2-7-L3-04
-**Given:** from the table, the loss powers: external walls $2.4\,\text{kW}$, upper floor $1.5\,\text{kW}$, windows $1.8\,\text{kW}$; reductions $50\,\%$, $60\,\%$ and $40\,\%$; loss of the district heating network $9.0\,\%$ of the sent energy; time $t = 5000\,\text{h}$
+**Given:** from the table, the loss powers: external walls $2.4\,\text{kW}$, roof (top-floor ceiling) $1.5\,\text{kW}$, windows $1.8\,\text{kW}$; reductions $50\,\%$, $60\,\%$ and $40\,\%$; loss of the district heating network $9.0\,\%$ of the sent energy; time $t = 5000\,\text{h}$
 **Find:** the energy that the best improvement saves at the heating plant in megawatt-hours; the justification of the choice
 **Principle:** An improvement reduces the loss power by a certain share, and energy is obtained from power and time. The saving of the house is heat that has arrived. The loss of the network is calculated from the sent energy, so the saving of the heating plant is the saving of the house divided by the efficiency.
 **Formula:** $\Delta P = r\, P_\text{loss}$, $\Delta E_\text{house} = \Delta P\, t$ and $\eta = \dfrac{E_\text{arrived}}{E_\text{sent}}$, so $\Delta E_\text{plant} = \dfrac{\Delta E_\text{house}}{\eta} = \dfrac{r\, P_\text{loss}\, t}{\eta}$
@@ -354,21 +354,21 @@ A greater power requires a greater current, and the loss grows faster than the c
 $$ matches the sum $42.09\,\text{MWh}$.
 
 ## fy2-7-L1-09
-**Given:** energy fed into the grid $E_\text{in} = 500\,\text{kWh}$; loss $4.0\,\%$ of the energy fed in; conversion from the MAFY table (Yksikkömuunnoksia, energy/work, kilowatt-hour) $1\,\text{kWh} = 3.6 \cdot 10^{6}\,\text{J}$
+**Given:** energy fed into the grid $E_\text{sent} = 500\,\text{kWh}$; loss $4.0\,\%$ of the energy fed in; conversion from the MAFY table (Yksikkömuunnoksia, energy/work, kilowatt-hour) $1\,\text{kWh} = 3.6 \cdot 10^{6}\,\text{J}$
 **Find:** the energy lost $E_\text{loss}$ in megajoules
 **Principle:** The loss is a given share of the energy fed into the grid. We first calculate it in kilowatt-hours and then convert it to joules.
-**Formula:** $p = \dfrac{E_\text{loss}}{E_\text{in}}$, so $E_\text{loss} = p\, E_\text{in}$
+**Formula:** $p = \dfrac{E_\text{loss}}{E_\text{sent}}$, so $E_\text{loss} = p\, E_\text{sent}$
 **Conversions:** $4.0\,\% = 0.040$ and $1\,\text{kWh} = 3.6 \cdot 10^{6}\,\text{J} = 3.6\,\text{MJ}$.
 **Substitution:** $E_\text{loss} = 0.040 \cdot 500\,\text{kWh} = 20\,\text{kWh}$ and $20\,\text{kWh} \cdot 3.6\,\tfrac{\text{MJ}}{\text{kWh}} = 72\,\text{MJ}$
 **Answer:** $72\,\text{MJ}$, two significant figures like the loss percentage $4.0\,\%$. The conversion factor is from the MAFY table (Yksikkömuunnoksia); the conversion $1\,\text{kWh} = 3.6\,\text{MJ}$ is exact, and the answer is accepted within about $\pm 4\,\%$.
 **Reasonableness:** One kilowatt-hour is $3.6\,\text{MJ}$, so $20\,\text{kWh}$ is about $20 \cdot 4 = 80\,\text{MJ}$ reduced a little. The result $72\,\text{MJ}$ fits.
 
 ## fy2-7-L2-09
-**Given:** energy fed into each network $E_\text{in} = 250\,\text{MWh}$; the loss shares are read from the figure
+**Given:** energy fed into each network $E_\text{sent} = 250\,\text{MWh}$; the loss shares are read from the figure
 **Find:** the difference of the losses $\Delta E$ in megawatt-hours
 **Principle:** The loss is a share of the energy fed into the network. We calculate the loss of each network and subtract the loss of the electricity grid from that of the district heating network.
 **Reading the graph:** From the flow of the electricity grid $4\,\%$ branches off as a loss, and from the flow of the district heating network $9\,\%$. The energy fed in is $100\,\%$ in both, so the shares can be used directly.
-**Formula:** $E_\text{loss} = p\, E_\text{in}$ and $\Delta E = E_\text{loss,dh} - E_\text{loss,el}$, so $\Delta E = (p_\text{dh} - p_\text{el})\, E_\text{in}$
+**Formula:** $E_\text{loss} = p\, E_\text{sent}$ and $\Delta E = E_\text{loss,dh} - E_\text{loss,el}$, so $\Delta E = (p_\text{dh} - p_\text{el})\, E_\text{sent}$
 **Conversions:** $9\,\% = 0.09$ and $4\,\% = 0.04$.
 **Substitution:** $\Delta E = (0.09 - 0.04) \cdot 250\,\text{MWh} = 0.05 \cdot 250\,\text{MWh} = 12.5\,\text{MWh}$
 **Answer:** $\Delta E \approx 13\,\text{MWh}$ (calculated $12.5\,\text{MWh}$), two significant figures, because the percentages in the figure, $9\,\%$ and $4\,\%$, are rounded to whole percent.
@@ -408,4 +408,4 @@ In addition: a) The consumption is $262\,\text{MW}$, about $2.3\,\%$ more than t
 
 **Answer:** $10^{10}\,\text{J}$.
 
-**Reasonableness:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits an ordinary flat. The joule is a small unit: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes tens of gigajoules.
+**Reasonableness:** With the extremes $0.25\ldots0.9\,\text{kW}$ the energy is $7.9\cdot10^{9}\ldots2.8\cdot10^{10}\,\text{J}$, always the same order of magnitude $10^{10}\,\text{J}$. The result $4380\,\text{kWh}$ is a few thousand kilowatt-hours, which suits a large flat. The joule is a small unit: $1\,\text{kWh}$ is already $3.6\,\text{MJ}$, so a year takes tens of gigajoules.

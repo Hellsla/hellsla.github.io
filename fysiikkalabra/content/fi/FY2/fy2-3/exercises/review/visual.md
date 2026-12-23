@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f58cfb84f6a1e680
-SCOPE: delta added-exercise from 369ef5d3748a18e2 base 16be6589b711
+CONTENT-HASH: 0fbda99ec5a99dc2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-3-L2-09 last reason feedback — 'J s' as a unit and 'ihminen on lämpöteholtaan ... hehkulampun veroinen' reads clumsily — write $\text{J}\cdot\text{s}$ and 'ihmisen keskiteho on suunnilleen yhden kirkkaan hehkulampun teho'.
+- none
 
 ## Checked
-- fy2-3-open-exercises-L2-1280-7.png (L2-09 solution, fraction, answer box, reasonableness block); task text, choices and reasons read from the packet.
+- 390 px: the outboard-motor card with task text ($5,0$ hv, $1$ hv) and its page (published solution below); hv upright, thin space, no overflow, 0 KaTeX errors.
+- Source diff: hv in Annettu; order-of-magnitude instruction is clear; no "hp" left in the fy2-3 folders.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 87770d9985fee848
+CONTENT-HASH: 5bf39d7196130bed
 
 ## Blocking
-- Ei ole.
+None.
 
 ## Polish
-- p-1, p-3, p-6 (fi): oikea vaihtoehto on selvästi pisin.
-- Oikea vaihtoehto on toisena 6 tehtävässä 12:sta, neljäntenä ei kertaakaan.
-- Sama kuva toistuu (fy8-1/kuvaaja-ab, fy8-3/levels-task).
-- p-4 (fi) "suurienergisimmän fotonin" on raskas; p-6:n otsikko ei vastaa kysymystä; p-22:n (931,2) ja p-27:n palautteiden sanamuodot kömpelöitä; p-13 (fi-easy) orbitaalinimet vaikeita; p-26:n "noin 200 MeV" vastaa laskettua arvoa 216 MeV vain suuruusluokkana.
+- p-20 (approved wording): giving "slope = h/e" leaves only h = ek to the student. A later version could give the model eU_k ≈ hf and let the student infer the slope.
 
-## Checked
-- Delta (git diff origin/main, fi ja fi-easy): kahdessa virhepalautteessa "joulina" -> "jouleina". Muoto on oikea, palaute nimeää yhä virheen ja korjauksen.
-- Virhearvot, vastaukset ja kuvat ennallaan.
+Delta 2026-12-23 (S1/F1). Tarkistettu p-26:n vaihtoehdon "Noin 0,9 MeV" palaute (git diff origin/main), muu pankki ennallaan. Virke on ymmärrettävä, "kasvu" viittaa selvästi nukleonia kohti laskettuun kasvuun, ja palaute ohjaa seuraavaan vaiheeseen (kerro nukleonien lukumäärällä) samalla tasolla kuin muut palautteet. Sisältö vastaa fi-easy- ja en-versioita. Polish: en-version "the energy must be multiplied by all of them" on kömpelö (parempi: "the increase must be multiplied by the number of nucleons"). Ei Blocking-löydöksiä.

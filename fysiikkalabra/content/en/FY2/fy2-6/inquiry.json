@@ -54,7 +54,7 @@
         {
           "text": "Wind power, because a lot of new wind turbines have been built.",
           "figure": "fy2-6/opt-wind",
-          "feedback": "Wind power was the second largest, and its share is growing fast, but it was not the largest. Compare the bars in the table in the Investigate step."
+          "feedback": "Wind power was the second largest, and its share is growing fast, but it was not the largest. Compare the numbers in the table in the Investigate step."
         },
         {
           "text": "Nuclear power, because it runs steadily almost all year.",
@@ -65,7 +65,7 @@
         {
           "text": "Hydropower, because Finland has a lot of rivers and lakes.",
           "figure": "fy2-6/opt-hydro",
-          "feedback": "Hydropower produces a significant amount, but Finnish rivers are fairly gentle and low-lying, so its share remains below nuclear and wind power. Compare the bars in the Investigate step."
+          "feedback": "Hydropower produces a significant amount, but Finnish rivers are fairly gentle and low-lying, so its share remains below nuclear and wind power. Compare the numbers in the table in the Investigate step."
         },
         {
           "text": "Fossil fuels, because they are cheap and easy to transport.",
@@ -151,7 +151,7 @@
         "hints": [
           "Production must match consumption at every moment: the sum of the powers of all sources equals consumption.",
           "The power of the other sources is the part of consumption that nuclear and wind power do not cover.",
-          "$$\n\\begin{aligned}\nP_\\text{m} &= 13.1\\,\\text{GW} - 4.3\\,\\text{GW} \\\\\n&- 0.4\\,\\text{GW}\n\\end{aligned}\n$$."
+          "$$\n\\begin{aligned}\nP_\\text{other} &= 13.1\\,\\text{GW} - 4.3\\,\\text{GW} \\\\\n&- 0.4\\,\\text{GW}\n\\end{aligned}\n$$."
         ],
         "mistakes": [
           {
@@ -167,7 +167,7 @@
             "feedback": "This is the figure for Monday, when the wind blew well. Calculate in the same way from the Thursday row."
           }
         ],
-        "solution": "**Given:** consumption on Thursday $P_\\text{cons} = 13.1\\,\\text{GW}$, power of nuclear power $P_\\text{n} = 4.3\\,\\text{GW}$ and power of wind power $P_\\text{t} = 0.4\\,\\text{GW}$ (from the table)\n\n**Find:** the power $P_\\text{m}$ of the other ways of producing electricity in gigawatts\n\n**Principle:** Electricity cannot be stored in the grid, so production must match consumption at every moment: the sum of the powers of all sources is the power of consumption. The part that nuclear and wind power do not produce must be produced in other ways.\n\n**Formula:** $P_\\text{cons} = P_\\text{n} + P_\\text{t} + P_\\text{m}$, so $$\n\\begin{aligned}\nP_\\text{m} &= P_\\text{cons} \\\\\n&- P_\\text{n} - P_\\text{t}\n\\end{aligned}\n$$\n\n**Conversions:** Not needed: all powers are in gigawatts.\n\n**Substitution:** $$\n\\begin{aligned}\nP_\\text{m} &= 13.1\\,\\text{GW} - 4.3\\,\\text{GW} \\\\\n&- 0.4\\,\\text{GW} \\\\\n&= 8.4\\,\\text{GW}\n\\end{aligned}\n$$\n\n**Answer:** $8.4\\,\\text{GW}$, to one decimal place like the powers in the table, because the difference is as precise as the numbers it is calculated from.\n\n**Reasonableness:** The result is smaller than consumption, as it should be. On Monday the same calculation gives only $$\n\\begin{aligned}\n&11.3\\,\\text{GW} - 4.3\\,\\text{GW} - 6.4\\,\\text{GW} \\\\\n&= 0.6\\,\\text{GW}\n\\end{aligned}\n$$, so the other power plants had to raise their power many times over on Thursday, because the wind died down."
+        "solution": "**Given:** consumption on Thursday $P_\\text{cons} = 13.1\\,\\text{GW}$, power of nuclear power $P_\\text{n} = 4.3\\,\\text{GW}$ and power of wind power $P_\\text{wind} = 0.4\\,\\text{GW}$ (from the table)\n\n**Find:** the power $P_\\text{other}$ of the other ways of producing electricity in gigawatts\n\n**Principle:** Electricity cannot be stored in the grid, so production must match consumption at every moment: the sum of the powers of all sources is the power of consumption. The part that nuclear and wind power do not produce must be produced in other ways.\n\nIn the figure the height of a bar is the consumption, and the top part is what nuclear and wind power do not cover.\n\n<svg data-fig=\"fy2-6/week\"></svg>\n\n**Formula:** $P_\\text{cons} = P_\\text{n} + P_\\text{wind} + P_\\text{other}$, so $$\n\\begin{aligned}\nP_\\text{other} &= P_\\text{cons} \\\\\n&- P_\\text{n} - P_\\text{wind}\n\\end{aligned}\n$$\n\n**Conversions:** Not needed: all powers are in gigawatts.\n\n**Substitution:** $$\n\\begin{aligned}\nP_\\text{other} &= 13.1\\,\\text{GW} - 4.3\\,\\text{GW} \\\\\n&- 0.4\\,\\text{GW} \\\\\n&= 8.4\\,\\text{GW}\n\\end{aligned}\n$$\n\n**Answer:** $8.4\\,\\text{GW}$, to one decimal place like the powers in the table, because the difference is as precise as the numbers it is calculated from.\n\n**Reasonableness:** The result is smaller than consumption, as it should be. On Monday the same calculation gives only $$\n\\begin{aligned}\n&11.3\\,\\text{GW} - 4.3\\,\\text{GW} - 6.4\\,\\text{GW} \\\\\n&= 0.6\\,\\text{GW}\n\\end{aligned}\n$$, so the other power plants had to raise their power many times over on Thursday, because the wind died down."
       }
     },
     {
@@ -385,7 +385,7 @@
         "I justify the choice of base load by the fact that its production is predictable.",
         "I mention at least one environmental effect of each."
       ],
-      "model": "The unit power of a nuclear power plant is large (Olkiluoto 3 about $1600\\,\\text{MW}$), and it runs steadily at almost rated power, so its annual production is large. A wind turbine is smaller (about $5\\,\\text{MW}$) and its power varies with the wind, so its average power is only a part of its rated power. Neither can be adjusted quickly: adjusting nuclear power is slow and you cannot add wind. Nuclear power is suitable as base load, because its production is steady and predictable. Wind power produces no carbon dioxide in use, and nuclear power produces radioactive waste, which must be stored safely."
+      "model": "The unit power of a nuclear power plant is large (Olkiluoto 3 about $1600\\,\\text{MW}$), and it runs steadily at almost rated power, so its annual production is large. A wind turbine is smaller (about $5\\,\\text{MW}$) and its power varies with the wind, so its average power is only a part of its rated power. Neither is suited to increasing production quickly: a nuclear plant usually runs at steady power, and a wind turbine cannot give more than the wind provides. Nuclear power is suitable as base load, because its production is steady and predictable. Wind power produces no carbon dioxide in use, and nuclear power produces radioactive waste, which must be stored safely."
     },
     {
       "id": "lahtolippu",

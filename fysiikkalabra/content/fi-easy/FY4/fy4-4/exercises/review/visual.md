@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f6f315cf70435af8
+CONTENT-HASH: aca89470ffe02a4c
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta: added order-of-magnitude exercise fy4-4-L2-10. Opened in content/fi-easy/FY4/fy4-4/review/shots/: fy4-4-open-exercises-L2-1280-13 and -14 (task choices, reasons, feedback, opened solution at 1280 px).
-- Formulas render cleanly, aligned chains, answer box and Järkevyys block set apart, unit LaTeX with thin spaces, decimal comma, no clipping. Hash unchanged at the end.
+- Delta: the changed sentence(s) in the worked solution fy4-4-L2-10. Easy-Finnish sentences are short and clear.
+- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
+- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

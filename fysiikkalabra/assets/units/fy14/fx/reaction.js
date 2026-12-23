@@ -25,6 +25,10 @@ window.FX.reaction = (el, d, A) => {
   A.data(el.getAttribute('data-src')).then(build).catch((e) => root.append(h('p', { class: 'fx-note' }, 'The data could not be loaded (' + e + ').')));
   const p3 = (v) => { const e = Math.floor(Math.log10(Math.abs(v))); const m = v / 10 ** e; return m.toFixed(2) + ' \\cdot 10^{' + e + '}'; };
   const g3 = (v) => (v >= 100 ? v.toFixed(0) : v >= 10 ? v.toFixed(1) : v.toFixed(2));
+  // A long inline formula of a source note as several formulas cut before =, : and \cdot, so a phone wraps between
+  // them (work queue 5d; same text, only the $ boundaries differ).
+  const wrapMath = (s) => s.replace(/\$([^$]+)\$/g, (m, x) => (x.length < 40 ? m : '$' + x.split(/ (?==|:|\\cdot )/).join('$ ${}') + '$'));
+
 
   function build(data) {
     const part = d.part || 'both', idp = el.id + '-';
@@ -211,7 +215,7 @@ window.FX.reaction = (el, d, A) => {
       const chart = h('div', { class: 'fx-sc', role: 'img' });
       const say = h('p', { class: 'fx-sc-say', 'aria-live': 'polite', hidden: d.scales_compare === false });
       const how = h('details', { class: 'fx-rx-why' }, h('summary', {}, 'Where the numbers come from'),
-        h('ul', { class: 'fx-sc-src' }, items.map((it) => h('li', {}, h('strong', {}, it.label + ': '), h('span', { html: it.how }), h('span', { class: 'fx-note fx-sc-cite' }, ' Source: ' + it.source)))));
+        h('ul', { class: 'fx-sc-src' }, items.map((it) => h('li', {}, h('strong', {}, it.label + ': '), h('span', { html: wrapMath(it.how) }), h('span', { class: 'fx-note fx-sc-cite' }, ' Source: ' + it.source)))));
       root.append(...(d.scales_title === false ? [] : [h('h4', { class: 'fx-rx-h' }, 'Energy scales: chemical and nuclear fuels')]),
         h('div', { class: 'fx-steps', role: 'group', 'aria-label': 'Compare' }, btns), chart, say, how);
       const fmtE = (it) => {

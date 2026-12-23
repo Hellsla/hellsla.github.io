@@ -250,7 +250,7 @@
      "feedback": "This is $Q$ in joules. The task asks for megaelectronvolts: $1\\ \\text{MeV} = 1.602 \\cdot 10^{-13}\\ \\text{J}$, or use $1\\ \\text{u} \\cdot c^2 = 931.5\\ \\text{MeV}$ directly."
     }
    ],
-   "solution": "**Given:** $m(^{2}\\text{H}) = 2.014102\\ \\text{u}$, $m(^{3}\\text{H}) = 3.016049\\ \\text{u}$, $m(^{4}\\text{He}) = 4.002603\\ \\text{u}$, $m_\\text{n} = 1.008665\\ \\text{u}$, $1\\ \\text{u} \\cdot c^2 = 931.5\\ \\text{MeV}$\n\n**Find:** the energy $Q$ released in one D–T reaction\n\n**Principle:** The products are more tightly bound than the fuel, so they have less mass; the lost mass leaves as kinetic energy, $Q = \\Delta m \\cdot c^2$. Atomic masses work, because there are two electrons on both sides.\n\n**Formula:**\n\n$$\\begin{aligned} Q = \\big(&m(^{2}\\text{H}) + m(^{3}\\text{H}) \\\\ &- m(^{4}\\text{He}) - m_\\text{n}\\big) \\cdot c^2 \\end{aligned}$$\n\n**Unit conversions:** The mass difference in $\\text{u}$ is multiplied by $931.5\\ \\text{MeV/u}$.\n\n**Substitution:**\n\n$$\\begin{aligned} m_\\text{before} &= 2.014102\\ \\text{u} + 3.016049\\ \\text{u} \\\\ &= 5.030151\\ \\text{u} \\\\ m_\\text{after} &= 4.002603\\ \\text{u} + 1.008665\\ \\text{u} \\\\ &= 5.011268\\ \\text{u} \\\\ \\Delta m &= 0.018883\\ \\text{u} \\\\ Q &= 0.018883\\ \\text{u} \\cdot 931.5\\ \\text{MeV/u} \\\\ &= 17.59\\ \\text{MeV} \\end{aligned}$$\n\n**Answer:** $Q \\approx 17.6\\ \\text{MeV}$, three significant figures.\n\n**Reasonableness:** This is the value used for D–T fusion everywhere, $17.6\\ \\text{MeV}$. Check with binding energies: $B(^{4}\\text{He}) - B(^{2}\\text{H}) - B(^{3}\\text{H}) = 28.30\\ \\text{MeV} - 2.22\\ \\text{MeV} - 8.48\\ \\text{MeV} = 17.60\\ \\text{MeV}$, the same within rounding."
+   "solution": "**Given:** $m(^{2}\\text{H}) = 2.014102\\ \\text{u}$, $m(^{3}\\text{H}) = 3.016049\\ \\text{u}$, $m(^{4}\\text{He}) = 4.002603\\ \\text{u}$, $m_\\text{n} = 1.008665\\ \\text{u}$, $1\\ \\text{u} \\cdot c^2 = 931.5\\ \\text{MeV}$\n\n**Find:** the energy $Q$ released in one D–T reaction\n\n**Principle:** The products are more tightly bound than the fuel, so they have less mass; the lost mass leaves as kinetic energy, $Q = \\Delta m \\cdot c^2$. Atomic masses work, because there are two electrons on both sides.\n\n**Formula:**\n\n$$\\begin{aligned} Q = \\big(&m(^{2}\\text{H}) + m(^{3}\\text{H}) \\\\ &- m(^{4}\\text{He}) - m_\\text{n}\\big) \\cdot c^2 \\end{aligned}$$\n\n**Unit conversions:** The mass difference in $\\text{u}$ is multiplied by $931.5\\ \\text{MeV/u}$.\n\n**Substitution:**\n\n$$\\begin{aligned} m_\\text{before} &= 2.014102\\ \\text{u} + 3.016049\\ \\text{u} \\\\ &= 5.030151\\ \\text{u} \\\\ m_\\text{after} &= 4.002603\\ \\text{u} + 1.008665\\ \\text{u} \\\\ &= 5.011268\\ \\text{u} \\\\ \\Delta m &= 0.018883\\ \\text{u} \\\\ Q &= 0.018883\\ \\text{u} \\cdot 931.5\\ \\text{MeV/u} \\\\ &= 17.59\\ \\text{MeV} \\end{aligned}$$\n\n**Answer:** $Q \\approx 17.6\\ \\text{MeV}$, three significant figures.\n\n**Reasonableness:** This is the value used for D–T fusion everywhere, $17.6\\ \\text{MeV}$. Check with binding energies: $B(^{4}\\text{He}) - B(^{2}\\text{H}) - B(^{3}\\text{H})$ $= 28.30\\ \\text{MeV} - 2.22\\ \\text{MeV}$ $- 8.48\\ \\text{MeV}$ $= 17.60\\ \\text{MeV}$, the same within rounding."
   },
   {
    "id": "find-error",
@@ -325,7 +325,7 @@
     {
      "text": "$2.22\\ \\text{MeV}$",
      "correct": true,
-     "feedback": "Right: $B = 0.002388\\ \\text{u} \\cdot 931.5\\ \\text{MeV/u} = 2.22\\ \\text{MeV}$, or $1.11\\ \\text{MeV}$ per nucleon."
+     "feedback": "Right: $B = 0.002388\\ \\text{u} \\cdot 931.5\\ \\text{MeV/u}$ $= 2.22\\ \\text{MeV}$, or $1.11\\ \\text{MeV}$ per nucleon."
     },
     {
      "text": "$1.11\\ \\text{MeV}$",
@@ -337,7 +337,7 @@
     },
     {
      "text": "$22.2\\ \\text{MeV}$",
-     "feedback": "Check the power of ten: $0.002388\\ \\text{u} \\cdot 931.5\\ \\text{MeV/u} = 2.22\\ \\text{MeV}$."
+     "feedback": "Check the power of ten: $0.002388\\ \\text{u} \\cdot 931.5\\ \\text{MeV/u}$ $= 2.22\\ \\text{MeV}$."
     }
    ]
   },

@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: deb663a66b8d6c5b
+CONTENT-HASH: a1c1194c4279a408
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- exercises.json fy1-3-L1-10, option 10^4 feedback — "ammeen tilavuudeksi oletetaan 10 m³" names the size slip only loosely; say "litroja ja kuutiometrejä sekoitetaan: 150 l on 0,150 m³, ei 10 m³".
-- The task asks for everyday knowledge (tub volume) with no hint; fine for an estimate, but "tavallinen kylpyamme" in the text would rule out a pool-sized picture.
-- Option 10^3 (1 m³ of water) is missing; it is the most natural slip (l → m³ by 1000). Consider swapping 10^4 for it.
+- solutions.md fy1-3-L1-10: the rule now sits inside the "Kysytty" line, and the following "Esimerkiksi 10^2 kg on sata kiloa" reads like an example of the rule although it only explains a power of ten; move the rule to Periaate or drop the example.
 
 ## Checked
-- Round 1 fixes verified: "kymmenpotenssi" in the text; options 10^0 and 10^1 now name the slip (a 1 l bottle, a 10 l bucket) with computed consequence.
-- R1: reference mantissa 1,5; R2: 100…250 l gives 10^2 kg (250 sits at the 2,5 edge, still under 3).
-- Wrong-option arithmetic checks (150 l = 15 buckets; 10 m³ = 10^4 kg).
-- Level 1: m = V · 1 kg/l; solution has the seven steps and a reasonableness check.
-- Options fit 360 px; whole set (24, 10 at level 1) skimmed, care on the new task.
+Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
+- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
+- L1-10: factor 1.5 < 3 gives 10^2 kg; the task text already states the same rule, so task and solution agree.
+- Hash the same at start and end.

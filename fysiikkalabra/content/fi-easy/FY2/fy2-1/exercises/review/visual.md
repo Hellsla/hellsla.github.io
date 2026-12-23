@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 026d34095e3dfc3d
-SCOPE: delta added-exercise from df73c75bc2bebbf9 base 16be6589b711
+CONTENT-HASH: 26594d93c09e54c0
 
 ## Blocking
 - none
@@ -9,7 +8,7 @@ SCOPE: delta added-exercise from df73c75bc2bebbf9 base 16be6589b711
 - none
 
 ## Checked
-- Delta fy2-1-L1-11: fy2-1-open-exercises-1280-10.png (solution open); task and choices read from the packet source. Blocks, units, superscripts and the answer box render cleanly; chain reads principle, symbols, estimate, exact, answer, check.
+- Delta: L1-11 feedback (60 miljoonaa) and the model answer word "päätyy" (no capture: a short in-line text change that cannot affect layout; judged from the diff).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
