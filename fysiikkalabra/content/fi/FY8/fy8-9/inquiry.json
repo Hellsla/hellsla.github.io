@@ -291,7 +291,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi teknetiumvalmisteen aktiivisuus pienenee näin säännöllisesti, vaikka yksittäisen ytimen hajoamishetkeä ei voi tietää? Mitä tapahtuisi, jos valmisteessa olisi vain kymmenen ydintä?",
+      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin. Palaa sitten alun kysymykseen: miksi teknetiumvalmisteen aktiivisuus pienenee niin säännöllisesti, vaikka yksittäisen ytimen hajoamishetkeä ei voi tietää? Mitä tapahtuisi, jos valmisteessa olisi vain kymmenen ydintä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8560741f6ae1f719
+CONTENT-HASH: ad8810f2feec3ab1
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review. Read: the diff, the previous report, the start of the theory (random decay of one nucleus, regular behaviour of a large group), and a search for the removed value. The rest of the lesson was not read again.
+- Delta review. Read: the diff, the previous report, the hook, and the opening lines of the theory (in part). The rest of the lesson was not read again.
+- The diff changes one word, "näin" to "niin", in the opening question (lesson.md:3) and the reflection prompt (inquiry.json:294). The physical claim is unchanged: the activity of a preparation with very many nuclei falls regularly although one nucleus decays at random.
+- The reflection still asks what would happen with only ten nuclei, so the condition of a large number stays in view.
 - Hook number recomputed with T½ = 6.01 h: 740 MBq falls to 370.4 MBq in 6 h, so "noin 370 MBq" is right.
-- The removed value 185 MBq is not used in the text of lesson.md, inquiry.json or the exit ticket, so nothing refers to a missing number.
-- "Pienenee näin säännöllisesti" is true for a preparation with a large number of nuclei. The theory gives the condition (a small group deviates clearly), and the reflection asks about ten nuclei.
-- "Sama aikataulu" still has its basis in the hook: the same six-hour halving every day in every hospital.
-- The new question does not state the repeated halving, which the lesson then teaches; the reflection prompt repeats the same question.
+- "Näin säännöllisesti" is no longer found in lesson.md or inquiry.json; the two places agree.
 - No screenshot opened: no figure is in the diff.
-- Hash the same at the start and the end.
+- Hash the same at the start and just before writing.

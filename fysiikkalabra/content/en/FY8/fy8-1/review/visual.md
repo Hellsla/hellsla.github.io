@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e48916208a98a120
+CONTENT-HASH: fd4551fe7767093e
 
 ## Blocking
 (none)
@@ -8,9 +8,9 @@ CONTENT-HASH: e48916208a98a120
 (none)
 
 ## Checked
-- Delta: opening question, hook text with its prediction question and hook question, reflection prompt.
-- Own Playwright captures of preview/en/fy8-1.html at 360 and 1280 px (top, hook, reflection), viewed as contact sheets (1280 scaled down).
-- English is natural and the three places agree; no clipping or horizontal overflow. Other figures and sections not reopened.
+- Delta: opening question, hook text and hook question, reflection prompt.
+- Own Playwright viewport captures of preview/en/fy8-1.html at 360 px only (page top, hook, reflection), viewed as one sheet; the hero figure shows in the top capture.
+- English natural and consistent; LaTeX renders; page scrollWidth 360. No 1280 px capture; other figures and sections not reopened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

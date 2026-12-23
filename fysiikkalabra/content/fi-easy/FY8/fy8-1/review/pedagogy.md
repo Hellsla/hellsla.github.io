@@ -1,13 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: d0fcad8c977bd680
+VERDICT: PASS
+CONTENT-HASH: 0fb6c36fc724c57a
 
 ## Blocking
-- lesson.md:3 and inquiry.json:20 — the new lead and opening question ("valon väri voi ratkaista, irtoaako metallista elektroneja") repeat almost word for word the correct option of the brighter red light prediction (ennuste-1: "valon väri ratkaisee, irtoaako elektroneja"), so the student reads the answer before committing. — Lead: "**Miksi** valolla voi joskus irrottaa elektroneja metallista ja joskus ei?" Question: "Mikä ratkaisee, irtoaako metallista elektroneja, kun sitä valaistaan? Mitä tämä kertoo valon energiasta?" Use the new lead wording also in the reflect prompt.
 
 ## Polish
-- inquiry.json:19 — after UV-C the leaves have already dropped, so "Painuvatko lehdet nyt nopeammin?" needs a recharged plate. — "Sitten levy varataan uudelleen. Sen eteen tuodaan kirkas punainen lamppu."
+- lesson.md:6 — the hero figure (unchanged, approved) shows the bright red lamp releasing no electrons, so it answers the hook's "Painuvatko lehdet nyt nopeammin?" and hints at the red-light prediction. — Teacher's call: if the figure is next revised, leave the red case's outcome open.
 
 ## Checked
-- Delta review: previous report, the diff, the new hook and lead, and the two predictions (red-light correct option checked in fi-easy).
-- The intensity-doubling prediction (first shown) is not given away by the opening.
-- Rest of the lesson rests on the earlier PASS; not re-read. No captures opened.
+- Delta review: read the fi-easy packet's diff, previous report and instructions; one grep of lesson.md for bright red light.
+- The earlier Blocking is resolved: lead, opening question and reflect prompt no longer say that colour decides.
+- The plate is recharged before the red lamp; the earlier Polish is fixed.
+- The theory still states that bright red light releases no electrons from zinc.
+- Predictions not re-read in fi-easy; they are not in the diff. The hero was judged from the Finnish description.
+- No captures opened.

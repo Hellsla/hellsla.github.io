@@ -1,6 +1,6 @@
 # Hajoamislaki ja puoliintumisaika
 
-> **Miksi** sairaalan teknetiumvalmisteen aktiivisuus pienenee näin säännöllisesti, vaikka kukaan ei voi ennustaa, milloin yksittäinen ydin hajoaa?
+> **Miksi** sairaalan teknetiumvalmisteen aktiivisuus pienenee niin säännöllisesti, vaikka kukaan ei voi ennustaa, milloin yksittäinen ydin hajoaa?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: sairaalan isotooppilaboratorio. Puupöydällä on paksuseinäinen lyijysuoja. Sen sisällä on pieni lasipullo, jossa on radioaktiivista lääkettä. Pullon yllä leijuu suurennettuna joukko ytimiä. Osa ytimistä on oransseja ja hajoamattomia. Osa on harmaita renkaita eli jo hajonneita. Kahdesta ytimestä lähtee juuri säde. Vieressä on säteilymittari. Sen anturi osoittaa pulloa, ja sen viisari värähtelee. Seinällä on kello." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-9-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

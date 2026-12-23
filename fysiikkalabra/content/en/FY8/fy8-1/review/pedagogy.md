@@ -1,13 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: e48916208a98a120
+VERDICT: PASS
+CONTENT-HASH: fd4551fe7767093e
 
 ## Blocking
-- lesson.md:3 and inquiry.json:20 — the new lead and opening question ("the colour of light decide whether electrons leave a metal") repeat the correct option of the brighter red light prediction (ennuste-1: "the colour of the light decides whether electrons are released"), so the student reads the answer before committing. — Lead: "**Why** can light sometimes release electrons from a metal and sometimes not?" Question: "What decides whether an illuminated metal releases electrons, and what does this tell us about the energy of light?" Use the new lead wording also in the reflect prompt.
 
 ## Polish
-- inquiry.json:19 — after UV-C the leaves have already dropped, so "Do the leaves now drop faster?" needs a recharged plate. — "Then the plate is charged again and a bright red lamp ... is placed in front of it."
+- lesson.md:6 — the hero figure (unchanged, approved) shows the bright red lamp releasing no electrons, so it answers the hook's "Do the leaves now drop faster?" and hints at the red-light prediction. — Teacher's call: if the figure is next revised, leave the red case's outcome open.
 
 ## Checked
-- Delta review: previous report, the diff, the new hook and lead, and the two predictions (red-light correct option checked in English).
-- The intensity-doubling prediction (first shown) is not given away by the opening.
-- Rest of the lesson rests on the earlier PASS; not re-read. No captures opened.
+- Delta review: read the English packet's diff, previous report and instructions; one grep of lesson.md for "bright red".
+- The earlier Blocking is resolved: lead, opening question and reflect prompt no longer say that colour decides.
+- The plate is recharged before the red lamp; the earlier Polish is fixed.
+- The theory still states that bright red light releases no electrons from zinc.
+- Predictions not re-read in English; they are not in the diff. The hero was judged from the Finnish description.
+- No captures opened.
