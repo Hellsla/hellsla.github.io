@@ -63,3 +63,6 @@ Vaihtoteksti (fi, en, selkosuomi): NYT = UUSI, sama kuin #1889:ssä.
 - Tarkistukset 8.3, 8.5, 8.6: check_i18n (0 virhettä), figimage check FY8, figures --check ja check_layout (fy8-7, fy8-12; 360, 390, 768, 1280) läpi; test_sims fy8-7 läpi. Koontiin käytettiin nopeaa esikatseluajoa (vain lukusivut).
 - Muutetut luvut näkyvät koontiajossa luonnoksina (draft), kunnes katselmoinnit tai hyväksyntä on kirjattu. CI:tä ei ajettu.
 - Maalattujen WebP-kuvien muutokset on tehty pikseleitä muokkaamalla (uutta kuvagenerointia ei tehty). Kuvat on pakattu uudelleen häviöllisesti (laatu 92).
+- Muut muutetut luvut (fy8-4, -6, -11, -15): lint, latex, i18n, test_sims, check_layout 360–1280 ja vastauspaikat läpi.
+- **fy8-14: check_layout ei mene läpi** (360, 390 ja 1280 px; `#koe-1`-taulukko kolmella kielellä). Vika on jo mainin pohjassa c8a8992b42: tämä haara ei muuta luvun tekstiä, simulaatiota, pohjia eikä skriptejä. Ei korjattu.
+- test_inquiry ei valmistunut luvuille fy8-14 ja fy8-15.
