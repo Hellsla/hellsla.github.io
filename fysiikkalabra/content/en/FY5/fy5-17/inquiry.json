@@ -282,7 +282,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. The core of the Earth",
-      "prompt": "Seismograph stations that are at an angular distance of more than about $103^\\circ$ from an earthquake detect the P waves of the earthquake but not directly arriving S waves. What explains this?",
+      "prompt": "Seismograph stations that are at an angular distance of more than about $145^\\circ$ from an earthquake detect the P waves of the earthquake but not directly arriving S waves. What explains this?",
       "choices": [
         {
           "text": "The outer core of the Earth is liquid, and a transverse S wave does not travel in a liquid.",

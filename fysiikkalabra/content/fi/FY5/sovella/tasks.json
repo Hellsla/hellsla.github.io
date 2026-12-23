@@ -454,7 +454,8 @@
               "points": 1
             },
             {
-              "key": "graph_read",
+              "text": "Luin jaksonajan kuvaajasta usean jakson pituudelta ja merkitsin lukukohdat näkyviin.",
+              "tag": "graph",
               "points": 1,
               "detail": "Luetaan usean jakson kesto: viisi jaksoa $20{,}0\\,\\text{ms}$:ssa, joten $T = 4{,}0\\,\\text{ms}$."
             },

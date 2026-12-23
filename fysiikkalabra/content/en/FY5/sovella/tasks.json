@@ -454,7 +454,8 @@
               "points": 1
             },
             {
-              "key": "graph_read",
+              "text": "I read the period from the graph over several periods and marked the points I read.",
+              "tag": "graph",
               "points": 1,
               "detail": "The duration of several periods is read: five periods in $20.0\\,\\text{ms}$, so $T = 4.0\\,\\text{ms}$."
             },

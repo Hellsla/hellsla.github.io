@@ -216,7 +216,8 @@
       "text": "A piano tuner strikes a tuning fork with a frequency of $262\\,\\text{Hz}$ and at the same time plays a piano string that sounds slightly lower than the tuning fork. He counts $15$ loud moments, that is, beats, in $5.0\\,\\text{s}$. What is the frequency of the string?",
       "answer": 259,
       "unit": "Hz",
-      "tolerance": 0.003
+      "tolerance": 0.003,
+      "exact": true
     },
     {
       "id": "fy5-14-L2-02",
@@ -378,14 +379,14 @@
     {
       "id": "fy5-14-L2-09",
       "level": 2,
-      "text": "Source material: <a href=\"https://yle.fi/a/3-11158392\" target=\"_blank\" rel=\"noopener\">Yle – 440 vai 432 hertsiä?</a> (in Finnish)\n\nIs $432\\,\\text{Hz}$ nature's healing frequency? Study the Yle article and listen to its sound samples. The article reports that many websites describe this tuning level of the note A as nature's own frequency, calming and even healing, and link it with the colour spectrum, the chakras (energy fields of Hindu tradition) and number patterns. A conspiracy theory in turn says that the present standard tuning spreads fear and aggression.\n\na) Calculate the wavelengths of sound in air that correspond to the frequencies $432\\,\\text{Hz}$ and $440\\,\\text{Hz}$. Use $343\\,\\text{m/s}$ as the speed of sound.\n\nb) Compare the frequencies and the wavelengths. Assess what physical significance this difference has.\n\nc) Find out from the article what special effects are claimed to be connected with the $432\\,\\text{Hz}$ tuning level. Sort the claims into three groups: an effect on the listener that could in principle be tested; a claim about physics; number mysticism or a conspiracy theory.\n\nd) Assess the scientific grounds of the claims in each group. With what kind of study could possible health effects be established reliably?\n\nEnter in the answer box the wavelength of part a) at the frequency $432\\,\\text{Hz}$ in metres.",
+      "text": "Source material: <a href=\"https://yle.fi/a/3-11158392\" target=\"_blank\" rel=\"noopener\">Yle – 440 vai 432 hertsiä?</a> (in Finnish)\n\nIs $432\\,\\text{Hz}$ nature's healing frequency? Study the Yle article and listen to its sound samples. The article reports that many websites describe this tuning level of the note A as nature's own frequency, calming and even healing, and link it with the colour spectrum, the chakras (energy fields of Hindu tradition) and number patterns. A conspiracy theory in turn says that the present standard tuning spreads fear and aggression.\n\na) Calculate the wavelengths of sound in air that correspond to the frequencies $432\\,\\text{Hz}$ and $440\\,\\text{Hz}$. Use $343\\,\\text{m/s}$ as the speed of sound.\n\nb) Compare the frequencies and the wavelengths. Assess what physical significance this difference has.\n\nc) Find out from the article what special effects are claimed to be connected with the $432\\,\\text{Hz}$ tuning level. Sort the claims into three groups: an effect on the listener that could in principle be tested; a claim about physics; number mysticism or a conspiracy theory.\n\nd) Assess the scientific grounds of the claims in each group. With what kind of study could possible health effects be established reliably?\n\nEnter in the answer box the difference of the wavelengths of part a) in centimetres.",
       "kind": [
         "data",
         "reasoning"
       ],
-      "answer": 0.794,
-      "unit": "m",
-      "tolerance": 0.02
+      "answer": 1.44,
+      "unit": "cm",
+      "tolerance": 0.03
     }
   ],
   "level3": [
@@ -403,7 +404,8 @@
       "text": "A violinist plays the A string at the same time as a $440\\,\\text{Hz}$ reference note and hears a beat frequency of $4\\,\\text{Hz}$, that is, four loud moments every second. When she tightens the string slightly, the beat frequency grows to $6\\,\\text{Hz}$. What was the frequency of the string before tightening? Justify why the answer is unique.",
       "answer": 444,
       "unit": "Hz",
-      "tolerance": 0.002
+      "tolerance": 0.002,
+      "exact": true
     },
     {
       "id": "fy5-14-L3-03",

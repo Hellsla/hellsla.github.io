@@ -109,13 +109,13 @@ Kadun intensiteetti on siis noin $10\,000$-kertainen. Suhde $2$ syntyy, kun desi
 
 ## fy5-15-L3-01
 **Annettu:** katsojia $N = 12\,000$, yhden huudon taso kentän keskellä $L_1 = 42\,\text{dB}$ ja kuulutusjärjestelmän taso yksinään $L_K = 80\,\text{dB}$. Huudot ovat yhtä voimakkaita, ja kaikki lähteet ovat toisistaan riippumattomia.
-**Kysytty:** kaikkien äänien yhteistaso $L$ desibeleinä
+**Kysytty:** intensiteettitason nousu $\Delta L$ desibeleinä tasosta $L_K$ kaikkien äänien yhteistasoon $L$
 **Periaate:** Riippumattomien lähteiden intensiteetit lasketaan yhteen. Desibelejä ei lasketa yhteen. Ensin lasketaan huutojen yhteistaso. Jokainen huuto tuottaa saman intensiteetin $I_1$, joten huutojen intensiteetti on $N I_1$. Sitten huutojen ja kuulutuksen intensiteetit lasketaan yhteen.
-**Kaava:** $$\begin{aligned} L_H &= 10\,\text{dB} \cdot \lg \dfrac{N I_1}{I_0} \\ &= L_1 + 10\,\text{dB} \cdot \lg N \\ I_H &= I_0 \cdot 10^{\,L_H/(10\,\text{dB})} \\ I_K &= I_0 \cdot 10^{\,L_K/(10\,\text{dB})} \\ L &= 10\,\text{dB} \cdot \lg \dfrac{I_H + I_K}{I_0} \end{aligned}$$
+**Kaava:** $$\begin{aligned} L_H &= 10\,\text{dB} \cdot \lg \dfrac{N I_1}{I_0} \\ &= L_1 + 10\,\text{dB} \cdot \lg N \\ I_H &= I_0 \cdot 10^{\,L_H/(10\,\text{dB})} \\ I_K &= I_0 \cdot 10^{\,L_K/(10\,\text{dB})} \\ L &= 10\,\text{dB} \cdot \lg \dfrac{I_H + I_K}{I_0} \\ \Delta L &= L - L_K \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita. Tasot ovat desibeleinä, $N$ on paljas luku ja intensiteetit ovat yksikössä $\text{W/m}^2$.
-**Sijoitus:** $L_H = 42\,\text{dB} + 10\,\text{dB} \cdot \lg 12\,000 = 42\,\text{dB} + 40{,}79\,\text{dB} = 82{,}79\,\text{dB}$, joten $I_H = 10^{-12}\,\text{W/m}^2 \cdot 10^{8{,}279} = 1{,}90 \cdot 10^{-4}\,\text{W/m}^2$ ja $I_K = 10^{-12}\,\text{W/m}^2 \cdot 10^{8} = 1{,}0 \cdot 10^{-4}\,\text{W/m}^2$, joten $L = 10\,\text{dB} \cdot \lg \dfrac{2{,}90 \cdot 10^{-4}\,\text{W/m}^2}{1{,}0 \cdot 10^{-12}\,\text{W/m}^2} = 84{,}63\,\text{dB}$
-**Vastaus:** $85\,\text{dB}$. Vastaus annetaan kokonaisina desibeleinä, koska tasot on annettu kokonaisina desibeleinä.
-**Järkevyys:** Jos lähteitä on $10\,000$, taso nousee tasan $40\,\text{dB}$. Huudot yksin ovat siis noin $83\,\text{dB}$. Kuulutus on huutoja hiljaisempi, joten se nostaa yhteistasoa alle $3\,\text{dB}$. Nousu $2\,\text{dB}$ sopii tähän. Desibelien summa $12\,000 \cdot 42\,\text{dB} + 80\,\text{dB}$ olisi järjetön. Oikeassa hallissa heijastukset nostavat tasoa vielä lisää.
+**Sijoitus:** $L_H = 42\,\text{dB} + 10\,\text{dB} \cdot \lg 12\,000 = 42\,\text{dB} + 40{,}79\,\text{dB} = 82{,}79\,\text{dB}$, joten $I_H = 10^{-12}\,\text{W/m}^2 \cdot 10^{8{,}279} = 1{,}90 \cdot 10^{-4}\,\text{W/m}^2$ ja $I_K = 10^{-12}\,\text{W/m}^2 \cdot 10^{8} = 1{,}0 \cdot 10^{-4}\,\text{W/m}^2$, joten $L = 10\,\text{dB} \cdot \lg \dfrac{2{,}90 \cdot 10^{-4}\,\text{W/m}^2}{1{,}0 \cdot 10^{-12}\,\text{W/m}^2} = 84{,}63\,\text{dB}$ ja $\Delta L = 84{,}63\,\text{dB} - 80\,\text{dB} = 4{,}63\,\text{dB}$
+**Vastaus:** $4{,}6\,\text{dB}$. Vastaus annetaan yhden desimaalin tarkkuudella.
+**Järkevyys:** Jos lähteitä on $10\,000$, taso nousee tasan $40\,\text{dB}$. Huudot yksin ovat siis noin $83\,\text{dB}$. Kuulutus on huutoja hiljaisempi, joten yhteistaso on alle $3\,\text{dB}$ huutojen tasoa korkeampi. Noin $2\,\text{dB}$ sopii tähän. Nousu tasosta $80\,\text{dB}$ on siis noin $5\,\text{dB}$. Desibelien summa $12\,000 \cdot 42\,\text{dB} + 80\,\text{dB}$ olisi järjetön. Oikeassa hallissa heijastukset nostavat tasoa vielä lisää.
 
 ## fy5-15-L3-02
 **Annettu:** taso $L_1 = 30\,\text{dB}$ etäisyydellä $r_1 = 0{,}50\,\text{m}$ ja kuulokynnyksen taso $L_2 = 0\,\text{dB}$. Lähde on pistemäinen ja ääni leviää tasaisesti. Heijastuksia, vaimenemista tai taustaääniä ei ole.

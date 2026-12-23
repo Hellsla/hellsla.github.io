@@ -65,6 +65,8 @@ s700 = sim(400, 7.00); a["sim-700-hmin"] = s700["hmin"]           # 0: crash
 s760 = sim(400, 7.60); a["sim-760-hmin"] = s760["hmin"]; a["sim-760-T"] = s760["T"]   # 155 km, back up to 400 km; 89,9 min
 s767 = sim(400, 7.67); a["sim-767-hmin"] = s767["hmin"]; a["sim-767-T"] = s767["T"]; a["sim-767-close"] = s767["close"]   # 396 km; 92,4 min; closes to 1e-8
 s768 = sim(400, 7.68); a["sim-768-hmax"] = s768["hmax"]           # 432 km
+for vv in (7.70, 7.75):                                          # Koe 1 choices: lowest and highest altitude
+    s = sim(400, vv); k = round(vv * 100); a[f"sim-{k}-hmin"] = s["hmin"]; a[f"sim-{k}-hmax"] = s["hmax"]   # 400–503 km; 400–686 km
 s800 = sim(400, 8.00); a["sim-800-hmax"] = s800["hmax"]           # 1700 km
 s10 = sim(400, 10.0); a["sim-10-hmax"] = s10["hmax"]; a["sim-10-close"] = s10["close"]   # 31 900 km
 # Experiment 2 (sim, h = 400 km, v = 7,67 km/s): the force for each mass, the same path

@@ -282,7 +282,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Maan ydin",
-      "prompt": "Seismografiasemat, jotka ovat yli noin $103^\\circ$:n kulmaetäisyydellä järistyksestä, havaitsevat järistyksen P-aallot. Ne eivät havaitse suoraan saapuvia S-aaltoja. Mikä tämän selittää?",
+      "prompt": "Seismografiasemat, jotka ovat yli noin $145^\\circ$:n kulmaetäisyydellä järistyksestä, havaitsevat järistyksen P-aallot. Ne eivät havaitse suoraan saapuvia S-aaltoja. Mikä tämän selittää?",
       "choices": [
         {
           "text": "Maan ulkoydin on nestettä, eikä poikittainen S-aalto etene nesteessä.",

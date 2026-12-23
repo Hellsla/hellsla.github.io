@@ -24,7 +24,7 @@ a["fy5-17-L2-04"] = d_quake / 6.0                     # P travel time t_P = d / 
 a["fy5-17-L3-01"] = (343 + 10) * 40e-3 / 2            # bat flying at 10 m/s to a wall, echo after 40 ms: 2d − v_b t = v t -> d = (v + v_b) t / 2 = 7,06 m (stationary bat 6,86 m)
 t_fat = 2 * 0.040 / 1450                              # two layers: 4,0 cm of fat at 1450 m/s, there and back: 55,17 µs
 d_muscle = 1580 * (80.0e-6 - t_fat) / 2               # the rest of 80,0 µs in muscle at 1580 m/s: 0,01962 m
-a["fy5-17-L3-02"] = (0.040 + d_muscle) * 100          # depth below the skin 5,96 cm (one speed 1540 m/s would give 6,16 cm)
+a["fy5-17-L3-02"] = d_muscle * 100                       # thickness of the muscle layer 1,96 cm (one speed 1540 m/s would give 2,16 cm, all muscle speed 2,32 cm)
 a["fy5-17-L3-03"] = 200 * math.sqrt(10 / 4000)        # tsunami period constant: λ = vT ∝ √h, 200 km at 4000 m -> 10,0 km at 10 m
 # Added exercises (bank): level 1 (L1-06..08 are multiple choice, no number)
 # Level 2

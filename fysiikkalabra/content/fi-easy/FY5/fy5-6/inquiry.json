@@ -203,27 +203,27 @@
       ],
       "min": 2,
       "question": {
-        "type": "numeric",
-        "prompt": "Millä lähtönopeudella satelliitti kiertää ympyrärataa $400\\,\\text{km}$:n korkeudella? Vastaa kilometreinä sekunnissa kahden desimaalin tarkkuudella.",
-        "answer": 7.67,
-        "unit": "km/s",
-        "tolerance": 0.001,
-        "hints": [
-          "Kun nopeus on liian pieni, alin korkeus jää alle $400\\,\\text{km}$:n. Kun nopeus on liian suuri, ylin korkeus nousee yli $400\\,\\text{km}$:n. Kumpaan suuntaan nopeutta pitää muuttaa?",
-          "Puolita väli. Jos $7{,}60\\,\\text{km/s}$ on liian pieni ja $7{,}70\\,\\text{km/s}$ liian suuri, kokeile $7{,}65\\,\\text{km/s}$ ja jatka siitä.",
-          "Rata on ympyrä, kun gravitaatiovoima on juuri se voima, jota ympyräliike vaatii: $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$. Voit tarkistaa tuloksen laskulla. Laske $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, kun $r = 6771\\,\\text{km}$."
-        ],
-        "mistakes": [
+        "type": "choice",
+        "prompt": "Millä näistä lähtönopeuksista rata on lähimpänä ympyrää, kun satelliitti lähtee $400\\,\\text{km}$:n korkeudelta?",
+        "choices": [
           {
-            "value": 7.6,
-            "feedback": "Nopeudella $7{,}60\\,\\text{km/s}$ alin korkeus on noin $155\\,\\text{km}$, joten rata ei ole ympyrä. Kasvata nopeutta pienin askelin, kunnes alin ja ylin korkeus ovat lähes samat."
+            "text": "$7{,}60\\,\\text{km/s}$",
+            "feedback": "Alin korkeus on noin $155\\,\\text{km}$. Ylin korkeus on noin $400\\,\\text{km}$. Rata ei ole ympyrä."
           },
           {
-            "value": 31.6,
-            "feedback": "Laskussa on käytetty korkeutta $h = 400\\,\\text{km}$ etäisyyden $r$ paikalla. Radan säde mitataan Maan keskipisteestä: $r = 6371\\,\\text{km} + 400\\,\\text{km} = 6771\\,\\text{km}$."
+            "text": "$7{,}67\\,\\text{km/s}$",
+            "correct": true,
+            "feedback": "Alin korkeus on noin $396\\,\\text{km}$. Ylin korkeus on noin $400\\,\\text{km}$. Rata on lähes ympyrä."
+          },
+          {
+            "text": "$7{,}70\\,\\text{km/s}$",
+            "feedback": "Alin korkeus on noin $400\\,\\text{km}$. Ylin korkeus on noin $503\\,\\text{km}$. Rata ei ole ympyrä."
+          },
+          {
+            "text": "$7{,}75\\,\\text{km/s}$",
+            "feedback": "Alin korkeus on noin $400\\,\\text{km}$. Ylin korkeus on noin $686\\,\\text{km}$. Rata ei ole ympyrä."
           }
-        ],
-        "solution": "**Annettu:** lähtökorkeus $h = 400\\,\\text{km}$; simulaatiossa $M = 5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja $R = 6371\\,\\text{km}$; $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$\n\n**Kysytty:** ympyräradan lähtönopeus $v$ yksikössä km/s\n\n**Periaate:** Simulaatiossa ympyrärata löytyy nopeudella, jolla radan alin ja ylin korkeus ovat yhtä suuret. Tuloksen voi tarkistaa laskemalla. Satelliittiin vaikuttaa vain gravitaatio, joten se on ympyräliikkeen kokonaisvoima, $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$.\n\n**Kaava:** $\\gamma \\tfrac{Mm}{r^2} = \\tfrac{mv^2}{r}$, josta massa $m$ supistuu ja $v = \\sqrt{\\dfrac{\\gamma M}{r}}$, missä $r = R + h$\n\n**Muunnokset:** $r = 6371\\,\\text{km} + 400\\,\\text{km} = 6771\\,\\text{km} = 6{,}771 \\cdot 10^{6}\\,\\text{m}$\n\n**Sijoitus:** $$\\begin{aligned} \\gamma M &= 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2} \\\\ &\\quad \\cdot 5{,}97 \\cdot 10^{24}\\,\\text{kg} \\\\ &= 3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2 \\end{aligned}$$, joten $v = \\sqrt{\\dfrac{3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2}{6{,}771 \\cdot 10^{6}\\,\\text{m}}} = 7671\\,\\text{m/s} = 7{,}671\\,\\text{km/s}$\n\n**Vastaus:** $7{,}67\\,\\text{km/s}$, kahdella desimaalilla, koska simulaation nopeussäätimen askel on $0{,}01\\,\\text{km/s}$.\n\n**Järkevyys:** Simulaatiossa nopeudella $7{,}67\\,\\text{km/s}$ alin korkeus on noin $396\\,\\text{km}$ ja ylin $400\\,\\text{km}$, ja nopeudella $7{,}68\\,\\text{km/s}$ ylin korkeus nousee noin $432\\,\\text{km}$:iin, joten ympyräradan nopeus on näiden välissä. Tulos on hieman suurempi kuin esimerkin ISS:n $7{,}66\\,\\text{km/s}$, koska rata on $20\\,\\text{km}$ alempana."
+        ]
       }
     },
     {

@@ -40,7 +40,7 @@ a["fy5-14-L1-10"] = 7 * 200
 # L2-08 is multiple choice (answer in words): beat 4 Hz from the figure, wax lowers f_x and beats speed up -> f_x = 523 - 4 = 519 Hz
 L2_08_beat = 1 / 0.25
 L2_08_correct = 523 - L2_08_beat
-# L2-09 (teacher's FY5-A3, Yle article on 440 vs 432 Hz): λ = v/f with v = 343 m/s; the box takes λ at 432 Hz
+# L2-09 (teacher's FY5-A3, Yle article on 440 vs 432 Hz): λ = v/f with v = 343 m/s; the box takes the difference of the wavelengths in cm
 L2_09_lam432 = 343 / 432                                  # 0,79398 m -> 0,794 m
 L2_09_lam440 = 343 / 440                                  # 0,77955 m -> 0,780 m
 L2_09_dlam_cm = (L2_09_lam432 - L2_09_lam440) * 100       # 1,443 cm -> 1,4 cm (432 Hz has the longer wave)
@@ -49,7 +49,7 @@ L2_09_df_pct = L2_09_df / 440 * 100                       # 1,818 % -> 1,8 % low
 L2_09_dlam_pct = (L2_09_lam432 / L2_09_lam440 - 1) * 100  # 1,852 % -> 1,9 % longer than at 440 Hz
 L2_09_semitone_share = L2_09_df / (440 - 415)             # 8 Hz : 25 Hz = 0,32, about a third of a semitone (article: 415 Hz)
 L2_09_check = 0.794 * 432                                 # 343,0 m/s back from the rounded wavelength
-a["fy5-14-L2-09"] = L2_09_lam432
+a["fy5-14-L2-09"] = L2_09_dlam_cm                          # 1,443 cm -> 1,44 cm
 # fy5-14-L1-11 (order-of-magnitude task, no printed key): λ = v/f, f = 2,0 kHz, v = 343,4 m/s; defensible extremes v = 331...343,4 m/s (R1, R2)
 import math
 def mant(x): return x / 10 ** math.floor(math.log10(x))

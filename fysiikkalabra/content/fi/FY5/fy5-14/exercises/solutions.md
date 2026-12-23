@@ -6,7 +6,7 @@
 **Muunnokset:** Ei tarvita: matka on metreinä ja aika sekunteina.
 **Sijoitus:** $v = \dfrac{2 \cdot 86{,}0\,\text{m}}{0{,}505\,\text{s}} = \dfrac{172{,}0\,\text{m}}{0{,}505\,\text{s}} = 340{,}59\,\text{m/s}$
 **Vastaus:** $341\,\text{m/s}$, kolme merkitsevää numeroa kuten etäisyydessä ja ajassa.
-**Järkevyys:** Tulos on lähellä taulukon arvoa $340\,\text{m/s}$ noin $15\,{}^\circ\text{C}$:n ilmalle. Jos matkaa ei olisi kerrottu kahdella, nopeudeksi olisi tullut noin $170\,\text{m/s}$, mikä on selvästi liian pieni. Käsin käynnistetyssä ajanotossa reaktioaika voi silti muuttaa tulosta useita prosentteja.
+**Järkevyys:** Tulos on lähellä taulukon arvoa $340\,\text{m/s}$ noin $15\,{}^\circ\text{C}$:n ilmalle. Jos matkaa ei olisi kerrottu kahdella, nopeudeksi olisi tullut noin $170\,\text{m/s}$, mikä on selvästi liian pieni. Kun aika otetaan käsin, noin $0{,}2\,\text{s}$:n epävarmuus olisi noin $40\,\%$ ajasta $0{,}505\,\text{s}$ ($0{,}2 : 0{,}505 \approx 0{,}40$). Siksi näin lyhyt aika mitataan sovelluksella.
 
 ## fy5-14-L1-02
 **Annettu:** ultraäänen taajuus $f = 45{,}0\,\text{kHz}$, äänen nopeus ilmassa $v = 340\,\text{m/s}$
@@ -234,12 +234,12 @@ Sillan lähellä kaikki harmoniset syntyvät, esimerkiksi kolmannen amplitudi on
 
 ## fy5-14-L2-09
 **Annettu:** taajuudet $f_1 = 432\,\text{Hz}$ ja $f_2 = 440\,\text{Hz}$, äänen nopeus ilmassa $v = 343\,\text{m/s}$. Kohtien b)–d) tiedot ja väitteet otetaan aineistosta (Yle, julkaistu 25. tammikuuta 2020, luettu 15. marraskuuta 2026).
-**Kysytty:** a) aallonpituudet $\lambda_1$ ja $\lambda_2$ metreinä, b) taajuuksien ja aallonpituuksien vertailu ja eron fysikaalinen merkitys, c) artikkelin kertomat väitteet, d) väitteiden perusteiden arviointi ja luotettava tutkimus
+**Kysytty:** a) aallonpituudet $\lambda_1$ ja $\lambda_2$ metreinä ja niiden ero $\Delta\lambda$ senttimetreinä, b) taajuuksien ja aallonpituuksien vertailu ja eron fysikaalinen merkitys, c) artikkelin kertomat väitteet, d) väitteiden perusteiden arviointi ja luotettava tutkimus
 **Periaate:** Ääni on ilmassa etenevä aalto, joten sille pätee aaltoliikkeen perusyhtälö $v = f\lambda$. Äänen nopeus riippuu väliaineesta eikä taajuudesta. Molemmat äänet etenevät siksi samalla nopeudella, ja suurempaa taajuutta vastaa lyhyempi aallonpituus.
-**Kaava:** $v = f\lambda$, josta $\lambda = \dfrac{v}{f}$
-**Muunnokset:** Ei tarvita: $1\,\text{Hz} = 1\,\tfrac{1}{\text{s}}$, joten nopeuden ja taajuuden osamäärän yksikkö on metri.
-**Sijoitus:** $\lambda_1 = \dfrac{343\,\text{m/s}}{432\,\text{Hz}} = 0{,}79398\,\text{m}$ ja $\lambda_2 = \dfrac{343\,\text{m/s}}{440\,\text{Hz}} = 0{,}77955\,\text{m}$
-**Vastaus:** $0{,}794\,\text{m}$ taajuudella $432\,\text{Hz}$ ja $0{,}780\,\text{m}$ taajuudella $440\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
+**Kaava:** $v = f\lambda$, josta $\lambda = \dfrac{v}{f}$ ja $\Delta\lambda = \lambda_1 - \lambda_2$
+**Muunnokset:** Ero muunnetaan lopuksi senttimetreiksi ($1\,\text{m} = 100\,\text{cm}$). Muita muunnoksia ei tarvita: $1\,\text{Hz} = 1\,\tfrac{1}{\text{s}}$, joten nopeuden ja taajuuden osamäärän yksikkö on metri.
+**Sijoitus:** $\lambda_1 = \dfrac{343\,\text{m/s}}{432\,\text{Hz}} = 0{,}79398\,\text{m}$ ja $\lambda_2 = \dfrac{343\,\text{m/s}}{440\,\text{Hz}} = 0{,}77955\,\text{m}$, joten $\Delta\lambda = 0{,}79398\,\text{m} - 0{,}77955\,\text{m} = 0{,}01443\,\text{m} = 1{,}44\,\text{cm}$
+**Vastaus:** Aallonpituuksien ero on $1{,}44\,\text{cm}$. Aallonpituudet ovat $0{,}794\,\text{m}$ taajuudella $432\,\text{Hz}$ ja $0{,}780\,\text{m}$ taajuudella $440\,\text{Hz}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
 **Järkevyys:** Takaisin laskettuna $$
 \begin{aligned}
 &0{,}794\,\text{m} \cdot 432\,\text{Hz} \\

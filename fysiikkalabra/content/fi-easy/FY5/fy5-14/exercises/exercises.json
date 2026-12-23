@@ -216,7 +216,8 @@
       "text": "Pianonvirittäjä lyö äänirautaa, jonka taajuus on $262\\,\\text{Hz}$. Samalla hän soittaa pianon kieltä, joka kuulostaa hieman ääniraudan ääntä matalammalta. Hän laskee $15$ voimakasta hetkeä eli huojahdusta $5{,}0\\,\\text{s}$:ssa. Mikä on kielen taajuus?",
       "answer": 259,
       "unit": "Hz",
-      "tolerance": 0.003
+      "tolerance": 0.003,
+      "exact": true
     },
     {
       "id": "fy5-14-L2-02",
@@ -378,14 +379,14 @@
     {
       "id": "fy5-14-L2-09",
       "level": 2,
-      "text": "Aineisto: <a href=\"https://yle.fi/a/3-11158392\" target=\"_blank\" rel=\"noopener\">Yle – 440 vai 432 hertsiä?</a>\n\nOnko $432\\,\\text{Hz}$ luonnon parantava taajuus? Lue Ylen artikkeli ja kuuntele sen ääninäytteet. Artikkeli kertoo viritystasosta eli siitä, mille taajuudelle soittimien a-sävel viritetään.\n\na) Laske, mikä on äänen aallonpituus ilmassa taajuudella $432\\,\\text{Hz}$ ja taajuudella $440\\,\\text{Hz}$. Äänen nopeus on $343\\,\\text{m/s}$.\n\nb) Vertaa taajuuksia ja aallonpituuksia. Arvioi, mitä fysikaalista merkitystä tällä erolla on.\n\nc) Selvitä artikkelista, millaisia erityisiä vaikutuksia $432\\,\\text{Hz}$:n viritystasolla väitetään olevan. Jaa väitteet kolmeen ryhmään: vaikutus kuulijaan, jonka voisi periaatteessa testata; väite fysiikasta; lukumystiikka tai salaliittoteoria.\n\nd) Arvioi, onko kunkin ryhmän väitteillä tieteellisiä perusteita. Millaisella tutkimuksella mahdollisia terveysvaikutuksia voisi selvittää luotettavasti?\n\nVastaa laatikkoon kohdan a) aallonpituus taajuudella $432\\,\\text{Hz}$ metreinä.",
+      "text": "Aineisto: <a href=\"https://yle.fi/a/3-11158392\" target=\"_blank\" rel=\"noopener\">Yle – 440 vai 432 hertsiä?</a>\n\nOnko $432\\,\\text{Hz}$ luonnon parantava taajuus? Lue Ylen artikkeli ja kuuntele sen ääninäytteet. Artikkeli kertoo viritystasosta eli siitä, mille taajuudelle soittimien a-sävel viritetään.\n\na) Laske, mikä on äänen aallonpituus ilmassa taajuudella $432\\,\\text{Hz}$ ja taajuudella $440\\,\\text{Hz}$. Äänen nopeus on $343\\,\\text{m/s}$.\n\nb) Vertaa taajuuksia ja aallonpituuksia. Arvioi, mitä fysikaalista merkitystä tällä erolla on.\n\nc) Selvitä artikkelista, millaisia erityisiä vaikutuksia $432\\,\\text{Hz}$:n viritystasolla väitetään olevan. Jaa väitteet kolmeen ryhmään: vaikutus kuulijaan, jonka voisi periaatteessa testata; väite fysiikasta; lukumystiikka tai salaliittoteoria.\n\nd) Arvioi, onko kunkin ryhmän väitteillä tieteellisiä perusteita. Millaisella tutkimuksella mahdollisia terveysvaikutuksia voisi selvittää luotettavasti?\n\nVastaa laatikkoon kohdan a) aallonpituuksien ero senttimetreinä.",
       "kind": [
         "data",
         "reasoning"
       ],
-      "answer": 0.794,
-      "unit": "m",
-      "tolerance": 0.02
+      "answer": 1.44,
+      "unit": "cm",
+      "tolerance": 0.03
     }
   ],
   "level3": [
@@ -403,7 +404,8 @@
       "text": "Viulisti soittaa A-kieltä yhtä aikaa $440\\,\\text{Hz}$:n viritysäänen kanssa. Hän kuulee huojuntataajuuden $4\\,\\text{Hz}$ eli neljä voimakasta hetkeä joka sekunti. Kun hän kiristää kieltä hieman, huojuntataajuus kasvaa arvoon $6\\,\\text{Hz}$. Mikä oli kielen taajuus ennen kiristämistä? Perustele, miksi vain yksi vastaus on mahdollinen.",
       "answer": 444,
       "unit": "Hz",
-      "tolerance": 0.002
+      "tolerance": 0.002,
+      "exact": true
     },
     {
       "id": "fy5-14-L3-03",

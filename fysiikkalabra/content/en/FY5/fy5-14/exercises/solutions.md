@@ -6,7 +6,7 @@
 **Conversions:** None needed: the distance is in metres and the time in seconds.
 **Substitution:** $v = \dfrac{2 \cdot 86.0\,\text{m}}{0.505\,\text{s}} = \dfrac{172.0\,\text{m}}{0.505\,\text{s}} = 340.59\,\text{m/s}$
 **Answer:** $341\,\text{m/s}$, three significant figures like the distance and the time.
-**Reasonableness:** The result is close to the table value $340\,\text{m/s}$ for air at about $15\,{}^\circ\text{C}$. If the distance had not been multiplied by two, the speed would have come out as about $170\,\text{m/s}$, which is clearly too small. With timing started by hand, the reaction time can still change the result by several per cent.
+**Reasonableness:** The result is close to the table value $340\,\text{m/s}$ for air at about $15\,{}^\circ\text{C}$. If the distance had not been multiplied by two, the speed would have come out as about $170\,\text{m/s}$, which is clearly too small. With hand timing, an uncertainty of about $0.2\,\text{s}$ would be about $40\,\%$ of the time $0.505\,\text{s}$ ($0.2 : 0.505 \approx 0.40$), so such a short time is measured with an app.
 
 ## fy5-14-L1-02
 **Given:** frequency of the ultrasound $f = 45.0\,\text{kHz}$, speed of sound in air $v = 340\,\text{m/s}$
@@ -256,12 +256,12 @@ Check: if $f_x$ had been $527\,\text{Hz}$, the wax would have brought it closer 
 
 ## fy5-14-L2-09
 **Given:** the frequencies $f_1 = 432\,\text{Hz}$ and $f_2 = 440\,\text{Hz}$, speed of sound in air $v = 343\,\text{m/s}$. The facts and claims for parts b)–d) are taken from the source material (Yle, published 25 January 2020, read 15 November 2026).
-**Find:** a) the wavelengths $\lambda_1$ and $\lambda_2$ in metres, b) a comparison of the frequencies and the wavelengths and the physical significance of the difference, c) the claims the article reports, d) an assessment of the grounds of the claims and a reliable study
+**Find:** a) the wavelengths $\lambda_1$ and $\lambda_2$ in metres and their difference $\Delta\lambda$ in centimetres, b) a comparison of the frequencies and the wavelengths and the physical significance of the difference, c) the claims the article reports, d) an assessment of the grounds of the claims and a reliable study
 **Principle:** Sound is a wave travelling in air, so the wave equation $v = f\lambda$ holds for it. The speed of sound depends on the medium and not on the frequency. Both sounds therefore travel at the same speed, and the higher frequency has the shorter wavelength.
-**Formula:** $v = f\lambda$, so $\lambda = \dfrac{v}{f}$
-**Conversions:** None needed: $1\,\text{Hz} = 1\,\tfrac{1}{\text{s}}$, so the unit of the speed divided by the frequency is the metre.
-**Substitution:** $\lambda_1 = \dfrac{343\,\text{m/s}}{432\,\text{Hz}} = 0.79398\,\text{m}$ and $\lambda_2 = \dfrac{343\,\text{m/s}}{440\,\text{Hz}} = 0.77955\,\text{m}$
-**Answer:** $0.794\,\text{m}$ at the frequency $432\,\text{Hz}$ and $0.780\,\text{m}$ at the frequency $440\,\text{Hz}$, three significant figures like the data.
+**Formula:** $v = f\lambda$, so $\lambda = \dfrac{v}{f}$ and $\Delta\lambda = \lambda_1 - \lambda_2$
+**Conversions:** At the end the difference is converted to centimetres ($1\,\text{m} = 100\,\text{cm}$). No other conversions are needed: $1\,\text{Hz} = 1\,\tfrac{1}{\text{s}}$, so the unit of the speed divided by the frequency is the metre.
+**Substitution:** $\lambda_1 = \dfrac{343\,\text{m/s}}{432\,\text{Hz}} = 0.79398\,\text{m}$ and $\lambda_2 = \dfrac{343\,\text{m/s}}{440\,\text{Hz}} = 0.77955\,\text{m}$, so $\Delta\lambda = 0.79398\,\text{m} - 0.77955\,\text{m} = 0.01443\,\text{m} = 1.44\,\text{cm}$
+**Answer:** The difference of the wavelengths is $1.44\,\text{cm}$. The wavelengths are $0.794\,\text{m}$ at the frequency $432\,\text{Hz}$ and $0.780\,\text{m}$ at the frequency $440\,\text{Hz}$, three significant figures like the data.
 **Reasonableness:** Computed backwards, $$
 \begin{aligned}
 &0.794\,\text{m} \cdot 432\,\text{Hz} \\

@@ -130,13 +130,13 @@ That the P wave arrives first is true, but it does not tell the ratio of the dis
 
 ## fy5-17-L3-02
 **Given:** thickness of the fat $d_\text{fat} = 4.0\,\text{cm}$, $v_\text{fat} = 1450\,\text{m/s}$, for muscle $v_\text{mus} = 1580\,\text{m/s}$, travel time of the echo $t = 80.0\,\mu\text{s}$ from the lower surface of the muscle layer
-**Find:** the true depth $d$ of the boundary from the surface of the skin, in centimetres
+**Find:** the thickness $d_\text{mus}$ of the muscle layer in centimetres
 **Principle:** The pulse first travels through the fat there and back and uses part of the travel time for it. The rest of the time is spent in the muscle there and back. In each layer the speed is constant, so the thickness of a layer is the speed times the time spent in the layer divided by two.
-**Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ t_\text{fat} &= \dfrac{2 d_\text{fat}}{v_\text{fat}} \\ d_\text{mus} &= \dfrac{v_\text{mus}\,(t - t_\text{fat})}{2} \\ d &= d_\text{fat} + d_\text{mus} \\ &= d_\text{fat} + \dfrac{v_\text{mus}}{2}\left(t - \dfrac{2 d_\text{fat}}{v_\text{fat}}\right) \end{aligned}$$
+**Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ t_\text{fat} &= \dfrac{2 d_\text{fat}}{v_\text{fat}} \\ d_\text{mus} &= \dfrac{v_\text{mus}\,(t - t_\text{fat})}{2} \\ &= \dfrac{v_\text{mus}}{2}\left(t - \dfrac{2 d_\text{fat}}{v_\text{fat}}\right) \end{aligned}$$
 **Conversions:** $d_\text{fat} = 4.0\,\text{cm} = 0.040\,\text{m}$, $t = 80.0 \cdot 10^{-6}\,\text{s}$; finally $1\,\text{m} = 100\,\text{cm}$.
-**Substitution:** $t_\text{fat} = \dfrac{2 \cdot 0.040\,\text{m}}{1450\,\text{m/s}} = 55.17 \cdot 10^{-6}\,\text{s}$, $d_\text{mus} = \dfrac{1580\,\text{m/s} \cdot 24.83 \cdot 10^{-6}\,\text{s}}{2} = 0.019\,62\,\text{m}$ and $d = 0.040\,\text{m} + 0.019\,62\,\text{m} = 0.059\,62\,\text{m} = 5.96\,\text{cm}$
-**Answer:** $5.96\,\text{cm}$ (the thickness of the fat $4.0\,\text{cm}$ would limit the answer to two significant figures, $6.0\,\text{cm}$; three figures are shown so that the difference from the result with a single speed can be seen).
-**Reasonableness:** A machine that assumes the speed $1540\,\text{m/s}$ would show the depth $$\begin{aligned} &1540\,\text{m/s} \cdot 80.0\,\mu\text{s} : 2 \\ &= 6.16\,\text{cm} \end{aligned}$$, which is $2\,\text{mm}$ too much. If the whole distance were muscle, the result would be $$\begin{aligned} &1580\,\text{m/s} \cdot 80.0\,\mu\text{s} : 2 \\ &= 6.32\,\text{cm} \end{aligned}$$. The true depth is less than both of these, because sound travels more slowly in fat.
+**Substitution:** $t_\text{fat} = \dfrac{2 \cdot 0.040\,\text{m}}{1450\,\text{m/s}} = 55.17 \cdot 10^{-6}\,\text{s}$, $d_\text{mus} = \dfrac{1580\,\text{m/s} \cdot 24.83 \cdot 10^{-6}\,\text{s}}{2} = 0.019\,62\,\text{m}$ $= 1.96\,\text{cm}$
+**Answer:** $1.96\,\text{cm}$ (the thickness of the fat $4.0\,\text{cm}$ would limit the answer to two significant figures, $2.0\,\text{cm}$; three figures are shown so that the difference from the result with a single speed can be seen).
+**Reasonableness:** The boundary is then at the depth $d = d_\text{fat} + d_\text{mus} = 4.0\,\text{cm} + 1.96\,\text{cm} = 5.96\,\text{cm}$. A machine that assumes the speed $1540\,\text{m/s}$ would show the depth $$\begin{aligned} &1540\,\text{m/s} \cdot 80.0\,\mu\text{s} : 2 \\ &= 6.16\,\text{cm} \end{aligned}$$, which is $2\,\text{mm}$ too much. If the whole distance were muscle, the result would be $$\begin{aligned} &1580\,\text{m/s} \cdot 80.0\,\mu\text{s} : 2 \\ &= 6.32\,\text{cm} \end{aligned}$$. The true depth is less than both of these, because sound travels more slowly in fat.
 
 The difference is still only a few per cent, so a single assumed speed is enough for most measurements.
 
