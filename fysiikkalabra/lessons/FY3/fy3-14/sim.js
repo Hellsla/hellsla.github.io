@@ -160,6 +160,7 @@ new p5((p) => {
     lab(__(`jaata`, {icenow: tx(iceNow * 1000, 0)}), bx, VES.bottom + ts(15), 'c', ts(12));
 
     // energy budget chart: bars to scale, gridlines, axis in kJ
+    CH.y0 = Math.min(318, 400 - ts(5) - 2 * ts(15) - ts(16));   // on a phone the chart ends higher: room for two legend rows
     const Y = (J) => CH.y0 - (CH.y0 - CH.y1) * (J / 1000) / JMAX;
     // the chart lies on a white card; its soft shadow is three pale outlines (no canvas blur: light on a phone)
     const cy0 = Math.max(2, CH.y1 - ts(18) - ts(16) - 8), cy1 = CH.y0 + ts(16) + ts(6);
@@ -188,13 +189,16 @@ new p5((p) => {
     lab(`$${tk(Qj)}$`, xj + CH.bw / 2, Y(Math.max(Qj, Qv)) - 8, 'c', ts(11));
     lab(__('vesi_2'), xv + CH.bw / 2, CH.y0 + ts(16), 'c', ts(12));
     lab(__('jaa_2'), xj + CH.bw / 2, CH.y0 + ts(16), 'c', ts(12));
-    // one legend line: colour → what the bar says
-    const ly = CH.y0 + ts(16) + ts(20);
-    let lx = 250;
-    for (const [txt, col] of [[__('luovuttaa'), [232, 89, 12]], [__('lammitys'), [25, 113, 194]], [__('sulatus'), [120, 185, 235]]]) {
-      p.noStroke(); p.fill(...col); p.rect(lx, ly - ts(9), ts(9), ts(9), 2);
-      lab(txt, lx + ts(12), ly, 'l', ts(10));
-      const b = labels[labels.length - 1]; lx = b.x1 + ts(7);
+    // legend on two rows, colour → what the bar says: the water's bar, then the two parts of the ice's bar
+    let ly = CH.y0 + ts(16) + ts(15);
+    for (const row of [[[__('luovuttaa'), [232, 89, 12]]], [[__('lammitys'), [25, 113, 194]], [__('sulatus'), [120, 185, 235]]]]) {
+      let lx = 306;                                             // under the chart card, clear of the vessel
+      for (const [txt, col] of row) {
+        p.noStroke(); p.fill(...col); p.rect(lx, ly - ts(9), ts(9), ts(9), 2);
+        lab(txt, lx + ts(12), ly, 'l', ts(12));
+        const b = labels[labels.length - 1]; lx = b.x1 + ts(7);
+      }
+      ly += ts(15);
     }
     window.simState.labels = labels;
   };

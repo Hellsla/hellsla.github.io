@@ -1,7 +1,7 @@
 {
   "version": 1,
   "contribution": "Absoluuttinen nollapiste määritetään kokeellisesti: mittausaineisto muutetaan suoraksi, suoraa jatketaan nollapaineeseen (ekstrapolointi) ja tuloksen epävarmuus arvioidaan jyrkimmän ja loivimman sopivan suoran avulla.",
-  "learn": ["muuttamaan mittausaineiston suoraksi ja jatkamaan suoraa nollapaineeseen.", "määrittämään absoluuttisen nollapisteen kokeellisesti ekstrapoloimalla.", "arvioimaan tuloksen epävarmuuden jyrkimmän ja loivimman sopivan suoran avulla."],
+  "learn": ["käsittelemään mittausaineistoa graafisesti ja tekemään siitä päätelmiä mittausalueen ulkopuolelle.", "määrittämään absoluuttisen nollapisteen kokeellisesti ekstrapoloimalla.", "arvioimaan tuloksen epävarmuuden jyrkimmän ja loivimman sopivan suoran avulla."],
   "prior": [
     "Kun tilavuus ja kaasun määrä pysyvät samoina, harvan kaasun paine on verrannollinen kelvinlämpötilaan, ja absoluuttinen nollapiste on kelvinasteikon nollakohta (luku *Termodynaaminen systeemi, tilanmuuttujat ja lämpötila*)",
     "Kaasun lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta, ja paine syntyy hiukkasten törmäyksistä seinämään (luku Termodynaaminen systeemi, tilanmuuttujat ja lämpötila)"
@@ -11,7 +11,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Pakkasyönä auton rengas on aamulla pehmeämpi kuin edellisenä iltapäivänä: kun ilma jäähtyy, sen paine pienenee. Voisiko paine pienentyä yhä lisää, jos jäähtyminen jatkuisi? Koulun laboratoriossa päästään harvoin alle $-20\\,{}^\\circ\\text{C}$:n, ja silti fysiikassa tiedetään, missä lämpötilassa kaasun paine olisi nolla.",
+      "text": "Pakkasyönä auton rengas on aamulla pehmeämpi kuin edellisenä iltapäivänä: kun ilma jäähtyy, sen paine pienenee. Voisiko paine pienentyä yhä lisää, jos jäähtyminen jatkuisi? Koulun laboratoriossa päästään harvoin alle $-20\\,{}^\\circ\\text{C}$:n, ja silti fysiikassa tiedetään, mikä on alin mahdollinen lämpötila.",
       "question": "Miten alin mahdollinen lämpötila voidaan määrittää mittauksilla, jotka tehdään aivan tavallisissa lämpötiloissa?"
     },
     {

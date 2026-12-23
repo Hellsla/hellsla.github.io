@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Absolute zero is determined experimentally: the measurement data are turned into a straight line, the line is extended to zero pressure (extrapolation), and the uncertainty of the result is estimated using the steepest and the shallowest line that still fit.",
   "learn": [
-    "turn measurement data into a straight line and extend the line to zero pressure.",
+    "process measurement data graphically and draw conclusions from it beyond the measured range.",
     "determine absolute zero experimentally by extrapolation.",
     "estimate the uncertainty of a result using the steepest and the shallowest line that fit."
   ],
@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "On a frosty night, a car tyre is softer in the morning than it was the previous afternoon: when the air cools, its pressure decreases. Could the pressure keep decreasing if the cooling continued? In a school laboratory, you rarely get below $-20\\,{}^\\circ\\text{C}$, and yet physics knows at which temperature the pressure of a gas would be zero.",
+      "text": "On a frosty night, a car tyre is softer in the morning than it was the previous afternoon: when the air cools, its pressure decreases. Could the pressure keep decreasing if the cooling continued? In a school laboratory, you rarely get below $-20\\,{}^\\circ\\text{C}$, and yet physics knows what the lowest possible temperature is.",
       "question": "How can the lowest possible temperature be determined from measurements made at quite ordinary temperatures?"
     },
     {

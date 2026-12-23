@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Absoluuttinen nollapiste määritetään kokeellisesti. Mittausaineisto muutetaan suoraksi. Suoraa jatketaan nollapaineeseen (ekstrapolointi). Tuloksen epävarmuus arvioidaan jyrkimmän ja loivimman sopivan suoran avulla.",
   "learn": [
-    "muuttamaan mittausaineiston suoraksi ja jatkamaan suoraa nollapaineeseen.",
+    "käsittelemään mittausaineistoa graafisesti ja tekemään siitä päätelmiä mittausalueen ulkopuolelle.",
     "määrittämään absoluuttisen nollapisteen kokeellisesti ekstrapoloimalla.",
     "arvioimaan tuloksen epävarmuuden jyrkimmän ja loivimman sopivan suoran avulla."
   ],
@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Pakkasyönä auton rengas on aamulla pehmeämpi kuin edellisenä iltapäivänä. Kun ilma jäähtyy, sen paine pienenee. Voisiko paine pienentyä yhä lisää, jos jäähtyminen jatkuisi? Koulun laboratoriossa päästään harvoin alle $-20\\,{}^\\circ\\text{C}$:n. Silti fysiikassa tiedetään, missä lämpötilassa kaasun paine olisi nolla.",
+      "text": "Pakkasyönä auton rengas on aamulla pehmeämpi kuin edellisenä iltapäivänä. Kun ilma jäähtyy, sen paine pienenee. Voisiko paine pienentyä yhä lisää, jos jäähtyminen jatkuisi? Koulun laboratoriossa päästään harvoin alle $-20\\,{}^\\circ\\text{C}$:n. Silti fysiikassa tiedetään, mikä on alin mahdollinen lämpötila.",
       "question": "Miten alin mahdollinen lämpötila voidaan määrittää mittauksilla, jotka tehdään aivan tavallisissa lämpötiloissa?"
     },
     {

@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: only the mass changes",
-      "intro": "Test prediction 1. The celestial body is locked to the Earth, and only the mass changes. Record the weight for at least two masses, for example $10\\,\\text{kg}$, $20\\,\\text{kg}$ and $30\\,\\text{kg}$. Also watch how the extension of the spring changes.",
+      "intro": "Test prediction 1. The celestial body is locked to the Earth, and only the mass changes. Record the weight for at least two masses, for example $10\\,\\text{kg}$, $20\\,\\text{kg}$ and $30\\,\\text{kg}$. Also watch how the extension of the spring changes. The height of the bars does not change, because the scale of the chart changes with the mass: read the weight above the bar.",
       "initial": {
         "body": "Maa",
         "m": 10

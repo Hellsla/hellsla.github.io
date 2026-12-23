@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "Aino: Puristuksessa ilman paine kasvaa. Hiukkaset törmäävät seiniin entistä tiheämmin. Korkea paine nostaa ilman lämpötilaa.",
-          "feedback": "Kokeen 2 johtavassa sylinterissä ilma puristui samaan tilavuuteen $75\\,\\%$. Sen paine kasvoi 1,33-kertaiseksi, mutta lämpötila palasi $293\\,\\text{K}$:iin. Korkea paine ei siis yksin tee kaasusta kuumaa. Lämpötilan nousun ratkaisee se, kuinka paljon energiaa kaasuun jää."
+          "feedback": "Kokeen 1 johtavassa sylinterissä ilma puristui samaan tilavuuteen $75\\,\\%$. Sen paine kasvoi 1,33-kertaiseksi, mutta lämpötila palasi $293\\,\\text{K}$:iin. Korkea paine ei siis yksin tee kaasusta kuumaa. Lämpötilan nousun ratkaisee se, kuinka paljon energiaa kaasuun jää."
         },
         {
           "text": "Bea: Mäntä tekee ilmaan työtä. Työ siirtää ilmaan energiaa, joten ilman sisäenergia kasvaa ja lämpötila nousee.",
@@ -64,7 +64,7 @@
         },
         {
           "text": "Cem: Ilmassa on tietty määrä lämpöä. Puristuksessa sama lämpö tiivistyy pienempään tilaan. Siksi ilma tuntuu kuumemmalta.",
-          "feedback": "Selitys pitää lämpöä aineena, jota ilmassa on tietty määrä. Silloin sama puristus lämmittäisi aina yhtä paljon. Kokeessa 2 puristus oli molemmilla kerroilla sama. Eristetyssä sylinterissä lämpötila nousi noin $37\\,\\text{K}$. Johtavassa sylinterissä se palasi $293\\,\\text{K}$:iin, koska seinien kautta siirtyi pois lämpömäärä noin $12\\,\\text{J}$."
+          "feedback": "Selitys pitää lämpöä aineena, jota ilmassa on tietty määrä. Silloin sama puristus lämmittäisi aina yhtä paljon. Kokeessa 1 puristus oli molemmilla kerroilla sama. Eristetyssä sylinterissä lämpötila nousi noin $37\\,\\text{K}$. Johtavassa sylinterissä se palasi $293\\,\\text{K}$:iin, koska seinien kautta siirtyi pois lämpömäärä noin $12\\,\\text{J}$."
         }
       ],
       "reveal": {
@@ -117,45 +117,11 @@
       "calc": "Mäntään osuva hiukkanen kimpoaa kuin pallo mailasta. Mäntä liikkuu hiukkasta vastaan nopeudella $u$. Silloin hiukkasen nopeus männän suunnassa kasvaa $2u$:n verran: $v_x' = 2u - v_x$. Männän työ $W$ on hiukkasten näin saama liike-energia. Se on yhtä suuri kuin männän voima kertaa matka. Kun mäntä vedetään ulos, hiukkaset kimpoavat hitaampina ja $W$ on negatiivinen. Eristetyssä sylinterissä $Q = 0$ ja $\\Delta U = W$. Johtava seinä on huoneen lämpötilassa $293\\,\\text{K}$. Seinään osuva hiukkanen kimpoaa pienemmällä energialla, jos kaasu on huonetta lämpimämpää. Se kimpoaa suuremmalla energialla, jos kaasu on kylmempää. Näin siirtynyt energia on lämpömäärä $Q$, ja $\\Delta U = Q + W$. Hidas mäntä liikkuu noin $50$ kertaa hitaammin kuin hiukkaset keskimäärin. Nopea mäntä liikkuu vain noin $3{,}5$ kertaa hitaammin. Nopeaan mäntään hiukkaset osuvat suuremmalla suhteellisella nopeudella, eikä energia ehdi jakautua tasaisesti. Siksi kaasu vastustaa mäntää enemmän, ja samalla matkalla työ on suurempi. Eristetyssä sylinterissä lämpötila nousee täsmälleen työn verran enemmän, $\\Delta T = W/C$. Lämpötila lasketaan hiukkasten kokonaisenergiasta. Paine $p/p_0$ lasketaan lämpötilasta ja tilavuudesta."
     },
     {
-      "id": "koe-1",
-      "stage": "tutki",
-      "type": "experiment",
-      "title": "Koe 1: vain männän nopeus muuttuu",
-      "intro": "Testaa ennuste 2. Seinät on lukittu eristetyiksi, ja vain männän nopeus muuttuu. Paina simulaatiossa *Alusta* ja *Työnnä mäntää*. Kun mäntä on pysähtynyt ($V = 75\\,\\%$), paina *Kirjaa mittaus*. Vaihda sitten männän nopeus. Paina taas *Alusta* ja *Työnnä mäntää*, ja kirjaa uudelleen. Vertaa kummallakin kerralla sisäenergian muutosta $\\Delta U$, työtä $W$ ja lämpötilan nousua $\\Delta T$. Hidas työntö kestää noin $19\\,\\text{s}$. *Nopeus: nopea* nopeuttaa katselua. Lukemat eivät muutu.",
-      "initial": {
-        "push": "hidas",
-        "wall": "eristetty"
-      },
-      "locked": [
-        "wall"
-      ],
-      "vary": "push",
-      "names": {
-        "push": "männän nopeus",
-        "wall": "seinät"
-      },
-      "measure": [
-        {
-          "key": "W",
-          "label": "W (J)"
-        },
-        {
-          "key": "dU",
-          "label": "ΔU (J)"
-        },
-        {
-          "key": "dT",
-          "label": "ΔT (K)"
-        }
-      ],
-      "min": 2
-    },
-    {
       "id": "koe-2",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Koe 2: vain seinät muuttuvat",
-      "intro": "Testaa ennuste 1. Männän nopeus on lukittu hitaaksi, ja vain seinät muuttuvat. Tee ensin työntö eristetyssä sylinterissä (*Alusta*, *Työnnä mäntää*). Kirjaa, kun mäntä on pysähtynyt. Vaihda sitten seinät johtaviksi. Paina *Alusta* ja *Työnnä mäntää*. Kun mäntä on pysähtynyt, odota, kunnes $T$ on noin $293\\,\\text{K}$. Kirjaa vasta sitten. Seuraa samalla pylväitä. Ylöspäin osoittava pylväs on kaasuun tullutta energiaa. Alaspäin osoittava pylväs on kaasusta lähtenyttä energiaa.",
+      "title": "Koe 1: vain seinät muuttuvat",
+      "intro": "Testaa ennuste 1. Männän nopeus on lukittu hitaaksi, ja vain seinät muuttuvat. Tee ensin työntö eristetyssä sylinterissä (*Alusta*, *Työnnä mäntää*). Kirjaa, kun mäntä on pysähtynyt. Vaihda sitten seinät johtaviksi. Paina *Alusta* ja *Työnnä mäntää*. Kun mäntä on pysähtynyt, odota, kunnes $T$ on noin $293\\,\\text{K}$. Kirjaa vasta sitten. Seuraa samalla pylväitä. Ylöspäin osoittava pylväs on kaasuun tullutta energiaa. Alaspäin osoittava pylväs on kaasusta lähtenyttä energiaa. Hidas työntö kestää noin $19\\,\\text{s}$. *Nopeus: nopea* nopeuttaa katselua. Lukemat eivät muutu.",
       "initial": {
         "push": "hidas",
         "wall": "eristetty"
@@ -214,6 +180,40 @@
           }
         ]
       }
+    },
+    {
+      "id": "koe-1",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Koe 2: vain männän nopeus muuttuu",
+      "intro": "Testaa ennuste 2. Seinät on lukittu eristetyiksi, ja vain männän nopeus muuttuu. Paina simulaatiossa *Alusta* ja *Työnnä mäntää*. Kun mäntä on pysähtynyt ($V = 75\\,\\%$), paina *Kirjaa mittaus*. Vaihda sitten männän nopeus. Paina taas *Alusta* ja *Työnnä mäntää*, ja kirjaa uudelleen. Vertaa kummallakin kerralla sisäenergian muutosta $\\Delta U$, työtä $W$ ja lämpötilan nousua $\\Delta T$. Hidas työntö kestää noin $19\\,\\text{s}$. *Nopeus: nopea* nopeuttaa katselua. Lukemat eivät muutu.",
+      "initial": {
+        "push": "hidas",
+        "wall": "eristetty"
+      },
+      "locked": [
+        "wall"
+      ],
+      "vary": "push",
+      "names": {
+        "push": "männän nopeus",
+        "wall": "seinät"
+      },
+      "measure": [
+        {
+          "key": "W",
+          "label": "W (J)"
+        },
+        {
+          "key": "dU",
+          "label": "ΔU (J)"
+        },
+        {
+          "key": "dT",
+          "label": "ΔT (K)"
+        }
+      ],
+      "min": 2
     },
     {
       "id": "johtopaatos",

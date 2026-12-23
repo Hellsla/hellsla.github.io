@@ -16,8 +16,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Retkellä kylmälaukussa on jääpussi ja juomapulloja. Ulkona on helle, ja laukun seinät päästävät sisään vähän lämpöä koko ajan. Muutaman tunnin ajan juomat ovat jääkylmiä. Sitten jäästä ei ole enää jäljellä muuta kuin vettä, ja parin tunnin kuluttua juomat eivät ole enää kylmiä.",
-      "question": "Alussa seinän läpi tulee koko ajan sama teho. Miksi juomat pysyvät kylminä tuntikausia mutta lämpenevät sitten nopeasti?"
+      "text": "Retkellä kylmälaukussa on jääpussi ja juomapulloja. Ulkona on helle, ja laukun seinät päästävät sisään vähän lämpöä koko ajan.",
+      "question": "Mihin seinien läpi tuleva energia kuluu, ja miten se näkyy laukun lämpötilassa?"
     },
     {
       "id": "pr-teho",
@@ -217,7 +217,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi kuvaajaan ja taulukoihin. Palaa sitten alun kysymykseen: miksi juomat pysyvät kylminä tuntikausia mutta lämpenevät sitten nopeasti, vaikka seinän läpi tulee alussa koko ajan sama teho? Missä vaiheessa energia kuluu olomuodon muutokseen ja missä lämpötilan nostamiseen? Ennusteessa 2 taulukko ei vain vahvista oikeaa vastausta vaan hylkää myös houkuttelevan mallin \"aika lyhenee yhtä monta prosenttia kuin ero kasvaa\": mitä tulolle $Pt$ tapahtuu, ja miksi aika on kääntäen verrannollinen tehoon?",
+      "prompt": "Vertaa ennusteitasi kuvaajaan ja taulukoihin. Palaa sitten alun kysymykseen: mihin seinien läpi tuleva energia kuluu, ja miten se näkyy laukun lämpötilassa? Missä vaiheessa energia kuluu olomuodon muutokseen ja missä lämpötilan nostamiseen? Ennusteessa 2 taulukko ei vain vahvista oikeaa vastausta vaan hylkää myös houkuttelevan mallin \"aika lyhenee yhtä monta prosenttia kuin ero kasvaa\": mitä tulolle $Pt$ tapahtuu, ja miksi aika on kääntäen verrannollinen tehoon?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -351,7 +351,7 @@
       "type": "numeric",
       "title": "3. Kaksi energian kohdetta",
       "prompt": "Pakastimesta otettu $0{,}60\\,\\text{kg}$:n jääpussi on $-10\\,{}^\\circ\\text{C}$:ssa. Kuinka paljon energiaa tarvitaan, jotta jää lämpenee $0\\,{}^\\circ\\text{C}$:seen ja sulaa kokonaan vedeksi, jonka lämpötila on $0\\,{}^\\circ\\text{C}$? Jään ominaislämpökapasiteetti on $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Vastaa kilojouleina.",
-      "answer": 210,
+      "answer": 213,
       "unit": "kJ",
       "tolerance": 0.02,
       "hints": [

@@ -121,7 +121,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain massa muuttuu",
-      "intro": "Testaa ennuste 1. Taivaankappale on lukittu Maaksi, ja vain massa muuttuu. Kirjaa paino ainakin kahdella massalla, esimerkiksi $10\\,\\text{kg}$, $20\\,\\text{kg}$ ja $30\\,\\text{kg}$. Katso samalla, miten jousen venymä muuttuu.",
+      "intro": "Testaa ennuste 1. Taivaankappale on lukittu Maaksi, ja vain massa muuttuu. Kirjaa paino ainakin kahdella massalla, esimerkiksi $10\\,\\text{kg}$, $20\\,\\text{kg}$ ja $30\\,\\text{kg}$. Katso samalla, miten jousen venymä muuttuu. Palkkien korkeus ei muutu, koska kaavion asteikko vaihtuu massan mukana. Lue paino palkin yläpuolelta.",
       "initial": {
         "body": "Maa",
         "m": 10

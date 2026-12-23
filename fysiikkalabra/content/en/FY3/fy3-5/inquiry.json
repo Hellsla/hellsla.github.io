@@ -55,7 +55,7 @@
       "choices": [
         {
           "text": "Aino: When the air is compressed, its pressure increases. The particles hit the walls more often, and the high pressure raises the temperature of the air.",
-          "feedback": "In the conducting cylinder of experiment 2, the air was compressed to $75\\,\\%$ of the volume and its pressure increased to 1.33 times the original, but the temperature returned to $293\\,\\text{K}$. So high pressure alone does not make a gas hot. What decides the rise in temperature is how much energy stays in the gas."
+          "feedback": "In the conducting cylinder of experiment 1, the air was compressed to $75\\,\\%$ of the volume and its pressure increased to 1.33 times the original, but the temperature returned to $293\\,\\text{K}$. So high pressure alone does not make a gas hot. What decides the rise in temperature is how much energy stays in the gas."
         },
         {
           "text": "Bea: The piston does work on the air. Work transfers energy to the air, so the internal energy of the air increases and its temperature rises.",
@@ -64,7 +64,7 @@
         },
         {
           "text": "Cem: The air contains a certain amount of heat. When it is compressed, the same heat is packed into a smaller space, so the air feels hotter.",
-          "feedback": "This explanation treats heat as a substance of which the air contains a certain amount. Then the same compression would always heat by the same amount. In experiment 2 the compression was the same both times, but in the insulated cylinder the temperature rose by about $37\\,\\text{K}$, while in the conducting one it returned to $293\\,\\text{K}$, because a quantity of heat of about $12\\,\\text{J}$ was transferred out through the walls."
+          "feedback": "This explanation treats heat as a substance of which the air contains a certain amount. Then the same compression would always heat by the same amount. In experiment 1 the compression was the same both times, but in the insulated cylinder the temperature rose by about $37\\,\\text{K}$, while in the conducting one it returned to $293\\,\\text{K}$, because a quantity of heat of about $12\\,\\text{J}$ was transferred out through the walls."
         }
       ],
       "reveal": {
@@ -117,45 +117,11 @@
       "calc": "A particle that hits the piston bounces off like a ball off a bat: if the piston moves towards it at speed $u$, the speed of the particle in the direction of the piston increases by $2u$, $v_x' = 2u - v_x$. The work $W$ of the piston is the kinetic energy the particles gain in this way, equal to the force of the piston times the distance. When the piston is pulled out, the particles bounce off slower and $W$ is negative. In an insulated cylinder $Q = 0$ and $\\Delta U = W$. A conducting wall is at room temperature $293\\,\\text{K}$: a particle that hits it bounces off with less energy if the gas is warmer than the room, and with more if the gas is colder. The energy transferred in this way is the quantity of heat $Q$, and $\\Delta U = Q + W$. The slow piston moves about $50$ times slower than the particles on average, the fast one only about $3.5$ times slower. The particles hit a fast piston at a greater relative speed, and the energy does not have time to spread evenly, so the gas resists the piston more and over the same distance the work is greater; in an insulated cylinder the temperature rises by exactly as much more as the work, $\\Delta T = W/C$. The temperature is calculated from the total energy of the particles and the pressure $p/p_0$ from the temperature and the volume."
     },
     {
-      "id": "koe-1",
-      "stage": "tutki",
-      "type": "experiment",
-      "title": "Experiment 1: only the piston speed changes",
-      "intro": "Test prediction 2. The walls are locked as insulated, and only the speed of the piston changes. In the simulation press *Reset* and *Push the piston*. When the piston has stopped ($V = 75\\,\\%$), press *Record measurement*. Then change the speed of the piston, press *Reset* and *Push the piston* again, and record again. Compare, for both runs, the change in internal energy $\\Delta U$ and the work $W$ and the temperature rise $\\Delta T$. A slow push takes about $19\\,\\text{s}$; *Speed: fast* speeds up the viewing without changing the readings.",
-      "initial": {
-        "push": "hidas",
-        "wall": "eristetty"
-      },
-      "locked": [
-        "wall"
-      ],
-      "vary": "push",
-      "names": {
-        "push": "piston speed",
-        "wall": "walls"
-      },
-      "measure": [
-        {
-          "key": "W",
-          "label": "W (J)"
-        },
-        {
-          "key": "dU",
-          "label": "ΔU (J)"
-        },
-        {
-          "key": "dT",
-          "label": "ΔT (K)"
-        }
-      ],
-      "min": 2
-    },
-    {
       "id": "koe-2",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Experiment 2: only the walls change",
-      "intro": "Test prediction 1. The speed of the piston is locked to slow, and only the walls change. First do the push in an insulated cylinder (*Reset*, *Push the piston*) and record when the piston has stopped. Then change the walls to conducting, press *Reset* and *Push the piston*. When the piston has stopped, wait until $T$ is about $293\\,\\text{K}$, and only then record. Also watch the bars: the bar pointing up is energy that has entered the gas, the bar pointing down is energy that has left the gas.",
+      "title": "Experiment 1: only the walls change",
+      "intro": "Test prediction 1. The speed of the piston is locked to slow, and only the walls change. First do the push in an insulated cylinder (*Reset*, *Push the piston*) and record when the piston has stopped. Then change the walls to conducting, press *Reset* and *Push the piston*. When the piston has stopped, wait until $T$ is about $293\\,\\text{K}$, and only then record. Also watch the bars: the bar pointing up is energy that has entered the gas, the bar pointing down is energy that has left the gas. A slow push takes about $19\\,\\text{s}$; *Speed: fast* speeds up the viewing without changing the readings.",
       "initial": {
         "push": "hidas",
         "wall": "eristetty"
@@ -214,6 +180,40 @@
           }
         ]
       }
+    },
+    {
+      "id": "koe-1",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Experiment 2: only the piston speed changes",
+      "intro": "Test prediction 2. The walls are locked as insulated, and only the speed of the piston changes. In the simulation press *Reset* and *Push the piston*. When the piston has stopped ($V = 75\\,\\%$), press *Record measurement*. Then change the speed of the piston, press *Reset* and *Push the piston* again, and record again. Compare, for both runs, the change in internal energy $\\Delta U$ and the work $W$ and the temperature rise $\\Delta T$. A slow push takes about $19\\,\\text{s}$; *Speed: fast* speeds up the viewing without changing the readings.",
+      "initial": {
+        "push": "hidas",
+        "wall": "eristetty"
+      },
+      "locked": [
+        "wall"
+      ],
+      "vary": "push",
+      "names": {
+        "push": "piston speed",
+        "wall": "walls"
+      },
+      "measure": [
+        {
+          "key": "W",
+          "label": "W (J)"
+        },
+        {
+          "key": "dU",
+          "label": "ΔU (J)"
+        },
+        {
+          "key": "dT",
+          "label": "ΔT (K)"
+        }
+      ],
+      "min": 2
     },
     {
       "id": "johtopaatos",

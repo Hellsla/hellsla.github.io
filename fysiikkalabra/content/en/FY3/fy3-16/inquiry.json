@@ -16,8 +16,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "On a trip, a cool bag contains an ice pack and bottles of drinks. It is hot outside, and the walls of the bag let in a little heat all the time. For a few hours the drinks are ice cold. Then there is nothing left of the ice but water, and a couple of hours later the drinks are no longer cold.",
-      "question": "At the start, the same power comes through the wall all the time. Why do the drinks stay cold for hours but then warm up quickly?"
+      "text": "On a trip, a cool bag contains an ice pack and bottles of drinks. It is hot outside, and the walls of the bag let in a little heat all the time.",
+      "question": "Where does the energy coming through the walls go, and how does it show in the temperature of the bag?"
     },
     {
       "id": "pr-teho",
@@ -217,7 +217,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Go back to your predictions",
-      "prompt": "Compare your predictions with the graph and the tables. Then go back to the question at the start: why do the drinks stay cold for hours and then warm up quickly, even though the same power comes through the wall all the time at the start? At what stage is the energy used for a change of state, and at what stage for raising the temperature? In Prediction 2 the table does not only confirm the correct answer but also rejects the tempting model \"the time becomes shorter by the same percentage as the difference increases\": what happens to the product $Pt$, and why is the time inversely proportional to the power?",
+      "prompt": "Compare your predictions with the graph and the tables. Then go back to the question at the start: where does the energy coming through the walls go, and how does it show in the temperature of the bag? At what stage is the energy used for a change of state, and at what stage for raising the temperature? In Prediction 2 the table does not only confirm the correct answer but also rejects the tempting model \"the time becomes shorter by the same percentage as the difference increases\": what happens to the product $Pt$, and why is the time inversely proportional to the power?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -351,7 +351,7 @@
       "type": "numeric",
       "title": "3. Two destinations of energy",
       "prompt": "A $0.60\\,\\text{kg}$ ice pack taken from the freezer is at $-10\\,{}^\\circ\\text{C}$. How much energy is needed for the ice to warm to $0\\,{}^\\circ\\text{C}$ and melt completely into water at $0\\,{}^\\circ\\text{C}$? The specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Give your answer in kilojoules.",
-      "answer": 210,
+      "answer": 213,
       "unit": "kJ",
       "tolerance": 0.02,
       "hints": [
