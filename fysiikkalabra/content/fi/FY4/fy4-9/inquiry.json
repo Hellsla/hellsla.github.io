@@ -51,7 +51,7 @@
     "after": "exp-1",
     "min": 2
    },
-   "prompt": "Kärry, jonka massa on $1{,}0\\,\\text{kg}$, kulkee nopeudella $2{,}0\\,\\text{m/s}$ ja pysähtyy seinän puskuriin. Ensin puskuri on kova, sitten pehmeä. Miten puskurin suurin voima ja puskurin kärrylle antama impulssi muuttuvat, kun puskuri vaihdetaan pehmeään?",
+   "prompt": "Kärry, jonka massa on $1{,}0\\,\\text{kg}$, kulkee nopeudella $2{,}0\\,\\text{m/s}$ ja pysähtyy seinän puskuriin. Ensin puskuri on kova, sitten pehmeä. Impulssi kuvaa voiman kokonaisvaikutusta törmäyksen aikana: keskimääräinen voima kertaa törmäyksen kesto. Miten puskurin suurin voima ja puskurin kärrylle antama impulssi muuttuvat, kun puskuri vaihdetaan pehmeään?",
    "choices": [
     {
      "text": "Suurin voima pienenee, mutta impulssi pysyy samana.",

@@ -329,7 +329,7 @@ a alas
 ## fy4-13-L2-07
 **Given:** cart $m_1 = 2.0\,\text{kg}$, hanging mass $m_2 = 0.50\,\text{kg}$, $g = 9.81\,\text{m/s}^2$; friction and air resistance are neglected, the string and the pulley are light; the student's result $2.5\,\text{m/s}^2$
 **Find:** the error in the student's solution and the correct acceleration $a$ in $\text{m/s}^2$
-**Principle:** Each body gets its own equation of motion, and the acceleration accelerates the whole system: both the cart and the hanging mass. The student's equations $T = m_1 a$ and $m_2 g - T = m_2 a$ are correct, but the solution contains an error.
+**Principle:** Each body gets its own equation of motion, and the whole system accelerates: both the cart and the hanging mass. The student's equations $T = m_1 a$ and $m_2 g - T = m_2 a$ are correct, but the solution contains an error.
 **Free-body diagram:** The cart as a rectangle, positive direction to the right: $\overline{G}_1$ and $\overline{N}$ cancel, and in the horizontal direction only $\overline{T}_1$ acts. The hanging mass as a rectangle, positive direction down: $\overline{G}_2$ down and $\overline{T}_2$ up.
 ```voimakuvio
 pinta 0

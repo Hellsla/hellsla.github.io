@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: lankun kallistaminen",
-      "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee puu puulla -pinnat ja massan $2{,}0\\,\\text{kg}$. Muuta vain kulmaa $\\alpha$. Kirjaa mittaus ainakin kulmilla $0^\\circ$, $10^\\circ$ ja $20^\\circ$. Kasvata sitten kulmaa asteen kerrallaan, kunnes laatikko lähtee liukumaan, ja kirjaa myös viimeinen kulma, jolla se pysyy paikallaan, ja ensimmäinen, jolla se liukuu.",
+      "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee puu puulla -pinnat ja massan $2{,}0\\,\\text{kg}$. Muuta vain kulmaa $\\alpha$. Kirjaa mittaus ainakin kulmilla $0^\\circ$, $10^\\circ$ ja $20^\\circ$. Kasvata sitten kulmaa asteen kerrallaan. Laatikko liukuu, kun kuvaajan piste muuttuu renkaaksi ja kitkavoima pienenee; painamalla *Käynnistä* näet liukumisen. Kirjaa myös viimeinen kulma, jolla laatikko pysyy paikallaan, ja ensimmäinen, jolla se liukuu.",
       "initial": {
         "pinta": "puu",
         "m": "2",

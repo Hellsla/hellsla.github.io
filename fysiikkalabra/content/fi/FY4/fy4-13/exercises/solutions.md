@@ -317,7 +317,7 @@ a alas
 ## fy4-13-L2-07
 **Annettu:** kärry $m_1 = 2{,}0\,\text{kg}$, punnus $m_2 = 0{,}50\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$; kitka ja ilmanvastus jätetään huomiotta, lanka ja väkipyörä ovat kevyet; oppilaan tulos $2{,}5\,\text{m/s}^2$
 **Kysytty:** oppilaan ratkaisun virhe ja oikea kiihtyvyys $a$ yksikössä $\text{m/s}^2$
-**Periaate:** Kummallekin kappaleelle kirjoitetaan oma liikeyhtälö, ja kiihtyvyys kiihdyttää koko systeemiä: sekä kärryä että punnusta. Oppilaan yhtälöt $T = m_1 a$ ja $m_2 g - T = m_2 a$ ovat oikeat, mutta ratkaisussa on virhe.
+**Periaate:** Kummallekin kappaleelle kirjoitetaan oma liikeyhtälö, ja koko systeemi kiihtyy: sekä kärry että punnus. Oppilaan yhtälöt $T = m_1 a$ ja $m_2 g - T = m_2 a$ ovat oikeat, mutta ratkaisussa on virhe.
 **Voimakuvio:** Kärry suorakulmiona, positiivinen suunta oikealle: $\overline{G}_1$ ja $\overline{N}$ kumoavat toisensa, ja vaakasuunnassa vaikuttaa vain $\overline{T}_1$. Punnus suorakulmiona, positiivinen suunta alas: $\overline{G}_2$ alas ja $\overline{T}_2$ ylös.
 ```voimakuvio
 pinta 0

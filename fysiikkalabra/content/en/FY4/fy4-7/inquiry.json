@@ -29,7 +29,7 @@
         {
           "text": "$0.46\\,\\text{m}$",
           "correct": true,
-          "feedback": "Correct. The time of rise is $t = \\tfrac{v}{g} \\approx 0.31\\,\\text{s}$, and the average velocity during the rise is half the initial velocity, so $$\\begin{aligned} &h = \\tfrac{v}{2} \\cdot \\tfrac{v}{g} \\\\ &= \\tfrac{v^2}{2g} \\\\ &= \\tfrac{(3.0\\,\\text{m/s})^2}{2 \\cdot 9.81\\,\\text{m/s}^2} \\\\ &\\approx 0.46\\,\\text{m} \\end{aligned}$$. The result is the same as on the ramp. In this chapter you find out why the height of the rise depends on the square of the speed."
+          "feedback": "Correct. The time of rise is $t = \\tfrac{v}{g} \\approx 0.31\\,\\text{s}$, and the average velocity during the rise is half the initial velocity, so $$\\begin{aligned} &h = \\tfrac{v}{2} \\cdot \\tfrac{v}{g} \\\\ &= \\tfrac{v^2}{2g} \\\\ &= \\tfrac{(3.0\\,\\text{m/s})^2}{2 \\cdot 9.81\\,\\text{m/s}^2} \\\\ &\\approx 0.46\\,\\text{m} \\end{aligned}$$. Keep the result in mind: next you predict how a cart climbs a ramp."
         },
         {
           "text": "$0.92\\,\\text{m}$",

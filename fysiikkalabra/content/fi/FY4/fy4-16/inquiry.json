@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Fysiikan ryhmä vie kylpyhuonevaa'an kauppakeskuksen hissiin ja seuraa sen lukemaa, kun hissi lähtee ylös, kulkee ja pysähtyy. Ikkunasta näkyy laskuvarjohyppääjä, joka laskeutuu varjon varassa tasaisella nopeudella, vaikka paino vetää häntä alas koko ajan. Pulkkamäellä kaksi lasta laskee saman mäen eri puolia: toinen jyrkkää ja lyhyttä, toinen loivaa ja pitkää rinnettä. Jyrkältä puolelta laskenut liukuu tasaisella paljon pidemmälle, mutta kun pysähtymiskohdat mitataan, kumpikin on yhtä kaukana mäen huipusta.",
+      "text": "Fysiikan ryhmä vie kylpyhuonevaa'an kauppakeskuksen hissiin ja seuraa sen lukemaa, kun hissi lähtee ylös, kulkee ja pysähtyy. Ikkunasta näkyy laskuvarjohyppääjä, joka laskeutuu varjon varassa tasaisella nopeudella, vaikka paino vetää häntä alas koko ajan. Pulkkamäellä kaksi lasta laskee saman mäen eri puolia: toinen jyrkkää ja lyhyttä, toinen loivaa ja pitkää rinnettä. Kun pysähtymiskohdat mitataan, kumpikin on yhtä kaukana mäen huipusta.",
       "question": "Kaikissa kolmessa tilanteessa vaikuttavat tutut voimat. Milloin tilanne kannattaa ratkaista voimilla ja milloin energialla, ja miksi pulkat pysähtyvät yhtä kauas huipusta?"
     },
     {

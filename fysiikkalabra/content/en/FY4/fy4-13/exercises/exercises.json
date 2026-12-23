@@ -298,7 +298,7 @@
         },
         {
           "text": "The string is inextensible, so the trolley and the hanging mass have the same magnitude of acceleration $a$.",
-          "feedback": "The statement is true, but it does not explain the answer. The same acceleration holds in both experiments, and it does not tell how $T$ changes when the masses are swapped."
+          "feedback": "The statement is true, but it does not explain the answer. In each experiment the two bodies have the same acceleration as each other, and this does not tell how $T$ changes when the masses are swapped."
         }
       ]
     },

@@ -86,7 +86,7 @@
         "after": "exp-2",
         "min": 3
       },
-      "prompt": "A cart first moves in the positive direction at $6.0\\,\\text{m/s}$ and slows down steadily: its acceleration stays the same the whole time. At $t = 3.0\\,\\text{s}$ the cart's velocity is zero. What is the acceleration at that moment, and what happens afterwards?",
+      "prompt": "A cart first moves in the positive direction at $6.0\\,\\text{m/s}$, and its velocity decreases by $2.0\\,\\text{m/s}$ every second. At $t = 3.0\\,\\text{s}$ the velocity is zero. What is the acceleration at exactly that moment, and what happens after it?",
       "choices": [
         {
           "text": "The acceleration is zero because the velocity is zero, and the cart stays at rest.",

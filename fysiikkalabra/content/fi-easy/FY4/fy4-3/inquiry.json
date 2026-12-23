@@ -117,7 +117,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: liukuminen eri pinnoilla",
-      "intro": "Testaa ennuste 1. Alkutilassa lähtönopeus on $v_0 = 3{,}0\\,\\text{m/s}$ ja pinta on matto. Paina *Käynnistä* ja odota, että ajo päättyy. Kirjaa sitten mittaus. Toista puulattialla, jäällä ja kitkattomalla pinnalla. Kirjaa kaikki neljä pintaa, koska ennuste koskee kitkatonta pintaa. Katso joka kerta voimakuviota irrotuksen jälkeen: mitkä voimat jäävät?",
+      "intro": "Testaa ennuste 1. Alkutilassa lähtönopeus on $v_0 = 3{,}0\\,\\text{m/s}$ ja pinta on matto. Paina *Käynnistä* ja odota, että ajo päättyy. Kirjaa sitten mittaus. Toista puulattialla, jäällä ja kitkattomalla pinnalla. Kirjaa kaikki neljä pintaa, koska ennuste koskee kitkatonta pintaa. Valitse *Nopeus: hidas*. Katso voimakuviota, kun laatikko vielä liukuu irrotuksen jälkeen: mitkä voimat jäävät? Kun laatikko on pysähtynyt, kitkaa ei enää ole.",
       "initial": {
         "pinta": "matto",
         "v0": 3

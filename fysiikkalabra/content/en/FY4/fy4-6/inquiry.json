@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: tilting the plank",
-      "intro": "Test the first prediction. The starting state selects the wood-on-wood surfaces and the mass $2.0\\,\\text{kg}$. Change only the angle $\\alpha$. Record a measurement at least at the angles $0^\\circ$, $10^\\circ$ and $20^\\circ$. Then increase the angle one degree at a time until the box starts to slide, and also record the last angle at which it stays in place and the first angle at which it slides.",
+      "intro": "Test the first prediction. The starting state selects the wood-on-wood surfaces and the mass $2.0\\,\\text{kg}$. Change only the angle $\\alpha$. Record a measurement at least at the angles $0^\\circ$, $10^\\circ$ and $20^\\circ$. Then increase the angle one degree at a time. The box slides when the point on the graph turns into a ring and the friction force decreases; by pressing *Start* you see the sliding. Also record the last angle at which the box stays in place and the first angle at which it slides.",
       "initial": {
         "pinta": "puu",
         "m": "2",

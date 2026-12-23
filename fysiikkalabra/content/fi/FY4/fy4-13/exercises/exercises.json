@@ -298,7 +298,7 @@
         },
         {
           "text": "Lanka on venymätön, joten kärryllä ja punnuksella on sama kiihtyvyyden suuruus $a$.",
-          "feedback": "Väite on tosi, mutta se ei selitä vastausta. Sama kiihtyvyys pätee kummassakin kokeessa, eikä se kerro, miten $T$ muuttuu, kun massat vaihdetaan."
+          "feedback": "Väite on tosi, mutta se ei selitä vastausta. Kummassakin kokeessa kappaleilla on keskenään sama kiihtyvyys, eikä se kerro, miten $T$ muuttuu, kun massat vaihdetaan."
         }
       ]
     },

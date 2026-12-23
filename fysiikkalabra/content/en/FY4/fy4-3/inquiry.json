@@ -117,7 +117,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: sliding on different surfaces",
-      "intro": "Test prediction 1. The initial state sets the initial speed to $v_0 = 3.0\\,\\text{m/s}$ and the surface to carpet. Press *Start*, wait for the run to end and then record the measurement. Repeat on the wooden floor, on the ice and on the frictionless surface: record all four surfaces, because the prediction concerns the frictionless surface. Each time, look at the force diagram after the release: which forces remain?",
+      "intro": "Test prediction 1. The initial state sets the initial speed to $v_0 = 3.0\\,\\text{m/s}$ and the surface to carpet. Press *Start*, wait for the run to end and then record the measurement. Repeat on the wooden floor, on the ice and on the frictionless surface: record all four surfaces, because the prediction concerns the frictionless surface. Choose *Speed: slow* and look at the force diagram while the box is still sliding after the release: which forces remain? Once the box has stopped, there is no friction any more.",
       "initial": {
         "pinta": "matto",
         "v0": 3

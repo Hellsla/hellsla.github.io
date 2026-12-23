@@ -29,7 +29,7 @@
         {
           "text": "$0{,}46\\,\\text{m}$",
           "correct": true,
-          "feedback": "Oikein. Nousuaika on $t = \\tfrac{v}{g} \\approx 0{,}31\\,\\text{s}$, ja keskinopeus on nousun aikana puolet alkunopeudesta, joten $$\\begin{aligned} &h = \\tfrac{v}{2} \\cdot \\tfrac{v}{g} \\\\ &= \\tfrac{v^2}{2g} \\\\ &= \\tfrac{(3{,}0\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\\\ &\\approx 0{,}46\\,\\text{m} \\end{aligned}$$. Tulos on sama kuin rampilla. Tässä luvussa selviää, miksi nousukorkeus riippuu nopeuden neliöstä."
+          "feedback": "Oikein. Nousuaika on $t = \\tfrac{v}{g} \\approx 0{,}31\\,\\text{s}$, ja keskinopeus on nousun aikana puolet alkunopeudesta, joten $$\\begin{aligned} &h = \\tfrac{v}{2} \\cdot \\tfrac{v}{g} \\\\ &= \\tfrac{v^2}{2g} \\\\ &= \\tfrac{(3{,}0\\,\\text{m/s})^2}{2 \\cdot 9{,}81\\,\\text{m/s}^2} \\\\ &\\approx 0{,}46\\,\\text{m} \\end{aligned}$$. Pidä tulos mielessä: seuraavaksi ennustat, miten kärry nousee rampilla."
         },
         {
           "text": "$0{,}92\\,\\text{m}$",
