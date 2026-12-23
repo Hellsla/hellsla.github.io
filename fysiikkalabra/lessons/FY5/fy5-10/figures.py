@@ -49,7 +49,7 @@ def types():
     # --- transverse ---
     f.tex(24, 24, r"\text{poikittainen aalto}", "start")
     f.arrow(440, 24, 560, 24, COLD, 3.5, 16)
-    f.tex(432, 24, r"v", "end", COLD)
+    f.tex(432, 24, r"\overline{v}", "end", COLD)
     y0, A, lam, xs = 112, 40, 200, 60
     yf = lambda x: y0 - A * math.sin(2 * math.pi * (x - xs) / lam)
     f.line(xs, y0, 580, y0, RULE, 1.5, "6 5")
@@ -66,7 +66,7 @@ def types():
     # --- longitudinal ---
     f.tex(24, 226, r"\text{pitkittäinen aalto}", "start")
     f.arrow(440, 226, 560, 226, COLD, 3.5, 16)
-    f.tex(432, 226, r"v", "end", COLD)
+    f.tex(432, 226, r"\overline{v}", "end", COLD)
     yc, a, lamL, step = 304, 16, 200, 15
     xsL = 60
     f.line(xsL - 6, yc, 572, yc, IRON, 1.5)
@@ -131,7 +131,7 @@ def birth():
         f.path(rope_path(yf, xs, 576), stroke=ROPE, w=5, extra='stroke-linecap="round"')
         f.rect(xs - 16, yf(xs) - 9, 16, 18, SAND_DARK, INK, 2, 3)        # the hand's handle
     f.arrow(470, 360, 560, 360, COLD, 3.5, 16)
-    f.tex(462, 360, r"v", "end", COLD)
+    f.tex(462, 360, r"\overline{v}", "end", COLD)
     dimension(f, xs, xs + lam, 364, r"\lambda", INK, above=False)
     return f.svg()
 
