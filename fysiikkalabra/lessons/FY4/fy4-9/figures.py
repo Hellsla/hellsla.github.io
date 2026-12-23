@@ -159,60 +159,120 @@ def tarkistus_kolmio():
     return f.svg()
 
 
-def jumper(f, hx, hy, sc=1.0):
-    """A high jumper arching backwards over the bar (flop), seen from the side: hips at (hx, hy), moving to the right."""
-    s = sc
-    knee, foot = (hx - 70 * s, hy + 18 * s), (hx - 120 * s, hy - 26 * s)
-    sh, head = (hx + 92 * s, hy + 22 * s), (hx + 126 * s, hy + 40 * s)
-    f.path(f"M{n(hx)},{n(hy)} L{n(knee[0])},{n(knee[1])} L{n(foot[0])},{n(foot[1])}", stroke=SAND_LIGHT, w=24 * s, extra='stroke-linecap="round"')
-    f.path(f"M{n(hx + 8 * s)},{n(hy - 6 * s)} L{n(knee[0] + 4 * s)},{n(knee[1] - 4 * s)}", stroke=INK, w=34 * s, extra='stroke-linecap="round"')
-    f.path(f"M{n(foot[0] - 10 * s)},{n(foot[1] + 4 * s)} l{n(-14 * s)},{n(-10 * s)}", stroke=WHITE, w=16 * s, extra='stroke-linecap="round"')
-    f.path(f"M{n(hx)},{n(hy)} Q{n(hx + 50 * s)},{n(hy - 4 * s)} {n(sh[0])},{n(sh[1])}", stroke=HOT, w=46 * s, extra='stroke-linecap="round"')
-    f.path(f"M{n(sh[0] - 6 * s)},{n(sh[1] + 10 * s)} L{n(hx + 30 * s)},{n(hy + 50 * s)}", stroke=SAND_LIGHT, w=16 * s, extra='stroke-linecap="round"')
-    f.circle(head[0], head[1], 26 * s, SAND_LIGHT)
-    f.path(f"M{n(head[0] - 4 * s)},{n(head[1] - 26 * s)} Q{n(head[0] + 30 * s)},{n(head[1] - 22 * s)} {n(head[0] + 26 * s)},{n(head[1] + 8 * s)} "
-           f"Q{n(head[0] + 10 * s)},{n(head[1] - 4 * s)} {n(head[0] - 4 * s)},{n(head[1] - 26 * s)} Z", COPPER)
+def jumper(f):
+    """A Fosbury flop seen from the side, moving to the right: back to the bar, belly to the sky, the hips highest, head and
+    shoulders already over and dropping, the knees bent and the feet still on the take-off side (1600 × 806 units)."""
+    skin, skin_far, hair, shirt, shirt_far, short = "#f6cfa3", "#d9a97c", "#5a3420", "#e03a3a", "#b42c2c", "#263445"
+    def limb(pts, widths, fills):
+        for (a, b), w in zip(zip(pts, pts[1:]), widths):
+            f.path(f"M{a[0]},{a[1]} L{b[0]},{b[1]}", stroke=INK, w=w + 8, extra='stroke-linecap="round"')
+        for (a, b), w, c in zip(zip(pts, pts[1:]), widths, fills):
+            f.path(f"M{a[0]},{a[1]} L{b[0]},{b[1]}", stroke=c, w=w, extra='stroke-linecap="round"')
+    def shoe(d): f.path(d, "#ffffff", INK, 4)
+    # the legs, the far one a shade darker and a little higher: thigh to the knee, the knee bent sharply, the shin hanging
+    # on the take-off side with the calf on the inside of the bend
+    def leg(fill):
+        f.path("M812,220 C780,216 746,208 722,208 C698,207 688,222 691,238 C688,262 674,300 663,332 L686,342 "
+               "C700,322 722,300 724,278 C725,266 719,258 718,254 C740,258 778,272 812,272 Z", fill, INK, 4)
+        f.path("M661,328 L689,339 C687,356 676,376 662,388 C651,396 640,389 645,378 C654,362 659,346 661,328 Z", "#ffffff", INK, 4)
+    def shorts():
+        f.path("M812,220 C792,216 766,210 748,209 C756,225 756,245 747,261 C768,265 790,272 812,272 Z", short, INK, 4)
+    f.add('<g transform="translate(34 -20)">'); leg(skin_far); shorts(); f.add('</g>')
+    leg(skin)
+    f.path("M654,366 l20,12", stroke="#e8590c", w=6)
+    shorts()
+    # shorts and the arched trunk (belly up)
+    f.path("M766,230 C790,196 828,188 862,192 L870,256 C840,252 818,262 800,280 C780,276 764,252 766,230 Z", short, INK, 4)
+    f.path("M856,192 C905,194 950,224 978,272 C984,292 960,312 938,312 C920,278 896,260 862,256 Z", shirt, INK, 4)
+    f.path("M868,206 C905,212 938,234 958,266", stroke="#f47a6e", w=9, extra='stroke-linecap="round"')
+    # neck and head, tipped back: face to the sky, hair below and ahead
+    limb([(956, 288), (984, 312)], [30], [skin])
+    f.circle(1006, 326, 36, skin, INK, 4)
+    f.path("M1038,310 C1052,340 1032,368 1002,364 C982,362 972,350 971,338 C990,344 1006,338 1014,324 C1022,312 1030,308 1038,310 Z", hair, INK, 3.5)
+    f.path("M1012,292 q10,-12 16,0", "#f6cfa3", INK, 3.5)                  # the nose, pointing up
+    f.circle(1003, 326, 7, skin_far, INK, 2.5)                             # the ear
+    # the near arm along the side, wholly in front of the body
+    limb([(944, 270), (898, 232), (842, 228)], [28, 21], [skin, skin])
+    limb([(944, 270), (921, 251)], [32], [shirt])
+    f.circle(836, 228, 13, skin, INK, 4)
 
 
 def hero():
-    """The chapter's opening illustration: a high jumper clears the bar above a thick landing mat in a stadium."""
-    f = H.hero("fy49-hero", "Kuvitus: korkeushyppy ulkostadionilla kesäpäivänä. Kuvan keskellä hyppääjä kaartuu selällään riman yli, "
-               "ja riman alla on paksu sininen alastulopatja. Katkoviiva näyttää hyppääjän radan, joka kaartuu riman yli alas patjalle. "
-               "Taustalla on katsomo ja juoksurata, ja patjan vieressä nurmikkoa.")
-    H.sky(f, "fy49h", 330)
-    H.cloud(f, 200, 90, 0.9); H.cloud(f, 1000, 70, 0.7)
-    # the stand: rows of seats with spectators as dots
-    f.rect(0, 150, 1200, 180, ALUMINIUM)
-    for r in range(5):
-        y = 168 + r * 32
-        f.rect(0, y + 18, 1200, 8, METAL_EDGE)
-        for k in range(40):
-            if H.rnd(k + 40 * r, 4) < 0.55:
-                c = (COLD, HOT, HEAT, GOOD, SAND, WHITE)[int(H.rnd(k + 9 * r, 7) * 6)]
-                x = 14 + k * 30 + 8 * (r % 2)
-                f.circle(x, y + 6, 8, c); f.circle(x, y - 6, 5.5, SAND_LIGHT)
-    f.rect(0, 322, 1200, 10, INK)
-    # the running track and the grass
-    f.rect(0, 330, 1200, 70, COPPER)
-    for y in (346, 364, 382): f.line(0, y, 1200, y, WHITE, 2)
-    f.rect(0, 398, 1200, 202, H.grad(f, "fy49h-grass", GOOD_LIGHT, GOOD, y1=398, y2=800))
-    # the landing mat: a thick blue block with a lighter top
-    f.path("M380,430 L860,430 L930,388 L450,388 Z", COLD_LIGHT, INK, 3)
-    f.rect(380, 430, 480, 92, COLD, INK, 3)
-    f.path("M860,430 L930,388 L930,480 L860,522 Z", "#4f8fbf", INK, 3)
-    for x in (500, 620, 740): f.line(x, 436, x, 516, COLD_LIGHT, 2)
-    f.line(386, 476, 854, 476, COLD_LIGHT, 2)
-    # the standards and the bar
-    for x, top in ((430, 196), (880, 176)):
-        f.rect(x - 7, top, 14, (430 if x < 600 else 400) - top, ALUMINIUM, INK, 2)
-        f.rect(x - 16, (430 if x < 600 else 400) - 6, 32, 10, IRON)
-    f.line(430, 262, 880, 242, WHITE, 8)
-    for k in range(0, 9, 2): f.line(430 + 50 * k, 262 - 20 * k / 9, 430 + 50 * (k + 1), 262 - 20 * (k + 1) / 9, HOT, 8)
-    # the path of the jump: up from the left, over the bar, down onto the mat
-    f.path("M330,470 Q560,20 760,410", stroke=MUTED, w=3, extra='stroke-dasharray="10 9"')
-    jumper(f, 600, 162, 1.0)
-    # the jumper's shadow on the mat
-    f.add('<ellipse cx="660" cy="412" rx="120" ry="12" fill="#1f2933" fill-opacity="0.18"/>')
+    """The chapter's opening illustration: a Fosbury flop over the bar above a thick landing mat in a stadium."""
+    f = H.hero("fy49-hero", "Kuvitus: korkeushyppy ulkostadionilla kesäpäivänä. Hyppääjä ylittää riman selkä rimaan päin: "
+               "vartalo on kaarella riman yläpuolella, pää ja hartiat ovat jo ylittäneet riman ja jalat tulevat perässä. "
+               "Katkoviiva näyttää hyppääjän radan, joka kaartuu riman yli alas paksulle siniselle alastulopatjalle. "
+               "Taustalla on katsomo ja juoksurata.")
+    f.add('<g transform="scale(0.75 0.74442)">')                          # drawn on the picture's own 1600 × 806 grid
+    f.rect(0, 0, 1600, 806, H.grad(f, "fy49h-sky", "#76c3fb", "#eaf7ff", y1=0, y2=330))
+    f.circle(1450, 92, 74, "#ffffff")
+    f.add('<circle cx="1450" cy="92" r="74" fill="#76c3fb" fill-opacity="0.45"/>')
+    f.circle(1450, 92, 46, H.grad(f, "fy49h-sun", "#ffc05a", "#f7681c", y1=50, y2=140))
+    def puff(x, y, s):
+        f.path(f"M{x},{y} c{-4*s},{-30*s} {34*s},{-40*s} {50*s},{-24*s} c{8*s},{-38*s} {70*s},{-42*s} {84*s},{-6*s} "
+               f"c{22*s},{-14*s} {52*s},{0} {48*s},{30*s} Z", "#ffffff")
+    puff(150, 118, 1.1); puff(1140, 84, 0.8); puff(540, 70, 0.6)
+    # far hills and the spruce belt
+    f.path("M0,200 q110,-58 220,-20 q90,-44 200,-6 q120,-60 250,-8 q100,-40 210,0 q130,-56 260,-4 q110,-46 220,-4 q120,-42 240,-6 V330 H0 Z", "#a5c8e2")
+    f.path("M0,238 q150,-44 300,-8 q160,-40 330,0 q170,-46 340,-4 q180,-40 350,0 q140,-30 280,-6 V330 H0 Z", "#7fa9c9")
+    for k in range(74):
+        x = -10 + k * 22 + 10 * H.rnd(k, 3); h = 42 + 34 * H.rnd(k, 5)
+        f.path(f"M{n(x - 17)},300 L{n(x)},{n(300 - h)} L{n(x + 17)},300 Z", "#2f8a4c" if k % 3 else "#236f3d")
+    f.rect(0, 298, 1600, 148, H.grad(f, "fy49h-field", "#9bd98a", "#c4eab0", y1=298, y2=446))   # the field behind
+    # the grandstand: a roofless block with rows of spectators, open sky to the right of it
+    def stand(x0, x1):
+        f.rect(x0, 292, x1 - x0, 152, "#cfd8e0", INK, 3.5, 4)
+        for r in range(4):
+            y = 300 + r * 36
+            f.rect(x0 + 2, y + 24, x1 - x0 - 4, 12, "#9fadba")
+            for k in range(int((x1 - x0 - 20) / 27)):
+                if H.rnd(k + 71 * r, int(x0) % 7 + 2) < 0.68:
+                    x = x0 + 22 + k * 27
+                    c = ("#2f7fc4", "#e0524a", "#f2a23c", "#3a9a5b", "#e8c66a", "#f4f6f8")[int(H.rnd(k + 13 * r, 8) * 6)]
+                    f.path(f"M{x - 10},{y + 24} q0,-17 10,-17 q10,0 10,17 Z", c)
+                    f.circle(x, y + 2, 6.5, "#f1cfa5" if H.rnd(k, r + 4) < 0.6 else "#b9835a")
+    stand(34, 520); stand(1110, 1566)
+    f.rect(0, 444, 1600, 14, "#f4f6f8", INK, 3)
+    # the running track and the infield
+    f.rect(0, 458, 1600, 100, H.grad(f, "fy49h-track", "#cf5f37", "#b9502c"))
+    for y in (482, 508, 534): f.line(0, y, 1600, y, "#f6e3d8", 3)
+    f.rect(0, 558, 1600, 248, H.grad(f, "fy49h-grass", "#aee59a", "#7fcb72", y1=558, y2=806))
+    f.path("M0,700 q260,-46 520,0 q300,40 620,-8 q230,-34 460,4 V806 H0 Z", "#8fd47f")
+    f.path("M820,572 C560,572 300,590 270,660 C250,730 500,768 820,748 Z", "#dd7a50", "#f6e3d8", 4)   # the run-up area
+    def bush(x, y, s):
+        f.path(f"M{x},{y} c{-6*s},{-34*s} {36*s},{-46*s} {54*s},{-26*s} c{10*s},{-40*s} {72*s},{-36*s} {74*s},{2*s} "
+               f"c{30*s},{-16*s} {60*s},{6*s} {46*s},{24*s} Z", "#3f9e50")
+    bush(-10, 812, 1.3); bush(1420, 810, 1.2); bush(1300, 640, 0.6)
+    # the far post stands behind the left edge of the landing mat, so it is drawn first and the mat hides its foot
+    def standard(x, base):
+        top = base - 418
+        f.add(f'<ellipse cx="{x + 8}" cy="{base + 6}" rx="42" ry="10" fill="#1f2933" fill-opacity="0.2"/>')
+        f.rect(x - 9, top, 18, base - top, "#cdd5dd", INK, 3.5)
+        f.line(x - 3, top + 6, x - 3, base - 8, "#ffffff", 3)
+        f.rect(x - 28, base - 10, 56, 16, "#5b6775", INK, 3.5, 3)
+    standard(938, 618)
+    # the landing mat beyond the bar (oblique: the bar's direction runs up and to the right)
+    f.path("M800,736 L1340,736 L1545,632 L1385,612 Z", "#000000", extra='fill-opacity="0.12"')
+    f.path("M768,596 L1306,596 L1526,484 L988,484 Z", H.grad(f, "fy49h-mattop", "#dcefff", "#a9d3f7"), INK, 4)
+    f.path("M1306,596 L1526,484 L1526,620 L1306,732 Z", "#155a9c", INK, 4)
+    f.rect(768, 596, 538, 136, H.grad(f, "fy49h-mat", "#2b80cf", "#1c66ae"), INK, 4)
+    for x in (902, 1037, 1171): f.line(x, 600, x, 728, "#9cc9ee", 3)
+    f.line(772, 664, 1302, 664, "#9cc9ee", 3)
+    f.add('<ellipse cx="1076" cy="546" rx="126" ry="23" fill="#1f2933" fill-opacity="0.16"/>')
+    # the bar from support to support (parallel to the line between the two feet), then the near post in front of its end
+    a, b = (720, 338), (938, 220)
+    f.line(920, 241, 942, 229, INK, 9, cap="round")                         # the far support
+    f.line(a[0], a[1], b[0], b[1], INK, 19, cap="round")
+    f.line(a[0], a[1], b[0], b[1], "#ffffff", 12, cap="round")
+    for k in (1, 3, 5, 7):
+        p = [(a[0] + (b[0] - a[0]) * t / 8, a[1] + (b[1] - a[1]) * t / 8) for t in (k - 0.5, k + 0.5)]
+        f.line(p[0][0], p[0][1], p[1][0], p[1][1], "#d92f2f", 12)
+    # the path of the jump (a parabola: apex over the bar), dashed
+    f.path("M580,480 Q832,-70 1084,518", stroke="#3d5166", w=5, extra='stroke-dasharray="17 15" stroke-linecap="round" stroke-opacity="0.8"')
+    standard(720, 736)
+    f.line(720, 350, 742, 338, INK, 9, cap="round")                         # the near support
+    f.add('<g transform="translate(0 -92)">'); jumper(f); f.add('</g>')
+    f.add('</g>')
     return f.svg()
 
 

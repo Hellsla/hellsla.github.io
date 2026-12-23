@@ -2,7 +2,7 @@
 
 > **Why** can a high jumper fall backwards over the bar onto a thick mat without getting hurt, even though a similar fall onto hard ground would be dangerous?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a high jump at an outdoor stadium on a summer day. In the middle the jumper arches backwards over the bar, and under the bar is a thick blue landing mat. A dashed line shows the path of the jumper, curving over the bar and down onto the mat. In the background are the stands and the running track, and next to the mat there is grass." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a high jump at an outdoor stadium on a summer day. The jumper crosses the bar with their back towards it: the body is arched above the bar, the head and shoulders are already past it and the legs follow. A dashed line shows the path of the jumper, curving over the bar and down onto a thick blue landing mat. In the background are the stands and the running track." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-9-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

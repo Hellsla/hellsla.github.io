@@ -2,7 +2,7 @@
 
 > **Miksi** korkeushyppääjä voi pudota riman yli selälleen paksulle patjalle loukkaamatta itseään, vaikka samanlainen pudotus kovalle maalle olisi vaarallinen?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: korkeushyppy ulkostadionilla kesäpäivänä. Kuvan keskellä hyppääjä kaartuu selällään riman yli, ja riman alla on paksu sininen alastulopatja. Katkoviiva näyttää hyppääjän radan, joka kaartuu riman yli alas patjalle. Taustalla on katsomo ja juoksurata, ja patjan vieressä nurmikkoa." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: korkeushyppy ulkostadionilla kesäpäivänä. Hyppääjä ylittää riman selkä rimaan päin: vartalo on kaarella riman yläpuolella, pää ja hartiat ovat jo ylittäneet riman ja jalat tulevat perässä. Katkoviiva näyttää hyppääjän radan, joka kaartuu riman yli alas paksulle siniselle alastulopatjalle. Taustalla on katsomo ja juoksurata." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-9-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
