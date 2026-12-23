@@ -172,7 +172,8 @@
      "f": false
     }
    ],
-   "notes": "Kuvassa louhitaan ruskohiiltä, joka on kosteaa ja jonka lämpöarvo on pieni."
+   "notes": "Kuvassa louhitaan ruskohiiltä, joka on kosteaa ja jonka lämpöarvo on pieni.",
+   "cols": "c46"
   },
   {
    "type": "teoria",

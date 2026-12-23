@@ -106,7 +106,7 @@
   },
   {
    "type": "kokeile",
-   "id": "kasvihuone",
+   "id": "kokeile-kasvihuone",
    "title": "Kasvihuoneilmiö: muuta kaasujen määrää",
    "poster": "kalvo/greenhouse",
    "notes": "Aloita ilman kasvihuonekaasuja ja lisää vähitellen. Huomaa, että lämpötilat ovat pyöristettyjä lähdearvoja, eivät laskettuja."
