@@ -1,0 +1,409 @@
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-1/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-1/exercises/solutions.md
+index 0bfe3371..da79eab0 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-1/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-1/exercises/solutions.md
+@@ -161,7 +161,7 @@ $$
+ 
+ ## fy3-1-L1-07
+ **Kysytty:** minkä kahden kappaleen välistä vuorovaikutusta kirjan paino kuvaa.
+-**Periaate:** Voima kertoo, kuinka voimakas on kahden kappaleen välinen vuorovaikutus. Paino kertoo, kuinka voimakas on Maan ja kappaleen välinen vetovoima. Toinen osapuoli on siis aina Maa (tai muu taivaankappale). Toinen osapuoli on punnittava kappale.
++**Periaate:** Voima kertoo, kuinka voimakas on kahden kappaleen välinen vuorovaikutus. Paino kertoo, kuinka voimakas on Maan ja kappaleen välinen vetovoima. Yksi osapuoli on siis aina Maa (tai muu taivaankappale). Toinen osapuoli on punnittava kappale.
+ **Mallivastaus:** Kirjan paino kuvaa Maan ja kirjan välistä vuorovaikutusta, koska Maa vetää kirjaa puoleensa. Voimamittari ei ole vuorovaikutuksen osapuoli. Se on väline, jonka jousen venymästä voima luetaan. Myöskään ilma ei aiheuta painoa. Vetovoima vaikuttaa ilmattomassakin tilassa.
+ 
+ ## fy3-1-L1-08
+@@ -206,7 +206,7 @@ $$
+ **Annettu:** voimamittarin lukema $4{,}9\,\text{N}$ Maassa; taulukosta $g = 9{,}81\,\text{m/s}^2$
+ **Kysytty:** a) virhe oppilaan päättelyssä; b) kappaleen massa $m$ kilogrammoina
+ **Periaate:** Voimamittari mittaa voimaa. Jousen venymä kertoo, kuinka voimakas on Maan ja kappaleen välinen vuorovaikutus. Newtoneina oleva lukema on siis paino $G$, ei massa. Massan saa painosta vasta, kun tietää paikan $g$:n: $G = m g$.
+-**Mallivastaus a):** Oppilas on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima. Sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$. Se on noin kymmenesosa lukemasta $4{,}9$ eli paljon pienempi kuin $4{,}9\,\text{kg}$.
++**Mallivastaus a):** Oppilas on sekoittanut painon ja massan. Lukema $4{,}9\,\text{N}$ on voima. Sen yksikkö on newton, ei kilogramma. Massa ja paino eivät ole sama suure, koska paino riippuu $g$:stä ja massa ei. Massa saadaan jakamalla paino luvulla $9{,}81\,\text{m/s}^2$. Siksi massan lukuarvo on noin kymmenesosa lukemasta $4{,}9$. Massa on siis paljon pienempi kuin $4{,}9\,\text{kg}$.
+ **Kaava:** $$\begin{aligned} G &= m g \\
+ m &= \dfrac{G}{g}
+ \end{aligned}
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-10/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-10/exercises/solutions.md
+index cdb0a7b0..1b0c7882 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-10/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-10/exercises/solutions.md
+@@ -196,7 +196,7 @@ Sama paine $122\,\text{kPa}$ on sarjassa B suuremmassa tilavuudessa. $(V, p)$-ko
+ **Sijoitus:** a) $n_1 = \dfrac{1{,}42 \cdot 10^6\,\text{Pa} \cdot 0{,}0200\,\text{m}^3}{8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}} \cdot 278{,}15\,\text{K}} = 12{,}29\,\text{mol}$, $n_2 = \dfrac{1{,}10 \cdot 10^6\,\text{Pa} \cdot 0{,}0200\,\text{m}^3}{8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}} \cdot 294{,}15\,\text{K}} = 9{,}000\,\text{mol}$ ja $n_3 = \dfrac{6{,}5 \cdot 10^5\,\text{Pa} \cdot 0{,}0200\,\text{m}^3}{8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}} \cdot 294{,}15\,\text{K}} = 5{,}318\,\text{mol}$. b) $\Delta n = 12{,}29\,\text{mol} - 5{,}318\,\text{mol} = 6{,}968\,\text{mol}$ ja $m = 6{,}968\,\text{mol} \cdot 4{,}0\,\tfrac{\text{g}}{\text{mol}} = 27{,}87\,\text{g}$. c) $n_\text{p} = \dfrac{101\,000\,\text{Pa} \cdot 0{,}0050\,\text{m}^3}{8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}} \cdot 294{,}15\,\text{K}} = 0{,}2066\,\text{mol}$. Käytetyllä heliumilla täytettiin siis $\dfrac{6{,}968\,\text{mol}}{0{,}2066\,\text{mol}} = 33{,}7$ palloa. Kun paine on $101\,\text{kPa}$, pullossa on $n_\text{loppu} = \dfrac{101\,000\,\text{Pa} \cdot 0{,}0200\,\text{m}^3}{8{,}31\,\tfrac{\text{J}}{\text{mol}\cdot\text{K}} \cdot 294{,}15\,\text{K}} = 0{,}8264\,\text{mol}$, joten vielä käytettävissä on $$\begin{aligned} &5{,}318\,\text{mol} - 0{,}8264\,\text{mol} \\ &= 4{,}492\,\text{mol} \end{aligned}$$ ja palloja $\dfrac{4{,}492\,\text{mol}}{0{,}2066\,\text{mol}} = 21{,}7$.
+ **Vastaus:** b) $28\,\text{g}$, kaksi merkitsevää numeroa. Moolimassa $4{,}0\,\tfrac{\text{g}}{\text{mol}}$ on annettu kahdella numerolla. a) $n_1 = 12{,}3\,\text{mol}$, $n_2 = 9{,}00\,\text{mol}$ ja $n_3 = 5{,}32\,\text{mol}$. c) Käytetyllä heliumilla täytettiin noin $34$ palloa (ensimmäisessä vaiheessa noin $16$ ja toisessa noin $18$), ja vielä saadaan $21$ täyttä palloa.
+ 
+-Paine-eron $14{,}2 - 6{,}5 = 7{,}7\,\text{bar}$ perusteella massa olisi noin $25\,\text{g}$. Se on liian pieni. Pullossa oli ensimmäisellä hetkellä kylmää kaasua, ja kylmässä kaasussa sama paine vastaa suurempaa ainemäärää. Siksi $n_1$ on suurempi kuin paine-ero antaisi.
++Paine-eron $14{,}2 - 6{,}5 = 7{,}7\,\text{bar}$ perusteella massa olisi noin $25\,\text{g}$. Se on liian pieni. Pullossa oli ensimmäisellä hetkellä kylmää kaasua, ja kylmässä kaasussa sama paine vastaa suurempaa ainemäärää. Lämpötilan nousu nosti painetta. Siksi ainemäärä pieneni enemmän kuin paine.
+ **Järkevyys:** Pullossa oli alussa noin $$\begin{aligned} &14 \cdot 20 : (0{,}083 \cdot 278) \\ &\approx 12\,\text{mol} \end{aligned}$$ ja lopussa noin $5\,\text{mol}$, joten ero on noin $7\,\text{mol}$ ja $7 \cdot 4\,\text{g} \approx 28\,\text{g}$. Yksi litra ilmaa huoneenlämmössä on noin $0{,}041\,\text{mol}$, joten $5\,\textsf{l}$ pallo vaatii noin $0{,}21\,\text{mol}$, ja $7 : 0{,}21 \approx 33$ vastaa tulosta.
+ 
+ ## fy3-10-L3-05
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-10/lesson.md b/fysiikkalabra/content/fi-easy/FY3/fy3-10/lesson.md
+index d8ed098d..81039d84 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-10/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-10/lesson.md
+@@ -59,7 +59,7 @@ Ideaalikaasu on mikromalli. Mallissa hiukkaset ovat pistemäisiä. Ne vaikuttava
+ Todelliset kaasut noudattavat mallia hyvin tavallisissa oloissa. Malli ei toimi hyvin suurissa paineissa eikä matalissa lämpötiloissa. Silloin hiukkaset ovat lähellä toisiaan. Niiden välinen vetovoima tiivistää kaasun nesteeksi.
+ 
+ ## Kaava: Ideaalikaasun tilanyhtälö
+-Esimerkkipunnituksesta saadaan luku, joka on kaikille kaasuille sama. Se lasketaan näin: paine kerrotaan tilavuudella, ja tulo jaetaan ainemäärällä ja kelvinlämpötilalla. Neljän kaasun keskimääräinen ainemäärä on $0{,}2071\,\text{mol}$. Sillä luku on
++Esimerkkipunnituksesta saadaan luku, joka on kaikille kaasuille sama. Se lasketaan näin: paine kerrotaan tilavuudella, ja tulo jaetaan ainemäärällä ja kelvinlämpötilalla. Neljän kaasun keskimääräinen ainemäärä on $0{,}2071\,\text{mol}$. Kun käytetään tätä ainemäärää, luku on
+ ```latex
+ \begin{aligned}
+ R &= \frac{pV}{nT} \\
+@@ -184,7 +184,7 @@ m &= nM \\
+ &\approx 0{,}83\,\text{g}
+ \end{aligned}
+ ```
+-Pallossa on $0{,}21\,\text{mol}$ heliumia, ja sen massa on $0{,}83\,\text{g}$. Tilavuus $5{,}0\,\textsf{l}$ rajoittaa ainemäärää. Massaa rajoittaa myös moolimassa $4{,}0\,\text{g/mol}$. Kummassakin on kaksi numeroa, joten tulokset annetaan kahdella merkitsevällä numerolla. Paine $101\,\text{kPa}$ ja lämpötila $293\,\text{K}$ ovat kolmen numeron arvoja. Ne eivät rajoita tulosta.
++Pallossa on $0{,}21\,\text{mol}$ heliumia, ja sen massa on $0{,}83\,\text{g}$. Tilavuus $5{,}0\,\textsf{l}$ rajoittaa ainemäärän tarkkuutta. Massan tarkkuutta rajoittaa myös moolimassa $4{,}0\,\text{g/mol}$. Kummassakin on kaksi numeroa, joten tulokset annetaan kahdella merkitsevällä numerolla. Paine $101\,\text{kPa}$ ja lämpötila $293\,\text{K}$ ovat kolmen numeron arvoja. Ne eivät rajoita tulosta.
+ 
+ <!-- vaihe -->
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-11/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-11/exercises/solutions.md
+index 4ed4a0e3..cc6114ab 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-11/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-11/exercises/solutions.md
+@@ -322,7 +322,7 @@ Kone A: $\eta_\text{A} = \dfrac{120\,\text{kJ}}{400\,\text{kJ}} = 0{,}30$
+ 
+ Kone B: $\eta_\text{B} = \dfrac{120\,\text{kJ}}{300\,\text{kJ}} = 0{,}40$
+ 
+-Koneet tekevät saman työn, mutta hyötysuhde ei ole siksi sama. Koneen A ylimääräiset $100\,\text{kJ}$ lämpöä eivät muutu työksi, vaan siirtyvät kylmempään ympäristöön ($Q_2 = Q_1 - W$, eli $280\,\text{kJ}$ ja $180\,\text{kJ}$). Myöskään otetun lämmön suuruus ei yksin ratkaise, vaan vertailuun tarvitaan osuus $W/Q_1$. Tulos on järkevä: molemmat hyötysuhteet jäävät alle $100\,\%$:n, kuten lämpövoimakoneella pitääkin.
++Koneet tekevät saman työn, mutta se ei tarkoita, että niillä olisi sama hyötysuhde. Koneen A ylimääräiset $100\,\text{kJ}$ lämpöä eivät muutu työksi, vaan siirtyvät kylmempään ympäristöön ($Q_2 = Q_1 - W$, eli $280\,\text{kJ}$ ja $180\,\text{kJ}$). Myöskään otetun lämmön suuruus ei yksin ratkaise, vaan vertailuun tarvitaan osuus $W/Q_1$. Tulos on järkevä: molemmat hyötysuhteet jäävät alle $100\,\%$:n, kuten lämpövoimakoneella pitääkin.
+ 
+ ## fy3-11-L1-09
+ **Annettu:** paine $p = 1\,\text{atm}$ on vakio. Tilavuuden muutos on $\Delta V = 2{,}0\,\textsf{l}$. Taulukosta (MAFY-taulukko, yksikkömuunnoksia, paine) $1\,\text{atm} = 101\,325\,\text{Pa}$.
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-11/lesson.md b/fysiikkalabra/content/fi-easy/FY3/fy3-11/lesson.md
+index 9dc569cd..230c02c2 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-11/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-11/lesson.md
+@@ -64,7 +64,7 @@ Kuvassa on yksinkertaistettu kierros. Kierron sisään jäävä ala on nettotyö
+ 
+ Katso esimerkiksi höyryvoimalaitosta. Vesi kiehuu kattilassa. Kuuma höyry laajenee turbiinissa ja pyörittää generaattoria. Turbiinista tuleva höyry tiivistyy takaisin vedeksi lauhduttimessa. Merivesi jäähdyttää lauhdutinta. Työaine kiertää samaa rataa yhä uudelleen. Siksi sen sisäenergia on kierroksen lopussa sama kuin alussa. Energia säilyy: kuumasta lähteestä tullut lämpö $Q_1$ on yhtä suuri kuin koneen tekemä työ $W$ ja kylmempään ympäristöön luovutettu lämpö $Q_2$ yhteensä.
+ 
+-Kokemus osoittaa, ettei lämpövoimakone voi muuttaa kaikkea saamaansa lämpöä työksi. Osa lämmöstä on aina luovutettava kylmempään ympäristöön. Tämä on termodynamiikan toisen pääsäännön sisältö. Verrataan kuuman lähteen ja kylmän ympäristön lämpötilaeroa kuuman lähteen lämpötilaan. Lämpötilat lasketaan kelvineinä. Mitä suurempi ero on, sitä suuremman osan lämmöstä kone voi muuttaa työksi. Kiertoprosessien teoriaa ei tällä kurssilla käsitellä. Simulaatio näyttää esimerkin avulla, miksi lämpöä $Q_2$ ei voi välttää.
++Kokemus osoittaa, ettei lämpövoimakone voi muuttaa kaikkea saamaansa lämpöä työksi. Osa lämmöstä on aina luovutettava kylmempään ympäristöön. Tämä on termodynamiikan toisen pääsäännön sisältö. Verrataan kuuman lähteen ja kylmän ympäristön lämpötilaeroa kuuman lähteen lämpötilaan. Lämpötilat lasketaan kelvineinä. Mitä suurempi lämpötilaero on kuuman lähteen lämpötilaan verrattuna, sitä suuremman osan lämmöstä kone voi muuttaa työksi. Kiertoprosessien teoriaa ei tällä kurssilla käsitellä. Simulaatio näyttää esimerkin avulla, miksi lämpöä $Q_2$ ei voi välttää.
+ 
+ <svg data-fig="heat-engine" viewBox="0 0 600 340" role="img" aria-label="Lämpövoimakoneen energiavirrat nuolina. Nuolen leveys kuvaa energiavirtaa eli tehoa. Kuumasta lähteestä tulee koneeseen lämpö Q_1. Lähteen lämpötila on T_1. Kone tekee työn W, joka on 40 prosenttia Q_1:stä. Kone luovuttaa loput, lämmön Q_2, kylmään ympäristöön. Ympäristön lämpötila on T_2. Nuolten leveydet ovat mittakaavassa: Q_1 on 60, W on 24 ja Q_2 on 36 yksikköä. Q_1-nuoli on siis yhtä leveä kuin W- ja Q_2-nuolet yhteensä." style="max-width:100%;font-size:24px">
+   <image href="pics/fy3/fy3-11-heat-engine.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/exercises.json
+index fbc96378..0a79bdf4 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/exercises.json
+@@ -110,7 +110,7 @@
+       "kind": [
+         "concept"
+       ],
+-      "answer": "Lämpöä siirtyy kokonaisuutena sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
++      "answer": "Kun molemmat suunnat lasketaan yhteen, lämpöä siirtyy sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
+       "unit": "",
+       "tolerance": 0.02,
+       "choices": [
+@@ -122,13 +122,13 @@
+         {
+           "text": "Lämpöä siirtyy seinän läpi yhtä paljon kumpaankin suuntaan, joten sisälämpötila pysyy ilman lämmitystäkin samana.",
+           "figure": "fy3-12/pick-wall-equal",
+-          "feedback": "Lämpötilaero saa energiaa siirtymään kokonaisuutena sisältä ulos. Jos lämmitystä ei ole, sisälämpötila laskee, kunnes ero on poistunut."
++          "feedback": "Kun molemmat suunnat lasketaan yhteen, lämpötilaero saa energiaa siirtymään sisältä ulos. Jos lämmitystä ei ole, sisälämpötila laskee, kunnes ero on poistunut."
+         },
+         {
+-          "text": "Lämpöä siirtyy kokonaisuutena sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
++          "text": "Kun molemmat suunnat lasketaan yhteen, lämpöä siirtyy sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
+           "figure": "fy3-12/pick-wall-net",
+           "correct": true,
+-          "feedback": "Oikein: energiaa siirtyy kokonaisuutena lämpimästä sisältä kylmään ulos. Lämpösäteilyä lähtee kyllä myös kylmästä ulkoa sisälle, mutta lämpimämmästä lähtee enemmän."
++          "feedback": "Oikein: kun molemmat suunnat lasketaan yhteen, energiaa siirtyy lämpimästä sisältä kylmään ulos. Lämpösäteilyä lähtee kyllä myös kylmästä ulkoa sisälle, mutta lämpimämmästä lähtee enemmän."
+         },
+         {
+           "text": "Lämpöä siirtyy sisältä ulos vain, jos seinässä on aukko, koska umpinaisen seinän läpi ei johdu lämpöä.",
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/solutions.md
+index 03edf9ce..079b582b 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-12/exercises/solutions.md
+@@ -135,10 +135,10 @@ Se lisää ultraviolettisäteilyä, mutta se ei juuri lämmitä maapalloa. Kasvi
+ 
+ ## fy3-12-L1-08
+ **Kysytty:** mikä väite lämmön siirtymisestä seinän läpi on oikein, kun sisällä on $21\,{}^\circ\text{C}$ ja ulkona $-15\,{}^\circ\text{C}$
+-**Periaate:** Lämpötilaero siirtää energiaa lämpimästä kappaleesta kylmempään. Kokonaisuutena energiaa siirtyy siis lämpimästä kylmään. Lämpösäteilyä lähtee molemmista, mutta lämpimämmästä lähtee enemmän. Siirtyvä asia on energia, ei kylmyys.
+-**Mallivastaus:** Lämpöä siirtyy kokonaisuutena sisältä ulos, koska lämpötilaero siirtää energiaa lämpimästä kylmempään. Kylmyys ei siirry mihinkään. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Lämpöä ei siirry yhtä paljon molempiin suuntiin.
++**Periaate:** Lämpötilaero siirtää energiaa lämpimästä kappaleesta kylmempään. Kun molemmat suunnat lasketaan yhteen, energiaa siirtyy siis lämpimästä kylmään. Lämpösäteilyä lähtee molemmista, mutta lämpimämmästä lähtee enemmän. Siirtyvä asia on energia, ei kylmyys.
++**Mallivastaus:** Kun molemmat suunnat lasketaan yhteen, lämpöä siirtyy sisältä ulos, koska lämpötilaero siirtää energiaa lämpimästä kylmempään. Kylmyys ei siirry mihinkään. Sisäpinta tuntuu kylmältä, koska lämpöä siirtyy ihosta ja huoneesta seinää kohti. Lämpöä ei siirry yhtä paljon molempiin suuntiin.
+ 
+-Silloin sisälämpötila pysyisi samana ilman lämmitystäkin, eikä niin käy pakkasella. Lämpö johtuu myös umpinaisen seinän läpi. Eristys vain pienentää tehoa, joka seinän läpi kulkee.
++Jos lämpöä siirtyisi yhtä paljon molempiin suuntiin, sisälämpötila pysyisi samana ilman lämmitystäkin. Pakkasella niin ei käy. Lämpö johtuu myös umpinaisen seinän läpi. Eristys vain pienentää tehoa, joka seinän läpi kulkee.
+ 
+ ## fy3-12-L2-05
+ **Annettu:** $m = 0{,}25\,\text{kg}$, $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, alkulämpötila $80{,}0\,{}^\circ\text{C}$; taulukosta ajan $t = 10\,\text{min}$ kohdalla $T_\text{A} = 69{,}0\,{}^\circ\text{C}$ (avoin) ja $T_\text{B} = 73{,}0\,{}^\circ\text{C}$ (kansi)
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-12/inquiry.json b/fysiikkalabra/content/fi-easy/FY3/fy3-12/inquiry.json
+index f3c31e6d..aadf5c93 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-12/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-12/inquiry.json
+@@ -163,7 +163,7 @@
+         "unit": "K",
+         "tolerance": 0.02,
+         "hints": [
+-          "Kuinka paljon lähtevän tehon on vielä kasvettava rivin ”heti jälkeen” arvosta? Silloin ylimäärä on nolla.",
++          "Kuinka paljon lähtevän tehon on vielä kasvettava rivin ”heti jälkeen” arvosta, jotta ylimäärä on nolla?",
+           "Lähtevä teho kasvaa $1{,}2\\,\\text{W/m}^2$ jokaista lämpenemisen kelviniä kohti. Ylimäärä on heti muutoksen jälkeen $3{,}6\\,\\text{W/m}^2$.",
+           "Tarvittava lämpeneminen on $\\dfrac{3{,}6\\,\\text{W/m}^2}{1{,}2\\,\\text{W/(m}^2\\text{K)}}$."
+         ],
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-13/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-13/exercises/solutions.md
+index 24dd3efd..7d55333e 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-13/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-13/exercises/solutions.md
+@@ -122,7 +122,7 @@
+ ## fy3-13-L1-06
+ **Kysytty:** mitä lämpötila $0\,\text{K}$ eli absoluuttinen nollapiste tarkoittaa.
+ **Periaate:** Lämpötila kertoo hiukkasten keskimääräisestä liike-energiasta. Kelvinasteikko alkaa lämpötilasta, jota alempaa ei ole. Siinä hiukkasten energia on pienimmillään.
+-**Mallivastaus:** Absoluuttinen nollapiste on alin mahdollinen lämpötila, $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Silloin hiukkasten keskimääräinen liike-energia on pienimmillään. Se ei ole veden jäätymispiste ($273{,}15\,\text{K}$). Hiukkaset eivät myöskään pysähdy. Kyse on pienimmästä mahdollisesta energiasta, ja tarkempi selitys kuuluu myöhempään kurssiin. Kaikki kaasut eivät myöskään muutu nesteiksi juuri siinä lämpötilassa. Lämpötila riippuu aineesta.
++**Mallivastaus:** Absoluuttinen nollapiste on alin mahdollinen lämpötila, $0\,\text{K} = -273{,}15\,{}^\circ\text{C}$. Silloin hiukkasten keskimääräinen liike-energia on pienimmillään. Se ei ole veden jäätymispiste ($273{,}15\,\text{K}$). Hiukkaset eivät myöskään pysähdy. Kyse on pienimmästä mahdollisesta energiasta, ja tarkempi selitys kuuluu myöhempään kurssiin. Kaikki kaasut eivät myöskään muutu nesteiksi juuri siinä lämpötilassa. Lämpötila, jossa kaasu muuttuu nesteeksi, riippuu aineesta.
+ 
+ ## fy3-13-L1-07
+ **Annettu:** typen kiehumispiste $\theta = -195{,}8\,{}^\circ\text{C}$
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-14/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-14/exercises/solutions.md
+index 2e5089ba..ef7bbc45 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-14/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-14/exercises/solutions.md
+@@ -296,7 +296,7 @@ $$\begin{aligned} s_2' &= \dfrac{4190 \cdot 4{,}45\,\text{J} - 1890\,\text{J}}{0
+ 
+ **Vastaus:** a) Alkuperäiset tulokset ovat mittaukselle 1 noin $331\,\tfrac{\text{kJ}}{\text{kg}}$ ja mittaukselle 2 noin $373\,\tfrac{\text{kJ}}{\text{kg}}$. Jälkimmäinen poikkeaa taulukkoarvosta noin $12\,\%$ ylöspäin. b) Pakastimesta otetun jään lämmittäminen $0\,{}^\circ\text{C}$:seen vei osan veden luovuttamasta lämmöstä. Lasku katsoi sen kuitenkin sulamisen lämmöksi, joten $s$ tuli liian suureksi. c) Korjattu sulamislämpö on $335\,\tfrac{\text{kJ}}{\text{kg}}$. Vastauksessa on kolme merkitsevää numeroa, kuten massoissa ja lämpötiloissa.
+ 
+-Se poikkeaa taulukkoarvosta alle $1\,\%$.
++Korjattu tulos poikkeaa taulukkoarvosta alle $1\,\%$.
+ **Järkevyys:** Korjaus on suuruusluokaltaan oikea. Jään lämmittäminen vaatii $1890\,\text{J}$ ja sulattaminen $$\begin{aligned} &0{,}0500 \cdot 334\,000\,\text{J} \\ &= 16\,700\,\text{J} \end{aligned}$$. Lämmitys on siis noin $11\,\%$ sulatuksen lämmöstä, ja virhe $373 - 335 = 38\,\tfrac{\text{kJ}}{\text{kg}}$ on suunnilleen sen verran. Korjattu tulos on lähellä mittauksen 1 tulosta ($331\,\tfrac{\text{kJ}}{\text{kg}}$). Molemmat ovat lähellä taulukkoarvoa, kuten pitääkin, kun sama aine mitataan kahdesti.
+ 
+ ## fy3-14-L3-05
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-14/inquiry.json b/fysiikkalabra/content/fi-easy/FY3/fy3-14/inquiry.json
+index 90acb4ff..6b77fb16 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-14/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-14/inquiry.json
+@@ -415,7 +415,7 @@
+         "Käytän energian säilymistä: juoman luovuttama lämpö on yhtä suuri kuin jään sulamiseen ja sulamisveden lämpenemiseen kulunut lämpö.",
+         "Selitän, että jos juoman luovuttama lämpö ei riitä sulattamaan kaikkea jäätä, jäätä jää. Silloin lopputilan lämpötila on $0\\,{}^\\circ\\text{C}$."
+       ],
+-      "model": "Jään sulaminen ottaa energiaa $334\\,\\text{kJ}$ kilogrammaa kohti, vaikka lämpötila ei muutu. Sama energia nostaisi kilogramman vettä lähes $80\\,\\text{K}$. Jää ottaa sulaessaan siis paljon enemmän lämpöä kuin sama massa 0-asteista vettä. Se ottaisi lämpöä vain lämmetessään. Energian säilymisen mukaan juoma luovuttaa täsmälleen sen lämmön, jonka jää ottaa sulaessaan ja sulamisveden lämmetessä. Jos juoman luovuttama lämpö ei riitä sulattamaan kaikkea jäätä, jäätä jää jäljelle. Silloin lasin sisältö on tasan $0\\,{}^\\circ\\text{C}$:ssa.",
++      "model": "Jään sulaminen ottaa energiaa $334\\,\\text{kJ}$ kilogrammaa kohti, vaikka lämpötila ei muutu. Sama energia nostaisi kilogramman vettä lähes $80\\,\\text{K}$. Jää ottaa sulaessaan siis paljon enemmän lämpöä kuin sama massa 0-asteista vettä. Vesi ottaisi lämpöä vain lämmetessään. Energian säilymisen mukaan juoma luovuttaa täsmälleen sen lämmön, jonka jää ottaa sulaessaan ja sulamisveden lämmetessä. Jos juoman luovuttama lämpö ei riitä sulattamaan kaikkea jäätä, jäätä jää jäljelle. Silloin lasin sisältö on tasan $0\\,{}^\\circ\\text{C}$:ssa.",
+       "optional": true
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/exercises.json
+index d5261b88..641c14e6 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/exercises.json
+@@ -352,7 +352,7 @@
+     {
+       "id": "fy3-15-L3-04",
+       "level": 3,
+-      "text": "Kaupunki tarvitsee sähköä $100\\,\\text{MW}$ ja kaukolämpöä $200\\,\\text{MW}$.\n\nVaihtoehto A: Sähkö tuotetaan lauhdevoimalaitoksessa, jonka hyötysuhde on 0,400. Lämpö tuotetaan lämpökattilassa, jonka hyötysuhde on 0,900.\n\nVaihtoehto B: Sähkö ja lämpö tuotetaan yhteistuotantolaitoksessa. Sen sähköhyötysuhde on 0,320. Sen kaukolämpöteho on 0,560-kertainen polttoaineteho. Laitoksen lämpö ei riitä koko kaukolämpötarpeeseen. Puuttuva osa tuotetaan samanlaisessa lämpökattilassa kuin vaihtoehdossa A.\n\nKaikki luvut ovat esimerkkiaineistoa.\n\na) Laske vaihtoehdon A yhteenlaskettu polttoaineteho.\n\nb) Laske vaihtoehdon B yhteenlaskettu polttoaineteho.\n\nc) Kuinka paljon pienempi polttoaineteho on vaihtoehdossa B kuin vaihtoehdossa A? Perustele, mistä säästö syntyy.\n\nKirjoita c)-kohdassa polttoainetehojen erotus vastauslaatikkoon megawatteina.",
++      "text": "Kaupunki tarvitsee sähköä $100\\,\\text{MW}$ ja kaukolämpöä $200\\,\\text{MW}$.\n\nVaihtoehto A: Sähkö tuotetaan lauhdevoimalaitoksessa, jonka hyötysuhde on 0,400. Lämpö tuotetaan lämpökattilassa, jonka hyötysuhde on 0,900.\n\nVaihtoehto B: Sähkö ja lämpö tuotetaan yhteistuotantolaitoksessa. Sen sähköhyötysuhde on 0,320. Sen kaukolämpöteho on 0,560 kertaa sen polttoaineteho. Laitoksen lämpö ei riitä koko kaukolämpötarpeeseen. Puuttuva osa tuotetaan samanlaisessa lämpökattilassa kuin vaihtoehdossa A.\n\nKaikki luvut ovat esimerkkiaineistoa.\n\na) Laske vaihtoehdon A yhteenlaskettu polttoaineteho.\n\nb) Laske vaihtoehdon B yhteenlaskettu polttoaineteho.\n\nc) Kuinka paljon pienempi polttoaineteho on vaihtoehdossa B kuin vaihtoehdossa A? Perustele, mistä säästö syntyy.\n\nKirjoita c)-kohdassa polttoainetehojen erotus vastauslaatikkoon megawatteina.",
+       "kind": [
+         "model",
+         "reasoning"
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md
+index 481c7fe2..e40247b9 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-15/exercises/solutions.md
+@@ -247,7 +247,7 @@ $$
+ **Vastaus:** $13{,}6\,\text{kt}$, kolme merkitsevää numeroa. Sähköenergia $36{,}0\,\text{GWh}$, hyötysuhde $0{,}380$, lämpöarvo $25{,}0\,\tfrac{\text{MJ}}{\text{kg}}$ ja muuntokerroin $3{,}60 \cdot 10^{12}\,\text{J}/\text{GWh}$ ovat kaikki kolmella numerolla.
+ **Järkevyys:** Arvio: $\tfrac{1{,}3 \cdot 10^{14}\,\text{J}}{0{,}4 \cdot 2{,}5 \cdot 10^7\,\tfrac{\text{J}}{\text{kg}}} \approx 1{,}3 \cdot 10^7\,\text{kg}$. Määrä vastaa noin 270 junavaunullista hiiltä, kun vaunuun mahtuu $50\,\text{t}$. Hyötysuhteita ei voi verrata suoraan. Hiilivoimalassa nimittäjä on ostettu polttoaine, joka kuluu.
+ 
+-Sen energiasta noin $38\,\%$ muuttuu sähköksi ja loput siirtyy hukkalämpönä ympäristöön. Palamisessa syntyy myös päästöjä. Tuulen energia ei ole varasto, jota kuluu. Tuulipuiston hyötysuhde kertoo vain, kuinka suuri osa roottorin läpi virtaavan ilman liike-energiasta saadaan sähköksi.
++Polttoaineen energiasta noin $38\,\%$ muuttuu sähköksi ja loput siirtyy hukkalämpönä ympäristöön. Palamisessa syntyy myös päästöjä. Tuulen energia ei ole varasto, jota kuluu. Tuulipuiston hyötysuhde kertoo vain, kuinka suuri osa roottorin läpi virtaavan ilman liike-energiasta saadaan sähköksi.
+ 
+ ## fy3-15-L3-03
+ **Annettu:** lämmitystarve $Q_1 = 100\,\text{kWh}$, lämpökerroin $\varepsilon = 3{,}00$, voimalan hyötysuhde $\eta_\text{voimala} = 0{,}400$ ja siirron osuus $\eta_\text{siirto} = 0{,}950$
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-15/inquiry.json b/fysiikkalabra/content/fi-easy/FY3/fy3-15/inquiry.json
+index 40c9bafd..e84c0b0c 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-15/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-15/inquiry.json
+@@ -430,7 +430,7 @@
+         "Selitän, että kaukolämmön hyöty riippuu siitä, tarvitaanko lämpöä (vuodenaika, kaukolämpöverkko).",
+         "Mainitsen, että vertailussa pitää ottaa huomioon, mitä lämpö korvaa ja kuinka paljon polttoainetta kuluu kaiken kaikkiaan."
+       ],
+-      "model": "Kokonaishyötysuhde $0{,}88$ lasketaan sähkön ja kaukolämmön summana, $(P_\\text{s} + P_\\text{k})/P_\\text{o}$. Sähkö ja lämpö eivät ole yhtä arvokkaita. Sähköä voi käyttää mihin tahansa. Kaukolämpöä käytetään pääasiassa lämmitykseen ja vain lähelle. Sähkön osuus on yhteistuotantolaitoksessa pienempi, $0{,}30$, kun se lauhdevoimalaitoksessa on $0{,}40$. Samasta polttoaineesta saadaan siis vähemmän sähköä. Yhteistuotanto kannattaa, kun lämpöä todella tarvitaan. Muuten tarvittaisiin erillinen lämpökeskus, joka polttaa lisää polttoainetta. Vertailuun tarvitaan siis kaupungin sähkön ja lämmön tarve eri vuodenaikoina. Tarvitaan myös vaihtoehtoinen tapa tuottaa lämpöä ja sen hyötysuhde.",
++      "model": "Kokonaishyötysuhde $0{,}88$ lasketaan sähkön ja kaukolämmön summana, $(P_\\text{s} + P_\\text{k})/P_\\text{o}$. Sähkö ja lämpö eivät ole yhtä arvokkaita. Sähköä voi käyttää mihin tahansa. Kaukolämpöä käytetään pääasiassa lämmitykseen ja vain lähelle. Sähkön osuus on yhteistuotantolaitoksessa pienempi, $0{,}30$, kun se lauhdevoimalaitoksessa on $0{,}40$. Samasta polttoaineesta saadaan siis vähemmän sähköä. Yhteistuotanto kannattaa, kun lämpöä todella tarvitaan. Silloin lämpöä varten tarvittaisiin muuten erillinen lämpökeskus, joka polttaa lisää polttoainetta. Vertailuun tarvitaan siis kaupungin sähkön ja lämmön tarve eri vuodenaikoina. Tarvitaan myös vaihtoehtoinen tapa tuottaa lämpöä ja sen hyötysuhde.",
+       "optional": true
+     },
+     {
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-2/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-2/exercises/exercises.json
+index 90afc90e..c1a52779 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-2/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-2/exercises/exercises.json
+@@ -257,7 +257,7 @@
+       "choices": [
+         {
+           "text": "Työ on $2\\,W_1$.",
+-          "feedback": "Tässä oletetaan, että työ kasvaa samassa suhteessa kuin matka, aivan kuin voima olisi vakio. Nyt myös voima kaksinkertaistuu. Siksi työ on kuvaajan pinta-ala eikä pelkkä matkan kerrannainen."
++          "feedback": "Tämä vastaus olettaa, että työ kasvaa samassa suhteessa kuin matka, aivan kuin voima olisi vakio. Nyt myös voima kaksinkertaistuu. Siksi työ on kuvaajan pinta-ala eikä pelkkä matkan kerrannainen."
+         },
+         {
+           "text": "Työ on $3\\,W_1$.",
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-2/lesson.md b/fysiikkalabra/content/fi-easy/FY3/fy3-2/lesson.md
+index dc50c4d0..9dfff043 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-2/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-2/lesson.md
+@@ -122,7 +122,7 @@ missä $G$ on paino (N), $m$ massa (kg), $g = 9{,}81\,\text{m/s}^2$ ja $h$ nosto
+   <foreignObject x="372" y="235.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$W = m\,g\,h$</div></foreignObject>
+ </svg>
+ 
+-Teho on työ jaettuna työhön kuluneella ajalla. Liike on tasaista ja voima on liikkeen suuntainen. Silloin teho saadaan myös voiman ja nopeuden tulona, koska $s/t = v$:
++Teho on työ jaettuna työhön kuluneella ajalla. Jos liike on tasaista ja voima on liikkeen suuntainen, teho saadaan myös voiman ja nopeuden tulona, koska $s/t = v$:
+ ```kaavat
+ teho :: P = \frac{W}{t} = F v
+ ```
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md
+index 9bcc5aab..cbfb9247 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-3/exercises/solutions.md
+@@ -141,7 +141,7 @@ $$\begin{aligned}
+ \Delta\theta_4 &= 54{,}4 - 48{,}6 = 5{,}8\,\text{K} \\
+ \frac{\Delta\theta_1}{\Delta\theta_4} &= \frac{10{,}1\,\text{K}}{5{,}8\,\text{K}} = 1{,}741
+ \end{aligned}$$
+-**Vastaus:** $1{,}7$ kertaa. Vastauksessa on kaksi merkitsevää numeroa, kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: alussa vesi on huonetta $60{,}0\,\text{K}$ lämpimämpi. Lopussa se on vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu. Ensimmäisenä tuntina lasku on $10{,}1 : 60{,}0 \approx 0{,}17$ tunnin alun lämpötilaerosta. Viimeisenä tuntina se on $5{,}8 : 34{,}4 \approx 0{,}17$ tunnin alun lämpötilaerosta. Vesi lähestyy huoneen lämpötilaa, mutta ei ylitä sitä.
++**Vastaus:** $1{,}7$ kertaa. Vastauksessa on kaksi merkitsevää numeroa, kuten laskuissa $10{,}1\,\text{K}$ ja $5{,}8\,\text{K}$. Selitys: alussa vesi on huonetta $60{,}0\,\text{K}$ lämpimämpi. Lopussa se on vain $28{,}6\,\text{K}$ lämpimämpi. Kun lämpötilaero huoneeseen pienenee, lasku hidastuu. Ensimmäisenä tuntina lasku jaettuna tunnin alun lämpötilaerolla on $10{,}1 : 60{,}0 \approx 0{,}17$. Viimeisenä tuntina se on $5{,}8 : 34{,}4 \approx 0{,}17$. Vesi lähestyy huoneen lämpötilaa, mutta ei ylitä sitä.
+ **Järkevyys:** Jäähtyvän veden lasku hidastuu. Siksi suhteen on oltava yli $1$, ja $1{,}7 > 1$. Tarkistus: tuntilaskut ovat $10{,}1$, $8{,}6$, $6{,}9$ ja $5{,}8\,\text{K}$ eli pienenevä jono. Veden lämpötila $48{,}6\,{}^\circ\text{C}$ on yhä yli huoneen lämpötilan $20{,}0\,{}^\circ\text{C}$.
+ 
+ ## fy3-3-L2-07
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-4/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-4/exercises/exercises.json
+index 2d83270f..e53d7777 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-4/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-4/exercises/exercises.json
+@@ -285,7 +285,7 @@
+         "experiment",
+         "data"
+       ],
+-      "text": "U-putkimanometrin toinen haara on avoin ilmakehään. Toinen haara on yhdistetty suljettuun kaasusäiliöön. Putkessa on vettä, jonka tiheys on $1000\\,\\text{kg/m}^3$. Nestepintojen korkeusero luettiin kolme kertaa. Kaasun puoleinen vedenpinta oli avoimen haaran pintaa alempana. Ilmanpaine on $101\\,\\text{kPa}$.\n\na) Laske korkeuseron keskiarvo $\\Delta h_{\\text{ka}}$.\n\nb) Laske kaasun ylipaine ilmanpaineeseen verrattuna.\n\nc) Laske kaasun kokonaispaine. Perustele, miksi kaasun puoleinen pinta on alempana.\n\nVastauskenttään tulee kohdan b) tulos kilopascaleina.",
++      "text": "U-putkimanometrissa on kaksi haaraa. Yksi haara on avoin ilmakehään. Toinen haara on yhdistetty suljettuun kaasusäiliöön. Putkessa on vettä, jonka tiheys on $1000\\,\\text{kg/m}^3$. Nestepintojen korkeusero luettiin kolme kertaa. Kaasun puoleinen vedenpinta oli avoimen haaran pintaa alempana. Ilmanpaine on $101\\,\\text{kPa}$.\n\na) Laske korkeuseron keskiarvo $\\Delta h_{\\text{ka}}$.\n\nb) Laske kaasun ylipaine ilmanpaineeseen verrattuna.\n\nc) Laske kaasun kokonaispaine. Perustele, miksi kaasun puoleinen pinta on alempana.\n\nVastauskenttään tulee kohdan b) tulos kilopascaleina.",
+       "answer": 1.42,
+       "unit": "kPa",
+       "tolerance": 0.02,
+@@ -376,7 +376,7 @@
+     {
+       "id": "fy3-4-L3-01",
+       "level": 3,
+-      "text": "Retkeilijän massa on rinkan kanssa $85\\,\\text{kg}$. Upottava hanki kantaa, jos paine siihen on enintään $6{,}0\\,\\text{kPa}$. Kävellessä retkeilijä on hetkittäin vain yhden jalan varassa. Kuinka suuri yhden lumikengän pinta-alan on vähintään oltava? Silloin retkeilijä ei uppoa.",
++      "text": "Retkeilijän massa on rinkan kanssa $85\\,\\text{kg}$. Upottava hanki kantaa, jos paine siihen on enintään $6{,}0\\,\\text{kPa}$. Kävellessä retkeilijä on hetkittäin vain yhden jalan varassa. Kuinka suuri yhden lumikengän pinta-alan on vähintään oltava, jotta retkeilijä ei uppoa?",
+       "answer": 0.14,
+       "unit": "m²",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-5/lesson.md b/fysiikkalabra/content/fi-easy/FY3/fy3-5/lesson.md
+index 185df2ad..e80149ab 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-5/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-5/lesson.md
+@@ -55,7 +55,7 @@ lämpöopin 1. pääsääntö :: \Delta U = Q + W
+ Tässä $\Delta U$ on sisäenergian muutos (J). $Q$ on systeemiin siirtynyt lämpömäärä (J). $W$ on ympäristön systeemiin tekemä työ (J). Merkit kertovat suunnan.
+ 
+ - $Q$ on positiivinen, kun lämpöä siirtyy systeemiin. Se on negatiivinen, kun lämpöä siirtyy pois.
+-- $W$ on positiivinen, kun ympäristö tekee työtä systeemiin. Esimerkiksi ympäristö puristaa kaasua. Se on negatiivinen, kun systeemi tekee työtä ympäristöön. Esimerkiksi kaasu laajenee ja työntää mäntää.
++- $W$ on positiivinen, kun ympäristö tekee työtä systeemiin. Esimerkiksi ympäristö puristaa kaasua. $W$ on negatiivinen, kun systeemi tekee työtä ympäristöön. Esimerkiksi kaasu laajenee ja työntää mäntää.
+ 
+ Kaikki termit ovat jouleja. Työn yksikkö oli sama luvussa *Työ ja energia*. Männän kaasuun tekemä työ lasketaan samoin kuin siellä: voima kertaa matka.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/exercises.json
+index d019dc31..b711dcc1 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/exercises.json
+@@ -357,7 +357,7 @@
+     {
+       "id": "fy3-6-L3-04",
+       "level": 3,
+-      "text": "Kalorimetrissä lämmitetään sähkövastuksella $0{,}50\\,\\text{kg}$ vettä. Teho on koko ajan sama, $200\\,\\text{W}$. Veden lämpötila mitataan minuutin välein (esimerkkiaineisto). Huoneen lämpötila on $20\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti jätetään huomiotta. Veden ominaislämpökapasiteetin taulukkoarvo on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Laske veden ominaislämpökapasiteetti ensimmäisen minuutin mittauksesta. Oleta, että lämpöhäviöt ovat vielä mitättömiä. Vertaa tulosta taulukkoarvoon.\n\nb) Selitä, miksi kuvaaja kaartuu, vaikka teho on vakio. Perustele, miksi ominaislämpökapasiteetti kannattaa sovittaa kuvaajan alkuosaan.\n\nc) Käytä veden taulukkoarvoa ja laske, kuinka suuri keskimääräinen lämpöhäviön teho on välillä $480\\text{–}600\\,\\text{s}$. Anna c)-kohdan tulos watteina vastauslaatikkoon.",
++      "text": "Kalorimetrissä lämmitetään sähkövastuksella $0{,}50\\,\\text{kg}$ vettä. Teho on koko ajan sama, $200\\,\\text{W}$. Veden lämpötila mitataan minuutin välein (esimerkkiaineisto). Huoneen lämpötila on $20\\,{}^\\circ\\text{C}$. Astian oma lämpökapasiteetti jätetään huomiotta. Veden ominaislämpökapasiteetin taulukkoarvo on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Laske veden ominaislämpökapasiteetti ensimmäisen minuutin mittauksesta. Oleta, että lämpöhäviöt ovat vielä mitättömiä. Vertaa tulosta taulukkoarvoon.\n\nb) Selitä, miksi kuvaaja kaartuu, vaikka teho on vakio. Perustele, miksi ominaislämpökapasiteetti kannattaa määrittää kuvaajan alkuosasta.\n\nc) Käytä veden taulukkoarvoa ja laske, kuinka suuri keskimääräinen lämpöhäviön teho on välillä $480\\text{–}600\\,\\text{s}$. Anna c)-kohdan tulos watteina vastauslaatikkoon.",
+       "kind": [
+         "data",
+         "experiment",
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/solutions.md
+index adf0e6cf..a851d3e6 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-6/exercises/solutions.md
+@@ -283,7 +283,7 @@ $$\begin{aligned} c &= \dfrac{200\,\text{W} \cdot 60\,\text{s}}{0{,}50\,\text{kg
+ 
+ a) Ensimmäisestä minuutista saadaan $c \approx 4300\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$. Se on vain noin $2\,\%$ taulukkoarvoa suurempi.
+ 
+-b) Teho on vakio, mutta lämpötilan nousu pienenee $5{,}6\,\text{K}$:sta $3{,}4\,\text{K}$:iin minuutissa. Lämmin vesi ja astia luovuttavat nimittäin ympäristöön yhä enemmän lämpöä. Alussa häviöt ovat pienet. Siksi $c$ kannattaa sovittaa kuvaajan alkuosaan, jossa vastuksen energia lämmittää lähes kokonaan vettä.
++b) Teho on vakio, mutta lämpötilan nousu pienenee $5{,}6\,\text{K}$:sta $3{,}4\,\text{K}$:iin minuutissa. Lämmin vesi ja astia luovuttavat nimittäin ympäristöön yhä enemmän lämpöä. Alussa häviöt ovat pienet. Siksi $c$ kannattaa määrittää kuvaajan alkuosasta, jossa vastuksen energia lämmittää lähes kokonaan vettä.
+ 
+ **Järkevyys:** Häviöteho on noin $41\,\%$ vastuksen $200\,\text{W}$:n tehosta. Loppua kohti kaartuva käyrä sopii tähän. Lämpötilaero huoneeseen on välillä keskimäärin $60{,}2\,{}^\circ\text{C} - 20{,}0\,{}^\circ\text{C} \approx 40\,\text{K}$. Häviö on siis noin $81\,\text{W} : 40\,\text{K} \approx 2\,\text{W/K}$, mikä on tavallisen avoimen astian suuruusluokkaa. Alussa häviö on vain noin $2\,\tfrac{\text{W}}{\text{K}} \cdot 3\,\text{K} \approx 6\,\text{W}$ eli noin $3\,\%$ tehosta. Siksi a)-kohdan $c$ on vain muutaman prosentin liian suuri.
+ 
+@@ -368,7 +368,7 @@ Toiseksi veden massa pienenee. $Q = cm\Delta T$ on suoraan verrannollinen massaa
+ 
+ Astia vaikuttaa siihen, kuinka nopeasti energia siirtyy. Laakeassa astiassa veden pinta-ala on suuri. Kansi estää haihtumisen. Metalli johtaa lämpöä paremmin kuin muovi. Myös astia itse jäähtyy, ja sen lämpökapasiteetti on $C = cm$.
+ 
+-Olosuhteista vaikuttavat pakastimen lämpötila, ilman liike ja astian alusta. Kuuma astia voi esimerkiksi sulattaa huurretta eli ohutta jäätä altaan. Silloin astia koskettaa kylmää hyllyä paremmin.
++Olosuhteista vaikuttavat pakastimen lämpötila, ilman liike ja astian alusta. Kuuma astia voi esimerkiksi sulattaa huurretta eli ohutta jäätä, joka on astian alla. Silloin astia koskettaa kylmää hyllyä paremmin.
+ 
+ d) Otetaan kaksi samanlaista astiaa. Kumpaankin pannaan sama massa vettä samasta hanasta, esimerkiksi $0{,}20\,\text{kg}$. Toisen näytteen alkulämpötila on esimerkiksi $80\,{}^\circ\text{C}$ ja toisen $20\,{}^\circ\text{C}$.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-6/lesson.md b/fysiikkalabra/content/fi-easy/FY3/fy3-6/lesson.md
+index 9ac66651..18b239b3 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-6/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-6/lesson.md
+@@ -11,7 +11,7 @@ Kun kappaleeseen siirtyy lämpöä eikä sen olomuoto muutu, sen sisäenergia ka
+ 
+ <figure class="unit-photo"><img src="pics/fy3/steaming-kettle.webp" alt="Vedenkeittimestä kaadetaan kuumaa vettä lasikannuun."><figcaption>Kuumaa vettä kaadetaan keittimestä. Näkyvä huuru on pieniä vesipisaroita.</figcaption></figure>
+ 
+-Tärkeä syy on tämä: veden ominaislämpökapasiteetti on poikkeuksellisen suuri. Vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti. Hiekan $c$ on noin viidesosa veden arvosta. Siksi hiekka kuumenee samalla energialla moninkertaisesti enemmän. Lisäksi aurinko lämmittää hiekasta vain ohuen pintakerroksen. Vedessä lämpeneminen ulottuu syvemmälle. Veden suuri ominaislämpökapasiteetti tasaa rannikon lämpötiloja järvien lähellä. Siksi vesi on myös hyvä lämmönsiirtoaine lämmitysputkissa.
++Tärkeä syy on tämä: veden ominaislämpökapasiteetti on poikkeuksellisen suuri. Vesi lämpenee auringossa hitaasti ja jäähtyy illalla hitaasti. Hiekan $c$ on noin viidesosa veden arvosta. Siksi hiekka kuumenee samalla energialla moninkertaisesti enemmän. Lisäksi aurinko lämmittää hiekasta vain ohuen pintakerroksen. Vedessä lämpeneminen ulottuu syvemmälle. Veden suuren ominaislämpökapasiteetin takia järvet tasaavat rannikon lämpötiloja. Samasta syystä vesi on hyvä lämmönsiirtoaine lämmitysputkissa.
+ 
+ <svg data-fig="water-sand" viewBox="0 0 600 384" role="img" aria-label="Kaavakuva: yhtä suuriin massoihin vettä ja hiekkaa siirtyy sama lämpömäärä Q. Sitä kuvaavat yhtä pitkät nuolet. Veden lämpömittarin lukema nousee vähän. Hiekan lukema nousee noin viisi kertaa enemmän, koska hiekan ominaislämpökapasiteetti 800 J/(kg·K) on noin viidesosa veden arvosta 4190 J/(kg·K). Lämpötilan nousut on piirretty mittakaavassa ja korostettu punaisella. Hiekkaa on astiassa tilavuutena vähemmän, koska se on tiheämpää kuin vesi." style="max-width:100%;font-size:24px">
+   <image href="pics/fy3/fy3-6-water-sand.webp" x="0" y="1.2" width="600" height="392.5" preserveAspectRatio="none"/>
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-7/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-7/exercises/solutions.md
+index 00f4506a..4f12c44f 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-7/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-7/exercises/solutions.md
+@@ -115,7 +115,7 @@ $$
+ 
+ ## fy3-7-L2-08
+ **Kysytty:** erien järjestys tarvittavan lämpömäärän $Q$ mukaan pienimmästä suurimpaan
+-**Periaate:** Lämpenemiseen tarvitaan $Q = cm\Delta T$, sulamiseen $Q = sm$ ja höyrystymiseen $Q = rm$. Olomuodon muutoksessa lämpötila ei muutu, mutta energiaa kuluu silti paljon. Järjestys ei ole sama kuin massan järjestys. Se ei myöskään riipu siitä, onko olomuoto muuttunut. Tulokseen vaikuttavat massa ja lämpötilan muutos sekä ominaislämpökapasiteetti $c$, ominaissulamislämpö $s$ tai ominaishöyrystymislämpö $r$.
++**Periaate:** Lämpenemiseen tarvitaan $Q = cm\Delta T$, sulamiseen $Q = sm$ ja höyrystymiseen $Q = rm$. Olomuodon muutoksessa lämpötila ei muutu, mutta energiaa kuluu silti paljon. Järjestys ei ole sama kuin massan järjestys. Järjestys ei myöskään mene sen mukaan, muuttuuko olomuoto vai ei. Tulokseen vaikuttavat massa ja lämpötilan muutos sekä ominaislämpökapasiteetti $c$, ominaissulamislämpö $s$ tai ominaishöyrystymislämpö $r$.
+ **Mallivastaus:** Lasketaan jokaisen erän lämpömäärä:
+ 
+ Teekannu: $Q = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 1{,}0\,\text{kg} \cdot 20\,\text{K}$,
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-7/inquiry.json b/fysiikkalabra/content/fi-easy/FY3/fy3-7/inquiry.json
+index f9d4d80d..fa33d36c 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-7/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-7/inquiry.json
+@@ -114,7 +114,7 @@
+       "type": "choice",
+       "layout": "models",
+       "title": "Ennuste 3: miksi lämpötila ei nouse?",
+-      "prompt": "Sulamisen aikana jään ja veden seoksen lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa, vaikka kuumennin toimii koko ajan. Kolme opiskelijaa selittää tämän. Kenen selitys sopii siihen, että vakio-osan kesto kasvaa massan mukana?",
++      "prompt": "Sulamisen aikana jään ja veden seoksen lämpötila pysyy $0\\,{}^\\circ\\text{C}$:ssa, vaikka kuumennin toimii koko ajan. Kolme opiskelijaa selittää tämän. Kenen selitys sopii siihen, että vakio-osan eli kuvaajan vaakasuoran osan kesto kasvaa massan mukana?",
+       "justify": true,
+       "reveal": {
+         "after": "exp-2",
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/exercises.json
+index 5f565d68..b455082f 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-8/exercises/exercises.json
+@@ -406,7 +406,7 @@
+         "model",
+         "reasoning"
+       ],
+-      "text": "Radalle asennetaan teräskiskot ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$). Kiskot ovat $25{,}0\\,\\text{m}$ pitkiä. Taulukossa on kiskon lämpötila asennushetkellä sekä vuoden pienin ja suurin lämpötila. Aurinko lämmittää kiskon ilmaa kuumemmaksi. Oletetaan kuten rautatiekiskoissa yleensä, että raon leveyden muutos on yhtä suuri kuin yhden kiskon pituuden muutos. Rako ei saa sulkeutua kesällä. Rako ei saa olla talvella yli $30\\,\\text{mm}$.\n\na) Laske pienin asennusrako, jolla rako ei sulkeudu.\n\nb) Laske suurin asennusrako, jolla rako ei talvella ole yli $30\\,\\text{mm}$.\n\nc) Perustele laskulla, miksi asennusrako $15\\,\\text{mm}$ kelpaa asennettaessa taulukon lämpötilassa mutta ei asennettaessa talvipakkasella.\n\nVastauskenttään tulee kohdan a) tulos millimetreinä yhden desimaalin tarkkuudella.",
++      "text": "Radalle asennetaan teräskiskot ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$). Kiskot ovat $25{,}0\\,\\text{m}$ pitkiä. Taulukossa on kiskon lämpötila asennushetkellä sekä vuoden pienin ja suurin lämpötila. Auringossa kisko lämpenee kuumemmaksi kuin ilma. Oletetaan kuten rautatiekiskoissa yleensä, että raon leveyden muutos on yhtä suuri kuin yhden kiskon pituuden muutos. Rako ei saa sulkeutua kesällä. Rako ei saa olla talvella yli $30\\,\\text{mm}$.\n\na) Laske pienin asennusrako, jolla rako ei sulkeudu.\n\nb) Laske suurin asennusrako, jolla rako ei talvella ole yli $30\\,\\text{mm}$.\n\nc) Perustele laskulla, miksi asennusrako $15\\,\\text{mm}$ kelpaa asennettaessa taulukon lämpötilassa mutta ei asennettaessa talvipakkasella.\n\nVastauskenttään tulee kohdan a) tulos millimetreinä yhden desimaalin tarkkuudella.",
+       "answer": 13.2,
+       "unit": "mm",
+       "tolerance": 0.03,
+diff --git a/fysiikkalabra/content/fi-easy/FY3/fy3-9/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY3/fy3-9/exercises/solutions.md
+index 426abba4..cd39a061 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/fy3-9/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/fy3-9/exercises/solutions.md
+@@ -179,7 +179,7 @@ p &= kT \\
+ **Kuvaajan lukeminen:** Taulukosta lasketaan jokaisen rivin tulo $pV$. Kohtaan b) valitaan ensimmäinen rivi $(10{,}0\,\text{ml};\ 200\,\text{kPa})$ ja viimeinen rivi $(40{,}0\,\text{ml};\ 57{,}1\,\text{kPa})$.
+ **Mallivastaus a):** Tulot ovat $pV = 2000$; $2180$; $2250$; $2284\,\text{kPa}\cdot\text{ml}$. Ne kasvavat tilavuuden mukana. Ilmaa on nimittäin aina $V_\text{h}$ enemmän kuin asteikolta luetaan. Kun $V$ on pieni, tämä lisätilavuus on suuri osa kokonaistilavuudesta. Silloin tulo $pV$ jää todellista pienemmäksi.
+ 
+-Kun $V$ on suuri, osuus on pienempi ja tulo on lähempänä todellista arvoa. Virhe on systemaattinen. Se on joka mittauksessa samaan suuntaan ja yhtä suuri, joten se ei vaihtele satunnaisesti. Mittausten toistaminen ei poistaisi sitä. Virhe korjataan ottamalla letkun tilavuus huomioon.
++Kun $V$ on suuri, osuus on pienempi ja tulo on lähempänä todellista arvoa. Virhe on systemaattinen. Se on joka mittauksessa samaan suuntaan, ja puuttuva tilavuus on aina sama, joten virhe ei vaihtele satunnaisesti. Mittausten toistaminen ei poistaisi sitä. Virhe korjataan ottamalla letkun tilavuus huomioon.
+ **Kaava:** $$\begin{aligned} p_1 (V_1 + V_\text{h}) &= p_4 (V_4 + V_\text{h}) \\ p_1 V_1 + p_1 V_\text{h} &= p_4 V_4 + p_4 V_\text{h} \\ p_1 V_\text{h} - p_4 V_\text{h} &= p_4 V_4 - p_1 V_1 \\ V_\text{h}\,(p_1 - p_4) &= p_4 V_4 - p_1 V_1 \\ V_\text{h} &= \dfrac{p_4 V_4 - p_1 V_1}{p_1 - p_4} \end{aligned}$$
+ **Muunnokset:** Ei tarvita. Kilopascalit ja millilitrat ovat samoja yhtälön molemmilla puolilla. Tulos tulee millilitroina.
+ **Sijoitus:** Tulot ovat $p_4 V_4 = 57{,}1\,\text{kPa} \cdot 40{,}0\,\text{ml} = 2284\,\text{kPa}\cdot\text{ml}$ ja $p_1 V_1 = 200\,\text{kPa} \cdot 10{,}0\,\text{ml} = 2000\,\text{kPa}\cdot\text{ml}$. Paine-ero on $p_1 - p_4 = 142{,}9\,\text{kPa}$.
+diff --git a/fysiikkalabra/content/fi-easy/FY3/sovella/solutions.md b/fysiikkalabra/content/fi-easy/FY3/sovella/solutions.md
+index 6b3fb59a..4c069b20 100644
+--- a/fysiikkalabra/content/fi-easy/FY3/sovella/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY3/sovella/solutions.md
+@@ -136,7 +136,7 @@ Taulukossa on kiehumislämpötila vain $5\,{}^\circ\text{C}$:n välein. Siksi v
+ ### b)
+ **Kysytty:** miksi kiehumislämpötila on korkeampi ja miksi ruoka kypsyy nopeammin
+ **Periaate:** Taulukko näyttää, että veden kiehumislämpötila kasvaa paineen kasvaessa. Sama tieto on faasikaavion höyrystymiskäyrässä, mutta vastaukseen riittää taulukko.
+-**Mallivastaus:** Kiehuessaan vesi höyrystyy kuplina koko nesteen sisällä. Höyrykupla pysyy olemassa vain, jos sen sisällä olevan höyryn paine on yhtä suuri kuin ympäröivän nesteen paine. Nesteen paineeseen vaikuttaa pinnan paine. Höyryn paine kasvaa lämpötilan noustessa. Nopeammat hiukkaset irtoavat nesteestä useammin ja törmäävät kuplan seinään voimakkaammin. Mitä suurempi pinnan paine on, sitä korkeampi lämpötilan on oltava, ennen kuin kuplia voi syntyä.
++**Mallivastaus:** Kiehuessaan vesi höyrystyy kuplina koko nesteen sisällä. Höyrykupla pysyy olemassa vain, jos sen sisällä olevan höyryn paine on yhtä suuri kuin ympäröivän nesteen paine. Nesteen paineeseen vaikuttaa pinnan paine. Höyryn paine kasvaa lämpötilan noustessa. Tämä johtuu siitä, että nopeammat hiukkaset irtoavat nesteestä useammin ja törmäävät kuplan seinään voimakkaammin. Mitä suurempi pinnan paine on, sitä korkeampi lämpötilan on oltava, ennen kuin kuplia voi syntyä.
+ 
+ Painekattilassa paine on noin $1{,}8$-kertainen ulkoilman paineeseen verrattuna. Siksi vesi kiehuu vasta noin $117\,{}^\circ\text{C}$:ssa.
+ Ruoka kypsyy, kun sen sisäosat lämpenevät riittävästi. Vesi on $17\,{}^\circ\text{C}$ kuumempaa kuin avoimessa kattilassa. Siksi lämpötilaero ruoan pintaan on suurempi. Silloin lämpö johtuu ruoan sisään nopeammin. Korkeammassa lämpötilassa myös kypsymisen muutokset tapahtuvat nopeammin.
