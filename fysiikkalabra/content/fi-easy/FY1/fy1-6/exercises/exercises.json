@@ -175,7 +175,7 @@
     {
       "id": "fy1-6-L2-02",
       "level": 2,
-      "text": "Kuvassa on kahdella ilmattomalla planeetalla levosta pudotettujen kappaleiden $(t, v)$-kuvaajat. Planeetan A kappale on pudotettu, ja siitä on kulunut $5{,}0\\,\\text{s}$. Kuinka monen sekunnin kuluttua pudotuksesta planeetan B kappaleella on sama nopeus kuin planeetan A kappaleella on tällöin?",
+      "text": "Kuvassa on kahdella ilmattomalla planeetalla levosta pudotettujen kappaleiden $(t, v)$-kuvaajat. Planeetan A kappaleen pudottamisesta on kulunut $5{,}0\\,\\text{s}$. Kuinka monen sekunnin kuluttua pudotuksesta planeetan B kappaleella on sama nopeus kuin planeetan A kappaleella on tällöin?",
       "figure": "fy1-6/two-planets",
       "answer": 2.5,
       "unit": "s",

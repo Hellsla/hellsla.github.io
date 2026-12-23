@@ -30,7 +30,7 @@
         {
           "text": "$6{,}4\\cdot10^{-5}\\,\\text{m}^3$",
           "correct": true,
-          "feedback": "Oikein: $$\\begin{aligned} V &= a^{3} \\\\ &= (4{,}0\\cdot10^{-2}\\,\\text{m})^{3} \\\\ &= 6{,}4\\cdot10^{-5}\\,\\text{m}^3 \\end{aligned}$$. Pituus muunnetaan ensin metreiksi. Tilavuudessa pituus on kolmannessa potenssissa, joten myös kymmenpotenssi on: $(10^{-2})^{3} = 10^{-6}$ (luku *Suureet, yksiköt ja SI-järjestelmä*)."
+          "feedback": "Oikein: $$\\begin{aligned} V &= a^{3} \\\\ &= (4{,}0\\cdot10^{-2}\\,\\text{m})^{3} \\\\ &= 6{,}4\\cdot10^{-5}\\,\\text{m}^3 \\end{aligned}$$. Pituus muunnetaan ensin metreiksi. Tilavuudessa pituus on kolmannessa potenssissa, joten myös kymmenpotenssi korotetaan kolmanteen potenssiin: $(10^{-2})^{3} = 10^{-6}$ (luku *Suureet, yksiköt ja SI-järjestelmä*)."
         },
         {
           "text": "$64\\,\\text{m}^3$",
@@ -131,7 +131,7 @@
           },
           {
             "text": "Suhde $m : V$ vaihtelee luvusta $2{,}68$ lukuun $2{,}72$, joten massa ei ole verrannollinen tilavuuteen.",
-            "feedback": "Mittaustuloksissa on aina pientä vaihtelua (luku *Mittaaminen ja mittauksen luotettavuus*). Jokainen suhde poikkeaa suhteiden keskiarvosta alle prosentin. Poikkeamissa ei ole systemaattista suuntaa. Suhde on siis käytännössä vakio."
+            "feedback": "Mittaustuloksissa on aina pientä vaihtelua (luku *Mittaaminen ja mittauksen luotettavuus*). Jokainen suhde poikkeaa suhteiden keskiarvosta alle prosentin. Poikkeamissa ei näy säännöllistä suuntaa. Suhde on siis käytännössä vakio."
           }
         ]
       }

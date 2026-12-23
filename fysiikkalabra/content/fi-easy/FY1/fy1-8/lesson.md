@@ -99,7 +99,7 @@ Kirjaa lukemat sellaisenaan. Silloin kirjaus pysyy objektiivisena eli ei muutu o
 Johtopäätös on vain niin vahva kuin aineisto. Jos mittaukset vastaavat ennustetta epävarmuuden rajoissa, hypoteesi on saanut tukea. Sitä ei silti ole todistettu.
 
 ## Kaava: Suhteellinen epävarmuus ja mittausalueen valinta
-Käsin mitatun ajan epävarmuus $\Delta t$ johtuu pääosin reaktioajasta. Tässä $\Delta t$ on ajan epävarmuus. Näin oli myös luvussa *Mittaaminen ja mittauksen luotettavuus*. Se ei ole aikaväli, kuten liikkeen luvuissa. Se on lähes sama lyhyessä ja pitkässä mittauksessa. Siksi mittauksen laatua kuvaa **suhteellinen epävarmuus**. Se tarkoittaa epävarmuutta suhteessa mitattuun arvoon. Suhteellinen epävarmuus saa olla enintään $\varepsilon_\text{max}$. Silloin mitattavan ajan pitää olla vähintään
+Käsin mitatun ajan epävarmuus $\Delta t$ johtuu pääosin reaktioajasta. Tässä $\Delta t$ on ajan epävarmuus. Näin oli myös luvussa *Mittaaminen ja mittauksen luotettavuus*. Se ei ole aikaväli. Liikkeen luvuissa $\Delta t$ tarkoitti aikaväliä. Ajan epävarmuus on lähes sama lyhyessä ja pitkässä mittauksessa. Siksi mittauksen laatua kuvaa **suhteellinen epävarmuus**. Se tarkoittaa epävarmuutta suhteessa mitattuun arvoon. Suhteellinen epävarmuus saa olla enintään $\varepsilon_\text{max}$. Silloin mitattavan ajan pitää olla vähintään
 ```latex
 \begin{aligned}
 \varepsilon &= \frac{\Delta t}{t} \\
@@ -215,7 +215,7 @@ Moni ajattelee, että tutkimus on epäonnistunut, jos mittaus ei tue hypoteesia.
 Toinen yleinen virhe on pitää yhtä mittausta riittävänä. Yksi lukema ei kerro, kuinka paljon tulos vaihtelee. Siksi satunnaisvirheen aiheuttamaa hajontaa ei voi arvioida. Kolmas virhe on valita tulokseen sopivat mittaukset ja jättää muut pois. Kaikki mittaukset kirjataan, ja poikkeava mittaus selitetään tai merkitään.
 
 ## Tiivistelmä
-- Tutkimus alkaa kysymyksestä, jonka voi mitata. Siinä on myös hypoteesi, jonka voi testata ja joka voi osoittautua vääräksi.
+- Tutkimus alkaa kysymyksestä, johon voi vastata mittaamalla. Tutkimuksessa on myös hypoteesi, jonka voi testata ja joka voi osoittautua vääräksi.
 - Reilussa kokeessa muutetaan yhtä muuttujaa, mitataan toista ja pidetään muut vakioina.
 - Mittaus suunnitellaan etukäteen: mittausalue, pisteiden määrä, toistot ja vakioidut asiat. Esikoe tarkistaa suunnitelman.
 - Pöytäkirjaan kirjataan lukemat, yksiköt, välineet ja havainnot kokeen aikana. Mitään mittausta ei poisteta hiljaa.

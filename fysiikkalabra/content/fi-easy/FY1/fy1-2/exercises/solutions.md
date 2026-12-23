@@ -222,7 +222,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
 **Kaava:** $$\begin{aligned} s &= c\,t \\ t &= \dfrac{s}{c} \end{aligned}$$
 **Muunnokset:** Nopeus on yksikössä $\text{m/s}$, joten matka muutetaan metreiksi: $s = 384\,400\,\text{km} = 384\,400\cdot10^{3}\,\text{m} = 3{,}844\cdot10^{8}\,\text{m}$.
 **Sijoitus:** $t = \dfrac{3{,}844\cdot10^{8}\,\text{m}}{2{,}998\cdot10^{8}\,\text{m/s}} = 1{,}282\,\text{s} \approx 1{,}28\,\text{s}$
-**Vastaus:** $t \approx 1{,}28\,\text{s}$ kolmella merkitsevällä numerolla. Kuun etäisyys MAFY-taulukossa (Aurinkokunta) on keskiarvo keskipisteestä keskipisteeseen. Signaalin matka ei ole tarkalleen se, joten kolme merkitsevää numeroa riittää. Vastaus hyväksytään, kun se on enintään noin $\pm 4\,\%$ oikeasta arvosta.
+**Vastaus:** $t \approx 1{,}28\,\text{s}$ kolmella merkitsevällä numerolla. Kuun etäisyys MAFY-taulukossa (Aurinkokunta) on keskiarvo keskipisteestä keskipisteeseen. Signaalin matka ei ole tarkalleen se, joten kolme merkitsevää numeroa riittää. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Valo kulkee noin $3\cdot10^{8}\,\text{m}$ sekunnissa. Kuun etäisyys on noin $4\cdot10^{8}\,\text{m}$. Siksi kulkuaika on vähän yli sekunnin. Tulos sopii siihen.
 
 ## fy1-2-L2-08
@@ -296,4 +296,4 @@ $$\begin{aligned}
 
 **Vastaus:** $10^{-1}\,\text{m}$.
 
-**Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain noin kymmenen senttimetriä. Siksi kellosignaalin nopeuden raja alkaa näkyä jo piirilevyn mitoissa.
+**Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain noin kymmenen senttimetriä. Se on samaa kokoluokkaa kuin piirilevyn mitat. Siksi alkaa näkyä, että kellosignaalin nopeudella on raja.

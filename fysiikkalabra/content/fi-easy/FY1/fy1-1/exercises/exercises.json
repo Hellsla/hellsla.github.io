@@ -352,7 +352,7 @@
     {
       "id": "fy1-1-L3-01",
       "level": 3,
-      "text": "Tehdään pienoismalli, jossa Maa on $1{,}0\\,\\text{cm}$ halkaisijaltaan oleva pallo. Kaikki muut etäisyydet piirretään samassa mittakaavassa. Maan etäisyys Auringosta on $1{,}50\\cdot10^{11}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Kuinka kauas pallosta Aurinko olisi pienoismallissa?",
+      "text": "Tehdään pienoismalli. Siinä Maa on pallo, jonka halkaisija on $1{,}0\\,\\text{cm}$. Kaikki muut etäisyydet piirretään samassa mittakaavassa. Maan etäisyys Auringosta on $1{,}50\\cdot10^{11}\\,\\text{m}$ ja Maan halkaisija $1{,}27\\cdot10^{7}\\,\\text{m}$. Kuinka kauas pallosta Aurinko olisi pienoismallissa?",
       "answer": 118,
       "unit": "m",
       "tolerance": 0.02
@@ -376,7 +376,7 @@
     {
       "id": "fy1-1-L3-04",
       "level": 3,
-      "text": "Arvioi, kuinka monta sadepisaraa putoaa jalkapallokentälle yhden sadekuuron aikana.\n\nKäytä näitä oletuksia. Kuuro kasvattaa kentälle kertyvän vesikerroksen paksuutta nopeudella $5{,}0\\,\\text{mm/h}$ ja kestää $10\\,\\text{min}$. Kentän ala on $6{,}0\\cdot10^{3}\\,\\text{m}^2$. Jokainen pisara on pallo, jonka halkaisija on $2{,}0\\,\\text{mm}$. Pallon tilavuus on $V = 4\\pi r^{3}/3$.\n\nKuinka monta pisaraa kentälle putoaa miljardeina? Mikä oletuksista vaikuttaa tulokseen eniten, jos sen arvo on $20\\,\\%$ liian suuri? Selitä, miksi. Perustele laskemalla.",
+      "text": "Arvioi, kuinka monta sadepisaraa putoaa jalkapallokentälle yhden sadekuuron aikana.\n\nKäytä näitä oletuksia. Kuuron aikana kentälle kertyy vettä. Vesikerros paksunee nopeudella $5{,}0\\,\\text{mm/h}$. Kuuro kestää $10\\,\\text{min}$. Kentän ala on $6{,}0\\cdot10^{3}\\,\\text{m}^2$. Jokainen pisara on pallo, jonka halkaisija on $2{,}0\\,\\text{mm}$. Pallon tilavuus on $V = 4\\pi r^{3}/3$.\n\nKuinka monta pisaraa kentälle putoaa miljardeina? Mikä oletuksista vaikuttaa tulokseen eniten, jos sen arvo on $20\\,\\%$ liian suuri? Selitä, miksi. Perustele laskemalla.",
       "figure": "fy1-1/rain-field",
       "kind": [
         "reasoning",

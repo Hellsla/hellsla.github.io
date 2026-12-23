@@ -166,7 +166,7 @@
 ## fy1-6-L2-07
 **Annettu:** kappaleen pituus $L = 5{,}0\,\text{cm}$; portti 1: $\Delta t_\text{valo,1} = 25{,}0\,\text{ms}$ ja valokatkoksen puolivälin hetki $t_1 = 0{,}320\,\text{s}$; portti 2: $\Delta t_\text{valo,2} = 11{,}1\,\text{ms}$ ja valokatkoksen puolivälin hetki $t_2 = 0{,}575\,\text{s}$
 **Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\text{m/s}^2$
-**Periaate:** Kappaleen nopeus portissa on kappaleen pituus jaettuna ajalla, jonka valo on ollut katkennut: $v = \dfrac{L}{\Delta t_\text{valo}}$.
+**Periaate:** Kappaleen nopeus portissa on kappaleen pituus jaettuna ajalla, jonka valo on ollut katki: $v = \dfrac{L}{\Delta t_\text{valo}}$.
 
 Tämä on keskinopeus katkoksen aikana. Tasaisesti kiihtyvässä liikkeessä se on yhtä suuri kuin nopeus katkoksen puolivälissä. Siksi kello merkitsee hetken, jolloin katkos on puolivälissä.
 
