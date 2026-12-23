@@ -22,3 +22,6 @@ date	reviewer	from	to	base	categories
 2026-11-30	visual	332282f27de4a487	344e66f351c4c873	e6da4604b6a7	teacher-figure,tests-weakened
 2026-12-23	science	b8f6d1fc17f18d53	2748c4404d72a1d0	ee3d7aa31090	reflow
 2026-12-23	pedagogy	b8f6d1fc17f18d53	2748c4404d72a1d0	ee3d7aa31090	reflow
+2026-12-23	science	b8f6d1fc17f18d53	788281b1c7b42a4f	ee3d7aa31090	reflow,teacher-text
+2026-12-23	pedagogy	b8f6d1fc17f18d53	788281b1c7b42a4f	ee3d7aa31090	reflow,teacher-text
+2026-12-23	visual	2748c4404d72a1d0	788281b1c7b42a4f	9fc5a54f0c78	teacher-text
