@@ -103,6 +103,12 @@ class Figures:
         own, name = ref.split("/", 1)
         if own not in self.sets or name not in self.sets[own]: raise ValueError(f"no figure {ref!r}")
         svg = self.sets[own][name]()
+        # a figure may stand on several slides: its ids are its own each time, or the copy on a hidden slide takes the
+        # clip paths and arrow heads away from the one in sight
+        self.n = getattr(self, "n", 0) + 1
+        ids = set(re.findall(r'\sid="([^"]+)"', svg))
+        if ids:
+            svg = re.sub(r'(\sid="|url\(#|href="#)([^")]+)', lambda m: m[1] + (f"{m[2]}-k{self.n}" if m[2] in ids else m[2]), svg)
         return re.sub(r"<svg ", '<svg class="sfig" ', svg, count=1)
 
 
@@ -143,7 +149,7 @@ def block(b, figs, in_list=False):
     if "h" in b: return f'<p{add("h")}>{md(b["h"])}</p>'
     if "math" in b: return f'<div{add("math key" if b.get("main") else "math")}>$${html.escape(b["math"], quote=False)}$$</div>'
     if "answer" in b: return f'<div{add("ans")}><span class="ans-l">Vastaus</span> <span class="ul2">{md(b["answer"])}</span></div>'
-    if "symbols" in b: return f'<dl{add("sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(v)}</dd></div>" for k, v in b["symbols"]) + "</dl>"
+    if "symbols" in b: return f'<dl{add("sym long" if any(len(v) > 26 for _, v in b["symbols"]) else "sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(v)}</dd></div>" for k, v in b["symbols"]) + "</dl>"
     if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('f', True)})}>{md(x)}</li>" for x in b["list"]) + "</ul>"
     if "fig" in b: return f'<figure{add("fig")}>{cropped(figs(b["fig"]), b)}</figure>'
     if "img" in b: return f'<figure{add("fig photo")}><img src="../{html.escape(b["img"])}" alt="{html.escape(b["alt"])}"></figure>'
