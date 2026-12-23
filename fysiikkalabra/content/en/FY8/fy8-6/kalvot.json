@@ -1,0 +1,126 @@
+{
+  "title": "Light from an LED and measuring the Planck constant",
+  "calc": {"dU": "2.96-1.74", "exh": "1.602*(2.96-1.74)/3.00*10", "exdev": "(6.626-1.602*(2.96-1.74)/3.00*10)/6.626*100"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · Chapter 6", "fig": "kalvo/title",
+     "keys": ["**LED** and the energy gap", "**Threshold voltage** $U_\\text{k}$", "**The Planck constant** from a graph"],
+     "notes": "Reveal the photons one LED at a time. Ask: how do these three lights differ?"},
+
+    {"type": "ennusta", "id": "ennuste1", "title": "Six LEDs, the same voltage. How do the currents differ?", "cols": "c46",
+     "left": [
+       {"p": "Each LED has $2.20\\,\\text{V}$ across it (protective resistors not drawn).", "f": false},
+       {"p": "**A** The same current flows through all of them.", "f": false},
+       {"p": "**B** Red has the greatest current; blue and violet almost none.", "f": false},
+       {"p": "**C** Blue and violet have the greatest currents, red the smallest.", "f": false},
+       {"answer": "**B.** $2.20\\,\\text{eV}$ is enough for a red photon (about $2.0\\,\\text{eV}$) but not for a blue one (about $2.6\\,\\text{eV}$)."}
+     ],
+     "right": [{"fig": "kalvo/six", "f": false}],
+     "notes": "Everyone chooses, gives a reason and writes down their prediction. Move to the next prediction with Shift + right arrow so that the answer is not revealed yet; return to this after the experiments."},
+
+    {"type": "ennusta", "id": "ennuste2", "title": "The voltage of a red LED is increased. How does the current change?", "box": "Predict",
+     "left": [
+       {"options": [{"fig": "fy8-6/opt-suora"}, {"fig": "fy8-6/opt-kynnys", "right": true}, {"fig": "fy8-6/opt-tasanne"}, {"fig": "fy8-6/opt-hidastuu"}], "crop": "0 0 362 300", "f": false},
+       {"p": "**B:** the current is almost zero up to a certain voltage and then grows steeply."}
+     ],
+     "notes": "Everyone chooses, gives a reason and writes down their prediction. Move to the experiments with Shift + right arrow; return to this after the experiments."},
+
+    {"type": "kokeile", "id": "koe1", "title": "The same voltage, six LEDs. Which ones light up?", "poster": "kalvo/six",
+     "notes": "Set the voltage to $2.20\\,\\text{V}$ and change only the LED. Currents of the model: red ${n:koe1-R:3}\\,\\text{mA}$, orange ${n:koe1-O:3}\\,\\text{mA}$, yellow ${n:koe1-Y:3}\\,\\text{mA}$, green ${n:koe1-G:2}\\,\\text{mA}$, blue and violet practically zero."},
+
+    {"type": "kokeile", "id": "koe2", "title": "At what voltage does the current start to grow steeply?", "poster": "kalvo/circuit",
+     "notes": "Choose the red LED, clear the graph and set $1.50$; $1.70$; $1.80$; $1.90$; $2.00 \\ldots 2.40\\,\\text{V}$. The readouts are calculated by the model. Answer: the current grows steeply from about $1.9\\,\\text{V}$; the extension of the straight part gives a threshold voltage of $1.88\\,\\text{V}$."},
+
+    {"type": "muistiinpano", "id": "led", "title": "LED, or light-emitting diode", "cols": "c46",
+     "left": [
+       {"p": "An **LED** is a diode made of a semiconductor: it lets a current through in one direction only and emits light when the current flows.", "f": false},
+       {"p": "An electron falls from the **conduction band** into a hole of the **valence band** across the **energy gap** $E_\\text{g}$."},
+       {"p": "**One photon** is created:"},
+       {"math": "hf \\approx E_\\text{g}", "main": true},
+       {"p": "The semiconductor material decides the colour."}
+     ],
+     "right": [{"fig": "kalvo/bands", "crop": "-8 4 564 306", "f": false}],
+     "notes": "Energy gap: about $1.9\\,\\text{eV}$ in a red LED and about $2.6\\,\\text{eV}$ in a blue one."},
+
+    {"type": "pohdi", "id": "vari", "title": "Can a red LED be made blue by increasing the voltage?",
+     "left": [
+       {"p": "The voltage is raised above the threshold voltage. What happens to the current, the brightness and the colour?", "f": false},
+       {"p": "**The current grows**: more photons are created every second, so the LED shines more brightly."},
+       {"p": "**The colour stays**: the energy of one photon is still approximately $E_\\text{g}$."},
+       {"p": "The extra energy turns into internal energy in the LED. Too large a current breaks the LED."}
+     ],
+     "right": [{"img": "pics/fy8/red-led.webp", "alt": "A close-up of a red LED whose semiconductor chip glows.", "f": false}]},
+
+    {"type": "muistiinpano", "id": "kynnys", "title": "Threshold voltage and photon energy", "cols": "c46",
+     "left": [
+       {"p": "At the **threshold voltage** $U_\\text{k}$ the energy received by an electron is approximately the energy of one photon:", "f": false},
+       {"math": "eU_\\text{k} \\approx hf = \\frac{hc}{\\lambda}", "main": true},
+       {"symbols": [["$e$", "elementary charge"], ["$h$", "Planck constant"], ["$\\lambda$", "wavelength of the peak of the spectrum"]]},
+       {"p": "Shorter wavelength: **greater** $U_\\text{k}$."}
+     ],
+     "right": [{"fig": "kalvo/energy", "f": false}, {"p": "Red, $630\\,\\text{nm}$: $\\dfrac{hc}{e\\lambda} = {n:teoria-red-E:3}\\,\\text{V}$. The measured $U_\\text{k}$ is usually a little smaller, for example $1.88\\,\\text{V}$."}]},
+
+    {"type": "tilanne", "id": "mittaus", "title": "How is the threshold voltage measured?",
+     "left": [{"fig": "kalvo/circuit", "f": false}, {"p": "A protective resistor limits the current.", "f": false}],
+     "right": [{"fig": "fy8-6/iu", "crop": "20 0 600 370"}, {"p": "Extend the **straight part** to the voltage axis: you get the threshold voltage."}],
+     "notes": "The current must not exceed the largest allowed value given by the manufacturer. Ask: why not read the voltage at which the LED seems to start to glow? The sensitivity of the eye varies with colour and from person to person."},
+
+    {"type": "muistiinpano", "id": "planck", "title": "The Planck constant from the slope", "cols": "c46",
+     "left": [
+       {"p": "In the model $eU_\\text{k} \\approx hf$, so", "f": false},
+       {"math": "U_\\text{k} \\approx \\frac{h}{e}\\,f"},
+       {"p": "The **slope** $k$ of the line fitted to the graph $(f, U_\\text{k})$ is about $\\tfrac{h}{e}$:"},
+       {"math": "h \\approx ek", "main": true},
+       {"p": "The slope is read from the **fitted line**, not from two measured points."}
+     ],
+     "right": [{"fig": "kalvo/sovitus", "f": false}, {"p": "The points are from the model of the simulation.", "f": false}],
+     "notes": "Graphical Analysis Pro: Curve Fit, Linear; the $m$ of the result box is the slope."},
+
+    {"type": "pohdi", "id": "origo", "title": "The line does not pass through the origin. Did the measurement fail?", "cols": "c46",
+     "left": [
+       {"p": "The measured threshold voltage differs from the value $\\tfrac{hf}{e}$.", "f": false},
+       {"p": "**No.** When the difference is almost the same for all the LEDs, it shifts the line but hardly changes the slope."},
+       {"p": "The difference does vary a little from one LED to another, however, so the result has some uncertainty. This is why $h$ is determined from the line of **many LEDs**."}
+     ],
+     "right": [{"fig": "kalvo/offset", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim", "title": "A group's Planck constant", "cols": "c46",
+     "left": [
+       {"p": "The line fitted to five LEDs passes through these points:", "f": false},
+       {"math": "\\begin{gathered}(4.50 \\cdot 10^{14}\\,\\text{Hz};\\ 1.74\\,\\text{V})\\\\(7.50 \\cdot 10^{14}\\,\\text{Hz};\\ 2.96\\,\\text{V})\\end{gathered}", "f": false},
+       {"p": "**a)** What value did the group get for the Planck constant ($e = 1.602 \\cdot 10^{-19}\\,\\text{C}$)?", "f": false},
+       {"p": "**b)** By what percentage does the result differ from the value $6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex-line", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Solution: the Planck constant",
+     "left": [
+       {"h": "a) In the model the slope is about h/e"},
+       {"math": "h = ek = \\frac{e\\,(U_2 - U_1)}{f_2 - f_1}"},
+       {"math": "h = \\frac{1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot {n:dU:3}\\,\\text{V}}{3.00 \\cdot 10^{14}\\,\\tfrac{1}{\\text{s}}}"},
+       {"math": "h = {n:exh:5} \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}"},
+       {"h": "b) Comparison with the accepted value"},
+       {"math": "\\frac{{n:exh:5} - 6.626}{6.626} \\approx -{n:exdev:2}\\,\\%"},
+       {"answer": "$h \\approx {n:exh:3} \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, about ${n:exdev:2}\\,\\%$ smaller"}
+     ],
+     "right": [{"fig": "kalvo/ex-sol", "f": false}],
+     "notes": "Reasonableness: $1.2\\,\\text{V} : (3 \\cdot 10^{14}\\,\\text{Hz}) = 4 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s}$ and $4 \\cdot 10^{-15}\\,\\text{V}\\,\\text{s} \\cdot 1.6 \\cdot 10^{-19}\\,\\text{C} \\approx 6.4 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$. The difference is small when the voltages and wavelengths are known only to within a few per cent."},
+
+    {"type": "tilanne", "id": "spektrit", "title": "Incandescent lamp, LED and laser diode", "cols": "c46",
+     "left": [
+       {"p": "**Incandescent lamp:** a continuous spectrum.", "f": false},
+       {"p": "**LED:** a narrow band, width typically $20$–$40\\,\\text{nm}$."},
+       {"p": "**Laser diode:** a very narrow line, width about $1\\,\\text{nm}$."},
+       {"p": "Never look into the beam of a laser diode."}
+     ],
+     "right": [{"fig": "kalvo/spectra", "f": false}, {"p": "The figure is indicative: the peaks are scaled differently.", "f": false}]},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "Why does a blue LED need a higher voltage than a red one?",
+     "left": [
+       {"p": "Explain to your partner. Use the words **electron**, **energy gap** and **photon**.", "f": false},
+       {"p": "The energy gap of a blue LED is larger, so the energy $\\tfrac{hc}{\\lambda}$ of its photon is greater and the wavelength shorter."},
+       {"p": "That is why the electron must receive more energy: $eU_\\text{k} \\approx hf$."}
+     ],
+     "right": [{"img": "pics/fy8/rgb-led.webp", "alt": "An RGB LED with a red, a green and a blue chip inside its dome.", "f": false}],
+     "notes": "An RGB LED has three chips, and each has its own threshold voltage."}
+  ]
+}
