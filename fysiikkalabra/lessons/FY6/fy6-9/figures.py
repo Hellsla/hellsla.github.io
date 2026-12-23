@@ -2,8 +2,9 @@
 Circuit diagrams with IEC symbols: resistor a rectangle, source two plates (long +, short −), meters circles with
 their letter; conventional current from + to − as violet arrows (#7048e8, as in the other FY6 chapters); energy flow
 as filled orange arrows; potentials in blue; every label LaTeX. The numbers are those of lesson-answers.py."""
+import math
 from figlib import Fig, Axes, fi, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, \
-    GLASS, ALUMINIUM, METAL_EDGE, IRON, GOOD, GOOD_LIGHT, SAND, SAND_LIGHT, SAND_DARK, GRAIN, PAPER, n
+    GLASS, ALUMINIUM, METAL_EDGE, IRON, GOOD, GOOD_LIGHT, SAND, SAND_LIGHT, SAND_DARK, GRAIN, PAPER, COPPER, n
 import herolib as H
 
 CUR = "#7048e8"     # conventional current (FY6)
@@ -303,8 +304,48 @@ def hero():
     return f.svg()
 
 
+# --- theory: the charging of the lesson's circuit model over time -----------------------------------------------
+def lataus():
+    """The lesson's circuit model: U_lat = 4,5 V, R + R_s = 0,50 Ω, E = 3,40 V + 0,40 V/Ah · q, 2,0 Ah. Silloin I = 2,2 A·e^(−0,8 t/h)."""
+    Ul, Rt, E0, k = 4.5, 0.50, 3.40, 0.40
+    tau = Rt / k
+    I0 = (Ul - E0) / Rt
+    I = lambda t: I0 * math.exp(-t / tau)
+    E = lambda t: Ul - Rt * I(t)
+    T = -tau * math.log((Ul - 4.20) / (Ul - E0))
+    q = sum(I((i + 0.5) * T / 4000) * T / 4000 for i in range(4000))
+    assert abs(I0 - 2.2) < 1e-9 and abs(E(T) - 4.20) < 1e-9 and abs(I(T) - 0.6) < 1e-9 and abs(q - 2.0) < 1e-3
+    f = Fig("fy69-lataus", 620, "Kaksi kuvaajaa mittakaavassa, yhteinen aika-akseli tunteina; yksinkertaistettu piirimalli ilman "
+            "ohjauselektroniikkaa. Ylempi: laturin jännite 4,5 volttia on vaakaviiva. Akun lähdejännite E kasvaa 3,40 voltista "
+            "4,20 volttiin yhä hitaammin noin 1,6 tunnin aikana. Viivojen väli eli virtaa ajava jännite pienenee 1,1 voltista "
+            "0,3 volttiin. Alempi: latausvirta I pienenee samalla 2,2 ampeerista 0,6 ampeeriin.")
+    up = Axes(f, (96, 270), (500, 50), x=(0, 1.8), y=(3, 4.8), xticks=[0, 0.5, 1.0, 1.5], yticks=[3.5, 4.0, 4.5],
+              xlabel=r"t\ (\text{h})", ylabel=r"U\ (\text{V})", origin_label=False, yfmt=lambda v: fi(v, 1),
+              xfmt=lambda v: fi(v, 1))
+    f.tex(up.x0 - 12, up.Y(3), r"3{,}0", "end")
+    up.line([(0, Ul), (T, Ul)], INK, 3.5)
+    up.curve(E, 0, T, COPPER, 3.5)
+    f.arrow(up.X(0.25), up.Y((Ul + E(0.25)) / 2), up.X(0.25), up.Y(Ul), CUR, 2.5, 12)
+    f.arrow(up.X(0.25), up.Y((Ul + E(0.25)) / 2), up.X(0.25), up.Y(E(0.25)), CUR, 2.5, 12)
+    f.tex(up.X(0.29), up.Y((Ul + E(0.25)) / 2), r"U_\text{lat} - E", "start", CUR, bg=True)
+    f.tex(up.X(1.0), up.Y(Ul) - 20, r"U_\text{lat} = 4{,}5\,\text{V}", "middle")
+    f.tex(up.X(1.05), up.Y(E(1.05)) + 46, r"\text{akun lähdejännite}\ E", "middle", COPPER, bg=True)
+    up.point(0, E0, COPPER); up.point(T, 4.20, COPPER)
+    f.tex(up.X(0) + 10, up.Y(E0) + 20, r"3{,}40\,\text{V}", "start", COPPER)
+    f.tex(up.X(T) + 12, up.Y(4.20) + 4, r"4{,}20\,\text{V}", "start", COPPER)
+    lo = Axes(f, (96, 560), (500, 370), x=(0, 1.8), y=(0, 2.5), xticks=[0, 0.5, 1.0, 1.5], yticks=[1, 2],
+              xlabel=r"t\ (\text{h})", ylabel=r"I\ (\text{A})", xfmt=lambda v: fi(v, 1))
+    lo.curve(I, 0, T, CUR, 3.5)
+    lo.point(0, I0, CUR); lo.point(T, I(T), CUR)
+    f.tex(lo.X(0) + 14, lo.Y(I0) - 14, r"2{,}2\,\text{A}", "start", CUR)
+    f.tex(lo.X(T) + 12, lo.Y(I(T)), r"0{,}6\,\text{A}", "start", CUR)
+    f.tex(lo.X(0.95), lo.Y(1.55), r"\text{latausvirta}\ I", "middle", CUR)
+    for t in (T,): f.line(up.X(t), up.y0, up.X(t), lo.Y(I(t)), MUTED, 1.2, "3 7")
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "purku-lataus": purku_lataus, "kapasiteetti": capacity, "latauspiiri": circuit,
-           "potentiaali": potential, "energia": energy_flow, "ex-current": ex_current, "ex-current2": ex_current2}
+           "potentiaali": potential, "energia": energy_flow, "ex-current": ex_current, "ex-current2": ex_current2, "lataus": lataus}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",
@@ -315,4 +356,5 @@ REUSE = {
     "energia": "reveals: one full charge, 9,0 Wh from the charger, 7,6 Wh stored, 1,1 Wh and 0,3 Wh to internal energy",
     "ex-current": "safe: a charging current of 2,0 A for 1,5 h and 1,0 A for 1,0 h, the charge not written",
     "ex-current2": "safe: a charging current of 2,0 A for 1,0 h, 1,5 A for 2,0 h and 0,5 A for 1,0 h, the charge not written",
+    "lataus": "reveals: the emf rising from 3,40 V to 4,20 V and the current falling from 2,2 A to 0,6 A in about 1,6 h",
 }

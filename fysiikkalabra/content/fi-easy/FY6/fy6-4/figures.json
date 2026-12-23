@@ -13,5 +13,10 @@
  " rinnan": " rinnan",
  "Kytkentäkaavio: 12 voltin paristoon on kytketty 40 ohmin vastus R1 ja sen kanssa sarjaan kahden rinnakkaisen vastuksen ryhmä, jossa R2 on 60 ohmia ja R3 on 120 ohmia.": "Kytkentäkaavio: 12 voltin paristoon on kytketty 40 ohmin vastus R1. Sen kanssa sarjassa on kahden rinnakkaisen vastuksen ryhmä. Vastus R2 on 60 ohmia ja R3 on 120 ohmia.",
  "Kytkentäkaavio: 12 voltin paristoon on kytketty 20 ohmin vastus ja sen kanssa sarjaan kahden rinnakkaisen vastuksen ryhmä, jossa toinen vastus on 60 ohmia ja toinen 30 ohmia.": "Kytkentäkaavio: 12 voltin paristoon on kytketty 20 ohmin vastus. Sen kanssa sarjassa on kahden rinnakkaisen vastuksen ryhmä. Toinen vastus on 60 ohmia ja toinen 30 ohmia.",
- "Kytkentäkaavio: 9,0 voltin paristoon on kytketty rinnan kaksi vastusta, joista R1 on 30 ohmia ja R2 on 45 ohmia.": "Kytkentäkaavio: 9,0 voltin paristoon on kytketty rinnan kaksi vastusta, joista R1 on 30 ohmia ja R2 on 45 ohmia."
+ "Kytkentäkaavio: 9,0 voltin paristoon on kytketty rinnan kaksi vastusta, joista R1 on 30 ohmia ja R2 on 45 ohmia.": "Kytkentäkaavio: 9,0 voltin paristoon on kytketty rinnan kaksi vastusta, joista R1 on 30 ohmia ja R2 on 45 ohmia.",
+ "lähde": "lähde",
+ "vastus": "vastus",
+ "lamppu": "lamppu",
+ "sarjassa": "sarjassa",
+ "Kuvaaja mittakaavassa: jännite U voltteina virran I funktiona ampeereina. Vastuksen (20 ohmia) ominaiskäyrä on origon kautta kulkeva suora ja hehkulampun ominaiskäyrä kaareva. Sarjaan kytkettyjen vastuksen ja lampun läpi kulkee sama virta, noin 0,18 ampeeria, joka on merkitty pystysuoralla katkoviivalla. Sen kohdalta luetaan lampun jännite noin 1,4 volttia ja vastuksen jännite noin 3,6 volttia. Oikealla nämä kaksi jännitettä on pinottu päällekkäin: yhteensä 5,0 volttia eli lähteen jännite.": "Kuvaaja on mittakaavassa. Siinä on jännite U voltteina virran I funktiona ampeereina. Vastuksen (20 ohmia) ominaiskäyrä on suora, joka kulkee origon kautta. Hehkulampun ominaiskäyrä on kaareva. Vastus ja lamppu on kytketty sarjaan, joten niiden läpi kulkee sama virta, noin 0,18 ampeeria. Virta on merkitty pystysuoralla katkoviivalla. Katkoviivan kohdalta luetaan lampun jännite, noin 1,4 volttia, ja vastuksen jännite, noin 3,6 volttia. Oikealla nämä kaksi jännitettä on pinottu päällekkäin. Yhteensä ne ovat 5,0 volttia eli lähteen jännite."
 }

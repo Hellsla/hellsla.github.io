@@ -171,6 +171,63 @@ When several other charges act on a charge, the force of each charge is calculat
 ```
 where $\overline{F}$ is the net force ($\text{N}$) and $\overline{F}_1$ and $\overline{F}_2$ are the forces that two other charges exert on it ($\text{N}$). When all the charges are on the same line, forces in the same direction are added and forces in opposite directions are subtracted from each other.
 
+In the figure the forces acting on the middle charge are in opposite directions in the upper situation and in the same direction in the lower one.
+
+<svg data-fig="kolme-varausta" viewBox="0 0 600 470" role="img" aria-label="Two situations, the force arrows to scale. In both, three charges are on a line, equally far from each other: on the left +2q, in the middle the charge +q that is examined, and on the right a third charge. The force arrows start from the middle charge. In the upper situation the third charge is +q: the force F1 of the left charge points to the right and the force F2 of the right charge points to the left. F1 is twice as long as F2. In the lower situation the third charge is −q: both forces point to the right. Below each situation the same charge is drawn again with the resultant force F on it, which points to the right: in the upper one it is as long as F2, in the lower one it is the sum of the lengths of the forces." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="-0.5" width="332" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Forces in opposite directions}$</div></foreignObject>
+  <line x1="30" y1="94" x2="570" y2="94" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="70" cy="94" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="60" y1="94" x2="80" y2="94" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="70" y1="84" x2="70" y2="104" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="250" cy="94" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="94" x2="260" y2="94" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="84" x2="250" y2="104" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="430" cy="94" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="420" y1="94" x2="440" y2="94" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="430" y1="84" x2="430" y2="104" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="47.5" y="35.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+2q$</div></foreignObject>
+  <foreignObject x="233.5" y="35.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+q$</div></foreignObject>
+  <foreignObject x="413.5" y="35.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+q$</div></foreignObject>
+  <line x1="274" y1="94" x2="367" y2="94" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M384,94 L366,102 L366,86 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="226" y1="94" x2="188" y2="94" stroke="#6c757d" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M171,94 L189,86 L189,102 Z" fill="#6c757d" stroke-linejoin="round"/>
+  <foreignObject x="349.5" y="109.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{F}_1$</div></foreignObject>
+  <foreignObject x="160.5" y="109.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6c757d">$\overline{F}_2$</div></foreignObject>
+  <circle cx="250" cy="180" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="180" x2="260" y2="180" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="170" x2="250" y2="190" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="274" y1="180" x2="308" y2="180" stroke="#2b8a3e" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M329,180 L307,190 L307,170 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="343" y="165.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{F}$</div></foreignObject>
+  <line x1="12" y1="228" x2="588" y2="228" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="243.5" width="308" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Forces in the same direction}$</div></foreignObject>
+  <line x1="30" y1="338" x2="570" y2="338" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="70" cy="338" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="60" y1="338" x2="80" y2="338" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="70" y1="328" x2="70" y2="348" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="250" cy="338" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="338" x2="260" y2="338" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="328" x2="250" y2="348" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <circle cx="430" cy="338" r="24" fill="#d0e6fb" stroke="#1971c2" stroke-width="3"/>
+  <line x1="420" y1="338" x2="440" y2="338" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <foreignObject x="47.5" y="279.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+2q$</div></foreignObject>
+  <foreignObject x="233.5" y="279.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+q$</div></foreignObject>
+  <foreignObject x="413.5" y="279.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-q$</div></foreignObject>
+  <line x1="272" y1="329" x2="367" y2="329" stroke="#1f2933" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M382,329 L366,336 L366,322 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="272" y1="347" x2="312" y2="347" stroke="#6c757d" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M327,347 L311,354 L311,340 Z" fill="#6c757d" stroke-linejoin="round"/>
+  <foreignObject x="351.5" y="287.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\overline{F}_1$</div></foreignObject>
+  <foreignObject x="296.5" y="361.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6c757d">$\overline{F}_2$</div></foreignObject>
+  <circle cx="250" cy="424" r="24" fill="#f2a69c" stroke="#c92a2a" stroke-width="3"/>
+  <line x1="240" y1="424" x2="260" y2="424" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="250" y1="414" x2="250" y2="434" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="274" y1="424" x2="418" y2="424" stroke="#2b8a3e" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M439,424 L417,434 L417,414 Z" fill="#2b8a3e" stroke-linejoin="round"/>
+  <foreignObject x="453" y="409.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{F}$</div></foreignObject>
+</svg>
+
 ```pysahdy
 Three charges lie on one line. Two equal charges of the same sign, each at the same distance, act on the middle charge. What is the net force?
 ---

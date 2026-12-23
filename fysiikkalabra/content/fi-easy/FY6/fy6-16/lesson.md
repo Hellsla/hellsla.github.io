@@ -104,6 +104,43 @@ Johto on vastus, ja sen läpi kulkee sama virta kuin laitteen läpi. Virta kulke
 
 Löystynyt tai hapettunut liitos on vielä vaarallisempi. Vanhan pistorasian kosketusresistanssi voi olla esimerkiksi $0{,}10\,\Omega$. Virralla $10\,\text{A}$ liitokseen tulee silloin teho $10\,\text{W}$. Teho keskittyy herneen kokoiseen kohtaan, ja lataus kestää tunteja. Siksi säännölliseen lataamiseen suositellaan latausasemaa. Jatkojohtoa ei käytetä.
 
+Kuvassa näkyy, mihin lämpenemisteho kummassakin tapauksessa kohdistuu eli osuu.
+
+<svg data-fig="liitos" viewBox="0 0 600 590" role="img" aria-label="Kaksi periaatekuvaa, jotka eivät ole mittakaavassa. Kummassakin virta on 10 ampeeria. Ylemmässä kuvassa on kelalle kierretty 25 metrin jatkojohto. Sen johtimien resistanssi on 0,57 ohmia. Johtoon tuleva teho, 57 wattia, jakautuu koko johdon pituudelle. Alemmassa kuvassa on pistorasian löystynyt liitos. Sen kosketusresistanssi on 0,10 ohmia. Teho on vain 10 wattia, mutta se keskittyy kosketuskohtaan, joka on herneen kokoinen." style="max-width:100%;font-size:24px">
+  <foreignObject x="12" y="5.5" width="283" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Kelalla oleva jatkojohto}$</div></foreignObject>
+  <circle cx="150" cy="164" r="112" fill="#e9ecef" stroke="#6c757d" stroke-width="4"/>
+  <circle cx="150" cy="164" r="100" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="89" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="78" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="67" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="56" fill="none" stroke="#e8590c" stroke-width="7"/>
+  <circle cx="150" cy="164" r="44" fill="#c4ccd4" stroke="#6c757d" stroke-width="4"/>
+  <circle cx="150" cy="164" r="9" fill="#1f2933"/>
+  <path d="M250,164 C268,234 210,292 110,298" fill="none" stroke="#e8590c" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="70" y="286" width="40" height="24" rx="5" fill="#1f2933"/>
+  <foreignObject x="292" y="61.5" width="174" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$25\,\text{m},\ R = 0{,}57\,\Omega$</div></foreignObject>
+  <foreignObject x="292" y="103.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I = 10\,\text{A}$</div></foreignObject>
+  <foreignObject x="292" y="151.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P = R I^2$</div></foreignObject>
+  <foreignObject x="292" y="190" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#c92a2a">$P \approx 57\,\text{W}$</div></foreignObject>
+  <foreignObject x="292" y="237.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{koko 25 m:n matkalle}$</div></foreignObject>
+  <line x1="12" y1="320" x2="588" y2="320" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
+  <foreignObject x="12" y="333.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{Löystynyt liitos}$</div></foreignObject>
+  <rect x="52" y="420" width="196" height="130" rx="10" fill="#e9ecef" stroke="#6c757d" stroke-width="4"/>
+  <rect x="72" y="500" width="156" height="34" rx="3" fill="#c4ccd4" stroke="#6c757d" stroke-width="3"/>
+  <rect x="130" y="380" width="40" height="72" rx="3" fill="#c4ccd4" stroke="#6c757d" stroke-width="3"/>
+  <line x1="130" y1="392" x2="170" y2="402" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="130" y1="412" x2="170" y2="422" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="130" y1="432" x2="170" y2="442" stroke="#6c757d" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M20,478 L112,478 C140,478 140,492 150,494 C162,492 162,478 190,478 L228,478" fill="none" stroke="#b8622d" stroke-width="16" stroke-linejoin="round"/>
+  <circle cx="150" cy="500" r="22" fill="#ffc078"/>
+  <circle cx="150" cy="500" r="11" fill="#c92a2a"/>
+  <foreignObject x="292" y="375.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{k} = 0{,}10\,\Omega$</div></foreignObject>
+  <foreignObject x="292" y="417.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$I = 10\,\text{A}$</div></foreignObject>
+  <foreignObject x="292" y="465.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P = R_\text{k} I^2$</div></foreignObject>
+  <foreignObject x="292" y="504" width="102" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#c92a2a">$P = 10\,\text{W}$</div></foreignObject>
+  <foreignObject x="292" y="547.5" width="258" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{herneen kokoinen kohta}$</div></foreignObject>
+</svg>
+
 ### Lukuarvojen lähteet
 Luvun lukuarvot ovat tyypillisiä esimerkkiarvoja. Ne eivät ole tietyn auton tai talon mittauksia. Verkkojännite $230\,\text{V}$ ja vakiovirrat $10\,\text{A}$, $16\,\text{A}$ ja $25\,\text{A}$ ovat Suomen sähköverkon ja kotien asennusten tavallisia arvoja. Akun koko $64\,\text{kWh}$ ja kulutus $18\,\text{kWh}$ sadalla kilometrillä ovat pienen ja keskikokoisen sähköauton suuruusluokkaa. Hyötysuhde $80\text{–}95\,\%$ on arvio. Vaatimus latauspisteen omasta ryhmästä ja vikavirtasuojasta on sähköasennusstandardista SFS 6000-7-722. Tukes ohjeistaa sähköauton latauksesta kotona. Kuparin resistiivisyys on luvun *Resistanssi ja Ohmin laki* taulukosta.
 
