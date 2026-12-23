@@ -655,3 +655,8 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy2-5	content/fi/FY2/fy2-5/inquiry.json	e4d701a59d39fb61	e91717c695adf07a	Koottu hyväksyntä B 2026-12-23 766, docs/hyvaksynnat.md
 2026-12-23	en	fy2-5	content/en/FY2/fy2-5/inquiry.json	7bfbef7d8f580911	e445425d848222ba	Koottu hyväksyntä B 2026-12-23 766, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy2-5	content/fi-easy/FY2/fy2-5/inquiry.json	380d67661a631eb8	827f750b8801e0cd	Koottu hyväksyntä B 2026-12-23 766, docs/hyvaksynnat.md
+2026-12-23	fi	fy6-10	content/fi/FY6/fy6-10/exercises/exercises.json	5945ca7328384914	847cc36a9b9707c1	B 805 (docs/hyvaksynnat.md, koordinaattori valtuudella B 782, 2026-12-23)
+2026-12-23	en	fy6-10	content/en/FY6/fy6-10/exercises/exercises.json	434c1d5aa2616253	e2eaf8ac572df0ba	B 805 (docs/hyvaksynnat.md, koordinaattori valtuudella B 782, 2026-12-23)
+2026-12-23	fi-easy	fy6-10	content/fi-easy/FY6/fy6-10/exercises/exercises.json	a0714136b5acffa2	111425b9b3e4939c	B 805 (docs/hyvaksynnat.md, koordinaattori valtuudella B 782, 2026-12-23)
+2026-12-23	fi	fy6-1	content/fi/FY6/fy6-1/exercises/exercises.json	1b1f1aef4a8f512d	24b4116ce36a98ac	B 816 (docs/hyvaksynnat.md, koordinaattori valtuudella B 782, 2026-12-23)
+2026-12-23	en	fy6-1	content/en/FY6/fy6-1/exercises/exercises.json	cc4cc28db66de982	eaba10cbb0616bbf	B 816 (docs/hyvaksynnat.md, koordinaattori valtuudella B 782, 2026-12-23)
