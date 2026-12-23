@@ -4,6 +4,7 @@ pictures carry only velocity arrows. Velocity is blue, acceleration orange, forc
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE, ICE, GLASS, GOOD, GOOD_LIGHT, ALUMINIUM, METAL_EDGE, SAND_LIGHT, COLD_LIGHT, n
 from fbd import FBD
 
@@ -189,7 +190,8 @@ def video():
     _sky(f, 0, 0, 600, 460)
     page.skydiver(f, 130, 170, 1.8, "belly")
     f.rect(206, 148, 34, 24, INK, None, 0, 5); f.circle(240, 160, 9, COLD_LIGHT, INK, 2)
-    f.tex(135, 45, r"\text{kuvaaja}", "middle", INK, 36, 220)
+    long = figlib.TEXTS.get("kuvaaja", "kuvaaja") != "kuvaaja"   # "camera operator" needs a wider box
+    f.tex(150 if long else 135, 45, r"\text{kuvaaja}", "middle", INK, 36, 290 if long else 220)
     page.canopy(f, 450, 330, 1.6, 110, "kal-vd")
     page.skydiver(f, 450, 330, 1.6, "hang")
     f.tex(450, 45, r"\text{hyppääjä}", "middle", INK, 36, 220)
@@ -200,8 +202,15 @@ def video():
     return f.svg()
 
 
+def _t(text):
+    """A string of a page figure as it reads in the language being drawn."""
+    if "\\text{" in text: return re.sub(r"(\\text\{)([^{}]*)\}", lambda m: m[1] + figlib.TEXTS.get(m[2], m[2]) + "}", text)
+    return figlib.TEXTS.get(text, text)
+
+
 def _widen(svg, text, w, dx=0, dy=0):
     """The label holding `text` in a page figure: a wider box (so it does not wrap when enlarged), moved by dx, dy."""
+    text = _t(text)
     for m in re.finditer(r'<foreignObject x="([\d.-]+)" y="([\d.-]+)" width="([\d.]+)"[^>]*>(?:(?!</foreignObject>).)*</foreignObject>', svg):
         if text in m[0]:
             x, width = float(m[1]), float(m[3])

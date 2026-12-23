@@ -1,7 +1,9 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in the page's figures and
 force diagrams (scripts/fbd.py): velocity blue, force red. Situation pictures carry no forces; forces are on force diagrams."""
 import pathlib
+import re
 import importlib.util
+import figlib
 from figlib import (Fig, INK, MUTED, WHITE, RULE, ICE, ICE_EDGE, GLASS, COLD, COLD_LIGHT, HOT, HOT_LIGHT, HEAT_LIGHT,
                     GOOD, SAND_LIGHT, SAND, SAND_DARK, ALUMINIUM, METAL_EDGE, IRON, COPPER)
 from fbd import FBD, ground, VELOCITY
@@ -277,6 +279,34 @@ def systems():
     return f.svg().replace('viewBox="0 0 600 600"', 'viewBox="0 0 700 600"')
 
 
+def _labels(svg, keep):
+    """A page figure of two panels for a slide that shows one of them: the labels keep(x, y) rejects (the other panel's,
+    and a heading the slide leaves out) are dropped, since the crop would only cut them; everything drawn stays."""
+    return re.sub(r'<foreignObject x="([\d.-]+)" y="([\d.-]+)".*?</foreignObject>',
+                  lambda m: m[0] if keep(float(m[1]), float(m[2])) else "", svg, flags=re.S)
+
+
+def curling_scene():
+    return _labels(page.curling(), lambda x, y: x < 300 and y > 20)
+
+
+def curling_fbd():
+    return _labels(page.curling(), lambda x, y: x > 300 and y > 20)
+
+
+def auto_fbd():
+    return _labels(page.auto(), lambda x, y: x > 300 and y > 20)
+
+
+def kone_scene():
+    return _labels(page.kone(), lambda x, y: x < 300)
+
+
+def kone_fbd():
+    return _labels(page.kone(), lambda x, y: x > 300)
+
+
 FIGURES = {"magnets": magnets, "skaters": skaters, "skaters-fbd": skaters_fbd, "systems": systems, "title": title, "box": box, "interactions": interactions, "bike": bike, "bike-fbd": bike_fbd, "pot": pot,
            "pot-fbd": pot_fbd, "rocket-pair": rocket_pair, "astro": astro, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c,
-           "opt-d": opt_d, "cart-a": cart_a, "cart-b": cart_b, "cart-eq": cart_eq, "cart-0": cart_0}
+           "opt-d": opt_d, "cart-a": cart_a, "cart-b": cart_b, "cart-eq": cart_eq, "cart-0": cart_0,
+           "curling-scene": curling_scene, "curling-fbd": curling_fbd, "auto-fbd": auto_fbd, "kone-scene": kone_scene, "kone-fbd": kone_fbd}

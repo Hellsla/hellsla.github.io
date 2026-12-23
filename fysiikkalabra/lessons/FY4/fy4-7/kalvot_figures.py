@@ -4,6 +4,7 @@ import math
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import (Fig, INK, MUTED, WHITE, SAND, SAND_DARK, SAND_LIGHT, ALUMINIUM, METAL_EDGE, IRON, COLD, COLD_LIGHT,
                     HEAT, HOT, GOOD, n)
 
@@ -111,7 +112,9 @@ def paths():
     spec = importlib.util.spec_from_file_location("fy47_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
     svg = page.polut()
-    svg, k = re.subn(r'<foreignObject (?:(?!</foreignObject>).)*sama korkeus(?:(?!</foreignObject>).)*</foreignObject>', "", svg, flags=re.S)
+    cap = "sama korkeus, sama nopeus"
+    cap = re.escape(figlib.TEXTS.get(cap, cap).split(",")[0])
+    svg, k = re.subn(r'<foreignObject (?:(?!</foreignObject>).)*' + cap + r'(?:(?!</foreignObject>).)*</foreignObject>', "", svg, flags=re.S)
     assert k == 1
     return svg.replace('viewBox="0 0 600 350"', 'viewBox="10 60 590 260"')
 

@@ -58,7 +58,7 @@
        {"math": "\\qf{T} < m_2 g", "main": true},
        {"p": "$\\qf{T} = m_2 g$ vain, kun kappaleet **eivät kiihdy**, esimerkiksi kun kärryä pidetään paikallaan."}
      ],
-     "right": [{"fig": "kalvo/rest-fall", "f": false}]},
+     "right": [{"fig": "kalvo/rest-fall", "crop": "3 0 500 380", "f": false}]},
 
     {"type": "tilanne", "id": "atwood", "title": "Kaksi riippuvaa kappaletta", "box": "Teoria", "cols": "c46",
      "left": [

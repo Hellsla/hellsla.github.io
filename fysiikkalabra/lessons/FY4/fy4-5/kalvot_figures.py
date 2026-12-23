@@ -4,6 +4,7 @@ import math
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE, ICE, ICE_EDGE, GLASS, METAL_EDGE, IRON, SAND_LIGHT, HOT, HOT_LIGHT, COLD
 from fbd import FBD, VELOCITY
 
@@ -170,6 +171,7 @@ def directions():
     m.FBD = Attached
     svg = m.suunnat()
     for text, dx, dy in ((r"\overline{F}_{\mu}", 16, 10), (r"\overline{F}_\text{noste}", 24, -4)):
+        text = figlib.translate(text)     # the subscript is a word (noste) in Finnish, b in English
         m = [m for m in re.finditer(r'<foreignObject x="([\d.]+)" y="([\d.]+)"(?:(?!</foreignObject>).)*</foreignObject>', svg, re.S) if text in m[0]]
         assert len(m) == 1, (text, len(m))
         a = m[0]
