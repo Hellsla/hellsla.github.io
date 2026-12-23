@@ -247,7 +247,7 @@
       "type": "interpret",
       "source": "example",
       "title": "Data: a cart's position measured",
-      "text": "A student measured the position of a cart with a tape measure and the time with a stopwatch (example data, not a real experiment). The cart moved uniformly along a straight track.\n\n| $t$ (s) | 0 | 1.0 | 2.0 | 3.0 | 4.0 | 5.0 |\n|---|---|---|---|---|---|---|\n| $s$ (m) | 0.4 | 0.9 | 1.5 | 1.9 | 2.5 | 2.8 |\n\nPlot the points in an $(t, s)$ coordinate system and fit a line to them. Read the speed and the initial position from the line.",
+      "text": "A student measured the position of a cart with a tape measure and the time with a stopwatch (example data, not a real experiment). The cart moved uniformly along a straight track.\n\n| $t$ (s) | 0 | 1.0 | 2.0 | 3.0 | 4.0 | 5.0 |\n|---|---|---|---|---|---|---|\n| $s$ (m) | 0.4 | 0.9 | 1.5 | 1.9 | 2.5 | 2.8 |\n\nPlot the points in a $(t, s)$ coordinate system and fit a line to them. Read the speed and the initial position from the line.",
       "question": {
         "type": "choice",
         "prompt": "What can be concluded from the table?",

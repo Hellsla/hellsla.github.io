@@ -351,7 +351,7 @@
         "Muotoilen johtopäätöksen niin, että siinä on tulos epävarmuuksineen ja vastaus tutkimuskysymykseen.",
         "Mainitsen, mitä vielä pitäisi tutkia tai mikä jäi epävarmaksi."
       ],
-      "model": "Yksi koe ei voi todistaa hypoteesia oikeaksi. Se voi antaa sille tukea, jos tulos osuu ennusteeseen epävarmuuden rajoissa, tai kumota sen. Johtopäätöksessä pitää olla tulos epävarmuuksineen, esimerkiksi $v = 0{,}42\\,\\text{m/s} \\pm 0{,}02\\,\\text{m/s}$, ja se pitää vertailla ennusteeseen: tulos sopii ennusteeseen, joten mittaus tukee hypoteesia. Lisäksi on kerrottava, millä ehdoilla tulos on saatu, esimerkiksi tietyllä autolla ja alustalla, sekä mitä jäi tutkimatta, kuten pidemmät matkat. Näin toinen voi arvioida, kuinka paljon johtopäätökseen voi luottaa."
+      "model": "Yksi koe ei voi todistaa hypoteesia oikeaksi. Se voi antaa sille tukea, jos tulos osuu ennusteeseen epävarmuuden rajoissa, tai kumota sen. Johtopäätöksessä pitää olla tulos epävarmuuksineen, esimerkiksi $v = 0{,}42\\,\\text{m/s} \\pm 0{,}02\\,\\text{m/s}$, ja sitä pitää verrata ennusteeseen: tulos sopii ennusteeseen, joten mittaus tukee hypoteesia. Lisäksi on kerrottava, millä ehdoilla tulos on saatu, esimerkiksi tietyllä autolla ja alustalla, sekä mitä jäi tutkimatta, kuten pidemmät matkat. Näin toinen voi arvioida, kuinka paljon johtopäätökseen voi luottaa."
     },
     {
       "id": "lahtolippu",

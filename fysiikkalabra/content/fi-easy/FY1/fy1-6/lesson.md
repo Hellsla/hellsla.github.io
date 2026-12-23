@@ -131,7 +131,7 @@ Alaspäin liikkuvan kappaleen nopeus on jollakin hetkellä $5{,}0\,\text{m/s}$. 
 Kiihtyvyys on vakio. Siksi $\Delta v = g\,\Delta t \approx 19{,}6\,\text{m/s}$, ja nopeus on noin $25\,\text{m/s}$. Kappaleen ei tarvitse lähteä levosta.
 ```
 
-<figure class="unit-photo"><img src="pics/fy1/bouncing-ball-strobe.webp" alt="Keltaisen pallon kuvia kahtena kaarena mustalla taustalla."><figcaption>Pomppiva pallo on kuvattu yhtä pitkin väliajoin. Kun pallo putoaa, sen nopeus kasvaa. Siksi kuvien välit kasvavat.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy1/bouncing-ball-strobe.webp" alt="Keltaisen pallon kuvia kahtena kaarena mustalla taustalla. Kaarien alaosissa kuvat ovat kauempana toisistaan kuin huipulla."><figcaption>Pomppiva pallo on kuvattu yhtä pitkin väliajoin. Kun pallo putoaa, sen nopeus kasvaa. Siksi kuvien välit kasvavat.</figcaption></figure>
 
 ## Esimerkki
 Kivi pudotetaan levosta sillalta. Se osuu veteen $1{,}5\,\text{s}$ myöhemmin. Mikä on kiven nopeus, kun se osuu veteen? Anna nopeus yksiköissä $\text{m/s}$ ja $\text{km/h}$. Ilmanvastus jätetään huomiotta.
@@ -191,5 +191,5 @@ Raskas kappale ei putoa nopeammin kuin kevyt. Kun ilmanvastusta ei ole, kaikilla
 - Vapaassa pudotuksessa ei ole ilmanvastusta. Kappaleen nopeus kasvaa joka sekunti yhtä paljon.
 - Putoamiskiihtyvyys on Maan pinnalla $g = 9{,}81\,\text{m/s}^2$, ja se on sama kaikille kappaleille massasta riippumatta.
 - Levosta lähteneen kappaleen nopeus on $v = g\,t$, ja $(t, v)$-kuvaaja on origon kautta kulkeva suora, jonka kulmakerroin on $g$.
-- Ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samankokoisilla kappaleilla ja samalla nopeudella. Siksi kaava $v = g\,t$ pätee vain, kun ilmanvastus jätetään huomiotta.
+- Ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi massa on samankokoisilla kappaleilla ja samalla nopeudella. Siksi kaava $v = g\,t$ pätee vain, kun ilmanvastus voidaan jättää huomiotta.
 - Muunnos: nopeudella $1\,\text{m/s}$ kuljetaan tunnissa $3600\,\text{m} = 3{,}6\,\text{km}$, joten $1\,\text{m/s} = 3{,}6\,\text{km/h}$.

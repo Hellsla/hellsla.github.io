@@ -167,7 +167,7 @@ A squared time in the denominator gives the unit $\text{km/h}^2$, which is a uni
 
 **Model answer b):** A light-year is $63\,250\,\text{AU}$, so $142\,\text{AU}$ is $\dfrac{142}{63\,250} = 0.00225$, that is $0.225\,\%$ of a light-year, about one part in $445$. The claim is false. The number $142$ seems large because the AU is a small unit compared with the light-year: the comparison must be made in the same unit, not by comparing numerical values alone.
 
-**Self-assessment:** In my answer I
+**Self-assessment b):** In my answer I
 
 - compare the distances in the same unit ($\text{AU}$)
 - get a share of about $0.225\,\%$
@@ -186,7 +186,7 @@ A squared time in the denominator gives the unit $\text{km/h}^2$, which is a uni
 
 **Model answer b):** If the screen is scrolled one screen width per second, $674.4$ screen widths take $674.4\,\text{s} = 11.2\,\text{min}$. The claim "less than a minute" is false: it takes more than ten times as long. So a picture to scale does not suit seeing the distances at a glance: when the Moon is one pixel, the size of the Solar System exceeds the screen hundreds of times, and the distances must be gone through in parts or shown at a smaller scale.
 
-**Self-assessment:** In my answer I
+**Self-assessment b):** In my answer I
 
 - calculate the scrolling time from the result $674.4$ and get about $11\,\text{min}$
 - state that the claim of less than a minute is false

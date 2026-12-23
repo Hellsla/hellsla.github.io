@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e0a80b8f3a0b757f
+CONTENT-HASH: 3080cd3a5280e230
 
 ## Blocking
 
 ## Polish
-- content/en/FY1/fy1-8/exercises/solutions.md:155 — the **Find** line still lists only the percentage and the conclusion; the task now also asks for one uncontrolled variable — add it to Find.
+- content/en/FY1/fy1-8/exercises/solutions.md (fy1-8-L2-05, **Find** line) — still lists only the percentage and the conclusion, although the answer also names uncontrolled variables — add it to Find (repeated from the previous report).
 
 ## Checked
-- Delta L2-05: the task no longer claims "he changes only the mass"; it states that the balls also differ in size and material, which matches the figure `fy1-8/two-balls-ramp` (orange plastic ball r 14, steel ball r 18) and its description.
-- The new answer sentence is right physics: with size and material also changed the test is not fair, so even a real difference could not be attributed to mass alone (a hollow plastic ball and a solid steel ball need not roll alike).
-- Recomputed: means 3.12 s and 3.08 s, half-ranges 0.04 s each, ratio 100 %, intervals overlap in 3.08–3.12 s; answers.py gives 100.0; answer, unit, tolerance unchanged.
-- L3-04 still uses the same data; its claims (overlap, no proof of no effect) unaffected by the change.
-- Hash e0a80b8f3a0b757f at the start and the end.
+- Delta L1-10: "the shortest distance the sound must travel in the measurement" asks for s = v·Δt/ε_max; recomputed 0.2 s / 0.05 = 4.0 s and 343.4 m/s · 4.0 s = 1.374 km, as in answers.py; 1.4 km is rounded to the safe side.
+- Delta L3-05: "should be at most 5.0 %" keeps the condition; recomputed 6.0 K / 3.0 min = 2.0 K/min, 1.0 K / 0.050 = 20 K, 10 min.
+- Delta L1-03: "of the order of the speed of an ordinary toy car" now compares a speed with a speed; 1.50 m / 3.6 s = 0.417 m/s, less than a third of 1.4 m/s.
+- Delta L2-07: only the math delimiters of the Given line changed; the five points are the same and v = 1.80 m / 6.0 s = 0.30 m/s.
+- Hash 3080cd3a5280e230 at the start and the end.

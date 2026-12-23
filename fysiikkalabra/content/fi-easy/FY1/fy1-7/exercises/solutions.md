@@ -72,7 +72,7 @@
 **Annettu:** metallikappaleen massa $m = 89{,}0\,\text{g}$; kuva mittalasista ennen ja jälkeen kappaleen upottamisen
 **Kysytty:** kappaleen aineen tiheys $\rho$ yksikössä $\text{kg/m}^3$
 **Periaate:** Upotettu kappale syrjäyttää oman tilavuutensa verran vettä. Kappaleen tilavuus on siis veden lukemien erotus. Tiheys on massa tilavuutta kohti.
-**Kuvaajan lukeminen:** Asteikon numerot ovat $20\,\text{ml}$ välein. Pitkät viivat ovat $10\,\text{ml}$ välein ja pienet viivat $2\,\text{ml}$ välein. Ennen upotusta vesi yltää merkkiin $V_1 = 40\,\text{ml}$. Upotuksen jälkeen vesi yltää pitkään viivaan numeroiden $40$ ja $60$ puolivälissä, $V_2 = 50\,\text{ml}$. Vastaus hyväksytään, jos se poikkeaa korkeintaan $3\,\%$.
+**Kuvaajan lukeminen:** Asteikon numerot ovat $20\,\text{ml}$ välein. Pitkät viivat ovat $10\,\text{ml}$ välein ja pienet viivat $2\,\text{ml}$ välein. Ennen upotusta vesi yltää merkkiin $V_1 = 40\,\text{ml}$. Upotuksen jälkeen vesi yltää pitkään viivaan numeroiden $40$ ja $60$ puolivälissä, $V_2 = 50\,\text{ml}$. Vastaus hyväksytään, jos se poikkeaa oikeasta arvosta korkeintaan $3\,\%$.
 **Kaava:** $$\begin{aligned} V &= V_2 - V_1 \\ \rho &= \dfrac{m}{V} \\ &= \dfrac{m}{V_2 - V_1} \end{aligned}$$
 **Muunnokset:** $V = 50\,\text{ml} - 40\,\text{ml} = 10\,\text{ml} = 10\,\text{cm}^3 = 10 \cdot 10^{-6}\,\text{m}^3 = 1{,}0 \cdot 10^{-5}\,\text{m}^3$ ja $89{,}0\,\text{g} = 89{,}0 \cdot 10^{-3}\,\text{kg} = 0{,}0890\,\text{kg}$.
 **Sijoitus:** $\rho = \dfrac{0{,}0890\,\text{kg}}{1{,}0 \cdot 10^{-5}\,\text{m}^3} = 8900\,\tfrac{\text{kg}}{\text{m}^3}$

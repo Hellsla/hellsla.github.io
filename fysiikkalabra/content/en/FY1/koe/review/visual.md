@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 34221b9358bcd6e0
+CONTENT-HASH: a79838e031b1d401
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md fy1-k1 i) — the display `$$\begin{aligned}…$$` sits mid-sentence ("so the speed of both is … ."), so the full stop lands on its own line in the built page. Same layout as the Finnish, so it is not an English-only problem. Fix: end the sentence before the display, or move the full stop into the display.
-- [Minor] solutions.md — the source headings `### Yleisiä virheitä` are Finnish. The built English page shows "Common mistakes" (7 matches), so readers never see the Finnish. This is only a source-hygiene note.
-- [Minor] figures (k2, k3, k6, k7) — the English labels are LaTeX (`\text{ball}`, `\text{filter}`, `\text{Elina}`, `\text{Aaro}`) and no longer than the Finnish ones. Nothing clips. The curve-fit line in the k6 graph is dashed and has no legend entry, as in the Finnish version. No change needed.
+- [Minor] task 6 d substitution (page-390-37) — the last line "11.6 · 3.6 km/h ≈ 42 km/h" sits left of the aligned rows above and reads as a separate block — set it as its own aligned step, "v ≈ 11.6 · 3.6 km/h ≈ 42 km/h".
+- [Minor] solution graphs of tasks 2, 3, 6, 7 (fig-2…5-390) — tick numbers and in-graph formulas are small on a phone (about 298 px wide) but readable; give the formulas more size if the graphs are redrawn.
 
 ## Checked
-- Finnish captures only (the tool captures this page in Finnish, so these are the layout reference): contact-1.png, fig-1 to fig-5 at 390 px (k1 walk graph, k2, k3, k6, k7).
-- The English text of the figures, read from the SVG source in en/solutions.md. Labels, axis titles and `aria-label`s are in English. Decimal points are used throughout the maths ($0.5$, $4.5 \cdot 10^{-8}$). The only unit labels are `\text{min}`, `\text{cm}`, `\text{km}`, `\text{mm}` and `\text{s}`.
-- The built page preview/en/FY1-koe.html. `lang="en"`. No decimal comma, no plain-text quantity with a unit, and no leftover Finnish words in the visible text. The headings map to English.
-- tasks.json and solutions.md read in full: `\cdot` for multiplication, a colon for written division, `\Delta`, `\pm` and `\mu\text{m}` all set correctly. No `\times` or ÷.
-- Not opened: English-specific screenshots, which do not exist. Layout was judged from the Finnish captures plus a passing check_layout.py at 360 and 768 px.
-- The hash was run at the start and again at the end: 34221b9358bcd6e0.
+- Full review: own captures of the built en page (screenshot.py takes no en exam), every details box open: all 390 px tiles (page-390-01…48, contact-390-1…6), fig-1…5-390, page-390-37, contact-1280-1 (pages 1–8).
+- Pages 1280 09–38 not opened.
+- Walk graph and four solution graphs: axes, units, points distinct from lines; maths renders (no KaTeX errors, no horizontal overflow).
+- English is clear and consistent, including the revised lines in tasks 4 and 7.
+- check_layout.py and check_a11y.py were not run here.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

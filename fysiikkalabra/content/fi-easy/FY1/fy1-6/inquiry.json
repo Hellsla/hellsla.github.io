@@ -114,7 +114,7 @@
       "text": "Simulaatiossa kaksi samankokoista palloa putoaa levosta, ja niiden nopeudet piirtyvät $(t, v)$-kuvaajaan.",
       "howto": "Paina *Pudota* tai vedä *Hetki $t$* -liukusäädintä. Katso, miten pallot putoavat ja miten kuvaaja piirtyy. Valitse *Ympäristö* (tyhjiö tai ilma) ja säädä pallojen massat. Nuolen pituus on nopeus. Pisteet merkitsevät kokonaisia sekunteja. Katkoviiva on kaava $v = g\\,t$.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja. Ne eivät ole mittauksia. Pallot ovat samankokoiset, ja ne lähtevät levosta. Tyhjiössä pallojen kiihtyvyys on koko ajan putoamiskiihtyvyys $g = 9{,}81\\,\\text{m/s}^2$. Ilmassa pallon halkaisija on $0{,}20\\,\\text{m}$. Ilma hidastaa palloa sitä enemmän, mitä nopeammin se liikkuu. Tuuli, pallon pyöriminen ja nostevoima jätetään huomiotta.",
-      "calc": "Tyhjiössä nopeus lasketaan kaavalla $v = g\\,t$. Luku $v : t$ kertoo, kuinka paljon nopeus on kasvanut keskimäärin sekunnissa, kun pallo lähti levosta. Ilmassa nopeuden kasvu hidastuu, kun nopeus kasvaa. Nopeus lähestyy rajanopeutta eli suurinta nopeutta, jota ilmanvastus ei enää salli kasvaa. Kevyellä pallolla rajanopeus on pienempi kuin raskaalla. Siksi $v : t$ jää kevyellä pallolla pienemmäksi."
+      "calc": "Tyhjiössä nopeus lasketaan kaavalla $v = g\\,t$. Luku $v : t$ kertoo, kuinka paljon nopeus on kasvanut keskimäärin sekunnissa, kun pallo lähti levosta. Ilmassa nopeuden kasvu hidastuu, kun nopeus kasvaa. Nopeus lähestyy rajanopeutta. Ilmanvastuksen takia nopeus ei voi kasvaa sitä suuremmaksi. Kevyellä pallolla rajanopeus on pienempi kuin raskaalla. Siksi $v : t$ jää kevyellä pallolla pienemmäksi."
     },
     {
       "id": "exp-1",

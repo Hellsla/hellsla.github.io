@@ -52,7 +52,7 @@ s = s_0 + v t
 missä $s$ on paikka ($\text{m}$) valitusta nollakohdasta mitattuna, $s_0$ alkupaikka ($\text{m}$), $v$ nopeus ($\text{m/s}$) ja $t$ aika alusta ($\text{s}$). Paikan muutos on $\Delta s = s - s_0 = vt$. Kun $v > 0$, se on myös kappaleen kulkema matka. Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan. Siksi nopeus on positiivinen. Esimerkki: kärry on alussa kohdassa $s_0 = 6{,}0\,\text{m}$. Se liikkuu nopeudella $2{,}0\,\text{m/s}$. Hetkellä $4{,}0\,\text{s}$ se on paikassa $s = 6{,}0\,\text{m} + 2{,}0\,\text{m/s}\cdot 4{,}0\,\text{s} = 14\,\text{m}$.
 
 ### Nopeus kuvaajasta
-$(t, s)$-kuvaaja on suora. Suoran kulmakerroin on nopeus. Tasaisessa liikkeessä keskivauhti on nopeuden suuruus:
+$(t, s)$-kuvaaja on suora. Tasaisessa liikkeessä keskivauhti on nopeuden suuruus. Suoran kulmakerroin on nopeus:
 ```kaavat
 keskivauhti :: v = \frac{\Delta s}{\Delta t}
 ```

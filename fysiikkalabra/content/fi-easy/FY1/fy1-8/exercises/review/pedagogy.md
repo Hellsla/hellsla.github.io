@@ -1,9 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fd04b2c46cfd5bd7
+CONTENT-HASH: 39e712847c3a4c46
+
 ## Blocking
+- none
+
 ## Polish
-- L2-05 now asks for a fourth thing (name an uncontrolled variable) in a task that already has three calculations plus a judgement; acceptable at level 2, but watch the load.
+- exercises.json L2-05 (carried over) — three calculations, a judgement and naming an uncontrolled variable make a heavy level-2 task — watch the load.
+
 ## Checked
-delta L2-05: the removed "changes only mass" claim would have contradicted the figure; the text now says the balls differ in size and material, and the new question (name one uncontrolled variable) is answerable from the figure description (orange plastic ball, steel ball) and the solution names it.
-solution adds the fairness point after the overlap conclusion, so the statistics and variable-control reasoning stay in order; answer 100 % unchanged.
-delta L3-03: "mittaustoisto" to "mittauskerta" (fi, fi-easy) removes a wrong word; answer 4 repetitions unchanged.
+- L1-10: "lyhin matka, jonka äänen pitää kulkea mittauksessa" is correct Finnish and clearer than before; quantity and unit unchanged.
+- Cooling-rate solution: "lukeman epävarmuus on noin $0{,}1\,\text{K}$" replaces an unclear "se"; the argument is now followable.
+- L2-07: the math-mode fix in Annettu changes no value or step.
+- Hash at start and end: 39e712847c3a4c46.

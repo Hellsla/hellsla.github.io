@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dc4a640bf77030a7
+CONTENT-HASH: a8ad878ff1f48463
+
 ## Blocking
+- none
+
 ## Polish
-- inquiry.json graafi-kysymys: the graph still labels the point (5,0 s; 2,1 m), so "read the distance" is reading the label; fine as a reading task, but an unlabelled gridline would make the reading the student's own.
+- lesson.md, Kaava "Relative uncertainty" — the new aside on $\Delta t$ sits between the cause and "therefore described by the relative uncertainty", so "therefore" loses its antecedent (the Finnish has the same order) — consider moving the aside after the relative-uncertainty sentence.
+- inquiry.json graafi-kysymys (carried over) — the graph still labels the point to be read — an unlabelled gridline would make the reading the student's own.
+
 ## Checked
-delta (graafi-kysymys prompt and third hint): the prompt no longer gives the point, the student reads it from the figure (figure 2, 390 px capture, gridlines and labelled point legible); answer 0,42 m/s and the mistake feedbacks (inverse, bare distance) still fit.
-the third hint names the origin as the other point and sends the student to the graph without giving the number; the hint ladder stays progressive.
-no premature disclosure; workload unchanged.
+- The $\Delta t$ note prevents a real confusion with the time interval of the motion chapters and names the chapter it refers to.
+- Stop-and-think and exit-ticket questions: "What is the shortest time that must be measured" is clear and matches the answer $10\,\text{s}$; neither discloses it.
+- "would be a poor choice" correctly marks the short distance as hypothetical.
+- Hash at start and end: a8ad878ff1f48463.

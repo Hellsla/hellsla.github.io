@@ -49,10 +49,10 @@ Suppose that at the start of the observation ($t = 0$) an object is at position 
 ```latex
 s = s_0 + v t
 ```
-where $s$ is the position ($\text{m}$) measured from the chosen zero point, $s_0$ the initial position ($\text{m}$), $v$ the speed ($\text{m/s}$) and $t$ the time from the start ($\text{s}$). The change in position is $\Delta s = s - s_0 = vt$. When $v > 0$, it is also the distance travelled by the object. In the examples of this chapter the object moves in the positive direction, so the velocity is positive. For example, a cart that is at $s_0 = 6.0\,\text{m}$ at the start and moves with velocity $2.0\,\text{m/s}$ is at time $4.0\,\text{s}$ at the position $s = 6.0\,\text{m} + 2.0\,\text{m/s}\cdot 4.0\,\text{s} = 14\,\text{m}$.
+where $s$ is the position ($\text{m}$) measured from the chosen zero point, $s_0$ the initial position ($\text{m}$), $v$ the velocity ($\text{m/s}$) and $t$ the time from the start ($\text{s}$). The change in position is $\Delta s = s - s_0 = vt$. When $v > 0$, it is also the distance travelled by the object. In the examples of this chapter the object moves in the positive direction, so the velocity is positive. For example, a cart that is at $s_0 = 6.0\,\text{m}$ at the start and moves with velocity $2.0\,\text{m/s}$ is at time $4.0\,\text{s}$ at the position $s = 6.0\,\text{m} + 2.0\,\text{m/s}\cdot 4.0\,\text{s} = 14\,\text{m}$.
 
 ### Speed from a graph
-The $(t, s)$ graph is a straight line, and the slope of the line is the speed:
+The $(t, s)$ graph is a straight line, and the slope of the line is the velocity:
 ```kaavat
 average speed :: v = \frac{\Delta s}{\Delta t}
 ```
@@ -181,6 +181,6 @@ Many people think that in uniform motion the position doubles when the time doub
 ## Summary
 - In uniform motion the speed is constant, and the object travels equal distances in equal intervals of time: $s = s_0 + vt$.
 - When $v > 0$, the distance travelled $\Delta s = vt$ is directly proportional to time. The position $s$ is proportional to time only when $s_0 = 0$.
-- The $(t, s)$ graph is a straight line. Its slope $\Delta s : \Delta t$ is the speed, and the intercept on the $s$-axis is the initial position $s_0$.
+- The $(t, s)$ graph is a straight line. Its slope $\Delta s : \Delta t$ is the velocity, and the intercept on the $s$-axis is the initial position $s_0$.
 - Convert units before calculating by substitution, for example $1\,\text{km} = 1000\,\text{m}$ and $1\,\text{h} = 3600\,\text{s}$.
 - Uniform motion is a linear model. The values it gives are model values, which can be compared with measurements, such as the distance of Voyager 2.
