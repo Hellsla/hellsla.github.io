@@ -1,14 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: 8e3a656581a778f1
-Round: 1
+VERDICT: PASS
+CONTENT-HASH: 170de036c0faf620
+Round: 2
 
 ## Blocking
-1. **A, assessment (pituus, massa):** `tarkistus: tavallinen` accepts ±2 % (`rutiini.py` line 690, `rutiini.js` line 134), and every reading now lies within 2 % of the mean. Copying any one reading (84.0 g for a mean of 84.2 g) is therefore marked correct in every pituus and massa row, so the task no longer tests the mean. The narrowed ranges caused this: before, copying x1 passed in about 81–100 % of cases. Fix: `"tarkistus": "tarkka"` for pituus and massa. Rows whose answer equals a reading are already dropped, so no copied reading would pass.
+None. The round 1 item (a copied reading accepted in pituus and massa) is fixed.
 
 ## Polish
-- aika (unchanged): the same weakness in part; copying x1 passes in about 68 % (heilahdus), 35 % (pallo) and 38 % (juoksu) of random cases. `tarkka` would suit it too.
+- aika (unchanged variant): copying one reading is still accepted often: heilahdus 49–53 %, pallo 25–41 %, juoksu 41–44 % of rows. `"tarkistus": "tarkka"` would stop it.
+- massa/muna: copying x2, x3 or x4 is accepted in 16–20 % of rows; same remedy.
 
 ## Checked
-- Recomputed all 732 rows and all 18 tests with my own formula: 0 deviations (e.g. 336.5/4 = 84.125 → 84.1; 337.1/4 = 84.275 → 84.3).
-- New ranges and spreads (0.3–0.6 cm, 0.3–0.4 g) are plausible; "width" and "scale" agree in fi, en, fi-easy.
-- Acceptance shares: 4000 random draws per context, old and new ranges. Player code read, not run.
+- All 900 rows, their named-error values and 17 tests recomputed with my own formulas: 0 deviations.
+- Copying a reading, measured against the ±2 % acceptance on the packet's 600 pituus and massa rows: x1 0 % in every context (at least 5.0 % from the mean, and named as `keskiarvo-yksi`); x2–x4 2–14 % in pituus, 5–20 % in massa.
+- No answer equals a reading; every mean lies strictly between the smallest and largest reading.
+- Ranges are plausible for books, pencils, tables, potatoes, apples and eggs.
+- "Typical value" replaces "best estimate" where the objects differ, correctly; fi, en and fi-easy agree.
+- New name ("Mittaustulosten keskiarvo" / "Mean of measurement results") fits all three variants; the diff changes only the name.

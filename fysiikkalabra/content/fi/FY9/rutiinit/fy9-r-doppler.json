@@ -47,7 +47,7 @@
     "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
     "**Sijoitus.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}+{{vh}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s} }$",
     "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{Hz}>{{f0}}\\,\\text{Hz}$. Lähestyvä havaitsija havaitsee korkeamman äänen."
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{Hz}>{{f0}}\\,\\text{Hz}$. Lähestyvä mikrofoni havaitsee korkeamman äänen."
    ]
   }
  },

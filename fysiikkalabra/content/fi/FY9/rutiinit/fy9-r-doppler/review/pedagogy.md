@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c2b46590a1b1624b
-Round: 1
+CONTENT-HASH: f3ba3745f530d38d
+Round: 2
 
 ## Blocking
 - None.
 
 ## Polish
-- `dp-havaitsija` is strained: a train driver in a closed cab, or a helmeted racing driver next to their own engine, would hardly hear the fixed siren/loudspeaker. A test or measurement vehicle with a microphone would be more believable.
+- None.
 
 ## Checked
-- Diff in fi, en, fi-easy and template: speeds 78-90 m/s are realistic for a high-speed train and racing car; context ids match.
-- The swapped formula differs from the correct answer by about 5 % or more; each `dp-vaihto-*` text names the right mistake and repairs it in all three languages.
+- Diff in fi, en, fi-easy: a roof microphone replaces the driver, so the round 1 plausibility point is resolved.
+- `dp-havaitsija` situation, question, principle, reasonableness line and `-h` error feedback read consistently with the observer now being the microphone.
+- fi reasonableness line now names the microphone, not the observer.

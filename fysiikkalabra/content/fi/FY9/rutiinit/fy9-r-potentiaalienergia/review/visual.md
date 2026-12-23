@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2c66fea509fa52c0
+CONTENT-HASH: 163b14eb9cbb4906
+Round: 1
 
 ## Blocking
-- (none)
+None.
 
 ## Polish
-- [Minor] Pre-existing: a full stop or ", joten" drops to its own line after a display formula in the solution; earlier polish points stay optional.
+- [Minor] en and fi-easy kJ captures — the conversion factor wraps, leaving a trailing multiplication dot (existing layout) — break before the dot.
 
 ## Checked
-- Delta: "joulina" corrected to "jouleina" in fi and fi-easy (git diff against origin/main); en unchanged.
-- Card rendered at 360 px, fi and fi-easy, from a scratch harness of rutiini_sivu (templates are unpublished while this review is stale): the error feedback "Tulos on jouleina …" seen after entering the error value, with the solution open. Correct Finnish, KaTeX renders, no horizontal overflow.
-- en was not rendered (no change).
+- Captures fi, en, fi-easy for fy9-r-potentiaalienergia (360 px phone, 2x, solution open, first random task); made with the page's own player and styles, without the site top bar. No clipping, horizontal overflow or broken formulas seen.
+- New "under 20 J" sentence rendered in fi (13,8 J) and agrees with the small-object ranges; en and fi-easy sentences checked in the diff. 404 kJ and 16,1 kJ are right.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 5 · accessibility 5

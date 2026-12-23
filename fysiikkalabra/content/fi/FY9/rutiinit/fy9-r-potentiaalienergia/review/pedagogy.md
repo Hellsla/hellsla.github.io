@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 96068ab0d18278fe
-Round: 1
+CONTENT-HASH: 163b14eb9cbb4906
+Round: 2
 
 ## Blocking
 - None.
 
 ## Polish
-- The maximum in the ranges is about 18 J, so "enintään parikymmentä joulea" (en: about 20 J) would be sharper than "a few tens".
+- None.
 
 ## Checked
-- Diff: the new reasonableness sentence is true for all `ep-g-cm` ranges, replacing the false "order of a joule" claim; agrees in fi, en, fi-easy.
+- Diff in fi, en, fi-easy: "less than 20 J" is true for every `ep-g-cm` range (maximum about 17.6 J); the round 1 point is resolved.

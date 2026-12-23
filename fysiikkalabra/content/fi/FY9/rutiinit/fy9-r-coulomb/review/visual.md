@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7a48b51d9b674726
+CONTENT-HASH: 7349aaca425313a3
+Round: 1
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] Sijoitus step lists values after the symbolic formula instead of showing them substituted.
-- [Minor] fi-easy Muunnokset step repeats the heading ("Muunnokset. Muunnokset:" or "Muunnos:"); drop the second word.
+- [Minor] content/fi-easy/FY9/rutiinit/fy9-r-coulomb.json lines 15 and 31 — "Muunnokset. Muunnokset:" repeats the step heading (visible in fi-easy capture) — delete the second word.
 
 ## Checked
-- Round 2. Round-1 item fixed: "välisen" in all three fi questions. k now in N·m²/C²; new distance wording and magnitude check read well.
-- brief/coulomb-360.png (fi, en, fi-easy, solution open); sheet0-2.png (all variants of this template, fi, solution open); diff of the language JSON since 2595b870.
-- Overflow and KaTeX errors: caller's script result, not re-run. Unit A·h is a known limitation.
+- Captures fi, en, fi-easy for fy9-r-coulomb (360 px phone, 2x, solution open, first random task); made with the page's own player and styles, without the site top bar. No clipping, horizontal overflow or broken formulas seen.
+- "Hollow spheres" sentence rendered in en; fi and fi-easy in diff. 1,69, 2.33 and 0,737 mN match the given values.
+- Later captures (kuvat2): fi-coulomb-1 (hollow spheres) full, 5,50 mN right; task texts of fi-coulomb-1 to 6.
+
+## Scores
+illustrations n/a · typography 4 · Finnish 4 · accessibility 5
