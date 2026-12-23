@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 91d684009e24aaae
+CONTENT-HASH: 8bde19f2c71afb4a
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 (en, fi-easy captures) — the control block shows both "Assumptions of the model and explanation" and the three separate disclosures, and the Start button shares a row with the speed slider label; not caused by this change — check at the next edit.
+- [Minor] inquiry.json model — "Kun liikutat käämiä itse" alkaa kaksi peräkkäistä virkettä, ja "sen vauhti" on epäselvä — "Kun liikutat käämiä itse, jännite lasketaan siitä vauhdista, jolla käämi liikkuu. Vauhti on silloin enintään $0{,}5\,\text{m/s}$."
+- [Minor] simulation, "liikuta itse" — slider still reads "Käämin vauhti v = 0,10 m/s" while the coil moves at up to 0,5 m/s, and the "Nopeus" menu stays enabled but does nothing — disable or hide the menu, and say in "Käyttöohje" that the slider speed applies only to the arrow keys.
+- [Minor] sim-390 — two sets of model disclosures ("Mallin oletukset ja selitys" and "Mallin oletukset") (carried over) — tidy at the next edit.
 
 ## Checked
-- fi-easy: sim-1280, sim-390, sim-t25/t50/t100 as listed below; extra-fy7-5-jalkeen-sisalla-1280, jalkeen-valmis-390 and ennen-sisalla-1280 (before/after).
-- Delta (drawing code only): field region gradient, crosses with pale edge, coil shadow and round-wire turns, curve glow, glow and highlight on dots, white-edged arrow. Compared before and after: labels, axes, units, colours (B green, v blue) and positions unchanged; the crosses, arrow and axis labels are still crisp; the glow does not hide the curves; the coil's shadow does not clash with the field.
-- Opening, theory, figures and exercises are untouched in the delta (exercises reviewed earlier).
+- sim-390, sim-t50-390, stage-tutki-390-1, lab-1280, open-exit-1280 (changed answer).
+- Own captures of "liikuta itse" at 390 and 1280: moved in both directions, fast exit, arrow reversal; all disclosures open at 390 (howto, model text).
+- No clipping, horizontal overflow or page errors; new "Liike" menu fits, Finnish decimal commas kept. screenshot.py made no contact sheets; captures opened individually.
+- Delta only; theory figures and exercises unchanged and not reopened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

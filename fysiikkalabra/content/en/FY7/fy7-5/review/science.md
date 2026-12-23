@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: fcecf26982cf7a2b
+CONTENT-HASH: 2c1c3a7f0bf1bd42
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy7/fy7-5/sim.js:896-900 — the new field tint is not uniform: it is deeper in a central band and towards the left and right edges, while the model is a uniform field with a sharp edge. The even crosses carry the meaning, but the deeper edges could be read as a stronger field there. — Keep the tint uniform, or faint enough to read as lighting.
-- exit-ticket.json item 2 (answer) — at the instant $t_1$ it calls the rate of change "$\Delta\Phi : \Delta t$". The lesson gives the instantaneous value as the tangent slope, $e(t) = -N\,\mathrm{d}\Phi/\mathrm{d}t$. — Write "the slope of the tangent, $\mathrm{d}\Phi/\mathrm{d}t$".
+- inquiry.json:197 — at the optional speed 0.15 m/s the sim records Δt = 0.67 s (rounded), so the table gives e·Δt = −20.1 mV·s, not exactly the "same at every speed" −20. — add e.g. "(apart from rounding)".
+- inquiry.json:103 — "if you change the controls during the motion, the coil returns to the start" is true of the steady run; in the move-it-yourself mode the speed slider v leaves the coil where it is (it sets only the arrow keys' speed). — Limit the sentence to the steady run.
+- lesson.md:170 — the alt text says the crosses are evenly spaced, but in the picture the columns are unevenly spaced and there is a gap around the rod. The label and the text carry the uniform field. — Drop "evenly spaced" from the alt text.
 
 ## Checked
-- The sim.js diff is drawing only. overlap, phiAt, eAt, finish, simState, the controls and the adapter are unchanged.
-- e_tulo is sampled at x = 0.05 m and e_sisalla at x = 0.15 m, both in the right phases. My recomputation of the English capture's state t = 2.75 s gives Φ = 1.50 mWb, as shown.
-- Before/after captures: the curves, steps, axis scales and overlap shading match the model. The shadow and glow do not mislead.
-- I recomputed all 31 lesson-answers.py values in one script with my own formulas: they match. The English text has the same numbers with decimal points (0.20 V, 0.80 mV, 8.0 V, 0.30 V, 1.6e-13 N, 0.72 V, 4.8 V, 0.50 V, 20 mWb).
-- The graph figure is to scale (breakpoints at 0.5/1.5/2.5/3.5 s, 2.0 mWb, ±20 mV).
-- Rod figure: qv×B for an electron points down, so the bottom end is negative, E points down and F_s points up, as captioned.
-- koe-1 isolates v and koe-2 isolates N. The initial values are on the control steps. The model answer's e·Δt = −N·ΔΦ = −20 mWb is right.
-- kertaus, both predictions, virhe and check-1 each have exactly one correct option, and every distractor's feedback is right.
-- Conditions are stated where used (Φ = BA, e = vBl, average versus instantaneous voltage). Scope is within FY7.
-- The translation is faithful to the Finnish physics: no claim is added or lost.
+- All numbers of the lesson, inquiry.json and exit ticket recomputed with my own script; they match lesson-answers.py (0.20 V, 0.80 mV, 8.0 V, 0.30 V, 1.6e-13 N, 0.72 V, 4.8 V, 0.50 V, 20 mWb).
+- Sim run in the en preview at seven (v, B, N) settings: e_tulo, t_tulo and e_sisalla equal −NBlv, l/v and 0.
+- Move-it-yourself: at x = 0.03, 0.09, 0.15, 0.061 (moving back) and 0.35 m, Φ = Bl·overlap and e = −N·dΦ/dt with the coil's real speed, the sign reversing with the direction; no result is recorded from a hand run.
+- The new model sentences (voltage from your speed, at most 0.5 m/s) match the code; the coil's motion is smoothed, not the voltage. The field tint is now uniform.
+- koe-1 isolates v and koe-2 N; both lock the rest and force the steady run.
+- Graph figure to scale: breaks at 0.5, 1.5, 2.5, 3.5 s; 2.0 mWb; ∓20 mV.
+- Rod figure: v right, B into the page, so the electron's F_m points down, F_s up, E down, top end positive. Flux figure: 5, 3 and 0 lines.
+- Average and instantaneous voltage are kept apart, also in the exit ticket (tangent slope zero at the peak).
+- Each choice item has exactly one correct option; every distractor's feedback is right.
+- The English text and sim labels carry the same claims, conditions and numbers as the Finnish; none added or lost.

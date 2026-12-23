@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: fcecf26982cf7a2b
+CONTENT-HASH: 2c1c3a7f0bf1bd42
+
 ## Blocking
 (none)
+
 ## Polish
-- inquiry.json (ennuste-sisalla, option 3 feedback) — "as much field enters the area of the coil as leaves it" is vague; say "the flux $BA$ through the coil stays the same because the area and the field do not change".
-- inquiry.json tarkistus-2 hint 1 — "What acts on the electrons of the rod" lacks the noun; write "What force acts on the electrons of the rod...".
-- lesson.md "Formula: Faraday's law" — long text block before the first stop-and-think; shorten the sentence on average vs instantaneous value.
-- inquiry.json koe-1 intro — "e on entry" labels use "e" for a negative signed value; one sentence that the sign is direction (Lenz comes later) would help a first-time reader.
+- content/en/FY7/fy7-5/lesson.md:59 — the subscript "ka" is a Finnish abbreviation that an English reader cannot decode; write $e_\text{avg}$, consistently in lesson.md, inquiry.json and the solutions.
+- content/en/FY7/fy7-5/inquiry.json:67 — "as much field enters the area of the coil as leaves it" suggests a flowing field; write "Inside the field the flux $BA$ through the coil stays the same, because the field and the area do not change."
+- content/en/FY7/fy7-5/inquiry.json:321 — "What acts on the electrons of the rod" lacks the noun; write "What force acts on the electrons of the rod when the rod moves in the field, and where do the electrons move to?"
+- content/en/FY7/fy7-5/exit-ticket.json:7 — "turns smoothly round its peak" is awkward; write "The magnetic flux through a coil grows, curves smoothly to its peak at the moment $t_1$ and then begins to decrease."
+
 ## Checked
-- English text read line by line: hook, retrieval, both predictions, sim howto/model/calc, both experiments, conclusion, reflect, find-the-error, transfer, three checks, exit; no mistranslated title or option, terms consistent (magnetic flux, induced voltage, Faraday's law).
-- Predictions refutable by koe-1 (min 2); feedback repairs the misconception and cites model values.
-- Variables locked and varied as titled; e·Δt discovery is observable and leads to the law.
-- Worked example in seven stages; units conversion explicit; transfer has 3 hints and mistake feedback.
-- Sim drawing change (extra-*-jalkeen-* captures): legible, uncluttered; lab capture at 1280 px shows sim beside the experiment, readout and controls understandable.
-- Theory figures legible at 390 px; graph figure appears after the predictions.
-- Workload one lesson; slot goals only.
+- Lesson, inquiry and exit ticket read in full: same physics, numbers, options and feedback logic as the Finnish; no answer disclosed early.
+- Predictions can be refuted by experiment 1 (min 2); variables locked and varied as titled.
+- Feedback repairs the misconception; hints and mistake feedback are concrete.
+- New "move it yourself" texts are clear; control names match the sim.
+- Sim in the preview at 390 px, hand-moved: $e$ pulses follow the slope of $\Phi$; labels English, controls unclipped.
+- Worked example staged; workload one lesson; slot goals only.
