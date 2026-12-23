@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 992e941f8c23e1c0
+CONTENT-HASH: 0a270f40137a803a
 
 ## Blocking
 
 ## Polish
 
-- solutions.md:301 — the answer line of the 1215-pulse task uses the square-root estimate without saying what it is (a later task states it) — lisää: 'Pulssimäärän $N$ satunnaisvaihtelu on suuruusluokkaa $\sqrt{N}$.'
+- exercises.json — fy8-12-L2-02, mistake 31.22: "joka pääsi ensimmäisestä" is slightly clipped — "Toinen este vaimentaa vain sitä säteilyä, joka pääsi ensimmäisen läpi. Miten osuudet yhdistetään?"
 
 ## Checked
 
-- Delta only: 'kolme merkitsevää numeroa' is now justified by the counting variation; 35 pulses in 0.75 min is about 47, so 'about 50 min^-1' is right and shows in the third figure.
-- Answer 1530, tolerance and substitution unchanged; nothing is disclosed before the student answers.
-- 'ionipareja' is the right form; the other changed lines read correctly.
+- Delta only: the common-mistake feedback added to L1-01, L1-03, L1-04, L1-07, L2-01 and L2-02.
+- Each value follows from one recognisable error: complement (81,1; 92,33), 18/8 (2,25), background not or wrongly subtracted (1620, 1125, 7), one barrier only (28,36; 2,859), fractions added (31,22).
+- Each feedback fits its error and states no answer value.
+- No mistake value falls in the accepted or "close" band of the right answer.
+- Finnish and reading level are acceptable.
