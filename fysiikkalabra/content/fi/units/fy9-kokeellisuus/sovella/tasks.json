@@ -40,7 +40,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Nimeää välineen ja perustelee, miksi sen resoluutio riittää eron havaitsemiseen: jousivaa'an asteikkoväli $0{,}2\\,\\text{N}$ ja keittiövaa'an resoluutio $1\\,\\text{g}$."
+       "detail": "Nimeää välineen ja perustelee, miksi sen resoluutio riittää eron havaitsemiseen: kallistuksessa kaltevuusmittarin resoluutio $0{,}1^\\circ$, vedossa jousivaa'an asteikkoväli $0{,}2\\,\\text{N}$ ja keittiövaa'an resoluutio $1\\,\\text{g}$."
       }
      ]
     },
@@ -668,7 +668,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Suhteellinen epävarmuus $\\tfrac{80}{2680} \\approx 3\\,\\%$: alueita voi erottaa vain, jos ne ovat yli $3\\,\\%$:n päässä toisistaan."
+       "detail": "Suhteellinen epävarmuus $\\tfrac{80}{2680} \\approx 3\\,\\%$: tulosvälin yläraja $2760\\,\\text{kg/m}^3$ jää vain $40\\,\\text{kg/m}^3$ basaltin alarajan alle, joten suurempi epävarmuus veisi välin myös basaltin alueelle."
       }
      ]
     },
@@ -770,7 +770,7 @@
       {
        "key": "graph_fit",
        "points": 1,
-       "detail": "Pisteet ovat origon kautta kulkevan suoran lähellä, joten oletus saa tukea; suora kulkee origon kautta, koska nollanopeudella jarrutusmatka on nolla."
+       "detail": "Pisteet ovat origon kautta kulkevan suoran lähellä, joten oletus saa tukea; sovitettu suora kulkee origon kautta mittaustarkkuuden rajoissa, kuten malli ennustaa."
       },
       {
        "key": "graph_read",
@@ -1260,7 +1260,7 @@
      "text": "Määritä pariston lähdejännite ja sisäinen resistanssi mittauksista.",
      "hints": [
       "Mikä suure on kulmakerroin, kun $U$ piirretään virran $I$ funktiona? Mikä suoran kohta kertoo suuruuden $E$?",
-      "$U = E - R I$ on suoran yhtälö, jonka kulmakerroin on $-R$. Laske $\\dfrac{\\Delta U}{\\Delta I}$ kahden kaukana toisistaan olevan rivin avulla.",
+      "$U = E - R I$ on suoran yhtälö, jonka kulmakerroin on $-R$. Sovita pisteisiin suora ja laske $\\dfrac{\\Delta U}{\\Delta I}$ kahdesta kaukana toisistaan olevasta suoran pisteestä.",
       "Ratkaise $E$ yhden rivin arvoista: $E = U + R I$."
      ],
      "answer": [
@@ -1408,7 +1408,7 @@
      "text": "Määritä akryylin taitekerroin mittauksista.",
      "hints": [
       "Mikä malli yhdistää $\\sin\\alpha_1$:n ja $\\sin\\alpha_2$:n? Mikä suure on suoran kulmakerroin, kun $\\sin\\alpha_1$ piirretään $\\sin\\alpha_2$:n funktiona?",
-      "$\\sin\\alpha_1 = n \\sin\\alpha_2$, joten $n = \\dfrac{\\Delta(\\sin\\alpha_1)}{\\Delta(\\sin\\alpha_2)}$ kahden kaukana toisistaan olevan rivin avulla.",
+      "$\\sin\\alpha_1 = n \\sin\\alpha_2$, joten $n = \\dfrac{\\Delta(\\sin\\alpha_1)}{\\Delta(\\sin\\alpha_2)}$ on pisteisiin sovitetun suoran kulmakerroin. Laske se kahdesta kaukana toisistaan olevasta suoran pisteestä.",
       "Laske sinit rivien $\\alpha_1 = 22^\\circ$ ja $72^\\circ$ sekä $\\alpha_2 = 15^\\circ$ ja $41^\\circ$ kulmille ja niiden erotukset."
      ],
      "answer": {

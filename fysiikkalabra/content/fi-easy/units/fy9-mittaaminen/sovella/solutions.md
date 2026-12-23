@@ -7,7 +7,7 @@
 **Kaava:** $\bar{t} = \dfrac{t_1 + t_2 + t_3}{3}$ ja $v = \dfrac{s}{\bar{t}}$
 **Muunnokset:** $1\,\tfrac{\text{m}}{\text{s}} = \dfrac{0{,}001\,\text{km}}{\tfrac{1}{3600}\,\text{h}} = 3{,}6\,\tfrac{\text{km}}{\text{h}}$
 **Sijoitus:** $\bar{t} = \dfrac{13{,}52\,\text{s} + 13{,}90\,\text{s} + 13{,}71\,\text{s}}{3} = 13{,}71\,\text{s}$ ja $v = \dfrac{100{,}0\,\text{m}}{13{,}71\,\text{s}} = 7{,}294\,\tfrac{\text{m}}{\text{s}} = 7{,}294 \cdot 3{,}6\,\tfrac{\text{km}}{\text{h}} = 26{,}26\,\tfrac{\text{km}}{\text{h}}$
-**Vastaus:** $v \approx 7{,}29\,\text{m/s} \approx 26{,}3\,\text{km/h}$. Vastauksessa on kolme merkitsevää numeroa. Kellojen lukemat eroavat toisistaan kymmenesosasekunteja eli noin prosentin. Siksi myös nopeudessa vasta sadasosat metriä sekunnissa ovat epävarmoja. (b-kohdan epävarmuus $0{,}12\,\text{m/s}$ vahvistaa tämän.)
+**Vastaus:** $v \approx 7{,}29\,\text{m/s} \approx 26{,}3\,\text{km/h}$. Vastauksessa on kolme merkitsevää numeroa. Kellojen lukemat eroavat keskiarvosta enintään $0{,}19\,\text{s}$ eli noin $1{,}4\,\%$. Siksi nopeuden epävarmuus on noin $0{,}1\,\text{m/s}$. Kolmas numero on jo epävarma, joten neljättä numeroa ei ilmoiteta. (b-kohdan epävarmuus on $0{,}12\,\text{m/s}$.)
 **Järkevyys:** Noin $26\,\text{km/h}$ on reipas sprinttivauhti lukiolaiselle. Se on selvästi vähemmän kuin huippujuoksijan noin $36\,\text{km/h}$. Se on selvästi enemmän kuin hölkän noin $10\,\text{km/h}$.
 
 ### b)

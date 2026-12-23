@@ -7,7 +7,7 @@
 **Formula:** $\bar{t} = \dfrac{t_1 + t_2 + t_3}{3}$ and $v = \dfrac{s}{\bar{t}}$
 **Conversions:** $1\,\tfrac{\text{m}}{\text{s}} = \dfrac{0.001\,\text{km}}{\tfrac{1}{3600}\,\text{h}} = 3.6\,\tfrac{\text{km}}{\text{h}}$
 **Substitution:** $\bar{t} = \dfrac{13.52\,\text{s} + 13.90\,\text{s} + 13.71\,\text{s}}{3} = 13.71\,\text{s}$ and $v = \dfrac{100.0\,\text{m}}{13.71\,\text{s}} = 7.294\,\tfrac{\text{m}}{\text{s}} = 7.294 \cdot 3.6\,\tfrac{\text{km}}{\text{h}} = 26.26\,\tfrac{\text{km}}{\text{h}}$
-**Answer:** $v \approx 7.29\,\text{m/s} \approx 26.3\,\text{km/h}$. Three significant figures: the watch readings differ from each other by tenths of a second, that is, by about one percent, so in the speed too only the hundredths of a metre per second are uncertain. (The uncertainty $0.12\,\text{m/s}$ of part b confirms this.)
+**Answer:** $v \approx 7.29\,\text{m/s} \approx 26.3\,\text{km/h}$. Three significant figures: the watch readings differ from the mean by at most $0.19\,\text{s}$, that is, by about $1.4\,\%$, so the speed is uncertain by about $0.1\,\text{m/s}$. The third figure is thus already uncertain, and a fourth is not worth giving. (The uncertainty of part b is $0.12\,\text{m/s}$.)
 **Reasonableness:** About $26\,\text{km/h}$ is a brisk sprinting speed for an upper secondary student. It is clearly below the roughly $36\,\text{km/h}$ of a top sprinter and clearly above the roughly $10\,\text{km/h}$ of jogging.
 
 ### b)

@@ -7,7 +7,7 @@
 **Kaava:** $\bar{t} = \dfrac{t_1 + t_2 + t_3}{3}$ ja $v = \dfrac{s}{\bar{t}}$
 **Muunnokset:** $1\,\tfrac{\text{m}}{\text{s}} = \dfrac{0{,}001\,\text{km}}{\tfrac{1}{3600}\,\text{h}} = 3{,}6\,\tfrac{\text{km}}{\text{h}}$
 **Sijoitus:** $\bar{t} = \dfrac{13{,}52\,\text{s} + 13{,}90\,\text{s} + 13{,}71\,\text{s}}{3} = 13{,}71\,\text{s}$ ja $v = \dfrac{100{,}0\,\text{m}}{13{,}71\,\text{s}} = 7{,}294\,\tfrac{\text{m}}{\text{s}} = 7{,}294 \cdot 3{,}6\,\tfrac{\text{km}}{\text{h}} = 26{,}26\,\tfrac{\text{km}}{\text{h}}$
-**Vastaus:** $v \approx 7{,}29\,\text{m/s} \approx 26{,}3\,\text{km/h}$. Kolme merkitsevää numeroa: kellojen lukemat poikkeavat toisistaan kymmenesosasekunteja eli noin prosentin, joten nopeudessakin vasta sadasosat metriä sekunnissa ovat epävarmoja. (b-kohdan epävarmuus $0{,}12\,\text{m/s}$ vahvistaa tämän.)
+**Vastaus:** $v \approx 7{,}29\,\text{m/s} \approx 26{,}3\,\text{km/h}$. Kolme merkitsevää numeroa: kellojen lukemat poikkeavat keskiarvosta enintään $0{,}19\,\text{s}$ eli noin $1{,}4\,\%$, joten nopeus on epävarma noin $0{,}1\,\text{m/s}$. Kolmas numero on siis jo epävarma, eikä neljättä kannata ilmoittaa. (b-kohdan epävarmuus on $0{,}12\,\text{m/s}$.)
 **Järkevyys:** Noin $26\,\text{km/h}$ on reipas lukiolaisen sprinttivauhti. Se on selvästi alle huippujuoksijan noin $36\,\text{km/h}$:n ja selvästi yli hölkän noin $10\,\text{km/h}$:n.
 
 ### b)
