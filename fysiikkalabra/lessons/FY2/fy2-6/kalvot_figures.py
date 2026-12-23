@@ -111,11 +111,11 @@ def _windmill(f, x, y, s=1.0):
 def sources():
     f = Fig("kal26-src", 640, "Kuvakkeet: tuulivoima, ydinvoima, vesivoima ja fossiiliset polttoaineet.", size=40)
     _windmill(f, 150, 110, 0.9)
-    f.path("M390,260 Q430,190 405,90 H495 Q470,190 510,260 Z", "#ced4da", INK, 5)
-    _smoke(f, 425, 70, 0.5, "#dee2e6")
+    f.path("M390,260 V170 A60,80 0 0 1 510,170 V260 Z", "#ced4da", INK, 5)
     f.path("M60,370 L120,370 L190,530 H60 Z", "#adb5bd", INK, 5)
     f.path("M63,390 H128 M63,390", "none", INK, 3)
     f.rect(160, 500, 100, 30, COLD, INK, 3)
+    f.rect(15, 385, 45, 145, COLD, INK, 3)
     f.rect(380, 440, 130, 90, "#ced4da", INK, 5)
     f.rect(470, 400, 30, 40, "#ced4da", INK, 5)
     _smoke(f, 472, 385, 0.3)

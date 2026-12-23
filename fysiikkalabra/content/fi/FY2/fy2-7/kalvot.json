@@ -205,7 +205,8 @@
      "fig": "fy2-7/sankey",
      "f": false
     }
-   ]
+   ],
+   "notes": "Sähkön häviöosuudessa lähtevänä energiana käytetään sähkön kulutusta."
   },
   {
    "type": "tilanne",
