@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3af3da68806795ec
-SCOPE: delta added-exercise from e2c412a0f8374d2d base 16be6589b711
+CONTENT-HASH: 9f9fa5941752075f
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] fy5-6-L1-12 task text — the order-of-magnitude definition sits between the estimate request and the question — move it before "Arvioi ensin päässä".
+(none)
 
 ## Checked
-- Delta: fy5-6-L1-12 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
+- Delta: new mistake feedback read in exercises.json (shown only after a wrong answer, so not in captures; no maths in it).
+- fy5-6-open-exercises-L2-1280-7 (6-19 solution, corrected ISS speed) and -12 (6-21 model answer, rewritten outer-planets sentence, Järkevyys): aligned chains, decimal mark per language, units upright, no clipping.
+- Changed solutions.md lines read in the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

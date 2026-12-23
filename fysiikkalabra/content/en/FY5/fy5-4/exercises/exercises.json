@@ -145,8 +145,8 @@
       "fbd": "equations",
       "mistakes": [
         {"value": 0.4648, "feedback": "Draw the force diagram. Which forces act vertically, and which way does the acceleration point?"},
-        {"value": 0.32, "feedback": "This is only the net force. The normal force is one of the forces that make up the net force."},
-        {"value": 0.7848, "feedback": "At the bottom of the dip the cyclist moves along a circle. Can the normal force equal the weight?"}
+        {"value": 0.32, "feedback": "This is only the net force. The support force is one of the forces that make up the net force."},
+        {"value": 0.7848, "feedback": "At the bottom of the dip the cyclist moves along a circle. Can the support force equal the weight?"}
       ]
     },
     {
@@ -171,7 +171,7 @@
       "fbd": "equations",
       "mistakes": [
         {"value": 17.53, "feedback": "Draw the force diagram. Which forces act vertically, and which way does the acceleration point?"},
-        {"value": 11.77, "feedback": "At the top of the hill the car moves along a circle. Can the normal force equal the weight?"}
+        {"value": 11.77, "feedback": "At the top of the hill the car moves along a circle. Can the support force equal the weight?"}
       ]
     },
     {
@@ -338,7 +338,7 @@
       "tolerance": 0.03,
       "fbd": "equations",
       "mistakes": [
-        {"value": 8.818, "feedback": "The friction force depends on the normal force. Check what belongs under the square root."},
+        {"value": 8.818, "feedback": "The friction force depends on the support force. Check what belongs under the square root."},
         {"value": 211.9, "feedback": "Check whether you solved for the speed or for its square."}
       ]
     },

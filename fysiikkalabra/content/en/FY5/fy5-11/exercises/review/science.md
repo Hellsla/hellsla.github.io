@@ -1,22 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2ad7083dd45f5c91
-Mode: delta (Formula steps rewritten as aligned derivations from the basic equations)
-Round 1
+CONTENT-HASH: f1a8f9b6560b6eb1
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- exercises.json:120 — L1-08: the hint speaks of "the measured time", but in this task the time is asked for, not measured — e.g. "Check what distance the sound travels before the echo is heard: only the way there, or the way back too?" (the same wording is in fi and fi-easy).
 
 ## Checked
-- All 12 Formula diffs: each chain starts from $s = vt$ (with $s = 2d$, $2L$ or $3L$ as the geometry says), $v = f\lambda$ or the law of reflection, and is solved in symbols to the old end formula that the Substitution uses. Every row was checked.
-- L1-05, L1-08 and L2-03: echo distances halve the path, $d = vt/2$, and $D = v(t_1+t_2)/2$ is right.
-- L2-05: the offset $t_0$ cancels in $t_4 - t_1$, giving $v = 2(d_4-d_1)/(t_4-t_1)$.
-- L2-01 and L3-02: the wavefront geometry $s = d\sin\alpha$ with $s = v\Delta t$ is consistent both ways.
-- L2-07: $\varphi = \alpha + \beta$ with $\beta = \alpha$ gives $\alpha = \varphi/2$.
-- L2-10: at a constant speed, $v = f\lambda = 2f\lambda'$, so $\lambda' = \lambda/2$ and $b/\lambda' = 2b/\lambda$. The constant-speed condition is still stated.
-- L3-04: $d = vt/2$ per row, then the slope angle from $\tan\theta = \Delta d/\Delta x$.
-- The non-formula hunks are only paragraph splits (script: identical text).
-- Substitutions, answers and tolerances are unchanged. Spot-recomputed: 3.0 cm, 240 m, 48 ms, 0.75 s, 5.0 m/s, 188.65 m, 381 Hz, 32°, 22.0°, 4.5 s, 32 cm/s and 3.0.
-- Hash is the same at the start and the end. The SCOPE line in the packet belongs to the earlier report, so no SCOPE line is given here.
+- Every new `mistakes` value recomputed from the task data with my own formulas: L1-02 20°, L1-05 480.2 m, L1-08 24 ms, L2-01 1.5 s and 1.299 s, L2-02 2.5 m/s, L2-03 377.3 m and 51.45 m, L2-07 64° and 58°, L2-09 16, L2-10 1.5, L3-02 67.98°, L3-03 1.5 s. Each is the result of the error its feedback describes.
+- None of these values falls inside the tolerance of the right answer; all right answers agree with my recomputation (188.65 m is inside the tolerance of 190 m).
+- L2-01: the front advances d sin α = 0.30 m along the ray; 0.60 m along the wall and d cos α are the two errors the hints name.
+- L2-09 and L2-10: λ = 4 squares = 8.0 cm and b = 6 squares = 12 cm in the figure code; v = 32 cm/s, b/λ = 3.0 after doubling f at constant speed.
+- `ex-sateet`: the code draws both rays 32° from the vertical, 64° between them, equal angles to the wall; its description gives the same data and neither shows the normal or the answer.
+- Values are the same as in the Finnish set.
+- Delta review, round 1. Hash f1a8f9b6560b6eb1 at the start and the end.

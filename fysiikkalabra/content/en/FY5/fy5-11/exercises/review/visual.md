@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2ad7083dd45f5c91
-none
+CONTENT-HASH: f1a8f9b6560b6eb1
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Formula block, stacked fraction rows (e.g. fy5-11 L2 speed-of-sound task, fy5-13 L2 standing-wave task): the denominator of one row sits very close to the numerator of the next; legible, only tight. Shared component spacing, not per lesson.
+(none)
 
 ## Checked
-- Delta (solutions.md Kaava rewrites; teacher-approved figure/caption changes carry over). Opened open-exercises-L2-1280-6 and L3-1280-4: Formula blocks aligned at =, one equation per row, no clipping or overflow; Substitution, Answer, Reasonableness unchanged and consistent; units thin-spaced and upright.
-- Did not open every capture: layout and a11y checks cover the rest.
+- Delta: new common-mistake feedback. Entered every mistake value in preview/en/fy5-11.html at 390 px: all 18 feedbacks of the set show, no horizontal overflow; opened a crop of one rendered feedback (longest, maths included).
+- Opened task 11-15 (ex-sateet drawing) from the preview at 390 px: rays, arrows, 64° arc and wall labels legible, nothing clipped, no answer given away.
+- Opened fy5-11-open-exercises-1280-2.png: layout around the tasks intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 12573be7c80377a5
+CONTENT-HASH: ffad9eb36bd308bd
 
 ## Blocking
 none
@@ -8,6 +8,6 @@ none
 none
 
 ## Checked
-- Scope: only the reworded `mistakes` hints (`git diff HEAD~1 HEAD` of exercises.json) were judged; no screenshots.
-- L1-05 (0.03, 0.06): "kappaleen" matches the task; asks for the path without giving 4A.
-- L2-09 (0.075 = A/T): "Yksi tekijä puuttuu" is accurate (2π); short sentences, gives no answer.
+- Delta only: solutions.md L1-10, "joulina" to "jouleina".
+- The new form is correct Finnish, clear for S2 readers; nothing else changed.
+- No captures needed.

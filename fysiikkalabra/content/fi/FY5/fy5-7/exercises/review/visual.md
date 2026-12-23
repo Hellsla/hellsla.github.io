@@ -1,17 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 5d25f761f164396f
-none
+VERDICT: FAIL
+CONTENT-HASH: ea023c3e81eb4254
 
 ## Blocking
-(none)
+- [Major] exercises.json, mistake feedback for value 12.6 (sine-fit frequency task) — the fit coefficient is a plain-text "B" while the task above sets it as $B$ — a plain symbol in student text is blocking (NOTES §1) — write "Sovituksen kerroin $B$ ei ole taajuus. …".
 
 ## Polish
-- [Minor] solutions.md 7-17 Kaava — row 2 `x = A/2 ⇒ sin(…) = 1/2` has two relations and is aligned at the arrow, so the `=` column breaks; optionally split into `x &= \dfrac{A}{2}` and `\sin\left(\dfrac{2\pi t}{T}\right) &= \dfrac{1}{2}`.
-- [Minor] solutions.md 7-17 Järkevyys block — small `\tfrac` inside `\sin(...)` is tiny next to the text size; legible, untouched by this diff.
+- none
 
 ## Checked
-- Delta: about a dozen Kaava lines became aligned multi-row blocks (L1-01, 7-4, L2, L3). Opened open-exercises-1280-1 (7-1, untouched single-line Kaava for comparison), L3-1280-1, -2 (7-17 and 7-18 Kaava), -3, -4 (7-19 `k T_1 = m T_2`, `\quad` remark), -5 (7-20, four rows), -7 (7-22, five rows with d_max/d_min).
-- Rows align at `=`, KaTeX clean, subscripts legible, no clipping or overflow at 1280 px; Sijoitus, answers and Järkevyys unchanged. Layout checks (360–1280 px) already green in the packet.
+- Delta: added wrong-answer feedback. Opened fy5-7-open-exercises-1280-1.png (7-1, start of 7-2): layout intact, maths renders, nothing clipped.
+- Wrong-answer feedback is hidden in the captures; judged from the packet diff (plain text in the shared feedback box).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 3 · Finnish 4 · accessibility 4

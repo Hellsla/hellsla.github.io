@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0b52140b0df4f0ca
-SCOPE: delta added-exercise from e9a44601e665544c base 16be6589b711
+CONTENT-HASH: a1f52ac3228abde0
 
 ## Blocking
-- none
 
 ## Polish
-- none
+
 
 ## Checked
-- Delta: fy5-15-L2-10 (task, choices, feedback from the packet JSON, model solution in the open-solution capture at 1280 px, last captures of its level). Other exercises not re-reviewed. Solution renders aligned, units upright, answer boxed, Järkevyys block legible; no clipping.
+- Delta: read the diff. Opened open-exercises-1280 L1 and L2 captures (all parts, montages): 15-4 Substitution with four figures aligned, 15-16 Reasonableness sentence, choice cards.
+- The changed correct-choice feedback and new wrong-value feedback are not shown by any capture; judged from source.
+- No clipping or overflow; units upright, decimal separator right for the language.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

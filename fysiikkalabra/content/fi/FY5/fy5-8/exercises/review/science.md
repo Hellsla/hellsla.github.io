@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 8298197c424be461
+CONTENT-HASH: c0d0b070e730b701
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Scope narrowed by the coordinator: only the corrected `mistakes` hint wording in `git diff HEAD` was judged. The other hints were judged in the previous report (hash 3abe5284e97f35f4, which is the HEAD version); any other change in the packet's diff belongs to another session and was not reviewed here.
-- L2-01 (0,48 J): Fx without the half; right answer ½ · 6,0 N · 0,080 m = 0,24 J. Both recomputed; both match.
-- The hint is right: with force plotted against extension, the area under the line is the energy.
-- The hint does not give the answer.
-- Hash 8298197c424be461 at the start and the end.
+- L3-04: weights hung on the band stretch it by their weight at rest, so the new wording is physically right (forces are not hung); it matches the table's F_v column in newtons and the solution, which needs no change. Recomputed: W = 0.255 J, ½kx² from the first point 0.36 J, about 41 % more.
+- Delta review, round 1. Hash c0d0b070e730b701 at the start and the end.

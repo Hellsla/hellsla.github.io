@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 42f193850ca68c22
+CONTENT-HASH: bf46a96b7eadb45a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Only the 17 added `mistakes` hints (against origin/claude/5d-fy5) were judged; other changes in the packet diff are reviewed by another session and were not reviewed here.
-- Each wrong value traced to a plausible error; the hint points to what to check without giving the answer.
-- English clarity and same meaning as the Finnish hint.
+- Diff only: "lightweight red ribbon" (L-text) and the reworded distractor feedback on wavelength: clear, same meaning, no answer disclosed.
+- solutions.md and figures.json changes are marked teacher-approved and were not judged.
+- No captures needed for wording changes.

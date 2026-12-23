@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 783f369a31b7a0f5
+CONTENT-HASH: d6dc759ba2c06ae9
 
 ## Blocking
 
 ## Polish
-- lesson.md:12 — the first Ydinajatus paragraph is about 150 words or more (CLAUDE.md: about 120) — split before the energy conclusion.
-- lesson.md:71 — same for the paragraph on what decides speed and frequency — start a new paragraph where the text turns to shaking the same rope faster.
-- inquiry.json:81 — the feedback says the student saw the spring in the experiment, but `min` 2 can be met with two transverse rows — say instead that it appears when the wave type is set to longitudinal.
+- lesson.md:12 — first Ydinajatus paragraph is about 140 words — split before "Aalto kuljettaa siis energiaa".
+- lesson.md:71 — speed/frequency paragraph is about 130 words and holds several ideas — split at "Heilutetaan samaa narua tiheämmin".
 
 ## Checked
-- Path: period and frequency, two predictions, three experiments, conclusion, theory, worked example, checks; slot goals covered, about one lesson.
-- Opening question is not disclosed before the student acts; theory and the reflection answer it.
-- Option figures match their texts; each wrong option's feedback names its misconception.
-- Experiments lock the controlled quantities and can refute both predictions.
-- Figures sit beside their paragraphs and are legible at 390 and 1280 px; example is staged in seven steps.
-- Checks and exit ticket test the core ideas with misconception-based options; snapshot figure is needed and legible.
-- Selkokielinen text keeps the same physics and explains the difficult words; activities match the Finnish.
+- Learning path, slot goals and prerequisites; the opening question is answered (reflection step).
+- Both predictions precede the evidence; Koe 1-3 lock variables and can refute the wrong options; feedback repairs the misconception.
+- Option figures, theory figures and the reading task are legible on a phone and do not disclose answers; text beside figures at 1280 px.
+- Simulation: readouts and controls understandable at 390 px; usage and model in closed boxes.
+- Worked example staged in seven steps; model solutions complete; checks, Etsi virhe and exit ticket test concepts.
+- Workload fits one lesson (retrieval, reflect, error and transfer tasks optional).

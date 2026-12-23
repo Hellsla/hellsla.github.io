@@ -1,17 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 05a351bf9e86775d
-SCOPE: delta answers,numbers from 0531a6d54a3e8f40 base 48ff417
+VERDICT: FAIL
+CONTENT-HASH: 681a4c96cd3987cd
 
 ## Blocking
-(none)
+- [Major] fy5-4-open-exercises-L3-1280-6, figure ex-silmukka (task 4-21) — the labels read "ylhäällä" and "alhaalla" on the English page, and the figure's aria-label is entirely Finnish — an English reader, and a screen-reader user above all, cannot match the figure to the table rows "top"/"bottom" — add to content/en/FY5/fy5-4/figures.json "ylhäällä": "top", "alhaalla": "bottom" and an English translation of the aria-label; rebuild and recapture.
+- [Major] exercises.json new feedback (L2-01, L2-03, L3-01) — says "normal force" where the chapter, tasks and solutions say "support force" — a second name for the asked quantity, in the very hint meant to redirect the student — replace "normal force" with "support force" in these feedback strings.
 
 ## Polish
-(none)
+- [Minor] exercises.json feedback — "Check in the formula which power the speed has" is unidiomatic — "Check which power of the speed appears in the formula. A square seems to be missing."
 
 ## Checked
-- Delta: L3-01 and L3-03 (4-20) limit values rounded to the safe side (27 km/h, 210 m).
-- Opened open-exercises-L3-1280-1, -2 (4-18 question, Sijoitus, Vastaus 27 km/h, Järkevyys) and -4, -5 (4-20 question, Kaava, Sijoitus, Vastaus 210 m) for this language.
-- KaTeX clean, rows aligned at =, units upright with thin space, no clipping or overflow; the answer box, the exact value and the rounding-direction sentence read in logical order; force diagrams unchanged.
+- Delta: new mistake feedback read in exercises.json (shown only after a wrong answer, so not in captures; no maths in it).
+- fy5-4-open-exercises-L3-1280-6 (task 4-21, new figure ex-silmukka, table, solution start).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 3 · typography 5 · Finnish (English) 3 · accessibility 3

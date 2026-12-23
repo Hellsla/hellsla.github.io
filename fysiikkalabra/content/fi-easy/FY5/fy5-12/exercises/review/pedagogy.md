@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 79708442e317b37d
+CONTENT-HASH: ab387173d6d7aa55
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Only the added `mistakes` hints were judged (14 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning. No screenshots, as instructed.
+- Diff only: the principle step of L3-01 now says the path difference grows from zero towards d moving away from the perpendicular bisector to either side; this is correct (the old left-to-right wording was not) and a student can follow it.
+- It agrees with the task's walking path and with the count of quiet spots on each side.
+- No captures needed.

@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6b040b9c63b0a8c1
+CONTENT-HASH: 8a954c9ce23a0285
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Only the 17 added `mistakes` hints (against origin/claude/5d-fy5) were judged; other changes in the packet diff are reviewed by another session and were not reviewed here.
-- Each wrong value traced to a plausible error; the hint points to what to check without giving the answer.
-- English clarity and same meaning as the Finnish hint.
+- Delta only; no captures.
+- L2-10 correct-option feedback: agrees with the solution's closer value and explains why 8e-7 rounds to the order 1e-6, the same rule as in the solution.
+- Solution intermediate value 2.546e-4 is consistent with the two-figure answer.
+- English clear; same meaning as the Finnish.

@@ -1,21 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c20352cb9b8b18de
-SCOPE: delta added-exercise from 5479add3843adb41 base 16be6589b711
-Mode: delta (added exercise fy5-14-L1-11, order-of-magnitude task)
-Round 2
+CONTENT-HASH: 8d75eda25a7248eb
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- exercises.json:202 (L1-11, correct option) — "a few tens of centimetres" for 0.17 m, while the solution says 17 cm — "about 17 cm".
 
 ## Checked
-- Law: $v = f\lambda$, so $\lambda = v/f$. The principle's reason (a wave travels one wavelength in one period) is right. This is the chapter's own relation and level 1 fits it (one formula, values given).
-- My own recomputation: $343.4/2000 = 0.1717\,\text{m}$. The mantissa 1.7 is below 3, so the answer is $10^{-1}\,\text{m}$. This matches the answer and the solution.
-- Range: $v = 331\ldots343.4\,\text{m/s}$ gives $0.1655\ldots0.1717\,\text{m}$, the same decade. This matches answers.py's asserts. The values 331 m/s at 0 °C and 343.4 m/s at 20 °C are right.
-- Distractors recomputed: the period $T = 5.0\cdot10^{-4}\,\text{s}$ gives $10^{-3}$ (mantissa 5 rounds up), kHz read as $10^4$ gives $0.0172\,\text{m}$ ($10^{-2}$), and kilo forgotten gives $171.7\,\text{m}$ ($10^{2}$). Each feedback names its error correctly and gives the right number. Exactly one choice is correct.
-- The head estimate $3\cdot10^2/2\cdot10^3 \approx 10^{-1}$ is valid.
-- Reasonableness: 20 kHz gives $17\,\text{mm}$, a tenth of $17\,\text{cm}$, which is correct. Calling 2 kHz an audible tone is right.
-- The solution is complete: what is asked, the principle, symbols first, the conversion, the substitution with units, the decade rule, and a check.
-- The hash is the same at the start and the end.
+- L2-05: v_L = 340 · (1 − 392/430.5) = 30.41 m/s. Two figures are justified: the difference is 38.5 Hz and the readings vary by ±1.5 Hz, giving 29.3–31.5 m/s. 30 m/s is 1.3 % from the box value 30.4, inside the 3 % tolerance.
+- L3-02: a violin's A string is 440 Hz (a guitar's A string is 110 Hz), so the new wording corrects the situation. 444 Hz, with 446 Hz after tightening, still holds, and the solution names no instrument.
+- The 11 hints in 9 tasks: every right answer and wrong value recomputed in one script; all agree and are more than 5 % from the answer. One-way distance (170.3 m/s), harmonic off by one (441, 735, 1600 Hz), wrong Doppler sign (434.2, 602.2 Hz), beat frequency as the period (6), inverse speed ratio and unchanged λ (0.1953, 0.85 m), one shift instead of two (0.9509 m/s), λ = L (127.4 m/s).
+- The hints' physics is right (frequency is kept when the medium changes; two shifts in a reflection) and none gives the answer.
+- L1-07 option figures: rising, equal to f₀, constant below and constant above f₀ match their option texts; exactly one is correct.
+- Hash 8d75eda25a7248eb at the start and at the end.

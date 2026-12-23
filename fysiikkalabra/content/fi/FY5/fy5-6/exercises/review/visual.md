@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b3b3b2a98988051f
-SCOPE: delta added-exercise from 6686402cbc67b037 base 16be6589b711
+CONTENT-HASH: 87a3c75d337b06e1
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy5-6-L1-12, choice $10^{24}\,\text{N}$ feedback — the straight quotes in Kuun "paino" — use Finnish quotes (”paino”) or drop them.
-- [Minor] fy5-6-L1-12 solution, Tarkempi lasku — the intermediate field strength is named $g$, which in this chapter family also means Earth's surface value; the later sentence explains it, but $g_\text{Maa}$ or $a$ would avoid confusion.
+(none)
 
 ## Checked
-- Captures fy5-6-open-exercises-1280-12 (task, wrong-choice feedback open, solution start) and -13 (Arvio, Tarkempi lasku chains, Vastaus, Järkevyys): KaTeX clean, rows aligned at `=`, no clipping.
-- Other exercises not re-reviewed (delta).
+- Delta: new mistake feedback read in exercises.json (shown only after a wrong answer, so not in captures; no maths in it).
+- fy5-6-open-exercises-L2-1280-7 (6-19 solution, corrected ISS speed) and -12 (6-21 model answer, rewritten outer-planets sentence, Järkevyys): aligned chains, decimal mark per language, units upright, no clipping.
+- Changed solutions.md lines read in the diff.
+- L2-1280-6…11 at reduced size.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

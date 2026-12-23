@@ -1,17 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: add6ed1f8827f58d
-none
+VERDICT: FAIL
+CONTENT-HASH: e89c558427e8fbf0
 
 ## Blocking
-(none)
+- [Major] figure fy5-1/ex-mutteri (task 1-9; open-exercises-1280-7, preview/en/fy5-1.html) — the English page shows the Finnish labels "mutteri" and "otekohta", and its aria-label is wholly Finnish — an English reader, and a screen-reader user, cannot read what the figure names — add translations of both labels ("nut", "grip point") and of the alt text to content/en/FY5/fy5-1/figures.json, rebuild and retake the captures.
 
 ## Polish
 (none)
 
 ## Checked
-- Delta, round 2: the 1-17 (student's error) Kaava now opens with the sentence defining $d$ and $e$. Opened review/shots/fy5-1-open-exercises-L2-1280-6.png (en, current for this hash).
-- The definition line reads cleanly, both symbols are in LaTeX and the three-row aligned block (r = d - e, M = Fr, M = F(d - e)) is unchanged and aligned at the equals signs. Sijoitus, Vastaus and Järkevyys are intact. No clipping.
-- The earlier Major (symbols $d$ and $e$ undefined) is fixed. Other Kaava rewrites keep the previous PASS.
+- Delta. Captures current for this hash.
+- open-exercises-1280-5/-7 (1-7 text, 1-9 with the approved fy5-1/ex-mutteri drawing), L3-1280-2 (1-18 changed reasonableness sentence) for en.
+- preview/en/fy5-1.html SVG labels and aria-label. New feedback texts judged from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 3 · typography 5 · language 4 · accessibility 3

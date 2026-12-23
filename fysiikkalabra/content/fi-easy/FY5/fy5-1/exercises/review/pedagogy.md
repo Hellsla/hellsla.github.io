@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e6e85d444bde91f8
+CONTENT-HASH: 13c2241389cff1b7
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+none
 
 ## Checked
-- Only the `mistakes` hint wording changed since the last hint review (git diff HEAD, line 313) was judged; teacher-approved text.
-- L3-01 (87,5 = 500 N · 0,175 m): termi "vaikutussuora" on takaisin ja varsi määritelty oikein; edellinen Blocking on korjattu.
-- No screenshots, as instructed.
+- L1-07: "horizontal string" (with "in the plane of the door, towards the hinges") fixes that the line of action passes through the hinge axis; the old "parallel to the door edge" could be read as vertical. The answer 0 Nm still follows.
+- Figure ex-mutteri (teacher-approved drawing): description gives d, F and alpha and no answer.

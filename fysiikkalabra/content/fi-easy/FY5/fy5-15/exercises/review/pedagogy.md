@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 571d0374058dea10
+CONTENT-HASH: a1f52ac3228abde0
 
 ## Blocking
 (none)
@@ -8,6 +8,7 @@ CONTENT-HASH: 571d0374058dea10
 (none)
 
 ## Checked
-- Only the added `mistakes` hints were judged (17 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning. No screenshots, as instructed.
+- Delta only; no captures.
+- L2-10 correct-option feedback: agrees with the solution and explains the rounding in short sentences.
+- Solutions: 2,546e-4 consistent with the answer; the reworded decibel sentence is now grammatical and easy to follow.
+- Same meaning as the Finnish.

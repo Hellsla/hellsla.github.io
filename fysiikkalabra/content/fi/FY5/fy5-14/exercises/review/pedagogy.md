@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2eda72eecb2a35fb
+CONTENT-HASH: f3f524aa80aa7bb8
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+1. content/fi/FY5/fy5-14/exercises/solutions.md (fy5-14-L2-05, Järkevyys) — the answer is now "noin 30 m/s", but the check opens with 30,4 m/s without saying it is the unrounded value — "Pyöristämätön arvo 30,4 m/s on noin 109 km/h, …"
 
 ## Checked
-- Only the added `mistakes` hints were judged (diff against origin/claude/5d-fy5); other changes in the packet diff are reviewed by another session.
-- All added hints read with their task and answer: values checked against typical slips (one-way echo, harmonic number off by one, Doppler sign, beat frequency for period, single Doppler shift).
-- Each hint points to the error without stating the answer; no captures needed.
+- L3-02: violinist replaces guitarist; the 440 Hz A string now fits the instrument. The context is near the worked example's, but the task (beats speed up, justify uniqueness) is not a repeat.
+- L2-05: "about 30 m/s" with its reason is followable; an entry of 30 lies within the 3 % tolerance.
+- figures.json changes are teacher-approved and were not judged; no captures needed.

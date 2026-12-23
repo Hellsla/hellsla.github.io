@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 15c73e65c6dc5afc
+CONTENT-HASH: 9c4b382ad2c041ea
 
 ## Blocking
 
 ## Polish
+- exercises.json:359 (L2-10) — the task asks for the order of magnitude without saying that it means the nearest power of ten; only the feedback and the solution show the limit (about 3) — add the short definition the fi-easy text already has.
 
 ## Checked
-- Scope (coordinator): only the added `mistakes` hints were judged. The other changes in the packet's diff were not reviewed here; another session reviews them.
-- 17 hints in 11 tasks. Every wrong value recomputed from the task data in one script; all agree.
-- L1-01: P·A. L1-02: factor 20 (150,1) and natural logarithm (172,8).
-- L1-04, L2-01 and L2-09: P/r² or P/(πr²) instead of P/(4πr²); the hint asks for the area, which is the error.
-- L1-05: level taken as proportional to intensity. L1-09: 10⁻⁴ W/m² belongs to the 2 m point (80,0 dB) of the figure.
-- L2-02: 85 = (85 + 88) − 88, and 3 dB holds only for equal sources. Both hints are right.
-- L2-03: 1/r law (78,98) and 85/4 (21,25). L2-04: the level difference 6, and 10^(6/20) ≈ 2. L3-02: square root left out (500 m).
-- The feedback is physically right and gives no answer.
-- The wrong values are more than 5 % from the answer, and their tolerance bands do not overlap the answer's.
-- Hash 15c73e65c6dc5afc at the start and at the end.
+- Delta, round 1: L2-10 feedback (two sentences), L1-04 Sijoitus, L2-07 Järkevyys. Recomputed in one script.
+- L2-10: 1,0 mW/(4π · (10 m)²) = 7,96 · 10⁻⁷ W/m², so "noin 8 · 10⁻⁷" and the order 10⁻⁶ are right; 8 is above the limit √10 ≈ 3,2.
+- L2-10 reason: leaving out 4π changes the result by the factor 12,6 (10⁻⁵ instead of 8 · 10⁻⁷ W/m²), so "yli kymmenkertaisesti" is right.
+- L1-04: 2,0 W/7854 m² = 2,546 · 10⁻⁴ W/m²; the answer 0,00025 now follows from the shown value; 84 dB is right.
+- L2-07: 10^0,5 = 3,2 and 10^0,4 = 2,5; "3,2-kertaista intensiteettiä" says it correctly.
+- Hash the same at the start and the end.

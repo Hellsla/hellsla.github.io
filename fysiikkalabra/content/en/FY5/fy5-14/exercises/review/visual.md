@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c20352cb9b8b18de
-SCOPE: delta added-exercise from 5479add3843adb41 base 16be6589b711
+CONTENT-HASH: 8d75eda25a7248eb
+
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy5-14-L1-11 — the 20 kHz comparison in Reasonableness could state the number: "about $1.7\,\text{cm}$".
+- [Minor] exercises/solutions.md, task 14-16 Answer line — starting it with the word before the value loses the boxed answer that every other solution has (capture L2) — put the value first: `$30\,\text{m/s}$, two significant figures …` (for science: whether "noin"/"about" is needed).
+- [Minor] solutions.md 14-12 Answer (older text) — after the answer box the reason begins with a stray semicolon (capture L2-1) — start a new sentence.
 
 ## Checked
-- Opened fy5-14 open-exercises-1280-10 and -11 (new task, wrong-choice feedback, full solution). Aligned chain, conversion row, answer and reasonableness blocks fine.
+- Delta: read the diff. Opened open-exercises-1280 L2 and L3 captures (all parts, montages): violinist task 14-22, rounded Answer of 14-16.
+- fig-9 to fig-12-390 (pick-* option graphs): clear, consistent, legible. stage-exercises-390-1/2: they sit inside their choice cards.
+- New wrong-answer feedback is not shown by any capture; judged from source. Changed figure descriptions not visible.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

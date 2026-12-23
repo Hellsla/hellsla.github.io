@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 4359f61f2895844c
+CONTENT-HASH: ac62333b84d724f2
 
 ## Blocking
 
 ## Polish
+- [Minor] inquiry.json `howto` — the new phase-difference and line-distance sliders are not named — add "Lähteiden vaihe-eroa ja viivan etäisyyttä voi myös säätää."
+- [Minor] exp-koe-1-390 — locked $L$ and vaihe-ero sliders lack the "(vakio)" note the other locked sliders have — show it for them too.
+- [Minor] sim readout "vaihe-ero $0$ jaksoa" — keep value and unit in one formula, `$0\,\text{jaksoa}$`.
 
 ## Checked
-- Delta: one retrieval-choice feedback sentence, "parista senttimetristä noin 17 m:iin".
-- The captures do not open this feedback, so I rendered the built preview page at 390 px, chose the third option and pressed the answer button: the sentence is natural, the quantity is LaTeX, and the feedback stays inside the card with nothing clipped.
-- fy5-12 fi stage-herata-390: the retrieval task is a closed box in Pohdinta, layout intact.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: fy5-12: sim-390, sim-1280, lab-1280, exp-koe-1-390-1/2, fig-1..5-390, fig-row-1280.

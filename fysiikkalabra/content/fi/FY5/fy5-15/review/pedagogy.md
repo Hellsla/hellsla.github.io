@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bf91c736a0840f2b
+CONTENT-HASH: 4a8379e3179c8df9
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-batch delta review: Pohjatiedot rows (names, links, wording) against the replaced list, predictions and lesson use; rows do not answer the decibel predictions; the logarithm definition is clear.
+batch delta review: partitive correction in the prediction feedback reads well; meaning unchanged.

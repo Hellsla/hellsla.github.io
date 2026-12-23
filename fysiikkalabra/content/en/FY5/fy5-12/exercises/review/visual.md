@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fc0cbaa8df160143
-none
+CONTENT-HASH: f2a577955aafbb2b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Formula block in 12–L2 (frequency from minima): the stacked fraction rows sit close together; legible. Shared component spacing.
+- [Minor] 12 feedback "Check which order of line the point is on." — unidiomatic — "Check the order of the line the point is on."
 
 ## Checked
-- Delta (solutions.md Kaava rewrites; teacher-approved figure picture carries over). Opened open-exercises-L2-1280-5, -6 and L3-1280-5: five-row Formula block aligned at =, fractions unclipped, units correct, layout around it intact.
-- Did not open every capture: layout and a11y checks cover the rest.
+- Delta: new common-mistake feedback. Entered every mistake value in preview/en/fy5-12.html at 390 px: all 18 feedbacks of the set show, no horizontal overflow; opened a crop of one rendered feedback (longest, maths included).
+- Opened the rewritten perpendicular-bisector sentence of the solution (crop from the preview, 390 px): fluent, unambiguous, wraps cleanly.
+- Opened fy5-12-open-exercises-L2-1280-2.png: solution layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

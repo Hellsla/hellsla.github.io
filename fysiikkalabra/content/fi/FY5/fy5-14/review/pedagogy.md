@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 69e2a65a1b79c7cf
+CONTENT-HASH: ff87297006f06e42
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- ”Lauletun sävelen” now matches the source text (a student sang a vowel).
-- ”Korkeimmillaan” in the hint and solution names the right direction for reading beats from the graph; no other ”leveimmillään” remains in the diffed texts.
-- The hint ladder and the disclosure order are unchanged.
+batch delta review: the beat task now says the height of the filled area shows loudness, consistent with its hint and solution (korkeimmillaan).

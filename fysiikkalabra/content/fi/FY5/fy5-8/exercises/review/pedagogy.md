@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8298197c424be461
+CONTENT-HASH: c0d0b070e730b701
 
 ## Blocking
 none
 
 ## Polish
-none
+- content/fi/FY5/fy5-8/exercises/exercises.json:415 — "eri painoisia punnuksia" — "Kuminauhan venyttämistä tutkittiin ripustamalla siihen eripainoisia punnuksia ja mittaamalla nauhan venymä."
 
 ## Checked
-- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
-- fy5-8-L2-01, value 0.48 (F times x): asking the student to draw force against extension and find the area that represents energy addresses the error; the task has no graph, and the hint now says to draw one.
-- The hint does not state the answer; Finnish is correct.
+- Delta only: L3-04 stem, "voimia" replaced by weights.
+- Hanging weights is a more concrete, recognisable set-up; the next sentence still defines F_v as the stretching force, so no jump.
+- Parts a–c and the data are unchanged; nothing disclosed.
+- No captures needed for a one-phrase change.

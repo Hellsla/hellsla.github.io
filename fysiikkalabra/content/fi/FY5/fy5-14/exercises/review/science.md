@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2eda72eecb2a35fb
+CONTENT-HASH: f3f524aa80aa7bb8
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Scope (coordinator): only the added `mistakes` hints were judged. The other changes in the packet's diff were not reviewed here; another session reviews them.
-- 11 hints in 9 tasks. Every wrong value recomputed from the task data in one script; all agree.
-- L1-01 (170,3 m/s): one-way distance. L1-03 (441, 735 Hz) and L1-10 (1600 Hz, f₁ = 200 Hz from the figure): off by one in the harmonic series.
-- Doppler: L1-04 (434,2 Hz) and L2-03 (602,2 Hz) have the wrong sign for a receding source and an approaching listener. L3-04 (0,951 m/s) counts one shift instead of two.
-- L1-08 (6): beat frequency given as the period. L2-02: inverse speed ratio (0,1953 m) and unchanged wavelength (0,85 m); the frequency does stay the same.
-- L3-05 (127,4 m/s): λ = L instead of 2L.
-- The feedback is physically right and gives no answer.
-- The wrong values are more than 5 % from the answer, and their tolerance bands do not overlap the answer's.
-- Hash 2eda72eecb2a35fb at the start and at the end.
+- L2-05: v_L = 340 · (1 − 392/430.5) = 30.41 m/s. Two figures are justified: the difference is 38.5 Hz and the readings vary by ±1.5 Hz, giving 29.3–31.5 m/s. 30 m/s is 1.3 % from the box value 30.4, inside the 3 % tolerance.
+- L3-02: a violin's A string is 440 Hz (a guitar's A string is 110 Hz), so the new wording corrects the situation. 444 Hz, with 446 Hz after tightening, still holds, and the solution names no instrument.
+- No answer, unit, tolerance or answers.py line changed.
+- Hash f3f524aa80aa7bb8 at the start and at the end.

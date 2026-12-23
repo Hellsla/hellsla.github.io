@@ -1,23 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fc0cbaa8df160143
-Mode: delta (Formula steps rewritten as aligned derivations from the basic equations)
-Round 1
+CONTENT-HASH: f2a577955aafbb2b
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- exercises.json:404 (L3-03, 4) — "quiet point" is a sound word, the task has water waves — "On a nodal line the waves are in opposite phase."
+- exercises.json:11, 23 (L1-01, L1-02) — the tasks say "string", the hints "rope" — "string".
 
 ## Checked
-- The only changes are the 12 Formula lines, now aligned chains; no other line changed (script).
-- Each chain starts from a path-difference condition, $\Delta s = (n+\tfrac12)\lambda$ or $n\lambda$, from $\lambda = v/f$ or from Pythagoras. It is solved in symbols to the old end formula the Substitution uses, and every row was checked.
-- L2-01 and L3-03: $s_\text{A} = \sqrt{d^2+s_\text{B}^2}$ with the first minimum $\Delta s = \lambda/2$ gives $\lambda = 2(\sqrt{d^2+s^2}-s)$. The answers 0.80 m and 8.0 m were recomputed.
-- L2-02: $s_1 = s_2 + v/(2f)$ gives 10.0 cm.
-- L2-04: two pulses approach each other, so $s = 2vt$ and $t = s/(2v) = 1.5$ s.
-- L3-02: consecutive minima differ by one in $\Delta s/\lambda$, which gives $\Delta s(f_2-f_1)/v = 1$ and $\Delta s = v/(f_2-f_1) = 6.0$ cm.
-- L1-08, L3-06 and L2-05: $f = v/(2\Delta s)$ for the first minimum gives 200 Hz and 340 Hz. Adjacent minima are $\lambda/2$ apart, which gives 680 Hz.
-- L3-04: $s_\text{N} = 4.00$ m; the first loud sound at $\Delta s = \lambda_2$ gives 340 Hz.
-- L3-05: $s_{1,2}$ about sources at $\pm0.50$ m; the first minimum gives $f \approx 853$ Hz, and the check point gives $\Delta s = \tfrac32\lambda$.
-- L2-09: $\Delta s = \sqrt{s_1^2+d^2}-s_1 = 0.50$ m. The Substitutions, answers and tolerances are unchanged.
-- Hash is the same at the start and the end.
+- Every added wrong value and every right answer was recomputed from the task text in one script; all agree and every wrong value is more than 5 % from the answer.
+- Wrong values: sign errors (1 and 4.2 cm), Δs = λ at a weak point (0.68 m, 400 Hz, 0.4 m, 0.8 m, 4 m, 680 Hz), line n = 1 (1.5 cm), 9 − 1 = 8 cm and 9 + 2 = 11 cm, amplitudes added (5 mm), only one pulse moving (3 s), squares not converted (1).
+- The opposite-phase hint is true wherever it is used: the sources are in phase in each task. L2-03: Δs = 5.0 cm = 2.5λ, so opposite phase. No hint gives the answer.
+- L3-01: the new sentence is right (Δs grows from 0 towards d on each side of the bisector); N = 6 still follows.
+- Hash f2a577955aafbb2b at the start and at the end.

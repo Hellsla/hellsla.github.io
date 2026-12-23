@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2202db538a6cde53
+CONTENT-HASH: 419542851b1db46b
 
 ## Blocking
 
 ## Polish
 
+
 ## Checked
-- Delta round 1: Kaava steps of solutions.md rewritten as aligned blocks (basic equations, symbolic simplification, then Sijoitus unchanged).
-- Opened open-exercises-1280-1 (13-2) and open-exercises-L2-1280-5 (13-13): aligned block renders in KaTeX in a white box, equals signs/rows aligned, no clipping, Sijoitus and Vastaus intact. Layout checks clean per packet (360-1280 px).
-- Read all changed Kaava blocks in the diff: notation consistent ($\lambda_n$, $f_n$, $n$), units untouched.
+- Delta: read all changed wrong-answer feedback strings in the diff (the only change); wording clear, no plain symbols or units.
+- Opened all open-exercises-1280 captures of level 1 (parts 1 to 7, as one montage): cards, aligned steps, boxed answers intact, nothing clipped.
+- Not opened: L2/L3 captures. The new feedback shows only after a matching wrong value, so no capture shows it; judged from source.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,10 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 3adaad2f4c6b3766
+CONTENT-HASH: 89d4bbf506bd4733
 
 ## Blocking
 
 ## Polish
-- lesson.md, "Oikean kaavan valinta ja oletukset" — the conditions limit only the speed of the source; the formula for a listener moving away also needs $v_\text{H} < v$ (carried over, not part of this diff) — "nopeudet ovat pienempiä kuin äänen nopeus".
+- lesson.md:384 — "Soittimen spektrissä … Vierekkäisten piikkien väli on siis perustaajuus" covers every instrument, but a pipe closed at one end (previous chapter) has f1, 3f1, 5f1, spacing 2f1. Not blocking: the series is limited to strings and open pipes in the section before — repeat it here: "Kielen ja molemmista päistä avoimen putken spektrissä …". The Finnish and English texts have the same sentence.
+- lesson.md:468 — only the source's speed is limited; the receding-listener formula also needs v_H < v — "nopeudet ovat pienempiä kuin äänen nopeus".
 
 ## Checked
-- batch delta review: compared the texts with the versions before the teacher-approved change. The new violin example is right: 440 ± 3 Hz gives 437 or 443 Hz; tightening raises the frequency, and slower beats leave only 437 Hz (from 443 Hz any tightening speeds them up). It matches lesson-answers.py, the beats theory (\text{H} = |f_1 - f_2|$) and the standing-wave chapter's statement on string tension. The new partial/overtone sentence (first partial = $, second partial f_1$ = first overtone) agrees with the spectrum task's feedback and the summary. The train example, now the extension, keeps its numbers (341.10, 285.78 and 55.31 Hz, recomputed). No choice item changed. The hash was the same at the start and the end.
+- Recomputed: source moving 444.4 and 571.4 Hz, wavelengths 0.765 and 0.595 m; listener moving 440 and 520 Hz, wavelength 0.85 m.
+- Train 341.10, 285.78, 55.31 Hz; violin 437 Hz (tightening slows the beats); buzzer 12.57 m/s, 2077 Hz, mistakes 1929 and 2012 Hz; scooter 586 and 659 Hz; two microphones 343 m/s.
+- Doppler picture measured: front spacings 67 and 153 px, centres shift 0.4 of a wavelength per period, as the description says; lower part concentric and even.
+- Spectrum task: peaks at 200–1000 Hz, highest at 400 Hz; beat graph: loud moments every 0.25 s, 4.0 Hz.
+- Other figures: pressure maxima at the compressions, equal period T, two extra vibrations in two beat periods, frequency scale positions.
+- sim.js: arrivals solved from geometry for both cases, no Doppler formula; run in the browser with a moving source, it gives the values above. Each experiment locks the case and f0.
+- Choices: one correct option each; feedback right. The on-line and roadside listeners are kept apart.
+- Sound speed table, hearing limits, wavelengths 17 m–1.7 cm, FFT resolution 10 Hz.
+- The hash was the same at the start and the end.

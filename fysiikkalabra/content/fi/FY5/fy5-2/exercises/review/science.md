@@ -1,23 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: cad095f844334ca5
+CONTENT-HASH: 3bac1368ad8b9caf
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-2/exercises/solutions.md:95, 128, 199, 225 — the Kaava rows of L2-02, L2-05, L3-02 and L3-04 are still split by hand with `&\quad +` / `&\quad -`. The house rule says never to split a chain by hand. — Write each equation on one row and let the page wrap it.
-- solutions.md:187 — the L3-01 block ends at `x - x_2 = …`, but Sijoitus substitutes into `x = x_2 + …`. — End the block with the row `x = x_2 + \dfrac{m_\text{L}(x_2 - x_\text{L})}{m_\text{m}}`.
-- solutions.md:45, 75 — L1-05 and L1-08 drop $g$ between two rows without saying so. This is correct, but a short "g supistuu" would help the reader.
-- solutions.md:225 — L3-04 stops at $s$ in terms of $N_\text{s}$ rather than going on to $N_\text{s} = \mu(G_\text{t}+G_\text{h})$ in one final symbolic form. Sijoitus follows the same steps, so this is acceptable.
+- content/fi/FY5/fy5-2/exercises/exercises.json:112 — L1-08, mistake 0,8: a student who measures from the right end also gets 2,4 m − 1,6 m = 0,8 m, but the feedback speaks only of the plank's mass — add "ja kummasta päästä mittaat?".
+- content/fi/FY5/fy5-2/exercises/exercises.json:153 — L2-03: "Missä korkeudella" is a slip — "Millä korkeudella".
+- lessons/FY5/fy5-2/answers.py:49 — the L3-04 comment still ends "-> 4,6 m"; the solution now gives 4,5 m (rounded down) — update the comment.
 
 ## Checked
-- The hash was the same at the start and the end. I judged only the diff, which rewrote the Kaava steps and split some paragraphs. The Sijoitus values, answers and tolerances are unchanged.
-- The previous Blocking item is fixed. The L2-07 block (line 152) no longer has a $\Sigma M$ row: it starts from the lever arms and `m g\, r_1 = M g\, r_2`, so $M$ now means only the ruler's mass.
-- In L1-05 and L1-08, `M_1 = M_2` stands for the moments of the two weights. These blocks do not use $M$ as a mass, so there is no clash.
-- Every block starts from $\Sigma M = 0$, $\Sigma F = 0$, the moment equality or the centre-of-mass definition. Each is simplified symbolically to the form that Sijoitus substitutes into.
-- I checked the algebra of L3-03 row by row, as well as the sign conventions and lever arms of L2-01, L2-05, L2-06, L3-02 and L3-04.
-- The new paragraph breaks in L1-06, L1-09, L2-06, L2-07, L3-02, L3-04 and L3-05 change no physics.
-- I recomputed every number in one script, and all of them match:
-  - L1: 960; 0,75; 206,7; 58,86; 0,60; 0,98; 1,6
-  - L2: 98,1; 555,9; 12,53°; 448,65; 61,9 kg; 209,9
-  - L2-07: 108,5 / 111,3 / 109,6 / 111,4 → 110,2 g
-  - L3: 3,333; 196,2; 1,213; 4,575; 42,2 cm → 52,97°
+- Judged the diff only: the `mistakes` of thirteen tasks, L2-05 b, L3-04 and the three situation figures.
+- Every mistake value recomputed from its wrong model: L1-01 6,667; L1-02 0,3333; L1-03 1860 and 413,3; L1-04 117,7 and 6; L1-05 0,2 and 0,4; L1-07 2; L1-08 0,8; L2-01 147,2 and 122,6; L2-02 327 and 457,8; L2-03 6,34 and 23,96; L2-04 392,4 and 96,25; L2-06 141,3; L3-02 157, 98,1 and 113,3.
+- Each feedback fits its value; none lies within 5 % of the right answer.
+- L2-05 b: "pienenee lineaarisesti" is right (N₁ = m_L g/2 + mg − (mg/L)x has a constant term); the old "suoraan verrannollisesti" was wrong.
+- L3-04: own model gives s = 4,5753 m. As an upper limit it is rounded down to 4,5 m; the key 4,575 with 2 % accepts 4,48…4,67 m, so both 4,5 and 4,6 pass. The text 4,58 m and 0,4 m left agree.
+- L3-04: μ₀ is used in the task and every row of the solution, no plain μ left; f = μ₀N only at the limit.
+- Figures opened: ex-sorkkarauta (0,050 m, 0,60 m, 80 N), ex-lankku (0,50, 3,00, 4,00 m, 25,0 kg) and ex-purkki (2,0, 3,0 m, 160 N, 40 N) agree with the tasks, are to scale and show no asked force or lever arm of the can's error.
+- Hash the same at the start and the end.

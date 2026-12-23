@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bbcef600a8368b7a
+CONTENT-HASH: 30c6af0739be5b9a
 
 ## Blocking
 none
 
 ## Polish
-none
+- content/fi/FY5/fy5-3/exercises/exercises.json:193 — "seuraavaan kymmenen potenssiin" — "seuraavaan kymmenpotenssiin".
+- content/fi/FY5/fy5-3/exercises/exercises.json:193 — the 10^2 feedback states the correct magnitude 10^3 outright — could instead ask the student to compare the factor 4,6 with 3.
 
 ## Checked
-- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
-- fy5-3-L3-03, value 7.691: "samalla taajuudella" keeps the meaning, uses the physics term and matches the error (front sprocket frequency used for the rear wheel).
-- The hint does not state the answer; Finnish is correct.
+- Delta only: L1-12 10^2 feedback, L1-06 model answer, L2 satellite value 3074,5, L1-12 reasonableness check, L1-07 answer line.
+- New feedback names both likely errors (460 m/s, 74 m/s) and repairs them.
+- L1-06 reason (distance does not grow) is followable and correct.
+- Finnish is clear; no captures needed.

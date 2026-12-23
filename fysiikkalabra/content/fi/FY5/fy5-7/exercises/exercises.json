@@ -187,7 +187,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 12.6, "feedback": "Sovituksen kerroin B ei ole taajuus. Vertaa sitä sinifunktion lausekkeeseen, jossa taajuus näkyy."}
+        {"value": 12.6, "feedback": "Sovituksen kerroin $B$ ei ole taajuus. Vertaa sitä sinifunktion lausekkeeseen, jossa taajuus näkyy."}
       ]
     },
     {

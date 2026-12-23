@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: c928e3911d86701b
+CONTENT-HASH: 5964693add61c22d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the new Pohjatiedot (prior) rows only; third law, G = mg at the Earth's surface, a = F/m from the total force, direct proportion and powers of ten are right and agree with the linked FY1/FY4 cards. No choice, answer or feedback changed.
+- batch delta review: the new sentence on more precise masses is true. Recomputed g = γM/R²: the precise masses give 1,62 / 3,71 / 9,80 / 24,8 / 274 m/s² as in the table; the table's rounded masses give 3,72 for Mars and 9,79 for the Earth, so the last digit can indeed differ.

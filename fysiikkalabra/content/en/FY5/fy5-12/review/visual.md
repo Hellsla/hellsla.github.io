@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 185a23cb7f6ad1b7
+CONTENT-HASH: 7caf63bc852cc26e
 
 ## Blocking
 
 ## Polish
+- None.
 
 ## Checked
-- Delta: one retrieval-choice feedback sentence, "from a couple of centimetres to about 17 m".
-- The captures do not open this feedback, so I rendered the built preview page at 390 px, chose the third option and pressed the answer button: the sentence is natural, the quantity is LaTeX, and the feedback stays inside the card with nothing clipped.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: fig-1 to -5 and sim at 390 px, stage-tutki-390-1, fig-row-1280, plus own captures of the sim with nodal lines on, a half and a quarter period phase difference and P moved: labels and lines clear.

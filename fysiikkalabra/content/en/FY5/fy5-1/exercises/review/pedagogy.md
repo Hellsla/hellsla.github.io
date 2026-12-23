@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 3b4734ef4bde907a
+CONTENT-HASH: e89c558427e8fbf0
 
 ## Blocking
+none
 
 ## Polish
+none
 
 ## Checked
-- Only the 12 added `mistakes` hints (against origin/claude/5d-fy5) were judged; other changes in the packet diff are reviewed by another session and were not reviewed here.
-- Each wrong value traced to a plausible error; the hint points to what to check without giving the answer.
-- English clarity and same meaning as the Finnish hint.
+- L1-07: "horizontal string" (with "in the plane of the door, towards the hinges") fixes that the line of action passes through the hinge axis; the old "parallel to the door edge" could be read as vertical. The answer 0 Nm still follows.
+- Figure ex-mutteri (teacher-approved drawing): description gives d, F and alpha and no answer.

@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4b56a3526981f59b
+CONTENT-HASH: 0999cf6e4543450a
 
 ## Blocking
+none
 
 ## Polish
+none
 
 ## Checked
-- Scope narrowed by the coordinator: only the reworded `mistakes` hint(s) (`git diff HEAD`, teacher-approved texts) were judged; no screenshots.
-- L2-01 (0.48): a force-extension sketch and its area target the missing factor 1/2 without giving it.
+- Delta only: L3-04 stem, "forces of different sizes" to "different weights".
+- More concrete set-up; F_v is still defined as the stretching force in the next sentence.
+- Parts a–c unchanged; nothing disclosed; no captures needed.

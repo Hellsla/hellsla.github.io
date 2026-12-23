@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4ae679740238f30f
+CONTENT-HASH: 90e7ee541ca1ca56
 
 ## Blocking
-(none)
 
 ## Polish
-1. content/fi/FY5/fy5-12/exercises/exercises.json:53 — "monennella viivalla piste on" speaks of a point; the task asks about line n = 2 — "Tarkista, mistä viivasta kysyttiin."
 
 ## Checked
-- Only the added `mistakes` hints were judged (diff against origin/claude/5d-fy5); other changes in the packet diff are reviewed by another session.
-- All added hints read with their task and answer: values checked against typical slips (sum/difference of displacements, λ for λ/2, wrong line, one pulse moving only, squares counted).
-- Each hint points to the error without stating the answer; no captures needed.
+- Diff only: the principle step of L3-01 now says the path difference grows from zero towards d moving away from the perpendicular bisector to either side; this is correct (the old left-to-right wording was not) and a student can follow it.
+- It agrees with the task's walking path and with the count of quiet spots on each side.
+- No captures needed.

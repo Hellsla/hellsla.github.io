@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 271fbd6668a8d346
+CONTENT-HASH: 93d0b4f1730439d7
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi-easy/FY5/fy5-17/exercises/solutions.md:79 — the answer no longer says why it has two figures — "Vastauksessa on kaksi merkitsevää numeroa kuten syvyydessä $20\,\text{cm}$."
 
 ## Checked
-- Only the `mistakes` hint wording changed since the last hint review (git diff HEAD, line 193) was judged; teacher-approved text.
-- L2-03 (7,7 kHz = vain menomatka): "ennen seuraavaa pulssia" vastaa tehtävänantoa eikä paljasta vastausta.
-- No screenshots, as instructed.
+- Delta only; no captures.
+- L2-03: answer 3,85 with relative tolerance 2 % accepts 3,8; rounding an upper limit down is explained.
+- Tsunami task: the reworded assumption states that the wavelength is much larger than the depth in every section; clear Finnish.
+- Same meaning as the Finnish.

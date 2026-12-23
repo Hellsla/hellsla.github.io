@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 1edec36bc14ec2ec
+CONTENT-HASH: f12a872d12e118b8
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY5/fy5-3/exercises/solutions.md:331 — L1-12: 6357 km is the polar radius and does not apply at the equator; the order of magnitude is unaffected — vary only $T$ (464–465 m/s).
+- content/fi-easy/FY5/fy5-3/exercises/solutions.md:135 — L1-07 says only "kaksi merkitsevää numeroa" with no reason (house rule 7 asks for one) — add for example "Se riittää, koska tulos on tasan 0,020 s" (not part of this diff).
+- content/fi-easy/FY5/fy5-3/exercises/solutions.md:203 — the L2-06 check still uses 3075 m/s while the substitution row now ends in 3074,5 m/s — use 3074,5 in both (the product 2,649·10⁸ m is unchanged).
+- content/fi-easy/FY5/fy5-3/exercises/solutions.md:331 — L1-12: 6357 km is the polar radius and does not apply at the equator — vary only T, 464…465 m/s (carried over).
 
 ## Checked
-- The previous blocking item is fixed: L1-12 now says the speed (vauhti) is constant and the direction of the velocity turns very slowly, in line with the lesson; the acceleration at the equator is only 0.034 m/s².
-- The previous polish item is fixed: the feedback of option $10^2$ now covers the right 460 m/s rounded down (4.6 is over 3) and the missing $2\pi$ (74 m/s).
-- L1-12: 463.8 m/s and the head estimate 444 m/s both give $10^3$ by the rule in the task; distractors 73.8, 11 130 and $1.67\cdot10^6$ m/s give $10^2$, $10^4$ and $10^6$. Exactly one option is right.
-- L1-10 2.262 m/s, L1-11 29.886 km/s, L2-08 2.513 m/s: own values agree with answers.py, the solutions and the tolerances.
-- Changed solutions recomputed: 18.85 m/s, 6.185 m, 0.4006 m/s, 5.98 min, 4523 1/min, 25.0 m/s, 7.710 m/s, 14.14 m/s, 19.23 km/h.
-- L3-04: 462.7, 408.3 and 213.1 m/s, difference 249.6 m/s, 6.0 %. L3-05: 458 and 198 1/min, 20 625 turns, 5378 m, 74.7 min.
-- Formula blocks read on disk: aligned rows from the basic relation, algebra right.
-- L3-01: runners side by side are now on the same line through the centre, which is right (their radii differ).
-- Carousel figure code: 0.60 m and 1.80 m to scale, the same in the description; no speed given away. L1-06 option figures: only the tangent one is right.
+- Judged the diff only: the `mistakes` of the numeric tasks and the solutions of L1-06 and L2-06.
+- Every mistake value recomputed from its wrong model; all agree and are the same as in the Finnish set (0,4167, 1,309; 3; 4; 7,5; 3838; 0,03333; 0,754, 2,513; 0,06375; 11,97; 169, 65; 32; 3,77; 6,356; 0, 20; 3,076, 7,691).
+- Each simplified feedback names the error that gives its value; none lies within 5 % of the right answer.
+- L1-06: "koska kappaleen etäisyys keskipisteestä ei kasva" is the right reason; the old one argued about a velocity's direction from a missing force.
+- L2-06: 2π · 42,16·10⁶ m / 86 160 s = 3074,50 m/s, so 3074,5 m/s is right and rounds to 3,07 km/s, the key.
+- L3-03: the chain moves both sprockets at the same rim speed, so the smaller rear one turns more often (2,5 1/s against 1,0 1/s); the feedback leads there.
+- Answers, units, tolerances and figure ids are the same as in the Finnish set (compared by script).
 - Hash the same at the start and the end.

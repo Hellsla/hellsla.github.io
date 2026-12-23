@@ -1,16 +1,15 @@
-VERDICT: PASS
-CONTENT-HASH: 68edac6dc7074eed
-none
+VERDICT: FAIL
+CONTENT-HASH: f0858aad63b306f4
 
 ## Blocking
-(none)
+- [Major] exercises.json, mistake feedback for value 12.6 (sine-fit frequency task) — the fit coefficient is a plain-text "B" while the task above sets it as $B$ — a plain symbol in student text is blocking (NOTES §1) — write "The fit coefficient $B$ is not the frequency. …".
 
 ## Polish
-- [Minor] fy5-7 L3-1280-1 (7-17) — the row $x = \tfrac{A}{2} \Rightarrow \sin(\ldots) = \tfrac{1}{2}$ carries two relations on one row, so the equals signs of the block align at the first one only — optional: put the implication arrow on its own row, e.g. "$x = \tfrac{A}{2}$" then "$\sin(\ldots) = \tfrac{1}{2}$"; it reads fine as it stands.
+- none
 
 ## Checked
-- Delta (Kaava steps as aligned symbolic chains; no figure changed). Opened fy5-7 open-exercises-1280-1 (7-1, formula unchanged), L3-1280-1 (7-17), L3-1280-3 (7-18 and start of 7-19).
-- Equals signs align, one step per row, symbolic order then substitution intact; no clipping or overflow. The remaining short two- and three-row blocks not opened individually.
+- Delta: added wrong-answer feedback (figures.json: teacher-approved, not re-judged). Opened fy5-7-open-exercises-L2-1280-1.png (7-12): layout intact, no clipping.
+- Wrong-answer feedback is hidden in the captures; judged from the packet diff (plain text in the shared feedback box).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 3 · language 4 · accessibility 4

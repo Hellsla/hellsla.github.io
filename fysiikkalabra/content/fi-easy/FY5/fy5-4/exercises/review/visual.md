@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1d513d89dd494e99
-SCOPE: delta answers,numbers from f1b67e3925bfc7d6 base 48ff417
+CONTENT-HASH: f7e85edd37d2cd2f
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] exercises.json feedback — "onko … potenssissa. Yksi neliö näyttää puuttuvan" is unclear for an S2 reader — "Katso kaavasta, mihin potenssiin nopeus on korotettu. Toinen potenssi näyttää puuttuvan."
+- [Minor] ex-silmukka aria-label — the long source Finnish is not simplified — add a Selkeä suomi wording in figures.json.
 
 ## Checked
-- Delta: L3-01 and L3-03 (4-20) limit values rounded to the safe side (27 km/h, 210 m).
-- Opened open-exercises-L3-1280-1, -2 (4-18 question, Sijoitus, Vastaus 27 km/h, Järkevyys) and -4, -5 (4-20 question, Kaava, Sijoitus, Vastaus 210 m) for this language.
-- KaTeX clean, rows aligned at =, units upright with thin space, no clipping or overflow; the answer box, the exact value and the rounding-direction sentence read in logical order; force diagrams unchanged.
+- Delta: new mistake feedback read in exercises.json (shown only after a wrong answer, so not in captures; no maths in it).
+- fy5-4-open-exercises-L3-1280-6 (task 4-21, new figure ex-silmukka, table, solution start).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

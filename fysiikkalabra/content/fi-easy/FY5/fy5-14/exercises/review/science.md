@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 089bb944e1a97cda
+CONTENT-HASH: 9c80867b82617225
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- exercises.json:202 (L1-11, correct option) — "muutama kymmenen senttimetriä" for 0,17 m, while the solution says "noin 17 cm" — "Se on noin 17 cm" (number in LaTeX).
 
 ## Checked
-- Delta only: exercises.json captions (provenance badge removed, data unchanged), L2-07 text, new L2-09; solutions.md Kaava steps; answers.py L2-09.
-- Kaava rows: the source files hold `aligned` blocks (the diff shows them flattened). Every row is correct: each Doppler derivation starts from f = v/λ, λ = (v ± v_L)T_0 or v_rel = v + v_H, and L3-04 from f_1, then f. They give the same final formula as before, so no answer changes.
-- L1-04 reasonableness: (415 − 397)/415 = 4,34 % → 4,3 %, a correct fix. L2-02 "3,70 or 3,7" is right for the box.
-- L2-07: the student's formula is now f = f_0(v + v_H)/v, the chapter's moving-listener formula with v_H. It is unambiguous: the student put the car's 30,0 m/s in the listener's slot (500·370/340 = 544,1 → 544 Hz, as the task says). The solution says what the error is (a moving-listener formula used for a moving source) and finds 500·340/310 = 548,4 Hz with v_L. This matches the chapter's notation.
-- L2-09 recomputed: λ = v/f gives 343/432 = 0,79398 m → 0,794 m (the box, tolerance 2 %) and 343/440 = 0,77955 m → 0,780 m. Δλ = 1,44 cm. Δf/440 = 1,82 % and λ ratio 1,85 %. The beat frequency is 8 Hz. 8/25 = 0,32 of a semitone; a log check gives 31,8 cents out of 101 cents, so "noin kolmannes" holds. Light/sound frequency ratio about 1,3·10^12 ("noin 10^12-kertainen") is right. answers.py lines agree.
-- L2-09 physics: sound speed does not depend on frequency; the frequency stays and λ shifts with temperature; the hertz is a man-made unit, so 432 is no property of nature; sound is a mechanical wave and light an electromagnetic one. All correct and within FY5's sound and wave contents. The design in d) (random groups, blinding, a measure chosen beforehand, enough subjects, peer review, replication) is sound.
-- L2-09 source: I fetched the Yle article (25.1.2020). Every claim the solution gives it is in the article: a trained ear tells apart a 2 Hz change; 415 Hz is almost exactly a semitone lower; 390–460 Hz is the usual historical range; the calming and healing claims; Prince's linked site, the colour spectrum and the chakras; 103+107+109+113 and 864/86 400; the Nazi theory; "no scientific grounds". No measured data is invented.
-- Hash 089bb944e1a97cda (`--lang fi-easy`) at the start and at the end.
+- L2-05: v_L = 340 · (1 − 392/430.5) = 30.41 m/s. Two figures are justified: the difference is 38.5 Hz and the readings vary by ±1.5 Hz, giving 29.3–31.5 m/s. 30 m/s is 1.3 % from the box value 30.4, inside the 3 % tolerance.
+- L3-02: a violin's A string is 440 Hz (a guitar's A string is 110 Hz), so the new wording corrects the situation. 444 Hz, with 446 Hz after tightening, still holds, and the solution names no instrument.
+- The 11 hints in 9 tasks: every right answer and wrong value recomputed in one script; all agree and are more than 5 % from the answer. One-way distance (170.3 m/s), harmonic off by one (441, 735, 1600 Hz), wrong Doppler sign (434.2, 602.2 Hz), beat frequency as the period (6), inverse speed ratio and unchanged λ (0.1953, 0.85 m), one shift instead of two (0.9509 m/s), λ = L (127.4 m/s).
+- The hints' physics is right (frequency is kept when the medium changes; two shifts in a reflection) and none gives the answer.
+- L1-07 option figures: rising, equal to f₀, constant below and constant above f₀ match their option texts; exactly one is correct.
+- L1-11 (new here): λ = 343.4/2000 = 0.1717 m, so 10⁻¹ m; 331 m/s gives 0.1655 m, the same decade. answers.py agrees.
+- L1-11 distractors: T = 5.0·10⁻⁴ s (10⁻³), kilo read as 10⁴ (0.017 m), kilo forgotten (172 m). Each feedback names its error correctly; one option is correct. The solution is complete, symbols first, and 20 kHz gives a tenth of the wavelength.
+- Hash 9c80867b82617225 at the start and at the end.

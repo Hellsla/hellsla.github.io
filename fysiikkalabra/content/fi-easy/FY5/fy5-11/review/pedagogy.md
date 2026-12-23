@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 0bf6481b8d039ed9
+CONTENT-HASH: 2be2207ee2d8d33c
 
 ## Blocking
 
 ## Polish
-- inquiry.json:69 — the feedback says the angle is the same at any wavelength, but Koe 1 locks the wavelength, so the experiment does not show it — add to the feedback or the Koe 1 intro an invitation to try another wavelength in the free simulation.
-- assets/sims/fy5/fy5-11/sim.js — sliders stay live where they do nothing (all three in the rope situations, angle of incidence in slit and obstacle), and the blue/green legend also shows with the rope — hide or disable them by situation.
-- inquiry.json:308 — the criterion on model values assesses something the prompt does not ask — drop it.
-- lesson.md:56 and :93 — the diffraction and the Huygens-proof paragraphs exceed about 120 words — split them.
+- inquiry.json:135 — the calc text holds double-escaped newlines, so "\n\n" shows literally (twice) in the open Laskennan selitys box (confirmed in the Finnish preview; same source and HTML in all three languages) — write \n\n as real JSON newlines, not \\n\\n.
+- inquiry.json:70 — the feedback says the angle is the same at any wavelength, but Koe 1 locks the wavelength — invite the student to try another wavelength in the free simulation.
+- inquiry.json:308 — the self-assessment criterion about model values is not asked in the prompt — drop it or ask for it.
+- assets/sims/fy5/fy5-11/sim.js — rope situations show three sliders, the wavelet checkbox and the blue/green legend that have no effect (slit and obstacle: the angle slider) — disable or mark them by situation.
+- lesson.md:151 — mood mismatch "Oletetaan, että rintamat ovat … Silloin aallot tulisivat" — "Jos rintamat olisivat seinän suuntaiset eli $\varphi = 0^\circ$, aallot tulisivat kohtisuoraan …".
 
 ## Checked
-- Path: wavelength retrieval, three predictions, three experiments, conclusion, theory, example, error item, transfer, checks; one lesson, slot goals met (interference is fy5-12).
-- No answer is disclosed before the student acts; theory and reflection answer the opening question.
-- Experiments can refute the predictions; feedback repairs the surface-angle, fixed-end and narrow-slit misconceptions.
-- Simulation moved (Finnish preview): free end returns +3,0 cm, wall with wavelets and obstacle readouts behave sensibly.
-- Figures are recognisable, beside their text and legible; worked example is staged in seven steps.
-- Checks and exit ticket use conceptual distractors and observable criteria.
-- Selkokielinen text keeps the physics and explains difficult words.
+- Learning path from fy5-10; the opening question is answered by diffraction and the reflection step.
+- Three predictions precede the evidence; Koe 1-3 can refute the wrong options; feedback names the evidence and repairs the error.
+- Theory figures and photo sit by their paragraphs and are legible; none discloses a task answer.
+- Worked example staged in seven steps; transfer and check solutions complete; distractors misconception-based; exit ticket tests the core ideas.
+- Phone captures: controls and readouts usable.
+- Note, shared template rather than this lesson: Koe 3 and the conclusion sit in the closed Lisää tutkittavaa box.

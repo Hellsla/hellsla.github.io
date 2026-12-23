@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a740a2d318c412d8
+CONTENT-HASH: 9ec1f2c7ef8c63ce
 
 ## Blocking
 
 ## Polish
+- [Minor] inquiry.json howto — the new slider "Lähteiden vaihe-ero" is not explained in Käyttöohje — add "Säädä myös lähteiden vaihe-eroa: se kertoo, kuinka paljon lähde S_2 on jäljessä." (LaTeX S_2).
+- [Minor] sim-390, sim-1280 — the "Näytä solmuviivat" checkbox sits alone with its label on the next row — keep box and label on one row.
 
 ## Checked
-- Delta: one retrieval-choice feedback sentence, "parista senttimetristä noin 17 m:iin".
-- The captures do not open this feedback, so I rendered the built preview page at 390 px, chose the third option and pressed the answer button: the sentence is natural, the quantity is LaTeX, and the feedback stays inside the card with nothing clipped.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: fig-1…5-390, fig-row-1280, sim-390, sim-1280, sim-t25/t50/t100-390, exp-koe-1/2-390-1…2.

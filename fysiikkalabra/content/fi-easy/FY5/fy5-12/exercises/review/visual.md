@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b636c5fd2987e576
-none
+CONTENT-HASH: ab387173d6d7aa55
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md L3 Kaava blocks: rows with fractions sit close together in the six-row chains; readable, no change needed.
+(none)
 
 ## Checked
-- Delta round 1: Kaava steps rewritten as aligned symbolic chains; teacher-approved figure ruudukko-tehtava.
-- Opened fy5-12-open-exercises-L2-1280-9 (task 12-17: grid figure, labels S1, S2, P, scale bar, no overlap) and -5 (five-row Kaava, Sijoitus) in fi-easy.
-- Kaava boxes: rows aligned at `=`, no clipping, fractions legible, units upright with thin space.
-- Not opened: 390 px captures and the longest Kaava (six rows, same component).
+- Delta: new common-mistake feedback. Entered every mistake value in preview/fi-easy/fy5-12.html at 390 px: all 18 feedbacks of the set show, no horizontal overflow; opened a crop of one rendered feedback (longest, maths included).
+- Opened the rewritten perpendicular-bisector sentence of the solution (crop from the preview, 390 px): fluent, unambiguous, wraps cleanly.
+- Opened fy5-12-open-exercises-L2-1280-2.png: solution layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

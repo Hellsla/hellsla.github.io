@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b926307377b4e8df
+CONTENT-HASH: 30c189d851370652
 
 ## Blocking
 
 ## Polish
+- [Minor] Photo caption: "so it has been amplified in the picture" has an unclear "it"; write "so its contrast has been increased in the picture".
+- [Minor] Exercise figure 7 (not in this diff): its aria-label on the English page is still Finnish ("Aaltoallas ylhäältä …"); translate it in the exercise set.
 
 ## Checked
-- Delta: slit readout angle now one decimal (sim.js); lesson-answers.py.
-- fy5-11-exp-koe-3-390-1: "θ = 8.7°" with decimal point, on one line; dashed lines, labels and controls unclipped.
-- fy5-11-sim-390: rope state, readout and layout intact.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: fig-1 to -7 and sim at 390 px, theory-1280-1 to -3 (rope reflection, caption, diffraction text).

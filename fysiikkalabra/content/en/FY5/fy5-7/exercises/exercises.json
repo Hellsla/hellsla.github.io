@@ -187,7 +187,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 12.6, "feedback": "The fit coefficient B is not the frequency. Compare with the sine expression where the frequency appears."}
+        {"value": 12.6, "feedback": "The fit coefficient $B$ is not the frequency. Compare with the sine expression where the frequency appears."}
       ]
     },
     {

@@ -1,17 +1,18 @@
-VERDICT: PASS
-CONTENT-HASH: cbc1c40793532eda
+VERDICT: FAIL
+CONTENT-HASH: 8f816f6e756f750b
 
 ## Blocking
+- inquiry.json:377 — **A (error, units)**: the feedback for the mistake 25 states $\tfrac{0{,}60\,\text{m}}{2{,}5\,\text{Hz}} = 0{,}24\,\text{m/s}$ as a true equation. Dividing m by Hz gives m·s, not m/s, so the equation is false, and it hides the unit check that exposes this very mistake (the next feedback uses that check). — Give the real unit, e.g. "Jaoit aallonpituuden taajuudella, $\tfrac{0{,}60\,\text{m}}{2{,}5\,\text{Hz}} = 0{,}24\,\text{m}\cdot\text{s}$, mutta tämän yksikkö ei ole nopeuden yksikkö m/s.", and keep the sentence that follows. The comment in lesson-answers.py:59 has the same unit.
 
 ## Polish
-- lesson.md:163 — 2,4 m/s is still very slow for a rope hung across a yard. A freely hanging rope with v = 2,4 m/s at its lowest point has T/(μg) = v²/g ≈ 0,6 m, so it could not span 6 m without touching the ground. The calculation and its principle are unaffected (C). — Either let the rope lie on a smooth surface, or give a larger speed.
-- inquiry.json:122 — (carried) the box explains the speed for the rope only, but the tension menu also sets the spring's speed; no experiment varies it.
+- inquiry.json:122 — the box explains the speed for the rope only, but the tension menu also sets the spring's speed (C; no experiment varies it) — add that the spring uses the same two model speeds.
 
 ## Checked
-- Delta only: the worked example's setting (loose thick rope instead of a taut string) and one sentence removed from the solution at inquiry.json:448.
-- The change goes the right way: lower tension and larger mass per length both lower the speed, as the theory says.
-- Recomputed: v = 6,0 m : 2,5 s = 2,4 m/s and λ = 0,80 m; the check T·v = 0,333 s · 2,4 m/s = 0,80 m still holds.
-- The principle names the tension and mass per length of the rope, and the task still says that the tension does not change.
-- The removed sentence (a few m/s is usual in a taut string) was wrong; the T·v check that remains is a real one.
-- No "naru" is left in the example; the steps that follow name no medium.
-- Content hash the same at the start and the end.
+- All numbers recomputed from the task data and compared with lesson-answers.py: 2.0 Hz; 2.0 m/s; example 2.4 m/s, 0.80 m; siirto 4.0 s (mistakes 25, 9); tarkistus-2 2.7 m/s (1.35, 0.833, 5.4); tarkistus-1 1.5 → 0.75 m; exit ticket λ/3. All agree.
+- Simulation run on this language's preview page without errors: P 5.0/0 cm (rope), 0/5.0 cm (spring); λ = 4, 2, 1 m at 0.5, 1, 2 Hz with v = 2.0 m/s; low tension v = λf = 1.0 m/s; front at vt.
+- sim.js: delay x/v, rest ahead of the front, λ marks on crests and on compressions, shading sign and the new maximum-displacement logic are right.
+- Experiments lock everything but the varied key; simState gives every measured key.
+- Figures viewed: hero, types, birth (front λ/4 per T/4, source phase right), graphs, valokuva (crests 0.5, 2.0, 3.5 m), four option figures.
+- One correct option per choice; apart from the Blocking item, every feedback names the real error.
+- Conditions stated in the theory: ideal model, net transport, small amplitude, dispersion, frequency kept at a boundary.
+- Solutions: symbols first, rounding justified, checks real. Scope kept: no light, no ω.

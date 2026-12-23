@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: cbc1c40793532eda
+CONTENT-HASH: 8f816f6e756f750b
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] fy5-10-example-390-1 — the box is titled "Pulssi narussa", but the example now speaks of a "paksu köysi" throughout — retitle "Pulssi köydessä".
+- [Minor] sim-390, `assets/sims/fy5/fy5-10/sim.js:159` — the wave velocity arrow is labelled `$v$` while the lesson figures now use `$\overline{v}$` — use `$\overline{v}$` (pre-existing).
 
 ## Checked
-- fy5-10-example-390-1 and -2: the changed problem and principle text reads fluently with consistent "köysi" inflection; all seven stages, formulas and line breaks are intact, nothing clipped.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+- batch delta review: fy5-10: fig-1..8, 10, 12-390, fig-row-1280, sim-390. The sim change does not alter layout.

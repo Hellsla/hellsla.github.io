@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: bf91c736a0840f2b
+CONTENT-HASH: 4a8379e3179c8df9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the new Pohjatiedot (prior) rows only; sound as a longitudinal wave in a medium, energy transport, P = ΔE/Δt and lg x = y ⇔ x = 10^y are right. No choice, answer or feedback changed.
+- batch delta review: "Tasoa ei jaeta neljällä" is right; recomputed 90 dB at 2,0 m → 84,0 dB at 4,0 m, intensity 0,995 → 0,249 mW/m², difference 6,0 dB; one correct option.
