@@ -38,7 +38,7 @@ def quantity():
     for x0, x1, col in ((116, 164, INK), (250, 390, HEAT), (408, 492, GOOD)):
         f.path(f"M{x0},310 v14 H{x1} v-14", stroke=col, w=3)
     f.tex(140, 364, r"\text{suure}", "middle", INK, 34, 150)
-    f.tex(320, 364, r"\text{lukuarvo}", "middle", HEAT, 34, 180)
+    f.tex(320, 410, r"\text{lukuarvo}", "middle", HEAT, 34, 180)
     f.tex(460, 364, r"\text{yksikkö}", "middle", GOOD, 34, 170)
     return f.svg()
 
