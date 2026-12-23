@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 86954175885e3144
+CONTENT-HASH: be9d57cd573aa1bd
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 86954175885e3144
 - [Minor] fig `model`: the first minus sign is clearly smaller and fainter than the second at 390 px; enlarge it if it fits.
 
 ## Checked (delta, 2026-12-23)
-- contact-1; page-390-6 (corrected sentence on the area up to take-off).
+- Phone and 1280 px page strips; page-390-9 (two five-row tables) and 390-15 (teacher safety text) full size. Tables fit, rows numbered 1-5.

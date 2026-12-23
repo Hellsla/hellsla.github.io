@@ -232,7 +232,7 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 
 ## Laajennus: menetelmän testaaminen tunnetulla langalla
 
-Kuinka hyvin menetelmä toimii? Sen voi testata ohuella, alle $0{,}3\,\text{mm}$ paksulla metallilangalla, jonka paksuus saadaan myös toisella tavalla, esimerkiksi mikrometriruuvilla. Kiristä mikrometriruuvi kevyesti sen räikän eli kitkakytkimen avulla, ettei lanka tai hius litisty. Määritä langan paksuus samalla diffraktiomenetelmällä kuin hiuksen paksuus ja mittaa se lisäksi mikrometriruuvilla. Ilmoita molemmat tulokset epävarmuuksineen.
+Kuinka hyvin menetelmä toimii? Sen voi testata ohuella, alle $0{,}3\,\text{mm}$ paksulla metallilangalla, jonka paksuus saadaan myös toisella tavalla, esimerkiksi mikrometriruuvilla. Kiristä mikrometriruuvi kevyesti sen räikän eli kitkakytkimen avulla, ettei lanka tai hius litisty. Metallilanka voi heijastaa sädettä sivulle. Sammuta laser, kun kiinnität langan, ja varmista ennen käynnistämistä, ettei kenenkään silmä ole säteen korkeudella. Määritä langan paksuus samalla diffraktiomenetelmällä kuin hiuksen paksuus ja mittaa se lisäksi mikrometriruuvilla. Ilmoita molemmat tulokset epävarmuuksineen.
 
 Ovatko tulokset sopusoinnussa, eli mahtuvatko ne toistensa epävarmuusväleihin? Päällekkäiset epävarmuusvälit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi. Mittaa lopuksi myös hius mikrometriruuvilla ja vertaa sen suhteellista epävarmuutta diffraktiomenetelmän suhteelliseen epävarmuuteen. Kumpi menetelmä sopii paremmin hiuksen mittaamiseen, ja miksi?
 

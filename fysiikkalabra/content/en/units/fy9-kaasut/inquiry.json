@@ -30,11 +30,11 @@
       "choices": [
         {
           "text": "Still about $230\\,\\text{kPa}$, because no air leaked from the tyre.",
-          "feedback": "The amount of air stays the same, but in the cold the particles move more slowly and hit the walls less often and less hard. The pressure decreases even though no air leaks out. See the calculation in the Core idea."
+          "feedback": "The amount of air stays the same, but in the cold the particles move more slowly and hit the walls less often and less hard. The pressure decreases even though no air leaks out. See the calculation in the Key idea."
         },
         {
           "text": "About $200\\,\\text{kPa}$, because the reading decreases in proportion by as much as the kelvin temperature, about $14\\,\\%$.",
-          "feedback": "The kelvin temperature decreases by about $14\\,\\%$ ($253\\,\\text{K} : 293\\,\\text{K} \\approx 0.86$), and the total pressure decreases by the same amount. But the gauge does not show the whole total pressure, only the gauge pressure, so its reading decreases proportionally more: $185\\,\\text{kPa}$, about $20\\,\\%$ lower. See the calculation in the Core idea."
+          "feedback": "The kelvin temperature decreases by about $14\\,\\%$ ($253\\,\\text{K} : 293\\,\\text{K} \\approx 0.86$), and the total pressure decreases by the same amount. But the gauge does not show the whole total pressure, only the gauge pressure, so its reading decreases proportionally more: $185\\,\\text{kPa}$, about $20\\,\\%$ lower. See the calculation in the Key idea."
         },
         {
           "text": "About $185\\,\\text{kPa}$, because the air pressure stays the same and only the pressure inside the tyre drops.",
@@ -44,7 +44,7 @@
       ],
       "reveal": {
         "after": "teoriatiivistelma",
-        "pending": "The feedback opens when you have read the calculation in the Core idea."
+        "pending": "The feedback opens when you have read the calculation in the Key idea."
       }
     },
     {

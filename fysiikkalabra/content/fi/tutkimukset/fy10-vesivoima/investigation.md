@@ -2,7 +2,7 @@
 
 > **Tutkimuskysymys:** Kuinka suuri osa putoavan veden energiasta muuttuu pienoisvoimalaitoksessa sähköksi, ja miten hyötysuhde riippuu käyttötilanteesta?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion työpöydän vieressä on korkea teline, jonka päällä on vesisäiliö. Säiliön pohjasta lähtee letku alas pienen vesiturbiinin luo. Turbiinin akselilla on generaattori, josta johdot kulkevat kuormavastukselle ja kahdelle yleismittarille, joiden näytöt ovat tyhjät. Turbiinin läpi kulkenut vesi valuu ämpäriin, joka on vaa&#x27;an päällä. Pöydällä on sekuntikello ja kuivausliina." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion työpöydän vieressä on korkea teline, jonka päällä on vesisäiliö. Säiliön pohjasta lähtee letku alas pienen vesiturbiinin luo. Turbiinin akselilla on generaattori, josta johto kulkee virtamittarin kautta kuormavastukselle ja sieltä takaisin generaattoriin. Jännitemittari on kytketty vastuksen rinnalle. Molempien yleismittarien näytöt ovat tyhjät. Turbiinin läpi kulkenut vesi valuu ämpäriin, joka on vaa&#x27;an päällä. Pöydällä on sekuntikello ja kuivausliina." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy10/fy10-vesivoima-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -100,7 +100,7 @@ Hyötysuhde on tällöin
 Ennen mittaamista päätä ja kirjaa ylös, mitä muutat, mitä mittaat ja mitä pidät vakiona. Kirjaa järjestelmän rajaus perusteluineen.
 
 ::: tuki OO
-**Osittain ohjattu.** Valitse, muutatko virtaamaa, esimerkiksi letkun hanalla tai suuttimen koolla, vai putouskorkeutta, eli ylemmän astian korkeutta. Pidä toinen niistä ja kuorma vakiona. Huomaa, että kun nostat ylempää astiaa, vesi virtaa samasta letkusta nopeammin: jos muutat putouskorkeutta, säädä virtaama joka korkeudella samaksi suuttimen koolla (mitä korkeammalla astia on, sitä pienempi suutin) ja tarkista se mittaamalla $\dfrac{\Delta m}{\Delta t}$. Älä säädä sitä hanalla: silloin lisäkorkeuden energia muuttuisi hanassa sisäenergiaksi eikä päätyisi turbiinille. Jos suuttimia ei voi vaihtaa, anna virtaaman muuttua, mittaa se joka korkeudella ja kerro raportissa, että molemmat muuttuivat.
+**Osittain ohjattu.** Valitse, muutatko virtaamaa, mieluiten suuttimen koolla, vai putouskorkeutta, eli ylemmän astian korkeutta. Pidä toinen niistä ja kuorma vakiona. Jos säädät virtaamaa letkun hanalla, osa veden energiasta muuttuu hanassa sisäenergiaksi: ota se huomioon, kun tulkitset hyötysuhteen muutosta. Huomaa, että kun nostat ylempää astiaa, vesi virtaa samasta letkusta nopeammin: jos muutat putouskorkeutta, säädä virtaama joka korkeudella samaksi suuttimen koolla (mitä korkeammalla astia on, sitä pienempi suutin) ja tarkista se mittaamalla $\dfrac{\Delta m}{\Delta t}$. Älä säädä sitä hanalla: silloin lisäkorkeuden energia muuttuisi hanassa sisäenergiaksi eikä päätyisi turbiinille. Jos suuttimia ei voi vaihtaa, anna virtaaman muuttua, mittaa se joka korkeudella ja kerro raportissa, että molemmat muuttuivat.
 
 Tee mittaus ainakin viidellä muutettavan suureen arvolla. Jokaisessa mittauksessa mittaat veden massan $\Delta m$, joka kulkee turbiinin läpi ajassa $\Delta t$, putouskorkeuden $h$ sekä kuorman jännitteen $U$ ja sähkövirran $I$ samana aikana. Kirjaa päätöksesi perusteluineen.
 

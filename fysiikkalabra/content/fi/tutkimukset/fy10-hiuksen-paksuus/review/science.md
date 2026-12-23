@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2405a2d928fa181e
+CONTENT-HASH: 5a71d0bb1362982b
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked (delta, 2026-12-23)
-- Newest edit: reworded guided-mode sentence; the method is one of the two given above it, with the same formula for the slope's uncertainty.
-- Rest of the delta (fy5-11, fy5-12 and fy7-13 links, teacher page) was checked in round 2 and is unchanged.
+- A metal wire can reflect the beam sideways: correct. A wire held upright across a horizontal beam spreads the reflection in the horizontal plane at the beam's height, so keeping every eye off that height is the right precaution.
+- Switching the laser off while the wire is attached agrees with the safety list, the measuring section and teacher.md (beam below eye level, laser off when attaching).
+- The rest of the page, including the diffraction model, is unchanged since the last pass.
