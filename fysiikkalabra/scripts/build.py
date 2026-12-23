@@ -825,9 +825,9 @@ def page(title, body, crumbs, name, description, main_class="reading", full_titl
 
 def description_of(meta, lesson_md):
     """The motivating question makes the best one-line description; fall back to the first goal."""
-    why = T("lesson.why_marker")
-    m = re.search(rf"^> \*\*{re.escape(why)}\*\*\s*(.+)$", lesson_md, re.M)
-    if m: return why + " " + re.sub(r"[*_`]", "", m.group(1)).strip()
+    words = "|".join(re.escape(T(k)) for k in ("lesson.why_marker", "lesson.what_marker"))
+    m = re.search(rf"^> \*\*({words})\*\*\s*(.+)$", lesson_md, re.M)
+    if m: return m.group(1) + " " + re.sub(r"[*_`]", "", m.group(2)).strip()
     goals = [re.sub(rf"^(LOPS \w+:|{re.escape(T('lesson.goal_note'))}:)\s*", "", g) for g in meta.get("goals", [])]
     return (meta["title"] + ". " + (goals[0] if goals else "")).strip()
 

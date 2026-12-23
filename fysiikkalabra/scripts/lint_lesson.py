@@ -30,6 +30,10 @@ PALETTE = {"#1f2933", "#6b7480", "#c9c2b2", "#e3dccb", "#ffffff", "#eef5f9", "#2
            "#7048e8"}   # momentum arrows, apart from velocity, force and acceleration (FY4, 2026-10-30)
 
 
+# the bold first word of a chapter's opening question, in the three languages (teacher 2026-12-23: "Mikä määrää, …")
+OPENING = r"\*\*(?:Miksi|Mikä|Why|What)\*\*"
+
+
 class Lint:
     def __init__(self, folder):
         self.folder = folder; self.out = []; self.errors = 0; self.form_errors = 0
@@ -273,10 +277,10 @@ def check_lesson_md(L, folder):
     f = folder / "lesson.md"
     if not f.exists(): L.err("lesson.md", 1, "missing"); return
     text = f.read_text()
-    if not re.search(r"^> \*\*Miksi\*\*", text, re.M):
-        L.warn("lesson.md", 3, "no motivating question (`> **Miksi** ...`) like the gold lesson")
-    if not re.search(r'^> \*\*Miksi\*\*[^\n]*\n\n<svg\b[^>]*data-fig="hero"', text, re.M):   # every chapter opens with one (teacher 2026-10-29)
-        L.err("lesson.md", 3, "no opening illustration right under the Miksi question: draw it with H.hero(...) (scripts/herolib.py) in figures.py and place `<svg data-fig=\"hero\"></svg>` under the question (NOTES 3 \"Opening illustration\")")
+    if not re.search(rf"^> {OPENING}", text, re.M):
+        L.warn("lesson.md", 3, "no motivating question (`> **Miksi** ...` or `> **Mikä** ...`) like the gold lesson")
+    if not re.search(rf'^> {OPENING}[^\n]*\n\n<svg\b[^>]*data-fig="hero"', text, re.M):   # every chapter opens with one (teacher 2026-10-29)
+        L.err("lesson.md", 3, "no opening illustration right under the opening question: draw it with H.hero(...) (scripts/herolib.py) in figures.py and place `<svg data-fig=\"hero\"></svg>` under the question (NOTES 3 \"Opening illustration\")")
     for h in ("Ydinajatus", "Kaava", "Esimerkki", "Yleinen virhekäsitys", "Tiivistelmä"):
         if not re.search(rf"^## {h}", text, re.M): L.warn("lesson.md", 1, f"no '## {h}' section (gold structure)")
     if "$$" not in text and "```latex" not in text and "```kaavat" not in text:
