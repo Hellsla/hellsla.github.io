@@ -1,13 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 591f9a65f25c12c9
+CONTENT-HASH: 149b06e5f10ef5a0
 
 ## Blocking
 None.
 
 ## Polish
-1. `lessons/units/fy14-plasma/figures.py` (`ionisation`, right box): the electron at (577, 158) is now 19 units from its proton, the same distance as the bound electrons in the gas box (19). Its arrow shows that it moves away, so the picture is not wrong, but a clearer one moves the third proton left, for example from x = 560 to x = 545, and keeps the electron at x = 577.
+1. unit.md line 15 (and figures.py, ionisation): the aria-label says that red protons and blue electrons "move separately in all directions", but only the electrons have arrows. Say "blue electrons, with arrows, move separately from the red protons".
+2. inquiry.json line 271: "a neon sign is cooler still" holds for the gas, not for its electrons. Say "the gas in a neon sign is cooler still".
 
 ## Checked
-Delta review of the changed figures only (commit 81d865dcc against b3e991052) and the aria-label and text beside them; the rest of the unit was not judged again. The picture was looked at as a file, not on the built page, so the placement of the labels on it was not checked.
+This was a full review of the whole unit. After the full review the fix of its one blocking finding was checked (commit 740b42750): the sorting task now asks "a plasma or not?", the options are "a plasma" and "not a plasma", every item's answer is one of them and is right, and the old wording is left nowhere in the unit.
+The later wording change (commit fea84ee30) was checked too: "250 000 times fewer ions than air has molecules" is right (2.5e25 : 1.0e20) and compares the same things as the data task; teacher.md now names the headline task, and its grading points match that task's criteria and model answer.
+unit.json, unit.md, inquiry.json, teacher.md and figures.py read in full; the page built from a copy in the scratch folder, figures rendered and viewed at 900 px, no page errors or KaTeX errors.
+Recomputed: 4.14e5 Pa and ratio 4.09; 2.07e5 Pa (error task); Sun's n 1.22e32 and pressure ratio 6.4e10; air 2.50e25 per m3 and ratio 2.5e5; temperature ratio 5.1e5; 1 keV = 1.16e7 K; tau_E 2.0 s and mistakes 1.72e-7 and 0.5; 0.60 MW/m3; the deuteron's path in 2 s (2400 km); 60 MJ : 30 MW; the latitude difference (1080 km). Every option, feedback, model answer and criterion. Pressure figure: bar lengths against log p. Aurora lines against Wikipedia.
 
-Figure `ionisation` (inline SVG rendered and looked at; coordinates read). Six protons and six electrons, so the box is neutral as the label says. All six electron arrows lie inside the box and none points at a proton; the closest (from (540, 195)) passes beside its proton. The arrows point in six different directions, which fits "move separately in all directions". The protons have no arrows: a fair simplification, since they are much slower. The gas and ionisation boxes did not change. The aria-label and the text beside the figure still match.
+## Not checked
+The Finnish Meteorological Institute's aurora frequencies (host blocked). The Wurzel and Hsu, ITER and CIEMAT pages were not opened; their values agree with what I know.
