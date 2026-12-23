@@ -108,10 +108,11 @@ def _la_lampeneminen(f):
 
 
 def _la_sulaminen(f):
-    f.rect(16, 24, 30, 30, "#d0ebff", INK, 2, 3); f.line(22, 32, 30, 28, WHITE, 2, cap="round")
-    _arr(f, 52, 40, 76, 40, HEAT, "force"); _t(f, 64, 28, r"Q", HEAT, "middle", 8)
+    _arr(f, 4, 40, 32, 40, HEAT, "force"); _t(f, 16, 28, r"Q", HEAT, "middle", 8)                  # the heat goes into the ice
+    f.rect(32, 25, 30, 30, "#d0ebff", INK, 2, 3); f.line(38, 33, 46, 29, WHITE, 2, cap="round")
+    _arr(f, 66, 40, 80, 40, MUTED, "motion")                                                       # the change: ice to water
     f.path("M84,54 Q100,40 122,48 Q136,52 128,56 L88,58 Z", "#a5d8ff", INK, 2)
-    _t(f, 32, 62, r"m", INK, "middle", 8)
+    _t(f, 47, 63, r"m", INK, "middle", 8)
 
 
 def _la_kiehuminen(f):
