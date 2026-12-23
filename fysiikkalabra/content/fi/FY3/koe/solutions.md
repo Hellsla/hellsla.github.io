@@ -286,7 +286,7 @@ U:n muotoinen mutka joustaa: sen sakarat taipuvat hieman, joten pituuden muutos 
 **Sijoitus:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35\,\text{m} \approx 325\,000\,\text{Pa}$
 
 $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
-**Vastaus:** Paine mäen kohdalla on noin $325\,\text{kPa}$ eli noin puolet pumppaamon paineesta. Tulos on kolmen merkitsevän numeron tarkkuudella, koska paineet on annettu kolmella.
+**Vastaus:** Paine mäen kohdalla on noin $320\,\text{kPa}$ eli noin puolet pumppaamon paineesta. Korkeus $35\,\text{m}$ voi poiketa $0{,}5\,\text{m}$, mikä vastaa noin $5\,\text{kPa}$:n epävarmuutta. Siksi tulos annetaan kahdella merkitsevällä numerolla.
 **Järkevyys:** Jokainen $10\,\text{m}$ korkeutta pienentää painetta noin $93\,\text{kPa}$, joten $35\,\text{m}$ vastaa noin $325\,\text{kPa}$. Paine on yhä selvästi suurempi kuin $169\,\text{kPa}$, joten vesi ei kiehu.
 
 ### d)

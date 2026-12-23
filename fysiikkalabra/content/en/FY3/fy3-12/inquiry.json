@@ -208,7 +208,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Return to your predictions",
-      "prompt": "Compare your predictions with the two tables and the model of energy balance. Then return to the question at the start: how can the atmosphere keep the ground warmer, even though it does not produce energy itself? Why does the frost get less harsh on a cloudy night than on a clear one?",
+      "prompt": "Compare your predictions with the two tables and the model of energy balance. Then return to the question at the start: how can the atmosphere keep the ground warmer, even though it does not produce energy itself? Why does the frost not get as harsh on a cloudy night as on a clear one?",
       "predictions": [
         "pred-1",
         "pred-2"

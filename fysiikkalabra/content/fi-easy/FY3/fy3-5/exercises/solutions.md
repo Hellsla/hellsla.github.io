@@ -67,7 +67,7 @@
 **Muunnokset:** $P = 2{,}0\,\text{kW} = 2000\,\text{W}$, jolloin $Pt$ tulee jouleina. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $Pt = 2000\,\text{W} \cdot 90\,\text{s} = 180\,000\,\text{J} = 180\,\text{kJ}$. Siis $\Delta U = 180\,\text{kJ} - 20\,\text{kJ} + 0 = 160\,\text{kJ}$
 **Vastaus:** $160\,\text{kJ}$, kaksi merkitsevää numeroa. Erotus $180\,\text{kJ} - 20\,\text{kJ}$ tunnetaan kymmenen kilojoulen tarkkuudella, koska lämpö $20\,\text{kJ}$ on annettu vain niin tarkasti.
-**Järkevyys:** Veteen jää $\tfrac{160}{180} \approx 89\,\%$ vastuksen energiasta. Vain pieni osa karkaa kuoren läpi, mikä sopii hyvin eristettyyn keittimeen. Karkea arvio: $2\,\text{kW}$ kahden minuutin ajan olisi $240\,\text{kJ}$. Aika $90\,\text{s}$ on noin kolme neljäsosaa siitä, eli $180\,\text{kJ}$.
+**Järkevyys:** Veteen jää $\tfrac{160}{180} \approx 89\,\%$ vastuksen energiasta. Vain pieni osa karkaa kuoren läpi, mikä sopii hyvin eristettyyn keittimeen. Karkea arvio: $2\,\text{kW}$ kahden minuutin ajan olisi $240\,\text{kJ}$. Ajassa $90\,\text{s}$ tulee noin kolme neljäsosaa siitä, eli $180\,\text{kJ}$.
 
 ## fy3-5-L2-03
 **Annettu:** systeemi on höyry; $W = -2{,}0\,\text{kJ}$ (höyry tekee työtä), $\Delta U = -1{,}2\,\text{kJ}$

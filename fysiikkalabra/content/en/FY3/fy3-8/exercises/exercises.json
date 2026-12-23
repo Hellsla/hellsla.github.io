@@ -364,7 +364,7 @@
         },
         {
           "text": "The change in length depends only on the material, $\\Delta l = \\alpha \\Delta T$, not on the length of the line.",
-          "feedback": "The unit gives it away: $\\tfrac{1}{\\text{K}} \\cdot \\text{K}$ is not a metre."
+          "feedback": "The unit gives it away: $\\tfrac{1}{\\text{K}} \\cdot \\text{K}$ is not a metre. A longer line lengthens more."
         },
         {
           "text": "The temperature difference is converted to kelvins by adding $273$: $\\Delta T = 313\\,\\text{K}$.",

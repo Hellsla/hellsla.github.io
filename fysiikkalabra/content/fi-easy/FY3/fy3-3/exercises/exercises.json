@@ -113,7 +113,7 @@
     {
       "id": "fy3-3-L1-09",
       "level": 1,
-      "text": "Suljetun jäykän astian kaasun paine on suoraan verrannollinen kelvinlämpötilaan: $p = c\\,T$. Paine annetaan kilopascaleina ja lämpötila kelvineinä. Vakio $c$ on luku, jolla lämpötila kerrotaan, jotta saadaan paine.\n\nMikä on vakion $c$ yksikkö?",
+      "text": "Suljetun jäykän astian kaasun paine on suoraan verrannollinen kelvinlämpötilaan: $p = c\\,T$. Paine annetaan kilopascaleina ja lämpötila kelvineinä. Vakio $c$ on kerroin, jolla lämpötila kerrotaan, jotta saadaan paine.\n\nMikä on vakion $c$ yksikkö?",
       "kind": [
         "concept"
       ],

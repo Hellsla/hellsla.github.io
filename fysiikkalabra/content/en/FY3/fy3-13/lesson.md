@@ -34,7 +34,7 @@ You extend the line beyond the measurement range towards colder temperatures unt
 ```pysahdy
 Why is the temperature where the line meets zero pressure only an estimate of absolute zero?
 ---
-It comes from extrapolation, a region where nothing has been measured, and a real gas liquefies before that point. The extension is a model.
+It comes from extrapolation into a region where nothing has been measured, and a real gas liquefies before that point. The extension is a model.
 ```
 
 ## Formula: Temperature at zero pressure
@@ -42,7 +42,7 @@ Within the measurement range, the pressure of a gas is a linear function of temp
 ```latex
 p = p_0 + k\theta
 ```
-where $p$ is the pressure (kPa), $p_0$ is the pressure of the line at $0\,{}^\circ\text{C}$ (kPa), $k$ is the slope of the line (kPa/°C) and $\theta$ is the temperature in degrees Celsius. You calculate the slope from two points read far apart from the drawn line:
+where $p$ is the pressure (kPa), $p_0$ is the pressure of the line at $0\,{}^\circ\text{C}$ (kPa), $k$ is the slope of the line (kPa/°C) and $\theta$ is the temperature in degrees Celsius. You calculate the slope from two points read from the drawn line far apart from each other:
 ```latex
 k = \frac{p_2 - p_1}{\theta_2 - \theta_1}
 ```

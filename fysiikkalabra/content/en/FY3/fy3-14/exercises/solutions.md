@@ -264,7 +264,7 @@ $Q_\text{i} = 334\,000\,\tfrac{\text{J}}{\text{kg}} \cdot 0.080\,\text{kg}$
 
 $Q_\text{i} = 26\,720\,\text{J} \approx 27\,\text{kJ}$
 
-Statements 1, 3 and 4 are true. Because $Q_\text{w} < Q_\text{i}$, not all the ice melts. The mass of the melted ice is $m_\text{m} = \dfrac{Q_\text{w}}{s}$, that is $m_\text{m} = 0.056\,\text{kg}$, and about $24\,\text{g}$ of ice is left. There are ice and water together in the container, so the temperature is $0\,{}^\circ\text{C}$.
+Statements 1, 3 and 4 are true. Because $Q_\text{w} < Q_\text{i}$, not all the ice melts. The mass of the melted ice is $m_\text{melt} = \dfrac{Q_\text{w}}{s}$, that is $m_\text{melt} = 0.056\,\text{kg}$, and about $24\,\text{g}$ of ice is left. There are ice and water together in the container, so the temperature is $0\,{}^\circ\text{C}$.
 
 Statement 2 is false: it is not the comparison of the masses that decides the melting but the comparison of the quantities of heat. Statement 5 is false: the average $\tfrac{18 + 0}{2}\,{}^\circ\text{C} = 9\,{}^\circ\text{C}$ would forget the latent heat of fusion, and the temperature of the final state is $0\,{}^\circ\text{C}$.
 

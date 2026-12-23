@@ -379,7 +379,7 @@
       "tolerance": 0.02,
       "hints": [
         "Kuinka paljon paine muuttuu, kun lämpötila nousee yhden celsiusasteen?",
-        "Kulmakerroin on $k = \\dfrac{\\Delta p}{\\Delta \\theta}$, Paine on nolla, kun se on pienentynyt arvosta 100 nollaan: $\\theta_0 = 27\\,\\text{°C} - \\dfrac{100}{k}$.",
+        "Kulmakerroin on $k = \\dfrac{\\Delta p}{\\Delta \\theta}$. Paine on nolla, kun se on pienentynyt arvosta 100 nollaan: $\\theta_0 = 27\\,\\text{°C} - \\dfrac{100}{k}$.",
         "$k = \\dfrac{150 - 50}{177\\,\\text{°C} - (-123\\,\\text{°C})} = \\dfrac{100}{300\\,\\text{°C}}$, joten 100 yksikön pudotukseen tarvitaan $300\\,{}^\\circ\\text{C}$."
       ],
       "mistakes": [

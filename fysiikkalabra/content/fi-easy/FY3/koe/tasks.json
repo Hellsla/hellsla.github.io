@@ -684,7 +684,7 @@
      "points": 4,
      "text": "Verkko ulottuu mäelle. Mäen kohdalla putki on $35\\,\\text{m}$ pumppaamoa ylempänä. Kuinka suuri on veden paine siellä, kun vesi on levossa?",
      "answer": {
-      "value": 325,
+      "value": 320,
       "unit": "kPa",
       "tolerance": 0.02
      },
@@ -1063,7 +1063,7 @@
      "id": "e",
      "kind": "calc",
      "points": 4,
-     "text": "Naapuri väittää: ”Jos lämpöpumpun sähkö tuotetaan kivihiilellä lauhdevoimalaitoksessa, öljykattila olisi ilmastolle parempi.” Lauhdevoimalaitoksen hyötysuhde on $40\\,\\%$ ja öljykattilan $90\\,\\%$. Kun kivihiiltä palaa, vapautuu hiilidioksidia $94{,}6\\,\\text{g}$ jokaista polttoaineen energian megajoulea kohti. Kevyttä polttoöljyä palaessa vapautuu hiilidioksidia $74{,}1\\,\\text{g}$ jokaista megajoulea kohti. Vertaa vaihtoehtojen hiilidioksidipäästöjä yhtä talon saamaa lämmön megawattituntia kohti. Arvioi sen jälkeen väitettä.",
+     "text": "Naapuri väittää: ”Jos lämpöpumpun sähkö tuotetaan kivihiilellä lauhdevoimalaitoksessa, öljykattila olisi ilmastolle parempi.” Lauhdevoimalaitoksen hyötysuhde on $40\\,\\%$ ja öljykattilan $90\\,\\%$. Kun kivihiiltä palaa, vapautuu hiilidioksidia $94{,}6\\,\\text{g}$ jokaista polttoaineen energian megajoulea kohti. Kun kevyttä polttoöljyä palaa, vapautuu hiilidioksidia $74{,}1\\,\\text{g}$ jokaista megajoulea kohti. Vertaa vaihtoehtojen hiilidioksidipäästöjä yhtä talon saamaa lämmön megawattituntia kohti. Arvioi sen jälkeen väitettä.",
      "answer": [
       {
        "name": "pumppu",

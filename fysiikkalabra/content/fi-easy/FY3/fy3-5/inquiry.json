@@ -90,7 +90,7 @@
         },
         {
           "text": "Työntöjen määrä: hitaassa työnnössä hiukkaset ehtivät osua mäntään useammin, joten kaasu lämpenee enemmän.",
-          "feedback": "Hitaassa työnnössä osumia on enemmän, mutta jokainen osuma kiihdyttää hiukkasta vähemmän. Mallin lukemissa hidas työntö lämmitti vähemmän: $\\Delta T$ noin $37\\,\\text{K}$ ja $W = +13{,}1\\,\\text{J}$. Nopealla työnnöllä lämpötila nousi noin $53\\,\\text{K}$ ja työ $+19{,}1\\,\\text{J}$. Lämpötilan nousu seurasi työtä."
+          "feedback": "Hitaassa työnnössä osumia on enemmän, mutta jokainen osuma kiihdyttää hiukkasta vähemmän. Mallin lukemissa hidas työntö lämmitti vähemmän: $\\Delta T$ noin $37\\,\\text{K}$ ja $W = +13{,}1\\,\\text{J}$. Nopealla työnnöllä lämpötila nousi noin $53\\,\\text{K}$, ja työ oli $+19{,}1\\,\\text{J}$. Lämpötilan nousu seurasi työtä."
         },
         {
           "text": "Pelkkä työntömatka: matka on sama, joten työ ja lämpötilan nousu ovat täsmälleen samat.",

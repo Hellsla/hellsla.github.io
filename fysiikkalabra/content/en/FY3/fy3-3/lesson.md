@@ -10,7 +10,7 @@
 When you study a phenomenon, you separate the part of the world you are looking at from the rest. The separated part is the thermodynamic system, and everything outside it is the surroundings. The air in a bicycle tyre is an example of a system. If no matter can leave or enter the system, the system is closed. The state of a system is described by state variables: temperature, pressure and volume, and the amount of substance. Pressure is force per unit area; its unit is the pascal (Pa), and $1\,\text{kPa} = 1000\,\text{Pa}$. Pressure is studied in more detail later. When you change one state variable of a gas system, at least one of the others changes too.
 
 ```pysahdy
-The air in a bicycle tyre is the system. What is the surroundings then?
+The air in a bicycle tyre is the system. What are the surroundings then?
 ---
 The surroundings are everything outside the system, for example the tyre, the rim and the outside air.
 ```

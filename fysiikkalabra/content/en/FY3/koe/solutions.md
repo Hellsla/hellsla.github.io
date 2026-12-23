@@ -275,7 +275,7 @@ The total is about $250\,\text{kJ}$, about half of the food energy of a banana. 
 **Principle:** Thermal expansion changes the length of the pipe whenever the temperature of the water changes. If the change in length is prevented, large forces arise in the pipe.
 **Model answer:** The pipe becomes longer when it warms, in the case of part a already over a distance of $120$ metres by about $15\,\text{cm}$, and shorter again when it cools, for example when the temperature of the water is lowered for the summer or the network is repaired.
 
-A U-shaped bend is flexible: its arms bend slightly, so the change in length is not transferred to the supports and devices of the pipe. If the pipe were fixed rigidly straight, thermal expansion would create such large forces that the pipe could buckle at a bend or its supports and joints could break.
+A U-shaped bend is flexible: its arms bend slightly, so the change in length is not transferred to the supports and devices of the pipe. If the pipe were fixed rigidly straight, thermal expansion would create such large forces that the pipe could buckle into a bend or its supports and joints could break.
 
 ### c)
 **Given:** total pressure $p_1 = 650\,\text{kPa}$, $h = 35\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ and $g = 9.81\,\text{m/s}^2$
@@ -286,7 +286,7 @@ A U-shaped bend is flexible: its arms bend slightly, so the change in length is 
 **Substitution:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35\,\text{m} \approx 325\,000\,\text{Pa}$
 
 $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
-**Answer:** The pressure at the hill is about $325\,\text{kPa}$, about half of the pressure at the pumping station. The result is given to three significant figures, because the pressures are given with three.
+**Answer:** The pressure at the hill is about $320\,\text{kPa}$, about half of the pressure at the pumping station. The height $35\,\text{m}$ may be off by $0.5\,\text{m}$, which corresponds to an uncertainty of about $5\,\text{kPa}$. The result is therefore given to two significant figures.
 **Reasonableness:** Every $10\,\text{m}$ of height reduces the pressure by about $93\,\text{kPa}$, so $35\,\text{m}$ corresponds to about $325\,\text{kPa}$. The pressure is still clearly greater than $169\,\text{kPa}$, so the water does not boil.
 
 ### d)

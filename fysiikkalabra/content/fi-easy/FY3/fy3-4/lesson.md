@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Kun voima jakautuu pinnalle, sen vaikutus riippuu pinta-alasta eli siitä, kuinka suurelle alueelle voima jakautuu. Nastan terävä kärki uppoaa seinään. Sama voima ei jätä jälkeäkään nastan tylppään kantaan. Sukset kantavat hangella, mutta kengät uppoavat. Tätä kuvaava suure on paine. Paine on voima jaettuna sillä pinta-alalla, jolle voima jakautuu. Paineen yksikkö on pascal (Pa), ja $1\,\text{Pa} = 1\,\text{N/m}^2$. Pascal on pieni yksikkö. Siksi arjessa käytetään kilopascalia: $1\,\text{kPa} = 1000\,\text{Pa}$.
+Kun voima jakautuu pinnalle, sen vaikutus riippuu pinta-alasta eli siitä, kuinka suurelle alueelle voima jakautuu. Nastan terävä kärki uppoaa seinään. Jos tylppä kanta painaa seinää samalla voimalla, se ei jätä jälkeäkään. Sukset kantavat hangella, mutta kengät uppoavat. Tätä kuvaava suure on paine. Paine on voima jaettuna sillä pinta-alalla, jolle voima jakautuu. Paineen yksikkö on pascal (Pa), ja $1\,\text{Pa} = 1\,\text{N/m}^2$. Pascal on pieni yksikkö. Siksi arjessa käytetään kilopascalia: $1\,\text{kPa} = 1000\,\text{Pa}$.
 
 ```pysahdy
 Voima $60\,\text{N}$ kohdistuu pinta-alalle $2{,}0\,\text{cm}^2$. Kuinka suuri on paine?

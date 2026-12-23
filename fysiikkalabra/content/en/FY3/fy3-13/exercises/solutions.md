@@ -277,7 +277,7 @@ $$\begin{aligned} \Delta\theta &= \dfrac{1.0\,\text{kPa}}{0.3660\,\text{kPa}/{}^
 **Answer:** $-17.5\,{}^\circ\text{C}$ with an uncertainty of about $2.7\,{}^\circ\text{C}$, so the result is $-17.5 \pm 2.7\,{}^\circ\text{C}$. The limiting piece of data is the pressure difference $94.0 - 100.4 = -6.4\,\text{kPa}$ (two figures), so in its simplest form the result is $-17 \pm 3\,{}^\circ\text{C}$; the decimal is given so that the result matches the value in the answer field.
 **Model answer (c):** The temperature of the freezer is outside the calibrated range $0\ldots 100\,{}^\circ\text{C}$, so the line is extended beyond the measured range and the result is extrapolation, which assumes that the pressure stays linear.
 
-The extension is, however, only about $17.5\,{}^\circ\text{C}$ long, whereas in determining absolute zero the line is extended over $270\,{}^\circ\text{C}$. The uncertainty of the slope of the calibration line affects the result only over the length of the extension, so its effect is a few degrees.
+The extension is, however, only about $17.5\,{}^\circ\text{C}$ long, whereas in determining absolute zero the line is extended over $270\,{}^\circ\text{C}$. The uncertainty of the slope of the calibration line affects the result only over the length of the extension, so its effect is only a fraction of a degree.
 
 In addition, the temperature $-17.5\,{}^\circ\text{C}$ is far from the temperature at which air would begin to condense, so the linear model is reasonable.
 **Reasonableness:** The result is a typical freezer temperature. The intermediate point checks the line: $$\begin{aligned} &100.4\,\text{kPa} + 0.3660\,\tfrac{\text{kPa}}{{}^\circ\text{C}} \cdot 50\,{}^\circ\text{C} \\ &= 118.7\,\text{kPa} \end{aligned}$$, when the measured value is $118.6\,\text{kPa}$. In kelvins the temperature is $T = 273.15\,\text{K} - 17.49\,\text{K} = 255.66\,\text{K}$, and the ratio of the pressures $94.0:100.4 = 0.936$ is the same as the ratio of the temperatures $255.66:273.15 = 0.936$.
@@ -309,7 +309,7 @@ The result is reasonable: an increase of pressure with temperature suits a seale
 **Conversions:** No conversions are needed: $T_0$ is already in the table, and a temperature change is equal in kelvins and in degrees Celsius.
 **Substitution:** $\theta_0 = -273.15\,{}^\circ\text{C}$
 **Answer:** $$\begin{aligned} \theta_0 &= -273.15\,{}^\circ\text{C} \\ &\approx -273\,{}^\circ\text{C} \end{aligned}$$. The value $T_0 = 273.15\,\text{K}$ is from the MAFY table (unit conversions); the table value is defined to be exact, and an answer within about $\pm 4\,\%$ is accepted.
-**Reasonableness:** The result is of the same order as the values extrapolated from gas pressure measurements, about $-270\,{}^\circ\text{C}$. It is also far below the boiling point of liquid nitrogen, $-195.8\,{}^\circ\text{C}$: which fits, since liquid nitrogen can be cooled further.
+**Reasonableness:** The result is of the same order as the values extrapolated from gas pressure measurements, about $-270\,{}^\circ\text{C}$. It is also far below the boiling point of liquid nitrogen, $-195.8\,{}^\circ\text{C}$, which fits, since liquid nitrogen can be cooled further.
 
 The kelvin scale starts at absolute zero, so there is no negative kelvin temperature and no temperature colder than this.
 

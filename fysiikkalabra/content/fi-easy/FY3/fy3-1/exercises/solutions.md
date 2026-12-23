@@ -152,7 +152,7 @@ $$
 **Muunnokset:** Lukema $26\,\text{kg}$ on vain asteikon luku, ei massa. Voima newtoneina on $G = 26\,\text{kg} \cdot 9{,}81\,\text{m/s}^2$. Muita muunnoksia ei tarvita.
 **Sijoitus:** $m = \dfrac{26\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{3{,}71\,\text{m/s}^2} = \dfrac{255{,}06\,\text{N}}{3{,}71\,\text{m/s}^2} = 68{,}75\,\text{kg}$
 **Vastaus:** $69\,\text{kg}$, kaksi merkitsevää numeroa kuten lukemassa $26\,\text{kg}$.
-**Järkevyys:** Marsissa $g$ on $\dfrac{3{,}71}{9{,}81} \approx 0{,}38$ Maan arvosta, Siksi lukema on vain noin $0{,}38$-kertainen massaan verrattuna. Massan pitää olla noin $\dfrac{26\,\text{kg}}{0{,}38} \approx 69\,\text{kg}$. Massa on siis selvästi suurempi kuin lukema. Palautuslasku: $69\,\text{kg} \cdot 3{,}71\,\text{m/s}^2 \approx 256\,\text{N}$ ja $\dfrac{256\,\text{N}}{9{,}81\,\text{m/s}^2} \approx 26\,\text{kg}$.
+**Järkevyys:** Marsissa $g$ on $\dfrac{3{,}71}{9{,}81} \approx 0{,}38$ Maan arvosta. Siksi lukema on vain noin $0{,}38$-kertainen massaan verrattuna. Massan pitää olla noin $\dfrac{26\,\text{kg}}{0{,}38} \approx 69\,\text{kg}$. Massa on siis selvästi suurempi kuin lukema. Palautuslasku: $69\,\text{kg} \cdot 3{,}71\,\text{m/s}^2 \approx 256\,\text{N}$ ja $\dfrac{256\,\text{N}}{9{,}81\,\text{m/s}^2} \approx 26\,\text{kg}$.
 
 ## fy3-1-L1-06
 **Kysytty:** miten astronautin massa ja paino muuttuvat, kun hän siirtyy Maasta Kuuhun.
