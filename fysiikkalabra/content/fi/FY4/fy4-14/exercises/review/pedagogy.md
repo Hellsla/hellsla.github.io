@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d5b7456c5c45a07d
+CONTENT-HASH: e21bd85385305f9a
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi/FY4/fy4-14/lesson.md (Esimerkki, Kaava ratkaistuna): the worked example, as quoted in the packet's exercise brief, still draws the opened parachute's drag from the top surface ("yläpinnasta ylös"); L1-08 and L3-04 now draw it from below to the bottom face. Outside this part: align the lesson with the same drawing rule.
 
 ## Checked
-- Delta review.
-- L1-08 and L3-04: solution text and diagram code agree (drag from the top surface, weight from the centre).
-- Rendered both at 390 px: arrows told apart and legible, velocity and acceleration off the body.
-- The convention now matches the lesson's worked example; the earlier polish item is resolved.
+- Delta: L1-08 and L3-04 solution text and diagram code agree: drag from below, tip on the bottom face.
+- Rendered both diagrams with fbdspec (the packet's captures predate the edit): arrows run side by side, weight and drag are told apart, lengths match the values, velocity and acceleration are off the body.
+- The arrow convention now matches the set's other upward drag arrows.
 - Each diagram still precedes the equation; no answer changes.

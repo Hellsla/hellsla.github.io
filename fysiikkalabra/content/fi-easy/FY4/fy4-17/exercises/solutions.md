@@ -228,7 +228,7 @@ a 0
 **Kaava:** $\rho_\text{meri} V_\text{syrj} g = \rho_\text{jää} V g$, joten $V_\text{syrj} = \dfrac{\rho_\text{jää}}{\rho_\text{meri}} V$ ja $V_\text{yl} = V - V_\text{syrj}$
 **Muunnokset:** Tiheyksien suhde on yksikötön, joten muunnoksia ei tarvita.
 **Sijoitus:** $\dfrac{\rho_\text{jää}}{\rho_\text{meri}} = \dfrac{917}{1020} = 0{,}89902$ ja $V_\text{yl} = (1 - 0{,}89902) \cdot 1{,}00 \cdot 10^5\,\text{m}^3 = 10098\,\text{m}^3$
-**Vastaus:** $1{,}0 \cdot 10^4\,\text{m}^3$. Vastauksessa on kaksi merkitsevää numeroa. Meriveden tiheys tunnetaan kymmenien tarkkuudella, joten myös tiheyksien erotus $103\,\text{kg/m}^3$ tunnetaan vain kymmenien tarkkuudella.
+**Vastaus:** $1{,}01 \cdot 10^4\,\text{m}^3$. Vastauksessa on kolme merkitsevää numeroa, kuten tiheyksissä. Tiheyksien erotus $103\,\text{kg/m}^3$ on kolmen numeron tarkkuudella.
 **Järkevyys:** Jään tiheys on noin $90\,\%$ meriveden tiheydestä. Siksi noin $90\,\%$ jäävuoresta on veden alla ja noin $10\,\%$ eli noin $1 \cdot 10^4\,\text{m}^3$ pinnan yläpuolella. Tulos sopii siihen, että jäävuoresta näkyy vain pieni osa.
 
 ## fy4-17-L3-02

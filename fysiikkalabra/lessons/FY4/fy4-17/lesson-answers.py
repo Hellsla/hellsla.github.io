@@ -36,19 +36,19 @@ a["ex-Vs"] = m / 1000                                 # V_syrj = F_noste/(ρ g) 
 a["ex-frac"] = m / 1000 / L ** 3                      # V_syrj/V = 0,640
 a["ex-h"] = m / 1000 / L ** 2 * 100                   # submerged depth h = V_syrj/A = 0,0640 m = 6,40 cm
 # check-2 (numeric): a floating cube, m = 0,320 kg, V = 0,500 dm³ in water
-a["check2-Vs"] = 0.320 / 1000 * 1e6                   # V_syrj = m/ρ = 3,20·10⁻⁴ m³ = 320 cm³
-a["check2-mistake-V"] = 500                         # the whole volume
-a["check2-mistake-above"] = 500 - 320                 # the part above the surface 180 cm³
+a["check2-Vs"] = 0.320 / 1000 * 1000                  # V_syrj = m/ρ = 3,20·10⁻⁴ m³ = 0,320 dm³
+a["check2-mistake-V"] = 0.500                         # the whole volume
+a["check2-mistake-above"] = 0.500 - 0.320             # the part above the surface 0,180 dm³
 # check-3 (draw): an aluminium body of 100 cm³ hangs from a thread under water
 m3, V3 = 2700 * 100e-6, 100e-6
 a["check3-m"] = m3                                    # 0,270 kg
 a["check3-G"] = m3 * g                                # 2,649 N
 a["check3-Fn"] = 1000 * V3 * g                        # 0,981 N
 a["check3-T"] = m3 * g - 1000 * V3 * g                # 1,668 N
-# siirto: a rubber boat of 18,0 kg, 0,300 m³ can be pushed fully under water: the largest extra load
-a["siirto"] = 1000 * 0.300 - 18.0                     # 282 kg
+# siirto: a rubber boat of 12,0 kg, 0,300 m³ can be pushed fully under water: the largest extra load
+a["siirto"] = 1000 * 0.300 - 12.0                     # 288 kg
 a["siirto-mistake-noboat"] = 1000 * 0.300             # 300 kg: the boat's own mass forgotten
-a["siirto-mistake-boat"] = 18.0                       # the boat's mass alone
+a["siirto-mistake-boat"] = 12.0                       # the boat's mass alone
 # check-3 model figure and check-1 options use arbitrary force units only
 # Esimerkki Järkevyys: ice cube floating: the share below the surface is ρ_k/ρ_n for any size
 a["ex-check-40"] = 0.64 * 10.0                        # 64 % of the 10,0 cm height is 6,40 cm

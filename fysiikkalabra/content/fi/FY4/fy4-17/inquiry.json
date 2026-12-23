@@ -526,8 +526,8 @@
       "title": "Sovella uuteen tilanteeseen",
       "fbd": "equations",
       "optional": true,
-      "prompt": "Täytettävän kumiveneen massa on $18{,}0\\,\\text{kg}$, ja sen koko tilavuus on $0{,}300\\,\\text{m}^3$. Vene on makeassa vedessä, ja se voi kellua korkeintaan niin, että koko vene on veden alla. Kuinka suuri lisäkuorman massa voi olla, kun vene pysyy kellumassa levossa? Vastaa kilogrammoina.",
-      "answer": 282.0,
+      "prompt": "Täytettävän kumiveneen massa on $12{,}0\\,\\text{kg}$, ja sen koko tilavuus on $0{,}300\\,\\text{m}^3$. Vene on makeassa vedessä, ja se voi kellua korkeintaan niin, että koko vene on veden alla. Kuinka suuri lisäkuorman massa voi olla, kun vene pysyy kellumassa levossa? Vastaa kilogrammoina.",
+      "answer": 288.0,
       "unit": "kg",
       "tolerance": 0.02,
       "hints": [
@@ -538,14 +538,14 @@
       "mistakes": [
         {
           "value": 300,
-          "feedback": "Tämä on koko syrjäytetyn veden massa. Siihen kuuluu veneen oma massa $18{,}0\\,\\text{kg}$, joten kuormalle jää vähemmän: $m_\\text{kuorma} = \\rho V - m_\\text{vene}$."
+          "feedback": "Tämä on koko syrjäytetyn veden massa. Siihen kuuluu veneen oma massa $12{,}0\\,\\text{kg}$, joten kuormalle jää vähemmän: $m_\\text{kuorma} = \\rho V - m_\\text{vene}$."
         },
         {
-          "value": 18,
+          "value": 12,
           "feedback": "Tämä on veneen oma massa. Kysytään lisäkuormaa, jonka vene voi kantaa oman massansa lisäksi: noste vastaa kokonaisuutta $\\rho V$."
         }
       ],
-      "solution": "**Annettu:** vene $m_\\text{vene} = 18{,}0\\,\\text{kg}$, tilavuus $V = 0{,}300\\,\\text{m}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin lisäkuorman massa $m_\\text{kuorma}$ yksikössä $\\text{kg}$\n\n**Periaate:** Valitaan kappaleeksi vene kuormineen. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kun vene kelluu levossa, kokonaisvoima on nolla, joten noste on yhtä suuri kuin paino. Noste on suurimmillaan, kun vene on kokonaan veden alla, koska se ei voi syrjäyttää enempää kuin koko tilavuutensa verran vettä.\n\n**Voimakuvio:** Vene kuormineen suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$ ja $G = (m_\\text{vene} + m_\\text{kuorma})g$. Enimmäisnoste on $F_\\text{noste} = \\rho V g$, joten $\\rho V g = (m_\\text{vene} + m_\\text{kuorma})g$ ja $m_\\text{kuorma} = \\rho V - m_\\text{vene}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Putoamiskiihtyvyys $g$ supistuu pois.\n\n**Sijoitus:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0{,}300\\,\\text{m}^3 = 300\\,\\text{kg}$ ja $m_\\text{kuorma} = 300\\,\\text{kg} - 18{,}0\\,\\text{kg} = 282\\,\\text{kg}$\n\n**Vastaus:** $282\\,\\text{kg}$, kolme merkitsevää numeroa kuten veneen massassa $18{,}0\\,\\text{kg}$ ja tilavuudessa $0{,}300\\,\\text{m}^3$.\n\n**Järkevyys:** Vesimäärän $0{,}300\\,\\text{m}^3$ massa on $300\\,\\text{kg}$, joten vene voi kantaa kuormaa lähes tuon verran. Veneen oma massa $18{,}0\\,\\text{kg}$ on pieni verrattuna siihen, joten tulos on vain vähän alle $300\\,\\text{kg}$."
+      "solution": "**Annettu:** vene $m_\\text{vene} = 12{,}0\\,\\text{kg}$, tilavuus $V = 0{,}300\\,\\text{m}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin lisäkuorman massa $m_\\text{kuorma}$ yksikössä $\\text{kg}$\n\n**Periaate:** Valitaan kappaleeksi vene kuormineen. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kun vene kelluu levossa, kokonaisvoima on nolla, joten noste on yhtä suuri kuin paino. Noste on suurimmillaan, kun vene on kokonaan veden alla, koska se ei voi syrjäyttää enempää kuin koko tilavuutensa verran vettä.\n\n**Voimakuvio:** Vene kuormineen suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$ ja $G = (m_\\text{vene} + m_\\text{kuorma})g$. Enimmäisnoste on $F_\\text{noste} = \\rho V g$, joten $\\rho V g = (m_\\text{vene} + m_\\text{kuorma})g$ ja $m_\\text{kuorma} = \\rho V - m_\\text{vene}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Putoamiskiihtyvyys $g$ supistuu pois.\n\n**Sijoitus:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0{,}300\\,\\text{m}^3 = 300\\,\\text{kg}$ ja $m_\\text{kuorma} = 300\\,\\text{kg} - 12{,}0\\,\\text{kg} = 288\\,\\text{kg}$\n\n**Vastaus:** $288\\,\\text{kg}$, kolme merkitsevää numeroa kuten veneen massassa $12{,}0\\,\\text{kg}$ ja tilavuudessa $0{,}300\\,\\text{m}^3$.\n\n**Järkevyys:** Vesimäärän $0{,}300\\,\\text{m}^3$ massa on $300\\,\\text{kg}$, joten vene voi kantaa kuormaa lähes tuon verran. Veneen oma massa $12{,}0\\,\\text{kg}$ on pieni verrattuna siihen, joten tulos on vain vähän alle $300\\,\\text{kg}$."
     },
     {
       "id": "tehtavat",
@@ -591,9 +591,9 @@
       "type": "numeric",
       "title": "2. Laskeminen",
       "fbd": "equations",
-      "prompt": "Puukuution massa on $0{,}320\\,\\text{kg}$ ja tilavuus $0{,}500\\,\\text{dm}^3$. Kuutio kelluu levossa vedessä. Kuinka suuri tilavuus kuutiosta on veden alla? Vastaa kuutiosenttimetreinä.",
-      "answer": 320.0,
-      "unit": "cm³",
+      "prompt": "Puukuution massa on $0{,}320\\,\\text{kg}$ ja tilavuus $0{,}500\\,\\text{dm}^3$. Kuutio kelluu levossa vedessä. Kuinka suuri tilavuus kuutiosta on veden alla? Vastaa kuutiodesimetreinä.",
+      "answer": 0.32,
+      "unit": "dm³",
       "tolerance": 0.02,
       "hints": [
         "Kuutio on levossa. Mikä on silloin kokonaisvoima, ja miten noste ja paino suhtautuvat toisiinsa?",
@@ -602,19 +602,15 @@
       ],
       "mistakes": [
         {
-          "value": 500,
+          "value": 0.5,
           "feedback": "Tämä on koko kuution tilavuus. Kuutio kelluu, joten vain osa siitä on veden alla: syrjäytetty tilavuus on pienempi kuin kuution tilavuus."
         },
         {
-          "value": 180,
+          "value": 0.18,
           "feedback": "Tämä on veden pinnan yläpuolella oleva osa, $V - V_\\text{syrj}$. Kysytään veden alla olevaa osaa."
-        },
-        {
-          "value": 0.32,
-          "feedback": "Lukuarvo $0{,}320$ on tilavuus kuutiodesimetreinä. Muuta se kuutiosenttimetreiksi: $1\\,\\text{dm}^3 = 1000\\,\\text{cm}^3$."
         }
       ],
-      "solution": "**Annettu:** $m = 0{,}320\\,\\text{kg}$, $V = 0{,}500\\,\\text{dm}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** syrjäytetty tilavuus $V_\\text{syrj}$ yksikössä $\\text{cm}^3$\n\n**Periaate:** Valitaan kappaleeksi kuutio. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kuutio kelluu levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin paino. Noste on Arkhimedeen lain mukaan syrjäytetyn veden paino.\n\n**Voimakuvio:** Kuutio suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$, $\\rho V_\\text{syrj} g = mg$ ja $V_\\text{syrj} = \\dfrac{m}{\\rho}$\n\n**Muunnokset:** $V_\\text{syrj}$ lasketaan kuutiometreinä ja muutetaan lopuksi kuutiosenttimetreiksi: $1\\,\\text{m}^3 = 10^{6}\\,\\text{cm}^3$.\n\n**Sijoitus:** $V_\\text{syrj} = \\dfrac{0{,}320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3{,}20 \\cdot 10^{-4}\\,\\text{m}^3 = 3{,}20 \\cdot 10^{-4} \\cdot 10^{6}\\,\\text{cm}^3 = 320\\,\\text{cm}^3$\n\n**Vastaus:** $320\\,\\text{cm}^3$, kolme merkitsevää numeroa kuten massassa $0{,}320\\,\\text{kg}$.\n\n**Järkevyys:** Kuution tiheys on $\\dfrac{0{,}320\\,\\text{kg}}{0{,}500\\,\\text{dm}^3} = 0{,}640\\,\\text{kg/dm}^3$, joten veden alla on $64{,}0\\,\\%$ kuutiosta, ja $64{,}0\\,\\%$ luvusta $0{,}500\\,\\text{dm}^3$ on $0{,}320\\,\\text{dm}^3 = 320\\,\\text{cm}^3$. Tulos on pienempi kuin koko tilavuus, kuten kelluvalla kappaleella pitää."
+      "solution": "**Annettu:** $m = 0{,}320\\,\\text{kg}$, $V = 0{,}500\\,\\text{dm}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** syrjäytetty tilavuus $V_\\text{syrj}$ yksikössä $\\text{dm}^3$\n\n**Periaate:** Valitaan kappaleeksi kuutio. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kuutio kelluu levossa, joten kokonaisvoima on nolla ja noste on yhtä suuri kuin paino. Noste on Arkhimedeen lain mukaan syrjäytetyn veden paino.\n\n**Voimakuvio:** Kuutio suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 3,139\nF_noste 3,139 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$, $\\rho V_\\text{syrj} g = mg$ ja $V_\\text{syrj} = \\dfrac{m}{\\rho}$\n\n**Muunnokset:** $V_\\text{syrj}$ lasketaan kuutiometreinä ja muutetaan lopuksi kuutiodesimetreiksi: $1\\,\\text{m}^3 = 1000\\,\\text{dm}^3$.\n\n**Sijoitus:** $V_\\text{syrj} = \\dfrac{0{,}320\\,\\text{kg}}{1000\\,\\text{kg/m}^3} = 3{,}20 \\cdot 10^{-4}\\,\\text{m}^3 = 3{,}20 \\cdot 10^{-4} \\cdot 1000\\,\\text{dm}^3 = 0{,}320\\,\\text{dm}^3$\n\n**Vastaus:** $0{,}320\\,\\text{dm}^3$, kolme merkitsevää numeroa kuten massassa $0{,}320\\,\\text{kg}$.\n\n**Järkevyys:** Kuution tiheys on $\\dfrac{0{,}320\\,\\text{kg}}{0{,}500\\,\\text{dm}^3} = 0{,}640\\,\\text{kg/dm}^3$, joten veden alla on $64{,}0\\,\\%$ kuutiosta, ja $64{,}0\\,\\%$ luvusta $0{,}500\\,\\text{dm}^3$ on $0{,}320\\,\\text{dm}^3$. Tulos on pienempi kuin koko tilavuus, kuten kelluvalla kappaleella pitää."
     },
     {
       "id": "check-3",

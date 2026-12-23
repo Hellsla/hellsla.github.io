@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Air resistance is included in the free-body diagram and the equation of motion as a qualitative force opposing the velocity: from the jumps in the simulation we see that the speed of a falling object settles at a terminal velocity when $F_\\text{v} = G$, that a heavier object has a greater terminal velocity and that when the parachute opens the net force points up even though the motion is down.",
   "learn": [
-    "explain with forces how the speed of a falling object changes and how mass and shape affect it.",
+    "explain why the speed of a falling object settles at a terminal velocity and how mass and shape affect it.",
     "draw the free-body diagram of a falling and a rising object when air resistance is not ignored.",
     "calculate the acceleration or the air resistance from the equation of motion, also when the net force points against the motion."
   ],
@@ -15,8 +15,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "A skydiver steps out of an aeroplane at a height of about four kilometres. The skydiver falls for almost a minute before the parachute opens.",
-      "question": "How does the skydiver's speed change during the fall, and which forces determine it?"
+      "text": "A skydiver steps out of an aeroplane at a height of about four kilometres. During the first seconds the speed grows quickly, but after about ten seconds the reading of the wrist computer almost stops growing and settles at about $200\\,\\text{km/h}$, although the skydiver still falls for tens of seconds. When the parachute opens, the speed decreases in a few seconds to below $20\\,\\text{km/h}$.",
+      "question": "Why does the speed stop growing, although the weight pulls the skydiver down all the time, and what happens to the forces when the parachute opens?"
     },
     {
       "id": "kertaus",
@@ -25,20 +25,20 @@
       "title": "Recap: net force and slowing down",
       "fbd": "identify",
       "optional": true,
-      "prompt": "A lift is moving downwards, and its speed decreases as it approaches a floor. In which direction does the net force on the lift point?",
+      "prompt": "The parachute has just opened. The skydiver is still moving downwards, but the velocity is decreasing. In which direction does the net force on the skydiver point?",
       "choices": [
         {
           "text": "Upwards, because the downward velocity is decreasing.",
           "correct": true,
-          "feedback": "Correct. In the chapter *Newton's second law* you learned that the net force and the acceleration point in the same direction. The lift slows down, so the acceleration points against the motion, that is, upwards. In this chapter the same reasoning is carried out for a skydiver."
+          "feedback": "Correct. In the chapter *Newton's second law* you learned that the net force and the acceleration point in the same direction. The skydiver slows down, so the acceleration points against the motion, that is, upwards. In this chapter you find out which force is then larger than the weight."
         },
         {
-          "text": "Downwards, in the direction of motion, because the lift is still moving downwards.",
+          "text": "Downwards, in the direction of motion, because the skydiver is still moving downwards.",
           "feedback": "Motion does not cause a force, and the net force does not always point in the direction of motion. If the net force pointed downwards, the downward velocity would grow. The velocity decreases, so the net force points upwards, against the motion."
         },
         {
-          "text": "The net force is zero, because the lift is still moving.",
-          "feedback": "If the net force were zero, the lift's velocity would not change. The velocity decreases, so the net force is not zero but points upwards."
+          "text": "The net force is zero, because the skydiver is still moving.",
+          "feedback": "If the net force were zero, the skydiver's velocity would not change. The velocity decreases, so the net force is not zero but points upwards."
         }
       ]
     },

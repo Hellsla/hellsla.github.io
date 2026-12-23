@@ -101,7 +101,7 @@ a ylös
 **Kaava:** Newtonin toinen laki $\Sigma F = ma$. Positiivinen suunta ylös: $N - mg = ma$, joten $a = \dfrac{N - mg}{m}$. Kun lukema on $L = \tfrac{N}{g}$, $N = Lg$ ja $a = g\left(\dfrac{L}{m} - 1\right)$
 **Muunnokset:** Lukema muutetaan tukivoimaksi kertomalla se luvulla $g$: $N = 66{,}5\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 652{,}4\,\text{N}$.
 **Sijoitus:** $a = 9{,}81\,\text{m/s}^2\cdot\left(\dfrac{66{,}5\,\text{kg}}{60{,}0\,\text{kg}} - 1\right) = 9{,}81\,\text{m/s}^2\cdot 0{,}10833 = 1{,}063\,\text{m/s}^2$
-**Vastaus:** $1{,}1\,\text{m/s}^2$ ylöspäin. Vastauksessa on kaksi merkitsevää numeroa, koska erotus $66{,}5\,\text{kg} - 60{,}0\,\text{kg} = 6{,}5\,\text{kg}$ tunnetaan kahdella numerolla.
+**Vastaus:** $1{,}06\,\text{m/s}^2$ ylöspäin. Vastauksessa on kolme merkitsevää numeroa, kuten lähtöarvoissa (massassa $60{,}0\,\text{kg}$ ja lukemassa $66{,}5\,\text{kg}$).
 **Järkevyys:** Lukema on noin $11\,\%$ suurempi kuin massa. Siksi kiihtyvyys on noin $11\,\%$ putoamiskiihtyvyydestä eli noin $1\,\text{m/s}^2$. Hissi joko lähtee ylös tai hidastaa alaspäin mennessään. Kummassakin kiihtyvyys osoittaa ylös.
 
 ## fy4-16-L2-02
@@ -315,7 +315,19 @@ komponentit G
 **Kysytty:** b) rinteen suurin pituus $L$ yksikössä $\text{m}$; c) nopeus $v$ rinteen juurella
 **Periaate:** Pulkka on alussa ja lopussa levossa. Siksi käytetään energiaperiaatetta koko matkalle. Potentiaalienergian väheneminen kuluu kitkan negatiiviseen työhön, ensin rinteessä ja sitten tasaisella. Tukivoima ei tee työtä. Rinteessä kitkavoima saadaan voimakuviosta, ja sen työ on $-\mu_1 mg\cos\alpha\cdot L$. Pidempi rinne antaisi enemmän vauhtia. Siksi suurimmalla sallitulla pituudella pulkka pysähtyy juuri $5{,}0\,\text{m}$ ennen aitaa.
 **Voimakuvio:** Piirrä rinteessä pulkka suorakulmiona rinteen suuntaisesti. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa suoraan alas. Tukivoima $\overline{N}$ osoittaa kohtisuoraan rinteestä ulos, ja $N = mg\cos\alpha$. Liukukitka $\overline{F}_\mu$ osoittaa rinnettä ylös. Tasaisella paino osoittaa alas ja tukivoima ylös, ja ne ovat yhtä pitkiä. Kitka osoittaa taaksepäin. Kitka on tasaisella suurempi, koska $\mu_2 > \mu_1$. Nopeutta ei piirretä voimaksi.
-<svg data-fig="fy4-16/kitka-tosi"></svg>
+```voimakuvio
+pinta -14
+G 100
+N 97,03
+F_mu 5,82 ylös
+a alas
+---
+pinta 0
+G 100
+N 100
+F_mu 15 vasen
+a vasen
+```
 **Kaava:** Energiaperiaate koko matkalle, nollataso tasaiselle: alussa $E_\text{alku} = mgh$, kun $h = L\sin\alpha$, ja lopussa levossa $E_\text{loppu} = 0$. Kitkan työ on $W_\mu = -F_\mu s$ ja $F_\mu = \mu N$: rinteessä $N = mg\cos\alpha$, tasaisella $N = mg$. Siis $E_\text{alku} + W_{\mu 1} + W_{\mu 2} = E_\text{loppu}$, eli $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &- \mu_2 mgd \\ &= 0 \end{aligned}$$, joten $L = \dfrac{\mu_2 d}{\sin\alpha - \mu_1\cos\alpha}$. Rinteen juurella $E_\text{alku} + W_{\mu 1} = E_\text{k}$, eli $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &= \tfrac12 mv^2 \end{aligned}$$, joten $v = \sqrt{2gL\left(\sin\alpha - \mu_1\cos\alpha\right)}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, ja kitkakertoimet ovat yksikköttömiä. Massa supistuu pois molemmista yhtälöistä.
 **Sijoitus:** Sulkulauseke on $\sin 14{,}0\,{}^\circ - 0{,}060\cdot\cos 14{,}0\,{}^\circ = 0{,}2419 - 0{,}0582 = 0{,}1837$, joten $L = \dfrac{0{,}150\cdot 20{,}0\,\text{m}}{0{,}1837} = 16{,}33\,\text{m}$. Juurella $v = \sqrt{2\cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}\cdot 16{,}33\,\text{m}\cdot 0{,}1837} = 7{,}67\,\text{m/s}$
@@ -370,13 +382,6 @@ Matka $80\,\text{m}$ korkeudelta $8{,}00\,\text{m}$ olisi mittausalueen ulkopuol
 **Kysytty:** hissin kiihtyvyyden suuruus $a$ yksikössä $\text{m/s}^2$
 **Periaate:** Ihmiseen vaikuttavat paino alas ja tukivoima ylös. Newtonin toisen lain mukaan niiden summa antaa kiihtyvyyden. Levyn lukema on yhtä suuri kuin paino vain silloin, kun hissi ei kiihdy. Siksi kiihtyvyys saadaan lukeman ja painon erotuksesta.
 **Kuvaajan lukeminen:** Alussa ja tasaisessa liikkeessä lukema on noin $589\,\text{N}$. Se on ihmisen paino. Hetkestä $9{,}0\,\text{s}$ alkaen lukema on ruudukkoviivalla $550\,\text{N}$. Se on painoa pienempi ja pysyy siinä noin hetkeen $12{,}2\,\text{s}$. Silloin kiihtyvyys osoittaa alas: ylöspäin liikkuva hissi hidastaa.
-**Voimakuvio:** Piirrä ihminen suorakulmioksi. Positiivinen suunta on ylös. Paino $\overline{G}$ osoittaa keskipisteestä alas. Levyn tukivoima $\overline{N}$ osoittaa alapinnasta ylös. Se on painoa lyhyempi. Kiihtyvyys osoittaa alas.
-```voimakuvio
-pinta 0
-G 588,6
-N 550
-a alas
-```
 **Kaava:** Newtonin toinen laki $\Sigma F = ma$. Positiivinen suunta ylös: $N - mg = ma$, joten $a = \dfrac{N - mg}{m}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = \dfrac{550\,\text{N} - 60{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{60{,}0\,\text{kg}} = \dfrac{550\,\text{N} - 588{,}6\,\text{N}}{60{,}0\,\text{kg}} = -0{,}643\,\text{m/s}^2$

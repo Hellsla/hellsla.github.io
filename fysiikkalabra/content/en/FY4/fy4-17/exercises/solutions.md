@@ -228,7 +228,7 @@ a 0
 **Formula:** $\rho_\text{sea} V_\text{disp} g = \rho_\text{ice} V g$, so $V_\text{disp} = \dfrac{\rho_\text{ice}}{\rho_\text{sea}} V$ and $V_\text{above} = V - V_\text{disp}$
 **Conversions:** The ratio of the densities has no unit, so no conversions are needed.
 **Substitution:** $\dfrac{\rho_\text{ice}}{\rho_\text{sea}} = \dfrac{917}{1020} = 0.89902$ and $V_\text{above} = (1 - 0.89902) \cdot 1.00 \cdot 10^5\,\text{m}^3 = 10098\,\text{m}^3$
-**Answer:** $1.0 \cdot 10^4\,\text{m}^3$, two significant figures, because the density of sea water, and so also the difference of the densities, $103\,\text{kg/m}^3$, is known to the nearest ten.
+**Answer:** $1.01 \cdot 10^4\,\text{m}^3$, three significant figures like the densities; the difference of the densities, $103\,\text{kg/m}^3$, is accurate to three figures.
 **Reasonableness:** The density of ice is about $90\,\%$ of the density of sea water, so about $90\,\%$ of the iceberg is under water and about $10\,\%$, that is, about $1 \cdot 10^4\,\text{m}^3$, above the surface. The result fits the fact that only a small part of an iceberg can be seen.
 
 ## fy4-17-L3-02

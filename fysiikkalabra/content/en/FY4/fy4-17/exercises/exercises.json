@@ -172,7 +172,7 @@
       "id": "fy4-17-L2-03",
       "level": 2,
       "text": "A cargo ship floats in sea water. The mass of the ship with its cargo is $5.00 \\cdot 10^3$ tonnes. The density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$ (MAFY). Draw the free-body diagram of the ship. How large a volume of water does the ship displace? Answer in cubic metres.",
-      "answer": 4900,
+      "answer": 4901.9607843137255,
       "unit": "m³",
       "tolerance": 0.02,
       "fbd": "equations"

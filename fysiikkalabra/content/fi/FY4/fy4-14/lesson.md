@@ -1,6 +1,6 @@
 # Ilmanvastus ja putoaminen ilmassa
 
-> **Mikä** määrää, kuinka nopeasti laskuvarjohyppääjä putoaa ennen varjon aukeamista?
+> **Miksi** laskuvarjohyppääjän nopeus lakkaa kasvamasta, vaikka paino vetää häntä alas koko pudotuksen ajan?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: korkealla peltojen, metsien ja järven yläpuolella kaksi laskuvarjohyppääjää. Vasemmalla ylempänä hyppääjä putoaa vatsa alaspäin kädet ja jalat levällään, ja hänen yläpuolellaan näkyvät ilmavirran viivat. Oikealla alempana toinen hyppääjä leijuu hitaasti avatun laskuvarjon alla. Taivaan yläreunassa lentokone, josta he hyppäsivät." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-14-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

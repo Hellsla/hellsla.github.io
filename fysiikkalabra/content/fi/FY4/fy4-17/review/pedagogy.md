@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 55daa0f123798dc6
+CONTENT-HASH: 037402b31dcf7c34
 
 ## Blocking
 (none)
@@ -8,7 +8,5 @@ CONTENT-HASH: 55daa0f123798dc6
 (none)
 
 ## Checked
-- Delta review (inquiry.json and lesson.md diffs read from git).
-- Siirto at 18,0 kg: prompt, answer 282 kg, mistake feedback and solution agree.
-- Check-2 in cm³: prompt, unit, mistakes (including a new one for answering 0,320) and solution with the conversion are followable.
-- Ydin figure at 390 px: the smaller aluminium body is clear beside the wood cube, labels and arrows legible; the description says it is smaller.
+- Delta: the wood-absorbs-water feedback now says plainly that in the model the cube takes in no water.
+- It still addresses the chosen misconception with the buoyancy and weight comparison.

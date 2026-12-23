@@ -172,7 +172,7 @@
       "id": "fy4-17-L2-03",
       "level": 2,
       "text": "Rahtilaiva kelluu merivedessä. Laivan massa lasteineen on $5{,}00 \\cdot 10^3$ tonnia. Meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$ (MAFY). Piirrä laivan voimakuvio. Kuinka suuren vesitilavuuden laiva syrjäyttää? Vastaa kuutiometreinä.",
-      "answer": 4900,
+      "answer": 4901.9607843137255,
       "unit": "m³",
       "tolerance": 0.02,
       "fbd": "equations"

@@ -29,7 +29,7 @@ a ylös
 **Conversions:** $2.10\,\text{kN} = 2.10\cdot 1000\,\text{N} = 2100\,\text{N}$; the result is changed back into kilonewtons at the end.
 **Substitution:** $\Sigma F = 2100\,\text{N} - 90.0\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 2100\,\text{N} - 882.9\,\text{N} = 1217.1\,\text{N} \approx 1.22\,\text{kN}$
 **Answer:** $1.22\,\text{kN}$ upwards, three significant figures like the mass $90.0\,\text{kg}$ and the air resistance $2.10\,\text{kN}$.
-**Reasonableness:** The air resistance is about $2.4$ times the weight $883\,\text{N}$, so a net upward force of about $1.4$ times the weight is left, about $1.2\,\text{kN}$. The net force points up although the skydiver moves down, so the skydiver slows down.
+**Reasonableness:** The air resistance is about $2.4$ times the weight $883\,\text{N}$, so about $1.4$ weights are left upwards, about $1.2\,\text{kN}$. The net force points up although the skydiver moves down, so the skydiver slows down.
 
 ## fy4-16-L1-03
 **Given:** height difference $h = 3.20\,\text{m}$, initial speed $v_1 = 0$, friction and air resistance are ignored; $g = 9.81\,\text{m/s}^2$
@@ -107,7 +107,7 @@ a ylös
 **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$. When the reading is $L = \tfrac{N}{g}$, $N = Lg$ and $a = g\left(\dfrac{L}{m} - 1\right)$
 **Conversions:** The reading is changed into the normal force by multiplying by $g$: $N = 66.5\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 652.4\,\text{N}$.
 **Substitution:** $a = 9.81\,\text{m/s}^2\cdot\left(\dfrac{66.5\,\text{kg}}{60.0\,\text{kg}} - 1\right) = 9.81\,\text{m/s}^2\cdot 0.10833 = 1.063\,\text{m/s}^2$
-**Answer:** $1.1\,\text{m/s}^2$ upwards, two significant figures, because the difference $66.5\,\text{kg} - 60.0\,\text{kg} = 6.5\,\text{kg}$ is known to two figures.
+**Answer:** $1.06\,\text{m/s}^2$ upwards, three significant figures like the mass $60.0\,\text{kg}$ and the reading $66.5\,\text{kg}$.
 **Reasonableness:** The reading is about $11\,\%$ larger than the mass, so the acceleration is about $11\,\%$ of the acceleration of free fall, about $1\,\text{m/s}^2$. The lift either starts up or slows down while moving down: both give an acceleration pointing up.
 
 ## fy4-16-L2-02
@@ -387,7 +387,19 @@ A longer slope would give more speed, so at the maximum allowed length the sled 
 **Free-body diagram:** On the slope the sled as a rectangle along the slope: the weight $\overline{G}$ from the centre straight down, the normal force $\overline{N}$ perpendicularly out of the slope, $N = mg\cos\alpha$, and the sliding friction $\overline{F}_\mu$ up the slope.
 
 On the flat the weight down, the normal force up, equally long, and the friction backwards, and the friction is larger there because $\mu_2 > \mu_1$. The velocity is not drawn as a force.
-<svg data-fig="fy4-16/kitka-tosi"></svg>
+```voimakuvio
+pinta -14
+G 100
+N 97,03
+F_mu 5,82 ylös
+a alas
+---
+pinta 0
+G 100
+N 100
+F_mu 15 vasen
+a vasen
+```
 **Formula:** Work-energy principle for the whole way, zero level at the flat: at the start $E_\text{initial} = mgh$ with $h = L\sin\alpha$, and at the end, at rest, $E_\text{final} = 0$. The work of friction is $W_\mu = -F_\mu s$ and $F_\mu = \mu N$: on the slope $N = mg\cos\alpha$, on the flat $N = mg$. So $E_\text{initial} + W_{\mu 1} + W_{\mu 2} = E_\text{final}$, that is $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &- \mu_2 mgd \\ &= 0 \end{aligned}$$, so $L = \dfrac{\mu_2 d}{\sin\alpha - \mu_1\cos\alpha}$. At the foot of the slope $E_\text{initial} + W_{\mu 1} = E_\text{k}$, that is $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &= \tfrac12 mv^2 \end{aligned}$$, so $v = \sqrt{2gL\left(\sin\alpha - \mu_1\cos\alpha\right)}$
 **Conversions:** The quantities are in SI units, and the coefficients of friction have no unit. The mass cancels in both equations.
 **Substitution:** The expression in the denominator is $\sin 14.0\,{}^\circ - 0.060\cdot\cos 14.0\,{}^\circ = 0.2419 - 0.0582 = 0.1837$, so $L = \dfrac{0.150\cdot 20.0\,\text{m}}{0.1837} = 16.33\,\text{m}$. At the foot $v = \sqrt{2\cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}\cdot 16.33\,\text{m}\cdot 0.1837} = 7.67\,\text{m/s}$
@@ -464,13 +476,6 @@ The result is reasonable: the ratio $h : x \approx 0.10$ is almost the same in e
 **Find:** the magnitude of the acceleration $a$ of the lift in $\text{m/s}^2$
 **Principle:** The weight acts on the person downwards and the normal force upwards, and by Newton's second law their sum gives the acceleration. In a lift the reading of the plate equals the weight only when the lift does not accelerate, so the acceleration comes from the difference between the reading and the weight.
 **Reading the graph:** At the start and at a steady speed the reading is about $589\,\text{N}$, the weight of the person. From $9.0\,\text{s}$ on the reading is on the grid line $550\,\text{N}$, smaller than the weight, and stays there until about $12.2\,\text{s}$. Then the acceleration points down: a lift moving up slows down.
-**Free-body diagram:** The person as a rectangle, positive direction up. The weight $\overline{G}$ down from the centre and the normal force $\overline{N}$ of the plate up from the bottom surface, shorter than the weight. The acceleration points down.
-```voimakuvio
-pinta 0
-G 588,6
-N 550
-a alas
-```
 **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $a = \dfrac{550\,\text{N} - 60.0\,\text{kg} \cdot 9.81\,\text{m/s}^2}{60.0\,\text{kg}} = \dfrac{550\,\text{N} - 588.6\,\text{N}}{60.0\,\text{kg}} = -0.643\,\text{m/s}^2$

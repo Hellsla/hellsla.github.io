@@ -1,6 +1,6 @@
 # Air resistance and falling through air
 
-> **What** determines how fast a skydiver falls before the parachute opens?
+> **Why** does a skydiver's speed stop increasing, even though the weight pulls the skydiver down throughout the whole fall?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: high above fields, forests and a lake, two skydivers. At the upper left a skydiver falls belly down with arms and legs spread, and lines of the airflow are seen above. At the lower right another skydiver floats slowly under an open parachute. At the top edge of the sky is the aeroplane they jumped from." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-14-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

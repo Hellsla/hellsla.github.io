@@ -127,7 +127,7 @@
       "text": "A student of mass $60.0\\,\\text{kg}$ stands on a bathroom scale in a lift. The scale measures the normal force and shows it in kilograms, that is, divides it by $9.81\\,\\text{m/s}^2$. For a moment the scale shows $66.5\\,\\text{kg}$. How large is the acceleration of the lift at this moment, and in which direction does it point?",
       "answer": 1.06275,
       "unit": "m/s²",
-      "tolerance": 0.04,
+      "tolerance": 0.02,
       "fbd": "equations"
     },
     {
@@ -368,7 +368,7 @@
       "figure": "fy4-16/hissi-kuvaaja",
       "answer": 0.6433,
       "unit": "m/s²",
-      "tolerance": 0.03,
+      "tolerance": 0.02,
       "mistakes": [
         {"value": 9.167, "feedback": "You divided the normal force by the mass. The weight also acts on the person: find the net force first."},
         {"value": 38.6, "feedback": "This is the net force. The question asks for the acceleration: which law connects the two?"}
@@ -452,7 +452,7 @@
       ],
       "answer": 2.205,
       "unit": "kN",
-      "tolerance": 0.02,
+      "tolerance": 0.03,
       "fbd": "equations",
       "data": {
         "caption": "Speed of the skydiver after the parachute opens",
