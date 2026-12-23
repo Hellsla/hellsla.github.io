@@ -1,7 +1,7 @@
 ## fy2-s1
 
 ### a)
-**Annettu:** tuulivoimalan nimellisteho $P_\text{n} = 5{,}0\,\text{MW}$, käyttöaste $k = 0{,}32$, vuoden pituus $t = 8760\,\text{h}$ ja kaupungin vuosikulutus $E = 380\,\text{GWh}$; vuosikulutus $E = 380\,\text{GWh}$ ja elinkaaren päästökertoimet: kivihiili $e = 820\,\text{g/kWh}$, maakaasu $490\,\text{g/kWh}$ ja tuulivoima maalla $11\,\text{g/kWh}$
+**Annettu:** tuulivoimalan nimellisteho $P_\text{n} = 5{,}0\,\text{MW}$, käyttöaste $k = 0{,}32$, vuoden pituus $t = 8760\,\text{h}$ ja kaupungin vuosikulutus $E = 380\,\text{GWh}$ ja elinkaaren päästökertoimet: kivihiili $e = 820\,\text{g/kWh}$, maakaasu $490\,\text{g/kWh}$ ja tuulivoima maalla $11\,\text{g/kWh}$
 **Kysytty:** tarvittavien tuulivoimaloiden määrä $N$; vuotuinen päästö $m$ kullakin tavalla ja päästön pieneneminen prosentteina kivihiileen verrattuna
 **Periaate:** *Voimaloiden määrä.* Tuulivoimala ei käy koko vuotta nimellisteholla, koska tuuli vaihtelee. Käyttöaste kertoo vuoden keskitehon: $P_\text{keski} = k \cdot P_\text{n}$. Teho vaihtelee, mutta vuoden energia on keskiteho kertaa aika. Kun yhden voimalan vuosienergia tiedetään, jaetaan kulutus sillä. Näin saadaan voimaloiden määrä. Määrä on kokonaisluku. Sen on oltava vähintään laskettu arvo.
 
@@ -210,7 +210,7 @@ m &= 820\,\tfrac{\text{g}}{\text{kWh}} \cdot 3000\,\text{kWh} \\ &= 2\,460\,000\
 \end{aligned}
 $$
 Ero on siis vain $\dfrac{33\,\text{kg}}{2460\,\text{kg}} \approx 1{,}3\,\%$ kivihiilen päästöstä. Lähteen 1 oma vaihteluväli on $7\text{–}56\,\tfrac{\text{g}}{\text{kWh}}$. Sillä tulos olisi $21\,\text{kg}\text{–}168\,\text{kg}$. Lähteen oma epävarmuus on siis suurempi kuin lähteiden välinen ero.
-Johtopäätös: ero lähteiden välillä ei muuta johtopäätöstä. Tuulivoiman päästö on moninkertaisesti pienempi kuin kivihiilen. Moninkertaisesti tarkoittaa tässä monta kertaa pienempi. Lähteiden ero ei siis vaikuta tuotantotapojen vertailuun. Se vaikuttaa vain siihen, voiko tuulivoimaa sanoa päästöttömäksi. Käytön aikana voi, koko elinkaarella ei.
+Johtopäätös: ero lähteiden välillä ei muuta johtopäätöstä. Tuulivoiman päästö on moninkertaisesti pienempi kuin kivihiilen. Moninkertaisesti pienempi tarkoittaa tässä, että päästö on vain pieni osa kivihiilen päästöstä. Lähteiden ero ei siis vaikuta tuotantotapojen vertailuun. Se vaikuttaa vain siihen, voiko tuulivoimaa sanoa päästöttömäksi. Käytön aikana voi, koko elinkaarella ei.
 
 ### Hyväksytään myös
 

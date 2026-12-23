@@ -7,7 +7,7 @@
 **Perustelu:** Jokaisessa pompussa osa pallon mekaanisesta energiasta muuttuu pallon ja lattian lämpöenergiaksi ja ääneksi. Energia ei häviä, mutta se muuttuu muotoon, josta pallo ei saa sitä takaisin liikkeeseen. Energian säilyminen ei vaadi, että pallo pomppaa yhtä korkealle; se vaatii, että kaikkien energiamuotojen summa pysyy samana.
 
 ### c)
-**Perustelu:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. Siten $15\,\text{Wh} = 15 \cdot 3600\,\text{J}$, mikä on $54\,000\,\text{J}$ eli $54\,\text{kJ}$. Vastaus $15\,\text{kJ}$ syntyy, jos wattitunti luullaan kilojouleksi.
+**Perustelu:** $1\,\text{Wh} = 1\,\text{W} \cdot 3600\,\text{s} = 3600\,\text{J}$. Siten $12\,\text{Wh} = 12 \cdot 3600\,\text{J}$, mikä on $43\,200\,\text{J} \approx 43\,\text{kJ}$. Vastaus $12\,\text{kJ}$ syntyy, jos wattitunti luullaan kilojouleksi.
 
 ### d)
 **Perustelu:** Energia on teho kertaa aika: LED-lamppu kuluttaa $5\,\text{W} \cdot 10\,\text{h} = 50\,\text{Wh}$ ja hehkulamppu $60\,\text{W} \cdot 1\,\text{h} = 60\,\text{Wh}$. Hehkulamppu kuluttaa enemmän, vaikka se palaa vain kymmenesosan ajasta. Pelkkä teho tai pelkkä aika ei ratkaise.

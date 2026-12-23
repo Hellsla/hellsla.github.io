@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3c9d072630bd7e68
+CONTENT-HASH: d72c54c7a93906c2
 
 ## Blocking
-- none
 
 ## Polish
-- exercises.json:331 and solutions.md:382 (fy2-3-L2-09) — "noin yhden kirkkaan lampun teho" is ambiguous next to the lesson's table, where a lamp (LED) is 8 W. A student could read it as 10 W. — Write "noin vanhan $100\,\text{W}$:n hehkulampun teho" (C).
+- exercises.json and solutions.md (fy2-3-L2-09) — carried: "noin yhden kirkkaan lampun teho" is ambiguous next to the lesson's 8 W LED lamp. — "noin vanhan $100\,\text{W}$:n hehkulampun teho" (C).
 
 ## Checked
-- Scope: only the changed definition of the order of magnitude in fy2-3-L2-09 was reviewed (a power of ten; a factor over 3 takes the next larger one). The rest of the set was not reviewed again; older Polish items are carried over.
-- L2-09: P = 10^7/86 400 = 116 W, factor 1.2 < 3 → 10^2 W, as keyed. Wrong options: 0.12 → 10^-1, 10 → 10^1, 6.9·10^3 → 10^4. Extremes 93…139 W stay 10^2.
-- The task's choices, feedback and its solution were read against the rule: no contradiction in any value or in the keyed answer.
+- Delta judged: the order-of-magnitude rule and the four reasons in L2-09, and the kettle comparison in the L1-08 solution. The rest was not reviewed again.
+- L2-09 recomputed: 10^7 J / 86 400 s = 116 W; factor 1,2 < 3, so 10^2 W = key. For 8…12 MJ: 93…139 W; 9,3 > 3 also gives 10^2 W.
+- Wrong options under the same rule: 0,12 W → 10^-1, 10 W → 10^1, 6,9·10^3 → 10^4. They agree with their feedback; one option is correct.
+- Reasons: exactly one is right (energy divided by the seconds in a day). Feedback numbers recomputed: 5,6·10^3 W and 8,6·10^11 J s.
+- L1-08: 3,6 MJ / 120 s = 30 kW, and 30 / 2 = 15 times the kettle. The old "kymmeniä kertoja" was too large.
