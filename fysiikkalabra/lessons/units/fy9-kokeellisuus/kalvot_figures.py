@@ -154,6 +154,8 @@ def hero():
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
     svg, n_walls = re.subn(r'(<rect x="0" y="0" width="1200" height="600" fill=")#\w+(")', r"\1none\2", mod.FIGURES["hero"]())
     assert n_walls == 1
+    svg, n_shade = re.subn(r'fill="url\(#[\w-]+-wall\)"', 'fill="none"', svg)
+    assert n_shade == 1
     return svg
 
 
