@@ -75,7 +75,7 @@
    "id": "simu",
    "title": "Siirtymät tasolle 2: mihin viivat tulevat?",
    "poster": "fy8-2/levels",
-   "notes": "Tila emissio, alempi taso 2; vaihda ylempää tasoa 3 → 6 ja kirjaa aallonpituudet. Sitten absorptio, alempi taso 1."
+   "notes": "Tila emissio, alempi taso 2; vaihda ylempää tasoa 3 → 6 ja kirjaa aallonpituudet."
   },
   {
    "type": "muistiinpano",
@@ -305,7 +305,7 @@
      "h": "b) Verrataan näkyvään alueeseen"
     },
     {
-     "p": "${n:lam_um:2}\\,\\mu\\text{m} > 750\\,\\text{nm}$: viiva on infrapunaa."
+     "p": "${n:lam_um:2}\\,\\mu\\text{m} > 750\\,\\text{nm}$: viiva on infrapunaa.", "f": "ir"
     },
     {
      "answer": "$\\lambda \\approx {n:lam_um:2}\\,\\mu\\text{m}$; viivaa ei näe."
@@ -314,7 +314,7 @@
    "right": [
     {
      "fig": "kalvo/ex-axis",
-     "f": false
+     "f": "ir"
     }
    ],
    "notes": "Elektronivoltit jouleiksi ennen sijoitusta. Järkevyys: pieni energiaero antaa pitkän aallonpituuden."

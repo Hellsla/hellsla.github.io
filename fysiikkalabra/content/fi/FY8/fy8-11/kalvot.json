@@ -65,7 +65,7 @@
        {"p": "**Säätösauvat** (esim. booria) absorboivat neutroneja: syvemmälle työnnettyinä $k$ pienenee."},
        {"p": "**Jäähdyte** (sama vesi) kuljettaa lämmön pois."}
      ],
-     "right": [{"fig": "fy8-11/reaktori", "crop": "20 20 560 340", "f": false}],
+     "right": [{"fig": "kalvo/reaktori", "crop": "20 20 560 360", "f": false}],
      "notes": "Viivästyneet neutronit (noin $0{,}65\\,\\%$) hidastavat muutoksia, joten säätö ehtii. Polttoaineessa uraani-235:tä on noin $3$–$5\\,\\%$, ydinaseissa noin $90\\,\\%$: kevytvesireaktori ei voi räjähtää kuin ydinase."},
 
     {"type": "muistiinpano", "id": "reaktioenergia", "title": "Reaktioenergia", "cols": "c46",

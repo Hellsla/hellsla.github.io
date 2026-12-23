@@ -237,11 +237,44 @@ FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) f
 
 
 def _tracks():
-    """The page's track figure without the pale panels and label tags."""
-    svg = PAGE.jaljet()
-    new = svg.replace('fill="#f6f1e6"', 'fill="none"').replace("background:#ffffff;", "")
-    assert new != svg
-    return new
+    """The page's track figure, each description under its own band and no pale panels."""
+    f = Fig("kal812-tr", 445, "Kaavakuva, ei mittakaavassa: kolme vaakasuoraa kudoskaistaa, joissa solut ovat vierekkäin. "
+            "Ylimmässä kaistassa alfahiukkanen kulkee vain muutaman solun matkan ja pysähtyy, ja sen rata on täynnä "
+            "ionipareja tiheästi vierekkäin. Keskimmäisessä beetahiukkanen eli elektroni kulkee mutkitellen koko kaistan läpi, "
+            "ja ionipareja on sen radalla harvakseltaan. Alimmassa gammafotoni kulkee suoraan kaistan läpi ja vuorovaikuttaa vain "
+            "kerran: se irrottaa elektronin, joka ionisoi lyhyellä matkalla muutaman molekyylin. Ionipari on piirretty "
+            "punaisena positiivisena ionina ja sinisenä elektronina.")
+    rows = ((ALPHA, r"\alpha", 70), (BETA, r"\beta", 190), (GAMMA, r"\gamma", 320))
+    for _, _, y in rows:                                     # tissue: a band of cells with nuclei
+        f.rect(70, y - 38, 500, 76, "none", RULE, 1.5, 8)
+        for i in range(8):
+            x = 70 + i * 62.5
+            if i: f.line(x, y - 38, x, y + 38, RULE, 1.5)
+            f.add(f'<ellipse cx="{n(x + 31)}" cy="{n(y + 14)}" rx="13" ry="9" fill="{RULE_LIGHT}" stroke="{MUTED}" stroke-width="1.5"/>')
+    for col, sym, y in rows:
+        f.tex(40, y, sym, "middle", col, size=30)
+    # alpha: short, straight, dense
+    f.line(70, 70, 205, 70, ALPHA, 4, cap="round")
+    for x in range(80, 202, 9): PAGE.ion_pair(f, x, 70 - 12 if (x // 9) % 2 else 70 + 12, 3)
+    f.circle(208, 70, 7, ALPHA, WHITE, 2)
+    f.tex(320, 128, r"\text{tiheä ionisaatio, lyhyt matka}", "middle", INK, w=480)
+    # beta: long, wiggly, sparse
+    pts = [(70 + 6 * i, 190 + 12 * math.sin(i / 5.3) + 6 * math.sin(i / 2.1)) for i in range(84)]
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts), stroke=BETA, w=3, extra='stroke-linecap="round"')
+    for i in (8, 22, 37, 51, 66, 80):
+        PAGE.ion_pair(f, pts[i][0], pts[i][1] - 16, 3)
+    f.tex(320, 248, r"\text{harva ionisaatio}", "middle", INK)
+    # gamma: passes, one interaction makes a fast electron that ionises a little
+    PAGE.photon(f, 70, 320, 584, 320, GAMMA, 3, 6, 14)
+    f.circle(300, 320, 7, HEAT_LIGHT, INK, 1.5)
+    sec = [(300, 320), (316, 336), (330, 343), (346, 350)]
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in sec), stroke=BETA, w=2.5)
+    for x, y in sec[1:]: PAGE.ion_pair(f, x + 4, y - 10, 2.6)
+    f.tex(320, 378, r"\text{harvoja vuorovaikutuksia}", "middle", INK)
+    # legend
+    PAGE.ion_pair(f, 160, 420, 3.5)
+    f.tex(174, 420, r"\text{ionipari: positiivinen ioni ja}\ e^-", "start", MUTED)
+    return f.svg()
 
 
 FIGURES["tracks"] = _tracks

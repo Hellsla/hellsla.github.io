@@ -215,21 +215,21 @@ def _laser_known():
 
 
 def push():
-    f = Fig("kal-push", 440, "Valo työntää pintaa: musta pinta absorboi fotonin, ja voima on P jaettuna c:llä; peili heijastaa fotonin, ja voima on kaksinkertainen.", size=34)
-    for y, mirror in ((110, False), (320, True)):
+    f = Fig("kal-push", 460, "Valo työntää pintaa: musta pinta absorboi fotonin, ja voima on P jaettuna c:llä; peili heijastaa fotonin, ja voima on kaksinkertainen.", size=34)
+    for y, mirror in ((110, False), (340, True)):
         f.rect(360, y - 80, 34, 160, ALUMINIUM if mirror else INK, INK, 3, 4)
         if mirror:
-            page.wavy(f, 60, y - 30, 356, y - 30, 40, 16, HOT, 5, 22)
-            page.wavy(f, 356, y + 36, 60, y + 36, 40, 16, HOT, 5, 22)
+            page.wavy(f, 60, y - 55, 356, y - 55, 40, 16, HOT, 5, 22)
+            page.wavy(f, 356, y - 10, 60, y - 10, 40, 16, HOT, 5, 22)
         else:
-            page.wavy(f, 60, y, 356, y, 40, 16, HOT, 5, 22)
+            page.wavy(f, 60, y - 35, 356, y - 35, 40, 16, HOT, 5, 22)
         length = 180 if mirror else 90
-        f.arrow(377, y, 398 + length, y, "#c92a2a", 9, 28)     # the force starts on the body it acts on
-        f.circle(377, y, 8, "#c92a2a")
-    f.tex(190, 40, r"\text{musta pinta}", "middle", INK, 34, 260)
-    f.tex(450, 62, r"\overline{F}", "middle", "#c92a2a", 44, 80)
-    f.tex(190, 242, r"\text{peili}", "middle", INK, 34, 200)
-    f.tex(500, 272, r"2\overline{F}", "middle", "#c92a2a", 44, 100)
+        f.arrow(360 - length, y + 45, 359, y + 45, "#c92a2a", 9, 28)     # a pushing force: its tip touches the lit face
+        f.circle(360, y + 45, 7, "#c92a2a")
+    f.tex(190, 30, r"\text{musta pinta}", "middle", INK, 34, 260)
+    f.tex(235, 155, r"\overline{F}", "middle", "#c92a2a", 44, 80)
+    f.tex(190, 236, r"\text{peili}", "middle", INK, 34, 200)
+    f.tex(125, 385, r"2\overline{F}", "middle", "#c92a2a", 44, 100)
     return f.svg()
 
 
