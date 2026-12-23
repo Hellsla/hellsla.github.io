@@ -327,7 +327,7 @@ $$\begin{aligned}
 t_2 &= \frac{8\,\text{h}}{7.943} \\
 &\approx 1.007\,\text{h}
 \end{aligned}$$
-**Answer:** $t_2 \approx 1.0\,\text{h}$ is the time of part c) with two significant figures, because the levels are given in whole decibels.
+**Answer:** $t_2 \approx 1.0\,\text{h}$. The time in part c) is given to two significant figures because the levels are given in whole decibels.
 
 a) The level is not proportional to the intensity $I$ but to its logarithm: an equal increase of the level always corresponds to an equal factor in the intensity.
 
@@ -335,7 +335,7 @@ That is why the intensities of the range of hearing, which grow by a factor of a
 
 b) An increase of $3\,\text{dB}$ about doubles the intensity (a factor of $2.0$), and an increase of $10\,\text{dB}$ makes it tenfold.
 
-c) At the level $85\,\text{dB}$ the employer must, according to the source, draw up a noise-control programme, hearing protectors must be used and the areas where such exposure can occur must be marked.
+c) When the exposure reaches or exceeds the upper action value of $85\,\text{dB}$, hearing protectors must be used. If the value is exceeded, the employer must also draw up a noise-control programme and mark the areas where such exposure can occur.
 
 The three values of the table are exposure levels of an eight-hour working day, because the energy dose of noise is always determined for a working day of eight hours.
 

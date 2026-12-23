@@ -462,9 +462,9 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. The mass of Mars from the orbit of its moon",
-      "prompt": "The moon of Mars, Phobos, orbits Mars in a nearly circular orbit of radius $9376\\,\\text{km}$, and its orbital period is $7\\,\\text{h}\\;39\\,\\text{min}$. Calculate the mass of Mars in kilograms. Write the power of ten with the e notation: for example, $5.00 \\cdot 10^{23}$ is written 5.00e23.",
-      "answer": 6.43e+23,
-      "unit": "kg",
+      "prompt": "The moon of Mars, Phobos, orbits Mars in a nearly circular orbit of radius $9376\\,\\text{km}$, and its orbital period is $7\\,\\text{h}\\;39\\,\\text{min}$. Calculate the mass of Mars. Give the answer in units of $10^{23}\\,\\text{kg}$.",
+      "answer": 6.43,
+      "unit": "10²³ kg",
       "tolerance": 0.02,
       "hints": [
         "Only the gravity of Mars acts on Phobos. Which equation says that the gravitational force is the net force of the circular motion?",
@@ -473,7 +473,7 @@
       ],
       "mistakes": [
         {
-          "value": 6.89e+23,
+          "value": 6.89,
           "feedback": "You wrote the orbital period as $7.39\\,\\text{h}$. The time $7\\,\\text{h}\\;39\\,\\text{min}$ is $7 \\cdot 3600\\,\\text{s} + 39 \\cdot 60\\,\\text{s} = 27\\,540\\,\\text{s}$."
         }
       ],

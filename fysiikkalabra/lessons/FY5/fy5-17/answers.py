@@ -42,7 +42,7 @@ _seg = [(300e3, 4000), (100e3, 1000), (20e3, 50)]     # tsunami over three stret
 a["fy5-17-L3-05"] = sum(s_ / math.sqrt(g * h_) for s_, h_ in _seg) / 60   # 3427 s = 57,1 min -> 57 min
 # Added: MAFY lookup (water 0 °C, 1402,4 m/s) and A-scan figure task (echoes B 50 µs, C 90 µs)
 a["fy5-17-L1-09"] = 1402.4 * 0.020 / 2                  # echo sounder under ice, 20 ms: d = 14,024 m -> 14,0 m
-a["fy5-17-L2-09"] = 1540 * 90e-6 / 2 * 100    # depth of the bone boundary C from the skin: echo at 90 µs -> 6,93 cm
+a["fy5-17-L2-09"] = 1540 * (90 - 20) * 1e-6 / 2 * 100   # gap in depth between boundaries A and C: echoes at 20 and 90 µs -> 5,39 cm
 # Added: source task on the Institute of Seismology's earthquake pages (teacher's FY5-A4), part c)
 _tS, _tP = 100 / 3.5, 100 / 6.0                         # 100 km at vS = 3,5 and vP = 6,0 km/s: 28,571 s and 16,667 s
 a["fy5-17-L2-10"] = _tS - _tP                           # Δt = 11,905 s -> 12 s (two figures, the speeds)

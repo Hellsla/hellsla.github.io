@@ -462,9 +462,9 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Marsin massa sen kuun radasta",
-      "prompt": "Marsin kuu Phobos kiertää Marsia lähes ympyrärataa. Radan säde on $9376\\,\\text{km}$ ja kiertoaika $7\\,\\text{h}\\;39\\,\\text{min}$. Laske Marsin massa kilogrammoina. Kirjoita kymmenen potenssi e-merkinnällä. Esimerkiksi $5{,}00 \\cdot 10^{23}$ kirjoitetaan 5,00e23.",
-      "answer": 6.43e+23,
-      "unit": "kg",
+      "prompt": "Marsin kuu Phobos kiertää Marsia lähes ympyrärataa. Radan säde on $9376\\,\\text{km}$ ja kiertoaika $7\\,\\text{h}\\;39\\,\\text{min}$. Laske Marsin massa. Anna vastaus yksikössä $10^{23}\\,\\text{kg}$.",
+      "answer": 6.43,
+      "unit": "10²³ kg",
       "tolerance": 0.02,
       "hints": [
         "Phobokseen vaikuttaa vain Marsin gravitaatio. Mikä yhtälö kertoo, että gravitaatiovoima on ympyräliikkeen kokonaisvoima?",
@@ -473,7 +473,7 @@
       ],
       "mistakes": [
         {
-          "value": 6.89e+23,
+          "value": 6.89,
           "feedback": "Kiertoaika on kirjoitettu muodossa $7{,}39\\,\\text{h}$. Aika $7\\,\\text{h}\\;39\\,\\text{min}$ on $7 \\cdot 3600\\,\\text{s} + 39 \\cdot 60\\,\\text{s} = 27\\,540\\,\\text{s}$."
         }
       ],

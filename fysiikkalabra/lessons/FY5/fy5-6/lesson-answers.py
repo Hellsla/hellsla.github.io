@@ -87,7 +87,7 @@ a["hst-v"] = 2 * math.pi * a["hst-r"] / T_hst         # 7,59 km/s: a little slow
 a["err-v"] = math.sqrt(mu / 420e3)                    # 30,8 km/s: far too fast
 # Check 2: the mass of Mars from Phobos (r = 9376 km, T = 7 h 39 min)
 T_ph = 7 * 3600 + 39 * 60                             # 27 540 s
-a["check-Mmars"] = 4 * math.pi ** 2 * 9.376e6 ** 3 / (gam * T_ph ** 2)   # 6,43·10²³ kg (published 6,42·10²³)
+a["check-Mmars"] = 4 * math.pi ** 2 * 9.376e6 ** 3 / (gam * T_ph ** 2) / 1e23   # 6,43 ·10²³ kg (published 6,42·10²³)
 a["check-Mmars-wrong-h"] = 4 * math.pi ** 2 * 9.376e6 ** 3 / (gam * (7.39 * 3600) ** 2)   # mistake: 7 h 39 min as 7,39 h: 6,90·10²³
 a["check-v-phobos"] = 2 * math.pi * 9.376e6 / T_ph    # 2,14 km/s
 # Exit ticket: speed at r = 7000 km

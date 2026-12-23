@@ -299,13 +299,13 @@ $$\begin{aligned}
 t_2 &= \frac{8\,\text{h}}{7{,}943} \\
 &\approx 1{,}007\,\text{h}
 \end{aligned}$$
-**Vastaus:** $t_2 \approx 1{,}0\,\text{h}$ on c-kohdan aika kahdella merkitsevällä numerolla, koska tasot on annettu kokonaisina desibeleinä.
+**Vastaus:** $t_2 \approx 1{,}0\,\text{h}$. C-kohdan aika annetaan kahden merkitsevän numeron tarkkuudella, koska tasot on annettu kokonaisina desibeleinä.
 
 a) Taso ei ole verrannollinen intensiteettiin $I$, vaan sen logaritmiin: yhtä suuri lisäys tasossa vastaa aina yhtä suurta kerrointa intensiteetissä. Siksi kuuloalueen intensiteetit, jotka kasvavat kuulokynnyksestä kipukynnykseen noin $10^{12}$-kertaisiksi, mahtuvat välille $0$–$120\,\text{dB}$.
 
 b) $3\,\text{dB}$:n lisäys noin kaksinkertaistaa intensiteetin (kerroin $2{,}0$), ja $10\,\text{dB}$:n lisäys kymmenkertaistaa sen.
 
-c) Tasolla $85\,\text{dB}$ työnantajan on aineiston mukaan laadittava meluntorjuntaohjelma, kuulonsuojaimia on käytettävä ja alueet, joilla tällaista altistumista voi esiintyä, on merkittävä.
+c) Kun altistus saavuttaa ylemmän toiminta-arvon $85\,\text{dB}$ tai ylittää sen, kuulonsuojaimia on käytettävä. Jos arvo ylittyy, työnantajan on lisäksi laadittava meluntorjuntaohjelma ja merkittävä alueet, joilla tällaista altistumista voi esiintyä.
 
 Taulukon kolme arvoa ovat kahdeksan tunnin työpäivän altistustasoja, koska melun energia-annos määritetään aina kahdeksan tunnin työpäivälle. Jos taso $94\,\text{dB}$ kestää koko työpäivän, päivän altistustaso on $94\,\text{dB(A)}$ eli $7\,\text{dB}$ raja-arvon $87\,\text{dB(A)}$ yläpuolella. Raja-arvo arvioidaan kuulonsuojaimen sisäpuolelta, joten suojainten olisi silloin vaimennettava korvaan tulevaa tasoa vähintään $7\,\text{dB}$.
 

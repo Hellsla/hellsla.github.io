@@ -252,15 +252,15 @@ The formula applies in the last section, because the wavelength is over $10\,\te
 **Reasonableness:** The echo travels $$1402.4\,\text{m/s} \cdot 0.020\,\text{s} = 28\,\text{m}$$, half of which is $14\,\text{m}$. With the tissue value $1540\,\text{m/s}$ the result would be $15.4\,\text{m}$, about $10\,\%$ too much, so using the value for the right medium matters.
 
 ## fy5-17-L2-09
-**Given:** from the figure the time of echo C, the speed of sound in tissue $v = 1540\,\text{m/s}$
-**Asked:** the depth $d$ of the bone surface below the skin, in centimetres
-**Principle:** The pulse travels from the probe on the skin to the boundary and back, so the distance travelled in the echo time is twice the depth.
-**Reading the graph:** Echo C is the tall peak at $t = 90\,\mu\text{s}$ on the time axis; it is read at the peak against the grid lines.
-**Formula:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
-**Conversions:** $90\,\mu\text{s} = 90 \cdot 10^{-6}\,\text{s}$; finally $1\,\text{m} = 100\,\text{cm}$.
-**Substitution:** $d = \dfrac{1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s}}{2} = 0.0693\,\text{m} = 6.93\,\text{cm}$
-**Answer:** $6.9\,\text{cm}$, two significant figures, because the time of the echo is read from the graph to about $1\,\mu\text{s}$.
-**Reasonableness:** The echo travels $$\begin{aligned} &1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s} \\ &= 13.9\,\text{cm} \end{aligned}$$, half of which is $6.9\,\text{cm}$. A femur lying about seven centimetres below the skin is sensible, deeper than the boundaries of echoes A and B.
+**Given:** from the figure the times of echoes A and C, the speed of sound in tissue $v = 1540\,\text{m/s}$
+**Asked:** the distance $d$ in depth between boundaries A and C, in centimetres
+**Principle:** The pulse travels from the probe to a boundary and back. In the time between echoes C and A the sound therefore travels the gap between the boundaries twice.
+**Reading the graph:** Echo A is at $t_\text{A} = 20\,\mu\text{s}$ on the time axis and echo C at $t_\text{C} = 90\,\mu\text{s}$; the times are read at the peaks against the grid lines.
+**Formula:** $$\begin{aligned} v &= \dfrac{s}{\Delta t} \\ s &= v\Delta t \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{v\Delta t}{2} \end{aligned}$$
+**Conversions:** $\Delta t = 90\,\mu\text{s} - 20\,\mu\text{s} = 70\,\mu\text{s} = 70 \cdot 10^{-6}\,\text{s}$; finally $1\,\text{m} = 100\,\text{cm}$.
+**Substitution:** $d = \dfrac{1540\,\text{m/s} \cdot 70 \cdot 10^{-6}\,\text{s}}{2} = 0.0539\,\text{m} = 5.39\,\text{cm}$
+**Answer:** $5.4\,\text{cm}$, two significant figures, because the times of the echoes are read from the graph to about $1\,\mu\text{s}$.
+**Reasonableness:** The depths from the figure are about $1.5\,\text{cm}$ for boundary A and about $6.9\,\text{cm}$ for boundary C, and their difference is about $5.4\,\text{cm}$. That is a sensible gap for the tissues of a thigh.
 
 ## fy5-17-L2-10
 **Given:** the time, place, depth and magnitude of the earthquake chosen from the source material (part a); $v_\text{P} = 6.0\,\text{km/s}$, $v_\text{S} = 3.5\,\text{km/s}$ and the distance $d = 100\,\text{km}$ (part c)
