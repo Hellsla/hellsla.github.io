@@ -88,6 +88,9 @@ pääkaavalle), `answer`, `symbols`, `list`, `fig`, `img`, `options`
 - Vastaukset ja ratkaisuvaiheet omina paljastusvaiheinaan: mitään vastausta ei näy ennen painallusta.
 - Simulaatiolle ei tehdä mitään: ohjaimet sovittuvat kehykseen (kutistuvat tai asettuvat kahteen palstaan), ja testi
   kaataa, jos ohjain jää kehyksen ulkopuolelle. Myös FY3:n luvun oma `sim.js` toimii.
+- Valokuvan tekijä ja lisenssi tulevat kalvolle itsestään (`photos.json`); kuvaa ilman tietoa ei hyväksytä. Luvun oma
+  piirretty aloituskuva ei ole valokuva.
+- Jos luvussa on yksi esimerkki, tunniste on "Esimerkki" ja "Ratkaisu" ilman numeroa (skripti poistaa numeron).
 - Simulaatio latautuu vasta kalvolla. Page Down ja Page Up toimivat myös, kun kohdistus on simulaatiossa.
 
 en ja fi-easy: sama rakenne tiedostoon `content/<kieli>/…/kalvot.json`; pilotti on vain suomeksi.
