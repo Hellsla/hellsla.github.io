@@ -158,6 +158,8 @@ new p5((p) => {
     c.fillStyle = gr; c.strokeStyle = r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
   }
 
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');
-  const fi = (x, d) => x.toFixed(d).replace('.', ',').replace('-', '−');   // Finnish decimal comma and minus sign
+  const SEP = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : ','; } catch (err) { return ','; } })();   // decimal sign of the page language
+  const TSEP = SEP === '.' ? '.' : '{,}';                                   // the same inside LaTeX
+  const tx = (x, d) => x.toFixed(d).replace('.', TSEP);
+  const fi = (x, d) => x.toFixed(d).replace('.', SEP).replace('-', '−');   // page decimal sign and minus sign
 });

@@ -184,9 +184,11 @@ new p5((p) => {
 
   // −40 °C blue, 120 °C red
   function tempColor(T) { return p.lerpColor(p.color(40, 100, 210), p.color(215, 50, 40), (T - T_MIN) / (T_MAX - T_MIN)); }
-  const fi = (x, d) => x.toFixed(d).replace('.', ',').replace('-', '−');                   // Finnish decimal comma and minus sign
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');
-  const fa = (a) => String(+(a * 1e6).toFixed(1)).replace('.', '{,}');                       // α in units of 10⁻⁶ 1/K
+  const SEP = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : ','; } catch (err) { return ','; } })();   // decimal sign of the page language
+  const TSEP = SEP === '.' ? '.' : '{,}';                                   // the same inside LaTeX
+  const fi = (x, d) => x.toFixed(d).replace('.', SEP).replace('-', '−');                   // page decimal sign and minus sign
+  const tx = (x, d) => x.toFixed(d).replace('.', TSEP);
+  const fa = (a) => String(+(a * 1e6).toFixed(1)).replace('.', TSEP);                       // α in units of 10⁻⁶ 1/K
   // three significant figures with an explicit sign
   const sgn = (x) => {
     if (x === 0) return '0';

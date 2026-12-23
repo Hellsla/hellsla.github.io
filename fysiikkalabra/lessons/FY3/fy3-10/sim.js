@@ -292,5 +292,7 @@ new p5((p) => {
     }
     return [100, 20];
   };
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');          // the same inside LaTeX
+  const SEP = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : ','; } catch (err) { return ','; } })();   // decimal sign of the page language
+  const TSEP = SEP === '.' ? '.' : '{,}';                                   // the same inside LaTeX
+  const tx = (x, d) => x.toFixed(d).replace('.', TSEP);          // the same inside LaTeX
 });

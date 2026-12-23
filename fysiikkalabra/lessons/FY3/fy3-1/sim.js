@@ -301,7 +301,8 @@ new p5((p) => {
     const g = p.drawingContext.createLinearGradient(x0, y0, x1, y1);
     stops.forEach(([o, c]) => g.addColorStop(o, c)); p.drawingContext.fillStyle = g;
   };
-  const fi = (x, d) => x.toFixed(d).replace('.', ',');         // Finnish decimal comma
+  const SEP = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : ','; } catch (err) { return ','; } })();   // decimal sign of the page language
+  const fi = (x, d) => x.toFixed(d).replace('.', SEP);         // page decimal sign
   // the page language's decimal sign (lang "format.decimal"): a comma on the Finnish pages, a point on the English one
   const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
   const tx = (x, d) => x.toFixed(d).replace('.', DEC);         // a number inside LaTeX

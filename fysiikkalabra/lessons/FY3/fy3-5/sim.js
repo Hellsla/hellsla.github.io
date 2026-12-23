@@ -320,6 +320,7 @@ new p5((p) => {
   const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
   const tx = (x, d) => x.toFixed(d).replace('.', DEC);                                         // decimal sign inside LaTeX
   const txs = (x, d) => { const s = tx(Math.abs(x) < 0.5 * 10 ** -d ? 0 : x, d); return x >= 0.5 * 10 ** -d ? '+' + s : s; };   // signed
-  const fi = (x, d) => x.toFixed(d).replace('.', ',').replace('-', '−');                       // decimal comma, minus sign
+  const SEP = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : ','; } catch (err) { return ','; } })();   // decimal sign of the page language
+  const fi = (x, d) => x.toFixed(d).replace('.', SEP).replace('-', '−');                       // page decimal sign, minus sign
   const fs = (x, d) => { const s = fi(Math.abs(x) < 0.5 * 10 ** -d ? 0 : x, d); return x >= 0.5 * 10 ** -d ? '+' + s : s; };   // signed
 });

@@ -231,6 +231,8 @@ new p5((p) => {
     return true;
   };
 
-  const tx = (x, d) => x.toFixed(d).replace('.', '{,}');
-  const fi = (x, d) => x.toFixed(d).replace('.', ',').replace('-', '−');   // Finnish decimal comma and minus sign
+  const SEP = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : ','; } catch (err) { return ','; } })();   // decimal sign of the page language
+  const TSEP = SEP === '.' ? '.' : '{,}';                                   // the same inside LaTeX
+  const tx = (x, d) => x.toFixed(d).replace('.', TSEP);
+  const fi = (x, d) => x.toFixed(d).replace('.', SEP).replace('-', '−');   // page decimal sign and minus sign
 });

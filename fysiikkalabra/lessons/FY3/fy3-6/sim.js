@@ -202,7 +202,8 @@ new p5((p) => {
     stops.forEach((s, i) => gr.addColorStop(i / (stops.length - 1), `rgb(${s.join(',')})`));
     c.fillStyle = gr; c.strokeStyle = r ? 'rgba(0,0,0,0.35)' : 'rgba(0,0,0,0)'; c.lineWidth = 1; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill(); c.stroke(); c.restore();
   }
-  const fi = (x, d) => x.toFixed(d).replace('.', ',').replace('-', '−');   // Finnish decimal comma and minus sign
+  const SEP = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : ','; } catch (err) { return ','; } })();   // decimal sign of the page language
+  const fi = (x, d) => x.toFixed(d).replace('.', SEP).replace('-', '−');   // page decimal sign and minus sign
   const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
   const tx = (x, d) => x.toFixed(d).replace('.', DEC).replace('-', '−');   // page language's decimal sign and the minus sign inside LaTeX
   const fc = (x) => tx(x, x >= 100 ? 0 : 1);                               // heat capacity (J/K), TeX number

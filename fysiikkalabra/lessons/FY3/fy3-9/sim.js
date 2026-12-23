@@ -277,7 +277,8 @@ new p5((p) => {
   const metal = (x0, y0, x1, y1) => grad(x0, y0, x1, y1, [[0, '#5f656c'], [0.3, '#dde1e5'], [0.55, '#a9afb6'], [1, '#575d64']]);   // shaded metal bar
   // fill a path with a canvas gradient, then give p5 its own fill style back (p5 caches it)
   const paint = (style, path) => { const g = p.drawingContext, prev = g.fillStyle; g.fillStyle = style; g.beginPath(); path(g); g.fill(); g.fillStyle = prev; };
-  const fi = (x, d) => x.toFixed(d).replace('.', ',').replace('-', '−');                   // Finnish decimal comma and minus sign
+  const SEP = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : ','; } catch (err) { return ','; } })();   // decimal sign of the page language
+  const fi = (x, d) => x.toFixed(d).replace('.', SEP).replace('-', '−');                   // page decimal sign and minus sign
   // the page language's decimal sign (lang "format.decimal"): a comma on the Finnish pages, a point on the English one
   const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
   const txs = (x) => x.toPrecision(3).replace('.', DEC);                                   // three significant figures, inside LaTeX

@@ -145,7 +145,8 @@ new p5((p) => {
     p.fill(col); p.noStroke();
     p.triangle(x2, y2, x2 - L * Math.cos(a - 0.4), y2 - L * Math.sin(a - 0.4), x2 - L * Math.cos(a + 0.4), y2 - L * Math.sin(a + 0.4));
   }
-  const fi = (x, d) => x.toFixed(d).replace('.', ',');         // Finnish decimal comma
+  const SEP = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : ','; } catch (err) { return ','; } })();   // decimal sign of the page language
+  const fi = (x, d) => x.toFixed(d).replace('.', SEP);         // page decimal sign
   // the page language's decimal sign (lang "format.decimal"): a comma on the Finnish pages, a point on the English one
   const DEC = (() => { try { return JSON.parse(document.getElementById('fl-strings').textContent).format.decimal === '.' ? '.' : '{,}'; } catch (err) { return '{,}'; } })();
   const tx = (x, d) => x.toFixed(d).replace('.', DEC);         // a number inside LaTeX
