@@ -1,0 +1,411 @@
+{
+ "title": "Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö",
+ "calc": {
+  "depth": "1480*0.0400/2",
+  "lam_mm": "1480/200000*1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY5 · luku 14",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Äänenkorkeus** ja **sointiväri**",
+    "**Huojunta**: kaksi lähes samaa taajuutta",
+    "**Dopplerin ilmiö**: lähde tai kuulija liikkuu"
+   ],
+   "notes": "Aloita kysymyksellä: miksi ohi ajavan ambulanssin sireeni kuulostaa madaltuvan? Älä vastaa vielä, palataan tunnin lopussa."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "aalto",
+   "title": "Ääni on pitkittäinen paineaalto",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Hiukkaset värähtelevät aallon **etenemissuunnassa**. Ne eivät kulje äänen mukana."
+    },
+    {
+     "p": "**Tihentymä**: paine hieman suurempi kuin $p_0$. **Harventuma**: paine pienempi."
+    },
+    {
+     "math": "v = f\\lambda",
+     "main": true
+    },
+    {
+     "p": "Ääni tarvitsee väliaineen: **tyhjiössä ääni ei etene**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wave",
+     "f": false
+    }
+   ],
+   "notes": "Aaltojen synty ja eteneminen -luvusta: aineen vaihtuessa taajuus säilyy, nopeus ja aallonpituus muuttuvat. Puheessa paineen vaihtelu on vain noin 0,02 Pa, ilmanpaine noin 101 kPa."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "nopeus",
+   "title": "Äänen nopeus",
+   "pen": false,
+   "cols": "c46",
+   "left": [
+    {
+     "list": [
+      "ilma $0\\,{}^\\circ\\text{C}$: $331\\,\\text{m/s}$",
+      "ilma $15\\,{}^\\circ\\text{C}$: $340\\,\\text{m/s}$",
+      "vesi $20\\,{}^\\circ\\text{C}$: $1480\\,\\text{m/s}$",
+      "teräs: noin $5900\\,\\text{m/s}$"
+     ],
+     "f": false
+    },
+    {
+     "p": "Kaikumenetelmä: ääni kulkee matkan $2d$ ajassa $t$."
+    },
+    {
+     "math": "v = \\frac{2d}{t}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/echo",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: miten koulun pihalla mitattaisiin äänen nopeus? Tarkempi tapa: kaksi mikrofonia samalla suoralla, v = d/Δt."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Veneen kaikuluotain",
+   "box": "Esimerkki 1",
+   "pen": false,
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kaikuluotain lähettää suoraan alas ultraääntä, jonka taajuus on $200\\,\\text{kHz}$. Kaiku palaa pohjasta $0{,}0400\\,\\text{s}$:n kuluttua. Äänen nopeus vedessä on $1480\\,\\text{m/s}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka syvää vesi on?",
+     "f": false
+    },
+    {
+     "p": "**b)** Mikä on äänen aallonpituus vedessä?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boat",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Ratkaisu: veneen kaikuluotain",
+   "box": "Ratkaisu 1",
+   "pen": true,
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Ääni kulkee pohjaan ja takaisin, matkan $2d$"
+    },
+    {
+     "math": "2d = vt \\;\\Rightarrow\\; d = \\frac{vt}{2}"
+    },
+    {
+     "math": "d = \\frac{1480\\,\\text{m/s} \\cdot 0{,}0400\\,\\text{s}}{2} = {n:depth:3}\\,\\text{m}"
+    },
+    {
+     "h": "b) Aaltoliikkeen perusyhtälö"
+    },
+    {
+     "math": "v = f\\lambda \\;\\Rightarrow\\; \\lambda = \\frac{v}{f}",
+     "main": true
+    },
+    {
+     "math": "\\lambda = \\frac{1480\\,\\text{m/s}}{200 \\cdot 10^{3}\\,\\text{Hz}} = 0{,}00740\\,\\text{m}"
+    },
+    {
+     "answer": "$d = {n:depth:3}\\,\\text{m}$ ja $\\lambda = {n:lam_mm:3}\\,\\text{mm}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boat",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: ääni kulkee vedessä noin 1,5 km sekunnissa, joten 0,04 s:ssa noin 60 m edestakaisin. Lyhyt aallonpituus heijastuu pienistäkin kohteista."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "korkeus",
+   "title": "Äänenkorkeus ja kuuloalue",
+   "pen": false,
+   "left": [
+    {
+     "p": "**Äänenkorkeus** määräytyy taajuudesta. Taajuus × 2: **oktaavi** ylös.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/bands",
+     "f": false
+    },
+    {
+     "p": "Ihminen kuulee noin $20\\,\\text{Hz}$–$20\\,\\text{kHz}$. Matalampi on **infraääntä**, korkeampi **ultraääntä**."
+    }
+   ],
+   "notes": "Esimerkki: 440 Hz → 880 Hz. Kysy: miksi opettaja ei kuule samaa korkeaa vinkunaa kuin oppilaat? Ylin kuultava taajuus laskee iän myötä."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sointi",
+   "title": "Sama sävel, eri sointiväri",
+   "pen": false,
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Soitin värähtelee yhtä aikaa monella taajuudella: **perustaajuus** $f_1$ ja **yläsävelet**."
+    },
+    {
+     "math": "f_n = n f_1, \\quad n = 1, 2, 3, \\ldots",
+     "main": true
+    },
+    {
+     "p": "Äänenkorkeus tulee perustaajuudesta, **sointiväri** yläsävelten voimakkuuksista."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy5-14/sointi",
+     "f": false
+    }
+   ],
+   "notes": "Harmoninen sarja pätee kielelle ja molemmista päistä avoimelle putkelle. FFT-spektri näyttää jokaisen siniosan piikkinä. Soita ääniraudalla ja laulamalla sama sävel ja näytä FFT."
+  },
+  {
+   "type": "pohdi",
+   "id": "spektri",
+   "title": "Mikä on perustaajuus ja äänenkorkeus?",
+   "left": [
+    {
+     "p": "Äänen spektrissä on huiput taajuuksilla $250\\,\\text{Hz}$, $500\\,\\text{Hz}$ ja $750\\,\\text{Hz}$.",
+     "f": false
+    },
+    {
+     "p": "Perustaajuus on alin huippu, $250\\,\\text{Hz}$."
+    },
+    {
+     "p": "Muut huiput ovat sen monikertoja eli yläsäveliä."
+    },
+    {
+     "p": "Äänenkorkeus määräytyy perustaajuudesta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spectrum",
+     "f": false
+    }
+   ],
+   "notes": "Pari keskustelee minuutin. Vierekkäisten piikkien väli on perustaajuus."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "huojunta",
+   "title": "Huojunta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kaksi lähes samantaajuista ääntä: voimakkuus kasvaa ja heikkenee vuorotellen."
+    },
+    {
+     "math": "f_\\text{H} = |f_1 - f_2|",
+     "main": true
+    },
+    {
+     "math": "T_\\text{H} = \\frac{1}{f_\\text{H}}"
+    },
+    {
+     "p": "Kielet $220\\,\\text{Hz}$ ja $224\\,\\text{Hz}$: $f_\\text{H} = 4\\,\\text{Hz}$, neljä voimakasta hetkeä sekunnissa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy5-14/huojunta",
+     "f": false
+    }
+   ],
+   "notes": "Virittäminen: kieltä kiristetään, kunnes huojunta lakkaa. Huojunta erottuu selvästi, kun ero on enintään noin 10 Hz. Näytä kahdella ääniraudalla, jos on."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Liikkuva kaiutin: miltä rintamat näyttävät?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Kaiutin liikkuu oikealle ja soittaa samaa ääntä. Ympyrät ovat tihentymiä, sininen nuoli kaiuttimen nopeus.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-same"
+      },
+      {
+       "fig": "kalvo/opt-front",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-back"
+      },
+      {
+       "fig": "kalvo/opt-tight"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** jokainen rintama leviää siitä kohdasta, jossa kaiutin oli sen lähtiessä. Edessä rintamat ovat tiheässä."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kokeile sitten simulaatiolla."
+  },
+  {
+   "type": "kokeile",
+   "id": "simu",
+   "title": "Mitä kuulijat A ja B kuulevat?",
+   "poster": "fy5-14/doppler",
+   "notes": "Lähde liikkuu: säädä nopeutta ja lue taajuudet ja aallonpituudet. Vaihda sitten tilanteeksi kuulijat liikkuvat: muuttuuko aallonpituus?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "doppler",
+   "title": "Dopplerin ilmiö",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Lähestyminen nostaa** ja **loittoneminen laskee** kuultua taajuutta."
+    },
+    {
+     "p": "**Lähde liikkuu:** aallonpituus muuttuu, edessä lyhyempi ja takana pidempi."
+    },
+    {
+     "p": "**Kuulija liikkuu:** aallonpituus ei muutu, mutta rintamia kohdataan useammin tai harvemmin."
+    },
+    {
+     "p": "Äänen nopeus ilmassa ja lähteen oma taajuus eivät muutu."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy5-14/doppler",
+     "f": false
+    }
+   ],
+   "notes": "Nopeudet mitataan ilman suhteen (tyyni ilma). Dopplerin ilmiöllä mitataan nopeuksia, esimerkiksi ultraäänilaite veren virtausnopeutta."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Juna ohittaa laiturin",
+   "box": "Esimerkki 2 (syventävä)",
+   "pen": false,
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Juna ajaa nopeudella $108\\,\\text{km/h}$ ja soittaa äänimerkkiä $311\\,\\text{Hz}$. Matkustaja seisoo aivan radan vieressä. $v = 340\\,\\text{m/s}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Minkä taajuuden hän kuulee junan lähestyessä ja loitotessa?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka paljon taajuus laskee ohituksessa?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/train",
+     "f": false
+    }
+   ],
+   "notes": "Laskukaavat ovat syventävää lisätietoa. Arvioikaa ensin: nousee vai laskee ohituksessa, ja suunnilleen kuinka paljon?"
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Ratkaisu: juna ohittaa laiturin",
+   "box": "Ratkaisu 2",
+   "pen": false,
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$v_\\text{L} = 108\\,\\text{km/h} = 30{,}0\\,\\text{m/s}$",
+     "f": false
+    },
+    {
+     "h": "a) Liikkuva lähde: lähestyessä $v - v_\\text{L}$, loitotessa $v + v_\\text{L}$"
+    },
+    {
+     "math": "f_1 = f_0 \\frac{v}{v - v_\\text{L}} = 311\\,\\text{Hz} \\cdot \\frac{340\\,\\text{m/s}}{310\\,\\text{m/s}} \\approx {n:esim-f1:3}\\,\\text{Hz}"
+    },
+    {
+     "math": "f_2 = f_0 \\frac{v}{v + v_\\text{L}} = 311\\,\\text{Hz} \\cdot \\frac{340\\,\\text{m/s}}{370\\,\\text{m/s}} \\approx {n:esim-f2:3}\\,\\text{Hz}"
+    },
+    {
+     "h": "b) Lasku ohituksessa"
+    },
+    {
+     "math": "\\Delta f = f_1 - f_2 \\approx {n:esim-df:2}\\,\\text{Hz}"
+    },
+    {
+     "answer": "Lähestyessä ${n:esim-f1:3}\\,\\text{Hz}$, loitotessa ${n:esim-f2:3}\\,\\text{Hz}$, lasku noin ${n:esim-df:2}\\,\\text{Hz}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/passing",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: kummallakin puolella muutos on noin 311 Hz · 30/340 ≈ 27 Hz. Radan sivussa taajuus liukuu eikä putoa hetkessä."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "yhteenveto",
+   "title": "Miksi sireeni kuulostaa madaltuvan?",
+   "box": "Yhteenveto",
+   "pen": false,
+   "left": [
+    {
+     "p": "Lähestyvän auton edessä aallonpituus on **lyhyempi**: kuulet taajuuden, joka on suurempi kuin $f_0$."
+    },
+    {
+     "p": "Loittonevan auton takana aallonpituus on **pidempi**: kuulet taajuuden, joka on pienempi kuin $f_0$."
+    },
+    {
+     "p": "Sireeni itse värähtelee koko ajan taajuudella $f_0$."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy5/ambulance-panning.webp",
+     "alt": "Valkoinen ambulanssi liikkeessä kadulla, tausta sumeana.",
+     "f": false
+    }
+   ],
+   "notes": "Palaa alun kysymykseen: oppilaat vastaavat ensin omin sanoin, sitten paljasta kohdat."
+  }
+ ]
+}
