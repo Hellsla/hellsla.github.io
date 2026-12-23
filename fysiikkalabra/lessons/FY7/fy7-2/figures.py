@@ -248,9 +248,9 @@ def pick_ulos():
 
 def hero():
     """Opening illustration: a radiocarbon laboratory. A piece of old wood is the sample; its ions fly through a vacuum
-    tube between the poles of a large electromagnet and split into two beams that hit two spots on a detector."""
+    tube past the pole of a large electromagnet and split into two beams that hit two spots on a detector."""
     f = H.hero("fy72-hero", "Kuvitus: radiohiililaboratorio. Pöydällä on vanha puunpala näytteenä. Sen hiili-ioneista syntyvä säde "
-               "kulkee tyhjiöputkessa suuren sähkömagneetin napojen välistä, kaartuu ja jakautuu kahdeksi säteeksi, jotka osuvat "
+               "kulkee tyhjiöputkessa suuren sähkömagneetin navan editse, kaartuu kentässä ja jakautuu kahdeksi säteeksi, jotka osuvat "
                "ilmaisimen kahteen eri kohtaan. Näytöllä näkyy kaksi eri korkuista piikkiä.")
     f.rect(0, 0, 1200, 600, PAPER)
     # the bench low in the picture, so the apparatus fills the height and reads at tile size (audit 2026-11-11)
@@ -271,20 +271,19 @@ def hero():
     f.circle(265, yc, 22, IRON, INK, 3)
     f.rect(330, yc - 22, 180, 44, GLASS, INK, 3, 6)
     f.path(f"M265,{yc} H500", stroke=BEAM, w=14, extra='stroke-linecap="round" stroke-opacity="0.85"')
-    # the electromagnet: an iron yoke behind, pole pieces with copper coils above and below the gap
-    f.rect(500, 118, 300, yb - 118, METAL_EDGE, INK, 3, 10)
-    f.rect(510, 128, 280, 42, IRON, INK, 3, 6)
-    f.rect(510, yb - 44, 280, 34, IRON, INK, 3, 6)
-    for y0 in (172, yc + 48):
-        f.rect(520, y0, 260, 90 if y0 == 172 else yb - 48 - y0, H.grad(f, f"fy72h-coil{y0}", COPPER, "#8a5f22"), INK, 3, 10)
-        for x in range(538, 780, 22): f.line(x, y0 + 4, x, y0 + (86 if y0 == 172 else yb - 52 - y0), "#8a5f22", 2)
-    f.rect(510, yc - 46, 280, 92, GLASS, INK, 3, 10)          # the gap between the poles with the beam tube in it
-    f.path(f"M500,{yc} C600,{yc} 700,{yc - 6} 770,{yc - 30}", stroke=WHITE, w=34, extra='stroke-linecap="round"')
-    f.path(f"M500,{yc} C600,{yc} 700,{yc - 6} 770,{yc - 30}", stroke=BEAM, w=14, extra='stroke-linecap="round" stroke-opacity="0.85"')
-    # two beams leaving the magnet towards the detector, the lighter one bent more
-    f.path(f"M800,{yc - 46} C840,{yc - 74} 872,{yc - 120} 902,{yc - 178}", stroke=GLASS, w=44, extra='stroke-linecap="round"')
-    f.path(f"M772,{yc - 31} C835,{yc - 66} 870,{yc - 120} 902,{yc - 178}", stroke=BEAM, w=12, extra='stroke-linecap="round"')
-    f.path(f"M772,{yc - 27} C845,{yc - 50} 900,{yc - 74} 942,{yc - 96}", stroke=BEAM, w=8, extra='stroke-linecap="round" stroke-opacity="0.8"')
+    # the electromagnet: one large pole seen head-on behind the tube (iron face inside a copper coil), so the field is
+    # perpendicular to the picture (into the page for these positive ions) and the beam bends in the picture's plane
+    f.rect(590, 410, 100, yb - 410, METAL_EDGE, INK, 3)
+    f.rect(456, 124, 368, 300, H.grad(f, "fy72h-coil", COPPER, "#8a5f22"), INK, 3, 70)
+    for d in (12, 24): f.rect(456 + d, 124 + d, 368 - 2 * d, 300 - 2 * d, "none", "#8a5f22", 2, 70 - d)
+    f.rect(500, 164, 280, 220, IRON, INK, 3, 34)
+    # the paths bend only over the pole (x 500…780): circular arcs (radii 482 and 921, the ratio exaggerated), then straight
+    light = f"M500,{yc} A482,482 0 0 0 780,222 L904,134"
+    heavy = f"M500,{yc} A921,921 0 0 0 780,268 L944,216"
+    for d in (light, heavy): f.path(d, stroke=GLASS, w=38, extra='stroke-linecap="round"')
+    f.path(light, stroke=BEAM, w=12, extra='stroke-linecap="round"')
+    f.path(heavy, stroke=BEAM, w=8, extra='stroke-linecap="round" stroke-opacity="0.8"')
+    f.path(f"M490,{yc} H502", stroke=BEAM, w=14, extra='stroke-opacity="0.85"')
     # detector plate with two glowing spots, on a slim post
     f.rect(958, 290, 24, yb - 290, METAL_EDGE, INK, 3, 4)
     f.path("M870,110 L966,80 L1030,280 L934,310 Z", METAL_EDGE, INK, 3)
