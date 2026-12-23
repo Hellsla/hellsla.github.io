@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2b16855839acf1c8
+CONTENT-HASH: 8007179b46a14279
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md fy3-3-L1-05 Reasonableness — "327/27 ≈ 12" uses a slash for a written division — write $327 : 27$.
+(none)
 
 ## Checked
-- fy3-3-open-exercises-1280-2 to -5 (current). Delta: L1-03 choice card, feedback and model answer; L1-05 task and solution.
-- Options, feedback, formula blocks render inside their cards; nothing clipped.
+- open-exercises-L2-1280-5, -6, -9 (3-15…3-18) and L3-1280-6 (3-22).
+- Changed sentences, forehead formula and 5 % tolerance render; layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

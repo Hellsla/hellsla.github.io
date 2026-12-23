@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3436fa15eb42ee30
+CONTENT-HASH: 0e984e19aec2170d
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: fy3-8-L2-11 task text and "Arvio päässä"; captures current for this hash.
-- Opened: open-exercises-L2-1280-15, -16, -17 (side by side).
-- The rule is given in short sentences in usable order; exponents, decimal comma and units render legibly; the aligned calculation is intact, nothing clipped.
+- Delta: open-exercises 1280 L2 and L3 parts: steel-pipe rounding instruction, rail-gap sentence, gasoline and ethanol solutions with their answer chips.
+- Sentences read naturally; units and aligned equations intact.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

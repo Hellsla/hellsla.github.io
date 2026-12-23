@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e36af6c3111c763c
+CONTENT-HASH: 31bea01b1e80d936
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises.json fy3-5-L1-05: kysytyn ratkaiseminen Q = ΔU − W on uudelleenjärjestely eli ohjeen mukaan lähempänä tasoa 2; tason 1 minimi täyttyy ilmankin.
+(none)
 
 ## Checked
-- Delta: L1-05 käännetty tehtävä: Q = −70 J − (−85 J) = +15 J, ratkaisu ja järkevyys täsmäävät.
+- Delta: veden keittimen tarkkuusperustelu on johdonmukainen.
+- L3-04: vastaus 19 J (laskettu 18,72 J), kaksi merkitsevää numeroa; toleranssi 0,03 hyväksyy sen.
+- Järkevyysvertailu 18,7 J > 14,0 J pitää yhä.
 - Kuvakaappauksia ei avattu.

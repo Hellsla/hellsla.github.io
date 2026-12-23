@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7b216e42f07667db
+CONTENT-HASH: 1e85a287edf634f4
 
 ## Blocking
+(none)
 
 ## Polish
-- Ei huomautettavaa.
+(none)
 
 ## Checked
-batch delta review: muutettu teksti, palautteet ja ratkaisut luettu diffistä; tehtäväkohtien nimijärjestys ja viittaukset tarkistettu; ei paljasta vastausta ennen valintaa.
+- Delta: Ennuste 3 selittää nyt "vakio-osan" kuvaajan vaakasuorana osana.
+- Lisäys ei paljasta oikeaa selitystä eikä sisällä uutta termiä.
+- Kuvakaappauksia ei avattu.

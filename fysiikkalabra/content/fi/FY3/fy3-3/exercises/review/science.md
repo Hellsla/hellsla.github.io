@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 581890d6b8630a5b
+CONTENT-HASH: fdc8dc07f60d3c78
 
 ## Blocking
 
 ## Polish
-- exercises.json (fy3-3-L1-05) — the task says only "kaasu", while the solution's principle is stated for "harvan kaasun" particles. Fix: "Harvan kaasun lämpötila nousee …" in the task.
 
 ## Checked
-- L1-05: 600.15/300.15 = 1.9995, so 2.0; the new answer line gives the bare ratio and says "kaksinkertaiseksi", which agrees with the formula, the answer 2.0 and answers.py.
-- Two significant figures, limited by 27 °C: right.
-- The text still speaks of the mean kinetic energy, not the internal energy; the Celsius ratio 12 is still shown as the mistake.
-- No data, answer or answers.py value changed. The hash was the same at the start and the end.
+- Delta: three solution passages, the answers.py comment and the tolerance of fy3-3-L2-08 (0.08 to 0.05).
+- L2-08 recomputed: k = 0.275 kPa/°C, θ = 90.9 °C. 5 % is 86.4–95.4 °C, stated as 87–95 °C; readings of 102–103 kPa give 92.6–89.3 °C, inside.
+- The tolerance now rejects p ∝ θ in Celsius (97.6 °C), a real error the old one accepted.
+- 'Paine p₀ lämpötilassa 0 °C' replaces 'pystyakselin leikkauspiste': right, because the figure's vertical axis stands at −150 °C.
+- Cooling task: 10.1/5.8 = 1.74, 10.1/60.0 and 5.8/34.4 both 0.17; 'ei jäähdy sitä kylmemmäksi' is right.
+- All 19 numeric answers agree with answers.py within tolerance. Hash the same at the start and the end.

@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c1c5c625b97c437b
+CONTENT-HASH: fd4a02bd5f12819e
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-batch delta review: changed text read in the packet diff; figures at 390, fig-row-1280, theory-1280-1..3, open-tarkista-1280-1..3 (new options) opened.
+- stage-tutki-390-1…4 and contact-3: inquiry tasks, graphs, worked example layout.
+- The reworded hints, solutions and conclusion model are collapsed in the captures; judged from the diff.
+
+## Scores
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

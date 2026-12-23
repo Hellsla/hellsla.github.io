@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3436fa15eb42ee30
+CONTENT-HASH: 0e984e19aec2170d
 
 ## Blocking
 (none)
 
 ## Polish
-- content/fi-easy/FY3/fy3-8/exercises/solutions.md:254 — the check still uses 10,4 m, shorter than the stated minimum length — use 10,42 m.
+- content/fi-easy/FY3/fy3-8/exercises/solutions.md:254 — tarkistus käyttää 10,4 m, joka on alle vaaditun vähimmäispituuden (ennallaan) — käytä 10,42 m.
 
 ## Checked
-- Delta: rail task L2-11 states the coefficient rule; 0.48 m gives 10^0 m in answer, feedback and solution.
-- The head estimate (4e1 K rounds to 1e2 K) now agrees with the exact result.
-- All four distractor powers and their feedback hold under the rule.
-- Judged from the diff and the exercise files; captures not opened.
+- Delta: L2-07 pyöristysohje ylöspäin vastaa vastausta 10,5 m.
+- L3-03: 475 − 18 = 457 cm³; toleranssi hyväksyy myös 460 cm³.
+- L3-04 lause auringon lämmittämästä kiskosta on selvempi.
+- Toleranssin 0,02 muutos (75,9 mm) sopii.
+- Kuvakaappauksia ei avattu.

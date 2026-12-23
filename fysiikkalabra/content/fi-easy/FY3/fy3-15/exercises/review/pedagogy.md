@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0748ed1b3ee565f3
+CONTENT-HASH: 8f2d337ef8ced534
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- fy3-15-L2-08 (unchanged): "order of magnitude" is used for the value 500 MW, which by the factor-3 rule has order 10^9 W; ask for the approximate thermal power instead.
+(none)
 
 ## Checked
-Delta: only the changed order-of-magnitude justifications (factor-3 rule, B 769) and the text they touch.
-- L2-10: feedback, the "always round up" reason and the solution's Principle and close now give one rule; 1.7 below 3 gives 10^3 t. The earlier Polish on two rules is fixed.
-- No answer is shown before the student commits.
+- Delta: L2-01 108,6624 MW; ratkaisu pyöristää 109 MW.
+- L2-05: 2550 GWh johdonmukainen (31,4 % ja 86,7 %); suunnat (sähkö laskee, kokonais nousee) pitävät.
+- L3-04 "0,560 kertaa sen polttoaineteho" on selvä; vastaus 132 MW täsmää.
+- Ratkaisujen kielikorjaukset ovat oikein.
+- Kuvakaappauksia ei avattu.
