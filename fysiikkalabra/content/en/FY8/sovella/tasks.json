@@ -383,6 +383,7 @@
           "id": "b",
           "kind": "graph",
           "points": 5,
+          "figure": "fy8-sovella/fy8-s3-gm",
           "text": "The teacher points out that the sensitive volume of a GM tube is behind the window. The model can be valid if the distance is taken to be $r + d$, where $d$ is the distance between the window and the effective detection point of the tube. Draw from the data a graph whose points should lie on a straight line according to this model, and determine $d$ from it.",
           "answer": {
             "value": 1.3,
