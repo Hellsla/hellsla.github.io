@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2c66fea509fa52c0
+CONTENT-HASH: 96068ab0d18278fe
+Round: 1
 
 ## Blocking
 None.
 
 ## Polish
-- Nollataso (ennallaan): ratkaisu ei sano, mikä nollataso on. Kiipeilijällä ja vaeltajalla laskettu suure on potentiaalienergia lähtöpaikkaan verrattuna. Ehdotus: "nollataso: lattia / maa / lähtöpaikka" Annettu-vaiheeseen.
-- ep-g-cm, Järkevyys: "joulen kokoluokkaa" ei pidä 9 rivillä 300:sta ($10$–$17{,}6\,\text{J}$), eikä lause tarkista ilmentymää. ep-kj:n rivi toistaa annetut tiedot.
+- ep-g-cm, reasonableness: the largest answer is 17.6 J, so "at most a few tens of joules" is true but loose; "below 20 J" would check more.
 
 ## Checked
-- Delta: ainoa muutos hyväksytystä versiosta on "joulina" → "jouleina" (fi, fi-easy); en, luvut, kaavat, pohja ja vastaukset ennallaan. Laskin perusversion sormenjäljen: se on sama kuin edellisen PASS-raportin.
-- Palaute ep-kj-ei-kj: mgh SI-yksiköissä on jouleina, ja 1 kJ = 1000 J; jako tuhannella on oikein.
-- Hash 2c66fea509fa52c0 at the start and the end.
+- The new sentence holds in all 300 ep-g-cm rows (0.981–17.6 J); the old "of the order of a joule" did not. The same meaning in fi, en, fi-easy.
+- Upper bound of the ranges: 0.900 kg · 9.81 m/s² · 1.99 m = 17.6 J.
+- All 16 tests and 900 rows recomputed: 0 deviations. Numbers unchanged.

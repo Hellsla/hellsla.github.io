@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5b9d843cf80b346f
+CONTENT-HASH: 8e3a656581a778f1
+Round: 1
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-- Ratkaisussa ei välisummaa; yksi rivi "summa = ..." auttaisi heikointa oppilasta (vain jos generaattori tukee).
+- None.
 
 ## Checked
-Kierros 2 (delta). Aiempi Polish-kohta "Onko järkevä?." korjattu fi-easyssä (0 osumaa). Ei Blocking-kohtia aiemmin; muutokset (tekstit, taulukot) luettu eikä uusia ongelmia. Taito, arvoalueet ja palaute ennallaan. Hash alussa ja lopussa sama.
+- Diff: narrower ranges give believable scatter (3-6 mm, 0,3-0,4 g); table width 80 cm and the generic scale read well in fi, en, fi-easy.
+- Sum and divide-by-3 errors stay distinct; feedback and the between-min-and-max check still hold.

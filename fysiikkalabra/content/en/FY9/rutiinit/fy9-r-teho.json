@@ -5,7 +5,7 @@
   "teho-w": {
    "tilanne": {
     "lamppu": "An LED lamp transforms electrical energy into light and internal energy. During ${{t}}\\,\\text{s}$ the amount ${{E}}\\,\\text{J}$ of energy is transformed.",
-    "moottori": "A small electric motor does the work ${{E}}\\,\\text{J}$ in the time ${{t}}\\,\\text{s}$.",
+    "moottori": "An electric motor does the work ${{E}}\\,\\text{J}$ in the time ${{t}}\\,\\text{s}$.",
     "laturi": "A phone charger transfers the electrical energy ${{E}}\\,\\text{J}$ to the battery in the time ${{t}}\\,\\text{s}$."
    },
    "kysymys": "Calculate the power in $\\text{W}$.",

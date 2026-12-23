@@ -6,7 +6,7 @@
    "tilanne": {
     "posti": "A letter scale reads ${{z}}\\,\\text{g}$ when empty, so it has a zero error. With a letter on the scale the reading is ${{x}}\\,\\text{g}$. The true value is the reading minus the zero reading: $m=x-z$.",
     "kemia": "A small digital scale reads ${{z}}\\,\\text{g}$ when empty, so it has a zero error. With a sample on the scale the reading is ${{x}}\\,\\text{g}$. The true value is the reading minus the zero reading: $m=x-z$.",
-    "keittio": "A kitchen scale reads ${{z}}\\,\\text{g}$ when empty, so it has a zero error. With a bag of flour on the scale the reading is ${{x}}\\,\\text{g}$. The true value is the reading minus the zero reading: $m=x-z$."
+    "keittio": "A kitchen scale reads ${{z}}\\,\\text{g}$ when empty, so it has a zero error. With a bar of chocolate on the scale the reading is ${{x}}\\,\\text{g}$. The true value is the reading minus the zero reading: $m=x-z$."
    },
    "kysymys": "Calculate the true mass in $\\text{g}$.",
    "ratkaisu": [

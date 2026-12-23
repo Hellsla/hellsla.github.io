@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c7e07df0ebcf197e
+CONTENT-HASH: 57f7e9c2a6c255f6
+Round: 1
 
 ## Blocking
 None.
 
 ## Polish
-- tyo-cm, konteksti laatikko: työpöydän vetolaatikon matka on yhä enintään $95\,\text{cm}$ (ennallaan kierroksesta 1). Yläraja $50$–$60\,\text{cm}$ olisi uskottavampi.
-- Järkevyys $W/s\approx F$ toistaa sijoituksen takaperin; ei väärin.
+None from this change.
 
 ## Checked
-- Delta: ainoa muutos hyväksytystä versiosta on "joulina" → "jouleina" (fi, fi-easy); en, luvut, kaavat, pohja ja vastaukset ennallaan. Laskin perusversion sormenjäljen: se on sama kuin edellisen PASS-raportin.
-- tyo-cm, Muunnokset ja palaute tyo-cm-ei-muunnosta: 1 cm = 0,01 m ja N · m = J, joten työ saadaan jouleina vasta metreiksi muuntamisen jälkeen; oikein.
-- Hash c7e07df0ebcf197e at the start and the end.
+- Desk drawer distance now 20.0–45.0 cm: realistic; work 0.800–13.5 J.
+- Test 33.3 N, 45.1 cm is now outside the drawer range but inside the shopping-bag range.
+- All 10 tests and 600 rows recomputed: 0 deviations. No text changed.

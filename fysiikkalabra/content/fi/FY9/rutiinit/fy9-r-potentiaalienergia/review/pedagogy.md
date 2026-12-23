@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2c66fea509fa52c0
+CONTENT-HASH: 96068ab0d18278fe
+Round: 1
 
 ## Blocking
-- Ei ole.
+- None.
 
 ## Polish
-- Järkevyys-rivi palauttaa usein annetun arvon (kehäpäätelmä); suuruusluokkavertailu opettaisi enemmän.
-- fi-easy: otsikko "Onko järkevä?" on korjattu (yksi välimerkki), \text{cm}^{3} ja "watteina" korjattu mekaanisesti.
+- The maximum in the ranges is about 18 J, so "enintään parikymmentä joulea" (en: about 20 J) would be sharper than "a few tens".
 
 ## Checked
-- Delta (git diff origin/main, fi ja fi-easy): vain "joulina" -> "jouleina" ratkaisuaskelissa tai virhepalautteissa. Muoto on oikea.
-- Taito, arvoalueet, askelrakenne ja palautteen sisältö ennallaan.
+- Diff: the new reasonableness sentence is true for all `ep-g-cm` ranges, replacing the false "order of a joule" claim; agrees in fi, en, fi-easy.

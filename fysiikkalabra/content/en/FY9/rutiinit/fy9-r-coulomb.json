@@ -37,7 +37,7 @@
   "co-metri": {
    "tilanne": {
     "vaunut": "Two charged Van de Graaff spheres stand on a table. Their charges are ${{q1}}\\,\\mu\\text{C}$ and ${{q2}}\\,\\mu\\text{C}$, with the same sign. The distance between their centres is ${{r}}\\,\\text{m}$. The Coulomb constant is $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
-    "ilmassa": "Two charged metal spheres hang from insulating threads. Their charges are ${{q1}}\\,\\mu\\text{C}$ and ${{q2}}\\,\\mu\\text{C}$, with the same sign. The distance between their centres is ${{r}}\\,\\text{m}$. The Coulomb constant is $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$."
+    "ilmassa": "Two charged hollow metal spheres hang from insulating threads. Their charges are ${{q1}}\\,\\mu\\text{C}$ and ${{q2}}\\,\\mu\\text{C}$, with the same sign. The distance between their centres is ${{r}}\\,\\text{m}$. The Coulomb constant is $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$."
    },
    "kysymys": "Calculate the magnitude of the electric force between the charges.",
    "ratkaisu": [

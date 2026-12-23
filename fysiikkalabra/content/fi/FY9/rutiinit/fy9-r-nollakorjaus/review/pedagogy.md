@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8565149cd7f2a676
+CONTENT-HASH: b477e747119b5aea
+Round: 1
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-- z on aina positiivinen; negatiivinen nollavirhe jää kokematta (hyväksyttävä yhden taidon rutiinissa).
-- Ruuvi-tilanteen "pää" kahdessa merkityksessä (alkupää/pää) hieman epäselvä; "kanta" oli parempi aiemmin, harkitse "kantapää".
+- None.
 
 ## Checked
-Kierros 2 (delta). Aiempi Blocking (väite "annetuissa arvoissa on {{sn}} merkitsevää numeroa" väärä) korjattu: lause on nyt "Lukemat on annettu samalla desimaalimäärällä, joten vastauksessa on sama desimaalimäärä" kaikissa kolmessa variantissa (fi-easy lisäksi "eli samalla tarkkuudella"). Kysymykset "todellinen massa/kulunut aika/pituus" selkeämpiä. "Onko järkevä?." korjattu. Hash alussa ja lopussa sama.
+- Diff: chocolate bar replaces the flour bag; true mass about 100-187 g is believable.
+- Wording agrees in fi, en, fi-easy; solution and error feedback unaffected.

@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0456cc0dbea969e5
+CONTENT-HASH: 023eb5dd658639d0
+Round: 1
 
 ## Blocking
 None.
 
 ## Polish
-- jousi-m, dynamometri (ennallaan): venymä enintään $0{,}300\,\text{m}$, joka on pidempi kuin koulun dynamometrin asteikko (noin $10$–$15\,\text{cm}$). Yläraja $0{,}150\,\text{m}$ olisi uskottavampi.
-- Hooken lain ehto puuttuu periaatteesta (C, hyväksyttävä tällä tasolla).
+None from this change.
 
 ## Checked
-- Kierros 2 (delta). `rutiini-hash` alussa ja lopussa sama: 0456cc0dbea969e5.
-- Kierroksen 1 Blocking 1 on korjattu. Dynamometrin tilanne (fi, fi-easy) sanoo nyt "Jousi venytetään $x$ pidemmäksi kuin sen lepopituus" (m- ja cm-variantti), joten $x$ on venymä, kuten kaava $E_\text{p}=\tfrac12kx^2$ vaatii. en: "longer than its rest length". Kielet ovat johdonmukaiset.
-- Kierroksen 1 Polish "puristuma" on korjattu: periaate, muunnokset ja virhepalautteet sanovat "venymä tai puristuma" (fi, fi-easy; en "extension or compression"). Palautteet kuvaavat yhä oikean virheen.
-- Laskin uudelleen kaikki 10 testiä ja, tuoreena otoksena, kaikki 600 riviä omilla kaavoillani ($\tfrac12kx^2$, $\tfrac12k(x/100)^2$): poikkeamia 0, testit kontekstiensa alueilla. Pohja ei muuttunut.
-- Järkevyys $2E_\text{p}/x^2\approx k$: oikea paluulasku, yksiköt täsmäävät.
-- `physics_phrases.py` kolmelle kielelle: ei osumia.
+- Dynamometer extension now 2–10 cm (m and cm variants agree); the largest force is 100 N/m · 0.100 m = 10 N, realistic for a school dynamometer.
+- Changed tests: ½·50.0·0.0800² = 0.160; ½·20.0·0.0200² = 0.00400; 8.00 cm → 0.160; ½·85.0·0.0250² = 0.02656 → 0.0266.
+- All 10 tests and 600 rows recomputed: 0 deviations. No text changed.

@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f9570827045ed464
+CONTENT-HASH: c2b46590a1b1624b
 
-Round: 2
+Round: 1
 
 ## Blocking
 None.
 
 ## Polish
-- `juna`: 40.0 m/s (144 km/h) is still slightly above usual level-crossing speeds.
+None.
 
 ## Checked
-- Diff since round 1 read in the template JSON and in fi, en and fi-easy; the mathematics is identical in the three languages.
-- All 12 hand-computed tests and all 900 rows of the regenerated table (answers and both error values) recomputed with my own formulas: 0 differences.
-- Context `mopo`: 10.0–12.5 m/s (36–45 km/h) is realistic; the observer moves, the source is at rest, as the formula requires.
-- New test: 900 Hz · 352.5/340 = 933 Hz, correct.
+- Diff read in the template JSON and in fi, en and fi-easy: situations, swapped-formula feedback and unchanged solutions agree on who moves; the three languages say the same.
+- All 12 hand-computed tests recomputed with my own formulas: all agree.
+- All 900 table rows (answers and all three named-error values) recomputed: no differences.
+- The new errors `dp-vaihto-l`, `-p`, `-h` are the moving-observer and moving-source formulas their feedback names. They differ from the correct answer by at least 5.2 %, 5.1 % and 5.5 % in the table.
+- 78.0–90.0 m/s is 281–324 km/h: realistic for a high-speed train and a racing car, and well below the speed of sound.

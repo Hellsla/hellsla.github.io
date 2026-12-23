@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bd82981037e47e18
+CONTENT-HASH: b3b633c3c4be4f73
+Round: 1
 
 ## Blocking
 None.
 
 ## Polish
-- teho-min-palautteet (ennallaan): "$60\,\Delta t$", "$P=\Delta E/(60\,\Delta t)$", "$1000\,\Delta E$" käyttävät symbolia lukuarvona. "Kerro minuuttien luku 60:llä" olisi selvempi.
+None from this change.
 
 ## Checked
-- Delta: ainoa muutos hyväksytystä versiosta on "joulina" → "jouleina" (fi, fi-easy); en, luvut, kaavat, pohja ja vastaukset ennallaan. Laskin perusversion sormenjäljen: se on sama kuin edellisen PASS-raportin.
-- teho-w, Muunnokset: energia jouleina ja aika sekunteina antaa tehon watteina (J/s = W), joten muunnosta ei tarvita.
-- Hash bd82981037e47e18 at the start and the end.
+- "An electric motor" without "small": power 30.1–329 W, so dropping "small" is right; the same change in fi, en, fi-easy.
+- All 20 tests and 1200 rows recomputed: 0 deviations. Numbers unchanged.

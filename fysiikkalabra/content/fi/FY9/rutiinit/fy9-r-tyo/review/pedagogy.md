@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c7e07df0ebcf197e
+CONTENT-HASH: 57f7e9c2a6c255f6
+Round: 1
 
 ## Blocking
-- Ei ole.
+- None.
 
 ## Polish
-- Järkevyys-rivi palauttaa usein annetun arvon (kehäpäätelmä); suuruusluokkavertailu opettaisi enemmän.
-- fi-easy: otsikko "Onko järkevä?" on korjattu (yksi välimerkki), \text{cm}^{3} ja "watteina" korjattu mekaanisesti.
+- None.
 
 ## Checked
-- Delta (git diff origin/main, fi ja fi-easy): vain "joulina" -> "jouleina" ratkaisuaskelissa tai virhepalautteissa. Muoto on oikea.
-- Taito, arvoalueet, askelrakenne ja palautteen sisältö ennallaan.
+- Diff: drawer travel narrowed to 20-45 cm, now believable.
+- Unchanged fi situation, solution and error feedback fit the new range.
