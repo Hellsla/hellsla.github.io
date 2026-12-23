@@ -29,7 +29,7 @@
   {
    "type": "ennusta",
    "id": "ennuste",
-   "title": "Mitä narussa näkyy, kun pulssit ovat kohdanneet?",
+   "title": "Mitä narussa näkyy kohtaamisen jälkeen?",
    "box": "Ennusta",
    "left": [
     {
@@ -78,7 +78,7 @@
      "p": "$y$ on väliaineen poikkeama, $y_1$ ja $y_2$ aaltojen poikkeamat samassa kohdassa samalla hetkellä."
     },
     {
-     "p": "Sen jälkeen aallot jatkavat **muuttumattomina**."
+     "p": "**Kohtaamisen jälkeen** aallot jatkavat **muuttumattomina**."
     }
    ],
    "right": [
@@ -214,7 +214,7 @@
      "f": false
     }
    ],
-   "notes": "Yleinen virhe: matkaeroa $\\lambda$ pidetään heikentävänä. Kokonaisen aallonpituuden jälkeen aalto on taas samassa vaiheessa."
+   "notes": "Yleinen virhe: matkaeroa $\\lambda$ pidetään heikentävänä. Kokonaisen aallonpituuden jälkeen aalto on taas samassa vaiheessa. Kuvassa aallot ovat yhtä suuret; muuten heikentävä interferenssi ei kumoa kokonaan."
   },
   {
    "type": "muistiinpano",

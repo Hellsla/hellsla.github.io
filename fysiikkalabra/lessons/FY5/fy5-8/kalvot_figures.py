@@ -40,7 +40,7 @@ def area(): return nowrap(page.pinta_ala())
 
 
 def title():
-    f = Fig("kal58-title", 460, "Kärry jousen päässä venytettynä: poikkeama x tasapainoasemasta ja jousen voima F kohti tasapainoasemaa.", size=36)
+    f = Fig("kal58-title", 460, "Kärry jousen päässä venytettynä: poikkeama x tasapainoasemasta.", size=36)
     y, xeq, cx = 290, 300, 430
     page.wall(f, 56, y - 90, y + 60)
     f.line(56, y + 40, 560, y + 40, INK, 3)
@@ -50,12 +50,9 @@ def title():
     f.tex(xeq, y + 118, r"x = 0", "middle")
     def xdim():
         page.dim(f, xeq, cx, 140, "x")
-    def force():
-        f.arrow(cx - 65, y - 52, cx - 205, y - 52, FORCE, 8, 26)
-        f.tex(cx - 215, y - 92, r"\overline{F}", "middle", FORCE, 48)
     def energy():
         f.tex(300, 40, r"E_\text{p} = \tfrac{1}{2}kx^2", "middle", INK, 48, 400)
-    step(f, "x", xdim); step(f, "F", force); step(f, "E", energy)
+    step(f, "x", xdim); step(f, "E", energy)
     return nowrap(page_crop(f.svg(), 30, 0, 550, 440))
 
 
@@ -116,7 +113,8 @@ def hidden_spring():
     f.rect(46, y - 45, cx - 55 - 46, 84, RULE_LIGHT, INK, 2.5, 10)
     f.tex((46 + cx - 55) / 2, y, "?", "middle", INK, 52)
     page.cart(f, cx, y, 110, 56)
-    f.arrow(cx + 55, y, cx + 180, y, FORCE, 7, 24)
+    f.arrow(cx - 55, y, cx + 180, y, FORCE, 7, 24)       # acts where the spring meets the cart: its left face
+    f.circle(cx - 55, y, 6, FORCE)
     f.tex(cx + 130, y - 42, r"\overline{F}", "middle", FORCE, 48)
     f.arrow(230, 80, 390, 80, MUTED, 3, 16)
     f.tex(415, 80, "x", "middle", MUTED, 44)
@@ -152,6 +150,8 @@ def pogo():
     f.rect(cx - 30, 180, 60, 190, GLASS, INK, 3, 8)                 # the tube with the spring
     pts = [(cx, 230)] + [(cx + (21 if i % 2 else -21), 240 + i * 11) for i in range(10)] + [(cx, 352)]
     f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts), stroke=INK, w=3.5)
+    f.line(cx, 180, cx, 228, IRON, 14)                              # the upper rod reaches into the tube
+    f.rect(cx - 25, 224, 50, 9, IRON, INK, 2.5, 2)                 # and its plate holds the spring's upper end
     f.rect(cx - 70, 366, 140, 16, IRON, INK, 2.5, 6)                # footrests
     f.line(cx, 180, cx, 60, IRON, 14)
     f.line(cx - 70, 58, cx + 70, 58, INK, 14)

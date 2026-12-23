@@ -12,18 +12,11 @@
    "eyebrow": "FY5 · luku 8",
    "fig": "kalvo/title",
    "keys": [
-    "**Harmoninen voima** $F = -kx$",
+    "**Harmoninen voima**",
     "**Jousivakio** $k$",
     "**Jousen potentiaalienergia**"
    ],
-   "notes": "Paljasta yksi kerrallaan: poikkeama, voima, energia. Kysy ennen voimaa, mihin suuntaan nuoli osoittaa."
-  },
-  {
-   "type": "kokeile",
-   "id": "karry",
-   "title": "Kärry jousen päässä",
-   "poster": "fy5-8/suunta",
-   "notes": "Siirrä kärryä kumpaankin suuntaan ja vaihda jousta. Kysy: missä kohdassa jousi ei vaikuta kärryyn?"
+   "notes": "Paljasta yksi kerrallaan: poikkeama ja energia."
   },
   {
    "type": "ennusta",
@@ -89,7 +82,7 @@
       ],
       [
        "$x$",
-       "venymä tai puristuma $(\\text{m})$"
+       "venymä tai puristuma $(\\text{m})$, origo lepopituuden kohdassa"
       ],
       [
        "$k$",
@@ -285,8 +278,11 @@
    "cols": "c64",
    "left": [
     {
-     "h": "a) Kala on levossa: $F - mg = 0$, joten $F_\\text{v} = mg$",
+     "h": "a) Kala on levossa: $F - mg = 0$",
      "f": false
+    },
+    {
+     "math": "F_\\text{v} = F = mg \\quad \\text{(Newtonin III laki)}"
     },
     {
      "math": "kx = mg \\;\\Rightarrow\\; k = \\frac{mg}{x}"
