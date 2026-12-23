@@ -295,21 +295,8 @@ The forces are nevertheless equally large even though the wall does not move, an
 **Principle:** Both the cart and the horse move at constant velocity, so the net force on each is zero (first law). The cart gives the force of the rope.
 
 By the third law the cart pulls the horse backwards with a force $T$ as large as the rope pulls the cart forwards, and this is used in the equilibrium of the horse. The force of the road on the hooves is an external force that carries the pair forwards.
-**Force diagram:** For the cart draw: the force of the rope $\overline{T}$ forwards, the rolling resistance and the air resistance backwards. For the horse: the force of the road $\overline{F}_\text{t}$ forwards, the force of the rope $\overline{T}$ and the air resistance backwards. The forces on the horse and on the cart are in different diagrams.
-```voimakuvio
-pinta 0
-T 450 oikea
-F_r 410 vasen
-F_k 40 vasen
-a 0
-```
-```voimakuvio
-pinta 0
-F_t 480 oikea kitka
-T 450 vasen
-F_h 30 vasen
-a 0
-```
+**Force diagram:** For the cart draw: the force of the rope $\overline{T}$ forwards, the rolling resistance and the air resistance backwards. For the horse: the force of the road $\overline{F}_\text{t}$ forwards, the force of the rope $\overline{T}$ and the air resistance backwards. The forces on the horse and on the cart are in different diagrams. In the vertical direction the weight and the normal force of the road cancel (the vertical arrows are drawn shortened).
+<svg data-fig="fy4-3/karry-hevonen"></svg>
 **Formula:** First law for both: $\Sigma F = 0$. Cart: $T - F_\text{r} - F_\text{k} = 0$, so $T = F_\text{r} + F_\text{k}$. Horse: $F_\text{t} - T - F_\text{h} = 0$, so $F_\text{t} = T + F_\text{h}$.
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $T = 410\,\text{N} + 40\,\text{N} = 450\,\text{N}$ and

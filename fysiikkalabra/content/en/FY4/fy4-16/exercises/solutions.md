@@ -387,19 +387,7 @@ A longer slope would give more speed, so at the maximum allowed length the sled 
 **Free-body diagram:** On the slope the sled as a rectangle along the slope: the weight $\overline{G}$ from the centre straight down, the normal force $\overline{N}$ perpendicularly out of the slope, $N = mg\cos\alpha$, and the sliding friction $\overline{F}_\mu$ up the slope.
 
 On the flat the weight down, the normal force up, equally long, and the friction backwards, and the friction is larger there because $\mu_2 > \mu_1$. The velocity is not drawn as a force.
-```voimakuvio
-pinta -14
-G 100
-N 97,03
-F_mu 5,82 ylös
-a alas
----
-pinta 0
-G 100
-N 100
-F_mu 15 vasen
-a vasen
-```
+<svg data-fig="fy4-16/kitka-tosi"></svg>
 **Formula:** Work-energy principle for the whole way, zero level at the flat: at the start $E_\text{initial} = mgh$ with $h = L\sin\alpha$, and at the end, at rest, $E_\text{final} = 0$. The work of friction is $W_\mu = -F_\mu s$ and $F_\mu = \mu N$: on the slope $N = mg\cos\alpha$, on the flat $N = mg$. So $E_\text{initial} + W_{\mu 1} + W_{\mu 2} = E_\text{final}$, that is $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &- \mu_2 mgd \\ &= 0 \end{aligned}$$, so $L = \dfrac{\mu_2 d}{\sin\alpha - \mu_1\cos\alpha}$. At the foot of the slope $E_\text{initial} + W_{\mu 1} = E_\text{k}$, that is $$\begin{aligned} &mgL\sin\alpha \\ &- \mu_1 mg\cos\alpha\cdot L \\ &= \tfrac12 mv^2 \end{aligned}$$, so $v = \sqrt{2gL\left(\sin\alpha - \mu_1\cos\alpha\right)}$
 **Conversions:** The quantities are in SI units, and the coefficients of friction have no unit. The mass cancels in both equations.
 **Substitution:** The expression in the denominator is $\sin 14.0\,{}^\circ - 0.060\cdot\cos 14.0\,{}^\circ = 0.2419 - 0.0582 = 0.1837$, so $L = \dfrac{0.150\cdot 20.0\,\text{m}}{0.1837} = 16.33\,\text{m}$. At the foot $v = \sqrt{2\cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}\cdot 16.33\,\text{m}\cdot 0.1837} = 7.67\,\text{m/s}$

@@ -131,8 +131,8 @@ new p5((p) => {
       c.fillStyle = 'rgb(60,66,74)'; c.beginPath(); c.arc(cr, TOP - 29, 2.2, 0, 2 * Math.PI); c.fill(); c.restore();   // where the string is tied
       weight(PXC + PR - 18, hy, 36, hh);
       lab('$m_1$', cx + 32, TOP - 21 + fh * 0.36, 'c', fh, WHITE); lab('$m_2$', PXC + PR, hy + hh / 2 + fh * 0.36, 'c', fh, WHITE);
-      motion(cx + 32, 112, v, 22, BLUE, '$\\overline{v}$', fh);
-      if (t > 0) motion(cx + 32, 84, M.a, 12, ORANGE, '$\\overline{a}$', fh);
+      motion(cx + 32, 112, v, 14, BLUE, '$\\overline{v}$', fh);
+      if (t > 0) motion(cx + 32, 84, M.a, 5.8, ORANGE, '$\\overline{a}$', fh);
       if (t > 0) fallArrows(PXC + PR + 24, hy, hh, v, M.a, fh, 1);
     } else {
       const PCX = 190, PCY = 66, PR = 28, X1 = PCX - PR, X2 = PCX + PR;
@@ -207,9 +207,10 @@ new p5((p) => {
       if (Math.abs(val) < 0.02) return;
       const L = Math.max(10, Math.min(Math.abs(val) * scale, 44)), d = Math.sign(val), y2 = yc + d * L;
       openArrow(xx, yc, xx, y2, col);
-      lab(name, xx, d > 0 ? y2 + 6 + fh * 0.8 : y2 - 6, 'c', fh, col);
+      if (col === ORANGE) lab(name, xx + side * 7, (yc + y2) / 2 + fh * 0.36, side > 0 ? 'l' : 'r', fh, col);
+      else lab(name, xx, d > 0 ? y2 + 6 + fh * 0.8 : y2 - 6, 'c', fh, col);
     };
-    arr(x, v, 16, BLUE, '$\\overline{v}$'); arr(x + side * 24, a, 9, ORANGE, '$\\overline{a}$');
+    arr(x, v, 14, BLUE, '$\\overline{v}$'); arr(x + side * 24, a, 5.8, ORANGE, '$\\overline{a}$');
   }
   // the pulley: a steel rim with the string's groove, a pale disc with three spokes that turn with the string, an axle
   function pulley(x, y, r, rot) {

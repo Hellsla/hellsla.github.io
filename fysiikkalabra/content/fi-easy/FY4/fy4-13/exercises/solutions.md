@@ -342,29 +342,7 @@ a alas
 **Voimakuvio:** Veturin voima on merkitty $\overline{F}$. Piirrä vaunu 3 suorakulmioksi. Positiivinen suunta on junan liikkeen suuntaan. Vaakasuunnassa vaikuttaa vain kytkimen voima $\overline{K}_{23}$ eteenpäin. Vaunu 2: $\overline{K}_{12}$ eteenpäin ja $\overline{K}_{23}$ taaksepäin. Vaunu 1: veturin voima eteenpäin ja $\overline{K}_{12}$ taaksepäin.
 
 Jokaisessa vaunussa paino ja tukivoima kumoavat toisensa (kuvassa pystynuolet on piirretty lyhyinä). Nuolet $\overline{K}_{12}$ ovat yhtä pitkät vaunuissa 1 ja 2. Nuolet $\overline{K}_{23}$ ovat yhtä pitkät vaunuissa 2 ja 3 (kolmas laki). Nuoli $\overline{K}_{12}$ on pidempi kuin $\overline{K}_{23}$.
-```voimakuvio
-pinta 0
-G_1 30
-N 30
-F 27 oikea
-K_12 15 vasen
-a oikea
-```
-```voimakuvio
-pinta 0
-G_2 22
-N 22
-K_12 15 oikea
-K_23 6 vasen
-a oikea
-```
-```voimakuvio
-pinta 0
-G_3 15
-N 15
-K_23 6 oikea
-a oikea
-```
+<svg data-fig="fy4-13/vaunut"></svg>
 **Kaava:** Kirjoita Newtonin toinen laki $\Sigma F = ma$ jokaiselle kappaleelle erikseen. Positiivinen suunta on liikkeen suunta. Vaunu 3: $K_{23} = m_3 a$. Vaunu 2: $K_{12} - K_{23} = m_2 a$. Yhteenlaskusta saadaan $K_{12} = (m_2 + m_3)\,a$
 **Muunnokset:** $m_2 + m_3 = 18\,\text{t} + 12\,\text{t} = 30\,\text{t} = 30\,000\,\text{kg}$ ja $1\,\text{kN} = 1000\,\text{N}$.
 **Sijoitus:** b) $K_{12} = 30\,000\,\text{kg} \cdot 0{,}50\,\text{m/s}^2 = 15\,000\,\text{N} = 15\,\text{kN}$

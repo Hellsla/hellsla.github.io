@@ -248,10 +248,10 @@ The claim that all objects fall in the same way holds only without air resistanc
 Air resistance points against the velocity, that is up, even though the skydiver moves down.
 
 The student added the air resistance to the weight, as if it pointed down with the motion.
-**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below up to the bottom surface, longer than the weight. The velocity down is marked separately next to the diagram.
+**Free-body diagram:** The skydiver with the parachute as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the top surface upwards, longer than the weight. The velocity down is marked separately next to the diagram.
 ```voimakuvio
 G 588,6
-F_v 1500 ylös työntö @ala
+F_v 1500 ylös @ylä
 a ylös
 v alas
 ```
@@ -312,10 +312,10 @@ The claim that the net force would be zero all the time contradicts the changing
 **Find:** a) the air resistance $F_\text{v}$ at the moment $t = 1.0\,\text{s}$ in $\text{N}$; b) the air resistance as a multiple of the weight and the direction of the net force; c) the air resistance at the end
 **Principle:** The acceleration is the change of speed divided by time, and the points on either side of the moment $1.0\,\text{s}$ give it for that moment. Only the weight and the air resistance act on the skydiver, so Newton's second law gives the air resistance. The direction of the acceleration determines the direction of the net force.
 **Reading the graph:** From the table we read the points $(0.5\,\text{s};\, 33.0\,\text{m/s})$ and $(1.5\,\text{s};\, 15.5\,\text{m/s})$, which are on both sides of the moment $1.0\,\text{s}$. The speed decreases, so the slope, that is the acceleration, is negative. The speeds at the end, $5.7\,\text{m/s}$ and $5.6\,\text{m/s}$, are almost the same, so the acceleration there is almost zero.
-**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below up to the bottom surface, clearly longer than the weight. The velocity down is marked separately next to the diagram.
+**Free-body diagram:** The skydiver with the parachute as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the top surface upwards, clearly longer than the weight. The velocity down is marked separately next to the diagram.
 ```voimakuvio
 G 804,4
-F_v 2239 ylös työntö @ala
+F_v 2239 ylös @ylä
 a ylös
 v alas
 ```
