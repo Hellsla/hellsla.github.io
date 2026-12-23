@@ -382,7 +382,7 @@
         "Sanon, että tiheys on aineen ominaisuus, joka ei riipu kappaleen koosta.",
         "Vertaan tulosta taulukkoarvoon: kuparin tiheys on $8{,}96\\,\\text{g/cm}^3$.",
         "Mainitsen mittausepävarmuuden: tulos poikkeaa taulukkoarvosta hieman, ja tilavuuden mittaus rajoittaa tarkkuutta.",
-        "Mainitsen, että eri aineilla voi olla lähes sama tiheys, tai että pala voi olla seos."
+        "Mainitsen, että eri aineilla voi olla lähes sama tiheys tai että pala voi olla seos."
       ],
       "model": "Tiheys $\\rho = m : V$ on aineen ominaisuus. Saman aineen suuri ja pieni pala antavat saman tuloksen. Siksi mitattua tiheyttä voi verrata taulukkoarvoihin. Tulos $8{,}9\\,\\text{g/cm}^3$ on hyvin lähellä kuparin arvoa $8{,}96\\,\\text{g/cm}^3$, joten kupari on todennäköinen. Päätelmä ei ole varma. Mittaustuloksissa on aina epävarmuutta, erityisesti tilavuudessa. Lisäksi muiden aineiden tai seosten tiheys voi olla lähellä samaa arvoa. Varmuutta lisäävät muut havainnot, kuten väri tai magneettisuus. Esimerkiksi nikkelin tiheys ($8{,}91\\,\\text{g/cm}^3$) on lähes sama kuin kuparin tiheys. Nikkeli on kuitenkin magneettinen, eli magneetti vetää sitä puoleensa."
     },

@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0d80635ba1c09d7c
+CONTENT-HASH: 058da293c938d019
+
 ## Blocking
+- none
+
 ## Polish
-- inquiry.json graafi-kysymys: the graph still labels the point (5,0 s; 2,1 m), so "read the distance" is reading the label; fine as a reading task, but an unlabelled gridline would make the reading the student's own.
+- lesson.md, Kaava "Suhteellinen epävarmuus" — after "Se ei ole aikaväli, kuten liikkeen luvuissa." the next "Se on lähes sama" has an unclear referent — write "Epävarmuus on lähes sama lyhyessä ja pitkässä mittauksessa." and place it right after the reaction-time sentence.
+- inquiry.json graafi-kysymys (carried over) — the graph still labels the point to be read — an unlabelled gridline would make the reading the student's own.
+
 ## Checked
-delta (graafi-kysymys prompt and third hint): the prompt no longer gives the point, the student reads it from the figure (figure 2, 390 px capture, gridlines and labelled point legible); answer 0,42 m/s and the mistake feedbacks (inverse, bare distance) still fit.
-the third hint names the origin as the other point and sends the student to the graph without giving the number; the hint ladder stays progressive.
-no premature disclosure; workload unchanged.
+- The $\Delta t$ note separates uncertainty from time interval in plain sentences and matches the approved Finnish.
+- "Ajan pitää olla vähintään" is the correct case.
+- Conclusion model answer: "Tulosta pitää myös verrata ennusteeseen" fixes the grammar; content unchanged.
+- Hash at start and end: 058da293c938d019.

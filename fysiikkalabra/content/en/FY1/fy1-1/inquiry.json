@@ -94,7 +94,7 @@
         },
         {
           "text": "About four orders of magnitude.",
-          "feedback": "In the values of the model the difference is eight orders of magnitude: the orbit of Neptune is of the order $10^{13}\\,\\text{m}$ and the Milky Way $10^{21}\\,\\text{m}$. Four orders of magnitude is only the order of the distance between the orbit of Neptune and the nearest star, and the Milky Way is much larger still."
+          "feedback": "In the values of the model the difference is eight orders of magnitude: the orbit of Neptune is of the order $10^{13}\\,\\text{m}$ and the Milky Way $10^{21}\\,\\text{m}$. Four orders of magnitude is only about the difference between the size of Neptune's orbit and the distance to the nearest star, and the Milky Way is much larger still."
         },
         {
           "text": "About eight orders of magnitude.",
@@ -538,7 +538,7 @@
         "I justify by calculation that the Milky Way ($10^{21}\\,\\text{m}$) and an atom ($10^{-10}\\,\\text{m}$) differ by about 31 orders of magnitude, so both cannot fit in the picture.",
         "I say that the simulation is a model that shows one scale at a time and whose sizes are rounded."
       ],
-      "model": "The difference of orders of magnitude tells how many steps of powers of ten the sizes of the objects are apart, and each step is a tenfold size. If the difference is five, the larger object is about $10^{5}$, that is, a hundred thousand times larger. The Milky Way is of the order $10^{21}\\,\\text{m}$ and a hydrogen atom $10^{-10}\\,\\text{m}$, so the difference is $21 - (-10) = 31$ orders of magnitude. If the Milky Way fills the picture, the size of the atom would be a fraction of a pixel, and the other way round. That is why the simulation is a model that draws the objects in the right proportions of size for only one scale at a time. The sizes of the model are rounded values, and their accuracy varies.",
+      "model": "The difference of orders of magnitude tells how many steps of powers of ten the sizes of the objects are apart, and each step is a tenfold size. If the difference is five, the larger object is about $10^{5}$, that is, a hundred thousand times larger. The Milky Way is of the order $10^{21}\\,\\text{m}$ and a hydrogen atom $10^{-10}\\,\\text{m}$, so the difference is $21 - (-10) = 31$ orders of magnitude. If the Milky Way filled the picture, the atom would be a fraction of a pixel in size, and the other way round. That is why the simulation is a model that draws the objects in the right proportions of size for only one scale at a time. The sizes of the model are rounded values, and their accuracy varies.",
       "optional": true
     },
     {

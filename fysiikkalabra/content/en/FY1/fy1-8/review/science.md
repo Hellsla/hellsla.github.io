@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: dc4a640bf77030a7
+CONTENT-HASH: a8ad878ff1f48463
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: graafi-kysymys prompt and hint 3 now ask the student to read $s$ at $t = 5.0\,\text{s}$ from the line instead of giving the point; answer, tolerance, mistakes and solution unchanged and still consistent.
-- Recomputed from the figure's SVG coordinates: $s(5.0\,\text{s}) = 2.1\,\text{m}$ (y = 129.6 px vs plotted 129.5), the drawn line's slope 0.419 m/s, all five data points on scale; $v = 2.1/5.0 = 0.42\,\text{m/s}$; reciprocal mistake $5.0/2.1 = 2.4$; last point $2.50/5.93 = 0.42\,\text{m/s}$.
-- The origin as the second point is justified physically (clock started at the start line), as the guardrail on lines through the origin requires.
-- Hash dc4a640bf77030a7 at the start and the end.
+- Delta, formula section: the added sentence says that here Δt is the uncertainty of the time and not a time interval; this is right, agrees with the relative uncertainty formula and matches the Finnish.
+- Delta, quick check and exit ticket question 1: "What is the shortest time that must be measured" asks for the lower limit t = Δt/ε_max; recomputed 0.2 s / 0.020 = 10 s, which both answers give.
+- Delta, worked example: "would be a poor choice" fits the hypothetical 0.50 m. Recomputed: 1.7 m / 0.42 m/s = 4.05 s and 4.9 %; 0.50 m / 0.42 m/s = 1.19 s and 16.8 %, about 17 %.
+- Hash a8ad878ff1f48463 at the start and the end.

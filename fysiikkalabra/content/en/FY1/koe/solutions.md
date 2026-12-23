@@ -224,7 +224,7 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
 ### a)
 **Find:** what is done with the result $16.8\,\text{s}$ and why
 **Principle:** A gross error is a single mistake that shows as a result clearly different from the others. The result is checked, and it is left out only if the cause of the error is found.
-**Model answer:** Five results lie between $13.9$ and $14.5\,\text{s}$, but $16.8\,\text{s}$ is more than $2\,\text{s}$ greater, which the variation of the reaction time does not explain. One swing takes about $1.42\,\text{s}$, and $16.8\,\text{s} : 1.42\,\text{s} \approx 12$: the timer has probably counted two swings too many. The result is checked with the timer; when the cause is confirmed, the result is left out of the mean, and leaving it out with the reasons is recorded in the report.
+**Model answer:** Five results lie between $13.9$ and $14.5\,\text{s}$, but $16.8\,\text{s}$ is more than $2\,\text{s}$ greater, which the variation of the reaction time does not explain. One swing takes about $1.42\,\text{s}$, and $16.8\,\text{s} : 1.42\,\text{s} \approx 12$: the person timing has probably counted two swings too many. The result is checked with the person who did the timing; when the cause is confirmed, the result is left out of the mean, and leaving it out with the reasons is recorded in the report.
 
 ### b)
 **Given:** $t_{10}$: $14.2$; $14.5$; $13.9$; $14.4$; $14.1\,\text{s}$ (gross error removed)
@@ -396,7 +396,7 @@ As the speed grows, air resistance grows, so the increase in the filter's speed 
 
 ### a)
 **Find:** a plan for determining the thickness of one sheet
-**Principle:** When the quantity to be measured is much smaller than the reading precision of the instrument, a common quantity of many identical objects is measured and divided by the number of objects.
+**Principle:** When the quantity to be measured is much smaller than the reading precision of the instrument, the combined quantity of many identical objects (for example their total thickness) is measured and divided by the number of objects.
 **Model answer:** The reading precision of the ruler is about $1\,\text{mm}$ and one sheet is much thinner, so the thickness of one sheet cannot be measured directly. The thickness of a stack of sheets is therefore measured and divided by the number of sheets. Then the uncertainty of the reading is shared by all the sheets and the relative uncertainty becomes smaller.
 
 The stack is pressed flat in the same way every time, for example by placing a book on top, so that the air between the sheets does not change the result.

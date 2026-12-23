@@ -26,7 +26,7 @@
 **Conversions:** The distance is in metres and the time in seconds, so the result comes out directly in $\text{m/s}$.
 **Substitution:** $v = \dfrac{1.50\,\text{m}}{3.6\,\text{s}} = 0.4167\,\text{m/s}$
 **Answer:** $0.42\,\text{m/s}$, two significant figures like the time $3.6\,\text{s}$.
-**Reasonableness:** The result is of the order of an ordinary toy car, less than a third of walking pace ($1.4\,\text{m/s}$). Rough check: $0.4\,\text{m/s} \cdot 3.6\,\text{s} \approx 1.4\,\text{m}$, which is close to the distance $1.5\,\text{m}$.
+**Reasonableness:** The result is of the order of the speed of an ordinary toy car, less than a third of walking pace ($1.4\,\text{m/s}$). Rough check: $0.4\,\text{m/s} \cdot 3.6\,\text{s} \approx 1.4\,\text{m}$, which is close to the distance $1.5\,\text{m}$.
 
 ## fy1-8-L1-04
 **Given:** five measurements $24.1\,\text{cm}$, $24.4\,\text{cm}$, $24.0\,\text{cm}$, $24.3\,\text{cm}$ and $24.2\,\text{cm}$

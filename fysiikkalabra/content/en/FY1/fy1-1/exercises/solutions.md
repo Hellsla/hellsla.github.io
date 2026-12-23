@@ -225,18 +225,18 @@ So the model and the observation agree as closely as the comparison allows, and 
 
 ## fy1-1-L1-09
 **Given:** distance of the Moon $3.84\cdot10^{8}\,\text{m}$, diameter of the Moon $3.47\cdot10^{6}\,\text{m}$, diameter of the Sun $1.39\cdot10^{9}\,\text{m}$; in an eclipse the Sun and the Moon look equally large.
-**Find:** the distance of the Earth from the Sun $d_\text{A}$, chosen from four options that differ in order of magnitude.
+**Find:** the distance of the Earth from the Sun $d_\text{S}$, chosen from four options that differ in order of magnitude.
 **Principle:** An object looks equally large when its distance is as many times the distance of the Moon as its diameter is times the diameter of the Moon. In the eclipse assumed in the task the Sun and the Moon look approximately equally large, so the ratio of the distances is approximately the same as the ratio of the diameters.
-**Model answer:** The ratio of the diameters is $\dfrac{1.39\cdot10^{9}\,\text{m}}{3.47\cdot10^{6}\,\text{m}}\approx400$, so $$\begin{aligned} d_\text{A}&\approx400\cdot3.84\cdot10^{8}\,\text{m} \\ &\approx1.5\cdot10^{11}\,\text{m} \end{aligned}$$. This is the correct answer.
+**Model answer:** The ratio of the diameters is $\dfrac{1.39\cdot10^{9}\,\text{m}}{3.47\cdot10^{6}\,\text{m}}\approx400$, so $$\begin{aligned} d_\text{S}&\approx400\cdot3.84\cdot10^{8}\,\text{m} \\ &\approx1.5\cdot10^{11}\,\text{m} \end{aligned}$$. This is the correct answer.
 
 The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon, so the Sun would be closer than the Moon. The value $1.5\cdot10^{9}\,\text{m}$ is only about $4$ times the distance of the Moon, and the value $1.5\cdot10^{13}\,\text{m}$ about $39\,000$ times; neither matches the factor $400$.
 **Reasonableness:** Light travels the distance $1.5\cdot10^{11}\,\text{m} : 3.0\cdot10^{8}\,\text{m/s} = 5.0\cdot10^{2}\,\text{s}$, that is about $8\,\text{min}$, which is the well-known travel time of sunlight.
 
 ## fy1-1-L1-10
-**Given:** from the table (MAFY table, Aurinkokunta) the Sun's mean radius $r_\text{A} = 695\,700\,\text{km}$ and the Earth's radius at the equator $r_\text{M} = 6\,378\,\text{km}$
+**Given:** from the table (MAFY table, Aurinkokunta) the Sun's mean radius $r_\text{S} = 695\,700\,\text{km}$ and the Earth's radius at the equator $r_\text{E} = 6\,378\,\text{km}$
 **Asked:** the ratio $k$ of the diameters of the Sun and the Earth
 **Principle:** The diameter of a sphere is twice its radius, $d = 2r$. The ratio of the sizes is the larger size divided by the smaller; when both are in the same unit, the units cancel.
-**Formula:** $$\begin{aligned} k &= \dfrac{d_\text{A}}{d_\text{M}} \\ &= \dfrac{2r_\text{A}}{2r_\text{M}} \\ &= \dfrac{r_\text{A}}{r_\text{M}} \end{aligned}$$
+**Formula:** $$\begin{aligned} k &= \dfrac{d_\text{S}}{d_\text{E}} \\ &= \dfrac{2r_\text{S}}{2r_\text{E}} \\ &= \dfrac{r_\text{S}}{r_\text{E}} \end{aligned}$$
 **Conversions:** Both radii are already in kilometres, so no conversions are needed; the factor $2$ cancels.
 **Substitution:** $k = \dfrac{695\,700\,\text{km}}{6\,378\,\text{km}} = 109.08$
 **Answer:** $k \approx 109$, three significant figures as in the table values. The values are from the MAFY table (Aurinkokunta); an answer within about $\pm 4\,\%$ is accepted.
@@ -251,4 +251,4 @@ The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon,
 **Estimate in your head.** $N \approx 10^{-4}\,\text{m} : 10^{-10}\,\text{m} = 10^{6}$, about a million.
 **More exact calculation.** $N = \dfrac{7\cdot10^{-5}\,\text{m}}{1\cdot10^{-10}\,\text{m}} = 7\cdot10^{5}$. The factor $7$ is above $3$, so the order of magnitude is $10^{6}$.
 **Answer:** $10^{6}$.
-**Reasonableness:** With different assumptions (hair thickness $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atom diameter $0.9\ldots1.1\cdot10^{-10}\,\text{m}$) the number is $4.5\cdot10^{5}\ldots1.1\cdot10^{6}$, always the same order of magnitude. The result fits: a hair is barely thin enough to see and an atom is about $7\cdot10^{5}$ times smaller than a hair, which rounds to six steps of powers of ten (from $10^{-4}$ to $10^{-10}$).
+**Reasonableness:** With different assumptions (hair thickness $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, atom diameter $0.9\ldots1.1\cdot10^{-10}\,\text{m}$) the number is $4.5\cdot10^{5}\ldots1.1\cdot10^{6}$, always the same order of magnitude. The result fits: a hair is barely thick enough to see and an atom is about $7\cdot10^{5}$ times smaller than a hair, which rounds to six steps of powers of ten (from $10^{-4}$ to $10^{-10}$).
