@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: cd84700621d71f1d
+CONTENT-HASH: a18c4c8cff197de4
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-5/lesson.md:143 — Ungrammatical Cavendish sentence. "Henry Cavendish määritti vuonna 1798 Maan keskitiheyden mittaamalla lyijypallojen välistä heikkoa gravitaatiovuorovaikutusta."
-- content/fi/FY5/fy5-5/inquiry.json:342 (`siirto`, mistake 6378) — Argues with g, which the lesson marks syventävä. Write "koska $F \\propto \\tfrac{1}{r^2}$".
-- assets/sims/fy5/fy5-5/sim.js:75 (`record`) — Koe 2's "Alkutila" leaves a graph point at r = 4,0 m that the student never chose (masses are set before r), although Käyttöohje says points come from visited distances. Record only after all preset values are set, or clear the graph then.
-- assets/sims/fy5/fy5-5/sim.js (force arrows) — At 390 px, Koe 1's start-state forces (83,4 µN) are small red triangles inside the rocks, hard to compare by length. The readout and labels carry the evidence. A longer fixed narrow-layout force scale would help, if it still fits at r = 2 m.
+- inquiry.json:438 (koe-2) — the experiment that tests Ennuste 2, and the conclusion that needs it, sit inside the closed "Lisää tutkittavaa" box (capture #20); mark koe-2 `"core": true` so it stays in view beside Koe 1.
 
 ## Checked
-- Slot goals covered: gravitation law, weight, field (marked syventävä), cosmic structures. The opening question is answered.
-- Both predictions precede the evidence; each experiment varies one quantity and its readings discriminate between the options.
-- Pohjatiedot (closed) names prerequisites without answering the predictions.
-- Conclusion asks for reasoning from the recorded tables; option feedback names the misconception.
-- Sim moved at 390 px (m1 = 1 and 10 t, r = 2, 6, 10 m): readings, arrows and graph behave sensibly.
-- Worked example is staged in seven steps and can be followed.
-- Theory figures sit beside their paragraphs at 1280 px; no wall of text.
-- Tarkista and exit ticket test core ideas with followable solutions; workload fits one lesson.
+- Opening question (does the apple pull the Earth, why does the Earth not move) is left to the student, then answered by Koe 1, the theory and the reflection.
+- Koe 1 and Koe 2 can refute every wrong option of the two predictions; each lock and variable is controlled.
+- Slot goals covered (law, equal forces, field strength, role in structure formation); the field section is clearly marked Syventävä.
+- Figures sit by their paragraphs and are legible at 390 px; the force arrows are equal where the text says so.
+- Worked example is staged 7/7, symbolic first, with an order-of-magnitude check.
+- Transfer task asks for a new quantity (height for half the force), with hints and two recognisable mistakes.
+- Checks and exit ticket test mass against weight, proportionality and the structure argument with observable criteria.
+- Simulation at 390 and 1280 px: arrows, scales, readout and controls readable.

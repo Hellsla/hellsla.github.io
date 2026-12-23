@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 01858094911ec4b7
+CONTENT-HASH: 66e73c3b621adec0
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the reworded L2-04 hint (value 0.225) points at the inverted ratio by asking which level drop the reverberation time refers to and how it compares with the measured one; gives no number; language clear. solutions.md change is teacher-approved.
+- Delta only (L2-10 solution): the reworded "Vastaus" sentence is clearer than before.
+- The new part c) answer separates what follows at the upper action value from what follows above it; it matches the question and the later conclusion that protectors are required at $85\,\text{dB(A)}$.
+- No value, step or answer box changed; Finnish is clear.
