@@ -30,13 +30,13 @@ def heat_end():
 
 
 def block():
-    return _flows("kal27-b", "Energiavirta: asiakkaille tarvitaan 410 MWh, häviö 12 %.",
-                  r"?", r"410\,\text{MWh}", r"12\,\%", 0.88)
+    return _flows("kal27-b", "Energiavirta: asiakkaille tarvitaan 410 MWh, häviö 12,0 %.",
+                  r"?", r"410\,\text{MWh}", r"12{,}0\,\%", 0.88)
 
 
 def block_end():
-    return _flows("kal27-b2", "Energiavirta: 466 MWh lähtee, 410 MWh tulee perille, 56 MWh häviää.",
-                  r"466\,\text{MWh}", r"410\,\text{MWh}", r"56\,\text{MWh}", 0.88)
+    return _flows("kal27-b2", "Energiavirta: 466 MWh lähtee, 410 MWh tulee perille, 55,9 MWh häviää.",
+                  r"466\,\text{MWh}", r"410\,\text{MWh}", r"55{,}9\,\text{MWh}", 0.88)
 
 
 FIGURES = {"heat": heat, "heat-end": heat_end, "block": block, "block-end": block_end}

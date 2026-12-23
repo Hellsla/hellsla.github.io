@@ -107,7 +107,7 @@
      "p": "Mitä suurempi virta, sitä enemmän johdin lämpenee."
     },
     {
-     "p": "Siksi pitkä matka siirretään **suurella jännitteellä**."
+     "p": "Siksi pitkä matka siirretään **suurella jännitteellä**: virta ja häviö pysyvät pieninä."
     }
    ],
    "right": [
@@ -194,6 +194,9 @@
     },
     {
      "p": "Häviöprosentti lasketaan **lähtevästä** energiasta."
+    },
+    {
+     "p": "Kuvan luvut ovat Suomesta vuodelta 2024."
     }
    ],
    "right": [
@@ -351,7 +354,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "Kaupunginosan asiakkaat tarvitsevat viikossa $410\\,\\text{MWh}$ lämpöä. Verkon häviö on $12\\,\\%$ lähtevästä energiasta.",
+     "p": "Kaupunginosan asiakkaat tarvitsevat viikossa $410\\,\\text{MWh}$ lämpöä. Verkon häviö on $12{,}0\\,\\%$ lähtevästä energiasta.",
      "f": false
     },
     {
@@ -374,31 +377,31 @@
    "title": "Ratkaisu: tarvittava energia",
    "box": "Ratkaisu 2",
    "cols": "c64",
-   "notes": "Yleinen virhe: lisätä $12\\,\\%$ perille tulevaan energiaan. Prosentti lasketaan lähtevästä energiasta.",
+   "notes": "Yleinen virhe: lisätä $12{,}0\\,\\%$ perille tulevaan energiaan. Prosentti lasketaan lähtevästä energiasta.",
    "left": [
     {
-     "p": "$E_\\text{perille} = 410\\,\\text{MWh}$, häviö $12\\,\\%$",
+     "p": "$E_\\text{perille} = 410\\,\\text{MWh}$, häviö $12{,}0\\,\\%$",
      "f": false
     },
     {
-     "p": "$\\eta = 0{,}88$, $\\ t = 168\\,\\text{h}$",
+     "p": "$\\eta = 0{,}880$, $\\ t = 168\\,\\text{h}$",
      "f": false
     },
     {
      "h": "a) Lähtevä energia"
     },
     {
-     "math": "E_\\text{lähtö} = \\frac{E_\\text{perille}}{\\eta} = \\frac{410\\,\\text{MWh}}{0{,}88} \\approx {n:lh:3}\\,\\text{MWh}",
+     "math": "E_\\text{lähtö} = \\frac{E_\\text{perille}}{\\eta} = \\frac{410\\,\\text{MWh}}{0{,}880} \\approx {n:lh:3}\\,\\text{MWh}",
      "main": true
     },
     {
      "h": "b) Häviöteho"
     },
     {
-     "math": "P_\\text{häviö} = \\frac{E_\\text{lähtö} - E_\\text{perille}}{t} = \\frac{{n:hv:2}\\,\\text{MWh}}{168\\,\\text{h}} \\approx {n:pw:2}\\,\\text{MW}"
+     "math": "P_\\text{häviö} = \\frac{E_\\text{lähtö} - E_\\text{perille}}{t} = \\frac{{n:hv:3}\\,\\text{MWh}}{168\\,\\text{h}} \\approx {n:pw:3}\\,\\text{MW}"
     },
     {
-     "answer": "a) ${n:lh:3}\\,\\text{MWh}$, b) ${n:pw:2}\\,\\text{MW}$"
+     "answer": "a) ${n:lh:3}\\,\\text{MWh}$, b) ${n:pw:3}\\,\\text{MW}$"
     }
    ],
    "right": [
