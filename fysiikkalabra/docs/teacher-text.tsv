@@ -1295,3 +1295,12 @@ date	lang	id	file	before	after	source
 2026-12-23	en	fy8-8	content/en/FY8/fy8-8/lesson.md	d0123baab6c01976	2c0222d5f2c2d290	Koottu hyväksyntä B 2026-12-23 863, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy8-8	content/fi-easy/FY8/fy8-8/inquiry.json	98bf6bd06b23d959	f760b572ecf2c5c1	Koottu hyväksyntä B 2026-12-23 863, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy8-8	content/fi-easy/FY8/fy8-8/lesson.md	8457721f158690bc	3535f6d4baacf5be	Koottu hyväksyntä B 2026-12-23 863, docs/hyvaksynnat.md
+2026-12-23	fi	fy5-16	content/fi/FY5/fy5-16/lesson.md	93fd86232b11b949	7d23fad39326ece4	docs/hyvaksynnat.md mainissa: B 899
+2026-12-23	en	fy5-16	content/en/FY5/fy5-16/lesson.md	83e4c1db143a9af4	8904d1d837d23b41	docs/hyvaksynnat.md mainissa: B 899
+2026-12-23	fi-easy	fy5-16	content/fi-easy/FY5/fy5-16/lesson.md	4941709da5056854	aa3dda02f8ba933e	docs/hyvaksynnat.md mainissa: B 899
+2026-12-23	fi	fy5-17	content/fi/FY5/fy5-17/exercises/exercises.json	fba89646017f9c8e	11753e836632cdc5	docs/hyvaksynnat.md mainissa: B 899
+2026-12-23	fi	fy5-17	content/fi/FY5/fy5-17/exercises/solutions.md	3a2b0c305b45273a	0ecf343001952018	docs/hyvaksynnat.md mainissa: B 899
+2026-12-23	en	fy5-17	content/en/FY5/fy5-17/exercises/exercises.json	09a2c3a8b4d98dec	f01168366dbc5280	docs/hyvaksynnat.md mainissa: B 899
+2026-12-23	en	fy5-17	content/en/FY5/fy5-17/exercises/solutions.md	c0bf91804c5de6a7	f2924c2b874dd534	docs/hyvaksynnat.md mainissa: B 899
+2026-12-23	fi-easy	fy5-17	content/fi-easy/FY5/fy5-17/exercises/exercises.json	b5b551f0a0cfd3a4	0167705bf07ffe19	docs/hyvaksynnat.md mainissa: B 899
+2026-12-23	fi-easy	fy5-17	content/fi-easy/FY5/fy5-17/exercises/solutions.md	1c3721c18f40e315	2c45c6d65c85d32e	docs/hyvaksynnat.md mainissa: B 899
