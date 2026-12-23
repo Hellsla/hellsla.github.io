@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0cd3d0d9de2762fd
+CONTENT-HASH: bbf2c2624de1e256
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-- New feedback, L2-08 (9, 4, 10 J) and L2-09 (19.5, 3.976 kg): arithmetic and named error agree; answer not disclosed.
-- Translated feedback matches the Finnish meaning; language is correct and plain.
+- L2-09 feedback for 3.976: dropping the symbol g keeps the meaning; 39 J / 9.81 m/s^2 = 3.976 agrees with the named error.
+- The hint still points to the missing height without giving the answer (2.0 kg).
+- The sentence is correct, plain Finnish and uses the lesson's term putoamiskiihtyvyys.
 - Text-only change; captures not opened.

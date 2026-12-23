@@ -321,7 +321,7 @@
       "figure": "fy4-7/ep-kuvaaja",
       "mistakes": [
         {"value": 19.5, "feedback": "Laskit suoran kulmakertoimen. Se on laatikon paino, ei massa. Mitä vielä puuttuu?"},
-        {"value": 3.976, "feedback": "Jaoit energian vain putoamiskiihtyvyydellä $g$. Potentiaalienergia riippuu myös korkeudesta."}
+        {"value": 3.976, "feedback": "Jaoit energian vain putoamiskiihtyvyydellä. Potentiaalienergia riippuu myös korkeudesta."}
       ]
     },
     {
