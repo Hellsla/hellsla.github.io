@@ -88,7 +88,7 @@ def static(p):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--shots"); ap.add_argument("--jobs", type=int, default=os.cpu_count() or 2, help="decks tested at a time")
+    ap.add_argument("--shots"); ap.add_argument("--jobs", type=int, default=(os.cpu_count() or 2) * 3 // 2, help="decks tested at a time")
     ap.add_argument("--deck", help="one deck only, without the checks of the template (what a parallel run starts)")
     a = ap.parse_args()
     paths = ok.sources()
