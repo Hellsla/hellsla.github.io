@@ -45,6 +45,12 @@ def check(name, cond, detail=""):
     print(("ok   " if cond else "FAIL ") + name + (f"  {detail}" if detail and not cond else ""))
 
 
+def why(r):
+    """A failed command's detail: the exit code (negative: killed by that signal), then the ends of stderr and stdout apart,
+    so that a build that dies without a message still says how it ended."""
+    return f"exit {r.returncode}; stderr: {(r.stderr or '(empty)')[-1500:]}; stdout ends: {r.stdout[-300:]}"
+
+
 def _letters(s, n=40):
     """The first n letters of a text with markup, maths and punctuation removed: enough to tell two options apart."""
     # maths first ("$W < 0$" is not a tag), display maths before inline: "$$a = b$$." is built as "$$a = b\text{.}$$"
@@ -330,7 +336,7 @@ def generic(lid):
     data = inquiry.load(folder)
     if data is None: print(f"{lid}: no inquiry.json"); sys.exit(1)
     e = inquiry.validate(folder, data, (folder / "lesson.md").read_text()); check("validates", not e, "\n".join(e))
-    r = subprocess.run([PY, ROOT / "scripts/build.py", lid], capture_output=True, text=True, cwd=LROOT); check("builds", r.returncode == 0, (r.stdout + r.stderr)[-300:])
+    r = subprocess.run([PY, ROOT / "scripts/build.py", lid], capture_output=True, text=True, cwd=LROOT); check("builds", r.returncode == 0, why(r))
     if failed: return
     acts = data["activities"]
     exps = [a for a in acts if a["type"] == "experiment"]; preds = [a for a in acts if a["type"] == "choice" and a.get("reveal")]
@@ -563,7 +569,7 @@ with tempfile.TemporaryDirectory() as tmp:
     env = {**os.environ, "FYSIIKKALABRA_ROOT": tmp}
     r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-2"], capture_output=True, text=True, cwd=ROOT, env=env)
     classic = (troot / "preview/fy3-2.html").read_text() if r.returncode == 0 else ""
-    check("classic lesson builds", r.returncode == 0, (r.stdout + r.stderr)[-300:])
+    check("classic lesson builds", r.returncode == 0, why(r))
     check("classic lesson keeps its layout", '<article id="teoria">' in classic and 'class="stage"' not in classic and 'inquiry.js' not in classic
           and '<a href="#teoria">Teoria</a><a href="#sim">Simulaatio</a><a href="#exit">Pohdintatehtävä</a><a href="#exercises">Tehtävät</a>' in classic
           and '<section id="sim"><h2>Simulaatio</h2>' in classic and classic.index('<section id="sim">') < classic.index('<h2>Esimerkki</h2>'))
@@ -600,7 +606,7 @@ for _name, _h2 in (("Finnish", "<h2>Syventävä esimerkki</h2>"), ("another lang
     check(f"`## Esimerkki` and a second example headed in {_name} are both staged", _html.count('<div class="worked" data-steps="1">') == 2 and _h2 in _html, _html)
 
 r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-2"], capture_output=True, text=True, cwd=ROOT)
-check("pilot builds", r.returncode == 0, (r.stdout + r.stderr)[-300:])
+check("pilot builds", r.returncode == 0, why(r))
 page_html = (ROOT / "preview/fy3-2.html").read_text()
 for sid, title in inquiry.STAGES: check(f"stage {sid} rendered", f'<section class="stage" id="{sid}"' in page_html and title in page_html)
 order = [page_html.index(f'id="{sid}"') for sid, _ in inquiry.STAGES]; check("stages in order", order == sorted(order))
@@ -637,7 +643,25 @@ try:
 except Exception as ex:
     print("skipped browser tests:", ex); print(f"\n{passed} passed, {failed} failed, browser part skipped"); sys.exit(1 if failed else 0)
 
-url = (ROOT / "preview/fy3-2.html").as_uri()
+# the page the browser part drives: a copy of fy3-2 as it was before B 686 (teacher 2026-12-23: the first prediction is
+# required and experiment 2 stays in view), so the optional box and the "one task in view" behaviour stay tested; the chapter
+# itself is tested by the generic run
+pilot = pathlib.Path(tempfile.mkdtemp())
+for n in ("templates", "lang", "yo", "curriculum.json", "competencies.json", "glossary.json"):
+    src = ROOT / n
+    if src.is_dir(): shutil.copytree(src, pilot / n)
+    elif src.exists(): shutil.copy(src, pilot / n)
+shutil.copytree(folder, pilot / "content/fi/FY3/fy3-2", ignore=shutil.ignore_patterns("review", "packet-*"))
+shutil.copytree(ROOT / "lessons/FY3/fy3-2", pilot / "lessons/FY3/fy3-2", ignore=shutil.ignore_patterns("__pycache__"))
+shutil.copytree(ROOT / "assets/pics", pilot / "assets/pics")
+_d = json.loads((pilot / "content/fi/FY3/fy3-2/inquiry.json").read_text())
+next(x for x in _d["activities"] if x["id"] == "pred-1")["optional"] = True
+next(x for x in _d["activities"] if x["id"] == "exp-2").pop("core", None)
+(pilot / "content/fi/FY3/fy3-2/inquiry.json").write_text(json.dumps(_d, ensure_ascii=False))
+r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-2"], capture_output=True, text=True, cwd=ROOT, env={**os.environ, "FYSIIKKALABRA_ROOT": str(pilot)})
+check("the browser pilot builds", r.returncode == 0, why(r))
+shutil.copy(pilot / "preview/fy3-2.html", ROOT / "preview/fy3-2-pilotti.html")   # beside the site's own files (vendor, scripts, pictures)
+url = (ROOT / "preview/fy3-2-pilotti.html").as_uri()
 with sync_playwright() as pw:
     b = launch(pw)
     pg = b.new_page(viewport={"width": 1280, "height": 900})
@@ -844,7 +868,7 @@ with tempfile.TemporaryDirectory() as tmp:
     act(d, "exp-2")["predict"] = {"key": "P", "unit": "W", "tolerance": 0.05, "abs": 0.2, "prompt": "Arvioi teho $P$."}
     (troot / "content/fi/FY3/fy3-2/inquiry.json").write_text(json.dumps(d, ensure_ascii=False))
     r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-2"], capture_output=True, text=True, cwd=ROOT, env={**os.environ, "FYSIIKKALABRA_ROOT": tmp})
-    check("predict: the page builds", r.returncode == 0, (r.stdout + r.stderr)[-300:])
+    check("predict: the page builds", r.returncode == 0, why(r))
     purl = (troot / "preview/fy3-2.html").as_uri()
     # the sim of fy3-2 has no hide of its own: give its adapter one that records the calls, as a sim's would redraw
     HIDE = """Object.defineProperty(window, 'defineSimAdapter', { configurable: true, set(f) { Object.defineProperty(window, 'defineSimAdapter', { configurable: true, writable: true,

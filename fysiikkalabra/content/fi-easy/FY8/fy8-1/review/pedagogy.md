@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: bf654a249a385e79
+CONTENT-HASH: 1dc42d69e974dacb
 
 ## Blocking
 
 ## Polish
-- lesson.md:190 — the new stopping-voltage paragraph illustrates with $E_\text{k,max} = 0{,}78\,\text{eV}$, the old worked-example value (now 0,70) — use 0,70 so the two agree.
-- lesson.md "stopping voltage" subsection — the photocell (cathode, anode, retarding voltage) is described in words only, and exercises L2-05, L3-04 and L3-05 rest on it — add a small labelled circuit figure beside the paragraph.
-- lesson.md worked example — still the same case as experiment 2 (405 nm, sodium), so the student has already seen the value — use another metal or wavelength.
-- lesson.md Ydinajatus — $W$ is given in eV before the unit is introduced at the end of the chapter — gloss it in one clause at first use.
+- content/fi-easy/FY8/fy8-1/inquiry.json:285 — ”Kuvaajan lukeminen” otsikoi taulukon lukemista — ”**Taulukon lukeminen:**”.
+- content/fi-easy/FY8/fy8-1/inquiry.json:285 — ”noin $525\,\text{nm}$ kohdalla” (myös rivit 299 ja 387, ”$620\,\text{nm}$ kohdalta”) — ”noin $525\,\text{nm}$:n kohdalla”, ”noin $620\,\text{nm}$:n kohdalta”.
+- content/fi-easy/FY8/fy8-1/lesson.md:190 — pysäytysjänniteesimerkissä on $0{,}78\,\text{eV}$, vaikka esimerkki ja kokeet antavat 0,70 eV — käytä arvoa 0,70 (sama lähdetekstissä).
+- content/fi-easy/FY8/fy8-1/inquiry.json:165 — ennuste 2 paljastuu vain valinnaisella kokeella 3, ja johtopäätös kysyy punaisesta valosta — siirrä koe-1 ydinpolulle (muutos kaikkiin kieliin).
 
 ## Checked
-- Scope: changes since the last PASS (work functions 2,36 / 3,66 / 4,34 eV, new stopping-voltage subsection, exit ticket, inquiry values) and their captures; unchanged parts stand on the earlier review.
-- Predictions, experiment feedback, conclusion and example use one set of values: hf 3,06 and 1,91 eV, Ek 0,70 eV, threshold 525 nm; no old 2,28 eV or 544 nm left.
-- Koe 3 can still locate the threshold: electrons at 520 nm, none at 530 nm, calculation 525 nm.
-- Stop-and-think with rounded 2,4 eV gives 0,6 and 3,6 eV; the conclusion (more than fivefold) holds.
-- The new subsection defines the stopping voltage before the exercises use it; the steps follow.
-- Energy and Ek(f) figures are legible at 390 px; sim readout shows W = 2,36 eV and Ek 0,70 eV.
-- Exit ticket (590 vs 470 nm on sodium) still tests frequency against intensity.
+- Full packet read: the opening question stays open until the student commits; predictions, experiments, conclusion, theory, example, checks and exit ticket follow one path on the slot's goals.
+- Plain Finnish keeps the content: short sentences, electroscope and interference explained, no lost condition or reasoning step.
+- Values agree: hf 3,06 and 1,91 eV, Ek 0,70 eV, threshold 525 nm, transfer 653 nm.
+- Option feedback names each misconception; hints and solutions can be followed step by step.
+- Worked example is staged; retrieval, reflection, error-spotting and the third check are optional.
+- Own Playwright renders of the built preview at 390 and 1280 px: figures labelled and legible; no horizontal overflow or page errors.
+- Simulation at 390 px: labels, controls and readout understandable, decimal commas.
 - Exercises not judged here. Hash unchanged at the end.

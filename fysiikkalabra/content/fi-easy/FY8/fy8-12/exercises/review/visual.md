@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 6559f6723de456c3
-SCOPE: delta numbers,reflow,typography from 81b5cf5d2daaa058 base 4b05399
+CONTENT-HASH: e9d74f6fc2e19547
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md, 12-20 (net-rate): the second aligned block's last rows (`d = ...\ln` over a nested \dfrac) are tall but legible at 390 px; no change asked.
-- [Minor] Kaava blocks mix a centred `=` column with left-aligned first rows (e.g. the Ln block); harmless, consistent with mathlayout.
+- [Minor] figure fy8-12/tuntematon (tasks 12-18, 12-25) at 360 px — tick numbers render under 13 px; may wait, since the shared task-figure width causes it and zoom reads it — widen task figures on a phone.
+- [Minor] solutions.md 12-25 Vastaus — straight quotes "enintään" — ”enintään”.
+- [Minor] task 12-18 — the question says "pulsseina minuutissa", the field shows min⁻¹ and the answer "pulssia/min" — use one form.
 
 ## Checked
-- Delta (all changed Kaava steps: E=hf with f, E, lambda rows; net pulse rate; lead+concrete; half-thickness ln chains; background-subtracted 30 min^-1 block; A=R/(T eta); log solution) at 390 px, own clips, 9 blocks viewed. Own 390 px clips of every Kaava block (preview build; packet captures of exercises are 1280 only): no overflow, no red KaTeX.
-- Rows break one equation per row, '=' column aligned, nested fractions and exponents legible, units upright, no clipping.
+- Full set, own captures from preview/fi-easy (`?ratkaisut=1`), no captures from the packet list used.
+- 360 px: all 25 exercises with solutions open (10 sheets), and every mistake feedback typed in and checked.
+- 1280 px: tasks 12-1 to 12-3, 12-12 to 12-14, 12-16, 12-17, the 12-18 graph and the 12-24 table; the other 1280 px cards not opened.
+- No katex-error, no horizontal overflow, no page errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

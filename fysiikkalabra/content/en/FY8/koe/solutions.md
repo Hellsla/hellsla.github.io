@@ -182,10 +182,11 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 - The points are joined into a broken line.
 
 ### Hyväksytään myös
-- In part c another justified way of forming the extreme lines (for example by drawing) earns the same points when the lines pass inside all the error bars.
-- In part d another justified source of error (for example the zero error of the meter or the voltage drop of the protective resistor), provided the direction of its effect is correctly justified.
-- In part b the slope of the least-squares line; the result $6.5\text{–}7.1 \cdot 10^{-34}\,\text{J}\,\text{s}$.
-- In part c an estimate of the uncertainty in another justified way, when the result is $0.5\text{–}1.0 \cdot 10^{-34}\,\text{J}\,\text{s}$.
+- In part c another justified way of forming the extreme lines (for example by drawing) earns the same points when the lines pass inside all the error bars. Earns the tick *I drew the steepest and the …*.
+- In part d another justified source of error (for example the zero error of the meter or the voltage drop of the protective resistor), provided the direction of its effect is correctly justified. Earns the ticks *I named a source of error …* and *I wrote how the error affects …*.
+- In part b the slope of the least-squares line; the result $6.5\text{–}7.1 \cdot 10^{-34}\,\text{J}\,\text{s}$. Earns the tick *I read the slope or other …*.
+- In part c an estimate of the uncertainty in another justified way, when the result is $0.5\text{–}0.8 \cdot 10^{-34}\,\text{J}\,\text{s}$. Earns the tick *I calculated the uncertainty as half …*.
+- In part d a justified remark that the deviation is within the measurement uncertainty: the steepest and the shallowest line of part c cross the vertical axis on different sides of the origin, so a line through the origin also fits the error bars. It earns the same points. Earns the ticks *I named a source of error …* and *I wrote how the error affects …*.
 
 ## fy8-k3
 
@@ -193,7 +194,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 **Find:** the $(t, N)$ graph and a model that fits it
 **Graph:** On the horizontal axis is the time $t$ ($\text{min}$) and on the vertical axis the number of pulses $N$, both with an even scale. The eight points are marked as separate points.
 
-<svg data-fig="fy8-k3-graph" viewBox="0 0 600 420" role="img" aria-label="Graph: the number of pulses counted $N$ during 30 seconds as a function of the time $t$ in minutes. Eight measurement points decrease from 803 to 88 at the moments 0–10 minutes and lie on a decreasing, downward-convex exponential curve. Dashed lines show that the curve has halved from its initial value to about 400 at 3.2 minutes." style="max-width:100%;font-size:24px">
+<svg data-fig="fy8-k3-graph" viewBox="0 0 600 420" role="img" aria-label="Graph: the number of pulses counted $N$ during 30 seconds as a function of the time $t$ in minutes. Eight measurement points decrease from 803 to 88 at the moments 0–10 minutes and lie on a decreasing, exponential curve that is concave up. Dashed lines show that the curve has halved from its initial value to about 400 at 3.2 minutes." style="max-width:100%;font-size:24px">
   <line x1="128" y1="380" x2="128" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="166" y1="380" x2="166" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="204" y1="380" x2="204" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -273,7 +274,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
   <foreignObject x="100" y="212" width="60" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$N = 400$</span></div></foreignObject>
 </svg>
 
-**Model answer:** The points fall quickly at first and more and more slowly, so an exponential decrease $N = N_0 e^{-\lambda t}$ fits as the model and not a line. A smooth, downward-convex curve is fitted to the points; it starts at about $800$ and approaches zero. The points are not joined into a broken line. The points deviate from the curve at random in both directions.
+**Model answer:** The points fall quickly at first and more and more slowly, so an exponential decrease $N = N_0 e^{-\lambda t}$ fits as the model and not a line. A smooth, curve that is concave up is fitted to the points; it starts at about $800$ and approaches zero. The points are not joined into a broken line. The points deviate from the curve at random in both directions.
 
 ### b)
 **Given:** the curve of part a, initial value $N_0 \approx 800$
@@ -313,8 +314,8 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 - It is thought that the law of decay predicts every measurement exactly.
 
 ### Hyväksytään myös
-- In part a $\ln N$ as a function of time and a line fitted to it; then the negative of the slope is $\lambda$.
-- In part c an exponential fit to the data (for example with a spreadsheet); the result $\lambda = 0.21\text{–}0.23\,\text{min}^{-1}$ and $N = 26\text{–}35$.
+- In part a $\ln N$ as a function of time and a line fitted to it; then the negative of the slope is $\lambda$. Earns the ticks *I chose an exponentially decreasing model …* and *I drew a smooth, curve that is concave up …*.
+- In part c an exponential fit to the data (for example with a spreadsheet); the result $\lambda = 0.21\text{–}0.23\,\text{min}^{-1}$ and $N = 26\text{–}35$. Earns the tick *I substituted the values with their …*.
 
 ## fy8-k4
 
@@ -362,8 +363,8 @@ Deuterium and tritium nuclei have a positive charge, so they repel each other el
 - The reason for the conditions of fusion is said to be the lack of motion of the nuclei and not their electric repulsion.
 
 ### Hyväksytään myös
-- In part d a mention that in practice fusion happens through quantum mechanical tunnelling, although the thermal energy is smaller than the electric potential barrier.
-- In part b the energy of the reaction as the difference of binding energies $E_\text{B}(\text{He}) - E_\text{B}(\text{D}) - E_\text{B}(\text{T})$, when the result is $17.5\text{–}17.7\,\text{MeV}$.
+- In part d a mention that in practice fusion happens through quantum mechanical tunnelling, although the thermal energy is smaller than the electric potential barrier. Earns the tick *I wrote that the nuclei must …*.
+- In part b the energy of the reaction as the difference of binding energies $E_\text{B}(\text{He}) - E_\text{B}(\text{D}) - E_\text{B}(\text{T})$, when the result is $17.5\text{–}17.7\,\text{MeV}$. Earns the ticks *I calculated the total masses of …* and *I took the difference: the decrease …*.
 
 ## fy8-k5
 
@@ -373,7 +374,7 @@ Deuterium and tritium nuclei have a positive charge, so they repel each other el
 **Principle:** When an atom moves from an upper energy level to a lower one, it emits a photon whose energy is the energy difference of the levels. The energy and the wavelength of a photon are related by the equation $E = hf = \tfrac{hc}{\lambda}$.
 **Formula:** $$\begin{aligned} E &= E_3 - E_2 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E} \end{aligned}$$
 **Conversions:** $$\begin{aligned} 1.889\,\text{eV} &= 1.889 \cdot 1.602 \cdot 10^{-19}\,\text{J} \\ &= 3.026 \cdot 10^{-19}\,\text{J} \end{aligned}$$
-**Substitution:** $E = -\dfrac{13.6\,\text{eV}}{9} - \left(-\dfrac{13.6\,\text{eV}}{4}\right) = 1.889\,\text{eV}$. First $$\begin{aligned} hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\ &= 1.986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Then $\lambda = \dfrac{hc}{E} = \dfrac{1.986 \cdot 10^{-25}\,\text{J}\,\text{m}}{3.026 \cdot 10^{-19}\,\text{J}} \approx 6.565 \cdot 10^{-7}\,\text{m}$
+**Substitution:** $E = -\dfrac{13.6\,\text{eV}}{9} - \left(-\dfrac{13.6\,\text{eV}}{4}\right) = 1.889\,\text{eV}$. First $$\begin{aligned} hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\ &= 1.986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Then $\lambda = \dfrac{hc}{E} = \dfrac{1.986 \cdot 10^{-25}\,\text{J}\,\text{m}}{3.026 \cdot 10^{-19}\,\text{J}} \approx 6.56 \cdot 10^{-7}\,\text{m}$
 **Answer:** The wavelength of the photon is about $656\,\text{nm}$, so the light is visible red light.
 **Reasonableness:** The wavelengths of visible light are $400\text{–}700\,\text{nm}$, and $656\,\text{nm}$ is the red line H$\alpha$ of the Balmer series of hydrogen.
 
@@ -411,8 +412,8 @@ The state of an electron confined around the nucleus is a standing wave, and onl
 - An orbital is described as the path of the electron.
 
 ### Hyväksytään myös
-- In part a the calculation with the product $hc = 1240\,\text{eV}\,\text{nm}$: $1240 : 1.889 \approx 656\,\text{nm}$.
-- In part c the answer in electronvolts only.
+- In part a the calculation with the product $hc = 1240\,\text{eV}\,\text{nm}$: $1240 : 1.889 \approx 656\,\text{nm}$. Earns the ticks *I wrote the starting equation and …* and *I substituted the values with their …*.
+- In part c the answer in electronvolts only. Earns the tick *I wrote the unit in the …*.
 
 ## fy8-k6
 
@@ -534,9 +535,9 @@ The model assumes a narrow beam of radiation of one energy; real radiation also 
 - The limit of the dose rate is compared with the annual dose without the time of stay.
 
 ### Hyväksytään myös
-- In part b the net pulse rate as a function of the thickness (directly, no logarithm) and an exponential curve fitted to it (for example with a spreadsheet); then $\mu$ is obtained from the exponent of the fit.
-- In part d a calculated result of $30\text{–}33\,\text{mm}$, when it follows from the student's own value of $\mu$.
-- In part e the uncertainty with only $\sqrt{N}$ ($\sqrt{870} \approx 29.5$, that is, $3.4\,\%$ or $3.7\,\%$ compared with the net) earns full points when it is justified.
+- In part b the net pulse rate as a function of the thickness (directly, no logarithm) and an exponential curve fitted to it (for example with a spreadsheet); then $\mu$ is obtained from the exponent of the fit. Earns the ticks *I chose a form that shows …* and *I drew a straight line or …*.
+- In part d a calculated result of $30\text{–}33\,\text{mm}$, when it follows from the student's own value of $\mu$. Earns the tick *I substituted the values with their …*.
+- In part e the uncertainty with only $\sqrt{N}$ ($\sqrt{870} \approx 29.5$, that is, $3.4\,\%$ or $3.7\,\%$ compared with the net) earns full points when it is justified. Earns the ticks *I calculated the scatter of the …* and *I calculated the relative uncertainty as …*.
 
 ## fy8-k7
 

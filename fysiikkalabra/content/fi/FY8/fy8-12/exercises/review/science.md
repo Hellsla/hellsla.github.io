@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fb46aec0512cf1e0
-SCOPE: delta numbers,reflow,typography from 15261a26498e83ce base 4b05399
+CONTENT-HASH: e61997c5044876b3
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:76 (L1-05) — "$E = hf$, josta:" is followed by $f = c/\lambda$, which does not follow from $E = hf$: it is the wave equation, a second basic law. The chain is right. Fix: "$E = hf$ ja $f = c/\lambda$, joten $E = hc/\lambda$ ja $\lambda = hc/E$".
-- exercises/solutions.md:143 (L2-02) and :472 (L3-05) — the same "josta" problem. $I_2 = I_1(\tfrac12)^{\dots}$ and $T = (\tfrac12)^{d/d_{1/2}}$, $R = AT\eta$ are further relations, not consequences of the first row. Fix: write "ja" or "sekä" for the added laws.
-- exercises/solutions.md:249 (L3-02) — the required net rate ($30\,\text{min}^{-1}$) is written as $R_\text{t}$ in $(\tfrac12)^{d/d_{1/2}} = R_\text{t}/(R_0 - R_\text{t})$. This is only correct because the requirement happens to equal the background. The text before 8g had the same issue. Fix: a symbol of its own, e.g. $R_\text{s}$.
 
 ## Checked
-- The hash was fb46aec0512cf1e0 at the start and the end. Scope: delta on solutions.md only.
-- The packet's diff view flattens the aligned blocks, so I read the Kaava blocks on disk. Each is a proper `aligned` block with one equation per row.
-- A script compared the file with the pre-8g commit e16119cde8. Every changed line lies inside a Kaava step. No Annettu, Muunnokset, Sijoitus, Vastaus or Järkevyys line changed, and exercises.json and answers.py are unchanged.
-- I checked each new derivation step. The ratio form $\tfrac{N_0 - N_\text{t}}{N - N_\text{t}} = 2^{d/d_{1/2}}$, its logarithm and $d_{1/2} = \tfrac{d \ln 2}{\ln(\dots)}$ are correct (L2-03, L2-06, L3-04). So are the equal-attenuation rearrangement (L2-04), the net rate (L2-01, L1-07), the two-shield product (L2-02), the activity $A = R/(T\eta)$ (L3-05) and $d = d_{1/2}\ln(R_0/R)/\ln 2$ (L3-07).
-- Every Kaava now starts from the basic law and ends in the symbolic form that is substituted.
-- I recomputed L1-05: $\lambda = hc/E = 98{,}4\,\text{nm}$ for $12{,}6\,\text{eV}$. L3-02 gives $d_{1/2} = 5{,}55\,\text{mm}$ and $d = 34{,}99\,\text{mm}$. Both are unchanged and agree with the solutions.
+- Read (Finnish): the diff since my FAIL (only two feedback texts changed); task text, answer, `mistakes` and full solution of L1-01, L1-03, L1-04, L1-07, L2-01 and L2-02; the beta/gamma task L2-07 with its options and feedback; answers.py. The other tasks are unchanged and were not read again.
+- Both blocking items are fixed: L1-01 (81.1) and L1-04 (92.33) now say "Tämä on säteestä poistuva osa. Kumpaa kysyttiin?". That is right for a narrow beam whether a photon is absorbed or scattered, and agrees with L2-07.
+- All nine values recomputed from the task texts: 100 - 18.896 = 81.104; 18/8 = 2.25; 100 - 7.675 = 92.325; 1215/0.75 = 1620; 1215 - 90 = 1125; 1260/180 = 7.0; lead only 28.358; concrete only 2.859; sum 31.217. All agree.
+- The six answers recomputed: 18.9 %, 6.0 mm, 7.67 %, 1530 per min, 6.60 1/s, 0.811 %; the solutions reach the same values.
+- The answer check (`flJudge` in templates/virhe.js) answers "no" for all nine, so each feedback can show.
+- The feedback of L1-03, L1-07, L2-01 and L2-02 names the error that gives each number; none gives the answer away.

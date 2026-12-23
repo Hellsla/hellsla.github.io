@@ -116,7 +116,7 @@ $$, so $e\lambda = 1.602 \cdot 10^{-19}\,\text{C} \cdot 470 \cdot 10^{-9}\,\text
 \begin{aligned}
 1240\,\text{V}\,\text{nm} : 470\,\text{nm} &\approx 2.6\,\text{V}
 \end{aligned}
-$$. The voltage is greater than that of a red LED, about $1.9\,\text{V}$, because a photon of blue light needs more energy. In the data sets of this chapter the measured threshold voltage is slightly smaller than this estimate. In the data sets of this chapter the difference is about $0.1\,\text{V}$.
+$$. The voltage is greater than that of a red LED, about $1.9\,\text{V}$, because a photon of blue light needs more energy. In the data sets of this chapter the measured threshold voltage is slightly smaller than this estimate; the difference is about $0.1\,\text{V}$.
 
 ## fy8-6-L2-02
 **Given:** peak wavelength $\lambda = 605\,\text{nm}$, threshold voltage $U_\text{k} = 1.95\,\text{V}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$
@@ -398,7 +398,7 @@ $$
 
 **Substitution:** $hc = 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}$, so $\dfrac{hc}{\lambda_1} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{620 \cdot 10^{-9}\,\text{m}} = 3.2040 \cdot 10^{-19}\,\text{J} = 2.0000\,\text{eV}$ and $\dfrac{hc}{\lambda_2} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{640 \cdot 10^{-9}\,\text{m}} = 3.1039 \cdot 10^{-19}\,\text{J} = 1.9375\,\text{eV}$, so $\Delta E = 2.0000\,\text{eV} - 1.9375\,\text{eV} = 0.0625\,\text{eV}$
 
-**Answer:** $\Delta E = 0.0625\,\text{eV}$, three significant figures like the wavelengths. An LED is not monochromatic because the energies of its photons vary: the intensity is at least half of the maximum when the energy of a photon is between $1.94\,\text{eV}$ and $2.00\,\text{eV}$, and these photons make up the main part of the spectrum.
+**Answer:** $\Delta E \approx 0.06\,\text{eV}$. Significant figures are lost in the difference of two nearly equal energies: an uncertainty of $0.5\,\text{nm}$ in the wavelengths gives a difference of $0.059\ldots0.066\,\text{eV}$. An LED is not monochromatic because the energies of its photons vary: the intensity is at least half of the maximum when the energy of a photon is between $1.94\,\text{eV}$ and $2.00\,\text{eV}$, and these photons make up the main part of the spectrum.
 
 The energy of a photon at the peak is about $1.97\,\text{eV}$. The energy gap is a property of the material, but the electrons and holes in the bands are at slightly different energies because of thermal motion, so the energies of the photons are distributed over a narrow interval around the energy gap.
 

@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6e2bb22260bd5517
+CONTENT-HASH: b1084bcb902dc168
+
 ## Blocking
-(none)
+
 ## Polish
-- The answer says "vapaina" for hadrons; the surrounding text could remind the student that a free particle is one seen alone (confinement). It is understandable as is.
-## Vanhan sisällön löydökset
-(none)
+
 ## Checked
-batch delta review: reworded pysahdy box on quark combinations. The question now asks which can exist as free particles; the answer calculates the charges and links them to meson, baryon and the non-hadron ud. This fixes the earlier mismatch between charge and detectability.
+- Scope reads as full because inquiry.json changed; as instructed, only the last commit's changes were judged, the rest rests on the earlier PASS.
+- Transfer task is now pi- -> mu- + antineutrino: solvable from the lesson's particle table and mass-energy relation, new to the student, not given away by the lesson; hints, both mistake messages and the solution follow the new data.
+- Scales figure and its description now show five electrons, consistent with each other.

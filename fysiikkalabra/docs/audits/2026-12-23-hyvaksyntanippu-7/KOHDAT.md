@@ -50,3 +50,47 @@ Irrottamiskynnyksen 10 mA perään: "Raja on suuntaa antava, ja joillakin ihmisi
 
 ## 14. Kertauskortti "Vesivoimalan teho", määritelmä
 "Voimalan sähköteho riippuu hyötysuhteesta η, veden tiheydestä ρ, virtaamasta Q ja putouskorkeudesta h."
+
+# Kohdat A–C (23.12.2026 noin klo 17.40)
+
+## A. FY7 luku 6, induktiokuva
+Voima punainen ja nopeus sininen, muuten kuten hyväksytty luonnos. Kuvat `kuvat/fy7-6-induktio-ennen-jalkeen-1280.png` ja `-360.png` (claude/teoriakuvat-fy6-fy8 f0fb8d69; vienti #2040, e08f2358).
+
+## B. FY8 luku 7, fy8-7-L3-01 (laserin pumppaus)
+Mallivastaus "vähintään 1,9 J" pysyy (B 851). Tehtävä hyväksyy vastaukset 1,80–1,91 J, joten myös 1,8 J kelpaa. Korvaa rivin B 873 kohdan "raja 6 %".
+
+## C. FY9 Säilymislait, Sovella 7 d ja 8 b
+Vastausruutu pois molemmista, koska ne jatkavat edellistä kohtaa. Mallivastaus ja pisteytys eivät muutu. Korvaa näiltä osin rivin B 873 kohdan "vastausruutu näkyviin".
+
+# Kohdat 1–8 (23.12.2026 noin klo 17.50)
+
+## 1. FY2 luku 3, fy2-3 `inquiry.json:458`, palaute
+- UUSI: "Jaoit wattitunteina annetun energian minuuteilla (1200 Wh : 90 min)." (ennen "tunteina")
+
+## 2. FY2 luku 3, fy2-3 `inquiry.json:81`, simulaation selite
+- UUSI: "Laitteiden tehot ovat tyypillisiä pyöristettyjä arvoja, eivät minkään tietyn laitteen mittauksia:" (ennen "ovat luvun taulukon tyypillisiä…")
+
+## 3. FY5 luku 16, tehtävä fy5-16-L2-10 c, ratkaisu
+- UUSI: "Kun altistus saavuttaa ylemmän toiminta-arvon 85 dB tai ylittää sen, kuulonsuojaimia on käytettävä. Jos arvo ylittyy, työnantajan on lisäksi laadittava meluntorjuntaohjelma ja merkittävä alueet, joilla tällaista altistumista voi esiintyä."
+
+## 4. FY5 Sovella fy5-s1 c, mallivastaus
+- NYT: "Silloin kärjen suurin kuorma olisi 1200 kNm : 392,4 m²/s² ≈ 3,0 t."
+- UUSI: "Silloin kärjen kuorman momentti saa olla enintään 600 kNm + 1071 kNm − 471 kNm = 1200 kNm, missä 1071 kNm on vastapainon momentti lisäyksen jälkeen ja 471 kNm puomin momentti. Kärjen suurin kuorma olisi siis m = M : (g · r) = 1 200 000 Nm : (9,81 m/s² · 40 m) ≈ 3060 kg, eli alaspäin pyöristettynä 3,0 t."
+
+## 5. FY3 kaavasivu (`docs/fy3/kaavanimet.tsv`), huomautus kaasun työstä
+- NYT (B-rivin mukainen): "…joten laajenevalle kaasulle ΔU = Q − pΔV."
+- UUSI: "…joten vakiopaineessa laajenevalle kaasulle ΔU = Q − pΔV."
+
+## 6. FY8 luku 7, lasersimulaatio (8.3)
+Kuva `kuvat/fy8-83-85-86-ennen-jalkeen.png` (claude/kuvakorjaukset-fy7-8 aa0ae98055). Käyrä piirtyy vain suurimpaan käytettyyn pumppaustehoon asti.
+- NYT: "haalea käyrä on mallin käyrä ja piste nykyinen tila"
+- UUSI: "piste on nykyinen tila, ja haalea käyrä näyttää mallin arvot suurimpaan käyttämääsi pumppaustehoon asti"
+
+## 7. FY8 luku 12, GM-putki (8.5)
+Sama kuva. Beeta tulee sisään ohuesta ikkunasta, ja vyöry levenee kohti lankaa ja päättyy siihen.
+
+## 8. FY8 luku 12, alkukuva (8.6)
+Sama kuva. Säteet loppuvat ennen levyjä. Vaihtotekstistä poistuu tieto, mikä levy pysäyttää minkäkin säteilyn.
+
+## 6 b. FY8 luku 7, lasersimulaation käyttöohjeen lisälause
+Kohdan 6 lauseen perään: "Käyrä alkaa alusta, kun vaihdat ainetta tai peilejä."

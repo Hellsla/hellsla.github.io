@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 71200cecd1876e3e
+CONTENT-HASH: 084b999868939624
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md fy3-s3 c, Principle — unbalanced parenthesis "(part d) estimates the effect of warming)" — write "(part d estimates the effect of warming)".
-- solutions.md fy3-s3 d, third bullet — the ideal-gas note and the answer to "how should the result be used" are buried in the temperature assumption — give each its own paragraph.
-- tasks.json fy3-s3 a tolerance — 10 cm3 sits at the very edge of 10.3 (3 %) — say in the solution that 10 is accepted, or use 0.04.
+- solutions.md fy3-s3 c, Principle — nested parenthesis reads as unbalanced, "(part d) estimates the effect of warming)" -> "(part d estimates the effect of warming)".
+- solutions.md fy3-s3 d, third bullet — the ideal-gas note and the answer on how to use the result are buried in the temperature assumption; give each its own paragraph.
+- tasks.json fy3-s3 a — 10 cm3 sits at the edge of the 3 % tolerance around 10.3; say that 10 is accepted or widen to 4 %.
 
 ## Checked
 - Three authentic, unfamiliar situations (solar collector, pressure cooker, diving) with data to interpret and connected parts of rising demand; no heading names the model.
-- Rubrics are specific and award nothing irrelevant; the solutions can be learnt from; common mistakes are real.
-- Workload fits a 2 op course; variety across graph analysis, table interpolation and energy, gas laws.
-- The model graph's description is in English and matches the solution.
-- docs/coverage/FY3.md does not exist, so no coverage gaps were judged.
+- Rubrics are specific with nothing irrelevant; solutions can be learned from; common mistakes are real.
+- Workload fits the course; the tasks vary (graph analysis, interpolation and energy, gas laws).
+- The reworded sentence in fy3-s2 a reads clearly.
+- docs/coverage/FY3.md is not in this checkout, so coverage gaps were not judged.

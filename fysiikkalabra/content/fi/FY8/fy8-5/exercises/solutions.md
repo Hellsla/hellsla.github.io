@@ -129,7 +129,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
 $$ ja sitten $\lambda_\text{max} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5{,}4468 \cdot 10^{-19}\,\text{J}} = 3{,}6470 \cdot 10^{-7}\,\text{m} = 364{,}70\,\text{nm}$
-**Vastaus:** $365\,\text{nm}$, kolme merkitsevää numeroa kuten energiassa $13{,}6\,\text{eV}$.
+**Vastaus:** $364\,\text{nm}$. Kysytään suurinta kelpaavaa aallonpituutta, joten $364{,}70\,\text{nm}$ pyöristetään alaspäin. Kolme merkitsevää numeroa kuten energiassa $13{,}6\,\text{eV}$.
 **Järkevyys:** Energia $3{,}4\,\text{eV}$ on hieman yli violetin valon fotonin energian, joten aallonpituus on juuri näkyvän alueen ulkopuolella, ultraviolettialueella (UVA). Tätä pidempiaaltoinen näkyvä valo ei irrota elektronia kuorelta $n = 2$.
 
 ## fy8-5-L3-01
@@ -275,7 +275,7 @@ c) Solmujen lisääntyessä kupuja mahtuu kieleen enemmän, joten aallonpituus l
 
 Vetyatomissa mitä enemmän solmuja, sitä suurempi energia, aivan kuten kielellä mitä enemmän solmuja, sitä suurempi taajuus.
 
-**Järkevyys:** Tilassa $m = 2$ aallonpituus $0{,}80\,\text{m}$ on yhtä kuin kielen pituus, ja sen taajuus $\dfrac{64\,\text{m/s}}{0{,}80\,\text{m}} = 80\,\text{Hz}$ on välissä $40\,\text{Hz}$ ja $120\,\text{Hz}$. Taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$ ovat peräkkäisiä perustaajuuden $40\,\text{Hz}$ monikertoja, kuten kuvun lukumäärän mukaan pitääkin.
+**Järkevyys:** Tilassa $m = 2$ aallonpituus $0{,}80\,\text{m}$ on yhtä kuin kielen pituus, ja sen taajuus $\dfrac{64\,\text{m/s}}{0{,}80\,\text{m}} = 80\,\text{Hz}$ on välissä $40\,\text{Hz}$ ja $120\,\text{Hz}$. Taajuudet $40\,\text{Hz}$, $80\,\text{Hz}$ ja $120\,\text{Hz}$ ovat peräkkäisiä perustaajuuden $40\,\text{Hz}$ monikertoja, kuten kupujen lukumäärän mukaan pitääkin.
 
 ## fy8-5-L2-07
 **Kysytty:** mikä oppilaan päättelyssä on virheellistä.
@@ -361,7 +361,7 @@ d) Ionisaatioon kelpaa fotoni, jonka aallonpituus on enintään $241\,\text{nm}$
 **Annettu:** kuvassa orbitaalit $1\text{s}$, $2\text{s}$ ja $2\text{p}$; kuvan $2\text{p}$-orbitaali on yksi kolmesta $2\text{p}$-orbitaalista; orbitaalilla enintään $2$ elektronia
 **Kysytty:** a) orbitaalien solmut, b) miksi elektronia ei havaita solmussa, c) alikuorten $1\text{s}$, $2\text{s}$ ja $2\text{p}$ elektronien enimmäismäärä $N_\text{max}$
 **Periaate:** Orbitaali on elektronin aaltofunktion antama todennäköisyysjakauma. Solmussa aalto on nolla, joten siellä todennäköisyys havaita elektroni on nolla. Alikuoren elektronien enimmäismäärä on orbitaalien lukumäärä kertaa kaksi, koska orbitaalilla on enintään kaksi elektronia (Paulin kieltosääntö).
-**Kuvaajan lukeminen:** Kuvassa $1\text{s}$ on pallo, jossa ei ole solmua. Orbitaalissa $2\text{s}$ on pallon sisällä solmupallo. Orbitaalissa $2\text{p}$ on kaksi lohkoa ja niiden välissä ytimen kautta kulkeva solmutaso. Kuva näyttää $2\text{p}$-alikuoresta vain yhden kolmesta orbitaalista, mutta tekstin mukaan kolmea orbitaalia on $3$. Orbitaaleja on siis $1$ ($1\text{s}$), $1$ ($2\text{s}$) ja $3$ ($2\text{p}$).
+**Kuvaajan lukeminen:** Kuvassa $1\text{s}$ on pallo, jossa ei ole solmua. Orbitaalissa $2\text{s}$ on pallon sisällä solmupallo. Orbitaalissa $2\text{p}$ on kaksi lohkoa ja niiden välissä ytimen kautta kulkeva solmutaso. Kuva näyttää $2\text{p}$-alikuoresta vain yhden kolmesta orbitaalista, mutta tekstin mukaan $2\text{p}$-orbitaaleja on $3$. Orbitaaleja on siis $1$ ($1\text{s}$), $1$ ($2\text{s}$) ja $3$ ($2\text{p}$).
 **Kaava:** $N_\text{max} = 2 N_\text{orb}$, missä $N_\text{orb}$ on orbitaalien lukumäärä, alikuorille $1\text{s}$, $2\text{s}$ ja $2\text{p}$ yhteensä
 **Muunnokset:** Ei tarvita, koska kysytään lukumäärää.
 **Sijoitus:** Orbitaaleja on yhteensä $1 + 1 + 3 = 5$.

@@ -169,7 +169,7 @@ So a nucleus cannot be thought of as an energy store from which energy would be 
 
 \end{aligned}
 
-$$. The mass of the electron is thousandths of an atomic mass unit, so the energy is less than one megaelectronvolt, whereas the binding energies of nuclei are tens of megaelectronvolts.
+$$. The mass of the electron is thousandths of an atomic mass unit, so the energy is less than one megaelectronvolt, whereas the binding energies of nuclei range from megaelectronvolts to almost two thousand megaelectronvolts.
 
 ## fy8-10-L1-08
 **Asked:** what the greatest value of the binding energy per nucleon, at iron-56 and nickel-62, tells us.
@@ -329,7 +329,7 @@ $$
 
 $$, so $E_\text{B} = 0.585365 \cdot 931.5\,\text{MeV} = 545.27\,\text{MeV}$ and $\dfrac{E_\text{B}}{A} = \dfrac{545.27\,\text{MeV}}{62} = 8.7946\,\text{MeV}$.
 
-The others in the same way: ${}^{4}\text{He}$ $0.030377\,\text{u}$, $28.30\,\text{MeV}$, $7.074\,\text{MeV}$; ${}^{12}\text{C}$ $0.098940\,\text{u}$, $92.16\,\text{MeV}$, $7.680\,\text{MeV}$; ${}^{20}\text{Ne}$ $0.172460\,\text{u}$, $160.6\,\text{MeV}$, $8.032\,\text{MeV}$; ${}^{40}\text{Ca}$ $0.367209\,\text{u}$, $342.1\,\text{MeV}$, $8.551\,\text{MeV}$; ${}^{120}\text{Sn}$ $1.095598\,\text{u}$, $1020.5\,\text{MeV}$, $8.505\,\text{MeV}$; ${}^{138}\text{Ba}$ $1.243483\,\text{u}$, $1158.3\,\text{MeV}$, $8.394\,\text{MeV}$; ${}^{238}\text{U}$ $1.934202\,\text{u}$, $1801.7\,\text{MeV}$, $7.570\,\text{MeV}$.
+The others in the same way: ${}^{4}\text{He}$ $0.030377\,\text{u}$, $28.30\,\text{MeV}$, $7.074\,\text{MeV}$; ${}^{12}\text{C}$ $0.098940\,\text{u}$, $92.16\,\text{MeV}$, $7.680\,\text{MeV}$; ${}^{20}\text{Ne}$ $0.172460\,\text{u}$, $160.6\,\text{MeV}$, $8.032\,\text{MeV}$; ${}^{40}\text{Ca}$ $0.367209\,\text{u}$, $342.1\,\text{MeV}$, $8.551\,\text{MeV}$; ${}^{120}\text{Sn}$ $1.095598\,\text{u}$, $1020.5\,\text{MeV}$, $8.505\,\text{MeV}$; ${}^{138}\text{Ba}$ $1.243483\,\text{u}$, $1158.3\,\text{MeV}$, $8.394\,\text{MeV}$; ${}^{238}\text{U}$ $1.934203\,\text{u}$, $1801.7\,\text{MeV}$, $7.570\,\text{MeV}$.
 
 Order from smallest to largest: ${}^{4}\text{He}$, ${}^{238}\text{U}$, ${}^{12}\text{C}$, ${}^{20}\text{Ne}$, ${}^{138}\text{Ba}$, ${}^{120}\text{Sn}$, ${}^{40}\text{Ca}$, ${}^{62}\text{Ni}$.
 
@@ -543,15 +543,15 @@ $$
 $$. Energy is released because helium-4 is much higher in the graph than deuterium: this is the source of the energy of fusion.
 
 ## fy8-10-L3-03
-**Given:** mass of the water $m = 1.00\,\text{kg}$, initial temperature $80.0\,{}^\circ\text{C}$, final temperature $20.0\,{}^\circ\text{C}$, specific heat capacity $c_\text{v} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, speed of light $c = 2.998 \cdot 10^{8}\,\text{m/s}$
+**Given:** mass of the water $m = 1.00\,\text{kg}$, initial temperature $80.0\,{}^\circ\text{C}$, final temperature $20.0\,{}^\circ\text{C}$, specific heat capacity $c_\text{w} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, speed of light $c = 2.998 \cdot 10^{8}\,\text{m/s}$
 
 **Asked:** the decrease $\Delta m$ of the mass of the water, in the unit $10^{-12}\,\text{kg}$
 
-**Principle:** As it cools, the water gives off heat $Q = c_\text{v} m \Delta T$, and its internal energy decreases by the same amount, because the state of matter does not change. The equivalence of mass and energy applies to every change of energy, so the mass decreases by $\tfrac{Q}{c^2}$.
+**Principle:** As it cools, the water gives off heat $Q = c_\text{w} m \Delta T$, and its internal energy decreases by the same amount, because the state of matter does not change. The equivalence of mass and energy applies to every change of energy, so the mass decreases by $\tfrac{Q}{c^2}$.
 
-**Formula:** $Q = c_\text{v} m \Delta T$ and $Q = \Delta m\,c^2$, so $\Delta m = \dfrac{c_\text{v} m \Delta T}{c^2}$
+**Formula:** $Q = c_\text{w} m \Delta T$ and $Q = \Delta m\,c^2$, so $\Delta m = \dfrac{c_\text{w} m \Delta T}{c^2}$
 
-**Unit conversions:** $c_\text{v} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}}$; the change of temperature is the same in degrees Celsius and in kelvins: $\Delta T = 80.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 60.0\,\text{K}$.
+**Unit conversions:** $c_\text{w} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}}$; the change of temperature is the same in degrees Celsius and in kelvins: $\Delta T = 80.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 60.0\,\text{K}$.
 
 **Substitution:** $\Delta m = \dfrac{4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 1.00\,\text{kg} \cdot 60.0\,\text{K}}{(2.998 \cdot 10^{8}\,\text{m/s})^2} = \dfrac{2.514 \cdot 10^{5}\,\text{J}}{8.988 \cdot 10^{16}\,\tfrac{\text{m}^2}{\text{s}^2}} = 2.797 \cdot 10^{-12}\,\text{kg}$
 
@@ -600,11 +600,11 @@ $$, where $E_\text{B} = A \cdot \tfrac{E_\text{B}}{A}$; c) the number of nuclei 
 
 \begin{aligned}
 
-m_\text{U} &= 235.043930 \\
+m_\text{U} &= 235.043928 \\
 
 &\cdot 1.66054 \cdot 10^{-27}\,\text{kg} \\
 
-&= 3.90302 \cdot 10^{-25}\,\text{kg}
+&= 3.90300 \cdot 10^{-25}\,\text{kg}
 
 \end{aligned}
 
@@ -616,7 +616,7 @@ $$ and $1.00\,\text{g} = 1.00 \cdot 10^{-3}\,\text{kg}$.
 
 &m_\text{initial} - m_\text{final} \\
 
-&= 235.043930\,\text{u} \\
+&= 235.043928\,\text{u} \\
 
 &- 140.914403\,\text{u} \\
 
@@ -624,11 +624,11 @@ $$ and $1.00\,\text{g} = 1.00 \cdot 10^{-3}\,\text{kg}$.
 
 &- 2 \cdot 1.008665\,\text{u} \\
 
-&= 0.186024\,\text{u}
+&= 0.186022\,\text{u}
 
 \end{aligned}
 
-$$, so $Q = 0.186024 \cdot 931.5\,\text{MeV} = 173.28\,\text{MeV}$. b) $$
+$$, so $Q = 0.186022 \cdot 931.5\,\text{MeV} = 173.28\,\text{MeV}$. b) $$
 
 \begin{aligned}
 
@@ -648,7 +648,7 @@ Q &= 141 \cdot 8.326\,\text{MeV} \\
 
 \end{aligned}
 
-$$. c) $N = \dfrac{1.00 \cdot 10^{-3}\,\text{kg}}{3.90302 \cdot 10^{-25}\,\text{kg}} = 2.562 \cdot 10^{21}$ and $$
+$$. c) $N = \dfrac{1.00 \cdot 10^{-3}\,\text{kg}}{3.90300 \cdot 10^{-25}\,\text{kg}} = 2.562 \cdot 10^{21}$ and $$
 
 \begin{aligned}
 
@@ -883,7 +883,7 @@ For comparison, the nucleus $A = 238$: $E_\text{B} = 238 \cdot 7.6\,\text{MeV} =
 
 **Model answer c):** The nucleus with mass number $238$ has the greater total binding energy ($\approx 1.8 \cdot 10^{3}\,\text{MeV}$), because it has almost twice as many nucleons. The nucleus with mass number $120$ is more tightly bound, because its binding energy per nucleon is greater ($8.5\,\text{MeV}$ against $7.6\,\text{MeV}$).
 
-**Reasonableness:** The quick estimate $120 \cdot 8.5 \approx 100 \cdot 8 + 20 \cdot 8.5 \approx 1000\,\text{MeV}$ agrees. The binding energy $1020\,\text{MeV}$ is about a hundred times that of the deuteron, $2.2\,\text{MeV}$, which fits a hundred times as many nucleons. Giving the value per nucleon, $8.5\,\text{MeV}$, as the answer would mean forgetting to multiply by the number of nucleons.
+**Reasonableness:** The quick estimate $120 \cdot 8.5 \approx 100 \cdot 8 + 20 \cdot 8.5 \approx 1000\,\text{MeV}$ agrees. The binding energy $1020\,\text{MeV}$ is about $460$ times that of the deuteron, $2.2\,\text{MeV}$: there are $60$ times as many nucleons, and the binding energy per nucleon is in addition about $7.7$ times as large. Giving the value per nucleon, $8.5\,\text{MeV}$, as the answer would mean forgetting to multiply by the number of nucleons.
 
 ## fy8-10-L3-06
 **Given:** a uranium-235 nucleus splits into nuclei with mass numbers $118$ and $117$; free neutrons are ignored; a graph of $\tfrac{E_\text{B}}{A}$ of 32 nuclei as a function of the mass number $A$

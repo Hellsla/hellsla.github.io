@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 43c972323ddebaa0
+CONTENT-HASH: 103b36fcd28e9112
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- The diff only changes decimal commas to points in two solutions (2.5, 0.17678, 141.42, 3.9120 and so on); numbers, steps, answers and tolerances are unchanged.
-- Both solutions still show conversions, substitution, answer and reasonableness check in order, and each can be followed.
-- Rounding explanations (two significant figures; round up to the safe side) are intact.
-- Hash identical at start and end.
+- The background count is $N_\text{b}$ (background) in the task text, matching solutions.md; no $N_\text{t}$ remains in the set.
+- Mistake feedback now says "pulses" and "counter", the words the tasks use, instead of "counts" and "meter"; each still names its error without giving the value.
+- L2-08: "issued a notice about" is what the authority did, and "what must be determined from the measured pulse rate" asks an answerable question; the four parts are unchanged.
+- Teacher-approved solutions.md and figure text not re-judged.

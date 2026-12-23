@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f1727a0d2bdc7d13
+CONTENT-HASH: 95b930d6b7c79f05
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] for science: solutions.md 5 a Reasonableness gives visible light as $400\text{–}700\,\text{nm}$, while 5 b now uses $1.7\text{–}3.3\,\text{eV}$ (about $380\text{–}750\,\text{nm}$) — use one range.
+- [Minor] solutions.md and tasks.json, task 3 (model answer, rubric tick, "Also accepted") — "A smooth, curve that is concave up" has a stray comma left from the edit, three places — "A smooth curve that is concave up".
+- [Minor] Exam opening — one paragraph of about 170 words holds the scope, constants and marking rules — split into three paragraphs.
 
 ## Checked
-- Own captures of the English preview at 390 px (screenshot.py has no --lang for exams): opening and exam structure, all four figures, and the changed texts (2 d "energy gap", 5 b range, 6 c with μ).
-- English is fluent, decimal points and figure labels correct, nothing clipped; 0 katex-error, no horizontal overflow.
-- Other task and solution cards rest on the Finnish captures (same layout) and earlier delta reviews.
+- Delta from my previous report (d6d1bc2f), at 360 and 1280 px of the English page, every box open: the opening paragraph with the new marking sentence, task 3 text and table, its parts, model answer, graph, rubric tick and accepted list.
+- The changed wavelength 6.56, the 0.5–0.8 uncertainty range, coal wording, the binding-energy and "using either" ticks, the fluorine-18 part.
+- Maths renders, no clipping, scrollWidth equals viewport. Unchanged tasks and figures not reread (figures.json change is description text).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

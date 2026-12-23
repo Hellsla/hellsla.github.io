@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d4cc560012583901
+CONTENT-HASH: 28bb4735856e4975
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennusta figure cards — sketches are qualitative and say so only in the alt text (unchanged from the earlier report); optional visible "suuntaa-antava" note.
-- [Minor] sim-390 — the graph's x-axis label "U (V)" sits close to the tick numbers; acceptable, no change needed unless the graph is re-laid out.
+- [Minor] inquiry.json, task "Planckin vakio kuuden LEDin aineistosta" (stage-tutki-390-3) — at 390 px the line breaks inside "Pro -ohjelmassa", so a line starts with "-ohjelmassa" — put a non-breaking space between "Pro" and "-ohjelmassa".
 
 ## Checked
-- Delta (sim.js drawing polish plus four teacher-approved option figures): opened sim-390, sim-1280, fig-2-390 and fig-4-390.
-- The new gradients, shadows and glow render cleanly. The supply, resistor, meters, LED glow and photon arrows are legible. The white edge keeps the photon waves readable over the glow.
-- The halo round the present graph point is distinct from the earlier points. Axes, units and LaTeX labels are unchanged and nothing is clipped.
-- The option figures are consistent in style and axes, and unclipped. I did not open fig-3 or fig-5, nor any 360 px capture.
+- Delta: worked example (6,5148; tulos 6,51; deviation −1,7 %), figure "sovitus", "Pro -ohjelmassa" wording in theory and the Tutki task.
+- Existing fi captures: example-390-1, example-390-2, fig-9-390, stage-tutki-390-3.
+- Own captures from a fresh preview, 390 and 1280 px: fi sovitus (both), fi tulos (1280), fi theory wording (both).
+- en and fi-easy, changed places only: tulos at 390 and 1280, sovitus at 390 and 1280 each.
+- The dashed line reaches the vertical axis slightly below zero, matching the aria-label.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
